@@ -397,6 +397,12 @@ nav.nav button[aria-current="page"] {
 main {
   padding-bottom: calc(200px + env(safe-area-inset-bottom, 0));
 }
+@media (max-width: 359px) {
+  nav.nav button {
+    padding: 0;
+    font: var(--t-tag) !important;
+  }
+}
 .plain {
   border: 0;
   background: 0 0;
@@ -1445,6 +1451,18 @@ dialog.sheet::backdrop {
   font: var(--t-label);
   color: var(--muted);
 }
+.tracksay {
+  margin: 0;
+  font: var(--t-body);
+  color: var(--muted);
+}
+.tracksay summary {
+  list-style: none;
+  cursor: pointer;
+}
+.tracksay summary::-webkit-details-marker {
+  display: none;
+}
 .fgrid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
@@ -1544,84 +1562,69 @@ dialog.sheet::backdrop {
   gap: 12px;
 }
 /* Progress: each subject a constellation on a night sky in its own colour */
+/* the night sky on Progress: a cluster of stars for each area, each cluster a button */
+.skybox {
+  padding: 18px 14px;
+  border-radius: var(--r-card);
+  background: radial-gradient(120% 90% at 50% 0, #3a2a66, var(--night) 70%);
+  color: #fff;
+}
+.skybox > p {
+  margin: 4px 0 12px;
+}
 .skygrid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(98px, 1fr));
+  gap: 10px 4px;
 }
-.skyt {
+.skyc {
   display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 2px;
-  justify-items: start;
-  text-align: left;
-  padding: 14px 16px 16px;
-  border: 0;
-  border-radius: var(--r-card);
-  font: inherit;
-  color: var(--ink);
-  cursor: pointer;
-  background: var(--surface);
-  box-shadow: var(--shadow);
-  transition:
-    transform var(--t-med) var(--ease-out),
-    box-shadow var(--t-med) var(--ease-out);
+  justify-items: center;
+  align-content: start;
+  text-align: center;
+  color: #fff;
+  border-radius: var(--r-btn);
 }
-/* the light tiles: ink stars on a sunlit sky */
-.skyt b {
-  font: var(--t-subheading);
-}
-.skyt em {
-  font: var(--t-figure);
-  font-style: normal;
-  color: color-mix(in srgb, var(--c) 75%, #000);
-}
-.skyt svg,
-.skyt span,
-.skyt small {
-  grid-column: 1 / -1;
-}
-.skyt svg {
+.skyc svg {
   width: 100%;
   height: auto;
-  margin: 2px 0 4px;
 }
-.skyt span {
-  font: var(--t-subtitle);
+.skyc b {
+  font: var(--t-tag);
 }
-.skyt small {
+.skyc small {
   font: var(--t-caption);
-  color: var(--muted);
+  opacity: 0.8;
 }
-.skyt .ln line {
-  stroke: var(--c);
-  stroke-opacity: 0.35;
-  stroke-width: 1;
+.skyc .ln line {
+  stroke: #ffd977;
+  stroke-opacity: 0.6;
 }
-.skyt .glow {
-  fill: var(--c);
-  opacity: 0.18;
+.skyc .glow {
+  fill: #ffd977;
+  opacity: 0.22;
   transform-box: fill-box;
   transform-origin: center;
   animation: twinkle 2.8s ease-in-out infinite;
 }
-.skyt .glow:nth-of-type(3n) {
+.skyc .glow:nth-of-type(3n) {
   animation-delay: -0.9s;
-}
-.skyt .glow:nth-of-type(3n + 1) {
-  animation-delay: -1.9s;
 }
 @keyframes twinkle {
   50% {
-    opacity: 0.65;
-    transform: scale(1.6);
+    opacity: 0.6;
+    transform: scale(1.4);
   }
 }
-.skyt .on {
-  fill: var(--c);
+.skyc .on {
+  fill: #ffe9a8;
 }
-/* the constellation draws itself when the screen opens */
-#main.enter .skyt .ln line {
+.skyc .off {
+  fill: #fff;
+  opacity: 0.45;
+}
+/* the lines between lit stars draw themselves when the screen opens */
+#main.enter .skyc .ln line {
   stroke-dasharray: 160;
   animation: drawline 1.2s var(--ease-out) 0.3s both;
 }
@@ -1630,12 +1633,46 @@ dialog.sheet::backdrop {
     stroke-dashoffset: 160;
   }
 }
-.skyt .half {
-  fill: var(--c);
-  opacity: 0.55;
+/* three figures side by side */
+.figs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
 }
-.skyt .off {
-  fill: var(--rule);
+.figs div {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding: 14px 8px;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.figs b {
+  font: var(--t-subheading);
+}
+.lessonrow {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.lessonrow > span,
+.qtitle > span {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+/* a lesson's picture in a row */
+.qpic {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  border-radius: var(--r-btn);
+  object-fit: cover;
+  background: var(--track);
 }
 .ring {
   width: 70px;
@@ -4076,33 +4113,45 @@ button.card:active,
 }
 .qrow2 {
   display: grid;
-  grid-template-columns: 28px minmax(0, 1fr);
-  gap: 6px 10px;
-  align-items: start;
-  padding: 12px 12px 8px;
-  border-radius: 16px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  padding: 10px 6px 10px 10px;
+  border-radius: var(--r-card);
   background: var(--surface);
+  box-shadow: var(--shadow);
   transition: box-shadow 0.15s;
 }
 .qrow2 b {
-  font: var(--t-label);
+  font: var(--t-subtitle);
+}
+/* the next lesson: its big picture takes the whole row, with the handle beside its name */
+.qfirst {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+}
+.qfirst .bigcard {
+  grid-column: 1 / -1;
+  box-shadow: none;
+}
+.qfirst .dh {
+  position: absolute;
+  right: 6px;
+  top: 218px;
 }
 .qtitle {
+  display: flex;
+  gap: 12px;
+  align-items: center;
   min-width: 0;
   text-align: left;
 }
-.qfoot {
-  grid-column: 2;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-}
 .qacts {
-  gap: 4px;
-  flex-wrap: nowrap;
-  align-items: center;
+  grid-column: 1 / -1;
+  padding: 10px 4px 4px;
+}
+.qfirst .qacts {
+  padding: 0 16px 16px;
 }
 .qrow2.drag {
   box-shadow: 0 8px 22px rgba(43, 35, 64, 0.22);
@@ -4124,24 +4173,18 @@ button.card:active,
   touch-action: none;
   cursor: grab;
   font-size: var(--fs-head);
-  padding: 8px 6px;
+  min-width: var(--tap);
+  min-height: var(--tap);
+  text-align: center;
   color: var(--muted);
   user-select: none;
   -webkit-user-select: none;
-}
-.iconbtn.qb {
-  width: var(--tap);
-  height: var(--tap);
-  font-size: var(--fs-small);
 }
 .qpick {
   display: inline-flex;
   gap: 6px;
   align-items: center;
   flex-wrap: wrap;
-}
-.qtypes small {
-  opacity: 0.7;
 }
 @keyframes dkflash {
   0%,
@@ -4494,7 +4537,8 @@ html:has(.fxdlg[open]) {
 .fximg.free {
   background: #fff;
 }
-.fximg .fxcredit {
+.fximg .fxcredit,
+.coverpic .fxcredit {
   margin: 0;
   opacity: 1;
   position: absolute;
@@ -5190,7 +5234,7 @@ dialog .fxfab {
 .tutmap li.now {
   background: var(--sunk);
   color: var(--ink);
-  font-weight: 800;
+  font-weight: 700;
   box-shadow: inset 3px 0 0 var(--peri);
 }
 /* wide screen: contents on the left, the picture or 3D play-ground in the middle at full height, the talk on the right */
@@ -5905,7 +5949,161 @@ body.ai-locked [data-fx="photo"]::after {
   height: var(--tap);
   padding: 0 14px;
 }
+/* a chip that opens the phone's own list of choices */
+.chipsel {
+  position: relative;
+  padding: 0;
+}
+.chipsel select {
+  height: 100%;
+  max-width: 100%;
+  padding: 0 34px 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  appearance: none;
+  field-sizing: content;
+  cursor: pointer;
+}
+.chipsel option {
+  color: var(--ink);
+  background: var(--surface);
+}
+.chipsel .ico {
+  position: absolute;
+  right: 12px;
+  width: 16px;
+  height: 16px;
+  transform: rotate(90deg);
+  pointer-events: none;
+}
+.chipbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.chipend {
+  margin-left: auto;
+}
+/* a strip of chips that scrolls sideways, out to the edge of the screen */
+.chipseg {
+  display: flex;
+  gap: 8px;
+  margin: 12px -16px 0;
+  padding: 0 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.chipseg .chip {
+  flex: none;
+}
+/* a picture that fills its frame, its credit in the corner */
+.coverpic {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--track);
+}
+.coverpic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.bigcard {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.bigcard .coverpic {
+  height: 210px;
+}
+/* on a wide screen the picture sits beside the words, so little of it is cut off */
+@media (min-width: 900px) {
+  .bigcard {
+    display: grid;
+    grid-template-columns: 340px minmax(0, 1fr);
+    align-items: center;
+  }
+  .qfirst .dh {
+    top: 8px;
+  }
+}
+.bigin {
+  display: grid;
+  gap: 6px;
+  padding: 14px 16px 16px;
+}
+.bigin b {
+  font: var(--t-subheading);
+  padding-right: 32px;
+}
+.bigeye {
+  font: var(--t-label);
+  color: var(--margin);
+}
+.likecard {
+  flex: none;
+  width: 150px;
+}
+.likecard .coverpic {
+  height: 150px;
+  margin-bottom: 8px;
+  border-radius: var(--r-card);
+  box-shadow: var(--shadow);
+}
+.likecard b,
+.topict b {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  font: var(--t-subtitle);
+}
+.topicgrid {
+  margin: 4px 0 12px;
+}
+.topicgrid,
+.strmtiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+.topict {
+  position: relative;
+  height: 150px;
+  overflow: hidden;
+  border-radius: var(--r-card);
+  box-shadow: var(--shadow);
+}
+.topict img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: var(--track);
+}
+.topict span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 26px 12px 9px;
+  color: #fff;
+  background: linear-gradient(transparent, rgba(20, 12, 40, 0.86) 45%);
+}
+.topict small {
+  display: block;
+  font: var(--t-caption);
+}
+.libfind .inp {
+  flex: 1;
+  min-width: 0;
+}
 .pill {
+  display: inline-block;
   padding: 3px 10px;
   background: var(--sunk);
   color: var(--muted);
@@ -6053,7 +6251,6 @@ header.top .hello b {
 }
 .tcard b,
 .menurow b,
-.tabmenulist button b,
 .bkgrid .card b,
 .strmcard b {
   font: var(--t-subheading) !important;
@@ -7176,7 +7373,6 @@ header.top #backTop {
   display: block;
 }
 .fxlab {
-  display: block;
   margin-top: 10px;
   font: var(--t-label);
   color: var(--muted);
@@ -7422,43 +7618,6 @@ header.top #backTop {
   font-size: var(--fs-title);
 }
 /* the By subject list: every subject area and topic is a group that opens and closes */
-.dkgh {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  padding: 12px 14px;
-  border: 0;
-  border-radius: var(--r-card);
-  background: var(--surface);
-  box-shadow: var(--shadow);
-  color: var(--ink);
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
-}
-.dkgh b {
-  flex: 1;
-  min-width: 0;
-}
-.dkgh .ico {
-  transition: transform 0.15s;
-}
-.dkgh[aria-expanded="true"] .ico {
-  transform: rotate(90deg);
-}
-.dkgrps,
-.dkgb {
-  display: grid;
-  gap: 10px;
-}
-.dkgb {
-  margin-top: 10px;
-}
-.dkt .dkgh {
-  box-shadow: none;
-  border: 1.5px solid var(--rule);
-}
 .libfilt {
   display: flex;
   align-items: center;
@@ -7650,6 +7809,10 @@ header.top #backTop {
   background: var(--surface);
   border-bottom: 1px solid var(--rule);
 }
+/* the cover reaches the top of the screen; the strip comes when a part is open */
+.fxpage:not(:has(.fxpart.open)) .fxclock {
+  display: none;
+}
 .fxhd {
   position: relative;
   max-width: 1180px;
@@ -7662,7 +7825,7 @@ header.top #backTop {
   display: grid;
   place-items: center;
   border: 0;
-  border-radius: 15px;
+  border-radius: 50%;
   background: var(--surface);
   color: var(--ink);
   box-shadow: var(--shadow);
@@ -7670,16 +7833,24 @@ header.top #backTop {
 .fxhd .fxround {
   position: absolute;
   z-index: 1;
-  top: calc(env(safe-area-inset-top, 0) + 24px);
-  right: 28px;
+  top: calc(env(safe-area-inset-top, 0) + 12px);
+  right: 12px;
 }
 .fxcover {
-  padding: calc(env(safe-area-inset-top, 0) + 12px) 16px 0;
+  background: var(--sunk);
 }
 .fxcover .fximg.fxhero {
-  --mh: 62dvh;
-  border-radius: var(--r-card);
-  box-shadow: var(--shadow);
+  --mh: 46dvh;
+  border-radius: 0;
+}
+/* a photo fills the cover from edge to edge; a drawing with its margins cut is shown whole */
+.fxcover .fximg.fxhero:not(:has(.trim)) {
+  width: 100%;
+  height: min(var(--mh), calc(100vw / var(--ar)));
+  aspect-ratio: auto;
+}
+.fxcover .fximg img:not(.trim) {
+  object-fit: cover;
 }
 /* a picture that is not drawn yet is a short band, not an empty screen */
 .fxcover .fximg.broken,
@@ -7690,23 +7861,21 @@ header.top #backTop {
 .fxtitle {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 10px;
-  align-content: start;
+  gap: 8px;
+  align-content: center;
   justify-items: start;
-  padding: 18px 16px 0;
+  padding: 16px 16px 20px;
+  background: var(--night);
+  color: #fff;
 }
 .fxeb2 {
   font: var(--t-label);
-  color: var(--margin);
 }
 .fxeb2::first-letter {
   text-transform: uppercase;
 }
 .fxtitle h1 {
   font: var(--t-title);
-}
-.fxtitle > .link {
-  margin-top: -8px;
 }
 .fxmeta {
   font: var(--t-body);
@@ -7738,13 +7907,6 @@ header.top #backTop {
   width: 96px;
   height: 96px;
   flex: none;
-}
-.fxtiles .fxstar {
-  align-self: flex-end;
-  width: 68px;
-  height: 68px;
-  margin: 0 4px -6px auto;
-  transform: rotate(10deg);
 }
 .fxstar .b {
   fill: var(--sun);
@@ -7794,6 +7956,29 @@ header.top #backTop {
 }
 .fxstart {
   width: 100%;
+}
+.fxtitle .fxstart {
+  margin-top: 8px;
+}
+.fxask {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.fxask > div {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+}
+.fxask h2 {
+  font: var(--t-subheading);
+}
+.fxask .fxstar {
+  width: 64px;
+  height: 64px;
+  transform: rotate(10deg);
 }
 .fxtutor {
   margin: 0;
@@ -7867,51 +8052,6 @@ header.top #backTop {
   font: var(--t-body);
   color: var(--muted);
 }
-.fxstages {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  margin: 0 0 20px;
-  padding: 2px 0 4px;
-  list-style: none;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-.fxstages li {
-  display: flex;
-  flex: none;
-  align-items: center;
-  gap: 4px;
-}
-.fxstages li:not(:last-child)::after {
-  content: "\203A";
-  color: var(--muted);
-}
-.fxstages b {
-  padding: 2px 8px;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--kc) 18%, var(--surface));
-  color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: var(--t-tag);
-  white-space: nowrap;
-}
-.fxstage {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin: 20px 0 8px;
-  color: color-mix(in srgb, var(--kc) 75%, #000);
-  font: var(--t-tag);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.fxstage::before {
-  content: "";
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--kc);
-}
 .fxlinked {
   margin: 36px 0 12px;
   padding: 14px;
@@ -7946,6 +8086,29 @@ header.top #backTop {
   background: var(--surface);
   border-radius: var(--r-card);
   box-shadow: var(--shadow);
+}
+/* the path: numbered steps down the page, not a stack of cards */
+.fxpath {
+  gap: 4px;
+}
+.fxpath .fxpart:not(.open) {
+  background: none;
+  box-shadow: none;
+}
+.fxpath .fxpart:not(.open) .fxph {
+  padding-left: 0;
+}
+.fxpath .fxpe {
+  border-radius: 50%;
+}
+.fxpath .fxpart:not(.done) .fxpe {
+  background: var(--track);
+  color: var(--muted);
+  font: var(--t-subtitle);
+}
+.fxpath .fxpart.upnext .fxpe {
+  background: var(--margin);
+  color: #fff;
 }
 .fxpart:not(.open) {
   display: flex;
@@ -8008,6 +8171,7 @@ header.top #backTop {
   scroll-margin-top: var(--clock);
 }
 .fxpart.open .fxph {
+  width: 100%;
   border-radius: 0;
 }
 .fxpart.open .fxph > .ico {
@@ -8215,23 +8379,17 @@ header.top #backTop {
   .fxhd {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 32px;
-    align-items: center;
-    padding: 28px 24px 4px;
   }
-  .fxhd .fxround {
-    top: 12px;
-    right: 14px;
+  .fxcover .fximg.fxhero:not(:has(.trim)) {
+    height: 100%;
+    min-height: 340px;
   }
   .fxcover {
-    padding: 0;
-  }
-  .fxcover .fximg.broken {
-    aspect-ratio: 4/3;
-    height: auto;
+    display: grid;
+    place-items: center;
   }
   .fxtitle {
-    padding: 0 60px 0 0;
+    padding: 72px 28px 28px;
   }
   .fxcols {
     padding: 22px 24px 0;
@@ -8360,106 +8518,25 @@ header.top #backTop {
 }
 /* a page's tabs stay on one line at every width: when they do not all fit they scroll sideways, and the fading right edge
    shows there are more */
+/* a page's tabs share the width: all in view on a phone, nothing to scroll */
 .segmain {
   margin-top: 6px;
-  padding-right: 44px;
-  mask-image: linear-gradient(to right, transparent, #000 14px, #000 calc(100% - 44px), transparent);
 }
 .segmain button {
-  flex: 0 0 auto;
-}
-/* four tabs or fewer share the width: all in view on a phone, nothing to scroll */
-.segmain.fit {
-  padding-right: 4px;
-  mask-image: none;
-}
-.segmain.fit button {
   flex: 1 1 auto;
   min-width: 0;
   padding: 0 6px;
 }
 @media (max-width: 400px) {
-  .segmain.fit button {
+  .segmain button {
     font-size: var(--fs-body) !important;
   }
-}
-/* the small switch under a page's tabs, between the sections one tab holds */
-.pagetop > .seg:not(.segmain) {
-  margin-top: 2px;
-}
-/* beside the strip, below desktop width: a round button that drops a list of every tab with one line on what it holds */
-.pagetabs {
-  position: relative;
-  min-width: 0;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 6px;
-}
-.pagetabs .segmain {
-  flex: 1;
-  min-width: 0;
-  margin-top: 0;
-}
-.tabmenu summary {
-  list-style: none;
-  cursor: pointer;
-  box-shadow: var(--shadow);
-}
-.tabmenu summary::-webkit-details-marker {
-  display: none;
-}
-.tabmenu summary .ico {
-  transform: rotate(90deg);
-  transition: transform 0.15s;
-}
-.tabmenu[open] summary .ico {
-  transform: rotate(-90deg);
-}
-.tabmenulist {
-  position: absolute;
-  z-index: 30;
-  top: calc(100% + 8px);
-  left: 0;
-  right: 0;
-  max-height: min(560px, calc(100dvh - 290px)); /* ends above the bottom bar */
-  overflow-y: auto;
-  padding: 6px;
-  border-radius: var(--r-card);
-  background: var(--surface);
-  box-shadow:
-    0 0 0 1px var(--rule),
-    var(--shadow);
-}
-.tabmenulist button {
-  display: grid;
-  gap: 2px;
-  width: 100%;
-  min-height: 44px;
-  padding: 10px 12px;
-  border-radius: var(--r-btn);
-}
-.tabmenulist button + button {
-  border-top: 1px dashed var(--rule);
-}
-.tabmenulist button[aria-pressed="true"] {
-  background: var(--track);
 }
 @media (min-width: 900px) {
   .segmain button {
     flex: 1 0 auto;
     padding: 0 12px;
     font-size: var(--fs-body) !important;
-  }
-}
-@media (min-width: 900px) {
-  .segmain {
-    flex-wrap: wrap;
-    padding-right: 4px;
-    mask-image: none;
-  }
-  .tabmenu {
-    display: none;
   }
 }
 @media (max-width: 899px) {
@@ -8493,13 +8570,6 @@ header.top #backTop {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0 16px;
-  }
-  /* Progress on a big screen: the school comparison is the big card, the subjects sit beside it */
-  .progrid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-    gap: 0 24px;
-    align-items: start;
   }
   .orbitwide {
     display: grid;
@@ -8909,8 +8979,14 @@ select.inp {
 .cp .fxtiles span {
   min-width: 0;
 }
+/* a chapter's page keeps its title on paper, with the chapter's summary under it */
 .cp .fxtitle {
-  padding-top: 12px;
+  padding: 12px 0 0;
+  background: none;
+  color: var(--ink);
+}
+.cp .fxeb2 {
+  color: var(--margin);
 }
 .cpread {
   margin-top: 6px;
@@ -9152,8 +9228,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   button.card:hover,
   a.card:hover,
   button.tile:hover,
-  .menurow:hover,
-  .skyt:hover {
+  .menurow:hover {
     transform: translateY(-6px) scale(1.015);
     box-shadow: 0 22px 36px -20px color-mix(in srgb, var(--c, var(--peri)) 70%, transparent) !important;
   }
@@ -9660,15 +9735,49 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
   gap: 12px;
 }
-.strmcard.strmrow {
-  grid-template-columns: 84px minmax(0, 1fr);
-  column-gap: 14px;
-  align-items: center;
+.strmtile {
+  align-content: start;
+  padding: 12px !important;
 }
-.strmcard.strmrow svg {
-  grid-row: span 2;
-  height: 84px;
-  margin: 0;
+.strmtile .xs b {
+  font: var(--t-tag) !important;
+  color: var(--aqua);
+}
+.strmpic {
+  display: grid;
+  place-items: center;
+  height: 104px;
+  padding: 8px;
+  overflow: hidden;
+  border-radius: var(--r-btn);
+  background: var(--sunbg);
+}
+.strmpic svg {
+  width: 100%;
+  height: 100% !important;
+  margin: 0 !important;
+}
+.strmtile:nth-child(5n + 2) .strmpic {
+  background: var(--aquabg);
+}
+.strmtile:nth-child(5n + 3) .strmpic {
+  background: color-mix(in srgb, var(--peri) 13%, var(--surface));
+}
+.strmtile:nth-child(5n + 4) .strmpic {
+  background: color-mix(in srgb, var(--margin) 12%, var(--surface));
+}
+.strmtile:nth-child(5n) .strmpic {
+  background: color-mix(in srgb, var(--forest) 13%, var(--surface));
+}
+.strmgo .strmpic {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  padding: 4px;
+}
+.strmgo .grow {
+  flex: 1;
+  min-width: 0;
 }
 .strmcard {
   display: grid;
@@ -9817,11 +9926,23 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 .fxhd .fxlike,
 .fxhd .fxshare {
-  top: calc(env(safe-area-inset-top, 0) + 24px);
-  right: 82px;
+  top: calc(env(safe-area-inset-top, 0) + 12px);
+  right: 64px;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+.fxhd .likebtn svg {
+  width: 24px;
+  height: 24px;
+  filter: none;
+}
+.fxhd .likebtn:not([aria-pressed="true"]) svg {
+  fill: none;
 }
 .fxhd .fxshare {
-  right: 128px;
+  right: 116px;
 }
 /* beside the read-aloud button in a sheet's header: on plain paper, so ink, not white */
 .uwtools .likebtn.inkheart {
@@ -10073,9 +10194,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="915e428d9756c3e21a";window.DK_APPV="915e428d97";window.DK_DATAV="56c355e9b3";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=915e428d9756c3e21a"></script>
+<script>window.DK_BUILD="caeba0559831cee21a";window.DK_APPV="caeba05598";window.DK_DATAV="31ce1889cd";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=caeba0559831cee21a"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=915e428d9756c3e21a"></script>
+<script src="/platform.js?v=caeba0559831cee21a"></script>
 </body>
 </html>

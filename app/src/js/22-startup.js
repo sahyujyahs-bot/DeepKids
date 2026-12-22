@@ -200,10 +200,6 @@ document.addEventListener("change", (e) => {
 });
 document.addEventListener("change", (e) => {
   if (e.target.id === "qkindSel") qaSetKind(e.target);
-  if (e.target.id === "qfSel") {
-    ui.qf = e.target.value;
-    render();
-  }
   if (e.target.id === "rcSel") {
     ui.rc = e.target.value;
     ui.rmore = 40;
@@ -211,6 +207,7 @@ document.addEventListener("change", (e) => {
     render();
   }
 });
+document.addEventListener("change", chipSelChange);
 addEventListener("popstate", onPopState);
 document
   .querySelector("header.top .wrap")
@@ -496,7 +493,6 @@ document.getElementById("me").onclick = () => {
   openSheet({ mode: "profile" });
 };
 document.getElementById("main").addEventListener("click", onAct);
-document.addEventListener("click", tabMenuClose);
 document.getElementById("sheetBody").addEventListener("click", onAct);
 document.getElementById("sheetExtra").addEventListener("click", onAct); // the heart and the read-aloud button in a sheet's header
 document.addEventListener("input", (e) => {

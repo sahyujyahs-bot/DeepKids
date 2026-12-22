@@ -215,7 +215,7 @@ function trackCard() {
     .map(
       ([k, n]) => `<button type="button" aria-pressed="${cur === k}" data-act="trackset" data-t="${k}">${n}</button>`,
     )
-    .join("")}</div><p class="xs muted">${TRACK_SAY[cur]}</p>${
+    .join("")}</div><p class="xs muted">${TRACK_SAY[cur].join(" ")}</p>${
     isB
       ? `<div class="row chips">${[
           ["ncert", "NCERT / CBSE"],
@@ -590,14 +590,18 @@ function wqList(ty) {
 function qItems(t, s) {
   if (t === "les") {
     const ex = (S.extra || {})[s] || [];
-    return plannedUnits(s)
-      .filter((u) => rank[statusOf(u.k)] < 2)
+    return pinOrder(
+      s,
+      plannedUnits(s)
+        .filter((u) => rank[statusOf(u.k)] < 2)
+        .map((u) => ({ u })),
+    )
+      .map((x) => x.u)
       .filter((u, i) => ui.qall || i < 12 || ex.includes(u.k))
       .map((u) => ({
         ref: "les:" + u.k,
         u,
         title: chT(u),
-        sub: `${u.board === "gen" ? "DeepKids track" : u.book} · ${sessionsFor(u)} days`,
         open: `data-act="chapter" data-k="${u.k}"`,
         rm: ex.includes(u.k),
       }));
@@ -845,16 +849,29 @@ function newView() {
     (x) => taskRow(x, queueExtra(x)),
   );
 }
-// the kinds of work (Lessons, Projects…) as tabs, each with how many are in the list, and the subject filter under them
 // Unschooling families have topics, not lessons
 const workName = (k) => (S.unschool && k === "les" ? "Topics" : WORK_TYPES[k][0]);
-const workTabs = (t, count) =>
-  `<div class="seg qtypes">${Object.entries(WORK_TYPES)
-    .map(
-      ([k, [, ic]]) =>
-        `<button aria-pressed="${k === t}" data-act="tqt" data-t="${k}">${ic} ${workName(k)}${count(k) == null ? "" : ` <small>${count(k)}</small>`}</button>`,
-    )
-    .join("")}</div>`;
+// Plan → Lessons: which section (Up next, To finish, Refresher), then the kind of work with how many are in its list, then more
+const lessonChips = (t, count, more = "") =>
+  `<div class="chipbar">${chipSel(
+    "seg",
+    "v",
+    "Section",
+    PLANTABS.find((g) => g[1].includes("next"))[1].map((v) => [v, SEGS.week.find((x) => x[0] === v)[1]]),
+    seg("week"),
+    "on",
+    'data-k="week"',
+  )}${
+    t
+      ? chipSel(
+          "tqt",
+          "t",
+          "Kind of work",
+          Object.keys(WORK_TYPES).map((k) => [k, workName(k) + (count(k) == null ? "" : " · " + count(k))]),
+          t,
+        )
+      : ""
+  }${more}</div>`;
 // what comes next in a kind of work: what you queued, then what the planned units hold, in plan order
 const upList = (t) => {
   const q = wqList(t),
@@ -899,7 +916,7 @@ function finishView() {
         ...(k === "les" ? lessonsGoing() : []),
         ...workItems().filter((x) => x.ty === k && (x.state === "going" || x.pend)),
       ]);
-  let h = `<section class="sec">${workTabs(t, (k) => items(k).length)}${subjChips()}`;
+  let h = `<section class="sec">${lessonChips(t, (k) => items(k).length, subjChips())}`;
   const L = items(t),
     Q = t === "qz" && S.qzopen?.run;
   if (Q)
@@ -914,30 +931,55 @@ function finishView() {
 function queuesView() {
   const t = WORK_TYPES[ui.tq] ? ui.tq : "les",
     s = S.subjects.includes(ui.qs) ? ui.qs : S.subjects[0];
-  let h = `<section class="sec">${workTabs(t, (k) => (k === "les" ? null : upList(k).length))}`;
+  const chips = (more) =>
+    `<section class="sec">${lessonChips(t, (k) => (k === "les" ? null : upList(k).length), more)}`;
   if (t !== "les") {
     const L = upList(t);
     return (
-      h +
-      subjChips() +
+      chips(subjChips()) +
       (L.length
         ? `<div class="col" style="gap:8px">${L.map((x) => taskRow(x, queueExtra(x))).join("")}</div>`
         : `<p class="note">No ${workName(t).toLowerCase()} coming up${qfOf() === "all" ? "" : " in " + SUBJ[qfOf()]}.</p>`) +
       `</section>`
     );
   }
-  if (S.unschool) return h + uwQueue() + "</section>"; // no dated lesson queue: the units matched to their interests
-  if (S.subjects.length > 1)
-    h += `<div class="seg">${S.subjects.map((x) => `<button aria-pressed="${x === s}" data-act="qsub" data-s="${x}">${SUBJ[x]}</button>`).join("")}</div>`;
+  if (S.unschool) return chips("") + uwQueue() + "</section>"; // no dated lesson queue: the units matched to their interests
   const L = qItems("les", s),
-    first = {},
-    mv = (x, d, on, lab, ch) =>
-      `<button class="iconbtn qb" data-act="qmv" data-ty="les" data-s="${s}" data-r="${esc(x.ref)}" data-d="${d}" ${on ? "" : "disabled"} aria-label="${lab}">${ch}</button>`;
+    first = {};
   schedule(s, 400).forEach((x) => (first[x.u.k] = first[x.u.k] || x.date));
-  L.forEach((x) => (x.when = first[x.u.k]));
-  h += `<div class="row"><button class="btn soft sm" data-act="qshuf" data-ty="les" data-s="${s}">${icon("spark")}Shuffle</button></div>`;
+  let h = chips(
+    (S.subjects.length > 1
+      ? chipSel(
+          "qsub",
+          "s",
+          "Subject",
+          S.subjects.map((x) => [x, SUBJ[x]]),
+          s,
+        )
+      : "") +
+      `<button class="chip chipend" data-act="qshuf" data-ty="les" data-s="${s}">${icon("spark")}Shuffle</button>`,
+  );
+  // the next lesson as a big picture, the rest as rows; ⠿ is dragged, or tapped for buttons that do the same
+  const when = (x) => {
+      const d = first[x.u.k];
+      return d ? (d === today ? "Today" : "Starts " + fmt(d)) : "Later";
+    },
+    row = (x, i) => {
+      const n = sessionsFor(x.u),
+        mv = (d, on, name) =>
+          `<button class="btn soft sm" data-act="qmv" data-ty="les" data-s="${s}" data-r="${esc(x.ref)}" data-d="${d}" ${on ? "" : "disabled"}>${name}</button>`;
+      return `<div class="qrow2${i ? "" : " qfirst"}${x.ref === ui.flash ? " flash" : ""}" data-r="${esc(x.ref)}">${
+        i
+          ? `<button class="plain qtitle" ${x.open}><img class="qpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><span><b>${esc(x.title)}</b><span class="xs muted">${when(x)} · ${n} day${n > 1 ? "s" : ""}</span></span></button>`
+          : bigCard(x.u, `${when(x)} · ${SUBJ[s]}`)
+      }<button class="plain dh" data-act="qmove" data-r="${esc(x.ref)}" aria-expanded="${ui.qmove === x.ref}" aria-label="Move: ${esc(x.title)}">⠿</button>${
+        ui.qmove === x.ref
+          ? `<div class="row qacts">${mv(-1, i > 0, "Up")}${mv(1, i < L.length - 1, "Down")}${x.rm ? `<button class="btn soft sm" data-act="qx" data-ty="les" data-s="${s}" data-r="${esc(x.ref)}">Take out</button>` : ""}</div>`
+          : ""
+      }</div>`;
+    };
   h += L.length
-    ? `<div class="qlist" data-ty="les" data-s="${s}">${L.map((x, i) => `<div class="qrow2${x.ref === ui.flash ? " flash" : ""}" data-r="${esc(x.ref)}"><span class="qn">${i + 1}</span><button class="plain qtitle" ${x.open}><b>${esc(x.title)}</b><br><span class="xs muted">${esc(x.sub)}</span></button><div class="qfoot"><span class="chip qwhen">${x.when ? (x.when === today ? "Starts today" : "Starts " + fmt(x.when)) : "Later"}</span><span class="row qacts"><span class="dh" aria-hidden="true">⠿</span>${mv(x, -1, i > 0, "Move up", "▲")}${mv(x, 1, i < L.length - 1, "Move down", "▼")}${x.rm ? `<button class="iconbtn qb" data-act="qx" data-ty="les" data-s="${s}" data-r="${esc(x.ref)}" aria-label="Take out">${icon("close")}</button>` : ""}</span></div></div>`).join("")}</div>`
+    ? `<div class="qlist" data-ty="les" data-s="${s}">${L.map(row).join("")}</div>`
     : `<p class="note">No chapters waiting.</p>`;
   const all = plannedUnits(s).filter((u) => rank[statusOf(u.k)] < 2).length;
   if (all > 12)
@@ -981,10 +1023,6 @@ function initDrag() {
     if (after !== D.row.nextElementSibling || (!after && D.row !== D.list.lastElementChild)) {
       D.list.insertBefore(D.row, after || null);
       D.moved = true;
-      [...D.list.children].forEach((r, i) => {
-        const n = r.querySelector(".qn");
-        if (n) n.textContent = i + 1;
-      });
     }
     if (e.clientY < 90) scrollBy(0, -14);
     else if (e.clientY > innerHeight - 130) scrollBy(0, 14);
@@ -1695,7 +1733,7 @@ function viewPlanner() {
   if (k === "refresh")
     return (
       head +
-      `<section class="sec"><div class="sech"><h3>Today's refresher</h3></div>${rfsetBody()}</section>` +
+      `<section class="sec">${lessonChips()}<div class="sech"><h3>Today's refresher</h3></div>${rfsetBody()}</section>` +
       fxPractiseAll() +
       `<section class="sec">${quizBtn}</section>`
     );
@@ -2303,6 +2341,16 @@ Object.assign(ACT, {
   wfguide(b, e, a, k) {
     sfx("flip");
     openSheet({ mode: "wfguide" });
+  },
+  qf(b) {
+    ui.qf = b.dataset.s;
+    sfx("tap");
+    render();
+  },
+  qmove(b) {
+    ui.qmove = ui.qmove === b.dataset.r ? null : b.dataset.r;
+    sfx("tap");
+    render();
   },
   tqt(b, e, a, k) {
     ui.tq = b.dataset.t;

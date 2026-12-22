@@ -1254,8 +1254,7 @@ function fxClock(u) {
 }
 const fxMin = (s) => (s < 60 ? (s ? "under a minute" : "not started") : Math.round(s / 60) + " min");
 function fxSecState(u, s) {
-  const F = fxSt();
-  return F.done[u.id]?.["sec:" + s.id] ? "done" : F.time[u.id]?.[s.id] ? "started" : "";
+  return tutDone(u.id, s) ? "done" : fxSt().time[u.id]?.[s.id] ? "started" : "";
 }
 // Tara, the little notebook star with a third eye, who keeps the family company on a unit's page
 const fxStar = () =>
@@ -1285,7 +1284,7 @@ const fxLearnList = (L) =>
 // show every part, only the Required and Recommended ones (what finishes the unit), or only the Optional ones
 const fxTierFilter = (f) =>
   `<div class="seg fxtf" role="group" aria-label="Which parts to show">${[
-    ["main", "Main flow"],
+    ["main", "The path"],
     ["opt", "Optional"],
     ["all", "All parts"],
   ]
@@ -1322,7 +1321,6 @@ const FXSTAGE = {
   games: "Play",
   quiz: "Test",
 };
-const FXSTAGEKC = { Do: "activities", Think: "think", Learn: "idea", Play: "games", Test: "quiz" };
 // the parts of a unit's Main flow (Required and Recommended, plus the story, and an Optional experiment, activity and game when
 // the unit has no other of that kind) or Optional tab (everything else), in the order they are taught there (indexes into the
 // unit's parts)
@@ -1345,16 +1343,8 @@ const fxTabOrder = (u, SL, f) => {
         .filter((i) => !main.includes(i))
         .sort((a, b) => fxRank(SL[a]) - fxRank(SL[b]));
 };
-// the Main flow as runs of parts that share a stage (Do, Think, Learn, Play, Test), so the list and the strip above it show the same steps
-const fxStageRuns = (SL, parts) =>
-  parts.reduce((runs, s) => {
-    const st = FXSTAGE[s.kind] || "";
-    if (runs.length && runs.at(-1).st === st) runs.at(-1).parts.push(s);
-    else runs.push({ st, parts: [s] });
-    return runs;
-  }, []);
 function fxHowTo() {
-  return `<details class="fxway fxfold"><summary>How to use this unit</summary><ul><li><b>Main flow.</b> Start here. Do these parts in order and you have learned the unit.</li><li><b>Optional.</b> More to explore: activities, games, videos, stories and more. Pick what you enjoy or need.</li></ul></details>`;
+  return `<details class="fxway fxfold"><summary>How to use this unit</summary><ul><li><b>The path.</b> Start here. Do these parts in order and you have learned the unit.</li><li><b>Optional.</b> More to explore: activities, games, videos, stories and more. Pick what you enjoy or need.</li></ul></details>`;
 }
 // a video's thumbnail becomes the YouTube player (unit cards and chapter pages)
 function ytPlay(b) {
@@ -1365,19 +1355,19 @@ function ytPlay(b) {
 function fxVidCard(v, eyebrow) {
   return `<div class="fxtxt"><span class="fxeb">${eyebrow}</span><h2>${esc(v.title)}</h2>${v.youtube ? `<div class="fxvid" data-yt="${esc(v.youtube)}" style="background-image:url('https://i.ytimg.com/vi/${esc(v.youtube)}/hqdefault.jpg')"><button class="fxb" data-fx="play">▶ Play here</button></div><a class="fxsm" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${esc(v.youtube)}">Open on YouTube</a>` : `<a class="fxb" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(v.title + " " + v.channel)}">Find it on YouTube</a>`}<p class="fxsm">${esc(v.why)}</p></div>`;
 }
-// the Main flow: the strip of stages, then each stage's parts under its name
-function fxMainFlow(parts, part) {
-  const runs = fxStageRuns(null, parts),
-    kc = (st) => FXKC[FXSTAGEKC[st]][2];
-  return `<section class="fxgroup"><h2>Main flow<span>${parts.length} parts</span></h2><ol class="fxstages" aria-label="The order of the Main flow">${runs
-    .filter((r) => r.st)
-    .map((r) => `<li style="--kc:${kc(r.st)}"><b>${r.st}</b></li>`)
-    .join("")}</ol>${runs
-    .map(
-      (r) =>
-        `${r.st ? `<h3 class="fxstage" style="--kc:${kc(r.st)}">${r.st}</h3>` : ""}<ol class="fxparts">${r.parts.map(part).join("")}</ol>`,
-    )
-    .join("")}</section>`;
+/* How many minutes to go on with this unit today: what is left of the subject's daily time (Plan settings, fxCap) after
+   everything done in the subject today, or what is left of the unit's Main flow, whichever is less. To the nearest 5 */
+function fxTodayMins(u, main) {
+  const F = fxSt(),
+    sj = u.id.split(".")[0],
+    spent = Object.keys(F.day)
+      .filter((id) => id.startsWith(sj + "."))
+      .reduce((n, id) => n + (F.day[id][today] || 0) / 60, 0),
+    left = main.reduce(
+      (n, s) => n + (fxSecState(u, s) === "done" ? 0 : Math.max(1, s.mins - (F.time[u.id]?.[s.id] || 0) / 60)),
+      0,
+    );
+  return Math.max(0, Math.round(Math.min(fxCap({ subj: sj }) - spent, left) / 5) * 5);
 }
 function fxDraw(open, cards) {
   const u = FXU,
@@ -1388,12 +1378,16 @@ function fxDraw(open, cards) {
     T = F.time[u.id] || {},
     done = SL.filter((s) => fxSecState(u, s) === "done").length,
     pos = F.pos[u.id],
-    cont = pos && typeof pos === "object" ? pos.s : -1,
     spent = Object.values(T).reduce((a, b) => a + b, 0),
     cls = +u.id.slice(-1),
     TR = fxTiers(u, SL),
     main = fxTabOrder(u, SL, "main"),
-    mainMin = main.reduce((a, i) => a + SL[i].mins, 0),
+    mainL = main.map((i) => SL[i]),
+    todayMin = fxTodayMins(u, mainL),
+    // the parts that fit in today's time, in order
+    todayL = mainL
+      .filter((s) => fxSecState(u, s) !== "done")
+      .filter((s, i, L) => L.slice(0, i).reduce((n, x) => n + x.mins, 0) < todayMin),
     F0 = ui.fxF || "main",
     side = F0 === "all" ? SL.filter((s) => s.id !== "explanations_more") : fxTabOrder(u, SL, F0).map((i) => SL[i]), // All parts shows every core idea in one part
     shown = (s) => side.includes(s),
@@ -1406,34 +1400,48 @@ function fxDraw(open, cards) {
       ),
     ],
     meta = (s) => `${s.mins} min${T[s.id] ? ` · ${fxMin(T[s.id])} spent` : ""}`;
-  const part = (s) => {
+  const asked = firstSentence(u.summary.text),
+    ask = asked.endsWith("?") ? asked : "",
+    mainDone = mainL.filter((s) => fxSecState(u, s) === "done").length,
+    over = rank[fxUnitSt("unit|" + u.id)] >= 2,
+    // the big button: back to the place they left, else the first part of the path not done
+    at = pos && typeof pos === "object" && SL[pos.s] ? pos : { s: Math.max(0, SL.indexOf(todayL[0] || mainL[0])) },
+    go = `<button class="btn big fxstart" data-fx="sec" data-s="${at.s}" data-c="${at.c || 0}">${over ? "Look at it again" : done || spent ? "Continue" : "Start"}${todayMin && !over ? ` · ${todayMin} min today` : ""}</button>`;
+  // n is the part's place in the path; without it (Optional, All parts) the row shows its kind and how much it matters
+  const part = (s, n) => {
     const i = SL.indexOf(s),
       st = fxSecState(u, s),
       [, , kc, ki] = fxKC(s.kind),
-      head = `<span class="fxpe">${icon(st === "done" ? "check" : ki)}</span><span class="fxpt"><b>${esc(s.title)}</b><span class="fxmeta"><i class="fxtier" data-t="${TR[s.id]}">${FXTIER[TR[s.id]]}</i> ${meta(s)}</span></span>${icon("next")}`;
+      head = `<span class="fxpe">${st === "done" ? icon("check") : n || icon(ki)}</span><span class="fxpt"><b>${esc(s.title)}</b><span class="fxmeta">${n ? (FXSTAGE[s.kind] ? FXSTAGE[s.kind] + " · " : "") : `<i class="fxtier" data-t="${TR[s.id]}">${FXTIER[TR[s.id]]}</i> `}${meta(s)}${n && todayL.includes(s) ? " · today" : ""}</span></span>${icon("next")}`;
     return i === open
       ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button>${likeBtn("unit|" + u.id, u.title, "fxpheart", 'data-fx="like"')}<div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
-      : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${doneBtn(!!fxSt().done[u.id]?.["man:" + s.id], `data-fx="did" data-id="${esc(s.id)}"${st !== "done" && (T[s.id] || 0) < FXSTAY ? ' disabled title="Open it and stay a minute to mark it done"' : ""}`)}</li>`;
+      : `<li class="fxpart ${st}${n && s === todayL[0] ? " upnext" : ""}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${doneBtn(!!fxSt().done[u.id]?.["man:" + s.id], `data-fx="did" data-id="${esc(s.id)}"${st !== "done" && (T[s.id] || 0) < FXSTAY ? ' disabled title="Open it and stay a minute to mark it done"' : ""}`)}</li>`;
   };
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
-    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
-    <div class="fxtiles"><span><b>${mainMin}</b>min to do</span><span><b>${main.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
-    <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo()}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
-    <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
-    ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
-    <p class="fxsm fxtutor"><button class="link" data-fx="tutor">Have IAm teach it to me</button></p>
+    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>
+    ${go}</div></header>
+    <div class="fxcols"><div class="fxcol"><div class="fxask"><div>${ask ? `<h2>${esc(ask)}</h2>` : ""}<p class="fxsum">${esc(u.summary.text.slice(ask.length).trim())}</p><button class="link sm" data-fx="sum">Read all</button></div>${fxStar()}</div>${fxBuildsOn(u)}
+    ${done || spent ? `<div class="fxbar"><i style="width:${(100 * mainDone) / mainL.length}%"></i></div><p class="fxsm">${mainDone} of ${mainL.length} parts of the path done${spent ? ` · ${fxMin(spent)} spent` : ""}. ${fxScore(u)}</p>` : ""}
+    ${over ? `<p class="fxsm">✓ This unit counts as done and comes back in the refresher.</p>` : ""}
     <div class="fxjump">${(F0 === "main" ? [] : groups).map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
     ${fxTierFilter(F0)}
-    ${F0 === "main" ? fxMainFlow(side, part) : ""}${(F0 === "main" ? [] : groups)
+    ${F0 === "main" ? `<section class="fxgroup"><h2>The path<span>${mainL.length} parts</span></h2><ol class="fxparts fxpath">${mainL.map((s, i) => part(s, i + 1)).join("")}</ol></section>` : ""}${(F0 ===
+    "main"
+      ? []
+      : groups
+    )
       .map((g) => {
         const L = SL.filter((s) => fxGroup(s.kind) === g && shown(s)).sort((a, b) => fxRank(a) - fxRank(b)),
           n = L.filter((s) => fxSecState(u, s) === "done").length;
         return !L.length
           ? ""
-          : `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map(part).join("")}</ol></section>`;
+          : `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map((s) => part(s)).join("")}</ol></section>`;
       })
-      .join("")}${fxUnitLinks(u)}${fxAlso(u)}</div>
+      .join("")}
+    <p class="fxsm fxtutor"><button class="link" data-fx="tutor">Have IAm teach it to me</button></p>
+    ${lensCard(u)}${fxLearn(u)}${fxHowTo()}${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}
+    <p class="fxsm"><button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>${fxUnitLinks(u)}${fxAlso(u)}</div>
     <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${side
       .map((s, n) => {
         const i = SL.indexOf(s);
@@ -1543,7 +1551,7 @@ function fxShowSection(si, ci) {
       nx >= 0
         ? `<div class="fxnext"><p class="fxsm">Next: ${esc(SL[nx].title)}</p><button class="btn big fxstart" data-fx="sec" data-s="${nx}">${icon("next")}Next part</button></div>`
         : f === "main" && fxTabOrder(u, SL, "opt").length
-          ? `<div class="fxnext"><p class="fxsm">That is the end of the main flow. What comes next is optional: more core ideas and extra parts, for when there is time and interest.</p><button class="btn big fxstart" data-fx="deeper">${icon("next")}Optional: go deeper</button></div>`
+          ? `<div class="fxnext"><p class="fxsm">That is the end of the path. What comes next is optional: more core ideas and extra parts, for when there is time and interest.</p><button class="btn big fxstart" data-fx="deeper">${icon("next")}Optional: go deeper</button></div>`
           : `<button class="btn big fxstart" data-fx="map">${icon("check")}Back to the unit</button>`,
     );
   FXOBS = [reading];
@@ -2150,6 +2158,22 @@ const lessonPic = (u) => {
   const id = u.board === "unit" ? u.c?.unit : u.c?.units?.[0]?.id;
   return id ? unitPic(id) : subjPic(u.subj);
 };
+// a lesson's picture filling its frame, with the credit it must carry in the corner
+const coverPic = (u) => {
+  const cr = DATA.units?.[u.board === "unit" ? u.c?.unit : u.c?.units?.[0]?.id]?.cr;
+  return `<span class="coverpic"><img src="${esc(lessonPic(u))}" alt="" loading="lazy">${cr ? `<span class="fxcredit">${esc(cr)}</span>` : ""}</span>`;
+};
+// how far through a lesson: the day it is on, how many days it takes, and the share of it done
+function lessonFar(u) {
+  const n = sessionsFor(u),
+    past = u.board === "unit" ? fxLogged(u.c.unit) : done(u.k);
+  return { day: Math.min(past + 1, n), n, share: u.board === "unit" ? fxCover(u) : Math.min(1, past / n) };
+}
+// one lesson as a big picture card: what to do next, on Plan and in the Library
+function bigCard(u, eye) {
+  const f = lessonFar(u);
+  return `<button class="plain bigcard" data-act="chapter" data-k="${esc(u.k)}">${coverPic(u)}<span class="bigin"><span class="bigeye">${esc(eye)}</span><b>${esc(chT(u))}</b><span class="fxbar"><i style="width:${Math.round(100 * f.share)}%"></i></span><span class="xs muted">${statusOf(u.k) === "learning" ? `Day ${f.day} of ${f.n}` : `${f.n} day${f.n > 1 ? "s" : ""}`}</span></span></button>`;
+}
 const firstSentence = (t) => String(t || "").split(/(?<=[.?!])\s/)[0];
 // one card for a unit or lesson in the Library: its picture, title and first line, its board chapter as a small tag,
 // a line of short facts (html), a button on the side (side) and a line under it (foot); `like` is the key its heart is for

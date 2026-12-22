@@ -34,32 +34,39 @@ const { chromium } = require("playwright");
   await p.waitForTimeout(200);
   if (await p.$('[data-act="dkv"][data-v="subject"], [data-act="dka"]'))
     bad.push("a subject view or area filter is back");
-  const heads = () =>
-    p.evaluate(() => [...document.querySelectorAll(".dkgh")].map((x) => x.querySelector("b").textContent));
-  const areas = await heads();
+  const tiles = () =>
+      p.evaluate(() => [...document.querySelectorAll('[data-act="btopic"] b')].map((x) => x.textContent)),
+    tap = async (sel) => {
+      await p.evaluate((sel) => document.querySelector(sel).click(), sel);
+      await p.waitForTimeout(200);
+    };
+  const few = await tiles();
+  if (few.length !== 8) bad.push("eight topics should show first, got " + few.length);
+  if (await p.$(".fxucard")) bad.push("units show before any topic is opened");
+  await tap('[data-act="btall"]');
+  const heads = await p.evaluate(() =>
+    [...document.querySelectorAll(".libpanel ~ * .fxsh, .fxsh")].map((x) => x.textContent),
+  );
   for (const a of ["Biology", "Chemistry", "Physics", "Environmental science"])
-    if (!areas.includes(a)) bad.push("no group for " + a);
-  if (await p.$(".fxucard")) bad.push("units show before any group is opened");
-  const y0 = await p.evaluate(() => (window.scrollTo(0, 300), scrollY));
-  for (const a of areas) {
-    await p.evaluate(
-      (a) => [...document.querySelectorAll(".dkgh")].find((x) => x.querySelector("b").textContent === a).click(),
-      a,
+    if (!heads.includes(a)) bad.push("no heading for " + a);
+  const all = await tiles(),
+    want = await p.evaluate(
+      () =>
+        DATA.ladder.sci.filter((t) =>
+          t.levels.some(([l, us]) => +l === S.levels.sci && us.some(([id]) => DATA.units[id])),
+        ).length,
     );
-    await p.waitForTimeout(120);
-  }
-  if ((await p.evaluate(() => scrollY)) !== y0) bad.push("opening a group moved the page");
-  const tops = await p.evaluate(() => document.querySelectorAll(".dkt .dkgh").length);
-  if (!tops) bad.push("no topic groups inside the areas");
-  await p.evaluate(() => document.querySelector(".dkt .dkgh").click());
-  await p.waitForTimeout(150);
+  if (all.length !== want) bad.push(`Show all: ${all.length} topics of ${want}`);
+  await tap('[data-act="btopic"][data-t="Animals"]');
   if (!(await p.$(".fxucard"))) bad.push("opening a topic shows no units");
-  await p.evaluate(() => document.querySelector(".dkt .dkgh").click());
-  await p.waitForTimeout(150);
+  await tap('[data-act="btopic"][data-t=""]');
   if (await p.$(".fxucard")) bad.push("a topic does not close");
-  await p.evaluate(() => document.querySelector('[data-act="bl"][data-l="3"]').click());
+  await tap('[data-act="btopic"][data-t="Animals"]');
+  await p.click("#backTop");
   await p.waitForTimeout(200);
-  if ((await heads()).length < 4) bad.push("Level 3: groups missing");
+  if (await p.$(".fxucard")) bad.push("Back does not close a topic");
+  await tap('[data-act="bl"][data-l="3"]');
+  if ((await tiles()).length < 40) bad.push("Level 3: topics missing");
   if (errs.length) bad.push("page errors: " + errs.join("; "));
   console.log(bad.join("\n"));
   console.log(

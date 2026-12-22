@@ -148,48 +148,47 @@ const SCI_AREAS = [
   ],
   ["Earth and space", ["Planet Earth", "Sun, Moon, stars and planets", "Day, night, seasons and rhythms of nature"]],
 ];
-// one group that opens and closes (a subject area, or a topic inside it): its name and count, and what it holds only while open
-const dkGroup = (key, name, n, inner, cls = "") => {
-  const on = !!ui.dkopen?.[key];
-  return `<div class="dkgrp ${cls}"><button class="dkgh" data-act="dkg" data-g="${esc(key)}" aria-expanded="${on}">${icon("next")}<b>${esc(name)}</b><span class="sm muted">${n}</span></button>${on ? `<div class="dkgb">${inner}</div>` : ""}</div>`;
-};
-// every unit of a subject, one level at a time: pick a level, see its units by strand; any open unit can be added to the
-// plan alongside the class plan, and a count says how many more are coming
+// the area a topic belongs to: for science one of the areas above, else the strand its subject's ladder gives it
+const areaOf = (sj, topic) =>
+  (sj === "sci" && SCI_AREAS.find(([, names]) => names.includes(topic))?.[0]) ||
+  (DATA.ladder?.[sj] || []).find((t) => t.name === topic)?.strand;
+const TOPICS_FIRST = 8;
+// every unit of a subject, one level at a time: its topics as picture tiles, a few from every area first, then all of them
+// under their areas; a tile opens to its units. Any open unit can be added to the plan alongside the class plan
 function fxTopicLadder(sj) {
   const T = DATA.ladder?.[sj] || [];
   if (!T.length) return { ctl: "", sum: [], count: "", body: "" };
   const lvs = [...new Set(T.flatMap((t) => t.levels.map(([l]) => +l)))].sort((a, b) => a - b),
     lv = lvs.includes(ui.bl) ? ui.bl : lvs.includes(S.levels?.[sj]) ? S.levels[sj] : lvs[Math.min(2, lvs.length - 1)],
-    at = (t) => t.levels.find(([l]) => +l === lv)?.[1] || [],
-    all = T.flatMap(at),
-    have = all.filter(([id]) => DATA.units?.[id]),
-    // units already begun come first, the most finished on top; the rest keep the order of the topic ladder
-    parts = (id) => fxStates(id).filter((x) => x === "done").length,
-    begun = have
-      .filter(([id]) => fxStates(id).some((x) => x !== "none"))
-      .map((x, i) => [x, parts(x[0]), i])
-      .sort((a, b) => b[1] - a[1] || a[2] - b[2])
-      .map(([x]) => x),
-    areaOf = (t) => (sj === "sci" && SCI_AREAS.find(([, names]) => names.includes(t.name))?.[0]) || t.strand,
-    topics = T.map((t) => [t, at(t).filter(([id]) => DATA.units?.[id] && !begun.some(([b]) => b === id))]).filter(
-      ([, L]) => L.length,
-    ),
+    all = T.flatMap((t) => t.levels.find(([l]) => +l === lv)?.[1] || []),
+    topics = T.map((t) => ({
+      name: t.name,
+      area: areaOf(sj, t.name),
+      units: (t.levels.find(([l]) => +l === lv)?.[1] || []).map(([id]) => DATA.units?.[id]).filter(Boolean),
+    })).filter((t) => t.units.length),
+    have = topics.flatMap((t) => t.units),
+    // units already begun, the most finished on top
+    parts = (x) => fxStates(x.id).filter((z) => z === "done").length,
+    begun = have.filter((x) => fxStates(x.id).some((z) => z !== "none")).sort((a, b) => parts(b) - parts(a)),
     order = (a) => (SCI_AREAS.findIndex(([n]) => n === a) + 99) % 99,
-    areas = [...new Set(topics.map(([t]) => areaOf(t)))].sort((a, b) => order(a) - order(b));
-  const body = `<p class="xs muted">Level ${lv} is about Class ${DATA.levels?.[lv]?.cls || lv}. Add any unit to your plan, alongside your class plan.${["combined", "none"].includes(S.board) ? "" : " Units with a 🔒 open on the DeepKids track."}</p>
-   <section class="fxnew">${begun.length ? `<h3 class="fxsh">Started</h3>${fxUnitBtns(begun.map(([id]) => DATA.units[id]))}` : ""}<div class="dkgrps">${areas
-     .map((a) => {
-       const here = topics.filter(([t]) => areaOf(t) === a);
-       return dkGroup(
-         a,
-         a,
-         here.reduce((n, [, L]) => n + L.length, 0),
-         `<section class="fxnew">${here.map(([t, L]) => dkGroup(a + "|" + t.name, t.name, L.length, `<section class="fxnew">${fxUnitBtns(L.map(([id]) => DATA.units[id]))}</section>`, "dkt")).join("")}</section>`,
-       );
-     })
-     .join(
-       "",
-     )}</div>${all.length > have.length ? `<p class="sm muted">${all.length - have.length} more units are coming at Level ${lv}.</p>` : ""}${fxSongBtns()}</section>`;
+    areas = [...new Set(topics.map((t) => t.area))].sort((a, b) => order(a) - order(b)),
+    inArea = (a) => topics.filter((t) => t.area === a),
+    // the first few: the first topic of every area, then the second of each, and so on
+    few = [...topics].sort((a, b) => inArea(a.area).indexOf(a) - inArea(b.area).indexOf(b)).slice(0, TOPICS_FIRST),
+    tile = (t) => {
+      const x = t.units.find((y) => y.pic) || t.units[0];
+      return `<button class="plain topict" data-act="btopic" data-t="${esc(t.name)}"><img src="${esc(unitPic(x.id))}" alt="" loading="lazy"><span><b>${esc(t.name)}</b><small>${t.units.length} unit${t.units.length > 1 ? "s" : ""}</small>${x.cr ? `<small>${esc(x.cr)}</small>` : ""}</span></button>`;
+    },
+    tiles = (L) => `<div class="topicgrid">${L.map(tile).join("")}</div>`,
+    now = topics.find((t) => t.name === ui.btopic),
+    body = now
+      ? `<div class="row"><button class="btn soft sm" data-act="btopic" data-t="">${icon("back")}All topics</button></div><section class="fxnew"><h3 class="fxsh">${esc(now.name)}</h3>${fxUnitBtns(now.units)}</section>`
+      : `${ui.btall ? areas.map((a) => `<h3 class="fxsh">${esc(a)}</h3>${tiles(inArea(a))}`).join("") : tiles(few)}${
+          topics.length > TOPICS_FIRST
+            ? `<button class="btn soft sm self-start" data-act="btall">${ui.btall ? "Show fewer" : `Show all ${topics.length} topics`}</button>`
+            : ""
+        }<p class="xs muted">Level ${lv} is about Class ${DATA.levels?.[lv]?.cls || lv}. Add any unit to your plan, alongside your class plan.${["combined", "none"].includes(S.board) ? "" : " Units with a 🔒 open on the DeepKids track."}${all.length > have.length ? ` ${all.length - have.length} more are coming at this level.` : ""}</p>
+         <section class="fxnew">${begun.length ? `<h3 class="fxsh">Started</h3>${fxUnitBtns(begun)}` : ""}${fxSongBtns()}</section>`;
   return {
     ctl:
       dkViewPick(sj) +
@@ -272,36 +271,49 @@ function curatedFor(u) {
 }
 const storyHtml = (st) =>
   `<article class="story"><h2>${esc(st.title)}</h2>${st.text.map((p, i) => `<p${i ? "" : ' class="first"'}>${esc(p)}</p>`).join("")}<div class="storyask"><b>Talk about it</b><ol>${st.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div></article>`;
+// the Library's sections, in the order of the chips under the search box
 const LIBT = [
   ["topics", "Lessons"],
-  ["read", "Read online"],
-  ["suggest", "Worth buying"],
-  ["watch", "Watch"],
   ["games", "Games"],
-  ["science", "Curated resources"],
-  ["research", "Research papers"],
-  ["have", "Books, games & items"],
+  ["research", "Papers"],
+  ["have", "HomeShelf"],
   ["mine", "Notes"],
+  ["suggest", "Books to buy"],
+  ["read", "Read online"],
+  ["watch", "Watch"],
+  ["science", "Curated"],
   ["lens", "Lens"],
   ["why", "Why questions"],
   ["liked", "Liked"],
   ["disliked", "Disliked"],
 ];
-// The Library shows four tabs; the small switch under a tab moves between its sections.
-const LIBTABS = [
-  [
-    "Knowledge Base",
-    ["topics", "games", "research", "lens", "why", "liked", "disliked"],
-    "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted or turned down",
-  ],
-  [
-    "HomeShelf",
-    ["have", "mine"],
-    "What you have at home, matched to your lessons, and your own notes and study material",
-  ],
-  ["Curated", ["watch", "science"], "Videos and free activities we have picked from around the world"],
-  ["Book Recommendations", ["suggest", "read"], "Books, games and kits worth buying, and free books to read online"],
-];
+// the unit worked on last and not finished, on any track; else the lesson the plan has going
+function carryOnLesson() {
+  const D = fxSt().day,
+    last = (id) => Object.keys(D[id]).sort().at(-1) || "",
+    id = Object.keys(D)
+      .filter((x) => DATA.units?.[x] && statusOf("unit|" + x) === "learning")
+      .sort((a, b) => last(b).localeCompare(last(a)))[0];
+  return id ? unitBy("unit|" + id) : lessonsGoing()[0]?.u;
+}
+// units for one thing the child likes, a different one each day
+function becauseLikes() {
+  const no = new Set(uxNo()),
+    L = intSt()
+      .map((x) => ({ t: x.t, ids: ixUnits(x.t).filter((id) => !no.has(id) && uwState(id) === "none") }))
+      .filter((x) => x.ids.length > 1),
+    x = L[dayNo % (L.length || 1)];
+  return x
+    ? `<section class="sec"><h2>Because ${esc(S.child || "your child")} likes ${esc(x.t)}</h2><div class="hs">${x.ids
+        .slice(0, 8)
+        .map((id) => unitBy("unit|" + id))
+        .map(
+          (u) =>
+            `<button class="plain likecard" data-act="chapter" data-k="${esc(u.k)}">${coverPic(u)}<b>${esc(u.title)}</b></button>`,
+        )
+        .join("")}</div></section>`
+    : "";
+}
 function resChapters(r) {
   const ks = new Set([...(r.chapters || []), ...r.concepts.flatMap((c) => RCON[c]?.chapters || [])]);
   return [...ks]
@@ -1158,12 +1170,10 @@ function topicsTab() {
       .slice()
       .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
       .slice(0, 8);
-  let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">${findIsClear(q, "tq") ? "Clear" : "Search"}</button></div>
-    <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
-  if (q) {
-    h += matchPanel(q) + `</section>`;
-    return h;
-  }
+  if (q)
+    return `<section class="sec"><p class="xs muted">${hits.length} found in the syllabuses and DeepKids topics.</p>${matchPanel(q)}</section>`;
+  const going = !ui.btopic && carryOnLesson(); // an opened topic has the screen to itself
+  let h = `${going ? `<section class="sec"><h2>Carry on</h2>${bigCard(going, SUBJ[going.subj])}</section>` : ""}${ui.btopic ? "" : becauseLikes()}<section class="sec">`;
   const track = ui.btrack || (onDkTrack() ? "dk" : "board"),
     trackSeg = `<div class="pick t"><span class="pickl">Track</span><div class="seg">${[
       ["dk", "DeepKids track"],
@@ -1173,7 +1183,7 @@ function topicsTab() {
       .join("")}</div></div>`,
     // one bar says what is being shown; the filter icon opens every choice in one panel
     browse = (c) =>
-      `<div class="libwide"><div class="sech"><h3 class="heading">Browse the syllabus</h3></div><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div>${c.body}</div>`;
+      `<div class="libwide"><h2>${track === "dk" ? "Browse by topic" : "Browse the books"}</h2><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div>${c.body}</div>`;
   if (track === "dk") {
     h += browse(dkTrackBrowse());
     if (gen.length)
@@ -1472,7 +1482,8 @@ function viewNewUnits() {
 function viewLibrary() {
   const t = ui.lt || "topics",
     inv = S.inv || [];
-  let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
+  let h = `<section class="sec pagetop"><h1>Library</h1><div class="row nowrap libfind"><input class="inp" id="tq" placeholder="Search any topic" value="${esc(ui.libq || "")}" maxlength="80"><button class="btn sm" data-act="tfind">${findIsClear(ui.libq || "", "tq") ? "Clear" : "Search"}</button></div>
+   <div class="chipseg">${LIBT.map(([k, n]) => `<button class="chip" aria-pressed="${t === k}" data-act="lt" data-t="${k}">${n}</button>`).join("")}</div></section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
   if (t === "disliked") h += dislikedTab();
@@ -1587,6 +1598,7 @@ Object.assign(ACT, {
   tfind(b, e, a, k) {
     if (findIsClear(ui.libq, "tq")) return clearFind("libq", "tq");
     ui.libq = document.getElementById("tq")?.value || "";
+    ui.lt = "topics";
     sfx("tap");
     render();
     noteGap(ui.libq);
@@ -1649,8 +1661,14 @@ Object.assign(ACT, {
     sfx("tap");
     render();
   },
-  dkg(b) {
-    ui.dkopen = { ...ui.dkopen, [b.dataset.g]: !ui.dkopen?.[b.dataset.g] };
+  btall() {
+    ui.btall = !ui.btall;
+    sfx("tap");
+    render();
+  },
+  btopic(b) {
+    navPush();
+    ui.btopic = b.dataset.t;
     sfx("tap");
     render();
   },

@@ -114,6 +114,8 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
         (b) => b.getBoundingClientRect().right <= r.right + 1 && b.scrollWidth <= b.clientWidth + 1,
       );
     }
+    tab = "journey";
+    render();
     const m = document.querySelector(".segmain");
     if (m) {
       const r = m.getBoundingClientRect();
@@ -155,7 +157,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   await p.evaluate((id) => fxOpen(id), "sci.materials.magnetic-materials.L3");
   await p.waitForTimeout(900);
   const low = await p.evaluate(() => {
-    const row = [...document.querySelectorAll("#fxDlg .fxpart")][12];
+    const row = [...document.querySelectorAll("#fxDlg .fxpart")].at(-1);
     row.scrollIntoView({ block: "end" });
     (row.querySelector("[data-fx=sec]") || row.querySelector("summary") || row).click();
     return true;

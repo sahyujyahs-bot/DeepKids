@@ -39,6 +39,9 @@ const { chromium } = require("playwright");
   });
   await p.click('#nav button:has-text("Progress")');
   await p.waitForTimeout(400);
+  const menu = await p.evaluate(() => [...document.querySelectorAll(".menurow b")].map((x) => x.textContent.trim()));
+  await p.click('[data-act="seg"][data-v="school"]');
+  await p.waitForTimeout(300);
   const read = () =>
     p.evaluate(() => {
       const rows = [...document.querySelectorAll(".ontrack .trow2")].map((r) => {
@@ -57,7 +60,6 @@ const { chromium } = require("playwright");
       return {
         rows,
         plan,
-        menu: [...document.querySelectorAll(".menurow b")].map((x) => x.textContent.trim()),
         yearGone: document.querySelector(".ys-top b")?.textContent,
       };
     });
@@ -84,8 +86,8 @@ const { chromium } = require("playwright");
   );
   check(
     "no second 'Syllabus progress' row for one board",
-    !a.menu.some((t) => /Syllabus progress/.test(t)),
-    a.menu.join(" | "),
+    !menu.some((t) => /Syllabus progress/.test(t)),
+    menu.join(" | "),
   );
   // finish one lesson that is not a DeepKids unit: its subject's Done count goes up by one (the DeepKids track delivers only
   // DeepKids units, so there is none to finish there)

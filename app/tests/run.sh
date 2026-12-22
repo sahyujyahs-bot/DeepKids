@@ -29,6 +29,7 @@ node "$ROOT/app/tests/accounts.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/twodevices.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/synced.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/othertrack.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/newlooks.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/seg.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/refresher.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/quizdone.js" http://127.0.0.1:8777/app.html

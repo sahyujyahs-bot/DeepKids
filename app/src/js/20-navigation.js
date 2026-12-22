@@ -26,44 +26,32 @@ function scrollBack(root, snap) {
 }
 const SEGS = {
   week: [
-    ["days", "Planner", "Tell DeepKids your plans, answer its questions, and see your classes and to-dos."],
-    ["cal", "Calendar", "Your plan by day, week, month or year, and where you add classes, trips and to-dos."],
-    [
-      "next",
-      "Up next",
-      "What comes next: lessons, projects, experiments, activities, worksheets and quizzes from your planned units.",
-    ],
-    ["finish", "To finish", "What your child started, and what is still to try, by kind and subject."],
-    [
-      "shop",
-      "Shopping",
-      "Everything to buy or gather for the lessons ahead: tomorrow, this week, this month or this year.",
-    ],
-    ["refresh", "Refresher", "Past topics your child goes back over, so they stick."],
+    ["days", "Planner"],
+    ["cal", "Calendar"],
+    ["next", "Up next"],
+    ["finish", "To finish"],
+    ["shop", "Shopping"],
+    ["refresh", "Refresher"],
   ],
   tasks: [
-    ["going", "Started", "Started and not finished yet: lessons, worksheets, quizzes, projects and more"],
-    ["new", "Not started", "From lessons you've done: things that weren't started yet"],
-    ["queue", "Queues", "What comes next for each kind. Drag or use the arrows to change the order"],
+    ["going", "Started"],
+    ["new", "Not started"],
+    ["queue", "Queues"],
   ],
   journey: [
-    ["overview", "Overview", "How each subject is going, chapter by chapter"],
-    ["time", "Time", "Hours of learning by day, week or month"],
-    [
-      "life",
-      "Skills and photos",
-      "Classes, skills and learning from life, and photos and files of what your child made",
-    ],
-    ["school", "School", "How it compares with school, the report, the entrance test and a folder to send"],
-    ["history", "History", "Everything finished, by kind and subject, newest first"],
+    ["overview", "Overview"],
+    ["time", "Time"],
+    ["life", "Skills"],
+    ["school", "School"],
+    ["history", "History"],
   ],
 };
-// Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.
+// Plan shows four tabs. Lessons holds three sections, chosen with the first chip under the tabs (lessonChips).
 const PLANTABS = [
-  ["Planner", ["days"], "Tell DeepKids your plans, and see your classes and to-dos"],
-  ["Calendar", ["cal"], "Your month and each day, and where you add things"],
-  ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
-  ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
+  ["Planner", ["days"]],
+  ["Calendar", ["cal"]],
+  ["Lessons", ["next", "finish", "refresh"]],
+  ["Shopping", ["shop"]],
 ];
 const seg = (k) => {
   ui.seg = ui.seg || {};
@@ -73,13 +61,24 @@ const seg = (k) => {
 function segBar(k) {
   const cur = seg(k),
     attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
-  if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
-  return groupTabs(PLANTABS, SEGS.week, cur, attrs);
+  // Plan's tabs hold more than one section each; School is a page of its own, opened from Progress
+  if (k === "week")
+    return pageTabs(
+      PLANTABS.map(([n, vs]) => [vs[0], n]),
+      PLANTABS.find((g) => g[1].includes(cur))[1][0],
+      attrs,
+    );
+  return pageTabs(
+    SEGS[k].filter((x) => x[0] !== "school"),
+    cur === "school" ? "overview" : cur,
+    attrs,
+  );
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
   tab,
   lt: ui.lt,
+  btopic: ui.btopic,
   strm: ui.strm,
   strmOpen: ui.strmOpen,
   pv: ui.pv,
@@ -108,6 +107,7 @@ function navBack() {
   navRestoring = true;
   tab = s.tab;
   ui.lt = s.lt;
+  ui.btopic = s.btopic;
   ui.strm = s.strm;
   ui.strmOpen = s.strmOpen;
   ui.pv = s.pv;
@@ -290,6 +290,7 @@ const sheetViews = () => ({
   more: moreView,
   pl: plView,
   jr: jrView,
+  sky: skyView,
   learn: learnView,
   player: playerView,
   chapter: chapterView,
@@ -543,7 +544,7 @@ function navTrail() {
   if (tab === "today" && ui.tday && ui.tday !== today) T.push({ t: fmt(ui.tday) });
   if (tab === "week") grouped(PLANTABS, SEGS.week, seg("week"), (v) => ((ui.seg = ui.seg || {}).week = v));
   if (tab === "journey") T.push({ t: (SEGS.journey.find((x) => x[0] === seg("journey")) || [])[1] || "" });
-  if (tab === "library" && !isPage()) grouped(LIBTABS, LIBT, ui.lt || "topics", (v) => (ui.lt = v));
+  if (tab === "library" && !isPage()) T.push({ t: LIBT.find((x) => x[0] === (ui.lt || "topics"))[1] });
   if (tab === "stream" && !isPage()) {
     const tr = strmTrail();
     T.length = 0;

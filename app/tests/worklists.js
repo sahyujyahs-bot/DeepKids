@@ -49,7 +49,7 @@ const { chromium } = require("playwright");
     ui.guide = null;
     document.getElementById("guide")?.remove();
   });
-  const kinds = ["proj", "exp", "act", "ws", "qz"];
+  const kinds = ["proj", "exp", "act", "game", "ws", "qz"];
   for (const k of kinds) {
     const r = await p.evaluate((k) => {
       tab = "week";
@@ -59,8 +59,7 @@ const { chromium } = require("playwright");
       render();
       const n = upList(k).length,
         rows = document.querySelectorAll("#main .trow").length,
-        tabN = +[...document.querySelectorAll('[data-act="tqt"]')].find((b) => b.dataset.t === k).querySelector("small")
-          .textContent;
+        tabN = +document.querySelector(`[data-sel="tqt"] option[value="${k}"]`).textContent.split(" · ")[1];
       return { n, rows, tabN };
     }, k);
     check(`Up next ${k}: some are planned (${r.n})`, r.n > 0, "");

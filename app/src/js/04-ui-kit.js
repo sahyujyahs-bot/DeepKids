@@ -251,44 +251,22 @@ function streak() {
 }
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
 const FSVARS = ":root{--fs-small:12px;--fs-body:15px;--fs-head:20px;--fs-title:26px}";
+// A page's own tabs, few and short enough to fit on a phone. `attrs(v)` gives the data-act attributes that open tab v.
+const pageTabs = (L, cur, attrs) =>
+  `<div class="seg segmain">${L.map(([v, n]) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${n}</button>`).join("")}</div>`;
+// a choice as a round chip that opens the phone's own list. L is [value, name]; choosing one runs ACT[act] as if a button
+// carrying data-<key>="value" had been tapped (chipSelChange). `on` paints it dark, as the main choice
+const chipSel = (act, key, label, L, cur, on = "", more = "") =>
+  `<label class="chip chipsel" ${on ? 'aria-pressed="true"' : ""}><select data-sel="${act}" data-key="${key}" ${more} aria-label="${label}">${L.map(([v, n]) => `<option value="${v}" ${v === cur ? "selected" : ""}>${n}</option>`).join("")}</select>${icon("next")}</label>`;
+function chipSelChange(e) {
+  const b = e.target;
+  if (b.dataset?.sel) ACT[b.dataset.sel]({ dataset: { ...b.dataset, [b.dataset.key]: b.value } }, e, b.dataset.sel);
+}
 // a tab strip that scrolls sideways keeps its chosen tab fully in view, in the middle when there is room
-// A page's own tabs: the strip, and below desktop width a drop-down that lists every tab with what it holds.
-// `attrs(v)` gives the data-act attributes that open tab v.
-function pageTabs(L, cur, attrs) {
-  const tabs = (cls, inner) =>
-    L.map(([v, n, d]) => `<button ${cls} aria-pressed="${cur === v}" ${attrs(v)}>${inner(n, d)}</button>`).join("");
-  // a few short tabs all fit on a phone; long names scroll instead of overlapping
-  if (L.length < 5 && L.reduce((n, [, name]) => n + name.length, 0) <= 32)
-    return `<div class="seg segmain fit">${tabs("", (n) => n)}</div>`;
-  const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
-  return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
-}
-// Page tabs in groups: G lists [name, [section keys], what it holds]; L is every section as [key, name].
-// A group with more than one section shows a small switch between them under the tabs.
-function groupTabs(G, L, cur, attrs) {
-  const sec = (v) => L.find((x) => x[0] === v),
-    mine = G.find((g) => g[1].includes(cur))[1];
-  return (
-    pageTabs(
-      G.map(([n, vs, d]) => [vs[0], n, d]),
-      mine[0],
-      attrs,
-    ) +
-    (mine.length > 1
-      ? `<div class="seg">${mine.map((v) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${sec(v)[1]}</button>`).join("")}</div>`
-      : "")
-  );
-}
-// a tap anywhere else closes the open drop-down of page tabs
-function tabMenuClose(e) {
-  document.querySelectorAll(".tabmenu[open]").forEach((m) => {
-    if (!m.contains(e.target)) m.open = false;
-  });
-}
 function segIntoView() {
   // measure every strip first, then move them: moving one before measuring the next would redo the page layout each time
   const moves = [];
-  document.querySelectorAll(".seg").forEach((s) => {
+  document.querySelectorAll(".seg, .chipseg").forEach((s) => {
     const on = s.querySelector('[aria-pressed="true"]');
     if (!on || s.scrollWidth <= s.clientWidth) return;
     const a = s.getBoundingClientRect(),

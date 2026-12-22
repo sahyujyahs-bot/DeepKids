@@ -67,23 +67,23 @@ const { chromium } = require("playwright");
       c = await see("school"),
       t = await see("time"),
       w = await see("life");
-    if (o.tabs.join() !== "Overview,Time,Skills and photos,School,History") bad.push(name + ": the tabs are " + o.tabs);
-    if (!(t.text.includes("studied in all") && t.text.includes("History")))
-      bad.push(name + ": Time should hold the hours and the history");
-    if (!w.text.includes("Add photos, videos and files"))
-      bad.push(name + ": Skills and photos should hold photos and files");
+    if (o.tabs.join() !== "Overview,Time,Skills,History") bad.push(name + ": the tabs are " + o.tabs);
+    if (!t.text.includes("studied in all")) bad.push(name + ": Time should hold the hours");
+    if (!w.text.includes("Add photos, videos and files")) bad.push(name + ": Skills should hold photos and files");
     if (w.text.includes("Learning from life") === un) bad.push(name + ": Skills and life is in the wrong place");
     if (!c.text.includes("Download transcript")) bad.push(name + ": School should hold the school report");
     if (o.text.includes("Lists and settings")) bad.push(name + ": Lists and settings is still in the overview");
-    if (o.text.includes("How we compare with school") === un) bad.push(name + ": the comparison is in the wrong place");
+    if (!o.text.includes("See the comparison") || o.text.includes("of the school year has gone"))
+      bad.push(name + ": the overview should only lead to the school comparison");
+    if (!c.text.includes("of the school year has gone")) bad.push(name + ": School should hold the comparison");
     if (o.text.includes("Beyond the syllabus") === un) bad.push(name + ": Beyond the syllabus is in the wrong place");
-    if (l.rows !== "Child,Parent,Plan settings,App settings,Subscription")
-      bad.push(name + ": the Profile should list its five parts, got " + l.rows);
+    if (l.rows !== "Child,Parent,Plan settings,App settings,Voice,Subscription")
+      bad.push(name + ": the Profile should list its six parts, got " + l.rows);
     // Unschooling shows its started lessons on Today, so Progress lists them only on the other tracks
     if (l.going !== (un ? 0 : 1))
       bad.push(name + ": Progress should list " + (un ? 0 : 1) + " started lesson(s) with Finish, got " + l.going);
     if (c.text.includes("Beyond the syllabus") !== un)
-      bad.push(name + ": School should hold the comparison and Beyond the syllabus for Unschooling only");
+      bad.push(name + ": School should hold Beyond the syllabus for Unschooling only");
     await see("overview");
     if (!un) {
       await p.evaluate("document.querySelector('#main [data-act=startedfold] ~ .col .btn').click()");

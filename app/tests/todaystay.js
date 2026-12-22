@@ -157,6 +157,7 @@ const { chromium } = require("playwright");
   {
     const p = await open({ ...base, unschool: true });
     await p.evaluate("tab = 'library'; ui.lt = 'topics'; render()");
+    await p.evaluate("document.querySelector('[data-act=btopic]').click()");
     const n = await p.evaluate("document.querySelectorAll('.fxucard .likebtn').length");
     if (!n) bad.push("the Library lesson list has no hearts");
     else {

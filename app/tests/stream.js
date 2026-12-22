@@ -58,13 +58,9 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
     picks.length >= 6 && picks.map((x) => x[0]).join() === (await p.evaluate(() => Object.keys(DATA.stream).join())),
   );
   check(
-    "each stream's card has a picture and says what the stream is",
+    "each stream's card has a picture and says how much there is to try",
     await p.$$eval('[data-act="strmpick"]', (L) =>
-      L.every(
-        (x) =>
-          x.querySelector("svg :is(polygon, rect, circle, text, path)") &&
-          x.querySelector("span").textContent.length > 30,
-      ),
+      L.every((x) => x.querySelector("svg :is(polygon, rect, circle, text, path)") && /\d+ to try/.test(x.textContent)),
     ),
   );
   if (SHOTS) await p.screenshot({ path: `${SHOTS}/streams.png`, fullPage: true });

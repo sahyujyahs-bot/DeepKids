@@ -154,17 +154,19 @@ def unit_games(u):
         if q: x.update(rules=g.get('rules', []), slips=[it if isinstance(it, str) else it.get('f', '') for p in pr if p.get('kind') != 'score sheet' for it in p.get('items', [])])
         out.append(x)
     return out
-# the picture on the unit's card: its summary picture, else its first intro, term, explanation or setup picture
+# the picture on the unit's card: its summary picture, else its first intro, term, explanation or setup picture, with its credit line,
+# as {"pic", "cr"}; a picture with no credit of its own has no "cr"
 def card_pic(uid, img):
     kinds = ['summary', 'intro', 'term', 'expl', 'setup']
     def order(k):
         p = k.split('.')
         return (kinds.index(p[0]), [int(x) if x.isdigit() else x for x in p[1:]])
     for k in sorted((k for k in img if k.split('.')[0] in kinds), key=order):
-        src = img[k].get('src') if isinstance(img[k], dict) else img[k]
+        src, cr = (img[k].get('src'), img[k].get('credit')) if isinstance(img[k], dict) else (img[k], '')
         if src and os.path.exists(os.path.join(APP, 'content', src)):
-            return trimmed_thumb(uid, src, img[k].get('crop') if isinstance(img[k], dict) else None)
-    return ''
+            pic = trimmed_thumb(uid, src, img[k].get('crop') if isinstance(img[k], dict) else None)
+            return {"pic": pic, **({"cr": cr} if cr else {})}
+    return {"pic": ''}
 # a small copy of the picture with its plain margins cut off, so a card's picture fills its tile (app/build/trim_art.py
 # measures the margins)
 def trimmed_thumb(uid, src, crop):
@@ -244,7 +246,7 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
     TRIVIA_Q[u['id']] = trivia_questions(u)
     sub0 = SUB.get(u['id'], {})
     data['units'][u['id']] = {"id": u['id'], "title": u['title'], "topic": t['name'], "subtopic": sub0.get('name', ''), "parts": unit_parts(u), "req": bool(sub0.get("chapters")), "jokes": [[j.get("j", ""), j.get("a", ""), j.get("src", "unit")] for j in u.get("jokes", [])], "order": SUBI.get(u["id"], 9999), "games": unit_games(u), "summary": {"text": u['summary']['text']}, **({"warm": u["warm"]} if u.get("warm") else {}), "song": u.get('song', {}),
-                              "pic": card_pic(u['id'], u.get('img') or {}), "v": hashlib.md5(json.dumps(u, sort_keys=True).encode()).hexdigest()[:10]}
+                              **card_pic(u['id'], u.get('img') or {}), "v": hashlib.md5(json.dumps(u, sort_keys=True).encode()).hexdigest()[:10]}
     ref = {"id": u['id'], "title": u['title']}
     # 1. the unit is a lesson like any other: search, browse and related links find it through data['items']
     sub = SUB.get(u['id'], {})
@@ -281,7 +283,7 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
 # a unit at a new level with no pictures yet borrows the card picture of the same subtopic at another level
 for i, x in data['units'].items():
     if not x.get('pic'):
-        x['pic'] = next((y['pic'] for j, y in data['units'].items() if y.get('pic') and j.rsplit('.', 1)[0] == i.rsplit('.', 1)[0]), '')
+        x.update(next(({f: y[f] for f in ('pic', 'cr') if f in y} for j, y in data['units'].items() if y.get('pic') and j.rsplit('.', 1)[0] == i.rsplit('.', 1)[0]), {}))
 # the curriculum's own links for each unit (what it builds on, where it goes deeper, what it connects to), only to units that exist
 for i, x in data['units'].items():
     L = {k: [j for j in SUB.get(i, {}).get(src, []) if j in data['units'] and j != i] for k, src in (('pre', 'prerequisites'), ('deep', 'go_deep'), ('wide', 'go_wide'))}

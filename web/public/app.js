@@ -492,44 +492,22 @@ function streak() {
 }
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
 const FSVARS = ":root{--fs-small:12px;--fs-body:15px;--fs-head:20px;--fs-title:26px}";
+// A page's own tabs, few and short enough to fit on a phone. `attrs(v)` gives the data-act attributes that open tab v.
+const pageTabs = (L, cur, attrs) =>
+  `<div class="seg segmain">${L.map(([v, n]) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${n}</button>`).join("")}</div>`;
+// a choice as a round chip that opens the phone's own list. L is [value, name]; choosing one runs ACT[act] as if a button
+// carrying data-<key>="value" had been tapped (chipSelChange). `on` paints it dark, as the main choice
+const chipSel = (act, key, label, L, cur, on = "", more = "") =>
+  `<label class="chip chipsel" ${on ? 'aria-pressed="true"' : ""}><select data-sel="${act}" data-key="${key}" ${more} aria-label="${label}">${L.map(([v, n]) => `<option value="${v}" ${v === cur ? "selected" : ""}>${n}</option>`).join("")}</select>${icon("next")}</label>`;
+function chipSelChange(e) {
+  const b = e.target;
+  if (b.dataset?.sel) ACT[b.dataset.sel]({ dataset: { ...b.dataset, [b.dataset.key]: b.value } }, e, b.dataset.sel);
+}
 // a tab strip that scrolls sideways keeps its chosen tab fully in view, in the middle when there is room
-// A page's own tabs: the strip, and below desktop width a drop-down that lists every tab with what it holds.
-// `attrs(v)` gives the data-act attributes that open tab v.
-function pageTabs(L, cur, attrs) {
-  const tabs = (cls, inner) =>
-    L.map(([v, n, d]) => `<button ${cls} aria-pressed="${cur === v}" ${attrs(v)}>${inner(n, d)}</button>`).join("");
-  // a few short tabs all fit on a phone; long names scroll instead of overlapping
-  if (L.length < 5 && L.reduce((n, [, name]) => n + name.length, 0) <= 32)
-    return `<div class="seg segmain fit">${tabs("", (n) => n)}</div>`;
-  const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
-  return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
-}
-// Page tabs in groups: G lists [name, [section keys], what it holds]; L is every section as [key, name].
-// A group with more than one section shows a small switch between them under the tabs.
-function groupTabs(G, L, cur, attrs) {
-  const sec = (v) => L.find((x) => x[0] === v),
-    mine = G.find((g) => g[1].includes(cur))[1];
-  return (
-    pageTabs(
-      G.map(([n, vs, d]) => [vs[0], n, d]),
-      mine[0],
-      attrs,
-    ) +
-    (mine.length > 1
-      ? `<div class="seg">${mine.map((v) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${sec(v)[1]}</button>`).join("")}</div>`
-      : "")
-  );
-}
-// a tap anywhere else closes the open drop-down of page tabs
-function tabMenuClose(e) {
-  document.querySelectorAll(".tabmenu[open]").forEach((m) => {
-    if (!m.contains(e.target)) m.open = false;
-  });
-}
 function segIntoView() {
   // measure every strip first, then move them: moving one before measuring the next would redo the page layout each time
   const moves = [];
-  document.querySelectorAll(".seg").forEach((s) => {
+  document.querySelectorAll(".seg, .chipseg").forEach((s) => {
     const on = s.querySelector('[aria-pressed="true"]');
     if (!on || s.scrollWidth <= s.clientWidth) return;
     const a = s.getBoundingClientRect(),
@@ -1982,9 +1960,9 @@ function sideSessions(date) {
     .forEach((B) => add("make:" + B.id, B.name, B.idea || B.about, strmPrep(B)));
   if (going)
     projectsNow().forEach((pj) => {
-      if (!pj.ref?.startsWith("fx:")) return;
-      const [id, pid] = pj.ref.slice(3).split("|"),
-        part = (DATA.units[id]?.parts || []).find((p) => p[0] === pid);
+      if (!pj.u.c?.unit) return;
+      const id = pj.u.c.unit,
+        part = (DATA.units[id]?.parts || []).find((p) => p[0] === pj.id);
       if (part) add(pj.ref, pj.title, "", sideLead(fxPartPrep(pj.u, part)));
     });
   [...new Set([...(LJ && jnyNext(LJ) ? [LJ] : []), ...(going ? jnyGoing() : [])])].forEach((J) =>
@@ -2311,6 +2289,20 @@ function buildDayPlan(date) {
         );
     }
   });
+  const gm = weekend && date >= today && weekendGame(date);
+  if (gm)
+    items.push({
+      id: "game",
+      at: 24 * 60 - 1,
+      anytime: true,
+      dur: 20,
+      who: "both",
+      kind: "project",
+      title: "Game: " + gm.title,
+      sub: `Weekend game · from ${chT(gm.u)}`,
+      pj: gm,
+      done: !!S.tl[date + "|game"] || projectDoneOn(gm, date),
+    });
   // games from the shelf wait for the weekend, and then also go with what was learnt in the last week
   if (weekend)
     S.log
@@ -2434,6 +2426,7 @@ function buildDayPlan(date) {
       refresh: ["Refresher", 10],
       finish: ["Finish what's started", 45],
       project: ["Project", 30],
+      game: ["Game", 20],
     }).forEach(([id, [t, d]]) => S.tl[date + "|" + id] && add(id, t, d));
     Object.entries(S.rs?.read || {}).forEach(([id, d]) => {
       const p = d === date && rsBy(id);
@@ -7011,6 +7004,8 @@ const rfTitle = (k) => {
   const u = unitByK(k);
   return u ? chT(u) : k;
 };
+// can this lesson be asked about? A DeepKids unit always can; a book chapter only when it has questions on its ideas
+const rfCan = (u) => rfIsDk(u.k) || qBank(u).some((x) => !x.rote);
 // the units with a refresher to do: g is open (started, not finished), learn (completed, not mastered) or keep (mastered,
 // due to keep fresh)
 function rfQueue(date) {
@@ -7026,7 +7021,7 @@ function rfQueue(date) {
       g = m.open ? "open" : right >= RF_PER ? "keep" : completed ? "learn" : null;
     if (!g) return;
     if (g === "keep" && m.last && Math.round((parse(date) - parse(m.last)) / 864e5) < gap) return;
-    if (!rfIsDk(k) && !qBank(unitByK(k) || {}).some((x) => !x.rote)) return;
+    if (!rfCan(unitByK(k) || { k })) return;
     out.push({ k, subj, g, right, last: m.last || "" });
   };
   Object.keys(DATA.units || {}).forEach(
@@ -9167,8 +9162,7 @@ function fxClock(u) {
 }
 const fxMin = (s) => (s < 60 ? (s ? "under a minute" : "not started") : Math.round(s / 60) + " min");
 function fxSecState(u, s) {
-  const F = fxSt();
-  return F.done[u.id]?.["sec:" + s.id] ? "done" : F.time[u.id]?.[s.id] ? "started" : "";
+  return tutDone(u.id, s) ? "done" : fxSt().time[u.id]?.[s.id] ? "started" : "";
 }
 // Tara, the little notebook star with a third eye, who keeps the family company on a unit's page
 const fxStar = () =>
@@ -9198,7 +9192,7 @@ const fxLearnList = (L) =>
 // show every part, only the Required and Recommended ones (what finishes the unit), or only the Optional ones
 const fxTierFilter = (f) =>
   `<div class="seg fxtf" role="group" aria-label="Which parts to show">${[
-    ["main", "Main flow"],
+    ["main", "The path"],
     ["opt", "Optional"],
     ["all", "All parts"],
   ]
@@ -9235,7 +9229,6 @@ const FXSTAGE = {
   games: "Play",
   quiz: "Test",
 };
-const FXSTAGEKC = { Do: "activities", Think: "think", Learn: "idea", Play: "games", Test: "quiz" };
 // the parts of a unit's Main flow (Required and Recommended, plus the story, and an Optional experiment, activity and game when
 // the unit has no other of that kind) or Optional tab (everything else), in the order they are taught there (indexes into the
 // unit's parts)
@@ -9258,16 +9251,8 @@ const fxTabOrder = (u, SL, f) => {
         .filter((i) => !main.includes(i))
         .sort((a, b) => fxRank(SL[a]) - fxRank(SL[b]));
 };
-// the Main flow as runs of parts that share a stage (Do, Think, Learn, Play, Test), so the list and the strip above it show the same steps
-const fxStageRuns = (SL, parts) =>
-  parts.reduce((runs, s) => {
-    const st = FXSTAGE[s.kind] || "";
-    if (runs.length && runs.at(-1).st === st) runs.at(-1).parts.push(s);
-    else runs.push({ st, parts: [s] });
-    return runs;
-  }, []);
 function fxHowTo() {
-  return `<details class="fxway fxfold"><summary>How to use this unit</summary><ul><li><b>Main flow.</b> Start here. Do these parts in order and you have learned the unit.</li><li><b>Optional.</b> More to explore: activities, games, videos, stories and more. Pick what you enjoy or need.</li></ul></details>`;
+  return `<details class="fxway fxfold"><summary>How to use this unit</summary><ul><li><b>The path.</b> Start here. Do these parts in order and you have learned the unit.</li><li><b>Optional.</b> More to explore: activities, games, videos, stories and more. Pick what you enjoy or need.</li></ul></details>`;
 }
 // a video's thumbnail becomes the YouTube player (unit cards and chapter pages)
 function ytPlay(b) {
@@ -9278,19 +9263,19 @@ function ytPlay(b) {
 function fxVidCard(v, eyebrow) {
   return `<div class="fxtxt"><span class="fxeb">${eyebrow}</span><h2>${esc(v.title)}</h2>${v.youtube ? `<div class="fxvid" data-yt="${esc(v.youtube)}" style="background-image:url('https://i.ytimg.com/vi/${esc(v.youtube)}/hqdefault.jpg')"><button class="fxb" data-fx="play">▶ Play here</button></div><a class="fxsm" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${esc(v.youtube)}">Open on YouTube</a>` : `<a class="fxb" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(v.title + " " + v.channel)}">Find it on YouTube</a>`}<p class="fxsm">${esc(v.why)}</p></div>`;
 }
-// the Main flow: the strip of stages, then each stage's parts under its name
-function fxMainFlow(parts, part) {
-  const runs = fxStageRuns(null, parts),
-    kc = (st) => FXKC[FXSTAGEKC[st]][2];
-  return `<section class="fxgroup"><h2>Main flow<span>${parts.length} parts</span></h2><ol class="fxstages" aria-label="The order of the Main flow">${runs
-    .filter((r) => r.st)
-    .map((r) => `<li style="--kc:${kc(r.st)}"><b>${r.st}</b></li>`)
-    .join("")}</ol>${runs
-    .map(
-      (r) =>
-        `${r.st ? `<h3 class="fxstage" style="--kc:${kc(r.st)}">${r.st}</h3>` : ""}<ol class="fxparts">${r.parts.map(part).join("")}</ol>`,
-    )
-    .join("")}</section>`;
+/* How many minutes to go on with this unit today: what is left of the subject's daily time (Plan settings, fxCap) after
+   everything done in the subject today, or what is left of the unit's Main flow, whichever is less. To the nearest 5 */
+function fxTodayMins(u, main) {
+  const F = fxSt(),
+    sj = u.id.split(".")[0],
+    spent = Object.keys(F.day)
+      .filter((id) => id.startsWith(sj + "."))
+      .reduce((n, id) => n + (F.day[id][today] || 0) / 60, 0),
+    left = main.reduce(
+      (n, s) => n + (fxSecState(u, s) === "done" ? 0 : Math.max(1, s.mins - (F.time[u.id]?.[s.id] || 0) / 60)),
+      0,
+    );
+  return Math.max(0, Math.round(Math.min(fxCap({ subj: sj }) - spent, left) / 5) * 5);
 }
 function fxDraw(open, cards) {
   const u = FXU,
@@ -9301,12 +9286,16 @@ function fxDraw(open, cards) {
     T = F.time[u.id] || {},
     done = SL.filter((s) => fxSecState(u, s) === "done").length,
     pos = F.pos[u.id],
-    cont = pos && typeof pos === "object" ? pos.s : -1,
     spent = Object.values(T).reduce((a, b) => a + b, 0),
     cls = +u.id.slice(-1),
     TR = fxTiers(u, SL),
     main = fxTabOrder(u, SL, "main"),
-    mainMin = main.reduce((a, i) => a + SL[i].mins, 0),
+    mainL = main.map((i) => SL[i]),
+    todayMin = fxTodayMins(u, mainL),
+    // the parts that fit in today's time, in order
+    todayL = mainL
+      .filter((s) => fxSecState(u, s) !== "done")
+      .filter((s, i, L) => L.slice(0, i).reduce((n, x) => n + x.mins, 0) < todayMin),
     F0 = ui.fxF || "main",
     side = F0 === "all" ? SL.filter((s) => s.id !== "explanations_more") : fxTabOrder(u, SL, F0).map((i) => SL[i]), // All parts shows every core idea in one part
     shown = (s) => side.includes(s),
@@ -9319,34 +9308,48 @@ function fxDraw(open, cards) {
       ),
     ],
     meta = (s) => `${s.mins} min${T[s.id] ? ` · ${fxMin(T[s.id])} spent` : ""}`;
-  const part = (s) => {
+  const asked = firstSentence(u.summary.text),
+    ask = asked.endsWith("?") ? asked : "",
+    mainDone = mainL.filter((s) => fxSecState(u, s) === "done").length,
+    over = rank[fxUnitSt("unit|" + u.id)] >= 2,
+    // the big button: back to the place they left, else the first part of the path not done
+    at = pos && typeof pos === "object" && SL[pos.s] ? pos : { s: Math.max(0, SL.indexOf(todayL[0] || mainL[0])) },
+    go = `<button class="btn big fxstart" data-fx="sec" data-s="${at.s}" data-c="${at.c || 0}">${over ? "Look at it again" : done || spent ? "Continue" : "Start"}${todayMin && !over ? ` · ${todayMin} min today` : ""}</button>`;
+  // n is the part's place in the path; without it (Optional, All parts) the row shows its kind and how much it matters
+  const part = (s, n) => {
     const i = SL.indexOf(s),
       st = fxSecState(u, s),
       [, , kc, ki] = fxKC(s.kind),
-      head = `<span class="fxpe">${icon(st === "done" ? "check" : ki)}</span><span class="fxpt"><b>${esc(s.title)}</b><span class="fxmeta"><i class="fxtier" data-t="${TR[s.id]}">${FXTIER[TR[s.id]]}</i> ${meta(s)}</span></span>${icon("next")}`;
+      head = `<span class="fxpe">${st === "done" ? icon("check") : n || icon(ki)}</span><span class="fxpt"><b>${esc(s.title)}</b><span class="fxmeta">${n ? (FXSTAGE[s.kind] ? FXSTAGE[s.kind] + " · " : "") : `<i class="fxtier" data-t="${TR[s.id]}">${FXTIER[TR[s.id]]}</i> `}${meta(s)}${n && todayL.includes(s) ? " · today" : ""}</span></span>${icon("next")}`;
     return i === open
       ? `<li class="fxpart open ${st}" data-s="${i}" style="--kc:${kc}"><div class="fxpbar"><button class="fxph" data-fx="map" aria-expanded="true">${head}</button>${likeBtn("unit|" + u.id, u.title, "fxpheart", 'data-fx="like"')}<div class="fxbar"><i style="width:0"></i></div></div><div class="fxstack">${cards}</div></li>`
-      : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${doneBtn(!!fxSt().done[u.id]?.["man:" + s.id], `data-fx="did" data-id="${esc(s.id)}"${st !== "done" && (T[s.id] || 0) < FXSTAY ? ' disabled title="Open it and stay a minute to mark it done"' : ""}`)}</li>`;
+      : `<li class="fxpart ${st}${n && s === todayL[0] ? " upnext" : ""}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button>${doneBtn(!!fxSt().done[u.id]?.["man:" + s.id], `data-fx="did" data-id="${esc(s.id)}"${st !== "done" && (T[s.id] || 0) < FXSTAY ? ' disabled title="Open it and stay a minute to mark it done"' : ""}`)}</li>`;
   };
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
-    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
-    <div class="fxtiles"><span><b>${mainMin}</b>min to do</span><span><b>${main.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
-    <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo()}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
-    <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
-    ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
-    <p class="fxsm fxtutor"><button class="link" data-fx="tutor">Have IAm teach it to me</button></p>
+    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>
+    ${go}</div></header>
+    <div class="fxcols"><div class="fxcol"><div class="fxask"><div>${ask ? `<h2>${esc(ask)}</h2>` : ""}<p class="fxsum">${esc(u.summary.text.slice(ask.length).trim())}</p><button class="link sm" data-fx="sum">Read all</button></div>${fxStar()}</div>${fxBuildsOn(u)}
+    ${done || spent ? `<div class="fxbar"><i style="width:${(100 * mainDone) / mainL.length}%"></i></div><p class="fxsm">${mainDone} of ${mainL.length} parts of the path done${spent ? ` · ${fxMin(spent)} spent` : ""}. ${fxScore(u)}</p>` : ""}
+    ${over ? `<p class="fxsm">✓ This unit counts as done and comes back in the refresher.</p>` : ""}
     <div class="fxjump">${(F0 === "main" ? [] : groups).map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
     ${fxTierFilter(F0)}
-    ${F0 === "main" ? fxMainFlow(side, part) : ""}${(F0 === "main" ? [] : groups)
+    ${F0 === "main" ? `<section class="fxgroup"><h2>The path<span>${mainL.length} parts</span></h2><ol class="fxparts fxpath">${mainL.map((s, i) => part(s, i + 1)).join("")}</ol></section>` : ""}${(F0 ===
+    "main"
+      ? []
+      : groups
+    )
       .map((g) => {
         const L = SL.filter((s) => fxGroup(s.kind) === g && shown(s)).sort((a, b) => fxRank(a) - fxRank(b)),
           n = L.filter((s) => fxSecState(u, s) === "done").length;
         return !L.length
           ? ""
-          : `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map(part).join("")}</ol></section>`;
+          : `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map((s) => part(s)).join("")}</ol></section>`;
       })
-      .join("")}${fxUnitLinks(u)}${fxAlso(u)}</div>
+      .join("")}
+    <p class="fxsm fxtutor"><button class="link" data-fx="tutor">Have IAm teach it to me</button></p>
+    ${lensCard(u)}${fxLearn(u)}${fxHowTo()}${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}
+    <p class="fxsm"><button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>${fxUnitLinks(u)}${fxAlso(u)}</div>
     <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${side
       .map((s, n) => {
         const i = SL.indexOf(s);
@@ -9456,7 +9459,7 @@ function fxShowSection(si, ci) {
       nx >= 0
         ? `<div class="fxnext"><p class="fxsm">Next: ${esc(SL[nx].title)}</p><button class="btn big fxstart" data-fx="sec" data-s="${nx}">${icon("next")}Next part</button></div>`
         : f === "main" && fxTabOrder(u, SL, "opt").length
-          ? `<div class="fxnext"><p class="fxsm">That is the end of the main flow. What comes next is optional: more core ideas and extra parts, for when there is time and interest.</p><button class="btn big fxstart" data-fx="deeper">${icon("next")}Optional: go deeper</button></div>`
+          ? `<div class="fxnext"><p class="fxsm">That is the end of the path. What comes next is optional: more core ideas and extra parts, for when there is time and interest.</p><button class="btn big fxstart" data-fx="deeper">${icon("next")}Optional: go deeper</button></div>`
           : `<button class="btn big fxstart" data-fx="map">${icon("check")}Back to the unit</button>`,
     );
   FXOBS = [reading];
@@ -10063,6 +10066,22 @@ const lessonPic = (u) => {
   const id = u.board === "unit" ? u.c?.unit : u.c?.units?.[0]?.id;
   return id ? unitPic(id) : subjPic(u.subj);
 };
+// a lesson's picture filling its frame, with the credit it must carry in the corner
+const coverPic = (u) => {
+  const cr = DATA.units?.[u.board === "unit" ? u.c?.unit : u.c?.units?.[0]?.id]?.cr;
+  return `<span class="coverpic"><img src="${esc(lessonPic(u))}" alt="" loading="lazy">${cr ? `<span class="fxcredit">${esc(cr)}</span>` : ""}</span>`;
+};
+// how far through a lesson: the day it is on, how many days it takes, and the share of it done
+function lessonFar(u) {
+  const n = sessionsFor(u),
+    past = u.board === "unit" ? fxLogged(u.c.unit) : done(u.k);
+  return { day: Math.min(past + 1, n), n, share: u.board === "unit" ? fxCover(u) : Math.min(1, past / n) };
+}
+// one lesson as a big picture card: what to do next, on Plan and in the Library
+function bigCard(u, eye) {
+  const f = lessonFar(u);
+  return `<button class="plain bigcard" data-act="chapter" data-k="${esc(u.k)}">${coverPic(u)}<span class="bigin"><span class="bigeye">${esc(eye)}</span><b>${esc(chT(u))}</b><span class="fxbar"><i style="width:${Math.round(100 * f.share)}%"></i></span><span class="xs muted">${statusOf(u.k) === "learning" ? `Day ${f.day} of ${f.n}` : `${f.n} day${f.n > 1 ? "s" : ""}`}</span></span></button>`;
+}
 const firstSentence = (t) => String(t || "").split(/(?<=[.?!])\s/)[0];
 // one card for a unit or lesson in the Library: its picture, title and first line, its board chapter as a small tag,
 // a line of short facts (html), a button on the side (side) and a line under it (foot); `like` is the key its heart is for
@@ -10215,6 +10234,19 @@ function fxUnitStOf(k) {
     ? "learning"
     : "none";
 }
+// the day a unit was finished: when the family marked it, or the last day a part of it was done
+function fxFinishedOn(id) {
+  const D = fxSt().done[id] || {};
+  return (
+    D["unit:man"] ||
+    Object.keys(D)
+      .filter((k) => k.startsWith("at:"))
+      .map((k) => D[k])
+      .sort()
+      .at(-1) ||
+    ""
+  );
+}
 // Today ticks a unit's lesson done when its day's parts are all done, or the day's time is used up, whichever comes first
 function fxLogSession(id) {
   const u = unitBy("unit|" + id),
@@ -10267,7 +10299,7 @@ const FXWT = {
   experiments: "exp",
   projects: "proj",
   activities: "act",
-  games: "act",
+  games: "game",
   challenges: "act",
 };
 function fxTrack(rungs, s, l) {
@@ -11085,48 +11117,47 @@ const SCI_AREAS = [
   ],
   ["Earth and space", ["Planet Earth", "Sun, Moon, stars and planets", "Day, night, seasons and rhythms of nature"]],
 ];
-// one group that opens and closes (a subject area, or a topic inside it): its name and count, and what it holds only while open
-const dkGroup = (key, name, n, inner, cls = "") => {
-  const on = !!ui.dkopen?.[key];
-  return `<div class="dkgrp ${cls}"><button class="dkgh" data-act="dkg" data-g="${esc(key)}" aria-expanded="${on}">${icon("next")}<b>${esc(name)}</b><span class="sm muted">${n}</span></button>${on ? `<div class="dkgb">${inner}</div>` : ""}</div>`;
-};
-// every unit of a subject, one level at a time: pick a level, see its units by strand; any open unit can be added to the
-// plan alongside the class plan, and a count says how many more are coming
+// the area a topic belongs to: for science one of the areas above, else the strand its subject's ladder gives it
+const areaOf = (sj, topic) =>
+  (sj === "sci" && SCI_AREAS.find(([, names]) => names.includes(topic))?.[0]) ||
+  (DATA.ladder?.[sj] || []).find((t) => t.name === topic)?.strand;
+const TOPICS_FIRST = 8;
+// every unit of a subject, one level at a time: its topics as picture tiles, a few from every area first, then all of them
+// under their areas; a tile opens to its units. Any open unit can be added to the plan alongside the class plan
 function fxTopicLadder(sj) {
   const T = DATA.ladder?.[sj] || [];
   if (!T.length) return { ctl: "", sum: [], count: "", body: "" };
   const lvs = [...new Set(T.flatMap((t) => t.levels.map(([l]) => +l)))].sort((a, b) => a - b),
     lv = lvs.includes(ui.bl) ? ui.bl : lvs.includes(S.levels?.[sj]) ? S.levels[sj] : lvs[Math.min(2, lvs.length - 1)],
-    at = (t) => t.levels.find(([l]) => +l === lv)?.[1] || [],
-    all = T.flatMap(at),
-    have = all.filter(([id]) => DATA.units?.[id]),
-    // units already begun come first, the most finished on top; the rest keep the order of the topic ladder
-    parts = (id) => fxStates(id).filter((x) => x === "done").length,
-    begun = have
-      .filter(([id]) => fxStates(id).some((x) => x !== "none"))
-      .map((x, i) => [x, parts(x[0]), i])
-      .sort((a, b) => b[1] - a[1] || a[2] - b[2])
-      .map(([x]) => x),
-    areaOf = (t) => (sj === "sci" && SCI_AREAS.find(([, names]) => names.includes(t.name))?.[0]) || t.strand,
-    topics = T.map((t) => [t, at(t).filter(([id]) => DATA.units?.[id] && !begun.some(([b]) => b === id))]).filter(
-      ([, L]) => L.length,
-    ),
+    all = T.flatMap((t) => t.levels.find(([l]) => +l === lv)?.[1] || []),
+    topics = T.map((t) => ({
+      name: t.name,
+      area: areaOf(sj, t.name),
+      units: (t.levels.find(([l]) => +l === lv)?.[1] || []).map(([id]) => DATA.units?.[id]).filter(Boolean),
+    })).filter((t) => t.units.length),
+    have = topics.flatMap((t) => t.units),
+    // units already begun, the most finished on top
+    parts = (x) => fxStates(x.id).filter((z) => z === "done").length,
+    begun = have.filter((x) => fxStates(x.id).some((z) => z !== "none")).sort((a, b) => parts(b) - parts(a)),
     order = (a) => (SCI_AREAS.findIndex(([n]) => n === a) + 99) % 99,
-    areas = [...new Set(topics.map(([t]) => areaOf(t)))].sort((a, b) => order(a) - order(b));
-  const body = `<p class="xs muted">Level ${lv} is about Class ${DATA.levels?.[lv]?.cls || lv}. Add any unit to your plan, alongside your class plan.${["combined", "none"].includes(S.board) ? "" : " Units with a 🔒 open on the DeepKids track."}</p>
-   <section class="fxnew">${begun.length ? `<h3 class="fxsh">Started</h3>${fxUnitBtns(begun.map(([id]) => DATA.units[id]))}` : ""}<div class="dkgrps">${areas
-     .map((a) => {
-       const here = topics.filter(([t]) => areaOf(t) === a);
-       return dkGroup(
-         a,
-         a,
-         here.reduce((n, [, L]) => n + L.length, 0),
-         `<section class="fxnew">${here.map(([t, L]) => dkGroup(a + "|" + t.name, t.name, L.length, `<section class="fxnew">${fxUnitBtns(L.map(([id]) => DATA.units[id]))}</section>`, "dkt")).join("")}</section>`,
-       );
-     })
-     .join(
-       "",
-     )}</div>${all.length > have.length ? `<p class="sm muted">${all.length - have.length} more units are coming at Level ${lv}.</p>` : ""}${fxSongBtns()}</section>`;
+    areas = [...new Set(topics.map((t) => t.area))].sort((a, b) => order(a) - order(b)),
+    inArea = (a) => topics.filter((t) => t.area === a),
+    // the first few: the first topic of every area, then the second of each, and so on
+    few = [...topics].sort((a, b) => inArea(a.area).indexOf(a) - inArea(b.area).indexOf(b)).slice(0, TOPICS_FIRST),
+    tile = (t) => {
+      const x = t.units.find((y) => y.pic) || t.units[0];
+      return `<button class="plain topict" data-act="btopic" data-t="${esc(t.name)}"><img src="${esc(unitPic(x.id))}" alt="" loading="lazy"><span><b>${esc(t.name)}</b><small>${t.units.length} unit${t.units.length > 1 ? "s" : ""}</small>${x.cr ? `<small>${esc(x.cr)}</small>` : ""}</span></button>`;
+    },
+    tiles = (L) => `<div class="topicgrid">${L.map(tile).join("")}</div>`,
+    now = topics.find((t) => t.name === ui.btopic),
+    body = now
+      ? `<div class="row"><button class="btn soft sm" data-act="btopic" data-t="">${icon("back")}All topics</button></div><section class="fxnew"><h3 class="fxsh">${esc(now.name)}</h3>${fxUnitBtns(now.units)}</section>`
+      : `${ui.btall ? areas.map((a) => `<h3 class="fxsh">${esc(a)}</h3>${tiles(inArea(a))}`).join("") : tiles(few)}${
+          topics.length > TOPICS_FIRST
+            ? `<button class="btn soft sm self-start" data-act="btall">${ui.btall ? "Show fewer" : `Show all ${topics.length} topics`}</button>`
+            : ""
+        }<p class="xs muted">Level ${lv} is about Class ${DATA.levels?.[lv]?.cls || lv}. Add any unit to your plan, alongside your class plan.${["combined", "none"].includes(S.board) ? "" : " Units with a 🔒 open on the DeepKids track."}${all.length > have.length ? ` ${all.length - have.length} more are coming at this level.` : ""}</p>
+         <section class="fxnew">${begun.length ? `<h3 class="fxsh">Started</h3>${fxUnitBtns(begun)}` : ""}${fxSongBtns()}</section>`;
   return {
     ctl:
       dkViewPick(sj) +
@@ -11209,36 +11240,49 @@ function curatedFor(u) {
 }
 const storyHtml = (st) =>
   `<article class="story"><h2>${esc(st.title)}</h2>${st.text.map((p, i) => `<p${i ? "" : ' class="first"'}>${esc(p)}</p>`).join("")}<div class="storyask"><b>Talk about it</b><ol>${st.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div></article>`;
+// the Library's sections, in the order of the chips under the search box
 const LIBT = [
   ["topics", "Lessons"],
-  ["read", "Read online"],
-  ["suggest", "Worth buying"],
-  ["watch", "Watch"],
   ["games", "Games"],
-  ["science", "Curated resources"],
-  ["research", "Research papers"],
-  ["have", "Books, games & items"],
+  ["research", "Papers"],
+  ["have", "HomeShelf"],
   ["mine", "Notes"],
+  ["suggest", "Books to buy"],
+  ["read", "Read online"],
+  ["watch", "Watch"],
+  ["science", "Curated"],
   ["lens", "Lens"],
   ["why", "Why questions"],
   ["liked", "Liked"],
   ["disliked", "Disliked"],
 ];
-// The Library shows four tabs; the small switch under a tab moves between its sections.
-const LIBTABS = [
-  [
-    "Knowledge Base",
-    ["topics", "games", "research", "lens", "why", "liked", "disliked"],
-    "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted or turned down",
-  ],
-  [
-    "HomeShelf",
-    ["have", "mine"],
-    "What you have at home, matched to your lessons, and your own notes and study material",
-  ],
-  ["Curated", ["watch", "science"], "Videos and free activities we have picked from around the world"],
-  ["Book Recommendations", ["suggest", "read"], "Books, games and kits worth buying, and free books to read online"],
-];
+// the unit worked on last and not finished, on any track; else the lesson the plan has going
+function carryOnLesson() {
+  const D = fxSt().day,
+    last = (id) => Object.keys(D[id]).sort().at(-1) || "",
+    id = Object.keys(D)
+      .filter((x) => DATA.units?.[x] && statusOf("unit|" + x) === "learning")
+      .sort((a, b) => last(b).localeCompare(last(a)))[0];
+  return id ? unitBy("unit|" + id) : lessonsGoing()[0]?.u;
+}
+// units for one thing the child likes, a different one each day
+function becauseLikes() {
+  const no = new Set(uxNo()),
+    L = intSt()
+      .map((x) => ({ t: x.t, ids: ixUnits(x.t).filter((id) => !no.has(id) && uwState(id) === "none") }))
+      .filter((x) => x.ids.length > 1),
+    x = L[dayNo % (L.length || 1)];
+  return x
+    ? `<section class="sec"><h2>Because ${esc(S.child || "your child")} likes ${esc(x.t)}</h2><div class="hs">${x.ids
+        .slice(0, 8)
+        .map((id) => unitBy("unit|" + id))
+        .map(
+          (u) =>
+            `<button class="plain likecard" data-act="chapter" data-k="${esc(u.k)}">${coverPic(u)}<b>${esc(u.title)}</b></button>`,
+        )
+        .join("")}</div></section>`
+    : "";
+}
 function resChapters(r) {
   const ks = new Set([...(r.chapters || []), ...r.concepts.flatMap((c) => RCON[c]?.chapters || [])]);
   return [...ks]
@@ -12095,12 +12139,10 @@ function topicsTab() {
       .slice()
       .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
       .slice(0, 8);
-  let h = `<section class="sec"><div class="card"><div class="row nowrap"><input class="inp" id="tq" placeholder="Search any topic: volcanoes, fractions, Akbar…" value="${esc(q)}" maxlength="80"><button class="btn sm" data-act="tfind">${findIsClear(q, "tq") ? "Clear" : "Search"}</button></div>
-    <p class="xs muted">${q ? `${hits.length} found in the syllabuses and DeepKids topics.` : "Search, or browse every chapter of every board below."}</p></div>`;
-  if (q) {
-    h += matchPanel(q) + `</section>`;
-    return h;
-  }
+  if (q)
+    return `<section class="sec"><p class="xs muted">${hits.length} found in the syllabuses and DeepKids topics.</p>${matchPanel(q)}</section>`;
+  const going = !ui.btopic && carryOnLesson(); // an opened topic has the screen to itself
+  let h = `${going ? `<section class="sec"><h2>Carry on</h2>${bigCard(going, SUBJ[going.subj])}</section>` : ""}${ui.btopic ? "" : becauseLikes()}<section class="sec">`;
   const track = ui.btrack || (onDkTrack() ? "dk" : "board"),
     trackSeg = `<div class="pick t"><span class="pickl">Track</span><div class="seg">${[
       ["dk", "DeepKids track"],
@@ -12110,7 +12152,7 @@ function topicsTab() {
       .join("")}</div></div>`,
     // one bar says what is being shown; the filter icon opens every choice in one panel
     browse = (c) =>
-      `<div class="libwide"><div class="sech"><h3 class="heading">Browse the syllabus</h3></div><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div>${c.body}</div>`;
+      `<div class="libwide"><h2>${track === "dk" ? "Browse by topic" : "Browse the books"}</h2><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div>${c.body}</div>`;
   if (track === "dk") {
     h += browse(dkTrackBrowse());
     if (gen.length)
@@ -12409,7 +12451,8 @@ function viewNewUnits() {
 function viewLibrary() {
   const t = ui.lt || "topics",
     inv = S.inv || [];
-  let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
+  let h = `<section class="sec pagetop"><h1>Library</h1><div class="row nowrap libfind"><input class="inp" id="tq" placeholder="Search any topic" value="${esc(ui.libq || "")}" maxlength="80"><button class="btn sm" data-act="tfind">${findIsClear(ui.libq || "", "tq") ? "Clear" : "Search"}</button></div>
+   <div class="chipseg">${LIBT.map(([k, n]) => `<button class="chip" aria-pressed="${t === k}" data-act="lt" data-t="${k}">${n}</button>`).join("")}</div></section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
   if (t === "disliked") h += dislikedTab();
@@ -12524,6 +12567,7 @@ Object.assign(ACT, {
   tfind(b, e, a, k) {
     if (findIsClear(ui.libq, "tq")) return clearFind("libq", "tq");
     ui.libq = document.getElementById("tq")?.value || "";
+    ui.lt = "topics";
     sfx("tap");
     render();
     noteGap(ui.libq);
@@ -12586,8 +12630,14 @@ Object.assign(ACT, {
     sfx("tap");
     render();
   },
-  dkg(b) {
-    ui.dkopen = { ...ui.dkopen, [b.dataset.g]: !ui.dkopen?.[b.dataset.g] };
+  btall() {
+    ui.btall = !ui.btall;
+    sfx("tap");
+    render();
+  },
+  btopic(b) {
+    navPush();
+    ui.btopic = b.dataset.t;
     sfx("tap");
     render();
   },
@@ -14501,6 +14551,113 @@ Object.assign(ACT, {
   },
   mbdel(b, e, a, k) {
     myBookRemove(b.dataset.id);
+  },
+});
+
+/* A family's main track is the one chosen at set-up (S.board, S.unschool). They can open and finish anything on every other
+   track too. What they finish there is marked done in its own place. The main track's own lesson on the same topic is not:
+   it comes next in the queue, so the child can go deeper, and Today asks whether to do it, skip it or only revise it. */
+// the lessons of the main track that teach what this lesson of another track taught, not begun yet, the closest first
+function mainMates(k) {
+  const u = unitByK(k);
+  if (!u || !S.subjects.includes(u.subj)) return [];
+  let L = [];
+  if (onBoardTrack() && u.board === "unit") {
+    const mine = new Set(plannedUnits(u.subj).map((x) => x.k));
+    L = unitChapters(u.c.unit).filter((i) => mine.has(i.k));
+  } else if (onDkTrack() && BOARD_CODES.includes(u.board))
+    L = (u.c?.units || []).map((x) => unitBy("unit|" + x.id)).filter(Boolean);
+  const words = shelfWords(u.title),
+    off = (x) => Math.abs(x.level - S.levels[u.subj]),
+    alike = (x) => [...shelfWords(x.title)].filter((w) => words.has(w)).length,
+    shared = (x) => (x.board === "unit" ? unitChapters(x.c.unit) : x.c.units).length; // fewer links: more about this one
+  return L.filter((x) => statusOf(x.k) === "none").sort(
+    (a, b) => off(a) - off(b) || alike(b) - alike(a) || shared(a) - shared(b),
+  );
+}
+/* Runs on every draw: notices what was just finished on another track, and puts its lesson on the main track next. S.cross.seen
+   keeps each finished lesson with the one it led to (to), whether that was put in the queue here (put), and the family's
+   answer (did). What was finished before the family came to this main track is only noted: nothing is asked about it. */
+function crossTrack() {
+  if (!S.setup || ob) return;
+  const main = S.board + (S.unschool ? "|unschool" : ""),
+    old = S.cross?.main !== main;
+  if (old) S.cross = { main, seen: {} };
+  const seen = S.cross.seen,
+    finished = (k) => rank[statusOf(k)] >= 2,
+    foreign = onBoardTrack() ? Object.keys(fxSt().done).map((id) => "unit|" + id) : Object.keys(S.progress);
+  let changed = old;
+  Object.keys(seen).forEach((k) => {
+    if (finished(k)) return;
+    // the tick was taken back: so is the place in the queue it gave
+    if (seen[k].put) qDrop(unitByK(k).subj, seen[k].to);
+    delete seen[k];
+    changed = true;
+  });
+  foreign.forEach((k) => {
+    if (seen[k] || !finished(k)) return;
+    const m = !old && mainMates(k)[0];
+    seen[k] = m ? { to: m.k, date: today, put: !(S.next?.[m.subj] || []).includes(m.k) } : {};
+    if (m) qPlace(m.subj, m.k, "soon");
+    changed = true;
+  });
+  if (!changed) return;
+  _planMemo = _planMemo && {};
+  _sess = null;
+  save();
+}
+// what was finished on another track and led to a lesson not begun yet, the newest first
+const crossNext = () =>
+  Object.entries(S.cross?.seen || {})
+    .filter(([, x]) => x.to && statusOf(x.to) === "none")
+    .sort((a, b) => b[1].date.localeCompare(a[1].date))
+    .map(([k, x]) => ({ k, did: x.did, from: unitByK(k), to: unitByK(x.to) }))
+    .filter((x) => x.from && x.to);
+// Today: the newest of them, and what to do with it
+function mateCard() {
+  const x = crossNext().find((y) => !y.did); // waits for the family's answer
+  if (!x) return "";
+  const kid = esc(S.child || "Your child"),
+    b = (act, name, cls) => `<button class="btn sm ${cls}" data-act="${act}" data-k="${esc(x.k)}">${name}</button>`;
+  return `<section class="card matecard"><p class="sm">${kid} finished <b>${esc(x.from.title)}</b> (${esc(unitTrack(x.from))}). ${x.to.board === "unit" ? "This one goes deeper into it" : "This chapter covers the same topic"}, so it is next in your plan:</p>
+   <button class="plain matego" data-act="chapter" data-k="${esc(x.to.k)}"><img class="tpic" src="${esc(lessonPic(x.to))}" alt="" loading="lazy"><b>${esc(x.to.title)}</b></button>
+   <div class="row">${b("matenow", S.unschool ? "Start it" : "Do it today", "")}${b("mateskip", "Skip it", "soft")}${rfCan(x.to) ? b("materev", "Only revise", "soft") : ""}${b("mateok", "Keep it next", "soft")}</div>
+   <p class="xs muted">Skip marks it as already learnt. Only revise does too, and asks its questions in the next refresher.</p></section>`;
+}
+const unitTrack = (u) => (u.board === "unit" ? "DeepKids" : `${BNAME[u.board]} · Class ${u.level}`);
+// marks a lesson done without working through it, whichever track it is on
+function markLearnt(u) {
+  if (u.board === "unit") {
+    const D = fxSt().done;
+    D[u.c.unit] = { ...(D[u.c.unit] || {}), "unit:man": today };
+  } else S.progress[u.k] = { sessions: 0, ...(S.progress[u.k] || {}), status: "completed", updated: today };
+  qDrop(u.subj, u.k);
+}
+// the family's answer about the lesson that `k` led to
+function mateAnswer(k, did, say) {
+  const x = S.cross.seen[k],
+    u = unitByK(x.to);
+  x.did = did;
+  if (did === "skip" || did === "revise") markLearnt(u);
+  if (did === "revise") S.rfm = { ...(S.rfm || {}), [u.k]: { ...(S.rfm?.[u.k] || {}), open: today, ids: [] } };
+  sfx(did === "keep" ? "tap" : "ok");
+  toast(say, 4000);
+  if (did === "now" && !S.unschool) chooseDay(u.subj, u.k, today);
+  else commit();
+  if (did === "now" && S.unschool) fxOpen(u.c.unit); // no timetable to put it in: it starts
+}
+Object.assign(ACT, {
+  matenow(b, e, a, k) {
+    mateAnswer(k, "now", S.unschool ? "Here it is" : "Added to today");
+  },
+  mateskip(b, e, a, k) {
+    mateAnswer(k, "skip", "Marked as already learnt");
+  },
+  materev(b, e, a, k) {
+    mateAnswer(k, "revise", "It comes first in the next refresher");
+  },
+  mateok(b, e, a, k) {
+    mateAnswer(k, "keep", "It stays next in your plan");
   },
 });
 
@@ -63910,6 +64067,36 @@ function strmTrail() {
     ? [top, { t: now.name, s: key }, { t: "Level " + B.level, s: key, l: B.level }, { t: B.name }]
     : [top, { t: now.name }];
 }
+// no stream chosen yet: what is half made, then every stream as a tile with how much of it is done
+function strmHome() {
+  const D = Object.keys(triedSt().done),
+    tile = (k, name, pic, n, isMine) => {
+      const d = D.filter(isMine).length;
+      return `<button class="strmcard strmtile" data-act="strmpick" data-k="${k}"><span class="strmpic">${pic}</span><b>${name}</b><span class="xs muted">${d ? `<b>✓ ${d} done</b> · ` : ""}${Math.max(0, n - d)} to try</span></button>`;
+    },
+    pic = (B) => (B.paper ? oriDone(B) : codePic(B.cover, B.name)),
+    began = (B) => beganSt()["make:" + B.id],
+    going = strmItems()
+      .filter((B) => began(B) && !triedOut("make:" + B.id))
+      .sort((a, b) => began(b).localeCompare(began(a)))
+      .slice(0, 2),
+    since = (d) => (d === today ? "today" : d === addDays(today, -1) ? "yesterday" : fmt(d));
+  return `<section class="sec pagetop"><h1>Streams</h1></section>${
+    going.length
+      ? `<section class="sec"><h2>Carry on</h2>${going.map((B) => `<div class="trow strmgo"><span class="strmpic">${pic(B)}</span><span class="grow"><b>${esc(B.name)}</b><br><span class="xs muted">${strmOf(B).name} · started ${since(began(B))}</span></span><button class="btn sm" data-act="strmopen" data-id="${esc(B.id)}">Open</button></div>`).join("")}</section>`
+      : ""
+  }<section class="sec"><h2>Choose one</h2><div class="strmtiles">${STREAMS.map((s) => {
+    const L = strmAll(s.k),
+      mine = new Set(L.map((B) => "make:" + B.id));
+    return tile(s.k, s.name, pic(L[0]), L.length, (k) => mine.has(k));
+  }).join("")}${[
+    ["trivia", TRIVIA, (DATA.trivia || []).length, "triv:"],
+    ["lens", LENSCARD, lensAll().reduce((n, L) => n + L.moments.length, 0), "lens:"],
+    ["why", WHYCARD, whyAll().length, "why:"],
+  ]
+    .map(([k, c, n, at]) => tile(k, c.name, codePic(c.pic, c.name), n, (x) => x.startsWith(at)))
+    .join("")}</div></section>`;
+}
 function viewStream() {
   const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
@@ -63917,15 +64104,7 @@ function viewStream() {
   if (ui.strm === "lens") return lensList(true);
   if (ui.strm === "why") return whyList(true);
   const now = STREAMS.find((s) => s.k === ui.strm);
-  // no stream chosen yet: every stream as a card, with the picture of its first thing to make
-  if (!now)
-    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
-   <section class="sec strmlist">${STREAMS.map((s) => {
-     const b = strmAll(s.k)[0];
-     return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
-   }).join(
-     "",
-   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="lens">${codePic(LENSCARD.pic, LENSCARD.name)}<b>${LENSCARD.name}</b><span class="sm muted">${LENSCARD.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="why">${codePic(WHYCARD.pic, WHYCARD.name)}<b>${WHYCARD.name}</b><span class="sm muted">${WHYCARD.about}</span></button></section>`;
+  if (!now) return strmHome();
   const lv = strmLevel();
   return `<section class="sec pagetop"><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">
@@ -64427,8 +64606,9 @@ function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
 function uwPicksFresh(day, first) {
   const seed = uwSeed(day),
     L = uwLists().lists.filter((l) => l.ids.some((id) => uwState(id) === "none")),
-    out = [];
-  for (let i = 0; i < Math.min(2, L.length); i++) {
+    // first, what goes deeper into something they finished on another track
+    out = crossNext().map((x) => ({ id: x.to.c.unit, why: `Goes deeper into ${x.from.title}` }));
+  for (let i = 0; out.length < 2 && i < Math.min(2, L.length); i++) {
     const l = L[(first ? i : seed * 2 + i) % L.length],
       free = l.ids.filter((id) => uwState(id) === "none" && !out.some((o) => o.id === id));
     if (free.length) out.push({ id: free[first ? 0 : (seed * 3) % free.length], why: l.why });
@@ -65500,6 +65680,7 @@ function viewToday() {
     h += `<button class="nudge" data-act="pacenudge">${youBlob("", "happy", 'width="36" height="36"')}<span>Your plan uses the standard settings. Choose your days, hours and classes</span>${icon("next")}</button>`;
   else if (S.setup && !intSt().length)
     h += `<button class="nudge" data-act="uwint">${youBlob("", "happy", 'width="36" height="36"')}<span>Add what ${esc(S.child || "your child")} loves, to get things to make and trivia</span>${icon("next")}</button>`;
+  if (!ui.tday || ui.tday === today) h += mateCard();
   if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
   h += lessonLinkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
@@ -66167,7 +66348,7 @@ function trackCard() {
     .map(
       ([k, n]) => `<button type="button" aria-pressed="${cur === k}" data-act="trackset" data-t="${k}">${n}</button>`,
     )
-    .join("")}</div><p class="xs muted">${TRACK_SAY[cur]}</p>${
+    .join("")}</div><p class="xs muted">${TRACK_SAY[cur].join(" ")}</p>${
     isB
       ? `<div class="row chips">${[
           ["ncert", "NCERT / CBSE"],
@@ -66281,6 +66462,7 @@ const WORK_TYPES = {
   proj: ["Projects", "🧩"],
   exp: ["Experiments", "🧪"],
   act: ["Activities", "✂️"],
+  game: ["Games", "🎯"],
   ws: ["Worksheets", "📝"],
   qz: ["Quizzes", "❓"],
 };
@@ -66455,40 +66637,52 @@ function boardWorkItems(all) {
   return out;
 }
 // On the DeepKids and Unschooling tracks the projects, experiments, activities and worksheets are DeepKids' own (parts of
-// its units); a board's own come only on that board's track
+// its units); a board's own come only on that board's track.
+// A finished unit still offers what it had left to do with the hands or on paper (left), the unit finished last first
 function workItems(all) {
   const out = onBoardTrack() && !S.unschool ? boardWorkItems(all) : [],
-    up = new Set(all ? upcomingKeys() : []);
+    up = new Set(all ? upcomingKeys() : []),
+    W = weekSt(),
+    queued = new Set(Object.keys(W).flatMap((k) => (W[k].q ? k.slice(0, k.lastIndexOf("|")) : []))),
+    left = [];
   Object.keys(DATA.units || {}).forEach((id) => {
     const u = unitBy("unit|" + id);
     if (!u) return;
     const P = DATA.units[id].parts || [],
       X = fxStates(id),
-      next = up.has(u.k);
-    if (X.every((x) => x === "none") && !next) return;
+      next = up.has(u.k),
+      over = rank[statusOf(u.k)] >= 2;
+    if (X.every((x) => x === "none") && !next && !over && !queued.has(id)) return;
     P.forEach((p, i) => {
-      const x = X[i];
-      if (x !== "going" && x !== "pending" && !(next && x === "none")) return;
+      const x = X[i],
+        w = W[id + "|" + p[0]] || {},
+        ty = FXWT[p[2]] || "les",
+        rest = over && ["none", "pending"].includes(x) && !["les", "qz"].includes(ty);
+      if (w.st === "skip" || !(x === "going" || x === "pending" || rest || (x === "none" && (next || w.q)))) return;
       const multi = (p[5] || 1) > 1;
-      out.push({
-        ref: "fx:" + id + "|" + p[0],
-        ty: FXWT[p[2]] || "les",
+      (rest ? left : out).push({
+        ref: ty + ":" + id + "|" + p[0],
+        ty,
         u,
         id: p[0],
         title: p[1],
         st: x === "going" ? "going" : "none",
-        q: false,
-        pend: x === "pending",
-        state: x === "going" ? "going" : x === "none" ? "upcoming" : "new",
-        sub:
-          `Part ${i + 1} of ${P.length}` +
-          (x === "pending" ? " · reached the end, questions left" : multi ? ` · runs ${p[5]} days` : ""),
+        q: !!w.q,
+        pend: x === "pending" || rest,
+        rest,
+        state: x === "going" ? "going" : rest || x === "pending" ? "new" : w.q ? "queued" : "upcoming",
+        sub: rest
+          ? "Left from this unit, which is finished"
+          : `Part ${i + 1} of ${P.length}` +
+            (x === "pending" ? " · reached the end, questions left" : multi ? ` · runs ${p[5]} days` : ""),
         open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
         go: x === "none" ? "Start" : "Continue",
       });
     });
   });
-  return out;
+  const on = drawnOnce("finishedOn", () => ({})),
+    when = (x) => (on[x.u.k] ??= fxFinishedOn(x.u.c.unit));
+  return [...left.sort((a, b) => when(b).localeCompare(when(a))), ...out];
 }
 function lessonsGoing() {
   return S.subjects.flatMap((s) =>
@@ -66529,14 +66723,18 @@ function wqList(ty) {
 function qItems(t, s) {
   if (t === "les") {
     const ex = (S.extra || {})[s] || [];
-    return plannedUnits(s)
-      .filter((u) => rank[statusOf(u.k)] < 2)
+    return pinOrder(
+      s,
+      plannedUnits(s)
+        .filter((u) => rank[statusOf(u.k)] < 2)
+        .map((u) => ({ u })),
+    )
+      .map((x) => x.u)
       .filter((u, i) => ui.qall || i < 12 || ex.includes(u.k))
       .map((u) => ({
         ref: "les:" + u.k,
         u,
         title: chT(u),
-        sub: `${u.board === "gen" ? "DeepKids track" : u.book} · ${sessionsFor(u)} days`,
         open: `data-act="chapter" data-k="${u.k}"`,
         rm: ex.includes(u.k),
       }));
@@ -66613,31 +66811,35 @@ function planLesson(s, k) {
   if (!plannedUnits(s).some((z) => z.k === k))
     S.extra = { ...(S.extra || {}), [s]: [...new Set([...((S.extra || {})[s] || []), k])] };
 }
+// puts a lesson in its subject's queue. "first": the very front; "soon": right after whatever is already started, ahead of
+// everything not begun; "last": after all of this class's topics
+function qPlace(s, k, where) {
+  planLesson(s, k);
+  const nx = ((S.next || {})[s] || []).filter((x) => x !== k),
+    cur = plannedAt(s, S.levels[s])
+      .filter((z) => rank[statusOf(z.k)] < 2 && z.k !== k)
+      .map((z) => z.k),
+    all = [...new Set([...nx, ...cur])],
+    begun = all.filter((x) => statusOf(x) === "learning");
+  S.next = {
+    ...(S.next || {}),
+    [s]:
+      where === "first"
+        ? [k, ...nx]
+        : where === "soon"
+          ? [...begun, k, ...nx.filter((x) => !begun.includes(x))]
+          : [...all, k],
+  };
+  S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
+}
+// takes a lesson out of the order the family set; it goes back to its own place in the plan
+const qDrop = (s, k) => (S.next = { ...(S.next || {}), [s]: ((S.next || {})[s] || []).filter((x) => x !== k) });
 function qPut(ty, s, r, where) {
   const key = r.slice(r.indexOf(":") + 1);
   if (ty === "les") {
-    const k = key,
-      u = unitBy(k);
-    planLesson(s, k);
-    const nx = ((S.next || {})[s] || []).filter((x) => x !== k),
-      cur = plannedAt(s, S.levels[s])
-        .filter((z) => rank[statusOf(z.k)] < 2 && z.k !== k)
-        .map((z) => z.k);
-    // "soon": right after whatever is already started, ahead of everything not begun; "last": after all of this class's topics
-    const all = [...new Set([...nx, ...cur])],
-      begun = all.filter((x) => statusOf(x) === "learning");
-    S.next = {
-      ...(S.next || {}),
-      [s]:
-        where === "first"
-          ? [k, ...nx]
-          : where === "soon"
-            ? [...begun, k, ...all.filter((x) => !begun.includes(x))]
-            : [...all, k],
-    };
-    S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
+    qPlace(s, key, where);
     commit();
-    return qPos(u);
+    return qPos(unitBy(key));
   }
   const W = weekSt(),
     w = { ...(W[key] || {}) };
@@ -66780,16 +66982,29 @@ function newView() {
     (x) => taskRow(x, queueExtra(x)),
   );
 }
-// the kinds of work (Lessons, Projects…) as tabs, each with how many are in the list, and the subject filter under them
 // Unschooling families have topics, not lessons
 const workName = (k) => (S.unschool && k === "les" ? "Topics" : WORK_TYPES[k][0]);
-const workTabs = (t, count) =>
-  `<div class="seg qtypes">${Object.entries(WORK_TYPES)
-    .map(
-      ([k, [, ic]]) =>
-        `<button aria-pressed="${k === t}" data-act="tqt" data-t="${k}">${ic} ${workName(k)}${count(k) == null ? "" : ` <small>${count(k)}</small>`}</button>`,
-    )
-    .join("")}</div>`;
+// Plan → Lessons: which section (Up next, To finish, Refresher), then the kind of work with how many are in its list, then more
+const lessonChips = (t, count, more = "") =>
+  `<div class="chipbar">${chipSel(
+    "seg",
+    "v",
+    "Section",
+    PLANTABS.find((g) => g[1].includes("next"))[1].map((v) => [v, SEGS.week.find((x) => x[0] === v)[1]]),
+    seg("week"),
+    "on",
+    'data-k="week"',
+  )}${
+    t
+      ? chipSel(
+          "tqt",
+          "t",
+          "Kind of work",
+          Object.keys(WORK_TYPES).map((k) => [k, workName(k) + (count(k) == null ? "" : " · " + count(k))]),
+          t,
+        )
+      : ""
+  }${more}</div>`;
 // what comes next in a kind of work: what you queued, then what the planned units hold, in plan order
 const upList = (t) => {
   const q = wqList(t),
@@ -66800,18 +67015,31 @@ const upList = (t) => {
 // finished the next one takes its place
 // the project row counts as done on the day the family started the project (a project that runs several days) or finished it
 function projectDoneOn(pj, date) {
-  if (!pj.ref?.startsWith("fx:")) return false;
-  const [id, pid] = pj.ref.slice(3).split("|"),
-    D = fxSt().done[id] || {};
+  const D = fxSt().done[pj.u.c?.unit] || {},
+    pid = pj.id;
   return D["start:" + pid] === date || D["at:" + pid] === date;
 }
 function nextProject() {
   if (_planMemo && "proj" in _planMemo) return _planMemo.proj;
   const L = workItems(true).filter((x) => x.ty === "proj"),
-    q = new Set(wqList("proj").map((x) => x.ref)),
-    pj = L.find((x) => x.state === "going") || L.find((x) => q.has(x.ref)) || L[0] || null;
+    pj = L.find((x) => x.state === "going") || wqList("proj")[0] || L[0] || null;
   if (_planMemo) _planMemo.proj = pj;
   return pj;
+}
+// a game for the weekend: one you queued, else one left over from a finished unit; the game played that day stays, ticked
+function weekendGame(date) {
+  const L = workItems().filter((x) => x.ty === "game"),
+    played = Object.entries(fxSt().done).flatMap(([id, D]) =>
+      fxParts({ id })
+        .filter((p) => p[2] === "games" && D["at:" + p[0]] === date)
+        .map((p) => ({
+          id: p[0],
+          title: p[1],
+          u: unitBy("unit|" + id),
+          open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
+        })),
+    )[0];
+  return played || wqList("game")[0] || L.find((x) => x.rest) || null;
 }
 // everything started or reached but not tried, in one list per kind; each row says which it is
 function finishView() {
@@ -66821,7 +67049,7 @@ function finishView() {
         ...(k === "les" ? lessonsGoing() : []),
         ...workItems().filter((x) => x.ty === k && (x.state === "going" || x.pend)),
       ]);
-  let h = `<section class="sec">${workTabs(t, (k) => items(k).length)}${subjChips()}`;
+  let h = `<section class="sec">${lessonChips(t, (k) => items(k).length, subjChips())}`;
   const L = items(t),
     Q = t === "qz" && S.qzopen?.run;
   if (Q)
@@ -66836,30 +67064,55 @@ function finishView() {
 function queuesView() {
   const t = WORK_TYPES[ui.tq] ? ui.tq : "les",
     s = S.subjects.includes(ui.qs) ? ui.qs : S.subjects[0];
-  let h = `<section class="sec">${workTabs(t, (k) => (k === "les" ? null : upList(k).length))}`;
+  const chips = (more) =>
+    `<section class="sec">${lessonChips(t, (k) => (k === "les" ? null : upList(k).length), more)}`;
   if (t !== "les") {
     const L = upList(t);
     return (
-      h +
-      subjChips() +
+      chips(subjChips()) +
       (L.length
         ? `<div class="col" style="gap:8px">${L.map((x) => taskRow(x, queueExtra(x))).join("")}</div>`
         : `<p class="note">No ${workName(t).toLowerCase()} coming up${qfOf() === "all" ? "" : " in " + SUBJ[qfOf()]}.</p>`) +
       `</section>`
     );
   }
-  if (S.unschool) return h + uwQueue() + "</section>"; // no dated lesson queue: the units matched to their interests
-  if (S.subjects.length > 1)
-    h += `<div class="seg">${S.subjects.map((x) => `<button aria-pressed="${x === s}" data-act="qsub" data-s="${x}">${SUBJ[x]}</button>`).join("")}</div>`;
+  if (S.unschool) return chips("") + uwQueue() + "</section>"; // no dated lesson queue: the units matched to their interests
   const L = qItems("les", s),
-    first = {},
-    mv = (x, d, on, lab, ch) =>
-      `<button class="iconbtn qb" data-act="qmv" data-ty="les" data-s="${s}" data-r="${esc(x.ref)}" data-d="${d}" ${on ? "" : "disabled"} aria-label="${lab}">${ch}</button>`;
+    first = {};
   schedule(s, 400).forEach((x) => (first[x.u.k] = first[x.u.k] || x.date));
-  L.forEach((x) => (x.when = first[x.u.k]));
-  h += `<div class="row"><button class="btn soft sm" data-act="qshuf" data-ty="les" data-s="${s}">${icon("spark")}Shuffle</button></div>`;
+  let h = chips(
+    (S.subjects.length > 1
+      ? chipSel(
+          "qsub",
+          "s",
+          "Subject",
+          S.subjects.map((x) => [x, SUBJ[x]]),
+          s,
+        )
+      : "") +
+      `<button class="chip chipend" data-act="qshuf" data-ty="les" data-s="${s}">${icon("spark")}Shuffle</button>`,
+  );
+  // the next lesson as a big picture, the rest as rows; ⠿ is dragged, or tapped for buttons that do the same
+  const when = (x) => {
+      const d = first[x.u.k];
+      return d ? (d === today ? "Today" : "Starts " + fmt(d)) : "Later";
+    },
+    row = (x, i) => {
+      const n = sessionsFor(x.u),
+        mv = (d, on, name) =>
+          `<button class="btn soft sm" data-act="qmv" data-ty="les" data-s="${s}" data-r="${esc(x.ref)}" data-d="${d}" ${on ? "" : "disabled"}>${name}</button>`;
+      return `<div class="qrow2${i ? "" : " qfirst"}${x.ref === ui.flash ? " flash" : ""}" data-r="${esc(x.ref)}">${
+        i
+          ? `<button class="plain qtitle" ${x.open}><img class="qpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><span><b>${esc(x.title)}</b><span class="xs muted">${when(x)} · ${n} day${n > 1 ? "s" : ""}</span></span></button>`
+          : bigCard(x.u, `${when(x)} · ${SUBJ[s]}`)
+      }<button class="plain dh" data-act="qmove" data-r="${esc(x.ref)}" aria-expanded="${ui.qmove === x.ref}" aria-label="Move: ${esc(x.title)}">⠿</button>${
+        ui.qmove === x.ref
+          ? `<div class="row qacts">${mv(-1, i > 0, "Up")}${mv(1, i < L.length - 1, "Down")}${x.rm ? `<button class="btn soft sm" data-act="qx" data-ty="les" data-s="${s}" data-r="${esc(x.ref)}">Take out</button>` : ""}</div>`
+          : ""
+      }</div>`;
+    };
   h += L.length
-    ? `<div class="qlist" data-ty="les" data-s="${s}">${L.map((x, i) => `<div class="qrow2${x.ref === ui.flash ? " flash" : ""}" data-r="${esc(x.ref)}"><span class="qn">${i + 1}</span><button class="plain qtitle" ${x.open}><b>${esc(x.title)}</b><br><span class="xs muted">${esc(x.sub)}</span></button><div class="qfoot"><span class="chip qwhen">${x.when ? (x.when === today ? "Starts today" : "Starts " + fmt(x.when)) : "Later"}</span><span class="row qacts"><span class="dh" aria-hidden="true">⠿</span>${mv(x, -1, i > 0, "Move up", "▲")}${mv(x, 1, i < L.length - 1, "Move down", "▼")}${x.rm ? `<button class="iconbtn qb" data-act="qx" data-ty="les" data-s="${s}" data-r="${esc(x.ref)}" aria-label="Take out">${icon("close")}</button>` : ""}</span></div></div>`).join("")}</div>`
+    ? `<div class="qlist" data-ty="les" data-s="${s}">${L.map(row).join("")}</div>`
     : `<p class="note">No chapters waiting.</p>`;
   const all = plannedUnits(s).filter((u) => rank[statusOf(u.k)] < 2).length;
   if (all > 12)
@@ -66903,10 +67156,6 @@ function initDrag() {
     if (after !== D.row.nextElementSibling || (!after && D.row !== D.list.lastElementChild)) {
       D.list.insertBefore(D.row, after || null);
       D.moved = true;
-      [...D.list.children].forEach((r, i) => {
-        const n = r.querySelector(".qn");
-        if (n) n.textContent = i + 1;
-      });
     }
     if (e.clientY < 90) scrollBy(0, -14);
     else if (e.clientY > innerHeight - 130) scrollBy(0, 14);
@@ -67617,7 +67866,7 @@ function viewPlanner() {
   if (k === "refresh")
     return (
       head +
-      `<section class="sec"><div class="sech"><h3>Today's refresher</h3></div>${rfsetBody()}</section>` +
+      `<section class="sec">${lessonChips()}<div class="sech"><h3>Today's refresher</h3></div>${rfsetBody()}</section>` +
       fxPractiseAll() +
       `<section class="sec">${quizBtn}</section>`
     );
@@ -68225,6 +68474,16 @@ Object.assign(ACT, {
   wfguide(b, e, a, k) {
     sfx("flip");
     openSheet({ mode: "wfguide" });
+  },
+  qf(b) {
+    ui.qf = b.dataset.s;
+    sfx("tap");
+    render();
+  },
+  qmove(b) {
+    ui.qmove = ui.qmove === b.dataset.r ? null : b.dataset.r;
+    sfx("tap");
+    render();
   },
   tqt(b, e, a, k) {
     ui.tq = b.dataset.t;
@@ -68855,12 +69114,12 @@ Object.assign(ACT, {
 });
 
 /* Progress: subjects, time, work, history, school reports and documents */
-/* subject filter for the work lists (lessons have their own subject row) */
+/* subject filter for the work lists (lessons have their own) */
 const qfOf = () => (S.subjects.includes(ui.qf) ? ui.qf : "all");
-// a small labelled dropdown, only when there is more than one subject to choose from
+// which subject to show, only when there is more than one to choose from
 const subjChips = () =>
   S.subjects.length > 1
-    ? `<label class="row sm" style="align-items:center;gap:8px">Subject <select class="inp" id="qfSel" style="width:auto;height:40px">${["all", ...S.subjects].map((x) => `<option value="${x}" ${qfOf() === x ? "selected" : ""}>${x === "all" ? "All subjects" : SUBJ[x]}</option>`).join("")}</select></label>`
+    ? chipSel("qf", "s", "Subject", [["all", "All subjects"], ...S.subjects.map((x) => [x, SUBJ[x]])], qfOf())
     : "";
 const bySubj = (L) => (qfOf() === "all" ? L : L.filter((x) => x.u?.subj === qfOf()));
 /* reorder: the moved items keep the slots they had, so a filtered list reorders only itself */
@@ -69129,7 +69388,6 @@ const EXPLORE_TYPES = {
   jny: ["Journeys", "🧭"],
   why: ["Why questions", "❔"],
   triv: ["Trivia rounds", "🎲"],
-  game: ["Games", "🎯"],
   book: ["Books read", "📖"],
   paper: ["Research papers", "📄"],
   web: ["Websites", "🌐"],
@@ -69137,7 +69395,7 @@ const EXPLORE_TYPES = {
 const exploreTranscript = () => {
   const L = exploreDone();
   return L.length
-    ? `<h2>Explored beyond lessons</h2><table><tr><th>Date</th><th>What</th><th>Kind</th><th>Part of</th></tr>${L.map((x) => `<tr><td>${x.date ? esc(fmt(x.date)) : ""}</td><td>${esc(x.sub2)}</td><td>${EXPLORE_TYPES[x.ty][0]}</td><td>${esc(x.title)}</td></tr>`).join("")}</table>`
+    ? `<h2>Explored beyond lessons</h2><table><tr><th>Date</th><th>What</th><th>Kind</th><th>Part of</th></tr>${L.map((x) => `<tr><td>${x.date ? esc(fmt(x.date)) : ""}</td><td>${esc(x.sub2)}</td><td>${DONE_TYPES[x.ty][0]}</td><td>${esc(x.title)}</td></tr>`).join("")}</table>`
     : "";
 };
 // the kinds in History: the kinds of work, what was explored, and things done outside the app
@@ -69251,33 +69509,20 @@ function startedSec() {
 function viewJourneyTabs() {
   const k = seg("journey"),
     kid = esc(S.child || "Your child");
-  let h = pageHead(`${kid}'s progress`) + segBar("journey") + `</section>`;
-  if (k === "overview") {
-    const o = viewJourney0().replace(
-      /<button class="menurow" data-act="(rem|told|track|uploads|school|folder|todo|hist)"[\s\S]*?<\/button>/g,
-      "",
-    );
-    const [, subjects, rest] = o
-      .replace(
-        /^<section class="sec pagetop"><div class="sech"><h1[^>]*>[^<]*<\/h1>[\s\S]*?<\/div>/,
-        '<section class="sec"><div class="sech"><h3>By subject</h3></div>',
-      )
-      .match(/^([\s\S]*?<\/section>)([\s\S]*)$/);
-    // Unschooling: the subjects, then skills and life; the school comparison has its own section
-    h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${startedSec()}${S.unschool ? lifeTab() : ""}${rest}`;
-  } else if (k === "time") h += `<section class="sec">${trackView()}</section>`;
+  let h = pageHead(`${kid}'s ${k === "overview" ? "sky" : "progress"}`) + segBar("journey") + `</section>`;
+  if (k === "overview") h += overviewView();
+  else if (k === "time") h += `<section class="sec">${trackView()}</section>`;
   else if (k === "history") h += doneHistory();
   else if (k === "life")
     h +=
       (S.unschool ? "" : lifeTab()) +
-      `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--leaf)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
+      `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--forest)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
   else
     h +=
-      (S.unschool
-        ? (onTrackView() ||
-            `<section class="sec"><p class="note">Nothing to compare yet. It fills in when a subject has a class to measure against.</p></section>`) +
-          jPart("beyond")
-        : "") + `<section class="sec">${schoolView()}</section>`;
+      (onTrackView() ||
+        `<section class="sec"><p class="note">Nothing to compare yet. It fills in when a subject has a class to measure against.</p></section>`) +
+      (S.unschool ? jPart("beyond") : "") +
+      `<section class="sec">${schoolView()}</section>`;
   return h;
 }
 const TBOARDS = [
@@ -69958,7 +70203,7 @@ function uploadsView() {
   setSheetTitle("Uploads");
   const U = (S.work || []).slice().sort((a, b) => ((b.date || "") < (a.date || "") ? -1 : 1)),
     P = ui.up;
-  let h = `<label class="drop ${P ? "busy" : ""}">${blob("var(--leaf)", 5, "wow", "", 'width="48" height="48"')}<b>${P ? (P.step === "tag" ? "Reading and filing…" : `Saving ${P.i} of ${P.n}…`) : "Add photos, videos and files"}</b><span class="xs muted">${P ? "Keep this open for a moment." : "Pick as many as you like: worksheets, drawings, notebook pages, experiments, outings. DeepKids matches each to the day and chapter. Nothing to fill in."}</span><input type="file" id="upFiles" multiple accept="image/*,application/pdf,video/*,.doc,.docx,.ppt,.pptx" hidden ${P ? "disabled" : ""}></label>
+  let h = `<label class="drop ${P ? "busy" : ""}">${blob("var(--forest)", 5, "wow", "", 'width="48" height="48"')}<b>${P ? (P.step === "tag" ? "Reading and filing…" : `Saving ${P.i} of ${P.n}…`) : "Add photos, videos and files"}</b><span class="xs muted">${P ? "Keep this open for a moment." : "Pick as many as you like: worksheets, drawings, notebook pages, experiments, outings. DeepKids matches each to the day and chapter. Nothing to fill in."}</span><input type="file" id="upFiles" multiple accept="image/*,application/pdf,video/*,.doc,.docx,.ppt,.pptx" hidden ${P ? "disabled" : ""}></label>
   ${ASSETS ? "" : `<p class="xs muted">${NOFILES}</p>`}`;
   if (U.some(isImg) || showSt().length)
     h += `<button class="menurow" data-act="showopen"><span><b>Showcase</b><br><span class="xs muted">Pick photos and send family a private link</span></span></button>`;
@@ -70088,7 +70333,7 @@ const DID_LINE = {
   proj: (x, ch) => `<li>Finished: ${esc(x.title)} <span class="xs muted">${ch}</span></li>`,
   start: (x, ch) => `<li>Started: ${esc(x.title)} <span class="xs muted">${ch}</span></li>`,
   ev: (x) => evLogLine(x),
-  explore: ({ x }) => `<li>${EXPLORE_TYPES[x.ty][1]} ${esc(x.sub2)} <span class="xs muted">${esc(x.title)}</span></li>`,
+  explore: ({ x }) => `<li>${DONE_TYPES[x.ty][1]} ${esc(x.sub2)} <span class="xs muted">${esc(x.title)}</span></li>`,
   check: (x) => `<li>Checked on: ${esc(x.title)}</li>`,
   life: (x) =>
     `<li>${LIFEK[x.m.kind][0]} ${esc(x.title)}${x.m.mins ? ` <span class="xs muted">${hmin(x.m.mins)}</span>` : ""}</li>`,
@@ -70936,105 +71181,120 @@ function jsubView() {
 }
 const ring = (p, col) =>
   `<svg class="ring" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" fill="none" stroke="var(--sunk)" stroke-width="5"/><circle cx="22" cy="22" r="18" fill="none" stroke="${col}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${113 * p} 113" transform="rotate(-90 22 22)"/><text x="22" y="26" text-anchor="middle" font-family="Fredoka,sans-serif" font-size="10" font-weight="600" fill="var(--ink)">${Math.round(p * 100)}%</text></svg>`;
-/* the overview's subject tiles: each subject is a constellation, one star for each unit (or chapter) in this year's plan;
-   a star lights up when it is done, and the lit stars join up */
-function skyStats(s) {
-  const L = [...new Map(plannedAt(s, S.levels[s]).map((u) => [u.k, u])).values()],
-    units = L.some((u) => u.board === "unit"),
-    isDone = (u) => rank[statusOf(u.k)] >= 2,
-    D = L.filter(isDone),
-    topic = (u) => DATA.units?.[u.c?.unit]?.topic;
-  return {
-    L,
-    D,
-    units,
-    started: L.filter((u) => statusOf(u.k) === "learning").length,
-    topics: units ? new Set(L.map(topic)).size : 0,
-    topicsDone: units ? new Set(D.map(topic)).size : 0,
-    levels: [...new Set(D.map((u) => u.level))].sort(),
-  };
-}
-function skyTile(s) {
-  const x = skyStats(s),
-    n = x.L.length,
-    seed = hsh(s),
-    jit = (i, k) => ((hsh(s + i + k) % 1000) / 1000 - 0.5) * 7,
-    P = x.L.map((u, i) => {
-      const a = i * 2.39996 + (seed % 7),
-        r = 6 + 36 * Math.sqrt((i + 0.5) / Math.max(n, 1));
-      return [
-        60 + r * 1.25 * Math.cos(a) + jit(i, "x"),
-        50 + r * 0.95 * Math.sin(a) + jit(i, "y"),
-        x.D.includes(u),
-        statusOf(u.k) === "learning",
-      ];
+/* The overview's night sky: one star for each lesson in this year's plan, and for anything finished outside it. A star lights
+   up when its lesson is finished, and the lit ones join up. They stand in clusters: the areas of a subject planned by units,
+   or the whole subject when the plan is a board's chapters. */
+function skyGroups() {
+  const finished = [...Object.keys(S.progress), ...Object.keys(fxSt().done).map((id) => "unit|" + id)]
+      .filter((k) => rank[statusOf(k)] >= 2)
+      .map(unitByK)
+      .filter(Boolean),
+    G = {};
+  S.subjects.forEach((s) => {
+    const plan = plannedAt(s, S.levels[s]),
+      byArea = plan.some((u) => u.board === "unit"),
+      L = new Map([...plan, ...finished.filter((u) => u.subj === s)].map((u) => [u.k, u]));
+    L.forEach((u) => {
+      const topic = DATA.units?.[u.board === "unit" ? u.c.unit : u.c?.units?.[0]?.id]?.topic,
+        name = (byArea && topic && areaOf(s, topic)) || SUBJ[s];
+      (G[name] = G[name] || { name, L: [], D: [] }).L.push(u);
+      if (rank[statusOf(u.k)] >= 2) G[name].D.push(u);
     });
-  // the lit stars join up, each to its nearest lit neighbour in turn
-  const lit = P.filter((q) => q[2]),
+  });
+  return Object.values(G);
+}
+function skyCluster(g) {
+  const n = g.L.length,
+    jit = (i, k) => ((hsh(g.name + i + k) % 1000) / 1000 - 0.5) * 9,
+    P = g.L.map((u, i) => {
+      const a = i * 2.39996 + (hsh(g.name) % 7),
+        r = 6 + 36 * Math.sqrt((i + 0.5) / n);
+      return [60 + r * 1.25 * Math.cos(a) + jit(i, "x"), 42 + r * 0.85 * Math.sin(a) + jit(i, "y"), g.D.includes(u)];
+    }),
+    // the lit stars join up, each to its nearest lit neighbour in turn
+    lit = P.filter((q) => q[2]),
     path = lit.length ? [lit.shift()] : [];
   while (lit.length) {
-    const [ax, ay] = path[path.length - 1];
-    let b = 0;
-    lit.forEach((q, i) => {
-      if (Math.hypot(q[0] - ax, q[1] - ay) < Math.hypot(lit[b][0] - ax, lit[b][1] - ay)) b = i;
-    });
-    path.push(lit.splice(b, 1)[0]);
+    const [ax, ay] = path[path.length - 1],
+      far = (q) => Math.hypot(q[0] - ax, q[1] - ay);
+    path.push(lit.splice(lit.indexOf(lit.reduce((a, q) => (far(q) < far(a) ? q : a))), 1)[0]);
   }
   const f = (v) => v.toFixed(1),
     lines = path
       .slice(1)
       .map((q, i) => `<line x1="${f(path[i][0])}" y1="${f(path[i][1])}" x2="${f(q[0])}" y2="${f(q[1])}"/>`)
       .join(""),
-    stars = P.map(([px, py, on, half]) =>
+    stars = P.map(([x, y, on]) =>
       on
-        ? `<circle class="glow" cx="${f(px)}" cy="${f(py)}" r="5"/><circle class="on" cx="${f(px)}" cy="${f(py)}" r="2.4"/>`
-        : `<circle class="${half ? "half" : "off"}" cx="${f(px)}" cy="${f(py)}" r="${half ? 2 : 1.5}"/>`,
-    ).join(""),
-    what = x.units ? "topics" : "chapters",
-    lv = x.levels.length
-      ? ` · Level${x.levels.length > 1 ? `s ${x.levels[0]}–${x.levels.at(-1)}` : " " + x.levels[0]}`
-      : "",
-    more = `<small>${x.started} started${x.units && x.D.length ? ` · ${x.topicsDone} of ${x.topics} themes${lv}` : ""}</small>`;
-  return `<button class="skyt ${subjClass(s)}" data-act="jsub" data-s="${s}"><b>${SUBJ[s]}</b><em class="num">${n ? Math.round((100 * x.D.length) / n) : 0}%</em><svg viewBox="0 0 120 100" aria-hidden="true"><g class="ln">${lines}</g>${stars}</svg><span>${x.D.length} of ${n} ${what} done</span>${more}</button>`;
+        ? `<circle class="glow" cx="${f(x)}" cy="${f(y)}" r="7"/><circle class="on" cx="${f(x)}" cy="${f(y)}" r="3"/>`
+        : `<circle class="off" cx="${f(x)}" cy="${f(y)}" r="1.4"/>`,
+    ).join("");
+  return `<button class="plain skyc" data-act="skyc" data-g="${esc(g.name)}"><svg viewBox="0 0 120 84" aria-hidden="true"><g class="ln">${lines}</g>${stars}</svg><b>${esc(g.name)}</b><small>${g.D.length} of ${n}</small></button>`;
 }
-function viewJourney0() {
-  const kid = esc(S.child || "Your child"),
+// a cluster tapped: its lessons, the finished ones first
+function skyView() {
+  const g = skyGroups().find((x) => x.name === ui.sheet.g);
+  setSheetTitle(ui.sheet.g);
+  if (!g) return `<p class="note">Nothing here yet.</p>`;
+  return `<p class="sm muted">${g.D.length} of ${g.L.length} finished. Tap one to open it.</p><div class="col" style="gap:8px">${[
+    ...g.D,
+    ...g.L.filter((u) => !g.D.includes(u)),
+  ]
+    .map((u) => lessonRow(u, STATUS[statusOf(u.k)], ""))
+    .join("")}</div>`;
+}
+// one lesson as a row: its picture, its name and a line under it, with a button (html) at the end if it has one
+const lessonRow = (u, line, btn) =>
+  `<div class="trow"><button class="plain lessonrow" data-act="chapter" data-k="${esc(u.k)}"><img class="qpic" src="${esc(lessonPic(u))}" alt="" loading="lazy"><span><b>${esc(chT(u))}</b><span class="xs muted">${line}</span></span></button>${btn}</div>`;
+function overviewView() {
+  const kid = esc(S.child || "your child"),
+    G = skyGroups(),
+    lit = G.reduce((n, g) => n + g.D.length, 0),
+    T = trackData(),
+    days = Object.keys(T).filter((d) => d <= today && (dTot(T[d]) > 0 || T[d].did.length)),
+    week = days.filter((d) => d > addDays(today, -7)).reduce((n, d) => n + dTot(T[d]), 0),
+    made = doneItems().filter((x) => ["make", "proj", "exp", "act"].includes(x.ty)).length,
+    // known well: answered right enough times in the refresher. To look at again: a question whose last answer was wrong
+    known = learnedUnits().filter((u) => rfRight(u.k) >= RF_PER),
+    wrong = Object.fromEntries(fxRefs().map((x) => ["unit|" + x.id, x.n])),
+    again = [...new Map([...Object.keys(wrong).map(unitByK), ...masteryLists().not].map((u) => [u.k, u])).values()],
+    fig = (n, name) => `<div><b>${n}</b><span class="xs muted">${name}</span></div>`,
+    list = (title, L, row) =>
+      L.length
+        ? `<section class="sec"><h2>${title}</h2><div class="col" style="gap:8px">${L.slice(0, 3).map(row).join("")}</div></section>`
+        : "",
+    menu = (attrs, art, name, line) =>
+      `<button class="menurow" ${attrs}>${art}<span><b>${name}</b><br><span class="xs muted">${line}</span></span>${icon("next")}</button>`,
+    face = (...a) => blob(...a, "", 'width="40" height="40"'),
     Qn = quotes().length,
-    W = workOf().length,
-    bs = boardsOn();
-  let h = `<section class="sec pagetop"><div class="sech"><h1>${kid}'s journey</h1>${kidBlob("", "happy", 'width="54" height="54"')}</div><div class="skygrid">${S.subjects.map(skyTile).join("")}</div></section>`;
-  const rows = [
-    [
-      "high",
-      "Highlights",
-      Qn || W ? `${Qn} answers in ${kid}'s words · ${W} photos` : "Answers and photos of work",
-      blob("var(--sun)", 4, "wow", "", 'width="40" height="40"'),
-    ],
-    ...(S.board !== "combined" && bs.length > 1
-      ? [
-          [
-            "board",
-            JOURNEY_TABS.board,
-            "What's done and what's due",
-            blob("var(--sky)", 13, "calm", "", 'width="40" height="40"'),
-          ],
-        ]
-      : []),
-    // Unschooling shows this under School comparison instead
-    ...(S.unschool
-      ? []
-      : [
-          [
-            "beyond",
-            JOURNEY_TABS.beyond,
-            "Free exploring",
-            blob("var(--gum)", 7, "happy", "", 'width="40" height="40"'),
-          ],
-        ]),
-  ];
-  h += `<section class="sec">${rows.map(([k, t, s, b]) => `<button class="menurow" data-act="jrsheet" data-p="${k}">${b}<span><b>${t}</b><br><span class="xs muted">${s}</span></span>${icon("next")}</button>`).join("")}</section>`;
-  h += rfCard();
-  return h;
+    W = workOf().length;
+  return `<section class="sec"><div class="skybox"><h2>${lit ? `${lit} star${lit > 1 ? "s" : ""} lit` : "The first star is waiting"}</h2><p>Every lesson ${kid} finishes lights a star. Tap a cluster to see its lessons.</p><div class="skygrid">${G.map(skyCluster).join("")}</div></div></section>
+   <section class="sec"><div class="figs">${fig(hmin(week), "this week")}${fig(days.length, days.length === 1 ? "day of learning" : "days of learning")}${fig(made, made === 1 ? "thing made" : "things made")}</div></section>
+   ${startedSec()}${S.unschool ? lifeTab() : ""}
+   ${list("Know it well", known, (u) => lessonRow(u, `${RF_PER} questions right when they came back`, ""))}
+   ${list("Worth another look", again, (u) => {
+     const n = wrong[u.k];
+     return lessonRow(
+       u,
+       n ? `${n} question${n > 1 ? "s" : ""} to try again` : "A question to go over",
+       n
+         ? `<button class="btn soft sm" data-fxprac="${esc(u.c.unit)}">Try</button>`
+         : `<button class="btn soft sm" data-act="chapter" data-k="${esc(u.k)}">Open</button>`,
+     );
+   })}
+   ${rfCard()}
+   <section class="sec"><h2>More about each subject</h2>${S.subjects.map((s) => menu(`data-act="jsub" data-s="${s}"`, face("var(--forest)", hsh(s) % 14, "happy"), SUBJ[s], "Every topic, the time spent and the learning path")).join("")}</section>
+   <section class="sec"><h2>How we compare with school</h2>${menu('data-act="seg" data-k="journey" data-v="school"', face("var(--peri)", 9, "calm"), "See the comparison", "Only if you want it. Also the school report and tests")}</section>
+   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn || W ? `${Qn} answers in ${kid}'s words · ${W} photos` : "Answers and photos of work")}${
+     S.board !== "combined" && boardsOn().length > 1
+       ? menu(
+           'data-act="jrsheet" data-p="board"',
+           face("var(--sky)", 13, "calm"),
+           JOURNEY_TABS.board,
+           "What's done and what's due",
+         )
+       : ""
+   }${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section>`;
 }
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
@@ -71055,6 +71315,10 @@ Object.assign(ACT, {
   jrsheet(b, e, a, k) {
     sfx("flip");
     openSheet({ mode: "jr", p: b.dataset.p });
+  },
+  skyc(b) {
+    sfx("flip");
+    openSheet({ mode: "sky", g: b.dataset.g });
   },
   jsub(b, e, a, k) {
     sfx("flip");
@@ -71476,14 +71740,21 @@ function obKeepName() {
   if (n) ob.d.child = n.value;
 }
 // the whole set-up is one small form: who is learning and how, with subjects and levels already chosen for the age
+// each track in two lines, and the rest, which opens with Read more
 const TRACK_SAY = {
-  combined:
+  combined: [
+    "Your child chooses what to learn, from 800+ units. Covers every board and goes further. Recommended.",
     "Kids are not limited to a set of topics decided by boards. You pick and choose what to learn. 1,000+ science concepts, each told across five levels, with more subjects coming in the same breadth and depth. We cover every concept any board covers, and go well beyond. Every day is planned and delivered in a structured way, and you keep the flexibility to change the plan any time. Every concept comes with stories, printable games, activities, experiments, worksheets, curated videos and open-ended questions that make you think, with multiple perspectives.",
-  board:
+  ],
+  board: [
+    "Your board's own books, chapter by chapter, with more to do and think about in each.",
     "Follow your chosen board and its books, with add-on content for every chapter: other ways to see it, deep thinking questions, activities, worksheets, experiments and curated videos that help the books stick and go a little deeper. Want learning that draws on all the boards together? Choose the DeepKids track.",
-  unschool:
-    "No fixed timetable. Tell us what your child is curious about and we bring DeepKids units on it. We also slip in new ideas, gently, and go deeper when they take to one. Add interests, or drop the ones they have outgrown, any time. Or tell the app what you are in the mood for today and get related stories, projects, games, activities, experiments, reading and curated videos.",
-  waldorf: "A way of teaching, not a board: stories, arts and handwork, the Indian way.",
+  ],
+  unschool: [
+    "No fixed timetable. Tell us what your child is curious about, and we bring units on it.",
+    "We also slip in new ideas, gently, and go deeper when they take to one. Add interests, or drop the ones they have outgrown, any time. Or tell the app what you are in the mood for today and get related stories, projects, games, activities, experiments, reading and curated videos.",
+  ],
+  waldorf: ["A way of teaching, not a board: stories, arts and handwork, the Indian way."],
 };
 // what a board with age bands means for the family's classes
 const bandNote = (boards) =>
@@ -71496,7 +71767,7 @@ const obBoardSubjects = (d) => ["math", "eng", "hin", "sci"].filter((s) => subjO
 const obTrack = (d) => {
   const isB = ["ncert", "cambridge", "nios"].includes(d.board),
     cur = d.unschool ? "unschool" : isB ? "board" : d.board,
-    say = cur === "combined" ? TRACK_SAY.combined + " Recommended." : TRACK_SAY[cur];
+    [say, more] = TRACK_SAY[cur];
   // Waldorf is not offered to new families for now; a family already on it keeps its button
   const CARD = {
     board: ["Board", "Follow NCERT, Cambridge or NIOS chapter by chapter, made deeper."],
@@ -71520,7 +71791,9 @@ const obTrack = (d) => {
     ...(d.board === "waldorf" ? [["waldorf", 'data-b="waldorf"', "Waldorf"]] : []),
   ]
     .map(([k, a, n]) => `<button type="button" aria-pressed="${cur === k}" ${a}>${n}</button>`)
-    .join("")}</div><span class="xs muted tracksay">${say}</span></div>
+    .join(
+      "",
+    )}</div>${more ? `<details class="tracksay"><summary>${say} <span class="link">Read more</span></summary><p>${more}</p></details>` : `<p class="tracksay">${say}</p>`}</div>
     ${
       isB
         ? `<div class="field"><span>Which board?</span><div class="row chips">${[
@@ -74708,12 +74981,20 @@ const GUIDE = {
     ],
   ],
   "week:next": [
-    [".qtypes", "What comes next", "Lessons, projects, experiments and activities, each in the order they will come."],
-    [".qlist", "Change the order", "Drag a lesson up or down to do it sooner or later."],
+    [
+      ".chipbar",
+      "What comes next",
+      "The second button changes the list: lessons, projects, games and more, each in the order they will come.",
+    ],
+    [
+      ".qlist",
+      "Change the order",
+      "Drag a lesson by its dots to do it sooner or later, or tap the dots to move it one step.",
+    ],
   ],
   "week:finish": [
     [
-      ".qtypes",
+      ".chipbar",
       "Started, not finished",
       "Anything your child began and left half-way, a quiz too, waits here until it is done.",
     ],
@@ -74741,9 +75022,9 @@ const GUIDE = {
   ],
   "journey:overview": [
     [
-      ".progrid",
-      "Each subject",
-      "How far each subject has come this year, and how that compares with school. Tap a subject to see every topic.",
+      ".skybox",
+      "The night sky",
+      "Every lesson your child finishes lights a star. Tap a cluster to see its lessons. School comparison is further down, if you want it.",
     ],
   ],
   "journey:time": [[".tiles", "Time spent learning", "Minutes and study days, by day, week or month."]],
@@ -74757,18 +75038,18 @@ const GUIDE = {
   ],
   "journey:school": [
     [
-      ".pagetop + .sec .row",
+      ".sec:has([data-sch])",
       "A record for a school",
       "A transcript of everything covered at home, to download or print.",
     ],
     [".exsec", "Entrance test", "Make a practice paper for the school your child is going to."],
   ],
   "library:topics": [
-    [".pagetop + .sec .card", "Search", "Search any topic, or browse every chapter below."],
+    [".libfind", "Search", "Search any topic, or browse every one below."],
     [
-      ".card.fxnew",
-      "Full DeepKids lessons",
-      "Each unit is a whole lesson to scroll through: story, activities, games, worksheets and a quiz.",
+      ".topicgrid",
+      "Every topic",
+      "Tap one to see its units. Each unit is a whole lesson: story, activities, games, worksheets and a quiz.",
     ],
   ],
   "library:shelf": [
@@ -74806,33 +75087,27 @@ const GUIDE = {
       "Add a PDF or photos of pages. DeepKids reads them and puts each part with the matching lesson.",
     ],
   ],
-  stream: [[".strmlist", "Things to make by hand", "Origami, kolam, secret codes and more. Tap one to open it."]],
+  stream: [[".strmtiles", "Things to make by hand", "Origami, kolam, secret codes and more. Tap one to open it."]],
 };
 // Tips about a whole page (its tabs): shown with the first of its screens a parent sees, and whenever they tap ?
 const GUIDEPAGE = {
   week: [
-    [".segmain", "Plan has four tabs", "Calendar, Lessons, Shopping and Settings."],
-    [
-      ".pagetop > .seg:not(.segmain)",
-      "The small switch",
-      "Some tabs hold more than one page. Calendar also has the Planner; Lessons has Up next, To finish and the Refresher.",
-    ],
+    [".segmain", "Plan has four tabs", "Planner, Calendar, Lessons and Shopping."],
+    [".chipbar", "The dark button", "In Lessons, it switches between Up next, To finish and the Refresher."],
   ],
   journey: [
     [
       ".segmain",
       "Progress has four tabs",
-      "Overview is each subject. Time is the hours and everything finished. Skills and photos is skills, photos and files. School is the report for a school.",
+      "Overview is the night sky. Time is the hours. Skills is skills, photos and files. History is everything finished.",
     ],
   ],
   library: [
     [
-      ".segmain",
-      "The Library has four tabs",
-      "Knowledge Base (lessons, games, research papers, lenses and what you have hearted), HomeShelf (what you have at home, and your notes), Curated and Book Recommendations.",
+      ".chipseg",
+      "Everything in the Library",
+      "Lessons, games, papers, what you have at home, books, videos and more. Swipe the row sideways to see them all.",
     ],
-    [".tabmenu", "See them all", "Tap the arrow for a list of all four tabs and what each holds."],
-    [".pagetop > .seg:not(.segmain)", "The small switch", "A tab with more than one page has a switch like this one."],
   ],
 };
 // the screen the parent is on, as a key of GUIDE
@@ -75009,44 +75284,32 @@ function scrollBack(root, snap) {
 }
 const SEGS = {
   week: [
-    ["days", "Planner", "Tell DeepKids your plans, answer its questions, and see your classes and to-dos."],
-    ["cal", "Calendar", "Your plan by day, week, month or year, and where you add classes, trips and to-dos."],
-    [
-      "next",
-      "Up next",
-      "What comes next: lessons, projects, experiments, activities, worksheets and quizzes from your planned units.",
-    ],
-    ["finish", "To finish", "What your child started, and what is still to try, by kind and subject."],
-    [
-      "shop",
-      "Shopping",
-      "Everything to buy or gather for the lessons ahead: tomorrow, this week, this month or this year.",
-    ],
-    ["refresh", "Refresher", "Past topics your child goes back over, so they stick."],
+    ["days", "Planner"],
+    ["cal", "Calendar"],
+    ["next", "Up next"],
+    ["finish", "To finish"],
+    ["shop", "Shopping"],
+    ["refresh", "Refresher"],
   ],
   tasks: [
-    ["going", "Started", "Started and not finished yet: lessons, worksheets, quizzes, projects and more"],
-    ["new", "Not started", "From lessons you've done: things that weren't started yet"],
-    ["queue", "Queues", "What comes next for each kind. Drag or use the arrows to change the order"],
+    ["going", "Started"],
+    ["new", "Not started"],
+    ["queue", "Queues"],
   ],
   journey: [
-    ["overview", "Overview", "How each subject is going, chapter by chapter"],
-    ["time", "Time", "Hours of learning by day, week or month"],
-    [
-      "life",
-      "Skills and photos",
-      "Classes, skills and learning from life, and photos and files of what your child made",
-    ],
-    ["school", "School", "How it compares with school, the report, the entrance test and a folder to send"],
-    ["history", "History", "Everything finished, by kind and subject, newest first"],
+    ["overview", "Overview"],
+    ["time", "Time"],
+    ["life", "Skills"],
+    ["school", "School"],
+    ["history", "History"],
   ],
 };
-// Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.
+// Plan shows four tabs. Lessons holds three sections, chosen with the first chip under the tabs (lessonChips).
 const PLANTABS = [
-  ["Planner", ["days"], "Tell DeepKids your plans, and see your classes and to-dos"],
-  ["Calendar", ["cal"], "Your month and each day, and where you add things"],
-  ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
-  ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
+  ["Planner", ["days"]],
+  ["Calendar", ["cal"]],
+  ["Lessons", ["next", "finish", "refresh"]],
+  ["Shopping", ["shop"]],
 ];
 const seg = (k) => {
   ui.seg = ui.seg || {};
@@ -75056,13 +75319,24 @@ const seg = (k) => {
 function segBar(k) {
   const cur = seg(k),
     attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
-  if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
-  return groupTabs(PLANTABS, SEGS.week, cur, attrs);
+  // Plan's tabs hold more than one section each; School is a page of its own, opened from Progress
+  if (k === "week")
+    return pageTabs(
+      PLANTABS.map(([n, vs]) => [vs[0], n]),
+      PLANTABS.find((g) => g[1].includes(cur))[1][0],
+      attrs,
+    );
+  return pageTabs(
+    SEGS[k].filter((x) => x[0] !== "school"),
+    cur === "school" ? "overview" : cur,
+    attrs,
+  );
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
   tab,
   lt: ui.lt,
+  btopic: ui.btopic,
   strm: ui.strm,
   strmOpen: ui.strmOpen,
   pv: ui.pv,
@@ -75091,6 +75365,7 @@ function navBack() {
   navRestoring = true;
   tab = s.tab;
   ui.lt = s.lt;
+  ui.btopic = s.btopic;
   ui.strm = s.strm;
   ui.strmOpen = s.strmOpen;
   ui.pv = s.pv;
@@ -75273,6 +75548,7 @@ const sheetViews = () => ({
   more: moreView,
   pl: plView,
   jr: jrView,
+  sky: skyView,
   learn: learnView,
   player: playerView,
   chapter: chapterView,
@@ -75382,6 +75658,7 @@ function drawAll() {
   sciMerge();
   subjTrim();
   intSync();
+  crossTrack();
   const main = document.getElementById("main"),
     place = scrollSnap(main);
   renderMain();
@@ -75525,7 +75802,7 @@ function navTrail() {
   if (tab === "today" && ui.tday && ui.tday !== today) T.push({ t: fmt(ui.tday) });
   if (tab === "week") grouped(PLANTABS, SEGS.week, seg("week"), (v) => ((ui.seg = ui.seg || {}).week = v));
   if (tab === "journey") T.push({ t: (SEGS.journey.find((x) => x[0] === seg("journey")) || [])[1] || "" });
-  if (tab === "library" && !isPage()) grouped(LIBTABS, LIBT, ui.lt || "topics", (v) => (ui.lt = v));
+  if (tab === "library" && !isPage()) T.push({ t: LIBT.find((x) => x[0] === (ui.lt || "topics"))[1] });
   if (tab === "stream" && !isPage()) {
     const tr = strmTrail();
     T.length = 0;
@@ -76034,10 +76311,6 @@ document.addEventListener("change", (e) => {
 });
 document.addEventListener("change", (e) => {
   if (e.target.id === "qkindSel") qaSetKind(e.target);
-  if (e.target.id === "qfSel") {
-    ui.qf = e.target.value;
-    render();
-  }
   if (e.target.id === "rcSel") {
     ui.rc = e.target.value;
     ui.rmore = 40;
@@ -76045,6 +76318,7 @@ document.addEventListener("change", (e) => {
     render();
   }
 });
+document.addEventListener("change", chipSelChange);
 addEventListener("popstate", onPopState);
 document
   .querySelector("header.top .wrap")
@@ -76330,7 +76604,6 @@ document.getElementById("me").onclick = () => {
   openSheet({ mode: "profile" });
 };
 document.getElementById("main").addEventListener("click", onAct);
-document.addEventListener("click", tabMenuClose);
 document.getElementById("sheetBody").addEventListener("click", onAct);
 document.getElementById("sheetExtra").addEventListener("click", onAct); // the heart and the read-aloud button in a sheet's header
 document.addEventListener("input", (e) => {

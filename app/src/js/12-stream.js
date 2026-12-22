@@ -1131,6 +1131,36 @@ function strmTrail() {
     ? [top, { t: now.name, s: key }, { t: "Level " + B.level, s: key, l: B.level }, { t: B.name }]
     : [top, { t: now.name }];
 }
+// no stream chosen yet: what is half made, then every stream as a tile with how much of it is done
+function strmHome() {
+  const D = Object.keys(triedSt().done),
+    tile = (k, name, pic, n, isMine) => {
+      const d = D.filter(isMine).length;
+      return `<button class="strmcard strmtile" data-act="strmpick" data-k="${k}"><span class="strmpic">${pic}</span><b>${name}</b><span class="xs muted">${d ? `<b>✓ ${d} done</b> · ` : ""}${Math.max(0, n - d)} to try</span></button>`;
+    },
+    pic = (B) => (B.paper ? oriDone(B) : codePic(B.cover, B.name)),
+    began = (B) => beganSt()["make:" + B.id],
+    going = strmItems()
+      .filter((B) => began(B) && !triedOut("make:" + B.id))
+      .sort((a, b) => began(b).localeCompare(began(a)))
+      .slice(0, 2),
+    since = (d) => (d === today ? "today" : d === addDays(today, -1) ? "yesterday" : fmt(d));
+  return `<section class="sec pagetop"><h1>Streams</h1></section>${
+    going.length
+      ? `<section class="sec"><h2>Carry on</h2>${going.map((B) => `<div class="trow strmgo"><span class="strmpic">${pic(B)}</span><span class="grow"><b>${esc(B.name)}</b><br><span class="xs muted">${strmOf(B).name} · started ${since(began(B))}</span></span><button class="btn sm" data-act="strmopen" data-id="${esc(B.id)}">Open</button></div>`).join("")}</section>`
+      : ""
+  }<section class="sec"><h2>Choose one</h2><div class="strmtiles">${STREAMS.map((s) => {
+    const L = strmAll(s.k),
+      mine = new Set(L.map((B) => "make:" + B.id));
+    return tile(s.k, s.name, pic(L[0]), L.length, (k) => mine.has(k));
+  }).join("")}${[
+    ["trivia", TRIVIA, (DATA.trivia || []).length, "triv:"],
+    ["lens", LENSCARD, lensAll().reduce((n, L) => n + L.moments.length, 0), "lens:"],
+    ["why", WHYCARD, whyAll().length, "why:"],
+  ]
+    .map(([k, c, n, at]) => tile(k, c.name, codePic(c.pic, c.name), n, (x) => x.startsWith(at)))
+    .join("")}</div></section>`;
+}
 function viewStream() {
   const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
@@ -1138,15 +1168,7 @@ function viewStream() {
   if (ui.strm === "lens") return lensList(true);
   if (ui.strm === "why") return whyList(true);
   const now = STREAMS.find((s) => s.k === ui.strm);
-  // no stream chosen yet: every stream as a card, with the picture of its first thing to make
-  if (!now)
-    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
-   <section class="sec strmlist">${STREAMS.map((s) => {
-     const b = strmAll(s.k)[0];
-     return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
-   }).join(
-     "",
-   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="lens">${codePic(LENSCARD.pic, LENSCARD.name)}<b>${LENSCARD.name}</b><span class="sm muted">${LENSCARD.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="why">${codePic(WHYCARD.pic, WHYCARD.name)}<b>${WHYCARD.name}</b><span class="sm muted">${WHYCARD.about}</span></button></section>`;
+  if (!now) return strmHome();
   const lv = strmLevel();
   return `<section class="sec pagetop"><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">

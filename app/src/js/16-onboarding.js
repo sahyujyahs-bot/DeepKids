@@ -107,14 +107,21 @@ function obKeepName() {
   if (n) ob.d.child = n.value;
 }
 // the whole set-up is one small form: who is learning and how, with subjects and levels already chosen for the age
+// each track in two lines, and the rest, which opens with Read more
 const TRACK_SAY = {
-  combined:
+  combined: [
+    "Your child chooses what to learn, from 800+ units. Covers every board and goes further. Recommended.",
     "Kids are not limited to a set of topics decided by boards. You pick and choose what to learn. 1,000+ science concepts, each told across five levels, with more subjects coming in the same breadth and depth. We cover every concept any board covers, and go well beyond. Every day is planned and delivered in a structured way, and you keep the flexibility to change the plan any time. Every concept comes with stories, printable games, activities, experiments, worksheets, curated videos and open-ended questions that make you think, with multiple perspectives.",
-  board:
+  ],
+  board: [
+    "Your board's own books, chapter by chapter, with more to do and think about in each.",
     "Follow your chosen board and its books, with add-on content for every chapter: other ways to see it, deep thinking questions, activities, worksheets, experiments and curated videos that help the books stick and go a little deeper. Want learning that draws on all the boards together? Choose the DeepKids track.",
-  unschool:
-    "No fixed timetable. Tell us what your child is curious about and we bring DeepKids units on it. We also slip in new ideas, gently, and go deeper when they take to one. Add interests, or drop the ones they have outgrown, any time. Or tell the app what you are in the mood for today and get related stories, projects, games, activities, experiments, reading and curated videos.",
-  waldorf: "A way of teaching, not a board: stories, arts and handwork, the Indian way.",
+  ],
+  unschool: [
+    "No fixed timetable. Tell us what your child is curious about, and we bring units on it.",
+    "We also slip in new ideas, gently, and go deeper when they take to one. Add interests, or drop the ones they have outgrown, any time. Or tell the app what you are in the mood for today and get related stories, projects, games, activities, experiments, reading and curated videos.",
+  ],
+  waldorf: ["A way of teaching, not a board: stories, arts and handwork, the Indian way."],
 };
 // what a board with age bands means for the family's classes
 const bandNote = (boards) =>
@@ -127,7 +134,7 @@ const obBoardSubjects = (d) => ["math", "eng", "hin", "sci"].filter((s) => subjO
 const obTrack = (d) => {
   const isB = ["ncert", "cambridge", "nios"].includes(d.board),
     cur = d.unschool ? "unschool" : isB ? "board" : d.board,
-    say = cur === "combined" ? TRACK_SAY.combined + " Recommended." : TRACK_SAY[cur];
+    [say, more] = TRACK_SAY[cur];
   // Waldorf is not offered to new families for now; a family already on it keeps its button
   const CARD = {
     board: ["Board", "Follow NCERT, Cambridge or NIOS chapter by chapter, made deeper."],
@@ -151,7 +158,9 @@ const obTrack = (d) => {
     ...(d.board === "waldorf" ? [["waldorf", 'data-b="waldorf"', "Waldorf"]] : []),
   ]
     .map(([k, a, n]) => `<button type="button" aria-pressed="${cur === k}" ${a}>${n}</button>`)
-    .join("")}</div><span class="xs muted tracksay">${say}</span></div>
+    .join(
+      "",
+    )}</div>${more ? `<details class="tracksay"><summary>${say} <span class="link">Read more</span></summary><p>${more}</p></details>` : `<p class="tracksay">${say}</p>`}</div>
     ${
       isB
         ? `<div class="field"><span>Which board?</span><div class="row chips">${[

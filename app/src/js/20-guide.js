@@ -56,12 +56,20 @@ const GUIDE = {
     ],
   ],
   "week:next": [
-    [".qtypes", "What comes next", "Lessons, projects, experiments and activities, each in the order they will come."],
-    [".qlist", "Change the order", "Drag a lesson up or down to do it sooner or later."],
+    [
+      ".chipbar",
+      "What comes next",
+      "The second button changes the list: lessons, projects, games and more, each in the order they will come.",
+    ],
+    [
+      ".qlist",
+      "Change the order",
+      "Drag a lesson by its dots to do it sooner or later, or tap the dots to move it one step.",
+    ],
   ],
   "week:finish": [
     [
-      ".qtypes",
+      ".chipbar",
       "Started, not finished",
       "Anything your child began and left half-way, a quiz too, waits here until it is done.",
     ],
@@ -89,9 +97,9 @@ const GUIDE = {
   ],
   "journey:overview": [
     [
-      ".progrid",
-      "Each subject",
-      "How far each subject has come this year, and how that compares with school. Tap a subject to see every topic.",
+      ".skybox",
+      "The night sky",
+      "Every lesson your child finishes lights a star. Tap a cluster to see its lessons. School comparison is further down, if you want it.",
     ],
   ],
   "journey:time": [[".tiles", "Time spent learning", "Minutes and study days, by day, week or month."]],
@@ -105,18 +113,18 @@ const GUIDE = {
   ],
   "journey:school": [
     [
-      ".pagetop + .sec .row",
+      ".sec:has([data-sch])",
       "A record for a school",
       "A transcript of everything covered at home, to download or print.",
     ],
     [".exsec", "Entrance test", "Make a practice paper for the school your child is going to."],
   ],
   "library:topics": [
-    [".pagetop + .sec .card", "Search", "Search any topic, or browse every chapter below."],
+    [".libfind", "Search", "Search any topic, or browse every one below."],
     [
-      ".card.fxnew",
-      "Full DeepKids lessons",
-      "Each unit is a whole lesson to scroll through: story, activities, games, worksheets and a quiz.",
+      ".topicgrid",
+      "Every topic",
+      "Tap one to see its units. Each unit is a whole lesson: story, activities, games, worksheets and a quiz.",
     ],
   ],
   "library:shelf": [
@@ -154,33 +162,27 @@ const GUIDE = {
       "Add a PDF or photos of pages. DeepKids reads them and puts each part with the matching lesson.",
     ],
   ],
-  stream: [[".strmlist", "Things to make by hand", "Origami, kolam, secret codes and more. Tap one to open it."]],
+  stream: [[".strmtiles", "Things to make by hand", "Origami, kolam, secret codes and more. Tap one to open it."]],
 };
 // Tips about a whole page (its tabs): shown with the first of its screens a parent sees, and whenever they tap ?
 const GUIDEPAGE = {
   week: [
-    [".segmain", "Plan has four tabs", "Calendar, Lessons, Shopping and Settings."],
-    [
-      ".pagetop > .seg:not(.segmain)",
-      "The small switch",
-      "Some tabs hold more than one page. Calendar also has the Planner; Lessons has Up next, To finish and the Refresher.",
-    ],
+    [".segmain", "Plan has four tabs", "Planner, Calendar, Lessons and Shopping."],
+    [".chipbar", "The dark button", "In Lessons, it switches between Up next, To finish and the Refresher."],
   ],
   journey: [
     [
       ".segmain",
       "Progress has four tabs",
-      "Overview is each subject. Time is the hours and everything finished. Skills and photos is skills, photos and files. School is the report for a school.",
+      "Overview is the night sky. Time is the hours. Skills is skills, photos and files. History is everything finished.",
     ],
   ],
   library: [
     [
-      ".segmain",
-      "The Library has four tabs",
-      "Knowledge Base (lessons, games, research papers, lenses and what you have hearted), HomeShelf (what you have at home, and your notes), Curated and Book Recommendations.",
+      ".chipseg",
+      "Everything in the Library",
+      "Lessons, games, papers, what you have at home, books, videos and more. Swipe the row sideways to see them all.",
     ],
-    [".tabmenu", "See them all", "Tap the arrow for a list of all four tabs and what each holds."],
-    [".pagetop > .seg:not(.segmain)", "The small switch", "A tab with more than one page has a switch like this one."],
   ],
 };
 // the screen the parent is on, as a key of GUIDE

@@ -78,7 +78,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   await p.waitForTimeout(400);
   check(
     "on a wide screen the Profile has a menu beside the page",
-    (await p.locator(".profsplit .profnav .menurow").count()) === 5,
+    (await p.locator(".profsplit .profnav .menurow").count()) === 6,
   );
   await p.locator('.profnav [data-p="app"]').click();
   await p.waitForTimeout(300);
