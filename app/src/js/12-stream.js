@@ -1005,6 +1005,37 @@ const STREAMS = [
     name: "Genes and families",
     about: "Bead DNA, coin-toss babies, seed saving and kind family-trait charts: how living beings inherit.",
   },
+  {
+    k: "quantum",
+    name: "The very small",
+    about:
+      "Hidden shapes, halving paper to an atom, a CD rainbow-reader and light in packets: how we learn about what we cannot see.",
+  },
+  {
+    k: "mindlab",
+    name: "Mind lab",
+    about: "Memory trays, illusion cards, reaction tests and animal watching: ways to look at how a mind works.",
+  },
+  {
+    k: "past",
+    name: "Dig into the past",
+    about: "Seals, doubling weights, a kitchen-drawer dig and museum labels: how we find out what happened before us.",
+  },
+  {
+    k: "civics",
+    name: "Deciding together",
+    about: "Fair draws, house rules, budget jars and a paper parliament: how people decide things together.",
+  },
+  {
+    k: "scifi",
+    name: "Science-fiction studio",
+    about: "What-if cards, made-up planets, radio plays and alien alphabets, with the real science checked.",
+  },
+  {
+    k: "chessplay",
+    name: "Chess by hand",
+    about: "A paper board, knight's tours, your own rules and your own piece: chess you build and play.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to

@@ -1,0 +1,2286 @@
+[
+ {
+  "id": "ownseal",
+  "name": "A seal of your own, and its sealing",
+  "level": 1,
+  "idea": "Long ago, people pressed a carved stone into soft clay to say 'this is mine' or 'this was checked'. You will carve a seal from dough or clay, with signs you invent, and press it. The press is called a sealing. Then a friend tries to read it, and finds out why nobody can read the Harappan signs.",
+  "need": "one fist of air-drying clay, or salt dough (2 cups of flour, 1 cup of salt, about 1 cup of water, kneaded smooth), a blunt pencil, a toothpick, a bottle cap, a second small lump of soft clay or dough for the sealing, a piece of thread, a small mirror, a pen and a notebook. For the harder way: a small box or a twist of paper to tie up",
+  "about": "The people of the Harappan cities, about 4,500 years ago, carved square seals of soft stone, mostly with an animal and a few signs. You will make a seal from dough in about 30 minutes, and the other two days are for drying, pressing and testing. The easy way is one seal with an animal and two signs of your own. The harder way is a seal with five signs, cut back to front so that the press reads the right way round, and a tied parcel that you seal. Nothing is sharp except the toothpick: use it gently.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 14h36v36h-36Z"
+    ],
+    [
+     "thin",
+     "M48 14L48 6"
+    ],
+    [
+     "fill",
+     "M46 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "paper",
+     "M120 34h44v30h-44Z"
+    ],
+    [
+     "fill",
+     "M131 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "cut",
+     "M70 32L116 48M112.8 48.5L116 48L113.9 45.6"
+    ]
+   ],
+   "text": [
+    [
+     48,
+     62,
+     "seal"
+    ],
+    [
+     142,
+     76,
+     "the sealing"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Shape the seal. Roll the clay into a ball and press it flat on the table, so that you have a square block about 3 cm across and 1.5 cm thick. Harappan seals were mostly squares two or three centimetres across. Smooth the top with a wet finger. This flat face will carry your signs.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 30h40v24h-40Z"
+      ],
+      [
+       "thin",
+       "M70 30L80 20L120 20L110 30"
+      ],
+      [
+       "thin",
+       "M110 30L120 20L120 44L110 54"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       70,
+       "a flat square block about 3 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add a knob for a string. Pinch a small bump on the back and push the toothpick through it sideways to make a hole. Many Harappan seals have a knob with a hole on the back, so that the seal could be worn or tied. Leave the hole wider than the thread.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 34h60v16h-60Z"
+      ],
+      [
+       "paper",
+       "M84 24h12v10h-12Z"
+      ],
+      [
+       "fill",
+       "M88 29a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M90 29L90 10L140 10"
+      ],
+      [
+       "soft",
+       "M140 6h12v8h-12Z"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       64,
+       "knob on the back"
+      ],
+      [
+       150,
+       24,
+       "thread"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Choose your animal and your signs. Decide what your seal says about you: draw an animal you love on paper first (the Harappan seals mostly show animals, such as bulls, elephants, tigers, and one-horned animals). Then invent two signs of your own that you will cut above it: a line and a dot, a wave, a zigzag, a little tree. Write what each sign means in your notebook, and keep it secret.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "animal I love: ____",
+      "sign 1: ____ means ____",
+      "sign 2: ____ means ____",
+      "(keep the meanings secret)"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Cut the signs backwards. Whatever you cut is turned round when you press it, like a face in a mirror. So cut every sign as a mirror picture of itself. Write the sign on paper, hold it to a mirror, and copy what you see in the mirror into your seal with the pencil point. Cut deep and clean, about as deep as a coin is thick.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 16h36v36h-36Z"
+      ],
+      [
+       "thin",
+       "M38 26L58 26L58 42"
+      ],
+      [
+       "paper",
+       "M130 16h36v36h-36Z"
+      ],
+      [
+       "thin",
+       "M158 26L138 26L138 42"
+      ],
+      [
+       "fold",
+       "M98 10L98 60"
+      ]
+     ],
+     "text": [
+      [
+       48,
+       66,
+       "on the seal"
+      ],
+      [
+       148,
+       66,
+       "pressed"
+      ],
+      [
+       98,
+       76,
+       "mirror"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Let the seal dry for one day on a plate. Do not stack anything on it. Salt dough or air-drying clay goes hard as the water leaves. Then, if you like, harden the seal further in the sun for a second day. A harder seal makes a cleaner press.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 34h50v12h-50Z"
+      ],
+      [
+       "thin",
+       "M60 52L130 52"
+      ],
+      [
+       "cut",
+       "M86 30L86 12M87.5 14.8L86 12L84.5 14.8"
+      ],
+      [
+       "cut",
+       "M104 30L104 12M105.5 14.8L104 12L102.5 14.8"
+      ]
+     ],
+     "text": [
+      [
+       96,
+       66,
+       "water leaves, clay hardens"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the sealing. Roll the second lump of soft clay into a flat cake as thick as your little finger. Press your seal straight down and lift it straight up. Look at your sealing. Which way do the signs read? Is the animal facing the way you meant? A sealing can be made again and again, and every sealing looks the same. That is the use of a seal.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M120 34h50v16h-50Z"
+      ],
+      [
+       "fill",
+       "M142 42a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "paper",
+       "M30 14h30v28h-30Z"
+      ],
+      [
+       "cut",
+       "M62 28L114 38M111.0 39.0L114 38L111.5 36.0"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       52,
+       "seal"
+      ],
+      [
+       145,
+       64,
+       "the sealing"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Try the reading game. Show your sealing, not your notebook, to a family member. Ask: what does it say? They will guess. Write each guess next to your real meanings. Then ask a second person. Do the two guesses match each other? Do any match yours? When the Harappan signs were found, nobody could say what the signs said. You have just made a short text that nobody else can read.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "my meaning: ____",
+      "guess 1: ____",
+      "guess 2: ____",
+      "do the guesses match?  yes / no"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The harder way: seal a parcel. Tie a small box or a twist of paper with thread, then lay a flat blob of clay over the knot and press your seal into it. Let it dry for a day. Now try to open the parcel without breaking the clay. If someone opened it, would you know? Archaeologists find clay lumps like this with the marks of rope, cloth or reed on the back, which show what the lump once sealed.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 28h56v28h-56Z"
+      ],
+      [
+       "thin",
+       "M98 28L98 56"
+      ],
+      [
+       "thin",
+       "M70 42L126 42"
+      ],
+      [
+       "paper",
+       "M88 34h20v16h-20Z"
+      ],
+      [
+       "fill",
+       "M95 42a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       98,
+       70,
+       "the sealed knot"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why a pressed picture stays",
+    "text": "Clay and dough are soft because they hold water between the tiny flat grains of clay, so that the grains can slide past each other. When you press a seal in, the grains slide away from the carved lines and into the grooves of the seal. They stay where you pushed them. Then, as the water dries out of the clay, the grains settle closer and lock together. The press goes hard, and the picture is kept.\n\nYour dough also shrinks a little as it dries. Measure your sealing when it is wet and again when it is dry, and write down the difference. Lumps of clay that were pressed 4,500 years ago have lasted only because somebody baked them by accident in a fire, or because dry soil kept them from falling apart.",
+    "unit": "sci.materials.using-materials"
+   },
+   {
+    "kind": "history",
+    "t": "What the Harappan seals were for",
+    "when": "about 2600 to 1900 BCE",
+    "text": "Several thousand objects with Harappan signs are known. Most are small square stamp seals cut from soapstone, a soft stone that can be carved with a sharp point and then baked hard. Most show an animal, and a one-horned animal is the commonest. Above the animal there are usually a few signs: about five is typical, and the longest known text has about 26.\n\nWhat were seals for? Scholars give more than one answer. One view is that they marked goods and parcels, because clay lumps pressed with seals have been found with the marks of cord, matting or cloth on the back. Another view is that they were also an identity: a sign of a person, a family or a group, like a signature. They may have been worn or carried, and they may also have been used in ways that we cannot guess. The seals were found in the cities and also in Mesopotamia, so some travelled far with traders.",
+    "unit": "sci.how-we-know.stories-of-discovery"
+   },
+   {
+    "kind": "history",
+    "t": "The script nobody can read, and the argument about it",
+    "when": "1920s to now",
+    "text": "Nobody today can read the Harappan signs. The texts are very short, nobody knows which language the people spoke, and no text has been found that gives the same words in the Harappan signs and in a script that we can read. The direction is usually right to left, and some signs seem to be numbers. That is nearly all that is agreed.\n\nPeople also disagree about what kind of thing the signs are. Many researchers think the signs are writing that records a language. In 2004 Steve Farmer, Richard Sproat and Michael Witzel argued that the signs were not writing at all, but sign-marks of families, gods and other things, without a spoken language. Others disagree strongly. Some say the order of the signs follows rules, and that this looks like language. Both sides name evidence, and the question is still open. Many people have said that they have read the script, and none of the readings has convinced the others.\n\nYou made a few signs with a meaning only you knew. That is a small model of the problem: a stranger sees the signs and not the meaning."
+   },
+   {
+    "kind": "people",
+    "who": "Iravatham Mahadevan, a civil servant who taught himself",
+    "t": "The man who sorted every sign",
+    "text": "Iravatham Mahadevan was an administrator, not a university professor. He taught himself to read old inscriptions. In 1977 he published a list of every known Harappan text, sign by sign, with tables that showed where each sign came up. He counted 417 different signs. Almost everyone who studies the script, whatever they think about it, starts from his tables. He always called his own ideas about the signs suggestions, and did not claim to have read the script.",
+    "credit": "Iravatham Mahadevan, and Asko Parpola in Finland, who led the gathering of photographs of the seals."
+   },
+   {
+    "kind": "people",
+    "who": "Rakhal Das Banerji and Daya Ram Sahni",
+    "t": "Two Indian archaeologists, and a match across 600 km",
+    "text": "Daya Ram Sahni began to dig at Harappa in 1921. Rakhal Das Banerji (also written Rakhaldas Banerji) began to dig at Mohenjo-daro in 1922. Banerji saw that the seals he found there looked like the seals from Harappa, about 600 km away, and so the two places belonged to one unknown civilisation. Thousands of workers dug the mounds, and their names mostly were not written down.",
+    "credit": "The diggers, carriers and sieve workers at Harappa and Mohenjo-daro, whose names were not recorded."
+   },
+   {
+    "kind": "maths",
+    "t": "One seal, many sealings",
+    "text": "One seal can make as many sealings as you have clay for. If one sealing takes a lump of clay as big as a grape, you can work out how many sealings a lump of clay the size of a lemon would make. Try it with your own clay: weigh the lump of clay, press one sealing, and count.",
+    "worked": [
+     {
+      "t": "A sealing uses 5 grams of clay",
+      "eq": "5 g"
+     },
+     {
+      "t": "A lump of clay weighs 60 grams",
+      "eq": "60 g"
+     },
+     {
+      "t": "How many sealings from the lump",
+      "eq": "60 ÷ 5 = 12"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Meenu has 100 grams of clay. A sealing takes 5 grams. How many sealings can she make?",
+      "a": "20, because 100 ÷ 5 = 20."
+     },
+     {
+      "q": "Why must every sealing from one seal look the same?",
+      "a": "Because every sealing is pressed from the same carved face. If the sealings were not the same, nobody could say that they came from the same seal."
+     }
+    ]
+   }
+  ],
+  "try_next": "Make a second seal for a friend, with signs of your own, and see if they can guess even one meaning. Then cut a seal that is round instead of square. Which was easier to carve? You have made a mark that is yours, and you found that a mark is not the same as a meaning. Here is a question to think about: why would a person carve the same animal on every seal, and what might they have wanted a stranger to understand?",
+  "after": "You made a seal and a sealing, and you found that a short text can be read only by someone who knows the key. Ask someone at home which marks they use to say 'this is mine' or 'this is real': a signature, a stamp, a tick.",
+  "topics": [
+   "sci.materials",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "material",
+   "evidence",
+   "missing names",
+   "discover"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the seal",
+    "text": "Shape the block, add the knob, invent your signs and cut them backwards. Leave the seal to dry."
+   },
+   {
+    "day": 2,
+    "t": "Press the sealing",
+    "text": "Press the seal into a flat cake of soft clay. Then play the reading game with two people."
+   },
+   {
+    "day": 3,
+    "t": "Seal a parcel",
+    "text": "Tie a small box, press your seal over the knot and let it dry. Try to open it without breaking the clay."
+   }
+  ]
+ },
+ {
+  "id": "doublingweights",
+  "name": "Balance-pan weights that double",
+  "level": 2,
+  "idea": "The people of the Harappan cities used small stone weights that went 1, 2, 4, 8, 16 and on, each double the one before. You will make a set from kitchen things, build a balance, and find that a few doubling weights can weigh almost anything.",
+  "need": "a clothes hanger, 2 small paper cups or yogurt lids, thread or string, a door handle or a broom between two chairs, 5 small zip bags or twists of paper, a rice or lentil bag, a teaspoon, small things to weigh (a spoon, a pencil, an eraser, a key, a coin), tape, a pen and a notebook. For the harder way: a calculator or paper for sums",
+  "about": "You will build a pan balance with a hanger and make five weights that double. A unit is one level teaspoon of rice: bag 1 holds 1 teaspoon, bag 2 holds 2, bag 3 holds 4, bag 4 holds 8, bag 5 holds 16. It takes about 40 minutes to make, and the tests spread over three days. The easy way is to weigh four things with weights 1, 2, 4 and 8. The harder way is to find which weights you need to balance any number from 1 up to 31, and to explain why doubling works.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M40 12L160 12"
+    ],
+    [
+     "thin",
+     "M100 12L100 6"
+    ],
+    [
+     "thin",
+     "M46 12L46 40"
+    ],
+    [
+     "paper",
+     "M30 40h32v8h-32Z"
+    ],
+    [
+     "thin",
+     "M154 12L154 40"
+    ],
+    [
+     "paper",
+     "M138 40h32v8h-32Z"
+    ],
+    [
+     "fill",
+     "M43 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "fill",
+     "M142 34h5v5h-5Z"
+    ],
+    [
+     "fill",
+     "M150 34h8v5h-8Z"
+    ]
+   ],
+   "text": [
+    [
+     46,
+     62,
+     "spoon"
+    ],
+    [
+     154,
+     62,
+     "1  2  4 ..."
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Build the balance. Tie a thread to each end of the hanger, the same length on each side, and hang a cup from each thread. Hang the hanger by its hook from a door handle, or from a broom between two chairs. Slide the threads until the empty cups hang level. If one side is lower, tape a little paper to the higher cup. Now the balance is fair when it is level.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M50 14L150 14"
+      ],
+      [
+       "thin",
+       "M100 14L100 6"
+      ],
+      [
+       "thin",
+       "M54 14L54 38"
+      ],
+      [
+       "paper",
+       "M38 38h32v8h-32Z"
+      ],
+      [
+       "thin",
+       "M146 14L146 38"
+      ],
+      [
+       "paper",
+       "M130 38h32v8h-32Z"
+      ]
+     ],
+     "text": [
+      [
+       54,
+       58,
+       "cup"
+      ],
+      [
+       146,
+       58,
+       "cup"
+      ],
+      [
+       100,
+       76,
+       "level when empty"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the weights. Use one level teaspoon of rice as your unit. Make five bags. Bag 1 holds 1 teaspoon. Bag 2 holds 2. Bag 3 holds 4. Bag 4 holds 8. Bag 5 holds 16. Write the number on each bag with the pen. Keep every teaspoon the same: level, not heaped.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "bag 1:  1 spoon",
+      "bag 2:  2 spoons",
+      "bag 3:  4 spoons",
+      "bag 4:  8 spoons",
+      "bag 5:  16 spoons"
+     ]
+    }
+   },
+   {
+    "t": "Check that the weights double. Put bag 2 in one cup. In the other put bag 1 and one loose level teaspoon of rice. Do they balance? Now put bag 3 in one cup, and bag 2, bag 1 and one loose teaspoon in the other. Go on up to bag 5. Each bag should balance with all the smaller bags plus one more spoon. If a pair does not balance, add or take away rice until it does. Your set is only as good as this check.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M50 14L150 14"
+      ],
+      [
+       "paper",
+       "M38 34h32v8h-32Z"
+      ],
+      [
+       "fill",
+       "M46 26h14v8h-14Z"
+      ],
+      [
+       "paper",
+       "M130 34h32v8h-32Z"
+      ],
+      [
+       "fill",
+       "M134 28h6v6h-6Z"
+      ],
+      [
+       "fill",
+       "M144 28h6v6h-6Z"
+      ]
+     ],
+     "text": [
+      [
+       54,
+       56,
+       "bag 2"
+      ],
+      [
+       146,
+       56,
+       "bag 1 + 1 spoon"
+      ],
+      [
+       100,
+       74,
+       "level means equal"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Weigh something. Put a spoon in the left cup. Add bags to the right cup, the biggest bag first. If the bag side goes down, take that bag off and try the next smaller one. When the cups are level, add the numbers on the bags. If the bags are 8, 2 and 1, the spoon weighs 11 units. Write your answer in your notebook.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M50 14L150 14"
+      ],
+      [
+       "paper",
+       "M38 34h32v8h-32Z"
+      ],
+      [
+       "thin",
+       "M46 34L60 24"
+      ],
+      [
+       "paper",
+       "M130 34h32v8h-32Z"
+      ],
+      [
+       "fill",
+       "M134 26h8v8h-8Z"
+      ],
+      [
+       "fill",
+       "M144 28h6v6h-6Z"
+      ],
+      [
+       "fill",
+       "M152 30h4v4h-4Z"
+      ]
+     ],
+     "text": [
+      [
+       54,
+       58,
+       "spoon"
+      ],
+      [
+       146,
+       58,
+       "8 + 2 + 1"
+      ],
+      [
+       100,
+       76,
+       "spoon = 11 units"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Weigh five more things and make a table: pencil, eraser, key, coin, and one thing you choose. Before you weigh each one, guess its weight in units. Then weigh it, and write down both. Which one did you get closest on? Which was a surprise?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "thing | my guess | weighed",
+      "spoon | ___ | ___",
+      "pencil | ___ | ___",
+      "key | ___ | ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The harder way: find every weight you can make. With bags 1, 2, 4, 8 and 16 you can make any number from 1 to 31, by putting some of the bags in the cup. 13 is 8 + 4 + 1. 22 is 16 + 4 + 2. Make a list for every number from 1 to 31 and tick the bags used. Look at the pattern in your list. Does any number need the same bag twice? Does any number from 1 to 31 have no way to be made?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "13 = 8 + 4 + 1",
+      "22 = 16 + 4 + 2",
+      "27 = ? + ? + ? + ?",
+      "31 = all five bags"
+     ]
+    }
+   },
+   {
+    "t": "Ask why doubling works. Suppose you have bags 1, 2 and 4. They make every number up to 7. Add bag 8. Now you can make 8 on its own, and 8 plus anything up to 7, so every number up to 15. Each new bag is exactly one more than all the older bags put together, so there are no gaps. Try with weights 1, 2, 3 and 4 and count how many numbers you can make. Which set did the same job with fewer weights?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M40 34h8v8h-8Z"
+      ],
+      [
+       "fill",
+       "M54 34h16v8h-16Z"
+      ],
+      [
+       "fill",
+       "M76 34h32v8h-32Z"
+      ],
+      [
+       "fill",
+       "M114 34h64v8h-64Z"
+      ]
+     ],
+     "text": [
+      [
+       44,
+       28,
+       "1"
+      ],
+      [
+       62,
+       28,
+       "2"
+      ],
+      [
+       92,
+       28,
+       "4"
+      ],
+      [
+       146,
+       28,
+       "8"
+      ],
+      [
+       110,
+       60,
+       "each is one more than all before it"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What a balance really compares",
+    "text": "A pan balance does not tell you a number. It tells you which side is heavier, or that the two sides are equal. The number comes from the weights you chose. If your weights are fair, every thing you balance against them gets a fair number.\n\nA balance works because gravity pulls the same way on both cups. When the pulls are equal, the hanger stays level. That is why a balance gives the same answer on a mountain and at the sea, while a spring scale can give slightly different numbers: the spring feels the pull itself. Your result also depends on the weights staying the same. Rice can take in water from damp air, so keep the bags dry and check them again on day 3.",
+    "unit": "math.weight-capacity.weight"
+   },
+   {
+    "kind": "history",
+    "t": "The Harappan weights, and what we do and do not know",
+    "when": "about 2600 to 1900 BCE",
+    "text": "In the Harappan region, diggers have found small cubes of hard banded stone called chert, cut very exactly and polished, with no marks on them. Researchers who have measured many of them find that the smaller ones follow a pattern. If the lightest common one is called 1, the next ones are 2, 4, 8, 16, 32 and 64. The unit weighs about 0.87 of a gram, less than a paper clip. Heavier weights change to steps like 160, 200, 320 and 640. Weights of the same kind turn up in cities far apart and stayed alike for about 700 years.\n\nThat is what was found. What it means is still studied. Why that base? Many researchers think of a seed, such as the small red and black gunja seed (kundumani in Tamil, ratti in Hindi), which is very nearly the same weight from seed to seed. That is a reasonable idea, not a proven one. Who made the weights, and who checked that they were fair, we do not know. Whether they were used for trade, for collecting a share of grain, or for something else is argued.",
+    "unit": "sci.how-we-know.measuring-things"
+   },
+   {
+    "kind": "history",
+    "t": "After the Harappans: ratti, masha and tola",
+    "when": "until the 1950s",
+    "text": "In India, jewellers weighed gold in ratti, masha and tola until the middle of the twentieth century, and 8 ratti made 1 masha. The seer and maund differed from region to region, which made trade harder. India chose the metric system by a law of 1956, and metric weights came into use from 1958."
+   },
+   {
+    "kind": "people",
+    "who": "The weight-makers of the Harappan cities",
+    "t": "The people who cut the stones",
+    "text": "Somebody chose the stone, cut each cube, ground it and checked it on a balance against another weight. Their names are lost, and they left no handbooks. Their work can be seen in the weights that matched across cities. Today in Khambhat in Gujarat, families still cut and drill agate and carnelian by hand, and archaeologists have learned from them how stone work is done.",
+    "credit": "The Harappan stone workers, whose names were not written down, and the craft families of Khambhat who still work agate and carnelian."
+   },
+   {
+    "kind": "maths",
+    "t": "Doubling and counting",
+    "text": "Doubling is how a few numbers can reach many. With 1, 2, 4, 8, 16 you can make all the numbers from 1 to 31. Notice that 31 is one less than 32, the next double. The Harappan set had 1, 2, 4, 8, 16, 32 and 64, so the numbers they could weigh went from 1 to 127. Each extra weight doubles the range of numbers, plus one.",
+    "worked": [
+     {
+      "t": "Weights 1, 2, 4, 8, 16",
+      "eq": "1 + 2 + 4 + 8 + 16 = 31"
+     },
+     {
+      "t": "Add weight 32",
+      "eq": "31 + 32 = 63"
+     },
+     {
+      "t": "Add weight 64",
+      "eq": "63 + 64 = 127"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Kavya has weights 1, 2, 4 and 8. What is the largest number she can make? Show how to make 11.",
+      "a": "15, because 1 + 2 + 4 + 8 = 15. 11 = 8 + 2 + 1."
+     },
+     {
+      "q": "How many weights would you need to make every number from 1 to 63, using doubling?",
+      "a": "Six: 1, 2, 4, 8, 16 and 32."
+     }
+    ]
+   }
+  ],
+  "try_next": "Weigh the same thing on day 1 and day 3. If your answers differ, what changed: the thing, the rice, or you? Then make a second set with beans or lentils as the unit and see if your two sets agree. You made a balance and a set of weights, and found that doubling reaches every number. Here is a question to think about: why might people far apart want their weights to match, and what do you think happened when they did not?",
+  "after": "Look at the weights printed on packets in your kitchen, and at a vegetable seller's balance if you pass one. Which sizes does each use? Is there a doubling pattern anywhere?",
+  "topics": [
+   "math.weight-capacity",
+   "math.number-sense",
+   "math.patterns",
+   "sci.gravity"
+  ],
+  "words": [
+   "heavier",
+   "weight",
+   "place value",
+   "number patterns",
+   "counting"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Build the balance and weights",
+    "text": "Make the balance, fill the five bags, and check that each double balances."
+   },
+   {
+    "day": 2,
+    "t": "Weigh and list",
+    "text": "Weigh six things and fill in the table. Then make a list of the bags used for every number from 1 to 31."
+   },
+   {
+    "day": 3,
+    "t": "Check and explain",
+    "text": "Weigh the same things again, and see if the weights stayed the same. Explain to someone why each new weight is one more than all the older ones."
+   }
+  ]
+ },
+ {
+  "id": "drawerdig",
+  "name": "History detective: a kitchen-drawer dig",
+  "level": 3,
+  "idea": "Every drawer is a small dig. Twelve objects from one drawer can tell you a great deal about the people who use it, and they can also fool you. You will play a detective from the future, read the clues, and then ask the owner what you got wrong.",
+  "need": "one kitchen drawer or one shelf, with the owner's permission, a table, 12 small sticky notes or slips of paper, a pencil, a notebook, a ruler, a friend or family member to be the second detective. For the harder way: two sets of sticky notes in two colours",
+  "about": "You will take twelve objects out of one drawer and study them as if you had found them 2,000 years from now, with no one to ask. It takes about 40 minutes for the first look, then two more days for the second detective and the checking. The easy way is to write one sure thing and one guess for each object. The harder way is to let two detectives read different halves of the same drawer, and to see how different their stories are. Ask first, and put everything back where it was.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 28h80v34h-80Z"
+    ],
+    [
+     "thin",
+     "M30 38L110 38"
+    ],
+    [
+     "fill",
+     "M68 33a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "paper",
+     "M124 14h18v14h-18Z"
+    ],
+    [
+     "paper",
+     "M148 14h18v14h-18Z"
+    ],
+    [
+     "paper",
+     "M124 34h18v14h-18Z"
+    ],
+    [
+     "paper",
+     "M148 34h18v14h-18Z"
+    ]
+   ],
+   "text": [
+    [
+     70,
+     72,
+     "the drawer"
+    ],
+    [
+     146,
+     64,
+     "12 clues"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Ask the owner, and then take out twelve things. Pick a drawer or shelf that someone uses every day. Ask: may I take out twelve things? Choose twelve different ones, and include the dull ones: a rubber band, a bill, a spoon, a button. Lay them out in rows on the table. Do not ask what any of them is for. You are the detective.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 20h24v16h-24Z"
+      ],
+      [
+       "paper",
+       "M62 20h24v16h-24Z"
+      ],
+      [
+       "paper",
+       "M94 20h24v16h-24Z"
+      ],
+      [
+       "paper",
+       "M126 20h24v16h-24Z"
+      ],
+      [
+       "paper",
+       "M30 44h24v16h-24Z"
+      ],
+      [
+       "paper",
+       "M62 44h24v16h-24Z"
+      ],
+      [
+       "paper",
+       "M94 44h24v16h-24Z"
+      ],
+      [
+       "paper",
+       "M126 44h24v16h-24Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "all twelve, in rows"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the evidence table. Put a sticky note under each thing and number them 1 to 12. In your notebook write a row for each one. What is it made of? One thing it proves for certain, such as 'someone here could read Tamil' or 'someone here boiled water'. One thing it only hints at, such as 'they liked sweet food'. Do not mix the two columns.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "object | made of | proves | only hints",
+      "3 | steel | someone cooks | cooks often?",
+      "7 | paper | a bill was paid | shop is nearby?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Sort the clues into three kinds. Sources for the past come in three kinds: things left behind (the spoon, the key), things written (the bill, a label), and things told (a story that the owner or family would tell). Your drawer holds the first two kinds. Count how many of each. What does a bill give you that a spoon cannot give? What does a spoon give you that a bill cannot give?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 24h50v30h-50Z"
+      ],
+      [
+       "paper",
+       "M76 24h50v30h-50Z"
+      ],
+      [
+       "paper",
+       "M132 24h50v30h-50Z"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       70,
+       "left behind"
+      ],
+      [
+       101,
+       70,
+       "written"
+      ],
+      [
+       157,
+       70,
+       "told"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Run the survival test. Imagine all twelve objects lie in damp soil for 500 years. Which ones would still be there? Paper, cloth, food, wood and leather rot away. Steel rusts, but a steel spoon may leave a stain or a rusty shape. Pots, glass, and stone last. Count how many of your twelve survive. That share is all that a digger of the future would find. How much of the family's life is lost?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 26h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M62 26h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M94 26h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M126 26h24v24h-24Z"
+      ],
+      [
+       "cut",
+       "M30 26L54 50"
+      ],
+      [
+       "cut",
+       "M62 26L86 50"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       66,
+       "crossed out = rotted away"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the detective's report in the voice of someone in the year 4000. Use only what the twelve things prove. Start each sentence with 'The evidence shows' or 'It may be that'. Write five sentences. Then show the report to the owner and ask: what did I get right? What is wrong? What important thing about your life is not in the drawer at all?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "The evidence shows ____",
+      "It may be that ____",
+      "The owner says: ____",
+      "Not in the drawer: ____"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The harder way: two detectives, two stories. Put six of the twelve things in one pile and the other six in a second pile. You read the first pile, and a friend reads the second. Each of you writes a report. Now put the two reports side by side. Do they describe the same family? What did each of you leave out because you never saw it? Archaeologists are always the first detective, with half the clues missing.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M24 22h60v36h-60Z"
+      ],
+      [
+       "paper",
+       "M116 22h60v36h-60Z"
+      ],
+      [
+       "fill",
+       "M51 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M143 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       54,
+       70,
+       "detective 1: pile A"
+      ],
+      [
+       146,
+       70,
+       "detective 2: pile B"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Ask who is missing. Who made each thing? Who chose to keep it? Who did not get to write the bill, or the label? A king's own poet is not a neutral writer, and a family that owned land often kept papers when a family without land kept none. List three people who use this drawer but do not appear in your twelve objects. That list is the bias in your evidence.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "who made it?",
+      "who kept it?",
+      "who is missing?",
+      "what would they say?"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What rots and what lasts",
+    "text": "Things that were once alive, such as paper, cotton, wood, leather and food, are food for fungi and bacteria in damp soil. They are broken down and returned to the soil. Things that were never alive, such as stone, clay pots, glass, bone and most metals, last far longer. Bone and shell last well in some soils and not at all in acid ones.\n\nSo when a digger finds a place, what is left is not a fair sample of what people had. Very dry places, very cold places, and places with no air, such as the bottom of a lake, keep cloth, wood and seeds that would be gone elsewhere. That is why a find in a dry cave can seem to show more than a find in a wet field. It shows that conditions kept more, not that people there had more.",
+    "unit": "sci.planet-earth.rocks"
+   },
+   {
+    "kind": "history",
+    "t": "Three kinds of source, and whose voice they carry",
+    "when": "from the earliest writing until now",
+    "text": "Historians say that the past comes to us in three ways: things left behind, writing, and spoken memory. Each can mislead. About 3,300 years ago the Egyptian king Ramesses II had the battle of Kadesh carved on temple walls as a great victory. Hittite records tell the story differently, and the two sides later signed a peace treaty; copies from both survive. In India the praise of the king Samudragupta on the Allahabad pillar was composed by Harishena, a poet who worked for him. A king's own poet is not a neutral witness.\n\nSpoken memory keeps what the writers left out. Families of singers called jeli in West Africa have kept the story of the ruler Sundiata for about 800 years, and many Adivasi communities keep their history in songs. But spoken stories change as each teller shapes them, and so a careful person asks of any source: who made this, why, and for whom?",
+    "unit": "sci.how-we-know.questioning-evidence"
+   },
+   {
+    "kind": "people",
+    "who": "Dorothy Garrod and Mary Leakey",
+    "t": "Two women who dug up the deep past",
+    "text": "Dorothy Garrod (1892 to 1968) led digs at the caves of Mount Carmel in what is now Israel from 1929 to 1934. There she gave a name, the Natufian, to a way of life from about 12,000 to 9,500 BCE, and she found stone sickle blades there, which suggest that people were cutting wild cereals. In 1939 she became Professor of Archaeology at Cambridge, the first woman to hold a professorship at either Cambridge or Oxford. Mary Leakey (1913 to 1996) worked for decades at Olduvai Gorge and at Laetoli in Tanzania. Her team found a trail of footprints in hardened volcanic ash that is about 3.6 million years old, left by early humans who walked upright. The sources do not agree on the exact year the footprints were first seen (1976, 1977 or 1978), so we say 'in the late 1970s'.",
+    "credit": "The local diggers, many of them women, who worked with Garrod at Mount Carmel and with the Leakeys in Tanzania, mostly not named in the books."
+   },
+   {
+    "kind": "people",
+    "who": "The workers who dug",
+    "t": "Hands that are rarely named",
+    "text": "Most big digs relied on dozens or hundreds of local workers who dug, carried baskets, and sieved soil. At Harappa and Mohenjo-daro in the 1920s, as on most digs, local workers did most of the digging. Their names mostly were not written down in the reports. Ask whose names are on the front of a book about a dig, and whose names are not."
+   },
+   {
+    "kind": "maths",
+    "t": "What fraction survives?",
+    "text": "Count how many of your twelve things would last 500 years in damp soil. Write that as a fraction of twelve. Then compare with a friend's drawer. A fraction is a fair way to say how much of a life is left to find.",
+    "worked": [
+     {
+      "t": "Things in the drawer",
+      "eq": "12"
+     },
+     {
+      "t": "Things that would last in damp soil",
+      "eq": "3"
+     },
+     {
+      "t": "Fraction that lasts",
+      "eq": "3 ÷ 12 = 1/4"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Ammu's drawer has 12 things and only 2 would last. What fraction lasts? Write it as a fraction in its simplest form.",
+      "a": "2 out of 12 is 1/6."
+     },
+     {
+      "q": "If a digger finds only 1/4 of a family's things, can she say what the other 3/4 were?",
+      "a": "No. She can guess, but she must say that it is a guess. The things that rotted away are gone."
+     }
+    ]
+   }
+  ],
+  "try_next": "Do the dig again with a drawer in a different home, such as a grandparent's or a neighbour's, and compare the two reports. Then look for a thing in a drawer that you cannot explain. Whom would you ask? You have read twelve clues and found that every story has gaps. Here is a question to think about: if people in the future dug up only your dustbin, what would they get right about you, and what would they get wrong?",
+  "after": "You played a detective and found that objects can prove some things and only hint at others. At home, ask an elder to tell you the story of one old object that you can hold, and notice what the story gives that the object does not.",
+  "topics": [
+   "sci.how-we-know",
+   "sci.family",
+   "sci.planet-earth"
+  ],
+  "words": [
+   "evidence",
+   "discover",
+   "missing names",
+   "family",
+   "rocks"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Twelve clues",
+    "text": "Take out twelve objects, fill in the evidence table and sort the clues into three kinds."
+   },
+   {
+    "day": 2,
+    "t": "The survival test and the report",
+    "text": "Cross out what would rot, write the detective's report and show it to the owner."
+   },
+   {
+    "day": 3,
+    "t": "Two detectives",
+    "text": "Split the drawer in two with a friend, write two reports, and list who is missing from the evidence."
+   }
+  ]
+ },
+ {
+  "id": "familyrope",
+  "name": "Your family on a rope",
+  "level": 3,
+  "idea": "A timeline needs a scale: a rule that makes every year the same length. On a rope, one centimetre can stand for one year. Then your life, your parents', your grandparents' and a whole century fit on one metre of string.",
+  "need": "1 metre and 30 centimetres of string or ribbon (an old dupatta strip works), a tape measure or metre stick, 10 clothes pegs or paper flags with tape, a pen, small cards, a calculator or paper, a notebook, a grown-up relative to ask, and a hall, roof or lane for the harder way. For the harder way: chalk for the ground, about 45 metres of open space",
+  "about": "You will lay your family out on a rope, with one centimetre for each year, and find out who is near to you in time and who is far away. It takes about 40 minutes to make, with talk to a relative on another day. The easy way is a rope with you, a parent and a grandparent on it. The harder way adds the dates of events from the wider world, and then a long walk outside, where the same scale puts the Harappan cities 45 metres away.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M20 40L180 40"
+    ],
+    [
+     "fill",
+     "M21 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "fill",
+     "M57 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "fill",
+     "M107 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "fill",
+     "M173 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ]
+   ],
+   "text": [
+    [
+     24,
+     28,
+     "me"
+    ],
+    [
+     60,
+     28,
+     "parent"
+    ],
+    [
+     110,
+     28,
+     "grand"
+    ],
+    [
+     176,
+     28,
+     "a century"
+    ],
+    [
+     100,
+     62,
+     "1 cm = 1 year"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose the scale and cut the rope. One centimetre will stand for one year. So 10 cm is ten years, and 100 cm, one metre, is a century. Cut the string 130 cm long. Tie a loop in one end: that end is 'now'. Lay the rope straight along the floor or a table. Write on a card 'now' and clip it on the loop.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 40L180 40"
+      ],
+      [
+       "fill",
+       "M17 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M20 34L20 46"
+      ],
+      [
+       "thin",
+       "M100 34L100 46"
+      ],
+      [
+       "thin",
+       "M180 34L180 46"
+      ]
+     ],
+     "text": [
+      [
+       20,
+       28,
+       "now"
+      ],
+      [
+       100,
+       28,
+       "50 years"
+      ],
+      [
+       180,
+       28,
+       "100 years"
+      ],
+      [
+       100,
+       62,
+       "1 cm = 1 year"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mark yourself. How old are you? That many centimetres from the loop is the year you were born. Clip a card with your name there. If you are 8, you are at the 8 cm mark. Now mark any brother, sister or cousin by the same sum: this year minus their birth year. Notice how close all the children are, all within a few centimetres.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "me: age ___ → ___ cm",
+      "sister/brother: ___ cm",
+      "cousin: ___ cm",
+      "(this year − birth year)"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Mark the grown-ups. Ask each one the year they were born. For each, work out this year minus their birth year, and clip a card at that distance. Your parents are probably about 30 to 45 cm away, and a grandparent about 55 to 80. How many centimetres lie between you and your grandparent? Between your parent and the same grandparent?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 40L180 40"
+      ],
+      [
+       "fill",
+       "M17 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M29 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M83 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M135 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       20,
+       28,
+       "me"
+      ],
+      [
+       32,
+       52,
+       "sister"
+      ],
+      [
+       86,
+       28,
+       "parent"
+      ],
+      [
+       138,
+       28,
+       "grandparent"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Go back as far as anyone can. Ask: who is the oldest person in the family that anybody can name? What was their birth year, or about what year? Put a card with 'about' on it if you are not sure. If the year is unknown, count generations instead and write 'about' with a guess: 25 to 30 years is the usual gap between one generation and the next. Notice who has a name, and who does not.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 40L180 40"
+      ],
+      [
+       "fill",
+       "M147 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fold",
+       "M150 40L176 40"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       28,
+       "great-grandparent, about"
+      ],
+      [
+       176,
+       52,
+       "names stop here?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find the century mark. At 100 cm, a century ago, put a card that says 'a century back'. Who is near that mark? Is there a photograph, a letter, a name on a document, a story? If there is nothing, write 'nothing known'. Say that sentence slowly: a hundred years, one metre of rope, and nobody to ask. This is the problem every historian has with the past.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 40L180 40"
+      ],
+      [
+       "thin",
+       "M180 34L180 46"
+      ],
+      [
+       "soft",
+       "M160 26h20v28h-20Z"
+      ]
+     ],
+     "text": [
+      [
+       170,
+       18,
+       "a century"
+      ],
+      [
+       100,
+       64,
+       "nothing known before this?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add the wide world. Choose three events that your family lived through or heard about. For each, work out the distance. India's independence was in 1947: this year minus 1947 gives its place on the rope. Pick the day your village or town got its first tap or road or school if your elders know. Clip cards for each event. See which of your relatives were alive for which events.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "event | year | distance",
+      "independence | 1947 | ___ cm",
+      "a local event | ___ | ___ cm",
+      "a family event | ___ | ___ cm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The harder way: the long walk. Take the same scale outside, where one metre stands for a hundred years. The Harappan cities flourished about 4,500 years ago. At 1 cm per year, that is 4,500 cm, which is 45 metres. Mark 'now' with chalk, walk 45 metres in a straight line and mark that point. Then mark 26 metres for about 2,600 years ago, about when charcoal from Keeladi was dated by one team, though the date is argued. Your whole family rope is the first metre of the walk.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 40L190 40"
+      ],
+      [
+       "fill",
+       "M8 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M12 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M98 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M188 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       10,
+       28,
+       "now"
+      ],
+      [
+       100,
+       28,
+       "26 m"
+      ],
+      [
+       190,
+       28,
+       "45 m"
+      ],
+      [
+       100,
+       62,
+       "your family: the first 1 metre"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How anyone knows how old something is",
+    "text": "There are three main ways, and they work together. The first is layers. In a place where people lived for a long time, the old floors and old rubbish were covered by newer ones. So what lies lower was usually put there earlier, like the bottom of a pile of newspapers. Layers give an order, older and newer, but no number of years.\n\nThe second is tree rings. In places with seasons, a tree grows a new ring each year, wide in a good year and thin in a dry one. A tree from a dry decade has a pattern of thin rings, and another tree, or an old wooden beam, that grew in the same decades has the same pattern. By matching patterns from living trees to old timbers, scientists have built year-by-year calendars that run back thousands of years in some places. In India, scientists at the Birbal Sahni Institute of Palaeosciences in Lucknow read the rings of Himalayan trees to learn about rain and snow in past years.\n\nThe third is radiocarbon. Living beings take in a small, steady share of a rare kind of carbon, called carbon-14. When they die, the carbon-14 inside slowly changes into something else, and half is gone after about 5,730 years. A laboratory measures what is left in a bone, a seed or a bit of charcoal, and works out how long ago the living being died. The result always comes with a 'give or take', and it is checked against tree rings.",
+    "unit": "sci.space-time.time"
+   },
+   {
+    "kind": "history",
+    "t": "Calendars that count from different years",
+    "when": "still in use",
+    "text": "A date needs a starting point, and different calendars use different ones. Most history books use CE and BCE. India's national calendar counts the Saka era, whose first year is 78 CE. Tamil Nadu counts a Thiruvalluvar year, which is the CE year plus 31. The Hijri calendar counts from 622 CE. Whichever starting point you choose, the gap between two events stays the same. That is why your rope works with any calendar: it measures gaps, not dates.\n\nSome families have kept their own records for centuries. In Haridwar, families of priests have long kept registers of the pilgrims' families who came to the town, and many families still go there to find the names of their ancestors. A register is a source, and like all sources it records what someone chose to write."
+   },
+   {
+    "kind": "people",
+    "who": "Sheela Kusumgar and D. P. Agrawal",
+    "t": "Putting dates on India's past",
+    "text": "Radiocarbon dating was worked out in Chicago in the late 1940s by Willard Libby with James Arnold and Ernest Anderson. In India a radiocarbon laboratory was set up at the Tata Institute of Fundamental Research in Mumbai in the early 1960s. There Sheela Kusumgar and D. P. Agrawal dated samples from sites all over the subcontinent, and their book of 1974 gave Indian archaeology its first long list of measured dates in place of guesses.",
+    "credit": "Sheela Kusumgar and D. P. Agrawal, and the many people who collected the samples from the diggings."
+   },
+   {
+    "kind": "maths",
+    "t": "One rope, any scale",
+    "text": "A scale is a fixed rule: the same length for the same time everywhere. Change the scale and the whole rope grows or shrinks, but the shape stays the same. At 1 cm for a year the rope is long enough for a family. At 1 cm for 100 years, the roughly 700 years of the Harappan cities' great time would take only 7 cm. Always ask: how many years does 1 cm hold?",
+    "worked": [
+     {
+      "t": "Scale: 1 cm = 1 year. The Harappan cities flourished about 4,500 years ago",
+      "eq": "4,500 cm"
+     },
+     {
+      "t": "Change to metres: 100 cm make 1 m",
+      "eq": "4,500 ÷ 100 = 45 m"
+     },
+     {
+      "t": "How many steps of 50 cm is that",
+      "eq": "4,500 ÷ 50 = 90 steps"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Siddharth's grandmother was born 72 years before this year. How far is she from 'now' on the 1 cm = 1 year rope?",
+      "a": "72 cm."
+     },
+     {
+      "q": "On a rope where 1 cm is 10 years, how long would the century be?",
+      "a": "10 cm, because 100 ÷ 10 = 10."
+     }
+    ]
+   }
+  ],
+  "try_next": "Make the rope again with a different scale, such as 1 cm for 10 years, and see how much more you can put on. Which people are bunched together now? Then draw a rope for your village or town, with the dates of its old buildings. You have laid out your family on a scale and found that a hundred years is one metre of string. Here is a question to think about: when you walked 45 metres to the Harappan cities, how many generations of people lived between them and you?",
+  "after": "Lay your family rope somewhere that people pass, with the cards clipped on. Ask one person to add a card that you do not have.",
+  "topics": [
+   "sci.family",
+   "sci.space-time",
+   "math.length",
+   "math.time"
+  ],
+  "words": [
+   "family",
+   "time",
+   "long and short",
+   "day"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the rope",
+    "text": "Cut the rope, mark 'now', yourself and the children, then ask the grown-ups for their birth years and mark them."
+   },
+   {
+    "day": 2,
+    "t": "Go back, add the world",
+    "text": "Find the oldest name that anyone knows. Mark a century back, and add three events from the wider world."
+   },
+   {
+    "day": 3,
+    "t": "The long walk",
+    "text": "Take the same scale outside and chalk 26 m and 45 m. Walk it, and tell someone what you found."
+   }
+  ]
+ },
+ {
+  "id": "mudwall",
+  "name": "A mud-brick wall test",
+  "level": 4,
+  "idea": "Builders in many lands have mixed straw into mud for thousands of years. Is the straw really helping? You will make small mud bricks with straw and without, dry them for three days, and test them the same way, so that the bricks can answer.",
+  "need": "clay-rich soil from a garden or roadside (about 1 kg), a bucket or basin, a sieve or old dupatta cloth for sieving, a handful of dry straw or dry grass cut into pieces about 2 cm long, water, a small box or cardboard strip as a mould, an old tray, newspaper, a kitchen scale (if you have one), a ruler, two books of equal weight, a coin or ten, a table edge, a notebook, a pencil, and old clothes. For the harder way: a bowl of water and a dropper or spoon",
+  "about": "Before you start: wash your hands well after touching mud, and keep it away from your face. You will make 6 small bricks: 3 of plain mud and 3 of mud with straw, all the same size. The shape is 2 cm by 4 cm by 8 cm, the same 1 : 2 : 4 shape that many Harappan bricks had. It takes 40 minutes to make and 3 days to dry. The easy way is to make two bricks, one plain and one with straw, and see which cracks first when you bend them. The harder way is the full fair test with 6 bricks, measuring how much weight each takes and how much water each soaks up.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 30h30v12h-30Z"
+    ],
+    [
+     "paper",
+     "M64 30h30v12h-30Z"
+    ],
+    [
+     "paper",
+     "M47 44h30v12h-30Z"
+    ],
+    [
+     "paper",
+     "M30 44h14v12h-14Z"
+    ],
+    [
+     "paper",
+     "M120 34h50v16h-50Z"
+    ],
+    [
+     "thin",
+     "M126 38L150 46L166 40"
+    ]
+   ],
+   "text": [
+    [
+     62,
+     66,
+     "a small wall"
+    ],
+    [
+     145,
+     66,
+     "straw in mud"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Fetch the soil and sieve it. Dig soil that feels sticky when it is wet: it should roll into a ball and a thin sausage without cracking. Pick out stones and roots. Rub the soil through a sieve or a cloth into the basin. Fine soil makes a smooth brick. Wash your hands, and do not breathe in dry dust: keep the soil damp.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 30h50v10h-50Z"
+      ],
+      [
+       "thin",
+       "M70 34L70 44"
+      ],
+      [
+       "thin",
+       "M82 34L82 44"
+      ],
+      [
+       "thin",
+       "M94 34L94 44"
+      ],
+      [
+       "fill",
+       "M120 34h30v10h-30Z"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       22,
+       "sieve"
+      ],
+      [
+       135,
+       56,
+       "fine soil only"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make two mud mixes. Split the sieved soil into two equal heaps. Weigh them, or count scoops. Add water to the first heap a little at a time and mix it until it is as thick as stiff dough. Make the second heap the same, then work in a handful of straw pieces. Note how much water and how much straw you used. Fair means the same, except for one thing: the straw.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "mix A: soil ___ scoops, water ___",
+      "mix B: soil ___ scoops, water ___, straw ___",
+      "the only difference: straw"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Mould three bricks from each mix. Press the mud firmly into the box mould, which should be 2 cm deep, 4 cm wide and 8 cm long, so that the mud fills the corners. Level the top with a ruler. Tip the brick out onto newspaper. Make three plain bricks and three with straw. Mark each underneath with a pen: P1, P2, P3 and S1, S2, S3. All six should be the same size, so measure them.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 30h32v14h-32Z"
+      ],
+      [
+       "paper",
+       "M70 30h32v14h-32Z"
+      ],
+      [
+       "paper",
+       "M110 30h32v14h-32Z"
+      ],
+      [
+       "paper",
+       "M30 50h32v14h-32Z"
+      ],
+      [
+       "paper",
+       "M70 50h32v14h-32Z"
+      ],
+      [
+       "paper",
+       "M110 50h32v14h-32Z"
+      ]
+     ],
+     "text": [
+      [
+       46,
+       24,
+       "P1"
+      ],
+      [
+       86,
+       24,
+       "P2"
+      ],
+      [
+       126,
+       24,
+       "P3"
+      ],
+      [
+       160,
+       40,
+       "plain"
+      ],
+      [
+       160,
+       60,
+       "straw"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Dry them, and weigh them each day if you can. Put the bricks in the shade, where air can move round them, on a dry tray. Turn each one after a day. Do not put them in the Sun at first: fast drying cracks mud. If you have a kitchen scale, weigh each brick today, and again on days 2 and 3. The weight falls as water leaves. Write down the numbers.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "brick | day 1 | day 2 | day 3",
+      "P1 | ___ g | ___ g | ___ g",
+      "S1 | ___ g | ___ g | ___ g"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Look for cracks on day 3. Hold each brick up and look at it closely. Draw any crack you see in your notebook. Which kind of brick has more cracks? Clay shrinks as water leaves, and where it cannot shrink evenly, it cracks. Predict first: which kind will carry more weight?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 26h60v20h-60Z"
+      ],
+      [
+       "thin",
+       "M72 26L80 38L76 46"
+      ],
+      [
+       "thin",
+       "M104 26L100 34"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       62,
+       "draw every crack"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The bridge test. Rest one brick across the gap between two books of the same height, with 6 cm of brick on each book. Put one coin gently at the middle, then another, and count how many coins a brick holds before it cracks or sags. Do the same with all six bricks, in the same way each time. Write each count.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 40h30v16h-30Z"
+      ],
+      [
+       "paper",
+       "M120 40h30v16h-30Z"
+      ],
+      [
+       "paper",
+       "M52 32h76v8h-76Z"
+      ],
+      [
+       "fill",
+       "M87 28a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M95 28a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       66,
+       "book"
+      ],
+      [
+       135,
+       66,
+       "book"
+      ],
+      [
+       90,
+       20,
+       "coins"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The harder way: a drop test and a water test. Hold one brick of each kind at table height (about 75 cm) and drop it flat onto a folded towel on the floor. Does it crack or break? Then put the broken half of one brick of each kind in a bowl with 2 cm of water for ten minutes. Which loses its shape first? Which brick holds its shape better? Baked bricks are used in drains and wells because mud brick does not like water. Write down what you see.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M80 12h30v10h-30Z"
+      ],
+      [
+       "cut",
+       "M95 24L95 48M93.5 45.2L95 48L96.5 45.2"
+      ],
+      [
+       "paper",
+       "M60 56h70v8h-70Z"
+      ],
+      [
+       "paper",
+       "M140 40h40v20h-40Z"
+      ],
+      [
+       "thin",
+       "M140 48L180 48"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "drop, then soak"
+      ],
+      [
+       160,
+       36,
+       "water"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why mud shrinks, and what straw does",
+    "text": "Clay is made of tiny flat grains, and water sits between them. When the water leaves, the grains pull closer and the brick gets a little smaller. If one part dries faster than another, the parts pull against each other, and the brick can crack, as the mud in a dry pond does. Straw is long and thin, and when it is mixed in, it lies across the cracks and holds the two sides together, in the same way that thread holds cloth together. That is one idea for why builders have mixed straw into mud for thousands of years.\n\nBut a good scientist asks: did it work for your bricks? It may not always. Too much straw can make a brick weak, and soil with less clay behaves differently. Your six bricks are a small test. If the straw bricks and the plain bricks come out the same, that is a result too. Try a larger test later with more bricks to be surer.",
+    "unit": "sci.materials.testing-materials"
+   },
+   {
+    "kind": "history",
+    "t": "Bricks of the Harappan cities",
+    "when": "about 2600 to 1900 BCE",
+    "text": "In the Harappan cities, houses, walls and platforms were built of baked or sun-dried bricks made in one shape everywhere: the thickness, the width and the length were as 1 to 2 to 4. A common house brick was about 7 cm thick, 14 cm wide and 28 cm long. Baked bricks were used where water gathered, in drains, wells and bathing floors. Sun-dried brick was used widely in walls. Dholavira in Gujarat is built largely of stone. Many of the brick sizes match across hundreds of kilometres, which suggests that someone agreed on a shape.\n\nAbout 170 years ago a lot of the old bricks of Harappa were lost. In the 1850s, builders of the railway between Lahore and Multan carted them away to lay under the track, before anyone understood what the old city was.",
+    "unit": "sci.making-things.houses-and-shelter"
+   },
+   {
+    "kind": "people",
+    "who": "Laurie Baker and Hassan Fathy",
+    "t": "Builders who brought mud and brick back",
+    "text": "Hassan Fathy (1900 to 1989) was an Egyptian architect who built homes of mud brick for poor villagers and wrote a book called Architecture for the Poor. Laurie Baker (1917 to 2007) was born in England and made his home in Kerala, where he designed low-cost houses of local brick and tile, with thin walls built in patterns that let air through. Both said that old methods were not backward. But the people who actually made the bricks, in the Harappan cities and today, are rarely named.",
+    "credit": "The brickmakers of every age, mostly unnamed, and the families who still make bricks by hand in India's villages."
+   },
+   {
+    "kind": "people",
+    "who": "Bridget Allchin and the archaeologists of South Asia",
+    "t": "Women who dug in South Asia",
+    "text": "Bridget Allchin (1927 to 2017) was a British archaeologist who worked on the early history of South Asia. In the 1950s, a time when few women led digs in India, she began as an assistant to her husband Raymond Allchin and later ran projects of her own. In 2014 she received the Royal Asiatic Society's Gold Medal for her work. The Allchin Symposium of South Asian Archaeology is named after the two of them. Rakhal Das Banerji (1885 to 1930) and Daya Ram Sahni (1879 to 1939) dug at Mohenjo-daro and Harappa in the 1920s."
+   },
+   {
+    "kind": "maths",
+    "t": "The shape of a brick, and the size of a wall",
+    "text": "Your brick is 2 by 4 by 8 cm, which is 1 : 2 : 4. A real Harappan brick of 7 by 14 by 28 cm has the same shape but is bigger in every direction. When every side is made 3.5 times longer, the volume grows by 3.5 × 3.5 × 3.5, about 43 times.",
+    "worked": [
+     {
+      "t": "Your brick, in cm³",
+      "eq": "2 × 4 × 8 = 64 cm³"
+     },
+     {
+      "t": "A Harappan-style brick, in cm³",
+      "eq": "7 × 14 × 28 = 2,744 cm³"
+     },
+     {
+      "t": "How many of yours fit in one of those",
+      "eq": "2,744 ÷ 64 = about 43"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A wall is 280 cm long, one brick thick, and 210 cm high, built with bricks 7 cm thick, 14 cm wide and 28 cm long laid with the long side along the wall. How many bricks in one row, and how many rows?",
+      "a": "10 bricks in a row (280 ÷ 28 = 10), and 30 rows (210 ÷ 7 = 30), so 300 bricks."
+     },
+     {
+      "q": "One brick has a volume of 2,744 cm³. What is the volume of the whole wall of 300 bricks? Check it against 280 × 14 × 210.",
+      "a": "2,744 × 300 = 823,200 cm³, and 280 × 14 × 210 = 823,200 cm³ too, so the two answers agree."
+     }
+    ]
+   }
+  ],
+  "try_next": "Make a third kind of brick with a spoonful of sand instead of straw, and add it to the test. Which did best? Then make a wall of six bricks, two rows, with the joints staggered like Harappan walls. You have run a fair test and learned how builders can ask a material what it can do. Here is a question to think about: if your bricks were baked in a fire, which of your tests would change, and how do you think builders knew?",
+  "after": "Look at the walls on your way to school or the market. Which ones are brick, stone or mud? Look for a place where the bricks are laid in a pattern, and draw what you see.",
+  "topics": [
+   "sci.making-things",
+   "sci.materials",
+   "sci.planet-earth"
+  ],
+  "words": [
+   "houses",
+   "testing",
+   "soil",
+   "rocks",
+   "design"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make six bricks",
+    "text": "Sieve the soil, make the two mixes, mould three plain and three with straw. Dry them in the shade."
+   },
+   {
+    "day": 2,
+    "t": "Turn and weigh",
+    "text": "Turn the bricks and weigh them if you can. Predict which kind will carry more weight and write your guess."
+   },
+   {
+    "day": 3,
+    "t": "Test them",
+    "text": "Look for cracks, run the bridge test and the drop test, and compare your result with your guess."
+   }
+  ]
+ },
+ {
+  "id": "museumlabels",
+  "name": "Museum labels that tell the truth",
+  "level": 5,
+  "idea": "A museum label is a small piece of writing that people trust. A good label says what a thing is, who made it, when, and how we know, and it says what nobody knows. You will write labels for six objects in your home, and then check whether each claim is a fact, a guess, or a story.",
+  "need": "six family objects or photographs, borrowed with permission (a lamp, a spoon, a sari or shawl, a photograph, a toy, a tool), 6 white cards or cut paper for labels, a pen, a table or shelf, a phone or notebook to record what an elder says, a grown-up or elder to interview, 3 sticky dots in 3 colours, a notebook. For the harder way: a friend as a second reader",
+  "about": "You will set up a small museum of six family objects and write a label for each. The label has six lines, and every line must say how sure you are. It takes about an hour for the first labels, and two more days for the interview and the checking. The easy way is to write the labels, ask each object's keeper what you got wrong, and fix them. The harder way is to write a second label for one object that says only what can be checked, and to find which claims in the first label were stories.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 20h40v34h-40Z"
+    ],
+    [
+     "fill",
+     "M44 34a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+    ],
+    [
+     "paper",
+     "M34 58h32v14h-32Z"
+    ],
+    [
+     "thin",
+     "M38 63L62 63"
+    ],
+    [
+     "thin",
+     "M38 67L58 67"
+    ],
+    [
+     "paper",
+     "M100 20h40v34h-40Z"
+    ],
+    [
+     "paper",
+     "M104 58h32v14h-32Z"
+    ],
+    [
+     "thin",
+     "M108 63L132 63"
+    ]
+   ],
+   "text": [
+    [
+     50,
+     16,
+     "object"
+    ],
+    [
+     120,
+     16,
+     "object"
+    ],
+    [
+     85,
+     78,
+     "a label for each"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose six objects and ask. Choose things that matter to the family and that you can handle. For each one, ask the keeper's permission to put it on show for three days. Write a number 1 to 6 on a card by each object. Do not pick up anything fragile. Ask a grown-up to carry anything heavy or old.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 28h22v20h-22Z"
+      ],
+      [
+       "paper",
+       "M52 28h22v20h-22Z"
+      ],
+      [
+       "paper",
+       "M84 28h22v20h-22Z"
+      ],
+      [
+       "paper",
+       "M116 28h22v20h-22Z"
+      ],
+      [
+       "paper",
+       "M148 28h22v20h-22Z"
+      ],
+      [
+       "paper",
+       "M176 28h18v20h-18Z"
+      ]
+     ],
+     "text": [
+      [
+       31,
+       60,
+       "1"
+      ],
+      [
+       63,
+       60,
+       "2"
+      ],
+      [
+       95,
+       60,
+       "3"
+      ],
+      [
+       127,
+       60,
+       "4"
+      ],
+      [
+       159,
+       60,
+       "5"
+      ],
+      [
+       185,
+       60,
+       "6"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Interview the keeper of each thing. Ask: who made this, or where did it come from? How old is it, and how do you know? Where was it before it was here? Has it been mended or changed? What would you like a visitor to know? Record the answers in the person's own words. Ask a second person about the same object, if there is one, and if the two stories differ, write down both.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "who made it?",
+      "how do you know?",
+      "where was it before?",
+      "what should a visitor know?"
+     ]
+    }
+   },
+   {
+    "t": "Write the label in six lines. Line 1: what it is. Line 2: who made or used it. If the maker's name is not known, say 'maker not known', and name the kind of maker, such as 'a potter's family in Khurja, name not known'. Line 3: when, with 'about' if you are not sure. Line 4: where it came from. Line 5: how we know. Line 6: what we do not know. Keep every line short.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 What:  ____",
+      "2 Made by:  ____",
+      "3 When:  about ____",
+      "4 Where:  ____",
+      "5 How we know:  ____",
+      "6 Not known:  ____"
+     ]
+    }
+   },
+   {
+    "t": "Mark each line with a sticky dot. After you write the label, colour-code the lines. Green: I saw it myself, or the object itself shows it. Yellow: someone told me. Red: I guessed. Look at your six labels. How many lines are red? A line that you do not know is not a mistake: it is the most honest line on the card. A red line that is written as if it were green is the mistake.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M54 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "paper",
+       "M94 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ],
+      [
+       "soft",
+       "M134 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       56,
+       "seen: green"
+      ],
+      [
+       100,
+       56,
+       "told: yellow"
+      ],
+      [
+       140,
+       56,
+       "guess: red"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Credit the makers. Look at every label and ask: who is named? Objects often carry the name of the person who owned them but not the person who made them. A pot, a sari, a brass lamp or a pair of shoes was made by someone whose skill was great. Find out, if you can, which community made it, and credit them: 'woven by a weaver of Kanchipuram', not just 'a sari'. If the name is lost, write 'maker not known' and say so on the label. That is a fair record of a gap.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Who owned it?",
+      "Who made it?",
+      "Whose work is not named?",
+      "Who could we ask?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Open the museum and test the labels. Set the objects out on a table, each with its card. Ask three visitors to read the labels and say what they believe about each object. Then ask them: which line did you trust most? Which line made you suspicious? Ask the keeper to read their own object's label and fix what is wrong. Mend the labels before day 3.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 28h24v20h-24Z"
+      ],
+      [
+       "paper",
+       "M70 28h24v20h-24Z"
+      ],
+      [
+       "paper",
+       "M110 28h24v20h-24Z"
+      ],
+      [
+       "fill",
+       "M155 36a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "thin",
+       "M160 41L160 54"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       62,
+       "objects with labels"
+      ],
+      [
+       160,
+       66,
+       "a reader"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The harder way: the label audit. Pick the object with the most interesting story. Write a second label that includes only lines that someone else could check: the material, the size, a date written on it, a name on it. Then lay the two labels side by side. Which claims dropped out of the second label? Those are the stories. Stories are valuable, but they should be labelled as stories: 'the family says that this lamp came on a train in 1947'.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "label A: with the story",
+      "label B: only what can be checked",
+      "what dropped out = the story"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What makes a claim checkable",
+    "text": "A claim is checkable when someone else, using the same evidence, can reach the same answer. 'This spoon is steel' is checkable with a magnet and a rust test. 'It was bought in 1962' is checkable if there is a bill, but if the only source is one person's memory, it is a claim with one source. Scientists and historians both ask: how many separate sources point to the same answer? And how do they get their dates? A date may come from writing on the object, from the layer in which it was found, from rings in a wooden part, or from carbon-14 in a bone or seed, always with a 'give or take'. A date like 'about 580 BCE' means 'around that time, and perhaps a little earlier or later'.",
+    "unit": "sci.how-we-know.questioning-evidence"
+   },
+   {
+    "kind": "history",
+    "t": "How old is Keeladi? A date that is argued",
+    "when": "2014 to now",
+    "text": "Keeladi is a site near Madurai on the Vaigai river in Tamil Nadu, where diggers have found brick walls, drains, ring wells, spindle whorls, dice, gold ornaments and pot pieces with names scratched in Tamil-Brahmi. How old is it? Here are the views, each from people who know the site.\n\nThe Tamil Nadu State Department of Archaeology (K. Rajan, R. Sivanantham and colleagues) reports that charcoal from Keeladi, tested in laboratories abroad, gave a date of about 580 BCE for a layer with Tamil-Brahmi writing. K. Amarnath Ramakrishna, who led the first two seasons for the Archaeological Survey of India before he was transferred in 2017, wrote a report that placed the earliest phase between the 8th and 5th centuries BCE. In 2025 the Archaeological Survey of India asked for the report to be revised, saying that the earliest dates needed more evidence and that the first phase might begin no earlier than about 300 BCE. Ramakrishna declined to change his findings, and the matter has become a public dispute between the state and the central government.\n\nWhat would help? Full publication of every trench and every date, more dates on short-lived seeds, and independent laboratories. A good label for a Keeladi pot would say 'about' and show who dated it and how. Pride in a region's past is a fair feeling, and it is a separate thing from the evidence, in Tamil Nadu and everywhere else.",
+    "unit": "sci.how-we-know.stories-of-discovery"
+   },
+   {
+    "kind": "history",
+    "t": "Who names the things in a museum?",
+    "when": "since the 1920s",
+    "text": "The famous bronze figure from Mohenjo-daro called the 'Dancing Girl' and the stone figure called the 'Priest-King' got those names from the diggers who found them. Nobody knows who they were, what they did, or what the makers called them. The names went onto labels and into books, and many people now believe that they are facts. A label can say 'called the Priest-King by the diggers; we do not know who he was'. When India and Pakistan were divided in 1947, the finds from the Harappan cities were shared as well, and the two figures are now in different countries, so people on both sides ask who should keep them."
+   },
+   {
+    "kind": "people",
+    "who": "Bridget Allchin, Dorothy Garrod, Mary Leakey",
+    "t": "Women who dug, and whose names were nearly lost",
+    "text": "Dorothy Garrod (1892 to 1968) was the first woman to hold a professorship at Cambridge or Oxford, in 1939. Mary Leakey (1913 to 1996) led the team that found the Laetoli footprints in Tanzania, about 3.6 million years old. Bridget Allchin (1927 to 2017) began her work in South Asia as an assistant to her husband and later led projects of her own. A label that names the person who dug or found a thing gives credit, and a label that leaves the name off takes it away. Sheela Kusumgar and D. P. Agrawal dated many samples from Indian sites at the Tata Institute in the 1960s and 1970s.",
+    "credit": "All the diggers, sorters and sievers whose names are not on the labels."
+   },
+   {
+    "kind": "maths",
+    "t": "How sure is your label?",
+    "text": "Count the lines on your six labels: 36 lines in all. Colour-code them as green, yellow and red. What share of your labels is certain? A share can be written as a fraction or a percentage. If you have 9 green lines of 36, then 9 ÷ 36 is 1/4, or 25 per cent. This is not a score for you. It is a measure of how much the objects tell us, and how much we have to guess.",
+    "worked": [
+     {
+      "t": "Total lines on six labels",
+      "eq": "6 × 6 = 36"
+     },
+     {
+      "t": "Green lines",
+      "eq": "9"
+     },
+     {
+      "t": "Share that is green",
+      "eq": "9 ÷ 36 = 1/4 = 25 per cent"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Kavya has 18 green lines out of 36. What fraction and what percentage is that?",
+      "a": "18 ÷ 36 = 1/2, which is 50 per cent."
+     },
+     {
+      "q": "If she moves 6 red lines to 'not known', does the number of green lines change?",
+      "a": "No. Moving a line from red to 'not known' does not make it green. It only becomes more honest."
+     }
+    ]
+   }
+  ],
+  "try_next": "Write a label for a person instead of an object: a grandparent who is not alive any more, with what you know, who told you, and what is not known. Then ask someone from a different family to read your labels and tell you what puzzled them. You made labels that say how you know, and found that a label can be honest about its gaps. Here is a question to think about: when two people disagree about an object's story, whose label should a museum print?",
+  "after": "Next time you see a label, in a museum, a temple, a shop or a textbook, read it as a detective. Who wrote it? How do they know? Which lines are certain, and which are guesses?",
+  "topics": [
+   "sci.how-we-know",
+   "sci.family",
+   "sci.evolution"
+  ],
+  "words": [
+   "evidence",
+   "questioning",
+   "my family",
+   "fossil",
+   "discover",
+   "missing names"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Objects and interviews",
+    "text": "Choose six objects, ask permission, and interview the keeper of each."
+   },
+   {
+    "day": 2,
+    "t": "Write and colour the labels",
+    "text": "Write six-line labels, add a coloured dot for green, yellow and red, and credit the makers."
+   },
+   {
+    "day": 3,
+    "t": "Open the museum and audit",
+    "text": "Show the museum to three visitors, fix the labels, and write a second label for one object that has only checkable claims."
+   }
+  ]
+ }
+]

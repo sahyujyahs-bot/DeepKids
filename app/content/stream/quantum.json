@@ -1,0 +1,2679 @@
+[
+ {
+  "id": "hiddenshape",
+  "name": "The hidden shape: find what you cannot see",
+  "level": 1,
+  "idea": "Scientists often cannot look at the thing they study, so they throw something at it and watch where it goes. Where marbles bounce shows where something is hiding.",
+  "need": "7 to 20 marbles or small hard balls, a large sheet of stiff card (a cut-open carton will do), a few books, masking tape or chalk, a bowl, cup or lid to hide, paper and pencil, a helper. Marbles are small: keep them away from little brothers and sisters who put things in their mouths",
+  "about": "You will play a hiding game with a helper and a pile of marbles, and learn how scientists found what is inside an atom, which nobody can see. It takes 30 minutes to set up and play, and the tests go on over three days. The easy way is to hide one big thing and find it with seven lanes. The harder way is to hide a tiny thing under a wide roof and work out its size from how often a marble touches it. Nothing is sharp or hot. A grown-up can cut the card if it is thick.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M70 20h60v6h-60Z"
+    ],
+    [
+     "thin",
+     "M66 26h6v26h-6Z"
+    ],
+    [
+     "thin",
+     "M128 26h6v26h-6Z"
+    ],
+    [
+     "thin",
+     "M20 60L180 60"
+    ],
+    [
+     "fill",
+     "M94 50a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+    ],
+    [
+     "cut",
+     "M14 52L60 52M56.9 50.5L60 52L56.9 53.5"
+    ],
+    [
+     "cut",
+     "M112 52L170 40M166.7 39.2L170 40L167.3 42.1"
+    ]
+   ],
+   "text": [
+    [
+     36,
+     44,
+     "marble"
+    ],
+    [
+     100,
+     14,
+     "card roof"
+    ],
+    [
+     100,
+     72,
+     "hidden shape under it"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Mark the lanes. Use a smooth floor or a big table. Stick a line of tape for the start, and chalk or tape seven lanes going away from it, a hand-width apart, numbered 1 to 7. Stick a second line of tape about 80 cm away: the finish. The marbles will travel along the lanes from the start.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 10L20 70"
+      ],
+      [
+       "thin",
+       "M20 16L150 16"
+      ],
+      [
+       "thin",
+       "M20 24L150 24"
+      ],
+      [
+       "thin",
+       "M20 32L150 32"
+      ],
+      [
+       "thin",
+       "M20 40L150 40"
+      ],
+      [
+       "thin",
+       "M20 48L150 48"
+      ],
+      [
+       "thin",
+       "M20 56L150 56"
+      ],
+      [
+       "thin",
+       "M20 64L150 64"
+      ],
+      [
+       "thin",
+       "M150 10L150 70"
+      ]
+     ],
+     "text": [
+      [
+       20,
+       8,
+       "start"
+      ],
+      [
+       150,
+       8,
+       "finish"
+      ],
+      [
+       170,
+       40,
+       "lanes 1 to 7"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Build the roof. Stand two piles of books, each about 3 cm high, either side of the middle lanes. Lay a big sheet of card across them, so there is a low gap underneath that a marble can roll through. Whatever is under the roof cannot be seen from above.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 22h80v6h-80Z"
+      ],
+      [
+       "thin",
+       "M64 28h10v22h-10Z"
+      ],
+      [
+       "thin",
+       "M126 28h10v22h-10Z"
+      ],
+      [
+       "thin",
+       "M10 50L190 50"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       16,
+       "card roof"
+      ],
+      [
+       69,
+       62,
+       "books"
+      ],
+      [
+       131,
+       62,
+       "books"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "A helper hides something. Look away, or leave the room. The helper pushes one thing under the roof, in the middle: a steel bowl turned upside down, a cup, a lid, or a block of wood. Do not look under the roof from now on. Nobody says what it is. Your job is to find out what is there, its size and where it sits, without looking.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 22h80v6h-80Z"
+      ],
+      [
+       "thin",
+       "M64 28h10v22h-10Z"
+      ],
+      [
+       "thin",
+       "M126 28h10v22h-10Z"
+      ],
+      [
+       "dark",
+       "M92 42a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "thin",
+       "M10 50L190 50"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       14,
+       "a shape you cannot see"
+      ],
+      [
+       100,
+       72,
+       "helper hides it"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Roll a marble along lane 1, then lane 2, and so on up to lane 7. Aim straight along the lane, with the same push each time. Watch where the marble comes out and which way it goes. Does it go straight on? Does it turn aside? Does it come back towards you? Write down for each lane: straight, left, right, or back.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 16h60v5h-60Z"
+      ],
+      [
+       "thin",
+       "M20 60L180 60"
+      ],
+      [
+       "fill",
+       "M27 44a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M36 44L66 44M62.9 42.5L66 44L62.9 45.5"
+      ],
+      [
+       "cut",
+       "M134 44L176 30M172.6 29.6L176 30L173.6 32.4"
+      ],
+      [
+       "cut",
+       "M64 30L26 24M28.8 25.9L26 24L29.3 23"
+      ]
+     ],
+     "text": [
+      [
+       24,
+       56,
+       "roll in"
+      ],
+      [
+       160,
+       24,
+       "comes out turned"
+      ],
+      [
+       60,
+       12,
+       "or comes back"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Roll each lane three times. A marble can bounce a little differently each time, so one go is not enough. Make a table with the lanes down the side and your three results across. Which lanes always go straight? Which sometimes turn? Which send the marble back?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Lane 1: straight, straight, straight",
+      "Lane 2: straight, straight, straight",
+      "Lane 4: left, left, left",
+      "Lane 5: back, left, back",
+      "Lane 7: straight, straight, straight"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Draw your map. On paper, draw the seven lanes. Mark every lane where marbles were turned or sent back. The shape you cannot see sits across those lanes. Draw your guess as a shape on the lanes where marbles bounced, and say how wide and where it is.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 16L190 16"
+      ],
+      [
+       "thin",
+       "M10 64L190 64"
+      ],
+      [
+       "thin",
+       "M10 22L190 22"
+      ],
+      [
+       "thin",
+       "M10 28L190 28"
+      ],
+      [
+       "thin",
+       "M10 34L190 34"
+      ],
+      [
+       "thin",
+       "M10 40L190 40"
+      ],
+      [
+       "thin",
+       "M10 46L190 46"
+      ],
+      [
+       "thin",
+       "M10 52L190 52"
+      ],
+      [
+       "thin",
+       "M10 58L190 58"
+      ],
+      [
+       "soft",
+       "M90 40a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "my guess from the bounces"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Lift the roof and look. Was your guess near? Count how many lanes were hit and how wide the shape is, and see if the bounced lanes were the ones across the shape. Hide a new, smaller shape and try again.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 60L190 60"
+      ],
+      [
+       "dark",
+       "M90 48a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "paper",
+       "M60 14h80v6h-80Z"
+      ],
+      [
+       "cut",
+       "M120 20L120 34M121.5 30.9L120 34L118.5 30.9"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "roof lifted: compare"
+      ],
+      [
+       100,
+       10,
+       "your map and the real shape"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Harder way: hide something tiny. Stick one small thing under the roof, such as a cork or a marble the size of a coin, and cover a wider field. Roll twenty marbles at random lanes, not one at a time down the lanes. Count how many bounced and how many went straight on. Most go straight through. How can you tell how big the small thing is, if only one marble in ten or twenty touches it?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 14h140v6h-140Z"
+      ],
+      [
+       "thin",
+       "M20 60L180 60"
+      ],
+      [
+       "fill",
+       "M97.5 50a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0"
+      ],
+      [
+       "cut",
+       "M40 66L40 52M38.5 55.1L40 52L41.5 55.1"
+      ],
+      [
+       "cut",
+       "M60 66L60 52M58.5 55.1L60 52L61.5 55.1"
+      ],
+      [
+       "cut",
+       "M80 66L80 52M78.5 55.1L80 52L81.5 55.1"
+      ],
+      [
+       "cut",
+       "M100 66L100 52M98.5 55.1L100 52L101.5 55.1"
+      ],
+      [
+       "cut",
+       "M120 66L120 52M118.5 55.1L120 52L121.5 55.1"
+      ],
+      [
+       "cut",
+       "M140 66L140 52M138.5 55.1L140 52L141.5 55.1"
+      ],
+      [
+       "cut",
+       "M160 66L160 52M158.5 55.1L160 52L161.5 55.1"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "many marbles, one small thing"
+      ],
+      [
+       100,
+       10,
+       "most pass by"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What Rutherford's helpers saw, and what it showed",
+    "unit": "sci.the-very-small.inside-the-atom",
+    "text": "In 1909 Hans Geiger and Ernest Marsden, in Manchester, aimed fast, positively charged pieces called alpha particles at a very thin sheet of gold. They counted tiny flashes on a screen in a dark room. Nearly all the alpha particles went straight through, bent only a little. A very few, roughly one in eight thousand in the first tests, came right back. Ernest Rutherford worked out in 1911 what this means. If most go through but a very few bounce back hard, then almost all of each atom is not in the way, and a very tiny, heavy, positively charged centre is. We call that centre the nucleus.\n\nThis is what you did with marbles. Most lanes went straight. A few turned. The few that turned told you where the hidden thing was. The size of the hidden thing came from counting how often marbles hit it, and the shape from the angles they bounced.\n\nA model is a help, not the real thing. Marbles bounce by touching. An alpha particle and a nucleus both carry positive charge, so they push each other apart without touching, like two magnets turned the wrong way round. The idea of the game is right: send something in, watch what comes out, work out what must be there. The picture of billiard balls is only a way to hold the idea."
+   },
+   {
+    "kind": "science",
+    "t": "Finding things we cannot see, all round us",
+    "unit": "sci.chemistry-detectives.finding-out-whats-inside",
+    "text": "You already find out about hidden things in this way. A bat calls out and listens for the echo to find a moth in the dark. A doctor's ultrasound sends sound into a body and listens to what comes back. A fisherman taps a pot to hear whether it is cracked. In each case something is sent in and what returns is read.\n\nScientists do the same with particles to find what is inside atoms. They no longer use gold foil: the machines that do it now are called accelerators, and they send particles in with much more push. They still read the result the same way, by watching where things go."
+   },
+   {
+    "kind": "maths",
+    "t": "How often will a marble hit?",
+    "unit": "math.probability.likely-and-unlikely",
+    "text": "If a hidden thing is small, few marbles touch it. The chance of a hit is about the width the thing blocks divided by the width of the whole field. The thing blocks a little more than its own width, because a marble touches it as soon as the marble's edge reaches it, so add one marble's width.",
+    "worked": [
+     {
+      "t": "A cork 3 cm wide is in a field 60 cm wide. A marble is 2 cm wide.",
+      "eq": "3 + 2 = 5 cm blocked"
+     },
+     {
+      "t": "Chance of a hit is the blocked width over the field",
+      "eq": "5 ÷ 60 = 1 in 12"
+     },
+     {
+      "t": "So out of 24 marbles you might see about",
+      "eq": "2 hits"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A lid 10 cm wide, a marble 2 cm wide, a field 60 cm wide. About how many hits in 30 marbles?",
+      "a": "12 cm blocked, 12 ÷ 60 is 1 in 5, so about 6 hits.",
+      "hint": "Add one marble width first."
+     },
+     {
+      "q": "You send 40 marbles and 8 bounce. The field is 100 cm wide and a marble is 2 cm wide. About how wide is the hidden thing?",
+      "a": "8 out of 40 is 1 in 5, so 20 cm is blocked. Take off the marble: about 18 cm.",
+      "hint": "Go the other way: hits over tries, times the field."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Ernest Marsden and Hans Geiger",
+    "t": "The counters in the dark room",
+    "text": "Ernest Marsden was 20 years old and had not yet finished his degree. Rutherford wanted to give him a small project to learn on, and suggested he check whether any alpha particles came backwards off a metal sheet. Nobody thought any would. Marsden looked, and found them. He and Geiger then counted carefully and published the result in 1909 under their two names.\n\nRutherford said later that it was the most incredible thing that had happened to him in his life, as if you fired a huge shell at a sheet of tissue paper and it came back and hit you. Marsden later moved to New Zealand and worked in science there for the rest of his life.",
+    "credit": "This is nearly always called 'Rutherford's gold foil experiment'. Rutherford asked the question and explained the answer; the watching and counting, flash by flash in the dark, were done by Geiger and Marsden."
+   },
+   {
+    "kind": "people",
+    "who": "Marietta Blau and Bibha Chowdhuri",
+    "t": "Two women who read the tracks of particles nobody can see",
+    "text": "A fast particle passing through a photographic plate leaves a faint line of dark grains. Marietta Blau, in Vienna, with Hertha Wambacher, developed this plate method. Blau was Jewish and had to flee in 1938, and she lost her place in research.\n\nBibha Chowdhuri was the only woman in her master's class in physics at Calcutta University. With D. M. Bose she carried plates up to Darjeeling and higher to Sandakphu, left them for months, and then studied the tracks under a microscope. From the tracks they worked out the mass of a new kind of particle, about 200 times the mass of an electron, and published the results in the journal Nature in 1941 and 1942. They could not go further, because in the Second World War none of the more sensitive plates could be had in India. In England Cecil Powell used the same method with better plates and in 1947 found the particle called the pion. He received the Nobel Prize in 1950.\n\nChowdhuri later took her PhD in Manchester and in 1949 became the first woman researcher at the Tata Institute of Fundamental Research. She received no major award. In 2019 a star was named Bibha after her.",
+    "credit": "Powell named Bose and Chowdhuri's work in his own book, but his prize was not shared with them. Schrödinger proposed Marietta Blau for the Nobel Prize, and she never received it."
+   },
+   {
+    "kind": "history",
+    "t": "Before Rutherford: the pudding picture",
+    "when": "1897 to 1911",
+    "text": "In 1897 J. J. Thomson found the electron. Atoms must have electrons inside, he said, and a few years later he pictured an atom as a ball of positive charge with the electrons dotted in it like raisins in a pudding. In India we might say like seeds in a laddu. It was a good guess because it could be tested. If it were right, nothing in a gold atom could send a fast alpha particle back. Some came back. That one result ended the pudding picture and began the nucleus."
+   }
+  ],
+  "try_next": "Hide a shape that is not round: a long box lying across the lanes. Roll marbles along the same lanes from the side, then from the end. What do the two maps tell you together that one map alone does not? Why do scientists send particles in from many directions?",
+  "after": "You have found a shape you could not see, using only what came out. Here is a question to think about: you found out the size of the hiding place by counting how many marbles missed. How can what does not happen tell you something as much as what does?",
+  "topics": [
+   "sci.the-very-small"
+  ],
+  "words": [
+   "atom",
+   "nucleus",
+   "inside"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Build and roll",
+    "text": "Mark the lanes, build the roof and let a helper hide a big shape. Roll three marbles down each lane and write down what happens."
+   },
+   {
+    "day": 2,
+    "t": "Draw the map",
+    "text": "Draw your map, guess the shape, and lift the roof. Then hide a smaller shape and try again."
+   },
+   {
+    "day": 3,
+    "t": "Something tiny",
+    "text": "Hide a very small thing under a wide roof, roll twenty marbles, and work out its size from the hits. Answer 'try next'."
+   }
+  ]
+ },
+ {
+  "id": "halvepaper",
+  "name": "Halve it again: how many cuts to an atom?",
+  "level": 2,
+  "idea": "Each time you halve a piece, the length gets half as long, and very quickly it gets very small. About 30 halvings would take a paper strip to the size of an atom.",
+  "need": "a sheet of paper, scissors, a ruler, a pencil, a notebook, a calculator or a phone (to carry on once the strip is too small to hold)",
+  "about": "You will cut a strip of paper in half again and again and write down how long it is, until you cannot hold it, and then keep going with numbers. It takes 30 minutes to cut and 20 to fill the table. The easy way is to cut and write until your fingers stop you, then use the picture of the ladder to see where you got to. The harder way is to fill the table to halving 30 and find your own answer to how many halvings take a strip to the size of an atom. The scissors are the only sharp thing.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M10 24h120v12h-120Z"
+    ],
+    [
+     "paper",
+     "M10 44h60v12h-60Z"
+    ],
+    [
+     "paper",
+     "M10 64h30v8h-30Z"
+    ],
+    [
+     "fill",
+     "M148.5 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "cut",
+     "M135 28L148 38M146.5 35L148 38L144.7 37.3"
+    ]
+   ],
+   "text": [
+    [
+     70,
+     18,
+     "30 cm"
+    ],
+    [
+     40,
+     40,
+     "15 cm"
+    ],
+    [
+     25,
+     62,
+     "7.5 cm"
+    ],
+    [
+     165,
+     56,
+     "an atom?"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Cut a strip. Cut a long strip of paper 30 cm long and 3 cm wide. Write 30 cm on it. This is your starting length. You are going to cut it in half again and again, and write down how long each piece is.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 34h160v12h-160Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       28,
+       "30 cm"
+      ],
+      [
+       100,
+       64,
+       "the strip you start with"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut it in half. Fold the strip so that the ends meet, crease it, open it and cut along the crease. Keep one half and put the other aside. Write 15 cm on the piece you kept. You have halved it once.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 24h160v10h-160Z"
+      ],
+      [
+       "fold",
+       "M100 20L100 38"
+      ],
+      [
+       "paper",
+       "M20 50h80v10h-80Z"
+      ],
+      [
+       "soft",
+       "M110 50h80v10h-80Z"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       46,
+       "keep"
+      ],
+      [
+       150,
+       46,
+       "put aside"
+      ],
+      [
+       100,
+       76,
+       "15 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Halve it again, and again. Each time write the new length: 7.5 cm, 3.75 cm, then about 2 cm, then 1 cm. How many halvings can you do with scissors before the piece is too small to hold? Most people stop at about 6 or 7. Count and write the number.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Halving 1: 15 cm",
+      "Halving 2: 7.5 cm",
+      "Halving 3: 3.75 cm",
+      "Halving 4: about 1.9 cm",
+      "Halving 5: about 0.9 cm",
+      "Halving 6: about 0.5 cm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Carry on with numbers. You cannot hold the piece any more, but you can keep halving the length in your head or on a calculator. Make a table: halving number, length in millimetres. 30 cm is 300 mm. Halving 10 is about 0.3 mm. Halving 14 is about 0.02 mm, the width of one fibre in the paper. Keep going and fill the table to halving 30.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 20L180 20"
+      ],
+      [
+       "thin",
+       "M20 36L180 36"
+      ],
+      [
+       "thin",
+       "M20 52L180 52"
+      ],
+      [
+       "thin",
+       "M100 10L100 66"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       16,
+       "halvings"
+      ],
+      [
+       140,
+       16,
+       "length"
+      ],
+      [
+       60,
+       32,
+       "10"
+      ],
+      [
+       140,
+       32,
+       "0.3 mm"
+      ],
+      [
+       60,
+       48,
+       "30"
+      ],
+      [
+       140,
+       48,
+       "?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find the things on the ladder. Look up the sizes of these: the width of a hair (about 0.1 mm), a human cell (about 0.02 mm), a bacterium (about 0.001 mm), a virus (about 0.0001 mm), an atom (about 0.0000001 mm). Which halving number is each one nearest to? Write them in the table beside the right length.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 66L180 66"
+      ],
+      [
+       "fill",
+       "M29 66a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "fill",
+       "M59 66a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "fill",
+       "M99 66a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "fill",
+       "M139 66a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "fill",
+       "M169 66a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       58,
+       "hair"
+      ],
+      [
+       62,
+       50,
+       "cell"
+      ],
+      [
+       100,
+       58,
+       "bacteria"
+      ],
+      [
+       140,
+       50,
+       "virus"
+      ],
+      [
+       170,
+       58,
+       "atom"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Thickness goes the other way. Take a whole sheet and fold it in half again and again. Count how many folds you can make. The folded block gets thicker each time, because the number of layers doubles: 2, 4, 8, 16, 32, 64, 128. Write down the layers after each fold. How many folds could you make?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 50h60v4h-60Z"
+      ],
+      [
+       "paper",
+       "M100 44h40v8h-40Z"
+      ],
+      [
+       "paper",
+       "M150 34h25v18h-25Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       66,
+       "1 layer"
+      ],
+      [
+       120,
+       66,
+       "4 layers"
+      ],
+      [
+       163,
+       66,
+       "16"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Work out the answer. At about halving 30 the strip is about a third of a nanometre long: the size of an atom. If paper stayed whole and kept cutting well, about 30 halvings would reach the size of an atom. Halve a strip of any length and the count is about the same. Write one sentence: what stops you cutting paper that small, and what would stop anyone?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M98 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M86 40a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "cut",
+       "M150 20L106 36M109.4 36.3L106 36L108.4 33.6"
+      ]
+     ],
+     "text": [
+      [
+       160,
+       16,
+       "about halving 30"
+      ],
+      [
+       100,
+       70,
+       "an atom is a fuzzy cloud, no sharp edge"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What paper is made of, and where the halving stops being paper",
+    "unit": "sci.the-very-small.atoms",
+    "text": "Paper is made of fibres from plants, mixed with water and pressed flat. A paper fibre is about 0.02 mm wide, so after about 14 halvings of your 30 cm strip you would be cutting through a single fibre. Each fibre is made of long chains of molecules, and the molecules in the chain are made of atoms of carbon, hydrogen and oxygen. A molecule of the sugar-chain in paper is about a nanometre wide, so at about 28 halvings you would be cutting through a molecule, and at about 30 you would be at the size of a single atom.\n\nHere is the honest part. Atoms do not have a hard edge like a marble. Their size depends on how you measure it, but all are somewhere around one tenth to one third of a nanometre across. And you cannot keep halving a piece of paper into smaller pieces of paper. A single atom of carbon is not 'a bit of paper': it is carbon, and if you split it you do not get smaller carbon but parts of an atom, which are not carbon at all. So the question 'can you keep halving?' has a second answer: for paper, no, because it stops being paper long before the atoms."
+   },
+   {
+    "kind": "maths",
+    "t": "Doubling and halving: the powers of two",
+    "unit": "math.fractions.halves-and-quarters",
+    "text": "Halving is the same as multiplying by one half. After 2 halvings you have a quarter, after 3 an eighth, after 4 a sixteenth. Each time you multiply the bottom number by 2. The number of halves is called a power of two. 2 multiplied by itself 10 times is 1,024, which is close to 1,000, so 10 halvings make a piece about a thousand times smaller. 20 halvings make it about a million times smaller. 30 halvings about a billion times smaller.",
+    "worked": [
+     {
+      "t": "30 cm is 300 mm. After 10 halvings it is divided by about 1,000",
+      "eq": "300 ÷ 1,000 = 0.3 mm"
+     },
+     {
+      "t": "After 20 halvings it is divided by about 1,000,000",
+      "eq": "300 ÷ 1,000,000 = 0.0003 mm"
+     },
+     {
+      "t": "After 30 halvings, divided by about 1,000,000,000",
+      "eq": "300 ÷ 1,000,000,000 = 0.0000003 mm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "How many pieces would you have if you cut 6 times and kept every half?",
+      "a": "64 pieces.",
+      "hint": "Each cut doubles the number of pieces: 2, 4, 8, 16, 32, 64."
+     },
+     {
+      "q": "If a strip is 1 metre long, about how long is it after 10 halvings?",
+      "a": "About 1 millimetre.",
+      "hint": "Divide by about 1,000."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Is there a smallest piece? People argued for 2,000 years",
+    "when": "somewhere between about 2,600 and 2,200 years ago; the exact dates are not known",
+    "text": "In India, Kanada, who is named as the founder of the Vaisheshika school, reasoned that cutting cannot go on for ever, so there must be a last, smallest piece. The Sanskrit word is paramanu. The Vaisheshika texts say that paramanus cannot be seen, are never destroyed, and join in twos and then in threes to build the things we see. Jain thinkers also taught that matter is built of paramanus. In Greece, Leucippus and his student Democritus reached a similar idea and called the piece atomos.\n\nNone of them could test the idea. It was careful reasoning, not experiment, and their atoms are not the same as the atoms of today's science. Other great thinkers, such as Aristotle in Greece, argued just as carefully that matter is smooth and can be cut for ever. For two thousand years nobody could say who was right."
+   },
+   {
+    "kind": "history",
+    "t": "How atoms were finally shown to be real",
+    "when": "1905 to 1908",
+    "text": "Under a microscope, tiny specks that come out of pollen grains in water jiggle without rest, and so do specks of dust and stone. In 1905 Albert Einstein worked out the maths: if water is made of molecules, their uneven knocks must make small specks jiggle by an amount you can calculate. From 1908 Jean Perrin in Paris measured the jiggling with great care. It matched. That was when the last serious doubts about atoms faded. You can only count something by halving paper if what you are halving is really made of pieces; that is what Perrin and Einstein showed."
+   },
+   {
+    "kind": "people",
+    "who": "Kanada, the Jain thinkers and Leucippus",
+    "t": "The thinkers who did your halving in their heads",
+    "text": "Many books begin the story of the atom with Democritus alone. The Indian schools reasoned their way to the idea on their own, and Leucippus, who taught Democritus, is hardly ever mentioned. They are all named here because the halving you did on paper is the same question they asked.",
+    "credit": "Kanada and the Vaisheshika and Jain thinkers, Leucippus and Democritus: each reached the idea of a smallest piece by reasoning, with no way to test it."
+   }
+  ],
+  "try_next": "Do the same with a cup of water, but halve the amount of water, not a length. Half a cup, a quarter, an eighth, and on in your head. If water is made of molecules, you will reach a single molecule. A cup of 250 ml holds roughly 8 followed by 24 zeros of molecules, which is about 2 multiplied by itself 83 times. So it takes about 83 halvings. Check this with a grown-up, using 2 multiplied by itself 10 times being about 1,000.",
+  "after": "You have gone from a strip you could hold to a size nobody can see, with numbers alone. Here is a question to think about: the thinkers of 2,500 years ago did this in their heads, and some were sure there was a smallest piece and some were sure there was not. What would you need to see, or count, to be certain?",
+  "topics": [
+   "sci.the-very-small",
+   "math.fractions"
+  ],
+  "words": [
+   "atom",
+   "halv",
+   "molecule"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Cut and count",
+    "text": "Cut the strip in half as many times as you can, and write each length. Count how many halvings your fingers allowed."
+   },
+   {
+    "day": 2,
+    "t": "Fill the table",
+    "text": "Carry on with numbers to halving 30. Find where a hair, a cell, a virus and an atom sit in the table."
+   },
+   {
+    "day": 3,
+    "t": "Folds and thickness",
+    "text": "Fold a whole sheet again and again and count the layers. Write your sentence about what stops you, and answer 'try next'."
+   }
+  ]
+ },
+ {
+  "id": "zoomladder",
+  "name": "A zoom ladder from a rotli to a quark",
+  "level": 3,
+  "idea": "Sizes in the world run from a rotli to a quark by steps of ten. Each step down is ten times smaller, and you can write the whole climb on one tall strip.",
+  "need": "3 sheets of paper or the back of a calendar, tape, a ruler, a pencil and colours, a rotli (or a picture of one), a grain of rice, a grain of salt or sand, a hair, a notebook",
+  "about": "You will make a tall ladder that goes from a rotli to the smallest things there are, with each rung ten times smaller than the one above. It takes 45 minutes to make, and the three days can be spent filling the rungs. The easy way is to do the six rungs down to the bacterium. The harder way is to go the whole way down to the atom, the nucleus and a quark, and work out how many times smaller each is than a rotli. Nothing is sharp or hot.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M20 14L20 70"
+    ],
+    [
+     "thin",
+     "M14 16L26 16"
+    ],
+    [
+     "thin",
+     "M14 25L26 25"
+    ],
+    [
+     "thin",
+     "M14 34L26 34"
+    ],
+    [
+     "thin",
+     "M14 43L26 43"
+    ],
+    [
+     "thin",
+     "M14 52L26 52"
+    ],
+    [
+     "thin",
+     "M14 61L26 61"
+    ],
+    [
+     "thin",
+     "M14 70L26 70"
+    ],
+    [
+     "paper",
+     "M53 18a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "soft",
+     "M57 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "fill",
+     "M59 54a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+    ],
+    [
+     "cut",
+     "M100 18L100 60M101.5 56.9L100 60L98.5 56.9"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     12,
+     "rotli"
+    ],
+    [
+     140,
+     38,
+     "x 10 smaller each step"
+    ],
+    [
+     100,
+     72,
+     "atom"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the ladder strip. Tape three sheets of paper end to end to make a long strip, or use the back of a calendar. Stand it up so it is taller than you can reach, or lay it on the floor. Draw a ladder: a line down the middle with a rung for every step. Number the top rung 0. Each rung down is ten times smaller than the one above.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M60 6L60 74"
+      ],
+      [
+       "thin",
+       "M50 10L70 10"
+      ],
+      [
+       "thin",
+       "M50 20L70 20"
+      ],
+      [
+       "thin",
+       "M50 30L70 30"
+      ],
+      [
+       "thin",
+       "M50 40L70 40"
+      ],
+      [
+       "thin",
+       "M50 50L70 50"
+      ],
+      [
+       "thin",
+       "M50 60L70 60"
+      ],
+      [
+       "thin",
+       "M50 70L70 70"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       14,
+       "rung 0: biggest"
+      ],
+      [
+       100,
+       44,
+       "x 10 smaller each rung"
+      ],
+      [
+       100,
+       72,
+       "rung 6"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Rung 0: a rotli. Draw a round rotli at the top, about as wide as your hand. Write its width: about 20 cm, which is 2 tenths of a metre. A tenth of a metre is 10 cm. Write the number 1/10 m, which is 10 to the power of -1, written 10⁻¹. All the sizes below are written this way, to show the rungs.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M36 40a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+      ],
+      [
+       "thin",
+       "M36 66L84 66"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       76,
+       "about 20 cm"
+      ],
+      [
+       140,
+       30,
+       "10⁻¹ m"
+      ],
+      [
+       140,
+       46,
+       "a tenth of a metre"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Go down the rungs to the cell. Draw each thing smaller on its own rung and write its size. A grain of rice, about 1 cm: rung 10⁻². A grain of sand or fine salt, about 1 mm: 10⁻³. The width of a hair, about 0.1 mm: 10⁻⁴. A human cell, about 0.01 to 0.03 mm: 10⁻⁵. You cannot draw these at their true sizes, so write the size beside each drawing and make each one look smaller by a little.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "rung -2: grain of rice, 1 cm",
+      "rung -3: grain of sand, 1 mm",
+      "rung -4: a hair's width, 0.1 mm",
+      "rung -5: a cell, about 0.02 mm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Go on to what a light microscope can just see. A bacterium is about 1 thousandth of a millimetre (a micrometre): rung 10⁻⁶. A virus is about 100 nanometres, 10⁻⁷ m. A ribosome, a machine in the cell that builds proteins, is about 20 nanometres: nearly 10⁻⁸. A nanometre is a millionth of a millimetre. Draw them and write their sizes.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "rung -6: bacterium, 1 micrometre",
+      "rung -7: virus, about 100 nm",
+      "rung -8: ribosome, about 20 nm",
+      "rung -9: width of DNA, about 2 nm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Reach the atom. An atom is about 10⁻¹⁰ m across, a tenth of a nanometre or a little more. Write it on rung -10 and draw a tiny cloud, not a hard ball: atoms have no sharp edge. Beside it write: about 2 billion of these would fit side by side across the rotli on rung 0.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M40 40L160 40"
+      ],
+      [
+       "soft",
+       "M90 40a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "fill",
+       "M98.5 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       16,
+       "an atom: rung -10"
+      ],
+      [
+       100,
+       72,
+       "a cloud, no sharp edge"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look inside the atom. In the middle of an atom is the nucleus, about 10⁻¹⁴ to 10⁻¹⁵ m across: tens of thousands of times smaller than the atom (about twenty thousand times for gold). Put a mustard seed on a cricket pitch: if the atom were a cricket pitch 20 m long, the nucleus of a gold atom would be a mustard seed. Draw this beside rungs -14 and -15. The nucleus is made of protons and neutrons, and each of these is made of three quarks.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 32h180v16h-180Z"
+      ],
+      [
+       "fill",
+       "M99 40a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       26,
+       "20 m cricket pitch"
+      ],
+      [
+       100,
+       62,
+       "a mustard seed in the middle: the nucleus"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The last rung is a question mark. For a quark, and for an electron, nobody has measured a size. Experiments say that if a quark has any size at all, it is smaller than about 10⁻¹⁸ m, a thousand times smaller again than a proton. Write: 'no size found yet' on the bottom of your ladder, with 'smaller than 10⁻¹⁸ m'. Colour the whole ladder and put it where you will see it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M60 10L60 60"
+      ],
+      [
+       "fill",
+       "M59 66a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"
+      ],
+      [
+       "cut",
+       "M110 20L110 60M111.5 56.9L110 60L108.5 56.9"
+      ]
+     ],
+     "text": [
+      [
+       110,
+       14,
+       "smaller and smaller"
+      ],
+      [
+       60,
+       76,
+       "quark: no size found yet"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How anyone knows how big an atom is",
+    "unit": "sci.the-very-small.atoms",
+    "text": "Nobody sees an atom the way you see a rotli. A light microscope cannot see anything smaller than about 200 nanometres, because the waves of visible light are themselves 400 to 700 nanometres long and cannot show something much smaller than their own length. So people use other tools. Beams of electrons have a much shorter wavelength and show things nearly down to single atoms. A scanning tunnelling microscope, invented in the 1980s, feels a surface with a needle-sharp tip and makes pictures of single atoms. Studies of how crystals scatter X-rays gave spacings between atoms from 1912 and 1913.\n\nAll of these sizes carry a model. Atoms have no sharp edge, so the size you get depends on how you measure it. The rotli on your ladder has an edge you can feel. An atom has a cloud. When this ladder says 'about a tenth of a nanometre' it says that the cloud is mostly inside that range."
+   },
+   {
+    "kind": "science",
+    "t": "Why an atom is mostly space, and not just empty",
+    "unit": "sci.the-very-small.inside-the-atom",
+    "text": "If the nucleus is a mustard seed on a cricket pitch, what is the rest of the pitch? It is where the electrons are. You cannot picture them as little balls going round, because that is not what experiments find. They are better described as a cloud that tells where an electron is likely to be found. The 'mostly empty space' you hear about does not mean that nothing is there: the electrons and their forces fill it. It is why you do not fall through the floor.\n\nThe floor is made of atoms, and their electron clouds push on yours."
+   },
+   {
+    "kind": "maths",
+    "t": "Powers of ten: how many times smaller?",
+    "unit": "math.number-sense.place-value",
+    "text": "10⁻¹ means one divided by 10, which is 0.1. 10⁻² means one divided by 10 twice, which is 0.01. The small number up high counts the zeros after the decimal point plus the one. To go from one rung to the next, divide by 10. To compare two rungs, subtract the numbers on them: from -1 to -10 is 9 rungs, so the atom is 10 multiplied by itself 9 times, which is a billion, times smaller than a tenth of a metre. The rotli is about 2 tenths of a metre, so it is about 2 billion atoms across.",
+    "worked": [
+     {
+      "t": "A hair is 10⁻⁴ m. An atom is 10⁻¹⁰ m. How many rungs between them?",
+      "eq": "10 - 4 = 6 rungs"
+     },
+     {
+      "t": "Six rungs of ten times is a million",
+      "eq": "1,000,000"
+     },
+     {
+      "t": "So a hair's width holds about",
+      "eq": "a million atoms in a row"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A bacterium is 10⁻⁶ m and a virus 10⁻⁷ m. How many viruses fit across a bacterium?",
+      "a": "About 10 (one rung is ten times).",
+      "hint": "One rung between them."
+     },
+     {
+      "q": "A cell is 10⁻⁵ m wide. How many atoms side by side across a cell?",
+      "a": "About 100,000 (five rungs between -5 and -10).",
+      "hint": "10 − 5 = 5 rungs."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Powers of ten in a film, and in Indian counting",
+    "when": "the film is from 1977",
+    "text": "In 1977 Charles and Ray Eames made a short film called Powers of Ten, which starts with a picnic on a lawn and zooms out ten times each ten seconds, then zooms in to the cells and atoms of a hand resting on the grass. It is one of the best-known science films. Many people credit Charles alone, but the film was made by the two of them, with their studio.\n\nIndia has long had words for big steps of ten. A lakh is 10 to the 5, a crore 10 to the 7. Ancient Sanskrit texts also have names for far bigger numbers than most languages had, long before the word million. The idea that numbers can be built by steps of ten is the same idea as your ladder."
+   },
+   {
+    "kind": "people",
+    "who": "Lise Meitner",
+    "t": "The woman who worked out how a nucleus splits",
+    "text": "Lise Meitner was the second woman ever to earn a doctorate in physics at the University of Vienna. In Berlin, women were not allowed in the chemistry institute's laboratories, so she worked without pay in a converted carpenter's room in the basement. Over thirty years she and the chemist Otto Hahn became one of the best teams in the world for studying the nucleus, and she became a professor.\n\nMeitner was of Jewish birth. In July 1938, aged 59, she had to escape from Nazi Germany in secret. That December Hahn and Fritz Strassmann wrote to her that when uranium was struck by neutrons they found barium, an element about half as heavy, and could not explain it. At Christmas, on a walk in the snow in Kungalv, Sweden, Meitner and her nephew Otto Frisch worked it out. The uranium nucleus had split in two. They calculated the energy set free, using E = mc², and it matched. Frisch named the splitting 'fission'.",
+    "credit": "The 1944 Nobel Prize in Chemistry for fission went to Otto Hahn alone. Meitner was proposed for a Nobel Prize many times and never received one. Fritz Strassmann was also left out. So was the chemist Ida Noddack, who had suggested in 1934 that a nucleus might break into large pieces and was ignored. Element 109 is now named meitnerium."
+   }
+  ],
+  "try_next": "Make a ladder going up instead. A rotli is 2 tenths of a metre. Put on rungs above it a room (about 10 m), a cricket ground (about 10² m), a city (10⁴ m), the Earth (about 10⁷ m across, 12,700 km) and the Sun (about 10⁹ m across). Which rung is the biggest in this lesson, and where does the ladder stop?",
+  "after": "You now have a picture of sizes from a rotli to the edge of what anyone has measured. Here is a question to think about: for a quark and an electron nobody has found a size. Is it that they have none, or that we have not looked closely enough? How would you decide?",
+  "topics": [
+   "sci.the-very-small"
+  ],
+  "words": [
+   "atom",
+   "molecule",
+   "nucleus",
+   "particle"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Draw the top rungs",
+    "text": "Make the strip, draw the rotli on rung 0, and fill rungs -2 to -5 with rice, sand, a hair and a cell."
+   },
+   {
+    "day": 2,
+    "t": "The very small",
+    "text": "Fill rungs -6 to -10 with a bacterium, a virus, a ribosome and DNA, and the atom."
+   },
+   {
+    "day": 3,
+    "t": "Inside the atom",
+    "text": "Add the nucleus and the quark question mark. Do the powers-of-ten sums, then answer 'try next'."
+   }
+  ]
+ },
+ {
+  "id": "cdspectro",
+  "name": "A rainbow-reader from an old CD",
+  "level": 4,
+  "idea": "Light that looks white is a mix of many colours. A CD spreads it into a rainbow, because its tiny tracks bend each colour by a different amount, and different lamps give different mixes.",
+  "need": "an old CD or DVD you do not need, a cardboard tube (a kitchen foil roll), masking tape, black paper or card, scissors, strong scissors for a grown-up, safety glasses for the grown-up who cuts, a magnifying glass, coloured pencils, a ruler, a notebook, a few kinds of lamp that are already on (a bulb, an LED, a tube-light, a phone screen)",
+  "about": "You will find the colours hidden in light, first with a plain CD and a magnifier, then with a spectroscope you build. It takes 45 minutes to make, and the looking spreads over three days. The easy way is to hold the CD up to a lamp and magnify the screen. The harder way is to build the tube, compare lamps, and put numbers on the colours. A grown-up cuts the tube and the CD, and nobody looks at the Sun with this or any instrument. Do not touch hot lamps; use bulbs already switched on.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "dark",
+     "M24 40a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+    ],
+    [
+     "thin",
+     "M36 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "paper",
+     "M60 30L100 14"
+    ],
+    [
+     "cut",
+     "M60 36L120 30M116.8 28.8L120 30L117.1 31.8"
+    ],
+    [
+     "red",
+     "M60 42L120 50"
+    ],
+    [
+     "thin",
+     "M60 46L120 66"
+    ]
+   ],
+   "text": [
+    [
+     40,
+     70,
+     "old CD"
+    ],
+    [
+     150,
+     24,
+     "violet"
+    ],
+    [
+     150,
+     50,
+     "green"
+    ],
+    [
+     150,
+     66,
+     "red"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Find the rainbow in a CD. Take an old CD or DVD you do not need. Hold it by the edges under a lamp or in light from a window, but never in the direct Sun, and tilt it until the shiny face shows bands of colour. Which colours do you see, and in what order? Turn it round slowly and watch the colours move.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "dark",
+       "M36 40a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+      ],
+      [
+       "thin",
+       "M55 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "cut",
+       "M140 20L95 32M98.3 32.6L95 32L97.6 29.8"
+      ],
+      [
+       "cut",
+       "M100 44L150 56M147.4 53.8L150 56L146.7 56.7"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       14,
+       "lamp"
+      ],
+      [
+       160,
+       60,
+       "bands of colour"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look at a screen with a magnifier. Hold a magnifying glass close to a phone or a TV screen that is showing white. Move it back until the screen's dots come into focus. You should see tiny dots or stripes of three colours. Write the colours down and draw what you see. Do not touch the screen with anything wet or hard.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 16h80v40h-80Z"
+      ],
+      [
+       "red",
+       "M80 28h4v10h-4Z"
+      ],
+      [
+       "thin",
+       "M86 28h4v10h-4Z"
+      ],
+      [
+       "soft",
+       "M92 28h4v10h-4Z"
+      ],
+      [
+       "thin",
+       "M80 36a20 20 0 1 0 40 0a20 20 0 1 0 -40 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       70,
+       "the screen's little dots"
+      ],
+      [
+       100,
+       10,
+       "magnifier"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a slit. Take a cardboard tube, such as a roll from the middle of kitchen foil, about 20 cm long. A grown-up cuts a window the size of a postage stamp near one end, on the side, and tapes two straight card edges close together over a narrow opening at the other end, leaving a gap about as thin as a pencil line, one millimetre. The gap is called the slit. It lets in a thin line of light.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 26h110v20h-110Z"
+      ],
+      [
+       "dark",
+       "M136 26h4v8h-4Z"
+      ],
+      [
+       "dark",
+       "M136 38h4v8h-4Z"
+      ],
+      [
+       "thin",
+       "M30 22L50 22"
+      ]
+     ],
+     "text": [
+      [
+       33,
+       18,
+       "window"
+      ],
+      [
+       156,
+       38,
+       "slit: a thin gap"
+      ],
+      [
+       80,
+       60,
+       "cardboard tube"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fit the CD piece. A grown-up cuts a square of CD about 3 cm wide with strong scissors, wearing safety glasses and holding the CD under a cloth so no bits fly. The edge can be sharp. Tape its edges with masking tape. Or do not cut: use a whole CD and hold it behind the tube at a slant. Tape the piece, shiny side towards the slit, at a slant over the open end near the window.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 26h110v20h-110Z"
+      ],
+      [
+       "dark",
+       "M110 22L126 50"
+      ],
+      [
+       "cut",
+       "M150 34L126 38M129.3 39L126 38L128.8 36"
+      ],
+      [
+       "thin",
+       "M30 22L50 22"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       30,
+       "light in at the slit"
+      ],
+      [
+       60,
+       16,
+       "look in through the window"
+      ],
+      [
+       112,
+       62,
+       "CD piece at a slant"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look through the window. Point the slit at a lamp, an LED torch or the bright sky, but not at the Sun: never look at the Sun, with this tube or anything else. Look through the window and move the tube a little until you see a band of colours beside the slit. That band is a spectrum. Draw it with your coloured pencils, from the red end to the violet end.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 26h70v20h-70Z"
+      ],
+      [
+       "red",
+       "M110 30L170 30"
+      ],
+      [
+       "cut",
+       "M110 36L170 36"
+      ],
+      [
+       "soft",
+       "M110 42L170 42"
+      ],
+      [
+       "thin",
+       "M110 48L170 48"
+      ]
+     ],
+     "text": [
+      [
+       140,
+       22,
+       "red"
+      ],
+      [
+       140,
+       62,
+       "violet"
+      ],
+      [
+       60,
+       16,
+       "the slit end points at the lamp"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Compare the lights. Look at a window with the bright sky, a warm lamp, an LED bulb, a tube-light or a phone screen. Do not touch hot bulbs. Which ones give a smooth band with every colour? Which give a band with gaps, or only a few bright lines? Draw each and label it. A tube-light or a small energy-saving bulb should show a few bright lines, not a smooth band.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Sky: smooth band, all colours",
+      "Warm bulb: smooth, more red",
+      "LED bulb: smooth with a dip",
+      "Tube-light: a few bright lines",
+      "Phone screen: red, green, blue peaks"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Measure the colours. A tube-light's bright green line is at 546 nanometres and its red-orange line is at about 611. Mark them on a strip of paper held where the spectrum lies. Now you can place every other colour between them and read off a rough wavelength. Test: where is the blue of the phone screen on your scale?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 40L180 40"
+      ],
+      [
+       "red",
+       "M150 32L150 48"
+      ],
+      [
+       "thin",
+       "M80 32L80 48"
+      ],
+      [
+       "thin",
+       "M30 32L30 48"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       26,
+       "violet"
+      ],
+      [
+       80,
+       26,
+       "green 546"
+      ],
+      [
+       150,
+       26,
+       "orange-red 611"
+      ],
+      [
+       100,
+       64,
+       "your scale in nanometres"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why a CD makes a rainbow",
+    "unit": "sci.light.colour",
+    "text": "A CD stores its music in a long spiral track of tiny pits. The tracks are about 1.6 micrometres apart, 1.6 thousandths of a millimetre, about 625 to every millimetre. Light is a wave, and when waves meet a row of narrow lines the waves from each line add and cancel, and each colour adds up in its own direction. This is called diffraction, and a row of fine lines that does it is a grating. A CD is a grating by chance. Red light has longer waves than violet, and a grating bends the longer waves further: red goes furthest, violet least. A glass prism does the reverse, and bends violet most.\n\nThe white light of the Sun or a lamp is a mixture of all of the colours. Nothing in the CD adds colour. It only spreads out what was already in the light. Light as a wave is a model, and it fits this well; the next project, on light in packets, uses a different model for a different set of results."
+   },
+   {
+    "kind": "science",
+    "t": "Light fingerprints",
+    "unit": "sci.light.light-fingerprints",
+    "text": "Every kind of atom gives out and takes in light of its own particular colours, like a fingerprint. A tube-light has mercury atoms inside, and mercury gives bright lines at set colours, including the green you marked. Spectra from the Sun and other stars show dark lines where atoms in the star's outer layers have taken some of the light out, and each set of lines belongs to a kind of atom. This is how we know what stars are made of without going there. A cheap spectroscope like yours does not show the Sun's fine dark lines. That needs a much narrower slit and a better grating.\n\nThe reason a given atom gives only certain colours is part of quantum physics: an atom can hold only certain amounts of energy, and when it drops from one to another it gives out a packet of light of exactly that colour."
+   },
+   {
+    "kind": "maths",
+    "t": "How far does each colour bend?",
+    "unit": "sci.light.colour",
+    "text": "For a grating, the sine of the bending angle equals the wavelength divided by the gap between lines. The gap is 1.6 micrometres, which is 1,600 nanometres. Sine is the number your calculator gives with the sin key. To find the angle from the sine, press inverse sin, written sin⁻¹ or asin.",
+    "worked": [
+     {
+      "t": "Red light of 700 nm: sine of the angle",
+      "eq": "700 ÷ 1,600 = 0.4375"
+     },
+     {
+      "t": "The angle for the first rainbow",
+      "eq": "about 26 degrees"
+     },
+     {
+      "t": "Violet of 450 nm: sine",
+      "eq": "450 ÷ 1,600 = 0.28 → about 16 degrees"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Green of 550 nm: what is the sine of its angle?",
+      "a": "550 ÷ 1,600 is about 0.34, which is about 20 degrees.",
+      "hint": "Divide by 1,600."
+     },
+     {
+      "q": "Which bends more, red at 700 nm or blue at 450 nm, and by how many degrees?",
+      "a": "Red, by about 10 degrees (26 against 16).",
+      "hint": "Use the two worked angles."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Chandrasekhara Venkata Raman and Kariamanikkam Srinivasa Krishnan",
+    "t": "Raman and Krishnan, and the new colours in scattered light",
+    "text": "A doctor judged Raman not strong enough to travel to England to study, and there were almost no research jobs in India. So at 18 he joined the government's finance service. For ten years he did his office work by day and his experiments early in the morning and late at night, in the laboratory of the Indian Association for the Cultivation of Science. In 1917 he gave up a well-paid post to become a professor.\n\nK. S. Krishnan joined him as a research student. In the first weeks of 1928 Krishnan did much of the day-by-day experimenting, and his diary records it. When light was passed through a liquid, a little of the scattered light came out in new colours, different from the colour put in. The first reports of the effect were sent out under both their names, and Raman announced it to newspapers on 28 February 1928, which India now keeps as National Science Day. In 1930 the Nobel Prize in Physics went to Raman alone. He was the first Asian to win a Nobel Prize in science. Krishnan went on to become the first director of the National Physical Laboratory in Delhi.",
+    "credit": "Krishnan is seldom named beside the effect he helped to find. In Moscow, Grigory Landsberg and Leonid Mandelstam saw the same effect in quartz crystals in the same month, a few days before the Calcutta team, but published later. They too received no share of the prize."
+   },
+   {
+    "kind": "people",
+    "who": "Meghnad Saha and Cecilia Payne",
+    "t": "Saha's equation and Payne's reading of the stars",
+    "text": "Meghnad Saha was born in Shaoratoli, a village near Dhaka, the son of a small shopkeeper. His family belonged to a community that others treated as low-caste. As a student in Calcutta he was barred by some hostel-mates from eating in the same dining room as them. In 1920, at 26, he published an equation that tells how hot a gas must be for its atoms to lose electrons, and so which lines will show in its light. It turned the lines in a star's light into a thermometer.\n\nIn 1925 Cecilia Payne, a young Englishwoman working at Harvard, used Saha's equation on the light of many stars. She found that stars are almost entirely hydrogen and helium. That is correct, and it changed our picture of the universe. But the leading astronomer of the day, Henry Norris Russell, told her the result could not be right, and she added a sentence to her thesis saying it was probably not real. Four years later Russell reached the same answer by another route.",
+    "credit": "For many years the discovery of what stars are made of was credited to Russell. Saha was proposed for the Nobel Prize several times and never received it. He also founded a physics institute in Kolkata that now carries his name."
+   },
+   {
+    "kind": "history",
+    "t": "From a prism to the fingerprint of an atom",
+    "when": "1666 to 1860",
+    "text": "In 1666 Isaac Newton passed sunlight through a glass prism and showed that white light is a mixture of colours. In the early 1800s the Sun's spectrum was seen to have dark lines in it, and Joseph von Fraunhofer mapped hundreds. In 1859 and 1860 Gustav Kirchhoff and Robert Bunsen showed that each element gives out its own lines, so the dark lines in the Sun mean those elements are there. Saha's equation of 1920 and Payne's thesis of 1925 came from this line of work."
+   }
+  ],
+  "try_next": "Use your spectroscope on three kinds of coloured light: a red LED, a green LED and a blue LED in a toy or a torch. Does each give one colour or a band? Is a white LED made from one lamp, or a mix? Draw each and write what you find. If the white LED shows a dip between its blue and yellow, say what that tells you.",
+  "after": "You have turned a CD into a tool that reads light. Here is a question to think about: how can the colour of a star's light tell what it is made of, when nobody has ever visited a star?",
+  "topics": [
+   "sci.light"
+  ],
+  "words": [
+   "colour",
+   "fingerprint",
+   "what is light",
+   "how we see"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Rainbows from a CD",
+    "text": "Hold the CD to a lamp, look at a screen with a magnifier, and draw the colours you see."
+   },
+   {
+    "day": 2,
+    "t": "Build the tube",
+    "text": "With a grown-up, make the slit and fit the CD. Look at the bright sky and at lamps, not at the Sun, and draw each spectrum."
+   },
+   {
+    "day": 3,
+    "t": "Put numbers on it",
+    "text": "Mark the tube-light's lines, read the wavelength of the screen's blue, and do the angle sums."
+   }
+  ]
+ },
+ {
+  "id": "photonrice",
+  "name": "Light in packets: the rice-card game",
+  "level": 5,
+  "idea": "Light gives its energy in separate packets called photons. The colour of the light sets how big each packet is, and a door that needs a big packet will not open for many small ones.",
+  "need": "about 100 grains of rice, 25 small pieces of card, glue or tape, coloured pencils, 3 dried beans, a pencil, scissors, a notebook, a calculator or a phone",
+  "about": "You will play a card game that shows what puzzled scientists in the early 1900s: why does the colour of light decide whether it can knock an electron out of a metal, when its brightness cannot? It takes 40 minutes to make the cards and play, and the maths spreads over three days. The easy way is to play the game and write what happens. The harder way is to work out the number of real packets in a lamp and explain what the game gets right and wrong. Nothing is sharp or hot, and the only small things to watch are rice grains and beans for little brothers and sisters.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M14 20h30v16h-30Z"
+    ],
+    [
+     "fill",
+     "M20.5 28a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "fill",
+     "M26.5 28a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "paper",
+     "M14 44h30v16h-30Z"
+    ],
+    [
+     "fill",
+     "M18.5 52a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "fill",
+     "M24.5 52a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "fill",
+     "M30.5 52a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "thin",
+     "M110 24h40v30h-40Z"
+    ],
+    [
+     "cut",
+     "M50 28L106 36M103.2 34.1L106 36L102.8 37"
+    ],
+    [
+     "cut",
+     "M50 52L106 44M102.8 43L106 44L103.2 45.9"
+    ],
+    [
+     "fill",
+     "M158 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "cut",
+     "M152 40L170 32M166.6 31.9L170 32L167.8 34.6"
+    ]
+   ],
+   "text": [
+    [
+     30,
+     14,
+     "red packet: 2 grains"
+    ],
+    [
+     30,
+     70,
+     "blue packet: 3 grains"
+    ],
+    [
+     130,
+     64,
+     "door"
+    ],
+    [
+     170,
+     26,
+     "a bean jumps out"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the packet cards. Cut 20 small cards from card, each the size of a matchbox. On 10 of them stick 2 grains of rice and write RED. On 10 of them stick 3 grains and write BLUE. Colour the card red or blue. Then make 5 more with 4 grains each and write ULTRAVIOLET: ultraviolet light is invisible to us, so colour these purple. The grains show how much push the packet carries. A card with more grains carries more.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "RED: 2 grains",
+      "RED: 2 grains",
+      "BLUE: 3 grains",
+      "BLUE: 3 grains",
+      "ULTRAVIOLET: 4 grains"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make three doors. On three squares of card write DOOR A needs 2, DOOR B needs 3, DOOR C needs 4. A door is a piece of metal that holds electrons in. Push a bean behind each: the bean is an electron. A door opens, and its bean jumps out, only when ONE packet that lands on it holds at least that many grains. One packet only. Grains on different packets cannot be added together.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 16h40v36h-40Z"
+      ],
+      [
+       "thin",
+       "M80 16h40v36h-40Z"
+      ],
+      [
+       "thin",
+       "M140 16h40v36h-40Z"
+      ],
+      [
+       "fill",
+       "M37 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M97 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M157 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       12,
+       "A: needs 2"
+      ],
+      [
+       100,
+       12,
+       "B: needs 3"
+      ],
+      [
+       160,
+       12,
+       "C: needs 4"
+      ],
+      [
+       100,
+       66,
+       "a bean = an electron"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play the dim light game. Shuffle the cards face down. Turn over one card at a time, and place it on a door of your choice. If the packet has enough grains for that door, the door opens: put the bean aside as 'a bean that left'. If not, the card does nothing and goes in a heap. Do this with 10 cards. Count the beans that left from each door. Dim light is one card at a time.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 26h30v16h-30Z"
+      ],
+      [
+       "fill",
+       "M26.5 34a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "fill",
+       "M32.5 34a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "cut",
+       "M54 34L100 34M96.9 32.5L100 34L96.9 35.5"
+      ],
+      [
+       "thin",
+       "M104 20h40v28h-40Z"
+      ],
+      [
+       "fill",
+       "M121 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M130 34L168 26M164.7 25.2L168 26L165.3 28.1"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       20,
+       "one packet"
+      ],
+      [
+       124,
+       16,
+       "door"
+      ],
+      [
+       170,
+       20,
+       "bean leaves"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now play bright red light. Take only RED cards, and turn over all 10 at once: a bright lamp sends many packets at once. Place them on door B one after another. How many beans leave door B? The answer is none, however many red packets there are. Each packet has only 2 grains and the door needs 3. Write: 'many weak packets do nothing'. Now try the same on door A. How many leave?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Door A (needs 2): all 10 red cards: 10 beans leave",
+      "Door B (needs 3): all 10 red cards: 0 beans leave",
+      "Door C (needs 4): all 10 red cards: 0 beans leave"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Try one dim blue packet. Take just one BLUE card (3 grains) and place it on door B. The door opens and a bean leaves. One packet is enough, however dim the light. Now place a single ULTRAVIOLET card on door C: it opens. Record: which door opened for which card? This is what was seen in real experiments: colour decides whether anything happens, and brightness only decides how many.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 30h30v16h-30Z"
+      ],
+      [
+       "fill",
+       "M24.5 38a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "fill",
+       "M30.5 38a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "fill",
+       "M36.5 38a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "cut",
+       "M54 38L100 38M96.9 36.5L100 38L96.9 39.5"
+      ],
+      [
+       "thin",
+       "M104 24h40v28h-40Z"
+      ],
+      [
+       "fill",
+       "M121 38a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "cut",
+       "M130 38L168 30M164.7 29.2L168 30L165.3 32.1"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       24,
+       "1 blue packet"
+      ],
+      [
+       124,
+       20,
+       "door B opens"
+      ],
+      [
+       100,
+       70,
+       "colour decides, not how many"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count how many packets are in real light. A bright green lamp of 1 watt gives out about 2.8 million million million packets every second (2.8 followed by 18 zeros). Work out the weight of the rice if each packet were a grain: about 50 grains weigh a gram. Write the answer in tonnes. Keep a notebook line: 'real light has so many packets that we do not see them one by one'.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M28 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M40 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M52 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M64 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M76 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M88 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M100 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M112 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M124 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M136 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M148 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M160 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "cut",
+       "M20 60L180 60M176.9 58.5L180 60L176.9 61.5"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       24,
+       "so many that you cannot count them"
+      ],
+      [
+       100,
+       74,
+       "about 2.8 x 10¹⁸ every second"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write down what the game leaves out. Real light is not rice. Packets are not grains and have no weight and no size like a grain: what a packet carries is energy, and the number of grains stands for how much. Light also spreads out like a wave and makes stripes when it goes through two narrow slits, and rice does not. Write two things the rice game gets right and two it gets wrong.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Gets right: colour sets the packet's energy",
+      "Gets right: one packet gives one bean",
+      "Leaves out: light also makes waves",
+      "Leaves out: packets are not like grains"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What is seen with real metals and real light",
+    "unit": "sci.the-very-small.light-wave-or-packet",
+    "text": "When light shines on a clean metal plate, some metals let electrons escape from their surface. This is called the photoelectric effect. What the experiments found, from Philipp Lenard in 1902 onward, was this. Below a certain colour of light, no electrons come out however bright the light is. Above it, electrons come out at once, even in very dim light, and brighter light makes more electrons, not faster ones. Faster electrons need a colour further towards violet. If light were only a smooth wave that spreads its energy out, a bright enough red lamp should have shaken electrons loose, given a little time. It did not.\n\nIn 1905 Albert Einstein suggested a way to make sense of this: light arrives and gives its energy in packets, and each packet's energy depends on its colour, with violet packets bigger than red. One packet can free one electron if it is big enough, and a pile of too-small packets cannot. Robert Millikan tested it carefully in the 1910s and, although he did not at first believe it, found it matched. The packets are now called photons.\n\nThe rice game is a model. Real light also makes wave patterns, and very strong laser light can set electrons free with two or more small packets at once. Physicists today say light has wave behaviour and packet behaviour, and how best to picture it is still discussed. The measurements are not in doubt; the pictures are."
+   },
+   {
+    "kind": "science",
+    "t": "What quantum physics does and does not say",
+    "unit": "sci.the-very-small.quantum",
+    "text": "Quantum physics is the set of rules that describes atoms and light very well. Its predictions have been tested to many decimal places. It does not say that thinking about something, or wishing for it, changes the world. When physicists say 'a measurement' they mean something touching the thing being studied, such as a detector that catches a photon, and it does not need a person or a mind to look. People who say quantum physics proves that thoughts make things happen are saying something no experiment has shown.\n\nWhat is open, and argued about by physicists, is what the rules tell us about how nature is built. You will meet views such as Niels Bohr's, Albert Einstein's and others in the lessons."
+   },
+   {
+    "kind": "maths",
+    "t": "Counting packets, and powers of ten",
+    "unit": "math.number-sense.place-value",
+    "text": "The energy of one packet of green light, from a green lamp, is about 3.6 times 10 to the power of -19 joules, a very small number. A lamp that gives out 1 joule every second (1 watt) of green light gives out 1 divided by this number of packets every second. That is about 2.8 times 10 to the power of 18, which is 2.8 followed by 18 zeros.",
+    "worked": [
+     {
+      "t": "Grains per second, about",
+      "eq": "2.8 × 10¹⁸"
+     },
+     {
+      "t": "About 50 grains in a gram, so grams of rice",
+      "eq": "2.8 × 10¹⁸ ÷ 50 = 5.6 × 10¹⁶ g"
+     },
+     {
+      "t": "A tonne is a million grams, so tonnes",
+      "eq": "5.6 × 10¹⁰ t"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A torch sends a thousandth of this, a tenth of a watt. How many packets each second?",
+      "a": "About 2.8 × 10¹⁷.",
+      "hint": "Divide by 10."
+     },
+     {
+      "q": "In the game, red has 2 grains and blue 3. Which is bigger and by how much?",
+      "a": "Blue is bigger, one and a half times as big as red.",
+      "hint": "3 ÷ 2."
+     }
+    ]
+   },
+   {
+    "kind": "maths",
+    "t": "Counting alike things",
+    "unit": "sci.order-chaos.counting-ways",
+    "text": "Put two coins in two boxes, left and right. If the coins are different, a rupee and a two-rupee coin, there are 4 ways: both left, both right, rupee left and two-rupee right, and the other way round. If the two coins are exactly alike you cannot tell which is which, so there are only 3 ways: both left, both right, one in each. Photons turn out to be exactly alike in this way, and experiments show that they are counted the 3-ways way. This is called Bose's way of counting."
+   },
+   {
+    "kind": "people",
+    "who": "Satyendra Nath Bose",
+    "t": "The lecturer whose counting Einstein sent to print",
+    "text": "S. N. Bose was a 30-year-old lecturer. While preparing to teach his students Planck's law of glowing things, he grew unhappy with every proof in the books, because each one mixed the new idea of packets with the old idea of smooth waves. He found a proof that used photons alone. The key was a new way of counting: he treated photons of the same colour as so completely alike that it makes no sense to ask which one is which.\n\nA leading British journal turned his paper down. So in June 1924 Bose posted it to Einstein, whom he had never met, and asked whether, if Einstein thought it worth printing, he would arrange for it to appear in a German journal. Einstein saw at once what it was. He translated it into German himself, sent it in under Bose's name, and added a note saying that it was an important step forward. Every particle that follows Bose's counting is now called a boson, in his honour. Bose taught in Bengali as well as English, and argued all his life that science should be taught in the language a child speaks at home.",
+    "credit": "Bose was proposed for the Nobel Prize several times and never received it, though several prizes have gone to work that rests on his."
+   },
+   {
+    "kind": "history",
+    "t": "Planck's lumps and Einstein's packets",
+    "when": "1900 to 1916",
+    "text": "In 1900 Max Planck, in Berlin, was trying to explain the colour of the glow from hot things: why iron in a forge goes from dull red to orange to yellow-white as it heats. He found that the sums came out right only if the glowing matter gives out its energy in separate lumps. For him, the lumps were a trick of the sums. In 1905 Einstein went further and said that the light itself comes in packets. Few physicists agreed for years. Millikan's measurements in the 1910s surprised even him. Einstein received the Nobel Prize in 1921 for his explanation of the photoelectric effect."
+   }
+  ],
+  "try_next": "Play it again with a new rule: a door that needs 5 grains, and then ask whether anything can open it with only red and blue cards. Then think about your phone camera, which has millions of tiny doors that each wait for a packet of light. Why would a camera take a poor picture in a very dark room, when there are too few packets?",
+  "after": "You have played a game that explains why colour, not brightness, decides whether light can free an electron. Here is a question to think about: the game treats light as grains, and a double slit treats it as a wave. Why is it so hard to say what light really is, and does it have to be one thing?",
+  "topics": [
+   "sci.the-very-small",
+   "sci.light"
+  ],
+  "words": [
+   "packet",
+   "quantum",
+   "what is light",
+   "particles"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the cards and doors",
+    "text": "Cut the cards, glue the rice, make the three doors, and play the dim light game."
+   },
+   {
+    "day": 2,
+    "t": "Bright and dim",
+    "text": "Play bright red and dim blue, write what each door does, and write what the game gets right and wrong."
+   },
+   {
+    "day": 3,
+    "t": "The big numbers",
+    "text": "Do the counting sums for a real lamp, try the 3-ways and 4-ways coin count, and answer 'try next'."
+   }
+  ]
+ },
+ {
+  "id": "quantumdice",
+  "name": "Coin half-life: the pattern in the crowd",
+  "level": 4,
+  "idea": "Nobody can say when one unstable atom will go, but a big crowd of them goes in a pattern you can predict. A crowd of beans shaken in a cup does the same, and shows what a half-life is.",
+  "need": "64 dried beans or chickpeas (or small coins), a marker, a cup or bowl, a tray, paper, a pencil, graph paper or squared paper, a ruler, a notebook. Small things: keep them away from small children who put things in their mouths",
+  "about": "You will play a chance game with beans and learn how scientists can predict a crowd of atoms but not a single one. It takes 40 minutes to play, and the sums spread over three days. The easy way is to play one run of 16 beans and watch the numbers. The harder way is to play 64 beans three times, graph each run, and compare it with halving. A grown-up is not needed. Nothing is sharp or hot.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M20 12L20 66"
+    ],
+    [
+     "thin",
+     "M20 66L100 66"
+    ],
+    [
+     "fill",
+     "M28.5 18a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "fill",
+     "M38.5 23a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "fill",
+     "M48.5 28a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "fill",
+     "M58.5 33a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "fill",
+     "M68.5 38a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "fill",
+     "M78.5 43a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+    ],
+    [
+     "thin",
+     "M130 30h36v28h-36Z"
+    ],
+    [
+     "fill",
+     "M138 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "fill",
+     "M148 44a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "fill",
+     "M156 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "cut",
+     "M134 28L150 16M146.7 16.7L150 16L148.4 19"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     76,
+     "rounds"
+    ],
+    [
+     148,
+     66,
+     "a cup of beans"
+    ],
+    [
+     30,
+     10,
+     "left"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the beans. Take 64 dried beans or chickpeas, or 64 small coins. On one side of each bean draw a dot with a marker. Dot side up is 'decayed'. A bean is a stand-in for an atom of a kind that is not stable. You also need a cup or a bowl to shake them in, a tray to tip them onto, and paper for a table. Keep the beans away from little brothers and sisters who put things in their mouths.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 40a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "fill",
+       "M48 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M80 40a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "paper",
+       "M120 40a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "fill",
+       "M128 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       62,
+       "dot side"
+      ],
+      [
+       90,
+       62,
+       "plain side"
+      ],
+      [
+       130,
+       62,
+       "dot side"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Start with one bean. Flip a single bean again and again until the dot shows. Count how many flips it took. Do this 10 times, writing the number each time. Can you say before a try how many flips it will take? Write the smallest and largest numbers you got. One bean is not predictable.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "An example. Try 1: 2 flips",
+      "Try 2: 1 flip",
+      "Try 3: 5 flips",
+      "Try 4: 1 flip",
+      "Try 5: 3 flips"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now the crowd. Shake all 64 beans in the cup and tip them onto the tray. Count the beans with the dot showing. They have 'decayed'. Take them out and put them aside. Write the number that are left in your table. Round 1 is done. Do you expect about 32 to be left? Write what you guess for round 2.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 16h140v40h-140Z"
+      ],
+      [
+       "fill",
+       "M48 32a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M67 36a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M88 28a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "paper",
+       "M107 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "paper",
+       "M127 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M148 42a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       12,
+       "tip them out"
+      ],
+      [
+       100,
+       72,
+       "take out the dot-up beans"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Keep going. Put the beans that are left back in the cup, shake, tip, take out the dot-up beans, and write how many remain. Repeat until none are left, or you have done 8 rounds. Write the rounds in a table: round, beans left. Draw a graph with the round on the bottom and the beans left on the side. Join the dots.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 8L20 64"
+      ],
+      [
+       "thin",
+       "M20 64L180 64"
+      ],
+      [
+       "fill",
+       "M28.5 12a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "fill",
+       "M48.5 26a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "fill",
+       "M68.5 38a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "fill",
+       "M88.5 46a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "fill",
+       "M108.5 54a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "fill",
+       "M128.5 58a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "fill",
+       "M148.5 61a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "round"
+      ],
+      [
+       26,
+       8,
+       "beans left"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Do it again twice. Start from 64 each time. Is the pattern the same? Is the exact number left the same? Write the numbers for the three runs side by side. Notice that the pattern comes out nearly the same, with each round about half of the one before, but the exact numbers differ a little. This pattern is the half-life: the number of rounds for half of the crowd to go.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "An example. Run 1: 64, 33, 15, 8, 3, 2, 0",
+      "An example. Run 2: 64, 29, 17, 9, 4, 1, 0",
+      "An example. Run 3: 64, 31, 16, 7, 4, 2, 1"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Try a small crowd. Do the same with only 4 beans. Run it three times. The pattern gets rough: sometimes all 4 go in the first round, and sometimes none. Compare the three runs for 4 beans with the three runs for 64. Which is easier to predict? Write one sentence about it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M55 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "fill",
+       "M58.5 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "paper",
+       "M75 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "paper",
+       "M95 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "fill",
+       "M98.5 40a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0"
+      ],
+      [
+       "paper",
+       "M115 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ]
+     ],
+     "text": [
+      [
+       90,
+       60,
+       "4 beans: rough"
+      ],
+      [
+       90,
+       16,
+       "a crowd of 64 is smooth"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test whether the beans remember. Take only the beans that survived 3 rounds in one of your runs and shake them once. About half should decay. Beans that have lasted long are no more likely to go than new ones. Write the number that decayed out of the number you shook. This is how a real unstable atom behaves: it does not get 'older'.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M62 40a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "paper",
+       "M92 40a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "paper",
+       "M122 40a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "cut",
+       "M70 56L70 68M71.5 64.9L70 68L68.5 64.9"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       20,
+       "survivors only"
+      ],
+      [
+       100,
+       78,
+       "about half decay again"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What a half-life is, and what is chance in it",
+    "unit": "sci.order-chaos.chance",
+    "text": "Some kinds of atoms are unstable, and each one will change at some time into something else. This is called radioactive decay. For one atom, nobody can say when. For a very large crowd, the rule is exact: in a fixed time, half of them decay, whichever half that turns out to be. That time is the half-life, and each kind of atom has its own. For one kind of iodine used in hospitals it is 8 days. For carbon-14 it is about 5,730 years. For potassium-40, which is in bananas, in coconut water and in you, it is about 1.25 billion years.\n\nYour beans are a model. A tossed coin or bean is not really random: its path is fixed by how it is flung, and a very careful machine could throw the same side every time. For a real atom, quantum physics says the chance is not hidden shaking. Experiments on 'hidden details' that might settle the matter, started from an idea of John Bell in 1964, have been done many times, and the simple kind of hidden details that Einstein hoped for does not match what is measured. Aspect, Clauser and Zeilinger received the Nobel Prize for this in 2022. What the chance means is still argued about, and the argument is not over."
+   },
+   {
+    "kind": "science",
+    "t": "What quantum physics does not say",
+    "unit": "sci.the-very-small.quantum",
+    "text": "The words 'quantum' and 'chance' are sometimes used to say that thoughts or wishes change what happens. Quantum physics does not show this. When a physicist says an atom 'is measured', she means that something such as a detector has interacted with it, and a person need not be looking. The chance in decay is not changed by thinking or hoping. The numbers have been tested again and again and do not depend on who is watching.\n\nIt is true that the chance rules for atoms are different from the rules for coins. The honest summary is that for atoms nobody has found any cause for the time of a single decay."
+   },
+   {
+    "kind": "maths",
+    "t": "The pattern in the crowd, and probability",
+    "unit": "math.probability.likely-and-unlikely",
+    "text": "In each round every bean has a 1 in 2 chance of decaying. A chance of 1 in 2 is written as one half, 1/2. The beans that remain after a round are about half of those you had before. After n rounds you expect about 64 divided by 2 multiplied by itself n times. The result you get will not be exactly this. The difference is chance. With more beans, the result is closer in proportion.",
+    "worked": [
+     {
+      "t": "Start with 64. After round 1 expect",
+      "eq": "64 ÷ 2 = 32"
+     },
+     {
+      "t": "After round 3 expect",
+      "eq": "64 ÷ 8 = 8"
+     },
+     {
+      "t": "After round 6 expect",
+      "eq": "64 ÷ 64 = 1"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Start with 80 beans. How many do you expect left after 2 rounds?",
+      "a": "About 20.",
+      "hint": "Halve, then halve again."
+     },
+     {
+      "q": "If a kind of atom has a half-life of 8 days, what fraction of a big crowd is left after 24 days?",
+      "a": "One eighth: 24 days is 3 half-lives.",
+      "hint": "3 halvings."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Harriet Brooks",
+    "t": "Harriet Brooks, first student of Rutherford",
+    "text": "Harriet Brooks (1876 to 1933) was Rutherford's first research student, in Canada. She did early work on radioactivity, including on the radioactive gas now called radon. When she became engaged to be married, the women's college where she taught told her she would have to give up her post. She wrote back that it was her duty to her work and to women not to accept that. In those years many women scientists were pushed out in the same way.",
+    "credit": "Brooks is often left out of the story of how radioactivity was explained. Many women of her time had to choose between marriage and research."
+   },
+   {
+    "kind": "people",
+    "who": "Chien-Shiung Wu",
+    "t": "The most careful experimenter on radioactive decay",
+    "text": "Wu's father had founded a school for girls at a time when few girls in China were sent to school, and she was one of its first pupils. By the 1950s she was known as the most careful experimenter in the world on the kind of radioactive decay in which a nucleus throws out an electron.\n\nIn 1956 two theorists, Tsung-Dao Lee and Chen-Ning Yang, asked a question everyone thought was already settled. If you watch any process in a mirror, does the mirror version also obey the laws of nature? She designed the test and, with a team in Washington, cooled radioactive cobalt to a few thousandths of a degree above the coldest temperature possible, lined up its nuclei with a magnet, and counted the electrons flying out along the magnet and against it. If nature could not tell left from right, the two counts would be equal. They were not.",
+    "credit": "Lee and Yang received the Nobel Prize in 1957. Wu, whose experiment proved them right, was not included. In 1978 she was given the first Wolf Prize in Physics."
+   },
+   {
+    "kind": "history",
+    "t": "Dating the past with a half-life",
+    "when": "1940s onward",
+    "text": "Carbon-14 is made in the air, and living things take it in. When a plant or an animal dies, she stops taking it in, and what is in her slowly decays with a half-life of about 5,730 years. By measuring how much is left in wood, bone or cloth, archaeologists can say about how long ago it died, back to about 50,000 years. The method needs the half-life to be steady, which is just what the bean game shows: the pattern of a crowd, not the fate of one atom."
+   }
+  ],
+  "try_next": "Change the rule: make the chance 1 in 3 instead of 1 in 2, by using a die and counting only a 1 or a 2 as decayed. Now play the crowd game with 54 counters. How many do you expect left after round 1, after round 2? How is the new 'half-life' different from before?",
+  "after": "You have made a crowd that follows a rule while every bean inside it does not. Here is a question to think about: if a rule for the crowd is certain, and the fate of each member is not, where does the certainty come from? Is it only because there are so many?",
+  "topics": [
+   "sci.order-chaos",
+   "sci.the-very-small",
+   "math.probability"
+  ],
+  "words": [
+   "chance",
+   "likely",
+   "nucleus",
+   "quantum"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "One bean, then the crowd",
+    "text": "Make the beans and flip one bean ten times. Then play one run of 64 and graph it."
+   },
+   {
+    "day": 2,
+    "t": "Again and again",
+    "text": "Play two more runs of 64, and a run of 4. Compare the graphs and test whether the beans remember."
+   },
+   {
+    "day": 3,
+    "t": "Sums and the real thing",
+    "text": "Do the half-life sums, then change the rule for 'try next'. Look up the half-life of an atom you have heard of."
+   }
+  ]
+ }
+]

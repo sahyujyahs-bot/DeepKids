@@ -1,0 +1,1494 @@
+[
+ {
+  "id": "whatifdeck",
+  "name": "A deck of what-if story cards",
+  "level": 1,
+  "idea": "Many good stories begin with 'what if'. A story gets stronger when you check what is really known and then use it, even when you change one rule on purpose.",
+  "need": "a sheet of card or paper cut into 12 cards, a pen, a bag or bowl to draw from, a notebook, a family member to listen",
+  "about": "You will make a deck of what-if cards. The front of each card holds a what-if. The back holds a science check: what is really known about it. Each time you draw a card you tell a one-minute story, and then you turn the card over to see if your story kept the facts or changed them on purpose. Both are fine. A story that changes a fact on purpose should know it did. It takes 30 minutes to make the deck and the stories spread over three days. The easy way is to tell the stories out loud. The harder way is to write each one in five sentences and mark which fact you changed.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 16h34v46h-34Z"
+    ],
+    [
+     "paper",
+     "M66 10h34v46h-34Z"
+    ],
+    [
+     "paper",
+     "M112 16h34v46h-34Z"
+    ],
+    [
+     "soft",
+     "M75 33a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+    ],
+    [
+     "thin",
+     "M71 33H95"
+    ],
+    [
+     "thin",
+     "M74 36C80 39 86 39 92 36"
+    ],
+    [
+     "fill",
+     "M35 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "fill",
+     "M127 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ]
+   ],
+   "text": [
+    [
+     83,
+     72,
+     "what if?"
+    ],
+    [
+     160,
+     34,
+     "check"
+    ],
+    [
+     160,
+     44,
+     "the facts"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Cut the card into 12 pieces, each about the size of your palm. Cut straight lines. Keep two pieces blank. You will write eight what-ifs, and two more are for what-ifs that you make up yourself.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M50 8h100v60h-100Z"
+      ],
+      [
+       "fold",
+       "M50 28H150M50 48H150M83 8V68M117 8V68"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "12 pieces: 4 across and 3 down"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write one what-if on the front of each of eight cards, in big letters. The starter list is: What if the Moon had rings? What if gravity were half as strong? What if a day lasted a whole year? What if there were no Moon? What if the sky were green? What if a planet had two Suns? What if animals could talk to us? What if plants could walk? Use the pictures as a guide.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 12h40v52h-40Z"
+      ],
+      [
+       "paper",
+       "M80 12h40v52h-40Z"
+      ],
+      [
+       "paper",
+       "M150 12h40v52h-40Z"
+      ],
+      [
+       "soft",
+       "M23 34a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "thin",
+       "M20 34H40"
+      ],
+      [
+       "fill",
+       "M97 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M109 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M160 50V30M160 40L168 34M160 40L152 34"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       74,
+       "rings"
+      ],
+      [
+       100,
+       74,
+       "two Suns"
+      ],
+      [
+       170,
+       74,
+       "walking plant"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the science check on the back of each card. Use the facts at the end of this step, one for each card. Write them in your own words, short. Do not copy a fact you do not understand: ask a grown-up, or look it up in a book, first. Facts: Rings. Jupiter, Saturn, Uranus and Neptune have rings of ice and rock bits. Our Moon does not. Gravity. On Mars, gravity is about 38 out of every 100 of Earth's, so a person would weigh much less there. A day. Venus turns so slowly that one turn takes longer than one trip round the Sun. No Moon. The Moon pulls up the biggest tides. Some scientists think it also helps keep Earth's tilt steady. Sky. Our sky is blue because air scatters blue light most. Mars's sky in the day looks butterscotch or pink-brown in the rover pictures. Two Suns. Planets that circle two stars have been found. Animals. Honeybees tell each other where flowers are by dancing. Plants. The touch-me-not plant folds its leaves when touched.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "front: What if the Moon had rings?",
+      "back: Four planets have rings. The Moon does not."
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Draw a card and tell a one-minute story. Set a timer or count in your head. Your story needs a place, one trouble that comes from the what-if, and an end. Say it out loud to a listener. The listener then turns the card over and reads the back. Did your story keep the fact or change it? Say which.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 14h36v48h-36Z"
+      ],
+      [
+       "thin",
+       "M70 38H110"
+      ],
+      [
+       "cut",
+       "M70 38L110 38M106.9 36.3L110 38L106.9 39.7"
+      ],
+      [
+       "paper",
+       "M124 14h50v48h-50Z"
+      ],
+      [
+       "thin",
+       "M130 26H168M130 36H168M130 46H160"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       74,
+       "draw"
+      ],
+      [
+       149,
+       74,
+       "tell it"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Sort the cards. Make three piles: stories where you kept the facts, stories where you changed a fact on purpose, and cards that you have not told yet. Take the two blank cards. Write two what-ifs of your own, and ask a grown-up to help you find one fact for the back of each. If nobody knows, write 'we do not know' on the back. That is an honest check.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 16h40v50h-40Z"
+      ],
+      [
+       "paper",
+       "M80 16h40v50h-40Z"
+      ],
+      [
+       "paper",
+       "M140 16h40v50h-40Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       76,
+       "kept facts"
+      ],
+      [
+       100,
+       76,
+       "changed it"
+      ],
+      [
+       160,
+       76,
+       "not told"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Hard and soft science fiction",
+    "text": "Stories can be told on a scale from 'hard' to 'soft'. In a hard science fiction story the science is kept close to what is known: if a ship is far from a planet, it takes a long time to get there. In a soft one the science is bent or left out, and the story cares more about people and feelings. Neither is wrong. The words are used loosely, and writers argue about where one story sits. Your cards let you choose: keep the fact and the story is harder, change it and the story is softer.\n\nOne honest rule helps in both kinds. Know which rule you are breaking. Rings around a moon, a day as long as a year, two Suns: each has a real answer that scientists have found, or have not found yet. When no one knows, say so.",
+    "unit": "sci.sky.sun-moon-stars"
+   },
+   {
+    "kind": "maths",
+    "t": "Weight on another world",
+    "text": "Gravity changes how much a scale reads. On Mars the pull is about 38 out of every 100 of Earth's. On the Moon it is about one sixth. Your mass, the amount of you, stays the same. Only the pull changes.",
+    "unit": "sci.gravity.weight-and-mass",
+    "worked": [
+     {
+      "t": "A scale reads 30 on Earth",
+      "eq": "30"
+     },
+     {
+      "t": "On Mars it reads about 38 out of every 100 of that",
+      "eq": "30 × 38 ÷ 100 = 11.4"
+     },
+     {
+      "t": "On the Moon, one sixth",
+      "eq": "30 ÷ 6 = 5"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A pot reads 12 on Earth. About what would it read on the Moon?",
+      "a": "About 2.",
+      "hint": "Divide by 6."
+     },
+     {
+      "q": "A scale reads 50 on Earth. On Mars about what? Use 40 out of every 100 to keep it easy.",
+      "a": "About 20.",
+      "hint": "50 × 40 ÷ 100."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Mary Shelley and Octavia E. Butler",
+    "t": "Two women who asked a hard what-if",
+    "text": "Mary Shelley began Frankenstein when she was 18, in 1816, and it came out in 1818, at first without her name on the first edition. It asks what a maker owes to a living being she has made. Octavia E. Butler, born in 1947 in California, wrote Kindred in 1979 and Parable of the Sower in 1993. She was given a MacArthur fellowship in 1995 and died in 2006. Both started from a question that began 'what if'.",
+    "credit": "Women who changed what a science fiction story can be about, in a field that was often described as a man's."
+   }
+  ],
+  "try_next": "Write a what-if that nobody has asked: pick one fact about our world and change it. Then work out two things that would change because of it, and one thing that would stay the same.",
+  "after": "You made cards that join stories to facts. Here is a question to think about. Pick one story you told. If a scientist heard it, what would they say is right in it, and what would they ask you about?",
+  "topics": [
+   "sci.sky",
+   "sci.gravity",
+   "sci.day-night-seasons"
+  ],
+  "words": [
+   "moon",
+   "gravity",
+   "planet",
+   "day",
+   "orbit",
+   "sun"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the deck",
+    "text": "Cut the cards. Write the eight what-ifs on the front and the science checks on the back."
+   },
+   {
+    "day": 2,
+    "t": "Tell the stories",
+    "text": "Draw a card, tell a one-minute story, and turn the card over. Say if you kept the fact or changed it."
+   },
+   {
+    "day": 3,
+    "t": "Your own cards",
+    "text": "Write two what-ifs of your own, find a fact for each, and tell them to someone who was not there."
+   }
+  ]
+ },
+ {
+  "id": "planetcomic",
+  "name": "A four-panel comic about a made-up planet",
+  "level": 2,
+  "idea": "A planet has rules: how hard it pulls, how long its day is, what its air is like. In a good story those rules are the problem and the way out.",
+  "need": "2 sheets of plain paper, a ruler, a pencil, a pen or colours, an eraser, a notebook",
+  "about": "You will invent a planet and give it three rules: its pull, its day and its air. Then you will draw a four-panel comic in which a character meets the rules, has trouble because of them, uses them to solve it, and ends. Three days. The easy way is to draw the comic with one rule. The harder way is to use all three, and to check each rule against a real world first. No planet in this project is real, and nobody is claiming that anyone lives on one.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M8 10h44v50h-44Z"
+    ],
+    [
+     "paper",
+     "M56 10h44v50h-44Z"
+    ],
+    [
+     "paper",
+     "M104 10h44v50h-44Z"
+    ],
+    [
+     "paper",
+     "M152 10h44v50h-44Z"
+    ],
+    [
+     "soft",
+     "M20 34a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+    ],
+    [
+     "thin",
+     "M24 34H36"
+    ],
+    [
+     "thin",
+     "M70 50V30M70 30L65 36M70 30L75 36"
+    ],
+    [
+     "soft",
+     "M118 34a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+    ],
+    [
+     "thin",
+     "M160 24H190M160 34H190M160 44H182"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "four panels, one planet"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the rule card. Draw a box in your notebook and write three lines in it. Pull: strong, like Jupiter's, or weak, like the Moon's, or the same as ours. Day: how long it takes the planet to turn once; choose short, long or the same as ours. Air: thick, thin, or none. Write also a name for the planet and one character who visits. The character can be any living being: a girl, a robot, a grandmother, a crow.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 8h140v60h-140Z"
+      ],
+      [
+       "thin",
+       "M40 24H160M40 38H160M40 52H160"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "name, pull, day, air"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Check each rule against a real world. Put your pull next to one real one: on Mars, a person weighs about 38 out of every 100 of what they weigh here, and on the Moon about one in six. Put your day next to one real one: Mars turns in about 24 and a half hours, Jupiter in about 10, and Venus takes longer to turn once than to go round the Sun. Put your air next to one real one: Mars has very thin air, the Moon has none, and Venus's air is so thick and hot that it would crush and cook anything. Write a line for each: 'like Mars' or 'much more than any real world'.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 34a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "soft",
+       "M84 34a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ],
+      [
+       "soft",
+       "M154 34a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       64,
+       "Mars"
+      ],
+      [
+       100,
+       64,
+       "Jupiter"
+      ],
+      [
+       160,
+       64,
+       "Moon"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the four panels. Fold or rule a sheet into four boxes. Panel 1: your character arrives and we see the planet. Panel 2: a rule causes trouble. Panel 3: the character uses a rule to fix it. Panel 4: the end, funny, calm or surprising. Pencil first, then pen.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M8 10h44v50h-44Z"
+      ],
+      [
+       "paper",
+       "M56 10h44v50h-44Z"
+      ],
+      [
+       "paper",
+       "M104 10h44v50h-44Z"
+      ],
+      [
+       "paper",
+       "M152 10h44v50h-44Z"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       70,
+       "1 arrive"
+      ],
+      [
+       78,
+       70,
+       "2 trouble"
+      ],
+      [
+       126,
+       70,
+       "3 fix"
+      ],
+      [
+       174,
+       70,
+       "4 end"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Use the rules as story. Thin air means no breathing without a mask and no sound carried well; no air means no sound at all, so an explosion is silent. Low pull means big jumps and slow falls; high pull means every step is heavy. A very long day means a night that lasts weeks. Pick the things your panels show and draw them. A rule that appears in one panel only is a decoration. A rule that causes trouble and then solves it is a story.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 56L180 56"
+      ],
+      [
+       "thin",
+       "M40 56C50 24 70 24 80 56"
+      ],
+      [
+       "thin",
+       "M110 56L110 44M110 44L116 44"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       20,
+       "low pull: big jumps"
+      ],
+      [
+       130,
+       38,
+       "high pull: small steps"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Read the comic to someone and ask what the planet's rules are. If they can say all three without you telling them, the story has made the rules clear. Write a title, your name and the date. For the harder way, add one line under each panel: which fact it came from, or 'I made this up'.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 8h80v56h-80Z"
+      ],
+      [
+       "thin",
+       "M70 20H130M70 32H130M70 44H110"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "title, name, date"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What we know about other planets",
+    "text": "Our own Solar System has eight planets, and we have sent machines to look at all of them. Mars has been studied by orbiters and rovers for decades, and its air is very thin, mostly carbon dioxide. Venus is hot enough to melt lead. Jupiter and Saturn have no ground to stand on: they are mostly gas. Titan, a moon of Saturn, has air thicker than ours. Beyond the Solar System, astronomers have found thousands of planets around other stars, and some have two Suns.\n\nNo living being has been found anywhere except on Earth. That is not the same as saying nothing is out there: it only says we have not found it. A hard science fiction story keeps to the known facts of a place, then invents what happens there.",
+    "unit": "sci.sky.life-beyond-earth"
+   },
+   {
+    "kind": "maths",
+    "t": "Scale and ratios",
+    "text": "Planets differ hugely in size, so drawing them to scale shows which story rules are needed. Earth is about 12,700 km across, Mars about 6,800 km, and Jupiter about 140,000 km. So Mars is about half the width of Earth, and Jupiter is about eleven times the width.",
+    "unit": "math.length.comparing-length",
+    "worked": [
+     {
+      "t": "Draw Earth 1 cm wide",
+      "eq": "1 cm"
+     },
+     {
+      "t": "Mars is about half",
+      "eq": "1 ÷ 2 = 0.5 cm"
+     },
+     {
+      "t": "Jupiter is about eleven times",
+      "eq": "1 × 11 = 11 cm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Earth is 2 cm on your page. How wide is Jupiter?",
+      "a": "About 22 cm.",
+      "hint": "11 × 2."
+     },
+     {
+      "q": "If Mars is 3 cm, how wide is Earth?",
+      "a": "About 6 cm.",
+      "hint": "Earth is twice as wide."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Ursula K. Le Guin and Rokeya Sakhawat Hossain",
+    "t": "Writers who changed the rules of a world",
+    "when": "Le Guin 1929 to 2018; Rokeya 1880 to 1932",
+    "text": "Ursula K. Le Guin wrote the Earthsea books, starting in 1968, and the science fiction novel The Left Hand of Darkness, in 1969. In her books a planet's rules shape how people live. Rokeya Sakhawat Hossain wrote Sultana's Dream in English in 1905. It is set in a country called Ladyland, where women run the science and the men stay indoors, and where weather and flight are managed with new machines. She also started a school for girls in Calcutta in 1911.",
+    "credit": "Two writers who treated a made-up place as an argument about the real one."
+   }
+  ],
+  "try_next": "Make the same comic twice with one rule changed, such as a day that is long instead of short. Which panels have to change, and which stay the same?",
+  "after": "You built a planet from rules and checked each one against real worlds. Think about this. If a visitor from your planet came to Earth, which of our rules would give them the most trouble?",
+  "topics": [
+   "sci.sky",
+   "sci.gravity",
+   "sci.day-night-seasons",
+   "sci.air"
+  ],
+  "words": [
+   "planet",
+   "space",
+   "moon",
+   "gravity",
+   "day",
+   "air around"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Invent the planet",
+    "text": "Fill in the rule card and check each rule against a real world."
+   },
+   {
+    "day": 2,
+    "t": "Draw the comic",
+    "text": "Plan and draw the four panels in pencil, then in pen."
+   },
+   {
+    "day": 3,
+    "t": "Read it out",
+    "text": "Read the comic to someone and ask what the three rules are. Fix any panel that was unclear."
+   }
+  ]
+ },
+ {
+  "id": "radioplay",
+  "name": "A family radio play with kitchen sounds",
+  "level": 3,
+  "idea": "A story told only in sound has to make a listener see a place. Sound is made by something that shakes, so you can make a spaceship, a storm or a cave with things from the kitchen.",
+  "need": "a phone or recorder, paper, pencil, a steel plate and spoon, a tin with rice or lentils, foil, a balloon, a wet glass, a coconut shell or two steel bowls, a few friends or family to play parts",
+  "about": "You will write a three-minute audio play, find a sound for every moment in it, and record it as a family radio play. Three days. The easy way is a play with two voices and three sounds. The harder way is a play with four voices, a story that takes place on a made-up planet, and every sound written in the script as a cue.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M40 20h70v40h-70Z"
+    ],
+    [
+     "thin",
+     "M48 30H102M48 40H102M48 50H90"
+    ],
+    [
+     "soft",
+     "M138 40a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+    ],
+    [
+     "thin",
+     "M138 40C146 28 154 52 162 40"
+    ],
+    [
+     "fill",
+     "M148 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ]
+   ],
+   "text": [
+    [
+     75,
+     72,
+     "script"
+    ],
+    [
+     150,
+     70,
+     "sound"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Write the story in three short scenes. Scene 1: where we are and who is there. Scene 2: something goes wrong. Scene 3: it is solved, or not. A radio play has no pictures, so every voice needs a name and the other people say where they are: 'Captain, the door will not open!' Keep each scene to about six lines.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 12h54v50h-54Z"
+      ],
+      [
+       "paper",
+       "M72 12h54v50h-54Z"
+      ],
+      [
+       "paper",
+       "M134 12h54v50h-54Z"
+      ]
+     ],
+     "text": [
+      [
+       37,
+       72,
+       "1 where"
+      ],
+      [
+       99,
+       72,
+       "2 trouble"
+      ],
+      [
+       161,
+       72,
+       "3 end"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the script. Put the name, a colon and the words. Put each sound cue in capitals inside brackets, for example: (SOUND: AIRLOCK HISS). Read it aloud once and time it. If a line is hard to say, change it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 8h140v62h-140Z"
+      ],
+      [
+       "thin",
+       "M40 20H90M40 32H140M40 44H100M40 56H150"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "name: words (SOUND: cue)"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Collect the sounds, and test each one next to your ear. A try-list: rice in a tin gives rain. Crumpled foil gives fire. A spoon on a steel plate gives a ping, like a machine. A wet finger round the rim of a glass gives a long hum, like a strange engine. A balloon with the air let out slowly gives a squeak. Two steel bowls or coconut shells tapped on a table give footsteps or hoofbeats. Write the sound you chose beside each cue. If a sound is not right, try another.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 30h40v24h-40Z"
+      ],
+      [
+       "soft",
+       "M96 42a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "thin",
+       "M96 42H124"
+      ],
+      [
+       "cut",
+       "M150 20L160 30L150 40L160 50L150 60"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       66,
+       "rice tin"
+      ],
+      [
+       110,
+       66,
+       "glass hum"
+      ],
+      [
+       158,
+       70,
+       "foil"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Rehearse once with the sounds. Put the voices close to the phone and the sounds a little further. Whoever makes a sound does it when the cue comes and no earlier. Count the time against your script.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 20h30v36h-30Z"
+      ],
+      [
+       "soft",
+       "M92 38a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "soft",
+       "M142 38a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "thin",
+       "M60 38H88"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       66,
+       "phone"
+      ],
+      [
+       100,
+       60,
+       "voices"
+      ],
+      [
+       150,
+       60,
+       "sounds"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Record the play in one go, then listen with your eyes closed. Which part did you see in your head? Which part confused you? Write down one fix, and record that scene again if you like. Play the final version to someone who has not heard the story.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M44 38a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ],
+      [
+       "fill",
+       "M55 38a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "thin",
+       "M96 28C104 34 104 42 96 48M106 22C118 32 118 44 106 54"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       70,
+       "record"
+      ],
+      [
+       120,
+       70,
+       "listen"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why a spaceship cannot be heard in space",
+    "text": "Sound is a shaking that travels through something: air, water or a solid. Where there is no air, there is nothing to carry the shaking, so a loud explosion in space is silent. Films often put a boom in anyway, because it is exciting. In a radio play you cannot show silence by looking, so you have to choose: either keep the boom and let the story be soft sci-fi, or give a different sound, such as the hum that an astronaut hears inside the suit, and keep it hard. Either choice is honest if you know which one you made.",
+    "unit": "sci.sound.vibration"
+   },
+   {
+    "kind": "maths",
+    "t": "Timing a script",
+    "text": "People talk at about 130 words in a minute when they read aloud to listeners, though it depends on the person. A script with 390 words takes about three minutes. Add some time for sounds and pauses, so the real recording may be a bit longer.",
+    "unit": "math.time.daily-time",
+    "worked": [
+     {
+      "t": "The script has 260 words",
+      "eq": "260 words"
+     },
+     {
+      "t": "About 130 words each minute",
+      "eq": "260 ÷ 130 = 2"
+     },
+     {
+      "t": "So about",
+      "eq": "2 minutes, plus pauses"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A script has 390 words. About how long is it?",
+      "a": "About 3 minutes.",
+      "hint": "390 ÷ 130."
+     },
+     {
+      "q": "You want a 5 minute play. About how many words?",
+      "a": "About 650.",
+      "hint": "5 × 130."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Radio plays and the night that frightened people",
+    "when": "1938",
+    "text": "In October 1938, a radio play based on H. G. Wells's novel The War of the Worlds, directed by Orson Welles in the United States, was broadcast as if it were a news report. Some listeners were upset. Historians now say the panic was smaller than the famous story tells, and that newspapers made much of it. The lesson is the same: sound alone can be believed."
+   },
+   {
+    "kind": "people",
+    "who": "Jagadish Chandra Bose",
+    "t": "The man who studied radio waves and wrote a science fiction story",
+    "when": "1858 to 1937",
+    "text": "Jagadish Chandra Bose was a physicist and plant scientist in Calcutta. In the 1890s, he carried out experiments with very short radio waves, and in 2012 the engineers' group IEEE named his work a milestone. In 1896 he also wrote a short story in Bengali, called Niruddesher Kahini. In it, a bottle of hair oil poured into the sea is said to calm a cyclone, a story about a small cause with a big effect. He later rewrote it as Palatak Tufan. Some say it is the first Bengali science fiction, others say an earlier story exists, so say 'one of the first'.",
+    "credit": "A scientist whose own work made radio possible, and who also told stories."
+   }
+  ],
+  "try_next": "Play the same script again with only sounds and one voice. Can the listener still follow it? Which sound cannot be replaced?",
+  "after": "You told a whole story without a single picture. Here is a question. Which of your sounds would a listener hear and guess wrong? What could you add so that it cannot be mistaken?",
+  "topics": [
+   "sci.sound",
+   "sci.sky",
+   "sci.air"
+  ],
+  "words": [
+   "sound",
+   "vibration",
+   "hear",
+   "space",
+   "air around"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Write the story",
+    "text": "Write three scenes and the script, with a sound cue in brackets."
+   },
+   {
+    "day": 2,
+    "t": "Find the sounds",
+    "text": "Test kitchen sounds beside each cue and choose the best. Rehearse once."
+   },
+   {
+    "day": 3,
+    "t": "Record and listen",
+    "text": "Record the play, listen with eyes closed, fix one scene, and play it for someone."
+   }
+  ]
+ },
+ {
+  "id": "alienalphabet",
+  "name": "An alien alphabet made from a code",
+  "level": 4,
+  "idea": "A written language is a code agreed between people. If you decide who the speakers are and what they can sense, you can invent letters that fit them, and you can crack other people's.",
+  "need": "paper, a pencil, a pen, a ruler, a notebook, a partner to trade messages with",
+  "about": "You will invent speakers from a made-up world, make an alphabet for them from a code, write a short dictionary and a message, and swap with a partner to crack each other's. Three days. The easy way is to give each letter a symbol and write your name. The harder way is to add a small grammar rule, such as a mark for 'more than one', and to crack the message by counting. Nobody knows what another world's language would be like, or whether there is one. This is play, and the science is in how real codes work.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M20 20H40M30 20V40"
+    ],
+    [
+     "thin",
+     "M60 20H80V40H60Z"
+    ],
+    [
+     "thin",
+     "M100 20L120 40M120 20L100 40"
+    ],
+    [
+     "thin",
+     "M140 20H160V40H140Z"
+    ],
+    [
+     "thin",
+     "M170 30L180 20L190 40"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     66,
+     "letters for another world"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Decide who the speakers are. Write four lines: what they look like, how they move, what they can sense, and what they write with. A speaker who can see no colour needs no colour letters. A speaker with eight arms might use eight marks. Any living being can speak in a story, so choose one that is not human.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M86 34a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "thin",
+       "M86 34L70 20M86 34L68 40M114 34L130 20M114 34L132 40M100 48V66"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "who speaks?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Invent the letters. Use a simple rule so that you can remember them, such as a shape built from a line, a box and a dot, with one change for each letter. Write all 26 in a table with the English letter beside each. Link: the pigpen code in the Codes stream does the same job with lines and dots.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 10h160v52h-160Z"
+      ],
+      [
+       "thin",
+       "M20 36H180M60 10V62M100 10V62M140 10V62"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "26 letters, table"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write six words in your language. Make up what each word means from the story: 'water', 'friend', 'danger', 'sun', 'come', 'home'. Then write a message of eight words in your letters, with a dictionary that gives the meaning of each word.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 12h140v52h-140Z"
+      ],
+      [
+       "thin",
+       "M40 26H100M110 26H160M40 40H90M100 40H160"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "six words, one message"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Swap messages, with no table, and crack your partner's. Start by counting: which symbol appears most? In English, 'e' is the most common letter and 'the' is the most common word. Write guesses lightly in pencil and test them. The Codes stream's 'Crack a code by counting letters' project shows the method.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 12h50v50h-50Z"
+      ],
+      [
+       "paper",
+       "M130 12h50v50h-50Z"
+      ],
+      [
+       "thin",
+       "M76 30H124M76 40H124"
+      ],
+      [
+       "cut",
+       "M76 50L124 50M120.9 48.3L124 50L120.9 51.7"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       72,
+       "yours"
+      ],
+      [
+       155,
+       72,
+       "theirs"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Show your partner the table and see what they got right. Write down how long the crack took. Which of your choices made it easy? Which made it hard? Change one thing, such as adding a rule that two symbols together mean one new sound, and try the swap again.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M50 10h100v54h-100Z"
+      ],
+      [
+       "thin",
+       "M60 24H140M60 36H140M60 48H120"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "what helped, what hid it"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Messages sent into space, and how real animals talk",
+    "text": "People have sent messages into space in the hope that someone might read them. In 1974 a radio message, the Arecibo message, was beamed from a telescope in Puerto Rico. Its 1,679 signals can be set out in a grid to make a picture, a simple drawing of numbers, chemistry and a human. In 1977 the two Voyager spacecraft each took a golden record with sounds and greetings in 55 human languages. No one knows if anyone will ever hear them.\n\nMeanwhile, on Earth many living beings communicate in ways we are still learning about: honeybees dance to say where flowers are, and humpback whales sing songs that other whales learn from each other.",
+    "unit": "sci.light.light-carries-messages"
+   },
+   {
+    "kind": "maths",
+    "t": "The grid that makes a picture",
+    "text": "The Arecibo message has 1,679 signals. 1,679 can be made by multiplying only two whole numbers, 23 and 73, besides 1 and itself. So there are two ways to set it out, 23 across and 73 down, or 73 across and 23 down. One of them is a picture. The other is a mess. This is how a message can hint at its own shape.",
+    "unit": "math.patterns.number-patterns",
+    "worked": [
+     {
+      "t": "Count the signals",
+      "eq": "1,679"
+     },
+     {
+      "t": "Break into two numbers",
+      "eq": "23 × 73 = 1,679"
+     },
+     {
+      "t": "Two ways to arrange",
+      "eq": "23 by 73 or 73 by 23"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A message has 15 signals. Which grids can you make?",
+      "a": "3 across and 5 down, or 5 across and 3 down. 1 by 15 also works.",
+      "hint": "3 × 5."
+     },
+     {
+      "q": "A message has 12 signals. Write one way of setting it out.",
+      "a": "For example 3 by 4, 2 by 6 or 12 by 1.",
+      "hint": "Find pairs that multiply to 12."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Letters invented for one community",
+    "when": "1821 and 1925",
+    "text": "Writing systems were not only found; some were made by one person. Sequoyah, a Cherokee man, made a script for the Cherokee language, which was in use by 1821. Pandit Raghunath Murmu, born in the Santal community in what is now Odisha, made the Ol Chiki script for the Santali language in 1925, and Santali is now written with it by many people. Both works show that a script can be designed to fit the sounds of a language, as you did for yours."
+   },
+   {
+    "kind": "people",
+    "who": "Pandit Raghunath Murmu",
+    "t": "A script for a language that had none of its own",
+    "text": "Raghunath Murmu was born in 1905 and spoke Santali. At that time Santali had been written in other scripts that did not fit its sounds well, so he designed new letters that did. Ol Chiki is now used in schools and books. Read about him, and find out whether the Santali speakers near you have a name for their own script.",
+    "credit": "A designer of letters for a community, whose work is used by many people today."
+   }
+  ],
+  "try_next": "Make a message that has a shape hidden in the numbers, like the Arecibo message. Pick a number of signals that can be set out in only two ways, and see if your partner finds the picture.",
+  "after": "You made an alphabet and cracked one. Think about this. If a message arrived from another world, what would you try first to find out its code?",
+  "topics": [
+   "sci.sky",
+   "sci.light",
+   "sci.sound"
+  ],
+  "words": [
+   "message",
+   "space",
+   "light carries",
+   "sound moves",
+   "language"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Who speaks, which letters",
+    "text": "Decide who the speakers are and invent all the letters."
+   },
+   {
+    "day": 2,
+    "t": "Words and a message",
+    "text": "Write six words and a message. Make the dictionary."
+   },
+   {
+    "day": 3,
+    "t": "Crack each other's",
+    "text": "Swap messages, crack by counting, and say what helped and what hid it."
+   }
+  ]
+ },
+ {
+  "id": "futuregadget",
+  "name": "A future gadget, drawn and honestly checked",
+  "level": 5,
+  "idea": "An invention drawing is only half the job. The other half is saying what the world would need to make it, and being honest about what is not yet possible.",
+  "need": "a large sheet of paper, a pencil, a ruler, a pen, colours, a notebook, a grown-up to ask questions",
+  "about": "You will invent a gadget that does not exist, such as a jet pack, a machine to send a person across the world, or a cable up to space. You will draw it on one page with labels, then write a 'what it needs' box and mark each need as possible today, perhaps one day, or not known. Three days. The easy way is to draw the gadget and write three needs. The harder way is to put a number on one need, such as energy or length, and to compare it to something you know.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M60 8h80v54h-80Z"
+    ],
+    [
+     "thin",
+     "M100 62V70"
+    ],
+    [
+     "soft",
+     "M90 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+    ],
+    [
+     "thin",
+     "M100 40V52"
+    ],
+    [
+     "thin",
+     "M70 20H90M110 20H130"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "the gadget and its needs"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose a problem, not a gadget. Write one sentence: 'People waste a lot of time on ...' or 'A farmer cannot ...'. Look around your home and your street for a problem that you have seen. A good gadget solves a real problem.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 16h140v40h-140Z"
+      ],
+      [
+       "thin",
+       "M40 30H160M40 44H140"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       70,
+       "the problem, in one line"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the gadget on one page. Make it large and label every part: what it is made of, what moves, what powers it. Use arrows. A person standing beside it gives the size.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M88 26a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "thin",
+       "M100 38V58M88 46H112"
+      ],
+      [
+       "paper",
+       "M120 22h40v40h-40Z"
+      ],
+      [
+       "cut",
+       "M150 10L142 22M145.1 20.4L142 22L142.3 18.5"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       72,
+       "parts and arrows"
+      ],
+      [
+       165,
+       10,
+       "powered by?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the 'what it needs' box. Draw a box in a corner of the page with three headings: energy, materials, knowledge. Write what the gadget would need under each. For example a jet pack needs a lot of fuel, and fuel is heavy, so real jet packs fly only for minutes. A cable from the ground to space needs a material stronger than any made so far in the length needed. A machine to send a person by reading and rebuilding every atom would have to deal with about seven thousand million million million million atoms in a body.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h140v56h-140Z"
+      ],
+      [
+       "thin",
+       "M30 28H170M80 10V66M130 10V66"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       22,
+       "energy"
+      ],
+      [
+       105,
+       22,
+       "materials"
+      ],
+      [
+       150,
+       22,
+       "knowledge"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mark each need. Next to each line, write one of three marks: 'can do today', 'maybe one day', or 'nobody knows how'. Be fair. If the gadget needs something nobody knows how to do, say so on the drawing. That is not a failure. It is a map of what scientists would have to find out.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "can do today",
+      "maybe one day",
+      "nobody knows how"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Put one number on it. Pick one need and measure or estimate it. Compare with something you know. For the cable to space: a satellite that stays above the same place on the equator circles about 35,800 km above the ground. The distance round Earth is about 40,000 km. So the cable is nearly as long as one trip round the world. Write your number and what it is like.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M46 40a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "thin",
+       "M74 40H180"
+      ],
+      [
+       "thin",
+       "M180 34V46"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       70,
+       "Earth"
+      ],
+      [
+       130,
+       34,
+       "about 35,800 km"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What 'not yet possible' means",
+    "text": "There are three different things people mean by 'not possible'. Some things break a rule that every test so far has supported, such as an engine that makes more energy than it uses. Some things are possible in principle but too hard today, such as a cable to space: no material that strong has yet been made in that length. And some things nobody knows, because the science has not been done. A good inventor's note says which one it is.",
+    "unit": "sci.making-things.design-and-build"
+   },
+   {
+    "kind": "maths",
+    "t": "Big numbers and comparisons",
+    "text": "A drawing becomes a plan when you can compare a number to something known. The distance from the ground to the height where a satellite can stay above one place is about 35,800 km. The distance round the Earth at the equator is about 40,000 km.",
+    "unit": "math.number-sense.comparing-ordering",
+    "worked": [
+     {
+      "t": "Cable length",
+      "eq": "35,800 km"
+     },
+     {
+      "t": "Round the world",
+      "eq": "40,000 km"
+     },
+     {
+      "t": "Compare",
+      "eq": "35,800 ÷ 40,000 is nearly 1"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A bus travels 50 km in an hour. About how many hours to cover 35,800 km?",
+      "a": "About 716 hours.",
+      "hint": "35,800 ÷ 50."
+     },
+     {
+      "q": "Is the cable more or less than one trip round the world?",
+      "a": "A little less.",
+      "hint": "Compare the two numbers."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Ideas that arrived before the machine",
+    "when": "1945 and 1975",
+    "text": "In 1945, the writer Arthur C. Clarke wrote that three satellites placed high above the equator could carry radio round the world. Years later, satellites did exactly that. In 1975 India sent its first satellite, Aryabhata, into orbit, launched from the Soviet Union. In August 2023, India's Chandrayaan-3 landed a lander near the Moon's south pole. Each began as a drawing and a long list of needs."
+   },
+   {
+    "kind": "people",
+    "who": "Satyajit Ray and Professor Shonku",
+    "t": "A scientist who lives only in stories",
+    "when": "Ray 1921 to 1992",
+    "text": "Satyajit Ray, the film maker, also wrote stories about Professor Shonku, a scientist who invents strange machines and writes what he does in a diary. The first appeared in the Bengali magazine Sandesh in 1961. The machines are invented. Read a Shonku story and write a 'what it needs' box for one of his machines.",
+    "credit": "A film maker who also wrote stories for young readers about a scientist and his inventions."
+   }
+  ],
+  "try_next": "Redraw the gadget so that it needs nothing in the 'nobody knows' group. What do you have to give up?",
+  "after": "You drew a gadget and said honestly what it would take. Think about this. Which one of your needs would you work on first if you were a scientist, and who would you ask?",
+  "topics": [
+   "sci.making-things",
+   "sci.gravity",
+   "sci.sky",
+   "sci.forces"
+  ],
+  "words": [
+   "design",
+   "build",
+   "orbit",
+   "energy",
+   "machine",
+   "force"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Problem and drawing",
+    "text": "Pick a real problem and draw the gadget on one page with labels."
+   },
+   {
+    "day": 2,
+    "t": "The needs box",
+    "text": "Write energy, materials and knowledge, and mark each need can do today, maybe one day or nobody knows."
+   },
+   {
+    "day": 3,
+    "t": "One number",
+    "text": "Put a number on one need and compare it with something you know. Show the page to a grown-up."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1360 @@
+[
+ {
+  "id": "paperchess",
+  "name": "A paper chessboard and a card army",
+  "level": 1,
+  "idea": "Every chess piece has a way of moving, and each way began as a picture: a chariot that runs straight, a horse that hops, an elephant, a counsellor, a raja. If you know the story, you remember the move.",
+  "need": "2 sheets of A4 paper, a ruler, a pencil, two colours of pen or crayon, a cereal box or other thin card, scissors, glue or tape, a notebook",
+  "about": "You will make a chessboard of 64 squares on paper, cut a small army from card, and tell the story of how each piece moves. Three days. The easy way is to make the board and four kinds of piece: raja, chariot, horse and foot soldier. The harder way is to make all 32 and to say, for each, how its move changed over the long life of the game. A grown-up cuts the card if the scissors are hard to use.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M60 4h64v64h-64Z"
+    ],
+    [
+     "soft",
+     "M60 60h8v8h-8ZM60 44h8v8h-8ZM60 28h8v8h-8ZM60 12h8v8h-8ZM68 52h8v8h-8ZM68 36h8v8h-8ZM68 20h8v8h-8ZM68 4h8v8h-8ZM76 60h8v8h-8ZM76 44h8v8h-8ZM76 28h8v8h-8ZM76 12h8v8h-8ZM84 52h8v8h-8ZM84 36h8v8h-8ZM84 20h8v8h-8ZM84 4h8v8h-8ZM92 60h8v8h-8ZM92 44h8v8h-8ZM92 28h8v8h-8ZM92 12h8v8h-8ZM100 52h8v8h-8ZM100 36h8v8h-8ZM100 20h8v8h-8ZM100 4h8v8h-8ZM108 60h8v8h-8ZM108 44h8v8h-8ZM108 28h8v8h-8ZM108 12h8v8h-8ZM116 52h8v8h-8ZM116 36h8v8h-8ZM116 20h8v8h-8ZM116 4h8v8h-8Z"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     78,
+     "64 squares"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Rule the board. Tape two sheets of paper side by side to make a square, or use one big sheet. Draw a square of 20 cm by 20 cm. Draw lines every 2.5 cm in both directions. You get 8 rows and 8 columns, 64 squares. Count them to check.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 4h64v64h-64Z"
+      ],
+      [
+       "thin",
+       "M60 12H124M60 20H124M60 28H124M60 36H124M60 44H124M60 52H124M60 60H124M68 4V68M76 4V68M84 4V68M92 4V68M100 4V68M108 4V68M116 4V68"
+      ]
+     ],
+     "text": [
+      [
+       92,
+       78,
+       "8 by 8, every 2.5 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Colour the squares in turn, dark and light. Colour one, leave the next, and begin each row with the opposite of the row below. Turn the board so that the square at the right of the nearest row is light. A good check: no two squares that share a side may have the same colour.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 4h64v64h-64Z"
+      ],
+      [
+       "soft",
+       "M60 60h8v8h-8ZM60 44h8v8h-8ZM60 28h8v8h-8ZM60 12h8v8h-8ZM68 52h8v8h-8ZM68 36h8v8h-8ZM68 20h8v8h-8ZM68 4h8v8h-8ZM76 60h8v8h-8ZM76 44h8v8h-8ZM76 28h8v8h-8ZM76 12h8v8h-8ZM84 52h8v8h-8ZM84 36h8v8h-8ZM84 20h8v8h-8ZM84 4h8v8h-8ZM92 60h8v8h-8ZM92 44h8v8h-8ZM92 28h8v8h-8ZM92 12h8v8h-8ZM100 52h8v8h-8ZM100 36h8v8h-8ZM100 20h8v8h-8ZM100 4h8v8h-8ZM108 60h8v8h-8ZM108 44h8v8h-8ZM108 28h8v8h-8ZM108 12h8v8h-8ZM116 52h8v8h-8ZM116 36h8v8h-8ZM116 20h8v8h-8ZM116 4h8v8h-8Z"
+      ]
+     ],
+     "text": [
+      [
+       92,
+       78,
+       "light square at your right"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut the army from card, about 3 cm tall, each with a base to stand on. Draw each piece's picture on the front. Raja, the king: a crown. Ratha, the chariot, now called the rook: a wheel. Ashva, the horse, now the knight: a horse's head. Gaja, the elephant, now the bishop: a tusk. Mantri, the counsellor, now the queen. Padati, the foot soldier, now the pawn. Make 2 chariots, 2 horses, 2 elephants, 1 raja, 1 mantri and 8 foot soldiers for each side, in two colours.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "raja",
+      "chariot",
+      "horse",
+      "elephant",
+      "counsellor",
+      "foot soldier"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Act out the moves, one piece at a time, on an empty board. Raja: one step in any direction, like a king walking among his people. Chariot: any distance straight, along a row or a column. Horse: two squares one way, then one square to the side, and it hops over the pieces between. Elephant: any distance along a diagonal, always staying on one colour. Counsellor, or queen: any distance straight or diagonal. Foot soldier: one step forward, but takes a piece one step diagonally forward. Put a bead on every square a piece can reach.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 4h64v64h-64Z"
+      ],
+      [
+       "soft",
+       "M60 60h8v8h-8ZM60 44h8v8h-8ZM60 28h8v8h-8ZM60 12h8v8h-8ZM68 52h8v8h-8ZM68 36h8v8h-8ZM68 20h8v8h-8ZM68 4h8v8h-8ZM76 60h8v8h-8ZM76 44h8v8h-8ZM76 28h8v8h-8ZM76 12h8v8h-8ZM84 52h8v8h-8ZM84 36h8v8h-8ZM84 20h8v8h-8ZM84 4h8v8h-8ZM92 60h8v8h-8ZM92 44h8v8h-8ZM92 28h8v8h-8ZM92 12h8v8h-8ZM100 52h8v8h-8ZM100 36h8v8h-8ZM100 20h8v8h-8ZM100 4h8v8h-8ZM108 60h8v8h-8ZM108 44h8v8h-8ZM108 28h8v8h-8ZM108 12h8v8h-8ZM116 52h8v8h-8ZM116 36h8v8h-8ZM116 20h8v8h-8ZM116 4h8v8h-8Z"
+      ],
+      [
+       "fill",
+       "M85.5 36a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ]
+     ],
+     "text": [
+      [
+       92,
+       78,
+       "mark where it can go"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Tell a story with the pieces. Put the raja in the middle with the army around him and let him tell the story out loud: 'My chariot can run to the edge of the world. My horse hops over walls...' Write one sentence for each piece in your notebook. Now play 'catch the raja' with a friend: a raja wins when he cannot be saved, with all his moves watched. It is called checkmate.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 10h60v50h-60Z"
+      ],
+      [
+       "thin",
+       "M80 24H120M80 36H120M80 48H110"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       72,
+       "one sentence for each piece"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "history",
+    "t": "From chaturanga to chess",
+    "when": "about 1,500 years ago",
+    "text": "The game began in India as chaturanga, a Sanskrit word for 'four limbs', which means the four parts of an army: foot soldiers, horses, elephants and chariots. Historians think it was being played around the 6th century CE, but the exact place and date are not known. From India it went to Persia, where it was called shatranj, and then through the Arab lands to Europe, where the counsellor and the elephant slowly changed into the powerful queen and the bishop, about 1475, in Spain and Italy. In the old game the counsellor moved one step across a corner, and the elephant jumped exactly two squares diagonally."
+   },
+   {
+    "kind": "maths",
+    "t": "Counting 64 and the rice on the chessboard",
+    "text": "The squares make a pattern: 8 rows of 8, so 8 × 8 = 64. A well-known story, a legend, says that the inventor of the game asked a king for one grain of rice on the first square, two on the second, four on the third, and so on, doubling each time. The king laughed, then found that he could never pay. Nobody knows if it is true. The doubling is real: by the 20th square there would be over half a million grains, and the whole board would hold more rice than the whole world grows in hundreds of years.",
+    "unit": "math.number-sense.counting",
+    "worked": [
+     {
+      "t": "Squares 1 to 5",
+      "eq": "1, 2, 4, 8, 16"
+     },
+     {
+      "t": "Each is double the one before",
+      "eq": "16 × 2 = 32"
+     },
+     {
+      "t": "Square 10",
+      "eq": "512"
+     }
+    ],
+    "ask": [
+     {
+      "q": "How many grains on square 7?",
+      "a": "64 grains.",
+      "hint": "1, 2, 4, 8, 16, 32, 64."
+     },
+     {
+      "q": "How many squares on 8 rows of 8?",
+      "a": "64.",
+      "hint": "8 × 8."
+     }
+    ]
+   },
+   {
+    "kind": "people",
+    "who": "Mir Sultan Khan and Miss Fatima",
+    "t": "Two champions who lived in a household",
+    "when": "Sultan Khan 1903 or 1905 to 1966",
+    "text": "Mir Sultan Khan grew up in Punjab playing the old Indian way of chess. In 1929 he travelled to England in the household of a landowner, learned the European rules in a short time, and won the British championship in 1929, 1932 and 1933. A young woman from the same household, known in records as Miss Fatima, won the British women's championship in 1933. In 2024 the chess federation FIDE gave Sultan Khan an honorary grandmaster title. His family has disputed some details of how he is described, so read what each source says.",
+    "credit": "Two players who were described as servants and who still became champions."
+   }
+  ],
+  "try_next": "Make a board of 6 rows of 6 squares and play with fewer pieces. Which piece is now the strongest? Which is weaker than before?",
+  "after": "You made the board, the army and the story of each move. Here is a question. Why does the elephant, or bishop, never leave the colour it starts on?",
+  "topics": [
+   "math.shapes-2d",
+   "math.patterns",
+   "math.number-sense",
+   "math.logic"
+  ],
+  "words": [
+   "shape",
+   "pattern",
+   "count",
+   "game",
+   "puzzle",
+   "number"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the board",
+    "text": "Rule 64 squares and colour them dark and light."
+   },
+   {
+    "day": 2,
+    "t": "Make the army",
+    "text": "Cut and draw the pieces and give each a story."
+   },
+   {
+    "day": 3,
+    "t": "Act it out",
+    "text": "Show every piece's move on an empty board and play catch the raja with someone."
+   }
+  ]
+ },
+ {
+  "id": "knighttour",
+  "name": "A knight's tour on a small board",
+  "level": 2,
+  "idea": "A knight hops in an L shape. A tour makes the knight land on every square of a board exactly once. It is a path puzzle, and a way of thinking ahead.",
+  "need": "a sheet of squared paper or a ruler, a pencil, 25 small paper markers or beads, a coloured pen, a notebook",
+  "about": "You will draw a board of 5 rows by 5 columns, 25 squares, and make a knight visit each one once. Three days. The easy way is to follow the numbered clues and fill the squares in. The harder way is to find a tour from a corner with no help, and then try a board of 6 by 6. Some boards have no tour at all.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M10 4h55v55h-55Z"
+    ],
+    [
+     "soft",
+     "M10 48h11v11h-11ZM10 26h11v11h-11ZM10 4h11v11h-11ZM21 37h11v11h-11ZM21 15h11v11h-11ZM32 48h11v11h-11ZM32 26h11v11h-11ZM32 4h11v11h-11ZM43 37h11v11h-11ZM43 15h11v11h-11ZM54 48h11v11h-11ZM54 26h11v11h-11ZM54 4h11v11h-11Z"
+    ],
+    [
+     "cut",
+     "M15.5 53.5L26.5 31.5L15.5 9.5L37.5 20.5L59.5 9.5L48.5 31.5L59.5 53.5L37.5 42.5L48.5 20.5L26.5 9.5L15.5 31.5L26.5 53.5"
+    ]
+   ],
+   "text": [
+    [
+     38,
+     78,
+     "a knight's path"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw the board: 5 rows by 5 columns, each square 2.5 cm. Colour the squares dark and light in turn. Count 25 squares. The corners are dark.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 4h55v55h-55Z"
+      ],
+      [
+       "soft",
+       "M10 48h11v11h-11ZM10 26h11v11h-11ZM10 4h11v11h-11ZM21 37h11v11h-11ZM21 15h11v11h-11ZM32 48h11v11h-11ZM32 26h11v11h-11ZM32 4h11v11h-11ZM43 37h11v11h-11ZM43 15h11v11h-11ZM54 48h11v11h-11ZM54 26h11v11h-11ZM54 4h11v11h-11Z"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       78,
+       "5 by 5 is 25 squares"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Learn the hop. A knight jumps two squares in a line and then one square to the side, like the letter L. Put a bead on one square and mark every square it can hop to. Count them. In the middle of the board it can reach 8 squares. From a corner it can reach only 2. Notice the colours: each hop lands on the opposite colour.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 4h55v55h-55Z"
+      ],
+      [
+       "soft",
+       "M10 48h11v11h-11ZM10 26h11v11h-11ZM10 4h11v11h-11ZM21 37h11v11h-11ZM21 15h11v11h-11ZM32 48h11v11h-11ZM32 26h11v11h-11ZM32 4h11v11h-11ZM43 37h11v11h-11ZM43 15h11v11h-11ZM54 48h11v11h-11ZM54 26h11v11h-11ZM54 4h11v11h-11Z"
+      ],
+      [
+       "fill",
+       "M35.5 31a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M38 31L49 9M38 31L27 9M38 31L60 20M38 31L16 20M38 31L60 42M38 31L16 42M38 31L49 53M38 31L27 53"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       78,
+       "eight hops from the middle"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Try a tour. Start in a corner, write 1 in it, hop to a square and write 2, and so on. The rule is one visit for each square and no square twice. When you get stuck, rub out your last few numbers and try a different hop. A helpful clue is from Warnsdorff, in 1823: from where you stand, hop to the square that has the fewest places to go next. Squares with few exits are the ones that would get stranded.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 4h55v55h-55Z"
+      ],
+      [
+       "soft",
+       "M10 48h11v11h-11ZM10 26h11v11h-11ZM10 4h11v11h-11ZM21 37h11v11h-11ZM21 15h11v11h-11ZM32 48h11v11h-11ZM32 26h11v11h-11ZM32 4h11v11h-11ZM43 37h11v11h-11ZM43 15h11v11h-11ZM54 48h11v11h-11ZM54 26h11v11h-11ZM54 4h11v11h-11Z"
+      ],
+      [
+       "cut",
+       "M15.5 53.5L26.5 31.5L15.5 9.5L37.5 20.5L59.5 9.5L48.5 31.5L59.5 53.5"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       78,
+       "number your hops"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw your tour as a line. Join the squares in order with a coloured pen. Compare with the picture here. Is yours the same? Many different tours exist, so yours may be different and still right. Copy your tour as a list of square names in your notebook, a1, b3, a5, and so on, using letters along the bottom and numbers up the side.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 4h55v55h-55Z"
+      ],
+      [
+       "soft",
+       "M10 48h11v11h-11ZM10 26h11v11h-11ZM10 4h11v11h-11ZM21 37h11v11h-11ZM21 15h11v11h-11ZM32 48h11v11h-11ZM32 26h11v11h-11ZM32 4h11v11h-11ZM43 37h11v11h-11ZM43 15h11v11h-11ZM54 48h11v11h-11ZM54 26h11v11h-11ZM54 4h11v11h-11Z"
+      ],
+      [
+       "cut",
+       "M15.5 53.5L26.5 31.5L15.5 9.5L37.5 20.5L59.5 9.5L48.5 31.5L59.5 53.5L37.5 42.5L48.5 20.5L26.5 9.5L15.5 31.5L26.5 53.5L48.5 42.5L59.5 20.5L37.5 9.5L15.5 20.5L26.5 42.5L48.5 53.5L59.5 31.5L48.5 9.5L26.5 20.5L15.5 42.5L37.5 31.5L59.5 42.5L37.5 53.5"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       78,
+       "a whole tour"
+      ],
+      [
+       140,
+       30,
+       "a1, b3, a5, c4, e5 ..."
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Try other boards. Draw a board of 4 rows by 4 columns and try to make a tour. A computer search of every path found no tour on a 4 by 4 board. Can you see why it fails? Next try 6 by 6, which does have tours, and see how many hops you manage before you are stuck.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 6h48v48h-48Z"
+      ],
+      [
+       "soft",
+       "M60 42h12v12h-12ZM60 18h12v12h-12ZM72 30h12v12h-12ZM72 6h12v12h-12ZM84 42h12v12h-12ZM84 18h12v12h-12ZM96 30h12v12h-12ZM96 6h12v12h-12Z"
+      ],
+      [
+       "fill",
+       "M64 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       84,
+       78,
+       "4 by 4: no tour"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Why the colours help",
+    "text": "A knight always lands on the opposite colour. On a 5 by 5 board there are 13 squares of one colour (the corners' colour) and 12 of the other. A tour of 25 hops must alternate colours, so it must begin on the colour that has 13 squares. That is why starting in a corner works, and starting on one of the 12 other squares cannot. This is the kind of thinking that shows a puzzle cannot be done, before you waste a day on it.",
+    "unit": "math.logic.puzzles",
+    "worked": [
+     {
+      "t": "Squares of the first colour",
+      "eq": "13"
+     },
+     {
+      "t": "Squares of the other colour",
+      "eq": "12"
+     },
+     {
+      "t": "A tour alternates, so it starts on the larger group",
+      "eq": "13 − 12 = 1 more"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A board has 6 rows of 6. How many squares?",
+      "a": "36.",
+      "hint": "6 × 6."
+     },
+     {
+      "q": "On the 6 by 6 board, 18 squares are dark and 18 are light. Could a tour start on either colour?",
+      "a": "Yes, a path of 36 hops that alternates uses 18 of each, so it can start on either.",
+      "hint": "Count how many of each."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Poets and mathematicians, and a famous puzzle",
+    "when": "1200s to 1700s",
+    "text": "The knight's tour is one of the oldest puzzles about chess. Verses from the Sanskrit writers Rudrata and Vedanta Desika are said to be knight's tours, in which the syllables on the board form a poem as the knight hops through. The Swiss mathematician Leonhard Euler studied the puzzle in 1759, and Warnsdorff gave his clue in 1823. A mathematician has found that there are more than 13 million million closed tours on the full board."
+   },
+   {
+    "kind": "science",
+    "t": "Paths and puzzles",
+    "text": "A tour is a path, a line that visits each place once. Path puzzles help with the real problem of how to deliver letters, check each lane in a town or visit each hospital. Mathematicians and computer scientists study this kind of problem. A puzzle that can be solved by hand on a small board can take a computer a very long time on a big one.",
+    "unit": "math.position.position-words"
+   },
+   {
+    "kind": "people",
+    "who": "Vedanta Desika",
+    "t": "A poet who made a poem from a knight's path",
+    "text": "Vedanta Desika was a poet and teacher from southern India who lived in the 13th and 14th centuries. Two verses in his Paduka Sahasram, a long poem, are said to be arranged as a knight's tour on a board of 4 by 8 squares, so that the syllables, read in the order of the knight's hops, make the second verse. Scholars report that Rudrata, a Sanskrit writer, did something similar earlier. Try writing a tiny poem or word chain along your own tour.",
+    "credit": "A poet who hid a maths puzzle inside a poem in praise of a deity."
+   }
+  ],
+  "try_next": "Make a closed tour on a 6 by 6 board, where the last hop lands a knight's hop from the first square so that the path makes a ring. Does it help to draw the path as you go?",
+  "after": "You drew a path that visits every square once, and you reasoned about colours. Here is a question. If the board were a town, and the squares were houses that a postman visits, what would the knight's rule be in the town?",
+  "topics": [
+   "math.logic",
+   "math.patterns",
+   "math.position",
+   "math.shapes-2d"
+  ],
+  "words": [
+   "puzzle",
+   "pattern",
+   "position",
+   "logic",
+   "path"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Board and hop",
+    "text": "Draw the board and mark where a knight can hop from different squares."
+   },
+   {
+    "day": 2,
+    "t": "The tour",
+    "text": "Make a tour from a corner, numbering the squares. Use Warnsdorff's clue when stuck."
+   },
+   {
+    "day": 3,
+    "t": "Other boards",
+    "text": "Try 4 by 4, then 6 by 6, and write down what you found."
+   }
+  ]
+ },
+ {
+  "id": "pawnwar",
+  "name": "A pawn battle you write the rules for",
+  "level": 3,
+  "idea": "A game is a set of rules. If you write the rules yourself you find out what makes a game fair, and what makes it dull.",
+  "need": "a 5 by 5 paper board, 10 paper markers or coins (5 of one kind and 5 of another), a pencil, a notebook, a friend",
+  "about": "You will play a game that uses only pawns on a small board. You write the rules, play it, find what is unfair, and change one rule. Three days. The easy way is to use the starting rules given here and to play three games. The harder way is to write all the rules from nothing, play six games, and keep a record of who won and why.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M10 4h55v55h-55Z"
+    ],
+    [
+     "soft",
+     "M10 48h11v11h-11ZM10 26h11v11h-11ZM10 4h11v11h-11ZM21 37h11v11h-11ZM21 15h11v11h-11ZM32 48h11v11h-11ZM32 26h11v11h-11ZM32 4h11v11h-11ZM43 37h11v11h-11ZM43 15h11v11h-11ZM54 48h11v11h-11ZM54 26h11v11h-11ZM54 4h11v11h-11Z"
+    ],
+    [
+     "fill",
+     "M12.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M23.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M34.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M45.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M56.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 "
+    ],
+    [
+     "fill",
+     "M12.5 10a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M23.5 10a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M34.5 10a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M45.5 10a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 M56.5 10a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0 "
+    ]
+   ],
+   "text": [
+    [
+     100,
+     40,
+     "pawns only"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw the 5 by 5 board and put the markers out. Put five markers of one kind along the bottom row and five of the other along the top row. The three rows between are empty. Each marker is a pawn.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 4h55v55h-55Z"
+      ],
+      [
+       "soft",
+       "M10 48h11v11h-11ZM10 26h11v11h-11ZM10 4h11v11h-11ZM21 37h11v11h-11ZM21 15h11v11h-11ZM32 48h11v11h-11ZM32 26h11v11h-11ZM32 4h11v11h-11ZM43 37h11v11h-11ZM43 15h11v11h-11ZM54 48h11v11h-11ZM54 26h11v11h-11ZM54 4h11v11h-11Z"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       78,
+       "5 pawns each, 3 rows empty"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the rules in four lines. Move: a pawn goes one square forward. Capture: it takes a pawn that is one square forward and diagonal, and takes its place. Win: reach the far row, or leave the other player with no moves. Turns: you decide who starts. Write them in your own words in the notebook. The rules for a pawn in chess are a bit different, with a two-step first move, so say if you want it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 8h140v60h-140Z"
+      ],
+      [
+       "thin",
+       "M40 22H160M40 34H160M40 46H160M40 58H140"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "move, capture, win, turns"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play three games and write down who started and who won. Say aloud what you are thinking: 'If I move here, they can take me. If I wait, they must come forward.' What is the best moment to wait?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 4h55v55h-55Z"
+      ],
+      [
+       "soft",
+       "M10 48h11v11h-11ZM10 26h11v11h-11ZM10 4h11v11h-11ZM21 37h11v11h-11ZM21 15h11v11h-11ZM32 48h11v11h-11ZM32 26h11v11h-11ZM32 4h11v11h-11ZM43 37h11v11h-11ZM43 15h11v11h-11ZM54 48h11v11h-11ZM54 26h11v11h-11ZM54 4h11v11h-11Z"
+      ],
+      [
+       "fill",
+       "M35.5 31a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "fill",
+       "M24.5 20a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       78,
+       "to move or to wait?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find what is unfair. Did the player who moved first win most games? A computer search of these exact rules, with the pawns on the bottom and top rows, shows that the player who moves first can always win with perfect play. So the rules have a built-in advantage. Think of a change that fixes it: a different starting row, a rule that the second player may move two squares first, a bigger board.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 12h60v50h-60Z"
+      ],
+      [
+       "paper",
+       "M110 12h60v50h-60Z"
+      ],
+      [
+       "thin",
+       "M95 38H105"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       72,
+       "who started"
+      ],
+      [
+       140,
+       72,
+       "who won"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Change one rule only, play three more games, and compare the record. Write the changed rule at the top of a new page and the results below. Did the change make it fairer? Name your game.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 10h80v52h-80Z"
+      ],
+      [
+       "thin",
+       "M70 24H130M70 36H130M70 48H110"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "your game, your rules"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Counting and being fair",
+    "text": "A game is fair if neither player has a built-in advantage. The way to test it is to play many games with the roles swapped, and count. If one side wins nearly every time, the rules help that side. A few games prove nothing, because luck of a clever move can fool you; many games show a pattern.",
+    "unit": "math.data.sorting-and-tallies",
+    "worked": [
+     {
+      "t": "Ten games, the first player wins 8",
+      "eq": "8 out of 10"
+     },
+     {
+      "t": "As a fraction",
+      "eq": "8 ÷ 10 = 4 out of 5"
+     },
+     {
+      "t": "Fair would be about",
+      "eq": "5 out of 10"
+     }
+    ],
+    "ask": [
+     {
+      "q": "The first player wins 7 of 10 games. Is that very unfair?",
+      "a": "It leans that way, but ten games is few. Play more.",
+      "hint": "Compare with 5 out of 10."
+     },
+     {
+      "q": "In 20 games the first player wins 18. What fraction is that?",
+      "a": "18 out of 20, which is 9 out of 10.",
+      "hint": "Divide both by 2."
+     }
+    ]
+   },
+   {
+    "kind": "science",
+    "t": "A game that learns, and a tiny pawn game",
+    "text": "A small game called hexapawn, with three pawns each on a board of 3 by 3, was described by the writer Martin Gardner in 1962. A computer search shows the second player can always win it. Gardner showed that you can build a machine from matchboxes that learns to play it: each box holds beads for the moves, and the beads for moves that lost are taken out. After a few games it plays well. It is a small picture of how machines can learn from losing.",
+    "unit": "math.logic.puzzles"
+   },
+   {
+    "kind": "people",
+    "who": "Judit Polgár",
+    "t": "A girl who beat the men's champions",
+    "when": "born 1976",
+    "text": "Judit Polgár, from Budapest, learned chess with her two sisters, taught by their father László, who believed that children could learn any subject early. In 1991, at 15 years and 4 months, she became a grandmaster, then the youngest ever. She reached number 8 in the world rankings and was the only woman in the top ten of the world.",
+    "credit": "A woman who beat the world's best men in a game that had mostly kept women out of its top tournaments."
+   }
+  ],
+  "try_next": "Make the game for three players, or on a board 7 squares wide, or let pawns also step sideways. Which rule changes make a better game, and which one breaks it?",
+  "after": "You wrote rules and tested them. Think about this. Which rule that you chose do you think matters most to who wins, and how could you prove it?",
+  "topics": [
+   "math.logic",
+   "math.probability",
+   "math.patterns",
+   "math.data"
+  ],
+  "words": [
+   "puzzle",
+   "game",
+   "fair",
+   "likely",
+   "logic",
+   "count"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Set up and rules",
+    "text": "Draw the board and write the four rules in your own words."
+   },
+   {
+    "day": 2,
+    "t": "Play and record",
+    "text": "Play three games and write down who started and who won."
+   },
+   {
+    "day": 3,
+    "t": "Change a rule",
+    "text": "Change one rule, play again and say whether the game became fairer."
+   }
+  ]
+ },
+ {
+  "id": "chessnotation",
+  "name": "Name every square and write a game down",
+  "level": 4,
+  "idea": "If every square has its own name, like a place on a map, you can write a game on paper and play it again later, or show it to someone far away.",
+  "need": "an 8 by 8 board (the paper one or any board), the pieces, a pencil, a notebook, ruled paper, a friend",
+  "about": "You will give every square a name from a letter and a number, play the 'find the square' game, write down the moves of a game, and replay a game from a written list. Three days. The easy way is to name squares and write a game of ten moves. The harder way is to record a whole game with both sides and replay a partner's written game without seeing the first game. Look at the Maps stream for another place where a grid gives names to places.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M60 4h64v64h-64Z"
+    ],
+    [
+     "soft",
+     "M60 60h8v8h-8ZM60 44h8v8h-8ZM60 28h8v8h-8ZM60 12h8v8h-8ZM68 52h8v8h-8ZM68 36h8v8h-8ZM68 20h8v8h-8ZM68 4h8v8h-8ZM76 60h8v8h-8ZM76 44h8v8h-8ZM76 28h8v8h-8ZM76 12h8v8h-8ZM84 52h8v8h-8ZM84 36h8v8h-8ZM84 20h8v8h-8ZM84 4h8v8h-8ZM92 60h8v8h-8ZM92 44h8v8h-8ZM92 28h8v8h-8ZM92 12h8v8h-8ZM100 52h8v8h-8ZM100 36h8v8h-8ZM100 20h8v8h-8ZM100 4h8v8h-8ZM108 60h8v8h-8ZM108 44h8v8h-8ZM108 28h8v8h-8ZM108 12h8v8h-8ZM116 52h8v8h-8ZM116 36h8v8h-8ZM116 20h8v8h-8ZM116 4h8v8h-8Z"
+    ],
+    [
+     "thin",
+     "M60 4V68"
+    ]
+   ],
+   "text": [
+    [
+     92,
+     78,
+     "a1 to h8"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Name the columns and rows. Write the letters a to h along the bottom, left to right, and the numbers 1 to 8 up the side, with 1 nearest the player with the light pieces. A square is named by its letter first and its number second: a1 is bottom left, h8 is top right, e4 is in the middle. It works just like a map reference, with a column and a row.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 4h64v64h-64Z"
+      ],
+      [
+       "soft",
+       "M60 60h8v8h-8ZM60 44h8v8h-8ZM60 28h8v8h-8ZM60 12h8v8h-8ZM68 52h8v8h-8ZM68 36h8v8h-8ZM68 20h8v8h-8ZM68 4h8v8h-8ZM76 60h8v8h-8ZM76 44h8v8h-8ZM76 28h8v8h-8ZM76 12h8v8h-8ZM84 52h8v8h-8ZM84 36h8v8h-8ZM84 20h8v8h-8ZM84 4h8v8h-8ZM92 60h8v8h-8ZM92 44h8v8h-8ZM92 28h8v8h-8ZM92 12h8v8h-8ZM100 52h8v8h-8ZM100 36h8v8h-8ZM100 20h8v8h-8ZM100 4h8v8h-8ZM108 60h8v8h-8ZM108 44h8v8h-8ZM108 28h8v8h-8ZM108 12h8v8h-8ZM116 52h8v8h-8ZM116 36h8v8h-8ZM116 20h8v8h-8ZM116 4h8v8h-8Z"
+      ]
+     ],
+     "text": [
+      [
+       64.0,
+       74,
+       "a"
+      ],
+      [
+       72.0,
+       74,
+       "b"
+      ],
+      [
+       80.0,
+       74,
+       "c"
+      ],
+      [
+       88.0,
+       74,
+       "d"
+      ],
+      [
+       96.0,
+       74,
+       "e"
+      ],
+      [
+       104.0,
+       74,
+       "f"
+      ],
+      [
+       112.0,
+       74,
+       "g"
+      ],
+      [
+       120.0,
+       74,
+       "h"
+      ],
+      [
+       56,
+       65.5,
+       "1"
+      ],
+      [
+       56,
+       57.5,
+       "2"
+      ],
+      [
+       56,
+       49.5,
+       "3"
+      ],
+      [
+       56,
+       41.5,
+       "4"
+      ],
+      [
+       56,
+       33.5,
+       "5"
+      ],
+      [
+       56,
+       25.5,
+       "6"
+      ],
+      [
+       56,
+       17.5,
+       "7"
+      ],
+      [
+       56,
+       9.5,
+       "8"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play find the square. One person says a name, such as 'c6', and the other puts a bead on it. Swap. Then say a name, and the other says its colour. Learn a trick: add the letter's place in the alphabet (a is 1, b is 2) to the number. If the total is even, the square is dark.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 4h64v64h-64Z"
+      ],
+      [
+       "soft",
+       "M60 60h8v8h-8ZM60 44h8v8h-8ZM60 28h8v8h-8ZM60 12h8v8h-8ZM68 52h8v8h-8ZM68 36h8v8h-8ZM68 20h8v8h-8ZM68 4h8v8h-8ZM76 60h8v8h-8ZM76 44h8v8h-8ZM76 28h8v8h-8ZM76 12h8v8h-8ZM84 52h8v8h-8ZM84 36h8v8h-8ZM84 20h8v8h-8ZM84 4h8v8h-8ZM92 60h8v8h-8ZM92 44h8v8h-8ZM92 28h8v8h-8ZM92 12h8v8h-8ZM100 52h8v8h-8ZM100 36h8v8h-8ZM100 20h8v8h-8ZM100 4h8v8h-8ZM108 60h8v8h-8ZM108 44h8v8h-8ZM108 28h8v8h-8ZM108 12h8v8h-8ZM116 52h8v8h-8ZM116 36h8v8h-8ZM116 20h8v8h-8ZM116 4h8v8h-8Z"
+      ],
+      [
+       "fill",
+       "M81.5 20a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ]
+     ],
+     "text": [
+      [
+       92,
+       78,
+       "c6 is the 3rd column, 6th row"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write down moves. Each move is the piece, then the square it goes to. Pawns have no letter. For the first move, write e4: a pawn goes to e4. Use N for a knight, B for a bishop, R for a rook, Q for a queen and K for a king. Write each move in two columns, one column for each side. For instance, 1. e4 e5 means that the first side moved to e4 and then the second side moved to e5.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 8h140v60h-140Z"
+      ],
+      [
+       "thin",
+       "M100 8V68M30 20H170"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       17,
+       "light"
+      ],
+      [
+       135,
+       17,
+       "dark"
+      ],
+      [
+       100,
+       78,
+       "1. e4 e5"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Replay a game from a list. This game starts like many real games: 1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5. Set up the pieces and play each move, one at a time. Do both sides' third moves end up in the same place? Now play your own ten moves and write each one as you go.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1. e4 e5",
+      "2. Nf3 Nc6",
+      "3. Bc4 Bc5"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Swap a written game. Write ten moves of a game on a slip of paper. Give it to a partner, who plays it on a board and tells you where each piece stands at the end. If you wrote it clearly, they match. If not, find the square where it went wrong. You can also write your knight's tour from the Knight's Tour project as a list of squares and read it back.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 12h50v50h-50Z"
+      ],
+      [
+       "paper",
+       "M130 12h50v50h-50Z"
+      ],
+      [
+       "cut",
+       "M76 38L124 38M120.9 36.3L124 38L120.9 39.7"
+      ]
+     ],
+     "text": [
+      [
+       45,
+       72,
+       "slip"
+      ],
+      [
+       155,
+       72,
+       "replay"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "A grid gives every place a name",
+    "text": "Using a letter and a number is the same idea as coordinates on a graph or a map. One number or letter names a column, another names a row, and the pair names exactly one place. Two names are enough to point to any of the 64 squares.",
+    "unit": "math.position.position-words",
+    "worked": [
+     {
+      "t": "Columns a to h",
+      "eq": "8 columns"
+     },
+     {
+      "t": "Rows 1 to 8",
+      "eq": "8 rows"
+     },
+     {
+      "t": "Names",
+      "eq": "8 × 8 = 64"
+     }
+    ],
+    "ask": [
+     {
+      "q": "What colour is d4, if a1 is dark?",
+      "a": "Dark. d is 4, 4 + 4 = 8, even.",
+      "hint": "Add the letter's place and the number."
+     },
+     {
+      "q": "A knight is on b1. Name one square it can hop to.",
+      "a": "a3, c3 or d2.",
+      "hint": "Two up and one across."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Learning to write a game down",
+    "text": "Early chess books wrote moves in full words. The modern way of naming squares with letters and numbers was used by Philip Stamma in a book in 1737, and became common later. Players who wrote their games down could study them years later, and teach people far away."
+   },
+   {
+    "kind": "people",
+    "who": "Vishwanathan Anand, Koneru Humpy, R. Vaishali, R. Praggnanandhaa and Tania Sachdev",
+    "t": "Players who wrote and studied games",
+    "text": "Vishwanathan Anand, born in 1969, was taught by his mother, Susheela, and became India's first grandmaster in 1988. Koneru Humpy became a grandmaster in 2002, at the age of 15. R. Vaishali and her brother R. Praggnanandhaa are the first sister and brother who are both grandmasters. Tania Sachdev became a woman grandmaster and an international master, and also explains games as a commentator. All of them write and review their games in notation, the way you did.",
+    "credit": "Players who grew up in India, three of them women, who trained with study and families that helped them."
+   }
+  ],
+  "try_next": "Write the moves of a game on your 5 by 5 pawn board, naming squares from a to e and 1 to 5. Ask someone to replay it and say who won.",
+  "after": "You named the squares and recorded a game. Think about this. Why does the name of a square include both a letter and a number, and what if it only had one?",
+  "topics": [
+   "math.position",
+   "math.logic",
+   "sci.planet-earth",
+   "math.patterns"
+  ],
+  "words": [
+   "position",
+   "map",
+   "grid",
+   "puzzle",
+   "direction"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Name the squares",
+    "text": "Label the board and play find the square."
+   },
+   {
+    "day": 2,
+    "t": "Write a game",
+    "text": "Write the moves of a ten move game in two columns."
+   },
+   {
+    "day": 3,
+    "t": "Replay",
+    "text": "Swap written games with a partner and replay them."
+   }
+  ]
+ },
+ {
+  "id": "ownpiece",
+  "name": "Design your own chess piece",
+  "level": 5,
+  "idea": "Each piece is a rule about where it can go. If you can state the rule exactly, you can test whether a new piece makes the game better or worse.",
+  "need": "the paper board and pieces, a pencil, card, scissors, a notebook, a friend to play-test with",
+  "about": "You will invent one new piece with a move rule, draw it, count where it can go from different squares, and play four test games with a friend. Then you decide whether the piece is fair, too strong or too weak, and change it. Three days. The easy way is to make a piece that moves like an old piece with one change. The harder way is to count its reach from every square and to compare with the knight and the rook.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M70 4h55v55h-55Z"
+    ],
+    [
+     "soft",
+     "M70 48h11v11h-11ZM70 26h11v11h-11ZM70 4h11v11h-11ZM81 37h11v11h-11ZM81 15h11v11h-11ZM92 48h11v11h-11ZM92 26h11v11h-11ZM92 4h11v11h-11ZM103 37h11v11h-11ZM103 15h11v11h-11ZM114 48h11v11h-11ZM114 26h11v11h-11ZM114 4h11v11h-11Z"
+    ],
+    [
+     "fill",
+     "M95 31a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "cut",
+     "M98 31L98 9M98 31L98 53M98 31L76 31M98 31L120 31"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     78,
+     "a new piece"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Write the rule in one sentence. Examples: 'It moves up to two squares in any direction.' 'It hops three squares in a straight line over anything in the way.' 'It moves like a knight but may also step one square sideways.' Give it a name and a picture, and say whether it can take pieces by the same move.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h140v52h-140Z"
+      ],
+      [
+       "thin",
+       "M40 26H160M40 40H150"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "a name, a rule, a picture"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw its moves. On an empty board put the piece on a square and mark where it can go with beads. Do it from the corner, from the edge and from the middle. Count the squares each time and write the three numbers. A knight can reach 2 from a corner and 8 from the middle. A rook always reaches 14 squares on an empty board.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 4h55v55h-55Z"
+      ],
+      [
+       "soft",
+       "M10 48h11v11h-11ZM10 26h11v11h-11ZM10 4h11v11h-11ZM21 37h11v11h-11ZM21 15h11v11h-11ZM32 48h11v11h-11ZM32 26h11v11h-11ZM32 4h11v11h-11ZM43 37h11v11h-11ZM43 15h11v11h-11ZM54 48h11v11h-11ZM54 26h11v11h-11ZM54 4h11v11h-11Z"
+      ],
+      [
+       "fill",
+       "M35.5 31a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"
+      ],
+      [
+       "cut",
+       "M38 31L38 9M38 31L38 53M38 31L16 31M38 31L60 31"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       78,
+       "mark every square"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut out the piece in card, two of them, one for each player. Place them on a board with the usual army, or on the paper 5 by 5 board with pawns. Decide how many each side gets and where they start.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 14h24v40h-24Z"
+      ],
+      [
+       "paper",
+       "M136 14h24v40h-24Z"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       66,
+       "yours"
+      ],
+      [
+       148,
+       66,
+       "theirs"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play four test games, swapping sides. Keep a record: who won, and what the new piece did. A piece is too strong if the side that has it nearly always wins, too weak if it is never used, and well made if either side may want it. Count how many times it captured and how many times it was captured.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 10h140v56h-140Z"
+      ],
+      [
+       "thin",
+       "M30 26H170M80 10V66M130 10V66"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       20,
+       "game"
+      ],
+      [
+       105,
+       20,
+       "winner"
+      ],
+      [
+       150,
+       20,
+       "what it did"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fix it. Change one thing about the piece and play again: make it reach fewer squares, or make it unable to jump. Ask a partner to name the piece's best use. When the piece seems fair, write a card for it: its name, its move drawn, and one sentence about when it is good.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M50 10h100v56h-100Z"
+      ],
+      [
+       "thin",
+       "M60 24H140M60 36H140M60 48H120"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "the piece's card"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "Counting a piece's reach",
+    "text": "The reach of a piece is the number of squares it can go to from where it stands. On an empty 8 by 8 board a rook has 14 from any square, a knight has from 2 in the corner to 8 in the middle, and a bishop has from 7 to 13. A piece whose reach is large everywhere is strong. A piece whose reach is small in the corners can be trapped there.",
+    "unit": "math.logic.puzzles",
+    "worked": [
+     {
+      "t": "Knight, corner",
+      "eq": "2"
+     },
+     {
+      "t": "Knight, middle",
+      "eq": "8"
+     },
+     {
+      "t": "Rook, anywhere",
+      "eq": "7 + 7 = 14"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A piece moves one square in any direction. How many squares can it reach from the middle of the board?",
+      "a": "8.",
+      "hint": "The squares all round it."
+     },
+     {
+      "q": "The same piece, from a corner?",
+      "a": "3.",
+      "hint": "Two along the sides and one on the diagonal."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "The game has always changed",
+    "text": "Chess pieces have been redesigned many times. The old counsellor and elephant were weak and were replaced by the strong queen and bishop about 1475. Other kinds of chess use different pieces. In chaturanga, the Indian game that came first, the elephant jumped two squares on the diagonal. In the 1900s, people invented boards of 10 by 8 and new pieces, to see if a game could be better. Some of them have never become common, which also tells you something."
+   },
+   {
+    "kind": "people",
+    "who": "Mir Sultan Khan",
+    "t": "A player who learned a changed game",
+    "when": "1903 or 1905 to 1966",
+    "text": "Mir Sultan Khan grew up with the Indian rules of chess, which differed from the ones used in Europe. When he reached England in 1929, he had to learn the new rules and win with them. He won the British championship in 1929, 1932 and 1933. FIDE gave him the honorary grandmaster title in 2024.",
+    "credit": "A player who crossed from one set of rules to another and won."
+   }
+  ],
+  "try_next": "Give your piece a weakness on purpose, such as 'it can only take a piece it did not move beside the turn before'. Does a weakness make it better to play against?",
+  "after": "You made a piece and tested it. Here is a question. If a piece were exactly as strong as the queen but could only move on one colour, would you want it, and why?",
+  "topics": [
+   "math.logic",
+   "math.patterns",
+   "math.probability",
+   "math.shapes-2d"
+  ],
+  "words": [
+   "puzzle",
+   "game",
+   "fair",
+   "pattern",
+   "logic",
+   "count"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Invent the piece",
+    "text": "Write the rule, draw the moves and count the squares from three places."
+   },
+   {
+    "day": 2,
+    "t": "Test it",
+    "text": "Play four test games swapping sides and keep a record."
+   },
+   {
+    "day": 3,
+    "t": "Fix it",
+    "text": "Change one thing, retest and write the piece's card."
+   }
+  ]
+ }
+]
