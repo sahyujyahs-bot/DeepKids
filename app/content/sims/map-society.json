@@ -1,0 +1,100 @@
+{
+  "sci.me-and-others.me-and-others": [
+    {
+      "id": "other-chair",
+      "title": "The other chair",
+      "why": "Sit in each of four chairs and see how the same table gives four different, equally true pictures."
+    }
+  ],
+  "sci.what-is-real.perception-and-reality": [
+    {
+      "id": "shadow-screen",
+      "title": "The shadow screen",
+      "why": "A ball, a tumbler and a plate throw the same round shadow; turn the thing or light a second lamp to find out more."
+    }
+  ],
+  "sci.basic-needs.my-house": [
+    {
+      "id": "sun-patch",
+      "title": "The Sun patch",
+      "why": "Slide through a day and watch the bright patch from an east window move across the floor, because light travels straight."
+    }
+  ],
+  "sci.community.getting-around": [
+    {
+      "id": "stopping-distance",
+      "title": "Room to stop",
+      "why": "Change the speed and the road and see how much room a bus needs between seeing red and standing still."
+    }
+  ],
+  "sci.community.caring-for-others": [
+    {
+      "id": "wheelchair-ramp",
+      "title": "A ramp at the step",
+      "why": "Make the ramp longer and watch the push shrink; wet the ramp and see when the wheels lose their grip."
+    }
+  ],
+  "sci.community.festivals": [
+    {
+      "id": "moon-months",
+      "title": "Twelve Moon-months in one Sun-year",
+      "why": "Lay twelve Moon-months round a year, run the years, and see why Eid travels through the seasons, Diwali moves a little and Pongal stays put."
+    }
+  ],
+  "sci.community.phones-and-internet": [
+    {
+      "id": "message-journey",
+      "title": "A message's journey",
+      "why": "Follow one message from a phone to a tower, through glass cables under the ground and the sea, to a friend far away."
+    }
+  ],
+  "sci.mind.brain-habits": [
+    {
+      "id": "habit-moves-in",
+      "title": "A habit moves in",
+      "why": "Repeat an action and watch the work move from the planning front of the brain to the deep parts that run routines."
+    }
+  ],
+  "sci.mind.brains-and-computers": [
+    {
+      "id": "mango-machine",
+      "title": "The Mango Machine",
+      "why": "Set the beans by hand or nudge them after each mistake, and watch a sum with a threshold learn to sort ripe mangoes."
+    }
+  ],
+  "sci.mind.brains-that-struggle": [
+    {
+      "id": "lost-links",
+      "title": "Lost links",
+      "why": "Take links out of a small network one by one and see how many can go before a message can no longer cross."
+    }
+  ],
+  "sci.community.transport-and-communication": [
+    {
+      "id": "seen-in-the-dark",
+      "title": "Seen in the dark",
+      "why": "Be the driver at night: move three walkers further off and see who the headlight still shows."
+    }
+  ],
+  "sci.mind.thinking-and-memory": [
+    {
+      "id": "memory-walk",
+      "title": "A memory walk",
+      "why": "Leave six things at six places in a home, hide them, then walk the route and try to recall each one."
+    }
+  ],
+  "sci.india.unity-in-diversity": [
+    {
+      "id": "plate-passport",
+      "title": "The passport of a plate",
+      "why": "Turn the globe and slide through time to see where the plants of a plate of sambar and rice were first grown, and when they reached India."
+    }
+  ],
+  "sci.mind.sense-of-self": [
+    {
+      "id": "gate-not-wall",
+      "title": "A gate, not a wall",
+      "why": "Give a cell a sealed wall, a membrane with gates, or no edge at all, and see which one keeps an inside that is different from the outside."
+    }
+  ]
+}
