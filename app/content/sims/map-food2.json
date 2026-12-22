@@ -1,0 +1,41 @@
+{
+  "sci.food.nutrients": [
+    {"id": "burn-a-groundnut", "title": "Burn a groundnut: how much heat is in food?", "why": "Burn half a gram of groundnut, dry coconut or murmura under a tumbler of water and see how much heat reaches the water and how much is lost to the air."},
+    {"id": "splitting-milk", "title": "Splitting milk into curds and whey", "why": "Add lemon juice and heat to milk and watch the protein specks gather into curds that hold the fat, then strain them into paneer."}
+  ],
+  "sci.food.balanced-diet": [
+    {"id": "chapati-to-cell", "title": "From a bite of food to one of your cells", "why": "Follow a bite of chapati or dal as it is cut into tiny blocks, passes into the blood and is used inside one cell."}
+  ],
+  "sci.food.food-safety": [
+    {"id": "big-hot-pot", "title": "Why a big pot of food stays hot in the middle", "why": "Compare a deep pot and a shallow tray of hot food hour by hour, and see why food for many people is cooled in shallow trays."},
+    {"id": "salt-pulls-water", "title": "Salt outside, water leaves the cell", "why": "Add salt around a cucumber cell or a microbe and watch water leave through the thin skin, which is how pickle keeps."}
+  ],
+  "sci.food.food-for-all-ages": [
+    {"id": "two-pipes-one-throat", "title": "Two pipes in one throat", "why": "Slide through a swallow and see the flap close the windpipe, then see what happens when someone laughs with food in the mouth."}
+  ],
+  "sci.body.energy-from-food": [
+    {"id": "cell-break-build", "title": "Inside a cell: breaking food down, building you up", "why": "Feed a cell sugar with and without oxygen and see how much ATP reaches the builder, and where the body's heat comes from."}
+  ],
+  "sci.body.kidneys-and-waste": [
+    {"id": "kidney-filter", "title": "The kidney: filter first, then take back", "why": "Change the size of the filter's holes and how much the tube takes back, and see what ends up in the urine."},
+    {"id": "salt-pulls-water", "title": "Salt outside, water leaves the cell", "why": "Change the salt around a cell and watch water leave or enter through the thin skin, which is why sea water cannot quench thirst."}
+  ],
+  "sci.body.messages-in-the-body": [
+    {"id": "gland-map", "title": "The glands that send messages in the blood", "why": "Find each hormone gland in the body at its real size, tap it and read which message it sends."}
+  ],
+  "sci.body.keeping-balance": [
+    {"id": "body-thermostat", "title": "Hot day, cold day: the loop that keeps you warm inside", "why": "Change the air from cold to hot and from dry to sticky and watch the body notice, decide and act with sweat, shivering and goosebumps."}
+  ],
+  "sci.body.teeth": [
+    {"id": "milk-to-adult-teeth", "title": "Two sets of teeth", "why": "Slide from age 3 to 14 and watch adult teeth grow inside the jaw, the milk teeth lose their roots and fall, and the molars come in behind."}
+  ],
+  "sci.health.sleep": [
+    {"id": "one-night-of-sleep", "title": "One night of sleep, round and round", "why": "Slide through the hours of a night and see light sleep, deep sleep and dreaming sleep take turns, with the brain waves of each."}
+  ],
+  "sci.health.exercise-and-rest": [
+    {"id": "arm-muscle-pair", "title": "Two muscles that take turns: bend and straighten", "why": "Bend and straighten an elbow and see the biceps and triceps take turns to pull, because a muscle can only pull."}
+  ],
+  "sci.health.hygiene": [
+    {"id": "soap-lifts-oil", "title": "How soap lifts oily dirt off your skin", "why": "Add soap molecules to an oily speck with germs on it, then rub and rinse, and see why water alone leaves the dirt behind."}
+  ]
+}
