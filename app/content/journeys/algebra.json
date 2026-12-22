@@ -1,0 +1,3103 @@
+{
+ "id": "algebra",
+ "name": "Algebra",
+ "for": [
+  "Algebra"
+ ],
+ "match": [
+  "algebra",
+  "equation",
+  "equations",
+  "variable",
+  "unknown",
+  "formula",
+  "balance",
+  "graph",
+  "graphs",
+  "pattern",
+  "function",
+  "puzzle"
+ ],
+ "about": "Algebra is the art of finding a hidden number by being fair to both sides of a balance, and of saying a pattern in words and then in letters. Over twelve sessions your child works with a real balance, number machines, growing patterns, graphs, doubling and curves, meets Indian mathematicians such as Aryabhata, Brahmagupta and Bhaskara and women who made and make algebra, and ends by making a puzzle page for a friend.",
+ "sessions": [
+  {
+   "id": "balance",
+   "n": 1,
+   "title": "The hidden coins and the level balance",
+   "question": "How can I find a number I cannot see?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a see-saw in a park, or at the old two-pan scale (tarazu) a shopkeeper still uses in some markets. When both sides are level, both sides weigh the same. Now imagine a closed bag on one pan, and you are not allowed to open it. Can you still find out what is inside? Algebra begins exactly here: with something hidden, and a way to find it without peeking.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "dark",
+        "M15 22L105 22"
+       ],
+       [
+        "fill",
+        "M60 22L52 52L68 52Z"
+       ],
+       [
+        "thin",
+        "M45 52L75 52"
+       ],
+       [
+        "thin",
+        "M15 22L8 40M15 22L24 40M8 40L24 40"
+       ],
+       [
+        "thin",
+        "M105 22L90 40M105 22L120 40M90 40L120 40"
+       ],
+       [
+        "fill",
+        "M8 28h9v12h-9Z"
+       ],
+       [
+        "dark",
+        "M17.5 37.5A2.5 2.5 0 1 0 22.5 37.5A2.5 2.5 0 1 0 17.5 37.5Z"
+       ],
+       [
+        "dark",
+        "M91.5 37.5A2.5 2.5 0 1 0 96.5 37.5A2.5 2.5 0 1 0 91.5 37.5ZM97.5 37.5A2.5 2.5 0 1 0 102.5 37.5A2.5 2.5 0 1 0 97.5 37.5ZM103.5 37.5A2.5 2.5 0 1 0 108.5 37.5A2.5 2.5 0 1 0 103.5 37.5ZM109.5 37.5A2.5 2.5 0 1 0 114.5 37.5A2.5 2.5 0 1 0 109.5 37.5ZM115.5 37.5A2.5 2.5 0 1 0 120.5 37.5A2.5 2.5 0 1 0 115.5 37.5Z"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        12,
+        "?"
+       ],
+       [
+        60,
+        62,
+        "level"
+       ],
+       [
+        105,
+        12,
+        "5 coins"
+       ],
+       [
+        16,
+        50,
+        "bag + 1"
+       ]
+      ],
+      "caption": "A balance with a closed bag marked with a question mark and one coin on the left pan, and five coins on the right pan. The beam is level."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A ruler balance with a hidden number",
+     "need": "A ruler or any straight stick, a round pencil, two small paper cups or bowls, tape, about 20 coins that are all the same (all one-rupee coins), a spare paper cup with a paper lid, and a partner.",
+     "steps": [
+      {
+       "t": "Lay the pencil flat on a table. Tape a cup near each end of the ruler. Rest the middle of the ruler on the pencil and shift it a little until it sits level when both cups are empty."
+      },
+      {
+       "t": "Your partner turns away and secretly puts some coins (from 1 to 8) into the spare cup, then puts the paper lid on. Now the cup is a closed bag. Put it in the LEFT cup."
+      },
+      {
+       "t": "Add coins to the RIGHT cup, one at a time, until the ruler sits level. Count the coins on the right. Write this number down. This is round 1. (Check by lifting the lid after.)"
+      },
+      {
+       "t": "Round 2: your partner hides a new number of coins and you put the closed cup on the left again. This time also put 3 loose coins in the left cup, next to it. Add coins to the right until it is level. Write down how many are on the right."
+      },
+      {
+       "t": "Now do some thinking, not more weighing. Take away 3 coins from the left and the SAME 3 coins from the right. Is it still level? How many are left on the right? That is the hidden number. Lift the lid to check."
+      }
+     ],
+     "record": [
+      {
+       "k": "b1",
+       "label": "Round 1: coins on the right when level",
+       "unit": "coins"
+      },
+      {
+       "k": "b2",
+       "label": "Round 2: coins on the right when level (with 3 loose coins on the left)",
+       "unit": "coins"
+      },
+      {
+       "k": "b3",
+       "label": "Round 2: coins hidden in the closed cup",
+       "unit": "coins"
+      }
+     ],
+     "safety": "Nothing here is sharp or hot. Keep the cups from tipping onto the floor and sit at a table."
+    },
+    {
+     "type": "predict",
+     "q": "A closed bag and 3 loose coins sit on the left pan. Nine coins sit on the right pan. The pans are level. How many coins are in the bag?",
+     "options": [
+      "3",
+      "6",
+      "12"
+     ],
+     "answer": 1,
+     "why": "Six. Take the 3 loose coins off the left, and take 3 coins off the right as well, so it stays level. Now the bag alone is level with 6 coins. If you said 12, you added the two numbers together; but the 3 and the 9 are on opposite sides, so the 3 has to be taken away, not added.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "dark",
+        "M15 22L105 22"
+       ],
+       [
+        "fill",
+        "M60 22L52 52L68 52Z"
+       ],
+       [
+        "thin",
+        "M45 52L75 52"
+       ],
+       [
+        "thin",
+        "M15 22L8 40M15 22L24 40M8 40L24 40"
+       ],
+       [
+        "thin",
+        "M105 22L90 40M105 22L120 40M90 40L120 40"
+       ],
+       [
+        "fill",
+        "M8 28h9v12h-9Z"
+       ],
+       [
+        "dark",
+        "M17.5 37.5A2.5 2.5 0 1 0 22.5 37.5A2.5 2.5 0 1 0 17.5 37.5Z"
+       ],
+       [
+        "dark",
+        "M91.5 37.5A2.5 2.5 0 1 0 96.5 37.5A2.5 2.5 0 1 0 91.5 37.5ZM97.5 37.5A2.5 2.5 0 1 0 102.5 37.5A2.5 2.5 0 1 0 97.5 37.5ZM103.5 37.5A2.5 2.5 0 1 0 108.5 37.5A2.5 2.5 0 1 0 103.5 37.5ZM109.5 37.5A2.5 2.5 0 1 0 114.5 37.5A2.5 2.5 0 1 0 109.5 37.5ZM115.5 37.5A2.5 2.5 0 1 0 120.5 37.5A2.5 2.5 0 1 0 115.5 37.5Z"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        12,
+        "?"
+       ],
+       [
+        16,
+        52,
+        "bag + 3"
+       ],
+       [
+        105,
+        12,
+        "9 coins"
+       ]
+      ],
+      "caption": "A level balance with a closed bag and a few loose coins on the left and nine coins on the right."
+     }
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Coins taken off each side",
+      "min": 0,
+      "max": 3,
+      "start": 0,
+      "unit": "coins",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "Left: the bag and 3 coins. Right: 9 coins. Level."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Take 1 coin off each side. Left: the bag and 2 coins. Right: 8 coins. Still level."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Take 2 coins off each side. Left: the bag and 1 coin. Right: 7 coins. Still level."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Take 3 coins off each side. Left: the bag alone. Right: 6 coins. Still level, so the bag holds 6 coins."
+       }
+      ]
+     },
+     "wish": "Two-pan scales with a bag marked x. Buttons let the child add or remove the same coins from both sides; the beam stays level if both sides change the same way and tips if only one side changes. A button 'open the bag' at the end.",
+     "do": "Slide from 0 to 3 and watch the left and right sides.",
+     "see": "Each time we take the same number from both sides, the scale stays level, so the two sides are still equal. After 3 steps the bag stands alone, and its weight is written right there on the other side."
+    },
+    {
+     "type": "know",
+     "title": "Equal means balanced",
+     "text": "The sign = means 'the same as': what is on the left weighs the same as what is on the right. It does not mean 'now write the answer'. A pair of pans at rest is the best picture of it.\n\nThe one big rule of the balance: whatever you do to one side, do to the other. Take 3 off both sides, add 5 to both sides, double both sides, halve both sides. The scale stays level. That one rule is how every equation, from the simplest to the biggest in a computer, is solved.\n\nA closed bag we do not know is called an unknown. We will soon give it a letter, such as x. Today we only call it 'the bag'.",
+     "unit": "math.algebra.balance-and-missing-numbers"
+    },
+    {
+     "type": "math",
+     "title": "Writing the balance as a sum",
+     "text": "Write 'bag' as a box, a star, or a letter. A balance picture becomes a short line of writing, and the same steps work on the writing.",
+     "worked": [
+      {
+       "t": "Bag and 3 coins equal 9 coins",
+       "eq": "bag + 3 = 9"
+      },
+      {
+       "t": "Take 3 off both sides",
+       "eq": "bag + 3 − 3 = 9 − 3"
+      },
+      {
+       "t": "The 3 and −3 cancel",
+       "eq": "bag = 6"
+      },
+      {
+       "t": "Two equal bags and 1 coin balance 9 coins. Take 1 off both sides",
+       "eq": "2 × bag = 8"
+      },
+      {
+       "t": "Halve both sides",
+       "eq": "bag = 4"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A bag and 5 coins balance 12 coins. What is in the bag?",
+       "a": "7",
+       "hint": "Take 5 off both sides."
+      },
+      {
+       "q": "Two equal bags and 4 coins balance 16 coins. How many coins in one bag?",
+       "a": "6",
+       "hint": "Take 4 off both sides, then halve."
+      },
+      {
+       "q": "Three equal bags balance 15 coins. How many in each bag?",
+       "a": "5",
+       "hint": "Share 15 coins equally between the 3 bags."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Weights and scales are very old",
+     "text": "Small stone weights in neat cubes have been found at sites of the Indus (Harappan) cities. Many of them fit a pattern in which each weight is about double the one before. Archaeologists still discuss exactly how they were used and who set the standards, so we say: people here were making equal weights, and balances, about 4,500 years ago or more. Merchants all over India have kept using two-pan scales for as long as anyone remembers. A scale is probably the oldest equation machine in the world.",
+     "when": "about 4,500 years ago and since"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your balance with the closed cup on one side. Write the two rounds as 'bag + __ = __' and show how you took the same from both sides. Write one sentence in your own words: what is the one big rule of the balance?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "n": 2,
+   "title": "Number machines and patterns that grow",
+   "question": "How do I find the secret rule behind a list of numbers?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A tap that fills a bucket, a bus that charges per stop, a row of tiles on a floor: each time something goes in and something comes out. A number machine is the same: you put a number in, the machine does the same thing to every number, and a new number comes out. Last time we found a hidden number. Today we find a hidden rule.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 50,
+      "items": [
+       [
+        "fill",
+        "M40 10h40v28h-40Z"
+       ],
+       [
+        "cut",
+        "M8 24L38 24M36.1 25.1L38 24L36.1 22.9"
+       ],
+       [
+        "cut",
+        "M82 24L112 24M110.1 25.1L112 24L110.1 22.9"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        28,
+        "×2 +1"
+       ],
+       [
+        22,
+        18,
+        "in 3"
+       ],
+       [
+        98,
+        18,
+        "out 7"
+       ],
+       [
+        60,
+        6,
+        "the machine"
+       ]
+      ],
+      "caption": "A box called the machine. An arrow brings in the number 3 and another arrow takes out the number 7. Inside the box the rule says double it and add one."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The secret machine, and a row of squares",
+     "need": "Paper, a pencil, a partner, and about 20 ice-cream sticks, straws or paper strips of the same length (not matches: no flame near this).",
+     "steps": [
+      {
+       "t": "Machine game. Your partner secretly chooses a rule, such as 'double it, then add 1'. You say a number, they say what comes out. Write each pair in a table: in, out. Ask for 0, 1, 2, 3, 4, 5. Then guess the rule."
+      },
+      {
+       "t": "Swap: you choose a rule and your partner guesses it. Try a rule that is a little harder, like 'multiply by 3, then take away 1'."
+      },
+      {
+       "t": "Squares game. Build one square from 4 sticks. Count the sticks. Now build a row of 2 squares that share a side. Count again. Build 3 squares in a row, then 4 if you have enough sticks. Write: squares, sticks.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 40,
+        "items": [
+         [
+          "dark",
+          "M8 12L24 12M8 28L24 28M8 12L8 28M24 12L24 28"
+         ],
+         [
+          "dark",
+          "M40 12L72 12M40 28L72 28M40 12L40 28M56 12L56 28M72 12L72 28"
+         ]
+        ],
+        "text": [
+         [
+          10,
+          10,
+          "1: 4 sticks"
+         ],
+         [
+          40,
+          10,
+          "2: 7 sticks"
+         ]
+        ],
+        "caption": "Two rows of squares made from sticks: one square with 4 sticks, and two squares sharing a middle stick with 7 sticks."
+       }
+      },
+      {
+       "t": "Look for how the number of sticks grows each time you add a square. Say it in words: 'Each new square needs ___ more sticks.' Say how many sticks you would need for 10 squares, without building them."
+      }
+     ],
+     "record": [
+      {
+       "k": "st1",
+       "label": "Sticks for 1 square",
+       "unit": "sticks"
+      },
+      {
+       "k": "st2",
+       "label": "Sticks for 2 squares",
+       "unit": "sticks"
+      },
+      {
+       "k": "st3",
+       "label": "Sticks for 3 squares",
+       "unit": "sticks"
+      },
+      {
+       "k": "st4",
+       "label": "Sticks for 4 squares",
+       "unit": "sticks"
+      },
+      {
+       "k": "add",
+       "label": "Sticks each new square needs",
+       "unit": "sticks"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Your row has {st1} sticks for 1 square and {st4} for 4 squares. How many sticks do you think 10 squares need?",
+     "options": [
+      "40",
+      "31",
+      "28"
+     ],
+     "answer": 1,
+     "why": "31. The first square needs 4 sticks, and every new square shares a side so it needs only 3 more. So 10 squares need 4 + 9 × 3 = 31. If you said 40 you counted 4 sticks for every square, forgetting that squares in a row share a stick. That is a good wrong guess: it is exactly the thing a pattern is there to catch."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Squares in the row",
+      "min": 1,
+      "max": 10,
+      "start": 1,
+      "unit": "squares",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 square: 4 sticks."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2 squares: 7 sticks (4 + 3)."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3 squares: 10 sticks (4 + 3 + 3)."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "4 squares: 13 sticks."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5 squares: 16 sticks."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "6 squares: 19 sticks."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "7 squares: 22 sticks."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "8 squares: 25 sticks."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "9 squares: 28 sticks."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "10 squares: 31 sticks. Three more with each square."
+       }
+      ]
+     },
+     "do": "Slide from 1 to 10 and read how many sticks.",
+     "see": "The sticks go up by the same amount every time: 3. A pattern that goes up by the same amount each step is called a steady, or linear, pattern. Check: does your own table agree?"
+    },
+    {
+     "type": "know",
+     "title": "A rule is a machine you can say in words",
+     "text": "There are two ways to say the rule for the squares. The first is a step-by-step way: 'Start with 4, and add 3 each time.' The second jumps straight to any answer: 'Take the number of squares, multiply it by 3, then add 1.' Test: 10 squares, 10 × 3 + 1 = 31. It works. And 1 square: 3 + 1 = 4. It works too.\n\nThe second way is the more powerful one. You do not have to build or count all the squares before. You can find 100 squares at once: 100 × 3 + 1 = 301.\n\nA table of in and out numbers, a picture of growing shapes, and a rule in words are three ways of saying the same thing. In algebra we learn to move freely between them.",
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "math",
+     "title": "Finding the rule from a table",
+     "text": "Look at the out numbers and ask: how much does it go up each time the in number goes up by 1? That amount is the number you multiply by. Then see what is left over.",
+     "worked": [
+      {
+       "t": "Table: in 1, 2, 3, 4 give out 4, 7, 10, 13. It goes up 3 each time, so multiply by 3",
+       "eq": "in × 3"
+      },
+      {
+       "t": "1 × 3 = 3, but the table says 4. We need 1 more",
+       "eq": "in × 3 + 1"
+      },
+      {
+       "t": "Check with 4: 4 × 3 + 1",
+       "eq": "13 ✓"
+      },
+      {
+       "t": "A different machine: in 0, 1, 2, 3 give out 1, 3, 5, 7. It goes up 2, so multiply by 2. 0 × 2 = 0, we need 1 more",
+       "eq": "in × 2 + 1"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A machine takes in 1, 2, 3, 4 and gives out 5, 8, 11, 14. What is the rule, and what comes out for 10?",
+       "a": "in × 3 + 2; for 10 it gives 32",
+       "hint": "It goes up 3 each time. 1 × 3 = 3, and the table says 5."
+      },
+      {
+       "q": "How many sticks do 20 squares in a row need?",
+       "a": "61",
+       "hint": "20 × 3 + 1"
+      },
+      {
+       "q": "A row needs 49 sticks. How many squares is that?",
+       "a": "16",
+       "hint": "Undo the rule: take away 1, then divide by 3."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Tailors, weavers and builders everywhere (here pictured as an imagined tailor, Meenakshi, in Madurai)",
+     "when": "today",
+     "where": "Madurai, Tamil Nadu (an everyday example)",
+     "text": "Think of a tailor who sews school uniforms. For each uniform she needs the same cloth, the same buttons, the same number of stitches in a row. If 1 uniform takes 2 metres, 10 uniforms take 20. She is not doing 'algebra' with letters; she is using a rule that grows, in her head and her hands, many times a day. The rule 'metres of cloth = 2 × uniforms' is exactly a number machine. Ask someone who works with their hands which rules they use without writing them down. (Meenakshi is an imagined person used to show the idea.)",
+     "credit": "Rules like these were used by builders, weavers and traders for thousands of years before anyone wrote them with letters."
+    },
+    {
+     "type": "open",
+     "q": "Is every pattern a steady one? What if the list of numbers is 1, 2, 4, 7, 11?",
+     "views": [
+      {
+       "who": "Neil Sloane and the many people who keep the Online Encyclopedia of Integer Sequences",
+       "view": "Many patterns do not go up by the same step. In 1, 2, 4, 7, 11, the steps are 1, 2, 3, 4: the step itself grows. Such patterns lead to squares and curves, which you will meet in session 10."
+      },
+      {
+       "who": "Many working mathematicians",
+       "view": "Some lists of numbers have rules nobody has found, or nobody has proved. The same list can also fit more than one rule, so a good puzzle gives enough numbers to be sure."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your table of squares and sticks. Write the rule in words ('start with 4, add 3 each time') and then the quick rule ('squares × 3 + 1'). Add a secret machine of your own with 5 in/out pairs for your family to guess.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "letters",
+   "n": 3,
+   "title": "Letters that stand for numbers",
+   "question": "Why do we write x for a number, and who started this?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In the last two sessions you used 'the bag' and 'the number of squares'. You already have a name for a number you do not know yet. Writing a name every time is slow, so people have always used a short mark for it: a word, a colour, a box, a letter. Look at the rule 'sticks = squares × 3 + 1'. Imagine writing it as 's = 3n + 1'. Same rule, shorter.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M8 12h24v20h-24Z"
+       ],
+       [
+        "cut",
+        "M50 12h24v20h-24Z"
+       ],
+       [
+        "dark",
+        "M92 12h24v20h-24Z"
+       ],
+       [
+        "thin",
+        "M36 22L46 22M78 22L88 22"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        26,
+        "word"
+       ],
+       [
+        62,
+        26,
+        "colour"
+       ],
+       [
+        104,
+        26,
+        "letter"
+       ],
+       [
+        62,
+        50,
+        "three names for one number"
+       ]
+      ],
+      "caption": "Three boxes: one labelled word, one colour, one letter, with arrows between them. They show three ways to name a number we do not know yet."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A puzzle in colours, then in letters",
+     "need": "Two coloured pencils or pens (say blue and black), paper, a pencil, and a partner or family member.",
+     "steps": [
+      {
+       "t": "Here is a puzzle with no numbers named. A blue number and a black number add up to 10. The black number is 2 more than the blue number. What are they? Write it using only the colours: blue + black = 10, and black = blue + 2."
+      },
+      {
+       "t": "Try guessing: blue 1 means black 3, sum 4. Blue 2? Keep going in a small table until the sum is 10. You can also use coins: 10 coins, two piles, one pile has 2 more than the other."
+      },
+      {
+       "t": "Now rewrite the puzzle with a letter instead of the colour. Let b stand for the blue number. Then black is b + 2. The sum is b + (b + 2) = 10. That is b + b + 2 = 10, which is 2 × b + 2 = 10. Take 2 off both sides (your balance rule!) and halve."
+      },
+      {
+       "t": "Write down what b is and what the black number is. Make up a colour puzzle of your own for a friend, and pick a different letter for it. The letter does not matter; what it stands for does."
+      }
+     ],
+     "record": [
+      {
+       "k": "blue",
+       "label": "The blue number",
+       "unit": ""
+      },
+      {
+       "k": "black",
+       "label": "The black number",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "In the rule s = 3n + 1, we put n = 5. What is s?",
+     "options": [
+      "8",
+      "16",
+      "35"
+     ],
+     "answer": 1,
+     "why": "16. Writing 3n means 3 times n, so 3 × 5 = 15, and then add 1. If you got 35 you put the digits side by side as in 'thirty-five', but in algebra 3n does not mean 'three and then n'. It means 'three times n'. A letter next to a number means multiply. That is the single most useful thing to remember about letters."
+    },
+    {
+     "type": "know",
+     "title": "A letter means 'any number'",
+     "text": "A letter can mean two different things. Sometimes it is a hidden number we want to find, like the bag, and we call it an unknown. Sometimes it is a number that can change, like n squares or k kilometres, and we call it a variable. In both cases the letter is simply a seat that a number sits in.\n\nWe write 3n instead of 3 × n so that it does not get mixed up with the multiplication sign ×, which looks like an x. And n + n + n is the same as 3n; 2n + 3n is 5n, because two bags and three bags of the same size make five bags.\n\nThe choice of letter does not matter. Mathematicians in different countries have used many. A rule written with n and a rule written with a star are the same rule.",
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "math",
+     "title": "Adding like things, and checking",
+     "text": "We can add letters that mean the same thing, like bags of the same kind. We cannot join bags to coins into one lump: 3 bags and 4 coins stay as 3n + 4.",
+     "worked": [
+      {
+       "t": "Two bags and three bags of the same size make five",
+       "eq": "2n + 3n = 5n"
+      },
+      {
+       "t": "Check with n = 4: 8 + 12",
+       "eq": "20 = 5 × 4 ✓"
+      },
+      {
+       "t": "Bags and coins cannot be joined into one lump",
+       "eq": "2n + 3 stays 2n + 3"
+      },
+      {
+       "t": "Check what 2n + 3 gives when n = 4",
+       "eq": "2 × 4 + 3 = 11"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is 4n + 2n?",
+       "a": "6n",
+       "hint": "Four bags and two bags of the same size."
+      },
+      {
+       "q": "What does 3n + 2 equal when n = 6?",
+       "a": "20",
+       "hint": "3 × 6 = 18, then add 2."
+      },
+      {
+       "q": "Write 'a number, doubled, plus 5' using n.",
+       "a": "2n + 5",
+       "hint": "Doubled means 2 times n."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Brahmagupta",
+     "when": "born about 598 CE; wrote the Brahmasphutasiddhanta in 628 CE",
+     "where": "Bhillamala (today Bhinmal, Rajasthan)",
+     "text": "Brahmagupta wrote a book of astronomy that has a long part on mathematics. In it he gave rules for working with zero and with debts and fortunes (what we now call negative and positive numbers), and rules for solving equations. For a hidden number he used names of colours: a first colour, a second colour, and so on. Where an equation had several hidden numbers, he told the reader to use his 'pulverizer' method, which you will meet in session 7. So letters were not the first idea; colours came first in many old Indian books, and the idea of 'a name that stands for any number' is what matters.",
+     "credit": "Brahmagupta built on earlier Indian mathematicians, such as Aryabhata, whose work he knew and sometimes argued with."
+    },
+    {
+     "type": "people",
+     "who": "Muhammad ibn Musa al-Khwarizmi",
+     "when": "about 780 to 850 CE; his algebra book was written about 820 CE",
+     "where": "Baghdad (he came from Khwarazm, in Central Asia)",
+     "text": "Al-Khwarizmi worked at the House of Wisdom in Baghdad. His book on 'al-jabr wa'l-muqabala', which means roughly 'completion and balancing', showed how to solve equations by moving things from one side to the other and balancing both sides, exactly your balance rule. The word 'algebra' comes from al-jabr in the title. Our word 'algorithm' (any step-by-step method, like those in computers) comes from the Latin form of his name. He wrote his rules in words, not letters, and he wrote another book that explained the Indian way of writing numbers with zero to the Arabic-speaking world.",
+     "credit": "He drew on Indian, Greek and Babylonian methods, and the name 'father of algebra' hides how many people before and after him did the work."
+    },
+    {
+     "type": "history",
+     "title": "Bhaskara, Lilavati, and where = and x came from",
+     "text": "Bhaskara II (Bhaskaracharya), born in 1114 in a place called Vijjadavida (probably near today's Bijapur, Karnataka), wrote the Bijaganita ('seed counting', algebra) and the Lilavati (arithmetic) around 1150. A popular story says he wrote the Lilavati for his daughter Lilavati to console her after a wedding-time disaster with a water-clock and a pearl. It is a legend. Historians have found no real evidence for it, and it is not even certain that Lilavati was his daughter. What is real is the book, which has beautiful problems with bees, lotuses and peacocks.\n\nThe sign = was first printed in 1557 by Robert Recorde of Wales, who explained that nothing could be more alike than two parallel lines. (Some earlier writing may have used it too, but Recorde's book is the earliest we can be sure of.) And x? René Descartes, in 1637, made it a habit to use x, y and z for the unknowns, and a, b, c for known numbers.",
+     "when": "1150 CE (Bhaskara II); 1557 (Recorde); 1637 (Descartes)"
+    },
+    {
+     "type": "open",
+     "q": "Why x? Nobody is sure why this letter became the unknown.",
+     "views": [
+      {
+       "who": "Some historians of mathematics",
+       "view": "A story says x came from the Arabic word for 'thing', which the old books used for the unknown, passed on through Spanish writing. It is a story that is told a lot, but no one has proved it."
+      },
+      {
+       "who": "Other writers on maths history",
+       "view": "Descartes may have chosen x simply because it is near the end of the alphabet, and a printer had spare letters. This too is a guess. The honest answer is: it is not settled."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the rule from session 2 with a letter, and write your own colour puzzle and its letter version. Add one sentence: what is the same in the colour way, the word way, and the letter way?",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "undo",
+   "n": 4,
+   "title": "Solving by undoing, and the think-of-a-number trick",
+   "question": "How can I work backwards from an answer, and how does the number trick always work?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You put on socks and then shoes. To undo it, you take the shoes off first and then the socks. You cannot do it in any other order. Equations work the same way. If a rule did 'double, then add 7' to get 25, to find where it started you undo the last step first (take away 7), then the one before (halve). This is the secret of solving puzzles backwards.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M8 18h24v20h-24Z"
+       ],
+       [
+        "fill",
+        "M52 18h24v20h-24Z"
+       ],
+       [
+        "fill",
+        "M96 18h24v20h-24Z"
+       ],
+       [
+        "cut",
+        "M34 28L50 28M48.1 29.1L50 28L48.1 26.9"
+       ],
+       [
+        "cut",
+        "M78 28L94 28M92.1 29.1L94 28L92.1 26.9"
+       ],
+       [
+        "red",
+        "M94 46L78 46M79.9 44.9L78 46L79.9 47.1"
+       ],
+       [
+        "red",
+        "M50 46L34 46M35.9 44.9L34 46L35.9 47.1"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        32,
+        "start"
+       ],
+       [
+        64,
+        32,
+        "×2"
+       ],
+       [
+        108,
+        32,
+        "+7 = 25"
+       ],
+       [
+        64,
+        56,
+        "undo in the opposite order"
+       ]
+      ],
+      "caption": "A row of three boxes with forward arrows marked double then add seven, ending at 25, and red arrows pointing back the other way to show undoing in opposite order."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The think-of-a-number trick",
+     "need": "Paper and pencil, and a friend or family member who likes surprises (a grown-up is perfect).",
+     "steps": [
+      {
+       "t": "Ask your friend to think of a number from 1 to 20 and NOT tell you. Read these steps out, one at a time, and let them do them in their head or on paper: add 5; double it; take away 4; halve it; take away the number you first thought of."
+      },
+      {
+       "t": "Now announce: 'Your answer is 3.' They will be surprised. Do it again with a different number and with another person."
+      },
+      {
+       "t": "Now find out why. Run it yourself with a small number such as 4, writing each step on paper. Write the number after every step. What do you see?"
+      },
+      {
+       "t": "Now run it with a bag (the unknown, use n) instead of a number: n, then n + 5, then 2n + 10, and so on. Write each step on a new line. Which steps make the bag go away?"
+      }
+     ],
+     "record": [
+      {
+       "k": "told",
+       "label": "The number your friend first thought of",
+       "unit": ""
+      },
+      {
+       "k": "ans",
+       "label": "The number you announced",
+       "unit": ""
+      },
+      {
+       "k": "step4",
+       "label": "What you had after step 4 (take away 4), when you tried 4",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You start the trick with 10. What do you have after the last step (taking away the starting number)?",
+     "options": [
+      "3",
+      "13",
+      "10"
+     ],
+     "answer": 0,
+     "why": "3. With 10: add 5 gives 15; double gives 30; take away 4 gives 26; halve gives 13; take away 10 gives 3. It is 3 for every starting number. In the next part you will see why: the number you start with is added in, and then taken out again."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Number you first thought of",
+      "min": 1,
+      "max": 10,
+      "start": 4,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Start 1. Add 5: 6. Double: 12. Take away 4: 8. Halve: 4. Take away 1: 3."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Start 2. Add 5: 7. Double: 14. Take away 4: 10. Halve: 5. Take away 2: 3."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Start 3. Add 5: 8. Double: 16. Take away 4: 12. Halve: 6. Take away 3: 3."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Start 4. Add 5: 9. Double: 18. Take away 4: 14. Halve: 7. Take away 4: 3."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Start 5. Add 5: 10. Double: 20. Take away 4: 16. Halve: 8. Take away 5: 3."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Start 6. Add 5: 11. Double: 22. Take away 4: 18. Halve: 9. Take away 6: 3."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Start 7. Add 5: 12. Double: 24. Take away 4: 20. Halve: 10. Take away 7: 3."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Start 8. Add 5: 13. Double: 26. Take away 4: 22. Halve: 11. Take away 8: 3."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "Start 9. Add 5: 14. Double: 28. Take away 4: 24. Halve: 12. Take away 9: 3."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "Start 10. Add 5: 15. Double: 30. Take away 4: 26. Halve: 13. Take away 10: 3."
+       }
+      ]
+     },
+     "do": "Slide the starting number from 1 to 10 and read the steps.",
+     "see": "Whatever number you start with, the end is always 3. The middle numbers all change, but the answer does not. Something in the steps must be cancelling the starting number."
+    },
+    {
+     "type": "know",
+     "title": "Why the trick always works",
+     "text": "Use n for the number your friend thought of. The steps are:\n\nn → n + 5 → 2n + 10 → 2n + 6 → n + 3 → 3.\n\nThe 'double' step made 2 bags. The 'halve' step turned them back into 1 bag. So after halving we have n + 3 (one bag and 3 coins). Taking away the starting number takes out the bag, and only the 3 coins are left. The trick works for ANY number because n was never a particular number: it stayed a bag all the way.\n\nThis is what a letter is good for. Trying 10 numbers shows the trick works for 10 numbers. Using n shows it works for all of them. Many mathematicians call this the difference between checking and proving.",
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "math",
+     "title": "Undoing step by step",
+     "text": "To solve a puzzle backwards, write the steps forward first. Then undo them in the opposite order, using the opposite action: add and take away are opposites; multiply and divide are opposites.",
+     "worked": [
+      {
+       "t": "A number is multiplied by 3, then 4 is taken away, and the answer is 20",
+       "eq": "n × 3 − 4 = 20"
+      },
+      {
+       "t": "Undo the last step (take away 4): add 4",
+       "eq": "n × 3 = 24"
+      },
+      {
+       "t": "Undo the step before (multiply by 3): divide by 3",
+       "eq": "n = 8"
+      },
+      {
+       "t": "Check it forward: 8 × 3 − 4",
+       "eq": "20 ✓"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Double a number and add 5 to get 17. What was the number?",
+       "a": "6",
+       "hint": "Take away 5, then halve."
+      },
+      {
+       "q": "A number is divided by 2, then 3 is added, and the answer is 10. Find it.",
+       "a": "14",
+       "hint": "Take away 3, then double."
+      },
+      {
+       "q": "Take a number, add 4, then multiply by 2. You get 18. What is the number?",
+       "a": "5",
+       "hint": "The last step was multiply by 2, so divide first, then take away 4."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Working backwards in old Indian books",
+     "text": "Old Indian mathematics books have a name for working backwards: the rule of inversion. You are told what a character did to a number, such as 'multiplied by three, added three quarters of it, divided by seven…', and the answer, and you undo the steps from the end. Bhaskara II's Lilavati has problems like this, in verse. The verse puzzles speak to the reader in a friendly, teasing voice. To solve one you undo the steps from the end, one by one: exactly what you did today.",
+     "when": "in books from about 1,000 to 1,500 years ago"
+    },
+    {
+     "type": "open",
+     "q": "If a trick works for a hundred numbers, is that enough to be sure it works for all numbers?",
+     "views": [
+      {
+       "who": "Christian Goldbach and Leonhard Euler (letter, 1742)",
+       "view": "Goldbach wrote to Euler that he believed every even number above 2 is the sum of two primes. People have tested it by computer for a huge number of cases and it has held every time."
+      },
+      {
+       "who": "Mathematicians today",
+       "view": "Checking by computer for huge numbers is not a proof. Most mathematicians say we only know a thing for all numbers if we can show it with letters, as you did. Nobody has found such a proof for Goldbach's idea yet."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the trick with n on several lines, so a friend can see why it works. Write two backwards puzzles of your own (with answers hidden on the back).",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "formulas",
+   "n": 5,
+   "title": "Formulas: rules for area, speed and a taxi fare",
+   "question": "What is a formula, and how do I use one to find any answer?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Everyday life is full of formulas, even if no one calls them that. The cloth for a school uniform. The water to go with a cup of rice. The fare on a taxi meter. A formula is just a rule, written with letters, that gives the answer for any case. Last session you wrote rules with n. Today the rules come from the world around you.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M10 14h40v24h-40Z"
+       ],
+       [
+        "thin",
+        "M10 44L50 44"
+       ],
+       [
+        "thin",
+        "M56 14L56 38"
+       ],
+       [
+        "cut",
+        "M64 26L96 26M94.1 27.1L96 26L94.1 24.9"
+       ],
+       [
+        "dark",
+        "M100 16h22v20h-22Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        28,
+        "length l"
+       ],
+       [
+        30,
+        52,
+        "width w"
+       ],
+       [
+        76,
+        18,
+        "area = l × w"
+       ],
+       [
+        111,
+        28,
+        "?"
+       ]
+      ],
+      "caption": "A rectangle with its length and width marked, an arrow, and the rule area equals length times width."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Measure, use the rule, then check",
+     "need": "A ruler, squared paper (1 cm squares), a pencil, a book or notebook, and a clock or phone with a seconds timer, and an open floor or corridor at least 5 metres long.",
+     "steps": [
+      {
+       "t": "Area. Put your notebook on the squared paper and trace around it (or measure with the ruler). Write the length l and the width w in centimetres, to the nearest whole centimetre."
+      },
+      {
+       "t": "Count the squares inside the outline as well as you can (count whole squares, and join the part-squares in pairs). Write the number. Now multiply l × w. Are the two numbers close? Why might they not be exactly the same?"
+      },
+      {
+       "t": "Speed. Ask a grown-up to measure out 5 metres on the floor with a tape or a long string marked in metres. Time yourself walking the 5 metres at an even, steady pace. Do it 3 times and note each time."
+      },
+      {
+       "t": "Use the rule speed = distance ÷ time. For example, 5 m in 4 s is 5 ÷ 4 = 1.25 metres every second. Find your own speed. Then try walking a bit faster and find the new speed."
+      }
+     ],
+     "record": [
+      {
+       "k": "len",
+       "label": "Length of your notebook",
+       "unit": "cm"
+      },
+      {
+       "k": "wid",
+       "label": "Width of your notebook",
+       "unit": "cm"
+      },
+      {
+       "k": "cnt",
+       "label": "Squares you counted",
+       "unit": "squares"
+      },
+      {
+       "k": "secs",
+       "label": "Your middle time for 5 metres",
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A pretend taxi charges ₹50 to start and ₹12 for every kilometre. How much for a 5 km ride?",
+     "options": [
+      "₹60",
+      "₹110",
+      "₹300"
+     ],
+     "answer": 1,
+     "why": "₹110. The 5 km cost 5 × 12 = 60, and the starting charge of 50 is added once: 60 + 50 = 110. If you said 300 you multiplied 50 and 12 and 5 all together; the starting charge only happens once, it does not grow with the distance. (These prices are made up for the lesson. Real taxis and auto-rickshaws have their own rules, which change from city to city.)"
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Kilometres in the pretend taxi (₹50 start + ₹12 per km)",
+      "min": 0,
+      "max": 10,
+      "start": 5,
+      "unit": "km",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "0 km: ₹50. You pay the starting charge even before the taxi moves."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 km: ₹62 (50 + 12 × 1)."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2 km: ₹74 (50 + 12 × 2)."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3 km: ₹86 (50 + 12 × 3)."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "4 km: ₹98 (50 + 12 × 4)."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5 km: ₹110 (50 + 12 × 5)."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "6 km: ₹122 (50 + 12 × 6)."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "7 km: ₹134 (50 + 12 × 7)."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "8 km: ₹146 (50 + 12 × 8)."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "9 km: ₹158 (50 + 12 × 9)."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "10 km: ₹170 (50 + 12 × 10)."
+       }
+      ]
+     },
+     "do": "Slide the distance from 0 to 10 and read the fare.",
+     "see": "The fare grows by the same ₹12 every kilometre, from a starting point of ₹50. That is the pattern from session 2 again: start at 50, add 12 each time. The formula is fare = 50 + 12 × k."
+    },
+    {
+     "type": "know",
+     "title": "A formula is a rule with seats for numbers",
+     "text": "A formula has seats (letters) where numbers go, and fixed parts that stay. 'Area = l × w' has two seats, l and w. Put 7 and 4 in, and it says 28. 'Fare = 50 + 12 × k' has one seat, k. The 50 is the starting charge, the 12 is the price for each kilometre.\n\nSpeed is 'distance ÷ time'. If 5 metres take 4 seconds, the speed is 1.25 metres every second. The same formula can be turned around: distance = speed × time, and time = distance ÷ speed. The balance rule from session 1 lets you turn any formula to find the thing you want.\n\nA recharge plan works the same way. A pretend plan of ₹300 for 30 days is a rule 'cost per day = 300 ÷ 30 = 10'. A formula is a way of comparing: which plan, which taxi, which route is the better deal?",
+     "unit": "sci.motion.speed"
+    },
+    {
+     "type": "math",
+     "title": "Using and turning a formula",
+     "text": "To use a formula, put the numbers in the seats. To find a seat from the answer, undo, as in session 4.",
+     "worked": [
+      {
+       "t": "Area of a rectangle 7 cm by 4 cm",
+       "eq": "7 × 4 = 28 square cm"
+      },
+      {
+       "t": "Pretend fare for 8 km",
+       "eq": "50 + 12 × 8 = 146"
+      },
+      {
+       "t": "Pretend fare is ₹170. How far? Take away 50, then divide by 12",
+       "eq": "170 − 50 = 120; 120 ÷ 12 = 10 km"
+      },
+      {
+       "t": "Speed: 30 m in 20 s",
+       "eq": "30 ÷ 20 = 1.5 m every second"
+      },
+      {
+       "t": "Turn it round: how far in 10 s at 1.5 m every second",
+       "eq": "1.5 × 10 = 15 m"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Using area = l × w, a rectangle has area 36 and length 9. What is w?",
+       "a": "4",
+       "hint": "36 ÷ 9"
+      },
+      {
+       "q": "A pretend plan costs ₹10 a day. What is the cost for 28 days?",
+       "a": "₹280",
+       "hint": "10 × 28"
+      },
+      {
+       "q": "In the pretend taxi, a ride costs ₹98. How many kilometres is that?",
+       "a": "4 km",
+       "hint": "Take away 50, then divide by 12."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Rope-stretchers and the rule of the square",
+     "text": "The Sulba Sutras are old Indian texts (the oldest are thought to be some 2,500 years or more old; scholars give different dates) that give rules for building fire altars with cords (rajju) and pegs. One of them, attributed to Baudhayana, says that the cord stretched along the diagonal of a rectangle makes a square equal to the squares of the two sides together. Today this is often called the Pythagorean theorem. Builders in India and elsewhere used it long before it had a letter formula: with a cord knotted at 3, 4 and 5 units, you can make a square corner.",
+     "when": "first millennium BCE (scholars differ on dates)"
+    },
+    {
+     "type": "open",
+     "q": "Do formulas describe the world, or do we invent them?",
+     "views": [
+      {
+       "who": "Mathematical Platonists (Kurt Gödel is often named as one)",
+       "view": "Mathematical truths are real and are discovered, like mountains. A formula was always true, and we find it."
+      },
+      {
+       "who": "Formalists, following David Hilbert's school",
+       "view": "Mathematics is a set of rules we make and then follow to see what comes out. Formulas are our tools."
+      },
+      {
+       "who": "Srinivasa Ramanujan",
+       "view": "He said that formulas came to him in dreams from the goddess Namagiri. Whatever you believe about that, he checked and tested them, and others have proved them since."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your notebook's l, w, counted squares and l × w. Write your speed formula, your own speed, and one new formula for something at home (such as the cost of 12 bananas at one price each).",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "graphs",
+   "n": 6,
+   "title": "Drawing a rule: graphs and the walk",
+   "question": "How can I see a rule as a picture, and what does a steep line mean?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A rule written in a table is hard to see. Draw it, and your eyes find the pattern at once. A graph is a picture of a rule: one direction for the number going in, the other for the number coming out, and a dot for each pair. Join the dots and the rule becomes a shape. Last session you used a pretend taxi fare. Today you draw it, and you draw your own walk.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M18 8L18 56M18 56L118 56"
+       ],
+       [
+        "dark",
+        "M18 56L110 16"
+       ],
+       [
+        "fill",
+        "M16 56A2 2 0 1 0 20 56A2 2 0 1 0 16 56ZM39 46A2 2 0 1 0 43 46A2 2 0 1 0 39 46ZM62 36A2 2 0 1 0 66 36A2 2 0 1 0 62 36ZM85 26A2 2 0 1 0 89 26A2 2 0 1 0 85 26Z"
+       ]
+      ],
+      "text": [
+       [
+        12,
+        10,
+        "distance"
+       ],
+       [
+        96,
+        66,
+        "time"
+       ],
+       [
+        78,
+        26,
+        "steady walk"
+       ]
+      ],
+      "caption": "A graph with time across the bottom and distance up the side, and a straight line sloping up from the corner. Dots sit on the line."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Walk, time it, draw the line",
+     "need": "A clear straight path about 8 metres long (a corridor, a terrace, a yard), chalk or tape for marks, a tape measure or a string with metre knots, a clock or phone timer, squared paper, a ruler, and a partner who times.",
+     "steps": [
+      {
+       "t": "A grown-up helps you mark spots at 0 m, 2 m, 4 m, 6 m and 8 m along the path, with chalk or tape."
+      },
+      {
+       "t": "Walk from the 0 spot at an even, comfortable pace. Do not speed up or slow down. Your partner says the time in seconds when you pass each spot, with the clock started at 0. Write it down."
+      },
+      {
+       "t": "On squared paper, put time (seconds) across the bottom and distance (metres) up the side. Mark a dot for each spot: (0 s, 0 m), (time at 2 m, 2 m), and so on."
+      },
+      {
+       "t": "Lay your ruler across the dots. Do they sit nearly on a straight line? Draw the line. A steady walker makes a straight line; a walker who speeds up makes a curve."
+      },
+      {
+       "t": "Now try again and walk slower. Draw the second line on the same paper in another colour. Which is steeper?"
+      }
+     ],
+     "record": [
+      {
+       "k": "t2",
+       "label": "Seconds at 2 m",
+       "unit": "s"
+      },
+      {
+       "k": "t4",
+       "label": "Seconds at 4 m",
+       "unit": "s"
+      },
+      {
+       "k": "t6",
+       "label": "Seconds at 6 m",
+       "unit": "s"
+      },
+      {
+       "k": "t8",
+       "label": "Seconds at 8 m",
+       "unit": "s"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "If your friend walks twice as fast as you, how will the line on the graph look compared with yours?",
+     "options": [
+      "Steeper",
+      "Flatter",
+      "The same"
+     ],
+     "answer": 0,
+     "why": "Steeper. A faster walker covers more metres in each second, so the line climbs quickly. Someone standing still makes a flat line, because time goes on but the distance does not change. A steep line means fast; a flat line means still."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Metres walked in every 10 seconds",
+      "min": 0,
+      "max": 20,
+      "start": 10,
+      "unit": "m",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "A flat line. Standing still. Time goes on, distance stays at 0."
+       },
+       {
+        "at": [
+         1,
+         6
+        ],
+        "say": "A gentle slope: a slow walk, like a toddler's or a stroll."
+       },
+       {
+        "at": [
+         7,
+         14
+        ],
+        "say": "A medium slope. Many people walk about 1 to 1.5 metres every second, which is 10 to 15 metres in 10 seconds."
+       },
+       {
+        "at": [
+         15,
+         20
+        ],
+        "say": "A steep slope: fast walking or jogging. In 10 seconds you cover 15 to 20 metres."
+       }
+      ]
+     },
+     "wish": "A graph plotter: a grid with a straight line whose slope the child changes with a slider (metres every 10 seconds), with dots at each 2 seconds and the table showing beside it.",
+     "do": "Slide from 0 to 20 and read what kind of walk it is.",
+     "see": "The bigger the number, the steeper the line. The slope of the line is the speed. A graph lets you read speed without a clock or a sum."
+    },
+    {
+     "type": "know",
+     "title": "A line is a rule you can see",
+     "text": "A graph of a steady walk is a straight line through the corner (0, 0): zero seconds, zero metres. A steeper line is a faster walker. If the walker stops, the line goes flat. If the walker turns round and comes back, the line goes down.\n\nThe pretend taxi fare from session 5 makes a straight line too, but it does not start at 0. It starts at 50 on the up side, because the starting charge is paid before the taxi moves. The slope of the line is the 12 you pay for each kilometre.\n\nSo any rule 'start + same step each time' makes a straight line. A graph that bends tells you the step is changing: the thing is speeding up, slowing down, or growing faster and faster. We shall meet curves in sessions 9 and 10.",
+     "unit": "sci.motion.describing-motion"
+    },
+    {
+     "type": "math",
+     "title": "From a table to a dot to a line",
+     "text": "Each row of the table is one dot. The line through the dots is the rule. To find a point you did not measure, read it off the line.",
+     "worked": [
+      {
+       "t": "A walker covers 1.5 metres every second. Table: time 0, 2, 4, 6, 8 gives distance 0, 3, 6, 9, 12",
+       "eq": "d = 1.5 × t"
+      },
+      {
+       "t": "Dots at (0, 0), (2, 3), (4, 6), (6, 9), (8, 12): all on one straight line",
+       "eq": "(t, d)"
+      },
+      {
+       "t": "Read off the graph: what is d at t = 5? Halfway between 6 and 9",
+       "eq": "d = 7.5"
+      },
+      {
+       "t": "Check with the rule",
+       "eq": "1.5 × 5 = 7.5 ✓"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A walker covers 2 m every second. How far in 7 seconds?",
+       "a": "14 m",
+       "hint": "2 × 7"
+      },
+      {
+       "q": "On the line d = 1.5 × t, how long to cover 30 m?",
+       "a": "20 s",
+       "hint": "30 ÷ 1.5"
+      },
+      {
+       "q": "Which line is steeper: a walker at 1 m every second, or one at 2 m every second?",
+       "a": "The 2 m every second line.",
+       "hint": "It rises more for each second."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Florence Nightingale",
+     "when": "1820 to 1910; her famous diagrams were made in the late 1850s",
+     "where": "England; she nursed soldiers in the Crimean War (1854 to 1856)",
+     "text": "Florence Nightingale was a nurse who was also very good at statistics. She collected figures on how many soldiers died of disease in army hospitals, and she turned the numbers into pictures that anyone could read. Her pictures helped to persuade people in power to clean up the hospitals. A picture of numbers changed what the rulers did. She is a good example of why we draw graphs: a table does not change minds as quickly as a picture.",
+     "credit": "Nightingale worked with a statistician, William Farr, and she is said to have been the first woman elected to the Royal Statistical Society; her skill as a mathematician is often forgotten behind the lamp of the story."
+    },
+    {
+     "type": "history",
+     "title": "Where graphs came from",
+     "text": "The idea of placing a rule on a grid is often credited to René Descartes (a book in 1637), and, separately, to Pierre de Fermat. Their grids are why we still say 'Cartesian'. Earlier, a French scholar called Nicole Oresme (about 600 years ago) had drawn lines to show how a speed changes in time. The idea of a picture of a rule grew over a long time, with many people adding to it.",
+     "when": "1350 to 1650"
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or draw your two walk lines on squared paper. Write: which line is steeper, what does steeper mean, and what is your speed in metres every second?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "twounknowns",
+   "n": 7,
+   "title": "Two unknowns: pens, books and the pulverizer",
+   "question": "What if there are two hidden numbers and I only have clues?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Two pens and a book cost ₹40. One pen and a book cost ₹30. How much is a pen? How much is a book? You can see that there are two things we do not know. One clue alone is not enough: 2 pens and a book for ₹40 could be a pen at ₹5 and a book at ₹30, or a pen at ₹10 and a book at ₹20. We need two clues, side by side. These prices are made up for the puzzle.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M8 12h10v22h-10ZM22 12h10v22h-10Z"
+       ],
+       [
+        "cut",
+        "M38 14h22v20h-22Z"
+       ],
+       [
+        "thin",
+        "M66 23L76 23M66 28L76 28"
+       ],
+       [
+        "dark",
+        "M82 12h10v22h-10Z"
+       ],
+       [
+        "cut",
+        "M98 14h22v20h-22Z"
+       ]
+      ],
+      "text": [
+       [
+        20,
+        46,
+        "2 pens + book"
+       ],
+       [
+        48,
+        10,
+        "book"
+       ],
+       [
+        72,
+        46,
+        "= ₹40"
+       ],
+       [
+        104,
+        46,
+        "pen + book"
+       ],
+       [
+        104,
+        10,
+        "= ₹30"
+       ]
+      ],
+      "caption": "Two sets of items. On the left, two pens and a book total forty rupees. On the right, one pen and a book total thirty rupees."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Two kinds of coin, two clues",
+     "need": "About 20 coins of two kinds (one-rupee and two-rupee coins), paper and pencil, and a partner.",
+     "steps": [
+      {
+       "t": "Your partner secretly picks some one-rupee and some two-rupee coins and puts them in a closed hand or under a cup, without telling you how many of each. They tell you two clues only: how many coins there are, and what they are worth in all."
+      },
+      {
+       "t": "Puzzle 1: 8 coins, worth ₹11 in all. Take 8 coins of the one-rupee kind. That is ₹8. You need ₹3 more. Swap a one-rupee coin for a two-rupee coin: that adds ₹1 each time. How many swaps?"
+      },
+      {
+       "t": "Puzzle 2: 10 coins worth ₹16 in all. Do the same: start with 10 one-rupee coins and swap, one by one, until you reach ₹16."
+      },
+      {
+       "t": "Now swap roles: pick your own mix, tell your partner the number of coins and the total value, and let them find your mix."
+      }
+     ],
+     "record": [
+      {
+       "k": "p1",
+       "label": "Puzzle 1: how many two-rupee coins",
+       "unit": "coins"
+      },
+      {
+       "k": "p2",
+       "label": "Puzzle 2: how many two-rupee coins",
+       "unit": "coins"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Puzzle 3: 10 coins of ₹1 and ₹2 are worth ₹14. How many are ₹2 coins?",
+     "options": [
+      "2",
+      "4",
+      "7"
+     ],
+     "answer": 1,
+     "why": "4. Start with ten ₹1 coins (₹10). You need ₹4 more, and each swap to a ₹2 coin gives ₹1 more, so 4 swaps: four ₹2 coins and six ₹1 coins. Check: 4 × 2 + 6 × 1 = 14 ✓."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many of 10 coins are ₹2 coins",
+      "min": 0,
+      "max": 10,
+      "start": 0,
+      "unit": "coins",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "0 two-rupee coins and 10 one-rupee coins are worth ₹10."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 two-rupee coins and 9 one-rupee coins are worth ₹11."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2 two-rupee coins and 8 one-rupee coins are worth ₹12."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3 two-rupee coins and 7 one-rupee coins are worth ₹13."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "4 two-rupee coins and 6 one-rupee coins are worth ₹14."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5 two-rupee coins and 5 one-rupee coins are worth ₹15."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "6 two-rupee coins and 4 one-rupee coins are worth ₹16."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "7 two-rupee coins and 3 one-rupee coins are worth ₹17."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "8 two-rupee coins and 2 one-rupee coins are worth ₹18."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "9 two-rupee coins and 1 one-rupee coins are worth ₹19."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "10 two-rupee coins and 0 one-rupee coins are worth ₹20."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 10 and read the total value.",
+     "see": "Each swap from a ₹1 coin to a ₹2 coin adds exactly ₹1. So total value = 10 + (number of ₹2 coins). To get ₹16, you need 6 two-rupee coins. One clue (10 coins) plus a second clue (the value) fixes the answer."
+    },
+    {
+     "type": "know",
+     "title": "Two unknowns need two clues",
+     "text": "A letter for each unknown (say p for a pen, b for a book) and one line for each clue: 2p + b = 40 and p + b = 30. Now compare the clues. The first has one more pen than the second, and ₹10 more. So one pen costs ₹10. Put that into the second clue: 10 + b = 30, so the book costs ₹20. Check in the first clue: 2 × 10 + 20 = 40 ✓.\n\nThis way of solving works by taking one clue from another, like taking the same weight from two sides of the balance. It is the same big rule from session 1.\n\nSome puzzles ask for only whole-number answers (you cannot buy half a coin or 2.3 pens). Then there can be many answers, or just one, or none. Indian mathematicians studied these puzzles with great care more than 1,400 years ago.",
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "math",
+     "title": "Comparing two clues, and a number puzzle",
+     "text": "A way to solve: make the two clues look alike, take one from the other so one unknown disappears, then find the other one.",
+     "worked": [
+      {
+       "t": "Clue 1: 2 pens + 1 book = 40. Clue 2: 1 pen + 1 book = 30. Take clue 2 from clue 1",
+       "eq": "1 pen = 10"
+      },
+      {
+       "t": "Put it back into clue 2",
+       "eq": "10 + book = 30, so book = 20"
+      },
+      {
+       "t": "Another: 1 pen + 1 notebook = 25 and 2 pens + 3 notebooks = 60. Double clue 1",
+       "eq": "2 pens + 2 notebooks = 50"
+      },
+      {
+       "t": "Take it from clue 2",
+       "eq": "1 notebook = 10, so pen = 15"
+      },
+      {
+       "t": "A basket of mangoes: share by 3 leaves 2; share by 5 leaves 3. Try 8: 8 ÷ 3 leaves 2, 8 ÷ 5 leaves 3. The next one adds 3 × 5 = 15",
+       "eq": "8, 23, 38, 53 …"
+      }
+     ],
+     "ask": [
+      {
+       "q": "2 pens + 1 book = ₹40 and 1 pen + 2 books = ₹50. Find a pen and a book.",
+       "a": "pen ₹10, book ₹20",
+       "hint": "Add the two clues: 3 pens + 3 books = 90, so pen + book = 30. Compare with clue 1."
+      },
+      {
+       "q": "12 coins of ₹1 and ₹2 total ₹17. How many ₹2 coins?",
+       "a": "5",
+       "hint": "Start with 12 one-rupee coins (₹12). You need ₹5 more."
+      },
+      {
+       "q": "Find the next number after 23 that leaves 2 when shared by 3 and 3 when shared by 5.",
+       "a": "38",
+       "hint": "The numbers go up by 15."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Aryabhata, and Bhaskara I",
+     "when": "Aryabhata: his book is dated 499 CE, and he says he was 23 when 3,600 years of the Kali Yuga had passed, which historians take to mean he was born in 476; Bhaskara I: his commentary is dated 629 CE",
+     "where": "Aryabhata is linked to Kusumapura (near Pataliputra, Bihar); where Bhaskara I lived is a matter of debate",
+     "text": "Aryabhata, in his short book the Aryabhatiya, gave a method he called the kuttaka (pulverizer: 'to grind small') for finding whole numbers that meet two conditions at once, like the mangoes of the last page. Each step makes the numbers smaller, which is why it is called grinding. Bhaskara I, writing about 130 years later, explained the method at length with worked examples, and Brahmagupta also used it. What we know is that the method exists and works. What we do not know for sure is exactly how Aryabhata first found it, because his verses are very short and are read in different ways. Modern computer scientists have noticed that it is close to a method of Euclid's that we use today in computer coding.",
+     "credit": "Bhaskara I's long explanations are why we can follow Aryabhata's idea at all."
+    },
+    {
+     "type": "open",
+     "q": "Who 'invented' algebra? Many places did solving by comparing clues, long before the word.",
+     "views": [
+      {
+       "who": "Historians of Greek mathematics",
+       "view": "Diophantus of Alexandria wrote the Arithmetica, probably around the 3rd century CE (dates are uncertain). It solved puzzles about hidden numbers with short word-signs. Hypatia of Alexandria (died 415) is said to have written about it, though the evidence is not settled."
+      },
+      {
+       "who": "Historians of Indian mathematics",
+       "view": "Indian mathematicians such as Aryabhata, Brahmagupta and Bhaskara II had methods that solved hidden-number puzzles with whole numbers. Some historians discuss how ideas passed from India to the Arabic-speaking world, and back."
+      },
+      {
+       "who": "Historians of Chinese mathematics",
+       "view": "Chinese books from many centuries ago have problems with the same remainders as the mangoes puzzle. It is believed that these ideas arose in several places, not one."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write the pens-and-book puzzle in your own words with different made-up prices. Write both clues, solve it, and check by putting the answers back. Add your own coin puzzle.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "ratios",
+   "n": 8,
+   "title": "Fair shares, ratios and scaling a recipe",
+   "question": "How do I make a recipe bigger or smaller and keep it tasting the same, and what is a fair wage?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Dosa batter, kolam flour, a cup of rice and two cups of water, sharbat for a whole class: a good recipe keeps the same balance of parts, however much you make. If a cook doubles the rice, she doubles the water too. The idea that two quantities keep the same balance is called a ratio, and the rule that keeps it is called proportion. It is the balance from session 1 again, with parts instead of coins.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M8 14h16v20h-16Z"
+       ],
+       [
+        "cut",
+        "M34 14h64v20h-64Z"
+       ],
+       [
+        "fill",
+        "M8 40h16v10h-16ZM34 40h16v10h-16Z"
+       ],
+       [
+        "cut",
+        "M60 40h64v10h-64Z"
+       ]
+      ],
+      "text": [
+       [
+        16,
+        28,
+        "1"
+       ],
+       [
+        66,
+        28,
+        "4 parts water"
+       ],
+       [
+        16,
+        56,
+        "1"
+       ],
+       [
+        70,
+        56,
+        "2 glasses = twice"
+       ]
+      ],
+      "caption": "Bars showing one part of juice and four parts of water, then the same bars doubled to show two glasses."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Lemon sharbat, made bigger",
+     "need": "A lemon (a grown-up cuts and squeezes it), sugar, water, one spoon (the same one for everything), a jug, and 3 small glasses.",
+     "steps": [
+      {
+       "t": "One glass: 1 spoon of lemon juice, 1 spoon of sugar and 4 spoons of water. Stir. Taste a sip and say what it is like. This is the recipe for 1 glass. Its ratio is 1 : 1 : 4."
+      },
+      {
+       "t": "Now work it out on paper before you make it: for 3 glasses, how many spoons of lemon juice, sugar and water? Write the numbers."
+      },
+      {
+       "t": "Make the 3-glass jug with exactly the spoons you worked out. Taste it. Does it taste like the 1-glass one?"
+      },
+      {
+       "t": "Try a wrong one on purpose: 3 spoons of juice, 3 of sugar, but only 4 spoons of water (as you would for 1 glass). Taste a tiny sip. What went wrong with the balance?"
+      }
+     ],
+     "record": [
+      {
+       "k": "j3",
+       "label": "Spoons of lemon juice for 3 glasses",
+       "unit": "spoons"
+      },
+      {
+       "k": "w3",
+       "label": "Spoons of water for 3 glasses",
+       "unit": "spoons"
+      },
+      {
+       "k": "same",
+       "label": "Did the 3-glass jug taste like the 1-glass? (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up cuts the lemon. Wash your hands before you handle food."
+    },
+    {
+     "type": "predict",
+     "q": "Your recipe makes 1 glass from 1 spoon of lemon juice, 1 spoon of sugar and 4 spoons of water. How much water for 5 glasses?",
+     "options": [
+      "9 spoons",
+      "20 spoons",
+      "5 spoons"
+     ],
+     "answer": 1,
+     "why": "20 spoons. Each glass needs 4 spoons of water, so 5 glasses need 5 × 4 = 20. If you said 9, you added 4 and 5 instead of multiplying: but 'five times as many glasses' means five times as much of everything."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Glasses of sharbat",
+      "min": 1,
+      "max": 8,
+      "start": 3,
+      "unit": "glasses",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "1 glass: 1 spoon of lemon juice, 1 of sugar, 4 of water."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "2 glasses: 2 spoons of lemon juice, 2 of sugar, 8 of water."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3 glasses: 3 spoons of lemon juice, 3 of sugar, 12 of water."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "4 glasses: 4 spoons of lemon juice, 4 of sugar, 16 of water."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5 glasses: 5 spoons of lemon juice, 5 of sugar, 20 of water."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "6 glasses: 6 spoons of lemon juice, 6 of sugar, 24 of water."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "7 glasses: 7 spoons of lemon juice, 7 of sugar, 28 of water."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "8 glasses: 8 spoons of lemon juice, 8 of sugar, 32 of water."
+       }
+      ]
+     },
+     "do": "Slide the number of glasses and read the spoons.",
+     "see": "Every number is the one-glass amount times the number of glasses. The taste stays the same, because every part grows by the same factor. That factor is the heart of proportion."
+    },
+    {
+     "type": "know",
+     "title": "Same factor on every part",
+     "text": "A ratio says how parts compare: 1 : 1 : 4 means for every 1 spoon of juice, 1 of sugar and 4 of water. To scale a recipe, multiply every part by the same number. Double the juice, double the sugar, double the water. The ratio stays the same, so the taste does too.\n\nThe same idea answers many everyday questions. If 3 notebooks cost ₹60, then one costs ₹20 (60 ÷ 3), and 5 cost ₹100 (20 × 5). Find the price of one, then scale. This is the 'rule of three', and it is one of the most used pieces of mathematics in the world.\n\nBe careful with a different kind of rule: more helpers means less time. If one person paints a wall in 12 hours, then 2 people, working at the same speed, do it in 6 hours. The time shrinks as the number of people grows. (Real jobs have limits: too many people crowd each other.)",
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "math",
+     "title": "Rule of three, scaling, and teamwork",
+     "text": "Find the price or amount of ONE, then multiply. For teamwork, find the whole job as 'person-hours'.",
+     "worked": [
+      {
+       "t": "3 notebooks cost ₹60. One costs",
+       "eq": "60 ÷ 3 = 20"
+      },
+      {
+       "t": "So 5 notebooks cost",
+       "eq": "20 × 5 = 100"
+      },
+      {
+       "t": "A job takes 1 person 12 hours: 12 person-hours. With 3 people at the same speed",
+       "eq": "12 ÷ 3 = 4 hours"
+      },
+      {
+       "t": "With 5 people",
+       "eq": "12 ÷ 5 = 2.4 hours (2 hours 24 minutes)"
+      },
+      {
+       "t": "Fair wage: if one worker is paid ₹400 for a day's work, 6 days of work at the same rate",
+       "eq": "400 × 6 = ₹2,400"
+      }
+     ],
+     "ask": [
+      {
+       "q": "4 pens cost ₹48. What do 7 pens cost at the same price each?",
+       "a": "₹84",
+       "hint": "48 ÷ 4 = 12 for one."
+      },
+      {
+       "q": "A field takes 4 workers 6 days to weed. At the same speed, how long for 3 workers?",
+       "a": "8 days",
+       "hint": "4 × 6 = 24 worker-days. Then 24 ÷ 3."
+      },
+      {
+       "q": "Doubling a recipe that uses 2 cups of rice and 4 cups of water: how much of each?",
+       "a": "4 cups of rice and 8 cups of water",
+       "hint": "Multiply every part by 2."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Ela Bhatt",
+     "when": "1933 to 2022; she started SEWA in 1972",
+     "where": "Ahmedabad, Gujarat",
+     "text": "Ela Bhatt founded the Self Employed Women's Association (SEWA), a union of women who work for themselves: vegetable sellers, cart-pullers, weavers, home-based workers, and others who were not covered by any wage rule. Their work was real, but nobody had set a fair pay. SEWA helped the women to count their hours, set their prices, and organise, so that they were paid fairly and could save. Fair pay is a ratio too: the work done on one side, and what is paid for it on the other.",
+     "credit": "SEWA is a movement of thousands of women; Ela Bhatt started it, and the women themselves made it what it is."
+    },
+    {
+     "type": "history",
+     "title": "The rule of three in old India",
+     "text": "In Sanskrit books the rule of three is called trairashika, which means 'having three quantities': three numbers you are given, and a fourth you find. Indian mathematical books, from Aryabhata's in 499 CE onwards, explain it carefully, for use with money, grain, cloth, time and distance. The method crossed to the Arabic-speaking world and then to Europe, where it was a big part of what traders and shopkeepers learned for hundreds of years.",
+     "when": "in written form for at least 1,500 years"
+    },
+    {
+     "type": "open",
+     "q": "What is a 'fair' share?",
+     "views": [
+      {
+       "who": "John Rawls (philosopher, in a 1971 book, A Theory of Justice)",
+       "view": "Imagine you must choose the rules of a society before you know who you will be in it. Many people would then choose rules that treat the weakest person well."
+      },
+      {
+       "who": "Amartya Sen (born 1933 in Santiniketan, an Indian economist and philosopher)",
+       "view": "Fairness is not only about dividing things equally. It is also about what people are really able to do with what they have: someone who needs more care or food may need a bigger share to be equal in what really matters."
+      },
+      {
+       "who": "Many community kitchens, such as a temple or gurdwara kitchen",
+       "view": "Many give the same food to all who come, whatever they can pay. This is a different idea of fair, 'everyone eats'."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your sharbat recipe as a ratio and the spoons for 1, 3 and 5 glasses in a table. Add a rule of three problem of your own from your home (a price, a recipe, a trip).",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "doubling",
+   "n": 9,
+   "title": "Doubling: the rice on the chessboard",
+   "question": "Why does something that doubles get huge so fast?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Fold a sheet of paper in half. Fold it in half again. Every fold doubles the layers: 2, 4, 8, 16. Few people can fold a paper more than seven or eight times. A pattern that adds the same amount each step (session 2) grows slowly and steadily. A pattern that doubles at each step starts small and then runs away. Doubling is the most surprising thing in all of algebra.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 72,
+      "items": [
+       [
+        "fill",
+        "M10 6h7v7h-7ZM24 6h7v7h-7ZM38 6h7v7h-7ZM52 6h7v7h-7ZM17 13h7v7h-7ZM31 13h7v7h-7ZM45 13h7v7h-7ZM59 13h7v7h-7ZM10 20h7v7h-7ZM24 20h7v7h-7ZM38 20h7v7h-7ZM52 20h7v7h-7ZM17 27h7v7h-7ZM31 27h7v7h-7ZM45 27h7v7h-7ZM59 27h7v7h-7ZM10 34h7v7h-7ZM24 34h7v7h-7ZM38 34h7v7h-7ZM52 34h7v7h-7ZM17 41h7v7h-7ZM31 41h7v7h-7ZM45 41h7v7h-7ZM59 41h7v7h-7ZM10 48h7v7h-7ZM24 48h7v7h-7ZM38 48h7v7h-7ZM52 48h7v7h-7ZM17 55h7v7h-7ZM31 55h7v7h-7ZM45 55h7v7h-7ZM59 55h7v7h-7Z"
+       ],
+       [
+        "thin",
+        "M10 6h56v56h-56Z"
+       ],
+       [
+        "red",
+        "M70 22L112 22M110.1 23.1L112 22L110.1 20.9"
+       ]
+      ],
+      "text": [
+       [
+        38,
+        70,
+        "64 squares"
+       ],
+       [
+        92,
+        16,
+        "1, 2, 4, 8, ..."
+       ]
+      ],
+      "caption": "A chessboard of 64 squares, with a line of numbers that double from 1, then 2, 4, 8."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Rice on eight squares",
+     "need": "A sheet of paper, a pencil, a handful of rice or dal (a few hundred grains), and a plate.",
+     "steps": [
+      {
+       "t": "Draw a row of 8 big squares on the paper, like the first row of a chessboard. Number them 1 to 8."
+      },
+      {
+       "t": "Put 1 grain on the first square, 2 grains on the second, 4 on the third, 8 on the fourth. Keep doubling: each square gets twice as many as the one before."
+      },
+      {
+       "t": "Count each square as you go, in groups of 5 if you like. By the 8th square, how many grains? Write each number on its square."
+      },
+      {
+       "t": "Add all eight squares together. How many grains in the whole row? Compare it with the number on the last square. Do you see anything?"
+      },
+      {
+       "t": "Now guess, before you do any more: what would be on the first square of the second row (square 9)?"
+      }
+     ],
+     "record": [
+      {
+       "k": "sq5",
+       "label": "Grains on square 5",
+       "unit": "grains"
+      },
+      {
+       "k": "sq8",
+       "label": "Grains on square 8",
+       "unit": "grains"
+      },
+      {
+       "k": "all8",
+       "label": "Grains in the whole row of 8",
+       "unit": "grains"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Offer A: ₹1,000 every day for 30 days. Offer B: ₹1 on day 1, ₹2 on day 2, ₹4 on day 3, doubling every day for 30 days. Which pays more over the 30 days?",
+     "options": [
+      "Offer A, it starts so much bigger",
+      "Offer B, by far",
+      "They are about the same"
+     ],
+     "answer": 1,
+     "why": "Offer B, by far. Offer A pays ₹30,000 in all. Offer B pays ₹536,870,912 on day 30 alone, and ₹1,073,741,823 over the 30 days. Offer B pays less each day than Offer A for the first 10 days, but from day 11 it pays more each day (₹1,024), and its total passes Offer A's total on about day 14. After that it races away. Most people choose A on first look; that is why doubling surprises everyone."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Rupees on a day",
+      "steps": [
+       0,
+       29,
+       0
+      ],
+      "start": 1,
+      "factor": 2,
+      "step": "days after day 1",
+      "unit": "₹"
+     },
+     "do": "Slide the steps from 0 to 29 and watch the bars.",
+     "see": "At step 0 you have ₹1. By step 10 it is ₹1,024. By step 20 it is ₹1,048,576, over a million. By step 29, which is day 30, it is ₹536,870,912. The last few bars are far bigger than all the bars before them put together."
+    },
+    {
+     "type": "know",
+     "title": "Doubling: powers of 2",
+     "text": "Doubling again and again is written 2 × 2 × 2 and so on. We write a small raised number to show how many 2s: 2 with a small 3 means 2 × 2 × 2 = 8. Square 1 has 1 grain, which is 2 to the power 0. Square 4 has 8 grains, 2 to the power 3. Square 20 has 524,288 grains.\n\nA wonderful fact: the total of all squares so far is always one less than the next square. Squares 1 to 8 give 1 + 2 + 4 + 8 + 16 + 32 + 64 + 128 = 255, and square 9 would be 256. Check it with your rice!\n\nThe same thing happens in living places. A bacterium (a one-celled someone) in a good place can split in two roughly every twenty minutes in the best conditions of a laboratory. Then each of those splits again. If nothing stopped them, they would soon be too many to count. In the real world, food runs out and many are eaten or washed away, so doubling always stops somewhere.",
+     "unit": "math.number-sense.place-value"
+    },
+    {
+     "type": "math",
+     "title": "The whole chessboard",
+     "text": "Square 64 holds 2 doubled 63 times. The numbers are too large to feel, but we can write them exactly.",
+     "worked": [
+      {
+       "t": "Grains on square 10",
+       "eq": "2 to the power 9 = 512"
+      },
+      {
+       "t": "Total on squares 1 to 10 is one less than square 11 (1,024)",
+       "eq": "1,023"
+      },
+      {
+       "t": "Grains on square 64",
+       "eq": "9,223,372,036,854,775,808"
+      },
+      {
+       "t": "Grains on the whole board (one less than 2 to the power 64)",
+       "eq": "18,446,744,073,709,551,615"
+      },
+      {
+       "t": "That number has 20 digits: more than eighteen quintillion. No one could grow or count that many grains.",
+       "eq": "≈ 1.8 × 10 to the power 19"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is on square 6 if square 1 has 1 grain?",
+       "a": "32",
+       "hint": "1, 2, 4, 8, 16, 32."
+      },
+      {
+       "q": "All of squares 1 to 5 together?",
+       "a": "31",
+       "hint": "One less than square 6, which holds 32."
+      },
+      {
+       "q": "A paper 0.1 mm thick is folded 10 times (if you could). How many layers?",
+       "a": "1,024 layers",
+       "hint": "Each fold doubles, 2 to the power 10."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Two stories of the chessboard: Sissa, and Ambalappuzha",
+     "text": "The story goes like this. A king loved the game of chess (chaturanga, which most historians believe began in India, about 1,500 years ago). A wise man invented it, or taught it, and asked for a reward: one grain of rice on the first square, two on the second, doubling on each. The king agreed, thinking it a small price, and then his stores could not pay it. In some tellings the wise man is a Brahmin called Sissa.\n\nIn Kerala there is another telling. At the temple of Ambalappuzha, the story says that Lord Krishna came as a sage and played the king of Chembakassery. The sage's prize was the rice on the squares, and the king could not pay it. The king agreed to serve paal payasam (sweet rice pudding with milk) free to pilgrims every day until the debt was paid. Paal payasam is still the temple's famous offering. These are legends: the stories differ in who played whom, and no record shows the game really happened. But the mathematics of the story is true.",
+     "when": "a legend; the temple's pudding tradition is long-standing"
+    },
+    {
+     "type": "open",
+     "q": "Where did the chessboard-and-rice story begin?",
+     "views": [
+      {
+       "who": "Many tellers in Kerala",
+       "view": "The story belongs to the Ambalappuzha temple, where the pudding is still offered each day."
+      },
+      {
+       "who": "Tellers of the Sissa story, in many languages",
+       "view": "The tale of a wise man, a king and a chessboard is told in the Arabic and Persian world and in India, with different names. We do not know which version is oldest."
+      },
+      {
+       "who": "Historians of chess",
+       "view": "Chess seems to have grown from the Indian game chaturanga, but exactly when and where it began is still discussed."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table of the doubling rupees for days 1 to 10 and write how much you would have on day 10 and in total. Write why the 'total so far' is always one less than the next number.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "arcs",
+   "n": 10,
+   "title": "Curves: the fence puzzle and the thrown ball",
+   "question": "Why does a ball fly in an arc, and which rectangle holds the most with the same fence?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A farmer has 20 metres of fence and wants the biggest pen for her goats. She can make it long and thin, or short and fat. Does it matter? And when you toss a ball to a friend, it does not go in a straight line; it makes a curve. These two things look different, but they have the same kind of rule hiding in them. Up to now our graphs were straight lines. Today the line bends.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 70,
+      "items": [
+       [
+        "fill",
+        "M10 12h60v12h-60Z"
+       ],
+       [
+        "fill",
+        "M10 32h36v28h-36Z"
+       ],
+       [
+        "cut",
+        "M80 56Q100 6 124 56"
+       ]
+      ],
+      "text": [
+       [
+        40,
+        20,
+        "long and thin"
+       ],
+       [
+        28,
+        50,
+        "fatter"
+       ],
+       [
+        102,
+        64,
+        "a ball's arc"
+       ]
+      ],
+      "caption": "Two rectangles drawn with the same fence length, one long and thin and one fatter, beside a curved arc like a thrown ball's path."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The fence puzzle on squared paper",
+     "need": "Squared paper (1 cm squares), a pencil and ruler, and a crumpled ball of paper and a bucket or basket.",
+     "steps": [
+      {
+       "t": "The fence has 20 squares of length. A rectangle with width w and length l has fence 2w + 2l = 20, so w + l = 10. Draw the rectangle with w = 1 and l = 9 on the squared paper. Count its squares: its area."
+      },
+      {
+       "t": "Draw w = 2 and l = 8. Then w = 3, w = 4, w = 5. Count the area of each (or multiply w × l). Write them in a table: w, l, area."
+      },
+      {
+       "t": "Keep going to w = 9. What do you notice about the areas when you go down the table after w = 5?"
+      },
+      {
+       "t": "Which w gives the biggest area? What kind of rectangle is that?"
+      },
+      {
+       "t": "Now go outside or to a clear space. Gently toss the crumpled paper ball up and over to a bucket 2 metres away, and watch the shape of its path. Is the path a straight line? Where is it highest?"
+      }
+     ],
+     "record": [
+      {
+       "k": "a1",
+       "label": "Area when w = 1",
+       "unit": "sq units"
+      },
+      {
+       "k": "a3",
+       "label": "Area when w = 3",
+       "unit": "sq units"
+      },
+      {
+       "k": "a5",
+       "label": "Area when w = 5",
+       "unit": "sq units"
+      },
+      {
+       "k": "best",
+       "label": "The width with the biggest area",
+       "unit": ""
+      }
+     ],
+     "safety": "Toss soft paper only, away from windows and from people."
+    },
+    {
+     "type": "predict",
+     "q": "With a 20-unit fence, which shape holds the most?",
+     "options": [
+      "A long thin rectangle, 1 by 9",
+      "A square, 5 by 5",
+      "A rectangle 2 by 8"
+     ],
+     "answer": 1,
+     "why": "The square, with an area of 25. The long thin rectangle 1 by 9 holds only 9, and 2 by 8 holds 16. For a fixed fence, the square holds most. Check your table: {a1}, {a3}, {a5}."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Width of the pen (the fence is 20 in all, so width + length = 10)",
+      "min": 1,
+      "max": 9,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Width 1, length 9: area 9 square units."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Width 2, length 8: area 16 square units."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Width 3, length 7: area 21 square units."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Width 4, length 6: area 24 square units."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Width 5, length 5: a square, and area 25: the biggest."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Width 6, length 4: area 24 square units."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Width 7, length 3: area 21 square units."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Width 8, length 2: area 16 square units."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "Width 9, length 1: area 9 square units."
+       }
+      ]
+     },
+     "do": "Slide the width from 1 to 9 and watch the area.",
+     "see": "The area goes up, reaches a top at 5 and comes back down in the same way: 9, 16, 21, 24, 25, 24, 21, 16, 9. The numbers are the same on both sides of the middle. A picture of this rule is a hill, a curve called a parabola."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "throw",
+      "angle": [
+       10,
+       80,
+       45
+      ],
+      "speed": [
+       5,
+       40,
+       20
+      ],
+      "drag": true
+     },
+     "do": "Change the angle and the speed, and keep the dotted trail of a few throws to compare.",
+     "see": "The path is a curve, high in the middle and level on both sides. It is a hill-shaped curve just like your fence puzzle. Find the angle that sends the ball furthest. With no drag it is 45 degrees; with drag a little less. Why do you think it is the middle angle, not the highest or lowest?"
+    },
+    {
+     "type": "know",
+     "title": "A hill-shaped rule",
+     "text": "Last time the rules went up by the same step each time and made straight lines. Now a rule where the answer goes up by a growing step, then comes back down, makes a hill. In the fence, the area is w × (10 − w). This is 10w − w × w. A rule with w × w in it is called a quadratic, and its picture is the parabola.\n\nA thrown ball makes a parabola because gravity pulls it down at the same rate all the time while it moves forward at a steady speed. Up, slowing, stop, down, speeding: the same story, forward and backward. That is why the arc is the same on both sides, without drag.\n\nThe top of the hill is the biggest area, or the highest point of the throw. Finding the top of a hill is a very common question: the most food from a field, the cheapest cost, the highest point of a bridge. Many of them are quadratics.",
+     "unit": "sci.gravity.falling"
+    },
+    {
+     "type": "math",
+     "title": "Why the square wins",
+     "text": "The width is w and the length is 10 − w. Try pairs on each side of 5, and notice the symmetry.",
+     "worked": [
+      {
+       "t": "Area as a rule",
+       "eq": "area = w × (10 − w)"
+      },
+      {
+       "t": "At w = 4 and w = 6 (equal distance from 5)",
+       "eq": "4 × 6 = 24 and 6 × 4 = 24"
+      },
+      {
+       "t": "The two numbers that add to 10 and multiply to the biggest answer are equal",
+       "eq": "5 × 5 = 25"
+      },
+      {
+       "t": "With a 40 m fence, w + l = 20. The best is the square",
+       "eq": "10 × 10 = 100 square m"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A 16 m fence: what is the best rectangle, and its area?",
+       "a": "4 m by 4 m, area 16 square m",
+       "hint": "w + l = 8. The square is 4 by 4."
+      },
+      {
+       "q": "With a 20 m fence, what area do you get with w = 2?",
+       "a": "16",
+       "hint": "2 × 8"
+      },
+      {
+       "q": "Can two different widths give the same area? Give an example.",
+       "a": "Yes: w = 3 and w = 7 both give 21.",
+       "hint": "Look at your table: 21 appears twice."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Brahmagupta, Sridhara and the Babylonians",
+     "when": "Babylon: about 4,000 years ago; Brahmagupta: 628 CE; Sridhara: after Brahmagupta, exact dates uncertain",
+     "where": "Babylon (today's Iraq); Rajasthan (Brahmagupta); Sridhara's home and dates are not certain",
+     "text": "Quadratic puzzles are very old. Scratched into clay tablets in Babylon, about 4,000 years ago, are problems about rectangles whose sides we must find. In India, Brahmagupta's 628 book gave a rule for solving quadratic equations. A later Indian writer, Sridhara, is credited with an early statement of the method that today's schools call the quadratic formula. Bhaskara II, writing about it centuries later, names Sridhara. So a method you may learn at school was shaped by many hands in many countries over thousands of years.",
+     "credit": "The 'quadratic formula' is sometimes given a single European name; Indian books name Sridhara, and earlier forms of the rule appear in Brahmagupta."
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your fence table and the hill of areas as a graph (width across, area up). Draw the path of your paper toss as a hill on the same sheet. Write one sentence on what is the same between them.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "n": 11,
+   "title": "Women and men who made algebra, in India and beyond",
+   "question": "Who made algebra, and why do so many of their names go unheard?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "So far we have met Brahmagupta, al-Khwarizmi, Bhaskara, Aryabhata, Recorde and Descartes. Algebra grew over about 4,000 years in many countries. Almost every name in the old books is a man, but that is partly because in many times and places women were kept out of schools and their work was not written down, or was written under someone else's name. Today we look for the women too, and we find them: some of them are alive and working now.",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "thin",
+        "M8 34L126 34"
+       ],
+       [
+        "dark",
+        "M12 34A2 2 0 1 0 16 34A2 2 0 1 0 12 34ZM38 34A2 2 0 1 0 42 34A2 2 0 1 0 38 34ZM58 34A2 2 0 1 0 62 34A2 2 0 1 0 58 34ZM78 34A2 2 0 1 0 82 34A2 2 0 1 0 78 34ZM98 34A2 2 0 1 0 102 34A2 2 0 1 0 98 34ZM118 34A2 2 0 1 0 122 34A2 2 0 1 0 118 34Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        28,
+        "Babylon"
+       ],
+       [
+        40,
+        46,
+        "Aryabhata"
+       ],
+       [
+        60,
+        28,
+        "Brahmagupta"
+       ],
+       [
+        80,
+        46,
+        "al-Khwarizmi"
+       ],
+       [
+        100,
+        28,
+        "Bhaskara II"
+       ],
+       [
+        120,
+        46,
+        "Recorde"
+       ]
+      ],
+      "caption": "A line of time with six dots marking some who shaped algebra, from Babylon about 4,000 years ago to Robert Recorde in 1557."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Interview: rules at work",
+     "need": "Paper, a pencil, and two or three people at home or nearby: a parent, a shopkeeper, a nurse, a tailor, a carpenter, a farmer, an auto driver.",
+     "steps": [
+      {
+       "t": "Choose two people who work. Ask each one: 'Do you use a rule, a table or a formula in your work, even if you never write it with letters?' Examples: how much cloth, how much medicine for a child's weight, how much rice for the whole house."
+      },
+      {
+       "t": "Write down the rule in words, then write it with letters, as you did in session 3."
+      },
+      {
+       "t": "Ask them: 'Where did you learn it? From whom?' Many answers will be a person: a mother, a teacher, an old worker. That is where much of algebra has always been passed on."
+      },
+      {
+       "t": "Choose one rule and draw its table of 4 numbers. Does it make a straight line or a curve if you drew it as a graph?"
+      }
+     ],
+     "record": [
+      {
+       "k": "who1",
+       "label": "Who you asked (job, not name, if they prefer)",
+       "unit": ""
+      },
+      {
+       "k": "rule1",
+       "label": "Their rule in words",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Steps away from 15 on each side",
+      "min": 0,
+      "max": 7,
+      "start": 2,
+      "unit": "steps",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "15 × 15 = 225. Same as 225 − 0."
+       },
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "14 × 16 = 224. Same as 225 − 1."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "13 × 17 = 221. Same as 225 − 4."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "12 × 18 = 216. Same as 225 − 9."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "11 × 19 = 209. Same as 225 − 16."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "10 × 20 = 200. Same as 225 − 25."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "9 × 21 = 189. Same as 225 − 36."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "8 × 22 = 176. Same as 225 − 49."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 7 and read the products.",
+     "see": "The two numbers (15 minus k) and (15 plus k) always multiply to 225 minus k × k. That is the same as 15 × 15 take away the little square. The pattern in letters is (a − b) × (a + b) = a × a − b × b. A quick way to multiply in your head."
+    },
+    {
+     "type": "math",
+     "title": "Mental multiplying with a letter rule",
+     "text": "Shakuntala Devi (below) multiplied in her head at great speed. One of the ways that helps anyone is a rule in letters: (a − b) × (a + b) = a × a − b × b. It works when two numbers sit the same distance on each side of an easy number.",
+     "worked": [
+      {
+       "t": "13 × 17: both are 2 from 15",
+       "eq": "15 × 15 − 2 × 2 = 225 − 4 = 221"
+      },
+      {
+       "t": "98 × 102: both are 2 from 100",
+       "eq": "100 × 100 − 2 × 2 = 9996"
+      },
+      {
+       "t": "Check 13 × 17 the long way",
+       "eq": "13 × 17 = 221 ✓"
+      }
+     ],
+     "ask": [
+      {
+       "q": "19 × 21",
+       "a": "399",
+       "hint": "Both are 1 from 20. 400 − 1."
+      },
+      {
+       "q": "48 × 52",
+       "a": "2496",
+       "hint": "Both are 2 from 50. 2500 − 4."
+      },
+      {
+       "q": "99 × 101",
+       "a": "9999",
+       "hint": "Both are 1 from 100."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Shakuntala Devi",
+     "when": "1929 to 2013",
+     "where": "India (she travelled to show her skill in many countries)",
+     "text": "Shakuntala Devi became famous as the 'human computer'. In 1980 at Imperial College in London she multiplied two 13-digit numbers in her head. Guinness reported 28 seconds. Her fame came from performances. Doing sums fast is not the same as doing mathematics, but it needs a great feel for number patterns, and she showed that many people can love numbers.",
+     "credit": "She was often called a 'wizard' or a 'computer' rather than a mathematician; people were slow to call a woman who loved numbers a mathematician."
+    },
+    {
+     "type": "people",
+     "who": "Raman Parimala and Neena Gupta",
+     "when": "Parimala born 1948; Neena Gupta is a working mathematician today",
+     "where": "Parimala: born in Mayiladuthurai, Tamil Nadu, studied in Chennai (Madras) and Mumbai (Bombay), now at Emory University, USA. Gupta: Indian Statistical Institute, Kolkata",
+     "text": "Raman Parimala is one of India's great algebraists. She studies the deep structure of 'rules and their solutions' (quadratic forms, among other things). She won the Shanti Swarup Bhatnagar Prize in 1987 and gave a main talk at the International Congress of Mathematicians in Hyderabad in 2010. Neena Gupta, at the Indian Statistical Institute in Kolkata, solved in 2014 a question about algebra that the mathematician Oscar Zariski had asked in 1949: it had been open for 65 years in one setting. Both women show that algebra in India is not only history.",
+     "credit": "Parimala and Gupta both trained in India, and their work builds on that of many teachers and colleagues."
+    },
+    {
+     "type": "people",
+     "who": "Emmy Noether, Hypatia and Sophie Germain",
+     "when": "Noether 1882 to 1935; Hypatia, died 415; Germain 1776 to 1831",
+     "where": "Germany; Alexandria; France",
+     "text": "Emmy Noether changed algebra from solving equations to studying the structures behind them; her ideas are in the algebra university students learn today. For years she lectured without pay or a proper job, and some of her lectures at Göttingen were first advertised under the name of David Hilbert, a famous male colleague. Hypatia of Alexandria taught mathematics and astronomy and died in 415; later writers say she wrote about Diophantus's book of hidden-number puzzles, though the evidence is not settled. Sophie Germain, kept out of university classes, borrowed the name 'Monsieur Le Blanc' to send her ideas to the great mathematicians Lagrange and Gauss. When Gauss learned she was a woman, he wrote to praise her.",
+     "credit": "Noether's lectures were announced under Hilbert's name; Germain used a man's name to be read. In each case the work was done by a woman and the credit was held back."
+    },
+    {
+     "type": "history",
+     "title": "Ramanujan and the mathematicians of Kerala",
+     "text": "Srinivasa Ramanujan (1887 to 1920), born in Erode, grew up in Kumbakonam in Tamil Nadu. Almost on his own, with few books, he found formulas that surprised the world. In 1914 he went to Cambridge to work with G. H. Hardy, and he died young, back in India. Hundreds of years before him, in Kerala, a group of mathematicians began with Madhava of Sangamagrama (about 1340 to 1425), who found formulas using endless sums for sines and for pi. Their work is sometimes called the Kerala school and it was written in Malayalam and Sanskrit. How far it reached other countries is still being studied.",
+     "when": "about 1400; 1887 to 1920"
+    },
+    {
+     "type": "open",
+     "q": "Why were so many women left out of the stories of mathematics?",
+     "views": [
+      {
+       "who": "Margaret Rossiter (historian of science, who named this the 'Matilda effect' in 1993)",
+       "view": "Over and over, the work of women in science was credited to a man near them, and she gave this pattern a name."
+      },
+      {
+       "who": "Many mathematicians and teachers today",
+       "view": "Girls and children from poorer families still often hear that maths is 'not for them'. They say it is not true of any child, and they work to find and write about the people left out."
+      },
+      {
+       "who": "Historians of mathematics in India",
+       "view": "Many old books name only their male authors, and so little is known about women who did mathematics at home or in temples. Honest history says: we do not know, rather than: there were none."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write about one person from this session whom you would like to meet, and one question you would ask. Add your interview rule from the try, with a drawing of its table.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "puzzlepage",
+   "n": 12,
+   "title": "Your own puzzle page",
+   "question": "Can I invent a rule puzzle that a friend can solve, and prove it works?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A person who solves a puzzle is a detective. A person who makes one is more like a magician: they choose the secret first, then lay the clues so that someone can follow them to it. Every puzzle in this journey was made like that. Today you are the puzzle-maker. You will use the balance (session 1), the number machine (2), letters (3), working backwards (4), formulas (5), graphs (6), two clues (7), ratios (8), doubling (9) and curves (10).",
+     "pic": {
+      "k": "draw",
+      "w": 130,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M8 16h28v28h-28Z"
+       ],
+       [
+        "cut",
+        "M48 16h28v28h-28Z"
+       ],
+       [
+        "dark",
+        "M88 16h28v28h-28Z"
+       ],
+       [
+        "thin",
+        "M38 30L46 30M78 30L86 30"
+       ]
+      ],
+      "text": [
+       [
+        22,
+        34,
+        "secret"
+       ],
+       [
+        62,
+        34,
+        "clues"
+       ],
+       [
+        102,
+        34,
+        "puzzle"
+       ],
+       [
+        62,
+        54,
+        "made in this order"
+       ]
+      ],
+      "caption": "Three boxes in a row: the secret, then the clues, then the finished puzzle. The puzzle maker works from left to right."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a puzzle page and test it on a friend",
+     "need": "A clean sheet of paper (or two), pencils, a ruler, coins or sticks if you want, and a friend or family member to test it.",
+     "steps": [
+      {
+       "t": "Puzzle 1: a machine. Choose a rule (for example 'times 4, take away 3'). Write its table for 4 or 5 numbers. Leave the rule off. Ask: what is the rule, and what comes out for 10?"
+      },
+      {
+       "t": "Puzzle 2: a balance. Choose a secret number for a bag. Draw a balance with the bag and some coins on each side so that it comes out right. Ask: how many coins are in the bag?"
+      },
+      {
+       "t": "Puzzle 3: two clues. Choose two prices (say pen and notebook). Write two clues like session 7, from your secret numbers, and check that your clues give your prices and no others."
+      },
+      {
+       "t": "Puzzle 4: a trick. Write 5 steps like the think-of-a-number trick, where the ending is always the same. Check it with 3 different starting numbers, then with n."
+      },
+      {
+       "t": "Give the page to a friend. Do not help. Watch where they get stuck and write down how many tries they needed. Then fix any clue that was unclear. Write the answers on the back."
+      }
+     ],
+     "record": [
+      {
+       "k": "rule",
+       "label": "The rule of your machine puzzle",
+       "unit": ""
+      },
+      {
+       "k": "tries",
+       "label": "Tries your friend needed for puzzle 1",
+       "unit": "tries"
+      },
+      {
+       "k": "stuck",
+       "label": "Which puzzle was hardest for your friend",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "A puzzle-maker writes the table: in 1, 2, 3 gives out 5, 8, 11. What comes out for 10?",
+     "options": [
+      "14",
+      "32",
+      "50"
+     ],
+     "answer": 1,
+     "why": "32. The table goes up by 3 each time, so the rule is 'times 3, plus 2'. For 10: 10 × 3 + 2 = 32. Notice how the puzzle-maker chose the rule first (the secret), then wrote the table (the clues). That is exactly the order you used."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Starting number for the rule: if even, halve it; if odd, times 3 plus 1",
+      "min": 1,
+      "max": 10,
+      "start": 6,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Start 1: already at 1."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Start 2: 2 → 1. 1 steps to reach 1."
+       },
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "Start 3: 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1. 7 steps to reach 1."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "Start 4: 4 → 2 → 1. 2 steps to reach 1."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "Start 5: 5 → 16 → 8 → 4 → 2 → 1. 5 steps to reach 1."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "Start 6: 6 → 3 → 10 → 5 → 16 → 8 → 4 → 2 → 1. 8 steps to reach 1."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "Start 7: 7 → 22 → 11 → 34 → 17 → 52 → 26 → 13 → 40 → 20 → 10 → 5 → 16 → 8 → 4 → 2 → 1. 16 steps to reach 1."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "Start 8: 8 → 4 → 2 → 1. 3 steps to reach 1."
+       },
+       {
+        "at": [
+         9,
+         9
+        ],
+        "say": "Start 9: 9 → 28 → 14 → 7 → 22 → 11 → 34 → 17 → 52 → 26 → 13 → 40 → 20 → 10 → 5 → 16 → 8 → 4 → 2 → 1. 19 steps to reach 1."
+       },
+       {
+        "at": [
+         10,
+         10
+        ],
+        "say": "Start 10: 10 → 5 → 16 → 8 → 4 → 2 → 1. 6 steps to reach 1."
+       }
+      ]
+     },
+     "do": "Slide the start from 1 to 10 and follow the path.",
+     "see": "Every start from 1 to 10 ends at 1, but some take a long and surprising route. Starting at 7 takes 16 steps and climbs up to 52 before it falls. Does it always reach 1, for every start? Nobody has been able to prove it. It is an open puzzle."
+    },
+    {
+     "type": "know",
+     "title": "What makes a puzzle good",
+     "text": "A good puzzle has one answer (or says how many answers there are). It gives enough clues, and no clue that is wrong. It can be checked: putting the answer back into every clue works. And it is the right size for the friend: not so easy that it is boring, not so hard that it is only frustrating.\n\nThe way to check your puzzle is to solve it yourself the other way. Make the secret first, then build the clues, then pretend you do not know the secret and solve it from the clues. If you get the secret back, the puzzle is sound.\n\nA puzzle page also needs a title, a small drawing, and the answers hidden on the back. People who make puzzle books for a living do the same, again and again, and test them on many people before printing.",
+     "unit": "math.logic.puzzles"
+    },
+    {
+     "type": "math",
+     "title": "Making puzzles backwards, and checking them",
+     "text": "Choose the answer first. Then compute the clues from it. Finally check that your clues really lead back to the answer.",
+     "worked": [
+      {
+       "t": "Secret: a rule 4n − 3. Table for n = 1, 2, 3, 4",
+       "eq": "1, 5, 9, 13"
+      },
+      {
+       "t": "Answer for n = 10",
+       "eq": "4 × 10 − 3 = 37"
+      },
+      {
+       "t": "Secret: pen is ₹8 and book is ₹15. Clue 1: pen + book",
+       "eq": "8 + 15 = 23"
+      },
+      {
+       "t": "Clue 2: two pens and a book",
+       "eq": "16 + 15 = 31"
+      },
+      {
+       "t": "Check that the two clues give back 8 and 15: clue 2 take clue 1 is one pen",
+       "eq": "31 − 23 = 8, then book = 23 − 8 = 15 ✓"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A machine does 'times 5, take away 2'. Write the out numbers for in 1, 2, 3.",
+       "a": "3, 8, 13",
+       "hint": "1 × 5 − 2 = 3."
+      },
+      {
+       "q": "Make clues for 'bag = 7' using a balance with 2 bags on one side.",
+       "a": "For example: 2 bags + 3 coins = 17 coins.",
+       "hint": "2 × 7 + 3 = 17."
+      },
+      {
+       "q": "Is 'two numbers add to 10' a good puzzle by itself?",
+       "a": "No. Many pairs work. You need a second clue.",
+       "hint": "List the pairs that add to 10."
+      }
+     ]
+    },
+    {
+     "type": "history",
+     "title": "Puzzles in old books",
+     "text": "Mathematicians in India often wrote puzzles in verse, to be read aloud and solved in the head or on a sand-board. Bhaskara II's Lilavati, written about 1150, is full of them, set among elephants, lotus ponds and bees. For many centuries the way to teach was to ask clever questions in a friendly voice. You are in a long line of puzzle-makers.",
+     "when": "about 1150 CE and since"
+    },
+    {
+     "type": "open",
+     "q": "Does the 'half if even, times 3 plus 1 if odd' rule always reach 1?",
+     "views": [
+      {
+       "who": "Lothar Collatz (who is thought to have first asked it in the 1930s)",
+       "view": "Starting from any whole number, the rule seems to end at 1, but there is no proof."
+      },
+      {
+       "who": "Mathematicians with computers",
+       "view": "Computers have tested the rule for enormous numbers and all of them reached 1. But a test is not a proof: there might be one huge number that does something different."
+      },
+      {
+       "who": "Mathematicians who study it by proof",
+       "view": "Some have proved partial results (for most numbers, in a certain sense), but the full question is unsolved. It is a good example of how simple a hard question can look."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Copy your best puzzle page neatly into your book: title, 4 puzzles, a small drawing, and the answers on the back. Write a short note about the one your friend liked best, and why.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Algebra Book",
+  "closing": "By the end your child has a book in their own hand: a ruler balance with a hidden-coin puzzle solved by taking the same from both sides, number machines and a stick-square pattern written as a rule in words and in letters, the think-of-a-number trick explained with n, a formula table for area, speed and a pretend taxi fare, a walk graph with two lines, coin and price puzzles with two clues, a scaled sharbat recipe and rule-of-three problems, a rice-doubling table, a fence puzzle and a thrown-ball arc drawn as hills, an interview with someone about the rules they use, and a puzzle page of four puzzles tested on a friend, with answers on the back."
+ }
+}

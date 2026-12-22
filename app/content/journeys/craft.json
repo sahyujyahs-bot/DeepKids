@@ -1,0 +1,2918 @@
+{
+ "id": "craft",
+ "name": "Craft",
+ "for": [
+  "Craft"
+ ],
+ "match": [
+  "craft",
+  "crafts",
+  "handmade",
+  "weaving",
+  "pottery",
+  "basket",
+  "knitting",
+  "crochet",
+  "macrame",
+  "paper craft",
+  "diy",
+  "handicraft",
+  "clay",
+  "dye",
+  "dyeing",
+  "beads",
+  "jewellery"
+ ],
+ "about": "A child who loves making things learns what craft really is: the hand, the material, and the people and places behind it. Over twelve sessions they dye cloth from the kitchen, weave, braid, make beads and clay, cut paper, make a puppet, meet the lost-wax idea, and learn about India's threadwork, GI tags and the women who stood up for makers, ending with a handmade gift and a tag that gives credit.",
+ "sessions": [
+  {
+   "id": "hand",
+   "n": 1,
+   "title": "The handmade hunt: who made it?",
+   "question": "What around me was made by a person's hands, and who was that person?",
+   "minutes": 25,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pick up a spoon, a bowl, a mat or a bangle at home. Turn it over. Is it perfectly even, or can you find a place where a finger pressed, a stitch went a little wide, or a line wobbles? Things made by machine are often exactly alike. Things made by hand are alike but never quite the same, and every one has a person behind it, even if no one wrote the name on it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M9 20A9 9 0 1 0 27 20A9 9 0 1 0 9 20Z"
+       ],
+       [
+        "fill",
+        "M33 20A9 9 0 1 0 51 20A9 9 0 1 0 33 20Z"
+       ],
+       [
+        "fill",
+        "M57 20A9 9 0 1 0 75 20A9 9 0 1 0 57 20Z"
+       ],
+       [
+        "fill",
+        "M81 20A9 9 0 1 0 99 20A9 9 0 1 0 81 20Z"
+       ],
+       [
+        "paper",
+        "M12 52L26 50L33 60L24 68L10 64Z"
+       ],
+       [
+        "paper",
+        "M40 50L55 53L58 64L46 69L37 60Z"
+       ],
+       [
+        "paper",
+        "M66 51L80 49L84 62L72 68L63 60Z"
+       ],
+       [
+        "paper",
+        "M92 52L105 55L104 66L94 68L88 60Z"
+       ]
+      ],
+      "text": [
+       [
+        55,
+        8,
+        "same"
+       ],
+       [
+        55,
+        44,
+        "each different"
+       ]
+      ],
+      "caption": "Top row: four circles exactly alike, as a machine makes them. Bottom row: four rounded shapes that are alike but each a little different, as hands make them."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The handmade hunt",
+     "need": "A notebook and a pencil. Nothing else. Walk through your home and look.",
+     "steps": [
+      {
+       "t": "Walk through every room for fifteen minutes. Look for ten things you think were made by hand: a woven mat, a clay pot, a wooden toy, a stitched cloth, a basket, a painted box, a bead string."
+      },
+      {
+       "t": "For each, look for the signs: little differences, a pressed fingermark, uneven stitches, a pattern that does not repeat exactly."
+      },
+      {
+       "t": "Sort what you find into three groups: made by hand, made by machine, and a bit of both (a machine-woven cloth with hand embroidery, for example)."
+      },
+      {
+       "t": "For each handmade thing, ask a grown-up: where did we get it, and do we know who made it or where it was made?"
+      },
+      {
+       "t": "Choose one thing and find out one more fact about its maker, even if it is only the town or the family name of the craft."
+      }
+     ],
+     "record": [
+      {
+       "k": "hmCount",
+       "label": "How many handmade things I found",
+       "unit": "things"
+      },
+      {
+       "k": "mcCount",
+       "label": "How many were made by machine",
+       "unit": "things"
+      },
+      {
+       "k": "maker",
+       "label": "One maker or place I found out about",
+       "unit": "word"
+      }
+     ]
+    },
+    {
+     "type": "try",
+     "title": "Tie your thumb down",
+     "need": "A soft cloth strip or a hair tie, a button, a bead, and a thread.",
+     "steps": [
+      {
+       "t": "Ask a helper to loosely tie your thumb against the side of your palm with the cloth, on the hand you write with. It must be loose and it must come off in one pull."
+      },
+      {
+       "t": "Try to pick up a bead from the table. Try to do up a button. Try to thread a thread through a bead."
+      },
+      {
+       "t": "Take the cloth off and do the same three jobs again. Which of the three jobs changed the most?"
+      }
+     ],
+     "record": [
+      {
+       "k": "thumbJob",
+       "label": "The job that got hardest with my thumb tied",
+       "unit": "word"
+      }
+     ],
+     "safety": "The cloth must be loose. Take it off at once if the hand feels tingly or sore."
+    },
+    {
+     "type": "predict",
+     "q": "With your thumb tied down, which job do you think is hardest?",
+     "options": [
+      "Waving hello",
+      "Picking up a tiny bead between two fingers",
+      "Making a fist"
+     ],
+     "answer": 1,
+     "why": "Waving and making a fist need little from the thumb. Picking up a tiny bead needs the thumb to meet a fingertip, a pinch, and almost every craft in this journey begins with that pinch. Did your own test agree? If it did not, that is a good finding to write down."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "joint",
+      "label": "Middle finger joint",
+      "deg": [
+       0,
+       100,
+       20
+      ]
+     },
+     "do": "Slide the joint from straight to bent. Then bend your own middle finger and find the knuckle that makes the same bend.",
+     "see": "A finger bends at joints, and each joint can only open and close, like a hinge. A hand does so many different jobs because it has so many hinges working together. The angles in the picture are about right for a typical finger; yours may bend a little more or less, and both are fine."
+    },
+    {
+     "type": "know",
+     "title": "A hand is a tool box",
+     "text": "Each of your hands has 27 bones. Many are small, and together with the muscles and joints they let the hand grip a hammer and then, a moment later, hold a needle. The thumb sits at a different angle from the fingers, so it can turn across the palm and touch the tip of each finger in turn. That pinch is why you can hold a bead, a brush, a pen and a thread.\n\nFingertips are full of touch nerves, so they can feel whether a thread is smooth or rough and whether clay is too wet. A potter feels the thickness of a pot wall; a weaver feels the tightness of the threads. This feeling is learned. Practice teaches the brain what to do, so a craftsperson's hands often know before the maker can say why.\n\nOther animals have hands and feet that do clever work too. A sunbird weaves a hanging nest, a weaver bird ties real knots, and a spider spins a net. Humans are one kind of animal that makes things by hand, and there is no need to feel above the others.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M30 70L28 40L34 38L36 50L38 22L44 22L45 48L48 18L54 18L54 48L58 24L64 24L63 52L70 38L76 42L66 70Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        14,
+        "thumb"
+       ],
+       [
+        95,
+        40,
+        "fingertips"
+       ]
+      ],
+      "caption": "A drawn hand with five fingers; the thumb is on the side and can turn to meet each fingertip."
+     },
+     "unit": "sci.body.bones-and-joints"
+    },
+    {
+     "type": "math",
+     "title": "Who gets what? A pretend price",
+     "text": "Let us make up a story to see how to share a price. These numbers are pretend. Real shares differ from place to place, and you will find out about real ones by asking.\n\nImagine a hand-embroidered scarf sells in a shop for 1,000 rupees. Imagine the maker received 200 rupees, the person who carried and sold it on received 300, and the shop kept 500. A share of a price is a fraction of the whole.",
+     "worked": [
+      {
+       "t": "The maker's share of 1,000 is 200. As a fraction:",
+       "eq": "200 ÷ 1000 = 2/10 = 1/5"
+      },
+      {
+       "t": "As a percent:",
+       "eq": "1/5 = 20 out of 100 = 20%"
+      },
+      {
+       "t": "Check that the three shares add up to the whole price:",
+       "eq": "200 + 300 + 500 = 1,000"
+      },
+      {
+       "t": "If the maker's share rose to 1/2, the maker would receive:",
+       "eq": "1000 ÷ 2 = 500 rupees"
+      }
+     ],
+     "ask": [
+      {
+       "q": "If the maker gets 1/5 of a 600 rupee basket, how many rupees is that?",
+       "a": "120",
+       "hint": "600 ÷ 5"
+      },
+      {
+       "q": "If the maker needed 3 hours to make the scarf and received 200 rupees, how many rupees per hour?",
+       "a": "About 67 (200 ÷ 3 = 66.6...)",
+       "hint": "Divide the money by the hours."
+      },
+      {
+       "q": "Find a handmade thing at home. Ask what it cost. Imagine a fair share for the maker and say why.",
+       "a": "Answers differ",
+       "hint": "There is no single right answer. Say your reasons."
+      }
+     ],
+     "unit": "math.money.money-in-life"
+    },
+    {
+     "type": "people",
+     "who": "Ela Bhatt",
+     "when": "born 1933, died 2022",
+     "where": "Ahmedabad, Gujarat",
+     "text": "Ela Bhatt was a lawyer who started the Self Employed Women's Association (SEWA) in 1972 in Ahmedabad. It brought together women who earned their living by their own work, such as selling vegetables, carrying loads, sewing and embroidering at home, and who were not counted as workers anywhere. Her idea was plain: work done by hand, even at home or on the street, is real work, and the workers should be paid fairly, join together and have a say. SEWA later started its own bank for these women, in the mid-1970s.",
+     "credit": "Millions of women's hand-work had been left out of the count of who works. Many were not named on what they made, and the shop or the label got the credit."
+    },
+    {
+     "type": "open",
+     "q": "Is handmade better than machine-made?",
+     "views": [
+      {
+       "who": "Makers who work by hand",
+       "view": "A hand-made thing carries the maker's skill and time, and its small differences are part of its beauty. Many hand-made things last because they can be mended."
+      },
+      {
+       "who": "Gandhi and the khadi movement",
+       "view": "Gandhi promoted hand-spun, hand-woven khadi from the 1920s as dignity and a livelihood for villagers. Others at the time argued that machines and mills could also give work and cheap cloth."
+      },
+      {
+       "who": "Families who need low prices",
+       "view": "Machine-made things are often cheaper, and for many families the price matters most."
+      },
+      {
+       "who": "Open",
+       "view": "Many people now use both: machines for what must be exact and cheap, hands for what carries a person's skill. Whether the maker is paid fairly matters in either case."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the handmade thing you chose and write its maker's name or place. Add a line: what do I want to find out about it?",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "dye",
+   "n": 2,
+   "title": "Colour from the kitchen: a three-day fair test",
+   "question": "Which kitchen colours stay on cloth after sun and washing?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Spill a little turmeric on a white shirt and it stays for a long time. Spill beetroot juice and it stains too. People have used plants to colour cloth for thousands of years, long before there were factories. Today you will colour small squares of cloth with three kitchen dyes, then test which colour stays after sun and washing. It takes three days, and the waiting is part of the work.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 14H30V36H8Z"
+       ],
+       [
+        "fill",
+        "M38 14H60V36H38Z"
+       ],
+       [
+        "soft",
+        "M68 14H90V36H68Z"
+       ],
+       [
+        "dark",
+        "M98 14H112V36H98Z"
+       ],
+       [
+        "paper",
+        "M8 50H30V72H8Z"
+       ],
+       [
+        "fill",
+        "M38 50H60V72H38Z"
+       ],
+       [
+        "soft",
+        "M68 50H90V72H68Z"
+       ],
+       [
+        "thin",
+        "M0 43L120 43"
+       ]
+      ],
+      "text": [
+       [
+        19,
+        10,
+        "turmeric"
+       ],
+       [
+        49,
+        10,
+        "onion"
+       ],
+       [
+        79,
+        10,
+        "beet"
+       ],
+       [
+        60,
+        46,
+        "day 3?"
+       ]
+      ],
+      "caption": "Three squares of cloth dyed yellow, brown and pink in the top row, and the same three in the bottom row, to be checked after sun and washing."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A three-day dye fair test",
+     "need": "Plain white cotton cloth (an old handkerchief or a torn pillow-case), cut into 12 equal squares by a grown-up. Turmeric powder, dry onion skins, a beetroot, alum powder (fitkari) from the kitchen or a chemist, three small pots or steel bowls, a stove (grown-up only), a spoon, soap, and a notebook.",
+     "steps": [
+      {
+       "t": "Day 1 (a grown-up does the hot steps). Wash the squares in plain water first so they are clean. Mark each square with a small thread-knot or a label on tape: T for turmeric, O for onion, B for beet."
+      },
+      {
+       "t": "The grown-up makes the mordant bath: about a teaspoon of alum in a pot of water, warm, not boiling. Put all 12 squares in for 20 minutes, then lift them out and squeeze. Alum helps the colour grip the cloth."
+      },
+      {
+       "t": "The grown-up makes three dye pots with the same amount of water in each: one with a teaspoon of turmeric, one with a cupful of onion skins, one with a grated beetroot. Simmer each for 20 minutes. This is the fair part: same water, same time. Let the pots cool."
+      },
+      {
+       "t": "Put 4 squares into each pot. Leave them for one hour, turning them with a spoon, then lift them out, squeeze and dry them in the shade overnight."
+      },
+      {
+       "t": "Day 2. Cut or fold each dyed square so you have 2 of each colour for the sun test and 2 for the wash test. Keep one square of each colour in a dark drawer as your 'before'. Put the sun squares on a windowsill in sunshine for the whole day."
+      },
+      {
+       "t": "Day 3. Wash the wash squares by hand in warm soapy water for one minute each. Dry them. Then lay each tested square next to its 'before' square from the drawer. Give each a score from 0 (all colour gone) to 5 (looks the same as before)."
+      }
+     ],
+     "record": [
+      {
+       "k": "tSun",
+       "label": "Turmeric after sun, score 0 to 5",
+       "unit": "score"
+      },
+      {
+       "k": "oSun",
+       "label": "Onion skin after sun, score 0 to 5",
+       "unit": "score"
+      },
+      {
+       "k": "bSun",
+       "label": "Beetroot after sun, score 0 to 5",
+       "unit": "score"
+      },
+      {
+       "k": "tWash",
+       "label": "Turmeric after washing, score 0 to 5",
+       "unit": "score"
+      },
+      {
+       "k": "oWash",
+       "label": "Onion skin after washing, score 0 to 5",
+       "unit": "score"
+      },
+      {
+       "k": "bWash",
+       "label": "Beetroot after washing, score 0 to 5",
+       "unit": "score"
+      }
+     ],
+     "safety": "A grown-up does everything with the stove and hot water. Never taste or drink the dyes, and wash your hands after. Alum is not food."
+    },
+    {
+     "type": "predict",
+     "q": "Why do we use the same amount of water and the same time in the pot for all three dyes?",
+     "options": [
+      "To make the dyes taste the same",
+      "So that the only difference between the three squares is the dye",
+      "Because three is a lucky number"
+     ],
+     "answer": 1,
+     "why": "This is what makes it a fair test. If one cloth sat in the pot for an hour and another for five minutes, you could not tell whether a colour was weak because of the dye or because of the time. Scientists change one thing and keep the rest the same."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How soapy the water is",
+      "min": 0,
+      "max": 100,
+      "start": 0,
+      "unit": "%",
+      "show": [
+       {
+        "at": [
+         0,
+         20
+        ],
+        "say": "Plain or hardly soapy water: turmeric water stays yellow."
+       },
+       {
+        "at": [
+         21,
+         60
+        ],
+        "say": "A little soap: the yellow starts to turn orange-brown."
+       },
+       {
+        "at": [
+         61,
+         100
+        ],
+        "say": "Very soapy: the turmeric turns a strong red-brown."
+       }
+      ]
+     },
+     "do": "Slide the soap up. Then really try it: put a little turmeric water on a spare cloth, and dab one spot with soapy water and another spot with plain water.",
+     "see": "Soap and some other things are what chemists call alkaline, and turmeric's colour changes when it meets them. This colour change is not a stain failing; it is the colour's own chemistry. It is also one reason turmeric changes in the wash. Lemon juice, which is sour, can bring the yellow back."
+    },
+    {
+     "type": "know",
+     "title": "Why colour sticks to cloth",
+     "text": "A dye is a coloured substance that can get into a thread and stay there. Cotton threads are made of plant fibre, and some dyes slip off them easily. A mordant, such as alum, is a helper: it sticks to the fibre and also to the dye, and so it holds the dye in the thread. The word 'mordant' comes from a word meaning 'to bite', but the bite is gentle: it is a grip, not a wound.\n\nPlants make colour in their leaves, roots, flowers, skins and bark. Indian dyers have used many: turmeric for yellow, madder root (manjishtha) for red, indigo leaves for blue, the lac made by tiny insects for a red-pink, pomegranate rind and myrobalan (harad) for yellows and browns, and marigold for orange-yellow. Mixing and layering them gives other colours: yellow over blue makes green.\n\nNo natural dye is simply 'better' than every other kind. Some natural dyes last for years, some fade quickly, and every dyeing uses water and heat. That is why you tested instead of guessing.",
+     "unit": "sci.plants.colours-of-fruit-and-flowers"
+    },
+    {
+     "type": "math",
+     "title": "Recipes and ratios",
+     "text": "A ratio compares amounts. A dye recipe is a ratio: for example 1 cup of onion skins to 4 cups of water, written 1 : 4. If you want to dye twice as much cloth, you keep the ratio by multiplying both numbers by the same thing, so 2 cups of skins to 8 cups of water. If you change only one number, the colour changes strength, and you have changed the test.",
+     "worked": [
+      {
+       "t": "The recipe:",
+       "eq": "1 cup skins : 4 cups water"
+      },
+      {
+       "t": "Double it:",
+       "eq": "2 cups skins : 8 cups water"
+      },
+      {
+       "t": "Make half:",
+       "eq": "1/2 cup skins : 2 cups water"
+      },
+      {
+       "t": "Keep the strength the same. The water is 4 times the skins every time:",
+       "eq": "4 × 2 = 8; 4 × 1/2 = 2"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How much water for 3 cups of onion skins at 1 : 4?",
+       "a": "12 cups",
+       "hint": "3 × 4"
+      },
+      {
+       "q": "You use 1 spoon of turmeric to 10 spoons of water. How much turmeric for 30 spoons of water?",
+       "a": "3 spoons",
+       "hint": "30 is 3 times 10"
+      },
+      {
+       "q": "Why is it unfair to use 1 spoon of turmeric in one pot and 3 spoons in another, and compare the colours?",
+       "a": "The strength of the dye is different, so you cannot tell what caused the difference.",
+       "hint": "Think about what you changed."
+      }
+     ],
+     "unit": "sci.how-we-know.fair-tests"
+    },
+    {
+     "type": "people",
+     "who": "The Kalamkari artists of Srikalahasti and Machilipatnam",
+     "when": "traditions of many centuries",
+     "where": "Andhra Pradesh",
+     "text": "Kalamkari ('pen work') is cloth painted or block-printed with natural dyes and mordants. In Srikalahasti, artists draw with a bamboo pen and paint scenes by hand; in Machilipatnam, blocks of carved wood are used. The cloth is washed many times and the colours come out through a series of mordant and dye steps. Kamaladevi Chattopadhyay and others in the twentieth century worked to help these crafts continue (details in session 11).",
+     "credit": "The craft was kept alive by families of painters and printers, many of them women and men whose names are not on the cloth sold in shops."
+    },
+    {
+     "type": "open",
+     "q": "Can a natural dye be 'better for the planet' than a factory dye?",
+     "views": [
+      {
+       "who": "Natural dyers",
+       "view": "Plant dyes are made of plants, not of oil, and the waste water has less harsh chemicals when it is done carefully."
+      },
+      {
+       "who": "Some chemists and environmental scientists",
+       "view": "Both can pollute. Natural dyeing may need a lot of plants, land and water, and some mordants, such as certain metal salts, can harm rivers. What matters is how much and what goes into the water afterwards."
+      },
+      {
+       "who": "Open",
+       "view": "The honest answer depends on the dye, the mordant, the amount and the waste. You can compare them, and you can look at where your washing water goes."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or tape your six squares into your book with their scores and write which colour held best, and which fair-test rule you would keep the same next time.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "indigo",
+   "n": 3,
+   "title": "Blue: the colour with a hard history",
+   "question": "Where does blue come from, and who paid for it?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a pair of blue jeans. The blue is usually a dye called indigo, and the first people to make it into a dye and send it across the world were people of India. The word 'indigo' even comes from an old word that meant 'from India'. But the story of indigo has a hard part. Today we look at the blue and at the people behind it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M60 70L60 40Z"
+       ],
+       [
+        "thin",
+        "M60 70L60 30"
+       ],
+       [
+        "soft",
+        "M60 40L48 32L60 26L72 32Z"
+       ],
+       [
+        "soft",
+        "M60 50L46 44L60 38L74 44Z"
+       ],
+       [
+        "soft",
+        "M60 60L48 54L60 48L72 54Z"
+       ],
+       [
+        "dark",
+        "M12 74L108 74L108 76L12 76Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        10,
+        "indigo plant"
+       ],
+       [
+        60,
+        20,
+        "green leaves"
+       ]
+      ],
+      "caption": "A drawn indigo plant with small paired leaves on a stem, standing in the ground."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Blue that comes off, and blue that stays",
+     "need": "A pair of old blue jeans or any blue cloth you know is indigo-dyed (ask a grown-up), a white cloth, a spoon, water, white paper, a paper towel, food colouring or watercolour paint, a bowl.",
+     "steps": [
+      {
+       "t": "Rub a dry white cloth hard on a patch of the jeans for 30 seconds. Look: is there blue on the cloth? This is called crocking, and it is why new jeans can rub blue on a sofa."
+      },
+      {
+       "t": "Look at the seams and knees, where the jeans are worn. The blue is paler there. Indigo sits on the outside of the thread and does not go all the way in. Look closely at a frayed edge: the threads inside are white!"
+      },
+      {
+       "t": "Make a fold-dye ('shibori') on paper. Take a square of white kitchen paper towel and fold it like a fan, then fold the fan into a small square."
+      },
+      {
+       "t": "Put a little food colouring or paint in a bowl with water. Dip each corner of the folded paper, one at a time, for a few seconds. Open it gently."
+      },
+      {
+       "t": "Look at where the colour got in and where it did not. Where the paper was pressed together, the dye could not enter. This is the idea behind resist dyeing. Shibori is the Japanese name for folding and binding cloth this way; India has its own resist-dye crafts, such as bandhani tie-dye in Gujarat and Rajasthan."
+      }
+     ],
+     "record": [
+      {
+       "k": "rubBlue",
+       "label": "Did blue rub off the jeans? (yes or no)",
+       "unit": "word"
+      },
+      {
+       "k": "inside",
+       "label": "What colour were the threads inside a frayed edge?",
+       "unit": "word"
+      }
+     ],
+     "safety": "Use only food colouring or washable paint, and keep it away from your mouth. A grown-up shows you the jeans' frayed edge; do not pull at it with scissors."
+    },
+    {
+     "type": "predict",
+     "q": "Indigo in the dye pot is a yellow-green. What happens when the cloth is lifted out into the air?",
+     "options": [
+      "It stays yellow-green",
+      "It slowly turns blue in the air",
+      "It turns red"
+     ],
+     "answer": 1,
+     "why": "The dyers' vat holds the colour in a form that dissolves in water and looks yellow-green. When the cloth comes out, oxygen from the air changes it into the blue form, which cannot dissolve, and so it stays on the thread. The dyers dip and air the cloth again and again, and each dip makes the blue deeper."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Minutes in the air after the dip",
+      "min": 0,
+      "max": 20,
+      "start": 0,
+      "unit": "min",
+      "show": [
+       {
+        "at": [
+         0,
+         2
+        ],
+        "say": "Just lifted out: the cloth is yellow-green and wet."
+       },
+       {
+        "at": [
+         3,
+         10
+        ],
+        "say": "Air meets the dye: green turns to blue before your eyes."
+       },
+       {
+        "at": [
+         11,
+         20
+        ],
+        "say": "Blue. The colour has changed to a form that cannot wash away easily. Dip again for a deeper blue."
+       }
+      ]
+     },
+     "do": "Slide the time and read the change. This is a simple picture of what dyers see; the exact times depend on the vat.",
+     "see": "The blue does not come from a new colour added at the end. The dye in the vat was changed by air. Chemists call this oxidation: a change that happens when oxygen joins a substance."
+    },
+    {
+     "type": "know",
+     "title": "The plant, the vat and the dye",
+     "text": "Indigo comes from plants of the genus Indigofera, grown in India for a very long time. Leaves are soaked in water so that the plant's colour-making substance comes out; then the liquid is beaten and settled, and the blue paste or cake is collected. In a vat it is made soluble again so cloth can be dipped. There are many vat recipes in different parts of India and the world.\n\nIndigo is old as a trade good. Textiles dyed blue were sent from India in ancient times, and the Greek word 'indikon' meant 'from India'. Later, Europeans traded for it heavily, and the plant was grown on large estates to fill that demand. In 1880 the German chemist Adolf von Baeyer first made indigo in a laboratory, and by about 1897 a factory could make it cheaply. Natural indigo then lost most of its market within a few years, so the growers who had been forced to plant it were suddenly not needed.\n\nToday most blue jeans use the factory-made form. Natural indigo is still made and used by dyers in India and elsewhere.",
+     "unit": "sci.changes.chemical-reactions"
+    },
+    {
+     "type": "history",
+     "title": "Champaran and the planters",
+     "text": "In the nineteenth century, British planters in parts of eastern India made peasant families grow indigo for them. In Bengal, farmers rose up against this in the Indigo Revolt of 1859 and 1860. The play 'Nil Darpan' by Dinabandhu Mitra (1860) showed the farmers' suffering. In Champaran, in north Bihar, a rule called the tinkathia system made farmers plant indigo on 3 parts in every 20 of their land, usually the best land, and sell to the planter at a price the planter set. A farmer named Rajkumar Shukla asked Mohandas Gandhi to come, and in April 1917 Gandhi arrived. Thousands of farmers spoke up and gave their stories. The system ended afterwards. Some writers say that in some villages the old burden moved to local powerful people. It is a story of farmers, not of one man. Most of the thousands of farmers who spoke and signed are not named in the books.",
+     "when": "1859 to 1860 and 1917"
+    },
+    {
+     "type": "math",
+     "title": "3 parts in every 20",
+     "text": "The tinkathia rule meant 3 parts in every 20. That is a fraction: 3/20. To see what it means, imagine a farm cut into 20 equal strips. Three strips had to grow indigo, and the other 17 were left for food and other crops. 3/20 is the same as 15 out of 100, that is 15%.",
+     "worked": [
+      {
+       "t": "Strips for indigo:",
+       "eq": "3 of 20"
+      },
+      {
+       "t": "Strips left:",
+       "eq": "20 − 3 = 17"
+      },
+      {
+       "t": "As a percent. Multiply top and bottom by 5:",
+       "eq": "3/20 = 15/100 = 15%"
+      },
+      {
+       "t": "On a farm of 40 strips, the indigo share would be 2 times as many:",
+       "eq": "40 ÷ 20 = 2, so 3 × 2 = 6 strips"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A farm has 100 equal parts. How many had to grow indigo?",
+       "a": "15",
+       "hint": "15% of 100"
+      },
+      {
+       "q": "A farm of 60 equal parts: how many for indigo?",
+       "a": "9",
+       "hint": "60 ÷ 20 = 3, then 3 × 3"
+      },
+      {
+       "q": "Why did it matter that the planters took the best land and not the worst?",
+       "a": "Because the best land gave the most food. Taking it left less food for the family.",
+       "hint": "Think about what the land is for."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M8 10H18V20H8Z"
+       ],
+       [
+        "fill",
+        "M22 10H32V20H22Z"
+       ],
+       [
+        "fill",
+        "M36 10H46V20H36Z"
+       ],
+       [
+        "paper",
+        "M50 10H60V20H50Z"
+       ],
+       [
+        "paper",
+        "M64 10H74V20H64Z"
+       ],
+       [
+        "paper",
+        "M78 10H88V20H78Z"
+       ],
+       [
+        "paper",
+        "M92 10H102V20H92Z"
+       ],
+       [
+        "paper",
+        "M8 24H18V34H8Z"
+       ],
+       [
+        "paper",
+        "M22 24H32V34H22Z"
+       ],
+       [
+        "paper",
+        "M36 24H46V34H36Z"
+       ],
+       [
+        "paper",
+        "M50 24H60V34H50Z"
+       ],
+       [
+        "paper",
+        "M64 24H74V34H64Z"
+       ],
+       [
+        "paper",
+        "M78 24H88V34H78Z"
+       ],
+       [
+        "paper",
+        "M92 24H102V34H92Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        52,
+        "3 of every 20 parts"
+       ],
+       [
+        60,
+        64,
+        "for indigo"
+       ]
+      ],
+      "caption": "A strip of squares with the first three coloured: three parts of every twenty given to indigo."
+     },
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Rajkumar Shukla and the farmers of Champaran",
+     "when": "1917",
+     "where": "Champaran, Bihar",
+     "text": "Rajkumar Shukla was a farmer from Champaran who first went to Gandhi at the Congress meeting in Lucknow in December 1916 and pressed him to come. When Gandhi came in 1917, he and helpers such as Rajendra Prasad (later India's first President) listened to the stories of thousands of farmers and wrote them down. The planters' hold ended afterwards. The Champaran campaign is called the first satyagraha led by Gandhi in India.",
+     "credit": "Many farmers, and the women in their families who lived with the cost, spoke or were present, but their names are seldom in the story. Some accounts also note that Shukla himself held land and was not poor, so the farmers' movement was wider than the heroes we usually name."
+    },
+    {
+     "type": "open",
+     "q": "Is the blue worth it?",
+     "views": [
+      {
+       "who": "Dyers of natural indigo today",
+       "view": "Making real indigo keeps an old craft alive and is a gentler dye than many factory ones, if the vat waste is handled well."
+      },
+      {
+       "who": "People who study the history of forced planting",
+       "view": "A colour is not only a colour. It has a story of the people who made it, and we can decide to ask where our blue came from."
+      },
+      {
+       "who": "Open",
+       "view": "Is a thing made with care today made clean of its past? People disagree, and reading both the craft and the history is part of being fair."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste your fold-dyed paper in your book. Write one sentence about indigo that you will remember, and one question about the people in the story.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "weave",
+   "n": 4,
+   "title": "Over, under: weaving cloth, mats and baskets",
+   "question": "How do straight strips become something that holds together and carries things?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a woven mat, a basket or the cloth of your shirt. Find a place where you can see single strips or threads. Each one goes over a neighbour, then under the next, and the one beside it does the opposite. Nothing is glued. The pattern of crossing is what holds it. Weaving is one of the oldest crafts in the world and almost every place on Earth has its own.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M14 10H22V70H14Z"
+       ],
+       [
+        "fill",
+        "M28 10H36V70H28Z"
+       ],
+       [
+        "fill",
+        "M42 10H50V70H42Z"
+       ],
+       [
+        "fill",
+        "M56 10H64V70H56Z"
+       ],
+       [
+        "fill",
+        "M70 10H78V70H70Z"
+       ],
+       [
+        "fill",
+        "M84 10H92V70H84Z"
+       ],
+       [
+        "paper",
+        "M10 18H26V24H10Z"
+       ],
+       [
+        "paper",
+        "M38 18H54V24H38Z"
+       ],
+       [
+        "paper",
+        "M66 18H82V24H66Z"
+       ],
+       [
+        "paper",
+        "M24 29H40V35H24Z"
+       ],
+       [
+        "paper",
+        "M52 29H68V35H52Z"
+       ],
+       [
+        "paper",
+        "M80 29H96V35H80Z"
+       ],
+       [
+        "paper",
+        "M10 40H26V46H10Z"
+       ],
+       [
+        "paper",
+        "M38 40H54V46H38Z"
+       ],
+       [
+        "paper",
+        "M66 40H82V46H66Z"
+       ],
+       [
+        "paper",
+        "M24 51H40V57H24Z"
+       ],
+       [
+        "paper",
+        "M52 51H68V57H52Z"
+       ],
+       [
+        "paper",
+        "M80 51H96V57H80Z"
+       ],
+       [
+        "paper",
+        "M10 62H26V68H10Z"
+       ],
+       [
+        "paper",
+        "M38 62H54V68H38Z"
+       ],
+       [
+        "paper",
+        "M66 62H82V68H66Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "over, under, over, under"
+       ]
+      ],
+      "caption": "A woven square: six upright threads, and five sideways threads going over one, under the next, and changing at each row."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A paper weave and a cardboard loom",
+     "need": "Two sheets of coloured paper or magazine pages, a thick card about 15 by 20 cm, wool or thick cotton thread, a ruler, a pencil, a folded-card 'shuttle' (a strip of card with a notch), and a grown-up with scissors.",
+     "steps": [
+      {
+       "t": "Paper weave. A grown-up cuts one sheet into upright strips about 2 cm wide, leaving them joined at the top by a 2 cm band. Tear or cut the other sheet into loose strips of the same width."
+      },
+      {
+       "t": "Weave a loose strip over one upright strip and under the next, all the way across. For the next row, start with 'under' so that the pattern changes. Slide each row up tight."
+      },
+      {
+       "t": "Cardboard loom. A grown-up cuts small notches, about 1 cm apart, along the top and bottom short edges of the card."
+      },
+      {
+       "t": "Tie one end of the thread to the first notch and run the thread down and up through the notches until the card is covered with upright threads (the warp). Tie it off. Count your warp threads."
+      },
+      {
+       "t": "Cut a long weft thread and wind it onto your folded-card shuttle. Pass it over one warp thread and under the next, right across. Turn, and go back the other way, starting with the opposite."
+      },
+      {
+       "t": "Push each row gently up with a comb or a fork so the rows touch. Weave for about 5 cm."
+      }
+     ],
+     "record": [
+      {
+       "k": "warpN",
+       "label": "How many warp threads I used",
+       "unit": "threads"
+      },
+      {
+       "k": "rowsFive",
+       "label": "How many rows I wove in 5 cm",
+       "unit": "rows"
+      },
+      {
+       "k": "width",
+       "label": "Width of the woven piece",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up does all the cutting. Never pull the thread hard around a finger."
+    },
+    {
+     "type": "predict",
+     "q": "If you pull each weft thread very tight as you weave, what happens to the width of your weaving?",
+     "options": [
+      "It stays exactly the same",
+      "It gets narrower in the middle, because the warp threads are pulled in",
+      "It gets wider"
+     ],
+     "answer": 1,
+     "why": "Weavers know this well. A tight weft thread bends each warp thread in and out, which uses up some of the width, so the cloth draws in. Good weavers keep the weft a little loose and curved. Check the width of your loom piece against the width of your warp."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "bits",
+      "n": 4
+     },
+     "do": "Each lamp is one warp thread. A lit lamp means that thread is lifted. Switch lamps to make a pattern of up and down.",
+     "see": "On a real loom, lifting some threads and leaving others down opens a gap for the weft to pass through. Four threads can be up or down in 16 different ways. Long ago, weavers began to store a pattern as a row of holes: a hole lifts a thread. In 1804 the French weaver Joseph Marie Jacquard used punched cards in this way, and people later used the same idea for early computers."
+    },
+    {
+     "type": "know",
+     "title": "Over, under, and the baskets",
+     "text": "The threads that run along the loom are the warp; the thread that goes across is the weft. Plain weave, over one and under one, is the simplest. A twill goes over two and under one, and shifts one step each row, which makes diagonal lines you can see in denim.\n\nBaskets and mats follow the same pattern with stiffer strips. Across India, people weave with what grows nearby: bamboo and cane in Assam and the Northeast, where the conical hat called the jaapi and many baskets are made; palm and coconut leaf in the South and the coast; grasses such as sikki and sabai in Bihar, Jharkhand and Odisha. In Odisha, dried palm leaves have also been etched with a pen and used as a page for writing and drawing (talapatra). In Pattamadai in Tamil Nadu, women weave extremely fine mats from korai grass.\n\nBamboo is a grass, not a tree, and a hollow tube is strong for its weight. Try it: a rolled sheet of paper holds up a stack of books better than the same sheet laid flat.",
+     "unit": "sci.making-things.cloth"
+    },
+    {
+     "type": "math",
+     "title": "Patterns that repeat",
+     "text": "A pattern repeats after a certain number of steps. Plain weave repeats after 2 (over, under). A twill of 'over 2, under 1' repeats after 3. If you weave 12 warp threads wide, how many full repeats of the twill fit? Twelve divided by three.",
+     "worked": [
+      {
+       "t": "Plain weave repeats every:",
+       "eq": "2 threads"
+      },
+      {
+       "t": "Twill 2 over, 1 under repeats every:",
+       "eq": "2 + 1 = 3 threads"
+      },
+      {
+       "t": "Repeats in 12 threads:",
+       "eq": "12 ÷ 3 = 4"
+      },
+      {
+       "t": "Each row shifts one thread to the right, so the diagonal comes back after:",
+       "eq": "3 rows"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many full repeats of plain weave in 12 threads?",
+       "a": "6",
+       "hint": "12 ÷ 2"
+      },
+      {
+       "q": "A basket has 30 upright strips. A pattern repeats every 5. How many repeats?",
+       "a": "6",
+       "hint": "30 ÷ 5"
+      },
+      {
+       "q": "Draw a twill of over 3, under 1. How many threads until it repeats?",
+       "a": "4",
+       "hint": "3 + 1"
+      }
+     ],
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "people",
+     "who": "The women weavers of Sualkuchi and Assam's looms",
+     "when": "traditions of many generations",
+     "where": "Assam",
+     "text": "In Assam, weaving has long been done in homes, mostly by women, and the town of Sualkuchi is known for its silk weaving. Muga silk, a golden silk from silkworms of Assam, is one of the region's special fibres. Many Assamese families have a loom, and a girl learns weaving from her mother and aunts. (Some details of dates and numbers are not given here because sources differ.)",
+     "credit": "Weaving was often called women's household work, and the pay for it has been low compared with its skill. The names of individual weavers rarely appear on the cloth."
+    },
+    {
+     "type": "history",
+     "title": "National Handloom Day",
+     "text": "Every year on 7 August, India marks National Handloom Day. The date recalls 7 August 1905, when the Swadeshi movement was started in Calcutta, urging people to use goods made in India and support hand-woven cloth. The day was first marked in 2015.",
+     "when": "1905 and 2015"
+    },
+    {
+     "type": "open",
+     "q": "If a power loom is faster and cheaper, why keep hand-weaving?",
+     "views": [
+      {
+       "who": "Handloom weavers and cooperatives",
+       "view": "Each hand-woven piece is made to order, can carry a pattern that no machine will copy, and keeps a village's work and skill alive."
+      },
+      {
+       "who": "Power-loom owners and buyers",
+       "view": "Machines make cloth at a price more families can pay, and give work too."
+      },
+      {
+       "who": "Open",
+       "view": "Many people ask for both: cheap cloth for daily use, hand-woven cloth paid at a fair price for what it takes. The hard question is who decides the price."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Fix your paper weave and your loom piece in your book. Draw the over-under pattern and label warp and weft.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "beads",
+   "n": 5,
+   "title": "Clay and beads: earth made into jewellery",
+   "question": "How can earth become a bead, and what do beads tell us about people long ago?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A bead is a small thing with a hole in it. People have been making and wearing beads for a very long time: some of the oldest known are small shells with holes, found in places such as Blombos Cave in South Africa and thought to be about 75,000 years old. Look at a bead string at home. Count how many shapes and colours it uses. Is there a pattern?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M7 40A7 7 0 1 0 21 40A7 7 0 1 0 7 40Z"
+       ],
+       [
+        "paper",
+        "M23 40A7 7 0 1 0 37 40A7 7 0 1 0 23 40Z"
+       ],
+       [
+        "fill",
+        "M39 40A7 7 0 1 0 53 40A7 7 0 1 0 39 40Z"
+       ],
+       [
+        "fill",
+        "M55 40A7 7 0 1 0 69 40A7 7 0 1 0 55 40Z"
+       ],
+       [
+        "paper",
+        "M71 40A7 7 0 1 0 85 40A7 7 0 1 0 71 40Z"
+       ],
+       [
+        "fill",
+        "M87 40A7 7 0 1 0 101 40A7 7 0 1 0 87 40Z"
+       ],
+       [
+        "thin",
+        "M7 40L104 40"
+       ]
+      ],
+      "text": [
+       [
+        55,
+        20,
+        "a necklace pattern"
+       ],
+       [
+        55,
+        64,
+        "dark, light, dark, dark ..."
+       ]
+      ],
+      "caption": "A string of seven beads: dark, light, dark, dark, light, dark, as a repeating necklace pattern."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Clay beads, dried and strung",
+     "need": "1 cup plain flour, a half cup salt, a half cup water (or air-dry clay), a bowl, a toothpick or thick needle for the hole (grown-up helps), thread or thin string, a ruler, and a grown-up for the oven if you use salt dough.",
+     "steps": [
+      {
+       "t": "Mix flour and salt, then add water a little at a time until it is like soft clay. Knead it for a few minutes."
+      },
+      {
+       "t": "Make 12 beads: roll round beads, tubes and flat discs. Measure the width of each one in millimetres with a ruler. Write down the width of one bead before it dries."
+      },
+      {
+       "t": "Make the hole before it dries: push a clean wooden skewer or toothpick through the middle. Twist it slowly, so the bead does not tear."
+      },
+      {
+       "t": "Dry them in the shade for two days, turning them once, or a grown-up bakes them in a low oven (about 100 degrees C) for two to three hours, until hard. Do not eat them."
+      },
+      {
+       "t": "Measure the same bead again when it is hard. Paint the beads with kitchen colours or poster paint and let them dry."
+      },
+      {
+       "t": "Thread them in a pattern. Say your pattern aloud, such as 'round, tube, round, disc' and repeat it."
+      }
+     ],
+     "record": [
+      {
+       "k": "wet",
+       "label": "Width of one bead before drying",
+       "unit": "mm"
+      },
+      {
+       "k": "dry",
+       "label": "Width of the same bead after drying",
+       "unit": "mm"
+      },
+      {
+       "k": "pattern",
+       "label": "My bead pattern",
+       "unit": "word"
+      }
+     ],
+     "safety": "Salt dough is not food and must not be eaten. A grown-up does the oven and the pushing of any sharp point."
+    },
+    {
+     "type": "predict",
+     "q": "When your bead dries, what will happen to its width?",
+     "options": [
+      "It gets a little smaller, because water leaves it",
+      "It gets much bigger",
+      "It stays exactly the same"
+     ],
+     "answer": 0,
+     "why": "Wet clay and dough hold water between their tiny pieces. As the water goes out, the pieces move closer together, so the bead shrinks. Potters and bead-makers know this and make things a little bigger than they want to end up."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "wheel",
+      "a": [
+       3,
+       6,
+       3
+      ],
+      "b": [
+       4,
+       8,
+       4
+      ],
+      "beat": 0.5
+     },
+     "do": "The outer ring is a pattern of 3 beads; the inner ring is a pattern of 4. Press play and watch when both hands point to beat one together.",
+     "see": "A 3-bead pattern and a 4-bead pattern line up again after 12 beads, because 12 is the first number that both 3 and 4 divide into. If you string both patterns along two necklaces, they match at the start only every 12 beads."
+    },
+    {
+     "type": "know",
+     "title": "From clay to something that lasts",
+     "text": "Clay is earth with very fine pieces that stick together when wet. When it is heated hard in a fire or a kiln (this is called firing), it changes into something like stone, and it cannot go back to soft clay again; this is a change that cannot be undone. Pottery that is fired but not glazed is often called terracotta, a word that means 'baked earth'.\n\nIndia has many clay traditions. The terracotta horses of Bankura in West Bengal are famous. In Tamil Nadu, villagers make large clay horses to stand at the shrines of Ayyanar. In Manipur, potters of Longpi, among the Tangkhul Naga, make black pottery without a wheel. You can look at the Clay stream in the app for more.\n\nIn Gujarat, beads of carnelian and agate have been made in and around Khambhat (Cambay) for a long time, and craftspeople still make them today.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M18 40A12 12 0 1 0 42 40A12 12 0 1 0 18 40Z"
+       ],
+       [
+        "paper",
+        "M26 40A4 4 0 1 0 34 40A4 4 0 1 0 26 40Z"
+       ],
+       [
+        "fill",
+        "M54 28H82V52H54Z"
+       ],
+       [
+        "paper",
+        "M64 40A4 4 0 1 0 72 40A4 4 0 1 0 64 40Z"
+       ],
+       [
+        "fill",
+        "M92 32H110V48H92Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        18,
+        "round"
+       ],
+       [
+        68,
+        20,
+        "tube"
+       ],
+       [
+        102,
+        22,
+        "disc"
+       ]
+      ],
+      "caption": "Three shapes of bead, each with a hole through the middle: a round bead, a tube bead and a flat disc."
+     },
+     "unit": "sci.changes.reversible-and-irreversible"
+    },
+    {
+     "type": "history",
+     "title": "Beads of the Harappan cities",
+     "text": "In the Harappan cities, which flourished about 4,600 to 3,900 years ago, people made beads of carnelian, agate, shell, faience and gold. Some carnelian beads were drawn with white lines using a method that used heat and an alkaline mixture. Places such as Chanhudaro and Lothal are often described as bead-making centres, and the beads travelled far across trade routes to Mesopotamia. We do not know the names of these bead-makers. See the Civilizations journey to read more about the Harappan world.",
+     "when": "about 2500 to 1900 BCE"
+    },
+    {
+     "type": "math",
+     "title": "When do two patterns meet again?",
+     "text": "Suppose one necklace repeats every 3 beads (dark, light, dark) and another every 4 beads. They both start at beat one together. When do they next start together again? This is the same as finding a number in both the 3 times table and the 4 times table.",
+     "worked": [
+      {
+       "t": "The 3 times table:",
+       "eq": "3, 6, 9, 12, 15"
+      },
+      {
+       "t": "The 4 times table:",
+       "eq": "4, 8, 12, 16"
+      },
+      {
+       "t": "The first number in both:",
+       "eq": "12"
+      },
+      {
+       "t": "So both patterns restart together after:",
+       "eq": "12 beads"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A pattern of 2 and a pattern of 5 start together. When do they next start together?",
+       "a": "10",
+       "hint": "2, 4, 6, 8, 10 and 5, 10"
+      },
+      {
+       "q": "Patterns of 4 and 6?",
+       "a": "12",
+       "hint": "4, 8, 12 and 6, 12"
+      },
+      {
+       "q": "Make a necklace of 12 beads with a 3-bead pattern and a 4-bead pattern. Draw it.",
+       "a": "Answers differ",
+       "hint": "Colour every 3rd bead and mark every 4th."
+      }
+     ],
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Bead-makers and wearers of India's regions",
+     "when": "old and living traditions",
+     "where": "Khambhat in Gujarat, Jaipur in Rajasthan, and the Naga hills",
+     "text": "In Khambhat, families cut and polish agate and carnelian. In Rajasthan, such as in Jaipur, women and men make bangles from lac, a resin made by tiny insects that feed on trees. Many Naga communities, such as the Konyak, Ao and Angami, have their own beads of glass, shell and stone that show a person's community and life. Each community's bead styles belong to that community, and it is best to ask a bead-maker or elder from it, not to guess. (Details differ between communities; this is only a small taste.)",
+     "credit": "The bead work done by women in homes is often sold for little before it reaches a shop, and the maker's name is not on the necklace."
+    },
+    {
+     "type": "open",
+     "q": "Why did people first make beads?",
+     "views": [
+      {
+       "who": "Archaeologists studying early beads",
+       "view": "Some think beads showed who a person was, or which group they belonged to. Others think beads were gifts or ways of trading. Evidence from ancient shell beads is partial."
+      },
+      {
+       "who": "Bead-making communities today",
+       "view": "Beads can carry family history, marriage, and belonging, and also work."
+      },
+      {
+       "who": "Open",
+       "view": "We cannot ask the earliest bead-makers. We can look at what remains and listen to living makers."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your necklace pattern and write how many beads before it repeats. Write the width of your bead wet and dry.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "knots",
+   "n": 6,
+   "title": "Twist, braid, knot: why a rope is strong",
+   "question": "Why is a rope so much stronger than the threads it is made from?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A single cotton thread snaps easily. Twist a few of them together and you can hang a school bag from them. Rope, braids and knots are some of the oldest human inventions, and you can find them on every kind of cart, boat and fishing net. A tied rakhi, a plaited hair braid, a string cot (charpai) and a coir rope all depend on twist, braid or knot.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M32 40A28 28 0 1 0 88 40A28 28 0 1 0 32 40Z"
+       ],
+       [
+        "thin",
+        "M52 40A8 8 0 1 0 68 40A8 8 0 1 0 52 40Z"
+       ],
+       [
+        "thin",
+        "M60 12L60 22"
+       ],
+       [
+        "thin",
+        "M60 58L60 68"
+       ],
+       [
+        "thin",
+        "M32 40L42 40"
+       ],
+       [
+        "thin",
+        "M78 40L88 40"
+       ],
+       [
+        "dark",
+        "M51 12A3 3 0 1 0 57 12A3 3 0 1 0 51 12Z"
+       ],
+       [
+        "dark",
+        "M63 12A3 3 0 1 0 69 12A3 3 0 1 0 63 12Z"
+       ],
+       [
+        "soft",
+        "M51 68A3 3 0 1 0 57 68A3 3 0 1 0 51 68Z"
+       ],
+       [
+        "soft",
+        "M63 68A3 3 0 1 0 69 68A3 3 0 1 0 63 68Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "disc with slits"
+       ]
+      ],
+      "caption": "A round card disc with a hole in the middle and eight strands in pairs at the top, right, bottom and left."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Rope-making and a disc braid",
+     "need": "Thread, wool or thin string in four colours, a cup, coins, a ruler, a card disc about 10 cm across with a small centre hole and 32 notches cut around the edge (a grown-up cuts it; or use a ready-made braiding disc), tape.",
+     "steps": [
+      {
+       "t": "Strength test. Tie a single thread to a paper cup and hang it from a hook or the edge of a table. Add coins one at a time until the thread breaks or slips. Write how many coins it held."
+      },
+      {
+       "t": "Take three threads of the same kind and the same length. Hold them straight, tie to a cup, and add coins again. Write the number."
+      },
+      {
+       "t": "Now twist the same three threads: hold one end, twist each thread the same way, then let them twist together. Tie to the cup and test again. Write the number."
+      },
+      {
+       "t": "Disc braid (kumihimo). Cut 8 strands about 1 metre long, two each of four colours. Knot them together and put the knot through the centre hole. Place a pair in the notches at the top, right, bottom and left."
+      },
+      {
+       "t": "Take the strand at the bottom left and move it up into the empty notch at the top left. Take the strand at the top right and move it down into the empty notch at the bottom right. Turn the disc a quarter turn. Repeat. Always do the same moves in the same order."
+      },
+      {
+       "t": "After about 20 turns, measure the braid. Compare its length with the length of the threads you used."
+      }
+     ],
+     "record": [
+      {
+       "k": "coin1",
+       "label": "Coins one thread held",
+       "unit": "coins"
+      },
+      {
+       "k": "coin3",
+       "label": "Coins three straight threads held",
+       "unit": "coins"
+      },
+      {
+       "k": "coinT",
+       "label": "Coins three twisted threads held",
+       "unit": "coins"
+      },
+      {
+       "k": "braidLen",
+       "label": "Length of my braid",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up cuts the disc. Hang the cup low, so nothing heavy falls."
+    },
+    {
+     "type": "predict",
+     "q": "Twist makes the three threads hold together. Which do you think holds the most?",
+     "options": [
+      "One thread",
+      "Three straight threads",
+      "Three twisted threads"
+     ],
+     "answer": 2,
+     "why": "In a twisted rope the threads press against each other, and the friction between them stops one thread from sliding out while its neighbours stay. Straight threads simply share the load if they all pull at once, but they do not always pull evenly. This is what you saw if your numbers differ. Your own result is the real answer: write what you found."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Turns of rope around a post",
+      "min": 0,
+      "max": 5,
+      "start": 0,
+      "unit": "turns",
+      "show": [
+       {
+        "at": [
+         0,
+         0
+        ],
+        "say": "No turns. Only your hand holds the rope. Heavy things win."
+       },
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "One or two turns. The rope grips the post, and holding gets much easier."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "Three or more turns. The grip of the post is very strong. A small pull can hold a big one."
+       }
+      ]
+     },
+     "do": "Slide the turns up. Then try it: tie a cup of coins to one end of a string, wrap the string round a pencil, a broom handle or a smooth bottle, and see how many coins you can hold with one hand when you wrap it once, twice and three times.",
+     "see": "Each extra turn around a post multiplies how much the rope holds; it does not just add. How much depends on the rope and the post, so the picture only shows the idea. Sailors and farmers in India and everywhere use this. A bullock-cart driver, a boat crew or a fisher mending nets all depend on the grip of a turn of rope."
+    },
+    {
+     "type": "know",
+     "title": "Friction, twist and knots",
+     "text": "Friction is the grip between two surfaces rubbing. A twisted rope is made of short fibres or threads, and the twist presses them together so that friction holds them. This is how a rope of coconut husk fibre can be long though each fibre is short. Kerala has made coir from coconut husk for a very long time; Bengal has jute rope; and charpais in the North are strung with rope or jute.\n\nA good knot has two jobs: it must hold when pulled and open when you want it to. Many knots in common use come from fishers, farmers and sailors, who needed to tie nets, tether animals and bundle loads. Fisher families on India's coasts have long mended nets by tying fine knots by hand.\n\nKumihimo is a Japanese word that means 'gathered threads'. The craft came to Japan from China about 1,300 years ago, but braiding is much older and found in India too, in cords, belts, tassels and hair ornaments.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M20 10L20 70"
+       ],
+       [
+        "thin",
+        "M30 10L30 70"
+       ],
+       [
+        "fill",
+        "M60 10L70 28L60 46L70 64"
+       ],
+       [
+        "fill",
+        "M80 10L70 28L80 46L70 64"
+       ]
+      ],
+      "text": [
+       [
+        25,
+        76,
+        "separate"
+       ],
+       [
+        75,
+        76,
+        "twisted"
+       ]
+      ],
+      "caption": "Left: two straight threads side by side. Right: two threads twisted round each other into a cord."
+     },
+     "unit": "sci.forces.friction"
+    },
+    {
+     "type": "math",
+     "title": "How much shorter does braiding make the strand?",
+     "text": "When strands are braided or twisted, they zig-zag, so each strand is longer than the braid it makes. To know how much thread you need, measure. Suppose your strands were 100 cm and the braid came out 60 cm. The strands were used up at a ratio.",
+     "worked": [
+      {
+       "t": "Thread used compared with braid length:",
+       "eq": "100 : 60"
+      },
+      {
+       "t": "Divide both by 20:",
+       "eq": "5 : 3"
+      },
+      {
+       "t": "So for every 3 cm of braid, you need:",
+       "eq": "5 cm of strand"
+      },
+      {
+       "t": "A 30 cm braid is 10 groups of 3 cm, so each strand needs:",
+       "eq": "10 × 5 = 50 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A braid takes strands 3 times as long as the braid. How long must each strand be for a 20 cm braid?",
+       "a": "60 cm",
+       "hint": "20 × 3"
+      },
+      {
+       "q": "Strands of 120 cm made a 40 cm braid. What is the ratio?",
+       "a": "3 : 1",
+       "hint": "120 ÷ 40"
+      },
+      {
+       "q": "Use your own braid length. How many cm of strand per cm of braid?",
+       "a": "Answers differ",
+       "hint": "Divide strand length by braid length."
+      }
+     ],
+     "unit": "sci.how-we-know.measuring-things"
+    },
+    {
+     "type": "people",
+     "who": "The coir-makers of Kerala, especially the women",
+     "when": "a living tradition",
+     "where": "Alappuzha and other coastal districts, Kerala",
+     "text": "Coir is a rope or yarn made from the fibre of coconut husk. In Kerala, many of the people who retted husks, spun fibre and twisted yarn have been women. Coir is used to make ropes, mats and nets. (The scale and history of the coir industry are large; we do not give numbers here.)",
+     "credit": "Spinning coir is slow and often poorly paid work. Women made much of the yarn, and the name that reached the market was usually the factory's."
+    },
+    {
+     "type": "open",
+     "q": "Which is stronger, a knot or a splice?",
+     "views": [
+      {
+       "who": "Sailors and riggers",
+       "view": "A well-made splice, which weaves the strands back into the rope, keeps more of the rope's strength than most knots, but takes more skill and time."
+      },
+      {
+       "who": "Everyday knot-tyers",
+       "view": "A knot is quick, can be undone and is often good enough."
+      },
+      {
+       "who": "Open",
+       "view": "Any knot makes the rope weaker where it bends. How much weaker depends on the knot, the rope and the load, and people test it."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Tape your braid in your book. Write your coin numbers for one, three straight and three twisted threads, and what they tell you.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "paper",
+   "n": 7,
+   "title": "Paper, paste and scissors: pulp, bowls and patterns",
+   "question": "How does mashed paper become a strong bowl, and how does one fold make a whole pattern?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Paper is thin, flat and easy to tear, yet people have made bowls, masks, boxes and toys of it that last for years. Hold a sheet up to the light. You can see tiny fibres crossing in all directions. Paper is a felt of fibres. Today you will use paper as a building material, and a fold as a pattern machine.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M10 10H50V50H10Z"
+       ],
+       [
+        "fold",
+        "M30 10L30 50"
+       ],
+       [
+        "paper",
+        "M60 10H80V50H60Z"
+       ],
+       [
+        "cut",
+        "M60 18L68 24L60 30Z"
+       ],
+       [
+        "cut",
+        "M60 36L66 42L60 46Z"
+       ],
+       [
+        "paper",
+        "M90 10H110V50H90Z"
+       ],
+       [
+        "fill",
+        "M90 18L98 24L90 30L82 24Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        60,
+        "fold"
+       ],
+       [
+        70,
+        60,
+        "cut"
+       ],
+       [
+        95,
+        60,
+        "open"
+       ]
+      ],
+      "caption": "A paper folded in half, a half with a few shapes cut from the folded edge, and the opened paper with the shapes now showing twice, one on each side."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Papier-mâché bowl and a fold-cut pattern",
+     "need": "Old newspaper, flour, water, a bowl to use as a mould, cling film or a little oil, a spoon, a brush, coins or marbles, and a grown-up with scissors for the fold-cut.",
+     "steps": [
+      {
+       "t": "Make the paste: stir equal parts flour and water in a bowl until smooth, like thin curd. (A grown-up can cook it for a minute for stronger paste.)"
+      },
+      {
+       "t": "Cover the outside of an upside-down bowl with cling film or a thin film of oil so the paper will not stick."
+      },
+      {
+       "t": "Tear newspaper into strips about 3 cm wide. Tearing makes soft edges that blend. Dip each strip in paste, wipe off extra, and lay it on the bowl. Make one layer. Let it dry a little, then make a second and a third, each strip going across the one below."
+      },
+      {
+       "t": "Dry it in the shade for two days. Slip it off the bowl."
+      },
+      {
+       "t": "Strength test. Place the bowl on two books, or hold it by its rim, and add marbles or coins one at a time until it sags. Write how many it held. (If you made a second bowl with only one layer, compare.)"
+      },
+      {
+       "t": "Fold-cut. Fold a square of coloured paper in half, then in half again, then in half again. A grown-up cuts a few small shapes from the folded edges. Open it and count the copies of one shape."
+      }
+     ],
+     "record": [
+      {
+       "k": "layers",
+       "label": "How many layers my bowl has",
+       "unit": "layers"
+      },
+      {
+       "k": "held",
+       "label": "How many coins or marbles it held",
+       "unit": "coins"
+      },
+      {
+       "k": "copies",
+       "label": "How many copies of one cut shape after 3 folds",
+       "unit": "copies"
+      }
+     ],
+     "safety": "A grown-up does the cutting and the cooking. Wash your hands after the paste."
+    },
+    {
+     "type": "predict",
+     "q": "A bowl with three layers of paper and paste, compared with one layer. Which will hold more?",
+     "options": [
+      "The same, because the paper is the same",
+      "The three-layer bowl, because paste glues the layers into one thicker, stiffer sheet",
+      "The one-layer bowl, because it is lighter"
+     ],
+     "answer": 1,
+     "why": "Glued layers act as one thick wall. A thicker wall bends much less than a thin one. A thin sheet of paper bends easily, but several sheets glued together stay stiff. Test it on your own bowls if you made two."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "grow",
+      "what": "Copies of a cut shape",
+      "steps": [
+       0,
+       5,
+       0
+      ],
+      "start": 1,
+      "factor": 2,
+      "step": "folds",
+      "unit": "copies"
+     },
+     "do": "Slide up the number of folds. Each time, the number of copies of one cut doubles.",
+     "see": "Every fold in half doubles the layers, and so doubles the number of copies one cut makes. After three folds, one cut makes 8 copies. This is why paper-cutters of India and the world can cut a few small snips and see a whole pattern appear."
+    },
+    {
+     "type": "know",
+     "title": "Pulp, fibres and fold lines",
+     "text": "Paper is made when plant fibres, such as cotton, rags, grass or wood, are beaten into a soft mush with water, spread thin on a frame, and dried. The fibres tangle and grip each other. In papier-mâché the paste is the extra grip. 'Papier-mâché' is a French name that means 'chewed paper'.\n\nIn India, the Kagzi community of Sanganer, near Jaipur, has long made paper from cotton rags and old cloth. Sources differ on exactly when they came to Sanganer. In Kashmir, craftspeople make papier-mâché boxes and bowls and paint them by hand. Stories say that a ruler of Kashmir in the fifteenth century, Sultan Zain-ul-Abidin, helped bring the craft, but other tellings give it a Persian origin and a Mughal-period spread, and we do not know for sure. Sanjhi is a paper-cut art of the Braj region around Mathura and Vrindavan, in which very fine designs are cut with scissors, and cut-outs can also be used as stencils for patterns made with colour.\n\nA fold is a mirror: the crease is a line, and what is cut on one side appears on the other.",
+     "unit": "sci.making-things.paper"
+    },
+    {
+     "type": "math",
+     "title": "A mirror line",
+     "text": "A line of symmetry is a line that cuts a shape into two halves that match like mirror images. The crease of a folded paper is a line of symmetry for the opened pattern. Fold twice, and you have two lines.",
+     "worked": [
+      {
+       "t": "One fold:",
+       "eq": "2 layers, 1 line of symmetry"
+      },
+      {
+       "t": "Two folds (half, then half again):",
+       "eq": "4 layers"
+      },
+      {
+       "t": "Three folds:",
+       "eq": "8 layers, 8 copies of one cut"
+      },
+      {
+       "t": "Each fold doubles:",
+       "eq": "2 × 2 × 2 = 8"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many copies after 4 folds?",
+       "a": "16",
+       "hint": "8 × 2"
+      },
+      {
+       "q": "A paper folded 3 times has a hole cut near the middle. How many holes appear when opened?",
+       "a": "8",
+       "hint": "2 × 2 × 2"
+      },
+      {
+       "q": "Draw a letter with a line of symmetry (A, H, M, O, T, W...). Draw the line.",
+       "a": "Answers differ",
+       "hint": "Fold it in your mind: do the halves match?"
+      }
+     ],
+     "unit": "sci.patterns-symmetry.symmetry-in-nature"
+    },
+    {
+     "type": "people",
+     "who": "Allah Bux Kagzi and the paper-makers of Sanganer",
+     "when": "1938",
+     "where": "Sanganer, Rajasthan",
+     "text": "Allah Bux Kagzi is reported to have shown the making of handmade paper at the Haripura session of the Indian National Congress in 1938, and Gandhi is reported to have ordered handmade paper for his ashram. The Kagzi families have kept this craft alive for centuries, against the competition of factory-made paper that came from Britain in the nineteenth century. (The details of dates here come from reports that we have not been able to check against original records.)",
+     "credit": "Many Kagzi families, and the women and children who sorted rags, beat pulp and dried sheets in the sun, are not named in the stories."
+    },
+    {
+     "type": "open",
+     "q": "Is a craft made from rubbish 'waste' or 'art'?",
+     "views": [
+      {
+       "who": "Handmade-paper makers",
+       "view": "Cloth that would have been thrown away becomes paper that can last for a long time. The skill is in the making, not in the material."
+      },
+      {
+       "who": "Critics who ask about workers",
+       "view": "If the work is hard and the pay low, we should say so, and ask who does it."
+      },
+      {
+       "who": "Open",
+       "view": "Both can be true. A craft made from waste can be fine art and also hard work."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your fold-cut pattern, or paste it in. Write how many copies of one shape you counted, and how many folds you made.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "toys",
+   "n": 8,
+   "title": "Turned wood, rocking dolls and puppets",
+   "question": "How do toys and puppets get their shape, their wobble and their shadow?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Pick up a favourite toy. Is it a ball, a doll, a top? Run your fingers over it. Is it smooth, carved or turned? Many toys in India are made in a few towns that each have a special toy. A child in Channapatna, in Karnataka, may have grown up with brightly coloured wooden toys; a child in Thanjavur with a head-nodding doll; a child in Rajasthan with a string puppet.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 14H12V70H8Z"
+       ],
+       [
+        "fill",
+        "M22 40A12 12 0 1 0 46 40A12 12 0 1 0 22 40Z"
+       ],
+       [
+        "paper",
+        "M54 66L64 24L74 66Z"
+       ],
+       [
+        "fill",
+        "M58 20A6 6 0 1 0 70 20A6 6 0 1 0 58 20Z"
+       ],
+       [
+        "dark",
+        "M92 12L92 40"
+       ],
+       [
+        "fill",
+        "M84 48A8 8 0 1 0 100 48A8 8 0 1 0 84 48Z"
+       ],
+       [
+        "thin",
+        "M92 12L84 12L100 12"
+       ]
+      ],
+      "text": [
+       [
+        34,
+        72,
+        "turned"
+       ],
+       [
+        64,
+        74,
+        "roly-poly"
+       ],
+       [
+        92,
+        72,
+        "string"
+       ]
+      ],
+      "caption": "Three toys: a round toy turned on a lathe, a rounded doll that rocks back upright, and a puppet hanging from a string."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A shadow puppet from a cereal box",
+     "need": "A cereal box or thick card, a pencil, scissors (grown-up), two paper fasteners or a needle-and-thread, two straws or sticks, tape, a torch or phone light, a wall or a white sheet, a ruler.",
+     "steps": [
+      {
+       "t": "Draw a simple figure on the card: a body, a head, and one arm drawn separately. Make the shapes bold, with parts you can see through, such as eyes or patterns."
+      },
+      {
+       "t": "A grown-up cuts out the body and the arm and punches a small hole in each where the arm joins the body. Join them with a paper fastener, so the arm can swing."
+      },
+      {
+       "t": "Tape a straw to the body and another to the arm."
+      },
+      {
+       "t": "In a dark room, shine the torch at the wall. Hold the puppet between the light and the wall and make it move."
+      },
+      {
+       "t": "Move the puppet close to the light, then close to the wall. Watch the size of the shadow."
+      },
+      {
+       "t": "Measure the puppet's height. With the light 40 cm from the puppet, measure the shadow's height. Then with the light 80 cm away, measure again."
+      }
+     ],
+     "record": [
+      {
+       "k": "pupH",
+       "label": "Height of my puppet",
+       "unit": "cm"
+      },
+      {
+       "k": "sh40",
+       "label": "Shadow height with the light 40 cm away",
+       "unit": "cm"
+      },
+      {
+       "k": "sh80",
+       "label": "Shadow height with the light 80 cm away",
+       "unit": "cm"
+      }
+     ],
+     "safety": "A grown-up uses the scissors and the paper fasteners. A torch or phone light only, no candles or lamps with a flame."
+    },
+    {
+     "type": "predict",
+     "q": "As the light moves farther from the puppet, what happens to the shadow?",
+     "options": [
+      "It gets bigger",
+      "It gets smaller",
+      "It stays the same"
+     ],
+     "answer": 1,
+     "why": "A light close to the puppet makes light rays spread out widely, so the shadow is big. A distant light sends almost parallel rays, so the shadow is nearly the size of the puppet. Check against your own two numbers."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "shadow",
+      "tall": 10,
+      "screen": 50,
+      "dist": [
+       10,
+       100,
+       40
+      ]
+     },
+     "do": "Slide the lamp nearer and farther from the puppet and watch the shadow's height.",
+     "see": "A close lamp gives a tall, floppy shadow; a far lamp gives a shadow close to the puppet's own size. Shadow puppeteers use this: they move the puppet towards the lamp to make a giant, and away from it to make a small, sharp shadow."
+    },
+    {
+     "type": "know",
+     "title": "Turned, carved, rocking, hanging",
+     "text": "Channapatna toys are made by turning wood on a lathe, which spins the wood while the maker shapes it, and then colouring it with lac, a resin that lac insects make. The local wood called hale or ivory wood is often used. Kondapalli toys in Andhra Pradesh are carved from a light wood, not turned. In Thanjavur, the thalaiyatti bommai is a head-nodding doll whose weight is low in the base, so it rocks and comes back upright; this is the same idea as a roly-poly. Both Channapatna and Kondapalli toys, and Thanjavur dolls, have a GI tag.\n\nIndia also has many kinds of puppets. In Rajasthan, string puppets called kathputli are played by families of travelling storytellers. Shadow puppets cut from leather are used in Andhra (tholu bommalata), Karnataka (togalu gombeyaata), Kerala (tholpavakoothu, shown in temples) and Odisha (ravanachhaya).\n\nLac comes from tiny insects who live on trees and make the resin to cover themselves. Lac makers and lacquer workers depend on those insects, and a good maker looks after the trees too.",
+     "unit": "sci.forces.how-toys-work"
+    },
+    {
+     "type": "math",
+     "title": "Shadows and ratios",
+     "text": "A shadow's size follows a ratio. If the screen is s cm behind the puppet and the lamp is d cm in front, the shadow is bigger than the puppet by the ratio (d + s) ÷ d.\n\nExample: puppet 10 cm tall, lamp 40 cm in front, screen 50 cm behind.",
+     "worked": [
+      {
+       "t": "Distance from lamp to screen:",
+       "eq": "40 + 50 = 90 cm"
+      },
+      {
+       "t": "The ratio:",
+       "eq": "90 ÷ 40 = 2.25"
+      },
+      {
+       "t": "Shadow height:",
+       "eq": "10 × 2.25 = 22.5 cm"
+      },
+      {
+       "t": "Move the lamp to 100 cm in front. Ratio:",
+       "eq": "(100 + 50) ÷ 100 = 1.5, so 15 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Puppet 10 cm, lamp 50 cm in front, screen 50 cm behind. Shadow height?",
+       "a": "20 cm",
+       "hint": "(50 + 50) ÷ 50 = 2"
+      },
+      {
+       "q": "Your own result from the try at 40 cm. Compare with the number the formula gives.",
+       "a": "Answers differ, and may not match exactly",
+       "hint": "Use your measurements of the distances."
+      },
+      {
+       "q": "Why is the shadow never smaller than the puppet?",
+       "a": "Because the light spreads out from a small lamp, so the shadow can only be as big or bigger.",
+       "hint": "Think about light rays."
+      }
+     ],
+     "unit": "sci.light.shadows"
+    },
+    {
+     "type": "people",
+     "who": "Anurupa Roy and the puppeteers of India",
+     "when": "puppetry in many traditions; Anurupa Roy active from the 1990s",
+     "where": "Delhi and across India",
+     "text": "Anurupa Roy, a puppeteer from Delhi, started Katkatha, a puppet arts group that tells new stories with puppets and works with traditional puppeteers. Behind her are the travelling Rajasthani families who played kathputli for generations, and the shadow-puppet families of Andhra, Karnataka, Kerala and Odisha, who carried epics to villages by the light of a lamp.",
+     "credit": "Puppet families have often been paid little, and many of their names were not written in books. The cleverness lay in whole families, who made, painted, sang and played."
+    },
+    {
+     "type": "open",
+     "q": "Should a toy from a famous craft be played with, or kept safe?",
+     "views": [
+      {
+       "who": "Toy-makers",
+       "view": "A toy is made to be played with; a toy that is only kept has not finished its job."
+      },
+      {
+       "who": "Collectors and museums",
+       "view": "Old toys are fragile and tell us about their time, so some should be kept safe."
+      },
+      {
+       "who": "Open",
+       "view": "Maybe both: play with new ones, keep a few old ones to learn from."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your puppet and its shadow. Write the shadow heights and what you think made them different.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "metal",
+   "n": 9,
+   "title": "Wax, clay and metal: the lost-wax idea",
+   "question": "How can you make a metal shape from a wax one, when the wax is gone?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a brass lamp or a small brass animal at home, if you have one, and run a finger over it. Where did that shape come from? Metal cannot be moulded in the hands. Yet in India, makers have cast small figures of horses, elephants, lamps and deities for thousands of years by first making them of wax. The wax disappears, and the metal takes its place.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M8 50L14 30L20 50Z"
+       ],
+       [
+        "paper",
+        "M34 56L34 24L54 24L54 56Z"
+       ],
+       [
+        "fill",
+        "M40 50L44 32L48 50Z"
+       ],
+       [
+        "soft",
+        "M72 56L72 24L92 24L92 56Z"
+       ],
+       [
+        "dark",
+        "M82 56L82 70"
+       ],
+       [
+        "dark",
+        "M100 56L104 30L112 56Z"
+       ]
+      ],
+      "text": [
+       [
+        14,
+        64,
+        "wax"
+       ],
+       [
+        44,
+        64,
+        "clay on"
+       ],
+       [
+        82,
+        76,
+        "wax runs out"
+       ],
+       [
+        106,
+        64,
+        "metal"
+       ]
+      ],
+      "caption": "Four steps: a wax figure; the wax covered in clay; the clay mould with the wax running out of the bottom; and the same shape now in metal."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Lost-wax with a plaster stand-in",
+     "need": "Beeswax or a few candle stubs (soft, grown-up warms them), clay from the garden or air-dry clay, plaster of Paris, a bowl, a skewer, a kitchen scale (grams), and a grown-up to use the oven.",
+     "steps": [
+      {
+       "t": "Warm a small piece of beeswax in your hands until it is soft. Shape a simple figure about 4 cm high: a bird, a bear, a leaf. Press fine wax threads onto it for feathers or hair, as Dhokra makers do. Weigh it."
+      },
+      {
+       "t": "Press a little cone of wax to its head (the pouring cup) so there will be a hole. Coat the figure with a thin layer of fine, soft clay, pressing it into every groove, and then a thicker layer of clay on top. Leave one hole at the top."
+      },
+      {
+       "t": "Let the clay dry in the shade for two days. It must be dry and hard."
+      },
+      {
+       "t": "A grown-up warms it, hole down, in the oven at its lowest setting on a tray lined with foil, for about an hour, so the wax melts and runs out. (The wax runs out; it is not set alight.) The mould is now hollow."
+      },
+      {
+       "t": "A grown-up mixes plaster of Paris with water as the packet says and pours it into the hole in the mould. Let it set for an hour or more."
+      },
+      {
+       "t": "Break the clay mould away. What is left is a plaster copy of your wax figure. You cannot use the mould again, so each one is one of a kind."
+      }
+     ],
+     "record": [
+      {
+       "k": "waxG",
+       "label": "Weight of my wax figure",
+       "unit": "g"
+      },
+      {
+       "k": "copyG",
+       "label": "Weight of the plaster copy",
+       "unit": "g"
+      }
+     ],
+     "safety": "A grown-up does every hot step and the plaster. Real metal-casting is done by trained craftspeople only, and with much more heat than a kitchen can make."
+    },
+    {
+     "type": "predict",
+     "q": "What happens to the wax when the clay mould is warmed?",
+     "options": [
+      "It turns into the metal",
+      "It melts and runs out, leaving a hollow with the figure's exact shape",
+      "It stays inside and ruins the mould"
+     ],
+     "answer": 1,
+     "why": "Wax melts at a lower temperature than clay does, so the clay stays hard while the wax goes liquid and flows out. What stays behind is a hollow with every groove and thread of your wax figure printed on its inside."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Temperature of beeswax",
+      "min": 10,
+      "max": 100,
+      "start": 20,
+      "unit": "degrees C",
+      "show": [
+       {
+        "at": [
+         10,
+         30
+        ],
+        "say": "Cool. Beeswax is firm, but can be softened in warm hands."
+       },
+       {
+        "at": [
+         31,
+         60
+        ],
+        "say": "Warm. Beeswax is soft and bends easily, and a figure would sag."
+       },
+       {
+        "at": [
+         61,
+         100
+        ],
+        "say": "Beeswax melts at around 62 to 64 degrees C. It runs out of the clay."
+       }
+      ]
+     },
+     "do": "Slide the temperature up to see what beeswax does at each stage. Figures vary with the wax; this is a simple picture.",
+     "see": "A solid melts when heat makes its tiny pieces move so much that they slide past each other. Wax melts at a low heat, clay at a much higher one, and brass in between. Lost-wax casting uses these three different melting points.",
+     "wish": "A step-by-step animation of lost-wax casting: wax figure, clay coat, heated mould with wax flowing out, molten metal poured in, mould broken."
+    },
+    {
+     "type": "know",
+     "title": "Dhokra and Bidri",
+     "text": "Dhokra (also spelt Dokra) is casting of brass or bronze by the lost-wax method. The craft is found among communities in Bastar and Kondagaon in Chhattisgarh, in Dhenkanal, Koraput and Mayurbhanj in Odisha, in Bankura and Bardhaman in West Bengal, and in Adilabad in Telangana. Many accounts say the name comes from the Dhokra Damar, a community of travelling metalworkers of Bengal and Odisha. Makers coil thin wax threads onto a clay core, coat it with clay (often mixed with rice husk), melt the wax out and pour in melted scrap brass. Each mould is broken, so every piece is one of a kind. Some figures are hollow, some solid, depending on the region.\n\nThe small bronze 'dancing girl' from Mohenjo-daro, about 4,500 years old, is generally thought to have been made by the lost-wax method too.\n\nBidriware comes from Bidar in Karnataka. A dark metal, mostly zinc with a little copper, is cut in patterns, inlaid with fine silver, and then darkened with a special soil so that the silver shines against it.",
+     "unit": "sci.states.melting-and-solidifying"
+    },
+    {
+     "type": "math",
+     "title": "How much metal does the wax need?",
+     "text": "Dhokra makers can weigh the wax figure to decide how much metal to melt, since the metal will fill the space that the wax filled. The same shape in brass is much heavier than in wax: very roughly nine times, because brass is dense and beeswax is light for its size. This number is only a rough one.",
+     "worked": [
+      {
+       "t": "Wax figure weighs:",
+       "eq": "20 g"
+      },
+      {
+       "t": "Metal needed, about 9 times as much:",
+       "eq": "20 × 9 = 180 g"
+      },
+      {
+       "t": "A larger wax figure weighs 50 g. Metal needed:",
+       "eq": "50 × 9 = 450 g"
+      },
+      {
+       "t": "In practice makers add a bit more for the pouring channel."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A wax model weighs 30 g. About how much brass?",
+       "a": "About 270 g",
+       "hint": "30 × 9"
+      },
+      {
+       "q": "Why is it fair to weigh the wax and not the finished clay mould?",
+       "a": "The wax figure has the same size and shape as the metal one will have. The clay mould is much bigger.",
+       "hint": "What shape is hollow?"
+      },
+      {
+       "q": "Weigh your own wax figure and work out roughly how much brass it would need.",
+       "a": "Answers differ",
+       "hint": "Multiply your grams by 9."
+      }
+     ],
+     "unit": "sci.materials.properties"
+    },
+    {
+     "type": "people",
+     "who": "The Dhokra artisans of Bastar, Odisha and Bengal",
+     "when": "a craft of at least some thousands of years",
+     "where": "Bastar, Odisha, West Bengal, Telangana",
+     "text": "Dhokra metalworkers belong to many communities. They worked as travelling craftspeople and later settled in villages. Women often prepare the clay and the wax threads and help with finishing. Their figures show animals, deities, village life and festivals. Dhokra from Bastar and Adilabad has a GI tag.",
+     "credit": "Famous names in craft are sometimes the traders or gallery owners. The long line of makers, including the women who prepared the wax and clay, is seldom named."
+    },
+    {
+     "type": "open",
+     "q": "Is a very old craft best left as it was?",
+     "views": [
+      {
+       "who": "Traditional artisans",
+       "view": "The old methods give the beauty and the meaning. Changing them loses what makes the piece special."
+      },
+      {
+       "who": "Designers and some makers",
+       "view": "New shapes, such as lamps and jewellery, bring new buyers and more work for makers."
+      },
+      {
+       "who": "Open",
+       "view": "Makers decide for themselves what to change. The question is whether the maker is paid well and credited."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw the four steps of lost-wax in your own pictures, and write one sentence about what is 'lost'.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "threadwork",
+   "n": 10,
+   "title": "Threadwork across India: Kantha, Phulkari, Chikankari, Kasuti and Kutch",
+   "question": "How can plain old cloth turn into something people treasure, with a needle and thread?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at an old cloth at home: a faded dupatta, a towel, a torn shirt. Is it finished? In many parts of India, an old sari is not rubbish. It is the start of something. Layers of old cloth are stitched together into quilts, and fine threadwork turns plain cloth into a treasure. This session visits several of India's threadwork traditions, and points to the Stitching journey for the basics of how a stitch holds.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M8 12H52V56H8Z"
+       ],
+       [
+        "paper",
+        "M12 16H48V52H12Z"
+       ],
+       [
+        "thin",
+        "M14 24L46 24"
+       ],
+       [
+        "thin",
+        "M14 32L46 32"
+       ],
+       [
+        "thin",
+        "M14 40L46 40"
+       ],
+       [
+        "thin",
+        "M14 48L46 48"
+       ],
+       [
+        "dark",
+        "M70 14L70 56"
+       ],
+       [
+        "dark",
+        "M84 14L84 56"
+       ],
+       [
+        "dark",
+        "M98 14L98 56"
+       ],
+       [
+        "fill",
+        "M70 20L77 28L84 20L91 28L98 20"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        66,
+        "running stitch"
+       ],
+       [
+        84,
+        66,
+        "counted threads"
+       ]
+      ],
+      "caption": "Left: rows of small running stitches across layers of old cloth. Right: a zigzag pattern made by counting threads over three upright lines."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Running stitch on old cloth, and a counted design",
+     "need": "Scraps of old cloth (three or four pieces about the size of a hand), thick thread or wool, a blunt wool needle with a large eye (a grown-up threads it), or a card with holes punched by a grown-up and a shoelace; squared paper and coloured pencils.",
+     "steps": [
+      {
+       "t": "Stack three scraps of old cloth on top of each other and pin or tape the corners (a grown-up helps)."
+      },
+      {
+       "t": "Sew a straight row of running stitches along the layers: in, out, in, out, with the stitches about the same length. Make 10 stitches. Measure the length of 10 stitches together."
+      },
+      {
+       "t": "Sew a second row beside the first, about a finger's width away, and a third. See how the layers now hold together."
+      },
+      {
+       "t": "Counted design on squared paper. Choose a pattern of squares with one mirror line down the middle. Colour in the left half first. Then colour the right half as a mirror image."
+      },
+      {
+       "t": "If you used the card with holes, copy your pattern by passing the lace through the holes."
+      },
+      {
+       "t": "Pull a layer: do the layers slide apart? How does the pile of cloth feel compared with one scrap?"
+      }
+     ],
+     "record": [
+      {
+       "k": "stitchN",
+       "label": "Length of 10 stitches",
+       "unit": "cm"
+      },
+      {
+       "k": "rows",
+       "label": "Rows of stitches I sewed",
+       "unit": "rows"
+      },
+      {
+       "k": "layers",
+       "label": "Layers of cloth I joined",
+       "unit": "layers"
+      }
+     ],
+     "safety": "Use only a blunt wool needle with a grown-up threading it. For any sharp needle or pin, a grown-up does it."
+    },
+    {
+     "type": "predict",
+     "q": "What do the rows of running stitch do to the layers of old cloth?",
+     "options": [
+      "Nothing, they only decorate",
+      "They hold the layers together so they work as one thicker cloth",
+      "They make the cloth smaller"
+     ],
+     "answer": 1,
+     "why": "Rows of stitch tie the layers together, so they can't slide, and a quilt of old saris becomes warm and strong. Kantha makers stitched in rows and also made patterns of waves from the stitches themselves."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       8,
+       8
+      ],
+      "brushes": [
+       [
+        "Thread",
+        "cdf"
+       ]
+      ],
+      "mirror": true,
+      "cell": 1,
+      "unit": "squares"
+     },
+     "do": "Tap squares in the left half, and watch the mirror square fill on the right.",
+     "see": "A mirror pattern has a line of symmetry: whatever you do on one side is copied to the other. Counted-thread embroidery, such as Kasuti from Karnataka, makes its geometric patterns by counting the threads of the cloth in this way."
+    },
+    {
+     "type": "know",
+     "title": "Threadwork of India, region by region",
+     "text": "Kantha, from Bengal (and Bangladesh), is made by stitching layers of old saris and dhotis with fine running stitches, often with a border and motifs that tell stories. Maharashtra's godhadi quilts also give old cloth a new life.\n\nPhulkari ('flower work') comes from Punjab, with darning stitches on coarse cloth, often stitched by women of a family. Chikankari, from Lucknow, is white-on-white thread work on fine cloth. Kasuti, from Karnataka, is counted-thread embroidery with geometric shapes. Kutch, in Gujarat, has several embroidery traditions with mirror work, made by different communities. The Toda women of the Nilgiri hills in Tamil Nadu embroider shawls in patterns of their own.\n\nMany of these crafts use leftovers and reuse, making old cloth useful again. Reuse is also a way to take care of the planet, and you can read more in the Sustainability journey.",
+     "unit": "sci.waste.reduce-reuse-recycle"
+    },
+    {
+     "type": "math",
+     "title": "A line of symmetry in a pattern",
+     "text": "A pattern has a line of symmetry if folding along the line makes two halves match. Count the squares in half of your pattern, and double it to know the whole.",
+     "worked": [
+      {
+       "t": "Half the pattern has:",
+       "eq": "9 coloured squares"
+      },
+      {
+       "t": "The mirror half also has:",
+       "eq": "9 coloured squares"
+      },
+      {
+       "t": "The whole pattern has:",
+       "eq": "9 + 9 = 18"
+      },
+      {
+       "t": "If a pattern has a centre column of 3 squares as well:",
+       "eq": "18 + 3 = 21"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Half a pattern has 7 squares coloured. How many in the whole pattern?",
+       "a": "14",
+       "hint": "7 × 2"
+      },
+      {
+       "q": "A pattern has 10 on the left, 10 on the right and 4 in the middle column. Total?",
+       "a": "24",
+       "hint": "10 + 10 + 4"
+      },
+      {
+       "q": "Find a letter or a rangoli with two lines of symmetry.",
+       "a": "Answers differ, such as H or a plus sign",
+       "hint": "Fold it in your mind both ways."
+      }
+     ],
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "people",
+     "who": "The women chikan workers of Lucknow",
+     "when": "a living tradition",
+     "where": "Lucknow, Uttar Pradesh",
+     "text": "Chikankari is stitched mostly by women working at home. The Self Employed Women's Association (SEWA) has worked with chikan workers in Lucknow, helping them to organise and to be paid fairly. (The exact year and size are not stated here.) A chikan kurta that sells for a high price in a shop has often passed through many hands, and the pay of the embroiderers can be very small.",
+     "credit": "The shops, the designers and the brands have the names. The women who did the thousands of fine stitches are the ones who made it."
+    },
+    {
+     "type": "open",
+     "q": "If a machine can copy hand embroidery, is it still the same craft?",
+     "views": [
+      {
+       "who": "Hand embroiderers",
+       "view": "A machine can copy a pattern but not the small human differences and the time given to it. Copies at a low price can take work away from hand workers."
+      },
+      {
+       "who": "Machine embroidery users",
+       "view": "Machine work makes beautiful cloth at a price many families can pay."
+      },
+      {
+       "who": "Open",
+       "view": "One question is honesty: a machine copy should not be sold as hand work. Another is who is paid when a design is copied."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your mirror pattern. Write down one traditional threadwork you want to learn more about, and why.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "gi",
+   "n": 11,
+   "title": "Whose craft is it? GI tags and the people who stood up for makers",
+   "question": "What does a GI tag protect, and who has spoken up for the people who make crafts?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at the label on something you have at home. It may say where it was made, but does it say who made it? Many handmade things reach us with a name for the shop or brand but not for the maker. Today we look at one idea that tries to protect crafts, called a GI tag, and at some people who spent their lives asking that makers be seen and fairly paid.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M30 14H90V58H30Z"
+       ],
+       [
+        "paper",
+        "M34 18H86V54H34Z"
+       ],
+       [
+        "dark",
+        "M40 26L80 26"
+       ],
+       [
+        "dark",
+        "M40 34L72 34"
+       ],
+       [
+        "dark",
+        "M40 42L76 42"
+       ],
+       [
+        "red",
+        "M73 46A5 5 0 1 0 83 46A5 5 0 1 0 73 46Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        70,
+        "a label: who, where, how?"
+       ]
+      ],
+      "caption": "A paper label with three lines of writing and a round seal in the corner."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The label hunt and a maker's card",
+     "need": "A pen, paper, five things from home with labels (packets, clothes, tea, a toy), and a grown-up or neighbour who can tell you about a local maker (or a call to one).",
+     "steps": [
+      {
+       "t": "Read five labels. For each, write whether it names where it was made, who made it, and the materials."
+      },
+      {
+       "t": "Look for any mark such as a GI mention (for example, on Darjeeling tea) or a handloom mark."
+      },
+      {
+       "t": "Choose one handmade thing from your home or neighbourhood and talk to its maker, or a grown-up who knows. Ask: What is your name? What did you make? Who taught you? How long did it take? How is it priced?"
+      },
+      {
+       "t": "Write a 'maker's card': name, place, material, who taught, hours taken. If the maker allows, write the price asked."
+      },
+      {
+       "t": "Work out hours multiplied by how much one hour of your own time would be worth (pretend: pick a fair number) and compare with the price."
+      }
+     ],
+     "record": [
+      {
+       "k": "named",
+       "label": "Labels that named the maker (out of 5)",
+       "unit": "labels"
+      },
+      {
+       "k": "hours",
+       "label": "Hours the thing took to make",
+       "unit": "hours"
+      },
+      {
+       "k": "price",
+       "label": "Price asked",
+       "unit": "rupees"
+      }
+     ],
+     "safety": "Talk to people with a grown-up. Ask politely, accept no, and say thank you."
+    },
+    {
+     "type": "predict",
+     "q": "A GI tag on a craft says that:",
+     "options": [
+      "Anyone anywhere may use the name",
+      "Only products truly from that place and made in the way people there make them may use the name",
+      "The maker must be paid a fixed wage"
+     ],
+     "answer": 1,
+     "why": "A Geographical Indication is a legal name for a product whose special quality comes from its place and the people there. It says what may use the name; it does not itself set pay. Some makers find it helps their prices; others say the benefits have not reached them. Both views are real."
+    },
+    {
+     "type": "know",
+     "title": "What a GI tag is",
+     "text": "India made a law in 1999, the Geographical Indications of Goods Act, which came into use in the early 2000s. A GI tag protects a name that goes with a place, so that 'Darjeeling tea' can only be used for tea from Darjeeling. Darjeeling tea was registered first, around 2004. Since then many crafts have received tags: Channapatna toys, Kondapalli toys, Thanjavur dolls, Dhokra of Bastar and Adilabad and many fabrics and foods.\n\nA GI is usually held by a group, such as an association, not by one person. It can stop copies that use the name falsely. But a tag does not set a fair wage by itself, and some craft communities have said they have not seen much change. Whether GI helps depends on who uses it and how it is policed.",
+     "unit": "sci.india.heritage"
+    },
+    {
+     "type": "math",
+     "title": "What is a fair price?",
+     "text": "One way to think about the price of a handmade thing: add the cost of materials, and the pay for the hours of work, and a little for tools, travel and rest. The numbers here are pretend, to practise the sum.",
+     "worked": [
+      {
+       "t": "Materials:",
+       "eq": "150 rupees"
+      },
+      {
+       "t": "Hours worked: 10, pretend pay per hour 60 rupees:",
+       "eq": "10 × 60 = 600 rupees"
+      },
+      {
+       "t": "Other costs (tools, transport), pretend:",
+       "eq": "50 rupees"
+      },
+      {
+       "t": "Total fair price:",
+       "eq": "150 + 600 + 50 = 800 rupees"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Same piece, but the pretend pay is 40 rupees an hour. Price?",
+       "a": "600",
+       "hint": "150 + 10 × 40 + 50"
+      },
+      {
+       "q": "The thing took 5 hours at 60 rupees an hour, materials 100, other 20. Price?",
+       "a": "420",
+       "hint": "5 × 60 = 300; 300 + 100 + 20"
+      },
+      {
+       "q": "Use your maker's card: work out a price from your own pretend pay. Compare.",
+       "a": "Answers differ",
+       "hint": "Show your steps."
+      }
+     ],
+     "unit": "math.money.money-in-life"
+    },
+    {
+     "type": "people",
+     "who": "Kamaladevi Chattopadhyay and Pupul Jayakar",
+     "when": "Kamaladevi 1903 to 1988; Pupul Jayakar 1915 to 1997",
+     "where": "India",
+     "text": "Kamaladevi Chattopadhyay was a freedom fighter and reformer who, after Independence, led the work to bring back India's handicrafts and handlooms. She is remembered for helping to set up the All India Handicrafts Board, the Crafts Council of India, and for cooperative work with refugee families. Pupul Jayakar, a cultural leader and writer, chaired the All India Handloom Board and the Handicrafts and Handlooms Export Corporation, and helped to found the national crafts museum in Delhi in the 1950s. Together with others, they travelled to weavers and craftspeople and asked what they needed.",
+     "credit": "Both women worked with makers who are not named in the history books. Kamaladevi in particular insisted that the craftspeople themselves, not only officials, should lead."
+    },
+    {
+     "type": "people",
+     "who": "Laila Tyabji, the founders of Dastkar and Ela Bhatt",
+     "when": "Dastkar 1981; SEWA 1972",
+     "where": "Delhi and Ahmedabad",
+     "text": "In 1981, six women, including Laila Tyabji, started Dastkar in Delhi. It organises craft bazaars where makers sell directly and keep the whole price. Ela Bhatt's SEWA, begun in 1972 in Ahmedabad, organised women whose work was handwork or street trade into a union and its own bank.",
+     "credit": "These are women who built institutions so that makers' names, skill and pay could be seen. Makers themselves are the heart; the founders will say so."
+    },
+    {
+     "type": "open",
+     "q": "Do GI tags help the makers?",
+     "views": [
+      {
+       "who": "Craft communities and associations that hold tags",
+       "view": "A tag protects the name and can support higher prices and pride."
+      },
+      {
+       "who": "Researchers and some makers",
+       "view": "In some cases, makers say they have seen little change, or that traders benefit more."
+      },
+      {
+       "who": "Open",
+       "view": "It may depend on whether makers are in the group that holds the tag, and whether people check for fakes."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Paste or copy your maker's card. Add a sentence that says what you would ask the maker next.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "gift",
+   "n": 12,
+   "title": "A handmade gift, with a tag that gives credit",
+   "question": "What can I make by hand for someone I care about, and how do I give credit?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Think of a person you care about: someone in your family, a neighbour, a friend. Something you make by hand for them carries your time and attention. After eleven sessions you have learnt a lot of different crafts. Now you choose one and make a gift. You will also write a tag that says what you learnt and from whom, so that your gift carries the names of traditions and makers with it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M30 24H78V58H30Z"
+       ],
+       [
+        "paper",
+        "M34 28H74V54H34Z"
+       ],
+       [
+        "dark",
+        "M30 41L78 41"
+       ],
+       [
+        "dark",
+        "M54 24L54 58"
+       ],
+       [
+        "fill",
+        "M54 24L44 14L54 18L64 14Z"
+       ],
+       [
+        "paper",
+        "M82 36H108V56H82Z"
+       ],
+       [
+        "dark",
+        "M86 42L104 42"
+       ],
+       [
+        "dark",
+        "M86 48L100 48"
+       ]
+      ],
+      "text": [
+       [
+        54,
+        70,
+        "gift"
+       ],
+       [
+        95,
+        64,
+        "tag"
+       ]
+      ],
+      "caption": "A wrapped gift tied with a ribbon, and beside it a small tag with two lines of writing."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Make a handmade gift",
+     "need": "Choose from: a dyed cloth square (session 2 and 3) or wrap; a woven bookmark (session 4); a clay-bead string (5); a braided bracelet (6); a papier-mâché bowl or fold-cut card (7); a shadow puppet (8); a lost-wax figure copy (9); a kantha-style patch (10). Whatever materials you need for that session, plus a card for the tag and a pen.",
+     "steps": [
+      {
+       "t": "Choose who the gift is for and what they like. Choose which craft from the journey suits them. Write one reason."
+      },
+      {
+       "t": "Plan it on paper: draw it, and list the materials and steps. Estimate how long it will take."
+      },
+      {
+       "t": "Make a small test first with scraps, as you did in earlier sessions. What does the test tell you to change?"
+      },
+      {
+       "t": "Make the real thing. Ask a grown-up for anything that needs cutting, a hot pot, an oven or a sharp needle."
+      },
+      {
+       "t": "Check it: Is it even? Does it hold? Would you be glad to receive it? If something is not right, mend it."
+      },
+      {
+       "t": "Write the tag (see below), and wrap or present your gift."
+      }
+     ],
+     "record": [
+      {
+       "k": "craft",
+       "label": "Which craft I chose",
+       "unit": "word"
+      },
+      {
+       "k": "hours",
+       "label": "Hours I spent",
+       "unit": "hours"
+      },
+      {
+       "k": "mats",
+       "label": "Cost of the materials, about",
+       "unit": "rupees"
+      }
+     ],
+     "safety": "A grown-up does all cutting, heat, oven and sharp work. Check that your gift is safe for the person who receives it, and that small parts are not for babies."
+    },
+    {
+     "type": "predict",
+     "q": "What should a good credit tag say?",
+     "options": [
+      "Only my own name",
+      "My name, what I made, and which traditions and people I learnt from",
+      "Nothing, it spoils the gift"
+     ],
+     "answer": 1,
+     "why": "A maker's tag says who made it and what it is made of. In this journey you learnt from many traditions and people. Your tag can name them: 'I learnt this from the weavers of Assam, and from Kamaladevi's idea that makers should be seen.' Credit costs nothing and tells the story of the gift."
+    },
+    {
+     "type": "know",
+     "title": "How to give credit",
+     "text": "A good tag has: your name and the date; the craft's name and where it comes from (for example, 'kantha-style running stitch, from Bengal'); what you used; and one person or group you learnt from, such as a book, a maker you spoke to, or this journey. If you copied a pattern that belongs to a community or a family, ask whether you may, and say 'inspired by' and not 'the real thing'. Some patterns are sacred; be respectful.\n\nWhen you sell something that is not yours, you must say so. When you buy a handmade thing, ask who made it and how they were paid. These are the habits that stop makers from disappearing behind brand names."
+    },
+    {
+     "type": "math",
+     "title": "Time, cost and care",
+     "text": "Add up your gift's costs, and the hours you spent. The number does not measure your love, but practising it shows how much work any handmade thing contains.",
+     "worked": [
+      {
+       "t": "Materials:",
+       "eq": "45 rupees (pretend)"
+      },
+      {
+       "t": "Hours: 4, pretend pay per hour 40 rupees:",
+       "eq": "4 × 40 = 160 rupees"
+      },
+      {
+       "t": "Total value of your work:",
+       "eq": "45 + 160 = 205 rupees"
+      },
+      {
+       "t": "Hours in a week: if a maker made 5 such gifts:",
+       "eq": "5 × 4 = 20 hours"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Your own gift. Materials ___ rupees, hours ___, pretend pay ___ per hour. Work out the total.",
+       "a": "Answers differ",
+       "hint": "Multiply hours by pay, then add materials."
+      },
+      {
+       "q": "If a maker made one thing in 3 hours, how many in a 6-hour day?",
+       "a": "2",
+       "hint": "6 ÷ 3"
+      },
+      {
+       "q": "What does this teach you about a handmade thing that sells for 100 rupees?",
+       "a": "It probably leaves little pay for the maker, so the price needs a question.",
+       "hint": "Think about hours."
+      }
+     ],
+     "unit": "math.money.money-in-life"
+    },
+    {
+     "type": "people",
+     "who": "Everyone who taught you in this journey",
+     "when": "all of the sessions",
+     "where": "across India and beyond",
+     "text": "The weavers of Assam, the dyers and printers of Andhra and Kutch, the farmers of Champaran, the potters, the bead-makers, the coir-spinners of Kerala, the paper-makers of Sanganer, the toy-makers of Channapatna, the Dhokra metalworkers, and the women of the chikan and kantha traditions each taught a part of this. So did Ela Bhatt, Kamaladevi Chattopadhyay, Pupul Jayakar, Laila Tyabji and the founders of Dastkar, who asked that makers be seen.",
+     "credit": "Most of the people who made crafts through history were not named. Naming the ones we can is a way to give credit back."
+    },
+    {
+     "type": "open",
+     "q": "Can a child 'borrow' a craft from a tradition that is not their own?",
+     "views": [
+      {
+       "who": "Many craftspeople",
+       "view": "Learning and sharing is how crafts live. Teaching a child is a gift if the child gives credit and respect."
+      },
+      {
+       "who": "Some communities",
+       "view": "Some designs and methods belong to a community, a family or are sacred, and should only be used with permission."
+      },
+      {
+       "who": "Open",
+       "view": "Listen, ask, give credit, and say what is yours and what you learnt. If unsure, ask a maker."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your finished gift and copy the tag you wrote. Write what the person said when they received it.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Craft Book",
+  "closing": "By the end your child has a book with a handmade hunt and a maker's name, a three-day dye test with scores, a paper-shibori, a woven piece and its warp count, clay beads measured wet and dry, a braid and a coin test of rope, a papier-mâché bowl and a fold-cut pattern, a shadow puppet with measured shadows, a lost-wax figure and its weights, a mirror pattern, a maker's card, and one real thing they made: a handmade gift with a tag that credits the traditions and people they learnt from."
+ }
+}

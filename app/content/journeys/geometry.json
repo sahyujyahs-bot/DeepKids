@@ -1,0 +1,3006 @@
+{
+ "id": "geometry",
+ "name": "Geometry",
+ "for": [
+  "Geometry"
+ ],
+ "match": [
+  "geometry",
+  "shape",
+  "shapes",
+  "angle",
+  "angles",
+  "triangle",
+  "circle",
+  "symmetry",
+  "tiling",
+  "area",
+  "perimeter",
+  "volume",
+  "pattern"
+ ],
+ "about": "Twelve sittings that take a child from a hunt for shapes at home through angles, rigid triangles, pi, area, the 12-knot rope and the Pythagorean rule, symmetry, tilings, solids, scale and the size of the Earth, to designing a pattern or a model house. Each sitting has something to make or measure from things at home, and real people behind the ideas (Madhava and the Kerala school, Baudhayana, Hypatia, Emmy Noether, Marjorie Rice, Marie Tharp, Gift and Rani Siromoney and more).",
+ "sessions": [
+  {
+   "id": "hunt",
+   "n": 1,
+   "title": "Shape hunt: what is hiding in my home?",
+   "question": "What shapes are all around me, and why are some shapes in nature and others only in things people make?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a roti, a window, a coconut, a brick, a pot lid and the spiral of a snail shell. Some of these are round, some have straight edges and corners, some curl. Geometry begins with looking hard at shapes like these and asking what each one does. Today you go on a hunt, and you need nothing but paper and a pencil.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 60,
+      "items": [
+       [
+        "fill",
+        "M4 30a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z"
+       ],
+       [
+        "fill",
+        "M40 16L68 16L68 44L40 44Z"
+       ],
+       [
+        "fill",
+        "M92 16L106 44L78 44Z"
+       ],
+       [
+        "fill",
+        "M110 17L121.3 23.5L121.3 36.5L110 43L98.7 36.5L98.7 23.5Z"
+       ]
+      ],
+      "text": [
+       [
+        18,
+        54,
+        "circle"
+       ],
+       [
+        54,
+        54,
+        "rectangle"
+       ],
+       [
+        92,
+        54,
+        "triangle"
+       ],
+       [
+        110,
+        54,
+        "hexagon"
+       ]
+      ],
+      "caption": "Four shapes in a row: a circle, a rectangle, a triangle and a six-sided shape."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The shape hunt",
+     "need": "Paper, a pencil, and a walk around your home and outside your door (a balcony, a lane or a garden is enough).",
+     "steps": [
+      {
+       "t": "Fold a page into four boxes. Label them: circles, rectangles and squares, triangles, and shapes I have no name for."
+      },
+      {
+       "t": "Walk through your home and outside for about 15 minutes. Each time you find a shape, make a small drawing of it in the right box with its name, for example 'steel plate' or 'window'."
+      },
+      {
+       "t": "Look for at least one thing in each box that grew in nature (a leaf, a flower, a seed, a shell, a stone)."
+      },
+      {
+       "t": "Count each box. Then pick the one shape in the whole hunt that surprised you most, and write why."
+      }
+     ],
+     "record": [
+      {
+       "k": "hCircle",
+       "label": "Circles found",
+       "unit": "things"
+      },
+      {
+       "k": "hRect",
+       "label": "Rectangles and squares found",
+       "unit": "things"
+      },
+      {
+       "k": "hTri",
+       "label": "Triangles found",
+       "unit": "things"
+      },
+      {
+       "k": "hStraight",
+       "label": "How many natural things had a truly straight edge",
+       "unit": "things"
+      },
+      {
+       "k": "hSurprise",
+       "label": "The shape that surprised you most",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which of the four boxes do you think got the most drawings in your hunt?",
+     "options": [
+      "Circles",
+      "Rectangles and squares",
+      "Triangles",
+      "Shapes with no name"
+     ],
+     "answer": 1,
+     "why": "Most homes are full of rectangles: doors, windows, books, tiles, phones, shelves, the paper you are drawing on. Rectangles are easy to make with straight cuts and they pack side by side with no gaps. Look at your count of {hRect}. Circles turn up where things roll or turn: plates, lids, wheels, coins, bangles. Shapes with no name turn up in nature, where little is a perfect rectangle."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Sides of a shape with equal sides",
+      "min": 3,
+      "max": 24,
+      "start": 3,
+      "unit": "sides",
+      "show": [
+       {
+        "at": [
+         3,
+         3
+        ],
+        "say": "3 sides: a triangle. The simplest shape that closes up with straight edges."
+       },
+       {
+        "at": [
+         4,
+         4
+        ],
+        "say": "4 equal sides and square corners: a square."
+       },
+       {
+        "at": [
+         5,
+         5
+        ],
+        "say": "5 sides: a pentagon. Look at an okra (ladies' finger) cut across: it often shows five parts."
+       },
+       {
+        "at": [
+         6,
+         6
+        ],
+        "say": "6 sides: a hexagon. Honeybees make cells with six sides, and you will find out why in session 11."
+       },
+       {
+        "at": [
+         7,
+         9
+        ],
+        "say": "7, 8 or 9 sides. Corners get gentler. An octagon (8 sides) is the shape of many stop signs."
+       },
+       {
+        "at": [
+         10,
+         16
+        ],
+        "say": "10 to 16 sides. It already looks nearly round, but each side is still straight."
+       },
+       {
+        "at": [
+         17,
+         24
+        ],
+        "say": "With this many sides your eye can hardly tell it from a circle. A circle has no corners at all, but sides can come as close to it as you like."
+       }
+      ]
+     },
+     "do": "Slide the number of sides from 3 up to 24 and watch the words.",
+     "see": "The more sides, the more the shape looks like a circle. This is an old idea: Archimedes used shapes with 96 sides to measure the circle, and you will meet this in session 4."
+    },
+    {
+     "type": "know",
+     "title": "Names for shapes",
+     "text": "A shape with straight sides is a polygon, from Greek words meaning 'many angles'. The number words are old: tri (three), quad (four), penta (five), hexa (six), octa (eight). Our own languages have their own words. In Tamil a triangle is mukkonam (three corners), a circle is vattam and a square is caturam. In Hindi they are tribhuj (three arms), vritt and varg. The Sanskrit word kona means a corner or an angle.\n\nThe word geometry itself comes from two Greek words: geo (earth) and metron (measure). It began as earth-measuring, marking fields and building. But the pictures you draw on paper are only the start. Geometry also asks why things are the way they are: why a triangle never wobbles, why bees choose six sides, why tiles leave no gaps.\n\nPeople did not write down all shapes at once. Euclid of Alexandria wrote a famous book of geometry called the Elements around 300 BCE, but builders and farmers in India, Egypt, Babylon and China were using shapes for thousands of years before.",
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "math",
+     "title": "Counting sides, corners and lines across",
+     "text": "Every closed shape with straight sides has exactly as many corners as sides. A line you draw from one corner to a corner that is not next to it is a diagonal. Counting diagonals is a nice way to find a pattern. From each corner you can draw to all the other corners except itself and its two neighbours, which is n − 3 lines. Each line is counted from both of its ends, so we divide by 2.",
+     "worked": [
+      {
+       "t": "A square has 4 corners. From each corner, 4 − 3 = 1 diagonal. Counted from both ends, so divide by 2:",
+       "eq": "4 × 1 ÷ 2 = 2"
+      },
+      {
+       "t": "A pentagon has 5 corners:",
+       "eq": "5 × 2 ÷ 2 = 5"
+      },
+      {
+       "t": "A hexagon has 6 corners:",
+       "eq": "6 × 3 ÷ 2 = 9"
+      },
+      {
+       "t": "The rule for n corners is n × (n − 3) ÷ 2."
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many diagonals does a shape with 7 sides have?",
+       "a": "14",
+       "hint": "7 × 4 ÷ 2."
+      },
+      {
+       "q": "How many diagonals does an 8-sided shape have?",
+       "a": "20",
+       "hint": "8 × 5 ÷ 2."
+      },
+      {
+       "q": "Draw a pentagon and check that it has 5 diagonals.",
+       "a": "Yes: a five-pointed star appears inside.",
+       "hint": "Draw a line from each corner to the two far corners."
+      }
+     ],
+     "unit": "math.maths-and-world.maths-in-nature"
+    },
+    {
+     "type": "people",
+     "who": "Maryam Mirzakhani",
+     "when": "1977 to 2017",
+     "where": "Tehran, Iran, and Stanford, USA",
+     "text": "Maryam Mirzakhani grew up in Tehran and loved stories and mathematics. She went on to study the geometry of curved surfaces, such as a doughnut with holes in it, and how many different shapes such surfaces can have. She often worked by drawing on huge sheets of paper, doodling and sketching her ideas. In 2014 she won the Fields Medal, the highest prize in mathematics, and she is remembered for how she thought with pictures.",
+     "credit": "The Fields Medal began in 1936. Maryam Mirzakhani was the first woman to win it, 78 years later. Many girls who loved shapes had been told that geometry was for boys."
+    },
+    {
+     "type": "history",
+     "title": "Bricks in the Indus cities",
+     "text": "The people of the Harappan cities, such as Mohenjo-daro, Harappa, Lothal and Dholavira, made baked bricks that were very regular. Many of their bricks are in a ratio of about 4 to 2 to 1 in length, width and thickness, so they stack and bond neatly. Their streets were laid out at right angles, and weights and rulers were carefully made. Nobody has yet read their writing, so we do not know what they called any of these shapes. But the shapes themselves are there, and builders in India have been working with them for over four thousand years.",
+     "when": "about 2600 to 1900 BCE"
+    },
+    {
+     "type": "open",
+     "q": "Are shapes found in the world, or made up by people?",
+     "views": [
+      {
+       "who": "Some mathematicians and philosophers (sometimes called Platonists)",
+       "view": "Shapes like the circle and triangle really exist in some way, and people discovered them, much as people found a mountain."
+      },
+      {
+       "who": "Others, who think maths is made by people",
+       "view": "Shapes are tools that people invented to talk about the world. A perfect circle exists in our thinking, but nothing in the real world is perfectly round."
+      },
+      {
+       "who": "Many working scientists",
+       "view": "Both may be partly true: real things come close to shapes, and we made words and rules to describe how close. Nobody has settled this."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your hunt page: the four boxes with your best drawings and counts. Add a drawing of the shape that surprised you most, and one sentence on why.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "n": 2,
+   "title": "Turning and angles: a paper protractor",
+   "question": "How do we measure how much something has turned?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Open a door a little and then wide. Turn to face the wall, then turn around to face the other way. Hands of a clock turn all day without stopping. In each case something swings round a fixed point, and the amount it swings is an angle. Today you make a tool to measure angles from a sheet of paper, and then you use it on a door, a clock, your elbow and a rangoli.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M10 60H110"
+       ],
+       [
+        "fill",
+        "M30 60L30 10"
+       ],
+       [
+        "red",
+        "M30 60L92 22"
+       ],
+       [
+        "fold",
+        "M30 60L56 60A26 26 0 0 0 52 46.2Z"
+       ]
+      ],
+      "text": [
+       [
+        70,
+        54,
+        "turn"
+       ],
+       [
+        58,
+        20,
+        "door"
+       ],
+       [
+        10,
+        54,
+        "wall"
+       ]
+      ],
+      "caption": "A door hinged on a wall line. The door line leaves the wall line and opens wider, and the gap between them, shown by a curved mark, is the angle."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A paper protractor",
+     "need": "A round plate or lid to trace (about the size of a side plate), plain paper, child scissors (a grown-up helps cut), a pencil and a ruler.",
+     "steps": [
+      {
+       "t": "Trace the plate on paper and cut out the circle. Fold it in half, pressing the crease. The crease is a straight line through the centre. The turning from one end of it to the other is a half turn, or 180 degrees."
+      },
+      {
+       "t": "Fold in half again. Open it and look: there is now a square corner at the centre. A quarter turn is a right angle, 90 degrees. Check it against the corner of a book."
+      },
+      {
+       "t": "Fold once more so the corner is split in half. Open it. You have 8 equal wedges, each 45 degrees. Write 45, 90, 135, 180 and so on around the edge."
+      },
+      {
+       "t": "Use your protractor to measure three angles: a door open as wide as it goes, the angle between the hands of a clock at 4 o'clock, and the angle your elbow makes when you bend your arm as far as you can. Slide the centre of the paper circle onto the point where the two lines meet."
+      },
+      {
+       "t": "You will find angles that fall between two folds. Say 'about 100' when it is nearer to 90 than 135."
+      }
+     ],
+     "record": [
+      {
+       "k": "angDoor",
+       "label": "Angle your door opens, roughly",
+       "unit": "degrees"
+      },
+      {
+       "k": "angClock",
+       "label": "Angle between the hands at 4 o'clock",
+       "unit": "degrees"
+      },
+      {
+       "k": "angElbow",
+       "label": "Angle at your elbow bent as far as it goes",
+       "unit": "degrees"
+      }
+     ],
+     "safety": "Cutting is done with child scissors, with a grown-up. Keep clear of the door's hinge side."
+    },
+    {
+     "type": "predict",
+     "q": "At 4 o'clock, what is the angle between the hour hand and the minute hand?",
+     "options": [
+      "90 degrees",
+      "120 degrees",
+      "60 degrees"
+     ],
+     "answer": 1,
+     "why": "A full turn is 360 degrees and the clock has 12 hours, so each hour mark is 30 degrees from the next. At 4 o'clock the minute hand points to 12 and the hour hand points to 4, four hour marks away: 4 × 30 = 120 degrees. Is that near your own {angClock}? If your paper fold said about 120, you have measured it well."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "joint",
+      "label": "Elbow",
+      "deg": [
+       0,
+       180,
+       90
+      ]
+     },
+     "do": "Slide the angle from 0 up to 180 and back.",
+     "see": "At 90 degrees the arm makes a right angle, like the corner of a book. At 180 degrees the arm is a straight line. Notice that the angle does not depend on how long the forearm or upper arm is. A longer arm is a bigger lever, but the same turning is the same angle."
+    },
+    {
+     "type": "know",
+     "title": "Angle: the amount of turn",
+     "text": "An angle is the amount of turning between two lines that meet at a point. We measure it in degrees. A full turn is 360 degrees, a half turn is 180 degrees (a straight line), and a quarter turn is 90 degrees (a right angle, the corner of a book). Smaller than a right angle is an acute angle. Between a right angle and a straight line is an obtuse angle.\n\nThe size of an angle does not depend on how long the lines you draw are. A big door and a tiny toy door can open to the same angle. This is a very common mix-up: if the two lines are longer, the angle is not bigger.\n\nYour joints are made for turning: the elbow and knee swing like a door on a hinge, while the shoulder and hip can turn in many directions. Doctors and physiotherapists measure how far a joint can bend, using an angle measure called a goniometer, which looks just like a protractor with two arms.",
+     "unit": "sci.body.bones-and-joints"
+    },
+    {
+     "type": "math",
+     "title": "Dividing a full turn",
+     "text": "A full turn is 360 degrees. When you divide a circle into equal parts, each part is 360 divided by the number of parts. This is how an artist draws the petals of a rangoli or a flower pattern with the same turn between each petal.",
+     "worked": [
+      {
+       "t": "An 8-pointed star, with each point the same turn from the next:",
+       "eq": "360 ÷ 8 = 45"
+      },
+      {
+       "t": "A 6-petal flower:",
+       "eq": "360 ÷ 6 = 60"
+      },
+      {
+       "t": "A 12-hour clock: each hour mark is",
+       "eq": "360 ÷ 12 = 30"
+      },
+      {
+       "t": "The minute hand takes 60 minutes to go once round, so every minute it turns",
+       "eq": "360 ÷ 60 = 6"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A rangoli has 5 equal petals. How many degrees between the petals?",
+       "a": "72 degrees",
+       "hint": "360 ÷ 5."
+      },
+      {
+       "q": "What is the angle between the clock hands at 7 o'clock, the smaller way round?",
+       "a": "150 degrees",
+       "hint": "Hour marks apart are 5, then 5 × 30. The other way round is 210; the smaller one is 150."
+      },
+      {
+       "q": "How many degrees does the minute hand turn in 15 minutes?",
+       "a": "90 degrees",
+       "hint": "15 × 6, or a quarter of 360."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M32 35a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z"
+       ],
+       [
+        "fill",
+        "M60 35L60 7M60 35L79.8 15.2M60 35L88 35M60 35L79.8 54.8M60 35L60 63M60 35L40.2 54.8M60 35L32 35M60 35L40.2 15.2"
+       ],
+       [
+        "red",
+        "M60 35L60 7"
+       ],
+       [
+        "fold",
+        "M60 35L79.8 15.2"
+       ]
+      ],
+      "text": [
+       [
+        84,
+        16,
+        "45°"
+       ],
+       [
+        60,
+        66,
+        "360 ÷ 8"
+       ]
+      ],
+      "caption": "A circle shared into 8 equal wedges by lines from the centre, like a star rangoli. Each wedge is 45 degrees."
+     },
+     "unit": "math.position.position-words"
+    },
+    {
+     "type": "people",
+     "who": "Hypatia of Alexandria",
+     "when": "about 355 to 415 CE",
+     "where": "Alexandria, Egypt",
+     "text": "Hypatia taught mathematics and astronomy in Alexandria, a city of great libraries and a mixed community of Greek, Egyptian, Jewish and Roman people. She is known as a teacher whose students came from far away. She wrote commentaries on older mathematics, including on the conic sections of Apollonius and on Diophantus. Letters from her student Synesius ask her for help with instruments for studying the sky and water; what exactly she built is not certain. In 415 CE she was killed by a mob during a time of quarrels in the city.",
+     "credit": "Her own writings are lost, and later authors sometimes gave her work to her father Theon. Women who taught mathematics have mostly been left out of the story."
+    },
+    {
+     "type": "history",
+     "title": "From 'jya' to 'sine'",
+     "text": "Indian astronomers made tables of half-chords, called jya, to find angles in the sky. In the Aryabhatiya (499 CE), Aryabhata gave a table of 24 values for turns of 3.75 degrees each. The word then travelled: it was written in Arabic as jiba, which was later read as the Arabic word jayb, meaning a fold or pocket. When the books were translated into Latin in Europe, jayb became the Latin word sinus, and that is why we say 'sine' today. This is the usual account. The tables and the idea of the sine are from India; the name is a long journey of words.",
+     "when": "about 500 CE to 1100s"
+    },
+    {
+     "type": "open",
+     "q": "Why do we cut a circle into 360 degrees?",
+     "views": [
+      {
+       "who": "Many historians of mathematics",
+       "view": "The old Babylonians counted in sixties, and 360 is a nice number: it divides by 2, 3, 4, 5, 6, 8, 9, 10, 12 and many more."
+      },
+      {
+       "who": "Some historians of astronomy",
+       "view": "The year is a little more than 360 days, so one degree could have been about one day's step of the Sun against the stars. This is a guess that is often told."
+      },
+      {
+       "who": "Nobody has the original reason",
+       "view": "We do not have a document saying why. The idea has been used for over two thousand years."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your paper protractor into your book. Write the three angles you measured, the clock sum for 4 o'clock and the rangoli sum. Draw a rangoli with equal petals and write the turn between them.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "rigid",
+   "n": 3,
+   "title": "Triangles: the shape that will not wobble",
+   "question": "Why do bridges, cranes and bicycle frames use triangles?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at an electricity pylon, a crane, a cycle frame, the roof of a house or the steel of a railway bridge. Almost all of them are full of triangles. Now look at a square door frame with no brace: push the top and it can lean over like a box that has lost its shape. Today you find out, with straws, string and a sheet of paper, why triangles are the strong shapes.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 64,
+      "items": [
+       [
+        "fill",
+        "M10 50L50 50L50 14L10 14Z"
+       ],
+       [
+        "thin",
+        "M10 50L50 50L70 14L30 14Z"
+       ],
+       [
+        "fill",
+        "M78 50L114 50L96 16Z"
+       ],
+       [
+        "red",
+        "M54 32H64M60 28L64 32L60 36"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        60,
+        "leans"
+       ],
+       [
+        96,
+        60,
+        "holds"
+       ]
+      ],
+      "caption": "A square frame that leans over to a slanted shape, and a triangle frame that keeps its shape."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Straw frames and a paper bridge",
+     "need": "About 8 drinking straws (not bent ones), a long thread or thin string, child scissors, 2 stacks of books, a sheet of paper and a handful of coins or small identical things (washers, buttons).",
+     "steps": [
+      {
+       "t": "Cut 3 straws to the same length. Thread the string through all three and tie it to make a triangle. Press on one corner and try to squash it sideways. Does the shape change?"
+      },
+      {
+       "t": "Cut 4 straws the same length. Thread them and tie to make a square. Press on one corner. What happens to the shape?"
+      },
+      {
+       "t": "Now fix the square: cut a straw to fit across one corner to the opposite corner, and tie it in with thread. Press again. What changed?"
+      },
+      {
+       "t": "Bridge test: put two stacks of books about 15 cm apart. Lay a flat sheet of paper across the gap. Place coins on the middle, one at a time, until it sags and falls. Count them."
+      },
+      {
+       "t": "Fold the same type of sheet back and forth like a paper fan, about 2 cm folds. Lay it across the same gap and add coins one by one again. Count them."
+      },
+      {
+       "t": "Try a paper tube too, if you like, or fold the paper into a zigzag with sloping sides."
+      }
+     ],
+     "record": [
+      {
+       "k": "triSquash",
+       "label": "Did the triangle change shape when pressed? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "sqSquash",
+       "label": "Did the square change shape when pressed? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "flatCoins",
+       "label": "Coins held by the flat sheet",
+       "unit": "coins"
+      },
+      {
+       "k": "foldCoins",
+       "label": "Coins held by the folded sheet",
+       "unit": "coins"
+      }
+     ],
+     "safety": "Keep coins away from falling on toes. Straw ends are sharp if cut at a slant; ask a grown-up to cut them straight."
+    },
+    {
+     "type": "predict",
+     "q": "You make a frame from sticks joined at the corners with loose joints (like a hinge). Which frame will keep its shape when you push it?",
+     "options": [
+      "A square",
+      "A pentagon (5 sides)",
+      "A triangle"
+     ],
+     "answer": 2,
+     "why": "Only the triangle. A frame with four or more sides can lean over, because the sides stay the same length but the corners can swing. Three sides fix the shape completely: there is only one triangle you can make from those three lengths. You wrote '{triSquash}' for the triangle and '{sqSquash}' for the square. Try the sim next to see how three lengths fix the shape."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "triangle",
+      "sides": [
+       [
+        1,
+        20,
+        6
+       ],
+       [
+        1,
+        20,
+        7
+       ],
+       [
+        1,
+        20,
+        8
+       ]
+      ],
+      "unit": "cm"
+     },
+     "do": "Pick three side lengths. Then try 3, 4 and 8. Then try 3, 4 and 5.",
+     "see": "Once you choose three lengths, the shape is fixed: you cannot change an angle without changing a side. That is the reason the triangle is rigid. With 3, 4 and 8 the two short sides are not long enough to reach, so no triangle can be made. With 3, 4 and 5 you get a perfect square corner, which you will use in session 6."
+    },
+    {
+     "type": "know",
+     "title": "Why a triangle is rigid and a tube is strong",
+     "text": "A frame is rigid if it cannot change shape without making a side longer or shorter. A triangle is rigid, because three lengths make only one shape. A square joined at its corners is not rigid: a diagonal brace turns it into two triangles, and the whole frame holds.\n\nEngineers call a frame of triangles a truss. Trusses work because each stick in them is mostly pushed or pulled along its own length, which sticks and steel bars resist very well. Bending is much harder for them. This is why cranes, roofs, pylons and bridges are made of triangles.\n\nShape can make paper strong too. A flat sheet bends easily, but a folded sheet or a tube resists, since bending it now means stretching and squashing the paper itself. Many animals use this idea: some bird bones are hollow, with thin struts inside. Look at a plant stem or a bamboo too: hollow tubes carry a lot of weight for their material.",
+     "unit": "sci.making-things.design-and-build"
+    },
+    {
+     "type": "math",
+     "title": "The three angles of a triangle, and which sides can make one",
+     "text": "The three angles of any flat triangle add up to 180 degrees, a half turn. You can check by tearing the three corners off a paper triangle and placing them side by side: they line up to make a straight line. Also, any two sides added together must be longer than the third side, or the sides cannot meet.",
+     "worked": [
+      {
+       "t": "A triangle has angles 50 degrees and 60 degrees. The third is:",
+       "eq": "180 − 50 − 60 = 70"
+      },
+      {
+       "t": "Can sides of 3, 4 and 8 cm make a triangle? Add the two shorter:",
+       "eq": "3 + 4 = 7, which is less than 8. No."
+      },
+      {
+       "t": "Can sides of 5, 6 and 10 make one?",
+       "eq": "5 + 6 = 11, which is more than 10. Yes."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A triangle has angles 90 and 35 degrees. What is the third?",
+       "a": "55 degrees",
+       "hint": "180 − 90 − 35."
+      },
+      {
+       "q": "Can sides 2, 3 and 5 cm make a triangle?",
+       "a": "No. 2 + 3 = 5 is not more than 5, so the two short sides would just lie flat along the long one.",
+       "hint": "Add the two shorter ones."
+      },
+      {
+       "q": "Tear the corners off a paper triangle and line them up. What do you find?",
+       "a": "They make a straight line, 180 degrees.",
+       "hint": "Place the points of the corners together."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 64,
+      "items": [
+       [
+        "fill",
+        "M20 52L100 52L70 12Z"
+       ],
+       [
+        "red",
+        "M20 52L32 52A12 12 0 0 0 27.2 42.4Z"
+       ],
+       [
+        "red",
+        "M100 52L92.8 42.4A12 12 0 0 0 88 52Z"
+       ],
+       [
+        "red",
+        "M70 12L64 20A10 10 0 0 0 76 20Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        62,
+        "three corners = 180°"
+       ]
+      ],
+      "caption": "A triangle with its three corners marked. Together the three angles make a half turn."
+     },
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "people",
+     "who": "Emily Warren Roebling",
+     "when": "1843 to 1903",
+     "where": "New York, USA",
+     "text": "When her husband Washington Roebling, the chief engineer of the Brooklyn Bridge, became too ill to leave his room, Emily learned the engineering herself, studying mathematics, how cables work and how bridges are built. For about a decade she carried messages and decisions between him and the builders, and the bridge opened in 1883. It is said she was the first person to cross it, riding in a carriage, with a rooster in her lap as a sign of victory, though the story is told in different ways.",
+     "credit": "For years most people credited only her husband. A plaque on the bridge today names her."
+    },
+    {
+     "type": "history",
+     "title": "The Howrah Bridge",
+     "text": "The great bridge over the Hooghly river at Howrah in Kolkata, now officially called Rabindra Setu, was opened in 1943. It is a cantilever bridge: its long steel arms, made of many triangles, reach out from two tall towers and hold the roadway without a pillar in the river, which would be hard to build there. It is a riveted bridge: the pieces are held with hot steel rivets instead of nuts and bolts. Its length is about 700 metres. Many accounts say most of the steel came from Jamshedpur. Tens of thousands of people cross it each day. Look at its pictures, and count the triangles.",
+     "when": "opened 1943"
+    },
+    {
+     "type": "open",
+     "q": "How did builders know what was strong, before there was the maths to say why?",
+     "views": [
+      {
+       "who": "Historians of engineering",
+       "view": "Mostly by trial and error across many generations. A bridge or roof that fell was remembered, and the next builders changed it."
+      },
+      {
+       "who": "Master-builder traditions",
+       "view": "In India and elsewhere, rules and proportions were taught from teacher to student, in workshops and sometimes written in verse. How much each rule came from testing is not always known."
+      },
+      {
+       "who": "Engineers today",
+       "view": "Computers now test thousands of designs before building, but real structures still sometimes fail in ways nobody predicted."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your straw triangle and square, and your fixed square with its diagonal. Write what you found. Draw your paper bridge, flat and folded, with the number of coins each held.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "round",
+   "n": 4,
+   "title": "The circle and pi: measuring round things",
+   "question": "Is there a number hiding in every round thing?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A coin, a plate, a bangle, a wheel, a pot lid and the full Moon are all round. Hold a string at one end, keep the other end tight, and swing it around: every point of the path is the same distance from your hand. That is a circle. Today you will measure around and across several round things from your home, divide, and find that the answer is nearly the same each time.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M32 36a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z"
+       ],
+       [
+        "red",
+        "M60 36L88 36"
+       ],
+       [
+        "fold",
+        "M32 36L60 36"
+       ],
+       [
+        "fill",
+        "M58 36a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+       ]
+      ],
+      "text": [
+       [
+        74,
+        30,
+        "radius"
+       ],
+       [
+        46,
+        50,
+        "across"
+       ],
+       [
+        60,
+        68,
+        "around"
+       ]
+      ],
+      "caption": "A circle with its centre marked. A line from the centre to the edge is the radius, and a line right across through the centre is the diameter. The edge all the way around is the circumference."
+     }
+    },
+    {
+     "type": "try",
+     "title": "String and bottle: find pi",
+     "need": "A piece of thread or thin string, a ruler or measuring tape, a calculator or phone, and three round things: a bottle or glass, a plate or lid, and a bangle or small bowl.",
+     "steps": [
+      {
+       "t": "Wrap the string once around the widest part of the first round thing. Mark where the string meets itself with a pen. Lay the string flat along the ruler and measure it in centimetres. That is the distance around (the circumference)."
+      },
+      {
+       "t": "Measure straight across the same thing at its widest place, through the middle (the diameter). For a plate, put two books at its opposite edges and measure the gap between them."
+      },
+      {
+       "t": "Write both numbers in your book. Do the same for the other two things."
+      },
+      {
+       "t": "Divide the around by the across for each thing: around ÷ across. Write the answers with one number after the point, such as 3.1."
+      },
+      {
+       "t": "Do the first one again to see how close you get. Real measurements are never perfect: they are within a little."
+      }
+     ],
+     "record": [
+      {
+       "k": "rc1",
+       "label": "Around the first thing",
+       "unit": "cm"
+      },
+      {
+       "k": "rd1",
+       "label": "Across the first thing",
+       "unit": "cm"
+      },
+      {
+       "k": "rc2",
+       "label": "Around the second thing",
+       "unit": "cm"
+      },
+      {
+       "k": "rd2",
+       "label": "Across the second thing",
+       "unit": "cm"
+      },
+      {
+       "k": "rc3",
+       "label": "Around the third thing",
+       "unit": "cm"
+      },
+      {
+       "k": "rd3",
+       "label": "Across the third thing",
+       "unit": "cm"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "You divide 'around' by 'across' for a tiny bangle and again for a huge cooking pot. What do you expect?",
+     "options": [
+      "The pot gives a much bigger answer",
+      "The bangle gives a much bigger answer",
+      "Both give nearly the same answer"
+     ],
+     "answer": 2,
+     "why": "Both give nearly the same answer, a little more than 3. Every circle is the same shape in a different size, so the ratio of around to across is always the same. Check your own numbers: {rc1} ÷ {rd1}, {rc2} ÷ {rd2} and {rc3} ÷ {rd3}. If they are not exactly alike, this is just because the string and ruler are never exact."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 70,
+      "items": [
+       [
+        "thin",
+        "M20 56H71"
+       ],
+       [
+        "red",
+        "M20 54L20 58M70.3 54L70.3 58"
+       ],
+       [
+        "fill",
+        "M12 46a8 8 0 1 0 16 0a8 8 0 1 0 -16 0ZM20 46L28 46"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 2,
+        "path": "M20 46L70.3 46",
+        "dur": 4,
+        "loop": true
+       }
+      ],
+      "spins": [
+       {
+        "item": 2,
+        "deg": 360,
+        "dur": 4
+       }
+      ],
+      "caption": "A wheel 16 units across rolls once round. The red marks show where it started and where it stopped: a little more than three wheel-widths."
+     },
+     "do": "Watch the wheel roll one full turn, and compare the red marks to the width of the wheel.",
+     "see": "In one turn the wheel rolls out its own circumference. You can fit three wheel-widths and a bit more into that length. That bit more, 0.14, is why pi is not just 3."
+    },
+    {
+     "type": "know",
+     "title": "Pi, the number in every circle",
+     "text": "For every circle, the distance around divided by the distance across is the same number. We call it pi, written with the Greek letter π. It is a little more than 3: about 3.14159. The letter π began to be used for it in the early 1700s, and the mathematician Leonhard Euler helped make the habit common. It was known as a number for thousands of years before it had a name.\n\nSo the distance around a circle is π times the distance across: circumference = π × diameter. Because the radius is half the diameter, the same rule can be written as 2 × π × radius.\n\nThe digits of pi go on forever and never settle into a repeating pattern, so we can never write it fully. The fraction 22/7 is close (3.142857…) and handy, but it is not exactly pi. In the 1760s Johann Lambert proved that pi cannot be written as any fraction at all.",
+     "unit": "sci.how-we-know.measuring-things"
+    },
+    {
+     "type": "math",
+     "title": "Using pi",
+     "text": "If you know the distance across, multiply by pi to find the distance around. If you know the distance around, divide by pi to find the distance across. For quick sums, use 3.14. Your own measurements make a good check.",
+     "worked": [
+      {
+       "t": "A pot is 30 cm across. The distance around:",
+       "eq": "3.14 × 30 = 94.2 cm"
+      },
+      {
+       "t": "A bicycle wheel is about 66 cm across. One turn rolls the bike forward:",
+       "eq": "3.14 × 66 = 207 cm, about 2.1 m"
+      },
+      {
+       "t": "How many turns for the bike to roll 100 metres, which is 10 000 cm?",
+       "eq": "10 000 ÷ 207 = about 48"
+      },
+      {
+       "t": "A rangoli circle has a string 314 cm long around it. The distance across:",
+       "eq": "314 ÷ 3.14 = 100 cm"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own first measurements. What is {rc1} ÷ {rd1}?",
+       "a": "About 3.1",
+       "hint": "Divide around by across."
+      },
+      {
+       "q": "A plate is 24 cm across. How far around?",
+       "a": "About 75 cm",
+       "hint": "3.14 × 24 = 75.4."
+      },
+      {
+       "q": "A circle of rope is 628 cm around. How wide is it across?",
+       "a": "About 200 cm",
+       "hint": "628 ÷ 3.14."
+      }
+     ],
+     "unit": "math.length.comparing-length"
+    },
+    {
+     "type": "people",
+     "who": "Madhava of Sangamagrama and the Kerala school",
+     "when": "about 1340 to about 1425 (Madhava); the school until about the 1600s",
+     "where": "Kerala",
+     "text": "Madhava lived in Sangamagrama, a place usually identified with Irinjalakuda near Thrissur. He found ways to write pi as a never-ending sum of fractions: pi divided by 4 equals 1 minus 1/3 plus 1/5 minus 1/7 and so on, with the pluses and minuses going on for ever. He also found similar sums for the sine and cosine, and corrections that make the sum reach pi faster. A value for pi correct to eleven places, 3.14159265359, is attributed to him. Most of his own writing is lost, but we know of his work from later members of the school, such as Parameshvara, Nilakantha Somayaji (1444 to 1544) and Jyeshthadeva, who wrote the Yuktibhasa in Malayalam around 1530 with explanations of how the ideas work.",
+     "credit": "About 250 years later, the same sum was found in Europe and named after Gregory and Leibniz. A British officer, Charles Whish, wrote about the Kerala results in 1835, but they stayed little known outside India for a long time. These are the kind of ideas that lead to calculus, and they came from teachers in Kerala."
+    },
+    {
+     "type": "history",
+     "title": "Counting closer and closer to pi",
+     "text": "Babylonian clay tablets used 3 and an eighth (3.125) and a papyrus from Egypt used about 3.16. Archimedes of Syracuse (about 287 to 212 BCE) drew shapes with 96 sides inside and outside a circle and proved pi lies between 223/71 and 22/7. In China, Zu Chongzhi (429 to 500 CE) gave the very accurate 355/113, about 3.1415929. In the Aryabhatiya (499 CE), Aryabhata gave a rule that the circle of 20 000 across is about 62 832 around, which makes pi about 3.1416. He called this value 'near', which is an honest way to say it. Madhava's sums in Kerala then took it much further.",
+     "when": "about 1800 BCE to 1400s"
+    },
+    {
+     "type": "open",
+     "q": "Is there a pattern in the digits of pi?",
+     "views": [
+      {
+       "who": "Most mathematicians",
+       "view": "The digits look random, and many believe every string of digits appears, but nobody has proved this. It is an open problem."
+      },
+      {
+       "who": "Computer calculators such as Emma Haruka Iwao of Google",
+       "view": "In 2019 she calculated 31.4 trillion digits, and larger records have been set since (at the time of writing). No pattern has turned up yet, but the digits are still going on."
+      },
+      {
+       "who": "Many teachers",
+       "view": "Whether or not there is a pattern, the interesting point is that this one number sits in every circle in the world."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table: the three round things, around, across and around ÷ across. Draw a rolling wheel and write how far one turn goes. Write what pi is in your own words.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "area",
+   "n": 5,
+   "title": "Area and perimeter: fencing a garden",
+   "question": "How much room is inside a shape, and how long is the line around it, and are the two connected?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A farmer puts a fence around a vegetable bed. A mother lays tiles on a floor. A child draws a square kolam on the courtyard. Two questions come up each time: how long is the edge around (the perimeter), and how much flat space is inside (the area)? They sound alike, but they can behave in surprising ways. Today you find out how.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 64,
+      "items": [
+       [
+        "soft",
+        "M30 8L30 48M40 8L40 48M50 8L50 48M60 8L60 48M70 8L70 48M80 8L80 48M90 8L90 48M30 8L90 8M30 18L90 18M30 28L90 28M30 38L90 38M30 48L90 48"
+       ],
+       [
+        "fill",
+        "M30 8L90 8L90 48L30 48Z"
+       ],
+       [
+        "red",
+        "M30 8L90 8L90 48L30 48Z"
+       ],
+       [
+        "thin",
+        "M30 8L30 48M40 8L40 48M50 8L50 48M60 8L60 48M70 8L70 48M80 8L80 48M90 8L90 48M30 8L90 8M30 18L90 18M30 28L90 28M30 38L90 38M30 48L90 48"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        60,
+        "6 by 4 squares"
+       ]
+      ],
+      "caption": "A rectangle drawn on a grid of squares, 6 squares long and 4 squares wide. The edge around is the perimeter and the squares inside are the area."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The 24-metre fence",
+     "need": "Squared paper (or draw a grid on plain paper), a pencil and a ruler. A pretend farmer has exactly 24 metres of fence and wants the biggest vegetable bed. Each little square on your paper is 1 metre by 1 metre.",
+     "steps": [
+      {
+       "t": "Draw a rectangle that is 1 square wide and 11 long. Its edge all the way around is 1 + 11 + 1 + 11 = 24 squares of fence. Count the squares inside: that is the area."
+      },
+      {
+       "t": "Draw other rectangles that also have a perimeter of exactly 24: 2 by 10, 3 by 9, 4 by 8, 5 by 7 and 6 by 6. Count the squares inside each (or multiply the two sides)."
+      },
+      {
+       "t": "Write the areas in a table. Which shape holds the most?"
+      },
+      {
+       "t": "Now take a different, free shape: draw a stretched L-shape with a perimeter of 24 squares on the grid and count its area. Is it bigger or smaller than your best rectangle?"
+      },
+      {
+       "t": "Measure your own floor or doormat in paper tiles (a sheet of A4 paper is a handy measure). Count how many sheets would cover it."
+      }
+     ],
+     "record": [
+      {
+       "k": "ar1",
+       "label": "Area of the 1 by 11 bed",
+       "unit": "squares"
+      },
+      {
+       "k": "ar4",
+       "label": "Area of the 4 by 8 bed",
+       "unit": "squares"
+      },
+      {
+       "k": "ar6",
+       "label": "Area of the 6 by 6 bed",
+       "unit": "squares"
+      },
+      {
+       "k": "arL",
+       "label": "Area of your L-shape with perimeter 24",
+       "unit": "squares"
+      },
+      {
+       "k": "arMat",
+       "label": "How many A4 sheets cover the doormat or floor patch",
+       "unit": "sheets"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "The farmer has exactly 24 metres of fence. Which bed holds the most vegetables?",
+     "options": [
+      "1 m by 11 m",
+      "4 m by 8 m",
+      "6 m by 6 m"
+     ],
+     "answer": 2,
+     "why": "The square. The long thin bed has an area of 11, the 4 by 8 holds 32, and the 6 by 6 square holds 36. For any fixed length of fence, the closer the rectangle is to a square, the bigger its area. If you could use any shape, a circle holds even more than a square for the same fence. You counted {ar1}, {ar4} and {ar6}."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       10,
+       8
+      ],
+      "brushes": [
+       [
+        "Brinjal",
+        "cdf"
+       ],
+       [
+        "Marigold",
+        "cdgoal"
+       ]
+      ],
+      "mirror": false,
+      "cell": 1,
+      "unit": "m²"
+     },
+     "do": "Tap squares to paint a garden bed of brinjal, each square 1 m by 1 m. Try 12 squares in a long thin line, then 12 squares in a fat block. Tap a painted square again to clear it.",
+     "see": "With the same 12 squares (the same area), the fat block has a shorter fence than the long line. Count the edges around each. Same area can have very different fences, and the same fence can have different areas."
+    },
+    {
+     "type": "know",
+     "title": "Perimeter and area, in the units we use",
+     "text": "Perimeter is the distance around a shape, measured in length units such as metres or centimetres. Area is the flat space inside, measured in squares: square centimetres (cm²) or square metres (m²). A square 1 metre on each side has an area of 1 square metre, which is 100 cm × 100 cm = 10 000 square centimetres.\n\nFarm land in India is still often measured in older units. A hectare is 10 000 m². An acre is about 4 047 m². In Tamil Nadu and Kerala, land is often sold by the cent, one hundredth of an acre (about 40 m²). In Karnataka and Maharashtra a guntha is used, and 40 gunthas make an acre. A bigha is also common, but its size differs from place to place, so you must ask which state's bigha is meant.\n\nTwo shapes can have the same area and look very different, or the same perimeter and very different area. That is why a fair measure of land is the area, not the length of its boundary.",
+     "unit": "sci.how-we-know.measuring-things"
+    },
+    {
+     "type": "math",
+     "title": "Rectangles, triangles and circles",
+     "text": "For a rectangle, area = length × width, and perimeter = 2 × (length + width). Cut a rectangle along its diagonal and you get two equal triangles, so a triangle's area is half of base × height. For a circle, cut it in many thin wedges and lay them head to tail: they nearly make a rectangle whose height is the radius and whose width is half the circumference, which gives area = π × radius × radius.",
+     "worked": [
+      {
+       "t": "A garden 8 m long and 5 m wide. Area:",
+       "eq": "8 × 5 = 40 m²"
+      },
+      {
+       "t": "Its fence:",
+       "eq": "2 × (8 + 5) = 26 m"
+      },
+      {
+       "t": "A triangle with base 10 cm and height 6 cm:",
+       "eq": "10 × 6 ÷ 2 = 30 cm²"
+      },
+      {
+       "t": "A kolam circle with radius 10 cm:",
+       "eq": "3.14 × 10 × 10 = 314 cm²"
+      },
+      {
+       "t": "A square rangoli 90 cm on each side:",
+       "eq": "90 × 90 = 8 100 cm², which is 0.81 m²"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A field is 60 m long and 25 m wide. What are the area and the fence?",
+       "a": "1500 m² and 170 m",
+       "hint": "60 × 25; 2 × (60 + 25)."
+      },
+      {
+       "q": "A triangle has a base of 12 cm and a height of 5 cm. Its area?",
+       "a": "30 cm²",
+       "hint": "12 × 5 ÷ 2."
+      },
+      {
+       "q": "A round tray has a radius of 15 cm. Its area, using 3.14?",
+       "a": "About 706 cm²",
+       "hint": "3.14 × 15 × 15 = 706.5."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 56,
+      "items": [
+       [
+        "fill",
+        "M10 10L50 10L50 46L10 46Z"
+       ],
+       [
+        "thin",
+        "M10 10L50 46"
+       ],
+       [
+        "fill",
+        "M70 46L110 46L70 10Z"
+       ],
+       [
+        "red",
+        "M70 46L110 46L70 10Z"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        54,
+        "half"
+       ],
+       [
+        90,
+        54,
+        "triangle"
+       ]
+      ],
+      "caption": "A rectangle cut along its diagonal into two equal triangles. Each triangle is half of the rectangle."
+     },
+     "unit": "math.fractions.fractions-of-a-whole"
+    },
+    {
+     "type": "people",
+     "who": "Bhaskaracharya and the book 'Lilavati'",
+     "when": "born 1114; Lilavati written about 1150",
+     "where": "the Deccan, India (scholars differ on the exact place)",
+     "text": "Bhaskaracharya, also called Bhaskara II, was an astronomer and mathematician who wrote the Lilavati as the first part of a larger work. It is full of word problems in verse, such as finding areas of fields and the volumes of heaps of grain, many addressed to 'Lilavati', 'the beautiful one'. A later story, which may or may not be true, says Lilavati was his daughter. The book was copied and used to teach arithmetic and geometry across India for centuries, and was translated into Persian in 1587 at the court of Akbar by Faizi.",
+     "credit": "Whether there was a girl called Lilavati is a legend, not a record. The book's lively problems, though, show how many teachers of that time spoke to children as learners."
+    },
+    {
+     "type": "history",
+     "title": "Measuring land, and Queen Dido's cunning",
+     "text": "Greek writers said that geometry began in Egypt because the Nile floods washed away field boundaries every year and the farmers had to measure their land again. In India, the Sulba Sutras gave the builders of altars rules for making squares, rectangles and shapes of equal area using ropes and pegs. In the Mughal period, officers measured fields to fix how much tax each farm paid. An old legend told by the poet Virgil says that Queen Dido, newly arrived in North Africa, was offered as much land as one bull's hide could cover. She cut the hide into thin strips and used them to make a very long line around a hill, in the shape of a half circle, by the sea. It is a story, but it asks the same question as your fence.",
+     "when": "Nile floods, ancient India, and a legend"
+    },
+    {
+     "type": "open",
+     "q": "How long is a coastline?",
+     "views": [
+      {
+       "who": "Lewis Fry Richardson (1881 to 1953), a British scientist who studied borders and coastlines",
+       "view": "The length you measure depends on the length of your ruler. A smaller ruler follows more small bends, so the number keeps growing."
+      },
+      {
+       "who": "Benoit Mandelbrot (1924 to 2010), in a famous 1967 paper",
+       "view": "Coastlines are rough at every size, and he used this to build a new idea, the fractal, which you will meet in session 11."
+      },
+      {
+       "who": "Map makers and governments",
+       "view": "They agree on a stated method and ruler so that lengths can be compared, and they say which one they used. The coast itself has no single true length."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your table of the 24-metre fence, with each rectangle and its area. Circle the best one. Add one sentence: what stays the same and what changes?",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "rope",
+   "n": 6,
+   "title": "The rope with 12 knots: a square corner and the Pythagoras rule",
+   "question": "How can a rope with knots make a perfect square corner?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "To build a house, a temple or a kolam on a courtyard, the walls must meet at a square corner. Without a set square, how do you get one? Builders in India, Egypt and China all had an answer that uses nothing but a rope with knots. Today you make that rope, test it against the corner of a book, and then find out why it works.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 64,
+      "items": [
+       [
+        "thin",
+        "M10 54H110"
+       ],
+       [
+        "fill",
+        "M30 54L70 54L30 24Z"
+       ],
+       [
+        "red",
+        "M30 24L30 54L70 54"
+       ],
+       [
+        "fold",
+        "M30 48L36 48L36 54"
+       ]
+      ],
+      "text": [
+       [
+        50,
+        60,
+        "4"
+       ],
+       [
+        22,
+        40,
+        "3"
+       ],
+       [
+        56,
+        34,
+        "5"
+       ]
+      ],
+      "caption": "A triangle with sides of 3, 4 and 5 equal gaps. The corner between the 3 side and the 4 side is a square corner."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The 12-knot rope",
+     "need": "A piece of string or thin rope about 120 cm long, a pen, a ruler, and a hard-cornered book or cardboard box to check the corner. A friend or family member helps hold the rope.",
+     "steps": [
+      {
+       "t": "Tie the two ends of the string together to make a loop. Starting at the knot, mark the string with a pen every 10 cm, so there are 12 equal gaps all the way around (the knot is one of the marks)."
+      },
+      {
+       "t": "Hold the loop at three marks that are 3 gaps, 4 gaps and 5 gaps apart, with the loop pulled tight into a triangle. Two helpers hold two corners and you hold the third, or put your fingers on the marks and pull."
+      },
+      {
+       "t": "Place the corner between the 3 side and the 4 side against the corner of a book. Does it fit?"
+      },
+      {
+       "t": "Now try a different triangle from the same 12 gaps: 4 gaps, 4 gaps and 4 gaps, and then 2, 5 and 5. Check each corner against the book. Which one has a square corner?"
+      },
+      {
+       "t": "Use your rope on the floor to make a square corner for a kolam: pin the 3 and 4 sides with fingers, or lay two books at the corner."
+      }
+     ],
+     "record": [
+      {
+       "k": "rope345",
+       "label": "Did the 3-4-5 corner fit the book? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "rope444",
+       "label": "Did the 4-4-4 triangle have a square corner? (yes or no)",
+       "unit": ""
+      },
+      {
+       "k": "rope255",
+       "label": "Did the 2-5-5 triangle have a square corner? (yes or no)",
+       "unit": ""
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Which of these ropes will make a square corner?",
+     "options": [
+      "Sides of 3, 4 and 5 gaps",
+      "Sides of 4, 5 and 6 gaps",
+      "Sides of 3, 4 and 6 gaps"
+     ],
+     "answer": 0,
+     "why": "Only 3, 4 and 5. In a square corner, if you make a square on each of the shorter sides, their areas (3 × 3 = 9 and 4 × 4 = 16) add up to the area of the square on the longest side (5 × 5 = 25). Check 4, 5 and 6: 16 + 25 = 41, which is not 36. Your own result was '{rope345}' for 3-4-5 and '{rope444}' for 4-4-4."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "triangle",
+      "sides": [
+       [
+        1,
+        20,
+        3
+       ],
+       [
+        1,
+        20,
+        4
+       ],
+       [
+        1,
+        20,
+        5
+       ]
+      ],
+      "unit": "cm"
+     },
+     "do": "Start at 3, 4, 5. Then find other triples that give a square corner: try doubling (6, 8, 10), and try 5, 12 and 13.",
+     "see": "The words tell you when the corner is square. Double or halve all three sides and the corner stays square, because the shape just gets bigger. 5, 12 and 13 is another set that works. Many do not: try 4, 5 and 6 to see the corner is not square."
+    },
+    {
+     "type": "know",
+     "title": "The Pythagorean rule",
+     "text": "In any triangle with a square corner (a right-angled triangle), the square drawn on the longest side has the same area as the two squares on the other two sides added together. As a sum: a × a + b × b = c × c, where c is the longest side.\n\nThe square on a side is just a square whose side is that length. For 3, 4 and 5: 9 + 16 = 25. The rule also works backwards: if the three sides of a triangle fit the rule, it has a square corner. That is exactly what the 12-knot rope does.\n\nThe rule lets you find a missing side. If two sides of a right triangle are 6 and 8, the long side squared is 36 + 64 = 100, so the long side is 10, since 10 × 10 = 100. Finding the number that, multiplied by itself, gives the area is called the square root.",
+     "pic": {
+      "k": "draw",
+      "w": 110,
+      "h": 90,
+      "items": [
+       [
+        "fill",
+        "M40 54L68 54L68 82L40 82Z"
+       ],
+       [
+        "fill",
+        "M19 33L40 33L40 54L19 54Z"
+       ],
+       [
+        "fill",
+        "M40 33L68 54L89 26L61 5Z"
+       ],
+       [
+        "red",
+        "M40 33L40 54L68 54L40 33"
+       ]
+      ],
+      "text": [
+       [
+        54,
+        70,
+        "16"
+       ],
+       [
+        30,
+        45,
+        "9"
+       ],
+       [
+        68,
+        26,
+        "25"
+       ]
+      ],
+      "caption": "A right triangle with sides 3, 4 and 5, with a square drawn on each side. The two small squares have 9 and 16 little squares, and together they equal the 25 of the big one."
+     }
+    },
+    {
+     "type": "math",
+     "title": "Finding a missing side",
+     "text": "When you know two sides of a right triangle, you can find the third. If c is the longest side, c × c = a × a + b × b. To find a short side, take away: a × a = c × c − b × b.",
+     "worked": [
+      {
+       "t": "Legs 6 and 8. Long side squared:",
+       "eq": "6 × 6 + 8 × 8 = 36 + 64 = 100"
+      },
+      {
+       "t": "The long side:",
+       "eq": "100 = 10 × 10, so it is 10"
+      },
+      {
+       "t": "Long side 13 and one leg 5. Other leg squared:",
+       "eq": "13 × 13 − 5 × 5 = 169 − 25 = 144, so it is 12"
+      },
+      {
+       "t": "A doorway 1.5 m wide and 2 m tall. Its diagonal squared:",
+       "eq": "1.5 × 1.5 + 2 × 2 = 2.25 + 4 = 6.25, so the diagonal is 2.5 m"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A ladder 5 m long leans on a wall with its foot 3 m from the wall. How high does it reach?",
+       "a": "4 m",
+       "hint": "25 − 9 = 16."
+      },
+      {
+       "q": "Can a 2.4 m pole be carried through the doorway above on a slant?",
+       "a": "Yes. The diagonal is 2.5 m, longer than 2.4 m, though it is a tight fit.",
+       "hint": "Compare 2.4 with 2.5."
+      },
+      {
+       "q": "The two short sides are 20 and 15 cm. How long is the long side?",
+       "a": "25 cm",
+       "hint": "400 + 225 = 625."
+      }
+     ],
+     "unit": "math.algebra.balance-and-missing-numbers"
+    },
+    {
+     "type": "people",
+     "who": "Baudhayana and the Sulba Sutras",
+     "when": "about 800 to 500 BCE (the dates are uncertain)",
+     "where": "India",
+     "text": "The Sulba Sutras ('the rules of the cord') are old Sanskrit texts that tell priests and builders how to lay out the fire altars of Vedic ceremonies using cords and pegs. Baudhayana's is usually dated as the oldest. It states a rule about the diagonal of a rectangle: the cord stretched along the diagonal makes an area equal to what the two sides make together. It lists sets of numbers that make a square corner, such as 3, 4, 5 and 5, 12, 13. It also gives a very good value for the square root of 2: 1 + 1/3 + 1/(3 × 4) − 1/(3 × 4 × 34), about 1.414216, which is right to five places.",
+     "credit": "The rule is called Pythagoras' rule after a Greek teacher who lived probably later, though the same idea was known in Babylon more than a thousand years before and in China and India too. People are named after rules for many reasons, and the builders and priests who first used them are usually not."
+    },
+    {
+     "type": "history",
+     "title": "Many people, many proofs",
+     "text": "A Babylonian clay tablet called YBC 7289, made some time between about 1800 and 1600 BCE, shows a square with its diagonals and a number for the square root of 2 that is close to six places. Another tablet, Plimpton 322, lists number triples that fit the rule, though experts still discuss what it was used for. In China, the Zhoubi Suanjing, an old book, shows the 3, 4, 5 triangle. In the 1100s, Bhaskaracharya drew a picture of the rule and added a single word, which is often translated as 'Behold!'. Over the centuries people have found hundreds of different proofs. In 1876 James Garfield, then a member of the US Congress and later president, found a neat one using a trapezoid.",
+     "when": "about 1800 BCE to 1876"
+    },
+    {
+     "type": "open",
+     "q": "Did the early builders have a proof, or only a rule that worked?",
+     "views": [
+      {
+       "who": "Some historians of Indian mathematics",
+       "view": "The Sulba Sutras state the rule and use it in careful constructions, but they do not give a proof in the way Greek geometers later did."
+      },
+      {
+       "who": "Other historians",
+       "view": "The way the constructions are laid out may contain a sort of reasoning, since the builders had to be sure the area of a square altar was exactly right."
+      },
+      {
+       "who": "Mathematicians today",
+       "view": "A proof is a clear argument that holds for every right triangle, not just ones you have tried. Whatever the early builders knew, the proof is something you can check yourself."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your 12-knot rope as a triangle with the numbers 3, 4 and 5 along its sides. Draw the three squares and write 9 + 16 = 25. Add one more triple that works.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "n": 7,
+   "title": "Symmetry: mirrors, turns and patterns that repeat",
+   "question": "Why do kolam, jali screens and butterfly wings look 'balanced', and what exactly is symmetry?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a butterfly's wings, an ashoka leaf, a kolam on a doorstep, a stone jali in an old mosque or a palace window. Fold a butterfly down the middle and the two halves match. Turn a ceiling fan by one third and it looks the same. Both of these are symmetry: a way of moving a shape so it lands exactly on itself. Today you will hunt for symmetry, test it with a mirror, and make your own.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 64,
+      "items": [
+       [
+        "fill",
+        "M60 32C48 8 20 8 24 28C26 40 44 40 60 32Z"
+       ],
+       [
+        "fill",
+        "M60 32C72 8 100 8 96 28C94 40 76 40 60 32Z"
+       ],
+       [
+        "fill",
+        "M60 34C48 50 32 56 36 46C40 40 52 38 60 34Z"
+       ],
+       [
+        "fill",
+        "M60 34C72 50 88 56 84 46C80 40 68 38 60 34Z"
+       ],
+       [
+        "red",
+        "M60 6V60"
+       ]
+      ],
+      "text": [
+       [
+        96,
+        60,
+        "mirror line"
+       ]
+      ],
+      "caption": "A butterfly drawn with two wings that match across a red line down the middle, which is the mirror line."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Mirror and turn test",
+     "need": "A small mirror (or a shiny flat steel plate), paper, a pencil, child scissors, a ruler, and a few dots drawn on paper in a 5 by 5 grid.",
+     "steps": [
+      {
+       "t": "Fold a sheet of paper in half. Draw half a leaf, a lamp or a pot on one side, with its middle on the fold. Cut it out through both layers (child scissors) and open it. The crease is the mirror line."
+      },
+      {
+       "t": "Write your full first name in big capital letters. For each letter, stand the mirror upright on the page along the middle of the letter, or imagine folding the letter. If the half you can see plus its reflection looks like the whole letter, it has a mirror line (like A, H or M). Count them."
+      },
+      {
+       "t": "Find three things at home that look the same after you turn them a part of the way round, such as a fan, a flower pattern on a plate or a bottle cap. Say how many ways it fits on itself in one full turn."
+      },
+      {
+       "t": "On your 5 by 5 dots, draw a small kolam: a line looping around the dots. Draw half, then complete the other half as a mirror image across the middle. Check by folding."
+      }
+     ],
+     "record": [
+      {
+       "k": "mLetters",
+       "label": "Letters in your name with a mirror line",
+       "unit": "letters"
+      },
+      {
+       "k": "mTotal",
+       "label": "Letters in your name in all",
+       "unit": "letters"
+      },
+      {
+       "k": "mTurn",
+       "label": "Something at home with a turn match, and how many ways it fits in a full turn",
+       "unit": ""
+      }
+     ],
+     "safety": "Child scissors only, and a grown-up is nearby."
+    },
+    {
+     "type": "predict",
+     "q": "Which letter fits onto itself after a half turn (turned upside down), but has no mirror line?",
+     "options": [
+      "H",
+      "N",
+      "A"
+     ],
+     "answer": 1,
+     "why": "N. H fits on itself in both ways, and A has a mirror line standing up, but N has no mirror line. Turn it upside down and it matches. Letters S and Z are the same. This shows two different kinds of symmetry: a mirror (reflection) and a turn (rotation). A shape can have one, both or neither. In your name, {mLetters} of {mTotal} letters had a mirror line."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       12,
+       8
+      ],
+      "brushes": [
+       [
+        "Colour",
+        "cdgoal"
+       ],
+       [
+        "Dot",
+        "cdf"
+       ]
+      ],
+      "mirror": true,
+      "cell": 1,
+      "unit": "squares"
+     },
+     "do": "Tap squares on the left half of the grid. The mirror square appears on the other side. Make a rangoli, a leaf or a house. Tap again to clear.",
+     "see": "Whatever you paint on one side is copied on the other: the line in the middle is a mirror. So your picture always has a mirror line. Try to make one that would also look the same if turned upside down."
+    },
+    {
+     "type": "know",
+     "title": "Kinds of symmetry, and where they live",
+     "text": "A shape has mirror symmetry (reflection) when one half is the mirror picture of the other. It has turn symmetry (rotation) when it looks exactly the same after turning part of the way round. A pattern that repeats by sliding along a line, like a border on a sari, has slide symmetry (translation). A pattern can have all three.\n\nAcross India, people make patterns on the ground at the door: kolam in Tamil Nadu, muggu in Andhra and Telangana, rangavalli in Karnataka, rangoli in Maharashtra and elsewhere, alpana in Bengal, aripana in Bihar, mandana in Rajasthan, and pookalam, a flower carpet, in Kerala during Onam. Many of them use dots and mirror lines, and many are drawn fresh each day, most often by women, who pass the rules on in their families.\n\nIn nature, symmetry appears in snowflakes, flowers and most animals' bodies. A starfish has turn symmetry, and a butterfly has a mirror line. But real things are nearly never perfect: look at your own face and compare the two sides.",
+     "unit": "sci.patterns-symmetry.symmetry-in-nature"
+    },
+    {
+     "type": "math",
+     "title": "Counting mirror lines and turns",
+     "text": "A regular shape (equal sides and equal angles) with n sides has n mirror lines and fits itself n ways in a full turn. The smallest turn that fits is 360 divided by n degrees. A rectangle that is not a square has only 2 mirror lines, and a half turn.",
+     "worked": [
+      {
+       "t": "A square: 4 mirror lines and 4 turns. The smallest turn is",
+       "eq": "360 ÷ 4 = 90 degrees"
+      },
+      {
+       "t": "An equal-sided triangle: 3 mirror lines and 3 turns. The smallest turn is",
+       "eq": "360 ÷ 3 = 120 degrees"
+      },
+      {
+       "t": "A regular hexagon: the smallest turn is",
+       "eq": "360 ÷ 6 = 60 degrees"
+      },
+      {
+       "t": "A circle: every line through the middle is a mirror line, and every turn fits."
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many mirror lines has a rectangle that is not a square?",
+       "a": "2",
+       "hint": "One across the middle one way, one the other way. Diagonals do not work."
+      },
+      {
+       "q": "What is the smallest turn that fits a regular octagon on itself?",
+       "a": "45 degrees",
+       "hint": "360 ÷ 8."
+      },
+      {
+       "q": "The letter H has how many mirror lines, and how many ways does it fit with a turn in a full turn?",
+       "a": "2 mirror lines, and 2 turn-fits (0 and a half turn)",
+       "hint": "Standing up and lying down mirrors; turn it half way round."
+      }
+     ],
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 64,
+      "items": [
+       [
+        "fill",
+        "M20 12L54 12L54 46L20 46Z"
+       ],
+       [
+        "red",
+        "M37 8L37 50"
+       ],
+       [
+        "red",
+        "M16 29L58 29"
+       ],
+       [
+        "fill",
+        "M92 11L107.6 20L107.6 38L92 47L76.4 38L76.4 20Z"
+       ],
+       [
+        "red",
+        "M92 8L92 50"
+       ],
+       [
+        "red",
+        "M74 19L110 40"
+       ],
+       [
+        "red",
+        "M74 40L110 19"
+       ]
+      ],
+      "text": [
+       [
+        37,
+        60,
+        "4 lines"
+       ],
+       [
+        92,
+        60,
+        "6 lines"
+       ]
+      ],
+      "caption": "A square with its 4 mirror lines in red and a regular hexagon with its 6 mirror lines."
+     },
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Emmy Noether",
+     "when": "1882 to 1935",
+     "where": "Erlangen and Göttingen, Germany; later Bryn Mawr, USA",
+     "text": "Emmy Noether was a mathematician who wanted to teach at a university when women were not allowed to. For years she lectured with her classes listed under the name of a male professor, David Hilbert, who argued for her. She did very deep work on symmetry. A result called Noether's theorem shows that every symmetry in the laws of nature goes with something that stays the same: if the laws do not change from day to day, energy is conserved, and if they do not change from place to place, momentum is conserved. In 1933 she had to leave Germany because she was Jewish, and went to the United States, where she taught until her early death in 1935.",
+     "credit": "Her ideas are used by physicists everywhere, and her name was often left off for years. Albert Einstein wrote of her as a creative mathematical genius when she died."
+    },
+    {
+     "type": "history",
+     "title": "Jali, stars and gopurams",
+     "text": "A jali is a screen carved in stone or wood, with holes in a repeating pattern that let in air and light. Those of the Sidi Saiyyed mosque in Ahmedabad, built in the early 1570s, are famous. Its tree-and-palm jali is often shown as a symbol of the city. Hawa Mahal in Jaipur (1799) has hundreds of small windows in a pattern. The Hoysala temples of Karnataka, such as Belur and Halebidu (1100s), have platforms in the shape of stars, with many points and mirror lines. The tall gopurams of the South Indian temples repeat shapes row by row, getting smaller towards the top. Builders drew these with compasses, ropes and string, and in some cases with the help of old texts on building.",
+     "when": "1100s to 1800s"
+    },
+    {
+     "type": "open",
+     "q": "Why do people like symmetry?",
+     "views": [
+      {
+       "who": "Some psychologists",
+       "view": "People tend to find symmetrical faces and patterns pleasant, and some think this is because it can show health, but the effect found in experiments is small and some results do not agree."
+      },
+      {
+       "who": "Many artists and architects",
+       "view": "Perfect symmetry can look stiff, so some of them break it on purpose to give a design life."
+      },
+      {
+       "who": "Anthropologists",
+       "view": "Different cultures love different patterns. What counts as pleasing is learned, at least in part, so no one view is the whole story."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick in your cut-out and draw your name with the mirror lines in red. Write how many of your letters have one. Draw your own kolam or rangoli on dots and mark its mirror line.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "tile",
+   "n": 8,
+   "title": "Tilings: which shapes fit together with no gaps?",
+   "question": "Why do floors use squares and hexagons, and why can you not tile a floor with pentagons?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a tiled floor, a brick wall, a honeycomb picture or a chequered chessboard. The tiles touch edge to edge and leave no gaps and no overlaps. That is a tiling, or tessellation. Some shapes can do it, like squares and hexagons. Others cannot. Today you find out which, and why, using paper shapes, and then make a pattern of your own.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 68,
+      "items": [
+       [
+        "fill",
+        "M69 34L64.5 41.8L55.5 41.8L51 34L55.5 26.2L64.5 26.2Z"
+       ],
+       [
+        "fill",
+        "M82.5 41.8L78 49.6L69 49.6L64.5 41.8L69 34L78 34Z"
+       ],
+       [
+        "fill",
+        "M69 49.6L64.5 57.4L55.5 57.4L51 49.6L55.5 41.8L64.5 41.8Z"
+       ],
+       [
+        "fill",
+        "M55.5 41.8L51 49.6L42 49.6L37.5 41.8L42 34L51 34Z"
+       ],
+       [
+        "fill",
+        "M55.5 26.2L51 34L42 34L37.5 26.2L42 18.4L51 18.4Z"
+       ],
+       [
+        "fill",
+        "M69 18.4L64.5 26.2L55.5 26.2L51 18.4L55.5 10.6L64.5 10.6Z"
+       ],
+       [
+        "fill",
+        "M82.5 26.2L78 34L69 34L64.5 26.2L69 18.4L78 18.4Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        66,
+        "hexagons"
+       ]
+      ],
+      "caption": "Seven hexagons fitting together edge to edge with no gaps. Three hexagon corners meet at every point."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Which shapes tile?",
+     "need": "Card or thick paper, a pencil, a ruler, a plate and a small cup to trace, child scissors (a grown-up helps cut), and a coin.",
+     "steps": [
+      {
+       "t": "Cut out 6 of each shape. A square 4 cm each side, a triangle with all three sides 4 cm, a regular hexagon with each side 4 cm (draw 6 spokes at 60 degrees from a circle of radius 4 cm, join the dots) and a regular pentagon if you can (a grown-up can help, or use a template from an old tile). Use the same thickness card."
+      },
+      {
+       "t": "Take one shape. Try to cover your table around one point with copies of it, edge to edge, with no gaps and no overlap. Count how many meet at the point."
+      },
+      {
+       "t": "Do the same for each shape. Which could go on and on? Which left a gap?"
+      },
+      {
+       "t": "Try a coin or circle shapes: how many meet and what is left between them?"
+      },
+      {
+       "t": "Make a tile of your own: cut a bump from one side of a square and tape it onto the opposite side; do the same on another pair of sides. Trace your new tile again and again edge to edge. Colour the pattern."
+      }
+     ],
+     "record": [
+      {
+       "k": "tSquare",
+       "label": "How many squares meet at a point",
+       "unit": "squares"
+      },
+      {
+       "k": "tTri",
+       "label": "How many triangles meet at a point",
+       "unit": "triangles"
+      },
+      {
+       "k": "tHex",
+       "label": "How many hexagons meet at a point",
+       "unit": "hexagons"
+      },
+      {
+       "k": "tPent",
+       "label": "Did the regular pentagons tile with no gaps? (yes or no)",
+       "unit": ""
+      }
+     ],
+     "safety": "Child scissors, with a grown-up. Keep small cut-offs away from little ones."
+    },
+    {
+     "type": "predict",
+     "q": "Regular pentagons (five equal sides and angles) are a beautiful shape. Can they cover a floor with no gaps?",
+     "options": [
+      "Yes, like squares",
+      "No: there is always a gap",
+      "Yes, if the floor is big enough"
+     ],
+     "answer": 1,
+     "why": "No. Each corner of a regular pentagon is 108 degrees. Three of them make 324 degrees, which leaves a gap of 36 degrees, and four would overlap (432 degrees). The corners around a point must make exactly 360 degrees. You found {tSquare} squares, {tTri} triangles and {tHex} hexagons meet at a point; each of these fits the 360 rule."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "morph",
+      "w": 120,
+      "h": 80,
+      "label": "How far the triangle has flipped over the mirror line",
+      "min": 0,
+      "max": 100,
+      "start": 0,
+      "unit": "%",
+      "items": [
+       [
+        "thin",
+        "M60 8V72",
+        "M60 8V72"
+       ],
+       [
+        "soft",
+        "M20 60L50 60L20 20Z",
+        "M20 60L50 60L20 20Z"
+       ],
+       [
+        "fill",
+        "M20 60L50 60L20 20Z",
+        "M100 60L70 60L100 20Z"
+       ]
+      ],
+      "show": [
+       {
+        "at": [
+         0,
+         5
+        ],
+        "say": "The triangle is where it started. Its copy sits on top of it."
+       },
+       {
+        "at": [
+         6,
+         45
+        ],
+        "say": "The triangle is turning over, like a page of a book."
+       },
+       {
+        "at": [
+         46,
+         54
+        ],
+        "say": "It stands on its edge, flat on the mirror line."
+       },
+       {
+        "at": [
+         55,
+         94
+        ],
+        "say": "The other side is showing now."
+       },
+       {
+        "at": [
+         95,
+         100
+        ],
+        "say": "A mirror picture of the first triangle. A flip puts a shape on the other side of the line."
+       }
+      ]
+     },
+     "do": "Slide from 0 to 100 and watch the triangle flip across the line.",
+     "see": "A tiling machine uses three kinds of move. A slide moves a tile along. A flip turns it over, as here. A turn spins it round a point. Floors and patterns are made by repeating these.",
+     "wish": "A tile that the child can drag, turn by quarter turns and flip over, with a floor that shows when the shapes fit edge to edge with no gaps."
+    },
+    {
+     "type": "know",
+     "title": "The rule for tiling: 360 at every meeting point",
+     "text": "Where tiles meet at a corner, their angles must add up to exactly 360 degrees, a full turn, or there is a gap or an overlap. A regular shape has equal sides and angles. Only three regular shapes can tile by themselves: equal-sided triangles (6 meet at a point, since 6 × 60 = 360), squares (4 × 90 = 360) and regular hexagons (3 × 120 = 360). Regular pentagons (108 degrees each) cannot, and neither can regular octagons.\n\nBut shapes that are not regular can tile in many ways. Any triangle can tile, and so can any four-sided shape, even a very odd one. Shapes can be mixed: octagons and small squares tile together, as in many floors, and so do hexagons and triangles.\n\nA pattern that repeats by sliding is periodic. But a tiling can also be aperiodic, fitting everywhere without ever repeating. Roger Penrose found a famous pair of tiles that do this in the 1970s. In 2023, a retired print technician in England, David Smith, found a single shape, called the 'hat', that tiles the plane but only without ever repeating, and with mathematicians Craig Kaplan, Joseph Myers and Chaim Goodman-Strauss, showed this is true.",
+     "unit": "math.shapes-2d.recognising-shapes"
+    },
+    {
+     "type": "math",
+     "title": "The corner angle and the 360 test",
+     "text": "The corner angle inside a regular shape with n sides is 180 minus 360 ÷ n degrees. A shape tiles on its own if 360 divided by the corner angle is a whole number.",
+     "worked": [
+      {
+       "t": "Triangle (n = 3): corner angle",
+       "eq": "180 − 360 ÷ 3 = 180 − 120 = 60; 360 ÷ 60 = 6 (whole). Tiles."
+      },
+      {
+       "t": "Square (n = 4):",
+       "eq": "180 − 90 = 90; 360 ÷ 90 = 4. Tiles."
+      },
+      {
+       "t": "Pentagon (n = 5):",
+       "eq": "180 − 72 = 108; 360 ÷ 108 = 3.33. Does not tile alone."
+      },
+      {
+       "t": "Hexagon (n = 6):",
+       "eq": "180 − 60 = 120; 360 ÷ 120 = 3. Tiles."
+      },
+      {
+       "t": "Two octagons and one square? 135 + 135 + 90 =",
+       "eq": "360. They fit together."
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is the corner angle of a regular octagon (8 sides)?",
+       "a": "135 degrees",
+       "hint": "180 − 360 ÷ 8 = 180 − 45."
+      },
+      {
+       "q": "Does a regular decagon (10 sides, corner 144 degrees) tile on its own?",
+       "a": "No: 360 ÷ 144 = 2.5, not a whole number.",
+       "hint": "Divide 360 by 144."
+      },
+      {
+       "q": "Do two hexagons and two triangles fit around a point?",
+       "a": "Yes: 120 + 120 + 60 + 60 = 360.",
+       "hint": "Add the corners."
+      }
+     ],
+     "unit": "math.patterns.repeating-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Marjorie Rice",
+     "when": "1923 to 2017",
+     "where": "San Diego, California, USA",
+     "text": "Marjorie Rice was a mother of five who never studied mathematics at university. In 1975 she read a magazine article by Martin Gardner about five-sided tiles that fit together, and began trying to find new ones in her kitchen, with her own system of notation. Within two years she found four new kinds of five-sided shape that tile the plane, which professional mathematicians had missed. Doris Schattschneider, a mathematics professor, recognised her work and helped it to be known.",
+     "credit": "Her discoveries were first overlooked because she had no university post. Her tilings are now studied by mathematicians and written about in books on tiling."
+    },
+    {
+     "type": "history",
+     "title": "Alhambra, Isfahan, and Athangudi",
+     "text": "The artist M. C. Escher (1898 to 1972) visited the Alhambra in Spain in 1922 and 1936 and copied its tile patterns, and was deeply inspired by them. In Isfahan, the Darb-i Imam shrine (built in 1453) has a pattern made of five kinds of shapes called girih tiles; in 2007 two scientists, Peter Lu and Paul Steinhardt, argued that its arrangement is close to the Penrose idea, 500 years before Penrose. Back in India, in the village of Athangudi in Chettinad, Tamil Nadu, artisans still make floor tiles by hand, pouring colours onto glass moulds. The patterns are famous, and the tiles have a GI (geographical indication) tag.",
+     "when": "1400s to today"
+    },
+    {
+     "type": "open",
+     "q": "How many kinds of five-sided shape tile the plane?",
+     "views": [
+      {
+       "who": "Mathematicians who found the shapes, including Marjorie Rice and, later, Casey Mann, Jennifer McLoud-Mann and David Von Derau (2015)",
+       "view": "The list of five-sided convex shapes (shapes with no dent) that tile grew to 15 kinds, as people kept finding new ones."
+      },
+      {
+       "who": "Michaël Rao, in 2017",
+       "view": "He announced a computer proof that there are no more than those 15."
+      },
+      {
+       "who": "Other mathematicians",
+       "view": "Computer proofs are long, and they are being checked carefully. The question looks settled, but it is a good example of how checking is part of discovering."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a table of the shapes you tried: how many met at a point and the 360 sum. Stick in or draw your own slide-tile pattern, coloured in.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "solid",
+   "n": 9,
+   "title": "Solids and volume: nets, boxes and Archimedes' bath",
+   "question": "How much room is inside a thing, and how can you measure a stone that has no neat edges?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A box, a tin, a ball, a pyramid-shaped roof and a matka are all solid shapes: they take up space, not just surface. Flat shapes have an area. Solids have an area on the outside and a volume inside. Today you fold a cube out of one flat piece of card, fill it, and find the size of a stone you cannot measure with a ruler.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 72,
+      "items": [
+       [
+        "fill",
+        "M52 6L68 6L68 22L52 22Z"
+       ],
+       [
+        "fill",
+        "M36 22L52 22L52 38L36 38Z"
+       ],
+       [
+        "fill",
+        "M52 22L68 22L68 38L52 38Z"
+       ],
+       [
+        "fill",
+        "M68 22L84 22L84 38L68 38Z"
+       ],
+       [
+        "fill",
+        "M52 38L68 38L68 54L52 54Z"
+       ],
+       [
+        "fill",
+        "M52 54L68 54L68 70L52 70Z"
+       ]
+      ],
+      "text": [
+       [
+        86,
+        34,
+        "a net"
+       ]
+      ],
+      "caption": "Six squares in a cross shape. This flat shape, folded along the edges between squares, makes a cube."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A cube from a net, and a stone in a jug",
+     "need": "Stiff card (a cereal box), a ruler, pencil, child scissors, tape, rice or sand, a measuring jug or cup with millilitres marked, a small stone that sinks, and water.",
+     "steps": [
+      {
+       "t": "Draw on the card a cross of five squares, each 5 cm by 5 cm: one in the middle with a square on each of its four sides. Add a tab of 1 cm along the edges to tape. Cut it out with a grown-up near."
+      },
+      {
+       "t": "Fold along the edges and tape the sides up to make an open box 5 cm each way. Check with a ruler that it is a cube inside."
+      },
+      {
+       "t": "Fill the cube level with rice, then pour the rice into the measuring jug. Read the millilitres (mL). One mL is the same space as 1 cubic centimetre (cm³)."
+      },
+      {
+       "t": "Now find the volume of a stone. Pour water into the jug until it reaches about 200 mL, and read exactly. Gently lower the stone in on a thread. Read the new level. The rise is the stone's volume, in mL."
+      },
+      {
+       "t": "Try a small potato or a toy. Which gives a bigger rise, a big light thing that floats or a small heavy stone?"
+      }
+     ],
+     "record": [
+      {
+       "k": "cubeFill",
+       "label": "The rice in your cube",
+       "unit": "mL"
+      },
+      {
+       "k": "waterBefore",
+       "label": "Water level before the stone",
+       "unit": "mL"
+      },
+      {
+       "k": "waterAfter",
+       "label": "Water level with the stone in",
+       "unit": "mL"
+      },
+      {
+       "k": "stoneVol",
+       "label": "Volume of the stone (after minus before)",
+       "unit": "mL"
+      }
+     ],
+     "safety": "A grown-up cuts any card that is stiff. Do the water test over a tray, and keep the stone's weight off the glass."
+    },
+    {
+     "type": "predict",
+     "q": "A cube box with sides of 10 cm each way is filled with water. How much water does it hold?",
+     "options": [
+      "100 mL",
+      "1 litre",
+      "10 litres"
+     ],
+     "answer": 1,
+     "why": "One litre. The box is 10 × 10 × 10 = 1000 cubic centimetres, and 1000 cm³ is 1000 mL, which is one litre, a full bottle of water. Your small cube was 5 × 5 × 5 = 125 cm³, so about 125 mL: you measured {cubeFill} mL."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "float",
+      "dens": [
+       0.2,
+       2,
+       0.9
+      ],
+      "salt": [
+       0,
+       250,
+       0
+      ],
+      "what": "How heavy it is for its size"
+     },
+     "do": "Slide the heaviness-for-size above and below 1. Then add salt to the water.",
+     "see": "Water has 1 for its heaviness-for-size. Things below 1 float and things above 1 sink. Salty water is heavier for its size, so it carries more: this is why it is easier to float in the sea than in a pond. Archimedes saw the same idea in his bath."
+    },
+    {
+     "type": "know",
+     "title": "Solids, faces, edges and corners",
+     "text": "A solid shape has faces (the flat sides), edges (where two faces meet) and vertices (corners). A cube has 6 faces, 12 edges and 8 vertices. The famous solids are the cube, the cuboid (a box), the prism (like a tent or a Toblerone), the pyramid, the cylinder, the cone and the sphere.\n\nA net is a solid cut open and laid flat. A cube has 11 different nets, and not every six-square cross works: some leave gaps or overlap. A can's net is a rectangle and two circles.\n\nThe mathematician Leonhard Euler noticed in the 1750s that for solids with flat faces and no holes, corners minus edges plus faces is always 2. For a cube, 8 − 12 + 6 = 2. There are only five solids with all the same regular faces: the tetrahedron, cube, octahedron, dodecahedron and icosahedron, named after Greek words for their face counts, and known to many ancient peoples.",
+     "unit": "math.shapes-3d.solid-shapes"
+    },
+    {
+     "type": "math",
+     "title": "Volume: how many unit cubes fit?",
+     "text": "The volume of a box is length × width × height, the number of little 1 cm cubes that fit inside. A cylinder (a tin) is the area of its circle times its height. A pyramid or a cone holds exactly one third of the box or tin with the same base and height.",
+     "worked": [
+      {
+       "t": "A box 20 cm by 10 cm by 5 cm:",
+       "eq": "20 × 10 × 5 = 1000 cm³, which is 1 litre"
+      },
+      {
+       "t": "A tin with radius 4 cm and height 10 cm:",
+       "eq": "3.14 × 4 × 4 × 10 = 502.4 cm³, a little over half a litre"
+      },
+      {
+       "t": "A pyramid with a square base of 6 cm by 6 cm and height 5 cm:",
+       "eq": "(6 × 6 × 5) ÷ 3 = 60 cm³"
+      },
+      {
+       "t": "A water tank 2 m by 1 m by 1 m:",
+       "eq": "2 × 1 × 1 = 2 m³; and 1 m³ is 1000 litres, so 2000 litres"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is the volume of your cube, in cm³? And how does it compare to what you poured, {cubeFill} mL?",
+       "a": "5 × 5 × 5 = 125 cm³, nearly the same",
+       "hint": "Side × side × side."
+      },
+      {
+       "q": "A water tank is 3 m by 2 m by 1 m. How many litres does it hold?",
+       "a": "6000 litres",
+       "hint": "3 × 2 × 1 = 6 m³, then × 1000."
+      },
+      {
+       "q": "A cone and a tin have the same base and height. The tin holds 300 mL. How much for the cone?",
+       "a": "100 mL",
+       "hint": "One third."
+      }
+     ],
+     "unit": "math.weight-capacity.weight"
+    },
+    {
+     "type": "people",
+     "who": "Alicia Boole Stott",
+     "when": "1860 to 1940",
+     "where": "Ireland and England, then the Netherlands",
+     "text": "Alicia Boole was one of five daughters of George Boole, who founded the logic used in computers, and Mary Everest Boole. She had no formal training in mathematics, but she could see in four dimensions in her mind. She made cardboard models of the 3D slices of four-dimensional shapes, and she is credited with the word polytope for such shapes. She worked with the Dutch mathematician Pieter Schoute, who recognised her, and in 1914 the University of Groningen gave her an honorary doctorate.",
+     "credit": "For many years her work was little known, and she received little money. Her models helped later mathematicians to picture what four dimensions look like."
+    },
+    {
+     "type": "history",
+     "title": "Archimedes in the bath",
+     "text": "The king of Syracuse, Hiero II, is said to have asked Archimedes to find out whether a golden crown had been mixed with cheaper silver, without damaging it. The story, told by the Roman writer Vitruvius, says Archimedes saw the water rise as he stepped into a bath and shouted 'Eureka!' (I have found it). Gold is heavier than silver for its size, so a crown of the same weight as a gold lump but mixed with silver would be bigger, and push out more water. Historians doubt the bath and the shout, since Archimedes' own surviving book, On Floating Bodies, does not mention the story, but the idea of weighing things in water is certainly his.",
+     "when": "about 250 BCE, told about 200 years later"
+    },
+    {
+     "type": "open",
+     "q": "How many dimensions are there?",
+     "views": [
+      {
+       "who": "Most physicists",
+       "view": "We live in three dimensions of space and one of time, and so far all experiments agree."
+      },
+      {
+       "who": "String theorists",
+       "view": "Some of them suggest there are extra, tiny dimensions, 10 or 11 in total, rolled up too small to see. Nobody has found evidence for them yet."
+      },
+      {
+       "who": "Mathematicians",
+       "view": "Shapes with four, five or any number of dimensions can be worked out exactly with numbers, whether or not they exist in space."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick in your net. Draw the cube and write its volume. Write the volume of your stone and how you found it. Draw one other solid and count its faces, edges and corners.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "scale",
+   "n": 10,
+   "title": "Measuring what you cannot reach: scale, shadows and the Earth",
+   "question": "How can you find the height of a tree, or the size of the whole Earth, without climbing or travelling round it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A toy car looks like a real car, a map looks like a town, and a photo of a tree looks like the tree. In each, the shape is the same and only the size is different. Shapes like these are called similar. In the sun, a tree and a stick both make shadows with the same shape. This one idea lets people measure mountains and even the whole Earth. Today you use it on a tree.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 72,
+      "items": [
+       [
+        "thin",
+        "M6 62H114"
+       ],
+       [
+        "fill",
+        "M20 62V30"
+       ],
+       [
+        "red",
+        "M20 62L52 62"
+       ],
+       [
+        "fill",
+        "M72 62V14"
+       ],
+       [
+        "red",
+        "M72 62L108 62"
+       ],
+       [
+        "fold",
+        "M20 30L52 62M72 14L108 62"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        68,
+        "stick"
+       ],
+       [
+        90,
+        68,
+        "tree"
+       ],
+       [
+        10,
+        44,
+        "1 m"
+       ]
+      ],
+      "caption": "A stick and a tree in the same sunshine, each with its shadow on the ground. The light line from the top of each to the end of its shadow is at the same slope, so the two triangles are the same shape in different sizes."
+     }
+    },
+    {
+     "type": "try",
+     "title": "How tall is that tree?",
+     "need": "A straight stick, broom or rod about 1 metre long (measure it exactly), a measuring tape or a long string and ruler, a pen and paper, a tree, pole or building with a shadow, and a sunny day on level ground.",
+     "steps": [
+      {
+       "t": "Stand the stick straight up on flat ground in full sun. Hang a stone on a thread next to it to check that it is straight. Measure the height of the stick and the length of its shadow on the ground in cm."
+      },
+      {
+       "t": "Straight away, measure the shadow of the tree, pole or wall from its base to the tip of the shadow. Do not wait: shadows change as the Sun moves."
+      },
+      {
+       "t": "The tree is as many times taller than the stick as its shadow is longer than the stick's shadow. Work out the tree's height (the math section will show you how)."
+      },
+      {
+       "t": "On a sunny day, see when the stick's shadow is shortest. This is the middle of the day for your place, not always 12 o'clock. Measure that shortest shadow and divide it by the stick's height. Write the date."
+      },
+      {
+       "t": "Optional, with a grown-up, on a clear night: make a fist and hold it at arm's length. It covers about 10 degrees. Find the Pole Star (Dhruva Tara) in the north, and count fists from the horizon. The number of degrees is about your latitude."
+      }
+     ],
+     "record": [
+      {
+       "k": "stickH",
+       "label": "Height of the stick",
+       "unit": "cm"
+      },
+      {
+       "k": "stickShadow",
+       "label": "Shadow of the stick",
+       "unit": "cm"
+      },
+      {
+       "k": "treeShadow",
+       "label": "Shadow of the tree or pole at the same time",
+       "unit": "cm"
+      },
+      {
+       "k": "noonShadow",
+       "label": "Shortest shadow of the stick",
+       "unit": "cm"
+      },
+      {
+       "k": "noonDate",
+       "label": "The date you measured the shortest shadow",
+       "unit": ""
+      }
+     ],
+     "safety": "Never look at the Sun. Measure shadows only. Go outside with a grown-up if the tree is by a road or a pond."
+    },
+    {
+     "type": "predict",
+     "q": "A 1 metre stick has a shadow of 50 cm. At the same moment, a tree's shadow is 6 metres long. How tall is the tree?",
+     "options": [
+      "3 metres",
+      "6.5 metres",
+      "12 metres"
+     ],
+     "answer": 2,
+     "why": "12 metres. The tree's shadow is 12 times the stick's shadow (600 cm ÷ 50 cm = 12), so the tree is 12 times as tall as the stick: 12 × 1 m = 12 m. Both triangles, tree-with-shadow and stick-with-shadow, are the same shape, only bigger. Try it with your own numbers: {treeShadow} ÷ {stickShadow}, then × {stickH}."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "shadow",
+      "tall": 10,
+      "screen": 50,
+      "dist": [
+       10,
+       100,
+       40
+      ]
+     },
+     "do": "Slide the lamp closer to the puppet and then farther away.",
+     "see": "A lamp close to the puppet makes a big shadow, and a lamp far away makes one that is nearer the puppet's own height. In both, the shadow is a larger copy of the puppet. The Sun is so far away that its rays are almost parallel, so shadows of things at the same moment all keep to the same slope."
+    },
+    {
+     "type": "know",
+     "title": "Similar shapes and scale",
+     "text": "Two shapes are similar if one is an exact copy of the other, only bigger or smaller. All the angles are the same, and the lengths are all multiplied by the same number, called the scale factor. A map or a model is a similar copy. A map with a scale of 1 to 50 000 means 1 cm on the map is 50 000 cm, or half a kilometre, on the ground.\n\nWhen a shape is made k times as long, its area is k × k times bigger, and its volume is k × k × k times bigger. Doubling the lengths of a cube makes its area 4 times larger and its volume 8 times larger. This is why elephants have such thick legs: if you blew mice up to the size of elephants, their weight would grow far faster than the strength of their legs.\n\nThe height of the Sun in the sky also tells you where you are. The Pole Star appears at a height above the horizon that is nearly equal to your latitude, how far north of the equator you are. At the equator it sits on the horizon, and at the North Pole it is straight overhead. In India, Kanyakumari is at about 8 degrees north, Chennai about 13 and Delhi about 29.",
+     "unit": "sci.light.shadows"
+    },
+    {
+     "type": "math",
+     "title": "Shadow ratios, and the size of the Earth",
+     "text": "If two shapes are similar, the ratios of matching sides are equal. For a tree and a stick in the same sunshine: tree height ÷ tree shadow = stick height ÷ stick shadow. About 240 BCE, Eratosthenes used the same idea on the whole Earth.",
+     "worked": [
+      {
+       "t": "A stick of 100 cm has a shadow of 40 cm; a pole's shadow is 6 m = 600 cm. The pole is",
+       "eq": "600 ÷ 40 = 15 times as tall: 15 × 100 cm = 15 m"
+      },
+      {
+       "t": "Eratosthenes: at noon in Syene the Sun was overhead, but in Alexandria it was a fiftieth of a full turn away from overhead (about 7.2 degrees). A full turn has",
+       "eq": "360 ÷ 7.2 = 50 of these slices"
+      },
+      {
+       "t": "He was told Alexandria and Syene were about 5000 stadia apart. Earth round:",
+       "eq": "50 × 5000 = 250 000 stadia"
+      },
+      {
+       "t": "At an equinox, a noon shadow's ratio is the tangent of your latitude. A 1 m stick at Chennai (13 degrees) gives about 23 cm; at Delhi (about 29 degrees), about 55 cm."
+      }
+     ],
+     "ask": [
+      {
+       "q": "A mountain's shadow is 3 km long when a 2 m pole's shadow is 4 m. How tall is the mountain?",
+       "a": "1.5 km",
+       "hint": "3 km ÷ 4 m is 750; 750 × 2 m = 1500 m. Make the units the same first."
+      },
+      {
+       "q": "A map has a scale of 1 to 100 000. Two towns are 6 cm apart on it. How far apart are they?",
+       "a": "6 km",
+       "hint": "6 × 100 000 = 600 000 cm = 6 km."
+      },
+      {
+       "q": "A toy is a 1 to 10 model of a car. If the car has 12 m² of paint, how much does the toy need?",
+       "a": "0.12 m² (1200 cm²)",
+       "hint": "Area scales with 10 × 10 = 100: 12 ÷ 100."
+      }
+     ],
+     "unit": "sci.day-night-seasons.sun-appears-to-move"
+    },
+    {
+     "type": "people",
+     "who": "Marie Tharp",
+     "when": "1920 to 2006",
+     "where": "New York, USA",
+     "text": "Marie Tharp was a geologist who drew the first maps of the floor of the ocean. In the 1950s she worked with Bruce Heezen at Columbia University. Women were not allowed on research ships at that time, so she stayed on shore, turning lines of measured depths from many ships into drawings of a hidden landscape. She saw that a deep valley ran along the middle of a long mountain range under the Atlantic Ocean, which suggested that the sea floor was spreading apart. Heezen at first thought this was nonsense, and is said to have dismissed it as 'girl talk', but later evidence showed she was right, and it became part of the theory of plate tectonics.",
+     "credit": "For a long time Heezen received the credit. Later she was honoured for her work, and today she is remembered as a pioneer of ocean mapping."
+    },
+    {
+     "type": "history",
+     "title": "Eratosthenes, and the great survey of India",
+     "text": "Eratosthenes (about 276 to 194 BCE) was the head of the great library at Alexandria. We know his story from a later writer, Cleomedes. The length of a stadion, the unit he used, is not certain, so we cannot say exactly how close he came: perhaps within a few percent, or perhaps more.\n\nIn India, the Great Trigonometric Survey started near Madras in 1802 and used chains of enormous triangles to map the country. Its Great Arc ran from Kanyakumari in the south towards the Himalaya. Radhanath Sikdar (1813 to 1870), a mathematician from Calcutta, worked out the heights of the Himalayan peaks, and he is credited with finding that the peak now called Everest was the highest. Nain Singh Rawat (1830 to 1895) from Uttarakhand secretly mapped Tibet on foot for the survey, counting his steps with a rosary of 100 beads, not the usual 108, for 2000 paces to the mile.",
+     "when": "about 240 BCE, and 1802 to 1850s"
+    },
+    {
+     "type": "open",
+     "q": "How accurate was Eratosthenes?",
+     "views": [
+      {
+       "who": "Historians of science",
+       "view": "They disagree on which stadion he meant. If it was about 157 metres, his answer was close to the true size of Earth, about 40 000 km. If it was the longer 185 metre stadion, he was about 15 percent too high."
+      },
+      {
+       "who": "Others",
+       "view": "Syene is not exactly on the line where the Sun is overhead, and Alexandria is not exactly north of Syene, so his two facts were rounded. That he got so close is still a clever thing to have done."
+      },
+      {
+       "who": "Nobody",
+       "view": "We have no record of the actual calculation, so the details of his work are a reconstruction from later writers."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your stick and the tree with their shadows. Write the tree's height and how you worked it out. Write your noon shadow ratio and your own latitude if you found it.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "nature",
+   "n": 11,
+   "title": "Geometry in nature: honeycomb, spirals, branches and kolam rules",
+   "question": "Why do bees build six-sided rooms, why do plants spiral, and what is the rule behind a kolam?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Break a cauliflower and look at the small piece: the piece looks like a tiny cauliflower. Look at a fern, a river seen from a plane, a honeycomb, a pineapple and a kolam. Nature seems to like repeating shapes: branches that branch, spirals that curl, and six-sided cells that fit together. Today you look for the rules behind them. A rule that repeats is what we call an algorithm, and a kolam has one too.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 72,
+      "items": [
+       [
+        "dark",
+        "M60 66L60 49"
+       ],
+       [
+        "dark",
+        "M60 49L54.4 38.5"
+       ],
+       [
+        "dark",
+        "M54.4 38.5L47.5 33.8"
+       ],
+       [
+        "dark",
+        "M47.5 33.8L41.7 33.2"
+       ],
+       [
+        "dark",
+        "M41.7 33.2L37.9 34.8"
+       ],
+       [
+        "dark",
+        "M41.7 33.2L38.3 30.9"
+       ],
+       [
+        "dark",
+        "M47.5 33.8L44.8 28.7"
+       ],
+       [
+        "dark",
+        "M44.8 28.7L41.4 26.4"
+       ],
+       [
+        "dark",
+        "M44.8 28.7L44.8 24.6"
+       ],
+       [
+        "dark",
+        "M54.4 38.5L54.4 30.2"
+       ],
+       [
+        "dark",
+        "M54.4 30.2L51.7 25"
+       ],
+       [
+        "dark",
+        "M51.7 25L48.3 22.7"
+       ],
+       [
+        "dark",
+        "M51.7 25L51.7 20.9"
+       ],
+       [
+        "dark",
+        "M54.4 30.2L57.2 25"
+       ],
+       [
+        "dark",
+        "M57.2 25L57.2 20.9"
+       ],
+       [
+        "dark",
+        "M57.2 25L60.5 22.7"
+       ],
+       [
+        "dark",
+        "M60 49L65.6 38.5"
+       ],
+       [
+        "dark",
+        "M65.6 38.5L65.6 30.2"
+       ],
+       [
+        "dark",
+        "M65.6 30.2L62.8 25"
+       ],
+       [
+        "dark",
+        "M62.8 25L59.5 22.7"
+       ],
+       [
+        "dark",
+        "M62.8 25L62.8 20.9"
+       ],
+       [
+        "dark",
+        "M65.6 30.2L68.3 25"
+       ],
+       [
+        "dark",
+        "M68.3 25L68.3 20.9"
+       ],
+       [
+        "dark",
+        "M68.3 25L71.7 22.7"
+       ],
+       [
+        "dark",
+        "M65.6 38.5L72.5 33.8"
+       ],
+       [
+        "dark",
+        "M72.5 33.8L75.2 28.7"
+       ],
+       [
+        "dark",
+        "M75.2 28.7L75.2 24.6"
+       ],
+       [
+        "dark",
+        "M75.2 28.7L78.6 26.4"
+       ],
+       [
+        "dark",
+        "M72.5 33.8L78.3 33.2"
+       ],
+       [
+        "dark",
+        "M78.3 33.2L81.7 30.9"
+       ],
+       [
+        "dark",
+        "M78.3 33.2L82.1 34.8"
+       ]
+      ],
+      "text": [
+       [
+        100,
+        66,
+        "branches"
+       ]
+      ],
+      "caption": "A tree drawn by repeating one rule: every branch splits in two shorter branches."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Break it, count it, draw the rule",
+     "need": "A cauliflower or broccoli (or a fern leaf, a branch of curry leaves or a neem twig), a pineapple, pine cone or sunflower head if you can find one, paper and pencil, and dots drawn on paper for a kolam.",
+     "steps": [
+      {
+       "t": "Break a floret off the cauliflower. Compare the shape of the floret to the whole head. Break a smaller piece from the floret. Count how many times you can do this before the pieces stop looking like the whole. Draw two of the pieces."
+      },
+      {
+       "t": "Look at a branching thing: a fern, a neem or curry-leaf twig, or the veins in a leaf. How many branches come off each stem? Draw the first two levels, then say the rule in one sentence."
+      },
+      {
+       "t": "If you have a pineapple, pine cone or sunflower head: choose one spiral and follow it, counting the rows going one way, then count the rows going the other way. Write both numbers. (If you have none, count the petals of three different flowers.)"
+      },
+      {
+       "t": "Write a rule for a small kolam on a 3 by 3 dot grid, as if you were instructing a robot: 'start here, go around this dot, then...'. Give it to someone else to follow. Did they draw what you meant?"
+      }
+     ],
+     "record": [
+      {
+       "k": "cauliflowerLevels",
+       "label": "How many times could you break the cauliflower and still see the same shape",
+       "unit": "times"
+      },
+      {
+       "k": "branchesPer",
+       "label": "Branches coming off each stem",
+       "unit": "branches"
+      },
+      {
+       "k": "spiralA",
+       "label": "Spirals one way (pineapple, cone or sunflower)",
+       "unit": "spirals"
+      },
+      {
+       "k": "spiralB",
+       "label": "Spirals the other way",
+       "unit": "spirals"
+      }
+     ]
+    },
+    {
+     "type": "predict",
+     "q": "Bees fill a flat comb with equal cells. Which cell shape needs the least wax for the same size of room, among shapes that fit together with no gaps?",
+     "options": [
+      "Triangles",
+      "Squares",
+      "Hexagons"
+     ],
+     "answer": 2,
+     "why": "Hexagons. Among all the ways to divide a flat surface into equal rooms, hexagons use the least wall. Each wall is shared by two rooms, with none wasted. Mathematicians suspected this for well over a thousand years, and Thomas Hales proved it in 1999. Squares and triangles fit with no gaps too, but need more wall for the same size of room."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "tree",
+      "branch": 2,
+      "depth": [
+       1,
+       6,
+       3
+      ],
+      "what": "Times each branch splits"
+     },
+     "do": "Slide the number of splits up and down and watch the count.",
+     "see": "Each time every branch splits in two, the number of twigs doubles: 2, 4, 8, 16, 32, 64. Small rules repeated make a large, complicated shape. Real trees do not split in exactly two every time, but this is a good way to see how a tree with thousands of leaves can come from a few simple steps."
+    },
+    {
+     "type": "know",
+     "title": "Fractals, spirals and honeycombs",
+     "text": "A fractal is a shape in which each small part looks like the whole. Ferns, cauliflower, river networks, lungs and trees are close to this. Benoit Mandelbrot named the idea, in 1975, from a Latin word for broken. A coastline looks rough at every size, however closely you look, which is why measuring one (session 5) has no single answer.\n\nMany plants set their leaves, seeds or petals in spirals. Often the numbers of spirals in the two directions are neighbours in the sequence 1, 1, 2, 3, 5, 8, 13, 21, and so on, where each is the sum of the two before. This happens in many pineapples, pine cones and sunflowers, but not in all: real plants show the pattern, but with exceptions. The nautilus shell and a snail's shell are spirals too, but not usually exactly this one.\n\nThe kolam is a pattern with rules, too. In the pulli kolam the dots (pulli) come first and the lines are drawn around them. In the sikku, or knot, kolam, one unbroken line winds around the dots and joins up. Others, like the lusona of the Chokwe people of Angola, are drawn in sand around dots, with the same idea of a path around a grid of points.",
+     "unit": "sci.patterns-symmetry.fractals-and-spirals"
+    },
+    {
+     "type": "math",
+     "title": "Doubling, and the numbers 1, 1, 2, 3, 5, 8…",
+     "text": "If a branch splits in 2 each time, the number of twigs after d splits is 2 × 2 × ... (d times). The Fibonacci numbers start 1, 1 and each next one is the two before added together. If you divide each number by the one before it, the answers settle near 1.618.",
+     "worked": [
+      {
+       "t": "After 3 splits the number of twigs:",
+       "eq": "2 × 2 × 2 = 8"
+      },
+      {
+       "t": "The next Fibonacci numbers after 1, 1:",
+       "eq": "1 + 1 = 2, then 1 + 2 = 3, then 2 + 3 = 5, then 3 + 5 = 8, then 5 + 8 = 13"
+      },
+      {
+       "t": "Dividing a number by the one before:",
+       "eq": "8 ÷ 5 = 1.6, 13 ÷ 8 = 1.625, 21 ÷ 13 = 1.615"
+      },
+      {
+       "t": "A beat pattern: fill 4 beats with long (2) and short (1) sounds. The ways are SSSS, SSL, SLS, LSS, LL:",
+       "eq": "5 ways, a Fibonacci number"
+      }
+     ],
+     "ask": [
+      {
+       "q": "How many twigs after 6 splits, and after 10?",
+       "a": "64 and 1024",
+       "hint": "Keep doubling."
+      },
+      {
+       "q": "What are the next two Fibonacci numbers after 13?",
+       "a": "21 and 34",
+       "hint": "8 + 13, then 13 + 21."
+      },
+      {
+       "q": "In how many ways can you fill 5 beats with long (2) and short (1) sounds?",
+       "a": "8",
+       "hint": "Make a list: 5 shorts; one long and 3 shorts in 4 places; two longs and a short in 3 places."
+      }
+     ],
+     "unit": "math.patterns.number-patterns"
+    },
+    {
+     "type": "people",
+     "who": "Gift Siromoney and Rani Siromoney, and the kolam makers",
+     "when": "Gift Siromoney 1932 to 1988; their work was in the 1970s and 1980s",
+     "where": "Madras Christian College, Chennai",
+     "text": "Gift Siromoney, a mathematician, statistician and computer scientist, worked at Madras Christian College in Chennai, with his wife Rani Siromoney and colleagues. They studied the kolam as a mathematical object. They showed that many kolam patterns can be written as a short set of rules, a kind of computer language for pictures (called array grammars), so that a computer can build them, which was a new idea in the 1970s. They understood that the women who draw kolam each morning are already using the rules and have memorised hundreds of patterns.",
+     "credit": "The kolam rules were developed by countless Tamil women over centuries and passed on from mother to daughter without being written. The Siromoneys' work gave these rules a name in computer science, but the knowledge itself belongs to the kolam makers."
+    },
+    {
+     "type": "history",
+     "title": "Counting rhythms in India, long before Fibonacci",
+     "text": "Leonardo of Pisa, called Fibonacci, wrote about the number pattern 1, 1, 2, 3, 5, 8 in his book Liber Abaci in 1202, in a puzzle about rabbits. But Indian scholars of poetry had found the same numbers earlier, while counting the ways to arrange long and short sounds in a line. Pingala, in his work on metres (usually dated about 200 BCE or a little later) started the study. Virahanka (about 700 CE) and later Hemachandra (1089 to 1172) wrote clearly about the numbers. Poets and drummers needed to count patterns, and the numbers turned up. Fibonacci's book also helped bring our number system, which came from India through the Arab world, to Europe.",
+     "when": "about 200 BCE to 1202 CE"
+    },
+    {
+     "type": "open",
+     "q": "Why do bees make hexagons?",
+     "views": [
+      {
+       "who": "Mathematicians (Thomas Hales, 1999)",
+       "view": "A hexagon grid is the best way to divide a flat surface into equal rooms with the least wall. Whether the bees 'know' this, the maths shows why it works."
+      },
+      {
+       "who": "Charles Darwin (1859)",
+       "view": "Bees that saved wax had more energy for food, so natural selection could have shaped their building skills over a long time."
+      },
+      {
+       "who": "Some physicists, who studied wax in warm conditions",
+       "view": "They suggest the bees first build round cells, and then the warm wax flows and settles into hexagons by itself, as soap bubbles pack together. Other scientists think the bees build the six sides directly. This is still being studied."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your cauliflower pieces and your branching rule in one sentence. Write your spiral counts or petal counts. Write your kolam rule and draw what your helper made from it.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "design",
+   "n": 12,
+   "title": "Design a pattern or a model house, and say how the shapes work",
+   "question": "Can I use everything I have learned about shapes to design something real?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Every building you have seen began as a drawing. The builder had to decide the size of each room, how to make the roof strong, where the light comes in, and how the floor would be covered. Every pattern on a floor, a sari border or a doorstep began as a few rules. You now have the tools for all of it: angles (session 2), triangles (3), circles (4), area (5), square corners (6), symmetry (7), tiling (8), volume (9) and scale (10). Today you design something and build it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 72,
+      "items": [
+       [
+        "fill",
+        "M30 34L90 34L90 66L30 66Z"
+       ],
+       [
+        "red",
+        "M22 36L60 10L98 36Z"
+       ],
+       [
+        "thin",
+        "M60 10L60 34"
+       ],
+       [
+        "fill",
+        "M52 48L68 48L68 66L52 66Z"
+       ],
+       [
+        "fold",
+        "M38 42L46 42L46 52L38 52Z"
+       ],
+       [
+        "fold",
+        "M74 42L82 42L82 52L74 52Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        6,
+        "roof triangle"
+       ],
+       [
+        60,
+        70,
+        "door"
+       ]
+      ],
+      "caption": "A simple house: a rectangle for the walls, a triangle for the roof, a door and two small windows."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Build your design",
+     "need": "Squared paper, a ruler, pencil, card (a cereal box), child scissors with a grown-up, tape, colours, and a measuring tape. Choose A (a model house) or B (a pattern).",
+     "steps": [
+      {
+       "t": "A. Model house. On squared paper make a floor plan to scale: let one square be 50 cm in real life. Draw a house with at least two rooms. Mark the doors and a window. Label each room's size in metres."
+      },
+      {
+       "t": "A. Work out the real floor area of each room, and the whole house, in square metres. Then work out the number of floor tiles you would need (a tile of 50 cm by 50 cm covers a quarter of a square metre)."
+      },
+      {
+       "t": "A. Build the model from card: walls, a floor, and a roof with a triangle at each end, strong because it is a triangle. Make a jali window by drawing a pattern of holes, and ask a grown-up to cut the holes. Check each corner is square, using your 3-4-5 rope or a book."
+      },
+      {
+       "t": "B. Pattern. On squared paper or dots, design a pattern with at least one mirror line or turn, or a tile that repeats with no gaps. Colour it. Mark the mirror lines and write the turn."
+      },
+      {
+       "t": "Either way, write 6 to 8 sentences: which shapes you used, and what each one is doing (strength, fit, looks, light, size)."
+      }
+     ],
+     "record": [
+      {
+       "k": "planLength",
+       "label": "Real length of your house (A)",
+       "unit": "m"
+      },
+      {
+       "k": "planWidth",
+       "label": "Real width of your house (A)",
+       "unit": "m"
+      },
+      {
+       "k": "floorArea",
+       "label": "Real floor area (A)",
+       "unit": "m²"
+      },
+      {
+       "k": "whichShape",
+       "label": "The shape that is doing the hardest job in your design",
+       "unit": ""
+      }
+     ],
+     "safety": "A grown-up does the cutting of card holes and any glue. Keep the model away from lamps or flames."
+    },
+    {
+     "type": "predict",
+     "q": "Your plan is drawn at a scale of one square to 50 cm. A wall is 8 squares long on the plan. How long is the real wall?",
+     "options": [
+      "40 cm",
+      "4 metres",
+      "8 metres"
+     ],
+     "answer": 1,
+     "why": "4 metres. Each square is 50 cm, so 8 squares is 8 × 50 = 400 cm, which is 4 metres. A scale drawing is a similar shape with all the lengths multiplied by the same number (session 10). The area, though, grows by the scale squared: if each square is 50 cm by 50 cm, each square on the plan is a quarter of a square metre in real life."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "paint",
+      "size": [
+       12,
+       8
+      ],
+      "brushes": [
+       [
+        "Room",
+        "cdf"
+       ],
+       [
+        "Garden",
+        "cdgoal"
+       ]
+      ],
+      "mirror": false,
+      "cell": 0.25,
+      "unit": "m²"
+     },
+     "do": "Tap squares to paint a floor plan: one brush for rooms and one for a garden. Each square is half a metre each way.",
+     "see": "The words under the picture give the area of rooms and garden in square metres. Try making the rooms square, and then long and thin. Which has the shorter wall for the same area (session 5)?"
+    },
+    {
+     "type": "know",
+     "title": "Shapes at work in a building",
+     "text": "Builders use every idea you have studied. Triangles in the roof frame stop it from leaning. A square corner, made by the 3-4-5 rope, keeps walls true. Equal tiles, such as squares or hexagons, cover a floor without gaps and waste little. Mirror symmetry makes a front look calm, and a jali, a screen of holes, lets air and light in while keeping the sun and the street out. The volume of a room decides how much air it holds: a high ceiling gives warm air room to rise.\n\nOld Indian building books use units taken from the body: an angula, about a finger's width, and a hasta, the length of a forearm. A design was made from a basic unit, and every part of a building was a multiple of it, so that the parts fit together. Today we use metres, and the same idea of using a basic unit is still used by builders.\n\nA good design is not only about shapes. It is about what the people who will use the space need: light, air, shade, safety, cost and local materials. Shape serves them.",
+     "unit": "sci.making-things.houses-and-shelter"
+    },
+    {
+     "type": "math",
+     "title": "Plans, tiles and air",
+     "text": "A scale drawing lets you work out real sizes. Multiply lengths by the scale. Area is length times width in real metres. To find the number of tiles, divide the floor area by the area of one tile, and add a few extra for breakage.",
+     "worked": [
+      {
+       "t": "A room is 8 squares by 6 squares on a plan, each square 50 cm. Real size:",
+       "eq": "4 m by 3 m"
+      },
+      {
+       "t": "Floor area:",
+       "eq": "4 × 3 = 12 m²"
+      },
+      {
+       "t": "Tiles 50 cm by 50 cm (0.25 m² each):",
+       "eq": "12 ÷ 0.25 = 48 tiles"
+      },
+      {
+       "t": "Air in the room with a ceiling of 3 m:",
+       "eq": "4 × 3 × 3 = 36 m³, which is 36 000 litres"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Use your own plan. What is the real size of your biggest room and its area?",
+       "a": "Your plan length × 0.5 m and width × 0.5 m, then multiply. For example, 6 × 0.5 = 3 m and 4 × 0.5 = 2 m gives 6 m².",
+       "hint": "Count the squares along each side."
+      },
+      {
+       "q": "How many tiles of 30 cm by 30 cm (0.09 m²) cover 12 m²?",
+       "a": "134 tiles (133.3 rounded up)",
+       "hint": "12 ÷ 0.09, round up."
+      },
+      {
+       "q": "A triangle roof end has a base of 6 m and a height of 2 m. How much wall does it fill?",
+       "a": "6 m²",
+       "hint": "6 × 2 ÷ 2."
+      }
+     ],
+     "unit": "sci.making-things.design-and-build"
+    },
+    {
+     "type": "people",
+     "who": "Zaha Hadid and Laurie Baker",
+     "when": "Hadid 1950 to 2016; Baker 1917 to 2007",
+     "where": "Baghdad and London; England and Kerala",
+     "text": "Zaha Hadid grew up in Baghdad. She studied mathematics at the American University of Beirut before architecture, and went on to design buildings in flowing, curved shapes in many countries. In 2004 she became the first woman to win the Pritzker Prize, the highest honour in architecture. Laurie Baker came to India from England in 1945, and later made his home in Kerala. He designed many low-cost homes and other buildings with bricks made nearby, curved walls, and walls with brick jali to let air through. His methods, such as the rat-trap bond that uses fewer bricks, kept homes cooler and cheaper.",
+     "credit": "Early in her career many of Hadid's designs were called impossible to build, and later they were built. Baker learned a great deal from local masons and builders, and the skill of those unnamed builders is part of what he is remembered for."
+    },
+    {
+     "type": "history",
+     "title": "From finger-widths to metres",
+     "text": "Before the metre, people used measures from the body: the finger width (angula), the forearm (hasta) and the foot. At Lothal and other Indus cities, small scales made of shell and ivory have been found with careful markings, and we know the Harappans used regular units. The metre was defined in France in the 1790s. In India, the metric system was brought in by law in the late 1950s, replacing seers, maunds, gaz and many older measures that differed from place to place. A shared unit lets a plan drawn by one person be built by another far away.",
+     "when": "thousands of years to the 1950s"
+    },
+    {
+     "type": "open",
+     "q": "What makes a good home: new shapes or old ones?",
+     "views": [
+      {
+       "who": "Laurie Baker and architects who follow him",
+       "view": "Use local materials, light and shade, and the ideas of local builders. A home should fit its place and its people, and cost little."
+      },
+      {
+       "who": "Zaha Hadid and architects who work with computers",
+       "view": "New tools let us make shapes that were not possible before, and surprising buildings can lift people's spirits."
+      },
+      {
+       "who": "Families who live in the buildings",
+       "view": "They want different things: space, safety, money, memory. There is no single best answer, and a designer who listens first often does best."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick in or draw your design, with the plan to scale. Write 6 to 8 sentences on how the shapes work in it: strength, fit, looks, light, size. Say what you would change next time.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Geometry Book",
+  "closing": "By the end your child has a book in their own hand: a shape hunt with tallies, a paper protractor and angle measures, straw frames and a paper bridge tested to failure, a table of pi from three round things, the 24-metre fence and its areas, a 12-knot rope that makes a square corner, a cut-out and a kolam with their mirror lines, a tiling of their own, a cube from a net with the volume of a stone, a tree height from shadows, branching and spiral counts with a kolam written as rules, and a pattern or model house to scale with a few sentences on how its shapes work. They also keep a list of questions that are not settled, from whether shapes are found or invented to how many dimensions there are."
+ }
+}

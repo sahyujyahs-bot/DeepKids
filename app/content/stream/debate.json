@@ -1,0 +1,2658 @@
+[
+ {
+  "id": "bothsides",
+  "name": "Two cards: argue the other side first",
+  "level": 1,
+  "idea": "To understand a question, say the other side's best reason first, as well as the other side would say it. Then your own reason sounds clearer and fairer, and you may find that your mind has moved a little.",
+  "need": "four pieces of thick paper or cereal-box card about 10 cm by 7 cm, a pen, a coin, a timer on a clock or phone, one clip or pebble, a pencil for a number line, a friend or a grown-up to play with, a notebook",
+  "about": "You will play a short game with two cards. For each question, one card holds one side and one card holds the other. The coin decides which side you argue first, and you say the other side's best reason before you say your own. It takes 20 minutes to set up and about 10 minutes for each round, and you can play on three different days. The easy way is one reason on each card, with a grown-up writing the words you say. The harder way is two reasons and an example on each card, and a third card that says what would change your mind. Nobody mocks anybody in this game, and anyone can say 'pass' and stop at any time.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 18h64v40h-64Z"
+    ],
+    [
+     "paper",
+     "M116 18h64v40h-64Z"
+    ],
+    [
+     "cut",
+     "M88 38L112 38M109.0 36.4L112 38L109.0 39.6"
+    ],
+    [
+     "cut",
+     "M112 46L88 46M91.0 47.6L88 46L91.0 44.4"
+    ],
+    [
+     "thin",
+     "M20 66L180 66"
+    ],
+    [
+     "fill",
+     "M97 66a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ]
+   ],
+   "text": [
+    [
+     52,
+     40,
+     "idli"
+    ],
+    [
+     148,
+     40,
+     "dosa"
+    ],
+    [
+     100,
+     78,
+     "say their side first"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose a question that has two good answers. Pick one that is about your own day and that nobody could be hurt by. Here are four to start with: Is idli or dosa better for breakfast? Is rain or sunshine better for a holiday? Should a family have a dog or a cat? Is a walk or a film better for Sunday evening? Write your question at the top of a page of your notebook, so that both players can see it. Under it, draw a line with one answer at each end, such as 'idli' and 'dosa'. Each player puts a pencil dot on the line where their mind is before the game starts. Do not choose a question about who is right and who is wrong in a quarrel at home, and do not choose one that is about a religion or a political party. Those need a different kind of care.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Is idli or dosa better for breakfast?",
+      "Is rain or sunshine better for a holiday?",
+      "A dog or a cat for our family?",
+      "A walk or a film on Sunday evening?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make four cards. Write 'This side' on one card and 'The other side' on the second. Write 'Pass' on the third card, and 'Good point' on the fourth. The Pass card is the most important card of the four. Any player can put it on the table at any time, for any reason, and the round stops at once with no questions asked. If a question turns out to hurt someone, or if you simply do not want to play any more, the Pass card is how you say so, and it is always fine.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 14h40v28h-40Z"
+      ],
+      [
+       "paper",
+       "M56 14h40v28h-40Z"
+      ],
+      [
+       "paper",
+       "M104 14h40v28h-40Z"
+      ],
+      [
+       "paper",
+       "M150 14h40v28h-40Z"
+      ],
+      [
+       "fill",
+       "M122 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "thin",
+       "M10 52L190 52"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       32,
+       "this side"
+      ],
+      [
+       76,
+       32,
+       "the other side"
+      ],
+      [
+       124,
+       32,
+       "PASS"
+      ],
+      [
+       170,
+       32,
+       "good point"
+      ],
+      [
+       100,
+       70,
+       "four cards: one is always allowed"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Toss the coin to see which side you must argue first. Say 'heads is idli and tails is dosa' before you toss. Whatever the coin says, that is your side, even if it is not the one you like. The coin matters because it stops each player from always taking the side they already like, and it makes sure that both of you practise the side you did not choose. If you are playing with a grown-up, the grown-up tosses and takes the other side.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M84 34a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ],
+      [
+       "fill",
+       "M98 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "cut",
+       "M60 34L82 34M79.0 32.4L82 34L79.0 35.6"
+      ],
+      [
+       "cut",
+       "M140 34L118 34M121.0 35.6L118 34L121.0 32.4"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       28,
+       "heads"
+      ],
+      [
+       160,
+       28,
+       "tails"
+      ],
+      [
+       40,
+       44,
+       "idli"
+      ],
+      [
+       160,
+       44,
+       "dosa"
+      ],
+      [
+       100,
+       70,
+       "the coin picks the side"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the other side's best reason before you write your own. Take the 'Other side' card. Think about a friend who likes the other answer, and ask: what would she say if she wanted to win? Write one reason, as she would say it, and write it as one full sentence. For example: 'Dosa is crisp and can be filled with potato.' It must be a reason that a real person would give. It must not be a silly reason that is easy to knock down, because then you have only played with half of the game. Then write your own reason on the 'This side' card.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 12h70v44h-70Z"
+      ],
+      [
+       "thin",
+       "M28 24L82 24"
+      ],
+      [
+       "thin",
+       "M28 32L82 32"
+      ],
+      [
+       "thin",
+       "M28 40L70 40"
+      ],
+      [
+       "soft",
+       "M110 12h70v44h-70Z"
+      ],
+      [
+       "thin",
+       "M118 24L172 24"
+      ],
+      [
+       "thin",
+       "M118 32L172 32"
+      ],
+      [
+       "cut",
+       "M104 34L94 34M97.0 35.6L94 34L97.0 32.4"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       68,
+       "write this first"
+      ],
+      [
+       145,
+       68,
+       "then your own"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Set the timer for 30 seconds and say the other side first, out loud. Hold up the 'Other side' card and say: 'A friend who likes dosa would say this: dosa is crisp and can be filled with potato.' Say it kindly, in your own voice, and do not make a funny voice. Then hold up your own card and say your reason. Your partner now does the same, with the sides the other way round. You say the other side first because you can only answer a side that you have understood. If you cannot say it, you have found out something useful: you do not know yet why anyone likes it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 16h60v34h-60Z"
+      ],
+      [
+       "paper",
+       "M126 16h60v34h-60Z"
+      ],
+      [
+       "cut",
+       "M78 26L122 26M119.0 24.4L122 26L119.0 27.6"
+      ],
+      [
+       "cut",
+       "M122 40L78 40M81.0 41.6L78 40L81.0 38.4"
+      ],
+      [
+       "thin",
+       "M91 62a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "thin",
+       "M100 62L100 56"
+      ]
+     ],
+     "text": [
+      [
+       44,
+       36,
+       "their side"
+      ],
+      [
+       156,
+       36,
+       "my side"
+      ],
+      [
+       100,
+       78,
+       "30 seconds each"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Pick up the 'Good point' card and say one thing the other side said that you liked. Start with the words: 'One good point was...'. It does not mean that you give up your side. It means that you listened. Then put a clip on the line you drew at the start, where your mind is now. Look at your pencil dot from the start. Did your mind move at all? It does not matter if it did not move, or if it moved a long way. The line only shows you where you are.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M24 34L176 34"
+      ],
+      [
+       "fill",
+       "M21 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M173 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "paper",
+       "M92 24h10v20h-10Z"
+      ],
+      [
+       "cut",
+       "M62 60L88 46M84.6 46.0L88 46L86.1 48.8"
+      ]
+     ],
+     "text": [
+      [
+       24,
+       22,
+       "idli"
+      ],
+      [
+       176,
+       22,
+       "dosa"
+      ],
+      [
+       62,
+       72,
+       "clip: where my mind is now"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Swap sides with a new question and play again. Easy way: you are done after this round, and a grown-up writes down for you the reason you said. Harder way: add a second reason and an example to each card, for instance 'My grandmother makes it on Sundays'. Then make a fifth card that says 'What would change my mind?' and write one honest answer: for example, 'If dosa were much cheaper, I would think again'. If you cannot think of any answer, that is worth noticing too: it may mean you are not really listening yet.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Easy: one reason on each card",
+      "Harder: two reasons and an example",
+      "Harder: a card, 'What would change my mind?'",
+      "Always: Pass is always allowed"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why we pick a side so fast",
+    "unit": "sci.me-and-others.human-nature",
+    "text": "People pick sides very quickly, and often before they have thought about why. In the 1970s a social psychologist called Henri Tajfel and his colleagues sorted schoolboys of 14 and 15 into two groups. They told the boys it was because of which painter they liked, but the groups were really made by chance. Even so, the boys gave more points and money to their own group. Some researchers say this shows that a group can start from almost nothing. Others point out that the test was in a laboratory with strangers, and that real life has far more going on. Both are fair points.\n\nWhy do arguments feel like a fight between two teams? Two researchers, Hugo Mercier and Dan Sperber, argued in 2011 that human reasoning may have grown up mostly as a tool for giving reasons to other people and for checking theirs. If they are right, people are better at spotting a hole in someone else's reasoning than in their own. Not every researcher agrees with them, and the question is still open. In the game, arguing the other side first gives your mind a chance to find the holes in your own side too."
+   },
+   {
+    "kind": "maths",
+    "t": "A line that measures a mind",
+    "unit": "math.data.sorting-and-tallies",
+    "text": "The clip on the line is a tally in disguise. Sorting people by where their clip sits, and counting each group, is a way of turning an opinion into numbers. Try it with the whole family. Before the round, each person votes for idli or dosa. After the round, each person votes again. A change in votes shows how many minds moved.",
+    "worked": [
+     {
+      "t": "Before the round, 5 people chose idli and 3 chose dosa. Altogether",
+      "eq": "5 + 3 = 8 people"
+     },
+     {
+      "t": "After the round, 4 chose idli and 4 chose dosa. The people altogether",
+      "eq": "4 + 4 = 8 people"
+     },
+     {
+      "t": "Idli lost this many votes, and dosa gained the same number",
+      "eq": "5 − 4 = 1 and 4 − 3 = 1"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Before the round, 6 people chose a walk and 2 chose a film. After it, 5 chose a walk. How many chose a film, and how many people changed their minds?",
+      "a": "3 chose a film. One person changed their mind. The total stays at 8 (5 + 3 = 8), so the 1 vote that a walk lost is the 1 vote that the film gained.",
+      "hint": "The total number of people does not change."
+     },
+     {
+      "q": "Is it a problem if nobody's vote changes?",
+      "a": "No. The clip may have moved a little without moving across the middle, and a vote only shows that the answer did not change. People can understand the other side better and still keep their own view.",
+      "hint": "Think about the difference between a vote and the clip."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Say the other side first: an old habit in India",
+    "when": "in written Indian philosophy for well over 1,000 years",
+    "text": "In many Sanskrit books of argument, the writer begins by stating the view they are going to argue against. This opposing view is called the purvapaksha. The writer must state it so well that a follower of that view would agree with the way it was put. Only then does the writer reply. It would be useless to knock down a weak copy of someone's idea, because the person who holds the real idea would not be moved at all.\n\nThe old Nyaya book called the Nyaya Sutra, which scholars place about 2,000 years ago or earlier, divides arguments into three kinds. Vada is an honest talk where both sides want to find out what is true. Jalpa is a talk where each side wants to win, and uses whatever fair tools it has. Vitanda is a talk where one side only attacks and puts forward no view of its own. Scholars still discuss how to understand these three, and the dates of the book are not agreed. This game is built for vada."
+   },
+   {
+    "kind": "people",
+    "who": "Gargi Vachaknavi",
+    "t": "The woman who kept asking one more question",
+    "when": "perhaps 2,600 years ago or more; scholars differ",
+    "text": "In the Brihadaranyaka Upanishad, one of the oldest books of Indian thought, a king called Janaka holds a great gathering of teachers to find out who knows most. One of the speakers is a woman named Gargi. She asks the teacher Yajnavalkya a chain of questions. Each answer names the thing that holds up the one before it, and she asks what holds up that. Then she asks what holds up that. At last Yajnavalkya warns her not to ask too much. She stops for the moment.\n\nIn a later turn, she stands again and asks two more hard questions. When she has finished, she tells the whole assembly that none of them will beat him in this argument. She does this after testing him as far as she could. This is the kind of listening and asking that the game is practice for: she took the question seriously and gave her fair judgement at the end. The date is uncertain, and some of the details come from how the book is read and told.",
+    "credit": "Gargi Vachaknavi, in Brihadaranyaka Upanishad 3.6 and 3.8. Her father's name is given in tradition as Vachaknu, which is why she is called Vachaknavi."
+   }
+  ],
+  "try_next": "Play with a new question each day for three days. Then try one that is harder: a question where you really do have a view, for example 'Should we have a pet?' See whether you can say the other side so well that your partner says, 'Yes, that is exactly it.'",
+  "after": "You can now say the other side's best reason before your own, and you know what the Pass card is for. Here is a question to ask at home. Think of an argument you had this week. Could you say the other person's side so well that they would agree with it?",
+  "topics": [
+   "sci.me-and-others",
+   "sci.senses"
+  ],
+  "words": [
+   "points of view",
+   "why people",
+   "perception"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the cards and play once",
+    "text": "Cut four cards, write the question, toss the coin and play one round. Say the other side first."
+   },
+   {
+    "day": 2,
+    "t": "A new question",
+    "text": "Choose a different question from the list. This time ask someone else in the family to play, and put the clip on the line before and after."
+   },
+   {
+    "day": 3,
+    "t": "Count the minds",
+    "text": "Ask the whole family to vote before and after a round. Write down how many votes changed, and share what each person found out."
+   }
+  ]
+ },
+ {
+  "id": "sayback",
+  "name": "Say back what you heard",
+  "level": 2,
+  "idea": "Listening is a skill that can be seen. When a listener can say back what was said, and the speaker agrees, the two of them are ready to talk about it. A feelings-and-facts thermometer helps people tell what can be checked from what is felt.",
+  "need": "a smooth stone, a rolled-up sock or a small ball as the listening token, a strip of paper 6 cm by 30 cm, a pen, a ruler, two small clips or pegs, 12 small paper cards, a timer on a clock or phone, two or three other people",
+  "about": "You will make a listening circle, where the person who holds a token speaks and everybody else listens, and a thermometer that shows how big a feeling is and what facts sit beside it. It takes 30 minutes to make and 10 minutes for each circle. The easy way is the circle with one rule: before you answer, you say back what you heard. The harder way is to add the thermometer and use it on a small quarrel, with a sentence that has a fact, a feeling and a need in it. Anyone can say 'pause' at any time, and the circle stops for five minutes.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M74 34a26 26 0 1 0 52 0a26 26 0 1 0 -52 0"
+    ],
+    [
+     "fill",
+     "M95 34a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ],
+    [
+     "fill",
+     "M127 43a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M83 54a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M65 25a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M109 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "cut",
+     "M70 34L62 34M65.0 35.6L62 34L65.0 32.4"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     78,
+     "hold the stone, then say it back"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Sit in a circle and choose a token. Take a smooth stone, a rolled-up sock or a small ball. The rule is that only the person holding the token speaks. Everybody else listens with their hands free and their eyes on the speaker. A stone is good because it is heavy enough to feel. Hold it in the palm of your hand while you talk, and pass it on when you have finished. It will feel slow at first, and that is how it is meant to feel.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M76 32a24 24 0 1 0 48 0a24 24 0 1 0 -48 0"
+      ],
+      [
+       "fill",
+       "M96 32a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M96.5 10a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "fill",
+       "M96.5 54a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "fill",
+       "M72.5 32a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ],
+      [
+       "fill",
+       "M120.5 32a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "one token, one speaker"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The first speaker talks for 30 seconds about something small and happy: the best part of their day, or a thing they like to eat. Start the timer. Everyone else keeps quiet, even if they want to add something. When the timer stops, the speaker passes the token to the person on their left. If the speaker finishes early, that is fine. Nobody has to fill the time. Practise on small things first, because the habit of listening is easier to learn when nothing is at stake.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M34 34a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ],
+      [
+       "thin",
+       "M50 34L50 24"
+      ],
+      [
+       "thin",
+       "M50 34L58 38"
+      ],
+      [
+       "cut",
+       "M78 34L120 34M117.0 32.4L120 34L117.0 35.6"
+      ],
+      [
+       "paper",
+       "M126 18h50v32h-50Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       62,
+       "30 seconds"
+      ],
+      [
+       150,
+       38,
+       "listen"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The person who has the token now says back what they heard. They say: 'What I heard you say is...' and then say it in their own words, as close as they can. They do not add their own view, they do not argue and they do not say 'but'. Then they ask: 'Did I get it right?' The first speaker says 'yes', or 'nearly, and I also said...'. If the answer is 'nearly', the listener says it back again. Only when the speaker says 'yes' can the listener start to talk about their own day. It is a game of getting it right, so a second try is not a failure.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 14h60v26h-60Z"
+      ],
+      [
+       "paper",
+       "M126 38h60v26h-60Z"
+      ],
+      [
+       "cut",
+       "M78 26L120 26M117.0 24.4L120 26L117.0 27.6"
+      ],
+      [
+       "cut",
+       "M122 52L80 52M83.0 53.6L80 52L83.0 50.4"
+      ]
+     ],
+     "text": [
+      [
+       44,
+       30,
+       "I said it"
+      ],
+      [
+       156,
+       54,
+       "I heard..."
+      ],
+      [
+       100,
+       76,
+       "say back, then check"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the feelings-and-facts thermometer. Take the paper strip and stand it on its short end. Draw a bulb at the bottom, and a tube above it. Mark five lines up the tube, and write 1 by the lowest and 5 by the highest. A clip on the strip shows how big a feeling is: 1 is a small feeling, 3 is a medium feeling and 5 is a feeling so big that it is hard to think. On the other side of the strip, write 'Fact' at the top and 'Feeling' at the bottom, so you can use it both ways.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M88 6h24v52h-24Z"
+      ],
+      [
+       "paper",
+       "M91 64a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "thin",
+       "M88 14L112 14"
+      ],
+      [
+       "thin",
+       "M88 24L112 24"
+      ],
+      [
+       "thin",
+       "M88 34L112 34"
+      ],
+      [
+       "thin",
+       "M88 44L112 44"
+      ],
+      [
+       "fill",
+       "M95 36h10v22h-10Z"
+      ],
+      [
+       "paper",
+       "M116 22h14v8h-14Z"
+      ]
+     ],
+     "text": [
+      [
+       76,
+       16,
+       "5"
+      ],
+      [
+       76,
+       26,
+       "4"
+      ],
+      [
+       76,
+       36,
+       "3"
+      ],
+      [
+       76,
+       46,
+       "2"
+      ],
+      [
+       76,
+       56,
+       "1"
+      ],
+      [
+       146,
+       28,
+       "clip"
+      ],
+      [
+       100,
+       78,
+       "how big is the feeling"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Sort twelve sentences into facts and feelings. Write each sentence on its own card. A fact is something that anyone could check, by counting, measuring or looking. A feeling is something that only the person who feels it can say, and it is real and it is not up for argument. For example, 'The dosa was on the plate for 20 minutes' is a fact. 'I felt hurt' is a feeling. 'You always do that' is neither: it is a guess about someone else, and a word like 'always' is usually not a fact. Make three piles: fact, feeling, and neither. Check each pile with a partner.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Fact: \"The bus came at 4:10.\"",
+      "Feeling: \"I felt left out.\"",
+      "Neither: \"You never listen.\"",
+      "Fact: \"We played for 15 minutes.\""
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Put a fact, a feeling and a need into one sentence. The frame is: 'When ___ (the fact), I felt ___ (the feeling), and I need ___.' For example: 'When the game started without me, I felt sad, and I need a turn next time.' Say it aloud to your partner. Then your partner says it back, and asks if they got it right. A feeling spoken with a fact is much easier to hear than a feeling thrown as a name. 'You are mean' gives the listener nothing to do. 'I need a turn next time' gives them something to do.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 10h52v26h-52Z"
+      ],
+      [
+       "paper",
+       "M74 10h52v26h-52Z"
+      ],
+      [
+       "paper",
+       "M138 10h52v26h-52Z"
+      ],
+      [
+       "cut",
+       "M64 23L72 23M69.0 21.4L72 23L69.0 24.6"
+      ],
+      [
+       "cut",
+       "M128 23L136 23M133.0 21.4L136 23L133.0 24.6"
+      ]
+     ],
+     "text": [
+      [
+       36,
+       26,
+       "fact"
+      ],
+      [
+       100,
+       26,
+       "feeling"
+      ],
+      [
+       164,
+       26,
+       "need"
+      ],
+      [
+       100,
+       60,
+       "When ___, I felt ___,"
+      ],
+      [
+       100,
+       72,
+       "and I need ___."
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Use the circle and the thermometer on a real small quarrel. Choose a small one, such as whose turn it is on a game or who sits by the window. The first speaker clips the thermometer to say how big the feeling is, then says their fact, feeling and need sentence. The listener says it back and asks: 'Did I get it right?' Only then does the listener clip their own thermometer and speak. If the clip goes to 5 for anyone, put down the token and take the pause: sit apart, drink some water and breathe for five minutes, then come back.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 6h18v46h-18Z"
+      ],
+      [
+       "fill",
+       "M34 34h10v18h-10Z"
+      ],
+      [
+       "paper",
+       "M152 6h18v46h-18Z"
+      ],
+      [
+       "fill",
+       "M156 20h10v32h-10Z"
+      ],
+      [
+       "cut",
+       "M60 30L90 30M87.0 28.4L90 30L87.0 31.6"
+      ],
+      [
+       "cut",
+       "M140 30L110 30M113.0 31.6L110 30L113.0 28.4"
+      ]
+     ],
+     "text": [
+      [
+       39,
+       64,
+       "A: 2"
+      ],
+      [
+       161,
+       64,
+       "B: 4"
+      ],
+      [
+       100,
+       46,
+       "say back"
+      ],
+      [
+       100,
+       78,
+       "each person has a thermometer"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Know when to stop. Make a card that says 'Pause' and keep it near the token. Anyone can put it down at any time, and the circle stops for five minutes. If something said in the circle hurts a person, or if the topic is about something that is not safe or fair for a child to sort out alone, stop the circle and tell a grown-up whom you trust. A circle is for small quarrels. If someone is being hurt, or is afraid of someone, they need a grown-up's help and not a game.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 10h60v38h-60Z"
+      ],
+      [
+       "fill",
+       "M88 20h6v18h-6Z"
+      ],
+      [
+       "fill",
+       "M106 20h6v18h-6Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       66,
+       "pause: five minutes, always allowed"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why we hear a little wrong",
+    "unit": "sci.mind.thinking-and-memory",
+    "text": "Remembering is not like playing back a recording. Each time a person remembers something, the brain builds the memory again, and small things can drop out or be put in. The same is true when you hear someone speak. You hear their words through what you already think they mean. That is why 'what I heard you say' is such a useful sentence. It shows the speaker the difference between what they said and what the listener took in, before the difference grows into a quarrel.\n\nPeople can also only hold a few things in mind at once. Studies by Nelson Cowan, published in 2001, suggest that most people can keep about four pieces of new information in mind at the same time, and an earlier estimate by George Miller in 1956 was about seven. Researchers still argue about the exact number. It means that a speaker who gives ten points in a row cannot expect a listener to say them all back, and that is why the circle starts with 30 seconds."
+   },
+   {
+    "kind": "science",
+    "t": "What a feeling does in the body",
+    "unit": "sci.health.feelings-and-wellbeing",
+    "text": "A strong feeling is something that happens in the whole body. When someone is angry or scared, the heart beats faster, the breath gets shorter, and the muscles tighten. These changes are quick, and they are not a choice. This is why a thermometer is a fair picture: it shows that a feeling can be small or big, and that big ones are hard to think through.\n\nSome studies using brain scans suggest that putting a feeling into words can make it a little weaker. This is still being studied, and researchers do not agree on how strong the effect is or why it happens. But many families and teachers find that a feeling with a name is easier to talk about than a feeling with none. Feelings are real, and they are different from facts. A fact can be checked by anyone. A feeling can only be told by the one who has it."
+   },
+   {
+    "kind": "maths",
+    "t": "How much did you hear?",
+    "unit": "math.fractions.fractions-of-a-whole",
+    "text": "You can turn listening into a fraction. Count how many separate ideas the speaker said, and count how many the listener said back correctly. Write the listener's count over the speaker's count. The top number says how many were heard, and the bottom number says how many there were in all. A bigger fraction is not a prize. It tells you how much of the talk came across, and it tells the speaker what to say again.",
+    "worked": [
+     {
+      "t": "The speaker said 5 ideas. The listener got 3 right",
+      "eq": "3 out of 5, written 3/5"
+     },
+     {
+      "t": "To make a whole, the missing ideas",
+      "eq": "5 − 3 = 2 ideas"
+     },
+     {
+      "t": "As a fraction, the part still missing is",
+      "eq": "2/5"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A speaker says 4 ideas. The listener says back 3 of them. What fraction was heard, and what fraction was missed?",
+      "a": "3/4 was heard and 1/4 was missed. 3 + 1 = 4, so the two fractions together make the whole.",
+      "hint": "The bottom number is how many ideas there were in all."
+     },
+     {
+      "q": "The listener says back all 5 ideas correctly. What fraction is that? Is that the same as the whole talk?",
+      "a": "5/5, which is exactly one whole talk. When the top and the bottom of a fraction are the same number, the fraction equals 1.",
+      "hint": "How many were said, and how many were heard?"
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "One stands and asks, one sits and answers",
+    "when": "an old tradition, still practised today",
+    "text": "In the Tibetan Buddhist monasteries and nunneries, which Tibetans began to rebuild in India after 1959, students learn by debating in pairs. In the usual style, one student sits as the defender, and one stands and asks the questions. The questioner has to listen to every answer, because the next question can only be built from what the defender just said. Debates can be loud and lively. But the whole system depends on each person hearing the other.\n\nFor a long time, nuns could not take the highest degree in this tradition, the geshe degree. In 2016, 20 nuns from five nunneries in India and Nepal sat the first exams for the geshema degree, which is the same degree for women. The exam includes debate. Nuns from several nunneries, among them Jangchub Choeling in Mundgod, Karnataka, take part each year in a gathering called the Jang Gonchoe, where they debate with one another. Practices differ from one monastery or nunnery to another."
+   },
+   {
+    "kind": "people",
+    "who": "Dhammadinna",
+    "t": "A nun who answered every question",
+    "when": "over 2,000 years ago, in the Majjhima Nikaya",
+    "text": "A man named Visakha, a follower of the Buddha, once went to a nun called Dhammadinna and asked her a long series of questions about how the mind works. She answered each one carefully, and when he ran out, she said that he had gone past the limit of what could be asked on the subject. If he wanted to know more, he could go and ask the Buddha himself.\n\nHe did. When Visakha told the Buddha the whole conversation, the Buddha said that he would have answered in the same way. The Buddha is also reported to have called her the foremost of his nuns in teaching. Her story is told in the Culavedalla Sutta, number 44 of the Majjhima Nikaya. This is the listening game in an old form: question, careful answer, then the answer is checked with someone else.",
+    "credit": "Dhammadinna, in the Culavedalla Sutta (Majjhima Nikaya 44). The dates of the text are not agreed, but it is more than 2,000 years old."
+   }
+  ],
+  "try_next": "Keep the token by the dinner table and use the circle once a week for a month. See if the same sentences keep coming up. When someone says 'always' or 'never', ask: 'Can we count the times?'",
+  "after": "You can now say back what someone told you, and you know the difference between a fact and a feeling. Here is a question to ask at home. When did someone say back to you exactly what you meant? How did it feel?",
+  "topics": [
+   "sci.health",
+   "sci.mind",
+   "sci.me-and-others"
+  ],
+  "words": [
+   "feelings",
+   "memory",
+   "points of view"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Stone and say-back",
+    "text": "Make the token and sit in a circle. Practise 30-second talks about small happy things and say each one back."
+   },
+   {
+    "day": 2,
+    "t": "Make the thermometer",
+    "text": "Make the thermometer strip. Write twelve sentence cards and sort them into fact, feeling and neither."
+   },
+   {
+    "day": 3,
+    "t": "A small quarrel",
+    "text": "Use the circle and thermometer on one small real quarrel. Fill in 'When ___, I felt ___, and I need ___.' Keep the pause card near you."
+   }
+  ]
+ },
+ {
+  "id": "speechstrip",
+  "name": "A speech on a paper strip",
+  "level": 3,
+  "idea": "A short speech that people can follow has three parts: what you think, why you think it, and an example you can point to. A folded paper strip gives each part its own place, and the folds show you where you are.",
+  "need": "a strip of paper about 8 cm by 30 cm (cut lengthways from a sheet of newspaper or A4), a pen, scissors, a ruler, a timer on a clock or phone, a notebook, a listener",
+  "about": "You will fold a paper strip into three parts and write a small speech on it: a claim, a reason and an example. Then you will speak it in 30 seconds and have a listener check it. It takes 20 minutes to make a strip and 5 minutes to speak. The easy way is three parts, with a grown-up writing down your words. The harder way is a fourth part, where you say what the other side would answer and reply to it fairly. You can make a new strip each day for three days.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 24h48v32h-48Z"
+    ],
+    [
+     "paper",
+     "M68 24h48v32h-48Z"
+    ],
+    [
+     "paper",
+     "M116 24h48v32h-48Z"
+    ],
+    [
+     "fold",
+     "M68 20L68 60"
+    ],
+    [
+     "fold",
+     "M116 20L116 60"
+    ]
+   ],
+   "text": [
+    [
+     44,
+     44,
+     "claim"
+    ],
+    [
+     92,
+     44,
+     "reason"
+    ],
+    [
+     140,
+     44,
+     "example"
+    ],
+    [
+     100,
+     76,
+     "one strip, three folds of a speech"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Fold the strip into three parts that are the same size. Hold the strip lengthways. Fold one end over about a third of the way, like a letter, then fold the other end over it. Open it and look at the creases. If one part is longer than the others, shift the creases until the three parts look equal. Lay the strip flat and write 1, 2 and 3 above the parts. Each part will hold one piece of your speech.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 24h160v24h-160Z"
+      ],
+      [
+       "fold",
+       "M73 20L73 52"
+      ],
+      [
+       "fold",
+       "M127 20L127 52"
+      ],
+      [
+       "cut",
+       "M30 12L70 12M67.0 10.4L70 12L67.0 13.6"
+      ],
+      [
+       "cut",
+       "M170 12L130 12M133.0 13.6L130 12L133.0 10.4"
+      ]
+     ],
+     "text": [
+      [
+       46,
+       40,
+       "1"
+      ],
+      [
+       100,
+       40,
+       "2"
+      ],
+      [
+       154,
+       40,
+       "3"
+      ],
+      [
+       100,
+       72,
+       "three equal parts"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Choose a small question that has two sides. Here are some: Is mango the best fruit? Should a family have a pet? Should homework end by six in the evening? Should school have a longer lunch break? Pick one where you have a view and where no one in the room could be hurt by it. Do not pick a question about a person, or one that is about a religion or a political party. Write the question on the back of the strip, so that you always know what the speech is about.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Is mango the best fruit?",
+      "Should our family have a pet?",
+      "Homework should end by 6 o'clock.",
+      "School needs a longer lunch break."
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "In part 1, write your claim. The claim is what you think, said in one sentence of 12 words or fewer. Start with 'I think'. For example: 'I think our family should have a dog.' It is better to say one plain thing than three things at once. If your claim has the word 'and' in it, you may have two claims. Choose one for this strip, and keep the other for another day.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 18h160v16h-160Z"
+      ],
+      [
+       "thin",
+       "M26 26L110 26"
+      ],
+      [
+       "soft",
+       "M20 38h160v16h-160Z"
+      ],
+      [
+       "soft",
+       "M20 58h160v16h-160Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       13,
+       "part 1: claim"
+      ],
+      [
+       100,
+       50,
+       "part 2"
+      ],
+      [
+       100,
+       70,
+       "part 3"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "In part 2, write your reason. The reason is why you think it, and it starts with the word 'because'. 'I think our family should have a dog because a dog needs walks and we would all walk more.' A good reason is one that someone could argue with: it says something about the world. 'Because I want one' is a feeling and not a reason, and a listener has nothing to test. Ask yourself: if a stranger heard this reason, could they check it or disagree with it? If they could, it is a reason.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 6h160v16h-160Z"
+      ],
+      [
+       "paper",
+       "M20 26h160v16h-160Z"
+      ],
+      [
+       "thin",
+       "M26 34L120 34"
+      ],
+      [
+       "soft",
+       "M20 46h160v16h-160Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       16,
+       "claim: I think..."
+      ],
+      [
+       100,
+       76,
+       "part 2: because..."
+      ]
+     ]
+    }
+   },
+   {
+    "t": "In part 3, write an example that is real. An example is a thing that really happened or that you can see, and the more exact it is, the better. 'Last Sunday, our neighbour's dog Biscuit walked with four children in the lane, and she was glad of every one of them.' If you can include a number or a name, do. An example is a short story from the real world that shows the reason is true. If you cannot find a real example, your reason may be weaker than you thought. That is useful to learn before you speak.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 6h160v16h-160Z"
+      ],
+      [
+       "soft",
+       "M20 26h160v16h-160Z"
+      ],
+      [
+       "paper",
+       "M20 46h160v16h-160Z"
+      ],
+      [
+       "thin",
+       "M26 54L130 54"
+      ],
+      [
+       "fill",
+       "M147 54a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       16,
+       "claim"
+      ],
+      [
+       100,
+       36,
+       "reason"
+      ],
+      [
+       100,
+       76,
+       "part 3: for example..."
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Speak it in 30 seconds. Unfold the strip so you can see all three parts. Stand up, look at the listener, and say the claim, then the reason, then the example. Finish by saying the claim again in other words: 'So I still think our family should have a dog.' That is four sentences, and it should take 20 to 30 seconds. Keep the strip in your hand, but look up while you speak. If you lose your place, the folds will show you where you are.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 18h40v24h-40Z"
+      ],
+      [
+       "paper",
+       "M64 18h40v24h-40Z"
+      ],
+      [
+       "paper",
+       "M108 18h40v24h-40Z"
+      ],
+      [
+       "cut",
+       "M36 12L50 12M47.0 10.4L50 12L47.0 13.6"
+      ],
+      [
+       "cut",
+       "M80 12L94 12M91.0 10.4L94 12L91.0 13.6"
+      ],
+      [
+       "cut",
+       "M124 12L138 12M135.0 10.4L138 12L135.0 13.6"
+      ],
+      [
+       "paper",
+       "M152 18h34v24h-34Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       34,
+       "claim"
+      ],
+      [
+       84,
+       34,
+       "reason"
+      ],
+      [
+       128,
+       34,
+       "example"
+      ],
+      [
+       169,
+       34,
+       "claim"
+      ],
+      [
+       100,
+       66,
+       "claim, reason, example, claim"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Swap with the listener, who checks the strip. The listener asks three questions. Does the reason really support the claim? Is the example real, and how do you know? What is one thing the speaker did well? Then say the best thing out loud first. The listener must be kind and exact and must speak about the speech and not the speaker. 'The example was clear' helps, and 'you talk too much' does not. Harder way: add a fourth part to the strip. Write what someone on the other side would say and then your fair answer to it, starting with 'Someone could say... and I would answer...'.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 18h60v34h-60Z"
+      ],
+      [
+       "paper",
+       "M126 18h60v34h-60Z"
+      ],
+      [
+       "cut",
+       "M78 28L122 28M119.0 26.4L122 28L119.0 29.6"
+      ],
+      [
+       "cut",
+       "M122 42L78 42M81.0 43.6L78 42L81.0 40.4"
+      ]
+     ],
+     "text": [
+      [
+       44,
+       38,
+       "my strip"
+      ],
+      [
+       156,
+       38,
+       "3 questions"
+      ],
+      [
+       100,
+       70,
+       "best thing first, then questions"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why a speech has three parts",
+    "unit": "sci.mind.thinking-and-memory",
+    "text": "A listener cannot keep many new things in mind at once. Studies by Nelson Cowan, published in 2001, suggest that most people can hold about four pieces of new information in mind at a time. An older estimate by George Miller, from 1956, was about seven. Researchers still argue about the exact number, and it may depend on the kind of information. But it is clear that the number is small.\n\nThis is the reason for keeping a speech short and clear. A speech with three parts, each of one idea, is easy to keep in mind. The claim, said again at the end, gives the listener a fourth place to rest. If a speaker puts in ten points, the listener may keep only the last two. Short speeches are not for simpler thoughts. They are to make sure that the thought gets across."
+   },
+   {
+    "kind": "maths",
+    "t": "Thirds of a speech and of a strip",
+    "unit": "math.fractions.fractions-of-a-whole",
+    "text": "A third is one of three equal parts. The strip is 30 cm long, so each part should be one third of 30 cm. A speech of 60 seconds has three parts of equal time too. When you say the claim, the reason and the example in a speech of 30 seconds, each part has 10 seconds. If one part takes too long, you will see that it uses more than a third of the time.",
+    "worked": [
+     {
+      "t": "The strip is 30 cm long and it has 3 equal parts. One part is",
+      "eq": "30 ÷ 3 = 10 cm"
+     },
+     {
+      "t": "A 60-second speech in 3 equal parts. One part is",
+      "eq": "60 ÷ 3 = 20 seconds"
+     },
+     {
+      "t": "If the claim takes 5 seconds of a 30-second speech, the fraction is",
+      "eq": "5/30 = 1/6"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Your speech takes 45 seconds, in 3 equal parts. How long is each part?",
+      "a": "15 seconds. 45 ÷ 3 = 15, because 15 + 15 + 15 = 45.",
+      "hint": "Divide the time by the number of parts."
+     },
+     {
+      "q": "You speak for 30 seconds. The claim takes 5 seconds and the example takes 15 seconds. How long is the reason, and which part is the biggest fraction of the speech?",
+      "a": "The reason takes 10 seconds, because 30 − 5 − 15 = 10. The example is the biggest part, 15/30 or one half of the speech.",
+      "hint": "The three parts must add up to the whole 30 seconds."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "A five-step argument from India",
+    "when": "the Nyaya Sutra, about 2,000 years ago or earlier; scholars differ",
+    "text": "The old Indian school of reasoning called Nyaya taught a speech in five steps. The first is the claim: there is fire on the hill. The second is the reason: because there is smoke on the hill. The third is the example: wherever there is smoke, there is fire, as in a kitchen. The fourth applies the example to this case: this hill has smoke of that kind. The fifth is the conclusion: so there is fire on the hill.\n\nYour strip has the first three steps and ends by saying the claim again, so it is a short version of the old five. The kitchen is a good example for a reason: a kitchen is a place where anyone can check that smoke goes with fire. An example does not prove the claim for all time. It gives the listener something they can see for themselves. Scholars place the Nyaya Sutra at different dates, and they still discuss exactly how to read each step."
+   },
+   {
+    "kind": "people",
+    "who": "Muktabai",
+    "t": "A girl who wrote an argument at 14",
+    "when": "1855",
+    "text": "Muktabai Salve was a girl of about 14, studying in the school run by Jotirao Phule and Savitribai Phule in Pune, when she wrote an essay about the suffering of the Mahar and Mang communities. These were communities that were treated as untouchable in her time. The essay was printed in a Marathi paper called Dnyanodaya in two parts, in February and March 1855. Most sources give her age as 14, although one gives 11, and the exact date of her birth is not known.\n\nShe wrote it as a pupil, in a school that had admitted children whom other schools turned away. Writers on her work describe the essay as fearless, and some call it the first piece of writing by a Dalit woman to be published. Only this one piece of hers survives today. It shows that a claim, a reason and an example can be put together at any age, and that someone with no power can still be heard.",
+    "credit": "Muktabai Salve, essay 'Mang Maharachya Dukhavisayi' ('About the grief of the Mahars and Mangs'), 1855. It was translated into English in the 1990s and can be read online."
+   }
+  ],
+  "try_next": "Make a strip for each of three questions, and record yourself saying each one. Listen back. Which part is the clearest? Which one would you change? Then trade strips with a friend and speak each other's, to see whether the words work in another voice.",
+  "after": "You can now put a speech on a strip: a claim, a reason and an example. Here is a question to ask at home. Think of something you wanted to persuade someone to do. Which of the three parts did you leave out?",
+  "topics": [
+   "sci.mind",
+   "math.fractions",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "thinking and memory",
+   "fractions",
+   "evidence"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Fold and write",
+    "text": "Fold the strip into three, choose a question, and write the claim, the reason and the example."
+   },
+   {
+    "day": 2,
+    "t": "Say it",
+    "text": "Time yourself with the 30-second timer. Speak the strip to a listener and let them ask the three questions."
+   },
+   {
+    "day": 3,
+    "t": "A new strip, a new side",
+    "text": "Make a second strip on the other side of the same question, or add the fourth part for the other side's answer."
+   }
+  ]
+ },
+ {
+  "id": "debatenight",
+  "name": "Family debate night",
+  "level": 3,
+  "idea": "A family can argue well when everyone knows the rules: one voice at a time, a clock that is fair to everyone, and a judge who looks at how well people spoke and listened, not at who was right.",
+  "need": "a talking stick (a ruler, a wooden spoon or a rolled newspaper), a timer on a kitchen clock or phone, a bowl, six paper slips, a pen, paper for score sheets, three to six people, something to eat afterwards",
+  "about": "You will plan and run a debate night at home, with a talking stick, a timer and fair rules. One person argues for a topic, one argues against, one keeps time, one asks questions as the judge, and everyone else listens and notes one good point. It takes 20 minutes to get ready and about 30 minutes to play, and you can play on one evening or spread the parts over three days. The easy way is one round with short speeches. The harder way is a second round where the two speakers swap sides, and each speaker brings one fact and says where it came from. Any person can say 'stop' and the debate ends with no questions asked.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 34h100v4h-100Z"
+    ],
+    [
+     "paper",
+     "M138 24a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+    ],
+    [
+     "thin",
+     "M150 12L150 6"
+    ],
+    [
+     "thin",
+     "M150 24L156 28"
+    ],
+    [
+     "fill",
+     "M42 18a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M66 18a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M90 18a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M114 18a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ]
+   ],
+   "text": [
+    [
+     80,
+     54,
+     "stick"
+    ],
+    [
+     150,
+     50,
+     "timer"
+    ],
+    [
+     100,
+     76,
+     "one voice, one clock"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose the night and the topics together. Write six topic slips and put them in a bowl. Good topics are about daily life, where several answers are fair: Should we have one meat-free day each week? Should our family get a pet? Should screens be off one evening each week? Should school holidays be longer? Should dinner be at the table, or may we eat on the floor? Do not use a topic about a religion, a political party, or a person who is in the room. The veto rule is that anyone can take any slip out of the bowl without giving a reason, and the others will not ask why.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 38h60v26h-60Z"
+      ],
+      [
+       "paper",
+       "M76 18h18v22h-18Z"
+      ],
+      [
+       "paper",
+       "M98 14h18v22h-18Z"
+      ],
+      [
+       "paper",
+       "M108 22h18v22h-18Z"
+      ],
+      [
+       "cut",
+       "M160 30L134 46M137.4 45.8L134 46L135.7 43.0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       54,
+       "topic bowl"
+      ],
+      [
+       165,
+       24,
+       "veto: take one out"
+      ],
+      [
+       100,
+       76,
+       "six slips, no reasons needed"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Give each person a job for this round. Speaker A argues for the topic and speaker B argues against it. The timekeeper has the clock and says 'Time' when each period ends. The judge-asker asks each speaker one question. The listeners each write down one good point that they heard, and the point can come from either side. In the next round, jobs move one place round the circle. This is how every person gets to speak, and to judge, and to keep time.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M12 12h34v22h-34Z"
+      ],
+      [
+       "paper",
+       "M54 12h34v22h-34Z"
+      ],
+      [
+       "paper",
+       "M96 12h34v22h-34Z"
+      ],
+      [
+       "paper",
+       "M138 12h34v22h-34Z"
+      ]
+     ],
+     "text": [
+      [
+       29,
+       26,
+       "A: for"
+      ],
+      [
+       71,
+       26,
+       "B: against"
+      ],
+      [
+       113,
+       26,
+       "clock"
+      ],
+      [
+       155,
+       26,
+       "judge"
+      ],
+      [
+       100,
+       56,
+       "listeners: one good point each"
+      ],
+      [
+       100,
+       74,
+       "jobs move round each round"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the rules on a card and read them aloud. Here are five. One: only the person holding the talking stick speaks. Two: speak about the question, never about a person, and do not use names to call anyone a bad thing. Three: no mocking, no sighing and no faces. Four: if you say a fact, be ready to say how you know it. Five: anyone can say 'pass' or 'stop', and when they do, the debate stops and no one asks why. The stick is only a way to take turns. Many peoples in the world have used a stick, a shell or a feather in a council to show whose turn it is to speak, and how it is done differs from one place to another.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 Only the stick holder speaks",
+      "2 Talk about the question, never the person",
+      "3 No mocking, no sighs, no faces",
+      "4 Say how you know a fact",
+      "5 Pass or stop: always allowed"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Run the debate with a clock. Use this order. A speaks for 2 minutes. B speaks for 2 minutes. The judge asks A one question, and A answers for 1 minute. The judge asks B one question, and B answers for 1 minute. A has 30 seconds to close, and then B has 30 seconds to close. The timekeeper stops each person when the time is up, and says 'Time'. A speaker who is stopped in the middle of a word can finish the word. That adds up to 7 minutes. Leave about a minute for changing places, so a round takes about 8 minutes. Short rounds are good, because a short speech is easier to listen to and to remember.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 20h40v22h-40Z"
+      ],
+      [
+       "paper",
+       "M54 20h40v22h-40Z"
+      ],
+      [
+       "soft",
+       "M98 20h20v22h-20Z"
+      ],
+      [
+       "paper",
+       "M122 20h20v22h-20Z"
+      ],
+      [
+       "soft",
+       "M146 20h10v22h-10Z"
+      ],
+      [
+       "paper",
+       "M160 20h10v22h-10Z"
+      ],
+      [
+       "thin",
+       "M10 56L170 56"
+      ]
+     ],
+     "text": [
+      [
+       30,
+       34,
+       "A: 2"
+      ],
+      [
+       74,
+       34,
+       "B: 2"
+      ],
+      [
+       108,
+       34,
+       "Q:1"
+      ],
+      [
+       132,
+       34,
+       "Q:1"
+      ],
+      [
+       151,
+       34,
+       "c"
+      ],
+      [
+       165,
+       34,
+       "c"
+      ],
+      [
+       90,
+       72,
+       "minutes: 2 + 2 + 1 + 1 + 1/2 + 1/2 = 7"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Judge on how people spoke and listened, and not on who is right. The judge gives each speaker three scores of 0 to 3. Clear: could you follow the claim, the reason and the example? Fair: did the speaker say the other side's best point in a fair way? Kind: were the words and the face respectful? Add the three scores for a total out of 9. Write down the totals. The judge says out loud one thing each speaker did well, before saying the scores. The family may decide that no one 'wins' and that the scores are only a way to see how the evening went.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Clear: 0 1 2 3",
+      "Fair to the other side: 0 1 2 3",
+      "Kind: 0 1 2 3",
+      "Total out of 9"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Close the night. Each person says one thing that they learned and, if it happened, one place where their mind changed, even a little. Thank each other with a handshake or a clap. Then go to the snack. Harder way: play a second round with the same topic and swap the sides, so that A now argues what B argued, and each speaker brings one fact and says where it came from. You will notice that you remember what B said, because you had to say it yourself.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M26 34a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "paper",
+       "M86 34a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "paper",
+       "M146 34a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+      ],
+      [
+       "cut",
+       "M56 34L84 34M81.0 32.4L84 34L81.0 35.6"
+      ],
+      [
+       "cut",
+       "M116 34L144 34M141.0 32.4L144 34L141.0 35.6"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       38,
+       "A"
+      ],
+      [
+       100,
+       38,
+       "B"
+      ],
+      [
+       160,
+       38,
+       "snack"
+      ],
+      [
+       100,
+       72,
+       "swap sides, then close"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "When a crowd goes along",
+    "unit": "sci.me-and-others.human-nature",
+    "text": "In the 1950s, a psychologist called Solomon Asch asked people to say which of three lines matched a line on a card. The answer was easy to see. But before each person answered, a group of actors, who were part of the test, gave the same wrong answer aloud. In the tests where the actors were wrong, people went along with the group on about one third of their answers. About three in four people went along at least once, and about one in four never did. People who were asked alone almost never made the mistake.\n\nWhat does this mean for a debate night? A group can push a person to agree before they have thought about the question. That is why the rules give each person a turn, and why the veto and the pass card are there. It is also why one person's job is to ask one question. Researchers still discuss how much these results hold in other places and times. The test was done many times, with different results in different groups. But it is a good reminder that agreeing out loud is not the same as thinking something."
+   },
+   {
+    "kind": "maths",
+    "t": "Planning the evening, and counting the scores",
+    "unit": "math.addition-subtraction.word-problems",
+    "text": "A debate night needs a plan with numbers. Add the minutes of each part to find out how long a round takes. Then count the scores to find the totals. Both are sums, and they are the kind that real organisers do.",
+    "worked": [
+     {
+      "t": "One round has two 2-minute speeches, two 1-minute answers and two 30-second closings. The minutes",
+      "eq": "2 + 2 + 1 + 1 + 0.5 + 0.5 = 7 minutes"
+     },
+     {
+      "t": "Add 1 minute to switch speakers each time, and 1 minute to start. The total for a round is about",
+      "eq": "7 + 1 = 8 minutes"
+     },
+     {
+      "t": "A speaker scores Clear 3, Fair 2 and Kind 3. The total is",
+      "eq": "3 + 2 + 3 = 8 out of 9"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Four people take turns as speaker A, each for one round of 8 minutes. How long is the whole evening, if you do not stop?",
+      "a": "32 minutes. 4 × 8 = 32.",
+      "hint": "Four rounds of the same length."
+     },
+     {
+      "q": "A speaker scored Clear 2, Fair 3 and Kind 3. Another scored Clear 3, Fair 2 and Kind 2. Who has the higher total, and by how much?",
+      "a": "The first has 8 and the second has 7, so the first is higher by 1. 2 + 3 + 3 = 8 and 3 + 2 + 2 = 7.",
+      "hint": "Add each speaker's three scores first."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Village assemblies with rules, in Uttaramerur",
+    "when": "about 920 CE, with later changes",
+    "text": "In the village of Uttaramerur in Tamil Nadu, stone walls of a temple carry writing from the time of the Chola king Parantaka I, about 1,100 years ago. The writing tells how the village chose the members of its assembly. The village was divided into 30 wards. Names of those who could be chosen were written on palm leaves and put in a pot. A leaf was drawn out by lot, one by one, so that no one could pick a friend. People had to meet rules about their records and their honesty, and anyone who had mishandled public accounts could not stand. A member served for a year, and could stand again only after three years.\n\nThis is a rulebook for a village, written in stone so that everyone could read it. Sources differ on the exact dates of the inscriptions, and on who could take part: the records name a body of priests and a wider body of villagers. In many places, village councils (panchayats) in later times left out women and people of lower castes. In 1992, an amendment to India's constitution said that at least one third of the seats in panchayats must go to women, and the rule began in 1993."
+   },
+   {
+    "kind": "people",
+    "who": "Avvaiyar",
+    "t": "A poet who spoke to kings",
+    "when": "in the Sangam age, about 2,000 years ago; dates differ",
+    "text": "The Sangam poems of Tamil Nadu were written between about 300 BCE and 300 CE, and several of the poets were women. One of them was Avvaiyar. Her poems in the collection called the Purananuru speak to chieftains and kings. She was a friend of a chieftain called Athiyaman, and she praised him in verse. In one story she was sent by him as a messenger to another chieftain, Thondaiman, to stop a war between them. Thondaiman showed her his weapons, which were bright and clean. Avvaiyar answered that Athiyaman's weapons were worn and chipped from use, as the weapons of a man who has fought many times. Her answer made her listener think about what the shining weapons meant.\n\nThe story is told in different ways, and there were more poets named Avvaiyar in later centuries, so which poet did what is not always certain. What the story shows, though, is a way of arguing that does not shout. She used a picture that her listener could see for himself.",
+    "credit": "Avvaiyar, a poet of the Sangam age whose poems are in the Purananuru. Later poets also used the name Avvaiyar."
+   }
+  ],
+  "try_next": "Hold a debate night once a month for three months. Let a different person choose the topic bowl each time. Write down each topic, who changed their mind, and one fact someone looked up afterwards.",
+  "after": "You can now run a debate with fair rules, a clock and a judge. Here is a question to ask at home. Who in your family does not usually speak first, and what would help them speak?",
+  "topics": [
+   "sci.me-and-others",
+   "sci.community"
+  ],
+  "words": [
+   "playing fair",
+   "why people",
+   "neighbourhood",
+   "community"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the kit",
+    "text": "Make the talking stick, write six topic slips and the rule card. Choose the night."
+   },
+   {
+    "day": 2,
+    "t": "The debate",
+    "text": "Hold one round of 8 minutes, then score it. Close with one thing each person learned."
+   },
+   {
+    "day": 3,
+    "t": "Swap and talk",
+    "text": "Play the second round with the sides swapped, or talk about which rule helped most and which one to change."
+   }
+  ]
+ },
+ {
+  "id": "weakdeck",
+  "name": "Spot the weak argument: a deck of twelve traps",
+  "level": 4,
+  "idea": "Some arguments sound strong and are not. Twelve of them turn up again and again at home, in adverts and in the news. If you can name the trap, you can point at the argument without pointing at the person, and then ask for a better one.",
+  "need": "twelve pieces of card about 10 cm by 7 cm (cut a cereal box), a pen, a notebook, a timer, a friend or two, a small bell or a spoon and a cup",
+  "about": "You will make a deck of twelve cards. Each card has the name of a weak argument, a plain-word explanation, an example from home and a question to ask. Then you will play 'spot it': one player reads an argument aloud, and the others name the trap. It takes 40 minutes to make the deck and 10 minutes for each game. The easy way is to make six cards and use them for a week. The harder way is the whole deck of twelve, with a stronger version of each argument written on the back. The golden rule is to name the trap and never the person.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 16h34v46h-34Z"
+    ],
+    [
+     "paper",
+     "M60 16h34v46h-34Z"
+    ],
+    [
+     "paper",
+     "M100 16h34v46h-34Z"
+    ],
+    [
+     "red",
+     "M106 22L128 56"
+    ],
+    [
+     "red",
+     "M128 22L106 56"
+    ],
+    [
+     "paper",
+     "M140 16h34v46h-34Z"
+    ]
+   ],
+   "text": [
+    [
+     37,
+     42,
+     "1"
+    ],
+    [
+     77,
+     42,
+     "2"
+    ],
+    [
+     157,
+     42,
+     "4"
+    ],
+    [
+     100,
+     76,
+     "spot the trap, not the person"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Cut and prepare twelve cards. On the front of each card you will write the name of the trap and an example. On the back you will write what it means in plain words and a question to ask. Number the cards 1 to 12 in a corner. Lay them out in three rows of four. In each step below, you will write four cards. Easy way: write only the first four cards and use them for a few days before you make more.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 12h34v26h-34Z"
+      ],
+      [
+       "paper",
+       "M60 12h34v26h-34Z"
+      ],
+      [
+       "paper",
+       "M100 12h34v26h-34Z"
+      ],
+      [
+       "paper",
+       "M140 12h34v26h-34Z"
+      ],
+      [
+       "soft",
+       "M20 44h34v26h-34Z"
+      ],
+      [
+       "soft",
+       "M60 44h34v26h-34Z"
+      ],
+      [
+       "soft",
+       "M100 44h34v26h-34Z"
+      ],
+      [
+       "soft",
+       "M140 44h34v26h-34Z"
+      ]
+     ],
+     "text": [
+      [
+       37,
+       29,
+       "1"
+      ],
+      [
+       77,
+       29,
+       "2"
+      ],
+      [
+       117,
+       29,
+       "3"
+      ],
+      [
+       157,
+       29,
+       "4"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write cards 1 to 4: arguments that go after a person, or after a crowd. Card 1, Name-calling, whose formal name is ad hominem: 'You are lazy, so your idea about the room is wrong.' Ask: is the reason about the room or about the person? Card 2, Everyone does it, called the bandwagon: 'All my friends have a phone, so I should too.' Ask: does a lot of people believing something make it true or good? Card 3, You do it too: 'You tell me not to shout, but you shouted yesterday.' Ask: does it change whether shouting is a problem? Card 4, Big name says so: 'A film star says this drink helps you study.' Ask: is this person an expert on the thing?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 Name-calling: \"You're lazy, so you're wrong.\"",
+      "2 Everyone does it: \"All my friends have one.\"",
+      "3 You do it too: \"You shouted yesterday.\"",
+      "4 Big name says so: \"A film star said so.\""
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write cards 5 to 8: arguments that use too little. Card 5, One example, called a hasty generalisation: 'Two auto drivers were rude to me, so all auto drivers are rude.' Ask: how many were there, and were they a fair sample? Card 6, Because it came after, called post hoc: 'I wore my blue shirt and we won, so the shirt makes us win.' Ask: could it be luck, or something else that came before? Card 7, Going in circles, called circular reasoning: 'This is the best bat because it is the greatest bat.' Ask: does the reason say anything new? Card 8, Either-or: 'Either we have pizza tonight or you do not care about me.' Ask: are there other choices?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "5 One example: \"Two were rude, so all are.\"",
+      "6 Because it came after: \"The shirt won it.\"",
+      "7 Going in circles: \"Best, because greatest.\"",
+      "8 Either-or: \"Pizza, or you don't care.\""
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write cards 9 to 12: arguments that change the subject or twist the words. Card 9, Twisted words, called a straw man: 'I said we should eat fewer sweets, and you said I want no sweets ever.' Ask: is this what the other person really said? Card 10, Look over there, called a red herring: 'Why did you not do your homework?' 'Why do you never take me to the park?' Ask: did the answer match the question? Card 11, Slippery slope: 'If you stay up ten minutes late, soon you will never sleep.' Ask: what are the steps, and is each one likely? Card 12, Fear push, called an appeal to fear: 'If you do not buy this lock, thieves will come tonight.' Ask: is this a reason, or only a fright?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "9 Twisted words: \"So you want no sweets.\"",
+      "10 Look over there: \"You never take me out!\"",
+      "11 Slippery slope: \"Soon you'll never sleep.\"",
+      "12 Fear push: \"Thieves will come tonight.\""
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Play 'spot it'. One player reads out an argument from a card, or one that they have heard, in a plain voice. The others find the card that fits. The first one to hold it up says the name of the trap and asks the question on the back. Use the golden rule: name the trap and never the person. Say 'That sounds like name-calling', and never say 'You are a name-caller'. If a card makes a joke about a group of people, or about a person who is in the room, put it in the bin and make a different one. A card that is meant to teach is never a weapon.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 14h46v32h-46Z"
+      ],
+      [
+       "paper",
+       "M140 14h46v32h-46Z"
+      ],
+      [
+       "cut",
+       "M64 30L92 30M89.0 28.4L92 30L89.0 31.6"
+      ],
+      [
+       "cut",
+       "M136 30L108 30M111.0 31.6L108 30L111.0 28.4"
+      ],
+      [
+       "thin",
+       "M92 30a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ]
+     ],
+     "text": [
+      [
+       37,
+       34,
+       "reader"
+      ],
+      [
+       163,
+       34,
+       "holds the card up"
+      ],
+      [
+       100,
+       64,
+       "name the trap, never the person"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mend the argument. Turn each card over and write a stronger version. 'You are lazy, so you are wrong about the room' becomes 'The floor has things on it that we could trip over, so I think we should tidy up.' 'All my friends have one' becomes 'I would like a phone because I could call you when I am late, and I would put it away at dinner.' A weak argument is not a bad person. It is an argument that has a gap, and the gap can be filled. Harder way: write the mended version before you read the front of the card to a friend.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "red",
+       "M14 14h66v36h-66Z"
+      ],
+      [
+       "paper",
+       "M120 14h66v36h-66Z"
+      ],
+      [
+       "cut",
+       "M84 32L116 32M113.0 30.4L116 32L113.0 33.6"
+      ],
+      [
+       "thin",
+       "M22 24L72 24"
+      ],
+      [
+       "thin",
+       "M126 24L180 24"
+      ]
+     ],
+     "text": [
+      [
+       47,
+       60,
+       "weak"
+      ],
+      [
+       153,
+       60,
+       "mended"
+      ],
+      [
+       100,
+       76,
+       "fill the gap, keep the person"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Go trap hunting for three days. Carry your deck in a pocket. When you see an advert, hear a conversation or watch a part of a programme with a grown-up, look for the traps. Write down each one you find, with the card number and the words that were used. Do not try to catch people out, and do not correct your family at dinner. Notice them to yourself, and then ask the question in a friendly way: 'How do we know?' You will also catch yourself using them, and that is the best catch of all. If you can say 'That was card 8, and I will say it again', you have learned the most from this deck.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Day 1: write down every trap you hear",
+      "Day 2: write the question you could ask",
+      "Day 3: write the mended version",
+      "Catch yourself: score two points"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why a trap feels like a good reason",
+    "unit": "sci.mind.brain-habits",
+    "text": "Minds like quick answers. Psychologists such as Daniel Kahneman and Amos Tversky described, from the 1970s on, how people often judge by rules of thumb that are fast and often right but that can lead to patterns of mistakes. One example is judging by the first few things that come to mind. If you can think of two rude drivers easily, your mind says 'all drivers are rude', because those two are easy to remember. Researchers still discuss how best to describe these shortcuts, but the mistakes are well recorded.\n\nThis is also related to a finding that our reasons are often made up after we have decided. We feel sure, and then we look for words. The cards are a way to put a second pair of eyes on the words. They do not make you stop feeling sure. They let you stop and ask if the reasons support the feeling. In the Methods lens of DeepKids, you can see the same idea at work in how scientists test a claim."
+   },
+   {
+    "kind": "science",
+    "t": "How many examples make a pattern?",
+    "unit": "sci.how-we-know.questioning-evidence",
+    "text": "One example can show that something is possible. It cannot show that something is always so. Scientists ask: how many cases were there, and were they chosen fairly? A set of cases is called a sample. A small sample can look like a pattern by luck, and a sample picked by the person making the claim can be one-sided. That is why a fair test counts many cases and chooses them without looking.\n\nSample size is not the only thing, though. A large sample that was gathered only from people who agree with each other can still be misleading. 'Ask how many, and ask who chose them' is a good rule. It is the same rule that a scientist uses with a drug test or a crop test. The Methods lens in the app has more about fair tests, and these cards are a small, everyday version of the same care."
+   },
+   {
+    "kind": "maths",
+    "t": "Luck makes runs",
+    "unit": "math.probability.likely-and-unlikely",
+    "text": "Card 6 says that something that came after is not always the cause. Chance makes runs too. If you toss a coin three times, how likely is it that all three tosses match? List all the ways. Each toss can be heads (H) or tails (T), so three tosses have 2 × 2 × 2 = 8 outcomes. Two of those eight are all alike: HHH and TTT. So the chance of a run of three alike is 2 out of 8, which is 1 out of 4. That happens often, and it needs no shirt to explain it.",
+    "worked": [
+     {
+      "t": "Number of outcomes of 3 tosses",
+      "eq": "2 × 2 × 2 = 8"
+     },
+     {
+      "t": "The outcomes that are all alike",
+      "eq": "HHH and TTT = 2"
+     },
+     {
+      "t": "The chance that all three match",
+      "eq": "2/8 = 1/4"
+     }
+    ],
+    "ask": [
+     {
+      "q": "You toss a coin four times. How many outcomes are there, and how many are all alike?",
+      "a": "There are 16 outcomes, because 2 × 2 × 2 × 2 = 16. Two of them are all alike, HHHH and TTTT, so the chance is 2/16 = 1/8.",
+      "hint": "Multiply 2 by itself once for every toss."
+     },
+     {
+      "q": "Your team won three matches while you wore the blue shirt. What would you ask before you believe the shirt did it?",
+      "a": "Ask how many matches there were in all, what happened in the matches when you wore a different shirt, and whether three wins in a row could be chance. A run of three is common by luck, as the coin shows.",
+      "hint": "Think of card 6, and of how often a run of three alike happens."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Lists of weak reasons, in India and Greece",
+    "when": "the Nyaya Sutra, about 2,000 years ago or earlier; Aristotle, about 2,350 years ago",
+    "text": "People wrote down lists of weak arguments a very long time ago. The Indian school of Nyaya listed five kinds of reason that only look like reasons, and called them hetvabhasa. One kind, called viruddha, is a reason that proves the opposite of what it was meant to prove. Another, called sadhyasama, is a reason that needs proving as much as the claim does, which is close to going in circles. The old Greek thinker Aristotle also wrote a book on false arguments, called Sophistical Refutations, about 2,350 years ago.\n\nSo your deck belongs to a long line of such lists, made in different countries by people who never met. Scholars place the Nyaya Sutra at different dates and discuss exactly how to read each of the five kinds. The names on your cards today, such as 'ad hominem', are Latin and come from later European writing."
+   },
+   {
+    "kind": "people",
+    "who": "Tarabai Shinde",
+    "t": "She answered a newspaper that blamed all women",
+    "when": "1882",
+    "text": "In 1881, a Pune newspaper called Pune Vaibhav printed an article about a young widow named Vijayalakshmi, who had been put on trial for a very sad crime. The article did not stop with her. It blamed women in general for the way they behaved. That is card 5, one example used to judge a whole group.\n\nA Marathi writer named Tarabai Shinde wrote a reply, a book called Stri Purush Tulana, which means 'A comparison between women and men'. It was printed in 1882, in about 500 copies. She asked why women were blamed for what men did too. The book got harsh criticism at the time, and it was defended by Jotirao Phule in 1885. It was almost forgotten until a scholar named S. G. Malshe printed it again in 1975. Historians today count it among the first books in India to argue for women's equality.",
+    "credit": "Tarabai Shinde, Stri Purush Tulana (1882). Historians such as Rosalind O'Hanlon have studied it. The printing numbers and some details come from secondary sources."
+   }
+  ],
+  "try_next": "Watch three adverts with a grown-up and find which card each one uses. Which card turned up most often? Then write an advert of your own that sells something using only a reason and an example, with no traps.",
+  "after": "You can now name twelve kinds of weak argument and ask a question that mends them. Here is a question to ask at home. Which card do you use most often when you are sure that you are right?",
+  "topics": [
+   "sci.how-we-know",
+   "math.probability",
+   "sci.mind"
+  ],
+  "words": [
+   "evidence",
+   "luck or cause",
+   "chance",
+   "two ideas",
+   "habits"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the first eight cards",
+    "text": "Cut the twelve cards and write cards 1 to 8. Say each example aloud and ask its question."
+   },
+   {
+    "day": 2,
+    "t": "Finish and play",
+    "text": "Write cards 9 to 12, then play 'spot it' with a friend. Use the golden rule: name the trap and never the person."
+   },
+   {
+    "day": 3,
+    "t": "Mend and hunt",
+    "text": "Write a stronger version of three cards on their backs. Take the deck to watch adverts with a grown-up, and write down the traps you find."
+   }
+  ]
+ },
+ {
+  "id": "petition",
+  "name": "A fair letter to a real person about a real small problem",
+  "level": 5,
+  "idea": "A good letter to someone who can fix a problem has facts they can check, the other side's reason said fairly, and one clear thing you ask for. It speaks to a person with respect, and it gets read.",
+  "need": "paper, a pen, a clipboard or a firm board, a notebook, a tape measure or a pace-count, a grown-up's phone to take a photo, an envelope, a grown-up to read the letter and to sign it with you, the name and address of the person who can fix the problem",
+  "about": "You will pick a real small problem near your home or school, such as a leaking tap, litter at a corner or a broken swing. You will find out who can fix it, collect facts, hear why it has not been fixed, and write a letter that is fair to everyone. If you like, you can also ask neighbours to sign. It takes three days to prepare and then two weeks of waiting for an answer. The easy way is a letter from you and a grown-up, with one fact, one request and a thank-you. The harder way is a petition with facts counted at three different times, the other side's reason in the letter, and signatures from many households. A grown-up reads the letter before it goes, signs it with you, and posts or delivers it.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M60 6h80v56h-80Z"
+    ],
+    [
+     "thin",
+     "M70 16L130 16"
+    ],
+    [
+     "thin",
+     "M70 24L130 24"
+    ],
+    [
+     "thin",
+     "M70 32L120 32"
+    ],
+    [
+     "thin",
+     "M70 40L130 40"
+    ],
+    [
+     "fill",
+     "M121 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "to a real person, about a real problem"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Find a small, real problem that you can see with your own eyes. It must be something that a person can fix: a tap that leaks in the park, a bin that is always full, a missing lamp on the lane, a crack in the school gate. It must be small enough to be fixed in a few weeks. It must be about a thing and a place, and not about a person's character. Write it in one sentence: 'The tap by the park gate has been leaking.' If the problem is about someone who is being hurt or who is afraid, do not write a letter yourself. Tell a grown-up you trust at once.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "The tap by the park gate leaks.",
+      "The bin at the corner is always full.",
+      "The lane has no light at night.",
+      "The swing at school has a broken chain."
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find out who can fix it. This is a person with a name and a job, not 'the government'. Ask a grown-up. It may be a ward councillor, the president or secretary of the village panchayat, the secretary of your apartment society, the head of your school, the park keeper or the owner of a shop. Write down their name, their job and where letters can reach them. A letter to the right person gets an answer, and a letter to everyone gets none. Call the person 'Dear Mr', 'Dear Ms' or 'Dear Sir or Madam', and use their title. Do not guess who they are. If you do not know, ask a person at the office.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 6h60v16h-60Z"
+      ],
+      [
+       "paper",
+       "M70 28h60v16h-60Z"
+      ],
+      [
+       "paper",
+       "M70 50h60v16h-60Z"
+      ],
+      [
+       "cut",
+       "M60 58L66 58M63.0 56.4L66 58L63.0 59.6"
+      ],
+      [
+       "cut",
+       "M100 26L100 24M98.4 27.0L100 24L101.6 27.0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       17,
+       "ward councillor"
+      ],
+      [
+       100,
+       39,
+       "panchayat secretary"
+      ],
+      [
+       100,
+       61,
+       "society secretary"
+      ],
+      [
+       100,
+       78,
+       "a name and a job"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Collect facts that a stranger could check. Write down where it is, when you first saw it and how often you see it. Ask a grown-up to take a photo. Count how many people are affected: stand at the place for five minutes and count how many people pass it. Do this on three different days, at three different times, and write down each count. Do not count only the people you know. Your facts should be things you saw, counted or measured. A guess, such as 'everybody hates it', is not a fact, and a letter with too many guesses is easy to put aside.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 10h70v50h-70Z"
+      ],
+      [
+       "thin",
+       "M20 24L90 24"
+      ],
+      [
+       "thin",
+       "M20 38L90 38"
+      ],
+      [
+       "thin",
+       "M55 10L55 60"
+      ],
+      [
+       "paper",
+       "M110 10h70v50h-70Z"
+      ],
+      [
+       "fill",
+       "M123 24a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M133 24a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M143 24a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M123 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "fill",
+       "M133 38a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       72,
+       "morning, noon, evening"
+      ],
+      [
+       145,
+       72,
+       "tally of people passing"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Ask why it has not been fixed, and listen. Ask the person, or a person who works nearby, a few polite questions: 'Do you know about this? What would be needed to fix it?' There may be a good reason. It may cost money that has been spent somewhere else, or it may belong to a different office. Say it back to them to make sure you have it right: 'What I heard is that the tap belongs to the water board, and the board has been told.' Their reason will go in your letter, said as fairly as you can. A letter that shows you know the other side is much harder to wave away.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M14 12h70v40h-70Z"
+      ],
+      [
+       "paper",
+       "M116 12h70v40h-70Z"
+      ],
+      [
+       "cut",
+       "M88 28L112 28M109.0 26.4L112 28L109.0 29.6"
+      ],
+      [
+       "cut",
+       "M112 40L88 40M91.0 41.6L88 40L91.0 38.4"
+      ]
+     ],
+     "text": [
+      [
+       49,
+       36,
+       "the problem"
+      ],
+      [
+       151,
+       36,
+       "their reason"
+      ],
+      [
+       100,
+       68,
+       "write both, fairly"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the letter in six short parts. One: say who you are and where you live, in a line. Two: say the problem and your facts, with the dates and counts. Three: say what it costs people, such as that children have to walk on the road. Four: say the other side's reason, fairly. Five: say one clear thing you ask for, and ask for it by a date: 'Could the tap be mended by the end of next month?' Six: say what you offer to do, and thank them. Write 'Yours sincerely' and your name. Keep it to one page. Write kindly: no names called, and no words such as 'always' or 'never' that you cannot prove.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 4h80v70h-80Z"
+      ],
+      [
+       "soft",
+       "M66 8h68v8h-68Z"
+      ],
+      [
+       "soft",
+       "M66 19h68v8h-68Z"
+      ],
+      [
+       "soft",
+       "M66 30h68v8h-68Z"
+      ],
+      [
+       "soft",
+       "M66 41h68v8h-68Z"
+      ],
+      [
+       "soft",
+       "M66 52h68v8h-68Z"
+      ],
+      [
+       "soft",
+       "M66 63h68v8h-68Z"
+      ]
+     ],
+     "text": [
+      [
+       170,
+       14,
+       "1 who"
+      ],
+      [
+       170,
+       25,
+       "2 facts"
+      ],
+      [
+       170,
+       36,
+       "3 cost"
+      ],
+      [
+       170,
+       47,
+       "4 their reason"
+      ],
+      [
+       170,
+       58,
+       "5 one ask"
+      ],
+      [
+       170,
+       69,
+       "6 offer, thanks"
+      ],
+      [
+       100,
+       78,
+       "six short parts"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Do the fairness check before the letter goes. Read it aloud to a grown-up and ask five questions. Is every fact true, and could someone check it? Is anything a guess that is written as a fact? Is there a weak argument from the deck of traps, such as one example used for everyone? Does the letter say the other side's reason fairly? Would the person who reads it feel treated with respect? Change anything that fails. Then ask a grown-up to read it and sign it with you. A signed letter is a letter that a person has stood behind.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Is every fact true and checkable?",
+      "Is any guess written as a fact?",
+      "Any trap from the weak-argument deck?",
+      "Is the other side's reason fair?",
+      "Would the reader feel respected?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Harder way: ask neighbours to sign. A petition is a letter that many people have signed. Write on the top: the problem, the one thing you ask for, and the date. Under it, make a table with columns for a name, a house or flat, and a signature. Ask people to read the top first. Do not push, do not argue and never collect phone numbers or other private details. A person can say no, and then you thank them. Count the signatures and also the households. Ten signatures from one family are one household. Say honestly in your letter how many households there are.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 6h120v64h-120Z"
+      ],
+      [
+       "thin",
+       "M40 20L160 20"
+      ],
+      [
+       "thin",
+       "M40 34L160 34"
+      ],
+      [
+       "thin",
+       "M40 48L160 48"
+      ],
+      [
+       "thin",
+       "M78 20L78 70"
+      ],
+      [
+       "thin",
+       "M120 20L120 70"
+      ]
+     ],
+     "text": [
+      [
+       59,
+       15,
+       "name"
+      ],
+      [
+       99,
+       15,
+       "house"
+      ],
+      [
+       140,
+       15,
+       "sign"
+      ],
+      [
+       100,
+       78,
+       "count households, not only names"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Send it and wait. A grown-up delivers it by hand or posts it. Write the date on a copy for yourself. Wait two weeks, then send a short, polite note to ask if it has been seen. Whatever the answer is, write a thank-you. If the answer is yes, thank them for the work. If the answer is no, thank them for answering, and ask what could change it. If there is no answer, ask a grown-up who is the next person above them to write to. Not every letter works, and that is part of how people who change things have always had to work: they write again.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 24h40v28h-40Z"
+      ],
+      [
+       "cut",
+       "M64 38L98 38M95.0 36.4L98 38L95.0 39.6"
+      ],
+      [
+       "paper",
+       "M102 24h40v28h-40Z"
+      ],
+      [
+       "thin",
+       "M160 38a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "thin",
+       "M172 38L172 30"
+      ],
+      [
+       "thin",
+       "M172 38L178 42"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       66,
+       "post it"
+      ],
+      [
+       122,
+       66,
+       "they read"
+      ],
+      [
+       172,
+       62,
+       "2 weeks"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Say only what you found",
+    "unit": "sci.how-we-know.questioning-evidence",
+    "text": "A scientist is careful to say only what the evidence shows. You counted people at three times on three days, and that tells you something about those three moments. It does not tell you what happens at midnight, or in the monsoon. So the letter should say 'On three days in March, between 4 and 5 in the evening, I counted 12, 18 and 9 people', and not 'hundreds of people use it every day'. That is the same care as in a fair test, and it is what makes a reader believe you.\n\nThe Methods lens in DeepKids has more about how scientists plan a count and say how sure they are. A letter that shows its counting is harder to ignore than one that only shows feeling. Feelings are real, and they belong in a letter too, but facts are what a reader can check."
+   },
+   {
+    "kind": "maths",
+    "t": "How many people does it touch?",
+    "unit": "math.data.sorting-and-tallies",
+    "text": "One count can be a fluke, so take three and find the middle. The average, or mean, is the total of the counts divided by the number of counts. It gives one number for what usually happens. Another careful step is to think about who you asked. If you only ask your friends, you have a small sample that is not fair, because friends think alike. A fair sample is a mix of people picked without choosing, such as every fifth person who passes.",
+    "worked": [
+     {
+      "t": "Three counts in five minutes: 12, 18 and 9. The total",
+      "eq": "12 + 18 + 9 = 39"
+     },
+     {
+      "t": "There are 3 counts. The mean is",
+      "eq": "39 ÷ 3 = 13 people"
+     },
+     {
+      "t": "Ask 6 friends and 5 say yes. Is that a good sample of the whole street? Not really, because",
+      "eq": "6 friends are not 600 neighbours"
+     }
+    ],
+    "ask": [
+     {
+      "q": "You count 8, 14 and 17 people in three five-minute counts. What is the mean?",
+      "a": "13 people. 8 + 14 + 17 = 39, and 39 ÷ 3 = 13.",
+      "hint": "Add the three counts, then divide by 3."
+     },
+     {
+      "q": "A petition has 30 names. Twelve of the names come from 4 families, with 3 names from each family, and each family lives in one flat. The other 18 names are each from a different household. How many households signed?",
+      "a": "22 households. The 4 families are 4 households, and the other 18 names are 18 households, and 4 + 18 = 22. Tell the reader the number of households as well as the number of names.",
+      "hint": "Count families that live together once."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Asking in public, with reasons: Mahad, 1927",
+    "when": "1927 to 1937",
+    "text": "In 1924, the municipality of Mahad, a town in what is now Maharashtra, decided to open its public tank, the Chavdar Tank, to all people. But people from the so-called upper castes stopped untouchable communities from using it. In March 1927, Dr B. R. Ambedkar led a large meeting at Mahad, and the next day he led thousands of people, including many women, to the tank. He drank from it. It was a request to use something that was public. Soon after, the municipality took back its decision, in August 1927. The case went to court. In December 1937, the Bombay High Court ruled that the people had the right to use the water.\n\nAmbedkar used both walking to the tank and the law. He was a lawyer and a writer, and in 1936 he wrote a speech called Annihilation of Caste. The group that had invited him to give it cancelled the event, and he printed the speech himself. Sources differ on small details of the Mahad events, such as the number of people and the exact days. This is a real, hard subject, and families may hold strong views; read it together and ask what you think of the reasons used.",
+    "credit": "Dr B. R. Ambedkar and the women and men of Mahad, 1927. Women took part in the movement in large numbers, and their names are seldom given."
+   },
+   {
+    "kind": "people",
+    "who": "Rukmabai",
+    "t": "She wrote letters to the newspaper, and then she became a doctor",
+    "when": "1884 to 1955",
+    "text": "Rukmabai was born in 1864 in Bombay. She was married as a child to a man named Dadaji Bhikaji, and when she grew up she refused to go and live with him. In 1884 he took her to court to make her. She would not give way, and she explained her reasons in public. Under the pen name 'A Hindu Lady' she wrote letters to the Times of India, in 1885 according to most sources, about child marriage and about a woman's right to say no. The letters were widely read and argued over. Some historians think they helped to bring about the Age of Consent Act of 1891.\n\nThe court case went on for years, and in the end it was settled so that she did not have to live with him. She then trained as a doctor, in London, and came back to India in 1894 to practise, and she worked as a doctor for many years. People did not know at first that she was the writer of the letters. She used her words the way this project does: clearly, in public, with her facts, and to someone who could change something.",
+    "credit": "Dr Rukmabai Raut (also spelled Rakhmabai or Rukhmabai), 1864 to 1955. Sources differ on some dates, including the year of the first letter."
+   },
+   {
+    "kind": "people",
+    "who": "Savitribai Phule and Jotirao Phule",
+    "t": "A school instead of a quarrel",
+    "when": "1848 onwards",
+    "text": "In 1848, in Pune, Savitribai and Jotirao Phule opened a school for girls, and Savitribai was its first teacher. Many people did not like it, and sources say that the couple were made to leave the home of Jotirao's family because many people in their community did not like it. Savitribai lived from 1831 to 1897 and went on teaching and writing. In 1873 (one source says 1874), Jotirao started the Satyashodhak Samaj, a society to question unfair customs by reasoning.\n\nThey answered what stood in their way with something that anyone could see: a school, a society, books and pupils. One of those pupils was Muktabai, who wrote an essay at the age of about 14. Because we have not found a source for any particular debate between the Phules and their opponents, we do not tell one here. The record shows a pair of people who answered by building, and who showed what they believed by what they did.",
+    "credit": "Savitribai Phule (1831 to 1897) and Jotirao Phule, Pune. Savitribai is often named as India's first woman teacher at a girls' school; others worked beside them and are less often named."
+   }
+  ],
+  "try_next": "Write a second letter to someone who is a long way off: a letter to a company about a broken toy, or to a paper about a street. Use the same six parts, and check it against the deck of weak arguments.",
+  "after": "You can now write a letter that is fair, factual and kind, and you know how a petition counts its names. Here is a question to ask at home. What small thing in your lane or building has been broken for a long time, and who could fix it?",
+  "topics": [
+   "sci.community",
+   "math.data",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "neighbourhood",
+   "community",
+   "sorting",
+   "evidence"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Find the problem and the person",
+    "text": "Choose a real small problem, find out who can fix it, and take a photo with a grown-up. Write the problem in one sentence."
+   },
+   {
+    "day": 2,
+    "t": "Count and ask",
+    "text": "Count the people at the place at three different times. Ask one polite question to learn why it has not been fixed.",
+    "wait": "Counts at three different times may need to be spread over more than one day."
+   },
+   {
+    "day": 3,
+    "t": "Write and check",
+    "text": "Write the six parts of the letter, do the five-question fairness check, and have a grown-up sign it with you. Post or deliver it, then wait two weeks and send a thank-you."
+   }
+  ]
+ }
+]

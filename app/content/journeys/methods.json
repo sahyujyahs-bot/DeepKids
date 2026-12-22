@@ -1,0 +1,2738 @@
+{
+ "id": "methods",
+ "name": "Scientific Methods",
+ "for": [
+  "Scientific Methods"
+ ],
+ "match": [
+  "scientific method",
+  "experiment",
+  "experiments",
+  "hypothesis",
+  "evidence",
+  "fair test",
+  "observation",
+  "science",
+  "investigate",
+  "investigation",
+  "measure",
+  "variable",
+  "data"
+ ],
+ "about": "Twelve sittings in which a child learns how people really find things out: watching carefully, asking questions that can be tested, making a fair test, measuring and averaging, drawing graphs, telling a cause from a coincidence, hiding which is which, changing one's mind when the evidence changes, using models, saying 'we don't know yet', and being checked by others. Every sitting has a real experiment with things from an ordinary home, the maths to read the results, and the people in India and around the world who worked this way; it ends with the child running their own investigation and writing a report.",
+ "sessions": [
+  {
+   "id": "watch",
+   "n": 1,
+   "title": "Ten minutes of really watching",
+   "question": "If I watch one small thing for ten whole minutes, how much more do I see than in the first minute?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Draw your kitchen tap, or the handle of your front door, from memory. Do not look. Now go and look at the real one. What did you leave out? What did you put in that is not there? Most people are surprised. We pass a hundred things a day and see them only a little. Finding things out starts with this: looking so carefully that you notice what you did not expect. In these twelve sessions you will learn how people find things out, and you will start by using only your eyes, a pencil and some time.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 34A16 16 0 1 0 52 34A16 16 0 1 0 20 34Z"
+       ],
+       [
+        "dark",
+        "M30 34A6 6 0 1 0 42 34A6 6 0 1 0 30 34Z"
+       ],
+       [
+        "thin",
+        "M36 12V6M18 18L13 13M54 18L59 13M14 34H8M58 34H64"
+       ],
+       [
+        "fill",
+        "M86 70V40"
+       ],
+       [
+        "fill",
+        "M86 52C76 50 72 44 72 38C80 38 86 44 86 52Z"
+       ],
+       [
+        "fill",
+        "M86 46C96 44 100 38 100 32C92 32 86 38 86 46Z"
+       ],
+       [
+        "thin",
+        "M70 70H104"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        62,
+        "look"
+       ],
+       [
+        88,
+        78,
+        "a small plant"
+       ]
+      ],
+      "caption": "An eye with lines coming out of it looks at a small plant growing in a pot. The words say look."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The ten-minute watch",
+     "need": "A notebook, a pencil, a phone or clock with a timer, and one small thing to watch: a plant on a window sill, a line of ants on a wall, a bird at a tree, a puddle drying, a leaf in a bowl of water.",
+     "steps": [
+      {
+       "t": "Choose your thing and sit comfortably nearby. Do not touch or disturb anyone who lives there. Start the timer for 10 minutes."
+      },
+      {
+       "t": "In the first minute, write a list of everything you see. One short line for each thing. At the end of the minute, count your lines and write the number."
+      },
+      {
+       "t": "Keep watching. Every two minutes, draw a line across your page and add new things you did not write before: a colour, a movement, a sound, a smell, a shape, a change."
+      },
+      {
+       "t": "At minute 10, stop. Count all the lines. Now read your list and put an S beside each line where you SAW it, and a G beside each where you GUESSED or decided what it meant. 'The ant is carrying food' is a G unless you saw the food. 'The ant is holding a small white thing' is an S.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M16 10H104V66H16Z"
+         ],
+         [
+          "thin",
+          "M24 24H96M24 36H96M24 48H96"
+         ],
+         [
+          "red",
+          "M30 20L34 28M34 20L30 28"
+         ],
+         [
+          "dark",
+          "M16 40H104"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          76,
+          "a list, with lines drawn every 2 minutes"
+         ]
+        ],
+        "caption": "A page with short lines of writing. A dark line is drawn across the page to show where two minutes ended."
+       }
+      },
+      {
+       "t": "Count your S lines and your G lines."
+      }
+     ],
+     "record": [
+      {
+       "k": "seen1",
+       "label": "Things on my list after 1 minute",
+       "unit": ""
+      },
+      {
+       "k": "seen10",
+       "label": "Things on my list after 10 minutes",
+       "unit": ""
+      },
+      {
+       "k": "guessed",
+       "label": "Lines marked G (guesses)",
+       "unit": ""
+      }
+     ],
+     "safety": "Stay on firm ground and away from roads, water edges and animals that may bite or sting. Do not touch what you are watching."
+    },
+    {
+     "type": "predict",
+     "q": "Think about your list. How many more things will you have written after 10 minutes than after the first minute?",
+     "options": [
+      "About the same, because I see everything at once",
+      "A few more",
+      "Many more, and some of the best ones come late"
+     ],
+     "answer": 2,
+     "why": "Most people who try this find the list keeps growing, and that the later lines are often the surprising ones, because the first things you write are the things you expected to see. You wrote {seen1} after one minute and {seen10} after ten. If your list grew only a little, try again with something that moves or changes, such as an ant line or a cloud. Slow watching is a skill, and it gets better with practice."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🐜",
+      "total": 24,
+      "pick": "the ants on this line"
+     },
+     "do": "Tap each ant once as you count it. Try it two ways: quickly, then slowly, touching each ant as you go.",
+     "see": "Counting moving or crowded things is easy to get wrong. A method helps: touch each one once, count in a fixed order, and count again. If two careful counts agree, you can trust the number more. If they differ, that is a measurement you should say out loud: 'between 23 and 25'."
+    },
+    {
+     "type": "know",
+     "title": "Noticing is not the same as guessing",
+     "text": "Your eyes catch light, and your brain turns it into the world you see. Your brain also fills gaps. Everyone has a blind spot in each eye, a small place where the nerve leaves the back of the eye and there are no light-catching cells. You never see a hole, because the brain paints over it with what it expects. Your brain is a fast and clever guesser, and most of the time it guesses right.\n\nThat is why scientists keep two lists apart. An observation is what you can check: the leaf has three holes, the ant moved 20 cm in 10 seconds. An inference is what you add: the leaf was eaten, the ant is hurrying home. Inferences are useful, but they need their own tests. When you write 'I saw' and 'I think', other people can tell which parts to trust.\n\nTwo more habits help. Write the observation straight away, before memory changes it. And use numbers and sizes where you can: 'about as long as my thumbnail' is better than 'small'.",
+     "unit": "sci.light.how-we-see"
+    },
+    {
+     "type": "people",
+     "who": "Maria Sibylla Merian",
+     "when": "1647 to 1717",
+     "where": "Frankfurt, Nuremberg, Amsterdam and Suriname",
+     "text": "Merian raised caterpillars at home and watched them, day after day, as they ate, grew, spun and changed into moths and butterflies. She drew each stage exactly, with the plant each one ate. In 1699 she sailed to Suriname with her daughter Dorothea and spent about two years watching insects and plants there. Her book on the insects of Suriname came out in 1705. At that time many people believed small creatures grew from mud or rotting things. Merian's drawings showed what a careful, patient watcher could see.",
+     "credit": "The people of Suriname, including enslaved Africans and Indigenous people, showed her plants and animals and told her how they were used. Her book names few of them."
+    },
+    {
+     "type": "history",
+     "title": "Watching with better eyes",
+     "text": "Careful watchers have always built tools to see more. In Kolkata, Jagadish Chandra Bose (1858 to 1937) made instruments to catch movements of plants too small and slow to see. He opened the Bose Institute in 1917. People still talk about how much his instruments magnified, and historians read the old claims with care. What lasts is the idea: when your eyes are not enough, build something that makes the small thing big enough to see, and then record what it shows.",
+     "when": "1917 for the Bose Institute"
+    },
+    {
+     "type": "open",
+     "q": "How much of what we see is really there, and how much is added by our own minds?",
+     "views": [
+      {
+       "who": "Researchers who study perception",
+       "view": "The brain does a great deal of the work, and seeing is partly a skilled guess, which is why optical illusions fool everyone."
+      },
+      {
+       "who": "The philosopher Norwood Russell Hanson (1958)",
+       "view": "What scientists see depends on what they already believe: two people can look at the same thing and notice different things."
+      },
+      {
+       "who": "Many working scientists",
+       "view": "Careful tools, written records and repeating the watch with other people can still bring us to observations that everyone agrees on."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your ten-minute list into your book. Mark each line S or G. Then write one sentence: the most surprising thing I noticed only after the first minute was...",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "n": 2,
+   "title": "A question you can really test",
+   "question": "How do I turn 'why?' into a question I can answer with a test?",
+   "minutes": 30,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In your ten-minute watch you probably wondered about something. Why did the ants turn left? Why did the leaf fold? Little children ask 'why?' all day, and the questions are good. But some questions you can answer with a test at home today, some need a lab, and some a test cannot answer at all, such as 'which song is the most beautiful?'. Today you will sort questions into those kinds, and then sharpen one until you could really test it.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 14H40V58H8Z"
+       ],
+       [
+        "paper",
+        "M44 14H76V58H44Z"
+       ],
+       [
+        "paper",
+        "M80 14H112V58H80Z"
+       ],
+       [
+        "red",
+        "M16 40L22 46L32 30"
+       ],
+       [
+        "dark",
+        "M52 38H68M52 44H68M52 50H64"
+       ],
+       [
+        "thin",
+        "M88 34L104 52M104 34L88 52"
+       ]
+      ],
+      "text": [
+       [
+        24,
+        68,
+        "test at home"
+       ],
+       [
+        60,
+        68,
+        "needs a lab"
+       ],
+       [
+        96,
+        68,
+        "no test"
+       ]
+      ],
+      "caption": "Three cards side by side. The first has a tick, the second has lines of writing, the third has a cross."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Sort ten questions, then sharpen one",
+     "need": "Ten small slips of paper, a pencil, three bowls or three corners of a table, and a grown-up or friend to sort with.",
+     "steps": [
+      {
+       "t": "Write these on slips, one each: 'Does a lemon float or sink?' 'Why is the sky blue?' 'Which is the best colour?' 'Do seeds sprout faster in the dark?' 'What is inside a black hole?' 'Does warm water dissolve sugar faster than cold?' 'Is it wrong to cut down a tree?' 'How long does a candle of a given size stay lit under a glass?' 'Which kitchen towel soaks up the most water?' 'Do ants prefer sugar or salt?'. Add two questions of your own."
+      },
+      {
+       "t": "Make three places: I can test this at home today / someone could test it with special tools / a test cannot answer this. Put each slip where you think it belongs. Say why, out loud."
+      },
+      {
+       "t": "Choose one slip from the first place, for example 'Which kitchen towel soaks up the most water?'. Make it sharper by answering three things: what exactly will I change? what exactly will I measure? what will I keep the same?"
+      },
+      {
+       "t": "Write your sharp question as one sentence, and then your prediction, a guess written so that a test could show it was wrong: 'I think towel A will soak up more than towel B, because it has a rougher surface.'",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M14 14H106V42H14Z"
+         ],
+         [
+          "dark",
+          "M20 24H100M20 32H88"
+         ],
+         [
+          "red",
+          "M14 52H106"
+         ],
+         [
+          "thin",
+          "M20 62H100"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          76,
+          "question  /  I will change  /  I will measure  /  I keep the same"
+         ]
+        ],
+        "caption": "A page with a question at the top and lines below it for what changes, what is measured and what stays the same."
+       }
+      },
+      {
+       "t": "You need not run the test yet. Keep your plan: in the next session you will learn what makes a test fair, and you can use it then."
+      }
+     ],
+     "record": [
+      {
+       "k": "athome",
+       "label": "How many slips did you put in 'I can test at home'?",
+       "unit": ""
+      },
+      {
+       "k": "mypredict",
+       "label": "My prediction in a few words",
+       "unit": ""
+      }
+     ],
+     "safety": "Choose a question that needs only safe things: no flames, no mains electricity, no sharp tools, no deep water on your own."
+    },
+    {
+     "type": "predict",
+     "q": "Which of these is the best question to test at home?",
+     "options": [
+      "Why do plants exist?",
+      "Do bean seeds sprout faster on a bright window sill than in a dark cupboard?",
+      "Is a mango better than a banana?"
+     ],
+     "answer": 1,
+     "why": "The second question names what you change (light or dark), what you measure (days until a sprout shows) and what you keep the same (the seeds, the water, the cup, the warmth). The first is a huge question that people have discussed for ages, and a test at home cannot settle it. The third depends on what each person likes, so there is no number to measure. Those questions are not silly: they just need other ways of thinking, such as asking many people or talking together."
+    },
+    {
+     "type": "know",
+     "title": "Question, guess, test",
+     "text": "A good testable question has three parts. Something you can change. Something you can measure. Everything else kept the same. 'Does it matter?' is a start, but 'Does the temperature of the water change how many seconds the sugar takes to vanish?' is a question you can test.\n\nA hypothesis is a guess, and a good one is written so that a test could show it wrong. 'Warm water dissolves sugar faster' can be wrong: you might find it does not. 'Sugar sometimes dissolves' cannot be wrong, so it teaches nothing. A prediction is what you expect to see if your guess is right, in numbers if possible.\n\nBeing wrong is useful. If your test shows your guess was wrong, you have learned something, and you ask a better question.",
+     "unit": "sci.how-we-know.asking-questions"
+    },
+    {
+     "type": "people",
+     "who": "C. V. Raman",
+     "when": "1888 to 1970",
+     "where": "Chennai, Kolkata, Bengaluru, and a ship on the sea in 1921",
+     "text": "On a voyage home from England in 1921, Raman looked at the deep blue of the Mediterranean and asked a question. The famous English physicist Lord Rayleigh had said the sea is blue because it reflects the blue sky. Raman did not think that was the whole answer, and he did not simply say so: he tested it on the ship with simple instruments, as the story is told, and then at home. He wrote that the colour of the deep sea is its own effect, caused by the way water molecules scatter light. His question about light going through matter led, in 1928, to the effect that carries his name. He won the Nobel Prize in Physics in 1930, the first Asian to win a science Nobel.",
+     "credit": "K. S. Krishnan worked with Raman in 1928 when the effect was first seen, but he did not share the prize."
+    },
+    {
+     "type": "history",
+     "title": "The first person to say 'test it'",
+     "text": "About a thousand years ago, in Cairo, Ibn al-Haytham (about 965 to about 1040) wrote the Book of Optics. People before him had argued about how we see: did the eye send out rays, or did light come into the eye? He did not only argue. He built a dark room with a tiny hole, lit candles outside, and watched where the light fell. He wrote, in words to this effect, that a person who seeks the truth should doubt even the great writers, and test their ideas. Historians say his habit of testing ideas in a planned way helped build what we now call experimental science, along with work done in many other places and times.",
+     "when": "about the year 1011 to 1021"
+    },
+    {
+     "type": "open",
+     "q": "Is there one 'scientific method' that every scientist follows?",
+     "views": [
+      {
+       "who": "Many school books",
+       "view": "Yes: ask a question, make a guess, test, record, conclude. It is a tidy story about how to work."
+      },
+      {
+       "who": "The philosopher Karl Popper (1902 to 1994)",
+       "view": "What makes an idea scientific is that it can be tested and shown wrong, so scientists should try hard to prove their own ideas wrong."
+      },
+      {
+       "who": "The historian Thomas Kuhn (1922 to 1996)",
+       "view": "Science often runs along settled rules for a long time, and then a big surprise forces a whole new way of thinking."
+      },
+      {
+       "who": "The philosopher Paul Feyerabend (1924 to 1994)",
+       "view": "There is no single method that has always worked, and scientists have used many different ways."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your sharp question, your prediction, and what you will change, measure and keep the same, on one page. This is a plan, and you will use it later.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "fair",
+   "n": 3,
+   "title": "Change one thing",
+   "question": "How can I be sure the warm water is the reason the sugar vanished faster?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Remember the plan you wrote last time? Today you learn how to make a plan fair. Meenakshi says warm water dissolves sugar faster. Her cousin Arjun says it makes no difference. They each try it. Meenakshi uses a big glass of warm water and stirs hard. Arjun uses a small glass of cold water and does not stir. Whose result do you trust? Neither one. Too many things were different. If you change many things at once, you cannot tell which one mattered. This is the fair test, and it is the biggest idea in learning about the world by trying things.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 20H38V56H14Z"
+       ],
+       [
+        "paper",
+        "M70 26H88V56H70Z"
+       ],
+       [
+        "fill",
+        "M16 40H36V56H16Z"
+       ],
+       [
+        "fill",
+        "M72 44H86V56H72Z"
+       ],
+       [
+        "red",
+        "M44 38L62 38M60 36L62 38L60 40"
+       ]
+      ],
+      "text": [
+       [
+        26,
+        66,
+        "big, warm, stirred"
+       ],
+       [
+        78,
+        66,
+        "small, cold, not"
+       ],
+       [
+        54,
+        28,
+        "VS"
+       ]
+      ],
+      "caption": "Two glasses. The left is big and full of water. The right is smaller with less water. Between them are the words VS."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A kitchen test: sugar in cold and warm water",
+     "need": "Two matching clear glasses or steel tumblers, a measuring cup or the same small cup used each time, sugar, a teaspoon, a spoon for stirring, cold water from the fridge or tap, warm tap water (as warm as is comfortable for washing hands), a phone stopwatch, paper and pencil.",
+     "steps": [
+      {
+       "t": "Write on your page: I CHANGE the water temperature (cold or warm). I MEASURE the seconds until I can no longer see sugar grains at the bottom. I KEEP THE SAME: the glass, the amount of water (same cup, same level), the amount of sugar (one level teaspoon), the stirring (one slow stir, a full circle, each second), who stirs, who times."
+      },
+      {
+       "t": "Fill one glass with one cup of cold water and the other with one cup of warm water. Pour the sugar into the first glass and start the stopwatch at the same moment."
+      },
+      {
+       "t": "Stir once every second. Stop the watch when the water looks clear and no grains rest on the bottom. Write the seconds under 'cold'.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M40 16H80V64H40Z"
+         ],
+         [
+          "fill",
+          "M40 40H80V64H40Z"
+         ],
+         [
+          "thin",
+          "M60 8V36"
+         ],
+         [
+          "red",
+          "M50 30C56 34 64 34 70 30"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          74,
+          "same stirring every time"
+         ]
+        ],
+        "caption": "A glass of water with a spoon in it. A red curve inside the glass shows a slow stir."
+       }
+      },
+      {
+       "t": "Do the same with the warm water. Use fresh water and a fresh teaspoon of sugar."
+      },
+      {
+       "t": "Repeat the whole thing three times for each temperature. Swap which glass holds the warm water each time, because maybe one glass has something special about it."
+      },
+      {
+       "t": "Write all six numbers in a table. Find the average of the three cold runs and of the three warm runs: add the three numbers and divide by 3."
+      }
+     ],
+     "record": [
+      {
+       "k": "cold1",
+       "label": "Cold, run 1",
+       "unit": "s"
+      },
+      {
+       "k": "cold2",
+       "label": "Cold, run 2",
+       "unit": "s"
+      },
+      {
+       "k": "cold3",
+       "label": "Cold, run 3",
+       "unit": "s"
+      },
+      {
+       "k": "warm1",
+       "label": "Warm, run 1",
+       "unit": "s"
+      },
+      {
+       "k": "warm2",
+       "label": "Warm, run 2",
+       "unit": "s"
+      },
+      {
+       "k": "warm3",
+       "label": "Warm, run 3",
+       "unit": "s"
+      }
+     ],
+     "safety": "Use warm water from the tap only: never boiling water and never a kettle on your own. A grown-up checks that the water is not hot. Wipe up spills at once."
+    },
+    {
+     "type": "predict",
+     "q": "Meenakshi did the test again, but this time she stirred the warm glass faster. The warm glass cleared quickly. What can she say?",
+     "options": [
+      "Warm water dissolves sugar faster",
+      "She cannot tell, because she changed two things: warmth and stirring",
+      "Stirring does not matter"
+     ],
+     "answer": 1,
+     "why": "Changing two things at once is the classic mistake. Faster stirring alone can make sugar vanish faster, so the quick result could come from the stirring, the warmth, or both. To find out, she must keep the stirring the same every time and change only the temperature. If you chose the first answer, many people would too: the answer might even be right, but her test would not show it."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many things you change at once",
+      "min": 1,
+      "max": 4,
+      "start": 1,
+      "unit": "",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "Change one thing. If the sugar vanishes faster, you know the reason: it is the one thing you changed."
+       },
+       {
+        "at": [
+         2,
+         2
+        ],
+        "say": "Change two things. If the result changes, you cannot tell which of the two did it, or whether it took both."
+       },
+       {
+        "at": [
+         3,
+         4
+        ],
+        "say": "Change three or more. Now there are many possible reasons for any result, and the test cannot tell them apart."
+       }
+      ]
+     },
+     "do": "Slide from 1 to 4 and read what each number lets you say.",
+     "see": "This is why a fair test changes one thing, measures one thing, and keeps everything else the same. Compare it with your own test: what did you keep the same? Your cold average came out near {cold1} to {cold3} seconds and warm near {warm1} to {warm3}. If the two groups of three overlap, you may need more runs."
+    },
+    {
+     "type": "know",
+     "title": "The three kinds of thing in a test",
+     "text": "Scientists give names to the parts. The thing you change on purpose is the independent variable (here: water temperature). The thing you measure is the dependent variable (here: seconds). Everything else you keep the same is the set of controlled variables (glass, sugar, water amount, stirring).\n\nA second idea is repeating. One run might be lucky. Three or more runs show whether the results sit close together, or jump around. If they jump a lot, something in your test is not under control yet.\n\nA third idea is to write your method clearly. If another person can follow your steps and get similar results, the finding is much more believable. You will practise that in session 11.",
+     "unit": "sci.how-we-know.fair-tests"
+    },
+    {
+     "type": "know",
+     "title": "Being safe is part of the method",
+     "text": "Real scientists plan safety before they start: what could go wrong, who needs to help, what to wear, what to do after. The warm water in your test, the grown-up who checked it, and the wiped floor were not extras. A plan that is unsafe is not a good plan, however clever the question.",
+     "unit": "sci.how-we-know.safe-practical-work"
+    },
+    {
+     "type": "people",
+     "who": "E. K. Janaki Ammal",
+     "when": "1897 to 1984",
+     "where": "Thalassery in Kerala, Coimbatore, England and back in India",
+     "text": "Janaki Ammal studied plants. She worked on sugarcane at the Sugarcane Breeding Station in Coimbatore, and in England she studied the number of chromosomes in many plants, including magnolias, at the John Innes institute. Plant breeding depends on fair comparisons: you grow different crosses side by side in the same soil, the same sun and the same water, and see which does best. After returning to India she also worked with the Botanical Survey of India. She was one of the first Indian women scientists in botany.",
+     "credit": "For many years her work was little known outside plant science."
+    },
+    {
+     "type": "history",
+     "title": "Twelve sailors and a fair test",
+     "text": "In 1747, on the British ship HMS Salisbury, the doctor James Lind (1716 to 1794) was faced with sailors suffering from scurvy, a disease that killed many on long sea voyages. He took twelve sick men, kept them in the same part of the ship on the same food, and gave different treatments to six pairs. The two men who were given oranges and a lemon got better quickly. Lind had made a fair comparison, and his small trial is often told as an early example. But his findings were not taken up fast: the British navy gave lemon juice to all its sailors only decades later. A good test is not enough: people also have to believe the result and act on it.",
+     "when": "1747"
+    },
+    {
+     "type": "open",
+     "q": "Can any test ever be perfectly fair?",
+     "views": [
+      {
+       "who": "Experimenters in laboratories",
+       "view": "Control as many things as you can, keep the room, the tools and the timing the same."
+      },
+      {
+       "who": "The statistician Ronald Fisher (1890 to 1962)",
+       "view": "Some differences you cannot control or even know about. Choose which things get which treatment by chance (tossing a coin) so the unknown differences even out."
+      },
+      {
+       "who": "Scientists who study living things in the wild",
+       "view": "A forest or a coral reef cannot be put in a box, so they compare many places, repeat for many years and say how sure they are."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make a table of your six numbers and two averages. Underneath, write: I changed ___. I measured ___. I kept the same ___. My test was fair because ___. It was not perfect because ___.",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "measure",
+   "n": 4,
+   "title": "Measure it again",
+   "question": "Why do I get a different number every time I measure the same thing?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Measure your study table with your hand span. Now ask someone else to measure it with theirs. The numbers are different, and neither of you is wrong: hands are different sizes. Now step on a bathroom scale twice. Sometimes the number changes by a little. Every measurement is a close guess. Good scientists do not hide this wobble. They measure it, they say how big it is, and they make it smaller.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M20 26H100V36H20Z"
+       ],
+       [
+        "thin",
+        "M20 40V46M40 40V46M60 40V46M80 40V46M100 40V46"
+       ],
+       [
+        "fill",
+        "M26 14H46V24H26Z"
+       ],
+       [
+        "fill",
+        "M66 14H88V24H66Z"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        10,
+        "my hand: 7 spans"
+       ],
+       [
+        78,
+        10,
+        "your hand: 6"
+       ],
+       [
+        60,
+        60,
+        "same table"
+       ]
+      ],
+      "caption": "A table with tick marks along its edge. Two hands, one smaller and one bigger, are above it with different counts."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Ten drops of a paper cup-cake case",
+     "need": "A paper cup-cake case (or a small coffee filter), a chair or a table edge, a phone or clock with a stopwatch, a pencil, paper, a helper. Optional: a kitchen scale.",
+     "steps": [
+      {
+       "t": "Mark a spot on the wall at the height of your shoulder. The helper will always drop the case from there, with it held flat, from the same height each time."
+      },
+      {
+       "t": "You hold the stopwatch. The helper drops. Start when the helper lets go, and stop when the case touches the floor. Write the time to one decimal place, in seconds.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M56 14H64V22H56Z"
+         ],
+         [
+          "red",
+          "M60 26V54M58 51L60 55L62 51"
+         ],
+         [
+          "thin",
+          "M30 62H90"
+         ],
+         [
+          "paper",
+          "M54 10H66V14H54Z"
+         ]
+        ],
+        "text": [
+         [
+          84,
+          26,
+          "drop from the same place"
+         ],
+         [
+          60,
+          72,
+          "time to the floor"
+         ]
+        ],
+        "caption": "A paper case held at the top of an arrow pointing down towards the floor line."
+       }
+      },
+      {
+       "t": "Do ten drops. Write each time in a list. Do not skip a drop because it looks 'wrong': a wobbly number is also information."
+      },
+      {
+       "t": "Find the fastest, the slowest, and the range: slowest minus fastest."
+      },
+      {
+       "t": "Add all ten and divide by 10 to find the average."
+      },
+      {
+       "t": "Swap jobs. Now the helper times and you drop. Is your average the same as the helper's? What changed?"
+      }
+     ],
+     "record": [
+      {
+       "k": "fastest",
+       "label": "Fastest fall",
+       "unit": "s"
+      },
+      {
+       "k": "slowest",
+       "label": "Slowest fall",
+       "unit": "s"
+      },
+      {
+       "k": "avgFall",
+       "label": "Average of ten",
+       "unit": "s"
+      }
+     ],
+     "safety": "Drop it from shoulder height only. Stay away from stairs and windows."
+    },
+    {
+     "type": "predict",
+     "q": "You drop the same paper case from the same height ten times. What will your ten times be like?",
+     "options": [
+      "All exactly the same",
+      "Slightly different each time, grouped around one middle number",
+      "Wildly different, with no pattern at all"
+     ],
+     "answer": 1,
+     "why": "Small differences come from a lot of little things: your thumb on the stopwatch, the air currents, the way the case tilts. Most times land close together around a middle number, with a few further away. If you chose 'exactly the same', that is how we wish measuring worked. Your times were between {fastest} and {slowest}, and the average was {avgFall}. If any time was very far from the others, look at what happened on that drop. Something different may have happened."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "How many times you repeat your measurement",
+      "min": 1,
+      "max": 20,
+      "start": 3,
+      "unit": "times",
+      "show": [
+       {
+        "at": [
+         1,
+         1
+        ],
+        "say": "One measurement. It could be a lucky or unlucky one, and you cannot tell how far off it is."
+       },
+       {
+        "at": [
+         2,
+         4
+        ],
+        "say": "A few measurements. You start to see the spread, but the average can still move a lot if you add one more."
+       },
+       {
+        "at": [
+         5,
+         12
+        ],
+        "say": "The average settles down, and the spread shows how reliable your measurement is."
+       },
+       {
+        "at": [
+         13,
+         20
+        ],
+        "say": "The average changes very little with each new measurement. More repeats help, but with less and less gain."
+       }
+      ]
+     },
+     "do": "Slide the number of repeats from 1 to 20.",
+     "see": "Repeating does not remove the wobble, but it lets you see it and shrink its effect on the average. Compare with your ten drops: how did your average change as you added each new time?"
+    },
+    {
+     "type": "know",
+     "title": "Error is not a mistake",
+     "text": "A mistake is when you read the wrong mark. Error is the small difference between what you measured and the true size, and it is in every measurement. Some error is random: sometimes a bit too high, sometimes a bit too low. Repeating and averaging helps with that. Another kind is steady: a ruler whose end is worn off, a scale that reads 20 g when empty. Repeating does not fix a steady error. You find it by checking your tool against a known thing, and by measuring the same thing with a different tool.\n\nA good measurement has a unit, a number, and an honest 'give or take'. 'My case takes about 1.4 s to fall, give or take 0.2' tells another person how far to trust you.\n\nA home scale and a stopwatch are good tools. Keep them steady and use them the same way each time.",
+     "unit": "sci.how-we-know.measuring-things"
+    },
+    {
+     "type": "math",
+     "title": "Average and range",
+     "text": "The average (the mean) is a fair middle. Add the numbers, then divide by how many there are. The range is the gap between the biggest and the smallest number. Together they tell you where the middle is and how wide the wobble is. These numbers are made up for practice, not from a real test.",
+     "worked": [
+      {
+       "t": "Five drop times in seconds (practice numbers)",
+       "eq": "1.9, 2.1, 2.0, 2.3, 1.8"
+      },
+      {
+       "t": "Add them",
+       "eq": "1.9 + 2.1 + 2.0 + 2.3 + 1.8 = 10.1"
+      },
+      {
+       "t": "Divide by 5",
+       "eq": "10.1 ÷ 5 = 2.02 s"
+      },
+      {
+       "t": "Range: biggest minus smallest",
+       "eq": "2.3 − 1.8 = 0.5 s"
+      },
+      {
+       "t": "Say it honestly",
+       "eq": "about 2.0 s, and the times were spread over 0.5 s"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Six times in seconds (practice numbers): 3.1, 2.9, 3.0, 3.4, 2.8, 3.0. What is the average, and what is the range?",
+       "a": "Sum 18.2, average about 3.03 s; range 3.4 − 2.8 = 0.6 s",
+       "hint": "Add all six, then divide by 6."
+      },
+      {
+       "q": "Use your own ten drops: what are your average and range?",
+       "a": "Answers depend on the child's own numbers: they should add all ten and divide by 10, and subtract the smallest from the biggest.",
+       "hint": "Use {fastest}, {slowest} and {avgFall}."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Anna Mani",
+     "when": "1918 to 2001",
+     "where": "Peermade in Kerala, Chennai, Bengaluru, Pune",
+     "text": "Anna Mani grew up in Kerala and studied physics. In 1940 she began research at the Indian Institute of Science in Bengaluru under C. V. Raman. In 1948 she joined the India Meteorological Department in Pune. India at the time used instruments bought from abroad to measure weather. Mani worked to make India able to build its own: she made and tested instruments for measuring rain, wind and the strength of sunlight. She set up stations across the country from about 1957 and 1958 to measure sunshine, and she wrote books on solar radiation over India. She retired in 1976 as a deputy director general, and later studied how much sun and wind India could use for energy.",
+     "credit": "Her work on measuring tools and standards is little known compared with the weather forecasts people see on TV."
+    },
+    {
+     "type": "history",
+     "title": "Everyone measuring the same way",
+     "text": "Long ago, people who built cities and traded across long distances needed shared measures. In the cities of the Indus Valley, about 4,500 years ago, archaeologists found small stone weights, made carefully, whose sizes go up in regular steps such as 1, 2, 4, 8. Traders far apart could weigh goods in the same units. After independence, India began to move to the metric system in the late 1950s, so that everyone could use metres and kilograms. A shared unit is a kind of agreement. It means a number from one place can be trusted in another.",
+     "when": "about 2500 BCE, and the 1950s"
+    },
+    {
+     "type": "open",
+     "q": "Can a measurement ever be exact?",
+     "views": [
+      {
+       "who": "Experts in measurement (metrologists)",
+       "view": "No measurement is exact, and a number without its 'give or take' is incomplete. They work on shrinking the wobble, and in 2019 the kilogram was redefined in terms of a constant of nature rather than a lump of metal."
+      },
+      {
+       "who": "Physicists who study very small things",
+       "view": "For the very small, there are limits to how well some pairs of things can be known at the same time, as the quantum rules say."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw a number line from {fastest} to {slowest} seconds and mark each of your ten drops as a dot. Circle the average. Write one sentence: the wobble came from...",
+     "kind": "measure"
+    }
+   ]
+  },
+  {
+   "id": "record",
+   "n": 5,
+   "title": "Let the numbers show a picture",
+   "question": "How do I write down what I find so that anyone can see the pattern at a glance?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Imagine twenty numbers in a long line of writing: 41, 38, 30, 22, 14, 9, 8, 9, 14, 21, 30, 38. Can you see the story in them? Now imagine the same numbers drawn as dots joined by a line, going down and then up. At once you see a valley. A table keeps the numbers tidy, a tally keeps count while things happen, and a graph shows the shape. Today you collect a day of real numbers from the sky itself.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M12 66H108M12 66V10"
+       ],
+       [
+        "fill",
+        "M20 16L34 28L48 44L62 56L76 46L90 30L104 18"
+       ],
+       [
+        "soft",
+        "M20 16L34 28L48 44L62 56L76 46L90 30L104 18"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "time of day"
+       ],
+       [
+        16,
+        8,
+        "length"
+       ]
+      ],
+      "caption": "A simple line going down and then up, like a valley, between two axes labelled time of day and length."
+     }
+    },
+    {
+     "type": "try",
+     "title": "A shadow through the day",
+     "need": "A straight stick, pencil or a thick drinking straw stuck upright in a lump of clay or a bottle cap with putty, a piece of paper or flat ground in the sun, a ruler, a pencil, a clock, a sunny day.",
+     "steps": [
+      {
+       "t": "Put the clay with the stick on a flat sheet of paper in a sunny place that stays sunny all day (a balcony or a terrace). Tape the paper down so it does not move. Never look at the sun."
+      },
+      {
+       "t": "Every hour from about 8 in the morning to about 4 in the afternoon, mark the tip of the shadow on the paper and write the time beside it. Do not move the paper or the stick.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M58 46H64V60H58Z"
+         ],
+         [
+          "thin",
+          "M61 46L34 56M61 46L61 62M61 46L92 56"
+         ],
+         [
+          "red",
+          "M32 55A2 2 0 1 0 36 55A2 2 0 1 0 32 55ZM59 62A2 2 0 1 0 63 62A2 2 0 1 0 59 62ZM90 55A2 2 0 1 0 94 55A2 2 0 1 0 90 55Z"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          70,
+          "morning"
+         ],
+         [
+          62,
+          74,
+          "noon"
+         ],
+         [
+          96,
+          70,
+          "afternoon"
+         ]
+        ],
+        "caption": "A stick standing upright with three shadows drawn from its base. Dots mark the tips of the shadows in the morning, noon and afternoon."
+       }
+      },
+      {
+       "t": "When the day is over, measure the length of each shadow from the base of the stick to each mark. Write time and length in a table: two columns."
+      },
+      {
+       "t": "Which hour had the shortest shadow? In which direction did the shadow point in the morning? In the afternoon?"
+      },
+      {
+       "t": "If clouds hide the sun for some hours, mark the gap on your table with a dash. Never make up a number for a missing time."
+      }
+     ],
+     "record": [
+      {
+       "k": "shadowFirst",
+       "label": "Shadow length at the first mark",
+       "unit": "cm"
+      },
+      {
+       "k": "shadowShortest",
+       "label": "Shortest shadow of the day",
+       "unit": "cm"
+      },
+      {
+       "k": "shortestTime",
+       "label": "Time of the shortest shadow",
+       "unit": ""
+      }
+     ],
+     "safety": "Never look straight at the sun. Stay where it is safe to leave the paper outside, and keep away from roof edges."
+    },
+    {
+     "type": "predict",
+     "q": "As the hours pass from morning to afternoon, what will the graph of shadow length look like?",
+     "options": [
+      "A line that climbs all day",
+      "Down and then up, like a valley",
+      "A flat line, since the stick does not move"
+     ],
+     "answer": 1,
+     "why": "The sun climbs in the sky in the morning, so shadows get shorter, and sinks in the afternoon, so shadows get longer again. The shortest shadow comes when the sun is highest, which is called solar noon. That is not exactly 12 o'clock by the clock. All of India keeps one time (Indian Standard Time), so the sun is highest at different clock times in different places: later in Gujarat and earlier in Arunachal. Yours was at {shortestTime}."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "curve",
+      "speed": [
+       10,
+       40,
+       25
+      ],
+      "spin": [
+       0,
+       10,
+       0
+      ]
+     },
+     "do": "Keep the speed at 25. Kick with spin 0, then 5, then 10. Make a small table with three rows: spin, and how the path bends (not at all / a bit / a lot). Then try speed 10 and speed 40 with spin 5.",
+     "see": "Your table is a record, and the paths are a picture of it. Notice what you can say now that you could not with one kick: spin bends the path more, and a faster kick bends it less. This is a simple picture of a real effect, not a full model. A graph does for numbers what these paths do for kicks: it puts many results where your eyes can compare them."
+    },
+    {
+     "type": "know",
+     "title": "Tables, tallies and graphs",
+     "text": "A table keeps your numbers in neat rows. Put units in the heading, such as 'length (cm)', not in every box. A tally is for counting things while they happen: make four upright lines and cross them with a fifth, so you can count in fives afterwards. A bar graph is best when the groups are separate, such as 'number of sparrows, crows and pigeons'. A line graph is best when one thing changes smoothly with another, such as shadow length across the hours.\n\nA good graph has a title, labelled sides (axes) with units, an even scale (the same number of cm of paper for each step), and the points marked clearly. If you join the points, ask yourself whether the thing really changes smoothly between them. If two points are an hour apart, you do not know what happened in between, only what probably did.",
+     "unit": "math.data.sorting-and-tallies"
+    },
+    {
+     "type": "math",
+     "title": "Draw your shadow graph",
+     "text": "Choose a scale, and plot each point. These practice numbers are made up to show the steps. Use your own numbers in your book.",
+     "worked": [
+      {
+       "t": "Practice table (made up): time and shadow length",
+       "eq": "9:00 → 40 cm, 11:00 → 18 cm, 13:00 → 8 cm, 15:00 → 22 cm, 17:00 → 45 cm"
+      },
+      {
+       "t": "Choose a scale for the side with length: the longest is 45 cm, and the paper is about 12 cm tall, so 1 cm of paper can stand for 5 cm of shadow",
+       "eq": "45 ÷ 5 = 9 cm of paper"
+      },
+      {
+       "t": "Choose a scale for time: one big square for each hour from 9 to 17",
+       "eq": "9 squares"
+      },
+      {
+       "t": "Mark each point with a dot, then join them with a smooth line.",
+       "eq": "the line makes a valley"
+      },
+      {
+       "t": "Read the graph at 12:00 by looking up from 12 to the line",
+       "eq": "about 12 cm (a reading, not a measurement)"
+      }
+     ],
+     "ask": [
+      {
+       "q": "In the practice table, how much shorter is the shadow at 13:00 than at 9:00?",
+       "a": "40 − 8 = 32 cm",
+       "hint": "Subtract the smaller from the bigger."
+      },
+      {
+       "q": "Why is the reading at 12:00 a reading and not a measurement?",
+       "a": "Nobody measured at 12:00. We estimated from the line between the points.",
+       "hint": "Look at the times in the table."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Florence Nightingale",
+     "when": "1820 to 1910",
+     "where": "England, Scutari (now in Turkey), and her writing about India",
+     "text": "Nightingale is remembered as a nurse, but she was also a keen counter. After the Crimean War she collected records of how many soldiers died of disease compared with wounds, and she drew them as a bold circular chart so that politicians who would not read tables could see it at a glance. She also wrote about the health of people in India and argued that clean water and drains mattered. She was, as it is told, one of the first women welcomed into the Royal Statistical Society in the 1850s. Her charts show how a picture can persuade where a table does not.",
+     "credit": "The records she used were kept by many clerks and army doctors whose names are mostly lost."
+    },
+    {
+     "type": "history",
+     "title": "Counting a whole country",
+     "text": "How many farms grow rice? How many children go to school? To find out, you could count every one, which takes years. Prasanta Chandra Mahalanobis (1893 to 1972), who set up the Indian Statistical Institute in Kolkata in 1931, helped to show another way: choose a small, careful sample, with places picked by chance, and measure that. In 1950 India started the National Sample Survey, and its methods were noticed around the world. The idea needed good tables, honest tallies and many people who walked from house to house and wrote down what they were told.",
+     "when": "1931 and 1950"
+    },
+    {
+     "type": "open",
+     "q": "Can a graph ever mislead, even when every number is true?",
+     "views": [
+      {
+       "who": "People who design charts",
+       "view": "Yes. If the side of a bar chart starts at 50 instead of 0, a small difference looks huge. Many argue that bars should always start at zero."
+      },
+      {
+       "who": "Other chart designers",
+       "view": "For a line that shows change, such as temperature, it is fine to zoom in, as long as the axis is clearly labelled."
+      },
+      {
+       "who": "Statisticians",
+       "view": "Always ask what was left out, how many were counted, and who chose the scale."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your own shadow graph with a title, labels with units, and an even scale. Mark where the shortest shadow was and write the clock time.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "cause",
+   "n": 6,
+   "title": "Together is not the same as because",
+   "question": "When two things go up together, does one make the other happen?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "In many places, months when more ice-cream is sold are also the months when more people drown. Both numbers rise and fall together. Should we ban ice-cream? Nobody thinks so. In hot months more people buy ice-cream, and in hot months more people swim, and more swimmers means more drownings. The heat is behind both. This is one of the most useful ideas you will ever learn about evidence: two things that go together are not always causing each other.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M56 10A8 8 0 1 0 72 10A8 8 0 1 0 56 10Z"
+       ],
+       [
+        "thin",
+        "M64 20L26 44M64 20L96 44"
+       ],
+       [
+        "paper",
+        "M10 46H42V62H10Z"
+       ],
+       [
+        "paper",
+        "M80 46H112V62H80Z"
+       ]
+      ],
+      "text": [
+       [
+        28,
+        72,
+        "ice-cream sold"
+       ],
+       [
+        96,
+        72,
+        "swimmers"
+       ],
+       [
+        64,
+        6,
+        "heat"
+       ]
+      ],
+      "caption": "A sun at the top with a line going down to each of two boxes. The left box says ice-cream sold and the right box says swimmers."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Feet and reading: a pattern with something hiding behind it",
+     "need": "A ruler or measuring tape, a sheet of paper, a pencil, a phone timer, one short printed paragraph from a newspaper, and at least 8 people of very different ages: family, neighbours, friends.",
+     "steps": [
+      {
+       "t": "For each person, measure their longest foot on a sheet of paper, from heel to the end of the longest toe, and write it in cm."
+      },
+      {
+       "t": "Ask them to read the paragraph aloud for one minute. Count how many words they get through. A little child who cannot read yet scores 0. Write it down.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 10H54V54H20Z"
+         ],
+         [
+          "dark",
+          "M26 18H48M26 24H48M26 30H48M26 36H44"
+         ],
+         [
+          "fill",
+          "M70 48H96V56H70Z"
+         ],
+         [
+          "thin",
+          "M70 48V40M96 48V40"
+         ]
+        ],
+        "text": [
+         [
+          82,
+          34,
+          "foot (cm)"
+         ],
+         [
+          40,
+          64,
+          "words in 1 minute"
+         ]
+        ],
+        "caption": "A page of printed text on the left and a foot measured by a ruler on the right."
+       }
+      },
+      {
+       "t": "Make a table with three columns: the person's name (or a letter), foot length, words read. If someone is shy, use a letter."
+      },
+      {
+       "t": "Look at your table. Do people with longer feet read more words? Draw a graph: foot along the bottom, words up the side, one dot for each person."
+      },
+      {
+       "t": "Now the big question. Do big feet make people read faster? Do you think reading makes feet grow? Or is something else behind both?"
+      }
+     ],
+     "record": [
+      {
+       "k": "people",
+       "label": "How many people you measured",
+       "unit": ""
+      },
+      {
+       "k": "pattern",
+       "label": "Did longer feet read more words? (yes, no or mixed)",
+       "unit": ""
+      }
+     ],
+     "safety": "Only ask people who want to join in, and never show their numbers with names unless they say yes."
+    },
+    {
+     "type": "predict",
+     "q": "People with bigger feet read more words a minute. Why?",
+     "options": [
+      "Big feet help the eyes to read faster",
+      "Reading makes your feet grow",
+      "Something else is behind both, such as age and years of practice"
+     ],
+     "answer": 2,
+     "why": "Young children have small feet and have had little time to learn to read. Teenagers and grown-ups have bigger feet and years of reading. Age (and learning) is behind both. This hidden third thing is called a confounder. If you chose one of the first two, you were doing what everyone does: looking for a cause between the two things you measured. Always ask 'is there a third thing?'."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "count",
+      "items": "🌞",
+      "total": 10,
+      "pick": "hot days in the practice table"
+     },
+     "wish": "A small scatter picture: two sets of bars (ice-creams sold and swimmers) that both rise when the child slides a hidden 'heat' slider, so they see both follow the third thing.",
+     "do": "Look at the practice table in the maths box below. Tap one sun for each day that was hotter than 35 degrees.",
+     "see": "You will find that the days with the most ice-cream and the most swimmers are the hot ones. Counting is the first step. The next step is asking what sits behind the pattern."
+    },
+    {
+     "type": "know",
+     "title": "Four reasons two things go together",
+     "text": "When A and B go up and down together, there are four possible reasons. A makes B happen. B makes A happen. A third thing, C, makes both happen (the heat). Or it is a coincidence, a chance match, which is easy to find when you look at lots of things.\n\nThe best way to tell them apart is an experiment: change A on purpose, with a fair test, and see if B changes. You cannot always do that. You cannot put people on a hot beach for a year to see what happens. In that case scientists use many kinds of evidence: do the two things go together in many places and times? Does the cause come before the effect? Is there a way it could work? Does the effect get bigger when the cause gets bigger? Even then, they say how sure they are.",
+     "unit": "sci.how-we-know.questioning-evidence"
+    },
+    {
+     "type": "math",
+     "title": "Reading a table of two things",
+     "text": "These ten days are made up for practice. Look for days when both numbers are high, then ask what else could be behind them.",
+     "worked": [
+      {
+       "t": "Practice table: day, high temperature (°C), ice-creams sold, swimmers",
+       "eq": "1: 28, 40, 12 | 2: 31, 60, 25 | 3: 36, 150, 70 | 4: 38, 190, 85 | 5: 29, 45, 15 | 6: 37, 170, 80 | 7: 33, 90, 40 | 8: 35, 120, 55 | 9: 30, 50, 20 | 10: 39, 210, 95"
+      },
+      {
+       "t": "Count the days above 35 °C",
+       "eq": "days 3, 4, 6, 10: 4 days (day 8 is exactly 35)"
+      },
+      {
+       "t": "On those days, did both numbers go up?",
+       "eq": "yes: all four have 150 or more ice-creams and 70 or more swimmers"
+      },
+      {
+       "t": "Does that show that ice-cream makes people swim?",
+       "eq": "no: heat is behind both"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is the average number of ice-creams sold across the 10 days?",
+       "a": "Total is 1,125, so the average is 112.5",
+       "hint": "Add the ten numbers in the ice-cream column and divide by 10: 40 + 60 + 150 + 190 + 45 + 170 + 90 + 120 + 50 + 210."
+      },
+      {
+       "q": "Think of two other things that rise together in the hot months. What could be the hidden third thing?",
+       "a": "For example: sales of fans and sales of cold drinks; the heat.",
+       "hint": "Think of what you do more of when it is hot."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Alice Stewart",
+     "when": "1906 to 2002",
+     "where": "Oxford, England",
+     "text": "Stewart was a doctor and researcher. In the 1950s she collected information from mothers of children who had died of cancer and compared them with mothers of healthy children. She found something that doctors did not expect: the mothers of the children with cancer had more often had X-ray pictures taken during pregnancy. Her careful comparison, reported in 1956, suggested that the pattern might be a cause. At first many doctors doubted her, and X-rays of pregnant women continued for years. Later work confirmed that the risk was real, and the practice changed. She is a good example of someone who took a pattern seriously, checked for hidden third things, and kept pressing when others did not want to listen.",
+     "credit": "She worked with the statistician George Kneale, whose careful counting of the data was key to her results."
+    },
+    {
+     "type": "history",
+     "title": "The pump and the neighbour",
+     "text": "In 1854 in London, a doctor called John Snow marked the deaths from cholera on a map, and saw that they clustered around one water pump in Broad Street. He argued that the water carried the sickness. A local clergyman, Henry Whitehead, who knew the families, helped him by finding people the doctors had missed. Between them they found that people who had drunk the water got ill more often. It was an early case of using a map and local knowledge to separate a cause from a coincidence. You can meet more of this story in the Microbes journey.",
+     "when": "1854"
+    },
+    {
+     "type": "open",
+     "q": "Does what we eat change how long we live?",
+     "views": [
+      {
+       "who": "Scientists who survey many people over many years",
+       "view": "They find patterns, for example between eating certain foods and later health, but cannot be sure of the cause because people who eat differently also live differently."
+      },
+      {
+       "who": "Scientists who run careful trials",
+       "view": "The strongest evidence comes from changing one thing on purpose and comparing groups, but some foods cannot be tested this way for a lifetime."
+      },
+      {
+       "who": "Many nutrition researchers",
+       "view": "We need both kinds of evidence, and they sometimes disagree, so answers are still being worked out."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Draw your feet-and-reading graph. Then write: the hidden third thing is ___, and I know because ___. Add another pair of things that go together but do not cause each other.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "blind",
+   "n": 7,
+   "title": "Don't let your own hope fool you",
+   "question": "How can I tell if my tongue, or my hope, is tricking me?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Fatima says her favourite brand of biscuit tastes much better than the other. She knows which is which, because she can see the packet. Would she say the same if the biscuits came on two plain plates? The way we expect something to be changes what we notice. Scientists know this about themselves, so they build tests that stop hope and habit from getting in the way. The trick is to hide which is which, and let chance decide the order.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M14 20H50V48H14Z"
+       ],
+       [
+        "paper",
+        "M70 20H106V48H70Z"
+       ],
+       [
+        "fill",
+        "M24 34A8 8 0 1 0 40 34A8 8 0 1 0 24 34Z"
+       ],
+       [
+        "fill",
+        "M80 34A8 8 0 1 0 96 34A8 8 0 1 0 80 34Z"
+       ],
+       [
+        "red",
+        "M14 14H50M70 14H106"
+       ]
+      ],
+      "text": [
+       [
+        32,
+        58,
+        "A: packet seen"
+       ],
+       [
+        88,
+        58,
+        "B: packet seen"
+       ],
+       [
+        60,
+        74,
+        "What if the packets are hidden?"
+       ]
+      ],
+      "caption": "Two plates with a round biscuit on each. Above each plate is a red line that shows a hidden packet."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Can you tell them apart with your nose pinched?",
+     "need": "A blindfold (a scarf), a helper, two foods you eat happily and that are safe to chew, such as a peeled apple and a peeled raw potato, a small plate, paper and pencil, a coin, water to rinse your mouth.",
+     "steps": [
+      {
+       "t": "The helper grates or cuts both foods into small, soft pieces of about the same size so that texture gives fewer clues. Check that you are not allergic to either and that the pieces are small enough to chew safely."
+      },
+      {
+       "t": "Sit down and put on the blindfold. Pinch your nose shut with your fingers, hard, so no air gets in or out through the nose."
+      },
+      {
+       "t": "For each round, the helper tosses the coin without telling you: heads means apple, tails means potato. The helper puts one piece in your mouth. You chew and say 'A' or 'B' (A is apple, B is potato). The helper writes your answer and the real one. Rinse with water between rounds.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M22 30A8 8 0 1 0 38 30A8 8 0 1 0 22 30Z"
+         ],
+         [
+          "fill",
+          "M64 22H82V38H64Z"
+         ],
+         [
+          "red",
+          "M50 56L50 66M60 56L60 66"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          48,
+          "A"
+         ],
+         [
+          74,
+          48,
+          "B"
+         ],
+         [
+          56,
+          76,
+          "nose pinched, eyes covered"
+         ]
+        ],
+        "caption": "Two shapes labelled A and B above a nose and eyes drawn as closed marks."
+       }
+      },
+      {
+       "t": "Do 10 rounds with your nose pinched. Count how many you got right."
+      },
+      {
+       "t": "Now do 10 more rounds with your nose open, still blindfolded. Count again."
+      },
+      {
+       "t": "Swap with your helper, if they want to."
+      }
+     ],
+     "record": [
+      {
+       "k": "pinchRight",
+       "label": "Right answers out of 10, nose pinched",
+       "unit": ""
+      },
+      {
+       "k": "openRight",
+       "label": "Right answers out of 10, nose open",
+       "unit": ""
+      }
+     ],
+     "safety": "Use only foods you know you are not allergic to, in small soft pieces, and never put food in a mouth that is not ready. Stop at once if you cough or choke. Never taste anything you cannot name."
+    },
+    {
+     "type": "predict",
+     "q": "With your nose pinched, how many of the 10 do you think you will get right?",
+     "options": [
+      "Nearly all 10, because tongues are good at tasting",
+      "About half, as if guessing",
+      "Fewer than half"
+     ],
+     "answer": 1,
+     "why": "Your tongue can tell sweet, sour, salty, bitter and savoury. A lot of what we call flavour comes from smell, because air with the smell rises from the back of the mouth to the nose. With the nose pinched, many people find two foods much harder to tell apart, though the feel of a food (crunchy or soft) can still give a clue. Your own numbers are {pinchRight} right with a pinched nose and {openRight} with the nose open. If the pinched nose result is close to 5, you were close to guessing. The next part shows how to judge a number like that."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Right answers out of 10 rounds",
+      "min": 0,
+      "max": 10,
+      "start": 5,
+      "unit": "right",
+      "show": [
+       {
+        "at": [
+         0,
+         4
+        ],
+        "say": "Fewer than half right. Guessing often gives this, and it is not a sign of a special skill."
+       },
+       {
+        "at": [
+         5,
+         6
+        ],
+        "say": "About 5 right is what guessing gives on average. 6 happens by luck quite often."
+       },
+       {
+        "at": [
+         7,
+         7
+        ],
+        "say": "7 right: guessing gives 7 or more about 1 time in 6. Not strong evidence yet."
+       },
+       {
+        "at": [
+         8,
+         8
+        ],
+        "say": "8 right: guessing gives 8 or more about 1 time in 18. Some evidence of real skill."
+       },
+       {
+        "at": [
+         9,
+         10
+        ],
+        "say": "9 or 10 right: guessing gives this about 1 time in 90 for 9 or more. Strong evidence you really can tell the difference."
+       }
+      ]
+     },
+     "do": "Slide the number right and read what it tells you about luck.",
+     "see": "Compare with your own scores. Does guessing explain them? Because the helper chose the order by coin, you could not find a pattern, and nobody could give you hints. That is what makes it a blind test."
+    },
+    {
+     "type": "know",
+     "title": "Blind tests, controls and placebos",
+     "text": "A blind test hides some facts from the people being tested. In a double-blind test, the people doing the test and the people being tested both do not know which is which until the end. That stops people from giving hints without knowing it.\n\nA control is the group or round where you leave out the thing you are testing, so you can compare. In a medicine trial, one group gets the medicine and one gets a placebo, a pill that looks the same but has nothing in it that should work. People who think they are being treated sometimes feel better, especially with pain, tiredness or sleep. That is the placebo effect, and it is real, but it does not mean the pill worked. Without the control group, we could not tell the medicine's effect from hope.\n\nOne of the earliest blind tests that people still talk about was in 1784. The French king asked a group of scientists, including Benjamin Franklin and Antoine Lavoisier, to test Franz Mesmer's claim of curing people with an invisible force. They used blindfolds, and found that the effects came from what people expected, not from the force.\n\nTo be fair to patients, trials have strict rules and are checked by independent groups. The Body journey looks at how pain and healing work.",
+     "unit": "sci.health.medicines-and-poisons"
+    },
+    {
+     "type": "know",
+     "title": "Luck has a shape",
+     "text": "If you toss a coin 10 times, you will not always get 5 heads. Sometimes 4, sometimes 7, rarely 10. A handful of results from chance can look special. We use counting to find out how rare a result is. That is how you can say 'this is probably not luck' or 'this could easily be luck'.",
+     "unit": "math.probability.likely-and-unlikely"
+    },
+    {
+     "type": "math",
+     "title": "All ten right by luck",
+     "text": "Each round has two answers, and a guess is right half the time. The number of different ways 10 guesses can turn out is found by multiplying 2 by itself 10 times.",
+     "worked": [
+      {
+       "t": "One round has 2 possible results",
+       "eq": "2"
+      },
+      {
+       "t": "Two rounds",
+       "eq": "2 × 2 = 4"
+      },
+      {
+       "t": "Ten rounds",
+       "eq": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 1,024"
+      },
+      {
+       "t": "Only one of the 1,024 ways is 'all ten right'",
+       "eq": "1 chance in 1,024"
+      }
+     ],
+     "ask": [
+      {
+       "q": "What is the chance of getting all 5 right out of 5 rounds by guessing?",
+       "a": "1 in 32, because 2 × 2 × 2 × 2 × 2 = 32.",
+       "hint": "Multiply 2 five times."
+      },
+      {
+       "q": "A friend says she can taste which cup has milk poured first. How many cups would you test, and how would you choose their order?",
+       "a": "At least 8 or 10, in an order chosen by coin tosses, with her not told the order.",
+       "hint": "Think about the coin and the blindfold."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Muriel Bristol and Ronald Fisher",
+     "when": "the 1920s",
+     "where": "Rothamsted Experimental Station, England",
+     "text": "The story, as Fisher told it in a book in 1935, is that Dr Muriel Bristol, a scientist who studied algae, said she could tell by taste whether milk or tea had been poured into the cup first. Fisher and a colleague decided to test her. They prepared eight cups, four each way, in a random order, and she tasted without seeing. Fisher used this to explain how to design a test: if she guessed, all eight right would happen by chance only once in 70 times. The details have been retold many times, so treat the story as a lesson more than a record.",
+     "credit": "Bristol is usually remembered only as 'the lady tasting tea', but she was a scientist in her own right."
+    },
+    {
+     "type": "open",
+     "q": "Can a placebo ever be used honestly?",
+     "views": [
+      {
+       "who": "Some researchers, such as Ted Kaptchuk and colleagues",
+       "view": "In a few small studies, patients who were told openly that their pill was a placebo still reported feeling better, perhaps because of care and attention."
+      },
+      {
+       "who": "Other doctors and scientists",
+       "view": "Those studies are small and rely on how people feel, so they are not proof, and a placebo should never replace a medicine that works."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your two scores, and say whether guessing can explain them. Then write one thing in your own life that you have always believed because you expected it, and how you could test it blind.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "wrong",
+   "n": 8,
+   "title": "Being wrong, and changing your mind",
+   "question": "What do scientists do when they find out that they were wrong?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Which falls faster, a heavy cricket ball or a light table-tennis ball? Most people say the heavy one. For about two thousand years, wise people agreed. Then people tested it. Being wrong is not a shame in science. It is how science moves. The shameful thing is to keep saying a thing after the evidence has shown it to be wrong. Today you will test an old idea yourself and then meet three famous changes of mind.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M26 22A10 10 0 1 0 46 22A10 10 0 1 0 26 22Z"
+       ],
+       [
+        "fill",
+        "M73 22A5 5 0 1 0 83 22A5 5 0 1 0 73 22Z"
+       ],
+       [
+        "red",
+        "M36 36V62M78 36V62"
+       ],
+       [
+        "thin",
+        "M20 66H100"
+       ]
+      ],
+      "text": [
+       [
+        36,
+        10,
+        "heavy"
+       ],
+       [
+        78,
+        10,
+        "light"
+       ],
+       [
+        60,
+        76,
+        "which lands first?"
+       ]
+      ],
+      "caption": "A large ball and a small ball at the top with arrows pointing down towards the floor line."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Two things, one drop",
+     "need": "A heavy book (a thick one), a flat sheet of paper, a pillow or soft rug to land on, a helper (optional).",
+     "steps": [
+      {
+       "t": "Stand over the pillow. Hold the book in one hand and the flat paper in the other, both at the same height, at about waist height. Let go of both together. Which lands first?"
+      },
+      {
+       "t": "Crumple the paper tightly into a ball. Drop the book and the paper ball together from the same height. Which lands first now?"
+      },
+      {
+       "t": "Put the flat sheet on top of the book so that the sheet sits on the cover. Drop them together. Does the sheet stay on the book?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "fill",
+          "M44 38H76V48H44Z"
+         ],
+         [
+          "paper",
+          "M44 34H76V37H44Z"
+         ],
+         [
+          "red",
+          "M60 52V66M58 63L60 67L62 63"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          28,
+          "paper rides on the book"
+         ]
+        ],
+        "caption": "A thick book with a thin sheet of paper lying on top of it and an arrow pointing down."
+       }
+      },
+      {
+       "t": "Write what happened each time. Did it match what you predicted?"
+      }
+     ],
+     "record": [
+      {
+       "k": "flatFirst",
+       "label": "Flat paper and book: which landed first?",
+       "unit": ""
+      },
+      {
+       "k": "ballFirst",
+       "label": "Paper ball and book: which landed first?",
+       "unit": ""
+      },
+      {
+       "k": "onBook",
+       "label": "Paper on the book: did it stay on?",
+       "unit": ""
+      }
+     ],
+     "safety": "Drop only soft things or books onto a pillow, never over feet or from a height."
+    },
+    {
+     "type": "predict",
+     "q": "The paper ball and the heavy book are dropped together. What happens?",
+     "options": [
+      "The book lands well before the ball",
+      "They land at almost the same time",
+      "The paper ball lands first"
+     ],
+     "answer": 1,
+     "why": "Gravity pulls things down at the same rate, whatever their weight, if there is little air in the way. A flat sheet drifts down slowly because the air pushes up against its large flat surface. Crumpled into a ball, the paper has far less surface and falls almost with the book. When the sheet sits on top of the book, the book clears the air and the sheet stays. In 1971 on the Moon, where there is almost no air, the astronaut David Scott dropped a hammer and a feather together, and both landed together. If you thought the heavy book would win, you were thinking like most people for a very long time."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "anim",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M10 72H110"
+       ],
+       [
+        "fill",
+        "M22 14A8 8 0 1 0 38 14A8 8 0 1 0 22 14Z"
+       ],
+       [
+        "fill",
+        "M50 14A4 4 0 1 0 58 14A4 4 0 1 0 50 14Z"
+       ],
+       [
+        "paper",
+        "M76 10H98V13H76Z"
+       ]
+      ],
+      "moves": [
+       {
+        "item": 1,
+        "path": "M30 14 L30 64",
+        "dur": 1.4,
+        "loop": true
+       },
+       {
+        "item": 2,
+        "path": "M54 14 L54 64",
+        "dur": 1.4,
+        "loop": true
+       },
+       {
+        "item": 3,
+        "path": "M87 11 C77 28 99 40 87 64",
+        "dur": 4,
+        "loop": true
+       }
+      ],
+      "caption": "A big ball and a small ball fall together and land together. A flat sheet of paper drifts and lands much later."
+     },
+     "do": "Watch the three things fall again and again.",
+     "see": "The big and the small ball fall together. The flat paper drifts and falls slowly because of the air. The old idea 'heavier falls faster' was not foolish: in everyday life, with air, it is often what we see. It was incomplete."
+    },
+    {
+     "type": "know",
+     "title": "From the Earth in the middle to the Sun in the middle",
+     "text": "About 1,900 years ago Claudius Ptolemy, working in Alexandria, wrote a careful book that put the Earth still in the centre with the Sun, Moon and planets going around it. It predicted the positions of planets well enough to be used for about 1,400 years. But there were other ideas. In India, Aryabhata, around the year 499, wrote that the Earth spins, which explains why stars seem to move across the night sky. In Kerala, Nilakantha Somayaji (1444 to 1544) wrote a model in which most of the planets go around the Sun, and the Sun goes around the Earth. In 1543 Nicolaus Copernicus published a book with the Sun in the centre and the planets, including the Earth, going around it.\n\nThe change was slow, and not because people were foolish. Good measurements of planets, and Galileo's telescope, in 1609 and after, gave evidence that the Sun-centred picture fitted better. Even now we know that the Sun itself is not at the centre of anything: it travels around our galaxy.",
+     "unit": "sci.sky.history-of-astronomy"
+    },
+    {
+     "type": "history",
+     "title": "The stomach germ that doctors would not believe",
+     "text": "For most of the 20th century, doctors taught that stomach ulcers came from stress and too much acid, because it was said that no germ could live in a stomach full of acid. In 1982 in Perth, Australia, Barry Marshall and Robin Warren found a spiral-shaped bacterium, now called Helicobacter pylori, in the stomachs of people with ulcers, and suggested it was the cause. Many doctors did not believe them. In 1984 Marshall drank a culture of the bacteria, as he reported, and developed stomach inflammation, and later showed that ulcers could be cured with antibiotics. In 2005 they were awarded the Nobel Prize. Notice that nobody cheated: doctors had good reasons for their old belief, and then better evidence arrived. The Microbes journey has more about the tiny beings in our bodies.",
+     "when": "1982 to 2005"
+    },
+    {
+     "type": "know",
+     "title": "The continents that moved",
+     "text": "Look at a map of the world. The east coast of South America seems to fit against the west coast of Africa. In 1912 the German scientist Alfred Wegener suggested that the continents were once joined and slowly drifted apart. He pointed to matching rocks and matching fossils on different sides of the ocean. But he could not explain what force could push whole continents, and many geologists rejected his idea. In the 1950s and 1960s, maps of the sea floor and studies of magnetism in rocks showed new evidence: the sea floor spreads from long underwater ridges, carrying continents with it. Today we say the Earth's hard outer shell is broken into plates. India is on one: it moves north and east by about 5 cm a year, and pushed up the Himalaya.",
+     "unit": "sci.planet-earth.volcanoes-and-earthquakes",
+     "wish": "Continents shown as shapes sliding slowly from one old joined shape to today's shape, with a slider for millions of years."
+    },
+    {
+     "type": "people",
+     "who": "Marie Tharp",
+     "when": "1920 to 2006",
+     "where": "New York, USA",
+     "text": "Marie Tharp, a geologist and mapmaker, worked with Bruce Heezen at Columbia University. Women were not allowed on research ships at the time, so he went to sea and she stayed on shore to turn his measurements of ocean depth into maps. In the early 1950s she noticed that a deep valley ran down the middle of the Mid-Atlantic Ridge. She suggested it might be a place where the sea floor was pulling apart. As it is reported, Heezen first dismissed this idea, and then came to accept it. Her maps helped to convince scientists that continents move.",
+     "credit": "Her maps were often credited in print to Heezen, and she was kept off research ships in the early years."
+    },
+    {
+     "type": "open",
+     "q": "Was Wegener right too early, or was he wrong at the time?",
+     "views": [
+      {
+       "who": "Historians who defend the geologists of the time",
+       "view": "His idea had no working force behind it, and the geologists who asked for one were doing their job. The evidence that came later is what made the idea strong."
+      },
+      {
+       "who": "Other historians",
+       "view": "Many geologists dismissed him because he was an outsider who studied weather, and that closed minds. The idea deserved a fairer hearing."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write about a time you changed your mind because of something you saw or heard. What made you change it? How did it feel? Is it a good thing for a scientist to say 'I was wrong'?",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "model",
+   "n": 9,
+   "title": "A map is not the place",
+   "question": "A map or a toy plane is not the real thing, so why do scientists use them, and how do they know if one is good?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Look at a map of your town, then step outside. The map has no smells, no dust, no people. Roads are lines, and houses are small squares. A toy aeroplane has no engines inside and cannot carry anyone. And yet maps and toy planes are used all the time to find the way, to design a real plane and to test how air flows round it. A model is something simpler than the real thing that keeps the parts that matter for a question and leaves out the rest. It does not need to be true in every way. It needs to be useful for one question.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 12H52V68H8Z"
+       ],
+       [
+        "thin",
+        "M14 22H46M14 34L46 30M14 46H46M30 14V62"
+       ],
+       [
+        "fill",
+        "M70 52H110V60H70Z"
+       ],
+       [
+        "fill",
+        "M80 52L88 38L96 52Z"
+       ],
+       [
+        "thin",
+        "M68 40H112"
+       ]
+      ],
+      "text": [
+       [
+        30,
+        74,
+        "a map"
+       ],
+       [
+        90,
+        74,
+        "a real place has more"
+       ]
+      ],
+      "caption": "On the left a map with lines for roads. On the right a simple drawing of a house on the ground to show that the real place has more than a map."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Map your room, then test your map",
+     "need": "Squared paper or plain paper, a ruler, a pencil, a tape measure or string and ruler, your own feet, a helper.",
+     "steps": [
+      {
+       "t": "Walk along one wall of your room, heel to toe, counting your steps. Do the same along the other wall. Write both counts."
+      },
+      {
+       "t": "Measure one of your own feet in cm. Multiply by the number of steps to get the length of each wall in cm. (Or measure each wall with a tape.)"
+      },
+      {
+       "t": "Choose a scale: 1 cm on paper stands for 50 cm in the room. Work out how long each wall will be on paper. Draw the room as a rectangle. Draw the door, the window and two big things such as a bed and a cupboard, in the right places.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 14H100V64H20Z"
+         ],
+         [
+          "fill",
+          "M26 18H46V32H26Z"
+         ],
+         [
+          "cut",
+          "M56 14H72"
+         ],
+         [
+          "thin",
+          "M20 70H40M20 68V72M40 68V72"
+         ]
+        ],
+        "text": [
+         [
+          30,
+          78,
+          "1 cm = 50 cm"
+         ],
+         [
+          62,
+          12,
+          "window"
+         ]
+        ],
+        "caption": "A rectangle for a room with a bed shape in one corner and a window gap in the top wall. At the bottom is a small line showing the scale."
+       }
+      },
+      {
+       "t": "Now predict: how many heel-to-toe steps will it take to walk from the door to the window? Use your map and ruler to work it out BEFORE walking. Write the number."
+      },
+      {
+       "t": "Walk it, counting your steps. Write the real number. How far off was your map? What did the map leave out that made it wrong?"
+      }
+     ],
+     "record": [
+      {
+       "k": "predSteps",
+       "label": "Steps my map predicted, door to window",
+       "unit": ""
+      },
+      {
+       "k": "realSteps",
+       "label": "Steps I really walked",
+       "unit": ""
+      }
+     ],
+     "safety": "Clear the floor of anything you could trip on first."
+    },
+    {
+     "type": "predict",
+     "q": "On a map where 1 cm stands for 5 km, two towns are 6 cm apart in a straight line. How far apart are they in real life?",
+     "options": [
+      "About 11 km",
+      "About 30 km",
+      "About 60 km"
+     ],
+     "answer": 1,
+     "why": "Each centimetre is 5 km, so 6 cm is 6 × 5 = 30 km. A road between them would be longer, because roads bend and a straight line on a map is not a road. That is an example of what a map leaves out. If you got 11, you may have added 5 and 6. The scale is a multiplier, not something you add."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Distance between two towns on the map",
+      "min": 1,
+      "max": 20,
+      "start": 6,
+      "unit": "cm",
+      "show": [
+       {
+        "at": [
+         1,
+         2
+        ],
+        "say": "5 to 10 km: a short drive, or a long walk."
+       },
+       {
+        "at": [
+         3,
+         5
+        ],
+        "say": "15 to 25 km: a bus ride of about an hour, depending on the road."
+       },
+       {
+        "at": [
+         6,
+         10
+        ],
+        "say": "30 to 50 km: this is the size of a long journey between two towns."
+       },
+       {
+        "at": [
+         11,
+         15
+        ],
+        "say": "55 to 75 km: far enough to need a train or a long drive."
+       },
+       {
+        "at": [
+         16,
+         20
+        ],
+        "say": "80 to 100 km: a day trip in many parts of India."
+       }
+      ]
+     },
+     "do": "The scale is 1 cm : 5 km. Slide the map distance and say the real distance before you read the words.",
+     "see": "The model works because it keeps one thing exactly (the proportion between distances) and drops others (hills, bends, houses). Your room map did the same. You predicted {predSteps} steps and walked {realSteps}. Whatever the gap, it is information about your model."
+    },
+    {
+     "type": "know",
+     "title": "What a model is for",
+     "text": "A model is a stand-in for something too big, too small, too far, too slow, too dangerous or too complicated to study directly. A map is a model of a place. A diagram of the heart is a model. A toy plane in a wind tunnel is a model of a real plane. A set of equations that predicts the monsoon is a model too.\n\nA good model keeps the parts that matter for your question, makes predictions you can check, and says what it leaves out. A statistician, George Box, is often quoted as saying that all models are wrong but some are useful. 'Wrong' here means 'not the full thing', and 'useful' means 'it lets us do something.'\n\nThe test of a model is to use it to predict something, then check against the real thing. When the prediction fails, the model is changed or thrown away. This is what you did with your room map.",
+     "unit": "sci.how-we-know.models-and-diagrams"
+    },
+    {
+     "type": "math",
+     "title": "Scale: a ratio you can use",
+     "text": "A scale is a ratio: one number on the model for another number in the real thing. To go from the map to real life, multiply. To go from real life to the map, divide.",
+     "worked": [
+      {
+       "t": "A room is 400 cm long and 300 cm wide. The scale is 1 cm : 50 cm. Divide each length by 50",
+       "eq": "400 ÷ 50 = 8 cm and 300 ÷ 50 = 6 cm"
+      },
+      {
+       "t": "On the map, a cupboard is 2 cm long. How long is it really? Multiply by 50",
+       "eq": "2 × 50 = 100 cm"
+      },
+      {
+       "t": "A different map uses 1 cm : 5 km. Two cities are 14 cm apart. Multiply",
+       "eq": "14 × 5 = 70 km"
+      }
+     ],
+     "ask": [
+      {
+       "q": "On a map with 1 cm : 10 km, a river is 7 cm long. How long is it in real life?",
+       "a": "70 km",
+       "hint": "Multiply 7 by 10."
+      },
+      {
+       "q": "Your classroom is 8 m long. The scale is 1 cm : 2 m. How long is it on paper?",
+       "a": "4 cm",
+       "hint": "Divide 8 by 2."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Nain Singh Rawat and the pundit surveyors",
+     "when": "about 1830 to 1882, and the years after",
+     "where": "Milam in Kumaon, Tibet, and the Survey of India",
+     "text": "Nain Singh Rawat grew up in the Johar valley of Kumaon and was trained by the Survey of India as one of the 'pundits', Indian explorers who mapped lands that British surveyors were not allowed to enter. He walked through Tibet in the 1860s disguised as a trader. To measure distance he was trained to take about 2,000 paces to every mile, and he counted them on a string of 100 beads, a changed Buddhist rosary, dropping one bead at each hundred. He mapped the route to Lhasa and worked out its position and height. Your room map and your steps use the same method.",
+     "credit": "Radhanath Sikdar, a mathematician from Kolkata who worked for the Survey, is credited in the stories as the first to calculate that a peak then called Peak XV was the highest, around 1852. The pundits' names were seldom printed on the maps they made."
+    },
+    {
+     "type": "history",
+     "title": "Measuring a whole country",
+     "text": "In 1802 in Madras (now Chennai), William Lambton began the Great Trigonometrical Survey of India, a plan to measure and map the whole land by building a chain of triangles across it. A careful baseline was measured on the ground, and the triangles built from it, so any distance could be worked out from angles. The work took decades, and it depended on many Indian workers and surveyors who carried heavy instruments from place to place. The map was a model of India, built from measurement upon measurement.",
+     "when": "from 1802"
+    },
+    {
+     "type": "open",
+     "q": "How far ahead can anyone forecast the weather or the monsoon?",
+     "views": [
+      {
+       "who": "India's weather scientists",
+       "view": "Models of the air and sea now let forecasters predict rain a few days ahead quite well, and they also issue a forecast for the whole monsoon season, though the details of where and when rain falls are harder."
+      },
+      {
+       "who": "Edward Lorenz (1917 to 2008) and other scientists who study chaos",
+       "view": "Tiny differences in the starting air grow so fast that detailed forecasts are limited to about two weeks, however good the model."
+      },
+      {
+       "who": "Villagers and farmers who watch local signs",
+       "view": "Many keep careful records of winds, birds and clouds, and some of this knowledge could be tested and added to the models."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Stick your room map into your book with its scale. Write what it shows well, what it leaves out, and whether your prediction came true.",
+     "kind": "draw"
+    }
+   ]
+  },
+  {
+   "id": "unknown",
+   "n": 10,
+   "title": "We don't know yet",
+   "question": "If scientists have not found out everything, why should anyone trust science?",
+   "minutes": 35,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "Ask an adult a few hard questions. What was there before the universe? Why do we dream? What is the invisible stuff that holds galaxies together? They will not be able to answer all of them, and neither can anyone in the world. Saying 'we don't know yet' is not a weakness in science. It is how science finds its next questions. The surprising thing is that we can trust what we do know, and also be honest about what we do not.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "fill",
+        "M32 40A28 28 0 1 0 88 40A28 28 0 1 0 32 40Z"
+       ],
+       [
+        "paper",
+        "M42 40A18 18 0 1 0 78 40A18 18 0 1 0 42 40Z"
+       ],
+       [
+        "red",
+        "M60 22V58M42 40H78"
+       ],
+       [
+        "thin",
+        "M20 40H8M112 40H100"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "what we know has an edge"
+       ]
+      ],
+      "caption": "A large circle with a smaller circle inside it and a question-mark-like cross in the middle. The edge of the circle shows where knowledge ends."
+     }
+    },
+    {
+     "type": "try",
+     "title": "The sealed box",
+     "need": "A small box with a lid or a tin that can be shut and taped (a shoe box is fine), things to hide such as a marble, a coin, a spoon, a pinch of rice or sand, a kitchen scale, tape, paper, a pencil, and a helper who hides things.",
+     "steps": [
+      {
+       "t": "Close your eyes while your helper puts one or two small things into the box, shuts it and tapes it. You must not see inside."
+      },
+      {
+       "t": "You may shake it, tilt it, tap it, listen, weigh it and smell it. You may not open it. Make a list of your clues: what each test told you.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M36 24H84V52H36Z"
+         ],
+         [
+          "thin",
+          "M24 30L30 34M24 46L30 42M96 30L90 34M96 46L90 42"
+         ],
+         [
+          "red",
+          "M60 14V22"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          64,
+          "shake, tilt, tap, weigh"
+         ],
+         [
+          60,
+          10,
+          "?"
+         ]
+        ],
+        "caption": "A closed box with short lines on both sides to show shaking, and a question mark above it."
+       }
+      },
+      {
+       "t": "Write your best idea of what is inside. This is your model. Then say how sure you are, from 1 (a wild guess) to 5 (nearly certain)."
+      },
+      {
+       "t": "Make one prediction from your model: 'If I tilt the box slowly to the left, I should hear ___.' Then test it. Does it fit?"
+      },
+      {
+       "t": "Open the box. Was your model right, partly right, or wrong? What did each clue really tell you? Which clue misled you?"
+      }
+     ],
+     "record": [
+      {
+       "k": "guess",
+       "label": "What I thought was inside (a few words)",
+       "unit": ""
+      },
+      {
+       "k": "sure",
+       "label": "How sure I was before opening (1 to 5)",
+       "unit": ""
+      },
+      {
+       "k": "right",
+       "label": "Right, partly or wrong?",
+       "unit": ""
+      }
+     ],
+     "safety": "Use only safe, soft or small things such as marbles and coins, kept away from small children who might put them in their mouths."
+    },
+    {
+     "type": "predict",
+     "q": "Which is the best description of a scientific theory?",
+     "options": [
+      "A guess that nobody has checked",
+      "A big explanation that has been tested in many ways and explains a lot, and which predicts new things",
+      "A rule that can never change"
+     ],
+     "answer": 1,
+     "why": "In everyday talk, 'theory' means a hunch. In science it means nearly the opposite. A theory is an explanation that has stood up to many tests, in many places, by many people, and that predicts things nobody had looked for yet. The theory that germs cause many diseases, the theory that continents sit on moving plates, and the theory of evolution are all like this. A theory can still be improved, but the improvements usually come from adding to it, not throwing it away."
+    },
+    {
+     "type": "know",
+     "title": "What a theory is, and what 'we don't know yet' means",
+     "text": "Facts are things we have measured or seen. Laws describe a pattern that holds (things fall with the same speed in a vacuum). A theory explains why. Plate tectonics explains why mountains, earthquakes and volcanoes sit where they do. Germ theory explains why washing hands helps. A theory earns its place by predicting things and surviving tests, and it is kept until something better explains more.\n\nNewton's explanation of gravity is still used to send rockets to the Moon. Einstein's later explanation includes Newton's as a very good approximation for slow things and small gravity, and it also explains some things Newton could not. A good new theory does not throw out what worked: it explains why the old one worked, and where it stops.\n\nScientists keep two lists in their heads: what is well established, and what is still open. The way we have studied the inside of the Earth, with waves from earthquakes passing through it, is much like shaking your sealed box. Nobody has been there, and yet the model is strong. When people say 'we don't know yet', they mean the list of open things is real, and they are working on it.",
+     "unit": "sci.planet-earth.structure-of-earth"
+    },
+    {
+     "type": "math",
+     "title": "Reading 'give or take' and very slow things",
+     "text": "Slow speeds add up over long times. India moves north-east by about 5 cm a year. That sounds tiny. Multiply it by time.",
+     "worked": [
+      {
+       "t": "In 1,000 years, at 5 cm a year",
+       "eq": "5 × 1,000 = 5,000 cm = 50 m"
+      },
+      {
+       "t": "In 1,000,000 years, at 5 cm a year",
+       "eq": "5 × 1,000,000 = 5,000,000 cm = 50 km"
+      },
+      {
+       "t": "Say it honestly: the speed is measured with a 'give or take', so the answer has a 'give or take' as well",
+       "eq": "about 50 km, give or take"
+      }
+     ],
+     "ask": [
+      {
+       "q": "A continent moves 3 cm a year. How far does it move in 1,000,000 years?",
+       "a": "3,000,000 cm = 30 km",
+       "hint": "Multiply 3 by 1,000,000, then change cm to km: 100,000 cm make 1 km."
+      },
+      {
+       "q": "If you wanted to move 1 km at 5 cm a year, how many years would it take?",
+       "a": "100,000 cm ÷ 5 = 20,000 years",
+       "hint": "1 km is 100,000 cm. Divide by 5."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Vera Rubin",
+     "when": "1928 to 2016",
+     "where": "Washington D.C., Cornell, Palomar and Carnegie Institution, USA",
+     "text": "Vera Rubin was an American astronomer who measured how fast stars at the edges of galaxies go around. With her colleague Kent Ford and a very sensitive instrument, she found, in the 1970s, that they move much faster than the visible matter could explain. Something unseen seems to be pulling on them. Scientists call it dark matter, and nobody knows what it is. She was, as it is reported, the first woman allowed to make observations at the Palomar telescope, in 1965. She never won a Nobel Prize, though many astronomers think she should have.",
+     "credit": "Fritz Zwicky had noticed missing mass in clusters of galaxies in the 1930s, and Kent Ford built and used the instrument with her."
+    },
+    {
+     "type": "history",
+     "title": "Where the word 'scientist' came from",
+     "text": "Until the 1830s people who studied nature were called 'natural philosophers' or 'men of science'. In 1833 the English thinker William Whewell suggested a new word, 'scientist', at a meeting of the British Association. It first appeared in print in 1834, in his review of a book by Mary Somerville, a Scottish woman who wrote about many sciences and was one of the people the new word was needed for. Mary Somerville was among the first women to be known as a scientist. The idea that science is something people do together, over many years, grew with the word.",
+     "when": "1833 to 1834"
+    },
+    {
+     "type": "open",
+     "q": "What is dark matter, and is it there at all?",
+     "views": [
+      {
+       "who": "Many particle physicists",
+       "view": "It is a kind of matter we cannot see, made of particles that barely touch ordinary things, and they are building very sensitive detectors, deep underground, to catch one."
+      },
+      {
+       "who": "Mordehai Milgrom and others (from 1983)",
+       "view": "Maybe there is no dark matter at all, and gravity itself behaves a little differently when it is very weak. This idea is called MOND."
+      },
+      {
+       "who": "Many astronomers",
+       "view": "The dark matter idea explains a great deal in many places, but not everything, and the question is still wide open."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Make two lists in your book: 'What I know (and how I know)' and 'What nobody knows yet'. Put at least five things in each. Which question from the second list would you like to chase?",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "n": 11,
+   "title": "Who checks the checkers?",
+   "question": "How do scientists check one another, and what about knowledge that is older than laboratories?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "A headline says 'Study shows mangoes make you clever!'. Do you believe it? A good scientist's first move is to ask who is saying so and how they know. Anybody can make a mistake, including famous people, kind people and experts. So science has a habit: show your work, so others can check it, repeat it and argue with it. That habit is as important as any microscope. And there is another question: what about the things people have known for hundreds of years, long before there were laboratories?",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "paper",
+        "M8 14H38V58H8Z"
+       ],
+       [
+        "paper",
+        "M44 14H74V58H44Z"
+       ],
+       [
+        "paper",
+        "M80 14H110V58H80Z"
+       ],
+       [
+        "dark",
+        "M14 24H32M14 32H32M14 40H28M50 24H68M50 32H68M86 24H104M86 32H104"
+       ],
+       [
+        "red",
+        "M56 62L60 68L68 56"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "read, check, repeat"
+       ]
+      ],
+      "caption": "Three pages side by side, each with lines of text, and a red tick drawn below the middle page."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Your own journal club",
+     "need": "Your write-up of the sugar test from session 3, two or three family members or friends, a short advert or news claim (cut from a newspaper or read from a packet), paper, pencils, the same glasses, sugar and warm tap water as in session 3.",
+     "steps": [
+      {
+       "t": "Choose a claim from an advert or a news line, for example 'This health drink makes children taller.' Read it out."
+      },
+      {
+       "t": "Ask five questions, and give one point for each question the claim answers well: 1. Who says so, and who pays them? 2. How do they know: a test, or a story? 3. How many people or tries, and how big was the difference? 4. Was there a fair comparison, a control or a blind test? 5. Could a hidden third thing explain it?",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M20 12H100V64H20Z"
+         ],
+         [
+          "thin",
+          "M28 22H92M28 32H92M28 42H92M28 52H92"
+         ],
+         [
+          "red",
+          "M24 22L26 24M24 32L26 34M24 42L26 44M24 52L26 54"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          74,
+          "five questions, one point each"
+         ]
+        ],
+        "caption": "A page with five lines of writing and a red mark beside each line."
+       }
+      },
+      {
+       "t": "Now it is your turn to be questioned. Read out your sugar-test write-up to your helpers. Let them ask anything. Write down their questions."
+      },
+      {
+       "t": "Swap write-ups with a friend or family member. Follow their steps exactly and run their test. Do you get a similar result? If your numbers differ, list every difference between your test and theirs."
+      }
+     ],
+     "record": [
+      {
+       "k": "score",
+       "label": "Points the claim earned (0 to 5)",
+       "unit": ""
+      },
+      {
+       "k": "copy",
+       "label": "Did you get a similar result to your friend? (yes, no or partly)",
+       "unit": ""
+      }
+     ],
+     "safety": "Use warm water from the tap only, as in session 3, and a grown-up nearby."
+    },
+    {
+     "type": "predict",
+     "q": "A friend repeats your sugar test but gets different numbers. What is the best thing to do?",
+     "options": [
+      "Decide your friend must have made a mistake",
+      "Decide your test was wrong",
+      "Look for every difference between the two tests, then repeat to find out which one mattered"
+     ],
+     "answer": 2,
+     "why": "Both of you could be right. The glass, the warmth of the 'warm' water, the way of stirring or the sugar grains could differ. The mismatch is a clue, and it may point to a thing that matters more than you thought. When tests do not repeat, scientists often learn something new by hunting for the difference. Your own result was {copy}. If your friend got a different number every time, it may help to measure the water's warmth with a thermometer."
+    },
+    {
+     "type": "know",
+     "title": "Peer review, repeating and being checked",
+     "text": "When scientists finish a study they write it up in a paper, with the method, the numbers and the doubts. Other experts in the field, called referees, read it before a journal prints it. This is peer review. It catches mistakes, and it makes people explain their work more clearly. But it does not catch everything, and it is done by people who are busy. After a paper is printed, other scientists try to repeat the work. Sometimes the result holds. Sometimes it does not: a large effort to repeat 100 psychology studies, published in 2015, found that many did not give the same result. That discovery was not a failure of science. It was science checking itself.\n\nA journal club is a group that reads a paper together and questions it. It is the same idea at small scale, and you just did one.",
+     "unit": "sci.how-we-know.stories-of-discovery"
+    },
+    {
+     "type": "know",
+     "title": "Knowledge that is older than the laboratory",
+     "text": "Farmers have chosen seeds for thousands of years: saving seed from the plants that did best in their own fields, season after season. That is a long test with many repeats. In the tidal fields of Kerala, farmers grow the rice called Pokkali, which can stand salty, flooded fields. It has a geographical indication tag, and scientists at Kerala Agricultural University and elsewhere have studied it, and some of its salt tolerance has been put into new varieties. Fishing families all along India's coasts know about tides, winds and the movement of fish from generations of watching. And many forest communities know which plants heal.\n\nGood science respects this knowledge, and also tests it. Testing is not an insult: it is a way of taking a claim seriously. Some traditional remedies have been tested and found to help; some have been found useless, and some harmful. Never try a plant medicine on your own. Ask a grown-up and a doctor.",
+     "unit": "sci.plants.plant-variety"
+    },
+    {
+     "type": "people",
+     "who": "Kamala Sohonie",
+     "when": "1911 to 1998",
+     "where": "Indore, Mumbai, Bengaluru, Cambridge (UK)",
+     "text": "Kamala Sohonie studied biochemistry. She was first refused a place at the Indian Institute of Science in Bengaluru because she was a woman, and she kept pressing until she was admitted, as the story is told. She later did research in Cambridge. Back in India she studied neera, the sweet sap tapped from palm flower stalks, which many families drink, and found that it holds useful vitamins and iron. She tested a traditional drink with careful tests, showing how everyday food could be examined and its good qualities shown. She also studied the foods of poorer communities.",
+     "credit": "The communities who tapped and drank neera knew it was good for them long before the tests."
+    },
+    {
+     "type": "people",
+     "who": "Asima Chatterjee",
+     "when": "1917 to 2006",
+     "where": "Kolkata",
+     "text": "Asima Chatterjee was an organic chemist at the University of Calcutta, and was among the first women in India to earn a doctorate of science. She studied the chemistry of plants used in traditional medicine, including the Madagascar periwinkle, and her group worked on medicines from plants for epilepsy and malaria. A medicine for epilepsy developed from a plant called Marsilea minuta is often named as her best-known work. She was the first woman elected General President of the Indian Science Congress, in 1975. Her method took plant medicine seriously and tested it: separate the chemicals, test each one, and check whether it does what is claimed.",
+     "credit": "The healers and communities who first used these plants are rarely named in the papers."
+    },
+    {
+     "type": "open",
+     "q": "How do we respect the knowledge of communities and still test it, and who should share the benefits?",
+     "views": [
+      {
+       "who": "The Kani people of the Agasthya hills in Kerala",
+       "view": "In the 1980s Kani healers shared that the fruit of a plant they call arogyapacha helps against tiredness. Scientists at a Kerala research institute developed a medicine, Jeevani, from it, and an agreement was made to share benefits with the Kani. The healers called Plathis hold the right to pass the knowledge on."
+      },
+      {
+       "who": "Scientists at the institute",
+       "view": "Careful testing turned knowledge into a medicine and a way to share the income."
+      },
+      {
+       "who": "Critics, such as C. R. Bijoy (2007)",
+       "view": "The arrangement was praised around the world but left questions about how fairly the community gained, especially about their rights to forest land."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write a short note for the front of your book: three questions you will ask whenever someone tells you something is true, and one thing from older traditions that you would like to test with a grown-up.",
+     "kind": "write"
+    }
+   ]
+  },
+  {
+   "id": "mine",
+   "n": 12,
+   "title": "My own investigation",
+   "question": "Can I run a real investigation, start to finish, and write it up so that a stranger could repeat it?",
+   "minutes": 40,
+   "blocks": [
+    {
+     "type": "notice",
+     "text": "You have watched, asked, predicted, made a fair test, measured and averaged, drawn a graph, hunted a hidden cause, hidden which was which, changed your mind, built a model, said 'we don't know yet' and been checked by others. Real science does not go in a straight line: people jump back to an earlier step all the time, and the best questions often come from a result that surprised them. Today you put the pieces together in one investigation of your own, and write a report. It might take more than one sitting, and that is fine.",
+     "pic": {
+      "k": "draw",
+      "w": 120,
+      "h": 80,
+      "items": [
+       [
+        "thin",
+        "M60 10A28 28 0 1 1 59 10"
+       ],
+       [
+        "red",
+        "M60 10L66 14M60 10L66 6"
+       ],
+       [
+        "fill",
+        "M56 40A4 4 0 1 0 64 40A4 4 0 1 0 56 40Z"
+       ]
+      ],
+      "text": [
+       [
+        60,
+        76,
+        "watch, ask, test, measure, record, check, share, and ask again"
+       ]
+      ],
+      "caption": "A circle with an arrow, showing that the steps of an investigation go round and around."
+     }
+    },
+    {
+     "type": "try",
+     "title": "Run it and write it up",
+     "need": "Whatever your test needs, and your notebook. Pick one idea: Which kind of paper (tissue, newspaper, kitchen towel) soaks up the most water? Do moong beans sprout faster in light or in a dark cupboard? Which of two paper-plane folds flies further? Which cloth dries fastest on a line? Does warm or cold water melt an ice cube faster? Or your own question.",
+     "steps": [
+      {
+       "t": "Write your question, and your prediction with a reason. Show a grown-up and agree that it is safe: no flames, no mains electricity, no sharp tools, no deep water."
+      },
+      {
+       "t": "Plan: what will I change (only one thing)? what will I measure, and with what? what will I keep the same? how many times will I repeat? Write the steps so that a stranger could follow them."
+      },
+      {
+       "t": "Run it, with five repeats of each version if you can. Write each result straight away. Mark any that seem strange, but do not remove them.",
+       "pic": {
+        "k": "draw",
+        "w": 120,
+        "h": 80,
+        "items": [
+         [
+          "paper",
+          "M14 14H106V62H14Z"
+         ],
+         [
+          "dark",
+          "M14 28H106M14 40H106M14 52H106M46 14V62M76 14V62"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          74,
+          "a table: repeat 1 to 5, version A and B"
+         ]
+        ],
+        "caption": "A table with rows for repeats and columns for two versions, A and B."
+       }
+      },
+      {
+       "t": "Work out the average and the range of each version. Draw a graph or a bar chart."
+      },
+      {
+       "t": "Write a conclusion: what the numbers say, what you think the cause might be, and what could be wrong with your test. Give one new question."
+      },
+      {
+       "t": "Share your write-up with a friend or grown-up. Let them ask questions, and let them try to repeat it. Write down what they found."
+      }
+     ],
+     "record": [
+      {
+       "k": "myChange",
+       "label": "What I changed",
+       "unit": ""
+      },
+      {
+       "k": "myMeasure",
+       "label": "What I measured",
+       "unit": ""
+      },
+      {
+       "k": "avgA",
+       "label": "Average for version A",
+       "unit": ""
+      },
+      {
+       "k": "avgB",
+       "label": "Average for version B",
+       "unit": ""
+      }
+     ],
+     "safety": "Keep to safe things: no flames, no mains electricity, no sharp tools, and nothing near deep water. Wash your hands after touching seeds, soil or food."
+    },
+    {
+     "type": "predict",
+     "q": "Before you start: which result would teach you the most?",
+     "options": [
+      "One that agrees exactly with my guess",
+      "One that surprises me",
+      "Any result, if the test was fair"
+     ],
+     "answer": 2,
+     "why": "A result that agrees with your guess is satisfying, and a surprising result is exciting. But what makes a result worth something is whether the test was fair and honestly recorded. A surprise from a sloppy test teaches nothing. A 'no difference' from a careful test tells you something true. Many real discoveries came from results nobody expected, and from people who wrote them down anyway."
+    },
+    {
+     "type": "play",
+     "pic": {
+      "k": "slider",
+      "label": "Difference between A and B, compared with the wobble in each (as a percentage of the range)",
+      "min": 0,
+      "max": 300,
+      "start": 100,
+      "unit": "%",
+      "show": [
+       {
+        "at": [
+         0,
+         50
+        ],
+        "say": "The difference is smaller than the wobble. You cannot tell if A and B really differ. Repeat more times or find a way to measure better."
+       },
+       {
+        "at": [
+         51,
+         100
+        ],
+        "say": "The difference is about as big as the wobble. It might be real, but it is not convincing. Repeat the test."
+       },
+       {
+        "at": [
+         101,
+         300
+        ],
+        "say": "The difference is bigger than the wobble. It is more likely to be real, and repeating will tell you more."
+       }
+      ]
+     },
+     "do": "Slide the difference and read what each size means. Then work out your own: take the difference between your two averages, and divide it by the range of one version.",
+     "see": "This is a rule of thumb, not a law: statisticians have more careful ways of working out how sure we can be. But it is a sensible habit to compare any difference with the wobble. For your test, version A averaged {avgA} and version B averaged {avgB}."
+    },
+    {
+     "type": "know",
+     "title": "A report a stranger can repeat",
+     "text": "A good report has a title that says what you studied, the question and your prediction, the method (list the things, then the steps, so that another person can follow them), the results (a table and a graph, with units), the conclusion (what the results show, and what they do not show), and what could be wrong, with new questions. Say what you did, even if it did not go as planned. Give credit to anyone who helped, and to anyone whose idea you used.\n\nWrite 'I think' and 'maybe because' for causes you have not tested. Write 'I measured' and 'I found' for things you have. The reader, even years from now, should know which is which.",
+     "unit": "sci.how-we-know.fair-tests"
+    },
+    {
+     "type": "math",
+     "title": "Comparing your two averages",
+     "text": "Here is a short worked example with made-up numbers. Two paper planes, A and B, were flown five times each. The numbers are distances in steps (practice numbers).",
+     "worked": [
+      {
+       "t": "Plane A: 8, 9, 7, 10, 8 steps",
+       "eq": "sum 42, average 8.4, range 10 − 7 = 3"
+      },
+      {
+       "t": "Plane B: 6, 7, 6, 8, 7 steps",
+       "eq": "sum 34, average 6.8, range 8 − 6 = 2"
+      },
+      {
+       "t": "Difference between the averages",
+       "eq": "8.4 − 6.8 = 1.6 steps"
+      },
+      {
+       "t": "Compare with the biggest range",
+       "eq": "1.6 ÷ 3 ≈ 0.53, about 53%"
+      },
+      {
+       "t": "Say it honestly",
+       "eq": "A went further on average, but the difference is only a little more than half the wobble, so fly them more times before being sure"
+      }
+     ],
+     "ask": [
+      {
+       "q": "Plane C flew 9, 9, 10, 9, 8 and plane D flew 5, 6, 5, 6, 5. What are the averages, and is the difference bigger than the wobble?",
+       "a": "C: 45 ÷ 5 = 9. D: 27 ÷ 5 = 5.4. The difference is 3.6, and the biggest range is 2 (for C), so the difference is much bigger than the wobble.",
+       "hint": "Add each set, divide by 5, then subtract the averages."
+      },
+      {
+       "q": "Now work out your own two averages and compare the difference with the range.",
+       "a": "The child's own working, following the steps above.",
+       "hint": "Use {avgA} and {avgB}."
+      }
+     ]
+    },
+    {
+     "type": "people",
+     "who": "Bibha Chowdhuri",
+     "when": "1913 to 1991",
+     "where": "Kolkata, Manchester, Mumbai and Ahmedabad",
+     "text": "Bibha Chowdhuri studied physics in Kolkata and worked with D. M. Bose at the Bose Institute, studying tracks of cosmic rays, tiny fast particles from space, in photographic plates. They published papers in Nature between 1938 and 1942. She went to Manchester to work in Patrick Blackett's cosmic ray laboratory, and later joined the Tata Institute of Fundamental Research in Mumbai, then other labs in India. Her work was patient: look, count, measure, repeat, over years. Her name is little known in India and elsewhere, until recently.",
+     "credit": "Blackett won the 1948 Nobel Prize in Physics. How much her work contributed is unclear, and sources do not agree about the dates of her time in Manchester."
+    },
+    {
+     "type": "open",
+     "q": "Can science answer every question?",
+     "views": [
+      {
+       "who": "Some scientists and philosophers",
+       "view": "Anything real can in principle be studied by observation and testing, even the mind, though some questions may take a very long time."
+      },
+      {
+       "who": "Others",
+       "view": "Questions about what is right, what is beautiful, and what life is for need other ways of thinking, as well as facts."
+      },
+      {
+       "who": "Thinkers in India's Nyaya school",
+       "view": "There are several ways of knowing, including perception, inference, comparison and trusted testimony, and each has its own tests."
+      },
+      {
+       "who": "The Charvaka (Lokayata) tradition",
+       "view": "Only what we perceive can be trusted, and inference from it is doubtful. Many thinkers have argued back and forth for centuries."
+      }
+     ]
+    },
+    {
+     "type": "notebook",
+     "prompt": "Write your full report in your book: title, question, prediction, method, results (table and graph), conclusion, what could be wrong, and a new question. Sign it with your name and the date.",
+     "kind": "write"
+    }
+   ]
+  }
+ ],
+ "book": {
+  "title": "My Investigation Book",
+  "closing": "You now hold a book of real findings: a ten-minute watch with your guesses marked apart from what you saw, a question you could test, a fair test of sugar in warm and cold water, ten drops measured with their wobble, a shadow graph of one whole day, a pattern with a hidden third thing behind it, a blind test of your own nose and tongue, a time you changed your mind, a map of your room that you tested by walking, a sealed box and a list of what nobody knows, a journal club that checked your own work, and a full report on an investigation that was yours alone. You also know how it was done by Ibn al-Haytham, Merian, Raman, Anna Mani, Janaki Ammal, Marie Tharp, Kamala Sohonie, Asima Chatterjee, Bibha Chowdhuri and the pundit surveyors, and by farmers, healers and fishing families whose knowledge came first. Keep the book, and keep asking."
+ }
+}

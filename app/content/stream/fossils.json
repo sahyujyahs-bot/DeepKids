@@ -1,0 +1,3273 @@
+[
+ {
+  "id": "fossilcast",
+  "name": "A shell pressed in dough: make a fossil mould and a cast",
+  "level": 1,
+  "idea": "Most fossils are not the body itself. They are the shape a body left in mud that later turned to stone. A hollow left by a shell is called a mould. What fills the hollow and sets hard is called a cast.",
+  "need": "2 cups of plain flour, 1 cup of fine salt, 1 cup of water (use the same cup for all three), a bowl, a rolling pin or a round bottle, a tray or plate, a few empty shells (from your kitchen or a shell you already own, never one with someone still living inside), 2 or 3 fallen leaves with strong veins, a toothpick, a ruler, a pencil and a notebook. For the harder way: plaster of Paris, an old cup, a spoon, a strip of card, tape, a few drops of cooking oil, and a grown-up",
+  "about": "You will press shells and leaves into salt dough, lift them out, and look at the shapes they leave. Then you will see how a mould becomes a cast. It takes 40 minutes on the first day, then the dough dries for two days on its own. The easy way is to make a mould, let it dry, and compare it with the shell. The harder way is for a grown-up to pour plaster into the mould to make a cast, so that you hold a copy of the shell that stands up from the surface. The dough prints are models, not fossils: a real fossil takes many thousands of years.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "soft",
+     "M14 40h64v20h-64Z"
+    ],
+    [
+     "thin",
+     "M24 40L32 47L46 49L60 47L68 40"
+    ],
+    [
+     "soft",
+     "M112 40h64v20h-64Z"
+    ],
+    [
+     "thin",
+     "M124 40L132 36L144 34L156 36L164 40"
+    ],
+    [
+     "fill",
+     "M132 34L136 26L144 22L152 26L156 34Z"
+    ],
+    [
+     "cut",
+     "M84 48L104 48M101 49.6L104 48L101 46.4"
+    ]
+   ],
+   "text": [
+    [
+     46,
+     68,
+     "mould: a hollow"
+    ],
+    [
+     144,
+     68,
+     "cast: a copy"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the dough. Put 2 cups of flour and 1 cup of salt in the bowl and stir. Add 1 cup of water a little at a time and press everything together. Knead for five minutes until the dough is smooth and does not stick to your hands. Always use the same cup: the dough needs 2 parts flour to 1 part salt to 1 part water. If it is sticky, add a spoon of flour. If it cracks, add a few drops of water.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "flour: 2 cups",
+      "salt: 1 cup",
+      "water: 1 cup",
+      "same cup every time",
+      "knead 5 minutes"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Roll the dough flat on the tray, about as thick as your finger is wide, 1 to 2 cm. Thin dough breaks when it dries. Cut it into a round slab about as big as your hand with the edge of a ruler, or leave it uneven. Make one slab for each thing you will press.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 40h80v14h-80Z"
+      ],
+      [
+       "thin",
+       "M30 60L110 60"
+      ],
+      [
+       "cut",
+       "M124 47L124 40M125.6 43L124 40L122.4 43"
+      ],
+      [
+       "cut",
+       "M124 47L124 54M122.4 51L124 54L125.6 51"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       34,
+       "a slab about as thick as a finger"
+      ],
+      [
+       160,
+       50,
+       "1 to 2 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look at your shell and your leaf before you press. Turn the shell over. Where are the ridges? Is the edge smooth or ragged? Draw each one in your notebook and write what you think the print will show. When the print is done, you will check.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I think the shell print will show: ___",
+      "I think the leaf print will show: ___",
+      "the part I am least sure of: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Press. Hold the shell by its edges and push it straight down into the dough with the flat of your hand until it sinks half way. Count to five. Lift it straight up, without twisting. Do the same with a leaf, vein side down, pressing it flat with the rolling pin once. Lift it by the stalk. What is left in the dough is the mould.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M14 42h70v16h-70Z"
+      ],
+      [
+       "paper",
+       "M37 42L41 34L49 30L57 34L61 42Z"
+      ],
+      [
+       "cut",
+       "M49 18L49 30M47.4 27L49 30L50.6 27"
+      ],
+      [
+       "soft",
+       "M116 42h70v16h-70Z"
+      ],
+      [
+       "thin",
+       "M133 42L141 48L151 50L161 48L169 42"
+      ],
+      [
+       "cut",
+       "M92 50L108 50M105 51.6L108 50L105 48.4"
+      ]
+     ],
+     "text": [
+      [
+       49,
+       72,
+       "press straight down"
+      ],
+      [
+       151,
+       72,
+       "lift straight up: a hollow stays"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look closely at the mould with a torch or window light from the side. Which ridges and veins came out sharp? Which did not? Draw the mould, then draw the shell beside it. What is in the shell that the mould does not have? Colour, smell, weight and the soft inside are all missing: only the shape is kept. That is how most shell fossils are made.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "kept: the shape and ridges",
+      "kept: the veins of the leaf",
+      "lost: colour",
+      "lost: weight and smell",
+      "lost: the soft inside"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Let the dough dry. Leave the slabs on a rack or a plate in a warm, airy place for two days, and turn each over once after the first day so that the bottom dries too. Fat slabs may take three days. A grown-up can also dry them in a low oven for a few hours, but air drying works. Do not eat the dough: it is very salty.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 38h40v10h-40Z"
+      ],
+      [
+       "soft",
+       "M80 38h40v10h-40Z"
+      ],
+      [
+       "soft",
+       "M140 38h40v10h-40Z"
+      ],
+      [
+       "thin",
+       "M14 54L186 54"
+      ],
+      [
+       "cut",
+       "M100 22L100 32M98.4 29L100 32L101.6 29"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       70,
+       "day 1"
+      ],
+      [
+       100,
+       70,
+       "day 2: turn over"
+      ],
+      [
+       160,
+       70,
+       "day 3: dry"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The harder way: make a cast. A grown-up does this part. Oil the dry mould lightly. Stand a ring of card, taped round, on the slab so that it holds the plaster in. The grown-up mixes plaster of Paris in the old cup with water, to the thickness of thick curd, and pours it in gently. The plaster warms as it sets, so do not touch it while it is wet. Never wash plaster down a sink: it sets in the pipe. Wait a whole day, then peel the dough away. What comes out is the cast.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 44h60v12h-60Z"
+      ],
+      [
+       "thin",
+       "M20 44L20 30L80 30L80 44"
+      ],
+      [
+       "fill",
+       "M24 32h52v12h-52Z"
+      ],
+      [
+       "cut",
+       "M100 40L120 40M117 41.6L120 40L117 38.4"
+      ],
+      [
+       "fill",
+       "M138 50L142 42L150 38L158 42L162 50Z"
+      ],
+      [
+       "thin",
+       "M130 50L170 50"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       70,
+       "plaster in the mould"
+      ],
+      [
+       150,
+       70,
+       "the cast stands up"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Put a mould and its cast side by side and say which is which. The mould has a hollow. The cast has a bump. Now find a picture of a real fossil shell in a book or in a museum photo and compare. Real fossils are usually hard stone, and the stone holds the fine shape just as your dough did. Write one thing your model got right and one thing that is different from a real fossil.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "mould = the hollow",
+      "cast = the filling",
+      "mine got right: ___",
+      "different from a real fossil: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How a body becomes a fossil",
+    "text": "Most living beings leave nothing at all. When an animal or plant dies, other living beings eat her, and rain, wind and bacteria break the rest down. A fossil happens only when something stops that: quick burial in mud, sand or ash, with little air, so that the hard parts last.\n\nHard parts last best: shells, teeth, bones, wood. Soft parts such as skin and muscle almost always rot first. Over thousands of years the mud or sand around the body piles up and hardens into rock. Water seeping through carries dissolved minerals. Sometimes the minerals slowly replace the bone or wood, grain by grain, so that bone becomes stone. Sometimes the shell dissolves away and leaves a hollow, a mould. Sometimes the hollow fills with mineral and makes a cast.\n\nThere are also trace fossils: footprints, burrows, eggs and fossil dung. They show what a living animal did, not only what she looked like. This is what we know so far. Because so few beings are ever buried the right way, the fossils we have are only a tiny part of all the life that has lived. Scientists keep finding new kinds, and the picture keeps changing.",
+    "unit": "sci.evolution.fossils-and-extinction",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 50h160v20h-160Z"
+      ],
+      [
+       "thin",
+       "M20 40L180 40"
+      ],
+      [
+       "paper",
+       "M48 50L52 42L60 38L68 42L72 50Z"
+      ],
+      [
+       "cut",
+       "M150 10L150 26M148.4 23L150 26L151.6 23"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       26,
+       "a shell, buried"
+      ],
+      [
+       140,
+       8,
+       "mud piles on top"
+      ],
+      [
+       100,
+       78,
+       "layers harden into rock"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "people",
+    "who": "Mary Anning (1799 to 1847) and Elizabeth Philpot",
+    "t": "The girl who sold shells by the sea shore",
+    "text": "Mary Anning grew up poor in Lyme Regis, a seaside town in England whose cliffs crumble in winter storms. She and her brother Joseph found fossils that fell out of the cliffs and sold them to visitors. In 1811 Joseph found a huge skull, and the next year Mary, about twelve years old, found and dug out the rest of the animal: an ichthyosaur, a sea reptile shaped like a dolphin. In 1823 she found the first complete plesiosaur. She noticed that some grey lumps, when broken open, held fish scales and small bones, and she worked out that they were fossil dung. She taught herself anatomy by cutting up fish and cuttlefish, and scientists came from across Europe to ask her what she thought. Elizabeth Philpot, a friend in Lyme Regis who collected fossil fish, worked beside her and shared what they both learned.",
+    "credit": "Many of Mary Anning's fossils were described in print by the men who bought them, without her name. The Geological Society of London did not admit any woman as a member until 1919."
+   },
+   {
+    "kind": "maths",
+    "t": "Parts that keep the same ratio",
+    "text": "The dough has a ratio: 2 parts flour to 1 part salt to 1 part water. A ratio does not change when you make more or less. If you want twice as much dough, double every part. If you want half as much, halve every part. That keeps the dough the same, so it dries the same way.",
+    "worked": [
+     {
+      "t": "One batch uses 2 cups of flour, 1 cup of salt, 1 cup of water",
+      "eq": "2 : 1 : 1"
+     },
+     {
+      "t": "Two batches for a friend and you: double each part",
+      "eq": "4 cups, 2 cups, 2 cups"
+     },
+     {
+      "t": "Half a batch: halve each part",
+      "eq": "1 cup, half a cup, half a cup"
+     }
+    ],
+    "ask": [
+     {
+      "q": "Anjali has only half a cup of salt. How much flour and how much water should she use?",
+      "a": "1 cup of flour and half a cup of water.",
+      "hint": "Half a cup is half of one part. Halve every part."
+     },
+     {
+      "q": "How many cups of flour, salt and water in all make 3 batches?",
+      "a": "6 cups of flour, 3 of salt, 3 of water: 12 cups.",
+      "hint": "Multiply each part by 3, then add."
+     }
+    ],
+    "unit": "math.fractions.halves-and-quarters"
+   }
+  ],
+  "try_next": "Press other things and see which keep the most detail: a feather, a key, your own fingertip, a bottle top. Ask which of them would a real fossil keep and which would never be kept at all. Or press a shell into dough and a different shell into clay and compare the two moulds.",
+  "after": "You have made a mould and a cast. Here is a question to think about. Many shell fossils are moulds and casts, and the shell herself is gone. What does that tell you about what we can never know about the animal who lived inside?",
+  "topics": [
+   "sci.evolution",
+   "sci.planet-earth",
+   "math.fractions"
+  ],
+  "words": [
+   "fossil",
+   "rocks",
+   "halves"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Mix, roll, press",
+    "text": "Make the dough, roll the slabs, and press a shell and a leaf into each. Draw the mould beside the shell."
+   },
+   {
+    "day": 2,
+    "t": "Let the dough dry",
+    "text": "Turn each slab over. Meanwhile find a picture of a real fossil shell and write what is the same as your mould and what is different.",
+    "wait": "Salt dough needs two days to dry. A thick slab needs three."
+   },
+   {
+    "day": 3,
+    "t": "A cast, and a comparison",
+    "text": "The harder way: a grown-up pours plaster into one mould. Then put mould and cast side by side and label them."
+   }
+  ]
+ },
+ {
+  "id": "fossilnotes",
+  "name": "A fossil hunt in field notes: look, draw, leave it where it lies",
+  "level": 2,
+  "idea": "A fossil is a clue that can be found only once, and where it lies in the rock is part of the clue. So scientists look, draw, measure and photograph first, and they take nothing from a place that is looked after.",
+  "need": "a notebook with a pencil, a ruler, a coin to put beside what you find (it shows the size), a magnifying glass if you have one, a grown-up to go with you, a phone or camera with a grown-up, and a book or the app's fossil lesson for looking things up. No hammer, no chisel, no digging tool: you will not need any",
+  "about": "You will go on a walk, find stones, shells, leaf prints and patterns, and write field notes the way a scientist does. Then you will sort what you found into 'looks like it was once alive', 'maybe' and 'made by rock and weather', and say how sure you are. It takes three outings of about an hour. The easy way is one walk, three finds, and a page of notes for each. The harder way is to visit two places, tally your finds and map where each was found. You will not dig, and you will not take anything from a protected place.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "soft",
+     "M10 48h180v22h-180Z"
+    ],
+    [
+     "thin",
+     "M10 56L190 56"
+    ],
+    [
+     "thin",
+     "M10 64L190 64"
+    ],
+    [
+     "paper",
+     "M48 46a12 6 0 1 0 24 0a12 6 0 1 0 -24 0Z"
+    ],
+    [
+     "cut",
+     "M52 46L68 46"
+    ],
+    [
+     "fill",
+     "M127 44a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+    ],
+    [
+     "paper",
+     "M144 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z"
+    ],
+    [
+     "cut",
+     "M160 16L150 32M150.2 28.6L150 32L153 30.3"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     34,
+     "a shell print"
+    ],
+    [
+     130,
+     34,
+     "a stone"
+    ],
+    [
+     100,
+     78,
+     "look, draw, leave"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Read the rules aloud before you go. Fossil hunting is mostly looking. These rules protect you and the fossils. Go with a grown-up. Keep away from cliff edges, quarries, deep water and fast rivers. Do not dig or hit rock with a hammer: that breaks the clue and can hurt you. Do not take anything from a park, reserve, quarry or any place with a sign. In a garden, school ground or street, you may pick up loose stones, but put each one back where you found it when you are done.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "look",
+      "draw",
+      "measure with a coin",
+      "photograph",
+      "leave it where it lies",
+      "never dig, never hit rock",
+      "stay away from edges and water"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make your field-notes page. Copy this onto each page of your notebook and fill in one for each find. Put the coin beside the find before you draw or photograph, so that the size shows. The scientists who study fossils write this sort of page for every find, even the ones they are not sure about.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Date, place, weather: ___",
+      "What I found: ___",
+      "Size (coin beside it): ___",
+      "Drawing: (draw it here)",
+      "The rock around it: ___",
+      "My guess: ___",
+      "Why I think so: ___",
+      "Who could tell me more: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Choose where to look. Good places are: the loose stones on a path, old stone steps and walls (limestone and some sandstones sometimes hold shell pieces), the pebbles of a dry stream bed or a river bank where it is safe to stand, and a patch of dried mud. Rock that was made from mud, sand or shell sand in water is the kind that can hold fossils. Rock that was once melted, such as the black rock of the Deccan, almost never does. Walk slowly and look down.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 20h60v14h-60Z"
+      ],
+      [
+       "soft",
+       "M20 38h60v14h-60Z"
+      ],
+      [
+       "soft",
+       "M20 56h60v14h-60Z"
+      ],
+      [
+       "thin",
+       "M100 27L180 27"
+      ],
+      [
+       "thin",
+       "M100 45L180 45"
+      ],
+      [
+       "thin",
+       "M100 63L180 63"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       16,
+       "layers of mud and sand"
+      ],
+      [
+       140,
+       24,
+       "stone steps and walls"
+      ],
+      [
+       140,
+       42,
+       "stream pebbles"
+      ],
+      [
+       140,
+       60,
+       "dried mud"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look closely at five kinds of things. A print of a leaf in dried mud shows how a fossil can begin, but today's print is not a fossil, because it is not old. Banded or ripple-marked stones show that mud or sand once lay in water. A round or spiral shape in limestone might be a shell. Black fern-like branches on a rock face often look like a plant, but they are very often only minerals that grew in a crack. Round pits might be the burrows of animals, or only bubbles or weathering. Write down what you see, not what you wish to see.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M12 22h56v40h-56Z"
+      ],
+      [
+       "thin",
+       "M20 28L60 28"
+      ],
+      [
+       "thin",
+       "M20 36L60 36"
+      ],
+      [
+       "thin",
+       "M20 44L60 44"
+      ],
+      [
+       "thin",
+       "M20 52L60 52"
+      ],
+      [
+       "paper",
+       "M82 42a18 12 0 1 0 36 0a18 12 0 1 0 -36 0Z"
+      ],
+      [
+       "thin",
+       "M100.0 42.0L100.3 42.1L100.4 42.5L100.3 43.0L99.9 43.3L99.2 43.4L98.4 43.2L97.7 42.5L97.4 41.4L97.6 40.2L98.3 39.1L99.6 38.4L101.2 38.2L102.9 38.8L104.3 40.1L105.0 42.0L104.9 44.2L103.8 46.2L101.9 47.7L99.3 48.3L96.7 47.8L94.3 46.1L92.8 43.5L92.5 40.4L93.5 37.3L95.8 34.8L99.1 33.4L102.8 33.4L106.2 35.1L108.8 38.1L110.0 42.0"
+      ],
+      [
+       "soft",
+       "M132 22h56v40h-56Z"
+      ],
+      [
+       "thin",
+       "M140 58L152 40L158 48L168 32L176 44L182 34"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       72,
+       "bands in stone"
+      ],
+      [
+       100,
+       72,
+       "maybe a shell"
+      ],
+      [
+       160,
+       72,
+       "mineral pattern"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Sort what you found into three boxes. Box 1: looks like it was made by a living being long ago. Box 2: maybe. Box 3: made by rock, minerals or weather. Put each find in a box, and write one reason on the field-notes page. Be honest about Box 2. Scientists live in Box 2 for a long time, and some things stay there for ever. 'I do not know yet' is a good thing to write.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M14 16h52v44h-52Z"
+      ],
+      [
+       "soft",
+       "M74 16h52v44h-52Z"
+      ],
+      [
+       "soft",
+       "M134 16h52v44h-52Z"
+      ],
+      [
+       "fill",
+       "M36 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z"
+      ],
+      [
+       "fill",
+       "M96 46a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z"
+      ],
+      [
+       "fill",
+       "M156 36a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       72,
+       "looks once alive"
+      ],
+      [
+       100,
+       72,
+       "maybe"
+      ],
+      [
+       160,
+       72,
+       "rock or weather"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find out. Take your notes to a book, the app's fossil lesson, a teacher, or a museum or college that has a geology department (many are glad to look at a photo of a find). Do not trust the first match you see. Ask what else it could be. Write 'I think it is ___ because ___' and then 'What would show I am wrong?' A scientist always asks that last question.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I think it is ___ because ___",
+      "What else could it be? ___",
+      "What would show I am wrong? ___",
+      "I asked: ___",
+      "They said: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The harder way: go to a second place, such as a different park or a different street, and hunt there too. Make a tally of what you found in each place, for example 5 leaf prints in mud, 3 stones with bands, 1 shell piece. Draw a simple map of each place and put a cross where each find lay. Which place had more of Box 1? Why do you think so?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "place 1: leaf prints ___ bands ___ shell pieces ___ maybes ___",
+      "place 2: leaf prints ___ bands ___ shell pieces ___ maybes ___",
+      "more in place ___ because ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What counts as a fossil, and why the place matters",
+    "text": "A fossil is any trace of a living being from long ago that was kept in rock: a shell, a bone, a leaf print, a footprint, a burrow, fossil dung. Scientists do not all agree on how old something must be. Many use a rule of about ten thousand years, but others draw the line in a different place.\n\nFossils are found mostly in rocks that began as mud, sand or lime in water. The mud or sand piled up in layers, the lower layers being older than the upper ones unless the rocks were later folded or turned over. The layer a fossil lies in tells scientists how old she is. If a fossil is pulled out of her layer and carried off, that clue is lost for ever. So a fossil taken from the ground without notes can tell much less than one dug out and recorded by trained people.\n\nA picture or a mark that looks like a fossil may not be one. Scientists have been fooled by mineral patterns, by the marks of weathering and, in one famous case in India, by the remains of a wild bees' hive on a rock wall. The first team looked at the new evidence and agreed. That is science working as it should.",
+    "unit": "sci.evolution.fossils-and-extinction"
+   },
+   {
+    "kind": "history",
+    "t": "Whose are the fossils, and where does India keep hers?",
+    "when": "from the 1800s to now",
+    "text": "In many countries, including India, fossils in the ground in protected places are cared for by the state, and taking or selling them can be against the law. We have not checked the rules of every state, so ask before you collect anything. The reason is that a fossil is a clue found only once. It belongs to everyone who wants to learn from it.\n\nIndia has many places to visit and to learn from. In Kutch in Gujarat, a warm sea floor from the middle of the dinosaur age left thousands of ammonites. In the Narmada valley, titanosaur nesting grounds and the meat-eater Rajasaurus have been found. At Ariyalur in Tamil Nadu, a sea left ammonites and sea urchins in limestone. High in Spiti in the Himalaya, lifted sea floor holds ammonites. Near Balasinor in Gujarat, a fossil site at Raiyoli is looked after with the village.\n\nMany families treat the black Shaligram stones, which are ammonite shells washed down the Kali Gandaki river in Nepal, as sacred. Science says they are the shells of ammonites who lived in a sea long before the Himalaya rose. Both can be told side by side: one tells why people honour the stone, and the other tells where she came from."
+   },
+   {
+    "kind": "people",
+    "who": "Birbal Sahni and Savitri Sahni; Vandana Prasad; Aaliya Sultana Babi; Vishal Verma",
+    "t": "Indians who found, read and guarded fossils",
+    "text": "Birbal Sahni (1891 to 1949) studied fossil plants. From broken pieces of stem, leaf and flower found in the Rajmahal hills, he rebuilt whole plants that nobody had seen for over a hundred million years. In 1946 he and his wife Savitri Sahni founded an institute for the study of fossil plants in Lucknow, giving their own money, books and fossil collections. A week after the foundation stone was laid in April 1949, Birbal Sahni died. Savitri Sahni took charge and guided the institute for about twenty years.\n\nVandana Prasad, of the same institute, studied fossil dung left by plant-eating dinosaurs in central India about 66 million years ago and found grass grains inside, which showed that grasses were already growing when many scientists thought they were not. Near Balasinor in Gujarat, Aaliya Sultana Babi learned the science, guides thousands of visitors round the dinosaur site, and works with the village so that fossils are not broken or carried off. In Dhar in Madhya Pradesh, Vishal Verma, a schoolteacher, has spent years of his own time finding, recording and protecting the fossils of his district.",
+    "credit": "The institute carries Birbal Sahni's name, yet it exists as much through Savitri Sahni's work. The quarry workers and villagers who first handed in the round 'stones' that were dinosaur eggs are not named in any paper."
+   },
+   {
+    "kind": "maths",
+    "t": "Tally, total and compare",
+    "text": "A tally is a quick way to count as you go: a mark for each find, with every fifth mark across the other four. At the end, count each group and add them up. Then you can compare places. If place 2 has more finds, you can ask if it has more because there is more rock to look at, or only because you walked longer.",
+    "worked": [
+     {
+      "t": "Meena finds in the school ground: 9 leaf prints in dried mud, 3 stones with bands, 5 stones that might be shell pieces",
+      "eq": "9 + 3 + 5 = 17"
+     },
+     {
+      "t": "How many more leaf prints than stones with bands?",
+      "eq": "9 − 3 = 6"
+     },
+     {
+      "t": "What part of her 17 finds are 'maybe shell'? Say it as a fraction",
+      "eq": "5 out of 17"
+     }
+    ],
+    "ask": [
+     {
+      "q": "At the river bank Meena finds 4 leaf prints, 6 stones with bands, and 2 maybe-shells. How many in all?",
+      "a": "12.",
+      "hint": "Add the three numbers."
+     },
+     {
+      "q": "Which place gave more finds, and by how many?",
+      "a": "The school ground, by 5 (17 − 12).",
+      "hint": "Subtract the smaller total from the larger."
+     }
+    ],
+    "unit": "math.data.sorting-and-tallies"
+   }
+  ],
+  "try_next": "Visit a museum with fossils, or look at a photo of one near you, and write field notes about a fossil you could not touch. What can you tell from the picture alone? What would you need to see in person? Or ask: what would a hunt for a footprint look like?",
+  "after": "You have looked, drawn and left things where they lay. Here is a question to think about. Why might a scientist feel worse about a fossil taken home in a pocket than a fossil that is left in the rock and written about?",
+  "topics": [
+   "sci.evolution",
+   "sci.planet-earth",
+   "math.data"
+  ],
+  "words": [
+   "fossil",
+   "rocks",
+   "sorting"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Rules and notes page",
+    "text": "Read the rules, make the field-notes page, and go for a first walk of an hour. Fill in a page for each of three finds."
+   },
+   {
+    "day": 2,
+    "t": "Sort and look up",
+    "text": "Sort your finds into three boxes, and look each one up in a book or the app. Write 'I think it is ___ because ___' for each one."
+   },
+   {
+    "day": 3,
+    "t": "A second place",
+    "text": "Visit a second place, tally what you find, draw a map, and compare. Then put every stone back where you found it.",
+    "wait": "Choose a dry day. Mud prints are best a day after rain has dried."
+   }
+  ]
+ },
+ {
+  "id": "cousins",
+  "name": "Who is your cousin? A tree of life made from cards",
+  "level": 3,
+  "idea": "Every living being is related to every other, because all of us come from the same first living beings. A cousin is someone you share an ancestor with, and an ancestor is not the same as a cousin. The family tree shows who shares a more recent ancestor.",
+  "need": "14 pieces of card or paper the size of a playing card (cut from a cereal box), pencil, coloured pens, a big sheet of paper or the back of an old calendar, a long piece of string or wool, scissors, tape or glue, a notebook. A book or the app's lesson on the tree of life for checking",
+  "about": "You will make a card for each of 14 living beings, guess who is whose cousin, sort them into nested loops by what they share, and then build a family tree of all of them on a sheet of paper. It takes about an hour on the first day, with two short sittings after that. The easy way is to make the cards and sort them into loops. The harder way is to build the whole tree and to count how far back each pair shares an ancestor. Nothing on the tree is higher or lower than anything else: every being on it is alive now and has had just as long to change.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M22.5 60L22.5 54L37.0 54L37.0 60"
+    ],
+    [
+     "thin",
+     "M66.0 60L66.0 54L80.5 54L80.5 60"
+    ],
+    [
+     "thin",
+     "M124.0 60L124.0 54L138.5 54L138.5 60"
+    ],
+    [
+     "thin",
+     "M153.0 60L153.0 54L167.5 54L167.5 60"
+    ],
+    [
+     "thin",
+     "M182.0 60L182.0 54L196.5 54L196.5 60"
+    ],
+    [
+     "thin",
+     "M160.2 54L160.2 48L189.2 48L189.2 54"
+    ],
+    [
+     "thin",
+     "M131.2 54L131.2 42L174.7 42L174.7 48"
+    ],
+    [
+     "thin",
+     "M109.5 60L109.5 36L152.9 36L152.9 42"
+    ],
+    [
+     "thin",
+     "M95.0 60L95.0 30L131.2 30L131.2 36"
+    ],
+    [
+     "thin",
+     "M73.2 54L73.2 24L113.1 24L113.1 30"
+    ],
+    [
+     "thin",
+     "M51.5 60L51.5 18L93.2 18L93.2 24"
+    ],
+    [
+     "thin",
+     "M29.8 54L29.8 12L72.3 12L72.3 18"
+    ],
+    [
+     "thin",
+     "M8.0 60L8.0 6L51.0 6L51.0 12"
+    ],
+    [
+     "fill",
+     "M6.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M20.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M35.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M49.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M64.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M78.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M93.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M107.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M122.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M136.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M151.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M165.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M180.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ],
+    [
+     "fill",
+     "M194.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     78,
+     "14 beings, one family"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make 14 cards, one for each being: a curd bacterium (the ones that turn milk into curd), a mango tree, a banyan tree, a mushroom, a honeybee, an earthworm, a rohu fish, a frog, a crocodile, a peacock, a cat, a cow, a chimpanzee, and you. Draw each one, write the name, and on the back write one thing you know about her or him. Number them 1 to 14 in that order, so you can find them again.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 curd bacterium",
+      "2 mango tree",
+      "3 banyan tree",
+      "4 mushroom",
+      "5 honeybee",
+      "6 earthworm",
+      "7 rohu fish",
+      "8 frog",
+      "9 crocodile",
+      "10 peacock",
+      "11 cat",
+      "12 cow",
+      "13 chimpanzee",
+      "14 you"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Guess before you check. Lay out the cards. Write in your notebook: 'My closest cousin among these is ___. My farthest cousin is ___. The mushroom is closer to ___ than to ___. The crocodile is closest to ___.' Do not look anything up yet. Guessing first is what scientists call a prediction, and a wrong one is useful, because it shows you something to find out.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "closest cousin to me: ___",
+      "farthest cousin from me: ___",
+      "the mushroom is closer to ___ than to ___",
+      "the crocodile is closest to ___",
+      "the banyan is closest to ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Sort into loops. Lay a long string in a big loop on the floor and put every card that has a backbone inside. Then a smaller loop inside it for those with four limbs, and a smaller loop inside that for those with hair and milk for their babies. Cards outside all the loops are the ones who share none. Put each card in the smallest loop that holds her. A card in a small loop is also inside all the bigger ones around it. That is how a family tree is made: groups inside groups.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M8 40a92 34 0 1 0 184 0a92 34 0 1 0 -184 0Z"
+      ],
+      [
+       "thin",
+       "M40 40a70 28 0 1 0 140 0a70 28 0 1 0 -140 0Z"
+      ],
+      [
+       "thin",
+       "M72 40a48 21 0 1 0 96 0a48 21 0 1 0 -96 0Z"
+      ],
+      [
+       "thin",
+       "M104 40a26 13 0 1 0 52 0a26 13 0 1 0 -52 0Z"
+      ]
+     ],
+     "text": [
+      [
+       24,
+       42,
+       "all 14"
+      ],
+      [
+       56,
+       42,
+       "backbone"
+      ],
+      [
+       88,
+       42,
+       "limbs"
+      ],
+      [
+       130,
+       42,
+       "hair, milk"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find the group each pair shares. Choose two cards and say what they share that others do not. You and the chimpanzee share: hands, hair, a large brain for body size, milk for babies. The peacock and the crocodile share: eggs with hard shells and scaly skin on the legs. Write down five pairs and what each pair shares. Some of your guesses may be surprising: that is what to look for.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "me and chimpanzee share: ___",
+      "peacock and crocodile share: ___",
+      "cat and cow share: ___",
+      "mango and banyan share: ___",
+      "honeybee and earthworm share: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now see the tree that scientists draw from reading bodies and DNA. Lay the cards out by the picture below and the numbers under it. The bacterium splits off first. Then the plants, mango and banyan, as a pair. The mushroom, surprisingly, is a closer cousin of animals than of plants. The honeybee and earthworm share a branch that parted from the backbone animals. Then comes the rohu, then the frog, then the crocodile and peacock together as close cousins (birds are living dinosaurs, and crocodiles are their nearest living relatives), and last the mammals: the cat and cow together, and the chimpanzee and you together.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M22.5 60L22.5 54L37.0 54L37.0 60"
+      ],
+      [
+       "thin",
+       "M66.0 60L66.0 54L80.5 54L80.5 60"
+      ],
+      [
+       "thin",
+       "M124.0 60L124.0 54L138.5 54L138.5 60"
+      ],
+      [
+       "thin",
+       "M153.0 60L153.0 54L167.5 54L167.5 60"
+      ],
+      [
+       "thin",
+       "M182.0 60L182.0 54L196.5 54L196.5 60"
+      ],
+      [
+       "thin",
+       "M160.2 54L160.2 48L189.2 48L189.2 54"
+      ],
+      [
+       "thin",
+       "M131.2 54L131.2 42L174.7 42L174.7 48"
+      ],
+      [
+       "thin",
+       "M109.5 60L109.5 36L152.9 36L152.9 42"
+      ],
+      [
+       "thin",
+       "M95.0 60L95.0 30L131.2 30L131.2 36"
+      ],
+      [
+       "thin",
+       "M73.2 54L73.2 24L113.1 24L113.1 30"
+      ],
+      [
+       "thin",
+       "M51.5 60L51.5 18L93.2 18L93.2 24"
+      ],
+      [
+       "thin",
+       "M29.8 54L29.8 12L72.3 12L72.3 18"
+      ],
+      [
+       "thin",
+       "M8.0 60L8.0 6L51.0 6L51.0 12"
+      ],
+      [
+       "fill",
+       "M6.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M20.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M35.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M49.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M64.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M78.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M93.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M107.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M122.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M136.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M151.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M165.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M180.4 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ],
+      [
+       "fill",
+       "M194.9 61a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0Z"
+      ]
+     ],
+     "text": [
+      [
+       8.0,
+       74,
+       "1"
+      ],
+      [
+       22.5,
+       74,
+       "2"
+      ],
+      [
+       37.0,
+       74,
+       "3"
+      ],
+      [
+       51.5,
+       74,
+       "4"
+      ],
+      [
+       66.0,
+       74,
+       "5"
+      ],
+      [
+       80.5,
+       74,
+       "6"
+      ],
+      [
+       95.0,
+       74,
+       "7"
+      ],
+      [
+       109.5,
+       74,
+       "8"
+      ],
+      [
+       124.0,
+       74,
+       "9"
+      ],
+      [
+       138.5,
+       74,
+       "10"
+      ],
+      [
+       153.0,
+       74,
+       "11"
+      ],
+      [
+       167.5,
+       74,
+       "12"
+      ],
+      [
+       182.0,
+       74,
+       "13"
+      ],
+      [
+       196.5,
+       74,
+       "14"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Build your own tree. On the big sheet, lay out the cards at the bottom, in the order of the tree. Join each pair with a piece of string or a pencil line up to a fork, and join forks until all the lines meet at one place at the top, or the start. At each fork, write one thing that the beings above that fork have that the others lack, such as 'backbone', 'four limbs' or 'milk'. Tape the cards down only at the end, in case you change your mind.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 62L20 40L60 40L60 62"
+      ],
+      [
+       "thin",
+       "M40 40L40 22L100 22L100 62"
+      ],
+      [
+       "thin",
+       "M70 22L70 8L150 8L150 62"
+      ],
+      [
+       "fill",
+       "M38 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M68 22a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M108 8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "cards go along the bottom"
+      ],
+      [
+       172,
+       24,
+       "a fork: write"
+      ],
+      [
+       172,
+       32,
+       "what they share"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The harder way: count the steps back. Pick two cards and count the forks you pass on the way up from one card to the fork they share and down to the other. The fewer the forks, the closer the cousins. How many for you and the chimpanzee? You and the cat? You and the mango tree? Make a table, and say who is your second-closest cousin on the tree. Then add three living beings of your own, such as a neem tree or a crow, and place each one where you think she goes, then check in a book.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "me and chimpanzee: ___ forks",
+      "me and cat: ___ forks",
+      "me and rohu fish: ___ forks",
+      "me and mushroom: ___ forks",
+      "me and mango tree: ___ forks",
+      "me and curd bacterium: ___ forks"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Last, think about the tree again. The chimpanzee is not your grandmother and you are not hers: you are cousins, and you share an ancestor who was neither a chimpanzee nor a human. Each being on the tree is alive now, and has had the same number of years to change as you have. Nobody is at the top or the bottom. Write a sentence about this in your own words, and say what surprised you most.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "a cousin shares an ancestor with me",
+      "an ancestor lived a very long time ago",
+      "what surprised me most: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Cousins, ancestors and how trees are drawn",
+    "text": "Two beings are cousins if they have an ancestor in common. The more recently that ancestor lived, the closer the cousins. All living beings share some very ancient ancestor, so every pair of cards in your set is related. A fork in the tree stands for an ancestor, long gone, from whom two branches grew.\n\nScientists work out the branching in two ways. One is to compare bodies: backbones, bones in the limbs, the structure of a cell. The other is to compare DNA, the long chain of letters inside cells. The more letters two beings share, the more recently they shared an ancestor. These two ways nearly always agree. Reading DNA changed some pictures: fungi, such as mushrooms, turned out to be closer to animals than to plants, and birds are living dinosaurs, closest to crocodiles.\n\nThis is the best picture we have now. A few forks are still argued, and the tree is redrawn when new DNA or new fossils come in. Trees show who is close to whom, not who is better.",
+    "unit": "sci.evolution.family-tree-of-life",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M60 60L60 36L140 36L140 60"
+      ],
+      [
+       "thin",
+       "M100 36L100 14"
+      ],
+      [
+       "fill",
+       "M97.5 36a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0Z"
+      ],
+      [
+       "fill",
+       "M58 61a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M138 61a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       10,
+       "an ancestor, long ago"
+      ],
+      [
+       60,
+       74,
+       "cousin"
+      ],
+      [
+       140,
+       74,
+       "cousin"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "history",
+    "t": "Sorting life before anyone drew a family tree",
+    "when": "from about 2,500 years ago to 1837",
+    "text": "People have always sorted living beings, and Indian thinkers did so with care. The Chandogya Upanishad groups them by how they begin: born from an egg, born alive, or sprouting from a seed. Later texts, including the medical works linked with the names of Charaka and Sushruta, add a fourth group for the small creatures who seem to arise from warmth and damp. Jain teachers sorted living beings by how many senses each has, from one sense to five, and taught that every one of them, down to the smallest, is someone who feels.\n\nIn 1735 Carl Linnaeus in Sweden set out the system of nested groups that biologists still use, and he put humans in the same group as apes and monkeys. But for Linnaeus the groups were just a tidy arrangement. In July 1837 a young Charles Darwin drew a small branching sketch in a notebook and wrote two words above it: 'I think'. The idea in the sketch was that the nested groups are a family tree. Groups sit inside groups because branches grew from branches."
+   },
+   {
+    "kind": "people",
+    "who": "Lynn Margulis (1938 to 2011)",
+    "t": "The woman who showed that branches also joined",
+    "text": "Lynn Margulis looked at the small parts inside our cells that turn food into usable energy, called mitochondria, and at the green parts inside plant cells that catch sunlight. Each has DNA of their own, and each divides by themselves, like bacteria. She proposed that they are bacteria, or were: long ago, one kind of cell took in another, and instead of being digested the guest stayed, and the two have lived as one ever since. Her paper was turned down by about fifteen journals before one printed it in 1967. For years many biologists laughed at the idea. When DNA could be read, the letters showed that mitochondria are indeed relatives of free-living bacteria. So the tree of life does not only branch. At a few great moments, branches joined.",
+    "credit": "The idea was older than Margulis. Konstantin Mereschkowski in Russia proposed it in 1905 and Ivan Wallin in America in the 1920s, and both were dismissed. Margulis gathered the evidence and would not let the question drop."
+   },
+   {
+    "kind": "maths",
+    "t": "How many pairs of cousins?",
+    "text": "With 14 cards, how many different pairs can you make? Count each pair once. The first card can pair with the 13 others. The second with the 12 left that it has not already been paired with, and so on. So the total is 13 + 12 + 11 + ... + 1. There is a quick way: multiply the number of cards by one less than that number, then halve, because every pair was counted twice, once from each side.",
+    "worked": [
+     {
+      "t": "4 cards: A, B, C, D. The pairs are AB, AC, AD, BC, BD, CD",
+      "eq": "6 pairs"
+     },
+     {
+      "t": "The quick way for 4 cards",
+      "eq": "4 × 3 ÷ 2 = 6"
+     },
+     {
+      "t": "The quick way for 14 cards",
+      "eq": "14 × 13 ÷ 2 = 91"
+     }
+    ],
+    "ask": [
+     {
+      "q": "How many pairs can you make from 5 cards?",
+      "a": "10 pairs.",
+      "hint": "5 × 4 ÷ 2."
+     },
+     {
+      "q": "You add your neem tree and a crow. How many cards are there, and how many pairs?",
+      "a": "16 cards, and 16 × 15 ÷ 2 = 120 pairs.",
+      "hint": "14 + 2 cards. Use the quick way."
+     }
+    ],
+    "unit": "math.data.sorting-and-tallies"
+   }
+  ],
+  "try_next": "Add a whale, a hippopotamus and a dolphin. Where do they go? Scientists found from DNA and from fossils that whales are cousins of hoofed animals such as cattle, and that hippopotamuses are their nearest living relatives. Make a tree of just your neighbourhood's trees, birds and insects, and see how many forks you need.",
+  "after": "You have built a family tree from cards. Here is a question to think about. If every living being is your cousin, how should that change the way you treat the beings who live around your home?",
+  "topics": [
+   "sci.evolution",
+   "sci.animals",
+   "math.data"
+  ],
+  "words": [
+   "family tree",
+   "cousin",
+   "backbone",
+   "sorting"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Cards and guesses",
+    "text": "Make the 14 cards, write your guesses, and sort the cards into loops of what they share."
+   },
+   {
+    "day": 2,
+    "t": "See the tree",
+    "text": "Lay the cards out in the order of the tree, check against your guesses, and build the tree on the big sheet."
+   },
+   {
+    "day": 3,
+    "t": "Count and add",
+    "text": "Count the forks between pairs, add three beings of your own, and write what surprised you.",
+    "wait": "Tape the cards down only on the last day, in case you move any."
+   }
+  ]
+ },
+ {
+  "id": "timerope",
+  "name": "A time rope: all of Earth's life on four and a half metres of string",
+  "level": 3,
+  "idea": "Earth is about 4,540 million years old. That is a number too big to see, so you shrink it by the same amount everywhere. A scale keeps every distance in the same ratio, so that what is far apart in time is far apart on the rope.",
+  "need": "4 metres 60 centimetres of string, wool or ribbon (an old dupatta strip works), a tape measure or metre stick, a pen, 10 clothes pegs or paper flags with tape, a pencil, a calculator or paper for sums, a notebook, a long hall, roof or garden to lay it out. For the easier way: a roll or two of toilet paper and a pen",
+  "about": "You will lay the whole history of Earth along a rope, with 1 centimetre for every crore years (10 million years), and peg the big moments of life on it in the right places. It takes about an hour to measure and peg, and two other short sittings to walk it and to zoom in. The easy way is a roll of toilet paper, where each sheet stands for 2 crore years. The harder way is to do all the sums yourself, and then make a second, zoomed rope for the last crore years only. You will find out how little of the rope has anyone on it.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M10 40L190 40"
+    ],
+    [
+     "fill",
+     "M7 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+    ],
+    [
+     "fill",
+     "M187 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+    ],
+    [
+     "thin",
+     "M190 34L190 46"
+    ],
+    [
+     "thin",
+     "M10 34L10 46"
+    ],
+    [
+     "thin",
+     "M100 36L100 44"
+    ],
+    [
+     "thin",
+     "M172 36L172 44"
+    ]
+   ],
+   "text": [
+    [
+     34,
+     26,
+     "Earth forms"
+    ],
+    [
+     100,
+     26,
+     "first life"
+    ],
+    [
+     168,
+     26,
+     "animals"
+    ],
+    [
+     140,
+     58,
+     "people: too thin to see"
+    ],
+    [
+     100,
+     76,
+     "1 cm = 1 crore years"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose the scale. Earth is about 4,540 million years old. In Indian counting, 4,540 million years is 454 crore years (1 crore is 10 million). Let 1 centimetre of rope stand for 1 crore years. Then Earth's whole age is 454 centimetres, which is 4 metres and 54 centimetres. Write the scale at the top of a notebook page: 1 cm = 1 crore years = 10 million years.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 34L190 34"
+      ],
+      [
+       "thin",
+       "M10 28L10 40"
+      ],
+      [
+       "thin",
+       "M190 28L190 40"
+      ],
+      [
+       "thin",
+       "M50 30L50 38"
+      ],
+      [
+       "fill",
+       "M48 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ]
+     ],
+     "text": [
+      [
+       46,
+       24,
+       "Earth forms: 454 cm"
+      ],
+      [
+       160,
+       24,
+       "today: 0 cm"
+      ],
+      [
+       50,
+       50,
+       "1 cm = 1 crore years"
+      ],
+      [
+       100,
+       74,
+       "454 cm = 4 m 54 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the rope. Cut the string a little longer than 454 centimetres, about 460. Lay it out along the floor, a wall or the roof, with the tape measure beside it. Tie a red thread at one end and call that end Today. Measure 454 centimetres from Today along the rope and tie a thread there, which is the day Earth formed. Mark every 50 centimetres with a pen so that you can find places quickly.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 40L190 40"
+      ],
+      [
+       "fill",
+       "M187 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "thin",
+       "M190 34L190 46"
+      ],
+      [
+       "thin",
+       "M140 36L140 44"
+      ],
+      [
+       "thin",
+       "M90 36L90 44"
+      ],
+      [
+       "thin",
+       "M40 36L40 44"
+      ]
+     ],
+     "text": [
+      [
+       190,
+       26,
+       "Today"
+      ],
+      [
+       140,
+       56,
+       "50 cm"
+      ],
+      [
+       90,
+       56,
+       "100 cm"
+      ],
+      [
+       40,
+       56,
+       "150 cm"
+      ],
+      [
+       100,
+       76,
+       "measure from Today"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Do the sums. For each moment, change its age in million years into crore years by dividing by 10. That gives its distance from Today in centimetres. Fill in the table. Do the first one now: Earth forms, 4,540 million ÷ 10 = 454 crore, so 454 cm from Today. The ages are the best figures we have now, and some are rounded or still argued, so the word 'about' goes before every one.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "moment | age (million years) | cm from Today",
+      "Earth forms | 4,540 | 454",
+      "first signs of life | 3,500 | ___",
+      "air fills with oxygen | 2,400 | ___",
+      "cells with parts inside, first seaweeds | 1,600 | ___",
+      "animals with shells, legs and eyes | 540 | ___",
+      "plants on land | 470 | ___",
+      "first dinosaurs | 230 | ___",
+      "the big dinosaurs end | 66 | ___",
+      "our species, Homo sapiens | 0.3 | ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Peg each moment on the rope. Measure its distance from Today, tie a thread or clip a peg, and write the moment on a paper flag with a small drawing. Notice how crowded the Today end is and how empty the Earth end is. The last moment, our species, is 0.03 centimetres from Today: three tenths of a millimetre, about the thickness of three sheets of paper. Put a tiny pencil dot there. It is the best you can do.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 42L190 42"
+      ],
+      [
+       "fill",
+       "M188 42a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "thin",
+       "M172 36L172 48"
+      ],
+      [
+       "thin",
+       "M164 38L164 46"
+      ],
+      [
+       "thin",
+       "M100 36L100 48"
+      ],
+      [
+       "thin",
+       "M20 36L20 48"
+      ]
+     ],
+     "text": [
+      [
+       36,
+       30,
+       "Earth: 454"
+      ],
+      [
+       100,
+       30,
+       "life: 350"
+      ],
+      [
+       160,
+       28,
+       "animals: 54"
+      ],
+      [
+       160,
+       58,
+       "people: 0.03"
+      ],
+      [
+       100,
+       76,
+       "most of the rope has no animals"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Walk the rope. Start at the Earth end and walk to Today, reading each flag aloud. How long are you on the rope with no animal at all with a shell, legs or eyes? Measure the part from Earth forms to the animals: 454 − 54 = 400 centimetres, nearly 9 tenths of the rope. For most of the story, living beings were single cells and seaweeds, and the oceans filled with life long before anything walked.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 40L190 40"
+      ],
+      [
+       "cut",
+       "M20 24L170 24M167 25.6L170 24L167 22.4"
+      ],
+      [
+       "thin",
+       "M172 34L172 46"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       16,
+       "4 metres of tiny living beings"
+      ],
+      [
+       160,
+       60,
+       "animals appear"
+      ],
+      [
+       100,
+       74,
+       "walk from start to Today"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find the pencil dot. Put the tip of a pencil on the rope. It covers about 1 millimetre. That is 1 million years on this scale, so a pencil dot holds the whole time of our species more than three times over. All the history in any book, from the first writing about 5,000 years ago, sits on the rope in a space far smaller than the dot. Write in your notebook how it feels to find this out.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M10 42L190 42"
+      ],
+      [
+       "fill",
+       "M168 42a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z"
+      ],
+      [
+       "thin",
+       "M190 36L190 48"
+      ]
+     ],
+     "text": [
+      [
+       130,
+       28,
+       "1 mm = 1 million years"
+      ],
+      [
+       120,
+       60,
+       "our species: 0.3 mm"
+      ],
+      [
+       100,
+       76,
+       "thinner than the dot"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The harder way: zoom in. Make a second short rope that shows only the last 1 crore years (10 million years). Now 1 centimetre stands for 1 lakh years (100,000 years), so the rope is 100 centimetres long. Where does our species go? 300,000 years is 3 lakh, so 3 cm from Today. Where do the first farms go? About 10,000 years ago, so 0.1 cm, which is 1 millimetre. Peg them, and write how much the scale changed: the first rope showed every distance 100 times smaller.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "zoom rope: 100 cm for the last 10 million years",
+      "1 cm = 1 lakh years",
+      "our species, 300,000 years: ___ cm",
+      "first farms, 10,000 years: ___ cm",
+      "a person who lives 80 years: ___ cm"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How do scientists know how old a rock is?",
+    "text": "There are two kinds of clue. The first is order. Mud and sand pile up in layers, and in most places the lower layers are older than the upper ones. A fossil in a lower layer is older than a fossil above. That tells you which came first, but not how many years ago.\n\nThe second is a clock inside the rock. Some atoms are unsteady and slowly change into other atoms. Each kind of unsteady atom has a half-life, the time that half of any amount takes to change. Uranium atoms change into lead atoms very slowly: the half-life of one kind is about 4,470 million years. In a rock that formed from melted stone, a scientist measures how much uranium and how much lead are in a crystal and works out how long the change has been going on. Different clocks, with different half-lives, are used for different ages, and when they give the same answer for the same rock, people trust the age.\n\nThe oldest rocks and the meteorites that formed with Earth give about 4,540 million years. That number has barely changed since 1956. This is what we know so far. Every age on your table is a best figure, and some, such as the oldest signs of life, are still argued.",
+    "unit": "sci.planet-earth.rocks",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 12h120v12h-120Z"
+      ],
+      [
+       "soft",
+       "M40 26h120v12h-120Z"
+      ],
+      [
+       "soft",
+       "M40 40h120v12h-120Z"
+      ],
+      [
+       "soft",
+       "M40 54h120v12h-120Z"
+      ],
+      [
+       "cut",
+       "M24 50L24 16M25.6 19L24 16L22.4 19"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "older layers lie lower"
+      ],
+      [
+       176,
+       20,
+       "newer"
+      ],
+      [
+       176,
+       62,
+       "older"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "history",
+    "t": "How long did people think the world had lasted?",
+    "when": "from ancient times to 1788",
+    "text": "Many peoples imagined time on a huge scale. The Puranas of India speak of a kalpa, one 'day of Brahma', lasting 4,320 million years. Jain teachers taught that time has no beginning at all. These numbers did not come from measuring rocks, and nobody should claim they did. But they show people who were comfortable thinking in thousands of millions of years long ago.\n\nIn Europe, scholars tried to add up the ages of the people named in the Bible. In 1650 James Ussher, an Irish archbishop, worked out that the world began in 4004 BCE. That date was printed in Bibles for two hundred years. In 1788 James Hutton, a Scottish farmer and geologist, studied cliffs where flat layers of rock lay across the cut-off edges of older, tilted layers. Making, tilting, wearing down and covering them would need a length of time he could not put a number on. It took until the 1900s, and the clocks in rocks, to put a number on it."
+   },
+   {
+    "kind": "people",
+    "who": "Marie Curie, Ellen Gleditsch, Arthur Holmes and Clair Patterson",
+    "t": "The people who made the clocks in rocks",
+    "text": "In 1898 Marie Skłodowska Curie, working in a leaky shed in Paris, showed that some atoms give off rays by themselves, and named this radioactivity. Ellen Gleditsch, a Norwegian chemist who trained in Curie's laboratory, then made some of the most careful measurements of a half-life yet, that of radium. Without exact half-lives no rock can be dated. In 1913 Arthur Holmes, aged 23, used uranium and lead to show that some rocks were about 1,600 million years old, at a time when the famous physicist Lord Kelvin's figure for the whole Earth was under 100 million. Kelvin had worked from how fast a hot Earth would cool, and could not have known that radioactive atoms keep heating her from inside. In 1956 Clair Patterson measured the lead in meteorites, which formed together with the Earth, and got 4,550 million years.",
+    "credit": "Ellen Gleditsch is seldom named in the story of dating rocks. Bertram Boltwood worked out the first uranium-and-lead ages in 1907 and is also often left out."
+   },
+   {
+    "kind": "maths",
+    "t": "Scale: one change for every distance",
+    "text": "A scale is a ratio that you keep the same everywhere. On your rope, 1 cm is always 1 crore years. So to find where a moment goes, you divide its age by the same number every time. Dividing by 10 turns million years into crore years. A ratio like this lets you compare very big things by measuring small ones.",
+    "worked": [
+     {
+      "t": "First signs of life: about 3,500 million years ago",
+      "eq": "3,500 ÷ 10 = 350 crore, so 350 cm"
+     },
+     {
+      "t": "The end of the big dinosaurs: about 66 million years ago",
+      "eq": "66 ÷ 10 = 6.6 crore, so 6.6 cm"
+     },
+     {
+      "t": "How much of the rope lies between the first life and the end of the big dinosaurs?",
+      "eq": "350 − 6.6 = 343.4 cm"
+     }
+    ],
+    "ask": [
+     {
+      "q": "The first dinosaurs lived about 230 million years ago. Where do they go on the rope?",
+      "a": "23 cm from Today.",
+      "hint": "Divide 230 by 10."
+     },
+     {
+      "q": "On the toilet-roll way, 1 sheet is 2 crore years. How many sheets is 66 million years?",
+      "a": "3.3 sheets.",
+      "hint": "66 million is 6.6 crore. Divide by 2."
+     }
+    ],
+    "unit": "math.number-sense.place-value"
+   }
+  ],
+  "try_next": "Make the rope ten times longer: 1 centimetre for every 1 million years needs 45 metres and 40 centimetres. Measure your school field and see if it fits. Or make a time rope for your own family tree, with each grandparent a different mark.",
+  "after": "You have a rope where everything we call history fits in a pencil dot. Here is a question to think about. If a being lived on Earth for a very long stretch, and left no fossil, how would we ever know about her?",
+  "topics": [
+   "sci.evolution",
+   "sci.planet-earth",
+   "math.number-sense"
+  ],
+  "words": [
+   "fossil",
+   "story of life",
+   "life began",
+   "rocks",
+   "place value"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "The scale and the sums",
+    "text": "Choose the scale, cut the rope, and fill in the table. Check each answer by dividing again."
+   },
+   {
+    "day": 2,
+    "t": "Peg the rope",
+    "text": "Measure each place from Today, peg it, and walk the rope. Find the pencil dot."
+   },
+   {
+    "day": 3,
+    "t": "Zoom in",
+    "text": "Make the short zoomed rope for the last 10 million years, peg our species and the first farms, and write what you notice.",
+    "wait": "A long hall or a roof is easiest. If you do not have one, lay the rope in a loop or fold it in four along a wall."
+   }
+  ]
+ },
+ {
+  "id": "bonecompare",
+  "name": "Same bones, different jobs: an arm, a wing and a flipper",
+  "level": 4,
+  "idea": "Your arm, a bird's wing and a whale's flipper do very different jobs, yet they are built from the same set of bones in the same order. Scientists read this sameness as a sign that all four-limbed animals share an ancestor.",
+  "need": "paper, a pencil, three colours (red, blue and green pens), a ruler, a tape measure or a piece of string, a notebook, a book or screen with pictures of a bat's wing and a whale's flipper. Optional, with a grown-up: a chicken wing (a leg works too) from your kitchen, a pot, a spoon, a rack, and soap. Nobody has to touch a real bone: the paper way does the whole project",
+  "about": "You will find the bones in your own arm, draw an arm, a bird's wing and a whale's flipper, and colour the matching bones the same colour to see the pattern. It takes about 40 minutes on the first day, with two shorter sittings after. The easy way is to measure your arm, draw the three limbs and colour the match. The harder way is to work out ratios of bone lengths, and to compare with the bones of a real chicken wing that a grown-up has cleaned. No hammer or tool is used on any bone. If your family does not eat meat, do the paper way: it is complete.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 14h44v4h-44Z"
+    ],
+    [
+     "soft",
+     "M64 12.5h40v2.4h-40Z"
+    ],
+    [
+     "soft",
+     "M64 17.1h40v2.4h-40Z"
+    ],
+    [
+     "fill",
+     "M104 15L126 11L126 21L104 17Z"
+    ],
+    [
+     "paper",
+     "M20 38h30v4h-30Z"
+    ],
+    [
+     "soft",
+     "M50 36.5h50v2.4h-50Z"
+    ],
+    [
+     "soft",
+     "M50 41.1h50v2.4h-50Z"
+    ],
+    [
+     "fill",
+     "M100 39L114 35L114 45L100 41Z"
+    ],
+    [
+     "paper",
+     "M20 62h16v4h-16Z"
+    ],
+    [
+     "soft",
+     "M36 60.5h16v2.4h-16Z"
+    ],
+    [
+     "soft",
+     "M36 65.1h16v2.4h-16Z"
+    ],
+    [
+     "fill",
+     "M52 59L122 62L122 66L52 69Z"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "upper bone, two lower bones, hand"
+    ],
+    [
+     170,
+     16,
+     "arm"
+    ],
+    [
+     150,
+     40,
+     "wing"
+    ],
+    [
+     150,
+     64,
+     "flipper"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Find the bones in your own arm. Put your hand on the top of your arm between shoulder and elbow: there is one long bone there. Now feel your forearm, between elbow and wrist. There are two bones side by side. Turn your palm up and down and feel them cross. At the wrist there are small bones, and in your hand five long ones with the fingers beyond. Draw your arm in your notebook and label: 1 upper bone, 2 lower bones, 3 wrist and hand.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 38h60v4h-60Z"
+      ],
+      [
+       "soft",
+       "M80 36.5h60v2.4h-60Z"
+      ],
+      [
+       "soft",
+       "M80 41.1h60v2.4h-60Z"
+      ],
+      [
+       "fill",
+       "M140 39L180 35L180 45L140 41Z"
+      ],
+      [
+       "thin",
+       "M12 36L12 44"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       24,
+       "1 one bone"
+      ],
+      [
+       110,
+       26,
+       "2 two bones"
+      ],
+      [
+       160,
+       24,
+       "3 hand"
+      ],
+      [
+       100,
+       70,
+       "shoulder to fingertip"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Measure three lengths of your own arm with a tape measure or a piece of string, then a ruler: from the point of the shoulder to the elbow, from the elbow to the wrist, and from the wrist to the tip of the longest finger. Write each in centimetres. Ask someone else in your family to do the same. Do the lengths match? Why or why not?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "shoulder to elbow: ___ cm",
+      "elbow to wrist: ___ cm",
+      "wrist to fingertip: ___ cm",
+      "total: ___ cm"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Draw a bird's wing from the picture below. Look at a real bird too, such as a crow, a sparrow or a kite. Hidden under the feathers the wing has the same plan as your arm: one upper bone, two lower bones, then a hand with a few small bones joined together. Colour the upper bone red, the two lower bones blue, and the hand green. In a wing the hand is short and holds the longest flight feathers.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 38h30v4h-30Z"
+      ],
+      [
+       "soft",
+       "M50 36.5h50v2.4h-50Z"
+      ],
+      [
+       "soft",
+       "M50 41.1h50v2.4h-50Z"
+      ],
+      [
+       "fill",
+       "M100 39L114 35L114 45L100 41Z"
+      ]
+     ],
+     "text": [
+      [
+       35,
+       24,
+       "red: upper"
+      ],
+      [
+       85,
+       26,
+       "blue: two"
+      ],
+      [
+       140,
+       40,
+       "green: hand"
+      ],
+      [
+       100,
+       70,
+       "feathers grow on all three"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now draw a whale's flipper (or a dolphin's). Use a picture from a book or a screen. Inside the flipper are an upper bone, two lower bones and a hand with five finger bones, all short and flat, and wrapped in a paddle of skin and muscle. Colour them the same way: upper red, two lower blue, hand green. Put your arm, the wing and the flipper in a row. What do you notice about the colours?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 14h44v4h-44Z"
+      ],
+      [
+       "soft",
+       "M64 12.5h40v2.4h-40Z"
+      ],
+      [
+       "soft",
+       "M64 17.1h40v2.4h-40Z"
+      ],
+      [
+       "fill",
+       "M104 15L126 11L126 21L104 17Z"
+      ],
+      [
+       "paper",
+       "M20 38h30v4h-30Z"
+      ],
+      [
+       "soft",
+       "M50 36.5h50v2.4h-50Z"
+      ],
+      [
+       "soft",
+       "M50 41.1h50v2.4h-50Z"
+      ],
+      [
+       "fill",
+       "M100 39L114 35L114 45L100 41Z"
+      ],
+      [
+       "paper",
+       "M20 62h16v4h-16Z"
+      ],
+      [
+       "soft",
+       "M36 60.5h16v2.4h-16Z"
+      ],
+      [
+       "soft",
+       "M36 65.1h16v2.4h-16Z"
+      ],
+      [
+       "fill",
+       "M52 59L122 62L122 66L52 69Z"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       22,
+       "arm"
+      ],
+      [
+       150,
+       46,
+       "wing"
+      ],
+      [
+       150,
+       70,
+       "flipper"
+      ],
+      [
+       100,
+       78,
+       "red upper, blue two, green hand"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The harder way: compare real bones. A grown-up cooks a chicken wing: simmer it in a pot of water for about 30 to 40 minutes until the meat comes away easily. Leave it to cool. Take off the meat with a spoon and your fingers, rinse the bones, and dry them on a rack for two or three days. Wash hands, board, pot and spoon with hot soapy water. Do not crack or cut the bones: they break, and cooked bones can splinter. Keep them away from dogs. The chicken was someone: thank her for what you learn from her.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M20 30h36v18h-36Z"
+      ],
+      [
+       "paper",
+       "M60 36h50v6h-50Z"
+      ],
+      [
+       "soft",
+       "M116 34h30v3h-30Z"
+      ],
+      [
+       "soft",
+       "M116 40h30v3h-30Z"
+      ],
+      [
+       "fill",
+       "M150 36h16v6h-16Z"
+      ],
+      [
+       "cut",
+       "M40 60L40 52M41.6 55L40 52L38.4 55"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       66,
+       "wing as a whole"
+      ],
+      [
+       86,
+       28,
+       "upper"
+      ],
+      [
+       131,
+       28,
+       "two lower"
+      ],
+      [
+       160,
+       52,
+       "hand"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Lay the real bones in a row on a sheet of paper. Find the one long upper bone, the two lower bones (one thicker than the other), and the little hand bones. Draw them as they lie, and measure each in centimetres. Hold your own arm beside the wing. Which of your bones is the match for each? What is missing in the wing that you have? Fish also have a front fin: look at a cooked fish's fin or a picture and see how many small bones hold it. The fins of fish and the limbs of four-limbed animals are relatives.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "upper bone: ___ cm",
+      "lower bone 1: ___ cm",
+      "lower bone 2: ___ cm",
+      "hand bones: ___ cm",
+      "in the wing, I cannot find ___ that I have"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find the ratio. Divide the length of the lower bone by the length of the upper bone, for your arm, for the chicken wing (the real bones or from the picture), and for your flipper drawing. Write each as a number with one decimal. A number near 1 means the two bones are about as long as each other. A number far from 1 means one bone is much shorter. Which of the three has the shortest lower bone? What job does each limb do, and does the shape fit the job?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "arm: lower ÷ upper = ___",
+      "wing: lower ÷ upper = ___",
+      "flipper: lower ÷ upper = ___",
+      "the shortest lower bone is in the ___",
+      "a short, flat paddle suits ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Last, talk about why. Your arm, the wing and the flipper all have one upper bone, two lower bones and a hand. The first four-limbed animals came from fish who had fleshy fins, and their descendants have kept the same bone pattern while using it for walking, flying, swimming and digging. Whales walked on land once: their ancestors had four legs, and the whale's flipper is a front leg that became a paddle. Write down: what does the sameness tell you about who is whose cousin?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "same plan: ___",
+      "different jobs: ___",
+      "the sameness shows that ___",
+      "what I still wonder: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Same bone plan, different jobs",
+    "text": "The bones of the arm, the wing and the flipper are called homologous. That means they have the same plan and the same place in the body, even though they do different jobs. Dogs' front legs, frogs' arms, bats' wings, horses' legs and the flippers of whales all have an upper bone, two lower bones and a hand. The bones have changed in size and shape, with the finger bones of a bat very long to hold up a skin wing, and the lower bones of a horse joined and narrow for running.\n\nThe best explanation scientists have is that all of them come from an ancestor who had this plan, and each line kept it while changing its shape for a different life. One piece of evidence is that the plan is kept even where it seems of little use, such as the five finger bones hidden inside a whale's flipper, which is just what copying with small changes would leave behind. DNA backs the same picture: the genes that build the limbs are alike in all of them. People of many faiths and traditions read the order they see in nature in different ways. The bones and the DNA can be measured by anyone.\n\nThis is what we know so far. Not every kind of sameness is homology: a bat's wing and a butterfly's wing both let the bat and the butterfly fly, but they have no shared bone plan, and scientists do not say the two wings came from a shared ancestor who had wings. Telling real sameness from copied jobs is one of the hardest parts of the work.",
+    "unit": "sci.body.skeleton",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 14h44v4h-44Z"
+      ],
+      [
+       "soft",
+       "M64 12.5h40v2.4h-40Z"
+      ],
+      [
+       "soft",
+       "M64 17.1h40v2.4h-40Z"
+      ],
+      [
+       "fill",
+       "M104 15L126 11L126 21L104 17Z"
+      ],
+      [
+       "paper",
+       "M20 38h30v4h-30Z"
+      ],
+      [
+       "soft",
+       "M50 36.5h50v2.4h-50Z"
+      ],
+      [
+       "soft",
+       "M50 41.1h50v2.4h-50Z"
+      ],
+      [
+       "fill",
+       "M100 39L114 35L114 45L100 41Z"
+      ],
+      [
+       "paper",
+       "M20 62h16v4h-16Z"
+      ],
+      [
+       "soft",
+       "M36 60.5h16v2.4h-16Z"
+      ],
+      [
+       "soft",
+       "M36 65.1h16v2.4h-16Z"
+      ],
+      [
+       "fill",
+       "M52 59L122 62L122 66L52 69Z"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       22,
+       "same plan"
+      ],
+      [
+       150,
+       46,
+       "same plan"
+      ],
+      [
+       150,
+       70,
+       "same plan"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "people",
+    "who": "A. Ranga Rao, Friedlinde Obergfell, Sunil Bajpai, Lisa Noelle Cooper and Hans Thewissen; S. Taseer Hussain and Muhammad Arif",
+    "t": "Whales who once had legs, found in India and Pakistan",
+    "text": "Whales have flippers, and no hind legs that show, yet the fossils tell of whales who once walked. In the hills of Kalakot, in Jammu and Kashmir, the Indian geologist A. Ranga Rao found a few teeth and bits of jaw of a small hoofed animal and named her Indohyus in 1971. Over the years he collected many more blocks of rock from the same bed, most of which he never had the chance to open. After his death his wife, Friedlinde Obergfell, herself a scientist, kept the collection safe. Decades later she let Hans Thewissen and his team study it. When a skull was cleaned in the laboratory, the ear region showed a thick, heavy wall of bone that until then had been seen only in whales. The team also included Lisa Noelle Cooper and two Indian scientists, Sunil Bajpai and B. N. Tiwari. The leg bones were thick and heavy, like those of animals who wade in water. Indohyus was not the grandmother of whales but a cousin who lived about the same time as the first whales. In Pakistan, Pakicetus, a four-legged early whale, and Ambulocetus, who could walk on land and swim, were found. Sunil Bajpai has gone on to name several of the early whales of Kutch.",
+    "credit": "Ranga Rao did not live to learn what his little animal meant. Without Friedlinde Obergfell's years of keeping the rocks, there would have been nothing to study. Ambulocetus was found in Pakistan in the early 1990s by a team that included S. Taseer Hussain and Muhammad Arif, who are named far less often than Thewissen."
+   },
+   {
+    "kind": "maths",
+    "t": "Ratio of two lengths",
+    "text": "A ratio compares two lengths by division. If the lower bone is 25 cm and the upper bone is 30 cm, the ratio of lower to upper is 25 ÷ 30. A ratio lets you compare bones of different animals of different sizes, because it ignores how big the animal is. A tiny bat and a big whale could have the same ratio.",
+    "worked": [
+     {
+      "t": "Karthik's upper arm is 30 cm and his forearm is 24 cm",
+      "eq": "24 ÷ 30 = 0.8"
+     },
+     {
+      "t": "A chicken's upper wing bone is 6 cm and her two lower bones are 7 cm",
+      "eq": "7 ÷ 6 = about 1.2"
+     },
+     {
+      "t": "Which has the longer lower bone, compared with the upper bone?",
+      "eq": "the chicken's wing: 1.2 is more than 0.8"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A drawing of a flipper has an upper bone of 4 cm and a lower bone of 2 cm. What is the ratio?",
+      "a": "2 ÷ 4 = 0.5. The lower bone is half as long as the upper bone.",
+      "hint": "Lower divided by upper."
+     },
+     {
+      "q": "Would a ratio of 1 mean the two bones are the same length?",
+      "a": "Yes. Any number divided by itself is 1.",
+      "hint": "Try 5 ÷ 5."
+     }
+    ],
+    "unit": "math.length.comparing-length"
+   }
+  ],
+  "try_next": "Draw a bat's wing, a horse's front leg and a mole's digging hand, and colour them the same way. In each, find the upper bone, the two lower bones and the hand. Which hand has changed the most? Or measure the bones of a fish's front fin from a picture and say how they differ from your arm.",
+  "after": "You have found one bone plan in an arm, a wing and a flipper. Here is a question to think about. If the plan is so alike in so many different animals, what does that say about how old the plan is?",
+  "topics": [
+   "sci.body",
+   "sci.animals",
+   "sci.evolution"
+  ],
+  "words": [
+   "skeleton",
+   "bones",
+   "backbone",
+   "fossil",
+   "family tree"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Your own arm",
+    "text": "Find your bones, measure three lengths, and draw your arm with the three parts."
+   },
+   {
+    "day": 2,
+    "t": "Wing and flipper",
+    "text": "Draw the wing and the flipper and colour the matching bones. The harder way: a grown-up simmers a chicken wing and sets the bones to dry.",
+    "wait": "Bones need two or three days to dry on a rack."
+   },
+   {
+    "day": 3,
+    "t": "Compare and ask why",
+    "text": "Lay the bones or drawings in a row, work out the ratios, and write what the sameness tells you."
+   }
+  ]
+ },
+ {
+  "id": "selectiondots",
+  "name": "The hunt: natural selection with paper dots on a patterned cloth",
+  "level": 5,
+  "idea": "Living beings differ, some differences are passed on, and those who are harder to find leave more young. Do that for many generations and the whole group changes. Nobody plans it and nobody chooses: it is what is left.",
+  "need": "a printed or patterned cloth (an old bedsheet, sari or dupatta with a busy pattern is best), coloured paper or old magazine pages in three colours, a hole punch (or scissors and a ruler to cut squares of 5 mm), a cup, a kitchen timer or phone, a helper, a die, a notebook, squared or graph paper, a pencil and three coloured pens",
+  "about": "You will make 60 paper dots in three colours, scatter them on a cloth, and be a hungry bird for 15 seconds at a time. The ones you leave behind each leave young of their own colour. After four rounds you count what the group has become, draw a graph, and ask whether it would happen the same way next time. It takes about 90 minutes in three sittings. The easy way is to play four rounds and write the counts. The harder way is to work out the share of each colour with ratios, repeat the first round three times to test for luck, and play again on a different cloth. The dots stand for small beetles or grasshoppers: they are paper, and nobody is hurt.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "soft",
+     "M10 10h180v50h-180Z"
+    ],
+    [
+     "thin",
+     "M10 20.0L190 20.0"
+    ],
+    [
+     "thin",
+     "M10 30.0L190 30.0"
+    ],
+    [
+     "thin",
+     "M10 40.0L190 40.0"
+    ],
+    [
+     "thin",
+     "M10 50.0L190 50.0"
+    ],
+    [
+     "fill",
+     "M68.4 21.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "dark",
+     "M123.4 18.8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "paper",
+     "M104.0 29.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "fill",
+     "M23.7 35.3a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "dark",
+     "M20.3 32.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "paper",
+     "M25.7 19.4a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "fill",
+     "M85.3 47.4a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "dark",
+     "M34.8 24.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "paper",
+     "M119.4 52.0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "fill",
+     "M111.0 31.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "dark",
+     "M178.0 17.8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "paper",
+     "M158.2 27.0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "fill",
+     "M38.2 20.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "dark",
+     "M65.8 47.0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "paper",
+     "M44.4 38.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "fill",
+     "M121.3 30.2a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "dark",
+     "M106.0 18.4a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "paper",
+     "M24.0 23.8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "fill",
+     "M128.3 32.2a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "dark",
+     "M66.8 38.3a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+    ],
+    [
+     "cut",
+     "M100 70L100 62M101.6 65L100 62L98.4 65"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     78,
+     "who gets found?"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose the colours. Look at your cloth. Pick three colours of paper: one that is almost the same colour as most of the cloth, one that matches only a part of it, and one that does not match at all. Punch or cut 20 dots of each colour: 60 dots in all. These are three kinds of small insects. Write the colour names at the top of a notebook page, and write down which is which.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M10 8h110v56h-110Z"
+      ],
+      [
+       "thin",
+       "M10 19.2L120 19.2"
+      ],
+      [
+       "thin",
+       "M10 30.4L120 30.4"
+      ],
+      [
+       "thin",
+       "M10 41.6L120 41.6"
+      ],
+      [
+       "thin",
+       "M10 52.8L120 52.8"
+      ],
+      [
+       "fill",
+       "M129 20a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+      ],
+      [
+       "dark",
+       "M129 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+      ],
+      [
+       "paper",
+       "M129 60a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"
+      ]
+     ],
+     "text": [
+      [
+       170,
+       22,
+       "blends in"
+      ],
+      [
+       172,
+       42,
+       "blends in a bit"
+      ],
+      [
+       170,
+       62,
+       "stands out"
+      ],
+      [
+       60,
+       76,
+       "the cloth"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Set the scene. Spread the cloth flat. Your helper takes the dots and scatters them all over the cloth while you look away, and then says 'go'. Look at the cloth first. Which dots do you see at once, before you start? Write a guess: which colour will be left in the biggest number after the hunt?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 8h140v56h-140Z"
+      ],
+      [
+       "thin",
+       "M30 19.2L170 19.2"
+      ],
+      [
+       "thin",
+       "M30 30.4L170 30.4"
+      ],
+      [
+       "thin",
+       "M30 41.6L170 41.6"
+      ],
+      [
+       "thin",
+       "M30 52.8L170 52.8"
+      ],
+      [
+       "fill",
+       "M93.3 30.4a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M51.7 52.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M34.8 36.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M149.0 17.6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M104.9 41.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M39.2 30.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M124.0 33.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M126.80000000000001 20.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M64.5 18.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M98.8 54.6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M109.6 48.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M83.1 46.8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M47.0 26.8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M120.3 45.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M88.0 17.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M68.1 23.2a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M70.0 49.6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M59.5 53.0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M146.6 16.4a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M82.5 35.6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M37.0 32.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M150.0 18.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M110.4 19.3a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M108.1 53.4a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M60.0 14.4a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M44.7 37.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M36.2 17.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M97.6 54.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M87.8 31.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M115.8 18.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "60 dots, 20 of each colour"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Be the hungry bird. When your helper says go, pick up dots one at a time, with finger and thumb, and drop each into the cup. Take whichever you see first. Go on for 15 seconds, and stop when your helper says stop. Do not look for a colour: pick what you find. A real bird is hungry too, and has to hunt in the time she has. Count the dots left on the cloth, by colour. Write them in the table.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "round 1: start: ___ ___ ___ (colours)",
+      "left after the hunt: ___ ___ ___",
+      "round 2: start: ___ ___ ___",
+      "left after the hunt: ___ ___ ___",
+      "round 3 and round 4 the same way"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The survivors have young. Each dot left on the cloth has one young, of the same colour. Make new dots of each colour to match the number left. Now there are twice as many dots as survivors. The cloth only has room for 60, so look away and thin them: take dots out of the pile at random, with your eyes shut, until 60 are left. Count them by colour. That is the next generation. Write the three numbers in the table, and hunt again.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M27 26a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "fill",
+       "M39 26a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "dark",
+       "M27 46a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "paper",
+       "M27 66a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "cut",
+       "M56 46L86 46M83 47.6L86 46L83 44.4"
+      ],
+      [
+       "fill",
+       "M107 26a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "fill",
+       "M119 26a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "fill",
+       "M131 26a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "fill",
+       "M107 38a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "dark",
+       "M107 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "dark",
+       "M119 52a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ],
+      [
+       "paper",
+       "M107 66a3 3 0 1 0 6 0a3 3 0 1 0 -6 0Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       76,
+       "left over"
+      ],
+      [
+       124,
+       76,
+       "next round: back to 60"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Play four rounds, writing the numbers after each one. Then draw the graph. Along the bottom put the rounds 1 to 4. Up the side put the number of dots, from 0 to 40. For each round draw three bars side by side in the three colours. Write a title, and label each axis. A graph lets you see a change at once that a table hides.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M24 8L24 64L174 64"
+      ],
+      [
+       "thin",
+       "M22 52.8L24 52.8"
+      ],
+      [
+       "thin",
+       "M22 41.6L24 41.6"
+      ],
+      [
+       "thin",
+       "M22 30.4L24 30.4"
+      ],
+      [
+       "thin",
+       "M22 19.200000000000003L24 19.200000000000003"
+      ],
+      [
+       "thin",
+       "M24 8L24 64"
+      ]
+     ],
+     "text": [
+      [
+       44,
+       76,
+       "round 1"
+      ],
+      [
+       80,
+       76,
+       "round 2"
+      ],
+      [
+       116,
+       76,
+       "round 3"
+      ],
+      [
+       152,
+       76,
+       "round 4"
+      ],
+      [
+       12,
+       10,
+       "40"
+      ],
+      [
+       12,
+       64,
+       "0"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Read the graph. Which colour grew, which shrank, and which, if any, disappeared? Did your guess in step 2 come true? Say why in a sentence that starts 'The ___ dots left more young because...'. Now notice what you did not do: no bird decided to leave the green dots. She took what she found. The change came from who got found.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "the colour that grew: ___",
+      "the colour that shrank: ___",
+      "my guess was: right / wrong",
+      "more young because: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Test for luck. Start again with 20 of each and hunt one round, three times, with the same cloth and 15 seconds each. Count what is left each time. Are the three counts exactly the same? A single round could mislead you: by chance the bird might pick the same colour twice. Write down the three counts, and say what you can trust, and what you cannot, from one hunt alone.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "hunt A: left ___ ___ ___",
+      "hunt B: left ___ ___ ___",
+      "hunt C: left ___ ___ ___",
+      "the same every time? ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Change the place. Play four rounds again on a different cloth, such as a plain one, with the same three colours. Before you start, predict which colour will win on the new cloth. Which won before? Fit is always fit to a place: change the place and a different colour can win. The same dots that were safe on one cloth may be easy to find on another.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M10 8h80v56h-80Z"
+      ],
+      [
+       "thin",
+       "M10 19.2L90 19.2"
+      ],
+      [
+       "thin",
+       "M10 30.4L90 30.4"
+      ],
+      [
+       "thin",
+       "M10 41.6L90 41.6"
+      ],
+      [
+       "thin",
+       "M10 52.8L90 52.8"
+      ],
+      [
+       "fill",
+       "M52.9 32.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M53.3 23.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M69.3 50.2a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M58.4 21.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M49.4 28.4a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M31.0 55.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M81.8 16.0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M72.5 40.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M39.9 26.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M59.9 34.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "soft",
+       "M110 8h80v56h-80Z"
+      ],
+      [
+       "fill",
+       "M128 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M148 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M168 24a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       76,
+       "cloth one"
+      ],
+      [
+       150,
+       76,
+       "cloth two"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The harder way: work out each colour's share. After each hunt, divide each colour's survivors by the total survivors and multiply by 60, and use that number for the next round instead of thinning. Round to the nearest whole dot, and check that the three add to 60. If one rounds the wrong way, change the largest by 1. Then add a twist: when each young is made, roll the die. On a six, make that young a fourth colour that you have not used before. Real new changes are much rarer than that: your die only shows that new colours must come from somewhere.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "survivors: green ___ brown ___ pink ___",
+      "total: ___",
+      "share of green = green ÷ total",
+      "next round green = 60 × share",
+      "check: three numbers add to 60"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What natural selection is, and what it is not",
+    "text": "Natural selection needs three things. First, living beings of the same kind are not all alike: they vary. Second, some of the differences are passed from parents to young. Third, some beings, because of their differences, leave more young than others, in the place where they live. When these three hold, the group changes as the generations go by. The ones who leave more young pass on more of the helpful features.\n\nWhat natural selection is not: it has no plan and no goal. Nobody and nothing 'chooses'. Being fit does not mean being strong: it means fitting a place, such as being hard to see against bark, or able to eat a seed that others cannot crack. Change the place and the fit changes. It does not make new features when they are needed. New differences arise by chance, by changes in DNA, and selection only sorts what already exists.\n\nChance also matters, especially in small groups, where a colour can vanish by luck, as your three hunts may have shown. How much of the change in living beings is selection and how much is chance is still studied and argued. Real birds also see more than we do: many see ultraviolet light, so a dot that looks hidden to you might not be hidden to her. And the birds who hunt your dots are not villains. She is hungry, and her young are hungry too.",
+    "unit": "sci.evolution.natural-selection",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 8h140v50h-140Z"
+      ],
+      [
+       "thin",
+       "M30 18.0L170 18.0"
+      ],
+      [
+       "thin",
+       "M30 28.0L170 28.0"
+      ],
+      [
+       "thin",
+       "M30 38.0L170 38.0"
+      ],
+      [
+       "thin",
+       "M30 48.0L170 48.0"
+      ],
+      [
+       "fill",
+       "M91.9 35.3a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M152.3 31.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M99.0 36.3a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M57.6 33.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M114.6 44.1a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M46.0 25.5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M45.6 44.8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M122.8 15.6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M159.7 50.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M117.7 37.4a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M54.2 14.6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M101.6 16.3a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M58.3 23.2a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M37.9 31.6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M90.4 46.0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M100.4 38.3a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M98.0 39.2a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M92.5 24.6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M161.7 51.8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M141.5 40.9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M74.4 22.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "fill",
+       "M71.0 16.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "dark",
+       "M132.1 29.2a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ],
+      [
+       "paper",
+       "M142.4 28.7a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       74,
+       "hard to find = more young"
+      ]
+     ]
+    }
+   },
+   {
+    "kind": "people",
+    "who": "Alfred Russel Wallace, Ali of Sarawak, John Edmonstone and Charles Darwin; Rosemary Grant and Peter Grant",
+    "t": "People who found natural selection, and people who watched it",
+    "text": "Charles Darwin was rich, and could spend twenty years at home testing his idea on pigeons, barnacles and earthworms before he dared to publish. Alfred Russel Wallace had to earn his living, by collecting birds and insects in the islands of South-East Asia and selling them. In those eight years he was helped above all by Ali, a teenager from Sarawak, who began as his cook and became his chief collector: Ali shot, skinned and preserved thousands of birds, nursed Wallace through fevers, and himself found the strange bird of paradise that carries Wallace's name. In 1858, ill with malaria, Wallace thought of natural selection, wrote it out in two evenings and posted it to the one man he thought would understand. Friends arranged for both men's writings to be read at the same meeting. Before any of this, the young Darwin in Edinburgh paid for lessons in preserving birds from John Edmonstone, a man who had been enslaved in Guyana and was now free. The skill made his collections on the voyage of the Beagle possible.\n\nRosemary Grant and Peter Grant went to Daphne Major, a bare island in the Galapagos, in 1973 and came back for part of every year for forty years. They and their students caught, measured and ringed nearly every finch on the island, and knew the birds one by one. So they could show selection happening in a single season, and then swinging the other way.",
+    "credit": "Wallace is the junior partner in fame, though he reached the idea by himself. Ali is known by a single name. Edmonstone was not mentioned by name in Darwin's own account. The famous drought measurements of 1977 were made by two students, Peter Boag and Laurene Ratcliffe. In some accounts Rosemary Grant is left out or named as a helper, though the study was an equally shared life's work."
+   },
+   {
+    "kind": "history",
+    "t": "A butterfly in disguise, in an Indian garden",
+    "when": "seen in gardens now",
+    "text": "In an Indian garden, some female common mormon butterflies wear the red and white marks of a quite different butterfly, the common rose, whom birds leave alone because of a bad taste. Other females look like the male. So the same kind of butterfly has more than one pattern. How does such a fit come about? Remember what you saw with the dots: if a bird learns to leave the bad-tasting kind alone, any mormon who looks like the common rose is found less often. She has more young. Over many generations the disguise spreads. The idea is simple to say, but proving it for each butterfly takes years of patient looking."
+   },
+   {
+    "kind": "maths",
+    "t": "Share, graph and chance",
+    "text": "A share compares a part with the whole. If 14 of 26 survivors are green, the green share is 14 out of 26. To compare shares fairly, you can turn them to a count out of 100, called a percent. A bar graph puts shares side by side so you can compare them at a glance. And because chance changes the counts a little each time, you repeat a test: the numbers you can trust are the ones that keep appearing.",
+    "worked": [
+     {
+      "t": "After a hunt, 14 green, 9 brown and 3 pink dots are left",
+      "eq": "14 + 9 + 3 = 26"
+     },
+     {
+      "t": "Green share",
+      "eq": "14 ÷ 26 = about 0.54, or 54 out of 100"
+     },
+     {
+      "t": "Next round, out of 60 dots: green, brown, pink",
+      "eq": "60 × 14 ÷ 26 = 32; 21; 7; and 32 + 21 + 7 = 60"
+     }
+    ],
+    "ask": [
+     {
+      "q": "After another hunt, 10 green, 10 brown and 2 pink are left. How many survivors, and what is the pink share?",
+      "a": "22 survivors. Pink is 2 out of 22, about 9 out of 100.",
+      "hint": "Add the three, then divide 2 by that total."
+     },
+     {
+      "q": "Using 60 dots, how many pink dots go in the next round?",
+      "a": "60 × 2 ÷ 22 = about 5 pink dots.",
+      "hint": "Multiply the share by 60."
+     }
+    ],
+    "unit": "math.data.sorting-and-tallies"
+   }
+  ],
+  "try_next": "Play on a cloth with a pattern of one colour and see whether two colours can do equally well. Or make a green and brown set of 'beetles' and hide them on grass, leaves and soil in the garden, and hunt each place for 15 seconds. Do different places favour different colours?",
+  "after": "You have watched a group change without anyone planning it. Here is a question to think about. If a change only keeps what already existed, where do new kinds of features come from in the first place?",
+  "topics": [
+   "sci.evolution",
+   "sci.habitats",
+   "math.data"
+  ],
+  "words": [
+   "natural selection",
+   "adaptation",
+   "species",
+   "sorting",
+   "chance"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the dots and play round 1",
+    "text": "Choose the colours, make 60 dots, and hunt once. Write the counts and your guess for who will win."
+   },
+   {
+    "day": 2,
+    "t": "Four rounds and a graph",
+    "text": "Play four rounds, keeping a table, and draw the graph. Then do the three repeat hunts to test for luck."
+   },
+   {
+    "day": 3,
+    "t": "A new place, and the sums",
+    "text": "Play four rounds on a second cloth. The harder way: work out the shares with ratios, and add the dice twist.",
+    "wait": "Cut all 60 dots on day 1 and keep them in a small tin so none are lost."
+   }
+  ]
+ }
+]

@@ -974,6 +974,37 @@ const STREAMS = [
     about:
       "Art that moves: spinners, mobiles, rocking birds and a drawing machine, made from paper, string and things from home.",
   },
+  {
+    k: "dance",
+    name: "Dance at home",
+    about:
+      "Hand shapes, beats, faces and floor patterns: dances to learn from your elders and to make up, with no equipment.",
+  },
+  {
+    k: "magic",
+    name: "Magic tricks",
+    about: "Tricks you can do with paper, coins and cards, and the honest science or maths that makes each one work.",
+  },
+  {
+    k: "quiz",
+    name: "Make a quiz",
+    about: "Quiz nights, riddle trails and guessing games you write yourself, with the answers checked.",
+  },
+  {
+    k: "debate",
+    name: "Talk and disagree",
+    about: "Games and speeches for arguing kindly: both sides, good reasons, careful listening and a fair letter.",
+  },
+  {
+    k: "fossils",
+    name: "Fossils and deep time",
+    about: "Casts, time ropes and natural-selection games: how living beings changed over a very long time.",
+  },
+  {
+    k: "heredity",
+    name: "Genes and families",
+    about: "Bead DNA, coin-toss babies, seed saving and kind family-trait charts: how living beings inherit.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
