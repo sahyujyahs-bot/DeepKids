@@ -1129,7 +1129,7 @@ SIMS["cut-open-zoom"] = {
 /* states.melting-and-solidifying: salt on ice. At the surface of wet ice, water particles leave the ice and join it
    all the time. Salt in the water gets in the way of joining, so more leave than join; leaving takes heat. */
 // the temperature (°C) at which ice and the salty or sugary water around it are in balance, for the grams of salt or
-// sugar in every 100 g of that water (measured values, rounded; salt cannot take it below about −21 °C)
+// sugar in every 100 g of that mix (salt and water together; measured values, rounded; salt cannot take it below about −21 °C)
 const M2_FREEZES = {
   salt: [0, -3, -6.6, -10.9, -16.5, -20.7],
   sugar: [0, -0.3, -0.6, -1, -1.5, -1.8],
@@ -1284,7 +1284,7 @@ SIMS["salt-on-ice"] = {
       time = t;
       draw();
     });
-    S.slider("Grams in 100 g of the water", [0, 23, 10, 1], " g", (v) => ((grams = v), draw()));
+    S.slider("Grams in 100 g of mix", [0, 23, 10, 1], " g", (v) => ((grams = v), draw()));
     m2Choose(S, ["Salt", "Sugar"], 0, (i) => ((kind = i ? "sugar" : "salt"), draw()));
   },
 };
