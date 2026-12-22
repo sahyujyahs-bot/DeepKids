@@ -57,3 +57,7 @@ Safety design: one ordinary 1.5 V cell (two in series in session 4 and the night
 - Whether a 1.5 V bulb is lit visibly by one cell in series with a long pencil band or two bulbs: the text says "may not glow" and treats that as a result.
 - The electromagnet with a bulb in series is weak on purpose; the text says it may hold one or two clips or none and leans on the compass.
 - Plant "mind" views are given as views of named people; no being is said to lack a mind.
+
+## Wish animation (making)
+- switch block 3 `tester`: a loop with a bulb, switch and gap; twelve things plus water and salt water. Salt water glows faintly; the text softens this. Tally of what was tried.
+- series block 4 `circuit`: series and true parallel roads, tap a bulb to remove it; brightness follows 1/n squared and the dots follow the flow. Note: the old stand-in drew a single series loop under a parallel caption; the new picture draws real parallel roads.

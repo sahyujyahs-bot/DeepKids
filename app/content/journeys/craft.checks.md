@@ -42,3 +42,6 @@
 
 ## Safety
 Grown-ups cut card, handle hot pots, oven, hot wax and plaster; the child uses blunt needles only. No flame at all.
+
+## Wish animation (making)
+- metal block 3 `stages`: the six steps of lost-wax casting with a slider. Beeswax melts at about 62 to 64 degrees C and brass at about 900 degrees C (rounded; the mix changes it). It is a simple picture.

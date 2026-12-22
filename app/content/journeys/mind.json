@@ -511,6 +511,14 @@
     {
      "type": "play",
      "pic": {
+      "k": "reaction"
+     },
+     "do": "Press Start. When the dot changes colour, tap it as fast as you can. Do five tries with one hand, then five with the other, and look at your average. Compare it with your ruler catches (about {rulerAvg} cm with one hand).",
+     "see": "The screen timer measures more than your nerves: the phone also takes a little time to show the colour and to feel your tap, so a screen time reads a bit slower than a ruler catch. Your time changes through the day, with sleep and with practice. Your reaction time is not a mark for how clever you are, and you will use it as a measuring tool in sessions 5 and 10."
+    },
+    {
+     "type": "play",
+     "pic": {
       "k": "slider",
       "label": "Where you caught the ruler",
       "min": 1,
@@ -556,8 +564,7 @@
       ]
      },
      "do": "Slide to your own average catch ({rulerAvg} cm) and read the time. Then slide to your other hand's average ({rulerOther} cm).",
-     "see": "A falling ruler speeds up, so the centimetres do not turn into time evenly: the first 5 cm take a tenth of a second, and the next 15 cm take only one more tenth. Your reaction time is not a mark for how clever you are. It changes through the day, with sleep and with practice, and you will use it as a measuring tool in sessions 5 and 10.",
-     "wish": "A reaction timer on the screen: a dot that changes colour after a random wait of 2 to 6 seconds; the child taps as soon as it changes; the time in thousandths of a second is shown, with the last five tries and their average, and 'too early' if the tap comes before the change."
+     "see": "A falling ruler speeds up, so the centimetres do not turn into time evenly: the first 5 cm take a tenth of a second, and the next 15 cm take only one more tenth. Your reaction time is not a mark for how clever you are. It changes through the day, with sleep and with practice, and you will use it as a measuring tool in sessions 5 and 10."
     },
     {
      "type": "know",
@@ -1183,6 +1190,12 @@
        "t": "Do not read the words. Say the colour of the ink of each word, as fast as you can. Time list one, then list two. Count your slips too."
       },
       {
+       "t": "You can also do the test on the screen. Press Start, then tap the colour of the ink, not the word: eight words with matching ink, then eight with clashing ink. Press Change words to try another script, including one you cannot read, and compare the two averages.",
+       "pic": {
+        "k": "stroop"
+       }
+      },
+      {
        "t": "If you read a second language (Tamil, Hindi, Malayalam, Telugu, Kannada, Bengali, Urdu…), write list two again in that script and time it. Then ask your helper to write it in a script you cannot read at all, and time that."
       }
      ],
@@ -1207,8 +1220,7 @@
        "label": "List two, ink clashes with the word",
        "unit": "s"
       }
-     ],
-     "wish": "The clashing-colours test on the screen: colour words shown one at a time in matching or clashing ink, in English and in the family's chosen Indian script; the child taps one of four colour buttons for the ink; the app times each answer and shows the average for matching and for clashing words side by side."
+     ]
     },
     {
      "type": "predict",
@@ -1419,53 +1431,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Hours since falling asleep",
-      "min": 0,
-      "max": 9,
-      "start": 0,
-      "unit": "h",
-      "show": [
-       {
-        "at": [
-         0,
-         0
-        ],
-        "say": "Drifting off. Muscles loosen, breathing slows, and the brain's electrical waves become slower. A sudden falling feeling and a jerk are common here."
-       },
-       {
-        "at": [
-         1,
-         1
-        ],
-        "say": "Deep sleep. The brain's waves are large and slow, the heart is slow, and the sleeper is very hard to wake. Most of the night's deep sleep comes in these first hours."
-       },
-       {
-        "at": [
-         2,
-         3
-        ],
-        "say": "The first short stretch of dream sleep has passed, after about 90 minutes. The eyes dart, and most of the body's muscles are switched off. Then down into deep sleep again."
-       },
-       {
-        "at": [
-         4,
-         5
-        ],
-        "say": "The middle of the night. Each round now has less deep sleep and a longer stretch of dream sleep."
-       },
-       {
-        "at": [
-         6,
-         9
-        ],
-        "say": "Towards morning. Sleep is lighter and the stretches of dream sleep are longest, up to half an hour or more. Dreams from these hours are the ones most often remembered."
-       }
-      ]
+      "k": "night",
+      "h": 84
      },
-     "do": "Slide through the night, hour by hour, and read what a typical adult brain is doing. Then find the hour at which you would be if someone woke you after {sleepHours} hours.",
-     "see": "The night has a shape: deep sleep is crowded into the first part, and dream sleep into the last part. So going to bed late and getting up at the usual time cuts different sleep from getting up early after a normal bedtime. This is a typical adult pattern. Children have shorter rounds and more deep sleep, and every person's night differs a little.",
-     "wish": "A moving picture of one night: a line stepping down and up through awake, light sleep, deep sleep and dream sleep across nine hours, with a marker the child drags along it. At the marker, a small face shows the eyes still or darting and a strip shows the brain's waves (small and fast, or large and slow). Sliders for bedtime and waking time cut the night short at either end and count the minutes of deep sleep and dream sleep lost."
+     "do": "Slide the marker through the night and read what a typical adult brain is doing at each hour. Then slide the two cuts: cut off the end of the night, as an alarm clock does, and then the start. Which sleep do you lose? Then find the hour at which you would be if someone woke you after {sleepHours} hours.",
+     "see": "The night has a shape: deep sleep is crowded into the first part, and dream sleep into the last part. So an alarm that cuts the end of the night takes mostly dream sleep, and a night broken early takes mostly deep sleep. A real night starts its first round whenever you fall asleep, so the cuts here show what each stretch of a typical night holds. This is a simple picture of a typical adult night: rounds last about an hour and a half, children have shorter rounds and more deep sleep, and every person's night differs a little."
     },
     {
      "type": "know",

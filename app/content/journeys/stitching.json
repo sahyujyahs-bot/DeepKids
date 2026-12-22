@@ -1649,47 +1649,11 @@
     {
      "type": "play",
      "pic": {
-      "k": "anim",
-      "w": 120,
-      "h": 80,
-      "items": [
-       [
-        "soft",
-        "M6 38H114V43H6Z"
-       ],
-       [
-        "cut",
-        "M60 60m-12 0a12 12 0 1 0 24 0a12 12 0 1 0 -24 0M60 48L66 52"
-       ],
-       [
-        "dark",
-        "M58 4H62L61 30L60 35L59 30Z"
-       ],
-       [
-        "red",
-        "M20 36H52"
-       ]
-      ],
-      "moves": [
-       {
-        "item": 2,
-        "path": "M0 0V16V0",
-        "dur": 1.2,
-        "loop": true
-       }
-      ],
-      "spins": [
-       {
-        "item": 1,
-        "deg": 360,
-        "dur": 1.2
-       }
-      ],
-      "caption": "A sewing machine seen from the side. Above the cloth a needle moves down and up. Below the cloth a round hook turns once for every stroke of the needle."
+      "k": "lockstitch",
+      "h": 100
      },
-     "do": "Press play. Watch the needle and the round hook below the cloth together. Count how many times the hook turns for each stroke of the needle.",
-     "see": "The two keep perfect time. Each time the needle dips, the hook comes round and catches the loop of thread the needle has left. One turn of the wheel under the machine drives both, so they can never fall out of step.",
-     "wish": "The full lock stitch in slow motion, in two colours: the needle carries a loop of top thread below the cloth; the point of the turning hook catches the loop and carries it right round the bobbin that holds the bottom thread; the take-up lever pulls the loop back up until the crossing sits inside the cloth; the feed moves the cloth one stitch along. A speed slider, and a button to step through the four stages one at a time."
+     "do": "Press Play / pause. Watch the needle and the round hook below the cloth together, and count how many times the hook turns for each stroke of the needle. Then press Next stage to go through the four stages one at a time, and Slower or Faster to change the speed.",
+     "see": "The two keep perfect time. Each time the needle dips, the hook comes round and catches the loop of thread the needle has left, and carries it round the bobbin. One turn of the wheel under the machine drives both, so they can never fall out of step. In this simple picture the hook turns once for each stroke of the needle; some machines have a hook that turns twice, or rocks to and fro, but all of them keep step."
     },
     {
      "type": "know",
@@ -2523,6 +2487,14 @@
     {
      "type": "play",
      "pic": {
+      "k": "pad"
+     },
+     "do": "Choose Quarter turn and tap a few squares on the cloth: the app stitches the matching squares at once. Count your stitches against the pattern's stitches. Then press the other buttons with the same stitches: 1 mirror, 2 mirrors, 4 mirrors, half turn. Which makes the most copies?",
+     "see": "A quarter turn makes four of everything, one for each 90-degree step, because 360 ÷ 4 = 90. A half turn makes two, one mirror makes two, two mirrors make four and four mirrors make up to eight. Stitches on a mirror line, or in the very middle, have fewer copies. Mathematicians say a pattern that looks the same after each quarter turn has turning symmetry of order 4."
+    },
+    {
+     "type": "play",
+     "pic": {
       "k": "anim",
       "w": 120,
       "h": 80,
@@ -2554,8 +2526,7 @@
       "caption": "A paper windmill of four triangle blades, drawn in stitches, turns slowly about its centre. A small mark at the top stays still."
      },
      "do": "Press play. The mark at the top stays still while the windmill turns. Say 'now' each time the windmill looks exactly as it did at the start. Count your 'nows' in one full turn.",
-     "see": "You say 'now' four times: after a quarter turn, a half turn, three quarters, and the full turn. Mathematicians say the windmill has turning symmetry of order 4. A full turn is 360 degrees, so each step is 360 ÷ 4 = 90 degrees.",
-     "wish": "A stitching pad on squared cloth: the child taps squares to place stitches in one part, and the app copies each stitch at once into the matching parts. Buttons choose the kind of symmetry: one mirror, two mirrors, four mirrors, half turn, quarter turn. A counter shows 'you placed 9, the pattern has 36'."
+     "see": "You say 'now' four times: after a quarter turn, a half turn, three quarters, and the full turn. Mathematicians say the windmill has turning symmetry of order 4. A full turn is 360 degrees, so each step is 360 ÷ 4 = 90 degrees."
     },
     {
      "type": "know",

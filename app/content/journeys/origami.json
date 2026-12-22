@@ -1816,46 +1816,10 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "The angle you want to trisect",
-      "min": 45,
-      "max": 85,
-      "start": 60,
-      "unit": "degrees",
-      "show": [
-       {
-        "at": [
-         45,
-         55
-        ],
-        "say": "Each third is between 15 and about 18 degrees."
-       },
-       {
-        "at": [
-         55,
-         65
-        ],
-        "say": "Each third is between about 18 and 22 degrees."
-       },
-       {
-        "at": [
-         65,
-         75
-        ],
-        "say": "Each third is between about 22 and 25 degrees."
-       },
-       {
-        "at": [
-         75,
-         85
-        ],
-        "say": "Each third is between 25 and about 28 degrees."
-       }
-      ]
+      "k": "trisect"
      },
-     "do": "Slide to an angle and read what each third should measure. Divide the angle by three on your own first.",
-     "see": "The same fold trisects every angle in this range. You do not have to change the folding steps when the angle changes, only where the fold lands.",
-     "wish": "The sheet shown from the front. The corner flies across to the lower level line while the end of the upper line lands on the slanted line, with the crease appearing. Then the sheet unfolds and the three equal wedges light up. A slider changes the angle of the slanted line and the fold shifts to match."
+     "do": "Slide the angle to the one you want to trisect, and divide it by three on your own first. Then slide the folding from 0 to 4: the corner folds across to the lower crease while the end of the upper crease lands on the slanted line, and when the sheet opens again the three wedges light up. Read what each third should measure.",
+     "see": "The same fold trisects every angle in this range. You do not have to change the folding steps when the angle changes, only where the fold lands. The picture shows the lower part of an A4 sheet with creases at 3 cm and 6 cm, as in the try."
     },
     {
      "type": "know",

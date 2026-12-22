@@ -2186,39 +2186,390 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Temperature of beeswax",
-      "min": 10,
-      "max": 100,
-      "start": 20,
-      "unit": "degrees C",
-      "show": [
+      "k": "stages",
+      "label": "Step of the lost-wax casting",
+      "h": 88,
+      "stages": [
        {
-        "at": [
-         10,
-         30
+        "items": [
+         [
+          "cdc cdband",
+          "M74 47L73.6 48.7L72.4 50.3L70.5 51.7L68 52.9L64.9 53.8L61.6 54.3L58 54.5L54.4 54.3L51.1 53.8L48 52.9L45.5 51.7L43.6 50.3L42.4 48.7L42 47L42.4 45.3L43.6 43.7L45.5 42.3L48 41.1L51.1 40.2L54.4 39.7L58 39.5L61.6 39.7L64.9 40.2L68 41.1L70.5 42.3L72.4 43.7L73.6 45.3Z"
+         ],
+         [
+          "cdc cdband",
+          "M83 41L82.9 42.1L82.5 43.2L81.9 44.1L81.1 44.9L80.2 45.5L79.1 45.9L78 46L76.9 45.9L75.8 45.5L74.9 44.9L74.1 44.1L73.5 43.2L73.1 42.1L73 41L73.1 39.9L73.5 38.8L74.1 37.9L74.9 37.1L75.8 36.5L76.9 36.1L78 36L79.1 36.1L80.2 36.5L81.1 37.1L81.9 37.9L82.5 38.8L82.9 39.9Z"
+         ],
+         [
+          "cdc cdband",
+          "M69 44L74 37L80 38L77 46Z"
+         ],
+         [
+          "cdc cdband",
+          "M46 53L49 53L49 63L46 63Z"
+         ],
+         [
+          "cdc cdband",
+          "M52 54L55 54L55 63L52 63Z"
+         ],
+         [
+          "cdc cdband",
+          "M62 54L65 54L65 63L62 63Z"
+         ],
+         [
+          "cdc cdband",
+          "M68 53L71 53L71 63L68 63Z"
+         ],
+         [
+          "cdc cdband",
+          "M42 46L36 52L38 54L44 49Z"
+         ],
+         [
+          "cdc cdband",
+          "M56 14L60 14L60 40L56 40Z"
+         ],
+         [
+          "cdc cdband",
+          "M50 4L66 4L62 14L54 14Z"
+         ],
+         [
+          "thin",
+          "M74 47L73.6 48.7L72.4 50.3L70.5 51.7L68 52.9L64.9 53.8L61.6 54.3L58 54.5L54.4 54.3L51.1 53.8L48 52.9L45.5 51.7L43.6 50.3L42.4 48.7L42 47L42.4 45.3L43.6 43.7L45.5 42.3L48 41.1L51.1 40.2L54.4 39.7L58 39.5L61.6 39.7L64.9 40.2L68 41.1L70.5 42.3L72.4 43.7L73.6 45.3Z"
+         ]
         ],
-        "say": "Cool. Beeswax is firm, but can be softened in warm hands."
+        "text": [
+         [
+          60,
+          83,
+          "1  a wax figure"
+         ]
+        ],
+        "say": "Step 1: a figure is shaped in wax. Beeswax is firm when cool and soft in warm hands, and it melts at about 62 to 64 degrees C. Dhokra makers press fine wax threads on it for the details."
        },
        {
-        "at": [
-         31,
-         60
+        "items": [
+         [
+          "soft",
+          "M90 40L89.2 46L86.8 51.7L83 56.8L78 61.1L71.9 64.3L65.1 66.3L58 67L50.9 66.3L44.1 64.3L38 61.1L33 56.8L29.2 51.7L26.8 46L26 40L26.8 34L29.2 28.3L33 23.2L38 18.9L44.1 15.7L50.9 13.7L58 13L65.1 13.7L71.9 15.7L78 18.9L83 23.2L86.8 28.3L89.2 34Z"
+         ],
+         [
+          "soft",
+          "M46 3L70 3L63 14L53 14Z"
+         ],
+         [
+          "cdc cdband",
+          "M74 47L73.6 48.7L72.4 50.3L70.5 51.7L68 52.9L64.9 53.8L61.6 54.3L58 54.5L54.4 54.3L51.1 53.8L48 52.9L45.5 51.7L43.6 50.3L42.4 48.7L42 47L42.4 45.3L43.6 43.7L45.5 42.3L48 41.1L51.1 40.2L54.4 39.7L58 39.5L61.6 39.7L64.9 40.2L68 41.1L70.5 42.3L72.4 43.7L73.6 45.3Z"
+         ],
+         [
+          "cdc cdband",
+          "M83 41L82.9 42.1L82.5 43.2L81.9 44.1L81.1 44.9L80.2 45.5L79.1 45.9L78 46L76.9 45.9L75.8 45.5L74.9 44.9L74.1 44.1L73.5 43.2L73.1 42.1L73 41L73.1 39.9L73.5 38.8L74.1 37.9L74.9 37.1L75.8 36.5L76.9 36.1L78 36L79.1 36.1L80.2 36.5L81.1 37.1L81.9 37.9L82.5 38.8L82.9 39.9Z"
+         ],
+         [
+          "cdc cdband",
+          "M69 44L74 37L80 38L77 46Z"
+         ],
+         [
+          "cdc cdband",
+          "M46 53L49 53L49 63L46 63Z"
+         ],
+         [
+          "cdc cdband",
+          "M52 54L55 54L55 63L52 63Z"
+         ],
+         [
+          "cdc cdband",
+          "M62 54L65 54L65 63L62 63Z"
+         ],
+         [
+          "cdc cdband",
+          "M68 53L71 53L71 63L68 63Z"
+         ],
+         [
+          "cdc cdband",
+          "M42 46L36 52L38 54L44 49Z"
+         ],
+         [
+          "cdc cdband",
+          "M56 14L60 14L60 40L56 40Z"
+         ],
+         [
+          "cdc cdband",
+          "M50 4L66 4L62 14L54 14Z"
+         ]
         ],
-        "say": "Warm. Beeswax is soft and bends easily, and a figure would sag."
+        "text": [
+         [
+          60,
+          83,
+          "2  a coat of clay, with a hole"
+         ]
+        ],
+        "say": "Step 2: the wax is coated in clay, a fine layer first and then thicker ones, and left to dry hard. One hole is left open. The clay will not melt at any heat of the fire, so it keeps the figure's shape."
        },
        {
-        "at": [
-         61,
-         100
+        "items": [
+         [
+          "soft",
+          "M90 36L89.2 30L86.8 24.3L83 19.2L78 14.9L71.9 11.7L65.1 9.7L58 9L50.9 9.7L44.1 11.7L38 14.9L33 19.2L29.2 24.3L26.8 30L26 36L26.8 42L29.2 47.7L33 52.8L38 57.1L44.1 60.3L50.9 62.3L58 63L65.1 62.3L71.9 60.3L78 57.1L83 52.8L86.8 47.7L89.2 42Z"
+         ],
+         [
+          "soft",
+          "M46 73L70 73L63 62L53 62Z"
+         ],
+         [
+          "paper",
+          "M74 29L73.6 27.3L72.4 25.7L70.5 24.3L68 23.1L64.9 22.2L61.6 21.7L58 21.5L54.4 21.7L51.1 22.2L48 23.1L45.5 24.3L43.6 25.7L42.4 27.3L42 29L42.4 30.7L43.6 32.3L45.5 33.7L48 34.9L51.1 35.8L54.4 36.3L58 36.5L61.6 36.3L64.9 35.8L68 34.9L70.5 33.7L72.4 32.3L73.6 30.7Z"
+         ],
+         [
+          "paper",
+          "M83 35L82.9 33.9L82.5 32.8L81.9 31.9L81.1 31.1L80.2 30.5L79.1 30.1L78 30L76.9 30.1L75.8 30.5L74.9 31.1L74.1 31.9L73.5 32.8L73.1 33.9L73 35L73.1 36.1L73.5 37.2L74.1 38.1L74.9 38.9L75.8 39.5L76.9 39.9L78 40L79.1 39.9L80.2 39.5L81.1 38.9L81.9 38.1L82.5 37.2L82.9 36.1Z"
+         ],
+         [
+          "paper",
+          "M69 32L74 39L80 38L77 30Z"
+         ],
+         [
+          "paper",
+          "M46 23L49 23L49 13L46 13Z"
+         ],
+         [
+          "paper",
+          "M52 22L55 22L55 13L52 13Z"
+         ],
+         [
+          "paper",
+          "M62 22L65 22L65 13L62 13Z"
+         ],
+         [
+          "paper",
+          "M68 23L71 23L71 13L68 13Z"
+         ],
+         [
+          "paper",
+          "M42 30L36 24L38 22L44 27Z"
+         ],
+         [
+          "paper",
+          "M56 62L60 62L60 36L56 36Z"
+         ],
+         [
+          "paper",
+          "M50 72L66 72L62 62L54 62Z"
+         ],
+         [
+          "red",
+          "M6 66L9 54L12 64L15 50L18 64L21 56L24 66"
+         ],
+         [
+          "red",
+          "M96 66L99 54L102 64L105 50L108 64L111 56L114 66"
+         ],
+         [
+          "cdc cdband",
+          "M46 77L70 77L66 74L50 74Z"
+         ]
         ],
-        "say": "Beeswax melts at around 62 to 64 degrees C. It runs out of the clay."
+        "flow": [
+         {
+          "path": "M58 70V75",
+          "dur": 1.2,
+          "n": 3,
+          "ink": "cdc cdband"
+         }
+        ],
+        "text": [
+         [
+          60,
+          83,
+          "3  heat it, hole down: the wax runs out"
+         ]
+        ],
+        "say": "Step 3: the mould is heated with its hole facing down. Above about 62 to 64 degrees C the wax melts and runs out. The wax is 'lost', and the clay keeps a hollow in the exact shape of the figure."
+       },
+       {
+        "items": [
+         [
+          "soft",
+          "M90 40L89.2 46L86.8 51.7L83 56.8L78 61.1L71.9 64.3L65.1 66.3L58 67L50.9 66.3L44.1 64.3L38 61.1L33 56.8L29.2 51.7L26.8 46L26 40L26.8 34L29.2 28.3L33 23.2L38 18.9L44.1 15.7L50.9 13.7L58 13L65.1 13.7L71.9 15.7L78 18.9L83 23.2L86.8 28.3L89.2 34Z"
+         ],
+         [
+          "soft",
+          "M46 3L70 3L63 14L53 14Z"
+         ],
+         [
+          "cdgoal",
+          "M74 47L73.6 48.7L72.4 50.3L70.5 51.7L68 52.9L64.9 53.8L61.6 54.3L58 54.5L54.4 54.3L51.1 53.8L48 52.9L45.5 51.7L43.6 50.3L42.4 48.7L42 47L42.4 45.3L43.6 43.7L45.5 42.3L48 41.1L51.1 40.2L54.4 39.7L58 39.5L61.6 39.7L64.9 40.2L68 41.1L70.5 42.3L72.4 43.7L73.6 45.3Z"
+         ],
+         [
+          "cdgoal",
+          "M83 41L82.9 42.1L82.5 43.2L81.9 44.1L81.1 44.9L80.2 45.5L79.1 45.9L78 46L76.9 45.9L75.8 45.5L74.9 44.9L74.1 44.1L73.5 43.2L73.1 42.1L73 41L73.1 39.9L73.5 38.8L74.1 37.9L74.9 37.1L75.8 36.5L76.9 36.1L78 36L79.1 36.1L80.2 36.5L81.1 37.1L81.9 37.9L82.5 38.8L82.9 39.9Z"
+         ],
+         [
+          "cdgoal",
+          "M69 44L74 37L80 38L77 46Z"
+         ],
+         [
+          "cdgoal",
+          "M46 53L49 53L49 63L46 63Z"
+         ],
+         [
+          "cdgoal",
+          "M52 54L55 54L55 63L52 63Z"
+         ],
+         [
+          "cdgoal",
+          "M62 54L65 54L65 63L62 63Z"
+         ],
+         [
+          "cdgoal",
+          "M68 53L71 53L71 63L68 63Z"
+         ],
+         [
+          "cdgoal",
+          "M42 46L36 52L38 54L44 49Z"
+         ],
+         [
+          "cdgoal",
+          "M56 14L60 14L60 40L56 40Z"
+         ],
+         [
+          "cdgoal",
+          "M50 4L66 4L62 14L54 14Z"
+         ],
+         [
+          "dark",
+          "M8 6L28 10L32 20L14 24Z"
+         ]
+        ],
+        "flow": [
+         {
+          "path": "M32 14Q46 6 58 8",
+          "dur": 1.0,
+          "n": 3,
+          "ink": "cdgoal"
+         }
+        ],
+        "text": [
+         [
+          60,
+          83,
+          "4  molten brass is poured in"
+         ]
+        ],
+        "say": "Step 4: molten brass is poured into the hot mould and fills the hollow. Brass melts at about 900 degrees C, very much hotter than wax. The clay still does not melt: it melts only at a much higher heat. The exact heat depends on the mix of metals."
+       },
+       {
+        "items": [
+         [
+          "soft",
+          "M51 13L46 13.3L41.1 14.3L36.5 15.9L32.2 18.2L28.4 20.9L25.1 24.1L22.5 27.7L20.6 31.7L19.4 35.8L19 40L19.4 44.2L20.6 48.3L22.5 52.3L25.1 55.9L28.4 59.1L32.2 61.8L36.5 64.1L41.1 65.7L46 66.7L51 67L51 67L48 60L54 52L48 44L54 36L48 28L54 20L51 13Z"
+         ],
+         [
+          "soft",
+          "M65 13L70 13.3L74.9 14.3L79.5 15.9L83.8 18.2L87.6 20.9L90.9 24.1L93.5 27.7L95.4 31.7L96.6 35.8L97 40L96.6 44.2L95.4 48.3L93.5 52.3L90.9 55.9L87.6 59.1L83.8 61.8L79.5 64.1L74.9 65.7L70 66.7L65 67L65 67L62 60L68 52L62 44L68 36L62 28L68 20L65 13Z"
+         ],
+         [
+          "cdgoal",
+          "M74 47L73.6 48.7L72.4 50.3L70.5 51.7L68 52.9L64.9 53.8L61.6 54.3L58 54.5L54.4 54.3L51.1 53.8L48 52.9L45.5 51.7L43.6 50.3L42.4 48.7L42 47L42.4 45.3L43.6 43.7L45.5 42.3L48 41.1L51.1 40.2L54.4 39.7L58 39.5L61.6 39.7L64.9 40.2L68 41.1L70.5 42.3L72.4 43.7L73.6 45.3Z"
+         ],
+         [
+          "cdgoal",
+          "M83 41L82.9 42.1L82.5 43.2L81.9 44.1L81.1 44.9L80.2 45.5L79.1 45.9L78 46L76.9 45.9L75.8 45.5L74.9 44.9L74.1 44.1L73.5 43.2L73.1 42.1L73 41L73.1 39.9L73.5 38.8L74.1 37.9L74.9 37.1L75.8 36.5L76.9 36.1L78 36L79.1 36.1L80.2 36.5L81.1 37.1L81.9 37.9L82.5 38.8L82.9 39.9Z"
+         ],
+         [
+          "cdgoal",
+          "M69 44L74 37L80 38L77 46Z"
+         ],
+         [
+          "cdgoal",
+          "M46 53L49 53L49 63L46 63Z"
+         ],
+         [
+          "cdgoal",
+          "M52 54L55 54L55 63L52 63Z"
+         ],
+         [
+          "cdgoal",
+          "M62 54L65 54L65 63L62 63Z"
+         ],
+         [
+          "cdgoal",
+          "M68 53L71 53L71 63L68 63Z"
+         ],
+         [
+          "cdgoal",
+          "M42 46L36 52L38 54L44 49Z"
+         ],
+         [
+          "cdgoal",
+          "M56 14L60 14L60 40L56 40Z"
+         ],
+         [
+          "dark",
+          "M14 14L24 22M20 10L26 20"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          83,
+          "5  cool it, then break the clay"
+         ]
+        ],
+        "say": "Step 5: when the brass has cooled, the clay is broken off. The mould can be used only once, so every figure is made from its own mould and is one of a kind."
+       },
+       {
+        "items": [
+         [
+          "cdgoal",
+          "M74 47L73.6 48.7L72.4 50.3L70.5 51.7L68 52.9L64.9 53.8L61.6 54.3L58 54.5L54.4 54.3L51.1 53.8L48 52.9L45.5 51.7L43.6 50.3L42.4 48.7L42 47L42.4 45.3L43.6 43.7L45.5 42.3L48 41.1L51.1 40.2L54.4 39.7L58 39.5L61.6 39.7L64.9 40.2L68 41.1L70.5 42.3L72.4 43.7L73.6 45.3Z"
+         ],
+         [
+          "cdgoal",
+          "M83 41L82.9 42.1L82.5 43.2L81.9 44.1L81.1 44.9L80.2 45.5L79.1 45.9L78 46L76.9 45.9L75.8 45.5L74.9 44.9L74.1 44.1L73.5 43.2L73.1 42.1L73 41L73.1 39.9L73.5 38.8L74.1 37.9L74.9 37.1L75.8 36.5L76.9 36.1L78 36L79.1 36.1L80.2 36.5L81.1 37.1L81.9 37.9L82.5 38.8L82.9 39.9Z"
+         ],
+         [
+          "cdgoal",
+          "M69 44L74 37L80 38L77 46Z"
+         ],
+         [
+          "cdgoal",
+          "M46 53L49 53L49 63L46 63Z"
+         ],
+         [
+          "cdgoal",
+          "M52 54L55 54L55 63L52 63Z"
+         ],
+         [
+          "cdgoal",
+          "M62 54L65 54L65 63L62 63Z"
+         ],
+         [
+          "cdgoal",
+          "M68 53L71 53L71 63L68 63Z"
+         ],
+         [
+          "cdgoal",
+          "M42 46L36 52L38 54L44 49Z"
+         ],
+         [
+          "cdgoal",
+          "M56 30L60 30L60 39L56 39Z"
+         ]
+        ],
+        "text": [
+         [
+          60,
+          83,
+          "6  the brass figure"
+         ]
+        ],
+        "say": "Step 6: the metal from the pouring hole is cut off, and the brass figure is cleaned and finished. The wax has gone, the brass has taken its place, and the shape is the one the maker's hands made."
        }
       ]
      },
-     "do": "Slide the temperature up to see what beeswax does at each stage. Figures vary with the wax; this is a simple picture.",
-     "see": "A solid melts when heat makes its tiny pieces move so much that they slide past each other. Wax melts at a low heat, clay at a much higher one, and brass in between. Lost-wax casting uses these three different melting points.",
-     "wish": "A step-by-step animation of lost-wax casting: wax figure, clay coat, heated mould with wax flowing out, molten metal poured in, mould broken."
+     "do": "Slide through the six steps of lost-wax casting and read what happens to the wax, the clay and the metal at each. Notice the three different heats: wax melts at a low heat, brass at a much higher one, and the clay holds through both. This is a simple picture: real moulds and figures vary.",
+     "see": "A solid melts when heat makes its tiny pieces move so much that they slide past each other. Wax melts at a low heat, clay at a much higher one, and brass in between. Lost-wax casting uses these three different melting points: the wax melts out of the clay, and then the brass melts and takes its place."
     },
     {
      "type": "know",

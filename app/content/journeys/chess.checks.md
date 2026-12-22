@@ -68,3 +68,7 @@ Written December 2026. "Web" means a web search made while writing; "known" mean
 - Every slider has a range over 20 so that it moves in whole steps (the slider code uses fractional steps for small ranges). The session 3, 4 and 8 sliders have one line per whole value.
 - The Games stream has a 4×4 mini-chess and a fairness project; this journey does not repeat them (session 12 is a 5×5 game of the child's own, and session 8 uses a hand search table, not Hexapawn).
 - The source that generates the file (boards, counts, slider lines) is in the scratchpad at /tmp/claude-0/s/904556052999/scratchpad/chess-work/ (lib.py, s1_4.py, s5_8.py, s9_12.py, build.py); it is temporary.
+
+## Wish animation (making)
+- mate block 3 `ladder`: the child plays the rook ladder; Black's king answers by simple rules (take a rook, step down, push a pawn, else the lowest step). Mate and stalemate are named. The back-row version is the next block (`setup: backrow`). The reply is a simple rule set, not an engine.
+- tour block 3 `tour`: a knight's tour on 5, 6 or 8 boards with Undo; the onward-hop counts hint at the lonely-square rule.

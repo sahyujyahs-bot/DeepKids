@@ -123,3 +123,6 @@ Note for the app: two `play` blocks (sessions 4 and 6) use the picture kind `mor
 - Bhimsain's dates and Sadhana Sargam's singing of the song are left out as not re-checked.
 - The number of children taken to hospital after a flashing cartoon in Japan in 1997 is not used. Safety notes instead say plainly: spin and swipe slowly, in steady light, and anyone who has had a seizure or feels unwell from flicker skips the spinner (session 7), with a similar line on the session 2 `wish`.
 - Flicker in the session 7 spinner: twelve slots turned slowly still flicker several times a second. It is marked optional, with the safety note, and the clap-and-turn test replaces it.
+
+## Wish animation (making)
+- brain block 3 `phi`: two lamps glow in turn and the child changes the dark gap. With reduced motion both stay lit. It carries a note for anyone who feels unwell with flickering light.

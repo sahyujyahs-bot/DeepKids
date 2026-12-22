@@ -538,12 +538,13 @@
     {
      "type": "play",
      "pic": {
-      "k": "slider",
-      "label": "Thousandths of a second between light one and light two",
-      "min": 10,
-      "max": 300,
-      "start": 200,
-      "unit": "",
+      "k": "phi",
+      "label": "Dark gap between the two glows, in thousandths of a second",
+      "gap": [
+       10,
+       300,
+       200
+      ],
       "show": [
        {
         "at": [
@@ -568,9 +569,8 @@
        }
       ]
      },
-     "do": "Two small lights sit a little apart. First one glows, then the other. Slide the gap between them from long to short and read what people see.",
-     "see": "Around the middle, people see one light moving, although no light ever travelled. Max Wertheimer measured this in 1912 and found gaps near these. The numbers shift with how bright the lights are, how far apart they are and who is watching.",
-     "wish": "Two small soft dots, a little apart, that glow in turn, never a bright flash and never the whole screen. A slider sets the gap between them, so the child sees for themselves both dots together, then one dot travelling, then two separate dots. A note says: skip this if flickering lights make you unwell."
+     "do": "Two small soft lights sit a little apart. First one glows, then the other, again and again. Slide the dark gap between the glows from long to short and read what people see. Skip this one if flickering lights make you unwell.",
+     "see": "Around the middle, people see one light moving, although no light ever travelled. Max Wertheimer measured this in 1912 and found gaps near these. The numbers shift with how bright the lights are, how far apart they are and who is watching."
     },
     {
      "type": "know",
