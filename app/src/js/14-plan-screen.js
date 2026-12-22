@@ -542,22 +542,25 @@ function lessonsGoing() {
   return S.subjects.flatMap((s) =>
     plannedUnits(s)
       .filter((u) => statusOf(u.k) === "learning")
-      .slice(0, 3)
       .map((u) => {
         const id = u.k.startsWith("unit") && DATA.units?.[u.k.slice(5)] ? u.k.slice(5) : "",
-          X = id && fxStates(id);
+          X = id && fxStates(id),
+          next = id && fxProgress(id).next;
         return {
           ref: "les:" + u.k,
           ty: "les",
           u,
           id: "",
           title: chT(u),
+          part: next ? `${X[next.i] === "going" ? "Now" : "Next"}: ${next.title}` : "",
           state: "going",
           sub: id
             ? `${X.filter((x) => x === "done").length} of ${DATA.units[id].parts?.length || 0} parts done · ${fxLogged(id)} of ${sessionsFor(u)} sessions`
             : `${done(u.k)} of ${sessionsFor(u)} parts done`,
-          open: `data-act="chapter" data-k="${u.k}"`,
-          go: "Open",
+          open: next
+            ? `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(DATA.units[id].parts[next.i][0])}"`
+            : `data-act="chapter" data-k="${u.k}"`,
+          go: next ? "Continue" : "Open",
         };
       }),
   );
@@ -709,8 +712,20 @@ function viewTasks() {
   let h = pageHead("To do") + segBar("tasks") + `</section>`;
   return h + (k === "going" ? goingView() : k === "new" ? newView() : queuesView());
 }
-const taskRow = (x, extra = "") =>
-  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? `<span class="pill st-going" style="font-size:var(--fs-small)">Started</span>` : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
+// a lesson row is named by its unit, with the part you are on (or start next) in small
+const taskRow = (x, extra = "") => {
+  const les = x.ty === "les",
+    pill = !les
+      ? stPills(x)
+      : `<span class="pill st-${x.pend ? "new" : "going"}" style="font-size:var(--fs-small)">${x.pend ? "Questions left" : "Started"}</span>`,
+    part = les ? x.part || (x.id ? `${x.pend ? "Answer" : "Now"}: ${x.title}` : "") : "";
+  return `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(les ? chT(x.u) : x.title)}</b> ${pill}${part ? `<br><span class="xs">${esc(part)}</span>` : ""}<br><span class="xs muted">${les ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
+};
+// one row for each unit: its own row first, else the part being worked on, else one with questions left
+const oneEachUnit = (L) => {
+  const rows = [...L].sort((a, b) => (b.state === "going") - (a.state === "going"));
+  return rows.filter((x, i) => rows.findIndex((y) => y.u.k === x.u.k) === i);
+};
 function grouped(list, empty, rowFn) {
   const by = Object.keys(WORK_TYPES)
     .map((t) => [t, list.filter((x) => x.ty === t)])
@@ -754,7 +769,8 @@ function startedItems() {
   // a started unit once: its lesson row, not also a row for each part of it
   const lessons = lessonsGoing().filter((x) => !inNow(x)),
     inLessons = (x) => lessons.some((l) => l.u?.k === x.u?.k);
-  const out = [...lessons, ...workItems().filter((x) => x.state === "going" && !inNow(x) && !inLessons(x))];
+  const parts = workItems().filter((x) => x.state === "going" && !inNow(x) && !inLessons(x));
+  const out = [...lessons, ...oneEachUnit(parts.filter((x) => x.ty === "les")), ...parts.filter((x) => x.ty !== "les")];
   // streams and lens moments that were started, not done, and are not the one Today is showing
   const shown = new Set(["make:" + (uxSt().stay?.v?.make || "")]);
   strmItems()
@@ -864,11 +880,10 @@ function nextProject() {
 // everything started or reached but not tried, in one list per kind; each row says which it is
 function finishView() {
   const t = WORK_TYPES[ui.tq] ? ui.tq : "les",
-    items = (k) =>
-      bySubj([
-        ...(k === "les" ? lessonsGoing() : []),
-        ...workItems().filter((x) => x.ty === k && (x.state === "going" || x.pend)),
-      ]);
+    items = (k) => {
+      const parts = workItems().filter((x) => x.ty === k && (x.state === "going" || x.pend));
+      return bySubj(k === "les" ? oneEachUnit([...lessonsGoing(), ...parts]) : parts);
+    };
   let h = `<section class="sec">${workTabs(t, (k) => items(k).length)}${subjChips()}`;
   const L = items(t),
     Q = t === "qz" && S.qzopen?.run;

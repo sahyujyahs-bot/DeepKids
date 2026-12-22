@@ -90,6 +90,40 @@ const { chromium } = require("playwright");
     t.tags.some((x) => /Started|Not tried yet/.test(x)),
     JSON.stringify(t),
   );
+  // To finish > Lessons: one row for each unit, named by the unit, with the part in small
+  const les = await p.evaluate(() => {
+    const ids = plannedUnits("sci")
+      .filter((u) => u.board === "unit" && fxStates(u.c.unit).every((x) => x === "none"))
+      .slice(0, 5)
+      .map((u) => u.c.unit);
+    ids.forEach((id) => {
+      const P = DATA.units[id].parts,
+        L = P.filter((q) => !FXWT[q[2]]).slice(0, 2);
+      fxSt().done[id] = fxSt().done[id] || {};
+      L.forEach((q) => (fxSt().done[id]["open:" + q[0]] = today));
+      fxSt().time[id] = Object.fromEntries(L.map((q) => [q[0], 60]));
+    });
+    commit();
+    tab = "week";
+    ui.seg = { week: "finish" };
+    ui.tq = "les";
+    ui.qf = "all";
+    render();
+    const rows = [...document.querySelectorAll("#main .trow")].map((r) => r.querySelector("b").textContent),
+      want = ids.map((id) => chT(unitBy("unit|" + id)));
+    return {
+      want: want.length,
+      once: want.filter((t) => rows.filter((x) => x === t).length === 1).length,
+      rows,
+      first: document.querySelector("#main .trow").innerText,
+    };
+  });
+  check(
+    "To finish lists each started unit once, by its name",
+    les.want === 5 && les.once === 5 && new Set(les.rows).size === les.rows.length,
+    JSON.stringify(les),
+  );
+  check("a unit row says which part you are on", /(Now|Next): /.test(les.first), les.first);
   // Today holds one project; when it is finished the next one takes its place
   const pr = await p.evaluate(() => {
     const first = nextProject(),
