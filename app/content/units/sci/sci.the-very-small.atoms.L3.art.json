@@ -555,6 +555,11 @@
    0.8125
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.the-very-small.atoms.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.the-very-small.atoms.L3/spot.1.webp",
   "drawn": true,
@@ -573,6 +578,11 @@
  },
  "spot.3": {
   "src": "media/img/sci.the-very-small.atoms.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.the-very-small.atoms.L3/spot.5.webp",
   "drawn": true,
   "ar": 1.333
  },

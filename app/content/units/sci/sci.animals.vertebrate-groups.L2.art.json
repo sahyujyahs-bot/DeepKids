@@ -418,6 +418,16 @@
    0.855
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.animals.vertebrate-groups.L2/spot.0.webp",
+  "credit": "avocat, CC BY, via iNaturalist",
+  "ar": 1.218
+ },
+ "spot.1": {
+  "src": "media/img/sci.animals.vertebrate-groups.L2/spot.1.webp",
+  "credit": "Dheemanth Bhandarkar, CC BY, via iNaturalist",
+  "ar": 0.562
+ },
  "story.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L2/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

@@ -456,6 +456,28 @@
   "drawn": true,
   "ar": 1.401
  },
+ "spot.2": {
+  "src": "media/img/sci.how-we-know.fair-tests.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.055,
+   0.0133,
+   0.89,
+   0.945
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.how-we-know.fair-tests.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.17,
+  "crop": [
+   0.0875,
+   0.06,
+   0.825,
+   0.94
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.how-we-know.fair-tests.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

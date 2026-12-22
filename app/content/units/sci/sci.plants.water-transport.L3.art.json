@@ -610,6 +610,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.4": {
+  "src": "media/img/sci.plants.water-transport.L3/spot.4.webp",
+  "drawn": true,
+  "ar": 1.248,
+  "crop": [
+   0.1038,
+   0.1267,
+   0.7925,
+   0.8467
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.plants.water-transport.L3/spot.5.webp",
   "drawn": true,

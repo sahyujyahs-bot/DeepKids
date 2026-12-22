@@ -318,6 +318,17 @@
    0.845
   ]
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.energy.sources-and-saving.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.035,
+  "crop": [
+   0.1325,
+   0.0217,
+   0.735,
+   0.9467
+  ]
+ },
  "setup.p1.2": {
   "src": "media/img/sci.energy.sources-and-saving.L4/setup.p1.2.webp",
   "drawn": true,

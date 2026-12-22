@@ -288,6 +288,16 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.p1.2": {
+  "src": "media/img/sci.light.light-fingerprints.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.1": {
+  "src": "media/img/sci.light.light-fingerprints.L5/spot.1.webp",
+  "credit": "Alexas_Fotos, via Pixabay",
+  "ar": 1.498
+ },
  "spot.5": {
   "src": "media/img/sci.light.light-fingerprints.L5/spot.5.webp",
   "drawn": true,

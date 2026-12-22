@@ -234,6 +234,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.states.properties-of-water.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.states.properties-of-water.L5/setup.e1.0.webp",
   "drawn": true,
@@ -309,6 +314,22 @@
    0.6488,
    0.8533
   ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.states.properties-of-water.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.057,
+  "crop": [
+   0.1312,
+   0.0183,
+   0.7612,
+   0.96
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.states.properties-of-water.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.states.properties-of-water.L5/story.0.webp",

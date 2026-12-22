@@ -242,6 +242,28 @@
    0.685
   ]
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.076,
+  "crop": [
+   0.1388,
+   0.0133,
+   0.7475,
+   0.9267
+  ]
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.317,
+  "crop": [
+   0.095,
+   0.02,
+   0.81,
+   0.82
+  ]
+ },
  "setup.a3.0": {
   "src": "media/img/sci.genetics.reading-genomes.L4/setup.a3.0.webp",
   "drawn": true,
@@ -251,6 +273,39 @@
    0.01,
    0.485,
    0.98
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 0.85,
+  "crop": [
+   0.295,
+   0.015,
+   0.59,
+   0.925
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.07,
+  "crop": [
+   0.1562,
+   0.015,
+   0.6875,
+   0.8567
+  ]
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.134,
+  "crop": [
+   0.145,
+   0.0217,
+   0.71,
+   0.835
   ]
  },
  "setup.e1.0": {
@@ -295,6 +350,17 @@
    0.0333,
    0.61,
    0.9117
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.genetics.reading-genomes.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.139,
+  "crop": [
+   0.1312,
+   0.015,
+   0.7375,
+   0.8633
   ]
  },
  "spot.3": {

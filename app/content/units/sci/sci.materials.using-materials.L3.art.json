@@ -616,6 +616,11 @@
    0.87
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.materials.using-materials.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.2": {
   "src": "media/img/sci.materials.using-materials.L3/spot.2.webp",
   "drawn": true,
@@ -637,6 +642,11 @@
    0.935,
    0.9467
   ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.materials.using-materials.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.7": {
   "src": "media/img/sci.materials.using-materials.L3/spot.7.webp",

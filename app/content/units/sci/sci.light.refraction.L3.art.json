@@ -592,6 +592,11 @@
    0.74
   ]
  },
+ "spot.7": {
+  "src": "media/img/sci.light.refraction.L3/spot.7.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.light.refraction.L3/story.0.webp",
   "drawn": true,

@@ -234,6 +234,11 @@
   "drawn": true,
   "ar": 1.501
  },
+ "spot.3": {
+  "src": "media/img/sci.habitats.local-environments.L1/spot.3.webp",
+  "credit": "romanticfatman, via Pixabay",
+  "ar": 1.501
+ },
  "story.0": {
   "src": "media/img/sci.habitats.local-environments.L1/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

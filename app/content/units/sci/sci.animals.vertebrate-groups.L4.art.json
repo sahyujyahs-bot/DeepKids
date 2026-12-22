@@ -436,6 +436,21 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.1": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/spot.1.webp",
+  "credit": "renjus box, CC BY, via iNaturalist",
+  "ar": 1.377
+ },
+ "spot.2": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/spot.2.webp",
+  "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
+  "ar": 0.75
+ },
+ "spot.3": {
+  "src": "media/img/sci.animals.vertebrate-groups.L4/spot.3.webp",
+  "credit": "sarangib, via Pixabay",
+  "ar": 1.67
+ },
  "story.0": {
   "src": "media/img/sci.animals.vertebrate-groups.L4/story.0.webp",
   "drawn": true,

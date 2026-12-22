@@ -276,6 +276,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.2": {
+  "src": "media/img/sci.chemistry.electrochemistry.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.047,
+  "crop": [
+   0.1362,
+   0.02,
+   0.7275,
+   0.9267
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.chemistry.electrochemistry.L5/spot.3.webp",
   "drawn": true,
@@ -286,6 +297,16 @@
    1.0,
    0.745
   ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.chemistry.electrochemistry.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.7": {
+  "src": "media/img/sci.chemistry.electrochemistry.L5/spot.7.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.chemistry.electrochemistry.L5/story.0.webp",

@@ -306,6 +306,17 @@
    0.94
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.states.dissolving.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 0.887,
+  "crop": [
+   0.1825,
+   0.0217,
+   0.635,
+   0.955
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.states.dissolving.L5/spot.1.webp",
   "drawn": true,

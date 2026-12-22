@@ -347,6 +347,22 @@
    0.73
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.states.crystals.L5/spot.1.webp",
+  "drawn": true,
+  "ar": 1.246,
+  "crop": [
+   0.0575,
+   0.02,
+   0.8488,
+   0.9083
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.states.crystals.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.states.crystals.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

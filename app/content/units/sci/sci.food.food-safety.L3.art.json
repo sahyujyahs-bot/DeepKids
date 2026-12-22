@@ -488,6 +488,11 @@
   "drawn": true,
   "ar": 1.501
  },
+ "spot.4": {
+  "src": "media/img/sci.food.food-safety.L3/spot.4.webp",
+  "credit": "photo-graphe, via Pixabay",
+  "ar": 1.501
+ },
  "story.0": {
   "src": "media/img/sci.food.food-safety.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

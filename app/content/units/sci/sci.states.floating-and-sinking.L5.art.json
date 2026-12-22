@@ -331,6 +331,11 @@
    0.5517
   ]
  },
+ "spot.5": {
+  "src": "media/img/sci.states.floating-and-sinking.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.states.floating-and-sinking.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

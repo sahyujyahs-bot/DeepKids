@@ -304,6 +304,11 @@
    0.84
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.sky.sun-moon-stars.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.sky.sun-moon-stars.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

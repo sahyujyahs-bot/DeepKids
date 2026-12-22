@@ -190,6 +190,17 @@
    0.8875
   ]
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.evolution.closest-cousins.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.022,
+  "crop": [
+   0.145,
+   0.0133,
+   0.71,
+   0.9267
+  ]
+ },
  "setup.a2.1": {
   "src": "media/img/sci.evolution.closest-cousins.L5/setup.a2.1.webp",
   "drawn": true,

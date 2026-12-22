@@ -454,6 +454,11 @@
    0.6596
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.what-is-life.cells.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.what-is-life.cells.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
