@@ -553,7 +553,7 @@ Object.assign(MOSIM, {
     },
   },
   // air streaming past a cricket ball seen from above: where it lets go on each side, the tilt of the wake and the swing
-  swing: {
+  bowlswing: {
     sliders: () => [
       ["v", "Speed of the ball", [40, 160, 100, 5], " km/h"],
       ["a", "Seam turned from straight", [0, 40, 20, 5], "°"],

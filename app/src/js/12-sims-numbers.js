@@ -27,9 +27,6 @@ const simRock = (a0, a1, ox, oy) =>
     : `class="morock" style="--a0:${a0}deg;--a1:${a1}deg;--ox:${ox}px;--oy:${oy}px"`;
 const simLab = (x, y, t, anchor = "middle") =>
   `<text class="cdlab" data-fit="1" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${anchor}">${esc(t)}</text>`;
-// a button picture: a tap on part of the drawing is a button press (data-do is the name of the tap)
-const simTap = (d, x, y, w, h) =>
-  `<rect fill="transparent" data-act="mogo" data-do="${d}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}"/>`;
 
 // the 543 seats of a half-circle (ten rows), each [angle, x, y], from the left round to the right
 const SIMSEATS = (() => {
@@ -543,7 +540,7 @@ Object.assign(MOBTN, {
     },
   },
   // a tile made of squares that the child slides, turns by quarter turns and flips over, and stamps on a floor
-  tiles: {
+  floortile: {
     start: (p) => ({ c: p.tile, x: 0, y: 0, put: [], q: 0, f: 0 }),
     keys: () => [
       ["turn", "Turn"],

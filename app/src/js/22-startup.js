@@ -387,7 +387,9 @@ setInterval(() => {
     toast(greetWord() + (pname() ? ", " + pname() : "") + "! Time to get up");
   }
   const busy = document.activeElement && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
-  if (!busy && !(ui.sheet && sheet.open) && (rollDay() || tab === "today")) render();
+  // a moving picture the child is working in (sliders, buttons) would start over, so the clock waits
+  const playing = !!document.querySelector(".mosim");
+  if (!busy && !(ui.sheet && sheet.open) && (rollDay() || (tab === "today" && !playing))) render();
 }, 20000);
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "visible" && !(ui.sheet && sheet.open)) {

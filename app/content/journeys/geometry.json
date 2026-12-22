@@ -1884,7 +1884,7 @@
     {
      "type": "play",
      "pic": {
-      "k": "tiles",
+      "k": "floortile",
       "tile": [
        [
         0,

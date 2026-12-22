@@ -28,9 +28,9 @@ const simShuffle = (xs) => {
 // words in a picture: 13 px on the screen, or a size (1 to 8) of the type scale in picture units; a tap goes through them
 const simText = (x, y, w, size = 0, tap = false) =>
   `<text class="cdlab" ${size ? `style="font-size:var(--fs-${size})${tap ? "" : ";pointer-events:none"}"` : `data-fit="1"${tap ? "" : ' style="pointer-events:none"'}`} x="${x}" y="${y}" text-anchor="middle">${esc(w)}</text>`;
-// a tappable square of a button picture: it sends data-do to the picture
-const simTap = (what, x, y, w, h, cls) =>
-  `<rect class="${cls}" data-act="mogo" data-do="${what}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}"/>`;
+// a tappable square of a button picture: it sends data-do to the picture (see-through when it has no class)
+const simTap = (what, x, y, w, h, cls = "") =>
+  `<rect ${cls ? `class="${cls}"` : 'fill="transparent"'} data-act="mogo" data-do="${what}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}"/>`;
 
 // how a night of sleep goes for a typical adult: rounds of about 90 minutes, deep sleep early, dream sleep late
 const NIGHT_DEEP = [40, 30, 20, 10, 5, 0];
