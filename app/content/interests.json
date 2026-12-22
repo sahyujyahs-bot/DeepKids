@@ -130,6 +130,9 @@
   ],
   "w": [
    "brain"
+  ],
+  "st": [
+   "mindlab"
   ]
  },
  "Mind": {
@@ -141,6 +144,9 @@
    "mind",
    "thinking",
    "memory"
+  ],
+  "st": [
+   "mindlab"
   ]
  },
  "Consciousness": {
@@ -148,6 +154,9 @@
   "w": [
    "conscious",
    "aware"
+  ],
+  "st": [
+   "mindlab"
   ]
  },
  "Atoms & Particles": {
@@ -158,6 +167,9 @@
   "w": [
    "atom",
    "particle"
+  ],
+  "st": [
+   "quantum"
   ]
  },
  "Quantum Physics": {
@@ -170,6 +182,9 @@
    "antimatter",
    "packets",
    "unfinished theories"
+  ],
+  "st": [
+   "quantum"
   ]
  },
  "Chemistry": {
@@ -375,6 +390,9 @@
    "ancient",
    "empire",
    "harappa"
+  ],
+  "st": [
+   "past"
   ]
  },
  "Society & Rules": {
@@ -386,6 +404,9 @@
    "rule",
    "law",
    "society"
+  ],
+  "st": [
+   "civics"
   ]
  },
  "World Cultures": {
@@ -418,6 +439,9 @@
    "government",
    "vote",
    "election"
+  ],
+  "st": [
+   "civics"
   ]
  },
  "Art": {
@@ -649,7 +673,10 @@
    "chess",
    "board game"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "chessplay"
+  ]
  },
  "Puzzles": {
   "t": [
@@ -870,6 +897,9 @@
    "alien",
    "time travel"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "scifi"
+  ]
  }
 }

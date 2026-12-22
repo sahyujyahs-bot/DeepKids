@@ -1,0 +1,2696 @@
+[
+ {
+  "id": "fairlots",
+  "name": "A fair draw from a bag",
+  "level": 1,
+  "idea": "When nobody should be favoured, people can draw lots, so that chance decides. A draw is fair only when every name has the same chance of coming out.",
+  "need": "a small cloth bag or a steel dabba with a lid, 6 pieces of plain paper cut the same size, a pen, a pencil, a notebook, two or more people to take part",
+  "about": "You will make a fair draw by lots, the way people have chosen who goes first or who takes a job for thousands of years. It takes 20 minutes to make and the tests spread over three days. The easy way is to draw names for small choices at home, such as who picks tonight's story. The harder way is to test whether your draw really is fair, by drawing again and again and counting. Nothing here is sharp or hot.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 22h22v16h-22Z"
+    ],
+    [
+     "paper",
+     "M46 22h22v16h-22Z"
+    ],
+    [
+     "paper",
+     "M72 22h22v16h-22Z"
+    ],
+    [
+     "soft",
+     "M120 30h44v34h-44Z"
+    ],
+    [
+     "cut",
+     "M98 30L116 30M112.8 28.3L116 30L112.8 31.7"
+    ],
+    [
+     "thin",
+     "M120 30L164 30"
+    ]
+   ],
+   "text": [
+    [
+     57,
+     56,
+     "same-size tiles"
+    ],
+    [
+     142,
+     76,
+     "the bag"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose something small to decide. Pick a choice where nobody is right or wrong and nobody can be hurt, such as who picks tonight's story, who sets out the plates, or who gets the first turn at carrom. Write the question at the top of a page in your notebook. A draw by lots is for choices like these. If a choice matters a great deal to someone, talk it over instead of drawing.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Who picks tonight's story?",
+      "Who gets the first turn at carrom?",
+      "Who sets out the plates?",
+      "Who chooses the Sunday walk?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Cut one tile for every person. Cut the pieces of paper so that they are exactly the same size, from the same paper. Write one name on each tile, with the same pen, in the same size of writing. Why so careful? A tile that is bigger, darker or a different colour can be found by feel or by sight, and then the draw is not fair.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M24 14h32v22h-32Z"
+      ],
+      [
+       "paper",
+       "M64 14h32v22h-32Z"
+      ],
+      [
+       "paper",
+       "M104 14h32v22h-32Z"
+      ],
+      [
+       "paper",
+       "M144 14h32v22h-32Z"
+      ],
+      [
+       "thin",
+       "M30 25H50M70 25H90M110 25H130M150 25H170"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       52,
+       "same size"
+      ],
+      [
+       120,
+       52,
+       "same pen"
+      ],
+      [
+       100,
+       76,
+       "one tile for each person"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fold the tiles the same way and put them in the bag. Fold every tile once, in half, so that no name shows. Drop them in the bag or the dabba. Close it and shake it well. Shaking mixes the tiles so that no name sits at the top by luck of where it was put.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M70 26h60v42h-60Z"
+      ],
+      [
+       "thin",
+       "M70 26L130 26"
+      ],
+      [
+       "paper",
+       "M88 10h10v14h-10Z"
+      ],
+      [
+       "paper",
+       "M104 12h10v14h-10Z"
+      ],
+      [
+       "cut",
+       "M30 40L64 40M60.8 38.3L64 40L60.8 41.7"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "folded tiles in the bag"
+      ],
+      [
+       28,
+       34,
+       "shake"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw one tile. Ask one person to look away and put a hand in the bag, or ask someone who is not in the draw to do it. They take out one tile without looking inside. Read the name aloud and write it in your notebook with the date. The rule is that you accept what comes out. That is what makes a draw fair, and nobody can say it was arranged.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M40 30h50v38h-50Z"
+      ],
+      [
+       "paper",
+       "M108 24h34v22h-34Z"
+      ],
+      [
+       "cut",
+       "M94 40L104 40M100.8 38.3L104 40L100.8 41.7"
+      ],
+      [
+       "thin",
+       "M112 35H138M112 41H132"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       76,
+       "the bag"
+      ],
+      [
+       125,
+       60,
+       "read the name"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Easy way: use the draw for a week. Each day draw for one small choice, and put the tile back each time. Write the name that came out. At the end of the week, count how many times each person was drawn. Do not worry if the counts are not the same. You will find out why in the next step.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 60H180"
+      ],
+      [
+       "fill",
+       "M40 40h12v20h-12Z"
+      ],
+      [
+       "fill",
+       "M70 32h12v28h-12Z"
+      ],
+      [
+       "fill",
+       "M100 44h12v16h-12Z"
+      ],
+      [
+       "fill",
+       "M130 36h12v24h-12Z"
+      ]
+     ],
+     "text": [
+      [
+       46,
+       74,
+       "Asha"
+      ],
+      [
+       76,
+       74,
+       "Ravi"
+      ],
+      [
+       106,
+       74,
+       "Meena"
+      ],
+      [
+       136,
+       74,
+       "Joy"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Harder way: test whether the draw is fair. Use four names. Draw a tile, make a tally mark next to that name, put the tile back, shake the bag, and draw again. Do this 20 times. If the draw is fair, each name has the same chance, so you would guess about 5 draws each. Almost nobody gets exactly 5 each. Write down what you get and say how close it was.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M24 20H176M24 36H176M24 52H176M24 68H176"
+      ],
+      [
+       "fill",
+       "M70 14v10M78 14v10M86 14v10M94 14v10M70 28L96 30"
+      ],
+      [
+       "fill",
+       "M70 40v10M78 40v10M86 40v10"
+      ],
+      [
+       "fill",
+       "M70 56v10M78 56v10M86 56v10M94 56v10M102 56v10"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       22,
+       "Asha"
+      ],
+      [
+       40,
+       38,
+       "Ravi"
+      ],
+      [
+       40,
+       54,
+       "Meena"
+      ],
+      [
+       40,
+       70,
+       "Joy"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now break the draw on purpose. Cut one tile a little bigger, or fold it a different way, for one name. Draw another 20 times in the same way and count again. Does that name come out more often? Now you have seen why every tile must be the same. A draw can look like chance and still favour someone.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 20h24v16h-24Z"
+      ],
+      [
+       "paper",
+       "M66 20h24v16h-24Z"
+      ],
+      [
+       "paper",
+       "M102 20h24v16h-24Z"
+      ],
+      [
+       "paper",
+       "M138 12h34v26h-34Z"
+      ],
+      [
+       "red",
+       "M138 12L172 38M172 12L138 38"
+      ]
+     ],
+     "text": [
+      [
+       84,
+       56,
+       "three the same"
+      ],
+      [
+       155,
+       56,
+       "one bigger"
+      ],
+      [
+       100,
+       76,
+       "is this fair?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "If your draw touches something a person feels strongly about, stop. For example, a choice about what someone believes, what they eat for religious reasons, what they wear, or who is allowed to join in. A draw cannot settle a matter like that, and nobody should be made to accept it. Say 'this one is not for the bag', put the tile aside, and talk about it, or leave it out of the game.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 22h56v36h-56Z"
+      ],
+      [
+       "paper",
+       "M114 22h56v36h-56Z"
+      ],
+      [
+       "cut",
+       "M90 40L110 40M106.8 38.3L110 40L106.8 41.7"
+      ]
+     ],
+     "text": [
+      [
+       58,
+       44,
+       "the bag"
+      ],
+      [
+       142,
+       44,
+       "talk instead"
+      ],
+      [
+       100,
+       76,
+       "some choices are not for drawing"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why the counts are never exactly even",
+    "unit": "math.probability.likely-and-unlikely",
+    "text": "If four names are in the bag and you draw one, each name has the same chance, which is 1 out of 4. That is called equal chance. It does not mean that the draws will come out evenly. Chance is lumpy. In 20 draws you may well see one name 7 times and another only 3 times, and that is still a fair bag. Over more and more draws the shares tend to come closer to equal, although not always in a smooth way. Telling a result that is only luck from a result that has a cause is one of the hardest jobs in science. Your tile that was bigger is a cause. Your 7 and 3 are chance."
+   },
+   {
+    "kind": "maths",
+    "t": "One in four, and what to expect",
+    "unit": "math.data.sorting-and-tallies",
+    "text": "Counting how often each name comes out gives a tally, which is a list of counts. The chance of one name is a fraction, and the same fraction can be said as a percent. The tally is what really happened, and the fraction is what the draw would give on average.",
+    "worked": [
+     {
+      "t": "With 4 names, each name has 1 chance out of 4. As a percent that is",
+      "eq": "1 out of 4 = 25 out of 100 = 25%"
+     },
+     {
+      "t": "In 20 draws, 25% of 20 is about",
+      "eq": "20 ÷ 4 = 5 draws for each name"
+     },
+     {
+      "t": "Suppose you actually got 7, 3, 6 and 4. The counts add up to",
+      "eq": "7 + 3 + 6 + 4 = 20 draws"
+     },
+     {
+      "t": "The name drawn most is above 5 by",
+      "eq": "7 − 5 = 2 draws"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A bag holds 5 names. What is the chance of one name coming out, as a fraction?",
+      "a": "1 out of 5. Each name has the same chance, and there are 5 names.",
+      "hint": "Every name has an equal share of one whole."
+     },
+     {
+      "q": "You draw 30 times with 5 names. About how many draws do you expect for each name?",
+      "a": "About 6. 30 ÷ 5 = 6, although real counts will be a little above or below.",
+      "hint": "Share 30 equally between 5."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Drawing lots in a Tamil village, about 1,100 years ago",
+    "when": "about 920 CE, and sources give dates between 919 and 922",
+    "text": "On a temple wall in Uttaramerur, near Kanchipuram in Tamil Nadu, there are inscriptions from the time of the Chola king Parantaka I. They tell how the village chose the members of its committees. The village was divided into 30 wards. Names of people who were allowed to stand were written on palm-leaf tickets and put in a pot. As the inscriptions are usually translated, a young boy who could not see the names lifted out one ticket for each ward, and the names were then read aloud. The method is called kudavolai, which means a pot ticket. There was a rule that a person who had served could not serve again for some years, and that a person who had misused public money could not stand. It is also true that only certain men, owners of land who had learned the old texts, were allowed to have their names in the pot, so the draw was fair only among the people who were allowed in. People who study this still discuss how it worked in daily life."
+   },
+   {
+    "kind": "history",
+    "t": "Lots in other places",
+    "when": "in ancient Athens about 2,400 years ago and in other times",
+    "text": "In ancient Athens, many public posts were filled by drawing lots among the citizens who were allowed to take part. The Athenians thought a draw gave every one of those citizens an equal chance, and stopped the same powerful people from taking every post. Only free men of Athens were counted as citizens. Women, enslaved people and people from other cities were left out. Some towns in Italy and some groups in later times also used lots. Today, a draw is used in some places to choose members of citizens' panels, who are ordinary people asked to study a question and advise. Whether lots are a good way to choose leaders is something thoughtful people still argue about."
+   }
+  ],
+  "try_next": "Draw a name from the bag for every small choice in the house for a week. Then try the harder test: make a bag with 6 names and draw 30 times. Count the draws for each name and say whether the result looks fair. Finally, ask someone at home to make a tile that is secretly different and see if you can find out which tile it is just by counting the draws.",
+  "after": "You can now make a draw that is fair, and you know that a fair draw does not give even counts. Here is a question to ask at home. Think of a time when somebody was chosen for something. How was the choice made, and was everyone given the same chance?",
+  "topics": [
+   "sci.me-and-others",
+   "math.probability",
+   "math.number-sense"
+  ],
+  "words": [
+   "playing fair",
+   "chance",
+   "counting"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the bag and draw once",
+    "text": "Cut the tiles, write the names, fold them and draw one name for a small choice."
+   },
+   {
+    "day": 2,
+    "t": "Use it for the day",
+    "text": "Draw for three small choices, putting the tile back each time. Write each name in your notebook."
+   },
+   {
+    "day": 3,
+    "t": "Test the draw",
+    "text": "Draw 20 times with four names and count. Then make one tile bigger and draw 20 times again. Say what changed."
+   }
+  ]
+ },
+ {
+  "id": "houserules",
+  "name": "Our house rule-book",
+  "level": 2,
+  "idea": "A group is fairer when its rules are written down, when the people the rules are for have a say, and when there is a way to change the rules later.",
+  "need": "4 or 5 sheets of plain paper, a pen, a pencil, a ruler, a stapler or a needle and thread, a notebook, everyone in the house for the vote",
+  "about": "You will write a small book of rules for your home or your street, vote on each rule, and put a date in it when everyone will look at the book again. It takes about an hour and the review takes a third day. The easy way is three rules about shared things, such as shoes and plates. The harder way adds a reason for each rule, a way to change a rule, and a rule about how many votes it takes. A grown-up helps with the stapler.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M60 10h50v60h-50Z"
+    ],
+    [
+     "paper",
+     "M116 10h50v60h-50Z"
+    ],
+    [
+     "thin",
+     "M70 24H100M70 34H100M70 44H100M126 24H156M126 34H156M126 44H156"
+    ],
+    [
+     "fill",
+     "M138 56a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ]
+   ],
+   "text": [
+    [
+     85,
+     78,
+     "rules"
+    ],
+    [
+     141,
+     78,
+     "review date"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Find the shared things that cause the most trouble. Sit with everyone in the house and ask, 'What do we all use, and where do we sometimes fight about it?' Write the list on a page. Good answers are shoes at the door, plates after dinner, the TV remote, a shared cupboard, the bathroom in the morning. Choose three.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Shoes at the door",
+      "Plates after dinner",
+      "The TV remote",
+      "The morning bathroom"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write one rule for each. Say it in a plain sentence that begins with 'We will', for example 'We will put our plates in the sink after dinner.' Do not write a rule that nobody can check. 'Be good' cannot be checked. 'Shoes go on the rack' can. Next to each rule, write the reason in one line, so that anyone who reads it knows why.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 8h120v64h-120Z"
+      ],
+      [
+       "thin",
+       "M52 22H148M52 38H148M52 54H148"
+      ],
+      [
+       "fill",
+       "M46 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M46 36a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M46 52a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       79,
+       "rule, then the reason"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make a box called 'Not for voting'. Some rules are for safety, and the grown-ups in a house keep them, for example 'We do not touch the stove without a grown-up.' Write these in a separate box so that everyone knows they are not up for a vote. Keep this box short. If it grows long, people stop believing the rest is open.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 12h60v50h-60Z"
+      ],
+      [
+       "soft",
+       "M112 12h60v50h-60Z"
+      ],
+      [
+       "thin",
+       "M38 26H82M38 36H82M120 26H164M120 36H164"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       76,
+       "open to a vote"
+      ],
+      [
+       142,
+       76,
+       "not for voting"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Vote on each rule. Read each rule aloud. Everyone in the house puts a hand up for yes or keeps it down for no. Give every person one vote, including the smallest person who can point. Count the hands aloud and write the numbers next to the rule, such as 'Yes 4, No 1'. A rule passes if more than half of the people say yes. If it fails, change a word and vote again, or drop it.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 64H170"
+      ],
+      [
+       "paper",
+       "M40 64L40 38M52 64L52 34M64 64L64 40M76 64L76 36"
+      ],
+      [
+       "soft",
+       "M120 64L120 48M132 64L132 52"
+      ]
+     ],
+     "text": [
+      [
+       58,
+       76,
+       "yes 4"
+      ],
+      [
+       126,
+       76,
+       "no 2"
+      ],
+      [
+       100,
+       12,
+       "one hand, one vote"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Add a rule about changing the rules. Write at the end, 'We can change a rule when someone asks for a new vote at the family meeting. A change needs more than half of the people.' Harder way: choose some rules to be 'big' rules that need more votes, such as 'at least two out of every three', so that they are not changed on a whim. Say how many votes that is for your house. Is it 4 out of 5? Write it down.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 14h50v36h-50Z"
+      ],
+      [
+       "paper",
+       "M118 14h50v36h-50Z"
+      ],
+      [
+       "cut",
+       "M84 32L112 32M108.8 30.3L112 32L108.8 33.7"
+      ],
+      [
+       "thin",
+       "M38 26H72M38 36H72M126 26H160M126 36H160"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       62,
+       "old rule"
+      ],
+      [
+       143,
+       62,
+       "new rule"
+      ],
+      [
+       98,
+       76,
+       "a vote to change it"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Sign it and set a review date. Everyone writes their name at the bottom. Then write a date two weeks from now with the words 'We will read this again, and keep, change or drop each rule.' This date matters. A rule that is never looked at again can stay long after it has stopped helping. Staple the pages into a book and put a cover on it with your house name.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 10h80v56h-80Z"
+      ],
+      [
+       "thin",
+       "M70 50H130"
+      ],
+      [
+       "fill",
+       "M72 44L84 40L96 46L106 41"
+      ],
+      [
+       "fill",
+       "M122 22a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       78,
+       "names, then a date"
+      ],
+      [
+       130,
+       36,
+       "review"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Leave out the big feelings. If a rule would touch what someone believes, what they must eat or wear for their faith, or how they look, do not put it to a vote in this game. Say 'this one is too big for our rule-book' and leave it out, or write it in the 'Not for voting' box as 'We talk about this together first.' A vote can be fair and still hurt someone, so some things are not for counting.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 16h60v48h-60Z"
+      ],
+      [
+       "paper",
+       "M110 16h60v48h-60Z"
+      ],
+      [
+       "cut",
+       "M94 40L106 40M102.8 38.3L106 40L102.8 41.7"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       44,
+       "too big to vote"
+      ],
+      [
+       140,
+       44,
+       "talk first"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Groups that look after what they share",
+    "unit": "sci.me-and-others.playing-fair",
+    "text": "A shared thing, such as a water tank or a common field, is easy to use up if nobody looks after it. Elinor Ostrom, an American who studied how people manage such things, shared the Nobel Prize in economics in 2009. She went to places where villagers had looked after a forest, a fishery or an irrigation channel together for many years. Among the things she found were that the group knew who was part of it, that the people the rules were for helped make the rules, and that there were ways to settle quarrels. Your rule-book does the same three jobs on a small scale. Whether her findings hold in every place is something researchers keep studying."
+   },
+   {
+    "kind": "maths",
+    "t": "Half, more than half, and two out of three",
+    "unit": "math.fractions.halves-and-quarters",
+    "text": "Everyone has one vote, so the fair way to count is to count heads. More than half means that the yes votes are greater than the no votes. A rule that needs two out of every three votes is harder to pass, and that is the point of a big rule.",
+    "worked": [
+     {
+      "t": "In a house of 5, half of the people is 2 and a half, so more than half is at least",
+      "eq": "3 votes"
+     },
+     {
+      "t": "In a house of 6, half is 3, so more than half is at least",
+      "eq": "4 votes"
+     },
+     {
+      "t": "Two out of every three, for a house of 6, is",
+      "eq": "6 ÷ 3 = 2, and 2 × 2 = 4 votes"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A house has 7 people. How many yes votes are needed for more than half?",
+      "a": "4 votes. Half of 7 is 3 and a half, so you need 4.",
+      "hint": "Find half first, then go up to a whole person."
+     },
+     {
+      "q": "A house of 9 wants a big rule to pass by two out of every three. How many votes?",
+      "a": "6 votes. 9 ÷ 3 = 3, and 3 × 2 = 6.",
+      "hint": "Split 9 into three equal groups first."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "A rule-book for a whole country, written by many people",
+    "when": "1946 to 1949, in force from 26 January 1950",
+    "text": "India's Constitution is a rule-book too. A group of people called the Constituent Assembly met for almost three years to write it. In August 1947 a Drafting Committee, with Dr B. R. Ambedkar as its chair, was set up. Before it, a lawyer and civil servant called B. N. Rau had written a first draft. On 25 November 1949, Ambedkar said in a speech that the credit was shared with Rau, the committee and the chief draftsman, S. N. Mukherjee. The Constitution can be changed, as your book can. There are rules about how, and some changes need more votes than others, just like your big rules. People still debate how easy or hard it should be to change it."
+   },
+   {
+    "kind": "people",
+    "who": "Dakshayani Velayudhan",
+    "t": "The youngest woman in the room",
+    "when": "1946 to 1949",
+    "text": "Dakshayani Velayudhan, who was born in Kerala, was one of fifteen women in the Constituent Assembly. At 34 she was the youngest of them, and she is remembered as the only Dalit woman among them. She took part in the work of writing the rules that every person in India now lives under. Her name is less often in the books than the names of some other members, so it is good to say it.",
+    "credit": "Dakshayani Velayudhan of Kerala, a member of the Constituent Assembly. Details of her life are in the Constituent Assembly Debates and in the writing about the women members."
+   },
+   {
+    "kind": "people",
+    "who": "Ammu Swaminathan",
+    "t": "Saying what the rules were for",
+    "when": "1946 to 1949",
+    "text": "Ammu Swaminathan, from Palakkad in Kerala, sat in the Constituent Assembly for Madras. Near the end of the work she said that people outside India had claimed that Indian women did not have equal rights, and that the Constitution now answered them. She was speaking about a rule-book and what it promised. She later also sat in the first Parliament.",
+    "credit": "Ammu Swaminathan, a member of the Constituent Assembly and later of Parliament."
+   }
+  ],
+  "try_next": "Read your rule-book again on the review date, and vote to keep, change or drop each rule. Write down how many rules lasted. Then try a rule-book for something shared with other families, such as a lift, a stair landing or a street, and ask a neighbour to help write it. See whether you can write a rule that two people who disagree can both live with.",
+  "after": "You can now write a rule that can be checked, vote on it, and set a date to look at it again. Here is a question to ask at home. Is there a rule in our house that nobody remembers voting on? Who made it, and would we make it again?",
+  "topics": [
+   "sci.me-and-others",
+   "sci.family",
+   "sci.community"
+  ],
+  "words": [
+   "playing fair",
+   "family",
+   "community",
+   "other points"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Write the rules",
+    "text": "List the shared things, choose three, write each rule with its reason, and fill the 'Not for voting' box."
+   },
+   {
+    "day": 2,
+    "t": "Vote and sign",
+    "text": "Hold the vote on every rule. Add the rule for changing rules, sign the book and write the review date."
+   },
+   {
+    "day": 3,
+    "t": "Try the rules",
+    "text": "Live by the rule-book for a day. Note where each rule was easy or hard to keep, and what you would change."
+   }
+  ]
+ },
+ {
+  "id": "budgetjar",
+  "name": "A budget jar for pretend rupees",
+  "level": 3,
+  "idea": "Money is always less than the wishes for it, so a group has to choose. Putting prices next to wishes, and letting everyone place votes, makes the choice something you can see and count.",
+  "need": "10 paper 'notes' cut from scrap paper and marked ₹100 each, a jar or a steel box, 6 small cards, a pen, a pencil, a ruler, stickers or a pencil to make dots, a notebook, everyone in the house",
+  "about": "You will run a pretend family budget with ₹1,000 of paper money and six wishes that cost more than the money, then let everyone vote with dots on what to fund. It takes about 40 minutes and the money checks take two more days. The easy way is to count dots and fund wishes in order. The harder way adds a first claim for savings, works out each share as a percent, and tests what happens when a price changes. All the money is pretend. You do not use your family's real money.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "soft",
+     "M70 14h40v50h-40Z"
+    ],
+    [
+     "paper",
+     "M116 26h26v12h-26Z"
+    ],
+    [
+     "paper",
+     "M116 42h26v12h-26Z"
+    ],
+    [
+     "fill",
+     "M50 30a6 6 0 1 0 12 0a6 6 0 1 0 -12 0"
+    ],
+    [
+     "cut",
+     "M30 36L46 36M42.8 34.3L46 36L42.8 37.7"
+    ]
+   ],
+   "text": [
+    [
+     90,
+     76,
+     "the jar"
+    ],
+    [
+     129,
+     22,
+     "₹100"
+    ],
+    [
+     40,
+     22,
+     "dots"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Cut and mark the money. Cut 10 pieces of paper the same size and write ₹100 on each. Put them in the jar. That is ₹1,000, and it is pretend. Count the notes aloud so that everyone agrees there are ten. Write 'Pretend money. Not our real money' on the jar.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 20h26v14h-26Z"
+      ],
+      [
+       "paper",
+       "M60 20h26v14h-26Z"
+      ],
+      [
+       "paper",
+       "M90 20h26v14h-26Z"
+      ],
+      [
+       "paper",
+       "M120 20h26v14h-26Z"
+      ],
+      [
+       "thin",
+       "M36 28H50M66 28H80M96 28H110M126 28H140"
+      ],
+      [
+       "soft",
+       "M158 10h24v50h-24Z"
+      ]
+     ],
+     "text": [
+      [
+       86,
+       50,
+       "10 notes of ₹100"
+      ],
+      [
+       170,
+       70,
+       "jar"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write six wishes on six cards, with a price on each. Use these, or your own: a beach day for everyone ₹400, a plant corner with pots and soil ₹150, a new board game ₹250, mending the old bicycle ₹300, helping a neighbour whose tap is broken ₹100, saving for later ₹200. Add the prices. The total is ₹1,400, which is more than the ₹1,000 in the jar. So not every wish can be funded, and the family must choose.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Beach day  ₹400",
+      "Plant corner  ₹150",
+      "Board game  ₹250",
+      "Mend the bicycle  ₹300",
+      "Help a neighbour  ₹100",
+      "Save for later  ₹200"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Give each person dots. Each person gets three dots, made with stickers or a pencil. They may put all three on one wish or spread them out. Do the voting together, but let each person place their dots without talking first. Why? When people hear one another first, many change their mind to match the loudest voice. Count the dots for each wish and write the number on the card.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M24 12h50v32h-50Z"
+      ],
+      [
+       "paper",
+       "M80 12h50v32h-50Z"
+      ],
+      [
+       "paper",
+       "M136 12h50v32h-50Z"
+      ],
+      [
+       "fill",
+       "M40 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M52 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M96 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       49,
+       58,
+       "beach"
+      ],
+      [
+       105,
+       58,
+       "game"
+      ],
+      [
+       161,
+       58,
+       "bicycle"
+      ],
+      [
+       100,
+       76,
+       "3 dots each"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fund the wishes in order of dots. Start with the wish that has the most dots. Take its price out of the jar and put the notes beside the card. Then go to the next wish. If a wish costs more than what is left in the jar, skip it and try the next. Stop when nothing else fits. Write what you funded and what is left in the jar.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M24 12h40v52h-40Z"
+      ],
+      [
+       "paper",
+       "M86 16h26v14h-26Z"
+      ],
+      [
+       "paper",
+       "M86 34h26v14h-26Z"
+      ],
+      [
+       "paper",
+       "M130 16h40v26h-40Z"
+      ],
+      [
+       "cut",
+       "M68 36L84 36M80.8 34.3L84 36L80.8 37.7"
+      ]
+     ],
+     "text": [
+      [
+       44,
+       74,
+       "jar"
+      ],
+      [
+       99,
+       60,
+       "funded"
+      ],
+      [
+       150,
+       56,
+       "what is left"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Easy way: look at your result and say how you feel about it. Which wish was left out? Who wanted it? Is there something the group could do that costs nothing? Write one sentence about it. Harder way: do it again, but this time 20 percent of the money is set aside first for saving. How many rupees is that? Take away the 'Save for later' card, since saving is now done. Then vote for the other wishes with only the ₹800 that is left.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 20h140v14h-140Z"
+      ],
+      [
+       "fill",
+       "M30 20h28v14h-28Z"
+      ],
+      [
+       "thin",
+       "M58 20L58 34"
+      ]
+     ],
+     "text": [
+      [
+       44,
+       48,
+       "saving 20%"
+      ],
+      [
+       114,
+       48,
+       "the rest, to vote on"
+      ],
+      [
+       100,
+       76,
+       "first claim, then the vote"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Work out each share as a percent. A percent is a share out of 100. The jar holds ₹1,000, so each ₹100 note is 10 out of 100, which is 10 percent. For each funded wish, write its price, the number of notes, and the percent of the jar. Check that all the percents, with what is left, add up to 100.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 20h160v16h-160Z"
+      ],
+      [
+       "thin",
+       "M84 20L84 36M124 20L124 36M172 20L172 36"
+      ],
+      [
+       "fill",
+       "M20 20h64v16h-64Z"
+      ],
+      [
+       "fill",
+       "M84 20h40v16h-40Z"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       52,
+       "beach 40%"
+      ],
+      [
+       104,
+       52,
+       "game 25%"
+      ],
+      [
+       148,
+       52,
+       "bicycle 30%"
+      ],
+      [
+       100,
+       74,
+       "parts of one jar"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Change a price and see what happens. Ask: if the bicycle repair is ₹350 instead of ₹300, does the order of funding change? What if the beach day is ₹500? Try it. Then look at your notes. Writing the cost of every wish before choosing is called a budget. Look at a family's shopping list, the bus fare, or a school fete stall to see where else prices appear.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 14h46v26h-46Z"
+      ],
+      [
+       "paper",
+       "M90 14h46v26h-46Z"
+      ],
+      [
+       "cut",
+       "M80 27L88 27M84.8 25.3L88 27L84.8 28.7"
+      ],
+      [
+       "red",
+       "M146 14L170 40M170 14L146 40"
+      ]
+     ],
+     "text": [
+      [
+       53,
+       54,
+       "₹300"
+      ],
+      [
+       113,
+       54,
+       "₹350"
+      ],
+      [
+       158,
+       54,
+       "changed"
+      ],
+      [
+       100,
+       74,
+       "does the order change?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Keep a few things out of this game. Do not use your family's real money worries. Do not make a wish that is a gift to a group or a cause about which the family disagrees, such as a gift to a particular religion or party. If one comes up, say 'that one is for a real talk', and pick another wish. The six wishes above are all about things and people close to home, where everyone can have a view.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 14h60v44h-60Z"
+      ],
+      [
+       "paper",
+       "M110 14h60v44h-60Z"
+      ],
+      [
+       "cut",
+       "M94 36L106 36M102.8 34.3L106 36L102.8 37.7"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       40,
+       "real money"
+      ],
+      [
+       140,
+       40,
+       "pretend only"
+      ],
+      [
+       100,
+       76,
+       "keep to pretend rupees"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "A percent is a share of 100",
+    "unit": "math.money.money-in-life",
+    "text": "A budget turns prices into shares of a whole. Because the whole is ₹1,000, a percent is easy to find. Divide the price by ten, which tells you how many hundreds it is, and each hundred is 10 percent. The percent of all the parts must add up to 100.",
+    "worked": [
+     {
+      "t": "The board game costs ₹250. Out of ₹1,000, its share is",
+      "eq": "250 ÷ 1,000 = 0.25 = 25%"
+     },
+     {
+      "t": "The beach day costs ₹400, so its share is",
+      "eq": "400 ÷ 1,000 = 0.4 = 40%"
+     },
+     {
+      "t": "Fund the beach day (400), the board game (250) and the bicycle (300). The total spent is",
+      "eq": "400 + 250 + 300 = ₹950"
+     },
+     {
+      "t": "What is left in the jar, and what share of the jar is that?",
+      "eq": "1,000 − 950 = ₹50, which is 5%"
+     }
+    ],
+    "ask": [
+     {
+      "q": "The plant corner costs ₹150. What percent of ₹1,000 is that?",
+      "a": "15 percent. 150 ÷ 1,000 = 0.15, which is 15 out of 100.",
+      "hint": "Divide the price by 1,000."
+     },
+     {
+      "q": "You set aside 20 percent of ₹1,000 for saving. How much is left to vote on?",
+      "a": "₹800. 20% of ₹1,000 is ₹200, and 1,000 − 200 = 800.",
+      "hint": "Find the saving first, then take it away."
+     }
+    ]
+   },
+   {
+    "kind": "science",
+    "t": "Guess first, then check",
+    "unit": "sci.how-we-know.fair-tests",
+    "text": "Before you funded the wishes, you could have written a guess for what the total would be. Making an estimate and then checking it is a good habit. Psychologists have found that people usually guess too low for how much a plan will cost or how long it will take. They call this the planning fallacy. It was named by two researchers, Daniel Kahneman and Amos Tversky, in the 1970s. If you write the guess in your notebook before the count, you can see how far off you were."
+   },
+   {
+    "kind": "history",
+    "t": "Neighbours deciding the budget",
+    "when": "since 1989 in Porto Alegre, Brazil, and from 1996 in Kerala",
+    "text": "In some places, ordinary people decide how part of a town's money is spent. It is called participatory budgeting. It began in the city of Porto Alegre in Brazil in 1989, and the idea has spread to many countries. In Kerala, a People's Plan Campaign began in 1996. Under it, a large part of the state's development money went to local bodies such as village panchayats, and local people met to decide how to use it. How well each of these worked is still studied, and people disagree about it. Your dot vote is a small version of the same idea."
+   },
+   {
+    "kind": "people",
+    "who": "Durgabai Deshmukh",
+    "t": "A woman who planned money for people who needed help",
+    "when": "1900s",
+    "text": "Durgabai Deshmukh was born in Andhra and began as a young girl by starting a school for girls. In 1937 she founded the Andhra Mahila Sabha in Madras, a place that offered education and help to women. She was a member of India's Constituent Assembly. After independence she was a member of the Planning Commission, and in 1953 she became the first chair of the Central Social Welfare Board. Her work was about deciding where public money should go so that it reached the people who had the least.",
+    "credit": "Durgabai Deshmukh, a member of the Constituent Assembly, the Planning Commission and the Central Social Welfare Board."
+   }
+  ],
+  "try_next": "Run the budget again with a different jar. Make it ₹2,000 and write ten wishes of your own, with prices. Ask a grown-up to vote too. After the vote, work out the percent for each funded wish. Then ask yourself what you would like to know before you decide, such as the price in two different shops.",
+  "after": "You can now put prices on wishes, let each person vote with dots, and say each share as a percent. Here is a question to ask at home. When a family or a town cannot pay for everything, who should decide, and how?",
+  "topics": [
+   "math.money",
+   "sci.community",
+   "math.fractions"
+  ],
+  "words": [
+   "coins",
+   "money",
+   "community",
+   "unit fractions"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the jar and the cards",
+    "text": "Cut the notes, write the six wishes with prices and add them to see that they cost more than the jar."
+   },
+   {
+    "day": 2,
+    "t": "Vote and fund",
+    "text": "Everyone places three dots. Fund the wishes in order of dots and write what is left."
+   },
+   {
+    "day": 3,
+    "t": "Percents and a change",
+    "text": "Work out each share as a percent, then change one price and see whether the choice changes."
+   }
+  ]
+ },
+ {
+  "id": "fourcounts",
+  "name": "One set of ballots, four ways to count",
+  "level": 4,
+  "idea": "The same votes can give different winners, depending on how you count them. Counting is part of the rules of a vote, and a fair vote needs the counting rule to be chosen before the votes are cast.",
+  "need": "13 slips of paper cut the same size, a pen, a pencil, a notebook, a bowl or a box for the ballots, a ruler, a calculator or paper for the sums, two or more people",
+  "about": "You will write 13 ballots in which voters put four treats in order, and count them four different ways. The ballots will stay the same, and the winner will change. It takes about 45 minutes and the thinking takes two more days. The easy way is to do two counts, the one for most first votes and the one for points. The harder way is to do all four, then write your own set of ballots to try to get different winners. Only treats go on the ballots. Do not vote on people.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M20 14h24v34h-24Z"
+    ],
+    [
+     "paper",
+     "M50 14h24v34h-24Z"
+    ],
+    [
+     "paper",
+     "M80 14h24v34h-24Z"
+    ],
+    [
+     "soft",
+     "M124 26h50v36h-50Z"
+    ],
+    [
+     "cut",
+     "M108 36L120 36M116.8 34.3L120 36L116.8 37.7"
+    ]
+   ],
+   "text": [
+    [
+     62,
+     60,
+     "13 ballots"
+    ],
+    [
+     149,
+     74,
+     "the box"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose four treats for a pretend party. Use laddu, mango, kulfi and murukku, or your own four. Each voter will put the four in order, from best to worst. Why in order, and not just one choice? An ordered ballot tells you much more about what each person wants, and it lets us count in more ways.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Laddu",
+      "Mango",
+      "Kulfi",
+      "Murukku"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write 13 ballots. Copy these onto 13 slips, one slip per person, putting the best treat on top. Make 1 slip: laddu, mango, murukku, kulfi. Make 3 slips: kulfi, laddu, murukku, mango. Make 5 slips: mango, laddu, kulfi, murukku. Make 4 slips: murukku, kulfi, laddu, mango. Count the slips to check there are 13. Put them in the box.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 slip: laddu, mango, murukku, kulfi",
+      "3 slips: kulfi, laddu, murukku, mango",
+      "5 slips: mango, laddu, kulfi, murukku",
+      "4 slips: murukku, kulfi, laddu, mango"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Count 1: most votes. Look only at the top choice on every slip. Make a tally. Mango has 5, murukku 4, kulfi 3 and laddu 1. Mango has the most votes and wins. Write '5 out of 13'. Notice that 5 is not more than half of 13, because half of 13 is 6 and a half. Most votes is the way each Lok Sabha seat in India is decided, and it is one of the ways to count.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M34 34h16v34h-16Z"
+      ],
+      [
+       "fill",
+       "M70 40h16v28h-16Z"
+      ],
+      [
+       "fill",
+       "M106 46h16v22h-16Z"
+      ],
+      [
+       "fill",
+       "M142 64h16v4h-16Z"
+      ],
+      [
+       "thin",
+       "M20 68H176"
+      ]
+     ],
+     "text": [
+      [
+       42,
+       26,
+       "5"
+      ],
+      [
+       78,
+       32,
+       "4"
+      ],
+      [
+       114,
+       38,
+       "3"
+      ],
+      [
+       150,
+       56,
+       "1"
+      ],
+      [
+       100,
+       78,
+       "mango, kulfi, murukku, laddu"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count 2: ranking, with a runoff. Take away the treat with the fewest first choices, which is laddu. Its one slip now goes to the next treat on that slip, which is mango. Now mango has 6, murukku 4 and kulfi 3. Nobody has more than half, which is 7. Take away kulfi. Its 3 slips go to the next treat still in the race, which is murukku. Now murukku has 7 and mango 6. Murukku wins, with 7 out of 13, which is more than half.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M34 38h16v30h-16Z"
+      ],
+      [
+       "fill",
+       "M70 32h16v36h-16Z"
+      ],
+      [
+       "fill",
+       "M106 46h16v22h-16Z"
+      ],
+      [
+       "thin",
+       "M20 68H176"
+      ],
+      [
+       "cut",
+       "M130 40L150 40M146.8 38.3L150 40L146.8 41.7"
+      ],
+      [
+       "fill",
+       "M156 28h16v40h-16Z"
+      ]
+     ],
+     "text": [
+      [
+       42,
+       28,
+       "6"
+      ],
+      [
+       78,
+       24,
+       "4"
+      ],
+      [
+       114,
+       38,
+       "3"
+      ],
+      [
+       164,
+       20,
+       "7"
+      ],
+      [
+       100,
+       78,
+       "each round, drop the last"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count 3: points. Give 4 points to the treat in first place on each slip, 3 to second, 2 to third and 1 to last. Then add them up. Laddu gets 36, kulfi gets 35, mango gets 30 and murukku gets 29. Check by adding the four totals, which should come to 130, because 13 slips each give out 4 + 3 + 2 + 1 = 10 points. Laddu wins. Only one person put laddu first, and yet it has the most points, because many people put it second.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M34 24h16v44h-16Z"
+      ],
+      [
+       "fill",
+       "M70 26h16v42h-16Z"
+      ],
+      [
+       "fill",
+       "M106 34h16v34h-16Z"
+      ],
+      [
+       "fill",
+       "M142 36h16v32h-16Z"
+      ],
+      [
+       "thin",
+       "M20 68H176"
+      ]
+     ],
+     "text": [
+      [
+       42,
+       16,
+       "36"
+      ],
+      [
+       78,
+       18,
+       "35"
+      ],
+      [
+       114,
+       26,
+       "30"
+      ],
+      [
+       150,
+       28,
+       "29"
+      ],
+      [
+       100,
+       78,
+       "laddu kulfi mango murukku"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count 4: face-to-face. Compare each pair of treats alone. For each pair, look at every slip and see which of the two is higher. Kulfi against laddu: 7 slips put kulfi higher and 6 put laddu higher. Kulfi against mango: 7 to 6. Kulfi against murukku: 8 to 5. Kulfi beats every other treat in a face-to-face match. So kulfi wins. Write all the pair results in a table.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 20H180M20 40H180M20 60H180"
+      ],
+      [
+       "fill",
+       "M96 14v10M104 14v10M112 14v10M120 14v10M128 14v10M136 14v10M144 14v10"
+      ],
+      [
+       "fill",
+       "M96 34v10M104 34v10M112 34v10M120 34v10M128 34v10M136 34v10M144 34v10"
+      ],
+      [
+       "fill",
+       "M96 54v10M104 54v10M112 54v10M120 54v10M128 54v10M136 54v10M144 54v10M152 54v10"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       18,
+       "kulfi/laddu 7-6"
+      ],
+      [
+       50,
+       38,
+       "kulfi/mango 7-6"
+      ],
+      [
+       50,
+       58,
+       "kulfi/murukku 8-5"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Put the four winners side by side. Mango won on most votes, murukku on ranking, laddu on points and kulfi face-to-face. The same 13 slips gave four different winners. Now think about it. Which count seems fairest to you, and why? Write down your reason, then ask a friend to write theirs. Notice that each has a good point, and that none is perfect. In 1951, an economist called Kenneth Arrow showed that no way of counting ordered ballots can satisfy a short list of fair-sounding rules at the same time.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 14h36v22h-36Z"
+      ],
+      [
+       "paper",
+       "M62 14h36v22h-36Z"
+      ],
+      [
+       "paper",
+       "M104 14h36v22h-36Z"
+      ],
+      [
+       "paper",
+       "M146 14h36v22h-36Z"
+      ]
+     ],
+     "text": [
+      [
+       38,
+       28,
+       "mango"
+      ],
+      [
+       80,
+       28,
+       "murukku"
+      ],
+      [
+       122,
+       28,
+       "laddu"
+      ],
+      [
+       164,
+       28,
+       "kulfi"
+      ],
+      [
+       100,
+       62,
+       "one set, four winners"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Keep it to treats and things. Do not use this game to vote for a person, such as who is nicest, or on a question that touches what someone believes. The counting method can change who wins, so it should never be used to put a person down. If a hard topic comes up, say 'this is not for the box', and choose a treat instead. Harder way: write your own 13 ballots for any four things and see how many different winners you can get.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 16h56v46h-56Z"
+      ],
+      [
+       "paper",
+       "M114 16h56v46h-56Z"
+      ],
+      [
+       "cut",
+       "M90 38L110 38M106.8 36.3L110 38L106.8 39.7"
+      ]
+     ],
+     "text": [
+      [
+       58,
+       42,
+       "people, beliefs"
+      ],
+      [
+       142,
+       42,
+       "treats, things"
+      ],
+      [
+       100,
+       76,
+       "count things only"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "maths",
+    "t": "More than half, and the sums behind four winners",
+    "unit": "math.number-sense.comparing-ordering",
+    "text": "Each count uses a different piece of arithmetic. Count 1 is a tally. Count 2 is a tally with moving slips. Count 3 is adding points. Count 4 is comparing 13 slips in pairs. All four need careful counting, and a check: the votes or points must add up to the right total.",
+    "worked": [
+     {
+      "t": "Mango's share of the first votes is 5 out of 13, which is about",
+      "eq": "5 ÷ 13 = 0.38, or about 38%"
+     },
+     {
+      "t": "Half of 13 is 6 and a half, so more than half is",
+      "eq": "at least 7 slips"
+     },
+     {
+      "t": "The points given out by 13 slips, at 4 + 3 + 2 + 1 = 10 each, are",
+      "eq": "13 × 10 = 130 points"
+     },
+     {
+      "t": "The four point totals add up to",
+      "eq": "36 + 35 + 30 + 29 = 130"
+     }
+    ],
+    "ask": [
+     {
+      "q": "In count 2, murukku ended with 7 and mango with 6. Do those two add up to the whole box?",
+      "a": "Yes. 7 + 6 = 13, and every slip is counted once.",
+      "hint": "Add the two final totals."
+     },
+     {
+      "q": "In a face-to-face count of 13 slips, one treat gets 8. How many does the other get?",
+      "a": "5. 13 − 8 = 5.",
+      "hint": "Each slip goes to one of the two."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "Four ways of counting that people invented",
+    "when": "1200s to 1951",
+    "text": "The idea of counting ordered ballots is old. A Catalan thinker called Ramon Llull wrote about voting methods in the 1200s, and his manuscripts on the subject were found again only in 2001. In France, in the 1770s and 1780s, two mathematicians argued about it. Jean-Charles de Borda proposed giving points for rank in 1770, which is count 3. The Marquis de Condorcet wrote in 1785 about the winner who beats every other in a face-to-face match, which is count 4. The idea in count 2 is used today in many places. Which counting rule a country uses is a choice it makes, and thoughtful people disagree about the choice."
+   },
+   {
+    "kind": "history",
+    "t": "How India counts",
+    "when": "1950 to today",
+    "text": "For the Lok Sabha and state assemblies, each seat goes to the candidate with the most votes, as in count 1. The people who sit in the Rajya Sabha are chosen by the members of state assemblies using ranked ballots, using a ranked-ballot method called the single transferable vote, which is a cousin of count 2. The President is also chosen this way. Other countries use other rules. Many people argue about which is best, and there is no agreed answer."
+   },
+   {
+    "kind": "people",
+    "who": "Begum Aizaz Rasul",
+    "t": "Speaking on how votes should be counted",
+    "when": "1946 to 1949",
+    "text": "Begum Aizaz Rasul, who represented the United Provinces, was one of the fifteen women in the Constituent Assembly. During the debates about how people would vote, she spoke against separate electorates, which would have put voters of different religions on different voting lists. The members held many views and gave their reasons, and the Assembly decided. This is a good example of how the rules for counting votes can be a deep and serious question.",
+    "credit": "Begum Aizaz Rasul, a member of the Constituent Assembly, who took part in the debates on electorates."
+   }
+  ],
+  "try_next": "Write your own set of 13 ballots for four things you choose, and count them all four ways. Can you get three different winners? Can you get four? Then try with 7 slips and three things. Ask whether a smaller or bigger set makes it easier or harder to get different winners.",
+  "after": "You can now count one set of ballots four ways, and you know that the winner can depend on the count. Here is a question to ask at home. If a rule for counting had to be fixed before any vote, who should choose it?",
+  "topics": [
+   "math.data",
+   "math.number-sense",
+   "math.probability",
+   "sci.me-and-others"
+  ],
+  "words": [
+   "sorting",
+   "comparing",
+   "counting",
+   "why people",
+   "other points"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Write the ballots, count 1 and 2",
+    "text": "Copy the 13 ballots, count most votes, then count with the runoff."
+   },
+   {
+    "day": 2,
+    "t": "Counts 3 and 4",
+    "text": "Count by points and check that they add to 130. Then compare each pair face-to-face."
+   },
+   {
+    "day": 3,
+    "t": "Compare, then make your own",
+    "text": "Put the four winners side by side, write your reason for the fairest, and write a new set of ballots of your own."
+   }
+  ]
+ },
+ {
+  "id": "gramsabha",
+  "name": "A gram sabha for a street problem",
+  "level": 4,
+  "idea": "When a problem belongs to everybody, a meeting works best if people have named roles, speak in turn, vote openly and write down what was decided, so that later nobody has to guess.",
+  "need": "4 or more people (more is better), sheets of plain paper, a pen, a pencil, a ruler, a clock or phone for timing, a bench or chairs, small cards for names, a notebook",
+  "about": "You will act out a village or street meeting about one problem, such as a blocked drain or a broken park swing. Each person takes a role and a person writes the minutes, which are the record of what was said and decided. It takes about 45 minutes, plus a short second meeting on day three. The easy way is to meet once and vote. The harder way adds a rule about how many must be present, a plan for who does what by when, and a check-back meeting. It is a game, so the problem is made up or very small, and no real person is blamed.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 40h30v10h-30Z"
+    ],
+    [
+     "paper",
+     "M70 40h30v10h-30Z"
+    ],
+    [
+     "paper",
+     "M110 40h30v10h-30Z"
+    ],
+    [
+     "paper",
+     "M70 14h30v10h-30Z"
+    ],
+    [
+     "fill",
+     "M41 32a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M81 32a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M121 32a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M81 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ]
+   ],
+   "text": [
+    [
+     85,
+     66,
+     "chair and villagers"
+    ],
+    [
+     160,
+     34,
+     "minutes"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Pick one shared problem. Choose a small one that touches everybody, such as a drain that overflows when it rains, a swing in the park that is broken, a streetlight that is out, or a heap of rubbish at the corner. Write it on a card as one plain sentence. It should be about a place or a thing, never a person.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "The drain overflows in the rain",
+      "A swing in the park is broken",
+      "The streetlight is out",
+      "Rubbish heaps at the corner"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Give out the roles on name cards. The chair keeps order and puts things to a vote. The secretary writes the minutes. The timekeeper keeps each speaker to one minute. The speaker for the problem explains it. A neighbour who sees things differently says another view. A ward member knows what the panchayat can pay for. Everyone else is a villager. If there are only four people, some do two jobs, but the chair and the secretary must be different people.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Chair: keeps order, puts it to a vote",
+      "Secretary: writes the minutes",
+      "Timekeeper: one minute each",
+      "Speaker, neighbour, ward member, villagers"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Set up the room and sign in. Put a chair for the chair at the front, and seats for the rest. The secretary writes a sheet with the date, the place and one line for each name. Each person signs in. Why do we do this? Because without a list of who was there, nobody can later say who agreed to what.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 10h60v12h-60Z"
+      ],
+      [
+       "paper",
+       "M24 40h24v10h-24Z"
+      ],
+      [
+       "paper",
+       "M58 40h24v10h-24Z"
+      ],
+      [
+       "paper",
+       "M92 40h24v10h-24Z"
+      ],
+      [
+       "paper",
+       "M126 40h24v10h-24Z"
+      ],
+      [
+       "paper",
+       "M160 14h26v40h-26Z"
+      ],
+      [
+       "thin",
+       "M164 24H182M164 32H182M164 40H182"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       32,
+       "chair"
+      ],
+      [
+       85,
+       64,
+       "villagers"
+      ],
+      [
+       172,
+       64,
+       "sign-in"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count who came and check there are enough. A meeting can only decide if enough people are there. That number is called the quorum. In the real gram sabha, the quorum is set by each state and differs from state to state. In this game the quorum is more than half of the people at the table. The secretary counts and says aloud, 'Present: 7. Quorum: 4. We can begin.' If there are too few, wait or ask others.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M36 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M56 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M76 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M96 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M116 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M136 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       28,
+       "here"
+      ],
+      [
+       130,
+       28,
+       "not here"
+      ],
+      [
+       100,
+       66,
+       "are there enough to decide?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Hold the discussion. The chair reads out the problem. The speaker explains it and says where, since when, and who is affected. Each person who wants to speak raises a hand, and the chair calls them in turn. The chair asks 'Who has not spoken yet?' before anyone speaks twice. The timekeeper stops each speaker at one minute. The secretary writes one line for each point made.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 8h60v14h-60Z"
+      ],
+      [
+       "fill",
+       "M46 46a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M76 46a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M106 46a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M136 46a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "cut",
+       "M88 24L104 24M100.8 22.3L104 24L100.8 25.7"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       18,
+       "chair"
+      ],
+      [
+       100,
+       70,
+       "one minute each, in turn"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Put two or three choices to a vote. The chair says them clearly, for example: 'One, the street cleans the drain together on Sunday. Two, we ask the panchayat to send workers. Three, both.' Count hands for each, one by one, aloud. The secretary writes the numbers down. The choice with more than half of the people present is the decision. If none has more than half, drop the lowest choice and vote again.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 64H170"
+      ],
+      [
+       "fill",
+       "M38 30h16v34h-16Z"
+      ],
+      [
+       "fill",
+       "M90 38h16v26h-16Z"
+      ],
+      [
+       "fill",
+       "M142 48h16v16h-16Z"
+      ]
+     ],
+     "text": [
+      [
+       46,
+       22,
+       "1"
+      ],
+      [
+       98,
+       30,
+       "2"
+      ],
+      [
+       150,
+       40,
+       "3"
+      ],
+      [
+       100,
+       76,
+       "count hands, say the numbers"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write the minutes on one page. Put in boxes: the date and place, who was present, whether there was a quorum, the problem, the points made, the choices, the votes for each, the decision, and who will do what by what date. Read the page aloud and ask 'Is this what happened?' The minutes are the memory of the meeting. Without them, the next meeting starts again from nothing.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 6h80v68h-80Z"
+      ],
+      [
+       "thin",
+       "M68 16H132M68 26H132M68 36H132M68 46H132M68 56H132M68 66H132"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       79,
+       "the minutes page"
+      ],
+      [
+       30,
+       34,
+       "date, who"
+      ],
+      [
+       172,
+       34,
+       "votes"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Hold a check-back meeting on day three. The secretary reads the minutes. Was the job done? If not, why? Write what happened on the same page. Harder way: also write a small budget for the job, such as ₹500 for sand and gloves, and vote on that. Keep one page called the 'parking page', where the chair writes any other issue that comes up, so that the meeting stays on one problem. If a person starts blaming someone, or the talk turns to what someone believes or which group may use a place, the chair says 'we are talking about the drain, not the person' and writes the new matter on the parking page.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 12h50v50h-50Z"
+      ],
+      [
+       "paper",
+       "M120 12h50v50h-50Z"
+      ],
+      [
+       "cut",
+       "M86 36L114 36M110.8 34.3L114 36L110.8 37.7"
+      ],
+      [
+       "thin",
+       "M38 24H72M38 34H72M128 24H162M128 34H162"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       74,
+       "day 1"
+      ],
+      [
+       145,
+       74,
+       "day 3: done?"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why does a drain overflow? Test it",
+    "unit": "sci.how-we-know.asking-questions",
+    "text": "A problem is easier to fix when you know why it happens. Water runs downhill, and it needs somewhere to go. A drain overflows when more water comes than it can carry, or when something blocks the way. You can test this. Tilt a baking tray a little and pour a cup of water down it. Put a pebble or a folded piece of cloth across the bottom. Does the water stop and spread? Try a steeper slope. What changes? Then say to your meeting what you found. A speaker who has tested the problem is easier to trust than one who only has an opinion."
+   },
+   {
+    "kind": "maths",
+    "t": "Quorum and majority",
+    "unit": "math.data.sorting-and-tallies",
+    "text": "A quorum is the smallest number who must be present for the meeting to decide. A majority is more than half of those who vote. Both are counts, and both are easy to get wrong if you do not write them down.",
+    "worked": [
+     {
+      "t": "A gram sabha area has 600 adults on the voters' list. A quorum of one-tenth would be",
+      "eq": "600 ÷ 10 = 60 people"
+     },
+     {
+      "t": "In the game, 7 people come. More than half of 7 is at least",
+      "eq": "4 people"
+     },
+     {
+      "t": "The votes are 5 for choice 1 and 2 for choice 2. Everyone present voted, so the total is",
+      "eq": "5 + 2 = 7 votes"
+     },
+     {
+      "t": "Choice 1 has this share of the votes",
+      "eq": "5 ÷ 7 = about 71 out of 100"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A meeting of 9 people needs more than half to pass a choice. How many votes?",
+      "a": "5 votes. Half of 9 is 4 and a half.",
+      "hint": "Half of 9 is between 4 and 5."
+     },
+     {
+      "q": "A village has 800 adults and a quorum of one-tenth. How many must be present?",
+      "a": "80. 800 ÷ 10 = 80.",
+      "hint": "Divide by 10."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "The village council is an old idea, and a new law",
+    "when": "old tradition, and in the Constitution since 1950, with a big change in 1993",
+    "text": "Councils of village elders, called panchayats, have been part of village life in many parts of India for a very long time, and how they worked differed from place to place. Some did not include everyone. Some were closed to women and to people of some castes. From 1950, India's Constitution asked the states to organise village panchayats. Rajasthan and Andhra Pradesh were among the first to do so, in 1959. The 73rd Amendment, which came into force on 24 April 1993, made panchayats a regular part of government across India. It defines the gram sabha as a body of all the adults on the voters' list of a village. Rules such as how often it meets and what its quorum is are decided by each state. There are two famous views on the village. Mahatma Gandhi saw self-governing villages as the base of freedom. Dr B. R. Ambedkar was afraid that in many villages the old order of caste would stay in charge, and he said so in the Constituent Assembly. People still discuss how right each of them was."
+   },
+   {
+    "kind": "people",
+    "who": "Women of the panchayats",
+    "t": "One third of the seats",
+    "when": "since 1993",
+    "text": "The 73rd Amendment says that not less than one third of the seats in every panchayat must be kept for women. Since then, lakhs of women have been elected to village councils. Bihar was the first state to raise the share to one half, in 2006, and many states have followed. How much power these women have in practice, and how many are helped by a husband or other relative, has been studied and discussed, and the answers differ from place to place.",
+    "credit": "The women who have been elected to panchayats across India, whose work is described in studies of panchayati raj."
+   }
+  ],
+  "try_next": "Hold a real gram sabha, small and kind, in your building or on your street, with the help of a grown-up. Choose a small thing that everyone shares, such as a stair landing or a lift. Write minutes and give a copy to each family. Check back after a week. Did the job get done? Why or why not?",
+  "after": "You can now run a meeting with roles, a quorum, a vote and minutes, and you know why each piece is there. Here is a question to ask at home. Think of a decision that was made in your street or your school. Was it written down, and could everyone who was affected have spoken?",
+  "topics": [
+   "sci.community",
+   "sci.me-and-others",
+   "math.data"
+  ],
+  "words": [
+   "community",
+   "neighbourhood",
+   "other points",
+   "sorting"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Set up and meet",
+    "text": "Choose the problem, hand out the roles, sign in, check the quorum and hold the discussion."
+   },
+   {
+    "day": 2,
+    "t": "Vote and write the minutes",
+    "text": "Put the choices to a vote, count aloud, and write the minutes page. Read it back to everyone."
+   },
+   {
+    "day": 3,
+    "t": "Check back",
+    "text": "Meet again. The secretary reads the minutes. Was the job done? Write what happened on the same page."
+   }
+  ]
+ },
+ {
+  "id": "billgame",
+  "name": "A paper parliament: from idea to law",
+  "level": 5,
+  "idea": "In a country with two houses of parliament, an idea has to be written as a bill, tested, debated and passed by both houses before it becomes a law. Each step is a chance to find a mistake.",
+  "need": "6 or more people (or 4 people who each hold two roles), plain paper, a pen, a pencil, a ruler, a stamp pad and a pencil with an eraser for a stamp, or a coloured pen, a bag and paper tiles for drawing lots, a clock or phone, a notebook",
+  "about": "You will play a paper parliament with two houses. A member writes a bill, a small committee tests it, the first house debates and votes, the second house reads it again, and a person called the President signs it or sends it back. It takes about an hour, plus a review on day three. The easy way is one bill, no changes. The harder way adds changes to the words, a quorum, and a bill going back and forth between the houses. The bills are about small things at home. This is a game, and it does not copy the real Parliament exactly.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M24 18h60v36h-60Z"
+    ],
+    [
+     "paper",
+     "M116 18h40v36h-40Z"
+    ],
+    [
+     "cut",
+     "M88 36L112 36M108.8 34.3L112 36L108.8 37.7"
+    ],
+    [
+     "fill",
+     "M50 64a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M132 64a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ]
+   ],
+   "text": [
+    [
+     54,
+     12,
+     "House one"
+    ],
+    [
+     136,
+     12,
+     "House two"
+    ],
+    [
+     100,
+     78,
+     "a bill goes across"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose who sits where. House one is every player. House two is smaller, with about half of the players, chosen by drawing lots from a bag, as in the fair draw game. Choose a Speaker for each house, who keeps order. The President is someone not in the houses, such as a grown-up. Each member of a house has one vote, shown by a pebble or a paper clip.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 16h70v38h-70Z"
+      ],
+      [
+       "paper",
+       "M110 16h44v38h-44Z"
+      ],
+      [
+       "paper",
+       "M166 16h20v38h-20Z"
+      ],
+      [
+       "fill",
+       "M37 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M53 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M69 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M121 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M137 34a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       66,
+       "house one"
+      ],
+      [
+       132,
+       66,
+       "house two"
+      ],
+      [
+       176,
+       66,
+       "President"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write a bill. A member picks a small thing that would make home better, such as a quiet reading hour each evening, a rota for watering the plants, a place for shoes, or tea-time together on Sunday. The member writes on a page: the title, the words 'It is made a rule that', what the rule is, who it is about, the date it starts and a review date. Keep it to a few lines.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 6h80v68h-80Z"
+      ],
+      [
+       "thin",
+       "M70 16H130M70 26H130M70 36H130M70 46H130M70 56H130M70 66H130"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       79,
+       "title, rule, who, start, review"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "First reading and committee. The Speaker reads out only the title. Then the bill goes to a committee of two members. They ask three questions and write the answers on the back: Who does this affect? Who might be worse off? What would it cost, in time or money? A bill that harms one person for the benefit of the rest should come back changed.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 14h50v40h-50Z"
+      ],
+      [
+       "paper",
+       "M118 14h50v40h-50Z"
+      ],
+      [
+       "cut",
+       "M84 34L114 34M110.8 32.3L114 34L110.8 35.7"
+      ],
+      [
+       "thin",
+       "M38 26H72M38 36H72M126 26H160M126 36H160"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       66,
+       "the bill"
+      ],
+      [
+       143,
+       66,
+       "the committee"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Debate in house one. First check the quorum, which is the smallest number who must be present before the house can decide. In the game it is at least half of the members. The Speaker says, 'Present: 5. Quorum: 3. We may proceed.' The mover speaks for one minute, then two members speak for it and two against, one minute each. Easy way: skip the next step. Harder way: any member may suggest an amendment, which is a change of some words in the bill, and the house votes on the amendment first.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M20 66H180"
+      ],
+      [
+       "fill",
+       "M46 46a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M76 46a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M106 46a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M136 46a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "paper",
+       "M70 8h60v14h-60Z"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       18,
+       "Speaker"
+      ],
+      [
+       100,
+       78,
+       "quorum, then debate"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Vote in house one. The Speaker asks 'All in favour?' and counts the hands, then 'All against?' and counts again. A bill passes when more members in the house vote yes than no, as long as the quorum is present. Write the votes on the bill, such as 'Yes 4, No 1', and have the Speaker sign it. If it fails, the member may change it and bring it back once, on another day.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 64H170"
+      ],
+      [
+       "paper",
+       "M50 64L50 34M62 64L62 30M74 64L74 36M86 64L86 32"
+      ],
+      [
+       "soft",
+       "M130 64L130 50"
+      ]
+     ],
+     "text": [
+      [
+       68,
+       76,
+       "yes 4"
+      ],
+      [
+       130,
+       76,
+       "no 1"
+      ],
+      [
+       100,
+       14,
+       "count aloud"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "House two reads it again. A bill that has passed house one goes across to house two. They read it again, ask the committee's questions again and vote. They may pass it, reject it, or pass it with a change. A change to the bill sends it back to house one, which must agree to the same words. Harder way: do this back and forth until both houses have voted for exactly the same words, or give up after three rounds. Why two houses? A second house is a second pair of eyes. It slows a decision, and slowing can stop a mistake, but it can also stop a good idea. People who study this disagree about how much each matters.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M24 18h50v34h-50Z"
+      ],
+      [
+       "paper",
+       "M126 18h50v34h-50Z"
+      ],
+      [
+       "cut",
+       "M78 30L122 30M118.8 28.3L122 30L118.8 31.7"
+      ],
+      [
+       "cut",
+       "M122 42L78 42M81.2 40.3L78 42L81.2 43.7"
+      ]
+     ],
+     "text": [
+      [
+       49,
+       64,
+       "house one"
+      ],
+      [
+       151,
+       64,
+       "house two"
+      ],
+      [
+       100,
+       78,
+       "same words in both"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The President signs, and the bill becomes a law. The President reads the bill and may sign it, or send it back once, with a note saying why. If both houses pass it again, the President signs. Stamp it with the date and put it into your family's rule-book with the review date. On the review date, ask whether it helped. A law that is never reviewed can stay long after it has stopped being useful.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M60 8h80v52h-80Z"
+      ],
+      [
+       "thin",
+       "M70 20H130M70 30H130M70 40H130"
+      ],
+      [
+       "fill",
+       "M100 54L108 46L116 52L126 44"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "signed, stamped, reviewed"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Keep the bills to things, not people or beliefs. A bill must not name a person, say what a person must believe, or say what a person must eat or wear for their faith. If a member brings one like that, the Speaker says 'not for this house' and the member writes another bill. Even in the real Parliament, it is a hard question where to draw the line, and members disagree. In this game, the line is drawn at everyday home things.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "soft",
+       "M30 16h56v46h-56Z"
+      ],
+      [
+       "paper",
+       "M114 16h56v46h-56Z"
+      ],
+      [
+       "cut",
+       "M90 38L110 38M106.8 36.3L110 38L106.8 39.7"
+      ]
+     ],
+     "text": [
+      [
+       58,
+       42,
+       "people, beliefs"
+      ],
+      [
+       142,
+       42,
+       "everyday things"
+      ],
+      [
+       100,
+       76,
+       "keep to home things"
+      ]
+     ]
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Try a rule before you make it a law",
+    "unit": "sci.how-we-know.fair-tests",
+    "text": "Scientists test an idea before they rely on it. A rule can be tested the same way. Before passing the bill for good, try it for three days, as a trial. Change one thing at a time and keep the rest the same. Write down what happened, such as how many times the plants were watered, before and during. Then see whether the rule did what it claimed. A trial can show that a rule you were sure about does not work, and then you have found a mistake before it was written into the book."
+   },
+   {
+    "kind": "maths",
+    "t": "Seats, majorities and the smallest meeting that may decide",
+    "unit": "math.number-sense.place-value",
+    "text": "Real houses need the same arithmetic as your game, with bigger numbers. In the Lok Sabha, India's lower house, there are 543 elected seats. In the Rajya Sabha, the upper house, there are 245 seats. The rule for the quorum in each house is one-tenth of its members. For most bills, the vote that counts is a majority of the members who are present and voting.",
+    "worked": [
+     {
+      "t": "If all 543 Lok Sabha members were present and voted, a majority would be more than half. Half is 271 and a half, so at least",
+      "eq": "272 members"
+     },
+     {
+      "t": "If all 245 Rajya Sabha members voted, a majority would be at least",
+      "eq": "123 members"
+     },
+     {
+      "t": "The quorum in the Lok Sabha is one-tenth of 543, which is 54.3, so about",
+      "eq": "55 members"
+     },
+     {
+      "t": "In your game, 6 members and a quorum of at least half means the quorum is",
+      "eq": "6 ÷ 2 = 3 members"
+     }
+    ],
+    "ask": [
+     {
+      "q": "A house has 11 members. How many must vote yes to pass a bill when all are present?",
+      "a": "6. Half of 11 is 5 and a half.",
+      "hint": "More than half of 11."
+     },
+     {
+      "q": "A house of 9 has a quorum of at least half. How many must be present?",
+      "a": "5. Half of 9 is 4 and a half, so at least 5.",
+      "hint": "Half of 9, rounded up."
+     }
+    ]
+   },
+   {
+    "kind": "history",
+    "t": "How India's laws are made, and who wrote the rules",
+    "when": "1946 to 1952",
+    "text": "In India, a bill must be passed by both houses, the Lok Sabha and the Rajya Sabha, and then the President gives assent. Money bills are treated differently, because the Rajya Sabha has less power over them. The first Lok Sabha and Rajya Sabha met in 1952. The rules for all this were written in the Constituent Assembly. B. N. Rau prepared a first draft in 1947, and a Drafting Committee chaired by Dr B. R. Ambedkar worked on it. Any member of Parliament can bring a bill, and the ones that do not come from the government are called private members' bills. Very few have passed, and the last that did pass was in 1970. People still discuss whether India needs two houses, and how much power each should have."
+   },
+   {
+    "kind": "people",
+    "who": "Hansa Mehta",
+    "t": "Words that mattered",
+    "when": "1940s",
+    "text": "Hansa Mehta, an educator and writer from Gujarat, was a member of the Constituent Assembly. On the night of 14 August 1947 she presented the national flag to the Assembly on behalf of the women of India. She also took part in the writing of the Universal Declaration of Human Rights at the United Nations, where she is widely credited with arguing for a change of the opening words of Article 1 from 'all men' to 'all human beings'. Many people worked on that text, and she was not alone.",
+    "credit": "Hansa Mehta, a member of the Constituent Assembly and of the UN Commission on Human Rights."
+   },
+   {
+    "kind": "people",
+    "who": "Renuka Ray",
+    "t": "A member who asked about two houses",
+    "when": "1946 to 1949",
+    "text": "Renuka Ray, from Bengal, was one of the fifteen women in the Constituent Assembly. One source says she spoke in the Assembly on women's rights, on the rights of minorities, and on whether the country should have two houses of parliament. The members who thought about the second house did not all agree, and the question was decided by debate and vote, as in your game.",
+    "credit": "Renuka Ray, a member of the Constituent Assembly from West Bengal."
+   }
+  ],
+  "try_next": "Run the paper parliament once more with a bill that is about your whole street or building and ask a neighbour to be the President. Try the harder way, with amendments and a bill going back and forth between the houses. Keep a record of how many bills passed and how many were changed. Then compare it with the real Parliament's website, which lists its bills.",
+  "after": "You can now take an idea through a committee, two houses and a signature, and you know why each step is there. Here is a question to ask at home. If you could add one more step to the way a rule is made, what would it be, and who would it protect?",
+  "topics": [
+   "sci.how-we-know",
+   "math.number-sense",
+   "sci.me-and-others"
+  ],
+  "words": [
+   "questioning",
+   "fair tests",
+   "place value",
+   "why people"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Write the bill and send it to committee",
+    "text": "Choose the houses by lot, write one bill and let the committee ask its three questions."
+   },
+   {
+    "day": 2,
+    "t": "Debate, vote and sign",
+    "text": "Check the quorum, hold the debate and vote in both houses, and ask the President to sign."
+   },
+   {
+    "day": 3,
+    "t": "Try it and review",
+    "text": "Live by the new law for the day. Hold a review. Keep, change or drop it, and write why."
+   }
+  ]
+ }
+]

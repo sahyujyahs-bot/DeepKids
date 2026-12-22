@@ -1,0 +1,1562 @@
+[
+ {
+  "id": "memorytray",
+  "name": "The memory tray and the walk round the house",
+  "level": 1,
+  "idea": "A memory is not a photograph kept in a drawer. Your mind holds a few things at once, and you can learn tricks that make more of them stay.",
+  "need": "a tray or a large plate, a tea towel or cloth, 20 small things from around the house (a spoon, a key, a button, a comb, a pencil, a coin, a clip, a sock, a lemon and so on), pencil and paper, a clock or phone with seconds, a family member or friend to help",
+  "about": "You will play the old memory tray game, then find out why some things stuck and others did not, then try a trick that people have used for thousands of years: walking round a place in your mind. It takes about 30 minutes a day over three days. The easy way is to play the tray game and write down what you remember. The harder way is to count what stuck at the start, the middle and the end, and then try the walk round the house. Choose things that are safe to hold: nothing sharp, nothing breakable, nothing that belongs to someone who has not said yes.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M50 24h100v34h-100Z"
+    ],
+    [
+     "thin",
+     "M50 24L150 58M150 24L50 58"
+    ],
+    [
+     "fill",
+     "M65 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ],
+    [
+     "fill",
+     "M96 38a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "fill",
+     "M123 44a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+    ],
+    [
+     "paper",
+     "M24 10h24v14h-24Z"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "twenty things, one minute"
+    ],
+    [
+     36,
+     8,
+     "cloth"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose twenty things and write the list. Walk round the house and pick twenty small things. Put each one on the tray, and write the list on a sheet of paper that you fold over and hide. Pick things of different kinds: some in a group (spoon, fork, cup) and some that do not belong together (a key, a lemon, a sock). The helper can do this part for you if you want to be surprised.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 20h120v40h-120Z"
+      ],
+      [
+       "fill",
+       "M55 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "fill",
+       "M81 34a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M103 44a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "fill",
+       "M128 36a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "fill",
+       "M145 46a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "twenty things, laid in rows"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look for one minute. Cover the tray with the cloth. Take the cloth off, start the clock, and look at the things for one minute. You may say nothing and write nothing. Then put the cloth back on. Do not peek. How many do you think you will remember? Write your guess first.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M50 24h100v34h-100Z"
+      ],
+      [
+       "soft",
+       "M44 14h112v20h-112Z"
+      ],
+      [
+       "thin",
+       "M100 62v12"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       8,
+       "cloth off: 1 minute"
+      ],
+      [
+       100,
+       76,
+       "then cloth on"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Write what you can. Without looking, write every thing you remember on a new sheet. Take as long as you like, but stop when you cannot think of another one. Then lift the cloth and tick the real ones. Count them. Did you guess too many, too few, or about right?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "my guess: ___ things",
+      "what I wrote: ___ things",
+      "how many were right: ___",
+      "one I forgot that I was sure of: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find out what stuck. On your list, put a mark next to the first five things you laid down, the middle ten, and the last five. Count how many right in each part. Many people remember the first few and the last few best, and the middle least. Was it the same for you? Now ask yourself: did the odd ones (the lemon, the sock) stick better than the ones in a group?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "first 5: right ___ of 5",
+      "middle 10: right ___ of 10",
+      "last 5: right ___ of 5",
+      "odd things right: ___",
+      "things in a group right: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Walk round the house in your mind. Choose a short walk you know well: front door, shoe rack, sofa, kitchen tap, bed, balcony. Say the six places out loud in order. Now take six new things (a pencil, a spoon, a coin, a lemon, a comb, a clip) and put each one in a place in your imagination, in a funny and clear way: the lemon rolling down the sofa, the coin glued to the tap. Walk the route in your head, and the things will be waiting at each place.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M20 20h40v30h-40Z"
+      ],
+      [
+       "paper",
+       "M80 20h40v30h-40Z"
+      ],
+      [
+       "paper",
+       "M140 20h40v30h-40Z"
+      ],
+      [
+       "cut",
+       "M60 35L80 35"
+      ],
+      [
+       "cut",
+       "M120 35L140 35"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       62,
+       "door"
+      ],
+      [
+       100,
+       62,
+       "sofa"
+      ],
+      [
+       160,
+       62,
+       "tap"
+      ],
+      [
+       100,
+       76,
+       "a thing waits in each place"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test the walk the next day. The next morning, before you look at anything, walk the route in your head and write the six things. Then try with a new set of ten, along a longer route, with the tray game again. Count how many you remembered with the walk and without it. A trick that works is not magic: it joins new things to places you already know well.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "walk, six things, next day: ___ of 6",
+      "tray game, no walk: ___ of 20",
+      "tray game with a walk: ___ of ___",
+      "the trick I liked best: ________"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why only a few things fit at once",
+    "text": "Your mind has a small space for holding things while you use them. Studies put it at about four to seven items, which is why a phone number is easier to say in pieces. Twenty things in a minute is far more than that space can hold, so what stays is what you managed to join to something else: a group, a story, a place.\n\nThe first things you look at have time to be said over in your head, and the last ones are still fresh when the cloth goes on, so they are often remembered best. Scientists call this the serial position effect. The middle ones fall between. Your own counts may or may not show it, because every mind is a little different. If yours do not, that is a result too.\n\nWhat is still not fully known is how the brain keeps a memory. The best-supported idea is that remembering involves nerve cells that fire together and strengthen their links, but exactly how a long memory of a face or a place is stored across the brain is still being worked out.",
+    "unit": "sci.mind.thinking-and-memory"
+   },
+   {
+    "kind": "science",
+    "t": "The walk and why it works",
+    "text": "Remembering a route is something many animals do well. People have used it as a trick for a very long time: Greek and Roman writers describe a method of placing things in the rooms of a house in the mind, and call it the method of loci, which means places. One old story ties it to a poet named Simonides, but that story was written down much later, so treat it as a tale.\n\nIn India, whole books were kept in memory for thousands of years by chanting patterns, and scholars who compared reciters from far-apart places have reported that their texts match almost sound for sound. Different methods, same idea: the mind is better at holding things that are joined to a pattern than things that stand alone.",
+    "unit": "sci.mind.thinking-and-memory"
+   },
+   {
+    "kind": "people",
+    "t": "Brenda Milner and Henry Molaison",
+    "text": "In 1953 a surgeon removed a part of Henry Molaison's brain called the hippocampus, on both sides, to stop his seizures. The seizures eased, but after that he could not store new events. For years he was known in papers only by his initials, H.M. Brenda Milner, a psychologist born in 1918, tested him patiently over years in Montreal. She found something surprising: when she asked him to trace a star while looking in a mirror, he got better day by day, though each day he said he had never seen the task before. So there is more than one kind of memory, and they are kept in different ways. Henry Molaison lived until 2008, and what was learned from him changed how scientists think about memory."
+   },
+   {
+    "kind": "people",
+    "t": "Santiago Ramón y Cajal",
+    "text": "Santiago Ramón y Cajal was a Spanish scientist who lived from 1852 to 1934. Using a stain invented by Camillo Golgi, he looked at thin slices of brain under a microscope and drew what he saw: that the brain is made of separate cells, now called neurons, with small gaps between them. He shared the 1906 Nobel Prize in medicine with Golgi, who did not agree with his idea. Cajal's pen drawings are still looked at today, both by scientists and by artists."
+   },
+   {
+    "kind": "maths",
+    "t": "Counting parts and comparing",
+    "text": "You counted how many were right in three parts of different sizes: 5, 10 and 5. To compare fairly, change each count to a share. Three right out of five is 3 of 5, which is 6 out of 10. Six right out of ten is also 6 out of 10. So the middle part and the first part did equally well. Writing every count as 'out of ten' lets you compare parts of different sizes. Try it with your own numbers."
+   }
+  ],
+  "try_next": "Hide the tray things in your head in a new way: make up a short story that joins all twenty into one adventure and see how many you remember tomorrow. Or swap with a friend: they lay the tray, you use the walk, and you compare how many each of you had with and without a trick.",
+  "after": "You played a memory game, counted what stuck, and used a place you know to hold things you want to keep. Here is a question to think about. When you remember a birthday, are you playing back a recording, or building it again each time? How could you test it?",
+  "topics": [
+   "sci.mind",
+   "sci.senses"
+  ],
+  "words": [
+   "memory",
+   "thinking",
+   "brain"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "The tray game",
+    "text": "Lay out twenty things, look for one minute, write what you remember, and count what stuck."
+   },
+   {
+    "day": 2,
+    "t": "What stuck, and why",
+    "text": "Count right answers in the first five, middle ten and last five. Ask whether odd things were easier to keep."
+   },
+   {
+    "day": 3,
+    "t": "The walk round the house",
+    "text": "Place six new things along a walk in your mind. Test yourself the next morning."
+   }
+  ]
+ },
+ {
+  "id": "blindtouch",
+  "name": "Senses and the brain: the blindfold test",
+  "level": 2,
+  "idea": "Your senses send signals to the brain, and the brain puts them together into a guess. With one sense taken away, the guess gets harder and the other senses work more.",
+  "need": "a scarf for a blindfold (or just closed eyes), about eight safe things to touch (a spoon, a leaf, a sponge, a cotton ball, a stone, a coin, a piece of cloth), about six small closed jars or cups with a safe smell inside (a piece of orange peel, a cardamom pod, a clove, a mint leaf, a pinch of turmeric), a table, a friend or family member, paper and pencil",
+  "about": "You will play a game where a helper gives you things to touch or smell while you cannot see them, and you guess. Then you work out what helped you and what fooled you. It takes about 30 minutes, and you can do the second half on another day. The easy way is to do the touch test and tell the story of how you guessed. The harder way is to keep a score for yourself and your friends and compare them. Before you start, ask every player whether they have any allergy or dislike of smells, foods or plants, and leave those out. Nothing is tasted. Smell things only by wafting from a closed jar, and stop if anyone does not like it.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M70 20h60v14h-60Z"
+    ],
+    [
+     "thin",
+     "M70 34L58 52M130 34L142 52"
+    ],
+    [
+     "fill",
+     "M85 27a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "fill",
+     "M109 27a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "thin",
+     "M100 36v8"
+    ],
+    [
+     "cut",
+     "M30 48h28M54 46l4 2-4 2"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     10,
+     "eyes covered"
+    ],
+    [
+     100,
+     72,
+     "touch, smell, guess"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make it safe first. Ask each player: any allergies, or smells you dislike? Write the answers on a sheet. The helper checks every item: nothing sharp, nothing hot, nothing that could be swallowed, nothing that anyone has said no to. No food is tasted in this test. If anyone feels unwell or does not want to go on, stop. Their no is final.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "any allergy or dislike: ___",
+      "anything sharp or hot: none",
+      "anything to eat: none, we only smell",
+      "I can stop at any time: yes"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Put eight things in a bag or box, so the player cannot see them. Choose different textures: smooth, rough, soft, hard, cold, wet. The player puts on the blindfold, or closes both eyes, and puts one hand in the bag. They take out one thing, feel it for ten seconds, say what it is and what makes them say so. The helper writes the guess and the real answer.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M30 30h50v30h-50Z"
+      ],
+      [
+       "fill",
+       "M50 48a5 5 0 1 0 10 0a5 5 0 1 0 -10 0"
+      ],
+      [
+       "cut",
+       "M80 45L120 45"
+      ],
+      [
+       "thin",
+       "M130 30h40v20h-40Z"
+      ],
+      [
+       "fill",
+       "M147 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       55,
+       24,
+       "bag"
+      ],
+      [
+       150,
+       24,
+       "hand"
+      ],
+      [
+       100,
+       72,
+       "feel for ten seconds"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Score the touch test. Write 'right', 'nearly' or 'wrong' for each of the eight. Then ask the player what clues they used: the weight, the cold, the bumps? Which things were easy? Which were fooled by a lookalike? A cotton ball and a ball of tissue paper may feel the same until the player presses.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 cotton ball: right / nearly / wrong",
+      "2 leaf: right / nearly / wrong",
+      "3 spoon: right / nearly / wrong",
+      "clue I used most: ___",
+      "a thing that fooled me: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now smell. The helper puts a small piece of something in each closed jar and the player sits blindfolded. The helper opens one jar a hand's width below the player's nose and wafts the smell gently. The player says what they think it is, or what it reminds them of. Many people guess a smell by a memory first (a kitchen, a festival) and the name second. Write what the player says, word for word.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M70 36h30v24h-30Z"
+      ],
+      [
+       "thin",
+       "M70 36h30"
+      ],
+      [
+       "soft",
+       "M110 30q10 -10 20 0q10 10 20 0"
+      ],
+      [
+       "soft",
+       "M110 44q10 -10 20 0q10 10 20 0"
+      ]
+     ],
+     "text": [
+      [
+       85,
+       70,
+       "jar"
+      ],
+      [
+       130,
+       22,
+       "smell drifts"
+      ],
+      [
+       100,
+       78,
+       "open one jar at a time"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Try the nose block. Ask the player to pinch their nose and, with a stranger-smell jar, say what it is. Then let go. Does it come back? Smell is often the first to go in a cold, and your nose gets tired of a smell after a minute or two. Wait a minute and open the same jar again: is it weaker? Write down what you find. The nose is not broken: it is a good detector of change, and a bad one of the same smell all the time.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "pinched nose, guess: ___",
+      "nose open, guess: ___",
+      "same jar after one minute: weaker / same / stronger",
+      "what I notice: ________"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Tell the story. Everyone takes a turn. Sit and talk: when sight was off, which sense took over? Did you feel your other senses come alive? Did two senses ever disagree? Did anyone guess from a smell something that was really a touch? Write one sentence about how your brain made its guess. Then swap places, and let the helper be blindfolded.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "without sight I used: ___",
+      "two senses that agreed: ___",
+      "a time my brain guessed wrong: ___",
+      "one thing I noticed: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "How a signal becomes a guess",
+    "text": "Skin has many tiny endings that react to pressure, warmth, cold and pain. When one of them is pressed, it starts a small electrical signal in a nerve cell, a neuron. The signal travels along the neuron, which passes it to the next one across a tiny gap with a chemical messenger. The signal goes up the spinal cord to the brain. For smell, tiny detectors high in the nose catch the molecules that drift in as you breathe, and their signal goes to the brain too.\n\nThe brain does not just read the signals. It compares them with what it has met before, and makes a guess about the world. That guess is what you feel. So the brain uses the signals from the cotton ball and also what it remembers of cotton balls. What is not fully understood is how a pattern of signals turns into the feeling of 'soft'. Scientists can follow the signals, but how they become an experience is still an open question.",
+    "unit": "sci.senses.five-senses"
+   },
+   {
+    "kind": "science",
+    "t": "Many more senses than five",
+    "text": "People usually count sight, hearing, smell, taste and touch, but your body senses more: warmth and cold, pain, balance, and where your arms and legs are even with your eyes shut. You can try it: close your eyes and touch your nose with a finger. You did not need sight, because a sense inside the body told the brain where your hand was. Some other living beings sense things we cannot: certain fish feel electric fields, some birds sense the Earth's magnetic field, and some snakes sense warmth from other animals.",
+    "unit": "sci.senses.more-senses"
+   },
+   {
+    "kind": "science",
+    "t": "Why smell comes with memory",
+    "text": "Smell signals reach parts of the brain that are close to the places that handle memory and feeling. That may be why a smell so often brings back a place or a person before you can name it. Scientists agree that smell and memory are closely linked in many people. How exactly it works is still being studied, and people differ: some people hardly notice smells and others notice them strongly."
+   },
+   {
+    "kind": "history",
+    "t": "Hot and cold, ancient and new",
+    "text": "For a long time, people in many places thought the heart, not the brain, was where feeling happened. An Egyptian medical scroll about 3,600 years ago describes the brain, and Greek thinkers such as Alcmaeon argued for it. Careful experiments with nerves came in the 1800s, and the work goes on today.",
+    "unit": "sci.mind.brain-and-nerves"
+   },
+   {
+    "kind": "maths",
+    "t": "Scores and fractions",
+    "text": "If you got 6 touch guesses right out of 8, your score is 6 out of 8, which is three quarters. If a friend got 5 out of 8, you can compare: 6 is more than 5. To compare the smell test (out of 6) with the touch test (out of 8), change each score into a share of ten. 6 out of 8 is 7.5 out of 10, and 4 out of 6 is about 6.7 out of 10. Was touch or smell easier for you?"
+   }
+  ],
+  "try_next": "Try the touch test with gloves on, or the smell test with a cold in the family, and ask what changed. Or try touching the same thing with a fingertip and with the back of your hand, and see which tells you more.",
+  "after": "You turned off one sense and found how the others filled in, and how the brain turns signals into a guess. Here is a question to think about. Does a bat, a dog or a snake meet the world the same way you do? What would you ask it, if you could?",
+  "topics": [
+   "sci.senses",
+   "sci.mind"
+  ],
+  "words": [
+   "senses",
+   "more than",
+   "nerves"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Safety and the touch test",
+    "text": "Ask about allergies, check every item, and run the touch test. Score right, nearly and wrong."
+   },
+   {
+    "day": 2,
+    "t": "The smell test",
+    "text": "Do the closed-jar smell test, then pinch the nose and try again. Wait a minute and sniff again."
+   },
+   {
+    "day": 3,
+    "t": "Tell the story",
+    "text": "Compare scores, name the clues, and write what your brain did when sight was off."
+   }
+  ]
+ },
+ {
+  "id": "illusioncards",
+  "name": "A set of illusion cards for your friends",
+  "level": 3,
+  "idea": "Your eyes do not hand the brain a photograph. The brain makes a guess, and a good illusion shows where the guess goes wrong, the same way for nearly everyone.",
+  "need": "six pieces of white card or thick paper (about 10 cm by 15 cm), a ruler, pencil, black pen, coloured pens or crayons (green, orange, black), scissors, a sheet of plain paper to roll, a notebook, three or more friends or family members to test",
+  "about": "You will make three illusion cards, test them on friends, and write down what happened. The cards are the Müller-Lyer lines, an afterimage flag, and a hole in the hand. Each takes about 15 minutes. The easy way is to make the cards and watch the effect yourself. The harder way is to test five people, measure the lines and count how many were fooled. Staring at the flag is safe if you look at a dot for about thirty seconds, but never look at the Sun or a bright lamp, and blink when you need to. A person who feels dizzy or has a headache should stop.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "thin",
+     "M20 30h60"
+    ],
+    [
+     "thin",
+     "M20 30l8-6M20 30l8 6M80 30l-8-6M80 30l-8 6"
+    ],
+    [
+     "thin",
+     "M120 54h60"
+    ],
+    [
+     "thin",
+     "M120 54l-8-6M120 54l-8 6M180 54l8-6M180 54l8 6"
+    ],
+    [
+     "fill",
+     "M147 20a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ]
+   ],
+   "text": [
+    [
+     50,
+     48,
+     "same length?"
+    ],
+    [
+     150,
+     10,
+     "dot"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw the Müller-Lyer card. On a card, draw two straight lines of exactly the same length, 8 cm, one above the other. Put arrow-heads pointing in on the ends of the top line, and arrow-heads pointing out on the bottom one. The lines should look different lengths. Do not tell anyone. On the back, write the true length of each line, measured with a ruler.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 26h80"
+      ],
+      [
+       "thin",
+       "M30 26l10 -8M30 26l10 8M110 26l-10 -8M110 26l-10 8"
+      ],
+      [
+       "thin",
+       "M30 56h80"
+      ],
+      [
+       "thin",
+       "M30 56l-10 -8M30 56l-10 8M110 56l10 -8M110 56l10 8"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       10,
+       "arrows in"
+      ],
+      [
+       70,
+       76,
+       "arrows out"
+      ],
+      [
+       160,
+       42,
+       "both 8 cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the afterimage flag. On a card, colour a rectangle of three stripes: the top stripe green, the middle black and the bottom orange. Make a small dot in the middle of the middle stripe. To test it, a friend stares at the dot for 30 seconds, without moving their eyes, then looks at a blank white wall or a white card. They tell you what colours they see.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M60 14h80v16h-80Z"
+      ],
+      [
+       "paper",
+       "M60 30h80v16h-80Z"
+      ],
+      [
+       "soft",
+       "M60 46h80v16h-80Z"
+      ],
+      [
+       "thin",
+       "M97 38a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       160,
+       22,
+       "green"
+      ],
+      [
+       160,
+       40,
+       "black"
+      ],
+      [
+       160,
+       58,
+       "orange"
+      ],
+      [
+       100,
+       76,
+       "stare at the dot"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Make the hole in the hand. Roll a plain sheet of paper into a tube about as wide as your eye. Hold it to your right eye with the right hand. Hold your left hand open, palm toward you, flat against the side of the tube. Keep both eyes open and look at something far away. Many people see a round hole in the palm, as if you could see through it. The cards: draw a hand and a tube, and write the steps on the back for a friend.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 22h50v18h-50Z"
+      ],
+      [
+       "soft",
+       "M92 14q16 8 0 40"
+      ],
+      [
+       "fill",
+       "M65 31a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "thin",
+       "M130 30h40"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       56,
+       "tube"
+      ],
+      [
+       110,
+       66,
+       "hand"
+      ],
+      [
+       150,
+       24,
+       "looks far"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test five people. For each friend, show the Müller-Lyer card, and ask: which line is longer? Then give them the ruler and show the real answer. For the flag, write the colours they report. For the hand, write yes or no. Make a table with a row for each friend, and ask each friend before you write their name. Say first that the test is a game, and that being fooled does not mean anything is wrong with them.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "name | which line looked longer | flag colours | hole in hand",
+      "friend 1 | bottom | red, white, blue | yes",
+      "friend 2 | ___ | ___ | ___",
+      "friend 3 | ___ | ___ | ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Count what happened. How many friends said the lines were different? How many said the top, how many the bottom? Did anyone see no afterimage? The hole in the hand does not work for everyone, and the lines do not fool everyone. Write one sentence for each card: what you expected, what you saw, and who was different from the rest. Different results are fine: they are data.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "fooled by lines: ___ of ___",
+      "saw flag colours: ___ of ___",
+      "saw a hole: ___ of ___",
+      "someone who was different: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Try to un-fool yourself. Now you know the lines are equal. Look again. Do they still look different? Measure them. Cover the arrow-heads with two fingers: do they look equal now? Try making a new version with the arrows in a different direction, or with circles at the ends. What did you change, and what happened? Write down your idea of why.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "knowing the answer, they still look: ___",
+      "covering the ends, they look: ___",
+      "my new version: ___",
+      "my guess why: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "Why illusions fool us",
+    "text": "The brain does not see the world; it builds a picture from signals and makes guesses. Most of the time the guesses are good, so we call them seeing. An illusion is a place where the guess goes wrong in a way we can predict. The Müller-Lyer lines are the most studied illusion. One idea is that arrow-heads pointing out look like the near corner of a room and arrow-heads pointing in look like a far corner, so the brain adjusts how long it thinks they are. Other ideas have been tried and none is accepted by everyone, so the exact cause is still argued about.\n\nThe afterimage has a better-known cause. Light-catching cells in the eye get tired of a colour after a long stare. When you look at white, those cells are weaker, and the others, tuned to the opposite colour, win. That is why green gives a pinkish red, orange gives blue and black gives white. Scientists think the brain also adds to this, so the whole story is partly in the eye and partly in the brain.\n\nThe hole in the hand works because each eye sends its own picture, and the brain tries to put them into one. When they do not agree, the brain makes a mixed picture. Not everyone sees it, and that is normal.",
+    "unit": "sci.senses.perception"
+   },
+   {
+    "kind": "science",
+    "t": "Do all people see the same illusion?",
+    "text": "In 1966 a large study compared people from different places and found that some groups were fooled by the Müller-Lyer lines more than others. One idea was that people who live among many straight-edged buildings learn to read corners in a certain way. Later studies have argued over how much this matters, and the matter is still open. Your friends' results are a small bit of evidence, not an answer.",
+    "unit": "sci.senses.perception"
+   },
+   {
+    "kind": "history",
+    "t": "An old trick with a long name",
+    "text": "Franz Carl Müller-Lyer was a German sociologist who published his lines in 1889. Afterimages were noticed much earlier, by people who stared at a bright thing and found a ghost of it on shutting their eyes. The idea that seeing is a kind of guessing is found in India too: the old debate about whether the world is exactly as we see it ran for centuries, and the rope that looks like a snake is a famous example in Indian philosophy.",
+    "unit": "sci.what-is-real.perception-and-reality"
+   },
+   {
+    "kind": "people",
+    "t": "Santiago Ramón y Cajal and the eye",
+    "text": "Cajal, the Spanish scientist who drew the nerve cells of the brain, also studied the retina, the layer at the back of the eye that catches light, and drew its cells layer by layer. His drawings showed that the eye is not a camera but a first part of the brain, with its own nerve cells, handling the signals before they leave the eye. This is part of why a tired eye can leave a ghost colour behind."
+   },
+   {
+    "kind": "maths",
+    "t": "Counting who was fooled",
+    "text": "If you tested five friends and four were fooled, you can write 4 out of 5, or 80 out of 100. To find a middle score, add up the lengths people guessed and divide by the number of people. This is the mean. If four friends said the longer line was 9, 10, 10 and 11 cm, the total is 40 and 40 divided by 4 is 10. Five people is a very small group, so any one person's different answer can change the mean a lot. Which would give a better answer, five friends or fifty?"
+   }
+  ],
+  "try_next": "Test the same cards on someone much younger or older than you and compare, but do not decide that one age is better. Or make a new illusion: draw two equal circles, one with big circles around it and one with small ones around it. Do they look the same?",
+  "after": "You made cards, tested friends and counted who was fooled. Here is a question to think about. If your brain can be sure and wrong at the same time, how do you decide when to trust what you see?",
+  "topics": [
+   "sci.senses",
+   "sci.what-is-real",
+   "sci.light"
+  ],
+  "words": [
+   "illusions",
+   "perception",
+   "how we see"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the three cards",
+    "text": "Draw the Müller-Lyer lines, the afterimage flag and the hole in the hand. Write the true answers on the backs."
+   },
+   {
+    "day": 2,
+    "t": "Test your friends",
+    "text": "Show the cards to at least three people. Write down what each says, with their say-so."
+   },
+   {
+    "day": 3,
+    "t": "Count and think",
+    "text": "Count who was fooled, find the mean line length, and write why you think it happens."
+   }
+  ]
+ },
+ {
+  "id": "reactionruler",
+  "name": "How fast are you? The ruler-drop test",
+  "level": 4,
+  "idea": "Between seeing something and acting on it, signals travel along nerves and are handled by the brain. That takes time, and with a ruler you can measure it.",
+  "need": "a 30 cm ruler (the flat plastic or wooden kind, with numbers), a table and chair, squared paper, a pencil, coloured pens, a calculator or paper for sums, family members to test, a notebook",
+  "about": "You will measure your reaction time by dropping a ruler and catching it, then test your family and draw a graph. It takes about 30 minutes for the first test and 20 minutes each on the next two days. The easy way is to test yourself and one person and compare. The harder way is to take ten tries each for four people, find the average, and turn the catch distance into time. Nothing is dangerous: the only thing that falls is a ruler. Ask before you test anyone. Being slow is never a mark against anyone. This is not a medical test and says nothing about health.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M96 6h8v50h-8Z"
+    ],
+    [
+     "thin",
+     "M96 14h8M96 22h8M96 30h8M96 38h8M96 46h8"
+    ],
+    [
+     "fill",
+     "M86 56h28v8h-28Z"
+    ],
+    [
+     "cut",
+     "M130 14L130 40M127 36L130 40L133 36"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     76,
+     "catch it!"
+    ],
+    [
+     160,
+     28,
+     "falls"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Set up the test. The tester sits at a table with one arm resting on the edge, the hand over the edge. The helper holds the ruler at the top (the 30 cm end) so that the zero end hangs between the tester's thumb and finger, with the fingers open but not touching it. The tester looks at the zero mark. Practise twice, and agree that the helper must let go without warning.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M96 6h8v50h-8Z"
+      ],
+      [
+       "thin",
+       "M86 44h10M104 44h10"
+      ],
+      [
+       "thin",
+       "M70 70h60"
+      ],
+      [
+       "thin",
+       "M96 6l-8 -4"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       76,
+       "fingers open, zero at the fingers"
+      ],
+      [
+       150,
+       12,
+       "helper holds the top"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Drop and catch. The helper lets go at a time they choose, without saying 'now'. The tester pinches the ruler as fast as they can. Read the number at the top of the tester's thumb: that is how many centimetres the ruler fell. Write it down. If the tester guessed and caught it too soon, before it fell, do not count that try.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "try 1: ___ cm",
+      "try 2: ___ cm",
+      "try 3: ___ cm",
+      "try 4: ___ cm",
+      "try 5: ___ cm",
+      "guessed too soon: do not count"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Turn the fall into time. A thing that falls freely moves faster and faster, and the distance fallen in a time t is about 4.9 times t times t metres (the ruler speeds up by about 9.8 metres a second, every second). So you can work out time from distance. A fall of 10 cm takes about 0.14 seconds, 20 cm about 0.20 seconds, and 30 cm about 0.25 seconds. Use the small chart to change each catch into a time.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "10 cm fall: about 0.14 seconds",
+      "15 cm: about 0.18 seconds",
+      "20 cm: about 0.20 seconds",
+      "25 cm: about 0.23 seconds",
+      "30 cm: about 0.25 seconds"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make a family tally. Each person has ten tries. Take away any that were too soon. For each person, add the catches and divide by the number of good tries to get the mean. Write the means in a table, with a name beside each, if each person says yes to their name being on the table. Round to the nearest whole centimetre.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "person | tries | total cm | mean cm",
+      "me | 10 | ___ | ___",
+      "person 2 | 10 | ___ | ___",
+      "person 3 | 10 | ___ | ___",
+      "person 4 | 10 | ___ | ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Draw the bar graph. On squared paper, put names along the bottom and centimetres up the side, one square for each centimetre. Draw a bar for each person's mean. Label both sides. Write a title. Look at the graph: whose bar is shortest? Is there a big gap? Did anyone's mean change from the first try to the tenth? Draw a second bar in a different colour for the first three tries, and compare.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 10v54h140"
+      ],
+      [
+       "fill",
+       "M44 34h16v30h-16Z"
+      ],
+      [
+       "paper",
+       "M72 28h16v36h-16Z"
+      ],
+      [
+       "fill",
+       "M100 40h16v24h-16Z"
+      ],
+      [
+       "paper",
+       "M128 32h16v32h-16Z"
+      ]
+     ],
+     "text": [
+      [
+       52,
+       74,
+       "me"
+      ],
+      [
+       80,
+       74,
+       "A"
+      ],
+      [
+       108,
+       74,
+       "B"
+      ],
+      [
+       136,
+       74,
+       "C"
+      ],
+      [
+       16,
+       10,
+       "cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Try to change it, and be fair. Does reaction change when you are tired, in the morning, in the evening, or with a noise in the room? Does it change if the ruler is dropped when you can hear it, rather than see it? Change only one thing each time, and do ten tries each way. The same person, the same ruler, the same table. Write your guess first, then compare it with what you found.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "change one thing: ___",
+      "my guess: ___",
+      "mean before: ___ cm",
+      "mean after: ___ cm",
+      "did it change: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What happens in 0.2 seconds",
+    "text": "Light from the ruler enters your eye and makes cells there send small electrical signals along nerve cells. Those signals travel to the back of the brain, and are passed on across many nerve cells, to the parts that decide to move, and then down the spinal cord and along nerves to the muscles in your hand. Each nerve cell, called a neuron, passes the signal to the next across a tiny gap using a chemical messenger. Some nerve fibres carry signals faster than 100 metres in a second, and others about one metre in a second, so the time depends on which are used.\n\nThe brain has about 86 billion neurons by one careful count. Much of the fifth of a second is spent on the brain deciding to act, not only on signals travelling. You cannot make yourself faster by wishing. A reflex, like pulling your hand from something hot, is quicker because the signal goes up to the spinal cord and back without waiting for the brain to decide.\n\nPeople differ, and one person differs from day to day. Faster does not mean smarter, and slower does not mean anything is wrong. Worries about how your body is working are for a trusted grown-up and a doctor to talk about.",
+    "unit": "sci.mind.brain-and-nerves"
+   },
+   {
+    "kind": "science",
+    "t": "Attention gets in the way",
+    "text": "If you watch the ruler hard, you do better than if you are chatting. Attention is a kind of narrow door: the brain handles best the thing you are looking at. Scientists are still studying exactly what attention is and how the brain does it.",
+    "unit": "sci.mind.brain-and-nerves"
+   },
+   {
+    "kind": "history",
+    "t": "Too fast to measure",
+    "text": "In the 1840s a German scientist, Johannes Müller, wrote that the speed of a nerve signal was probably too fast ever to be measured. Around 1850 his own student, Hermann von Helmholtz, measured it with a frog's leg muscle and the nerve leading to it. He found it was far slower than people had expected, tens of metres each second, and so it could be measured. Reaction time experiments began soon after.",
+    "unit": "sci.mind.brain-and-nerves"
+   },
+   {
+    "kind": "people",
+    "t": "T. S. Kanaka, brain surgeon",
+    "text": "T. S. Kanaka (1932 to 2018), of Chennai, is recognised as the first woman in Asia to become a brain surgeon, and one of the first few in the world. She trained at Madras Medical College at a time when surgery was thought of as men's work. Doctors who work on the brain depend on knowing how nerves carry signals and how long it takes, which is the same study you are doing with a ruler."
+   },
+   {
+    "kind": "maths",
+    "t": "The mean, and why ten tries",
+    "text": "One catch can be lucky or unlucky. The mean of ten is steadier. To find it, add all the catches and divide by how many there are. If your catches are 14, 16, 15, 18, 15 cm, the total is 78, and 78 divided by 5 is 15.6 cm. Using the chart, that is about 0.18 seconds. The middle number when you line them up is another way to find a typical value, and it is called the median. If one catch is a big outlier, say 28 cm, the mean moves a lot and the median does not. Which is fairer here? You decide, and say why."
+   }
+  ],
+  "try_next": "Test the same person on the left and right hands, or with eyes open and a sound cue (ask the helper to tap the table at the moment of the drop). Or find a way to test a pet's reaction by gently rolling a ball, and only if the animal is happy to play. Never force an animal.",
+  "after": "You measured something too fast to see, with a ruler, and then drew your family's results. Here is a question to think about. If you could test everybody in your town, would you expect the bars to be the same height? What would make them different?",
+  "topics": [
+   "sci.mind",
+   "sci.senses",
+   "math.data"
+  ],
+  "words": [
+   "brain",
+   "nerves",
+   "senses in action",
+   "sorting"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Set up and catch",
+    "text": "Practise the drop and catch. Ten tries for yourself, recorded in centimetres."
+   },
+   {
+    "day": 2,
+    "t": "Turn it into time and tally",
+    "text": "Use the chart to change distance to time. Test three family members and find each mean."
+   },
+   {
+    "day": 3,
+    "t": "Graph and a fair change",
+    "text": "Draw the bar graph. Change one thing and test again to see if it makes a difference."
+   }
+  ]
+ },
+ {
+  "id": "sleepdiary",
+  "name": "A sleep and dream diary for one week",
+  "level": 5,
+  "idea": "Sleep is not the brain switched off. It is a busy time, and a diary lets you see your own pattern, which is the way scientists begin to ask questions about sleep.",
+  "need": "a notebook or a few sheets stapled together, a pencil, coloured pens, squared paper, a ruler, a clock you can read, a grown-up to share your diary with",
+  "about": "You will keep a diary for seven days: when you went to bed, when you woke, how you felt, and what you remember of any dream. Then you will draw a bar chart of the hours you slept. It takes five minutes each morning and 30 minutes at the end of the week. The easy way is to write a line each morning and draw the bar chart. The harder way is to look for a pattern and ask a question about it, such as whether you wake more cheerful after a longer night. This is a diary, not a test. It does not tell you whether your sleep is good or bad, and it cannot find any illness. If sleep ever worries you, or you feel sad or unwell, tell a grown-up you trust, and they can talk to a doctor. Keep the diary private if you wish, and only share what you choose.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M30 24h140v32h-140Z"
+    ],
+    [
+     "soft",
+     "M44 30h28v20h-28Z"
+    ],
+    [
+     "thin",
+     "M120 20q10 6 0 16q-14 4 -14 -8q0 -8 14 -8"
+    ],
+    [
+     "thin",
+     "M140 38l4 -3l4 3"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     70,
+     "bedtime, wake time, dream"
+    ],
+    [
+     130,
+     12,
+     "moon"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the diary page. Rule a table with a row for each of seven days. The columns are: date, time I went to bed, time I woke, hours slept, how I felt (a face or a word), and a dream (a line or 'none I remember'). Write the day names. On day one, say to a grown-up that you are going to keep this diary.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "day | bed | woke | hours | felt | dream",
+      "Mon | ___ | ___ | ___ | ___ | ___",
+      "Tue | ___ | ___ | ___ | ___ | ___",
+      "and so on for seven days"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Fill it in each morning. As soon as you wake, before you talk or get up, write down what you can of the dream, even a piece. Dreams often fade fast. Then fill in the times. Guess if you do not know exactly, and write 'about'. If you did not dream, or cannot remember one, write 'none I remember'. That is just as true a result.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 20h120v40h-120Z"
+      ],
+      [
+       "thin",
+       "M50 32h100M50 42h100M50 52h60"
+      ],
+      [
+       "thin",
+       "M164 14l8 8"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       72,
+       "write the dream first, before you move"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Work out the hours. Take the wake time from the bedtime. If you went to bed at 9:30 at night and woke at 6:30 in the morning, count from 9:30 to midnight (2 hours 30 minutes), then midnight to 6:30 (6 hours 30 minutes), and add: 9 hours. Write whole and half hours only. You may wake in the night and sleep again: write 'woke once' next to it, and count only the sleep you think you had.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 40h140"
+      ],
+      [
+       "fill",
+       "M37 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M97 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "fill",
+       "M157 40a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       56,
+       "9:30 pm"
+      ],
+      [
+       100,
+       56,
+       "midnight"
+      ],
+      [
+       160,
+       56,
+       "6:30 am"
+      ],
+      [
+       70,
+       30,
+       "2 h 30"
+      ],
+      [
+       130,
+       30,
+       "6 h 30"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw the bar chart. On squared paper, put the seven days along the bottom, and hours up the side, one square for each hour, up to 12. For each day, colour a bar to the number of hours. Add a line across the chart at the mean. To find the mean, add your hours and divide by seven. Write a title and name both sides.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "thin",
+       "M30 8v56h140"
+      ],
+      [
+       "fill",
+       "M42 20h14v44h-14Z"
+      ],
+      [
+       "paper",
+       "M62 24h14v40h-14Z"
+      ],
+      [
+       "fill",
+       "M82 16h14v48h-14Z"
+      ],
+      [
+       "paper",
+       "M102 28h14v36h-14Z"
+      ],
+      [
+       "fill",
+       "M122 22h14v42h-14Z"
+      ],
+      [
+       "paper",
+       "M142 14h14v50h-14Z"
+      ],
+      [
+       "cut",
+       "M30 26h130"
+      ]
+     ],
+     "text": [
+      [
+       16,
+       8,
+       "hours"
+      ],
+      [
+       100,
+       76,
+       "Mon Tue Wed Thu Fri Sat Sun"
+      ],
+      [
+       165,
+       24,
+       "mean"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Look for a pattern. Are your bars higher on some days? Do you wake more cheerfully after longer nights, or is that not what the diary says? Did your dream notes change? Were there nights with no dream at all? Write two things you notice and one question you would like to ask. A diary of one week cannot tell you why, only show what happened. Do not try to fix anything by changing a night to look good.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "two things I notice: ___",
+      "my question: ___",
+      "my longest night: ___ hours",
+      "my shortest night: ___ hours",
+      "dreams I remembered: ___ of 7"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Talk to a grown-up. Show them the chart if you want. Ask what time they sleep and how long. Many health bodies suggest that children of about six to twelve years usually need roughly nine to twelve hours, but every body is a little different, and this is a rough range, not a rule. If your numbers are far from this, or you feel tired or worried, do not try to fix it yourself: say so to a trusted grown-up, who can talk to a doctor if needed.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "my mean: ___ hours",
+      "a grown-up's mean: ___ hours",
+      "a question to ask a doctor or teacher: ___",
+      "I told a grown-up about the diary: yes"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What the brain does at night",
+    "text": "You might think the brain is switched off in sleep, but it is not. In 1951 a student, Eugene Aserinsky, working with Nathaniel Kleitman in Chicago, noticed that sleepers' eyes sometimes moved rapidly under the lids, and that people woken then often said they had been dreaming. This is called rapid eye movement sleep, or REM. A night has several rounds, each with lighter and deeper sleep, and REM often happens in the later part of a night.\n\nThe brain does useful work during sleep. Many studies suggest that sleep helps to settle what you learned that day into memory, though how it does this is still being studied. Why we dream is not known. Some scientists think dreams are a side-effect of the brain's night work, others think they have a job, and there are other ideas. Anyone who tells you the answer is sure has gone beyond what is known.",
+    "unit": "sci.health.sleep"
+   },
+   {
+    "kind": "science",
+    "t": "Body clocks",
+    "text": "Your body has a clock that runs on about a day, set mainly by light. Cells all over the body have their own clocks, and a small part of the brain helps keep them in step. Bright light in the morning and dim light at night help the clock. Many animals, and even plants, have such clocks. How the body clock is set in different people is a living field of research, and people differ: some wake early and others wake late.",
+    "unit": "sci.health.sleep"
+   },
+   {
+    "kind": "history",
+    "t": "Four states in an old text",
+    "text": "Long before machines could record a sleeping brain, thinkers in India used sleep as evidence about the mind. The Mandukya Upanishad, dated by scholars to around two thousand years ago, names waking, dreaming and deep dreamless sleep, and speaks of a fourth. They reasoned from experience: you are the same person who dreams and who wakes. Whether they were right is a question for each person, but the careful attention to dreams and sleep is real science of the mind in its early form.",
+    "unit": "sci.health.sleep"
+   },
+   {
+    "kind": "people",
+    "t": "Eugene Aserinsky, Nathaniel Kleitman and Armond",
+    "text": "The discovery of REM sleep came about because the student Eugene Aserinsky used his own young son, Armond, to test a machine that had been thrown away. They wired the boy up night after night. Together with Nathaniel Kleitman, who ran the sleep laboratory in Chicago, they published the finding in 1953. Many children and families have since helped science by sleeping in laboratories, with their consent."
+   },
+   {
+    "kind": "maths",
+    "t": "Bar charts, hours and averages",
+    "text": "A bar chart shows how things compare. Your chart has seven bars, one for each day, and a line for the mean. If your nights were 9, 10, 8, 9, 11, 10 and 9 hours, the total is 66 and the mean is 66 divided by 7, which is about 9.4 hours. The range is the longest minus the shortest: 11 minus 8 is 3 hours. A small range means your nights are alike. Can you work out the median, the middle number when the hours are in order?"
+   }
+  ],
+  "try_next": "Keep the diary for a second week and compare the two. Does the mean change? Or ask a grown-up if you may add a column for light: whether you had a screen or a lamp before bed. Write down what you find, and do not make a rule from only two weeks.",
+  "after": "You kept a diary for a week and drew your own sleep. Here is a question to think about. Many other living beings sleep or rest: how could you find out whether a dog or a bird dreams?",
+  "topics": [
+   "sci.health",
+   "sci.mind"
+  ],
+  "words": [
+   "sleep",
+   "dreams",
+   "brain"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Make the diary and begin",
+    "text": "Rule the table, tell a grown-up, and fill in your first morning, including any dream you remember."
+   },
+   {
+    "day": 2,
+    "t": "Keep it going",
+    "text": "Fill in each morning for the week. Learn to work out the hours between bedtime and waking."
+   },
+   {
+    "day": 3,
+    "t": "Chart and think",
+    "text": "After seven days, draw the bar chart with the mean line and write two things you notice."
+   }
+  ]
+ },
+ {
+  "id": "whohasmind",
+  "name": "Who has a mind? A watching notebook",
+  "level": 5,
+  "idea": "We cannot look inside another being's mind. We can only watch what they do, and guess. Watching carefully, and saying which part is seen and which is guessed, is how science of minds begins.",
+  "need": "a notebook, a pencil, a clock or phone with a timer, a place to sit quietly and safely (a balcony, a window, a park bench, with a grown-up nearby), a neighbour animal to watch (a crow, a squirrel, a street dog, a cat, a bird, ants), a bottle of water, a hat",
+  "about": "You will sit and watch one animal for fifteen minutes, write down what they do, and then write what they might want or feel. You will mark which parts are seen and which are guessed. It takes about 30 minutes a day over three days. The easy way is to watch one animal and write what you see. The harder way is to watch the same animal on three days, count what they do, and compare. Stay at a distance: do not touch, feed or follow any animal, and keep away from dogs you do not know. Never watch from anywhere that is not safe. A grown-up stays close. Every animal watched is a someone, with their own life, not something to be used for a show.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M24 40h50v26h-50Z"
+    ],
+    [
+     "thin",
+     "M30 48h38M30 54h38M30 60h20"
+    ],
+    [
+     "thin",
+     "M120 50q10 -14 24 -6q10 2 12 12h-36Z"
+    ],
+    [
+     "fill",
+     "M148 48a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ]
+   ],
+   "text": [
+    [
+     50,
+     32,
+     "my notebook"
+    ],
+    [
+     140,
+     70,
+     "a neighbour"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose who and where. Pick an animal you can see safely every day: a crow on the wall, a street dog at the corner, a squirrel in the park, a cat, a row of ants. Sit at a distance where they are not worried by you. If they look at you, move back. Sit still. Tell a grown-up where you will be. Do not pick a wild animal that could hurt you, a dog you do not know, or a nest.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "who I will watch: ___",
+      "where I sit: ___",
+      "how far away: ___ big steps",
+      "a grown-up is: ___",
+      "I will not touch or feed"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Rule your page. Draw a line down the middle of two pages. On the left, write 'What I saw'. On the right, write 'What I guess they want or feel'. Put a title with the date, time and weather. Now you can keep what you saw apart from what you guessed. The two sides are different kinds of knowing, and you will look at them side by side.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M40 10h120v60h-120Z"
+      ],
+      [
+       "thin",
+       "M100 10v60"
+      ],
+      [
+       "thin",
+       "M46 22h48M46 30h48M106 22h48M106 30h48"
+      ]
+     ],
+     "text": [
+      [
+       70,
+       78,
+       "what I saw"
+      ],
+      [
+       130,
+       78,
+       "what I guess"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Watch for fifteen minutes. Start the timer. Write every few minutes what the animal does in short lines: 'looks at me', 'scratches', 'picks up a bit of bread', 'tilts head', 'walks 3 steps'. Write only what you can see or hear, not what you think. If you write 'is hungry', that goes on the right side. On the left write 'looks at the bread and eats it'. Count how many times they do each thing.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "2:30 looks up, stops chewing",
+      "4:00 walks three steps to the shade",
+      "7:15 another animal comes, moves away",
+      "times looked at me: ___",
+      "times looked away: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write your guesses. On the right side, for each thing the animal did, write what they might want: food, shade, safety, a friend, a rest. Beside each, write one thing you saw that makes you think so. Then write a different guess for the same thing, and what you would have to see to tell the guesses apart. Scientists call this 'inferring'. You cannot see wanting, you can only see doing, and the guess is yours.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "saw: walked into the shade",
+      "guess 1: too hot",
+      "guess 2: hiding from me",
+      "what I would need to see: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Watch again on two more days. Same place, same time, same distance. Does the animal do the same things? Does their behaviour change as they get used to you, or if the weather is different? You may find they know you are there. Write in your notebook one thing that surprised you each day. Ask: if I were this animal, what would matter most to me today?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "day 2: new things I saw: ___",
+      "day 3: new things I saw: ___",
+      "something that surprised me: ___",
+      "what mattered to them, I think: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Sum up and ask the big question. Count which guesses you made most often. Read your two columns. Which guesses are you most sure of? Which could be wrong? Write: 'I think this animal has a mind because ___. I cannot be sure because ___.' Then ask the same of people: how do you know that your friend feels what you feel? You infer it too, from what they say and do. Share your notebook with someone.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I think they have a mind because: ___",
+      "I cannot be sure because: ___",
+      "how I know a friend has a mind: ___",
+      "what I would like to know: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "behind": [
+   {
+    "kind": "science",
+    "t": "What can be seen and what must be guessed",
+    "text": "You can never look into another being's mind, human or not. You can see what they do, and sometimes what is happening in their body. When you say a dog is happy, you are going from what you see (a wagging tail, a loose body) to what you think they feel. We do the same with people: we trust that a friend has feelings because they speak and act as we do. The puzzle of how to know about another mind is called the problem of other minds, and it is not solved.\n\nBut careful watching has taught a great deal. Many animals remember places and faces, learn from each other, make plans, comfort each other and play. Crows can recognise individual human faces, and bees dance to tell others where flowers are. Whether these animals feel something, the way you do when you are happy, is the harder question, and scientists differ. Some scientists argue that many animals, including birds and maybe insects, do feel, and others are more careful. No one can prove it from outside.",
+    "unit": "sci.animals.animal-minds"
+   },
+   {
+    "kind": "science",
+    "t": "Minds without brains?",
+    "text": "Some scientists ask whether a mind needs a brain like yours. A slime mould, a single-celled living being with no brain, can find the shortest way through a maze to food and can seem to remember where it has been. Plants sense light, touch and chemicals and respond. Do these have minds? Most scientists say they sense and respond, but whether they have experience is a question no one can answer yet. It is better to say we do not know than to say no and stop looking.",
+    "unit": "sci.mind.thinking-without-brains"
+   },
+   {
+    "kind": "history",
+    "t": "Machines or beings?",
+    "text": "In Europe in the 1600s, René Descartes taught that animals other than humans were like machines without feeling, and some of his followers said an animal's cries were like the creaking of a machine. This view shaped European science for three centuries, and was used to excuse great cruelty. In India, Ashoka had his orders cut into rock in the 3rd century BCE, and one records that he arranged medical care for people and for other animals. Today most scientists agree that many animals feel pain, and the question is where the line, if any, lies.",
+    "unit": "sci.what-is-real.other-minds"
+   },
+   {
+    "kind": "people",
+    "t": "Anindita Bhadra and the street dogs",
+    "text": "Anindita Bhadra leads a laboratory at the Indian Institute of Science Education and Research, Kolkata, which studies free-living street dogs: how mothers share food with their pups, and how the dogs read human faces, hands and voices. The work is done by watching dogs where they live, with patience, much as you are doing in your notebook. Debottam Bhattacharjee, Anindita Bhadra and their colleagues also tested 160 free-living dogs on whether they follow a person's pointing. About half would not come near the strangers at all, which tells you something too."
+   },
+   {
+    "kind": "maths",
+    "t": "Counting what you saw",
+    "text": "A tally is a count made by marks, in groups of five: four lines and a fifth across them. Make a tally of how often the animal did each thing, then draw a bar chart. If the animal looked at you 12 times in 15 minutes and looked away 18 times, the total is 30 and the share looking at you is 12 out of 30, or 4 out of 10. To compare three days, work out the mean number of looks per day by adding the three counts and dividing by 3. A single day tells you little; three days tell you more."
+   }
+  ],
+  "try_next": "Watch a second kind of animal and compare. Does a crow do things a dog does not? Or write a short story from the animal's point of view, using only things you saw them do. Then mark each line in the story: seen, or guessed?",
+  "after": "You watched an animal and kept what you saw apart from what you guessed. Here is a question to think about. If a being cannot tell us what they feel, what could we look for that would help us decide, and what would still be left unknown?",
+  "topics": [
+   "sci.animals",
+   "sci.animal-behaviour",
+   "sci.what-is-real",
+   "sci.mind"
+  ],
+  "words": [
+   "animal minds",
+   "other minds",
+   "minds",
+   "animal communication"
+  ],
+  "plan": [
+   {
+    "day": 1,
+    "t": "Choose and watch",
+    "text": "Pick who to watch, rule the page, and watch for fifteen minutes, writing only what you see."
+   },
+   {
+    "day": 2,
+    "t": "Guess and compare",
+    "text": "Write what you think the animal wants, with a second guess for each. Watch again and note what is the same."
+   },
+   {
+    "day": 3,
+    "t": "Count and ask",
+    "text": "Watch a third time, make a tally and a bar chart, and write the sentence about why you think they have a mind and why you cannot be sure."
+   }
+  ]
+ }
+]
