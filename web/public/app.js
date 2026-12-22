@@ -61903,7 +61903,7 @@ SIMS["shade-road"] = {
       });
     S.gl.shadowMap.enabled = true;
     S.sun.castShadow = true;
-    S.sun.shadow.mapSize.set(2048, 2048);
+    S.sun.shadow.mapSize.set(1024, 1024);
     Object.assign(S.sun.shadow.camera, { left: -10, right: 10, top: 10, bottom: -10, near: 1, far: 50 });
     S.sun.shadow.bias = -0.0008;
     S.ambient.intensity = 0.45;
