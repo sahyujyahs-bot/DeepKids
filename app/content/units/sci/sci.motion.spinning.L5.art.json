@@ -74,6 +74,17 @@
    0.9667
   ]
  },
+ "expl.17": {
+  "src": "media/img/sci.motion.spinning.L5/expl.17.webp",
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.1638,
+   0.0217,
+   0.8262,
+   0.9267
+  ]
+ },
  "expl.18": {
   "src": "media/img/sci.motion.spinning.L5/expl.18.webp",
   "drawn": true,

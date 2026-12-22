@@ -64,6 +64,17 @@
   "drawn": true,
   "ar": 1.538
  },
+ "expl.15": {
+  "src": "media/img/sci.magnets.electricity-from-magnets.L5/expl.15.webp",
+  "drawn": true,
+  "ar": 1.323,
+  "crop": [
+   0.0075,
+   0.0217,
+   0.9112,
+   0.9183
+  ]
+ },
  "expl.16": {
   "src": "media/img/sci.magnets.electricity-from-magnets.L5/expl.16.webp",
   "drawn": true,

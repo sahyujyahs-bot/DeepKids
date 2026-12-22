@@ -26,6 +26,11 @@
    0.9383
   ]
  },
+ "expl.11": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/expl.11.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "expl.12": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/expl.12.webp",
   "drawn": true,
@@ -315,6 +320,17 @@
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/term.16.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "term.17": {
+  "src": "media/img/sci.animal-behaviour.animal-societies.L5/term.17.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.387,
+  "crop": [
+   0.0576,
+   0.0946,
+   0.9424,
+   0.9054
+  ]
  },
  "term.18": {
   "src": "media/img/sci.animal-behaviour.animal-societies.L5/term.18.webp",

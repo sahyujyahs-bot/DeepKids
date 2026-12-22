@@ -74,6 +74,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "expl.17": {
+  "src": "media/img/sci.india.national-identity.L5/expl.17.webp",
+  "drawn": true,
+  "ar": 1.297,
+  "crop": [
+   0.0575,
+   0.06,
+   0.885,
+   0.91
+  ]
+ },
  "expl.18": {
   "src": "media/img/sci.india.national-identity.L5/expl.18.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

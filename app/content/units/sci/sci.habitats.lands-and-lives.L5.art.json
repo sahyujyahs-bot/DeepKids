@@ -43,6 +43,17 @@
    0.9517
   ]
  },
+ "expl.12": {
+  "src": "media/img/sci.habitats.lands-and-lives.L5/expl.12.webp",
+  "drawn": true,
+  "ar": 1.43,
+  "crop": [
+   0.0213,
+   0.0133,
+   0.9438,
+   0.88
+  ]
+ },
  "expl.13": {
   "src": "media/img/sci.habitats.lands-and-lives.L5/expl.13.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -60,6 +71,11 @@
  },
  "expl.16": {
   "src": "media/img/sci.habitats.lands-and-lives.L5/expl.16.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "expl.17": {
+  "src": "media/img/sci.habitats.lands-and-lives.L5/expl.17.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -549,6 +565,17 @@
   "credit": "ProfessorX · Public domain · Wikimedia Commons",
   "ar": 1.333
  },
+ "term.0": {
+  "src": "media/img/sci.habitats.lands-and-lives.L5/term.0.webp",
+  "drawn": true,
+  "ar": 0.874,
+  "crop": [
+   0.18,
+   0.0133,
+   0.64,
+   0.9767
+  ]
+ },
  "term.1": {
   "src": "media/img/sci.habitats.lands-and-lives.L5/term.1.webp",
   "drawn": true,
@@ -588,6 +615,17 @@
   "src": "media/img/sci.habitats.lands-and-lives.L5/term.16.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "term.17": {
+  "src": "media/img/sci.habitats.lands-and-lives.L5/term.17.webp",
+  "drawn": true,
+  "ar": 1.589,
+  "crop": [
+   0.0075,
+   0.0133,
+   0.985,
+   0.8267
+  ]
  },
  "term.18": {
   "src": "media/img/sci.habitats.lands-and-lives.L5/term.18.webp",

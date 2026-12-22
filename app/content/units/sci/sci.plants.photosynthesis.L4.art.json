@@ -48,6 +48,17 @@
    0.8783
   ]
  },
+ "expl.13": {
+  "src": "media/img/sci.plants.photosynthesis.L4/expl.13.webp",
+  "drawn": true,
+  "ar": 1.305,
+  "crop": [
+   0.045,
+   0.02,
+   0.935,
+   0.955
+  ]
+ },
  "expl.14": {
   "src": "media/img/sci.plants.photosynthesis.L4/expl.14.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

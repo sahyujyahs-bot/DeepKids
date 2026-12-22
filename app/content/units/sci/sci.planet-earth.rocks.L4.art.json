@@ -157,6 +157,17 @@
    0.795
   ]
  },
+ "expl.4": {
+  "src": "media/img/sci.planet-earth.rocks.L4/expl.4.webp",
+  "drawn": true,
+  "ar": 1.476,
+  "crop": [
+   0.0075,
+   0.0383,
+   0.985,
+   0.89
+  ]
+ },
  "expl.5": {
   "src": "media/img/sci.planet-earth.rocks.L4/expl.5.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

@@ -161,6 +161,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.334
  },
+ "expl.8": {
+  "src": "media/img/sci.story-of-universe.big-bang.L4/expl.8.webp",
+  "drawn": true,
+  "ar": 1.66,
+  "crop": [
+   0.0025,
+   0.1317,
+   0.9712,
+   0.78
+  ]
+ },
  "expl.9": {
   "src": "media/img/sci.story-of-universe.big-bang.L4/expl.9.webp",
   "drawn": true,

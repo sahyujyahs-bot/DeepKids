@@ -69,6 +69,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "expl.16": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/expl.16.webp",
+  "drawn": true,
+  "ar": 1.584,
+  "crop": [
+   0.0188,
+   0.0483,
+   0.9625,
+   0.81
+  ]
+ },
  "expl.17": {
   "src": "media/img/sci.the-very-small.antimatter.L5/expl.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -492,6 +503,17 @@
    0.0333,
    0.885,
    0.9633
+  ]
+ },
+ "term.28": {
+  "src": "media/img/sci.the-very-small.antimatter.L5/term.28.webp",
+  "drawn": true,
+  "ar": 1.059,
+  "crop": [
+   0.1075,
+   0.0133,
+   0.7837,
+   0.9867
   ]
  },
  "term.29": {

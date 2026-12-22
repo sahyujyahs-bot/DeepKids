@@ -58,6 +58,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.334
  },
+ "expl.16": {
+  "src": "media/img/sci.forces.fields.L5/expl.16.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "expl.17": {
   "src": "media/img/sci.forces.fields.L5/expl.17.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -535,6 +540,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.333
  },
+ "term.0": {
+  "src": "media/img/sci.forces.fields.L5/term.0.webp",
+  "drawn": true,
+  "ar": 0.836,
+  "crop": [
+   0.19,
+   0.015,
+   0.6175,
+   0.985
+  ]
+ },
  "term.1": {
   "src": "media/img/sci.forces.fields.L5/term.1.webp",
   "drawn": true,
@@ -708,6 +724,17 @@
    0.8467
   ]
  },
+ "term.27": {
+  "src": "media/img/sci.forces.fields.L5/term.27.webp",
+  "drawn": true,
+  "ar": 0.851,
+  "crop": [
+   0.2013,
+   0.0133,
+   0.5975,
+   0.9367
+  ]
+ },
  "term.28": {
   "src": "media/img/sci.forces.fields.L5/term.28.webp",
   "drawn": true,
@@ -843,6 +870,17 @@
   "src": "media/img/sci.forces.fields.L5/term.4.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "term.6": {
+  "src": "media/img/sci.forces.fields.L5/term.6.webp",
+  "drawn": true,
+  "ar": 1.232,
+  "crop": [
+   0.055,
+   0.0117,
+   0.8575,
+   0.9283
+  ]
  },
  "term.7": {
   "src": "media/img/sci.forces.fields.L5/term.7.webp",

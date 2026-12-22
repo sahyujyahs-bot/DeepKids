@@ -68,6 +68,17 @@
    0.8788
   ]
  },
+ "expl.3": {
+  "src": "media/img/sci.the-very-small.atoms.L3/expl.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.416,
+  "crop": [
+   0.0,
+   0.0,
+   0.9674,
+   0.9105
+  ]
+ },
  "expl.4": {
   "src": "media/img/sci.the-very-small.atoms.L3/expl.4.webp",
   "drawn": true,

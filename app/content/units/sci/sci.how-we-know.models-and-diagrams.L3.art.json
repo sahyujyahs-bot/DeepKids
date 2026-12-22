@@ -90,6 +90,28 @@
    0.5417
   ]
  },
+ "expl.19": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.19.webp",
+  "drawn": true,
+  "ar": 1.411,
+  "crop": [
+   0.07,
+   0.0133,
+   0.91,
+   0.86
+  ]
+ },
+ "expl.2": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.2.webp",
+  "drawn": true,
+  "ar": 1.206,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.885,
+   0.9783
+  ]
+ },
  "expl.3": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/expl.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -292,6 +314,11 @@
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/story.2.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "story.3": {
+  "src": "media/img/sci.how-we-know.models-and-diagrams.L3/story.3.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.4": {
   "src": "media/img/sci.how-we-know.models-and-diagrams.L3/story.4.webp",

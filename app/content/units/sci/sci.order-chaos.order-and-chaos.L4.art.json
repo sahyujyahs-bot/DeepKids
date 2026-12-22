@@ -404,6 +404,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "term.14": {
+  "src": "media/img/sci.order-chaos.order-and-chaos.L4/term.14.webp",
+  "drawn": true,
+  "ar": 1.284,
+  "crop": [
+   0.045,
+   0.015,
+   0.92,
+   0.955
+  ]
+ },
  "term.15": {
   "src": "media/img/sci.order-chaos.order-and-chaos.L4/term.15.webp",
   "drawn": true,

@@ -4,6 +4,17 @@
   "drawn": true,
   "ar": 1.578
  },
+ "expl.1": {
+  "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/expl.1.webp",
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.02,
+   0.0217,
+   0.9275,
+   0.9183
+  ]
+ },
  "expl.10": {
   "src": "media/img/sci.planet-earth.volcanoes-and-earthquakes.L5/expl.10.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

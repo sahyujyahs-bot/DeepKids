@@ -57,6 +57,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.334
  },
+ "expl.16": {
+  "src": "media/img/sci.weather.natural-events.L4/expl.16.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "expl.17": {
   "src": "media/img/sci.weather.natural-events.L4/expl.17.webp",
   "drawn": true,
@@ -246,6 +251,11 @@
   "src": "media/img/sci.weather.natural-events.L4/intro.webp",
   "credit": "NASA, public domain",
   "ar": 1.011
+ },
+ "roots.0": {
+  "src": "media/img/sci.weather.natural-events.L4/roots.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "setup.e1.0": {
   "src": "media/img/sci.weather.natural-events.L4/setup.e1.0.webp",

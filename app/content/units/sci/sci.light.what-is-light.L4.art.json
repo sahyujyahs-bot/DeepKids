@@ -59,6 +59,17 @@
    0.8817
   ]
  },
+ "expl.14": {
+  "src": "media/img/sci.light.what-is-light.L4/expl.14.webp",
+  "drawn": true,
+  "ar": 1.293,
+  "crop": [
+   0.0562,
+   0.035,
+   0.8875,
+   0.915
+  ]
+ },
  "expl.2": {
   "src": "media/img/sci.light.what-is-light.L4/expl.2.webp",
   "drawn": true,

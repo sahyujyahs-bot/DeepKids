@@ -63,6 +63,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "expl.16": {
+  "src": "media/img/sci.day-night-seasons.day-and-night.L5/expl.16.webp",
+  "drawn": true,
+  "ar": 1.213,
+  "crop": [
+   0.0,
+   0.1317,
+   0.79,
+   0.8683
+  ]
+ },
  "expl.17": {
   "src": "media/img/sci.day-night-seasons.day-and-night.L5/expl.17.webp",
   "drawn": true,

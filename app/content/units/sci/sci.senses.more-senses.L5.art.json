@@ -163,6 +163,17 @@
    0.9617
   ]
  },
+ "expl.9": {
+  "src": "media/img/sci.senses.more-senses.L5/expl.9.webp",
+  "drawn": true,
+  "ar": 1.373,
+  "crop": [
+   0.0325,
+   0.015,
+   0.9525,
+   0.925
+  ]
+ },
  "flow.a1": {
   "src": "media/img/sci.senses.more-senses.L5/flow.a1.webp",
   "drawn": true,

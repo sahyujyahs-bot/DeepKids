@@ -75,6 +75,17 @@
    0.9883
   ]
  },
+ "expl.16": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/expl.16.webp",
+  "drawn": true,
+  "ar": 0.874,
+  "crop": [
+   0.18,
+   0.0133,
+   0.64,
+   0.9767
+  ]
+ },
  "expl.17": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/expl.17.webp",
   "drawn": true,
@@ -155,6 +166,17 @@
   "src": "media/img/sci.magnets.compass-and-earth.L5/expl.3.webp",
   "drawn": true,
   "ar": 1.501
+ },
+ "expl.4": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/expl.4.webp",
+  "drawn": true,
+  "ar": 1.177,
+  "crop": [
+   0.0888,
+   0.02,
+   0.865,
+   0.98
+  ]
  },
  "expl.5": {
   "src": "media/img/sci.magnets.compass-and-earth.L5/expl.5.webp",
@@ -397,6 +419,17 @@
    0.035,
    0.6138,
    0.9267
+  ]
+ },
+ "term.14": {
+  "src": "media/img/sci.magnets.compass-and-earth.L5/term.14.webp",
+  "drawn": true,
+  "ar": 1.154,
+  "crop": [
+   0.0788,
+   0.0133,
+   0.8425,
+   0.9733
   ]
  },
  "term.15": {

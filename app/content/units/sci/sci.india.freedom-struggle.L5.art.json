@@ -65,6 +65,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "expl.20": {
+  "src": "media/img/sci.india.freedom-struggle.L5/expl.20.webp",
+  "drawn": true,
+  "ar": 1.401,
+  "crop": [
+   0.0075,
+   0.1017,
+   0.9088,
+   0.865
+  ]
+ },
  "expl.21": {
   "src": "media/img/sci.india.freedom-struggle.L5/expl.21.webp",
   "drawn": true,

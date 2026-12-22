@@ -15,6 +15,17 @@
    0.8733
   ]
  },
+ "expl.10": {
+  "src": "media/img/sci.energy.sources-and-saving.L4/expl.10.webp",
+  "drawn": true,
+  "ar": 1.434,
+  "crop": [
+   0.0025,
+   0.0133,
+   0.9788,
+   0.91
+  ]
+ },
  "expl.11": {
   "src": "media/img/sci.energy.sources-and-saving.L4/expl.11.webp",
   "drawn": true,

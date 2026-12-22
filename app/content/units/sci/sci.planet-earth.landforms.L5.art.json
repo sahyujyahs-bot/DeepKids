@@ -51,6 +51,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "expl.16": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.16.webp",
+  "drawn": true,
+  "ar": 1.077,
+  "crop": [
+   0.0975,
+   0.0133,
+   0.7887,
+   0.9767
+  ]
+ },
  "expl.17": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.17.webp",
   "drawn": true,
@@ -77,10 +88,26 @@
   "drawn": true,
   "ar": 1.501
  },
+ "expl.20": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.20.webp",
+  "drawn": true,
+  "ar": 1.018,
+  "crop": [
+   0.17,
+   0.01,
+   0.7225,
+   0.9467
+  ]
+ },
  "expl.22": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.22.webp",
   "drawn": true,
   "ar": 1.501
+ },
+ "expl.23": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.23.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.24": {
   "src": "media/img/sci.planet-earth.landforms.L5/expl.24.webp",
@@ -91,6 +118,17 @@
    0.015,
    0.6175,
    0.9583
+  ]
+ },
+ "expl.25": {
+  "src": "media/img/sci.planet-earth.landforms.L5/expl.25.webp",
+  "drawn": true,
+  "ar": 1.469,
+  "crop": [
+   0.0562,
+   0.085,
+   0.9238,
+   0.8383
   ]
  },
  "expl.3": {
@@ -481,6 +519,17 @@
   "src": "media/img/sci.planet-earth.landforms.L5/term.40.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "term.41": {
+  "src": "media/img/sci.planet-earth.landforms.L5/term.41.webp",
+  "drawn": true,
+  "ar": 1.153,
+  "crop": [
+   0.0325,
+   0.0933,
+   0.7612,
+   0.88
+  ]
  },
  "term.5": {
   "src": "media/img/sci.planet-earth.landforms.L5/term.5.webp",

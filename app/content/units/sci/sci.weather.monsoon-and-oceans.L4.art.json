@@ -75,6 +75,11 @@
    0.8283
   ]
  },
+ "expl.16": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/expl.16.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "expl.17": {
   "src": "media/img/sci.weather.monsoon-and-oceans.L4/expl.17.webp",
   "drawn": true,
@@ -110,6 +115,17 @@
    0.025,
    0.6625,
    0.9317
+  ]
+ },
+ "expl.4": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/expl.4.webp",
+  "drawn": true,
+  "ar": 1.083,
+  "crop": [
+   0.095,
+   0.0133,
+   0.7662,
+   0.9433
   ]
  },
  "expl.5": {
@@ -601,6 +617,17 @@
    0.0333,
    0.86,
    0.9283
+  ]
+ },
+ "term.43": {
+  "src": "media/img/sci.weather.monsoon-and-oceans.L4/term.43.webp",
+  "drawn": true,
+  "ar": 1.15,
+  "crop": [
+   0.1312,
+   0.0817,
+   0.7375,
+   0.855
   ]
  },
  "term.44": {

@@ -425,6 +425,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "term.18": {
+  "src": "media/img/sci.energy.sources-and-saving.L5/term.18.webp",
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.0575,
+   0.0133,
+   0.74,
+   0.9867
+  ]
+ },
  "term.19": {
   "src": "media/img/sci.energy.sources-and-saving.L5/term.19.webp",
   "drawn": true,
@@ -485,6 +496,17 @@
   "src": "media/img/sci.energy.sources-and-saving.L5/term.28.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "term.29": {
+  "src": "media/img/sci.energy.sources-and-saving.L5/term.29.webp",
+  "drawn": true,
+  "ar": 1.299,
+  "crop": [
+   0.0325,
+   0.0217,
+   0.87,
+   0.8933
+  ]
  },
  "term.3": {
   "src": "media/img/sci.energy.sources-and-saving.L5/term.3.webp",

@@ -63,6 +63,11 @@
    0.8617
   ]
  },
+ "expl.3": {
+  "src": "media/img/sci.light.shadows.L5/expl.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "expl.4": {
   "src": "media/img/sci.light.shadows.L5/expl.4.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -88,6 +93,17 @@
    0.4533,
    0.83,
    0.5333
+  ]
+ },
+ "expl.7": {
+  "src": "media/img/sci.light.shadows.L5/expl.7.webp",
+  "drawn": true,
+  "ar": 0.759,
+  "crop": [
+   0.2325,
+   0.0133,
+   0.535,
+   0.94
   ]
  },
  "expl.8": {

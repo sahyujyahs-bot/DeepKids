@@ -1,5 +1,5 @@
 """Measure every unit picture, so the app can show it without empty margins and without cropping it.
-python3 app/build/trim_art.py   (run from the repo root; safe to run again)
+python3 app/build/trim_art.py   (run from the repo root; only measures pictures not measured yet)
 
 For each entry of app/content/units/<subj>/<unit id>.art.json it adds
   "ar":   width / height of the part of the picture worth showing,
@@ -41,15 +41,14 @@ def measure(src):
 if __name__ == '__main__':
     files = sorted(glob.glob(MEDIA + 'units/*/*.art.json'))
     arts = {f: json.load(open(f)) for f in files}
-    todo = sorted({(v['src'] if isinstance(v, dict) else v) for a in arts.values() for v in a.values()})
+    todo = sorted({v['src'] for a in arts.values() for v in a.values() if isinstance(v, dict) and 'ar' not in v})
     with Pool() as pool: got = dict(pool.imap_unordered(measure, todo, chunksize=200))
     n = c = 0
     for f, a in arts.items():
         for k, v in a.items():
-            if not isinstance(v, dict) or not got.get(v['src']): continue
+            if not isinstance(v, dict) or 'ar' in v or not got.get(v['src']): continue
             m = got[v['src']]
             v['ar'] = m['ar']
-            v.pop('crop', None)
             if m['crop']: v['crop'] = m['crop']; c += 1
             n += 1
         with open(f, 'w') as o: o.write(json.dumps(a, indent=1, ensure_ascii=False) + '\n')

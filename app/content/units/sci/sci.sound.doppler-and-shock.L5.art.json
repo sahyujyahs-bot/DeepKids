@@ -32,6 +32,17 @@
    0.89
   ]
  },
+ "expl.11": {
+  "src": "media/img/sci.sound.doppler-and-shock.L5/expl.11.webp",
+  "drawn": true,
+  "ar": 1.202,
+  "crop": [
+   0.06,
+   0.02,
+   0.8788,
+   0.975
+  ]
+ },
  "expl.12": {
   "src": "media/img/sci.sound.doppler-and-shock.L5/expl.12.webp",
   "drawn": true,
@@ -110,6 +121,17 @@
    0.0333,
    0.8788,
    0.695
+  ]
+ },
+ "expl.21": {
+  "src": "media/img/sci.sound.doppler-and-shock.L5/expl.21.webp",
+  "drawn": true,
+  "ar": 1.002,
+  "crop": [
+   0.0575,
+   0.015,
+   0.67,
+   0.8917
   ]
  },
  "expl.22": {

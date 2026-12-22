@@ -74,6 +74,17 @@
   "drawn": true,
   "ar": 1.25
  },
+ "expl.17": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/expl.17.webp",
+  "drawn": true,
+  "ar": 1.296,
+  "crop": [
+   0.035,
+   0.0133,
+   0.93,
+   0.9567
+  ]
+ },
  "expl.18": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/expl.18.webp",
   "drawn": true,
@@ -617,6 +628,11 @@
    0.85,
    0.79
   ]
+ },
+ "term.35": {
+  "src": "media/img/sci.sky.stars-and-galaxies.L5/term.35.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "term.36": {
   "src": "media/img/sci.sky.stars-and-galaxies.L5/term.36.webp",
