@@ -1,7 +1,7 @@
 /* 3D scenes about caring for the Earth, waste, water, weather and climate, and a few on electricity, light and sound
    (group "planet3"; lists: app/content/3d_sims/batch*.md). Engine and the way a scene is written: 12-sim-engine.js.
-   Reuses simMat, esGlass (12-sims-earthsound.js), evBox (12-sims-everyday.js), mechText (12-sims-mechanics.js),
-   simArrow (12-sims-motion.js), waveDots, waveCurve, waveBeep (12-sims-waves.js) and earthSkin (12-sims-seasons.js).
+   Reuses simMat and simArrow (12-sims-00-shared.js), esGlass (12-sims-earthsound.js), evBox (12-sims-everyday.js), mechText (12-sims-mechanics.js),
+   waveDots, waveCurve, waveBeep (12-sims-waves.js) and earthSkin (12-sims-seasons.js).
    The small helpers `p3*` are shared by the scenes in this file. Sizes in the pictures are drawn for the screen, and
    each scene says so. */
 // a round post, tank or disc with its centre at [x, y, z]

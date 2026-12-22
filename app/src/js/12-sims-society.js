@@ -542,7 +542,7 @@ SIMS["moon-months"] = {
     S.orbit.target.set(0, 0, 0.5);
     S.orbit.maxDistance = 22;
     S.slider("Year", [1, 34, 1, 1], "", (v) => ((year = v), show()));
-    S.toggle("Add an extra month when the gap is a month", false, (on) => ((patch = on), show()));
+    S.toggle("Add the 13th month", false, (on) => ((patch = on), show()));
   },
 };
 

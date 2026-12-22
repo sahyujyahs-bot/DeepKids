@@ -1,7 +1,7 @@
 /* 3D scenes about the body, food, health and medicine (list: app/content/3d_sims/batch*.md: body.body-parts, body.growing-old,
    body.gut-and-bladder-health, food.*, health.*, genetics.reading-genomes, frontiers.medicine-of-tomorrow). Engine and the
    way a scene is written: 12-sim-engine.js. Helpers from 12-sims-life.js (lifeMat, lifeMesh), 12-sims-body.js (bodyDots,
-   bodyTube, simRandom) and 12-sims-mechanics.js (mechText) are used. */
+   bodyTube), 12-sims-00-shared.js (simRandom) and 12-sims-mechanics.js (mechText) are used. */
 
 // a flat board whose picture is drawn in code (a graph, a page of letters): body3Board(S, width, height, [x, y, z]) gives
 // { mesh, g (the 2D drawing context), W, H (its size in pixels), done() (call after drawing) }

@@ -1,11 +1,11 @@
 /* 3D scenes for the big-idea topics: how we know, zero, chance and counting, space and time, the fate of the universe,
    the very small, and the frontiers of life (list: app/content/3d_sims/MASTER.md, batches 4, 5, 7, 9, 10).
-   Engine and the way a scene is written: 12-sim-engine.js. Pieces used from other files: mechText and mechMat
-   (12-sims-mechanics.js), motRoom, motBox and motRod (12-sims-motion.js), simPicture, nrgCyl, nrgCount and nrgPlay
+   Engine and the way a scene is written: 12-sim-engine.js. Pieces used from other files: mechText
+   (12-sims-mechanics.js), simMat and simPicture (12-sims-00-shared.js), motRoom, motBox and motRod (12-sims-motion.js), nrgCyl, nrgCount and nrgPlay
    (12-sims-energy.js), heatRand (12-sims-heat.js), lifeMat and lifeMesh (12-sims-life.js).
    The helpers `big*` below are shared by the scenes in this file. */
 
-// a dark rounded board to draw on, with a heading: clears the whole canvas of an simPicture first
+// a dark rounded board to draw on, with a heading: clears the whole canvas of a simPicture first
 const bigBoard = (g, w, h, title) => {
   g.clearRect(0, 0, w, h);
   g.fillStyle = "rgba(8,14,32,.88)";
@@ -327,7 +327,7 @@ SIMS["water-clock"] = {
         scene.add(m);
         return m;
       }),
-      marks = [...Array(11)].map(() => motBox(T, scene, [0.5, 0.035, 0.02], simMat(T, 0x1c1410, 0.8), [-0.3, 0, 1.13])),
+      marks = [...Array(11)].map(() => motBox(T, scene, [0.5, 0.035, 0.02], simMat(T, 0x1c1410), [-0.3, 0, 1.13])),
       panel = mechText(S, [0, 0, 0], 0.0105, 3, true);
     nrgCyl(T, scene, [1.12, 4.6], lifeMat(T, 0xcfe6ff, 0.22), [0, 3.9, 0]); // the bottle
     nrgCyl(T, scene, [0.9, 1.6], simMat(T, 0xaab3bd, 0.3), [0, 0.8, 0]); // an upturned steel tumbler to stand on
