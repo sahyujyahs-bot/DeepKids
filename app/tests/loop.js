@@ -117,9 +117,25 @@ const out = [];
   await p.click('[data-fx="teachstart"]');
   await wait(1700);
   ok("the clock runs while they teach", /0:0[1-9]/.test(await text(".teachclock")));
+  ok(
+    "the clock and the button to finish are on the screen",
+    await p.evaluate(() =>
+      [".teachclock", '[data-fx="teachstop"]'].every((q) => {
+        const r = document.querySelector(q).getBoundingClientRect();
+        return r.top > 60 && r.bottom < innerHeight;
+      }),
+    ),
+  );
   await shot("6-recording");
   await p.click('[data-fx="teachstop"]');
   await wait(400);
+  await p.click('[data-fx="teachagain"]');
+  await p.click('[data-fx="teachstart"]');
+  await wait(1300);
+  await part("quiz");
+  await wait(400);
+  await part("teach");
+  ok("going on to another part stops the recording and keeps it", !!(await p.$('[data-fx="teachkeep"]')));
   await p.click('[data-fx="teachagain"]');
   await p.click('[data-fx="teachstart"]');
   await wait(1300);

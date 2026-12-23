@@ -11250,11 +11250,17 @@ function loopFill() {
   d.querySelectorAll(".fxloop").forEach((x) => {
     x.innerHTML = x.dataset.loop === "teach" ? teachHtml(u) : ideaHtml(u, x.dataset.loop);
   });
+  if (!d.querySelector('[data-loop="teach"]')) teachStop(); // gone on to another part while recording: what was said is kept
   // what the unit is about, and its picture, wait until the child has said what they think, or skipped it
   const more = d.querySelector(".ideamore"),
     H = ideaOf(u.id);
   if (more) more.hidden = loopOn(u) && !H.first && !H.skip;
   initPads();
+}
+// the same, when the card has changed so much that the page would jump: the card's start comes back into view
+function loopShow() {
+  loopFill();
+  document.querySelector("#fxDlg .fxpart:has(.fxloop)")?.scrollIntoView({ block: "start" });
 }
 function ideaShown(u, w) {
   const x = ideaOf(u.id)[w],
@@ -11421,7 +11427,7 @@ Object.assign(FXACT, {
     delete ui.idea[u.id + w];
     ideaKeep(u, w, { t, pad, pic });
     smallWin();
-    loopFill();
+    loopShow();
   },
   ideaskip(b, { u }) {
     const w = b.dataset.w;
@@ -17371,7 +17377,7 @@ async function teachStart(u) {
     clearInterval(REC.tick);
     T.take = { blob: new Blob(bits, { type: r.mimeType.split(";")[0] }), secs: (Date.now() - REC.at) / 1000 };
     REC = null;
-    loopFill();
+    loopShow();
   };
   r.start(1000);
   REC.tick = setInterval(() => {
@@ -17380,7 +17386,7 @@ async function teachStart(u) {
     if (c) c.textContent = clockOf(s);
     if (s >= TEACHMAX) teachStop();
   }, 500);
-  loopFill();
+  loopShow();
 }
 // also when the unit is closed half-way: what was said is kept, and waits there to be listened to
 function teachStop() {
@@ -17416,7 +17422,7 @@ async function teachKeep(u) {
   taughtAdd(u, { id, type: blob.type, to: T.to || "none", secs: Math.round(secs) });
   celebrate();
   toast("Kept in the gallery");
-  loopFill();
+  loopShow();
   voicesSend();
 }
 
@@ -17704,7 +17710,7 @@ Object.assign(FXACT, {
   },
   teachagain(b, { u }) {
     teachSt(u).take = null;
-    loopFill();
+    loopShow();
   },
   teachskip(b, { u }) {
     loopDone(u, "teach");

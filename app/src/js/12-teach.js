@@ -103,7 +103,7 @@ async function teachStart(u) {
     clearInterval(REC.tick);
     T.take = { blob: new Blob(bits, { type: r.mimeType.split(";")[0] }), secs: (Date.now() - REC.at) / 1000 };
     REC = null;
-    loopFill();
+    loopShow();
   };
   r.start(1000);
   REC.tick = setInterval(() => {
@@ -112,7 +112,7 @@ async function teachStart(u) {
     if (c) c.textContent = clockOf(s);
     if (s >= TEACHMAX) teachStop();
   }, 500);
-  loopFill();
+  loopShow();
 }
 // also when the unit is closed half-way: what was said is kept, and waits there to be listened to
 function teachStop() {
@@ -148,7 +148,7 @@ async function teachKeep(u) {
   taughtAdd(u, { id, type: blob.type, to: T.to || "none", secs: Math.round(secs) });
   celebrate();
   toast("Kept in the gallery");
-  loopFill();
+  loopShow();
   voicesSend();
 }
 
@@ -436,7 +436,7 @@ Object.assign(FXACT, {
   },
   teachagain(b, { u }) {
     teachSt(u).take = null;
-    loopFill();
+    loopShow();
   },
   teachskip(b, { u }) {
     loopDone(u, "teach");

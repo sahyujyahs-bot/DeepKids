@@ -20,11 +20,17 @@ function loopFill() {
   d.querySelectorAll(".fxloop").forEach((x) => {
     x.innerHTML = x.dataset.loop === "teach" ? teachHtml(u) : ideaHtml(u, x.dataset.loop);
   });
+  if (!d.querySelector('[data-loop="teach"]')) teachStop(); // gone on to another part while recording: what was said is kept
   // what the unit is about, and its picture, wait until the child has said what they think, or skipped it
   const more = d.querySelector(".ideamore"),
     H = ideaOf(u.id);
   if (more) more.hidden = loopOn(u) && !H.first && !H.skip;
   initPads();
+}
+// the same, when the card has changed so much that the page would jump: the card's start comes back into view
+function loopShow() {
+  loopFill();
+  document.querySelector("#fxDlg .fxpart:has(.fxloop)")?.scrollIntoView({ block: "start" });
 }
 function ideaShown(u, w) {
   const x = ideaOf(u.id)[w],
@@ -191,7 +197,7 @@ Object.assign(FXACT, {
     delete ui.idea[u.id + w];
     ideaKeep(u, w, { t, pad, pic });
     smallWin();
-    loopFill();
+    loopShow();
   },
   ideaskip(b, { u }) {
     const w = b.dataset.w;
