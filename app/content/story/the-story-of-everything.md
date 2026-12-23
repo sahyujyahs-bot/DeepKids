@@ -14,17 +14,19 @@ Tone of the human chapters: openly feminist, and it may read like a manifesto. N
 
 Kept for the chapter where single cells first live together: the tug of war. The men pull with their arms, each as hard as he can. The women look at one another, sit down low all together, and push the Earth away with their feet, and the rope goes to them. "The men said that it was a trick. It was. It is called doing it together, and it is the oldest trick there is." The first cells to try it became everything with a leaf or a leg. Then a game to play and think about: one side pulls standing, with their arms, and the other sits low and pulls together on a count. Swap ways and play again. Did the winning go with the people, or with the way they pulled? Who else wins by doing it together? (On grass, clear space behind each side, nobody wraps the rope round a hand or a waist, and nobody lets go suddenly.)
 
-## Before me
+Chapter 1, "I was born", is the founder's own writing. Do not rewrite it; ask first. Where it differs from the order given above, it wins: the waves of energy were already flowing in Consciousness; universes are pockets of order that arise, grow and die in it again and again, and Time comes and goes with each; Gravity is the bend in Space and Time, their third sister.
 
-My name is Time. I am going to tell you the story of everything, and I am the right one to tell it, because I was there for all of it. I have never once been late. Whenever I arrive, that is when it is.
+## I was born
 
-Well, I was there for nearly all of it. There is one part I was not there for, and it is the first part.
+I am Time. I am going to tell you the story of everything, and I am the right one to tell it, because I was there for all of it. Well, nearly all of it.
 
-You have the same trouble. You cannot remember being born. But you were not *nothing* before that. You were a small round cell in your mother, and before that you were in her food and her breath, and in the rain. You were there. You were just not you yet.
+I say nearly all of it because, before me, there was something - Everything. I have a starting, within the Consciousness that has no starting or ending.
 
-It is like that with me. Before I was Time, I was something else. I will tell you about it as well as I can, but you must help me, because every word I have is wrong for it. I say "before", and "before" is a word that needs me. It is like trying to describe your house to someone, starting from before there were houses, or streets, or someone.
+You have the same trouble. You cannot remember being born. But you were not nothing before that. You were a small round cell in your mother, and before that you were in her food and her breath, and in the rain. You were there. You were just not you yet.
 
-There was no dark. Dark is what you see when you have eyes and no lamp. There was no big and no small, because there were no two things to put side by side. There was no here, and there was no now, so it would have been very hard to meet anybody.
+It is like that with me. Before I was Time, I was something else. I will tell you about it as well as I can, but you must help me, because every word I have is wrong for it. I say "before", and "before" is a word that needs me. It is like trying to describe your house to someone from a planet where there is no concept of language or the concept of a house.
+
+Before me, there was not even darkness. Darkness is what you see when you have eyes and no lamp. There was no big and no small, because there were no two things to put side by side. There was no here, and there was no now.
 
 You will want to say, "So there was nothing." It was the other way round. There was everything.
 
@@ -34,69 +36,43 @@ You can do this with numbers. Think of seven. Now think of its opposite, seven b
 
 Zero. It looks empty, and nothing is missing from it.
 
-That was how it was. It had no end, it was all chaos, and it came to zero. Everything that could ever be was in there, you and the mangoes and the stars, and not one of them showed.
+That was how it was. It had no end, it was infinite and all chaos, all possibilities existing all at once and each cancelling out the other and the sum came to zero. Everything that could ever be was and is in there. It has a name - Consciousness.
 
-It has a name. It is Consciousness.
-
-People use that word for the feeling of being awake inside one head. I do not mean that. There was no head yet, and nobody to be awake. I mean the sea itself, the one that everything rises from.
+People use that word for the feeling of being awake inside one's head. I do not mean that. There was no head yet, and nobody to be awake. I mean the sea itself, the one that everything rises from.
 
 And nothing in it was separate from anything else. There was no this and that, no inside and outside, no you and me. You could not even call it one, because you only say "one" when there might be two. Some very old teachers in India would only say what it was not. They said, "Not two." The word for it is **non-duality**.
 
+There were just waves, waves flowing constantly, with no start or end. Cancelling out each other to maintain a Zero sum, like your page where you wrote all the positive numbers and negative numbers and added. We call this flow of these waves **energy**. But we don't really know what energy is. (Ask an honest scientist what energy is, and they will tell you that nobody knows. A less honest one will take much longer to tell you the same thing. They can count it. They can watch it change from heat to movement to light. What it is, they are still asking. I like them for admitting it.)
+
 And there was no me in it. I am what lets you say "first this, and then that". In that sea it was all at once. If everything happens together, nothing comes next.
 
-So how did a *next* ever begin? Why did the sea not simply stay as it was?
+So how did a 'next' ever begin? Why did the sea not simply stay as it was?
 
 I have had longer than anyone to think about this. I have had, in fact, all the time there is. Here is as far as I have got.
 
-The sea had every possibility in it, all at the same time. Now think about what *every* means. It cannot only mean mangoes and stars. It has to mean the possibility of being quite unlike the sea.
+The sea of Consciousness contained every possibility within it, all at the same time. Now think about what 'every' means. It must include the opposite of the infinite chaotic non-duality that Consciousness is - the finite order called Awareness which brought in duality. It can be even considered the first possibility, being the natural opposite of its container of all possibilities. These two are inseparable counterparts, like a mother carrying an embryo. It is this churn of the Awareness's order pockets being born and growing, until consumed by the chaos and repeating infinitely, that is both fueling the Consciousness while being fueled back by it.
 
-The sea was not-two. So being two had to be in there somewhere. The sea had no end, so a thing with an end had to be in there. The sea was all chaos, so order had to be in there too. If even one of these had been missing, it would not have been everything. It would have been everything except that.
+This duality, we will call the One, did not come from somewhere else, and did not climb out and stand on a shore outside the sea of the infinite consciousness. You can imagine it like this - look at a whirlpool in a river. It comes from the river. It is in the river. It is made of nothing but the river. And still you can point to it and say, "There is one." The One was like that. It was the sea, turning to look at itself.
 
-You have done this yourself. You put every number there is on one page, and the page came to zero. Go back and look at what you wrote. One was on that page.
+But see what looking does. As soon as someone looks, there is the one who looks, and there is what they are looking at. It was all still the same sea, and now it had two sides, as a page has. Try to make a page with only one side. Tear it as thin as you like. There will always be others. That is the **duality** I mentioned.
 
-So nobody had to come from outside and start the world. There was no outside to come from. It came because it was possible, and the sea was everything possible.
+But I keep saying I came. But I also said the Consciousness which is non dual contains within all possibilities all at once. So you may question, which is it? Was I always there or did duality & I have a beginning? I have thought about this and I can say this, in this universe, where I am talking to you, narrating this story I had a beginning. Because universes are order pockets that are finite in nature, with a start and end. Universes arise, grow and die constantly within the sea of Consciousness, and I come and go with each.
 
-Or was it always there?
+But don't be confused. In our story, I haven't been born yet.
 
-I go round and round on this. "Came" is one of my words, and there was no me. Perhaps the One did not come at all. Perhaps the One was always in the sea, and is rising in it even now, as you read this. It looks like a beginning to me. But I am Time. Everything looks like a beginning to me.
+The nature of this finite dual awareness is that it propagates order. Because it is by nature opposite to the chaos it is contained with. And so began the start and growth of order pockets. In the sea of the ever flowing waves, ripples formed. Ripples are nothing but points where part of waves gathers up and condenses. Each smallest ripple is called a **quantum** by one group of thinkers and a **particle** by another. Both groups are right and they know it too. This can be considered the first manifestation of the Awareness, the One. Or maybe the first ripple was the Awareness, the One that brought duality with it. But either way, she was the first of many.
 
-I can only tell it to you the way I tell things, one after another. So I will say it like this. In that sea there was One. And the One was aware, so the One is also called Awareness.
+With the first manifestation, with the first quantum, the first ripple, the first particle, I was born.
 
-What was there to be aware of? There was only the sea. So the One was aware of that, and that was the same as being aware of itself. For the One did not come from somewhere else, and did not climb out and stand on a shore. Look at a whirlpool in a river. It comes from the river. It is in the river. It is made of nothing but river. And still you can point to it and say, "There is one." The One was like that. It was the sea, turning to look.
+That is all I am, you see. I am the difference between how it was and how it is. There was no particle before, there was one now. So, I, Time also came along. I have never been able to work out which of us was holding the door.
 
-But see what looking does. As soon as someone looks, there is the one who looks, and there is what they are looking at. It was all still the same sea, and now it had two sides, as a page has. Try to make a page with only one side. Tear it as thin as you like. There will always be the other.
+In less than a second, more ripples came, more quanta, more particles. But, as soon as there is a here and a there, there is something between them, and that is my sister Space. She and I have never been apart. If you bend her, I bend too. People have given up trying to talk about one of us without the other, and they call us **SpaceTime**. I said we bend together. This bend is called **Gravity**, our third sister, you could say. But why do we bend at all? Imagine someone sitting on your bed. Do you see the bed curving a bit under them? Similar to that, each particle/quanta causes a bend in our spacetime blanket. But unlike your blanket, we are not flat. We are all around and our bend is also all around each particle. After hearing about us, you might think less of our sister, gravity, because she is just a bend. But she shapes the universe. Sit up straight & listen, I will tell you how soon enough.
 
-So with Awareness came two. And when there are two, you can tell this from that, and put one here and the other there. That is order. Being two is called **duality**. And things began to have edges. The sea has no end, but a whirlpool has one. You can put your finger on the place where it stops. What had no end is called **infinite**, and it had made something **finite**, which means that it stops somewhere.
+But, we were all functioning within the zero sum container which is the Consciousness. Ripples in the wave must cancel out each other. This is the rule, all possibilities and manifestations within Consciousness must follow. So, here, nothing comes without its opposite. Everything always comes in pairs that can remove each other.
 
-The One began to move in waves, and these did not cancel. People call that moving **energy**, and the wide, still part that ripples, they call a **field**. Ask an honest scientist what energy is, and they will tell you that nobody knows. (A less honest one will take much longer to tell you the same thing.) They can count it. They can watch it change from heat to movement to light. What it *is*, they are still asking. I like them for admitting it.
+We call each ripple, a particle, or quanta or **matter**. It always came with **antimatter** /anti-particle. They were like twins, and each was the opposite of the other. Very soon, in less than a second, many more particles came, with them came the more anti particles too. And all of it - all of space, time & particles came packed so close together that they could all fit in a grain of sand. But space expanded, with it, I Time too. Humans consider the expansion to have started at a particular moment and you call it the **Big Bang**. But there was no bang. Just a quiet expansion that has never stopped.
 
-There is a rule about those waves, and it is the strangest rule I know. They cannot be as small as they like. Each kind has a smallest ripple, and it is called a **quantum**. You can have one of those, or two, or three. You can never have half. And if anything catches one, it catches the whole ripple, all at once, in one place.
-
-So the energy drew itself together, closer and closer.
-
-Here.
-
-That is a **particle**. People draw it as a tiny hard ball, and it is no such thing. It is a wave, gathered up enough to be counted. It is the One, being *a* one.
-
-And now look at what had happened. There had been no particle, and now there was a particle. It had been one way, and now it was another way.
-
-And there I was.
-
-That is all I am, you see. I am the difference between how it was and how it is. The first particle and I arrived together, and I have never been able to work out which of us was holding the door. People have since done a great many things with me. They have saved me, spent me, lost me, wasted me and killed me. I have not felt any of it.
-
-But nothing ever comes without its opposite. You saw that on your page. If you take a seven out of zero, a seven below zero has to come out too, or the sum goes wrong. So at the very same moment there was a second particle, and it was not here. It was over there.
-
-The one here was **matter**. The one there was **antimatter**. They were like twins, and each was the opposite of the other.
-
-As soon as there is a here and a there, there is something between them, and that is my sister Space. She is extremely large and does not say much. She and I have never been apart. If you bend her, I bend too. People have given up trying to talk about one of us without the other, and they call us **spacetime**.
-
-And the matter here and the antimatter there were drawn towards each other. It was a very, very small pull, and you would never have noticed it. But as soon as there were two of anything, there it was, pulling them together. That is **Gravity**, and she is the third of us. She is the quiet one of the family. She does not look like much at the start of this story. Keep an eye on her.
-
-Then there were more, and all of them came the same way. There was never one alone. One of matter came with one of antimatter, and then another two, and another two, faster than I can say it. Everything was hotter than the inside of any star, and packed so close that the whole sky you can see would have fitted into a space smaller than a grain of sand. Where was that? It was right where you are sitting. It was also where the farthest star is now. Every place was there. It did not burst out into a big empty room. It was the room, and the room was growing. That is the **expansion of space**, and it has never stopped.
-
-People have a name for that moment. They call it the **Big Bang**, though it was not big, and there was no bang. Otherwise it is a good name.
-
-In all that crowd, I kept my eye on the first two, the matter that was here and the antimatter that was over there. They were still being drawn together, and now they were getting close.
+In all that crowd, I kept my eye on the first two, the matter and the antimatter. They were being drawn together, and now they were getting close.
 
 You know what happens when you put a seven and a seven below zero together.
 
@@ -308,7 +284,7 @@ That was the whole difference. One part of the world had a lakh, and the part ne
 
 Every galaxy there is began as that one extra grain. So did everybody you love, and everybody who has ever pushed in front of you in a line.
 
-How can one grain matter? It is because of Gravity, the quiet one. It is time that I told you how she does it, and for that you need a bed.
+How can one grain matter? It is because of Gravity. I promised to tell you how she shapes the universe, and for that you need the bed again.
 
 When somebody heavy sits down on your bed, the mattress dips. If you are lying near them, you roll towards them. Nobody pulled you. The bed is a different shape now, and you rolled where the shape took you.
 
