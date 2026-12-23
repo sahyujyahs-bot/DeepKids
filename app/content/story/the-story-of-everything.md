@@ -12,6 +12,8 @@ Lies told to boys are pulled out by the root wherever they come up: that girls c
 
 Tone of the human chapters: openly feminist, and it may read like a manifesto. No diplomacy, no softening for how people will react, no letting anyone off. Accepted knowledge is questioned too, because much of it was made by men about women.
 
+Kept for the chapter where single cells first live together: the tug of war. The men pull with their arms, each as hard as he can. The women look at one another, sit down low all together, and push the Earth away with their feet, and the rope goes to them. "The men said that it was a trick. It was. It is called doing it together, and it is the oldest trick there is." The first cells to try it became everything with a leaf or a leg. Then a game to play and think about: one side pulls standing, with their arms, and the other sits low and pulls together on a count. Swap ways and play again. Did the winning go with the people, or with the way they pulled? Who else wins by doing it together? (On grass, clear space behind each side, nobody wraps the rope round a hand or a waist, and nobody lets go suddenly.)
+
 ## Before me
 
 My name is Time. I am going to tell you the story of everything, and I am the right one to tell it, because I was there for all of it. I have never once been late. Whenever I arrive, that is when it is.
