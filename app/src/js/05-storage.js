@@ -102,7 +102,8 @@ async function openAccount(acct, name) {
   S = { ...fresh(), ...(local || {}) };
   ob = null;
   if (S.setup || !DBR) render();
-  if (DBR) {
+  // without internet the family opens from this device, and joins its account when the connection is back (backOnline)
+  if (DBR && (navigator.onLine || !S.setup)) {
     ui.acctLoading = !S.setup; // until the saved family arrives, don't show set-up
     try {
       store = DBR.doc("data/users/" + UIDR + "/acct_" + acct);
