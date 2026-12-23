@@ -360,7 +360,7 @@ The middle was squeezed until it could not be squeezed any more, and there it st
 
 People blame me for endings. They say that Time takes everything. So I have thought about that star for a long while. It was gone, and there would never be that one again. I do not go back, not even for a star. But if it had kept what it made, there would have been nothing but stars, for ever. There would have been nobody to look up at them.
 
-Sometimes the squeezed middle of the star is left behind. It is smaller than a city and heavier than the Sun. That is a **neutron star**. Sometimes two of these circled each other for crores of years, closer and closer, and then they met. They hit so hard that Space shook, and I shook with her. Those shakings are **gravitational waves**. In a crash like that, **gold** is made. If there is a gold ring or a nose pin in your house, some of it probably comes from there.
+Sometimes the squeezed middle of the star is left behind. It is smaller than a city and heavier than the Sun. That is a **neutron star**. Sometimes two of these circled each other for crores of years, closer and closer, and then they met. They hit so hard that Space shook, and I shook with her. The shaking spread out through Space in every direction, like ripples from a stone dropped in a pond. Ripples like that are called **gravitational waves**. In a crash like that, **gold** is made. If there is a gold ring or a nose pin in your house, some of it probably comes from there.
 
 Then the dust from all of this drifted, and mixed with more hydrogen, and it rolled together again. There were new stars. They lived, and they gave everything away too. This happened over and over, for more than 800 crore years. Each time there was a little more to build with.
 
@@ -379,7 +379,7 @@ I almost did not notice them. But one of those crumbs was going to be wet.
 - Stars make the elements. Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle showed how in 1957. Margaret Burbidge was the first name on the paper. The Nobel Prize for this work went to Fowler.
 - Stars are mostly hydrogen and helium. Cecilia Payne found this in 1925, using Meghnad Saha's sum. She was told that it must be wrong, and it was right.
 - When the middle of a dying star is too heavy, nothing can hold it up. Subrahmanyan Chandrasekhar worked this out in 1930, when he was 19, on a ship from India to England.
-- On 17 August 2017, people caught the shaking of space from two dead stars that had crashed, and saw the light of heavy elements being made.
+- On 17 August 2017, people caught the ripples in space from two dead stars that had crashed, and saw the light of heavy elements being made.
 
 ### What nobody knows yet
 - What dark matter is. A few scientists think there is none, and that our rule for gravity needs changing.
