@@ -68,8 +68,13 @@ function iamSay(el, text) {
   el._iamT = setTimeout(() => el.classList.remove("iamtalk"), Math.min(7000, 1200 + text.length * 25));
 }
 // the family can drag him anywhere on the screen; where he sits is kept (as a share of the screen) in S.iamAt
+// beside a lesson on a laptop he has a place of his own, at the foot of his column
+const iamBeside = () =>
+  fxHasSide() && !!document.querySelector("#fxDlg[open] .fxside") && !document.getElementById("fxTutor")?.open;
 function iamPlace(b) {
   const p = S.iamAt;
+  b.classList.toggle("beside", iamBeside());
+  if (iamBeside()) return b.removeAttribute("style");
   if (!p) return;
   b.style.left = Math.min(Math.max(0, p.x * innerWidth), innerWidth - b.offsetWidth) + "px";
   b.style.top = Math.min(Math.max(0, p.y * innerHeight), innerHeight - b.offsetHeight) + "px";
@@ -78,6 +83,7 @@ function iamPlace(b) {
 function iamDrag(b) {
   let st = null;
   b.addEventListener("pointerdown", (e) => {
+    if (iamBeside()) return;
     const r = b.getBoundingClientRect();
     st = { x: e.clientX, y: e.clientY, dx: e.clientX - r.left, dy: e.clientY - r.top, moved: false };
     b.setPointerCapture(e.pointerId);
@@ -167,6 +173,7 @@ function iamFollow() {
   if (!b) return;
   const top = [...document.querySelectorAll("dialog[open]")].filter((d) => d.id !== "fxChat").pop() || document.body;
   if (b.parentElement !== top) top.appendChild(b);
+  iamPlace(b);
 }
 // what the family asked IAm is kept for them under their account: they can read it here and delete it all
 function iamLogCard() {

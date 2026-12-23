@@ -310,6 +310,8 @@ function streak() {
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
 const FSVARS = ":root{--fs-small:12px;--fs-body:15px;--fs-head:20px;--fs-title:26px}";
 // A page's own tabs, few and short enough to fit on a phone. `attrs(v)` gives the data-act attributes that open tab v.
+// room for two things side by side: a list, and what is chosen in it (a tablet on its side, a laptop)
+const TWOMQ = matchMedia("(min-width: 1000px)");
 const pageTabs = (L, cur, attrs) =>
   `<div class="seg segmain">${L.map(([v, n]) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${n}</button>`).join("")}</div>`;
 // a choice as a round chip that opens the phone's own list. L is [value, name]; choosing one runs ACT[act] as if a button

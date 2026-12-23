@@ -58,21 +58,20 @@ const seg = (k) => {
   const L = SEGS[k];
   return L.some((x) => x[0] === ui.seg[k]) ? ui.seg[k] : L[0][0];
 };
-function segBar(k) {
-  const cur = seg(k),
-    attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
-  // Plan's tabs hold more than one section each; School is a page of its own, opened from Progress
-  if (k === "week")
-    return pageTabs(
-      PLANTABS.map(([n, vs]) => [vs[0], n]),
-      PLANTABS.find((g) => g[1].includes(cur))[1][0],
-      attrs,
-    );
-  return pageTabs(
-    SEGS[k].filter((x) => x[0] !== "school"),
-    cur === "school" ? "overview" : cur,
-    attrs,
-  );
+// the tabs of a page, [value, name], and the chosen one. Plan's hold more than one section each; School is a page of its own,
+// opened from Progress. On a laptop the same tabs stand in the side menu (navSubs)
+const segTabs = (k) =>
+  k === "week"
+    ? [PLANTABS.map(([n, vs]) => [vs[0], n]), PLANTABS.find((g) => g[1].includes(seg(k)))[1][0]]
+    : [SEGS[k].filter((x) => x[0] !== "school"), seg(k) === "school" ? "overview" : seg(k)];
+const segAttrs = (k) => (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
+const segBar = (k) => pageTabs(...segTabs(k), segAttrs(k));
+function navSubs(k) {
+  if (k !== tab || isPage() || !["week", "journey"].includes(k)) return "";
+  const [L, cur] = segTabs(k);
+  return L.map(
+    ([v, n]) => `<button class="navsub" aria-pressed="${cur === v}" ${segAttrs(k)(v)}><span>${n}</span></button>`,
+  ).join("");
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
@@ -474,7 +473,7 @@ function renderMain() {
   sessionStorage.setItem("dk-tab", tab);
   nav.innerHTML = NAV.map(
     ([k, n]) =>
-      `<button data-tab="${k}" ${tab === k && !isPage() ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,
+      `<button data-tab="${k}" ${tab === k && !isPage() ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>${navSubs(k)}`,
   ).join("");
   const sx = [...m.querySelectorAll(".hs")].map((x) => x.scrollLeft);
   const banner =

@@ -67,7 +67,7 @@ function todayHero(parts) {
   return `<section class="thero ${sky}"><img src="${greetPic(sky)}" alt="">${seasonDrift()}<div class="therotxt"><h1>${greetWord()}${pname() ? ", " + esc(pname()) : ""}</h1><p>${bits.map((b) => `<span>${b}</span>`).join("")}</p></div></section>`;
 }
 function calHead(d) {
-  return calHead0(d) + cancelNote(d);
+  return (TWOMQ.matches ? weekStrip(d) : calHead0(d)) + cancelNote(d);
 }
 function calHead0(d) {
   const lab =
@@ -103,7 +103,7 @@ function otherDay(d) {
     past = d < today,
     dn = items.filter((i) => i.done).length;
   return `<section class="sec cal">${calHead(d)}<p class="xs muted">${past ? `${dn} of ${items.length} done that day` : `${items.length} thing${items.length === 1 ? "" : "s"} planned`}</p>
-   ${items.length ? `<div class="tt compact">${items.map((i) => tRow(i, d, null)).join("")}</div>` : past ? `<p class="note">Nothing was recorded that day.</p>` : noLessonNote(d)}
+   ${items.length ? `${daySplit(items, d, null)}` : past ? `<p class="note">Nothing was recorded that day.</p>` : noLessonNote(d)}
    ${past ? "" : `<button class="btn soft sm" data-act="quickday" data-d="${d}" style="margin-top:12px">+ Add a plan for this day</button>`}</section>`;
 }
 // under the item that is up next (or now): its main button, and a way to say it was already done, later or skipped
@@ -294,12 +294,74 @@ function kindClass(it) {
   return DAYKIND.has(it.kind) ? "k-" + it.kind : "r-" + it.who;
 }
 const DAYKIND = new Set(["prep", "warm", "refresh", "finish", "project", "exps", "paper", "todo", "mynote"]);
-function tRow(it, date, focus) {
+/* Today with room to spare: the day stays as a list, and the thing chosen in it (else what is up next) opens beside it */
+function daySplit(items, date, focus) {
+  const now = items.find((i) => i.id === ui.tsel) || focus || items.find((i) => !i.done) || items[0],
+    drag = date === today ? " daydrag" : "";
+  if (!TWOMQ.matches) return `<div class="tt compact${drag}">${items.map((i) => tRow(i, date, focus)).join("")}</div>`;
+  return `<div class="daysplit"><div class="tt compact${drag}">${items.map((i) => tRow(i, date, focus, now)).join("")}</div>${dayPane(now, date, now === focus)}</div>`;
+}
+// what is left of a lesson's path that fits today: [title, minutes, colour]
+function dayParts(it) {
+  if (it.u.board !== "unit")
+    return stepState(it)
+      .filter((x) => !x.ok)
+      .map((x) => [x.title, x.mins, "var(--c)"]);
+  const u = { id: it.u.c.unit },
+    P = (DATA.units[u.id]?.parts || []).map(([id, title, kind, mins]) => ({ id, title, kind, mins }));
+  return fxTodayParts(
+    u,
+    fxTabOrder(u, P, "main").map((i) => P[i]),
+  ).map((s) => [s.title, s.mins, fxKC(s.kind)[2]]);
+}
+function dayPane(it, date, isFocus) {
+  const live = date === today && !it.done,
+    a = `data-id="${it.id}" data-date="${date}"`,
+    les = it.kind === "lesson",
+    parts = les && !it.done ? dayParts(it) : [],
+    gist = les && it.u.board === "unit" ? DATA.units[it.u.c.unit]?.summary?.text : "",
+    why = les && !it.done ? whyNext(it.u) : "",
+    tags = les
+      ? [
+          SUBJ[it.s],
+          it.n && lessonPos(it.u, it.n, it.tot),
+          foundation(it.u) && `Foundation · Class ${foundation(it.u)}`,
+        ]
+      : [it.kind !== "event" && ROLE[it.who]];
+  return `<section class="daypane ${les ? subjClass(it.s) : kindClass(it)}" aria-live="polite">${les ? coverPic(it.u) : dayPic(it)}<div class="ltags">${[
+    ...tags,
+    mins(it.dur / 60),
+    it.anytime ? "Any time" : it.done ? "Done" : clock(it.at),
+  ]
+    .filter(Boolean)
+    .map((x) => `<span class="stag soft">${esc(x)}</span>`)
+    .join(
+      "",
+    )}</div><h2>${esc(les ? chT(it.u) : it.title)}</h2>${gist ? `<p>${esc(gist)}</p>` : ""}${why ? `<p class="sm muted">Why this one: ${esc(why)}</p>` : ""}${live ? upNextActions(it, a, isFocus) : les && date !== today ? `<button class="btn soft sm self-start" data-act="chapter" data-k="${esc(it.u.k)}">Look inside</button>` : ""}${parts.length ? `<div class="dparts"><h3>${date === today ? "In today's part" : "What it holds"}</h3><ol>${parts.map(([t, m, c]) => `<li style="--kc:${c}"><span>${esc(t)}</span><em>${m} min</em></li>`).join("")}</ol></div>` : ""}<div class="tdet">${itemDetail(it, date, live)}</div></section>`;
+}
+// the week across the top of a wide Today: a tap goes to that day
+function weekStrip(d) {
+  const mon = addDays(d, -((parse(d).getDay() + 6) % 7));
+  return `<div class="calhead wkstrip"><button class="iconbtn sm" data-act="tday" data-d="-7" aria-label="The week before">${icon("back")}</button>${[
+    ...Array(7),
+  ]
+    .map((_, i) => {
+      const x = addDays(mon, i),
+        L = dayPlan(x).filter((t) => t.kind === "lesson"),
+        go = Math.round((parse(x) - parse(d)) / 864e5);
+      return `<button class="plain wkd${x === today ? " today" : ""}" aria-pressed="${x === d}" data-act="tday" data-d="${go}" ${x === d ? "disabled" : ""}><small>${parse(x).toLocaleDateString("en-IN", { weekday: "short" })}</small><b>${parse(x).getDate()}</b><span class="beads">${L.map((t) => `<i class="${subjClass(t.s)}${t.done ? " ok" : ""}"></i>`).join("")}</span></button>`;
+    })
+    .join(
+      "",
+    )}<button class="iconbtn sm" data-act="tday" data-d="7" aria-label="The week after">${icon("next")}</button>${d === today ? `<button class="link xs" data-act="quick">+ Add</button>` : `<button class="link xs" data-act="tday" data-d="0">Back to today</button>`}</div>`;
+}
+// `pane` is the thing open beside the list on a wide screen; the row itself then never unfolds
+function tRow(it, date, focus, pane) {
   const col = it.kind === "lesson" ? subjClass(it.s) : kindClass(it),
     [hh, ap] = it.anytime ? ["Any", "time"] : it.done && it.doneNoTime ? ["Done", ""] : clock(it.at).split(" ");
   if (it.kind === "brk" || it.kind === "rest")
     return `<div class="tr brk ${it.kind === "rest" ? "rest " + col : ""}"><span class="t num">${hh}<small>${ap}</small></span><span class="brkline">${esc(it.title)} · ${mins(it.dur / 60)}</span></div>`;
-  const open = !!ui.open[it.id],
+  const open = !pane && !!ui.open[it.id],
     missed = isMissed(it, date) && it !== focus,
     a = `data-id="${it.id}" data-date="${date}"`;
   const late = isMissed(it, date),
@@ -322,8 +384,8 @@ function tRow(it, date, focus) {
       ? `<div class="lmid" role="button" tabindex="0" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">${lessonPos(it.u, it.n, it.tot)}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Class ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${why ? `<p class="xs muted">${esc(why)}</p>` : ""}${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
       : "";
   const upNext =
-    (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
-  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => {
+    !pane && (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
+  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""} ${it === pane ? "sel" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => {
     const ck = `<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done. Tap to mark not done" : "Mark done"}: ${esc(it.title)}" title="${it.done ? "Done. Tap to mark not done" : "Mark done"}">${icon("check")}</button>`;
     return it.kind === "lesson" && it.u?.k
       ? `<span class="tcend">${likeBtn(it.u.k, chT(it.u), "inkheart")}${ck}</span>`
@@ -736,7 +798,7 @@ function viewToday() {
   h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}`;
   if (lessonsDone || !real.length)
     h += `<section class="donecard">${blob("var(--sun)", 4, "happy", "mascot bob")}<h2>${lessons.length ? "Lessons done! Keep going?" : "Want to start something?"}</h2>${offerList()}</section>`;
-  if (real.length) h += `<div class="tt compact daydrag">${real.map((i) => tRow(i, today, f)).join("")}</div>`;
+  if (real.length) h += daySplit(real, today, f);
   h += `</section>${real.some((i) => !i.done) ? "" : fxTodayTop(!window.FXANIMED)}`; // "Continue learning" only comes once everything planned is done
   window.FXANIMED = 1;
   h += intToday();
@@ -806,6 +868,11 @@ Object.assign(ACT, {
   topen(b, e, a, k) {
     const id = b.dataset.id,
       cur = !!ui.open[id];
+    if (b.closest(".daysplit")) {
+      ui.tsel = id;
+      sfx("tap");
+      return render();
+    }
     ui.open[id] = !cur;
     sfx(cur ? "tap" : "flip");
     render();
@@ -847,6 +914,7 @@ Object.assign(ACT, {
     const d = b.dataset.d,
       top = document.querySelector(".calhead")?.getBoundingClientRect().top;
     ui.tday = d === "0" ? null : addDays(ui.tday || today, +d);
+    ui.tsel = null;
     if (ui.tday === today) ui.tday = null;
     sfx("tap");
     render();

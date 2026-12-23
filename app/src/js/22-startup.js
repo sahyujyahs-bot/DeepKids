@@ -92,6 +92,8 @@ document.addEventListener(
 );
 document.addEventListener("input", motionInput);
 document.addEventListener("input", jnyType);
+document.addEventListener("input", fxNoteSave);
+document.addEventListener("pointerdown", weekDrag);
 document.addEventListener("change", jnyType);
 document.addEventListener("input", (e) => {
   if (e.target.id === "dumpText") {
@@ -499,6 +501,8 @@ document.getElementById("snd").onclick = () => {
   render();
 };
 document.getElementById("remBtn").onclick = openReminders;
+TWOMQ.addEventListener("change", render);
+PEEKMQ.addEventListener("change", render);
 WIDEMQ.addEventListener("change", () => ui.sheet?.mode === "profile" && renderSheet()); // the Profile is a menu with a page beside it on a wide screen
 document.getElementById("me").onclick = () => {
   sfx("tap");
@@ -506,6 +510,7 @@ document.getElementById("me").onclick = () => {
   openSheet({ mode: "profile" });
 };
 document.getElementById("main").addEventListener("click", onAct);
+document.getElementById("nav").addEventListener("click", onAct); // the open page's own sections, on a laptop
 document.getElementById("sheetBody").addEventListener("click", onAct);
 document.getElementById("sheetExtra").addEventListener("click", onAct); // the heart and the read-aloud button in a sheet's header
 document.addEventListener("input", (e) => {
@@ -627,6 +632,7 @@ document.addEventListener(
     const b = e.target.closest?.("[data-act=fxopen]");
     if (b) {
       e.stopPropagation();
+      if (PEEKMQ.matches && b.matches(".libbody .fxopenbtn")) return ACT.peek(b);
       fxOpen(b.dataset.u, b.dataset.go === "continue", "", b.dataset.part);
     }
   },

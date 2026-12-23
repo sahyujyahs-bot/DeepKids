@@ -1543,7 +1543,60 @@ function monthView() {
   }
   return `<div class="pager"><button class="iconbtn" data-act="pmon" data-d="-1" aria-label="Previous month">${icon("back")}</button><h3 class="heading">${b.toLocaleDateString(undefined, { month: "long", year: "numeric" })}</h3><button class="iconbtn" data-act="pmon" data-d="1" aria-label="Next month">${icon("next")}</button></div><div class="mhead">${["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((x) => `<span>${x}</span>`).join("")}</div><div class="month">${rows}</div>${calLegend()}<p class="xs muted center">Tap a day to see it.</p>`;
 }
-// The week as a list, one day under the other, each lesson with its part
+/* On a wide screen a lesson is moved by its handle from one day of the week to another. Lessons keep to their subject's days, so
+   it takes the turn of the lesson that is there */
+function weekDrag(e) {
+  const h = e.target.closest(".wkboard .dh");
+  if (!h) return;
+  e.preventDefault();
+  const card = h.closest(".wcard"),
+    from = card.closest(".wday"),
+    dayAt = (v) => document.elementFromPoint(v.clientX, v.clientY)?.closest(".wday"),
+    move = (v) => {
+      card.style.translate = `${v.clientX - e.clientX}px ${v.clientY - e.clientY}px`;
+      document.querySelectorAll(".wday.over").forEach((d) => d.classList.remove("over"));
+      dayAt(v)?.classList.add("over");
+    },
+    end = (v) => {
+      document.removeEventListener("pointermove", move);
+      ["pointerup", "pointercancel"].forEach((n) => document.removeEventListener(n, end));
+      const to = v.type === "pointerup" && dayAt(v);
+      card.classList.remove("drag");
+      card.style.translate = "";
+      document.querySelectorAll(".wday.over").forEach((d) => d.classList.remove("over"));
+      if (to && to !== from) weekDrop(card.dataset.k, from.dataset.d, to.dataset.d);
+    };
+  card.classList.add("drag");
+  document.addEventListener("pointermove", move);
+  ["pointerup", "pointercancel"].forEach((n) => document.addEventListener(n, end));
+}
+function weekDrop(k, from, to) {
+  const u = unitByK(k),
+    s = u.subj,
+    day = DAYFULL[parse(to).getDay()],
+    there = to >= today && (sessMap()[to] || []).find((x) => x.s === s && !x.done && x.k !== k);
+  if (!there) {
+    sfx("no");
+    return toast(to < today ? "That day has passed" : `No other ${SUBJ[s]} lesson on ${day} to change places with`);
+  }
+  const L = lessonOrder(s)
+      .map((x) => x.k)
+      .filter((x) => x !== k),
+    at = L.indexOf(there.k) + (to > from || there.n > 1 ? 1 : 0); // a lesson already on its way is finished first
+  L.splice(at, 0, k);
+  sfx("flip");
+  setOrder(
+    "les",
+    s,
+    L.slice(0, at + 1).map((x) => "les:" + x),
+  );
+  const first = Object.entries(sessMap())
+    .filter(([, X]) => X.some((x) => x.k === k && !x.done))
+    .map(([d]) => d)
+    .sort()[0];
+  toast(`${chT(u)} starts on ${fmt(first || to)}${first > to ? `, after ${there.t}` : ""}`, 3500);
+}
+// The week: a list, one day under the other, each lesson with its part; on a wide screen a board, the days side by side
 function weekView() {
   const by = sessMap(),
     m = parse(monday());
@@ -1553,13 +1606,19 @@ function weekView() {
     d.setDate(m.getDate() + i);
     return iso(d);
   });
-  return `<div class="pager"><button class="iconbtn" data-act="wk2" data-d="-1" aria-label="Previous week">${icon("back")}</button><h3 class="heading">${ui.week ? "Week of " + fmt(days[0]) : "This week"}</h3><button class="iconbtn" data-act="wk2" data-d="1" aria-label="Next week">${icon("next")}</button></div><div class="weeklist">${days
+  const board = TWOMQ.matches,
+    part = (x) => `${SUBJ[x.s]}${x.n ? ` · part ${x.n} of ${x.tot}` : ""}`,
+    row = (x) =>
+      board && x.k
+        ? `<div class="wcard ${subjClass(x.s)}" data-k="${esc(x.k)}"><img src="${esc(lessonPic(unitByK(x.k)))}" alt="" loading="lazy"><span class="dh" aria-label="Drag to another day">⠿</span><button class="plain" data-act="chapter" data-k="${esc(x.k)}"><b>${esc(x.t)}</b><span class="xs muted">${part(x)}</span></button></div>`
+        : `<button class="plain wrow ${subjClass(x.s)} ${x.done ? "ok" : ""}" ${x.k ? `data-act="chapter" data-k="${x.k}"` : ""}>${x.done ? "✓ " : ""}${esc(x.t)} <span class="xs muted">· ${part(x)}</span></button>`;
+  return `<div class="pager"><button class="iconbtn" data-act="wk2" data-d="-1" aria-label="Previous week">${icon("back")}</button><h3 class="heading">${ui.week ? "Week of " + fmt(days[0]) : "This week"}</h3><button class="iconbtn" data-act="wk2" data-d="1" aria-label="Next week">${icon("next")}</button></div><div class="weeklist${board ? " wkboard" : ""}">${days
     .map((d) => {
       const L = by[d] || [],
         ev = eventsOn(d),
         td = todosOn(d).filter((x) => !x.done),
         empty = !L.length && !ev.length && !td.length;
-      return `<div class="wday ${d === today ? "today" : ""}"><button class="plain wdayh" data-act="pday" data-d="${d}"><b>${DAYFULL[parse(d).getDay()]}</b> <span class="xs muted">${fmt(d)}${d === today ? " · today" : ""}</span></button>${L.map((x) => `<button class="plain wrow ${subjClass(x.s)} ${x.done ? "ok" : ""}" ${x.k ? `data-act="chapter" data-k="${x.k}"` : ""}>${x.done ? "✓ " : ""}${esc(x.t)} <span class="xs muted">· ${SUBJ[x.s]}${x.n ? ` · part ${x.n} of ${x.tot}` : ""}</span></button>`).join("")}${ev.map((e) => `<span class="wrow r-out">◆ ${e.start ? clock(toMins(e.start)) + " " : ""}${esc(e.title)}</span>`).join("")}${td.map((x) => `<span class="wrow r-you">☐ ${esc(x.title)}</span>`).join("")}${empty ? `<span class="xs muted">${d < (S.start || today) ? "Before your plan began" : "Free day"}</span>` : ""}</div>`;
+      return `<div class="wday ${d === today ? "today" : ""}" data-d="${d}"><button class="plain wdayh" data-act="pday" data-d="${d}"><b>${DAYFULL[parse(d).getDay()]}</b> <span class="xs muted">${board ? parse(d).toLocaleDateString("en-IN", { day: "numeric", month: "short" }) : fmt(d)}${d === today ? " · today" : ""}</span></button>${L.map(row).join("")}${ev.map((e) => `<span class="wrow r-out">◆ ${e.start ? clock(toMins(e.start)) + " " : ""}${esc(e.title)}</span>`).join("")}${td.map((x) => `<span class="wrow r-you">☐ ${esc(x.title)}</span>`).join("")}${empty ? `<span class="xs muted">${d < (S.start || today) ? "Before your plan began" : "Free day"}</span>` : ""}</div>`;
     })
     .join("")}</div>${calLegend()}`;
 }
@@ -1767,7 +1826,8 @@ function viewPlanner() {
   const k = seg("week"),
     head = pageHead("Plan") + segBar("week") + `</section>`;
   // Planner: tell DeepKids the week, its questions, your classes and to-dos
-  if (k === "days") return head + planPart("add") + plansFolds();
+  if (k === "days")
+    return `${head}${TWOMQ.matches && !S.unschool ? `<section class="sec">${weekView()}</section>` : ""}${planPart("add")}${plansFolds()}`;
   if (k === "cal" && S.unschool) return head + uwPlanList();
   if (k === "cal") {
     ui.pv = ui.pv || "week";

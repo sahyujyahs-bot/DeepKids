@@ -97,9 +97,9 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   const cols = await p.evaluate(() => {
     const a = document.querySelector(".todaygrid")?.getBoundingClientRect(),
       c = document.querySelector(".nudge, .nightbar")?.getBoundingClientRect();
-    return a && c ? c.left > a.right - 5 : false;
+    return a && c ? c.top > a.bottom - 5 : false;
   });
-  check("on a wide screen Today's cards sit beside the day, not above it", cols);
+  check("on a wide screen Today's cards come after the day, not above it", cols);
   check("no errors", !errs.length);
   console.log(fails.length ? "reminders: FAILED " + fails.join("; ") : "reminders: all ok", errs.join(" "));
   await b.close();
