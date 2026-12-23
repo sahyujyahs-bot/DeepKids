@@ -14,7 +14,7 @@ Tone of the human chapters: openly feminist, and it may read like a manifesto. N
 
 Kept for the chapter where single cells first live together: the tug of war. The men pull with their arms, each as hard as he can. The women look at one another, sit down low all together, and push the Earth away with their feet, and the rope goes to them. "The men said that it was a trick. It was. It is called doing it together, and it is the oldest trick there is." The first cells to try it became everything with a leaf or a leg. Then a game to play and think about: one side pulls standing, with their arms, and the other sits low and pulls together on a count. Swap ways and play again. Did the winning go with the people, or with the way they pulled? Who else wins by doing it together? (On grass, clear space behind each side, nobody wraps the rope round a hand or a waist, and nobody lets go suddenly.)
 
-Chapter 1, "I was born", and chapter 2, "Matter and antimatter", are the founder's own writing. Do not rewrite them; ask first. They are also the voice to write in. Where chapter 1 differs from the order given above, it wins: the waves of energy were already flowing in Consciousness; universes are pockets of order that arise, grow and die in it again and again, and Time comes and goes with each; Gravity is the bend in Space and Time, their third sister.
+Chapter 1, "I was born", chapter 2, "Matter and antimatter", and chapter 3, "The first elements", are the founder's own writing. Do not rewrite them; ask first. They are also the voice to write in. Where chapter 1 differs from the order given above, it wins: the waves of energy were already flowing in Consciousness; universes are pockets of order that arise, grow and die in it again and again, and Time comes and goes with each; Gravity is the bend in Space and Time, their third sister.
 
 ## I was born
 
@@ -214,51 +214,53 @@ You look for the others who were left over too.
 
 ## The first elements
 
-The ones who were left over in that hall, the protons, neutrons and electrons, are what everything you have ever touched is made of. The Himalayas, the sea, your dog, your left ear. All of it is just these three, in different numbers.
+Everything you have ever touched is made of those three particles we saw - protons, neutrons and electrons. The Himalayas, the oceans, you. But not me though. No one really knows what I am. I suppose it is for me to know, and you to wonder. But honestly, between you and I, I wonder too.
 
-Before I tell you how they teamed up, I want to tell you something about your own weight, because humans get so worked up about weight.
+I want to show you something about your own weight. Say you weigh 25 kilos. Your electrons are so light that all of them together weigh about as much as two small spoons of sugar. The rest of you is protons and neutrons, and those are made of quarks. So you would think that if we weighed all your quarks, one by one, they would come to nearly 25 kilos.
 
-Say you weigh 25 kilos. You are made of protons, neutrons and electrons. Electrons are so light that all of yours put together weigh about as much as two small spoons of sugar. So nearly all of you is protons and neutrons, and we know that those are made of quarks. Now if I took out all your quarks and weighed them one by one, you would expect about 25 kilos, wouldn't you?
+They come to about a quarter of a kilo. It is less than your lunch box.
 
-You would get about a quarter of a kilo.
+Then where is the rest? It is energy. The three quarks inside a proton are never still. They rush about at nearly the speed of light, and the strong force holds them in, and all that movement and all that holding is energy. And energy weighs something. That is what E = mc² says. So most of your weight is not the weight of anything. It is the energy of the movement inside your protons and neutrons, and of the force that holds them together.
 
-So where did the rest of you go? It is energy. The three quarks inside a proton are never still. They rush about at nearly the speed of light, while the strong force holds them in. All that rushing and holding is energy, and energy has weight too. That is what Einstein's short line, E = mc², was saying. So most of your weight is not stuff at all. It is ripples running around. The next time somebody picks you up and says you have become heavy, you can say it's not me, it's my quarks.
+So when somebody lifts you up and says, "How heavy you are getting!", you can tell them that it is not you. It is your quarks, running about.
 
-Now, the teams.
+Now the ones who were left over began to team up.
 
-A team of protons, neutrons and electrons is called an **atom**. The protons and neutrons sit together in the middle, and the middle is called the **nucleus**. The electrons are around it, one for each proton, so the pluses and minuses cancel out. Zero again. You will keep meeting that zero.
+An **atom** is a team. In the middle are protons, nearly always with neutrons beside them, and the middle is called the **nucleus**. Around it are electrons, one for each proton, so that the pluses and the minuses match. And what kind of atom it is depends on one thing only, which is how many protons it has. Each kind is called an **element**.
 
-There are different kinds of atoms, and each kind is called an **element**. What decides the kind? Only the number of protons. One proton, and it is hydrogen. Two, and it is helium. Six is carbon, and seventy-nine is gold. That's all. Humans have fought each other for thousands of years over something that has seventy-nine protons and not seventy-eight.
+The smallest team there can be is one proton and one electron. That is **hydrogen**. It has no neutrons. Neutrons are there to help protons stay together, and one proton has nobody to stay together with, so hydrogen can do without. It is the only element that can. (Now and then a hydrogen atom does have a neutron, about one in every six thousand. It is still hydrogen, because it still has one proton. It is just a little heavier.)
 
-The first element is **hydrogen**, and it was the easiest to make, because nobody had to do anything. Its nucleus is a single proton. So every proton left standing alone in the hall was already the nucleus of a hydrogen atom. It only needed an electron, and that took a while, as you will see. Hydrogen doesn't need a neutron. Neutrons help protons stay together, and one proton has nobody to stay together with. (A few hydrogen atoms do have a neutron, about one in every six thousand. They are still hydrogen, just a bit heavier.)
+So think about what this means. The middle of a hydrogen atom is one proton and nothing else. All those protons who had been left over in the hall, each one by itself, were already the middle of hydrogen atoms. They had become the first element by standing still.
 
-The second element was harder. For helium you need two protons in the same nucleus, and protons cannot stand each other. Both have a plus, and two pluses push each other away. The closer they get, the harder they push.
+And where were the electrons? They were close by, and they could not stay. It was still so hot that whenever an electron came near a proton, something crashed into them and knocked it away again. So for now the electrons flew about loose, and only the nucleus could be made. Keep an eye on those electrons. They have a long wait, and then they will have the best part.
 
-But remember the strong force, the one that holds quarks together. It can hold protons and neutrons to each other too. Its arms are very short though, so it can only catch them when they are almost touching. So how do you get two protons to almost touch, when they are pushing each other away? You throw them at each other very, very hard. And that is what heat does. When something is hot, it only means that its particles are moving fast and crashing into each other.
+To make the second element, two protons must come together in one nucleus, and they do not want to. They both have a positive charge, and two positives push each other away. The nearer they come, the harder they push. But if they come close enough to touch, with some neutrons there to help, the strong force that holds the quarks reaches across and catches them. So they need to be thrown together very hard, and the only thing that throws so hard is great heat.
 
-And in my first few minutes, it was hot like you cannot imagine. First, single protons and single neutrons crashed and stuck. That was easy, because a neutron has no charge, so nobody was pushing. Then these pairs crashed into each other, and after a few more crashes there were two protons and two neutrons held tight in one bundle. That is the nucleus of **helium**. When small nuclei join to make a bigger one, it is called **nuclear fusion**. Remember this one. Your whole life depends on it, and I will come back to it when we get to the stars.
+There was great heat for a few minutes when the Universe began. Protons and neutrons crashed and caught. Two protons and two neutrons, held in one tight bundle: that is the nucleus of **helium**. Joining small elements into bigger ones is called **nuclear fusion**. Nearly all the neutrons found a place in helium. It was good for them, because a neutron left alone falls apart in about a quarter of an hour.
 
-You may think they would keep going now. Three protons, four protons, five, all the way to gold, and done before lunch. I thought so too. But my sister Space was still growing, and as she grew, everything cooled down. After some minutes, the particles were too slow. When two protons came near each other, they just pushed each other away and went off. So we had hydrogen, we had helium, and a tiny, tiny bit of the third element, **lithium**. And that was it. It took about as long as it takes to cook rice. Humans call it **Big Bang nucleosynthesis**. I told you, I find them baffling. It means "making nuclei".
+Helium has two protons. Put three neutrons together and you get the third element, put four together and you get the fourth, and so on, up to gold, which has 79. So you might think that they would simply go on, and make every element there is that same afternoon. But space was expanding and with it, the particles, and elements were spreading apart, the early hot universe started cooling down. The great heat lasted only those few minutes. People like to say that time ran out. I have never run out. It was the heat that did. In those few minutes, there was hydrogen and there was helium, and the faintest trace of the third, called **lithium**. Then all the element building stopped.
 
-And then, nothing much happened for 3,80,000 years.
+I feel tired already, talking so much. You might feel tired too and might feel amazed at how much has happened. But all of this happened before I was just a few minutes old. Imagine that! You are born and immediately witness the formation of the Universe!
 
-I am not complaining. It was still too hot for atoms, that's all. You remember that the nuclei had no electrons yet. An electron has a minus and a nucleus has a plus, and a plus and a minus pull each other close. This pull is the **electromagnetic force**. So the electrons did want to come. But each time one of them came near a nucleus and settled, some fast bit of light crashed into it and knocked it out again. Imagine trying to sit down on a chair that somebody keeps pulling away. For 3,80,000 years.
+The big bang with no bang I introduced in chapter 1, it's just ending now. All of this together is called **Big Bang nucleosynthesis**, which is a grand way of saying "the first cooking of nuclei". From start to finish it took about as long as cooking rice, and the universe has been living on the leftovers ever since.
 
-When nuclei and electrons fly around separately like this, it is called **plasma**. Lightning is plasma, and so is the Sun. And the whole universe was full of it, glowing, like being inside a bright fog. There was light everywhere, but it couldn't go anywhere. It would set out, bump into a loose electron, turn, bump into another one, turn again. If you have ever tried to run across a railway platform when a train has just come in, you know how light felt.
+After this all the drama paused. For 3,80,000 years. I did not mind. I flow irrespective of what happens or doesn't. I had space for company and she too kept expanding.
 
-Space kept growing, and it kept cooling. And slowly the light became too weak to knock the electrons out. An electron came to a nucleus, and this time she stayed. Then it happened everywhere. Hydrogen took one electron, helium took two. They were atoms at last.
+I could see a glowing fog all around in all that time. The nuclei were there, and the electrons were there unable to hold on to the nuclei. It was too hot for them to stay together. There was light everywhere from the photons that were formed from the annihilation of matter and antimatter and it could not get anywhere, because of all those loose electrons. Each time a bit of light set out, it bumped into an electron and was turned aside causing the glowing fog I mentioned.
 
-Humans call this **recombination**, which means "joining again". Again? They had never been joined before. I was there.
+I kept flowing, space kept expanding and it kept cooling. And then one day, before there were days, it was cool enough. An electron came near a nucleus. One had a negative charge and the other positive, and opposite charges attract. That is the **electromagnetic force**. Until then, the heat had always knocked them apart. This time the electron stayed.
 
-And now that the electrons were all sitting with their nuclei, the platform was empty. There was nobody for the light to bump into. So it went, all of it, in every direction, and it is still going. Some of that light is reaching you right now. Hold up your finger and thumb, as if you are holding a sugar cube between them. In that small gap there are about 400 photons from that very day. You can't see them, because space has kept growing while they travelled, and it has stretched them. The more light is stretched, the redder it gets, so this is called **redshift**. When light is stretched far enough, your eyes can't see it at all. This oldest light has a name too, the **cosmic microwave background**. People go to museums to look at old things, and here you are, with the oldest light there is between your fingers.
+It happened everywhere, at about the same time. Each hydrogen nucleus took one electron, and each helium nucleus took two. Now at last they were whole atoms, with every plus matched by a minus. People named this **recombination**, "joining again". It is a funny name, because they had never been together before. And the light, which had been trying to leave for 3,80,000 years, could now travel to its hearts content.
 
-After that, it became dark. The old glow had stretched until no eye could have seen it, and there was nothing new to shine. These are the **cosmic dark ages**, and for once I agree with the name.
+It was a soft orange light, and it is still travelling. Some of it is arriving where you are. Hold your fingers as if there were a sugar cube between them. There are about 400 photons of that first light in that little space, right now. It is called the **cosmic microwave background**. You think that the past is behind you. Some of it is between your finger and your thumb.
 
-So what did we have? Hydrogen, helium, that tiny bit of lithium, and the dark. You can't make a leaf out of that, or a bone, or even a glass of water, because water needs oxygen and there wasn't any. To make oxygen you need fusion again, and for fusion you need great heat again. And everything was cold now, and getting colder, and the gas was spread out thin through the whole of my sister.
+After that, it went dark. People call this the **cosmic dark ages**. As space grew, the old glow was stretched, which is called **redshift**, until no eye could have seen it. Not even mine, that could see everything.
 
-If it had been spread out perfectly evenly, this would be the end of the story. I would still be here, I suppose, in the dark, telling it to nobody.
+There was hydrogen, there was helium, and there was the dark. You cannot make a leaf out of those. You cannot make a spoon, or a bone, or a drop of water. I had come all that way, and there were only two kinds of things.
 
-But it wasn't perfectly even.
+To make more elements, you need more heat, enough to throw nuclei together again. What was needed was a fire. But all there was to burn was hydrogen gas and helium gas, thin and cold, and spread out evenly through the whole of my sister. How does a thing like that ever gather itself together?
+
+It was not perfectly even. That is what saved us. Asymmetry to our rescue, again!
 
 ### What people have found
 - About 99 parts in 100 of the weight of protons and neutrons comes from energy, and only about 1 part from the quarks themselves.
@@ -312,7 +314,7 @@ This took more than ten crore years, in the dark. When people are waiting for so
 
 Think of what I was looking at. Everything you can see in the sky had once been packed into less room than a grain of sand. It had been moving apart ever since I could remember. And now, in the dark, bits of it had begun to come back to each other.
 
-Clouds fell in on themselves. A cloud like that is called a **nebula**. In the middle of each one the gas was squeezed, and squeezed gas grows hot. You can feel it at the bottom of a cycle pump. It grew hotter, and it glowed, and still more came rolling in on top. The electrons were shaken loose from their atoms, and it was plasma once again. Deep inside, protons were flying at one another, and pushing one another away, just as they had before.
+Clouds fell in on themselves. A cloud like that is called a **nebula**. In the middle of each one the gas was squeezed, and squeezed gas grows hot. You can feel it at the bottom of a cycle pump. It grew hotter, and it glowed, and still more came rolling in on top. The electrons were shaken loose from their atoms, just as they had been in that glowing fog. Gas like that, with its electrons flying about loose, is called **plasma**. Deep inside, protons were flying at one another, and pushing one another away, just as they had before.
 
 You remember why they push. Each proton has a plus, and two pluses push each other away. So it is as if every proton had a wall round it, made of that push. The strong force could hold two protons together, but its arms are very short. It can only take hold of them when they are almost touching. So one proton has to get through the other one's wall first, and even in the middle of a star, protons are not thrown hard enough to get over it. By rights, no star should ever have been lit.
 
