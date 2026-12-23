@@ -321,7 +321,9 @@ function logSession(u, kind, n) {
     t: d.getTime(),
   });
   S.log = S.log.slice(0, 3000);
-  return !over && rank[statusOf(u.k)] >= 2;
+  const now = !over && rank[statusOf(u.k)] >= 2;
+  if (now && u.board !== "unit") noteEvent("Lesson done: " + u.k); // a unit says so itself (fxStamp)
+  return now;
 }
 function addExp(title, topic, look) {
   if (!S.exps.some((e) => e.title === title && !e.closed))

@@ -76,6 +76,7 @@ const obFromPlan = () =>
     }),
   );
 function startOnboarding() {
+  if (!S.setup) noteEvent("setup:open");
   ob = { d: obFromPlan() };
   // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
   if (!S.setup && history.state?.dk !== "ob")
@@ -398,6 +399,7 @@ function obBuild(stay) {
   const picks = d.interests || [];
   delete d.interests; // S.interests holds interest records (addInterest), not the names picked here
   if (S.setup && onBoardTrack() && !BOARD_CODES.includes(d.board)) S.boardSubj = S.subjects;
+  if (!S.setup) noteEvent("setup:done");
   Object.assign(S, d, { setup: true, since: S.since || today });
   picks.forEach(addInterest);
   ob = null;

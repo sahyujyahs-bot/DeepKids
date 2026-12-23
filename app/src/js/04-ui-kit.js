@@ -65,6 +65,9 @@ function track(screen, extra) {
   window.DK_PLATFORM?.visit?.("screen", screen);
   if (window.gtag) window.gtag("event", "screen_view", { screen_name: screen, ...extra });
 }
+// something that happened (set-up finished, a unit finished), for the founder's dashboard (web/supabase/dashboard.sql). Only
+// fixed words and our own titles: nothing the family typed
+const noteEvent = (name) => window.DK_PLATFORM?.visit?.("event", name);
 // how long the app was on screen, sent each time it goes to the background or is closed (seconds only)
 let visibleSince = Date.now();
 function trackVisibleTime() {

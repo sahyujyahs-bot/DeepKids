@@ -314,6 +314,9 @@ function track(screen, extra) {
   window.DK_PLATFORM?.visit?.("screen", screen);
   if (window.gtag) window.gtag("event", "screen_view", { screen_name: screen, ...extra });
 }
+// something that happened (set-up finished, a unit finished), for the founder's dashboard (web/supabase/dashboard.sql). Only
+// fixed words and our own titles: nothing the family typed
+const noteEvent = (name) => window.DK_PLATFORM?.visit?.("event", name);
 // how long the app was on screen, sent each time it goes to the background or is closed (seconds only)
 let visibleSince = Date.now();
 function trackVisibleTime() {
@@ -1662,7 +1665,9 @@ function logSession(u, kind, n) {
     t: d.getTime(),
   });
   S.log = S.log.slice(0, 3000);
-  return !over && rank[statusOf(u.k)] >= 2;
+  const now = !over && rank[statusOf(u.k)] >= 2;
+  if (now && u.board !== "unit") noteEvent("Lesson done: " + u.k); // a unit says so itself (fxStamp)
+  return now;
 }
 function addExp(title, topic, look) {
   if (!S.exps.some((e) => e.title === title && !e.closed))
@@ -10584,8 +10589,10 @@ function fxStamp(id) {
     document.getElementById("fxDlg")?.open &&
     !fxCoreOf(parts).every((p) => before.has("at:" + p[0])) &&
     rank[fxUnitStOf("unit|" + id)] >= 2
-  )
+  ) {
     celebrate();
+    noteEvent("Unit done: " + DATA.units[id].title);
+  }
   parts.forEach((p) => {
     if (before.has("at:" + p[0]) || !D["at:" + p[0]]) return;
     (p[7] || []).forEach((lk) => {
@@ -30840,6 +30847,7 @@ const obFromPlan = () =>
     }),
   );
 function startOnboarding() {
+  if (!S.setup) noteEvent("setup:open");
   ob = { d: obFromPlan() };
   // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
   if (!S.setup && history.state?.dk !== "ob")
@@ -31162,6 +31170,7 @@ function obBuild(stay) {
   const picks = d.interests || [];
   delete d.interests; // S.interests holds interest records (addInterest), not the names picked here
   if (S.setup && onBoardTrack() && !BOARD_CODES.includes(d.board)) S.boardSubj = S.subjects;
+  if (!S.setup) noteEvent("setup:done");
   Object.assign(S, d, { setup: true, since: S.since || today });
   picks.forEach(addInterest);
   ob = null;

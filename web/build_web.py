@@ -71,6 +71,8 @@ shutil.copy(os.path.join(WEB, 'src/platform.js'), os.path.join(PUB, 'platform.js
 shutil.copy(os.path.join(ROOT, 'app/content/welcome.json'), os.path.join(PUB, 'welcome.json'))  # the sign-in page's slides: the same list the app uses
 os.makedirs(os.path.join(PUB, 'show'), exist_ok=True)
 shutil.copy(os.path.join(WEB, 'src/show.html'), os.path.join(PUB, 'show/index.html'))  # a showcase: photos a parent chose, opened by a private link (app/src/js/15-showcase.js)
+os.makedirs(os.path.join(PUB, 'dashboard'), exist_ok=True)
+shutil.copy(os.path.join(WEB, 'src/dashboard.html'), os.path.join(PUB, 'dashboard/index.html'))  # the founder's numbers (supabase/dashboard.sql decides who may see them)
 shutil.copy(os.path.join(WEB, 'src/about.html'), os.path.join(PUB, 'about.html'))  # a public page that says what the app is, for search engines and people
 shutil.copy(os.path.join(WEB, 'src/faq.html'), os.path.join(PUB, 'faq.html'))  # the questions parents ask, answered in plain text
 shutil.copy(os.path.join(WEB, 'src/404.html'), os.path.join(PUB, '404.html'))  # a real 'not found' page: without one the host answers every unknown address with the app's home page
@@ -207,6 +209,10 @@ open(os.path.join(PUB, '_headers'), 'w').write('''/*
 /show/*
   X-Robots-Tag: noindex, nofollow
   Referrer-Policy: no-referrer
+  Cache-Control: no-cache
+
+/dashboard/*
+  X-Robots-Tag: noindex, nofollow
   Cache-Control: no-cache
 
 /index.html

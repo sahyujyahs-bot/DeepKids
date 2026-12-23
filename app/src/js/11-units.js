@@ -2431,8 +2431,10 @@ function fxStamp(id) {
     document.getElementById("fxDlg")?.open &&
     !fxCoreOf(parts).every((p) => before.has("at:" + p[0])) &&
     rank[fxUnitStOf("unit|" + id)] >= 2
-  )
+  ) {
     celebrate();
+    noteEvent("Unit done: " + DATA.units[id].title);
+  }
   parts.forEach((p) => {
     if (before.has("at:" + p[0]) || !D["at:" + p[0]]) return;
     (p[7] || []).forEach((lk) => {

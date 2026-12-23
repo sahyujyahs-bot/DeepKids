@@ -219,9 +219,9 @@
 
   /* ---------- the window.claude the app expects ---------- */
   const caps={};
-  /* ---------- visits: which screens a signed-in family opens and for how long (table "visits", insert only) ---------- */
+  /* ---------- visits: which screens a signed-in family opens, for how long, and a few things that happened (table "visits", insert only). Someone trying the app without signing in is only counted: three events, with nothing that says who ---------- */
   const visitId=Math.random().toString(36).slice(2,10)+Date.now().toString(36);
-  function visit(kind,name,seconds){if(!uid||GUEST)return;try{Promise.resolve(sb.from("visits").insert({user_id:uid,visit:visitId,kind,name:name||null,seconds:seconds??null})).catch(()=>{})}catch(e){}}
+  function visit(kind,name,seconds){try{if(GUEST){if(kind==="event")Promise.resolve(sb?.from("visits").insert({visit:visitId,kind,name})).catch(()=>{});return}if(!uid)return;Promise.resolve(sb.from("visits").insert({user_id:uid,visit:visitId,kind,name:name||null,seconds:seconds??null})).catch(()=>{})}catch(e){}}
 
   function install(){Object.assign(caps,{db:makeDb(),user:makeUser(),sample:(AI===true||(AI&&(plusOn()||plus.tutorCredits>0)))?makeSample():null,assets:makeAssets(),showcase:makeShowcase(),request:makeRequest(),chats:makeChats(),downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
@@ -231,8 +231,8 @@
   /* ---------- without signing in: the family's plan stays on this phone; no database, photos or AI ---------- */
   function installGuest(){Object.assign(caps,{db:null,user:null,sample:null,assets:null,request:null,chats:null,downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
-    try{if(sessionStorage.getItem("dk-gs")){sessionStorage.removeItem("dk-gs");window.gtag&&gtag("event","guest_start")}}catch(e){}
-    window.DK_PLATFORM={name:"web",guest:true,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},plans:()=>fetch(C.supabaseUrl+"/functions/v1/plus",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+(C.supabaseAnonKey||""),apikey:C.supabaseAnonKey||""},body:JSON.stringify({action:"plans"})}).then(r=>r.json()),signIn:async()=>{try{await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){location.reload()}},user:()=>null,plus:()=>({on:false}),guestLeft}}
+    try{if(sessionStorage.getItem("dk-gs")){sessionStorage.removeItem("dk-gs");window.gtag&&gtag("event","guest_start");visit("event","guest:start")}}catch(e){}
+    window.DK_PLATFORM={name:"web",guest:true,visit,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},plans:()=>fetch(C.supabaseUrl+"/functions/v1/plus",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+(C.supabaseAnonKey||""),apikey:C.supabaseAnonKey||""},body:JSON.stringify({action:"plans"})}).then(r=>r.json()),signIn:async()=>{try{await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){location.reload()}},user:()=>null,plus:()=>({on:false}),guestLeft}}
 
   /* ---------- DeepKids Plus: status and Razorpay checkout ---------- */
   async function plusStatus(){try{const j=await Promise.race([fn("plus",{action:"status"}),new Promise((_,rej)=>setTimeout(()=>rej(err("timeout")),6000))]);plus={until:j.valid_until||null,trial:j.trial_ends||null,credits:j.credits||0,tutorCredits:j.tutor_credits||0,prices:j.prices||[],packs:j.packs||[],tutorPacks:j.tutor_packs||[],payments:!!j.payments,subscription:j.subscription||null,history:j.history||[],loaded:true}}catch(e){console.warn("plus status",e)}}
@@ -252,6 +252,7 @@
   /* Membership is a subscription that renews by itself (card or UPI AutoPay), like Netflix. Starting one in the free week charges
      nothing until the week ends. months = the plan; true when the family ends up subscribed. */
   async function subscribe(months,action="subscribe"){
+    visit("event","pay:start");
     const ord=await fn("plus",{action,months});
     await razorpay();
     /* the app's sheet is a modal dialog that would sit above Razorpay's window; close it (the app restores its state) */
@@ -278,7 +279,7 @@
         handler:async r=>{try{const v=await fn("plus",{action:"verify",...r});plus.credits=v.credits??plus.credits;plus.tutorCredits=v.tutor_credits??plus.tutorCredits;await plusStatus();if((plusOn()||plus.tutorCredits>0)&&!caps.sample&&AI)caps.sample=makeSample();if(have())fin(true);else unconfirmed()}catch(e){unconfirmed()}}});
       rzp.open()})}
   /* after the free week: the app waits here until a subscription is on; what the family did is kept */
-  function paywall(){return new Promise(res=>{
+  function paywall(){visit("event","paywall:open");return new Promise(res=>{
     document.body.innerHTML=`<style>${css}.dkg .plan{justify-content:space-between}.dkg .plan small{font-weight:500;color:#5d5670}.dkg .out{background:none;border:0;color:#5d5670;text-decoration:underline;font-size:15px}</style><div class="dkg"><div class="box" style="text-align:center"><h1>Your free week is over</h1><p>Thank you for trying DeepKids Gurukul. To carry on, choose a plan. Everything your family did is saved and waits for you.</p>
       ${plus.prices.map((p,i)=>`<button class="plan" data-i="${i}"><span>${per(p)}${monthly(p)}</span><span>${inr(p.inr)}</span></button>`).join("")}
       ${plus.payments?"":`<p>Payments are not open yet. Please try again soon.</p>`}<p id="dkPayMsg" style="color:#c8402f"></p>
