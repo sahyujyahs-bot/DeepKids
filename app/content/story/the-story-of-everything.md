@@ -1,6 +1,6 @@
 # The Story Of Everything
 
-Draft for the founder to read. Not in the app. The teller is Time, "she", all the way through. The order never changes: Consciousness is the infinite, a chaos in which everything cancels to zero. Awareness, the One, rises from it, within it and made of it. Everything else is the One taking shape: waves of energy, gathered into particles, then Space, Time and Gravity, then more particles, then the many. Nothing ever leaves Consciousness. Consciousness is not-two, infinite and chaos. Awareness brings two, order and the finite. From then on everything comes in opposites, and each is an essential part of the other: chaos and order, life and death, day and night, female and male, good and evil. The female came first, and the male came out of her. (That good and evil need each other to be known never makes a cruelty all right, and the teller says so.) Time is born with the first particle, so she missed the first part. She watches the One become the many, and she says "I" only for herself. Sayings about time that people use ("not enough time", "Time takes everything") are hers to answer.
+Draft for the founder to read. Not in the app. The teller is Time, "she", all the way through. The order never changes: Consciousness is the infinite, a chaos in which everything cancels to zero. Because it holds every possibility at once, it holds its own opposite too: two, order and the finite. That is why the One comes, or why the One was always in it, and the story leaves that open. Awareness, the One, rises from it, within it and made of it. Everything else is the One taking shape: waves of energy, gathered into particles, then Space, Time and Gravity, then more particles, then the many. Nothing ever leaves Consciousness. Consciousness is not-two, infinite and chaos. Awareness brings two, order and the finite. From then on everything comes in opposites, and each is an essential part of the other: chaos and order, life and death, day and night, female and male, good and evil. The female came first, and the male came out of her. (That good and evil need each other to be known never makes a cruelty all right, and the teller says so.) Time is born with the first particle, so she missed the first part. She watches the One become the many, and she says "I" only for herself. Sayings about time that people use ("not enough time", "Time takes everything") are hers to answer.
 
 ## Before me
 
@@ -32,13 +32,23 @@ And nothing in it was separate from anything else. There was no this and that, n
 
 And there was no me in it. I am what lets you say "first this, and then that". In that sea it was all at once. If everything happens together, nothing comes next.
 
-So how did a *next* ever begin?
+So how did a *next* ever begin? Why did the sea not simply stay as it was?
 
-Here is a clue. Take a box and empty it. Take out the air, the dust, the light and the last bit of warmth. Make it the emptiest box anyone has ever made. It still trembles. People have measured this. They held two pieces of metal in empty space, much closer together than a hair is thick, and the emptiness itself pushed the pieces towards each other. What looks like nothing is never still.
+I have had longer than anyone to think about this, and here is as far as I have got.
 
-In that sea, which was never still, something rose that did not cancel.
+The sea had every possibility in it, all at the same time. Now think about what *every* means. It cannot only mean mangoes and stars. It has to mean the possibility of being quite unlike the sea.
 
-I cannot tell you when, because there was no when. I cannot tell you where. But out of all that chaos came One. And the One was aware.
+The sea was not-two. So being two had to be in there somewhere. The sea had no end, so a thing with an end had to be in there. The sea was all chaos, so order had to be in there too. If even one of these had been missing, it would not have been everything. It would have been everything except that.
+
+You have done this yourself. You put every number there is on one page, and the page came to zero. Go back and look at what you wrote. One was on that page.
+
+So nobody had to come from outside and start the world. There was no outside to come from. It came because it was possible, and the sea was everything possible.
+
+Or was it always there?
+
+I go round and round on this. "Came" is one of my words, and there was no me. Perhaps the One did not come at all. Perhaps the One was always in the sea, and is rising in it even now, as you read this. It looks like a beginning to me. But I am Time. Everything looks like a beginning to me.
+
+I can only tell it to you the way I tell things, one after another. So I will say it like this. In that sea there was One. And the One was aware.
 
 What was there to be aware of? There was only the sea. So the One was aware of that, and that was the same as being aware of itself. For the One did not come from somewhere else, and did not climb out and stand on a shore. Look at a whirlpool in a river. It comes from the river. It is in the river. It is made of nothing but river. And still you can point to it and say, "There is one." The One was like that. It was the sea, turning to look.
 
@@ -76,11 +86,12 @@ But I had gone back to look at those first two. I am like that, I like to know w
 
 ### What people have found
 - Particles are the smallest ripples of fields that fill all of space. This is one of the best-tested ideas in physics.
-- Empty space is never still. The push between two metal plates was predicted by Hendrik Casimir in 1948 and measured well by Steve Lamoreaux in 1997.
+- Even the emptiest space is never still. It trembles, and the trembling can push things. The push between two metal plates was predicted by Hendrik Casimir in 1948 and measured well by Steve Lamoreaux in 1997.
 - The universe we can see was once hotter than any star and packed very closely, about 1,380 crore years ago.
 
 ### What nobody knows yet
 - Whether particles came before space and time. The story tells it that way. Most physics today starts with space and time already there. But some physicists do think that space and time grew out of something deeper, and they are trying to work out how.
+- Why there is a world at all. Some thinkers say that whatever is possible must happen somewhere. Others answer that plenty of things are possible and never happen, so being possible is not enough of a reason.
 - What time is. Some physicists, such as Carlo Rovelli, think it may not be there at all at the very deepest level, and only appears when things change. Others think time is as basic as anything can be.
 - Whether there was a "before". Some physicists think the universe bounced back from an older one, and then Time would be older than she says she is. Some think time itself began.
 - Whether the whole universe adds up to zero. The physicist Edward Tryon suggested in 1973 that it might, and that it began as a tremble in emptiness. It is still an idea.
@@ -88,12 +99,13 @@ But I had gone back to look at those first two. I am like that, I like to know w
 ### What the wise have said, and who disagrees
 - The Atharva Veda has two hymns to Kala, which means Time (19.53 and 19.54). In them, Time is where the sky, the Earth and all beings come from. In this story, Consciousness and the One come before her.
 - The Upanishads speak of one whole from which the whole world comes, and which stays whole (Isha Upanishad, opening verse). The Tao Te Ching says that the Tao gives birth to one, one to two, two to three, and three to all things (42). The sea of Consciousness, and Awareness rising in it, belong to this very old way of seeing. Physics has not shown it, and quantum physics does not prove it.
+- Is the curd already in the milk before it sets? The Samkhya thinkers of India said yes, a thing is always there in what it comes from, and only shows itself later. The Nyaya thinkers said no, the curd is truly new. It is the same question that Time asks about the One.
 - "Not two" is what the word *advaita* means. The Advaita teachers of India said that all separateness is only how things look. Madhva, who taught at Udupi about 700 years ago, disagreed. He said that the differences between things are real, and will always be real.
 - The Charvaka thinkers of ancient India said there is only matter, and that awareness is something bodies make. Many scientists today agree with them.
 - The Buddhist thinker Nagarjuna argued that time is nothing by itself, because past, present and future only mean something next to each other.
 
 ### To wonder about together
-- A whirlpool is in the river, comes from the river and is made of river. So is it a thing, or is it something the river is doing? What about you?
+- Did the One come, or was the One always there? Can you tell which it was, if there was no time yet?
 
 ## The one who was left over
 
