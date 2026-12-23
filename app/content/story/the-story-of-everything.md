@@ -214,7 +214,7 @@ You look for the others who were left over too.
 
 ## The first elements
 
-Everything you have ever touched is made of those three particles we saw - protons, neutrons and electrons. The Himalayas, the oceans, you. But not me though. No one really knows what I am. I suppose it is for me to know, and you to wonder. But honestly, between you and I, I wonder too.
+Everything you have ever touched is made of those three particles we saw - protons, neutrons and electrons. The Himalayas, the oceans, you. But not me though. No one really knows what I am. I suppose it is for me to know, and you to wonder. But honestly, between you and me, I wonder too.
 
 I want to show you something about your own weight. Say you weigh 25 kilos. Your electrons are so light that all of them together weigh about as much as two small spoons of sugar. The rest of you is protons and neutrons, and those are made of quarks. So you would think that if we weighed all your quarks, one by one, they would come to nearly 25 kilos.
 
@@ -236,9 +236,9 @@ And where were the electrons? They were close by, and they could not stay. It wa
 
 To make the second element, two protons must come together in one nucleus, and they do not want to. They both have a positive charge, and two positives push each other away. The nearer they come, the harder they push. But if they come close enough to touch, with some neutrons there to help, the strong force that holds the quarks reaches across and catches them. So they need to be thrown together very hard, and the only thing that throws so hard is great heat.
 
-There was great heat for a few minutes when the Universe began. Protons and neutrons crashed and caught. Two protons and two neutrons, held in one tight bundle: that is the nucleus of **helium**. Joining small elements into bigger ones is called **nuclear fusion**. Nearly all the neutrons found a place in helium. It was good for them, because a neutron left alone falls apart in about a quarter of an hour.
+There was great heat for a few minutes when the Universe began. Protons and neutrons crashed and caught. Two protons and two neutrons, held in one tight bundle: that is the nucleus of **helium**. Joining small nuclei into bigger ones is called **nuclear fusion**. Nearly all the neutrons found a place in helium. It was good for them, because a neutron left alone falls apart in about a quarter of an hour.
 
-Helium has two protons. Put three neutrons together and you get the third element, put four together and you get the fourth, and so on, up to gold, which has 79. So you might think that they would simply go on, and make every element there is that same afternoon. But space was expanding and with it, the particles, and elements were spreading apart, the early hot universe started cooling down. The great heat lasted only those few minutes. People like to say that time ran out. I have never run out. It was the heat that did. In those few minutes, there was hydrogen and there was helium, and the faintest trace of the third, called **lithium**. Then all the element building stopped.
+Helium has two protons. Put three protons together and you get the third element, put four together and you get the fourth, and so on, up to gold, which has 79. So you might think that they would simply go on, and make every element there is that same afternoon. But space was expanding and with it, the particles, and elements were spreading apart, the early hot universe started cooling down. The great heat lasted only those few minutes. People like to say that time ran out. I have never run out. It was the heat that did. In those few minutes, there was hydrogen and there was helium, and the faintest trace of the third, called **lithium**. Then all the element building stopped.
 
 I feel tired already, talking so much. You might feel tired too and might feel amazed at how much has happened. But all of this happened before I was just a few minutes old. Imagine that! You are born and immediately witness the formation of the Universe!
 
@@ -250,7 +250,7 @@ I could see a glowing fog all around in all that time. The nuclei were there, an
 
 I kept flowing, space kept expanding and it kept cooling. And then one day, before there were days, it was cool enough. An electron came near a nucleus. One had a negative charge and the other positive, and opposite charges attract. That is the **electromagnetic force**. Until then, the heat had always knocked them apart. This time the electron stayed.
 
-It happened everywhere, at about the same time. Each hydrogen nucleus took one electron, and each helium nucleus took two. Now at last they were whole atoms, with every plus matched by a minus. People named this **recombination**, "joining again". It is a funny name, because they had never been together before. And the light, which had been trying to leave for 3,80,000 years, could now travel to its hearts content.
+It happened everywhere, at about the same time. Each hydrogen nucleus took one electron, and each helium nucleus took two. Now at last they were whole atoms, with every plus matched by a minus. People named this **recombination**, "joining again". It is a funny name, because they had never been together before. And the light, which had been trying to leave for 3,80,000 years, could now travel to its heart's content.
 
 It was a soft orange light, and it is still travelling. Some of it is arriving where you are. Hold your fingers as if there were a sugar cube between them. There are about 400 photons of that first light in that little space, right now. It is called the **cosmic microwave background**. You think that the past is behind you. Some of it is between your finger and your thumb.
 
