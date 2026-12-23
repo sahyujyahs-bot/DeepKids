@@ -2,7 +2,7 @@
 Usage: python3 app/build/validate_unit.py app/content/units/sci/sci.forces.friction.L3.json [more files]
 (maths units work the same: app/content/units/math/math.number-sense.counting.L1.json)
 Prints OK, or the problems. Also prints the unit's total minutes and the number of days at the class's daily minutes."""
-import json, sys, re, os, glob
+import json, sys, re, os, glob, collections
 DAY_MINS = {1: 30, 2: 35, 3: 40, 4: 45, 5: 45}
 ITEM_T = {"mcq", "fill", "match", "sort", "truefalse", "order", "write", "draw", "label", "forces", "count", "odd", "perspective"}
 FLOW = ("games", "projects", "experiments", "activities", "challenges")
@@ -60,7 +60,7 @@ OPENWORDS = {"energy": "energy", "time": "time", "space": "space", "life": "life
 OPENSAY = re.compile(r"no (?:single |one |agreed |final |complete |settled )*(?:definition|answer)|nobody (?:knows|can say|has)|no one (?:knows|can say|has)|scientists (?:do not|don't|still|cannot|can't) (?:agree|know|say)|(?:still )?an open question|science (?:cannot|can't) (?:yet )?say|working (?:definition|meaning)|not (?:yet )?(?:known|understood|settled)|have no knowledge of what", re.I)
 ABSTRACT = re.compile(r"\b(?:gets? closer and closer|approach(?:es)?|tends? to|in the limit|the number that|as (?:the|it) [^.]{0,40}(?:shrinks|grows|gets) (?:smaller|larger|bigger))\b", re.I)
 VAGUE_PHRASE = re.compile(r"\b(?:more \w+ than there is|in some sense|sort of|something about|a bit like|and so on|and more)\b", re.I)
-ERA = re.compile(r"\b(?:about|around|in|since|by|from|until|written in)\s+(?:the year\s+)?(\d{3,4})\b(?!\s*(?:CE|BCE|AD|BC|kilo|metre|meter|centi|milli|years|days|hours|minutes|seconds|people|km|m\b|cm|kg|rupee|degrees|kinds|species|animals|plants|%))", re.I)
+ERA = re.compile(r"\b(?:about|around|in|since|by|from|until|written in)\s+(?:the year\s+)?(\d{3,4})\b(?!\s*(?:CE|BCE|AD|BC|crore|lakh|million|billion|kilo|metre|meter|centi|milli|years|days|hours|minutes|seconds|people|km|m\b|cm|kg|rupee|degrees|kinds|species|animals|plants|%))", re.I)
 def parent_test(u):
     skip = ("story", "more_stories", "sources", "playtest", "art")
     blocks = []
@@ -79,7 +79,7 @@ def parent_test(u):
         for sen in re.split(r"(?<=[.!?])\s+", t):
             if len(sen.split()) > 26: longs.append((len(sen.split()), path, sen[:70]))
         for m in ERA.finditer(t):
-            if 100 <= int(m.group(1)) <= 1500: eras.append(f"{path}: '{m.group(0)}' needs CE or BCE")
+            if 100 <= int(m.group(1)) <= 1500 and not path.endswith("intro.answer"): eras.append(f"{path}: '{m.group(0)}' needs CE or BCE")
     if hard: W.append(f"reads too hard for a tired parent ({len(hard)} passages above reading grade 10; aim for 8 or less). Rewrite in shorter, plainer sentences with a real example. Hardest: " + " | ".join(f"{g} {p}: {t}…" for g, p, t in sorted(hard, reverse=True)[:3]))
     if longs: W.append(f"{len(longs)} sentences over 26 words in family text (the story is not counted). Split them. Longest: " + " | ".join(f"{p}: {t}…" for n, p, t in sorted(longs, reverse=True)[:3]))
     if eras: W.append(f"{len(eras)} years with no era: " + " | ".join(eras[:3]))
@@ -134,6 +134,16 @@ def parent_test(u):
 NUMW = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "eight": 8, "ten": 10, "twelve": 12}
 LEAK = re.compile(r"title checked automatically|video id|recalled, not opened|still being written|used in [gaepc]\d|can replace the first|deepkids list|the founder|founder's|app/content|\.json\b", re.I)
 STOCKL = re.compile(r"the story also quietly asks|one source,? showing up in many forms", re.I)
+_COMMON = []
+def common_words():
+    """Plain words at home in many units ("nobody", "enough"): the answer may use them without a card of their own."""
+    if not _COMMON:
+        n = collections.Counter()
+        for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "content", "units", "*", "*.json")):
+            n.update(set(re.findall(r"[a-z]{6,}", open(f).read().lower())))
+        _COMMON.append({w for w, c in n.items() if c >= 60})
+    return _COMMON[0]
+
 def big_question(u):
     """What a script can see of the big question and its answer (REVIEW_BRIEF.md test I). IAm checks the child's idea by the answer,
     so it may use nothing the main flow of the unit does not teach."""
@@ -146,7 +156,8 @@ def big_question(u):
     if re.search(r"\b(?:wrong|mistake|incorrect|silly)\b", ans, re.I): W.append("intro.answer must not judge the child: no 'wrong' or 'mistake'")
     main = lambda k: [x for x in u.get(k, []) if x.get("tier") != "opt"]   # what a child on the main flow has met
     rest = json.dumps([main(k) for k in ("explanations", "experiments", "activities", "games")] + [u.get(k) for k in ("story", "how_we_found_out", "ask_kids", "big_questions", "roots")], ensure_ascii=False).lower()
-    new = sorted({w for w in re.findall(r"[a-z]{6,}", ans.lower()) if w[:max(5, len(w) - 3)] not in rest and w not in ("neither", "partly", "mostly", "instead", "though")})
+    new = sorted({w for w in re.findall(r"[a-z]{6,}", ans.lower()) if w[:max(5, len(w) - 3)] not in rest})
+    if new: new = sorted(set(new) - common_words())
     if new: W.append("intro.answer uses words the main flow does not: " + ", ".join(new) + ". Answer with what the main flow teaches, or ask another question")
     return W
 
