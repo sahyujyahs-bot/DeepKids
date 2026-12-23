@@ -1,6 +1,6 @@
 # The Story Of Everything
 
-Draft for the founder to read. Not in the app. The teller is Time, "she", all the way through. The order never changes: Consciousness is the infinite, a chaos in which everything cancels to zero. Awareness, the One, rises from it, within it and made of it. Everything else is the One taking shape: waves of energy, gathered into particles, then Space, Time and Gravity, then more particles, then the many. Nothing ever leaves Consciousness. Consciousness is not-two, infinite and chaos. Awareness brings two, order and the finite. From then on everything comes in opposites, and each is an essential part of the other: chaos and order, life and death, day and night, female and male, good and evil. (That good and evil need each other to be known never makes a cruelty all right, and the teller says so.) Time is born with the first particle, so she missed the first part. She watches the One become the many, and she says "I" only for herself. Sayings about time that people use ("not enough time", "Time takes everything") are hers to answer.
+Draft for the founder to read. Not in the app. The teller is Time, "she", all the way through. The order never changes: Consciousness is the infinite, a chaos in which everything cancels to zero. Awareness, the One, rises from it, within it and made of it. Everything else is the One taking shape: waves of energy, gathered into particles, then Space, Time and Gravity, then more particles, then the many. Nothing ever leaves Consciousness. Consciousness is not-two, infinite and chaos. Awareness brings two, order and the finite. From then on everything comes in opposites, and each is an essential part of the other: chaos and order, life and death, day and night, female and male, good and evil. The female came first, and the male came out of her. (That good and evil need each other to be known never makes a cruelty all right, and the teller says so.) Time is born with the first particle, so she missed the first part. She watches the One become the many, and she says "I" only for herself. Sayings about time that people use ("not enough time", "Time takes everything") are hers to answer.
 
 ## Before me
 
@@ -105,7 +105,11 @@ And when two opposites meet again, they do what seven and minus seven do. They a
 
 This was the first time I saw it, and I have seen it in everything since. Whatever comes into the world brings its other side with it.
 
-You will see it too, if you look. You would have no word for day if there were no night. A leaf falls and rots, and the next tree is fed by it, so living is made out of dying, and only what lives can die. Many beings begin when a female and a male meet, and neither could have begun them alone. Each of those two was once made from both. An earthworm does not even choose, and is female and male at once. Every dance is wild and has a beat. Without the wildness it would be marching, and without the beat it would be falling about.
+You will see it too, if you look. You would have no word for day if there were no night. A leaf falls and rots, and the next tree is fed by it, so living is made out of dying, and only what lives can die.
+
+Female and male are two sides as well, and the female came first. For more than a hundred crore years after life began, there were no males anywhere. A mother made a daughter out of her own body, and that daughter made another. Males came much later, and they came out of mothers. A queen bee still does it all by herself. She lays an egg that no male has had any part in, and out of it comes a son. Every boy, every bull and every rooster began in an egg that a female made. And an earthworm is both at once.
+
+Every dance is wild and has a beat. Without the wildness it would be marching, and without the beat it would be falling about.
 
 Even good and evil are like this. You could not know what kindness is, if nobody were able to be unkind. Now be careful with that one. It does not make a cruel thing all right. It means that when you are kind, you have chosen it.
 
@@ -165,6 +169,7 @@ It was not perfectly smooth. That is what saved us.
 
 ### What people have found
 - Light can turn into a pair of opposite particles, and a pair can turn back into light. Both are seen in laboratories.
+- Life made new life from one parent alone for more than a hundred crore years before eggs and sperm appeared. Queen bees still make sons from eggs with no father.
 - About 99 parts in 100 of the weight of protons and neutrons comes from energy, and only about 1 part from the quarks themselves.
 - The first light is still here. Arno Penzias and Robert Wilson picked it up in 1964 by accident, as a hiss in their radio antenna.
 - How cool must it be before electrons settle down with their atoms? The sum that answers this was worked out in 1920 by Meghnad Saha in Calcutta. He came from a poor family in a village near Dhaka, and was made to eat apart from other students because of his caste.
@@ -178,6 +183,7 @@ It was not perfectly smooth. That is what saved us.
 - The Samkhya thinkers of India taught that the world unfolded when three tendencies, which had been in perfect balance, fell out of balance. They were not talking about particles. The shape of the thought is close.
 - The Tao Te Ching (2) says that we know beauty because there is ugliness, and that long and short, high and low, before and after all make each other. In India, Ardhanarishvara is shown as one body, half woman and half man.
 - Zarathushtra, the teacher from ancient Iran whom Parsis follow, saw good and evil differently. He taught that they are truly opposed, that good does not need evil, and that each of us must choose the good.
+- Time calls the first parents mothers, as biologists do when they speak of a "mother cell" and her "daughter cells". Many biologists would add that those first parents were neither female nor male, because each word only has a meaning once there is the other.
 - Others say that the leftover was only luck, and that luck needs no meaning.
 
 ### To wonder about together
