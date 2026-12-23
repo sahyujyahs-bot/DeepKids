@@ -393,12 +393,12 @@ function stepTicked(u, id) {
 const upcomingKeys = () =>
   S.unschool
     ? [...uwGoingIds(), ...uwPicks().map((p) => p.id)].map((id) => "unit|" + id)
-    : S.subjects.flatMap((s) =>
-        plannedUnits(s)
-          .filter((u) => rank[statusOf(u.k)] < 2)
-          .slice(0, 12)
-          .map((u) => u.k),
-      );
+    : S.subjects.flatMap((s) => upNext(s).map((u) => u.k));
+// the next lessons of a subject that are not finished
+const upNext = (s) =>
+  plannedUnits(s)
+    .filter((u) => rank[statusOf(u.k)] < 2)
+    .slice(0, 12);
 // the book lessons whose work can be on the list: anything begun, queued or quizzed, and with `all` what is coming up
 function boardWorkKeys(all) {
   const refK = (r) => {
