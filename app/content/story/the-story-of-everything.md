@@ -125,7 +125,7 @@ I want you to know what antimatter is, because the name makes it sound like a mo
 
 We said ripples, particles, matter, anti-particles and anti-matter. Let's name some of them. Because these are what makes you and everything around you.
 
-We saw above that a photon is a ripple. It is. Photons are what make light. But we don't call photons matter. Because the name matter is saved only for those particles that make things and beings. That's just how humans chose to name it. I have to say, I understand the deepest mysteries of the Universe. But humans, I find baffling. They do more crazy things than even the hottest stars and nebulas. Photons have anti-particles too. But it is the photon itself. When we reverse everything that could be reversed inside a photon, we get the same photon. Like a palindrome. You write Malayalam in reverse and you get the same word. Photons are also like that.
+We saw above that a photon is a ripple. It is. Photons are what make light. But we don't call photons matter. Because the name matter is saved only for those particles that make things and beings. That's just how humans chose to name it. I have to say, I understand the deepest mysteries of the Universe. But humans, I find baffling. They do more crazy things than even the hottest stars and nebulas. Photons have anti-particles too. But it is the photon itself. When we reverse everything that could be reversed inside a photon, we get the same photon. Like a palindrome. You write Malayalam in English, it spells the same in reverse too. Photons are also like that.
 
 Another particle is the **electron**. You know electrons already. They are what runs as current through the wires in your house. Each electron has a minus, which is called its **electric charge**. They are buzzing inside your body too. The electron's opposite is the **positron**, and it has a plus charge. Electrons are considered matter and positron, antimatter.
 
@@ -143,7 +143,7 @@ Three quarks arranged slightly differently make a **neutron**, which has no char
 
 There are more particles that humans have discovered. There may be more than what's known too. But for now, we will stop the list here.
 
-All these particles formed before I was a thousandth of a second old. There were protons and antiprotons, neutrons and antineutrons, electrons and positrons. Each had its opposite. And each of them in billions.
+All these particles formed before I was a thousandth of a second old. There were protons and antiprotons, neutrons and antineutrons, electrons and positrons. Each had its opposite. And each of them in too many billions to count. These are the entire stock of particles alive even today. Nothing new has been made since and none of them have died. They change forms into one another, but the sum total of all the particles have stayed constant.
 
 I have seen this in everything since. Whatever comes brings its other side with it.
 
@@ -165,7 +165,7 @@ I could see where this was going. If all the matter met all the antimatter, ther
 
 That is very nearly what happened.
 
-Imagine a hall full of dancers. On one side are a hundred crore antidancers. They walk to the middle, find their partners, and leave together in a flash of light. At the end the hall should be empty. But there were few dancers still standing there, looking around.
+Imagine a hall full of dancers on one side and "anti-dancers" on the other side. They walk to the middle, find their partners, and leave together in a flash of light. At the end the hall should be empty. But there were a few dancers still standing there, looking around.
 
 It was the same with the protons, neutrons and electrons. The antiprotons were gone, and the antineutrons, and the positrons. A few protons, a few neutrons and a few electrons were left, with nobody to meet and annihilate with.
 
@@ -173,7 +173,7 @@ Why was there extra? I have told you that nothing comes without its opposite, an
 
 It could have gone the other way. If there had been extra antimatter, there would still be stars, and rivers, and somebody reading this, all made of the other kind. They would call themselves matter. They would call you the opposite.
 
-But, you don't think antimatter has gone from the world. There is a banana in your kitchen, perhaps. There is **potassium** in it, and a very little of that potassium is **radioactive**, which means that it changes by itself and throws something out. Every hour or two, what it throws out is a positron. It goes hardly any distance before it meets an electron. Then there is a flash, much too small for you to see, and they are both light. It is the oldest thing I ever watched, and it is still going on in the fruit bowl, next to the oranges.
+But don't think antimatter has gone from the world. Chaos is always looming. There is a banana in your kitchen, perhaps. There is **potassium** in it, and a very little of that potassium is **radioactive**, which means that it changes by itself and throws something out. Every hour or two, what it throws out is a positron. It goes hardly any distance before it meets an electron. Then there is a flash, much too small for you to see, and they are both light. It is the oldest thing I ever watched, and it is still going on in the fruit bowl, next to the oranges.
 
 But I was telling you about the ones who were left in that hall. Here, for the first time, was something that stayed. If everything vanishes at once, nobody has a yesterday. Now somebody did. I rejoiced.
 
