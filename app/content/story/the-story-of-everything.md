@@ -4,6 +4,10 @@ Draft for the founder to read. Not in the app. The teller is Time, "she", all th
 
 The founder's rules for the human chapters: The Buddha is not in the story. No teacher, king or scientist is above question. Godmen, and the worship of men, are only ever shown for the harm they do, with no "but he also did good"; everything said about them must be true and checked. That an idea found some use does not make it right. Of every invention, system and belief, celebrated ones most of all (farming too), Time asks who paid for it, who gains from it, who was hurt, and whether it lifts males over females or humans over the rest of nature. The scale has been tipped towards human males for very long, and this story openly puts weight on the other side. Cruelty is told plainly, whoever it is done to: other animals, plants, females of every species, women, people of colour, people held down by race or caste. Caste violence is never accepted as a defence of killing animals.
 
+Two kinds of surrender, in the founder's words. The godman's kind is obeying a man out of fear. The true kind is "to trust from a place of love and honesty, and to love and honesty": not minding what tomorrow brings, because good and bad are our ideas and not the universe's, and choosing each moment from oneness, "without past or future or adjectives or agendas". Men come to oneness by surrendering in love to the feminine, in women, in music, in nature: "not master music, not master anything, surrender".
+
+Lies told to boys are pulled out by the root wherever they come up: that girls cry a lot, that crying is wrong, that girls are weak, that emotions are wrong, that boys are logical and girls emotional.
+
 ## Before me
 
 My name is Time. I am going to tell you the story of everything, and I am the right one to tell it, because I was there for all of it. I have never once been late. Whenever I arrive, that is when it is.
