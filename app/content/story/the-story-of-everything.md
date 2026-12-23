@@ -340,13 +340,13 @@ Let me show you the inside of a star. It is made of the gas that rolled together
 
 After a long while, the hydrogen in the middle was nearly finished, though there was still plenty farther out. Less light and heat came from the middle to push outwards. So the middle was squeezed tighter, and that made it hotter still. At last it was hot enough for the helium nuclei to join as well.
 
-Each helium nucleus has two protons. When two helium nuclei join, they make a nucleus with four protons, which is called **beryllium**. But this kind of beryllium breaks apart again almost at once, in far less than a blink. There is only one way to get any further. A third helium nucleus has to come along and join the other two before they break apart. If it does, then two and two and two make six. A nucleus with six protons is **carbon**.
+Each helium nucleus has two protons. When two helium nuclei join, they make a nucleus with four protons, which is called **beryllium**. But this kind of beryllium breaks apart again almost at once, in far less than a blink. There is only one way to get any further. A third helium nucleus has to come along and join the other two before they break apart. If it does, then two protons and two protons and two protons make six protons. A nucleus with six protons is **carbon**.
 
 An old name for a helium nucleus is an "alpha particle", so three of them joining is called the **triple-alpha process**.
 
 Carbon matters a great deal to you. Every leaf is built on it. So is every bee, and every one of your eyelashes. And there is only carbon because, now and then, a third helium nucleus arrives in time. So when somebody tells you that being punctual does not matter, you may tell them about carbon.
 
-When one more helium nucleus joins a carbon nucleus, six and two make eight, and that is **oxygen**. In the biggest stars it kept going, to **neon** with ten protons, **magnesium** with twelve and **silicon** with fourteen. Do you see what was happening? Nothing new was being added. Every element is made of the same protons, neutrons and electrons, and the only difference is how many. Gold is not a different stuff from the air. It is the same stuff, in a different number. The number of protons is called the **atomic number**. For gold it is 79.
+When one more helium nucleus joins a carbon nucleus, its two protons are added to carbon's six. That makes eight protons, and a nucleus with eight protons is **oxygen**. In the biggest stars it kept going, to **neon** with ten protons, **magnesium** with twelve and **silicon** with fourteen. Do you see what was happening? Nothing new was being added. Every element is made of the same protons, neutrons and electrons, and the only difference is how many. Gold is not a different stuff from the air. It is the same stuff, in a different number. The number of protons is called the **atomic number**. For gold it is 79.
 
 Each new element needed more heat than the one before, and was used up faster. A great star may take close to a crore of years to use up the hydrogen in its middle. It uses up its silicon in about a day.
 
@@ -356,7 +356,7 @@ Iron is where it stops. Until then, each time nuclei joined, there was a little 
 
 Now there was nothing pushing outwards from the middle. There was only the falling. The star had been balanced for its whole life, and its middle fell in, in less than a second.
 
-The middle was squeezed until it could not be squeezed any more, and there it stopped, hard. The rest of the star came crashing down on it, and was flung out again into space. For some weeks that one star shone as bright as a whole galaxy. That is a **supernova**. All that it had made in its life, the carbon and the oxygen, the calcium and the iron, it threw out into the dark. And out there it was cool, so each new nucleus gathered its electrons round it, six for carbon, eight for oxygen, twenty-six for iron, and they were atoms.
+The middle was squeezed until it could not be squeezed any more, and there it stopped, hard. The rest of the star came crashing down on it, and was flung out again into space. For some weeks that one star shone as bright as a whole galaxy. That is a **supernova**. All that it had made in its life, the carbon and the oxygen, the calcium and the iron, it threw out into the dark. And out there it was cool, so each new nucleus gathered its electrons round it, one electron for each proton: six electrons for carbon, eight for oxygen, twenty-six for iron. Then they were whole atoms.
 
 People blame me for endings. They say that Time takes everything. So I have thought about that star for a long while. It was gone, and there would never be that one again. I do not go back, not even for a star. But if it had kept what it made, there would have been nothing but stars, for ever. There would have been nobody to look up at them.
 
