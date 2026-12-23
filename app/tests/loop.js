@@ -431,10 +431,7 @@ const out = [];
   await p.click('#fxTutor [data-tut="send"]');
   await wait(400);
   const t = await p.evaluate((id) => ({ i: fxSt().idea[id]?.first, told: TOLD[0], say: TUT.chat.at(-1).t }), ID);
-  ok(
-    "IAm is told to ask it",
-    /The big question: Flying thousands/.test(t.told) && /not asked yet/.test(t.told),
-  );
+  ok("IAm is told to ask it", /The big question: Flying thousands/.test(t.told) && /not asked yet/.test(t.told));
   ok(
     "what they tell him is kept as their first idea, and not read out",
     t.i?.t === "They hide in caves" && t.i.by === "iam" && !/caves/.test(t.say),

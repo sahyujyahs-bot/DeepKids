@@ -7,8 +7,8 @@
   "art": "A street with an ambulance passing a child, sound waves drawn close together in front of the ambulance and far apart behind it."
  },
  "intro": {
-  "hook": "Say 'eeeee' on one steady note. Now say 'eeeee-yooow', letting the note fall in the middle. Which one sounds like an ambulance going past you?",
-  "text": "Almost everybody picks the second. Yet the siren on the roof of the ambulance did not change when it passed you. If you had been sitting next to the driver, you would not have heard the note fall. Today you will find out why a warning sound matters so much, and then where that falling note comes from. You will make it happen yourself, with a steady sound on the end of a string. A grown-up does the swinging.",
+  "hook": "An ambulance races past you, and the note of its siren falls: eeeee-yooow. But the driver, sitting right under the siren, hears no fall at all. How can both of you be right?", "again": "The note of a siren falls as the ambulance passes you, but the driver hears no fall at all. How can both of you be right?", "answer": "The siren itself never changes. In front of the moving ambulance the sound waves are crowded together, so more of them reach you each second and the note is higher. Behind it they are spread out, so fewer reach you and the note is lower. The driver moves along with the siren, so for the driver the waves are not crowded or spread out. What you hear depends on how you and the siren are moving towards or away from each other.",
+  "text": "The siren on the roof of the ambulance did not change when it passed you. If you had been sitting next to the driver, you would not have heard the note fall. Today you will find out why a warning sound matters so much, and then where that falling note comes from. You will make it happen yourself, with a steady sound on the end of a string. A grown-up does the swinging.",
   "art": "A child with a hand cupped to one ear as an ambulance passes, and a wavy line above that runs level and then steps down."
  },
  "outcomes": [

@@ -126,7 +126,7 @@ def parent_test(u):
     for path, t in blocks:
         for sen in re.split(r"(?<=[.!?])\s+", t):
             w = set(re.findall(r"[a-z]{3,}", sen.lower()))
-            if len(w) < 7 or path.startswith(("terms", "worksheets", "quiz", "warmup", "jokes")) or ".setup" in path or path.endswith(("predict", "say", "kid", "do", "ask.q", "intro.again")): continue
+            if len(w) < 7 or path.startswith(("terms", "worksheets", "quiz", "warmup", "jokes")) or ".setup" in path or path.endswith(("predict", "say", "kid", "do", "ask.q", "intro.again", "intro.answer")): continue
             for w2, p2 in seen:
                 if p2 != path and len(w & w2) / len(w | w2) >= 0.75: dup.append(f"{p2} and {path}: {sen[:60]}…")
             seen.append((w, path))
