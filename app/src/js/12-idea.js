@@ -1,9 +1,9 @@
 /* The loop of a unit: the opening question is asked before anything is explained, asked again when the learning is done, and
    then the child teaches it to someone (12-teach.js). A unit has it when its intro has `again`, the question as it is asked the
-   second time, and `answer`, what the unit found out, shown once the child has answered again. What they said is kept in
-   S.fx.idea[unit]: { q, first, last, skip, feel, why, check, iam }, where check is how their answer compares ("same", "other" or
-   "unsure", their own word or IAm's) and iam is what he said about it. An answer that is not there yet brings the unit back in
-   the refresher (rfMix), without a word about mistakes. An answer is
+   second time, and `answer`, the idea a true answer holds. That is only for IAm to check by: no screen shows it. What they said
+   is kept in S.fx.idea[unit]: { q, first, last, skip, feel, why, check, iam }, where check is what IAm made of the last answer
+   ("same", "other" or "unsure") and iam is what he said about it. An answer that is not there yet brings the unit back in the
+   refresher (rfMix), without a word about mistakes. An answer is
    { t: words, pad: it has a drawing, pic: a photo, d: the day, by: "iam" when it was said to IAm }. */
 const loopOn = (u) => !!u.intro?.again;
 // a place in a card that is filled when the card is on the screen, and again whenever the child does something in it
@@ -62,51 +62,41 @@ function ideaKept(u) {
   if (!H.first) return `<button class="link sm" data-fx="ideaedit" data-w="first">Say what you think</button>`;
   return `${ideaShown(u, "first")}${H.last ? "" : `<p class="fxsm">Kept for later. <button class="link sm" data-fx="ideaedit" data-w="first">Change it</button></p>`}`;
 }
-// how the child's last answer compares with what the unit found out: by their own reading, or IAm's when he is asked
-const IDEACHECK = { same: "Mine says the same", other: "Mine is different", unsure: "I'm not sure" };
-function ideaFound(u) {
+// with AI credits IAm reads the last answer, and puts right then and there what is mixed up
+function ideaIam(u) {
   const H = ideaOf(u.id);
-  return `<div class="ideafound"><b>What we found out</b><p>${esc(u.intro.answer)}</p></div>
-    ${
-      H.iam
-        ? `<div class="teachiam">${iamFace("mini")}<p>${esc(H.iam)}</p></div>`
-        : `<p><b>Is that what you said?</b></p><div class="fxrow">${Object.entries(IDEACHECK)
-            .map(
-              ([k, v]) =>
-                `<button class="chip" data-fx="ideacheck" data-v="${k}" aria-pressed="${H.check === k}">${v}</button>`,
-            )
-            .join("")}</div>${
-            H.last.t && fxTutorOn()
-              ? `<button class="btn soft sm" data-fx="ideaiam"${ui.ideaBusy ? " disabled" : ""}>${ui.ideaBusy ? "IAm is reading…" : "Ask IAm to check"}</button><p class="fxsm">Your words go to Claude, an AI made by Anthropic, without your name. Uses AI Tutor credits.</p>`
-              : ""
-          }`
-    }
-    ${H.check && H.check !== "same" ? `<p>Ideas take time to grow. We'll come back to this one together in the refresher.</p><button class="link sm" data-fx="idealook">Look at the core ideas</button>` : ""}`;
+  if (H.iam) return `<div class="teachiam">${iamFace("mini")}<p>${esc(H.iam)}</p></div>`;
+  if (!H.last.t || !fxTutorOn()) return "";
+  return `<button class="btn soft sm" data-fx="ideaiam"${ui.ideaBusy ? " disabled" : ""}>${ui.ideaBusy ? "IAm is reading…" : "Ask IAm to check"}</button><p class="fxsm">Your words go to Claude, an AI made by Anthropic, without your name. Uses AI Tutor credits.</p>`;
 }
-// "same" takes back a tap made by mistake, but not what was mixed up when the child taught the unit
-function ideaChecked(u, v) {
+// the idea is not there yet: IAm found something mixed up, or the child is not sure
+const ideaMixed = (id) => {
+  const H = ideaOf(id);
+  return H.check ? H.check !== "same" : H.feel === "unsure";
+};
+// that brings the unit back in the refresher; taken back when neither the answer nor the child's lesson is mixed up any more
+function ideaMark(u) {
   const k = "unit|" + u.id;
-  fxSt().idea[u.id].check = v;
-  if (v !== "same") rfMix(k, true);
+  if (ideaMixed(u.id)) rfMix(k, true);
   else if (!taughtOf(u.id).some(taughtMixed)) rfMix(k, false);
   save();
 }
-// the two answers side by side, what the unit found out, and what the child makes of it
+// the two answers side by side, what IAm says, and what the child makes of it
 function ideaBoth(u) {
-  const H = ideaOf(u.id);
-  return `<div class="ideatwo">${H.first ? ideaShown(u, "first") : ""}${ideaShown(u, "last")}</div>${ideaFound(u)}
-    ${
-      H.first
-        ? `<p><b>What happened to your idea?</b></p><div class="fxrow">${Object.entries(IDEAFEEL)
-            .map(
-              ([k, v]) =>
-                `<button class="chip" data-fx="ideafeel" data-v="${k}" aria-pressed="${H.feel === k}">${v}</button>`,
-            )
-            .join(
-              "",
-            )}</div>${H.feel ? `<label class="fxnote"><b>What made you think so?</b><textarea rows="2" data-idea="why" placeholder="One line is enough">${esc(H.why || "")}</textarea></label>` : ""}`
-        : `<p class="fxsm">You skipped this at the start, so there is no first idea to put beside it.</p>`
-    }`;
+  const H = ideaOf(u.id),
+    chips = H.first ? IDEAFEEL : { more: IDEAFEEL.more, unsure: "I'm not sure" };
+  return `<div class="ideatwo">${H.first ? ideaShown(u, "first") : ""}${ideaShown(u, "last")}</div>${ideaIam(u)}
+    <p><b>${H.first ? "What happened to your idea?" : "How sure are you now?"}</b></p><div class="fxrow">${Object.entries(
+      chips,
+    )
+      .map(
+        ([k, v]) =>
+          `<button class="chip" data-fx="ideafeel" data-v="${k}" aria-pressed="${H.feel === k}">${v}</button>`,
+      )
+      .join("")}</div>
+    ${H.feel ? `<label class="fxnote"><b>What made you think so?</b><textarea rows="2" data-idea="why" placeholder="One line is enough">${esc(H.why || "")}</textarea></label>` : ""}
+    ${ideaMixed(u.id) ? `<p>Ideas take time to grow. We'll come back to this one together in the refresher.</p><button class="link sm" data-fx="idealook">Look at the core ideas</button>` : ""}
+    ${H.iam ? "" : `<button class="link sm" data-fx="ideaedit" data-w="last">Change my answer</button>`}`;
 }
 // what is being typed is kept as it is typed, so leaving the card does not lose it
 function ideaType(e) {
@@ -248,11 +238,6 @@ Object.assign(FXACT, {
     ideaDraft(b.dataset.w);
     loopFill();
   },
-  ideacheck(b, { u }) {
-    ideaChecked(u, b.dataset.v);
-    b.dataset.v === "same" ? smallWin() : sfx("tap");
-    loopFill();
-  },
   idealook(b, { u }) {
     fxOpen(u.id, false, "", "", "explanations");
   },
@@ -264,7 +249,8 @@ Object.assign(FXACT, {
       const r = await iamReads(u, H.last.t);
       if (!r?.say) throw new Error("empty");
       fxSt().idea[u.id].iam = String(r.say).slice(0, 700);
-      ideaChecked(u, IDEACHECK[r.now] ? r.now : "unsure");
+      fxSt().idea[u.id].check = r.now === "same" || r.now === "other" ? r.now : "unsure";
+      ideaMark(u);
     } catch (e) {
       toast(aiError(e), 5000);
     }
@@ -273,7 +259,7 @@ Object.assign(FXACT, {
   },
   ideafeel(b, { u }) {
     fxSt().idea[u.id].feel = b.dataset.v;
-    save();
+    ideaMark(u);
     sfx("tap");
     loopFill();
   },

@@ -93,17 +93,18 @@ Is any point made twice in different words, in any two places (summary, explanat
 Do the required and recommended parts give a complete, satisfying way through the unit? Do the parts build on each other, in a sensible order? Would a parent know what to do next at every moment? Does the unit read like one voice?
 
 ### I. The big question and its answer (units with `intro.again`)
-"What we found out" is shown to the child as the true answer, and the child, or IAm, measures the child's own answer by it. A fault here tells a child who is right that they are not. Nobody checks it after you, so take it one sentence at a time and write down for each:
-1. **Where the unit teaches it**: the card or experiment. If no card does, the unit has a gap: teach it there, or take it out of the answer.
-2. **What backs it outside the unit**: a review, a textbook or a science body, looked up now and not remembered. If you can't find one, the sentence goes.
-3. **How it could be untrue**: is a "most", "some" or "often" missing? Does it hold for every example it names? Is a cause given that is only half the cause? Does it hide something scientists still argue about?
+`intro.answer` is the idea a true answer holds. No screen shows it: IAm checks the child's idea by it, never the wording. A fault here tells a child who is right that they are not. Nobody checks it after you, so take it one sentence at a time:
+1. **Where the main flow teaches it**: name the required or recommended card, experiment, activity, game or story. If only an optional part teaches it, or none does, take it out. If the question can't be answered without it, change the question. Don't add new facts to the unit for it.
+2. **How it could be untrue**: is a "most", "some" or "often" missing? Is a cause given that is only half the cause? Does it hide something scientists still argue about? If you doubt a claim the unit makes, look it up and list it under "Needs".
 
-Then read it whole:
-- Does it answer every part of the question that was asked ("where" and "what do they do", or "why do you think so")?
-- Does it go against any card, quiz answer, "Is this true?" claim or perspective in the unit?
-- Would a child's true answer in other words, or a shorter one, still look the same as this one?
-- Does the picture, the hook or the title give the answer away before the child has said what they think?
-- Is it 3 to 6 short sentences, with nothing named that the child has not met?
+Then the question:
+- **Does it carry the essence of the unit?** Say in one sentence what a child must carry away for life from this unit's main flow. The question is the one that sentence answers. If a child could answer it well and still have missed the point of the unit, it is the wrong question.
+- **Does it need deep understanding?** It asks why, how, or what would happen and why. It is never a quip, a riddle, a trick, a fact to recall, a word to know, or general knowledge that a child could answer without the unit. Not a yes or no alone, and not settled by trying one thing.
+- Does a child have a guess about it before the unit, and a clearly better answer after it?
+- **Can a child who finished only the main flow answer it?** Walk the main flow in order, and name the parts that build the answer, step by step. If they don't add up to it, say so under "Needs": either the question is wrong or the main flow is missing its own point.
+- Does the answer answer every part of it?
+- Does the answer go against any card, quiz answer, "Is this true?" claim or perspective?
+- Does the hook's lead-in or the question itself give the answer away?
 
 ## The report (short)
 
@@ -111,7 +112,7 @@ Then read it whole:
 Unit: <id>
 Verdict: READY or HOLD (HOLD only for things listed under "Needs", never for wording)
 Fixed: <number> fixes. The five that mattered most, each with before and after in a few words.
-The big question: each sentence of the answer, with the card that teaches it and the source that backs it.
+The big question: each sentence of the answer, with the main-flow part that teaches it.
 Needs the writer or the founder: <science to verify, an experiment you could not confirm, a missing part. Each with the exact place>
 Checker: <what is left in the script's findings and why it is right to leave it>
 ```

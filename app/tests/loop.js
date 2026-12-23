@@ -87,7 +87,7 @@ const out = [];
   const first = await p.evaluate((id) => fxSt().idea[id], ID);
   ok(
     "the idea is kept with the question, the words, the drawing and the day",
-    /winter birds/.test(first.q) && first.first.t.endsWith("winter") && first.first.pad && !!first.first.d,
+    /hard and dangerous/.test(first.q) && first.first.t.endsWith("winter") && first.first.pad && !!first.first.d,
   );
   ok("then the card goes on", await p.evaluate(() => !document.querySelector(".ideamore").hidden));
   await shot("2-first-idea-kept");
@@ -104,16 +104,16 @@ const out = [];
   await wait(200);
   const both = await text(".fxloop");
   ok("then both ideas are side by side", /sleep in the mud/.test(both) && /far north/.test(both));
-  ok("what the unit found out is shown then and there", /What we found out/.test(both) && /store fat/.test(both));
+  ok("the expected answer is on no screen", !/trip pays off/.test(await text("#fxDlg")));
   const mixed = () => p.evaluate((id) => !!S.rfm?.["unit|" + id]?.mix, ID);
-  await p.click('[data-fx="ideacheck"][data-v="other"]');
+  await p.click('[data-fx="ideafeel"][data-v="unsure"]');
   ok(
-    "an answer that is different brings the unit back in the refresher",
+    "a child who is not sure gets the unit back in the refresher",
     (await mixed()) && /in the refresher/.test(await text(".fxloop")),
   );
   ok("the word mistake or wrong is never said to the child", !/mistake|wrong/i.test(await text(".fxloop")));
-  await shot("4a-mine-is-different");
-  await p.click('[data-fx="ideacheck"][data-v="same"]');
+  await shot("4a-not-sure");
+  await p.click('[data-fx="ideafeel"][data-v="more"]');
   ok("a tap made by mistake can be taken back", !(await mixed()));
   // with credits, IAm reads the answer and puts it right
   const read = async (now, say) => {
@@ -137,8 +137,8 @@ const out = [];
   };
   await read("fail");
   ok(
-    "if the AI fails nothing is marked and the child can still check by eye",
-    !(await mixed()) && !!(await p.$('[data-fx="ideacheck"]')),
+    "if the AI fails nothing is marked and can be asked again",
+    !(await mixed()) && !!(await p.$('[data-fx="ideaiam"]')),
   );
   await read("other", "You saw that food matters. Birds do stop on the way, at lakes, to eat.");
   ok(
@@ -147,7 +147,7 @@ const out = [];
   );
   ok(
     "he is given the answer and the child's words, not the child's name",
-    await p.evaluate(() => /far north/.test(READ) && /store fat/.test(READ) && !/Liri/.test(READ)),
+    await p.evaluate(() => /far north/.test(READ) && /trip pays off/.test(READ) && !/Liri/.test(READ)),
   );
   await shot("4b-iam-corrects");
   await read("same", "Yes, the long days and the food are why.");
@@ -433,7 +433,7 @@ const out = [];
   const t = await p.evaluate((id) => ({ i: fxSt().idea[id]?.first, told: TOLD[0], say: TUT.chat.at(-1).t }), ID);
   ok(
     "IAm is told to ask it",
-    /The big question: Where are our winter birds/.test(t.told) && /not asked yet/.test(t.told),
+    /The big question: Flying thousands/.test(t.told) && /not asked yet/.test(t.told),
   );
   ok(
     "what they tell him is kept as their first idea, and not read out",
@@ -460,7 +460,7 @@ const out = [];
     t2.i.last?.t === "They never stop" &&
       t2.i.check === "other" &&
       !!t2.mix &&
-      /store fat/.test(t2.told) &&
+      /trip pays off/.test(t2.told) &&
       !/CHECK/.test(t2.say),
   );
   await p.evaluate(() => document.getElementById("fxTutor").close());

@@ -280,7 +280,7 @@ async function pupAskAI(u, prompt, said) {
     log: { kind: "tutor", question: said.slice(0, 500), place: "tutor:" + u.id },
   });
 }
-// IAm reads the child's last answer to the unit's big question, and puts right then and there what is mixed up
+// IAm reads the child's last answer to the unit's big question: the idea counts, never the wording
 const iamReads = (u, said) =>
   pupAskAI(
     u,
@@ -289,10 +289,11 @@ const iamReads = (u, said) =>
 ${pupFacts(u)}
 
 THE BIG QUESTION: ${u.intro.again}
-WHAT THE UNIT FOUND OUT: ${u.intro.answer}
+THE IDEA A TRUE ANSWER HOLDS (for you only): ${u.intro.answer}
 THE CHILD'S ANSWER: """${said}"""
 
-"now": "same" if nothing in the answer goes against what the unit found out. A short or simple answer that is true is "same", and so is a view on anything still argued about. "other" if something in it goes against what the unit found out. "unsure" if they say they don't know, or you can't tell what they meant.
+Judge only whether the child has the idea. There are many true ways to say it: other words, another example, only part of it, or a short answer are all fine, and nothing has to match the wording above.
+"now": "same" if the heart of the idea is there and nothing goes against it. A view on anything still argued about is "same" too. "other" if something in it goes against the idea. "unsure" if they say they don't know, or you can't tell what they meant.
 "say": 2 to 4 short sentences. First the part they have understood, in their own words. Then, only if something is mixed up, say plainly how it really is and why, reminding them of something they did or saw in this unit. If it is all true, add nothing to correct. No question at the end.
 Return only JSON: {"now":"same","say":"…"}`,
     said,
@@ -529,8 +530,7 @@ Object.assign(ACT, {
     const note = b.closest(".teachask")?.querySelector("[data-teachnote]")?.value.trim();
     w.heard = { v, d: today, ...(note ? { note } : {}) };
     // the parent's word settles this lesson; another mix-up in the unit still brings it back
-    if (v === "ok" && !taughtOf(w.k.slice(5)).some(taughtMixed) && (ideaOf(w.k.slice(5)).check || "same") === "same")
-      rfMix(w.k, false);
+    if (v === "ok" && !taughtOf(w.k.slice(5)).some(taughtMixed) && !ideaMixed(w.k.slice(5))) rfMix(w.k, false);
     if (v === "mix") rfMix(w.k, true);
     v === "ok" ? smallWin() : sfx("ok");
     toast(

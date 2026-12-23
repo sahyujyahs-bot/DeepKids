@@ -274,7 +274,7 @@ function tutMetLine() {
 function tutIdeaLine(u) {
   if (!loopOn(u)) return "";
   const H = ideaOf(u.id);
-  return `\nThe big question: ${H.first ? `the child's first idea (${fmt(H.first.d)}) was: ${H.first.t ? `"${H.first.t}"` : "a drawing, which you can't see"}. Don't ask it again until the part "The same question again".` : H.skip || TUT.part !== "intro" ? "they gave no first idea. That is fine." : "not asked yet."}${H.last ? ` Their idea at the end: "${H.last.t}".` : ""}${TUT.part === "again" ? ` What the unit found out: "${u.intro.answer}"` : ""}`;
+  return `\nThe big question: ${H.first ? `the child's first idea (${fmt(H.first.d)}) was: ${H.first.t ? `"${H.first.t}"` : "a drawing, which you can't see"}. Don't ask it again until the part "The same question again".` : H.skip || TUT.part !== "intro" ? "they gave no first idea. That is fine." : "not asked yet."}${H.last ? ` Their idea at the end: "${H.last.t}".` : ""}${TUT.part === "again" ? ` The idea a true answer holds (for you only, never read it out): "${u.intro.answer}"` : ""}`;
 }
 function tutPrompt(said, start, carry, mic) {
   const T = TUT,
@@ -348,7 +348,9 @@ function tutIdea(t, check) {
     w = TUT.part === "again" ? "last" : "first";
   if (!t || !loopOn(u) || (w === "first" && ideaOf(u.id).first)) return;
   ideaKeep(u, w, { t: t.slice(0, 1000), by: "iam" });
-  if (w === "last" && check) ideaChecked(u, check);
+  if (w !== "last" || !check) return;
+  fxSt().idea[u.id].check = check;
+  ideaMark(u);
 }
 function tutRemember(r) {
   const T = TUT,
