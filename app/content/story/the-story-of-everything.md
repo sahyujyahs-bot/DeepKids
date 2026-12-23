@@ -1,4 +1,4 @@
-# The Whole Story
+# The Story Of Everything
 
 Draft for the founder to read. Not in the app. One teller all the way through: the One, telling its own life as it becomes the many. The teller says "I" as a particle, a star, RNA, a cell, a whale, a person, and at the end is the child who is reading.
 
