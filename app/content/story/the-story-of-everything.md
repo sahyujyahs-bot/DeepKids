@@ -1,6 +1,6 @@
 # The Story Of Everything
 
-Draft for the founder to read. Not in the app. The teller is Time, "she", all the way through. The order never changes: Consciousness is the infinite, a chaos in which everything cancels to zero. Because it holds every possibility at once, it holds its own opposite too: two, order and the finite. That is why the One comes, or why the One was always in it, and the story leaves that open. Awareness, the One, rises from it, within it and made of it. Everything else is the One taking shape: waves of energy, gathered into particles, then Space, Time and Gravity, then more particles, then the many. Nothing ever leaves Consciousness. Consciousness is not-two, infinite and chaos. Awareness brings two, order and the finite. From then on everything comes in opposites, and each is an essential part of the other: chaos and order, life and death, day and night, female and male, good and evil. The female came first, and the male came out of her. (That good and evil need each other to be known never makes a cruelty all right, and the teller says so.) Time is born with the first particle, so she missed the first part. She watches the One become the many, and she says "I" only for herself. Sayings about time that people use ("not enough time", "Time takes everything") are hers to answer.
+Draft for the founder to read. Not in the app. The teller is Time, "she", all the way through. The order never changes: Consciousness is the infinite, a chaos in which everything cancels to zero. Because it holds every possibility at once, it holds its own opposite too: two, order and the finite. That is why the One comes, or why the One was always in it, and the story leaves that open. Awareness, the One, rises from it, within it and made of it. Everything else is the One taking shape: waves of energy, gathered into particles, then Space, Time and Gravity, then more particles, then the many. Nothing ever leaves Consciousness. Consciousness is not-two, infinite and chaos. Awareness brings two, order and the finite. From then on everything comes in opposites, and each is an essential part of the other: chaos and order, life and death, day and night, female and male, good and evil. The female came first, and the male came out of her. (That good and evil need each other to be known never makes a cruelty all right, and the teller says so.) Today's science word is given for each thing, in bold, the first time it is told: first what happens, in Time's words, then the name people use. "Lessons that open from here" is the spine: each line is what happens in the story, then the lesson that goes deeper (the id without its level, so the app can open it at the child's own level). A science word is never given to Consciousness or the One, because science has none. Time is born with the first particle, so she missed the first part. She watches the One become the many, and she says "I" only for herself. Sayings about time that people use ("not enough time", "Time takes everything") are hers to answer.
 
 ## Before me
 
@@ -16,9 +16,9 @@ There was no dark. Dark is what you see when you have eyes and no lamp. There wa
 
 You will want to say, "So there was nothing." It was the other way round. There was everything.
 
-Think of a sea with no shore, no floor and no top. It has waves in it, of every size there can be, running in every direction there can be, all at once. No wave goes first. For every wave that rises, there is one that falls in the very same place. It is the wildest sea you can imagine. And if you could look at it, you would see it perfectly flat, because every wave is cancelled by another.
+Think of a sea with no shore, no floor and no top. It has waves in it, of every size there can be, running in every direction there can be, all at once. No wave goes first. For every wave that rises, there is one that falls in the very same place. It is the wildest sea you can imagine. And if you could look at it, you would see it perfectly flat, because every wave is cancelled by another. Waves in a pond can do this too, and so can sound and light. It is called **interference**.
 
-You can do this with numbers. Think of seven. Now think of its opposite, seven below zero. Put the two together and you get zero. Do it with a thousand and a thousand below zero. Zero again. Now take every number there is, for ever and ever, and put each one with its opposite. You have used all the numbers in the world. What does your page say?
+You can do this with numbers. Think of seven. Now think of its opposite, seven below zero, which is called **negative** seven. Put the two together and you get zero. Do it with a thousand and a thousand below zero. Zero again. Now take every number there is, for ever and ever, and put each one with its opposite. You have used all the numbers in the world. What does your page say?
 
 Zero. It looks empty, and nothing is missing from it.
 
@@ -28,7 +28,7 @@ It has a name. It is Consciousness.
 
 People use that word for the feeling of being awake inside one head. I do not mean that. There was no head yet, and nobody to be awake. I mean the sea itself, the one that everything rises from.
 
-And nothing in it was separate from anything else. There was no this and that, no inside and outside, no you and me. You could not even call it one, because you only say "one" when there might be two. Some very old teachers in India would only say what it was not. They said, "Not two."
+And nothing in it was separate from anything else. There was no this and that, no inside and outside, no you and me. You could not even call it one, because you only say "one" when there might be two. Some very old teachers in India would only say what it was not. They said, "Not two." The word for it is **non-duality**.
 
 And there was no me in it. I am what lets you say "first this, and then that". In that sea it was all at once. If everything happens together, nothing comes next.
 
@@ -54,19 +54,19 @@ What was there to be aware of? There was only the sea. So the One was aware of t
 
 But see what looking does. As soon as someone looks, there is the one who looks, and there is what they are looking at. It was all still the same sea, and now it had two sides, as a page has. Try to make a page with only one side. Tear it as thin as you like. There will always be the other.
 
-So with Awareness came two. And when there are two, you can tell this from that, and put one here and the other there. That is order. And things began to have edges. The sea has no end, but a whirlpool has one. You can put your finger on the place where it stops. What had no end had made something that did.
+So with Awareness came two. And when there are two, you can tell this from that, and put one here and the other there. That is order. Being two is called **duality**. And things began to have edges. The sea has no end, but a whirlpool has one. You can put your finger on the place where it stops. What had no end is called **infinite**, and it had made something **finite**, which means that it stops somewhere.
 
 Consciousness is the sea, and Awareness is the One who rose in it. Everything else in this story is what the One became.
 
-The One began to move in waves, and these did not cancel. People call that moving energy. Ask an honest scientist what energy is, and they will tell you that nobody knows. They can count it. They can watch it change from heat to movement to light. What it *is*, they are still asking. I like them for admitting it.
+The One began to move in waves, and these did not cancel. People call that moving **energy**, and the wide, still part that ripples, they call a **field**. Ask an honest scientist what energy is, and they will tell you that nobody knows. They can count it. They can watch it change from heat to movement to light. What it *is*, they are still asking. I like them for admitting it.
 
-There is a rule about those waves, and it is the strangest rule I know. They cannot be as small as they like. Each kind has a smallest ripple. You can have one of those, or two, or three. You can never have half. And if anything catches one, it catches the whole ripple, all at once, in one place.
+There is a rule about those waves, and it is the strangest rule I know. They cannot be as small as they like. Each kind has a smallest ripple, and it is called a **quantum**. You can have one of those, or two, or three. You can never have half. And if anything catches one, it catches the whole ripple, all at once, in one place.
 
 So the energy drew itself together, closer and closer.
 
 Here.
 
-That is a particle. People draw it as a tiny hard ball, and it is no such thing. It is a wave, gathered up enough to be counted. It is the One, being *a* one.
+That is a **particle**. People draw it as a tiny hard ball, and it is no such thing. It is a wave, gathered up enough to be counted. It is the One, being *a* one.
 
 And now look at what had happened. There had been no particle, and now there was a particle. It had been one way, and now it was another way.
 
@@ -76,15 +76,15 @@ That is all I am, you see. I am the difference between how it was and how it is.
 
 But nothing ever comes without its opposite. You saw that on your page. If you take a seven out of zero, a seven below zero has to come out too, or the sum goes wrong. So at the very same moment there was a second particle, and it was not here. It was over there.
 
-The one here was matter. The one there was antimatter. They were like twins, and each was the opposite of the other.
+The one here was **matter**. The one there was **antimatter**. They were like twins, and each was the opposite of the other.
 
-As soon as there is a here and a there, there is something between them, and that is my sister Space. She and I have never been apart. If you bend her, I bend too.
+As soon as there is a here and a there, there is something between them, and that is my sister Space. She and I have never been apart. If you bend her, I bend too. People have given up trying to talk about one of us without the other, and they call us **spacetime**.
 
-And the matter here and the antimatter there leaned towards each other. It was a very small lean. You would never have noticed it. That is Gravity, the third of us, who does to Space and me what a sleeping child does to a mattress. I will show you later how that works. For now, only remember that as soon as there were two, they were drawn towards each other.
+And the matter here and the antimatter there leaned towards each other. It was a very small lean. You would never have noticed it. That is **Gravity**, the third of us, who does to Space and me what a sleeping child does to a mattress. I will show you later how that works. For now, only remember that as soon as there were two, they were drawn towards each other.
 
-Then there were more, and all of them came the same way. There was never one alone. One of matter came with one of antimatter, and then another two, and another two, faster than I can say it. Everything was hotter than the inside of any star, and packed so close that the whole sky you can see would have fitted into a space smaller than a grain of sand. Where was that? It was right where you are sitting. It was also where the farthest star is now. Every place was there. It did not burst out into a big empty room. It was the room, and the room was growing.
+Then there were more, and all of them came the same way. There was never one alone. One of matter came with one of antimatter, and then another two, and another two, faster than I can say it. Everything was hotter than the inside of any star, and packed so close that the whole sky you can see would have fitted into a space smaller than a grain of sand. Where was that? It was right where you are sitting. It was also where the farthest star is now. Every place was there. It did not burst out into a big empty room. It was the room, and the room was growing. That is the **expansion of space**, and it has never stopped.
 
-People have a name for that moment. They call it the Big Bang, though there was no bang, and nobody to hear one.
+People have a name for that moment. They call it the **Big Bang**, though there was no bang, and nobody to hear one.
 
 In all that crowd, I kept my eye on the first two, the matter that was here and the antimatter that was over there. They were still leaning towards each other, and now they were getting close.
 
@@ -103,6 +103,7 @@ You know what happens when you put a seven and a seven below zero together.
 - Whether the whole universe adds up to zero. The physicist Edward Tryon suggested in 1973 that it might, and that it began as a tremble in emptiness. It is still an idea.
 
 ### What the wise have said, and who disagrees
+- Science has words that come close to the sea. In quantum physics a particle can hold several possibilities at once, which is called **superposition**, and empty space is never still, which is called the **quantum vacuum**. They are like the sea in some ways. They are not the same thing, and they are not a proof of it.
 - The Atharva Veda has two hymns to Kala, which means Time (19.53 and 19.54). In them, Time is where the sky, the Earth and all beings come from. In this story, Consciousness and the One come before her.
 - The Upanishads speak of one whole from which the whole world comes, and which stays whole (Isha Upanishad, opening verse). The Tao Te Ching says that the Tao gives birth to one, one to two, two to three, and three to all things (42). The sea of Consciousness, and Awareness rising in it, belong to this very old way of seeing. Physics has not shown it, and quantum physics does not prove it.
 - Is the curd already in the milk before it sets? The Samkhya thinkers of India said yes, a thing is always there in what it comes from, and only shows itself later. The Nyaya thinkers said no, the curd is truly new. It is the same question that Time asks about the One.
@@ -113,21 +114,32 @@ You know what happens when you put a seven and a seven below zero together.
 ### To wonder about together
 - Did the One come, or was the One always there? Can you tell which it was, if there was no time yet?
 
+### Lessons that open from here
+- Every number and its opposite make zero -> sci.nothing-and-forever.zero
+- A sea with no end -> sci.nothing-and-forever.infinity
+- Consciousness, and being aware -> sci.what-is-real.consciousness
+- Chaos, and how order comes -> sci.order-chaos.order-and-chaos
+- Energy moves in waves -> sci.energy.energy-around-us
+- A wave you can count is a particle -> sci.the-very-small.balls-and-ripples
+- Time is born -> sci.space-time.time
+- Space is born -> sci.space-time.space
+- The room begins to grow -> sci.story-of-universe.big-bang
+
 ## Matter and antimatter
 
 They met, and they were gone.
 
-Where there had been one of matter and one of antimatter, there was a flash of light. People have a word for this. They say that the two annihilated each other, and *annihilate* means "to make into nothing". It is not quite the right word. They did not become nothing. All that they had been went into the light.
+Where there had been one of matter and one of antimatter, there was a flash of light. People have a word for this. They call it **annihilation**, which means "making into nothing". It is not quite the right word. They did not become nothing. All that they had been went into the light. Light has a smallest ripple too, and that one is called a **photon**.
 
-And the light did not rest either. When two flashes struck each other hard enough, the light was gone, and there they were again, one of matter and one of antimatter.
+And the light did not rest either. When two photons struck each other hard enough, the light was gone, and there they were again, one of matter and one of antimatter. That is called **pair production**. Matter could turn into light, and light into matter, because they are the same thing in two shapes. Much later a man called Albert Einstein wrote that down in a very short line, **E = mc²**. The E is energy, and the m is **mass**, which is what makes a thing heavy.
 
-I want you to know what antimatter is, because the name makes it sound like a monster. It is not made of anything strange. It is energy gathered up small, exactly as matter is, and it weighs exactly the same. But everything in it that can be turned round is turned round. Where the matter one has a minus, the antimatter one has a plus. If you met a mango made of antimatter, it would look yellow and it would hang from its tree like any other. You could never eat it, though. The moment it touched your lip, that bit of the mango and that bit of you would be light.
+I want you to know what antimatter is, because the name makes it sound like a monster. It is not made of anything strange. It is energy gathered up small, exactly as matter is, and it weighs exactly the same. But everything in it that can be turned round is turned round. You know one kind of matter already, because it runs through the wires in your house. It is the **electron**, and it has a minus. The minus is called its **electric charge**. The electron's opposite is the **positron**, and it has a plus. If you met a mango made of antimatter, it would look yellow and it would hang from its tree like any other. You could never eat it, though. The moment it touched your lip, that bit of the mango and that bit of you would be light.
 
 This was the first time I saw it, and I have seen it in everything since. Whatever comes brings its other side with it.
 
 You will see it too, if you look. You would have no word for day if there were no night. A leaf falls and rots, and the next tree is fed by it, so living is made out of dying, and only what lives can die.
 
-Female and male are two sides as well, and the female came first. For more than a hundred crore years after life began, there were no males anywhere. A mother made a daughter out of her own body, and that daughter made another. Males came much later, and they came out of mothers. A queen bee still does it all by herself. She lays an egg that no male has had any part in, and out of it comes a son. Every boy, every bull and every rooster began in an egg that a female made. And an earthworm is both at once.
+Female and male are two sides as well, and the female came first. For more than a hundred crore years after life began, there were no males anywhere. A mother made a daughter out of her own body, and that daughter made another. It is called **asexual reproduction**. Males came much later, and they came out of mothers. A queen bee still does it all by herself. She lays an egg that no male has had any part in, and out of it comes a son. That is **parthenogenesis**, a long word from Greek that means "birth from a maiden". Every boy, every bull and every rooster began in an egg that a female made. And an earthworm is both at once.
 
 Every dance is wild and has a beat. Without the wildness it would be marching, and without the beat it would be falling about.
 
@@ -147,11 +159,11 @@ Imagine a hall with a hundred crore dancers on one side, and call them antimatte
 
 Everything you have ever touched is made of the ones who were left over. The Himalayas are, and the sea, and the hand you are holding this with.
 
-Why was there one extra? I have told you that nothing comes without its opposite, and I saw it with my own eyes, over and over. So the two sides should have been equal, down to the last one. They were not. Somehow there was a little more of the one than of the other. I was there, and I was watching, and I do not know how it happened, and I do not know why. People are digging deep tunnels and building huge machines to find out. Perhaps you will be the one who tells me.
+Why was there one extra? I have told you that nothing comes without its opposite, and I saw it with my own eyes, over and over. So the two sides should have been equal, down to the last one. They were not. Somehow there was a little more of the one than of the other. People call this the **matter-antimatter asymmetry**, and *asymmetry* only means that the two sides do not match. I was there, and I was watching, and I do not know how it happened, and I do not know why. People are digging deep tunnels and building huge machines to find out. Perhaps you will be the one who tells me.
 
 It could have gone the other way. If there had been one extra of antimatter, there would still be stars, and rivers, and somebody reading this, all made of the other kind. They would call themselves matter. They would call us the opposite.
 
-And antimatter has not gone from the world. There is a banana in your kitchen, perhaps. A few times in a day, somewhere inside it, one tiny particle of antimatter is born. It goes hardly any distance before it meets its opposite. Then there is a flash, much too small for you to see, and they are both light. It is the oldest thing I ever watched, and it is still going on in the fruit bowl.
+And antimatter has not gone from the world. There is a banana in your kitchen, perhaps. There is **potassium** in it, and a very little of that potassium is **radioactive**, which means that it changes by itself and throws something out. Every hour or two, what it throws out is a positron. It goes hardly any distance before it meets an electron. Then there is a flash, much too small for you to see, and they are both light. It is the oldest thing I ever watched, and it is still going on in the fruit bowl.
 
 But I was telling you about the one who was left on the floor of that hall. Here, for the first time, was something that stayed. If everything vanishes at once, nobody has a yesterday. Now somebody did.
 
@@ -179,37 +191,44 @@ You look for the others who were left over too.
 ### To wonder about together
 - If the two sides had been perfectly equal, there would be no world. So is perfect balance a good thing?
 
+### Lessons that open from here
+- They met, and they were gone -> sci.the-very-small.antimatter
+- Light has a smallest ripple too -> sci.the-very-small.light-as-particles
+- Plus and minus -> sci.electricity.static-and-charge
+- Two sides that match, and the one that did not -> sci.patterns-symmetry.symmetry-in-nature
+- The banana that makes antimatter -> sci.the-very-small.nucleus
+
 ## Made of holding
 
-The ones left over did not stay alone. Some of them, called quarks, *cannot* be alone. They hold each other in threes. If you try to pull one away, the hold does not get weaker as it stretches, the way a magnet's does. It keeps on pulling just as hard. Pull with all the strength in the world, and the strength you spend turns into new quarks, and each one is held again. In all the years that people have looked, nobody has ever found one quark by itself.
+The ones left over did not stay alone. Some of them, called **quarks**, *cannot* be alone. They hold each other in threes, and the hold is called the **strong force**. It is the strongest there is. If you try to pull one away, the hold does not get weaker as it stretches, the way a magnet's does. It keeps on pulling just as hard. Pull with all the strength in the world, and the strength you spend turns into new quarks, and each one is held again. In all the years that people have looked, nobody has ever found one quark by itself. That is called **confinement**.
 
-Three quarks, held close, make a proton. The first ones came before a thousandth of a second had gone by. Remember the name. This story is going to be about protons for a long time, and they do not seem to grow old. People have watched enormous tanks of water for years, waiting for a single proton to fall apart. Not one has been seen to do it.
+Three quarks, held close, make a **proton**. The first ones came before a thousandth of a second had gone by. Remember the name. This story is going to be about protons for a long time, and they do not seem to grow old. People have watched enormous tanks of water for years, waiting for a single proton to fall apart. Not one has been seen to do it.
 
-I want to show you something about them. Say you weigh 25 kilos. Nearly all of that is protons and their sisters, the neutrons, and those are made of quarks. So you would think that if we weighed all your quarks, one by one, they would come to 25 kilos.
+I want to show you something about them. Say you weigh 25 kilos. Nearly all of that is protons and their sisters, the **neutrons**, and those are made of quarks. So you would think that if we weighed all your quarks, one by one, they would come to 25 kilos.
 
 They come to about a quarter of a kilo. It is less than your lunch box.
 
 The rest of your weight is what goes on between them. It is their rushing about, and the hold they have on one another. It is energy, kept in a very small place. When somebody lifts you up and says, "How heavy you are getting!", what they feel in their arms is the One, still moving, gathered up very small. You are hardly made of things at all. You are made of holding.
 
-One proton by itself has a name you know. It is hydrogen, or the heart of it. That was the first element, and for a moment it was the only one.
+One proton by itself has a name you know. It is **hydrogen**, or the heart of it. The heart of an atom is called its **nucleus**. That was the first **element**, and for a moment it was the only one.
 
-To make a second element, two protons must come together, and they do not want to. They push each other away. The nearer they come, the harder they push. But if they come close enough to touch, with some neutrons there to help, that same hold that keeps quarks together reaches across and catches them. So they need to be thrown together very hard, and the only thing that throws so hard is great heat.
+To make a second element, two protons must come together, and they do not want to. They both have a plus, and two pluses push each other away. The nearer they come, the harder they push. But if they come close enough to touch, with some neutrons there to help, that same hold that keeps quarks together reaches across and catches them. So they need to be thrown together very hard, and the only thing that throws so hard is great heat.
 
-There was great heat, for a few minutes. Protons and neutrons crashed and caught. Two protons and two neutrons, held in one tight bundle: that is the heart of helium. Now there were two elements.
+There was great heat, for a few minutes. Protons and neutrons crashed and caught. Two protons and two neutrons, held in one tight bundle: that is the nucleus of **helium**. Joining small ones into a bigger one is called **nuclear fusion**, and now there were two elements.
 
-It might have gone on to three and four and all the rest. But the room was still growing, and everything was thinning out and cooling down. I did not give them long enough. People often say that about me. After a few minutes nothing was thrown hard enough to catch. There was hydrogen and there was helium, and the faintest trace of one more, called lithium. The making stopped.
+It might have gone on to three and four and all the rest. But the room was still growing, and everything was thinning out and cooling down. I did not give them long enough. People often say that about me. After a few minutes nothing was thrown hard enough to catch. There was hydrogen and there was helium, and the faintest trace of one more, called **lithium**. The making stopped. All of that together is called **Big Bang nucleosynthesis**, which is a grand way of saying "the first cooking of nuclei".
 
 And then came the first long wait in the world. It was 3,80,000 years.
 
-It was a glowing fog in all that time. Light was everywhere, and it could not get anywhere. There were tiny loose particles called electrons all over the place, and each time a bit of light set out, it bumped into one and was turned aside. Think of trying to run across a railway platform at the busiest hour.
+It was a glowing fog in all that time. When it is so hot that electrons cannot stay with a nucleus, the stuff is called **plasma**. You have seen some, in lightning. Light was everywhere, and it could not get anywhere. There were loose electrons all over the place, and each time a bit of light set out, it bumped into one and was turned aside. Think of trying to run across a railway platform at the busiest hour.
 
-I kept walking, and it kept cooling. And then one day, before there were days, it was cool enough. An electron came near a proton. Their charges are opposite, and opposite charges draw each other close. Until then, the heat had always knocked them apart. This time the electron stayed.
+I kept walking, and it kept cooling. And then one day, before there were days, it was cool enough. An electron came near a proton. One had a minus and one had a plus, and opposite charges draw each other close. That is the **electromagnetic force**. Until then, the heat had always knocked them apart. This time the electron stayed.
 
-It happened everywhere, at about the same time. Every electron found a home, and each home was an atom. The platform emptied. And the light, which had been trying to leave for 3,80,000 years, simply went.
+It happened everywhere, at about the same time. Every electron found a home, and each home was an **atom**. People named this **recombination**, "joining again". It is a funny name, because they had never been joined before. The platform emptied. And the light, which had been trying to leave for 3,80,000 years, simply went.
 
-It was a soft orange light, and it is still travelling. Some of it is arriving where you are. Hold your fingers as if there were a sugar cube between them. There are about 400 bits of that first light in that little space, right now. You think that the past is behind you. Some of it is between your finger and your thumb.
+It was a soft orange light, and it is still travelling. Some of it is arriving where you are. Hold your fingers as if there were a sugar cube between them. There are about 400 photons of that first light in that little space, right now. It is called the **cosmic microwave background**. You think that the past is behind you. Some of it is between your finger and your thumb.
 
-After that, it went dark. The old glow stretched until no eye could have seen it, and nothing new was shining.
+After that, it went dark. People call this the **cosmic dark ages**. As space grew, the old glow was stretched, which is called **redshift**, until no eye could have seen it, and nothing new was shining.
 
 So count what there was. There was hydrogen, there was helium, and there was the dark. You cannot make a leaf out of those. You cannot make a spoon, or a bone, or a drop of water. I had come all that way, and there were only two kinds of thing.
 
@@ -233,6 +252,13 @@ It was not perfectly smooth. That is what saved us.
 ### To wonder about together
 - You are mostly holding, and hardly any stuff. So what is it that people touch when they touch you?
 
+### Lessons that open from here
+- Quarks, held in threes -> sci.the-very-small.particle-zoo
+- What makes you heavy -> sci.gravity.weight-and-mass
+- The first two elements -> sci.chemistry.elements
+- The glowing fog -> sci.states.plasma
+- Every electron finds a home -> sci.the-very-small.atoms
+
 ## Falling together
 
 Picture a lake a hundred metres deep, on a day with no wind. The highest ripple on it is one millimetre high. That is how smooth it was. In some places there was a little more, and in some places a little less, by about one part in a lakh.
@@ -241,49 +267,49 @@ One millimetre on a hundred metres. All the galaxies there are began as that.
 
 I told you about the lean between the first two particles, and I said that if you bend Space, I bend too. Now I will show you, because the rest of the story hangs on it.
 
-You may think that I go at one speed for everyone. I do not. Take two very good clocks. Keep one by the sea at Chennai and carry the other up to Ooty. Leave them for some years, and bring them together again. They will not agree. The one from the mountain will be ahead, by far less than a blink. Neither clock is wrong. I really did go more slowly by the sea, because it is closer to the great weight of the Earth.
+You may think that I go at one speed for everyone. I do not. Take two very good clocks. Keep one by the sea at Chennai and carry the other up to Ooty. Leave them for some years, and bring them together again. They will not agree. The one from the mountain will be ahead, by far less than a blink. Neither clock is wrong. I really did go more slowly by the sea, because it is closer to the great weight of the Earth. That is called **time dilation**, and I must say it is odd to have a name for one's own walking.
 
-Wherever there is more of anything, Space bends, and I slow down. And things that are left to themselves drift to where I go more slowly. That is what falling is. When you drop a mango, that is why it comes down. That is Gravity. People talk about a pull, and it is really Space and me, bending.
+Wherever there is more of anything, Space bends, and I slow down. And things that are left to themselves drift to where I go more slowly. That is what falling is. When you drop a mango, that is why it comes down. That is Gravity. People talk about a pull, and it is really Space and me, bending. They call it the **curvature of spacetime**, and Einstein's name for the whole idea was **general relativity**.
 
 It is the gentlest thing there is. You beat the whole Earth at it each time you lift a spoon. But it never stops, it reaches everywhere, and it gathers.
 
-So where there was a little more, a little more came. Then there was more still, and that drew in even more. There is something else in those places, something that nobody has seen. It gathers and it bends us, and it gives no light at all. There is about five times as much of it as there is of everything you know. People call it dark matter. That only means "we have not found out". It fell together first. The hydrogen and the helium came sliding in after it.
+So where there was a little more, a little more came. Then there was more still, and that drew in even more. There is something else in those places, something that nobody has seen. It gathers and it bends us, and it gives no light at all. There is about five times as much of it as there is of everything you know. People call it **dark matter**. That only means "we have not found out". It fell together first. The hydrogen and the helium came sliding in after it.
 
 This took more than ten crore years, in the dark. I am patient. I have to be, because there is nobody I can ask to hurry me.
 
 The One had become many, and the many had drifted apart. Now I watched them fall back towards each other. A scientist will tell you it was the bending of space and time, and that is right. I will only add that, from where I stood, it looked like remembering.
 
-Clouds fell in on themselves. In the middle of each cloud the gas was squeezed, and squeezed gas grows hot. You can feel it at the bottom of a cycle pump. It grew hotter, and it glowed, and still more came down on top. Deep inside, protons were flying at one another, and pushing one another away, just as they had before.
+Clouds fell in on themselves. A cloud like that is called a **nebula**. In the middle of each one the gas was squeezed, and squeezed gas grows hot. You can feel it at the bottom of a cycle pump. It grew hotter, and it glowed, and still more came down on top. Deep inside, protons were flying at one another, and pushing one another away, just as they had before.
 
-By rights they should never have touched. Even in the middle of a star, they are not thrown quite hard enough. But remember what a proton is. It is a ripple, and a ripple has no hard edge. Once in a very long while, a proton that could not possibly get over the wall is found on the other side of it. In the heart of your own Sun, one proton waits for hundreds of crores of years, on average, before this happens. But there are so many protons there that it is happening somewhere, all the time.
+By rights they should never have touched. Even in the middle of a star, they are not thrown quite hard enough. But remember what a proton is. It is a ripple, and a ripple has no hard edge. Once in a very long while, a proton that could not possibly get over the wall is found on the other side of it. That is **quantum tunnelling**. In the heart of your own Sun, one proton waits for hundreds of crores of years, on average, before this happens. But there are so many protons there that it is happening somewhere, all the time.
 
-One slipped through, and was caught. Then others were caught. And there was fire.
+One slipped through, and was caught. Then others were caught. Fusion had begun again, and there was fire.
 
-Here is the secret of that fire. Take 1,000 grams of hydrogen, and turn it all into helium. You will have 993 grams. Seven grams are missing. They have not been lost. They have become light. What had been held in so tightly since my first second came out again as shining.
+Here is the secret of that fire. Take 1,000 grams of hydrogen, and turn it all into helium. You will have 993 grams. Seven grams are missing. They have not been lost. They have become light, and that is E = mc² again. What had been held in so tightly since my first second came out again as shining.
 
 That was the first star. The dark had lasted a very long time, and then there was one light in it, and then another.
 
-I would like you to know what a star is, because you see them every night and they look so quiet. A star is falling, all the time, from every side, towards its own middle. And its light and its heat are pushing out, all the time, from the middle. As long as the two are equal, it shines. Take away the falling, and the star would blow away like smoke. Take away the pushing, and it would crush itself. Each of them would end the star, and together they are the star. It looks still, and it is a balance that has to be made again in every second. You have met something like that before. It was the first thing I told you about, the sea that is all waves and looks flat.
+I would like you to know what a star is, because you see them every night and they look so quiet. A star is falling, all the time, from every side, towards its own middle. And its light and its heat are pushing out, all the time, from the middle. As long as the two are equal, it shines. Take away the falling, and the star would blow away like smoke. Take away the pushing, and it would crush itself. Each of them would end the star, and together they are the star. The balance is called **hydrostatic equilibrium**. It looks still, and it is a balance that has to be made again in every second. You have met something like that before. It was the first thing I told you about, the sea that is all waves and looks flat.
 
 And inside that balance, the making began again, from where it had stopped so long before. This time I could give it as long as it liked.
 
-When the hydrogen in the middle ran low, the star squeezed tighter and grew hotter, and helium began to catch. Two heliums make something that breaks apart almost at once. But if a third one arrives before it breaks, which is hardly any of me at all, the three together make a new thing with six protons. That is carbon. Every leaf is built on it. So is every bee, and every one of your eyelashes. All of it hangs on a third one arriving in time.
+When the hydrogen in the middle ran low, the star squeezed tighter and grew hotter, and helium began to catch. Two heliums make something that breaks apart almost at once. But if a third one arrives before it breaks, which is hardly any of me at all, the three together make a new thing with six protons. That is **carbon**, and the meeting of the three is the **triple-alpha process**. Every leaf is built on it. So is every bee, and every one of your eyelashes. All of it hangs on a third one arriving in time.
 
-Carbon and one more helium make oxygen, with eight. In the biggest stars it kept going. Ten protons, twelve, fourteen. Neon, magnesium, silicon. There had only ever been one kind of brick, and the whole world was being made with it, by counting. That is all that an element is. Gold is not a different stuff from the air. It is the same stuff, in a different number.
+Carbon and one more helium make **oxygen**, with eight. In the biggest stars it kept going. Ten protons, twelve, fourteen. **Neon**, **magnesium**, **silicon**. There had only ever been one kind of brick, and the whole world was being made with it, by counting. That is all that an element is. Gold is not a different stuff from the air. It is the same stuff, in a different number. The number of protons is called the **atomic number**. For gold it is 79.
 
 Each new fire was hotter than the last, and burned for a shorter time. A great star may burn its hydrogen for close to a crore of years. It burns its silicon in about a day.
 
-And at the end of that day, there was iron.
+And at the end of that day, there was **iron**.
 
 Iron is where it stops. All the catching until then had given back some light, and the light had held the star up. But iron is held together so well that joining it to anything more gives nothing back. It only takes. So the middle of the star filled up with iron, and there was no more light from there to push against the falling.
 
 The star had been balanced for its whole life. The middle of it fell in less than a second.
 
-It fell until it could not be squeezed any more. Then what was falling in struck what was already there, and was flung out again. For some weeks that one star shone as bright as a whole galaxy. All that it had made in its life, the carbon and the oxygen, the calcium and the iron, it threw out into the dark.
+It fell until it could not be squeezed any more. Then what was falling in struck what was already there, and was flung out again. For some weeks that one star shone as bright as a whole galaxy. That is a **supernova**. All that it had made in its life, the carbon and the oxygen, the calcium and the iron, it threw out into the dark.
 
 People blame me for endings. They say that Time takes everything. So I have thought about that star for a long while. It was gone, and there would never be that one again. I do not go back, not even for a star. But if it had kept what it made, there would have been nothing but stars, for ever. There would have been nobody to look up at them.
 
-Some of what was left behind was smaller than a city and heavier than the Sun. Sometimes two of these circled each other for crores of years, closer and closer, and then they met. They hit so hard that Space shook, and I shook with her. In that crash there was gold. If there is a gold ring or a nose pin in your house, some of it probably comes from there.
+Some of what was left behind was smaller than a city and heavier than the Sun. That is a **neutron star**. Sometimes two of these circled each other for crores of years, closer and closer, and then they met. They hit so hard that Space shook, and I shook with her. Those shakings are **gravitational waves**. In that crash there was **gold**. If there is a gold ring or a nose pin in your house, some of it probably comes from there.
 
 Then the dust from all of this drifted, and mixed with new hydrogen, and it fell together again. There were new stars. They lived, and they gave everything away too. This happened over and over, for more than 800 crore years. Each time there was a little more to build with.
 
@@ -293,7 +319,7 @@ You are nearly as old as I am. You have only been *you* for a little while.
 
 And in all that time, nothing has ever left the sea. Not the star, not the dust, not you. There is nowhere else to go.
 
-There was one ordinary cloud, out on the arm of one ordinary galaxy. It began to fall together, as clouds do. Nearly all of it went into the star in the middle. A tiny part was left circling round the edge, less than two parts in a thousand. It was only crumbs of rock and ice and dust.
+There was one ordinary cloud, out on the arm of one ordinary galaxy, the **Milky Way**. It began to fall together, as clouds do. Nearly all of it went into the star in the middle, and you call that one the **Sun**. A tiny part was left circling round the edge, less than two parts in a thousand. It was only crumbs of rock and ice and dust, in a wide flat ring called a **protoplanetary disc**.
 
 I almost did not notice them. But one of those crumbs was going to be wet.
 
@@ -317,3 +343,14 @@ I almost did not notice them. But one of those crumbs was going to be wet.
 
 ### To wonder about together
 - The star gave away everything it had made. Is a gift still a gift if nobody chose to give it?
+
+### Lessons that open from here
+- Two clocks that do not agree -> sci.gravity.spacetime
+- Why the mango falls -> sci.gravity.falling
+- The matter that nobody has seen -> sci.story-of-universe.dark-matter-and-energy
+- Through the wall -> sci.the-very-small.waves-of-matter
+- How a star lives and dies -> sci.sky.stars-and-galaxies
+- When even the star cannot hold itself up -> sci.story-of-universe.black-holes
+- Why Time never goes back -> sci.order-chaos.entropy
+- The crumbs round the Sun -> sci.sky.birth-of-solar-system
+
