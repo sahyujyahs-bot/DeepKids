@@ -102,6 +102,7 @@ Then the question:
 - **Does it need deep understanding?** It asks why, how, or what would happen and why. It is never a quip, a riddle, a trick, a fact to recall, a word to know, or general knowledge that a child could answer without the unit. Not a yes or no alone, and not settled by trying one thing.
 - Does a child have a guess about it before the unit, and a clearly better answer after it?
 - **Can a child who finished only the main flow answer it?** Walk the main flow in order, and name the parts that build the answer, step by step. If they don't add up to it, say so under "Needs": either the question is wrong or the main flow is missing its own point.
+- **Can someone who knows nothing about the subject understand the question?** It is asked before the lesson. Everything in it is something a child has seen or can picture at once, with no word or drawing that the unit has yet to teach. Read it as a parent who never studied the subject: if they would ask "what does that mean?", rewrite it. Deep is in the thinking, never in the wording.
 - Does the answer answer every part of it?
 - Does the answer go against any card, quiz answer, "Is this true?" claim or perspective?
 - Does the hook's lead-in or the question itself give the answer away?
