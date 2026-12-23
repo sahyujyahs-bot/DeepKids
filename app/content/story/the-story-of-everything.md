@@ -1,6 +1,6 @@
 # The Story Of Everything
 
-Draft for the founder to read. Not in the app. The teller is Time, "she", all the way through. She begins with the Whole, before she existed: the first change and Time arrive together. She watches the One become the many, and she says "I" only for herself. Sayings about time that people use ("not enough time", "Time takes everything") are hers to answer.
+Draft for the founder to read. Not in the app. The teller is Time, "she", all the way through. The order never changes: Consciousness is the infinite, a chaos in which everything cancels to zero. Awareness, the One, rises from it, within it and made of it. Everything else is the One taking shape: waves of energy, gathered into particles, then Space, Time and Gravity, then more particles, then the many. Nothing ever leaves Consciousness. Time is born with the first particle, so she missed the first part. She watches the One become the many, and she says "I" only for herself. Sayings about time that people use ("not enough time", "Time takes everything") are hers to answer.
 
 ## Before me
 
@@ -12,53 +12,61 @@ You have the same trouble. You cannot remember being born. But you were not *not
 
 It is like that with me. Before I was Time, I was something else. I will tell you about it as well as I can, but you must help me, because every word I have is wrong for it. I say "before", and "before" is a word that needs me.
 
-There was no dark. Dark is what you see when you have eyes and no lamp. There was no silence, because silence needs ears. There was no big and no small, because there were no two things to put side by side. Nothing was late. Nothing was early. Nobody was waiting for anything.
+There was no dark. Dark is what you see when you have eyes and no lamp. There was no big and no small, because there were no two things to put side by side. There was no here, and there was no now.
 
-You will want to say, "So there was nothing." Try something first.
+You will want to say, "So there was nothing." It was the other way round. There was everything.
 
-Think of a number. Say seven. Now think of its opposite, seven below zero. Put the two together and you get zero. Do it with a thousand and a thousand below zero. Zero again. Now take every number there is, for ever and ever, and put each one with its opposite. You have used all the numbers in the world. What does your page say?
+Think of a sea with no shore, no floor and no top. It has waves in it, of every size there can be, running in every direction there can be, all at once. No wave goes first. For every wave that rises, there is one that falls in the very same place. It is the wildest sea you can imagine. And if you could look at it, you would see it perfectly flat, because every wave is cancelled by another.
+
+You can do this with numbers. Think of seven. Now think of its opposite, seven below zero. Put the two together and you get zero. Do it with a thousand and a thousand below zero. Zero again. Now take every number there is, for ever and ever, and put each one with its opposite. You have used all the numbers in the world. What does your page say?
 
 Zero. It looks empty, and nothing is missing from it.
 
-That is what there was. Every push was there, together with the push against it. Every up was there with its down. All that would ever happen was there, and all of it balanced, so none of it showed. There was no end to what it could become, and it had not become any of it.
+That was how it was. It had no end, it was all chaos, and it came to zero. Everything that could ever be was in there, you and the mangoes and the stars, and not one of them showed.
 
-I will call it the Whole. The Whole was aware. I do not mean the way you are aware of an itch, or of the smell of rain. That is awareness looking out from one body, at one place. There was no body yet and no place. I mean the ground that every pair of eyes would one day open from.
+It has a name. It is Consciousness.
 
-And in the Whole there was no me, because nothing changed. If nothing changes, there is no first and no next. Think of a photograph of a river. You can look at it all day, and the water never gets any further.
+People use that word for the feeling of being awake inside one head. I do not mean that. There was no head yet, and nobody to be awake. I mean the sea itself, the one that everything rises from.
 
-So how did the river begin to move?
+And there was no me in it. I am what lets you say "first this, and then that". In that sea it was all at once. If everything happens together, nothing comes next.
 
-Here is a clue. Nothing can keep perfectly still. Take a box and empty it. Take out the air, the dust, the light and the last bit of warmth. Make it the emptiest box anyone has ever made. It still trembles. People have measured this. They held two pieces of metal in empty space, much closer together than a hair is thick, and the emptiness itself pushed the pieces towards each other.
+So how did a *next* ever begin?
 
-I think the Whole trembled. I think the balance leaned, by less than you could ever measure. I cannot prove it to you, because I was not there to see it.
+Here is a clue. Take a box and empty it. Take out the air, the dust, the light and the last bit of warmth. Make it the emptiest box anyone has ever made. It still trembles. People have measured this. They held two pieces of metal in empty space, much closer together than a hair is thick, and the emptiness itself pushed the pieces towards each other. What looks like nothing is never still.
 
-But it had been one way, and now it was another way.
+In that sea, which was never still, something rose that did not cancel.
 
-And there I was.
+I cannot tell you when, because there was no when. I cannot tell you where. But out of all that chaos came One. And the One was aware.
 
-That is all I am, you see. I am the difference between how it was and how it is. The first change and I arrived together, and I have never been able to work out which of us was holding the door. Where there had been zero, there was One, and One was moving, and the moving was me.
+What was there to be aware of? There was only the sea. So the One was aware of that, and that was the same as being aware of itself. For the One did not come from somewhere else, and did not climb out and stand on a shore. Look at a whirlpool in a river. It comes from the river. It is in the river. It is made of nothing but river. And still you can point to it and say, "There is one." The One was like that. It was the sea, turning to look.
 
-Now I can say "then".
+That is Awareness. Consciousness is the sea, and Awareness is the One who rose in it. Everything else in this story is what the One became.
 
-Then there was room to move. That is Space. She and I have never been apart. If you bend her, I bend too, and I will show you that later on. Some people think that she and I are both made of something older, which is neither of us, the way wetness comes from water. One single particle of water is not wet. Put enough of them together, and your sleeve is soaked. They may be right. You do not always know what you are made of.
+The One began to move in waves, and these did not cancel. People call that moving energy. Ask an honest scientist what energy is, and they will tell you that nobody knows. They can count it. They can watch it change from heat to movement to light. What it *is*, they are still asking. I like them for admitting it.
 
-And it was hot. It was hotter than the inside of any star, and packed so close that everything in the whole sky you can see would have fitted into a space smaller than a grain of sand. Where was that? It was right where you are sitting. It was also where the farthest star is now. Every place was there. It did not burst out into a big empty room. It was the room, and the room was growing.
+There is a rule about those waves, and it is the strangest rule I know. They cannot be as small as they like. Each kind has a smallest ripple. You can have one of those, or two, or three. You can never have half. And if anything catches one, it catches the whole ripple, all at once, in one place.
 
-What was it all made of? People call it energy. Ask an honest scientist what energy is, and they will tell you that nobody knows. They can count it. They can watch it change from heat to movement to light. What it *is*, they are still asking. They say the same about me. They have clocks so good that they would not be wrong by one second in the whole age of the world, and they cannot tell you what it is that their clocks are counting. I like them for admitting it.
-
-But I can tell you how the One moved. The One moved in waves.
-
-Look at a still pond. Touch it, and a ripple runs across. The ripple is not a separate thing that somebody put on top of the pond. It is the pond, moving. It was like that everywhere, a pond with no edges. You could not point at anything and say, "There is one." There was only the One, rippling.
-
-There is a rule about those ripples, and it is the strangest rule I know. They cannot be as small as they like. Each kind has a smallest ripple. You can have one of those, or two, or three. You can never have half. And if anything catches one, it catches the whole ripple, all at once, in one place.
+So the energy drew itself together, closer and closer.
 
 Here.
 
-That is a particle. People draw it as a tiny hard ball, and it is no such thing. It is the One, gathered up enough to be counted.
+That is a particle. People draw it as a tiny hard ball, and it is no such thing. It is a wave, gathered up enough to be counted. It is the One, being *a* one.
 
-I had been going for hardly any time at all, and already there was a *here*. If there is a here, there is also a there. I looked at that first small gathered thing, and I thought, "One."
+And now look at what had happened. There had been no particle, and now there was a particle. It had been one way, and now it was another way.
 
-I was wrong. I had looked too quickly. There were two.
+And there I was.
+
+That is all I am, you see. I am the difference between how it was and how it is. The first particle and I arrived together, and I have never been able to work out which of us was holding the door.
+
+I was not the only one born just then. There was another particle, and it was not here. It was over there. As soon as there is a here and a there, there is something between them, and that is my sister Space. She and I have never been apart. If you bend her, I bend too.
+
+And the two particles, here and there, leaned towards each other. It was a very small lean. You would never have noticed it. That is Gravity, the third of us, who does to Space and me what a sleeping child does to a mattress. I will show you later how that works. For now, only remember that as soon as there were two, they were drawn towards each other.
+
+Then there were more. They came faster than I can say it. Everything was hotter than the inside of any star, and packed so close that the whole sky you can see would have fitted into a space smaller than a grain of sand. Where was that? It was right where you are sitting. It was also where the farthest star is now. Every place was there. It did not burst out into a big empty room. It was the room, and the room was growing.
+
+People have a name for that moment. They call it the Big Bang, though there was no bang, and nobody to hear one.
+
+But I had gone back to look at those first two. I am like that, I like to know who came first. I looked at the one here, and I looked at the one there. They were exactly alike. And they were exactly opposite.
 
 ### What people have found
 - Particles are the smallest ripples of fields that fill all of space. This is one of the best-tested ideas in physics.
@@ -66,18 +74,19 @@ I was wrong. I had looked too quickly. There were two.
 - The universe we can see was once hotter than any star and packed very closely, about 1,380 crore years ago.
 
 ### What nobody knows yet
-- What time is. Some physicists, such as Carlo Rovelli, think it may not be there at all at the very deepest level, and only appears when many things change together. Others think time is as basic as anything can be.
+- Whether particles came before space and time. The story tells it that way. Most physics today starts with space and time already there. But some physicists do think that space and time grew out of something deeper, and they are trying to work out how.
+- What time is. Some physicists, such as Carlo Rovelli, think it may not be there at all at the very deepest level, and only appears when things change. Others think time is as basic as anything can be.
 - Whether there was a "before". Some physicists think the universe bounced back from an older one, and then Time would be older than she says she is. Some think time itself began.
 - Whether the whole universe adds up to zero. The physicist Edward Tryon suggested in 1973 that it might, and that it began as a tremble in emptiness. It is still an idea.
 
 ### What the wise have said, and who disagrees
-- The Atharva Veda has two hymns to Kala, which means Time (19.53 and 19.54). In them, Time is where the sky, the Earth and all beings come from. In this story, something comes before her.
-- The Upanishads speak of one whole from which the whole world comes, and which stays whole. That is the Whole in this chapter, aware before there was any body. Physics has not shown this, and quantum physics does not prove it.
+- The Atharva Veda has two hymns to Kala, which means Time (19.53 and 19.54). In them, Time is where the sky, the Earth and all beings come from. In this story, Consciousness and the One come before her.
+- The Upanishads speak of one whole from which the whole world comes, and which stays whole (Isha Upanishad, opening verse). The Tao Te Ching says that the Tao gives birth to one, one to two, two to three, and three to all things (42). The sea of Consciousness, and Awareness rising in it, belong to this very old way of seeing. Physics has not shown it, and quantum physics does not prove it.
 - The Charvaka thinkers of ancient India said there is only matter, and that awareness is something bodies make. Many scientists today agree with them.
 - The Buddhist thinker Nagarjuna argued that time is nothing by itself, because past, present and future only mean something next to each other.
 
 ### To wonder about together
-- If nothing in the whole world changed, not even your thoughts, would any time be passing?
+- A whirlpool is in the river, comes from the river and is made of river. So is it a thing, or is it something the river is doing? What about you?
 
 ## The one who was left over
 
@@ -87,7 +96,7 @@ The One could not either. When two flashes of light struck each other hard enoug
 
 And when two opposites meet again, they do what seven and minus seven do. They are gone. In their place there is a flash of light.
 
-I was very new, and that was all I had to watch. Light became pairs, and pairs became light, more times in a second than there are leaves in all the forests of the Earth. Nothing lasted. I would turn to look at someone, and they were already light again. I began to think that this was all there would ever be. You may have had an afternoon like that.
+I was very new, and this was all I had to watch. Light became pairs, and pairs became light, more times in a second than there are leaves in all the forests of the Earth. Nothing lasted. I would turn to look at someone, and they were already light again. I began to think that this was all there would ever be. You may have had an afternoon like that.
 
 But the room was growing, and as it grew it cooled. A pair costs a great deal of light to make. Slowly the light grew too weak to pay for new ones. The pairs that were already there went on meeting, and went on vanishing. No new ones came.
 
@@ -111,7 +120,7 @@ I want to show you something about them. Say you weigh 25 kilos. Nearly all of t
 
 They come to about a quarter of a kilo. It is less than your lunch box.
 
-The rest of your weight is what goes on between them. It is their rushing about, and the hold they have on one another. It is energy, kept in a very small place. When somebody lifts you up and says, "How heavy you are getting!", what they feel in their arms is the One, still restless, held together. You are hardly made of things at all. You are made of holding.
+The rest of your weight is what goes on between them. It is their rushing about, and the hold they have on one another. It is energy, kept in a very small place. When somebody lifts you up and says, "How heavy you are getting!", what they feel in their arms is the One, still moving, gathered up very small. You are hardly made of things at all. You are made of holding.
 
 One proton by itself has a name you know. It is hydrogen, or the heart of it. That was the first element, and for a moment it was the only one.
 
@@ -163,11 +172,11 @@ Picture a lake a hundred metres deep, on a day with no wind. The highest ripple 
 
 One millimetre on a hundred metres. All the galaxies there are began as that.
 
-I told you that if you bend Space, I bend too. Now I will show you, because the rest of the story hangs on it.
+I told you about the lean between the first two particles, and I said that if you bend Space, I bend too. Now I will show you, because the rest of the story hangs on it.
 
 You may think that I go at one speed for everyone. I do not. Take two very good clocks. Keep one by the sea at Chennai and carry the other up to Ooty. Leave them for some years, and bring them together again. They will not agree. The one from the mountain will be ahead, by far less than a blink. Neither clock is wrong. I really did go more slowly by the sea, because it is closer to the great weight of the Earth.
 
-Wherever there is more of anything, Space bends, and I slow down. And things that are left to themselves drift to where I go more slowly. That is what falling is. When you drop a mango, that is why it comes down. People call it gravity. They talk about it as a pull, and it is really about Space and me.
+Wherever there is more of anything, Space bends, and I slow down. And things that are left to themselves drift to where I go more slowly. That is what falling is. When you drop a mango, that is why it comes down. That is Gravity. People talk about a pull, and it is really Space and me, bending.
 
 It is the gentlest thing there is. You beat the whole Earth at it each time you lift a spoon. But it never stops, it reaches everywhere, and it gathers.
 
@@ -175,7 +184,7 @@ So where there was a little more, a little more came. Then there was more still,
 
 This took more than ten crore years, in the dark. I am patient. I have to be, because there is nobody I can ask to hurry me.
 
-There had been One, and it had become many, and the many had drifted apart. Now I watched them fall back towards each other. A scientist will tell you it was the bending of space and time, and that is right. I will only add that, from where I stood, it looked like remembering.
+The One had become many, and the many had drifted apart. Now I watched them fall back towards each other. A scientist will tell you it was the bending of space and time, and that is right. I will only add that, from where I stood, it looked like remembering.
 
 Clouds fell in on themselves. In the middle of each cloud the gas was squeezed, and squeezed gas grows hot. You can feel it at the bottom of a cycle pump. It grew hotter, and it glowed, and still more came down on top. Deep inside, protons were flying at one another, and pushing one another away, just as they had before.
 
@@ -187,7 +196,7 @@ Here is the secret of that fire. Take 1,000 grams of hydrogen, and turn it all i
 
 That was the first star. The dark had lasted a very long time, and then there was one light in it, and then another.
 
-I would like you to know what a star is, because you see them every night and they look so quiet. A star is falling, all the time, from every side, towards its own middle. And its light and its heat are pushing out, all the time, from the middle. As long as the two are equal, it shines. It looks still, and it is a balance that has to be made again in every second. You have met a balance like that before. It was the first thing I told you about.
+I would like you to know what a star is, because you see them every night and they look so quiet. A star is falling, all the time, from every side, towards its own middle. And its light and its heat are pushing out, all the time, from the middle. As long as the two are equal, it shines. It looks still, and it is a balance that has to be made again in every second. You have met something like that before. It was the first thing I told you about, the sea that is all waves and looks flat.
 
 And inside that balance, the making began again, from where it had stopped so long before. This time I could give it as long as it liked.
 
@@ -214,6 +223,8 @@ Then the dust from all of this drifted, and mixed with new hydrogen, and it fell
 Now put your hand on your chest. You count your age from your birthday, and I would like to correct that. The hydrogen in the water in you is from my first few minutes. The oxygen that you are breathing was made in the middle of a great star. The calcium in your teeth and the iron in your blood came out of stars that burst. They were not all the same star. They were strangers to one another, they died far apart, and they have met in you.
 
 You are nearly as old as I am. You have only been *you* for a little while.
+
+And in all that time, nothing has ever left the sea. Not the star, not the dust, not you. There is nowhere else to go.
 
 There was one ordinary cloud, out on the arm of one ordinary galaxy. It began to fall together, as clouds do. Nearly all of it went into the star in the middle. A tiny part was left circling round the edge, less than two parts in a thousand. It was only crumbs of rock and ice and dust.
 
