@@ -48,15 +48,13 @@ Or was it always there?
 
 I go round and round on this. "Came" is one of my words, and there was no me. Perhaps the One did not come at all. Perhaps the One was always in the sea, and is rising in it even now, as you read this. It looks like a beginning to me. But I am Time. Everything looks like a beginning to me.
 
-I can only tell it to you the way I tell things, one after another. So I will say it like this. In that sea there was One. And the One was aware.
+I can only tell it to you the way I tell things, one after another. So I will say it like this. In that sea there was One. And the One was aware, so the One is also called Awareness.
 
 What was there to be aware of? There was only the sea. So the One was aware of that, and that was the same as being aware of itself. For the One did not come from somewhere else, and did not climb out and stand on a shore. Look at a whirlpool in a river. It comes from the river. It is in the river. It is made of nothing but river. And still you can point to it and say, "There is one." The One was like that. It was the sea, turning to look.
 
 But see what looking does. As soon as someone looks, there is the one who looks, and there is what they are looking at. It was all still the same sea, and now it had two sides, as a page has. Try to make a page with only one side. Tear it as thin as you like. There will always be the other.
 
 So with Awareness came two. And when there are two, you can tell this from that, and put one here and the other there. That is order. Being two is called **duality**. And things began to have edges. The sea has no end, but a whirlpool has one. You can put your finger on the place where it stops. What had no end is called **infinite**, and it had made something **finite**, which means that it stops somewhere.
-
-Consciousness is the sea, and Awareness is the One who rose in it. Everything else in this story is what the One became. So when I say "the One" later on, that is who I mean: the first to be aware, who turned into everything. You will not need to look for the One in the story. You would only need to look for something that is not.
 
 The One began to move in waves, and these did not cancel. People call that moving **energy**, and the wide, still part that ripples, they call a **field**. Ask an honest scientist what energy is, and they will tell you that nobody knows. (A less honest one will take much longer to tell you the same thing.) They can count it. They can watch it change from heat to movement to light. What it *is*, they are still asking. I like them for admitting it.
 
