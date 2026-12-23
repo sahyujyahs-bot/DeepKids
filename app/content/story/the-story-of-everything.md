@@ -14,7 +14,7 @@ Tone of the human chapters: openly feminist, and it may read like a manifesto. N
 
 Kept for the chapter where single cells first live together: the tug of war. The men pull with their arms, each as hard as he can. The women look at one another, sit down low all together, and push the Earth away with their feet, and the rope goes to them. "The men said that it was a trick. It was. It is called doing it together, and it is the oldest trick there is." The first cells to try it became everything with a leaf or a leg. Then a game to play and think about: one side pulls standing, with their arms, and the other sits low and pulls together on a count. Swap ways and play again. Did the winning go with the people, or with the way they pulled? Who else wins by doing it together? (On grass, clear space behind each side, nobody wraps the rope round a hand or a waist, and nobody lets go suddenly.)
 
-Chapter 1, "I was born", is the founder's own writing. Do not rewrite it; ask first. Where it differs from the order given above, it wins: the waves of energy were already flowing in Consciousness; universes are pockets of order that arise, grow and die in it again and again, and Time comes and goes with each; Gravity is the bend in Space and Time, their third sister.
+Chapter 1, "I was born", and chapter 2, "Matter and antimatter", are the founder's own writing. Do not rewrite them; ask first. They are also the voice to write in. Where chapter 1 differs from the order given above, it wins: the waves of energy were already flowing in Consciousness; universes are pockets of order that arise, grow and die in it again and again, and Time comes and goes with each; Gravity is the bend in Space and Time, their third sister.
 
 ## I was born
 
@@ -113,33 +113,41 @@ You know what happens when you put a seven and a seven below zero together.
 
 ## Matter and antimatter
 
-They met, and they were gone.
+They met, they left.
 
-Where there had been one of matter and one of antimatter, there was a flash of light. People have a word for this. They call it **annihilation**, which means "making into nothing". It is not quite the right word. They did not become nothing. All that they had been went into the light. Light has a smallest ripple too, and that one is called a **photon**.
+People have a word for this. They call it **annihilation**, which means "making into nothing". It is not quite the right word. Because when matter and anti-matter bump into each other, they vanish, but two **photons** fly in opposite directions. Photons are also ripples. The kind of ripples that make light.
 
-And the light did not rest either. When two photons struck each other hard enough, the light was gone, and there they were again, one of matter and one of antimatter. That is called **pair production**. Matter could turn into light, and light into matter, because they are the same thing in two shapes. Much later a man called Albert Einstein wrote that down in a very short line, **E = mc²**. The E is energy, and the m is **mass**, which is what makes a thing heavy.
+And the light does not rest either. When two photons strike each other hard enough, the light vanishes into a pair of matter and antimatter. That is called **pair production**.
 
-I want you to know what antimatter is, because the name makes it sound like a monster. It is not made of anything strange. It is energy gathered up small, exactly as matter is, and it weighs exactly the same. But everything in it that can be turned round is turned round. If you met a mango made of antimatter, it would look yellow and it would hang from its tree like any other. You could never eat it, though. The moment it touched your lip, that bit of the mango and that bit of you would be light. It would be the brightest lunch anyone ever had, and the shortest.
+Matter could turn into light, and light into matter, because they are the same thing in two shapes. Much later a man called Albert Einstein wrote that down in a very short line, **E = mc²**. The E is energy, and the m is **mass**, which is what makes a thing heavy.
 
-So who were they, these first ones? There were several kinds, and two of them matter most to you, because you are made of them.
+I want you to know what antimatter is, because the name makes it sound like a monster. It is not made of anything strange. It is energy gathered up small, exactly as matter is, and it weighs exactly the same as its counterpart matter. But has the opposite charge.
 
-One kind was the **electron**. You know electrons already. They are what runs through the wires in your house. Each electron has a minus, which is called its **electric charge**. The electron's opposite is the **positron**, and it has a plus.
+We said ripples, particles, matter, anti-particles and anti-matter. Let's name some of them. Because these are what makes you and everything around you.
 
-The other kind was the **quark**, and the opposite of a quark is an **antiquark**.
+We saw above that a photon is a ripple. It is. Photons are what make light. But we don't call photons matter. Because the name matter is saved only for those particles that make things and beings. That's just how humans chose to name it. I have to say, I understand the deepest mysteries of the Universe. But humans, I find baffling. They do more crazy things than even the hottest stars and nebulas. Photons have anti-particles too. But it is the photon itself. When we reverse everything that could be reversed inside a photon, we get the same photon. Like a palindrome. You write Malayalam in reverse and you get the same word. Photons are also like that.
 
-Electrons can go about alone. Quarks cannot. While it was hot enough they all rushed about in one crowd, and as soon as it cooled a little they caught hold of each other in threes. What holds them is the **strong force**, and there is no stronger hold in the world.
+Another particle is the **electron**. You know electrons already. They are what runs as current through the wires in your house. Each electron has a minus, which is called its **electric charge**. They are buzzing inside your body too. The electron's opposite is the **positron**, and it has a plus charge. Electrons are considered matter and positron, antimatter.
 
-Can you pull one quark out, and have it all by itself? You cannot, and here is why. Take a rubber band, cut it open so that it has two ends, and try to get only *one* end. You pull, and it pulls back. You pull harder, and it snaps. Now you have two pieces, and each piece has two ends again. However many times you do it, you will never be holding one end alone.
+Another particle is, **quark**, and the opposite of a quark is an **antiquark**.
 
-Quarks are like that. Pull one away from the others, and the strong force pulls back. Pull harder, and at last the hold breaks. But all the energy you spent on pulling turns into new quarks, right there at the break, and so every quark has company again. In all the years that people have looked, nobody has ever found one quark by itself. Quarks are always shut in together, and that is called **confinement**, which means "being kept inside".
+Electrons can go about alone. Quarks cannot. They come in threes. Three quarks are held together by what you call **strong force**, and there is no stronger hold in the world. I guess sanity prevailed when humans named this force.
 
-Three quarks held together make a **proton**, which has a plus. (A proton is a wave gathered up small, just as the first particles were. Remember that. A whole star is going to depend on it.) Three quarks in a slightly different mixture make a **neutron**, which has no charge at all. And the antiquarks did just the same. Three of them made an **antiproton**, which has a minus, or an **antineutron**. An antineutron has no charge either, but it is made of antiquarks, so it is still the neutron's opposite.
+Humans have tried to pull one quark out from the three, but with no success. Take a rubber band, cut it open so that it has two ends, and try to get only one end. You pull, and it pulls back. You pull harder, and it snaps. Now you have two pieces, and each piece has two ends again. However many times you do it, you will never be holding one end alone.
 
-So this was the whole company, before I was a thousandth of a second old. There were protons and antiprotons, neutrons and antineutrons, electrons and positrons. Each had its opposite.
+Quarks are like that. Pull one away from the others, and the strong force pulls back. Pull harder, and at last the hold breaks. But all the energy you spent on pulling turns into new quarks, right there at the break, and so every quark has company again. In all the years that people have looked, nobody has ever found one quark by itself. Quarks are always shut in together, and that is called **confinement**, which means "being kept inside". Humans saw the strongest force ever and decided they would try and break it. But all the force they can muster won't be enough. A lesson they are yet to learn even after spending billions of the green papers you call money & are ruled by. I can only laugh and flow as I always do.
+
+Three quarks held together make a **proton**, which has a positive charge. Protons are also ripples, but 3 ripples of the quark kind huddled together. A proton's antiparticle is an **anti-proton**, which has the same mass as the proton, but a negative charge and is made of anti-quarks.
+
+Three quarks arranged slightly differently make a **neutron**, which has no charge at all. Its opposite, the **antineutron** has no charge either, but it is made of antiquarks, so it is still the neutron's opposite.
+
+There are more particles that humans have discovered. There may be more than what's known too. But for now, we will stop the list here.
+
+All these particles formed before I was a thousandth of a second old. There were protons and antiprotons, neutrons and antineutrons, electrons and positrons. Each had its opposite. And each of them in billions.
 
 I have seen this in everything since. Whatever comes brings its other side with it.
 
-You will see it too, if you look. You would have no word for day if there were no night. A leaf falls and rots, and the next tree is fed by it, so living is made out of dying, and only what lives can die.
+You will see it too, if you look. You would have no word for 'day' if there were no 'night'. A leaf falls and rots, and the next tree is fed by it, so living is made out of dying, and only what lives can die.
 
 Female and male are two sides as well, and the female came first. For more than a hundred crore years after life began, there were no males anywhere. A mother made a daughter out of her own body, and that daughter made another. It is called **asexual reproduction**. Males came much later, and they came out of mothers. A queen bee still does it all by herself. She lays an egg that no male has had any part in, and out of it comes a son. That is **parthenogenesis**, a long word from Greek that means "birth from a maiden". Every boy, every bull and every rooster began in an egg that a female made. And an earthworm is both at once, which must save a good deal of trouble.
 
@@ -147,27 +155,27 @@ Every dance is wild and has a beat. Without the wildness it would be marching, a
 
 Even good and evil are like this. You could not know what kindness is, if nobody were able to be unkind. Now be careful with that one. It does not make a cruel thing all right. It means that when you are kind, you have chosen it.
 
-We say "opposites", as if they were enemies. They are more like the two sides of that page.
+We say "opposites", as if they were enemies. They are more like the two sides of a page.
 
-But I did not know any of this yet. I was very new, and matter and antimatter were all I had to watch. A proton met an antiproton, and there was light. An electron met a positron, and there was light. Out of the light came new pairs. Nothing lasted. I would turn to look at someone, and they were already light again. I began to think that this was all there would ever be. You may have had an afternoon like that.
+But I did not know any of this yet. I was very new, and matter and antimatter were all I had to watch. A proton met an antiproton, and there was light. An electron met a positron, and there was light. Out of the light came new pairs. Nothing lasted. I would turn to look at someone, and they were already light again. I began to think that this was all there would ever be.
 
-But the room was growing, and as it grew it cooled. A pair costs a great deal of light to make. Slowly the light grew too weak to pay for new ones. The pairs that were already there went on meeting, and went on vanishing. No new ones came.
+But the space kept expanding, and as she grew the initial heat cooled down. For two photons to make a pair of matter and anti-matter, it takes a great deal of energy. Slowly the light grew too weak to pay for new pairs of matter and antimatter. The pairs that were already there went on meeting, and went on vanishing. No new ones came.
 
-I could see where this was going. If all the matter met all the antimatter, there would soon be nobody left. There would be light for ever, growing dimmer, with nothing for it to fall on. There would be no stones, no rivers and no you. I would have gone on and on, with nothing to happen in me.
+I could see where this was going. If all the matter met all the antimatter, there would soon be nobody left. There would be light for ever, growing dimmer, with nothing for it to fall on. There would be no stones, no rivers and no you. I would have gone on and on, with nothing to happen in me. Or maybe I would have died with the last pair of particles and reborn again in a different universe.
 
 That is very nearly what happened.
 
-Imagine a hall full of dancers. On one side are a hundred crore antiprotons. On the other side are the protons. They walk to the middle, find their partners, and leave together in a flash of light. At the end the hall should be empty. But one dancer is still standing there, looking around. There were a hundred crore antiprotons, and there were a hundred crore and *one* protons.
+Imagine a hall full of dancers. On one side are a hundred crore antidancers. They walk to the middle, find their partners, and leave together in a flash of light. At the end the hall should be empty. But there were few dancers still standing there, looking around.
 
-It was the same with the neutrons. A few seconds later it was the same with the electrons. The antiprotons were gone, and the antineutrons, and the positrons. A few protons, a few neutrons and a few electrons were left, with nobody to meet.
+It was the same with the protons, neutrons and electrons. The antiprotons were gone, and the antineutrons, and the positrons. A few protons, a few neutrons and a few electrons were left, with nobody to meet and annihilate with.
 
-Why was there one extra? I have told you that nothing comes without its opposite, and I saw it with my own eyes, over and over. So the two sides should have been equal, down to the last one. They were not. Somehow there was a little more of the one than of the other. People call this the **matter-antimatter asymmetry**, and *asymmetry* only means that the two sides do not match. I was there, and I was watching, and I do not know how it happened, and I do not know why. It is a little embarrassing. People are digging deep tunnels and building huge machines to find out. Perhaps you will be the one who tells me.
+Why was there extra? I have told you that nothing comes without its opposite, and I saw it with my own eyes, over and over. So the two sides should have been equal, down to the last one. They were not. Somehow there was a little more of the one than of the other. People call this the **matter-antimatter asymmetry**, and asymmetry only means that the two sides do not match. I was there, and I was watching, and I do not know how it happened, and I do not know why. It is a little embarrassing. People are digging deep tunnels and building huge machines to find out. Perhaps you will be the one who tells me.
 
-It could have gone the other way. If there had been one extra of antimatter, there would still be stars, and rivers, and somebody reading this, all made of the other kind. They would call themselves matter. They would call us the opposite.
+It could have gone the other way. If there had been extra antimatter, there would still be stars, and rivers, and somebody reading this, all made of the other kind. They would call themselves matter. They would call you the opposite.
 
-And antimatter has not gone from the world. There is a banana in your kitchen, perhaps. There is **potassium** in it, and a very little of that potassium is **radioactive**, which means that it changes by itself and throws something out. Every hour or two, what it throws out is a positron. It goes hardly any distance before it meets an electron. Then there is a flash, much too small for you to see, and they are both light. It is the oldest thing I ever watched, and it is still going on in the fruit bowl, next to the oranges.
+But, you don't think antimatter has gone from the world. There is a banana in your kitchen, perhaps. There is **potassium** in it, and a very little of that potassium is **radioactive**, which means that it changes by itself and throws something out. Every hour or two, what it throws out is a positron. It goes hardly any distance before it meets an electron. Then there is a flash, much too small for you to see, and they are both light. It is the oldest thing I ever watched, and it is still going on in the fruit bowl, next to the oranges.
 
-But I was telling you about the ones who were left in that hall. Here, for the first time, was something that stayed. If everything vanishes at once, nobody has a yesterday. Now somebody did.
+But I was telling you about the ones who were left in that hall. Here, for the first time, was something that stayed. If everything vanishes at once, nobody has a yesterday. Now somebody did. I rejoiced.
 
 I went round and counted them, and I found something that pleased me very much. For every proton there was one electron. For each plus, there was a minus. Put them all together, and what does the page say? It still said zero.
 
