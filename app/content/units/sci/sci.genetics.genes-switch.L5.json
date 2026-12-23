@@ -9,6 +9,7 @@
  "intro": {
   "hook": "Look at the skin on the back of your hand, and then at your fingernail. Both grew from you, and both carry the very same DNA. So why is one soft and the other hard?",
   "again": "Your skin and your fingernail carry the very same DNA. So why is one soft and the other hard?",
+  "answer": "Each cell uses only some of its genes. A skin cell and the cells that build a nail have the same DNA, but different genes are switched on in them. So they make different proteins, or different amounts of them. The cells that build a nail pack themselves with a tough protein called keratin and press together into a hard plate.",
   "text": "You began as one cell. That cell divided again and again, and each new cell received a copy of the same DNA. Yet today you have bone cells, nerve cells, skin cells and many other kinds. The DNA did not change. What changed is which genes each cell uses. In this lesson you find out how a cell opens and closes genes, and what in the world outside can reach in and work the switches.",
   "art": "A child's hand with a magnified circle over the skin and another over the nail, both circles showing the same twisted ladder of DNA."
  },

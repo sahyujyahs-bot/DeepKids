@@ -8652,6 +8652,13 @@ header.top #backTop {
   border-radius: 14px;
   background: var(--sunbg);
 }
+.ideafound {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--aquabg);
+}
 .ideaone img {
   width: 100%;
   border-radius: 10px;

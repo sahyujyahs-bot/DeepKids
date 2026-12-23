@@ -155,6 +155,8 @@ async function teachKeep(u) {
 /* What was taught, as it is shown on the unit, in the gallery and to the parent */
 // what was still mixed up when a lesson with IAm ended
 const pupOpenLeft = (w) => (w.check || []).filter((c) => c.now === "open").map((c) => c.look);
+// something in this lesson was mixed up, and no parent has said otherwise
+const taughtMixed = (w) => (w.heard?.v === "mix" || !!w.check?.length) && w.heard?.v !== "ok";
 const teachList = (L) => `<ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
 function taughtHtml(w) {
   return `${
@@ -270,15 +272,31 @@ STILL ARGUED ABOUT OR NOT KNOWN (any view on these is fine, never a mistake): ${
 }
 const PUPSTUDENT = (age) =>
   `You are IAm, and today you are the STUDENT. A child of about ${age} has just taught you a lesson they learned. You are curious, warm and grateful. You speak in short, plain sentences to the child, as "you". A living being is "she", "he", "they" or "who", never "it". Never say "wrong", "mistake" or "incorrect". The child's words were often typed by a phone that mishears, above all Indian accents.`;
-async function pupAskAI(prompt, said) {
+async function pupAskAI(u, prompt, said) {
   return SAMPLE.json(prompt, {
     modelTier: "default",
     consented: true,
-    purpose:
-      "IAm will listen to your child's lesson and answer as a student, using Claude, an AI model made by Anthropic.",
-    log: { kind: "tutor", question: said.slice(0, 500), place: "tutor:" + PUP.u.id },
+    purpose: "IAm will read what your child said and answer, using Claude, an AI model made by Anthropic.",
+    log: { kind: "tutor", question: said.slice(0, 500), place: "tutor:" + u.id },
   });
 }
+// IAm reads the child's last answer to the unit's big question, and puts right then and there what is mixed up
+const iamReads = (u, said) =>
+  pupAskAI(
+    u,
+    `You are IAm, a warm teacher. A child of about ${S.age || 8} has finished a unit and answered its big question. Speak to the child as "you", in short, plain sentences. A living being is "she", "he", "they" or "who", never "it". Never say "wrong", "mistake" or "incorrect". The words were often typed by a phone that mishears, above all Indian accents.
+
+${pupFacts(u)}
+
+THE BIG QUESTION: ${u.intro.again}
+WHAT THE UNIT FOUND OUT: ${u.intro.answer}
+THE CHILD'S ANSWER: """${said}"""
+
+"now": "same" if nothing in the answer goes against what the unit found out. A short or simple answer that is true is "same", and so is a view on anything still argued about. "other" if something in it goes against what the unit found out. "unsure" if they say they don't know, or you can't tell what they meant.
+"say": 2 to 4 short sentences. First the part they have understood, in their own words. Then, only if something is mixed up, say plainly how it really is and why, reminding them of something they did or saw in this unit. If it is all true, add nothing to correct. No question at the end.
+Return only JSON: {"now":"same","say":"…"}`,
+    said,
+  );
 const pupLines = (L, n) =>
   (Array.isArray(L) ? L : [])
     .map((x) => String(x).trim().slice(0, 240))
@@ -288,6 +306,7 @@ const pupLines = (L, n) =>
 async function pupListen() {
   const P = PUP,
     r = await pupAskAI(
+      P.u,
       `${PUPSTUDENT(S.age || 8)}
 
 ${pupFacts(P.u)}
@@ -311,6 +330,7 @@ Return only JSON: {"doubts":[{"said":"…","doubt":"…"}],"learned":["…"]}`,
 async function pupClose() {
   const P = PUP,
     r = await pupAskAI(
+      P.u,
       `${PUPSTUDENT(S.age || 8)}
 
 ${pupFacts(P.u)}
@@ -508,7 +528,9 @@ Object.assign(ACT, {
     if (!w) return;
     const note = b.closest(".teachask")?.querySelector("[data-teachnote]")?.value.trim();
     w.heard = { v, d: today, ...(note ? { note } : {}) };
-    if (v === "ok") rfMix(w.k, false);
+    // the parent's word settles this lesson; another mix-up in the unit still brings it back
+    if (v === "ok" && !taughtOf(w.k.slice(5)).some(taughtMixed) && (ideaOf(w.k.slice(5)).check || "same") === "same")
+      rfMix(w.k, false);
     if (v === "mix") rfMix(w.k, true);
     v === "ok" ? smallWin() : sfx("ok");
     toast(

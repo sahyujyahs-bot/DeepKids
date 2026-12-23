@@ -204,7 +204,7 @@ function tutSaying(text) {
   let started = false;
   for (const line of t.split("\n")) {
     const m = line.match(
-      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|CHECK|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
     );
     if (m && m[1].toUpperCase() !== "SAY" && started) break;
     if (m && m[1].toUpperCase() !== "SAY") continue;
@@ -229,7 +229,7 @@ function tutReply(text) {
   let pre = ""; // words before the first label (or all of it, with no labels): what he says if there is no SAY label
   for (const line of t.split("\n")) {
     const m = line.match(
-      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|CHECK|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
     );
     if (m) tag[(at = m[1].toLowerCase())] = m[2];
     else if (at) tag[at] += "\n" + line;
@@ -249,6 +249,9 @@ function tutReply(text) {
     skip: String(tag.skip || "").trim(),
     wait: /^y/i.test(tag.wait || ""),
     idea: String(tag.idea || "").trim(),
+    check: String(tag.check || "")
+      .match(/same|other|unsure/i)?.[0]
+      .toLowerCase(),
     sum: tag.sum,
     kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
   };
@@ -271,7 +274,7 @@ function tutMetLine() {
 function tutIdeaLine(u) {
   if (!loopOn(u)) return "";
   const H = ideaOf(u.id);
-  return `\nThe big question: ${H.first ? `the child's first idea (${fmt(H.first.d)}) was: ${H.first.t ? `"${H.first.t}"` : "a drawing, which you can't see"}. Don't ask it again until the part "The same question again".` : H.skip || TUT.part !== "intro" ? "they gave no first idea. That is fine." : "not asked yet."}${H.last ? ` Their idea at the end: "${H.last.t}".` : ""}`;
+  return `\nThe big question: ${H.first ? `the child's first idea (${fmt(H.first.d)}) was: ${H.first.t ? `"${H.first.t}"` : "a drawing, which you can't see"}. Don't ask it again until the part "The same question again".` : H.skip || TUT.part !== "intro" ? "they gave no first idea. That is fine." : "not asked yet."}${H.last ? ` Their idea at the end: "${H.last.t}".` : ""}${TUT.part === "again" ? ` What the unit found out: "${u.intro.answer}"` : ""}`;
 }
 function tutPrompt(said, start, carry, mic) {
   const T = TUT,
@@ -340,11 +343,12 @@ function tutMark(ids) {
 }
 // what the child told him they think about the unit's opening question, kept where the page keeps it. The first idea is kept as it
 // was first said
-function tutIdea(t) {
+function tutIdea(t, check) {
   const u = TUT.u,
     w = TUT.part === "again" ? "last" : "first";
   if (!t || !loopOn(u) || (w === "first" && ideaOf(u.id).first)) return;
   ideaKeep(u, w, { t: t.slice(0, 1000), by: "iam" });
+  if (w === "last" && check) ideaChecked(u, check);
 }
 function tutRemember(r) {
   const T = TUT,
@@ -410,7 +414,7 @@ async function tutTurn(said, start = false, carry = false, mic = false) {
       r = tutReply(raw?.text);
     }
     if (!r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
-    tutIdea(r.idea);
+    tutIdea(r.idea, r.check);
     tutMark(r.done);
     tutRemember(r);
     T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !tutAllDone();

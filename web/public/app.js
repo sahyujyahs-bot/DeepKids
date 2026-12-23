@@ -7307,7 +7307,8 @@ const hsh = (s) => {
    family's setting, then twice as long each time); a wrong answer brings it back the next day. S.rfm keeps, for each unit,
    { open, ids, last, days: how many days went well, gap: how long to wait }. A unit whose refresher was started and not finished
    comes first the next day, then the ones with a mistake, then the other finished ones that are not mastered; one place a day is
-   kept for a mastered unit that is due. A mistake is a wrong answer, or something mixed up when the child taught the unit
+   kept for a mastered unit that is due. A mistake is a wrong answer, or something mixed up when the child taught the unit or
+   answered its big question at the end
    (S.rfm[unit].mix, the day it was marked): the whole unit comes back the next day until a refresher goes well. A day's refresher is at most 20 questions, 5 from each of up
    to 4 units, taking turns across the subjects. Questions test ideas: no word meanings, fill-ins or matching. */
 const RF_PER = 5,
@@ -7332,7 +7333,8 @@ function rfBack(k) {
   const hard = S.tutor?.units?.[k.slice(5)]?.hardOn > m.last;
   return addDays(m.last, hard || statusOf(k) === "refresh" ? 1 : m.gap || RFS().mastered.every);
 }
-// something was mixed up when the child taught this unit: marked by the parent or by IAm, or taken back
+// something was mixed up when the child taught this unit or answered its big question: marked by the parent, the child or IAm,
+// or taken back
 function rfMix(k, on) {
   S.rfm = { ...(S.rfm || {}), [k]: { ...(S.rfm?.[k] || {}), mix: on ? today : "" } };
 }
@@ -7677,7 +7679,7 @@ function rfsetBody() {
      "Started in a refresher and left half-way. These come first tomorrow.",
      Q.filter((x) => x.g === "open").map((x) => row(x.k, x.subj, x.right)),
    )}
-   ${box(STATUS.refresh, "A question was answered wrong, or something was mixed up when they taught it. It comes back first, until it goes well.", learn(true))}
+   ${box(STATUS.refresh, "A question was answered wrong, or something was mixed up when they taught it or answered its big question. It comes back first, until it goes well.", learn(true))}
    ${box(STATUS.completed, `These come back until ${RF_PER} questions are right on two different days.`, learn(false))}
    ${box(
      STATUS.mastered,
@@ -11230,8 +11232,11 @@ Object.assign(ACT, {
 
 /* The loop of a unit: the opening question is asked before anything is explained, asked again when the learning is done, and
    then the child teaches it to someone (12-teach.js). A unit has it when its intro has `again`, the question as it is asked the
-   second time. The two answers are kept in S.fx.idea[unit]: { q, first, last, skip, feel, why }, where an answer is
-   { t: words, pad: it has a drawing, pic: a photo, d: the day, by: "iam" when it was said to IAm }. Nobody marks them. */
+   second time, and `answer`, what the unit found out, shown once the child has answered again. What they said is kept in
+   S.fx.idea[unit]: { q, first, last, skip, feel, why, check, iam }, where check is how their answer compares ("same", "other" or
+   "unsure", their own word or IAm's) and iam is what he said about it. An answer that is not there yet brings the unit back in
+   the refresher (rfMix), without a word about mistakes. An answer is
+   { t: words, pad: it has a drawing, pic: a photo, d: the day, by: "iam" when it was said to IAm }. */
 const loopOn = (u) => !!u.intro?.again;
 // a place in a card that is filled when the card is on the screen, and again whenever the child does something in it
 const loopBox = (kind) => `<div class="fxloop" data-loop="${kind}"></div>`;
@@ -11289,10 +11294,39 @@ function ideaKept(u) {
   if (!H.first) return `<button class="link sm" data-fx="ideaedit" data-w="first">Say what you think</button>`;
   return `${ideaShown(u, "first")}${H.last ? "" : `<p class="fxsm">Kept for later. <button class="link sm" data-fx="ideaedit" data-w="first">Change it</button></p>`}`;
 }
-// the two answers side by side, and what the child makes of them
+// how the child's last answer compares with what the unit found out: by their own reading, or IAm's when he is asked
+const IDEACHECK = { same: "Mine says the same", other: "Mine is different", unsure: "I'm not sure" };
+function ideaFound(u) {
+  const H = ideaOf(u.id);
+  return `<div class="ideafound"><b>What we found out</b><p>${esc(u.intro.answer)}</p></div>
+    ${
+      H.iam
+        ? `<div class="teachiam">${iamFace("mini")}<p>${esc(H.iam)}</p></div>`
+        : `<p><b>Is that what you said?</b></p><div class="fxrow">${Object.entries(IDEACHECK)
+            .map(
+              ([k, v]) =>
+                `<button class="chip" data-fx="ideacheck" data-v="${k}" aria-pressed="${H.check === k}">${v}</button>`,
+            )
+            .join("")}</div>${
+            H.last.t && fxTutorOn()
+              ? `<button class="btn soft sm" data-fx="ideaiam"${ui.ideaBusy ? " disabled" : ""}>${ui.ideaBusy ? "IAm is reading…" : "Ask IAm to check"}</button><p class="fxsm">Your words go to Claude, an AI made by Anthropic, without your name. Uses AI Tutor credits.</p>`
+              : ""
+          }`
+    }
+    ${H.check && H.check !== "same" ? `<p>Ideas take time to grow. We'll come back to this one together in the refresher.</p><button class="link sm" data-fx="idealook">Look at the core ideas</button>` : ""}`;
+}
+// "same" takes back a tap made by mistake, but not what was mixed up when the child taught the unit
+function ideaChecked(u, v) {
+  const k = "unit|" + u.id;
+  fxSt().idea[u.id].check = v;
+  if (v !== "same") rfMix(k, true);
+  else if (!taughtOf(u.id).some(taughtMixed)) rfMix(k, false);
+  save();
+}
+// the two answers side by side, what the unit found out, and what the child makes of it
 function ideaBoth(u) {
   const H = ideaOf(u.id);
-  return `<div class="ideatwo">${H.first ? ideaShown(u, "first") : ""}${ideaShown(u, "last")}</div>
+  return `<div class="ideatwo">${H.first ? ideaShown(u, "first") : ""}${ideaShown(u, "last")}</div>${ideaFound(u)}
     ${
       H.first
         ? `<p><b>What happened to your idea?</b></p><div class="fxrow">${Object.entries(IDEAFEEL)
@@ -11304,7 +11338,7 @@ function ideaBoth(u) {
               "",
             )}</div>${H.feel ? `<label class="fxnote"><b>What made you think so?</b><textarea rows="2" data-idea="why" placeholder="One line is enough">${esc(H.why || "")}</textarea></label>` : ""}`
         : `<p class="fxsm">You skipped this at the start, so there is no first idea to put beside it.</p>`
-    }<button class="link sm" data-fx="ideaedit" data-w="last">Change my answer</button>`;
+    }`;
 }
 // what is being typed is kept as it is typed, so leaving the card does not lose it
 function ideaType(e) {
@@ -11444,6 +11478,29 @@ Object.assign(FXACT, {
   },
   ideaedit(b) {
     ideaDraft(b.dataset.w);
+    loopFill();
+  },
+  ideacheck(b, { u }) {
+    ideaChecked(u, b.dataset.v);
+    b.dataset.v === "same" ? smallWin() : sfx("tap");
+    loopFill();
+  },
+  idealook(b, { u }) {
+    fxOpen(u.id, false, "", "", "explanations");
+  },
+  async ideaiam(b, { u }) {
+    const H = ideaOf(u.id);
+    ui.ideaBusy = true;
+    loopFill();
+    try {
+      const r = await iamReads(u, H.last.t);
+      if (!r?.say) throw new Error("empty");
+      fxSt().idea[u.id].iam = String(r.say).slice(0, 700);
+      ideaChecked(u, IDEACHECK[r.now] ? r.now : "unsure");
+    } catch (e) {
+      toast(aiError(e), 5000);
+    }
+    ui.ideaBusy = false;
     loopFill();
   },
   ideafeel(b, { u }) {
@@ -17429,6 +17486,8 @@ async function teachKeep(u) {
 /* What was taught, as it is shown on the unit, in the gallery and to the parent */
 // what was still mixed up when a lesson with IAm ended
 const pupOpenLeft = (w) => (w.check || []).filter((c) => c.now === "open").map((c) => c.look);
+// something in this lesson was mixed up, and no parent has said otherwise
+const taughtMixed = (w) => (w.heard?.v === "mix" || !!w.check?.length) && w.heard?.v !== "ok";
 const teachList = (L) => `<ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
 function taughtHtml(w) {
   return `${
@@ -17544,15 +17603,31 @@ STILL ARGUED ABOUT OR NOT KNOWN (any view on these is fine, never a mistake): ${
 }
 const PUPSTUDENT = (age) =>
   `You are IAm, and today you are the STUDENT. A child of about ${age} has just taught you a lesson they learned. You are curious, warm and grateful. You speak in short, plain sentences to the child, as "you". A living being is "she", "he", "they" or "who", never "it". Never say "wrong", "mistake" or "incorrect". The child's words were often typed by a phone that mishears, above all Indian accents.`;
-async function pupAskAI(prompt, said) {
+async function pupAskAI(u, prompt, said) {
   return SAMPLE.json(prompt, {
     modelTier: "default",
     consented: true,
-    purpose:
-      "IAm will listen to your child's lesson and answer as a student, using Claude, an AI model made by Anthropic.",
-    log: { kind: "tutor", question: said.slice(0, 500), place: "tutor:" + PUP.u.id },
+    purpose: "IAm will read what your child said and answer, using Claude, an AI model made by Anthropic.",
+    log: { kind: "tutor", question: said.slice(0, 500), place: "tutor:" + u.id },
   });
 }
+// IAm reads the child's last answer to the unit's big question, and puts right then and there what is mixed up
+const iamReads = (u, said) =>
+  pupAskAI(
+    u,
+    `You are IAm, a warm teacher. A child of about ${S.age || 8} has finished a unit and answered its big question. Speak to the child as "you", in short, plain sentences. A living being is "she", "he", "they" or "who", never "it". Never say "wrong", "mistake" or "incorrect". The words were often typed by a phone that mishears, above all Indian accents.
+
+${pupFacts(u)}
+
+THE BIG QUESTION: ${u.intro.again}
+WHAT THE UNIT FOUND OUT: ${u.intro.answer}
+THE CHILD'S ANSWER: """${said}"""
+
+"now": "same" if nothing in the answer goes against what the unit found out. A short or simple answer that is true is "same", and so is a view on anything still argued about. "other" if something in it goes against what the unit found out. "unsure" if they say they don't know, or you can't tell what they meant.
+"say": 2 to 4 short sentences. First the part they have understood, in their own words. Then, only if something is mixed up, say plainly how it really is and why, reminding them of something they did or saw in this unit. If it is all true, add nothing to correct. No question at the end.
+Return only JSON: {"now":"same","say":"…"}`,
+    said,
+  );
 const pupLines = (L, n) =>
   (Array.isArray(L) ? L : [])
     .map((x) => String(x).trim().slice(0, 240))
@@ -17562,6 +17637,7 @@ const pupLines = (L, n) =>
 async function pupListen() {
   const P = PUP,
     r = await pupAskAI(
+      P.u,
       `${PUPSTUDENT(S.age || 8)}
 
 ${pupFacts(P.u)}
@@ -17585,6 +17661,7 @@ Return only JSON: {"doubts":[{"said":"…","doubt":"…"}],"learned":["…"]}`,
 async function pupClose() {
   const P = PUP,
     r = await pupAskAI(
+      P.u,
       `${PUPSTUDENT(S.age || 8)}
 
 ${pupFacts(P.u)}
@@ -17782,7 +17859,9 @@ Object.assign(ACT, {
     if (!w) return;
     const note = b.closest(".teachask")?.querySelector("[data-teachnote]")?.value.trim();
     w.heard = { v, d: today, ...(note ? { note } : {}) };
-    if (v === "ok") rfMix(w.k, false);
+    // the parent's word settles this lesson; another mix-up in the unit still brings it back
+    if (v === "ok" && !taughtOf(w.k.slice(5)).some(taughtMixed) && (ideaOf(w.k.slice(5)).check || "same") === "same")
+      rfMix(w.k, false);
     if (v === "mix") rfMix(w.k, true);
     v === "ok" ? smallWin() : sfx("ok");
     toast(
@@ -33865,7 +33944,7 @@ function tutSaying(text) {
   let started = false;
   for (const line of t.split("\n")) {
     const m = line.match(
-      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|CHECK|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
     );
     if (m && m[1].toUpperCase() !== "SAY" && started) break;
     if (m && m[1].toUpperCase() !== "SAY") continue;
@@ -33890,7 +33969,7 @@ function tutReply(text) {
   let pre = ""; // words before the first label (or all of it, with no labels): what he says if there is no SAY label
   for (const line of t.split("\n")) {
     const m = line.match(
-      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|CHECK|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
     );
     if (m) tag[(at = m[1].toLowerCase())] = m[2];
     else if (at) tag[at] += "\n" + line;
@@ -33910,6 +33989,9 @@ function tutReply(text) {
     skip: String(tag.skip || "").trim(),
     wait: /^y/i.test(tag.wait || ""),
     idea: String(tag.idea || "").trim(),
+    check: String(tag.check || "")
+      .match(/same|other|unsure/i)?.[0]
+      .toLowerCase(),
     sum: tag.sum,
     kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
   };
@@ -33932,7 +34014,7 @@ function tutMetLine() {
 function tutIdeaLine(u) {
   if (!loopOn(u)) return "";
   const H = ideaOf(u.id);
-  return `\nThe big question: ${H.first ? `the child's first idea (${fmt(H.first.d)}) was: ${H.first.t ? `"${H.first.t}"` : "a drawing, which you can't see"}. Don't ask it again until the part "The same question again".` : H.skip || TUT.part !== "intro" ? "they gave no first idea. That is fine." : "not asked yet."}${H.last ? ` Their idea at the end: "${H.last.t}".` : ""}`;
+  return `\nThe big question: ${H.first ? `the child's first idea (${fmt(H.first.d)}) was: ${H.first.t ? `"${H.first.t}"` : "a drawing, which you can't see"}. Don't ask it again until the part "The same question again".` : H.skip || TUT.part !== "intro" ? "they gave no first idea. That is fine." : "not asked yet."}${H.last ? ` Their idea at the end: "${H.last.t}".` : ""}${TUT.part === "again" ? ` What the unit found out: "${u.intro.answer}"` : ""}`;
 }
 function tutPrompt(said, start, carry, mic) {
   const T = TUT,
@@ -34001,11 +34083,12 @@ function tutMark(ids) {
 }
 // what the child told him they think about the unit's opening question, kept where the page keeps it. The first idea is kept as it
 // was first said
-function tutIdea(t) {
+function tutIdea(t, check) {
   const u = TUT.u,
     w = TUT.part === "again" ? "last" : "first";
   if (!t || !loopOn(u) || (w === "first" && ideaOf(u.id).first)) return;
   ideaKeep(u, w, { t: t.slice(0, 1000), by: "iam" });
+  if (w === "last" && check) ideaChecked(u, check);
 }
 function tutRemember(r) {
   const T = TUT,
@@ -34071,7 +34154,7 @@ async function tutTurn(said, start = false, carry = false, mic = false) {
       r = tutReply(raw?.text);
     }
     if (!r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
-    tutIdea(r.idea);
+    tutIdea(r.idea, r.check);
     tutMark(r.done);
     tutRemember(r);
     T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !tutAllDone();

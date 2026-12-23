@@ -289,6 +289,7 @@ def check(path):
     if e: return e, 0, 0
     for k in ("summary", "intro"):
         if not u[k].get("text") or not u[k].get("art"): P(f"{k} needs text and art")
+    if u["intro"].get("again") and not u["intro"].get("answer"): P("intro.again needs intro.answer: what the unit found out, shown when the child has answered again")
     if not 4 <= len(u["outcomes"]) <= 8: P("outcomes: 4-8")
     for t in u["terms"]:
         if not all(t.get(x) for x in ("term", "meaning", "example", "art")): P(f"term needs term, meaning, example, art: {t.get('term')}")

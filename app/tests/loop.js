@@ -104,6 +104,57 @@ const out = [];
   await wait(200);
   const both = await text(".fxloop");
   ok("then both ideas are side by side", /sleep in the mud/.test(both) && /far north/.test(both));
+  ok("what the unit found out is shown then and there", /What we found out/.test(both) && /store fat/.test(both));
+  const mixed = () => p.evaluate((id) => !!S.rfm?.["unit|" + id]?.mix, ID);
+  await p.click('[data-fx="ideacheck"][data-v="other"]');
+  ok(
+    "an answer that is different brings the unit back in the refresher",
+    (await mixed()) && /in the refresher/.test(await text(".fxloop")),
+  );
+  ok("the word mistake or wrong is never said to the child", !/mistake|wrong/i.test(await text(".fxloop")));
+  await shot("4a-mine-is-different");
+  await p.click('[data-fx="ideacheck"][data-v="same"]');
+  ok("a tap made by mistake can be taken back", !(await mixed()));
+  // with credits, IAm reads the answer and puts it right
+  const read = async (now, say) => {
+    await p.evaluate(
+      ([id, now, say]) => {
+        S.aiPlan = "on";
+        delete fxSt().idea[id].iam;
+        delete fxSt().idea[id].check;
+        SAMPLE = async () => ({ text: "" });
+        SAMPLE.json = async (t) => {
+          window.READ = t;
+          if (now === "fail") throw Object.assign(new Error("x"), { code: "unavailable" });
+          return { now, say };
+        };
+        loopFill();
+      },
+      [ID, now, say],
+    );
+    await p.click('[data-fx="ideaiam"]');
+    await wait(300);
+  };
+  await read("fail");
+  ok(
+    "if the AI fails nothing is marked and the child can still check by eye",
+    !(await mixed()) && !!(await p.$('[data-fx="ideacheck"]')),
+  );
+  await read("other", "You saw that food matters. Birds do stop on the way, at lakes, to eat.");
+  ok(
+    "IAm puts it right on the card, and the unit comes back",
+    (await mixed()) && /Birds do stop/.test(await text(".fxloop")),
+  );
+  ok(
+    "he is given the answer and the child's words, not the child's name",
+    await p.evaluate(() => /far north/.test(READ) && /store fat/.test(READ) && !/Liri/.test(READ)),
+  );
+  await shot("4b-iam-corrects");
+  await read("same", "Yes, the long days and the food are why.");
+  ok("a true answer marks nothing", !(await mixed()));
+  await p.evaluate(() => {
+    S.aiPlan = "off";
+  });
   await p.click('[data-fx="ideafeel"][data-v="changed"]');
   await p.fill('[data-idea="why"]', "The globe game");
   await shot("4-both-ideas");
@@ -387,6 +438,30 @@ const out = [];
   ok(
     "what they tell him is kept as their first idea, and not read out",
     t.i?.t === "They hide in caves" && t.i.by === "iam" && !/caves/.test(t.say),
+  );
+  await p.evaluate((id) => {
+    const at = FXALL.sections.find((s) => s.kind === "again").id;
+    TUT.part = at;
+    S.rfm = {};
+    SAMPLE = async (t, o) => (
+      TOLD.push(o.context + t),
+      { text: "SAY: You know they go far. They stop to eat too.\nIDEA: They never stop\nCHECK: other\nWAIT: yes" }
+    );
+  }, ID);
+  await p.fill("#fxTutor textarea", "They never stop");
+  await p.click('#fxTutor [data-tut="send"]');
+  await wait(400);
+  const t2 = await p.evaluate(
+    (id) => ({ i: fxSt().idea[id], mix: S.rfm["unit|" + id]?.mix, told: TOLD.at(-1), say: TUT.chat.at(-1).t }),
+    ID,
+  );
+  ok(
+    "when IAm teaches, he puts the last answer right and the unit comes back",
+    t2.i.last?.t === "They never stop" &&
+      t2.i.check === "other" &&
+      !!t2.mix &&
+      /store fat/.test(t2.told) &&
+      !/CHECK/.test(t2.say),
   );
   await p.evaluate(() => document.getElementById("fxTutor").close());
   await p.evaluate(() => fxOpen("sci.materials.magnetic-materials.L3"));

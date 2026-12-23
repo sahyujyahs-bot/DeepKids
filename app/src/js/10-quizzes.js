@@ -199,7 +199,8 @@ const hsh = (s) => {
    family's setting, then twice as long each time); a wrong answer brings it back the next day. S.rfm keeps, for each unit,
    { open, ids, last, days: how many days went well, gap: how long to wait }. A unit whose refresher was started and not finished
    comes first the next day, then the ones with a mistake, then the other finished ones that are not mastered; one place a day is
-   kept for a mastered unit that is due. A mistake is a wrong answer, or something mixed up when the child taught the unit
+   kept for a mastered unit that is due. A mistake is a wrong answer, or something mixed up when the child taught the unit or
+   answered its big question at the end
    (S.rfm[unit].mix, the day it was marked): the whole unit comes back the next day until a refresher goes well. A day's refresher is at most 20 questions, 5 from each of up
    to 4 units, taking turns across the subjects. Questions test ideas: no word meanings, fill-ins or matching. */
 const RF_PER = 5,
@@ -224,7 +225,8 @@ function rfBack(k) {
   const hard = S.tutor?.units?.[k.slice(5)]?.hardOn > m.last;
   return addDays(m.last, hard || statusOf(k) === "refresh" ? 1 : m.gap || RFS().mastered.every);
 }
-// something was mixed up when the child taught this unit: marked by the parent or by IAm, or taken back
+// something was mixed up when the child taught this unit or answered its big question: marked by the parent, the child or IAm,
+// or taken back
 function rfMix(k, on) {
   S.rfm = { ...(S.rfm || {}), [k]: { ...(S.rfm?.[k] || {}), mix: on ? today : "" } };
 }
@@ -569,7 +571,7 @@ function rfsetBody() {
      "Started in a refresher and left half-way. These come first tomorrow.",
      Q.filter((x) => x.g === "open").map((x) => row(x.k, x.subj, x.right)),
    )}
-   ${box(STATUS.refresh, "A question was answered wrong, or something was mixed up when they taught it. It comes back first, until it goes well.", learn(true))}
+   ${box(STATUS.refresh, "A question was answered wrong, or something was mixed up when they taught it or answered its big question. It comes back first, until it goes well.", learn(true))}
    ${box(STATUS.completed, `These come back until ${RF_PER} questions are right on two different days.`, learn(false))}
    ${box(
      STATUS.mastered,
