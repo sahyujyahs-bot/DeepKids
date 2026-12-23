@@ -74,19 +74,21 @@ And there I was.
 
 That is all I am, you see. I am the difference between how it was and how it is. The first particle and I arrived together, and I have never been able to work out which of us was holding the door.
 
-I was not the only one born just then. There was another particle, and it was not here. It was over there. As soon as there is a here and a there, there is something between them, and that is my sister Space. She and I have never been apart. If you bend her, I bend too.
+But nothing ever comes without its opposite. You saw that on your page. If you take a seven out of zero, a seven below zero has to come out too, or the sum goes wrong. So at the very same moment there was a second particle, and it was not here. It was over there.
 
-And the two particles, here and there, leaned towards each other. It was a very small lean. You would never have noticed it. That is Gravity, the third of us, who does to Space and me what a sleeping child does to a mattress. I will show you later how that works. For now, only remember that as soon as there were two, they were drawn towards each other.
+The one here was matter. The one there was antimatter. They were like twins, and each was the opposite of the other.
 
-Then there were more. They came faster than I can say it. Everything was hotter than the inside of any star, and packed so close that the whole sky you can see would have fitted into a space smaller than a grain of sand. Where was that? It was right where you are sitting. It was also where the farthest star is now. Every place was there. It did not burst out into a big empty room. It was the room, and the room was growing.
+As soon as there is a here and a there, there is something between them, and that is my sister Space. She and I have never been apart. If you bend her, I bend too.
+
+And the matter here and the antimatter there leaned towards each other. It was a very small lean. You would never have noticed it. That is Gravity, the third of us, who does to Space and me what a sleeping child does to a mattress. I will show you later how that works. For now, only remember that as soon as there were two, they were drawn towards each other.
+
+Then there were more, and all of them came the same way. There was never one alone. One of matter came with one of antimatter, and then another two, and another two, faster than I can say it. Everything was hotter than the inside of any star, and packed so close that the whole sky you can see would have fitted into a space smaller than a grain of sand. Where was that? It was right where you are sitting. It was also where the farthest star is now. Every place was there. It did not burst out into a big empty room. It was the room, and the room was growing.
 
 People have a name for that moment. They call it the Big Bang, though there was no bang, and nobody to hear one.
 
-In all that crowd, I kept my eye on the first two particles, the one that was here and the one that was over there. They were still leaning towards each other, and now they were getting close.
+In all that crowd, I kept my eye on the first two, the matter that was here and the antimatter that was over there. They were still leaning towards each other, and now they were getting close.
 
-They looked like twins. But one was the opposite of the other, just as seven below zero is the opposite of seven.
-
-And you know what happens when you put those two together.
+You know what happens when you put a seven and a seven below zero together.
 
 ### What people have found
 - Particles are the smallest ripples of fields that fill all of space. This is one of the best-tested ideas in physics.
@@ -111,15 +113,17 @@ And you know what happens when you put those two together.
 ### To wonder about together
 - Did the One come, or was the One always there? Can you tell which it was, if there was no time yet?
 
-## The one who was left over
+## Matter and antimatter
 
-Do you remember the seven, and the seven below zero? When you pull a seven out of zero, you have to leave its opposite behind. You cannot take only one.
+They met, and they were gone.
 
-The One could not either. When two flashes of light struck each other hard enough, the light was gone, and in its place were two particles. They weighed the same. They were opposite in everything that can be opposite. One was what you call matter. The other was antimatter. They had come out of nothing but light, and so they came as a pair.
+Where there had been one of matter and one of antimatter, there was a flash of light. People have a word for this. They say that the two annihilated each other, and *annihilate* means "to make into nothing". It is not quite the right word. They did not become nothing. All that they had been went into the light.
 
-And when two opposites meet again, they do what seven and minus seven do. They are gone. In their place there is a flash of light.
+And the light did not rest either. When two flashes struck each other hard enough, the light was gone, and there they were again, one of matter and one of antimatter.
 
-This was the first time I saw it, and I have seen it in everything since. Whatever comes into the world brings its other side with it.
+I want you to know what antimatter is, because the name makes it sound like a monster. It is not made of anything strange. It is energy gathered up small, exactly as matter is, and it weighs exactly the same. But everything in it that can be turned round is turned round. Where the matter one has a minus, the antimatter one has a plus. If you met a mango made of antimatter, it would look yellow and it would hang from its tree like any other. You could never eat it, though. The moment it touched your lip, that bit of the mango and that bit of you would be light.
+
+This was the first time I saw it, and I have seen it in everything since. Whatever comes brings its other side with it.
 
 You will see it too, if you look. You would have no word for day if there were no night. A leaf falls and rots, and the next tree is fed by it, so living is made out of dying, and only what lives can die.
 
@@ -131,21 +135,51 @@ Even good and evil are like this. You could not know what kindness is, if nobody
 
 We say "opposites", as if they were enemies. They are more like the two sides of that page.
 
-But I did not know any of this yet. I was very new, and light and pairs were all I had to watch. Light became pairs, and pairs became light, more times in a second than there are leaves in all the forests of the Earth. Nothing lasted. I would turn to look at someone, and they were already light again. I began to think that this was all there would ever be. You may have had an afternoon like that.
+But I did not know any of this yet. I was very new, and matter and antimatter were all I had to watch. Light became pairs, and pairs became light, more times in a second than there are leaves in all the forests of the Earth. Nothing lasted. I would turn to look at someone, and they were already light again. I began to think that this was all there would ever be. You may have had an afternoon like that.
 
 But the room was growing, and as it grew it cooled. A pair costs a great deal of light to make. Slowly the light grew too weak to pay for new ones. The pairs that were already there went on meeting, and went on vanishing. No new ones came.
 
-I could see where this was going. If every one of them met their opposite, there would soon be nobody left. There would be light for ever, growing dimmer, with nothing for it to fall on. There would be no stones, no rivers and no you. I would have gone on and on, with nothing to happen in me.
+I could see where this was going. If all the matter met all the antimatter, there would soon be nobody left. There would be light for ever, growing dimmer, with nothing for it to fall on. There would be no stones, no rivers and no you. I would have gone on and on, with nothing to happen in me.
 
 That is very nearly what happened.
 
-Imagine a hall with a hundred crore dancers on one side, and a hundred crore on the other. They walk to the middle, find their partners, and leave together in a flash of light. At the end the hall should be empty. But one dancer is still standing there, looking around. There were a hundred crore on the other side. On this side there were a hundred crore and one.
+Imagine a hall with a hundred crore dancers on one side, and call them antimatter. The dancers on the other side are matter. They walk to the middle, find their partners, and leave together in a flash of light. At the end the hall should be empty. But one dancer is still standing there, looking around. There were a hundred crore of antimatter. Of matter there were a hundred crore and one.
 
 Everything you have ever touched is made of the ones who were left over. The Himalayas are, and the sea, and the hand you are holding this with.
 
-Why was there one extra? I was there, and I was watching, and I still do not know. People are digging deep tunnels and building huge machines to find out. Perhaps you will be the one who tells me.
+Why was there one extra? I have told you that nothing comes without its opposite, and I saw it with my own eyes, over and over. So the two sides should have been equal, down to the last one. They were not. Somehow there was a little more of the one than of the other. I was there, and I was watching, and I do not know how it happened, and I do not know why. People are digging deep tunnels and building huge machines to find out. Perhaps you will be the one who tells me.
 
-So here, for the first time, was something that stayed. I cannot tell you what that was like for me. If everything vanishes at once, nobody has a yesterday. Now somebody did.
+It could have gone the other way. If there had been one extra of antimatter, there would still be stars, and rivers, and somebody reading this, all made of the other kind. They would call themselves matter. They would call us the opposite.
+
+And antimatter has not gone from the world. There is a banana in your kitchen, perhaps. A few times in a day, somewhere inside it, one tiny particle of antimatter is born. It goes hardly any distance before it meets its opposite. Then there is a flash, much too small for you to see, and they are both light. It is the oldest thing I ever watched, and it is still going on in the fruit bowl.
+
+But I was telling you about the one who was left on the floor of that hall. Here, for the first time, was something that stayed. If everything vanishes at once, nobody has a yesterday. Now somebody did.
+
+There was nobody left to vanish with. So what do you do, if you are the one left over?
+
+You look for the others who were left over too.
+
+### What people have found
+- Light can turn into matter and antimatter, and they can turn back into light. Both are seen in laboratories, and always in pairs.
+- Paul Dirac's sums said in 1931 that antimatter should exist. Carl Anderson photographed the track of one in 1932, and won the Nobel Prize. Chung-Yao Chao, a student from China working down the corridor, had seen signs of it in 1930. He was left out.
+- Hospitals use antimatter every day. In a PET scan, tiny flashes from matter and antimatter meeting inside the body show doctors what is going on there.
+- Life made new life from one parent alone for more than a hundred crore years before eggs and sperm appeared. Queen bees still make sons from eggs with no father.
+
+### What nobody knows yet
+- Why there was a little more matter than antimatter. It was roughly one extra in every hundred crore. In 1964, James Cronin and Val Fitch found that the two are not perfect opposites after all. But the difference that has been found is far too small to explain us.
+- Whether there are stars of antimatter somewhere far away. Nobody has found one.
+
+### What the wise have said, and who disagrees
+- The Tao Te Ching (2) says that we know beauty because there is ugliness, and that long and short, high and low, before and after all make each other. In India, Ardhanarishvara is shown as one body, half woman and half man.
+- The Samkhya thinkers of India taught that the world unfolded when three tendencies, which had been in perfect balance, fell out of balance. They were not talking about particles. The shape of the thought is close.
+- Zarathushtra, the teacher from ancient Iran whom Parsis follow, saw good and evil differently. He taught that they are truly opposed, that good does not need evil, and that each of us must choose the good.
+- Time calls the first parents mothers, as biologists do when they speak of a "mother cell" and her "daughter cells". Many biologists would add that those first parents were neither female nor male, because each word only has a meaning once there is the other.
+- Others say that the leftover was only luck, and that luck needs no meaning.
+
+### To wonder about together
+- If the two sides had been perfectly equal, there would be no world. So is perfect balance a good thing?
+
+## Made of holding
 
 The ones left over did not stay alone. Some of them, called quarks, *cannot* be alone. They hold each other in threes. If you try to pull one away, the hold does not get weaker as it stretches, the way a magnet's does. It keeps on pulling just as hard. Pull with all the strength in the world, and the strength you spend turns into new quarks, and each one is held again. In all the years that people have looked, nobody has ever found one quark by itself.
 
@@ -184,26 +218,20 @@ What was needed was a fire. But all there was to burn was thin cold gas, spread 
 It was not perfectly smooth. That is what saved us.
 
 ### What people have found
-- Light can turn into a pair of opposite particles, and a pair can turn back into light. Both are seen in laboratories.
-- Life made new life from one parent alone for more than a hundred crore years before eggs and sperm appeared. Queen bees still make sons from eggs with no father.
 - About 99 parts in 100 of the weight of protons and neutrons comes from energy, and only about 1 part from the quarks themselves.
 - The first light is still here. Arno Penzias and Robert Wilson picked it up in 1964 by accident, as a hiss in their radio antenna.
 - How cool must it be before electrons settle down with their atoms? The sum that answers this was worked out in 1920 by Meghnad Saha in Calcutta. He came from a poor family in a village near Dhaka, and was made to eat apart from other students because of his caste.
 
 ### What nobody knows yet
-- Why there was a little more matter than antimatter. It was roughly one extra in every hundred crore.
 - Whether protons last for ever. Some theories say that they must fall apart in the end.
 - Why there is about three times less lithium in the oldest stars than the sums say.
 
 ### What the wise have said, and who disagrees
-- The Samkhya thinkers of India taught that the world unfolded when three tendencies, which had been in perfect balance, fell out of balance. They were not talking about particles. The shape of the thought is close.
-- The Tao Te Ching (2) says that we know beauty because there is ugliness, and that long and short, high and low, before and after all make each other. In India, Ardhanarishvara is shown as one body, half woman and half man.
-- Zarathushtra, the teacher from ancient Iran whom Parsis follow, saw good and evil differently. He taught that they are truly opposed, that good does not need evil, and that each of us must choose the good.
-- Time calls the first parents mothers, as biologists do when they speak of a "mother cell" and her "daughter cells". Many biologists would add that those first parents were neither female nor male, because each word only has a meaning once there is the other.
-- Others say that the leftover was only luck, and that luck needs no meaning.
+- The Vaisheshika thinkers of India, who followed Kanada, said long ago that everything is made of particles too small to see, which join first in twos and then in threes. They worked it out by thinking. They were not describing quarks.
+- The philosopher Shankara argued against them. If the smallest particles have no parts, he asked, how could they ever touch and hold each other?
 
 ### To wonder about together
-- Can you think of anything at all that has no other side?
+- You are mostly holding, and hardly any stuff. So what is it that people touch when they touch you?
 
 ## Falling together
 
