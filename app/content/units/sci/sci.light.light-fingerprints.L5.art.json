@@ -309,6 +309,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.0": {
+  "src": "media/img/sci.light.light-fingerprints.L5/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.396,
+  "crop": [
+   0.0,
+   0.0,
+   0.9674,
+   0.9233
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.light.light-fingerprints.L5/spot.1.webp",
   "credit": "Alexas_Fotos, via Pixabay",

@@ -328,6 +328,17 @@
    0.9717
   ]
  },
+ "spot.5": {
+  "src": "media/img/sci.health.sleep.L5/spot.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.359,
+  "crop": [
+   0.048,
+   0.0,
+   0.952,
+   0.9335
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.health.sleep.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
