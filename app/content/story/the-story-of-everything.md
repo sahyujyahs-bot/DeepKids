@@ -1,6 +1,6 @@
 # The Story Of Everything
 
-Draft for the founder to read. Not in the app. The teller is Time, "she", all the way through. The order never changes: Consciousness is the infinite, a chaos in which everything cancels to zero. Awareness, the One, rises from it, within it and made of it. Everything else is the One taking shape: waves of energy, gathered into particles, then Space, Time and Gravity, then more particles, then the many. Nothing ever leaves Consciousness. Time is born with the first particle, so she missed the first part. She watches the One become the many, and she says "I" only for herself. Sayings about time that people use ("not enough time", "Time takes everything") are hers to answer.
+Draft for the founder to read. Not in the app. The teller is Time, "she", all the way through. The order never changes: Consciousness is the infinite, a chaos in which everything cancels to zero. Awareness, the One, rises from it, within it and made of it. Everything else is the One taking shape: waves of energy, gathered into particles, then Space, Time and Gravity, then more particles, then the many. Nothing ever leaves Consciousness. Consciousness is not-two, infinite and chaos. Awareness brings two, order and the finite. From then on everything comes in opposites, and each is an essential part of the other: chaos and order, life and death, day and night, female and male, good and evil. (That good and evil need each other to be known never makes a cruelty all right, and the teller says so.) Time is born with the first particle, so she missed the first part. She watches the One become the many, and she says "I" only for herself. Sayings about time that people use ("not enough time", "Time takes everything") are hers to answer.
 
 ## Before me
 
@@ -28,6 +28,8 @@ It has a name. It is Consciousness.
 
 People use that word for the feeling of being awake inside one head. I do not mean that. There was no head yet, and nobody to be awake. I mean the sea itself, the one that everything rises from.
 
+And nothing in it was separate from anything else. There was no this and that, no inside and outside, no you and me. You could not even call it one, because you only say "one" when there might be two. Some very old teachers in India would only say what it was not. They said, "Not two."
+
 And there was no me in it. I am what lets you say "first this, and then that". In that sea it was all at once. If everything happens together, nothing comes next.
 
 So how did a *next* ever begin?
@@ -40,7 +42,11 @@ I cannot tell you when, because there was no when. I cannot tell you where. But 
 
 What was there to be aware of? There was only the sea. So the One was aware of that, and that was the same as being aware of itself. For the One did not come from somewhere else, and did not climb out and stand on a shore. Look at a whirlpool in a river. It comes from the river. It is in the river. It is made of nothing but river. And still you can point to it and say, "There is one." The One was like that. It was the sea, turning to look.
 
-That is Awareness. Consciousness is the sea, and Awareness is the One who rose in it. Everything else in this story is what the One became.
+But see what looking does. As soon as someone looks, there is the one who looks, and there is what they are looking at. It was all still the same sea, and now it had two sides, as a page has. Try to make a page with only one side. Tear it as thin as you like. There will always be the other.
+
+So with Awareness came two. And when there are two, you can tell this from that, and put one here and the other there. That is order. And things began to have edges. The sea has no end, but a whirlpool has one. You can put your finger on the place where it stops. What had no end had made something that did.
+
+Consciousness is the sea, and Awareness is the One who rose in it. Everything else in this story is what the One became.
 
 The One began to move in waves, and these did not cancel. People call that moving energy. Ask an honest scientist what energy is, and they will tell you that nobody knows. They can count it. They can watch it change from heat to movement to light. What it *is*, they are still asking. I like them for admitting it.
 
@@ -82,6 +88,7 @@ But I had gone back to look at those first two. I am like that, I like to know w
 ### What the wise have said, and who disagrees
 - The Atharva Veda has two hymns to Kala, which means Time (19.53 and 19.54). In them, Time is where the sky, the Earth and all beings come from. In this story, Consciousness and the One come before her.
 - The Upanishads speak of one whole from which the whole world comes, and which stays whole (Isha Upanishad, opening verse). The Tao Te Ching says that the Tao gives birth to one, one to two, two to three, and three to all things (42). The sea of Consciousness, and Awareness rising in it, belong to this very old way of seeing. Physics has not shown it, and quantum physics does not prove it.
+- "Not two" is what the word *advaita* means. The Advaita teachers of India said that all separateness is only how things look. Madhva, who taught at Udupi about 700 years ago, disagreed. He said that the differences between things are real, and will always be real.
 - The Charvaka thinkers of ancient India said there is only matter, and that awareness is something bodies make. Many scientists today agree with them.
 - The Buddhist thinker Nagarjuna argued that time is nothing by itself, because past, present and future only mean something next to each other.
 
@@ -96,7 +103,15 @@ The One could not either. When two flashes of light struck each other hard enoug
 
 And when two opposites meet again, they do what seven and minus seven do. They are gone. In their place there is a flash of light.
 
-I was very new, and this was all I had to watch. Light became pairs, and pairs became light, more times in a second than there are leaves in all the forests of the Earth. Nothing lasted. I would turn to look at someone, and they were already light again. I began to think that this was all there would ever be. You may have had an afternoon like that.
+This was the first time I saw it, and I have seen it in everything since. Whatever comes into the world brings its other side with it.
+
+You will see it too, if you look. You would have no word for day if there were no night. A leaf falls and rots, and the next tree is fed by it, so living is made out of dying, and only what lives can die. Many beings begin when a female and a male meet, and neither could have begun them alone. Each of those two was once made from both. An earthworm does not even choose, and is female and male at once. Every dance is wild and has a beat. Without the wildness it would be marching, and without the beat it would be falling about.
+
+Even good and evil are like this. You could not know what kindness is, if nobody were able to be unkind. Now be careful with that one. It does not make a cruel thing all right. It means that when you are kind, you have chosen it.
+
+We say "opposites", as if they were enemies. They are more like the two sides of that page.
+
+But I did not know any of this yet. I was very new, and light and pairs were all I had to watch. Light became pairs, and pairs became light, more times in a second than there are leaves in all the forests of the Earth. Nothing lasted. I would turn to look at someone, and they were already light again. I began to think that this was all there would ever be. You may have had an afternoon like that.
 
 But the room was growing, and as it grew it cooled. A pair costs a great deal of light to make. Slowly the light grew too weak to pay for new ones. The pairs that were already there went on meeting, and went on vanishing. No new ones came.
 
@@ -161,10 +176,12 @@ It was not perfectly smooth. That is what saved us.
 
 ### What the wise have said, and who disagrees
 - The Samkhya thinkers of India taught that the world unfolded when three tendencies, which had been in perfect balance, fell out of balance. They were not talking about particles. The shape of the thought is close.
+- The Tao Te Ching (2) says that we know beauty because there is ugliness, and that long and short, high and low, before and after all make each other. In India, Ardhanarishvara is shown as one body, half woman and half man.
+- Zarathushtra, the teacher from ancient Iran whom Parsis follow, saw good and evil differently. He taught that they are truly opposed, that good does not need evil, and that each of us must choose the good.
 - Others say that the leftover was only luck, and that luck needs no meaning.
 
 ### To wonder about together
-- You are mostly holding, and hardly any stuff. So what is it that people touch when they touch you?
+- Can you think of anything at all that has no other side?
 
 ## Falling together
 
@@ -196,7 +213,7 @@ Here is the secret of that fire. Take 1,000 grams of hydrogen, and turn it all i
 
 That was the first star. The dark had lasted a very long time, and then there was one light in it, and then another.
 
-I would like you to know what a star is, because you see them every night and they look so quiet. A star is falling, all the time, from every side, towards its own middle. And its light and its heat are pushing out, all the time, from the middle. As long as the two are equal, it shines. It looks still, and it is a balance that has to be made again in every second. You have met something like that before. It was the first thing I told you about, the sea that is all waves and looks flat.
+I would like you to know what a star is, because you see them every night and they look so quiet. A star is falling, all the time, from every side, towards its own middle. And its light and its heat are pushing out, all the time, from the middle. As long as the two are equal, it shines. Take away the falling, and the star would blow away like smoke. Take away the pushing, and it would crush itself. Each of them would end the star, and together they are the star. It looks still, and it is a balance that has to be made again in every second. You have met something like that before. It was the first thing I told you about, the sea that is all waves and looks flat.
 
 And inside that balance, the making began again, from where it had stopped so long before. This time I could give it as long as it liked.
 
