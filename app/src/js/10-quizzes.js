@@ -569,7 +569,7 @@ function rfsetBody() {
      "Started in a refresher and left half-way. These come first tomorrow.",
      Q.filter((x) => x.g === "open").map((x) => row(x.k, x.subj, x.right)),
    )}
-   ${box(STATUS.refresh, "A question was answered wrong. It comes back first, until it is right.", learn(true))}
+   ${box(STATUS.refresh, "A question was answered wrong, or something was mixed up when they taught it. It comes back first, until it goes well.", learn(true))}
    ${box(STATUS.completed, `These come back until ${RF_PER} questions are right on two different days.`, learn(false))}
    ${box(
      STATUS.mastered,
