@@ -643,6 +643,8 @@ function streak() {
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
 const FSVARS = ":root{--fs-small:12px;--fs-body:15px;--fs-head:20px;--fs-title:26px}";
 // A page's own tabs, few and short enough to fit on a phone. `attrs(v)` gives the data-act attributes that open tab v.
+// room for two things side by side: a list, and what is chosen in it (a tablet on its side, a laptop)
+const TWOMQ = matchMedia("(min-width: 1000px)");
 const pageTabs = (L, cur, attrs) =>
   `<div class="seg segmain">${L.map(([v, n]) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${n}</button>`).join("")}</div>`;
 // a choice as a round chip that opens the phone's own list. L is [value, name]; choosing one runs ACT[act] as if a button
@@ -8281,7 +8283,7 @@ const FXN = {
 };
 const fxSt = () => {
   S.fx = S.fx || { pos: {}, done: {}, saved: {}, ref: {}, score: {} };
-  for (const k of ["pos", "done", "saved", "ref", "score", "time", "day", "sess"]) S.fx[k] = S.fx[k] || {};
+  for (const k of ["pos", "done", "saved", "ref", "score", "time", "day", "sess", "note"]) S.fx[k] = S.fx[k] || {};
   return S.fx;
 };
 let FXCUR = 0,
@@ -8597,6 +8599,8 @@ function fxBack(e) {
   )
     return;
   e.preventDefault();
+  const talk = document.querySelector("#fxChat[open]"); // IAm's talk beside the lesson closes before the lesson does
+  if (talk) return talk.close();
   FXSI >= 0 && !FXDIRECT ? fxMap() : fxClose(true);
 }
 // put a page in the unit dialog and show it
@@ -8606,7 +8610,7 @@ function fxShow(html) {
   if (fab) document.body.appendChild(fab); // IAm rides inside the open dialog: park him while its page is replaced
   d.innerHTML = html;
   if (!d.open) {
-    if (matchMedia("(min-width: 900px)").matches) {
+    if (fxHasPlan()) {
       FXSHEET = sheet.open ? ui.sheet : null;
       if (sheet.open) sheet.close();
       d.show();
@@ -9625,12 +9629,51 @@ function fxTodayMins(u, main) {
     );
   return Math.max(0, Math.round(Math.min(fxCap({ subj: sj }) - spent, left) / 5) * 5);
 }
+/* On a tablet or laptop the lesson has columns: its parts on the left, the open part in the middle, and on a laptop IAm and
+   the family's notes on the right. On a phone only the middle one shows, with the parts listed in it. */
+const fxHasPlan = () => matchMedia("(min-width: 740px) and (min-height: 481px)").matches,
+  fxHasSide = () => matchMedia("(min-width: 1200px) and (min-height: 481px)").matches;
+function fxPlan(u, open) {
+  const SL = FXALL.sections,
+    f = ui.fxF || "main",
+    L = f === "all" ? SL.filter((s) => s.id !== "explanations_more") : fxTabOrder(u, SL, f).map((i) => SL[i]),
+    main = fxTabOrder(u, SL, "main").map((i) => SL[i]),
+    now = f === "main" ? fxTodayParts(u, main) : [],
+    later = now.length ? L.find((s) => fxSecState(u, s) !== "done" && !now.includes(s)) : null,
+    done = main.filter((s) => fxSecState(u, s) === "done").length;
+  return `<button class="link sm" data-fx="close">${icon("back")}Leave this lesson</button><h2>${esc(u.title.split(":")[0])}</h2><p class="fxsm">${done} of ${main.length} parts of the path done</p><div class="fxbar"><i style="width:${(100 * done) / main.length}%"></i></div>${fxTierFilter(f)}<button class="fxabout${open < 0 ? " now" : ""}" data-fx="map">About this lesson</button><ol>${L.map(
+    (s, n) => {
+      const i = SL.indexOf(s);
+      return `${s === now[0] ? `<li class="fxwhen">Today</li>` : s === later ? `<li class="fxwhen">After today</li>` : ""}<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${fxSecState(u, s) === "done" ? icon("check") : n + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`;
+    },
+  ).join("")}</ol>`;
+}
+const fxSide = (u) =>
+  `<h2>IAm is with you</h2><p class="fxsm">He knows this lesson. Ask him anything.</p><button class="btn line" data-fx="tutor">Have IAm teach me</button><div class="iamasks">${IAM_ASKS.unit.map((q) => `<button class="chip" data-fx="ask" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div><button class="fxaskbox" data-fx="ask">Type or speak…</button>`;
+// what the family wants to remember about a lesson: kept with it, and shown wherever the lesson is open
+const fxNoteBox = (u) =>
+  `<label class="fxnote"><b>Our notes</b><textarea rows="4" data-fxnote="${esc(u.id)}" placeholder="What did they say? What will you try next?">${esc(fxSt().note[u.id]?.text || "")}</textarea></label>`;
+function fxNoteSave(e) {
+  const b = e.target.closest?.("[data-fxnote]");
+  if (!b) return;
+  fxSt().note[b.dataset.fxnote] = { text: b.value, ts: Date.now() };
+  document.querySelectorAll("[data-fxnote]").forEach((x) => x !== b && (x.value = b.value));
+  save();
+}
+// the parts of the path that fit in today's time, in order
+function fxTodayParts(u, main) {
+  const mins = fxTodayMins(u, main);
+  return main
+    .filter((s) => fxSecState(u, s) !== "done")
+    .filter((s, i, L) => L.slice(0, i).reduce((n, x) => n + x.mins, 0) < mins);
+}
 function fxDraw(open, cards) {
   const u = FXU,
     F = fxSt(),
     SL = FXALL.sections,
     old = document.querySelector("#fxDlg .fxpage"),
     y = old?.scrollTop || 0,
+    planY = old?.querySelector(".fxplan")?.scrollTop || 0,
     T = F.time[u.id] || {},
     done = SL.filter((s) => fxSecState(u, s) === "done").length,
     pos = F.pos[u.id],
@@ -9640,10 +9683,7 @@ function fxDraw(open, cards) {
     main = fxTabOrder(u, SL, "main"),
     mainL = main.map((i) => SL[i]),
     todayMin = fxTodayMins(u, mainL),
-    // the parts that fit in today's time, in order
-    todayL = mainL
-      .filter((s) => fxSecState(u, s) !== "done")
-      .filter((s, i, L) => L.slice(0, i).reduce((n, x) => n + x.mins, 0) < todayMin),
+    todayL = fxTodayParts(u, mainL),
     F0 = ui.fxF || "main",
     side = F0 === "all" ? SL.filter((s) => s.id !== "explanations_more") : fxTabOrder(u, SL, F0).map((i) => SL[i]), // All parts shows every core idea in one part
     shown = (s) => side.includes(s),
@@ -9676,7 +9716,7 @@ function fxDraw(open, cards) {
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>
-    ${go}</div></header>
+    <div class="fxgo">${go}<button class="btn big line" data-fx="tutor">Have IAm teach me</button></div></div></header>
     <div class="fxcols"><div class="fxcol"><div class="fxask"><div>${ask ? `<h2>${esc(ask)}</h2>` : ""}<p class="fxsum">${esc(u.summary.text.slice(ask.length).trim())}</p><button class="link sm" data-fx="sum">Read all</button></div>${fxStar()}</div>${fxBuildsOn(u)}
     ${done || spent ? `<div class="fxbar"><i style="width:${(100 * mainDone) / mainL.length}%"></i></div><p class="fxsm">${mainDone} of ${mainL.length} parts of the path done${spent ? ` · ${fxMin(spent)} spent` : ""}. ${fxScore(u)}</p>` : ""}
     ${over ? `<p class="fxsm">✓ This unit counts as done and comes back in the refresher.</p>` : ""}
@@ -9695,16 +9735,12 @@ function fxDraw(open, cards) {
           : `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map((s) => part(s)).join("")}</ol></section>`;
       })
       .join("")}
-    <p class="fxsm fxtutor"><button class="link" data-fx="tutor">Have IAm teach it to me</button></p>
+    ${fxNoteBox(u)}
     ${lensCard(u)}${fxLearn(u)}${fxHowTo()}${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}
     <p class="fxsm"><button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>${fxUnitLinks(u)}${fxAlso(u)}</div>
-    <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${side
-      .map((s, n) => {
-        const i = SL.indexOf(s);
-        return `<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${n + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`;
-      })
-      .join("")}</ol></aside></div></div>`);
+    <aside class="fxplan" aria-label="Lesson plan">${fxPlan(u, open)}</aside><aside class="fxside" aria-label="IAm and your notes">${fxSide(u)}${fxNoteBox(u)}</aside></div></div>`);
   d.querySelector(".fxpage").scrollTop = y;
+  d.querySelector(".fxplan").scrollTop = planY;
   return d;
 }
 // stop watching which card is on screen
@@ -9717,12 +9753,13 @@ function fxUnwatch() {
 function fxRowTop(si) {
   const pg = document.querySelector(".fxpage"),
     r = pg?.querySelector(`.fxpart[data-s="${si}"]`);
-  return pg && r ? r.getBoundingClientRect().top - pg.getBoundingClientRect().top : null;
+  return r?.offsetParent ? r.getBoundingClientRect().top - pg.getBoundingClientRect().top : null; // null too when the row is in the left column instead
 }
 // after a redraw, move the page so the row is where it was (place); with no earlier place, bring it to the top
 function fxHoldRow(row, place) {
   const pg = row.closest(".fxpage");
-  if (place == null) row.scrollIntoView({ block: "start" });
+  if (fxHasPlan()) pg.scrollTop = 0;
+  else if (place == null) row.scrollIntoView({ block: "start" });
   else pg.scrollTop += row.getBoundingClientRect().top - pg.getBoundingClientRect().top - place;
 }
 // the unit's page with every part folded; after folding a part away, its row stays where it was
@@ -9734,7 +9771,7 @@ function fxMap() {
   fxUnwatch();
   voxCtl("stop");
   const d = fxDraw(-1, "");
-  if (was >= 0) fxHoldRow(d.querySelector(`.fxpart[data-s="${was}"]`), place);
+  if (was >= 0 && !fxHasPlan()) fxHoldRow(d.querySelector(`.fxpart[data-s="${was}"]`), place);
   else d.querySelector(".fxpage").scrollTop = 0;
 }
 // unfold part `si` in place, with its cards in one column, and go to card `ci`
@@ -9847,6 +9884,7 @@ function fxClose(back) {
   fxUnwatch();
   const d = document.getElementById("fxDlg");
   if (d?.open) {
+    document.querySelector("#fxChat.beside[open]")?.close();
     d.close();
     render(); // the screen behind shows what was just done: the refresher list, the next lesson, the counts
     if (back && FXSHEET) {
@@ -10224,8 +10262,14 @@ const FXACT = {
     ui.fxF = "opt";
     return fxGo(fxTabOrder(FXU, FXALL.sections, "opt")[0], 0);
   },
+  // a question for IAm from his column: a ready one is sent, the box opens the talk to type in
+  ask(b) {
+    iamTalk(b.dataset.q);
+  },
   tierf(b) {
     ui.fxF = b.dataset.v;
+    // with the parts in their own column, the open part stays where it is
+    if (fxHasPlan() && FXSI >= 0) return (b.closest(".fxplan").innerHTML = fxPlan(FXU, FXSI));
     return fxDraw(-1, "");
   },
   map(b) {
@@ -12580,7 +12624,7 @@ function topicsTab() {
       .join("")}</div></div>`,
     // one bar says what is being shown; the filter icon opens every choice in one panel
     browse = (c) =>
-      `<div class="libwide"><h2>${track === "dk" ? "Browse by topic" : "Browse the books"}</h2><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div>${c.body}</div>`;
+      `<div class="libwide"><h2>${track === "dk" ? "Browse by topic" : "Browse the books"}</h2><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div><div class="libbody">${c.body}</div>${libPeek()}</div>`;
   if (track === "dk") {
     h += browse(dkTrackBrowse());
     if (gen.length)
@@ -12621,6 +12665,31 @@ function topicsTab() {
     body = `<p class="xs muted">${units.length} ${B === "cambridge" ? "units" : B === "nios" ? "lessons" : B === "waldorf" ? "blocks" : "chapters"}${units.filter((u) => u.c?.p).length ? ` · ${units.filter((u) => u.c?.p).length} with full day plans` : ""}${units[0] ? " · " + esc(units[0].book) : ""}</p>
 <div class="libgrid">${units.map((u) => topicRow(u).replace("</b><br>", `</b>${u.c?.p ? ` <span class="pill completed" style="font-size:var(--fs-small)">${u.c.p.days.length} parts</span>` : ""}<br>`)).join("")}</div>${units.length ? "" : `<p class="note">${(DATA.notes[B] || {})[sj + "|" + lv] || (B === "ncert" ? DATA.notes.ncert[sj + "|" + lv] : "") || "Nothing here yet."}</p>`}`;
   return h + browse({ ctl, sum, count: "", body }) + `</section>`;
+}
+/* with room to spare, a tap on a lesson in the Library shows what is in it beside the list; Open goes in */
+const PEEKMQ = matchMedia("(min-width: 1200px)");
+function libPeek() {
+  const I = PEEKMQ.matches && DATA.units?.[ui.peek];
+  if (!I || !unitBy("unit|" + ui.peek)) return "";
+  const k = "unit|" + I.id,
+    u = unitBy(k),
+    s = u.subj,
+    n = sessionsFor(u),
+    P = I.parts || [],
+    main = fxTabOrder(
+      I,
+      P.map(([id, title, kind]) => ({ id, title, kind })),
+      "main",
+    ).map((i) => P[i]),
+    need = [...new Set(main.flatMap((p) => (p[9] || []).map(([it]) => shopName(it || "").split(/[.;] /)[0])))].filter(
+      Boolean,
+    ),
+    pre = (I.links?.pre || []).map((id) => DATA.units[id]).filter(Boolean),
+    inPlan = plannedUnits(s).some((x) => x.k === k);
+  return `<aside class="libpeek ${subjClass(s)}"><button class="iconbtn peekx" data-act="peek" aria-label="Close">${icon("close")}</button>${coverPic(u)}<h3>${esc(I.title)}</h3><div class="ltags"><span class="stag soft">Class ${u.level}</span><span class="stag soft">${n} session${n === 1 ? "" : "s"}</span><span class="stag soft">${main.length} parts</span></div><p class="sm">${esc(I.summary?.text || "")}</p><div class="row"><button class="btn sm" data-act="fxopen" data-u="${esc(I.id)}">Open</button>${inPlan ? `<span class="xs muted">✓ In the plan</span>` : `<button class="btn line sm" data-act="fxq" data-s="${s}" data-k="${esc(k)}" data-front="1">Add to plan</button>`}</div>
+   <h4>The path</h4><ol>${main.map((p) => `<li style="--kc:${fxKC(p[2])[2]}"><span>${esc(p[1])}</span><em>${p[3]} min</em></li>`).join("")}</ol>
+   ${need.length ? `<h4>You will need</h4><p class="sm">${need.slice(0, 10).map(esc).join(" · ")}${need.length > 10 ? ` and ${need.length - 10} more` : ""}</p>` : ""}
+   ${pre.length ? `<h4>Comes after</h4>${pre.map((x) => `<button class="link sm" data-act="peek" data-u="${esc(x.id)}">${esc(x.title)}</button>`).join("")}` : ""}</aside>`;
 }
 const slug = (s) =>
   s
@@ -13063,8 +13132,14 @@ Object.assign(ACT, {
     sfx("tap");
     render();
   },
+  peek(b) {
+    ui.peek = b.dataset.u;
+    sfx("tap");
+    render();
+  },
   btopic(b) {
     navPush();
+    ui.peek = null;
     ui.btopic = b.dataset.t;
     sfx("tap");
     render();
@@ -23751,7 +23826,7 @@ function todayHero(parts) {
   return `<section class="thero ${sky}"><img src="${greetPic(sky)}" alt="">${seasonDrift()}<div class="therotxt"><h1>${greetWord()}${pname() ? ", " + esc(pname()) : ""}</h1><p>${bits.map((b) => `<span>${b}</span>`).join("")}</p></div></section>`;
 }
 function calHead(d) {
-  return calHead0(d) + cancelNote(d);
+  return (TWOMQ.matches ? weekStrip(d) : calHead0(d)) + cancelNote(d);
 }
 function calHead0(d) {
   const lab =
@@ -23787,7 +23862,7 @@ function otherDay(d) {
     past = d < today,
     dn = items.filter((i) => i.done).length;
   return `<section class="sec cal">${calHead(d)}<p class="xs muted">${past ? `${dn} of ${items.length} done that day` : `${items.length} thing${items.length === 1 ? "" : "s"} planned`}</p>
-   ${items.length ? `<div class="tt compact">${items.map((i) => tRow(i, d, null)).join("")}</div>` : past ? `<p class="note">Nothing was recorded that day.</p>` : noLessonNote(d)}
+   ${items.length ? `${daySplit(items, d, null)}` : past ? `<p class="note">Nothing was recorded that day.</p>` : noLessonNote(d)}
    ${past ? "" : `<button class="btn soft sm" data-act="quickday" data-d="${d}" style="margin-top:12px">+ Add a plan for this day</button>`}</section>`;
 }
 // under the item that is up next (or now): its main button, and a way to say it was already done, later or skipped
@@ -23978,12 +24053,74 @@ function kindClass(it) {
   return DAYKIND.has(it.kind) ? "k-" + it.kind : "r-" + it.who;
 }
 const DAYKIND = new Set(["prep", "warm", "refresh", "finish", "project", "exps", "paper", "todo", "mynote"]);
-function tRow(it, date, focus) {
+/* Today with room to spare: the day stays as a list, and the thing chosen in it (else what is up next) opens beside it */
+function daySplit(items, date, focus) {
+  const now = items.find((i) => i.id === ui.tsel) || focus || items.find((i) => !i.done) || items[0],
+    drag = date === today ? " daydrag" : "";
+  if (!TWOMQ.matches) return `<div class="tt compact${drag}">${items.map((i) => tRow(i, date, focus)).join("")}</div>`;
+  return `<div class="daysplit"><div class="tt compact${drag}">${items.map((i) => tRow(i, date, focus, now)).join("")}</div>${dayPane(now, date, now === focus)}</div>`;
+}
+// what is left of a lesson's path that fits today: [title, minutes, colour]
+function dayParts(it) {
+  if (it.u.board !== "unit")
+    return stepState(it)
+      .filter((x) => !x.ok)
+      .map((x) => [x.title, x.mins, "var(--c)"]);
+  const u = { id: it.u.c.unit },
+    P = (DATA.units[u.id]?.parts || []).map(([id, title, kind, mins]) => ({ id, title, kind, mins }));
+  return fxTodayParts(
+    u,
+    fxTabOrder(u, P, "main").map((i) => P[i]),
+  ).map((s) => [s.title, s.mins, fxKC(s.kind)[2]]);
+}
+function dayPane(it, date, isFocus) {
+  const live = date === today && !it.done,
+    a = `data-id="${it.id}" data-date="${date}"`,
+    les = it.kind === "lesson",
+    parts = les && !it.done ? dayParts(it) : [],
+    gist = les && it.u.board === "unit" ? DATA.units[it.u.c.unit]?.summary?.text : "",
+    why = les && !it.done ? whyNext(it.u) : "",
+    tags = les
+      ? [
+          SUBJ[it.s],
+          it.n && lessonPos(it.u, it.n, it.tot),
+          foundation(it.u) && `Foundation · Class ${foundation(it.u)}`,
+        ]
+      : [it.kind !== "event" && ROLE[it.who]];
+  return `<section class="daypane ${les ? subjClass(it.s) : kindClass(it)}" aria-live="polite">${les ? coverPic(it.u) : dayPic(it)}<div class="ltags">${[
+    ...tags,
+    mins(it.dur / 60),
+    it.anytime ? "Any time" : it.done ? "Done" : clock(it.at),
+  ]
+    .filter(Boolean)
+    .map((x) => `<span class="stag soft">${esc(x)}</span>`)
+    .join(
+      "",
+    )}</div><h2>${esc(les ? chT(it.u) : it.title)}</h2>${gist ? `<p>${esc(gist)}</p>` : ""}${why ? `<p class="sm muted">Why this one: ${esc(why)}</p>` : ""}${live ? upNextActions(it, a, isFocus) : les && date !== today ? `<button class="btn soft sm self-start" data-act="chapter" data-k="${esc(it.u.k)}">Look inside</button>` : ""}${parts.length ? `<div class="dparts"><h3>${date === today ? "In today's part" : "What it holds"}</h3><ol>${parts.map(([t, m, c]) => `<li style="--kc:${c}"><span>${esc(t)}</span><em>${m} min</em></li>`).join("")}</ol></div>` : ""}<div class="tdet">${itemDetail(it, date, live)}</div></section>`;
+}
+// the week across the top of a wide Today: a tap goes to that day
+function weekStrip(d) {
+  const mon = addDays(d, -((parse(d).getDay() + 6) % 7));
+  return `<div class="calhead wkstrip"><button class="iconbtn sm" data-act="tday" data-d="-7" aria-label="The week before">${icon("back")}</button>${[
+    ...Array(7),
+  ]
+    .map((_, i) => {
+      const x = addDays(mon, i),
+        L = dayPlan(x).filter((t) => t.kind === "lesson"),
+        go = Math.round((parse(x) - parse(d)) / 864e5);
+      return `<button class="plain wkd${x === today ? " today" : ""}" aria-pressed="${x === d}" data-act="tday" data-d="${go}" ${x === d ? "disabled" : ""}><small>${parse(x).toLocaleDateString("en-IN", { weekday: "short" })}</small><b>${parse(x).getDate()}</b><span class="beads">${L.map((t) => `<i class="${subjClass(t.s)}${t.done ? " ok" : ""}"></i>`).join("")}</span></button>`;
+    })
+    .join(
+      "",
+    )}<button class="iconbtn sm" data-act="tday" data-d="7" aria-label="The week after">${icon("next")}</button>${d === today ? `<button class="link xs" data-act="quick">+ Add</button>` : `<button class="link xs" data-act="tday" data-d="0">Back to today</button>`}</div>`;
+}
+// `pane` is the thing open beside the list on a wide screen; the row itself then never unfolds
+function tRow(it, date, focus, pane) {
   const col = it.kind === "lesson" ? subjClass(it.s) : kindClass(it),
     [hh, ap] = it.anytime ? ["Any", "time"] : it.done && it.doneNoTime ? ["Done", ""] : clock(it.at).split(" ");
   if (it.kind === "brk" || it.kind === "rest")
     return `<div class="tr brk ${it.kind === "rest" ? "rest " + col : ""}"><span class="t num">${hh}<small>${ap}</small></span><span class="brkline">${esc(it.title)} · ${mins(it.dur / 60)}</span></div>`;
-  const open = !!ui.open[it.id],
+  const open = !pane && !!ui.open[it.id],
     missed = isMissed(it, date) && it !== focus,
     a = `data-id="${it.id}" data-date="${date}"`;
   const late = isMissed(it, date),
@@ -24006,8 +24143,8 @@ function tRow(it, date, focus) {
       ? `<div class="lmid" role="button" tabindex="0" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">${lessonPos(it.u, it.n, it.tot)}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Class ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${why ? `<p class="xs muted">${esc(why)}</p>` : ""}${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
       : "";
   const upNext =
-    (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
-  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => {
+    !pane && (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
+  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""} ${it === pane ? "sel" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => {
     const ck = `<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done. Tap to mark not done" : "Mark done"}: ${esc(it.title)}" title="${it.done ? "Done. Tap to mark not done" : "Mark done"}">${icon("check")}</button>`;
     return it.kind === "lesson" && it.u?.k
       ? `<span class="tcend">${likeBtn(it.u.k, chT(it.u), "inkheart")}${ck}</span>`
@@ -24420,7 +24557,7 @@ function viewToday() {
   h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}`;
   if (lessonsDone || !real.length)
     h += `<section class="donecard">${blob("var(--sun)", 4, "happy", "mascot bob")}<h2>${lessons.length ? "Lessons done! Keep going?" : "Want to start something?"}</h2>${offerList()}</section>`;
-  if (real.length) h += `<div class="tt compact daydrag">${real.map((i) => tRow(i, today, f)).join("")}</div>`;
+  if (real.length) h += daySplit(real, today, f);
   h += `</section>${real.some((i) => !i.done) ? "" : fxTodayTop(!window.FXANIMED)}`; // "Continue learning" only comes once everything planned is done
   window.FXANIMED = 1;
   h += intToday();
@@ -24490,6 +24627,11 @@ Object.assign(ACT, {
   topen(b, e, a, k) {
     const id = b.dataset.id,
       cur = !!ui.open[id];
+    if (b.closest(".daysplit")) {
+      ui.tsel = id;
+      sfx("tap");
+      return render();
+    }
     ui.open[id] = !cur;
     sfx(cur ? "tap" : "flip");
     render();
@@ -24531,6 +24673,7 @@ Object.assign(ACT, {
     const d = b.dataset.d,
       top = document.querySelector(".calhead")?.getBoundingClientRect().top;
     ui.tday = d === "0" ? null : addDays(ui.tday || today, +d);
+    ui.tsel = null;
     if (ui.tday === today) ui.tday = null;
     sfx("tap");
     render();
@@ -26397,7 +26540,60 @@ function monthView() {
   }
   return `<div class="pager"><button class="iconbtn" data-act="pmon" data-d="-1" aria-label="Previous month">${icon("back")}</button><h3 class="heading">${b.toLocaleDateString(undefined, { month: "long", year: "numeric" })}</h3><button class="iconbtn" data-act="pmon" data-d="1" aria-label="Next month">${icon("next")}</button></div><div class="mhead">${["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((x) => `<span>${x}</span>`).join("")}</div><div class="month">${rows}</div>${calLegend()}<p class="xs muted center">Tap a day to see it.</p>`;
 }
-// The week as a list, one day under the other, each lesson with its part
+/* On a wide screen a lesson is moved by its handle from one day of the week to another. Lessons keep to their subject's days, so
+   it takes the turn of the lesson that is there */
+function weekDrag(e) {
+  const h = e.target.closest(".wkboard .dh");
+  if (!h) return;
+  e.preventDefault();
+  const card = h.closest(".wcard"),
+    from = card.closest(".wday"),
+    dayAt = (v) => document.elementFromPoint(v.clientX, v.clientY)?.closest(".wday"),
+    move = (v) => {
+      card.style.translate = `${v.clientX - e.clientX}px ${v.clientY - e.clientY}px`;
+      document.querySelectorAll(".wday.over").forEach((d) => d.classList.remove("over"));
+      dayAt(v)?.classList.add("over");
+    },
+    end = (v) => {
+      document.removeEventListener("pointermove", move);
+      ["pointerup", "pointercancel"].forEach((n) => document.removeEventListener(n, end));
+      const to = v.type === "pointerup" && dayAt(v);
+      card.classList.remove("drag");
+      card.style.translate = "";
+      document.querySelectorAll(".wday.over").forEach((d) => d.classList.remove("over"));
+      if (to && to !== from) weekDrop(card.dataset.k, from.dataset.d, to.dataset.d);
+    };
+  card.classList.add("drag");
+  document.addEventListener("pointermove", move);
+  ["pointerup", "pointercancel"].forEach((n) => document.addEventListener(n, end));
+}
+function weekDrop(k, from, to) {
+  const u = unitByK(k),
+    s = u.subj,
+    day = DAYFULL[parse(to).getDay()],
+    there = to >= today && (sessMap()[to] || []).find((x) => x.s === s && !x.done && x.k !== k);
+  if (!there) {
+    sfx("no");
+    return toast(to < today ? "That day has passed" : `No other ${SUBJ[s]} lesson on ${day} to change places with`);
+  }
+  const L = lessonOrder(s)
+      .map((x) => x.k)
+      .filter((x) => x !== k),
+    at = L.indexOf(there.k) + (to > from || there.n > 1 ? 1 : 0); // a lesson already on its way is finished first
+  L.splice(at, 0, k);
+  sfx("flip");
+  setOrder(
+    "les",
+    s,
+    L.slice(0, at + 1).map((x) => "les:" + x),
+  );
+  const first = Object.entries(sessMap())
+    .filter(([, X]) => X.some((x) => x.k === k && !x.done))
+    .map(([d]) => d)
+    .sort()[0];
+  toast(`${chT(u)} starts on ${fmt(first || to)}${first > to ? `, after ${there.t}` : ""}`, 3500);
+}
+// The week: a list, one day under the other, each lesson with its part; on a wide screen a board, the days side by side
 function weekView() {
   const by = sessMap(),
     m = parse(monday());
@@ -26407,13 +26603,19 @@ function weekView() {
     d.setDate(m.getDate() + i);
     return iso(d);
   });
-  return `<div class="pager"><button class="iconbtn" data-act="wk2" data-d="-1" aria-label="Previous week">${icon("back")}</button><h3 class="heading">${ui.week ? "Week of " + fmt(days[0]) : "This week"}</h3><button class="iconbtn" data-act="wk2" data-d="1" aria-label="Next week">${icon("next")}</button></div><div class="weeklist">${days
+  const board = TWOMQ.matches,
+    part = (x) => `${SUBJ[x.s]}${x.n ? ` · part ${x.n} of ${x.tot}` : ""}`,
+    row = (x) =>
+      board && x.k
+        ? `<div class="wcard ${subjClass(x.s)}" data-k="${esc(x.k)}"><img src="${esc(lessonPic(unitByK(x.k)))}" alt="" loading="lazy"><span class="dh" aria-label="Drag to another day">⠿</span><button class="plain" data-act="chapter" data-k="${esc(x.k)}"><b>${esc(x.t)}</b><span class="xs muted">${part(x)}</span></button></div>`
+        : `<button class="plain wrow ${subjClass(x.s)} ${x.done ? "ok" : ""}" ${x.k ? `data-act="chapter" data-k="${x.k}"` : ""}>${x.done ? "✓ " : ""}${esc(x.t)} <span class="xs muted">· ${part(x)}</span></button>`;
+  return `<div class="pager"><button class="iconbtn" data-act="wk2" data-d="-1" aria-label="Previous week">${icon("back")}</button><h3 class="heading">${ui.week ? "Week of " + fmt(days[0]) : "This week"}</h3><button class="iconbtn" data-act="wk2" data-d="1" aria-label="Next week">${icon("next")}</button></div><div class="weeklist${board ? " wkboard" : ""}">${days
     .map((d) => {
       const L = by[d] || [],
         ev = eventsOn(d),
         td = todosOn(d).filter((x) => !x.done),
         empty = !L.length && !ev.length && !td.length;
-      return `<div class="wday ${d === today ? "today" : ""}"><button class="plain wdayh" data-act="pday" data-d="${d}"><b>${DAYFULL[parse(d).getDay()]}</b> <span class="xs muted">${fmt(d)}${d === today ? " · today" : ""}</span></button>${L.map((x) => `<button class="plain wrow ${subjClass(x.s)} ${x.done ? "ok" : ""}" ${x.k ? `data-act="chapter" data-k="${x.k}"` : ""}>${x.done ? "✓ " : ""}${esc(x.t)} <span class="xs muted">· ${SUBJ[x.s]}${x.n ? ` · part ${x.n} of ${x.tot}` : ""}</span></button>`).join("")}${ev.map((e) => `<span class="wrow r-out">◆ ${e.start ? clock(toMins(e.start)) + " " : ""}${esc(e.title)}</span>`).join("")}${td.map((x) => `<span class="wrow r-you">☐ ${esc(x.title)}</span>`).join("")}${empty ? `<span class="xs muted">${d < (S.start || today) ? "Before your plan began" : "Free day"}</span>` : ""}</div>`;
+      return `<div class="wday ${d === today ? "today" : ""}" data-d="${d}"><button class="plain wdayh" data-act="pday" data-d="${d}"><b>${DAYFULL[parse(d).getDay()]}</b> <span class="xs muted">${board ? parse(d).toLocaleDateString("en-IN", { day: "numeric", month: "short" }) : fmt(d)}${d === today ? " · today" : ""}</span></button>${L.map(row).join("")}${ev.map((e) => `<span class="wrow r-out">◆ ${e.start ? clock(toMins(e.start)) + " " : ""}${esc(e.title)}</span>`).join("")}${td.map((x) => `<span class="wrow r-you">☐ ${esc(x.title)}</span>`).join("")}${empty ? `<span class="xs muted">${d < (S.start || today) ? "Before your plan began" : "Free day"}</span>` : ""}</div>`;
     })
     .join("")}</div>${calLegend()}`;
 }
@@ -26621,7 +26823,8 @@ function viewPlanner() {
   const k = seg("week"),
     head = pageHead("Plan") + segBar("week") + `</section>`;
   // Planner: tell DeepKids the week, its questions, your classes and to-dos
-  if (k === "days") return head + planPart("add") + plansFolds();
+  if (k === "days")
+    return `${head}${TWOMQ.matches && !S.unschool ? `<section class="sec">${weekView()}</section>` : ""}${planPart("add")}${plansFolds()}`;
   if (k === "cal" && S.unschool) return head + uwPlanList();
   if (k === "cal") {
     ui.pv = ui.pv || "week";
@@ -30434,33 +30637,84 @@ function skyGroups() {
   });
   return Object.values(G);
 }
+// the constellations: each area's own shape as lines from point to point, on a sheet 120 by 84. A subject with no shape of its
+// own here takes one of the last four
+const SKYSHAPES = {
+  Biology:
+    "60,30 40,12 18,20 22,40 42,46 28,58 36,72 52,66 60,54 68,66 84,72 92,58 78,46 98,40 102,20 80,12 60,30 60,54;60,30 52,8;60,30 68,8", // a butterfly
+  "Environmental science": "60,82 60,72 44,62 32,42 38,20 60,6 82,20 88,42 76,62 60,72 60,20;60,46 76,34;60,58 44,46", // a leaf
+  Chemistry: "50,8 70,8;54,8 54,32 30,72 90,72 66,32 66,8;43,52 77,52", // a flask
+  Physics: "60,4 84,26 60,58 36,26 60,4 60,58 68,68 56,74 66,81;36,26 84,26", // a kite
+  "Human body and health":
+    "60,26 72,10 90,12 98,28 88,48 60,76 32,48 22,28 30,12 48,10 60,26;34,38 50,38 56,28 64,50 70,38 86,38", // a heart, beating
+  "Earth and space":
+    "60,18 76,24 84,42 76,60 60,66 44,60 36,42 44,24 60,18;38,50 14,64 28,68 60,54 92,34 106,20 92,18 80,30", // a planet with a ring
+  "People and society": "20,40 60,8 100,40;32,32 32,76 88,76 88,32;52,76 52,54 68,54 68,76", // a home
+  "Nature of science": "50,10 68,17 76,34 68,51 50,58 32,51 24,34 32,17 50,10;68,51 98,78", // a magnifying glass
+  "The Deep End": "60,42 76,24 96,26 106,42 96,58 76,60 60,42 44,24 24,26 14,42 24,58 44,60 60,42", // without end
+};
+const SKYSPARE = [
+  "60,6 70,32 98,32 76,48 84,76 60,60 36,76 44,48 22,32 50,32 60,6", // a star
+  "58,54 58,8 92,46 58,46;16,54 104,54 84,76 36,76 16,54", // a boat
+  "24,42 48,22 78,26 100,42 78,58 48,62 24,42 8,26 8,58 24,42", // a fish
+  "10,30 40,22 60,44 80,22 110,30;60,44 60,64 48,78;60,64 72,78", // a bird
+];
+/* one area as a constellation. Its stars, one for each lesson, stand along the lines of its shape; the finished ones come first,
+   so the gold line grows star by star until the whole shape is drawn */
 function skyCluster(g) {
   const n = g.L.length,
-    jit = (i, k) => ((hsh(g.name + i + k) % 1000) / 1000 - 0.5) * 9,
-    P = g.L.map((u, i) => {
-      const a = i * 2.39996 + (hsh(g.name) % 7),
-        r = 6 + 36 * Math.sqrt((i + 0.5) / n);
-      return [60 + r * 1.25 * Math.cos(a) + jit(i, "x"), 42 + r * 0.85 * Math.sin(a) + jit(i, "y"), g.D.includes(u)];
-    }),
-    // the lit stars join up, each to its nearest lit neighbour in turn
-    lit = P.filter((q) => q[2]),
-    path = lit.length ? [lit.shift()] : [];
-  while (lit.length) {
-    const [ax, ay] = path[path.length - 1],
-      far = (q) => Math.hypot(q[0] - ax, q[1] - ay);
-    path.push(lit.splice(lit.indexOf(lit.reduce((a, q) => (far(q) < far(a) ? q : a))), 1)[0]);
-  }
-  const f = (v) => v.toFixed(1),
-    lines = path
-      .slice(1)
-      .map((q, i) => `<line x1="${f(path[i][0])}" y1="${f(path[i][1])}" x2="${f(q[0])}" y2="${f(q[1])}"/>`)
-      .join(""),
-    stars = P.map(([x, y, on]) =>
-      on
-        ? `<circle class="glow" cx="${f(x)}" cy="${f(y)}" r="7"/><circle class="on" cx="${f(x)}" cy="${f(y)}" r="3"/>`
-        : `<circle class="off" cx="${f(x)}" cy="${f(y)}" r="1.4"/>`,
+    lit = g.D.length,
+    lines = (SKYSHAPES[g.name] || SKYSPARE[hsh(g.name) % SKYSPARE.length])
+      .split(";")
+      .map((l) => l.split(" ").map((q) => q.split(",").map(Number))),
+    len = ([ax, ay], [bx, by]) => Math.hypot(bx - ax, by - ay),
+    legs = lines.flatMap((l) => l.slice(1).map((b, i) => [l[i], b])),
+    all = legs.reduce((s, [a, b]) => s + len(a, b), 0),
+    // the point a share of the way along the whole drawing, and the leg it is on
+    at = (d) => {
+      const i = legs.findIndex(([a, b]) => (d -= len(a, b)) <= 0.001),
+        [a, b] = legs[i],
+        f = 1 + d / len(a, b);
+      return { i, x: a[0] + (b[0] - a[0]) * f, y: a[1] + (b[1] - a[1]) * f };
+    },
+    // not quite evenly spaced, as in a real sky
+    P = g.L.map((u, i) => at((all * (i + 0.5 + ((hsh(g.name + i) % 100) / 100 - 0.5) * 0.5)) / n)),
+    big = n > 24 ? 0.8 : 1,
+    f = (v) => v.toFixed(1),
+    leg = ([a, b]) => `M${a}L${b}`,
+    end = P[lit - 1],
+    gold =
+      lit > 1
+        ? legs.slice(P[0].i, end.i + 1).map(([a, b], i) => {
+            const from = i ? a : [f(P[0].x), f(P[0].y)],
+              to = P[0].i + i === end.i ? [f(end.x), f(end.y)] : b;
+            return leg([from, to]);
+          })
+        : [],
+    stars = P.map(({ x, y }, i) =>
+      i < lit
+        ? `<circle class="glow" cx="${f(x)}" cy="${f(y)}" r="${8 * big}"/><path class="on" transform="translate(${f(x)} ${f(y)}) scale(${big})" d="M0-5Q0 0 5 0Q0 0 0 5Q0 0-5 0Q0 0 0-5M0-2A2 2 0 1 1 0 2A2 2 0 1 1 0-2"/>`
+        : `<circle class="off" cx="${f(x)}" cy="${f(y)}" r="${f((1 + (hsh(g.name + i) % 3) * 0.35) * big)}"/>`,
     ).join("");
-  return `<button class="plain skyc" data-act="skyc" data-g="${esc(g.name)}"><svg viewBox="0 0 120 84" aria-hidden="true"><g class="ln">${lines}</g>${stars}</svg><b>${esc(g.name)}</b><small>${g.D.length} of ${n}</small></button>`;
+  return `<button class="plain skyc" data-act="skyc" data-g="${esc(g.name)}"><svg viewBox="0 0 120 84" aria-hidden="true" style="--turn:${(hsh(g.name) % 17) - 8}deg"><path class="shape" d="${legs.map(leg).join("")}"/><path class="ln" pathLength="100" d="${gold.join("")}"/>${stars}</svg><b>${esc(g.name)}</b><small>${lit} of ${n}</small></button>`;
+}
+// the far stars behind the constellations: many tiny ones, thicker along the Milky Way, never in a pattern
+function skyFar() {
+  let s = 7;
+  const r = () => (s = (s * 16807) % 2147483647) / 2147483647,
+    dots = Array.from({ length: 420 }, (_, i) => {
+      const x = r() * 1200,
+        y = i % 2 ? r() * 520 : 400 - x * 0.28 + (r() + r() + r() - 1.5) * 90;
+      return `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(0.5 + r() ** 4 * 1.3).toFixed(1)}" opacity="${(0.25 + r() * 0.5).toFixed(1)}"/>`;
+    }).join("");
+  return `<svg class="skyfar" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><radialGradient id="skyglow"><stop offset="0" stop-color="#ffe39a" stop-opacity=".9"/><stop offset=".4" stop-color="#ffd257" stop-opacity=".3"/><stop offset="1" stop-color="#ffd257" stop-opacity="0"/></radialGradient>${dots}</svg>`;
+}
+// this week as seven bars, one a day, beside its total
+function weekBars(T) {
+  const D = Array.from({ length: 7 }, (_, i) => addDays(today, i - 6)),
+    M = D.map((d) => (T[d] ? dTot(T[d]) : 0)),
+    top = Math.max(...M, 1);
+  return `<div class="wkbars" role="img" aria-label="Minutes each day this week: ${M.join(", ")}">${D.map((d, i) => `<span><i style="height:${Math.round((100 * M[i]) / top)}%"></i><small>${parse(d).toLocaleDateString("en-IN", { weekday: "narrow" })}</small></span>`).join("")}</div>`;
 }
 // a cluster tapped: its lessons, the finished ones first
 function skyView() {
@@ -30497,9 +30751,10 @@ function overviewView() {
     menu = (attrs, art, name, line) =>
       `<button class="menurow" ${attrs}>${art}<span><b>${name}</b><br><span class="xs muted">${line}</span></span>${icon("next")}</button>`,
     face = (...a) => blob(...a, "", 'width="40" height="40"'),
-    Qn = quotes().length;
-  return `<section class="sec"><div class="skybox"><h2>${lit ? `${lit} star${lit > 1 ? "s" : ""} lit` : "The first star is waiting"}</h2><p>Every lesson ${kid} finishes lights a star. Tap a cluster to see its lessons.</p><div class="skygrid">${G.map(skyCluster).join("")}</div></div></section>
-   <section class="sec"><div class="figs">${fig(hmin(week), "this week")}${fig(days.length, days.length === 1 ? "day of learning" : "days of learning")}${fig(made, made === 1 ? "thing made" : "things made")}</div></section>
+    Qn = quotes().length,
+    kept = galleryItems();
+  return `<section class="sec"><div class="skybox">${skyFar()}<h2>${lit ? `${lit} star${lit > 1 ? "s" : ""} lit` : "The first star is waiting"}</h2><p>Every lesson ${kid} finishes lights a star. Tap a shape to see its lessons.</p><div class="skygrid">${G.map(skyCluster).join("")}</div></div></section>
+   <div class="ovgrid"><section class="sec"><div class="figs">${fig(hmin(week), "this week")}${fig(days.length, days.length === 1 ? "day of learning" : "days of learning")}${fig(made, made === 1 ? "thing made" : "things made")}</div>${week ? weekBars(T) : ""}</section>
    <section class="sec">${menu('data-act="knows"', face("var(--sun)", 2, "happy"), `What we know about ${kid}`, "How they learn, what is sure and what may fade. You can correct it")}</section>
    ${startedSec()}${S.unschool ? lifeTab() : ""}
    ${list(STATUS.mastered, L5.mastered, (u) => lessonRow(u, `${RF_PER} questions right on two different days`, ""))}
@@ -30516,7 +30771,7 @@ function overviewView() {
    ${rfCard()}
    <section class="sec"><h2>More about each subject</h2>${S.subjects.map((s) => menu(`data-act="jsub" data-s="${s}"`, face("var(--forest)", hsh(s) % 14, "happy"), SUBJ[s], "Every topic, the time spent and the learning path")).join("")}</section>
    <section class="sec"><h2>How we compare with school</h2>${menu('data-act="seg" data-k="journey" data-v="school"', face("var(--peri)", 9, "calm"), "See the comparison", "Only if you want it. Also the school report and tests")}</section>
-   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="uploads"', face("var(--aqua)", 5, "wow"), `${kid}'s gallery`, `${galleryItems().length} drawings and photos, private to your family`)}${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn ? `${Qn} answers in ${kid}'s words` : "Answers in their own words, and the newest work")}${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section>`;
+   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="uploads"', face("var(--aqua)", 5, "wow"), `${kid}'s gallery`, `${kept.length} drawings and photos, private to your family`)}${upGrid(kept.filter(isImg).slice(0, 6))}${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn ? `${Qn} answers in ${kid}'s words` : "Answers in their own words, and the newest work")}${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section></div>`;
 }
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
@@ -32100,7 +32355,7 @@ function fxChat(about, photo, at = null, think = "") {
     d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">Uses AI credits</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
       <div class="fxmsgs">${iamFace("hero")}<p class="fxm ai">I am IAm. I can talk with you about any page, card or question once you have AI credits. Here is everything they open up:</p>${plusList()}
       <button class="btn accent" data-cx="plus">Get DeepKids Plus</button><button class="btn line sm" data-cx="x">Not now</button></div></div>`;
-    if (!d.open) d.showModal();
+    if (!d.open) iamOpen(d);
     return;
   }
   d.dataset.about = about || "";
@@ -32120,7 +32375,7 @@ function fxChat(about, photo, at = null, think = "") {
   iamChapter(d, u && FXSI >= 0 ? FXALL.sections[FXSI]?.title : "");
   d._from = window.DK_PLATFORM?.plus?.().credits;
   fxChatCredits(d);
-  if (!d.open) d.showModal();
+  if (!d.open) iamOpen(d);
   d.querySelector(".fxmsgs").scrollTop = 1e9; // the newest line, below what was said before
   d.querySelector("textarea").focus();
   if (photo) d.querySelector("input[type=file]").click();
@@ -32152,6 +32407,13 @@ function fxChatCredits(d) {
   const left = window.DK_PLATFORM?.plus?.().credits;
   if (typeof left === "number") iamCredits(d.querySelector(".tutcr"), left, d._from ?? left);
 }
+// beside a lesson on a laptop the talk sits in IAm's own column, and the lesson stays in use; anywhere else it opens on top
+function iamOpen(d) {
+  const beside = iamBeside();
+  d.classList.toggle("beside", beside);
+  if (beside) d.show();
+  else d.showModal();
+}
 async function fxSend() {
   const d = document.getElementById("fxChat"),
     ta = d.querySelector("textarea"),
@@ -32160,6 +32422,10 @@ async function fxSend() {
   if (!q && !pic) return;
   ta.value = "";
   d._pic = null;
+  if (d.classList.contains("beside")) {
+    d.dataset.about = iamWhere().about; // the lesson may have moved on since the talk was opened
+    iamChapter(d, FXALL.sections[FXSI]?.title);
+  }
   iamUnlock();
   ui.chatted = true;
   iamChat().push({ r: "me", t: q || "(photo)", at: Date.now() });
@@ -32236,6 +32502,16 @@ function fabTap(e) {
     ? "tuck"
     : "talk";
 }
+// IAm looks up and the talk opens, knowing what is on screen; a ready question is asked at once
+function iamTalk(q) {
+  iamLook();
+  const at = iamWhere();
+  fxChat(at.about, false, at);
+  const ta = document.querySelector("#fxChat textarea");
+  if (!q || !ta) return;
+  ta.value = q;
+  fxSend();
+}
 function fxFab() {
   if (document.getElementById("fxFab")) return;
   const b = document.createElement("button");
@@ -32246,9 +32522,7 @@ function fxFab() {
     if (b.dataset.dragged) return delete b.dataset.dragged;
     const tap = fabTap(e);
     if (tap !== "talk") return fxFabMin(b, tap === "tuck");
-    iamLook();
-    const at = iamWhere();
-    fxChat(at.about, false, at);
+    iamTalk();
   };
   document.body.appendChild(b);
   iamDrag(b);
@@ -32417,8 +32691,13 @@ function iamSay(el, text) {
   el._iamT = setTimeout(() => el.classList.remove("iamtalk"), Math.min(7000, 1200 + text.length * 25));
 }
 // the family can drag him anywhere on the screen; where he sits is kept (as a share of the screen) in S.iamAt
+// beside a lesson on a laptop he has a place of his own, at the foot of his column
+const iamBeside = () =>
+  fxHasSide() && !!document.querySelector("#fxDlg[open] .fxside") && !document.getElementById("fxTutor")?.open;
 function iamPlace(b) {
   const p = S.iamAt;
+  b.classList.toggle("beside", iamBeside());
+  if (iamBeside()) return b.removeAttribute("style");
   if (!p) return;
   b.style.left = Math.min(Math.max(0, p.x * innerWidth), innerWidth - b.offsetWidth) + "px";
   b.style.top = Math.min(Math.max(0, p.y * innerHeight), innerHeight - b.offsetHeight) + "px";
@@ -32427,6 +32706,7 @@ function iamPlace(b) {
 function iamDrag(b) {
   let st = null;
   b.addEventListener("pointerdown", (e) => {
+    if (iamBeside()) return;
     const r = b.getBoundingClientRect();
     st = { x: e.clientX, y: e.clientY, dx: e.clientX - r.left, dy: e.clientY - r.top, moved: false };
     b.setPointerCapture(e.pointerId);
@@ -32516,6 +32796,7 @@ function iamFollow() {
   if (!b) return;
   const top = [...document.querySelectorAll("dialog[open]")].filter((d) => d.id !== "fxChat").pop() || document.body;
   if (b.parentElement !== top) top.appendChild(b);
+  iamPlace(b);
 }
 // what the family asked IAm is kept for them under their account: they can read it here and delete it all
 function iamLogCard() {
@@ -34566,21 +34847,20 @@ const seg = (k) => {
   const L = SEGS[k];
   return L.some((x) => x[0] === ui.seg[k]) ? ui.seg[k] : L[0][0];
 };
-function segBar(k) {
-  const cur = seg(k),
-    attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
-  // Plan's tabs hold more than one section each; School is a page of its own, opened from Progress
-  if (k === "week")
-    return pageTabs(
-      PLANTABS.map(([n, vs]) => [vs[0], n]),
-      PLANTABS.find((g) => g[1].includes(cur))[1][0],
-      attrs,
-    );
-  return pageTabs(
-    SEGS[k].filter((x) => x[0] !== "school"),
-    cur === "school" ? "overview" : cur,
-    attrs,
-  );
+// the tabs of a page, [value, name], and the chosen one. Plan's hold more than one section each; School is a page of its own,
+// opened from Progress. On a laptop the same tabs stand in the side menu (navSubs)
+const segTabs = (k) =>
+  k === "week"
+    ? [PLANTABS.map(([n, vs]) => [vs[0], n]), PLANTABS.find((g) => g[1].includes(seg(k)))[1][0]]
+    : [SEGS[k].filter((x) => x[0] !== "school"), seg(k) === "school" ? "overview" : seg(k)];
+const segAttrs = (k) => (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
+const segBar = (k) => pageTabs(...segTabs(k), segAttrs(k));
+function navSubs(k) {
+  if (k !== tab || isPage() || !["week", "journey"].includes(k)) return "";
+  const [L, cur] = segTabs(k);
+  return L.map(
+    ([v, n]) => `<button class="navsub" aria-pressed="${cur === v}" ${segAttrs(k)(v)}><span>${n}</span></button>`,
+  ).join("");
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
@@ -34982,7 +35262,7 @@ function renderMain() {
   sessionStorage.setItem("dk-tab", tab);
   nav.innerHTML = NAV.map(
     ([k, n]) =>
-      `<button data-tab="${k}" ${tab === k && !isPage() ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,
+      `<button data-tab="${k}" ${tab === k && !isPage() ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>${navSubs(k)}`,
   ).join("");
   const sx = [...m.querySelectorAll(".hs")].map((x) => x.scrollLeft);
   const banner =
@@ -35520,6 +35800,8 @@ document.addEventListener(
 );
 document.addEventListener("input", motionInput);
 document.addEventListener("input", jnyType);
+document.addEventListener("input", fxNoteSave);
+document.addEventListener("pointerdown", weekDrag);
 document.addEventListener("change", jnyType);
 document.addEventListener("input", (e) => {
   if (e.target.id === "dumpText") {
@@ -35927,6 +36209,8 @@ document.getElementById("snd").onclick = () => {
   render();
 };
 document.getElementById("remBtn").onclick = openReminders;
+TWOMQ.addEventListener("change", render);
+PEEKMQ.addEventListener("change", render);
 WIDEMQ.addEventListener("change", () => ui.sheet?.mode === "profile" && renderSheet()); // the Profile is a menu with a page beside it on a wide screen
 document.getElementById("me").onclick = () => {
   sfx("tap");
@@ -35934,6 +36218,7 @@ document.getElementById("me").onclick = () => {
   openSheet({ mode: "profile" });
 };
 document.getElementById("main").addEventListener("click", onAct);
+document.getElementById("nav").addEventListener("click", onAct); // the open page's own sections, on a laptop
 document.getElementById("sheetBody").addEventListener("click", onAct);
 document.getElementById("sheetExtra").addEventListener("click", onAct); // the heart and the read-aloud button in a sheet's header
 document.addEventListener("input", (e) => {
@@ -36055,6 +36340,7 @@ document.addEventListener(
     const b = e.target.closest?.("[data-act=fxopen]");
     if (b) {
       e.stopPropagation();
+      if (PEEKMQ.matches && b.matches(".libbody .fxopenbtn")) return ACT.peek(b);
       fxOpen(b.dataset.u, b.dataset.go === "continue", "", b.dataset.part);
     }
   },

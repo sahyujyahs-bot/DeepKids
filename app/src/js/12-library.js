@@ -1190,7 +1190,7 @@ function topicsTab() {
       .join("")}</div></div>`,
     // one bar says what is being shown; the filter icon opens every choice in one panel
     browse = (c) =>
-      `<div class="libwide"><h2>${track === "dk" ? "Browse by topic" : "Browse the books"}</h2><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div>${c.body}</div>`;
+      `<div class="libwide"><h2>${track === "dk" ? "Browse by topic" : "Browse the books"}</h2><button class="libfilt" data-act="lfilt" aria-expanded="${!!ui.libfilt}">${icon("filter")}<span class="libfiltt"><b>${track === "dk" ? "DeepKids" : "Board"} track</b><span class="sm muted">${c.sum.map(esc).join(" · ")}</span></span><span class="sm muted">${c.count}</span></button><div class="libpanel${ui.libfilt ? " open" : ""}">${trackSeg}${c.ctl}<button class="btn sm self-end libdone" data-act="lfilt">Done</button></div><div class="libbody">${c.body}</div>${libPeek()}</div>`;
   if (track === "dk") {
     h += browse(dkTrackBrowse());
     if (gen.length)
@@ -1231,6 +1231,31 @@ function topicsTab() {
     body = `<p class="xs muted">${units.length} ${B === "cambridge" ? "units" : B === "nios" ? "lessons" : B === "waldorf" ? "blocks" : "chapters"}${units.filter((u) => u.c?.p).length ? ` · ${units.filter((u) => u.c?.p).length} with full day plans` : ""}${units[0] ? " · " + esc(units[0].book) : ""}</p>
 <div class="libgrid">${units.map((u) => topicRow(u).replace("</b><br>", `</b>${u.c?.p ? ` <span class="pill completed" style="font-size:var(--fs-small)">${u.c.p.days.length} parts</span>` : ""}<br>`)).join("")}</div>${units.length ? "" : `<p class="note">${(DATA.notes[B] || {})[sj + "|" + lv] || (B === "ncert" ? DATA.notes.ncert[sj + "|" + lv] : "") || "Nothing here yet."}</p>`}`;
   return h + browse({ ctl, sum, count: "", body }) + `</section>`;
+}
+/* with room to spare, a tap on a lesson in the Library shows what is in it beside the list; Open goes in */
+const PEEKMQ = matchMedia("(min-width: 1200px)");
+function libPeek() {
+  const I = PEEKMQ.matches && DATA.units?.[ui.peek];
+  if (!I || !unitBy("unit|" + ui.peek)) return "";
+  const k = "unit|" + I.id,
+    u = unitBy(k),
+    s = u.subj,
+    n = sessionsFor(u),
+    P = I.parts || [],
+    main = fxTabOrder(
+      I,
+      P.map(([id, title, kind]) => ({ id, title, kind })),
+      "main",
+    ).map((i) => P[i]),
+    need = [...new Set(main.flatMap((p) => (p[9] || []).map(([it]) => shopName(it || "").split(/[.;] /)[0])))].filter(
+      Boolean,
+    ),
+    pre = (I.links?.pre || []).map((id) => DATA.units[id]).filter(Boolean),
+    inPlan = plannedUnits(s).some((x) => x.k === k);
+  return `<aside class="libpeek ${subjClass(s)}"><button class="iconbtn peekx" data-act="peek" aria-label="Close">${icon("close")}</button>${coverPic(u)}<h3>${esc(I.title)}</h3><div class="ltags"><span class="stag soft">Class ${u.level}</span><span class="stag soft">${n} session${n === 1 ? "" : "s"}</span><span class="stag soft">${main.length} parts</span></div><p class="sm">${esc(I.summary?.text || "")}</p><div class="row"><button class="btn sm" data-act="fxopen" data-u="${esc(I.id)}">Open</button>${inPlan ? `<span class="xs muted">✓ In the plan</span>` : `<button class="btn line sm" data-act="fxq" data-s="${s}" data-k="${esc(k)}" data-front="1">Add to plan</button>`}</div>
+   <h4>The path</h4><ol>${main.map((p) => `<li style="--kc:${fxKC(p[2])[2]}"><span>${esc(p[1])}</span><em>${p[3]} min</em></li>`).join("")}</ol>
+   ${need.length ? `<h4>You will need</h4><p class="sm">${need.slice(0, 10).map(esc).join(" · ")}${need.length > 10 ? ` and ${need.length - 10} more` : ""}</p>` : ""}
+   ${pre.length ? `<h4>Comes after</h4>${pre.map((x) => `<button class="link sm" data-act="peek" data-u="${esc(x.id)}">${esc(x.title)}</button>`).join("")}` : ""}</aside>`;
 }
 const slug = (s) =>
   s
@@ -1673,8 +1698,14 @@ Object.assign(ACT, {
     sfx("tap");
     render();
   },
+  peek(b) {
+    ui.peek = b.dataset.u;
+    sfx("tap");
+    render();
+  },
   btopic(b) {
     navPush();
+    ui.peek = null;
     ui.btopic = b.dataset.t;
     sfx("tap");
     render();

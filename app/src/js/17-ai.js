@@ -642,7 +642,7 @@ function fxChat(about, photo, at = null, think = "") {
     d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm</b><span class="fxsm">Uses AI credits</span><button class="fxx" data-cx="x" aria-label="Close">✕</button></div>
       <div class="fxmsgs">${iamFace("hero")}<p class="fxm ai">I am IAm. I can talk with you about any page, card or question once you have AI credits. Here is everything they open up:</p>${plusList()}
       <button class="btn accent" data-cx="plus">Get DeepKids Plus</button><button class="btn line sm" data-cx="x">Not now</button></div></div>`;
-    if (!d.open) d.showModal();
+    if (!d.open) iamOpen(d);
     return;
   }
   d.dataset.about = about || "";
@@ -662,7 +662,7 @@ function fxChat(about, photo, at = null, think = "") {
   iamChapter(d, u && FXSI >= 0 ? FXALL.sections[FXSI]?.title : "");
   d._from = window.DK_PLATFORM?.plus?.().credits;
   fxChatCredits(d);
-  if (!d.open) d.showModal();
+  if (!d.open) iamOpen(d);
   d.querySelector(".fxmsgs").scrollTop = 1e9; // the newest line, below what was said before
   d.querySelector("textarea").focus();
   if (photo) d.querySelector("input[type=file]").click();
@@ -694,6 +694,13 @@ function fxChatCredits(d) {
   const left = window.DK_PLATFORM?.plus?.().credits;
   if (typeof left === "number") iamCredits(d.querySelector(".tutcr"), left, d._from ?? left);
 }
+// beside a lesson on a laptop the talk sits in IAm's own column, and the lesson stays in use; anywhere else it opens on top
+function iamOpen(d) {
+  const beside = iamBeside();
+  d.classList.toggle("beside", beside);
+  if (beside) d.show();
+  else d.showModal();
+}
 async function fxSend() {
   const d = document.getElementById("fxChat"),
     ta = d.querySelector("textarea"),
@@ -702,6 +709,10 @@ async function fxSend() {
   if (!q && !pic) return;
   ta.value = "";
   d._pic = null;
+  if (d.classList.contains("beside")) {
+    d.dataset.about = iamWhere().about; // the lesson may have moved on since the talk was opened
+    iamChapter(d, FXALL.sections[FXSI]?.title);
+  }
   iamUnlock();
   ui.chatted = true;
   iamChat().push({ r: "me", t: q || "(photo)", at: Date.now() });
@@ -778,6 +789,16 @@ function fabTap(e) {
     ? "tuck"
     : "talk";
 }
+// IAm looks up and the talk opens, knowing what is on screen; a ready question is asked at once
+function iamTalk(q) {
+  iamLook();
+  const at = iamWhere();
+  fxChat(at.about, false, at);
+  const ta = document.querySelector("#fxChat textarea");
+  if (!q || !ta) return;
+  ta.value = q;
+  fxSend();
+}
 function fxFab() {
   if (document.getElementById("fxFab")) return;
   const b = document.createElement("button");
@@ -788,9 +809,7 @@ function fxFab() {
     if (b.dataset.dragged) return delete b.dataset.dragged;
     const tap = fabTap(e);
     if (tap !== "talk") return fxFabMin(b, tap === "tuck");
-    iamLook();
-    const at = iamWhere();
-    fxChat(at.about, false, at);
+    iamTalk();
   };
   document.body.appendChild(b);
   iamDrag(b);

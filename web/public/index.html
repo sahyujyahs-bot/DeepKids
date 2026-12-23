@@ -90,6 +90,7 @@
   --night: #1e1436;
   /* the calm look (approved redesign, Nov 2026): soft white cards on paper, round pills, one red action */
   --r-card: 20px;
+  --side: 340px; /* IAm's column beside a lesson on a laptop */
   --r-btn: 14px;
   --shadow: 0 10px 24px -18px rgba(30, 30, 60, 0.45);
   --track: #efece2;
@@ -389,6 +390,9 @@ nav.nav button span {
   max-width: 100%;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+nav.nav .navsub {
+  display: none;
 }
 nav.nav button[aria-current="page"] {
   background: var(--sun);
@@ -1588,9 +1592,11 @@ dialog.sheet::backdrop {
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   gap: 12px;
 }
-/* Progress: each subject a constellation on a night sky in its own colour */
-/* the night sky on Progress: a cluster of stars for each area, each cluster a button */
+/* the night sky on Progress: a constellation for each area, each a button, over far stars and the Milky Way */
 .skybox {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
   padding: 18px 14px;
   border-radius: var(--r-card);
   background: radial-gradient(120% 90% at 50% 0, #3a2a66, var(--night) 70%);
@@ -1598,6 +1604,21 @@ dialog.sheet::backdrop {
 }
 .skybox > p {
   margin: 4px 0 12px;
+}
+.skyfar {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  fill: #fff;
+  background: linear-gradient(
+    -13deg,
+    transparent 32%,
+    rgb(150 128 224 / 26%) 47%,
+    rgb(222 160 196 / 16%) 52%,
+    transparent 66%
+  );
 }
 .skygrid {
   display: grid;
@@ -1612,10 +1633,6 @@ dialog.sheet::backdrop {
   color: #fff;
   border-radius: var(--r-btn);
 }
-.skyc svg {
-  width: 100%;
-  height: auto;
-}
 .skyc b {
   font: var(--t-tag);
 }
@@ -1623,13 +1640,31 @@ dialog.sheet::backdrop {
   font: var(--t-caption);
   opacity: 0.8;
 }
-.skyc .ln line {
+.skyc svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  transform: rotate(var(--turn));
+}
+.skyc path:not(.on) {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.skyc .shape {
+  stroke: #c6c0f5;
+  stroke-opacity: 0.4;
+  stroke-width: 0.7;
+  stroke-dasharray: 0.5 2.6;
+}
+.skyc .ln {
   stroke: #ffd977;
-  stroke-opacity: 0.6;
+  stroke-opacity: 0.85;
+  stroke-width: 1.1;
 }
 .skyc .glow {
-  fill: #ffd977;
-  opacity: 0.22;
+  fill: url("#skyglow");
+  opacity: 0.6;
   transform-box: fill-box;
   transform-origin: center;
   animation: twinkle 2.8s ease-in-out infinite;
@@ -1639,8 +1674,8 @@ dialog.sheet::backdrop {
 }
 @keyframes twinkle {
   50% {
-    opacity: 0.6;
-    transform: scale(1.4);
+    opacity: 1;
+    transform: scale(1.25);
   }
 }
 .skyc .on {
@@ -1648,16 +1683,16 @@ dialog.sheet::backdrop {
 }
 .skyc .off {
   fill: #fff;
-  opacity: 0.45;
+  opacity: 0.8;
 }
-/* the lines between lit stars draw themselves when the screen opens */
-#main.enter .skyc .ln line {
-  stroke-dasharray: 160;
+/* the gold line draws itself when the screen opens */
+#main.enter .skyc .ln {
+  stroke-dasharray: 100;
   animation: drawline 1.2s var(--ease-out) 0.3s both;
 }
 @keyframes drawline {
   0% {
-    stroke-dashoffset: 160;
+    stroke-dashoffset: 100;
   }
 }
 /* three figures side by side */
@@ -1678,6 +1713,30 @@ dialog.sheet::backdrop {
 }
 .figs b {
   font: var(--t-subheading);
+}
+.wkbars {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  height: 120px;
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.wkbars span {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  justify-items: center;
+  align-items: end;
+  color: var(--muted);
+}
+.wkbars i {
+  width: min(26px, 100%);
+  min-height: 4px;
+  border-radius: 6px 6px 0 0;
+  background: var(--good);
 }
 .lessonrow {
   flex: 1;
@@ -5167,6 +5226,7 @@ dialog .fxfab {
 }
 .tutoffer .fxm {
   max-width: 100%;
+  border: 2px solid var(--good);
   box-shadow: var(--shadow);
 }
 .fxchead .tutcr {
@@ -8133,8 +8193,22 @@ header.top #backTop {
 .fxstart {
   width: 100%;
 }
-.fxtitle .fxstart {
+/* start on your own, or with IAm: one under the other on a phone, side by side where there is room */
+.fxgo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
   margin-top: 8px;
+}
+.fxgo .btn {
+  flex: 1 1 220px;
+  min-width: 0;
+  padding-inline: 12px;
+}
+.fxgo .btn.line {
+  border-color: #fff !important;
+  color: #fff !important;
 }
 .fxask {
   display: flex;
@@ -8155,10 +8229,6 @@ header.top #backTop {
   width: 64px;
   height: 64px;
   transform: rotate(10deg);
-}
-.fxtutor {
-  margin: 0;
-  text-align: center;
 }
 .fxnext {
   display: grid;
@@ -8483,35 +8553,57 @@ header.top #backTop {
   height: auto;
 }
 /* the lesson plan: every part in teaching order, beside the list on a wide screen */
-.fxplan {
+.fxplan,
+.fxside {
   display: none;
 }
+.fxside h2,
 .fxplan h2 {
   font: var(--t-heading);
 }
+.fxplan :is(.seg, .fxbar, ol) {
+  width: 100%;
+}
+.fxplan .seg {
+  min-height: 48px;
+}
+.fxplan .seg button {
+  padding: 0 4px;
+}
+.fxplan .link .ico {
+  width: 18px;
+  height: 18px;
+  vertical-align: -4px;
+}
 .fxplan ol {
   list-style: none;
-  margin: 6px 0 0;
+  margin: 0;
   padding: 0;
   display: grid;
   gap: 2px;
 }
-.fxplan button {
+.fxplan :is(li button, .fxabout) {
   width: 100%;
   min-height: 44px;
-  display: grid;
-  grid-template-columns: 28px minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 8px;
-  padding: 4px 6px;
   border: 0;
   border-radius: 12px;
   background: none;
   text-align: left;
   font: var(--t-body);
 }
+.fxabout {
+  padding: 4px 10px;
+}
+.fxplan li button {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 6px;
+}
 .fxplan button.now {
   background: var(--sunbg);
+  font-weight: 700;
 }
 .fxplan i {
   width: 28px;
@@ -8523,18 +8615,52 @@ header.top #backTop {
   color: var(--kd);
   font: var(--t-tag);
 }
+.fxplan .fxbar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--good);
+}
 .fxplan .done i {
   background: var(--good);
   color: #fff;
 }
-.fxplan span {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+.fxplan i .ico {
+  width: 16px;
+  height: 16px;
 }
 .fxplan em {
   font: var(--t-caption);
   color: var(--muted);
+}
+.fxwhen {
+  padding: 8px 8px 2px;
+  font: var(--t-tag);
+  color: var(--muted);
+}
+.fxnote {
+  display: grid;
+  gap: 6px;
+}
+.fxnote textarea {
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--sunbg);
+  font: var(--t-body);
+  color: var(--ink);
+  resize: vertical;
+}
+.fxaskbox {
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1.5px solid var(--rule);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--muted);
+  text-align: left;
+  font: var(--t-body);
 }
 /* a song or a refresher: its name and a close button on a slim bar */
 .fxsolo {
@@ -8582,7 +8708,7 @@ header.top #backTop {
     padding: 20px 16px 26px;
   }
 }
-@media (min-width: 900px) {
+@media (min-width: 900px), (min-width: 740px) and (min-height: 481px) {
   /* a unit sits in the page area: the side bar and the logo stay where they are, the page under it is put away */
   .fxdlg,
   dialog.sheet.pagewide {
@@ -8604,35 +8730,117 @@ header.top #backTop {
   body:has(.fxdlg[open], dialog.sheet.pagewide[open]) header.top {
     position: fixed;
     inset: 0 0 auto var(--rail);
+    margin: 0 !important; /* the inset already leaves room for the side menu */
   }
 }
-@media (min-width: 1200px) {
-  .fxcols {
+/* the lesson in columns: its parts on the left with a place of their own, so they are not listed again in the middle */
+@media (min-width: 740px) and (min-height: 481px) {
+  .fxpage:has(.fxplan) {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 320px;
-    gap: 36px;
-    align-items: start;
+    grid-template-columns: 270px minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    padding-bottom: 0;
+  }
+  .fxpage:has(.fxplan) > .fxclock {
+    display: none;
+  }
+  .fxpage:has(.fxplan) > .fxhd {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    max-width: 900px;
+  }
+  .fxcols {
+    display: contents;
   }
   .fxcol {
-    max-width: none;
-    margin: 0;
+    grid-column: 2;
+    grid-row: 2;
+    align-content: start;
+    width: 100%;
+    max-width: 800px;
+    padding: 22px 24px 120px;
+  }
+  .fxplan,
+  .fxside {
+    position: sticky;
+    top: 0;
+    grid-row: 1 / 3;
+    height: calc(100dvh - var(--topbar));
+    overflow-y: auto;
+    background: var(--surface);
   }
   .fxplan {
-    display: block;
-    position: sticky;
-    top: 16px;
-    max-height: calc(100dvh - var(--topbar) - 32px);
-    overflow-y: auto;
-    padding: 16px 12px 12px 16px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    align-content: start;
+    justify-items: start;
+    grid-column: 1;
+    padding: 14px 14px 24px;
+    border-right: 1px solid var(--rule);
+  }
+  .fxcol > :is(.fxjump, .fxtf, .fxgroup:not(:has(.fxpart.open))),
+  .fxcol .fxgroup > h2,
+  .fxcol .fxpart:not(.open),
+  .fxpage:has(.fxpart.open) > .fxhd,
+  .fxpage:has(.fxpart.open) .fxcol > :not(.fxgroup) {
+    display: none;
+  }
+  .fxpart.open .fxpbar {
+    top: 0;
+    max-width: none;
+  }
+  .fxpart.open .fxph > .ico {
+    display: none;
+  }
+}
+@media (min-width: 1200px) and (min-height: 481px) {
+  .fxpage:has(.fxside) {
+    grid-template-columns: 300px minmax(0, 1fr) var(--side);
+  }
+  .fxside {
+    display: grid;
+    gap: 12px;
+    align-content: start;
+    grid-column: 3;
+    padding: 18px 18px 230px; /* IAm sits at the foot */
+    border-left: 1px solid var(--rule);
+  }
+  .fxpage:has(.fxside) .fxcol > .fxnote {
+    display: none;
+  }
+  .fxdlg > .fxfab.beside {
+    left: auto;
+    right: calc((var(--side) - min(160px, 20dvh)) / 2);
+    bottom: 12px;
+    cursor: pointer;
+  }
+  .fxdlg > .fxfab.beside .iam {
+    width: min(160px, 20dvh);
+  }
+  body:has(.fxchat.beside[open]) .fxfab.beside {
+    display: none; /* he is in the talk itself */
+  }
+  .fxchat.beside {
+    position: fixed;
+    inset: var(--topbar) 0 0 auto;
+    width: var(--side);
+    max-height: none;
+    margin: 0;
+    z-index: 60;
+  }
+  .fxchat.beside .fxcbox {
+    height: 100%;
+    border-radius: 0;
+    border-left: 1px solid var(--rule);
     background: var(--surface);
-    border-radius: var(--r-card);
-    box-shadow: var(--shadow);
   }
 }
 
 /* Larger screens (tablets in landscape, laptops, desktops): the sections move from the bottom bar to a rail on the
    left, pages get wider, and full-screen sheets become a centred panel. Phones keep the layout above. */
-@media (min-width: 900px) {
+@media (min-width: 900px), (min-width: 740px) and (min-height: 481px) {
   :root {
     --rail: 96px;
     --topbar: 72px;
@@ -8681,7 +8889,67 @@ header.top #backTop {
   }
   /* IAm is as big as the empty margin beside the page allows, so he does not sit on what you are reading */
   .fxfab .iam {
-    width: clamp(96px, calc((100vw - var(--rail) - 960px) / 2 - 16px), 170px);
+    width: 96px;
+  }
+  header.top .wrap {
+    max-width: none;
+    padding-inline: 24px;
+  }
+}
+/* IAm sits at the foot of the side menu, so he is never on top of what is being read */
+@media (min-width: 740px) and (min-height: 600px) {
+  :is(body, .fxdlg) > .fxfab {
+    right: auto;
+    left: 12px;
+    bottom: 16px;
+  }
+  :is(body, .fxdlg) > .fxfab .iam {
+    width: 72px;
+  }
+}
+/* a laptop: the menu has room for names beside its pictures, the open tab's own sections, and IAm at its foot */
+@media (min-width: 1200px) {
+  :root {
+    --rail: 212px;
+  }
+  body:has(.fxdlg[open] .fxplan) {
+    --rail: 96px; /* a lesson has its own list beside the menu, so the menu folds back */
+  }
+  .wrap {
+    max-width: 1180px;
+  }
+  body:not(:has(.fxdlg[open] .fxplan)) {
+    & nav.nav {
+      gap: 2px;
+      padding-inline: 12px;
+    }
+    & nav.nav button {
+      flex: none;
+      height: 44px;
+      grid-auto-flow: column;
+      justify-content: start;
+      align-items: center;
+      gap: 12px;
+      padding: 0 14px;
+    }
+    & nav.nav .navsub {
+      display: grid;
+      height: 34px;
+      padding-left: 50px;
+    }
+    & main .segmain:has([data-act="seg"]) {
+      display: none; /* the same sections stand in the menu */
+    }
+  }
+  nav.nav .navsub[aria-pressed="true"] {
+    color: var(--ink);
+    font-weight: 700 !important;
+  }
+  body > .fxfab {
+    left: 28px;
+  }
+  :is(body, .fxdlg) > .fxfab .iam {
+    width: min(150px, 17dvh);
   }
 }
 /* the red line for today never blocks the dots under it */
@@ -8792,14 +9060,6 @@ header.top #backTop {
     grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
     gap: 0 24px;
     align-items: start;
-  }
-}
-@media (min-width: 1400px) {
-  .wrap {
-    max-width: 1080px;
-  }
-  .fxfab .iam {
-    width: clamp(110px, calc((100vw - var(--rail) - 1080px) / 2 - 16px), 220px);
   }
 }
 @media (min-width: 1800px) {
@@ -10185,29 +10445,212 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   gap: 14px;
   min-width: 0;
 }
-/* Today on a wide screen: the greeting across the top, the search above the day on the left, the cards on the right */
+/* Today with room for two panes: the greeting and the week across the top, the day on the left, and what is chosen in it
+   beside it; the small cards and the rest come under the day */
 @media (min-width: 1000px) {
-  .wrap:has(> .thero):has(> .todaygrid) {
+  .wrap:has(> .todaygrid) {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 320px;
-    grid-auto-rows: min-content;
-    column-gap: 24px;
-    align-items: start;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 0 16px;
   }
-  .wrap:has(> .thero):has(> .todaygrid) > * {
-    grid-column: 2;
-  }
-  .wrap:has(> .thero):has(> .todaygrid) > .thero {
+  .wrap:has(> .todaygrid) > :is(.thero, .findbar, .todaygrid, .fxlink, .plannew) {
     grid-column: 1 / -1;
-    grid-row: 1;
   }
-  .wrap:has(> .thero):has(> .todaygrid) > .findbar {
-    grid-column: 1;
-    grid-row: 2;
+  .wrap:has(> .todaygrid) > .thero {
+    min-height: 150px;
   }
-  .wrap:has(> .thero):has(> .todaygrid) > .todaygrid {
-    grid-column: 1;
-    grid-row: 3 / span 40;
+  .wrap:has(> .todaygrid) > :not(.thero, .findbar, .todaygrid, .fxlink, .plannew) {
+    order: 1;
+  }
+  .wrap > .todaygrid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .todaygrid > .explore {
+    order: 1;
+    margin-top: 16px;
+  }
+}
+.daysplit {
+  display: grid;
+  grid-template-columns: minmax(300px, 400px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.daysplit .tr.sel .tcard {
+  outline: 3px solid var(--c, var(--sun));
+  outline-offset: -3px;
+}
+.daypane {
+  position: sticky;
+  top: calc(var(--topbar) + 12px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  max-height: calc(100dvh - var(--topbar) - 24px);
+  overflow-y: auto;
+  padding: 18px;
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.daypane > .ic {
+  width: 132px;
+  height: 132px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+.daypane > .ic :is(img, .ico) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+:is(.daypane, .libpeek) > .coverpic {
+  position: relative;
+  display: block;
+  height: 210px;
+  overflow: hidden;
+  border-radius: 18px;
+}
+.daypane .tact {
+  padding: 0;
+}
+.dparts,
+.libpeek {
+  & h3 {
+    font: var(--t-subheading);
+  }
+  & ol {
+    display: grid;
+    gap: 2px;
+    margin: 6px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  & li {
+    display: grid;
+    grid-template-columns: 10px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+  }
+  & li::before {
+    content: "";
+    height: 10px;
+    border-radius: 50%;
+    background: var(--kc);
+  }
+  & em {
+    font: var(--t-caption);
+    color: var(--muted);
+  }
+}
+.wkstrip {
+  gap: 6px;
+}
+.wkd {
+  flex: 1;
+  display: grid;
+  gap: 2px;
+  justify-items: center;
+  align-content: start;
+  min-height: 74px;
+  padding: 8px 4px;
+  border-radius: 16px;
+  color: var(--ink);
+}
+.wkd[aria-pressed="true"] {
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.wkd.today b {
+  color: var(--gum);
+}
+/* the week as a board: seven days side by side, each lesson a card with a handle to move it */
+.wkboard {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  & .wday {
+    align-content: start;
+    min-height: 300px;
+    padding: 10px 8px;
+  }
+  & .wday.over {
+    background: var(--sunbg);
+  }
+  & .wrow {
+    font: var(--t-body);
+    overflow-wrap: anywhere;
+  }
+}
+.wcard {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--c) 14%, var(--surface));
+  & img {
+    display: block;
+    width: 100%;
+    height: 74px;
+    object-fit: cover;
+  }
+  & .dh {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 0 0 0 14px;
+    background: rgb(255 255 255 / 85%);
+  }
+  & button {
+    display: grid;
+    gap: 2px;
+    width: 100%;
+    padding: 8px;
+    text-align: left;
+  }
+  & b {
+    font: var(--t-label);
+  }
+}
+.wcard.drag {
+  z-index: 5;
+  pointer-events: none;
+  box-shadow: var(--lift);
+}
+/* a lesson looked into beside the Library's list */
+.libpeek {
+  position: sticky;
+  top: calc(var(--topbar) + 12px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  max-height: calc(100dvh - var(--topbar) - 24px);
+  overflow-y: auto;
+  padding: 16px;
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  & h4 {
+    margin-top: 6px;
+    font: var(--t-label);
+  }
+}
+.peekx {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  z-index: 1;
+  background: var(--surface);
+}
+@media (min-width: 1200px) {
+  .libwide:has(> .libpeek) {
+    grid-template-columns: 210px minmax(0, 1fr) 340px;
+    & > .libpeek {
+      grid-column: 3;
+      grid-row: 1 / span 4;
+    }
   }
 }
 
@@ -10500,6 +10943,41 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .kididea:first-child {
   border-top: 0;
 }
+/* Progress on a tablet or laptop: the sky across the page with its shapes set at different heights, and the rest in columns under it */
+@media (min-width: 740px) {
+  .skybox {
+    padding: 24px 28px 30px;
+  }
+  .skygrid {
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 8px 26px;
+  }
+  .skyc:nth-child(even) {
+    margin-top: 30px;
+  }
+  .skyc:nth-child(3n) {
+    margin-top: 14px;
+  }
+  .skyc b {
+    font: var(--t-label);
+  }
+  .skyc svg {
+    max-width: 210px;
+  }
+  .ovgrid {
+    columns: 2;
+    column-gap: 24px;
+    margin-top: 24px;
+  }
+  .ovgrid > .sec {
+    break-inside: avoid;
+  }
+}
+@media (min-width: 1200px) {
+  .ovgrid {
+    columns: 3;
+  }
+}
 </style>
 <style>html,body{margin:0;background:var(--bg,#FFF6EC)}#dkLoading{position:fixed;inset:0;height:100dvh;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}#dkLoading .dkwait{text-align:center;width:max-content;max-width:90vw}#dkLoading .dkwait i{display:block;box-sizing:border-box;width:56px;height:56px;margin:0 auto 18px;padding:0;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFD27A,#E5503A);animation:dkpulse 1.2s ease-in-out infinite}#dkLoading .dkwait p{margin:0;padding:0;font:600 18px/1.4 system-ui,sans-serif;color:#1F2440;animation:dkfade 1.2s ease-in-out infinite alternate}@keyframes dkpulse{0%,100%{transform:scale(.82);opacity:.7}50%{transform:scale(1.08);opacity:1}}@keyframes dkfade{from{opacity:.55}to{opacity:1}}@media(prefers-reduced-motion:reduce){#dkLoading .dkwait i,#dkLoading .dkwait p{animation:none}}</style>
 </head>
@@ -10553,9 +11031,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="1954a690a8124bef41";window.DK_APPV="1954a690a8";window.DK_DATAV="01a8e87e28";window.DK_PARTS={"ncert-1":"c0e7df8758","ncert-2":"97f7409db7","ncert-3":"0e39133091","ncert-4":"93cfee9557","ncert-5":"9c0cd13a0e","cambridge-1":"cfb1501b9c","cambridge-2":"3f8f34eb42","cambridge-3":"3f64d5e5bd","cambridge-4":"5c02cc5c10","cambridge-5":"b1020a2b7d","nios-3":"9c7c389b26","nios-5":"e1b325490f","combined-1":"9a56af96aa","combined-3":"f398a29106","combined-2":"dc9c9e6cbb","combined-5":"a6e889421c","combined-4":"8771b97d28","stream":"1148bae249","journeys":"0227987266"};window.DK_SCENES="/scenes.js?v=5c0be2ae51"</script>
-<script src="/config.js?v=1954a690a8124bef41"></script>
+<script>window.DK_BUILD="b704203bb6124bef41";window.DK_APPV="b704203bb6";window.DK_DATAV="01a8e87e28";window.DK_PARTS={"ncert-1":"c0e7df8758","ncert-2":"97f7409db7","ncert-3":"0e39133091","ncert-4":"93cfee9557","ncert-5":"9c0cd13a0e","cambridge-1":"cfb1501b9c","cambridge-2":"3f8f34eb42","cambridge-3":"3f64d5e5bd","cambridge-4":"5c02cc5c10","cambridge-5":"b1020a2b7d","nios-3":"9c7c389b26","nios-5":"e1b325490f","combined-1":"9a56af96aa","combined-3":"f398a29106","combined-2":"dc9c9e6cbb","combined-5":"a6e889421c","combined-4":"8771b97d28","stream":"1148bae249","journeys":"0227987266"};window.DK_SCENES="/scenes.js?v=5c0be2ae51"</script>
+<script src="/config.js?v=b704203bb6124bef41"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=1954a690a8124bef41"></script>
+<script src="/platform.js?v=b704203bb6124bef41"></script>
 </body>
 </html>

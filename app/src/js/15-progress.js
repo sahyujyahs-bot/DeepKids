@@ -2048,33 +2048,84 @@ function skyGroups() {
   });
   return Object.values(G);
 }
+// the constellations: each area's own shape as lines from point to point, on a sheet 120 by 84. A subject with no shape of its
+// own here takes one of the last four
+const SKYSHAPES = {
+  Biology:
+    "60,30 40,12 18,20 22,40 42,46 28,58 36,72 52,66 60,54 68,66 84,72 92,58 78,46 98,40 102,20 80,12 60,30 60,54;60,30 52,8;60,30 68,8", // a butterfly
+  "Environmental science": "60,82 60,72 44,62 32,42 38,20 60,6 82,20 88,42 76,62 60,72 60,20;60,46 76,34;60,58 44,46", // a leaf
+  Chemistry: "50,8 70,8;54,8 54,32 30,72 90,72 66,32 66,8;43,52 77,52", // a flask
+  Physics: "60,4 84,26 60,58 36,26 60,4 60,58 68,68 56,74 66,81;36,26 84,26", // a kite
+  "Human body and health":
+    "60,26 72,10 90,12 98,28 88,48 60,76 32,48 22,28 30,12 48,10 60,26;34,38 50,38 56,28 64,50 70,38 86,38", // a heart, beating
+  "Earth and space":
+    "60,18 76,24 84,42 76,60 60,66 44,60 36,42 44,24 60,18;38,50 14,64 28,68 60,54 92,34 106,20 92,18 80,30", // a planet with a ring
+  "People and society": "20,40 60,8 100,40;32,32 32,76 88,76 88,32;52,76 52,54 68,54 68,76", // a home
+  "Nature of science": "50,10 68,17 76,34 68,51 50,58 32,51 24,34 32,17 50,10;68,51 98,78", // a magnifying glass
+  "The Deep End": "60,42 76,24 96,26 106,42 96,58 76,60 60,42 44,24 24,26 14,42 24,58 44,60 60,42", // without end
+};
+const SKYSPARE = [
+  "60,6 70,32 98,32 76,48 84,76 60,60 36,76 44,48 22,32 50,32 60,6", // a star
+  "58,54 58,8 92,46 58,46;16,54 104,54 84,76 36,76 16,54", // a boat
+  "24,42 48,22 78,26 100,42 78,58 48,62 24,42 8,26 8,58 24,42", // a fish
+  "10,30 40,22 60,44 80,22 110,30;60,44 60,64 48,78;60,64 72,78", // a bird
+];
+/* one area as a constellation. Its stars, one for each lesson, stand along the lines of its shape; the finished ones come first,
+   so the gold line grows star by star until the whole shape is drawn */
 function skyCluster(g) {
   const n = g.L.length,
-    jit = (i, k) => ((hsh(g.name + i + k) % 1000) / 1000 - 0.5) * 9,
-    P = g.L.map((u, i) => {
-      const a = i * 2.39996 + (hsh(g.name) % 7),
-        r = 6 + 36 * Math.sqrt((i + 0.5) / n);
-      return [60 + r * 1.25 * Math.cos(a) + jit(i, "x"), 42 + r * 0.85 * Math.sin(a) + jit(i, "y"), g.D.includes(u)];
-    }),
-    // the lit stars join up, each to its nearest lit neighbour in turn
-    lit = P.filter((q) => q[2]),
-    path = lit.length ? [lit.shift()] : [];
-  while (lit.length) {
-    const [ax, ay] = path[path.length - 1],
-      far = (q) => Math.hypot(q[0] - ax, q[1] - ay);
-    path.push(lit.splice(lit.indexOf(lit.reduce((a, q) => (far(q) < far(a) ? q : a))), 1)[0]);
-  }
-  const f = (v) => v.toFixed(1),
-    lines = path
-      .slice(1)
-      .map((q, i) => `<line x1="${f(path[i][0])}" y1="${f(path[i][1])}" x2="${f(q[0])}" y2="${f(q[1])}"/>`)
-      .join(""),
-    stars = P.map(([x, y, on]) =>
-      on
-        ? `<circle class="glow" cx="${f(x)}" cy="${f(y)}" r="7"/><circle class="on" cx="${f(x)}" cy="${f(y)}" r="3"/>`
-        : `<circle class="off" cx="${f(x)}" cy="${f(y)}" r="1.4"/>`,
+    lit = g.D.length,
+    lines = (SKYSHAPES[g.name] || SKYSPARE[hsh(g.name) % SKYSPARE.length])
+      .split(";")
+      .map((l) => l.split(" ").map((q) => q.split(",").map(Number))),
+    len = ([ax, ay], [bx, by]) => Math.hypot(bx - ax, by - ay),
+    legs = lines.flatMap((l) => l.slice(1).map((b, i) => [l[i], b])),
+    all = legs.reduce((s, [a, b]) => s + len(a, b), 0),
+    // the point a share of the way along the whole drawing, and the leg it is on
+    at = (d) => {
+      const i = legs.findIndex(([a, b]) => (d -= len(a, b)) <= 0.001),
+        [a, b] = legs[i],
+        f = 1 + d / len(a, b);
+      return { i, x: a[0] + (b[0] - a[0]) * f, y: a[1] + (b[1] - a[1]) * f };
+    },
+    // not quite evenly spaced, as in a real sky
+    P = g.L.map((u, i) => at((all * (i + 0.5 + ((hsh(g.name + i) % 100) / 100 - 0.5) * 0.5)) / n)),
+    big = n > 24 ? 0.8 : 1,
+    f = (v) => v.toFixed(1),
+    leg = ([a, b]) => `M${a}L${b}`,
+    end = P[lit - 1],
+    gold =
+      lit > 1
+        ? legs.slice(P[0].i, end.i + 1).map(([a, b], i) => {
+            const from = i ? a : [f(P[0].x), f(P[0].y)],
+              to = P[0].i + i === end.i ? [f(end.x), f(end.y)] : b;
+            return leg([from, to]);
+          })
+        : [],
+    stars = P.map(({ x, y }, i) =>
+      i < lit
+        ? `<circle class="glow" cx="${f(x)}" cy="${f(y)}" r="${8 * big}"/><path class="on" transform="translate(${f(x)} ${f(y)}) scale(${big})" d="M0-5Q0 0 5 0Q0 0 0 5Q0 0-5 0Q0 0 0-5M0-2A2 2 0 1 1 0 2A2 2 0 1 1 0-2"/>`
+        : `<circle class="off" cx="${f(x)}" cy="${f(y)}" r="${f((1 + (hsh(g.name + i) % 3) * 0.35) * big)}"/>`,
     ).join("");
-  return `<button class="plain skyc" data-act="skyc" data-g="${esc(g.name)}"><svg viewBox="0 0 120 84" aria-hidden="true"><g class="ln">${lines}</g>${stars}</svg><b>${esc(g.name)}</b><small>${g.D.length} of ${n}</small></button>`;
+  return `<button class="plain skyc" data-act="skyc" data-g="${esc(g.name)}"><svg viewBox="0 0 120 84" aria-hidden="true" style="--turn:${(hsh(g.name) % 17) - 8}deg"><path class="shape" d="${legs.map(leg).join("")}"/><path class="ln" pathLength="100" d="${gold.join("")}"/>${stars}</svg><b>${esc(g.name)}</b><small>${lit} of ${n}</small></button>`;
+}
+// the far stars behind the constellations: many tiny ones, thicker along the Milky Way, never in a pattern
+function skyFar() {
+  let s = 7;
+  const r = () => (s = (s * 16807) % 2147483647) / 2147483647,
+    dots = Array.from({ length: 420 }, (_, i) => {
+      const x = r() * 1200,
+        y = i % 2 ? r() * 520 : 400 - x * 0.28 + (r() + r() + r() - 1.5) * 90;
+      return `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${(0.5 + r() ** 4 * 1.3).toFixed(1)}" opacity="${(0.25 + r() * 0.5).toFixed(1)}"/>`;
+    }).join("");
+  return `<svg class="skyfar" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><radialGradient id="skyglow"><stop offset="0" stop-color="#ffe39a" stop-opacity=".9"/><stop offset=".4" stop-color="#ffd257" stop-opacity=".3"/><stop offset="1" stop-color="#ffd257" stop-opacity="0"/></radialGradient>${dots}</svg>`;
+}
+// this week as seven bars, one a day, beside its total
+function weekBars(T) {
+  const D = Array.from({ length: 7 }, (_, i) => addDays(today, i - 6)),
+    M = D.map((d) => (T[d] ? dTot(T[d]) : 0)),
+    top = Math.max(...M, 1);
+  return `<div class="wkbars" role="img" aria-label="Minutes each day this week: ${M.join(", ")}">${D.map((d, i) => `<span><i style="height:${Math.round((100 * M[i]) / top)}%"></i><small>${parse(d).toLocaleDateString("en-IN", { weekday: "narrow" })}</small></span>`).join("")}</div>`;
 }
 // a cluster tapped: its lessons, the finished ones first
 function skyView() {
@@ -2111,9 +2162,10 @@ function overviewView() {
     menu = (attrs, art, name, line) =>
       `<button class="menurow" ${attrs}>${art}<span><b>${name}</b><br><span class="xs muted">${line}</span></span>${icon("next")}</button>`,
     face = (...a) => blob(...a, "", 'width="40" height="40"'),
-    Qn = quotes().length;
-  return `<section class="sec"><div class="skybox"><h2>${lit ? `${lit} star${lit > 1 ? "s" : ""} lit` : "The first star is waiting"}</h2><p>Every lesson ${kid} finishes lights a star. Tap a cluster to see its lessons.</p><div class="skygrid">${G.map(skyCluster).join("")}</div></div></section>
-   <section class="sec"><div class="figs">${fig(hmin(week), "this week")}${fig(days.length, days.length === 1 ? "day of learning" : "days of learning")}${fig(made, made === 1 ? "thing made" : "things made")}</div></section>
+    Qn = quotes().length,
+    kept = galleryItems();
+  return `<section class="sec"><div class="skybox">${skyFar()}<h2>${lit ? `${lit} star${lit > 1 ? "s" : ""} lit` : "The first star is waiting"}</h2><p>Every lesson ${kid} finishes lights a star. Tap a shape to see its lessons.</p><div class="skygrid">${G.map(skyCluster).join("")}</div></div></section>
+   <div class="ovgrid"><section class="sec"><div class="figs">${fig(hmin(week), "this week")}${fig(days.length, days.length === 1 ? "day of learning" : "days of learning")}${fig(made, made === 1 ? "thing made" : "things made")}</div>${week ? weekBars(T) : ""}</section>
    <section class="sec">${menu('data-act="knows"', face("var(--sun)", 2, "happy"), `What we know about ${kid}`, "How they learn, what is sure and what may fade. You can correct it")}</section>
    ${startedSec()}${S.unschool ? lifeTab() : ""}
    ${list(STATUS.mastered, L5.mastered, (u) => lessonRow(u, `${RF_PER} questions right on two different days`, ""))}
@@ -2130,7 +2182,7 @@ function overviewView() {
    ${rfCard()}
    <section class="sec"><h2>More about each subject</h2>${S.subjects.map((s) => menu(`data-act="jsub" data-s="${s}"`, face("var(--forest)", hsh(s) % 14, "happy"), SUBJ[s], "Every topic, the time spent and the learning path")).join("")}</section>
    <section class="sec"><h2>How we compare with school</h2>${menu('data-act="seg" data-k="journey" data-v="school"', face("var(--peri)", 9, "calm"), "See the comparison", "Only if you want it. Also the school report and tests")}</section>
-   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="uploads"', face("var(--aqua)", 5, "wow"), `${kid}'s gallery`, `${galleryItems().length} drawings and photos, private to your family`)}${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn ? `${Qn} answers in ${kid}'s words` : "Answers in their own words, and the newest work")}${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section>`;
+   <section class="sec"><h2>Keepsakes</h2>${menu('data-act="uploads"', face("var(--aqua)", 5, "wow"), `${kid}'s gallery`, `${kept.length} drawings and photos, private to your family`)}${upGrid(kept.filter(isImg).slice(0, 6))}${menu('data-act="jrsheet" data-p="high"', face("var(--sun)", 4, "wow"), "Highlights", Qn ? `${Qn} answers in ${kid}'s words` : "Answers in their own words, and the newest work")}${S.unschool ? "" : menu('data-act="jrsheet" data-p="beyond"', face("var(--gum)", 7, "happy"), JOURNEY_TABS.beyond, "Free exploring")}</section></div>`;
 }
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */

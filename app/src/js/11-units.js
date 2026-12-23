@@ -39,7 +39,7 @@ const FXN = {
 };
 const fxSt = () => {
   S.fx = S.fx || { pos: {}, done: {}, saved: {}, ref: {}, score: {} };
-  for (const k of ["pos", "done", "saved", "ref", "score", "time", "day", "sess"]) S.fx[k] = S.fx[k] || {};
+  for (const k of ["pos", "done", "saved", "ref", "score", "time", "day", "sess", "note"]) S.fx[k] = S.fx[k] || {};
   return S.fx;
 };
 let FXCUR = 0,
@@ -355,6 +355,8 @@ function fxBack(e) {
   )
     return;
   e.preventDefault();
+  const talk = document.querySelector("#fxChat[open]"); // IAm's talk beside the lesson closes before the lesson does
+  if (talk) return talk.close();
   FXSI >= 0 && !FXDIRECT ? fxMap() : fxClose(true);
 }
 // put a page in the unit dialog and show it
@@ -364,7 +366,7 @@ function fxShow(html) {
   if (fab) document.body.appendChild(fab); // IAm rides inside the open dialog: park him while its page is replaced
   d.innerHTML = html;
   if (!d.open) {
-    if (matchMedia("(min-width: 900px)").matches) {
+    if (fxHasPlan()) {
       FXSHEET = sheet.open ? ui.sheet : null;
       if (sheet.open) sheet.close();
       d.show();
@@ -1383,12 +1385,51 @@ function fxTodayMins(u, main) {
     );
   return Math.max(0, Math.round(Math.min(fxCap({ subj: sj }) - spent, left) / 5) * 5);
 }
+/* On a tablet or laptop the lesson has columns: its parts on the left, the open part in the middle, and on a laptop IAm and
+   the family's notes on the right. On a phone only the middle one shows, with the parts listed in it. */
+const fxHasPlan = () => matchMedia("(min-width: 740px) and (min-height: 481px)").matches,
+  fxHasSide = () => matchMedia("(min-width: 1200px) and (min-height: 481px)").matches;
+function fxPlan(u, open) {
+  const SL = FXALL.sections,
+    f = ui.fxF || "main",
+    L = f === "all" ? SL.filter((s) => s.id !== "explanations_more") : fxTabOrder(u, SL, f).map((i) => SL[i]),
+    main = fxTabOrder(u, SL, "main").map((i) => SL[i]),
+    now = f === "main" ? fxTodayParts(u, main) : [],
+    later = now.length ? L.find((s) => fxSecState(u, s) !== "done" && !now.includes(s)) : null,
+    done = main.filter((s) => fxSecState(u, s) === "done").length;
+  return `<button class="link sm" data-fx="close">${icon("back")}Leave this lesson</button><h2>${esc(u.title.split(":")[0])}</h2><p class="fxsm">${done} of ${main.length} parts of the path done</p><div class="fxbar"><i style="width:${(100 * done) / main.length}%"></i></div>${fxTierFilter(f)}<button class="fxabout${open < 0 ? " now" : ""}" data-fx="map">About this lesson</button><ol>${L.map(
+    (s, n) => {
+      const i = SL.indexOf(s);
+      return `${s === now[0] ? `<li class="fxwhen">Today</li>` : s === later ? `<li class="fxwhen">After today</li>` : ""}<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${fxSecState(u, s) === "done" ? icon("check") : n + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`;
+    },
+  ).join("")}</ol>`;
+}
+const fxSide = (u) =>
+  `<h2>IAm is with you</h2><p class="fxsm">He knows this lesson. Ask him anything.</p><button class="btn line" data-fx="tutor">Have IAm teach me</button><div class="iamasks">${IAM_ASKS.unit.map((q) => `<button class="chip" data-fx="ask" data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div><button class="fxaskbox" data-fx="ask">Type or speak…</button>`;
+// what the family wants to remember about a lesson: kept with it, and shown wherever the lesson is open
+const fxNoteBox = (u) =>
+  `<label class="fxnote"><b>Our notes</b><textarea rows="4" data-fxnote="${esc(u.id)}" placeholder="What did they say? What will you try next?">${esc(fxSt().note[u.id]?.text || "")}</textarea></label>`;
+function fxNoteSave(e) {
+  const b = e.target.closest?.("[data-fxnote]");
+  if (!b) return;
+  fxSt().note[b.dataset.fxnote] = { text: b.value, ts: Date.now() };
+  document.querySelectorAll("[data-fxnote]").forEach((x) => x !== b && (x.value = b.value));
+  save();
+}
+// the parts of the path that fit in today's time, in order
+function fxTodayParts(u, main) {
+  const mins = fxTodayMins(u, main);
+  return main
+    .filter((s) => fxSecState(u, s) !== "done")
+    .filter((s, i, L) => L.slice(0, i).reduce((n, x) => n + x.mins, 0) < mins);
+}
 function fxDraw(open, cards) {
   const u = FXU,
     F = fxSt(),
     SL = FXALL.sections,
     old = document.querySelector("#fxDlg .fxpage"),
     y = old?.scrollTop || 0,
+    planY = old?.querySelector(".fxplan")?.scrollTop || 0,
     T = F.time[u.id] || {},
     done = SL.filter((s) => fxSecState(u, s) === "done").length,
     pos = F.pos[u.id],
@@ -1398,10 +1439,7 @@ function fxDraw(open, cards) {
     main = fxTabOrder(u, SL, "main"),
     mainL = main.map((i) => SL[i]),
     todayMin = fxTodayMins(u, mainL),
-    // the parts that fit in today's time, in order
-    todayL = mainL
-      .filter((s) => fxSecState(u, s) !== "done")
-      .filter((s, i, L) => L.slice(0, i).reduce((n, x) => n + x.mins, 0) < todayMin),
+    todayL = fxTodayParts(u, mainL),
     F0 = ui.fxF || "main",
     side = F0 === "all" ? SL.filter((s) => s.id !== "explanations_more") : fxTabOrder(u, SL, F0).map((i) => SL[i]), // All parts shows every core idea in one part
     shown = (s) => side.includes(s),
@@ -1434,7 +1472,7 @@ function fxDraw(open, cards) {
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>
-    ${go}</div></header>
+    <div class="fxgo">${go}<button class="btn big line" data-fx="tutor">Have IAm teach me</button></div></div></header>
     <div class="fxcols"><div class="fxcol"><div class="fxask"><div>${ask ? `<h2>${esc(ask)}</h2>` : ""}<p class="fxsum">${esc(u.summary.text.slice(ask.length).trim())}</p><button class="link sm" data-fx="sum">Read all</button></div>${fxStar()}</div>${fxBuildsOn(u)}
     ${done || spent ? `<div class="fxbar"><i style="width:${(100 * mainDone) / mainL.length}%"></i></div><p class="fxsm">${mainDone} of ${mainL.length} parts of the path done${spent ? ` · ${fxMin(spent)} spent` : ""}. ${fxScore(u)}</p>` : ""}
     ${over ? `<p class="fxsm">✓ This unit counts as done and comes back in the refresher.</p>` : ""}
@@ -1453,16 +1491,12 @@ function fxDraw(open, cards) {
           : `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map((s) => part(s)).join("")}</ol></section>`;
       })
       .join("")}
-    <p class="fxsm fxtutor"><button class="link" data-fx="tutor">Have IAm teach it to me</button></p>
+    ${fxNoteBox(u)}
     ${lensCard(u)}${fxLearn(u)}${fxHowTo()}${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}
     <p class="fxsm"><button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>${fxUnitLinks(u)}${fxAlso(u)}</div>
-    <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${side
-      .map((s, n) => {
-        const i = SL.indexOf(s);
-        return `<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${n + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`;
-      })
-      .join("")}</ol></aside></div></div>`);
+    <aside class="fxplan" aria-label="Lesson plan">${fxPlan(u, open)}</aside><aside class="fxside" aria-label="IAm and your notes">${fxSide(u)}${fxNoteBox(u)}</aside></div></div>`);
   d.querySelector(".fxpage").scrollTop = y;
+  d.querySelector(".fxplan").scrollTop = planY;
   return d;
 }
 // stop watching which card is on screen
@@ -1475,12 +1509,13 @@ function fxUnwatch() {
 function fxRowTop(si) {
   const pg = document.querySelector(".fxpage"),
     r = pg?.querySelector(`.fxpart[data-s="${si}"]`);
-  return pg && r ? r.getBoundingClientRect().top - pg.getBoundingClientRect().top : null;
+  return r?.offsetParent ? r.getBoundingClientRect().top - pg.getBoundingClientRect().top : null; // null too when the row is in the left column instead
 }
 // after a redraw, move the page so the row is where it was (place); with no earlier place, bring it to the top
 function fxHoldRow(row, place) {
   const pg = row.closest(".fxpage");
-  if (place == null) row.scrollIntoView({ block: "start" });
+  if (fxHasPlan()) pg.scrollTop = 0;
+  else if (place == null) row.scrollIntoView({ block: "start" });
   else pg.scrollTop += row.getBoundingClientRect().top - pg.getBoundingClientRect().top - place;
 }
 // the unit's page with every part folded; after folding a part away, its row stays where it was
@@ -1492,7 +1527,7 @@ function fxMap() {
   fxUnwatch();
   voxCtl("stop");
   const d = fxDraw(-1, "");
-  if (was >= 0) fxHoldRow(d.querySelector(`.fxpart[data-s="${was}"]`), place);
+  if (was >= 0 && !fxHasPlan()) fxHoldRow(d.querySelector(`.fxpart[data-s="${was}"]`), place);
   else d.querySelector(".fxpage").scrollTop = 0;
 }
 // unfold part `si` in place, with its cards in one column, and go to card `ci`
@@ -1605,6 +1640,7 @@ function fxClose(back) {
   fxUnwatch();
   const d = document.getElementById("fxDlg");
   if (d?.open) {
+    document.querySelector("#fxChat.beside[open]")?.close();
     d.close();
     render(); // the screen behind shows what was just done: the refresher list, the next lesson, the counts
     if (back && FXSHEET) {
@@ -1982,8 +2018,14 @@ const FXACT = {
     ui.fxF = "opt";
     return fxGo(fxTabOrder(FXU, FXALL.sections, "opt")[0], 0);
   },
+  // a question for IAm from his column: a ready one is sent, the box opens the talk to type in
+  ask(b) {
+    iamTalk(b.dataset.q);
+  },
   tierf(b) {
     ui.fxF = b.dataset.v;
+    // with the parts in their own column, the open part stays where it is
+    if (fxHasPlan() && FXSI >= 0) return (b.closest(".fxplan").innerHTML = fxPlan(FXU, FXSI));
     return fxDraw(-1, "");
   },
   map(b) {
