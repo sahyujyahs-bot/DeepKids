@@ -180,7 +180,7 @@ async function deleteProfile() {
   const acct = ACC;
   clearTimeout(saveTimer);
   padsHere().forEach((pad) => lsDel(padKey(pad)));
-  (S.work || []).forEach((w) => ASSETS?.delete(w.id).catch(() => {}));
+  (S.work || []).forEach((w) => (isVoiceHere(w) ? voiceDel(w.id) : ASSETS?.delete(w.id).catch(() => {})));
   S = fresh();
   S.acct = acct;
   S.updatedAt = Date.now();
@@ -358,15 +358,13 @@ async function dataExport() {
   ];
   let miss = 0,
     i = 0;
-  const W = S.work || [];
+  const W = (S.work || []).filter((w) => !w.talk); // a lesson taught to IAm has no file: it is in the data
   for (const w of W) {
     i++;
     ui.dx.msg = `Adding photos (${i} of ${W.length})…`;
     renderSheet();
     try {
-      const r = await fetch("/_blob/" + encodeURIComponent(w.id));
-      if (!r.ok) throw 0;
-      files.push({ name: "photos/" + encodeURIComponent(w.id), data: await r.blob() });
+      files.push({ name: "photos/" + encodeURIComponent(w.id), data: await workBlob(w) });
     } catch (e) {
       miss++;
     }

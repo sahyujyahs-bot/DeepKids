@@ -218,7 +218,7 @@ Step ids have no gaps. Step minutes add up to the part's minutes. A schedule's d
 | Part | Rule |
 |---|---|
 | `summary` | 3 to 5 sentences, leading with the puzzle |
-| `intro` | `{hook, text, art}`: a 2-minute way in |
+| `intro` | `{hook, text, art}`: a 2-minute way in. On trial in five science units: `again`, the hook's one question as it is asked again at the end. It must be a question the whole lesson helps answer, not one a single try settles, and `text` never comes before the child's answer |
 | `outcomes` | 4 to 8 "By the end I can…" |
 | `terms` | `{term, meaning, example, art}`. Every word a child meets for the first time in the lesson gets a flashcard, in the order they are met: the plain word, a plain meaning, and a real scene as the example. An idea-rich lesson has 25 to 40 cards, not 8 |
 | `explanations` | **A ladder of single-idea cards, in the order a learner needs them** (the plain idea, a number, then the next idea that builds on it and pushes against an assumption, as in `sci.motion.speed.L4`). Never heap three ideas into one card. Keep every perspective box and example. `{concept, status, definition, description, examples[], perspectives, art, context}`. `status` is `defined`, `idea` or `debated` |

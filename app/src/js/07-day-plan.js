@@ -780,16 +780,22 @@ function buildDayPlan(date) {
     day = { date, d, ev, items, lessons: lessonsOn(date), ...dayClock(d, ev) };
   // the parent's first hour after waking is theirs; morning prep starts after it
   items.push({ id: "me-am", at: wake, dur: 60, who: "you", kind: "rest", title: "Your hour: tea, a walk, quiet" });
-  if (am.length)
-    items.push(
-      prepItem(
-        "am",
-        Math.max(toMins(d.prepAt), wake + 60),
-        am,
-        "Your morning prep",
-        `${am.length} things to get ready` + (am.some((p) => p.early) ? " · includes early starts" : ""),
-      ),
+  const taught = date === today ? teachDue() : [];
+  if (am.length || taught.length) {
+    const it = prepItem(
+      "am",
+      Math.max(toMins(d.prepAt), wake + 60),
+      am,
+      "Your morning prep",
+      [
+        taught.length && `A lesson ${S.child || "your child"} taught, to hear`,
+        am.length && `${am.length} things to get ready` + (am.some((p) => p.early) ? " · includes early starts" : ""),
+      ]
+        .filter(Boolean)
+        .join(" · "),
     );
+    items.push({ ...it, taught, done: it.done && !taught.length });
+  }
   if (day.lessons.length) {
     openingItems(day);
     day.pause(5);
@@ -2059,7 +2065,8 @@ function prepView() {
     its = prepBlock(date, when),
     lessons = dayPlan(date).filter((i) => i.kind === "lesson" && !i.done);
   setSheetTitle((when === "am" ? "Morning prep" : "Prep for tomorrow") + " · " + fmt(date));
-  if (!its.length && !lessons.length) return `<p class="note">Nothing to prepare. Enjoy the calm.</p>`;
+  const asks = when === "am" && date === today ? teachAsks() : "";
+  if (!its.length && !lessons.length) return asks || `<p class="note">Nothing to prepare. Enjoy the calm.</p>`;
   // one line for each thing, however many lessons need it
   const G = new Map();
   its.forEach((p) => {
@@ -2086,6 +2093,7 @@ function prepView() {
   });
   setTimeout(prepFillBriefs, 0);
   return (
+    asks +
     (list.length
       ? `<section class="card r-you"><div class="sech"><h3>${dn} of ${list.length} gathered</h3><span class="xs muted">about ${prepMins(its)} min</span></div><div class="bar"><span style="width:${(dn / list.length) * 100}%"></span></div><p class="xs muted">Everything for ${when === "am" ? "today" : "tomorrow"} in one list, by where to find it. Tick as you collect.</p></section>` +
         places

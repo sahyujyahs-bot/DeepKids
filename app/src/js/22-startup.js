@@ -14,6 +14,7 @@ document.addEventListener("error", unitPicFallback, true);
   document.addEventListener(ev, () => (lastTouch = Date.now()), { capture: true, passive: true }),
 );
 window.addEventListener("online", padsLater);
+window.addEventListener("online", voicesSend);
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -93,6 +94,8 @@ document.addEventListener(
 document.addEventListener("input", motionInput);
 document.addEventListener("input", jnyType);
 document.addEventListener("input", fxNoteSave);
+document.addEventListener("input", ideaType);
+document.addEventListener("change", ideaPhoto);
 document.addEventListener("pointerdown", weekDrag);
 document.addEventListener("change", jnyType);
 document.addEventListener("input", (e) => {
@@ -461,6 +464,7 @@ document.getElementById("hello").onclick = () => {
     ASSETS = (await window.claude?.use?.("assets")) || null;
     SHOWCASE = (await window.claude?.use?.("showcase")) || null;
     padsLater(); // drawings that never reached the account go now
+    voicesSend(); // and recordings
     if (SAMPLE) {
       const l = await SAMPLE.limits().catch(() => null);
       IMGOK = !!l?.images;

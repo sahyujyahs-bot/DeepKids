@@ -203,7 +203,9 @@ function tutSaying(text) {
   const lines = [];
   let started = false;
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    const m = line.match(
+      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+    );
     if (m && m[1].toUpperCase() !== "SAY" && started) break;
     if (m && m[1].toUpperCase() !== "SAY") continue;
     started = true;
@@ -226,7 +228,9 @@ function tutReply(text) {
   }
   let pre = ""; // words before the first label (or all of it, with no labels): what he says if there is no SAY label
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    const m = line.match(
+      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+    );
     if (m) tag[(at = m[1].toLowerCase())] = m[2];
     else if (at) tag[at] += "\n" + line;
     else pre += line + "\n";
@@ -244,6 +248,7 @@ function tutReply(text) {
     part: String(tag.part || "").trim(),
     skip: String(tag.skip || "").trim(),
     wait: /^y/i.test(tag.wait || ""),
+    idea: String(tag.idea || "").trim(),
     sum: tag.sum,
     kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
   };
@@ -261,6 +266,12 @@ function tutMetLine() {
   const T = TUT,
     met = [...T.flow.main, ...T.flow.opt].filter((x) => tutDone(T.u.id, x) || T.met?.has(x.id));
   return `The child has so far met only these parts: ${met.map((x) => x.title).join("; ") || "none yet"}. Everything else in the unit is still new to them. Never quote, name or use anything from a part they haven't met (above all a story, its characters, or the answer to a later question), except to say what is coming.`;
+}
+// where the big question stands, for a unit that asks it twice
+function tutIdeaLine(u) {
+  if (!loopOn(u)) return "";
+  const H = ideaOf(u.id);
+  return `\nThe big question: ${H.first ? `the child's first idea (${fmt(H.first.d)}) was: ${H.first.t ? `"${H.first.t}"` : "a drawing, which you can't see"}. Don't ask it again until the part "The same question again".` : H.skip || TUT.part !== "intro" ? "they gave no first idea. That is fine." : "not asked yet."}${H.last ? ` Their idea at the end: "${H.last.t}".` : ""}`;
 }
 function tutPrompt(said, start, carry, mic) {
   const T = TUT,
@@ -284,7 +295,7 @@ function tutPrompt(said, start, carry, mic) {
       })
       .join("\n\n");
   // the first part is the same on every turn of a lesson, so the server keeps it and reads it only once
-  const context = `${DATA.iam.method}
+  const context = `${DATA.iam.method}${loopOn(u) ? "\n" + DATA.iam.loop : ""}
 
 ${IAM_VOICE}
 
@@ -305,7 +316,7 @@ ${tutStuck(said) ? "\nThe child has now said no or can't twice running about thi
 ${T.focus && !tutDone(id, T.focus) ? `The child came straight here from a button for "${T.focus.title}" (${T.focus.id}, ${FXKC[fxGroup(T.focus.kind)][0]}). That overrides everything about where to begin: begin with it, stay on it until it is done, and only then carry on with the unit.` : ""}
 ${now ? `The app has you on ${T.flow.main.includes(now) ? `PART ${T.flow.main.indexOf(now) + 1} of ${T.flow.main.length}` : "an Optional part"}: "${now.title}" (${now.id}). This is the heading on the child's screen. Teach this part${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}. Begin your reply with PART: <id> only when you move to a different part.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
 ${T.skipped?.size ? `\nSet aside for now, not to be taught unless the child asks: ${[...T.skipped].map((i) => tutSec(i)?.title).join(", ")}.` : ""}
-${tutMetLine()}
+${tutMetLine()}${tutIdeaLine(u)}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
 ${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : '\nThis is the first sitting. Begin your reply with exactly these words: "Hello {name}, I am IAm." Then one warm sentence about what you will explore, and begin with PART 1.') + kidPlan() : ""}
@@ -326,6 +337,14 @@ function tutMark(ids) {
     secs = (ids || []).map(tutSec).filter(Boolean);
   secs.forEach((x) => (D["man:" + x.id] = 1));
   if (secs.length) fxStamp(id);
+}
+// what the child told him they think about the unit's opening question, kept where the page keeps it. The first idea is kept as it
+// was first said
+function tutIdea(t) {
+  const u = TUT.u,
+    w = TUT.part === "again" ? "last" : "first";
+  if (!t || !loopOn(u) || (w === "first" && ideaOf(u.id).first)) return;
+  ideaKeep(u, w, { t: t.slice(0, 1000), by: "iam" });
 }
 function tutRemember(r) {
   const T = TUT,
@@ -391,6 +410,7 @@ async function tutTurn(said, start = false, carry = false, mic = false) {
       r = tutReply(raw?.text);
     }
     if (!r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
+    tutIdea(r.idea);
     tutMark(r.done);
     tutRemember(r);
     T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !tutAllDone();
@@ -521,7 +541,8 @@ function tutDraw() {
     was = box.scrollTop;
   box.innerHTML =
     T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
-    (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
+    (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "") +
+    (T.part === "teach" && !T.busy ? `<button class="btn" data-tut="teach">Teach IAm</button>` : "");
   tutBoardDraw();
   tutMapDraw();
   box.dataset.up === "1" ? (box.scrollTop = was) : tutFollow(box);
@@ -1071,6 +1092,10 @@ function tutDialog() {
     if (pick) simPick(pick);
     if (b?.dataset.tut === "send") tutSend();
     if (b?.dataset.tut === "go") tutBegin();
+    if (b?.dataset.tut === "teach") {
+      d.close();
+      pupOpen(TUT.u);
+    }
     if (b?.dataset.tut === "mic") tutMicTap();
     if (b?.dataset.tut === "prev" || b?.dataset.tut === "next") {
       TUT.at += b.dataset.tut === "prev" ? -1 : 1;

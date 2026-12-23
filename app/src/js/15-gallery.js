@@ -32,13 +32,14 @@ function padsHere() {
 const padSrc = (pad) => lsGet(padKey(pad)) || (padWork(pad) ? "/_blob/" + padWork(pad).id : "");
 function padAbout(pad) {
   const [k, id] = padOf(pad),
-    v = answerOf(k, id);
+    v = answerOf(k, id),
+    idea = k.endsWith("#idea") && fxSt().idea[k.slice(5, -5)]?.q; // drawn for a unit's opening question
   return {
     k: k.split("#")[0],
     pad,
     kind: "drawing",
     type: "image/jpeg",
-    title: String(wsAsked(k, id)?.p || "Drawing").slice(0, 70),
+    title: String(idea || wsAsked(k, id)?.p || "Drawing").slice(0, 70),
     date: /^\d{4}-\d\d-\d\d$/.test(v) ? v : today,
   };
 }
@@ -109,10 +110,12 @@ const GALTABS = {
   drawing: "Drawings",
   photo: "Photos",
   video: "Videos",
+  taught: "Lessons taught",
   file: "Files",
   loose: "No chapter",
 };
-const workSort = (w) => (w.kind === "drawing" ? "drawing" : isImg(w) ? "photo" : isVid(w) ? "video" : "file");
+const workSort = (w) =>
+  isTaught(w) ? "taught" : w.kind === "drawing" ? "drawing" : isImg(w) ? "photo" : isVid(w) ? "video" : "file";
 function galleryItems() {
   const here = padsHere();
   return [
@@ -125,7 +128,7 @@ const workSrc = (w) => (w.here ? lsGet(padKey(w.pad)) : "/_blob/" + esc(w.id));
 // one square: the photo, drawing or video itself, or the file's type; tap to open it
 function upTile(w) {
   const name = esc(w.title || w.name || "Photo");
-  return `<button class="uptile" data-act="post" data-id="${esc(w.id)}" aria-label="${name}, ${esc(fmt(w.date))}">${isImg(w) ? `<img src="${workSrc(w)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'upfile',textContent:'Not loaded'}))">` : isVid(w) ? `<video src="${workSrc(w)}" muted preload="metadata"></video><span class="upplay">▶</span>` : `<span class="upfile">${esc((w.name || "file").split(".").pop().toUpperCase())}</span>`}</button>`;
+  return `<button class="uptile" data-act="post" data-id="${esc(w.id)}" aria-label="${name}, ${esc(fmt(w.date))}">${isImg(w) ? `<img src="${workSrc(w)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'upfile',textContent:'Not loaded'}))">` : isVid(w) ? `<video src="${workSrc(w)}" muted preload="metadata"></video><span class="upplay">▶</span>` : isTaught(w) ? `<span class="upfile uptaught"><i>🎓</i>${name}</span>` : `<span class="upfile">${esc((w.name || "file").split(".").pop().toUpperCase())}</span>`}</button>`;
 }
 const upGrid = (L) => (L.length ? `<div class="upgrid">${L.map(upTile).join("")}</div>` : "");
 function galleryView() {
@@ -149,13 +152,13 @@ function postView() {
   const L = galleryItems(),
     i = L.findIndex((w) => w.id === ui.sheet.id),
     w = L[i];
-  setSheetTitle(w ? GALTABS[workSort(w)].replace(/s$/, "") : "Gallery");
+  setSheetTitle(w ? (isTaught(w) ? "Lesson taught" : GALTABS[workSort(w)].replace(/s$/, "")) : "Gallery");
   if (!w) return `<p class="note">This one is no longer here.</p>`;
   const u = w.k && unitByK(w.k),
     near = new Map([...(u ? [[u.k, u]] : []), ...upCands(w.date).map((c) => [c.u.k, c.u])]),
     go = (x, name) =>
       `<button class="btn line sm" ${x ? `data-act="postgo" data-id="${esc(x.id)}"` : "disabled"}>${name}</button>`;
-  return `<section class="sec"><div class="postpic">${isImg(w) ? `<img src="${workSrc(w)}" alt="${esc(w.title || "Photo")}">` : isVid(w) ? `<video src="${workSrc(w)}" controls playsinline></video>` : `<a class="btn line" href="${workSrc(w)}" target="_blank" rel="noopener">Open the file</a>`}</div>
+  return `<section class="sec"><div class="postpic">${isImg(w) ? `<img src="${workSrc(w)}" alt="${esc(w.title || "Photo")}">` : isVid(w) ? `<video src="${workSrc(w)}" controls playsinline></video>` : isTaught(w) ? `<div class="card">${taughtHtml(w)}${w.heard ? `<p class="sm">${taughtHeard(w)}</p>` : ""}</div>` : `<a class="btn line" href="${workSrc(w)}" target="_blank" rel="noopener">Open the file</a>`}</div>
    <div class="row postnav">${go(L[i - 1], "‹ Newer")}${go(L[i + 1], "Older ›")}</div></section>
    <section class="sec"><div class="card">${
      w.here
@@ -191,7 +194,8 @@ Object.assign(ACT, {
   async postdel(b) {
     const w = galleryItems().find((x) => x.id === b.dataset.id);
     if (!w || !confirm("Delete this for good? It can't be brought back.")) return;
-    if (!w.here)
+    if (isVoiceHere(w)) voiceDel(w.id);
+    else if (!w.here && !w.talk)
       try {
         await ASSETS.delete(w.id);
       } catch (e) {

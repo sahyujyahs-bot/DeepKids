@@ -27,7 +27,12 @@ const remCheckins = () =>
   ].slice(0, 6);
 const remStarted = () => startedItems().filter((x) => x.stream);
 const remCount = () =>
-  remEvents().filter(remDue).length + remTodos().length + remShop().length + remCheckins().length + remStarted().length;
+  teachDue().length +
+  remEvents().filter(remDue).length +
+  remTodos().length +
+  remShop().length +
+  remCheckins().length +
+  remStarted().length;
 // the bell: how many things wait, and a ring when one is due
 function remBell() {
   const n = remCount();
@@ -67,11 +72,12 @@ function remView() {
     P = remShop(),
     CK = remCheckins(),
     ST = remStarted(),
+    LT = teachAsks(),
     block = (title, html) =>
       `<section class="sec"><div class="sech"><h3 class="heading">${title}</h3></div>${html}</section>`;
-  if (!due.length && !T.length && !P.length && !soon.length && !CK.length && !ST.length)
+  if (!due.length && !T.length && !P.length && !soon.length && !CK.length && !ST.length && !LT)
     return `<p class="note">Nothing to remind you of. Plans, to-dos and shopping you add show up here.</p>`;
-  return `${due.length ? block("Now", due.map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`).join("")) : ""}
+  return `${LT}${due.length ? block("Now", due.map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`).join("")) : ""}
    ${CK.length ? block("Check in today", `<div class="col" style="gap:8px">${CK.map((e) => `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.name || e.title)}</b><br><span class="xs muted">Look at it and note what changed</span></div><button class="btn sm" data-act="gotab" data-tab="today">Open Today</button></div>`).join("")}</div>`) : ""}
    ${ST.length ? block("Pick up where you left off", `<div class="col" style="gap:8px">${ST.map(startedRow).join("")}</div>`) : ""}
    ${T.length ? block("To-dos", `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>`) : ""}

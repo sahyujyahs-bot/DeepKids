@@ -211,7 +211,7 @@ function itemDetail(it, date, upNext) {
   }
   if (it.kind === "prep") {
     const more = it.prep.length - 4;
-    return `<div class="col" style="gap:0">${it.prep
+    return `${it.taught?.length ? `<p class="sm">🎓 ${esc(it.taught.map((w) => w.title).join(", "))}: open the prep to give it a listen.</p>` : ""}<div class="col" style="gap:0">${it.prep
       .slice(0, 4)
       .map(
         (p) =>
