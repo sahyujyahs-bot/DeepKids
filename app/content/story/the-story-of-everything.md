@@ -143,7 +143,7 @@ Three quarks arranged slightly differently make a **neutron**, which has no char
 
 There are more particles that humans have discovered. There may be more than what's known too. But for now, we will stop the list here.
 
-All these particles formed before I was a thousandth of a second old. There were protons and antiprotons, neutrons and antineutrons, electrons and positrons. Each had its opposite. And each of them in too many billions to count. These are the entire stock of particles alive even today. Nothing new has been made since and none of them have died. They change forms into one another, but the sum total of all the particles have stayed constant.
+All these particles formed before I was a thousandth of a second old. There were protons and antiprotons, neutrons and antineutrons, electrons and positrons. Each had its opposite. And each of them in too many billions to count.
 
 I have seen this in everything since. Whatever comes brings its other side with it.
 
