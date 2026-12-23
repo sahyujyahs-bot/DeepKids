@@ -8,7 +8,9 @@ Two kinds of surrender, in the founder's words. The godman's kind is obeying a m
 
 Lies told to boys are pulled out by the root wherever they come up: that girls cry a lot, that crying is wrong, that girls are weak, that emotions are wrong, that boys are logical and girls emotional.
 
-"Mother" and "children" are wide words here. In the founder's words, children means "anyone I have accepted within my protective circle", a dog as much as a baby. Females are told as protectors and creators, and giving birth is only one way of being that. To tell in the human chapters, once checked: Amrita Devi and the Bishnoi of Khejarli, Gaura Devi and the women of Reni.
+"Mother" and "children" are wide words here. In the founder's words, children means "anyone I have accepted within my protective circle", a dog as much as a baby. Females are told as protectors and creators, and giving birth is only one way of being that.
+
+Tone of the human chapters: openly feminist, and it may read like a manifesto. No diplomacy, no softening for how people will react, no letting anyone off. Accepted knowledge is questioned too, because much of it was made by men about women.
 
 ## Before me
 
