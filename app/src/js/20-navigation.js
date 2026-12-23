@@ -277,8 +277,9 @@ function renderSheet(top) {
     if (sheet.open) sheet.close();
     return render();
   }
-  const body = document.getElementById("sheetBody"),
-    place = top ? null : scrollSnap(body);
+  const body = document.getElementById("sheetBody");
+  if (partsWait(body, () => ui.sheet && renderSheet(true))) return;
+  const place = top ? null : scrollSnap(body);
   renderSheetBody(top);
   scrollBack(body, place);
   applyAll();
@@ -404,10 +405,11 @@ function drawAll() {
   likeMigrate();
   sciMerge();
   subjTrim();
+  const main = document.getElementById("main");
+  if (partsWait(main, render)) return;
   intSync();
   crossTrack();
-  const main = document.getElementById("main"),
-    place = scrollSnap(main);
+  const place = scrollSnap(main);
   renderMain();
   scrollBack(main, place);
   segIntoView();

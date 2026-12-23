@@ -310,12 +310,13 @@
     q.delete("unit");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash)}catch(e){}}
   async function boot(){
     keepLessonLink();
-    // the content is the big download: start it now, while signing in happens. Its version changes only when the
-    // lessons change, so after the first visit it comes from the phone's cache
-    const v="?v="+(window.DK_DATAV||window.DK_BUILD||""),getJSON=u=>fetch(u+v).then(r=>{if(!r.ok)throw new Error("load data");return r.json()});
-    // the content comes in parts (the host refuses a file over 25 MB): data.json, and the lesson list in data-items-<n>.json
-    // the lessons (about 30 MB) start downloading at once for a family that is signed in or trying it out, but not behind the welcome screen: its pictures get the whole connection first
-    let _c=null;const content=()=>_c||(_c=Promise.all([getJSON("/data.json"),...Array.from({length:window.DK_ITEMPARTS||0},(_,n)=>getJSON("/data-items-"+n+".json"))]).then(([d,...parts])=>{d.items=parts.flat();window.DK_DATA=d}),_c.catch(()=>{}),_c);
+    // the content comes in parts, each with a version that changes only when it does, so after the first visit they come from the
+    // phone's cache. data.json (the light list of everything) and the parts this family needed last time are asked for now, while
+    // signing in happens; the app asks for the rest itself (app/src/js/02-parts.js). Not behind the welcome screen: its pictures
+    // get the whole connection first
+    const getJSON=(u,v)=>fetch(u+"?v="+v).then(r=>{if(!r.ok)throw new Error("load data");return r.json()}),early=()=>{const P=window.DK_PARTS||{},E=window.DK_PARTS_EARLY={};let own="";try{own=localStorage.getItem("dk-parts")||""}catch(e){}
+      own.split(",").filter(n=>P[n]).forEach(n=>{E[n]=getJSON("/data-"+n+".json",P[n]);E[n].catch(()=>{})})};
+    let _c=null;const content=()=>_c||(early(),_c=getJSON("/data.json",window.DK_DATAV||window.DK_BUILD||"").then(d=>{window.DK_DATA=d}),_c.catch(()=>{}),_c);
     const appSrc="/app.js?v="+(window.DK_APPV||window.DK_BUILD||"");
     try{if(localStorage.getItem("dk-guest")==="1"||Object.keys(localStorage).some(k=>/^sb-.+-auth-token$/.test(k))){content();fetch(appSrc).catch(()=>{})}}catch(e){content()}
     if(T){sb=T.supabase;session=T.session;uid=session.user.id}

@@ -1,8 +1,9 @@
 /* DeepKids service worker
    1. /_blob/<id> serves a photo or file from the family's private Supabase storage, adding their sign-in token.
    2. The app shell is cached so DeepKids opens on a weak connection (network first, cache as fallback). */
-const SHELL="dk-shell-20703fc0655f3fe0bf";
-const PICS="dk-pics-20703fc0655f3fe0bf";
+const SHELL="dk-shell-1954a690a8124bef41";
+const PICS="dk-pics-1954a690a8124bef41";
+const FILES="dk-files"; // kept from one version of the app to the next: each file in it is replaced only when it changes
 const PIDX={};
 let AUTH={token:"",base:"",key:""};
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(SHELL).then(c=>c.addAll(["/","/index.html","/config.js","/platform.js","/vendor/supabase-2.118.0.js","/manifest.webmanifest"]).catch(()=>{})))});
@@ -23,7 +24,7 @@ async function pic(path){const [,,,unit,name]=path.split("/").map(decodeURICompo
     const res=new Response(buf,{status:200,headers:{"content-type":name.endsWith(".svg")?"image/svg+xml":name.endsWith(".webp")?"image/webp":"image/jpeg","cache-control":"public, max-age=86400"}});cache.put(path,res.clone());return res}
   catch(err){delete PIDX[unit];return new Response("Not found",{status:404})}}
 /* 4. A file whose address carries its version (app.js?v=…, data.json?v=…) never changes, and nor does a font, so it comes from the phone when it is there */
-async function versioned(req){const c=await caches.open(SHELL),hit=await c.match(req);if(hit)return hit;
+async function versioned(req){const c=await caches.open(FILES),hit=await c.match(req);if(hit)return hit;
   const r=await fetch(req);if(r.ok){const u=new URL(req.url);for(const k of await c.keys())if(new URL(k.url).pathname===u.pathname)await c.delete(k);c.put(req,r.clone())}return r}
 self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(u.origin!==location.origin||e.request.method!=="GET")return;
   if(u.pathname.startsWith("/_blob/")){e.respondWith(blob(e.request,e.clientId));return}

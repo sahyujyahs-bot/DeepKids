@@ -3,12 +3,14 @@
     python3 web/build_web.py
 
 Reads app/build/template.html (the app after all UI patches) and app/build/data.json (all content),
-and writes web/public/: index.html, app.js, data.json, platform.js, sw.js, manifest, icons, _headers.
+and writes web/public/: index.html, app.js, data.json and its parts, platform.js, sw.js, manifest, icons, _headers.
 web/public/config.js is written once with empty values; fill it in (see web/SETUP.md) and it is never overwritten.
 """
 import hashlib, json, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'app/build'))
+from parts import split
 WEB = os.path.join(ROOT, 'web')
 PUB = os.path.join(WEB, 'public')
 T = open(os.path.join(ROOT, 'app/build/template.html')).read()
@@ -52,21 +54,19 @@ open(os.path.join(PUB, 'app.js'), 'w').write(script)
 SCENES = open(os.path.join(ROOT, 'app/build/scenes.js')).read()  # the 3D scenes, fetched when one is first opened
 scenes_hash = hashlib.sha256(SCENES.encode()).hexdigest()[:10]
 open(os.path.join(PUB, 'scenes.js'), 'w').write(SCENES)
-# The site host refuses any file over 25 MB and the content is now about that size, so the lesson list (`items`, the bulk)
-# goes in parts of about 6 MB (data-items-<n>.json) and data.json keeps the rest; platform.js joins them back
+# The content goes out in parts (app/build/parts.py), so the app opens after a small download: data.json is the light list of
+# everything, and data-<part>.json holds what the lessons of one class, the streams or the journeys have inside. Each file is
+# asked for by its own version, so an update downloads only the files that changed
 for f in os.listdir(PUB):
-    if re.fullmatch(r'data-items-\d+\.json', f): os.remove(os.path.join(PUB, f))
-_d = json.loads(DATA)
-_items, _d['items'] = _d['items'], []
-_parts, _cur, _size = [], [], 0
-for it in _items:
-    _j = json.dumps(it, separators=(',', ':'), ensure_ascii=False)
-    if _cur and _size + len(_j) > 6_000_000: _parts.append(_cur); _cur, _size = [], 0
-    _cur.append(it); _size += len(_j)
-if _cur: _parts.append(_cur)
-for n, part in enumerate(_parts):
-    open(os.path.join(PUB, f'data-items-{n}.json'), 'w').write(json.dumps(part, separators=(',', ':'), ensure_ascii=False))
-open(os.path.join(PUB, 'data.json'), 'w').write(json.dumps(_d, separators=(',', ':'), ensure_ascii=False))  # plain JSON: the browser reads it about three times faster than the same thing as script
+    if re.fullmatch(r'data-[\w-]+\.json', f): os.remove(os.path.join(PUB, f))
+def put_json(name, d):
+    s = json.dumps(d, separators=(',', ':'), ensure_ascii=False)
+    assert len(s.encode()) < 25 << 20, f'{name} is over the 25 MB the site host allows'
+    open(os.path.join(PUB, name), 'w').write(s)
+    return hashlib.sha256(s.encode()).hexdigest()[:10]
+_core, _parts = split(json.loads(DATA))
+core_hash = put_json('data.json', _core)
+part_hash = {n: put_json(f'data-{n}.json', d) for n, d in _parts.items()}
 shutil.copy(os.path.join(WEB, 'src/platform.js'), os.path.join(PUB, 'platform.js'))
 shutil.copy(os.path.join(ROOT, 'app/content/welcome.json'), os.path.join(PUB, 'welcome.json'))  # the sign-in page's slides: the same list the app uses
 os.makedirs(os.path.join(PUB, 'show'), exist_ok=True)
@@ -154,7 +154,7 @@ index = f'''<!doctype html>
 <div id="dkLoading"><div class="dkwait"><i></i><p>DeepKids Gurukul is opening…</p></div></div>
 {LANDING}
 {body}
-<script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}";window.DK_ITEMPARTS={len(_parts)};window.DK_SCENES="/scenes.js?v={scenes_hash}"</script>
+<script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{core_hash}";window.DK_PARTS={json.dumps(part_hash, separators=(",", ":"))};window.DK_SCENES="/scenes.js?v={scenes_hash}"</script>
 <script src="/config.js?v={build}"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
 <script src="/platform.js?v={build}"></script>
