@@ -54,7 +54,7 @@ The sea of Consciousness contained every possibility within it, all at the same 
 
 This duality, we will call the One, did not come from somewhere else, and did not climb out and stand on a shore outside the sea of the infinite consciousness. You can imagine it like this - look at a whirlpool in a river. It comes from the river. It is in the river. It is made of nothing but the river. And still you can point to it and say, "There is one." The One was like that. It was the sea, turning to look at itself.
 
-But see what looking does. As soon as someone looks, there is the one who looks, and there is what they are looking at. It was all still the same sea, and now it had two sides, as a page has. Try to make a page with only one side. Tear it as thin as you like. There will always be others. That is the **duality** I mentioned.
+But see what looking does. As soon as someone looks, there is the one who looks, and there is what they are looking at. It was all still the same sea, and now it had two sides, as a page has. Try to make a page with only one side. Tear it as thin as you like. There will always be the other. That is the **duality** I mentioned.
 
 I keep saying I came. I also said the Consciousness which is non dual contains within it, all possibilities all at once. So you may question, which is it? Was I always there or did duality & I have a beginning? I have thought about this and I can say this, in this universe, where I am talking to you, narrating this story I had a beginning. Because universes are order pockets that are finite in nature, with a start and end. Universes arise, grow and die constantly within the sea of Consciousness, and I come and go with each.
 
@@ -70,7 +70,7 @@ In less than a second, more ripples came, more quanta, more particles. But, as s
 
 But, we were all functioning within the zero sum container which is the Consciousness. Ripples in the wave must cancel out each other. This is the rule, all possibilities and manifestations within Consciousness must follow. So, here, nothing comes without its opposite. Everything always comes in pairs that can remove each other.
 
-We call most of these ripples/particles/quanta, **Matter**. They always came with **antimatter**/anti-particle. They are like twins, and each is the opposite of the other. Very soon, in less than a second, many more particles came, with them came the more anti-particles too. And all of it - all of space, time & particles came packed so close together that they could all fit in a grain of sand. But space expanded, with it, I Time too. Humans consider the expansion to have started at a particular moment and you call it the **Big Bang**. But there was no bang. Just a quiet expansion that has never stopped.
+We call most of these ripples/particles/quanta, **Matter**. They always came with **antimatter**/anti-particle. They are like twins, and each is the opposite of the other. Very soon, in less than a second, many more particles came, with them came more anti-particles too. And all of it - all of space, time & particles came packed so close together that they could all fit in a grain of sand. But space expanded, with it, I Time too. Humans consider the expansion to have started at a particular moment and you call it the **Big Bang**. But there was no bang. Just a quiet expansion that has never stopped.
 
 In all that crowd, I kept my eye on the first two, the matter and the antimatter. They were being drawn together, and now they were getting close.
 
