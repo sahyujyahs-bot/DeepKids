@@ -523,6 +523,17 @@
    0.985
   ]
  },
+ "spot.3": {
+  "src": "media/img/sci.planet-earth.maps-and-directions.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.095,
+  "crop": [
+   0.1062,
+   0.0133,
+   0.7775,
+   0.9467
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.planet-earth.maps-and-directions.L3/spot.5.webp",
   "drawn": true,

@@ -149,6 +149,17 @@
   "drawn": true,
   "ar": 1.501
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.evolution.natural-selection.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.195,
+  "crop": [
+   0.0962,
+   0.0183,
+   0.7962,
+   0.8883
+  ]
+ },
  "setup.a3.0": {
   "src": "media/img/sci.evolution.natural-selection.L5/setup.a3.0.webp",
   "drawn": true,
@@ -403,6 +414,11 @@
   "src": "media/img/sci.evolution.natural-selection.L5/spot.4.webp",
   "credit": "MargaretDonald, CC BY 2.0, via Flickr",
   "ar": 1.331
+ },
+ "spot.5": {
+  "src": "media/img/sci.evolution.natural-selection.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.evolution.natural-selection.L5/story.0.webp",

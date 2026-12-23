@@ -407,6 +407,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.3": {
+  "src": "media/img/sci.community.getting-around.L1/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.5": {
   "src": "media/img/sci.community.getting-around.L1/spot.5.webp",
   "credit": "Paul Asman, CC BY, via iNaturalist",

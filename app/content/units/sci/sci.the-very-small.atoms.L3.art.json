@@ -274,6 +274,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.the-very-small.atoms.L3/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.059,
+  "crop": [
+   0.1325,
+   0.015,
+   0.735,
+   0.925
+  ]
+ },
  "setup.a1.2": {
   "src": "media/img/sci.the-very-small.atoms.L3/setup.a1.2.webp",
   "drawn": true,

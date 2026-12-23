@@ -310,6 +310,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.plants.plant-parts.L3/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.283,
+  "crop": [
+   0.125,
+   0.0467,
+   0.8162,
+   0.8483
+  ]
+ },
  "setup.a3.2": {
   "src": "media/img/sci.plants.plant-parts.L3/setup.a3.2.webp",
   "drawn": true,

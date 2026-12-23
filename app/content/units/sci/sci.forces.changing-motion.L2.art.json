@@ -367,6 +367,11 @@
    0.85
   ]
  },
+ "setup.p1x.2": {
+  "src": "media/img/sci.forces.changing-motion.L2/setup.p1x.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.0": {
   "src": "media/img/sci.forces.changing-motion.L2/spot.0.webp",
   "credit": "Prince Roy, CC BY 2.0, via Flickr",

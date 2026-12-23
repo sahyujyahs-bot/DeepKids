@@ -316,6 +316,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.mind.brain-habits.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.p1.2": {
   "src": "media/img/sci.mind.brain-habits.L4/setup.p1.2.webp",
   "drawn": true,
@@ -337,6 +342,11 @@
    0.76,
    0.9183
   ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.mind.brain-habits.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.mind.brain-habits.L4/story.0.webp",

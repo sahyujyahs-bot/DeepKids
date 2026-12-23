@@ -105,7 +105,7 @@
   let saving=Promise.resolve();
   // after Google's calendar consent screen, the long-lasting key goes to the gcal function once; the browser never keeps it
   async function keepG(s){try{if(s?.provider_refresh_token&&localStorage.getItem("dk-gcal")==="1"){await fetch(C.supabaseUrl+"/functions/v1/gcal",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+s.access_token,apikey:C.supabaseAnonKey||""},body:JSON.stringify({action:"save",refresh_token:s.provider_refresh_token})});localStorage.setItem("dk-gcal","done")}}catch(e){}}
-  async function token(){if(T)return "test-token";const {data}=await sb.auth.getSession();return data?.session?.access_token||""}
+  async function token(){if(T)return "test-token";if(!navigator.onLine)return "";const {data}=await sb.auth.getSession();return data?.session?.access_token||""}
   function toB64(blob){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(String(r.result).split(",")[1]);r.onerror=rej;r.readAsDataURL(blob)})}
   async function shrink(blob,max,q){try{if(!blob.type||!blob.type.startsWith("image/")||blob.type==="image/gif"||blob.type==="image/svg+xml")return blob;const b=await createImageBitmap(blob),s=Math.min(1,max/Math.max(b.width,b.height));if(s===1&&blob.size<400*1024)return blob;const c=document.createElement("canvas");c.width=Math.round(b.width*s);c.height=Math.round(b.height*s);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(b,0,0,c.width,c.height);const out=await new Promise(r=>c.toBlob(r,"image/jpeg",q));return out&&out.size<blob.size?out:blob}catch(e){return blob}}
   async function fn(name,body){let r;try{r=await fetch((name==="claude"&&C.functionsUrl)||(C.supabaseUrl+"/functions/v1/"+name),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body)})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
@@ -235,7 +235,7 @@
     window.DK_PLATFORM={name:"web",guest:true,visit,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},plans:()=>fetch(C.supabaseUrl+"/functions/v1/plus",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+(C.supabaseAnonKey||""),apikey:C.supabaseAnonKey||""},body:JSON.stringify({action:"plans"})}).then(r=>r.json()),signIn:async()=>{try{await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){location.reload()}},user:()=>null,plus:()=>({on:false}),guestLeft}}
 
   /* ---------- DeepKids Plus: status and Razorpay checkout ---------- */
-  async function plusStatus(){try{const j=await Promise.race([fn("plus",{action:"status"}),new Promise((_,rej)=>setTimeout(()=>rej(err("timeout")),6000))]);plus={until:j.valid_until||null,trial:j.trial_ends||null,credits:j.credits||0,tutorCredits:j.tutor_credits||0,prices:j.prices||[],packs:j.packs||[],tutorPacks:j.tutor_packs||[],payments:!!j.payments,subscription:j.subscription||null,history:j.history||[],loaded:true}}catch(e){console.warn("plus status",e)}}
+  async function plusStatus(){if(!navigator.onLine)return;try{const j=await Promise.race([fn("plus",{action:"status"}),new Promise((_,rej)=>setTimeout(()=>rej(err("timeout")),6000))]);plus={until:j.valid_until||null,trial:j.trial_ends||null,credits:j.credits||0,tutorCredits:j.tutor_credits||0,prices:j.prices||[],packs:j.packs||[],tutorPacks:j.tutor_packs||[],payments:!!j.payments,subscription:j.subscription||null,history:j.history||[],loaded:true}}catch(e){console.warn("plus status",e)}}
   const inr=n=>"₹"+Number(n).toLocaleString("en-IN");
   const per=p=>p.months===1?"Monthly":p.months===12?"Yearly":p.months+" months";
   const monthly=p=>p.months>1?` <small>(${inr(Math.round(p.inr/p.months))}/month)</small>`:"";
@@ -296,7 +296,7 @@
     navigator.serviceWorker.addEventListener("message",async e=>{if(e.data?.type==="token?"&&e.ports[0])e.ports[0].postMessage({token:await token(),base:C.supabaseUrl,key:C.supabaseAnonKey})});
     const send=async()=>{const t=await token();(navigator.serviceWorker.controller||reg.active)?.postMessage({type:"token",token:t,base:C.supabaseUrl,key:C.supabaseAnonKey})};
     if(!navigator.serviceWorker.controller)await new Promise(r=>{navigator.serviceWorker.addEventListener("controllerchange",r,{once:true});setTimeout(r,3000)});
-    await send();sb.auth.onAuthStateChange(()=>send())}catch(e){console.warn("service worker",e)}}
+    send().catch(()=>{});sb.auth.onAuthStateChange(()=>send())}catch(e){console.warn("service worker",e)}}
 
   /* ---------- load the app ---------- */
   // the opening screen, drawn again at once when a tap starts something slow (signing in), so the welcome screen never flashes back
@@ -308,6 +308,12 @@
   function keepLessonLink(){try{const q=new URLSearchParams(location.search),u=q.get("unit");if(!u)return;
     if(/^[a-z0-9.-]{3,80}$/i.test(u))localStorage.setItem("dk-from-unit",u);
     q.delete("unit");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash)}catch(e){}}
+  /* who is signed in. The pass lasts an hour and is renewed over the internet; with none, or one too weak to answer in 6 seconds, the
+     family still opens as the person already signed in on this device, and the pass is renewed when the connection is back */
+  async function openSession(){let kept=null;try{const k=Object.keys(localStorage).find(k=>/^sb-.+-auth-token$/.test(k));kept=JSON.parse(localStorage.getItem(k));if(!kept?.user?.id)kept=null}catch(e){}
+    if(kept&&!navigator.onLine)return kept;
+    const asked=sb.auth.getSession().then(({data,error})=>data?.session||(error?.name==="AuthRetryableFetchError"?kept:null));
+    return kept?Promise.race([asked,new Promise(r=>setTimeout(()=>r(kept),6000))]):asked}
   async function boot(){
     keepLessonLink();
     // the content comes in parts, each with a version that changes only when it does, so after the first visit they come from the
@@ -322,7 +328,7 @@
     if(T){sb=T.supabase;session=T.session;uid=session.user.id}
     else{let wantGuest=false;try{wantGuest=localStorage.getItem("dk-guest")==="1"}catch(e){}
       if(ready){sb=window.supabase.createClient(C.supabaseUrl,C.supabaseAnonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:"pkce"}});
-        const {data}=await sb.auth.getSession();session=data?.session;saving=keepG(session)}
+        session=await openSession();saving=keepG(session)}
       if(session){try{localStorage.removeItem("dk-guest")}catch(e){}
         uid=session.user.id;if(location.search.includes("code="))history.replaceState(null,"",location.pathname);
         // the founder is emailed about each new sign-up and sign-in: the sign-in screen leaves a note, and the app says so once it is open again signed in

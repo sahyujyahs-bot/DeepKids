@@ -262,6 +262,61 @@
    0.8917
   ]
  },
+ "setup.a4.0": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.164,
+  "crop": [
+   0.0825,
+   0.0217,
+   0.835,
+   0.9567
+  ]
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.187,
+  "crop": [
+   0.075,
+   0.015,
+   0.8475,
+   0.9517
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.385,
+  "crop": [
+   0.0325,
+   0.0217,
+   0.935,
+   0.9
+  ]
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.205,
+  "crop": [
+   0.07,
+   0.0217,
+   0.875,
+   0.9683
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.445,
+  "crop": [
+   0.05,
+   0.0217,
+   0.93,
+   0.8583
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.light.invisible-light.L4/setup.e1.0.webp",
   "drawn": true,
@@ -337,6 +392,22 @@
    0.6767
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.407,
+  "crop": [
+   0.02,
+   0.0133,
+   0.96,
+   0.91
+  ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.p1.2": {
   "src": "media/img/sci.light.invisible-light.L4/setup.p1.2.webp",
   "drawn": true,
@@ -347,6 +418,33 @@
    0.8862,
    0.965
   ]
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.light.invisible-light.L4/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.482,
+  "crop": [
+   0.0812,
+   0.0133,
+   0.8875,
+   0.7983
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.light.invisible-light.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.324,
+  "crop": [
+   0.045,
+   0.015,
+   0.8988,
+   0.905
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.light.invisible-light.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.light.invisible-light.L4/story.0.webp",

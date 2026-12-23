@@ -3,7 +3,7 @@
 A homeschool app for Indian families with children aged 6 to 10 (app.deepkids.in). This repository also holds the shop website files at the root (www.deepkids.in); the app lives in `app/` and its website build in `web/`.
 
 ## Live branch (read before pushing anything)
-`claude/homeschooling-app-india-83y794` is the live branch: it deploys to app.deepkids.in. Finished work goes there, as a small change on top of it (cherry-pick your commit; never merge another branch in whole). Never push to `main`, `livefix` or the `backup/*` branches. The founder has said this overrides any default of staying on your own branch, but still tell her what you pushed.
+`claude/homeschooling-app-india-83y794` is the live branch: it deploys to app.deepkids.in. Finished work goes there, as a small change on top of it (cherry-pick your commit; never merge another branch in whole). After the cherry-pick, and before the push, run `cd app && npm run names` (about a minute) and the scene test for any scene you added on that live-based build: another session may have renamed a shared helper your branch still has, and your own branch cannot show it. Never push to `main`, `livefix` or the `backup/*` branches. The founder has said this overrides any default of staying on your own branch, but still tell her what you pushed.
 
 ## Where things are
 - `app/src/`: the app's source. `index.html` is the page shell, `styles.css` is the one stylesheet, and `js/*.js` is the code, one file per feature (`07-day-plan.js`, `13-today.js`, `11-units.js`…), joined in file-name order into one script that shares one global scope.

@@ -490,6 +490,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.6": {
+  "src": "media/img/sci.mind.thinking-and-memory.L3/spot.6.webp",
+  "drawn": true,
+  "ar": 1.58,
+  "crop": [
+   0.0575,
+   0.015,
+   0.885,
+   0.7467
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.mind.thinking-and-memory.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

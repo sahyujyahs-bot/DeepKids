@@ -263,6 +263,17 @@
   "credit": "sam-rajnikant, CC BY, via iNaturalist",
   "ar": 1.501
  },
+ "spot.2": {
+  "src": "media/img/sci.habitats.city-nature.L2/spot.2.webp",
+  "drawn": true,
+  "ar": 1.105,
+  "crop": [
+   0.0938,
+   0.0117,
+   0.8125,
+   0.98
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.habitats.city-nature.L2/spot.3.webp",
   "credit": "Luciano Massa, CC BY, via iNaturalist",

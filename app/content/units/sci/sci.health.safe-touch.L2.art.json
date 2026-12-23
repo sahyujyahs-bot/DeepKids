@@ -208,6 +208,17 @@
    0.9642
   ]
  },
+ "setup.a4.0": {
+  "src": "media/img/sci.health.safe-touch.L2/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 1.261,
+  "crop": [
+   0.12,
+   0.02,
+   0.76,
+   0.8033
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.health.safe-touch.L2/setup.e1.0.webp",
   "drawn": true,

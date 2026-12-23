@@ -258,6 +258,22 @@
    0.9284
   ]
  },
+ "setup.a5.2": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/setup.a5.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.275,
+  "crop": [
+   0.0938,
+   0.0917,
+   0.8125,
+   0.85
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/setup.e1.0.webp",
   "drawn": true,
@@ -293,6 +309,11 @@
    0.6712,
    0.9933
   ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.evolution.fossils-and-extinction.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.5": {
   "src": "media/img/sci.evolution.fossils-and-extinction.L4/spot.5.webp",

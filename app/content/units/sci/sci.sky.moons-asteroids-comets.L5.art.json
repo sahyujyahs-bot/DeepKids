@@ -239,10 +239,32 @@
    0.9467
   ]
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.sky.moons-asteroids-comets.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.322,
+  "crop": [
+   0.0325,
+   0.0133,
+   0.935,
+   0.9433
+  ]
+ },
  "setup.a3.0": {
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/setup.a3.0.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.sky.moons-asteroids-comets.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.188,
+  "crop": [
+   0.07,
+   0.015,
+   0.86,
+   0.965
+  ]
  },
  "setup.ch1.1": {
   "src": "media/img/sci.sky.moons-asteroids-comets.L5/setup.ch1.1.webp",

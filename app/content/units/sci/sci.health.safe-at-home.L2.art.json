@@ -298,6 +298,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.c1.0": {
+  "src": "media/img/sci.health.safe-at-home.L2/setup.c1.0.webp",
+  "drawn": true,
+  "ar": 1.353,
+  "crop": [
+   0.15,
+   0.11,
+   0.8238,
+   0.8117
+  ]
+ },
+ "setup.c2.1": {
+  "src": "media/img/sci.health.safe-at-home.L2/setup.c2.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.c3.2": {
   "src": "media/img/sci.health.safe-at-home.L2/setup.c3.2.webp",
   "drawn": true,
@@ -362,6 +378,11 @@
    0.98
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.health.safe-at-home.L2/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.health.safe-at-home.L2/spot.1.webp",
   "drawn": true,
@@ -371,6 +392,17 @@
    0.0133,
    0.8475,
    0.8817
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.health.safe-at-home.L2/spot.2.webp",
+  "drawn": true,
+  "ar": 1.495,
+  "crop": [
+   0.0,
+   0.015,
+   1.0,
+   0.8917
   ]
  },
  "spot.3": {
@@ -383,6 +415,11 @@
    0.7375,
    0.9567
   ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.health.safe-at-home.L2/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.6": {
   "src": "media/img/sci.health.safe-at-home.L2/spot.6.webp",

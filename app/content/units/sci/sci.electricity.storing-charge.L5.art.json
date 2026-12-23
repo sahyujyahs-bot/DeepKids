@@ -293,6 +293,28 @@
    0.88
   ]
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.electricity.storing-charge.L5/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.16,
+  "crop": [
+   0.0962,
+   0.0217,
+   0.8175,
+   0.94
+  ]
+ },
+ "setup.ch1.1": {
+  "src": "media/img/sci.electricity.storing-charge.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.183,
+  "crop": [
+   0.115,
+   0.0133,
+   0.7825,
+   0.8817
+  ]
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.electricity.storing-charge.L5/setup.ch1.2.webp",
   "drawn": true,

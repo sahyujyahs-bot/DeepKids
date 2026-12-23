@@ -271,6 +271,17 @@
    0.885
   ]
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.444,
+  "crop": [
+   0.045,
+   0.0217,
+   0.91,
+   0.84
+  ]
+ },
  "setup.a2.1": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.a2.1.webp",
   "drawn": true,
@@ -287,6 +298,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a3.1": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.391,
+  "crop": [
+   0.02,
+   0.02,
+   0.96,
+   0.92
+  ]
+ },
  "setup.a4.2": {
   "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.a4.2.webp",
   "drawn": true,
@@ -296,6 +318,28 @@
    0.015,
    0.885,
    0.9467
+  ]
+ },
+ "setup.a4.3": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.a4.3.webp",
+  "drawn": true,
+  "ar": 1.533,
+  "crop": [
+   0.0325,
+   0.015,
+   0.935,
+   0.8133
+  ]
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.282,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.8875,
+   0.9233
   ]
  },
  "setup.ch1.3": {
@@ -339,6 +383,28 @@
    0.1767,
    0.8675,
    0.7833
+  ]
+ },
+ "setup.g1.0": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.g1.0.webp",
+  "drawn": true,
+  "ar": 0.694,
+  "crop": [
+   0.255,
+   0.015,
+   0.4925,
+   0.9467
+  ]
+ },
+ "setup.g1.3": {
+  "src": "media/img/sci.the-very-small.balls-and-ripples.L3/setup.g1.3.webp",
+  "drawn": true,
+  "ar": 1.423,
+  "crop": [
+   0.0312,
+   0.0133,
+   0.9375,
+   0.8783
   ]
  },
  "setup.p1.3": {

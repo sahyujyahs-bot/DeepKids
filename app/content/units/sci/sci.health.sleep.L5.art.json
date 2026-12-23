@@ -225,6 +225,22 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.health.sleep.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.health.sleep.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.014,
+  "crop": [
+   0.1325,
+   0.02,
+   0.745,
+   0.98
+  ]
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.health.sleep.L5/setup.ch1.2.webp",
   "drawn": true,
@@ -300,6 +316,17 @@
   "src": "media/img/sci.health.sleep.L5/spot.2.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.health.sleep.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.084,
+  "crop": [
+   0.1025,
+   0.015,
+   0.79,
+   0.9717
+  ]
  },
  "story.0": {
   "src": "media/img/sci.health.sleep.L5/story.0.webp",

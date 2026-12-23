@@ -211,6 +211,28 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 1.0,
+  "crop": [
+   0.145,
+   0.0433,
+   0.71,
+   0.9467
+  ]
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.279,
+  "crop": [
+   0.0575,
+   0.02,
+   0.895,
+   0.9333
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.habitats.where-life-lives.L4/setup.e1.0.webp",
   "drawn": true,

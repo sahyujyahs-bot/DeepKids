@@ -688,6 +688,17 @@
    0.8686
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.gravity.weight-and-mass.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.109,
+  "crop": [
+   0.1362,
+   0.015,
+   0.7775,
+   0.935
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.gravity.weight-and-mass.L3/spot.3.webp",
   "drawn": true,
@@ -698,6 +709,11 @@
    0.7875,
    0.7483
   ]
+ },
+ "spot.6": {
+  "src": "media/img/sci.gravity.weight-and-mass.L3/spot.6.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.7": {
   "src": "media/img/sci.gravity.weight-and-mass.L3/spot.7.webp",

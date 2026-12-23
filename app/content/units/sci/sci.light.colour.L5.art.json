@@ -247,6 +247,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.light.colour.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.132,
+  "crop": [
+   0.02,
+   0.0833,
+   0.7525,
+   0.8867
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.light.colour.L5/setup.e1.0.webp",
   "drawn": true,

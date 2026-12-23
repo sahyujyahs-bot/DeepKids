@@ -276,6 +276,33 @@
    0.913
   ]
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.evolution.inheritance.L4/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.095,
+   0.02,
+   0.81,
+   0.9083
+  ]
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.evolution.inheritance.L4/setup.a3.1.webp",
+  "drawn": true,
+  "ar": 1.496,
+  "crop": [
+   0.0575,
+   0.0217,
+   0.8862,
+   0.79
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.evolution.inheritance.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.evolution.inheritance.L4/setup.e1.0.webp",
   "drawn": true,

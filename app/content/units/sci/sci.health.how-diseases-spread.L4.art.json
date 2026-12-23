@@ -285,6 +285,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.health.how-diseases-spread.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.243,
+  "crop": [
+   0.0825,
+   0.0933,
+   0.845,
+   0.9067
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.health.how-diseases-spread.L4/spot.3.webp",
   "drawn": true,

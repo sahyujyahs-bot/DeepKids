@@ -298,6 +298,11 @@
    0.9872
   ]
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.magnets.electromagnets.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a4.0": {
   "src": "media/img/sci.magnets.electromagnets.L4/setup.a4.0.webp",
   "drawn": true,
@@ -378,6 +383,27 @@
    0.8362,
    0.8883
   ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.magnets.electromagnets.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.magnets.electromagnets.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.086,
+  "crop": [
+   0.1438,
+   0.0133,
+   0.7862,
+   0.965
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.magnets.electromagnets.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.magnets.electromagnets.L4/story.0.webp",

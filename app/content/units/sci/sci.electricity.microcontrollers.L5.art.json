@@ -158,6 +158,16 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.2": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.electricity.microcontrollers.L5/setup.e1.0.webp",
   "drawn": true,
@@ -188,6 +198,22 @@
    0.0333,
    0.885,
    0.7567
+  ]
+ },
+ "setup.g1.0": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/setup.g1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.electricity.microcontrollers.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.4,
+  "crop": [
+   0.02,
+   0.02,
+   0.9538,
+   0.9083
   ]
  },
  "story.0": {

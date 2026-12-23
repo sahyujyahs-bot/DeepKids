@@ -263,6 +263,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.ch1.1": {
+  "src": "media/img/sci.states.dissolving.L5/setup.ch1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.ch1.2": {
   "src": "media/img/sci.states.dissolving.L5/setup.ch1.2.webp",
   "drawn": true,

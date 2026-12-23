@@ -225,6 +225,11 @@
   "drawn": true,
   "ar": 1.501
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.environment.pollution.L3/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a2.0": {
   "src": "media/img/sci.environment.pollution.L3/setup.a2.0.webp",
   "drawn": true,
@@ -427,6 +432,17 @@
    0.305,
    1.0,
    0.695
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.environment.pollution.L3/spot.1.webp",
+  "drawn": true,
+  "ar": 0.957,
+  "crop": [
+   0.1562,
+   0.0217,
+   0.6988,
+   0.9733
   ]
  },
  "spot.4": {

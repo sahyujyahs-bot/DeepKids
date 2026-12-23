@@ -311,6 +311,33 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.microorganisms.viruses.L4/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.0": {
+  "src": "media/img/sci.microorganisms.viruses.L4/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.766,
+  "crop": [
+   0.02,
+   0.015,
+   0.96,
+   0.725
+  ]
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.microorganisms.viruses.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.426,
+  "crop": [
+   0.0325,
+   0.015,
+   0.9325,
+   0.8717
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.microorganisms.viruses.L4/setup.e1.0.webp",
   "drawn": true,

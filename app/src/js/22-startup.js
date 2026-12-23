@@ -9,6 +9,7 @@ addEventListener("pagehide", () => {
   }
 });
 window.addEventListener("dk-needs-credits", needsCredits);
+window.addEventListener("online", backOnline);
 document.addEventListener("error", unitPicFallback, true);
 ["pointerdown", "keydown", "scroll"].forEach((ev) =>
   document.addEventListener(ev, () => (lastTouch = Date.now()), { capture: true, passive: true }),

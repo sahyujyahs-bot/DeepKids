@@ -421,6 +421,11 @@
    0.815
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.sound.sources-of-sound.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.2": {
   "src": "media/img/sci.sound.sources-of-sound.L4/spot.2.webp",
   "drawn": true,

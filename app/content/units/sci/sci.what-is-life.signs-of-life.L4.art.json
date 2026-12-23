@@ -460,6 +460,28 @@
    0.8975
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.085,
+  "crop": [
+   0.1075,
+   0.0133,
+   0.785,
+   0.965
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/spot.1.webp",
+  "drawn": true,
+  "ar": 1.072,
+  "crop": [
+   0.1188,
+   0.0133,
+   0.7625,
+   0.9483
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/spot.3.webp",
   "credit": "Barbara Terhal, CC0, via iNaturalist",
@@ -475,6 +497,11 @@
    1.0,
    0.8567
   ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.what-is-life.signs-of-life.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.6": {
   "src": "media/img/sci.what-is-life.signs-of-life.L4/spot.6.webp",

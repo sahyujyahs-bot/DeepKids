@@ -311,6 +311,17 @@
    0.905
   ]
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.mind.thinking-and-memory.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.309,
+  "crop": [
+   0.0575,
+   0.0217,
+   0.885,
+   0.9017
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.mind.thinking-and-memory.L5/spot.5.webp",
   "credit": "Paulmathi Vinod, CC BY, via iNaturalist",

@@ -304,6 +304,17 @@
    0.9017
   ]
  },
+ "setup.a3.2": {
+  "src": "media/img/sci.space-time.dimensions.L4/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.341,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.9,
+   0.895
+  ]
+ },
  "setup.ch1.0": {
   "src": "media/img/sci.space-time.dimensions.L4/setup.ch1.0.webp",
   "drawn": true,

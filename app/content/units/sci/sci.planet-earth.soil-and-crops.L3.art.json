@@ -490,6 +490,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.2": {
+  "src": "media/img/sci.planet-earth.soil-and-crops.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.planet-earth.soil-and-crops.L3/spot.3.webp",
   "drawn": true,

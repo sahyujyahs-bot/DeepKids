@@ -404,6 +404,32 @@
    0.8412
   ]
  },
+ "spot.4": {
+  "src": "media/img/sci.electricity.simple-circuits.L4/spot.4.webp",
+  "drawn": true,
+  "ar": 1.228,
+  "crop": [
+   0.0825,
+   0.02,
+   0.8475,
+   0.92
+  ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.electricity.simple-circuits.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.6": {
+  "src": "media/img/sci.electricity.simple-circuits.L4/spot.6.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.7": {
+  "src": "media/img/sci.electricity.simple-circuits.L4/spot.7.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "story.0": {
   "src": "media/img/sci.electricity.simple-circuits.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

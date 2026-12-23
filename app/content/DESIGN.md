@@ -51,6 +51,8 @@ One system for the whole app, enforced by `app/build/check_type_scale.py` (part 
 
 Bold inside a sentence is `b`/`strong` (700, same size). A collapsible section's heading is a Subheading, like any other card title. A new screen picks a role for each piece of text; if none fits, change this table and `:root` first, then the app.
 
+A rule that only sets a size (`font-size: var(--fs-small)`) is allowed and keeps the role around it: it is a modifier, not a second role. Tested at 19 screen sizes from 320 px phones to 2560 px monitors (December 2026 review): no text overflowed or was cut, so those rules were left as they are rather than all being turned into roles. `app/tests/sizes.js` keeps checking 15 sizes.
+
 ### Space, corners, shadow
 - Space: 4, 8, 12, 16, 20, 30. Inside a card 18; between cards 12; between sections 30 (`.sec`); page gutter 16.
 - Corners: cards `--r-card` 20px; buttons and toasts `--r-btn` 14px; fields `--r` 8px; chips, pills and round buttons fully round.

@@ -229,6 +229,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a4.1": {
+  "src": "media/img/sci.states.evaporation-and-condensation.L3/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.128,
+  "crop": [
+   0.17,
+   0.0183,
+   0.75,
+   0.8867
+  ]
+ },
  "setup.a5.0": {
   "src": "media/img/sci.states.evaporation-and-condensation.L3/setup.a5.0.webp",
   "drawn": true,
@@ -357,6 +368,17 @@
    0.065,
    0.8988,
    0.7962
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.states.evaporation-and-condensation.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.054,
+  "crop": [
+   0.12,
+   0.015,
+   0.76,
+   0.9617
   ]
  },
  "spot.1": {

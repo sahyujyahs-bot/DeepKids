@@ -417,6 +417,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.g1.1": {
+  "src": "media/img/sci.states.liquids-up-close.L3/setup.g1.1.webp",
+  "drawn": true,
+  "ar": 1.268,
+  "crop": [
+   0.0688,
+   0.0183,
+   0.8625,
+   0.9067
+  ]
+ },
  "setup.g2.0": {
   "src": "media/img/sci.states.liquids-up-close.L3/setup.g2.0.webp",
   "drawn": true,

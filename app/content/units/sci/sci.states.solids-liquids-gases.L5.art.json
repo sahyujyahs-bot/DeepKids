@@ -452,6 +452,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.g2.2": {
+  "src": "media/img/sci.states.solids-liquids-gases.L5/setup.g2.2.webp",
+  "drawn": true,
+  "ar": 0.892,
+  "crop": [
+   0.18,
+   0.0133,
+   0.64,
+   0.9567
+  ]
+ },
  "setup.p1.0": {
   "src": "media/img/sci.states.solids-liquids-gases.L5/setup.p1.0.webp",
   "drawn": true,
@@ -477,6 +488,28 @@
    0.0233,
    0.9375,
    0.935
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.states.solids-liquids-gases.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.061,
+  "crop": [
+   0.1688,
+   0.015,
+   0.7837,
+   0.985
+  ]
+ },
+ "spot.4": {
+  "src": "media/img/sci.states.solids-liquids-gases.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.189,
+  "crop": [
+   0.0275,
+   0.0133,
+   0.8738,
+   0.98
   ]
  },
  "story.0": {

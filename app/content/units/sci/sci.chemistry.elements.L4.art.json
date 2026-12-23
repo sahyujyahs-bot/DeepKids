@@ -490,6 +490,11 @@
    0.9784
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.chemistry.elements.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.chemistry.elements.L4/spot.1.webp",
   "drawn": true,

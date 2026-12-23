@@ -418,10 +418,26 @@
    0.67
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.sky.the-sun.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.2": {
   "src": "media/img/sci.sky.the-sun.L4/spot.2.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.sky.the-sun.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.038,
+  "crop": [
+   0.12,
+   0.0183,
+   0.76,
+   0.9767
+  ]
  },
  "spot.4": {
   "src": "media/img/sci.sky.the-sun.L4/spot.4.webp",

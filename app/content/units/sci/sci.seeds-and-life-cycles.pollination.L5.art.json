@@ -325,6 +325,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.044,
+  "crop": [
+   0.265,
+   0.135,
+   0.6538,
+   0.835
+  ]
+ },
  "setup.a3.0": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L5/setup.a3.0.webp",
   "drawn": true,

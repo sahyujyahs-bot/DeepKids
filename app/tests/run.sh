@@ -40,6 +40,7 @@ node "$ROOT/app/tests/sideprep.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitlinks.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitopen.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/parts.js"  # the built website (web/public): run python3 web/build_web.py first
+node "$ROOT/app/tests/offline.js"  # the built website too
 node "$ROOT/app/tests/sims.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/reminders.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/web.js" http://127.0.0.1:8777/app.html

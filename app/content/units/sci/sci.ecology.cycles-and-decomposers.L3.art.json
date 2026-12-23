@@ -438,6 +438,17 @@
   "drawn": true,
   "ar": 1.331
  },
+ "setup.p1.1": {
+  "src": "media/img/sci.ecology.cycles-and-decomposers.L3/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.007,
+  "crop": [
+   0.2312,
+   0.02,
+   0.7088,
+   0.9383
+  ]
+ },
  "setup.p1.2": {
   "src": "media/img/sci.ecology.cycles-and-decomposers.L3/setup.p1.2.webp",
   "drawn": true,

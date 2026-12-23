@@ -297,6 +297,17 @@
    1.0
   ]
  },
+ "setup.a1.0": {
+  "src": "media/img/sci.air.air-around-us.L5/setup.a1.0.webp",
+  "drawn": true,
+  "ar": 0.937,
+  "crop": [
+   0.1188,
+   0.015,
+   0.6888,
+   0.98
+  ]
+ },
  "setup.a1.1": {
   "src": "media/img/sci.air.air-around-us.L5/setup.a1.1.webp",
   "drawn": true,
@@ -329,6 +340,27 @@
    0.9362,
    0.9133
   ]
+ },
+ "setup.a3.0": {
+  "src": "media/img/sci.air.air-around-us.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a4.0": {
+  "src": "media/img/sci.air.air-around-us.L5/setup.a4.0.webp",
+  "drawn": true,
+  "ar": 0.707,
+  "crop": [
+   0.2388,
+   0.015,
+   0.5225,
+   0.985
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.air.air-around-us.L5/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.air.air-around-us.L5/setup.e1.0.webp",
@@ -417,6 +449,11 @@
    0.9625,
    0.8433
   ]
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.air.air-around-us.L5/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.2": {
   "src": "media/img/sci.air.air-around-us.L5/setup.p1.2.webp",

@@ -234,6 +234,11 @@
   "drawn": true,
   "ar": 1.501
  },
+ "spot.1": {
+  "src": "media/img/sci.habitats.local-environments.L1/spot.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.2": {
   "src": "media/img/sci.habitats.local-environments.L1/spot.2.webp",
   "drawn": true,

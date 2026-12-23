@@ -251,6 +251,33 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a3.2": {
+  "src": "media/img/sci.habitats.habitats.L4/setup.a3.2.webp",
+  "drawn": true,
+  "ar": 1.377,
+  "crop": [
+   0.0575,
+   0.125,
+   0.8988,
+   0.87
+  ]
+ },
+ "setup.ch1.0": {
+  "src": "media/img/sci.habitats.habitats.L4/setup.ch1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.ch1.2": {
+  "src": "media/img/sci.habitats.habitats.L4/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.106,
+  "crop": [
+   0.095,
+   0.0183,
+   0.81,
+   0.9767
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.habitats.habitats.L4/setup.e1.0.webp",
   "drawn": true,
@@ -320,6 +347,38 @@
   "src": "media/img/sci.habitats.habitats.L4/setup.e2.3.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "setup.p1.0": {
+  "src": "media/img/sci.habitats.habitats.L4/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.habitats.habitats.L4/setup.p1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.habitats.habitats.L4/setup.p1.3.webp",
+  "drawn": true,
+  "ar": 1.267,
+  "crop": [
+   0.0525,
+   0.02,
+   0.8412,
+   0.885
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.habitats.habitats.L4/spot.3.webp",
+  "drawn": true,
+  "ar": 1.685,
+  "crop": [
+   0.0188,
+   0.16,
+   0.9625,
+   0.7617
+  ]
  },
  "story.0": {
   "src": "media/img/sci.habitats.habitats.L4/story.0.webp",

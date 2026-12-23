@@ -315,6 +315,11 @@
    0.825
   ]
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.chemistry.reaction-energy.L4/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a3.2": {
   "src": "media/img/sci.chemistry.reaction-energy.L4/setup.a3.2.webp",
   "drawn": true,
@@ -404,6 +409,17 @@
    0.035,
    0.8662,
    0.5367
+  ]
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.chemistry.reaction-energy.L4/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.206,
+  "crop": [
+   0.0812,
+   0.0217,
+   0.8488,
+   0.9383
   ]
  },
  "setup.p1.1": {

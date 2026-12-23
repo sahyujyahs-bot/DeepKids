@@ -2216,7 +2216,7 @@ dialog.mini::backdrop {
 .wrow {
   display: block;
   text-align: left;
-  padding: 4px 0 4px 10px;
+  padding: 10px 0 10px 10px;
   border-left: 3px solid var(--c, var(--line));
   font-size: var(--fs-body);
 }
@@ -4960,6 +4960,11 @@ input.fxin {
 @media (max-height: 480px) and (max-width: 899px) {
   .fxfab .iam {
     width: 52px;
+  }
+}
+@media (max-width: 360px) {
+  .fxfab .iam {
+    width: 56px;
   }
 }
 /* tucked away: a small round badge; the little − on him puts him there, the badge brings him back, and it moves like him */
@@ -9275,6 +9280,7 @@ select.inp {
   justify-content: space-between;
   gap: 8px;
   width: 100%;
+  min-height: var(--tap);
   padding: 4px 0;
   text-align: left;
   font: var(--t-label);

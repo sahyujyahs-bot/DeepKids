@@ -235,6 +235,17 @@
    0.93
   ]
  },
+ "setup.ch1.2": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L4/setup.ch1.2.webp",
+  "drawn": true,
+  "ar": 1.022,
+  "crop": [
+   0.145,
+   0.0133,
+   0.71,
+   0.9267
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.what-is-real.perception-and-reality.L4/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -298,6 +309,11 @@
    0.98
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.1": {
   "src": "media/img/sci.what-is-real.perception-and-reality.L4/spot.1.webp",
   "drawn": true,
@@ -305,6 +321,11 @@
  },
  "spot.2": {
   "src": "media/img/sci.what-is-real.perception-and-reality.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.3": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L4/spot.3.webp",
   "drawn": true,
   "ar": 1.333
  },

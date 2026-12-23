@@ -302,6 +302,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.water.water-cycle.L3/setup.a2.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a3.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.a3.0.webp",
   "drawn": true,
@@ -392,6 +397,11 @@
   "src": "media/img/sci.water.water-cycle.L3/setup.c2.1.webp",
   "drawn": true,
   "ar": 1.401
+ },
+ "setup.c2.2": {
+  "src": "media/img/sci.water.water-cycle.L3/setup.c2.2.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e1.0": {
   "src": "media/img/sci.water.water-cycle.L3/setup.e1.0.webp",

@@ -392,6 +392,17 @@
    0.9912
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.body.organs-inside.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 0.987,
+  "crop": [
+   0.1588,
+   0.0783,
+   0.6825,
+   0.9217
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.body.organs-inside.L5/spot.3.webp",
   "credit": "MIKI Yoshihito, CC BY 2.0, via Flickr",

@@ -270,6 +270,28 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a2.0": {
+  "src": "media/img/sci.states.phase-maps.L5/setup.a2.0.webp",
+  "drawn": true,
+  "ar": 1.004,
+  "crop": [
+   0.17,
+   0.0133,
+   0.66,
+   0.8767
+  ]
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.states.phase-maps.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.309,
+  "crop": [
+   0.1075,
+   0.02,
+   0.8375,
+   0.8533
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.states.phase-maps.L5/setup.e1.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
@@ -330,10 +352,59 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.p1.0": {
+  "src": "media/img/sci.states.phase-maps.L5/setup.p1.0.webp",
+  "drawn": true,
+  "ar": 1.264,
+  "crop": [
+   0.12,
+   0.16,
+   0.76,
+   0.8017
+  ]
+ },
+ "spot.0": {
+  "src": "media/img/sci.states.phase-maps.L5/spot.0.webp",
+  "drawn": true,
+  "ar": 1.455,
+  "crop": [
+   0.02,
+   0.0933,
+   0.96,
+   0.88
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.states.phase-maps.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.569,
+  "crop": [
+   0.0,
+   0.15,
+   1.0,
+   0.85
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.states.phase-maps.L5/spot.3.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.states.phase-maps.L5/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.states.phase-maps.L5/spot.5.webp",
+  "drawn": true,
+  "ar": 0.566,
+  "crop": [
+   0.2938,
+   0.015,
+   0.4125,
+   0.9717
+  ]
  },
  "story.0": {
   "src": "media/img/sci.states.phase-maps.L5/story.0.webp",

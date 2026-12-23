@@ -256,6 +256,11 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a3.0": {
+  "src": "media/img/sci.the-very-small.molecules.L5/setup.a3.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.e1.0": {
   "src": "media/img/sci.the-very-small.molecules.L5/setup.e1.0.webp",
   "drawn": true,
@@ -298,6 +303,17 @@
    0.0038,
    0.85,
    0.9456
+  ]
+ },
+ "setup.p1.2": {
+  "src": "media/img/sci.the-very-small.molecules.L5/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.15,
+  "crop": [
+   0.1075,
+   0.0133,
+   0.785,
+   0.91
   ]
  },
  "spot.1": {

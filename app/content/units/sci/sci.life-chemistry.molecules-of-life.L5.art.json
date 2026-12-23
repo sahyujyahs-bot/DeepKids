@@ -337,6 +337,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a1.2.webp",
+  "drawn": true,
+  "ar": 1.58,
+  "crop": [
+   0.02,
+   0.0133,
+   0.96,
+   0.81
+  ]
+ },
  "setup.a1.3": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.a1.3.webp",
   "drawn": true,
@@ -474,6 +485,11 @@
  },
  "setup.g1.1": {
   "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.g1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.p1.1": {
+  "src": "media/img/sci.life-chemistry.molecules-of-life.L5/setup.p1.1.webp",
   "drawn": true,
   "ar": 1.333
  },

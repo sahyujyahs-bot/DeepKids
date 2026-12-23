@@ -260,6 +260,17 @@
    0.8238
   ]
  },
+ "setup.a4.1": {
+  "src": "media/img/sci.states.particles.L3/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.226,
+  "crop": [
+   0.1062,
+   0.0183,
+   0.7875,
+   0.8567
+  ]
+ },
  "setup.c1.0": {
   "src": "media/img/sci.states.particles.L3/setup.c1.0.webp",
   "drawn": true,
@@ -404,8 +415,34 @@
    0.7683
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.states.particles.L3/spot.0.webp",
+  "drawn": true,
+  "ar": 1.649,
+  "crop": [
+   0.0,
+   0.1917,
+   1.0,
+   0.8083
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.states.particles.L3/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.states.particles.L3/spot.3.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.5": {
+  "src": "media/img/sci.states.particles.L3/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.6": {
+  "src": "media/img/sci.states.particles.L3/spot.6.webp",
   "drawn": true,
   "ar": 1.333
  },

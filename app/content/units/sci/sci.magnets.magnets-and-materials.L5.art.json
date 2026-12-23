@@ -522,6 +522,17 @@
    0.925
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L5/spot.2.webp",
+  "drawn": true,
+  "ar": 1.674,
+  "crop": [
+   0.0,
+   0.2033,
+   1.0,
+   0.7967
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.magnets.magnets-and-materials.L5/spot.5.webp",
   "drawn": true,
@@ -531,6 +542,28 @@
    0.02,
    0.8488,
    0.8683
+  ]
+ },
+ "spot.6": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L5/spot.6.webp",
+  "drawn": true,
+  "ar": 1.422,
+  "crop": [
+   0.0575,
+   0.1533,
+   0.885,
+   0.83
+  ]
+ },
+ "spot.7": {
+  "src": "media/img/sci.magnets.magnets-and-materials.L5/spot.7.webp",
+  "drawn": true,
+  "ar": 1.256,
+  "crop": [
+   0.0825,
+   0.0183,
+   0.8838,
+   0.9383
   ]
  },
  "story.0": {

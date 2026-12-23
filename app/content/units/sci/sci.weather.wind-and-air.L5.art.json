@@ -191,6 +191,38 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "setup.a1.1": {
+  "src": "media/img/sci.weather.wind-and-air.L5/setup.a1.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a2.1": {
+  "src": "media/img/sci.weather.wind-and-air.L5/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.174,
+  "crop": [
+   0.12,
+   0.0767,
+   0.76,
+   0.8633
+  ]
+ },
+ "setup.a4.1": {
+  "src": "media/img/sci.weather.wind-and-air.L5/setup.a4.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "setup.a4.2": {
+  "src": "media/img/sci.weather.wind-and-air.L5/setup.a4.2.webp",
+  "drawn": true,
+  "ar": 1.284,
+  "crop": [
+   0.07,
+   0.0133,
+   0.86,
+   0.8933
+  ]
+ },
  "setup.e1.0": {
   "src": "media/img/sci.weather.wind-and-air.L5/setup.e1.0.webp",
   "drawn": true,
@@ -266,6 +298,17 @@
    0.2817,
    0.335,
    0.7183
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.weather.wind-and-air.L5/spot.3.webp",
+  "drawn": true,
+  "ar": 1.616,
+  "crop": [
+   0.0,
+   0.01,
+   1.0,
+   0.825
   ]
  },
  "spot.4": {

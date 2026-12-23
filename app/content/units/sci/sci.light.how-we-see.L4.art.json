@@ -445,6 +445,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.light.how-we-see.L4/spot.0.webp",
+  "drawn": true,
+  "ar": 1.347,
+  "crop": [
+   0.0562,
+   0.0133,
+   0.8875,
+   0.8783
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.light.how-we-see.L4/spot.1.webp",
   "drawn": true,

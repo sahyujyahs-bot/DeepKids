@@ -256,6 +256,17 @@
    0.8033
   ]
  },
+ "setup.g1.2": {
+  "src": "media/img/sci.habitats.water-habitats.L5/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 1.455,
+  "crop": [
+   0.0538,
+   0.16,
+   0.8512,
+   0.78
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.habitats.water-habitats.L5/spot.2.webp",
   "drawn": true,

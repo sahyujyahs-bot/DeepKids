@@ -1,16 +1,24 @@
-/* Every main screen at each kind of screen (small phone, phone, phone on its side, tablet, laptop, large desktop): nothing runs
+/* Every main screen at each kind of screen (small phone, phone, phone on its side, tablet, laptop, large desktop, wide monitor): nothing runs
    off the side, no button's words are cut, and the menu sits flush with all five tabs in view.
      node app/tests/sizes.js http://127.0.0.1:8765/app.html */
 const { chromium } = require("playwright");
 const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
 const SIZES = [
-  [320, 640],
+  [320, 568],
   [360, 740],
+  [375, 667],
+  [412, 915],
+  [667, 375],
   [844, 390],
   [932, 430],
+  [600, 960],
   [768, 1024],
+  [820, 1180],
+  [1024, 768],
+  [1280, 720],
   [1440, 900],
   [1920, 1080],
+  [2560, 1440],
 ];
 const STATE = {
   setup: true,

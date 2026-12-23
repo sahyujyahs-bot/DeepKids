@@ -5,6 +5,7 @@
   "scripts": {
     "build": "python3 build/build_app.py",
     "lint": "python3 build/build_app.py && eslint build/app.lint.js && prettier --check src && python3 build/check_type_scale.py && python3 build/check_dead.py",
+    "names": "python3 build/build_app.py && eslint build/app.lint.js",
     "format": "prettier --write src",
     "test": "sh tests/run.sh"
   },

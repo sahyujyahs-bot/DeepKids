@@ -280,6 +280,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.1": {
+  "src": "media/img/sci.plants.plant-senses.L4/setup.a2.1.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "setup.a2.2": {
   "src": "media/img/sci.plants.plant-senses.L4/setup.a2.2.webp",
   "drawn": true,
@@ -373,6 +378,11 @@
    0.9233
   ]
  },
+ "setup.p1.2": {
+  "src": "media/img/sci.plants.plant-senses.L4/setup.p1.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.0": {
   "src": "media/img/sci.plants.plant-senses.L4/spot.0.webp",
   "drawn": true,
@@ -384,6 +394,11 @@
    0.8933
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.plants.plant-senses.L4/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.3": {
   "src": "media/img/sci.plants.plant-senses.L4/spot.3.webp",
   "drawn": true,
@@ -394,6 +409,11 @@
    0.7325,
    0.9833
   ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.plants.plant-senses.L4/spot.5.webp",
+  "drawn": true,
+  "ar": 1.333
  },
  "story.0": {
   "src": "media/img/sci.plants.plant-senses.L4/story.0.webp",

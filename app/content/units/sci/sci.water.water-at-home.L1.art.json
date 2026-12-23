@@ -434,6 +434,21 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.water.water-at-home.L1/spot.0.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.2": {
+  "src": "media/img/sci.water.water-at-home.L1/spot.2.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
+ "spot.4": {
+  "src": "media/img/sci.water.water-at-home.L1/spot.4.webp",
+  "drawn": true,
+  "ar": 1.333
+ },
  "spot.6": {
   "src": "media/img/sci.water.water-at-home.L1/spot.6.webp",
   "drawn": true,
