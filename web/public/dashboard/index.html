@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our numbers · DeepKids Gurukul</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fcfcf8">
+<link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="stylesheet" href="/media/fonts/fonts.css">
+<style>
+/* The founder's dashboard. The numbers come from one database function, founder_stats (web/supabase/dashboard.sql), which
+   answers only the people it names; this page holds no numbers and no secret. */
+:root { --bg: #fcfcf8; --surface: #fff; --sunk: #f1f2f6; --ink: #1f2440; --muted: #646985; --rule: #dce0ea; --margin: #d7372b; --bar: #2f6fb5; --wash: #e4edf7; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 "Mukta", system-ui, sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 20px 16px 60px; }
+h1 { font: 400 30px/1.15 "Rozha One", Georgia, serif; margin: 0; }
+h2 { font-size: 19px; line-height: 1.3; margin: 0; }
+p { margin: 0; }
+.sub { color: var(--muted); font-size: 14px; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; }
+.bar button { font: 600 15px/1 "Mukta", system-ui, sans-serif; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); cursor: pointer; white-space: nowrap; }
+.bar button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.bar label { display: flex; gap: 8px; align-items: center; min-height: 44px; padding: 0 6px; cursor: pointer; }
+.bar input { width: 20px; height: 20px; accent-color: var(--ink); }
+#out[aria-busy="true"] { opacity: 0.5; }
+.tiles { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+.tile, .card { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 14px 16px; min-width: 0; }
+.tile b { display: block; font-size: 28px; line-height: 1.2; }
+.grid { display: grid; gap: 12px; margin-top: 12px; grid-template-columns: minmax(0, 1fr); }
+.card { display: grid; gap: 8px; align-content: start; }
+@media (min-width: 860px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .wide { grid-column: 1 / -1; } }
+.cols { display: flex; align-items: flex-end; height: 130px; border-bottom: 1px solid var(--rule); }
+.cols button { flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: flex-end; justify-content: center; padding: 0 1px; border: 0; background: none; }
+.cols i { display: block; width: 100%; max-width: 24px; background: var(--bar); border-radius: 4px 4px 0 0; }
+.cols button:hover, .cols button:focus-visible { background: var(--wash); outline: none; }
+.ends { display: flex; justify-content: space-between; }
+.tip { min-height: 21px; font-size: 14px; }
+.steps, .rows { display: grid; gap: 10px; }
+.step { display: grid; gap: 2px 12px; grid-template-columns: minmax(0, 1fr) auto; }
+.track { grid-column: 1 / -1; height: 12px; background: var(--wash); border-radius: 0 4px 4px 0; }
+.track i { display: block; height: 100%; background: var(--bar); border-radius: 0 4px 4px 0; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: right; padding: 8px 0 8px 10px; border-top: 1px solid var(--rule); vertical-align: top; font-variant-numeric: tabular-nums; }
+th { border-top: 0; color: var(--muted); font-weight: 600; font-size: 13px; line-height: 1.3; vertical-align: bottom; }
+th:first-child, td:first-child { text-align: left; padding-left: 0; overflow-wrap: break-word; }
+.each td, .each th { white-space: nowrap; }
+.more { justify-self: start; font: 600 15px/1 "Mukta", system-ui, sans-serif; min-height: 44px; padding: 0; border: 0; background: none; color: var(--bar); text-decoration: underline; cursor: pointer; }
+.gate { max-width: 440px; margin: 12vh auto; display: grid; gap: 12px; }
+.gate a { justify-self: start; background: var(--margin); color: #fff; font-weight: 700; padding: 11px 22px; border-radius: 999px; text-decoration: none; }
+summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--muted); }
+</style>
+</head>
+<body>
+<main id="page"><p class="sub">Opening…</p></main>
+<script src="/config.js"></script>
+<script src="/vendor/supabase-2.118.0.js"></script>
+<script>
+(async () => {
+  const C = window.DK_CONFIG || {}, page = document.getElementById("page");
+  // names of units and the words families searched for come from outside this page, so every one goes through esc
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const num = (n) => Number(n || 0).toLocaleString("en-IN"), inr = (n) => "₹" + Number(n || 0).toLocaleString("en-IN", { maximumFractionDigits: n < 100 ? 2 : 0 });
+  const day = (d, o = { day: "numeric", month: "short" }) => (d ? new Date(d + "T00:00:00").toLocaleDateString("en-IN", o) : "never");
+  const fams = (n) => `${num(n)} famil${n === 1 ? "y" : "ies"}`, time = (m) => (m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`);
+  const gate = (title, text) => (page.innerHTML = `<div class="gate"><h1>${title}</h1><p>${text}</p><a href="/">Open DeepKids</a></div>`);
+  const sb = window.supabase.createClient(C.supabaseUrl, C.supabaseAnonKey, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false, flowType: "pkce" } });
+  const { data } = await sb.auth.getSession();
+  if (!data?.session) return gate("Please sign in first", "Open DeepKids, sign in with your own Google account, then come back to this page.");
+
+  const SCREENS = { today: "Today", week: "Plan", library: "Library", journey: "Progress", stream: "Streams", newunits: "New units" };
+  const screenName = (n) => SCREENS[n] || n.replace(/^Sheet: /, "Page: ");
+  const BOARD = { ncert: "NCERT", cam: "Cambridge", nios: "NIOS", combined: "Combined", mine: "Family's own book" }, SUBJ = { math: "Maths", eng: "English", hin: "Hindi", sci: "Science" };
+  // a board chapter is kept by its key ("ncert|math|3|4"): say it in words
+  const lessonName = (n) => { const [b, s, c, ch] = n.split("|"); return !BOARD[b] || !c ? n : b === "mine" ? BOARD.mine : `${BOARD[b]} ${SUBJ[s] || s}, Class ${c}, ${/^\d+$/.test(ch) ? "chapter " + ch : String(ch || "").replace(/-/g, " ")}`; };
+  const KIND = { tutor: "IAm teaching", voice: "IAm's voice", iam: "Ask me", other: "Photos, plans and writing", refused: "Not answered" }, PLAN = { member: "Member", week: "Free week", ended: "Free week over", "": "Not started" };
+  let days = 30, mine = false, S = null;
+  const open = {};
+  // a table that shows its first rows, and the rest on a tap
+  const table = (id, head, rows, none, cls = "") => (rows.length
+    ? `<div class="scroll"><table class="${cls}"><thead><tr>${head.map((h) => `<th scope="col">${h}</th>`).join("")}</tr></thead><tbody>${(open[id] ? rows : rows.slice(0, 8)).map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${rows.length > 8 && !open[id] ? `<button class="more" data-more="${id}">Show all ${rows.length}</button>` : ""}`
+    : `<p class="sub">${none}</p>`);
+  const card = (title, sub, body, cls = "") => `<section class="card ${cls}"><h2>${title}</h2>${sub ? `<p class="sub">${sub}</p>` : ""}${body}</section>`;
+  const tile = (n, what) => `<div class="tile"><b>${n}</b><span class="sub">${what}</span></div>`;
+  const dayLine = (d) => `<b>${fams(d.active)}</b> on ${day(d.day)}${d.joined ? `, ${num(d.joined)} joined` : ""}${d.mins ? `, ${time(d.mins)} in the app` : ""}`;
+  const steps = (L) => { const top = L[0][1] || 1; return `<div class="steps">${L.map(([t, n]) => `<div class="step"><span>${t}</span><b>${num(n)}</b><div class="track"><i style="width:${(n / top) * 100}%"></i></div></div>`).join("")}</div>`; };
+  function draw() {
+    const top = Math.max(1, ...S.days.map((d) => d.active)), T = S.steps;
+    page.innerHTML = `<h1>Our numbers</h1><p class="sub">${day(S.from)} to ${day(S.to, { day: "numeric", month: "short", year: "numeric" })}. Families are numbered in the order they joined; no names are shown.</p>
+    <div class="bar">${[7, 30, 90, 365].map((n) => `<button data-days="${n}" aria-pressed="${n === days}">${n === 365 ? "A year" : n + " days"}</button>`).join("")}<label><input type="checkbox" id="mine" ${mine ? "checked" : ""}> Count my own account</label></div>
+    <div id="out"><div class="tiles">${tile(num(S.active), "families used the app")}${tile(num(S.back), "came on 2 days or more")}${tile(num(S.joined), `joined, of ${num(S.families)} ever`)}${tile(num(S.members), "members now")}${tile(inr(S.paid_inr), "received")}${tile(inr(S.ai_inr), "spent on AI")}</div>
+    <div class="grid">
+    ${card("Families each day", `The tallest day had ${fams(top)}. Point at a day, or tap it, to read it.`, `<div class="cols">${S.days.map((d, i) => `<button data-day="${i}" aria-label="${esc(dayLine(d).replace(/<\/?b>/g, ""))}"><i style="height:${(d.active / top) * 100}%"></i></button>`).join("")}</div><div class="ends sub"><span>${day(S.from)}</span><span>${day(S.to)}</span></div><p class="tip" id="tip">${dayLine(S.days[S.days.length - 1])}</p><details><summary>As a table</summary>${table("days", ["Day", "Families", "Joined", "Minutes"], [...S.days].reverse().filter((d) => d.active || d.joined).map((d) => [day(d.day), num(d.active), num(d.joined), num(d.mins)]), "No one used the app in these days.")}</details>`, "wide")}
+    ${card("Where new families stop", `The ${fams(T.joined)} who joined in these days, and how far they got.`, steps([["Signed in", T.joined], ["Finished set-up", T.setup], ["Opened a lesson", T.lesson], ["Came back another day", T.back], ["Became a member", T.member]]))}
+    ${card("Free week to paid", "Now, among all families.", table("money", ["", "Families"], [["In the free week", num(S.in_trial)], ["Free week over, not paid", num(S.lapsed)], ["Members", num(S.members)], ["Saw the pay page in these days", num(S.paywall)], ["Started to pay in these days", num(S.pay_start)]], "") + `<p class="sub">Trying it without signing in: ${num(S.guests.start)} started, ${num(S.guests.setup)} finished set-up.</p>`)}
+    ${card("Lessons families open", "How many families opened each, how many times, and how many families finished it.", table("lessons", ["Lesson", "Families", "Opened", "Finished"], S.lessons.map((l) => [esc(lessonName(l.name)), num(l.families), num(l.opens), num(l.finished)]), "No lessons were opened in these days."))}
+    ${card("Searches that found nothing", "What to write next. Lessons a family asked for come first.", table("searches", ["Searched for", "Families", "Times", "Asked for"], S.searches.map((s) => [esc(s.topic), num(s.families), num(s.times), s.asked ? "Yes" : ""]), "Every search found something."))}
+    ${card("What AI cost us", "Worked out from each answer's length, at ₹90 to a dollar.", table("ai", ["Used for", "Times", "Cost"], S.ai_kinds.map((a) => [KIND[a.kind] || esc(a.kind), num(a.calls), inr(a.inr)]), "AI was not used in these days."))}
+    ${card("Pages families open", "", table("screens", ["Page", "Families", "Times"], S.screens.map((s) => [esc(screenName(s.name)), num(s.families), num(s.opens)]), "No pages were opened in these days."))}
+    ${card("Each family", "The one seen last comes first.", table("each", ["Family", "Joined", "Last seen", "Days", "Time in app", "Lessons opened", "Finished", "Plan", "AI cost"], S.each.map((f) => [num(f.no), day(f.joined), day(f.last), num(f.days), time(f.mins), num(f.opened), num(f.finished), f.setup ? PLAN[f.plan] : "Set-up not finished", inr(f.ai_inr)]), "No families yet.", "each"), "wide")}
+    </div><p class="sub" style="margin-top:14px">Pages opened are kept since ${day(S.visits_since)}; finished lessons, the pay page and people trying it without signing in since ${S.events_since ? day(S.events_since) : "this page went live"}. Days with a lesson in the family's diary count from before that too.</p></div>`;
+  }
+  async function load() {
+    document.getElementById("out")?.setAttribute("aria-busy", "true");
+    const r = await sb.rpc("founder_stats", { p_days: days, p_mine: mine });
+    if (r.error) return r.error.code === "42501" ? gate("This page is private", "Only DeepKids' founder can open it. If that is you, sign in with the account you use to edit the app.") : gate("Couldn't get the numbers", "Check your connection and open this page again.");
+    S = r.data;
+    draw();
+  }
+  page.addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (b?.dataset.days) { days = +b.dataset.days; load(); }
+    else if (b?.dataset.more) { open[b.dataset.more] = 1; draw(); }
+  });
+  page.addEventListener("change", (e) => { if (e.target.id === "mine") { mine = e.target.checked; load(); } });
+  for (const ev of ["pointerover", "focusin", "click"]) page.addEventListener(ev, (e) => { const b = e.target.closest?.("[data-day]"); if (b) document.getElementById("tip").innerHTML = dayLine(S.days[+b.dataset.day]); });
+  load();
+})();
+</script>
+</body>
+</html>
