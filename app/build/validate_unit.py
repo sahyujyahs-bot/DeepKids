@@ -134,6 +134,21 @@ def parent_test(u):
 NUMW = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "eight": 8, "ten": 10, "twelve": 12}
 LEAK = re.compile(r"title checked automatically|video id|recalled, not opened|still being written|used in [gaepc]\d|can replace the first|deepkids list|the founder|founder's|app/content|\.json\b", re.I)
 STOCKL = re.compile(r"the story also quietly asks|one source,? showing up in many forms", re.I)
+def big_question(u):
+    """What a script can see of the big question and its answer (REVIEW_BRIEF.md test I). The answer is shown to the child as the truth,
+    so it may use nothing the unit does not teach."""
+    I, W = u["intro"], []
+    if not I.get("again"): return W
+    ans = I.get("answer", "")
+    n = len(re.findall(r"[.!?](?:\s|$)", ans))
+    if not 3 <= n <= 6 or len(ans.split()) > 85: W.append(f"intro.answer is {n} sentences and {len(ans.split())} words (3 to 6 sentences, 85 words at most)")
+    if not I["again"].strip().endswith("?"): W.append("intro.again must be a question")
+    if re.search(r"\b(?:wrong|mistake|incorrect|silly)\b", ans, re.I): W.append("intro.answer must not judge the child: no 'wrong' or 'mistake'")
+    rest = json.dumps([u.get(k) for k in ("explanations", "terms", "agreed", "challenging", "how_we_found_out", "experiments")], ensure_ascii=False).lower()
+    new = sorted({w for w in re.findall(r"[a-z]{6,}", ans.lower()) if w[:max(5, len(w) - 3)] not in rest and w not in ("neither", "partly", "mostly", "instead", "though")})
+    if new: W.append("intro.answer uses words no core idea, flashcard or experiment does: " + ", ".join(new) + ". Teach the point in a card, or answer with what the cards teach")
+    return W
+
 def playtest(u):
     """The rules in PLAYTEST.md that a script can see. Each is a to-do for the checker, not a hard stop."""
     out = []
@@ -450,6 +465,7 @@ def check(path):
     if its: W.append(f"a living being may be called 'it' in {len(its)} places; use she, he or they (WRITING.md rule 26): " + " | ".join(its[:4]))
     # PLAYTEST.md: what a family prints, plays and reads
     W.extend(playtest(u))
+    W.extend(big_question(u))
     dt = (u.get("roots") or {}).get("deep_truth", {}).get("truth", "")
     sens = [x for x in re.split(r"(?<=[.!?])\s+", dt) if x]
     if len(sens) > 5 or any(len(x.split()) > 24 for x in sens): W.append("roots.deep_truth is long: fine if every sentence is clear and easy to follow; split a sentence rather than cut meaning (PHILOSOPHY.md, 'Simple and direct')")

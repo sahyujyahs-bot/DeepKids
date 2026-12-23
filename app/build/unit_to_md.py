@@ -17,6 +17,7 @@ def item(i, it):
     if it["t"] == "forces": a = ", ".join(f"{f['name']} {f['dir']}" for f in it["a"])
     w(f"{i}. ({it['t']}) {it['p']}" + (f"  \n   Options: {' / '.join(opts)}" if opts else "") + f"  \n   **Answer:** {a}. *Why:* {it['why']}")
 w(f"# {u['title']}\n`{u['id']}`\n\n**Summary.** {u['summary']['text']}\n\n**Intro.** *{u['intro']['hook']}* {u['intro']['text']}\n")
+if u['intro'].get('again'): w(f"**The big question, asked again at the end.** {u['intro']['again']}\n\n**What we found out (shown to the child as the true answer).** {u['intro'].get('answer')}\n")
 w("## Learning outcomes"); [w(f"{i}. {x}") for i, x in enumerate(u["outcomes"])]
 w("\n## Terms"); [w(f"- **{t['term']}**: {t['meaning']} *e.g.* {t['example']}") for t in u["terms"]]
 w("\n## Explanations")

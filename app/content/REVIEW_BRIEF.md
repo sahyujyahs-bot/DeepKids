@@ -18,7 +18,7 @@ You are also the child's curious older friend: you notice when something is bori
 
 1. Read the packet's section 1 (the script's findings), 2 (what the unit must cover) and 3 (the writer's notes).
 2. Read the whole unit, section 4, in order, as the parent. Do not skim. Mark every place you stumble.
-3. Apply the tests A to H below to every part.
+3. Apply the tests A to I below to every part.
 4. **Fix what you can directly in the unit file**: wording, headings, order, missing context lines, repeated points, unclear questions, weak jokes, vague perspective names, years without an era, long sentences. Keep every id, keep the meaning, keep the JSON valid, use the same JSON style (`json.dumps(u, ensure_ascii=False, indent=1)`), and write plainly. Never fix by deleting depth.
 5. Run `python3 app/build/validate_unit.py <file>` and fix every finding unless you can say why it is wrong. Then `python3 app/build/unit_to_md.py <json> <md>`.
 6. Do not ask for another review. Decide. Report what you fixed and only what you could not fix.
@@ -92,12 +92,26 @@ Is any point made twice in different words, in any two places (summary, explanat
 ### H. Whole-unit fit
 Do the required and recommended parts give a complete, satisfying way through the unit? Do the parts build on each other, in a sensible order? Would a parent know what to do next at every moment? Does the unit read like one voice?
 
+### I. The big question and its answer (units with `intro.again`)
+"What we found out" is shown to the child as the true answer, and the child, or IAm, measures the child's own answer by it. A fault here tells a child who is right that they are not. Nobody checks it after you, so take it one sentence at a time and write down for each:
+1. **Where the unit teaches it**: the card or experiment. If no card does, the unit has a gap: teach it there, or take it out of the answer.
+2. **What backs it outside the unit**: a review, a textbook or a science body, looked up now and not remembered. If you can't find one, the sentence goes.
+3. **How it could be untrue**: is a "most", "some" or "often" missing? Does it hold for every example it names? Is a cause given that is only half the cause? Does it hide something scientists still argue about?
+
+Then read it whole:
+- Does it answer every part of the question that was asked ("where" and "what do they do", or "why do you think so")?
+- Does it go against any card, quiz answer, "Is this true?" claim or perspective in the unit?
+- Would a child's true answer in other words, or a shorter one, still look the same as this one?
+- Does the picture, the hook or the title give the answer away before the child has said what they think?
+- Is it 3 to 6 short sentences, with nothing named that the child has not met?
+
 ## The report (short)
 
 ```
 Unit: <id>
 Verdict: READY or HOLD (HOLD only for things listed under "Needs", never for wording)
 Fixed: <number> fixes. The five that mattered most, each with before and after in a few words.
+The big question: each sentence of the answer, with the card that teaches it and the source that backs it.
 Needs the writer or the founder: <science to verify, an experiment you could not confirm, a missing part. Each with the exact place>
 Checker: <what is left in the script's findings and why it is right to leave it>
 ```
