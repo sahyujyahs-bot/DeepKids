@@ -82,7 +82,11 @@ Then there were more. They came faster than I can say it. Everything was hotter 
 
 People have a name for that moment. They call it the Big Bang, though there was no bang, and nobody to hear one.
 
-But I had gone back to look at those first two. I am like that, I like to know who came first. I looked at the one here, and I looked at the one there. They were exactly alike. And they were exactly opposite.
+In all that crowd, I kept my eye on the first two particles, the one that was here and the one that was over there. They were still leaning towards each other, and now they were getting close.
+
+They looked like twins. But one was the opposite of the other, just as seven below zero is the opposite of seven.
+
+And you know what happens when you put those two together.
 
 ### What people have found
 - Particles are the smallest ripples of fields that fill all of space. This is one of the best-tested ideas in physics.
