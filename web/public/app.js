@@ -7547,7 +7547,7 @@ function quizPastView() {
   return `<button class="link" data-act="qzback">← Quick quiz</button><h3>${r.score} of ${r.items.length} right · ${esc(fmt(r.date))}</h3><ol class="sm">${r.items.map((x) => `<li><b>${esc(x.q)}</b> ${x.r ? "✓" : "✗"}<br>${esc(x.a)} <span class="xs muted">· ${esc(chT(unitByK(x.k)))}</span></li>`).join("")}</ol>`;
 }
 /* lists and refresher settings */
-const quizBtn = `<button class="btn soft sm self-start" data-act="quizgo">🎯 Quick quiz: choose your own questions</button>`;
+const quizBtn = `<button class="btn soft sm self-start" data-act="quizgo">🎯 Choose your questions</button>`;
 function rfsetView() {
   setSheetTitle("Refresher");
   return rfsetBody() + quizBtn + rfTiming();

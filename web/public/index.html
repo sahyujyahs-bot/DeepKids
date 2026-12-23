@@ -2187,7 +2187,7 @@ dialog.mini::backdrop {
 .wrow {
   display: block;
   text-align: left;
-  padding: 4px 0 4px 10px;
+  padding: 10px 0 10px 10px;
   border-left: 3px solid var(--c, var(--line));
   font-size: var(--fs-body);
 }
@@ -4931,6 +4931,11 @@ input.fxin {
 @media (max-height: 480px) and (max-width: 899px) {
   .fxfab .iam {
     width: 52px;
+  }
+}
+@media (max-width: 360px) {
+  .fxfab .iam {
+    width: 56px;
   }
 }
 /* tucked away: a small round badge; the little − on him puts him there, the badge brings him back, and it moves like him */
@@ -9045,6 +9050,7 @@ select.inp {
   justify-content: space-between;
   gap: 8px;
   width: 100%;
+  min-height: var(--tap);
   padding: 4px 0;
   text-align: left;
   font: var(--t-label);
@@ -10547,9 +10553,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="01afb6c621124be0bf";window.DK_APPV="01afb6c621";window.DK_DATAV="124ba30563";window.DK_ITEMPARTS=4;window.DK_SCENES="/scenes.js?v=5c0be2ae51"</script>
-<script src="/config.js?v=01afb6c621124be0bf"></script>
+<script>window.DK_BUILD="20703fc0655f3fe0bf";window.DK_APPV="20703fc065";window.DK_DATAV="5f3ff76e6f";window.DK_ITEMPARTS=4;window.DK_SCENES="/scenes.js?v=5c0be2ae51"</script>
+<script src="/config.js?v=20703fc0655f3fe0bf"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=01afb6c621124be0bf"></script>
+<script src="/platform.js?v=20703fc0655f3fe0bf"></script>
 </body>
 </html>
