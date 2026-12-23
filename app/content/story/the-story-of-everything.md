@@ -133,9 +133,21 @@ Where there had been one of matter and one of antimatter, there was a flash of l
 
 And the light did not rest either. When two photons struck each other hard enough, the light was gone, and there they were again, one of matter and one of antimatter. That is called **pair production**. Matter could turn into light, and light into matter, because they are the same thing in two shapes. Much later a man called Albert Einstein wrote that down in a very short line, **E = mc²**. The E is energy, and the m is **mass**, which is what makes a thing heavy.
 
-I want you to know what antimatter is, because the name makes it sound like a monster. It is not made of anything strange. It is energy gathered up small, exactly as matter is, and it weighs exactly the same. But everything in it that can be turned round is turned round. You know one kind of matter already, because it runs through the wires in your house. It is the **electron**, and it has a minus. The minus is called its **electric charge**. The electron's opposite is the **positron**, and it has a plus. If you met a mango made of antimatter, it would look yellow and it would hang from its tree like any other. You could never eat it, though. The moment it touched your lip, that bit of the mango and that bit of you would be light.
+I want you to know what antimatter is, because the name makes it sound like a monster. It is not made of anything strange. It is energy gathered up small, exactly as matter is, and it weighs exactly the same. But everything in it that can be turned round is turned round. If you met a mango made of antimatter, it would look yellow and it would hang from its tree like any other. You could never eat it, though. The moment it touched your lip, that bit of the mango and that bit of you would be light.
 
-This was the first time I saw it, and I have seen it in everything since. Whatever comes brings its other side with it.
+So who were they, these first ones? There were several kinds, and two of them matter most to you, because you are made of them.
+
+One kind was the **electron**. You know electrons already. They are what runs through the wires in your house. Each electron has a minus, which is called its **electric charge**. The electron's opposite is the **positron**, and it has a plus.
+
+The other kind was the **quark**, and the opposite of a quark is an **antiquark**.
+
+Electrons can go about alone. Quarks cannot. While it was hot enough they all rushed about in one crowd, and as soon as it cooled a little they caught hold of each other in threes. What holds them is the **strong force**, and there is no stronger hold in the world. If you try to pull one quark away, the hold does not get weaker as it stretches. It keeps on pulling just as hard. Pull with all your strength, and the strength you spend turns into new quarks, and each of those is held again. In all the years that people have looked, nobody has ever found one quark by itself. That is called **confinement**.
+
+Three quarks held together make a **proton**, which has a plus. Three quarks in a slightly different mixture make a **neutron**, which has no charge at all. And the antiquarks did just the same. Three of them made an **antiproton**, which has a minus, or an **antineutron**. An antineutron has no charge either, but it is made of antiquarks, so it is still the neutron's opposite.
+
+So this was the whole company, before I was a thousandth of a second old. There were protons and antiprotons, neutrons and antineutrons, electrons and positrons. Each had its opposite.
+
+I have seen this in everything since. Whatever comes brings its other side with it.
 
 You will see it too, if you look. You would have no word for day if there were no night. A leaf falls and rots, and the next tree is fed by it, so living is made out of dying, and only what lives can die.
 
@@ -147,7 +159,7 @@ Even good and evil are like this. You could not know what kindness is, if nobody
 
 We say "opposites", as if they were enemies. They are more like the two sides of that page.
 
-But I did not know any of this yet. I was very new, and matter and antimatter were all I had to watch. Light became pairs, and pairs became light, more times in a second than there are leaves in all the forests of the Earth. Nothing lasted. I would turn to look at someone, and they were already light again. I began to think that this was all there would ever be. You may have had an afternoon like that.
+But I did not know any of this yet. I was very new, and matter and antimatter were all I had to watch. A proton met an antiproton, and there was light. An electron met a positron, and there was light. Out of the light came new pairs. Nothing lasted. I would turn to look at someone, and they were already light again. I began to think that this was all there would ever be. You may have had an afternoon like that.
 
 But the room was growing, and as it grew it cooled. A pair costs a great deal of light to make. Slowly the light grew too weak to pay for new ones. The pairs that were already there went on meeting, and went on vanishing. No new ones came.
 
@@ -155,9 +167,9 @@ I could see where this was going. If all the matter met all the antimatter, ther
 
 That is very nearly what happened.
 
-Imagine a hall with a hundred crore dancers on one side, and call them antimatter. The dancers on the other side are matter. They walk to the middle, find their partners, and leave together in a flash of light. At the end the hall should be empty. But one dancer is still standing there, looking around. There were a hundred crore of antimatter. Of matter there were a hundred crore and one.
+Imagine a hall full of dancers. On one side are a hundred crore antiprotons. On the other side are the protons. They walk to the middle, find their partners, and leave together in a flash of light. At the end the hall should be empty. But one dancer is still standing there, looking around. There were a hundred crore antiprotons, and there were a hundred crore and *one* protons.
 
-Everything you have ever touched is made of the ones who were left over. The Himalayas are, and the sea, and the hand you are holding this with.
+It was the same with the neutrons. A few seconds later it was the same with the electrons. The antiprotons were gone, and the antineutrons, and the positrons. A few protons, a few neutrons and a few electrons were left, with nobody to meet.
 
 Why was there one extra? I have told you that nothing comes without its opposite, and I saw it with my own eyes, over and over. So the two sides should have been equal, down to the last one. They were not. Somehow there was a little more of the one than of the other. People call this the **matter-antimatter asymmetry**, and *asymmetry* only means that the two sides do not match. I was there, and I was watching, and I do not know how it happened, and I do not know why. People are digging deep tunnels and building huge machines to find out. Perhaps you will be the one who tells me.
 
@@ -165,9 +177,11 @@ It could have gone the other way. If there had been one extra of antimatter, the
 
 And antimatter has not gone from the world. There is a banana in your kitchen, perhaps. There is **potassium** in it, and a very little of that potassium is **radioactive**, which means that it changes by itself and throws something out. Every hour or two, what it throws out is a positron. It goes hardly any distance before it meets an electron. Then there is a flash, much too small for you to see, and they are both light. It is the oldest thing I ever watched, and it is still going on in the fruit bowl.
 
-But I was telling you about the one who was left on the floor of that hall. Here, for the first time, was something that stayed. If everything vanishes at once, nobody has a yesterday. Now somebody did.
+But I was telling you about the ones who were left in that hall. Here, for the first time, was something that stayed. If everything vanishes at once, nobody has a yesterday. Now somebody did.
 
-There was nobody left to vanish with. So what do you do, if you are the one left over?
+I went round and counted them, and I found something that pleased me very much. For every proton there was one electron. For each plus, there was a minus. Put them all together, and what does the page say? It still said zero.
+
+So there they were, the protons, the neutrons and the electrons, the last three kinds in the hall. They had nobody left to vanish with. What do you do, if you are left over?
 
 You look for the others who were left over too.
 
@@ -179,6 +193,7 @@ You look for the others who were left over too.
 
 ### What nobody knows yet
 - Why there was a little more matter than antimatter. It was roughly one extra in every hundred crore. In 1964, James Cronin and Val Fitch found that the two are not perfect opposites after all. But the difference that has been found is far too small to explain us.
+- Whether the pluses and minuses of the whole universe come to exactly zero. Everything that has been measured says so.
 - Whether there are stars of antimatter somewhere far away. Nobody has found one.
 
 ### What the wise have said, and who disagrees
@@ -194,37 +209,46 @@ You look for the others who were left over too.
 ### Lessons that open from here
 - They met, and they were gone -> sci.the-very-small.antimatter
 - Light has a smallest ripple too -> sci.the-very-small.light-as-particles
+- Quarks, held in threes -> sci.the-very-small.particle-zoo
 - Plus and minus -> sci.electricity.static-and-charge
 - Two sides that match, and the one that did not -> sci.patterns-symmetry.symmetry-in-nature
 - The banana that makes antimatter -> sci.the-very-small.nucleus
 
-## Made of holding
+## The first elements
 
-The ones left over did not stay alone. Some of them, called **quarks**, *cannot* be alone. They hold each other in threes, and the hold is called the **strong force**. It is the strongest there is. If you try to pull one away, the hold does not get weaker as it stretches, the way a magnet's does. It keeps on pulling just as hard. Pull with all the strength in the world, and the strength you spend turns into new quarks, and each one is held again. In all the years that people have looked, nobody has ever found one quark by itself. That is called **confinement**.
+Everything you have ever touched is made of those three. The Himalayas are protons, neutrons and electrons. So is the sea, and so is the hand you are holding this with.
 
-Three quarks, held close, make a **proton**. The first ones came before a thousandth of a second had gone by. Remember the name. This story is going to be about protons for a long time, and they do not seem to grow old. People have watched enormous tanks of water for years, waiting for a single proton to fall apart. Not one has been seen to do it.
+Remember the proton above all. This story is going to be about protons for a long time, and they do not seem to grow old. People have watched enormous tanks of water for years, waiting for a single proton to fall apart. Not one has been seen to do it.
 
-I want to show you something about them. Say you weigh 25 kilos. Nearly all of that is protons and their sisters, the **neutrons**, and those are made of quarks. So you would think that if we weighed all your quarks, one by one, they would come to 25 kilos.
+I want to show you something about your own weight. Say you weigh 25 kilos. Your electrons are so light that all of them together weigh about as much as two small spoons of sugar. The rest of you is protons and neutrons, and those are made of quarks. So you would think that if we weighed all your quarks, one by one, they would come to nearly 25 kilos.
 
 They come to about a quarter of a kilo. It is less than your lunch box.
 
-The rest of your weight is what goes on between them. It is their rushing about, and the hold they have on one another. It is energy, kept in a very small place. When somebody lifts you up and says, "How heavy you are getting!", what they feel in their arms is the One, still moving, gathered up very small. You are hardly made of things at all. You are made of holding.
+Then where is the rest? It is energy. The three quarks inside a proton are never still. They rush about at nearly the speed of light, and the strong force holds them in, and all that movement and all that holding is energy. And energy weighs something. That is what E = mc² says. So most of your weight is not the weight of any *thing*. It is the energy of the movement inside your protons and neutrons, and of the force that holds them together.
 
-One proton by itself has a name you know. It is **hydrogen**, or the heart of it. The heart of an atom is called its **nucleus**. That was the first **element**, and for a moment it was the only one.
+When somebody lifts you up and says, "How heavy you are getting!", that is what they feel in their arms. It is the energy that the One became, still moving, gathered up very small.
 
-To make a second element, two protons must come together, and they do not want to. They both have a plus, and two pluses push each other away. The nearer they come, the harder they push. But if they come close enough to touch, with some neutrons there to help, that same hold that keeps quarks together reaches across and catches them. So they need to be thrown together very hard, and the only thing that throws so hard is great heat.
+Now the ones who were left over began to team up.
 
-There was great heat, for a few minutes. Protons and neutrons crashed and caught. Two protons and two neutrons, held in one tight bundle: that is the nucleus of **helium**. Joining small ones into a bigger one is called **nuclear fusion**, and now there were two elements.
+An **atom** is a team. In the middle are protons, usually with neutrons beside them, and the middle is called the **nucleus**. Around it are electrons, one for each proton, so that the pluses and the minuses match. And what kind of atom it is depends on one thing only, which is how many protons it has. Each kind is called an **element**.
+
+The simplest team has one proton and one electron, and it is **hydrogen**. So one proton by itself is already the nucleus of hydrogen. That was the first element, or the middle of it.
+
+And where was its electron? It was close by, and it could not stay. It was still so hot that whenever an electron came near a proton, something crashed into them and knocked it away again. So for now the electrons flew about loose, and only the middles could be made. Keep an eye on those electrons. They have a long wait, and then they will have the best part.
+
+To make the second element, two protons must come together in one nucleus, and they do not want to. They both have a plus, and two pluses push each other away. The nearer they come, the harder they push. But if they come close enough to touch, with some neutrons there to help, the strong force that holds the quarks reaches across and catches them. So they need to be thrown together very hard, and the only thing that throws so hard is great heat.
+
+There was great heat, for a few minutes. Protons and neutrons crashed and caught. Two protons and two neutrons, held in one tight bundle: that is the nucleus of **helium**. Joining small ones into a bigger one is called **nuclear fusion**, and now there were the middles of two elements. Nearly all the neutrons found a place in helium. It was as well for them, because a neutron left alone falls apart in about a quarter of an hour.
 
 It might have gone on to three and four and all the rest. But the room was still growing, and everything was thinning out and cooling down. I did not give them long enough. People often say that about me. After a few minutes nothing was thrown hard enough to catch. There was hydrogen and there was helium, and the faintest trace of one more, called **lithium**. The making stopped. All of that together is called **Big Bang nucleosynthesis**, which is a grand way of saying "the first cooking of nuclei".
 
 And then came the first long wait in the world. It was 3,80,000 years.
 
-It was a glowing fog in all that time. When it is so hot that electrons cannot stay with a nucleus, the stuff is called **plasma**. You have seen some, in lightning. Light was everywhere, and it could not get anywhere. There were loose electrons all over the place, and each time a bit of light set out, it bumped into one and was turned aside. Think of trying to run across a railway platform at the busiest hour.
+It was a glowing fog in all that time. The nuclei were there, and the electrons were there, and it was too hot for them to stay together. Stuff like that is called **plasma**. You have seen some, in lightning. Light was everywhere, and it could not get anywhere, because of all those loose electrons. Each time a bit of light set out, it bumped into an electron and was turned aside. Think of trying to run across a railway platform at the busiest hour.
 
 I kept walking, and it kept cooling. And then one day, before there were days, it was cool enough. An electron came near a proton. One had a minus and one had a plus, and opposite charges draw each other close. That is the **electromagnetic force**. Until then, the heat had always knocked them apart. This time the electron stayed.
 
-It happened everywhere, at about the same time. Every electron found a home, and each home was an **atom**. People named this **recombination**, "joining again". It is a funny name, because they had never been joined before. The platform emptied. And the light, which had been trying to leave for 3,80,000 years, simply went.
+It happened everywhere, at about the same time. Each hydrogen nucleus took one electron, and each helium nucleus took two. Now at last they were whole atoms, with every plus matched by a minus. People named this **recombination**, "joining again". It is a funny name, because they had never been joined before. The platform emptied. And the light, which had been trying to leave for 3,80,000 years, simply went.
 
 It was a soft orange light, and it is still travelling. Some of it is arriving where you are. Hold your fingers as if there were a sugar cube between them. There are about 400 photons of that first light in that little space, right now. It is called the **cosmic microwave background**. You think that the past is behind you. Some of it is between your finger and your thumb.
 
@@ -250,10 +274,9 @@ It was not perfectly smooth. That is what saved us.
 - The philosopher Shankara argued against them. If the smallest particles have no parts, he asked, how could they ever touch and hold each other?
 
 ### To wonder about together
-- You are mostly holding, and hardly any stuff. So what is it that people touch when they touch you?
+- Most of your weight is energy. So are you a thing, or are you something that is happening?
 
 ### Lessons that open from here
-- Quarks, held in threes -> sci.the-very-small.particle-zoo
 - What makes you heavy -> sci.gravity.weight-and-mass
 - The first two elements -> sci.chemistry.elements
 - The glowing fog -> sci.states.plasma
@@ -279,7 +302,7 @@ This took more than ten crore years, in the dark. I am patient. I have to be, be
 
 The One had become many, and the many had drifted apart. Now I watched them fall back towards each other. A scientist will tell you it was the bending of space and time, and that is right. I will only add that, from where I stood, it looked like remembering.
 
-Clouds fell in on themselves. A cloud like that is called a **nebula**. In the middle of each one the gas was squeezed, and squeezed gas grows hot. You can feel it at the bottom of a cycle pump. It grew hotter, and it glowed, and still more came down on top. Deep inside, protons were flying at one another, and pushing one another away, just as they had before.
+Clouds fell in on themselves. A cloud like that is called a **nebula**. In the middle of each one the gas was squeezed, and squeezed gas grows hot. You can feel it at the bottom of a cycle pump. It grew hotter, and it glowed, and still more came down on top. The electrons were shaken loose from their atoms, and it was plasma once again. Deep inside, protons were flying at one another, and pushing one another away, just as they had before.
 
 By rights they should never have touched. Even in the middle of a star, they are not thrown quite hard enough. But remember what a proton is. It is a ripple, and a ripple has no hard edge. Once in a very long while, a proton that could not possibly get over the wall is found on the other side of it. That is **quantum tunnelling**. In the heart of your own Sun, one proton waits for hundreds of crores of years, on average, before this happens. But there are so many protons there that it is happening somewhere, all the time.
 
@@ -305,7 +328,7 @@ Iron is where it stops. All the catching until then had given back some light, a
 
 The star had been balanced for its whole life. The middle of it fell in less than a second.
 
-It fell until it could not be squeezed any more. Then what was falling in struck what was already there, and was flung out again. For some weeks that one star shone as bright as a whole galaxy. That is a **supernova**. All that it had made in its life, the carbon and the oxygen, the calcium and the iron, it threw out into the dark.
+It fell until it could not be squeezed any more. Then what was falling in struck what was already there, and was flung out again. For some weeks that one star shone as bright as a whole galaxy. That is a **supernova**. All that it had made in its life, the carbon and the oxygen, the calcium and the iron, it threw out into the dark. And out there it was cool, so each new nucleus gathered its electrons round it, six for carbon, eight for oxygen, twenty-six for iron, and they were atoms.
 
 People blame me for endings. They say that Time takes everything. So I have thought about that star for a long while. It was gone, and there would never be that one again. I do not go back, not even for a star. But if it had kept what it made, there would have been nothing but stars, for ever. There would have been nobody to look up at them.
 
