@@ -141,7 +141,11 @@ One kind was the **electron**. You know electrons already. They are what runs th
 
 The other kind was the **quark**, and the opposite of a quark is an **antiquark**.
 
-Electrons can go about alone. Quarks cannot. While it was hot enough they all rushed about in one crowd, and as soon as it cooled a little they caught hold of each other in threes. What holds them is the **strong force**, and there is no stronger hold in the world. If you try to pull one quark away, the hold does not get weaker as it stretches. It keeps on pulling just as hard. Pull with all your strength, and the strength you spend turns into new quarks, and each of those is held again. In all the years that people have looked, nobody has ever found one quark by itself. That is called **confinement**.
+Electrons can go about alone. Quarks cannot. While it was hot enough they all rushed about in one crowd, and as soon as it cooled a little they caught hold of each other in threes. What holds them is the **strong force**, and there is no stronger hold in the world.
+
+Can you pull one quark out, and have it all by itself? You cannot, and here is why. Take a rubber band, cut it open so that it has two ends, and try to get only *one* end. You pull, and it pulls back. You pull harder, and it snaps. Now you have two pieces, and each piece has two ends again. However many times you do it, you will never be holding one end alone.
+
+Quarks are like that. Pull one away from the others, and the strong force pulls back. Pull harder, and at last the hold breaks. But all the energy you spent on pulling turns into new quarks, right there at the break, and so every quark has company again. In all the years that people have looked, nobody has ever found one quark by itself. Quarks are always shut in together, and that is called **confinement**, which means "being kept inside".
 
 Three quarks held together make a **proton**, which has a plus. Three quarks in a slightly different mixture make a **neutron**, which has no charge at all. And the antiquarks did just the same. Three of them made an **antiproton**, which has a minus, or an **antineutron**. An antineutron has no charge either, but it is made of antiquarks, so it is still the neutron's opposite.
 
