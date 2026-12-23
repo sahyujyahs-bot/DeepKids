@@ -39,7 +39,8 @@ const FXN = {
 };
 const fxSt = () => {
   S.fx = S.fx || { pos: {}, done: {}, saved: {}, ref: {}, score: {} };
-  for (const k of ["pos", "done", "saved", "ref", "score", "time", "day", "sess", "note"]) S.fx[k] = S.fx[k] || {};
+  for (const k of ["pos", "done", "saved", "ref", "score", "time", "day", "sess", "note", "idea"])
+    S.fx[k] = S.fx[k] || {};
   return S.fx;
 };
 let FXCUR = 0,
@@ -343,6 +344,7 @@ function fxDialog() {
   d.className = "fxdlg";
   document.body.appendChild(d);
   d.addEventListener("click", fxClick);
+  d.addEventListener("click", taughtTap);
   d.addEventListener("cancel", fxBack);
   return d;
 }
@@ -544,6 +546,8 @@ const FXORDER = [
   "story",
   "games",
   "worksheets",
+  "again",
+  "teach",
   "quiz",
   "applications",
   "maths",
@@ -574,8 +578,22 @@ const FXPARTS = {
   intro(u, add) {
     add(
       "intro",
-      `${fxImg(u, "intro", u.intro.art)}<div class="fxtxt"><span class="fxeb">${u.id.startsWith("math.") ? "🧩 Puzzle · try it first" : "👀 Before we begin"}</span><h2>${esc(u.intro.hook)}</h2>${u.intro.chart ? fxChart(u.intro.chart) : ""}${u.id.startsWith("math.") ? `<details class="fxask"><summary>What is this about?</summary><p>${esc(u.intro.text)}</p></details>` : `<p>${esc(u.intro.text)}</p>`}</div>`,
-      u.intro.hook + " " + u.intro.text,
+      `${loopOn(u) ? "" : fxImg(u, "intro", u.intro.art)}<div class="fxtxt"><span class="fxeb">${u.id.startsWith("math.") ? "🧩 Puzzle · try it first" : "👀 Before we begin"}</span><h2>${esc(u.intro.hook)}</h2>${u.intro.chart ? fxChart(u.intro.chart) : ""}${u.id.startsWith("math.") ? `<details class="fxask"><summary>What is this about?</summary><p>${esc(u.intro.text)}</p></details>` : loopOn(u) ? `${loopBox("first")}<div class="ideamore">${fxImg(u, "intro", u.intro.art)}<p>${esc(u.intro.text)}</p></div>` : `<p>${esc(u.intro.text)}</p>`}</div>`,
+      `${u.intro.hook} ${loopOn(u) ? `(The big question: ${u.intro.again}) ` : ""}${u.intro.text}`,
+    );
+  },
+  again(u, add) {
+    add(
+      "again",
+      `<div class="fxtxt"><span class="fxeb">🔁 The same question again</span><h2>${esc(u.intro.again)}</h2>${loopBox("last")}</div>`,
+      u.intro.again,
+    );
+  },
+  teach(u, add) {
+    add(
+      "teach",
+      `<div class="fxtxt"><span class="fxeb">🎓 Your turn</span><h2>You're the teacher now</h2>${loopBox("teach")}</div>`,
+      "The child teaches someone what they found out.",
     );
   },
   story(u, add) {
@@ -839,6 +857,7 @@ function fxCards(u) {
     order.splice(order.indexOf("explanations") + 1, 0, "explanations_more");
   if (u.roots && !order.includes("roots")) order.push("roots");
   if (u.how_we_found_out && !order.includes("how_we_found_out")) order.push("how_we_found_out");
+  if (loopOn(u)) order.push("again", "teach");
   for (const k of [
     "videos",
     "jokes",
@@ -955,6 +974,8 @@ const FXS = {
     "🔭",
     "The questions scientists are still working on. Maybe you will answer one.",
   ],
+  again: ["The same question again", "🔁", "The question from the start. See how your idea grew."],
+  teach: ["You're the teacher", "🎓", "Teach someone what you found out."],
   jokes: ["Jokes", "😂", "A laugh before we go on."],
   maths: ["Maths time", "➗", "Real problems from our experiments. Each one brings its maths idea into your queue."],
   applications: ["Real-life uses", "⚙️", "Where people put this idea to work."],
@@ -1004,6 +1025,7 @@ function fxSecMeta(u, o, ent) {
         videos: u.videos.reduce((a, v) => a + v.mins, 0),
         quiz: u.quiz.length,
         big_questions: 10,
+        again: 3,
         challenging: 8,
         roots: (u.roots?.practice?.mins || 3) + 8,
       }[o] || 5;
@@ -1049,6 +1071,8 @@ const FXSHOW = [
   "spotted",
   "experiments",
   "worksheets",
+  "again",
+  "teach",
   "quiz",
   "games",
   "projects",
@@ -1078,6 +1102,8 @@ const fxGroup = (k) =>
     sims: "idea",
     applications: "idea",
     big_questions: "think",
+    again: "think",
+    teach: "think",
     open_questions: "think",
     challenging: "think",
     ask_kids: "think",
@@ -1283,15 +1309,15 @@ function fxLearn(u) {
   // each outcome is written "I can say that…" for the checker; the child sees the plain learning ("Why more equal parts make each part smaller")
   const L = (u.outcomes || [])
     .flatMap((x) => x.replace(/^by the end /i, "").split(/(?<=[.!?])\s+(?=i can )/i))
-    .map((x) =>
-      x
-        .replace(/^i can /i, "")
-        .replace(/^(?:explain|say|tell|describe|show|know) that /i, "")
-        .replace(/^(?:explain|say|tell|describe|show) (why|how|what|which|where|when|who) /i, "$1 ")
-        .replace(/^./, (c) => c.toUpperCase()),
-    );
+    .map(canLine);
   return fxLearnList(L);
 }
+const canLine = (x) =>
+  x
+    .replace(/^i can /i, "")
+    .replace(/^(?:explain|say|tell|describe|show|know) that /i, "")
+    .replace(/^(?:explain|say|tell|describe|show) (why|how|what|which|where|when|who) /i, "$1 ")
+    .replace(/^./, (c) => c.toUpperCase());
 const fxLearnList = (L) =>
   L.length
     ? `<details class="fxlearn fxfold"><summary>What you will learn</summary><ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>`
@@ -1319,6 +1345,8 @@ const FXMAIN = [
   "games",
   "roots",
   "big_questions",
+  "again",
+  "teach",
   "quiz",
 ];
 const FXSTAGE = {
@@ -1331,13 +1359,16 @@ const FXSTAGE = {
   story: "Think",
   roots: "Think",
   big_questions: "Think",
+  again: "Think",
+  teach: "Teach",
   explanations: "Learn",
   sims: "Learn",
   how_we_found_out: "Learn",
   games: "Play",
   quiz: "Test",
 };
-// the parts of a unit's Main flow (Required and Recommended, plus the story, and an Optional experiment, activity and game when
+// the parts of a unit's Main flow (Required and Recommended, plus the story, the opening question asked again, teaching it, and
+// an Optional experiment, activity and game when
 // the unit has no other of that kind) or Optional tab (everything else), in the order they are taught there (indexes into the
 // unit's parts)
 const fxTabOrder = (u, SL, f) => {
@@ -1346,7 +1377,7 @@ const fxTabOrder = (u, SL, f) => {
       const i = FXMAIN.indexOf(k);
       return k === "mine" ? FXMAIN.length : i < 0 ? FXMAIN.indexOf("games") + 0.5 : i;
     },
-    inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || s.kind === "story" || s.kind === "mine",
+    inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || ["story", "again", "teach", "mine"].includes(s.kind),
     pick = SL.map((s, i) => i).filter((i) => inMain(SL[i])),
     main = ["activities", "experiments", "games"]
       .map((k) => SL.findIndex((s, i) => s.kind === k && !pick.some((j) => SL[j].kind === k)))
@@ -1604,6 +1635,7 @@ function fxShowSection(si, ci) {
           ? `<div class="fxnext"><p class="fxsm">That is the end of the path. What comes next is optional: more core ideas and extra parts, for when there is time and interest.</p><button class="btn big fxstart" data-fx="deeper">${icon("next")}Optional: go deeper</button></div>`
           : `<button class="btn big fxstart" data-fx="map">${icon("check")}Back to the unit</button>`,
     );
+  loopFill();
   FXOBS = [reading];
   if (ci > 0) li.querySelector(`.fxc[data-i="${Math.min(ci, last)}"]`)?.scrollIntoView({ block: "start" });
   else fxHoldRow(li, place);
@@ -1635,6 +1667,7 @@ function fxClose(back) {
   FXPUSHED = false;
   FXDIRECT = false;
   clearInterval(FXTICK);
+  teachStop();
   save();
   voxCtl("stop");
   fxUnwatch();
@@ -1658,7 +1691,7 @@ function fxCardText(sec) {
   if (c?.step) return c.step.kid;
   // the whole card as it reads on screen in this mode, without its labels ("Part 2 of 36", "ACTIVITY")
   const el = sec.querySelector(".fxtxt,.fxflip")?.cloneNode(true);
-  el?.querySelectorAll(`.fxeb,.fxkp`).forEach((x) => x.remove());
+  el?.querySelectorAll(`.fxeb,.fxkp,.fxloop,[hidden]`).forEach((x) => x.remove());
   return readable(el);
 }
 // a question's right answer, in words

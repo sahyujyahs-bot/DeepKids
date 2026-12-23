@@ -79,12 +79,12 @@ SUBI = {x['id']: i for i, x in enumerate(SUBL)}   # curriculum order
 data['units'] = {}
 import re, importlib.util as _iu
 _sp = _iu.spec_from_file_location('c3d', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'c3_daily.py')); _m = _iu.module_from_spec(_sp); _sp.loader.exec_module(_m); C3D = _m.X   # NCERT Class 3 chapter extras (jokes and more)
-FXORDER = ("intro", "activities", "experiments", "terms", "explanations", "sims", "videos", "how_we_found_out", "story", "games", "worksheets", "quiz", "applications", "maths", "projects", "challenges", "big_questions", "open_questions", "challenging", "roots", "spotted", "did_you_know", "ask_kids", "photos", "models", "jokes", "song", "links", "buy")
+FXORDER = ("intro", "activities", "experiments", "terms", "explanations", "sims", "videos", "how_we_found_out", "story", "games", "worksheets", "again", "teach", "quiz", "applications", "maths", "projects", "challenges", "big_questions", "open_questions", "challenging", "roots", "spotted", "did_you_know", "ask_kids", "photos", "models", "jokes", "song", "links", "buy")
 FLOWK = ("games", "experiments", "activities", "projects", "challenges")
 PLAB = {"explanations_more": "More core ideas", "sims": "Try it in 3D", "intro": "Before we begin", "story": "The story", "terms": "Flashcards", "explanations": "The core ideas", "how_we_found_out": "How we found out",
         "challenging": "Is this true?", "big_questions": "Big questions", "roots": "Roots", "videos": "Watch", "quiz": "Quiz", "open_questions": "Nobody knows yet",
         "jokes": "Jokes", "maths": "Maths", "applications": "Where people use it", "photos": "Real pictures", "spotted": "Spot it around you", "did_you_know": "Did you know?",
-        "ask_kids": "Questions for the day", "song": "Song", "links": "Try these and go see", "buy": "What to buy or find"}
+        "ask_kids": "Questions for the day", "song": "Song", "links": "Try these and go see", "buy": "What to buy or find", "again": "The same question again", "teach": "You're the teacher"}
 
 
 CHECK_T = ("mcq", "truefalse", "fill")   # the item types the app checks and records
@@ -94,9 +94,9 @@ SONG_UNITS = {uid for f in glob.glob(os.path.join(APP, 'content', 'songs', '*.js
 # the Main flow's order in every unit (mirrors FXMAIN in the app): do, think, learn, do, learn, play, think, test. Today and the
 # Plan take a unit's parts in this order, so the parts come first that the unit's Main flow shows: the Required and Recommended
 # ones, the story, and an Optional experiment, activity and game when the unit has no other of that kind
-FXMAIN = ("intro", "activities", "ask_kids", "story", "explanations", "sims", "experiments", "how_we_found_out", "games", "roots", "big_questions", "quiz")
+FXMAIN = ("intro", "activities", "ask_kids", "story", "explanations", "sims", "experiments", "how_we_found_out", "games", "roots", "big_questions", "again", "teach", "quiz")
 def main_first(u, out):
-    pick = [p for p in out if p[10] != 'opt' or p[2] == 'story']
+    pick = [p for p in out if p[10] != 'opt' or p[2] in ('story', 'again', 'teach')]
     for k in ('activities', 'experiments', 'games'):
         if not any(p[2] == k for p in pick) and any(p[2] == k for p in out): pick.append(next(p for p in out if p[2] == k))
     pick.sort(key=lambda p: FXMAIN.index(p[2]) if p[2] in FXMAIN else FXMAIN.index('games') + .5)
@@ -109,6 +109,7 @@ def unit_parts(u):
     if 'opt' in tg and any(t not in (None, 'opt') for t in tg) and 'explanations' in order and 'explanations_more' not in order: order.insert(order.index('explanations') + 1, 'explanations_more')
     if u.get('roots') and 'roots' not in order: order.append('roots')
     if u.get('how_we_found_out') and 'how_we_found_out' not in order: order.append('how_we_found_out')
+    if u['intro'].get('again'): order += ['again', 'teach']   # the opening question asked again, then the child teaches it
     for k in ("videos", "jokes", "maths", "applications", "photos", "sims", "spotted", "did_you_know", "ask_kids", "song", "links", "buy"):
         if k not in order: order.append(k)
     ents = {x['id']: (k, x) for k in FLOWK for x in u.get(k, [])}
@@ -126,9 +127,9 @@ def unit_parts(u):
             bl = {b.get('id'): b.get('url', '') for b in u.get('buy', []) if b.get('id')}
             mats = [[m, '', ''] if isinstance(m, str) else [m.get('item', ''), str(m.get('qty', '')), bl.get(m.get('buy'), '')] for m in x.get('materials', [])]
             out.append([o, x['title'], k, x.get('mins') or 10, req, x.get('days') or 1, pre, links, sched, mats]); continue
-        if o not in PLAB or not u.get(o.replace('_more', '')): continue
+        if o not in PLAB or not (o in ('again', 'teach') or u.get(o.replace('_more', ''))): continue
         if o == 'song' and u['id'] not in SONG_UNITS: continue   # a song part only when its song is written (the app draws no card otherwise, and its button would open nothing)
-        m = {"story": u['story'].get('mins', 10), "terms": round(u.get('cards_mins', 20) / 2), "explanations": 15 if u.get('agreed') else 12, "explanations_more": 8, "quiz": len(u['quiz']), "big_questions": 10,
+        m = {"story": u['story'].get('mins', 10), "terms": round(u.get('cards_mins', 20) / 2), "explanations": 15 if u.get('agreed') else 12, "explanations_more": 8, "quiz": len(u['quiz']), "big_questions": 10, "again": 3,
              "challenging": 8, "videos": sum(v.get('mins', 0) for v in u['videos']), "roots": (u['roots'].get('practice', {}).get('mins') or 3) + 8}.get(o, 5)
         req, pre = (sum(1 for i in u['quiz'] if i.get('t') in CHECK_T), "quiz.") if o == 'quiz' else (0, "")
         links = [mm['math_unit'] for mm in u.get('maths', []) if mm.get('math_unit')] if o == 'maths' else []
@@ -374,7 +375,7 @@ data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '
 # IAm's teaching rules (app/content/IAM_TUTOR.md): each "## name" section is one piece of his prompt
 _iam = open(os.path.join(APP, 'content', 'IAM_TUTOR.md')).read().split('\n## ')[1:]
 data['iam'] = {t.split('\n', 1)[0].strip(): t.split('\n', 1)[1].strip() for t in _iam}
-assert set(data['iam']) == {'method', 'format'}, 'IAM_TUTOR.md needs a method and a format section'
+assert set(data['iam']) == {'method', 'loop', 'format'}, 'IAM_TUTOR.md needs a method, a loop and a format section'
 
 # multi-day things to make: how many days they take, and what to check on each day (stream/checkins.json), so the app can send a check-in each day
 CHK = json.load(open(os.path.join(APP, 'content', 'stream', 'checkins.json')))

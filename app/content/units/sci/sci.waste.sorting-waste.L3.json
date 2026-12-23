@@ -8,7 +8,9 @@
   "art": "Two glass jars side by side on a kitchen counter. In the left jar, a crisp newspaper strip, a biscuit-box piece and a milk packet sit clean and dry. In the right jar, the same three things lie in sambar, rice and a banana peel, the newspaper dark and soggy. Behind them, a green bin, a blue bin and a small red-marked box."
  },
  "intro": {
-  "hook": "Take one sheet of newspaper and tear it in half. Dip one half in a bowl of water for a minute. Now pull each half gently from both ends. Which one tears first?",
+  "hook": "Take one sheet of newspaper and tear it in half. Dip one half in a bowl of water for a minute. Now pull each half gently from both ends, and see what happens. If everything we throw at home goes into one bag, can it be sorted out later? Why do you think so?",
+  "again": "If everything we throw at home goes into one bag, can it be sorted out later? Why do you think so?",
+  "answer": "Only some of it, and it takes a lot of work. Metal, glass and hard plastic can often be picked out and washed. But paper and cardboard soak up the wet and the oil, and most of that can't be made into good new paper. The food waste is spoiled too, because bits of plastic and glass stay in it. So it is much easier to keep wet and dry apart from the start.",
   "text": "Every home in India throws out two very different kinds of waste. Wet waste is food and other things that rot, like peels, leftover rice and used tea leaves. Dry waste is things that do not rot quickly, like paper, plastic, metal and glass. Dry waste that is clean can be sold and made into new things. But when the two kinds go into one bag, the wet soaks into the dry. Can we ever separate them again afterwards? The Two-Jar Test will show you.",
   "art": "A child pulling two halves of a newspaper sheet, one dry and whole, one wet and tearing in the middle, over a steel bowl of water."
  },

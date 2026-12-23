@@ -1126,7 +1126,7 @@ async function deleteProfile() {
   const acct = ACC;
   clearTimeout(saveTimer);
   padsHere().forEach((pad) => lsDel(padKey(pad)));
-  (S.work || []).forEach((w) => ASSETS?.delete(w.id).catch(() => {}));
+  (S.work || []).forEach((w) => (isVoiceHere(w) ? voiceDel(w.id) : ASSETS?.delete(w.id).catch(() => {})));
   S = fresh();
   S.acct = acct;
   S.updatedAt = Date.now();
@@ -1304,15 +1304,13 @@ async function dataExport() {
   ];
   let miss = 0,
     i = 0;
-  const W = S.work || [];
+  const W = (S.work || []).filter((w) => !w.talk); // a lesson taught to IAm has no file: it is in the data
   for (const w of W) {
     i++;
     ui.dx.msg = `Adding photos (${i} of ${W.length})…`;
     renderSheet();
     try {
-      const r = await fetch("/_blob/" + encodeURIComponent(w.id));
-      if (!r.ok) throw 0;
-      files.push({ name: "photos/" + encodeURIComponent(w.id), data: await r.blob() });
+      files.push({ name: "photos/" + encodeURIComponent(w.id), data: await workBlob(w) });
     } catch (e) {
       miss++;
     }
@@ -1608,13 +1606,17 @@ function unitBy(k) {
   return _unitIdx.get(k);
 }
 /* The five states of a lesson. How far it got is kept as none, learning (started) or completed (finished). A finished one
-   needs a refresher while the latest answer to any of its questions is wrong, and is mastered once RF_PER different
+   needs a refresher while the latest answer to any of its questions is wrong or something was mixed up when the child taught it, and is mastered once RF_PER different
    refresher questions were answered right. */
 function statusOf(k) {
   const got = k.startsWith("unit|") ? fxUnitSt(k) : S.progress[k]?.status || "none";
   if (rank[got] < 2) return got;
   const A = answersBy();
-  return A.wrong.has(k) ? "refresh" : A.right[k] >= RF_PER && S.rfm?.[k]?.days >= RF_DAYS ? "mastered" : "completed";
+  return A.wrong.has(k) || S.rfm?.[k]?.mix
+    ? "refresh"
+    : A.right[k] >= RF_PER && S.rfm?.[k]?.days >= RF_DAYS
+      ? "mastered"
+      : "completed";
 }
 const done = (k) => (k.startsWith("unit|") ? fxLogged(k.slice(5)) : S.progress[k]?.sessions || 0);
 const rank = { none: 0, learning: 1, completed: 2, refresh: 2, mastered: 3 };
@@ -2633,16 +2635,22 @@ function buildDayPlan(date) {
     day = { date, d, ev, items, lessons: lessonsOn(date), ...dayClock(d, ev) };
   // the parent's first hour after waking is theirs; morning prep starts after it
   items.push({ id: "me-am", at: wake, dur: 60, who: "you", kind: "rest", title: "Your hour: tea, a walk, quiet" });
-  if (am.length)
-    items.push(
-      prepItem(
-        "am",
-        Math.max(toMins(d.prepAt), wake + 60),
-        am,
-        "Your morning prep",
-        `${am.length} things to get ready` + (am.some((p) => p.early) ? " · includes early starts" : ""),
-      ),
+  const taught = date === today ? teachDue() : [];
+  if (am.length || taught.length) {
+    const it = prepItem(
+      "am",
+      Math.max(toMins(d.prepAt), wake + 60),
+      am,
+      "Your morning prep",
+      [
+        taught.length && `A lesson ${S.child || "your child"} taught, to hear`,
+        am.length && `${am.length} things to get ready` + (am.some((p) => p.early) ? " · includes early starts" : ""),
+      ]
+        .filter(Boolean)
+        .join(" · "),
     );
+    items.push({ ...it, taught, done: it.done && !taught.length });
+  }
   if (day.lessons.length) {
     openingItems(day);
     day.pause(5);
@@ -3912,7 +3920,8 @@ function prepView() {
     its = prepBlock(date, when),
     lessons = dayPlan(date).filter((i) => i.kind === "lesson" && !i.done);
   setSheetTitle((when === "am" ? "Morning prep" : "Prep for tomorrow") + " · " + fmt(date));
-  if (!its.length && !lessons.length) return `<p class="note">Nothing to prepare. Enjoy the calm.</p>`;
+  const asks = when === "am" && date === today ? teachAsks() : "";
+  if (!its.length && !lessons.length) return asks || `<p class="note">Nothing to prepare. Enjoy the calm.</p>`;
   // one line for each thing, however many lessons need it
   const G = new Map();
   its.forEach((p) => {
@@ -3939,6 +3948,7 @@ function prepView() {
   });
   setTimeout(prepFillBriefs, 0);
   return (
+    asks +
     (list.length
       ? `<section class="card r-you"><div class="sech"><h3>${dn} of ${list.length} gathered</h3><span class="xs muted">about ${prepMins(its)} min</span></div><div class="bar"><span style="width:${(dn / list.length) * 100}%"></span></div><p class="xs muted">Everything for ${when === "am" ? "today" : "tomorrow"} in one list, by where to find it. Tick as you collect.</p></section>` +
         places
@@ -7297,7 +7307,10 @@ const hsh = (s) => {
    days: then it is mastered, and returns just before it may fade. Each time it goes well the wait grows (2 days, then the
    family's setting, then twice as long each time); a wrong answer brings it back the next day. S.rfm keeps, for each unit,
    { open, ids, last, days: how many days went well, gap: how long to wait }. A unit whose refresher was started and not finished
-   comes first the next day, then the finished ones that are not mastered. A day's refresher is at most 20 questions, 5 from each of up
+   comes first the next day, then the ones with a mistake, then the other finished ones that are not mastered; one place a day is
+   kept for a mastered unit that is due. A mistake is a wrong answer, or something mixed up when the child taught the unit or
+   answered its big question at the end
+   (S.rfm[unit].mix, the day it was marked): the whole unit comes back the next day until a refresher goes well. A day's refresher is at most 20 questions, 5 from each of up
    to 4 units, taking turns across the subjects. Questions test ideas: no word meanings, fill-ins or matching. */
 const RF_PER = 5,
   RF_MAX = 20,
@@ -7316,12 +7329,18 @@ const rfCan = (u) => rfIsDk(u.k) || qBank(u).some((x) => !x.rote);
 // was hard, brings it back the next day
 function rfBack(k) {
   const m = S.rfm?.[k];
+  if (m?.mix) return addDays(m.mix > (m.last || "") ? m.mix : m.last, 1);
   if (!m?.last) return "";
   const hard = S.tutor?.units?.[k.slice(5)]?.hardOn > m.last;
   return addDays(m.last, hard || statusOf(k) === "refresh" ? 1 : m.gap || RFS().mastered.every);
 }
-// the units with a refresher to do: g is open (started, not finished), learn (finished, not mastered) or keep (mastered,
-// due to keep fresh)
+// something was mixed up when the child taught this unit or answered its big question: marked by the parent, the child or IAm,
+// or taken back
+function rfMix(k, on) {
+  S.rfm = { ...(S.rfm || {}), [k]: { ...(S.rfm?.[k] || {}), mix: on ? today : "" } };
+}
+// the units with a refresher to do: g is open (started, not finished), fix (a mistake to put right), learn (finished, not
+// mastered) or keep (mastered, due to keep fresh)
 function rfQueue(date) {
   const M = S.rfm || {},
     seen = new Set(),
@@ -7331,7 +7350,7 @@ function rfQueue(date) {
     seen.add(k);
     const m = M[k] || {},
       right = rfRight(k),
-      g = m.open ? "open" : statusOf(k) === "mastered" ? "keep" : "learn";
+      g = m.open ? "open" : { mastered: "keep", refresh: "fix" }[statusOf(k)] || "learn";
     if (g !== "open" && (rfBack(k) || "") > date) return;
     if (!rfCan(unitByK(k) || { k })) return;
     out.push({ k, subj, g, right, last: m.last || "" });
@@ -7341,7 +7360,7 @@ function rfQueue(date) {
   );
   learnedUnits().forEach((u) => u.board !== "unit" && rank[statusOf(u.k)] >= 2 && add(u.k, u.subj));
   Object.keys(M).forEach((k) => M[k].open && add(k, rfIsDk(k) ? k.slice(5).split(".")[0] : unitByK(k)?.subj));
-  const ord = { open: 0, learn: 1, keep: 2 };
+  const ord = { open: 0, fix: 1, learn: 2, keep: 3 };
   return out.sort(
     (a, b) =>
       ord[a.g] - ord[b.g] ||
@@ -7350,20 +7369,24 @@ function rfQueue(date) {
       hsh(date + a.k) - hsh(date + b.k),
   );
 }
-// the units for a day: up to 4 (fewer when the daily time is short), taking turns across the subjects
+// the units for a day: up to 4 (fewer when the daily time is short), taking turns across the subjects. The ones left open and
+// the ones with a mistake go first, and one place is kept for a mastered unit that is due
 function rfPick(date) {
   const Q = rfQueue(date),
     subs = S.subjects.filter((s) => Q.some((x) => x.subj === s)),
-    by = Object.fromEntries(subs.map((s) => [s, Q.filter((x) => x.subj === s)])),
     max = Math.max(1, Math.min(RF_MAX / RF_PER, Math.round(RFS().mins / 10))),
     off = subs.length ? Math.floor(parse(date) / 864e5) % subs.length : 0,
     order = [...subs.slice(off), ...subs.slice(0, off)],
-    pick = [];
-  while (pick.length < max && order.some((s) => by[s].length))
-    for (const s of order) {
-      const x = pick.length < max && by[s].shift();
-      if (x) pick.push(x);
-    }
+    pick = [],
+    take = (kinds, upTo) => {
+      const by = order.map((s) => Q.filter((x) => x.subj === s && kinds.includes(x.g) && !pick.includes(x)));
+      while (pick.length < upTo && by.some((L) => L.length))
+        for (const L of by) if (pick.length < upTo && L.length) pick.push(L.shift());
+    },
+    rest = max > 1 && Q.some((x) => x.g === "keep") ? max - 1 : max;
+  take(["open", "fix"], rest);
+  take(["learn"], rest);
+  take(["keep"], max);
   return pick;
 }
 // the questions a DeepKids unit can give: the ones the child got wrong first, then its quiz and worksheet questions that can
@@ -7479,9 +7502,10 @@ function rfRecord(q, ok) {
   const m = (S.rfm || {})[q.k];
   if (!m?.open || !(m.ids || []).every((id) => S.qa[id]?.rd >= m.open)) return;
   const well = (m.ids || []).every((id) => S.qa[id].rf === 1),
-    days = well ? (m.days || 0) + (m.last === today ? 0 : 1) : Math.min(m.days || 0, RF_DAYS - 1),
+    was = m.mix ? Math.min(m.days || 0, RF_DAYS - 1) : m.days || 0, // a unit mixed up in teaching is mastered afresh
+    days = well ? was + (m.last === today ? 0 : 1) : Math.min(was, RF_DAYS - 1),
     gap = !well ? 1 : days < RF_DAYS ? RF_SOON : days === RF_DAYS ? RFS().mastered.every : Math.min(RF_FAR, m.gap * 2);
-  S.rfm[q.k] = { ...m, open: null, last: today, days, gap };
+  S.rfm[q.k] = { ...m, open: null, last: today, days, gap, mix: well && m.open > (m.mix || "") ? "" : m.mix };
 }
 function qCard(q, state) {
   const res = state?.r,
@@ -7646,8 +7670,7 @@ function rfsetBody() {
       `<div class="sm">• <b>${esc(rfTitle(k))}</b> <span class="xs muted">${esc(SUBJ[subj] || "")} · ${right} of ${RF_PER} right</span></div>`,
     box = (title, note, L) =>
       `<section class="card"><div class="sech"><b class="heading">${title}</b><span class="pill">${L.length}</span></div><p class="xs muted">${note}</p>${L.length ? `<div class="col" style="gap:4px">${L.join("")}</div>` : `<p class="xs muted">None yet.</p>`}</section>`,
-    learn = (needs) =>
-      Q.filter((x) => x.g === "learn" && (statusOf(x.k) === "refresh") === needs).map((x) => row(x.k, x.subj, x.right)),
+    learn = (needs) => Q.filter((x) => x.g === (needs ? "fix" : "learn")).map((x) => row(x.k, x.subj, x.right)),
     mastered = stateLists().mastered;
   if (!Q.length && !mastered.length)
     return `<p class="note">No finished units to revise yet. When your child finishes a unit, a quick revision quiz from it shows up on Today and here, until they answer ${RF_PER} of its questions right on two different days.</p>`;
@@ -7657,7 +7680,7 @@ function rfsetBody() {
      "Started in a refresher and left half-way. These come first tomorrow.",
      Q.filter((x) => x.g === "open").map((x) => row(x.k, x.subj, x.right)),
    )}
-   ${box(STATUS.refresh, "A question was answered wrong. It comes back first, until it is right.", learn(true))}
+   ${box(STATUS.refresh, "A question was answered wrong, or something was mixed up when they taught it or answered its big question. It comes back first, until it goes well.", learn(true))}
    ${box(STATUS.completed, `These come back until ${RF_PER} questions are right on two different days.`, learn(false))}
    ${box(
      STATUS.mastered,
@@ -8284,7 +8307,8 @@ const FXN = {
 };
 const fxSt = () => {
   S.fx = S.fx || { pos: {}, done: {}, saved: {}, ref: {}, score: {} };
-  for (const k of ["pos", "done", "saved", "ref", "score", "time", "day", "sess", "note"]) S.fx[k] = S.fx[k] || {};
+  for (const k of ["pos", "done", "saved", "ref", "score", "time", "day", "sess", "note", "idea"])
+    S.fx[k] = S.fx[k] || {};
   return S.fx;
 };
 let FXCUR = 0,
@@ -8588,6 +8612,7 @@ function fxDialog() {
   d.className = "fxdlg";
   document.body.appendChild(d);
   d.addEventListener("click", fxClick);
+  d.addEventListener("click", taughtTap);
   d.addEventListener("cancel", fxBack);
   return d;
 }
@@ -8789,6 +8814,8 @@ const FXORDER = [
   "story",
   "games",
   "worksheets",
+  "again",
+  "teach",
   "quiz",
   "applications",
   "maths",
@@ -8819,8 +8846,22 @@ const FXPARTS = {
   intro(u, add) {
     add(
       "intro",
-      `${fxImg(u, "intro", u.intro.art)}<div class="fxtxt"><span class="fxeb">${u.id.startsWith("math.") ? "🧩 Puzzle · try it first" : "👀 Before we begin"}</span><h2>${esc(u.intro.hook)}</h2>${u.intro.chart ? fxChart(u.intro.chart) : ""}${u.id.startsWith("math.") ? `<details class="fxask"><summary>What is this about?</summary><p>${esc(u.intro.text)}</p></details>` : `<p>${esc(u.intro.text)}</p>`}</div>`,
-      u.intro.hook + " " + u.intro.text,
+      `${loopOn(u) ? "" : fxImg(u, "intro", u.intro.art)}<div class="fxtxt"><span class="fxeb">${u.id.startsWith("math.") ? "🧩 Puzzle · try it first" : "👀 Before we begin"}</span><h2>${esc(u.intro.hook)}</h2>${u.intro.chart ? fxChart(u.intro.chart) : ""}${u.id.startsWith("math.") ? `<details class="fxask"><summary>What is this about?</summary><p>${esc(u.intro.text)}</p></details>` : loopOn(u) ? `${loopBox("first")}<div class="ideamore">${fxImg(u, "intro", u.intro.art)}<p>${esc(u.intro.text)}</p></div>` : `<p>${esc(u.intro.text)}</p>`}</div>`,
+      `${u.intro.hook} ${loopOn(u) ? `(The big question: ${u.intro.again}) ` : ""}${u.intro.text}`,
+    );
+  },
+  again(u, add) {
+    add(
+      "again",
+      `<div class="fxtxt"><span class="fxeb">🔁 The same question again</span><h2>${esc(u.intro.again)}</h2>${loopBox("last")}</div>`,
+      u.intro.again,
+    );
+  },
+  teach(u, add) {
+    add(
+      "teach",
+      `<div class="fxtxt"><span class="fxeb">🎓 Your turn</span><h2>You're the teacher now</h2>${loopBox("teach")}</div>`,
+      "The child teaches someone what they found out.",
     );
   },
   story(u, add) {
@@ -9084,6 +9125,7 @@ function fxCards(u) {
     order.splice(order.indexOf("explanations") + 1, 0, "explanations_more");
   if (u.roots && !order.includes("roots")) order.push("roots");
   if (u.how_we_found_out && !order.includes("how_we_found_out")) order.push("how_we_found_out");
+  if (loopOn(u)) order.push("again", "teach");
   for (const k of [
     "videos",
     "jokes",
@@ -9200,6 +9242,8 @@ const FXS = {
     "🔭",
     "The questions scientists are still working on. Maybe you will answer one.",
   ],
+  again: ["The same question again", "🔁", "The question from the start. See how your idea grew."],
+  teach: ["You're the teacher", "🎓", "Teach someone what you found out."],
   jokes: ["Jokes", "😂", "A laugh before we go on."],
   maths: ["Maths time", "➗", "Real problems from our experiments. Each one brings its maths idea into your queue."],
   applications: ["Real-life uses", "⚙️", "Where people put this idea to work."],
@@ -9249,6 +9293,7 @@ function fxSecMeta(u, o, ent) {
         videos: u.videos.reduce((a, v) => a + v.mins, 0),
         quiz: u.quiz.length,
         big_questions: 10,
+        again: 3,
         challenging: 8,
         roots: (u.roots?.practice?.mins || 3) + 8,
       }[o] || 5;
@@ -9294,6 +9339,8 @@ const FXSHOW = [
   "spotted",
   "experiments",
   "worksheets",
+  "again",
+  "teach",
   "quiz",
   "games",
   "projects",
@@ -9323,6 +9370,8 @@ const fxGroup = (k) =>
     sims: "idea",
     applications: "idea",
     big_questions: "think",
+    again: "think",
+    teach: "think",
     open_questions: "think",
     challenging: "think",
     ask_kids: "think",
@@ -9528,15 +9577,15 @@ function fxLearn(u) {
   // each outcome is written "I can say that…" for the checker; the child sees the plain learning ("Why more equal parts make each part smaller")
   const L = (u.outcomes || [])
     .flatMap((x) => x.replace(/^by the end /i, "").split(/(?<=[.!?])\s+(?=i can )/i))
-    .map((x) =>
-      x
-        .replace(/^i can /i, "")
-        .replace(/^(?:explain|say|tell|describe|show|know) that /i, "")
-        .replace(/^(?:explain|say|tell|describe|show) (why|how|what|which|where|when|who) /i, "$1 ")
-        .replace(/^./, (c) => c.toUpperCase()),
-    );
+    .map(canLine);
   return fxLearnList(L);
 }
+const canLine = (x) =>
+  x
+    .replace(/^i can /i, "")
+    .replace(/^(?:explain|say|tell|describe|show|know) that /i, "")
+    .replace(/^(?:explain|say|tell|describe|show) (why|how|what|which|where|when|who) /i, "$1 ")
+    .replace(/^./, (c) => c.toUpperCase());
 const fxLearnList = (L) =>
   L.length
     ? `<details class="fxlearn fxfold"><summary>What you will learn</summary><ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></details>`
@@ -9564,6 +9613,8 @@ const FXMAIN = [
   "games",
   "roots",
   "big_questions",
+  "again",
+  "teach",
   "quiz",
 ];
 const FXSTAGE = {
@@ -9576,13 +9627,16 @@ const FXSTAGE = {
   story: "Think",
   roots: "Think",
   big_questions: "Think",
+  again: "Think",
+  teach: "Teach",
   explanations: "Learn",
   sims: "Learn",
   how_we_found_out: "Learn",
   games: "Play",
   quiz: "Test",
 };
-// the parts of a unit's Main flow (Required and Recommended, plus the story, and an Optional experiment, activity and game when
+// the parts of a unit's Main flow (Required and Recommended, plus the story, the opening question asked again, teaching it, and
+// an Optional experiment, activity and game when
 // the unit has no other of that kind) or Optional tab (everything else), in the order they are taught there (indexes into the
 // unit's parts)
 const fxTabOrder = (u, SL, f) => {
@@ -9591,7 +9645,7 @@ const fxTabOrder = (u, SL, f) => {
       const i = FXMAIN.indexOf(k);
       return k === "mine" ? FXMAIN.length : i < 0 ? FXMAIN.indexOf("games") + 0.5 : i;
     },
-    inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || s.kind === "story" || s.kind === "mine",
+    inMain = (s) => fxTierOf(u.id, s.id) !== "opt" || ["story", "again", "teach", "mine"].includes(s.kind),
     pick = SL.map((s, i) => i).filter((i) => inMain(SL[i])),
     main = ["activities", "experiments", "games"]
       .map((k) => SL.findIndex((s, i) => s.kind === k && !pick.some((j) => SL[j].kind === k)))
@@ -9849,6 +9903,7 @@ function fxShowSection(si, ci) {
           ? `<div class="fxnext"><p class="fxsm">That is the end of the path. What comes next is optional: more core ideas and extra parts, for when there is time and interest.</p><button class="btn big fxstart" data-fx="deeper">${icon("next")}Optional: go deeper</button></div>`
           : `<button class="btn big fxstart" data-fx="map">${icon("check")}Back to the unit</button>`,
     );
+  loopFill();
   FXOBS = [reading];
   if (ci > 0) li.querySelector(`.fxc[data-i="${Math.min(ci, last)}"]`)?.scrollIntoView({ block: "start" });
   else fxHoldRow(li, place);
@@ -9880,6 +9935,7 @@ function fxClose(back) {
   FXPUSHED = false;
   FXDIRECT = false;
   clearInterval(FXTICK);
+  teachStop();
   save();
   voxCtl("stop");
   fxUnwatch();
@@ -9903,7 +9959,7 @@ function fxCardText(sec) {
   if (c?.step) return c.step.kid;
   // the whole card as it reads on screen in this mode, without its labels ("Part 2 of 36", "ACTIVITY")
   const el = sec.querySelector(".fxtxt,.fxflip")?.cloneNode(true);
-  el?.querySelectorAll(`.fxeb,.fxkp`).forEach((x) => x.remove());
+  el?.querySelectorAll(`.fxeb,.fxkp,.fxloop,[hidden]`).forEach((x) => x.remove());
   return readable(el);
 }
 // a question's right answer, in words
@@ -11172,6 +11228,273 @@ Object.assign(ACT, {
   },
   pzcell(b, e, a, k) {
     pzCell(+b.dataset.i);
+  },
+});
+
+/* The loop of a unit: the opening question is asked before anything is explained, asked again when the learning is done, and
+   then the child teaches it to someone (12-teach.js). A unit has it when its intro has `again`, the question as it is asked the
+   second time, and `answer`, the idea a true answer holds. That is only for IAm to check by: no screen shows it. What they said
+   is kept in S.fx.idea[unit]: { q, first, last, skip, feel, why, check, iam }, where check is what IAm made of the last answer
+   ("same", "other" or "unsure") and iam is what he said about it. An answer that is not there yet brings the unit back in the
+   refresher (rfMix), without a word about mistakes. An answer is
+   { t: words, pad: it has a drawing, pic: a photo, d: the day, by: "iam" when it was said to IAm }. */
+const loopOn = (u) => !!u.intro?.again;
+// a place in a card that is filled when the card is on the screen, and again whenever the child does something in it
+const loopBox = (kind) => `<div class="fxloop" data-loop="${kind}"></div>`;
+const ideaOf = (id) => fxSt().idea[id] || {};
+const ideaPad = (id, w) => `unit|${id}#idea|${w}`;
+const IDEAFEEL = {
+  changed: "My idea changed",
+  more: "I know more now",
+  same: "I still think the same",
+  unsure: "I'm less sure now",
+};
+function loopFill() {
+  const u = FXU,
+    d = document.getElementById("fxDlg");
+  if (!u || !d) return;
+  d.querySelectorAll(".fxloop").forEach((x) => {
+    x.innerHTML = x.dataset.loop === "teach" ? teachHtml(u) : ideaHtml(u, x.dataset.loop);
+  });
+  if (!d.querySelector('[data-loop="teach"]')) teachStop(); // gone on to another part while recording: what was said is kept
+  // what the unit is about, and its picture, wait until the child has said what they think, or skipped it
+  const more = d.querySelector(".ideamore"),
+    H = ideaOf(u.id);
+  if (more) more.hidden = loopOn(u) && !H.first && !H.skip;
+  initPads();
+}
+// the same, when the card has changed so much that the page would jump: the card's start comes back into view
+function loopShow() {
+  loopFill();
+  document.querySelector("#fxDlg .fxpart:has(.fxloop)")?.scrollIntoView({ block: "start" });
+}
+function ideaShown(u, w) {
+  const x = ideaOf(u.id)[w],
+    pics = [x.pad && padSrc(ideaPad(u.id, w)), x.pic && "/_blob/" + x.pic].filter(Boolean);
+  return `<div class="ideaone"><span class="fxmeta">${w === "first" ? "First" : "Now"} · ${esc(fmt(x.d))}</span>${x.t ? `<p>${esc(x.t)}</p>` : ""}${pics.map((p) => `<img src="${esc(p)}" alt="What they drew">`).join("")}</div>`;
+}
+function ideaHtml(u, w) {
+  const H = ideaOf(u.id),
+    draft = (ui.idea || {})[u.id + w];
+  if (!draft?.open && (H[w] || (w === "first" && H.skip))) return w === "first" ? ideaKept(u) : ideaBoth(u);
+  const words = draft?.t ?? H[w]?.t ?? "";
+  return `${
+    w === "first"
+      ? `<p><b>What do you think?</b> There's no right or wrong yet. We'll ask you this again when you finish learning, so you can see how your idea grew.</p>`
+      : `<p>${H.first ? `You answered this on ${esc(fmt(H.first.d))}. Answer it afresh, and then we'll show you what you said.` : "What do you think now?"}</p>`
+  }
+    <textarea class="inp" rows="3" data-idea="${w}" aria-label="Your idea" placeholder="Type your idea here">${esc(words)}</textarea>
+    <div class="fxrow">${TUT_RECOGNISE ? `<button class="btn soft sm" data-fx="dictate" aria-pressed="false">🎤 Say it</button>` : ""}<button class="btn soft sm" data-fx="ideadraw" data-w="${w}">✏️ Draw it</button>${ASSETS ? `<label class="btn soft sm pointer">📷 Photo<input type="file" accept="image/*" data-ideapic="${w}" hidden></label>` : ""}</div>
+    ${draft?.draw || H[w]?.pad ? `<canvas class="pad" data-pad="${esc(ideaPad(u.id, w))}"></canvas><button class="link sm" data-fx="ideaclear" data-w="${w}">Clear the drawing</button>` : ""}
+    ${draft?.pic || H[w]?.pic ? `<p class="fxsm">📷 Your photo is added.</p>` : ""}
+    <div class="fxrow"><button class="btn" data-fx="ideasave" data-w="${w}">Save my idea</button><button class="link" data-fx="ideaskip" data-w="${w}">Skip</button></div>`;
+}
+// the opening card once it is answered or skipped
+function ideaKept(u) {
+  const H = ideaOf(u.id);
+  if (!H.first) return `<button class="link sm" data-fx="ideaedit" data-w="first">Say what you think</button>`;
+  return `${ideaShown(u, "first")}${H.last ? "" : `<p class="fxsm">Kept for later. <button class="link sm" data-fx="ideaedit" data-w="first">Change it</button></p>`}`;
+}
+// with AI credits IAm reads the last answer, and puts right then and there what is mixed up
+function ideaIam(u) {
+  const H = ideaOf(u.id);
+  if (H.iam) return `<div class="teachiam">${iamFace("mini")}<p>${esc(H.iam)}</p></div>`;
+  if (!H.last.t || !fxTutorOn()) return "";
+  return `<button class="btn soft sm" data-fx="ideaiam"${ui.ideaBusy ? " disabled" : ""}>${ui.ideaBusy ? "IAm is reading…" : "Ask IAm to check"}</button><p class="fxsm">Your words go to Claude, an AI made by Anthropic, without your name. Uses AI Tutor credits.</p>`;
+}
+// the idea is not there yet: IAm found something mixed up, or the child is not sure
+const ideaMixed = (id) => {
+  const H = ideaOf(id);
+  return H.check ? H.check !== "same" : H.feel === "unsure";
+};
+// that brings the unit back in the refresher; taken back when neither the answer nor the child's lesson is mixed up any more
+function ideaMark(u) {
+  const k = "unit|" + u.id;
+  if (ideaMixed(u.id)) rfMix(k, true);
+  else if (!taughtOf(u.id).some(taughtMixed)) rfMix(k, false);
+  save();
+}
+// the two answers side by side, what IAm says, and what the child makes of it
+function ideaBoth(u) {
+  const H = ideaOf(u.id),
+    chips = H.first ? IDEAFEEL : { more: IDEAFEEL.more, unsure: "I'm not sure" };
+  return `<div class="ideatwo">${H.first ? ideaShown(u, "first") : ""}${ideaShown(u, "last")}</div>${ideaIam(u)}
+    <p><b>${H.first ? "What happened to your idea?" : "How sure are you now?"}</b></p><div class="fxrow">${Object.entries(
+      chips,
+    )
+      .map(
+        ([k, v]) =>
+          `<button class="chip" data-fx="ideafeel" data-v="${k}" aria-pressed="${H.feel === k}">${v}</button>`,
+      )
+      .join("")}</div>
+    ${H.feel ? `<label class="fxnote"><b>What made you think so?</b><textarea rows="2" data-idea="why" placeholder="One line is enough">${esc(H.why || "")}</textarea></label>` : ""}
+    ${ideaMixed(u.id) ? `<p>Ideas take time to grow. We'll come back to this one together in the refresher.</p><button class="link sm" data-fx="idealook">Look at the core ideas</button>` : ""}
+    ${H.iam ? "" : `<button class="link sm" data-fx="ideaedit" data-w="last">Change my answer</button>`}`;
+}
+// what is being typed is kept as it is typed, so leaving the card does not lose it
+function ideaType(e) {
+  const w = e.target.dataset?.idea;
+  if (!w || !FXU) return;
+  if (w === "why") {
+    fxSt().idea[FXU.id].why = e.target.value;
+    return save();
+  }
+  ideaDraft(w).t = e.target.value;
+}
+function ideaDraft(w) {
+  ui.idea = ui.idea || {};
+  return (ui.idea[FXU.id + w] = ui.idea[FXU.id + w] || { open: true });
+}
+// one answer joins the record; said to IAm or given on the card, it is kept in the same place
+function ideaKeep(u, w, x) {
+  fxSt().idea[u.id] = { ...ideaOf(u.id), q: u.intro.again, [w]: { d: today, ...x } };
+  if (w === "last") loopDone(u, "again");
+  save();
+}
+// "The same question again" and "You're the teacher" are done when the child has done them, however short a time it took
+function loopDone(u, part) {
+  const D = (fxSt().done[u.id] = fxSt().done[u.id] || {});
+  D["man:" + part] = 1;
+  fxStamp(u.id);
+  // its Done button, at the foot of the card, says so
+  const row = document.querySelector(`#fxDlg .fxc .fxrow:has(> [data-fx="did"][data-id="${part}"])`);
+  if (row) row.outerHTML = fxDoneRow(u, { id: part });
+}
+async function ideaPhoto(e) {
+  const w = e.target.dataset?.ideapic,
+    f = e.target.files?.[0];
+  if (!w || !f) return;
+  const u = FXU;
+  toast("Saving photo…");
+  try {
+    ideaDraft(w).pic = (await workAdd(f, { k: "unit|" + u.id, kind: "photo", title: u.intro.again })).id;
+    loopFill();
+  } catch (err) {
+    toast("Couldn't save the photo. Try again.");
+  }
+}
+/* Voice typing: the words the phone hears go into a box, after what is there. It listens through pauses, and stops only when
+   the button is tapped again. */
+let DICT = null;
+function dictateStop() {
+  const D = DICT;
+  DICT = null;
+  D?.b.setAttribute("aria-pressed", false);
+  try {
+    D?.r.stop();
+  } catch (e) {}
+}
+function dictate(ta, b) {
+  const again = DICT?.b === b;
+  dictateStop();
+  if (again) return;
+  iamHush();
+  const D = (DICT = { b, base: ta.value.trim() });
+  b.setAttribute("aria-pressed", true);
+  const listen = () => {
+    const r = (D.r = new TUT_RECOGNISE());
+    r.lang = "en-IN";
+    r.interimResults = true;
+    r.onresult = (e) => {
+      ta.value = [
+        D.base,
+        [...e.results]
+          .map((x) => x[0].transcript)
+          .join(" ")
+          .trim(),
+      ]
+        .filter(Boolean)
+        .join(" ");
+      ta.dispatchEvent(new Event("input", { bubbles: true }));
+    };
+    r.onerror = (e) => {
+      if (["no-speech", "aborted"].includes(e.error)) return;
+      toast("The microphone couldn't listen. Allow it in your browser's settings, or type instead.", 5000);
+      if (DICT === D) dictateStop();
+    };
+    r.onend = () => {
+      if (DICT !== D) return;
+      if (!ta.isConnected) return dictateStop();
+      D.base = ta.value.trim();
+      setTimeout(() => DICT === D && listen(), 250);
+    };
+    try {
+      r.start();
+    } catch (e) {
+      dictateStop();
+    }
+  };
+  listen();
+}
+Object.assign(FXACT, {
+  dictate(b) {
+    dictate(b.closest(".fxloop").querySelector("textarea"), b);
+  },
+  ideadraw(b) {
+    ideaDraft(b.dataset.w).draw = true;
+    dictateStop();
+    loopFill();
+  },
+  ideaclear(b, { u }) {
+    padClear(ideaPad(u.id, b.dataset.w));
+    save();
+    loopFill();
+  },
+  ideasave(b, { u }) {
+    const w = b.dataset.w,
+      D = ideaDraft(w),
+      old = ideaOf(u.id)[w] || {},
+      t = (D.t ?? old.t ?? "").trim(),
+      pad = !!padSrc(ideaPad(u.id, w)),
+      pic = D.pic || old.pic || "";
+    if (!t && !pad && !pic) return toast("Say, type or draw what you think first.");
+    dictateStop();
+    delete ui.idea[u.id + w];
+    ideaKeep(u, w, { t, pad, pic });
+    smallWin();
+    loopShow();
+  },
+  ideaskip(b, { u }) {
+    const w = b.dataset.w;
+    dictateStop();
+    if (ui.idea) delete ui.idea[u.id + w];
+    if (w === "first") fxSt().idea[u.id] = { ...ideaOf(u.id), skip: today };
+    else if (!ideaOf(u.id).last) {
+      loopDone(u, "again");
+      save();
+      return document.querySelector("#fxDlg .fxnext .btn")?.click();
+    }
+    save();
+    loopFill();
+  },
+  ideaedit(b) {
+    ideaDraft(b.dataset.w);
+    loopFill();
+  },
+  idealook(b, { u }) {
+    fxOpen(u.id, false, "", "", "explanations");
+  },
+  async ideaiam(b, { u }) {
+    const H = ideaOf(u.id);
+    ui.ideaBusy = true;
+    loopFill();
+    try {
+      const r = await iamReads(u, H.last.t);
+      if (!r?.say) throw new Error("empty");
+      fxSt().idea[u.id].iam = String(r.say).slice(0, 700);
+      fxSt().idea[u.id].check = r.now === "same" || r.now === "other" ? r.now : "unsure";
+      ideaMark(u);
+    } catch (e) {
+      toast(aiError(e), 5000);
+    }
+    ui.ideaBusy = false;
+    loopFill();
+  },
+  ideafeel(b, { u }) {
+    fxSt().idea[u.id].feel = b.dataset.v;
+    ideaMark(u);
+    sfx("tap");
+    loopFill();
   },
 });
 
@@ -16990,6 +17313,554 @@ Object.assign(ACT, {
   },
   strmprint(b) {
     printDoc(codePrintDoc(strmItems().find((x) => x.id === b.dataset.id)));
+  },
+});
+
+/* "You're the teacher": the child teaches the unit to someone, in their own words. Without AI it is a voice recording, made
+   straight through with nothing interrupting. With AI credits IAm is the student: he listens to the end, then asks about at
+   most two things that were mixed up, and says what he learned. Either way it joins the gallery as an entry in S.work with
+   kind "taught": { to: who was taught, secs, points: what to listen for, heard: the parent's word on it }, and with IAm
+   { talk, learned, check: what was mixed up }. A recording waits on the phone (the "dk-voice" database, id "voice:…") until it
+   has reached the account. What was mixed up brings the unit back in the refresher (rfMix). */
+const TEACHMAX = 180; // seconds: long enough for a lesson, short enough to send on WhatsApp
+const TEACHTO = {
+  adult: "A grown-up",
+  grand: "A grandparent",
+  kin: "Brother or sister",
+  friend: "A friend",
+  toy: "A toy",
+  none: "Just record it",
+};
+const isTaught = (w) => w.kind === "taught";
+const isVoiceHere = (w) => String(w.id).startsWith("voice:");
+const taughtOf = (id) => (S.work || []).filter((w) => isTaught(w) && w.k === "unit|" + id);
+const clockOf = (s) => `${Math.floor(s / 60)}:${String(Math.round(s) % 60).padStart(2, "0")}`;
+// the recordings kept on this phone: one read, write or delete
+function voiceDb(mode, act) {
+  return new Promise((ok, no) => {
+    const o = indexedDB.open("dk-voice", 1);
+    o.onupgradeneeded = () => o.result.createObjectStore("v");
+    o.onerror = () => no(o.error);
+    o.onsuccess = () => {
+      const t = o.result.transaction("v", mode),
+        q = act(t.objectStore("v"));
+      t.oncomplete = () => {
+        o.result.close();
+        ok(q.result);
+      };
+      t.onerror = t.onabort = () => {
+        o.result.close();
+        no(t.error);
+      };
+    };
+  });
+}
+const voiceDel = (id) => voiceDb("readwrite", (v) => v.delete(id)).catch(() => {});
+// the file of a gallery entry, wherever it is kept
+async function workBlob(w) {
+  if (isVoiceHere(w)) {
+    const f = await voiceDb("readonly", (v) => v.get(w.id));
+    if (!f) throw new Error("not on this phone");
+    return f;
+  }
+  const r = await fetch("/_blob/" + encodeURIComponent(w.id));
+  if (!r.ok) throw new Error("not loaded");
+  return r.blob();
+}
+// recordings that have not reached the account go now; one that can't stays on the phone and is tried again next time
+let voiceBusy = false;
+async function voicesSend() {
+  if (!ASSETS || voiceBusy) return;
+  voiceBusy = true;
+  const acct = ACC;
+  try {
+    for (const w of (S.work || []).filter(isVoiceHere)) {
+      const f = await workBlob(w).catch(() => null);
+      if (!f) continue; // recorded on another phone, which will send it
+      const r = await ASSETS.upload(f),
+        old = w.id;
+      if (ACC !== acct) return;
+      const now = S.work.find((x) => x.id === old);
+      if (!now) ASSETS.delete(r.id).catch(() => {});
+      else now.id = r.id;
+      if (await saveNow()) await voiceDel(old);
+    }
+  } catch (e) {
+    // no connection: it stays on the phone
+  } finally {
+    voiceBusy = false;
+  }
+}
+
+/* Recording */
+// the kind of sound file: the one most phones and WhatsApp can play comes first
+const VOICETYPES = ["audio/mp4;codecs=mp4a.40.2", "audio/mp4", "audio/webm;codecs=opus", "audio/ogg;codecs=opus"];
+let REC = null; // the recording going now: { r, at, tick }
+const teachSt = (u) => (ui.teach?.u === u.id ? ui.teach : (ui.teach = { u: u.id, to: "" }));
+async function teachStart(u) {
+  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder)
+    return toast("This browser can't record sound. You can still teach someone, then tap Done.", 6000);
+  dictateStop();
+  iamHush();
+  voxCtl("stop");
+  let mic;
+  try {
+    mic = await navigator.mediaDevices.getUserMedia({ audio: true });
+  } catch (e) {
+    return toast("Allow the microphone for DeepKids in your browser's settings, then tap Start again.", 6000);
+  }
+  if (REC || FXU !== u || !document.getElementById("fxDlg")?.open) return mic.getTracks().forEach((t) => t.stop());
+  const type = VOICETYPES.find((t) => MediaRecorder.isTypeSupported(t)),
+    r = new MediaRecorder(mic, { ...(type ? { mimeType: type } : {}), audioBitsPerSecond: 32000 }),
+    bits = [],
+    T = teachSt(u);
+  REC = { r, at: Date.now() };
+  r.ondataavailable = (e) => e.data.size && bits.push(e.data);
+  r.onstop = () => {
+    mic.getTracks().forEach((t) => t.stop());
+    clearInterval(REC.tick);
+    T.take = { blob: new Blob(bits, { type: r.mimeType.split(";")[0] }), secs: (Date.now() - REC.at) / 1000 };
+    REC = null;
+    loopShow();
+  };
+  r.start(1000);
+  REC.tick = setInterval(() => {
+    const s = (Date.now() - REC.at) / 1000,
+      c = document.querySelector("#fxDlg .teachclock");
+    if (c) c.textContent = clockOf(s);
+    if (s >= TEACHMAX) teachStop();
+  }, 500);
+  loopShow();
+}
+// also when the unit is closed half-way: what was said is kept, and waits there to be listened to
+function teachStop() {
+  if (REC?.r.state === "recording") REC.r.stop();
+}
+// the three or four things a lesson should hold, for the parent who listens
+const teachPoints = (u) => (u.outcomes || []).slice(0, 4).map(canLine);
+function taughtAdd(u, w) {
+  const x = {
+    date: today,
+    at: Date.now(),
+    k: "unit|" + u.id,
+    kind: "taught",
+    title: u.title.split(":")[0].trim(),
+    points: teachPoints(u),
+    ...w,
+  };
+  S.work = [...(S.work || []), x];
+  loopDone(u, "teach");
+  save();
+  return x;
+}
+async function teachKeep(u) {
+  const T = teachSt(u),
+    { blob, secs } = T.take,
+    id = "voice:" + newId();
+  try {
+    await voiceDb("readwrite", (v) => v.put(blob, id));
+  } catch (e) {
+    return toast("Couldn't keep it on this phone. Share it now, so it isn't lost.", 6000);
+  }
+  T.take = null;
+  taughtAdd(u, { id, type: blob.type, to: T.to || "none", secs: Math.round(secs) });
+  celebrate();
+  toast("Kept in the gallery");
+  loopShow();
+  voicesSend();
+}
+
+/* What was taught, as it is shown on the unit, in the gallery and to the parent */
+// what was still mixed up when a lesson with IAm ended
+const pupOpenLeft = (w) => (w.check || []).filter((c) => c.now === "open").map((c) => c.look);
+// something in this lesson was mixed up, and no parent has said otherwise
+const taughtMixed = (w) => (w.heard?.v === "mix" || !!w.check?.length) && w.heard?.v !== "ok";
+const teachList = (L) => `<ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
+function taughtHtml(w) {
+  return `${
+    w.talk
+      ? `${w.learned?.length ? `<p><b>What IAm learned</b></p>${teachList(w.learned)}` : ""}${pupOpenLeft(w).length ? `<p><b>To check together</b></p>${teachList(pupOpenLeft(w))}` : ""}<details class="taughttalk"><summary>Read the whole lesson</summary>${w.talk.map((m) => `<p><b>${m.r === "me" ? "Teacher" : "IAm"}:</b> ${esc(m.t)}</p>`).join("")}</details>`
+      : `<div class="voicebox"><button class="btn soft sm" data-act="voiceplay" data-id="${esc(w.id)}">▶ Listen${w.secs ? ` · ${clockOf(w.secs)}` : ""}</button></div>`
+  }
+  <div class="row"><button class="btn line sm" data-act="taughtshare" data-id="${esc(w.id)}">${icon("share")}Share</button><span class="xs muted">Ask a grown-up before you share.</span></div>`;
+}
+function taughtHeard(w) {
+  if (!w.heard) return "";
+  return w.heard.v === "ok"
+    ? "❤️ A grown-up heard your lesson."
+    : "❤️ A grown-up heard your lesson. Let's look at this one again together.";
+}
+function teachHtml(u) {
+  const T = teachSt(u),
+    old = taughtOf(u.id);
+  if (REC)
+    return `<div class="teachrec" role="status"><span class="teachdot"></span><b class="teachclock">0:00</b><p>Take your time. Nobody will interrupt.</p><button class="btn big" data-fx="teachstop">I've finished</button></div>`;
+  if (T.take)
+    return `<p><b>Listen to your lesson.</b></p><audio controls src="${(T.take.url ||= URL.createObjectURL(T.take.blob))}"></audio><div class="fxrow"><button class="btn" data-fx="teachkeep">Keep it</button><button class="btn soft" data-fx="teachagain">Try again</button></div>`;
+  const pics = u.explanations
+    .map((x, i) => [x, fxImg(u, "expl." + i, x.concept, "fxsq")])
+    .filter(([, p]) => p)
+    .slice(0, 4);
+  return `${old.map((w) => `<div class="card">${`<b>${w.to === "iam" ? "You taught IAm" : "Your lesson"} · ${esc(fmt(w.date))}</b>`}${taughtHtml(w)}${w.heard ? `<p class="fxsm">${taughtHeard(w)}</p>` : ""}</div>`).join("")}
+    <p>${old.length ? "You can teach it again, to someone else." : "Tell someone what you found out, in your own way. You can show them something too: a drawing, a leaf, whatever helps."}</p>
+    <p><b>Who will you teach?</b></p>
+    <div class="fxrow">${Object.entries(TEACHTO)
+      .map(
+        ([k, v]) => `<button class="chip" data-fx="teachto" data-v="${k}" aria-pressed="${T.to === k}">${v}</button>`,
+      )
+      .join("")}</div>
+    ${pics.length ? `<p><b>Pictures to help you remember</b></p><div class="teachpics">${pics.map(([x, p]) => `<figure>${p}<figcaption>${esc(x.concept.split(":")[0])}</figcaption></figure>`).join("")}</div>` : ""}
+    <button class="btn big" data-fx="teachstart">🎤 Start teaching</button>
+    <p class="fxsm">Your voice is recorded, up to ${TEACHMAX / 60} minutes. Only your family can hear it.</p>
+    <div class="teachiam">${iamFace("mini")}<div><b>Or teach IAm</b><p class="fxsm">He will be your student. Uses AI Tutor credits.</p><button class="btn soft sm" data-fx="teachiam">Teach IAm</button></div></div>
+    ${old.length ? "" : `<button class="link sm" data-fx="teachskip">Skip</button>`}`;
+}
+
+/* The parent's listen: the next morning in the prep, on Today and under the bell, for three days */
+const teachDue = () =>
+  (S.work || []).filter((w) => isTaught(w) && !w.heard && w.date < today && w.date >= addDays(today, -3));
+function teachAsk(w) {
+  const kid = S.child || "Your child",
+    when = w.date === addDays(today, -1) ? "yesterday" : "on " + fmt(w.date);
+  return `<section class="card r-you teachask" data-w="${esc(w.id)}"><b class="heading">${esc(kid)} taught ${w.to === "iam" ? "IAm" : "a lesson"} ${when}: ${esc(w.title)}</b>
+    <p class="sm">${w.to === "adult" ? "If you were the one being taught, you have heard it already. Was anything mixed up?" : w.talk ? "Read what was said." : "Give it a listen."}</p>
+    ${taughtHtml(w)}
+    ${w.points?.length ? `<details class="taughttalk"><summary>What to listen for</summary>${teachList(w.points)}</details>` : ""}
+    <p class="sm">First tell them one thing you loved. If something was mixed up, talk about it together, and ask before you correct.</p>
+    <input class="inp" data-teachnote maxlength="200" aria-label="What was mixed up" placeholder="What was mixed up? (if you like)">
+    <div class="row"><button class="btn sm" data-act="taughtheard" data-id="${esc(w.id)}" data-v="ok">No mistakes</button><button class="btn soft sm" data-act="taughtheard" data-id="${esc(w.id)}" data-v="mix">Some mistakes</button><button class="btn line sm" data-act="taughtheard" data-id="${esc(w.id)}" data-v="unsure">Not sure</button></div></section>`;
+}
+const teachAsks = () => teachDue().map(teachAsk).join("");
+
+/* Teaching IAm */
+let PUP = null; // the lesson going now: { u, step, said, doubts, at, talk, w, busy, err }
+const pupBox = () => document.getElementById("fxPupil");
+function pupOpen(u) {
+  if (!fxTutorOn()) {
+    toast("Teaching IAm uses AI Tutor credits. Top them up here.", 5000);
+    fxClose();
+    return openSheet({ mode: "billing" });
+  }
+  let d = pupBox();
+  if (!d) {
+    d = document.createElement("dialog");
+    d.id = "fxPupil";
+    d.className = "fxchat";
+    document.body.appendChild(d);
+    d.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-pup]");
+      if (b) PUPACT[b.dataset.pup](b);
+    });
+    d.addEventListener("click", taughtTap);
+    d.addEventListener("close", () => {
+      dictateStop();
+      iamHush();
+      loopFill();
+    });
+  }
+  PUP = { u, step: "listen", doubts: [], at: 0, talk: [] };
+  pupDraw();
+  d.showModal();
+}
+function pupDraw() {
+  const P = PUP,
+    d = pupBox(),
+    mic = TUT_RECOGNISE ? `<button class="btn soft" data-pup="mic" aria-pressed="false">🎤 Speak</button>` : "",
+    box = (hint) => `<textarea class="inp" rows="6" aria-label="${hint}" placeholder="${hint}"></textarea>`,
+    name = esc(P.u.title.split(":")[0]);
+  const body = P.busy
+    ? `<p class="fxm ai">${P.step === "listen" ? "Thank you, teacher. Let me think about what you said…" : "Hmm, let me think…"}</p>`
+    : P.err
+      ? `<p class="fxm ai">${esc(P.err)}</p><p class="sm">Your lesson is safe in the gallery.</p><button class="btn" data-pup="retry">Try again</button><button class="link" data-pup="x">Close</button>`
+      : P.step === "listen"
+        ? `<h2 class="tuttitle">Today you teach me about “${name}”</h2><p>Tell me everything in your own way. I won't say a word until you tap the red button.</p>${box("Speak or type your lesson here")}${mic}<button class="btn big" data-pup="taught">I've finished teaching</button><p class="tutnote">Your child's words go to Claude (an AI made by Anthropic) and, for IAm's voice, to Google. We never send your child's name. The microphone uses your browser's own voice typing.</p>`
+        : P.step === "doubt"
+          ? `<p class="fxm ai">${esc(P.doubts[P.at].doubt)}</p>${box("Speak or type your answer")}${mic}<button class="btn big" data-pup="answer">Tell IAm</button><button class="link" data-pup="answer" data-v="skip">I'm not sure</button>`
+          : `<h2 class="tuttitle">Thank you, teacher!</h2><p>${P.w.learned.length ? "Here is what I learned from you today:" : "I loved listening to you today."}</p>${P.w.learned.length ? teachList(P.w.learned) : ""}
+            ${pupOpenLeft(P.w).length ? `<p><b>Let's check this together later:</b></p>${teachList(pupOpenLeft(P.w))}<button class="btn soft sm" data-pup="look">Look at it again</button>` : ""}
+            <button class="btn big" data-pup="x">Finish</button><button class="link" data-act="taughtshare" data-id="${esc(P.w.id)}">Share what IAm learned</button>`;
+  d.innerHTML = `<div class="fxcbox"><div class="fxchead">${iamFace("big")}<b>IAm, your student</b><span class="fxsm"></span><button class="fxx" data-pup="x" aria-label="Close">✕</button></div><div class="fxmsgs pupil">${body}</div></div>`;
+}
+// what the unit says is so, for telling a mix-up from a different way of saying it
+function pupFacts(u) {
+  return `UNIT: ${u.title}. ${u.summary.text}
+WHAT THE UNIT TEACHES:
+${u.explanations.map((x, i) => `[${i}] ${x.concept}: ${String(x.definition || "")} ${String(x.description || "").slice(0, 700)}`).join("\n")}
+STILL ARGUED ABOUT OR NOT KNOWN (any view on these is fine, never a mistake): ${[...(u.challenging || []).map((c) => c.claim), ...(u.open_questions || []).map((q) => q.q)].filter(Boolean).join(" | ")}`;
+}
+const PUPSTUDENT = (age) =>
+  `You are IAm, and today you are the STUDENT. A child of about ${age} has just taught you a lesson they learned. You are curious, warm and grateful. You speak in short, plain sentences to the child, as "you". A living being is "she", "he", "they" or "who", never "it". Never say "wrong", "mistake" or "incorrect". The child's words were often typed by a phone that mishears, above all Indian accents.`;
+async function pupAskAI(u, prompt, said) {
+  return SAMPLE.json(prompt, {
+    modelTier: "default",
+    consented: true,
+    purpose: "IAm will read what your child said and answer, using Claude, an AI model made by Anthropic.",
+    log: { kind: "tutor", question: said.slice(0, 500), place: "tutor:" + u.id },
+  });
+}
+// IAm reads the child's last answer to the unit's big question: the idea counts, never the wording
+const iamReads = (u, said) =>
+  pupAskAI(
+    u,
+    `You are IAm, a warm teacher. A child of about ${S.age || 8} has finished a unit and answered its big question. Speak to the child as "you", in short, plain sentences. A living being is "she", "he", "they" or "who", never "it". Never say "wrong", "mistake" or "incorrect". The words were often typed by a phone that mishears, above all Indian accents.
+
+${pupFacts(u)}
+
+THE BIG QUESTION: ${u.intro.again}
+THE IDEA A TRUE ANSWER HOLDS (for you only): ${u.intro.answer}
+THE CHILD'S ANSWER: """${said}"""
+
+Judge only whether the child has the idea. There are many true ways to say it: other words, another example, only part of it, or a short answer are all fine, and nothing has to match the wording above.
+"now": "same" if the heart of the idea is there and nothing goes against it. A view on anything still argued about is "same" too. "other" if something in it goes against the idea. "unsure" if they say they don't know, or you can't tell what they meant.
+"say": 2 to 4 short sentences. First the part they have understood, in their own words. Then, only if something is mixed up, say plainly how it really is and why, reminding them of something they did or saw in this unit. If it is all true, add nothing to correct. No question at the end.
+Return only JSON: {"now":"same","say":"…"}`,
+    said,
+  );
+const pupLines = (L, n) =>
+  (Array.isArray(L) ? L : [])
+    .map((x) => String(x).trim().slice(0, 240))
+    .filter(Boolean)
+    .slice(0, n);
+// the lesson is over: is there anything to ask? Nothing mixed up means nothing is asked
+async function pupListen() {
+  const P = PUP,
+    r = await pupAskAI(
+      P.u,
+      `${PUPSTUDENT(S.age || 8)}
+
+${pupFacts(P.u)}
+
+THE CHILD'S LESSON, in full:
+"""${P.said}"""
+
+Find only what the child said that goes against what the unit teaches. Something left out is not a mix-up. A simple way of saying it, a view, or anything on the "still argued about" list is not a mix-up. If you are not sure, it is not a mix-up. Keep at most the two that matter most.
+For each, write "said" (the child's own words, short) and "doubt": one question a student would really ask, 1 to 3 short sentences, that reminds them of something they met in this unit and helps them see it for themselves. Never give the answer. If the words look misheard by the phone, make the doubt "Did you say …?".
+"learned": 2 to 4 short sentences, each starting "I learned that", of true things the child really said. Leave out anything mixed up, and add nothing they did not say.
+Return only JSON: {"doubts":[{"said":"…","doubt":"…"}],"learned":["…"]}`,
+      P.said,
+    );
+  P.doubts = (Array.isArray(r?.doubts) ? r.doubts : [])
+    .filter((x) => x?.doubt)
+    .slice(0, 2)
+    .map((x) => ({ said: String(x.said || "").slice(0, 200), doubt: String(x.doubt).slice(0, 400) }));
+  P.w.learned = pupLines(r?.learned, 4);
+}
+// the doubts are answered: which are clear now, and which are left open to look at together
+async function pupClose() {
+  const P = PUP,
+    r = await pupAskAI(
+      P.u,
+      `${PUPSTUDENT(S.age || 8)}
+
+${pupFacts(P.u)}
+
+THE CHILD'S LESSON:
+"""${P.said}"""
+
+You asked about these, and the child answered:
+${P.doubts.map((x, i) => `${i + 1}. They had said: "${x.said}". You asked: "${x.doubt}" They answered: "${x.answer}"`).join("\n")}
+
+For each number say "now": "right" (the child has put it right), "misheard" (it was only the phone's typing, they never meant it) or "open" (still mixed up, or they are not sure). Also "look": one short, kind sentence naming what to look at again together, without giving the answer and without blame, such as "Where the birds find food in winter", and "card": the [number] of the unit's idea it belongs to.
+"learned": 2 to 5 short sentences, each starting "I learned that", of true things the child said in the lesson or the answers. Nothing that is still open, and nothing they did not say.
+Return only JSON: {"results":[{"n":1,"now":"right","look":"…","card":0}],"learned":["…"]}`,
+      P.doubts.map((x) => x.answer).join(" | "),
+    );
+  P.w.check = P.doubts
+    .map((x, i) => {
+      const o = (Array.isArray(r?.results) ? r.results : []).find((y) => +y?.n === i + 1) || {};
+      return {
+        said: x.said,
+        now: ["right", "misheard"].includes(o.now) ? o.now : "open",
+        look: String(o.look || x.said).slice(0, 200),
+        card: P.u.explanations[+o.card] ? +o.card : 0,
+      };
+    })
+    .filter((c) => c.now !== "misheard");
+  P.w.learned = pupLines(r?.learned, 5);
+  if (P.w.check.length) rfMix(P.w.k, true);
+}
+async function pupThink(step) {
+  const P = PUP;
+  P.busy = true;
+  P.err = "";
+  pupDraw();
+  try {
+    if (!SAMPLE) throw Object.assign(new Error(), { code: "none" });
+    await step();
+    P.step = step === pupListen && P.doubts.length ? "doubt" : "end";
+  } catch (e) {
+    P.err =
+      e?.code === "needs_plan"
+        ? "The AI Tutor credits have run out. A grown-up can top them up in Settings, under Plan and subscription."
+        : aiError(e);
+    P.again = step;
+  }
+  P.busy = false;
+  P.w.talk = P.talk;
+  save();
+  if (PUP !== P || !pupBox().open) return;
+  pupDraw();
+  if (P.err) return;
+  if (P.step === "doubt") pupSay();
+  else {
+    celebrate();
+    iamSpeak(["Thank you, teacher!", ...P.w.learned].join(" "));
+  }
+}
+function pupSay() {
+  const t = PUP.doubts[PUP.at].doubt;
+  PUP.talk.push({ r: "ai", t });
+  iamSpeak(t);
+}
+const pupWords = () => pupBox().querySelector("textarea").value.trim();
+const PUPACT = {
+  x: () => pupBox().close(),
+  mic: (b) => dictate(pupBox().querySelector("textarea"), b),
+  retry() {
+    iamUnlock();
+    pupThink(PUP.again);
+  },
+  taught() {
+    const t = pupWords();
+    if (t.split(/\s+/).length < 5) return toast("Tell IAm a little more first.");
+    dictateStop();
+    iamUnlock();
+    PUP.said = t;
+    PUP.talk.push({ r: "me", t });
+    PUP.w = taughtAdd(PUP.u, {
+      id: newId(),
+      type: "text/plain",
+      to: "iam",
+      talk: PUP.talk,
+      learned: [],
+      check: [],
+    });
+    pupThink(pupListen);
+  },
+  answer(b) {
+    const P = PUP,
+      t = b.dataset.v === "skip" ? "I'm not sure." : pupWords();
+    if (!t) return toast("Say or type your answer, or tap I'm not sure.");
+    dictateStop();
+    iamUnlock();
+    P.doubts[P.at].answer = t;
+    P.talk.push({ r: "me", t });
+    if (++P.at < P.doubts.length) {
+      pupDraw();
+      return pupSay();
+    }
+    pupThink(pupClose);
+  },
+  look() {
+    const c = PUP.w.check.find((x) => x.now === "open"),
+      id = PUP.u.id;
+    pupBox().close();
+    fxOpen(id, false, "", "expl." + c.card);
+  },
+};
+Object.assign(FXACT, {
+  teachto(b, { u }) {
+    teachSt(u).to = b.dataset.v;
+    sfx("tap");
+    loopFill();
+  },
+  teachstart(b, { u }) {
+    teachStart(u);
+  },
+  teachstop() {
+    teachStop();
+  },
+  teachkeep(b, { u }) {
+    teachKeep(u);
+  },
+  teachagain(b, { u }) {
+    teachSt(u).take = null;
+    loopShow();
+  },
+  teachskip(b, { u }) {
+    loopDone(u, "teach");
+    save();
+    document.querySelector("#fxDlg .fxnext .btn")?.click();
+  },
+  teachiam(b, { u }) {
+    pupOpen(u);
+  },
+});
+// Listen and Share where the app's own click listener does not reach: inside a unit, and in the lesson with IAm
+function taughtTap(e) {
+  const b = e.target.closest('[data-act="voiceplay"],[data-act="taughtshare"]');
+  if (b) ACT[b.dataset.act](b);
+}
+const taughtBy = (b) => (S.work || []).find((w) => w.id === b.dataset.id);
+Object.assign(ACT, {
+  async voiceplay(b) {
+    const w = taughtBy(b);
+    b.disabled = true;
+    try {
+      const a = new Audio(URL.createObjectURL(await workBlob(w)));
+      a.controls = true;
+      b.replaceWith(a);
+      a.play().catch(() => {});
+    } catch (e) {
+      b.disabled = false;
+      toast(
+        w && isVoiceHere(w)
+          ? "This recording is still on the phone it was made on. Open DeepKids there to send it."
+          : "Couldn't load it just now. Check your connection and try again.",
+        5000,
+      );
+    }
+  },
+  // the phone's own share sheet (WhatsApp and the rest); where it can't take a sound file, the file is saved to send by hand
+  async taughtshare(b) {
+    const w = taughtBy(b);
+    if (!w) return;
+    try {
+      if (w.talk) {
+        const text = [
+          `My lesson: ${w.title}`,
+          ...(w.learned?.length
+            ? ["What IAm learned from me:", ...w.learned.map((x) => "• " + x)]
+            : w.talk.filter((m) => m.r === "me").map((m) => m.t)),
+        ].join("\n");
+        if (navigator.share) return await navigator.share({ title: w.title, text });
+        await navigator.clipboard.writeText(text);
+        return toast("Copied. Paste it in a message.", 4000);
+      }
+      const blob = await workBlob(w),
+        ext = { "audio/mp4": "m4a", "audio/webm": "webm", "audio/ogg": "ogg" }[blob.type.split(";")[0]] || "m4a",
+        file = new File([blob], `My lesson - ${w.title.replace(/[^\p{L}\p{N} ]/gu, "")}.${ext}`, { type: blob.type });
+      if (navigator.canShare?.({ files: [file] })) return await navigator.share({ files: [file], title: w.title });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = file.name;
+      a.click();
+      toast("Saved to this phone. Attach it in WhatsApp or any message.", 5000);
+    } catch (e) {
+      if (e?.name === "NotAllowedError") return toast("It's ready. Tap Share once more.");
+      if (e?.name !== "AbortError") toast("Couldn't share it just now. Try again.");
+    }
+  },
+  taughtheard(b) {
+    const w = taughtBy(b),
+      v = b.dataset.v;
+    if (!w) return;
+    const note = b.closest(".teachask")?.querySelector("[data-teachnote]")?.value.trim();
+    w.heard = { v, d: today, ...(note ? { note } : {}) };
+    // the parent's word settles this lesson; another mix-up in the unit still brings it back
+    if (v === "ok" && !taughtOf(w.k.slice(5)).some(taughtMixed) && !ideaMixed(w.k.slice(5))) rfMix(w.k, false);
+    if (v === "mix") rfMix(w.k, true);
+    v === "ok" ? smallWin() : sfx("ok");
+    toast(
+      {
+        ok: `${S.child || "Your child"} will see that you listened`,
+        mix: "This unit comes back in the refresher",
+        unsure: "Here are the core ideas, to read together",
+      }[v],
+      4000,
+    );
+    commit();
+    if (v === "unsure") fxOpen(w.k.slice(5), false, "", "", "explanations");
   },
 });
 
@@ -23971,7 +24842,7 @@ function itemDetail(it, date, upNext) {
   }
   if (it.kind === "prep") {
     const more = it.prep.length - 4;
-    return `<div class="col" style="gap:0">${it.prep
+    return `${it.taught?.length ? `<p class="sm">🎓 ${esc(it.taught.map((w) => w.title).join(", "))}: open the prep to give it a listen.</p>` : ""}<div class="col" style="gap:0">${it.prep
       .slice(0, 4)
       .map(
         (p) =>
@@ -27534,13 +28405,14 @@ function padsHere() {
 const padSrc = (pad) => lsGet(padKey(pad)) || (padWork(pad) ? "/_blob/" + padWork(pad).id : "");
 function padAbout(pad) {
   const [k, id] = padOf(pad),
-    v = answerOf(k, id);
+    v = answerOf(k, id),
+    idea = k.endsWith("#idea") && fxSt().idea[k.slice(5, -5)]?.q; // drawn for a unit's opening question
   return {
     k: k.split("#")[0],
     pad,
     kind: "drawing",
     type: "image/jpeg",
-    title: String(wsAsked(k, id)?.p || "Drawing").slice(0, 70),
+    title: String(idea || wsAsked(k, id)?.p || "Drawing").slice(0, 70),
     date: /^\d{4}-\d\d-\d\d$/.test(v) ? v : today,
   };
 }
@@ -27611,10 +28483,12 @@ const GALTABS = {
   drawing: "Drawings",
   photo: "Photos",
   video: "Videos",
+  taught: "Lessons taught",
   file: "Files",
   loose: "No chapter",
 };
-const workSort = (w) => (w.kind === "drawing" ? "drawing" : isImg(w) ? "photo" : isVid(w) ? "video" : "file");
+const workSort = (w) =>
+  isTaught(w) ? "taught" : w.kind === "drawing" ? "drawing" : isImg(w) ? "photo" : isVid(w) ? "video" : "file";
 function galleryItems() {
   const here = padsHere();
   return [
@@ -27627,7 +28501,7 @@ const workSrc = (w) => (w.here ? lsGet(padKey(w.pad)) : "/_blob/" + esc(w.id));
 // one square: the photo, drawing or video itself, or the file's type; tap to open it
 function upTile(w) {
   const name = esc(w.title || w.name || "Photo");
-  return `<button class="uptile" data-act="post" data-id="${esc(w.id)}" aria-label="${name}, ${esc(fmt(w.date))}">${isImg(w) ? `<img src="${workSrc(w)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'upfile',textContent:'Not loaded'}))">` : isVid(w) ? `<video src="${workSrc(w)}" muted preload="metadata"></video><span class="upplay">▶</span>` : `<span class="upfile">${esc((w.name || "file").split(".").pop().toUpperCase())}</span>`}</button>`;
+  return `<button class="uptile" data-act="post" data-id="${esc(w.id)}" aria-label="${name}, ${esc(fmt(w.date))}">${isImg(w) ? `<img src="${workSrc(w)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'upfile',textContent:'Not loaded'}))">` : isVid(w) ? `<video src="${workSrc(w)}" muted preload="metadata"></video><span class="upplay">▶</span>` : isTaught(w) ? `<span class="upfile uptaught"><i>🎓</i>${name}</span>` : `<span class="upfile">${esc((w.name || "file").split(".").pop().toUpperCase())}</span>`}</button>`;
 }
 const upGrid = (L) => (L.length ? `<div class="upgrid">${L.map(upTile).join("")}</div>` : "");
 function galleryView() {
@@ -27651,13 +28525,13 @@ function postView() {
   const L = galleryItems(),
     i = L.findIndex((w) => w.id === ui.sheet.id),
     w = L[i];
-  setSheetTitle(w ? GALTABS[workSort(w)].replace(/s$/, "") : "Gallery");
+  setSheetTitle(w ? (isTaught(w) ? "Lesson taught" : GALTABS[workSort(w)].replace(/s$/, "")) : "Gallery");
   if (!w) return `<p class="note">This one is no longer here.</p>`;
   const u = w.k && unitByK(w.k),
     near = new Map([...(u ? [[u.k, u]] : []), ...upCands(w.date).map((c) => [c.u.k, c.u])]),
     go = (x, name) =>
       `<button class="btn line sm" ${x ? `data-act="postgo" data-id="${esc(x.id)}"` : "disabled"}>${name}</button>`;
-  return `<section class="sec"><div class="postpic">${isImg(w) ? `<img src="${workSrc(w)}" alt="${esc(w.title || "Photo")}">` : isVid(w) ? `<video src="${workSrc(w)}" controls playsinline></video>` : `<a class="btn line" href="${workSrc(w)}" target="_blank" rel="noopener">Open the file</a>`}</div>
+  return `<section class="sec"><div class="postpic">${isImg(w) ? `<img src="${workSrc(w)}" alt="${esc(w.title || "Photo")}">` : isVid(w) ? `<video src="${workSrc(w)}" controls playsinline></video>` : isTaught(w) ? `<div class="card">${taughtHtml(w)}${w.heard ? `<p class="sm">${taughtHeard(w)}</p>` : ""}</div>` : `<a class="btn line" href="${workSrc(w)}" target="_blank" rel="noopener">Open the file</a>`}</div>
    <div class="row postnav">${go(L[i - 1], "‹ Newer")}${go(L[i + 1], "Older ›")}</div></section>
    <section class="sec"><div class="card">${
      w.here
@@ -27693,7 +28567,8 @@ Object.assign(ACT, {
   async postdel(b) {
     const w = galleryItems().find((x) => x.id === b.dataset.id);
     if (!w || !confirm("Delete this for good? It can't be brought back.")) return;
-    if (!w.here)
+    if (isVoiceHere(w)) voiceDel(w.id);
+    else if (!w.here && !w.talk)
       try {
         await ASSETS.delete(w.id);
       } catch (e) {
@@ -30971,7 +31846,12 @@ const remCheckins = () =>
   ].slice(0, 6);
 const remStarted = () => startedItems().filter((x) => x.stream);
 const remCount = () =>
-  remEvents().filter(remDue).length + remTodos().length + remShop().length + remCheckins().length + remStarted().length;
+  teachDue().length +
+  remEvents().filter(remDue).length +
+  remTodos().length +
+  remShop().length +
+  remCheckins().length +
+  remStarted().length;
 // the bell: how many things wait, and a ring when one is due
 function remBell() {
   const n = remCount();
@@ -31011,11 +31891,12 @@ function remView() {
     P = remShop(),
     CK = remCheckins(),
     ST = remStarted(),
+    LT = teachAsks(),
     block = (title, html) =>
       `<section class="sec"><div class="sech"><h3 class="heading">${title}</h3></div>${html}</section>`;
-  if (!due.length && !T.length && !P.length && !soon.length && !CK.length && !ST.length)
+  if (!due.length && !T.length && !P.length && !soon.length && !CK.length && !ST.length && !LT)
     return `<p class="note">Nothing to remind you of. Plans, to-dos and shopping you add show up here.</p>`;
-  return `${due.length ? block("Now", due.map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`).join("")) : ""}
+  return `${LT}${due.length ? block("Now", due.map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`).join("")) : ""}
    ${CK.length ? block("Check in today", `<div class="col" style="gap:8px">${CK.map((e) => `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.name || e.title)}</b><br><span class="xs muted">Look at it and note what changed</span></div><button class="btn sm" data-act="gotab" data-tab="today">Open Today</button></div>`).join("")}</div>`) : ""}
    ${ST.length ? block("Pick up where you left off", `<div class="col" style="gap:8px">${ST.map(startedRow).join("")}</div>`) : ""}
    ${T.length ? block("To-dos", `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>`) : ""}
@@ -33049,7 +33930,9 @@ function tutSaying(text) {
   const lines = [];
   let started = false;
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    const m = line.match(
+      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|CHECK|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+    );
     if (m && m[1].toUpperCase() !== "SAY" && started) break;
     if (m && m[1].toUpperCase() !== "SAY") continue;
     started = true;
@@ -33072,7 +33955,9 @@ function tutReply(text) {
   }
   let pre = ""; // words before the first label (or all of it, with no labels): what he says if there is no SAY label
   for (const line of t.split("\n")) {
-    const m = line.match(/^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i);
+    const m = line.match(
+      /^\s*\W{0,3}(SAY|SHOW|PART|SKIP|DONE|WAIT|IDEA|CHECK|SUM|LIKES|HARD|STYLE|NOTES)\W{0,3}\s*:\s*(.*)$/i,
+    );
     if (m) tag[(at = m[1].toLowerCase())] = m[2];
     else if (at) tag[at] += "\n" + line;
     else pre += line + "\n";
@@ -33090,6 +33975,10 @@ function tutReply(text) {
     part: String(tag.part || "").trim(),
     skip: String(tag.skip || "").trim(),
     wait: /^y/i.test(tag.wait || ""),
+    idea: String(tag.idea || "").trim(),
+    check: String(tag.check || "")
+      .match(/same|other|unsure/i)?.[0]
+      .toLowerCase(),
     sum: tag.sum,
     kid: { likes: list(tag.likes), hard: list(tag.hard), style: tag.style, notes: list(tag.notes) },
   };
@@ -33107,6 +33996,12 @@ function tutMetLine() {
   const T = TUT,
     met = [...T.flow.main, ...T.flow.opt].filter((x) => tutDone(T.u.id, x) || T.met?.has(x.id));
   return `The child has so far met only these parts: ${met.map((x) => x.title).join("; ") || "none yet"}. Everything else in the unit is still new to them. Never quote, name or use anything from a part they haven't met (above all a story, its characters, or the answer to a later question), except to say what is coming.`;
+}
+// where the big question stands, for a unit that asks it twice
+function tutIdeaLine(u) {
+  if (!loopOn(u)) return "";
+  const H = ideaOf(u.id);
+  return `\nThe big question: ${H.first ? `the child's first idea (${fmt(H.first.d)}) was: ${H.first.t ? `"${H.first.t}"` : "a drawing, which you can't see"}. Don't ask it again until the part "The same question again".` : H.skip || TUT.part !== "intro" ? "they gave no first idea. That is fine." : "not asked yet."}${H.last ? ` Their idea at the end: "${H.last.t}".` : ""}${TUT.part === "again" ? ` The idea a true answer holds (for you only, never read it out): "${u.intro.answer}"` : ""}`;
 }
 function tutPrompt(said, start, carry, mic) {
   const T = TUT,
@@ -33130,7 +34025,7 @@ function tutPrompt(said, start, carry, mic) {
       })
       .join("\n\n");
   // the first part is the same on every turn of a lesson, so the server keeps it and reads it only once
-  const context = `${DATA.iam.method}
+  const context = `${DATA.iam.method}${loopOn(u) ? "\n" + DATA.iam.loop : ""}
 
 ${IAM_VOICE}
 
@@ -33151,7 +34046,7 @@ ${tutStuck(said) ? "\nThe child has now said no or can't twice running about thi
 ${T.focus && !tutDone(id, T.focus) ? `The child came straight here from a button for "${T.focus.title}" (${T.focus.id}, ${FXKC[fxGroup(T.focus.kind)][0]}). That overrides everything about where to begin: begin with it, stay on it until it is done, and only then carry on with the unit.` : ""}
 ${now ? `The app has you on ${T.flow.main.includes(now) ? `PART ${T.flow.main.indexOf(now) + 1} of ${T.flow.main.length}` : "an Optional part"}: "${now.title}" (${now.id}). This is the heading on the child's screen. Teach this part${T.chat.length ? " (if the talk so far shows you already started it, carry on from where you were, don't restart it)" : ""}. Begin your reply with PART: <id> only when you move to a different part.` : "Every Main flow part is done: close the unit warmly and say what they now understand."}
 ${T.skipped?.size ? `\nSet aside for now, not to be taught unless the child asks: ${[...T.skipped].map((i) => tutSec(i)?.title).join(", ")}.` : ""}
-${tutMetLine()}
+${tutMetLine()}${tutIdeaLine(u)}
 ${hits.length ? `\nOptional parts that fit what they just said, in full:\n${hits.map((x) => `${x.title}: ${T.txt[x.id]}`).join("\n")}` : ""}
 ${M.sum ? `Where you got to last time: ${M.sum}` : ""}
 ${start && M.tail?.length ? `How that sitting ended:\n${M.tail.map((m) => (m.r === "me" ? "Child: " : "You: ") + m.t).join("\n")}\n` : ""}${carry ? "\nThe child is listening. Carry straight on from where you stopped, without greeting them again." : ""}${start ? (M.sum ? "\nThey are back for another sitting. Welcome them back in a sentence, say in a few words where you got to, and carry on teaching from the first part that isn't done. Don't repeat a question you already asked." : '\nThis is the first sitting. Begin your reply with exactly these words: "Hello {name}, I am IAm." Then one warm sentence about what you will explore, and begin with PART 1.') + kidPlan() : ""}
@@ -33172,6 +34067,17 @@ function tutMark(ids) {
     secs = (ids || []).map(tutSec).filter(Boolean);
   secs.forEach((x) => (D["man:" + x.id] = 1));
   if (secs.length) fxStamp(id);
+}
+// what the child told him they think about the unit's opening question, kept where the page keeps it. The first idea is kept as it
+// was first said
+function tutIdea(t, check) {
+  const u = TUT.u,
+    w = TUT.part === "again" ? "last" : "first";
+  if (!t || !loopOn(u) || (w === "first" && ideaOf(u.id).first)) return;
+  ideaKeep(u, w, { t: t.slice(0, 1000), by: "iam" });
+  if (w !== "last" || !check) return;
+  fxSt().idea[u.id].check = check;
+  ideaMark(u);
 }
 function tutRemember(r) {
   const T = TUT,
@@ -33237,6 +34143,7 @@ async function tutTurn(said, start = false, carry = false, mic = false) {
       r = tutReply(raw?.text);
     }
     if (!r.say.trim()) throw Object.assign(new Error(), { code: "invalid_json" });
+    tutIdea(r.idea, r.check);
     tutMark(r.done);
     tutRemember(r);
     T.more = r.wait !== true && !/\?["”']?\s*$/.test(r.say) && !tutAllDone();
@@ -33367,7 +34274,8 @@ function tutDraw() {
     was = box.scrollTop;
   box.innerHTML =
     T.chat.map((m, i) => `<p class="fxm ${m.r}" data-i="${i}">${esc(tutShown(m, i))}</p>`).join("") +
-    (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "");
+    (T.busy && !T.live ? '<p class="fxm ai fxwait">…</p>' : "") +
+    (T.part === "teach" && !T.busy ? `<button class="btn" data-tut="teach">Teach IAm</button>` : "");
   tutBoardDraw();
   tutMapDraw();
   box.dataset.up === "1" ? (box.scrollTop = was) : tutFollow(box);
@@ -33917,6 +34825,10 @@ function tutDialog() {
     if (pick) simPick(pick);
     if (b?.dataset.tut === "send") tutSend();
     if (b?.dataset.tut === "go") tutBegin();
+    if (b?.dataset.tut === "teach") {
+      d.close();
+      pupOpen(TUT.u);
+    }
     if (b?.dataset.tut === "mic") tutMicTap();
     if (b?.dataset.tut === "prev" || b?.dataset.tut === "next") {
       TUT.at += b.dataset.tut === "prev" ? -1 : 1;
@@ -35829,6 +36741,7 @@ document.addEventListener("error", unitPicFallback, true);
   document.addEventListener(ev, () => (lastTouch = Date.now()), { capture: true, passive: true }),
 );
 window.addEventListener("online", padsLater);
+window.addEventListener("online", voicesSend);
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -35908,6 +36821,8 @@ document.addEventListener(
 document.addEventListener("input", motionInput);
 document.addEventListener("input", jnyType);
 document.addEventListener("input", fxNoteSave);
+document.addEventListener("input", ideaType);
+document.addEventListener("change", ideaPhoto);
 document.addEventListener("pointerdown", weekDrag);
 document.addEventListener("change", jnyType);
 document.addEventListener("input", (e) => {
@@ -36276,6 +37191,7 @@ document.getElementById("hello").onclick = () => {
     ASSETS = (await window.claude?.use?.("assets")) || null;
     SHOWCASE = (await window.claude?.use?.("showcase")) || null;
     padsLater(); // drawings that never reached the account go now
+    voicesSend(); // and recordings
     if (SAMPLE) {
       const l = await SAMPLE.limits().catch(() => null);
       IMGOK = !!l?.images;

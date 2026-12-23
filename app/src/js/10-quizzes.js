@@ -198,7 +198,10 @@ const hsh = (s) => {
    days: then it is mastered, and returns just before it may fade. Each time it goes well the wait grows (2 days, then the
    family's setting, then twice as long each time); a wrong answer brings it back the next day. S.rfm keeps, for each unit,
    { open, ids, last, days: how many days went well, gap: how long to wait }. A unit whose refresher was started and not finished
-   comes first the next day, then the finished ones that are not mastered. A day's refresher is at most 20 questions, 5 from each of up
+   comes first the next day, then the ones with a mistake, then the other finished ones that are not mastered; one place a day is
+   kept for a mastered unit that is due. A mistake is a wrong answer, or something mixed up when the child taught the unit or
+   answered its big question at the end
+   (S.rfm[unit].mix, the day it was marked): the whole unit comes back the next day until a refresher goes well. A day's refresher is at most 20 questions, 5 from each of up
    to 4 units, taking turns across the subjects. Questions test ideas: no word meanings, fill-ins or matching. */
 const RF_PER = 5,
   RF_MAX = 20,
@@ -217,12 +220,18 @@ const rfCan = (u) => rfIsDk(u.k) || qBank(u).some((x) => !x.rote);
 // was hard, brings it back the next day
 function rfBack(k) {
   const m = S.rfm?.[k];
+  if (m?.mix) return addDays(m.mix > (m.last || "") ? m.mix : m.last, 1);
   if (!m?.last) return "";
   const hard = S.tutor?.units?.[k.slice(5)]?.hardOn > m.last;
   return addDays(m.last, hard || statusOf(k) === "refresh" ? 1 : m.gap || RFS().mastered.every);
 }
-// the units with a refresher to do: g is open (started, not finished), learn (finished, not mastered) or keep (mastered,
-// due to keep fresh)
+// something was mixed up when the child taught this unit or answered its big question: marked by the parent, the child or IAm,
+// or taken back
+function rfMix(k, on) {
+  S.rfm = { ...(S.rfm || {}), [k]: { ...(S.rfm?.[k] || {}), mix: on ? today : "" } };
+}
+// the units with a refresher to do: g is open (started, not finished), fix (a mistake to put right), learn (finished, not
+// mastered) or keep (mastered, due to keep fresh)
 function rfQueue(date) {
   const M = S.rfm || {},
     seen = new Set(),
@@ -232,7 +241,7 @@ function rfQueue(date) {
     seen.add(k);
     const m = M[k] || {},
       right = rfRight(k),
-      g = m.open ? "open" : statusOf(k) === "mastered" ? "keep" : "learn";
+      g = m.open ? "open" : { mastered: "keep", refresh: "fix" }[statusOf(k)] || "learn";
     if (g !== "open" && (rfBack(k) || "") > date) return;
     if (!rfCan(unitByK(k) || { k })) return;
     out.push({ k, subj, g, right, last: m.last || "" });
@@ -242,7 +251,7 @@ function rfQueue(date) {
   );
   learnedUnits().forEach((u) => u.board !== "unit" && rank[statusOf(u.k)] >= 2 && add(u.k, u.subj));
   Object.keys(M).forEach((k) => M[k].open && add(k, rfIsDk(k) ? k.slice(5).split(".")[0] : unitByK(k)?.subj));
-  const ord = { open: 0, learn: 1, keep: 2 };
+  const ord = { open: 0, fix: 1, learn: 2, keep: 3 };
   return out.sort(
     (a, b) =>
       ord[a.g] - ord[b.g] ||
@@ -251,20 +260,24 @@ function rfQueue(date) {
       hsh(date + a.k) - hsh(date + b.k),
   );
 }
-// the units for a day: up to 4 (fewer when the daily time is short), taking turns across the subjects
+// the units for a day: up to 4 (fewer when the daily time is short), taking turns across the subjects. The ones left open and
+// the ones with a mistake go first, and one place is kept for a mastered unit that is due
 function rfPick(date) {
   const Q = rfQueue(date),
     subs = S.subjects.filter((s) => Q.some((x) => x.subj === s)),
-    by = Object.fromEntries(subs.map((s) => [s, Q.filter((x) => x.subj === s)])),
     max = Math.max(1, Math.min(RF_MAX / RF_PER, Math.round(RFS().mins / 10))),
     off = subs.length ? Math.floor(parse(date) / 864e5) % subs.length : 0,
     order = [...subs.slice(off), ...subs.slice(0, off)],
-    pick = [];
-  while (pick.length < max && order.some((s) => by[s].length))
-    for (const s of order) {
-      const x = pick.length < max && by[s].shift();
-      if (x) pick.push(x);
-    }
+    pick = [],
+    take = (kinds, upTo) => {
+      const by = order.map((s) => Q.filter((x) => x.subj === s && kinds.includes(x.g) && !pick.includes(x)));
+      while (pick.length < upTo && by.some((L) => L.length))
+        for (const L of by) if (pick.length < upTo && L.length) pick.push(L.shift());
+    },
+    rest = max > 1 && Q.some((x) => x.g === "keep") ? max - 1 : max;
+  take(["open", "fix"], rest);
+  take(["learn"], rest);
+  take(["keep"], max);
   return pick;
 }
 // the questions a DeepKids unit can give: the ones the child got wrong first, then its quiz and worksheet questions that can
@@ -380,9 +393,10 @@ function rfRecord(q, ok) {
   const m = (S.rfm || {})[q.k];
   if (!m?.open || !(m.ids || []).every((id) => S.qa[id]?.rd >= m.open)) return;
   const well = (m.ids || []).every((id) => S.qa[id].rf === 1),
-    days = well ? (m.days || 0) + (m.last === today ? 0 : 1) : Math.min(m.days || 0, RF_DAYS - 1),
+    was = m.mix ? Math.min(m.days || 0, RF_DAYS - 1) : m.days || 0, // a unit mixed up in teaching is mastered afresh
+    days = well ? was + (m.last === today ? 0 : 1) : Math.min(was, RF_DAYS - 1),
     gap = !well ? 1 : days < RF_DAYS ? RF_SOON : days === RF_DAYS ? RFS().mastered.every : Math.min(RF_FAR, m.gap * 2);
-  S.rfm[q.k] = { ...m, open: null, last: today, days, gap };
+  S.rfm[q.k] = { ...m, open: null, last: today, days, gap, mix: well && m.open > (m.mix || "") ? "" : m.mix };
 }
 function qCard(q, state) {
   const res = state?.r,
@@ -547,8 +561,7 @@ function rfsetBody() {
       `<div class="sm">• <b>${esc(rfTitle(k))}</b> <span class="xs muted">${esc(SUBJ[subj] || "")} · ${right} of ${RF_PER} right</span></div>`,
     box = (title, note, L) =>
       `<section class="card"><div class="sech"><b class="heading">${title}</b><span class="pill">${L.length}</span></div><p class="xs muted">${note}</p>${L.length ? `<div class="col" style="gap:4px">${L.join("")}</div>` : `<p class="xs muted">None yet.</p>`}</section>`,
-    learn = (needs) =>
-      Q.filter((x) => x.g === "learn" && (statusOf(x.k) === "refresh") === needs).map((x) => row(x.k, x.subj, x.right)),
+    learn = (needs) => Q.filter((x) => x.g === (needs ? "fix" : "learn")).map((x) => row(x.k, x.subj, x.right)),
     mastered = stateLists().mastered;
   if (!Q.length && !mastered.length)
     return `<p class="note">No finished units to revise yet. When your child finishes a unit, a quick revision quiz from it shows up on Today and here, until they answer ${RF_PER} of its questions right on two different days.</p>`;
@@ -558,7 +571,7 @@ function rfsetBody() {
      "Started in a refresher and left half-way. These come first tomorrow.",
      Q.filter((x) => x.g === "open").map((x) => row(x.k, x.subj, x.right)),
    )}
-   ${box(STATUS.refresh, "A question was answered wrong. It comes back first, until it is right.", learn(true))}
+   ${box(STATUS.refresh, "A question was answered wrong, or something was mixed up when they taught it or answered its big question. It comes back first, until it goes well.", learn(true))}
    ${box(STATUS.completed, `These come back until ${RF_PER} questions are right on two different days.`, learn(false))}
    ${box(
      STATUS.mastered,
