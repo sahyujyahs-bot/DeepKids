@@ -14,7 +14,7 @@ Tone of the human chapters: openly feminist, and it may read like a manifesto. N
 
 Kept for the chapter where single cells first live together: the tug of war. The men pull with their arms, each as hard as he can. The women look at one another, sit down low all together, and push the Earth away with their feet, and the rope goes to them. "The men said that it was a trick. It was. It is called doing it together, and it is the oldest trick there is." The first cells to try it became everything with a leaf or a leg. Then a game to play and think about: one side pulls standing, with their arms, and the other sits low and pulls together on a count. Swap ways and play again. Did the winning go with the people, or with the way they pulled? Who else wins by doing it together? (On grass, clear space behind each side, nobody wraps the rope round a hand or a waist, and nobody lets go suddenly.)
 
-Chapter 1, "I was born", chapter 2, "Matter and antimatter", chapter 3, "The first elements", and chapter 4, "Falling together", are the founder's own writing. Do not rewrite them; ask first. They are also the voice to write in. Where chapter 1 differs from the order given above, it wins: the waves of energy were already flowing in Consciousness; universes are pockets of order that arise, grow and die in it again and again, and Time comes and goes with each; Gravity is the bend in Space and Time, their third sister.
+Chapter 1, "I was born", chapter 2, "Matter and antimatter", chapter 3, "The first elements", and chapter 4, "Falling together", are the founder's own writing. Do not rewrite them; ask first. They are also the voice to write in. Chapter 5, "The crash that made the Moon", is a draft in her voice, waiting for her edit. Where chapter 1 differs from the order given above, it wins: the waves of energy were already flowing in Consciousness; universes are pockets of order that arise, grow and die in it again and again, and Time comes and goes with each; Gravity is the bend in Space and Time, their third sister.
 
 ## I was born
 
@@ -384,3 +384,95 @@ I almost did not notice them. But one of those crumbs was going to be special & 
 - Why Time never goes back -> sci.order-chaos.entropy
 - The crumbs round the Sun -> sci.sky.birth-of-solar-system
 
+## The crash that made the Moon
+
+So there were these crumbs, going round and round the baby Sun. Rock, ice, dust and a lot of leftover gas. If you had seen them, you wouldn't have given them a second look. I almost didn't. I had just watched stars live and die, and here was some dust.
+
+But you know by now what happens with crumbs.
+
+At first the dust was too light for Gravity to bother with. It stuck together the way fluff collects under your bed. Nobody puts it there, but every time you look, there is more. (Tiny bits of dust carry tiny charges, plus and minus, and they cling to each other.) Fluff became pebbles. Pebbles became boulders. And when some of them were as big as a hill, or a city, they were heavy enough to bend Space and me properly. Then my sister Gravity took over. Whatever came near them rolled in. The bigger they got, the more rolled in, and the more rolled in, the bigger they got. You have heard this before. It is how the galaxies began. She has only one trick, and she has never needed another.
+
+Close to the Sun it was too hot for ice, so the crumbs there were rock and metal. They grew into small, hard planets. Far away, it was cold and there was a lot of ice, and those planets grew big and pulled in the gas too. That's why Jupiter is a giant and has no ground for you to stand on.
+
+It was not a peaceful time. There were many baby planets, dozens of them, crossing each other's paths and crashing. When two crashed, sometimes they broke, and sometimes they became one bigger planet. This went on for a few crore years.
+
+One of those that kept growing was your Earth.
+
+I am going to call the Earth she. She has fed every living being you know and has never sent a bill. What else would I call her?
+
+You would not have recognised her. No sea, no trees, no blue sky. With so many rocks crashing into her, she became so hot that the rock melted. She was a ball of glowing, melted stone. This is called a **magma ocean**, and magma is just rock that has melted. You couldn't have stood on her. There was nowhere to stand.
+
+Now, iron is heavy. You remember iron, from the middle of the dying star? When the Earth was melted, most of her iron sank slowly down to the centre, and the lighter rock floated up. The iron in the middle is called the **core**. It is still there, right below you, about 2,900 kilometres down, and it is as hot as the face of the Sun. On the outside it is melted and always churning, and that churning makes the whole Earth a magnet. So a needle in a compass is pointing north because of iron from stars that died before there was a north.
+
+And then came the crash.
+
+There was another young planet, about as big as Mars, and her path crossed the Earth's. Humans have named her **Theia**. They were not enemies. Nobody was angry. They were both falling round the Sun, as they had always been, and one day they were in the same place at the same time. I am usually blamed for this kind of thing. But I only do the time. The place is my sister's department.
+
+It was the worst day the Earth has ever had. Theia broke apart. So did a good part of the Earth. Most of Theia sank into the Earth and stayed. So she is still here. You have been walking about on two planets all your life, and nobody told you.
+
+But a lot of melted rock, from both of them, was thrown up into space. It didn't fly away, because the Earth's bend held it. It didn't all fall back either, because it was moving too fast sideways. So it went round and round her, in a hot, glowing ring. And you know what happens with crumbs.
+
+They rolled together, and that was the **Moon**.
+
+It took less than a hundred years, and some humans think it was only a few hours. For me that is nothing. I looked away and there was a Moon. So when you look at her tonight, you are looking at a piece of the Earth, and a piece of Theia, thrown out in a crash and never let go of.
+
+When she was born, she was very close. She would have looked more than ten times as wide as she does now, dark red and glowing, filling up the sky. There was nobody to see her. It's a pity. I have seen a lot, and I still think about that one.
+
+The Earth was spinning so fast after the crash that a whole day was over in about five or six hours. Imagine your school timetable. But then the Moon started slowing her down.
+
+This is how. The Moon has a bend of her own, and it pulls on the Earth. It pulls the side facing her a bit more than the far side, so the Earth gets stretched a little. Later, when there was a sea, the sea was stretched too, and that is what a **tide** is. But the Earth is spinning, and all this stretching drags on her, like a brake on a cycle wheel. So she spins a little slower. And as she slows, the Moon moves a little farther away. They have been doing this for more than 400 crore years. The day has grown from about six hours to 24, and it is still growing. The Moon is still leaving, by about four centimetres every year. Your fingernails grow at about the same speed. So if you ever feel that a day is too short, wait. It's getting longer. You will need to wait for some crores of years, but I have plenty of me.
+
+The crash did one more thing, probably. It left the Earth leaning to one side. She has been leaning ever since, and because she leans, one half of her faces the Sun more for some months, and then the other half does. That is why you have seasons. So mangoes come in summer because of a crash. Humans call it an accident. I don't know what to call it. If those two had missed each other by a little, there would be no Moon, and I don't know who would be reading this, or if anybody would.
+
+Slowly, the crashes became fewer. The top of the Earth cooled and went hard, like the skin on hot milk. That hard skin is called the **crust**. It's thin, and you live on it.
+
+And now I have to tell you about water, because I promised that one of those crumbs would be special.
+
+I told you once that you couldn't make a drop of water out of hydrogen and helium. You needed oxygen, and for oxygen you needed a star. Well, by now many stars had lived and died, and there was plenty. Two atoms of hydrogen and one of oxygen, holding on to each other, that is **water**. So there was already water out there between the stars, frozen on the dust. Some of it was locked inside the rocks that made the Earth. Some came later, on icy rocks from farther out that crashed into her. How much came from where? Humans are still arguing. I'm enjoying it.
+
+At first she was too hot for seas. The water came out of the melted rock as steam, and hung around her in thick, heavy clouds. She kept cooling. And then one day it rained.
+
+It rained like it has never rained since. You may think you know rain, because you have seen a monsoon. This rain fell on hot stone and hissed and went up again as steam, and came down again, and it went on for longer than there have been humans. Until at last the stone was cool enough, and some of the water stayed down. It found the low places. The low places filled, and joined up.
+
+And there was a sea.
+
+She was not blue at first, humans think. She may even have been green, because of the iron in her. And the Moon, still huge and close, dragged that water up and down in enormous tides, over the bare rock, twice in each short day. Wet, dry. Wet, dry. The whole place was stones, salt, hot springs, lightning and mud, being stirred.
+
+Nobody was alive yet. Not one being, anywhere on her. I have to say, it didn't look like much was going to happen.
+
+But something in that mud had started to make copies of herself.
+
+### What people have found
+- The Earth and the other planets are about 457 crore years old. We know this from the oldest bits of rock that fall from the sky as meteorites.
+- The Moon's rock is almost the same as the Earth's. Astronauts brought some home between 1969 and 1972, and that is one of the main reasons scientists think the two were once one.
+- In 2023 India's Chandrayaan-3 tested the soil near the Moon's south pole. What it found fits the idea that the young Moon was covered in melted rock.
+- There is a solid ball inside the melted core. Inge Lehmann, a scientist from Denmark, worked this out in 1936 from the way earthquakes shake the ground on the other side of the world.
+- Some tiny crystals from Australia are about 440 crore years old, and what is in them suggests that there was already water on the Earth.
+- The Moon moves away by about 3.8 centimetres a year. People measure it by bouncing light off mirrors that were left there.
+
+### What nobody knows yet
+- What exactly happened in the crash. Some scientists think there were many smaller crashes, and not one big one.
+- Where most of our water came from.
+- Whether life could have begun here without the Moon.
+- What colour the first sea was.
+
+### What the wise have said, and who disagrees
+- Many peoples of India have their own stories of how the land began. The Santals tell of an earthworm who brought up the soil from under the water, when there was only sea. They give the credit to a very small being.
+- The Greeks told of Theia, the mother of the Moon. That is where the planet's name comes from.
+- Aryabhata wrote about 1,500 years ago that the stars seem to move because the Earth is turning. Brahmagupta, about 130 years later, argued against him.
+
+### To wonder about together
+- The Moon came out of the worst day the Earth ever had. Was it a bad day?
+
+### Lessons that open from here
+- Crumbs become planets -> sci.sky.birth-of-solar-system
+- Small hard ones and big soft ones -> sci.sky.solar-system
+- The iron sinks to the middle -> sci.planet-earth.structure-of-earth
+- The Earth becomes a magnet -> sci.magnets.compass-and-earth
+- The Moon, close by -> sci.sky.moon-phases
+- The day gets longer -> sci.day-night-seasons.day-and-night
+- The Earth leans -> sci.day-night-seasons.seasons
+- The crust goes hard -> sci.planet-earth.rocks
+- Rocks and ice that still fall -> sci.sky.moons-asteroids-comets
+- Two hydrogens and an oxygen -> sci.states.properties-of-water
+- The first rain -> sci.water.water-cycle
