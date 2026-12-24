@@ -33,7 +33,7 @@ function simCards(u) {
   return u.sims
     .map(
       (m) =>
-        `<div class="fxslide"><div class="fxvid fxsim" data-sim="${esc(m.id)}"><button class="fxb" data-fx="sim">🔬 Try it in 3D</button></div><p><b>${esc(m.title)}</b>${m.why ? " " + esc(m.why) : ""}</p></div>`,
+        `<div class="fxslide"><p><b>${esc(m.title)}</b>${m.why ? " " + esc(m.why) : ""}</p><div class="fxvid fxsim" data-sim="${esc(m.id)}"><button class="fxb" data-fx="sim">🔬 Try it in 3D</button></div></div>`,
     )
     .join("");
 }
@@ -59,7 +59,7 @@ function simMount(host) {
     all.length > 1
       ? `<div class="row">${all.map((id) => `<button class="chip" data-fx="simpick" data-sim="${esc(id)}" aria-pressed="${id === host.dataset.sim}">${esc(SIMS[id].title)}</button>`).join("")}</div>`
       : ""
-  }<div class="simctl"></div><p class="mosay simsay" aria-live="polite"></p><div class="row"><button class="btn soft sm" data-fx="simreset">Start again</button></div>`;
+  }<p class="mosay simsay" aria-live="polite"></p><div class="simctl"></div><div class="row"><button class="btn soft sm" data-fx="simreset">Start again</button></div>`;
   simStart(host, sim);
 }
 function simPick(b) {

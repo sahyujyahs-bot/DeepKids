@@ -556,7 +556,7 @@ const INK_PENS = [
     ],
   ],
   ["Marker", [["#1a1a1a", 0]]],
-  ["Note ?", null],
+  ["The note", null],
 ];
 const INK_SPIRIT_MARKER = [
   ["#5b2bd0", 0.74],
@@ -592,6 +592,8 @@ SIMS["ink-up-the-strip"] = {
     );
     S.ambient.intensity = 1.4;
     c2Look(S, [0, 2.6, 8.6], [0, 2.5, 0], 4, 13);
+    S.label("Water in a tray", [0, -0.45, 0.9], 0.5);
+    S.label("ink dot ▸", [-3.05, 0.78, 0], 0.4);
     const show = () => {
       const front = 0.05 + 0.9 * Math.sqrt(minutes / 10), // the wet edge, as a share of the strip (fast first, then slower)
         run = Math.max(0, front - DOT);
@@ -620,11 +622,11 @@ SIMS["ink-up-the-strip"] = {
       });
       S.say(
         (run <= 0
-          ? "Four strips, each with one dark ink dot, dip their ends in the liquid. Slide the time on."
+          ? "Each white strip is paper with one dark ink dot, from a different pen. The note was written with one of the pens. Their ends dip in the water. Slide the minutes on."
           : spirit
             ? "Spirit can dissolve the marker's ink, so now the marker separates into dyes too."
             : "The climbing water carries the dyes; the paper holds them back. Each dye is held back by a different amount, so one black dot spreads into bands. Marker ink does not dissolve in water, so that dot stays put.") +
-          (run > 0.3 ? " Which pen wrote the note? Match the bands." : "") +
+          (run > 0.3 ? " Which pen wrote the note? Match its coloured bands to a pen." : "") +
           " How far each dye goes is a model here: test real pens.",
       );
     };
