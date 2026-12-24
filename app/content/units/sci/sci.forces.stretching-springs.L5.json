@@ -3,12 +3,14 @@
  "title": "Stretching and springs: twice the pull, twice the stretch, and how to make a spring balance",
  "level": 5,
  "summary": {
-  "text": "Hang one small bag of water from a spring and the spring grows longer, and with two bags the extra length doubles. Why should a spring be so regular, and is a rubber band just as regular? In this lesson you find the rule, called Hooke's law. You use it to make a weighing scale from a rubber band and a cup of water. Then you look for the places where the rule stops, and ask what a scale is really showing you.",
+  "text": "Hang one small bag of water from a spring and the spring grows longer. How much longer does the spring grow with two bags, and does a rubber band do the same? In this lesson you find the rule, called Hooke's law. You use it to make a weighing scale from a rubber band and a cup of water. Then you look for the places where the rule stops, and ask what a scale is really showing you.",
   "art": "A paper scale strip taped behind a rubber band that holds a small cup of water, with a ruler beside it and marks for 0, 1, 2 and 3 newtons."
  },
  "intro": {
-  "hook": "Hang one steel spoon from a rubber band and mark where the bottom of the band ends. Now think of hanging two spoons together. Where will the end of the band be then?",
-  "text": "Guess first, and say why. Then try it. Most people guess that two spoons will pull the band twice as far, and they are nearly right. A rule sits inside that guess. Shop scales, luggage scales and the springs under a scooter seat all depend on the rule. Today you will measure it, draw it and build a scale with it. Then you will test the rule hard, to find where it holds and where it stops.",
+  "hook": "At a fish stall, the seller hangs your bag from a small steel tube with numbers down its side. A pointer slides down and stops, and she reads the weight from it. Inside the tube there is only a spring. How can a spring tell how heavy the bag is? And why must nothing heavier than the top number ever be hung on it?",
+  "again": "A weighing scale at a fish stall has only a spring inside. How can a spring tell how heavy a bag is? And why must nothing heavier than its top number be hung on it?",
+  "answer": "A heavier bag pulls the spring longer, and the pointer shows how much longer. For a steel spring, each equal extra pull adds the same extra stretch, so twice the pull gives twice the stretch. So people hang known weights, mark each place, and draw even marks in between. The rule holds only up to a limit. A spring pulled too far stays longer, and then every later reading is too big.",
+  "text": "Hang one steel spoon from a rubber band and mark where the bottom of the band ends. Then think of hanging two spoons together. Guess where the end of the band will be, and say why. Then try it. A rule sits inside what you find. Shop scales, luggage scales and the springs under a scooter seat all depend on the rule. Today you will measure it, draw it and build a scale with it. Then you will test the rule hard, to find where it holds and where it stops.",
   "art": "A child pointing at the end of a rubber band hung from a shelf edge with one spoon, then two spoons, with chalk marks beside it."
  },
  "outcomes": [

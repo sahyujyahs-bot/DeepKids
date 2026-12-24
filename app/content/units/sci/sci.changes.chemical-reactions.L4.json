@@ -7,8 +7,10 @@
   "art": "Two small steel pans side by side, each with a white crust inside, and a spoon dropping vinegar on to each: one crust is fizzing and the other is not."
  },
  "intro": {
-  "hook": "A new iron tawa is grey and hard. Leave it wet for a week, and brown flakes cover it. Nobody painted it. So where did the brown flakes come from?",
-  "text": "The iron joined with oxygen, a gas in the air, and with water. Together they made a new substance called rust. Rust is brown and crumbly, but iron is grey and hard. A change that makes a new substance is called a chemical reaction. In this lesson you make vinegar and baking soda fizz. Then you test whether the baking soda is still there after the fizz. You also find out how much of the air a piece of rusting steel uses up.",
+  "hook": "A new iron tawa is grey and hard. Leave it wet for a week, and brown flakes cover it. The flakes break up when you rub them. Nobody painted the tawa or put anything brown on it. So where did the brown flakes come from? And why are they so unlike the iron?",
+  "again": "An iron tawa left wet for a week is covered in brown flakes. Where did the flakes come from, and why are they so unlike the iron?",
+  "answer": "The iron joined with oxygen, a gas in the air, and with water. This is a chemical reaction, a change that makes a new substance, and the new substance is rust. No atoms were made or lost. The same atoms came apart and joined up in new groups. A new substance has its own properties, so rust is brown and crumbly though iron is grey and hard.",
+  "text": "In this lesson you make vinegar and baking soda fizz. Then you test whether the baking soda is still there after the fizz. You also find out how much of the air a piece of rusting steel uses up.",
   "art": "A grey iron tawa on a kitchen counter with a patch of orange-brown rust where a few drops of water were left on it."
  },
  "outcomes": [

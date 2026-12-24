@@ -3,12 +3,14 @@
  "title": "Simple machines: the rule that balances a lever, the three classes of lever, and the levers inside your body",
  "level": 5,
  "summary": {
-  "text": "One coin can balance three coins on a ruler. How can one be a match for three? In this lesson you find the rule every lever follows: weight times distance must match on both sides. You use it to sort levers into three classes, and you find all three in your own elbow, knee, foot and jaw. Then you ask why your body is full of levers that make your force smaller.",
+  "text": "One coin can balance three coins on a ruler. How can one be a match for three? In this lesson you find the rule every lever follows. You use it to sort levers into three classes, and you find all three in your own elbow, knee, foot and jaw. Then you ask why your body is full of levers that make your force smaller.",
   "art": "A ruler balanced on a pencil with three coins stacked near the pencil on one side and one coin far out on the other."
  },
  "intro": {
   "hook": "Open a door by pushing at the handle with one finger. Now try to open the same door by pushing with one finger right beside the hinges. Same door, same finger. Why is one so much harder?",
-  "text": "Near the hinges, one finger can hardly move the door. At the handle, the door swings easily. You did not get stronger between the two tries. Only the place of your push changed. Today you will find the exact rule that links the size of a push to its place. People have used this rule for thousands of years to lift water, weigh gold and build temples. Your own arms and legs use it every time you move.",
+  "again": "Why is a door so much harder to push open right beside the hinges than at the handle?",
+  "answer": "A door turns about its hinges, so the hinges are the fulcrum. The turning effect of a push is the force multiplied by its distance from the fulcrum. At the handle your finger is about sixteen times farther from the hinges than beside them. So the same push has about sixteen times the turning effect. Every lever follows this rule, and a lever pays for a smaller force with a longer distance.",
+  "text": "Today you will find the exact rule that answers this, using a ruler and a few coins. People have used this rule for thousands of years to lift water, weigh gold and build temples. Your own arms and legs use it every time you move.",
   "art": "A door seen from above with a small arrow pushing near the hinge and another small arrow pushing at the handle, and a child's finger at each."
  },
  "outcomes": [

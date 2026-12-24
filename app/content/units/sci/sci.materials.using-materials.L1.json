@@ -7,8 +7,10 @@
   "art": "A girl at a kitchen table holding up a floppy newspaper spoon in one hand and a shiny steel spoon in the other, with a bowl of water and a bowl of curd in front of her."
  },
  "intro": {
-  "hook": "We eat with steel spoons, not paper spoons. We wear plastic raincoats, not paper raincoats. Why?",
-  "text": "Everything is made of a material. Wood, metal, plastic, glass, cloth and paper are materials. Each thing has a job to do. A spoon carries food. A raincoat keeps you dry. People choose a material that can do the job. In this lesson you test spoons made of different materials, and find out which one lasts.",
+  "hook": "We eat with steel spoons, not paper spoons. We wear plastic raincoats, not paper raincoats and not steel raincoats. Why? What would go badly with a paper spoon? And what would go badly with a steel raincoat?",
+  "again": "Why is a spoon made of steel and a raincoat made of plastic? What would go badly with a paper spoon, and with a steel raincoat?",
+  "answer": "A thing needs a material that can do its job every time. A spoon must carry wet food and stay stiff. Paper soaks up water and goes soft, and steel does not soak up water. A raincoat must keep water out and bend when you move. Plastic does both, but you could not bend in a steel coat, so a material right for one job can be no good for another.",
+  "text": "Everything is made of a material. Wood, metal, plastic, glass, cloth and paper are materials. Each thing has a job to do. A spoon carries food. A raincoat keeps you dry.  In this lesson you test spoons made of different materials, and find out which one lasts.",
   "art": "A mother holding up a steel spoon and a child's yellow plastic raincoat, while a small girl looks from one to the other with a puzzled face."
  },
  "outcomes": [

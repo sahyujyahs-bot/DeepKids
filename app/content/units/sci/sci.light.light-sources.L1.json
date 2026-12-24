@@ -7,8 +7,10 @@
   "art": "A girl in a dark room holding a lit torch, with a steel tumbler and a brass lamp beside her, and a sunny window drawn on the wall behind."
  },
  "intro": {
-  "hook": "Switch off the lights in a room at night. Hold your hand in front of your face. Can you see it?",
-  "text": "In the dark, you cannot see your hand, even though it is right there. Now switch on a torch. You can see your hand again. The torch made light, and the light let you see. In this lesson you find out which things make their own light, and which things only look bright.",
+  "hook": "On the table, a steel spoon shines brightly. A torch that is switched on shines brightly too. Now think of a room with no window, with the door shut and the room light off. First you take only the spoon in. Then you take only the torch in, still switched on. Which one could you see in there, and which one not, and why?",
+  "again": "In a dark room with the door shut, you take in a shiny steel spoon alone, and then a switched-on torch alone. Which could you see, and which not, and why?",
+  "answer": "You could see the torch, because it makes its own light. The spoon makes no light of its own. It only sends back light that falls on it from a light source. With no light falling on it, the spoon cannot be seen, and it shines again when the torch points at it. A torch gives light only while it is switched on, because it makes new light every moment.",
+  "text": "Today you take a tray of things into the darkest room in your home. You guess first, and then you look.",
   "art": "A child in a dark room holding up one hand, and a torch beam just switched on, lighting up the hand."
  },
  "outcomes": [

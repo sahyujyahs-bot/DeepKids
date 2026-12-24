@@ -7,7 +7,9 @@
   "art": "A wooden top spinning upright on a steel plate with a curved arrow round it and a dotted line through its middle for the axis. Beside it, the same top lying on its side, still. Behind, a small merry-go-round with a girl on the outside horse and a boy near the middle."
  },
  "intro": {
-  "hook": "Try this. Stand a top, or a pencil stuck through a cardboard circle, on its point. Let go. It falls over at once. Now spin it hard and let go. It stands on the same tiny point for many seconds. Why does spinning keep it up?",
+  "hook": "Try this. Stand a top, or a pencil stuck through a cardboard circle, on its point. Let go. It falls over at once. Now spin it hard and let go. It stands on the same tiny point for many seconds. Nothing else changed. Why does spinning keep it up?",
+  "again": "A still top falls over at once, and a spinning top stands on the same tiny point. Why does spinning keep it up?",
+  "answer": "A still top always leans a tiny bit, and gravity tips it further until it falls. In a spinning top, every bit is racing round in a circle. To tip the top, gravity would have to change the direction of all those moving bits. The faster they move, the harder that is, so the leaning top circles slowly and does not fall. Friction at the tip and the air slow the spin, and then the top wobbles and falls.",
   "text": "Children in India have played with tops for hundreds of years. In Tamil a string top is a bambaram, and in Hindi it is a lattu. In this lesson you make your own top, time how long it spins, and find out what makes it spin longer. You also find out why wheels are round, and why the outside of a merry-go-round moves fastest.",
   "art": "A child's hand letting go of a cardboard top with a pencil through it. In one picture it is falling over; in the other it is spinning upright, with a blur round the cardboard."
  },

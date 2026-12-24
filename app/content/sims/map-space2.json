@@ -1,0 +1,107 @@
+{
+  "sci.sky.moons-asteroids-comets": [
+    {
+      "id": "galileo-four-dots",
+      "title": "Galileo's four dots",
+      "why": "Slide through the nights and see why four dots beside Jupiter keep changing places: they are moons going round Jupiter."
+    }
+  ],
+  "sci.sky.other-worlds": [
+    {
+      "id": "star-wobble",
+      "title": "The star that wobbles",
+      "why": "Make the planet heavier or lighter and watch its star go round their shared balance point, the wobble that gives a hidden planet away."
+    }
+  ],
+  "sci.sky.solar-system": [
+    {
+      "id": "signal-to-mars",
+      "title": "A message to Mars takes time",
+      "why": "Send a radio message from the Earth to Mars and count the minutes it needs when Mars is near and when it is far."
+    }
+  ],
+  "sci.sky.stargazing": [
+    {
+      "id": "year-of-stars",
+      "title": "The year in a ring of stars",
+      "why": "Carry the Earth round the Sun inside a ring of the twelve rashis and see which stars the midnight sky faces in each month."
+    }
+  ],
+  "sci.sky.birth-of-solar-system": [
+    {
+      "id": "greedy-clump",
+      "title": "The greedy clump",
+      "why": "Run time in a disc of dust and see a big clump catch grains faster than a small one, the way planets may have grown."
+    }
+  ],
+  "sci.sky.exploring-space": [
+    {
+      "id": "chandrayaan-path",
+      "title": "Chandrayaan-3: forty days to the Moon",
+      "why": "Follow India's craft day by day: ovals round the Earth that grow longer, the crossing, the catch by the Moon and the landing near the south pole."
+    }
+  ],
+  "sci.sky.moon-phases": [
+    {
+      "id": "moon-same-face",
+      "title": "Why we always see the same face",
+      "why": "Change how many times the Moon spins on each trip round the Earth and see why one spin a trip keeps one face towards us."
+    }
+  ],
+  "sci.sky.sun-moon-stars": [
+    {
+      "id": "sunrise-moves",
+      "title": "Sunrise slides along the horizon",
+      "why": "Slide through the year, facing east, and watch the place where the Sun comes up move north and back south."
+    }
+  ],
+  "sci.sky.history-of-astronomy": [
+    {
+      "id": "venus-phases",
+      "title": "Galileo's Venus",
+      "why": "Move Venus round the Sun and see the shapes and sizes Galileo saw, which the old Earth-centred picture could not give."
+    }
+  ],
+  "sci.sky.the-sun": [
+    {
+      "id": "sunspot-spin",
+      "title": "The spinning Sun and its spots",
+      "why": "Run the days and watch spots at the Sun's middle get ahead of marks near its poles, which shows the Sun is not solid."
+    }
+  ],
+  "sci.gravity.falling": [
+    {
+      "id": "sideways-and-down",
+      "title": "Sideways and down",
+      "why": "Drop one ball and push another off the table sideways, and see that both fall alike and land together."
+    }
+  ],
+  "sci.gravity.weight-and-mass": [
+    {
+      "id": "lift-scale",
+      "title": "A spring scale in a lift",
+      "why": "Make a lift start, stop or fall and read the scale: it shows how hard the spring holds the bag up, while gravity's pull stays the same."
+    }
+  ],
+  "sci.gravity.orbits": [
+    {
+      "id": "pins-thread-ellipse",
+      "title": "Two pins and a loop of thread",
+      "why": "Move two pins and draw the oval a planet's path makes, with the Sun at one pin."
+    }
+  ],
+  "sci.day-night-seasons.day-and-night": [
+    {
+      "id": "sixteen-sunrises",
+      "title": "Sixteen sunrises in one day",
+      "why": "Run a day and count the sunrises seen from the space station and from Bengaluru on the turning Earth."
+    }
+  ],
+  "sci.day-night-seasons.seasons": [
+    {
+      "id": "day-length-rings",
+      "title": "The length of the day, on rings",
+      "why": "Slide the date and see how much of each place's daily ring lies in sunlight, from Kochi to the Arctic."
+    }
+  ]
+}

@@ -7,8 +7,10 @@
   "art": "One string drawn twice between two pencils: on the left as a narrow blur and a wide blur with the same musical note above both, on the right hung with a small bottle and a large bottle with a low note and a high note above them."
  },
  "intro": {
-  "hook": "A mosquito near your ear is quiet, and her whine is high. A chenda drum across a temple yard is loud, and its beat is low. If you hit the chenda harder, will its note go higher? If the mosquito comes closer, will her whine go lower?",
-  "text": "Both answers are no. Hitting harder makes the drum louder, and its note stays where it was. Coming closer makes the whine louder, and it stays just as high. Loud and high are two different things, and different changes move them. In this lesson you build one string on a table and test it with a bottle of water. You measure its loudness in decibels and its note in hertz. Then you wrap a ringing phone in a towel and find what the towel changes and what it leaves alone.",
+  "hook": "A song is playing in the flat next door. Through the wall it is much quieter than it is in their room. Yet every note is still right, and you can hum along in tune. The wall took away most of the loudness. Why did it not change the tune as well?",
+  "again": "A song from the flat next door is much quieter through the wall, yet you can still hum along in tune. Why does the wall take away loudness and leave the tune as it was?",
+  "answer": "Loudness and pitch are two separate things. Loudness comes from the energy of the sound, and the wall blocks or absorbs much of that energy. Pitch comes from the frequency, which is how many pushes reach the ear each second. The wall makes every push weaker, but the pushes still come just as often, so each note keeps its pitch. Walls do weaken high notes more than low ones.",
+  "text": " In this lesson you build one string on a table and test it with a bottle of water. You measure its loudness in decibels and its note in hertz. Then you wrap a ringing phone in a towel and find what the towel changes and what it leaves alone.",
   "art": "A small mosquito beside a child's ear on the left and a large chenda drum far across a temple yard on the right, with a small high note above the mosquito and a large low note above the drum."
  },
  "outcomes": [

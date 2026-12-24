@@ -3,12 +3,14 @@
  "title": "Living things need each other: how plants and animals help each other live",
  "level": 3,
  "summary": {
-  "text": "Why do seeds not sprout inside a tomato? In this lesson you will test whether tomato juice stops seeds sprouting, work out where the seeds of a fruit bowl would go, and play a memory game of who helps whom among plants and animals.",
+  "text": "Why do seeds not sprout inside a tomato? In this lesson you will test what keeps tomato seeds from sprouting. You will work out where the seeds of a fruit bowl would go. You will also play a memory game of who helps whom among plants and animals.",
   "art": "A ripe tomato cut open on a steel plate, a bulbul on the window sill eating a red fruit, a bee on a mustard flower, and a tiny wasp entering a peepal fig, all joined by soft dotted lines."
  },
  "intro": {
-  "hook": "Cut a ripe tomato in half and look at the seeds in the wet jelly. Seeds sprout when they are warm and wet, and the inside of a tomato is both. So why don't the seeds sprout inside the tomato?",
-  "text": "The answer has to do with who eats tomatoes, guavas and mangoes, and why. In this lesson you test it with tomato seeds. You find out how plants feed and shelter animals, and how animals help plants in return, by carrying their pollen and their seeds. You also meet a tree that needs a wasp smaller than a grain of rice, and a flower in Madagascar that needed a moth nobody had ever seen.",
+  "hook": "Cut a ripe tomato in half and look at the seeds in the wet jelly. Seeds sprout when they are warm and wet, and the inside of a tomato is both. So why don't the seeds sprout inside the tomato? And what good could waiting do them?",
+  "again": "A warm, wet place makes seeds sprout. So why don't tomato seeds sprout inside the tomato, and what good does waiting do them?",
+  "answer": "The juice of the fruit holds the seeds back from sprouting. Washed seeds from the same tomato sprout within a week, so the juice makes the difference. A seed that falls under the parent plant is crowded and shaded, and a seed carried far away has a better chance. When an animal eats the fruit, or the fruit rots, the flesh is gone and the seeds can sprout. So the plant feeds animals, and animals carry her seeds.",
+  "text": " In this lesson you test it with tomato seeds. You find out how plants feed and shelter animals, and how animals help plants in return, by carrying their pollen and their seeds. You also meet a tree that needs a wasp smaller than a grain of rice, and a flower in Madagascar that needed a moth nobody had ever seen.",
   "art": "A child's hands holding half a red tomato over a steel plate, looking closely at the seeds sitting in the green jelly."
  },
  "outcomes": [

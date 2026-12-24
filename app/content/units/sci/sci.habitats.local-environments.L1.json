@@ -3,12 +3,14 @@
  "title": "Homes near our home: a tree, a pond, a park and under a stone",
  "level": 1,
  "summary": {
-  "text": "Lift a stone and the ground under it is dark, damp and cool. Who lives there? In this lesson you will play a memory game of homes, cover wet soil with a plate to see what happens, and feel which places are damp or dry.",
+  "text": "Lift a stone and you may find small animals underneath. Why do they live there? In this lesson you will play a memory game of homes, cover wet soil with a plate to see what happens, and feel which places are damp or dry.",
   "art": "A park scene cut in half: on the left a lifted stone with earthworms, ants and a pill bug in the dark soil below; on the right a tree with a crow's nest, a pond with tadpoles and a lotus, and grass with a grasshopper."
  },
  "intro": {
-  "hook": "Touch the floor in a sunny spot. Now touch the floor under a bucket or a doormat. Do they feel the same?",
-  "text": "They do not. The floor in the sun is usually warm and dry. The floor under the bucket is often cooler and a little damp. The ground under a stone in a park is cool and damp in the same way. Lift a stone and you may find earthworms, ants and pill bugs. We will visit homes near our home, and then make a small one.",
+  "hook": "Lift a stone in a park, and put it back gently when you have looked. Under it you may find an earthworm and some little grey pill bugs. You do not see them out on the open ground in the sun. Why do they live under the stone?",
+  "again": "Earthworms and pill bugs live under a stone, and not out on the open ground in the sun. Why?",
+  "answer": "A habitat gives a living being what they need. The stone keeps the sun off, so the ground below stays dark and cool, and the water stays in the soil. Earthworms breathe through their skin, so their skin must stay damp. Pill bugs dry out fast in the sun. So the ground under a stone is a good home for them, and the open sunny ground is not.",
+  "text": "Touch the floor in a sunny spot. Now touch the floor under a bucket or a doormat. Notice how each one feels. We will visit homes near our home, and then make a small one.",
   "art": "A girl kneeling on a balcony, one hand on the sunny floor and one hand under an upturned steel bucket, looking surprised."
  },
  "outcomes": [

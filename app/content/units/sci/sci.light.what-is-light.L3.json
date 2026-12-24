@@ -7,8 +7,10 @@
   "art": "A beam of sunlight going from the Sun to a child's face in an Indian courtyard, with a small clock beside the beam showing 8 minutes, and the beam drawn half as a wavy line and half as a row of tiny dots."
  },
  "intro": {
-  "hook": "Go into a dark room with a torch. Switch it on. Did the light take any time to reach the far wall? Or was it there at once?",
-  "text": "It looks instant. Click, and the wall is bright. For thousands of years, most people thought light needed no time at all to travel. Then, about 350 years ago, a young astronomer noticed that one of Jupiter's moons seemed to run late. When the Earth was far from Jupiter, the moon appeared minutes later than expected. The moon was not late at all. Its light had further to travel. In this lesson, you will find out how fast light really is, why the sunshine on your arm left the Sun about 8 minutes ago, and why blue light can make a glow-in-the-dark star glow when red light cannot.",
+  "hook": "Go into a dark room with a torch and switch it on. The far wall is bright at once, as far as your eyes can tell. Maybe light needs no time at all to get there. Or maybe it needs a little time, too little to notice. How could anyone find out which is true?",
+  "again": "A torch seems to light a wall at once. How could anyone find out if light takes time to travel?",
+  "answer": "Light is so fast that it crosses a room or a field in far less time than anyone can notice. So a test needs a very long trip. Ole Rømer timed Io, a moon of Jupiter, and Io seemed late when the Earth was further away. Io was on time, and the light had further to travel. He said Io would be about 10 minutes late on one day, and it was.",
+  "text": "It looks instant. Click, and the wall is bright. For thousands of years, most people thought light needed no time at all to travel. Then, about 350 years ago, a young astronomer found a way to test it. He timed one of Jupiter's moons. In this lesson, you will find out how fast light really is, why the sunshine on your arm left the Sun about 8 minutes ago, and why blue light can make a glow-in-the-dark star glow when red light cannot.",
   "art": "A child in a dark room pointing a torch at a far wall, a question mark hanging in the beam between the torch and the bright circle."
  },
  "outcomes": [

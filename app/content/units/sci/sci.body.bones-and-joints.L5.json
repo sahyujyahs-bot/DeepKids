@@ -3,12 +3,14 @@
  "title": "Bones, joints and strong bones: what bone is made of, how it grows, heals and stays strong",
  "level": 5,
  "summary": {
-  "text": "A bone in a museum is dry, white and still. Inside you, bones are pink, wet and busy, and most of your bone will be rebuilt by the time you are twenty. In this lesson you test how a hollow paper tube carries a stack of notebooks, and find out why your thigh bone is a tube too. Then you follow bone inwards to minerals, protein and living cells, and outwards to joints, healing, food, sunshine, posture and old age. Some of what bones do is still being argued about.",
+  "text": "A bone in a museum is dry, white and still. Are the bones inside you like that? In this lesson you test how a hollow paper tube carries a stack of notebooks, and find out why your thigh bone is a tube too. Then you follow bone inwards to minerals, protein and living cells, and outwards to joints, healing, food, sunshine, posture and old age. Some of what bones do is still being argued about.",
   "art": "A child standing a rolled paper tube upright on a table and lowering a stack of notebooks onto it, with a faint drawing of a thigh bone beside the tube."
  },
  "intro": {
-  "hook": "Press a fingernail into the bone on the back of your hand. Now press it into the tip of your nose and bend the tip from side to side. Both hold a shape. Why is one hard and the other bendy?",
-  "text": "The back of your hand is bone. The tip of your nose is cartilage, a firm, springy material with no hard mineral in it. Before you were born, most of your skeleton was made of cartilage like your nose. Bit by bit, living cells replaced it with bone, and they are still at work in you now. Today you will find out what those cells build with, why they build tubes, and what they need from you.",
+  "hook": "A dry bone, in a museum or on a plate after a meal, looks as hard and lifeless as a stone. But when a child breaks an arm, the doctor only lines up the two ends and holds them still. In some weeks the bone has joined again. A cracked stone never joins. How can something as hard as a bone mend itself?",
+  "again": "A cracked stone never joins again, but a broken bone does. How can something as hard as a bone mend itself?",
+  "answer": "A bone inside the body is living tissue, with blood, nerves and living cells. Builder cells lay down stretchy collagen, and hard mineral forms on it. Dissolver cells remove old bone. After a break, cells build a soft callus, turn it into hard bone and later trim it. This removing and building goes on all through life, and bone is built in answer to load.",
+  "text": "Today you will find out what bone is made of, why a thigh bone is a tube, and what your bones need from you.",
   "art": "A child pressing a fingernail on the back of one hand and wiggling the tip of the nose with the other, with small labels 'bone' and 'cartilage'."
  },
  "outcomes": [

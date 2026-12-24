@@ -7,8 +7,10 @@
   "art": "Three rows of tiny seedlings on wet cotton in a steel plate by a window: moong with fat seed halves, methi with small oval leaves, mustard with notched heart-shaped leaves. Above them, a faint twisted ladder of DNA with the letters A, T, C and G on its rungs."
  },
  "intro": {
-  "hook": "Take three seeds from the kitchen: a moong bean, a methi seed and a mustard seed. Put them on the same wet cotton, by the same window, with the same water. Will they grow into the same kind of plant? If not, where does each plant's shape come from?",
-  "text": "The cotton, water and light give a seedling the materials and energy to grow. But they give every seed the same things. So the difference must be inside each seed. In this lesson you grow the seeds and see. Then you find out what is inside: a set of instructions called DNA. Every cell of every living thing carries them, including every cell of you.",
+  "hook": "Take three seeds from the kitchen: a moong bean, a methi seed and a mustard seed. Put them on the same wet cotton, by the same window, with the same water. Each seed grows their own kind of leaf. All three got the same cotton, water and light. So where does each plant's shape come from? And how can a seed smaller than a pinhead hold it?",
+  "again": "Three kinds of seed get the same cotton, water and light, and each grows their own kind of leaf. Where does each plant's shape come from? And how can a tiny seed hold it?",
+  "answer": "Water, air and light give materials and energy, and do not set the shape. All the seeds got the same things, so the difference is inside each seed. Every cell of a seed carries instructions in DNA, a molecule far too thin to see. DNA is a very long chain of four chemical letters, and the order of the letters holds the instructions. A cell copies one gene into RNA and uses the copy to build a protein.",
+  "text": "In this lesson you grow the three kinds of seed side by side and see what comes up. Then you look for what makes them differ, and find that every cell of you carries the same kind of thing.",
   "art": "A child's palm holding a green moong bean, a yellow-brown methi seed and a tiny dark mustard seed, next to a steel plate with wet cotton."
  },
  "outcomes": [

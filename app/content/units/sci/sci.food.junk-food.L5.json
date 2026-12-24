@@ -7,8 +7,10 @@
   "art": "A kitchen table with a cola bottle, a biscuit packet and a ketchup bottle, each with a small heap of sugar in a steel katori in front of it and a teaspoon beside."
  },
  "intro": {
-  "hook": "Think of a packet snack you like. When you open the packet, how do you know when to stop eating? Now think of plain boiled rice. How do you know when to stop eating that?",
-  "text": "With rice, most people stop when the stomach feels full. With the packet, most people stop when the packet is empty. That difference is not an accident, and it is not a weakness in you. Some foods are made in a way that gets past the body's signal to stop. Today you will read what is inside a few packets and measure it out so that you can see it. Then you will find out how such foods are designed, sold and handled by your body.",
+  "hook": "Think of a plate of plain boiled potato. After some of it you feel full, and you stop. Now think of a packet of potato crisps. Many people keep eating until the packet is empty. Both began as potato. Why is it so much easier to keep eating the crisps?",
+  "again": "Boiled potato fills you, and you stop. With a packet of potato crisps, many people keep eating until it is empty. Why is it so much easier to keep eating the crisps?",
+  "answer": "Crisps are potato with the water fried out, oil soaked in and salt added. So each bite holds about six times as much energy as boiled potato. There is little water or fibre left to fill the stomach, so a bag disappears fast. In one trial, people ate more each day on heavily processed meals than on matched unprocessed meals. Why that happens is still not known.",
+  "text": "Finishing a packet is not a weakness in you. Today you will read what is inside a few packets and measure it out so that you can see it. Then you will find out how such foods are designed, sold and handled by your body.",
   "art": "A child looking into an empty crisp packet with a surprised face, and beside the child a half-eaten plate of rice."
  },
  "outcomes": [

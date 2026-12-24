@@ -3,11 +3,13 @@
  "title": "Acids and bases: how red cabbage water tells sour things from soapy things",
  "level": 3,
  "summary": {
-  "text": "An acid tastes sour and a base feels slippery, and red cabbage water shows which is which by its colour. Acids give hydrogen ions to water, as in HCl + H2O → Cl− + H3O+. Bases give hydroxide ions or take hydrogen ions. When the two meet they use each other up and make water, as in H3O+ + OH− → 2 H2O. The pH scale puts every watery liquid on one line from 0 to 14.",
+  "text": "An acid tastes sour and a base feels slippery, and red cabbage water shows which is which by its colour. Acids give hydrogen ions to water, as in HCl + H2O → Cl− + H3O+. Bases give hydroxide ions or take hydrogen ions. The pH scale puts every watery liquid on one line from 0 to 14.",
   "art": "A row of clear glasses on a white sheet of paper, coloured pink, pink-purple, purple, blue and green, with a lemon at the pink end and a bar of soap at the green end."
  },
  "intro": {
-  "hook": "Blend two red cabbage leaves with water and strain it. The water is deep purple. Now squeeze in a few drops of lemon juice. It turns pink at once. Why does a sour lemon change the colour of cabbage water?",
+  "hook": "Blend red cabbage leaves with water, and the water is deep purple. Squeeze in some lemon juice, and it turns pink. Now stir in water with a little cooking soda in it, one spoon at a time. The pink turns back to purple. Nobody took the lemon juice out. So why did the colour go back?",
+  "again": "Lemon juice turns purple cabbage water pink. Spoons of cooking soda water turn it purple again, though nobody took the lemon juice out. Why does the colour go back?",
+  "answer": "Lemon juice holds an acid, and cooking soda is a base, which is the opposite of an acid. Cabbage water is an indicator: pink in an acid, purple in between and blue or green in a base. When an acid and a base mix, they use each other up and make water. Each spoon of soda water uses up some of the lemon's acid. When the acid is used up, the water is purple again.",
   "text": "Red cabbage leaves hold a purple colour that changes when it meets something sour or something soapy. You line them up from pinkest to greenest. You find out what acids and bases are, which living beings make acids, and why strong acids and bases are never used in experiments.",
   "art": "A child's hand squeezing half a lemon over a clear glass of purple cabbage water, with a pink swirl spreading where the drops land."
  },

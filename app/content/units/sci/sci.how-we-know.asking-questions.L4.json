@@ -7,8 +7,10 @@
   "art": "A steel tumbler of ice water on a plate in a kitchen, covered in small drops on the outside, with two children pointing at it and two thought bubbles showing different ideas."
  },
  "intro": {
-  "hook": "Fill a steel tumbler with ice water and wait ten minutes. The outside is wet. Nobody poured water there. Where did it come from?",
-  "text": "Ask three people and you may hear three answers. One says it leaked through the steel. One says it came from the ice. One says it came out of the air. All three looked at the same wet tumbler. They saw the same drops and told three different stories. In this lesson you learn how to tell stories apart. You ask what each story would predict, and then you look for the one result that the stories disagree about.",
+  "hook": "Fill a steel tumbler with ice water and wait ten minutes. The outside is wet, though nobody poured water there. Meenakshi says the water leaked through the steel. Her brother Farhan says it came out of the air. Both are looking at the same drops. How could you find out which of them is right?",
+  "again": "A cold steel tumbler is wet on the outside. One person says the water leaked through the steel, and another says it came out of the air. How could you find out who is right?",
+  "answer": "Both ideas fit the drops, so looking at the drops for longer cannot choose between them. You need a question that the two ideas answer differently. Colour the water inside: if it leaked through, the drops will be coloured, and if it came from the air, they will be clear. Write both predictions before the test. The drops are clear, and new drops form on a patch wiped dry, so the water came from the air.",
+  "text": "Ask a third person, and you may hear a third story: the water came from the ice. In this lesson you learn how to tell such stories apart, and then you test the tumbler yourself.",
   "art": "Three people around a wet steel tumbler, each with a speech bubble: it leaked, it is from the ice, it is from the air."
  },
  "outcomes": [

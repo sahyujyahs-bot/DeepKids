@@ -3,12 +3,14 @@
  "title": "The periodic table as a map: rows, columns, families, and the gaps Mendeleev left",
  "level": 5,
  "summary": {
-  "text": "In 1869 Dmitri Mendeleev left empty boxes in his table of the elements, and wrote down what the missing elements would be like. Years later, three new elements were found that matched his notes almost exactly. In this lesson you read the periodic table as a map, with rows, columns and families that behave alike. You also find out why the rows have the lengths they do, and where scientists still disagree about how to draw the map.",
+  "text": "In this lesson you read the periodic table as a map, with rows, columns and families that behave alike. You lay out paper cards for the elements, as Dmitri Mendeleev did in 1869, and try his method yourself. You also find out why the rows have the lengths they do, and where scientists still disagree about how to draw the map.",
   "art": "A big periodic table drawn on a classroom board, with three empty boxes outlined in red chalk and three small samples of metal placed beside the gaps."
  },
  "intro": {
-  "hook": "Write the first twenty elements in a row. Lithium, sodium and potassium are eight places apart, and they behave in almost the same way. So do fluorine and chlorine. What is repeating, and could it tell us about elements that nobody has found yet?",
-  "text": "You will play Mendeleev with paper cards. First you lay out the elements by weight and look for what repeats. Then you fold the row into a table, leave one box empty, and work out what the hidden element must be like from its four neighbours. At the end you turn the card over and see how close you came.",
+  "hook": "In 1871 a chemist in Russia, Dmitri Mendeleev, wrote notes about an element that nobody had ever found. An element is one of the basic materials that everything is made of. He wrote how heavy its atoms would be, and how heavy a lump of it would be beside the same amount of water. Fifteen years later, a chemist in Germany found a new grey element in a mineral. It matched the notes almost exactly. How could anyone describe a material so well before anybody had seen it?",
+  "again": "Mendeleev wrote what an element would be like fifteen years before anyone found it, and he was almost exactly right. How could he describe a material that nobody had seen?",
+  "answer": "Put in order, the elements show a pattern: alike ones come back at regular gaps. Stacked into a table, alike elements sit in one column, as a family. An empty place must fit its row and column, so its neighbours tell what the missing element is like. Germanium, found in 1886, matched Mendeleev's notes closely, though some of his other predictions did not come true. The pattern comes from outer electrons: atoms in one column have the same number.",
+  "text": "You will play Mendeleev with paper cards. First you lay out the elements by weight and look for what repeats. Then you fold the row into a table, leave one box empty, and say what you think the hidden element is like. At the end you turn the card over and see how close you came.",
   "art": "A child laying out small paper cards of elements in rows on a table, with one gap left in the middle."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A girl sitting outside a closed bedroom door with her ear turned towards it, a notebook on her knees, while a steel tumbler and a phone wait on the other side."
  },
  "intro": {
-  "hook": "Close your eyes and listen for one minute. Count the sounds you hear. How many of the things that made them can you see when you open your eyes?",
-  "text": "Most of the sounds came from things you could not see: a cooker in another flat, a bird, a vehicle on the road. You still felt sure they were there. In a dream, you can feel just as sure, and then wake up in bed. Perception means how we take in the world through our senses. In this lesson you test your perception, and find out how to check what is real.",
+  "hook": "A clink comes from behind a closed door. At once you picture a spoon tapping a steel tumbler, and you feel sure. The door opens. No tumbler is there, only a phone. So did your ears tell you something untrue? What did they get right, and what was only a guess?",
+  "again": "You heard a clink and pictured a tumbler, but only a phone was there. What did your ears get right, what was only a guess, and how can a guess like that be checked?",
+  "answer": "A sound is made when something vibrates, and the vibration passes through the air to your ears. So your ears told you truly that a sound happened. What made the sound was a guess your mind made from clues. A phone speaker vibrates too, and can make the same kind of clink. To check the guess you need another way, such as opening the door and looking.",
+  "text": "Many sounds at home come from things you cannot see: a cooker in another flat, a bird, a vehicle on the road. You still feel sure they are there. In a dream, you can feel just as sure, and then wake up in bed. Perception means how we take in the world through our senses. In this lesson you test your perception, and find out how to check what is real.",
   "art": "A boy sitting by an open window with his eyes shut, and small pictures floating round him of a pressure cooker, a crow and an auto he cannot see."
  },
  "outcomes": [

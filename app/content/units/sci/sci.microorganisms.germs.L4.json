@@ -12,7 +12,9 @@
   "art": "A doctor's table with two children: one holding a strip of tablets, the other holding a cup of warm water, and above them a small drawing of a bacterium and a virus."
  },
  "intro": {
-  "hook": "A child in a class has measles. Most of the other children sit in the same room and do not catch it. Their bodies were ready for the germ before the germ arrived. What made them ready?",
+  "hook": "Two children have a sore throat, and both feel just as ill. The doctor gives one of them tablets that kill germs. The other child is sent home to rest and have warm drinks. Why would the doctor give the tablets to only one child? And what harm could it do to give them to both, just in case?",
+  "again": "Two children have a sore throat, and the doctor gives germ-killing tablets to only one. Why? And what harm could it do to give them to both?",
+  "answer": "A sore throat can come from bacteria or from a virus, and the doctor chooses by the cause. An antibiotic stops something that bacteria need, such as building their wall. A virus is not a cell and has no wall, so the antibiotic has nothing to hit. Taken anyway, it kills ordinary bacteria and some helpful gut bacteria, and leaves a few tough ones. Those survivors multiply, and then the medicine works less well.",
   "text": "In this lesson you find out what happens inside a body when germs get in, and what medicines can and cannot do. You test which kitchen things slow down a living microbe. You play a game with rice and dal in which a medicine leaves a few tough germs behind, and see what those survivors do next. And you learn, in plain words, how a vaccine works and why it protects people who never had it.",
   "art": "A child's arm with a small round plaster on it, and beside the arm a faint drawing of the same arm with tiny defenders standing guard in the blood."
  },

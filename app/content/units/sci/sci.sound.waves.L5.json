@@ -7,8 +7,10 @@
   "art": "A girl slapping the end of a cardboard tube against her palm, with a sound wave drawn along the tube, a ripple on a bowl of water beside it and a sunbeam through a window behind."
  },
  "intro": {
-  "hook": "Stretch a rubber band between your finger and thumb and pluck it. Watch it turn into a blur. Hold it near your ear and pluck again. How did that blur reach your ear, when the band never left your hand?",
-  "text": "The band shook, and the shake was handed through the air to you. That handing-on is called a wave. Today you will learn the few words that describe any wave. They say how big its shake is, how often it shakes, how long it is and how fast it goes. You will see that one sum joins the last three. Then you will try that sum on sound, on water and on light, and find where the three behave differently.",
+  "hook": "Take a short cardboard tube and a long one, both open at the two ends. Slap one open end of each gently against your palm. Each gives a soft pop with a note in it. One note is lower than the other. Which tube do you think gives the lower note? And why would the length of a tube change the note you hear?",
+  "again": "Why does a long tube ring with a lower note than a short tube?",
+  "answer": "A tube open at both ends rings with a sound wave about twice as long as the tube. So a longer tube holds a longer wave. In the same air, sound of every pitch travels at the same speed. Speed equals frequency times wavelength, so a longer wave means fewer shakes each second. Fewer shakes each second are heard as a lower note.",
+  "text": "A sound is a shake that is handed through the air to your ear. That handing-on is called a wave. Today you will learn the few words that describe any wave. They say how big its shake is, how often it shakes, how long it is and how fast it goes. You will see that one sum joins the last three. Then you will try that sum on sound, on water and on light, and find where the three behave differently.",
   "art": "A child plucking a rubber band stretched between finger and thumb, the band drawn as a blur, with faint rings spreading through the air to the child's ear."
  },
  "outcomes": [

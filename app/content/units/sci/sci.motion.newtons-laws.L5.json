@@ -3,12 +3,14 @@
  "title": "Newton's three laws: every push has a partner push, and how rockets and balloons use it",
  "level": 5,
  "summary": {
-  "text": "Blow up a balloon and let it go, and it shoots across the room, but tie the end shut and it does not move at all. What is the difference, when the air inside is the same? In this lesson you test both balloons on a thread track and work out Newton's third law. When one thing pushes another, the other pushes back just as hard. Then you put Newton's three laws together to explain walking, rowing, squids and rockets, and find out where the laws stop working.",
+  "text": "Blow up a balloon and let it go, and it shoots across the room, but tie the end shut and it does not move at all. What is the difference, when the air inside is the same? In this lesson you test both balloons on a thread track and work out Newton's third law. Then you put Newton's three laws together to explain walking, rowing, squids and rockets, and find out where the laws stop working.",
   "art": "A balloon on a straw sliding along a taut thread, with its nozzle pointing back and a small streamer blown backward behind it."
  },
  "intro": {
-  "hook": "Blow up a balloon and let it go. It zips across the room. Blow it up again and tie the end shut. Now it goes nowhere. The air inside is the same. What is different?",
-  "text": "Guess first, and say why. Then try both balloons on a thread stretched across your room. The answer rests on a law that Isaac Newton printed in 1687. A push never comes alone. Every push has a partner push. That one law explains how you walk, how a snake boat is rowed and how a squid swims. It also explains how a rocket climbs where there is no air. Today you will test it, and then find out why the two partner pushes never cancel each other.",
+  "hook": "Blow up a balloon and let it go. It shoots across the room. Blow it up again and tie the end shut. Now it stays where you put it. The same air is pressing inside both times. So why does the open balloon fly, and the tied one stay still?",
+  "again": "An open balloon shoots across the room, and a tied one stays still, though the same air is pressing inside. Why?",
+  "answer": "The open balloon pushes air out of the back, and that air pushes the balloon forward just as hard. Forces always come in such pairs, acting on two different things. In the tied balloon the air presses on every part of the skin, and each press is matched on the opposite side. Those presses cancel, so the balloon stays still. A thing moves itself along only by pushing something else backward.",
+  "text": "Guess first, and say why. Then try both balloons on a thread stretched across your room. The answer rests on a law that Isaac Newton printed in 1687. The same law explains how you walk, how a snake boat is rowed and how a squid swims. It also explains how a rocket climbs where there is no air. Today you will test it with the two balloons.",
   "art": "A child with a balloon on a thread track across a room, a peg holding the nozzle shut, and a second balloon already flying along a second thread."
  },
  "outcomes": [

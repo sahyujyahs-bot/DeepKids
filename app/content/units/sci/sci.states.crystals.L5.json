@@ -3,12 +3,14 @@
  "title": "Crystals: how atoms stack in repeating patterns, why glass is not a crystal, and how X-rays show the pattern",
  "level": 5,
  "summary": {
-  "text": "Crush a grain of rock salt and the pieces still have square corners. Crush a clear boiled sweet and the pieces are curved and sharp. Why? In this lesson you find out that the atoms of a crystal sit in a pattern that repeats, and that the atoms of glass do not. You also learn how Dorothy Hodgkin and others used X-rays to work out patterns far too small for any eye to see.",
+  "text": "Crush a grain of rock salt and the pieces still have square corners. Crush a clear boiled sweet and the pieces are curved and sharp. Why? In this lesson you break salt, sugar and a sweet, and find out what is different deep inside them. You also learn how Dorothy Hodgkin and others used X-rays to work out patterns far too small for any eye to see.",
   "art": "A coarse grain of rock salt broken into small square-cornered pieces beside a clear boiled sweet broken into curved shards, with a hand lens between them."
  },
  "intro": {
-  "hook": "Look closely at one grain of table salt. It is a tiny box with square corners. Nobody cut it. So who made the corners square?",
-  "text": "A salt grain gets its corners from the way its atoms are stacked inside. That stacking is far too small to see, even with a strong microscope. Today you will break crystals and something that only looks like a crystal, and compare the pieces. Then you will follow the people who found a way to work out the stacking of atoms without ever seeing an atom.",
+  "hook": "Look closely at one grain of rock salt. It is a tiny box with square corners. Press it with a spoon until it cracks, and each piece is a smaller box. Now crack a clear boiled sweet in the same way. Its pieces are curved and sharp, with no flat sides at all. Nobody shaped any of these pieces. So why does salt break into little boxes, when the sweet breaks into curves?",
+  "again": "Crushed salt breaks into little boxes with square corners. A crushed boiled sweet breaks into curved pieces. Why?",
+  "answer": "In salt, two kinds of atom take turns along every row, in all three directions. That pattern repeats through the whole grain and makes square corners. Salt splits most easily between its layers of atoms, so each piece has flat faces. A boiled sweet is a sugar glass. Its atoms are joined firmly, but in no repeating pattern, so there are no layers to split along and it breaks in curves.",
+  "text": " Today you will break crystals and something that only looks like a crystal, and compare the pieces. Then you will follow the people who found a way to work out the stacking of atoms without ever seeing an atom.",
   "art": "A child holding a hand lens over a few grains of salt on a dark plate, with one grain drawn large as a small cube."
  },
  "outcomes": [

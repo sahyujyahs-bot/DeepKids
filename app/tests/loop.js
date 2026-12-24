@@ -461,7 +461,7 @@ const out = [];
       !/CHECK/.test(t2.say),
   );
   await p.evaluate(() => document.getElementById("fxTutor").close());
-  await p.evaluate(() => fxOpen("sci.materials.magnetic-materials.L3"));
+  await p.evaluate(() => fxOpen("math.patterns.repeating-patterns.L1"));
   await wait(500);
   ok(
     "a unit that is not on trial is as it was",

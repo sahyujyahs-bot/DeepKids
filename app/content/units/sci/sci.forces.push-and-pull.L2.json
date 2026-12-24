@@ -7,8 +7,10 @@
   "art": "A girl with her eyes shut holding a cloth bag by its handles, while a grown-up quietly lowers a small hanky bundle of rice into the bag."
  },
  "intro": {
-  "hook": "Hold out your hand, palm up, and shut your eyes. Is anything pushing or pulling on your hand right now?",
-  "text": "Most children say no. But the Earth is pulling your hand down, and your arm is holding it up. Forces are around us all the time, even when we don't notice them. A force is any push or any pull. You can't see a force. You can see what it does, and you can feel it. In this lesson you hunt for forces at home. Then you test how well your hand can feel a small one.",
+  "hook": "Hold an empty cloth bag with your eyes shut. Someone slips a small packet of rice into the bag. Do you think you would feel it go in? Now think of the same bag with two full water bottles in it, and the same small packet slipped in. Would your hand feel the packet this time? Why, or why not?",
+  "again": "Your hand can feel a small packet of rice slipped into an empty bag, but not the same packet slipped into a heavy bag. Why?",
+  "answer": "The Earth pulls the packet down by the same amount in both bags, so the pull was there both times. Tiny sensors in your skin, muscles and joints notice pushes and pulls. Your hand notices a change in a pull by comparing it with what it already holds. In the empty bag the packet is a big part of the whole pull, so you feel it. In the heavy bag the packet is a tiny part, so you often miss it.",
+  "text": "Hold out your hand, palm up, and shut your eyes. The Earth is pulling your hand down, and your arm is holding it up. Forces are around us all the time, even when we don't notice them. A force is any push or any pull. You can't see a force. You can see what it does, and you can feel it. In this lesson you hunt for forces at home. Then you test how well your hand can feel a small one.",
   "art": "A child sitting cross-legged with eyes shut and one open palm held out, with a soft dotted arrow drawn downwards from the palm."
  },
  "outcomes": [

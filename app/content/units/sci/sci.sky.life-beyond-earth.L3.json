@@ -3,12 +3,14 @@
  "title": "Life beyond Earth: where living things could survive",
  "level": 3,
  "summary": {
-  "text": "Why does very salty water stay liquid in cold that freezes plain water, and why does that matter for finding life in space? In this lesson you will lift an ice cube with a thread, test salty water in a freezer, and play a card game about where life could live.",
+  "text": "Why would anyone look for life on a moon covered in ice? In this lesson you will lift an ice cube with a thread and test salty water in a freezer. You will also play a card game about where life could live.",
   "art": "A split picture: on the left a steaming hot spring ringed with orange and green microbe mats, on the right a cracked white ice sheet with dark salty water below, and above both a starry sky with Jupiter's icy moon Europa."
  },
  "intro": {
-  "hook": "Lay a thread across an ice cube. Lift the thread, and the ice stays behind. Now sprinkle a pinch of salt on the ice and wait one minute. Lift again, and the ice cube comes up hanging on the thread. What did the salt do to the ice?",
-  "text": "Salt makes ice melt, even in the cold, and that small trick matters a great deal for life. Every living thing needs liquid water. In this lesson you find out which tiny living things survive in boiling water, in ice and in salt. You test, in your own freezer, how cold salty water can get before it freezes. Then you use what you found to ask the big question: could there be life on other worlds, and where should we look?",
+  "hook": "Open your freezer. Everything inside is frozen hard, and nothing grows there. Now think of Europa, a moon of the planet Jupiter. The whole of Europa is covered in ice. Yet scientists who search for life beyond Earth want to look there. Why would anyone look for living beings on a frozen moon? What would living beings need, and what has been found on Earth that says a frozen place might still have it?",
+  "again": "Why do scientists look for life on a moon covered in ice? What would living beings need, and what has been found on Earth that says a frozen place might still have it?",
+  "answer": "Every living thing found so far needs liquid water, as well as energy and the chemicals to build a body. Ice does not mean there is no liquid water: salt lowers the temperature at which water freezes, as the freezer test showed. On Earth, microbes live in salty channels inside sea ice and in salty lakes under Antarctic ice. Strong evidence shows a deep salty ocean under Europa's ice. Nobody yet knows if anyone lives there.",
+  "text": " In this lesson you find out which tiny living things survive in boiling water, in ice and in salt. You test, in your own freezer, how cold salty water can get before it freezes. Then you use what you found to ask the big question: could there be life on other worlds, and where should we look?",
   "art": "A child's hand lifting an ice cube out of a steel bowl by a cotton thread, with a few grains of salt on the ice."
  },
  "outcomes": [

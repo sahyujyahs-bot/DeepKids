@@ -3,12 +3,14 @@
  "title": "Straight, round, back and forth: the paths moving things take",
  "level": 2,
  "summary": {
-  "text": "Swing keys round on a string: from above you see a circle, but from the side it looks like a swing. How can one motion look like two? In this lesson you will hunt for straight, round and back and forth paths at home, and walk with your eyes shut.",
+  "text": "Swing keys round on a string and watch them from above, then from the side. Will you see the same path both times? In this lesson you will hunt for straight, round and back and forth paths at home, and walk with your eyes shut.",
   "art": "A girl lying on a tiled floor with her chin on her hands, watching a bunch of keys go round on a string held by an adult, with a dotted circle drawn round the keys from above and a straight dotted line drawn from the girl's side view."
  },
  "intro": {
-  "hook": "Draw a straight line in the air with your finger. Now draw a circle. Now wave your finger back and forth. Those are the three paths.",
-  "text": "A path is the way a thing goes as it moves. A ball rolled down a corridor goes in a straight line. The tip of a fan blade goes round and round. A swing goes back and forth. Some things start moving by themselves, like an ant or a crow. Others move only when something pushes or pulls them, like a ball. In this lesson you hunt for all three paths, and test one surprise: can a round path look like a back-and-forth one?",
+  "hook": "Lie on your bed and look up at the ceiling fan. You see the blades going round and round. Now think of a gecko sitting on the wall, just as high up as the fan. The gecko is looking at the same blades from the side. Will the gecko see them going round, as you do? What will the gecko see, and why?",
+  "again": "From your bed you see the blades of the ceiling fan go round. A gecko on the wall, level with the fan, looks at the same blades from the side. What does the gecko see, and why?",
+  "answer": "The blades go round in a circle the whole time. From below, you can see the whole circle. From the side, the gecko cannot see the blades coming nearer or going away. The gecko sees them move only left and right, so they seem to go back and forth. It is one motion, and the way it looks changes with the place you watch from.",
+  "text": "A path is the way a thing goes as it moves. A ball rolled down a corridor goes in a straight line. The tip of a fan blade goes round and round. A swing goes back and forth. Some things start moving by themselves, like an ant or a crow. Others move only when something pushes or pulls them, like a ball. In this lesson you hunt for all three paths. Then you watch a bunch of keys go round on a string, first from above and then from the side.",
   "art": "A girl in a flat drawing three paths in the air with her finger: a straight arrow, a circle and a line with arrows at both ends, while a crow sits on the window grille."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A tiny sea turtle swimming away from a beach under stars, with faint curved lines of the Earth's magnetic field rising from the sea around her."
  },
  "intro": {
-  "hook": "Close your eyes and point to where the Sun rises. Now open them and check at a window. How did you know, with no instrument and no map?",
-  "text": "You used clues without noticing: where the light fell this morning, the sounds of the street, a turn you remember. Animals who travel across oceans and continents use clues too. Some of their clues are ones people learned to detect only in the last hundred years. Today you make a simple compass and find out what the needle answers to. Then you follow scientists who showed birds a false Sun with mirrors. Others put birds under a false night sky, or inside a false magnetic field. Each trick was a way of asking the traveller one question. What are you steering by?",
+  "hook": "A small bird is flying south for the winter, alone, at night. She can tell which way south is, and she keeps to it. Then a storm blows her hundreds of kilometres sideways. When the storm ends, she can still tell which way south is. So why might she still end up far from where she was going? And what would she need, to get back on course?",
+  "again": "A storm blows a travelling bird far to one side. She can still tell which way south is. Why might she still end up far from where she was going, and what would she need to get back on course?",
+  "answer": "A compass tells which way you are facing, and a map tells where you are. Birds get a compass from clues such as the Sun, the stars and the Earth's magnetism. Young starlings carried off course kept flying their old direction, and ended up in southern France and Spain. Older starlings changed course, because they had a map as well. A map can be learned landmarks, and the Earth's field also differs from place to place.",
+  "text": "Animals who travel across oceans and continents find their way by clues. Some of their clues are ones people learned to detect only in the last hundred years. Today you make a simple compass and find out what the needle answers to. Then you follow scientists who showed birds a false Sun with mirrors. Others put birds under a false night sky, or inside a false magnetic field. Each trick was a way of asking the traveller one question. What are you steering by?",
   "art": "A child with eyes closed pointing towards a window, and a small compass needle floating in a bowl beside her."
  },
  "outcomes": [

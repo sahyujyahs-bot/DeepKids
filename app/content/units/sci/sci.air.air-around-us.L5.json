@@ -7,8 +7,10 @@
   "art": "An upturned clear tumbler standing in a dish of water with a wad of rusty steel wool wedged at the top, and the water inside risen about one-fifth of the way, marked with a rubber band."
  },
  "intro": {
-  "hook": "Take one slow breath in. Now breathe out. Was the air that came out the same as the air that went in?",
-  "text": "It felt the same. It was not. A part of what you breathed in stayed inside you, and something new came out in its place. Most of the breath did nothing at all, and left exactly as it came. So the air cannot be one single thing. It has parts, and your body treats the parts differently. Today you will find out what the parts are and how much there is of each. You will also find out why this thin, invisible mixture pushes on you harder than a lorry could, and how high it goes.",
+  "hook": "Wedge a pad of wet steel wool into the bottom of a glass tumbler. Stand the tumbler upside down in a dish of water, so that some air is shut inside. Over a few days the steel wool rusts, and water creeps up inside the glass. Then the water stops, about one-fifth of the way up, though plenty of iron is left. Why does the water rise at all? And why does it stop there?",
+  "again": "Wet steel wool rusts in a tumbler of air shut in over water. The water rises about one-fifth of the way and then stops, though plenty of iron is left. Why does it rise, and why does it stop there?",
+  "answer": "Air is a mixture of several gases, and each gas keeps its own nature. About one-fifth of air is oxygen. Wet iron joins with the oxygen as it rusts, so that gas leaves the trapped air and water rises to fill the space. The rise stops when the oxygen has been taken. The other four-fifths, mostly nitrogen, does not join with iron, so it stays.",
+  "text": "Today you will set up this test and watch it for four days, and you will find out what air is made of. You will also find out why air, which is thin and invisible, pushes on you harder than a lorry could, and how high it goes.",
   "art": "A child breathing in and out, with the breath going in drawn as dots of two main colours and the breath coming out drawn with a few dots changed to a third colour."
  },
  "outcomes": [

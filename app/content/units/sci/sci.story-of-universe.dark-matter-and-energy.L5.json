@@ -3,12 +3,14 @@
  "title": "Dark matter and dark energy: the nineteen parts in twenty of the universe that nobody has seen",
  "level": 5,
  "summary": {
-  "text": "The stars at the edge of a galaxy go round as fast as the stars near its middle. By everything we know about gravity, they should be much slower. In this lesson you count hidden coins by what they do to a see-saw, which is how astronomers weigh what they cannot see. You follow the evidence that most of the matter in the universe gives off no light, and that the universe's growth is speeding up. Nobody knows what causes either, and you meet the rival ideas, set out fairly.",
+  "text": "How can anyone weigh a thing that nobody can see? In this lesson you count hidden coins under a paper tent without lifting the tent. You follow the evidence that most of the matter in the universe gives off no light, and that the universe's growth is speeding up. Nobody knows what causes either, and you meet the rival ideas, set out fairly.",
   "art": "A spiral galaxy with its bright disc sitting inside a much larger faint round haze, and a small see-saw with coins in one corner."
  },
  "intro": {
-  "hook": "A friend hides some coins under a paper tent on one end of a see-saw made from a ruler. You may not lift the tent. Could you still say how many coins are there?",
-  "text": "You can, if you watch what the see-saw does. Astronomers do the same with galaxies. They cannot put a galaxy on a scale, so they watch how its stars move and work out how much matter must be pulling on them. When they did this carefully, the answer was far more matter than all the stars and gas they could see. Later they found a second surprise about the whole universe. Today you will meet both, and you will see how much is still unknown.",
+  "hook": "On a clear night you can see hundreds of stars. Telescopes show crores more, and whole galaxies of them. Yet astronomers say that all the stars, planets and gas together are only a small part of the matter out there. Most of the matter has never been seen by anyone, even with the best telescope. If nobody has seen it, how can anyone know it is there? And how could they tell how much of it there is?",
+  "again": "Astronomers say most of the matter in the universe has never been seen. If nobody has seen it, how can they know it is there, and how much there is?",
+  "answer": "The speed of a thing in orbit tells how much matter is pulling on it. Stars at the edge of a galaxy go round too fast for the gravity of the matter we can see. Bent light and the oldest light point to about the same extra amount. So most astronomers say there is unseen matter, about five times the ordinary matter. A few say the law of gravity changes instead, and nobody knows what the unseen part is.",
+  "text": "Today you will count coins hidden under a paper tent, without lifting the tent. Then you will see how astronomers used the same kind of thinking on galaxies, and what surprised them. Later they found a second surprise about the whole universe. You will meet both, and you will see how much is still unknown.",
   "art": "A ruler balanced on a pencil with three coins on one end and a small paper tent on the other."
  },
  "outcomes": [

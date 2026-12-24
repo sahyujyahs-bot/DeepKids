@@ -7,8 +7,10 @@
   "art": "Three glasses in a row on a kitchen counter, cold, room-temperature and warm, with a different amount of fizz in each and a clock beside each glass."
  },
  "intro": {
-  "hook": "Open one sachet of fruit salt. Drop half a teaspoon into cold water from the fridge, and the same amount into warm water. The warm glass finishes fizzing long before the cold one. Why does warmth make the same powder hurry?",
-  "text": "The powder is the same in both glasses, and so is the water. Only the warmth is different, and the warm glass fizzes faster. Reactions are changes that make new substances, and you met fast and slow ones in Class 3. Now you find out how to change the speed. You also meet helpers called catalysts, which speed up a change and come out unchanged.",
+  "hook": "Fruit salt can sit dry in its sachet for months, and nothing happens. Tip half a teaspoon into a glass of water, and it fizzes at once. Tip the same amount into warm water, and the fizz is over much sooner. It is the same powder every time. Why does the powder wait for the water, and why does warm water make it hurry?",
+  "again": "Dry fruit salt never fizzes. In water it fizzes, and in warm water it fizzes faster. Why does the powder wait for the water, and why does warmth make it hurry?",
+  "answer": "A reaction happens when particles of different substances meet and rearrange into new substances. In the dry sachet the two powders are locked in grains. In water they dissolve, so their particles are free to move and meet, and one new substance is the gas in the fizz. In warm water the particles move faster, so they meet more often and bump harder. More meetings each second means a faster reaction.",
+  "text": " Reactions are changes that make new substances, and you met fast and slow ones in Class 3. Now you find out how to change the speed. You also meet helpers called catalysts, which speed up a change and come out unchanged.",
   "art": "A hand holding a sachet of fruit salt over two glasses, one with a few lazy bubbles and one with a busy stream of bubbles."
  },
  "outcomes": [

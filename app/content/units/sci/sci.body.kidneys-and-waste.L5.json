@@ -7,7 +7,9 @@
   "art": "A mackerel in blue sea water with her mouth open, drinking, beside a rohu in green river water with her mouth shut, and a small bowl of salted cucumber slices sitting in a pool of water between them."
  },
  "intro": {
-  "hook": "A sailor's boat has run out of drinking water. The sea is all around her, as far as she can see. Should she drink the sea water? Say yes or no, and say why you think so.",
+  "hook": "A sailor's boat has run out of drinking water. The sea is all around her, as far as she can see. Sea water is water, and her body is short of water. Should she drink the sea water? What would happen inside her body if she did, and why?",
+  "again": "A sailor with no drinking water has the sea all around her. What would happen inside her body if she drank the sea water, and why?",
+  "answer": "Sea water is much saltier than her blood. Her gut takes in the salt, the water follows, and her kidneys must then send the extra salt out. But her strongest urine holds less salt than sea water does. So she must pass more water than she drank, and she ends with less water than before. Water moves towards the saltier side, so salty blood also draws water out of her cells.",
   "text": "Almost everyone answers no. Very few people can say the reason. Sea water is water, after all, and the sailor's body is short of water. First you will taste three waters. Then you will run a test with cucumber and salt, and the result will give you the reason. By the end you will be able to answer for the sailor. You will also be able to answer for a hilsa swimming from the sea into a river, and for a camel walking across the Thar.",
   "art": "A woman alone in a small fishing boat on a wide flat sea, holding an empty steel water bottle upside down and looking at the water around her."
  },

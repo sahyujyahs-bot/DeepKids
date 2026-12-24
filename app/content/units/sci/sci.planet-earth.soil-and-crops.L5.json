@@ -7,8 +7,10 @@
   "art": "A hand squeezing a lump of dark soil that is crumbling between the fingers, with a ploughed field and a line of trees behind."
  },
  "intro": {
-  "hook": "After heavy rain, the water running down a road or a field is brown. Where did the brown come from, and where is it going?",
-  "text": "The brown in the water is soil that was part of the ground a few minutes ago. Farmers have known this for thousands of years, and much of farming is the skill of growing a crop while keeping the soil at home. Today you learn how that skill works, from choosing the crop for the soil and the season to the last job of the harvest. You also test, with your own hands, what makes soil leave and what makes it stay.",
+  "hook": "Heavy rain falls on a hillside. Part of the slope is a bare, freshly dug field. Next to it, the slope is covered with grass and fallen leaves. The water running off the bare field is brown. The water coming off the covered part is nearly clear. The rain was the same, and the slope was the same. Why is one water brown and the other clear? And why would a farmer worry about the brown water?",
+  "again": "After heavy rain, the water running off a bare field is brown, and the water coming off covered ground is nearly clear. Why? And why would a farmer worry about the brown water?",
+  "answer": "The brown is soil. Raindrops hit bare ground hard enough to knock grains loose, and the running water carries them downhill. On covered ground, leaves take the hit of the drops, roots hold the soil, and slowed water soaks in. The soil that leaves is topsoil, the most fertile part. One centimetre of it can take hundreds of years to form, and a few heavy storms can wash that much off a bare slope.",
+  "text": "Farmers have watched water like this for thousands of years. Today you learn how farming works, from choosing the crop for the soil and the season to the last job of the harvest. You also test, with your own hands, what makes soil leave and what makes it stay.",
   "art": "Brown rainwater running along the edge of a sloping field into a ditch, with a child crouching to look at it."
  },
  "outcomes": [

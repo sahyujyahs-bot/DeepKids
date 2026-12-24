@@ -7,8 +7,10 @@
   "art": "A girl sitting on a chair with a dupatta over her eyes, smiling, while her mother stands a few steps behind her holding a steel tumbler and a spoon."
  },
  "intro": {
-  "hook": "Close your eyes. Somebody says your name. Without looking, can you point to them? Can you tell if they are near or far?",
-  "text": "Your eyes are shut, yet you know where the voice is. Your ears found out. Ears catch sounds from in front, from the sides and even from behind you. In this lesson you look at your ears, listen for near and far sounds, and test if your ears can be tricked.",
+  "hook": "Shut your eyes. Amma calls your name from the far end of the house. Then she calls your name again, right beside you. You did not peep, but you know which time she was near. How can you tell if a sound is near or far, without looking? And what kind of sound could fool you?",
+  "again": "How can you tell if a sound is near or far, without looking? And what kind of sound could fool you?",
+  "answer": "A sound spreads out all around and gets softer the further it travels. Your ears hear how loud a sound is, and your brain guesses that loud means near and soft means far. Most of the time that guess is right. But a soft tap close by can sound far away, and a hard tap across the room can sound near. Your brain also uses echoes, and what it knows about how loud that sound usually is.",
+  "text": "Your ears told you. Ears catch sounds from in front, from the sides and even from behind you. In this lesson you look at your ears, listen for near and far sounds, and test if your ears can be tricked.",
   "art": "A boy with his eyes closed and one arm pointing behind him, while his grandmother, standing behind him, calls his name with a smile."
  },
  "outcomes": [

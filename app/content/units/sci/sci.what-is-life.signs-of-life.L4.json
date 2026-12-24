@@ -7,8 +7,10 @@
   "art": "A child at a kitchen table with a notebook, looking at a row of five things: a candle flame, a salt crystal, a mule in a drawing, a dry seed in a jar and a beetroot cube in a glass of water, with a big question mark above them."
  },
  "intro": {
-  "hook": "A candle flame uses up wax. It needs air, because it goes out under a glass. It grows when you add a wick, and it spreads to a new wick. Is a flame alive? And what about a mule, who almost never has young, or a dry seed that does nothing at all?",
-  "text": "Every simple test for life gets fooled by something. A flame passes many tests and is not alive. A seed fails many tests and is alive. Scientists know this, and they have tried for a hundred years to write a better test. In this lesson you will write your own rule, break it, and mend it. You will also see what happens inside a living cell when it is heated, and why staying warm in a cool room is hard work.",
+  "hook": "A candle flame uses up wax. It needs air, because it goes out under a glass. It grows, and it spreads to a new wick. A dry seed in a drawer shows none of this for years. Yet scientists say that the seed is alive and the flame is not. Why? What is different about the seed?",
+  "again": "A flame uses fuel, needs air, grows and spreads, and a dry seed seems to do nothing. Why is the seed alive and the flame not?",
+  "answer": "A flame is only burning that is happening now. Nothing in a flame is built, kept or mended, and a flame blown out cannot start again. A living thing builds a body from other things and works to keep the inside unlike the outside. A dry seed is dormant, which means alive but resting, and can still do this later. Scientists have no agreed definition of life, and every simple test has an exception.",
+  "text": "Scientists have tried for a hundred years to write a test for life. In this lesson you will write your own rule, break it, and mend it. You will also see what happens inside a living cell when it is heated, and why staying warm in a cool room is hard work.",
   "art": "A candle flame on one side and a dry moong seed on the other, with a child holding a pencil over a notebook page headed 'Alive means...'."
  },
  "outcomes": [

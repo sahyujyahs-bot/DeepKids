@@ -3,11 +3,13 @@
  "title": "Simple machines: how a small push moves a big load",
  "level": 3,
  "summary": {
-  "text": "A light child can lift a heavy grown-up on a see-saw just by sitting further from the middle. How? In this lesson you will balance a ruler see-saw with coins, test long and steep ramps, build a well winch from a small box, and hunt for levers at home.",
+  "text": "A light child can lift a heavy grown-up on a see-saw, without getting any heavier or stronger. How? In this lesson you will balance a ruler see-saw with coins, test long and steep ramps, build a well winch from a small box, and hunt for levers at home.",
   "art": "A child sitting at the far end of a see-saw, holding a grown-up up in the air who sits close to the middle, with faint drawings of a ramp, a wheel and a bottle opener."
  },
  "intro": {
-  "hook": "Can you lift a grown-up off the ground, using only a plank? Most children think they are far too light. On a see-saw, a light child can do it, if the child sits in the right place. Where is that place, and why does it work?",
+  "hook": "Can you lift a grown-up off the ground, using only a plank? Most children think they are far too light. On a see-saw, a light child can do it, without getting any heavier or stronger. How can someone light lift someone heavy? And what does the light one have to give in return?",
+  "again": "On a see-saw, how can a light child lift a heavy grown-up? And what does the child have to give in return?",
+  "answer": "A see-saw is a lever, and a weight far from the fulcrum, the turning point, turns the plank more. So a light child far from the middle can lift a heavy grown-up who sits close to the middle. The see-saw balances when weight times distance is the same on both sides. The price is distance: the light end moves a long way while the heavy end rises only a little. A machine makes a push smaller only by making it travel further.",
   "text": "About 2,200 years ago, a Greek thinker called Archimedes worked out the rule of the lever. A lever is a long, stiff bar that turns on one point. A later writer, Pappus, says Archimedes boasted: 'Give me a place to stand, and I will move the Earth.' Was he showing off? Or was he right? By the end of this lesson, you can decide.",
   "art": "Archimedes in a Greek robe standing on a rock in space, pushing down on an impossibly long bar, the other end under the Earth."
  },

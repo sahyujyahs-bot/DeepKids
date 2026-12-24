@@ -7,8 +7,10 @@
   "art": "A girl on a terrace at dusk counting on her fingers while a firework opens over a lake far away and a wall behind her sends back a faint echo."
  },
  "intro": {
-  "hook": "Watch someone hammering on a roof far across a field. You see the hammer land, and a moment later the knock reaches your ear. Did the knock leave late, or did it take time to travel?",
-  "text": "The knock took time to travel. Light crosses the field almost at once, so you see the hammer land at the moment it lands. Sound is much slower, and you can notice its delay over 100 metres. Today you will find out what sound is and why it needs time. You will measure its speed with a clap and a wall. Then you will ask why sound, which crosses air so easily, cannot cross the space between the stars.",
+  "hook": "Someone is hammering on a roof far across a field. You see the hammer land, and the knock reaches your ear a moment later. Now think of a star that explodes far out in space. Its light reaches our telescopes, and no sound of it ever comes. Why is the sound of the hammer late? And why does the sound of the star never arrive at all?",
+  "again": "You see a far-off hammer land before you hear the knock. A star explodes in space, and no sound of it ever reaches us. Why is one sound late, and why does the other never arrive?",
+  "answer": "Sound is a push handed on from one particle of air to the next. Each handing-on takes time, so sound crosses air at about 343 metres each second, far slower than light. That is why the knock comes after the sight, and later still from farther away. Between the stars the particles are too far apart to hand a push on. So no sound can cross that gap, though light can.",
+  "text": " Today you will find out what sound is and why it needs time. You will measure its speed with a clap and a wall. Then you will ask why sound, which crosses air so easily, cannot cross the space between the stars.",
   "art": "A far-off worker raising a hammer on a roof, with a girl in the foreground cupping her ear and watching."
  },
  "outcomes": [

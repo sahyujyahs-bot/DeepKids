@@ -3,12 +3,14 @@
  "title": "Inside a stem: two sets of pipes, growth rings and tissues",
  "level": 5,
  "summary": {
-  "text": "Cut a thin strip of bark all the way round a trunk and the whole tree slowly dies, though most of the trunk is dead. Why? In this lesson you will map the water and food pipes in a stem, test which part of a twig carries water, and read a tree's rings.",
+  "text": "Cut a thin strip of bark all the way round a trunk and the whole tree slowly dies. Yet an old tree with a hollow trunk can stand green and healthy. Why? In this lesson you will map the water and food pipes in a stem and test which part of a twig carries water. You will also read a tree's rings.",
   "art": "A cut tree stump showing rings, with a thin green living layer under the bark drawn brighter than the pale wood inside, and a small cut stem with coloured dots beside it."
  },
  "intro": {
-  "hook": "Peel a banana slowly. Long pale strings stay stuck to the fruit. They run from the stalk end to the tip. What are these strings for?",
-  "text": "Look for the same kind of string in a leaf stalk and on a peeled orange. In the first activity, String Hunt, you pull them out and compare them. Then, in Pipe Maps, you use coloured water to test what at least some of the strings do.",
+  "hook": "An old tamarind tree can be hollow. The whole middle of the trunk has rotted away, and the tree still stands green and bears fruit. But cut away a thin strip of bark, all the way round the trunk, and the whole tree slowly dies. Why can a tree lose the middle of the trunk and live, yet die from losing a thin ring of bark?",
+  "again": "A tree can live with the middle of the trunk rotted away. Yet the same tree dies when a thin ring of bark is cut all the way round. Why?",
+  "answer": "The middle of an old trunk is dead heartwood, so a tree can lose it and live. Water rises through dead pipes in the outer wood. Sugar from the leaves travels in living pipes, the phloem, in a thin layer just under the bark. A ring cut all the way round cuts every one of those pipes. The leaves stay green, but no sugar reaches the roots, so the roots die and then the tree.",
+  "text": "Start with something much smaller than a tree. Peel a banana slowly, and long pale strings stay stuck to the fruit. In the first activity, String Hunt, you pull out strings like these from a banana, a leaf stalk and an orange, and compare them. Then, in Pipe Maps, you use coloured water to test what at least some of the strings do.",
   "art": "A half-peeled banana with pale strings running along the fruit from the stalk end, and a child's fingers pulling one string away."
  },
  "outcomes": [

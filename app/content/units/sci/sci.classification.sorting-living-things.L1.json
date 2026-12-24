@@ -7,8 +7,10 @@
   "art": "A child on a floor mat with two baskets. In one basket are cards of a crow, a hen and a peacock. Beside the other basket sit a bat card, a butterfly card and a cow card. A sprig of curry leaves lies nearby."
  },
  "intro": {
-  "hook": "Bring two steel spoons from the same set. Are they the same? Now pick two leaves from one plant. Are they the same too?",
-  "text": "Two spoons from one set were made by a machine to look the same. Two leaves grew on a plant. Ask your child to look at both pairs and guess which pair is more alike, and why. Don't give the answer. In this lesson we sort living beings into groups by what we can see, and then we test whether two leaves in one group can ever be exactly the same.",
+  "hook": "A crow is black and flies far. A hen is plump and can only flap up onto a wall. A peacock has a long, shining tail. They look very different. A bat flies well, as the crow does. Yet people put the crow, the hen and the peacock in one group, and leave the bat out. Why do these three go together, when they look so different and the bat can fly too?",
+  "again": "Why do a crow, a hen and a peacock go in one group, when they look so different, and the bat who flies is left out?",
+  "answer": "To make a group, we choose one feature and put together everyone who has it. The crow, the hen and the peacock all have feathers, and anyone can look and check. 'Flies' is a weaker rule, because a hen hardly flies and a bat flies but is not a bird. The bat has hair, so the bat goes in the hair group with the cow and with you. Beings in one group share that one feature and are still different in many other ways.",
+  "text": "Ask your child for a guess and a reason. Don't give the answer. In this lesson we sort living beings into groups by what we can see, and then we test whether two leaves in one group can ever be exactly the same.",
   "art": "A girl holding two shiny steel spoons in one hand and two green curry leaves in the other, looking from one pair to the other."
  },
  "outcomes": [

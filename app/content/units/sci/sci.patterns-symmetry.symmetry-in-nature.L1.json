@@ -7,8 +7,10 @@
   "art": "A girl standing a small hand mirror upright down the middle of a butterfly drawing. Half the drawing and the reflection make one whole butterfly."
  },
  "intro": {
-  "hook": "Look at this butterfly. Is her left side the same as her right side?",
-  "text": "Show your child a butterfly, in a book, on a phone or at a balcony plant. Ask them to look at the wings on one side, then the other. What do they notice? Ask: if you could only see one side, could you draw the other side? Why do you think so? Don't answer yet. This lesson finds out, with a mirror.",
+  "hook": "Look at this butterfly. Cover her left wings with your hand. Can you say what the hidden wings look like? Now take a house key that has teeth along one edge. Cover the edge with the teeth. This time it is hard to say what is hidden. Why can you tell the butterfly's hidden half, but not the key's?",
+  "again": "Why can you tell what a butterfly's hidden half looks like, but not the hidden half of a key with teeth along one edge?",
+  "answer": "A butterfly's left side and right side match. A line down the middle of her body cuts her into two matching halves, and that is called symmetry. So one half tells you the other half: the same shape, flipped over. A key with teeth along one edge has no line with matching halves, so one half does not tell you the other. The two halves of a living being nearly match, and never exactly.",
+  "text": "Show your child a butterfly, in a book, on a phone or at a balcony plant. Ask them to look at the wings on one side, then the other. What do they notice? Don't answer yet. This lesson finds out, with a mirror.",
   "art": "A black and yellow butterfly resting on a curry leaf plant on a city balcony, wings spread flat, with a child's face peering close."
  },
  "outcomes": [

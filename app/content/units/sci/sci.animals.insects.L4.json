@@ -7,8 +7,10 @@
   "art": "A bunch of tiny pale mango flowers with a honeybee and a shiny green fly on it, and below the tree a line of ants carrying a dead moth."
  },
  "intro": {
-  "hook": "A bee lands on a pumpkin flower, drinks and flies away. Some weeks later a pumpkin hangs where that flower was. The bee came for a drink. So how did her visit make a pumpkin?",
-  "text": "The bee is hairy, and yellow pollen from the flower stuck to her hairs. At the next pumpkin flower, some of that pollen rubbed off. A flower needs pollen from another flower before seeds and a fruit can grow. The bee was collecting food for her colony, which is her family of thousands of sisters. In this lesson you find out how a colony lives. You test why a hairy body carries pollen so well. You also watch another kind of insect work: ants clearing crumbs from your floor.",
+  "hook": "A bee lands on a pumpkin flower, drinks and flies away. Some weeks later a pumpkin hangs where that flower was. On a vine that no insect visits, the tiny pumpkin under the flower turns yellow and drops off. The bee only came for a drink. So how did her visit make a pumpkin?",
+  "again": "A bee came to a pumpkin flower only for a drink. So how did her visit make a pumpkin?",
+  "answer": "A pumpkin can grow only after pollen from one flower reaches the stigma of another pumpkin flower. A plant cannot walk, so something must carry the pollen. The bee came to feed, and pollen caught in her hairs as she pushed in. At the next pumpkin flower some of that pollen rubbed off, and seeds and a fruit could begin. So the bee made the pumpkin possible while collecting food for her colony.",
+  "text": "The bee was collecting food for her colony, which is her family of thousands of sisters. In this lesson you find out how a colony lives. You test what a hairy body and a smooth body carry from flower to flower. You also watch another kind of insect work: ants clearing crumbs from your floor.",
   "art": "A honeybee dusted with yellow pollen climbing out of a large yellow pumpkin flower on a vine."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Kinds of chemical reactions: joining, splitting, swapping and burning",
  "level": 4,
  "summary": {
-  "text": "Reactions can be sorted by what the atoms do: they join, split, swap or burn with oxygen. In every kind, the atoms stay the same and only change partners. A reaction stops as soon as one reactant is used up. An equation such as 2 H2 + O2 → 2 H2O shows what goes in and what comes out.",
+  "text": "Reactions can be sorted by what the atoms do: they join, split, swap or burn with oxygen. In every kind, the atoms stay the same and only change partners. You also find out what makes a reaction stop. An equation such as 2 H2 + O2 → 2 H2O shows what goes in and what comes out.",
   "art": "A steel bowl of hot milk with white curds forming where a child squeezes half a lemon over it, and a small cup of fresh milk waiting beside the bowl."
  },
  "intro": {
-  "hook": "A cook squeezes lemon juice into hot milk to make paneer. The milk was a liquid, and the lemon juice was a liquid. So where did the solid curds come from?",
-  "text": "The curds were in the milk all along, as tiny clusters too small to see. The acid in the lemon juice changed them, so they stuck together and came out as a solid. That is one kind of chemical reaction. In this lesson you meet four kinds. In a joining reaction, two substances become one. In a splitting reaction, one substance becomes two or more. In a swapping reaction, substances exchange parts. In burning, a fuel reacts with oxygen and gives out heat and light.",
+  "hook": "A cook squeezes lemon juice into hot milk to make paneer. The milk was a liquid, and the lemon juice was a liquid. Nothing else went into the pot. So where did the solid curds come from? And if she keeps squeezing in ever more lemon juice, will she keep getting ever more paneer? Why do you think so?",
+  "again": "Lemon juice turns hot milk into solid curds. Where does the solid come from? And will ever more lemon juice keep making more curds? Why?",
+  "answer": "Milk holds a protein called casein, which floats as tiny clusters too small to see. The acid in the lemon juice lets the clusters stick together, and they come out as solid curds. No atom was made, and the atoms only got new partners. A cup of milk holds a fixed amount of casein. Once all of it has become curds, more lemon juice has nothing to work on, so the reaction stops.",
+  "text": "Making paneer is a chemical reaction. In this lesson you meet four kinds. In a joining reaction, two substances become one. In a splitting reaction, one substance becomes two or more. In a swapping reaction, substances exchange parts. In burning, a fuel reacts with oxygen and gives out heat and light.",
   "art": "A kitchen counter with four small scenes in a row: plaster setting in a paper cup, white powder in a pan under a steel lid, a bowl of curds and whey, and a candle flame."
  },
  "outcomes": [

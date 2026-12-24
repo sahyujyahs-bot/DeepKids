@@ -3,12 +3,14 @@
  "title": "Invisible light: infrared, ultraviolet, X-rays and radio, and why they are all one thing",
  "level": 4,
  "summary": {
-  "text": "Press a button on a TV remote and you see nothing at its front end, but through a phone's camera a small lamp flashes. In this lesson you find out which things stop this unseen light and which let it through. Then you follow light past both ends of the rainbow. Infrared carries heat, ultraviolet burns skin, X-rays show bones and radio waves carry phone calls. All of it is the same kind of wave as the light you see, and only the length of the wave differs.",
+  "text": "Press a button on a TV remote and you see nothing at its front end, but through a phone's camera a small lamp flashes. In this lesson you find out which things stop this unseen light and which let it through. Then you follow light past both ends of the rainbow. Infrared carries heat, ultraviolet burns skin, X-rays show bones and radio waves carry phone calls. By the end you can say how all of these are related to the light you see.",
   "art": "A child pointing a TV remote at a phone, with the phone screen showing a bright spot at the remote's tip that the child's own eyes cannot see."
  },
  "intro": {
-  "hook": "Stand in the sunshine with your eyes shut. You can tell which side the Sun is on. Your skin found the Sun without your eyes. So what reached your skin?",
-  "text": "A rainbow runs from red to violet and then seems to stop. For most of history, people took those colours to be all the light there is. About two hundred years ago, two scientists put instruments just outside the two ends of the rainbow. Both instruments found something there. Since then people have found light with waves as long as a hill and as short as an atom. Our eyes catch only a thin slice of it. Today you will catch some of the rest with a phone, a remote and a steel box.",
+  "hook": "Look at the front end of a TV remote and press a button. You see nothing. Now point the remote at a phone's camera and press again. On the phone's screen, a small lamp flashes. The remote did the same thing both times. So why does the camera show a light that your eyes cannot see? And how is that light different from the light you can see?",
+  "again": "A TV remote's lamp flashes on a phone camera's screen, but your eyes see nothing there. Why, and how is that light different from the light you can see?",
+  "answer": "The remote sends out infrared, which is light with waves a little longer than red light. It is the same kind of wave as the light we see, and only the wavelength differs. Human eyes detect only a thin range of wavelengths, and infrared lies outside that range. The phone camera detects a different range, so it shows the flash. So 'visible' describes the eye that is looking, and other eyes, like a bee's, have other ranges.",
+  "text": "A rainbow runs from red to violet and then seems to stop. For most of history, people took those colours to be all the light there is. About two hundred years ago, two scientists began to test that idea with instruments. Today you will run a test of your own with a phone, a remote and a steel box.",
   "art": "A rainbow band in the middle of a long strip, with the strip continuing far to the left and right in grey, marked with small icons: a radio tower, a remote, the Sun, a hand X-ray."
  },
  "outcomes": [

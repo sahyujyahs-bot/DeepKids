@@ -1,0 +1,86 @@
+{
+  "sci.ecology.how-ecosystems-change": [
+    {
+      "id": "sixty-storms",
+      "title": "A forest of patches and storms",
+      "why": "Storms clear some of 36 forest patches each round; slide the rounds and the storms and see the count of old forest settle instead of falling to nothing."
+    }
+  ],
+  "sci.ecology.populations": [
+    {
+      "id": "count-without-counting",
+      "title": "Count without counting",
+      "why": "Mark 40 fish, let them mix, catch again, and work out how many fish the pond holds; see the answer go wrong when the fish have not mixed."
+    }
+  ],
+  "sci.ecology.food-chains": [
+    {
+      "id": "poison-climbs",
+      "title": "Poison climbs the food chain",
+      "why": "Slide how much each animal eats and watch a poison that stays in the body build up from algae to fish to a fish eagle, and one that washes out not build up."
+    }
+  ],
+  "sci.seeds-and-life-cycles.pollination": [
+    {
+      "id": "one-grain-one-seed",
+      "title": "One pollen grain for each seed",
+      "why": "Choose how many pollen grains land, watch each grow a tube to one ovule, and count the seeds and the empty places in the pod."
+    }
+  ],
+  "sci.seeds-and-life-cycles.seed-dispersal": [
+    {
+      "id": "seed-shadow",
+      "title": "The seed shadow of a jamun tree",
+      "why": "Drop seeds round a tree, let birds and bats carry some, then let the seed-eaters come, and see that the next trees grow mostly from the few seeds who went far."
+    }
+  ],
+  "sci.seeds-and-life-cycles.seeds-and-germination": [
+    {
+      "id": "how-deep",
+      "title": "How deep can a seed be sown?",
+      "why": "Sow a tiny mustard seed and a big chana at the same depth and slide the days: the shoot lives on the seed's own food until the light is reached."
+    }
+  ],
+  "sci.plants.photosynthesis": [
+    {
+      "id": "tree-from-air",
+      "title": "A tree built from air and water",
+      "why": "Van Helmont's willow in a weighed pot: the tree grows heavy while the soil hardly changes, and dots show the gas from the air and the water the tree is built from."
+    }
+  ],
+  "sci.habitats.water-habitats": [
+    {
+      "id": "dive-down",
+      "title": "Dive down through the sea",
+      "why": "Slide a small submarine down through the sunlit, twilight and dark zones and see the light fade, a balloon of air squeezed small, and who lives where."
+    }
+  ],
+  "sci.animal-behaviour.migration": [
+    {
+      "id": "fuel-stops",
+      "title": "A flyway is a chain of wetlands",
+      "why": "Twelve birds fly to Kerala, feeding at four wetlands on the way; drain one wetland and count how many run out of fat in the longer gap."
+    }
+  ],
+  "sci.microorganisms.germs": [
+    {
+      "id": "rice-and-dal",
+      "title": "Rice and dal: what the medicine leaves",
+      "why": "Two plates of pretend germs, one with a medicine: slide the days and see that the medicine makes no germ tough, it only leaves the tough ones room to take over."
+    }
+  ],
+  "sci.microorganisms.microbes-everywhere": [
+    {
+      "id": "bread-mould",
+      "title": "Bread mould grows from one spore",
+      "why": "A spore lands on bread: slide the days and the dampness and watch the threads spread unseen, then the stalks with new spores rise."
+    }
+  ],
+  "sci.microorganisms.parasites": [
+    {
+      "id": "malaria-journey",
+      "title": "The journey of the malaria parasite",
+      "why": "Step through the parasite's path from a person to a mosquito, to another person's liver and blood, and put up a bed net to see the chain break."
+    }
+  ]
+}

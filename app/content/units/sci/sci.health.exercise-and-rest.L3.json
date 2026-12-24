@@ -7,8 +7,10 @@
   "art": "A child squeezing a clothes peg at a table, a small timer beside her. Next to it, the same child asleep in bed under a window with stars, with soft dream bubbles above her head."
  },
  "intro": {
-  "hook": "Try this. Hold a full one-litre water bottle in one hand. Stretch your arm straight out to the side, at shoulder height. At first it feels light. Keep holding. After a minute your arm shakes and burns. The bottle did not get any heavier. So what changed?",
-  "text": "What changed was inside your arm. The muscles holding the bottle were working hard without a break. In this lesson you find out what a muscle uses up when it works, and what rest gives back. You also find out what exercise does to your body over weeks, and what your body and brain do while you sleep.",
+  "hook": "Try this. Hold a full one-litre water bottle in one hand. Stretch your arm straight out to the side, at shoulder height. At first it feels light. Keep holding. After a minute your arm shakes and burns, and down it comes. Now rest for a minute, and you can lift the bottle again. The bottle never got heavier. So why did your arm get tired? And why could it lift again after a rest, when you did nothing at all?",
+  "again": "The bottle did not get heavier, yet your arm got too tired to hold it. Why? And why could your arm lift again after a short rest?",
+  "answer": "A muscle needs energy to work, and it keeps a small, quick store of fuel inside. Working without a break uses that fuel faster than the blood can help refill it, and waste builds up. So the muscle slows down and aches. During rest, blood brings oxygen, the muscle refills its store, and the waste is carried away. Scientists still argue about how much of the tiredness is made by the brain, to keep the body safe.",
+  "text": "In this lesson you test how a muscle gets tired, and what a short rest does. You also find out what exercise does to your body over weeks, and what your body and brain do while you sleep.",
   "art": "A child standing with one arm stretched out sideways holding a water bottle, the arm starting to tremble, and a wall clock behind."
  },
  "outcomes": [

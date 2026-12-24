@@ -7,8 +7,10 @@
   "art": "A flat-bottomed white cloud over a town, with a dotted line under the cloud marked 'cold enough here', and a child at a window holding a fogged steel tumbler."
  },
  "intro": {
-  "hook": "Breathe on a cold steel tumbler. A grey patch appears and then fades. Where did the grey patch come from, and where did it go?",
-  "text": "Your breath carries water that you cannot see. The cold steel cooled your breath, and the water showed up as drops too small to see one by one. When the steel warmed, the drops went back into the air. A cloud is made the same way, high up, and far bigger. Today you will find out what has to happen to air before a cloud can appear in it.",
+  "hook": "On a fine morning the sky is clear and blue. By noon, puffy white clouds have appeared in it, where there was nothing before. Nobody saw any water go up. Look at their bottoms. They are flat, and they all stand in one level row. Where did the water of these clouds come from? And why do the clouds all begin at the same height?",
+  "again": "White clouds appear in a clear blue sky, with flat bottoms in one level row. Where did their water come from, and why do they all begin at the same height?",
+  "answer": "The water was already in the clear air as water vapour, a gas nobody can see. Air heated by the ground rises, spreads out and cools. At the height where it cools to its dew point, the vapour gathers on tiny specks as drops, and a cloud begins. The air over one town starts with nearly the same heat and dampness. So it reaches its dew point at nearly the same height, and the cloud bottoms are flat and level.",
+  "text": "Breathe on a cold steel tumbler. A grey patch appears, and then it fades. Today you will find out what has to happen to air before a cloud can appear in it.",
   "art": "A child breathing on a steel tumbler, with a zoom circle showing tiny drops on the steel."
  },
  "outcomes": [

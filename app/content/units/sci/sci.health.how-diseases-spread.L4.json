@@ -3,12 +3,14 @@
  "title": "How diseases spread: the routes germs take between people, and how hands, masks and fresh air cut them",
  "level": 4,
  "summary": {
-  "text": "On Monday one child in a class has a cold, and by the next Monday six children have one. Nobody saw anything pass between them, so what travelled, and by which route? In this lesson you spray coloured water at paper to see how far drops fly and how much a cloth stops. You learn the four main routes that germs take and how soap, masks, clean water and open windows each cut one. You also meet the people who worked this out, and the questions they still argue about.",
+  "text": "On Monday one child in a class has a cold, and by the next Monday six children have one. Nobody saw anything pass between them, so what travelled, and by which route? In this lesson you spray coloured water at paper to see how far drops fly and how much a cloth stops. You learn how germs travel, and what soap, masks, clean water and open windows each do. You also meet the people who worked this out, and the questions they still argue about.",
   "art": "A classroom seen from above with thin dotted lines joining some children, a window open on one side and a bar of soap by a tap."
  },
  "intro": {
-  "hook": "Hold your palm about one hand-span in front of your mouth and say 'pongal, puttu, papaya' loudly. Did you feel small puffs of air, and perhaps a tiny wet speck? You were only talking. So what leaves your mouth each time you speak?",
-  "text": "Every breath, word, cough and sneeze sends out air and tiny drops of water. If germs are living in your nose or throat, some of them ride out on those drops. This is one of four main routes that germs use to get from one body to another. Today you will test how far drops travel and what stops them. Then you will follow each route and see where people have learnt to cut the journey.",
+  "hook": "People sleep under a net so that they do not get malaria. They boil their drinking water so that they do not get a stomach illness. They cough into an elbow so that a cold does not pass on. Why does each illness need a different protection? Why does one protection not stop all three?",
+  "again": "A net keeps malaria away, boiled water keeps a stomach illness away, and a covered cough keeps a cold from passing on. Why does one protection not stop all three?",
+  "answer": "Germs pass from one body to another by four main routes: air, touch, water and food, and other animals such as mosquitoes. Each germ can use only the routes that suit how that germ lives. Malaria parasites travel in mosquitoes, cholera bacteria in water, and cold viruses on drops in the air. A protection works only when it blocks the route that this germ really uses. So a net stops malaria and does nothing against a cold.",
+  "text": "Every breath, word, cough and sneeze sends out air and tiny drops of water. If germs are living in your nose or throat, some of them ride out on those drops. This is one way that germs get from one body to another. Today you will test how far drops travel and what stops them. Then you will follow each route and see where people have learnt to cut the journey.",
   "art": "A child speaking with a palm held in front of the mouth, with a few tiny drops drawn in the air between."
  },
  "outcomes": [

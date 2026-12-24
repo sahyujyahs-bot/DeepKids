@@ -3,12 +3,14 @@
  "title": "From one cell to a whole body: layers, folds, master switch genes and regrowing",
  "level": 5,
  "summary": {
-  "text": "You began as one cell with no head, no heart and no hands. Nobody put those parts in from outside. So how did they get made? In this lesson you will test how a flat strip of living cells can bend itself, with strips of spring onion in plain water and salt water. You will follow an embryo as they divide, form three layers and fold into tubes. You will also meet the Hox genes, which mark each place from head to tail, and the axolotl, who can regrow a whole leg.",
+  "text": "You began as one cell with no head, no heart and no hands. Nobody put those parts in from outside, so how did they get made? In this lesson you will test how a flat strip of living cells can bend itself, with strips of spring onion in plain and salt water. You will follow an embryo through their first four weeks, one step at a time. You will also meet the Hox genes, which mark each place from head to tail, and the axolotl, who can regrow a whole leg.",
   "art": "A row of five small drawings from left to right: one round cell, a ball of cells, a flat disc with three coloured layers, a folded tube with a bulge at one end, and a tiny embryo with limb buds."
  },
  "intro": {
-  "hook": "Run a finger down the groove between your nose and your upper lip. Why is there a groove there?",
-  "text": "That groove is a join. When you had been growing in the womb for about six weeks, your face was still in separate pieces. Over the next week or two the pieces grew towards the middle and joined, and the groove marks the place. Your body has more joins like it. You were not carved out of one block, and you were not put together by a maker. Sheets of your own cells folded, met and joined. This lesson asks how cells can do that with nobody outside to help.",
+  "hook": "A potter shapes a clay pot with her hands. Builders put up a house, and they follow a drawing. You began as a single cell, far too small to see. Nobody reached in to shape you, and nobody followed a drawing of you. So how did your body get its shape, with a head, a heart and two hands in the right places?",
+  "again": "Nobody outside shaped you, and nobody followed a drawing. So how did one cell become a body with every part in the right place?",
+  "answer": "The cells do the building themselves. The first cell divides into many small cells, and these move and arrange themselves into three layers. Cells on one face of a sheet change shape, so the sheet bends and folds into tubes. Cells sense chemical signals from their neighbours, and from these each cell can tell where they are. Scientists still argue about where the shape of the body is stored.",
+  "text": "Run a finger down the groove between your nose and your upper lip. That groove is a join. When you had been growing in the womb for about six weeks, your face was still in separate pieces. Over the next week or two the pieces grew towards the middle and joined, and the groove marks the place. Your body has more joins like it. This lesson asks how the pieces of a body can grow, meet and join with nobody outside to help.",
   "art": "A child looking closely in a small hand mirror and touching the groove between the nose and the upper lip with one finger."
  },
  "outcomes": [

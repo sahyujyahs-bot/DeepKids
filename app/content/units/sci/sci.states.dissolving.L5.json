@@ -3,12 +3,14 @@
  "title": "Dissolving and solutions: what is soluble, what is not, and how to get a mixture apart again",
  "level": 5,
  "summary": {
-  "text": "Sand and salt have been stirred into one glass of water. Why will a paper filter stop one of them and let the other through? In this lesson you rescue both, the sand by filtering and the salt by evaporating, and you learn the words solute, solvent and solution. You find that every way of separating works on one difference between the parts, and that soluble and insoluble are two ends of a long scale. Then you follow solutions into salt pans, kidneys, bronze statues and the sea.",
+  "text": "Sand and salt have been stirred into one glass of water. Why will a paper filter stop one of them and let the other through? In this lesson you rescue both the sand and the salt, and you learn the words solute, solvent and solution. You find that soluble and insoluble are two ends of a long scale. Then you follow solutions into salt pans, kidneys, bronze statues and the sea.",
   "art": "A glass of cloudy water with sand at the bottom, a funnel lined with paper catching the sand, and a plate of clear liquid drying in sunlight with white salt crystals at its edge."
  },
  "intro": {
-  "hook": "Stir half a teaspoon of salt into a glass of drinking water until you cannot see it. Now pour the water through a clean handkerchief into another glass. Taste one drop. Did the cloth catch the salt?",
-  "text": "The water came through as salty as before. The cloth stops tea leaves and sand, yet it cannot stop salt. So the salt in the water must be in pieces far smaller than the holes in the cloth. Today you will find a way to get the salt back that needs no holes at all.",
+  "hook": "A cloth strainer stops tea leaves, and it stops sand. Now stir half a teaspoon of salt into a glass of drinking water until you cannot see it. Pour the water through a clean handkerchief into another glass, and taste one drop. It is as salty as before. Why can a cloth stop tea leaves and sand, but not salt? And how could you get the salt back out of the water?",
+  "again": "A cloth stops tea leaves and sand, but salt in water goes straight through. Why? And how could you get the salt back, and why does that way work?",
+  "answer": "A filter sorts by size. Tea leaves and sand grains are bigger than the holes in the cloth, so they stay behind. Dissolved salt is in particles far smaller than the holes, so it runs through with the water. To get the salt back you must use a different difference: water turns into a gas and leaves, and salt does not. When the water has evaporated, the salt is left as crystals.",
+  "text": "Today you will rescue both sand and salt from one glass of water. Then you will follow dissolved things into salt pans, bronze statues and the sea.",
   "art": "A child pouring salty water through a handkerchief stretched over a second glass, with a puzzled look and a spoon ready to taste."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A single grain of rice in the middle, with a ring of small pictures around it: a seedling in mud, a sickle, a sack, a lorry, a shop scale, a steel pot and a plate."
  },
  "intro": {
-  "hook": "Put ten grains of raw rice on your palm. Look at one of them closely. Is this grain a thing, or is this grain someone?",
-  "text": "Each grain of rice is a seed. If the husk were still on and the grain were sown in wet soil, a rice plant could grow from that seed. Somebody sowed the parent plant, somebody cut the stalk, and somebody carried the sack. Today you begin to count those people. You also begin a seven-day record of the food in your own home, so that you find out what really happens to it.",
+  "hook": "Put ten grains of raw rice on your palm. They look small and plain, and there are thousands more in the tin. But no grain of rice starts in a tin or in a shop. What had to happen before these grains could reach your kitchen? And who did the work, people and others?",
+  "again": "What had to happen before a grain of rice could reach your plate? And who did the work, people and others?",
+  "answer": "A grain of rice is a seed. The seed is sown, grows for about four months, and is then cut, threshed, winnowed and dried. A mill takes off the husk and the bran, and then the rice is stored, carried, sold and cooked. At least eleven kinds of workers do this, many of them women. Other beings work too, such as earthworms, soil microbes, frogs and cattle, and the monsoon brings the water.",
+  "text": "Today you begin to follow these grains back to where they started, and to count everyone who brought them to you. You also begin a seven-day record of the food in your own home, so that you find out what really happens to it.",
   "art": "A child's open palm holding ten rice grains, with one grain drawn large beside it to show its shape."
  },
  "outcomes": [

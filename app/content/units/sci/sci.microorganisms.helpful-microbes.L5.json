@@ -8,7 +8,9 @@
  },
  "intro": {
   "hook": "A jar of honey can sit on a shelf for years and never spoil. A bowl of cooked dal spoils in one day. Both are wet. So why does one keep and the other spoil?",
-  "text": "Food spoils because microbes eat the food before we do. Microbes are living beings too small to see, such as bacteria, yeasts and moulds. They are in the air, on our hands and on every food. They grow fast in cooked dal, because dal gives them food, water and warmth. In this lesson you find out what stops them. You set up five glasses of dal water with more and more salt in each, which we call the Salt Ladder. You keep thin jaggery water beside thick jaggery syrup. You dry tomato slices and weigh the water that leaves. By the end you can explain why honey keeps. You can also explain why a wet spoon must never go into the pickle.",
+  "again": "Honey keeps for years, and cooked dal spoils in a day. Both are wet. Why does one keep and the other spoil?",
+  "answer": "Food spoils when microbes grow in the food and eat it. Microbes need water they can take in, which is called free water. Cooked dal has plenty of free water, food and warmth, so bacteria multiply fast. Honey has water too, but the large amount of sugar holds on to that water. In something as sugary as honey, water moves out of a microbe, so the microbe shrinks and stops growing.",
+  "text": "In this lesson you find out what makes food spoil, and what stops it. You set up five glasses of dal water with more and more salt in each, which we call the Salt Ladder. You keep thin jaggery water beside thick jaggery syrup. You dry tomato slices and weigh the water that leaves. By the end you can explain why honey keeps. You can also explain why a wet spoon must never go into the pickle.",
   "art": "A jar of golden honey and a steel bowl of cooked dal side by side on a kitchen counter, with a calendar on the wall behind them."
  },
  "outcomes": [

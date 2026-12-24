@@ -7,8 +7,10 @@
   "art": "A mango tree in sunshine on one side, and a child eating idli with a cup of milk and a spoon of honey on the other, with small drawings of a cow, a hen and a bee."
  },
  "intro": {
-  "hook": "Hold a spoon of honey and tip it slowly. The honey creeps off the spoon. Now tip a spoon of water. The water runs off at once. Bees make honey from a thin, watery juice inside flowers. How do they make it so thick?",
-  "text": "Every food we eat comes from somewhere. Most of it comes from plants or from animals. In this lesson you sort your lunch into food from plants and food from animals. You find out that plants make their own food, and animals must eat. Then you test what happens to thin sugar water under a fan. Bees make honey in a similar way.",
+  "hook": "A cow eats grass for most of the day. A crow hunts for scraps. You eat breakfast, lunch and dinner. But the mango tree outside never eats anything at all. The tree still grows tall and makes mangoes every year. Why do you and the cow have to eat, when the mango tree does not?",
+  "again": "Why do you and a cow have to eat, when a mango tree does not?",
+  "answer": "A green plant does not eat. Plants make their own food in their leaves, from sunlight, air and water. Animals cannot make food from sunlight, so every animal eats plants, or other animals, or both. Humans are animals too. So most of your food comes from plants, or from animals such as a cow, who ate plants herself.",
+  "text": "Every food we eat comes from somewhere. Most of it comes from plants or from animals. In this lesson you sort your lunch into food from plants and food from animals.  Then you test what happens to thin sugar water under a fan. Bees make honey in a similar way.",
   "art": "A child tipping two steel spoons side by side: honey creeping off one in a slow golden ribbon, water splashing off the other."
  },
  "outcomes": [

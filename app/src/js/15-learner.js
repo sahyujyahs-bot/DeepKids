@@ -156,22 +156,28 @@ const finishedSince = (d) =>
 function weekNote() {
   const day = parse(today).getDay(),
     sat = addDays(today, -((day + 1) % 7));
-  if (![6, 0, 1].includes(day) || S.wkSeen === sat) return "";
+  if (![6, 0, 1].includes(day)) return "";
+  const kid = kidName(),
+    note = (title, body) =>
+      `<section class="sec"><div class="card weeknote"><div class="sech"><h3>${title}</h3><button class="iconbtn" data-act="wkclose" data-d="${sat}" aria-label="Close this note">${icon("close")}</button></div>${body}</div></section>`;
+  // a question for a growing goal that opened after the note was closed
+  if (S.wkSeen === sat) return growAsks() ? note("One question", goalsWeek(sat, true)) : "";
   const from = addDays(sat, -6),
     T = trackData(),
     days = Object.keys(T).filter((d) => d >= from && d <= today && (dTot(T[d]) > 0 || T[d].did.length));
-  if (!days.length) return "";
+  if (!days.length) return goalsWeek(sat) && note("Your goals", goalsWeek(sat));
   const names = (L) => L.slice(0, 3).map(shortT).join(", ") + (L.length > 3 ? ` and ${L.length - 3} more` : ""),
     fin = finishedSince(from),
     again = stateLists().refresh,
     nx = S.subjects.map(nextUp).find(Boolean)?.u,
     why = nx && whyNext(nx),
-    kid = kidName(),
     line = (a, b) => `<p class="sm"><b>${a}</b> ${esc(b)}</p>`;
-  return `<section class="sec"><div class="card weeknote"><div class="sech"><h3>${esc(kid)}'s week</h3><button class="iconbtn" data-act="wkclose" data-d="${sat}" aria-label="Close this note">${icon("close")}</button></div>
-   <p class="sm">${days.length} day${days.length > 1 ? "s" : ""} of learning, ${hmin(days.reduce((n, d) => n + dTot(T[d]), 0))}.</p>
-   ${fin.length ? line("Finished:", names(fin)) : ""}${again.length ? line("Worth another look:", names(again)) : ""}${nx ? line("Next:", shortT(nx) + (why ? `. ${why}.` : "")) : ""}
-   <button class="link sm self-start" data-act="knows">What we know about ${esc(kid)}</button></div></section>`;
+  return note(
+    `${esc(kid)}'s week`,
+    `<p class="sm">${days.length} day${days.length > 1 ? "s" : ""} of learning, ${hmin(days.reduce((n, d) => n + dTot(T[d]), 0))}.</p>
+   ${fin.length ? line("Finished:", names(fin)) : ""}${again.length ? line("Worth another look:", names(again)) : ""}${nx ? line("Next:", shortT(nx) + (why ? `. ${why}.` : "")) : ""}${goalsWeek(sat)}
+   <button class="link sm self-start" data-act="knows">What we know about ${esc(kid)}</button>`,
+  );
 }
 // the same knowledge in plain lines for IAm, about the unit open now (if any). Never the child's name
 function kidSay(uk) {
@@ -252,6 +258,7 @@ Object.assign(ACT, {
   },
   wkclose(b) {
     S.wkSeen = b.dataset.d;
+    if (growAsks()) goalKeep("grow", { ...goalOf("grow"), seen: growAsks() }); // closing the note skips its question
     sfx("tap");
     commit();
   },

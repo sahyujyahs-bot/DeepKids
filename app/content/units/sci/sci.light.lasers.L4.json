@@ -3,12 +3,14 @@
  "title": "Lasers: light of one colour with its waves in step, and how it reads, measures and cuts",
  "level": 4,
  "summary": {
-  "text": "The light of a small laser is about a hundred times weaker than the light of a phone torch. Yet the laser can read a music disc, measure the distance to the Moon and harm an eye, and the torch can do none of these. What is different about laser light? In this lesson you test how torchlight spreads and what it costs to make it narrow or one colour. Then you find out how a laser makes light that is one colour, with every wave in step, and how shops, surgeons and music players use it.",
+  "text": "The light of a small laser is about a hundred times weaker than the light of a phone torch. Yet the laser can read a music disc, measure the distance to the Moon and harm an eye, and the torch can do none of these. What is different about laser light? In this lesson you test how torchlight spreads and what it costs to make it narrow or one colour. Then you find out how a laser makes its light, and how shops, surgeons and music players use it.",
   "art": "A phone torch throwing a wide, soft patch of light on a wall, and beside it a drawing of a thin straight laser beam making one small dot, with a child measuring the torch patch with a ruler."
  },
  "intro": {
-  "hook": "Clap along with a few people, each at any speed you like. Listen to the sound. Now all clap together on a count of one, two, three, four. The same hands are clapping just as hard. Why is the sound so different?",
-  "text": "The first sound is a blur, and the second is a row of sharp beats that carry across the house. Nothing was added. The claps were only put in step. Light can be like the first sound or like the second. Torchlight, sunlight and lamplight are like the jumbled clapping. Laser light is like the clapping in step. Today you will find out what 'in step' means for light, how a laser gets its light that way, and why that makes it so useful. No laser is used in this lesson. A torch is enough.",
+  "hook": "Shine a phone torch at a wall, and it lights a wide patch. Step far back, and the patch spreads until it is too faint to see. A small laser pointer gives out about a hundred times less light than the torch. Yet its red dot stays small and bright right across a big hall. How can the weaker light do what the stronger light cannot?",
+  "again": "A small laser gives out far less light than a phone torch. How can the laser's dot stay small and bright far away, when the torch's patch cannot?",
+  "answer": "Torchlight is a jumble of waves with many wavelengths and directions, so it spreads and grows dim. In a laser, a passing wave makes excited atoms give out exact copies of itself. Two mirrors keep only the waves that run straight between them. So laser light has one wavelength, its waves are in step, and it travels one way and hardly spreads. What matters is how the light is arranged, more than how much there is.",
+  "text": "Here is something to try with a few people. Each of you claps at any speed you like, and you listen. Then you all clap together on a count of one, two, three, four. The same hands clap just as hard, yet the sound is very different. Keep that difference in mind today. No laser is used in this lesson. A torch is enough.",
   "art": "A group of people clapping at random with scribbled sound lines, and the same group clapping together with neat, evenly spaced sound lines."
  },
  "outcomes": [

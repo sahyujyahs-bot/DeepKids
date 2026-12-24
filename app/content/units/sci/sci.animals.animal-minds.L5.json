@@ -7,8 +7,10 @@
   "art": "A hermit crab half out of a small plain shell on wet sand, looking towards a larger, better shell, with a child crouching nearby holding an ice cube over a bowl."
  },
  "intro": {
-  "hook": "Someone taps just below your kneecap and your leg kicks. Someone offers you the last piece of mysore pak and you stop to think about your sister. Both are things your body did. What is the difference between them?",
-  "text": "The kick happens the same way every time, whatever else is going on. The sweet is different. You weigh how much you want it against how your sister will feel. Scientists use this difference to study other animals. They cannot ask a bee or a crab how they feel. But they can watch whether the animal weighs one thing against another. In this lesson you will run that test on yourself. You will also learn two ways animals send detailed messages: the dance of the honeybee and the low rumble of the elephant.",
+  "hook": "A hermit crab lives inside an empty sea shell, and cares a great deal about having a good one. Scientists gave hermit crabs a small electric shock inside their shells. Every crab got the same shock. Yet fewer crabs climbed out of a shell they liked than out of a shell they liked less. So why did the crabs not all do the same thing? And what does that tell us about what a crab feels?",
+  "again": "The same small shock made more hermit crabs climb out of a poor shell than out of a good one. Why did they not all do the same thing? And what does that tell us about what a crab feels?",
+  "answer": "A reflex happens the same way whatever else is going on, so this was more than a reflex. The crab weighed the hurt of the shock against how good the shell was. You did the same when you held the ice longer for a bigger prize, while your blink hardly changed. Weighing a hurt against a want is a sign of feeling, though not proof. How far feeling goes among animals, and how sure we can be, is still argued.",
+  "text": "Scientists cannot ask a bee or a crab how they feel, so they have to find other ways to test it. In this lesson you will run a test like the crabs' test on yourself, with an ice cube and a prize. You will also learn two ways animals send detailed messages: the dance of the honeybee and the low rumble of the elephant.",
   "art": "A child at a table with one piece of mysore pak on a plate between her and her younger sister, both looking at it."
  },
  "outcomes": [

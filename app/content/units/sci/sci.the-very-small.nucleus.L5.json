@@ -7,8 +7,10 @@
   "art": "Clusters of 7, 19 and 37 coins on a table, some coins marked with a red bindi, and a small hill-shaped graph drawn beside them."
  },
  "intro": {
-  "hook": "Push the same ends of two magnets together and they shove apart. Now think of 92 protons, all pushing each other apart, packed into a space far smaller than an atom. What stops them from flying off?",
-  "text": "Something must hold them, and it must be stronger than the push. Yet it cannot reach very far, or every nucleus in the world would clump into one. Today you will work out, with coins on a table, what a short-reach hold and a long-reach push do when they compete. The Class 4 lesson on the nucleus tells what radioactivity, fission and fusion are. This lesson asks why they happen.",
+  "hook": "Push the same ends of two magnets together, and they shove apart. Protons, the tiny charged particles in the centre of every atom, shove each other apart in the same way. Yet the centre of a uranium atom holds 92 protons, packed closer than anything you have ever touched. So what holds them together? And if 92 protons can be held, why do the atoms found in nature stop there?",
+  "again": "Protons push each other apart. So what holds 92 of them together in the centre of a uranium atom, and why do the atoms found in nature stop at 92?",
+  "answer": "The strong nuclear force attracts protons and neutrons, and between neighbours it is about a hundred times stronger than the electric push. The force has a very short reach, so each particle is held only by the ones touching it. The electric push never stops, so each proton is pushed by every other proton. As a nucleus grows, the hold on each particle stays about level while the push keeps climbing. Sooner or later the push wins.",
+  "text": "Today you will work on this with coins on a table. The Class 4 lesson on the nucleus tells what radioactivity, fission and fusion are. This lesson asks why they happen.",
   "art": "A tight ball of red and grey particles with small arrows pushing the red ones apart and short hooks linking neighbours."
  },
  "outcomes": [

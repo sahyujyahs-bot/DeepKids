@@ -4,12 +4,14 @@
  "level": 5,
  "cards_mins": 20,
  "summary": {
-  "text": "Wet sand at the sea's edge turns soft when you wiggle your feet, and an earthquake can do the same to the ground under a town. In this lesson you find out why the ground shakes and how the size of an earthquake is measured. You see why one building falls while the next one stands. You learn the calm, tested steps that India's disaster authority gives for an earthquake and a tsunami. You also see how warnings reach people, through instruments and through stories such as Smong.",
+  "text": "The ground feels solid and still, yet now and then it shakes. In this lesson you find out why the ground shakes and how the size of an earthquake is measured. You see why one building falls while the next one stands. You learn the calm, tested steps that India's disaster authority gives for an earthquake and a tsunami. You also see how warnings reach people, through instruments and through stories such as Smong.",
   "art": "A beach at the water's edge with a girl's feet sinking into soft wet sand, and far behind her a tall city and a distant smoking mountain."
  },
  "intro": {
-  "hook": "Stand at the edge of the sea where the waves wash in, and wiggle your feet. Why does the hard sand suddenly turn soft and swallow your heels?",
-  "text": "The sand goes soft because your wiggling shakes the grains apart for a moment. In this lesson you will make the same thing happen in a tray, and tip a small bottle over without touching it. Most earthquakes are small, and most places in India feel a strong one very rarely. People who understand the ground can build well and know what to do, and that is why this lesson is worth learning calmly. You will find out why the ground shakes and why soft ground shakes more. You will find out why some buildings sway most, and how a warning saves lives when people act on it.",
+  "hook": "Stand at the edge of the sea where the waves wash in. The wet sand there is hard enough to walk on. Now wiggle your feet. The sand turns soft, and your heels sink in. Why does hard sand turn soft when it is shaken? And what would happen to a house built on wet sand like this, if an earthquake shook the ground?",
+  "again": "Why does hard, wet sand turn soft when it is shaken? And what would happen to a house built on such sand in an earthquake?",
+  "answer": "Sand is grains with small gaps between them, and in wet sand the gaps are full of water. Normally the grains press on one another, and that holds up whatever stands on top. Shaking jostles the grains, the water cannot escape quickly, and so the water pushes the grains apart. For a short time the sand flows like a thick liquid. A house on such ground sinks or tilts, and the ground is firm again when the water drains.",
+  "text": "In this lesson you will shake wet sand in a tray, with a small bottle standing on the sand as a house. Most earthquakes are small, and most places in India feel a strong one very rarely. People who understand the ground can build well and know what to do, and that is why this lesson is worth learning calmly. You will find out why the ground shakes and why soft ground shakes more. You will find out why some buildings sway most, and how a warning saves lives when people act on it.",
   "art": "A child at a table with a tray of wet sand, a small bottle tipping over in it, and a ruler with three strings hanging from it."
  },
  "outcomes": [

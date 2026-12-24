@@ -3,12 +3,14 @@
  "title": "Questions we can test: guess first, then try it",
  "level": 2,
  "summary": {
-  "text": "Can a pencil lift a bottle of rice? Thinking will not tell you, but a test will. In this lesson you will sort questions into ones you can test and ones you cannot, guess first and give a reason, then try the pencil and rice bottle and see if you were right.",
+  "text": "Can a pencil lift a bottle of rice? In this lesson you will sort questions into two kinds and try the pencil and rice bottle yourself. You will also find out whether blowing on a die brings more sixes.",
   "art": "A girl holding up a pencil with a plastic bottle full of rice hanging from it, her mouth open in surprise, while a woman beside her claps."
  },
  "intro": {
-  "hook": "Here is a bottle full of rice and one pencil. Push the pencil into the rice. Can you lift the whole bottle by the pencil? What do you think, and why?",
-  "text": "You just made a prediction. A prediction is what you think will happen, and why, said before you try. Some questions can be answered by trying, like this one. Others cannot, like 'Is rice nicer than roti?' In this lesson you learn to tell the two kinds apart. You make predictions, test them, and count what happens. A wrong prediction is useful too: it shows you which idea to change.",
+  "hook": "Meena and her brother Arjun disagree about two things. First: if you push a pencil into a bottle full of rice, can you lift the whole bottle by the pencil? Second: is idli tastier than dosa? For one of these, they can find out who is right. Which one, and how should they do it? And why can they not find out for the other?",
+  "again": "Two children disagree: can a pencil lift a bottle of rice, and is idli tastier than dosa? For which one can they find out who is right, and how? Why not for the other?",
+  "answer": "They can find out about the pencil, because they can try it and everyone watching sees the same thing. First each says what they think will happen and why, before the test. Then they try it and see whether the result matches. If it does not match, the reason shows which idea to change. 'Idli is the best food' is an opinion, which can be different for each person, so no test can answer it.",
+  "text": "In this lesson you sort questions into two kinds. Then you try the pencil and the rice bottle yourself, shake a coin and roll a die, and count what happens.",
   "art": "A plastic bottle filled to the top with rice on a steel tray, a pencil lying beside it, and a child's hand hovering over it with a question mark above."
  },
  "outcomes": [

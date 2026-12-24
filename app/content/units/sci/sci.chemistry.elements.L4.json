@@ -7,8 +7,10 @@
   "art": "An old tawa covered with foil, with a small black heap where sugar was and a small white heap of salt beside it, and a girl of nine looking closely from an arm's length away."
  },
  "intro": {
-  "hook": "Sugar is white. Salt is white. A grown-up heats a pinch of each on a tawa, and one of them turns black. Which one, and where did the black come from?",
-  "text": "The black is an element called carbon. It was inside the sugar before the heating, joined with two other elements. There is carbon in rice, in cotton, in paper and in you. In this lesson you find out which kitchen things hold carbon. You colour the elements of your own body on a hundred square. You number all 118 elements on a grid and see how many are metals. You also put pencil lead through three tests for a metal.",
+  "hook": "Sugar is white. Salt is white. A grown-up heats a pinch of each on a tawa, and one of them turns black. Nothing black was put in. So where did the black come from? And why did only one of them turn black?",
+  "again": "White sugar and white salt are heated on a tawa, and only one turns black. Where did the black come from, and why did only one of them turn black?",
+  "answer": "The black is carbon, which is an element. It was inside the sugar all along, joined with hydrogen and oxygen, and a compound can look nothing like its elements. Strong heat breaks the compound, so the hydrogen and oxygen leave as gases and much of the carbon stays behind. Salt holds no carbon, so it stays white. Every living thing is built around carbon, so rice, bread and cotton turn black too.",
+  "text": "In this lesson a grown-up heats eight kitchen things on a tawa, and you see which ones turn black. You colour the elements of your own body on a hundred square. You number all 118 elements on a grid and see how many are metals. You also put pencil lead through three tests for a metal.",
   "art": "Two small white heaps side by side on a steel plate, one labelled sugar and one labelled salt, with a question mark drawn above them."
  },
  "outcomes": [

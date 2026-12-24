@@ -13,8 +13,10 @@
   "art": "A child holding a small mirror and a torch, looking at their own back teeth, with a half-eaten biscuit and a toothbrush on the table."
  },
  "intro": {
-  "hook": "Open your mouth wide in front of a mirror, and shine a torch inside. Look at the tops of your back teeth. Are they flat and smooth, or do they have little hills and grooves?",
-  "text": "Your front teeth are thin and smooth. Your back teeth are wide, with bumps and grooves on top. The grooves help you grind food. They are also where food likes to hide. In this lesson we find out where food and dirt stay on our bodies, and what takes them away. We test water, soap, a bath and a toothbrush.",
+  "hook": "You hold your hands under the tap, and they look clean. You swish water round your mouth after a biscuit, and your front teeth look clean. So why do we still use soap on our hands and a brush on our teeth? Why is water alone not enough?",
+  "again": "Hands look clean after water, and so do front teeth. Why do we still need soap and a toothbrush? Why is water alone not enough?",
+  "answer": "Looking clean is not the same as being clean. Germs are too small to see, and the oil on skin holds on to them. Soap lifts the oil, and the water carries it away. In the mouth, water flows over the grooves of the back teeth, but the bristles of a brush go down into them. Tiny living beings eat the food left there and make an acid that can wear a hole in a tooth.",
+  "text": "Your front teeth are thin and smooth. Your back teeth are wide, with bumps and grooves on top. The grooves help you grind food. Look at them in a mirror, with a torch. In this lesson we find out where food and dirt stay on our bodies, and what takes them away. We test water, soap, a bath and a toothbrush.",
   "art": "A child with a wide-open mouth in front of a bathroom mirror, a torch lighting up their bumpy back teeth."
  },
  "outcomes": [

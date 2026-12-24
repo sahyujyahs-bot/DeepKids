@@ -3,12 +3,14 @@
  "title": "Swings and pendulums: the four-times rule for length and time, how a pendulum clock works, and the patterns that swinging things make",
  "level": 5,
  "summary": {
-  "text": "A short thread swings quickly and a long thread swings slowly, so how much longer must a thread be to make each swing take exactly twice as long? Most people say 'twice as long', and the answer is a surprise. In this lesson you find the rule that joins a pendulum's length to its swing time, and you use it to predict a swing you have never timed. You look inside a pendulum clock, and at what heat, height and travel do to its beat. Then you follow swinging patterns into fireflies, tall towers, the turning Earth and motion that no one can predict.",
+  "text": "A short thread swings quickly and a long thread swings slowly, so how much longer must a thread be to make each swing take exactly twice as long?  In this lesson you find the rule that joins a pendulum's length to its swing time, and you use it to predict a swing you have never timed. You look inside a pendulum clock, and at what heat, height and travel do to its beat. Then you follow swinging patterns into fireflies, tall towers, the turning Earth and motion that no one can predict.",
   "art": "Three pendulums of thread and eraser hanging from a table edge, 15, 30 and 60 centimetres long, with a child holding a phone stopwatch."
  },
  "intro": {
-  "hook": "Hold one end of a shoelace and let a key ring hang from the other. Swing it gently and count aloud with the swings. Now pinch the lace halfway down and swing again. Did your counting speed up a little, or a lot?",
-  "text": "The shorter lace swings faster, but not twice as fast, though you made it half as long. The time of a swing and the length of the string are joined by a rule that is not a simple doubling. People used that rule to build the first clocks that kept time to within seconds. Today you will find the rule yourself with thread, an eraser and a stopwatch, and then test whether it can predict.",
+  "hook": "Hang a key ring from a shoelace and swing it gently. On a long lace the swings are slow. On a short lace they are quick. Now suppose you want each swing to take exactly twice as long. Would a lace twice as long do it? How could you find out for sure? And how could you then say the swing time for a lace you have never tried, before you swing it?",
+  "again": "You want each swing of a pendulum to take exactly twice as long. Would twice the length do it, and how could you find a rule you can trust for a length you have never tried?",
+  "answer": "Twice the length does not double the time of a swing. It gives only about 1.4 times. Four times the length gives twice the time, and nine times the length gives three times. You find this by timing ten swings at several lengths, with only the length changed. Then the rule gives the time for a length nobody has timed, and a test of that length checks it.",
+  "text": "The time of a swing and the length of the string are joined by a rule. People used that rule to build the first clocks that kept time to within seconds. Today you will find the rule yourself with thread, an eraser and a stopwatch, and then test whether it can predict.",
   "art": "A hand holding a shoelace with a key ring swinging from it, and a second hand pinching the lace at its middle."
  },
  "outcomes": [

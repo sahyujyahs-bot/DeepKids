@@ -8,7 +8,9 @@
  },
  "intro": {
   "hook": "A frosted bathroom window lets plenty of daylight into the bathroom. Yet you cannot see the tree outside through the glass. Light gets through, so why does the picture of the tree not get through too?",
-  "text": "Light gets through frosted glass, but the picture of the tree is lost on the way. In this lesson you will test materials from your home with a torch and a card of big letters. You will sort them into three groups: transparent, translucent and opaque. By the end you will know what happens to the picture inside a translucent material. You will also see why a few drops of oil can make some of these materials clear again.",
+  "again": "A frosted window lets daylight in, but you cannot see the tree outside through it. If the light gets through, why does the picture not get through too?",
+  "answer": "To give a clear picture, light from the tree must come through in straight lines, all in order. Clear glass lets it do that. A translucent material, like frosted glass or butter paper, scatters the light on the way. Light bounces off many tiny edges and comes out in every direction. So the light still gets through, but light from each part of the tree is spread out and mixed, and the picture is lost.",
+  "text": "In this lesson you will test materials from your home with a torch and a card of big letters. You will sort them into three groups: transparent, translucent and opaque. By the end you will know what happens to the picture inside a translucent material. You will also see why a few drops of oil can make some of these materials clear again.",
   "art": "A frosted bathroom window glowing bright with daylight, with only a soft green blur where a tree stands outside."
  },
  "outcomes": [

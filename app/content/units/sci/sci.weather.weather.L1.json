@@ -3,12 +3,14 @@
  "title": "Weather: sun, rain, wind and clouds, and what to wear",
  "level": 1,
  "summary": {
-  "text": "A thick sweater keeps you warm, but does it stop the wind? In this lesson you will look for weather clues indoors, test sweaters and other clothes against a fan, play a game choosing what to wear, and use a torch to see why shadows are soft under a cloud.",
+  "text": "What does wind do to a warm body like yours? In this lesson you will look for weather clues indoors, and test sweaters and other clothes against a fan. You will also play a game choosing what to wear, and use a torch to see why shadows are soft under a cloud.",
   "art": "A child with one bare arm held out in front of a table fan, a steel tumbler standing in the same wind, and a pile of clothes on the floor: a sweater, a dupatta and a raincoat."
  },
  "intro": {
-  "hook": "Switch on the fan and hold your bare arm in front of it. It feels cold. Now touch a steel tumbler that has stood in front of the fan for five minutes. Is the tumbler cold too?",
-  "text": "Guess first whether the steel tumbler in front of the fan is cold, and say why. Then touch it and find out. If the tumbler is not cold, why did your arm feel cold? In this lesson we find out what wind does to a warm body. We test which clothes keep the wind out. And we look at sunny, rainy, windy and cloudy days, and how people all over India dress for each one.",
+  "hook": "It is a cold, windy morning in Ooty. Kavya wears her thickest woollen sweater, but she still feels cold. Her grandmother puts a thin raincoat over the sweater. Soon Kavya feels warm. The raincoat is much thinner than the sweater. So why did the thin raincoat help, when the thick sweater alone did not?",
+  "again": "On a cold, windy day a thick sweater alone does not keep you warm, but a thin raincoat on top does. Why?",
+  "answer": "Wind is moving air, and it carries warmth away from a warm body. A sweater has tiny gaps between the wool, so the wind blows straight through and still takes the warmth. A raincoat has no holes, so it stops the wind. Then the wind cannot take the warmth away, and the sweater underneath keeps the warmth in.",
+  "text": " In this lesson we find out what wind does to a warm body. We test which clothes keep the wind out. And we look at sunny, rainy, windy and cloudy days, and how people all over India dress for each one.",
   "art": "A child's hand touching a steel tumbler in front of a table fan, with a puzzled face, and a second tumbler on a shelf across the room."
  },
  "outcomes": [

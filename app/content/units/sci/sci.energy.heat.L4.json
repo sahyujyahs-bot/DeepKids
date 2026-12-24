@@ -7,8 +7,10 @@
   "art": "Two steel tumblers standing in a pan of hot water, one holding golden oil and one holding clear water, each with a thermometer, and the oil thermometer reading higher."
  },
  "intro": {
-  "hook": "Two steel tumblers stand in the same pan of hot water. One holds a katori of cooking oil and the other a katori of water. Both started at room temperature. After ten minutes, one of them has warmed far more than the other. Which one, do you think? And why?",
-  "text": "The pan gives the same heat to both tumblers, yet they do not end up the same. In this lesson you test this with two thermometers. You find out why a small cup of hot water can melt less ice than a big bowl of warm water. You watch a thermometer stay still while ice melts, though heat keeps going in. You blow up a balloon with warm air, cool a thermometer with a wet cloth, and measure the heat in a groundnut.",
+  "hook": "At noon on a beach, the dry sand is so hot that it burns your feet. A few steps away, the sea is cool. The same Sun has shone on both of them since morning. Why is the sand so much hotter than the sea?",
+  "again": "The same Sun shines on a beach all morning. Why is the dry sand so much hotter than the sea?",
+  "answer": "The same heat does not warm every material by the same number of degrees. Water needs more heat for each degree than almost any common material, and dry sand needs only about a fifth as much. Sunlight also stays at the surface of the sand, so the thin top layer gets very hot. In the sea the light goes down several metres, and waves mix the heat through deep water. So a temperature does not tell how much heat went in.",
+  "text": "In this lesson you stand a tumbler of oil and a tumbler of water in the same pan of hot water. You test them with two thermometers. You find out why a small cup of hot water can melt less ice than a big bowl of warm water. You watch a thermometer stay still while ice melts, though heat keeps going in. You blow up a balloon with warm air, cool a thermometer with a wet cloth, and measure the heat in a groundnut.",
   "art": "A child with a notebook looking at two thermometers standing in two tumblers in a pan of hot water, with a question mark above the tumblers."
  },
  "outcomes": [

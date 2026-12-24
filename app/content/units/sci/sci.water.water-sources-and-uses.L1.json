@@ -7,8 +7,10 @@
   "art": "Three steel katoris on a kitchen counter: soft swollen poha in water, shiny hard poha in oil, and dry poha, with a child's finger pressing the soft one."
  },
  "intro": {
-  "hook": "Turn on the tap and fill a tumbler. Where was this water yesterday?",
-  "text": "The water in our tap came through pipes from a tank, a well, a lake or a river. Before that, it fell as rain. All day long, we use water for many jobs. We drink it. We cook rice and dal in it. We wash our hands, our plates and our clothes with it. We pour it on plants, and we leave some out for birds. In this lesson we ask: what jobs does water do, and why is water so good at them?",
+  "hook": "Think of the jobs that water does in your home. You drink water. Rice is cooked in water. Plants are given water. Oil is runny and wet too. So why do we use water for all these jobs, and not oil?",
+  "again": "Water and oil are both runny and wet. So why do we use water for drinking, cooking and watering plants, and not oil?",
+  "answer": "Water can soak into many things, like poha, rice, dal, cloth and soil. Oil only coats the outside, so poha in oil stays hard. That is why we cook rice and dal in water. Every living being needs water to stay alive, and over half of your body is water. Plants take water in through their roots.",
+  "text": "The water in our tap came through pipes from a tank, a well, a lake or a river. Before that, it fell as rain. In this lesson we find every job that water does at home. Then we test what water does to dry poha.",
   "art": "A child holding a steel tumbler under a kitchen tap, with a small picture above of rain falling on a lake and pipes leading to the house."
  },
  "outcomes": [

@@ -3,11 +3,13 @@
  "title": "Places in my neighbourhood, who works there and where to get help",
  "level": 2,
  "summary": {
-  "text": "Someone asks you, 'Where do you live?' Can you answer without naming any other place? In this lesson you guide a grown-up to a hidden spoon using only words, and find out what makes a good direction. You meet the places around your home and the people who work in them, from the clinic to the fire station. You learn exactly what to do if you are lost, hurt or scared, and how neighbours help one another.",
+  "text": "Someone asks you, 'Where do you live?' What would you say, so that someone who has never seen your lane could find your door? In this lesson you guide a grown-up to a hidden spoon using only words, and find out what makes a good direction. You meet the places around your home and the people who work in them, from the clinic to the fire station. You learn exactly what to do if you are lost, hurt or scared, and how neighbours help one another.",
   "art": "A child's hand-drawn map of a few lanes with a home, a shop, a school, a clinic and a big tree, each joined by dotted footpaths."
  },
  "intro": {
-  "hook": "Shut your eyes and walk, in your mind, from your front door to the nearest shop. What do you pass on the way? Say each thing aloud. Now ask: how do you know the way, when nobody ever taught it to you as a lesson?",
+  "hook": "A friend is coming to your home for the first time. She has never seen your lane. On the phone you tell her, 'It is here. Just keep coming.' She still cannot find you. What would you have to tell her so that she finds your door? And why would those words work, when 'it is here' does not?",
+  "again": "A friend who has never seen your lane has to find your home. What do you have to tell her? Why does that work, when 'it is here' does not?",
+  "answer": "Words like 'here' and 'there' do not say where a place is. To say where a place is, you must name other places or things. An address does this with a door number, a street, an area and a town. A landmark does it with something big and easy to see, such as a temple or a water tank. In the spoon test, the clues that worked named other things in the room.",
   "text": "Around your home there are places you already know: where food is bought, where children learn, where sick people are treated, where letters go. In each place, people work who can help you. Today you will draw these places together into one picture, called a neighbourhood. You will also learn how to say where you are, which is the first thing a helper needs to know.",
   "art": "A child with eyes shut, and above their head a thought-picture of a lane with a gate, a tea shop, a temple bell and a vegetable cart."
  },

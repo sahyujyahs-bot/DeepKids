@@ -7,8 +7,10 @@
   "art": "A child with eyes shut and one hand raised, listening to a phone across the room. Around the room, faint coloured sound lines that the child cannot hear: a bat at the window, a cat with ears turned, and an elephant's low rumble drawn as long slow waves."
  },
  "intro": {
-  "hook": "Try this. Play a song on a phone and turn the volume all the way down, but leave the song playing. Put the phone on a table across the room. Can you hear it? The song is playing, and the phone is sending out sound. So why can't you hear it?",
-  "text": "Your ears catch only sounds that are loud enough, and only sounds of certain pitches. In this lesson you find the quietest sound you can hear, and you test which ear covers block sound best. You follow a sound from your ear flap to your brain. You find out why very loud sounds can harm hearing for ever, and how to keep your ears safe. You also meet animals that hear sounds we never notice: bats, moths, elephants and more.",
+  "hook": "Try this. Play a song on a phone at its lowest volume step. Put the phone on a table across the room and sit down. You hear nothing. Turn the volume up a few steps, and there is the song. The song was playing the whole time, and the phone was sending out sound. So why could you not hear it at first? And when a room seems silent to you, what might still be in it?",
+  "again": "A phone plays a song very softly across the room, and you hear nothing. Why? And when a room seems silent to you, what might still be in it?",
+  "answer": "The soft sound still reaches your ears, but it does not make a strong enough signal in the hair cells to be heard. Every ear has a quietest sound it can catch, called the hearing threshold. People also hear only a band of pitches, from about 20 to about 20,000 hertz. Bats, dogs, cats and elephants hear sounds above or below that band. So a room that seems silent to you can still have sound in it.",
+  "text": " In this lesson you find the quietest sound you can hear, and you test which ear covers block sound best. You follow a sound from your ear flap to your brain. You find out why very loud sounds can harm hearing for ever, and how to keep your ears safe. You also meet animals that hear sounds we never notice: bats, moths, elephants and more.",
   "art": "A phone lying on a table across a room with its music app open and the volume bar at zero, and a girl on the far side cupping a hand behind her ear, looking puzzled."
  },
  "outcomes": [

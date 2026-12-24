@@ -3,12 +3,14 @@
  "title": "How we see: light comes into our eyes",
  "level": 3,
  "summary": {
-  "text": "Is it light going into your eye that lets you see, or something coming out of it? In this lesson you will try to see inside a dark box, watch your pupils change, find your blind spot, and draw the path light takes into your eye.",
+  "text": "Is it light going into your eye that lets you see, or something coming out of it? In this lesson you will try to see inside a dark box and watch your pupils change. You will find your blind spot, and draw how you think seeing works.",
   "art": "A sunlit kitchen: a dotted line of light runs from the window to a mango on the table, bounces off it, and goes into a child's eye, with a small glowing brain behind the eye."
  },
  "intro": {
-  "hook": "Close your eyes. Now open them. Did something go out of your eyes to the room? Or did something come into your eyes from the room?",
-  "text": "Try this tonight with a grown-up. Go into the darkest room you have, such as a bathroom, switch off the light and shut the door. Push a towel against the gap under the door. Open your eyes as wide as you can, and hold your hand in front of your face. If no light gets in, you cannot see your hand at all, even though your eyes are healthy and open. Why not? By the end of this lesson you will know what your eyes need, and what really happens when you look at something.",
+  "hook": "In a room with no light at all, you cannot see your own hand, even with your eyes wide open. Switch on a lamp, and there is your hand. Your eyes did not change, and your hand did not change. So what does the light do that lets you see your hand? Where does it go after it leaves the lamp?",
+  "again": "In the dark you cannot see your own hand, and with a lamp on you can. What does the light do that lets you see your hand, and where does it go after it leaves the lamp?",
+  "answer": "Eyes do not see by themselves, they only catch light. Light leaves the lamp, lands on your hand, bounces off, and some of it travels into your eyes. In a room with no light, nothing bounces off your hand, so nothing reaches your eyes. Nothing goes out of the eyes to see. If something did, you could see inside a sealed dark box.",
+  "text": "Try this tonight with a grown-up. Go into the darkest room you have, such as a bathroom, switch off the light and shut the door. Push a towel against the gap under the door. Open your eyes as wide as you can, and hold your hand in front of your face.  By the end of this lesson you will know what your eyes need, and what really happens when you look at something.",
   "art": "A child standing in a pitch-dark room with wide-open eyes, their hand held up in front of their face but invisible, only a faint outline drawn."
  },
  "outcomes": [

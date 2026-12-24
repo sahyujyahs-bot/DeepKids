@@ -3,12 +3,14 @@
  "title": "Phase maps: when water is ice, water or steam, and why the answer depends on both heat and pressure",
  "level": 5,
  "summary": {
-  "text": "In Chennai, water boils at 100 degrees Celsius. In Leh it boils at about 88, and on top of Mount Everest at about 70. Why does one liquid have so many boiling points? In this lesson you draw a map of water, with temperature along the bottom and pressure up the side. You also make cold water bubble in a syringe by lowering the pressure. You find the one spot where ice, water and vapour stay together, and you see why ice can vanish without melting.",
+  "text": "In Chennai water boils at 100 degrees Celsius, in Leh at about 88, and on top of Mount Everest at about 70. Why does one liquid have so many boiling points? In this lesson you draw a map of water, with temperature along the bottom and pressure up the side. You also make cold water bubble in a syringe, with no heat at all. You find the one spot where ice, water and vapour stay together, and you see why ice can vanish without melting.",
   "art": "A hand-drawn map with temperature along the bottom and pressure up the side, three coloured regions for ice, water and vapour, and a dot where the three meet."
  },
  "intro": {
-  "hook": "A pot of water boils at 100 degrees Celsius in Chennai. In Leh, high in the mountains, the same pot boils at about 88 degrees. Is the water in Leh really boiling, if it is not as hot?",
-  "text": "Yes, it is really boiling. Boiling does not belong to one fixed temperature. It happens when the water's own push grows to equal the air's push on the water. In Leh the air pushes less, so the water gets there sooner, at a lower temperature. Water has a different boiling point for every pressure. Today you will draw all of them on one map. Then you will use the map to tell when water is ice, when it is liquid and when it is vapour.",
+  "hook": "Meenakshi boils water for dal in Chennai, and the thermometer in the pot reads 100 degrees Celsius. Her cousin boils water in Leh, high in the mountains. It bubbles just as hard, but the thermometer reads only about 88, and the dal takes much longer to soften. It is the same kind of water in the same kind of pot. So why does water boil when it is cooler, high up in the mountains?",
+  "again": "Water boils at 100 degrees Celsius in Chennai and at about 88 in Leh, high in the mountains. Why does water boil when it is cooler up there?",
+  "answer": "High on a mountain less air lies above, so the air pushes on the water less. Water has a push of its own, from its vapour, which grows as the water gets hotter. Water boils when its own push becomes as strong as the push from outside. In Leh the water's push matches the smaller outside push at a lower temperature. So temperature and pressure together decide when water boils, and whether water is ice, liquid or vapour.",
+  "text": "Water has more than one boiling point. Today you will draw all of them on one map. Then you will use the map to tell when water is ice, when it is liquid and when it is vapour.",
   "art": "Two pans on two stoves, one labelled Chennai with a thermometer at 100 and one labelled Leh with a thermometer at 88, both with bubbles."
  },
  "outcomes": [

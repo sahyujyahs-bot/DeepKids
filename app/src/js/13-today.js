@@ -260,6 +260,7 @@ const DAYPIC = {
   shelf: "other",
   mynote: "other",
   other: "other",
+  habit: "other",
 };
 const DAYICON = { todo: "prep", plan: "week", event: "event" };
 // a calendar entry or shelf item shows the drawing for what it is: a sport, a tuition or class, or a game
@@ -271,6 +272,7 @@ function dayPic(it) {
   if (it.kind === "paper" && it.p?.cover?.src) return img(it.p.cover.src);
   const own = it.kind === "event" || it.kind === "shelf" ? evPic(it.title) : "";
   if (own) return img(`media/ui/day-${own}.webp`, "draw");
+  if (it.pic) return img(`media/ui/${it.pic}.webp`, "draw");
   if (DAYPIC[it.kind]) return img(`media/ui/day-${DAYPIC[it.kind]}.webp`, "draw");
   return `<span class="ic">${icon(DAYICON[it.kind] || "spark")}</span>`;
 }
@@ -293,7 +295,7 @@ function kindClass(it) {
   if (it.kind === "event" || it.kind === "shelf") return "k-" + (evPic(it.title) || "event");
   return DAYKIND.has(it.kind) ? "k-" + it.kind : "r-" + it.who;
 }
-const DAYKIND = new Set(["prep", "warm", "refresh", "finish", "project", "exps", "paper", "todo", "mynote"]);
+const DAYKIND = new Set(["prep", "warm", "refresh", "finish", "project", "exps", "paper", "todo", "mynote", "habit"]);
 /* Today with room to spare: the day stays as a list, and the thing chosen in it (else what is up next) opens beside it */
 function daySplit(items, date, focus) {
   const now = items.find((i) => i.id === ui.tsel) || focus || items.find((i) => !i.done) || items[0],
@@ -330,14 +332,14 @@ function dayPane(it, date, isFocus) {
       : [it.kind !== "event" && ROLE[it.who]];
   return `<section class="daypane ${les ? subjClass(it.s) : kindClass(it)}" aria-live="polite">${les ? coverPic(it.u) : dayPic(it)}<div class="ltags">${[
     ...tags,
-    mins(it.dur / 60),
+    !it.loose && mins(it.dur / 60),
     it.anytime ? "Any time" : it.done ? "Done" : clock(it.at),
   ]
     .filter(Boolean)
     .map((x) => `<span class="stag soft">${esc(x)}</span>`)
     .join(
       "",
-    )}</div><h2>${esc(les ? chT(it.u) : it.title)}</h2>${gist ? `<p>${esc(gist)}</p>` : ""}${why ? `<p class="sm muted">Why this one: ${esc(why)}</p>` : ""}${live ? upNextActions(it, a, isFocus) : les && date !== today ? `<button class="btn soft sm self-start" data-act="chapter" data-k="${esc(it.u.k)}">Look inside</button>` : ""}${parts.length ? `<div class="dparts"><h3>${date === today ? "In today's part" : "What it holds"}</h3><ol>${parts.map(([t, m, c]) => `<li style="--kc:${c}"><span>${esc(t)}</span><em>${m} min</em></li>`).join("")}</ol></div>` : ""}<div class="tdet">${itemDetail(it, date, live)}</div></section>`;
+    )}</div><h2>${esc(les ? chT(it.u) : it.title)}</h2>${les && goalHas(it.u) ? goalMark(`For your goal: ${esc(goalOf("learn").name)}`) : it.kind === "habit" ? goalMark("Your habit") : ""}${gist ? `<p>${esc(gist)}</p>` : ""}${why ? `<p class="sm muted">Why this one: ${esc(why)}</p>` : ""}${live ? upNextActions(it, a, isFocus) : les && date !== today ? `<button class="btn soft sm self-start" data-act="chapter" data-k="${esc(it.u.k)}">Look inside</button>` : ""}${parts.length ? `<div class="dparts"><h3>${date === today ? "In today's part" : "What it holds"}</h3><ol>${parts.map(([t, m, c]) => `<li style="--kc:${c}"><span>${esc(t)}</span><em>${m} min</em></li>`).join("")}</ol></div>` : ""}<div class="tdet">${itemDetail(it, date, live)}</div></section>`;
 }
 // the week across the top of a wide Today: a tap goes to that day
 function weekStrip(d) {
@@ -381,11 +383,11 @@ function tRow(it, date, focus, pane) {
     L = it.kind === "lesson" ? lessonLines(it) : null,
     why = L && !it.done ? whyNext(it.u) : "",
     mid = L
-      ? `<div class="lmid" role="button" tabindex="0" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">${lessonPos(it.u, it.n, it.tot)}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Class ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${why ? `<p class="xs muted">${esc(why)}</p>` : ""}${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
+      ? `<div class="lmid" role="button" tabindex="0" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">${lessonPos(it.u, it.n, it.tot)}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Class ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${goalHas(it.u) ? goalMark("For your goal") : ""}${why ? `<p class="xs muted">${esc(why)}</p>` : ""}${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
       : "";
   const upNext =
     !pane && (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
-  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""} ${it === pane ? "sel" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b><span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + " · " + mins(it.dur / 60)}</span></button>`}${(() => {
+  return `<div class="tr ${col} ${it.done ? "done" : ""} ${it === focus ? "focus" : ""} ${missed ? "missed" : ""} ${it === pane ? "sel" : ""}" data-r="${esc(it.id)}"><span class="t num">${drag ? `<span class="dh" aria-label="Drag to change the order">⠿</span>` : ""}${hh}<small>${ap}</small></span><div class="tcard">${dayPic(it)}${mid}${L ? "" : `<button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(it.kind === "lesson" ? chT(it.u) : it.title)}</b>${it.kind === "habit" ? goalMark("Your habit") : ""}<span>${tag}${it.kind === "lesson" ? SUBJ[it.s] + " · " + (it.n ? lessonPos(it.u, it.n, it.tot) + " · " : "") : ""}${S.tl[date + "|" + it.id] === "skip" ? "skipped today" : S.tl[date + "|" + it.id] === "missed" ? "didn't happen" : it.skipped ? "skipped" : it.done && it.doneAt != null ? "done at " + clock(it.doneAt) : it.done && it.doneNoTime ? "done, time not recorded" : it.kind === "event" && it.ev ? evShort(it.ev) : it.kind === "exps" ? esc(it.sub) : esc(ROLE[it.who]) + (it.loose ? "" : " · " + mins(it.dur / 60))}</span></button>`}${(() => {
     const ck = `<button class="ck" data-act="tlcheck" ${a} aria-label="${it.done ? "Done. Tap to mark not done" : "Mark done"}: ${esc(it.title)}" title="${it.done ? "Done. Tap to mark not done" : "Mark done"}">${icon("check")}</button>`;
     return it.kind === "lesson" && it.u?.k
       ? `<span class="tcend">${likeBtn(it.u.k, chT(it.u), "inkheart")}${ck}</span>`

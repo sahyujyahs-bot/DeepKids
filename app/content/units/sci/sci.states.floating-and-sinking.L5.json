@@ -7,8 +7,10 @@
   "art": "Two tall glasses side by side, each with a straw float standing upright, the float in the glass marked 'salt water' standing clearly higher than the one in the glass marked 'plain water'."
  },
  "intro": {
-  "hook": "Hold an empty steel tumbler upright and push it slowly down into a bucket of water, without letting water in. Feel your hand. Does the push against you stay the same as the tumbler goes deeper, or does it grow?",
-  "text": "The deeper you push the tumbler, the harder the water pushes back. The tumbler pushes a larger and larger amount of water out of its way, and the water pushes back harder. Today you will measure that push and find the rule behind it. Then you will use the rule to explain why some things float low, some float high and some sink.",
+  "hook": "A cargo ship is loaded at a port on a river. Then the ship sails down the river and out into the sea. Nobody adds any cargo, and nobody takes any off. Yet in the sea the ship sits a little higher in the water than it did in the river. Why?",
+  "again": "A ship sails from a river into the sea. Nothing is loaded or unloaded, yet the ship now sits a little higher in the water. Why?",
+  "answer": "A floating thing sinks in until the water it has pushed aside weighs as much as itself. Sea water has salt dissolved in it, so it is denser than river water. A litre of sea water weighs a little more than a litre of fresh water. So in the sea the ship needs to push aside less water to match its own weight, and it rises. The ship has not changed, only the water.",
+  "text": "Start with your hands. Hold an empty steel tumbler upright and push it slowly down into a bucket of water, without letting any water in. The deeper you push the tumbler, the harder the water pushes back. Today you will measure that push and find the rule behind it. Then you will use the rule to explain why some things float low, some float high and some sink.",
   "art": "A child's hands pushing an upright empty steel tumbler down into a bucket of water, with the water level in the bucket risen and an arrow pointing upward under the tumbler."
  },
  "outcomes": [

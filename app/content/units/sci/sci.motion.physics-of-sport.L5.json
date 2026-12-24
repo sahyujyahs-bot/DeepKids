@@ -7,8 +7,10 @@
   "art": "A girl throwing a paper ball along a corridor with three chalk marks on the floor, and a javelin thrower and a carrom board in the background."
  },
  "intro": {
-  "hook": "You can throw a ball at any angle you like. Throw it too flat and it hits the ground soon. Throw it too high and it goes up and comes down close by. Somewhere in between is the angle that goes farthest. Where is it?",
-  "text": "There is a sum that gives an answer, and the answer is 45 degrees. Yet a javelin thrower lets go at a much lower angle. Why? Today you test the best angle with paper balls, and then find out what the sum leaves out. You take apart three different ways in which a cricket ball can bend. You also look at friction. Friction is the grip that lets a sprinter start and a kho-kho player turn, and that a carrom player carefully removes. Earlier lessons showed why a thrown ball curves and how friction works. This lesson adds the numbers.",
+  "hook": "Throw a ball nearly flat, as hard as you can, and it hits the ground soon. Throw it nearly straight up, just as hard, and it stays up a long time but comes down close to you. A throw somewhere in between goes much farther than either. Why does the in-between throw go farthest?",
+  "again": "A ball thrown nearly flat lands soon, and a ball thrown nearly straight up comes down close by. Why does a throw in between go farthest?",
+  "answer": "A throw is two movements at once, one forward and one up and down. The upward speed sets how long the ball stays in the air, and the forward speed turns that time into distance. A high throw stays up long but moves forward slowly, and a flat throw moves forward fast but lands soon. With no air, the two are balanced at 45 degrees. Real throwers let go lower, because the hand starts high and the body throws harder forward.",
+  "text": "A sum says that the throw that goes farthest is the one at 45 degrees, halfway between flat and straight up. Yet a javelin thrower lets go at a much lower angle. Why? Today you test the best angle with paper balls, and then find out what the sum leaves out. You take apart three different ways in which a cricket ball can bend. You also look at friction. Friction is the grip that lets a sprinter start and a kho-kho player turn, and that a carrom player carefully removes. Earlier lessons showed why a thrown ball curves and how friction works. This lesson adds the numbers.",
   "art": "Three paper balls on a corridor floor with chalk marks at different distances, a protractor and a notebook."
  },
  "outcomes": [

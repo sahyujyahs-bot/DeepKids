@@ -7,8 +7,10 @@
   "art": "A tilted tray of damp sand with a thin stream of water cutting a winding channel and spreading a small fan of sand at the bottom, a child pouring from a bottle."
  },
  "intro": {
-  "hook": "The water you see in a river today will reach the sea within days or weeks. So why has the river not run out?",
-  "text": "Ask your child for a guess and a reason before reading on. A river looks like one lasting thing, yet the water in a river is always new. Something must keep feeding the river, even in weeks with no rain. And something must decide the path, because the water never wanders uphill. Today you will find both answers, first with a tray of sand and a bottle of water, and then by following one great river across India.",
+  "hook": "Stand on a bridge and watch a river. The water you see today will reach the sea within days or weeks. Yet the river is still flowing next month, even when no rain has fallen. So why has the river not run out? And what decides which way the river goes to reach the sea?",
+  "again": "The water in a river reaches the sea within days or weeks. So why has the river not run out? And what decides which way the river goes?",
+  "answer": "A river is fed by rain running off the land, by melting snow and ice, and by groundwater. Groundwater is rain that soaked into soil and rock, and it seeps out slowly, so the river flows long after rain stops. Some smaller rivers do shrink to pools or dry up in the dry months. Gravity pulls water to lower ground, so a river follows the slope of the land. The Godavari flows far to the east because the land tilts that way.",
+  "text": "Ask your child for a guess and a reason before reading on. A river looks like one lasting thing, yet the water in a river is always new. Something must keep feeding the river, even in weeks with no rain. And something must decide the path that the river takes. Today you will find both answers, first with a tray of sand and a bottle of water, and then by following one great river across India.",
   "art": "A wide river seen from a bridge, with a child looking down and small arrows showing the water moving away under the bridge."
  },
  "outcomes": [

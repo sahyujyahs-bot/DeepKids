@@ -7,8 +7,10 @@
   "art": "A child pushing a swing and pulling a kite string at once, with a bold arrow drawn on each, one pointing forward and one pointing up the string."
  },
  "intro": {
-  "hook": "Try this. Stand facing a wall, about one step away. Put both palms on the wall and push. Did the wall move? You can feel something pressing back on your palms. What is it?",
-  "text": "In a tug of war, everyone watches the rope. Each team pulls as hard as it can. One team slides forward and loses. Most people say the winners pulled harder on the rope. But the rope is one rope. Can it pull one end harder than the other? By the end of these lessons, you will be able to answer that. You will also know what decides which team wins.",
+  "hook": "Two teams pull on one rope in a tug of war. One team is dragged forward and loses. Most people say that the winning team pulled harder on the rope. But there is only one rope, stretched tight between the two teams. What do you think decides which team wins, and why?",
+  "again": "In a tug of war there is only one rope between the two teams. So what decides which team wins, and why?",
+  "answer": "The rope pulls both teams equally hard, so the rope does not decide who wins. Each player also pushes the ground with their feet, and the ground pushes back just as hard. So each team has two forces on it: the pull of the rope forwards and the push of the ground backwards. The team with the bigger push from the ground moves backwards and wins. When all the forces are balanced, nobody moves.",
+  "text": "First you will push a wall, and feel what happens at your palms. Then you will blow a ball about with straws, draw forces as arrows and play a gentle tug of war yourself.",
   "art": "A village tug of war on wet grass, a chalk line in the middle, one team leaning low with heels dug in, the other team standing tall."
  },
  "outcomes": [

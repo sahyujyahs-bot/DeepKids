@@ -7,8 +7,10 @@
   "art": "A very large covered cooking vessel beside a small pot on a kitchen floor at night, with a faint wisp of steam still rising from under the lid of the large one."
  },
  "intro": {
-  "hook": "Two pots of dal are boiled for the same time and covered. By morning the small pot is safe and the big pot may not be. What did the size of the pot change?",
-  "text": "Most people think that food is safe if it was cooked well and covered. Cooking kills most microbes, but a few kinds survive boiling as tough spores. When the food cools to a warm temperature, the spores wake up and multiply. How long the food stays warm then matters more than how well it was cooked. In this lesson you time how long the middle of a heap of rice stays hot. You work out how many bacteria ten bacteria become in six hours at three temperatures. You find out which microbes spoil which foods, and how damp grain grows a mould that makes a poison. You also plan a meal for a baby, a grandmother and a pregnant aunt at one table.",
+  "hook": "For a wedding, dal is boiled in a huge pot. At home, the same dal is boiled in a small pot. Both pots are covered and left to cool overnight. In the morning the dal in the small pot is usually fine to eat. The dal in the huge pot can make many guests ill. Both were boiled well. Why is the dal in the huge pot less safe?",
+  "again": "A small pot and a huge pot of dal are boiled, covered and left overnight. Why is the dal in the huge pot less safe in the morning?",
+  "answer": "Boiling kills most microbes, but the spores of some bacteria survive cooking and wake when the food is warm. Bacteria multiply by doubling, as often as every 20 minutes in warm food. Heat leaves food only through the surface, so the middle of a big pot stays warm for many hours. In that time a few bacteria can become millions, and a small pot cools much sooner. So cooked food is cooled in shallow vessels and chilled within two hours.",
+  "text": " In this lesson you time how long the middle of a heap of rice stays hot. You work out how many bacteria ten bacteria become in six hours at three temperatures. You find out which microbes spoil which foods, and how damp grain grows a mould that makes a poison. You also plan a meal for a baby, a grandmother and a pregnant aunt at one table.",
   "art": "A child pushing a digital thermometer into the middle of a bowl heaped with steaming rice, with a flat plate of spread rice beside the bowl."
  },
  "outcomes": [

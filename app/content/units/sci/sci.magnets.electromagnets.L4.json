@@ -7,7 +7,9 @@
   "art": "A long iron nail wrapped in a neat coil of wire, joined to a single torch cell, with a cluster of steel pins hanging from the nail's tip above a small pile of pins."
  },
  "intro": {
-  "hook": "A magnet on a fridge door holds on for years. You cannot switch it off. Would a magnet be more useful or less useful if you could turn it on and off like a light?",
+  "hook": "A plain iron nail picks up no pins. Wind a wire many times round the nail and join the wire to a torch cell. Now the nail picks up pins. When you lift the wire off the cell, the pins fall. The nail was the same nail all along. So where did the magnet come from, and where did it go?",
+  "again": "A nail wrapped in wire picks up pins while the wire is joined to a cell, and drops them when it is not. Where did the magnet come from, and where did it go?",
+  "answer": "An electric current makes a magnetic field round the wire that carries it. Winding the wire into a coil adds the fields of all the turns together. Iron is full of tiny magnets that point every way, and the coil's field turns many of them to face one way. So the nail is a strong magnet while the current flows. When the current stops, the coil's field is gone and most of the tiny magnets drift out of line.",
   "text": "For a very long time, people knew two separate wonders. One was the magnet, a stone that attracts iron. The other was electricity, the spark from rubbed amber and the flash of lightning. Nobody could find any link between them. Then, about 200 years ago, a teacher noticed a compass needle twitch beside a wire. Today you repeat what followed. With a nail, a wire and one small cell, you make a magnet that works only while the electricity flows.",
   "art": "A fridge magnet holding a child's drawing on one side, and on the other side a hand holding a wire to a cell with a nail picking up pins, with an on-off switch drawn between them."
  },

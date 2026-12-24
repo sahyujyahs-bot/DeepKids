@@ -7,8 +7,10 @@
   "art": "A corridor seen from above with two walkers at opposite ends, a tape measure along the floor and a strip of tape at the predicted meeting place."
  },
  "intro": {
-  "hook": "Walk slowly across the room, and count the seconds. Now think: if a friend set off from the other wall at the same moment, twice as fast as you, where would you two pass each other? In the middle, or somewhere else?",
-  "text": "Most people say 'in the middle' at first. But your faster friend covers more floor than you do in the same time, so you meet nearer to your own wall. To say exactly where, you need each walker's speed. A speed is a small sum with a large use. It lets you say what will happen before it happens. Today you will make that kind of prediction and test it on your own floor.",
+  "hook": "You and a friend stand at opposite walls of a room. At the same moment you both start walking towards each other. Your friend walks twice as fast as you. Nobody has taken a step yet. Could you put a piece of tape on the floor at the spot where you will pass? Where would it go, and how could you work that out?",
+  "again": "Two people walk towards each other from opposite walls, one twice as fast as the other. Where will they pass, and how can you work that out before they take a step?",
+  "answer": "They do not meet in the middle. The faster walker covers twice as much floor in the same time, so they pass two-thirds of the way from the faster walker's wall. For any two walkers, time each alone and divide distance by time to get each speed. The gap shrinks by both speeds added together, so the gap divided by that sum gives the meeting time. That time multiplied by one walker's speed gives the place, if both keep a steady pace.",
+  "text": " A speed is a small sum with a large use. It lets you say what will happen before it happens. Today you will make that kind of prediction and test it on your own floor.",
   "art": "Two children at opposite walls of a room, one with a long stride and one with a short stride, and a question mark on the floor between them."
  },
  "outcomes": [

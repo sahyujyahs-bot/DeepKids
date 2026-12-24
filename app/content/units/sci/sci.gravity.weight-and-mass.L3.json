@@ -3,11 +3,13 @@
  "title": "Weight and mass: what a scale really measures",
  "level": 3,
  "summary": {
-  "text": "A bottle of water with holes stops leaking while it falls, even though gravity still pulls on it. Why? In this lesson you will weigh things with a forcemeter, weigh a stone in water, hang a forcemeter in a lift, and find out who is really holding you up.",
+  "text": "A bottle of water with holes stops leaking while it falls. Why? In this lesson you will weigh things with a forcemeter, weigh a stone in water, hang a forcemeter in a lift, and find out who is really holding you up.",
   "art": "A child standing on a bathroom scale, with a long arrow from the child down to the centre of the Earth labelled 'pull', and a short arrow from the floor up into the child's feet labelled 'push'."
  },
  "intro": {
-  "hook": "Hold a full water bottle on your flat palm and feel it press down. Now let it drop onto a cushion. While it was falling, nothing was holding it up. Was it still heavy?",
+  "hook": "Hold a full water bottle on your flat palm. You feel it press down, and you call that its weight. Now let it drop onto a cushion. While it falls, it presses on nothing at all. So what were you really feeling on your palm? And what happens to the bottle's weight while it falls?",
+  "again": "A bottle presses on your palm, but while it falls it presses on nothing. What were you really feeling on your palm? And what happens to the bottle's weight while it falls?",
+  "answer": "Weight is the pull of the Earth's gravity on a thing, and that pull never stops. What your palm feels is the push it must give to hold the bottle up. While the bottle falls, nothing holds it up, so nothing is pressed. Gravity still pulls it just as hard, which is why it falls. A scale shows the push that holds a thing up, so in a lift or in water it reads more or less than the weight.",
   "text": "In 1907, Albert Einstein worked in an office in Bern, a city in Switzerland, checking other people's inventions. One day he had a sudden thought. A person falling freely from a roof would not feel their own weight. Years later, he called it the happiest thought of his life. Why would falling make weight disappear, and is the weight really gone? You will drop a leaking bottle of water to find out.",
   "art": "A young Einstein at a wooden desk piled with papers, looking out of a window where a roofer is slipping off a roof, a thought bubble showing the man floating calmly in the air."
  },

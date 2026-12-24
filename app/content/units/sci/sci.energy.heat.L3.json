@@ -7,8 +7,10 @@
   "art": "Two steel tumblers side by side on a wooden table, one with a wisp of steam and one with drops of water on the outside, a red-liquid thermometer standing in each, and arrows showing heat leaving the hot one and entering the cold one."
  },
  "intro": {
-  "hook": "Put one hand in a bowl of warm water and the other in a bowl of ice water for one minute. Then put both hands into one bowl of tap water. One hand says the water is warm. The other hand says it is cold. Which hand is right?",
-  "text": "Neither hand is right, because your skin compares the water with how warm it was a moment ago. To know how hot something really is, we need a thermometer. In this lesson you learn to read one. You watch hot water and cold water change, minute by minute, and find out where they stop. You make a thermometer from a bottle and a straw. And you find out what really moves when a hot thing cools down.",
+  "hook": "Fill one tumbler with hot water and another with cold water from the fridge. Stand them on the same table and leave them. Nobody touches them. After half an hour the hot water is cooler, and the cold water is warmer. Why did one cool down while the other warmed up, on the same table? And if you leave them all day, where will each of them stop?",
+  "again": "A tumbler of hot water and a tumbler of fridge water stand on the same table. Why does one cool down while the other warms up? And where does each one stop?",
+  "answer": "Heat moves from a warmer thing to a cooler thing. The hot water is warmer than the room, so its heat moves out into the air and the table. The fridge water is cooler than the room, so heat from the air and the table moves into it. No cold moves anywhere, because cold is only less heat. Both stop at room temperature, because then no difference is left to make heat move.",
+  "text": "To know how hot something really is, we need a thermometer. In this lesson you learn to read one. You watch hot water and cold water change, minute by minute, and find out where they stop. You make a thermometer from a bottle and a straw. And you find out what really moves when a hot thing cools down.",
   "art": "Three steel bowls in a row on a kitchen counter: warm water with a little steam on the left, ice cubes on the right, and plain tap water in the middle, with a child's two hands about to go into the middle bowl."
  },
  "outcomes": [

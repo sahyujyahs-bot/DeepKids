@@ -3,12 +3,14 @@
  "title": "Animals without backbones: how soft bodies hold their shape",
  "level": 3,
  "summary": {
-  "text": "Most animals have no backbone at all, so how does a soft worm keep its shape? In this lesson you will count the animals that share your home, test how water keeps a worm firm, tell insects from spiders by counting legs, and make a jellyfish in a bottle.",
+  "text": "Most animals have no backbone at all, so how does a soft worm keep their shape? In this lesson you will count the animals that share your home, and test with plastic bottles what keeps a worm firm. You will also tell insects from spiders by counting legs, and make a jellyfish in a bottle.",
   "art": "A child lying on the grass with a magnifying glass, and around her, drawn in a circle, an earthworm, a snail, a crab, a spider, an ant, a starfish and a jellyfish, with one small sparrow at the edge."
  },
  "intro": {
-  "hook": "Bend forward and ask someone to run a finger gently down the middle of your back. Can you feel the row of bumps? Now think of an earthworm. Where are their bumps?",
-  "text": "The bumps you felt are your backbone. It is a chain of small bones that holds you up. A worm has no backbone at all. Neither does a snail, a spider or an ant. Yet a worm can push through hard soil, and an ant can carry a crumb heavier than themself. So how do they hold their bodies up? And here is a surprise. If you counted every kind of animal on Earth, most of them would have no backbone.",
+  "hook": "Bend forward and ask someone to run a finger gently down the middle of your back. You can feel a row of hard bumps. They are bones, and your bones keep you from flopping over. An earthworm has no bones anywhere in their body. Yet an earthworm is firm enough to push through hard soil. How can a soft body with no bones be so firm?",
+  "again": "No part of an earthworm's body is bone. How can their soft body be firm enough to push through hard soil?",
+  "answer": "An earthworm's body is full of liquid, and the muscles in their skin hold the liquid in tight. Water cannot be squeezed into less space, so water that cannot escape pushes back, like a capped bottle full of water. When muscles squeeze one part, that part gets long and thin and reaches forward. Other soft animals stay firm in other ways: a snail has a shell, and insects and crabs wear armour outside.",
+  "text": "The bumps you felt are your backbone. It is a chain of small bones that holds you up. A worm has no backbone at all. Neither does a snail, a spider or an ant. And here is a surprise. If you counted every kind of animal on Earth, most of them would have no backbone.",
   "art": "A child bent forward while a parent's finger traces the bumps of the backbone, and beside them an earthworm in the soil with a big question mark over them."
  },
  "outcomes": [

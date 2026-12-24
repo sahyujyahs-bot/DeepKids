@@ -3,12 +3,14 @@
  "title": "Three things a force can change: shape, speed and direction",
  "level": 2,
  "summary": {
-  "text": "A marble rolls round a curved card wall, then shoots off straight where the wall ends. Why? In this lesson you will crumple and bend foil, race a ball down steeper and flatter ramps, and bend a marble's path with a wall, then sort what a push or pull changed.",
+  "text": "A marble rolls round a curved card wall, and then the wall ends. Which way does the marble go now? In this lesson you will crumple and bend foil, race a ball down steeper and flatter ramps, and bend a marble's path with a wall, then sort what a push or pull changed.",
   "art": "A girl of 7 kneeling on a tiled floor, watching a marble roll round the inside of a curved card wall and shoot off straight where the wall ends, with a dotted line showing the straight path."
  },
  "intro": {
-  "hook": "Roll a ball across the floor. Without touching the ball, can you make it turn a corner?",
-  "text": "A rolling ball goes in a straight line until something pushes it sideways. A wall, a hand or a puff of air can turn it. Pushes and pulls can also squash things and stretch them. They can make things go faster or slower. In this lesson you find all three things a force can change: shape, speed and direction. Then you find out what a ball does when the wall that is turning it suddenly ends.",
+  "hook": "Bend a strip of card into half a circle and stand it on the floor, like a little wall. Roll a marble along the inside, and the marble runs round with the wall. Then the wall ends. Which way will the marble go now? Will it keep curving, go straight on, or swing out wide? What makes you think so?",
+  "again": "A marble runs round the inside of a curved wall, and then the wall ends. Which way does the marble go, and why?",
+  "answer": "A moving thing goes in a straight line unless a force pushes or pulls it sideways. The wall pushed the marble sideways at every moment, so its path bent. Where the wall ended, nothing pushed it sideways any more. So the marble went straight on, the way it was going at that moment. Turning is a change in motion, like speeding up or slowing down, so it needs a force too.",
+  "text": "Pushes and pulls can squash things and stretch them. They can make things go faster or slower. In this lesson you crumple foil, race a ball down ramps and roll a marble along a card wall. You find three things that a push or a pull can change.",
   "art": "A rubber ball rolling across a kitchen floor towards a book standing on its edge at a slant, with a curved arrow showing the ball turning away after it touches the book."
  },
  "outcomes": [

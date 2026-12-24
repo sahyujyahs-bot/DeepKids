@@ -7,8 +7,10 @@
   "art": "A red cooking gas cylinder on a platform scale in an Indian kitchen, with a girl reading the number painted inside its top ring."
  },
  "intro": {
-  "hook": "A full cooking gas cylinder is 14.2 kilograms heavier than an empty one. You cannot see the gas that burns at the stove. So how can something you cannot see have so much mass?",
-  "text": "The gas is a real substance, made of particles, just as water and steel are. Its particles are far apart and fly about freely, so we see straight through it. In the cylinder the gas is squeezed until its particles touch, and it becomes a liquid. Air is a gas too, and air has mass. A bedroom holds about 40 kilograms of it. In this lesson you catch a gas, pour it, make a new one, and hang two gases on a balance. You also find out why air seems to weigh nothing at all.",
+  "hook": "A full cooking gas cylinder is 14.2 kilograms heavier than an empty one. So the gas inside is heavy. Now blow up a balloon and rest it on your palm. The balloon is full of a gas too, and it seems to weigh nothing at all. Why does a balloon full of air seem to weigh nothing, when a cylinder full of gas is so heavy?",
+  "again": "A full gas cylinder is heavy. Why does a balloon full of air seem to weigh nothing?",
+  "answer": "A gas is a real substance, made of particles, and it has mass. Cooking gas is squeezed into the cylinder until it becomes a liquid, so a great deal fits in. A balloon holds only about 3 grams of air. The air around the balloon pushes the balloon up with nearly the same force. So a balance in a room shows only how much heavier a thing is than the air around it.",
+  "text": " In this lesson you catch a gas, pour it, make a new one, and hang two gases on a balance. You also find out why air seems to weigh nothing at all.",
   "art": "A child looking through an empty-looking glass tumbler, with faint dots drawn inside it to show the particles of air."
  },
  "outcomes": [

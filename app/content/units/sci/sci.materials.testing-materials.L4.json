@@ -7,8 +7,10 @@
   "art": "A kitchen floor with a ruler taped to a wall, a rubber ball at the top of its bounce, and a sheet of paper on the floor covered in rows of dots, one row for each ball."
  },
  "intro": {
-  "hook": "You drop a rubber ball from the height of your hip, and it bounces to 31 centimetres. You drop a table-tennis ball from the same height, and it bounces to 33 centimetres. So the table-tennis ball is bouncier. Is that right? Now drop the rubber ball again. This time it bounces to 34.",
-  "text": "The same ball gave two different numbers, with nothing changed. So can one drop tell you anything at all? This is the next question in testing materials. In the Class 3 unit you learned to change one thing at a time and to repeat a test three times. Here you go a step further. You will repeat a test ten times, draw every result as a dot, and ask how big the ordinary wobble is. Only a difference bigger than the wobble can be believed. You will also learn why your own eyes and hopes can fool you, and why scientists hide from the tester which sample is which.",
+  "hook": "You drop a rubber ball from the height of your hip, and it bounces to 31 centimetres. You drop a table-tennis ball from the same height, and it bounces to 33 centimetres. So the table-tennis ball looks bouncier. Now drop the rubber ball again. This time it bounces to 34. The same ball gave two different numbers, and you changed nothing. So how can you find out which ball really bounces higher?",
+  "again": "The same ball bounces to a different height each time. So how can you find out which of two balls really bounces higher?",
+  "answer": "Every test varies, because many tiny things change from one drop to the next. So one drop cannot say which ball is bouncier. Drop each ball many times and look at the whole spread, as dots on a line and as a range. A difference is real when it is bigger than the ordinary wobble. If the two ranges overlap a lot, this test cannot tell the balls apart.",
+  "text": "In the Class 3 unit you learned to change one thing at a time and to repeat a test three times. Here you go a step further. You will also learn why your own eyes and hopes can fool you, and why scientists hide from the tester which sample is which.",
   "art": "A child kneeling by a bouncing rubber ball, with two different numbers floating in the air above two drops from the same hand."
  },
  "outcomes": [

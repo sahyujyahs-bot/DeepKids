@@ -7,8 +7,10 @@
   "art": "Three bowls in a row on a floor mat: a small bowl of ragi porridge with a baby's spoon, a plate with idli and a raw carrot, and a bowl of soft kanji, with three pairs of hands of different ages reaching in."
  },
  "intro": {
-  "hook": "Put a small piece of banana in your mouth. Do not use your teeth at all. Can you still eat it? Now think of doing the same with a raw carrot.",
-  "text": "Your tongue squashed the banana against the roof of your mouth, and down it went. The carrot would have stayed whole. A baby has no teeth, and some grandparents have lost many of theirs. So the food they can eat is not the same as yours. Teeth are only the first reason. Today you find out the others.",
+  "hook": "In one home, a new baby drinks only milk. A girl of six crunches a raw carrot. Her great-grandmother asks for a bowl of soft kanji. They all live in the same home, and the food comes from the same kitchen. Why do people eat such different food at different times of life?",
+  "again": "A new baby drinks only milk, a child crunches a carrot, and a very old person asks for soft kanji. Why do people eat such different food at different times of life?",
+  "answer": "Food changes because the body changes. A new baby has no teeth and a very small stomach, and can only suck and swallow, so milk fits. At about six months most babies can swallow soft food, and need more iron than milk gives. A child has teeth to cut and grind hard food, and builds new bone and muscle from food, so needs plenty. Many old people have fewer teeth and less spit, so soft, moist food suits them.",
+  "text": "Here is something to try. Put a small piece of banana in your mouth, and do not use your teeth at all. Your tongue can squash the banana against the roof of your mouth. A piece of raw carrot would stay whole. Keep that in mind. Today you find out what changes in a body between the first day of life and old age.",
   "art": "A child with a puzzled face holding a piece of banana in one hand and a raw carrot in the other."
  },
  "outcomes": [

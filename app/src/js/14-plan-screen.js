@@ -634,6 +634,7 @@ function qItems(t, s) {
   return bySubj(wqList(t)).map((x) => ({ ...x, sub: `${chT(x.u)} · ${SUBJ[x.u.subj]}`, rm: true }));
 }
 function setOrder(ty, s, refs) {
+  if (ty === "goal") return goalOrder(refs);
   if (ty === "les") {
     const ks = refs.map((r) => r.slice(4));
     S.next = { ...(S.next || {}), [s]: ks };
@@ -1845,7 +1846,7 @@ function viewPlanner() {
   const k = seg("week"),
     head = pageHead("Plan") + segBar("week") + `</section>`;
   // Planner: tell DeepKids the week, its questions, your classes and to-dos
-  if (k === "days") return `${head}${planPart("add")}${plansFolds()}`;
+  if (k === "days") return `${head}${goalsPart()}${planPart("add")}${plansFolds()}`;
   if (k === "cal" && S.unschool) return head + uwPlanList();
   if (k === "cal") {
     ui.pv = ui.pv || "week";

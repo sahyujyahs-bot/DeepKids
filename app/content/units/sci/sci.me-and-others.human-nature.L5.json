@@ -7,7 +7,9 @@
   "art": "A girl holding two question cards, one marked 100 and one marked 3,000, with a map of the Kaveri river behind her."
  },
  "intro": {
-  "hook": "A stranger drops a bag of oranges in the street. Some people stop to help, some walk on, and one person films it. Are they three kinds of people, or one kind of person in three situations?",
+  "hook": "A stranger drops a bag of oranges in the street. Some people stop to help, and some walk on. People often say that helping is 'human nature', something we are born with. If that is so, why doesn't everyone help every time? What decides what a person does?",
+  "again": "If helping is something people are born with, why doesn't everyone help every time? What decides what a person does?",
+  "answer": "A leaning we inherit is only a starting tendency, and never a fixed rule. Upbringing and surroundings can make it stronger or weaker, and people can notice a leaning and choose. One action has several true causes together: what set it off just then, what the person learnt, and what helped their ancestors. Things just seen or heard also pull a person unnoticed, as the number pulled the guesses in the Anchor Test. How much the situation alone decides is still argued.",
   "text": "People have argued for thousands of years about what human beings are like underneath. Kind or selfish? Peaceful or fierce? Sensible or foolish? Today scientists test these questions with experiments, with old bones and with careful counting. The answers are more surprising than either side expected. Several famous experiments turn out to be much weaker than the textbooks say. And every person, however clever, thinks with shortcuts that can be tripped. You will trip one today, gently, with a question about a river. You are the experimenter in this lesson. Nobody tests you.",
   "art": "Oranges rolling across a street with three passers-by: one bending to pick them up, one walking past, one holding up a phone."
  },

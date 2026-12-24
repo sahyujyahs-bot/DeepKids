@@ -7,8 +7,10 @@
   "art": "A girl of 7 in a flat's hallway taking tiny quick steps, heel touching toe, while her mother claps beside a chappal that marks the finish line."
  },
  "intro": {
-  "hook": "Cross the room taking tiny steps, as fast as your feet can go. Then cross it again, walking the way you always walk. Which way got you there first?",
-  "text": "Fast feet do not always mean a fast walk. In this lesson you find out what speed is, and how to tell who really is faster. You learn to count time with steady claps. You find the two fair ways to judge a race. Then you work out why the walker who looks busiest is not always the one who wins.",
+  "hook": "Think of crossing the room in two ways. The first way is with tiny steps, heel touching toe, as fast as your feet can go. The second way is your ordinary walk. With tiny steps your feet move much faster. So which way will get you across the room first? Why do you think so?",
+  "again": "Tiny quick steps make your feet move much faster than your ordinary walk does. So why does the ordinary walk usually get you across the room first?",
+  "answer": "Speed is how far something moves in a stretch of time. How fast you walk comes from two things: how far each step goes, and how many steps you take in a clap. Tiny steps come quickly, but each one covers only a foot's length. So even many quick steps add up to a short way in each clap. The ordinary walk has longer steps at a good pace, so it usually crosses in fewer claps.",
+  "text": "In this lesson you find out what speed is, and how to tell who really is faster. You learn to count time with steady claps. You find the two fair ways to judge a race. Then you race with tiny steps, giant steps and your ordinary walk, and see which way wins.",
   "art": "Two footprint trails across a tiled floor: one with many tiny footprints close together, one with fewer, longer-spaced footprints, both ending at the same chappal."
  },
  "outcomes": [

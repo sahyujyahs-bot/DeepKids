@@ -3,12 +3,14 @@
  "title": "Exploring space: why a satellite never lands, and what it costs to put one up",
  "level": 4,
  "summary": {
-  "text": "A rocket climbs only about 400 kilometres to reach the space station, yet it is as tall as a ten-storey building. Why? In this lesson you will roll marbles off a table to see falling and missing, load a balloon rocket, and draw satellite orbits on the floor.",
+  "text": "A rocket climbs only about 400 kilometres to reach the space station, yet it is as tall as a ten-storey building. Why? In this lesson you will roll marbles off a table to see where they land, load a balloon rocket, and draw satellite orbits on the floor.",
   "art": "A marble rolling off a table edge in three curved paths of different lengths, and above the table a faint picture of the Earth with a satellite circling it and a cannon on a mountain."
  },
  "intro": {
-  "hook": "Throw a ball as hard as you can. It curves down and lands. Throw it harder and it lands farther away. Now think of a throw so fast that the ground curves away as quickly as the ball falls. Where does the ball land?",
-  "text": "It never lands. That ball would circle the Earth, falling all the time and always missing. This is exactly what the space station does. In this lesson you roll marbles off a table and watch speed decide where they land. You load a balloon rocket with paper clips and find out why rockets must carry fuel to lift their own fuel. You build a telescope from two lenses. You draw the orbits of satellites to scale on the floor. And you follow the 40-day journey of India's Chandrayaan-3, which went round the Earth again and again before it ever reached the Moon.",
+  "hook": "Throw a ball as hard as you can. It curves down and lands. Everything you throw comes down in the end. Now think of the space station. It is far heavier than any ball, and it goes round and round the Earth without landing. Nothing holds it up. So why does the space station not fall to the ground like the ball?",
+  "again": "A ball you throw always comes down. Why does the space station not fall to the ground?",
+  "answer": "The space station is falling all the time, because the Earth's gravity pulls on it. It also moves sideways at about 8 kilometres a second. The Earth is round, so the ground curves away below the station as fast as it falls. So it keeps falling and keeps missing the ground. A thrown ball falls the same way but is far too slow, so it lands.",
+  "text": " In this lesson you roll marbles off a table and watch speed decide where they land. You load a balloon rocket with paper clips and find out why rockets must carry fuel to lift their own fuel. You build a telescope from two lenses. You draw the orbits of satellites to scale on the floor. And you follow the 40-day journey of India's Chandrayaan-3, which went round the Earth again and again before it ever reached the Moon.",
   "art": "A child at a table edge letting a marble roll down a folded card ramp, with a sheet of newspaper on the floor below showing three wet marble marks at different distances."
  },
  "outcomes": [

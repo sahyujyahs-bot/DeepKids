@@ -96,6 +96,7 @@ document.addEventListener("input", motionInput);
 document.addEventListener("input", jnyType);
 document.addEventListener("input", fxNoteSave);
 document.addEventListener("input", ideaType);
+document.addEventListener("input", goalType);
 document.addEventListener("change", ideaPhoto);
 document.addEventListener("pointerdown", weekDrag);
 document.addEventListener("change", jnyType);

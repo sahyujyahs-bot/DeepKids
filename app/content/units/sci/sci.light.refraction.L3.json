@@ -8,7 +8,9 @@
  },
  "intro": {
   "hook": "Put a pencil in a glass of water and look at it from the side. It looks snapped in two at the water line. Pull it out. It is whole. Why does the pencil look broken in the water, when it is not?",
-  "text": "About two thousand years ago, a Roman writer called Seneca noticed something odd. Small letters looked bigger and clearer when he read them through a glass ball filled with water. People who fish with spears know another puzzle. Fish are not quite where they look, and a spear thrown straight at them passes above them. In this lesson you will find out what happens to light at the edge of water and glass, and why it causes both of these surprises.",
+  "again": "Why does a straight pencil look broken when it stands in a glass of water?",
+  "answer": "The pencil is straight all the time, and a finger can feel that. Light from the part under water bends as it leaves the water and goes into the air. Light bends there because it travels more slowly in water than in air. Our eyes follow the light straight back, as if it had never turned. So we see the underwater part in a different place, and it does not line up with the top part.",
+  "text": "About two thousand years ago, a Roman writer called Seneca noticed something odd. Small letters looked bigger and clearer when he read them through a glass ball filled with water. People who fish with spears know another puzzle. Fish are not quite where they look, and a spear thrown straight at them passes above them. In this lesson you will find out why water and glass cause both of these surprises.",
   "art": "A steel tumbler of water on a kitchen table with a pencil that looks broken at the surface, and a child's hand pulling a whole pencil out of it."
  },
  "outcomes": [

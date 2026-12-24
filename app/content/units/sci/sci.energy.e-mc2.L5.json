@@ -7,8 +7,10 @@
   "art": "A clear plastic jar with a small lit torch inside it, standing on a kitchen scale, with rays of light passing out through the jar's wall."
  },
  "intro": {
-  "hook": "A tumbler of hot water weighs more than the same tumbler of water when it is cold. Not one drop has been added. The difference is about half a billionth of a gram. Where could extra weight come from, if nothing was put in?",
-  "text": "For more than a hundred years, scientists kept two separate accounts of the world. One was for mass, which is how much a thing resists being pushed and how strongly gravity pulls on it. The other was for energy. Each account always balanced by itself. In 1905 a 26-year-old clerk in a patent office in Switzerland, Albert Einstein, showed that the two accounts are one. This lesson follows his reasoning, tests it against the Sun and the atom, and looks hard at what the famous equation does and does not claim.",
+  "hook": "A tumbler of hot water weighs more than the same tumbler of water when it is cold. Not one drop has been added. The difference is about half a billionth of a gram, far too small for any kitchen scale to show. Where could the extra weight come from, if nothing was put in? And why is it so very small?",
+  "again": "A tumbler of hot water weighs a tiny bit more than the same water when it is cold, though nothing was added. Where does the extra weight come from, and why is it so small?",
+  "answer": "Heating the water adds energy, and any energy added to a thing adds to its mass. The atoms are the same in number, but they move faster, and the energy of that movement shows up as mass. Mass and energy are two measures of one quantity. The exchange rate between them is the speed of light squared, which is a huge number. So an everyday amount of energy goes with a tiny amount of mass.",
+  "text": "For more than a hundred years, scientists kept two separate accounts of the world. One was for mass, which is how much a thing resists being pushed and how strongly gravity pulls on it. The other was for energy. Each account always balanced by itself. In 1905 a 26-year-old clerk in a patent office in Switzerland, Albert Einstein, asked whether the two accounts are truly separate. This lesson follows his reasoning, tests it against the Sun and the atom, and looks hard at what the famous equation does and does not claim.",
   "art": "Two old account books lying open side by side, one headed 'mass' and one headed 'energy', with a single line being drawn across both pages to join them."
  },
  "outcomes": [

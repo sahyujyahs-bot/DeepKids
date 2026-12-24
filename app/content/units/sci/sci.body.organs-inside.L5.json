@@ -8,7 +8,9 @@
  },
  "intro": {
   "hook": "Say 'aaaa' in one long, steady sound. In the middle of it, swallow. Your voice stops, every time. Why can you not make a sound and swallow at the same moment?",
-  "text": "Your throat is one passage with two jobs. Air passes through it to the lungs, and food passes through it to the stomach. Your voice box sits at the top of the windpipe, so your voice needs the same air as your breathing. In this lesson you learn the organ systems of the body and the organs in each one. You also find the places where two systems share one part. You time how long you can count on one breath, at rest and after exercise. You share out 100 beans to see where the blood goes when you run.",
+  "again": "Your voice stops every time you swallow. Why can you not make a sound and swallow at the same moment?",
+  "answer": "Your throat is one passage with two jobs: it carries air to the lungs and food to the stomach. Your voice is made in the voice box, from breathed-out air. When you swallow, the voice box lifts and a flap folds over the windpipe, so breathing stops for about a second. With no air moving, there is no voice. Many organs work in two systems, and a shared part cannot do both jobs fully at the same moment.",
+  "text": "In this lesson you learn the organ systems of the body and the organs in each one. You time how long you can count on one breath, at rest and after exercise. You share out 100 beans to see where the blood goes when you run.",
   "art": "A child with two fingers resting on the front of her throat, mouth open in a long 'aaaa', with a small arrow showing the bump in her throat moving up."
  },
  "outcomes": [

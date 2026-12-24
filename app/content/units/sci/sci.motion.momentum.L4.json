@@ -3,12 +3,14 @@
  "title": "Momentum and things that are conserved",
  "level": 4,
  "summary": {
-  "text": "Flick one coin into a row of five touching coins, and one coin flies off the far end while the coin you flicked stops dead. Why one coin, and why does the flicked coin stop? In this lesson you test rows of coins and meet momentum, which is the mass of a moving thing multiplied by its velocity. You find that momentum can pass from one thing to another, but the total never changes. You also meet the other quantities that nature keeps the same.",
+  "text": "Flick one coin into a row of five touching coins, and one coin flies off the far end while the coin you flicked stops dead. Why one coin, and why does the flicked coin stop? In this lesson you test rows of coins and meet momentum, which is the mass of a moving thing multiplied by its velocity. You find out what happens to momentum when one thing hits another. You also meet the other quantities that nature keeps the same.",
   "art": "A row of five touching coins on a smooth table, a sixth coin sliding in from the left and one coin leaving on the right, with a child's finger just after the flick."
  },
  "intro": {
-  "hook": "A cricket ball and a loaded truck both roll towards you at walking speed. You could stop one of them with your foot. Which one, and why not the other?",
-  "text": "Both are moving at the same speed, so speed alone does not tell you how hard a thing is to stop. Something else is different. Physicists have a name and a number for it: momentum. Today you will send momentum through a row of coins and watch where it goes. Then you will see why this one idea explains rockets, seat belts, a carrom shot and a squid's way of swimming.",
+  "hook": "Lay five coins in a row on a smooth table, each one touching the next. Flick a sixth coin straight into one end of the row. Your coin stops dead. The middle coins stay almost where they were. But the coin at the far end slides away. Nothing seemed to travel along the row. So what made the last coin move, and why did your coin stop?",
+  "again": "You flick a coin into a row of five touching coins. Your coin stops, the middle coins hardly move, and the last coin slides away. What made the last coin move, and why did your coin stop?",
+  "answer": "A moving coin carries momentum, which is its mass multiplied by its velocity. When coins hit, momentum passes from one coin to the next, and the total stays the same. Your coin gave its momentum to the row, so it stopped. The middle coins passed the momentum on and hardly moved. The coin at the far end moved off with it, at nearly the speed your coin came in.",
+  "text": "A cricket ball and a loaded truck can roll towards you at the same walking speed, but you could stop only the ball with your foot. So speed alone does not tell you how hard a thing is to stop. Something else is different. Physicists have a name and a number for it: momentum. Today you will flick coins into a row of coins and count how many leave the far end. Then you will see why this one idea explains rockets, seat belts, a carrom shot and a squid's way of swimming.",
   "art": "A cricket ball and a truck side by side, both with the same short speed arrow, and a child's foot stopping the ball."
  },
  "outcomes": [

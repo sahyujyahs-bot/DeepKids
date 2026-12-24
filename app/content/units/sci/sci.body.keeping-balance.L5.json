@@ -7,8 +7,10 @@
   "art": "A girl balancing a metre-long stick upright on her open palm while watching its top, with a pencil lying fallen on the floor beside her and an electric iron and a flush tank drawn small in the background."
  },
  "intro": {
-  "hook": "Stand a pencil upright on your open palm and let go with the other hand. Try to keep the pencil standing. How long did it stay up? Now guess: would a stick as long as your arm be easier or harder? Say why you think so.",
-  "text": "Most people guess that the long stick is harder, because it is bigger and heavier. You will test that guess in the Stick Test. To keep anything steady, three jobs must be done again and again. Something must notice a change. Something must decide what to do. Something must act. Your body does these three jobs for your warmth, your blood pressure and your blood sugar. An iron, a fridge and a flush tank do them too. In this lesson you find the three jobs in each one, and you find out what happens when one job is missing or late.",
+  "hook": "Stand a pencil upright on your open palm and let go with the other hand. Try your best to keep the pencil standing. The pencil falls almost at once. Your hand is easily strong enough to hold a pencil. So what does your body have to do to keep a thing standing, and why is that so hard with a pencil?",
+  "again": "You cannot keep a pencil standing on your palm for long, though your hand is strong enough. What does your body have to do to keep a thing standing, and why is that so hard with a pencil?",
+  "answer": "To keep a pencil standing, your body runs a loop again and again. Your eyes notice which way the pencil leans, your brain decides, and your hand moves. Then your eyes look again, and one trip round this loop takes about a fifth of a second. A pencil tips far over in about a quarter of a second, so the correction comes too late. A loop must go round faster than the change it corrects.",
+  "text": "Would a stick as long as your arm be easier or harder to balance than the pencil? You will test your guess in the Stick Test. You will also pour water with your eyes shut, count your pulse as you stand up, and watch the light on an electric iron. Your body, an iron and a flush tank each keep something steady with nobody watching, and you will find out how.",
   "art": "A child's open palm with a pencil standing on it, leaning a little, and the child's eyes wide with concentration."
  },
  "outcomes": [

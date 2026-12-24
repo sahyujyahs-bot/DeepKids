@@ -3,11 +3,13 @@
  "title": "Expanding with heat: how much things grow, why they grow, and the few that shrink",
  "level": 4,
  "summary": {
-  "text": "A steel railway track one kilometre long is about half a metre longer on a hot afternoon than on a cold night. Where does the extra half metre come from, when nobody added any steel? In this lesson you race a bottle of water against a bottle of air to see which one grows more when heated. You learn the numbers engineers use, why particles need more room when they jiggle harder, and what happens when a growing thing is blocked. Then you meet the materials that break the rule and shrink when heated.",
+  "text": "A steel railway track one kilometre long is about half a metre longer on a hot afternoon than on a cold night. Where does the extra half metre come from, when nobody added any steel? In this lesson you race a bottle of water against a bottle of air to see which one grows more when heated. You learn the numbers engineers use, what happens inside a thing as it grows, and what happens when a growing thing is blocked. Then you meet the materials that break the rule and shrink when heated.",
   "art": "A long railway track under a hot Sun, with a small ruler mark showing the extra length. Beside it, two plastic bottles with straws standing in a bowl of water, the liquid higher in one straw than the other."
  },
  "intro": {
-  "hook": "Find a steel ruler or a steel spoon. Is it the same length now as it was at sunrise? How would you find out, if the thing you measure with had changed as well?",
+  "hook": "Think of a steel railway track one kilometre long, with nothing holding its ends. On a hot afternoon it is about half a metre longer than it was on the cold night before. Nobody added any steel. When the night comes, the track is shorter again. So what is the extra half metre made of? Where does it come from, and where does it go?",
+  "again": "A steel track one kilometre long is about half a metre longer on a hot afternoon than on a cold night, and nobody added any steel. Where does the extra half metre come from?",
+  "answer": "No steel is added, and no particle gets bigger. Steel is made of particles that never stop jiggling, and heat makes them jiggle harder. Particles are easier to pull apart than to push together, so harder jiggling leaves each one a little farther from its neighbours. That tiny extra distance, added up along the whole track, makes the half metre. When the track cools, the particles sit closer again.",
   "text": "Most things take up a little more room when they are heated and a little less when they cool. The change is far too small to see in a spoon. In a bridge, a railway track or an ocean it is large enough to break things. Today you will make the change big enough to see, using a straw. Then you will ask how much, why, and whether every material follows the rule.",
   "art": "A child holding a steel ruler up against a window at sunrise, with a faint second outline of the ruler drawn a hair longer."
  },

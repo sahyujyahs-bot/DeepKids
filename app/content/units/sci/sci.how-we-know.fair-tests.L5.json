@@ -3,12 +3,14 @@
  "title": "Fair tests and recording results: plans, tables, graphs, and how to make a test better",
  "level": 5,
  "summary": {
-  "text": "Dip a strip of newspaper in water, and the water climbs up the paper. Does the water climb at a steady pace, or does it slow down? In this lesson you plan a test before you start, draw the table before the first measurement, and choose the graph that suits your results. You learn to spot what made a test unfair, including your own hopes about the answer. Then you say exactly what you would change next time, and why that change would help.",
+  "text": "Dip a strip of newspaper in water, and the water climbs up the paper. Does the water climb at a steady pace, or does it slow down? In this lesson you plan a test before you start, draw the table before the first measurement, and choose the graph that suits your results. You learn to spot what made a test unfair. Then you say exactly what you would change next time, and why that change would help.",
   "art": "A strip of newspaper hanging from a pencil into a steel tumbler of water, with a ruler beside it, a phone timer and a hand-drawn table with two columns."
  },
  "intro": {
-  "hook": "Two friends test which paper soaks up water best. One says newspaper. The other says notebook paper. Each of them did a test, and each of them was sure. How can two tests of the same thing give two answers?",
-  "text": "Ask your child to guess three reasons before you read on. Perhaps one friend used a wide strip and the other a thin one. Perhaps one waited longer. Perhaps each friend wanted their own paper to win, and saw what they hoped to see. A test gives an answer you can trust only when it is planned with care, recorded honestly and checked for unfairness afterwards. Today you plan a test of climbing water, record the results in a table, draw them as a graph, and then judge your own test.",
+  "hook": "Two friends want to know which paper soaks up water best. Lakshmi says newspaper. Kavya says notebook paper. Each of them does a test at home with strips of paper and a tumbler of water. Each comes back sure that her own paper won. How can two tests of the same thing give two different answers?",
+  "again": "Two friends each test which paper soaks up water best, and each finds that her own paper won. How can two tests of the same thing give two different answers?",
+  "answer": "A test is unfair when something other than the thing being tested could have caused the difference. The friends may have used strips of different widths, different water or different times. Each also hoped her own paper would win, and a tester's hopes can tilt what she reads. One try can be a fluke as well. A plan written first, repeats, and hidden labels or a coin toss help keep these out of the result.",
+  "text": "Ask your child to guess three reasons before you read on.  Today you plan a test of climbing water, record the results in a table, draw them as a graph, and then judge your own test.",
   "art": "Two children holding up two different wet paper strips and each pointing at their own, with a question mark between them."
  },
  "outcomes": [

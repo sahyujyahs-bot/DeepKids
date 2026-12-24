@@ -3,12 +3,14 @@
  "title": "Why reactions are fast or slow: collisions, activation energy, enzymes, light, and filming a reaction",
  "level": 5,
  "summary": {
-  "text": "A newspaper can lie in a cupboard for fifty years, surrounded by oxygen, and never catch fire, yet milk turns to curd overnight. Why does one change wait and the other hurry? In this lesson you set curd in four places and find out where the change goes fastest. You learn that molecules must collide hard enough to get over a hill of energy, and that living cells make enzymes to lower it. Light can lift molecules over it too, and laser flashes can film a bond breaking in a millionth of a billionth of a second.",
+  "text": "A newspaper can lie in a cupboard for fifty years, surrounded by oxygen, and never catch fire, yet milk turns to curd overnight. Why does one change wait and the other hurry? In this lesson you set curd in four places and find out where the change goes fastest. You find out what holds a change back and what sets it going. You also learn how flashes of laser light can film a bond breaking in a millionth of a billionth of a second.",
   "art": "Four small steel katoris of milk in four places: a fridge shelf, a kitchen counter, a cloth-wrapped casserole and one more on the counter with a label 'no starter'."
  },
  "intro": {
-  "hook": "Put a small piece of plain idli, roti or boiled rice in your mouth. Do not swallow. Chew slowly for two whole minutes. What happens to the taste?",
-  "text": "Most people find that the plain food begins to taste a little sweet. Starch is turning into sugar in your mouth. In a tumbler of plain water, that change would take far longer than anyone could wait. Something in your saliva makes it happen in two minutes. The Class 4 lesson on reaction speed showed that heat, stirring, powdering and crowding change how fast a reaction goes. Today you find out why they work, and meet the fastest helpers known.",
+  "hook": "An old newspaper lies folded in a cupboard. Air has touched it every day for fifty years, and paper can burn in air. It has never caught fire. In the kitchen, a spoon of curd is stirred into warm milk at night, and by morning the whole bowl is curd. Why does one change wait for fifty years, while the other is finished in a night?",
+  "again": "A newspaper lies in air for fifty years and never burns. Warm milk with a spoon of curd sets in a night. Why does one change wait, and the other hurry?",
+  "answer": "Particles react only when they collide hard enough and the right way round. Old bonds must be loosened first, and that costs energy, called the activation energy, like a ridge to get over. In a cupboard, paper and air have not had that first push, so the paper waits. In the milk, bacteria work with enzymes, and an enzyme is a catalyst that gives a path with a lower ridge. So milk sets fast when warm, and hardly at all in a fridge.",
+  "text": "You start with a change you can taste. You chew plain rice slowly for two minutes, and notice what happens to the taste. The Class 4 lesson on reaction speed showed that heat, stirring, powdering and crowding change how fast a reaction goes. Today you find out why they work, and meet the fastest helpers known.",
   "art": "A child chewing with a thoughtful face, and a two-minute sand timer beside a plate with one idli."
  },
  "outcomes": [

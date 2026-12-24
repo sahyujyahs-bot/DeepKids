@@ -7,8 +7,10 @@
   "art": "A steel plate seen from above with a cracked salt crystal in several pieces on one side and a flattened disc of aluminium foil on the other, and a steel spoon between them."
  },
  "intro": {
-  "hook": "Sodium is a soft metal that can catch fire in water. Chlorine is a poisonous green gas. Joined together, they are the salt in your sambar. How can joining change two things so much?",
-  "text": "You press a salt crystal and a ball of foil, and see one crack and one flatten. With a grown-up, you heat salt, wax and foil over a candle. Then you build a tester from a battery and two pencils, and find out when salt carries electricity. At the end you can say what happened to the sodium and the chlorine.",
+  "hook": "Bend a steel paper clip, and it changes shape and stays in one piece. Now press hard on a crystal of salt with the back of a spoon. It does not bend at all. It cracks into bits. Both are hard solids. What could be different inside them, so that one bends and the other breaks?",
+  "again": "A steel paper clip bends and stays in one piece, and a crystal of salt cracks into bits. What is different inside them, so that one bends and the other breaks?",
+  "answer": "Every bond is plus charges attracting minus charges, but atoms can hold on in different ways. Salt is plus ions and minus ions in a regular pattern, each held tightly on all sides. Press hard and a layer slips, so like charges sit side by side and push apart. That splits the crystal. In a metal, all the atoms share their outer electrons, so the atoms can slide and still hold together.",
+  "text": "With a grown-up, you heat salt, wax and foil over a candle, and you stir each one in water. Then you build a tester from a battery and two pencils, and find out when salt carries electricity. At the end you can say how the atoms hold on to each other in salt, in wax and in metal.",
   "art": "A small heap of white table salt on a banana leaf beside a bowl of sambar, with a faint drawing above it of a grey lump of metal and a pale green cloud joined by an arrow to the salt."
  },
  "outcomes": [

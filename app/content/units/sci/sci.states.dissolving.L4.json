@@ -7,7 +7,9 @@
   "art": "A kitchen counter with two jars side by side, water on the left with red food colour spread through it and oil on the right with golden turmeric colour in it, and a cold soda bottle with a thread of bubbles rising beside them."
  },
  "intro": {
-  "hook": "Rub turmeric on a white plastic box and then wash it with plain water. The yellow stays. Now rub a little oil on the stain and wipe. The yellow comes off on the oil. Why does the colour leave in one liquid and not the other?",
+  "hook": "Rub a little turmeric on a white plastic box. Then wash the box with plain water. The yellow stays. Now rub a little cooking oil on the stain and wipe it. The yellow comes off on the oil. Why can the oil take the colour off, when the water cannot?",
+  "again": "Water cannot wash a turmeric stain off a plastic box, but a little oil wipes it off. Why can the oil take the colour, when the water cannot?",
+  "answer": "A colour dissolves only in a liquid that can hold on to it. Turmeric colour dissolves in oil and hardly in water. The plastic is oily too, so the colour sticks to the box and plain water cannot pull it off. Water holds on to charged and sticky things, such as salt and sugar. Chemists sum this up as 'like dissolves like'.",
   "text": "Water dissolves some things and not others. In this lesson you find out which liquid dissolves which thing. You test turmeric, chilli and food colour in water and in oil. You open a cold soda and a warm soda and find out where the gas was before the bottle was opened. You make kulfi in a bag, using salt on ice. By the end you can say why a grown-up should reach for curd, not water, after a hot chilli.",
   "art": "A white plastic tiffin box with a yellow turmeric stain, a bottle of coconut oil beside it, and a cotton cloth with a yellow smear lifting the stain off."
  },

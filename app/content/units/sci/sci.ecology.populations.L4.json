@@ -7,8 +7,10 @@
   "art": "A map of Australia with a tiny dot of rabbits at the south-east corner in 1859 and a brown wave of rabbits covering most of the map by 1910."
  },
  "intro": {
-  "hook": "Think of a pair of rabbits in a field with plenty of grass and no fox, no eagle and no sickness. Guess how many rabbits could come from that one pair in three years. Say your number aloud, and say why you chose it.",
-  "text": "Most people guess a few hundred. A female rabbit can have a litter of about five young every five or six weeks, and the young can breed as early as about four months. On paper, one pair can become thousands within three years. On real ground it never goes on like that for long, and the reasons why are what this lesson is about. One true story shows all of them. It begins on Christmas Day in 1859.",
+  "hook": "Rabbits first lived in Spain, and today they are becoming rare there. In 1859 a farmer in Australia set free about two dozen rabbits of the same kind. Within seventy years there were crores upon crores of rabbits across Australia. They were the same kind of rabbit in both places. So why did their number grow so fast in Australia, when it never did at home in Spain?",
+  "again": "The same kind of rabbit is rare in Spain and crowds Australia. Why did their number grow so fast in one place and not in the other?",
+  "answer": "A population grows when births and arrivals are more than deaths and departures. In Spain, more than thirty kinds of hunters and the rabbits' own diseases hold the number down. In Australia farmers had shot dingoes and eagles, the diseases were left behind, and mild winters allowed breeding most of the year. Rabbits have many young to make up for heavy losses, so when the losses stopped they multiplied fast. Scientists still argue how much the cleared land also helped.",
+  "text": " A female rabbit can have a litter of about five young every five or six weeks, and the young can breed as early as about four months. On paper, one pair can become thousands within three years. On real ground it never goes on like that for long, and the reasons why are what this lesson is about. One true story shows all of them. It begins on Christmas Day in 1859.",
   "art": "Two rabbits in a grassy field, with a thought bubble showing the field completely covered in rabbits and a question mark."
  },
  "outcomes": [

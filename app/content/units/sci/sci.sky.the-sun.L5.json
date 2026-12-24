@@ -7,7 +7,9 @@
   "art": "A cut-open drawing of the Sun with a bright core, a thick middle layer and a boiling outer layer, beside a child's shadow on a wall."
  },
  "intro": {
-  "hook": "Light takes about 8 minutes to reach you from the Sun. Yet the energy in that light was made in the middle of the Sun long ago. There was not yet a single city on the Earth. How can the same sunlight be 8 minutes old and also about a lakh years old?",
+  "hook": "Light from the Sun's surface reaches your hands in about 8 minutes. That trip is 15 crore kilometres long. The Sun itself is much smaller than that. From its centre to its surface is only 7 lakh kilometres, and light going straight would cross that in about 2 seconds. Yet the energy made at the centre of the Sun needs about a lakh years to reach the surface. Why does such a short trip take so long?",
+  "again": "Light could cross from the Sun's centre to its surface in about 2 seconds. Yet the energy made at the centre needs about a lakh years to get out. Why?",
+  "answer": "Inside the Sun the plasma is so thick that light travels only about a centimetre or less. Then a particle takes the light in and sends light out again in any direction, even backwards. So the path is a random walk of many short steps, each in a chance direction. A random walk carries a walker much less far than the same steps in a straight line. To get twice as far, it needs about four times as many steps.",
   "text": "That puzzle has an answer, and it leads into the whole Sun. In this lesson you go inside the nearest star, layer by layer. First you find out where the light is made, what the fuel is, and why the light is so slow to get out. Then you find out why the Sun has dark spots, why it flares, and why all of this rises and falls every 11 years. You never need to look at the Sun. Pictures from spacecraft, shadows, coins and sums do the work.",
   "art": "A child in a room, with a patch of sunlight on the floor and her shadow on the wall, holding a drawing of the Sun cut open."
  },

@@ -7,8 +7,10 @@
   "art": "A clear plastic jar lying on a kitchen floor with a twisted rubber band and a small padlock inside it, next to a wall clock with a winding key, a tank on a roof, a banana and an AA cell."
  },
  "intro": {
-  "hook": "Roll a jar away from you along the floor and let go. It slows down and stops. Then, with nobody touching it, it rolls back to you. What made it come back?",
-  "text": "The jar has a rubber band and a small weight inside. Rolling the jar away twisted the band. The twist held energy, and the energy brought the jar back. In this lesson you build this roll-back jar and find out how many turns make it come back furthest. You also test a torch cell that seems finished, read the energy on food packets, and find energy waiting all over your home.",
+  "hook": "In the morning, a motor pumps water up to the tank on the roof. Then the motor is switched off. All day the water sits still in the tank. In the evening you open a tap downstairs, and water rushes out by itself. The motor is off. So what pushes the water out now? And where was that push all day?",
+  "again": "The motor that filled the roof tank is off. What pushes the water out of the tap in the evening? And where was that push all day, while the water sat still?",
+  "answer": "The motor lifted the water against the Earth's pull, and that work was stored. Energy can wait in a still thing, because of its height, its shape or what it is made of. The water high in the tank held energy all day. When the tap opens, the water falls down the pipes, and the stored energy turns into movement. A twisted rubber band, food and a cell also hold energy that waits.",
+  "text": "In this lesson you build a jar that rolls away from you, stops, and then rolls back by itself. You find out how many turns make it come back furthest. You also test a torch cell that seems finished, read the energy on food packets, and find energy waiting all over your home.",
   "art": "A child kneeling on a tiled floor with arms open, and a clear jar rolling back towards them by itself, with a twisted rubber band and a padlock visible inside."
  },
  "outcomes": [

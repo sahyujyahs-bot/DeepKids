@@ -7,8 +7,10 @@
   "art": "Four apple slices in a row on a steel plate, three turning brown and one still white, with a child's hand-drawn results table beside them."
  },
  "intro": {
-  "hook": "Two children each drop a ball. The girl drops a rubber ball from above her head. Her little brother drops a plastic ball from his knee. The rubber ball bounces much higher. \"My ball is bouncier!\" she says. Is she right?",
-  "text": "We can't tell yet. Two things were different: the ball and the height it fell from. Either one could have made the higher bounce. To find out about the balls, both must fall from the same height onto the same floor. Then the ball is the only thing left that is different.",
+  "hook": "Two children each drop a ball. The girl drops a rubber ball from above her head. Her little brother drops a plastic ball from his knee. The rubber ball bounces much higher. 'My ball is bouncier!' she says. Can she be sure? What would the two of them have to do to really find out which ball is bouncier, and why?",
+  "again": "A girl drops a rubber ball from above her head, and her brother drops a plastic ball from his knee. Hers bounces higher. Can she be sure her ball is bouncier? What would they have to do to find out, and why?",
+  "answer": "She cannot be sure yet, because two things were different: the ball and the height it fell from. Either one could have made the higher bounce. In a fair test only one thing changes and everything else stays the same. So both balls must fall from the same height onto the same floor. Then the ball is the only thing that can explain a higher bounce, and repeating the drop shows it was not a fluke.",
+  "text": "Today you will drop two balls yourself, first the way these two children did, and then in another way. After that you will test what keeps a cut apple white.",
   "art": "A girl holding a red ball high above her head and a small boy holding a blue ball at his knee, both about to drop them on a tiled floor."
  },
  "outcomes": [

@@ -7,7 +7,9 @@
   "art": "A child on a balcony letting go of a full and a nearly empty plastic bottle at the same moment, both falling side by side, with a faint bent grid of space-time drawn behind the Earth in the sky."
  },
  "intro": {
-  "hook": "Hold a big potato in one hand and a small lemon in the other. Hold them at the same height. If you let go together, which will hit the floor first? Make your guess, and say why, before you try.",
+  "hook": "Hold a full bottle of water in one hand and a nearly empty bottle in the other. The full bottle feels far heavier in your hand. Yet if you let go of both at the same moment, they reach the floor together. If the full bottle is so much heavier, why does it not fall faster? And why does a flat sheet of paper come down so slowly?",
+  "again": "A full bottle is much heavier than a nearly empty one, yet they fall together. Why does the heavy one not fall faster? And why does a flat sheet of paper fall so slowly?",
+  "answer": "The Earth pulls the full bottle harder, because it has more mass. But more mass is also harder to speed up, like a full trolley. The extra pull is exactly what the extra mass needs, so both bottles speed up in the same way. Air pushes back on falling things. It slows light, spread-out things like flat paper much more than heavy, compact ones.",
   "text": "In 1971, an astronaut called David Scott stood on the Moon. He held a hammer in one hand and a falcon feather in the other. A camera was filming. Millions of people on Earth were watching. He let go of both at the same moment. On Earth, the feather would float down slowly and the hammer would thud down. On the Moon, there is no air. What do you think happened?",
   "art": "An astronaut in a white suit on the grey Moon, a hammer in one glove and a feather in the other, both just let go, the black sky above."
  },

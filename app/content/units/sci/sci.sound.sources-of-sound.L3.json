@@ -8,8 +8,10 @@
   "art": "A girl tapping a tabla, with a zoomed-in circle beside it showing the skin bulging and tiny air molecules bunching up and spreading out, passing the push towards a listening cat."
  },
  "intro": {
-  "hook": "Put your fingers gently on the front of your throat. Now hum a long 'mmmm'. What do your fingers feel? Now stop humming. What happens to the feeling, and to the sound?",
-  "text": "Every sound you have ever heard started with something vibrating: a temple bell, a pressure cooker whistle, a crow, your own voice. Usually the vibration is too fast and too small to see. In this lesson you will catch it with your fingers, with rice, with a ruler and with a foil ball. Then you will find out how it travels through the air to your ear, and why it cannot cross empty space.",
+  "hook": "Someone plays a tabla on the far side of the room. You hear every beat, though nothing from the tabla touches you. You feel no wind from it. So what travels from the tabla to your ear, and how does it cross the room? And what would happen to the sound if all the air were taken out of the room? Why?",
+  "again": "What travels from a tabla to your ear, and how does it cross the room? What would happen to the sound if all the air were taken out of the room, and why?",
+  "answer": "The tabla skin vibrates, which means it moves quickly back and forth. It pushes the air molecules next to it, and they push their neighbours, on and on to the ear. No air travels across the room, and only the push is passed along. With no air there is nothing to pass the push on, so the sound could not cross. Robert Boyle's watch went quiet when the air was pumped out of its jar.",
+  "text": "Every sound you have ever heard started with something vibrating: a temple bell, a pressure cooker whistle, a crow, your own voice. Usually the vibration is too fast and too small to see. In this lesson you will catch it with your fingers, with rice, with a ruler and with a foil ball. Then you will find out how a sound gets to your ear.",
   "art": "A child with eyes closed, fingers on her throat, humming, with soft rings of vibration spreading from her throat into the room."
  },
  "outcomes": [

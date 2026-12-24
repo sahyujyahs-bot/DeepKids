@@ -7,8 +7,10 @@
   "art": "A neem tree in sunshine with arrows: sunlight arriving from the Sun, an invisible puff of air going into a leaf, water rising from the roots, and tiny bubbles of oxygen floating out to a child breathing in."
  },
  "intro": {
-  "hook": "Pick up a mango stone. This seed fits in your palm, yet the mango tree they grow into can weigh more than a lorry. Where does all that tree come from?",
-  "text": "Most people, even most grown-ups, guess the soil. That seems obvious, because a plant sits in soil all their life. Nearly 400 years ago, Jan Baptist van Helmont, a doctor in what is now Belgium, tested that guess. He dried and weighed a big pot of soil. He planted a small willow tree in the pot and gave the tree only rainwater for five years. Then he weighed everything again. The tree had gained about 75 kilograms. The soil had lost only about 60 grams. So the tree did not come from the soil. In this lesson, you will find out where the tree did come from.",
+  "hook": "Pick up a mango stone. This seed fits in your palm, yet the mango tree they grow into can weigh more than a lorry. Where does all that tree come from? What is the tree built out of, and how does it get into the tree?",
+  "again": "A mango stone fits in your palm, yet the tree can weigh more than a lorry. What is all that tree built out of, and how does it get into the tree?",
+  "answer": "Most of the dry weight of a tree comes from carbon dioxide, a gas in the air. The gas comes into the leaves through tiny holes, and water comes up from the roots. Using the energy of sunlight, a leaf joins the two into sugar. The plant turns sugar into wood and everything else they need. The soil gives only a tiny pinch of minerals.",
+  "text": "Most people, even most grown-ups, find this hard to answer. Nearly 400 years ago a doctor tested one guess, with a small willow tree, a big pot of soil and a weighing scale. In this lesson, you will find out what he saw, and where a tree does come from.",
   "art": "A child holding a small mango seed in an open palm, with a huge mango tree towering behind, and a question mark drawn in the air between them."
  },
  "outcomes": [

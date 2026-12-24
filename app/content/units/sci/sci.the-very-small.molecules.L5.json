@@ -3,12 +3,14 @@
  "title": "Molecules: why they have shapes, and how they bump and react",
  "level": 5,
  "summary": {
-  "text": "Methane has four hydrogen atoms around one carbon atom, and the four never lie flat like the corners of a square. In this lesson you find the one rule that gives small molecules their shapes, using a ball of paper and a few dots. Then you follow molecules as they fly at about 500 metres a second and bump into each other billions of times a second. You see why nearly all bumps do nothing, and how a rare few start a reaction. Last, you find out how the shape of one molecule makes a chilli burn and mint feel cool.",
+  "text": "Methane has four hydrogen atoms around one carbon atom, and the four never lie flat like the corners of a square. In this lesson you find the one rule that gives small molecules their shapes, using a ball of paper and a few dots. Then you follow molecules as they fly at about 500 metres a second and bump into each other billions of times a second. You see why nearly all bumps do nothing, and how a rare few start a reaction. Last, you find out why a chilli burns and mint feels cool.",
   "art": "A paper ball with four dots spread out into a pyramid shape (a tetrahedron), beside a red chilli, a mint leaf and a drawn lock with a key. Labels: 'four dots push apart', 'chilli', 'mint', 'lock and key'."
  },
  "intro": {
-  "hook": "Roll a ball of paper and mark four dots on it, as far from each other as you can. Where do they go? A flat square, or something else? The answer is also the shape of the gas in a gobar-gas lamp.",
-  "text": "A molecule is a few atoms joined by bonds, and every molecule has a shape. The shape decides what the molecule can do. First you find the rule that makes shapes, using paper, dots and string. Then you ask how molecules meet. They fly fast and bump often, and they react only rarely. You see how heat, aim and helper proteins called enzymes change that. You end at your own tongue, where a chilli feels hot though nothing in the chilli is hot.",
+  "hook": "Think of the last time you bit into a green chilli. Your mouth burned, as if you had sipped scalding tea. But the chilli was not hot. The chilli may have come straight from the fridge. A bulbul can eat the same chilli and feel no burn at all. So what does the chilli do to your mouth, and why does the bulbul feel nothing?",
+  "again": "A chilli is not hot and still burns your mouth, and a bulbul who eats the same chilli feels no burn. Why?",
+  "answer": "Every molecule has a shape, and the shape decides what the molecule can do. Your mouth holds a sensor protein that opens when heated above about 43 °C and sends the brain the message 'hot'. Capsaicin, the molecule in chillies, fits this sensor and opens it, though nothing is hot. A bird's heat sensor has a slightly different shape, which capsaicin does not fit. So the burn comes from a molecule fitting a sensor, and no heat is needed.",
+  "text": "A molecule is a few atoms joined by bonds, and every molecule has a shape. First you find the rule that makes shapes, using paper, dots and string. Then you ask how molecules meet. They fly fast and bump often, and they react only rarely. You see how heat, aim and helper proteins called enzymes change that. You end back at the chilli.",
   "art": "A child's hands pressing four coloured dots onto a ball of paper, with a drawn pyramid beside it."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A sheet of paper with three marked points and three large pencil arcs meeting at one spot, a strip of card with holes used as a compass, and a phone showing a map pin."
  },
  "intro": {
-  "hook": "Open a map on a phone and watch the blue dot follow you down the street. Nobody is watching you from above. The phone is only listening. What could a phone hear that tells it where it is?",
-  "text": "The phone hears time signals. Satellites high above send out the exact time, again and again. The phone notes how long each signal took to arrive and turns each time into a distance. That only works if the clocks are right to a few billionths of a second. And clocks on satellites do not tick at the rate of clocks on the ground. Albert Einstein worked out why, long before any satellite flew. Today you will play the phone's part with paper and pencil, and then follow Einstein's idea as far as it goes.",
+  "hook": "Two sisters are twins, born on the same day. One stays at home. The other flies to a far star in a very fast spaceship, turns round and flies home. At home, 10 years have passed. But the traveller has lived through only 6 years. Her watch, her heartbeat and her body all agree, and nothing was broken. So how can twins end up with different ages?",
+  "again": "One twin stays at home. The other makes a very fast trip to a star and back. Why does the traveller come home younger than her twin?",
+  "answer": "Everyone who measures the speed of light gets the same number. Einstein showed that, for this to be true, a clock moving past you must tick more slowly than yours. Every kind of clock does this, including a heartbeat, so the fast traveller lives through fewer years. Only the traveller turned round, so the twins did not do the same thing. Astronauts come home a tiny bit younger too.",
+  "text": "The answer is at work every day in the map on a phone. A phone finds its place by listening to time signals. Satellites high above send out the exact time, again and again. The phone notes how long each signal took to arrive and turns each time into a distance. That only works if the clocks are right to a few billionths of a second. And clocks on satellites do not tick at the rate of clocks on the ground. Albert Einstein worked out why, long before any satellite flew. Today you will play the phone's part with paper and pencil, and then follow Einstein's idea as far as it goes.",
   "art": "A child holding a phone with a blue dot on a map, and faint dotted lines rising from the phone to four small satellites."
  },
  "outcomes": [

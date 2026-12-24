@@ -7,8 +7,10 @@
   "art": "A girl of 7 in a dark room holding a torch with a straight arm, drawing a big circle of light on the wall, while a grown-up holds a second torch and watches."
  },
  "intro": {
-  "hook": "Bend one finger slowly. How many places does it bend? Why does it not bend everywhere, like a piece of string?",
-  "text": "Hold out your hand and wiggle your fingers. Now press the back of one finger. It feels hard inside. That hard part is bone. Your finger can only bend in a few places. In this lesson you find your bones by feeling them. You find your joints, where bones meet. Then you test which joints can move in a circle.",
+  "hook": "Bend one finger slowly. How many places does it bend? It does not bend everywhere, like a piece of string. Now swing your whole arm round from the shoulder, and then bend your elbow. The shoulder lets your arm go round and round. The elbow only bends and straightens. Why can your finger and your arm bend only in some places? And why can your shoulder move in more ways than your elbow?",
+  "again": "Why can your finger and your arm bend only in some places? And why can your shoulder move in more ways than your elbow?",
+  "answer": "A bone is stiff and does not bend. So a finger or an arm can bend only at joints, the places where two bones meet. How a joint moves comes from the shape of the bone ends. The elbow fits together like a door hinge, so it moves one way and back. At the shoulder a round ball of bone turns in a cup, so the arm can go round in a circle.",
+  "text": "Hold out your hand and wiggle your fingers. Now press the back of one finger. It feels hard inside. That hard part is bone. In this lesson you find your bones by feeling them. You find the places where your body bends, which are called joints. Then you test which joints can move in a circle.",
   "art": "A child's hand held up close, one finger bent, with three small dots of sketch pen on the three places where the finger bends."
  },
  "outcomes": [

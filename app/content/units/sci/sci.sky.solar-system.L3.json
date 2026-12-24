@@ -3,12 +3,14 @@
  "title": "The solar system: eight planets, one Sun, and Earth is one of them",
  "level": 3,
  "summary": {
-  "text": "Neptune goes round the same Sun as the Earth, so why is it so cold and dim there? In this lesson you will test how light spreads out with distance, line up the planets in a 3-metre model, and roll a marble to see what keeps a planet going round.",
+  "text": "Neptune goes round the same Sun as the Earth, so why is it so cold and dim there? In this lesson you will shine a torch on squared paper from near and from far. You will also line up the planets in a 3-metre model, and roll a marble to see what keeps a planet going round.",
   "art": "The Sun on the left with eight planets in a row going right, small rocky ones close in and big giants far out, the blue Earth third from the Sun with a tiny label 'You are here'."
  },
  "intro": {
-  "hook": "Stand in a sunny patch by a window and hold out your hand. Feel the warmth. That warmth came from the Sun. The same Sun is shining on seven other planets right now. Do they all feel the same warmth as your hand?",
-  "text": "In this lesson you find out whether all the planets get the same warmth from the Sun. You meet the eight planets and learn that the Earth is one of them. With a phone torch and a sheet of squared paper, you measure how light spreads out as it travels. That test shows why Mercury is scorching and Neptune is freezing and dark. You also hear how Galileo looked at Venus through a telescope and found that not everything goes round the Earth.",
+  "hook": "Stand in a sunny patch by a window and hold out your hand. Feel the warmth. The same Sun shines on Neptune, the farthest planet. Yet on Neptune it is freezing cold, and noon is dim. Neptune is far away, but nothing stands in the way of the light, and none of it is used up on the journey. So why does sunlight get weaker the farther it travels?",
+  "again": "The same Sun shines on the Earth and on Neptune, and nothing stands in the way of its light. So why does sunlight get weaker the farther it travels, until Neptune is cold and dim?",
+  "answer": "Nothing blocks the light, but it spreads out in all directions as it travels. Twice as far away, the same light covers four times the area, so each part gets a quarter as much. Neptune is about 30 times as far from the Sun as the Earth is. So Neptune gets about 900 times less sunlight, and it is very cold and dim there. Distance is not the whole story, because a planet's air matters too.",
+  "text": "In this lesson you meet the eight planets and learn that the Earth is one of them. You shine a phone torch on a sheet of squared paper in a dark room, from near and from far, and count what you see. You also hear how Galileo looked at Venus through a telescope and found that not everything goes round the Earth.",
   "art": "A child's hand held out in a patch of sunlight on a tiled floor, with a window behind and a faint row of eight planets drawn in the sky outside."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Science in the kitchen: how browning makes flavour, how the nose and tongue read food, and how salt, sour and cold keep food from spoiling",
  "level": 5,
  "summary": {
-  "text": "A jar of mango pickle sits on a shelf through a whole hot year and stays good. A piece of chapati left in a closed box is furry with mould in a few days. What is the pickle doing that the chapati is not? In this lesson you test five ways of keeping food, and find out who spoils food and how salt, sour, dryness and cold stop them. You also learn how heat makes brown colour and new flavours, and why most of what you call taste is smell.",
+  "text": "A jar of mango pickle sits on a shelf through a whole hot year and stays good. A piece of chapati left in a closed box is furry with mould in a few days. What is the pickle doing that the chapati is not? In this lesson you test five ways of keeping food, and find out why food spoils and what can stop it. You also learn how heat makes brown colour and new flavours, and why most of what you call taste is smell.",
   "art": "A glass jar of mango pickle with oil standing above the pieces, beside five small clear bags each holding a piece of chapati, one of them spotted with mould."
  },
  "intro": {
-  "hook": "Pinch your nose shut and put a few grains of sugar on your tongue. You taste sweet. Now do the same with a pinch of jeera powder. You taste almost nothing. Let go of your nose, and the jeera is suddenly there. Where was the flavour hiding?",
-  "text": "The flavour was waiting for your nose. A kitchen is full of science like this, and cooks have used it for thousands of years without the words. Today you will start a test that runs for a week, to find out what keeps food from spoiling. While you wait, you will follow heat into a dosa, flavour into your nose, and salt into a pickle jar.",
+  "hook": "A jar of mango pickle stands on a kitchen shelf through a whole hot summer, and the pickle is still good to eat. A piece of chapati shut in a clean box has fuzzy green mould on it within a few days. Nobody put the mould there. So where did the mould come from? And why does the chapati spoil in days, when the pickle stays good for a year?",
+  "again": "Mould grows on a piece of chapati in a closed box within days, and a jar of mango pickle stays good for a year. Where did the mould come from? And why did the pickle not spoil?",
+  "answer": "Bacteria, yeasts and moulds are in the air and on every surface. They land on food and eat it, as all living beings eat. They need water to live. In a pickle, salt draws the water away, the sour mango or lime stops most harmful bacteria, and oil keeps out air. A plain damp chapati has water and nothing to stop the mould.",
+  "text": "A kitchen is full of science, and cooks have used it for thousands of years without the words. Today you will start a test that runs for a week, to find out what keeps food from spoiling. While you wait, you will follow heat into a dosa, flavour into your nose, and salt into a pickle jar.",
   "art": "A child pinching their nose with a tiny pinch of brown powder on the tongue, and a row of small spice bowls on the table."
  },
  "outcomes": [

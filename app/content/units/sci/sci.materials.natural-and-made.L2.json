@@ -3,12 +3,14 @@
  "title": "Natural and made materials: how sand becomes glass",
  "level": 2,
  "summary": {
-  "text": "A glass bangle is clear, but the sand it is made from is not. In this lesson you will sort things into natural and made materials, heat white sugar grains until they melt into a clear sheet like sand into glass, and bury materials in soil to see which break down.",
+  "text": "A glass bangle is clear, but the sand it is made from is not. In this lesson you will sort things into natural and made materials. You will heat white sugar grains to see what they turn into, and bury materials in soil to see which break down.",
   "art": "A heap of pale sand beside a clear glass bangle, a log beside a notebook, and a drop of black oil beside a plastic bucket, joined by arrows."
  },
  "intro": {
-  "hook": "Hold a glass tumbler up to the window. You can see right through it. Glass is made from sand. Now pour a little sand or salt into your hand. Can you see through the heap?",
-  "text": "You cannot see through a heap of sand. Yet a glass window, made from sand, is clear. How can that be? People change natural materials to make new ones. They melt sand to make glass. They mash wood to make paper. They make plastic from oil that comes from deep under the ground. Before you read on, guess. What do people do to sand to make it clear? You are going to find out, with sugar instead of sand.",
+  "hook": "Hold a glass tumbler up to the window. You can see right through it. Glass is made from sand. Now pour a little sand into your hand. You cannot see your hand through the heap. Why can you see through glass, when you cannot see through the sand that glass is made from?",
+  "again": "Glass is made from sand. Why can you see through glass, when you cannot see through a heap of sand?",
+  "answer": "A heap of sand is many grains, and light bounces off the edges of every grain. So you cannot see through the heap. To make glass, people melt sand in a very hot furnace. The grains join into one piece with no edges inside, so light goes straight through. The sugar did the same: white as grains, clear as one melted piece, and white again when crushed.",
+  "text": "People change natural materials to make new ones. They mash wood to make paper. They make plastic from oil that comes from deep under the ground. Before you read on, guess. What do people do to sand to make it clear? You are going to find out, with sugar instead of sand.",
   "art": "A child holding a clear glass tumbler up to a window in one hand, and a small heap of pale sand in the other palm."
  },
  "outcomes": [

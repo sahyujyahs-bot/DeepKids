@@ -7,7 +7,9 @@
   "art": "A clear glass marble clearly visible on a table beside a jar of honey in which an identical marble has almost vanished, leaving only a faint ring."
  },
  "intro": {
-  "hook": "Put a clear glass marble in a jar of honey, and it almost vanishes. Take it out and it is easy to see again. The marble did not change, and neither did the honey. So what were you looking at when you saw the marble in the air?",
+  "hook": "Put a clear glass marble in a jar of honey, and it almost vanishes. Take it out, and it is easy to see again. The marble did not change, and neither did the honey. Light goes straight through clear glass, so how can you see the marble in the air at all? And why can you hardly see it in honey?",
+  "again": "Light goes through a clear glass marble. So how can you see the marble in the air, and why does it almost vanish in honey?",
+  "answer": "We see a clear thing only at its edges, where light bends or bounces. Glass and air bend light by very different amounts, so the edge of the marble shows clearly in the air. Honey bends light by almost the same amount as glass does. So in honey the light hardly bends at the marble's edge, and there is almost nothing to see. The marble is still there, and fingers could find it.",
   "text": "A window is see-through, but we are very good at noticing when there is one, because we see the frame, the dust and the glints on the glass. In this lesson you find out why we can see clear things at all, and what happens to every bit of light that falls on something. You will make a clear thing vanish, turn clear crystals white, and make two see-through filters give darkness. You will also meet some waves that go straight through things that stop light completely.",
   "art": "A hand lifting a clear glass marble out of a jar of honey, with the marble becoming visible again in the air above the jar."
  },

@@ -7,8 +7,10 @@
   "art": "A shoebox with a lid full of small holes, a child pushing a thin stick through one hole, and beside the box a squared-paper map with numbers and coloured squares."
  },
  "intro": {
-  "hook": "Your phone shows a blue dot on a map, and the dot is almost exactly where you stand, even in the middle of a field with no signboards. Nobody has drawn a line on the ground to tell the phone. How does it know where you are?",
-  "text": "A phone finds your place by measuring distances. One distance is not enough, and two are not enough. In this lesson you find out how many distances you need, by hiding a coin and drawing circles. You map a landscape in a box that you cannot see, and learn why the holes you choose decide what the map can show. You use the scale bar on a map to work out how many steps a walk will take, find places with a grid, and learn how lines on a map show hills. You also map your own neighbourhood.",
+  "hook": "The deep sea is dark, and nobody can look down and see its floor. Yet there are maps that show mountains and valleys down there. How can anyone draw a map of a place that nobody can see? And what could a map like that miss?",
+  "again": "Nobody can see the floor of the deep sea, yet there are maps of its mountains and valleys. How can people map a place nobody can see, and what could such a map miss?",
+  "answer": "To map what cannot be seen, people measure at some places and reason about what lies between. A ship sends sound down and times the echo, which gives the depth along the line it sails. The mapmaker draws the shape that fits the numbers. A narrow ridge or a small hill can hide in the gaps between measurements. So mapmakers measure again, more closely, where the numbers change fast.",
+  "text": "Your phone shows a blue dot on a map, almost exactly where you stand. In this lesson you find out how a phone does that, by hiding a coin and drawing circles. You also map a landscape in a box that you cannot see. You use the scale bar on a map to work out how many steps a walk will take, find places with a grid, and learn how lines on a map show hills. You also map your own neighbourhood.",
   "art": "A child in a field holding up a phone with a blue dot on its map, and three faint dotted lines running up from the phone to three small satellites in the sky."
  },
  "outcomes": [

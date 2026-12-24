@@ -7,8 +7,10 @@
   "art": "A steel bowl of water with a piece of brinjal and a palak leaf floating on top, and a piece of potato and some chana lying on the bottom."
  },
  "intro": {
-  "hook": "Next time someone washes vegetables, watch the bowl. Some pieces float on top. Some pieces go to the bottom. Which ones float in your home?",
-  "text": "Every vegetable we eat is one part of a plant. A carrot is a root. Palak is a leaf. A brinjal is a fruit, and chana is a seed. These parts are not all made the same way inside. Some are packed tight with food. Some have tiny spaces full of air. Before you read on, make a guess. Will a piece of potato float or sink? You are going to find out.",
+  "hook": "Next time someone washes cut vegetables, watch the bowl. Some pieces float on top. Some pieces go to the bottom, even when the pieces are the same size. Why would one piece of a plant float and another piece sink? What is your guess?",
+  "again": "Why do some pieces of vegetable float in water and others sink, even when they are the same size?",
+  "answer": "What is inside the piece decides, and not the size. A part packed tight with stored food, like a potato, a carrot or dry chana, has little room for air and sinks. A part with many tiny air spaces, like a brinjal or a leaf, floats. A tiny crumb of potato still sinks, because the inside is the same. Each part is filled with what helps that part do its job for the plant.",
+  "text": "Every vegetable we eat is one part of a plant. A carrot is a root. Palak is a leaf. A brinjal is a fruit, and chana is a seed.  Before you read on, make a guess. Will a piece of potato float or sink? You are going to find out.",
   "art": "A child at a kitchen sink looking closely into a bowl of water where some vegetable pieces float and some lie at the bottom."
  },
  "outcomes": [

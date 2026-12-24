@@ -7,7 +7,9 @@
   "art": "A map of India with a rain-soaked coconut coast at Kochi and a dry, snowy mountain valley at Leh, joined by a dotted line, with one Sun above both."
  },
  "intro": {
-  "hook": "You can step outside and feel today's weather. Can you step outside and feel the climate?",
+  "hook": "Kochi and Leh are both in India, and one Sun shines on both. Kochi has months of heavy rain, and the air is hot nearly all year. Leh has hardly any rain, and the winter nights there are far below freezing. It is like this every year. Why do two places under one Sun get such different weather, year after year? And could the usual weather of a place ever change?",
+  "again": "Kochi is hot and wet every year, and Leh is dry and freezing in winter, under the same Sun. Why? And could the usual weather of a place ever change?",
+  "answer": "The Sun is the same, but places get its light, winds and rain differently. Light strikes straight on near the Equator and spreads thinner towards the poles. The sea keeps coasts even, high places are colder, and mountains take the rain out of wet winds. This pattern over 30 years or more is the climate, and one odd year does not change it. It can shift slowly, because gases that hold heat have risen and the Earth is about 1 degree hotter.",
   "text": "Weather is what the air is doing now: hot, wet, windy or still. Climate is harder to catch. It is the pattern that weather makes over thirty years or more. Nobody can meet a climate on one day, yet a climate decides which trees grow in a place, what people build and when farmers sow. Today you will shine a torch on a tilted page to find out one reason why climates differ. Then you will follow the question out to the whole Earth.",
   "art": "A child at a window holding a hand out into rain, with thirty small calendar pages stacked on the sill beside them."
  },

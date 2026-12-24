@@ -7,8 +7,10 @@
   "art": "A one-litre bottle of water on a kitchen counter, with five teaspoons of water in a small steel katori beside the bottle and one single drop on a dark plate."
  },
  "intro": {
-  "hook": "From space the Earth looks blue, because water covers most of the surface. So why does a sailor in a lifeboat, with water all around, have nothing to drink?",
-  "text": "The water around the sailor is sea water, and sea water is salty. A person who drinks sea water ends up with less water in the body than before. In this lesson you measure how much of Earth's water is fresh. You freeze salty water to see where the salt goes. You put sticks of potato in salty water to see what salt does to living cells. You melt ice that is already floating in water. You also melt ice that rests above the water, the way ice on land does. Then you see which one raises the level. Then you take water from a jar of fresh and salty layers, as the people of an island do.",
+  "hook": "From space the Earth looks blue, because water covers most of the surface. Now think of a sailor in a lifeboat, far out at sea. There is water on every side, and still the sailor has nothing to drink. Why can the sailor not drink the sea? What would sea water do inside the sailor's body?",
+  "again": "A sailor in a lifeboat has the sea all around. Why can the sailor not drink it, and what would sea water do inside the body?",
+  "answer": "Sea water holds about 35 grams of salt in a litre, and the liquid in our cells holds about 9. Water moves through a cell's skin towards the saltier side, so sea water in the blood draws water out of the cells. The kidneys must remove the extra salt, and that uses more water than the person drank. So the sailor ends up thirstier. Only about 25 of every 1,000 parts of Earth's water are fresh.",
+  "text": "In this lesson you measure how much of Earth's water is fresh. You freeze salty water to see where the salt goes. You put sticks of potato in salty water to see what salt does to living cells. You melt ice that is already floating in water. You also melt ice that rests above the water, the way ice on land does. Then you see which one raises the level. Then you take water from a jar of fresh and salty layers, as the people of an island do.",
   "art": "A small lifeboat with one sailor on a wide blue sea under a hot sun, holding an empty steel tumbler."
  },
  "outcomes": [

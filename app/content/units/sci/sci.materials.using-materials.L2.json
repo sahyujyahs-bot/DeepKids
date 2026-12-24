@@ -7,8 +7,10 @@
   "art": "A child lifting one end of a chopping board covered with rubber bands, with a steel katori sitting still on it, and a ruler standing upright at the lifted end."
  },
  "intro": {
-  "hook": "Put a steel tumbler on a steel plate. Tilt the plate more and more. Now put a rubber band round the tumbler's bottom and try again. What changes?",
-  "text": "Without the rubber band, the tumbler slides. With the rubber band, it stays on until the plate is much steeper. The tumbler is the same. Only the material it stands on is different. Every job needs a material with the right properties. A tray of tumblers needs grip. A slide in the park needs the opposite. Before you read on, guess. Which material in your home grips best?",
+  "hook": "Put a steel tumbler on a steel plate and tilt the plate. The tumbler soon slides off. Now put a rubber band round the bottom of the tumbler and tilt the plate again. This time the tumbler stays on much longer. Why does the rubber hold on when the steel slips? And what would happen if a slide in the park were covered with rubber?",
+  "again": "Why does a tumbler with rubber under it stay on a tilted plate, when a bare steel tumbler slides off? And what would happen if a park slide were covered with rubber?",
+  "answer": "Friction is the grip between two things that touch. Every surface has tiny bumps, too small to see. Soft rubber squashes into the bumps and touches in many more places, so it grips more. Hard steel or plastic touches in fewer places, so things slide off sooner. A tray needs grip but a slide needs slip, so rubber is right for a tray, and on a rubber slide you would get stuck.",
+  "text": "The tumbler is the same both times. Only the material it stands on is different. Before you read on, guess. Which material in your home grips best?",
   "art": "A child's hand tilting a steel plate, with one steel tumbler sliding off and another, with a rubber band round its base, staying put."
  },
  "outcomes": [

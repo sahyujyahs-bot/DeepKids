@@ -3,12 +3,14 @@
  "title": "Pollution: what makes air, water and land dirty, and where it comes from",
  "level": 3,
  "summary": {
-  "text": "What is in the air at your window that you cannot see? In this lesson you will wipe a window grill with a white cloth, catch dust on a sticky card and count the specks, and see where dust sits on a leaf.",
+  "text": "A window grill turns black though nobody rubs dirt on it. How? In this lesson you will wipe a window grill with a white cloth, catch dust on a sticky card and count the specks, and see where dust sits on a leaf.",
   "art": "A white card with a pencil square on a window sill in a city flat, grey with tiny dark specks. Behind it, a busy road with autos and a bus, a building site with dust, and a distant haze over the buildings."
  },
  "intro": {
-  "hook": "Wet a white cloth and wipe the window grill on the side that faces the road. Then wipe a shelf inside a closed cupboard. Look at the two cloths. Where did the black on the first cloth come from?",
-  "text": "Nobody poured dirt on the window grill. It came out of the air, a tiny speck at a time, over days. In this lesson you find out what those specks are, where they come from, and where else they land, including inside your own nose.",
+  "hook": "Wet a white cloth and wipe the window grill on the side that faces the road. Then wipe a shelf inside a closed cupboard with a second cloth. Look at the two cloths. Nobody rubbed dirt onto the grill, and the air at the window looks clear. So where did the black on the first cloth come from, and how did it get onto the grill? Why is the cupboard shelf so much cleaner?",
+  "again": "Nobody rubbed dirt onto the window grill, and the air looks clear. So where did the black on the cloth come from, and how did it get there? Why is a shelf in a closed cupboard so much cleaner?",
+  "answer": "The black came out of the air. Vehicles, burning rubbish and dusty roads put smoke and dust into the air. The specks are too small to notice one by one, so air that looks clear still carries them. They fall on things or are blown against them, and pile up over days. The closed cupboard stayed cleaner because very little of that air could reach the shelf.",
+  "text": "In this lesson you leave sticky cards at your window and in a closed dabba for three days, and count what lands on them. You find out what it is, where it comes from, and where else it lands, including inside your own nose.",
   "art": "A child's hand holding two white cloths side by side: one with a dark grey streak from a window grill, one almost clean from a cupboard shelf."
  },
  "outcomes": [

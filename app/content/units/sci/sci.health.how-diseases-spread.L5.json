@@ -7,8 +7,10 @@
   "art": "A branching chain of small figures, one becoming two becoming four, with some branches ending at a figure holding a notebook and a figure holding a vaccine box."
  },
  "intro": {
-  "hook": "Fold a sheet of paper in half. It is now two layers thick. Fold it again and it is four. How many folds before it is more than a thousand layers? Make a guess before you count.",
-  "text": "It takes only ten folds: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024. A disease that passes from each person to two others grows in the same way. Yet real outbreaks slow down and end. Today you will find out why, with a bowl of paper slips. Then you will see where new diseases come from, and how whole communities have stopped them. No person, family or place is to blame for an illness, and this lesson shows why.",
+  "hook": "A new illness starts with one person in a big city. She passes it to two people, and each of them passes it to two more. If this went on, the number of ill people would double again and again, and soon the whole city would be ill. But that does not happen. The illness slows down and stops, and many people never catch it. Why does it stop before it reaches everyone?",
+  "again": "An illness that passes from each person to two others should soon reach everyone. Why does it slow down and stop while many people have never caught it?",
+  "answer": "Early on, almost everyone a sick person meets can still catch the disease. Later, many of the people they meet have already had it. For many diseases they are then immune, so each sick person infects fewer new people. When each sick person infects fewer than one other on average, the outbreak dies out. Protecting people with a vaccine does the same, and it also shields people who are not immune.",
+  "text": "Fold a sheet of paper in half, and it is two layers thick. Fold it again, and it is four. After only ten folds it is 1,024 layers thick. A disease that doubles grows in the same way. Today you will run an outbreak yourself, with a bowl of paper slips. Then you will see where new diseases come from, and how whole communities have stopped them. No person, family or place is to blame for an illness, and this lesson shows why.",
   "art": "A child folding a sheet of paper, with the numbers 2, 4, 8, 16 written on the folds, and beside it a bowl of paper slips."
  },
  "outcomes": [

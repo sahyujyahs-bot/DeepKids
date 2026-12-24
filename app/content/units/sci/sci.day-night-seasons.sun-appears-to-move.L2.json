@@ -7,8 +7,10 @@
   "art": "A girl of 7 kneeling on a tiled floor beside a bright patch of sunlight from a balcony door, putting a coin at its corner, with a ginger cat asleep in the patch."
  },
  "intro": {
-  "hook": "In the morning, your shadow on the road is longer than you are. At lunchtime it hides near your feet. Why does it change?",
-  "text": "Your body stayed the same size all day. Your shadow did not. A shadow is the dark patch where your body blocks the sunlight. So if the shadow changed, something about the sunlight changed. In this lesson we watch the sunlight and the shadows from morning to evening. We find out how the Sun seems to move across the sky, and why.",
+  "hook": "In the morning, your shadow on the road is longer than you are. At lunchtime it hides near your feet. By evening it is long again, and it points the other way. You stayed the same size all day. So why does your shadow keep changing?",
+  "again": "Your shadow is long in the morning, short at lunchtime, and long again in the evening, pointing the other way. Why does it change?",
+  "answer": "A shadow falls on the side away from the Sun. In the morning the Sun is low in the east, so the light comes in sideways and the shadow is long and points west. Around noon the Sun is high, so the shadow is short. In the evening the Sun is low in the west, so the shadow is long and points east. The Sun only seems to move across the sky, because the Earth turns once every day.",
+  "text": "In this lesson we watch the sunlight and the shadows from morning to evening. We mark a patch of sunlight on the floor every 5 minutes. We measure our own shadows in footsteps.",
   "art": "Two pictures side by side: a girl walking to school in the early morning with a very long shadow, and the same girl at lunchtime with a tiny shadow round her feet."
  },
  "outcomes": [

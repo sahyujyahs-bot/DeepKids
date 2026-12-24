@@ -7,8 +7,10 @@
   "art": "A child with one hand hidden under a table and the other hand marking a dot on the table top, with a ruler nearby."
  },
  "intro": {
-  "hook": "Swallow the spit in your mouth. Easy. Now imagine spitting into a clean tumbler and drinking it. Why does that feel so different, when it is the same spit?",
-  "text": "A few seconds ago that spit was you. In the tumbler, most people feel that it has become something else. Nothing in the spit changed. What changed was which side of a line it was on. Every living being draws a line like this between 'me' and 'not me'. A bacterium does this, a banyan does this, and your blood does this millions of times a day. Today you will test your own line and then see where the line came from.",
+  "hook": "Swallow the spit in your mouth. Easy. Now imagine spitting into a clean tumbler and drinking it. Most people pull a face. A moment ago that spit was part of you, and now it feels like something else. So how does a living being, even one too small to see, tell 'me' from 'not me'? And why can no living being simply shut everything else out?",
+  "again": "How does a living being, even one too small to see, tell 'me' from 'not me'? And why can no living being simply shut everything else out?",
+  "answer": "Every cell has a thin skin, the membrane, that keeps the inside different from the outside. Food must come in and waste must go out, so a sealed cell would die. Many bacteria tag their own DNA and cut any DNA without the tag. Your cells show markers, and your defence cells are tested so that they accept those markers. So 'me' is kept up by work that never stops, and scientists still argue about what the defence cells really check.",
+  "text": "Nothing in the spit changed. What changed was which side of a line it was on. Every living being draws a line like this between 'me' and 'not me'. A bacterium does this, a banyan does this, and your blood does this millions of times a day. Today you will test your own line and then see where the line came from.",
   "art": "A plastic tumbler on a table with a child looking at it doubtfully."
  },
  "outcomes": [

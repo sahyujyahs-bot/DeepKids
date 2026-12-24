@@ -3,12 +3,12 @@
  "title": "Orbits: why the Moon falls and never lands, and why astronauts float",
  "level": 4,
  "summary": {
-  "text": "The Earth's gravity pulls on the Moon every second, so why has the Moon not fallen on us? And why do astronauts float, when gravity at their height is almost as strong as on the ground? In this lesson you knock one coin sideways while another drops, and listen for when each one lands. That one test leads to Newton's mountain, to the Moon's fall of 1.4 millimetres each second, and to astronauts who are falling all day. Then you meet what is still argued: where the Moon came from, and whether anyone can work out the far future of the planets.",
+  "text": "The Earth's gravity pulls on the Moon every second, so why has the Moon not fallen on us? And why do astronauts float, when gravity at their height is almost as strong as on the ground? In this lesson you knock one coin sideways while another drops, and listen for when each one lands. That one test leads to Newton's mountain, to the Moon, and to the astronauts in the space station. Then you meet what is still argued: where the Moon came from, and whether anyone can work out the far future of the planets.",
   "art": "Two coins leaving a table edge at the same moment, one dropping straight down and one flying out in a curve, with a child kneeling to listen."
  },
  "intro": {
-  "hook": "Jump straight up. While both your feet are off the floor, what is holding you up?",
-  "text": "Nothing is. For that half second you are falling, and you feel light. An astronaut in the space station is in the same state, and stays in it for months. The Moon has been in it since long before life began on Earth. Today you will find out what turns a short fall into one that never ends. The answer is sideways speed.",
+  "hook": "Let go of a lime, and the Earth pulls it straight down to the floor. The Earth pulls on the Moon too, every second of every day. Nothing holds the Moon up. No string, no pillar, no engine. So why has the Moon never fallen down on us?", "again": "The Earth pulls on the Moon every second, and nothing holds the Moon up. Why has the Moon never fallen down on us?", "answer": "The Moon is falling all the time. A thing moving sideways falls just as fast as a thing dropped, as the two coins showed. The Moon moves sideways at about 1 kilometre each second. The Earth's pull bends that straight path by about 1.4 millimetres each second. Second after second this bends the path into a loop round the Earth, so the Moon keeps falling and keeps missing. Without the pull, the Moon would go straight on and leave us.",
+  "text": "Jump straight up. While both your feet are off the floor, nothing is holding you up. For that half second you are falling, and you feel light. Then the floor stops you. Keep that half second in mind while you think about the Moon. Today you start with two coins at the edge of a table, and you listen for when each one lands.",
   "art": "A child in mid-jump with both feet off the floor, and far above, drawn small, an astronaut floating in the same pose."
  },
  "outcomes": [

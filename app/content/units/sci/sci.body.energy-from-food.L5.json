@@ -3,11 +3,13 @@
  "title": "Metabolism: how your cells break food down, build you up and keep you warm",
  "level": 5,
  "summary": {
-  "text": "A tumbler of warm water left on the table is cool within the hour. Your body has stayed warm for years, day and night, with no stove inside it. Where does the warmth come from? In this lesson you feed living yeast four different foods and measure the gas they make. You find out what a cell does with food: it breaks some of it down for energy, and uses that energy to build and repair the body. Heat escapes at every step, and that is why you are warm, and a little warmer after a meal.",
+  "text": "A tumbler of warm water left on the table is cool within the hour. Your body has stayed warm for years, day and night, with no stove inside it. Where does the warmth come from? In this lesson you feed living yeast four different foods and measure the gas they make. You find out what a cell does with food, and why a meal makes you feel a little warmer.",
   "art": "A steel tumbler of water cooling on a table beside a child holding a palm to their own warm cheek, with four small bottles topped by balloons of different sizes in the background."
  },
  "intro": {
-  "hook": "Put your palm on your cheek. It is warm. It was warm while you slept last night, and it will be warm tomorrow. A tumbler of warm water goes cool in an hour. So why do you never go cool?",
+  "hook": "Put your palm on your cheek. It is warm. It was warm while you slept last night, and it will be warm tomorrow. A tumbler of warm water goes cool in an hour, and nobody is heating you. So why do you never go cool? Where does your warmth keep coming from?",
+  "again": "A tumbler of warm water goes cool in an hour. Why do you never go cool? Where does your warmth keep coming from?",
+  "answer": "You lose heat to the room all the time, as the water does, so your body must keep making new heat. Your cells break food molecules down in small steps. They catch part of the energy in ATP, and the rest becomes heat at once. When the ATP is spent on the body's work, most of that energy ends as heat too. Most of this heat is not made on purpose, because it comes with being alive.",
   "text": "Say what you think, and why. Then try the first activity, Warmer Than the Room. You will set a tumbler of warm water beside you and see which of you stays warm. After that you will feed yeast, who are tiny living beings, and see what they do with food. By the end you will know where your warmth comes from. You will also know why a meal makes you feel warmer.",
   "art": "A child sitting at a table with one palm on a cheek, looking at a steel tumbler of water with a little steam above it, and a question mark between the two."
  },

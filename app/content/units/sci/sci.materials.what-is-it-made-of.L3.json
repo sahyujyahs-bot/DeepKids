@@ -7,8 +7,10 @@
   "art": "A child holding a steel tumbler, with thin dotted lines running from it back to a hill with a mine, a cotton plant, a sheep, the sea with salt pans, and up into the night sky to a bright star."
  },
  "intro": {
-  "hook": "Pick up anything near you: a pencil, a spoon, a button. What was it before it was this? And what was it before that? How far back can you go?",
-  "text": "The wood of your pencil was once a tree. Its grey middle is graphite, a mineral dug out of the ground, mixed with clay. The tree drank rain that fell from clouds, and most of that rain came from the sea. Trace any object back far enough, and you always end up at the Earth. In this lesson you become a material detective. You trace things back to where they came from. You find out which things nature made and which things people made. Then you make a few materials yourself, from natural ones.",
+  "hook": "A wooden spoon was once part of a tree. That is easy to see. But what about a plastic comb, a glass tumbler or a steel spoon? Where does the stuff in them come from? And when people make a material like plastic or glass, what are they really doing?",
+  "again": "Where does the stuff in a plastic comb, a glass tumbler or a steel spoon come from? And when people make a material, what are they really doing?",
+  "answer": "Every material comes from something in nature: a plant, an animal, the ground, the sea or the air. Most plastic is made from oil and gas, glass from sand, and metal from ores dug out of the ground. People change these raw materials by cutting, melting, baking, mixing and heating. They never make a material from nothing. Making a thing makes no new atoms, only new patterns of the same atoms.",
+  "text": "The wood of your pencil was once a tree. Its grey middle is graphite, a mineral dug out of the ground, mixed with clay. The tree drank rain that fell from clouds, and most of that rain came from the sea.  In this lesson you become a material detective. You trace things back to where they came from. You find out which things nature made and which things people made. Then you make a few materials yourself, from natural ones.",
   "art": "A pencil in the middle of a page, with a chain of small pictures leading back from it: a pencil factory, a log, a tree in rain, a cloud over the sea, and a second chain from the grey tip back to a dark graphite rock in the ground."
  },
  "outcomes": [

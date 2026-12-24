@@ -7,8 +7,10 @@
   "art": "A child on a sunny balcony holding a steel plate with a sheet of black paper, while her mother holds a magnifying glass above it and a thin thread of smoke rises from a tiny bright dot. In the sky above, the Sun is drawn as a glowing ball, with a small Earth beside it for size."
  },
  "intro": {
-  "hook": "Stand in a patch of sunlight from a window for one minute. Then step into the shade next to it. Which feels warmer? That sunlight has just crossed 150 million kilometres of nearly empty space, where there is almost nothing to warm. So where does the warmth on your skin come from?",
-  "text": "The warmth is made right on your skin. Sunlight is a kind of energy, and when your skin absorbs it, the light turns into heat. In this lesson you gather sunlight with a magnifying glass and see how hot it can make paper. You also find out what the Sun is, how it makes its light without any fire, and why the lens in your own eye means you must never look straight at it.",
+  "hook": "Hold your hand in the sunshine. The light feels gentle and warm. A sheet of black paper can lie in that sunshine all day, and it only gets warm. Now a grown-up holds a magnifying glass above the paper, and in a few seconds the paper smokes. The glass is only clear glass, with no fire in it. So why does the same sunlight make the paper smoke?",
+  "again": "Sunlight only warms a sheet of black paper. Under a magnifying glass, the same sunlight makes the paper smoke. Why?",
+  "answer": "Sunlight is energy, and it turns into heat where something absorbs it. The magnifying glass makes no new light. It bends the sunlight falling on its whole face, and packs that light into one tiny dot. The dot gets hundreds of times more light than plain sunshine, so the paper there gets hot enough to smoke. Black paper absorbs most of the light that lands on it, so it heats up fastest.",
+  "text": "In this lesson a grown-up holds a magnifying glass in the sunshine, and you see how hot it can make paper. You also find out what the Sun is, how it makes its light without any fire, and why the lens in your own eye means you must never look straight at it.",
   "art": "A girl standing half in a bright patch of sunlight on a tiled floor by a window and half in the shade, holding out both hands, one lit and one in shadow."
  },
  "outcomes": [

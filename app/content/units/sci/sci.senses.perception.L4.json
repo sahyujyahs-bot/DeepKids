@@ -7,8 +7,10 @@
   "art": "A girl at a table looking at a cube drawn in lines on paper, with two faint thought bubbles beside her head showing the cube pointing one way and then the other."
  },
  "intro": {
-  "hook": "Read this and count the letter F. FINISHED FILES ARE THE RESULT OF YEARS OF SCIENTIFIC STUDY COMBINED WITH THE EXPERIENCE OF YEARS. Many people find three. There are six. Where did the others go?",
-  "text": "Your eyes took in every letter. But your brain was busy reading for meaning, and it slid over the little word 'of' as if it were not there. The word 'of' appears three times, so three F's went uncounted. You did not choose to miss them. In this lesson you meet other cases where the brain makes one reading and drops the rest. A cube drawing flips by itself. A big change in a tray goes unseen. You see faces in plug sockets and clouds. A paper beetle vanishes against a cloth. You test each one on yourself and on your family. Then you ask what it means that each of us gets only one reading of the world.",
+  "hook": "Read this once, at your normal speed, and count the letter F. FINISHED FILES ARE THE RESULT OF YEARS OF SCIENTIFIC STUDY COMBINED WITH THE EXPERIENCE OF YEARS. How many did you find? Many people find three. There are six, and every one is in plain sight. Why would a person look straight at a letter and not see it?",
+  "again": "Many people count three F's in a sentence that has six, all in plain sight. Why would a person look straight at a letter and not see it?",
+  "answer": "When you read, your eyes jump from word to word. They often skip short, common words like 'of', because the brain can guess them. So the three F's in 'of' are missed. The brain uses what it expects to pick the likeliest reading, and shows you only that. You see in detail only what you attend to, so a thing in plain view can go unseen.",
+  "text": "In this lesson you meet other cases like this one. A cube drawing flips by itself. A big change in a tray goes unseen. You see faces in plug sockets and clouds. A paper beetle vanishes against a cloth. You test each one on yourself and on your family. Then you ask what it means that each of us gets only one reading of the world.",
   "art": "A sentence in big capital letters on a card, with six of the letter F circled in red, and a girl looking surprised beside it."
  },
  "outcomes": [

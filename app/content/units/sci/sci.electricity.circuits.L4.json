@@ -3,12 +3,14 @@
  "title": "Making circuits: how adding cells and bulbs makes a bulb brighter or dimmer",
  "level": 4,
  "summary": {
-  "text": "Put two fresh cells in a torch with one of them the wrong way round, and the torch stays dark. Both cells are full, so where has their push gone? You build circuits with one, two and three cells and with one or two bulbs, and find the rule for how bright a bulb is. You learn what volts, amps and ohms measure, why a bulb can burn out, and why a brighter circuit runs its cells down sooner. Then you follow the same rule to LED lamps, solar panels, electric cars and an electric eel, and to what nobody yet knows about electric charge.",
+  "text": "Put two fresh cells in a torch with one of them the wrong way round. Both cells are full, so what will the light do, and why? You build circuits with one, two and three cells and with one or two bulbs, and find the rule for how bright a bulb is. You learn what volts, amps and ohms measure, why a bulb can burn out, and why a brighter circuit runs its cells down sooner. Then you follow the same rule to LED lamps, solar panels, electric cars and an electric eel, and to what nobody yet knows about electric charge.",
   "art": "A torch with two cells, one turned the wrong way, beside a bright bulb and a dark bulb."
  },
  "intro": {
-  "hook": "A torch that takes two cells has a small picture inside showing which way each cell must face. Why should it matter? A cell is full of electricity whichever way you hold it. What do you think happens if one goes in backwards?",
-  "text": "Most people guess that a backwards cell gives a weaker light. In fact the torch gives no light at all, though neither cell has lost anything. So the brightness of a bulb cannot depend only on how much electricity is in the cells. It depends on how the parts are put together. Today you will change the number of cells and the number of bulbs, one at a time, and work out the rule.",
+  "hook": "A torch that takes two cells has a small picture inside, showing which way each cell must face. A cell is full of electricity whichever way you hold it. So why should it matter which way a cell faces? What do you think would happen to the light if one cell went in backwards, and why?",
+  "again": "Why does it matter which way each cell faces in a torch? What happens to the light if one cell goes in backwards, and why?",
+  "answer": "A cell pushes electric charge round the loop in one direction. Cells in a row facing the same way add their pushes, so the bulb is brighter. A cell put in backwards pushes against the others and cancels one of them. Two cells facing each other cancel fully, so the bulb is dark, though neither cell is empty. A bulb answers to the push left over, and bulbs in a row share it.",
+  "text": " Today you will change the number of cells and the number of bulbs, one at a time, and work out the rule.",
   "art": "A child holding a torch open, looking at the two cells and the small picture in the compartment."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A table with two pencil cells set aside, and a small can-shaped capacitor joined by wires to a glowing red LED, with a child's hands just lifting away."
  },
  "intro": {
-  "hook": "Fill a bucket from a thin, slow tap. It takes a minute. Now tip the whole bucket out at once. Which gave the bigger splash: the tap or the bucket?",
-  "text": "The tap gave all the water, and the bucket gave the splash. The bucket added no water. It only saved up what came slowly and let it go together. Some electrical parts do this with energy. A cell is like the slow tap. It can give a steady trickle for hours. A capacitor is a little like the bucket. Today you will fill one and empty it, and then ask a harder question: what exactly went into it? The answer is not what the bucket picture suggests.",
+  "hook": "A camera flash runs on small cells, the same kind as in a torch. For a few seconds a small part inside the camera fills up from the cells. Then it lets everything go in one blink of light. People say this part fills like a bucket under a slow tap. But a bucket fills from one tap. This part has two wires, and if only one is joined to the cells, it takes in nothing at all. Why does it need both wires? What is really going into it?",
+  "again": "The part that saves up energy for a camera flash fills from the cells only when both its wires are joined. Why does it need both, and what is really going into it?",
+  "answer": "The part is a capacitor, which is two conductors with an insulator between them. The cells push electrons onto one plate while the same number leave the other, so both wires are needed. Nothing extra goes in, and the total charge stays the same. What is stored is the separation, because the opposite charges pull on each other across the gap, like a drawn bow. Nothing has to react, so the energy can come out in a thousandth of a second.",
+  "text": "Today you will meet a small electrical part called a capacitor. You will fill one from two pencil cells and empty it through a tiny light. Then you will ask a harder question: what exactly went into it?",
   "art": "A thin stream from a tap filling a steel bucket, and beside it the same bucket being tipped out in one big splash."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Measuring forces with care: arrows, sagging lines and how sure a number can be",
  "level": 4,
  "summary": {
-  "text": "A line holding a weight must pull harder as it gets flatter. How much harder? In this lesson you will test a sagging line, draw force arrows around your house, read one pull ten times to see how the numbers spread, and play a game about which way a net force goes.",
+  "text": "A washing line with a wet shirt on it always sags a little, however hard anyone pulls it. Why? In this lesson you will test a sagging line, draw force arrows around your house, read one pull ten times to see how the numbers spread, and play a game about which way a net force goes.",
   "art": "A 500 millilitre water bottle hanging from the middle of a thin line stretched between two chairs, a rubber-band gauge at one end, and small arrows along the line showing the pull."
  },
  "intro": {
   "hook": "Hang a heavy wet shirt in the middle of a washing line. Now try to pull the line so tight that the shirt does not dip at all. You can pull as hard as you like, and the line still sags. Why can you never get it perfectly straight?",
-  "text": "This looks like a small puzzle, but it hides a big idea. A force has a direction as well as a size. The same weight can need a small pull or a huge pull, depending on the angle of the line that holds it. In this lesson, you will draw forces as arrows and measure the sagging line with a gauge that you test yourself. Then you will ask a harder question. How much can we trust any number that a tool gives us?",
+  "again": "A washing line with a wet shirt in the middle still sags, however hard you pull it tight. Why can you never get it perfectly straight?",
+  "answer": "A force has a direction as well as a size. Each side of the line pulls up and sideways on the shirt, and only the upward parts hold the shirt up. Those upward parts must add up to the shirt's weight. The flatter the line, the more each side points sideways, so each side has to pull much harder. A perfectly straight line would need an endless pull.",
+  "text": "This looks like a small puzzle, but it hides a big idea. In this lesson, you will draw forces as arrows and measure the sagging line with a gauge that you test yourself. Then you will ask a harder question. How much can we trust any number that a tool gives us?",
   "art": "A wet saree hanging in the middle of a washing line on a balcony, the line dipping in a gentle curve, and a child pulling one end with both hands."
  },
  "outcomes": [

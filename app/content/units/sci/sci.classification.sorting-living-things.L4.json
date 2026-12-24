@@ -7,8 +7,10 @@
   "art": "A bat, a crow and a cat sitting in a row on a roof ledge at dusk, with a thin string joining the bat to the cat."
  },
  "intro": {
-  "hook": "Take a bat, a crow and a cat. Which two belong together? Most people say the bat and the crow, because both fly. Look closer. The bat has fur, and her baby drinks her milk, just like a kitten. The crow has feathers and lays eggs.",
-  "text": "Sorting by flying works if you only want to know who is in the evening sky. But the bat's fur and milk are clues to something else, which is her family. In this lesson you test sorting rules on the animals that are hardest to sort, and you find rules that never break.",
+  "hook": "A dolphin lives in the sea all her life. She has fins and a smooth, pointed body, much like a shark's. Almost anyone would put her with the fish. Yet scientists keep her out of the fish, and put her in one group with the cat and the bat. Why do they not go by where she lives and what shape she is? What do they go by?",
+  "again": "A dolphin lives in the sea and is shaped like a shark. Why do scientists put her with the cat and the bat, and not with the fish?",
+  "answer": "Where an animal lives and what shape she has both break as rules. Animals who are not close relatives end up with a similar shape when they solve the same problem, such as swimming fast. So scientists use clues that come from ancestors, such as milk, hair and the bones inside. A dolphin breathes air with lungs and feeds her baby milk, as a cat and a bat do. Her flipper has the same bone plan as a bat's wing.",
+  "text": " In this lesson you test sorting rules on the animals that are hardest to sort, and you find rules that never break.",
   "art": "A child on a balcony at dusk pointing at a bat flying past a crow, with a cat watching from the window."
  },
  "outcomes": [

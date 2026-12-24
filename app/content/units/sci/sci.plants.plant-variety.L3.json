@@ -7,7 +7,9 @@
   "art": "A street corner in an Indian town: a big neem tree, a hibiscus bush, a pot of mint, a money plant climbing a pole and a pumpkin vine spreading over a wall, each with a small label."
  },
  "intro": {
-  "hook": "Look out of every window in your home for one minute. Count every plant you can see. Now look again. Which one could you climb? Which one could you squash between two fingers? Is any plant holding on to something?",
+  "hook": "A neem tree has a trunk too thick to put your arms round. A money plant has a stem thinner than your finger, and holds on to the window grill. A pumpkin plant lies flat along the ground. All three are plants. So why do they grow in such different ways? What is each one trying to reach?",
+  "again": "A tree grows a thick trunk, a money plant holds on to a grill, and a pumpkin plant lies along the ground. Why do plants grow in such different ways?",
+  "answer": "Each kind of plant has a way of getting their leaves into the sunlight. A tree builds a thick trunk of strong wood and holds their leaves high above other plants. A climber's stem is too thin to stand alone, so the climber holds on to something and grows up it. A thin stem needs much less food to build than a trunk. A creeper spreads their leaves flat over the ground.",
   "text": "For hundreds of years, ships sailed to Kerala to buy black pepper. Many people in Europe ate pepper every day but had never seen the plant growing. A pepper plant has no trunk of their own. They grow on a thin stem that holds on to a tree trunk or a post and climbs up it. So how can a plant grow tall without a trunk? In this lesson you test stems to find out which can stand up alone. Then you learn to tell a tree from a shrub, a herb, a climber and a creeper by looking at their stem.",
   "art": "A thin pepper vine with strings of green berries climbing up a jackfruit tree trunk, holding on with tiny roots."
  },

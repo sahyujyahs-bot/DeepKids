@@ -3,12 +3,14 @@
  "title": "Playing fair: games and rules",
  "level": 1,
  "summary": {
-  "text": "Ten tamarind seeds lie on the floor. Are they a game yet? In this lesson you find out that a game begins only when the players agree on a rule and keep it. You meet indoor and outdoor games from all over India, and you learn how to take turns, play safely, and win and lose kindly. You also find out that dogs, rats and bees play too, and that scientists still argue about what 'fair' and 'play' really mean.",
+  "text": "Ten tamarind seeds lie on the floor. Are they a game yet? In this lesson you find out what turns a heap of seeds into a game. You meet indoor and outdoor games from all over India, and you learn how to take turns, play safely, and win and lose kindly. You also find out that dogs, rats and bees play too, and that scientists still argue about what 'fair' and 'play' really mean.",
   "art": "Ten brown tamarind seeds in a heap on a red oxide floor, with a child on one side and a grown-up on the other, both looking at the seeds."
  },
  "intro": {
-  "hook": "Put ten tamarind seeds, or ten beans, in a heap on the floor. Look at them. Is this a game? If not, what is missing?",
-  "text": "Right now the seeds are only seeds. Now say these words to the person beside you: 'We take turns. On your turn you take one seed or two seeds. Whoever takes the last seed wins.' Play it once. You did not add anything to the floor, but now there is a game. Today you will find out what you added. You will also ask what happens to a game when one player stops keeping the rule.",
+  "hook": "Kavya is playing snakes and ladders with her brother. She throws a two, and that would land her on a snake. He is looking away, so she moves three squares. Later she reaches the top first. Nobody saw. Did Kavya really win the game? Why do you think so?",
+  "again": "A player secretly breaks a rule when nobody is looking, and finishes first. Did that player really win the game? Why?",
+  "answer": "A game is play with rules that all the players agree to keep. The board does not make the game, because the game comes from what the players keep together. A player who breaks a rule in secret is no longer playing the game the others are playing. Finishing first counts only because the other player kept the rule, so a cheat uses the other player's honesty. When players find out, they stop trusting the cheat and often stop playing.",
+  "text": "Put ten tamarind seeds, or ten beans, in a heap on the floor. Right now they are only seeds. Now say these words to the person beside you: 'We take turns. On your turn you take one seed or two seeds. Whoever takes the last seed wins.' Play it once. You did not add anything to the floor, but now there is a game. Today you will find out what you added. You will also ask what happens to a game when one player stops keeping the rule.",
   "art": "Ten brown tamarind seeds in a small heap on a red oxide floor, with a child's open hand on one side and a grown-up's open hand on the other, both waiting."
  },
  "outcomes": [

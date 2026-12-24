@@ -3,12 +3,14 @@
  "title": "Reactions that give heat and take heat: how a hand-warmer gets hot and an instant ice pack gets cold",
  "level": 4,
  "summary": {
-  "text": "Some chemical reactions give out heat and some take heat in. A hand-warmer gets hot because iron rusts fast: 4 Fe + 3 O2 → 2 Fe2O3 + heat. An instant ice pack gets cold because its grains dissolve and take heat from the water: NH4NO3 → NH4+ + NO3−. The heat of a hand-warmer was stored in the iron and oxygen before the wrapper was torn, and a thermometer cannot show that store.",
+  "text": "A hand-warmer gets hot with no flame, and an instant ice pack turns cold with no ice inside. How? In this lesson you stir kitchen powders into water and feel which tumblers get hotter and which get colder. Then you find out where the heat comes from and where it goes.",
   "art": "A sports bag with a hand-warmer pouch and an instant ice pack lying side by side inside, and a thermometer beside them showing the same ordinary temperature for both."
  },
  "intro": {
-  "hook": "Rub your palms together hard, ten times, and hold them to your cheeks. Now wet one fingertip and blow on it. You made one thing hotter and one thing colder, with no stove and no ice. What did you really do each time?",
-  "text": "Your palms grew hot because rubbing made their tiny particles move faster. Your wet finger grew cold because the water that left took heat away with it. In both cases energy moved from one place to another. Some pouches sold in shops do this in a cleverer way, with nothing but what is sealed inside. Today you will find the same thing happening in steel tumblers on your kitchen floor.",
+  "hook": "In cold places, shops sell a small pouch called a hand-warmer. Inside its wrapper, the pouch is no warmer than the room. Tear the wrapper open, and in a few minutes the pouch is hot. It stays hot for hours, with no flame, no battery and no plug. Another pouch, called an instant ice pack, turns very cold when you squeeze it, and there is no ice inside. How can one pouch make itself hot, and the other make itself cold?",
+  "again": "A hand-warmer gets hot with no flame and no battery. An instant ice pack turns cold with no ice inside. How can one pouch make itself hot, and the other make itself cold?",
+  "answer": "A hand-warmer holds iron powder, and when air reaches it the iron rusts fast, which is a reaction that gives out heat. That heat was stored before, in how the particles of iron and oxygen hold on, and no thermometer shows this store. In an ice pack, grains dissolve in water. Pulling their particles apart takes energy from the moving water particles, which slow down, so the pack gets cold. Energy is never made or lost, and it only moves or changes form.",
+  "text": "Rub your palms together hard, ten times, and hold them to your cheeks. Now wet one fingertip and blow on it. You made one thing hotter and one thing colder, with no stove and no ice. The two pouches do it with nothing but what is sealed inside. Today you will find the same thing happening in steel tumblers on your kitchen floor.",
   "art": "A child with palms pressed to both cheeks, and beside it the same child blowing on one wet fingertip."
  },
  "outcomes": [

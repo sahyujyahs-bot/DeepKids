@@ -7,8 +7,10 @@
   "art": "A banana leaf with a South Indian meal, each item joined by a thin line to a small drawing of the plant, animal or microbe who gave it."
  },
  "intro": {
-  "hook": "Look at one plate of sambar and rice. How many different kinds of living beings are on it? Count before you read on.",
-  "text": "Rice is one kind. Toor dal is another. Then come tamarind, tomato, onion, drumstick, brinjal, mustard, cumin, coriander, fenugreek, chilli, pepper, turmeric, curry leaf and the tree or seed that gave the oil. Asafoetida comes from one more plant. That is more than fifteen kinds in one dish. Each one is a different living being with a different way of staying alive. The variety of living beings is called biodiversity. Today you will count it in your own kitchen, and then follow it out to the forests, grasslands and seas of India.",
+  "hook": "The world holds lakhs and lakhs of kinds of living beings: kinds of trees, birds, beetles, fish and many more. Now think of one kind of bird dying out, every last one of them. All the other kinds would still be here. So why would it matter if one kind was lost? Who might feel the loss, and why?",
+  "again": "There are lakhs of kinds of living beings. So why does it matter if one kind is lost?",
+  "answer": "Each kind does work that others depend on, such as cleaning, pollinating and spreading seeds. When India's vultures died, carcasses lay rotting, and by many reports feral dogs increased. Some kinds hold up many others: when one kind of starfish was removed from a shore, the number of kinds fell from 15 to 8. Variety is also a safeguard, because a disease that kills one variety usually leaves others standing. People are built each day from many kinds too.",
+  "text": "Look at one plate of sambar and rice. Rice is one kind. Toor dal is another. Then come tamarind, tomato, onion, drumstick, brinjal, mustard, cumin, coriander, fenugreek, chilli, pepper, turmeric, curry leaf and the tree or seed that gave the oil. Asafoetida comes from one more plant. That is more than fifteen kinds in one dish. Each one is a different living being with a different way of staying alive. The variety of living beings is called biodiversity. Today you will count it in your own kitchen, and then follow it out to the forests, grasslands and seas of India.",
   "art": "A steel plate of sambar rice with small labels pointing to fifteen ingredients, each drawn as the whole plant."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Sun, Moon and stars: what lights and warms our sky",
  "level": 1,
  "summary": {
-  "text": "Where do the stars go in the daytime? In this lesson you will look at the sky from a window, test stars hiding in daylight with a torch, see which ice cube melts first in sun or shade, and sort cards into day sky and night sky.",
+  "text": "Where do the stars go in the daytime? In this lesson you will look at the sky from a window. You will make a tiny star with a torch and look at it in two places. You will see which ice cube melts first, in sun or in shade, and sort cards into day sky and night sky.",
   "art": "A sky split in two: on the left a bright blue day sky with the Sun and a girl warming her hands at a window, on the right a dark night sky with a half Moon and many small stars over a block of flats."
  },
  "intro": {
-  "hook": "Hold your hand in a patch of sunshine for a slow count of twenty. Now hold it in the shade. What do you feel?",
-  "text": "In the sunshine your hand gets warm. In the shade it stays cooler. The Sun is very, very far away, but its light still reaches your hand and warms it. At night that sunlight is gone from our sky, and the Moon and the stars show up. But where are the stars in the daytime? In this lesson you find out.",
+  "hook": "At night you can see stars from your window. In the morning you look up at the same sky, and not one star is left. What has happened to all the stars, and why?",
+  "again": "At night the sky is full of stars. In the morning not one star is left. What has happened to all the stars, and why?",
+  "answer": "The stars do not go anywhere. They shine all the time, by day and by night. In the day, sunlight makes the whole sky so bright that we cannot see the stars' small light. In the torch star test, the same torch star was hard to see by the bright window and bright in the dark room. When the Sun sets and the sky goes dark, we can see the stars again.",
+  "text": "Here is something to try first. Hold your hand in a patch of sunshine for a slow count of twenty. Then hold it in the shade. In the sunshine your hand gets warm, and in the shade it stays cooler. The Sun is very, very far away, but its light still reaches your hand and warms it. In this lesson you find out what the Sun's light does to an ice cube and to the Moon. You also make a star of your own with a torch.",
   "art": "A child's hand held in a bright patch of sunlight on a tiled floor by a window, and the same hand in the shade next to it.",
   "parent": "If no sunlight comes into your home, stand at a window or on a balcony in the day and let your child feel the sunlit glass or railing, and then a shaded part. Never let your child look straight at the Sun."
  },

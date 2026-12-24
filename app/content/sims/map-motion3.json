@@ -1,0 +1,100 @@
+{
+  "sci.forces.friction": [
+    {
+      "id": "rope-round-post",
+      "title": "Wrap the rope: each turn multiplies the grip",
+      "why": "Add turns of rope round a post and count how few paper clips then hold up a whole bottle."
+    }
+  ],
+  "sci.forces.changing-motion": [
+    {
+      "id": "tap-the-ball",
+      "title": "Tap the ball: start, stop, speed up, turn",
+      "why": "Tap a rolling ball from behind, in front or the side, and switch the floor's rubbing off to see what a push really does."
+    }
+  ],
+  "sci.forces.simple-machines": [
+    {
+      "id": "count-the-ropes",
+      "title": "Pulleys: count the ropes that hold the bucket",
+      "why": "Add pulleys and see the pull get smaller while the rope you must pull gets longer."
+    }
+  ],
+  "sci.forces.balanced-forces": [
+    {
+      "id": "bullock-cart-pull",
+      "title": "The bullock cart: balanced, yet moving",
+      "why": "Change the bullock's pull and watch the cart speed up until pull and drag are equal, then keep going at a steady speed."
+    }
+  ],
+  "sci.forces.direction-and-size": [
+    {
+      "id": "sagging-line",
+      "title": "The washing line: flatter pulls harder",
+      "why": "Pull a washing line flatter and see each side pull harder than the wet clothes weigh."
+    }
+  ],
+  "sci.motion.spinning": [
+    {
+      "id": "ring-disc-race",
+      "title": "Rolling race: a bangle against a carrom striker",
+      "why": "Race a ring and a solid disc down a slope to see that where the weight sits decides who rolls faster."
+    }
+  ],
+  "sci.motion.swings-and-pendulums": [
+    {
+      "id": "push-the-swing",
+      "title": "Push the swing at the right time",
+      "why": "Change how often a small push comes and find the beat at which the pushes add up to a high swing."
+    }
+  ],
+  "sci.energy.heat": [
+    {
+      "id": "sweater-katori",
+      "title": "A sweater makes no warmth",
+      "why": "Wrap one of two katoris in a sweater and see that the sweater only slows heat, for cold oil and for hot dal alike."
+    }
+  ],
+  "sci.energy.sources-and-saving": [
+    {
+      "id": "gobar-gas-plant",
+      "title": "A gobar gas plant: microbes make cooking gas",
+      "why": "Feed the pit, change its warmth and light the stove to see how microbes turn dung into gas and manure."
+    }
+  ],
+  "sci.energy.stored-energy": [
+    {
+      "id": "soap-slider",
+      "title": "The soap slider: twice the pull, four times the slide",
+      "why": "Pull a rubber band back further and see the soap slide much further, as the band's stored energy turns into movement and then warmth."
+    }
+  ],
+  "sci.energy.energy-around-us": [
+    {
+      "id": "clicking-coin",
+      "title": "The clicking coin",
+      "why": "Start with a cold or a warm bottle and see that the coin clicks only while heat is moving into the bottle."
+    }
+  ],
+  "sci.energy.engines-and-fridges": [
+    {
+      "id": "fridge-loop",
+      "title": "A fridge carries heat out",
+      "why": "Follow the fluid round a fridge's pipes, slow the compressor and open the door to see where the heat goes."
+    }
+  ],
+  "sci.energy.heat-moves": [
+    {
+      "id": "ice-cube-race",
+      "title": "The ice cube race: air, still water, stirred water",
+      "why": "Race three ice cubes and see that what lies between the ice and the warmth decides how fast heat arrives."
+    }
+  ],
+  "sci.energy.transfers": [
+    {
+      "id": "three-stoves",
+      "title": "Chulha, gas and induction: where does the energy go?",
+      "why": "Give three stoves the same energy and compare how much reaches the pot, then count the power station too."
+    }
+  ]
+}

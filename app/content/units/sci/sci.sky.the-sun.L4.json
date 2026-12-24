@@ -7,8 +7,10 @@
   "art": "A spacecraft picture of the Sun with a sharp round edge, a few dark spots, and a faint glowing halo that reaches beyond a small Earth drawn at the side."
  },
  "intro": {
-  "hook": "If you flew to the Sun in a spacecraft and tried to land, where would you put your feet? The Sun looks like a ball with a skin, but there is no ground to stand on. It is gas all the way to the centre. So what is the edge that we see in every picture?",
-  "text": "The edge is real to our eyes, but it is not a wall. It is the place where the hot gas becomes clear enough for light to get out and reach us. Above that edge the Sun does not stop. Thin, hot gas goes on for millions of kilometres, and a wind from it blows past the Earth. In this lesson you make your own glowing cloud to find out what an edge is, and you follow dark spots across the Sun to prove that it turns.",
+  "hook": "If you flew to the Sun in a spacecraft and tried to land, where would you put your feet? There is no ground to stand on. The Sun is gas all the way to the centre. Yet in photographs the Sun is a ball with a sharp, clean edge. If there is no ground and no skin, why do we see a sharp edge?",
+  "again": "The Sun is gas all the way to the centre, with no ground and no skin. So why do we see a sharp edge in pictures of it?",
+  "answer": "Deep inside the Sun, the gas is so thick and glowing that light cannot get through it. Near the photosphere, the gas becomes thin enough for light to escape into space. We can see in only as far as that layer, as we see only a short way into milky water. The layer is only a few hundred kilometres thick, very thin beside the whole Sun, so the edge looks sharp. Above it thin gas goes on, but gives too little light to show.",
+  "text": " In this lesson you make your own glowing cloud to find out what an edge is, and you follow dark spots across the Sun to prove that it turns.",
   "art": "A child at a window holding a printed picture of the Sun, with the real Sun's rays reaching past the picture's edge into the room."
  },
  "outcomes": [

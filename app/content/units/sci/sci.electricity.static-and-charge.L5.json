@@ -3,11 +3,13 @@
  "title": "Charge and the electric field: two kinds of charge, the push and pull between them, and what Nikola Tesla really did",
  "level": 5,
  "summary": {
-  "text": "Pull two strips of sticky tape apart, and they swing towards each other. Make a second pair, and two of the four strips push each other away. Why are there exactly two kinds of electric charge, and never three? In this lesson you sort charged things with two tapes, and you learn the rule that says how strongly charges attract and repel. Then you follow charge out to sparks, radio waves and Nikola Tesla, and you sort what he really built from the legends told about him.",
+  "text": "Pull two strips of sticky tape apart, and they swing towards each other. Make a second pair, and two of the four strips push each other away. Why do some strips pull and others push, without even touching? In this lesson you sort charged things with two tapes, and you learn the rule that says how strongly charges attract and repel. Then you follow charge out to sparks, radio waves and Nikola Tesla, and you sort what he really built from the legends told about him.",
   "art": "Two strips of sticky tape hanging from a ruler laid across two plastic tumblers, the strips bending towards each other, with a plastic comb held nearby."
  },
  "intro": {
-  "hook": "Stick a strip of sticky tape on the table and pull it off quickly. Bring it near your arm. It bends towards you before it touches you. Nothing joined the tape to your arm. So what reached across the gap?",
+  "hook": "Press one strip of sticky tape on top of another, and pull the two apart quickly. Hold them close, and they swing towards each other. Make a second pair the same way. Now hold the two top strips close, and they swing apart. Nothing joins the strips, and nobody pushed them. Why do some strips pull together and others push apart, when they have not even touched?",
+  "again": "Two strips of tape peeled from each other pull together. The two top strips from two pairs push apart. They have not even touched. Why?",
+  "answer": "Peeling leaves the two strips of a pair with the two different kinds of charge, positive and negative. Unlike charges attract and like charges repel, so a top and a bottom pull together and two tops push apart. Every charged thing tested behaves like one tape or the other, so two kinds explain everything seen. Each charge changes the space around it, called an electric field, and another charge there feels a force. The force falls quickly with distance.",
   "text": "Earlier lessons on static electricity showed that rubbing moves electrons from one material to another, and that materials can be put in order on a charge ladder. This lesson asks three new questions. How many kinds of charge are there? What rule sets the size of the push or pull? And what is in the space between two charged things? At the end you meet Nikola Tesla, who made sparks many metres long, and you test the stories about him the way a scientist tests any claim.",
   "art": "A child holding a strip of sticky tape that curves towards the child's forearm across a small gap."
  },

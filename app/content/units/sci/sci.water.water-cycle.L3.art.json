@@ -610,6 +610,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.8": {
+  "src": "media/img/sci.water.water-cycle.L3/spot.8.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "spot.9": {
+  "src": "media/img/sci.water.water-cycle.L3/spot.9.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.401,
+  "crop": [
+   0.0,
+   0.0818,
+   0.9655,
+   0.9182
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.water.water-cycle.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

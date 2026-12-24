@@ -7,8 +7,10 @@
   "art": "A small steel bob swinging on a thread from a doorframe, with a pencil held out to catch the thread and a ruler taped to the wall to mark the height."
  },
  "intro": {
-  "hook": "Hang a small weight on a thread. Lift it to the height of your chin and let go. Now do it again, and catch the thread halfway down with a pencil. How high will the weight climb on the far side?",
-  "text": "Most people guess lower, because the thread has become shorter. Try it. The weight climbs to nearly the same height as before. A weight held up high has energy stored in it by the pull of the Earth, and that store depends on the height alone. Today you will find out which pulls and pushes can store energy. You will count the energy stored by a height and by a spring. You will also see why a store can wait for years.",
+  "hook": "Lift a bag of rice onto a shelf. If the bag slips off, it comes down hard, all by itself. Now drag the same bag across the floor and let go. It sits where you left it, and it never slides back. Your arms were busy both times. So why does what you put into lifting come back, when what you put into dragging never does?",
+  "again": "A bag lifted onto a shelf can fall back down by itself. A bag dragged across the floor never slides back. Why does what you put into lifting come back, when what you put into dragging never does?",
+  "answer": "Lifting is done against the pull of the Earth, and the energy you spend is not lost. It is stored in the new arrangement, with the bag and the Earth further apart, whatever road the bag took. Let go, and the pull brings them together again, so the store comes out as movement. The energy spent against friction spreads out as heat, so none of it comes back. Only a force that gives back everything done against it can store energy.",
+  "text": "Today you will find out which pulls and pushes can store energy. You will count the energy stored by a height and by a spring. You will also see why a store can wait for years.",
   "art": "A child lifting a bob on a thread to chin height beside a wall ruler, with a pencil held out horizontally lower down."
  },
  "outcomes": [

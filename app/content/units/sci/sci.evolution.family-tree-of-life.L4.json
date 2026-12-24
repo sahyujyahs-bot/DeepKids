@@ -3,12 +3,14 @@
  "title": "The family tree of life: every living being is a cousin, and how to draw the tree",
  "level": 4,
  "summary": {
-  "text": "A bat has wings like a crow and fur like a cat. So whose cousin is the bat? In this lesson you sort seven animals by the features they share and draw their family tree. You find out that every living being on Earth is related, and that a tree drawing has forks and tips but no top. Then you meet the arguments: boxes or branches, a tree or a web, and where the root lies.",
+  "text": "A bat has wings like a crow and fur like a cat. So whose cousin is the bat? In this lesson you sort seven animals by the features they share and draw their family tree. You find out how far the family goes, and that a tree drawing has forks and tips but no top. Then you meet the arguments: boxes or branches, a tree or a web, and where the root lies.",
   "art": "A hand-drawn branching tree on notebook paper with a rohu, a frog, a gecko, a crow, a cat, a bat and a child at the tips, all at the same height."
  },
  "intro": {
-  "hook": "Hold your arm out. Feel one bone above the elbow, and two bones side by side below it. A cat's front leg, a bat's wing and a whale's flipper have the same one bone, then two bones. Why would four such different limbs be built to one plan?",
-  "text": "You and your cousin look a little alike because you share a grandparent. Scientists think the cat, the bat, the whale and you share the same arm bones for the same kind of reason. All four come from one very old family of animals who had that arm. Today you will sort animals by what they share, and draw the family tree that the sharing points to. You will also ask a harder question: does this tree have a top?",
+  "hook": "Hold your arm out. Feel one bone above the elbow, and two bones side by side below it. A cat's front leg, a bat's wing and a whale's flipper have the same one bone, then two bones. One is for walking, one for flying, one for swimming, and yours is for holding. Why would four such different limbs be built to one plan?",
+  "again": "Your arm, a cat's front leg, a bat's wing and a whale's flipper all have one bone, then two bones. Why would four such different limbs be built to one plan?",
+  "answer": "Different beings often share a feature because one ancestor had it, and all the descendants inherited it. Two beings who share an ancestor are cousins, and the family lines of different kinds join far back. Each line then changed in their own way, so the limbs now do different jobs. Looks alone can fool us, because a crow and a bat came to flying separately. Every known living being on Earth shares ancestors, so all are cousins.",
+  "text": " Today you will sort animals by what they share, and draw the family tree that the sharing points to. You will also ask a harder question: does this tree have a top?",
   "art": "Four limbs drawn side by side, a child's arm, a cat's front leg, a bat's wing and a whale's flipper, with the same bones in the same colours."
  },
  "outcomes": [

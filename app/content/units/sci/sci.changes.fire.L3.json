@@ -7,8 +7,10 @@
   "art": "A lit candle on a steel plate with three labels around the flame: wax for fuel, air for oxygen, and the flame's own heat, with a small matchbox beside it."
  },
  "intro": {
-  "hook": "Watch with a grown-up. A candle is blown out, and a thin line of white smoke rises. A lit match is held in the smoke, a few centimetres above the wick. The flame runs down the smoke and lights the candle again, without touching it. How did the flame travel down the smoke?",
-  "text": "Fire seems to eat wood, wax and oil. But a flame is really burning gas. In this lesson you test what a candle really burns. You find out the three things every fire needs, and how taking away one of them puts a fire out. You learn the fire safety rules for a home with a gas stove, lamps and crackers. And you find out how people first tamed fire, and how a scientist made a lamp that could not set fire to the gas in coal mines.",
+  "hook": "A grown-up lights a candle with one match. The match burns out in a few seconds. The candle goes on burning for hours, and nobody has to help it. What keeps the flame going all that time? And what would make it stop?",
+  "again": "A candle is lit with one match and then burns for hours with no help. What keeps the flame going, and what would make it stop?",
+  "answer": "A flame burns gas, and not solid wax. The flame's own heat melts the wax, the wick lifts the melted wax up, and the heat turns it into gas. That gas burns with oxygen from the air and makes more heat, so the flame keeps itself going. A fire needs fuel, oxygen and enough heat together. Take away any one of them, and the flame goes out.",
+  "text": "Fire seems to eat wood, wax and oil. In this lesson you test what a candle really burns. You find out the three things every fire needs, and how taking away one of them puts a fire out. You learn the fire safety rules for a home with a gas stove, lamps and crackers. And you find out how people first tamed fire, and how a scientist made a lamp that could not set fire to the gas in coal mines.",
   "art": "A candle just blown out, a thin white ribbon of smoke rising from the wick, and a grown-up's hand holding a lit match in the smoke above it, with a small flame running down the smoke."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "From 'I saw it' to 'we know it': how a discovery wins belief",
  "level": 4,
  "summary": {
-  "text": "A discovery is not finished until someone else can repeat it. How can you write steps that a stranger can follow? In this lesson you will make a water-drop lens, test your steps on someone else, repeat Redi's jar test with a banana, and put discoveries in order.",
+  "text": "One person sees something that nobody else has ever seen. When does it become something everyone knows? In this lesson you will make a water-drop lens and write down your steps for it. You will also repeat Redi's jar test with a banana, and put discoveries in order.",
   "art": "A girl holding a strip of foil with a drop of water in a tiny hole over a newspaper photograph, with her grandmother looking over her shoulder."
  },
  "intro": {
-  "hook": "You tell your class that one drop of water holds living beings too small to see. You are the only person with a lens strong enough to look. Would your class believe you? Should they?",
-  "text": "In the 1670s this really happened to Antoni van Leeuwenhoek, a Dutch cloth seller. He made tiny lenses, looked at water and saw tiny living beings. The Royal Society in London, the most famous group of scientists of the time, did not believe what he wrote. A discovery is not finished when one person sees something. In this lesson you make your own water-drop lens, find out if a stranger can follow your steps and see what you saw, and meet people whose ideas took years to be believed.",
+  "hook": "You tell your class that one drop of water holds living beings too small to see. You are the only person with a lens strong enough to look. You are sure of what you saw. Should your class believe you just because you say so? What would have to happen before everyone could know that it is true?",
+  "again": "You alone have seen tiny living beings in a drop of water, and you are sure. Should others believe you just because you say so? What would have to happen before everyone could know that it is true?",
+  "answer": "Being sure is not enough, because one person can slip or be fooled by their own eyes. Doubting a new claim is a normal part of science, and it is not rude. A discovery is finished when other people follow the same steps and see the same thing. So the steps must be written clearly enough for a stranger to follow without help. That is how Leeuwenhoek's tiny beings became knowledge: others made strong lenses and saw them too.",
+  "text": "In the 1670s this really happened to Antoni van Leeuwenhoek, a Dutch cloth seller. He made tiny lenses, looked at water and saw tiny living beings. The Royal Society in London, the most famous group of scientists of the time, did not believe what he wrote. In this lesson you make your own water-drop lens, and meet people whose ideas took years to be believed.",
   "art": "A cloth seller in a Dutch shop holding up a tiny lens on a metal plate to his eye, with bolts of cloth behind him."
  },
  "outcomes": [

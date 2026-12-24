@@ -7,8 +7,10 @@
   "art": "A broom handle resting across the backs of two chairs, with a rubber band, a T-shirt strip, a hanky strip and a newspaper strip hanging from it, and a child holding a ruler beside them."
  },
  "intro": {
-  "hook": "Hold a rubber band in one hand and a strip of an old milk packet in the other. Pull both gently. Both get longer. Now let go. What happens to each one?",
-  "text": "The rubber band snaps back. The milk packet strip stays long and thin. Both looked like soft, bendy things before you pulled them. A material can surprise you, so scientists test it. A test means doing something to a material on purpose and watching what happens. Before you read on, guess. Which material in your home stretches the most? You are going to find out.",
+  "hook": "Hold a rubber band in one hand and a strip of an old milk packet in the other. Pull both gently. Both get longer. Now let go. The rubber band jumps back to its old size. The milk packet strip stays long and thin. Both of them stretched. So why does only one go back?",
+  "again": "A rubber band and a milk packet strip both stretch. Why does only the rubber band go back?",
+  "answer": "Everything is made of tiny particles, far too small to see. In rubber, the particles are joined in very long chains, curled up like a heap of loose thread. Pulling straightens the chains, and letting go lets them curl up again, so the rubber goes back. In a milk packet, the plastic chains slide to new places when you pull, and they stay there. Looking could not show this, so we test.",
+  "text": "Both looked like soft, bendy things before you pulled them. A material can surprise you, so scientists test it. A test means doing something to a material on purpose and watching what happens. Before you read on, guess. Which material in your home stretches the most? You are going to find out.",
   "art": "A child's two hands, one letting go of a rubber band that springs back short, the other holding a long, thin, white strip of milk packet that has stayed stretched."
  },
  "outcomes": [

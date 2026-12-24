@@ -3,12 +3,14 @@
  "title": "How the solar system was born: why rocky planets are close to the Sun and giants are far away",
  "level": 5,
  "summary": {
-  "text": "Four small rocky planets circle close to the Sun, and four giants circle far away. Why are they sorted like this, if one cloud made them all? In this lesson you learn the nebular theory, and you find the line in the old cloud beyond which ice could form. You follow dust as it grew into planets, and see why only some planets caught gas. You also see where scientists still disagree, and why planet families round other stars do not look like ours.",
+  "text": "Four small rocky planets circle close to the Sun, and four giants circle far away. Why are they sorted like this, if one cloud made them all? In this lesson you learn the nebular theory, and you find a line of your own with a steel ruler and a bowl of ice. You follow dust as it grew into planets near the Sun and far from it. You also see where scientists still disagree, and why planet families round other stars do not look like ours.",
   "art": "A flat spinning disc of gas and dust round a young Sun, with a dotted circle marking the frost line and small rocky bodies inside and large icy bodies outside it."
  },
  "intro": {
-  "hook": "List the eight planets by their distance from the Sun. The first four are small and rocky. The next four are huge, made mostly of gas and ice. Nothing in the list says why they are sorted this way. If one cloud made them all, why did it not make a jumble?",
-  "text": "The answer begins with a line. Long ago, before there were planets, a flat cloud of gas and dust turned round the young Sun. Near the Sun the cloud was hot. Far away it was bitterly cold. Somewhere between lay the place where water first froze into ice. In this lesson you find a line like that yourself, with a steel ruler and a bowl of ice. Then you follow how dust grew into planets on each side of the line, and why the two sides turned out so different. You also meet the parts of the story that scientists still argue about.",
+  "hook": "List the eight planets by their distance from the Sun. The first four are small and rocky. The next four are huge, made mostly of gas and ice. Astronomers say that one cloud of gas and dust made all eight. So why are the small rocky planets all near the Sun, and the giants all far away?",
+  "again": "One cloud made all eight planets. Why are the small rocky ones all near the Sun, and the giants all far away?",
+  "answer": "The disc round the young Sun was hot near the Sun and very cold far away. Near the Sun only rock and metal were solid, and there was little of them, so the planets there stayed small and rocky. Beyond the frost line water froze to ice too, so there was far more solid material. One idea is that cores there grew heavy enough to pull in gas before the gas was gone. How giant planets form is still argued.",
+  "text": "Long ago, before there were planets, a flat cloud of gas and dust turned round the young Sun. In this lesson you breathe along a steel ruler that has one end in a bowl of ice, and watch what your breath does. Then you follow how dust grew into planets near the Sun and far from it. You also meet the parts of the story that scientists still argue about.",
   "art": "A girl laying a steel ruler with one end in a bowl of ice, a planet table on the page beside her, and a drawing of the Sun and eight planets above."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A card with a paper clip switch, a strip of foil, one AA cell and a small torch bulb, with a child's finger lifting the clip a tiny way and the bulb dark."
  },
  "intro": {
-  "hook": "Press a torch button and the light comes on at once. Let go of a doorbell and the sound stops at once. What is happening inside, under your finger?",
-  "text": "Inside every switch two pieces of metal either touch or do not touch. That is all. When they touch, the circuit is a complete loop and the electricity moves. When they part, there is a gap, and everything in the loop stops. Today you will build this with a paper clip and one small cell. You will never use a wall socket or anything plugged into one. Then you will ask a harder question: with two switches and one bulb, which switch is the one that lights it?",
+  "hook": "Slide the switch of a torch, and the light goes out at once. Your thumb moved the switch less than the width of a fingernail. The cells inside are still full, and the bulb is still good. How can such a tiny move stop the whole torch?",
+  "again": "A torch switch moves less than the width of a fingernail, and the light goes out at once. How can such a tiny move stop the whole torch?",
+  "answer": "A bulb lights only when it is part of a complete loop, from the cell through the bulb and back. Inside the switch two pieces of metal touch, and they are part of that loop. A tiny move parts them and leaves a gap filled with air. Air does not carry the gentle push of a small cell. A gap anywhere stops the current everywhere at once, because the loop works as one whole.",
+  "text": "Today you will build a switch of your own, with a paper clip and one small cell. You will never use a wall socket or anything plugged into one. Then you will ask a harder question: with two switches and one bulb, which switch is the one that lights it?",
   "art": "A torch drawn cut open to show the cell, the bulb and a sliding metal strip that touches a contact when the button is pushed."
  },
  "outcomes": [

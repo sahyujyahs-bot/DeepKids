@@ -3,12 +3,14 @@
  "title": "Liquids up close: why water pushes harder the deeper you go",
  "level": 4,
  "summary": {
-  "text": "Poke three holes in a bottle of water and the lowest hole squirts the farthest. Why does water push harder the deeper you go? In this lesson you will test three jets, find how a push spreads through water, and mark a level line along a wall with a hose.",
+  "text": "Poke three holes in a bottle of water, one above the other. Which hole squirts the farthest, and why? In this lesson you will test three jets, find how a push spreads through water, and mark a level line along a wall with a hose.",
   "art": "A plastic bottle on a stool in a bathroom with three jets of water arching from three holes at different heights, the lowest jet landing farthest."
  },
  "intro": {
-  "hook": "Poke three holes in a plastic bottle, one near the top, one in the middle and one near the bottom. Fill the bottle with water. All three jets start at once. Which one will squirt the farthest?",
-  "text": "Many people guess the top hole, because it is higher. The answer comes from something you cannot see: the push that water makes on everything it touches. In this lesson you measure that push with a bottle, and with a hose that is longer than a room. You find out why the push grows with depth, why it does not depend on how much water there is, and why the water in a hose always settles to the same level. You also build a machine from two syringes, and see why the top-floor tap runs slowly and why a dam is thickest at the bottom.",
+  "hook": "In a block of flats, the water for every tap comes down from one tank on the roof. The tap on the top floor is the nearest to the tank. Yet the water runs out of it weakly, and the tap on the ground floor runs strong. Why is the tap nearest the tank the weakest?",
+  "again": "All the taps in a block of flats get water from one roof tank. Why is the top-floor tap, nearest the tank, the weakest, and the ground-floor tap the strongest?",
+  "answer": "Water pushes on everything it touches, and the push at any spot comes from the weight of the water above it. So the deeper the water above a spot, the bigger the push. The top-floor tap has only a little depth of water above it, so its push is small. The ground-floor tap is many metres lower, so its push is much bigger. Only the depth counts, and not how much water the tank holds.",
+  "text": "The answer comes from something you cannot see: the push that water makes on everything it touches. In this lesson you measure that push with a bottle that has holes in its side, and with a hose that is longer than a room. You find out what makes the push bigger or smaller, and why the water in a hose always settles to the same level. You also build a machine from two syringes, and find out why a dam is built in the shape it is.",
   "art": "A child crouching beside a stool in a bathroom, watching three arcs of water from a plastic bottle land on a strip of wet newspaper."
  },
  "outcomes": [

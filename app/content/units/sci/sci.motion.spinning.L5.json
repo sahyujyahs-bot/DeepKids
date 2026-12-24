@@ -7,8 +7,10 @@
   "art": "A plastic clothes hanger hanging from a door handle with one clothes peg far out on one side and two pegs close in on the other, the bar level, and a ruler beside it."
  },
  "intro": {
-  "hook": "Open a door a little. Now close it by pushing with one finger right beside the hinges. Then close it by pushing with the same finger at the handle. Which was easier? Your finger was just as strong both times. So what made the difference?",
-  "text": "The door did not get lighter, and your finger did not get stronger. Only the place where you pushed changed. This is true of every turning thing: a spanner, a see-saw, a tap, a pair of scissors, your own arm. Today you will find the rule for it, using a hanger and some clothes pegs. After that you will look at things that are already spinning, such as a top, a dancer, the Earth and a star. You will ask what keeps them going and what can change their spin.",
+  "hook": "Open a door a little. Now close it by pushing with one finger right beside the hinges. Then close it by pushing with the same finger at the handle. At the handle it is far easier. Your finger was just as strong both times. So why did the same push do so much more at the handle? And is there a rule that says how much more?",
+  "again": "The same finger closes a door easily at the handle and hardly at all beside the hinges. Why does the same push do so much more at the handle, and what rule says how much more?",
+  "answer": "A push turns a thing only when it acts away from the pivot, which for a door is the line of the hinges. The farther from the pivot the push acts, the more it turns. The turning effect is the force multiplied by its distance from the pivot. On the hanger, one peg at 16 centimetres balances two pegs at 8 and four at 4. So at half the distance, you need twice the force.",
+  "text": "The same thing happens with every turning thing: a spanner, a see-saw, a tap, a pair of scissors, your own arm. Today you will find the rule for it, using a hanger and some clothes pegs. After that you will look at things that are already spinning, such as a top, a dancer, the Earth and a star. You will ask what keeps them going and what can change their spin.",
   "art": "A child pushing a door with one finger, shown twice: once close to the hinges with a strained face, once at the handle with the door swinging easily."
  },
  "outcomes": [

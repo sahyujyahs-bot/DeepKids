@@ -8,6 +8,8 @@
  },
  "intro": {
   "hook": "Stand a steel spoon in a cup of hot tea for two minutes. Touch the top of the handle. It is warm, though it never touched the tea. How did the heat get up there?",
+  "again": "The top of a steel spoon standing in hot tea gets warm, though it never touched the tea. How did the heat get up there?",
+  "answer": "Heat moves by itself from a hotter thing to a cooler one. The hot tea makes the tiny particles at the bottom of the spoon shake faster. They knock into the particles next to them, and the shaking is passed on up the handle, part by part. No tea climbs the spoon, and the spoon's atoms stay in their places. In a metal, tiny free particles called electrons also carry heat along quickly, so metals pass heat faster than wood or plastic.",
   "text": "No hot tea climbed up the spoon. Only the bottom of the spoon is in the tea. Yet the handle warms, slowly, from the bottom up. In this lesson you find out how heat travels through a solid, and how fast. You time butter melting along a ladle, you hold ice in your fist, and you find out why a dosa tawa has a wooden handle.",
   "art": "A cup of tea on a kitchen counter with a steel spoon standing in it, and a child's finger gently touching the tip of the spoon handle while a grown-up watches."
  },

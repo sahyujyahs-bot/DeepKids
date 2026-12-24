@@ -7,8 +7,10 @@
   "art": "A child washing hands at a tap with a bucket below catching the water, and a single mug standing beside the sink."
  },
  "intro": {
-  "hook": "Fill a tumbler with water and hold it in both hands. Before this water was in your tumbler, where was it? And before that? How far back can you go?",
-  "text": "Water does not begin at the tap. The tap is only the last step of a long journey, and many people and machines worked to bring the water this far. In some homes the last step is a tap. In others it is a pot carried on someone's hip. Today you will follow that journey, and then measure how much water one hand wash really needs.",
+  "hook": "Turn on a tap, and water comes at once. The tap seems to have as much water as you want. Now think of washing your hands with the tap running. A lot of the water runs straight into the drain without touching your hands. Why does it matter if clean water runs away like that?",
+  "again": "A tap seems to have as much water as you want. So why does it matter if clean water runs down the drain without being used?",
+  "answer": "Water does not start at the tap. It comes from rain, through a river, a lake or the ground, and is cleaned, pumped and piped to the home. In many towns it comes for only a few hours a day, and some families fetch every pot. Water that runs away unused did no job, so all that work is lost. One mug cleans the hands just as well as a running tap.",
+  "text": "In some homes water comes from a tap. In others it comes in a pot carried on someone's hip. Today you will find out how water reaches a home. Then you will measure how much water one hand wash really needs.",
   "art": "A tumbler of water with a dotted line leading back from it through a tap, a pipe, a tank, a river and a rain cloud."
  },
  "outcomes": [

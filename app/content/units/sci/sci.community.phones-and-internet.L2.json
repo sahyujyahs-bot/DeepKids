@@ -3,12 +3,14 @@
  "title": "Phones and the internet: using them kindly and safely",
  "level": 2,
  "summary": {
-  "text": "You type 'Fine' and press send. Your cousin reads it and feels hurt, though you were not angry at all, so what went wrong? In this lesson you find out how a phone carries a voice and a message across India in less than a second. Then you test how much of a feeling is lost when a message has no face and no voice. Last, you learn how to guard yourself and your devices against misuse, and why telling a trusted adult is the strongest thing you can do.",
+  "text": "You type 'Fine' and press send. Your cousin reads it and feels hurt, though you were not angry at all, so what went wrong? In this lesson you find out how a phone carries a voice and a message across India in less than a second. Then you test, with six paper chits, how well people can read your feeling from a message. Last, you learn how to guard yourself and your devices against misuse, and why telling a trusted adult is the strongest thing you can do.",
   "art": "A girl holding a phone showing the one word 'Fine'. A dotted line goes over rooftops to a boy who reads the same word with a puzzled face."
  },
  "intro": {
-  "hook": "Say 'Come here' in a happy voice. Now say it in an angry voice. Now write 'Come here' on a chit of paper. Which voice is on the paper?",
-  "text": "The paper holds the two words and nothing else. Your face and your voice stayed with you. A phone message is like that chit. A phone can carry your words to Kochi or Kohima in less than a second. Today you find out how the phone does that. You also find out what gets left behind on the way, and how to use phones and other devices kindly and safely.",
+  "hook": "You are in a happy mood. Your cousin asks on the phone how your day went. You type back one word: 'Fine.' Your cousin reads it and thinks you are cross with her. The word reached her phone exactly as you typed it. So why did she read it so differently from the way you meant it?",
+  "again": "You type 'Fine.' in a happy mood, and your cousin reads it as cross. The word arrived exactly as you typed it. Why did she read it differently?",
+  "answer": "The phone carried only the word. Your face and your voice stayed with you, and they show much of the feeling. So the reader has to work out the feeling without them, and can read it another way. In the test, readers usually get more feelings right from the voice than from the chit, and even more with the face. You can add words that say how you feel, and think of the reader before you press send.",
+  "text": " A phone can carry your words to Kochi or Kohima in less than a second. Today you find out how the phone does that. You also find out what gets left behind on the way, and how to use phones and other devices kindly and safely.",
   "art": "A chit of paper with 'Come here' written on it, and beside it two small faces of the same child, one smiling and one frowning."
  },
  "outcomes": [

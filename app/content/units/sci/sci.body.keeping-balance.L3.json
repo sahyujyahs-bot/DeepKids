@@ -7,8 +7,10 @@
   "art": "A child in the middle of a see-saw: on one side a blazing sun and a sweating face, on the other a snowflake and a shivering child, with a small dial in the middle pointing to 'just right'."
  },
  "intro": {
-  "hook": "Put the back of your hand on your cheek. Your cheek feels warm, because your body is warm inside. Now put the back of your hand on a steel plate or a tile floor. It usually feels cooler than your cheek. Now think about a hot summer day and a cold winter day. On both days the inside of your body stays at about the same warmth. How does it do that?",
-  "text": "Think about the hottest day you remember, maybe in May. Now think about a cold winter morning, when you wanted to stay under the blanket. The air around you changed a lot between those two days. But the inside of your body stayed almost exactly the same warmth, about 37 degrees. A steel plate left in the sun gets hot. Left outside on a winter night, it gets cold. You are not like the plate. Something inside you keeps checking your warmth and fixing it. That checking and fixing has a name: homeostasis.",
+  "hook": "A steel plate left out in the May sun gets too hot to touch. Left out on a cold winter night, the same plate gets cold. You go out on that hot day and on that cold night too. But the inside of your body stays at almost the same warmth. How does your body keep its warmth steady, when the plate cannot?",
+  "again": "A steel plate gets hot in the sun and cold at night. How does your body keep almost the same warmth inside on a hot day and on a cold night?",
+  "answer": "Your body keeps checking its own warmth and fixing it. Sensors in the skin and the brain notice a change, and a small part of the brain decides what to do. When you are too warm, you sweat, and the sweat takes heat away as it dries. More blood also flows near the skin and loses heat. When you are too cold, you shiver to make heat, and less blood flows near the skin.",
+  "text": "The inside of your body stays at about 37 degrees. Today you will jump for one minute and watch what your body does by itself. Then you will wrap two tumblers of warm water, one in a wet cloth and one in a dry cloth, and see which cools faster.",
   "art": "Split picture: a steel plate glowing hot in the sun and frosty in winter, next to the same smiling child in both scenes with a small '37' badge on the chest."
  },
  "outcomes": [

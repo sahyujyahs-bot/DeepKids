@@ -7,8 +7,10 @@
   "art": "A cut-away washing machine with a small green circuit board in one corner, and thin lines running from the board to a door switch, a water tube and a motor."
  },
  "intro": {
-  "hook": "Next time a lift stops at the floor you pressed, ask yourself how it knew where to stop, and how it remembered you pressed.",
-  "text": "Somewhere in the lift there is a tiny computer with no screen and no keyboard. It reads buttons, counts floors and switches a motor, all day, every day. The same kind of tiny computer sits in a washing machine, a traffic light, a cycle speedometer and a talking toy. Today you will not build one. You will become one, using paper, a pencil and a family member. You will find out why such a simple thing can do so many jobs. This lesson uses no wires and no mains electricity at all.",
+  "hook": "A washing machine lets water in, washes, spins and beeps. No person tells it when to do each thing, and it gets it right hundreds of times. Then one day a small part inside stops working properly. The machine keeps letting water in, though the drum is already full. A person would see the water and stop at once. Why doesn't the machine?",
+  "again": "A washing machine with one small part not working keeps letting water in, though the drum is already full. A person would stop at once. Why doesn't the machine?",
+  "answer": "The machine does not see the water. A small computer inside, called a microcontroller, knows only what its sensors tell it. It follows a list of instructions exactly, round and round: read the sensors, decide with 'if' questions, act. If a blocked sensor says 'empty', the chip keeps filling, because its list says to. A person wrote the list earlier, and could only plan for the failures they could imagine.",
+  "text": "Somewhere in the washing machine there is a tiny computer with no screen and no keyboard. The same kind of tiny computer sits in a lift, a traffic light, a cycle speedometer and a talking toy. Today you will not build one. You will become one, using paper, a pencil and a family member. You will find out why such a simple thing can do so many jobs. This lesson uses no wires and no mains electricity at all.",
   "art": "A child pressing a lift button, with a round zoom-in showing a tiny black chip with silver legs inside the lift's panel."
  },
  "outcomes": [

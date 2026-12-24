@@ -168,10 +168,15 @@ function navHome() {
 function goBack() {
   if (!navHist.length) return navHome();
   sfx("tap");
-  const n = navHist.length;
+  navStep(1);
+}
+// takes the browser back as many steps, and its popstate brings the screen back; a browser that gives no step gets it here.
+// (Something opened in between has put a new step on top, and must not be closed)
+function navStep(steps) {
+  const last = navHist.at(-1);
   try {
-    history.back();
-    setTimeout(() => navHist.length === n && navBack(), 250); // the browser gave no step back: go back ourselves
+    history.go(-steps);
+    setTimeout(() => navHist.at(-1) === last && navBack(), 250);
   } catch (e) {
     navBack();
   }
@@ -296,6 +301,7 @@ const sheetViews = () => ({
   sky: skyView,
   learn: learnView,
   knows: knowsView,
+  goal: goalView,
   player: playerView,
   chapter: chapterView,
   ws: wsView,
@@ -355,7 +361,9 @@ function renderSheetBody(top) {
       ? " colored " + subjClass(ui.sheet.s)
       : m === "chapter" || m === "ws"
         ? " " + subjClass(unitBy(ui.sheet.k)?.subj || "") + (m === "chapter" ? " pagewide" : "")
-        : "");
+        : m === "goal"
+          ? " goalsheet"
+          : "");
   const V = sheetViews();
   const h = (V[m] || profileView)();
   updBack();

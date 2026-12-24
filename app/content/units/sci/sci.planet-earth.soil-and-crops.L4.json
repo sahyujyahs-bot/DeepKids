@@ -3,12 +3,14 @@
  "title": "Soil, water and crops: how soil holds water for roots, and why a field of beans feeds the next crop",
  "level": 4,
  "summary": {
-  "text": "Water climbs up through dry sand and fine soil against gravity, but at very different speeds. Why? In this lesson you will feel and squeeze wet soils, time how fast water rises in gravel, sand and fine soil, and test whether a cover of dry leaves keeps soil damp.",
+  "text": "Bare soil in a pot goes dry deeper and deeper, day after day, though sunshine reaches only the top. Where does the water further down go? In this lesson you will feel and squeeze wet soils. You will stand cups of gravel, sand and fine soil in a tray of water and watch. You will also test whether a cover of dry leaves keeps soil damp.",
   "art": "A kitchen counter with three clear cups of sand, gravel and fine soil standing in a shallow tray of blue water, with the water line climbing different heights in each cup, and a bean plant with knobbly roots lying beside them."
  },
  "intro": {
-  "hook": "Dip the corner of a dry cloth into a bowl of water and leave it. Slowly the water climbs up the cloth, with nobody pushing it. Soil does the same thing. So why does the top of a bare pot dry out in a day, while the soil under a layer of straw stays damp?",
-  "text": "Water can climb through soil because of the tiny gaps between the grains. How high it climbs depends on how small the grains are. In this lesson you measure the climb in gravel, sand and fine soil. You find out what salt does to seeds, and how a cover of leaves saves water. Then you meet the bean plant and the bacteria in her roots, who together pull nitrogen out of the air and leave a field richer than before. You also learn why farmers across India grow a pulse, such as moong, after rice.",
+  "hook": "Fill two pots with the same damp soil and stand them in the sun. Leave one bare. Cover the soil of the other with dry leaves. In the bare pot the dry part grows deeper each day, though the Sun touches only the top. The soil under the leaves stays damp. How does water from lower down in the bare pot get out? And why do the leaves make a difference?",
+  "again": "Bare soil in a pot dries deeper each day, though the Sun touches only the top. Soil under dry leaves stays damp. How does the water from lower down get out, and why do the leaves help?",
+  "answer": "Water clings to the grains of soil and climbs up through the narrow gaps between them, against gravity. This is called capillary rise. At the top, the Sun and the wind turn the water into vapour and carry it away, so water keeps climbing up from below. A cover of leaves shades the soil and keeps the wind off, so much less water escapes. Narrower gaps lift water higher, but more slowly.",
+  "text": "In this lesson you stand cups of gravel, sand and fine soil in a tray of water and watch what the water does. You find out what salt does to seeds, and how a cover of leaves saves water. Then you meet the bean plant and the bacteria in her roots, who together pull nitrogen out of the air and leave a field richer than before. You also learn why farmers across India grow a pulse, such as moong, after rice.",
   "art": "A child's hand dipping the corner of a dry cloth into a steel bowl of water, with a dark wet line climbing up the cloth, and a pot of soil with a mulch of dry leaves beside the bowl."
  },
  "outcomes": [

@@ -7,7 +7,9 @@
   "art": "A girl of 7 sitting still on a mat in a flat with her eyes shut, one hand raised with fingers counting, while a ceiling fan turns, a crow sits on the window ledge and a gecko rests on the wall."
  },
  "intro": {
-  "hook": "Can you hear the fan right now? Could you hear it a minute ago?",
+  "hook": "The fan hums all evening, and most of the time you do not hear it. Then the power goes, the fan stops, and at once you notice. Why do you stop hearing a fan that is still humming? And how can you notice it stop, if you were not hearing it?",
+  "again": "Why do you stop hearing a fan that is still humming, and yet notice at once when it stops?",
+  "answer": "Your ears take in far more than you notice, and the fan's sound reaches them all evening. Attention picks out a small part, so when you are busy you notice few sounds. A steady sound that does not change fades into the background, which is called getting used to it. A change is new, so you notice at once when the fan stops.",
   "text": "Stop and listen for ten seconds. You may hear the fan, the fridge, a horn on the road or a bird. Most of these sounds were there before you stopped. You were not noticing them. Being aware of something means you know or feel that it is there. So what decides which sounds you are aware of?",
   "art": "A child pausing over a notebook, eyes looking up, with small sound marks coming from a ceiling fan, a fridge and an open window."
  },

@@ -7,8 +7,10 @@
   "art": "A child stretching a rubber band with ink marks along a ruler, and above it a strip of sky running from a bright orange glow on the left to dark space with galaxies on the right."
  },
  "intro": {
-  "hook": "You walk into the kitchen and find a tumbler of milk on the counter. It is a little above room temperature. Nobody is there. Can you work out roughly when it was boiled? What would you need to know?",
-  "text": "You would need to know how fast hot milk cools, and how hot it is now. Then you could count backwards. Astronomers do the same with the whole universe. They measure how fast far galaxies are moving apart today and how cold space is today, and they count backwards. The count leads to a time when everything we can see was packed close together and very hot. That is the Big Bang theory. Today you will check the count yourself, and find out exactly where it stops working.",
+  "hook": "Astronomers say the universe is 1,380 crore years old. No person was alive then to watch, or to count the years. Think of a tumbler of warm milk left on the kitchen counter. Nobody saw it being boiled, yet you could make a fair guess at when that was. So how could anyone work out how old the whole universe is? What would they have to measure?",
+  "again": "Nobody was there to count the years. So how can astronomers work out how old the universe is?",
+  "answer": "Far galaxies are moving away from us, and a galaxy twice as far away moves off twice as fast. Dividing each galaxy's distance by its speed gives nearly the same time for all, about 14 billion years. The careful answer is 13.8 billion years, because the speed has not been perfectly steady. Back then everything we can see was packed closely and was very hot. The count does not reach the very first moment.",
+  "text": "Astronomers have a way to count backwards from what they can measure today. Today you will try such a count yourself with a rubber band, and find out exactly where it stops working.",
   "art": "A steel tumbler of milk on a kitchen counter with a faint wisp of steam, a wall clock, and a thought bubble holding a question mark."
  },
  "outcomes": [

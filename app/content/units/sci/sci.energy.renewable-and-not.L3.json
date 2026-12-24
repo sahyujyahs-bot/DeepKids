@@ -3,12 +3,14 @@
  "title": "Renewable and non-renewable energy: what runs out, what comes back, and who decides",
  "level": 3,
  "summary": {
-  "text": "A lump of coal and a gust of wind can both light the same bulb. So why do people say that one will run out and the other will not? In this lesson you sort energy sources by how fast they come back after we use them. You find that coal, oil and gas are sunlight caught long ago by living beings, and that wind, rain and firewood are sunlight caught this year. Then you test, with two bowls of beans, how a source that comes back can still run out when we take too fast.",
+  "text": "A lump of coal and a gust of wind can both light the same bulb. So why do people say that one will run out and the other will not? In this lesson you sort energy sources by how fast they come back after we use them. You find that coal, oil and gas are sunlight caught long ago by living beings, and that wind, rain and firewood are sunlight caught this year. Then you test, with two bowls of beans, when a store lasts and when it runs out.",
   "art": "A kitchen at dusk with one glowing bulb, and two faint paths leading to it: one from a black lump of coal and one from a white wind turbine on a hill."
  },
  "intro": {
-  "hook": "Look at a bulb, a fan or a phone charger in your home. The electricity in the wire looks the same every day. Can you tell, by looking, if it came from burning coal or from the wind?",
-  "text": "You cannot tell. Electricity from a coal power station and electricity from a wind turbine are exactly alike when they reach your wall. The difference lies far away, at the place where the energy was collected. Some of those places are being emptied. Others are filled again every morning. Today you will find out which is which, and why the answer is less simple than two boxes.",
+  "hook": "Two villages cook on firewood, each from its own forest. In both forests, new trees keep growing. After many years, one village still has its forest. The other village has no forest left. Why did one forest last and the other not? And could a heap of coal ever be made to last in the same way? Why do you think so?",
+  "again": "Two villages cut firewood from forests where trees keep growing. Why can one forest last and the other be used up? And could coal last in the same way?",
+  "answer": "Trees grow back within some years, so firewood is called renewable. But a source lasts only while we take from it more slowly than it comes back. A village that cuts ten trees a year when only four grow back will lose its forest. A village that takes no faster than the trees grow keeps its forest. Coal takes millions of years to form, so people cannot take it slowly enough for it to last.",
+  "text": "Electricity from a coal power station and electricity from a wind turbine are exactly alike when they reach your wall. The difference lies far away, at the place where the energy was collected. Some of those places are being emptied. Others are filled again every morning. Today you will find out which is which, and why the answer is less simple than two boxes.",
   "art": "A child looking closely at a wall socket, with a thought bubble showing a question mark between a coal heap and a wind turbine."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Nerves and hormones: the body's fast messages and slow messages",
  "level": 4,
  "summary": {
-  "text": "Your body does some things before you decide, and sends some messages through the blood. How fast are they? In this lesson you will test what your body does before you choose, time a hormone message with water, and see what makes your mouth water with a lemon.",
+  "text": "Your body does some things before you can decide, and other things only a long while after. Why? In this lesson you will test what your body does before you choose. You will time a slow message with two tumblers of water, and see what makes your mouth water with a lemon.",
   "art": "A child of nine pulling her hand back from a hot steel pot, with a thin yellow line drawn from her fingertip up her arm to her backbone and back to her arm muscle."
  },
  "intro": {
-  "hook": "You step on a sharp plastic brick in the dark. Your foot lifts before you can say 'ow'. You did not choose to lift it. So who told your leg to move?",
-  "text": "A nerve carried the message. It went from your foot to your spinal cord, which runs inside your backbone. The spinal cord sent a message straight back to your leg muscles. Your brain heard about it a moment later. A quick answer like this is called a reflex. Your body also sends slow messages. They are chemicals called hormones, and they travel in your blood. A hormone told your bones to grow this year. In this lesson you time a slow message with two tumblers of water. You also test a reflex with drops of lemon juice.",
+  "hook": "Your fingers touch a hot pot, and your hand has pulled away in less than a second. Now think of drinking two big tumblers of water. Your body does send the extra water out, but only a long while later. Both times, one part of your body had to tell another part what to do. Why is one message so quick, and the other so slow?",
+  "again": "Your hand pulls away from a hot pot in less than a second. After a big drink, your body sends the extra water out only a long while later. Why is one message so quick, and the other so slow?",
+  "answer": "The body has two ways to send a message. The hot pot message travels along nerves to the spinal cord and straight back to one muscle, in a fraction of a second. The message about the water is slower. The water must first get into the blood, and the message to the kidneys is a hormone, a chemical carried in the blood. Nerves suit quick, exact jobs, and hormones suit slow jobs that last or need the whole body.",
+  "text": "Today a helper claps near your face and strokes the sole of your foot, and you find out what your body does before you choose. Then, on two days, you time how long your body takes to answer a drink of water.",
   "art": "A bare foot lifting off a small plastic toy brick on a dark floor, with a child's surprised face above."
  },
  "outcomes": [

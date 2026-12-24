@@ -7,8 +7,10 @@
   "art": "A child pulling a puffed-up plastic bag out from under a bed, with a second child sitting very still on the bed with eyes closed, and a curtain moving at the window."
  },
  "intro": {
-  "hook": "Hold your hand in front of your face and look between your fingers. Can you see anything there? Now wave your other hand fast near your cheek. What did you feel?",
-  "text": "You saw nothing, but you felt something. That something is air. Air is all around us, but we cannot see it. In this lesson we catch air in a bag in every corner of the home. We find out when our skin can feel air, and when it cannot. And we watch what moving air can push.",
+  "hook": "Sit very still with the fan off. You feel nothing on your arms or your face. Now wave your hand fast near your cheek. You feel something on your cheek at once. What did you feel? Where was it when you were sitting still, and why could you not feel it then?",
+  "again": "You feel air on your cheek when you wave your hand, but not when you sit still. Where is the air when you sit still, and why can't you feel it then?",
+  "answer": "Air is there all the time, in every part of the room, even in places that look empty. Waving does not make air. It moves the air that was already there. We feel air when it moves against our skin, or when we move through it. When the air is still, it still touches us, but we do not notice it.",
+  "text": "What you felt on your cheek is called air. In this lesson we catch air in a bag in every corner of the home. We find out when our skin can feel air, and when it cannot. And we watch what moving air can push.",
   "art": "A child looking at her open hand with a puzzled face, while her other hand waves near her cheek and her hair lifts a little."
  },
  "outcomes": [

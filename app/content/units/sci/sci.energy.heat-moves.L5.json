@@ -3,12 +3,14 @@
  "title": "How heat moves: three ways working together, how to slow each one, and how the Sun's heat crosses empty space",
  "level": 5,
  "summary": {
-  "text": "An ice cube sits in the air of a room, and a second ice cube sits in water at the same temperature as that air. Which melts first, and why should there be any difference at all? In this lesson you race ice cubes in air, in still water and in stirred water, to learn why the path of heat matters. You follow conduction, convection and radiation as they work together, and learn how each can be slowed. Then you trace the Sun's heat across 15 crore kilometres of almost empty space.",
+  "text": "An ice cube sits in the air of a room, and a second ice cube sits in water at the same temperature as that air. Which melts first, and why should there be any difference at all? In this lesson you race ice cubes in air, in still water and in stirred water. You follow conduction, convection and radiation as they work together, and learn how each can be slowed. Then you trace the Sun's heat across 15 crore kilometres of almost empty space.",
   "art": "Three clear plastic bowls in a row, one empty with an ice cube on a dry saucer inside, one with an ice cube in still water, one with an ice cube in water being stirred with a spoon."
  },
  "intro": {
-  "hook": "Hold your open palm close to your cheek without touching it. Wait five slow breaths. Do you feel anything? Now blow gently across the same palm. What changed?",
-  "text": "Your cheek felt heat from your palm, though nothing touched. When you blew, your palm felt cooler, though your breath is warm. Heat was moving both times, by different routes. Today you will find out what those routes are, which one is at work where, and how fast each one carries heat.",
+  "hook": "A bowl of water has stood in your room all day, so the water is exactly as warm as the air. Put one ice cube on a dry plastic lid in that air. Drop another ice cube into the water. The air and the water are equally warm. So will the two cubes melt equally fast? If not, why should there be any difference?",
+  "again": "Air and water in one room are equally warm. Will an ice cube in the air and an ice cube in the water melt equally fast? Why, or why not?",
+  "answer": "Heat moves into both cubes, because both the air and the water are warmer than the ice. The temperature tells which way heat goes, but not how fast. Water conducts heat more than 20 times better than still air, and each spoonful of water carries far more heat. So the cube in water should melt many times sooner. Stirring makes it sooner still, because it thins the still layer of cooled water around the cube.",
+  "text": "Heat has more than one route. Today you will find out what those routes are, which one is at work where, and how fast each one carries heat.",
   "art": "A child holding a palm a finger-width from one cheek, with faint wavy lines between palm and cheek."
  },
  "outcomes": [

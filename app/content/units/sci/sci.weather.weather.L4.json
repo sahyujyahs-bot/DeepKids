@@ -7,8 +7,10 @@
   "art": "Two children on a phone call, one in a dry mountain town with a line of crisp dry clothes, one on a humid coast with dripping clothes, and the same thermometer reading beside each."
  },
  "intro": {
-  "hook": "Breathe out slowly onto the back of your hand. Now breathe out the same way onto a cold steel tumbler. Your hand stays dry, and the tumbler turns misty. Where was that water a second ago?",
-  "text": "The water was in your breath all along, as a gas you cannot see. The air in your room has water in it too, and it also has a temperature and a push. These three things change from hour to hour and from place to place, and together they make most of what we call weather. Today you will find out what each one is, and how one crowd of tiny moving particles gives all three.",
+  "hook": "On a May afternoon the thermometer reads 34 degrees in Jaipur. It reads 34 degrees in Kochi too. In Jaipur, a wet towel on the line is dry within the hour. In Kochi, the same towel is still damp at night, and people feel much hotter and stickier. The two thermometers agree. So what is different about the air in Kochi, and why does it make the same 34 degrees feel hotter?",
+  "again": "Jaipur and Kochi are both at 34 degrees, yet Kochi feels far hotter and wet things stay wet. What is different about the air, and why does it change how hot you feel?",
+  "answer": "The air always has water in it as a gas called water vapour, and at each temperature there is a limit. Kochi's air is humid, close to that limit, so water leaves a towel or skin slowly, like the cloth under the vessel. Sweat cools a body only as it evaporates, so in Kochi the body's heat leaves slowly. A thermometer measures only temperature. How hot a day feels is made by a body and the air together.",
+  "text": "A thermometer gives one number for the air. Two more numbers describe the air as well. All three change from hour to hour and from place to place, and together they make most of what we call weather. Today you will find out what each one is, and how one crowd of tiny moving particles gives all three.",
   "art": "A child breathing onto a steel tumbler, with a small misty patch on the steel and a dry hand beside it."
  },
  "outcomes": [

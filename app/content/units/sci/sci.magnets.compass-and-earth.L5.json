@@ -7,8 +7,10 @@
   "art": "A compass on a home floor plan with small arrows, and beside it a cut-open Earth with swirling liquid iron and a robin and a sea turtle above. Simple bright drawing, labels: 'compass', 'liquid iron'."
  },
  "intro": {
-  "hook": "Put a compass on the floor and wait until the needle settles. Now bring a steel plate near it. The needle swings away from north. Take the plate away and the needle swings back. What did the needle just tell you?",
-  "text": "The needle did not stop caring about north. It answered to the plate as well. A compass answers to every bit of magnetism near it, all at once. Today you will map that magnetism in a room, and change it with steel and with a coil of wire. Then you will ask where the Earth's share of it comes from. The answer lies about 2,900 kilometres under your feet. It reaches far out into space. And many living beings read it, in ways that science has not yet worked out.",
+  "hook": "Put a compass on the floor and wait until the needle settles. Now bring a steel plate near it. The needle swings away from north. Take the plate away, and the needle swings back. North did not move, and the plate never touched the needle. So why did the needle turn? What is a compass needle really showing?",
+  "again": "A steel plate held near a compass makes the needle swing away from north. Why? What is a compass needle really showing?",
+  "answer": "A compass needle is a small magnet, and it lies along the magnetic field at its own spot. That field is a sum: the Earth's field added to the field of any steel, magnet or current nearby. The steel plate acts as a weak magnet, so the total changes and the needle turns. The Earth's own part is weak, and churning liquid iron deep in the Earth makes it all the time.",
+  "text": "Today you will map what a compass shows at many spots in one room, and change it with steel and with a coil of wire. Then you will ask where the Earth's own magnetism comes from. The answer lies about 2,900 kilometres under your feet. It reaches far out into space. And many living beings read it, in ways that science has not yet worked out.",
   "art": "A child lying on the floor watching a compass needle swing between a steel plate and a magnet."
  },
  "outcomes": [

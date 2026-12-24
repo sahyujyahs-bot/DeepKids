@@ -7,8 +7,10 @@
   "art": "A child's hands on a table holding two wires that join an AA cell to a small glowing torch bulb in a holder, one wire coiled like a spring."
  },
  "intro": {
-  "hook": "Here is a cell, a small bulb and two wires. Can you make the bulb shine using only these?",
-  "text": "Most children try one wire first, and the bulb stays dark. With two wires joined the right way, it shines. Then a new question comes up. Does it matter how the wires lie? In this lesson you build your first circuit. You twist, coil and knot the wires, and find out what the bulb really needs. You look inside a bulb at the thin wire that glows. And you find out why a cell, a bulb and a plug each need two metal parts.",
+  "hook": "Stand a small torch bulb on top of a cell, so that the two touch. The cell is new and the bulb is good. Still the bulb stays dark. Why is touching not enough? What does the bulb need before it will shine?",
+  "again": "A good bulb standing on a new cell stays dark. Why is touching not enough, and what does the bulb need before it will shine?",
+  "answer": "Electricity must flow out of one end of the cell, through the bulb, and back into the other end. That complete ring is called a circuit. A bulb that only stands on the cell is joined to one end, so there is no path back to the other end. Any gap in the ring makes the bulb go dark at once. The wires can be coiled or knotted, as long as the metal path is unbroken.",
+  "text": "First you find your own way to make the bulb shine, with a cell and two wires. Then a new question comes up. Does it matter how the wires lie? In this lesson you build your first circuit. You twist, coil and knot the wires, and find out what the bulb really needs. You look inside a bulb at the thin wire that glows. And you find out why a cell, a bulb and a plug each need two metal parts.",
   "art": "A cell, a small bulb in a holder and two red and black wires lying apart on a wooden table, with a child's hand reaching for them."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "Two children facing each other across a floor mat with small piles of chana, a steel katori of chana between them and a sheet with a column headed 'both piles added'."
  },
  "intro": {
-  "hook": "Cut one dosa into two pieces for two people. If your piece gets bigger, what happens to the other piece? Now think of teaching a friend a song you know. After you teach it, how much of the song do you have left?",
-  "text": "With the dosa, a bigger piece for you means a smaller piece for the other person. With the song, your friend gains the whole song and you lose nothing. These are two different kinds of sharing, and people mix them up all the time. Many arguments, at home and between countries, come from treating a song as if it were a dosa. Today you will learn a simple test to tell the two kinds apart. All you need to do is add.",
+  "hook": "Cut one dosa into two pieces for two people. If your piece gets bigger, the other piece gets smaller. Now teach a friend a song you know. Your friend has the whole song, and you still have all of it. So when does one person getting more mean that another gets less, and when does it not? How could you tell which kind you are in?",
+  "again": "When does one person getting more mean that another person gets less, and when does it not? How can you tell?",
+  "answer": "With the dosa the total is fixed. Add both pieces before and after and the sum is the same, so more for one means less for the other. With the song the total grows, because afterwards both friends have it, and a swap or working together can make a total grow too. To tell the kinds apart, add up what everyone has before and after. People often take the total as fixed without checking.",
+  "text": "These are two different kinds of sharing, and people mix them up all the time. Many arguments, at home and between countries, come from treating a song as if it were a dosa. Today you will play two short games with a handful of chana, and learn to tell the two kinds apart.",
   "art": "A dosa cut into two unequal pieces on a plate, and beside it two children singing the same song with identical music notes above each."
  },
  "outcomes": [

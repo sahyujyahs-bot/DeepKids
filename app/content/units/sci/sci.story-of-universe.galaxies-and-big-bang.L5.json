@@ -3,12 +3,14 @@
  "title": "Galaxies, the Big Bang and the expanding universe: the ladder of distances under every claim, and where the rungs disagree",
  "level": 5,
  "summary": {
-  "text": "How far away is a rooftop you have never walked to? In this lesson you find out with a ruler, your own paces and your thumb, each one checked against the one before. Astronomers measure the universe in the same way, rung by rung, from a radar echo off Venus to exploding stars in far galaxies. Every large claim about the cosmos, that it is expanding, that it began hot, that most of it is unseen, that it has a future we can guess, rests on that ladder. Today two ways of climbing it give different answers, and nobody yet knows why.",
+  "text": "How far away is a rooftop you have never walked to? In this lesson you find out with a ruler, your own paces and your thumb. Then you follow how astronomers found the distances to the stars and to far galaxies. Every large claim about the cosmos rests on those distances: its expanding, its hot beginning, its unseen part and its future. Today two ways of measuring them disagree, and nobody yet knows why.",
   "art": "A child at a window holding a thumb up at arm's length towards a far rooftop, with a ruler and a line of footprints on the floor behind."
  },
  "intro": {
-  "hook": "Hold your thumb up at arm's length and close one eye. Now switch eyes. Your thumb jumps sideways against the wall behind it. Why does it jump, and what could you work out from the size of the jump?",
-  "text": "Your two eyes look from two places, so each sees the thumb against a different bit of wall. The nearer the thumb, the bigger the jump. That jump is the first rung of the ladder astronomers use to measure the universe. Other lessons tell the story of the Big Bang, of galaxies, of dark matter and of how it all might end, each at length. This lesson is the bridge between them. It asks one question of all of them: how do we know how far away anything is?",
+  "hook": "Look out of a window at a building across the town. You could walk there and count your steps. Now look up at a star. Nobody has ever travelled to a star, and no measuring tape reaches one. Yet astronomers say how far away the stars and the galaxies are. How can anyone measure the distance to something they can never go to? And how sure can they be of the answer?",
+  "again": "Nobody has ever travelled to a star or a galaxy. How can anyone measure how far away they are, and how sure can they be of the answer?",
+  "answer": "Nobody measures a far distance directly. Astronomers measure something near, such as the distance to the Sun, and use it to find the next distance. A near star shifts against far stars as the Earth moves, and the shift gives its distance. Farther out they use stars and explosions of known true brightness, and compare that with how bright they look. Each step leans on the one below, so a small error low down carries to the top.",
+  "text": " Other lessons tell the story of the Big Bang, of galaxies, of dark matter and of how it all might end, each at length. This lesson is the bridge between them. It asks one question of all of them: how do we know how far away anything is?",
   "art": "A child's face with one eye closed and a thumb held up, drawn twice, with the thumb appearing against two different places on a far wall."
  },
  "outcomes": [

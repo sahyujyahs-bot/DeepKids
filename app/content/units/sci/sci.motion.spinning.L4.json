@@ -3,12 +3,14 @@
  "title": "Going round: what keeps a thing in a circle, and why it flies off straight when the pull stops",
  "level": 4,
  "summary": {
-  "text": "Whirl a bag on a string twice as fast and the string pulls about four times as hard. Let go, and it flies off straight. In this lesson you will whirl a sock on a string, test the speed for each pull, and see which coin on a turntable slides off first.",
+  "text": "Whirl a bag on a string twice as fast and the string pulls about four times as hard. Let go, and the bag flies off, but which way? In this lesson you will whirl a sock on a string, test the speed for each pull, and see which coin on a turntable slides off first.",
   "art": "A girl in a hall whirling a small cloth bag on a string around her hand, with a dotted straight line showing where the bag would fly if the string were let go."
  },
  "intro": {
-  "hook": "Whirl a small bag on a string. Your fingers feel a pull, and the faster you whirl, the stronger the pull gets. Now let go. Does the bag fly straight on, curve round, or go outward? Nobody pushes the bag outward, so why do your fingers feel a pull at all?",
-  "text": "The string pulls the bag towards your hand all the time. That pull bends the bag's path into a circle. When the pull stops, the bag goes straight on. In this lesson you measure how the pull changes with speed, you slide coins off a turntable, and you watch a spin dryer throw water out through its holes. You find out why a car slows for a bend, why a lab spins blood and a dairy spins milk, and why the Moon keeps falling towards the Earth without ever getting closer.",
+  "hook": "Whirl a small bag round and round on a string. Your fingers feel the string tugging the whole time. Whirl faster, and the tug gets much stronger. The bag is only going round and round. So why does the string have to tug all the time, and harder when the bag goes faster? And at the moment you let go, which way will the bag go: outward, away from your hand, or some other way? Why?",
+  "again": "A bag whirls round on a string, and the string tugs your fingers the whole time, harder when the bag goes faster. Why does it have to tug like that, and which way does the bag go when you let go, and why that way?",
+  "answer": "A moving thing keeps going straight unless something changes its path. The string pulls the bag towards your hand at every moment, and that pull bends the path into a circle. The pull changes the bag's direction and does not make it faster or slower. A faster bag must change direction more quickly, so it needs a much bigger pull. Let go, and nothing bends the path, so the bag goes straight on the way it was moving, and not outward.",
+  "text": " In this lesson you measure how the pull changes with speed, you slide coins off a turntable, and you watch a spin dryer throw water out through its holes. You find out why a car slows for a bend, why a lab spins blood and a dairy spins milk, and why the Moon keeps falling towards the Earth without ever getting closer.",
   "art": "A cloth bag on a string whirling around a pen held in a child's hand, with a few coins hanging from the other end of the string."
  },
  "outcomes": [

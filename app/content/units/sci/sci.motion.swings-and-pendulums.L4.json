@@ -3,11 +3,13 @@
  "title": "Swings and pendulums: how a swing trades height for speed",
  "level": 4,
  "summary": {
-  "text": "A bag of coins on a thread never swings back higher than where it started, even when a pencil stops the thread halfway. In this lesson you will test this, see how far a box slides when a bag falls from higher up, and time many swings with a stopwatch.",
+  "text": "A bag of coins swings on a thread, and then a pencil catches the thread halfway. How high does the bag climb each time? In this lesson you will test this, see how far a box slides when a bag falls from higher up, and time many swings with a stopwatch.",
   "art": "A bag of coins on a thread swinging past a pencil peg stuck out from a wall, with a horizontal pencil line on the wall showing that the bag rises to the same height on both sides."
  },
  "intro": {
-  "hook": "Hold a bag of coins on a thread at the height of your chin. Let go, without pushing. The bag swings down and across, and climbs up the other side. Does it come back as high as your chin, higher, or lower? Now put a pencil in the way of the thread, so the thread catches on it halfway down. Will the bag still climb as high?",
+  "hook": "Hold a bag of coins on a thread at the height of your chin. Let go, without pushing. The bag swings down, climbs up the other side and swings back towards you. Now put a pencil in the way, so the thread catches on it halfway down. The bag whips round in a tighter curve. How high can the bag climb each time, and what decides that?",
+  "again": "A bag of coins on a thread is let go from chin height, first freely and then with a pencil catching the thread. How high can the bag climb each time, and what decides that?",
+  "answer": "As the lifted bag falls, its height turns into speed, and the bag is fastest at the bottom. As it climbs, the speed turns back into height. So it stops at nearly the height it started from, and never higher. The pencil changes the path, but only how far the bag fell decides how high it climbs. It comes back a tiny bit lower, because the air and the pivot take a little as warmth.",
   "text": "An earlier unit on pendulums showed that the length of the thread sets the beat. This lesson asks a different question. Where does a swing get its speed, and where does that speed go? Guess now whether the bag will climb as high when a pencil catches its thread, and write your guess down. You will test it in the first experiment, the Peg Test.",
   "art": "A child's hand letting go of a bag of coins on a thread beside a wall with a pencil line marked at the starting height."
  },

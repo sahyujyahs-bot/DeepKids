@@ -7,8 +7,10 @@
   "art": "A child at a window with a phone showing a rain forecast, and behind her a faint ladder of balloon, satellite and computer."
  },
  "intro": {
-  "hook": "Roll a marble down a tilted tray with a few round blocks in the way. Now roll it again from a spot only a finger-width away. Does it end up in the same place?",
-  "text": "Often it does not, and nothing was added to the second roll. Each block made the small gap between the two paths a little bigger. The air behaves in a similar way. Tomorrow's weather is worked out from today's readings of the air, and no reading is ever perfectly exact. A tiny error in the readings can grow into a big error in the forecast. Today you will find out which readings a forecast needs and where they come from. You will see how a computer turns them into a forecast. You will also see why a careful forecaster says how sure she is, as well as what she expects.",
+  "hook": "A weather office has satellites, balloons and some of the fastest computers in the world. What it says about tomorrow's weather is usually right. Now ask it something else. Will it rain on your birthday, three weeks from today? No weather office in the world can tell you. Why can the same computers tell tomorrow's weather well, and not the weather three weeks ahead?",
+  "again": "The best computers can tell tomorrow's weather well. Why can they not tell the weather of one day three weeks ahead?",
+  "answer": "A forecast is worked out from readings of the air, taken at many places at one moment. No reading is exact, and some places have no readings at all. A computer model moves the whole sky ahead a few minutes at a time, thousands of times. A tiny difference at the start grows at every step, though the rules are exact. After about two weeks the forecasts look nothing alike, so forecasters run many and give a chance.",
+  "text": "Today you will find out which readings a forecast needs and where they come from. You will see how a computer turns them into a forecast. You will also see why a careful forecaster says how sure she is, as well as what she expects.",
   "art": "A marble on a tilted tray with three round blocks, two thin paths from nearly the same start ending far apart."
  },
  "outcomes": [

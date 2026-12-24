@@ -530,6 +530,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.5": {
+  "src": "media/img/sci.habitats.lands-and-lives.L5/spot.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.282,
+  "crop": [
+   0.0,
+   0.156,
+   0.8119,
+   0.844
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.habitats.lands-and-lives.L5/story.0.webp",
   "drawn": true,

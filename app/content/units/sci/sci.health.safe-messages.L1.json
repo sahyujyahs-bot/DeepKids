@@ -3,12 +3,14 @@
  "title": "Safe messages: who can I trust?",
  "level": 1,
  "summary": {
-  "text": "A note says there is a sweet under your pillow. Is the note true, when you cannot tell by looking at it? In this lesson you find out how messages reach you, and that a message can be true, mistaken, false or unkind. You learn what to do with a message that feels odd or scary: stop, and tell a grown-up you trust. You choose your own trusted grown-ups and learn the number 112.",
+  "text": "A note says there is a sweet under your pillow. Is the note true? In this lesson you find out how messages reach you, and that a message can be true, mistaken, false or unkind. You learn what to do with a message that feels odd or scary. You choose your own trusted grown-ups and learn the number 112.",
   "art": "A child holding a folded paper note and looking toward a pillow, with a question mark above the note."
  },
  "intro": {
-  "hook": "Ask your grown-up to say, in a calm voice, 'There is an elephant in the kitchen.' Do you believe it? How could you find out?",
-  "text": "Those words were a message. You heard them clearly, and they were not true. You found that out by going to look, or because you know your kitchen. Today you will learn how messages travel, and why you cannot always tell a true one from a false one. You will also choose the grown-ups you can tell about any message.",
+  "hook": "Two notes lie on the table. The first note says there is a sweet under the cushion. The second note says there is a sweet in your school bag. One note is true and one is false. Both are written with the same pencil on the same paper. How could you find out which note is true? And what would you do about a note that you had no way to check?",
+  "again": "Two notes look just the same, in the same pencil on the same paper, but only one of them is true. How could you find out which is true? And what would you do about a note that you had no way to check?",
+  "answer": "A true message and a false one can look and sound just the same, so you cannot be sure by reading them. The name on a message does not prove who sent it. To find out, you go and look, or you ask someone you trust. If a message asks you to go somewhere, keep a secret or give something, you stop. You tell a trusted grown-up before you do anything.",
+  "text": "Now ask your grown-up to say, in a calm voice, 'There is an elephant in the kitchen.' Those words are a message. You hear them clearly. Are they true? Today you will learn how messages travel, and you will test six notes of your own. You will also choose the grown-ups you can tell about any message.",
   "art": "A grown-up and a child peeping round a kitchen door, with a small thought-bubble elephant fading away."
  },
  "outcomes": [

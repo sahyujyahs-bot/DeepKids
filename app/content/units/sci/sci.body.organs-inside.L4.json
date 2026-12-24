@@ -3,12 +3,14 @@
  "title": "Heart and lungs on the clock: who sets the pace, and who holds it back?",
  "level": 4,
  "summary": {
-  "text": "A heart left on its own beats faster than yours does while you sit still. So what holds it back? In this lesson you will count your pulse before, during and after exercise, measure how far your chest moves as you breathe, and play a card game about which body jobs you can take over.",
+  "text": "Your heart and your lungs work all day and all night, and you hardly ever think about them. So who sets their pace? In this lesson you will count your pulse before, during and after exercise, measure how far your chest moves as you breathe, and play a card game about which body jobs you can take over.",
   "art": "A child sitting on a stair with two fingers on her wrist and a stopwatch beside her, while a faint drawing of her heart and lungs glows through her chest."
  },
  "intro": {
-  "hook": "Put two fingers on your wrist and count the beats for 15 seconds. Now hold your breath for five seconds. Which could you stop if you really wanted to: your heartbeat or your breathing?",
-  "text": "You can hold your breath, and you can breathe out slowly or sing a long note. You cannot decide to stop your heart. Yet both organs work all day and all night without you thinking about them. Why can you take over one and not the other? And what is your heart doing while you sit still and do nothing?",
+  "hook": "Sit still and feel your pulse at your wrist. Now hold your breath for five seconds. You can hold your breath, breathe slowly, or sing one long note. But try to slow your heart just by deciding, and it hardly changes. Both of them go on all night while you sleep. So why can you take over your breathing, and not your heartbeat?",
+  "again": "Your heart and your breathing both go on all night without you. Why can you take over your breathing when you want to, and not your heartbeat?",
+  "answer": "Breathing is done by muscles, the diaphragm and the rib muscles. Nerve cells in the brainstem keep their rhythm going without you. The thinking part of the brain can also send signals to the same muscles for a while. The heart is different: a patch of cells in the heart, the pacemaker, starts every beat by itself, without waiting for the brain. Nerves only slow that beat or speed it, like a brake and a pedal, and you cannot order those nerves directly.",
+  "text": "What is your heart doing while you sit still and do nothing? Today you will count your pulse before, during and after step-ups. You will also measure how far your chest moves as you breathe.",
   "art": "A boy holding his nose and puffing out his cheeks, next to a drawing of a heart with a clock face on it."
  },
  "outcomes": [

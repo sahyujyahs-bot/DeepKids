@@ -7,8 +7,10 @@
   "art": "A table with a fact card in the middle, three people of different ages each holding a hidden choice slip, and beside the table a mouse, a bee, a cotton plant and an empty chair."
  },
  "intro": {
-  "hook": "Here are two questions. 'Does this syrup stop a cough?' 'Should the syrup be tried on a rabbit before a child drinks it?' Which one could you answer with a test? What would you need for the other one?",
-  "text": "The first question asks what is true. You could give the syrup to some people, give plain sugar water to others, and count the coughs. The second question asks what we should do. Counting coughs cannot answer it alone, because it also depends on what we care about: the child's safety, the rabbit's pain, and who gets to decide. Scientists meet questions of this second kind every working day. Today you will meet two of the biggest, and you will try out a careful way of talking about them.",
+  "hook": "A new cough syrup is ready. A test can show whether it stops a cough: give it to some people, and count the coughs. Now two doctors, who both know every fact about the syrup, start to argue. One says it should be tried on a rabbit before a child drinks it. The other says it should not. Why can't a test settle their argument too? And how can two people who know the same facts still choose differently?",
+  "again": "A test can show whether a syrup stops a cough. Why can't a test also settle whether the syrup should be tried on a rabbit first? And how can two people who know the same facts still choose differently?",
+  "answer": "A test can settle what is true, such as whether the syrup stops a cough. Most thinkers hold that what we should do also needs a judgement about what matters, which no instrument reads. People care about things such as health and other living beings, and these are called values. Most people hold the same values but put them in a different order, so the same facts lead to different choices. Finding the facts first shows what the disagreement is really about.",
+  "text": "Scientists meet arguments like this one every working day. Today you will meet two of the biggest, and you will try out a careful way of talking about them.",
   "art": "Two cards side by side: one shows a spoon of syrup and a tally of coughs, the other shows a rabbit and a child with a question mark between them."
  },
  "outcomes": [
