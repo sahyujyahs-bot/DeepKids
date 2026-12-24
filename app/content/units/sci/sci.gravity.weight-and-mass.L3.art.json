@@ -699,6 +699,11 @@
    0.935
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.gravity.weight-and-mass.L3/spot.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.3": {
   "src": "media/img/sci.gravity.weight-and-mass.L3/spot.3.webp",
   "drawn": true,
@@ -709,6 +714,11 @@
    0.7875,
    0.7483
   ]
+ },
+ "spot.5": {
+  "src": "media/img/sci.gravity.weight-and-mass.L3/spot.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "spot.6": {
   "src": "media/img/sci.gravity.weight-and-mass.L3/spot.6.webp",

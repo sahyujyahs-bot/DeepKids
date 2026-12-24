@@ -321,6 +321,16 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.motion.kinds-of-motion.L1/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "spot.1": {
+  "src": "media/img/sci.motion.kinds-of-motion.L1/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.3": {
   "src": "media/img/sci.motion.kinds-of-motion.L1/spot.3.webp",
   "drawn": true,

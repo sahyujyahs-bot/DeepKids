@@ -485,6 +485,16 @@
    0.9101
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.mind.thinking-and-memory.L3/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "spot.3": {
+  "src": "media/img/sci.mind.thinking-and-memory.L3/spot.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.4": {
   "src": "media/img/sci.mind.thinking-and-memory.L3/spot.4.webp",
   "drawn": true,

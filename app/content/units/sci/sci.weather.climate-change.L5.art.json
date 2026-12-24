@@ -355,6 +355,17 @@
    0.87
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.weather.climate-change.L5/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.325,
+  "crop": [
+   0.0,
+   0.0793,
+   0.9155,
+   0.9207
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.weather.climate-change.L5/spot.3.webp",
   "drawn": true,
