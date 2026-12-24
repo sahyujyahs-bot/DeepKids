@@ -1,0 +1,86 @@
+{
+  "sci.electricity.simple-circuits": [
+    {
+      "id": "one-cell-one-wire",
+      "title": "One cell, one wire, one bulb",
+      "why": "Move one wire and the bulb to find the only arrangements that make a complete loop through the bulb's tip and side."
+    }
+  ],
+  "sci.electricity.special-materials": [
+    {
+      "id": "one-way-gate",
+      "title": "The one-way gate",
+      "why": "Turn the cell round and see electrons and holes meet and give light one way, and pull apart the other way."
+    }
+  ],
+  "sci.electricity.static-and-charge": [
+    {
+      "id": "storm-lightning",
+      "title": "Lightning, then thunder",
+      "why": "Move the storm nearer or further and count the seconds between the flash and the thunder to find how far away it is."
+    }
+  ],
+  "sci.light.living-light": [
+    {
+      "id": "dive-dark-sea",
+      "title": "Dive into the dark sea",
+      "why": "Dive from the sunlit top to 2,000 metres, watch the colours of sunlight go out one by one, and meet beings who make their own light."
+    }
+  ],
+  "sci.light.refraction": [
+    {
+      "id": "coin-in-the-cup",
+      "title": "The coin that appears",
+      "why": "Pour water into a cup and a hidden coin comes into view, because light bends as it leaves the water."
+    }
+  ],
+  "sci.light.what-is-light": [
+    {
+      "id": "eight-minute-wait",
+      "title": "The 8-minute wait",
+      "why": "Follow a flash of light from the Sun past Mercury and Venus to the Earth, and see why we always see the Sun as it was 8 minutes ago."
+    }
+  ],
+  "sci.sound.waves": [
+    {
+      "id": "grain-on-the-wave",
+      "title": "Puffed rice on a wave",
+      "why": "Watch a grain of puffed rice go round in a small circle while the wave runs on: a wave carries energy, not water."
+    }
+  ],
+  "sci.forces.fields": [
+    {
+      "id": "which-way-is-down",
+      "title": "Which way is down?",
+      "why": "Carry a plumb line from pole to pole: down is always towards the Earth's centre, and the pull is slightly stronger near the poles."
+    }
+  ],
+  "sci.forces.flight": [
+    {
+      "id": "soar-on-thermal",
+      "title": "Soaring on rising air",
+      "why": "Set how fast warm air rises and how tight a cheel circles, and see when the bird climbs without flapping and when they sink."
+    }
+  ],
+  "sci.planet-earth.maps-and-directions": [
+    {
+      "id": "birds-eye-room",
+      "title": "A room from above",
+      "why": "Fly up over a room until the bed is a rectangle and the table a circle, then squash it flat to make a map."
+    }
+  ],
+  "sci.planet-earth.volcanoes-and-earthquakes": [
+    {
+      "id": "sticking-fault",
+      "title": "The sticking fault",
+      "why": "Let the years run on a stuck fault: the land bends, then slips, at times nobody can tell in advance, with many small slips and few big ones."
+    }
+  ],
+  "sci.patterns-symmetry.symmetry-in-nature": [
+    {
+      "id": "fold-or-turn",
+      "title": "Fold or turn",
+      "why": "Turn a copy of a flower, a kolam, a pinwheel and a leaf, and fold each in half, to find which symmetries each shape has."
+    }
+  ]
+}
