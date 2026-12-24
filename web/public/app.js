@@ -15754,11 +15754,11 @@ function simMount(host) {
   const sim = SIMS[host.dataset.sim],
     all = (host.dataset.all || "").split(",").filter((id) => SIMS[id]);
   host.classList.remove("fxvid");
-  host.innerHTML = `<div class="sim3d"><canvas class="simcv" role="img" aria-label="${esc(sim.title)}"></canvas></div>${
+  host.innerHTML = `<div class="sim3d"><canvas class="simcv" role="img" aria-label="${esc(sim.title)}"></canvas><details class="simcue" open><summary>What is happening</summary><p class="simsay" aria-live="polite"></p></details></div>${
     all.length > 1
       ? `<div class="row">${all.map((id) => `<button class="chip" data-fx="simpick" data-sim="${esc(id)}" aria-pressed="${id === host.dataset.sim}">${esc(SIMS[id].title)}</button>`).join("")}</div>`
       : ""
-  }<p class="mosay simsay" aria-live="polite"></p><div class="simctl"></div><div class="row"><button class="btn soft sm" data-fx="simreset">Start again</button></div>`;
+  }<div class="simctl"></div><div class="row"><button class="btn soft sm" data-fx="simreset">Start again</button></div>`;
   simStart(host, sim);
 }
 function simPick(b) {
@@ -15784,8 +15784,15 @@ async function simBoard(host) {
 function simReset(b) {
   const host = b.closest(".fxsim");
   host.simStop?.();
-  host.querySelector(".sim3d").innerHTML =
-    `<canvas class="simcv" role="img" aria-label="${esc(SIMS[host.dataset.sim].title)}"></canvas>`;
+  const pic = host.querySelector(".sim3d");
+  for (const el of pic.querySelectorAll(":scope > :not(.simcue)")) el.remove();
+  pic.prepend(
+    Object.assign(document.createElement("canvas"), {
+      className: "simcv",
+      role: "img",
+      ariaLabel: SIMS[host.dataset.sim].title,
+    }),
+  );
   host.querySelector(".simctl").innerHTML = "";
   simSays(host, "");
   simStart(host, SIMS[host.dataset.sim]);
