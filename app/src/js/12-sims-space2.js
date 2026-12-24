@@ -19,10 +19,17 @@ const sp2Sun = (S, r, [x, y, z] = [0, 0, 0]) => {
   S.sun.intensity = 0;
   return g;
 };
-// where the child looks from, what at, and how near and far the view may go
-const sp2View = (S, at, from, near, far) => {
-  S.orbit.target.set(...at);
-  S.camera.position.set(...from);
+// where the child looks from, what at, and how near and far the view may go. The text panel covers the bottom of the
+// picture, so everything is moved up the screen by `lift` (a share of the picture's height)
+const sp2View = (S, at, from, near, far, lift = 0.17) => {
+  const { Vector3 } = S.T,
+    to = new Vector3(...at),
+    eye = new Vector3(...from),
+    way = to.clone().sub(eye).normalize(),
+    up = new Vector3(0, 1, 0).addScaledVector(way, -way.y).normalize(),
+    move = up.multiplyScalar(-lift * 2 * eye.distanceTo(to) * Math.tan(Math.PI / 8));
+  S.orbit.target.copy(to.add(move));
+  S.camera.position.copy(eye.add(move));
   S.orbit.minDistance = near;
   S.orbit.maxDistance = far;
 };
@@ -67,13 +74,13 @@ const sp2Times = (n, one) => (n === 1 ? `1 ${one}` : `${n} ${one}s`);
 // Jupiter's four big moons: name, days for one lap, how far out it is drawn, colour, and where on its lap it starts.
 // The true distances are about 6, 9, 15 and 26 times Jupiter's own radius, so the moons are drawn closer in than they are.
 const GALILEO_MOONS = [
-  ["Io", 1.77, 1.6, 0xf2d35c, 0.6],
-  ["Europa", 3.55, 2.4, 0xf1ece0, 2.4],
-  ["Ganymede", 7.15, 3.5, 0xc9b193, 4.1],
-  ["Callisto", 16.69, 5.2, 0xa0968a, 5.3],
+  ["Io", 1.77, 1.4, 0xf2d35c, 0.6],
+  ["Europa", 3.55, 2.1, 0xf1ece0, 2.4],
+  ["Ganymede", 7.15, 3.0, 0xc9b193, 4.1],
+  ["Callisto", 16.69, 4.3, 0xa0968a, 5.3],
 ];
-const GALILEO_R = 0.7; // how big Jupiter is drawn
-const GALILEO_STRIP = 7; // how far in front of Jupiter the "seen from Earth" row is drawn
+const GALILEO_R = 0.6; // how big Jupiter is drawn
+const GALILEO_STRIP = 5.8; // how far in front of Jupiter the "seen from Earth" row is drawn
 SIMS["galileo-four-dots"] = {
   title: "Galileo's four dots",
   run(S) {
@@ -92,9 +99,9 @@ SIMS["galileo-four-dots"] = {
       ),
       moons = GALILEO_MOONS.map(([name, , r, color]) => {
         const m = {
-          ball: sp2Ball(T, 0.17, color, true),
-          dot: sp2Ball(T, 0.17, color, true),
-          name: S.label(name, [0, 0, 0], 0.62),
+          ball: sp2Ball(T, 0.2, color, true),
+          dot: sp2Ball(T, 0.2, color, true),
+          name: S.label(name, [0, 0, 0], 0.85),
         };
         scene.add(m.ball, m.dot, spaceRing(T, r, color, 0.45));
         return m;
@@ -109,9 +116,11 @@ SIMS["galileo-four-dots"] = {
       drops,
       simRod(T, [-5.6, 0, GALILEO_STRIP], [5.6, 0, GALILEO_STRIP], 0.02, new T.MeshBasicMaterial({ color: 0x5a6a94 })),
     );
-    S.label("Jupiter", [0, 0, -1.15], 0.7);
-    S.label("Seen from Earth", [0, 0, GALILEO_STRIP + 1.7], 0.8);
-    sp2View(S, [0, 0, 2], [0, 17.5, 5.6], 6, 34);
+    S.label("Jupiter", [0, 0, -0.95], 0.75);
+    S.label("Jupiter again", [0, 0, GALILEO_STRIP - 0.95], 0.6);
+    S.label("Seen from Earth", [-3.6, 0, GALILEO_STRIP - 0.95], 0.75);
+    S.label("Moon dots", [3.7, 0, GALILEO_STRIP - 0.95], 0.75);
+    sp2View(S, [0, 0, 1.5], [0, 14, 10], 6, 34);
     let night = 2,
       more = false;
     const draw = () => {
@@ -123,7 +132,7 @@ SIMS["galileo-four-dots"] = {
           [x, , z] = sp2Round(r, start + (night / lap) * 6.2832),
           hidden = Math.abs(x) < GALILEO_R; // in front of Jupiter or behind it, the dot is lost in Jupiter's light
         m.ball.position.set(x, 0, z);
-        m.name.position.set(x, 0, z - 0.6);
+        m.name.position.set(x, 0, z - 0.5);
         m.dot.position.set(x, 0, GALILEO_STRIP);
         m.dot.visible = !hidden;
         at.setXYZ(i * 2, x, 0, z);
@@ -133,11 +142,11 @@ SIMS["galileo-four-dots"] = {
       at.needsUpdate = true;
       const lost = 4 - left - right;
       S.say(
-        `Night ${Math.floor(night) + 1}. Above: four moons go round Jupiter. Below: what a telescope on Earth shows, ${sp2Times(left, "dot")} left of Jupiter and ${right} right${lost ? `, with ${lost} hidden in front of Jupiter or behind it` : ""}. ${
+        `Night ${Math.floor(night) + 1}: ${left} dot${left === 1 ? "" : "s"} left of Jupiter, ${right} right${lost ? `, ${lost} hidden` : ""}. ${
           more
-            ? "One lap takes Io about 1.8 days, Europa 3.6, Ganymede 7.2 and Callisto 16.7: the nearer moon is the quicker. Simon Marius in Germany watched the same dots in the same weeks, and the four names come from him."
-            : "In 1610 Galileo saw the dots change places night after night, and worked out that they are moons going round Jupiter, not round the Earth."
-        } (Moons are drawn too big and too close in.)`,
+            ? "One lap: Io 1.8 days, Europa 3.6, Ganymede 7.2, Callisto 16.7. Simon Marius named them."
+            : "Galileo saw this in 1610: moons going round Jupiter. Moons drawn too big and close."
+        }`,
       );
     };
     const nightS = S.slider("Night", [0, 17, night, 0.02], "", (v) => {
@@ -167,8 +176,10 @@ SIMS["star-wobble"] = {
       coinStar = new T.Mesh(new T.CylinderGeometry(0.7, 0.7, 0.12, 32), new T.MeshBasicMaterial({ color: 0xffc83d })),
       coinPlanet = new T.Mesh(new T.CylinderGeometry(1, 1, 0.12, 32), new T.MeshBasicMaterial({ color: 0x5aa9ff })),
       side = new T.PerspectiveCamera(30, 1, 0.1, 100),
-      starName = S.label("Star", [0, 0, 0], 0.7),
-      planetName = S.label("Planet", [0, 0, 0], 0.7);
+      starName = S.label("Star", [0, 0, 0], 0.8),
+      planetName = S.label("Planet", [0, 0, 0], 0.8),
+      starPathName = S.label("Star's path", [0, 0, 0], 0.55),
+      planetPathName = S.label("Planet's path", [0, 0, 0], 0.55);
     star.add(sp2Ball(T, 0.6, 0xffc83d, true), spaceGlow(T, 0xffb040, 2.6), new T.PointLight(0xffffff, 8, 0, 0));
     S.sun.intensity = 0;
     // coins on a ruler that rests on a pencil: seen only in the small view (its own layer), drawn with no need of light
@@ -182,7 +193,7 @@ SIMS["star-wobble"] = {
     side.layers.set(2);
     side.position.set(0, 2.6, 9.5);
     side.lookAt(0, -0.1, 0);
-    S.inset(side, "Coins on a ruler", [0.02, 0.02, 0.3]);
+    S.inset(side, "Coins on a ruler", [0.02, 0.58, 0.25]);
     scene.add(
       spaceStars(T, 70),
       star,
@@ -194,7 +205,7 @@ SIMS["star-wobble"] = {
       simRod(T, [0, 0, -0.22], [0, 0, 0.22], 0.03, white),
     );
     S.label("Balance point", [0, 0, -0.75], 0.62);
-    sp2View(S, [-0.7, 0, 1.3], [-0.7, 10.6, 6.6], 5, 30);
+    sp2View(S, [-1.6, 0, 0.6], [-1.6, 12.2, 8.2], 5, 30);
     let share = 0.2, // the planet's mass, as a share of the star's
       turn = 0.6,
       hide = false,
@@ -214,6 +225,13 @@ SIMS["star-wobble"] = {
       // each name sits on the far side of its body from the balance point, so the names never meet
       starName.position.set(sx - Math.cos(turn) * 1.05, 0, sz + Math.sin(turn) * 1.05);
       planetName.position.set(px + Math.cos(turn) * (size + 0.5), 0, pz - Math.sin(turn) * (size + 0.5));
+      // each path is named at the side of its circle, where the two circles and their names stay clear of each other
+      const [tx, , tz] = sp2Round(planetOut, turn + Math.PI / 2),
+        [ux, , uz] = sp2Round(starOut, turn - Math.PI / 2);
+      planetPathName.position.set(tx * 1.08, 0, tz * 1.08 - 0.2);
+      starPathName.position.set(ux, 0, uz + 0.45);
+      starPathName.visible = starOut > 0.9;
+      planetPathName.visible = !hide;
       // the ruler copies the picture: the heavy coin near the pencil, the light coin far from it
       coinStar.position.set(-starOut * 1.4, 0.11, 0);
       coinPlanet.position.set(planetOut * 1.4, 0.11, 0);
@@ -221,16 +239,14 @@ SIMS["star-wobble"] = {
       const pct = Math.round(share * 100);
       S.say(
         hide
-          ? `From far away the planet is too dim to see. But the star goes round a small circle of its own. That wobble tells astronomers a planet is there, and how heavy.${more ? " The first planet of a Sun-like star was caught by its star's wobble, in 1995." : ""}`
-          : `The planet has ${pct}% of the star's mass. Both go round their balance point, on opposite sides of it: ${
-              pct > 85
-                ? "on circles of nearly the same size, like the two stars of a double star"
-                : "the heavy star on a small circle, the light planet on a big one"
-            }. The point itself is empty space. ${
+          ? `The dim planet is hidden, but its star still goes round a small circle. That wobble shows a planet is there, and how heavy.${more ? " A Sun-like star's first planet was found this way in 1995." : ""}`
+          : `The planet has ${pct}% of the star's mass. Both circle the balance point: ${
+              pct > 85 ? "on nearly equal circles" : "the heavy star on a small circle, the light planet on a big one"
+            }. ${
               more
-                ? "Jupiter has about a thousandth of the Sun's mass, so their balance point lies just above the Sun's surface, and the Sun wobbles very slightly."
-                : "Two coins on a ruler balance at the same place."
-            } (Sizes are not to scale.)`,
+                ? "Jupiter has a thousandth of the Sun's mass, so their balance point is just above the Sun's surface."
+                : "Coins on a ruler balance the same way."
+            } Sizes not to scale.`,
       );
     };
     S.slider("Planet's mass (share of the star's)", [1, 100, 20, 1], "%", (v) => {
@@ -255,7 +271,7 @@ SIMS["star-wobble"] = {
 };
 
 // ---- A message to Mars (sky.solar-system) -------------------------------------------------------------------------------
-const SIGNAL_AU = 2.5; // how big the Earth's path is drawn
+const SIGNAL_AU = 2.2; // how big the Earth's path is drawn
 const SIGNAL_MINUTES = 8.32; // minutes light takes to cross one Earth–Sun distance
 const SIGNAL_CRORE_KM = 14.96; // one Earth–Sun distance, in crore kilometres
 SIMS["signal-to-mars"] = {
@@ -269,9 +285,9 @@ SIMS["signal-to-mars"] = {
         new T.BufferGeometry().setFromPoints([new T.Vector3(), new T.Vector3()]),
         new T.LineBasicMaterial({ color: 0x9fe8b8, transparent: true, opacity: 0.6 }),
       ),
-      earthName = S.label("Earth", [0, 0, 0], 0.7),
-      marsName = S.label("Mars", [0, 0, 0], 0.7),
-      pulseName = S.label("message", [0, 0, 0], 0.6);
+      earthName = S.label("Earth", [0, 0, 0], 0.8),
+      marsName = S.label("Mars", [0, 0, 0], 0.8),
+      pulseName = S.label("Radio message", [0, 0, 0], 0.65);
     pulse.add(sp2Ball(T, 0.09, 0xb6ffce, true), spaceGlow(T, 0x7dffb0, 0.9));
     way.frustumCulled = false;
     sp2Sun(S, 0.36);
@@ -284,8 +300,10 @@ SIMS["signal-to-mars"] = {
       spaceRing(T, SIGNAL_AU, 0x3f8cff, 0.6),
       spaceRing(T, SIGNAL_AU * LOOP_MARS, 0xd4603a, 0.6),
     );
-    S.label("Sun", [0, 0, -0.8], 0.7);
-    sp2View(S, [0, 0, 0.3], [0, 12.2, 5.2], 5, 30);
+    S.label("Sun", [0, 0, -0.8], 0.8);
+    S.label("Mars's path", [0, 0, -SIGNAL_AU * LOOP_MARS - 0.45], 0.6);
+    S.label("Earth's path", [0, 0, SIGNAL_AU + 0.45], 0.6);
+    sp2View(S, [0, 0, 0.2], [0, 12.5, 6.8], 5, 30);
     let months = 5,
       sent = 0,
       going = !S.calm,
@@ -305,15 +323,15 @@ SIMS["signal-to-mars"] = {
       pulseName.visible = k > 0.12 && k < 0.88;
       way.geometry.setFromPoints([earth.position, mars.position]);
       S.say(
-        `Mars is about ${Math.round(gap * SIGNAL_CRORE_KM)} crore km away now. A radio message goes as fast as light, and still needs about ${Math.round(need)} minutes to get there. ${
+        `Mars is about ${Math.round(gap * SIGNAL_CRORE_KM)} crore km away. A radio message, as fast as light, still needs about ${Math.round(need)} minutes. ${
           k < 1
-            ? `It has been going for ${Math.round(sent)} minutes.`
-            : `It has arrived. An answer takes as long again: about ${Math.round(need * 2)} minutes there and back.`
+            ? `The green dot left ${Math.round(sent)} minutes ago.`
+            : `Arrived! A reply takes as long again: ${Math.round(need * 2)} minutes there and back.`
         } ${
           more
-            ? "When ISRO's Mangalyaan fired its engine to go into orbit round Mars in 2014, it did the job by itself: the news reached India about 12 minutes later. The real paths are slightly oval, so the wait is from 3 to 22 minutes."
-            : "So no one can steer a rover on Mars like a toy car: the team sends a list of orders and waits."
-        } (Sun and planets are drawn far too big.)`,
+            ? "Mangalyaan's orbit burn at Mars (2014) ran by itself: news reached India about 12 minutes later. Real paths are slightly oval, so waits run 3 to 22 minutes."
+            : "Planets and Sun drawn far too big."
+        }`,
       );
     };
     S.slider("Months go by", [0, 25.6, months, 0.1], "", (v) => {
@@ -363,7 +381,7 @@ const YEAR_RASHIS = [
   "Meena",
 ];
 const YEAR_MESHA = 103; // the day of the year (1 January is 0) when the Sun comes in front of Mesha: 14 April
-const YEAR_RING = 4.3; // how far out the star groups are drawn (they are very much farther than that)
+const YEAR_RING = 4.8; // how far out the star groups are drawn (they are very much farther than that)
 const YEAR_PATH = 1.7; // how big the Earth's path is drawn
 SIMS["year-of-stars"] = {
   title: "The year in a ring of stars",
@@ -379,18 +397,23 @@ SIMS["year-of-stars"] = {
       specks = [],
       names = YEAR_RASHIS.map((name, k) => {
         const a = ((k + 0.5) / 12) * 6.2832,
-          [x, , z] = sp2Round(YEAR_RING, a);
+          [x, , z] = sp2Round(YEAR_RING + (k % 2 ? 0.5 : 0), a);
         // a few stars for each group, a little way outside its name
         for (let i = 0; i < 5; i++) {
           const [sx, , sz] = sp2Round(YEAR_RING + 0.75 + dice() * 0.5, a + (dice() - 0.5) * 0.36);
           specks.push(sx, (dice() - 0.5) * 0.5, sz);
         }
-        return S.label(name, [x, 0, z], 0.6);
+        return S.label(name, [x, 0, z], 0.75);
       });
     glare.frustumCulled = false;
     sp2Sun(S, 0.4);
+    S.label("Sun", [0, 0, 0], 0.65);
+    S.label("Far-away stars", [-5.8, 0, -4.9], 0.65);
+    const earthName = S.label("Earth", [0, 0, 0], 0.7),
+      dayName = S.label("Sun's side", [0, 0, 0], 0.65),
+      nightName = S.label("Midnight side", [0, 0, 0], 0.65);
     scene.add(earth, glare, spaceRing(T, YEAR_PATH, 0x3f8cff, 0.6), spaceDots(T, specks, 0.3, 0xffffff));
-    sp2View(S, [0, 0, 0], [0, 13.4, 2.4], 6, 30);
+    sp2View(S, [0, 0, 0], [0, 9.6, 11.5], 6, 32, 0.22);
     let day = 13;
     const draw = () => {
       const along = ((day - YEAR_MESHA + 365) % 365) / 365, // how far the Sun has come along the ring since Mesha
@@ -403,14 +426,18 @@ SIMS["year-of-stars"] = {
       earth.position.set(ex, 0, ez);
       looks.set(ex + ox * 0.35, 0, ez + oz * 0.35, ox * 1.5, 0, oz * 1.5);
       glare.geometry.setFromPoints([earth.position, new T.Vector3(gx, 0, gz)]);
+      // names sit beside what they name, off to one side of the line and the arrow
+      earthName.position.set(ex + oz * 0.8, 0, ez - ox * 0.8);
+      dayName.position.set(...sp2Round(3.1, sunWay));
+      nightName.position.set(ex + ox * 1.1 - oz * 0.6, 0, ez + oz * 1.1 + ox * 0.6);
       names.forEach((sp, k) => {
-        const big = k === behind || k === facing ? 0.92 : 0.56;
+        const big = k === behind || k === facing ? 1.05 : 0.75;
         sp.userData.tw *= (big * 8) / sp.scale.x;
         sp.scale.set(big * 8, big, 1);
         sp.material.opacity = k === behind || k === facing ? 1 : 0.6;
       });
       S.say(
-        `${dateName(day)}: from the Earth, the Sun stands in front of ${YEAR_RASHIS[behind]} (yellow line), so ${YEAR_RASHIS[behind]}'s stars are up by day, lost in sunlight. At midnight you face the other way (blue arrow), towards ${YEAR_RASHIS[facing]}. The stars stay put: the Earth goes round. (The stars are very much farther away than drawn.)`,
+        `${dateName(day)}: the Sun stands in front of ${YEAR_RASHIS[behind]} (yellow line), so its stars are lost in daylight. At midnight we face ${YEAR_RASHIS[facing]} (blue arrow). The stars stay put; the Earth moves.`,
       );
     };
     const dayS = sunDaySlider(S, "Day of the year", day, (v) => {
@@ -467,12 +494,14 @@ SIMS["greedy-clump"] = {
       MOST = 450,
       dots = spaceDots(T, new Array(MOST * 3).fill(0), 0.3, 0xffe9c0),
       balls = [sp2Ball(T, 1, 0xc9a27a), sp2Ball(T, 1, 0x9fb7d9)],
-      names = [S.label("", [0, 0, 0], 0.7), S.label("", [0, 0, 0], 0.7)];
+      names = [S.label("", [0, 0, 0], 0.85), S.label("", [0, 0, 0], 0.85)];
     dots.frustumCulled = false;
     sp2Sun(S, 0.45);
     scene.add(spaceStars(T, 70), dots, ...balls, spaceRing(T, CLUMP_PATH, 0x8aa0d0, 0.35));
-    S.label("Young Sun", [0, 0, -0.95], 0.65);
-    sp2View(S, [0, 0, 0.3], [0, 13.5, 6], 6, 30);
+    S.label("Young Sun", [0, 0, -0.95], 0.7);
+    S.label("Dust grains", [-3.4, 0, -4.6], 0.8);
+    S.label("Clumps' path", [-3.6, 0, 3.2], 0.75);
+    sp2View(S, [0, 0, 0.3], [0, 11.8, 8], 6, 32);
     let grains = 300,
       equal = false,
       time = 0,
@@ -494,16 +523,16 @@ SIMS["greedy-clump"] = {
         balls[i].position.set(x, 0, z);
         balls[i].scale.setScalar(size);
         names[i].position.set(x, 0, z - size - 0.5);
-        names[i].userData.set(`${equal ? (i ? "Second" : "First") : i ? "Small" : "Big"}: +${c.got}`);
+        names[i].userData.set(`${equal ? (i ? "Clump 2" : "Clump 1") : i ? "Small clump" : "Big clump"}: +${c.got}`);
       });
       const [a, b] = st.clumps,
         left = st.dust.filter((p) => p.to < 0).length;
       S.say(
         `${
           equal
-            ? `Two clumps of the same size have caught ${a.got} and ${b.got} grains: about the same pace, until luck puts one ahead.`
-            : `The big clump has caught ${a.got} grains of dust, the small one ${b.got}. A bigger clump is a wider target and pulls harder, so the gap keeps growing.`
-        } ${left ? `${left} grains are still loose.` : "The dust is used up."} This is a leading idea of how planets grew; the steps from pebble to planet are still being worked out. (Millions of years are squeezed into seconds.)`,
+            ? `Two clumps of the same size have caught ${a.got} and ${b.got} grains: much the same, until luck puts one ahead.`
+            : `The big clump has caught ${a.got} grains, the small one ${b.got}. A bigger clump is a wider target and pulls harder, so the gap grows.`
+        } ${left ? `${left} grains still loose.` : "The dust is used up."} A leading idea of how planets grew; millions of years squeezed into seconds.`,
       );
     };
     const timeS = S.slider("Time", [0, 100, 0, 0.1], "", (v) => {
@@ -568,27 +597,24 @@ const chandraSpot = (day) => {
   return [CHANDRA_MOON - r * Math.cos(k * 4.7124), -r * Math.sin(k * 4.7124)];
 };
 const CHANDRA_STORY = [
-  [1, "14 July 2023: India's LVM3 rocket lifts Chandrayaan-3 from Sriharikota into a long oval path round the Earth."],
+  [1, "14 July 2023: India's LVM3 rocket lifts Chandrayaan-3 from Sriharikota into a long oval round the Earth."],
   [
     18,
-    "The craft is fastest where it swings close to the Earth. There its engine fires for a short while, and the oval grows longer: five burns, five longer ovals. This needs far less fuel than flying straight.",
+    "The craft is fastest near the Earth. There its engine fires and the oval grows longer: five burns, far less fuel than flying straight.",
   ],
   [
     22,
-    "1 August: one more burn, and the oval reaches as far as the Moon. The craft coasts for four days, slowing all the way as the Earth pulls it back.",
+    "1 August: one more burn reaches out to the Moon. The craft coasts for four days, slowing as the Earth pulls it back.",
   ],
   [
     34,
-    "5 August: the engine fires against the motion to slow the craft, and the Moon's pull catches it. More burns shrink its path round the Moon to a low circle.",
+    "5 August: the engine fires against the motion and the Moon's pull catches the craft. More burns shrink its path to a low circle.",
   ],
-  [
-    39.5,
-    "17 August: the lander Vikram, carrying the rover Pragyan, leaves the rest of the craft and lowers its own path.",
-  ],
+  [39.5, "17 August: the lander Vikram, with the rover Pragyan, parts from the rest and lowers its path."],
   [39.99, "23 August: Vikram brakes hard and comes down, steering itself."],
   [
     41,
-    "23 August 2023: Vikram stands near the Moon's south pole, where no craft had landed before, and Pragyan rolls out. Forty days from launch.",
+    "23 August 2023: Vikram stands near the Moon's south pole, where no craft had landed before. Pragyan rolls out.",
   ],
 ];
 SIMS["chandrayaan-path"] = {
@@ -600,9 +626,10 @@ SIMS["chandrayaan-path"] = {
       path = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffd76a })),
       craft = new T.Group(),
       earth = new T.Mesh(new T.SphereGeometry(0.5, 32, 16), simMat(T, 0xffffff, 0.9, { map: earthSkin(T) })),
-      craftName = S.label("Chandrayaan-3", [0, 0, 0], 0.62),
-      spotName = S.label("landing place", [CHANDRA_MOON, 0, CHANDRA_MOON_R + 0.32], 0.3),
-      earthName = S.label("Earth", [0, 0, -0.85], 0.62);
+      craftName = S.label("Chandrayaan-3", [0, 0, 0], 0.7),
+      spotName = S.label("Landing place", [CHANDRA_MOON, 0, CHANDRA_MOON_R + 0.35], 0.34),
+      earthName = S.label("Earth", [-1.55, 0, 0], 0.7),
+      pathName = S.label("Its path", [0, 0, 0], 0.55);
     for (let i = 0; i < DOTS; i++) {
       const [x, z] = chandraSpot((i / (DOTS - 1)) * 40);
       pts.set([x, 0, z], i * 3);
@@ -620,7 +647,7 @@ SIMS["chandrayaan-path"] = {
       simAt(sp2Ball(T, CHANDRA_MOON_R, 0xbdbdbd), CHANDRA_MOON, 0, 0),
       simAt(sp2Ball(T, 0.05, 0xff5a4f, true), CHANDRA_MOON, 0, CHANDRA_MOON_R),
     );
-    const moonName = S.label("Moon", [CHANDRA_MOON, 0, -0.8], 0.62);
+    const moonName = S.label("Moon far away ➜", [CHANDRA_MOON, 0, 0.9], 0.7);
     let day = 0,
       part = -1,
       more = false;
@@ -634,24 +661,28 @@ SIMS["chandrayaan-path"] = {
         if (part === 1) sp2View(S, [4.6, 0, 0], [4.6, 13, 3], 2, 40);
         if (part === 2) sp2View(S, [CHANDRA_MOON - 0.5, 0, 0], [CHANDRA_MOON - 0.5, 5.6, 1.4], 2, 40);
         craft.scale.setScalar(part === 2 ? 0.5 : 1);
+        moonName.userData.set(["Moon far away ➜", "Moon (too near)", "Moon"][part]);
         for (const sp of [craftName, moonName]) {
-          const size = part === 2 ? 0.3 : 0.62;
+          const size = part === 2 ? 0.34 : 0.7;
           sp.userData.tw *= (size * 8) / sp.scale.x;
           sp.scale.set(size * 8, size, 1);
         }
-        moonName.position.z = part === 2 ? -0.2 : -0.8;
+        moonName.position.z = part === 2 ? -0.2 : 0.9;
         spotName.visible = part === 2;
         earthName.visible = part !== 2;
       }
       craft.position.set(x, 0, z);
       craftName.position.set(x, 0, z + (part === 2 ? -0.2 : 0.45));
+      pathName.visible = part < 2 && day > 7;
+      const [px, pz] = chandraSpot(day * 0.55);
+      pathName.position.set(px, 0, pz + 0.4);
       path.geometry.setDrawRange(0, Math.max(2, Math.round((day / 40) * (DOTS - 1)) + 1));
       S.say(
         `Day ${Math.floor(day)}. ${CHANDRA_STORY.find((s) => day < s[0])[1]} ${
           more
-            ? "ISRO's team was led by P. Veeramuthuvel. They had studied why Chandrayaan-2's lander crashed in 2019, and changed the lander and its landing plan."
-            : ""
-        } (The Moon is drawn far too near and standing still. Really it goes round the Earth, and the team aimed at where it would be. Fewer laps are drawn than were flown.)`,
+            ? "ISRO's team, led by P. Veeramuthuvel, studied why Chandrayaan-2's lander crashed in 2019 and changed the landing plan. Fewer laps drawn than flown."
+            : "Not to scale."
+        }`,
       );
     };
     const dayS = S.slider("Day of the trip", [0, 40, 2.4, 0.01], "", (v) => {
@@ -678,7 +709,7 @@ SIMS["chandrayaan-path"] = {
 
 // ---- The Moon's one face (sky.moon-phases) ------------------------------------------------------------------------------
 const FACE_TRIP = 27.3; // days the Moon takes to go once round the Earth
-const FACE_PATH = 4; // how far from the Earth the Moon is drawn
+const FACE_PATH = 3.2; // how far from the Earth the Moon is drawn
 SIMS["moon-same-face"] = {
   title: "Why we always see the same face",
   run(S) {
@@ -716,22 +747,24 @@ SIMS["moon-same-face"] = {
         }
         g.fillStyle = "#ff3b30";
         g.beginPath();
-        g.arc(256, 128, 13, 0, 7);
+        g.arc(256, 128, 22, 0, 7);
         g.fill();
       }),
       moon = new T.Mesh(new T.SphereGeometry(0.55, 32, 16), simMat(T, 0xffffff, 1, { map: skin })),
       earth = new T.Mesh(new T.SphereGeometry(0.9, 32, 16), simMat(T, 0xffffff, 0.9, { map: earthSkin(T) })),
       eye = new T.PerspectiveCamera(22, 1, 0.1, 100),
-      moonName = S.label("Moon", [0, 0, 0], 0.7);
+      moonName = S.label("Moon", [0, 0, 0], 0.8),
+      flagName = S.label("Red flag", [0, 0, 0], 0.6);
     S.sun.position.set(-12, 0, 0);
     S.ambient.intensity = 0.22;
     for (const z of [-2.4, 0, 2.4])
-      scene.add(new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(-7.4, 0, z), 1.7, 0xffc83d, 0.45, 0.25));
+      scene.add(new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(-6.4, 0, z), 1.7, 0xffc83d, 0.45, 0.25));
     scene.add(spaceStars(T, 70), moon, earth, spaceRing(T, FACE_PATH, 0x8aa0d0, 0.5));
-    S.label("Earth", [0, 0, -1.3], 0.7);
-    S.label("Sunlight", [-6.5, 0, -3.3], 0.6);
-    S.inset(eye, "From Earth", [0.67, 0.03, 0.3]);
-    sp2View(S, [-0.8, 0, 0.6], [-0.8, 13, 6.5], 5, 30);
+    S.label("Earth", [0, 0, -1.3], 0.8);
+    S.label("Sunlight", [-5.6, 0, -3.3], 0.65);
+    S.label("Moon's path", [0, 0, FACE_PATH + 0.5], 0.55);
+    S.inset(eye, "From Earth", [0.75, 0.6, 0.22]);
+    sp2View(S, [1.6, 0, 0.2], [1.6, 12.6, 9.6], 5, 32);
     let day = 4,
       spins = 1;
     const draw = () => {
@@ -741,17 +774,19 @@ SIMS["moon-same-face"] = {
       // the flag is at the middle of the skin, which looks along the ball's own +x: half a turn makes it look at the Earth at the start
       moon.rotation.y = a * spins + Math.PI;
       moonName.position.set(x * 1.24, 0, z * 1.24);
+      // the flag is on the middle of the Moon's skin, which faces along the ball's own +x
+      flagName.position.set(x + Math.cos(moon.rotation.y) * 1.25, 0.2, z - Math.sin(moon.rotation.y) * 1.25);
       eye.position.set(x * 0.25, 0, z * 0.25);
       eye.lookAt(moon.position);
       const flagLit = Math.cos(a * spins) > 0.15; // the flag's side looks towards the Sun (on the left)
       S.say(
         `Day ${Math.floor(day)} of the trip. ${
           spins === 1
-            ? "The Moon spins once for each trip round the Earth, so the side with the red flag always looks at us. From Earth we never see the far side."
+            ? "The Moon spins once a trip, so the red flag always faces Earth: we never see the far side."
             : spins === 0
-              ? "This Moon does not spin at all: the flag keeps pointing one way in space. So during one trip the Earth would see every side of it."
-              : `This Moon spins ${spins} times for each trip, so the Earth would see every side of it in turn.`
-        } ${flagLit ? "The flag's side is in sunlight now" : "The far side is in sunlight now: it is not a dark side"}. The real Moon spins once a trip, because the Earth's pull slowed its spin long ago. (Not to scale.)`,
+              ? "This Moon does not spin: the flag points one way in space, so Earth would see every side."
+              : `This Moon spins ${spins} times a trip, so Earth would see every side.`
+        } ${flagLit ? "The flag's side is in sunlight now." : "The far side is in sunlight now: it is not a dark side."} The real Moon spins once a trip. Not to scale.`,
       );
     };
     const dayS = S.slider("Day of the trip", [0, FACE_TRIP, day, 0.05], "", (v) => {
@@ -797,8 +832,9 @@ SIMS["sunrise-moves"] = {
       posts = [-1, 0, 1].map(() =>
         simRod(T, [0, 0, 0], [0, 0.7, 0], 0.05, new T.MeshBasicMaterial({ color: 0xffffff })),
       ),
-      postNames = ["21 Dec", "East", "21 Jun"].map((t) => S.label(t, [0, 0, 0], 0.55)),
-      sunName = S.label("sunrise", [0, 0, 0], 0.62);
+      postNames = ["21 Dec post", "East post", "21 Jun post"].map((t) => S.label(t, [0, 0, 0], 0.55)),
+      sunName = S.label("Sunrise", [0, 0, 0], 0.7),
+      roadName = S.label("Sun's road today", [0, 0, 0], 0.6);
     sun.add(sp2Ball(T, 0.32, 0xffe27a, true), spaceGlow(T, 0xffb040, 2.2));
     scene.add(
       sky,
@@ -812,17 +848,20 @@ SIMS["sunrise-moves"] = {
         0,
       ),
       // things on the skyline to remember the place by: a house, a tree and a water tank
-      simAt(new T.Mesh(new T.BoxGeometry(0.5, 0.5, 0.8), dark), 6.2, 0.25, 1.4),
-      simAt(new T.Mesh(new T.ConeGeometry(0.4, 0.5, 4), dark), 6.2, 0.7, 1.4),
-      simAt(new T.Mesh(new T.SphereGeometry(0.45, 12, 8), dark), 6, 1, -1.5),
-      simRod(T, [6, 0, -1.5], [6, 0.8, -1.5], 0.07, dark),
-      simRod(T, [5.9, 0, 2.2], [5.9, 1.1, 2.2], 0.06, dark),
-      simAt(new T.Mesh(new T.CylinderGeometry(0.3, 0.3, 0.35, 12), dark), 5.9, 1.25, 2.2),
+      simAt(new T.Mesh(new T.BoxGeometry(0.5, 0.5, 0.8), dark), 6.2, 0.25, 4.6),
+      simAt(new T.Mesh(new T.ConeGeometry(0.4, 0.5, 4), dark), 6.2, 0.7, 4.6),
+      simAt(new T.Mesh(new T.SphereGeometry(0.45, 12, 8), dark), 6, 1, -1.6),
+      simRod(T, [6, 0, -1.6], [6, 0.8, -1.6], 0.07, dark),
+      simRod(T, [5.9, 0, -4.6], [5.9, 1.1, -4.6], 0.06, dark),
+      simAt(new T.Mesh(new T.CylinderGeometry(0.3, 0.3, 0.35, 12), dark), 5.9, 1.25, -4.6),
     );
-    S.label("North", [3, 0.5, -5.6], 0.45);
-    S.label("South", [3, 0.5, 5.6], 0.45);
+    S.label("North", [3, 0.5, -5.6], 0.6);
+    S.label("South", [3, 0.5, 5.6], 0.6);
+    S.label("House", [6.2, 2, 4.6], 0.55);
+    S.label("Tree", [6, 2.1, -1.6], 0.55);
+    S.label("Water tank", [5.9, 2, -4.6], 0.55);
     S.ambient.intensity = 1.6;
-    sp2View(S, [5, 1.3, 0], [-5.5, 2.6, 0], 4, 16);
+    sp2View(S, [5, 1.3, 0], [-5.5, 2.6, 0], 4, 16, 0.2);
     let day = 171,
       place = 1;
     const spot = (north) => [RISE_FAR * Math.cos(north * DEG), 0, -RISE_FAR * Math.sin(north * DEG)];
@@ -837,11 +876,13 @@ SIMS["sunrise-moves"] = {
       for (let i = 0; i <= 40; i++) path.push(skyDir(lat, dec, -half + (i / 20) * half).map((v) => v * RISE_FAR));
       simReshape(arc, simPipe(T, path, 0.03, 80));
       sun.position.set(x, 0.12, z);
-      sunName.position.set(x, 1.05, z);
+      sunName.position.set(x, -0.45, z);
+      roadName.position.set(...path[5]);
+      roadName.position.y += 0.5;
       [-SUN_TILT, 0, SUN_TILT].forEach((d, i) => {
         const [px, , pz] = spot(riseNorth(lat, d));
         posts[i].position.set(px * 0.97, 0.35, pz * 0.97);
-        postNames[i].position.set(px * 0.97, -0.45, pz * 0.97);
+        postNames[i].position.set(px * 0.97, 1.15, pz * 0.97);
       });
       const way =
           Math.abs(north) < 1.5
@@ -849,7 +890,7 @@ SIMS["sunrise-moves"] = {
             : `${Math.round(Math.abs(north))}° ${north > 0 ? "north" : "south"} of east`,
         sliding = sunDecl(day + 1) > dec ? "sliding north (Uttarayana)" : "sliding back south (Dakshinayana)";
       S.say(
-        `${dateName(day)}, ${name}: you face east, and the Sun comes up ${way}. The rising point is ${sliding}. It rises exactly in the east on only two days a year, and turns round at the two posts (the solstices). The cause is the lean of the Earth. Watch where the first light comes: never look at the Sun.`,
+        `${dateName(day)}, ${name}: facing east, the Sun comes up ${way}. Its rising point is ${sliding}. It turns back at the two posts (solstices), because the Earth leans. Never look at the Sun.`,
       );
     };
     const dayS = sunDaySlider(S, "Day of the year", day, (v) => {
@@ -881,16 +922,18 @@ SIMS["venus-phases"] = {
       sunPath = spaceRing(T, VENUS_PATH, 0xf4ecd8, 0.55),
       oldPath = simAt(spaceRing(T, VENUS_EARTH * 0.3, 0xf4ecd8, 0.55), VENUS_EARTH * 0.5, 0, 0),
       scope = new T.PerspectiveCamera(24, 1, 0.1, 100),
-      venusName = S.label("Venus", [0, 0, 0], 0.7);
+      venusName = S.label("Venus", [0, 0, 0], 0.8),
+      pathName = S.label("Venus's path", [0, 0, -VENUS_PATH + 0.7], 0.55);
     sp2Sun(S, 0.5);
     S.ambient.intensity = 0.06;
     const earthPath = spaceRing(T, VENUS_EARTH, 0x3f8cff, 0.35);
     for (const ring of [sunPath, oldPath, earthPath]) ring.layers.set(1); // the paths are not things a telescope would show
     scene.add(venus, earth, sunPath, oldPath, earthPath);
-    S.label("Sun", [0, 0, -1], 0.7);
-    S.label("Earth", [VENUS_EARTH, 0, -0.75], 0.7);
-    S.inset(scope, "Through a telescope", [0.02, 0.02, 0.33]);
-    sp2View(S, [1.1, 0, 0.9], [1.1, 12.5, 6.6], 5, 30);
+    S.label("Sun", [0, 0, -1], 0.8);
+    S.label("Earth (held still)", [VENUS_EARTH, 0, 0.9], 0.7);
+    S.label("Earth's path", [2.6, 0, -VENUS_EARTH * 0.87 - 0.45], 0.55);
+    S.inset(scope, "Through a telescope", [0.02, 0.58, 0.25]);
+    sp2View(S, [0.2, 0, 0.5], [0.2, 12.5, 8.4], 5, 32);
     scope.position.set(VENUS_EARTH - 0.3, 0, 0);
     let turn = 150,
       old = false;
@@ -906,6 +949,8 @@ SIMS["venus-phases"] = {
       venusName.position.set(vx, 0, z - 0.7);
       sunPath.visible = !old;
       oldPath.visible = old;
+      pathName.userData.set(old ? "Old path" : "Venus's path");
+      pathName.position.set(old ? VENUS_EARTH * 0.5 : 0, 0, old ? -VENUS_EARTH * 0.3 - 0.5 : -VENUS_PATH + 0.7);
       scope.lookAt(venus.position);
       const shape =
           lit < 0.06
@@ -925,8 +970,8 @@ SIMS["venus-phases"] = {
               : "middling in size";
       S.say(
         old
-          ? `The old picture: Venus rides a small circle that stays between the Earth and the Sun. Then we could only ever see Venus ${lit < 0.06 ? "dark" : "as a crescent"}, never full. But in 1610 Galileo saw Venus small and nearly full. So Venus must go round the Sun. (Tycho Brahe's picture, with the Sun carrying Venus round a still Earth, fits this too; other tests were needed.)`
-          : `Venus goes round the Sun, inside the Earth's path. Through a telescope it is now ${shape}, and ${size}. Venus shows every shape the Moon does, and is smallest when fullest. Galileo saw just this in 1610. (The Earth is held still here; sizes are not to scale.)`,
+          ? `The old idea: Venus rides a small circle between Earth and Sun, so we could only see it dark or as a crescent, never full. Galileo saw it nearly full in 1610, so Venus goes round the Sun. (Tycho Brahe's picture fits too.)`
+          : `Through the telescope Venus is ${shape}, ${size}. Like the Moon it shows phases, and looks smallest when fullest: just what Galileo saw in 1610. Not to scale.`,
       );
     };
     const turnS = S.slider("Venus on its path", [0, 360, turn, 1], "°", (v) => {
@@ -995,9 +1040,10 @@ SIMS["sunspot-spin"] = {
       });
     S.sun.intensity = 0;
     scene.add(ball, spaceGlow(T, 0xff9a30, SPOT_SUN * 3.1), spaceStars(T, 70));
-    const spotName = S.label("sunspot", [0, 0, 0], 0.62),
-      markName = S.label("marker near the pole", [0, 0, 0], 0.62);
-    sp2View(S, [0, 0, 0], [0, 1.4, 12.5], 5, 26);
+    const spotName = S.label("Sunspot", [0, 0, 0], 0.75),
+      markName = S.label("Blue pole marker", [0, 0, 0], 0.65);
+    S.label("Sun (hot gas)", [-4.4, 3.6, 0], 0.7);
+    sp2View(S, [0, 0, 0], [0, 1.6, 14.5], 5, 28);
     let day = 0.5,
       solid = false,
       more = false;
@@ -1007,13 +1053,13 @@ SIMS["sunspot-spin"] = {
       ball.rotation.y = turned(0) * DEG;
       // a name is shown only while its mark is on the side facing the child
       [
-        [spotName, 0, -0.75],
-        [markName, 70, 0.5],
-      ].forEach(([sp, lat, up]) => {
+        [spotName, 0, 0, 1.9],
+        [markName, 70, 0.55, 0],
+      ].forEach(([sp, lat, up, side]) => {
         const a = turned(lat) * DEG;
         sp.visible = Math.cos(a) > 0.2;
         sp.position.set(
-          SPOT_SUN * 1.03 * Math.cos(lat * DEG) * Math.sin(a),
+          SPOT_SUN * 1.03 * Math.cos(lat * DEG) * Math.sin(a) + side,
           SPOT_SUN * 1.03 * Math.sin(lat * DEG) + up,
           SPOT_SUN * 1.03 * Math.cos(lat * DEG) * Math.cos(a),
         );
@@ -1021,11 +1067,11 @@ SIMS["sunspot-spin"] = {
       const turns = (lat) => (turned(lat) / 360).toFixed(2);
       S.say(
         solid
-          ? `Day ${Math.floor(day)}. If the Sun were a solid ball, every part would turn together, and the marks would stay in one line from top to bottom. The real Sun does not do this.`
-          : `Day ${Math.floor(day)}. All the marks began in one line. The spot at the middle has made ${turns(0)} of a turn, the marker near the pole only ${turns(70)}. The middle of the Sun turns in about 25 days, the parts near the poles in about 35. A solid ball cannot do that: the Sun is gas all through. ${
+          ? `Day ${Math.floor(day)}. A solid ball turns all together, so the marks stay in one line. The real Sun does not. Never look at the Sun.`
+          : `Day ${Math.floor(day)}. The middle spot has turned ${turns(0)} of a lap, the pole marker only ${turns(70)}. The Sun is gas: its middle turns in about 25 days, near the poles about 35. ${
               more
-                ? "Real spots keep to the middle belt, so the blue markers stand in for other ways of measuring. This uneven turning winds up the Sun's magnetism, and the number of spots rises and falls about every 11 years."
-                : "Spots look dark only beside the brighter gas round them; they are still very hot."
+                ? "Real spots keep to the middle belt, so blue markers stand in for other ways of measuring. This winds up the Sun's magnetism; spots rise and fall about every 11 years."
+                : "Spots look dark only beside brighter gas; they are still hot."
             } Never look at the Sun.`,
       );
     };
@@ -1073,7 +1119,9 @@ SIMS["sideways-and-down"] = {
       ),
       down = [simArrow(S, 0xffd76a, 0.05), simArrow(S, 0xffd76a, 0.05)],
       across = simArrow(S, 0x7dffb0, 0.05),
-      names = [S.label("dropped", [0, 0, 0], 0.55), S.label("pushed sideways", [0, 0, 0], 0.55)];
+      names = [S.label("Dropped (red)", [0, 0, 0], 0.6), S.label("Pushed (blue)", [0, 0, 0], 0.6)],
+      downName = S.label("Falling speed", [0, 0, 0], 0.5),
+      acrossName = S.label("Sideways speed", [0, 0, 0], 0.5);
     levels.geometry.setAttribute("position", new T.BufferAttribute(new Float32Array(36), 3));
     levels.frustumCulled = false;
     scene.add(
@@ -1086,6 +1134,9 @@ SIMS["sideways-and-down"] = {
       simRod(T, [-0.2, 0, -0.6], [-0.2, top - 0.3, -0.6], 0.08, wood),
       simAt(new T.Mesh(new T.BoxGeometry(11, 0.1, 3), simMat(T, 0x55606e, 1)), 2.6, -0.22, 0),
     );
+    S.label("Table", [-1.2, 2.2, 0.7], 0.55);
+    S.label("Floor", [-3.4, 0.45, 0.9], 0.55);
+    S.label("Faint balls: every 0.1 s", [5.6, 3.7, 0.7], 0.55);
     sp2View(S, [2.3, 1.7, 0], [2.3, 2.4, 10.2], 5, 24);
     let time = 0.22,
       speed = 2,
@@ -1106,7 +1157,7 @@ SIMS["sideways-and-down"] = {
         const [x, y, z] = spot(who, time),
           falling = time < SIDE_FALL ? SIDE_G * time * 0.12 : 0;
         down[who].set(x, y, z, 0, -falling, 0);
-        names[who].position.set(x + (who ? 0.2 : -1.1), y + 0.5, z);
+        names[who].position.set(x + (who ? 0.9 : -1.4), y + (who ? 0.6 : 0.1), z);
       });
       // a level line joins the two flash pictures taken at the same moment
       for (let i = 0; i < 6; i++) {
@@ -1118,17 +1169,19 @@ SIMS["sideways-and-down"] = {
       at.needsUpdate = true;
       const [bx, by, bz] = spot(1, time);
       across.set(bx, by, bz, time < SIDE_FALL ? speed * 0.3 : 0, 0, 0);
+      downName.position.set(spot(0, time)[0] + 1.3, spot(0, time)[1] - 0.4, 0.3);
+      acrossName.position.set(bx + (time < SIDE_FALL ? speed * 0.3 : 0) + 1.1, by, bz);
       const fell = Math.round(50 * SIDE_G * Math.min(time, SIDE_FALL) ** 2);
       S.say(
         `${
           time >= SIDE_FALL
-            ? "One thud: both balls reach the floor at the same moment."
-            : `After ${time.toFixed(2)} seconds both balls have fallen ${fell} cm. The white lines show they are always level.`
-        } Going sideways does not slow the falling. The sideways speed (green arrow) stays the same, while the falling speed (yellow arrows) grows alike for both. ${
+            ? "One thud: both balls reach the floor together."
+            : `After ${time.toFixed(2)} s both balls have fallen ${fell} cm, always level (white lines).`
+        } Going sideways does not slow the fall. ${
           numbers
             ? "Fallen after each tenth of a second: 5, 20, 44 and 78 cm. Twice the time, four times the fall."
-            : ""
-        } (Air is switched off in this picture, and time is slowed.)`,
+            : "Green arrow: sideways speed, steady. Yellow arrows: falling speed, growing."
+        } No air; time slowed.`,
       );
     };
     const timeS = S.slider("Time (seconds)", [0, 0.52, time, 0.01], "", (v) => {
@@ -1168,8 +1221,9 @@ SIMS["lift-scale"] = {
         scene.add(m);
         return m;
       }),
-      upName = S.label("", [0, 0, 0], 0.6),
-      downName = S.label("gravity 9.8 N", [0, 0, 0], 0.6);
+      upName = S.label("", [0, 0, 0], 0.7),
+      downName = S.label("Gravity 9.8 N", [0, 0, 0], 0.7),
+      bagName = S.label("1 kg bag of rice", [0, 0, 0], 0.55);
     frame.position.y = 2.2;
     cabin.add(
       frame,
@@ -1184,8 +1238,10 @@ SIMS["lift-scale"] = {
       simRod(T, [0, 4.4, 0], [0, 9, 0], 0.03, new T.MeshBasicMaterial({ color: 0x9aa3b8 })),
       simRod(T, [-2.3, -3, -0.4], [-2.3, 9, -0.4], 0.05, new T.MeshBasicMaterial({ color: 0x5a6a94 })),
     );
-    S.label("1 kg bag of rice", [0, 0.45, 1.3], 0.55);
-    sp2View(S, [0, 2.3, 0], [2.2, 3.2, 10.5], 5, 24);
+    S.label("Spring scale", [0, 4.85, 0.6], 0.6);
+    S.label("Lift", [-1.9, 0.45, 1.2], 0.6);
+    S.label("Moving marks", [-3, 5.2, -0.4], 0.5);
+    sp2View(S, [0, 2.3, 0], [2.4, 3.4, 12.8], 5, 28);
     let gain = 0, // how fast the lift's upward speed is growing, in metres per second each second (less than 0: downward)
       speed = 0, // the lift's speed, upward
       gone = 0; // how far the lift has gone, to move the marks on the wall
@@ -1200,24 +1256,23 @@ SIMS["lift-scale"] = {
       bag.position.set(0, bagY, 0);
       pullUp.set(0.5, bagY, 0.4, 0, reads * LIFT_ARROW, 0);
       pullDown.set(-0.5, bagY, 0.4, 0, -LIFT_G * LIFT_ARROW, 0);
-      upName.userData.set(`spring ${reads.toFixed(1)} N`);
-      upName.position.set(1.55, bagY + Math.max(0.3, reads * LIFT_ARROW * 0.6), 0.4);
-      downName.position.set(-1.6, bagY - 0.7, 0.4);
+      upName.userData.set(`Spring ${reads.toFixed(1)} N`);
+      upName.position.set(1.7, bagY + Math.max(0.3, reads * LIFT_ARROW * 0.6), 0.4);
+      downName.position.set(-1.9, bagY - 0.7, 0.4);
+      bagName.position.set(1.2, bagY - 0.8, 0.6);
       marks.forEach((m, i) => m.position.set(-2.3, ((((i * 2 - gone) % 12) + 12) % 12) - 3, -0.4));
       const moving =
-        Math.abs(speed) < 0.05
-          ? ""
-          : ` The lift is going ${speed > 0 ? "up" : "down"} at ${Math.abs(speed).toFixed(1)} m/s.`;
+        Math.abs(speed) < 0.05 ? "" : ` Lift going ${speed > 0 ? "up" : "down"} at ${Math.abs(speed).toFixed(1)} m/s.`;
       S.say(
         `${
           gain <= -LIFT_G + 0.05
-            ? "The cable is cut (only a toy bag rides here). Lift, scale and bag fall together, so the spring holds nothing up: it reads 0. Gravity still pulls with 9.8 N, and that pull is what makes them fall. Astronauts in orbit float for the same reason."
+            ? "Cable cut (a toy bag rides here): lift, scale and bag fall together, so the spring holds nothing and reads 0. Astronauts in orbit float the same way."
             : Math.abs(gain) < 0.05
-              ? "Standing still, or moving at a steady speed: the spring pulls up exactly as hard as gravity pulls down. The scale reads 9.8 N."
+              ? "Standing still or at steady speed: the spring pulls up as hard as gravity pulls down. It reads 9.8 N."
               : gain > 0
-                ? `The lift is gaining upward speed. To speed the bag up too, the spring must pull harder than gravity: ${reads.toFixed(1)} N. The bag has not grown heavier; gravity's pull is still 9.8 N.`
-                : `The lift is gaining downward speed. The spring holds the bag with only ${reads.toFixed(1)} N, less than gravity's 9.8 N, so the bag speeds up downward too.`
-        } A scale shows how hard it holds a thing up.${moving}`,
+                ? `Speeding up: the spring must pull harder, ${reads.toFixed(1)} N. The bag is not heavier; gravity is still 9.8 N.`
+                : `Speeding down: the spring holds with only ${reads.toFixed(1)} N, less than gravity's 9.8 N.`
+        } Green arrow: spring pulls up. Yellow arrow: gravity pulls down.${moving}`,
       );
     };
     const gainS = S.slider("Speed gained each second (up +)", [-9.8, 5, 0, 0.2], " m/s", (v) => {
@@ -1262,7 +1317,11 @@ SIMS["pins-thread-ellipse"] = {
       pencil = new T.Group(),
       sun = new T.Group(),
       planet = sp2Ball(T, 0.2, 0x3f8cff),
-      pinNames = [S.label("pin", [0, 0, 0], 0.5), S.label("pin", [0, 0, 0], 0.5)];
+      pinNames = [S.label("Pin", [0, 0, 0], 0.6), S.label("Pin", [0, 0, 0], 0.6)],
+      threadName = S.label("Thread (24 cm)", [0, 0, 0], 0.7),
+      penName = S.label("Pencil", [0, 0, 0], 0.65),
+      lineName = S.label("Pencil line", [0, 0, 0], 0.55);
+    S.label("Paper", [-3.6, 4.1, 0.1], 0.6);
     pencil.add(
       simAt(new T.Mesh(new T.CylinderGeometry(0.09, 0.09, 1.5, 8), simMat(T, 0xf2b632, 0.6)), 0, 0, 0.95),
       simAt(new T.Mesh(new T.ConeGeometry(0.09, 0.25, 8), simMat(T, 0x2b2b2b, 0.6)), 0, 0, 0.1),
@@ -1284,7 +1343,7 @@ SIMS["pins-thread-ellipse"] = {
       planet,
       simAt(new T.Mesh(new T.BoxGeometry(9.4, 9.4, 0.2), simMat(T, 0xf3ead7, 0.9)), 0, 0, -0.12),
     );
-    sp2View(S, [0, 0, 0], [0, -1.5, 12.6], 5, 26);
+    sp2View(S, [0, 0, 0], [0, -2.3, 15.4], 5, 30);
     let apart = 6, // cm between the pins
       round = 60,
       sky = false;
@@ -1309,10 +1368,19 @@ SIMS["pins-thread-ellipse"] = {
       simLay(T, rods[2], F[1], F[0]);
       pins.forEach((p, i) => {
         p.position.set(F[i].x, 0, 0.25);
-        pinNames[i].position.set(F[i].x, i ? 0.6 : -0.6, 0.3);
-        pinNames[i].userData.set(sky ? (i ? "empty" : "Sun") : "pin");
+        pinNames[i].position.set(F[i].x + (i ? 0.5 : -0.5), i ? 0.7 : -0.7, 0.3);
+        pinNames[i].userData.set(sky ? (i ? "Empty spot" : "Sun") : "Pin");
       });
       pencil.position.copy(P);
+      // names sit on the outside of the oval, away from the thread
+      const out = new T.Vector3(P.x / a, P.y / b, 0).normalize();
+      penName.position.set(P.x + out.x * 0.9, P.y + out.y * 0.9, 0.3);
+      penName.userData.set(sky ? "Planet" : "Pencil");
+      lineName.visible = E > 1.4;
+      lineName.userData.set(sky ? "Planet's path" : "Pencil line");
+      lineName.position.set(a * Math.cos(E / 2) * 1.12, b * Math.sin(E / 2) * 1.16 + 0.15, 0.3);
+      threadName.visible = !sky;
+      threadName.position.set((F[0].x + P.x) / 2, (F[0].y + P.y) / 2 + 0.55, 0.3);
       planet.position.copy(P);
       sun.position.set(c, 0, 0.3);
       pencil.visible = pins[0].visible = !sky;
@@ -1320,8 +1388,8 @@ SIMS["pins-thread-ellipse"] = {
       const [d1, d2] = [P.distanceTo(F[0]) * 3, P.distanceTo(F[1]) * 3];
       S.say(
         sky
-          ? `A planet's path is this same oval, an ellipse, with the Sun at one pin and nothing at the other. The planet moves fastest where it is nearest the Sun. ${apart < 1.1 ? "Now it is almost a circle, like the real paths: for the Earth's path the pins would nearly touch." : "Real planets' ovals are far less stretched than this: slide the pins close together to see."} No thread holds a planet: gravity does.`
-          : `The pins are ${apart} cm apart, and the loop of thread is 24 cm long. The two straight parts from the pins to the pencil are ${d1.toFixed(1)} + ${d2.toFixed(1)} = ${(d1 + d2).toFixed(1)} cm, the same wherever the pencil goes. That rule draws an oval called an ellipse. ${apart < 0.3 ? "With the pins together, the oval is a circle." : "Pins farther apart give a longer, thinner oval."}`,
+          ? `A planet's path is this same ellipse: the Sun at one pin, nothing at the other. It moves fastest when nearest the Sun. ${apart < 1.1 ? "Now it is almost a circle, like real paths." : "Real paths are rounder: slide the pins close."} Gravity holds a planet, not thread.`
+          : `Pins ${apart} cm apart. The two thread pieces add up to ${d1.toFixed(1)} + ${d2.toFixed(1)} = ${(d1 + d2).toFixed(1)} cm wherever the pencil goes, so it draws an ellipse. ${apart < 0.3 ? "Pins together: a circle." : "Farther pins make a thinner oval."}`,
       );
     };
     S.slider("Pins apart", [0, 10.5, apart, 0.5], " cm", (v) => {
@@ -1369,8 +1437,8 @@ SIMS["sixteen-sunrises"] = {
       station = new T.Group(),
       glow = spaceGlow(T, 0xffe08a, 1.3),
       ring = [],
-      stationName = S.label("station", [0, 0, 0], 0.6),
-      cityName = S.label("Bengaluru", [0, 0, 0], 0.55),
+      stationName = S.label("Station", [0, 0, 0], 0.7),
+      cityName = S.label("Bengaluru", [0, 0, 0], 0.65),
       // how far the Earth has turned by an hour: a quarter turn in six hours
       turnAt = (h) => (h + 3) * 15 * DEG,
       cityLit = (h) => {
@@ -1404,8 +1472,16 @@ SIMS["sixteen-sunrises"] = {
         new T.LineBasicMaterial({ color: 0xcfd8f0, transparent: true, opacity: 0.55 }),
       ),
     );
-    S.label("Sunlight", [-5.6, 2.9, 0], 0.6);
-    sp2View(S, [-0.6, 0, 0], [1.5, 3.4, 11.4], 5, 28);
+    S.label("Sunlight", [-5.4, 2.9, 0], 0.7);
+    S.label("Earth", [0, -0.2, STATION_EARTH + 0.5], 0.8);
+    S.label("Day side", [-2, 1.5, STATION_EARTH * 0.6], 0.55);
+    S.label("Night side", [2.1, 1.5, STATION_EARTH * 0.6], 0.55);
+    S.label(
+      "Station's path",
+      [0, STATION_PATH * Math.sin(STATION_TILT) + 0.6, STATION_PATH * Math.cos(STATION_TILT) + 0.3],
+      0.6,
+    );
+    sp2View(S, [-0.4, 0, 0], [1.5, 3.8, 14.4], 5, 30);
     let hour = 0.3,
       more = false;
     const draw = () => {
@@ -1415,7 +1491,7 @@ SIMS["sixteen-sunrises"] = {
       station.position.set(x, y, z);
       glow.material.color.set(lit ? 0xffe08a : 0x5b6f9c);
       stationName.position.set(x * 1.12, y * 1.12 + 0.3, z * 1.12);
-      stationName.userData.set(lit ? "station: day" : "station: night");
+      stationName.userData.set(lit ? "Station: day" : "Station: night");
       const c = onEarth(T, ...STATION_CITY, STATION_EARTH * 1.2).applyAxisAngle(
         new T.Vector3(0, 1, 0),
         earth.rotation.y,
@@ -1425,11 +1501,11 @@ SIMS["sixteen-sunrises"] = {
       const rises = sp2Rises(stationLit, hour),
         cityRises = sp2Rises(cityLit, hour);
       S.say(
-        `${Math.floor(hour)} h ${String(Math.round((hour % 1) * 60) % 60).padStart(2, "0")} min: the space station has seen ${sp2Times(rises, "sunrise")}; Bengaluru, riding the turning Earth, ${cityRises ? sp2Times(cityRises, "sunrise") : "none yet"}. The station goes round the Earth in about 92 minutes: about an hour in sunlight, then half an hour in the Earth's shadow. Day and night depend on where you are. ${
+        `${Math.floor(hour)} h ${String(Math.round((hour % 1) * 60) % 60).padStart(2, "0")} min: the station has seen ${sp2Times(rises, "sunrise")}; Bengaluru, riding the turning Earth, ${cityRises ? sp2Times(cityRises, "sunrise") : "none yet"}. The station goes round in about 92 minutes: an hour of day, half an hour of night. ${
           more
-            ? "In any 24 hours the crew see 15 or 16 sunrises. Shubhanshu Shukla of India lived on the station for about two and a half weeks in 2025."
-            : ""
-        } (The station is drawn far too big; its height above the ground is to scale.)`,
+            ? "In 24 hours the crew see 15 or 16 sunrises. Shubhanshu Shukla of India lived there for about two and a half weeks in 2025."
+            : "Station drawn too big; its height is to scale."
+        }`,
       );
     };
     const hourS = S.slider("Hours", [0, 24, hour, 0.01], " h", (v) => {
@@ -1507,13 +1583,19 @@ SIMS["day-length-rings"] = {
     for (const y of [-2, 0, 2])
       scene.add(new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(-6.6, y, 0), 1.6, 0xffc83d, 0.45, 0.25));
     scene.add(spaceStars(T, 70), lean);
-    S.label("Sunlight", [-5.8, 2.9, 0], 0.6);
-    sp2View(S, [-0.4, 0, 0], [0.6, 2.2, 11.6], 5, 28);
+    S.label("Sunlight", [-5.6, 2.9, 0], 0.7);
+    const axisName = S.label("Earth's axis", [0, 0, 0], 0.55);
+    sp2View(S, [-0.4, 0, 0], [0.6, 2.4, 14.2], 5, 30);
     let day = 171,
       hour = 9;
     const draw = () => {
       const dec = sunDecl(day);
-      lean.rotation.z = dec * DEG; // only the part of the Earth's lean that points at the Sun matters for the day's length
+      lean.rotation.z = dec * DEG;
+      axisName.position.set(
+        -Math.sin(dec * DEG) * (RINGS_EARTH + 0.9) - 1.7,
+        Math.cos(dec * DEG) * (RINGS_EARTH + 0.9) - 0.2,
+        0,
+      ); // only the part of the Earth's lean that points at the Sun matters for the day's length
       earth.rotation.y = noonTurn + (hour - 12) * 15 * DEG;
       const hours = places.map((p) => {
         const light = daylight(p.lat, dec);
@@ -1528,11 +1610,11 @@ SIMS["day-length-rings"] = {
         return light;
       });
       S.say(
-        `${dateName(day)}: every place rides its own ring once a day. The gold part of a ring is in sunlight, the blue part in the dark. ${
+        `${dateName(day)}: each place rides its own ring once a day. Gold is day, blue is night. ${
           Math.abs(dec) < 2
-            ? "Today no end of the Earth leans to the Sun, so every ring is cut in half: 12 hours of light everywhere."
-            : `The ${dec > 0 ? "north" : "south"} end leans to the Sun now, so the northern rings have ${dec > 0 ? "more gold than blue: long days" : "more blue than gold: short days"}.`
-        } Near the equator the day changes little (Kochi ${hours[3].toFixed(1)} hours); far north it changes hugely (the Arctic ${hours[0].toFixed(0)} hours). (Hours are from the Sun's middle crossing the horizon; real days are a few minutes longer.)`,
+            ? "Today every ring is cut in half: 12 hours of light everywhere."
+            : `The ${dec > 0 ? "north" : "south"} end leans to the Sun, so northern rings have ${dec > 0 ? "more gold: long days" : "more blue: short days"}.`
+        } Kochi ${hours[3].toFixed(1)} hours; the Arctic ${hours[0].toFixed(0)} hours. (Counted from the Sun's middle at the horizon.)`,
       );
     };
     sunDaySlider(S, "Day of the year", day, (v) => {
