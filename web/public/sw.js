@@ -1,8 +1,8 @@
 /* DeepKids service worker
    1. /_blob/<id> serves a photo or file from the family's private Supabase storage, adding their sign-in token.
    2. The app shell is cached so DeepKids opens on a weak connection (network first, cache as fallback). */
-const SHELL="dk-shell-8e549a99c13f4bfa37";
-const PICS="dk-pics-8e549a99c13f4bfa37";
+const SHELL="dk-shell-8e549a99c15db8fa37";
+const PICS="dk-pics-8e549a99c15db8fa37";
 const FILES="dk-files"; // kept from one version of the app to the next: each file in it is replaced only when it changes
 const PIDX={};
 let AUTH={token:"",base:"",key:""};
