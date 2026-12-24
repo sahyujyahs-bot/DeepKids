@@ -55,11 +55,14 @@ function simMount(host) {
   const sim = SIMS[host.dataset.sim],
     all = (host.dataset.all || "").split(",").filter((id) => SIMS[id]);
   host.classList.remove("fxvid");
-  host.innerHTML = `<div class="sim3d"><canvas class="simcv" role="img" aria-label="${esc(sim.title)}"></canvas><details class="simcue" open><summary>What is happening</summary><p class="simsay" aria-live="polite"></p></details></div>${
+  host.innerHTML = `<div class="sim3d"><canvas class="simcv" role="img" aria-label="${esc(sim.title)}"></canvas><details class="simcue"><summary>ⓘ What is happening</summary><p class="simsay" aria-live="polite"></p></details></div>${
     all.length > 1
       ? `<div class="row">${all.map((id) => `<button class="chip" data-fx="simpick" data-sim="${esc(id)}" aria-pressed="${id === host.dataset.sim}">${esc(SIMS[id].title)}</button>`).join("")}</div>`
       : ""
   }<div class="simctl"></div><div class="row"><button class="btn soft sm" data-fx="simreset">Start again</button></div>`;
+  const cue = host.querySelector(".simcue");
+  cue.open = !ui.simCueShut;
+  cue.ontoggle = () => (ui.simCueShut = !cue.open);
   simStart(host, sim);
 }
 function simPick(b) {
