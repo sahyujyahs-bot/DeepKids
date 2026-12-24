@@ -4881,11 +4881,40 @@ input.fxin {
   margin-inline: 0;
   border-radius: 16px;
 }
+/* on a wide screen the picture is no taller than 42% of the window, so the picture, what is happening and the sliders
+   fit on the screen together */
+@media (min-width: 481px) {
+  .fxsim .sim3d {
+    max-width: calc(42vh * 4 / 3);
+    margin-inline: auto;
+  }
+}
 .simcv {
   display: block;
   width: 100%;
   height: 100%;
   touch-action: none;
+}
+/* what is happening, written over the bottom of the picture so it is in view while the sliders move; the child can fold it
+   away to see the whole picture */
+.simcue {
+  position: absolute;
+  inset: auto 6px 6px;
+  max-height: 46%;
+  overflow: auto;
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: rgba(8, 14, 32, 0.82);
+  color: #fff;
+  font: var(--t-caption);
+}
+.simcue summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.simcue p {
+  margin: 4px 0 0;
+  font: inherit;
 }
 .simtag {
   position: absolute;
