@@ -177,13 +177,17 @@ function unitBy(k) {
   return _unitIdx.get(k);
 }
 /* The five states of a lesson. How far it got is kept as none, learning (started) or completed (finished). A finished one
-   needs a refresher while the latest answer to any of its questions is wrong, and is mastered once RF_PER different
+   needs a refresher while the latest answer to any of its questions is wrong or something was mixed up when the child taught it, and is mastered once RF_PER different
    refresher questions were answered right. */
 function statusOf(k) {
   const got = k.startsWith("unit|") ? fxUnitSt(k) : S.progress[k]?.status || "none";
   if (rank[got] < 2) return got;
   const A = answersBy();
-  return A.wrong.has(k) ? "refresh" : A.right[k] >= RF_PER && S.rfm?.[k]?.days >= RF_DAYS ? "mastered" : "completed";
+  return A.wrong.has(k) || S.rfm?.[k]?.mix
+    ? "refresh"
+    : A.right[k] >= RF_PER && S.rfm?.[k]?.days >= RF_DAYS
+      ? "mastered"
+      : "completed";
 }
 const done = (k) => (k.startsWith("unit|") ? fxLogged(k.slice(5)) : S.progress[k]?.sessions || 0);
 const rank = { none: 0, learning: 1, completed: 2, refresh: 2, mastered: 3 };

@@ -5011,8 +5011,8 @@ input.fxin {
     transform: scale(1.02, 0.98) rotate(calc(var(--tilt, 0deg) * -0.1));
   }
 }
-/* not during setup, where he would cover the Continue button */
-body:has(.ob) .fxfab {
+/* not during setup, where he would cover the Continue button, nor while he is the student */
+body:is(:has(.ob), :has(#fxPupil[open])) .fxfab {
   display: none;
 }
 body.ai-locked .fxfab .iam::after {
@@ -8622,6 +8622,93 @@ header.top #backTop {
   color: var(--ink);
   resize: vertical;
 }
+/* the opening question, the same question again, and the child's own lesson (12-idea.js, 12-teach.js) */
+.fxloop {
+  display: grid;
+  gap: 12px;
+}
+.ideamore:not([hidden]) {
+  display: grid;
+  gap: 12px;
+}
+.fxloop .btn,
+.voicebox .btn {
+  justify-self: start;
+}
+.fxloop audio,
+.voicebox audio {
+  width: 100%;
+}
+.ideatwo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+.ideaone {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--sunbg);
+}
+.ideaone img {
+  width: 100%;
+  border-radius: 10px;
+}
+.teachpics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.teachpics figure {
+  margin: 0;
+}
+.teachpics figcaption {
+  font: var(--t-caption);
+}
+.teachrec {
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+  padding: 24px 12px;
+  text-align: center;
+}
+.teachrec .btn {
+  justify-self: center;
+}
+.teachclock {
+  font: var(--t-figure);
+}
+.teachdot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--tang);
+}
+.teachiam {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--aquabg);
+}
+.taughttalk summary {
+  min-height: var(--tap);
+  align-content: center;
+  cursor: pointer;
+  font: var(--t-label);
+}
+.uptaught {
+  display: grid;
+  justify-items: center;
+  padding: 8px;
+  text-align: center;
+}
+.pupil > * {
+  margin: 0;
+}
 .fxaskbox {
   min-height: 48px;
   padding: 0 14px;
@@ -8796,6 +8883,7 @@ header.top #backTop {
     position: fixed;
     inset: var(--topbar) 0 0 auto;
     width: var(--side);
+    height: auto; /* from the top bar to the foot of the screen: a dialog left alone grows as tall as its words */
     max-height: none;
     margin: 0;
     z-index: 60;

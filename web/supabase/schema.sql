@@ -54,9 +54,9 @@ alter table public.invites enable row level security;    -- no policies: manage 
 
 -- 5. Photos and files: a private bucket; each family can only reach its own folder (<user id>/...).
 insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
-values ('uploads', 'uploads', false, 20971520, array['image/jpeg','image/png','image/webp','image/gif','image/heic','image/heif','application/pdf'])
+values ('uploads', 'uploads', false, 20971520, array['image/jpeg','image/png','image/webp','image/gif','image/heic','image/heif','application/pdf','audio/mp4','audio/webm','audio/ogg'])
 on conflict (id) do update set public = false, file_size_limit = 20971520,
-  allowed_mime_types = array['image/jpeg','image/png','image/webp','image/gif','image/heic','image/heif','application/pdf'];
+  allowed_mime_types = array['image/jpeg','image/png','image/webp','image/gif','image/heic','image/heif','application/pdf','audio/mp4','audio/webm','audio/ogg'];
 drop policy if exists "own uploads read" on storage.objects;
 drop policy if exists "own uploads add" on storage.objects;
 drop policy if exists "own uploads remove" on storage.objects;

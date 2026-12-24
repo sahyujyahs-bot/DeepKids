@@ -7,8 +7,10 @@
   "art": "A glass of water with two pencils standing in it, wires going to a small battery, and streams of tiny bubbles rising from both pencil tips."
  },
  "intro": {
-  "hook": "Next time someone cooks rice or boils milk, look under the lid. It is covered in drops. Touch one. It is plain water. The water went up as steam and came back as water.",
-  "text": "So heating moves water around, but it does not change water into something else. Is water a single, simple stuff that can never be broken? People thought so for over two thousand years.",
+  "hook": "Next time someone cooks rice or boils milk, look under the lid. It is covered in drops. Let the lid cool, then touch one. It is plain water. The water went up as steam and came back as water. Could anything break water into something that is not water? What makes you think so?",
+  "again": "Could anything break water into something that is not water? What makes you think so?",
+  "answer": "Yes. Boiling only moves the water molecules apart, so steam is still water. Electricity from a battery can break the bonds inside the molecules. Then the atoms join up in a new way and make two gases, hydrogen and oxygen. Neither of them is water. The bubbles at the pencil tips in the battery experiment are a sign of this.",
+  "text": "Heating moves water around, but it does not change water into something else. For over two thousand years, people thought water was a single, simple stuff that could never be broken. In this lesson you find out what holds water together.",
   "art": "A steel lid held up over a pot of rice, with drops of water hanging on its underside and a child's finger touching one."
  },
  "outcomes": [

@@ -126,7 +126,7 @@ def parent_test(u):
     for path, t in blocks:
         for sen in re.split(r"(?<=[.!?])\s+", t):
             w = set(re.findall(r"[a-z]{3,}", sen.lower()))
-            if len(w) < 7 or path.startswith(("terms", "worksheets", "quiz", "warmup", "jokes")) or ".setup" in path or path.endswith(("predict", "say", "kid", "do", "ask.q")): continue
+            if len(w) < 7 or path.startswith(("terms", "worksheets", "quiz", "warmup", "jokes")) or ".setup" in path or path.endswith(("predict", "say", "kid", "do", "ask.q", "intro.again", "intro.answer")): continue
             for w2, p2 in seen:
                 if p2 != path and len(w & w2) / len(w | w2) >= 0.75: dup.append(f"{p2} and {path}: {sen[:60]}…")
             seen.append((w, path))
@@ -134,6 +134,22 @@ def parent_test(u):
 NUMW = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "eight": 8, "ten": 10, "twelve": 12}
 LEAK = re.compile(r"title checked automatically|video id|recalled, not opened|still being written|used in [gaepc]\d|can replace the first|deepkids list|the founder|founder's|app/content|\.json\b", re.I)
 STOCKL = re.compile(r"the story also quietly asks|one source,? showing up in many forms", re.I)
+def big_question(u):
+    """What a script can see of the big question and its answer (REVIEW_BRIEF.md test I). IAm checks the child's idea by the answer,
+    so it may use nothing the main flow of the unit does not teach."""
+    I, W = u["intro"], []
+    if not I.get("again"): return W
+    ans = I.get("answer", "")
+    n = len(re.findall(r"[.!?](?:\s|$)", ans))
+    if not 3 <= n <= 6 or len(ans.split()) > 85: W.append(f"intro.answer is {n} sentences and {len(ans.split())} words (3 to 6 sentences, 85 words at most)")
+    if not I["again"].strip().endswith("?"): W.append("intro.again must be a question")
+    if re.search(r"\b(?:wrong|mistake|incorrect|silly)\b", ans, re.I): W.append("intro.answer must not judge the child: no 'wrong' or 'mistake'")
+    main = lambda k: [x for x in u.get(k, []) if x.get("tier") != "opt"]   # what a child on the main flow has met
+    rest = json.dumps([main(k) for k in ("explanations", "experiments", "activities", "games")] + [u.get(k) for k in ("story", "how_we_found_out", "ask_kids", "big_questions", "roots")], ensure_ascii=False).lower()
+    new = sorted({w for w in re.findall(r"[a-z]{6,}", ans.lower()) if w[:max(5, len(w) - 3)] not in rest and w not in ("neither", "partly", "mostly", "instead", "though")})
+    if new: W.append("intro.answer uses words the main flow does not: " + ", ".join(new) + ". Answer with what the main flow teaches, or ask another question")
+    return W
+
 def playtest(u):
     """The rules in PLAYTEST.md that a script can see. Each is a to-do for the checker, not a hard stop."""
     out = []
@@ -289,6 +305,7 @@ def check(path):
     if e: return e, 0, 0
     for k in ("summary", "intro"):
         if not u[k].get("text") or not u[k].get("art"): P(f"{k} needs text and art")
+    if u["intro"].get("again") and not u["intro"].get("answer"): P("intro.again needs intro.answer: the idea a true answer holds")
     if not 4 <= len(u["outcomes"]) <= 8: P("outcomes: 4-8")
     for t in u["terms"]:
         if not all(t.get(x) for x in ("term", "meaning", "example", "art")): P(f"term needs term, meaning, example, art: {t.get('term')}")
@@ -449,6 +466,7 @@ def check(path):
     if its: W.append(f"a living being may be called 'it' in {len(its)} places; use she, he or they (WRITING.md rule 26): " + " | ".join(its[:4]))
     # PLAYTEST.md: what a family prints, plays and reads
     W.extend(playtest(u))
+    W.extend(big_question(u))
     dt = (u.get("roots") or {}).get("deep_truth", {}).get("truth", "")
     sens = [x for x in re.split(r"(?<=[.!?])\s+", dt) if x]
     if len(sens) > 5 or any(len(x.split()) > 24 for x in sens): W.append("roots.deep_truth is long: fine if every sentence is clear and easy to follow; split a sentence rather than cut meaning (PHILOSOPHY.md, 'Simple and direct')")

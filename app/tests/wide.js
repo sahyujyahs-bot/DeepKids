@@ -79,8 +79,37 @@ async function lesson(b, w, h) {
   say(!(await p.evaluate(tidy)).length, `${at}: an open part fits`, await p.evaluate(tidy));
   if (w >= 1200) {
     await p.fill(".fxside [data-fxnote]", "She asked why");
+    // a long talk: it scrolls inside the column, down to the last words, and the box to type in stays on the screen
+    await p.evaluate(() => {
+      S.aiPlan = "on";
+      S.iamchat = [...Array(12)].map((_, i) => ({
+        r: i % 2 ? "ai" : "me",
+        t: "Ink travels up the paper. ".repeat(12),
+        at: i,
+      }));
+    });
     await p.click(".fxside [data-fx=ask] >> nth=-1");
     await p.waitForSelector("#fxChat.beside[open]");
+    await p.hover("#fxChat .fxmsgs", { position: { x: 60, y: 60 } });
+    await p.mouse.wheel(0, -500);
+    await p.waitForTimeout(300);
+    const top = await p.evaluate(() => document.querySelector("#fxChat .fxmsgs").scrollTop);
+    await p.mouse.wheel(0, 9000);
+    await p.waitForTimeout(400);
+    const talk = await p.evaluate(() => {
+      const m = document.querySelector("#fxChat .fxmsgs"),
+        foot = (e) => Math.round(e.getBoundingClientRect().bottom);
+      return {
+        scrolled: m.scrollTop,
+        last: foot(m.lastElementChild),
+        type: foot(document.querySelector("#fxChat .fxcin")),
+      };
+    });
+    say(
+      talk.scrolled > top && talk.last <= h && talk.type <= h,
+      `${at}: a long talk with IAm scrolls to its last words`,
+      { top, ...talk },
+    );
     await p.locator(".fxplan li button").nth(2).click({ timeout: 3000 });
     say(await seen(p, "#fxChat[open]"), `${at}: IAm's talk stays while the lesson moves on`);
     await p.keyboard.press("Escape");
@@ -102,7 +131,7 @@ async function lesson(b, w, h) {
   await p.close();
 }
 async function pages(b) {
-  const p = await open(b, 1440, 900);
+  let p = await open(b, 1440, 900);
   const row = p.locator(".daysplit .tr").nth(1),
     name = (await row.locator(".m b").innerText()).trim();
   await row.locator(".m").click();
@@ -120,6 +149,9 @@ async function pages(b) {
     "the menu lists the page's own sections",
   );
   await p.click("#nav .navsub >> nth=0");
+  say(!(await seen(p, ".wkboard")), "Plan: the week board is in Calendar only, not in the Planner");
+  await p.click("#nav .navsub >> text=Calendar");
+  await p.click('.seg [data-act=pv][data-v="week"]');
   // next week: the second lesson dragged to the day of the first
   await p.click("[data-act=wk2][data-d='1']");
   const X = await p.evaluate(() => {
@@ -142,6 +174,37 @@ async function pages(b) {
     await p.mouse.up();
     say(await p.evaluate((k) => S.next?.sci?.includes(k), X.k), "Plan: a lesson dragged to another day is moved", X);
   }
+  // the year: a tapped dot shows its unit in the box, stays there on the way to Open, and only Open opens it
+  await p.click("#nav .navsub >> text=Calendar");
+  await p.click('.seg [data-act=pv][data-v="year"]');
+  const dot = (i) => p.locator(".bead").nth(i).locator("circle"),
+    box = async () =>
+      (await p.locator("#orbitInfo h3").count()) && (await p.locator("#orbitInfo [data-k]").getAttribute("data-k")),
+    dots = await p.locator(".bead").evaluateAll((L) => L.map((g) => g.dataset.k)),
+    far = dots.length - 1;
+  await dot(far).hover();
+  say((await box()) === dots[far], "the year: pointing at a dot shows its unit");
+  await dot(far).click();
+  await p.waitForTimeout(400);
+  say(
+    (await box()) === dots[far] && !(await p.evaluate("ui.sheet")),
+    "the year: a tap shows it too, and opens nothing",
+  );
+  await dot(far - 8).hover({ force: true });
+  say((await box()) === dots[far], "the year: a tapped dot stays while the pointer crosses others");
+  await p.click("#orbitInfo [data-act=chapter]");
+  await p.waitForTimeout(500);
+  say(await seen(p, "#fxDlg[open] .fxstart"), "the year: Open opens it");
+  await p.close();
+  p = await open(b, 390, 844);
+  await p.click("#nav [data-tab=week]");
+  await p.click("#main .seg button >> text=Calendar");
+  await p.click('.seg [data-act=pv][data-v="year"]');
+  await p.locator(".bead").last().locator("circle").click();
+  await p.waitForTimeout(500);
+  say(await seen(p, "#fxDlg[open] .fxstart"), "the year on a phone: a tap opens the unit");
+  await p.close();
+  p = await open(b, 1440, 900);
   await p.click("#nav [data-tab=library]");
   await p.evaluate(() => ((ui.lt = "topics"), render()));
   await p.click(".topict >> nth=0");

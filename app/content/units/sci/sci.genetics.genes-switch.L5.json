@@ -8,6 +8,8 @@
  },
  "intro": {
   "hook": "Look at the skin on the back of your hand, and then at your fingernail. Both grew from you, and both carry the very same DNA. So why is one soft and the other hard?",
+  "again": "Your skin and your fingernail carry the very same DNA. So why is one soft and the other hard?",
+  "answer": "Each cell uses only some of its genes. Skin cells and the cells that build a nail have the same DNA, but different genes are switched on in them. Both make a tough protein called keratin, but not the same kinds. The cells that build a nail make mostly harder kinds and pack them tightly, so the nail is a hard plate.",
   "text": "You began as one cell. That cell divided again and again, and each new cell received a copy of the same DNA. Yet today you have bone cells, nerve cells, skin cells and many other kinds. The DNA did not change. What changed is which genes each cell uses. In this lesson you find out how a cell opens and closes genes, and what in the world outside can reach in and work the switches.",
   "art": "A child's hand with a magnified circle over the skin and another over the nail, both circles showing the same twisted ladder of DNA."
  },
@@ -59,7 +61,8 @@
    "description": "A gene is a stretch of DNA that a cell can copy into RNA, most often to build a protein. Proteins are the working molecules of a cell. People have about 20,000 genes for proteins. No cell uses all of them. A cell in the back of your eye copies the genes for light-catching proteins many times an hour. A cell in your stomach wall never copies those genes, and copies the genes for acid-making proteins. Some genes, for jobs such as getting energy from sugar, are on in every cell. Energy here means the ability to make things move, heat up or change, and science has no final definition of the word. Switching is seldom all or nothing. A gene can be copied a little or a great deal.",
    "examples": [
     "The gene for haemoglobin, the red protein that carries oxygen, is busy in young red blood cells and silent in your skin.",
-    "The gene for insulin is on in a few small patches of cells in one organ, the pancreas, and off everywhere else."
+    "The gene for insulin is on in a few small patches of cells in one organ, the pancreas, and off everywhere else.",
+    "Skin cells and the cells that build a nail both make keratin, a tough protein. But the nail's cells switch on genes for harder kinds of keratin, which are mostly silent in the skin around it."
    ],
    "perspectives": [],
    "one_view": "Which genes are copied in which cells can be measured directly, and scientists agree on the method.",
