@@ -237,26 +237,26 @@ const partsSay = (u) => {
   const sk = skippedParts(u.k).length;
   return `${partsDone(u.k)} of ${sessionsFor(u)} parts done${sk ? ` · ${sk} skipped` : ""}`;
 };
-// every session still to come in a subject, in order. A chapter with only skipped parts left waits in To finish instead
-function lessonQueue(subj) {
-  const q = [];
-  plannedUnits(subj).forEach((u) => {
-    if (rank[statusOf(u.k)] >= 2) return;
-    const tot = sessionsFor(u);
-    if (done(u.k) >= tot && skippedParts(u.k).length) return;
-    for (let n = nextPart(u, tot); n <= tot; n++) q.push({ u, n, tot });
-  });
-  return pinOrder(subj, q);
+// the sessions of a lesson still to come. A chapter with only skipped parts left waits in To finish instead
+function sessionsLeft(u) {
+  const q = [],
+    tot = sessionsFor(u);
+  if (rank[statusOf(u.k)] >= 2 || (done(u.k) >= tot && skippedParts(u.k).length)) return q;
+  for (let n = nextPart(u, tot); n <= tot; n++) q.push({ u, n, tot });
+  return q;
 }
-function schedule(subj, limitDays = 420, fromTomorrow = false) {
-  const queue = lessonQueue(subj);
+// every session still to come in a subject, in order
+const lessonQueue = (subj) => pinOrder(subj, plannedUnits(subj).flatMap(sessionsLeft));
+// the days those sessions fall on. `wk` is a learning goal that may use weekends for its own lessons, until its date
+function schedule(subj, limitDays = 420, fromTomorrow = false, queue = lessonQueue(subj), wk = goalWeekends()) {
   const out = [];
   const days = daysOf(subj);
   let d = parse(S.start > today ? S.start : today);
   const doneToday = S.log.some((l) => l.date === today && l.subj === subj);
   for (let k = 0; k < limitDays && queue.length; k++) {
     const s = iso(d);
-    if (days.includes(d.getDay()) && !S.skips[s + "|" + subj] && !(s === today && (doneToday || fromTomorrow)))
+    const on = days.includes(d.getDay()) || (wk && isWeekend(s) && s <= wk.by && wk.ks.includes(queue[0].u.k));
+    if (on && !S.skips[s + "|" + subj] && !(s === today && (doneToday || fromTomorrow)))
       out.push({ date: s, subj, ...fxTake(queue, s) });
     d.setDate(d.getDate() + 1);
   }

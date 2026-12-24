@@ -411,8 +411,9 @@ function lessonsOn(date) {
 }
 // A day is built in steps, each adding its own items to `day`: { date, d (its times), ev (its events), items, lessons,
 // place(minutes) (the next free time, after the lunch and the classes), pause(minutes), end() }
-function dayClock(d, ev) {
+function dayClock(d, ev, habit) {
   const fixed = [
+    ...(habit?.at && !habit.anytime ? [{ a: habit.at, b: habit.at + habit.dur }] : []),
     { a: toMins(d.lunch), b: toMins(d.lunch) + +d.lunchMin },
     ...ev.filter((e) => e.start).map((e) => ({ a: toMins(e.start), b: e.end ? toMins(e.end) : toMins(e.start) + 60 })),
   ];
@@ -777,7 +778,8 @@ function buildDayPlan(date) {
     am = prepBlock(date, "am"),
     pm = prepBlock(date, "pm"),
     items = [],
-    day = { date, d, ev, items, lessons: lessonsOn(date), ...dayClock(d, ev) };
+    habit = habitItem(date, d, ev),
+    day = { date, d, ev, items, lessons: lessonsOn(date), ...dayClock(d, ev, habit) };
   // the parent's first hour after waking is theirs; morning prep starts after it
   items.push({ id: "me-am", at: wake, dur: 60, who: "you", kind: "rest", title: "Your hour: tea, a walk, quiet" });
   const taught = date === today ? teachDue() : [];
@@ -800,6 +802,7 @@ function buildDayPlan(date) {
     openingItems(day);
     day.pause(5);
   }
+  if (habit) items.push({ ...habit, at: habit.at ?? day.place(habit.dur) });
   checkInItems(day);
   lessonItems(day);
   weekendItems(day);
@@ -845,7 +848,7 @@ function myQuietTime(date, items, ev, d) {
 // breaks, lunch and rest times are not things to do
 const isTask = (i) => i.kind !== "brk" && i.kind !== "rest";
 // what a parent can drag into a different order on Today (classes, outings and prep keep their own times)
-const DAYMOVE = new Set(["lesson", "warm", "refresh", "paper", "exps", "mynote", "finish", "project"]);
+const DAYMOVE = new Set(["lesson", "warm", "refresh", "paper", "exps", "mynote", "finish", "project", "habit"]);
 // A day's plan; today, snoozed items move to their new time, and a dragged order swaps the time slots
 // Drawing a screen asks for the same day several times and each ask takes about 30 ms, so render() keeps each day it has
 // worked out until the screen is drawn
