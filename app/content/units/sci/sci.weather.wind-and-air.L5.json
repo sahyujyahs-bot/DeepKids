@@ -7,7 +7,9 @@
   "art": "A coast seen from the side with a loop of arrows: air moving from sea to land near the ground, rising over the land, returning high up and sinking over the sea."
  },
  "intro": {
-  "hook": "Stand near an open window and wet one finger. Hold it up. One side feels cooler. That side faces the wind. Now ask: where was this air an hour ago, and what pushed it here?",
+  "hook": "On the coast at Nagapattinam, fishers set out before dawn. The wind then blows from the land out to sea. By afternoon the wind blows the other way, from the sea onto the land. The land and the sea have not moved. So what turns the wind round, every single day?",
+  "again": "On a coast the wind blows out to sea before dawn and in from the sea by afternoon. What turns the wind round?",
+  "answer": "Land heats up and cools down faster than the sea. By afternoon the land is hotter, so the air over it expands and is lighter for its size. Cooler, heavier air from the sea slides in under it, and that is the sea breeze. Before dawn the land is the cooler side, so heavier air slides out to sea and the loop runs the other way. The wind we feel is the bottom of a closed loop.",
   "text": "Nobody is fanning the sky. Air moves all the same, sometimes gently and sometimes hard enough to bend trees. Something must make it start, and something must decide its direction. Today you will make water move without touching it, using only a little ice. What you see in the box is what the air does over a coast and over a continent.",
   "art": "A child at a window holding up one wet finger, with small arrows of air passing the finger."
  },

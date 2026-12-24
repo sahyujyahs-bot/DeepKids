@@ -7,8 +7,10 @@
   "art": "A plastic bottle with a small hole near its base, a thin smooth stream of water falling into a bucket, and a streak of red colour partway down the stream."
  },
  "intro": {
-  "hook": "Think of a lamp flame or a stove flame that you have seen a grown-up light. It stayed the same shape for an hour. Was it the same flame at the end as at the beginning?",
-  "text": "The oil in the lamp went down, so something was being used up. Air kept drifting in from the sides. Hot gas kept rising from the tip. And still the flame kept one shape, like a small yellow leaf. Today you will study a flame without lighting anything. You will use a stream of water, which has the same odd habit of staying while everything in it leaves. The earlier lessons on fire tell what a flame needs and where the wax goes. This lesson asks what kind of thing a fire is.",
+  "hook": "Think of a lamp flame that a grown-up lit. It stood in one place for an hour, and you could see its shape and its colour. Then the lamp was put out. Nothing of the flame was left, not even a small piece. A broken cup leaves pieces, and melted ice leaves water. Why does a flame leave nothing of itself behind? What was it made of while it burned?",
+  "again": "When a lamp is put out, nothing of the flame is left behind. Why not? What was the flame made of while it burned?",
+  "answer": "A flame is the place where fuel gas and oxygen are reacting and giving out heat and light. Any bit of gas is inside the flame for only a fraction of a second, and then it leaves. The shape stays only while new fuel and air keep coming, as a stream of water keeps its shape. Stop the fuel or the air, and no flame is left over. So a flame is something that happens, and not a substance.",
+  "text": "While the lamp burned, its oil went down, so something was being used up. And still the flame kept one shape, like a small yellow leaf. Today you will study a flame without lighting anything. You will use a thin stream of water from a bottle to help you think. The earlier lessons on fire tell what a flame needs and where the wax goes. This lesson asks what kind of thing a fire is.",
   "art": "A small clay lamp with a steady flame, with faint arrows showing air drifting in at the base and hot gas rising from the tip."
  },
  "outcomes": [

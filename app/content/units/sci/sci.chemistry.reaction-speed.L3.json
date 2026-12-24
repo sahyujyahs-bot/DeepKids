@@ -7,8 +7,10 @@
   "art": "On one side, a child holding a bright sparkler at night. On the other side, a rusty iron balcony grill. In the middle, a clear glass with white foam rising over grated potato."
  },
  "intro": {
-  "hook": "A bottle of hydrogen peroxide can sit on a shelf for months and hardly change. Drop in a little raw potato, and it starts to foam within seconds. The potato is still there at the end. So what did the potato do?",
-  "text": "Every day you see changes that make new substances. A matchstick flares in one second. A dosa browns in two minutes. A banana goes spotty in a few days. A balcony grill rusts over many months. In this lesson you time these changes, and find out what makes one fast and another slow. Then you test a helper hidden inside a potato.",
+  "hook": "Chemist's shops sell a clear liquid called hydrogen peroxide. A bottle of it can sit on a shelf for months and hardly change. Drop in a little raw potato, and the liquid starts to foam within seconds. The potato is still there at the end. How can a bit of potato make a change go so fast, and still be there at the end?",
+  "again": "A bottle of peroxide hardly changes for months, but with raw potato it foams in seconds. How can the potato make the change so fast, and still be there at the end?",
+  "answer": "Hydrogen peroxide breaks down into water and oxygen on its own, but very slowly. Raw potato holds a catalyst called catalase. Catalase holds a peroxide particle in just the right way, so the particle breaks apart easily. Then catalase lets go and is free to take the next one. A catalyst makes a reaction go faster and is not used up, so the same strained potato made fresh peroxide foam again.",
+  "text": "Every day you see changes that make new substances. A matchstick flares in one second. A dosa browns in two minutes. A banana goes spotty in a few days. A balcony grill rusts over many months. In this lesson you time these changes, and find out what makes one fast and another slow. Then you test the potato and the clear liquid yourself.",
   "art": "A row of pictures from fast to slow: a matchstick flaring, a dosa browning on a tava, a banana with brown spots, and a rusty iron hook, with a clock over each one."
  },
  "outcomes": [

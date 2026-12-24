@@ -3,12 +3,14 @@
  "title": "Black holes: where gravity is so strong that light cannot get out",
  "level": 3,
  "summary": {
-  "text": "A black hole is where gravity is so strong that even light cannot get out. Does it suck things in? In this lesson you will make a hole that looks blacker than black paper, squeeze bread to see what a huge mass in a tiny space means, and play an escape game.",
+  "text": "A black hole is where gravity is so strong that even light cannot get out. Does it suck things in? In this lesson you will make a hole that looks blacker than black paper. You will also squeeze a slice of bread as small as you can, and play an escape game.",
   "art": "A black circle in space, ringed by bright swirling orange gas, with a few stars curving round it. Beside it, in a small circle, a child looking into a small hole in a closed cardboard box."
  },
  "intro": {
-  "hook": "Black paper is the darkest thing in most homes. But a small hole in a closed cardboard box looks even darker than black paper. Why? The answer shows what black really means: no light coming back to your eyes. A black hole is black in that way too, for an even stronger reason.",
-  "text": "In this lesson you make a hole that is blacker than black paper, and find out why. Then you find out what a black hole is: a place where gravity holds on to everything, even light. You squeeze a slice of bread to see how a black hole forms, work out whether a black hole could swallow the Earth, and meet Andrea Ghez, who found the black hole at the centre of our galaxy without ever seeing it.",
+  "hook": "Throw a ball straight up, and the Earth's gravity pulls it back down. Now shine a torch up at the night sky. The light does not come back. It leaves the Earth easily. But far away in space there are black holes, where gravity is so strong that even light cannot get out. How can a black hole pull so much harder than the Earth does? What do you think is different about a black hole?",
+  "again": "Light leaves the Earth easily, but light cannot get out of a black hole. How can a black hole pull so much harder than the Earth?",
+  "answer": "Gravity is stronger when there is more mass, and when you are closer to that mass. A black hole is a huge mass squeezed into a tiny space, so you can get very close to all of it. There the speed needed to escape is more than the speed of light, and nothing goes faster than light. Far away, a black hole pulls no harder than a star of the same mass.",
+  "text": "In this lesson you make a hole that is blacker than black paper, and find out why. You also squeeze a slice of bread, and work out whether a black hole could swallow the Earth. Then you meet Andrea Ghez, who found the black hole at the centre of our galaxy without ever seeing it.",
   "art": "A shoebox with black paper on its lid and a small round hole in the middle. The hole looks deeper and darker than the black paper around it."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A ring of arrows joining a sea, a cloud, a forested hill, a spring, a river and a child drinking from a tumbler, with small labels for days and years on the arrows."
  },
  "intro": {
-  "hook": "Breathe out onto a cold steel plate. A grey patch of tiny drops appears. A minute ago that water was inside you. Where was it last week, and where will it be next week?",
-  "text": "The water in your breath came from what you drank and ate. Before that it was in a tap, a tank, a river, a cloud and a sea. It will not stay in the room for long. Water is always on its way from one place to another, and you are one of the places it passes through. Today you will measure one of those passages, and then map the rest.",
+  "hook": "Every river in the world pours water into the sea, all day and all night. Yet the sea does not fill up and spill over the land. Rain has fallen from the sky for longer than anyone can count. Yet the sky has not run out of rain. Why does the sea not overflow? And why does the rain not run out?",
+  "again": "Rivers pour into the sea all the time, and rain keeps falling from the sky. Why does the sea not overflow, and why does the rain not run out?",
+  "answer": "The same water goes round and round, and the amount on the Earth hardly changes. Heat from the Sun turns water at the surface of the sea into vapour, and the salt stays behind. The vapour turns back into cloud drops and falls as rain or snow, some of it on land. Rivers and groundwater carry back to the sea the same amount that the wind carried to the land. Plants also lift water from the soil into the air.",
+  "text": "Today you will measure how fast water leaves through the leaves of a plant. Then you will follow the Earth's water through every place that holds it.",
   "art": "A child breathing onto a steel plate, with a faint dotted trail leading back from the plate to a tumbler, a tap, a river and a cloud."
  },
  "outcomes": [

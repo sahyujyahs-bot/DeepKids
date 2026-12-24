@@ -7,7 +7,9 @@
   "art": "A kitchen table with a tray of flour full of marble craters, a jar with layers of steel nuts, sand, water and oil, and a row of eight planets drawn on a long strip of paper behind them."
  },
  "intro": {
-  "hook": "Four of the eight planets have solid ground. If you dropped a stone on Jupiter, it would never land, because there is no ground to land on. All eight planets formed from the same cloud of gas and dust, around the same young Sun. So why did they turn out as two quite different kinds of world?",
+  "hook": "Four of the eight planets have solid ground you could stand on. The other four are giants with no ground at all. If you dropped a stone on Jupiter, it would never land. Yet all eight planets formed from the same cloud of gas and dust, around the same young Sun. So why did they turn out as two such different kinds of world?",
+  "again": "All eight planets formed from the same cloud of gas and dust. So why are four of them small worlds with solid ground, and four of them giants with no ground at all?",
+  "answer": "The planets formed in a flat, spinning disc of gas and dust round the young Sun. Close to the Sun it was warm, so only rock and metal could be solid, and those planets stayed small. Farther out, water could freeze too, so there was much more solid stuff, and planets there grew larger. The giants are made mostly of gases and ices, and have no ground. How the giants then grew is still argued.",
   "text": "In this lesson you find out. You drop marbles into a tray of flour and learn how scientists read the age of a planet from its craters. You sort heavy things from light things in a jar, the way a young planet sorted itself. You work out how long sunlight takes to reach each planet, and why that makes driving a rover on Mars so slow. You also meet Inge Lehmann, a Danish scientist who found out what is inside the Earth without ever digging a hole.",
   "art": "A cut-open Earth showing a bright core, a mantle and a thin crust next to a cut-open Jupiter that is mostly swirling gas, both drawn as if they were fruit sliced in half."
  },

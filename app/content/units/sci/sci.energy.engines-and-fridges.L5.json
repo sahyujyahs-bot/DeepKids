@@ -7,8 +7,10 @@
   "art": "A plastic bottle with a balloon on its neck standing in a bowl of ice water beside a ruler and a small coin on a card."
  },
  "intro": {
-  "hook": "Stretch a balloon over the neck of an empty plastic bottle. Stand the bottle in a bowl of ice water. The balloon sags. Now lift the bottle out and hold it in your hands. What makes the balloon rise, and could it lift a coin?",
-  "text": "It can lift a coin. Air that is heated pushes harder, and that push can move things. A machine that uses such a push again and again is an engine. Today you will build one that runs on ice water and the heat of the room. You will find the rule that every engine obeys, however cleverly it is built. Then you will run the same idea backwards as a fridge, and see why cooling always costs electricity.",
+  "hook": "The engine of a car burns petrol to make heat, and uses the heat to turn the wheels. But only about a quarter of that heat moves the car. Most of the rest pours out through the exhaust pipe and the cooling water. People have built better and better engines for three hundred years, and still no engine uses all of its heat. Why can't even the best engine turn all of its heat into movement?",
+  "again": "No engine has ever turned all of its heat into movement. Why can't even the best engine do it?",
+  "answer": "An engine lets a hot gas push a piston out, and the piston must come back to push again. If the gas stays hot, pushing it back costs as much work as the push out gave. So the gas must first give heat to a cold place, and that heat does no work. The best share any engine can turn into work depends only on how hot the hot place is and how cold the cold place is. Leaks and rubbing lower it further.",
+  "text": "Air that is heated pushes harder, and that push can move things. A machine that uses such a push again and again is an engine. Today you will build one that runs on ice water and the heat of the room. You will find the rule that every engine obeys, however cleverly it is built. Then you will run the same idea backwards as a fridge, and see why cooling always costs electricity.",
   "art": "A child lifting a bottle with a balloon out of a bowl of ice water, with a coin on a small card resting on the balloon."
  },
  "outcomes": [

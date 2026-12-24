@@ -3,12 +3,14 @@
  "title": "Where does the log go? How dead things return to the air and the soil",
  "level": 4,
  "summary": {
-  "text": "A fallen log slowly vanishes. Where does it go? In this lesson you will look closely at one spoon of soil, show that a jar of soil breathes out a gas, test whether chopping up leaves makes them rot faster, and follow who eats one meal's leftovers.",
+  "text": "A fallen log slowly vanishes. Where does it go? In this lesson you will look closely at one spoon of soil, and seal damp soil in a jar to see what comes out. You will also test whether chopping up leaves makes them rot faster, and follow who eats one meal's leftovers.",
   "art": "A fallen coconut palm trunk in a Kerala yard, half soft and covered with mushrooms, with a young banana plant growing beside it."
  },
  "intro": {
-  "hook": "A big coconut palm falls in a storm. Nobody moves it. Come back in two years, and the trunk is gone. There is no heap of wood and nobody carried it away. Where did all that tree go?",
-  "text": "A palm trunk weighs more than a hundred kilograms. It cannot just vanish. Some of it went into the soil. Some of it went somewhere you cannot see. In this lesson you catch the invisible part in a jar, you find out why small pieces rot faster than big ones, and you grow a plant in rotted leaves to see whether they feed a new plant.",
+  "hook": "A big coconut palm falls in a storm. Nobody moves the trunk. Come back in two years, and it is gone. There is no heap of wood and nobody carried it away. Where did all that tree go? And how can a heavy trunk leave when nobody carries it?",
+  "again": "A fallen palm trunk is gone in two years, and nobody carried it away. Where did all that tree go, and how did it get there?",
+  "answer": "The tree did not vanish. Small animals chewed the dead wood into bits, and fungi and bacteria digested the bits. As they fed, they breathed out carbon dioxide and water vapour, so a large share of the trunk went into the air. The rest became the bodies of the decomposers, dark humus, and minerals in the soil. Plants take both back in, the gas through their leaves and the minerals through their roots.",
+  "text": "A palm trunk weighs more than a hundred kilograms. It cannot just vanish. In this lesson you seal damp soil in a jar to see what comes out of it. You find out why small pieces rot faster than big ones. Then you grow a plant in rotted leaves to see whether they feed a new plant.",
   "art": "A child kneeling by a rotting palm trunk with a notebook, and a mushroom shelf growing out of the wood."
  },
  "outcomes": [

@@ -7,7 +7,9 @@
   "art": "A child on a city terrace at night pointing at the seven stars of the Saptarishi. Beside it, the same seven stars drawn from the side, five in a group and two far behind, joined by dotted lines back to the Earth."
  },
  "intro": {
-  "hook": "Look at a picture of the Saptarishi, the seven bright stars that make a ladle in the northern sky. They look like seven lamps hanging side by side. Are they really side by side, or could some be much further away than others? How could we tell from down here?",
+  "hook": "Look at a picture of the Saptarishi, the seven bright stars that make a ladle in the northern sky. They look like seven lamps hanging side by side. Now think of flying far out into space, off to one side, and looking back at the same seven stars. What would they look like from there, and why?",
+  "again": "If you looked at the seven stars of the Saptarishi from far out to one side in space, what would you see, and why?",
+  "answer": "The stars are not stuck on a dome. They are spread through space at very different distances. The seven stars of the Saptarishi lie in the same direction from Earth, but they range from about 80 to about 123 light-years away. In the thread model the ladle showed only from the Earth card. From the side, five paper stars were in a bunch and two were far behind, so there was no ladle.",
   "text": "Every culture has looked at the night sky and joined the stars into pictures. In this lesson you build a model of the Saptarishi with thread, using the real distances of its stars, and look at it from the side. You learn the nakshatras, the 27 star groups that the Moon passes through each month. You also find out how an astronomer showed, about 300 years ago, that the stars are moving.",
   "art": "Seven paper stars hanging on threads at different distances in a dark room, with a child's eye at one end looking along the threads."
  },

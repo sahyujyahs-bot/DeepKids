@@ -7,8 +7,10 @@
   "art": "A child facing a wall mirror with a dot of kumkum on her forehead, one finger rising towards her own forehead, and a magpie on the window sill looking into a small mirror too."
  },
  "intro": {
-  "hook": "Say your name aloud. Now answer this: were you the same 'you' when you were two years old? You remember nothing from then. So how do you know that child was you?",
-  "text": "Most of what you know about your first years was told to you by others, or comes from photographs. Yet you have no doubt that the baby in the photo was you. Your brain has joined that baby, the child of last year and the child of this morning into one line called 'me'. Today you will test what this 'me' does to your memory. Then you will ask how it is built, when it begins, and which other animals show signs of having one.",
+  "hook": "Think of everything you remember about your life: your name, your home, your last birthday, your best friend. Now imagine waking up one morning with all of those memories gone. Would there still be a 'you'? What would be left of you, and what would be lost? Why do you think so?",
+  "again": "If every memory of your life were gone one morning, would there still be a 'you'? What would be left, and what would be lost? Why?",
+  "answer": "The sense of self comes in kinds, so losing your memories would not take all of it. You would still feel that this body is yours, and that you are the one doing your actions. You would still notice hunger and fear, and look after yourself. The story of your life would be lost, because memory and the people around you build that story. What the self finally is stays an open question.",
+  "text": "Here is something else to think about. You remember nothing from when you were two years old. Most of what you know about your first years was told to you by others, or comes from photographs. Yet you have no doubt that the baby in the photo was you. Your brain has joined that baby, the child of last year and the child of this morning into one line called 'me'. Today you will test what this 'me' does to your memory. Then you will ask how it is built, when it begins, and which other animals show signs of having one.",
   "art": "A row of four photographs pinned to a string: a baby, a toddler, a child of six and a child of nine, with a dotted line joining them and a question mark over the baby."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A girl of seven drying her hands on a towel beside a switch board, with a sheet of newspaper on the table showing damp fingerprints."
  },
  "intro": {
-  "hook": "You can hold a torch cell in your hand and feel nothing. The wall socket also gives electricity. So why must you never touch it?",
-  "text": "The electricity from a torch cell is weak. The electricity in the wall socket is very strong, strong enough to hurt or kill a person. It can travel through water, and through your body. In this lesson you test how much water stays on your hands after you wash them. You see how far a spill can run. And you learn the rules that keep you safe, and the reason for each one.",
+  "hook": "You can hold a torch cell in your hand and feel nothing. The wall socket gives electricity too. So why is the socket so dangerous to touch? And why is it even more dangerous when your hands are wet?",
+  "again": "You can hold a torch cell safely. Why is a wall socket so dangerous to touch, and why even more with wet hands?",
+  "answer": "A torch cell pushes electricity very gently, and the wall socket pushes about 150 times harder. That is strong enough to drive electricity through a person, because the body carries electricity. A shock can make muscles grip tight, burn the skin and stop the heart beating properly. Dry skin does not let electricity in easily, and wet skin lets it in much more easily. Tap water and sweat carry electricity because of the salts in them.",
+  "text": " In this lesson you test how much water stays on your hands after you wash them. You see how far a spill can run. And you learn the rules that keep you safe, and the reason for each one.",
   "art": "A child's open hand holding a torch cell, next to a wall socket with a red cross drawn beside it."
  },
  "outcomes": [

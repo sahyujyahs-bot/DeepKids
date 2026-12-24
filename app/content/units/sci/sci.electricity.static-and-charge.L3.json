@@ -7,8 +7,10 @@
   "art": "A girl lifting a rubbed balloon slowly away from her head, her hair rising up towards it, with a storm cloud and a lightning bolt seen through the window behind her."
  },
  "intro": {
-  "hook": "Rub a balloon on your hair, or on a woollen shawl, about ten times. Now hold it against the wall and let go. It stays there, with no tape and no glue. What is holding it up?",
-  "text": "Nothing you can see is holding the balloon. The rubbing has given it an electric charge, and the charge attracts the wall. In this lesson you rub balloons, combs and rulers with different cloths, and find out which ones work best. You make paper jump, water bend and an empty can roll without touching them. You find out why it all works badly on a damp monsoon day. And you learn how a storm cloud does the same thing until it makes lightning, and how to stay safe when it does.",
+  "hook": "Rub a balloon on your hair, or on a woollen shawl, about ten times. Now hold it against the wall and let go. It stays there, with no tape and no glue. A balloon you did not rub falls straight down. What did the rubbing change? And why does that hold the balloon to a wall that nobody rubbed?",
+  "again": "A rubbed balloon stays on the wall, and a plain one falls. What did the rubbing change, and why does that hold the balloon to a wall that nobody rubbed?",
+  "answer": "A plain balloon holds plus and minus charge in equal amounts, so it does nothing. Rubbing makes no new charge: it moves some electrons from the hair onto the balloon, which now has extra minus charge. That charge pushes the electrons in the wall a tiny way back. The near side of the wall is left a little plus, and opposite charges attract. The near side is closer, so the pull wins and the balloon stays.",
+  "text": "Nothing you can see is holding the balloon.  In this lesson you rub balloons, combs and rulers with different cloths, and find out which ones work best. You make paper jump, water bend and an empty can roll without touching them. You find out why it all works badly on a damp monsoon day. And you learn how a storm cloud does the same thing until it makes lightning, and how to stay safe when it does.",
   "art": "A blue balloon stuck to a painted wall at a child's head height, with no tape, and a child's hand just letting go of it."
  },
  "outcomes": [

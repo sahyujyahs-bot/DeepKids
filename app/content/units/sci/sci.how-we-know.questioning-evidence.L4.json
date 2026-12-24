@@ -7,7 +7,9 @@
   "art": "A busy beach with a red-and-orange ice gola cart in the shade, a hot yellow sun above it, and several people with red shoulders walking away eating golas."
  },
  "intro": {
-  "hook": "On a Kerala beach, a doctor counted the people who came to her tent with sunburn each day. A gola seller counted the golas he sold. On the days he sold more golas, she saw more sunburn. A man in the crowd said, \"Ban the golas!\" Was he right?",
+  "hook": "On a Kerala beach, a doctor counted the people who came to her tent with sunburn each day. A gola seller counted the golas he sold. On the days he sold more golas, she saw more sunburn. A man in the crowd said, \"Golas burn the skin. Ban the golas!\" Do the two counts show that golas burn the skin? What else could make both go up on the same days, and how could you check?",
+  "again": "On the days a beach cart sold more golas, more people got sunburnt. Does that show that golas burn the skin? What else could make both go up on the same days, and how could you check?",
+  "answer": "The two counts going up together is a real pattern, but it does not show that golas burn skin. A hidden third thing can push both up, and here that is the hot sun. Sun makes people buy golas, and sun burns skin. To check, compare like with like: look only at sunny days, and see if golas still go with sunburn. With only a few days counted, luck alone can also make a pattern.",
   "text": "The two counts really did rise and fall together. That was true. But the idea that golas burn skin may still be wrong. You may already know three questions to ask about any claim. Who says so? How do they know? Who is missing? This time you ask a harder question. When two things go together, what is really going on? You will use a coin, okra pods and some cups of squash to find out.",
   "art": "A doctor's tent on a beach with two tally charts pinned up side by side, one headed Golas sold and the other Sunburn cases, and a gola cart in the background."
  },

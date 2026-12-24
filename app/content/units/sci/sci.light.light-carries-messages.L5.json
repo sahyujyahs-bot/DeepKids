@@ -7,8 +7,10 @@
   "art": "A child looking down into a clear tumbler of water whose side wall looks silvery, with one fingertip pressed on the outside showing through as a clear print."
  },
  "intro": {
-  "hook": "You speak into a phone in Madurai. Less than a quarter of a second later, a friend in New York hears you. Your voice is sound, and sound would take about ten hours to cross that distance, if it could cross at all. So what actually makes the trip?",
-  "text": "Almost all of the trip is made by flashes of invisible light inside glass threads on the sea floor. The glass has no mirror round it. The light stays in because of one rule about how light crosses from glass to something thinner. Today you find that rule in a tumbler of water. Then you follow the call the whole way, and ask what it is that arrives.",
+  "hook": "A thread of glass thinner than a hair lies along the sea floor, from one country to another. Light goes in at one end and comes out thousands of kilometres away. The glass is clear, like a window, and there is no mirror round it. The thread bends and curves on the way. Why does the light not leak out through the sides?",
+  "again": "A thread of clear glass, with no mirror round it, carries light for thousands of kilometres. Why does the light not leak out through the sides?",
+  "answer": "Light going from glass out into air bends away from the straight-on direction. When it meets the side at a big slant, there is no direction left outside, and all of it turns back in. In a glass thread the light is turned back like this again and again, so it follows the thread. Anything dense that touches bare glass lets light leak out, so a second glass, called cladding, is wrapped round the core.",
+  "text": "A phone call from Madurai to New York makes almost all of its trip as flashes of invisible light inside threads like this one. Today you look for what keeps the light in, using a tumbler of water. Then you follow the call the whole way, and ask what it is that arrives.",
   "art": "A map of the world with a thin line running along the sea floor from India to North America, and a small phone at each end."
  },
  "outcomes": [

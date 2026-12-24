@@ -7,8 +7,10 @@
   "art": "Two bins side by side, a green one with peels, onion skins and a dry leaf, and a blue one with a rinsed milk packet, a newspaper and a tin, with a child pointing at the dry leaf in the green bin."
  },
  "intro": {
-  "hook": "Hold a dry onion skin in one hand and a banana peel in the other. Which one feels wet? Now guess. Which bin does each one go in?",
-  "text": "The banana peel feels wet. The onion skin feels dry and papery. Yet both go in the same bin, the wet waste bin. Wet waste means waste that rots. So how can you tell which bin a thing goes in, if feeling it does not tell you? The Napkin Press Test in this lesson will help you find out.",
+  "hook": "Hold a dry onion skin in your hand. It feels as dry as paper. Now think of a milk packet with a few drops of milk still inside. The dry onion skin goes in the wet waste bin. The milk packet goes in the dry waste bin. Why do you think each one goes there?",
+  "again": "A dry onion skin goes in the wet waste bin, and a milk packet goes in the dry waste bin. Why?",
+  "answer": "Wet waste is waste that rots, even when it feels dry. The onion skin came from a plant, and decomposers slowly eat it, so it goes in the wet bin. The milk packet is plastic, which does not rot quickly, so it goes in the dry bin after a rinse. We sort this way because wet waste can become compost. Clean dry waste can be made into new things.",
+  "text": "How a thing feels does not tell you which bin it goes in. So how can you tell? The Napkin Press Test in this lesson will help you find out.",
   "art": "A child's two hands, one holding a shiny wet banana peel and one holding a crackly brown onion skin, with a question mark between them."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A child's hands pulling a blob of pale green slime into a long thread over a steel plate, with a zoom-in circle showing tangled chains joined by small dots."
  },
  "intro": {
-  "hook": "Hold a spoonful of white glue over a plate and tip it slowly. Watch it drip. Glue flows like a liquid. Today the same glue will become something you can pick up and roll into a ball. What could change inside it?",
-  "text": "Water and glue are both liquids, but glue drips slowly and makes threads. That is a clue about what glue is made of. Its molecules are not small and round like water molecules. They are very long chains. In this lesson you find out what happens when long chains tangle, and when they are tied to each other.",
+  "hook": "Hold a spoonful of white glue over a plate and tip it slowly. It drips and flows like a liquid. Now a grown-up stirs in a few spoons of borax water. The same glue turns into slime that you can pick up, roll into a ball and stretch. So little was added. How can a little borax water turn a whole cup of runny glue into one stretchy lump?",
+  "again": "How can a few spoons of borax water turn a whole cup of runny glue into one stretchy lump of slime?",
+  "answer": "Glue is made of very long chain molecules, called polymers. In glue the chains are loose, so they tangle but can slowly slide apart, and the glue flows. Borax ties one chain to another at a few places. Each chain is so long that a few ties join it to many others, and the whole cup becomes one stretchy net. More borax makes more ties, so the slime is firmer.",
+  "text": "Water and glue are both liquids, but glue drips slowly and makes threads. That is a clue about what glue is made of. In this lesson you find out what glue is like inside, and what borax does to it.",
   "art": "A steel spoon tipped over a plate, a thick white thread of glue dripping from it, a small cup of water beside it for comparison."
  },
  "outcomes": [

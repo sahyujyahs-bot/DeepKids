@@ -7,8 +7,10 @@
   "art": "A bucket of water on a kitchen floor with a foil ball sunk at the bottom and a small foil boat on the surface carrying a few coins."
  },
  "intro": {
-  "hook": "Drop a ball of kitchen foil into a bucket of water. It sinks. Now fold the same piece of foil into a little boat and set it on the water. It floats. It is the same foil, with the same weight. What changed?",
-  "text": "Nothing was added and nothing was taken away. Only the shape changed. A boat shape holds a big pocket of air, and the pocket pushes aside a lot of water. In this lesson you find out how much water a thing must push aside to float. You test foil boats with coins, you float a potato in salty water, and you make a bottle diver that sinks and rises when you squeeze it.",
+  "hook": "Squeeze a piece of kitchen foil into a small, tight ball and drop it into a bucket of water. It sinks. Now fold the same piece of foil into a little boat and set it on the water. It floats. It is the same foil, and it weighs just the same. So why does the ball sink and the boat float?",
+  "again": "A tight ball of foil sinks. The same foil folded into a boat floats, though it weighs just the same. Why?",
+  "answer": "A thing floats when it is lighter than the water that takes up the same space. The foil ball is small and solid, so it pushes aside only a little water. The boat holds a big space of air, which weighs almost nothing. The boat and its air together take up a lot of room and push aside a lot of water. So the boat is light for its size, and it floats.",
+  "text": "Nothing was added to the foil, and nothing was taken away. In this lesson you find out what decides whether a thing floats or sinks. You test foil boats with coins, you float a potato in salty water, and you make a bottle diver that sinks and rises when you squeeze it.",
   "art": "Two photographs side by side: a crumpled foil ball sunk in a bucket of water, and an open foil boat floating on the same water."
  },
  "outcomes": [

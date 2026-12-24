@@ -7,8 +7,10 @@
   "art": "A steel tumbler of milk splitting into two parts: white curds in a cloth on one side and a pale yellow-green liquid in a glass on the other, with small labels around them: protein, fat, water, milk sugar, minerals."
  },
  "intro": {
-  "hook": "Your school chart puts dal in the 'protein' box. But if you could pull apart a spoon of dry toor dal, more than half of it would be carbohydrate. So what is a 'protein food'? And what is inside the food we eat?",
-  "text": "Every food is made of a few kinds of nutrients. A nutrient is a part of food that your body uses to live, grow and move. In this lesson you split milk into its parts, dry slices of vegetables in the sun to find out how much water they hold, and look for minerals hiding in clear water. Then you will know what the food group boxes really mean.",
+  "hook": "A calf drinks only their mother's milk for the first weeks of life. On milk alone, the calf grows bigger, adding bone, muscle, skin and hair. But milk looks like one plain white liquid, the same all the way through. How can one plain-looking drink build so many different parts of a body?",
+  "again": "Milk looks like one plain white liquid. How can it build so many different parts of a body, like bone, muscle, skin and hair?",
+  "answer": "Milk is a mix of several nutrients: water, protein, fat, milk sugar and minerals. Lemon juice shows this, because it splits hot milk into white curds and watery whey. Each nutrient does its own job in the body. Protein builds muscle, skin and hair, calcium makes bones hard, and fats and carbohydrates give energy. Almost every food is a mix like this, so its food group names only one part.",
+  "text": "Today you take food apart, to see what is inside. You pour lemon juice into hot milk. You dry slices of vegetables in the sun to find out how much water they hold, and look for minerals hiding in clear water. Then you will know what a school chart means when it puts dal in a box marked 'protein'.",
   "art": "A child at a kitchen table holding a spoon of yellow toor dal up to their eye, with a small chart behind them showing boxes labelled carbohydrate, protein, fat, vitamins, minerals and water."
  },
  "outcomes": [

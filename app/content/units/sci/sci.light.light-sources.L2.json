@@ -7,8 +7,10 @@
   "art": "A night sky with a bright Moon over a city of flats, and a thin dotted line drawn from the Sun, below the edge of the Earth, up to the Moon and down to a girl's window."
  },
  "intro": {
-  "hook": "On a full-Moon night, the Moon can be bright enough to light up a terrace. So is the Moon a light source, like a lamp?",
-  "text": "The Moon looks like a big lamp in the sky. But the Moon is a ball of rock, and rock makes no light. So where does the Moon's light come from? And what is the dark that comes back when a cloud covers the Moon? In this lesson you make a paper Moon in a dark room, and find out.",
+  "hook": "The Moon is a ball of grey rock, and rock makes no light. Yet on a full-Moon night the Moon is bright enough to light up a terrace. How can a ball of rock light up your terrace at night? Then a cloud covers the Moon, and the terrace goes dark. Where does the dark come from?",
+  "again": "How can the Moon, a ball of rock that makes no light, light up a terrace at night? And when a cloud covers the Moon, where does the dark come from?",
+  "answer": "The Moon makes no light of its own. Sunlight falls on the Moon and bounces off, and some of it reaches us. A sheet of white paper does the same with a torch's light, and it goes dark when the torch goes off. Darkness does not come from anywhere, because it is not a thing that travels. It is what we see where no light is arriving.",
+  "text": "The Moon looks like a big lamp in the sky. In this lesson you make a paper Moon in a dark room, with a torch and a sheet of paper. Then you stand at a door and watch what comes through it.",
   "art": "A girl and her grandmother on the terrace of a flat at night, looking up at a bright full Moon, with their shadows on the floor."
  },
  "outcomes": [

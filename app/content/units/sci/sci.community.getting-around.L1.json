@@ -7,8 +7,10 @@
   "art": "A busy Indian junction seen from above, with a walker at a zebra crossing, a cyclist, an auto, a bus, a bullock cart and a traffic police officer with one hand raised."
  },
  "intro": {
-  "hook": "Walk from one wall of the room to the other. That was a journey. Now think of the rice or the atta in your kitchen. How did that food reach your home? Did the rice walk?",
-  "text": "You moved across the room with your own legs. The rice came much further, perhaps on a bullock cart, then a lorry, then a cycle or a person's shoulder. People and things are on the move all day long. In this lesson you find out how they travel, how so many travellers share one road, and what keeps them from bumping into each other.",
+  "hook": "Look at a traffic signal on a busy road. The red lamp tells the drivers to stop, and the green lamp tells them to go. That seems to be all a driver needs to know. But between green and red, a yellow lamp comes on for a few seconds. Why is that third lamp there? What do you think would happen on the road without it?",
+  "again": "A traffic signal has a red lamp for stop and a green lamp for go. Why does it need a third lamp in between? What would happen without it?",
+  "answer": "A moving thing cannot stop at once. The eyes must tell the brain and the brain must tell the body, which takes a moment, and then the body needs room to slow down. A fast, heavy bus needs far more room than a walking child. The amber lamp says that red is coming, so drivers get time and room to stop. Without amber, a bus close to the line could not stop in time.",
+  "text": "You can move across a room with your own legs. The rice in your kitchen came much further, perhaps on a bullock cart, then a lorry, then a cycle or a person's shoulder. People and things are on the move all day long. In this lesson you find out how they travel, how so many travellers share one road, and what keeps them from bumping into each other.",
   "art": "A child walking across a room, with a thought bubble showing a sack of rice riding on a cart, then a lorry, then a cycle."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A child shaking a clear bottle of foamy water at a table, with two more bottles beside her, and behind her a faint drawing of tall white chimneys on a dark sea floor."
  },
  "intro": {
-  "hook": "A hen comes from an egg, and the egg comes from a hen. Every cell comes from a cell. Follow that back far enough and you reach a first cell with no parent. Where could that cell have come from?",
-  "text": "Nobody knows the answer yet. But scientists do not just guess. They look for places on Earth where the chemistry of life could start without any living being, and they test each step in the laboratory. In this lesson you will meet two such places, and test one of the arguments yourself with soap, salt and water. You will also see why the question is so hard. It happened about four billion years ago, and you will measure how long ago that is.",
+  "hook": "A hen comes from an egg, and the egg comes from a hen. Every living being you know came from a parent. Follow that back far enough, and you reach the very first living beings, who had no parents at all. How could life begin where there was no life before? And how can anyone find out, when nobody was there to see?",
+  "again": "How could life begin where there was no life before? And how can anyone find out, when nobody was there to see?",
+  "answer": "Nobody knows yet, and scientists still argue between vents on the sea floor and warm pools on land. A first cell needed a skin, instructions that can be copied, and a steady supply of energy. Fatty molecules form skins by themselves, RNA can carry instructions and do work, and vents give energy from chemicals. Scientists test each step in laboratories, and compare what all living cells share.",
+  "text": "Nobody knows the answer yet. In this lesson you will meet two places where it might have happened, and test one of the arguments yourself with soap, salt and water. You will also see why the question is so hard. It happened about four billion years ago, and you will measure how long ago that is.",
   "art": "A row of pictures going back in time: a child, her mother, a small furry animal, a fish, a single round cell, and then a question mark beside a bubbling crack in rock."
  },
  "outcomes": [

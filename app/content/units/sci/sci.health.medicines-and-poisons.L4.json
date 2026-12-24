@@ -3,12 +3,14 @@
  "title": "Medicines and poisons: how the dose decides, and why a grown-up and a doctor choose it",
  "level": 4,
  "summary": {
-  "text": "A pinch of salt makes food taste right, and a body needs salt to live. So can salt ever be a poison? In this lesson you sprout moong seeds in water with no salt, a pinch, half a spoon and two spoons, and count what happens. You find that the amount, called the dose, decides whether a substance helps, does nothing or harms. Then you learn why children never take or test a medicine alone, what to do in an emergency, and what scientists and healers still argue about.",
+  "text": "A pinch of salt makes food taste right, and a body needs salt to live. So can salt ever be a poison? In this lesson you sprout moong seeds in water with no salt, a pinch, half a spoon and two spoons, and count what happens. You find out what changes when only the amount changes. Then you learn why children never take or test a medicine alone, what to do in an emergency, and what scientists and healers still argue about.",
   "art": "Four small bowls of moong seeds in a row, the first two full of sprouts, the third with a few short sprouts and the fourth with none."
  },
  "intro": {
-  "hook": "A grown-up measures a child's fever syrup in a tiny marked cup, never in a tumbler. Why is such care taken over a few drops?",
-  "text": "A medicine is helpful in one amount and harmful in a larger one. The same is true of salt, of vitamins and even of water. The amount that is taken is called the dose. Today you will test doses safely, on seeds and with kitchen salt, and you will taste nothing. You will also learn the most important rule in this lesson: a child never chooses a dose. A grown-up who cares for you gives a medicine, following a doctor or the label.",
+  "hook": "A grown-up measures a child's fever syrup in a tiny marked cup, never in a tumbler. If the syrup brings a fever down, why not drink a big gulp and get better faster? Why does the amount matter so much?",
+  "again": "Fever syrup is measured in a tiny marked cup. If it helps, why would more of it not help more? Why does the amount matter so much?",
+  "answer": "The amount taken, called the dose, decides whether a substance helps, does nothing or harms. Almost anything harms in a large enough dose, even salt and water. A child has less body for a dose to spread through, so an adult's amount is far too much. The body clears a medicine bit by bit, so a dose taken too soon piles on top of the last one. So a doctor works out the dose, and a grown-up measures it.",
+  "text": "The amount of a medicine that is taken at one time is called the dose. Today you will test doses safely, on seeds and with kitchen salt, and you will taste nothing. You will also learn the most important rule in this lesson: a child never chooses a dose. A grown-up who cares for you gives a medicine, following a doctor or the label.",
   "art": "A grown-up's hand holding a small marked measuring cup at eye level, with a medicine bottle beside it and a child watching."
  },
  "outcomes": [

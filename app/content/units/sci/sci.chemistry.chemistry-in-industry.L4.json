@@ -3,12 +3,14 @@
  "title": "Fertilisers, medicines, fuels and paints: how chemistry makes them, and why the amount matters",
  "level": 4,
  "summary": {
-  "text": "A tablet that cures a grown-up can harm a small child. Why does the amount matter so much? In this lesson you will find a fuel, a medicine, a paint and a plant food at home, test three paints, and compare one dose in two bodies.",
+  "text": "A tablet that cures a grown-up can harm a small child. The tablet is the same, so what is different? In this lesson you will find a fuel, a medicine, a paint and a plant food at home, test three paints, and compare one dose in two bodies.",
   "art": "A white sack of urea fertiliser standing in a paddy field, with a dotted arrow drawn from the open sky down into the sack."
  },
  "intro": {
-  "hook": "A farmer's urea, a paracetamol tablet, the gas in a cylinder and the paint on a wall look nothing alike. Where does each of them come from?",
-  "text": "None of the four is dug up or picked ready to use. People make each one by chemical reactions, starting from air, rock, crude oil or a plant. You mix three paints and test which one stays on. You line up things made from crude oil, from cooking gas to candle wax. You also test why the same dose is weak in a big body and strong in a small one.",
+  "hook": "A tablet brings down a grown-up's fever. The very same tablet can harm a small child. A farmer's urea feeds a paddy field. The same urea, washed into the pond below, kills the fish. The tablet did not change, and the urea did not change. So why does the same thing help in one place and harm in another?",
+  "again": "A tablet that helps a grown-up can harm a small child. Urea that feeds a field can kill the fish in a pond. Why does the same thing help in one place and harm in another?",
+  "answer": "A medicine spreads through the blood and water of the body. A bigger body has more blood and water, so the same amount is spread thinner. In a small body the same tablet is far stronger, and too large a dose harms. Fertiliser follows the same rule: a little feeds the crop, and the extra washes into ponds, where fish die. For a few things, such as lead, no safe amount is known.",
+  "text": "A farmer's urea, a paracetamol tablet, the gas in a cylinder and the paint on a wall look nothing alike. None of the four is dug up or picked ready to use. People make each one by chemical reactions, starting from air, rock, crude oil or a plant. You mix three paints and test which one stays on. You line up things made from crude oil, from cooking gas to candle wax. You also give the same dose to a small body and a big one, and see what happens.",
   "art": "Four things side by side on a kitchen counter: a small sack of white urea grains, a strip of tablets, an LPG cylinder and an open tin of blue paint with a brush."
  },
  "outcomes": [

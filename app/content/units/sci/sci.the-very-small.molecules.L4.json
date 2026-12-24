@@ -3,12 +3,14 @@
  "title": "Molecules: how atoms join, and why the joining decides what a thing is",
  "level": 4,
  "summary": {
-  "text": "Hydrogen burns and oxygen keeps a fire going, yet two atoms of hydrogen joined to one of oxygen make water, which puts fires out. How can that be? In this lesson you pile drops of water on a coin until the dome bursts, and build molecules from clay balls to explain what you saw. You find that the same set of atoms can be joined in two ways to make two different substances. Then you meet the people who learnt to see the shapes of molecules, and the arguments about what a molecule really is.",
+  "text": "Hydrogen burns and oxygen keeps a fire going, yet two atoms of hydrogen joined to one of oxygen make water, which puts fires out. How can that be? In this lesson you pile drops of water on a coin until the dome bursts, and build molecules from clay balls to explain what you saw. You also join one set of clay balls in two different ways. Then you meet the people who learnt to see the shapes of molecules, and the arguments about what a molecule really is.",
   "art": "A coin with a tall, wobbling dome of water on it, a dropper above, and beside it three clay balls joined by two sticks in a bent shape."
  },
  "intro": {
-  "hook": "Put one drop of water on a coin, then another, then another. The water rises into a dome higher than the coin's rim and does not spill. What is holding the edge of the water up?",
-  "text": "Nothing you can see. The answer lies in the smallest pieces of water, which are called molecules. Each water molecule is made of three atoms joined in a bent shape, and each one holds on to its neighbours. Today you will count how many drops a coin can carry. Then you will build water and other molecules from clay, and find out why the way atoms are joined matters so much.",
+  "hook": "Pour water on a small fire, and the fire goes out. Yet scientists found that water is made of two gases joined together. One of those gases burns. The other is the gas that every fire needs to keep burning. So how can those two gases, joined together, make something that puts a fire out?",
+  "again": "Water is made of a gas that burns, joined to the gas that fires need. So how can water put a fire out?",
+  "answer": "A water molecule is two hydrogen atoms joined to one oxygen atom. Take the molecule apart and you no longer have water, only two gases. In a chemical reaction, bonds break and the same atoms are joined in a new way, with no atom made or lost. The same atoms joined differently are a different substance with different properties. So water is not the two gases mixed, and how the atoms are joined decides what a thing is.",
+  "text": "The answer lies in the smallest pieces of water, which are called molecules. Today you will count how many drops of water a coin can carry. Then you will build water and other molecules from clay.",
   "art": "A side view of a coin with a dome of water bulging well above its rim, and a child's eye level with it."
  },
  "outcomes": [

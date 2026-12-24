@@ -7,8 +7,10 @@
   "art": "Two identical steel tumblers on a kitchen counter, one with faint steam, and a child looking at them with a grown-up beside her."
  },
  "intro": {
-  "hook": "Look at a spoon of salt and a spoon of sugar side by side. Can your eyes tell you which is which?",
-  "text": "Often your eyes cannot tell. Many things that can hurt a body look the same as things that cannot. A hot vessel looks like a cold one. A tablet looks like a sweet. Today you will test how much your eyes can tell you. Then you will learn what to do when your eyes cannot tell you enough.",
+  "hook": "Two steel tumblers of milk stand side by side on the kitchen counter. One was poured from the stove a moment ago, and one came out of the fridge. Nobody told you which is which. On the floor lies a small pink tablet that looks like a sweet. How could you find out which of these things are safe, without getting hurt? And why is looking at them not enough?",
+  "again": "A hot tumbler and a cold tumbler look alike, and a tablet can look like a sweet. Why is looking not enough? How can you find out what is safe without getting hurt?",
+  "answer": "Many things that can hurt a body look the same as things that cannot. Your eyes cannot see heat, and a tablet can look like a sweet. So looking alone cannot tell you what is safe. Someone who knows can tell you, so you ask a grown-up, 'Is it hot?', and you do not touch or taste first. Near the stove you treat every vessel as hot, and you bring a grown-up to look at a tablet you find.",
+  "text": " Today you will test how much your eyes can tell you. Then you will learn what to do when your eyes cannot tell you enough.",
   "art": "A spoon of salt and a spoon of sugar side by side on a steel plate, looking the same."
  },
  "outcomes": [

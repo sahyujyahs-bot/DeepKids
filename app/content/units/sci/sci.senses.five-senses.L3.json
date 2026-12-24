@@ -8,8 +8,10 @@
   "art": "A child in the middle of a kitchen with many glowing paths running into her ear, fingertip, tongue, nose, eye, inner ear and tummy, all turning into the same little sparks as they reach her head."
  },
  "intro": {
-  "hook": "Shut your eyes and pinch your nose. Now someone puts a pinch of sugar on your tongue. It has a secret spice mixed in. Can you tell which spice it is? Keep pinching. Now let go of your nose.",
-  "text": "When you let go, the spice suddenly appears. Your tongue did not change. Your nose started working again. In this lesson, you follow each sense from the outside of your body down to tiny cells and electric signals. You also find out that you have many more than five senses. And you find out what a bat, a fly and a snake can sense that you cannot.",
+  "hook": "Someone puts a pinch of sugar on your tongue, with a little elaichi mixed in. Your eyes are shut and your nose is pinched. All you taste is sweet. Then you let go of your nose, and at once the elaichi is there. The sugar never left your tongue. So why did the elaichi show up only when you let go of your nose?",
+  "again": "Pinch your nose, and elaichi sugar tastes only sweet. Why does the elaichi show up only when you let go of your nose?",
+  "answer": "Your tongue only tells you sweet, sour, salty, bitter and umami. The flavour of elaichi is a smell. When you chew, smell molecules float from the back of your mouth up into your nose. Pinching your nose stops the air moving, so the smell cannot get there. Your brain mixes the nose and tongue signals, and makes the whole flavour seem to be in your mouth.",
+  "text": " In this lesson, you follow each sense from the outside of your body down to tiny cells and electric signals. You also find out that you have many more than five senses. And you find out what a bat, a fly and a snake can sense that you cannot.",
   "art": "A child with eyes shut, pinching her nose with one hand and holding a spoon of sugar with the other, a little cloud of cardamom smell waiting outside her nostrils."
  },
  "outcomes": [

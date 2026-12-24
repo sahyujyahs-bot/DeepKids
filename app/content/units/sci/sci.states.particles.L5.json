@@ -3,12 +3,14 @@
  "title": "Particles in motion: why heating speeds everything up, and how one picture explains melting, evaporating and dissolving",
  "level": 5,
  "summary": {
-  "text": "A drop of food colour falls into a tumbler of water that nobody stirs, and the colour spreads anyway: what is doing the mixing? In this lesson you race a drop of colour through cold, room and warm water. You find that everything is made of particles that never stop moving, and that heating makes them move faster. That one idea explains melting, evaporating and dissolving, and why idli batter rises slowly in the hills. It also explains why scientists argued for a hundred years about particles nobody could see.",
+  "text": "A drop of food colour falls into a tumbler of water that nobody stirs, and the colour spreads anyway: what is doing the mixing? In this lesson you race a drop of colour through cold, room and warm water. You find out what is moving inside water that looks still, and what heating does to it. That one idea explains melting, evaporating and dissolving, and why idli batter rises slowly in the hills. It also explains why scientists argued for a hundred years about particles nobody could see.",
   "art": "Three clear plastic tumblers of still water marked cold, room and warm, each with a cloud of red food colour spreading from one drop, the warm one spread the most."
  },
  "intro": {
-  "hook": "Fill a tumbler with water and let it stand until it looks perfectly still. Now let one drop of food colour or ink fall in. Do not touch it. Watch for one minute. Who is moving the colour?",
-  "text": "No spoon went in, and nobody shook the tumbler. Yet the colour did not stay where it fell. Something inside the still water is moving, and it is too small to see. Today you will find out what it is. Then you will test what heat does to it.",
+  "hook": "Fill a tumbler with water and let it stand until it looks perfectly still. Now let one drop of food colour or ink fall in. Do not stir, and do not touch the tumbler. Slowly the colour spreads through the water all the same. What is moving the colour? And would it spread sooner, later or just the same in warm water, and why?",
+  "again": "A drop of colour spreads through still water that nobody stirs. What is moving the colour, and would it spread sooner, later or just the same in warm water, and why?",
+  "answer": "Water is made of particles far too small to see, and they never stop moving. They knock the colour particles about in every direction, so the colour wanders away from where it fell. Heating makes particles move faster, so in warm water the knocks come more often and harder. The colour should spread sooner in warm water. In a tumbler, slow currents in the water also carry the colour.",
+  "text": "No spoon went in, and nobody shook the tumbler. Yet the colour did not stay where it fell. Today you will find out what moved the colour. Then you will test what heat does.",
   "art": "A child with chin on the table, watching one drop of blue ink curl through a tumbler of still water."
  },
  "outcomes": [

@@ -7,7 +7,9 @@
   "art": "A long ribbon of time across a page: on the left a young, steaming Earth with a dark sea, then domed striped rocks in shallow water, then a sea turning rusty red, and at the far right end a tiny child holding a magnifying glass."
  },
  "intro": {
-  "hook": "Every living thing is born from another living thing. You were born from your mother, and she was born from her mother. A curry leaf plant grows from a seed that fell from another curry leaf plant. Now think about the very first living thing. Nothing alive came before it. So where did it come from?",
+  "hook": "Every living thing is born from another living thing. You were born from your mother, and she was born from her mother. A curry leaf plant grows from a seed that fell from another curry leaf plant. Now think about the very first living thing. No living thing came before. So how could the first one begin?",
+  "again": "Every living thing comes from another living thing. So how could the very first one begin?",
+  "answer": "Nobody knows yet, and scientists are still testing ideas. The building blocks of life, such as amino acids, can form from simple chemicals with no living thing involved. The leading idea is that the first life was RNA, a chain of letters that could help copy itself. Copies with small changes that lasted and copied well became more common, and so new kinds arose. Where this happened is argued, at sea-floor vents or in warm pools on land.",
   "text": "This is one of the biggest questions in science, and it is still open. In this lesson you meet the oldest life we know, which left striped rocks behind. You test what the first oxygen did to iron, with nails in jars of water. You see the white threads of DNA from a banana. And you learn the leading idea about how life began: the RNA idea. Scientists are still testing it, and you can weigh the evidence too.",
   "art": "A child at a window, holding up a curry leaf, with a dotted line going back from the leaf to a seed, to an older plant, and on into a misty sea with a question mark in it."
  },

@@ -7,8 +7,10 @@
   "art": "A tap with one drop falling into a steel tumbler, and behind it a faint picture of a stepped tank filled with rainwater."
  },
  "intro": {
-  "hook": "Turn a tap until it only drips. Watch ten drops fall. Each one is tiny. Would the drops of one whole day fill a tumbler, a bucket or a drum?",
-  "text": "Make your guess now, and write it down. Today you will measure the answer with a watch and a tumbler. A drip is the smallest flow of water in a home. A monsoon cloud is the largest. People in India have been catching, storing and sharing both for thousands of years. This lesson follows how they did it and how we do it now.",
+  "hook": "A tap drips all night, and the water goes down the drain. That water is not destroyed. It flows on to a river and the sea, and one day it falls again as rain. So if water is never used up, what do we lose when a tap drips? And how can a town run short of water, when the Earth always has the same amount?",
+  "again": "Water that goes down a drain is not destroyed. So what do we lose when a tap drips? And how can a town run short of water, when the Earth always has the same amount?",
+  "answer": "The water still exists, but it is no longer clean, near and there at the right time. It was clean in a tank close by, and now it is mixed with dirt and far away. Getting clean water back costs work, money and energy. Rain refills the lakes, tanks and groundwater of a place. When more is taken out than the rain puts back, the place runs short.",
+  "text": "Today you will measure a dripping tap with a watch and a tumbler. A drip is the smallest flow of water in a home. A monsoon cloud is the largest. People in India have been catching, storing and sharing both for thousands of years. This lesson follows how they did it and how we do it now.",
   "art": "A child sitting beside a dripping tap with a watch in one hand and a pencil and paper in the other, a tumbler under the tap."
  },
  "outcomes": [

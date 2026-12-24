@@ -3,12 +3,14 @@
  "title": "Rainwater harvesting: catching the rain",
  "level": 3,
  "summary": {
-  "text": "In December 2015 Chennai was under flood water, and in June 2019 the same city's taps ran dry. How can one place have too much water and too little? You work out how much rain lands on a roof, then build a model that catches it and lets it sink into different kinds of ground. You find out why rain that sinks in refills wells and why rain that runs off is lost by evening. You also meet the stepwells, johads, eris and desert kunds with which people across India have caught the rain for thousands of years.",
+  "text": "In December 2015 Chennai was under flood water, and in June 2019 the same city's taps ran dry. How can one place have too much water and too little? You work out how much rain lands on a roof, then build a model that catches it and lets it sink into different kinds of ground. You find out what becomes of rain that sinks into the ground, and of rain that runs off. You also meet the stepwells, johads, eris and desert kunds with which people across India have caught the rain for thousands of years.",
   "art": "A house in the rain with water running from the roof through a pipe into a covered tank and a pit in the ground, and beside the house an open well with the water level drawn rising."
  },
  "intro": {
-  "hook": "The next time it rains, stand at a window and pick one raindrop that lands on the road. Where will that drop be in one hour? In one month?",
-  "text": "A drop that lands on a hard road is in a drain within minutes and on the way to the sea within hours. A drop that lands on soft soil may sink in. It may stay under the ground for months or years, until a root or a well finds it. The rain is the same. What it lands on decides the rest. Today you will make it rain on a model roof and on three kinds of ground, and measure what you catch. Then you will see how this one idea has kept towns alive in deserts.",
+  "hook": "Heavy rain falls on a city for days, and water runs down every street. A few months later it is summer, and the wells in that same city are nearly dry. So much rain fell on the city. Where did it all go? And why was it not there when people needed it?",
+  "again": "A city gets heavy rain, and a few months later its wells are nearly dry. Where did all the rain go, and why was it not there when people needed it?",
+  "answer": "Most of the year's rain falls in a few months, in bursts of heavy showers. Most rain that lands on roofs and roads runs off to a drain, a river and the sea within hours. Rain that sinks into the ground fills the gaps there, and the water in wells rises. Wells go dry when more is pumped out than the rain puts in. So rain has to be caught in a tank or led into the ground where it falls.",
+  "text": "Today you will make it rain on a model roof and on three kinds of ground, and measure what you catch. Then you will see how people have kept towns alive in deserts.",
   "art": "Two raindrops falling side by side, one onto a tarred road with an arrow to a drain and the sea, one onto soil with an arrow going down to a blue layer under the ground and a well."
  },
  "outcomes": [

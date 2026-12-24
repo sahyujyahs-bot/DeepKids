@@ -7,7 +7,9 @@
   "art": "A girl on a flat balcony holding a round grey pebble in one hand and a sharp chip of stone in the other, with a steel tiffin box and a chalk stick on the floor beside her."
  },
  "intro": {
-  "hook": "A broken stone has sharp corners. A river pebble is smooth and round. What made the pebble round?",
+  "hook": "A stone that has just broken off a hill has sharp corners. A pebble from a river is smooth and round all over. Nobody rubbed it smooth. How did the pebble get so round? And where did its sharp corners go?",
+  "again": "A broken stone has sharp corners, and a river pebble is smooth and round. How did the pebble get so round, and where did its corners go?",
+  "answer": "The pebble was once a sharp piece of rock. A river rolled it and knocked it against sand and other stones. Each knock took off a few tiny grains, and those grains are now sand in the river. Corners stick out, so they were knocked most and wore off first. Soft rock gets round fast, and hard rock takes a very long time.",
   "text": "Hold a pebble from a plant pot, if you have one. Run your finger over it. There are no sharp corners at all. Now look at a stone chip, or a broken piece of tile. Its edges are sharp. Both are rock. In this lesson you find out how a sharp rock can turn into a round pebble, and why some rocks wear away much faster than others. You also find out which rocks are in your home, and why people chose them.",
   "art": "Two hands side by side: one holding a smooth round pebble, the other holding a sharp, broken stone chip, with a faint question mark between them."
  },

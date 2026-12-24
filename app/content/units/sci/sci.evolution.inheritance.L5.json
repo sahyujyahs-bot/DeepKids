@@ -7,7 +7,9 @@
   "art": "Two children who look alike but not the same, standing either side of a long strip of paper covered in the letters A, T, C and G."
  },
  "intro": {
-  "hook": "Your mother gave you half of her DNA. She gave your sister or brother half too. If you both got half from the same two parents, why are you two different people?",
+  "hook": "Think of two children of the same parents. Their mother gave each of them half of her DNA, the instructions for building a body. Their father gave each of them half of his. If both children got half from the same two parents, why are they two different people?",
+  "again": "Two children each get half of their mother's DNA and half of their father's. Why are they still two different people?",
+  "answer": "Each child gets half of each parent's chromosomes, but not the same half. Chance decides which chromosome of each pair goes into an egg or a sperm cell. So two children share about half of the copies on average, and each pair of children differs. Crossing over and a few new mutations mix things further. Even identical twins turn out different, partly because the same DNA is read differently in different surroundings.",
   "text": "DNA is the long chemical message inside your cells that holds the instructions for building a body. In earlier units you learned that it is written in four letters. Here you find out how a cell reads those letters, and what one changed letter can do. You find out how much DNA two children of the same parents really share. The answer is not the same for every pair. Then you ask a harder question. If two living beings have exactly the same DNA, will they turn out the same? A garlic bulb, a queen bee and a pair of twins help you find the answer.",
   "art": "A girl holding up two paper strips of coloured boxes side by side, comparing them box by box, with a coin on the table."
  },

@@ -7,7 +7,9 @@
   "art": "Three steel bowls of ice cubes on a kitchen counter, one sprinkled with salt and wet with meltwater, with a jar of grainy ghee and a bottle of white, set coconut oil beside them."
  },
  "intro": {
-  "hook": "On a cool December morning in Bengaluru the coconut oil in the bottle is white and hard. By lunch it is clear and pours. Nobody heated it and nobody put it in the fridge. And here is a stranger thing: sprinkle salt on ice and the ice melts faster, but the bowl gets colder. How can something melt and get colder at once?",
+  "hook": "Take ice cubes from the freezer and put some in each of two bowls. Sprinkle a spoon of salt on one bowl. The salt is not warm, and nobody heats the bowl. Yet the salted ice melts faster than the plain ice, and its bowl feels colder. How can ice melt faster and get colder at the same time?",
+  "again": "Salt is not warm. Yet salted ice melts faster than plain ice, and its bowl gets colder. How can ice melt faster and get colder at the same time?",
+  "answer": "Salt gives the ice no heat. At the surface of wet ice, water particles leave the ice and join it all the time. Dissolved salt gets in the way, so fewer particles join while just as many leave, and the ice melts. Melting always takes in heat. Nobody heats the bowl, so the heat comes from the ice, the salty water and the bowl, and they get colder.",
   "text": "A solid melts at its own exact temperature, called its melting point. Ice melts at 0 degrees Celsius, coconut oil at about 24, candle wax at about 60 and iron at 1,538. You will melt and set a spoon of ghee, test what salt does to ice, and build a picture of the particles at the surface of a melting solid. Along the way you will find that some simple-looking questions are still open. Does water always freeze at 0? Is glass a solid? What is hot, and for whom?",
   "art": "A child looking closely at a bottle of coconut oil that is white and solid at the bottom and clear at the top, on a sunny kitchen windowsill."
  },

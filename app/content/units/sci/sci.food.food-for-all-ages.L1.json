@@ -3,12 +3,14 @@
  "title": "Food for babies, children and grandparents: chewing, sharing, and who feeds whom",
  "level": 1,
  "summary": {
-  "text": "A new baby has no teeth, so how does a baby eat? In this lesson you find out what babies, children and older people eat, and why their food differs. You count your own chews, and you discover that cooking, grinding and mashing do part of the chewing before food reaches a mouth. You learn how to eat safely, why a grown-up feeds a baby, and how families across India feed each other in different ways that all work.",
+  "text": "A new baby has no teeth, so how does a baby eat? In this lesson you find out what babies, children and older people eat, and why their food differs. You count how many chews a piece of carrot needs, raw and then cooked. You learn how to eat safely, why a grown-up feeds a baby, and how families across India feed each other in different ways that all work.",
   "art": "A baby being spoon-fed mashed food, a child with a missing front tooth eating from a plate, and an older person with a bowl of kanji, all sitting on one mat."
  },
  "intro": {
-  "hook": "Run your tongue along your teeth. Is one wobbly? Is there a gap? Now think of a food that is hard to bite today.",
-  "text": "Your mouth is changing this year. A baby's mouth, your mouth and an old person's mouth can be very different, and so the food that suits each is different too. In this lesson you find out what a mouth has to do to food before food can be swallowed. Then you find out who else does that work when a mouth cannot.",
+  "hook": "Bite a piece of raw carrot. You need strong teeth to cut it and grind it. Now think of a grandmother or grandfather who has lost many teeth. They still eat rice, dal and vegetables every day. Why does food need chewing at all? And how can a person with very few teeth still eat all these foods?",
+  "again": "Why does food need chewing? And how can a person with very few teeth still eat rice, dal and vegetables?",
+  "answer": "Chewing breaks food into small, wet pieces that slide down the throat safely, and a dry lump would stick. Cooking softens food with heat, and grinding and mashing break food up. So part of the chewing is done before food reaches the mouth. In the Chew Count Test, a cooked piece of carrot needs fewer chews than a raw piece. That is how a person with few or no teeth can still eat rice, dal and potato.",
+  "text": "Your mouth is changing this year. A baby's mouth, your mouth and an old person's mouth can be very different, and so the food that suits each is different too. In this lesson you find out what a mouth has to do to food before food can be swallowed. ",
   "art": "A child looking into a small mirror with the mouth open, showing one gap in the front teeth."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "My body is mine: safe touch and who to tell",
  "level": 2,
  "summary": {
-  "text": "Two pencil ends touch your fingertip, and you feel two. Why do the same two ends feel like one on your back? In this lesson you test how your skin feels touch, and find that only you can feel a touch from the inside. You learn to tell safe touch from unsafe touch, to say no and move away, and to tell more than one trusted grown-up until someone helps. You also learn the numbers 112 and 1098.",
+  "text": "Two pencil ends touch your fingertip, and you feel two. Why do the same two ends feel like one on your back? In this lesson you test how your skin feels touch, with your eyes shut. You learn to tell safe touch from unsafe touch, to say no and move away, and to tell more than one trusted grown-up until someone helps. You also learn the numbers 112 and 1098.",
   "art": "A child with eyes closed holding out a hand, while a grown-up gently touches the fingertip with the blunt ends of two pencils."
  },
  "intro": {
-  "hook": "Close your eyes. Stroke the back of your own hand with one finger, very lightly. Now ask your grown-up to ask you, 'May I stroke your hand?' Say yes, and let them stroke the same spot. Did the two strokes feel the same?",
-  "text": "Your skin felt both strokes. Yet your own touch and another person's touch feel different. Today you will test your skin and find out why. Then you will learn the rules of touch that keep every child safe, and what to do if a touch ever feels wrong. The first rule is one you just used: we ask before we touch.",
+  "hook": "A visitor gives a child a tight hug. The child did not like it. A grown-up who was watching says, 'It was only a hug.' The grown-up saw the whole hug. So who should have a say in whether a child is hugged, the child or the grown-ups? Why? And what can the child do about a touch they do not like?",
+  "again": "A child did not like a hug. A grown-up who watched says it was only a hug. Who should have a say in whether a child is hugged, and why? What can the child do about a touch they do not like?",
+  "answer": "Only the child feels a touch from the inside. A watcher sees the outside of the touch and has to ask, as the grown-up asked 'one or two?' in the skin test. So the child has a say in who touches them, and may say 'No, thank you' and greet another way. A touch that hurts, has to be kept secret or feels odd is told to a trusted grown-up. The child keeps telling until someone helps.",
+  "text": "Today you will test how your skin feels touch, with your eyes shut. Then you will learn the rules of touch that keep every child safe, and what to do if a touch ever feels wrong.",
   "art": "A child stroking the back of their own hand, and beside it a grown-up's finger waiting above the child's hand with a small question mark."
  },
  "outcomes": [

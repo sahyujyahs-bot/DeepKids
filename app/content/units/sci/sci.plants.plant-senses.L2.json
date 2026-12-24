@@ -7,7 +7,9 @@
   "art": "A steel katori of young moong shoots on a kitchen windowsill, every shoot leaning towards the bright glass."
  },
  "intro": {
-  "hook": "Find a plant that grows by a window or on a balcony. Which way are their leaves facing: into the room, or out towards the light?",
+  "hook": "Find a plant who lives by a window or on a balcony. Look at the stems and the leaves. They lean out, towards the light. Nobody pushed the plant, and a plant has no eyes to look with. So how does a plant find the light? And how do they lean towards it?",
+  "again": "A plant by a window leans towards the light, though nobody pushed them. How does a plant find the light, and how do they lean towards it?",
+  "answer": "A shoot senses which side the light comes from; in the grass seedlings Darwin tested, the tip does the sensing. Then a growth chemical moves to the shady side of the stem. The shady side grows longer than the bright side, so the shoot bends towards the light. Nobody pushes the plant, and the light does not pull them. The plant moves by growing, so the lean takes about a day.",
   "text": "Plants have no eyes and no muscles. Yet they know where the light is, which way is down, and when something touches them. To sense something means to notice it. To respond means to do something because of it. Plants do both, all day long. Before you read on, make a guess. If you turn a plant round so the leaves face away from the window, will they stay that way, or turn back? You are going to find out.",
   "art": "A girl crouching by a balcony railing, looking closely at a money plant whose leaves all face out towards the sky."
  },

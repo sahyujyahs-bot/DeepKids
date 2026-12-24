@@ -7,7 +7,9 @@
   "art": "A clear empty bottle, misted with cold, standing on a wooden table with a coin on its mouth lifted slightly at one edge, and a girl leaning in to watch with her hands behind her back."
  },
  "intro": {
-  "hook": "A fan needs electricity. A scooter needs petrol. You need breakfast. A table needs nothing and does nothing. So does a table have any energy at all?",
+  "hook": "Take an empty glass bottle out of the freezer and stand it on the table. Lay a wet coin over its mouth. Soon the coin starts to click, lifting and dropping, though nobody is touching it. Do the same with a bottle that stayed in the room, and the coin never moves. The table and the room are the same both times. So what makes the coin move on the cold bottle, and why does nothing happen on the other one?",
+  "again": "A wet coin clicks on a bottle from the freezer, but never on a bottle that stayed in the room. What makes the coin move on the cold bottle, and why does nothing happen on the other one?",
+  "answer": "The room, the table and the air hold heat energy all the time, even when nothing seems to happen. Heat energy moves only from a warmer thing to a cooler one. It moves from the warm room into the cold air inside the bottle. That air warms and needs more room, so it lifts the coin. With the room-warm bottle everything is at one temperature, so no heat moves and nothing happens.",
   "text": "Energy is what makes things happen. In this lesson you watch a kitchen at work and find where the energy for each thing comes from. You find that a mixie, a stove and your own body all do the same job. They take energy in one form and give it out in another. Then you test the table. You put a cold bottle on it and a coin on the bottle, and you count what happens. By the end you can say what energy a still table has, and why that energy usually does nothing.",
   "art": "A kitchen in an Indian flat with a mixie running, a pressure cooker on a gas stove and a ceiling fan turning, and in the middle a plain wooden table with nothing on it."
  },

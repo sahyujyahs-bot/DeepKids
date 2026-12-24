@@ -7,8 +7,10 @@
   "art": "Two children sitting on a tiled floor pulling a rope, one on a cotton towel and one on a rubber mat, with a stretched rubber band tied in at each end of the rope."
  },
  "intro": {
-  "hook": "Press your two palms together in front of your chest, as hard as you can. Your hands do not move. Now ask: is anything happening? Your arms are shaking and getting tired. So where is all that effort going, if nothing moves?",
-  "text": "Each hand is pushing the other with a real force. The two pushes are equal and point opposite ways, so neither hand wins and nothing moves. Forces like these are called balanced. Balanced does not mean absent. In this lesson you will learn to find the forces on a thing that is not moving. You will also say what happens when one force becomes a little bigger than the other.",
+  "hook": "Two teams pull on a rope in a tug of war. For a while nobody moves, though everyone is pulling as hard as they can. Then one team is slowly dragged forward over the line. Why did nobody move at first, when both teams were pulling so hard? And what decides which team gets dragged in the end?",
+  "again": "In a tug of war, why does nobody move at first, though both teams pull hard? And what decides which team gets dragged?",
+  "answer": "At first the forces on each team cancel, so nobody moves, though every force still acts. The rope pulls both teams equally hard, even while one is being dragged. The ground pushes each team back, through the grip of their feet. A team is dragged when the rope pulls them harder than the ground can push them back. So the grip on the ground decides who wins.",
+  "text": "Press your palms together hard in front of your chest. Your hands do not move, yet your arms shake and get tired. A rope in a tug of war can be like that too. In this lesson you will learn to find the forces on a thing that is not moving. You will also say what happens when one force becomes a little bigger than the other.",
   "art": "A child pressing two palms together at chest height, with two equal arrows pointing inwards at the hands."
  },
  "outcomes": [

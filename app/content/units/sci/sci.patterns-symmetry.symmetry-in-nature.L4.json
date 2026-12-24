@@ -7,7 +7,9 @@
   "art": "A square card sitting inside its outline on a table, with a straight card strip bowed to one side beside it and a left hand and a right hand placed palm to palm."
  },
  "intro": {
-  "hook": "Hold up your left hand, then your right. They are the same size, with the same fingers in the same order. Now try to lay your left hand exactly on top of your right, both palms down. You cannot, however you turn it. What is different between two things that match in every measurement?",
+  "hook": "Cut a square from card and trace round it on paper. Lift the square, turn it or flip it over, and put it back inside its outline. Many ways fit. Now do the same with a triangle whose three sides are all different lengths. Only one way fits. Why does the square go back in so many ways, and this triangle in only one?",
+  "again": "A card square fits back into its own outline in many ways. A triangle with three different sides fits in only one. Why?",
+  "answer": "A symmetry is a move, such as a turn or a flip, after which the shape looks exactly as before. A move counts only if every part lands on a matching part. A square has four equal sides and four equal corners, so it fits after each of 4 turns, and 4 more ways when flipped over. In a triangle with three different sides, no side matches another. So only leaving that triangle as it is works.",
   "text": "In Class 3 you found lines of symmetry by folding and rotational symmetry by turning. Now we go one step deeper. A symmetry is any move that leaves a shape looking the same. You will count all the moves a shape allows and see why borders on sarees come in exactly seven kinds. You will find out why hands, screws and shells are 'handed': each has a mirror twin that no turning can match. Then you will push a strip and watch a perfectly even push make a lopsided bend.",
   "art": "A left hand and a right hand drawn as paper cut-outs, one laid over the other, with the thumbs pointing in opposite directions."
  },

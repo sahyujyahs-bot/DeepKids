@@ -3,12 +3,14 @@
  "title": "Counting atoms: balanced equations, the mole, and parts per million",
  "level": 5,
  "summary": {
-  "text": "In this lesson you learn that atoms are never lost in a reaction. You use that fact to balance a chemical equation, the way a cook balances a recipe. You meet the mole, the chemist's counting word for a number of atoms far too large to count one by one. Then you measure how strong a solution is, down to one part in a million, and ask what it means to say that none is left.",
+  "text": "In this lesson you follow the atoms through a reaction and find out what becomes of them. You use what you find to balance a chemical equation, the way a cook balances a recipe. You meet the mole, the chemist's counting word for a number of atoms far too large to count one by one. Then you measure how strong a solution is, down to one part in a million, and ask what it means to say that none is left.",
   "art": "A red LPG cylinder on a weighing scale, with faint arrows rising from a stove flame and a question mark over them."
  },
  "intro": {
-  "hook": "A new cylinder of cooking gas is heavy. An empty one is light. Nobody carried the gas out of the kitchen. So where is it now?",
-  "text": "The gas burned at the stove, and burning is a chemical reaction. Earlier lessons on reactions showed that bonds break and new bonds form. This lesson adds a strict rule: every atom that goes into a reaction comes out of it. The carbon and hydrogen atoms of the gas joined with oxygen from the air and left the kitchen as carbon dioxide and water vapour. Nothing was lost. To use this rule, you have to count atoms. So you will learn three ways of counting: with a balanced equation, with the mole, and with parts per million.",
+  "hook": "A new cylinder of cooking gas is heavy. A month later the same cylinder is light. Nobody carried the gas out of the kitchen. So where did all that weight go? And how could anyone find out?",
+  "again": "A full cylinder of cooking gas is heavy, and an empty one is light. Nobody carried the gas out. Where did all that weight go, and how could anyone find out?",
+  "answer": "Burning is a chemical reaction, and in a reaction no atom is made or destroyed. The atoms only change partners. The carbon and hydrogen atoms of the gas joined with oxygen from the air. They left the kitchen as carbon dioxide and water vapour, gases that nobody sees or weighs. People found this out by weighing with care: metal heated in a sealed vessel weighs the same before and after.",
+  "text": "The gas burned at the stove, and burning is a chemical reaction. Earlier lessons on reactions showed that bonds break and new bonds form. To find where the gas went, you have to count atoms. So you will learn three ways of counting: with a balanced equation, with the mole, and with parts per million.",
   "art": "A kitchen window with two faint streams drifting out, labelled CO₂ and H₂O, and a cylinder growing lighter on a scale."
  },
  "outcomes": [

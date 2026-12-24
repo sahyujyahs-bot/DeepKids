@@ -3,11 +3,13 @@
  "title": "Falling: why a falling thing speeds up, and why it stops speeding up",
  "level": 4,
  "summary": {
-  "text": "A falling thing gains about 10 metres a second of speed every second, yet it stops speeding up in air. Why? In this lesson you will drop stacks of paper liners, drop a ball while walking, make dents in dough, and build cube animals to see why a mouse survives a fall.",
+  "text": "A falling thing gains about 10 metres a second of speed every second. Does it go on gaining speed all the way down? In this lesson you will drop stacks of paper liners, drop a ball while walking, make dents in dough, and build cube animals to see why a mouse survives a fall.",
   "art": "A raindrop high in a grey cloud and a small stone on a balcony rail, with a child's open hand below catching one raindrop on the palm."
  },
  "intro": {
-  "hook": "A raindrop falls from a cloud about 2 kilometres up. A pebble dropped from a first-floor balcony, only 3 metres up, would sting your toe. How can a raindrop that falls so much farther be so gentle?",
+  "hook": "A pebble dropped from a first-floor balcony, only 3 metres up, would sting your toe. A raindrop falls from a cloud about 2 kilometres up, and it lands softly on your face. Things get faster as they fall. So why is the raindrop not going terribly fast by the time it reaches you?",
+  "again": "A raindrop falls about 2 kilometres, and things get faster as they fall. So why is the raindrop not going terribly fast when it reaches you?",
+  "answer": "Without air, a falling thing gains about 10 metres a second of speed every second. But the air pushes back, and its push grows as the speed grows. When the push of the air equals the pull of gravity, the thing stops speeding up. This top speed is called terminal speed. A raindrop is small and light, so the drop reaches this speed early and falls no faster after that.",
   "text": "If nothing slowed it, the raindrop would hit the ground at about 700 kilometres an hour. That is almost as fast as an aeroplane. But something does slow it. In this lesson you find out what, by dropping paper cupcake liners and a ball of dough. You will also find out why a ball that you drop while walking does not land at your feet.",
   "art": "A raindrop drawn at three heights in the sky, small speed arrows beside it, and a pebble on a balcony rail above a child's bare foot."
  },

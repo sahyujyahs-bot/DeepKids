@@ -7,7 +7,9 @@
   "art": "A child's hand holding a magnet with a one-rupee coin and a two-rupee coin hanging from it, above a golden five-rupee coin and a ten-rupee coin lying on a table."
  },
  "intro": {
-  "hook": "Put a one-rupee coin and a golden five-rupee coin on the table. Now think about a magnet. Which coin will the magnet lift: both, one, or neither? Say what you think, and why.",
+  "hook": "A magnet picks up an iron nail at once. Now hold the same magnet against a steel plate from the kitchen. On most steel plates, the magnet does not hold on at all. Yet steel is made mostly of iron, just like the nail. So why does the magnet attract the nail and not the plate?",
+  "again": "A steel plate is made mostly of iron, like an iron nail. Why does a magnet attract the nail and not the plate?",
+  "answer": "Every iron atom is a tiny magnet. A magnet attracts a piece of metal strongly only when the tiny magnets of neighbouring atoms line up, so their fields add up. In a nail they line up. The plate's steel also holds nickel or manganese, which make the iron atoms pack in a different pattern. In that pattern the tiny magnets do not line up, so their fields cancel.",
   "text": "Many people expect a magnet to attract every metal. Others expect it to attract every coin, or none. In the first activity, Four Coins and a Magnet, you test four coins and see. Then you test every coin in the house. In this lesson you find out which metals are magnetic, and how to test them fairly. You also find out why two things made mostly of iron can give a magnet two different answers.",
   "art": "A one-rupee coin and a golden five-rupee coin side by side on a wooden table, with a small magnet held just above them and a question mark between."
  },

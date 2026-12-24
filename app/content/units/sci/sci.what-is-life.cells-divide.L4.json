@@ -7,8 +7,10 @@
   "art": "A single round cell on the left, then arrows doubling it into 2, 4 and 8 cells, ending in a small child standing on the right."
  },
  "intro": {
-  "hook": "Look at a young root of a moong sprout, about one finger-joint long. Tomorrow it will be much longer. Where does the new length come from? Does the whole root stretch like a rubber band, or does the root grow in one small place?",
-  "text": "Think about your own skin as well. Every day, some of it rubs off on your clothes and in the bath. Yet your skin never wears thin. Something is making new skin as fast as the old skin leaves. In this lesson you find out where new cells come from, how one cell becomes two, and how that made you.",
+  "hook": "Every day, a little of your skin rubs off on your clothes, on your towel and in the bath. This has happened every day of your life. Yet your skin has never worn through, and there are no bare patches. So where does the new skin keep coming from, and how does your body make it?",
+  "again": "Skin rubs off you every day, yet it never wears through. Where does the new skin come from, and how is it made?",
+  "answer": "New skin comes from cells who divide. A cell copies all her instructions, the DNA, and then splits into two daughter cells, each with a full set. Skin cells wear out and new cells from dividing cells take their place, so the outer skin is replaced in about a month. You grew the same way, from one fertilised egg who divided many times. Every cell comes from a cell that was there before.",
+  "text": "Now look at a young root of a moong sprout, about one finger-joint long. Tomorrow the root will be much longer. Does the whole root stretch like a rubber band, or does the root grow in one small place? In this lesson you test that with sprouts and scissors, and you find out how your own body grew.",
   "art": "A moong sprout with a short white root on a damp plate beside a ruler, and a child's finger pointing at the root's pale tip."
  },
  "outcomes": [

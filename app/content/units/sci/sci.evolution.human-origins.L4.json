@@ -7,8 +7,10 @@
   "art": "A map of Africa, Asia and Australia in warm earth colours, with a line of footprints leading out of East Africa, and beside it a teardrop-shaped stone tool, a red hand stencil and a small fire."
  },
  "intro": {
-  "hook": "Look at your hand. Touch your thumb to the tip of each finger, one by one. Now pick up a pencil, and then one grain of rice.",
-  "text": "Your hand can grip hard, like a fist round a stone. Your hand can also grip gently, like tweezers round a grain. Hands very like yours chipped stone tools more than a million years ago, in Africa and in what is now Tamil Nadu. The makers were humans, but they were not our kind of human. Who were they? How are you connected to them? Today you follow the trail that scientists have followed, and you see where the trail goes faint.",
+  "hook": "Ask your grandmother where her own grandmother lived, and she can probably tell you. Ask where your family lived a thousand years before that, and nobody in the family can say. Yet scientists say that every person alive today has ancestors who lived in Africa, long before anyone could write. Nobody was there to write it down. So how can anyone today find that out?",
+  "again": "Scientists say that every person alive has ancestors who lived in Africa, long before anyone could write. How can anyone find that out?",
+  "answer": "The oldest fossils of our branch have all been found in Africa so far. Scientists know their ages from the layers around them, because volcanic ash holds atoms that change at a steady rate. DNA is separate evidence. People in Africa carry the most variety in their DNA, and people farther away carry less. A small group that travels on carries only part of the variety of the group left behind.",
+  "text": "Start with your own hand. Pick up a pencil, and then one grain of rice. Your hand can grip hard, like a fist round a stone. Your hand can also grip gently, like tweezers round a grain. Hands very like yours chipped stone tools more than a million years ago, in Africa and in what is now Tamil Nadu. The makers were humans, but they were not our kind of human. Who were they? How are you connected to them? Today you follow the trail that scientists have followed, and you see where the trail goes faint.",
   "art": "A child's open hand beside a teardrop-shaped stone tool of the same length, drawn on notebook paper."
  },
  "outcomes": [

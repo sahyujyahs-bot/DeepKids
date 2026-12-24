@@ -7,7 +7,9 @@
   "art": "A white school shirt on a washing stone with a bright red spot where a yellow haldi stain was, a bar of soap beside it, and a girl peering at the spot with a puzzled face."
  },
  "intro": {
-  "hook": "Here is an old cloth with a yellow haldi stain. When a stain like this is washed, it can turn red. What do you think turns it red?",
+  "hook": "Here is an old cloth with a yellow haldi stain. When a stain like this is washed, it can turn red. What do you think turns it red? And how could we find out for sure what does it?",
+  "again": "A yellow haldi stain can turn red in the wash. What turns it red? And how can we find out for sure what does it?",
+  "answer": "Soap turns the haldi red, and cooking soda does too. Haldi has a yellow colouring that soap changes to red, and lemon juice changes it back to yellow. To find out for sure, try the liquids one at a time, each in its own box on the same haldi paper. Only the liquid changes, so the red must come from that liquid. Noticing, asking why and trying things is what a scientist does.",
   "text": "Many grown-ups have seen a haldi stain turn red in the wash, but most never ask why. Asking why, and then trying things to find out, is what scientists do. In this lesson you become a scientist in your own kitchen. You also hear true stories of curious people who found out new things.",
   "art": "A child holding up an old white cloth with a yellow haldi stain, looking at it closely, with a bucket and a bar of soap nearby."
  },

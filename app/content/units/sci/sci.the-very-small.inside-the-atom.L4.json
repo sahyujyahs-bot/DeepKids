@@ -3,12 +3,14 @@
  "title": "Inside the atom: a tiny heavy centre, electrons around it, and how anyone found out",
  "level": 4,
  "summary": {
-  "text": "Nobody has ever looked inside an atom with their eyes, so how do we know what is in there? In this lesson you find the shape of a hidden thing by rolling marbles at it. Hans Geiger, Ernest Marsden and Ernest Rutherford used the same idea to find the atom's centre. You meet the three parts of an atom, the protons, neutrons and electrons, and learn how tiny the centre is. You also learn why the well-known drawing of an atom, with balls going round like planets, is a useful picture that is not quite true.",
+  "text": "Nobody has ever looked inside an atom with their eyes, so how do we know what is in there? In this lesson you find the shape of a hidden thing without ever looking at it. Hans Geiger, Ernest Marsden and Ernest Rutherford used the same idea on the atom. You meet the three parts of an atom, the protons, neutrons and electrons, and learn how tiny the centre is. You also learn why the well-known drawing of an atom, with balls going round like planets, is a useful picture that is not quite true.",
   "art": "A soft cloud with a tiny bright dot at the centre, and beside it a child rolling marbles under a board to find a hidden shape."
  },
  "intro": {
-  "hook": "There is a closed box on the table. You may not open it, ever. You may shake it, tilt it and listen. How much could you find out about what is inside?",
-  "text": "An atom is like that box. It is far too small to see into, and it can never be opened and looked at. Yet scientists know that an atom has a tiny heavy centre, with much lighter electrons spread around it. They found this out by throwing things at atoms and watching what came back. Today you will use the same method on a hidden shape. Then you will follow the discoveries, one part of the atom at a time.",
+  "hook": "There is a closed box on the table. You may not open it, ever, and you cannot see through it. Scientists had the same trouble with the atom, one of the tiny pieces that everything is made of. Nobody can open an atom or see into it. How can anyone find out what is inside a thing they can never look into? And how sure can they be?",
+  "again": "Nobody can open an atom or see into it. How can anyone find out what is inside a thing they can never look into, and how sure can they be?",
+  "answer": "To learn about a thing you cannot see, send something at it and study how that comes back. Marbles that roll straight through show an empty path, and marbles that bounce back show something is there. Scientists fired tiny fast particles at thin gold. Nearly all went straight through and a very few bounced back, so each atom has a tiny, heavy centre. More tests make the drawing better, and the drawing of the atom has changed several times.",
+  "text": "Scientists did find a way to learn what is inside an atom. Today you will try their way yourself, on a hidden shape that you are not allowed to see. Then you will follow the discoveries, one part of the atom at a time.",
   "art": "A sealed cardboard box on a table with a child's ear pressed close to it."
  },
  "outcomes": [

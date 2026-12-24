@@ -7,8 +7,10 @@
   "art": "Two paper cups of small mustard sprouts on a windowsill, one leaning towards the window and one being turned round by a child's hand."
  },
  "intro": {
-  "hook": "Look at a plant that lives indoors, near a window. Which way are the leaves and stems leaning?",
-  "text": "Most plants indoors lean towards the nearest window. Nobody pulled them that way. The plant grew that way. What happens if we turn the pot round, so the plant leans away from the window? In this lesson we find out. We also look at the five things a plant needs: light, water, air, warmth and soil.",
+  "hook": "Look at a plant that lives indoors, near a window. The leaves and stems lean towards the window. Nobody pushed them, and a plant has no legs and no muscles. So how does a plant lean towards the window? And why towards the window?",
+  "again": "A plant indoors leans towards the window, though they have no legs and no muscles. How does a plant do that? And why towards the window?",
+  "answer": "Plants make their food in their green leaves, using light, so getting the leaves into the light matters. A young shoot senses where the light comes from. Then the side of the stem away from the light grows a little faster than the side facing the light. That bends the stem towards the light. A plant cannot walk, so they move by growing.",
+  "text": " What happens if we turn the pot round, so the plant leans away from the window? In this lesson we find out. We also look at the five things a plant needs: light, water, air, warmth and soil.",
   "art": "A money plant on a shelf in a flat, with all the leaves turned towards a bright window."
  },
  "outcomes": [

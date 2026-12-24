@@ -7,8 +7,10 @@
   "art": "A child pressing a fist into a steel plate of atta, with a small paper Tricolour standing in a cup beside the plate, and a tiger walking through tall grass drawn faintly in the background."
  },
  "intro": {
-  "hook": "Make a fist and press it gently into a plate of atta. Now smooth the atta and press again, harder. Are the two prints the same size? Forest staff once counted India's tigers by measuring prints like these. Could a print tell them which tiger walked there?",
-  "text": "The tiger is India's national animal. A national animal is one that a country chooses to stand for all its people. Choosing a symbol is easy. Keeping a real tiger alive is harder. First you must know how many there are. In this lesson you meet India's national symbols and the people behind them. You also test footprints with your own hand, and find out why scientists now count tigers by their stripes.",
+  "hook": "For about thirty years, forest staff counted India's tigers from footprints in the mud. They measured each print and decided which tiger had made it. Then scientists searched one forest where the records still showed tigers, and found none at all. How could counting by footprints go so far off? And what would be a better thing to look at, to tell one tiger from another?",
+  "again": "India counted its tigers by their footprints for about thirty years. How could that count go so far off, and what is a better way to tell one tiger from another?",
+  "answer": "A footprint changes with the ground and with how the tiger walks. Soft wet mud spreads a print, dry dust crumbles its edges, and a heavy or running tiger presses deeper. So one tiger could be counted as two, and two tigers as one. To tell who someone is, you need a clue that stays the same every time. Each tiger's stripes are different and stay the same all their life, so a camera photo shows which tiger walked past.",
+  "text": "The tiger is India's national animal. A national animal is one that a country chooses to stand for all its people. Choosing a symbol is easy. Keeping a real tiger alive is harder. First you must know how many there are. In this lesson you meet India's national symbols and the people behind them. You also test footprints with your own hand, and find out how India counts its tigers today.",
   "art": "Two fist prints side by side in a plate of atta, one small and faint, one wide and deep, with a ruler lying across them."
  },
  "outcomes": [

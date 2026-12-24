@@ -3,11 +3,13 @@
  "title": "Plants without seeds: new plants from leaves, stems and roots",
  "level": 5,
  "summary": {
-  "text": "A banana has no seeds, so where do new banana plants come from? In this lesson you put pieces of a plant in water and find out which pieces can grow into a whole new plant. You learn how stems, roots and leaves make new plants with no seed, which is called vegetative reproduction, and how that differs from making seeds. Then you ask what the new plant inherits, why farmers like plants that are all the same, and why sameness is risky.",
+  "text": "A banana has no seeds, so where do new banana plants come from? In this lesson you put pieces of a plant in water and find out which pieces can grow into a whole new plant. You learn how stems, roots and leaves make new plants with no seed, which is called vegetative reproduction, and how that differs from making seeds. Then you ask what the new plant inherits, and what that means for farmers and their crops.",
   "art": "A row of plastic tumblers on a windowsill, each with a mint stem piece in water, some with white roots and some with none."
  },
  "intro": {
-  "hook": "Look in the vegetable basket for a potato, an onion or a piece of ginger that has been lying there for some weeks. Is anything growing out of it? Nobody planted it and nobody watered it. So what is it doing?",
+  "hook": "Someone brings home a bunch of mint and stands one stem in a tumbler of water on the windowsill. About a week later, white roots have grown out of the cut end. No seed was sown, and that stem never had roots. How can a piece of stem grow roots and become a whole plant? And how alike will the new plant and the old plant be, and why?",
+  "again": "A mint stem in water grows roots and becomes a whole plant, with no seed. How can a piece of stem do that? And how alike will the new plant and the old plant be, and why?",
+  "answer": "Almost every living cell of the stem holds the complete instructions, called genes, for the whole plant, roots and all. A stem cell normally reads only the part about being a stem. When the stem is cut, signals change, and some cells begin to read the instructions for roots. A piece of mint stem also needs a bud, a growing point, to become a plant. The new plant has the same genes as the old one, though the two can still grow differently.",
   "text": "A potato in a dark basket puts out pale shoots from small dents in the skin. Ginger grows green tips. An onion sends up a green leaf from the middle. Each one is starting a new plant with no seed, no soil and no help. Today you will test which pieces of a plant can do this, and find out what the pieces have in common.",
   "art": "A kitchen basket holding a potato with pale shoots, a piece of ginger with green tips and an onion with a green leaf coming out of the top."
  },

@@ -7,7 +7,9 @@
   "art": "A city balcony with a crow on the railing, a bulbul in a potted plant, a pigeon on an AC box, and a girl dropping beans into a steel cup."
  },
  "intro": {
-  "hook": "Close your eyes at the window for one minute. How many birds can you hear?",
+  "hook": "Sit at the window early in the morning and listen. A crow calls. From far away, another crow calls back. A koel sings the same notes over and over. Why do birds call so much? And how could you tell whether another bird understands a call?",
+  "again": "Why do birds call? And how could you tell whether another bird understands a call?",
+  "answer": "Birds call to tell other birds things. One call can mean that a cat is near, and another can mean 'here is food' or 'where are you?'. Birds also sing to say 'this place is mine' and to find a partner. Other birds act on a call, and sometimes one bird answers another, so we can tell the calls are messages. Scientists still argue about whether this is a real language like ours.",
   "text": "Even in a big city, birds call outside almost every window. You may hear a crow, a myna, a pigeon or a koel. Count the calls on your fingers. In this lesson we find out what birds are, and what their calls mean.",
   "art": "A girl with her eyes shut at an open window, counting on her fingers, with a crow and a myna on a wire outside."
  },

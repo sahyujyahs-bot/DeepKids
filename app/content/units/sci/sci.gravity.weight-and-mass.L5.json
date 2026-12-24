@@ -7,8 +7,10 @@
   "art": "A child standing on the tiled floor of a flat with a down arrow and an up arrow of equal length, beside a small picture of the same child falling through the striped clouds of Jupiter with only a down arrow."
  },
  "intro": {
-  "hook": "Put eight books in a pile on a table. Which book is pushed up the hardest by what lies under it: the top book, a middle book or the bottom book? Say what you think, and why.",
-  "text": "It is hard to tell by looking, because nothing in the pile moves. In the Dough Stack experiment, you put soft dough at three levels of the pile. Then you see which dough is squashed the most. First, in Be the Table, your own hand holds up a book and feels what a table has to do. In this lesson you find out what pulls a thing down, what holds it up, and how hard each one acts. You also find out why your weight would change on another world while your mass would not.",
+  "hook": "A table has no muscles. Put one book on it, and the table holds the book up. Put eight books on it, and it holds all eight. Press down on the pile with your hand, and it holds that too. The books never sink into the table, and they never get pushed up into the air. How can a table push up by just the right amount every time?",
+  "again": "A table holds up one book, or eight books, or eight books and a pressing hand. How can it push up by just the right amount every time?",
+  "answer": "Gravity pulls the books down, and the table pushes up on them. This push of a surface is called the normal force. The load squashes the table by a tiny amount, and that squash is the push. The push is as big as it needs to be to stop the books sinking in. So it grows with more books or a pressing hand, and the table passes the load down to the floor and the Earth.",
+  "text": "Nothing in a pile of books moves, so you cannot see the pushes by looking. In the Dough Stack experiment, you put soft dough at three levels of a pile of eight books. Then you see which dough is squashed the most. First, in Be the Table, your own hand holds up a book and feels what a table has to do. In this lesson you find out what pulls a thing down, what holds it up, and how hard each one acts. You also find out why your weight would change on another world while your mass would not.",
   "art": "A pile of eight school notebooks on a table with a question mark beside the top, the middle and the bottom book."
  },
  "outcomes": [

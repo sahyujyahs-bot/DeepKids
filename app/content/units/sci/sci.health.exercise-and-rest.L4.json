@@ -7,8 +7,10 @@
   "art": "A child sitting on a floor mat with two fingers on her wrist, a phone timer beside her, and a small chart with five rows half filled in."
  },
  "intro": {
-  "hook": "Press two fingers gently on the inside of your wrist, below the thumb. Wait. Something is tapping back at you. Who is knocking, and can you make them knock faster?",
-  "text": "The tapping is your pulse. Each tap is one squeeze of your heart, felt far away at your wrist. You cannot tell your heart to speed up, the way you tell your legs to jump. But your heart changes speed all day, when you stand, run, eat, rest and sleep. Today you will count your pulse in five different states and watch it climb and come back. After that you will follow the same body to the plate, to the mat and out into the street, to see what a body needs in order to move, eat and rest well.",
+  "hook": "Do star jumps for two minutes, as hard as you can. Then sit down and lay a hand on your chest. Your legs are still now, but your heart is thumping fast, and it goes on like that for minutes. It was your legs that did the jumping. So why did your heart speed up? And why does it not slow down as soon as you stop?",
+  "again": "Your legs do the jumping, so why does your heart speed up? And why does it stay fast for minutes after you sit down?",
+  "answer": "Working muscles use oxygen and fuel many times faster than resting ones, and blood brings both. So the heart beats more often and pushes out more blood with each beat. When you stop, the muscles still have fuel stores to refill, and extra heat must be moved to the skin. Both jobs need blood, so the heart stays fast and slows as the jobs finish. The pulse usually drops a lot in the first minute and less in each minute after.",
+  "text": "Press two fingers gently on the inside of your wrist, below the thumb, and wait. The tapping you feel is your pulse. Each tap is one squeeze of your heart, felt far away at your wrist. You cannot tell your heart to speed up, the way you tell your legs to jump. But your heart changes speed all day, when you stand, run, eat, rest and sleep. Today you will count your pulse in five different states and watch it climb and come back. After that you will follow the same body to the plate, to the mat and out into the street, to see what a body needs in order to move, eat and rest well.",
   "art": "A close view of two fingers resting on a wrist, with small ripples drawn along the wrist to show the pulse."
  },
  "outcomes": [

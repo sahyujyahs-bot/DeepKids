@@ -7,8 +7,10 @@
   "art": "A clear plastic box with moong sprouts held against the wall by wet tissue, one root bent in a neat corner towards the floor, and a child's finger pointing at the bend."
  },
  "intro": {
-  "hook": "Close your eyes and stand on one leg. Something in you knows which way is down, and corrects you before you fall. Did you think about it? Now ask the same of a root.",
-  "text": "Your body sensed a tilt, weighed it, and moved a muscle, all without a word in your head. That was a small piece of thinking, and most of it happened below your notice. Today you will ask how small a thinker can be. You will turn a sprout and see what the root does. Then you will look at beings made of one single cell, and at beings spread out as threads through soil. You will ask what they sense, what they decide and what they remember.",
+  "hook": "A farmer drops seeds into the soil, and each seed lands any way up. Yet from every seed the root grows down and the shoot grows up. A seed has no eyes, and the soil is dark. So how does a root find out which way is down, and turn that way? And when a root turns, is that a kind of deciding? Why, or why not?",
+  "again": "How does a root, in the dark, find out which way is down, and turn that way? And is that a kind of deciding? Why, or why not?",
+  "answer": "In the root cap at the very tip, heavy starch grains sink to the low side of certain cells. That tells the tip which way is down. A hormone called auxin carries the news a few millimetres back, and the root bends there. So the root senses, passes a signal and acts, with no single cell in charge. Scientists agree on this, and argue about whether to call it deciding or thinking.",
+  "text": "Close your eyes and stand on one leg for a moment. Your body sensed each tilt, weighed it, and moved a muscle, all without a word in your head. That was a small piece of thinking, and most of it happened below your notice. Today you will ask how small a thinker can be. You will turn a sprout and see what the root does. Then you will look at beings made of one single cell, and at beings spread out as threads through soil. You will ask what they sense, what they decide and what they remember.",
   "art": "A child balancing on one leg with eyes closed, and beside her a sprout lying on one side with a small arrow marked 'down'."
  },
  "outcomes": [

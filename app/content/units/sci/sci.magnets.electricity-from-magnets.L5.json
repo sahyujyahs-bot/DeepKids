@@ -7,8 +7,10 @@
   "art": "A hand flicking a small toy motor whose two wires are joined by a short wire, beside a drawing of a huge power-station generator."
  },
  "intro": {
-  "hook": "Flick the shaft of a small toy motor and count how long it spins. Now join its two wires with a short bit of wire and flick again. The shaft stops almost at once. Nothing touched it. So what stopped it?",
-  "text": "You stopped it yourself, with electricity you had just made. Inside the motor are a coil of wire and two small magnets. When the shaft turns, the coil turns between the magnets, and that can drive a current round a closed loop of wire. The current then pushes back against the turning. Today you will find out how a magnet makes a current, and why the current always pushes back. Then you will see what that push-back has to do with every lamp in India.",
+  "hook": "Flick the shaft of a small toy motor and count how long it spins. Now join its two wires with a short bit of wire and flick again. The shaft stops almost at once. Nothing touched it. So what stopped it? And why should joining two wires make a shaft harder to turn?",
+  "again": "A toy motor spins freely when you flick it. Join its two wires, and it stops almost at once, though nothing touched it. What stopped it, and why?",
+  "answer": "When the shaft turns, the coil turns between the magnets, and that can drive a current. A current needs a closed loop, so it flows only when the wires are joined. A coil with a current is a magnet, and by Lenz's law it pushes against the change that makes it. So the current resists the turning, and the shaft stops soon. The energy of the flick ends as heat in the wire.",
+  "text": "Inside the motor are a coil of wire and two small magnets. Today you will find out what the magnets, the coil and the joined wires do together, and you will feel it in your own fingers. Then you will see what this has to do with every lamp in India.",
   "art": "A child's hand holding the shaft of a toy motor, with small arrows showing the push-back."
  },
  "outcomes": [

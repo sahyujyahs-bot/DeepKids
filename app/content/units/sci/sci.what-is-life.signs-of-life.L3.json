@@ -7,8 +7,10 @@
   "art": "A child at a table with a magnifying glass, looking at three things in a row: a green moong seed, a toy car and a fluffy cloud drawn on card, with seven small icons floating above them (a plate, a puff of breath, a sprout, running feet, an ear, a drop leaving a leaf, a mother hen with a chick)."
  },
  "intro": {
-  "hook": "Hold a dry moong seed in your palm. The seed does not move, does not eat and does not seem to breathe. Now push a toy car across the floor. It zooms. Which one is alive?",
-  "text": "Most people say the seed is alive. But ask them why, and it gets hard. The car moves, and the seed does not. A real car even drinks petrol, sucks in air and puffs out smoke. So what does a living thing do that a car never can? Scientists have a list of seven things to look for. In this lesson you will test every one of them, on a seed, a cloud and a car.",
+  "hook": "Hold a dry moong seed in your palm. The seed does not move, does not eat and does not seem to breathe. A real car moves, drinks petrol, sucks in air and puffs out smoke. Yet people say that the seed is alive and the car is not. Why? What can the seed do that a car never can?",
+  "again": "A car moves and burns fuel, and a dry seed seems to do nothing. Why is the seed the one who is alive?",
+  "answer": "One or two signs are not enough, so scientists look at all seven together. A car moves and burns fuel, but never grows, mends itself or makes a baby car. A dry seed is alive but resting. Given water, the seed feeds, respires, grows, senses which way is down and one day makes new seeds. A boiled seed looks the same and never sprouts.",
+  "text": " Scientists have a list of seven things to look for. In this lesson you will test every one of them, on a seed, a cloud and a car.",
   "art": "A child's open palm holding one green moong seed, next to a toy car zooming across a tiled floor, with a big question mark between them."
  },
  "outcomes": [

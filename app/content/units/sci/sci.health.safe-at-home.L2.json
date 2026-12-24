@@ -7,8 +7,10 @@
   "art": "A kitchen counter with a knife beside a cut tomato, a steaming pan on a stove and a heavy bag of rice on the floor, with a child and a grown-up looking at them."
  },
  "intro": {
-  "hook": "Press one finger gently on the back of your hand. Now press just as gently with the tip of a pencil. The push was the same. So why did the pencil feel sharper?",
-  "text": "Your finger is wide, so its push spreads out over your skin. The pencil tip is tiny, so the same push lands on one small spot. That is the whole secret of every sharp tool in your home. Today you will test thin edges and thick edges on soft dough. Then you will find out what hot things and heavy things do to a body, and how your body mends.",
+  "hook": "Press one finger gently on the back of your hand. Now press just as gently with the tip of a pencil. The push was the same. So why did the pencil feel sharper? And why does a knife cut a tomato, when a spoon pushed just as hard only dents it?",
+  "again": "A gentle push with a pencil tip feels sharper than the same push with a finger. Why? And why does a knife cut, when a spoon pushed just as hard only dents?",
+  "answer": "The push is the same, but the place it lands on is different. A finger or a spoon is wide, so the push spreads out. A pencil tip or a knife edge is tiny, so the whole push lands on one small place. Scientists call how hard a push presses on each small bit pressure. A sharp knife's edge is many times thinner than a hair, so even a gentle push becomes a very big pressure.",
+  "text": " Today you will test thin edges and thick edges on soft dough. Then you will find out what hot things and heavy things do to a body, and how your body mends.",
   "art": "A child's hand with a fingertip pressing on it, and beside it the same hand with a pencil tip pressing on it, each with a small arrow showing the same push."
  },
  "outcomes": [

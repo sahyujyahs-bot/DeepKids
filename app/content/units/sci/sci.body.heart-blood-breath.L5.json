@@ -7,7 +7,9 @@
   "art": "A girl holding a wet paintbrush over a tumbler of water, with two tumblers of brown and clear water on the table and a notebook sketch of a fish and a pair of lungs."
  },
  "intro": {
-  "hook": "Air has far more oxygen in it than water has. A fish lifted out of a pond is surrounded by oxygen. So why does the fish suffocate?",
+  "hook": "Air has far more oxygen in it than water has. A fish lifted out of a pond has oxygen all round them, much more than before. Yet most fish cannot get enough of it there, and soon die. Why can most fish not get oxygen from the air, when there is so much of it there?",
+  "again": "There is far more oxygen in air than in water. So why can most fish not get enough oxygen in the air?",
+  "answer": "A gill is a set of very thin plates full of blood, and oxygen crosses into the blood across their surface. In water each plate floats free, so water can flow between the plates. In air nothing holds the plates apart. The wet plates cling together, and most of their surface is lost. So too little oxygen can cross into the blood of most fish, even though the air holds plenty.",
   "text": "Every cell of every animal needs oxygen, and every animal has to bring that oxygen in from outside. A fish takes oxygen from water with gills. You take it from air with lungs. A grasshopper takes air in through small holes along the sides of the body, and the blood plays almost no part. These are different answers to one problem. In this lesson you will test a model gill and a model lung with your own hands. Then you will follow the oxygen into the blood and round the body, in your own body and in the bodies of other animals.",
   "art": "A split picture: a rohu fish under water with red gills showing behind an open gill cover, and the same kind of fish lying on a wet banana leaf with a large question mark above."
  },

@@ -7,8 +7,10 @@
   "art": "A tar road and a whitewashed wall side by side in strong sunshine, a phone held up to a TV remote showing a purple glow, and a small lamp far down the street looking dim."
  },
  "intro": {
-  "hook": "A tar road at noon is hot enough to burn bare feet (do not try it). A whitewashed wall beside it stays cool. The same Sun shines on both. Why is the road so hot? Where did the light go when it landed on the road?",
-  "text": "Light does not just let us see. It carries energy, and when a surface takes the light in, that energy turns into heat. A lamp far away looks dim for a different reason. Its light spreads out over a wider and wider space, so each patch of your eye gets less. In this lesson you will measure how fast a torch beam thins out, race ice cubes on black paper and white paper, and use a phone camera to catch light your eyes cannot see. You will also meet the long family of waves that light belongs to, from radio to X-rays.",
+  "hook": "A tar road at noon is hot enough to burn bare feet. Do not try it. A whitewashed wall beside the road stays cool. The same Sun shines on both. So why is the road so much hotter than the wall? And where did the light go when it landed on the road?",
+  "again": "The same Sun shines on a tar road and a white wall. Why is the road so much hotter? And where did the light go when it landed on the road?",
+  "answer": "Light is energy on the move, and the energy does not vanish when the light lands. A surface reflects some of the light, absorbs some and may let some through. The black road absorbs most of the sunlight, and that energy turns into heat. The white wall reflects most of the light away, so it warms slowly. The light on the road is gone, and its energy is still there as heat.",
+  "text": "Light does not just let us see. It does many other jobs around your home. In this lesson you will measure how fast a torch beam thins out, race ice cubes on black paper and white paper, and use a phone camera to catch light your eyes cannot see. You will also meet the long family of waves that light belongs to, from radio to X-rays.",
   "art": "A child in a dark room holding a torch toward squared paper on a wall, with the beam shown widening like a cone, and a bar of coloured light at the side labelled the family of light."
  },
  "outcomes": [

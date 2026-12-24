@@ -7,7 +7,9 @@
   "art": "A touch-me-not with half the leaves folded, a seedling bending to a window, and a brass instrument with a fine lever touching a leaf."
  },
  "intro": {
-  "hook": "Stand a potted plant, such as a money plant or tulsi, beside a window for two days. Do not touch the plant. Then look at the stems from the side. Which way are they leaning? Now ask yourself: how did they find out where the window was?",
+  "hook": "Stand a potted plant, such as a money plant or tulsi, beside a window for two days. Do not touch the plant. Then look at the stems from the side. Which way are they leaning? A plant has no eyes to find the window with, and no muscles to bend with. So how did the plant find out where the light was? And how did the stems bend?",
+  "again": "A plant left by a window for two days leans towards the light. A plant has no eyes and no muscles. How did the plant find out where the light was, and how did the stems bend?",
+  "answer": "A plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, and the ones for bending answer to blue light. In the seedlings tested, the tip senses the light and the bend forms lower down. A chemical messenger called auxin travels down from the tip, and in most plants tested more gathers on the shady side. The cells there grow longer, so the shoot curves towards the light.",
   "text": "A plant cannot turn their head to look. Yet the stems lean to the light, the roots go down into the dark, and a climbing gourd finds the pole. A plant is sensing many things at once and answering each one. Plant scientists have spent about 150 years working out how. Some of what they found is settled. Some of it is still argued over hotly, including the biggest question of all: is a plant only reacting, or is somebody there?",
   "art": "A tumbler of moong sprouts on a windowsill, all leaning the same way towards the glass."
  },

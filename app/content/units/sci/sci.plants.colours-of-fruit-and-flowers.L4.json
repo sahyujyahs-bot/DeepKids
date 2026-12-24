@@ -7,8 +7,10 @@
   "art": "A mango branch with one green and one yellow mango, a bulbul on the branch, a bee at a flower and a child looking up from below."
  },
  "intro": {
-  "hook": "Rub a pinch of turmeric on a white cloth. Now rub soap on the yellow stain. Why does the stain turn red?",
-  "text": "Nothing red was in the turmeric, and nothing red was in the soap. The yellow pigment of turmeric changed colour when its surroundings changed. Plants do this all the time, inside their own cells. A petal can turn from purple to blue in one morning. A green fruit can turn red in a week. Each colour in a plant is made, kept and changed by living cells. And each colour is seen by someone: a bee, a bird, a bat, a monkey or you. Today you find out how plants make their colours, and who is looking.",
+  "hook": "A mango hangs on the tree for weeks, green, hard and sour. Then, in a few days, the same mango turns yellow, soft and sweet. No one painted the fruit. Why does the tree keep the fruit green, hard and sour for so long? Where does the yellow come from? And who is meant to see the yellow?",
+  "again": "A mango stays green, hard and sour for weeks, and then turns yellow and sweet in a few days. Why does the tree keep the fruit green for so long, where does the yellow come from, and who is meant to see the yellow?",
+  "answer": "Green hides the unripe fruit among the leaves, and hardness and sourness guard the seed, who is not ready yet. When the seed is ready, the fruit's living cells take the green chlorophyll apart. Yellow and orange pigments that were hidden now show, and the cells build more. Starch is cut into sugar, and a scent is released. The ripe fruit is a message with a gift for animals: eat this, and carry my seeds away.",
+  "text": "A petal can turn from purple to blue in one morning. A green fruit can turn red in a week. Each colour in a plant is made, kept and changed by living cells. Today you find out how plants make their colours, and who is looking.",
   "art": "A white cloth with a yellow turmeric streak, half of the streak turned red where a bar of soap has rubbed over it."
  },
  "outcomes": [

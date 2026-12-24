@@ -3,12 +3,14 @@
  "title": "Many forces on one still thing: the resultant force, how supports share a load, and the forces hidden inside things at rest",
  "level": 5,
  "summary": {
-  "text": "A ruler hangs still from two rubber bands with a small bag on it, and when you slide the bag along, the ruler is still again. Has anything changed? In this lesson you count the forces on still things, and you replace many forces by one, called the resultant force. You find that 'still' says only that the resultant is zero, not how many forces there are, how big they are or how they are shared. Then you look for the forces hidden inside chains, arches, leaves, mountains and the air around you.",
+  "text": "A ruler hangs still from two rubber bands with a small bag on it, and when you slide the bag along, the ruler is still again. Has anything changed? In this lesson you count the forces on still things, and you replace many forces by one, called the resultant force. You find out what 'still' can tell you about the forces on a thing, and what it cannot. Then you look for the forces hidden inside chains, arches, leaves, mountains and the air around you.",
   "art": "A ruler hanging level from two rubber bands with a small cloth bag hung near one end, the band nearer the bag stretched longer than the other."
  },
  "intro": {
-  "hook": "Press your two palms together in front of your chest, as hard as you can. Your hands do not move. So is anything happening?",
-  "text": "Your arms are working hard, and your palms are squashed flat, yet nothing moves. Each hand pushes the other with the same force, so the two forces balance. A still thing can have large forces on it. Today you will learn to count those forces, to add them into one, and to find out how two rubber bands share a load between them.",
+  "hook": "A ruler hangs level from two rubber bands, one near each end. A small bag of coins hangs from the middle of the ruler, and nothing moves. Now the bag is slid along towards one end. The ruler hangs still again, and from across the room it looks just as it did before. What do you think has changed for the two rubber bands, if anything? And how can the ruler still hang just as still?",
+  "again": "A ruler with a bag on it hangs still from two rubber bands. Slide the bag towards one end, and the ruler is just as still. What has changed for the two bands, and how can the ruler be just as still?",
+  "answer": "The ruler is still, so the forces on it add up to zero both times. The pulls of the two bands always add up to the whole load. The band nearer the bag carries the larger share, so it stretches more, and the other band carries less. So the stillness looks the same while the sharing is different. Being still tells you the forces cancel, not how big they are or how they are shared.",
+  "text": "Press your palms together hard in front of your chest. Your arms work hard and your palms are squashed flat, yet nothing moves. Today you will learn to count the forces on a still thing and to add them into one. Then you will find out how two rubber bands share a load between them.",
   "art": "A child pressing two palms together, with two equal arrows pointing inward at the hands."
  },
  "outcomes": [

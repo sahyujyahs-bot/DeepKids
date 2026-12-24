@@ -7,8 +7,10 @@
   "art": "A steel plate with five small heaps in a row, each with a paper label: an ice cube in a small puddle, a runny spoonful of coconut oil, a soft blob of butter, a square of chocolate and a stub of white candle wax."
  },
  "intro": {
-  "hook": "A square of chocolate melts on your tongue in a minute. A candle sits on the shelf all summer and never melts. Both are solids. Why does one melt so easily and the other not at all?",
-  "text": "Ice, chocolate, butter and wax all melt in the end. But they do not melt at the same warmth. You are going to race them and find out which one melts first, and which one needs the most warmth. Then you will cool them down and see what happens.",
+  "hook": "A square of chocolate melts on your tongue in a minute. A candle sits on the shelf all through the hot summer and stays hard. Both are solids. Why does the chocolate melt so easily, when the candle does not melt?",
+  "again": "Chocolate melts on your tongue in a minute. A candle stays hard on the shelf all summer. Why?",
+  "answer": "A solid melts when it gets warm enough, and every solid melts at its own warmth. Chocolate melts a little below the warmth of your body, so your mouth is warm enough to melt it. Candle wax needs much more warmth, nearer the warmth of hot tea. A room in summer is not that warm, so the candle stays hard. Near a flame the wax melts too.",
+  "text": "You are going to race ice, chocolate, butter, coconut oil and candle wax, and find out which one melts first. Then you will cool them down and see what happens.",
   "art": "A child holding a square of chocolate in one hand and a white candle in the other, looking from one to the other."
  },
  "outcomes": [

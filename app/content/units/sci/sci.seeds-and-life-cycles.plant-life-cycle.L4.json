@@ -8,8 +8,10 @@
   "art": "Two paper bags on a kitchen counter. In one, a green mango leans on a spotted yellow banana. In the other, a green mango sits alone. A hand presses the first mango, which is soft."
  },
  "intro": {
-  "hook": "Take two hard green mangoes. Put one in a paper bag with a very ripe banana. Put the other in a paper bag alone. Wait four days and press both. The mango that sat with the banana is usually softer. The banana never touched it. So how could one fruit change the other?",
-  "text": "Ripening looks like something each fruit does alone, slowly, as time goes by. But a ripe fruit also sends out a gas that changes the fruit nearby. In this lesson you test that gas. You also find out why a leaf turns yellow, where a new money plant can grow roots, and how long different plants live. Some plants flower for a single season and some flower for hundreds of years. At the end you will see a plant's life as a whole, from the first leaf to the last.",
+  "hook": "Take two hard green mangoes. Put one in a paper bag with a very ripe banana. Put the other in a paper bag alone. Wait four days and press both. The mango that sat with the banana is usually softer. The banana and the mango never touched. So how could one fruit change the other? And why does a fruit turn soft and sweet at all?",
+  "again": "A hard green mango kept in a bag with a ripe banana turns soft sooner, though the two never touch. How can one fruit change another? And why does a fruit turn soft and sweet at all?",
+  "answer": "A ripe fruit gives off a gas called ethylene, which travels through the air. A raw fruit nearby senses the gas and starts to ripen, and the bag holds the gas close. Ripening happens when the seeds inside are ready to travel. The fruit turns soft, sweet, coloured and scented, and that signals to animals that the fruit is ready to eat. The animals carry the seeds away to new places.",
+  "text": "Ripening looks like something each fruit does alone, slowly, as time goes by. In this lesson you test whether that is true. You also find out why a leaf turns yellow, where a new money plant can grow roots, and how long different plants live. Some plants flower for a single season and some flower for hundreds of years. At the end you will see a plant's life as a whole, from the first leaf to the last.",
   "art": "A kitchen shelf with a ripe banana beside a mango, and faint wavy lines in the air between them, drawn as if you could see the gas."
  },
  "outcomes": [

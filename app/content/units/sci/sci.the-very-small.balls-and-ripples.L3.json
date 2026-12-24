@@ -3,12 +3,14 @@
  "title": "Balls and ripples: two ways things travel",
  "level": 3,
  "summary": {
-  "text": "Roll two marbles at each other and they bump, but two bumps sent along a rope towards each other pass straight through. Why are these so different? A ball goes along one path and can be counted. A ripple spreads out, and two ripples can add up or cancel. Then you meet a real puzzle: light and electrons do some things only a ball can do and other things only a ripple can do.",
+  "text": "Roll two marbles at each other and they bump, but two bumps sent along a rope towards each other pass straight through. Why are these so different? In this lesson you find out with marbles, a rope and a tray of water. Then you meet a real puzzle: light and electrons do some things only a ball can do and other things only a ripple can do.",
   "art": "A child kneeling on a floor with two marbles about to bump on one side and a long rope with two bumps travelling towards each other on the other side."
  },
  "intro": {
-  "hook": "Clap once. Your friend across the room hears it, and so does everyone else in the room. Now throw a ball across the room. Only one person can catch it. Why can a clap reach everyone and a ball reach only one?",
-  "text": "A ball and a clap both carry something from you to your friend. The ball goes as one thing along one path. The clap spreads out in every direction as a ripple in the air. Almost everything that travels does it in one of these two ways. Today you will find out how to tell them apart, with marbles, a rope and a tray of water. Then you will hear about tiny things that seem to travel both ways.",
+  "hook": "Clap once. Your friend across the room hears it, and so does everyone else in the room. Now throw a ball across the room. Only one person can catch it. Two friends can clap at the same moment, and both claps still arrive. But two balls thrown at each other bump and fall. Why do a clap and a ball travel so differently?",
+  "again": "A clap reaches everyone in the room, and two claps cross without bumping. A ball reaches one person, and two balls bump. Why do a clap and a ball travel so differently?",
+  "answer": "A ball travels as one thing along one path, so it arrives whole in one place. A clap is sound, which is a ripple in the air. A ripple spreads out in every direction, so it reaches everyone, while the air itself stays where it is. Two balls cannot be in the same place, so they bump. Two ripples cross the same place, add up there for a moment, and carry on unchanged.",
+  "text": "A ball and a clap both carry something from you to your friend, but they do not travel in the same way. Today you will find out how the two ways differ, with marbles, a rope and a tray of water. Then you will hear about tiny things that seem to travel both ways.",
   "art": "A girl clapping in the middle of a room with curved lines spreading to four listeners, and beside her a boy throwing one ball to one catcher."
  },
  "outcomes": [

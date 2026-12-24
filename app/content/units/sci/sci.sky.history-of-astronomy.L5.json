@@ -7,8 +7,10 @@
   "art": "A long table with people from different centuries and lands seated along it, some speaking and some with nobody turned towards them, under a night sky."
  },
  "intro": {
-  "hook": "Walk steadily across the room holding a small ball out at your side. Without stopping, let go. Where will the ball land: beside your foot, or behind you where you let go? Say your guess before you try.",
-  "text": "Most people guess 'behind'. For a very long time, some of the best astronomers in the world reasoned in the same way. If the Earth were turning, they said, anything let go would be left behind. The Class 4 lesson told who first said the Earth moves and how it was finally proved. This lesson asks a different question. Why were the people who were right so often not believed, and were the ones who doubted them being unreasonable?",
+  "hook": "In 499 CE the astronomer Aryabhata wrote that the Earth turns once a day. He was right. Yet for hundreds of years most of the leading astronomers of India did not accept it. They were careful people, and very good at their work. So why would careful people not believe an idea that was true? And how can anyone tell a true idea that is being ignored from an idea that is simply not true?",
+  "again": "Why would careful astronomers not believe a true idea for hundreds of years? And how can anyone tell an ignored true idea from one that is simply not true?",
+  "answer": "The evidence then favoured a still Earth: nobody feels motion, and dropped things seemed sure to be left behind. A ball let go while walking keeps its forward motion, but the ship test came only in 1640. Other true ideas waited because of who found them, their language, or lack of print or telescopes. Being ignored does not make an idea right. Two tests help, though neither is sure: what does the idea predict that could be checked, and does its author answer objections?",
+  "text": "The Class 4 lesson told who first said the Earth moves and how it was finally proved. In this lesson you meet the people who doubted, and you test one of their arguments yourself with a ball let go while walking. You also meet astronomers in Kerala, China, Madras and Odisha whose work the wider world did not hear of for a long time.",
   "art": "A child in mid-stride holding a small ball out to one side, about to let go, with a dotted question mark on the floor behind and another beside the foot."
  },
  "outcomes": [

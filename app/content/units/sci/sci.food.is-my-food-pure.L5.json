@@ -7,7 +7,9 @@
   "art": "Two glasses of water side by side on a kitchen counter, one with pale yellow powder settling at the bottom and clear water above, the other bright yellow all through."
  },
  "intro": {
-  "hook": "Pour a little milk into a steel tumbler and look at it. Smell it. If someone had added a quarter of a tumbler of water to the packet this morning, could you tell?",
+  "hook": "Pour a little milk into a steel tumbler. Look at it and smell it. Suppose someone had secretly added water to the packet this morning, to have more milk to sell. It would look and smell almost the same. How could anyone find out that something was added? Now suppose you test the milk and find nothing. What do you know for sure, and what do you still not know?",
+  "again": "Someone secretly adds something cheap to a food, and it looks the same. How could anyone find out? And if a test finds nothing, what do you know for sure, and what do you still not know?",
+  "answer": "An added thing is chosen because it looks like the food, so looking will not find it. A test uses one other way in which the two behave differently, such as dissolving, sinking or how a drop runs. Each test finds only one kind of added thing, and only above a certain amount. So a test can say that it found something. It can never say that nothing is there.",
   "text": "Most of what matters about food is hidden from our eyes, nose and tongue. That is what makes cheating possible. For as long as food has been sold, some sellers have mixed in cheaper things, and buyers and rulers have looked for ways to catch them. Today you become a tester. You will learn the tricks, the tests, the limits of the tests, and the honest answer to how worried a family needs to be.",
   "art": "A child peering closely into a steel tumbler of milk with a question mark above the tumbler."
  },

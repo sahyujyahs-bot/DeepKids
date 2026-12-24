@@ -7,8 +7,10 @@
   "art": "A phone lying flat on a wooden table showing three numbers, with one long arrow drawn through the table at a slant and a child turning the phone a quarter turn."
  },
  "intro": {
-  "hook": "Hold your palm a hand's width above the table. Between your palm and the table there is air. Is there anything else in that gap that you could measure?",
-  "text": "There is. In that gap the Earth's gravity has a strength you can put a number on. So does the Earth's magnetism, and so does the electric field of the air. Each has a direction too. Today you will measure one of these fields with a phone, and ask a hard question about the numbers you get. Then you will follow the idea of a field from a bookbinder's workshop in London to a fishing village in Kerala.",
+  "hook": "Hold your hand in the sunshine and feel the warmth. That sunlight left the Sun about eight minutes ago. On the way it crossed empty space, with no air and nothing to touch. For those eight minutes the warmth was not in the Sun any more, and it was not yet in your hand. So where was it all that time, and what carried it across?",
+  "again": "Sunlight takes about eight minutes to cross empty space from the Sun to your hand. Where is its warmth during those eight minutes, and what carries it across?",
+  "answer": "Light is a travelling electric and magnetic field. A field holds energy, so for those eight minutes the energy was in the field itself, in no object. The field also carries a push, because sunlight presses very slightly on whatever it lands on. This travelling field has left its source and goes on whatever the Sun does next. Most physicists count the field as real, though a few do the sums with charges alone.",
+  "text": "Hold your palm a hand's width above the table. In the gap between your palm and the table, the Earth's gravity has a strength you can put a number on. So does the Earth's magnetism, and so does the electric field of the air. Each has a direction too. Today you will measure one of these fields with a phone, and ask a hard question about the numbers you get. Then you will follow the idea of a field from a bookbinder's workshop in London to a fishing village in Kerala.",
   "art": "A child's hand held above a table, with faint arrows of three colours passing through the gap between the hand and the table."
  },
  "outcomes": [

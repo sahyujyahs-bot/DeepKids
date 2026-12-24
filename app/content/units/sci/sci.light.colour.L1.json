@@ -7,8 +7,10 @@
   "art": "A girl's hand holding a paintbrush over a steel plate with three blobs of paint, red, yellow and blue, and a fresh green patch where the yellow and blue meet."
  },
  "intro": {
-  "hook": "Here is yellow paint, and here is blue paint. There is no green paint. Can we make green anyway?",
-  "text": "Put a blob of yellow paint and a blob of blue paint on a plate. Ask your child what colour the two paints will make when stirred together, and why. Then let them stir. A green appears that was in neither pot. Where did it come from? This lesson finds out.",
+  "hook": "Here is a pot of yellow paint and a pot of blue paint. There is no green in either pot. Stir a little of each together, and green appears. How can two paints make a colour that neither of them had?",
+  "again": "Yellow paint and blue paint, stirred together, make green. How can two paints make a colour that neither of them had?",
+  "answer": "Sunlight and lamp light are made of many colours mixed together. Each paint soaks up some of that light and sends the rest back to our eyes. Yellow paint soaks up the blue part, and blue paint soaks up the red, orange and yellow parts. Together they soak up nearly everything except green, so green is the light that is left. Two paints soak up more light than one, so the mix is also darker.",
+  "text": "Put a blob of yellow paint and a blob of blue paint on a plate, and let your child stir them together. Listen to their idea, and ask why they think so. Today you will mix red, yellow and blue paints and see what each pair makes.",
   "art": "Two blobs of paint, one yellow and one blue, on a white plate, with a child's finger about to swirl them together."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "Two identical plastic bottles side by side at the top of a sloping board, one filled with sand and one with water, and a child crouching at the bottom to see which arrives first."
  },
  "intro": {
-  "hook": "Take two things that look the same from outside, such as two closed steel dabbas. Ask someone to put a spoon of rice in one while you look away. How many ways can you find out which one holds the rice, without opening either?",
-  "text": "You may have shaken them, weighed them in your hands, rolled them or spun them. Each time, you made the dabba move and read the answer from the movement. That is how people find out how things work. A toy is a good place to practise, because a toy does one thing clearly and nothing breaks if you try it a hundred times. Today you will test spinning, rolling, balancing and floating toys, and look for the rule behind each.",
+  "hook": "Take two plastic bottles of the same size. Pack one tight with sand, and fill the other to the top with water. The bottle of sand is the heavier one. Lay both on their sides at the top of a slope and let go of them together, without a push. Which bottle will reach the bottom first, and why?",
+  "again": "A bottle packed with sand and a bottle full of water roll down the same slope together. The bottle of sand is heavier. Which one reaches the bottom first, and why?",
+  "answer": "A rolling thing does two things at once, moving forward and turning, and its energy is shared between the two. The sand must turn round with its bottle, so a good part of its energy goes into turning. The water does not have to turn. The bottle slips round it, and the water mostly slides down. So the water bottle should reach the bottom first, though the sand bottle is heavier.",
+  "text": "People find out how things work by making a thing move and watching closely what it does. A toy is a good place to practise, because a toy does one thing clearly and nothing breaks if you try it a hundred times. Today you will test spinning, rolling, balancing and floating toys, and look for the rule behind each.",
   "art": "Two identical closed steel dabbas on a floor, a child's hands about to roll one of them, and a question mark drawn over each lid."
  },
  "outcomes": [

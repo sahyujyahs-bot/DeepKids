@@ -7,8 +7,10 @@
   "art": "Two sets of ripples crossing on a pond with a girl beside it holding a phone that shows two waves adding into a larger one."
  },
  "intro": {
-  "hook": "Stand where two ceiling fans hum on almost the same note. You hear a slow wah, wah, wah. Neither fan is going wah. So where does the wobble come from?",
-  "text": "The wobble is made where the two hums meet. When two waves meet they do not bounce off each other like balls. They add. Two high points together make a higher point. A high point and a low point together make a flat one. Today you will use this one idea four times. You will explain the wobble between two fans and a headphone that removes a hum. You will explain why a string rings only in certain patterns. You will also take a veena note apart into simple notes.",
+  "hook": "Stand in a room where two ceiling fans hum on almost the same note. Listen, and you hear a slow wah, wah, wah, as the hum grows louder and softer. Switch one fan off, and the other hums steadily. Neither fan is going wah by itself. So why do you hear the wobble when both are on?",
+  "again": "Two fans each hum steadily, on almost the same note. Together they make a slow wah, wah, wah. Why?",
+  "answer": "Sound travels as waves, and where two waves meet, their heights add. When the crests arrive together, the waves are in step and make a bigger wave, so the hum is louder. When crests arrive with troughs, the waves are out of step and cancel, so the hum is softer. The two hums differ a little in frequency, so their waves slip in and out of step again and again. The wobble is made where the waves meet, and neither fan makes it alone.",
+  "text": "Today you will find one idea about waves, and use it four times. You will explain the wobble between two fans and a headphone that removes a hum. You will explain why a string rings only in certain patterns. You will also take a veena note apart into simple notes.",
   "art": "Two ceiling fans with wavy lines leaving each, and in between the lines add into a slowly swelling wave."
  },
  "outcomes": [

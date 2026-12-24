@@ -7,8 +7,10 @@
   "art": "A glass tumbler covered with a square of clear polythene held by a rubber band, a small pool of water sitting on top, and a window with trees seen clearly through the plastic."
  },
  "intro": {
-  "hook": "Hold a clear polythene bag up to the window. You can see the trees and the sky through it. Now guess: if you pour water on it, will the water go through too?",
-  "text": "Most children guess yes. They think that if light can get through, water should get through too. You are going to test it. A property is what a material is like, such as waterproof or see-through. Every material has many properties. Some of them surprise us, so we test them.",
+  "hook": "Hold a clear polythene bag up to the window. You can see the trees and the sky through it. So light gets through the bag. Now think of a polythene bag full of water. Not a drop comes out. Light gets through the bag, and water does not. Why can one get through, when the other cannot?",
+  "again": "Light gets through a clear polythene bag, and water does not. Why can one get through, when the other cannot?",
+  "answer": "Water is a material made of tiny particles, and it can pass only where there is a gap or a hole. Polythene has no gaps, so water stays on top. Light is not a material and does not need a hole. Light can travel through some solid materials, such as clear plastic and glass. A tea strainer lets both through, because it has holes.",
+  "text": "You are going to test five materials from home, with light and with water. A property is what a material is like, such as waterproof or see-through. Every material has many properties. Some of them surprise us, so we test them.",
   "art": "A child holding a clear polythene bag up to a window, with a thinking bubble showing a drop of water."
  },
  "outcomes": [

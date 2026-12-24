@@ -7,8 +7,10 @@
   "art": "A cut-away picture of a city waste dump: a truck tipping waste at the top, layers of old waste below, and a thin dark stream of dirty water seeping down towards a well."
  },
  "intro": {
-  "hook": "The waste truck comes every morning, and the bin is empty again. Where is that waste tonight? Where will it be when you are fifty years old?",
-  "text": "People say they throw waste 'away'. But every peel, bottle and packet goes to a real place and stays made of the same atoms. Some of it rots within weeks. Some of it can be melted and made into new things. Some of it lies in a dump for hundreds of years, or is burnt and goes into the air. In this lesson you find out which waste does which, and why. You also find out what your own family's waste is made of.",
+  "hook": "A banana peel and a plastic bag are both waste. Put the peel in a compost pot, and in a few months nobody can find the peel. The plastic bag can still be a bag when you are fifty years old. Why does the peel rot, when the bag does not? And where has the peel gone?",
+  "again": "A banana peel rots in a few months, and a plastic bag can still be a bag after fifty years. Why does one rot and not the other? And where has the peel gone?",
+  "answer": "A plant made the peel, and decomposers such as fungi and bacteria can eat what living beings make. With plenty of air, they turn the peel into compost, carbon dioxide and water. So the peel is not destroyed, and its atoms are now in the soil and the air. In plastic, factories join the atoms into very long chains that almost no decomposer can cut. So the bag does not rot.",
+  "text": "People say they throw waste 'away'. But every peel, bottle and packet goes to a real place. Some of it rots within weeks. Some of it can be melted and made into new things. Some of it lies in a dump for hundreds of years, or is burnt and goes into the air. In this lesson you find out which waste does which, and why. You also find out what your own family's waste is made of.",
   "art": "A girl at a balcony watching a waste truck drive off down a street, with a dotted line running from the truck to a far grey hill of waste on the horizon."
  },
  "outcomes": [

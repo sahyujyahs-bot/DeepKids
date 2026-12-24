@@ -3,12 +3,14 @@
  "title": "Combination, decomposition, displacement, and the electrons underneath: oxidation and reduction",
  "level": 5,
  "summary": {
-  "text": "A cut apple turns brown in the air, and a slice dipped in lemon juice stays pale. What is the air doing to the apple, and what is the lemon doing to stop it? In this lesson you race four slices and find the answer. You look underneath and find electrons passing from one substance to another, in rusting, in burning, in a browning apple and in your own breathing.",
+  "text": "A cut apple turns brown in the air, and a slice dipped in lemon juice stays pale. What is the air doing to the apple, and what is the lemon doing to stop it? In this lesson you race four slices and find the answer. Then you look underneath, and find what rusting, burning, a browning apple and your own breathing have in common.",
   "art": "Four apple slices on a steel plate, one bare and brown, one wrapped, one wet and one shining with lemon juice and still pale, with a clock beside them."
  },
  "intro": {
-  "hook": "Look at an iron gate, a window grille or an old cycle chain. Find a patch of rust. Rub it with a finger and look at the red-brown powder. A magnet picks up iron filings easily. Would it pick up this powder as well as it picks up iron?",
-  "text": "Rust comes from iron, and it is no longer iron. It is a new substance with a new colour, and it crumbles where iron bends. Something from the air has joined the iron. In the Class 4 lesson on kinds of reactions, you sorted changes into joining, splitting, swapping and burning. Today you ask a deeper question. When substances change partners, what passes between them?",
+  "hook": "An iron gate left out in the rain slowly turns to red-brown rust. A cut apple left on a plate turns brown in less than an hour. Nobody touched the gate or the apple. They were only left in the air. What is the air doing to them? And why does an apple slice dipped in lemon juice stay pale?",
+  "again": "An iron gate rusts and a cut apple turns brown, only from being left in the air. What is the air doing to them? And why does a slice dipped in lemon juice stay pale?",
+  "answer": "About one-fifth of the air is oxygen. Oxygen joins with iron to make rust, and it takes electrons from substances in the cut apple, which become brown compounds. Both changes are oxidation, the same kind of reaction as burning and breathing. Lemon juice holds vitamin C, which gives up electrons very easily, so the oxygen takes them from the vitamin C first. Lemon juice is also acidic, and the enzyme that helps the browning works slowly in acid.",
+  "text": "Rust comes from iron, and it is no longer iron. It is a new substance with a new colour, and it crumbles where iron bends.  In the Class 4 lesson on kinds of reactions, you sorted changes into joining, splitting, swapping and burning. Today you ask a deeper question. When substances change partners, what passes between them?",
   "art": "A child's finger with red-brown rust powder on it beside a rusty window grille."
  },
  "outcomes": [

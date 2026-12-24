@@ -4,12 +4,14 @@
  "level": 4,
  "cards_mins": 20,
  "summary": {
-  "text": "A fish can feel ripples with her skin, and some snakes can sense the heat of a mouse. Do all animals sense the same world? In this lesson you will test how far round you can see, feel ripples with your hands, and guess an animal group from its sense.",
+  "text": "A fish, a frog, a snake, an owl and a dog can all be at one pond. Do all animals sense the same world? In this lesson you will test how far round you can see, feel ripples with your hands, and guess an animal group from its sense.",
   "art": "A pond at dusk with five animals around it: a fish under the surface with faint ripple lines reaching her sides, a python on a branch with glowing heat pits on her lips, a pigeon on a wall with a faint rainbow halo around her eyes, a frog on a leaf with a round eardrum, and a dog with a nose lifted into a visible scent trail."
  },
  "intro": {
-  "hook": "A barn owl sits on a beam in a granary with every light switched off. She hears a rat nibble ragi on the floor, drops silently, and catches him. She never needed to see him. How can an animal hunt well in complete darkness, and what other senses do animals have that we do not?",
-  "text": "People often say there are five senses: sight, hearing, smell, taste and touch. Animals with a backbone have those, and more. A fish has a line of tiny sensors along her sides that feel water move. Some snakes have pits that feel the heat of a warm body from a distance. Many birds see colours that people cannot see at all. In this lesson you look at the five groups of animals with a backbone: fish, amphibians, reptiles, birds and mammals. You ask what each group senses best, and how you can test a little of it with your own body.",
+  "hook": "It is evening at a village pond. A rohu swims in the muddy water, and a frog sits at the edge. A python lies on the bank, an owl sits in the tree above, and a dog walks past with you. All of you are at the same pond at the same moment. Do you all notice the same things there? What might one of you notice that the others miss, and why?",
+  "again": "A fish, a frog, a python, an owl, a dog and you are at the same pond. Do you all notice the same things? Why or why not?",
+  "answer": "They do not all notice the same things. A sense picks up only one kind of signal, such as light, sound, smell, heat or moving water. Each group has taken some senses much further than others, so each animal picks up a different part of the same place. The fish feels water move along her sides, the python senses warm bodies, and the owl hears tiny sounds in the dark. No animal senses all of the pond, and we do not either.",
+  "text": "People often say there are five senses: sight, hearing, smell, taste and touch. Animals with a backbone have those, and more.  In this lesson you look at the five groups of animals with a backbone: fish, amphibians, reptiles, birds and mammals. You ask what each group senses best, and how you can test a little of it with your own body.",
   "art": "A dark granary with a barn owl on a beam, her heart-shaped face turned towards a small rat on the floor, and faint curved sound lines going from the rat to the owl's ears."
  },
  "outcomes": [

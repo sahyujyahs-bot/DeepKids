@@ -3,12 +3,14 @@
  "title": "The pH scale, stomach acid and antacids: why does the burning go away?",
  "level": 4,
  "summary": {
-  "text": "Your stomach makes strong acid, so why does a spoonful of antacid stop the burning? In this lesson you will test which powder cancels the same acid with the fewest scoops, find out if fruit salt is an acid or a base, and place liquids on the pH ladder.",
+  "text": "Your stomach makes strong acid, so why does it only sometimes burn, and how does a small tablet stop the burning? In this lesson you will race four powders against a glass of pretend stomach acid. You will find out if fruit salt is an acid or a base, and place liquids on the pH ladder.",
   "art": "A glass of pink cabbage-water acid with a hand adding a scoop of white powder, and the colour turning purple in a row of four glasses beside it."
  },
  "intro": {
-  "hook": "After a big wedding feast, a grown-up chews a white tablet, and the burning in their chest goes away within minutes. The burning is in the chest, but the tablet goes down into the stomach. So how did it stop the burn?",
-  "text": "A burning in the chest after a meal is called heartburn. It has nothing to do with the heart. Acid from the stomach has splashed up into the food pipe, and the food pipe has no shield against it. A tablet that stops the burning must change that acid. In this lesson you make a glass of 'stomach acid' with vinegar and cabbage water. You also learn to read the pH scale with real numbers, and you find out why the stomach does not burn itself.",
+  "hook": "Your stomach makes a strong acid, and most days you feel nothing at all. But after a big wedding feast, a grown-up feels a burning in the chest. They chew a white tablet, and within minutes the burning is gone. Why did the acid burn this time, when most days it does not? And how did a small tablet stop it?",
+  "again": "Your stomach makes a strong acid, and most days you feel nothing. Why does it sometimes burn in the chest after a big meal? And how does a small white tablet stop the burning?",
+  "answer": "The stomach makes strong acid on purpose, to kill germs and help break down food. The stomach wall is safe because a coat of mucus holds a base that neutralises the acid. The food pipe has no such coat, so acid that splashes up burns it. The tablet is an antacid, which is a base. It reacts with the acid and uses some of it up, but the stomach goes on making more.",
+  "text": "A burning in the chest after a meal is called heartburn. It has nothing to do with the heart. In this lesson you make a glass of 'stomach acid' with vinegar and cabbage water. You also learn to read the pH scale with real numbers, and you find out why the stomach does not burn itself.",
   "art": "A grown-up at a wedding feast table with a banana-leaf plate, holding a hand to the chest and chewing a white tablet, with a glass of water nearby."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A steel tray of water with two sets of ripples: wide-spaced rings on the left from slow taps, and close-spaced rings on the right from fast taps, with a small washer pendulum hanging above and a star with a beam in the night sky behind."
  },
  "intro": {
-  "hook": "Tie a washer to a thread and let it swing. Now pull it back much further and let it swing again. Does the wide swing take longer, or the same time? Most people say longer. Count the swings and find out.",
-  "text": "The wide swing takes the same time as the narrow one. A pendulum keeps its own beat, and only its length changes it. The same idea sits inside every wave. Whatever starts a wave sets how often the waves come. What the wave travels through sets how fast it goes. Put the two together and you can predict how far apart the crests will be. In this lesson you count swings, tap ripples in a tray, and follow the rule from a bucket of water all the way out to radio, light and the stars.",
+  "hook": "Fill a tray with water. Tap the water with one finger, about once every second. Rings spread out to the edge of the tray. Now tap much faster. The rings do not reach the edge any sooner. But now they sit much closer together. Why does tapping faster crowd the rings closer together, when it does not make them travel any faster?",
+  "again": "You tap a tray of water faster. The rings travel no faster, but they sit closer together. Why?",
+  "answer": "Your finger sets how often a new ring is made. The water sets how fast each ring travels, and tapping faster does not change that. When you tap faster, each ring has travelled a shorter way before the next ring starts. So the rings sit closer together. The gap between rings is the speed of the rings divided by the number of taps each second.",
+  "text": "Before the ripples, you will swing a washer on a thread. You will find out what decides how often the washer swings. In this lesson you count swings, tap ripples in a tray, and follow the rule from a bucket of water all the way out to radio, light and the stars.",
   "art": "A child holding a stopwatch beside a washer on a thread swinging in front of a door frame, with a faint dotted arc showing a wide swing and a narrow swing taking the same time."
  },
  "outcomes": [

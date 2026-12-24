@@ -3,12 +3,14 @@
  "title": "The molecules of life: sugars, starch, fats and proteins in your food",
  "level": 4,
  "summary": {
-  "text": "A grain of rice is not sweet, and a spoon of sugar is. Yet rice is made almost entirely of sugar units joined in long chains. How can the same units make two such different foods? In this lesson a grown-up puts a drop of iodine on foods from your kitchen, and you find out which ones hold starch. Then you meet the three families of molecules that build every meal and every living body: sugars and starch, fats, and proteins.",
+  "text": "A grain of rice is not sweet, and a spoon of sugar is. Yet rice is made almost entirely of the same small units as sugar. How can the same units make two such different foods? In this lesson a grown-up puts a drop of iodine on foods from your kitchen, and you find out which ones hold starch. Then you meet the three families of molecules that build every meal and every living body: sugars and starch, fats, and proteins.",
   "art": "A steel plate with rice, dal, a groundnut, a slice of potato, a spoon of sugar and a drop of oil, each with a small magnifying circle showing a different chain or blob of molecules."
  },
  "intro": {
-  "hook": "Put one grain of raw rice and one grain of sugar on your palm. They are both small, hard and white. Your tongue can tell them apart at once. Can your eyes?",
-  "text": "Your eyes cannot see why one is sweet and the other is not. The difference is in how each is built, far below what eyes can see. Food is made of tiny units joined together in different ways. The way they are joined decides the taste, the feel and what the food does in a body. Today you will use a test that shows one kind of joining with a change of colour.",
+  "hook": "Put a pinch of sugar on your tongue, and it is sweet at once. A spoon of plain rice is not sweet at all. Now here is the surprise. When scientists take a dry grain of rice apart, they find that most of the grain is built from tiny pieces of sugar. So why is rice not sweet, when it is built from sugar?",
+  "again": "A grain of rice is built mostly from tiny pieces of sugar. So why is rice not sweet?",
+  "answer": "Sugars are small molecules, and they fit the sensors on the tongue that signal sweetness. In rice, a plant has joined hundreds or thousands of glucose units end to end into a long chain called starch. A starch chain is far too big to fit the sweetness sensors, so rice is not sweet. The units are the same, and the way they are joined makes the difference.",
+  "text": "Today you will find out what food is built from, far below what eyes can see. A grown-up will put a drop of iodine on foods from your kitchen, and you will watch for a change of colour.",
   "art": "A child's open palm with one rice grain and one sugar crystal, and a question mark between them."
  },
  "outcomes": [

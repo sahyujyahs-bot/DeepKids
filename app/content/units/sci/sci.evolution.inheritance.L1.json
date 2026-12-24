@@ -7,8 +7,10 @@
   "art": "A child sitting on a kitchen floor with an open pea pod in one hand and a row of green peas of different sizes on a white sheet, with a grandmother shelling peas beside her."
  },
  "intro": {
-  "hook": "Hold a pea pod in your hand. Before you open it, guess: are all the peas inside the same?",
-  "text": "Every person is like other people in many ways. We all have two eyes, a nose and a beating heart. And every person is a little different. Some of your features are like one parent's, some are like your other parent's, and some are all your own. In this lesson we open pea pods, the homes of pea plant babies. Then we look at family photos, to see which features children get from their parents.",
+  "hook": "Think of two sisters you know, or a sister and a brother. They have the same mother and the same father. They look a bit alike, and still you can tell them apart at once. Why do children of the same parents look alike? And why do they not look exactly the same?",
+  "again": "Why do children of the same parents look alike? And why do they not look exactly the same?",
+  "answer": "Children get features from their mother and from their father, so sisters and brothers look like their family. But each child gets a different mix of the parents' features. One sister may get Amma's nose, and her brother may get Appa's nose. Each child also grows in their own way. Peas in one pod are alike, yet each pea sat in their own spot and grew to a different size.",
+  "text": "Every person is like other people in many ways. We all have two eyes, a nose and a beating heart. And every person is a little different.  In this lesson we open pea pods, the homes of pea plant babies. Then we look at family photos, to see which features children get from their parents.",
   "art": "A child's hand holding a closed green pea pod up to the light, so the round shapes of the peas show through the skin."
  },
  "outcomes": [

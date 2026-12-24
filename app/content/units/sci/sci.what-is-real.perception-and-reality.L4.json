@@ -3,12 +3,14 @@
  "title": "Perception and reality: Plato's cave, what a shadow leaves out, and whether the world is exactly as we see it",
  "level": 4,
  "summary": {
-  "text": "A ball, a steel tumbler and a plate can all throw the same round shadow on a cloth. If the shadow were all you had ever seen, what would you say the world is made of? In this lesson you sit in front of a hung cloth, like a prisoner in Plato's cave, and try to name things from their shadows alone. You find out how much a true view can leave out, and how a second view helps. Then you ask the same of your eyes, a bee's eyes and the instruments of science: is the world exactly as we see it?",
+  "text": "A ball, a steel tumbler and a plate can all throw the same round shadow on a cloth. If the shadow were all you had ever seen, what would you say the world is made of? In this lesson you sit in front of a hung cloth, like a prisoner in Plato's cave, and try to name things from their shadows alone. You find out how much you can tell from one shadow, and what changes after a quarter turn. Then you ask the same of your eyes, a bee's eyes and the instruments of science: is the world exactly as we see it?",
   "art": "A child sitting facing a wall with her back to a torch, looking at a round shadow, while behind her a grown-up holds up a steel tumbler end-on in the torch beam."
  },
  "intro": {
-  "hook": "Put a spoon into a tumbler of water and look from the side. The spoon looks bent at the water line. Run your finger down it. Is the spoon bent or straight? Which do you believe, your eye or your finger, and why?",
-  "text": "Your eye says bent and your finger says straight. You probably trust the finger, and you are right to: take the spoon out and it is straight. So here is a case where how a thing looks and how it is have come apart. Was your eye lying? No. Light really does change direction as it leaves water, and your eye reported that faithfully. Today you will look for other places where what we see and what is there are not the same, and ask how we can tell.",
+  "hook": "Put a spoon into a tumbler of water and look from the side. The spoon looks bent at the water line. Run your finger down it, and it feels straight. Your eye says one thing and your finger says another. Why does a straight spoon look bent? And if a thing can look one way and be another, how can we find out how it really is?",
+  "again": "Why does a straight spoon look bent in water? And if a thing can look one way and be another, how can we find out how it is?",
+  "answer": "Light bends as it leaves water, and the eye reports truly the light that arrives. So the spoon was straight, and what changed was the path of the light. A view can be true and still leave something out, as one round shadow fits a ball, a tumbler and a plate. We check by comparing views: touch with sight, other people, and instruments. Science has no final definition of real.",
+  "text": " Today you will look for other places where what we see and what is there are not the same, and ask how we can tell.",
   "art": "A plastic tumbler of water with a spoon that appears broken at the water line, and a finger sliding down the handle."
  },
  "outcomes": [

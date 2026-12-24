@@ -7,8 +7,10 @@
   "art": "Two steel plates side by side on wet cloths: one with green moong seeds that all have white roots, one with dark, soft moong seeds and no roots, and a freezer door open behind them."
  },
  "intro": {
-  "hook": "A scientist in the United States worked on a lotus seed from a dry lake bed in China. The seed was about 1,300 years old. She filed a small cut in the hard coat and put the seed in water. Soon the seed had a green shoot. How can a seed stay alive for 1,300 years?",
-  "text": "The scientist was Jane Shen-Miller, and she reported the lotus seed in 1995. The seed had done almost nothing for all those years. They had not grown, and they had hardly used any food. Then water reached the young plant inside, and the seed germinated like a seed from last year. In this lesson you find out what keeps a dry seed alive. You put dry seeds and soaked seeds in the freezer. You dry seeds again after they have started to wake. Then you see how seed banks use the same science to keep seeds safe.",
+  "hook": "A scientist in the United States worked on a lotus seed from a dry lake bed in China. The seed was about 1,300 years old. She filed a small cut in the hard coat and put the seed in water. Soon the seed had a green shoot. You could not live a week without water. How can a seed stay alive for 1,300 years, with nothing to eat or drink?",
+  "again": "How can a seed stay alive for 1,300 years, with nothing to eat or drink?",
+  "answer": "A seed dries out on purpose while ripening, and a stored seed holds very little water. The embryo fills their cells with sugars and proteins that set hard like glass. In this glassy state the reactions of life almost stop, so the seed uses almost no food. When water comes back, the reactions start again. A lotus seed's coat keeps water out until the coat is cut.",
+  "text": "The scientist was Jane Shen-Miller, and she reported the lotus seed in 1995. When water reached the young plant inside, the seed germinated like a seed from last year. In this lesson you find out what keeps a dry seed alive. You put dry seeds and soaked seeds in the freezer. You dry seeds again after they have started to wake. Then you see how seed banks use the same science to keep seeds safe.",
   "art": "A dark brown, oval lotus seed with a small filed cut in the coat, lying in a shallow dish of water with a short green shoot coming out."
  },
  "outcomes": [

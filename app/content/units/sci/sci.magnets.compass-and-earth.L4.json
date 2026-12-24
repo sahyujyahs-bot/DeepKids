@@ -7,8 +7,10 @@
   "art": "A steel bowl of water with a needle floating on a small leaf, pointing along a dotted north-south line, and a faint drawing of the Earth with curved field lines behind it."
  },
  "intro": {
-  "hook": "Stand in the middle of a room with your eyes shut. Turn round three times. Now point north, without opening your eyes. How sure are you?",
-  "text": "Most people cannot do it. Yet a sewing needle can, after you stroke it with a magnet and let it float. It will find the same line every time, in any room, by day or by night. Today you will make that needle compass and try to catch it out. You will spin it, move it and bring things near it. A needle is sharp, so a grown-up handles it with you.",
+  "hook": "Stand in a room with your eyes shut and turn round three times. Now try to point north. It is hard to be sure. A compass needle does it every time, in any room, by day or by night, and nothing touches the needle. So what turns the needle to the north? And why does a steel spoon held near it make the needle point somewhere else?",
+  "again": "Nothing touches a compass needle. So what turns it to the north? And why does a steel spoon held near it make it point somewhere else?",
+  "answer": "The Earth has a magnetic field, and that field is present in every room. The needle is a small magnet, and it turns to line up with the field at the spot where it sits. The field pushes the needle's two ends opposite ways, equally hard, so the needle turns and does not sail north. The Earth's field is weak. A steel spoon near a magnet becomes a weak magnet, so the needle shows the Earth's field and the spoon's added together.",
+  "text": "A sewing needle can do it too, after you stroke it with a magnet and let it float. Today you will make that needle compass and try to catch it out. You will spin it, move it and bring things near it. A needle is sharp, so a grown-up handles it with you.",
   "art": "A child with eyes shut pointing one way, and beside her a bowl with a floating needle pointing a different way."
  },
  "outcomes": [

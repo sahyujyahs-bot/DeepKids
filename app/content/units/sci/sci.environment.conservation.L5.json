@@ -7,8 +7,10 @@
   "art": "A forest edge with a tiger's pugmark in soft mud in the foreground and a village with fields in the distance."
  },
  "intro": {
-  "hook": "Tear a sheet of old newspaper into twenty pieces. Now put it back exactly as it was.",
-  "text": "You can lay the pieces side by side until the page looks whole from across the room. Close up, it is twenty pieces and not one sheet. Some things, once taken apart, can be gathered again and still not be what they were. Today we ask which parts of a land grow back, which can be gathered but not restored, and which are gone when they are used. Then we ask the harder question: when people disagree about a forest or a hill, who should decide?",
+  "hook": "Tear a sheet of old newspaper into twenty pieces. Lay the pieces side by side. All the paper is still there. Now think of an old forest that people cleared. Later they plant one new tree for every tree they cut, and from far away the land looks green again. Has the forest come back? What do you think might still be missing, and why?",
+  "again": "People clear an old forest, and later plant one new tree for every tree they cut. Has the forest come back? What might still be missing, and why?",
+  "answer": "Putting back the same amount does not bring back the thing itself. In the Biscuit Mine the crumbs filled the outline and weighed nearly the same, but they were not one biscuit. A forest is many kinds of living beings joined together, on soil that takes centuries to form. A replanted forest of one kind of tree usually holds far fewer kinds of living beings. A kind of living being who has died out never comes back.",
+  "text": " Today we ask which parts of a land grow back, which can be gathered but not restored, and which are gone when they are used. Then we ask the harder question: when people disagree about a forest or a hill, who should decide?",
   "art": "A sheet of newspaper torn into pieces and pushed back together on a table, with the tear lines still showing."
  },
  "outcomes": [

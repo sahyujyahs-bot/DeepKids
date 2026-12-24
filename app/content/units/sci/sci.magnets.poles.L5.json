@@ -7,8 +7,10 @@
   "art": "Three different magnets on a table (a bar, a dark ring and a flat fridge magnet), each beside a short chain of paper clips, a ruler and a notebook."
  },
  "intro": {
-  "hook": "Hang a steel paper clip from a magnet. Now slide one sheet of paper between them. The clip still hangs. Slide in five sheets, then ten. At what number does the clip fall? And at which sheet did the magnet stop touching the clip?",
-  "text": "Earlier lessons on poles showed that a magnet has a north and a south pole, and that the space around a magnet is filled by a magnetic field. This lesson asks how strong a magnet is, which is a harder question than it sounds. A magnet can be strong at holding and poor at reaching. So a fair comparison must say exactly what is being measured. You then use iron filings to see the shape of a field. Last, you ask the oldest question about magnets: how does one thing move another without touching?",
+  "hook": "Take two magnets. The small round one grips a steel clip hard, and you have to tug to get the clip off. But the clip jumps to it only from very close. The long bar magnet does not grip as hard. Yet a clip jumps to it from three fingers away. Which of the two is the stronger magnet? How would you decide, and why?",
+  "again": "One magnet grips a clip harder. Another makes a clip jump from farther away. Which is the stronger magnet, and how would you decide?",
+  "answer": "There is no single answer, because strong can mean strong at holding or strong at reaching. Before testing, a scientist says which meaning she is using. A fair test changes only the magnet, keeps everything else the same, and is done three times. Different ways of measuring can put the same magnets in a different order. How far a magnet reaches also comes from how far apart its poles are.",
+  "text": "Earlier lessons on poles showed that a magnet has a north and a south pole, and that the space around a magnet is filled by a magnetic field. This lesson asks how strong a magnet is, which is a harder question than it sounds.  You then use iron filings to see the shape of a field. Last, you ask the oldest question about magnets: how does one thing move another without touching?",
   "art": "A magnet held above a stack of paper sheets with a paper clip hanging underneath the stack."
  },
  "outcomes": [

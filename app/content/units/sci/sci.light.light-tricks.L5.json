@@ -3,12 +3,14 @@
  "title": "Light as a wave: why a disc shows rainbows, how light added to light can make darkness, and what a hologram stores",
  "level": 5,
  "summary": {
-  "text": "Look at a far street lamp through a thin cloth, and one lamp becomes a cross of small coloured lamps. Why does a finer cloth give a wider cross? In this lesson you test cloths of different weaves and find that light spreads after a gap, as every wave does. You see how waves from many gaps add in some directions and cancel in others, which is how a music disc, a peacock feather and a soap film get their colours. Then you follow the same idea to the picture that showed the shape of DNA, to holograms, and to the open question of what light is.",
+  "text": "Look at a far street lamp through a thin cloth, and one lamp becomes a cross of small coloured lamps. Why does a finer cloth give a wider cross? In this lesson you test cloths of different weaves and count the spots each one gives. You find out how a music disc, a peacock feather and a soap film get their colours with no paint or dye. Then you follow the same idea to the picture that showed the shape of DNA, to holograms, and to the open question of what light is.",
   "art": "A child holding a thin cloth up to one eye and looking at a small far lamp, which appears as a cross of small coloured spots."
  },
  "intro": {
-  "hook": "Hold two fingers close together in front of one eye, with a thin crack between them, and look through the crack at a bright wall. Do you see thin dark lines inside the crack? There is nothing in the crack. So what are the lines made of?",
-  "text": "The dark lines are places where light has cancelled light. That can only happen if light is a wave. Today you look at a small lamp through cloth, and measure how the weave changes what you see. The pattern you get is the same kind of pattern that scientists use to find the shape of molecules. Never use the Sun or a laser for any of this. A small torch across the room, or a far street lamp, is the right light.",
+  "hook": "At night, hold a thin cotton handkerchief or dupatta close to one eye. Look through it at one far street lamp. You do not see one lamp. You see a cross of many small lamps, and each has blue on its inner side and red on its outer side. The cloth is only threads and gaps, and it has no such colours. Why do you see many coloured lamps where there is only one?",
+  "again": "Look at one far street lamp through a thin cloth, and you see a cross of many small coloured lamps. Why?",
+  "answer": "Light is a wave, and a wave spreads out after it passes a narrow gap. The cloth has many evenly spaced gaps, and the light spreading from all of them overlaps. In a few directions the waves arrive in step and add, which gives the extra spots, and elsewhere they cancel. Red light has a longer wave than blue, so red spreads more and each spot shows colours. Closer threads make the cross wider.",
+  "text": "Today you look at a small lamp through three cloths, and count how the weave changes what you see. The pattern you get is the same kind of pattern that scientists use to find the shape of molecules. Never use the Sun or a laser for any of this. A small torch across the room, or a far street lamp, is the right light.",
   "art": "Two fingers held close in front of an eye, with thin dark lines drawn inside the narrow bright crack between them."
  },
  "outcomes": [

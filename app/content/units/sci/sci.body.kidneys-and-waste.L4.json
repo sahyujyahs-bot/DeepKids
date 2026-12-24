@@ -3,12 +3,14 @@
  "title": "How your body gets rid of waste: kidneys, breath and sweat",
  "level": 4,
  "summary": {
-  "text": "Your body makes waste that must leave, and kidneys give most of it back to the body first. How can a filter do that? In this lesson you will find your kidneys, test what three different filters hold back, and play a sorting game on how waste leaves.",
+  "text": "Your body makes waste that must leave, but in your blood the waste is mixed with things you need. How do the kidneys send one out and keep the other? In this lesson you will find your kidneys, test what three different filters hold back, and play a sorting game on how waste leaves.",
   "art": "A child drinking water from a steel tumbler, with a see-through view of two bean-shaped kidneys in her lower back joined by two thin tubes to a small bladder."
  },
  "intro": {
-  "hook": "You drink clear water, pale buttermilk and brown tea. Yet your urine is always some shade of yellow. Where does the yellow come from, and what else is leaving with it?",
-  "text": "Urine is made from your blood, by your two kidneys. The yellow is a waste left over when old red blood cells are broken down. Urine also carries a waste called urea, which your body makes when it uses protein. Your lungs and your skin remove waste too. In this lesson you find your kidneys with your thumbs. Then you pour salty tea with flour in it through three filters. You find out what a filter can hold back, and what the kidneys must do after filtering.",
+  "hook": "Stir sugar into tea and pour the tea through a strainer. The strainer catches the leaves, but the sugar goes through with the tea. Your blood carries sugar and salt that your body needs. Mixed in with them are wastes that must leave, and they are just as small. Your two kidneys clean your blood all day. How can they send the wastes out and still keep the sugar and salt?",
+  "again": "In your blood, useful sugar and salt are mixed with wastes that are just as small. How can your kidneys send the wastes out and still keep the sugar and salt?",
+  "answer": "The kidney does not pick the wastes out. First its filters let water and everything small out of the blood: salt, sugar and urea together. Blood cells and large proteins are too big, so they stay in the blood. Then a long tube takes back all the sugar and nearly all the water and salt. What is not taken back, such as much of the urea, leaves as urine, so the kidney does not have to recognise a waste.",
+  "text": "Urine is made from your blood, by your two kidneys. Urine carries a waste called urea, which your body makes when it uses protein. Your lungs and your skin remove waste too. In this lesson you find your kidneys with your thumbs. Then you pour salty tea with flour in it through three filters. You find out what a filter can hold back, and what it lets through.",
   "art": "A steel tumbler of water, a tumbler of buttermilk and a tumbler of tea in a row, with an arrow leading to a question mark coloured pale yellow."
  },
  "outcomes": [

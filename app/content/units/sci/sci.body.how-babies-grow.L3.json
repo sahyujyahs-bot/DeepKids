@@ -3,12 +3,14 @@
  "title": "How a baby grows: from one cell to birth",
  "level": 3,
  "summary": {
-  "text": "Every person began as one tiny cell. How does one cell become a baby? In this lesson you will watch dough double to see cells multiply, test whether water protects an egg, make a growing fruit line, and play a game of the forty weeks before birth.",
+  "text": "Every person began as one tiny cell. How does one cell become a baby? In this lesson you will split a ball of dough again and again, and test whether water protects an egg. You will also make a growing fruit line, and play a game of the forty weeks before birth.",
   "art": "A curved path of pictures from left to right: one round cell, two cells, a ball of cells, a curled tiny baby, a bigger baby floating in the womb, and a newborn held against a grown-up's chest."
  },
  "intro": {
-  "hook": "Look at your hand. Spread your fingers wide. Once, your whole body, with its hands, eyes, bones and brain, was one single cell. That cell was smaller than the full stop at the end of this sentence. Where did all the rest of you come from?",
-  "text": "Put a grain of salt on a dark plate and look at it closely. You began even smaller than that, as one cell. A cell is the smallest living building block of a body. Now you are made of about 30 trillion cells. Every one of them came from that first cell.",
+  "hook": "Look at your hand. Spread your fingers wide. Once, your whole body was one single cell, a living speck smaller than the full stop at the end of this sentence. That speck had no hands, no eyes, no bones and no heart. So how did a baby with all of those come out of one tiny cell?",
+  "again": "You began as one tiny cell with no hands, no eyes and no heart. How did a baby with all of those come out of that one cell?",
+  "answer": "The first cell splits into two, and each of those splits again and again, so one cell becomes many. As the cells multiply they become different kinds, such as skin, bone and heart cells. Every cell has the same instruction book, called DNA, and each kind reads different pages. No ready-made baby is hidden in the first cell, and the parts form one after another. The cells can grow because food and oxygen come from the mother's blood.",
+  "text": "Put a grain of salt on a dark plate and look at it closely. You began even smaller than that, as one cell. A cell is the smallest living building block of a body. In this lesson you will find out how a whole baby is made from that one cell.",
   "art": "A child's open hand next to a dark plate with a single grain of salt on it, and a glowing circle showing one round cell even smaller than the grain."
  },
  "outcomes": [

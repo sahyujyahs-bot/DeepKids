@@ -7,8 +7,10 @@
   "art": "A groundnut on a hairpin burning with a small flame under a steel tumbler of water, with a thermometer standing in the tumbler and a packet of groundnuts with its nutrition table beside it."
  },
  "intro": {
-  "hook": "A groundnut burns like a tiny candle, but a grain of rice does not. What does a groundnut have inside that a grain of rice has much less of?",
-  "text": "The food on your plate is fuel for your body, the way wood is fuel for a stove. Scientists measure that fuel in kilocalories. In this lesson you burn real foods under a tumbler of water and measure the heat they give out. You cook rice and weigh it before and after. Then you read the label on a packet, and find out what its numbers say and what they leave out.",
+  "hook": "A grown-up lights a groundnut, and it burns with a small flame, like a tiny candle. The flame is hot enough to warm a tumbler of water. You eat groundnuts too, and no flame burns inside you. Yet your body is warm, and you can run and jump. How does your body get the energy out of a groundnut without a flame?",
+  "again": "A groundnut can burn with a flame and warm water. Inside you there is no flame, yet you are warm and you can run. How does your body get the energy out of food?",
+  "answer": "Food is fuel. When a groundnut burns, it joins with oxygen and gives out its stored energy as heat, fast and in one step. A living cell releases the same energy from sugar in many small steps, using oxygen. Some of that energy is caught for moving and building, and the rest warms the body. A flame and a cell end with the same carbon dioxide and water, so the total energy is the same.",
+  "text": "Scientists measure the energy in food in kilocalories. In this lesson you burn real foods under a tumbler of water and measure the heat they give out. You cook rice and weigh it before and after. Then you read the label on a packet, and find out what its numbers say and what they leave out.",
   "art": "Two small heaps side by side on a steel plate, a few groundnuts and a spoonful of raw rice, with a lit match held above the groundnuts."
  },
  "outcomes": [

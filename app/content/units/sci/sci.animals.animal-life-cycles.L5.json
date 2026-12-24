@@ -7,8 +7,10 @@
   "art": "Three small scenes side by side: a cicada climbing out of a hole under a tree at dusk, a red salmon leaping up a waterfall, and a tiny bell-shaped jellyfish with a curved arrow pointing back to a small polyp on a rock."
  },
  "intro": {
-  "hook": "Think of a cicada, a mayfly, a hen, an elephant and yourself. Which one spends the biggest share of life as a youngster? Say what you think, and why.",
-  "text": "Most people pick the elephant or the human, because our childhoods feel long. In the first activity, Life Bars, you draw each life as a bar and measure the answer. Then you meet three animals whose life cycles seem strange to us. For each one you ask the same question. What dangers and what food would make this way of living work?",
+  "hook": "In one part of America lives a cicada, an insect who sings loudly from the trees. The young live under the ground for seventeen years. Then millions of them climb out together, within a few evenings. They have no sting and no poison, and they cannot get away fast. Birds, squirrels and dogs eat as many as they can. Why would it help these cicadas to wait so long, and then all come out at once?",
+  "again": "Some cicadas live under the ground for seventeen years, and then millions come out within a few evenings. Why would that help them?",
+  "answer": "A bird can eat only so many cicadas in a day. When millions come out together, the predators eat until they are full, and most cicadas are left alive. The long wait helps too, because predators cannot build up their numbers on food that comes once in seventeen years. Animals whose way of living left the most surviving young passed that way on. Why the wait is exactly 13 or 17 years is still argued about.",
+  "text": "In the first activity, Life Bars, you draw five lives as bars of the same length. You measure how much of each life is spent as a youngster. Then you meet three animals whose life cycles seem strange to us. For each one you ask the same question. What dangers and what food would make this way of living work?",
   "art": "A child at a table drawing five long bars on paper with a ruler, with small drawings of a cicada, a mayfly, a hen, an elephant and a girl beside the bars."
  },
  "outcomes": [

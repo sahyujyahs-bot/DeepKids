@@ -3,12 +3,14 @@
  "title": "Zero and nothing: who first wrote zero, why nobody can find an empty place, and what physicists mean by the vacuum",
  "level": 5,
  "summary": {
-  "text": "Put a plate of water on a table and wait until the surface looks perfectly still. Is the water at zero movement, or only at less movement than your eyes can catch? In this lesson you throw a patch of torchlight from the water on to a far wall, and the wall shows what your eyes missed. You follow the evidence for the oldest written zeros, in India, Cambodia, Babylon and Central America, and the argument over a birch-bark book with three different ages. Then you ask whether any place is truly empty, and you meet the quantum vacuum, the least that physics allows a space to hold.",
+  "text": "Put a plate of water on a table and wait until the surface looks perfectly still. Is the water really at zero movement? In this lesson you throw a patch of torchlight from the water on to a far wall, and watch the patch closely. You follow the evidence for the oldest written zeros, in India, Cambodia, Babylon and Central America, and the argument over a birch-bark book with three different ages. Then you ask whether any place is truly empty, and you meet the quantum vacuum, the least that physics allows a space to hold.",
   "art": "A steel plate of water on a table with a propped torch shining on it, and a trembling patch of light on a far wall."
  },
  "intro": {
-  "hook": "A kitchen scale with nothing on it shows 0. Lay one grain of rice on it. It still shows 0. Is the grain weightless?",
-  "text": "There are two kinds of zero, and people mix them up all the time. One lives in counting and arithmetic. Five take away five is zero, exactly, with nothing left over. The other is the zero we read off the world: an empty tin, a still pond, a silent room, a scale that shows 0. Earlier you learned how zero holds an empty place in a number such as 205, and how Brahmagupta made zero a number. Now you go further in both directions: back into the evidence for who wrote zero first, and out into space, to ask if nature has an exact zero anywhere. Physicists have looked very hard. What they found is strange.",
+  "hook": "A kitchen scale with nothing on it shows 0. Lay one grain of rice on it. It still shows 0. But the grain is there, and a whole bag of such grains is heavy. So what is the scale's 0 really telling you? And how is it different from the zero you get from 5 take away 5?",
+  "again": "A kitchen scale shows 0 with a grain of rice on it. What is that 0 really telling you, and how is it different from the zero of 5 take away 5?",
+  "answer": "A zero read from a tool means less than that tool can show. In the Still Water Test, water that looked still to the eye usually made the patch of light on the wall quiver. So a measured zero changes with how finely you look. The zero of arithmetic is exact: a number taken away from itself leaves zero. In the world, the best pumps and the coldest laboratories come near zero and have never reached it.",
+  "text": " Earlier you learned how zero holds an empty place in a number such as 205, and how Brahmagupta made zero a number. Now you go further in both directions: back into the evidence for who wrote zero first, and out into space, to ask if nature has an exact zero anywhere. Physicists have looked very hard. What they found is strange.",
   "art": "A kitchen scale reading 0 with a single grain of rice on its pan."
  },
  "outcomes": [

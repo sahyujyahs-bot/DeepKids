@@ -7,7 +7,9 @@
   "art": "A city balcony with a crow on the railing, a cat on the step below and a line of ants on the floor, and a girl kneeling to count the ants' legs."
  },
  "intro": {
-  "hook": "A crow on the window ledge has two legs. The cat downstairs has four. The ant on the kitchen floor has six. Why do animals come with so many different numbers of legs?",
+  "hook": "A toy cow with four legs stands on the table by itself. A doll with two legs falls over as soon as you let go of her. You have only two legs, and so does the crow on the window ledge. So why don't you fall over when you stand still?",
+  "again": "A doll with two legs falls over when you let go. You have only two legs too. So why don't you fall over when you stand still?",
+  "answer": "A body stands by itself when its weight is above the space between its feet. Three or more legs, spread out, make that space wide, but two legs give only a small place to stand. So humans and birds keep their balance by moving all the time. Your feet feel the floor, your ears feel a tilt and your eyes see you lean. Then your muscles tighten and loosen to catch you before you tip.",
   "text": "Animals around us look very different. A crow is covered in feathers, a cat in fur, a gecko in tiny scales and you in skin and hair. A fish swims with fins, a crow flies with wings, and a snake slides along with no legs at all. Scientists compare animals by looking at their bodies, part by part. In this lesson you count legs, compare coverings and test how many legs a body needs to stand without help.",
   "art": "Three animals in a row, drawn simply: a crow on two legs, a cat on four legs and an ant on six legs, with a number under each."
  },

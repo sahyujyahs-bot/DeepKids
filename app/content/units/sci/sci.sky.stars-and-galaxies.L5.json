@@ -3,12 +3,14 @@
  "title": "Stars and galaxies: how a star lives and dies, and where we sit in the Milky Way",
  "level": 5,
  "summary": {
-  "text": "Every star in the night sky is shining now, yet nobody has ever watched one star from its start to its end. A star lasts for crores or thousands of crores of years, and a person lives about a hundred. So how do astronomers know how stars form, shine and end? In this lesson you plot real stars by colour and brightness, and the plot turns out to be a life story. Then you follow a star from its cloud to the atoms it leaves behind, and find the Sun's place in the Milky Way.",
+  "text": "Every star in the night sky is shining now, yet nobody has ever watched one star from its start to its end. A star lasts for crores or thousands of crores of years, and a person lives about a hundred. So how do astronomers know how stars form, shine and end? In this lesson you plot real stars by colour and brightness, and see what the plot can tell you. Then you follow a star from its cloud to the atoms it leaves behind, and find the Sun's place in the Milky Way.",
   "art": "A child with a graph of coloured dots, with a band of dots running from the top left to the bottom right, and a night sky of stars behind her."
  },
  "intro": {
-  "hook": "Walk through a forest of banyan trees. Some are tiny seedlings, some are wide and green, and some are old and hollow. Nobody had to wait two hundred years to learn how a banyan grows. How could you read a whole life from one walk through the forest?",
-  "text": "Stars are like that forest. A star is a huge ball of hot gas that makes its own light, and the Sun is one. A star's story is far too long for anyone to watch. But the sky holds young, middle-aged and old stars all at once. In this lesson you sort real stars into a picture. The picture tells you how a star forms, how long it lasts and how it ends. Then you step back to see our own galaxy, the Milky Way. A galaxy is a huge gathering of stars, far bigger than any cluster. Where does the Sun sit inside it? And how can we find out, when we cannot step outside?",
+  "hook": "A star shines for crores of years. A person lives for about a hundred. So nobody has ever watched one star from its beginning to its end, and nobody ever will. Yet astronomers can tell you how a star forms, how long it lasts and how it ends. How could anyone work out the whole life of a star without watching it happen?",
+  "again": "Nobody has watched one star from its beginning to its end. So how could anyone work out how a star's life goes?",
+  "answer": "Nobody watches one star's whole life, but the sky holds stars at many stages at once. Plotted by colour and true brightness, real stars do not scatter. Most fall on one band, with a few giants above and a few white dwarfs below. The Sun sits on the band now, and will later move up to the giants and then down to the white dwarfs. So the groups can be read as stages in a star's life.",
+  "text": "A star is a huge ball of hot gas that makes its own light, and the Sun is one. In this lesson you sort real stars into a picture, and find out what the picture can tell you. Then you step back to see our own galaxy, the Milky Way. A galaxy is a huge gathering of stars, far bigger than any cluster. Where does the Sun sit inside it? And how can we find out, when we cannot step outside?",
   "art": "A night sky over a forest, with a band of the Milky Way overhead and a red star, a blue star and a yellow star marked."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Sound travels: from a drum to your ear",
  "level": 2,
  "summary": {
-  "text": "Knock softly on a table and you hear a small tap, but put your ear on the table and the same knock is loud. In this lesson you find out that a sound is a shake passed along through air, wood, string and water. You learn why sound fades and how an echo comes back. You find out what makes a sound loud or soft and high or low, and how to look after your ears. You also find that the same sound is heard differently in different places and by different beings.",
+  "text": "Knock softly on a table and you hear a small tap, but put your ear on the table and the same knock is loud. In this lesson you find out what a sound is, and how it gets through air, wood, string and water. You learn why sound fades and how an echo comes back. You find out what makes a sound loud or soft and high or low, and how to look after your ears. You also find that the same sound is heard differently in different places and by different beings.",
   "art": "A child with one ear on a wooden table while a grown-up's finger scratches the far end, with small wavy lines running through the wood."
  },
  "intro": {
-  "hook": "Say 'aaa' and rest two fingers gently on your throat. What can your fingers feel?",
-  "text": "Your throat is shaking. The shake is the start of the sound. But the shake is in your throat, and the listener's ear is across the room. Something has to carry the shake from one to the other. Today you will find out what carries a sound, and what happens to the sound on the way.",
+  "hook": "A friend scratches the far end of a wooden table with a fingernail. Sitting at your end, you can hardly hear it. Now you rest your ear on the table, and the same scratch sounds loud. Your friend did not scratch any harder. So how does the scratch get to your ear? And why is it louder through the table than through the air?",
+  "again": "A soft scratch on a table is faint through the air and loud with your ear on the table. How does the scratch get to your ear, and why is it louder through the table?",
+  "answer": "Every sound starts when something shakes, and the shake is called a vibration. The shake is passed along from one bit to the next, while the air or the wood stays in place. In air the push spreads out and is shared, so each ear gets less. In wood the tiny bits are packed close and held together, so the push loses little on the way. So the same scratch arrives stronger through the table.",
+  "text": "A sound is made in one place, and the ear that hears it is in another. Something has to carry the sound from one to the other. Today you will find out what carries a sound, and what happens to the sound on the way.",
   "art": "A child with two fingers on her throat, mouth open, and wavy lines leaving her mouth towards a listener's ear."
  },
  "outcomes": [

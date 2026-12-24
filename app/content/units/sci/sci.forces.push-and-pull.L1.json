@@ -3,12 +3,14 @@
  "title": "Pushes and pulls: what makes things start to move",
  "level": 1,
  "summary": {
-  "text": "A ball on the floor stays still until something pushes or pulls it. In this lesson you will push a box and see how far it slides, pull a toy train, and play a quick card game to tell a push from a pull.",
+  "text": "A ball on the floor stays still for a whole minute. What would make it move? In this lesson you will push a box and see how far it slides, pull a toy train, and play a quick card game to tell a push from a pull.",
   "art": "A girl kneeling on a tiled floor giving a lunch box a big push, with a chappal beside the place where it stopped."
  },
  "intro": {
-  "hook": "Put a ball on the floor. Watch it for one whole minute. Does it move by itself?",
-  "text": "The ball sat still. Nobody touched it, so it stayed where it was. Now give it a little push with one finger. Off it rolls! A push made it move. In this lesson you find out what pushes and pulls do. You also spot them all around you: at home, in toys, in the playground and in big machines.",
+  "hook": "Put an empty lunch box on the floor. Give it a push and let go. The box slides for a while, and then it stops. Sometimes a box slides far across the room, and sometimes it stops very soon. What decides how far the box slides, and why?",
+  "again": "You push a box across the floor and let go. What decides how far the box slides before it stops, and why?",
+  "answer": "A still box starts to move only when something pushes or pulls it. A bigger push makes the box move faster, so it slides further before the floor slows it to a stop. A heavy box is harder to start moving. So the same push sends a box full of rice only a short way.",
+  "text": "In this lesson you test it with a lunch box, a toy train and a door. You find out what pushes and pulls do. You also spot them all around you: at home, in toys, in the playground and in big machines.",
   "art": "A small red ball sitting still on a tiled floor, and a child's finger just about to push it."
  },
  "outcomes": [

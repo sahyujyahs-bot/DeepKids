@@ -3,12 +3,14 @@
  "title": "Separating mixtures: every method uses one difference between the parts",
  "level": 4,
  "summary": {
-  "text": "Stir one mustard seed into a katori of rava and you can pick the seed out again. Stir in a pinch of salt and you cannot, though the salt is still there. Why does one come back so easily and the other not? In this lesson you separate mixtures by picking, sieving, a magnet, filtering and evaporating, and find that each method uses one difference between the parts. Then you ask a harder question: clear water looks like one material, so how would you know if it is?",
+  "text": "Stir one mustard seed into a katori of rava and you can pick the seed out again. Stir in a pinch of salt and you cannot, though the salt is still there. Why does one come back so easily and the other not? In this lesson you separate mixtures by picking, sieving, a magnet, filtering and evaporating, and find what all these methods have in common. Then you ask a harder question: clear water looks like one material, so how would you know if it is?",
   "art": "A steel katori of rava with one black mustard seed lifted out and a few white salt grains still hidden in the rava."
  },
  "intro": {
-  "hook": "Put two spoons of rava in a katori. Drop in one mustard seed and stir. Can you get the seed back? Now stir in a pinch of salt. Can you get the salt back?",
-  "text": "The mustard seed is black and round, so your eyes find the seed and your fingers lift the seed out. The salt grains are white and small, like the rava, so your eyes and fingers cannot tell them apart. Yet the salt has not turned into rava. Touch a little of the mixture to your tongue and you taste it. So the salt is still salt, and there must be some way to make it leave. Today you will find the ways people, other animals and the Earth use to take a mixture apart. Each time, ask one thing: what is different about the part that leaves?",
+  "hook": "Put two spoons of rava in a katori. Drop in one mustard seed and stir. You can pick the seed out again in a moment. Now stir in a pinch of salt. Taste a little, and it is salty, so the salt is still there. But you cannot pick the salt out. Why is the mustard seed so easy to take out of the rava, and the salt so hard?",
+  "again": "A mustard seed is easy to take out of rava, and a pinch of salt is not. Why?",
+  "answer": "The salt has not turned into rava, because in a mixture each material is still itself. Every way of separating uses one difference between the parts. Picking uses a difference in colour, shape or size that eyes and fingers can tell, and the black seed has one. Salt and rava look alike and are too close in size, so picking and a kitchen sieve cannot part them. You need another difference, such as dissolving in water, though rava swells and clouds the water.",
+  "text": "The salt has not turned into rava, so there must be some way to make it leave. Today you will find the ways people, other animals and the Earth use to take a mixture apart. Each time, ask one thing: what is different about the part that leaves?",
   "art": "A steel katori of pale rava seen from above, with one black mustard seed easy to spot and a few salt grains that look just like the rava."
  },
  "outcomes": [

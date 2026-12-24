@@ -7,8 +7,10 @@
   "art": "A girl at a kitchen table laying white paper squares one by one over a drawing of a sun, with a pile of clear plastic squares and tissue squares beside her and a torch ready."
  },
  "intro": {
-  "hook": "Hold one paper napkin up to a window, and light shines through it. Hold up a whole packet of napkins, and it looks dark. Where did the light go?",
-  "text": "Some things let light through, and some things block it. But the same paper can do both. One sheet glows in the light. A thick pile looks dark. In this lesson you find out which things let light through, and you count how many layers it takes to stop it.",
+  "hook": "Hold one paper napkin up to a window, and light shines through it. Hold up a whole packet of napkins, and it looks dark. It is the same paper. So why does light get through one napkin, but not through the whole packet?",
+  "again": "Light shines through one paper napkin, but not through a whole packet. It is the same paper, so why?",
+  "answer": "Each layer of paper stops some of the light and lets the rest go on. The next layer stops some more of what is left. So the light fades bit by bit, and after many layers very little or none comes out. A thin enough piece of almost anything lets some light through, and a thick enough piece stops nearly all of it. How thick a thing is matters, as well as what it is made of.",
+  "text": "Some things let light through, and some things block it. In this lesson you find out which things let light through, and you count how many layers it takes to stop it.",
   "art": "A boy holding one paper napkin up to a bright window, glowing, and a girl beside him holding up a whole thick packet of napkins, dark."
  },
  "outcomes": [

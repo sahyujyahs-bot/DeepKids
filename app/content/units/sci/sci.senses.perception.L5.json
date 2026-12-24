@@ -3,12 +3,14 @@
  "title": "Perception as prediction: why you feel and see what your brain expects, why people perceive differently, and how far we can trust our senses",
  "level": 5,
  "summary": {
-  "text": "Two boxes weigh exactly the same on a kitchen scale, yet the small one feels heavier when you lift it. Where did the extra weight come from? In this lesson you find out that your brain does not wait for the senses and then copy what they send. Your brain predicts what is out there, and the senses report how far the prediction was off. You see why two people may see different colours in one picture, and you learn when a sense can be trusted.",
+  "text": "Two boxes weigh exactly the same on a kitchen scale, yet the small one feels heavier when you lift it. Where did the extra weight come from? In this lesson you find out where it came from, with tests on your own hands, eyes and ears. You see why two people may see different colours in one picture, and you learn when a sense can be trusted.",
   "art": "A child holding a small box in one hand and a large box in the other, looking puzzled, with a kitchen scale beside them showing the same number for both."
  },
  "intro": {
-  "hook": "Read this aloud, quickly: 'A bird in the the hand.' Now read it again. Go one word at a time, with your finger under each word. What did you miss the first time?",
-  "text": "Most people read past the second 'the'. Your eyes took in both words. Your brain expected one, so one is what you saw. This was not carelessness. It is how perceiving works all day long. Your brain makes a guess about what is there, and checks the guess against a little of what the senses send. Today you will catch your brain guessing, with your hands, your eyes and your ears. Then you will ask a hard question: if seeing is partly guessing, what can we trust?",
+  "hook": "Read this aloud, quickly: 'A bird in the the hand.' Now read it again, one word at a time, with your finger under each word. The word 'the' is there twice. Most people see only one the first time. Your eyes were open, and the second 'the' was on the page all along. So why did you not see it? And if you can miss a word that is right in front of you, how can you tell when to trust what you see?",
+  "again": "Why can you read past a word that is right in front of your open eyes? And how can you tell when to trust what you see?",
+  "answer": "Your brain does not simply copy what the eyes send. It guesses what is probably there, using what it expects, and a strong guess can win against a weak signal. It expected one 'the', so you saw one. So a sense can show what was expected and not what is there. You can trust it more when another sense, a person who has not heard your answer, or an instrument such as a ruler agrees.",
+  "text": "Today you will test what your hands, your eyes and your ears tell you. Then you will ask a hard question: how far can we trust our senses?",
   "art": "A triangle sign with the words 'A bird in the the hand' split across three lines so the repeated word is easy to miss."
  },
  "outcomes": [

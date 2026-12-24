@@ -7,8 +7,10 @@
   "art": "A dog at a kitchen door looking at a biscuit tin, and a rook dropping a stone into a tall glass tube with a worm floating up."
  },
  "intro": {
-  "hook": "A friend leaves the room. The rest of you pick a secret action, such as touching the water pot. When she comes back, nobody may speak or point. One person may clap each time she moves closer. Could she find the pot?",
-  "text": "Many people find the pot within a few minutes, and many cannot say how they did it. You will play this game today and watch closely what the learner uses. Then you will see how scientists took the same idea into laboratories with dogs, rats and pigeons. They found that learning depends on signals, on rewards and on surprise. You will also meet birds who pass a habit down the generations, and crows, an octopus and an elephant who solved problems nobody had shown them. One question runs through the lesson. What happens inside the learner?",
+  "hook": "A friend leaves the room. The rest of you pick a secret action, such as touching the water pot. When she comes back, nobody may speak or point. One person claps each time she moves closer. Many learners find the pot this way. How can claps teach her an action that nobody has told her? And what else might she be using besides the claps?",
+  "again": "In the Clap Game nobody speaks or points, and the learner still finds the secret action. How can claps teach her that? And what else is she using besides the claps?",
+  "answer": "Each clap comes just after a move in the right direction, so it works as a reward. Actions followed by a good result are done more often. Rewarding one small step after another builds the whole action, and this is called shaping. The learner uses more than the claps, such as where the teacher looks, how fast she claps and her face. Rewards alone do not explain all learning: rats learned a maze with no reward at all.",
+  "text": "Many learners cannot say how they found the pot. You will play this game today and watch closely what the learner uses. Then you will see how scientists took the same idea into laboratories with dogs, rats and pigeons. You will also meet birds who pass a habit down the generations, and crows, an octopus and an elephant who solved problems nobody had shown them. One question runs through the lesson. What happens inside the learner?",
   "art": "A child searching a room with her eyes on the others while one of them claps, with a water pot on a shelf."
  },
  "outcomes": [

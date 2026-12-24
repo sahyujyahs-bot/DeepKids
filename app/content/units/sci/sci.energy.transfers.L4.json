@@ -3,12 +3,14 @@
  "title": "Energy on the move: how it passes from thing to thing, changes form, and spreads out",
  "level": 4,
  "summary": {
-  "text": "A marble rolls down a slope, knocks a cup along the table, and then everything is still. Where did the energy go? In this lesson you follow energy as it passes from one thing to another and as it changes form, in a torch, a kettle and a rolling marble. You find that it is never used up. It spreads out, mostly as warmth, and that is why things stop.",
+  "text": "A marble rolls down a slope, knocks a cup along the table, and then everything is still. Where did the energy go? In this lesson you follow energy as it passes from one thing to another and as it changes form, in a torch, a kettle and a rolling marble. You find out why moving things stop, and whether energy is ever used up.",
   "art": "A marble rolling down a folded card ramp towards an upturned paper cup on a table, with a torch and an electric kettle behind, and thin arrows running from one to the next."
  },
  "intro": {
-  "hook": "Slide one coin into another coin that is lying still. The first coin stops dead, and the second one shoots away. What passed between them?",
-  "text": "Nothing you can see went from the first coin to the second. Yet the second coin now has the movement that the first one had. Scientists say that energy passed from one coin to the other. Now clap your hands once, hard. Your hands were moving, and then they stopped. This time the movement did not pass to another moving thing. It turned into a sound and a sting of warmth. Energy does these two things all day long: it passes along, and it changes form. Today you catch it doing both.",
+  "hook": "Slide one coin into another coin that is lying still. The first coin stops dead, and the second one shoots away. Then the second coin slows down and stops too. The movement seemed to pass from the first coin to the second. So where did it go when the second coin stopped? Is it gone for good?",
+  "again": "One coin hits a still coin and stops, and the second coin slides away and then stops too. Where did the movement go when the second coin stopped? Is it gone for good?",
+  "answer": "Energy is never used up. The first coin passed its movement energy to the second coin, which is a transfer. As the second coin slid, friction changed its movement into warmth in the coin and the table, too little to feel. All the energy is still there, spread out as gentle warmth, and it will not gather itself again. That is why moving things stop.",
+  "text": "Nothing you can see went from the first coin to the second. Yet the second coin now has the movement that the first one had. Scientists say that energy passed from one coin to the other. Now clap your hands once, hard. Your hands were moving, and then they stopped. Today you find out what energy does when it passes along, and what it does when a moving thing stops.",
   "art": "Two coins on a wooden table, one sliding into the other, with a faint curved arrow jumping from the first coin to the second, and a pair of clapping hands beside them."
  },
  "outcomes": [

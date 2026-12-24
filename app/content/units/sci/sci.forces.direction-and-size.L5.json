@@ -3,12 +3,14 @@
  "title": "Forces have size and direction: adding pulls at an angle, and how to work out what two people pulling a cart really do",
  "level": 5,
  "summary": {
-  "text": "Two people pull a cart, one towards the east with 120 newtons and one towards the north with 50 newtons. The cart is not pulled with 170 newtons, and it does not go the way either person pulls. Why can two pulls not be added like two numbers? In this lesson you draw pulls as arrows and add the arrows with a ruler and a short sum. You test the answer with three rubber bands and a ring, and find out why one pull can always be described as two.",
+  "text": "Two people pull a cart, one towards the east with 120 newtons and one towards the north with 50 newtons. Is the cart pulled with 170 newtons, and which way does it go? In this lesson you draw pulls as arrows and add the arrows with a ruler and a short sum. You test the answer with three rubber bands and a ring, and find out why one pull can always be described as two.",
   "art": "A cart seen from above with a rope pulling it east, a rope pulling it north, and a long diagonal arrow showing where it goes, drawn on squared paper with a ruler."
  },
  "intro": {
-  "hook": "Two friends pull a cart with ropes. One pulls with 120 newtons towards the east. The other pulls with 50 newtons towards the north. Is the cart pulled with 170 newtons? Which way does it go?",
-  "text": "Guess first, and say why. Most people answer 170 newtons, and that answer is wrong. A pull has a size, and a pull also has a direction. So two pulls cannot be added the way two prices are added. Today you will draw each pull as an arrow and add the arrows with a ruler. You will check the answer with a short sum and with rubber bands. Boat people, bridge engineers and the makers of phone games all use this one rule.",
+  "hook": "Radha and Kiran each tie a rope to a cart. Radha pulls hard towards the east. Kiran pulls about half as hard towards the north. Which way will the cart go? And will the two of them together pull the cart as hard as their two pulls added up? What makes you think so?",
+  "again": "One person pulls a cart towards the east, and another pulls less hard towards the north. Which way does the cart go? Is it pulled as hard as the two pulls added up? Why?",
+  "answer": "A pull has a size and a direction, so pulls add as arrows, not as plain numbers. Draw the second arrow from the tip of the first, then join the start to the end. That joining arrow is the one pull that does the same job as the two. At a right angle it is the diagonal, which is shorter than the two arrows added. So the cart moves along a slanting line between the ropes, pulled less hard than the plain sum.",
+  "text": "Radha pulls with 120 newtons, and Kiran pulls with 50 newtons. Today you will draw each pull as an arrow and add the arrows with a ruler. You will check the answer with a short sum and with rubber bands. Boat people, bridge engineers and the makers of phone games all use this one rule.",
   "art": "Two children pulling a small cart with ropes at a right angle, with a question mark over the cart."
  },
  "outcomes": [

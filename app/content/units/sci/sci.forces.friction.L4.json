@@ -7,7 +7,9 @@
   "art": "A split picture: on the left a box on a floor with a magnifying glass showing two rough surfaces touching at only a few peaks, on the right a thread wound three times round a pencil holding up a water bottle."
  },
  "intro": {
-  "hook": "Try this. Lay your hand flat on a table and press down gently. Slide your hand along. Now press down hard and slide again. When was it harder to slide, and why do you think so?",
+  "hook": "A cardboard box full of books is hard to drag across the floor. Lying on its big side, a lot of the box touches the floor. Stood up on its narrow end, much less of it touches. Which would make the box easier to drag: standing it on its narrow end, or taking out half the books? And why?",
+  "again": "Which makes a box of books easier to drag across the floor: standing it on its narrow end, or taking out half the books? Why?",
+  "answer": "Taking out books makes it easier, because friction grows with how hard the two surfaces press together. Double the pressing force and the friction roughly doubles. Standing the box on its narrow end hardly helps, because the weight is the same. Two surfaces really touch only at tiny spots, and pressing harder makes more spots touch. A narrow face puts the same weight on fewer bumps, each pressed more, so the total grip comes out about equal.",
   "text": "At a harbour, one person can stop a huge boat with a rope wound round an iron post. Nobody's arm is strong enough to do that alone. In this lesson you will find out how the rope and the post do it. First you will test a simpler question. If you put more weight in a box, how much harder is it to pull? And does it matter which side of the box faces the floor? The answers surprise most people, and they explain the rope too.",
   "art": "A hand pressing flat on a wooden table, with small arrows pointing down for the press and sideways for the slide, and a faint iron post with a rope wound round it in the background."
  },

@@ -3,12 +3,14 @@
  "title": "Infinity: why the numbers never end",
  "level": 3,
  "summary": {
-  "text": "Is there a biggest number? Whatever number you say, someone can say one more. In this lesson you will play a biggest-number game, time yourself counting, and estimate the grains of rice in a cup to see why very many is not the same as infinite.",
+  "text": "Is there a biggest number? In this lesson you will play a biggest-number game and time yourself counting. You will also estimate the grains of rice in a cup, to see why very many is not the same as infinite.",
   "art": "A child on a balcony in a city flat at dusk, saying numbers out loud, with a long line of numbers growing bigger and bigger and running off into the sky with an arrow at the end."
  },
  "intro": {
-  "hook": "Try this with a grown-up. You say the biggest number you can think of. Then the grown-up says one more. Try again with an even bigger number. Can you ever win?",
-  "text": "However big your number is, the grown-up can always add one. Children all over the world discover this game. Mathematicians say it shows something true: there is no biggest number. The numbers go on for ever, and we call this infinity. In this lesson you find out how long counting really takes, why nobody can count to the end, and why infinity is not a number at all.",
+  "hook": "Start counting: one, two, three. You could count all day, all year, all your life. Nobody has ever counted every number, and nobody has seen them all. So could there be a last, biggest number, waiting somewhere very far away? How could anyone be sure, without counting all the way?",
+  "again": "Nobody has ever counted every number. So how can anyone be sure whether there is a last, biggest number?",
+  "answer": "There is no biggest number. Take any number, however huge, and add one, and the new number is bigger. This rule works every time, so nobody needs to check every number to be sure. Counting can never finish, yet the plus-one rule shows there is always a next number. Infinity means without end, and it is not a number you can count to.",
+  "text": "In this lesson you play a biggest-number game with a grown-up. You time how long counting really takes. You also estimate the grains of rice in a cup, to see what 'very many' means.",
   "art": "A girl and a grown-up on a sofa, the girl holding up a paper with a huge number written on it, and the grown-up holding up the same number with '+ 1' added at the end."
  },
  "outcomes": [

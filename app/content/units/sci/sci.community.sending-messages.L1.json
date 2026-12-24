@@ -3,12 +3,14 @@
  "title": "Sending messages: voice, post, radio, TV and phone",
  "level": 1,
  "summary": {
-  "text": "You tell a friend something, your friend tells another friend, and by evening the story has changed. Nobody lied, so what happened? In this lesson you follow a message from sender to receiver: by voice, drum, letter, newspaper, radio, television and phone. You meet the workers who carry it, and you test how a message changes on the way. You also learn to check a message, send one kindly, and tell a trusted grown-up when one is wrong or unkind.",
+  "text": "A message can reach you by a wave of the hand, a drum, a letter or a phone. Does it always arrive just as it was sent? In this lesson you follow a message from sender to receiver: by voice, drum, letter, newspaper, radio, television and phone. You meet the workers who carry it, and you test how a message changes on the way. You also learn to check a message, send one kindly, and tell a trusted grown-up when one is wrong or unkind.",
   "art": "A row of children passing a whisper along, with a drum, a red post box, a radio, a television and a phone drawn above them."
  },
  "intro": {
-  "hook": "Without using any words, tell the person beside you 'come here'. How did you do it?",
-  "text": "Perhaps you waved your hand, or nodded, or pulled a sleeve. The other person understood. Something went from your mind to theirs, and it did not need a single word. That something is called a message. Today you will follow messages near and far, and find out what can happen to them on the way.",
+  "hook": "In the morning Kavya tells one friend, 'My aunt is bringing two mangoes on Sunday.' That friend tells another friend, and she tells one more. By evening the story that comes back to Kavya is quite different. Every one of them was trying to pass it on properly. So how did the story change? And how could you find out what Kavya really said?",
+  "again": "A story is passed from friend to friend, and by evening it has changed, though everyone tried to pass it on properly. How did it change? How could you find out what was really said?",
+  "answer": "When you pass a message on, you first take it in. Then you make it again in your own words. Each time small things change: a detail drops out, or a guess slips in. After a few people the message can be quite different, though nobody lied. To check, go back to the first sender, or to someone who saw the thing happen.",
+  "text": "Wave your hand to someone across the room, and they come to you. Something went from your mind to theirs, and it did not need a single word. That something is called a message. Today you will follow messages near and far, and find out what can happen to them on the way.",
   "art": "A child beckoning with one hand, and another child across the room starting to walk over."
  },
  "outcomes": [

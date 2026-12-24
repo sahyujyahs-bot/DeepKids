@@ -3,12 +3,14 @@
  "title": "The ground pushes back: the normal force, and why you cannot push anything without being pushed",
  "level": 4,
  "summary": {
-  "text": "Sit on a towel on a smooth floor and push the wall with both hands. The wall does not move, but you slide backwards, so who pushed you? In this lesson you find that the floor, a table and a wall all push on whatever presses on them. Every push comes with an equal push back. You use this to explain standing, walking, jumping, swimming and rockets.",
+  "text": "Sit on a towel on a smooth floor and push the wall with both hands. The wall does not move, but you slide backwards, so who pushed you? In this lesson you test what a floor, a table and a wall do when something presses on them. You use what you find to explain standing, walking, jumping, swimming and rockets.",
   "art": "A child sitting on a folded towel on a tiled floor, sliding backwards away from a wall after pushing it, with an arrow from the wall to the child's hands."
  },
  "intro": {
-  "hook": "Stand up and stay still. The Earth is pulling you down right now, as hard as it pulls you when you fall. So why are you not falling through the floor?",
-  "text": "Something must be pushing you up, exactly as hard as the Earth pulls you down. The only thing touching you is the floor. A floor does not look as if it is doing anything. Today you will find out that the floor pushes. You will see how a hard floor can push at all, and how it gets the size of the push right every time. Then you will meet a rule with no known exception in everyday life. Whenever you push a thing, that thing pushes you back just as hard.",
+  "hook": "Sit on a folded towel on a smooth floor and lift your feet. Push your own knees with both hands, as hard as you can. You do not move at all. Now put both hands on the wall and push. The wall stays where it is, and you slide away backwards. Why does pushing the wall move you, when pushing your own knees does not?",
+  "again": "You sit on a towel on a smooth floor. Why does pushing the wall make you slide backwards, when pushing your own knees moves you nowhere?",
+  "answer": "When you push the wall, the wall pushes back on your hands just as hard, in the opposite direction. That push from the wall acts on you, so you slide on the slippery towel. The wall is fixed to a building, so it stays. You cannot push yourself, so pushing your own knees moves you nowhere. Only a force from outside can start you moving.",
+  "text": "A wall and a floor do not look as if they are doing anything. Today you will test what they do when something presses on them. You will also ask what holds you up when you stand still, while the Earth pulls you down as hard as when you fall. Then you will use what you find to explain how you walk, jump and swim, and how a rocket flies.",
   "art": "A child standing still on a floor with a downward arrow from the Earth's pull and an equal upward arrow from the floor under the feet."
  },
  "outcomes": [

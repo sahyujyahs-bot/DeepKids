@@ -7,8 +7,10 @@
   "art": "A child at the top of a staircase with one hand on her chest and one on her wrist, and a faint drawing over her body of air going in, red blood moving round, and tiny cells receiving oxygen."
  },
  "intro": {
-  "hook": "Sit still and count how many times you breathe in one minute. Then count how many times your heart beats. Which number is bigger, and by how much?",
-  "text": "Most people find that their heart beats about four times for every breath. Now jump on the spot for one minute and count both again. Both numbers go up, and both go up together. Why would a heart and a pair of lungs, so far apart, speed up at the same moment?",
+  "hook": "Sit still and count how many times you breathe in one minute. Then count how many times your heart beats. Now jump on the spot for one minute and count both again. Both numbers have gone up. But it was your legs that did the jumping. So why did your heart and your breathing both speed up? And how did they know that they had to?",
+  "again": "When you jump, your legs do the work. Why do your heart and your breathing both speed up, and how do they know that they have to?",
+  "answer": "Every cell uses oxygen to get energy out of food, and makes carbon dioxide as waste. Blood carries oxygen from the lungs to the cells, and carries the carbon dioxide back. Busy leg muscles use more oxygen and make more carbon dioxide. Breathing is set mainly by carbon dioxide: sensors in the brainstem and in neck arteries notice it, and tell the breathing muscles to work harder. Nerve signals and adrenaline speed up the heart, so both rise together.",
+  "text": "Sitting still, most people find that their heart beats about four times for every breath. In this lesson you will count both, and test what changes them.",
   "art": "A child sitting on a floor mat with two fingers on her wrist, and a parent beside her holding a phone stopwatch, with a small label that says count for 15 seconds."
  },
  "outcomes": [

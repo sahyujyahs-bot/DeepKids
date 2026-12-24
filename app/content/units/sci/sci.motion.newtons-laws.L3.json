@@ -3,12 +3,14 @@
  "title": "Inertia: why moving things keep moving and still things stay still",
  "level": 3,
  "summary": {
-  "text": "Why do rolled socks dropped while you walk land past the plate instead of on it? In this lesson you will drop socks while walking at different speeds, roll a ball over a towel, a doormat and a bare floor, and play a game of keep going or change.",
+  "text": "You walk past a plate and drop rolled socks just as your hand passes over it. Where will they land? In this lesson you will drop socks while walking at different speeds, and roll a ball over a towel, a doormat and a bare floor. You will also play a game of keep going or change.",
   "art": "A child walking across a tiled room in Chennai, letting go of a rolled pair of socks above a steel plate on the floor. A dotted curved line shows the socks falling forward and landing past the plate. In a small corner picture, a ball slides across shiny ice."
  },
  "intro": {
-  "hook": "Try this. Put a card on top of a steel tumbler and a coin on the card. Pull the card away slowly. Now set it up again and flick the card away hard and fast with your finger. Where did the coin go each time? Nothing pushed the coin down into the tumbler. So why did it end up inside?",
-  "text": "The coin was sitting still, and it went on sitting still while the card shot out from under it. Then gravity pulled it straight down into the tumbler. This is inertia: things keep doing what they are already doing until a force changes it. In this lesson you test it with your own body, with socks, eggs, water and marbles. You find out why a rolling ball on Earth always stops, why a ball on ice slides so far, and why a spacecraft launched in 1977 is still travelling today.",
+  "hook": "Put a plate on the floor. Walk past it, holding a pair of rolled socks out at your side. When your hand is right above the plate, you open it, and you keep walking. Where will the socks land: on the plate, before it or past it? Why do you think so?",
+  "again": "You walk past a plate and let go of rolled socks when your hand is right above it. Where do the socks land, and why?",
+  "answer": "The socks land past the plate, in the direction you were walking. While you carried the socks, they were moving forward with you. After you let go, nothing pushed them back, so they kept moving forward while gravity pulled them down. This is inertia: a thing keeps doing what it is doing until a force changes it. Walk faster, and the socks land further past the plate.",
+  "text": "Scientists have a word for what you are about to find: inertia. In this lesson you test it with your own body, with socks, eggs, water and marbles. You find out why a rolling ball on Earth always stops, why a ball on ice slides so far, and why a spacecraft launched in 1977 is still travelling today.",
   "art": "A steel tumbler with a square of card on top and a five-rupee coin on the card. A finger flicks the card sideways, the card flies off, and the coin drops straight into the tumbler."
  },
  "outcomes": [

@@ -7,7 +7,9 @@
   "art": "A cow grazing a green field beside a village tank, with a honeybee on a flower, a terrace pipe pouring rain into a pit, and a small tub of cut wheat grass growing back on a city window sill."
  },
  "intro": {
-  "hook": "A cow eats grass for about eight hours a day, often in the same field. If you cut a plant's stem, the plant usually does not grow taller from that stem again. So why does the field not run out of grass?",
+  "hook": "A cow eats grass for about eight hours a day, often in the same field. Cut the top off a bean or tomato plant, and that stem does not grow taller again. Yet the grass is bitten short day after day. So why does the field not run out of grass? And could it ever run out?",
+  "again": "A cow bites the grass short day after day in the same field. Why does the field not run out of grass? And could it ever run out?",
+  "answer": "A grass leaf grows from a growing point at the bottom, close to the soil. A cow bites off only the top, so the growing point is left and the leaf keeps pushing up. Most other plants, like moong, grow from the tip of each stem, so a cut stem stops getting taller. Grass can grow back only so fast. If animals eat the leaves faster than they regrow, the roots die and the ground goes bare.",
   "text": "In this lesson you find the answer by growing wheat and moong in a tub on your window, and cutting both. You find out what the animals who help us need from us, how a cover of roots keeps soil in place, and how cities like Chennai catch the rain. You also read about a bird park where people sent the buffaloes away to protect the birds, and the birds lost out.",
   "art": "A child at a city window looking at a plastic tub with tall wheat on one side and moong on the other, holding a pair of scissors and a ruler."
  },

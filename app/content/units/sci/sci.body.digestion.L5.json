@@ -7,8 +7,10 @@
   "art": "A girl kneeling beside a big steel plate propped on two books, watching four blobs of white paste, one of which has run far down the plate, while her mother holds a ruler."
  },
  "intro": {
-  "hook": "A cow lives on grass. If you ate only grass, you would starve. You and the cow both have teeth, a stomach and intestines. So what does the cow have that you do not have?",
-  "text": "Grass is mostly fibre, and no enzyme made by a cow or a human can cut fibre. An enzyme is a substance made by living cells that cuts one kind of food molecule. The cow keeps a huge store of microbes in her stomach, and the microbes cut the fibre. You keep microbes too, in your large intestine, but far fewer than she does. In this lesson you find what each part of your digestive system does to food. You find out why a crushed lump dissolves faster than a whole one, and what that means for chewing. You test what stops the enzyme in your saliva. You find a food that your saliva cannot change at all.",
+  "hook": "A cow lives on grass. If you ate only grass, you would starve. You and the cow both have teeth, a stomach and intestines. So why can a cow live on grass, when you cannot?",
+  "again": "A cow and you both have teeth, a stomach and intestines. Why can she live on grass, when you cannot?",
+  "answer": "Food is of use only when its long chains are cut into units small enough to pass into the blood. Each enzyme cuts only one kind of join. Grass is mostly fibre, and neither a cow nor a human makes an enzyme that fits the joins in fibre. Microbes make such enzymes, and a cow keeps a huge chamber of microbes in her stomach who cut the fibre. Our own gut microbes give us only a small part of our energy.",
+  "text": " In this lesson you find what each part of your digestive system does to food. You find out why a crushed lump dissolves faster than a whole one, and what that means for chewing. You test what stops the enzyme in your saliva. You find a food that your saliva cannot change at all.",
   "art": "A girl and a cow looking at each other over a low wall, the cow chewing grass and the girl holding a plate of rice and dal."
  },
  "outcomes": [

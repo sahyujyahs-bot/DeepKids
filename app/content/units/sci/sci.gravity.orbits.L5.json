@@ -3,12 +3,14 @@
  "title": "Gravity, orbits and satellites: how a thing can fall all the time and never land",
  "level": 5,
  "summary": {
-  "text": "The space station is only about 400 kilometres above us, and gravity pulls it almost as hard as it pulls you. So why does it not fall down? In this lesson you will whirl a pouch of rice on a thread to find out what an orbit needs, and send a stream of water past an upturned bowl. You will find that a satellite is falling all the time, and that it moves sideways so fast that it keeps missing the ground. You will also follow India's own road to orbit, from Aryabhata to Chandrayaan and Mangalyaan.",
+  "text": "The space station is only about 400 kilometres above us, and gravity pulls it almost as hard as it pulls you. So why does it not fall down? In this lesson you will whirl a pouch of rice on a thread to find out what an orbit needs, and send a stream of water past an upturned bowl. You will find out what keeps a satellite up when no engine is running. You will also follow India's own road to orbit, from Aryabhata to Chandrayaan and Mangalyaan.",
   "art": "The Earth seen from the side with a thin blue line of air, and a small space station just above the line with a curved arrow showing it falling round the Earth."
  },
  "intro": {
-  "hook": "Draw the Earth as a circle as wide as a steel plate. How far from the edge of the circle would you draw the space station: a hand away, a step away, or across the room?",
-  "text": "Most people put the station far away, because astronauts float there. On a drawing where the Earth is about 13 centimetres wide, the station is only 4 millimetres above the line. Gravity there is almost nine tenths as strong as on the ground. Something else must be keeping the station up. In How High Is Space you will draw this, and then you will test what an orbit needs.",
+  "hook": "Let go of a spoon, and it falls to the floor. A mango falls from the tree. But the space station goes round and round the Earth, with no engine running to hold it up, and it does not come down. The Moon does not come down either. Why do they not fall to the ground like the spoon and the mango?",
+  "again": "A spoon falls and a mango falls. The space station and the Moon go round the Earth and never come down. Why do they not fall to the ground?",
+  "answer": "The station and the Moon are falling all the time. They also move sideways very fast. As they fall, the round Earth curves away beneath them, so they keep missing the ground. Gravity bends their straight path into a circle, as the thread bent the path of the whirled pouch. Above the air nothing slows them, so they need no engine to keep going.",
+  "text": "Many people think the station stays up because it is very far away, where gravity is weak. On a drawing where the Earth is about 13 centimetres wide, the station is only 4 millimetres above the line. Gravity there is almost nine tenths as strong as on the ground. Something else must be keeping the station up. In How High Is Space you will draw this, and then you will test what an orbit needs.",
   "art": "A child's drawing of the Earth as a circle traced round a steel plate, with three question marks at different distances from it and a tiny dot almost touching the circle."
  },
  "outcomes": [

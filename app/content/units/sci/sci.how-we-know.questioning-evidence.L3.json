@@ -7,8 +7,10 @@
   "art": "A girl holding a clipboard in a kitchen, looking at a wall clock while her grandmother points at it, with a tick and a cross on the clipboard."
  },
  "intro": {
-  "hook": "An aunt says, \"Our wall clock has all twelve numbers on it. I see it every day.\" An uncle says, \"No, it only has 12, 3, 6 and 9.\" Both of them are completely sure. They cannot both be right.",
-  "text": "Feeling sure cannot settle it. Looking at the clock can. In this lesson you find out how often people are sure and wrong, and how to check a claim before you believe it.",
+  "hook": "An aunt says their wall clock has all twelve numbers on it, and that she sees it every day. An uncle says no, it only has 12, 3, 6 and 9. Both of them are completely sure, and they cannot both be right. The clock has hung in their home for years. How can someone feel so sure about a thing they see every day, and still not have it right? And how should the family find out who is right?",
+  "again": "Two people are both completely sure about a clock they see every day, and they cannot both be right. How can someone feel so sure and still not have it right? And how should they find out?",
+  "answer": "How sure a person feels is a feeling inside them. It does not show whether their answer is true. We feel we know the things we see every day, but memory keeps only the parts we need. So a person can be very sure and still not have it right. When two sure people disagree, the way to settle it is to go and look at the clock.",
+  "text": " In this lesson you find out how often people are sure and wrong, and how to check a claim before you believe it.",
   "art": "A woman and a man in a living room both pointing confidently at a round wall clock that the viewer cannot quite see, with a girl between them looking up."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Why life lives where it does: kangaroos, islands and travellers",
  "level": 4,
  "summary": {
-  "text": "Kangaroos would find plenty of grass in Rajasthan or Africa. So why do wild kangaroos live only in Australia and New Guinea? In this lesson you roll seeds towards a near island and a far island, and you find out who can make the journey. You learn that a living being is found where the place suits them and where their ancestors could arrive. Then you meet islands with beings found nowhere else, and plants and animals that people carried to new lands.",
+  "text": "Kangaroos would find plenty of grass in Rajasthan or Africa. So why do wild kangaroos live only in Australia and New Guinea? In this lesson you roll seeds towards a near island and a far island, and you find out who can make the journey. Then you meet islands with beings found nowhere else, and plants and animals that people carried to new lands.",
   "art": "A world map with a kangaroo on Australia, a purple frog on South India, a dodo on a small island and a dotted line of a floating coconut crossing the sea."
  },
  "intro": {
-  "hook": "Polar bears live near the North Pole. Penguins live in the southern half of the world. Both swim in icy seas and eat from the sea. So why has no wild penguin ever met a wild polar bear?",
-  "text": "The cold seas of the north would suit a penguin, and the southern ice would suit a polar bear. Yet each lives at only one end of the Earth. Between them lie thousands of kilometres of warm sea that neither has crossed. So a good place is only half of the answer. The other half is a journey. Today you will test who can make a journey and who cannot.",
+  "hook": "Kangaroos eat grass. Rajasthan has grass, and so do the wide plains of Africa. A kangaroo could find plenty to eat in both. Yet wild kangaroos live only in Australia and New Guinea. Why do kangaroos live wild in only one part of the world, when other places would suit them too?",
+  "again": "Other lands have grass that would suit kangaroos. So why do wild kangaroos live only in Australia and New Guinea?",
+  "answer": "A place that suits a living being is only half of the reason they live there. Their ancestors must also have been able to get there. The ancestors of kangaroos walked from South America through Antarctica to Australia while those lands were joined. Then the lands moved apart and sea cut Australia off. Their descendants changed there into kangaroos, and none crossed the sea to other lands.",
+  "text": "Penguins and polar bears make the same kind of puzzle. Both swim in icy seas, yet penguins live in the south of the world and polar bears in the north. Today you roll seeds towards a near island and a far island, and see which seeds get there.",
   "art": "A globe with a polar bear at the top, a penguin at the bottom and a wide band of warm sea between them."
  },
  "outcomes": [

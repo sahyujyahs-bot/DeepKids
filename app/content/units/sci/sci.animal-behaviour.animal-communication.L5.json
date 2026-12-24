@@ -4,12 +4,14 @@
  "level": 5,
  "cards_mins": 22,
  "summary": {
-  "text": "A small bird in Japan has one call for 'look out' and another for 'come here'. When a tit gives the two together, in that order, the listening tits do both things. Swap the order, and they mostly ignore the sound. You run the same test on people, and then follow the evidence from honeybees, dolphins, whales and apes on whether other animals have language.",
+  "text": "A small bird in Japan has one call for 'look out' and another for 'come here'. Can a tit join the two to make a new message, as you join words? You see how scientists tested this and run the same kind of test on people. Then you follow the evidence from honeybees, dolphins, whales and apes on whether other animals have language.",
   "art": "A small black-and-white Japanese tit on a branch with two sound-wave shapes joined by a plus sign, one beside a pair of watching eyes and one beside an arrow pointing to her."
  },
  "intro": {
-  "hook": "If a friend shouts 'Run!', you run. If she shouts 'Come!', you come. What would you do if she shouted 'Run, come!', and you had never heard those two words together before?",
-  "text": "You would probably work it out, because you know each word and you know how words are joined. Can any other animal do that? To find out, scientists first had to learn what a single call means to the listening animal. Then they joined calls, swapped their order, and watched the listeners. Today you will run that test with people. Then you will meet honeybees who dance a message about a place far away. You will meet dolphins who answer to something like a name, and apes who were taught human signs. Messages of smell, colour and touch are in the Class 4 lesson on how animals send messages.",
+  "hook": "If a friend shouts 'Run!', you run. If she shouts 'Come!', you come. Now she shouts 'Run, come!'. You have never heard those two words together, yet you can work out what she means. Can a bird do that with two of her calls? Nobody can ask a bird. So how could anyone find out?",
+  "again": "You can understand two words joined in a way you never heard before. Nobody can ask a bird. So how could anyone find out whether a bird can do that with two calls?",
+  "answer": "Scientists record a call, play it from a hidden speaker, and watch what the listening animals do. That shows what the call means to the listeners. Japanese tits scanned and came closer when two calls were played joined, and did little when the order was swapped. Most did the same with a joined pair that no tit had ever heard before. So they seem to use the parts and the order, though some linguists still doubt this.",
+  "text": "Today you will see how scientists tested this with birds, and you will run the same kind of test with people. Then you will meet honeybees who dance a message about a place far away. You will meet dolphins who answer to something like a name, and apes who were taught human signs. Messages of smell, colour and touch are in the Class 4 lesson on how animals send messages.",
   "art": "Two children on a terrace, one calling with cupped hands, and the other turning to look, with bird silhouettes on the parapet."
  },
  "outcomes": [

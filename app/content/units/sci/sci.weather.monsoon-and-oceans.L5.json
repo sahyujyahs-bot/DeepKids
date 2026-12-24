@@ -3,12 +3,14 @@
  "title": "The monsoon and the oceans: El Niño, La Niña and why some monsoons fail",
  "level": 5,
  "summary": {
-  "text": "The rain on a field in Tamil Nadu can depend on a stretch of sea 10,000 kilometres away. How can that be? In this lesson you follow the winds and warm water of the Pacific Ocean, and see how a small change in them grows into El Niño. You trace how that change reaches India's monsoon through the air, and why the Indian Ocean sometimes cancels it. You also see why the same year can bring a weak monsoon and a flood.",
+  "text": "The rain on a field in Tamil Nadu can depend on a stretch of sea 10,000 kilometres away. How can that be? In this lesson you follow the winds and warm water of the Pacific Ocean, and see how a small change in them grows into El Niño. You trace how that change reaches India's monsoon, and why in some years it does not. You also see why the same year can bring a weak monsoon and a flood.",
   "art": "A globe with a warm red patch in the Pacific and a thin curved arrow reaching to a green field in India."
  },
  "intro": {
-  "hook": "Blow gently along a tray of water for half a minute. Where does the water gather? Now stop blowing. What happens to the water?",
-  "text": "While you blow, the water should heap up a little at the far end. When you stop, the water slides back. The Pacific Ocean does this on a huge scale. Steady winds heap warm water on one side of it. In some years the winds ease, the warm water slides back, and the rain over the Pacific moves with it. That is called El Niño. Today you will find out how it works. You will also follow the change all the way to India. There it can take the June rain from one field and bring a November flood to another.",
+  "hook": "Far out in the middle of the Pacific Ocean, in some years, the sea turns warmer than usual. In many of those same years, the June rain in India comes weak. Fields that have no well go dry. That warm sea is about 10,000 kilometres from India, and no water flows from there to here. So how can a warm sea so far away take the rain from a field in India?",
+  "again": "When the sea in the middle of the Pacific turns warm, the June rain in India is often weak. No water flows between them. So how can a sea so far away take rain from India?",
+  "answer": "In a usual year, steady winds heap warm water in the west of the Pacific, and air rises and rains there. In some years the winds weaken and the warm water spreads east. Wind and sea push each other, so the small change grows. The place where most air rises moves with the warm water, and extra air sinks over India, which stops cloud forming. The link is carried by the air, and the Indian Ocean can cancel it.",
+  "text": "Today you will blow along a tray of water, to see what a steady wind does to a sea. Then you will follow a change in the Pacific Ocean all the way to India. There it can take the June rain from one field and bring a November flood to another.",
   "art": "A shallow tray of water with a child blowing through a straw, water heaped at the far end."
  },
  "outcomes": [

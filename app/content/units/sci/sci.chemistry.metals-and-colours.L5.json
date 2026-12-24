@@ -4,12 +4,14 @@
  "level": 5,
  "cards_mins": 20,
  "summary": {
-  "text": "Many strong colours come from single metal atoms and from whatever is packed around each one. In this lesson you make black ink from rusty nails and cold tea and grow a blue-green crust on copper, with no heating at all. You also meet the metals in your blood and in every leaf, and the metalworkers of Bidar, Aranmula and Swamimalai. Last comes a magnet the size of one molecule.",
+  "text": "Many strong colours come from metals, yet one metal can show many colours. In this lesson you make black ink from rusty nails and cold tea and grow a blue-green crust on copper, with no heating at all. You also meet the metals in your blood and in every leaf, and the metalworkers of Bidar, Aranmula and Swamimalai. Last comes a magnet the size of one molecule.",
   "art": "A red stone and a green stone side by side on a dark cloth. Between them, a small sketch of one atom ringed by six neighbours."
  },
  "intro": {
-  "hook": "A ruby and an emerald are coloured by the same metal. One is red and the other is green. If the metal is the same, what is different?",
-  "text": "Copper wire is pink-brown, and the crust on an old copper vessel is blue-green. An iron nail is grey, rust is orange, and iron mixed with tea is black. So a metal does not have one colour that it carries everywhere. Today you will find out what a metal atom is and how a thing gets a colour. Then you will follow one idea through stones, blood, leaves, dyed cloth and old Indian metalwork. The colour depends on the metal and on what is holding the metal.",
+  "hook": "A ruby is red and an emerald is green. Yet both stones get their colour from the same metal. It happens at home too. A copper vessel shines pink-brown, and the crust that grows on it in a damp corner is blue-green. If the metal is the same, why are the colours so different?",
+  "again": "A ruby and an emerald get their colour from the same metal, yet one is red and the other is green. If the metal is the same, why are the colours different?",
+  "answer": "A coloured thing absorbs some colours of white light, and we see the colours that are left. A metal atom in a compound always has other atoms packed around it, called its neighbours. The neighbours change which colours of light the metal atom absorbs. Ruby and emerald both hold chromium, but the two crystals hold it with different strength. So ruby lets mostly red light pass, and emerald lets green light pass.",
+  "text": "Copper wire is pink-brown, and the crust on an old copper vessel is blue-green. An iron nail is grey, rust is orange, and iron mixed with tea is black. So a metal does not have one colour that it carries everywhere. Today you will find out what a metal atom is and how a thing gets a colour. Then you will follow one idea through stones, blood, leaves, dyed cloth and old Indian metalwork. ",
   "art": "A girl holding a red glass bead up to a window, with a green bead beside it on a saucer."
  },
  "outcomes": [

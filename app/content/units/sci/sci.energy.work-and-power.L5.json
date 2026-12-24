@@ -3,12 +3,14 @@
  "title": "Work and power: when a force does work, when it does none, and how fast the work gets done",
  "level": 5,
  "summary": {
-  "text": "Hold a full water bottle straight out at arm's length for one minute. Your arm aches, and yet in science you have done no work on the bottle, so why is that? In this lesson you lift a one-kilogram bottle slowly, then quickly, and find that the gain is the same but the watts are not. You find out what scientists mean by work and how it differs from energy. Then you read the watts on the appliances at home and see what one unit on the electricity bill really is.",
+  "text": "A child, a pump and a ceiling fan all get things done. How can they be compared? In this lesson you lift a one-kilogram bottle slowly, then quickly, and work out what the bottle gains and how fast. You find out what scientists mean by work and how it differs from energy. Then you read the watts on the appliances at home and see what one unit on the electricity bill really is.",
   "art": "A child lifting a one-litre water bottle from the floor to a table one metre high, with a metre scale against the table leg and a phone timer beside it."
  },
  "intro": {
-  "hook": "Push hard against a wall for ten seconds. Now push a chair across the floor for ten seconds. Both made you try. In which one did you do work?",
-  "text": "In everyday talk, both were work, and so is homework. In science the word is kept for one narrow thing: a force making something move. The chair moved, so you did work on the chair. The wall did not move, so you did none on the wall, however hard you pushed. That narrow meaning lets us count work as a number, and compare a child, a pump and a ceiling fan with the same ruler. Today you will measure your own work and how fast you can do it.",
+  "hook": "Hold a full bottle of water straight out in front of you for one minute. Your arm aches, and you feel you have worked hard. Now lift the same bottle from the floor to a table. That takes one second and hardly tires you. After which of the two is the bottle any different, the long hold or the quick lift? And why does the hold tire you so much more?",
+  "again": "You hold a full bottle out for a minute, and then you lift it from the floor to a table in a second. After which one is the bottle any different? And why does the hold tire you so much more?",
+  "answer": "In science, work is done on a thing only when a force makes that thing move. The quick lift moves the bottle up, so energy passes from your body to the bottle. The bottle stores that energy because of its height. In the long hold the bottle does not move, so no work is done on it and it gains nothing. Your arm tires because tiny muscle fibres keep pulling and letting go, turning food energy into heat.",
+  "text": "In everyday talk, anything that takes effort is called work, and so is homework. In science the word is kept for one narrow thing. That narrow meaning lets us count work as a number, and compare a child, a pump and a ceiling fan with the same ruler. Today you will measure your own work and how fast you can do it.",
   "art": "A child pushing a wall on the left and pushing a chair across a floor on the right, with a distance arrow only under the chair."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A steel container of idli batter on a kitchen counter in the morning, risen to the brim with bubbles on top, beside a mark showing where the batter was the evening before."
  },
  "intro": {
-  "hook": "Look at a bowl of idli batter in the morning. Last night it was flat and thick. Now it is full of bubbles and has climbed up the sides. What made the bubbles?",
-  "text": "Nobody blew into it, and nobody stirred it all night. Something alive was working in the batter while your family slept. Microbes, tiny living beings too small to see, were eating the sugars in the rice and dal. As they ate, they made a gas. The sticky batter trapped the gas, and the batter rose. In this lesson you find out who the microbes are, what they eat, and how warm they like it. You test it yourself with a bottle and a balloon, and with a cup of milk.",
+  "hook": "Look at a bowl of idli batter in the morning. Last night it was flat and thick. Now it has climbed up the sides, it is full of bubbles and it smells a little sour. Nobody added anything. A second bowl of the same batter spent the night in the fridge, and it has hardly changed. What happened in the warm bowl? And why did it not happen in the cold one?",
+  "again": "Idli batter left out on a warm night rises, bubbles and turns a little sour. The same batter in the fridge hardly changes. What happens in the warm batter, and why does it not happen in the cold?",
+  "answer": "Microbes from the rice, the dal and the grinder are alive, and in the batter they eat the sugars. As they eat, they make carbon dioxide gas and lactic acid. The sticky batter traps the gas in tiny bubbles, so the batter rises, and the acid makes it sour. These microbes grow best in warmth, at about 30 to 40 degrees Celsius. In the fridge they still live but grow very slowly, so they make very little gas.",
+  "text": "Nobody blew into it, and nobody stirred it all night. In this lesson you find out what happened in the batter while your family slept. You test it yourself with a bottle and a balloon, and with a cup of milk.",
   "art": "Two photographs side by side: flat idli batter in a steel bowl in the evening, and the same bowl in the morning, full of bubbles and risen to the rim."
  },
  "outcomes": [

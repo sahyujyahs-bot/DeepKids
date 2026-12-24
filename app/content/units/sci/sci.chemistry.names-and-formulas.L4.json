@@ -7,8 +7,10 @@
   "art": "Three small bowls of white salt with paper labels reading uppu, namak and nun, and one larger card behind them that reads NaCl."
  },
  "intro": {
-  "hook": "The symbol for hydrogen is H, and the symbol for oxygen is O. So why is the symbol for sodium Na? The word sodium has neither an N nor an A in it.",
-  "text": "Chemists write every substance with a short code called a formula. Water is H₂O. Carbon dioxide, the gas you breathe out, is CO₂. Table salt is NaCl. The letters stand for kinds of atoms, and some of them come from old Latin names. Sodium was called natrium, so its symbol is Na. The small numbers say how many atoms there are.",
+  "hook": "In Tamil, water is thanni. In Kannada it is neeru, in Hindi it is paani, and in English it is water. But chemists in every country write water in the same way: H₂O. What do you think the two letters and the small 2 are telling them? And could people have picked a different number in place of the 2? Why, or why not?",
+  "again": "Chemists in every country write water as H₂O. What do the letters and the small 2 tell them? And could people have picked a different number? Why, or why not?",
+  "answer": "The letters say which kinds of atoms are in water: H for hydrogen and O for oxygen. The small 2 says that there are two hydrogen atoms for each oxygen atom. People chose the letters, but the number was found by measuring, and nobody could choose it. Atoms join in fixed whole numbers, so pure water always has the same proportions, wherever it comes from. Change one number, as in H₂O₂, and it is a different substance.",
+  "text": "Chemists write every substance with a short code called a formula. Water is H₂O. Carbon dioxide, the gas you breathe out, is CO₂. Table salt is NaCl. Today you will learn to read these codes, and find out where their numbers come from.",
   "art": "A child looking at a salt jar, a steel tumbler of water and a fizzing glass of soda, each with a small card in front: NaCl, H₂O and CO₂."
  },
  "outcomes": [

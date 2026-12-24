@@ -7,8 +7,10 @@
   "art": "A wide dark sky crossed by thin bright threads with small spiral and oval galaxies strung along them, and large empty gaps between the threads."
  },
  "intro": {
-  "hook": "Write your address the long way: door number, street, town, state, India, Earth, Solar System, Milky Way. What comes next? And who decided where each of those places ends?",
-  "text": "After the Milky Way come three more lines: the Local Group, the Virgo Supercluster and Laniakea. The last one was added only in 2014. Nobody put up a fence in space. Astronomers had to decide where our region ends by watching which way thousands of galaxies are moving. Today you will learn what galaxies are doing inside, how they gather, and how a border can be drawn where nothing marks it.",
+  "hook": "Write your address the long way: door number, street, town, state, India, Earth, Solar System, Milky Way. A signboard tells you where your town ends. Out among the galaxies, the huge groups of stars like our Milky Way, there is no signboard and no wall. So how could anyone work out which galaxies belong to our part of the universe, and where our part ends?",
+  "again": "Nothing in space marks where one region of galaxies ends. How could anyone work out which galaxies belong to our part of the universe, and where our part ends?",
+  "answer": "Galaxies are not scattered evenly. Gravity gathers them into groups and clusters, along a web of threads with empty gaps between. Each galaxy also drifts towards whatever pulls it hardest. In 2014 astronomers mapped the drift of about 8,000 galaxies and drew our border where the drifts part, as water parts on a ridge. They named the region Laniakea, and astronomers still argue whether a region drawn this way is a real object.",
+  "text": "After the Milky Way come three more lines: the Local Group, the Virgo Supercluster and Laniakea. The last one was added only in 2014.  Today you will learn what galaxies are doing inside, how they gather, and how a border can be drawn where nothing marks it.",
   "art": "An envelope with a very long address written down its front, the last three lines in a different ink, and a small spiral galaxy drawn as the stamp."
  },
  "outcomes": [

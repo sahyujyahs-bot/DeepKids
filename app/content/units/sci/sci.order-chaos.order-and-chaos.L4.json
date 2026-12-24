@@ -7,8 +7,10 @@
   "art": "A marble balanced on top of an upturned kadai on a sheet of paper marked like a clock face, with dotted paths running off in many directions."
  },
  "intro": {
-  "hook": "Balance a pencil on its point and let go. Which way will the pencil fall? Now do it ten times. Can you make the pencil fall the same way twice in a row?",
-  "text": "The pencil always obeys the same rule: gravity pulls it down. Yet you cannot say which way it will fall, and you cannot make it repeat. Hang the same pencil from a thread and it always ends up pointing straight down. One rule, two very different results. Today you will find out what makes the difference. It matters for weather forecasts, for flocks of birds and for the patterns on a fish.",
+  "hook": "Stand a pencil on its flat end and let go. Do it ten times, as carefully as you can. The pencil falls a different way almost every time. Now hang the same pencil from a thread, lift it to one side and let go. It ends up pointing straight down, every time. Gravity pulls the pencil both times. So why can you say where the hanging pencil will end, but not which way the standing pencil will fall?",
+  "again": "A pencil stood on its end falls a different way each time. The same pencil hung from a thread always ends pointing straight down. Gravity pulls both. Why can you predict only one?",
+  "answer": "Gravity is the same rule both times, and it adds no chance. No hand can stand a pencil up exactly the same way twice. If the standing pencil leans a hair to one side, gravity pulls it further that way, so the tiny lean grows. The marble on top of the upturned kadai does the same. A hanging pencil lifted to one side is sent back, like the marble in a bowl, so differences shrink.",
+  "text": "Today you will find out what makes the difference, with a marble, a bowl and an upturned kadai. It matters for weather forecasts, for flocks of birds and for the patterns on a fish.",
   "art": "A pencil balanced on its point with arrows fanning out in all directions, beside a pencil hanging still from a thread."
  },
  "outcomes": [

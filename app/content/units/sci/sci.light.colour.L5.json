@@ -7,8 +7,10 @@
   "art": "A clear plastic bottle of faintly milky water lit by a torch, glowing pale blue from the side, with an orange spot of light where the beam leaves the far end."
  },
  "intro": {
-  "hook": "On a clear day, hold a sheet of white paper in the shade of a wall, where no direct sunlight reaches it. The paper is still lit. What is lighting it, and what colour is that light?",
-  "text": "The paper in the shade is lit by the sky. Look closely and the shaded paper is a little bluer than paper in direct sunlight. So blue light is coming down from every part of the sky, and not only from the direction of the Sun. Something in the air is turning part of the sunlight aside and sending it to you. Today you find out what does that, why blue gets turned aside most, and what is left of the sunlight afterwards. We study the sky's colours by looking at paper, walls and the sky away from the Sun. Nobody looks at the Sun, even at sunset.",
+  "hook": "At noon the sky is blue all over. Near sunset, the sky low in the west turns orange and red. The Sun is the same and the air is the same. Sunlight looks white, and nobody can see any colour in the air. So why is the sky blue in the day, and red at sunset?",
+  "again": "Sunlight looks white, and nobody can see any colour in the air. So why is the sky blue in the day, and red at sunset?",
+  "answer": "Sunlight is white, a mix of all the colours. The tiny molecules of the air scatter light, which means they send it off in new directions. They scatter blue light many times more strongly than red, so blue reaches your eye from all over the sky. Near sunset the light crosses a far longer path of air, and most of its blue is scattered out on the way. What still arrives is mostly orange and red.",
+  "text": "Here is something to notice first. On a clear day, hold a sheet of white paper in the shade of a wall, where no direct sunlight reaches it. The paper is still lit, and it looks a little bluer than paper in direct sunlight. So light is coming down from every part of the sky, and not only from the direction of the Sun. Today you find out where that light comes from, and why it is blue. We study the sky's colours by looking at paper, walls and the sky away from the Sun. Nobody looks at the Sun, even at sunset.",
   "art": "A child holding white paper in the shadow of a wall under a blue sky, with small blue arrows coming down to the paper from all over the sky."
  },
  "outcomes": [

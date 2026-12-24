@@ -8,7 +8,9 @@
  },
  "intro": {
   "hook": "A goose is rolling a stray egg back to her nest with her beak. A scientist takes the egg away halfway. The goose goes on with the rolling movement, all the way to the nest, with no egg under her beak. Why did she not stop?",
-  "text": "The goose was born able to make this rolling movement. A round thing lying near her nest sets the movement off. Once the movement starts, it runs to the end. Your body has patterns like this too. A blink, a swallow and a yawn each wait for a trigger. In this lesson you find the triggers for three of your own reflexes. You test whether cold water on your face changes your heartbeat. You also meet the ducklings who follow the first moving thing they see.",
+  "again": "A goose went on rolling after her egg was taken away. Why did she not stop?",
+  "answer": "The goose was born able to make the rolling movement, and every greylag goose makes it in the same way. An egg lying outside the nest sets the movement off. Once started, the movement usually runs to the end, as your swallow does. A pattern like this works the first time, with no practice and no teacher. Part of it is still adjusted: she steers the egg when the egg wobbles.",
+  "text": "Your own body does things that you never planned and that nobody taught you. A blink, a swallow and a yawn each wait for a trigger. In this lesson you find the triggers for three of your own reflexes. You test whether cold water on your face changes your heartbeat. You also meet the ducklings who follow the first moving thing they see.",
   "art": "A grey goose on a nest of reeds stretching her neck out and drawing her beak back towards her feet, with a single egg lying apart on the grass and a hand lifting it away."
  },
  "outcomes": [

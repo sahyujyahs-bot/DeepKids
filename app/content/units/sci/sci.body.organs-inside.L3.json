@@ -7,7 +7,9 @@
   "art": "A friendly see-through outline of a child, showing a pink brain in the head, two spongy lungs and a red fist-sized heart in the chest, and a J-shaped stomach under the left ribs."
  },
  "intro": {
-  "hook": "Put your hand flat on your chest and keep very still. You can feel a beat under your hand. It started before you were born, and it goes on while you sleep. What is beating, and where exactly is it?",
+  "hook": "Think of the last time you ran up the stairs as fast as you could. At the top your heart was thumping in your chest, and you were breathing hard. But it was your legs that did the running. Why did your heart and your lungs have to work harder, when your legs were doing the work?",
+  "again": "When you run up the stairs, your legs do the running. Why do your heart and your lungs work harder too?",
+  "answer": "Your legs cannot work alone, because every cell in them needs oxygen and food, and only the blood brings these. The lungs take oxygen from the air, and the blood picks it up. The heart pumps that blood to every cell in the body. When you run, your brain tells your heart to beat faster and your lungs to breathe faster. So running is done by a team of organs who need each other.",
   "text": "Your heart, lungs, stomach and brain are hidden under your skin and bones. You cannot see them, but you can feel what they do. You can feel a beat in your chest, air filling you up and a full feeling after dinner. In this lesson you find out where each organ sits, what it does and how the organs help each other.",
   "art": "A child with one hand on the chest and eyes closed, with a dotted outline of a heart glowing faintly under the hand."
  },

@@ -7,8 +7,10 @@
   "art": "A child's outline with a quick row of round cells at the skin on one side, and on the other side a long shelf of tiny Y-shaped keys, with one key glowing and copying itself."
  },
  "intro": {
-  "hook": "Most children in India have a small round scar on the top of one arm. It came from one tiny injection when they were babies, and it never went away. Why would an injection from one day in your first weeks still matter now?",
-  "text": "That injection was a vaccine. It showed your body a harmless piece of a germ, once, long ago. Your body is still ready for that germ today. You do not remember the injection, but your body has not forgotten the germ. Your body has two defences. One is quick and works the same way every time. The other one learns, and it keeps what it learns for years. In this lesson you find out how a body can learn without a teacher, and how doctors found a way to use that.",
+  "hook": "Most people have chickenpox only once. The first time, the germ makes you ill for days. If the same germ comes back years later, your body stops it before you even feel ill. Nobody showed your body what that germ looks like. So how did your body learn to fight a germ it had never met? And how does it still know that germ years later?",
+  "again": "How does your body learn to fight a germ it has never met? And how does it still know that germ years later?",
+  "answer": "Before any germ arrives, the body makes millions of different B cells, each with a different antibody shape. When a germ arrives, one of those cells happens to fit, and that cell splits into thousands of copies. The germ does not teach the body, and only picks out a cell that was already there. After the fight a few copies stay as memory cells, sometimes for decades. When the same germ comes back, they make antibodies within days.",
+  "text": "Most children in India have a small round scar on the top of one arm. It came from one tiny injection when they were babies, and it never went away. In this lesson you find out why an injection from one day in your first weeks still matters now.",
   "art": "A child's upper arm with a small round scar, and a magnifying circle showing tiny cells standing guard around it."
  },
  "outcomes": [

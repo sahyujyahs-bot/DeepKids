@@ -7,8 +7,10 @@
   "art": "A book resting on a table with one arrow pointing down from its centre and an equal arrow pointing up from the table, and a child looking puzzled beside it."
  },
  "intro": {
-  "hook": "Hold a school bag out in front of you with a straight arm and keep it perfectly still for one minute. Nothing is moving. So why is your arm getting tired?",
-  "text": "Your arm tires because your muscles are pulling upward the whole time. The Earth is pulling the bag down with a force. Your arm must pull up with an equal force, second after second, just to keep the bag where it is. So a thing that is not moving can still have strong forces on it. Today you will learn to find those forces, on a bag, a book, a kite and a fish, by asking two questions about each thing.",
+  "hook": "Hold a school bag out in front of you with a straight arm. Keep it perfectly still for one minute. Nothing is moving, yet your arm gets tired. Why does your arm have to work so hard when nothing moves? And what is pushing or pulling on the bag all that time?",
+  "again": "You hold a school bag out, perfectly still, and your arm gets tired. Why does your arm have to work when nothing moves? What is pushing or pulling on the bag?",
+  "answer": "The Earth pulls the bag down all the time, whether the bag moves or not. To keep the bag still, your arm must pull up on the bag just as hard, second after second. Your muscles are pulling that whole time, though nothing moves. The two forces on the bag are balanced, which means they cancel, not that they have gone. Take away the arm's pull, and the Earth's pull alone would make the bag fall.",
+  "text": "Today you will learn to find the forces on a bag, a book, a kite and a fish, by asking two questions about each thing.",
   "art": "A child holding a school bag at arm's length, with a down arrow on the bag and an up arrow along the arm."
  },
  "outcomes": [

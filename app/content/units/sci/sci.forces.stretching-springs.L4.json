@@ -3,12 +3,14 @@
  "title": "Springs that keep time: stiffness, bouncing and the favourite beat",
  "level": 4,
  "summary": {
-  "text": "Hang four times the load on a spring and it bounces half as fast, but a bigger bounce does not change the time. In this lesson you will time bounces fairly, find which shake builds the biggest bounce, and rank stretchy things by how stiff they are.",
+  "text": "Does a big bounce on a spring take longer than a small one? What changes the time of a bounce? In this lesson you will time bounces fairly, find which shake builds the biggest bounce, and rank stretchy things by how stiff they are.",
   "art": "A bottle hanging from a chain of two rubber bands on a stick across two chairs, a hand at the top moving up and down, and a ruler beside the bottle showing a big bounce."
  },
  "intro": {
-  "hook": "Hang a bottle on a rubber band and pull it down a little. Let go and count ten bounces. Now pull it down much further and count ten bounces again. Which takes longer, the small bounces or the big bounces?",
-  "text": "Most people guess that the big bounces take longer, because the bottle has further to go. You will find out for yourself. This is a clue to something strange about springs. They keep time. Each spring, with its load, has its own beat, and nothing you do to start it changes that beat. In this lesson, you will time bounces, learn what does change the beat, and find out what happens when you push a spring in time with its beat, and out of time with it.",
+  "hook": "Hang a bottle on a rubber band and pull it down a little. Let go, and it bounces up and down. Now pull it down three times as far and let go. Each bounce now has three times as far to travel. Will the big bounces take longer than the small ones? What do you think decides how long one bounce takes, and why?",
+  "again": "A big bounce has further to go than a small bounce, yet both take the same time. Why? And what does change how long a bounce takes?",
+  "answer": "A spring pulls harder when it is stretched further, so in a big bounce the load moves faster. The extra distance and the extra speed make up for each other, so the bounce time stays almost the same. The bounce time is set by the load and by the stiffness of the spring. A heavier load is harder to speed up, so each bounce takes longer. A stiffer spring pulls harder for each centimetre, so each bounce is quicker.",
+  "text": "You will find out for yourself. In this lesson, you will time bounces and learn what changes the time of a bounce. You will also find out what happens when you push a spring in time with its bounces, and out of time with them.",
   "art": "Two bottles on rubber bands side by side, one pulled down a little and one pulled down a lot, with a stopwatch between them."
  },
  "outcomes": [

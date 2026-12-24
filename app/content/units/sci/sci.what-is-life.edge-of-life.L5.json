@@ -3,12 +3,14 @@
  "title": "Viruses and the edge of life: can one definition sort the living from the non-living?",
  "level": 5,
  "summary": {
-  "text": "A virus can copy itself, yet it is not a cell, so is it alive? In this lesson you will play a copying game to see how mistakes build up, test 20 cases against NASA's definition of life, and walk a scale to find out how small a virus is.",
+  "text": "A virus gets copied, yet a virus is not a cell. So is a virus alive? In this lesson you will play a copying game to see how mistakes build up, test 20 cases against NASA's definition of life, and walk a scale to find out how small a virus is.",
   "art": "A small spiky virus particle resting on a brass door handle, beside a cut-away view of a nose cell crowded with new copies of the same virus."
  },
  "intro": {
-  "hook": "Doctors say that soap 'inactivates' a cold virus. Many of them avoid the word 'kills'. Can you kill something if nobody agrees that it is alive?",
-  "text": "A teaspoon of sea water from Marina Beach in Chennai holds about fifty million viruses. Almost none of them can harm you. Nearly all of them infect the bacteria of the sea. A virus is a set of instructions wrapped in a coat. Alone, a virus particle takes in nothing and makes nothing. Inside the right cell, the cell reads the instructions and builds more viruses. So the same virus looks like a speck of dust in one place and like a living being in another. In this lesson you will find out why scientists cannot agree about viruses, what NASA means by the word 'life', and whether life on another world might be built in a different way.",
+  "hook": "A cold virus can lie on a door handle and do nothing at all, like a speck of dust. Inside your nose, the same virus is copied, and soon there are thousands more. Scientists know what a virus is made of and what a virus does. Still they cannot agree on whether a virus is alive. Why is that so hard to decide?",
+  "again": "Scientists know what a virus is made of and what a virus does. Why can they still not agree on whether a virus is alive?",
+  "answer": "A virus particle is instructions in a coat. Alone, a virus takes in nothing and builds nothing, and only a cell can copy them. But the copies differ a little, so viruses evolve, as living beings do. So a virus passes one test for life and fails another. Scientists agree on these facts, and disagree about which test matters most.",
+  "text": "A teaspoon of sea water from Marina Beach in Chennai holds about fifty million viruses. Almost none of them can harm you. Nearly all of them infect the bacteria of the sea.  In this lesson you will find out why scientists cannot agree about viruses, what NASA means by the word 'life', and whether life on another world might be built in a different way.",
   "art": "A child holding a teaspoon of sea water up to the light on a beach, with a magnified circle showing many tiny virus particles among a few larger bacteria."
  },
  "outcomes": [

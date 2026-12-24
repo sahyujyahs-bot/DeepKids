@@ -3,12 +3,14 @@
  "title": "What is light? The evidence that it is a wave, the evidence that it is particles, and what nobody knows",
  "level": 5,
  "summary": {
-  "text": "Look at a far torch through a thin cloth and you see a cross of extra bright spots that are not on the cloth and not on the torch. Where do they come from? In this lesson you test that puzzle and find that only a wave could make those spots, and then you meet experiments in which the same light arrives in separate packets, called photons, as only particles could. You follow how James Clerk Maxwell found what kind of wave light is, and why nothing travels faster. At the end you reach a place where science says plainly that nobody knows what light is.",
+  "text": "Look at a far torch through a thin cloth and you see a cross of extra bright spots that are not on the cloth and not on the torch. Where do they come from? In this lesson you test that puzzle, and you weigh the evidence for two pictures of light that people argued over for three hundred years. You also find out why nothing travels faster than light. At the end you reach a question that science has not yet answered.",
   "art": "A child in a dark room looking through a stretched piece of thin cloth at a small far torch, with a cross-shaped pattern of bright spots drawn around the torch's light."
  },
  "intro": {
-  "hook": "Two torches shine across each other's beams in a dark room. Each beam lands on its own wall as if the other were not there. Two jets of water from two taps could never do that. So what is a beam of light made of?",
-  "text": "Earlier lessons said that light can act like a wave and also like tiny packets. This lesson asks how anyone found that out, and whether both can be true. You will weigh the evidence the way scientists did over three hundred years. One side said light is a stream of particles. The other said light is a wave. Each side had good reasons, and each side won for a while. All tests here use a small torch with batteries. Nobody uses sunlight for these tests, and nobody uses a laser pointer.",
+  "hook": "Two torches shine across each other's beams in a dark room. Each beam lands on its own wall as if the other were not there. Two jets of water from two taps could never do that. So what is a beam of light? Is it a stream of tiny pieces, like sand thrown from a hand? Or is it a wave, like ripples spreading on a pond? How could anyone find out?",
+  "again": "Is a beam of light a stream of tiny pieces, or a wave like ripples on a pond? How could anyone find out, and what did they find?",
+  "answer": "A stream of pieces and a wave would do different things, so people tested what light does. Light from two narrow openings makes bright and dark bands, and only waves can cancel like that. But light also knocks electrons out of metal in separate blows, and very dim light lands as single dots. So light fits each picture in part and neither in full. Physicists agree on how light behaves, and still argue about what light is.",
+  "text": "This lesson asks what light is, and how anyone could find out. You will weigh the evidence the way scientists did over three hundred years. One side said light is a stream of particles. The other said light is a wave. Each side had good reasons, and each side won for a while. All tests here use a small torch with batteries. Nobody uses sunlight for these tests, and nobody uses a laser pointer.",
   "art": "Two torch beams crossing in a dark room, each landing as a clean circle on a different wall."
  },
  "outcomes": [

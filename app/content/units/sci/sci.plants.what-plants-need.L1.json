@@ -7,8 +7,10 @@
   "art": "Three steel plates on a sunny windowsill: one with dry methi seeds, one with small green sprouts, and one half-hidden under an upturned steel bowl."
  },
  "intro": {
-  "hook": "Peel a cabbage, one leaf at a time. The outside leaves are green. The leaves deep inside are pale, almost white. Why?",
-  "text": "It is the same cabbage, and the same plant. But the inside leaves grew wrapped up in the dark. The outside leaves grew in the sunlight. So does a plant need light to be green? And what else does a plant need? In this lesson we grow methi seeds in the light and in the dark, and with and without water, and we watch what happens.",
+  "hook": "Peel a cabbage, one leaf at a time. The outside leaves are green. The leaves deep inside are pale, almost white. Why are the leaves inside so pale? And what would happen to a whole plant who got water every day, but had to live in the dark?",
+  "again": "Why are the leaves deep inside a cabbage pale? And what would happen to a plant who got water every day, but had to live in the dark?",
+  "answer": "The inside leaves grew in the dark, because the outside leaves covered them. Leaves make their green only when light reaches them, as the methi sprouts showed. Green plants make their own food in their leaves, using light, air and water. So water alone is not enough. In the dark, sprouts come up yellow and thin, and without light a plant grows weak.",
+  "text": "What does a plant need to grow well? In this lesson we grow methi seeds in the light and in the dark, and with and without water, and we watch what happens.",
   "art": "A child's hands holding a cabbage cut in half, with green outer leaves and pale yellow-white leaves in the middle."
  },
  "outcomes": [

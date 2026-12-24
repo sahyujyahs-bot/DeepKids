@@ -3,12 +3,14 @@
  "title": "Light comes in packets",
  "level": 5,
  "summary": {
-  "text": "A bright red lamp can shine on a glow sticker for ten minutes and leave it dark, while a dim blue light sets it glowing in seconds. How can a little light do what a lot of light cannot? The answer began with a puzzle about the glow of hot iron in 1900, and it started quantum physics. In this lesson you follow the evidence that light gives and takes its energy in whole packets. The clues are Planck's steps, Einstein's light packets, Compton's bouncing X-rays, Bose's counting and Raman's changed colours. You also meet the scientists who doubted it, and find out what a 'photon' is and is not.",
+  "text": "The answer began with a puzzle about the glow of hot iron in 1900, and it started quantum physics. In this lesson you follow the evidence, one clue at a time. The clues come from Planck in Berlin, Einstein, Compton's X-rays, Bose in Dacca and Raman in Calcutta. You also meet the scientists who doubted it, and find out what a 'photon' is and is not.",
   "art": "A glow-in-the-dark sticker under a large bright red lamp, staying dark, beside the same kind of sticker under a small dim blue light, glowing green. Labels: 'big red lamp: dark', 'small blue light: glows'."
  },
  "intro": {
-  "hook": "A blacksmith pulls an iron rod from the fire. First it glows dull red, then orange, then yellow-white. Why does it never glow blue-violet first, or send out a blast of ultraviolet? In 1900 the best physics in the world said it should.",
-  "text": "Around 1900, physicists thought they understood light completely. It was a wave, and waves can carry any amount of energy, large or small. Then they tried to work out the glow of a hot object, and the sums gave an impossible answer. Fixing that one answer took a new idea: energy comes in steps. Today you will follow that idea from a hot oven in Berlin to a metal plate, an X-ray tube, a desk in Dacca and a bottle of liquid in Calcutta.",
+  "hook": "A glow sticker shines in the dark after light has fallen on it. Shine a bright red light on a rested sticker for ten minutes, and it stays dark. Shine a dim blue light on it for ten seconds, and it glows. There was far more of the red light. So how can a little blue light do what a lot of red light cannot?",
+  "again": "Ten minutes of bright red light leave a glow sticker dark, and ten seconds of dim blue light make it glow. How can a little blue light do what a lot of red light cannot?",
+  "answer": "Light gives its energy in whole packets, and one electron takes in one whole packet or none. The size of a packet is set by the colour: blue packets are large and red packets are small. Brighter light only means more packets, each the same size. A packet that is too small does nothing, because small packets cannot be saved up. So a little blue light can do what any amount of red cannot.",
+  "text": "Around 1900, physicists thought they understood light completely. It was a wave, and waves can carry any amount of energy, large or small. Then they tried to work out the glow of a hot object, and the sums gave an impossible answer. Fixing that one answer took a new idea about light. Today you will follow that idea from a hot oven in Berlin to a metal plate, an X-ray tube, a desk in Dacca and a bottle of liquid in Calcutta.",
   "art": "A blacksmith holding a glowing iron rod with three sections drawn in dull red, orange and yellow-white, each labelled with a rough temperature."
  },
  "outcomes": [

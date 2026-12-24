@@ -3,12 +3,14 @@
  "title": "Energy and living things: how sunlight becomes food, and how food becomes everything a body does",
  "level": 4,
  "summary": {
-  "text": "A moong seed shut in a dark cupboard grows a long shoot with no sunlight at all. Where does the energy come from? In this lesson you grow moong in the dark and beside a window, and compare the two. You find out how plants catch the Sun's energy in sugar, and how every living cell lets that energy out again a little at a time. Then you follow the energy along food chains, down to a place on the sea floor where sunlight never reaches.",
+  "text": "A moong seed shut in a dark cupboard grows a long shoot with no sunlight at all. Where does the energy come from? In this lesson you grow moong in the dark and beside a window, and compare the two. You find out where the energy in food first comes from, and what every living cell does with it. Then you follow the energy along food chains, down to a place on the sea floor where sunlight never reaches.",
   "art": "Two steel bowls of sprouting moong, one beside a sunny window with short green shoots and one inside an open cupboard with long pale shoots."
  },
  "intro": {
-  "hook": "Put your palm on your cheek. Your cheek is warm. You have not been near a stove or the Sun. So where is that heat coming from?",
-  "text": "The heat in your cheek comes from the food you ate. Your body is letting the energy of that food out, slowly, every second, in every part of you. The food got its energy from a plant, and the plant got that energy from sunlight. Today you will set up a test with moong seeds to see what a living being does with stored energy when no light can reach them.",
+  "hook": "Put your palm on your cheek. Your cheek is warm. It was warm when you woke up this morning too, after a whole night away from the Sun and the stove. Where does that heat keep coming from? And why does it never stop, even while you sleep?",
+  "again": "Your cheek is warm, even after a whole night away from the Sun and the stove. Where does that heat keep coming from, and why does it never stop?",
+  "answer": "Your body uses energy at every moment, even asleep, to keep your heart beating and every cell working. That energy comes from food. Each cell lets the energy out of food a little at a time, which is called respiration. Most of that energy ends up leaving the body as heat, and that is the warmth in your cheek. The food's energy was first caught from sunlight by a plant.",
+  "text": " Today you will set up a test with moong seeds to see what a living being does with stored energy when no light can reach them.",
   "art": "A child with a palm on a cheek, and faint arrows running back from the child to a plate of food, to a paddy plant and to the Sun."
  },
  "outcomes": [

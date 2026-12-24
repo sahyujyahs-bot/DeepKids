@@ -3,12 +3,14 @@
  "title": "Gravity bends space and time: how Einstein got there, who helped, and how each claim was tested",
  "level": 5,
  "summary": {
-  "text": "Roll two bottle lids joined by a pencil from a smooth floor onto a towel, at a slant. Nobody steers it, yet it turns towards the towel. Why would a thing with no steering change its direction? In this lesson that small turn becomes a way to think about Einstein's account of gravity, in which clocks tick at different rates at different heights and falling things follow from that. You learn how the idea was reached, who helped build it, how starlight, Mercury, radar echoes and ripples from colliding black holes tested it, and where it still fails.",
+  "text": "Roll two bottle lids joined by a pencil from a smooth floor onto a towel, at a slant. Nobody steers it, yet it turns towards the towel. Why would a thing with no steering change its direction? In this lesson that small turn becomes a way to think about Einstein's account of gravity. You learn how the idea was reached, who helped build it, how starlight, Mercury, radar echoes and ripples from colliding black holes tested it, and where it still fails.",
   "art": "Two bottle lids joined by a pencil rolling from a smooth floor onto a towel at a slant, with a dotted path that bends where it meets the towel's edge."
  },
  "intro": {
-  "hook": "Stand still and notice the soles of your feet. Something is pressing on them. Is the Earth pulling you down, or is the floor pushing you up?",
-  "text": "Newton would say the Earth pulls you down and the floor pushes back. Einstein gave a different answer. He said that nothing is pulling you. The floor is pushing you off the path you would follow if you were left alone, and that path is falling. To see why he thought so, you need one test with two bottle lids and one odd fact about clocks. Other lessons have shown curved surfaces and slow clocks. This one puts them together and asks how anyone checked.",
+  "hook": "Stand still and notice the soles of your feet. The floor is pressing on them. Now think of jumping off a step. For the moment that you are falling, nothing presses on you, and you feel nothing pulling you either. People say gravity pulls you down the whole way. If a pull is there, why can a falling person not feel it? And if nothing is pulling, what makes you go down?",
+  "again": "A falling person feels nothing pulling them. If gravity is a pull, why can they not feel it? And if nothing is pulling, what makes them go down?",
+  "answer": "A falling person and everything near them fall together, so nothing presses on anything and no weight is felt. Einstein took this to mean that gravity is not a pull like a push from a hand. In his theory, a thing left alone follows the straightest path through space and time. Clocks lower down tick more slowly, and that path leans towards the slower side, which is down. What you feel when you stand is the floor pushing on you.",
+  "text": "Newton would say the Earth pulls you down and the floor pushes back. Einstein gave a different answer. To follow it, you need one test with two bottle lids and one odd fact about clocks. Other lessons have shown curved surfaces and slow clocks. This one puts them together and asks how anyone checked.",
   "art": "A child standing barefoot on a floor with a small up-pointing arrow under each foot and a thought bubble holding a question mark."
  },
  "outcomes": [

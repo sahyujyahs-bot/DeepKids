@@ -7,8 +7,10 @@
   "art": "A steel katori of white powder fizzing with bubbles where a few drops of water have landed, beside a dry katori where nothing happens."
  },
  "intro": {
-  "hook": "Put a pinch of baking soda and a pinch of citric acid side by side on a dry steel plate. Push them together with a dry spoon. Watch for one minute. Is anything happening?",
-  "text": "Dry powders can sit together for months and stay just the same. Yet a few drops of water change them in a second. In this lesson you find out what water does to them. Then you find out why every living being began in water, long ago, and how long the story of life really is. Before you read on, make a guess. Will the powders fizz if you pour cooking oil on them instead of water? You are going to test it.",
+  "hook": "A dry seed can sit in a jar for months, and nothing happens. Give the seed water, and the seed starts to grow. A crow, a coconut tree, an ant and you all need water too. No living being anywhere can do without it. Why does every living being need water inside them?",
+  "again": "No living being can do without water. Why does every living being need water inside them?",
+  "answer": "The chemicals of life can react only when they meet, and they meet when they are dissolved in water. Dry baking soda and citric acid did nothing until water let them meet. Inside every cell, the chemicals of life are dissolved in water, where they meet and react all day. That is how a cell grows and uses food. So scientists think life began in water, and every living being still carries water in their cells.",
+  "text": "Baking soda and citric acid are two dry kitchen powders. They can sit together for months and stay just the same. Yet a few drops of water change them in a second. In this lesson you find out what water does to them. Then you find out why every living being began in water, long ago, and how long the story of life really is. Before you read on, make a guess. Will the powders fizz if you pour cooking oil on them instead of water? You are going to test it.",
   "art": "A girl kneeling at a kitchen counter, watching two small heaps of white powder on a steel plate, with a dry spoon in her hand."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Finding out: planning a test and watching slow changes",
  "level": 3,
  "summary": {
-  "text": "A cut apple turns brown, yet nobody can see it happen. How can you catch a change that is too slow to watch? In this lesson you will look at an apple every ten minutes, plan your own apple test, and follow a banana for five days.",
+  "text": "A cut apple turns brown, yet nobody can see it happen. How can you catch a change that is too slow to watch? In this lesson you will watch three apple slices for an hour, plan your own apple test, and follow a banana for five days.",
   "art": "A white plate with three apple slices labelled plain, lemon and water, and beside it a child's notebook page with a row of small drawings of the slices, each with a time written under it."
  },
  "intro": {
-  "hook": "Cut a slice of apple and put it on a plate. Now stare at it for one whole minute without looking away. Did it change? Leave it on the plate, and look again in half an hour.",
-  "text": "In half an hour the cut side has gone yellow or brown. Yet in the minute you stared, you saw nothing happen. The change was real, but too slow for one look. To catch a slow change, you need a plan: look again and again at set times, and write down what you see each time. That is how scientists watch things that change slowly, from a cut apple to a growing child to a star.",
+  "hook": "A freshly cut apple slice is cream. Half an hour later the cut side is brown. But stare at the slice, and the slice never seems to change while you watch. Why can you not see the change happening? And how could you catch a change that is too slow to see?",
+  "again": "A cut apple slice turns brown, yet it never seems to change while you watch. Why can you not see the change happening? And how could you catch a change that slow?",
+  "answer": "The change in one minute is too small for our eyes, though the slice is changing all the time. To catch a slow change, you look again and again at set times, such as every 10 minutes for an apple. Each look is done the same way and recorded then and there, with the time and a score, drawing or photo. Laid in a row, the records show the change step by step. Memory alone can change without our noticing.",
+  "text": "Today you will make a plan before anything is cut. Then you will watch three apple slices, and find out what changes how fast a cut apple goes brown. Scientists also watch a growing child and a star in the way you will learn today.",
   "art": "A child sitting with chin on hands, staring hard at a pale apple slice on a plate, and the same slice beside a clock half an hour later, its cut face gone brown."
  },
  "outcomes": [

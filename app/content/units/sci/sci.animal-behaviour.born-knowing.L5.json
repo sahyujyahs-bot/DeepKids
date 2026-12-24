@@ -3,12 +3,14 @@
  "title": "Born knowing and learning: where a behaviour comes from, and what getting used to things shows",
  "level": 5,
  "summary": {
-  "text": "On a busy Chennai street, a pigeon walks between your feet. In a quiet field, the same kind of bird flies off while you are still far away. Was the street pigeon born calm, or did she get used to people? You wear a soft band on your wrist to find out how soon your body stops feeling the band, and what brings the feeling back. Then you follow the tests scientists use to find out what a being is born with and what she learns.",
+  "text": "On a busy Chennai street, a pigeon walks between your feet. In a quiet field, the same kind of bird flies off while you are still far away. Was the street pigeon born calm, or did she get used to people? You wear a soft band on your wrist and rate, minute by minute, how much you feel the band. Then you follow the tests scientists use to find out what a being is born with and what she learns.",
   "art": "A pigeon walking calmly between sandals on a busy street, and a pigeon in an empty field lifting off, with a child's wrist wearing a soft cloth band in the corner."
  },
  "intro": {
-  "hook": "Think of your own name. Did you know it on the day you were born? No. Yet on that day you could already cry, suck and grip a finger. Where did each of these come from?",
-  "text": "Some things a body can do from the start. Other things have to be learned. Today you test one very simple kind of learning on yourself. You wear a soft band on your wrist and slowly stop feeling it. Before that, one kitten shows you the four questions scientists ask about anything a living being does. Then you meet foxes bred for calm, newborn snakes who already like slugs, and babies who answer questions before they can speak. By the end you will see why 'born with it or learned it?' is harder to answer than it sounds.",
+  "hook": "In a busy street in Chennai, a pigeon pecks at grain right beside people's feet. In a quiet field outside the city, a pigeon of the same kind flies off when a person is still twenty steps away. Was the street pigeon born calm, or did her life in the street make her calm? And how could anyone find out which?",
+  "again": "A street pigeon is calm near people, and a field pigeon of the same kind flies away. Was the street pigeon born calm or did she become calm, and how could anyone find out?",
+  "answer": "A being reacts less and less to something that keeps happening and does no harm, so a pigeon can get used to people. Watching her cannot show whether genes also help. Scientists test that by comparing newborns from two places before they have had any experience. Even then, a behaviour cannot be cut into a share from genes and a share from experience. Both are needed in full, as a field needs both length and width.",
+  "text": "Some things a body can do from the start. Other things have to be learned. Today you test one very simple kind of learning on yourself. You wear a soft band on your wrist and rate how much you feel the band, minute by minute. Before that, one kitten shows you the four questions scientists ask about anything a living being does. Then you meet foxes bred for calm, newborn snakes who already like slugs, and babies who answer questions before they can speak. By the end you will see why 'born with it or learned it?' is harder to answer than it sounds.",
   "art": "A newborn gripping a finger, a toddler stepping, and a child with a soft cloth band on the wrist, drawn in a row."
  },
  "outcomes": [

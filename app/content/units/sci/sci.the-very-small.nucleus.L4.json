@@ -3,12 +3,14 @@
  "title": "The nucleus: radioactivity, fission and fusion",
  "level": 4,
  "summary": {
-  "text": "A lump of uranium ore, lying in a dark drawer, keeps giving out rays for crores of years with nothing feeding it. Where does that energy come from, and why can nobody say which atom will go next? In this lesson you shake a box of marked paper squares to see how a crowd can keep exact time when each member acts by chance. You meet Marie Curie, who showed that the rays come from inside the atom, and Lise Meitner, who worked out how a nucleus splits. Then you follow the nucleus outwards: to the heat inside the Earth, to the Sun, and to the arguments over nuclear power.",
+  "text": "A lump of uranium ore lies in a dark drawer with nothing feeding it, yet something keeps coming out of the ore, year after year. What is it, and where does it come from? In this lesson you shake a box of marked paper squares to see how a crowd can keep exact time when each member acts by chance. You meet Marie Curie, who measured what comes out of uranium, and Lise Meitner, who worked out how a nucleus splits. Then you follow the nucleus outwards: to the heat inside the Earth, to the Sun, and to the arguments over nuclear power.",
   "art": "A shoebox lid tipped to spill small paper squares on a table, some showing a marked side, with a child sorting them into two piles and a tally sheet beside her."
  },
  "intro": {
-  "hook": "A banana, a brick wall, a granite kitchen counter and your own body all have something in common. In each of them, a few atoms are changing into different atoms every second. Did you know that was happening inside you?",
-  "text": "It is, and it always has been, for every living being on Earth. The change happens in the nucleus, the tiny centre of an atom. Most nuclei last without any change. A few kinds are unstable. They change by themselves, and give out rays as they do. This is called radioactivity. Today you will find the rule that these changes follow, using paper squares. Nothing radioactive is needed, and none should ever be handled at home.",
+  "hook": "In 1896 a scientist in Paris put some crystals that held uranium in a dark drawer. Under the crystals lay a photographic plate, wrapped so that no light could reach it. Such a plate turns dark only where light falls on it. Days later the plate showed a dark picture of the crystals. Nothing had lit or heated them. So what came out of the crystals, and what inside them was making it? And how long could they keep doing this?",
+  "again": "Crystals in a dark drawer darkened a wrapped photographic plate, with nothing lighting or heating them. What came out of the crystals, what inside them made it, and how long could they keep doing this?",
+  "answer": "The uranium atoms in the crystals have an unstable nucleus, which changes by itself and gives out rays. Marie Curie found that the rays depend only on how much uranium is there, so they come from inside the atom. Each change turns the atom into a different element. Nobody can say when one nucleus will change, but half of them change in a fixed time called the half-life. For uranium-238 that time is roughly 450 crore years, so the rays fade very slowly.",
+  "text": "Today you will find the rule that this rock follows, using paper squares. Nothing radioactive is needed, and none should ever be handled at home.",
   "art": "A banana, a brick, a slab of granite and the outline of a child, each with two or three tiny sparks drawn inside."
  },
  "outcomes": [

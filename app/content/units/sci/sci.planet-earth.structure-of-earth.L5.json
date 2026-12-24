@@ -7,8 +7,10 @@
   "art": "A world map cut into plates like cracked eggshell, with small arrows and a child's finger on India."
  },
  "intro": {
-  "hook": "Push a flat strip of dough from both ends. Now pull the same strip apart. Does it do the same thing both times?",
-  "text": "It does not. Pushed, the dough piles up into folds. Pulled, it thins and splits. The dough was the same both times. Only the direction of the force changed. The rock of the Earth's outer shell behaves in a similar way, very slowly. Where the shell is pushed together, the land piles up into mountains. Where the shell is pulled apart, it splits and a sea can open. Today you will find out what the Earth is like inside, and how its shell moves. You will also find out how anyone can know this, when nobody has been deeper than a few kilometres.",
+  "hook": "The Himalaya are the highest mountains on Earth, and they are still getting taller. Every year they rise by a few millimetres. Nobody is piling rock on top of them. So what is pushing a whole range of mountains up? And where could such a strong push come from?",
+  "again": "The Himalaya are still rising by a few millimetres every year. What is pushing them up, and where does the push come from?",
+  "answer": "The Earth's stiff outer shell is broken into plates, which ride on hot mantle rock that slowly flows. The plate that carries India moves north-east about 5 centimetres a year. About 50 million years ago India met Asia. Continents are light rock, so neither could sink, and the rock between them was squeezed into folds, like dough pushed from both ends. India is still pushing, so the Himalaya are still rising.",
+  "text": "Mountains look as if they have always been there and always will be. Today you will find out what the Earth is like inside, and how its shell moves. You will also find out how anyone can know this, when nobody has been deeper than a few kilometres.",
   "art": "Two dough strips side by side, one folded and thick, one thin and split."
  },
  "outcomes": [

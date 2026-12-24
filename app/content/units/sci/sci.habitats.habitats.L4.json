@@ -7,8 +7,10 @@
   "art": "A cutaway of a small flat with four plates holding ice cubes: on a sunny sill, on a shaded floor, under an upturned bowl and inside a cupboard."
  },
  "intro": {
-  "hook": "Put the back of your hand on a sunny windowsill or wall. Now put it on the floor under a bed or a table. Both places are in one home. Do they feel like the same place?",
-  "text": "A weather report gives one temperature for your whole city. Your hand has just found two different temperatures within a few steps. An ant, a spider or a patch of moss lives in one small spot, not in the whole city. For them the conditions of that spot are what count. Today you will measure three conditions, heat, light and water, in four spots of your home. Then you will see how those three conditions shape every living place on Earth.",
+  "hook": "The weather report gives one temperature for your whole city. Now lift a flowerpot on a hot afternoon. You often find small animals hiding under it. On the sunny rim of the same pot, a hand's width away, there is usually nobody. It is the same city and the same afternoon. Why does such a small move matter so much to a small animal?",
+  "again": "Small animals hide under a flowerpot, and there is usually nobody on its sunny rim, a hand's width away. Why does such a small move matter so much to a small animal?",
+  "answer": "Three conditions shape a habitat most: temperature, light and water. They can change within a few centimetres. Under a pot it is dark, cool and damp, and on the rim it is bright, hot and dry. Every kind of living being has limits of heat, light and water, and beyond them they die or must leave. So a small being lives by the conditions of their own spot, and one home holds many small habitats.",
+  "text": "Put the back of your hand on a sunny windowsill or wall. Now put it on the floor under a bed or a table. Notice what your hand feels in each place. Today you will measure three conditions, heat, light and water, in four spots of your home. Then you will see how those three conditions shape every living place on Earth.",
   "art": "A child with one hand on a bright windowsill and the other reaching under a table, with small heat marks drawn over the sill."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Noise and our ears: what loud sound does, who it reaches, and how sounds warn",
  "level": 5,
  "summary": {
-  "text": "A drummer loves her drum, but its beat wakes the baby next door and sends a myna away from her nest. Is it noise, or is it music? In this lesson you measure the sounds of your own home and street in decibels. You find out what loud sound does to the tiny hair cells inside the ear, and why that damage does not heal. You also look at what noise does to sleep, learning and other animals, at India's noise rules, and at warning sounds that are loud on purpose.",
+  "text": "A drummer loves her drum, but its beat wakes the baby next door and sends a myna away from her nest. Is it noise, or is it music? In this lesson you measure the sounds of your own home and street in decibels. You find out what loud sound does deep inside the ear, and whether the ear can mend itself. You also look at what noise does to sleep, learning and other animals, at India's noise rules, and at warning sounds that are loud on purpose.",
   "art": "A street seen from a balcony with a drummer, a honking auto, a sleeping baby at a window and a myna on a wire, with a child holding a phone that shows a decibel number."
  },
  "intro": {
-  "hook": "Close your eyes for one minute and count every different sound you can hear. Now open them. Which of those sounds did you want to hear, and which would you switch off if you could?",
-  "text": "You can shut your eyes, but you cannot shut your ears. Sound reaches them all day and all night, wanted or not. Some of it is only a nuisance. Some of it is strong enough to harm the ear for life, and gives no pain while it does so. Today you will measure sound with a number and learn what happens deep inside the ear. Then you will work out how a family, a street and a city can keep their hearing.",
+  "hook": "A wedding band plays right beside you all evening. Nothing hurts. When you get home, voices sound dull and far away, and there is a ringing in your ears. By morning you hear as well as ever. What happened inside your ears that evening? And now that your hearing is back, was any harm done? Why do you think so?",
+  "again": "After an evening beside a loud band, voices sound dull and your ears ring, and by morning your hearing is back. What happened inside your ears, and was any harm done?",
+  "answer": "Loud sound bends the tiny hairs on the hair cells in the inner ear too far. The overworked cells answer weakly for some hours, so sounds are dull, and then most of them recover. If this happens again and again, hair cells die, and in people they are never replaced. Hearing that comes back may still hide harm: in mice, links to the hearing nerve were lost for good. Whether this happens in people is still argued.",
+  "text": "You can shut your eyes, but you cannot shut your ears. Sound reaches them all day and all night, wanted or not. Some of it is only a nuisance. Some of it is far stronger than that. Today you will measure sound with a number and learn what happens deep inside the ear. Then you will work out how a family, a street and a city can keep their hearing.",
   "art": "A child sitting with closed eyes while small labelled sound-lines arrive from a fan, a pressure cooker, a crow, a horn and a far-off loudspeaker."
  },
  "outcomes": [

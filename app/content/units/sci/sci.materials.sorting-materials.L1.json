@@ -7,7 +7,9 @@
   "art": "A girl kneeling beside a bucket of water. A steel katori floats on top, and a steel spoon, a key and a coin lie at the bottom. Beside the bucket are two small piles of kitchen things."
  },
  "intro": {
-  "hook": "Here are six things: a steel spoon, a pencil, a comb, a key, a bottle cap and a wooden spoon. Can you put them into two groups? What question did you ask to make your groups?",
+  "hook": "Drop a small steel key into a bucket of water. The key sinks straight to the bottom. Now think of a big ship on the sea at Kochi. The ship is made of steel too, and it is much, much heavier than the key. But the ship floats. Why does the small steel key sink, when the big steel ship floats?",
+  "again": "A small steel key sinks, and a big steel ship floats. Both are steel. Why?",
+  "answer": "Water pushes up on everything you put in it. A key or a spoon is solid steel, so the water cannot hold it up. A ship is like a steel katori: wide and hollow, with air inside. The steel is thin and the rest is air, so it is light for its size, and water can hold it up. Fill the katori with water, and the air is pushed out, so it sinks.",
   "text": "People sort things every day. A grandmother in Kochi puts the steel vessels on one shelf and the glass jars on another. In Mumbai, the dabbawalas sort thousands of tiffin boxes by the marks on the lids. To sort, you ask one question about each thing, like 'Is it metal?' If the answer is yes, the thing goes in one group. If the answer is no, it goes in the other group.",
   "art": "Three small pictures side by side: a grandmother putting steel vessels on a shelf, a dabbawala in a white cap sorting tiffin boxes with painted marks, and a bangle seller with rows of red and green bangles."
  },

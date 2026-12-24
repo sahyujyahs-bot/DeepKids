@@ -3,12 +3,14 @@
  "title": "Cells and batteries, electroplating and stopping rust: Volta, Faraday and the lithium-ion cell",
  "level": 5,
  "summary": {
-  "text": "Two iron nails sit in salt water, one bare and one wrapped with a strip of aluminium foil. After a week, will one nail be rusty and the other clean? How could a strip of foil protect a nail it only touches? In this lesson you run that test with five nails. You learn that a battery, a plated spoon and a rusting gate are the same event: electrons leaving one metal and arriving somewhere else.",
+  "text": "Two iron nails sit in salt water, one bare and one wrapped with a strip of aluminium foil. After a week, will one nail be rusty and the other clean? How could a strip of foil protect a nail it only touches? In this lesson you run that test with five nails. You learn what a battery, a plated spoon and a rusting gate have in common.",
   "art": "Five clear plastic tumblers in a row, each with one iron nail, labelled dry, tap water, salt water, oiled, and foil-wrapped, with rust clouds in two of them."
  },
  "intro": {
-  "hook": "Find a torch, a remote or a clock that takes cells. Open the cover and look at one cell. One end has a small bump and a plus sign. The other end is flat with a minus sign. The cell has sat there for months, doing nothing you can see. What is waiting inside?",
-  "text": "Inside the cell, two substances are ready to react. One is ready to give electrons and the other is ready to take them. The cell is built so that the electrons cannot cross inside. Their only way is out through the minus end, round the wire and back in at the plus end. The Class 4 lesson on batteries and rust showed that a metal which reacts gives away electrons. Today you find out how people control where those electrons go.",
+  "hook": "Put two iron nails of the same kind into salt water. Leave one bare. Wrap a strip of kitchen foil tightly round the middle of the other, so that both its ends still stick out into the water. Which nail do you think will rust more in a week? Could a strip of foil protect iron that it only touches, and if so, how?",
+  "again": "One iron nail in salt water is bare. Another has a strip of kitchen foil wrapped round the middle. How could a strip of foil protect iron that it only touches?",
+  "answer": "Iron rusts when its atoms give up electrons and go into the water, and oxygen and water take those electrons. Aluminium gives up electrons more easily than iron. Where the foil touches the nail, the aluminium gives up electrons, and they flow into the iron. So the foil is eaten away, and the iron atoms stay where they are. A battery works the same way: one substance gives up electrons, and they arrive somewhere else.",
+  "text": "Now open a torch or a remote and look at one cell. Inside the cell, two substances are ready to react. One is ready to give electrons and the other is ready to take them. The cell is built so that the electrons cannot cross inside. Their only way is out through the minus end, round the wire and back in at the plus end. The Class 4 lesson on batteries and rust showed that a metal which reacts gives away electrons. Today you find out how people control where those electrons go.",
   "art": "A hand holding an AA cell beside an open torch, with the plus and minus ends circled."
  },
  "outcomes": [

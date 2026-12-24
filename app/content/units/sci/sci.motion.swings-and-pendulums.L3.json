@@ -3,11 +3,13 @@
  "title": "Swings and pendulums: what changes how fast they swing",
  "level": 3,
  "summary": {
-  "text": "Does a heavier weight make a swing quicker, or a shorter thread? In this lesson you will hang a bag of coins from a thread, time ten swings while changing one thing at a time, and try to make a pendulum that swings once every second.",
+  "text": "What makes a swing go back and forth more quickly? In this lesson you will hang a bag of coins from a thread. You will time ten swings while changing one thing at a time, and try to make a pendulum that swings once every second.",
   "art": "A child at a dining table timing a bag of coins swinging on a thread from a ruler, with a playground swing and an old pendulum wall clock drawn faintly behind."
  },
  "intro": {
-  "hook": "Hold a bunch of keys by its ring and let the keys hang. Pull them a little to one side and let go. They swing back and forth by themselves. Now try a tiny push and then a big push. Does the big push make each swing quicker, or only wider?",
+  "hook": "Hold a bunch of keys by its ring and let the keys hang. Pull them a little to one side and let go. They swing back and forth by themselves. Now suppose you want each swing to take less time. You could give a bigger push. You could add more keys. You could hang the keys from a long lace, or from a short one. Which of these would make each swing quicker, and why do you think so?",
+  "again": "You want a hanging bunch of keys to swing back and forth more quickly. What would you change, and why do a bigger push and a heavier bunch not do it?",
+  "answer": "Only the length changes the time much: a shorter pendulum swings quicker, and a longer one swings slower. More weight does not, because gravity pulls a heavier bob harder, but a heavier bob is also harder to get moving. A wider start does not either. The bob starts higher and moves faster, but it also has a longer path to cover. In the Swing Test, a thread a quarter as long took about half the time.",
   "text": "Anything that hangs from one point and swings back and forth is a pendulum. Swings, cradles, jhumkas and the keys in your hand are all pendulums. In this lesson you find out what makes a pendulum swing quickly or slowly. Make a guess now, and keep it. You will test it soon.",
   "art": "A child's hand holding a ring of keys that swing back and forth, with a faint curved arrow showing the swing."
  },
