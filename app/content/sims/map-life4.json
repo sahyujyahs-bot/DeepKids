@@ -1,0 +1,114 @@
+{
+  "sci.body.skeleton": [
+    {
+      "id": "same-bones",
+      "title": "Same bones, different limbs",
+      "why": "Slide from a person's arm to a bat's wing, a whale's flipper and a bird's wing, and see the same set of bones in each."
+    }
+  ],
+  "sci.body.organs-inside": [
+    {
+      "id": "blood-share",
+      "title": "Where the blood goes: rest and run",
+      "why": "Slide from rest to a hard run and watch the beans of blood move from the gut and kidneys to the muscles."
+    }
+  ],
+  "sci.body.heart-blood-breath": [
+    {
+      "id": "gill-counterflow",
+      "title": "A gill: which way should the blood flow?",
+      "why": "Flip the blood to flow with the water or against it, and see how much oxygen it leaves with."
+    }
+  ],
+  "sci.body.bones-and-joints": [
+    {
+      "id": "bone-mends",
+      "title": "A broken bone mends",
+      "why": "Slide through the four stages of mending, take the splint off, and compare with what an X-ray shows."
+    }
+  ],
+  "sci.body.digestion": [
+    {
+      "id": "squeeze-along",
+      "title": "Squeezed along, not dropped",
+      "why": "Tilt the body, even head down, and watch rings of muscle push a mouthful to the stomach; then switch the muscles off."
+    }
+  ],
+  "sci.body.how-babies-grow": [
+    {
+      "id": "placenta-cord",
+      "title": "The placenta and the cord",
+      "why": "Follow food and oxygen from the mother's blood, across the thin wall of the placenta and along the cord to the baby."
+    }
+  ],
+  "sci.what-is-life.cells": [
+    {
+      "id": "pond-swimmers",
+      "title": "Three swimmers, one cell each",
+      "why": "Meet an amoeba, a paramecium and a euglena, and see how one cell moves, feeds and senses, each in her own way."
+    }
+  ],
+  "sci.what-is-life.inside-a-cell": [
+    {
+      "id": "drift-or-walk",
+      "title": "Drift or be carried?",
+      "why": "Race wandering parcels against one carried by a motor protein, and see why a long cell needs tracks."
+    }
+  ],
+  "sci.what-is-life.cells-divide": [
+    {
+      "id": "chromosome-shuffle",
+      "title": "The shuffle: one from every pair",
+      "why": "Shuffle which chromosome of each pair goes into an egg or sperm cell, and see how fast the number of mixes grows."
+    }
+  ],
+  "sci.evolution.story-of-life": [
+    {
+      "id": "rusting-sea",
+      "title": "The rusting sea",
+      "why": "Add microbes that make oxygen to an early sea full of iron, and watch rust settle in layers before oxygen reaches the air."
+    }
+  ],
+  "sci.evolution.family-tree-of-life": [
+    {
+      "id": "dice-clock",
+      "title": "The dice clock",
+      "why": "Let chance change the DNA letters of two lines after they split, and see how counting differences tells the time, with a range."
+    }
+  ],
+  "sci.animals.animal-bodies": [
+    {
+      "id": "octopus-squeeze",
+      "title": "An octopus through a hole",
+      "why": "Push a boneless octopus through holes of different sizes and find the one hard part that sets the limit."
+    }
+  ],
+  "sci.animals.invertebrates": [
+    {
+      "id": "worm-water-skeleton",
+      "title": "An earthworm's water skeleton",
+      "why": "Squeeze an earthworm's rings thinner and watch them grow longer, then follow the wave that lets her crawl with no bones."
+    }
+  ],
+  "sci.animals.insects": [
+    {
+      "id": "compound-eye",
+      "title": "A fly's eye view",
+      "why": "Change how many facets an insect's eye has and see a garden turn from smudges of colour into a picture."
+    }
+  ],
+  "sci.animals.body-plans": [
+    {
+      "id": "cut-the-body",
+      "title": "Cut the body: do the halves match?",
+      "why": "Turn a cut through a starfish, a jellyfish, a gecko and a snail to find how many ways each body has matching halves."
+    }
+  ],
+  "sci.senses.more-senses": [
+    {
+      "id": "shark-electric",
+      "title": "A shark's electric sense",
+      "why": "Move a shark towards a flatfish hidden under sand and see when she feels the fish's faint electric field."
+    }
+  ]
+}
