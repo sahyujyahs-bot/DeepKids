@@ -370,9 +370,12 @@ ${invContext()}
 Return JSON only: {"lessons":[{"title":"short, plain","pages":"which part","summary":"2 sentences: what the child learns","with":["key"]}]}${mbSource(book)}`,
     opts,
   );
-  const L = (out?.lessons || []).slice(0, MB_MAX_LESSONS).filter((x) => x?.title),
+  // the list may come back as a bare list, or under another name, or with "name" for "title"; if it has nothing usable the
+  // whole material is one lesson
+  const listed = Array.isArray(out) ? out : out?.lessons || out?.parts || out?.items || [],
+    named = listed.map((x) => ({ ...x, title: x?.title || x?.name || x?.topic })).filter((x) => x.title),
+    L = (named.length ? named : [{ title, pages: "all of it", summary: "" }]).slice(0, MB_MAX_LESSONS),
     valid = new Set([...allUnits(), ...everyUnit()].map((u) => u.k));
-  if (!L.length) throw new Error("the list of lessons was empty");
   book.lessons = [];
   const skipped = [];
   try {
