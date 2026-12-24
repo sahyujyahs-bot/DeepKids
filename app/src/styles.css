@@ -8883,6 +8883,7 @@ header.top #backTop {
     position: fixed;
     inset: var(--topbar) 0 0 auto;
     width: var(--side);
+    height: auto; /* from the top bar to the foot of the screen: a dialog left alone grows as tall as its words */
     max-height: none;
     margin: 0;
     z-index: 60;

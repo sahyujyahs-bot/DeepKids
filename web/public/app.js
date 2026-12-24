@@ -27350,18 +27350,18 @@ function yearOrbit() {
         cs = statusOf(u.k),
         dn = rank[cs] >= 2,
         lr = cs === "learning";
-      o += `<g class="${subjClass(s)} bead ${lr ? "pulse" : ""}" data-act="chapter" data-k="${u.k}" role="button" aria-label="${esc(u.title)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${lr ? 7.5 : 6}" fill="${dn || lr ? "var(--c)" : "var(--surface)"}" stroke="var(--c)" stroke-width="2.5"/>${dn ? `<path d="M${(x - 3).toFixed(1)} ${y.toFixed(1)}l2 2 4-4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>` : ""}</g>`;
+      o += `<g class="${subjClass(s)} bead ${lr ? "pulse" : ""}" data-act="orbit" data-k="${u.k}" role="button" aria-label="${esc(u.title)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${lr ? 7.5 : 6}" fill="${dn || lr ? "var(--c)" : "var(--surface)"}" stroke="var(--c)" stroke-width="2.5"/>${dn ? `<path d="M${(x - 3).toFixed(1)} ${y.toFixed(1)}l2 2 4-4" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>` : ""}</g>`;
     });
   });
   const [nx, ny] = pt(ang(today), 158);
   o += `<line class="orbnow" x1="${c}" y1="${c}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}" stroke="var(--tang)" stroke-width="2.5" stroke-linecap="round"/><circle class="orbnow" cx="${nx.toFixed(1)}" cy="${ny.toFixed(1)}" r="5" fill="var(--tang)"/>`;
-  return `<div class="orbitwide"><div><div class="orbit"><svg viewBox="0 0 ${W} ${W}" role="img" aria-label="The year's plan as orbits">${o}${kidBlob("bob", "happy", `x="${c - 26}" y="${c - 26}" width="52" height="52"`)}</svg></div>${calLegend()}<p class="xs muted center">Each ring is a subject; each bead is a topic, in the month it starts. The red line is today. Tap a bead to open it.</p></div><aside class="orbitinfo" id="orbitInfo">${orbitInfo(null)}</aside></div>${yearList(m0)}`;
+  return `<div class="orbitwide"><div><div class="orbit"><svg viewBox="0 0 ${W} ${W}" role="img" aria-label="The year's plan as orbits">${o}${kidBlob("bob", "happy", `x="${c - 26}" y="${c - 26}" width="52" height="52"`)}</svg></div>${calLegend()}<p class="xs muted center">Each ring is a subject; each bead is a topic, in the month it starts. The red line is today. Tap a bead to see it.</p></div><aside class="orbitinfo" id="orbitInfo">${orbitInfo(null)}</aside></div>${yearList(m0)}`;
 }
 // the box beside the year picture: the unit under the pointer, on a wide screen
-// the unit under the pointer on the year's rings: its picture, subject, first line, when it starts, and how to open it
+// the unit pointed at or tapped on the year's rings: its picture, subject, first line, when it starts, and how to open it
 function orbitInfo(k) {
   const u = k && unitByK(k);
-  if (!u) return `<p class="sm muted">Point at a dot to see the unit here, with its picture.</p>`;
+  if (!u) return `<p class="sm muted">Point at a dot, or tap it, to see the unit here, with its picture.</p>`;
   const d = firstDates()[k],
     n = sessionsFor(u);
   return `<div class="orbitcard ${subjClass(u.subj)}"><span class="oimg"><img src="${esc(lessonPic(u))}" alt="" loading="lazy"></span><span class="stag">${esc(SUBJ[u.subj] || "")}</span><h3 class="heading">${esc(chT(u))}</h3><p class="sm muted">${esc(firstSentence(summaryOf(u)))}</p><p class="xs">${STATUS[statusOf(k)]}${d ? ` · starts ${fmt(d)}` : ""} · ${n} session${n === 1 ? "" : "s"}</p><button class="btn sm" data-act="chapter" data-k="${esc(k)}">Open</button></div>`;
@@ -27369,7 +27369,10 @@ function orbitInfo(k) {
 function orbitHover(e) {
   const g = e.target.closest?.(".bead[data-k]"),
     box = document.getElementById("orbitInfo");
-  if (g && box) box.innerHTML = orbitInfo(g.dataset.k);
+  if (!box) return;
+  // a tapped dot stays in the box while the pointer crosses the others on its way to Open
+  if (!e.target.closest?.(".orbit")) delete box.dataset.held;
+  if (g && !box.dataset.held) box.innerHTML = orbitInfo(g.dataset.k);
 }
 function sessMap() {
   const by = {};
@@ -27695,8 +27698,7 @@ function viewPlanner() {
   const k = seg("week"),
     head = pageHead("Plan") + segBar("week") + `</section>`;
   // Planner: tell DeepKids the week, its questions, your classes and to-dos
-  if (k === "days")
-    return `${head}${TWOMQ.matches && !S.unschool ? `<section class="sec">${weekView()}</section>` : ""}${planPart("add")}${plansFolds()}`;
+  if (k === "days") return `${head}${planPart("add")}${plansFolds()}`;
   if (k === "cal" && S.unschool) return head + uwPlanList();
   if (k === "cal") {
     ui.pv = ui.pv || "week";
@@ -27938,6 +27940,14 @@ Object.assign(ACT, {
     tab = "library";
     render();
     scrollTo(0, 0);
+  },
+  // a dot on the year's rings: its unit in the box beside them; a phone has no box, so there the unit opens
+  orbit(b, e, a, k) {
+    const box = document.getElementById("orbitInfo");
+    if (!box.offsetHeight)
+      return k.startsWith("unit|") ? fxOpen(k.slice(5), fxUnitSt(k) === "learning") : ACT.chapter(b, e, a, k);
+    box.dataset.held = 1;
+    box.innerHTML = orbitInfo(k);
   },
   chapter(b, e, a, k) {
     sfx("flip");
