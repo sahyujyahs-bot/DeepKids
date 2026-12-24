@@ -593,6 +593,11 @@
    0.9362
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.body.heart-blood-breath.L3/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.5": {
   "src": "media/img/sci.body.heart-blood-breath.L3/spot.5.webp",
   "drawn": true,

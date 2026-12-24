@@ -459,6 +459,17 @@
    0.9335
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.body.organs-inside.L4/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.343,
+  "crop": [
+   0.0,
+   0.0,
+   0.9463,
+   0.9386
+  ]
+ },
  "spot.1": {
   "src": "media/img/sci.body.organs-inside.L4/spot.1.webp",
   "credit": "Ramnarayan K, CC BY, via iNaturalist",
