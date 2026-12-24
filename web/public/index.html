@@ -221,7 +221,8 @@ p {
 .k-prep {
   --c: var(--peri);
 }
-.k-warm {
+.k-warm,
+.k-habit {
   --c: var(--sun);
 }
 .k-refresh {
@@ -10546,7 +10547,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 0 16px;
   }
-  .wrap:has(> .todaygrid) > :is(.thero, .findbar, .todaygrid, .fxlink, .plannew) {
+  .wrap:has(> .todaygrid) > :is(.thero, .findbar, .todaygrid, .fxlink, .plannew, .sec:has(.weeknote .g3)) {
     grid-column: 1 / -1;
   }
   .wrap:has(> .todaygrid) > .thero {
@@ -11071,6 +11072,312 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     columns: 3;
   }
 }
+
+/* Goals: a soft card in the colour of its kind, in the Planner and the weekend note; and the window where one is set */
+.goal,
+.g-learn,
+.g-habit,
+.g-grow {
+  --g: var(--forest);
+}
+.g-habit {
+  --g: var(--sun);
+}
+.g-grow {
+  --g: var(--peri);
+}
+.g3 {
+  display: grid;
+  gap: 16px;
+}
+.goal {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  min-width: 0;
+  padding: 18px;
+  border-radius: var(--r-card);
+  background: color-mix(in srgb, var(--g) 11%, var(--surface));
+}
+.goal p {
+  margin: 0;
+}
+.gtop {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font: var(--t-tag);
+  color: color-mix(in srgb, var(--g) 60%, var(--ink));
+}
+.gdots {
+  display: flex;
+  gap: 8px;
+}
+.gdots i {
+  flex: 1;
+  height: 10px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--g) 22%, var(--surface));
+}
+.gdots i.on {
+  background: var(--g);
+}
+.gdays {
+  display: flex;
+  gap: 6px;
+}
+.gdays span {
+  flex: 1;
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+  font: var(--t-caption);
+  color: var(--muted);
+}
+.gdays i {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  font: var(--t-tag);
+  color: var(--ink);
+  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--g) 45%, var(--surface));
+}
+.gdays i.on {
+  background: var(--g);
+  box-shadow: none;
+}
+.gsaw {
+  padding-left: 10px;
+  border-left: 3px solid var(--g);
+}
+.gmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: fit-content;
+  font: var(--t-tag);
+  color: color-mix(in srgb, var(--forest) 80%, var(--ink));
+}
+.gmark .ico {
+  flex: none;
+  width: 15px;
+  height: 15px;
+}
+.gmini {
+  display: grid;
+  gap: 7px;
+  margin-top: 6px;
+  color: var(--ink);
+}
+.planfold .gmini > span {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font: var(--t-body);
+}
+.planfold[open] .gmini {
+  display: none;
+}
+.gmini i {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--g);
+}
+.growadd,
+.gcol,
+.gask {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+.growadd .inp {
+  height: auto;
+  padding: 12px 14px;
+}
+.gtick {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  min-height: var(--tap);
+  padding: 13px 0;
+  text-align: left;
+  border-bottom: 1px dashed var(--line);
+  font: var(--t-label);
+}
+.gtick small,
+.gpick small {
+  font: var(--t-caption);
+  color: var(--muted);
+}
+.gtick span small,
+.gpick span small {
+  display: block;
+}
+.gtick i {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  color: #fff;
+  font: var(--t-tag);
+  box-shadow: inset 0 0 0 2px var(--line);
+}
+.gtick[aria-pressed="true"] i {
+  background: var(--forest);
+  box-shadow: none;
+}
+.gpick {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 8px;
+  padding: 4px 6px;
+  font: var(--t-label);
+}
+.gpick .dh {
+  display: grid;
+  place-items: center;
+}
+.goalbar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 18px calc(14px + env(safe-area-inset-bottom, 0));
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
+.goalbar b {
+  display: block;
+}
+.gchose {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: var(--forest);
+  color: #fff;
+  font: var(--t-tag);
+}
+.gnote {
+  display: grid;
+  gap: 10px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--sunbg);
+}
+.gnote p {
+  margin: 0;
+}
+.goalrow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  min-height: var(--tap);
+  padding: 12px 16px;
+  text-align: left;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  font: var(--t-label);
+}
+.goalrow[aria-pressed="true"] {
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+.gown {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+/* no floating IAm over the window's own buttons */
+.goalsheet .fxfab {
+  display: none;
+}
+@media (min-width: 740px) {
+  .g3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1000px) {
+  dialog.sheet.goalsheet {
+    width: min(1180px, calc(100% - 48px));
+    height: fit-content;
+    max-height: calc(100% - 48px);
+    margin: auto;
+  }
+  .goalsheet .wrap {
+    max-width: none;
+  }
+  .goalsheet .sbody {
+    padding-bottom: 28px;
+  }
+  .goalsheet .topicgrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .gtwo,
+  .gthree,
+  .ghalf {
+    display: grid;
+    gap: 28px;
+    align-items: start;
+    grid-template-columns: minmax(0, 1fr) 300px;
+  }
+  .gthree {
+    grid-template-columns: 210px minmax(0, 1fr) 290px;
+    gap: 24px;
+  }
+  .ghalf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px;
+  }
+  .gbasket,
+  .gpane {
+    display: grid;
+    gap: 14px;
+    padding: 20px;
+    border-radius: var(--r-card);
+    background: var(--sunk);
+  }
+  .gbasket {
+    position: sticky;
+    top: 76px;
+    background: color-mix(in srgb, var(--forest) 11%, var(--surface));
+  }
+  .gtopics {
+    display: grid;
+    gap: 4px;
+  }
+  .gtopics button {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 9px 12px;
+    border-radius: 12px;
+    text-align: left;
+    font: var(--t-label);
+  }
+  .gtopics button[aria-pressed="true"] {
+    background: color-mix(in srgb, var(--forest) 16%, var(--surface));
+  }
+  .gtopics em {
+    flex: none;
+    font-style: normal;
+    color: color-mix(in srgb, var(--forest) 80%, var(--ink));
+  }
+}
 </style>
 <style>html,body{margin:0;background:var(--bg,#FFF6EC)}#dkLoading{position:fixed;inset:0;height:100dvh;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}#dkLoading .dkwait{text-align:center;width:max-content;max-width:90vw}#dkLoading .dkwait i{display:block;box-sizing:border-box;width:56px;height:56px;margin:0 auto 18px;padding:0;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFD27A,#E5503A);animation:dkpulse 1.2s ease-in-out infinite}#dkLoading .dkwait p{margin:0;padding:0;font:600 18px/1.4 system-ui,sans-serif;color:#1F2440;animation:dkfade 1.2s ease-in-out infinite alternate}@keyframes dkpulse{0%,100%{transform:scale(.82);opacity:.7}50%{transform:scale(1.08);opacity:1}}@keyframes dkfade{from{opacity:.55}to{opacity:1}}@media(prefers-reduced-motion:reduce){#dkLoading .dkwait i,#dkLoading .dkwait p{animation:none}}</style>
 </head>
@@ -11124,9 +11431,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="c2b23a5caf5db8fa37";window.DK_APPV="c2b23a5caf";window.DK_DATAV="2a24fa91c3";window.DK_PARTS={"ncert-1":"c0e7df8758","ncert-2":"97f7409db7","ncert-3":"0e39133091","ncert-4":"93cfee9557","ncert-5":"9c0cd13a0e","cambridge-1":"cfb1501b9c","cambridge-2":"3f8f34eb42","cambridge-3":"3f64d5e5bd","cambridge-4":"5c02cc5c10","cambridge-5":"b1020a2b7d","nios-3":"9c7c389b26","nios-5":"e1b325490f","combined-1":"9a56af96aa","combined-3":"f398a29106","combined-2":"dc9c9e6cbb","combined-5":"a6e889421c","combined-4":"8771b97d28","stream":"1148bae249","journeys":"0227987266"};window.DK_SCENES="/scenes.js?v=5c8dcc8e04"</script>
-<script src="/config.js?v=c2b23a5caf5db8fa37"></script>
+<script>window.DK_BUILD="05b5ca864917cdfa37";window.DK_APPV="05b5ca8649";window.DK_DATAV="acfeb6c4b1";window.DK_PARTS={"ncert-1":"c0e7df8758","ncert-2":"97f7409db7","ncert-3":"0e39133091","ncert-4":"93cfee9557","ncert-5":"9c0cd13a0e","cambridge-1":"cfb1501b9c","cambridge-2":"3f8f34eb42","cambridge-3":"3f64d5e5bd","cambridge-4":"5c02cc5c10","cambridge-5":"b1020a2b7d","nios-3":"9c7c389b26","nios-5":"e1b325490f","combined-1":"9a56af96aa","combined-3":"f398a29106","combined-2":"dc9c9e6cbb","combined-5":"a6e889421c","combined-4":"8771b97d28","stream":"1148bae249","journeys":"0227987266"};window.DK_SCENES="/scenes.js?v=5c8dcc8e04"</script>
+<script src="/config.js?v=05b5ca864917cdfa37"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=c2b23a5caf5db8fa37"></script>
+<script src="/platform.js?v=05b5ca864917cdfa37"></script>
 </body>
 </html>
