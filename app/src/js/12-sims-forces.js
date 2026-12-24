@@ -111,7 +111,12 @@ SIMS["friction-rig"] = {
       weightArrow = frcArrow(S, 0x4aa3ff),
       pullName = S.label("Pull", [0, 0, 0.6], 0.7),
       gripName = S.label("Friction", [0, 0, 0.6], 0.7),
-      surfaceName = S.label("Wood on wood", [0, -3.6, 0.6], 0.8),
+      surfaceName = S.label("Wood on wood", [0, 0, 0.6], 0.6),
+      blockName = S.label("Block", [0, 0, 0.6], 0.6),
+      bricksName = S.label("Bricks", [0, 0, 0.6], 0.6),
+      boardName = S.label("Board", [0, 0, 0.6], 0.6),
+      weightName = S.label("Weight", [0, 0, 0.6], 0.6),
+      keyNames = [S.label("Red: friction", [-4.3, 4.15, 0], 0.5), S.label("Yellow: grip limit", [-1.2, 4.15, 0], 0.5)],
       panel = mechText(S, [-6.3, 4.6, 0], 0.017, 4, true),
       plot = frcPlot(S, [-6.3, 4.6, 0], 0.014, { xmax: 6, ymax: 40, xl: "time (s)", yl: "friction (N)" });
     let surface = 2,
@@ -126,12 +131,11 @@ SIMS["friction-rig"] = {
       grips = [],
       clock = 0,
       lastSay = "";
-    pivot.position.set(-4.2, -2.6, 0);
     board.position.set(LEN / 2, -0.15, 0);
     pivot.add(board, block, ...bricks);
     scene.add(pivot);
-    camera.position.set(0, 1.2, 11.8);
-    S.orbit.target.set(0, 0.6, 0);
+    camera.position.set(0, 1.1, 11);
+    S.orbit.target.set(0, 0.3, 0);
     S.orbit.minDistance = 8;
     S.orbit.maxDistance = 18;
     S.orbit.minAzimuthAngle = -0.9;
@@ -174,6 +178,8 @@ SIMS["friction-rig"] = {
       draw = (r) => {
         const th = (tilt * Math.PI) / 180;
         pivot.rotation.z = th;
+        // the board turns about its middle, which stays where it is in the picture
+        pivot.position.set(-(LEN / 2) * Math.cos(th), 1.5 - (LEN / 2) * Math.sin(th), 0);
         layout();
         board.material.color.setHex(SURFACES[surface][3]);
         const y0 = height() / 2,
@@ -189,8 +195,17 @@ SIMS["friction-rig"] = {
         weightArrow.set(...spot(s, y0), 1.1, 0, -1, numbers ? Math.min(4.5, mass() * MECH_G * 0.05) : 0);
         pullName.position.set(...spot(right + 0.9, y0 + 0.7), 0.6);
         pullName.visible = force > 0.8;
-        gripName.position.set(...spot(s - Math.sign(r.fr) * 0.7, -0.9), 0.6);
+        gripName.position.set(...spot(s - Math.sign(r.fr) * 0.7, -0.6), 0.6);
         gripName.visible = Math.abs(r.fr) > 0.8;
+        blockName.position.set(...spot(s - 1.6, y0 + 0.2), 0.6);
+        bricksName.visible = bricksOn > 0;
+        bricksName.position.set(...spot(s - 1.7, height() + bricksOn * 0.4 + 0.2), 0.6);
+        boardName.position.set(...spot(LEN - 1.6, -0.7), 0.6);
+        surfaceName.position.set(...spot(1.7, -0.6), 0.6);
+        weightName.visible = numbers;
+        const [wx, wy] = spot(s, y0);
+        weightName.position.set(wx + 0.9, wy - Math.min(4.5, mass() * MECH_G * 0.05) / 2, 0.6);
+        keyNames.forEach((k) => (k.visible = showPlot));
         const rows = [`Pull ${force.toFixed(1)} N`, `Friction ${Math.abs(r.fr).toFixed(1)} N`];
         if (numbers) rows.push(`Grip limit ${r.limit.toFixed(1)} N`, `Pressing on board ${r.press.toFixed(1)} N`);
         panel.set(showPlot ? [] : rows);
@@ -212,11 +227,11 @@ SIMS["friction-rig"] = {
         plot.sp.visible = showPlot;
         const near = !r.sliding && Math.abs(r.along) > 0.85 * r.limit,
           words = r.sliding
-            ? "It is sliding! Friction is smaller now than just before it slipped: moving is easier than starting."
+            ? "It slides! Friction is smaller now than just before it slipped: moving is easier than starting."
             : near
-              ? "Nearly slipping! Friction is almost at its limit. A little more and it goes."
+              ? "Nearly slipping! Friction is almost at its limit."
               : "It stays still. Friction pushes back exactly as hard as everything else pushes, up to its limit.";
-        const say = `${words} Wide or narrow face: almost the same grip for hard, dry things. (Rough numbers; real ones change with dust and wet.)`;
+        const say = `${words} Wide or narrow face: almost the same. (Rough numbers.)`;
         if (say !== lastSay) S.say((lastSay = say));
       };
     S.slider("Pull (newtons)", [0, 40, force, 0.1], " N", (x) => (force = x));
