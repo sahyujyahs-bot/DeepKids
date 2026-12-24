@@ -397,7 +397,7 @@ function timeline(date) {
     f = focusOf(items, date);
   return items.length
     ? `<div class="tt compact">${items.map((i) => tRow(i, date, f)).join("")}</div>`
-    : `<p class="note">Nothing planned for this day yet.</p>`;
+    : `<p class="note">${date < today ? "Nothing recorded for this day." : "Nothing planned for this day yet."}</p>`;
 }
 const tomorrow = () => addDays(today, 1);
 function nightItems() {

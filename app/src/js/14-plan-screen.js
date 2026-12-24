@@ -1513,9 +1513,29 @@ function sessMap() {
     ),
   );
   S.log.forEach((l) => {
-    if (l.date <= today) (by[l.date] = by[l.date] || []).push({ s: l.subj, t: l.title, done: 1 });
+    if (l.date <= today)
+      (by[l.date] = by[l.date] || []).push({ s: l.subj, t: l.title, k: unitByK(l.key) && l.key, done: 1 });
+  });
+  // a lesson worked on for part of its time is not ticked off, but the day still shows it
+  const F = fxSt();
+  new Set([...Object.keys(F.day), ...Object.keys(F.done)]).forEach((id) => {
+    const u = unitBy("unit|" + id);
+    if (!u) return;
+    fxWorkedDays(id).forEach((d) => {
+      if (d > today || by[d]?.some((x) => x.k === u.k)) return;
+      const mins = Math.round((F.day[id]?.[d] || 0) / 60);
+      (by[d] = by[d] || []).push({ s: u.subj, t: chT(u), k: u.k, done: 1, some: mins ? hmin(mins) : "worked on" });
+    });
   });
   return by;
+}
+// one lesson on a day: a card with its picture on the laptop's board, a line elsewhere
+function dayLesson(x, board) {
+  const part = `${SUBJ[x.s]}${x.some ? ` · ${x.some}` : x.n ? ` · part ${x.n} of ${x.tot}` : ""}`,
+    name = (x.done && !x.some ? "✓ " : "") + esc(x.t);
+  return board && x.k
+    ? `<div class="wcard ${subjClass(x.s)}" data-k="${esc(x.k)}"><img src="${esc(lessonPic(unitByK(x.k)))}" alt="" loading="lazy">${x.done ? "" : `<span class="dh" aria-label="Drag to another day">⠿</span>`}<button class="plain" data-act="chapter" data-k="${esc(x.k)}"><b>${name}</b><span class="xs muted">${part}</span></button></div>`
+    : `<button class="plain wrow ${subjClass(x.s)} ${x.done ? "ok" : ""}" ${x.k ? `data-act="chapter" data-k="${esc(x.k)}"` : ""}>${name} <span class="xs muted">· ${part}</span></button>`;
 }
 // the same key under every calendar view: one colour per subject, everywhere in the app
 const calLegend = () =>
@@ -1609,25 +1629,21 @@ function weekView() {
     d.setDate(m.getDate() + i);
     return iso(d);
   });
-  const board = TWOMQ.matches,
-    part = (x) => `${SUBJ[x.s]}${x.n ? ` · part ${x.n} of ${x.tot}` : ""}`,
-    row = (x) =>
-      board && x.k
-        ? `<div class="wcard ${subjClass(x.s)}" data-k="${esc(x.k)}"><img src="${esc(lessonPic(unitByK(x.k)))}" alt="" loading="lazy"><span class="dh" aria-label="Drag to another day">⠿</span><button class="plain" data-act="chapter" data-k="${esc(x.k)}"><b>${esc(x.t)}</b><span class="xs muted">${part(x)}</span></button></div>`
-        : `<button class="plain wrow ${subjClass(x.s)} ${x.done ? "ok" : ""}" ${x.k ? `data-act="chapter" data-k="${x.k}"` : ""}>${x.done ? "✓ " : ""}${esc(x.t)} <span class="xs muted">· ${part(x)}</span></button>`;
+  const board = TWOMQ.matches;
   return `<div class="pager"><button class="iconbtn" data-act="wk2" data-d="-1" aria-label="Previous week">${icon("back")}</button><h3 class="heading">${ui.week ? "Week of " + fmt(days[0]) : "This week"}</h3><button class="iconbtn" data-act="wk2" data-d="1" aria-label="Next week">${icon("next")}</button></div><div class="weeklist${board ? " wkboard" : ""}">${days
     .map((d) => {
       const L = by[d] || [],
         ev = eventsOn(d),
         td = todosOn(d).filter((x) => !x.done),
         empty = !L.length && !ev.length && !td.length;
-      return `<div class="wday ${d === today ? "today" : ""}" data-d="${d}"><button class="plain wdayh" data-act="pday" data-d="${d}"><b>${DAYFULL[parse(d).getDay()]}</b> <span class="xs muted">${board ? parse(d).toLocaleDateString("en-IN", { day: "numeric", month: "short" }) : fmt(d)}${d === today ? " · today" : ""}</span></button>${L.map(row).join("")}${ev.map((e) => `<span class="wrow r-out">◆ ${e.start ? clock(toMins(e.start)) + " " : ""}${esc(e.title)}</span>`).join("")}${td.map((x) => `<span class="wrow r-you">☐ ${esc(x.title)}</span>`).join("")}${empty ? `<span class="xs muted">${d < (S.start || today) ? "Before your plan began" : "Free day"}</span>` : ""}</div>`;
+      return `<div class="wday ${d === today ? "today" : ""}" data-d="${d}"><button class="plain wdayh" data-act="pday" data-d="${d}"><b>${DAYFULL[parse(d).getDay()]}</b> <span class="xs muted">${board ? parse(d).toLocaleDateString("en-IN", { day: "numeric", month: "short" }) : fmt(d)}${d === today ? " · today" : ""}</span></button>${L.map((x) => dayLesson(x, board)).join("")}${ev.map((e) => `<span class="wrow r-out">◆ ${e.start ? clock(toMins(e.start)) + " " : ""}${esc(e.title)}</span>`).join("")}${td.map((x) => `<span class="wrow r-you">☐ ${esc(x.title)}</span>`).join("")}${empty ? `<span class="xs muted">${d < (S.start || today) ? "Before your plan began" : d < today ? "Nothing recorded" : "Free day"}</span>` : ""}</div>`;
     })
     .join("")}</div>${calLegend()}`;
 }
 function dayView() {
-  const d = ui.pday || today;
-  return `${ui.pv === "day" ? `<button class="link sm" data-act="pv" data-v="month">‹ Back to the month</button>` : ""}<div class="pager"><button class="iconbtn" data-act="pdd" data-d="-1" aria-label="Previous day">${icon("back")}</button><h3 class="heading">${d === today ? "Today" : fmt(d)}</h3><button class="iconbtn" data-act="pdd" data-d="1" aria-label="Next day">${icon("next")}</button></div>${timeline(d)}`;
+  const d = ui.pday || today,
+    some = (d < today && sessMap()[d]?.filter((x) => x.some)) || [];
+  return `${ui.pv === "day" ? `<button class="link sm" data-act="pv" data-v="month">‹ Back to the month</button>` : ""}<div class="pager"><button class="iconbtn" data-act="pdd" data-d="-1" aria-label="Previous day">${icon("back")}</button><h3 class="heading">${d === today ? "Today" : fmt(d)}</h3><button class="iconbtn" data-act="pdd" data-d="1" aria-label="Next day">${icon("next")}</button></div>${some.map((x) => dayLesson(x)).join("")}${some.length && !dayPlan(d).length ? "" : timeline(d)}`;
 }
 // questions DeepKids asks: [text, id, what answering opens]. Each is answered right under it, then it goes away
 function askList() {

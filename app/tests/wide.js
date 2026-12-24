@@ -174,6 +174,35 @@ async function pages(b) {
     await p.mouse.up();
     say(await p.evaluate((k) => S.next?.sci?.includes(k), X.k), "Plan: a lesson dragged to another day is moved", X);
   }
+  // days gone by: every lesson worked on is there, ticked only when the day's lesson was done
+  await p.evaluate(() => {
+    const [a, b, c] = plannedUnits("sci").slice(5, 8),
+      F = fxSt(),
+      id = (u) => u.k.slice(5);
+    F.day[id(a)] = { [addDays(today, -7)]: 660 };
+    F.day[id(b)] = { [addDays(today, -7)]: 20 };
+    S.log.push({ date: addDays(today, -7), key: c.k, subj: "sci", title: chT(c), n: 1, kind: "plan" });
+    ui.week = -1;
+    render();
+  });
+  const past = await p.evaluate(() => {
+    const [a, b, c] = plannedUnits("sci").slice(5, 8),
+      D = document.querySelector(`.wday[data-d="${addDays(today, -7)}"]`),
+      card = (u) => D.querySelector(`.wcard[data-k="${u.k}"]`);
+    return {
+      worked: card(a)?.innerText || "",
+      glance: !!card(b),
+      done: card(c)?.innerText || "",
+      handles: D.querySelectorAll(".dh").length,
+      d: D.dataset.d,
+    };
+  });
+  say(/11 min/.test(past.worked) && !/✓/.test(past.worked), "a day gone by: a lesson worked on is there", past.worked);
+  say(!past.glance, "a day gone by: a few seconds' look is not counted");
+  say(/✓/.test(past.done) && !past.handles, "a day gone by: a lesson done is ticked, and can't be dragged", past.done);
+  await p.click(`.wdayh[data-d="${past.d}"]`);
+  say(/11 min/.test(await p.innerText("#main")), "a day gone by: the day itself shows it too");
+  await p.evaluate(() => ((ui.week = 0), (ui.pv = "week"), render()));
   // the year: a tapped dot shows its unit in the box, stays there on the way to Open, and only Open opens it
   await p.click("#nav .navsub >> text=Calendar");
   await p.click('.seg [data-act=pv][data-v="year"]');
