@@ -12,8 +12,10 @@
   "art": "Three clear plastic boxes in a row on a kitchen shelf, each holding a slice of boiled potato: one covered in coloured spots, one with a few spots in the shape of fingertips, one almost clean."
  },
  "intro": {
-  "hook": "Look closely at your palm. You can see skin and lines, and nothing else. Yet thousands of tiny living beings are on it right now. How could we find out if that is true?",
-  "text": "Some living beings are far too small to see with our eyes alone. They are called microbes. One microbe is too small to see, but a microbe can split into two, and two into four. On food, in a warm place, a few microbes can become millions in a day or two. Millions together make a spot we can see. So if we give the microbes on our hands some food, we can watch them grow.",
+  "hook": "Think of a piece of boiled potato that someone forgot in a box. On the first day it looks clean. A few days later there are spots on it. Nobody put the spots there. Where did the spots come from? And why could nobody see anything on the first day?",
+  "again": "A piece of boiled potato looks clean, and a few days later there are spots on it. Where did the spots come from? And why could nobody see anything on the first day?",
+  "answer": "The spots are crowds of microbes, who are living beings too small to see. A few of them were on the potato from the first day, from fingers, soil or the air. One microbe is too small to see. In a warm place with food, each one splits into two, again and again. After a few days there are millions together, and that crowd is a spot we can see.",
+  "text": "In this lesson you touch one slice of boiled potato with your fingers and one with soil, and watch what grows. You smell wet soil. You also find out how one spoon of curd sets a pot of milk.",
   "art": "A child's open palm held up to a window, with a dotted circle zooming in to show many tiny round and rod-shaped microbes on the skin."
  },
  "outcomes": [

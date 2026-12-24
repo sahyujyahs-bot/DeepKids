@@ -3,12 +3,14 @@
  "title": "The molecules of life: carbohydrates, lipids, proteins and nucleic acids, and what each does in a living body",
  "level": 5,
  "summary": {
-  "text": "A silkworm eats only mulberry leaves and spins silk, and a calf drinks only milk and grows horns, hooves and muscle. How does one kind of food turn into so many different things? In this lesson you meet the four families of large molecules that every living being is built from: carbohydrates, lipids, proteins and nucleic acids. You learn what each family does and how a body takes food apart and builds its own. You also find out why a banyan, a bacterium and you all use the same four.",
+  "text": "A silkworm eats only mulberry leaves and spins silk, and a calf drinks only milk and grows horns, hooves and muscle. How does one kind of food turn into so many different things? In this lesson you meet the four families of large molecules that every living being is built from: carbohydrates, lipids, proteins and nucleic acids. You learn what each family does in a living body. You also find out why a banyan, a bacterium and you all use the same four.",
   "art": "A steel plate with rice, dal, a spoon of ghee and a boiled egg, with four zoom circles showing a chain of sugar units, a fat molecule with three tails, a folded protein and a short twisted ladder of DNA."
  },
  "intro": {
-  "hook": "Press a peeled groundnut hard onto a piece of paper and rub. Hold the paper up to the window. Why has a clear spot appeared where the nut was, and why does it not dry away like a water spot?",
-  "text": "The clear spot is oil, and oil is one of four families of molecules that living bodies are built from. A molecule is a group of atoms joined together. The groundnut plant made that oil to feed a seed. Your body makes oils and fats too, and uses them for more than you might guess. Today you will test foods from your kitchen to see which families are in them. Then you will follow each family into a living cell and find out what work the molecules of each family do there.",
+  "hook": "Think of what you ate this week: rice, dal, curd, vegetables, perhaps an egg or some fish. None of it looked like your skin, your hair or your muscles. Yet you are growing, and every new bit of you is built from that food. How does food turn into parts of you that are nothing like the food?",
+  "again": "How does the food you eat turn into your skin, hair and muscle, which are nothing like the food?",
+  "answer": "Food proteins are long chains of small units called amino acids. Your gut cuts every chain into single units, which pass into your blood. Your cells join those amino acids in a new order to make human proteins. The order is set by instructions in your DNA, and the order decides what each protein becomes and does. So the units come from food, and the order is your own.",
+  "text": "Living bodies are built from four families of molecules. A molecule is a group of atoms joined together. Oil is one of the four families, and a groundnut plant makes oil to feed a seed. Your body makes oils and fats too, and uses them for more than you might guess. Today you will test foods from your kitchen to see which families are in them. Then you will follow each family into a living cell and find out what work the molecules of each family do there.",
   "art": "A child holding a sheet of paper up to a sunny window, with one clear see-through spot on the paper and a crushed groundnut on the table."
  },
  "outcomes": [

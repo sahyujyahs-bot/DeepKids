@@ -7,8 +7,10 @@
   "art": "A notebook page with the Sun drawn in the top corner, an arrow of light reaching a rice plant, then thinner and thinner arrows to a grasshopper, a frog and a snake, and wavy heat lines rising from every one of them."
  },
  "intro": {
-  "hook": "Put the back of your hand on your forehead. Feel how warm you are? Where did that warmth come from, and where is it going now?",
-  "text": "Your body stays warm all the time, at about 37 degrees. Nobody lit a fire inside you. The warmth comes from your last meal. That meal was a plant, or an animal who ate plants, and the plants caught light from the Sun. Now that warmth is leaving your forehead and spreading into the room. In this lesson you will follow the Sun's energy along a food chain, and find out what happens to it at every step. You will also meet a chain in the mud that starts with a dead leaf.",
+  "hook": "Over her life, a hen eats many times her own weight in grain. So most of that grain did not turn into hen. Where did the rest of it go? And think of a family with one sack of grain. Would they get more food from eating the grain themselves, or from feeding it to hens and eating the hens and their eggs? Why?",
+  "again": "A hen eats many times her own weight in grain. Where does most of it go? And who gets more food: a family who eats the grain, or a family who feeds it to hens and eats the hens and their eggs? Why?",
+  "answer": "The energy of a meal goes three ways. Some is not eaten or not digested, and decomposers get it. Most is used by the hen's cells to move, keep working and stay warm, and it leaves as heat that nobody can eat. Only a small part becomes her body and her eggs, and warm-blooded animals such as birds pass on less than cold-blooded ones. So the sack of grain feeds the family much more than the hens would.",
+  "text": " In this lesson you will follow the Sun's energy along a food chain, and find out what happens to it at every step. You will also meet a chain in the mud that starts with a dead leaf.",
   "art": "A child with a hand on their forehead, and faint heat waves rising from the hand and the head into a room, with a plate of rice and dal on the table."
  },
  "outcomes": [

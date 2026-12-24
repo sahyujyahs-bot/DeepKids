@@ -7,8 +7,10 @@
   "art": "A green paddy field under a wide sky, with a woman farmer carrying a white fertiliser bag on her head along the bund, and faint pairs of dots drawn in the air above the plants."
  },
  "intro": {
-  "hook": "Air is nearly four-fifths nitrogen, and every plant needs nitrogen to grow. A plant stands in air all day and all night. So why do farmers buy nitrogen in bags?",
-  "text": "The nitrogen in the air is there, but plants have no way to take it in. In the air, nitrogen atoms hold on to each other in pairs, and a plant has no tool to pull a pair apart. A few kinds of bacteria have that tool. Almost all the nitrogen in your body passed through such bacteria, or through a factory, before it reached you. Carbon has its own path. A leaf takes carbon from the air, and your breath gives carbon back. In this lesson you follow both atoms all the way round. You also make compost, and find out why a good compost bin needs two kinds of waste.",
+  "hook": "Air is nearly four-fifths nitrogen, and every plant needs nitrogen to grow. A paddy plant stands in air all day and all night. Yet the farmer buys nitrogen in bags and spreads it on the field. Why can the plant not take the nitrogen straight from the air? And how does nitrogen from the air ever get into a plant, and then back into the air again?",
+  "again": "A plant stands in air that is nearly four-fifths nitrogen, and farmers still buy nitrogen in bags. Why can the plant not take it from the air? And how does nitrogen from the air ever get into a plant, and then back into the air again?",
+  "answer": "In the air, nitrogen atoms are joined in pairs so strongly that plants and animals cannot pull them apart. Certain bacteria can, and some of them live in the roots of legumes. They change nitrogen gas into ammonia, a form that roots can take up. Lightning fixes a little, and fertiliser factories now fix a great deal. Decomposers free the nitrogen from dead matter, and other bacteria return it to the air, so the same atoms go round.",
+  "text": "Nitrogen has a path of its own, and so has carbon. A leaf takes carbon from the air, and your breath gives carbon back. In this lesson you follow both atoms all the way round. You also make compost, and find out why a good compost bin needs two kinds of waste.",
   "art": "A girl standing barefoot on a paddy bund holding up a bean plant with soil on the roots, looking closely at small round lumps on the roots."
  },
  "outcomes": [

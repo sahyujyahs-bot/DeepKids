@@ -7,8 +7,10 @@
   "art": "A cut-away staircase with one bulb and a switch at the top and the bottom, and beside it a child's card model with two paper-clip switches and two foil tracks."
  },
  "intro": {
-  "hook": "Find a torch. Slide its switch slowly, as slowly as you can. Is there a place where the light is half on?",
-  "text": "Most torches jump from dark to bright with nothing in between. Something inside moves a very short way, and the light is there or not there. Today you will build that something yourself, from a paper clip and two pins. Then you will build a harder one: two switches that share one bulb, so that either can turn it on and either can turn it off. Use only cells for everything in this lesson. Wall switches and sockets carry mains electricity, which can kill. Never open or poke them.",
+  "hook": "A staircase has one light and two switches, one at the bottom and one at the top. You press the bottom switch, and the light comes on. You climb the stairs and press the top switch, and the light goes off. Later the top switch turns it on, and the bottom one turns it off. How can each switch turn the same light on or off, whatever the other switch is doing?",
+  "again": "A staircase light has a switch at the bottom and a switch at the top. How can each one turn the light on or off, whatever the other is doing?",
+  "answer": "A staircase switch never opens the loop. It chooses one of two wires that run between the two switches. The light is on when both switches have chosen the same wire, because then the loop is complete. If they have chosen different wires, there is a gap and the light is off. So flipping either switch always changes the light, and one switch alone cannot tell you if it is on.",
+  "text": "Today you will first build a plain switch, from a paper clip and two pins. Then you will build the staircase kind: two switches that share one bulb. Use only cells for everything in this lesson. Wall switches and sockets carry mains electricity, which can kill. Never open or poke them.",
   "art": "A child's thumb on a torch switch, with a small inset showing a metal strip about to touch a metal contact."
  },
  "outcomes": [

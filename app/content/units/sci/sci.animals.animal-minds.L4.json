@@ -7,8 +7,10 @@
   "art": "A fluffy yellow chick standing between two cloth screens, one screen with five yellow balls peeking out on one side and two balls on the other, with a child watching through a gap."
  },
  "intro": {
-  "hook": "I will show a card for one second. It has three dots. How many did you see? Now a card with nine dots. How many now? Which answer came without counting?",
-  "text": "Most people know three at once, and do not need to count. With nine dots, you start to guess. Bees, chicks, fish and crows seem to have the same sort of quick feeling for 'how many'. They have no number words at all. In this lesson you will find out how far your own quick feeling goes. Then you will see how scientists test the same thing in animals who cannot answer us.",
+  "hook": "A chick is only a few days old. Nobody has taught her anything, and she knows no number words. She is shown a small group of balls and a bigger group, and she walks to the bigger one. How can she tell which group has more, when she cannot count? And when do you think it would be hard for her to tell?",
+  "again": "A chick a few days old knows no number words, yet she walks to the bigger group. How can she tell which has more? And when would it be hard for her?",
+  "answer": "She has number sense, a quick feeling for how many, which needs no counting and no number words. Many animals and human babies have it, so the feeling comes first and the words come later. It is a blurry estimate. Telling 4 from 8 is easy, but telling 8 from 9 is hard, because the two groups are so close in size. Counting with number words is a method that makes big numbers exact.",
+  "text": "In this lesson you will start with yourself. You will look at cards of dots for one second each, and find out how many dots you can know without counting. Then you will see how scientists test the same thing in animals who cannot answer us.",
   "art": "A child's hand lifting a paper card with three black dots for a moment, while a bee hovers near a window and a chick peeps from a box."
  },
  "outcomes": [

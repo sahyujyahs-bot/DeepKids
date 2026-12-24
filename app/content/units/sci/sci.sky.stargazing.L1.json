@@ -7,8 +7,10 @@
   "art": "A girl at a bus window at night, trees blurring past outside, and a round Moon sitting still above them."
  },
  "intro": {
-  "hook": "Have you ever looked at the Moon from a moving bus, car or auto? What did the Moon do?",
-  "text": "Most children say the Moon followed them. The trees and lamp posts rushed past, but the Moon stayed beside the window. Is the Moon really following you? In this lesson you test it at your own window. You also find out which bright dots in the night sky are stars, which are planets, and which are aeroplanes.",
+  "hook": "Have you ever looked at the Moon from a moving bus, car or auto? The trees and lamp posts rush past the window. But the Moon stays beside you all the way home. Why does the Moon seem to come along with you, when everything else is left behind?",
+  "again": "From a moving bus, the trees and lamp posts rush past, but the Moon stays beside you. Why?",
+  "answer": "The Moon is not following you. When you move, near things seem to slide past you, and far things hardly seem to move. The Moon is about 3,84,000 kilometres away, so your moving makes almost no difference to where you see it. So the Moon seems to stay in the same place, and it looks as if it comes along with you.",
+  "text": "In this lesson you test this at your own window, with three strips of paper. You also find out which bright dots in the night sky are stars, which are planets, and which are aeroplanes.",
   "art": "A boy and his mother in an auto at night, the boy pointing up at the Moon, with street lamps streaking past."
  },
  "outcomes": [

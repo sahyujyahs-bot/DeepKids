@@ -3,12 +3,14 @@
  "title": "The ground pushes back: drawing every force on a thing, and how a surface's push changes on a slope, under a hand and in a lift",
  "level": 5,
  "summary": {
-  "text": "A packet of rice weighs the same on a flat table and on a tilted tray. So why does a kitchen scale under it show a smaller number when the tray tilts? In this lesson you draw force diagrams: one thing drawn alone, with a labelled arrow for every force on it. You use three kinds of force: gravity, the normal force of a surface, and applied forces such as the push of a hand. Then you test how the push of a surface changes when the surface tilts, and follow that push into shoes, bones, ramps and Einstein's picture of gravity.",
+  "text": "A packet of rice weighs the same on a flat table and on a tilted tray. So why does a kitchen scale under it show a smaller number when the tray tilts? In this lesson you draw force diagrams: one thing drawn alone, with a labelled arrow for every force on it. You use three kinds of force: gravity, the normal force of a surface, and applied forces such as the push of a hand. Then you tilt the tray yourself to find out, and follow what you find into shoes, bones, ramps and Einstein's picture of gravity.",
   "art": "A packet of rice on a kitchen scale that sits on a tilted tray, with three labelled arrows on the packet: the pull of the Earth, the push of the scale and the grip of the scale's top."
  },
  "intro": {
-  "hook": "Stand on both feet. Now lean your hand hard on a wall. Two surfaces are pushing on you at this moment, and they push in different directions. Which way does each one push?",
-  "text": "The floor pushes up on your feet. The wall pushes sideways on your hand, straight out of the wall. Each surface pushes straight out of itself, whichever way it faces. Scientists keep track of pushes like these with a simple drawing called a force diagram. Today you will learn to draw one, and you will use a kitchen scale to catch a surface changing how hard it pushes.",
+  "hook": "Put a packet of rice on a kitchen scale and read the number. Now stand the scale on a tray, and lift one end of the tray so that the scale sits on a slope. The number goes down. Nobody took any rice out of the packet. So why does the scale show less on a slope?",
+  "again": "A packet of rice is the same packet on a flat table and on a tilted tray. Why does a kitchen scale under the packet show a smaller number on the slope?",
+  "answer": "The packet and the Earth's pull on it stay the same. A scale shows only how hard its own top pushes on the packet, which is the normal force. On a slope, only part of gravity's pull presses the packet into the scale, so the scale pushes back less. The other part pulls the packet down along the slope, and friction, the grip of the mat, balances that part. A force diagram of the packet shows all three forces.",
+  "text": "Scientists keep track of every push and pull on a thing with a simple drawing called a force diagram. Today you will learn to draw one. Then you will tilt a kitchen scale yourself, and use your drawing to work out what happened to the number.",
   "art": "A child standing and leaning one hand on a wall, with one arrow up from the floor into the feet and one arrow out of the wall into the hand."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A proton drawn as a circle holding three small quarks, on one pan of a balance that tips far down, with three loose quarks on the other pan hardly weighing anything."
  },
  "intro": {
-  "hook": "Hold out your hand, palm up, and count slowly to ten. About ten tiny particles from the sky have just passed straight through your palm. Did you feel anything?",
-  "text": "Those particles are called muons. They are made high in the air when rays from space strike it, and they pass through roofs, hands and floors. In the same ten seconds, a far greater number of even lighter particles from the Sun, called neutrinos, passed through your hand too. None of these are the particles your hand is built from. Over the last hundred years physicists found so many kinds of particle that they joked about a zoo. Today you learn how the zoo was sorted into one small table, and what the table says the world is made of.",
+  "hook": "Put three mangoes in a cloth bag and weigh the bag. The scale shows about what the three mangoes weigh. Now think of the tiny parts deep inside every atom of your body. Each one is made of three smaller pieces. Physicists worked out what the three pieces weigh. Together they come to only about one hundredth of the part they make. So where does the rest of the weight come from?",
+  "again": "The three pieces inside a proton weigh only about one hundredth of the proton. Where does the rest of the weight come from?",
+  "answer": "A proton is made of two up quarks and one down quark. Their own masses add up to about 9 out of the proton's 938, roughly 1 part in 100. Inside the proton the quarks rush about at nearly the speed of light, and the gluon force between them holds a great deal of energy. Energy held in a place adds to the mass of that place. So nearly all of your weight is energy moving inside protons and neutrons.",
+  "text": "Over the last hundred years physicists found so many kinds of particle that they joked about a zoo. Today you learn how the zoo was sorted into one small table, and what the table says the world is made of.",
   "art": "A child's open palm with faint straight lines passing down through it from a starry sky above."
  },
  "outcomes": [

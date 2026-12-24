@@ -7,8 +7,10 @@
   "art": "Four small scenes in a row: a wheat field on a plain, a sand dune with a khejri tree, a beach with a fishing boat and coconut palms, and a snowy mountain with stepped fields."
  },
  "intro": {
-  "hook": "Look at your plate at your next meal. Pick one thing on it, such as rice, roti, fish, dal or curd. Where did it grow or live? Could it have grown on a snowy mountain? In a desert? What do you notice? What do you wonder?",
-  "text": "Most of what a family eats, wears and builds with began as an answer to the land around them. Rice needs standing water. Wheat needs a cool, dry winter. Coconut palms need heat and damp air. India has high mountains, wide plains, dry deserts and a very long coast, so India has many answers. Today you will test one of them with a card roof and a cup of water.",
+  "hook": "In Kochi, beside the sea, roofs are steep. In Leh, high in the cold mountains, roofs are flat. In Jaisalmer, in the hot desert, roofs are flat too. Leh and Jaisalmer look nothing alike, and they are very far apart. So why do they build the same kind of roof, while Kochi builds a different one?",
+  "again": "Leh is high and cold, Jaisalmer is hot, and both build flat roofs. Kochi builds steep roofs. Why?",
+  "answer": "A roof answers the rain that falls on it. Water runs off a steep roof fast, and on a flat roof it sits. Kochi gets heavy rain. Leh and Jaisalmer are both deserts with very little rain, so a flat roof is enough and gives a useful floor. Food and clothes follow the land in the same way, and people choose among what their land makes possible.",
+  "text": "Look at your plate at your next meal. Every food on it had to grow somewhere, and each plant needs different things from a land. Rice needs standing water. Wheat needs a cool, dry winter. Coconut palms need heat and damp air. India has high mountains, wide plains, dry deserts and a very long coast, so India has many answers. Today you will test one of them with a card roof and a cup of water.",
   "art": "A steel plate with rice, sambar, a piece of fish and a roti, with thin dotted lines leading from each food to a small picture of the land that grew it."
  },
  "outcomes": [

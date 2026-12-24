@@ -7,8 +7,10 @@
   "art": "A split picture: on the left a fridge magnet holding a drawing on a steel fridge door, with a steel nail stuck beside it. On the right the same magnet beside a wooden cupboard door, an aluminium foil ball and a brass key, none of them stuck to it."
  },
  "intro": {
-  "hook": "Take a fridge magnet into your kitchen. Touch it to a steel spoon, then to a steel tumbler. Both are grey, shiny and called steel. Will the magnet stick to both?",
-  "text": "In many kitchens, the magnet sticks to the spoon but not to the tumbler. It also sticks to the fridge door, but falls off the wooden cupboard door right beside it. Colour and shine do not decide whether a magnet sticks. So what does? You will test sixteen things and look for the pattern. Then you will find out what is different inside the things a magnet attracts.",
+  "hook": "Take a fridge magnet into your kitchen. Touch it to a steel spoon, then to a steel tumbler. In many kitchens, the magnet sticks to the spoon and not to the tumbler. Both are grey, shiny and called steel. Why would a magnet stick to one and not to the other?",
+  "again": "A steel spoon and a steel tumbler look alike. In many kitchens a magnet sticks to the spoon and not to the tumbler. Why?",
+  "answer": "Steel is a mixture, mostly iron with a little carbon, and the exact mixture decides whether a magnet attracts it. Each iron atom is a tiny magnet. A magnet attracts iron because the tiny magnets of neighbouring atoms point the same way. Many tumblers are made of a stainless steel with nickel in it. The nickel changes how the iron atoms are packed, so their tiny magnets do not line up.",
+  "text": "The magnet also sticks to the fridge door, but falls off the wooden cupboard door right beside it. Colour and shine do not decide whether a magnet sticks. So what does? You will test sixteen things and look for the pattern. Then you will find out what is different inside the things a magnet attracts.",
   "art": "A kitchen counter: a hand holding a fridge magnet over a steel spoon that jumps up to it, and over a steel tumbler that does not move, with a question mark between them."
  },
  "outcomes": [

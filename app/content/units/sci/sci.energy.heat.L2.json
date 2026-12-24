@@ -7,8 +7,10 @@
   "art": "Two small steel katoris on a kitchen table, one wrapped in a folded red sweater and one bare with clear runny oil, and a girl peeping into the sweater to see white hard oil."
  },
  "intro": {
-  "hook": "Hold a sweater, a shawl or a blanket against your cheek. Is it warm?",
-  "text": "Most people say yes, because we call these warm clothes. But a sweater lying on a chair feels only as warm as the chair. Put it on, and in a minute or two it feels warm. So where did that warmth come from? In this lesson you find out which things make warmth and which only keep it in.",
+  "hook": "A sweater has lain on a chair since last night. Put it on, and in a minute or two it feels warm inside. Where did that warmth come from? Now think of something very cold from the fridge. If you wrapped it in the same sweater, would it warm up sooner, or stay cold for longer? What makes you think so?",
+  "again": "The inside of your sweater is warm: where does that warmth come from? And if you wrap something cold from the fridge in a sweater, will it warm up sooner or stay cold for longer? Why?",
+  "answer": "A sweater makes no warmth. Your body makes warmth from food all day and all night, and the sweater slows that warmth from leaving you. A sweater slows heat moving through it in either direction. So around a cold thing, it slows the room's warmth from getting in, and the thing stays cold for longer. Wool has many tiny pockets of still air, and still air lets heat pass very slowly.",
+  "text": "We call sweaters, shawls and blankets warm clothes. In this lesson you find out which things make warmth and which only keep it in.",
   "art": "A child holding a folded sweater against one cheek with a puzzled face, and the same sweater lying on a chair behind them."
  },
  "outcomes": [

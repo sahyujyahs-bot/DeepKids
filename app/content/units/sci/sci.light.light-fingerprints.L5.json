@@ -3,12 +3,14 @@
  "title": "Light fingerprints: how the colours in a glow tell what the Sun and the stars are made of",
  "level": 5,
  "summary": {
-  "text": "Nobody has ever scooped up a piece of a star. So how can anyone say what the Sun is made of? In this lesson you spread light into its colours with an old disc, and find that lamps which look the same give different patterns. Each element gives its own pattern of colours, and takes away the same pattern from light that passes through it. Reading those patterns, Cecilia Payne found in 1925 that the stars are mostly hydrogen and helium, and at first she was not believed.",
+  "text": "Nobody has ever scooped up a piece of a star. So how can anyone say what the Sun is made of? In this lesson you spread light into its colours with an old disc, and find that lamps which look the same give different patterns. Then you meet Cecilia Payne, who worked out in 1925 what the stars are mostly made of, and at first was not believed.",
   "art": "A child in a dim room tilting an old disc under a lamp, with a band of colours on the disc and a small Sun with dark lines across its own band of colours."
  },
  "intro": {
-  "hook": "Put a pinch of salt and a pinch of sugar side by side. You can tell them apart by tasting them. Now think of something you cannot taste, touch or even visit, such as the Sun. How could you tell what it is made of?",
-  "text": "The only thing that reaches us from the Sun and the stars is their light. For a long time people thought that light could show where a star is and how bright it is, and nothing else. Then people learned to spread light out into its colours and look closely at the pattern. The pattern turned out to be as exact as a fingerprint. Today you will spread the light of the lamps in your home with an old disc, and learn to read what the pattern says.",
+  "hook": "Put a pinch of salt and a pinch of sugar side by side. You can tell them apart by tasting them. Now think of something you cannot taste, touch or even visit, such as the Sun. How could anyone find out what the Sun is made of?",
+  "again": "Nobody can taste, touch or visit the Sun. How can anyone find out what the Sun is made of?",
+  "answer": "Light spread out by colour shows a pattern, called a spectrum. Each element, glowing as a thin gas, gives its own set of bright lines that no other element shares. A cooler gas takes those same colours away from light passing through it, and leaves dark lines. Sunlight has dark lines exactly where sodium and other elements give bright ones, so those elements are in the Sun's outer gas. How strong a line is also changes with temperature.",
+  "text": "The only thing that reaches us from the Sun and the stars is their light. For a long time people thought that light could show where a star is and how bright it is, and nothing else. Today you will look closely at the light of the lamps in your home, with an old music disc. You will see what you can read in that light.",
   "art": "A pinch of salt and a pinch of sugar on a steel plate, and through the window behind them a sky with a few stars."
  },
  "outcomes": [

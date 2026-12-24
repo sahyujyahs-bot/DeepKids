@@ -3,12 +3,14 @@
  "title": "The big groups of life: animals, plants, fungi and microbes, and why scientists keep redrawing the tree of life",
  "level": 5,
  "summary": {
-  "text": "A mushroom stands still in the soil like a plant, yet it is a closer relative of you than of the grass beside it. How can that be? In this lesson you will rebuild a hidden family tree by counting letters, and sort 24 living beings into groups.",
+  "text": "A mushroom stands still in the soil like a plant, yet the mushroom is a closer relative of you than of the grass close by. How can that be? In this lesson you will rebuild a hidden family tree by counting letters, and sort 24 living beings into groups.",
   "art": "A mushroom, a tuft of grass and a child's hand side by side on damp soil, with a faint branching line under the ground joining the mushroom to the hand before it joins the grass."
  },
  "intro": {
-  "hook": "Think of a mushroom, a neem tree and yourself. Which two of the three are the closest relatives? Say what you think, and why.",
-  "text": "Most people pick the mushroom and the neem tree. Both grow out of the ground, and neither walks about. Scientists thought the same for more than two hundred years, and put mushrooms among the plants. They were wrong. A mushroom cannot make food from sunlight. A mushroom digests food, as you do, and their genes are more like yours than like a neem tree's. In this lesson you will find out how anyone can know this. You will also find out why the list of the big groups of life has been rewritten again and again, and why it is still not finished.",
+  "hook": "Think of a mushroom, a neem tree and yourself. The mushroom and the neem tree both grow out of the ground, and neither walks about. For two hundred years scientists put mushrooms among the plants. Today they say the mushroom is a closer relative of you than of the neem tree. A mushroom looks nothing like you. So how can anyone find out who is a closer relative of whom?",
+  "again": "A mushroom looks more like a plant than like you. How can anyone find out that the mushroom is a closer relative of you than of a neem tree?",
+  "answer": "Looks cannot settle it, because unrelated beings with the same way of life come to look alike. Scientists line up the same gene from each being and count the letters that differ. Fewer differences mean the two shared an ancestor more recently. In 1993 two teams found this way that fungi and animals are each other's closest relatives. A fungus also needs food that another being made, as an animal does.",
+  "text": " In this lesson you will find out how anyone can know this. You will also find out why the list of the big groups of life has been rewritten again and again, and why it is still not finished.",
   "art": "A child sitting on a step with a mushroom in one hand, looking from the mushroom to a neem tree and then to their own other hand."
  },
  "outcomes": [

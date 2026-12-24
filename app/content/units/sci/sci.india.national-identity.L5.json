@@ -7,8 +7,10 @@
   "art": "A child holding a ten-rupee note up to a window, with a magnifying glass over the panel of languages on the back."
  },
  "intro": {
-  "hook": "Take any banknote. Before you look, guess how many languages are printed on it. Now count.",
-  "text": "Most people guess two or three. A note is something you handle every week and hardly ever read. It is also one of the country's symbols, like the flag and the anthem. Somebody chose every mark on it: which languages, which building, whose face, whose signature. Today you will read a note line by line, and then do the same with India's other symbols. For each one you will ask four questions. Who made this? What does it show? What does it leave out? And what do people disagree about?",
+  "hook": "A flag is a piece of cloth with colour on it. A ten-rupee note is a small printed slip. Yet people stand still for the one, and work hard to earn the other. So where does a flag get its meaning, and a note its worth? And why do people argue so much about what is put on them?",
+  "again": "A flag is coloured cloth and a banknote is a printed slip. Where do the flag's meaning and the note's worth come from, and why do people argue about what is put on them?",
+  "answer": "People give a symbol its meaning. Nothing in saffron cloth means courage, and people could give the colour another meaning. A banknote is a signed promise, and its worth rests on people trusting that promise. Each symbol is a set of choices made by particular people, and it shows some things and leaves others out. A symbol stands for who the group is, so people argue over it, and the law does not force anyone to sing the anthem.",
+  "text": "A note is something you handle every week and hardly ever read. It is also one of the country's symbols, like the flag and the anthem. Somebody chose every mark on it: which languages, which building, whose face, whose signature. Today you will read a note line by line, and then do the same with India's other symbols. For each one you will ask four questions. Who made this? What does it show? What does it leave out? And what do people disagree about?",
   "art": "The front and back of a ten-rupee note laid flat on a table with small numbered arrows pointing to different printed features."
  },
  "outcomes": [

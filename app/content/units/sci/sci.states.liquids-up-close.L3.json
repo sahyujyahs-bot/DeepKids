@@ -7,7 +7,9 @@
   "art": "A split picture. On the left, a spoon pouring a thin fast stream of water beside a spoon pouring a slow golden rope of honey that coils on a plate. On the right, a water strider standing on a pond, with small dimples in the water under each foot."
  },
  "intro": {
-  "hook": "Hold a spoon of water and a spoon of honey over a plate, and tip both at the same moment. The water is gone in a blink. The honey stretches into a slow, shiny rope. Both are liquids. So why does one pour so much more slowly than the other?",
+  "hook": "Hold a spoon of water and a spoon of honey over a plate, and tip both at the same moment. The water is gone in a blink. The honey stretches into a slow, shiny rope. Both are liquids. So why does the honey pour so much more slowly than the water?",
+  "again": "Water pours off a spoon in a blink. Honey comes off in a slow rope. Both are liquids. Why is honey so much slower?",
+  "answer": "In a liquid the particles touch, and they keep sliding past each other. Water particles are small and slide past each other easily. Honey is mostly sugar, and its sugar particles are much bigger and cling tightly to the water particles and to each other. So they slide slowly, and the honey flows slowly. Warmth makes the particles jiggle harder and slip past more easily, so warm honey runs faster.",
   "text": "In this lesson you race kitchen liquids down a slope and time each one. You find out what makes a liquid thick or runny, and what warming does to it. Then you look closely at the top of water. There, water acts like a thin stretchy skin. It is strong enough to hold a dome of water on a coin, and to hold up a living insect.",
   "art": "A child's two hands tipping a steel spoon of water and a steel spoon of honey over a steel plate. The water splashes flat, the honey hangs in a long golden thread."
  },

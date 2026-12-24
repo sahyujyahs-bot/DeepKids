@@ -7,8 +7,10 @@
   "art": "A windowsill with a crow on the edge, a glass of fresh mint, a wooden spoon and a steel spoon in a row, and a small child looking at them with chin in hands."
  },
  "intro": {
-  "hook": "Hold a fresh mint leaf in one hand and a steel spoon in the other. Both are cool. Both stay still. Which one is alive?",
-  "text": "Most children say the mint leaf. But how can we tell? The spoon does not move, and the leaf does not move either. Scientists look for signs of life. A living thing eats, grows, moves, breathes and has young. A spoon does none of these. In this lesson we test some of these signs at home, on mint leaves, on our breath and on ourselves.",
+  "hook": "Hold a fresh mint leaf in one hand and a steel spoon in the other. Both are cool. Both stay still. Yet most people say that the mint is alive and the spoon is not. What does a living thing do that a spoon never does? And how could we find out, when the mint stays so still?",
+  "again": "A mint leaf and a steel spoon both stay still. How can we tell that the mint is alive and the spoon is not?",
+  "answer": "A living thing eats, grows, moves, breathes, has young and senses the world. One sign alone is not enough: a car moves, but a car does not grow. A spoon does none of these. Plants do them all in their own way, often too slowly to see. Droopy picked mint took in water and stood up firm, and a dry leaf and a paper leaf did not.",
+  "text": "Scientists look for signs of life. In this lesson we test some of these signs at home, on mint leaves, on our breath and on ourselves.",
   "art": "A child's two open hands, one holding a green mint leaf and the other a shiny steel spoon, with a big question mark between them."
  },
  "outcomes": [

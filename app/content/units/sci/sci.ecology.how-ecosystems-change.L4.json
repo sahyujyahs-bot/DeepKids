@@ -7,8 +7,10 @@
   "art": "Four panels of the same hillside: bare grey ash, then mosses and ferns, then shrubs with a bird, then tall forest with a hornbill flying over."
  },
  "intro": {
-  "hook": "Find a crack in a wall, a pavement or a balcony floor where a small plant is growing. If you cannot find one today, remember one you have seen. Nobody planted that plant. So how did they get there, and what are they growing in?",
-  "text": "A crack holds a pinch of dust and a little rain. A seed came on the wind, or in a bird's dropping, and found enough to start. When that plant's leaves fall, the crack will hold a little more soil. Then a bigger plant can start. You are looking at the first steps of something that, given a hundred years and no sweeping, could become a wood. Today you find out how that happens, and who keeps a living community together once it has formed.",
+  "hook": "Find a crack in a wall, a pavement or a balcony floor where a small plant is growing. If you cannot find one today, remember one you have seen. Nobody planted that plant, and nobody put soil in the crack. So how did the plant come to live there? And how could bigger plants ever grow in that same crack?",
+  "again": "Nobody planted the plant in the crack, and nobody put soil there. How did the plant come to live there, and how could bigger plants follow?",
+  "answer": "The seed or spore came by wind, by water, in a bird's dropping or on an animal's fur. The first soil in a crack is blown dust mixed with the rotted parts of earlier plants. Each plant changes the place by shading the ground, dropping leaves and holding water. That often suits other kinds, who then grow up and replace the first ones. The order is rough and partly chance, and some early plants block later ones.",
+  "text": " You are looking at the first steps of something that, given a hundred years and no sweeping, could become a wood. Today you find out how that happens, and who keeps a living community together once it has formed.",
   "art": "A crack in a grey pavement with a tiny fern and a seedling growing in the crack, and an ant walking past."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Air around us: it fills every gap, has weight, and keeps us alive",
  "level": 3,
  "summary": {
-  "text": "A glass full of chana can still take in water. So what was in the gaps? In this lesson you will find out how much of a glass of chana is air, squeeze air and water to compare them, and measure how much bigger a breath makes your chest.",
+  "text": "A glass full of chana can still take in water. So what was in the gaps? In this lesson you will pour water into a full glass of chana and measure how much goes in. You will squeeze air and water to compare them, and measure how much bigger a breath makes your chest.",
   "art": "A clear glass full of brown chana with water being poured in and small bubbles rising between the grains. Beside it, a child breathing out on a window and a potted tulsi plant in the sunlight."
  },
  "intro": {
-  "hook": "Push a balloon inside an empty plastic bottle and stretch its mouth over the bottle's neck. Now try to blow the balloon up. It hardly grows, however hard you blow. The bottle looked empty. So what is stopping the balloon?",
-  "text": "The bottle was not empty. It was full of air. The air had nowhere to go, so it pushed back on the balloon. In this lesson you find out that air is real stuff that takes up space and has weight. You measure how much air hides in a glass of grain. You squash air in a syringe. You also find out why you breathe, and how plants and air need each other.",
+  "hook": "Push a balloon inside an empty plastic bottle and stretch its mouth over the bottle's neck. Now try to blow the balloon up. It hardly grows, however hard you blow. The bottle looked empty. So what is stopping the balloon? And what could you do to the bottle so that the balloon can grow?",
+  "again": "A balloon inside an empty bottle hardly grows, however hard you blow. What is stopping it, and what could you do to the bottle so that the balloon can grow?",
+  "answer": "The bottle was full of air. Air is matter and takes up space, so nothing else can be where air is until the air moves out. The air in the bottle had nowhere to go, so the balloon hardly grew. A small hole in the bottle lets that air leave, and then the balloon blows up easily. A full glass of chana takes in water for the same reason: the water pushes out the air in the gaps.",
+  "text": "In this lesson you find out what was in the bottle. You pour water into a glass that is already full of grain, and measure how much still goes in. You squash air in a syringe. You also find out why you breathe, and how plants and air need each other.",
   "art": "A child with puffed cheeks blowing into a balloon that sits inside a clear plastic bottle, with the balloon staying small."
  },
  "outcomes": [

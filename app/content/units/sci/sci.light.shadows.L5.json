@@ -7,7 +7,9 @@
   "art": "A pencil standing in a lump of dough and a tall temple tower side by side, each with a shadow, and one dotted slanting line of sunlight touching the top of each."
  },
  "intro": {
-  "hook": "Stand a pencil and a tall bottle side by side in the light from a window or a far torch. The bottle's shadow is longer. Is it longer by the same number of times that the bottle is taller?",
+  "hook": "Kavya is 1 metre tall, and this afternoon her shadow is 2 metres long. Beside her stands a coconut palm, far too tall to measure. The palm's shadow on the ground is 30 metres long. Kavya says the palm must be 15 metres tall, because every shadow here is twice as long as its maker. Why would a girl and a tall palm share the same number?",
+  "again": "A girl and a tall palm stand in the same sunlight. Why is each shadow the same number of times as long as its maker?",
+  "answer": "The Sun is very far away, so its rays reach a town side by side, all slanting at the same angle. Light travels in straight lines, so the ray past the top of each thing comes down at that same slant. So shadow divided by height gives the same number for every upright thing there. A longer shadow means a lower Sun. When the shadow is as long as the stick, the sunlight comes down at 45 degrees.",
   "text": "Most people guess that a shadow is as long as it happens to be. In fact a shadow follows a strict rule, and you can work out its length with a ruler and a drawing before you make it. That rule let people read the height of the Sun without ever looking at the Sun. It also let them build clocks from stone and work out where on the Earth they stood. Today you test the rule yourself. Remember that we study the Sun only through shadows. Nobody looks at the Sun, because its light harms eyes.",
   "art": "A child kneeling by a sheet of paper, measuring the shadow of a pencil with a ruler, with a torch far away on a stool."
  },

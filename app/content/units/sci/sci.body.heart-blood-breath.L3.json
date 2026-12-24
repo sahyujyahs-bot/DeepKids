@@ -7,8 +7,10 @@
   "art": "A child standing with one hand on the chest and one on the tummy, a see-through view showing a red heart, two pink lungs and red and blue loops of blood vessels spreading out to the hands and feet."
  },
  "intro": {
-  "hook": "Sit very still. Put your hand flat on the middle of your chest, a little to the left. Wait, and do not talk. Can you feel a beat under your hand? It started long before you were born, and it has never stopped. What is it doing?",
-  "text": "About 400 years ago, an English doctor called William Harvey did a sum. He worked out roughly how much blood a heart pushes out with each beat. Then he counted the beats. In half an hour, the heart pushed out more blood than the whole body holds. Where could all that blood come from? Where could it go? No body could make that much new blood so fast. So the same blood must go round and round, again and again. In this lesson you will feel your heartbeat, count it and listen to it.",
+  "hook": "Sit very still. Put your hand flat on the middle of your chest, a little to the left. Wait, and do not talk. Can you feel a beat under your hand? That is your heart, and each beat pushes blood out of it. It started long before you were born, and it has never stopped. Where does all that blood go? And why can your heart never stop to rest?",
+  "again": "Each beat of your heart pushes blood out. Where does all that blood go, and why can your heart never stop?",
+  "answer": "The heart is a hollow muscle, and each squeeze pushes blood out into tubes that go all over the body. The blood goes to the lungs and picks up oxygen, then goes round the body, and comes back to the heart. So the same blood goes round and round, about once a minute when you sit still. Every cell needs oxygen to get energy out of food, and the blood brings it. So the blood must keep moving.",
+  "text": " In this lesson you will feel your heartbeat, count it and listen to it.",
   "art": "A small child with eyes closed and a hand flat on the chest, and around the hand, faint ripple lines like a drum being struck."
  },
  "outcomes": [

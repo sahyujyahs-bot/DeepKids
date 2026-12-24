@@ -7,8 +7,10 @@
   "art": "A row of living beings from small to old: a mouse, a person with a walking stick and a smile, a giant tortoise, a bowhead whale and a teak tree, each beside a ruler marked in years."
  },
  "intro": {
-  "hook": "Take a dry green gram seed from the oldest tin in the kitchen, and one from a fresh packet. They look the same. Are they the same?",
-  "text": "Both seeds are alive, and both are waiting for water. One has waited much longer. Today you ask what the years do to a living being. You will sprout old seeds beside fresh ones and count what happens. You will look inside a body, at tiny living cells who are damaged and mended every day. You will meet beings who live for centuries. You will also find out what older people and older non-human animals know, and how to care for elders well.",
+  "hook": "At two years old, a mouse is near the end of her life. At two years old, a giant tortoise is still very young, and may live for 150 years more. Both are animals who eat, breathe and heal their own cuts. Why does one body grow old in two years, while another takes more than a hundred?",
+  "again": "A mouse is old at two years, and a giant tortoise may pass 150. Why do some bodies grow old so much faster than others?",
+  "answer": "Ageing is the body mending itself more slowly as the years pass. Cells are damaged all day, repair mends nearly all of it, and the few missed hits add up. Natural selection hardly removes harm that shows late in life, because few wild animals live that long. Most wild mice are killed in their first year. One idea, still argued about, is that a safer being, like a tortoise in a shell, gains by spending more energy on repair.",
+  "text": " Today you ask what the years do to a living being. You will sprout old seeds beside fresh ones and count what happens. You will look inside a body, at tiny living cells who are damaged and mended every day. You will meet beings who live for centuries. You will also find out what older people and older non-human animals know, and how to care for elders well.",
   "art": "Two small heaps of green gram seeds on a steel plate, one labelled 'new packet' and one labelled 'old tin', with a child's hand holding a lens over them."
  },
  "outcomes": [

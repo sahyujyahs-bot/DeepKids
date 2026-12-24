@@ -3,12 +3,14 @@
  "title": "What is space? Near, far, and whether space goes on for ever",
  "level": 2,
  "summary": {
-  "text": "Walk away from a bottle and it looks smaller, though it has not changed. Why? In this lesson you will hunt for the space between things, test how big a bottle looks from far away, step out near, nearer and nearest, and look into a mirror tunnel to ask if a row goes on for ever.",
+  "text": "A plane high in the sky looks as small as a bird, though the plane is far bigger. How can that be? In this lesson you will hunt for the space between things, test how big a bottle looks from far away, step out near, nearer and nearest, and look into a mirror tunnel to ask if a row goes on for ever.",
   "art": "A girl in a flat holding a pencil up at arm's length, one eye closed, measuring a water bottle on a stool across the room."
  },
  "intro": {
-  "hook": "Hold up your thumb at arm's length and close one eye. Can your small thumb hide a big building far outside your window?",
-  "text": "A thumb is much smaller than a building. Yet if the building is far enough away, your thumb can hide it. In this lesson you find out why. You hunt for spaces in your home and count steps to near and far things. You measure how big a bottle looks from far away. Then you make a tunnel of mirrors that seems to go on for ever, and ask whether space does.",
+  "hook": "Stand at a window where you can see a big building far away. Hold up your thumb at arm's length and close one eye. Your thumb covers the whole building. But your thumb is much smaller than a building. So how can a small thumb hide a big building?",
+  "again": "How can your small thumb hide a big building?",
+  "answer": "The thumb is near your eye, and the building is far away. A thing looks smaller when it is farther away, because it takes up less of what your eyes can see. From twice as far away, a thing looks about half as tall. The building has not changed size. Only the space between you and the building makes it look small enough for a thumb to cover.",
+  "text": " In this lesson you find out why. You hunt for spaces in your home and count steps to near and far things. You measure how big a bottle looks from far away. Then you make a tunnel of mirrors that seems to go on for ever, and ask whether space does.",
   "art": "A child's hand held out with the thumb up, covering a tall building far across the roofs, and the child's one closed eye."
  },
  "outcomes": [

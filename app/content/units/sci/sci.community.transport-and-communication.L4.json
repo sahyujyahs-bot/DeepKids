@@ -7,8 +7,10 @@
   "art": "A split picture: on one side a runner with a message stick and a horse rider on a dusty road, on the other a child holding a phone beside a parcel van, with the same two cities marked at each end."
  },
  "intro": {
-  "hook": "Think of someone you know who lives far away. You could send that person a photo of a laddu right now, and it would arrive before you finish this sentence. How long would it take to send the laddu?",
-  "text": "The photo and the laddu travel in completely different ways. The laddu is a thing, and a thing must be carried the whole way by something that moves. That is transport. The photo is a pattern, and a pattern can be copied from place to place with nothing solid making the journey. That is communication. For most of history the two were tied together, because the only way to send a pattern was to carry a thing that held it. Today you will find out how they came apart, and how they still depend on each other.",
+  "hook": "Think of someone you love who lives far away. You can send that person a photo of a laddu, and it arrives in about a second. The laddu itself would take days to reach them. Two hundred years ago, a letter and a laddu took the same time, because both went on the same horse or ship. So why can a message travel so much faster than a thing today?",
+  "again": "A photo of a laddu reaches a faraway friend in a second, and the laddu takes days. Long ago a letter and a laddu took the same time. Why can a message travel so much faster than a thing today?",
+  "answer": "A thing cannot be copied, so something must carry it every metre of the way. A message is a pattern, and the same pattern can be copied onto anything. Once the pattern had to ride on paper, so news moved only as fast as a runner, a horse or a ship. The telegraph sent the pattern as pulses of electricity along a wire, and radio sent it with no wire. These travel far faster than any vehicle.",
+  "text": "The photo and the laddu travel in completely different ways. Carrying people and things from place to place is called transport. Passing a message is called communication. For most of history the two were tied together. Today you will find out how they came apart, and how they still depend on each other.",
   "art": "A laddu on a plate beside a phone showing a photo of the same laddu, with a dotted arrow from the phone racing ahead of a small delivery cycle carrying a box."
  },
  "outcomes": [

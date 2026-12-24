@@ -7,7 +7,9 @@
   "art": "An aluminium cold-drink can lying on a table rolling towards a strong magnet that is being swished past it, with a plastic bottle beside it that does not move."
  },
  "intro": {
-  "hook": "Hold a magnet against an aluminium cold-drink can. Nothing happens, because aluminium is not magnetic. Now lay the can on its side and swish a strong magnet quickly past it, without touching. The can rolls after the magnet. If the can is not magnetic, what is pushing it?",
+  "hook": "Hold a magnet against an aluminium cold-drink can. The magnet does not stick, and the can does not move. Now lay the can on its side. Swish a strong magnet quickly past the can, without touching. The can rolls after the magnet. A still magnet did nothing to this can. So why does the can move when the magnet moves?",
+  "again": "A still magnet does nothing to an aluminium can. Why does the can roll when the magnet moves quickly past?",
+  "answer": "A moving magnet makes electric currents, called eddy currents, swirl inside a metal that carries electricity, such as aluminium. The currents make a magnetic field of their own, and it pushes against the movement that made it. So the can is dragged along by the moving magnet. When the magnet stops, the swirls fade away and the push is gone. This is not the attraction a magnet has for iron.",
   "text": "In Class 3 you found out that a magnet attracts iron, nickel and cobalt, and that most other materials seem to ignore it. This lesson goes one step deeper. You find out that the word 'ignore' was only true for a magnet that sits still. You also look closely at steel, which is not one material but a family, and at how a scrap yard or a recycling centre uses these facts to sort metal at high speed.",
   "art": "A hand swishing a silver magnet past an aluminium can on a wooden table, with the can starting to roll after it."
  },

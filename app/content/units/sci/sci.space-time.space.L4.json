@@ -7,8 +7,10 @@
   "art": "Two ants walking side by side up a large ball along two lines that start parallel at the middle band and meet at the top."
  },
  "intro": {
-  "hook": "Hold your two pointing fingers side by side, pointing straight ahead. If each finger travelled straight ahead for ever, would they ever touch? Are you sure? How could you check?",
-  "text": "Most people say no at once. That answer is right for a flat sheet of paper. It is wrong for the surface of a ball, and the Earth is a ball. So the answer depends on the shape of the space you are in. Today you will test the rules of straight lines on a ball. Then you will see how scientists tested the shape of space itself, and what they found.",
+  "hook": "Two ants stand side by side on a big ball, both facing the same way. Each ant walks perfectly straight ahead, never turning left or right. Nothing pushes them and nothing pulls them. Yet after a long walk they bump into each other. Why do they meet, when neither of them ever turned?",
+  "again": "Two ants start side by side on a big ball and both walk perfectly straight. Nothing pushes them. Why do they meet?",
+  "answer": "Neither ant turned, and nothing pushed them together. On a ball, the straightest path is part of a great circle, a circle that cuts the ball into two halves. Any two great circles meet. So the curve of the surface brought the two straight paths together. Einstein said gravity works like this: a planet goes as straight as it can, and bent space and time turn its path into an orbit.",
+  "text": " Today you will test the rules of straight lines on a ball. Then you will see how scientists tested the shape of space itself, and what they found.",
   "art": "A child holding two fingers forward, with dotted lines running from the fingers across a floor and then over the curve of a globe."
  },
  "outcomes": [

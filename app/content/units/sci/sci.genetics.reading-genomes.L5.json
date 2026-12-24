@@ -7,7 +7,9 @@
   "art": "Two long paper strips of the letters A, T, G and C lying one above the other on a table, with a child's hand sliding the lower strip and pencil ticks where the letters match."
  },
  "intro": {
-  "hook": "Imagine a book of 310 crore letters with no spaces, no full stops and no page numbers. You are allowed to see only torn scraps of it, each a few hundred letters long. How would you find out what the whole book says?",
+  "hook": "Imagine a book of 310 crore letters with no spaces, no full stops and no page numbers. You have many copies of it, and every copy has been torn into scraps a few hundred letters long, each copy in different places. All the scraps are mixed in one heap. How could you find out what the whole book says? And how could you be sure of each letter, if the reading of a scrap sometimes slips?",
+  "again": "A book of 310 crore letters exists only as a heap of scraps, torn from many copies in different places. How could you find out what the whole book says, and be sure of each letter?",
+  "answer": "Many copies of the DNA are broken at different places, so the short pieces overlap. Where the end of one piece has the same letters as the start of another, the two belong side by side. A computer finds these overlaps among crores of pieces. Each place is read about thirty times, because reading machines make slips, and the letter that most reads agree on is kept. Long repeats fit in many places, so they stayed as gaps for years.",
   "text": "That is the real problem of reading a genome. A genome is the whole set of DNA of one living being. The Class 4 lesson on reading genomes tells how a few numbers from DNA can pick out one person or one tiger. This lesson goes to the whole text. Reading it turned out to need two things: machines that read scraps, and computers that fit the scraps together and compare them. The comparing has changed what we know about illness, about other species and about our own past.",
   "art": "A heap of torn paper scraps covered in the letters A, T, G and C, with a child fitting two scraps together where their letters overlap."
  },

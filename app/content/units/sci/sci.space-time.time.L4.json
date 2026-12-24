@@ -7,8 +7,10 @@
   "art": "Two matching clocks, one on a table and one inside a small rocket curving away and back, with their hands showing slightly different times."
  },
  "intro": {
-  "hook": "Close your eyes and say 'now' when you think one minute has passed. Someone else does the same beside you. Did the two of you say 'now' together? Then which one of you had the right minute?",
-  "text": "Your minute and your partner's minute were probably different, and the clock on the wall settled the matter. We trust clocks because good clocks agree with one another. But more than a hundred years ago, people found something odd. Even perfect clocks stop agreeing when one of them moves fast or sits higher up than the other. Today you will see why, with a pencil, a ruler and squared paper.",
+  "hook": "Two clocks are the best that anyone can make. They are set to the very same second. One stays on the ground. The other rides a very fast rocket and comes back. Now the rocket clock is behind the ground clock. Nothing in it broke and nothing slipped. So why did the clock that travelled count less time?",
+  "again": "A perfect clock goes on a very fast trip and comes back behind its twin that stayed at home. Nothing broke. Why did it count less time?",
+  "answer": "Neither clock is broken. Light travels at the same speed for every watcher. In a clock made of light bouncing between two mirrors, moving makes the light travel a longer, slanted path for each tick. Light cannot speed up to cover the extra distance, so each tick takes longer. So the moving clock really counts less time, as fast muons and astronauts on the space station show.",
+  "text": " We trust clocks because good clocks agree with one another. But more than a hundred years ago, people found something odd. Even perfect clocks stop agreeing when one of them moves fast or sits higher up than the other. Today you will see why, with a pencil, a ruler and squared paper.",
   "art": "Two people with eyes closed, each raising a hand at a different moment, and a wall clock above them."
  },
  "outcomes": [

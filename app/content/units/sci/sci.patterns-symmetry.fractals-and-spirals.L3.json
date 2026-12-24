@@ -7,8 +7,10 @@
   "art": "A cauliflower cut open beside a smaller floret and an even smaller floret, a fern frond, a map of a wiggly coast with a short paper strip stepping along it, a snail shell and a pineapple with spiral rows drawn in colour."
  },
  "intro": {
-  "hook": "Take a cauliflower from the kitchen. Break off one floret. Hold it next to the whole cauliflower. What do you notice? Now break a tiny piece off the floret. What does that piece look like?",
-  "text": "Each piece looks like a smaller copy of the whole cauliflower. Many things in nature are built like this, with the same shape repeating at smaller and smaller sizes. In this lesson you will find these patterns in a cauliflower, a leaf and your own body. You will measure a coast on a map and find that its length depends on the ruler you use. And you will count the spirals on a pineapple and find out why a snail's shell curls.",
+  "hook": "Look at a big tree. The trunk splits into branches. Each branch splits into smaller branches, and those split into twigs. Break off one twig, and the twig looks like a tiny tree. A fern leaf is like that too: each small leaf on it is shaped like the whole leaf. Why do trees and ferns grow like this, the same shape again and again, smaller each time? What does it do for them?",
+  "again": "A twig looks like a tiny tree, and a small leaf of a fern looks like the whole fern leaf. Why do trees and ferns grow the same shape again and again, smaller each time?",
+  "answer": "Branching packs a very large surface into a small space. Each branch splits into smaller branches, so the ends reach almost every part of the space. A tree holds leaves out in every direction to catch sunlight. A fern in a shady forest spreads a lot of leaf on a thin stem, and our airways branch into millions of tiny air sacs. A shape whose parts look like small copies of the whole is called a fractal.",
+  "text": "In this lesson you will find shapes like this in a cauliflower, a leaf and your own body. You will measure a coast on a map and find that its length depends on the ruler you use. And you will count the spirals on a pineapple and find out why a snail's shell curls.",
   "art": "A child's hands holding a whole cauliflower in one hand and a single small floret in the other, the two looking alike, on a kitchen counter with a steel plate."
  },
  "outcomes": [

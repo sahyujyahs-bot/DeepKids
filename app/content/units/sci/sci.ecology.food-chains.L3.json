@@ -7,7 +7,9 @@
   "art": "A bright web drawn on a notebook page: grass and a neem tree at the bottom, grasshoppers, a caterpillar, a frog, a bulbul, a snake and a hawk joined by arrows, with the Sun shining at the top corner."
  },
  "intro": {
-  "hook": "Look out of a window or at a garden for two minutes. Can you find one living thing that is eating, or hunting? What are they eating? And who might eat them?",
+  "hook": "Think of a big forest in central India. Grass plants and trees grow there in millions, and thousands of deer feed on them. But the whole forest holds only a few tigers. Tigers are strong hunters, and the forest is full of deer to eat. So why are there so few tigers? Why is a forest never full of them?",
+  "again": "A forest has millions of plants and thousands of deer, but only a few tigers. Why so few? Why is a forest never full of tigers?",
+  "answer": "A tiger eats deer, and deer eat grass and leaves, which plants build with sunlight. Each eater uses most of their food for living, and most of that ends up as heat. Only about a tenth passes on at each step. So one tiger needs about 500 deer and other prey alive in the forest, and those deer need a huge amount of grass. The few at the top need everyone below them.",
   "text": "Right now, somewhere near you, a lizard is waiting by a light for a moth. A caterpillar is chewing a leaf. A crow is pecking at something on the road. Each of them is part of a long line of eating that starts with sunlight on a leaf. Scientists call that line a food chain. In this lesson, you will find the chains around your own home. You will see why there are so many ants and so few tigers. And you will find out what happened when a government decided that one small bird was an enemy.",
   "art": "A window frame with three small scenes outside: a house gecko by a tube light with a moth, a green caterpillar on a leaf, and a crow on a wall."
  },

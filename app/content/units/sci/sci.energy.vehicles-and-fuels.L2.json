@@ -3,12 +3,14 @@
  "title": "What makes vehicles go: muscles, fuels and electricity",
  "level": 2,
  "summary": {
-  "text": "A cycle, a bullock cart, a bus and an electric scooter all travel down the same road. None of them moves by itself, so what is pushing each one? In this lesson you send a balloon rocket along a string to see how stored push becomes movement. You follow petrol back to tiny sea beings of long ago, and electricity back to the power station. You also compare city and village traffic, and work out real ways to save petrol and diesel.",
+  "text": "A cycle, a bullock cart, a bus and an electric scooter all travel down the same road. None of them moves by itself, so what is pushing each one? In this lesson you send a balloon rocket along a string to see how stored push becomes movement. You follow petrol and electricity back to where each one comes from. You also compare city and village traffic, and work out real ways to save petrol and diesel.",
   "art": "A road seen from the side with a cyclist, a bullock cart, a bus and an electric scooter in a row, each with a small picture above showing what powers it: a plate of food, a bundle of grass, a fuel pump and a plug."
  },
  "intro": {
-  "hook": "Put a toy car on the floor and look at it. Wait. Does it go anywhere? Now do whatever you like to make it move, and say what you did.",
-  "text": "The car sat still until you pushed it, pulled it, tilted the floor or wound it up. Nothing with wheels starts by itself. Something has to give it a push, and the push has to come from somewhere. A real bus cannot be shoved along by hand. So what is doing the pushing inside it, and where did that push come from? Today you follow it all the way back.",
+  "hook": "Put a toy car on the floor. It sits still until you push it. A real bus is far too heavy for anyone to push along the road. Yet pour a liquid from the pump into its tank, and the bus carries fifty people up a hill. When the tank is empty, the bus will not go at all. How can a liquid make a heavy bus go? And where did the push in that liquid come from?",
+  "again": "A bus is too heavy to push by hand. With a liquid from the pump in its tank it carries fifty people, and with an empty tank it will not go at all. How can a liquid make a heavy bus go? And where did the push in that liquid come from?",
+  "answer": "No vehicle starts moving by itself, so something must push or pull it. The liquid is a fuel, such as diesel, which gives out heat when it burns. A little fuel burns in closed tubes inside the engine, and the hot gas needs far more room. It shoves pistons, and rods and gears turn those shoves into the spinning of the wheels. The fuel was made from oil under the ground, which formed over millions of years from tiny sea beings.",
+  "text": "Nothing with wheels starts by itself. Something has to give it a push, and the push has to come from somewhere. Today you follow that push all the way back, for a cycle, a bullock cart, a bus and an electric scooter.",
   "art": "A toy car alone in the middle of a floor with a child lying on their tummy, chin on hands, staring at it."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A glass bottle of water hanging from two thread reels on a broomstick between two chairs, with a rubber band at the loose end of the string stretched to a ruler."
  },
  "intro": {
-  "hook": "A rope is wound several times round two broom handles. A strong grown-up holds the handles apart. A child pulls the end of the rope, and the handles slide together, however hard the grown-up pushes. How can a child beat a grown-up?",
-  "text": "The child did not become stronger. The way the rope is wound round the handles does the work. Each time it is wound round, one more length of rope pulls the handles together, so the child's pull is multiplied. In this lesson you hang a bottle from two reels and count the ropes. You measure how much easier the pull gets, and how much further your hand must move. Then you follow the same idea into gears, screws and the tiny machines inside every living cell.",
+  "hook": "A rope is wound several times round two broom handles. A strong grown-up holds the handles apart. A child pulls the end of the rope, and the handles slide together, however hard the grown-up pushes. The child is not stronger than the grown-up. So how can the child win? And what does the child have to give for it?",
+  "again": "A rope is wound several times round two broom handles, and a child who pulls its end can beat a strong grown-up. How? And what does the child have to give for it?",
+  "answer": "The rope runs back and forth between the handles many times. Each length of rope pulls the handles together with the child's pull, so together they pull much harder than the child. A moving pulley works the same way, because each rope that holds the load carries an equal share. The price is distance: the child's hand must pull a long length of rope to move the handles a little. No machine gives out more work, force times distance, than was put in.",
+  "text": "In this lesson you hang a bottle from two reels and count the ropes. You measure the pull each time, and how far your hand moves. Then you follow the same idea into gears, screws and the tiny machines inside every living cell.",
   "art": "A child pulling the end of a rope wound four times round two broom handles, while a grown-up at the other end tries to hold the handles apart."
  },
  "outcomes": [

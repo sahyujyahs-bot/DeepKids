@@ -7,8 +7,10 @@
   "art": "A small rod-shaped bacterium beside a much larger animal cell cut open to show folded bags, a stack of flat bags, round parcels moving along thin tracks, and bean-shaped mitochondria the same size as the bacterium."
  },
  "intro": {
-  "hook": "A bacterium is alive. She eats, grows and makes copies of herself. Yet she has no nucleus, no Golgi body, no lysosomes and no tracks. Your cells have all of them. So what are these parts for, if a living cell can do without them? Say what you think, and why.",
-  "text": "Here is one clue. A bacterium is about 2 micrometres long. A micrometre is one thousandth of a millimetre. A cell from your skin is about 20 micrometres wide, so she is ten times as wide as the bacterium. In the Potato Colour Test you will find out what that extra size does to a cell. You will measure how far colour drifts in 1 hour, 4 hours and 16 hours. The answer explains why your cells have tracks and motors, and it is a clue to the other parts too.",
+  "hook": "A bacterium is one tiny living cell. Things inside her get from one side to the other with nothing to carry them. Each cell of your skin is much bigger. Inside, she has tiny tracks, and carriers that walk along them with loads. Both cells are alive and well. So why does the bigger cell need tracks and carriers, when the tiny bacterium lives well without them?",
+  "again": "A bacterium lives well with nothing inside her to carry things about. Why do your much bigger cells need tracks and carriers?",
+  "answer": "Molecules in a cell drift by wandering, pushed about by bumps from their neighbours. Drifting is quick over a tiny distance, but twice as far takes about four times as long. A bacterium is so small that drifting reaches every part of her quickly. Your cells are about ten times as wide, and large cargo would take far too long by drifting. So motor proteins carry it straight along tracks.",
+  "text": "Here is one clue. A bacterium is about 2 micrometres long. A micrometre is one thousandth of a millimetre. A cell from your skin is about 20 micrometres wide, so she is ten times as wide as the bacterium. In the Potato Colour Test you will find out what that extra size does to a cell. You will measure how far colour drifts in 1 hour, 4 hours and 16 hours. The answer explains why your cells have tracks and carriers.",
   "art": "A child looking at a tiny rod-shaped bacterium drawn next to a large round cell, with a ruler marked in micrometres under both."
  },
  "outcomes": [

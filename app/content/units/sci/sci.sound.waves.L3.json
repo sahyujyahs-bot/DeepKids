@@ -7,8 +7,10 @@
   "art": "A steel bucket of water seen from above, with rings of ripples spreading out and one grain of puffed rice bobbing in the middle. Beside it, a crowd at Chepauk stadium in Chennai doing a Mexican wave, and a dupatta tied to a door handle with a bump running along it."
  },
  "intro": {
-  "hook": "Float one grain of puffed rice in the middle of a bucket of water. Now tap the water near the edge with a pencil, again and again. The ripples rush past the puffed rice towards the far side. Does the puffed rice go with them?",
-  "text": "The puffed rice bobs up and down, but it stays in the middle. The ripples crossed the bucket, yet the water did not. Something travelled from your pencil to the far side, and it was not water. It was energy. Energy that travels like this, through a material that stays behind, is called a wave.",
+  "hook": "A tsunami is a great wave started by an earthquake under the sea. It crosses the deep sea as fast as a jet plane, and out there it is less than a metre high. A ship rises a little as the wave passes, sinks back, and is left where it was. Near the coast, the same wave rises into a high wall of water. How can a wave cross a whole sea and leave the ship, and the water around the ship, behind? And why does the wave grow so tall near the shore?",
+  "again": "A tsunami passes under a ship in the deep sea and leaves the ship where it was. How can a wave cross a whole sea and leave the water behind? And why does a wave so low in the deep sea grow so tall near the shore?",
+  "answer": "A wave is energy travelling through water. Each bit of water pushes the next, moves only a little and settles back in its place. So the wave crosses the sea while the water and the ship stay behind. Near the coast the sea is shallow, and the front of the wave slows down. The back is still in deeper water and catches up, so the water piles up and the wave grows taller.",
+  "text": "Today you will make small waves of your own, in a bucket, in a tray and along a dupatta. You will watch what a wave takes with it and what it leaves behind. Then you will test what makes a wave go faster or slower.",
   "art": "A child's hand tapping a pencil on the water at the edge of a steel bucket. Rings of ripples spread across, and one grain of puffed rice sits on a ripple in the middle, with small arrows showing it moving only up and down."
  },
  "outcomes": [

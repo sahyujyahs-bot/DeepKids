@@ -7,8 +7,10 @@
   "art": "A cut-away drawing of a round cell with small work stations inside, most of them building tiny virus particles and only a few building the cell's own parts."
  },
  "intro": {
-  "hook": "A polio virus particle is a small ball of protein with one strand of instructions inside. They cannot move by themselves, and they cannot build anything. Yet four to six hours after one particle enters a cell, that cell can release up to 10,000 new ones. Who built them?",
-  "text": "The cell built them. The virus brought only a message, and the cell's own builders read the message and did the work. In this lesson you will find out why a cell does this, why you feel fine for a day or two after a virus gets in, and how a vaccine uses the same facts to get your body ready. Then you will meet two things that are copied with even less: a prion, which is one wrongly folded protein, and a viroid, which is one bare loop of RNA.",
+  "hook": "A polio virus particle is a tiny ball with one strand of instructions inside. They cannot move by themselves, and they cannot build anything. Your body is made of tiny living parts called cells. Four to six hours after one particle gets into a cell, that cell can release up to 10,000 new ones. How can one particle who cannot build anything become 10,000? And why does the cell let that happen?",
+  "again": "A virus particle cannot move or build anything, yet a few hours after one enters a cell there can be 10,000. How does that happen, and why does the cell let it happen?",
+  "answer": "The cell builds them. The virus brings only instructions, and the cell's ribosomes build proteins from any message with the right starting signal. They do not turn a message away because of where it came from. The virus's instructions are copied again and again, so ever more of the cell's work goes to the virus. Nothing is forced, and the cell supplies the materials, the energy and the work.",
+  "text": "In this lesson you will find out how the new particles are made. You will find out why you feel fine for a day or two after a virus gets in. You will also see how a vaccine uses the same facts to get your body ready. Then you will meet two things that are copied with even less. A prion is one wrongly folded protein, and a viroid is one bare loop of RNA.",
   "art": "One tiny ball-shaped virus particle beside a large cell on the left, and on the right the same cell with thousands of identical tiny balls pouring out."
  },
  "outcomes": [

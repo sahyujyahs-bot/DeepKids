@@ -7,8 +7,10 @@
   "art": "A girl of seven asleep in a dark bedroom, with eight small picture cards on the table beside her bed, and a window showing the night sky."
  },
  "intro": {
-  "hook": "Think about last night. You lay down and closed your eyes. The next thing you knew, it was morning. What was your body doing all that time?",
-  "text": "Most children say 'nothing'. But a sleeping body is busy. In this lesson we test what happens to things you learn when you sleep on them. We find out which animals sleep, and how. We also learn why we need sleep at all, and how a bedtime routine helps you fall asleep.",
+  "hook": "Think about last night. You lay down and closed your eyes. The next thing you knew, it was morning. You do this every single night, for about ten hours. Why does your body need all that sleep? What do you think is going on inside you while you sleep?",
+  "again": "You sleep for about ten hours every night. Why does your body need all that sleep? What is going on inside you while you sleep?",
+  "answer": "A sleeping body is not doing nothing, and the brain stays busy all night. In deep sleep the body makes most of its growth hormone, which helps a child grow. Sleep also helps the body mend small hurts and fight germs. Sleep helps the brain keep what was learned that day, so children who sleep after learning remember more. Scientists still argue about which of sleep's jobs is the main one.",
+  "text": " In this lesson we test what happens to things you learn when you sleep on them. We find out which animals sleep, and how. We also learn why we need sleep at all, and how a bedtime routine helps you fall asleep.",
   "art": "A boy of seven sitting up in bed in the morning, rubbing his eyes, with a clock on the wall and sunlight on the floor."
  },
  "outcomes": [

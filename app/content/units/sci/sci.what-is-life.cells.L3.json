@@ -7,8 +7,10 @@
   "art": "A child holding a thin onion skin up to a phone camera with a water drop on the lens, and a zoomed-in bubble showing rows of brick-shaped cells."
  },
  "intro": {
-  "hook": "Look at the back of your hand. It looks like one smooth thing. In fact it is made of billions of tiny living parts, each one alive on their own. So why can't you see them?",
-  "text": "About 360 years ago, an English scientist called Robert Hooke cut a thin slice of cork, the bark used for bottle stoppers. He looked at it through a microscope, a tool that makes tiny things look big. He saw rows of little empty boxes, like a honeycomb. He called them cells, from a Latin word for a small room. Today you will look for these little rooms in an onion from your kitchen. Then you will find out whether the cells in curd are alive.",
+  "hook": "To set curd, you stir a small spoon of yesterday's curd into a pot of warm milk. By morning, the whole pot has turned into curd. A pot of warm milk with no curd stirred in does not set like that. So what is in that one spoon of curd, and how can so little change a whole pot of milk?",
+  "again": "Why does warm milk need a spoon of old curd to become curd? What is in the spoon, and what happens in the pot through the night?",
+  "answer": "The spoon of curd holds living bacteria, and each one is a single cell, far too small to see. In warm milk they split in two again and again, and the milk sets into curd. Every new cell is made when a cell that already exists splits, so milk with no living curd in it cannot make them. Every living thing, an onion or you, is made of cells, and each cell came from a cell.",
+  "text": "About 360 years ago, an English scientist called Robert Hooke cut a thin slice of cork, the bark used for bottle stoppers. He looked at it through a microscope, a tool that makes tiny things look big. He saw rows of little empty boxes, like a honeycomb. He called them cells, from a Latin word for a small room. Today you will look for these little rooms in an onion from your kitchen. ",
   "art": "A drawing of a man in a long coat and wig peering into an old brass microscope, with a slice of cork beside him and a circle showing honeycomb-like boxes."
  },
  "outcomes": [

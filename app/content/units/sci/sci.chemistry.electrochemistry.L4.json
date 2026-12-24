@@ -7,8 +7,10 @@
   "art": "Half a lemon on a plate with a grey nail and a copper wire pushed into it, and a pair of white earphones whose plug touches the nail."
  },
  "intro": {
-  "hook": "A lemon has no battery inside it. So how can a lemon make a pair of earphones crackle?",
-  "text": "You will push two copper wires into a lemon and hear nothing in a pair of earphones. Then you will swap one for a zinc nail and hear a crackle. Next you will make a steel nail rust in ten minutes, and split water into bubbles with four AA cells. You only use small cells, and never electricity from a wall socket.",
+  "hook": "Push two small pieces of metal into a lemon. Touch them to the plug of a pair of earphones, and you may hear a crackle. A crackle means that electricity is flowing. But nobody put a battery in the lemon. So where does the electricity come from? And why does every battery go dead one day?",
+  "again": "A lemon with two pieces of metal in it can make earphones crackle. Where does the electricity come from? And why does every battery go dead one day?",
+  "answer": "The lemon holds no electricity, and the energy comes from the zinc as it changes. Zinc gives away electrons more easily than copper, so electrons flow along the wire from zinc to copper. At the copper, acid in the juice takes them, and ions drifting through the juice complete the loop. Each zinc atom that gives electrons goes into the juice, so the zinc is used up. When it is gone the cell is dead, and a shop cell runs out the same way.",
+  "text": "You will push pairs of metals into a lemon and listen with a pair of earphones. Next you will make a steel nail rust in ten minutes, and split water into bubbles with four AA cells. You only use small cells, and never electricity from a wall socket.",
   "art": "A child with earphones in her ears touching the earphone plug to a nail that sticks out of half a lemon, looking surprised."
  },
  "outcomes": [

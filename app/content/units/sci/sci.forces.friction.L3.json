@@ -7,8 +7,10 @@
   "art": "A split picture: on the left a child's shoe gripping a stone step (tiny zigzag bumps meeting under a magnifying glass); on the right the same shoe sliding on wet ice, arms flailing."
  },
  "intro": {
-  "hook": "Try this. Hold a pencil between two fingers, as lightly as you can. Now imagine your fingers and the pencil were perfectly slippery, like wet soap. Could you still write your name?",
-  "text": "Nearly four thousand years ago, workers in Egypt moved a huge stone statue across the desert. It was about as heavy as ten elephants. They dragged it on a wooden sledge, a big flat sled with no wheels. An old wall painting shows the scene. At the front, one man is doing something strange. He is pouring water onto the sand. Why would he do that? By the end of this lesson, you will know. It has to do with friction, the grip between things that touch.",
+  "hook": "Walk across a dry floor in rubber chappals. Your feet stay where you put them. Now think of the same floor just after it has been mopped. The same chappals can slide from under you. The chappals did not change, and the floor is the same floor. So what holds your feet in place on the dry floor, and why does a little water take that hold away?",
+  "again": "Your chappals hold on a dry floor and slide on the same floor when it is wet. What holds your feet in place on the dry floor, and why does a little water take that hold away?",
+  "answer": "Friction is a force where two surfaces touch, and it works against sliding. It holds your chappal still on the dry floor. How strong it is comes mainly from what the two surfaces are made of and how hard they press together. Water acts as a lubricant. It makes a thin, slippery layer between the chappal and the floor, so their tiny bumps do not catch as much.",
+  "text": "Nearly four thousand years ago, workers in Egypt moved a huge stone statue across the desert. It was about as heavy as ten elephants. They dragged it on a wooden sledge, a big flat sled with no wheels. An old wall painting shows the scene. At the front, one man is doing something strange. He is pouring water onto the sand. Why would he do that? By the end of this lesson, you will know.",
   "art": "The tomb painting idea: rows of men pulling ropes, a giant statue on a sledge, one small figure at the front pouring water from a jar onto the sand."
  },
  "outcomes": [

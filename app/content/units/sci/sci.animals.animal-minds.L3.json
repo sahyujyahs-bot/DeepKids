@@ -7,8 +7,10 @@
   "art": "A crow on a steel railing bending a twig with their beak, a puppy doing a play bow beside them, and a child watching both with a notebook."
  },
  "intro": {
-  "hook": "You probably know the story of the thirsty crow, who drops pebbles into a pot until the water rises. Do you think a real crow could do that? Or is it just a story?",
-  "text": "In 2009, two scientists in England tested it. They gave rooks, a kind of crow, a tall tube of water. A worm floated on the water, too low for a beak to reach. Stones lay next to the tube. The rooks picked up stones and dropped them in, one by one. The water rose, and they ate the worm. They even chose the big stones first. So the story was right: a real bird can solve this problem. In this lesson you will find out what else animals learn, remember and work out.",
+  "hook": "You may know the old story of the thirsty crow, who drops pebbles into a pot until the water rises. Suppose a real crow did just that in front of you. A crow cannot tell us what they are thinking. So how could you tell whether the crow was really working the problem out? And how could you make sure you were not fooling yourself?",
+  "again": "Suppose a real crow drops pebbles into a pot until the water rises. A crow cannot tell us what they are thinking. How could you tell whether the crow was really working the problem out? And how could you make sure you were not fooling yourself?",
+  "answer": "Nobody can see a thought, in a crow or in a person, so we know a mind from what someone does. Scientists gave rooks a tube of water with a worm floating out of reach, and watched. The rooks dropped in stones, and chose the big stones. A test must be careful, because the horse Hans only read tiny clues from the person asking. What an animal feels inside is harder to test, and is still argued about.",
+  "text": "Scientists have tested the old story with real birds. In this lesson you will do their test yourself. You will also find out what animals learn, remember and work out.",
   "art": "A black rook beside a tall clear tube of water, a stone in their beak, a worm floating near the top, and a small pile of pebbles beside the tube."
  },
  "outcomes": [

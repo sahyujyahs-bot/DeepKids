@@ -3,12 +3,14 @@
  "title": "Living light: three kinds of glow, from a jellyfish's green protein to the sea that shines from space",
  "level": 5,
  "summary": {
-  "text": "A yellow highlighter line glows green under a blue light. A star sticker on the ceiling goes on glowing after the lamp is off, and a firefly glows with no lamp at all. These are three different kinds of glow, and to the eye they can look the same. In this lesson you tell them apart with one test in a dim room. Then you ask why so many living beings make or change light.",
+  "text": "A yellow highlighter line glows green under a blue light. A star sticker glows green on the ceiling at bedtime, and a firefly glows green in a dark garden. To the eye the three glows can look the same. In this lesson you find out, in a dim room, where each light comes from. Then you ask why so many living beings make or change light.",
   "art": "A highlighter pen, a glow star on a ceiling and a firefly on a leaf side by side, each with a small label for how the glow is fed."
  },
  "intro": {
-  "hook": "Draw a line with a yellow highlighter on white paper. In a dim room, set a phone screen to plain blue and hold it over the line. The line glows green, brighter than the paper around it. The light going in was blue. So where did the green come from?",
-  "text": "The ink took in blue light and gave out green. That is one way of glowing. There are two more. A glow sticker stores light and lets it out slowly. A firefly makes light inside the body, by chemistry. Today you will learn one simple test that tells the three apart. Then you will follow living light to jellyfish, squid, fungi and whole glowing seas, and ask what the light is for.",
+  "hook": "A yellow highlighter line shines green when a blue light is held over it. A star sticker shines green on the ceiling at bedtime. A firefly shines green in a dark garden. To your eyes the three glows look alike. Where does the light of each one come from? And how could you find out?",
+  "again": "A highlighter line under a blue light, a star sticker and a firefly all glow green. Where does the light of each one come from, and how could you find out?",
+  "answer": "The colour cannot tell you, so take the lamp away and watch. The highlighter stops at once, because the ink only changes blue light into green while light shines on it. The star fades slowly, because it stored light and lets it out bit by bit. The firefly needs no lamp at all, because they make light by chemistry, with luciferin and oxygen.",
+  "text": "Today you will light a highlighter line, a crayon line and a glow sticker with three colours of phone light, and watch what each one does. Then you will follow living light to jellyfish, squid, fungi and whole glowing seas, and ask what the light is for.",
   "art": "A child in a dim room holding a blue phone screen over a highlighter line that glows green."
  },
  "outcomes": [

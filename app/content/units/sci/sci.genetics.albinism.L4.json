@@ -7,8 +7,10 @@
   "art": "A row of five white beings on a windowsill: a white rabbit with pink eyes, a white egret with dark eyes, a pale maize seedling, a white pomegranate cut open, and a jasmine flower."
  },
  "intro": {
-  "hook": "Take a pinch of salt and look at one grain closely. The grain is clear, like a tiny piece of glass. So why is the heap white?",
-  "text": "Light bounces off the many small faces of the grains and comes back to your eye mixed together. Nothing white was added to the salt. So a white thing does not always hold a white substance. Living beings can be white for many different reasons. Two white animals side by side may have nothing in common inside. Today you become a detective of white. For each white being you ask two questions. What is missing or built here? And does this being still have what they need to live?",
+  "hook": "A rabbit can be born white, with pink eyes, and live for years. A maize seedling can come up white too. That seedling dies within a few weeks, even with good soil, water and sunshine. Both of them are white. So why does being white end the life of the seedling, and not the life of the rabbit?",
+  "again": "A white rabbit lives for years, and a white maize seedling dies within weeks. Why does being white end the life of the seedling and not of the rabbit?",
+  "answer": "White is not one thing, because the two have lost different pigments. The rabbit has albinism, so a changed gene means she makes little or no melanin, the brown and black pigment of animals. She eats food made by others, so her life is harder and goes on. The seedling has no chlorophyll, the green pigment with which a plant catches sunlight to make sugar. When the food stored in the seed runs out, the seedling cannot feed and dies.",
+  "text": "Take a pinch of salt and look at one grain closely. The grain is clear, like a tiny piece of glass, yet the heap is white. Light bounces off the many small faces of the grains and comes back to your eye mixed together. Nothing white was added to the salt. So a white thing does not always hold a white substance. Living beings can be white for many different reasons. Two white animals side by side may have nothing in common inside. Today you become a detective of white. For each white being you ask two questions. What is missing or built here? And does this being still have what they need to live?",
   "art": "A child's finger pushing one clear salt grain away from a white heap, with a magnifying glass above the grain."
  },
  "outcomes": [

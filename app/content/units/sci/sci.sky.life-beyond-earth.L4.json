@@ -3,12 +3,14 @@
  "title": "Life beyond Earth: how scientists look for signs of life on faraway worlds",
  "level": 4,
  "summary": {
-  "text": "No telescope can see a creature on a planet trillions of kilometres away. So how do scientists look for life there? In this lesson you will tell which bottles hold living yeast from the gas they make, test how warm curd bacteria need it, and find planets from dips in starlight.",
+  "text": "No telescope can see a creature on a planet trillions of kilometres away. So how do scientists look for life there? In this lesson you will work out which sealed bottles hold living yeast without opening them. You will also test how warm curd bacteria need it, and find planets from dips in starlight.",
   "art": "Four bottles in a row with balloons on top, the balloon on the first bottle swollen and the other three flat, and a small telescope looking at a faraway planet with a faint glowing ring of air."
  },
  "intro": {
-  "hook": "Two bottles stand on a table. They are sealed, and you cannot see through them. The balloon on one of them is slowly swelling, and the balloon on the other is flat. You cannot open them or look inside. What can you say about what is in each bottle?",
-  "text": "You can say that something in the first bottle is making gas, and that something in the second is not. That is exactly the problem of a scientist who studies a planet from very far away. She cannot land, scoop up soil or look at a creature. She can only read the light that comes through a planet's air. In this lesson you find out which bottles hold living yeast from the gas they make, test the warmth that curd bacteria need, and learn how scientists read the air of worlds they will never visit.",
+  "hook": "Imagine a visitor far out in space, looking at the Earth through a telescope. From there the Earth is one tiny dot of light. She cannot see a single tree, crow or person, and she cannot come any closer. How could she find out that the Earth is full of living beings?",
+  "again": "A visitor far out in space sees the Earth only as a tiny dot of light. How could she find out that the Earth is full of living beings?",
+  "answer": "Living beings keep changing the air around them. The Earth's air holds oxygen and methane together, though these two gases react and should disappear. They stay because plants, algae and microbes keep making them. Each gas takes its own colours out of light passing through the air, so a far telescope can tell the gases. One gas alone is not proof of life, because chemistry without life can make it too.",
+  "text": "A scientist who studies a planet round another star has the same problem. She cannot land, scoop up soil or look at a creature. In this lesson you work out which sealed bottles hold living yeast without opening them. You test the warmth that curd bacteria need, and learn how scientists study worlds they will never visit.",
   "art": "A child looking at two sealed bottles with balloons, and behind them a drawing of a distant planet with a thin ring of air."
  },
  "outcomes": [

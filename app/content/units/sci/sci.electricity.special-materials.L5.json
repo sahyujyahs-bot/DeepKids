@@ -7,7 +7,9 @@
   "art": "Two small circuits side by side with two AA cells each: in one an LED glows, in the other the same LED turned round is dark."
  },
  "intro": {
-  "hook": "Pure silicon hardly conducts electricity at all. Add one atom of phosphorus for every million atoms of silicon, and it conducts lakhs of times better. The chip in a phone is made of silicon that has been made slightly impure on purpose. Why would a trace of the wrong atom matter so much?",
+  "hook": "Join a torch bulb to two cells, and it lights. Turn the bulb round, and it lights just the same. An LED, the tiny light on a phone charger, is different. Joined one way round, it glows. Turned the other way, it stays dark. The cells and the wires have not changed. How can a tiny light tell one direction from the other?",
+  "again": "A torch bulb lights whichever way round you join it to the cells. An LED lights one way and stays dark the other way. How can the LED tell one direction from the other?",
+  "answer": "Inside an LED two kinds of semiconductor meet. One has a trace of atoms that give spare electrons, and the other a trace that leaves holes. At the border a thin layer with no carriers forms, and it acts as a barrier. Cells joined one way push electrons and holes to the border, the barrier thins and current flows. Joined the other way they pull the carriers away, the barrier widens and almost nothing flows.",
   "text": "You may know that metals conduct electricity and that plastic and glass do not. The lesson 'Conductors and insulators' for Class 4 shows that the line between the two is less sharp than it looks. This lesson is about the materials on and beyond that line. Semiconductors conduct only when something lets them. Superconductors conduct perfectly when they are cold enough. And when a material is made only a few atoms across, its colour, its strength and the way it conducts can all change, with no change in what it is made of.",
   "art": "A row of three small pictures: a grey silicon wafer covered in tiny squares, a small magnet floating above a dark frosted disc, and a strip of sticky tape with a grey smudge on it."
  },

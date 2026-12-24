@@ -7,7 +7,9 @@
   "art": "A tumbler of water on a window sill holding a pudina cutting with new white roots, beside a child's open hand with the fingers spread."
  },
  "intro": {
-  "hook": "Cut a 6 centimetre piece from a pudina stem and stand it in water. In about a week it grows roots, and later it becomes a whole plant. The piece had no roots at all. So which cells made the new roots, and where in the stem were they waiting? Say what you think, and why.",
+  "hook": "Cut a 6 centimetre piece from a pudina stem and stand the piece in water. In about a week roots grow from the piece, and later there is a whole new plant. The piece was only stem and leaves. So where did the roots come from, and how can a stem make a part that was never there?",
+  "again": "A piece of pudina stem with no roots grows roots in water. Where do the roots come from, and how can a stem make them?",
+  "answer": "The roots come out at a node, and a piece with no node grows none. Some cells near the node were already part of the finished stem. When the stem is cut and stood in water, they start dividing again, and their daughter cells build a root tip. They can do this because a specialised cell still holds the instructions for every job, closed and not lost. Plant cells often go back like this, and animal cells rarely do by themselves.",
   "text": "You will test this yourself in the Pudina Pieces Test, with four kinds of pieces. Before that, here is a second puzzle. Every cell in your body came from one first cell, by copying. Copies are the same as each other. So why are a brother and a sister from the same two parents not copies of each other? Both puzzles are about how cells divide, and about what a cell is still able to become.",
   "art": "A child holding a short piece of pudina stem above a tumbler of water, looking closely at the place where two leaves join the stem."
  },

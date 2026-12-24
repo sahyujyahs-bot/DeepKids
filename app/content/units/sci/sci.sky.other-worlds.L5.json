@@ -3,12 +3,14 @@
  "title": "Other worlds: how a planet keeps or loses its air and water, what Venus and Mars warn of, and how we read the air of planets round other stars",
  "level": 5,
  "summary": {
-  "text": "Venus, the Earth and Mars formed side by side from the same cloud of rock, water and gas. Today one is hot enough to melt lead, one has seas, and one is a frozen desert. What sent them three different ways? In this lesson you melt three lumps of ice of different sizes and find that a small world loses its heat first. Then you follow how a planet keeps or loses its air, and how astronomers read the air of planets round other stars.",
+  "text": "Venus, the Earth and Mars formed side by side from the same cloud of rock, water and gas. Today one is hot enough to melt lead, one has seas, and one is a frozen desert. What sent them three different ways? In this lesson you melt three lumps of ice of different sizes and time how long each one lasts. Then you follow how a planet keeps or loses its air, and how astronomers read the air of planets round other stars.",
   "art": "Three planets in a row, a cloudy yellow Venus, a blue Earth and a small red Mars, and below them a tub of water with three ice lumps of different sizes floating in it and a child watching with a timer."
  },
  "intro": {
-  "hook": "Hold a single ice cube in one hand and think of a big block of ice from an ice-seller's cart. Both are the same ice, at the same cold. If you leave them side by side on a plate, which one is gone first, and why?",
-  "text": "The small one goes first, though nothing about the ice itself is different. Size alone changes what happens. The same is true of planets. The lesson 'Other worlds: how we find planets round other stars' tells how planets are found and what the 'just right' zone means. This lesson asks a harder question. Two planets can sit in a good zone, start with water and air, and still end as a furnace or a desert. To see why, we look at what holds air and water on a world, and what takes them away.",
+  "hook": "Venus, the Earth and Mars are next-door planets. They formed side by side, at about the same time, out of the same cloud of rock, water and gas. Today the ground on Venus is hot enough to melt lead. Mars is a frozen desert with almost no air. Only the Earth has seas. Why did three neighbours that began so alike end so differently?",
+  "again": "Venus, the Earth and Mars formed side by side from the same cloud. Why is one now hot enough to melt lead, one a frozen desert, and only one a world with seas?",
+  "answer": "Distance from the Sun explains only part of it. Venus gets more sunlight, and scientists think heat and water vapour fed each other there until the seas boiled away and carbon dioxide piled up. Mars is small, so its inside cooled sooner and its magnetic field stopped. It lost most of its air, and without enough air pressing down, water cannot stay liquid. The Earth still has a magnetic field, and rain, rock and volcanoes steady its temperature.",
+  "text": " The lesson 'Other worlds: how we find planets round other stars' tells how planets are found and what the 'just right' zone means. This lesson asks a harder question. Two planets can sit in a good zone, start with water and air, and still end as a furnace or a desert. To see why, we look at what holds air and water on a world, and what takes them away.",
   "art": "A hand holding one small ice cube, beside a large block of ice on a cart, both dripping onto the ground."
  },
  "outcomes": [

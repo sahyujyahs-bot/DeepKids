@@ -3,12 +3,14 @@
  "title": "Chemical reactions: what burning needs, and when a reaction helps or harms",
  "level": 5,
  "summary": {
-  "text": "A cut apple turns brown on the plate, an iron gate rusts, and a matchstick burns. Are these three different changes, or one change at three speeds? You test what a slow reaction with the air needs, and you find the same three needs behind every fire: a fuel, oxygen and heat. Then you follow that reaction into rust, into your own cells and into the leaves that make the oxygen. Last, you ask who decides if a reaction is useful or harmful.",
+  "text": "A cut apple turns brown on the plate, an iron gate rusts, and a matchstick burns. Are these three different changes, or one change at three speeds? You test what a slow reaction with the air needs, and you find the same three needs behind every fire: a fuel, oxygen and heat. Then you follow that reaction into rust, and into the leaves that make the oxygen. Last, you ask who decides if a reaction is useful or harmful.",
   "art": "A plate with apple slices, one brown and one pale under water, beside a rusty nail and an unlit matchstick, with a thought bubble holding a triangle marked fuel, oxygen and heat."
  },
  "intro": {
-  "hook": "Breathe out slowly onto the back of your hand. Your breath is hotter than the room. You have not been near a stove. So what inside you is making that heat?",
-  "text": "A stove makes heat by burning gas. Your body makes heat too, all day and all night, with no flame anywhere. Both use up oxygen from the air, and both give out the same gas. Today you will find what a fire needs, and then look for the same change where nobody sees a fire.",
+  "hook": "Breathe out slowly onto the back of your hand. Your breath is warmer than the room. A stove makes heat with a flame, but there is no flame inside you. So how does your body make heat, all day and all night? And what does your body need so that it can keep making heat?",
+  "again": "There is no flame inside you, yet your body makes heat all day and all night. How does it make that heat, and what does it need to keep going?",
+  "answer": "Your cells join food with the oxygen you breathe in, so your body needs both to keep making heat. This is the same kind of reaction as burning, in which a fuel joins with oxygen and gives out heat. It makes carbon dioxide, water and heat, as a flame does. In the cells it runs slowly and in small steps, so there is no flame. Enzymes let it happen at body heat, about 37 degrees.",
+  "text": "Today you will find what a fire needs, and then look for the same change where nobody sees a fire.",
   "art": "A child breathing onto the back of her hand, with a small gas stove in the background and the same dotted arrow of oxygen going to both."
  },
  "outcomes": [

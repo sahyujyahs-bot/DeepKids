@@ -3,11 +3,13 @@
  "title": "Momentum and things that are conserved: the ledgers nature keeps",
  "level": 5,
  "summary": {
-  "text": "Two toy cars stand still, joined by a stretched rubber band. Let go, and both rush together and meet. Why do they meet in the middle when the cars are equal, and nearer the heavy car when one is loaded with coins? In this lesson you keep accounts of motion and of energy through sticky, bouncy and glancing collisions, and find that the totals never change. Then you meet Emmy Noether, who found out why nature keeps such accounts at all.",
+  "text": "Two toy cars stand still, joined by a stretched rubber band, and when you let go they rush together and meet. Equal cars meet in the middle. Where will they meet when one car is loaded with coins, and why there? In this lesson you keep accounts of motion and of energy through sticky, bouncy and glancing collisions, and find that the totals never change. Then you meet Emmy Noether, who found out why nature keeps such accounts at all.",
   "art": "Two toy cars joined by a stretched rubber band on a smooth floor, with chalk marks showing where each started and one X where they met."
  },
  "intro": {
-  "hook": "Hold two toy cars apart with a rubber band stretched between them. Let go of both together. A moment ago neither car was moving. Now both are. Where did the motion come from?",
+  "hook": "Two toy cars stand still on the floor, joined by a stretched rubber band. Let go of both together, and they rush towards each other and meet. Now tape coins on one car, so that it is twice as heavy as the other. The same band pulls on both cars. Where will the cars meet this time, and why there?",
+  "again": "Two toy cars joined by a stretched rubber band are let go together, and one of them is twice as heavy as the other. Where do they meet, and why there?",
+  "answer": "Before you let go, both cars are still, so their total momentum is zero. The total stays zero afterwards, so the two cars get equal amounts of momentum in opposite directions. Momentum is mass multiplied by velocity. So the car with twice the mass moves at half the speed, and covers half the distance in the same time. The cars meet nearer the heavy car's start.",
   "text": "Guess first, and say why. Then watch closely. One car goes to the right and the other goes to the left. Scientists keep an account of motion, as a shopkeeper keeps an account of money, and that account says something surprising about these two cars. Today you will keep the account yourself, for the cars and then for collisions of many kinds. You will meet a second account, for energy. At the end you will find out why both accounts always balance.",
   "art": "A child on the floor with two toy cars, a stretched rubber band, a ruler and a notebook with two columns headed Before and After."
  },

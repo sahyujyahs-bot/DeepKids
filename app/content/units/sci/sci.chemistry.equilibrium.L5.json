@@ -4,12 +4,14 @@
  "level": 5,
  "cards_mins": 20,
  "summary": {
-  "text": "Stir salt into water and it disappears, until a point where no more will go in. From then on the water looks still, yet salt is leaving the heap and landing on it at the same speed. Many reactions do the same, running forwards and backwards at once and settling where the two speeds match. In this lesson you build such a balance from two tumblers and two straws, and watch a salt crystal change shape without changing weight. Then you learn the rule for tipping a balance, and see it at work in a factory, a cave, your blood and the sea.",
+  "text": "Stir salt into water and it disappears, until a point where no more will go in. From then on the water looks still, but is anything still happening in it? Many reactions reach a quiet point like this, which chemists call a balance. In this lesson you build such a balance from two tumblers and two straws, and watch a salt crystal change shape without changing weight. Then you learn the rule for tipping a balance, and see it at work in a factory, a cave, your blood and the sea.",
   "art": "A girl moving water between two tumblers with a wide straw and a thin straw, with the water levels marked."
  },
  "intro": {
-  "hook": "A glass of water will take no more sugar. Has the dissolving stopped, or only gone quiet?",
-  "text": "Many reactions you have met go one way and finish. Burning paper is like that. But a great many reactions never finish. They reach a point where nothing seems to change, and they stay there, with both directions still running underneath. You find out that the settling point belongs to the reaction, and that it can be moved. Factories, caves, your blood and the sea all depend on how it moves.",
+  "hook": "Stir salt into a tumbler of water, spoon after spoon. At last no more will go in, and a small heap of salt lies at the bottom. Cover the tumbler and leave it for a week. The heap stays the same size. What do you think is going on in the tumbler during that week? Could salt still be dissolving while the heap stays the same size? How?",
+  "again": "A heap of salt lies under water that will take no more, and the heap stays the same size for a week. Could salt still be dissolving all that time? How could the heap stay the same size?",
+  "answer": "The dissolving has not stopped. Salt keeps leaving the grains, and dissolved salt keeps landing back on them. The more salt the water holds, the faster it lands back. When landing keeps pace with leaving, the heap stops shrinking, and the water is called saturated. Many reactions settle like this, with two opposite changes running at the same speed, as the two straws carry equal water while the levels hold.",
+  "text": "Many reactions you have met go one way and finish. Burning paper is like that. But a great many reactions never finish. They reach a point where nothing seems to change, and they stay there. You find out what is going on at that point, and how it can be moved. Factories, caves, your blood and the sea all depend on how it moves.",
   "art": "A spoon standing in a glass of water with a layer of sugar sitting on the bottom."
  },
  "outcomes": [

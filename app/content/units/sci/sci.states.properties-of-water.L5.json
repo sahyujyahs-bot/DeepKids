@@ -3,12 +3,14 @@
  "title": "Properties of water: why water boils so late, swells as it freezes and has a skin",
  "level": 5,
  "summary": {
-  "text": "Nearly every liquid shrinks as it freezes, and its solid sinks. Water swells, and ice floats. Why is the most common liquid on Earth the one that breaks the rule? In this lesson you freeze water beside coconut oil and measure what each one does. Then you go down to the water molecule, whose two electric sides explain the high boiling point, the swelling ice and the skin on a drop.",
+  "text": "Nearly every liquid shrinks as it freezes, and its solid sinks, but water swells and ice floats. Why is the most common liquid on Earth the one that breaks the rule? In this lesson you freeze water beside coconut oil and measure what each one does. Then you go down to the water molecule to look for one cause. It has to explain the swelling ice, the high boiling point and the skin on a drop.",
   "art": "Two small steel tumblers side by side after freezing: one with a hump of ice above a marked line, one with solid white coconut oil dipped below its line."
  },
  "intro": {
-  "hook": "Drop an ice cube into a glass of water. The cube floats. Now think of a steel spoon in a pot of melted steel, or a lump of solid ghee in melted ghee. They sink. So why does ice float?",
-  "text": "A solid is usually heavier than the same amount of its own liquid, so it sinks. Ice does the opposite, and we are so used to it that we never ask why. Today you will test what water does as it freezes, and compare it with coconut oil. Then you will look for the cause inside the smallest piece of water there is.",
+  "hook": "Drop an ice cube into a glass of water. The cube floats. Now think of a steel spoon in a pot of melted steel, or a lump of solid ghee in melted ghee. They sink. Ice is only water that has frozen. So why does ice float on water?",
+  "again": "A lump of solid ghee sinks in melted ghee. Ice is only frozen water. So why does ice float on water?",
+  "answer": "Water molecules cling to each other, because each has a slightly positive side and a slightly negative side. As water freezes, each molecule holds four neighbours in fixed places, in six-sided rings with a hole in the middle. This open pattern takes up more room than liquid water does. So ice is less dense than water, and floats. Nearly every other substance shrinks as it turns solid, so its solid sinks.",
+  "text": "We are so used to ice floating that we never ask why. Today you will test what water does as it freezes, and compare it with coconut oil. Then you will look for the cause inside the smallest piece of water there is.",
   "art": "A glass of water with a floating ice cube beside a small bowl of melted ghee with a solid lump of ghee resting at the bottom."
  },
  "outcomes": [

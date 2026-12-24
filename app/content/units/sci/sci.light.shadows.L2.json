@@ -7,7 +7,9 @@
   "art": "A girl of 7 in a dim room holding a cardboard elephant puppet on a stick in front of a phone torch, with a huge elephant shadow on the wall behind her and her little brother staring up at it."
  },
  "intro": {
-  "hook": "Switch on a torch and hold your hand in front of it. A dark hand appears on the wall. Where did that dark hand come from?",
+  "hook": "Switch on a torch in a dim room and hold your hand in front of it. A dark hand appears on the wall. Sometimes the dark hand is about as small as your own hand. Sometimes it is as big as a door. Your hand stays the same size all the time. So what is the dark hand, and how can it get so much bigger than your hand?",
+  "again": "Your hand stays the same size. So what is its shadow, and how can the shadow get so much bigger than your hand?",
+  "answer": "A shadow is the place on the wall that the light cannot reach, because the hand blocks it. Nothing dark comes out of the hand. Light spreads out from the torch like a cone. Near the torch, the hand blocks a big part of that light, so the shadow on the wall is big. Near the wall, the hand blocks only a small part, so the shadow is small.",
   "text": "Hold your hand still between the torch and the wall. Now take your hand away. The dark hand is gone. Put your hand back, and it comes back. The dark hand on the wall is called a shadow. In this lesson we find out what makes a shadow, and how to make one grow, shrink, split in two and tell a story.",
   "art": "A child's open hand in front of a lit phone torch, and a dark hand-shaped shadow on a plain wall behind it."
  },

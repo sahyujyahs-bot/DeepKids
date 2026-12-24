@@ -7,8 +7,10 @@
   "art": "A girl on a city balcony in Chennai looking east at the sea, where tall clouds are building far away. On the railing beside her, a notebook with three columns of ticks, and a phone showing a rain cloud symbol."
  },
  "intro": {
-  "hook": "Look out of the window now. Will it rain here in the next three hours? Say yes or no. Now say what you looked at to decide.",
-  "text": "You have just made a weather forecast. A forecast is a guess about the weather to come, made from what you can see and measure now. Fishers, farmers and grandmothers have done this for thousands of years by reading the clouds and the wind. Today, weather offices do it with satellites and computers. In this lesson you make a forecast every evening for a week, and check it the next day. You race your forecasts against the weather app, and against the simplest guess of all: 'tomorrow will be like today'. You also find out why some weather sayings work and others do not.",
+  "hook": "It is evening, and the sky is clear. The weather app on the phone says that heavy rain will come tomorrow afternoon. The next afternoon, the rain comes. But tomorrow had not happened yet when the app said so. How can anyone know today what the weather will do tomorrow? And why is the app less sure about next week than about tomorrow?",
+  "again": "How can anyone know today what the weather will do tomorrow? And why is it harder to say for next week?",
+  "answer": "A forecast starts from the weather now, here and in places far away. Weather moves, so tomorrow's rain is often somewhere else today, such as out over the sea. Weather offices measure the air all over the world, and computers work out how it will move and change. Nobody has all the facts, so a forecast gives a chance of rain. Small errors grow over time, so next week is less sure than tomorrow.",
+  "text": "A guess about the weather to come is called a forecast. Fishers, farmers and grandmothers have done this for thousands of years by reading the clouds and the wind. Today, weather offices do it with satellites and computers. In this lesson you make a forecast every evening for a week, and check it the next day. You race your forecasts against the weather app, and against the simplest guess of all: 'tomorrow will be like today'. You also find out why some weather sayings work and others do not.",
   "art": "A child at a window with their chin on their hands, looking at a sky with a few fluffy clouds, a question mark drawn on the misty glass."
  },
  "outcomes": [

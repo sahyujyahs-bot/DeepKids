@@ -7,7 +7,9 @@
   "art": "A rooftop at sunset: a paper kite on a tight string, a black kite bird circling above the paper kite, a paper plane gliding past, and a winged mahogany seed spinning down, with faint arrows showing air being pushed downwards under each."
  },
  "intro": {
-  "hook": "Hold a sheet of paper flat by two corners and drop it. Now crumple an identical sheet into a ball and drop it. Now fold a third sheet into a paper plane and throw it gently. Same paper. Why do they come down so differently?",
+  "hook": "Crumple a sheet of paper into a ball and drop it. It falls straight to the floor. Now fold the same kind of sheet into a paper plane and throw it gently. It glides right across the room. Both are the same paper, and both weigh the same. So why does one fall straight down, while the other stays up in the air for so long?",
+  "again": "A ball of crumpled paper falls straight down. A paper plane made from the same sheet glides across the room. They weigh the same. So why does one fall and the other stay up?",
+  "answer": "Air is a real material, and it pushes back on things that move through it. The paper plane's flat wings, tilted up a little at the front, turn the air downwards as the plane moves forward. The air pushes the wings up, and that push is called lift. So the plane glides, sinking slowly as it goes forward. The crumpled ball has no wings to turn the air down, so its weight pulls it straight to the floor.",
   "text": "Look up on any sunny afternoon in an Indian city. You will probably see big brown birds circling high above, hardly flapping at all. They are black kites, called cheel in Hindi. They can stay up for an hour. A crow beside them has to keep flapping. A paper kite on a string climbs only when the wind blows. A seed from a mahogany tree spins down like a tiny helicopter. A cheel weighs about as much as a 1-kilogram packet of sugar. So how can it stay up in air that you cannot even see?",
   "art": "A city sky with a cheel circling without flapping, a crow flapping hard, a patang on a string and a spinning winged seed, each with a question mark beside them."
  },

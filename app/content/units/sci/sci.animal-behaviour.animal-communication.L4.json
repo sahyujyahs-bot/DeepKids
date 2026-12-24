@@ -7,8 +7,10 @@
   "art": "A pale silk moth sitting on a mulberry leaf at night, and a second moth with wide feathery antennae flying towards her through the dark."
  },
  "intro": {
-  "hook": "A tigress sprays a tree and walks away. Three days later, another tiger sniffs the tree and learns that she lives here. How did a message pass between two animals who never met?",
-  "text": "The tigress left a smell on the bark, and the smell stayed after she had gone. A smell is one way to send a message. A peacock uses colour. A frog uses a call. A monkey uses her fingers. Each way works well in some places and badly in others. In this lesson you leave smell marks on paper and test how long they last. You also cover your eyes and find a steel plate by listening for echoes, as a bat finds a moth.",
+  "hook": "A tigress wants other tigers to know that this part of the forest is hers. She does not stand there calling. She sprays her smell on a tree and walks away. Why might a smell on a tree do this job better than a call? And when would a call be the better way to send a message?",
+  "again": "A tigress marks her forest with a smell on a tree and walks away. Why might a smell do this job better than a call? And when would a call be better?",
+  "answer": "A smell mark stays after the sender has gone, and a heavy, oily one can last for days. So the tigress can mark many trees and be far away from all of them. A call is gone as soon as it ends. But a call is fast and can be changed or stopped in a moment, which suits an alarm or calling over a long distance. No way of sending a message is the best everywhere.",
+  "text": "A smell is one way to send a message. A peacock uses colour. A frog uses a call. A monkey uses her fingers. In this lesson you leave smell marks on paper and test how long they last. You also cover your eyes and find a steel plate by listening for echoes, as a bat finds a moth.",
   "art": "A tigress walking away from a tree in a dry forest, with a wet mark on the bark, and a second tiger far behind on the same path."
  },
  "outcomes": [

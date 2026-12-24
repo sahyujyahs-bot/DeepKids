@@ -7,8 +7,10 @@
   "art": "A plastic lunch box full of rice floating in a bucket, pulled by a thread that runs over the rim to one hanging paper clip, beside the same box on a table pulled by a hanging cup of rice."
  },
  "intro": {
-  "hook": "A lunch box holds two katoris of raw rice. It floats in a bucket of water. Could one hanging paper clip pull it across the water? Say yes or no, and say why.",
-  "text": "Most people say no, because the box feels heavy in the hand. In the experiment Table or Tub you test it. You pull the same loaded box on a table and then on water. You pull the same loaded box on a table and then on water. Each time you count how many spoonfuls of rice, or how many paper clips, it takes to start the box moving. In this lesson you find out why water lets a heavy thing start so easily. You also find out why water and air push back hard on anything fast. Then you use both ideas to design a parachute.",
+  "hook": "A lunch box full of raw rice stands on a table. A thread pulls it sideways, and it takes a good strong pull to start the box sliding. Now the same box floats in a bucket of water. This time a pull as small as one hanging paper clip sets it moving. The box is just as heavy as before. So why is it so easy to start on water?",
+  "again": "A box full of rice needs a strong pull to start sliding on a table. Floating on water, the same box starts moving with a tiny pull. Why?",
+  "answer": "On the table, friction pulls back as hard as you pull, up to a limit. That limit grows with the weight of the box, so a loaded box needs a big pull. Water resistance comes only from pushing water out of the way, so a still box has none. Even the smallest pull is unbalanced, and the floating box starts to move. The box starts slowly, because a lot of mass is slow to change speed.",
+  "text": "In the experiment Table or Tub you test this yourself. You pull the same loaded box on a table and then on water. Each time you count how many spoonfuls of rice, or how many paper clips, it takes to start the box moving. In this lesson you find out why water lets a heavy thing start so easily. You also find out why water and air push back hard on anything fast. Then you use both ideas to design a parachute.",
   "art": "A child looking at a rice-filled lunch box floating in a bucket, holding up one paper clip on a thread, with a question mark above the bucket."
  },
  "outcomes": [

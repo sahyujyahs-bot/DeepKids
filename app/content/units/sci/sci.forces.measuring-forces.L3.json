@@ -8,8 +8,10 @@
   "art": "A child holding a spring forcemeter with an apple hanging from its hook, the pointer on 1 N. Behind her is a ladder of pictures from a feather up to a rocket."
  },
  "intro": {
-  "hook": "Close your eyes. Hold a 100 gram packet in one hand and a 1 kilogram packet of rice in the other. How many times harder does the big one pull your hand down? Now, how could you tell a friend in another city exactly how hard it pulls?",
-  "text": "Words like 'heavy' and 'light' mean different things to different people. Your 'heavy' may be another person's 'light'. A shopkeeper selling rice, an engineer building a bridge and a doctor testing your grip need more than that. They need a number that means the same thing to everyone. To get one, people choose a unit and count it. You will start by making up your own unit of pull. Then you will find out what goes wrong when other people make up theirs.",
+  "hook": "Push a full bag of rice across the floor. Your arms can feel how hard you had to push. Now a friend in another city wants to know exactly how hard that push was. How could you put a number on a push or a pull, so that your friend understands exactly what you felt?",
+  "again": "How could you put a number on a push or a pull, so that a friend in another city understands exactly how hard it was?",
+  "answer": "Choose one small pull that never changes, and count how many of them match the big pull. That small pull is the unit. A number means nothing without its unit: six big coins and twelve small coins can be the same pull. So people everywhere agreed to share one unit of force, the newton. One newton is about the pull of a small apple on your hand.",
+  "text": "Words like 'heavy' and 'light' mean different things to different people. Your 'heavy' may be another person's 'light'. A shopkeeper selling rice, an engineer building a bridge and a doctor testing your grip need more than that. They need a number that means the same thing to everyone. You will start by trying to make such a number yourself. Then you will find out what goes wrong when everyone makes one in their own way.",
   "art": "A child with eyes closed holding a small packet in one hand and a big rice packet in the other, a big question mark above."
  },
  "outcomes": [

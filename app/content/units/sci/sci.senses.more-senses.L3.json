@@ -7,8 +7,10 @@
   "art": "A child's hand resting on a steel plate on one side and a wooden chopping board on the other, with an ice cube on each. The cube on the steel sits in a big puddle, and the cube on the wood is still almost whole."
  },
  "intro": {
-  "hook": "Spin round slowly five times, then sit down. The room seems to keep turning, though you and the room are both still. What is still spinning?",
-  "text": "The answer is inside your ears. Deep in each ear are three tiny loops full of liquid. When you spin, the liquid starts to swirl. When you stop, it keeps swirling for a few seconds, so your brain thinks you are still turning. In this lesson you find this sense and four more that are not on the list of five: the sense of where your body parts are, the sense of warmth and cold, the sense of pain, and the senses inside you. You test them with ice, steel plates, a mint sweet and a bowl of water. Then you meet animals with senses people do not have.",
+  "hook": "Spin round slowly five times, then sit down. The room still seems to be turning. But you have stopped, and the room never moved. So why do you still feel that you are turning?",
+  "again": "After you spin and then stop, why does the room seem to keep turning?",
+  "answer": "Deep in each inner ear are three loops full of liquid, part of a balance sense that is not on the list of five. When you spin, the liquid starts to move with you. When you stop, the liquid keeps swirling for a few seconds, like water in a bowl that has stopped turning. The moving liquid bends tiny hairs, and they send signals to the brain. So the brain thinks you are still turning.",
+  "text": "In this lesson you find five senses that are not on the list of five. They are the senses of balance, of where your body parts are, of warmth and cold, and of pain, and the senses inside you. You test them with ice, steel plates, a mint sweet and a bowl of water. Then you meet animals with senses people do not have.",
   "art": "A girl sitting on a mat after spinning, holding her head, with the walls of the room drawn slightly tilted. A small cut-away picture shows three liquid-filled loops inside her ear."
  },
  "outcomes": [

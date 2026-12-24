@@ -3,11 +3,13 @@
  "title": "Music and sound: how one string holds many notes, and what resonance does",
  "level": 4,
  "summary": {
-  "text": "A veena and a flute can play the very same note, and you can still tell them apart with your eyes shut, so what is different? In this lesson you stretch one string and find where sa, pa and upper sa sit on it. You meet the simple fractions that musicians in India, China and Greece each found. You learn that every note holds other notes inside it, which is why instruments and vowels sound different. Then you look at resonance, at the chant of Om, and at what is still argued: who decides which notes sound sweet together.",
+  "text": "A veena and a flute can play the very same note, and you can still tell them apart with your eyes shut, so what is different? In this lesson you stretch one string and find where sa, pa and upper sa sit on it. You meet the simple fractions that musicians in India, China and Greece each found. You find out why instruments and vowels sound so different, even on the same note. Then you look at resonance, at the chant of Om, and at what is still argued: who decides which notes sound sweet together.",
   "art": "A rubber band stretched along a ruler over two pencils, a third pencil under its middle, and a child plucking one half with an ear bent close."
  },
  "intro": {
-  "hook": "Sing one steady note as 'aaa'. Without changing the note, turn it slowly into 'ooo' and then 'mmm'. You did not go higher or lower. So what changed?",
+  "hook": "Sing one steady note as 'aaa'. Without changing the note, turn it slowly into 'ooo' and then 'mmm'. You did not go higher or lower, and a friend listening would say it was the same note all the way. Yet 'aaa', 'ooo' and 'mmm' do not sound alike. So why can the same note sound so different?",
+  "again": "Sing one note as 'aaa', then 'ooo', then 'mmm'. The note stays the same. So why do the three sound so different?",
+  "answer": "A note is not one single vibration. The voice box makes a buzz with a ladder of higher notes, called overtones, at twice, 3 times, 4 times the lowest frequency, and so on. The ear joins them into one note and gives it the pitch of the lowest. The throat, mouth and nose strengthen some overtones and weaken others, and each vowel is a different pattern. A veena and a flute playing the same note differ in the same way, by their mix of overtones.",
   "text": "Your throat kept making the same note, and your mouth changed its shape. The sound changed a great deal. That means a note has something in it besides how high or low it is. Today you will find out what that something is. You will start with one string, and find the places on it where the notes of a scale are waiting.",
   "art": "Three small drawings of one child's face singing with the mouth wide open, then rounded, then closed, with the same musical note written over each."
  },

@@ -3,12 +3,14 @@
  "title": "Sun, Moon and stars: three sky rhythms that never fit together, and the festivals people built on them",
  "level": 4,
  "summary": {
-  "text": "Pongal comes on almost the same date every year, but Eid comes about 11 days earlier each year, and Diwali swings back and forth. Why? In this lesson you count the Moon's months along a year of squares and find that they do not fit. The day, the Moon's month and the year come from three separate movements, and people have joined them in different ways. You will learn to read a festival date as a message about the Sun, the Moon and the stars.",
+  "text": "Pongal comes on almost the same date every year, but Eid comes about 11 days earlier each year, and Diwali swings back and forth. Why? In this lesson you count the Moon's months along a year of squares, and see what you find. You sort festivals by the way their dates move, and learn how people in many lands have kept their calendars.",
   "art": "A night terrace with a thin crescent Moon low in the west after sunset and a row of festival lamps on the wall. On a table lies a long paper strip of squares, with small Moon marks in some of the squares."
  },
  "intro": {
-  "hook": "Ask the people at home: on what date was Diwali last year, and on what date is it this year? Now ask the same about Pongal or Makar Sankranti. One festival moved and the other stayed. Who decides?",
-  "text": "Nobody in an office decides. Festival dates are read from the sky. Some follow the Sun, some follow the Moon, and some wait for both, with a star as well. The trouble is that the Sun's year and the Moon's months do not fit into each other. Today you will find the misfit yourself, with squared paper and a pencil, and then see what people all over the world did about it.",
+  "hook": "Ask the people at home: on what date was Diwali last year, and on what date is it this year? Now ask the same about Pongal or Makar Sankranti. Pongal comes on almost the same date every year. Diwali comes on a different date each year, sometimes weeks away from the last one. Why does one festival stay on its date, while the other moves?",
+  "again": "Pongal comes on almost the same date every year, but Diwali moves by weeks. Why?",
+  "answer": "Pongal follows the Sun's year, so it comes on 14 or 15 January every year. Diwali follows the Moon's months, which come from a separate movement, the Moon going round the Earth. Twelve Moon months last about 354 days, about 11 days less than a year. So a Moon date comes earlier each year. Indian calendars add an extra month about every three years, so Diwali swings by weeks but stays in its season.",
+  "text": "Today you will count days and months on squared paper with a pencil, to find out for yourself. Then you will see how people all over the world have kept their calendars.",
   "art": "Two calendar pages side by side, one with Pongal circled on the same date in two years, one with Diwali circled on two different dates."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A cut-away side view of water from a hill stream on the left, through a lake and a wide river, to a deep dark sea on the right with small glowing animals near the bottom."
  },
  "intro": {
-  "hook": "The Ganga river dolphin's eyes have no lens. She can tell light from dark, and that is all. Yet she catches fast fish every day in water as brown as tea. How does she find them?",
-  "text": "She uses sound. She makes quick clicks and listens for the echoes that come back from fish, sandbanks and boats. Her river is full of fine mud, and light cannot pass far through muddy water. Eyes are of little use there, so her kind came to depend on ears. Light fades in clear water too, only more slowly. Even in the clearest sea, the water below about 200 metres is too dim for any plant to grow. Most of the sea is much deeper than that. In this lesson you measure how light fades in water. Then you find out what that means for everyone who lives in a lake, a river or the deep sea.",
+  "hook": "Plants and algae need sunlight to make food. In the sea, sunlight gets weaker as you go down. Below about 200 metres the water is too dim for any plant to grow. Yet fish live thousands of metres down, where it is always dark and nothing green grows. So what do they eat? And how does that food get to them?",
+  "again": "Nothing green grows in the dark of the deep sea. So what do the animals there eat, and how does that food get to them?",
+  "answer": "Light fades as it goes down through water, so plants and algae can make food only in the sunlit top layer. Almost all the food of the deep sea is made there and sinks as flakes called marine snow. Animals and bacteria eat most of it on the way down, so only 1 to 3 parts in 100 reach the floor. That is why deep-sea animals are few and can wait long between meals. At hot vents, bacteria make food from chemicals.",
+  "text": "Most of the sea is far deeper than its sunlit top. Lakes and rivers have dim and dark water too. In this lesson you measure how light fades in water. Then you find out what that means for everyone who lives in a lake, a river or the deep sea.",
   "art": "A grey-brown river dolphin with a long thin snout and tiny eyes swimming on her side in muddy brown water, with faint rings of sound spreading from her head towards a small fish."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Forces have size and direction: how to draw a force as an arrow, and how arrows add up",
  "level": 4,
  "summary": {
-  "text": "Two children pull a box with ropes, each exactly as hard as the other. Sometimes the box races forward, sometimes it creeps, and sometimes it does not move at all. How can the same two pulls give three results? In this lesson you find that a force has a size and a direction, and you learn to draw a force as an arrow. Then you find the rule for adding arrows, which is not the rule for adding numbers.",
+  "text": "Two children pull a box with ropes, each exactly as hard as the other. Sometimes the box races forward, sometimes it creeps, and sometimes it does not move at all. How can the same two pulls give three results? In this lesson you find out what you must know about a pull besides how hard it is. Then you learn to draw a force as an arrow, and find the rule for adding arrows, which is not the rule for adding numbers.",
   "art": "A box seen from above with two ropes, drawn three times: ropes side by side, ropes spread wide, and ropes pointing opposite ways, with the box's movement shown as long, short and none."
  },
  "intro": {
-  "hook": "Put a coin on the table. Give it one small flick with a finger. Before you flick, can you say where the coin will end up? What two things would you need to know?",
-  "text": "To say where the coin will go, you need to know how hard the flick is and which way it points. A hard flick to the left and a hard flick to the right are equally strong. They send the coin to opposite sides of the table. So a force is not fully described by saying how strong it is. Today you will learn to put both facts into one drawing, an arrow, and to work out what happens when several arrows act at once.",
+  "hook": "Two girls each tie a rope to a heavy box. Each girl pulls just as hard as the other, and they pull just as hard every time. The first time, the box moves off quickly. The second time, it only creeps along. The third time, it does not move at all. What could the girls be doing differently each time? Why would that change what the box does?",
+  "again": "Two girls pull a box with two ropes, always just as hard. Once the box moves quickly, once it creeps, and once it stays still. What changed, and why did it matter?",
+  "answer": "A force has a size and also a direction. Pulls that point the same way add up, so two equal pulls make a double pull. Pulls that point opposite ways take away from each other, so two equal pulls make a net force of zero. At an angle, part of each pull goes sideways, so the total is somewhere in between. Both pulls still act even when the box does not move.",
+  "text": "Put a coin on the table. Flick it gently to the left, and then just as gently to the right. Watch where the coin goes each time. Today you will learn to draw a push or a pull as an arrow, and to work out what happens when several arrows act at once.",
   "art": "A coin on a table with a finger about to flick it, and four faint arrows of different lengths and directions showing where the coin might go."
  },
  "outcomes": [

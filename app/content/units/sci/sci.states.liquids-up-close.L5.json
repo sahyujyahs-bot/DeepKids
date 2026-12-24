@@ -3,12 +3,14 @@
  "title": "Liquids up close: why drops are round, how a soap bubble holds together, and why heat makes honey runny",
  "level": 5,
  "summary": {
-  "text": "A drop of water hanging from a tap is round, and nothing is holding it in that shape. So what makes it round? In this lesson you count drops from a dropper to compare how strongly water, soapy water and oil pull on themselves. You find out why a free liquid makes a ball, why only soapy water makes bubbles that last, and why bubbles always meet in threes. Then you look at how easily liquids flow, and why heat makes a liquid runnier and a gas thicker.",
+  "text": "A drop of water hanging from a tap is round, and nothing is holding it in that shape. So what makes it round? In this lesson you count drops from a dropper to compare water, soapy water and oil. You find out why a free liquid makes a ball, why only soapy water makes bubbles that last, and why bubbles always meet in threes. Then you look at how easily liquids flow, and why heat makes a liquid runnier and a gas thicker.",
   "art": "A medicine dropper held over a spoon with one round drop about to fall, and beside it a soap bubble and a spoon of slow honey."
  },
  "intro": {
-  "hook": "Water takes the shape of any glass you pour it into. So people say a liquid has no shape of its own. Now look at a drop hanging from a wet fingertip. Which glass gave it that shape?",
-  "text": "Nothing did. A small amount of liquid, left alone, pulls itself into a ball. The pull comes from the liquid's own particles. Today you will measure that pull by counting drops. Then you will follow it into soap bubbles, lotus leaves and rain. You will also look at a second property of liquids, how easily they flow, and find a surprise about heat.",
+  "hook": "Water poured into a glass takes the shape of the glass. So people say a liquid has no shape of its own. Now sprinkle a little water on a lotus or colocasia leaf, or on any waxy leaf. The tiniest drops sit there as round balls, and no cup is shaping them. A spoonful of the same water lies in a flat pool. Why does a tiny drop make itself round, when a spoonful lies flat?",
+  "again": "On a waxy leaf a tiny drop of water sits as a round ball, and a spoonful of the same water lies flat. Why does the tiny drop make itself round, when the spoonful does not?",
+  "answer": "The particles of a liquid attract each other. A particle at the surface has fewer neighbours, so it is held less well. So the liquid shifts until its surface is as small as it can be, and a ball has the smallest surface. Gravity pulls the water down and spreads it. In a tiny drop the pull of the surface wins, and in a spoonful the weight wins.",
+  "text": "Today you will compare water, soapy water and oil by counting their drops. Then you will look closely at soap bubbles, lotus leaves and rain. You will also look at a second property of liquids, how easily they flow, and find a surprise about heat.",
   "art": "A child's wet fingertip with one hanging drop, and behind it a row of glasses of different shapes each full of water."
  },
  "outcomes": [

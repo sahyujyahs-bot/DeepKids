@@ -3,12 +3,14 @@
  "title": "Parasites and hosts: an arms race, and parasites who change what a host does",
  "level": 5,
  "summary": {
-  "text": "A praying mantis lives on bushes and keeps away from water. Yet a mantis with a hairworm inside walks to a pond and steps in. Why would any animal do that? In this lesson you will run a pond of seed snails for eight generations and find out why the best-protected snail does not stay the best. You will learn how parasites and hosts keep answering each other's moves, and how some parasites change what a host does.",
+  "text": "A praying mantis lives on bushes and keeps away from water. Yet a mantis with a hairworm inside walks to a pond and steps in. Why would any animal do that? In this lesson you will run a pond of seed snails for eight generations and find out why the best-protected snail does not stay the best. You will also learn how some parasites change what a host does.",
   "art": "A green praying mantis standing at the edge of a village pond at sunset, looking at the shining water, with a hibiscus bush behind."
  },
  "intro": {
-  "hook": "A rat who smells a cat runs away. A rat who carries a certain parasite in the brain walks towards the smell. Who gains from that walk?",
-  "text": "A parasite is a living being who lives on or inside another living being, the host, and takes food from them. The host fights back. Then the parasite changes, and the host has to change again. This goes on for millions of years, and scientists call it an arms race. Some parasites have gone further. They change what the host does, so that the host carries them to their next home. We will test the arms race with seeds and a die. Then we will look at the evidence for parasites who steer their hosts.",
+  "hook": "Every animal has ways to keep parasites out. Skin shuts them out, a crow preens them off her feathers, and your body heats up with a fever. Animals have been doing this for millions of years. Yet lice, worms and the malaria parasite are still here. With so many defences, why have animals never got rid of their parasites for good?",
+  "again": "Animals have had defences against parasites for millions of years, and the parasites are still here. Why has neither side ever won for good?",
+  "answer": "Parasites differ a little from each other, and any parasite who gets past a defence leaves many young. After some generations most parasites can get through, so a host born with a new defence does well. Then the same thing begins again, and nobody plans the moves. Many parasites have new generations much faster than their hosts. Parasites often come to fit whichever kind of host is commonest, so no kind of host stays the best protected.",
+  "text": "A parasite is a living being who lives on or inside another living being, the host, and takes food from them. In this lesson you find out what has happened between hosts and parasites over millions of years. We will test it with seeds and a die. Then we will look at the evidence for parasites who steer their hosts.",
   "art": "A brown rat on a kitchen floor at night walking calmly towards a sleeping cat, with a thought bubble showing a question mark."
  },
  "outcomes": [

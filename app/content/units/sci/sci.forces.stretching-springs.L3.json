@@ -7,7 +7,9 @@
   "art": "A child hanging a paper cup of coins from a rubber band beside a ruler; behind, faint pictures of a pen spring, an ankle tendon, a spider web and bent layers of rock under mountains."
  },
  "intro": {
-  "hook": "Hold a rubber band between two fingers and stretch it a little. Feel it pull on your fingers. Stretch it more. Does the pull get bigger? Nothing else is touching the band. So where does that pull come from?",
+  "hook": "Inside a clicky pen there is a small steel spring. When its ends are pulled apart a little and let go, the spring jumps back to its old shape. When a spring like this is pulled very far, it stays long and loose. What pulls a stretched spring back to its old shape? And why does that stop working when the spring is pulled too far?",
+  "again": "What pulls a stretched spring back to its old shape? And why does a spring that is pulled too far stay long?",
+  "answer": "A steel spring is made of atoms in neat rows, and each atom rests where the pushes and pulls from its neighbours balance. A small stretch moves every atom a tiny bit from that place, and those pulls bring the atoms back. So the spring is elastic and springs back. Pull past the elastic limit, and whole rows of atoms slip and settle beside new neighbours. Nothing pulls them back to the old place, so the spring stays long.",
   "text": "Give your child a rubber band and let them stretch it slowly, then let it go back. Ask two questions. What do you notice? What do you wonder? Good noticing sounds like 'the more I stretch it, the harder it pulls' or 'it gets thinner'. Write their wonders down and don't answer them yet. The coin test comes next, and it lets them find the answers for themselves.",
   "art": "A child's two fingers stretching a rubber band, with small arrows showing the band pulling back on each finger, and a question mark in the middle of the band."
  },

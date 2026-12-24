@@ -7,8 +7,10 @@
   "art": "A child in a swivel chair with her eyes shut in the middle of a room, and around the walls faint pictures of a Jaipur stone sundial, a telescope, a brass quadrant and a planet making a loop among the stars."
  },
  "intro": {
-  "hook": "Close your eyes in a smooth, steadily turning chair. Can you tell that you are turning? Open your eyes, and the room seems to spin round you. So who is really turning, you or the room? And what does that have to do with the Sun and the Earth?",
-  "text": "For thousands of years, people looked up and saw the Sun and the stars move round them. A few said the Earth must be the one that turns. Nobody could feel it. In this lesson you sit in a spinning chair and try to feel a steady turn. You make a lamp and a ball show the phases of Venus. You build a quadrant and find how exactly you can measure an angle. You draw an ellipse with string and pins. And you learn how a gap of 8 arcminutes, a very small angle, in a table of numbers changed astronomy.",
+  "hook": "Every day you see the Sun rise in the east, cross the sky and set in the west. The ground under you feels perfectly still. Yet in 499 CE the Indian astronomer Aryabhata wrote that the sky is not wheeling round us each day. He said the ground itself is turning. If the ground is turning, why can nobody feel it? And how could anyone find out which one really moves?",
+  "again": "If the Earth is turning, why can nobody feel it? And how could anyone find out which one moves, the Earth or the Sun?",
+  "answer": "We feel only changes in movement, such as a start or a stop, never a steady turn. The Earth turns steadily, so the ground feels still and the Sun seems to circle us. Looking alone cannot tell which one moves. Galileo saw Venus nearly full, so Venus goes round the Sun, but that did not prove the Earth moves. Later a pendulum's swing slowly turned, and a star showed a tiny yearly shift, as a moving Earth would cause.",
+  "text": " In this lesson you sit in a spinning chair and try to feel a steady turn. You make a lamp and a ball show the phases of Venus. You build a quadrant and find how exactly you can measure an angle. You draw an ellipse with string and pins. And you learn how a gap of 8 arcminutes, a very small angle, in a table of numbers changed astronomy.",
   "art": "A girl on a swivel chair with a scarf over her eyes, a parent holding the back of the chair, and sheets of paper stuck on the walls all around the room."
  },
  "outcomes": [

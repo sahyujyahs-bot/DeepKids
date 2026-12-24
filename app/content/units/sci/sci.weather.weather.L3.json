@@ -3,12 +3,14 @@
  "title": "Measuring the weather: thermometers, rain gauges and wind vanes",
  "level": 3,
  "summary": {
-  "text": "A thermometer in the sun can say 45 degrees on a day that is not that hot. Why? In this lesson you will test a thermometer in the sun and in the shade, find out whether a wider rain gauge catches deeper rain, and make a wind vane.",
+  "text": "Two working thermometers in one city can say 45 degrees and 36 degrees at the same moment. Why? In this lesson you will test a thermometer in the sun and in the shade, find out whether a wider rain gauge catches deeper rain, and make a wind vane.",
   "art": "A city balcony with a thermometer hanging under a small white paper roof, a plastic jar with a ruler on the ledge, and a card-and-straw wind vane on a bottle, with a child writing in a notebook."
  },
  "intro": {
-  "hook": "Nila hangs a thermometer on her sunny balcony in Chennai. It says 45 degrees. The radio says it is 36 degrees in Chennai today. Both thermometers work. So which one tells the truth about the air?",
-  "text": "Weather is what the air is doing right now: how warm it is, whether rain is falling, and which way the wind blows. To compare one day with another, or one town with another, people measure it. In this lesson you measure temperature with a thermometer, rain with a rain gauge and wind with a wind vane. You find out why a thermometer must be kept in the shade. Then you keep your own weather diary, like the weather scientists of India.",
+  "hook": "Nila hangs a thermometer on her sunny balcony in Chennai. It says 45 degrees. The radio says it is 36 degrees in Chennai today. Both thermometers work. So why do they show different numbers, and which one tells how warm the air is?",
+  "again": "A working thermometer on a sunny balcony says 45 degrees, and the radio says 36. Why are the numbers different, and which one tells how warm the air is?",
+  "answer": "A thermometer can only show how warm the thermometer itself is. In the shade it gives heat to the air or takes heat from it, until both are equally warm. On the sunny balcony the sunlight warms the thermometer as well, so its reading climbs above the air's temperature. The air around it is about as warm as air in the shade. Weather stations keep thermometers in a white shaded box that air flows through, so their number is the air's.",
+  "text": "Weather is what the air is doing right now: how warm it is, whether rain is falling, and which way the wind blows. To compare one day with another, or one town with another, people measure it. In this lesson you measure temperature with a thermometer, rain with a rain gauge and wind with a wind vane.  Then you keep your own weather diary, like the weather scientists of India.",
   "art": "Two thermometers side by side on a balcony grill, one in bright sun showing 45 and one in shade showing 36, with a small radio on the table inside."
  },
  "outcomes": [

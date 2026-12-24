@@ -7,7 +7,9 @@
   "art": "A strip of paper on a kitchen counter with three lines of ten rice grains each: a short line of dry grains, a slightly longer line of white soaked grains, and a long line of fat, soft boiled grains."
  },
  "intro": {
-  "hook": "Put one dry grain of rice next to one grain of cooked rice from lunch. Which one is bigger? Where did the extra size come from?",
+  "hook": "Put one dry grain of rice next to one grain of cooked rice from lunch. Which one is bigger? Nobody added any rice to it. So where did the extra size come from? And when cooked rice goes cold, will it turn back into small, hard rice? Why do you think so?",
+  "again": "A cooked grain of rice is bigger than a dry one. Where did the extra size come from? And when cooked rice goes cold, will it turn back into small, hard rice? Why?",
+  "answer": "The grain took in water. Heat loosens the tightly packed starch inside the grain, so water can go deep inside, and the grain swells long and soft. Cooling does not undo this, because cooking has made something new. Cooked rice will not turn back into raw rice. Melted butter is different, and sets again when it is cold, because melting can go back.",
   "text": "Every day, cooking changes the food in your kitchen. Hard rice turns soft. Butter turns runny in a warm pan. Milk turns into thick curd overnight. In this lesson you test what heat and water do to rice grains. You melt butter and watch a grown-up turn butter into ghee. You find out that tiny living beings called bacteria turn milk into curd. And you sort kitchen changes into ones that can go back and ones that cannot.",
   "art": "A girl of seven looking through a magnifying glass at one dry rice grain and one cooked rice grain on a steel plate."
  },

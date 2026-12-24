@@ -3,12 +3,14 @@
  "title": "Galaxies: cities of stars, and our home in the Milky Way",
  "level": 3,
  "summary": {
-  "text": "Why does the Milky Way look like a pale band across the night sky? In this lesson you will see when two far lights blur into one glow, count rice grains to find the middle of a galaxy, and work out how big the Milky Way is if the solar system were a coin.",
+  "text": "Why does the Milky Way look like a pale band across the night sky? In this lesson you will make a card of tiny lights and walk away from it. You will count rice grains to find the middle of a galaxy. You will also work out how big the Milky Way is if the solar system were a coin.",
   "art": "A child on a village rooftop at night looking up at a pale band of stars across the sky. In a circle beside it, the same band seen through binoculars, broken into countless tiny stars."
  },
  "intro": {
-  "hook": "Look at a photo of the night sky taken far from any city. A pale strip runs across it, like a long thin cloud. It does not move like a cloud, and it is there every clear night. What is it made of?",
-  "text": "In this lesson you make a card of pinhole lights and find out how far away two lights must be before your eyes see them as one. This is why the Milky Way looks like a milky glow and not like separate stars. You find out why it is a band and not spread all over the sky, where the Sun sits in it, and what is at its centre. You also meet Henrietta Leavitt, whose careful work showed that other galaxies are far outside our own.",
+  "hook": "Look at a photo of the night sky taken far from any city. A pale strip runs across it, like a long thin cloud. It is there every clear night. Point a telescope at the strip, and it turns into stars, more than anyone could count. Why do all those stars look like one pale cloud to your eyes? And why do they lie in a strip across the sky, and not all over it?",
+  "again": "The pale strip across the night sky is made of stars. Why do they look like one pale cloud to your eyes? And why are they in a strip, and not all over the sky?",
+  "answer": "The strip is the Milky Way, our own galaxy, and it is made of countless stars. They are so far away that the gaps between them look too small for our eyes, and each is too faint alone. So their light adds up to one soft glow. The galaxy is a flat disc and we live inside it. Looking along the disc we see stars behind stars, and looking out of it we see far fewer.",
+  "text": "In this lesson you make a card of pinhole lights and test what your eyes see as you walk away from it. You find out where the Sun sits in our galaxy and what is at the galaxy's centre. You also meet Henrietta Leavitt, whose careful work showed that other galaxies are far outside our own.",
   "art": "A dark room with a small card on a pile of books, lit from behind by a torch, showing a few tiny points of light. A child stands far back across the room, looking at it."
  },
  "outcomes": [

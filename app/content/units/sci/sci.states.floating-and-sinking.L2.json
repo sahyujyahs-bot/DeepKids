@@ -7,8 +7,10 @@
   "art": "A steel bucket of water on a kitchen floor, with a wooden rolling pin and a lemon floating on top, and a one-rupee coin, a steel spoon and a potato lying on the bottom."
  },
  "intro": {
-  "hook": "Hold a wooden rolling pin in one hand and a one-rupee coin in the other. Which one is heavier? Now guess: which one will sink in a bucket of water?",
-  "text": "Most people guess that the heavy rolling pin will sink and the light coin will float. You are going to drop them in and see. Then you will test many more things from the kitchen. If weight does not decide what sinks, what does? This lesson answers that question, and your own test will show you.",
+  "hook": "Hold a wooden rolling pin in one hand and a one-rupee coin in the other. The rolling pin is much heavier. Now put both into a bucket of water. The heavy rolling pin floats. The light coin goes straight to the bottom. So what decides if a thing floats or sinks? Why do you think so?",
+  "again": "A heavy wooden rolling pin floats, and a light coin sinks. So what decides if a thing floats or sinks?",
+  "answer": "How heavy a thing feels does not decide if it floats. For a solid lump, what it is made of decides. Wood weighs less than the water that would fill the same space, so wood floats, in a big piece or a tiny one. Steel and potato weigh more than that water, so they sink. Water pushes up on everything, and air inside a thing helps it float.",
+  "text": "Most people guess that the heavy rolling pin will sink and the light coin will float. You are going to drop them in and see. Then you will test many more things from the kitchen. Your own test will show you what decides.",
   "art": "A child holding a wooden rolling pin in one hand and a small coin in the other, looking at a bucket of water, with a thinking bubble showing the rolling pin at the bottom."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A paper grid of 36 squares with small numbers written in some squares, two dice beside it, and behind it a hillside that is part bare, part grass, part young trees and part tall old forest."
  },
  "intro": {
-  "hook": "Somewhere near your home, a plant is growing where nobody planted them. It may be a peepal seedling on a wall, grass in a crack, or moss under a dripping pipe. How did they get there? And what would that spot look like in 50 years if nobody touched it?",
-  "text": "In the first activity, Nobody Planted Me, you hunt for these plants and work out how each one arrived. They are the first step of a change that goes on in every bare place on Earth. In this lesson you follow that change from a crack in a wall to a whole forest, and then to the question of how a damaged place heals.",
+  "hook": "Think of a big forest. Every few years a storm knocks some of the tall old trees flat. A tall tree falls in a minute, and takes many, many years to grow. Storms have hit that forest for hundreds of years. So why is the forest still full of tall old trees? Why has it not all been knocked flat by now?",
+  "again": "Storms have knocked trees down in a forest for hundreds of years. Why is the forest still full of tall old trees?",
+  "answer": "A cleared patch does not stay bare. Where the soil is left, seeds and roots are still in it, so plants come back and trees follow. So a forest is a patchwork of patches at different ages. Storms keep clearing some patches, and in the same years older patches grow up a step. When what is cleared equals what grows back, the share of old forest stays about the same, though every patch keeps changing.",
+  "text": "In the first activity, Nobody Planted Me, you hunt for plants growing where nobody planted them, on walls and in cracks. They are the first step of a change that goes on in every bare place on Earth. In this lesson you follow that change from a crack in a wall to a whole forest, and then to the question of how a damaged place heals.",
   "art": "A small peepal seedling growing from a crack in an old painted compound wall, with a child looking closely at the roots."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A child's hand holding two paper chits side by side: one reads 52 with an empty space after it, the other reads 520, with a steel plate holding no idlis on the table behind."
  },
  "intro": {
-  "hook": "Try this. Write 52 on a chit. Leave a space after it, as wide as one digit. Show it to someone at home and ask them to read it. Did they say fifty-two? You meant five hundred and twenty. What went missing?",
-  "text": "The space you left meant 'no ones here'. But a blank space is invisible, so the reader saw only 52. For thousands of years, people wrote numbers with gaps like this and made mistakes like this. Indian mathematicians solved it with a small sign for 'none'. They called it shunya, which means empty in Sanskrit. We call it zero, and today it is written in every country in the world.",
+  "hook": "Zero stands for none. If you have 5 laddoos and get zero more, you still have 5. Now write the number 520, and then rub out the 0. What is left is 52, a much smaller number. If zero is none, how can taking it away change the number so much? What is the 0 doing there?",
+  "again": "Zero means none, yet 520 without its 0 is only 52. How can taking away 'none' change a number so much, and what is the 0 doing there?",
+  "answer": "In our numbers, the place of a digit tells its value: ones, then tens, then hundreds. The 0 in 520 says there are no ones, and it holds that place. So the 5 stays in the hundreds place and the 2 in the tens place. Leave the 0 out, and the digits slide over, so we read 52. A blank space cannot do this job, because nobody can see a blank at the end of a number.",
+  "text": "Long ago, Indian mathematicians wrote a small sign for 'none'. They called it shunya, which means empty in Sanskrit. We call it zero, and today it is written in every country in the world.",
   "art": "A reader in a Chennai flat squinting at a chit that says 52 with a wide gap after it, while a girl holds a pencil ready to write a 0 in the gap."
  },
  "outcomes": [

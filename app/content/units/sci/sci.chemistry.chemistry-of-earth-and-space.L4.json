@@ -8,7 +8,9 @@
  },
  "intro": {
   "hook": "River water is fresh. Every river runs into the sea, all day and all night. So why is the sea salty?",
-  "text": "People asked this question for a very long time. The answer starts in the air, passes through a raindrop and ends in the sea. You dry fresh-tasting water on a plate for five days, and then taste the plate. You also find out what smoke does to rain, and what that rain does to marble.",
+  "again": "Rivers are fresh, and they pour into the sea all day and all night. So why is the sea salty?",
+  "answer": "River water tastes fresh, but it is not pure. Rain dissolves a little of the rock and soil it runs over, and rivers carry that to the sea. The Sun evaporates only the water, and the salts stay behind. This has gone on for billions of years, and a lake with no river flowing out turns salty in the same way. Some of the sea's salt also came from volcanoes and hot springs on the sea floor.",
+  "text": "People asked this question for a very long time. You dry fresh-tasting water on a plate for five days, and then taste the plate. You also find out what smoke does to rain, and what that rain does to marble.",
   "art": "A girl standing where a river meets the sea, holding a steel tumbler of river water in one hand and tasting a wet finger of sea water from the other."
  },
  "outcomes": [

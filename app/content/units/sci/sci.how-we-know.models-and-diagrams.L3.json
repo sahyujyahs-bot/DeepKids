@@ -7,8 +7,10 @@
   "art": "A child holding a small globe in one hand and looking out of a window at real hills, with a paper map lying on the table."
  },
  "intro": {
-  "hook": "Draw the way from your bed to your front door, so that a visitor could follow it. Now look at your drawing. Did you draw the fan, the smell of the kitchen, the colour of the floor? Why not?",
-  "text": "You left those things out without being told to. You kept only what a visitor needs: the doors, the turns, the order of the rooms. That drawing is a model of your home. Scientists do the same thing when they study the Earth, a heart or an atom. They keep a few important features and leave the rest out. Today you will learn how to make a model, how to read one, and how to ask what it is hiding.",
+  "hook": "Draw the way from your bed to your front door, so that a visitor could follow it. Now look at your drawing. It has no fan, no smell of the kitchen and no colour of the floor. It leaves out almost everything in your home. So how can it still show a visitor the way? Would a drawing that showed everything be better for the visitor?",
+  "again": "A drawing of the way through your home leaves out almost everything in it. How can it still show a visitor the way? Would a drawing that showed everything be better?",
+  "answer": "A model is made for one job, and it keeps only what that job needs. Leaving the rest out is what makes it clear. A model that kept everything would be as big and as confusing as the real thing. So a different job needs a different model, and no model is the real thing.",
+  "text": "A drawing like yours is called a model of your home. Scientists make models too, when they study the Earth, a heart or an atom. Today you will learn how to make a model, how to read one, and how to ask what it is hiding.",
   "art": "A child's hand-drawn floor plan with a dotted line running from a bed to a front door."
  },
  "outcomes": [

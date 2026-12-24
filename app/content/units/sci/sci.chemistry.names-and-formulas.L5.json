@@ -7,8 +7,10 @@
   "art": "Two medicine strips side by side, one printed 'paracetamol' and one 'acetaminophen', with a child looking from one to the other."
  },
  "intro": {
-  "hook": "Think of a friend who has a pet name at home and a full name at school. If you wrote only the pet name on a letter, would the postal worker find your friend?",
-  "text": "A pet name works among people who already know the person. A full name with an address works for a stranger. Substances are the same. Kitchen names such as 'washing soda' work at home. A chemist in Chennai, Nairobi or Tokyo needs a name that tells her what the substance is made of, even if she has never seen it. The lesson on chemical formulas showed how H₂O and NaCl list atoms. This lesson starts where that one stops.",
+  "hook": "Dyers use a blue crystal that has many names. In old English books it is blue vitriol. In Tamil it is mayil thutham, the peacock-coloured one. A chemist in Nairobi knows neither name, and she has never seen the crystal. How could a name be built so that she knows what the crystal is made of, from the name alone?",
+  "again": "A chemist far away has never seen a substance. How could its name be built so that she knows what it is made of, from the name alone?",
+  "answer": "An old name such as mayil thutham tells the colour, and not what is inside. A systematic name is built by rule from the parts of the substance, so the name tells you the parts. The metal comes first, and endings such as -ide and -ate say what it is joined to. From the charges of the ions a reader can work out the formula, because the charges add up to zero. Such a name works only when writer and reader share the rule.",
+  "text": "Think of a friend who has a pet name at home and a full name at school. The pet name works among people who already know her. Kitchen names such as 'washing soda' work at home in the same way. The lesson on chemical formulas showed how H₂O and NaCl list atoms. This lesson starts where that one stops.",
   "art": "A letter addressed only to 'Chinnu' beside a letter with a full name and address, and a puzzled postal worker holding the first."
  },
  "outcomes": [

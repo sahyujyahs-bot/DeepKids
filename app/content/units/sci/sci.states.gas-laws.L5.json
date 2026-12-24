@@ -7,8 +7,10 @@
   "art": "A child pressing a clay-sealed syringe down onto a kitchen scale, with a ruler and a notebook of readings beside it."
  },
  "intro": {
-  "hook": "Take an empty needle-free syringe. Block its tip with a fingertip and push the plunger in halfway. Now let go of the plunger. What does it do, and what is pushing it?",
-  "text": "The plunger springs back out. Nothing is inside the syringe except air, so the air pushed it. Air is a gas, and a gas is made of tiny particles that fly about and hit whatever holds them. Today you will measure the push of trapped air and find out what makes it bigger or smaller. You will see what heat does to a gas. Then you will meet the air you breathe as a mixture, in which every gas pushes with its own share.",
+  "hook": "Take an empty syringe with no needle. Block its tip with a fingertip and push the plunger in. The further you push, the harder the plunger pushes back at you. Let go, and it springs out again. There is nothing in the syringe but air. So why does the air push back, and why does it push harder the more you squeeze it?",
+  "again": "Squeeze the air in a blocked syringe and it pushes back, harder the more you squeeze. Why?",
+  "answer": "Air is made of tiny particles, far too small to see, that fly about all the time. Each particle that hits a wall gives a tiny push, and countless hits add up to one steady push. Squeezed into less room, the same particles reach the walls more often, so they push harder. In half the room they push twice as hard. When you let go, the air inside pushes harder than the air outside, so the plunger moves out.",
+  "text": "Air is a gas. Today you will measure the push of trapped air and find out what makes it bigger or smaller. You will see what heat does to a gas. Then you will meet the air you breathe as a mixture, in which every gas pushes with its own share.",
   "art": "A hand sealing the tip of a clear syringe with a fingertip while the other hand holds the plunger half pushed in."
  },
  "outcomes": [

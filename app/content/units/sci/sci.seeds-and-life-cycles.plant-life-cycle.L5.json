@@ -7,8 +7,10 @@
   "art": "A small mustard plant with yellow flowers in a pot beside a tall coconut palm, with a short arrow under the mustard marked 4 months and a very long arrow under the palm marked 80 years."
  },
  "intro": {
-  "hook": "Rice, wheat, ragi, moong and mustard plants all die a few months after they are sown. Mango, coconut and tamarind trees live longer than people do. Why do some plants live for one season, when other plants can live for hundreds of years?",
-  "text": "A short life is not a mistake, and a short-lived plant is not a weak plant. A mustard plant that dies in April has already left thousands of seeds. In this lesson you first learn the names of the seven stages that every flowering plant goes through. You see how ferns, mosses and pines make new plants without any flowers. You sort the plants in your kitchen by how long they live. Then you roll a die for twelve years of weather, in two different places. You count the seeds that a short-lived plant and a long-lived plant leave in each place.",
+  "hook": "Rice, wheat, ragi, moong and mustard plants all die a few months after they are sown. Mango, coconut and tamarind trees live longer than people do. Why do some plants live for one season, when other plants can live for hundreds of years? Would a long life not be better for every plant?",
+  "again": "Why do some plants live for only one season, when others can live for hundreds of years? Would a long life not be better for every plant?",
+  "answer": "A plant has only so much food to spend. An annual spends nearly all of that food on seeds in one season, and then dies. A perennial keeps some for wood and roots, so they make seeds later, and then year after year. Where the ground is often cleared by flood, fire or plough, annuals usually leave more seeds. Where plants are left alone for many years, perennials usually leave more.",
+  "text": " In this lesson you first learn the names of the seven stages that every flowering plant goes through. You see how ferns, mosses and pines make new plants without any flowers. You sort the plants in your kitchen by how long they live. Then you roll a die for twelve years of weather, in two different places. You count the seeds that a short-lived plant and a long-lived plant leave in each place.",
   "art": "A kitchen shelf with jars of rice, moong and mustard on one side and a coconut, a mango and a piece of tamarind on the other, with a question mark between them."
  },
  "outcomes": [

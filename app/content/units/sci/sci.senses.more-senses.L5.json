@@ -7,8 +7,10 @@
   "art": "A shark with dotted pores on her snout, a robin above a compass needle, a snake with a heat pit and a child with her eyes shut, each linked by a thin line to one glowing picture in the middle."
  },
  "intro": {
-  "hook": "Look at two shapes. One is spiky like a star, and one is round like a cloud. One is called 'kiki' and the other is called 'bouba'. Which is which?",
-  "text": "Nearly everyone gives the same answer. Yet both words are made up and mean nothing. So hearing and seeing are not as separate as they feel. Today you test this on the people around you. You also go beyond what any person can sense. You meet fish who sense electricity, birds who sense the Earth's magnetism and snakes who sense the heat of a rat. Then you ask how a brain turns many signals into one world, and what science cannot yet say about that.",
+  "hook": "A flatfish lies buried under the sand of the sea floor. The water is dark. She makes no sound, and the sand hides her. A small shark swims over and goes straight to the spot. A person diving over the same sand would notice nothing at all. How could the shark know the fish was there? And why would you miss her?",
+  "again": "A shark finds a fish buried under sand in dark water. How does the shark know the fish is there, and why would a person notice nothing?",
+  "answer": "The buried fish's gills and muscles are working, so a faint electric field leaks up through the sand. A shark's snout has jelly-filled pores with sensors that respond to electric fields. In a test, sharks missed a fish under a sheet that blocks such fields, and attacked buried wires that gave one off. Without the right sensor, a change in the world goes unnoticed. People lack this sensor.",
+  "text": "Today you go beyond what any person can sense. You meet fish, birds and snakes who sense things that people cannot. You also test, on the people around you, whether a made-up word can seem to fit a shape. Then you ask how a brain turns many signals into one world, and what science cannot yet say about that.",
   "art": "Two cards on a table, one with a spiky star and one with a round cloud, and a child's finger pointing at one while a grown-up writes down the answer."
  },
  "outcomes": [

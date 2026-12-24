@@ -7,7 +7,9 @@
   "art": "A cold steel plate held above a tea-light flame, with clear drops of water and a patch of black soot on its underside, and a steel-wool balance made from a skewer in the background."
  },
  "intro": {
-  "hook": "A grown-up lights a tea-light candle. A cold steel plate is held a hand's width above the flame for ten seconds. When the plate is lifted, its underside is wet with tiny drops and has a black smudge. The candle was burning, so how can it make water?",
+  "hook": "A tea-light candle sits in a small metal cup. A grown-up lights it, and it burns all evening. In the end the flame goes out and the cup is almost empty. No wax has spilled. So where did all the wax go? And how do you think it got there?",
+  "again": "A tea-light burns until its cup is almost empty, and no wax has spilled. Where did all the wax go, and how did it get there?",
+  "answer": "The wax is not destroyed. Heat turns the wax into a gas, and the gas joins with oxygen from the air. That makes carbon dioxide and water vapour, which nobody can see, and they spread through the air of the room. A cold bowl held over the flame catches some of the water as drops. The atoms have only changed partners, so nothing is lost.",
   "text": "Fire seems to use things up. A log turns into a pinch of ash, and a candle gets shorter and shorter. In this lesson you catch what a flame really makes. You test what changes how fast something burns, and you weigh things before and after burning. Then you see how the same idea explains your own breath, why the Sun is not a fire, and how flames burn in space.",
   "art": "A steel plate held over a candle flame, with drops of water on its underside and a thin black smudge of soot, and a child watching closely beside a grown-up."
  },

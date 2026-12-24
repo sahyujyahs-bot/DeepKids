@@ -7,8 +7,10 @@
   "art": "A child at a table with a steel tumbler on a tray, a teaspoon, a phone stopwatch and a notebook that says 'I predict 40 seconds'."
  },
  "intro": {
-  "hook": "Put a ruler, a teaspoon, a big steel pot and a phone on the table. Your job is to find out how much water a small bottle cap holds. Which of these would you pick up, and which would you leave?",
-  "text": "A test done with your hands is called practical work. Before any practical work, a scientist makes three choices. She chooses the tools that fit the job. She thinks about what could hurt someone, and how to stop that. And she says what she expects to happen, so that the result can surprise her. Today you make all three choices yourself, and then you check how good your expectation was.",
+  "hook": "You want to find out how long a spoon of sugar takes to vanish in warm water. You could boil the kettle, grab any spoon, watch the wall clock and begin. A scientist would not begin yet. First she would choose her tools with care, think about what could hurt someone, and write down what she expects to happen. Why does she do each of these before she starts?",
+  "again": "Before a test, a scientist chooses her tools with care, thinks about what could hurt someone, and writes down what she expects to happen. Why does she do each of these before she starts?",
+  "answer": "A tool helps only if it measures the right thing and its smallest mark is small enough. A wall clock with no seconds hand cannot time the sugar. Hot water can hurt, and a risk named before the start can be made smaller, for example by using warm tap water. A prediction written first, with a reason, lets the result test that reason. After seeing a result, people often feel they had expected it, so she writes it first.",
+  "text": "A test done with your hands is called practical work.  Today you make all three choices yourself, and then you check how good your expectation was.",
   "art": "A table with a ruler, a teaspoon, a big steel pot, a phone and one small bottle cap in the middle, with a child's hand hovering over them."
  },
  "outcomes": [

@@ -7,7 +7,9 @@
   "art": "A girl with her eyes shut, taking small steps towards a steel plate with a peeled orange, while her mother walks beside her counting on her fingers."
  },
  "intro": {
-  "hook": "Close your eyes. Someone in the kitchen is frying mustard seeds and curry leaves. You know it, without seeing a thing. How?",
+  "hook": "Close your eyes. Someone in the kitchen is frying mustard seeds and curry leaves. You are in the next room, and you can smell them. But you cannot taste them from there. How does the smell of the curry leaves get to you in the next room? And why can you not taste them from there too?",
+  "again": "How does the smell of cooking get to you in the next room? And why can you not taste the food from there too?",
+  "answer": "A smell is tiny bits of a thing, floating in the air, far too small to see. Tiny bits of the food float through the air to your nose, so you smell cooking in another room. Seeing and hearing also work from far away, because light and sound travel to your eyes and ears. Tasting and touching work only when the thing touches you. To taste food, the food must be on your tongue.",
   "text": "Your ears hear the pop of the mustard seeds. Your nose smells the curry leaves. Nobody told you, and you did not look. Your body found out by itself. The ways your body finds out about the world are called your senses. In this lesson you test them. You find which senses can tell you about a thing from far away, and which ones need to touch it.",
   "art": "A child sitting in a living room with eyes closed and a smile, while in the kitchen behind, a woman tips mustard seeds and curry leaves into a small steel kadai."
  },

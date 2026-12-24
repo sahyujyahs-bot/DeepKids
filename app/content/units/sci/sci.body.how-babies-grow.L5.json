@@ -7,8 +7,10 @@
   "art": "A large pale round egg cell with a single tiny sperm cell touching the edge, and far behind, a long fading trail of thousands of other tiny sperm cells that did not arrive."
  },
  "intro": {
-  "hook": "You began as one cell, smaller than a grain of salt. That cell was made when two cells joined: one egg cell and one sperm cell. Only one sperm cell was needed. Yet many millions of sperm cells set out. Why so many? Say what you think, and say why.",
-  "text": "Most people guess that the sperm cells are racing, and the fastest one wins. That is not what scientists find. You will first make the egg cell and the sperm cell at a size you can see. Then you will run a test with beans and a die, and your own numbers will show why so many must start. After that you will follow the two cells from where they are made to where they meet, and through the first week of a new person.",
+  "hook": "You began as one cell, smaller than a grain of salt. That cell was made when two cells joined: one egg cell from a woman and one sperm cell from a man. Only one sperm cell was needed. Yet many millions of sperm cells set out. Why do so many set out, when only one is needed?",
+  "again": "Only one sperm cell joins the egg cell. Why do many millions set out?",
+  "answer": "Each sperm cell has only a very small chance of reaching the egg cell. The way is long, and the woman's body lets through only sperm cells that swim well. Of the tens of millions that set out, by one estimate only about 200 get near the egg cell. When more start, there are more chances that at least one arrives. Which of them joins the egg cell is mostly chance, and it is not a race that the fastest wins.",
+  "text": " You will first make the egg cell and the sperm cell at a size you can see. Then you will run a test with beans and a die, and your own numbers will show why so many must start. After that you will follow the two cells from where they are made to where they meet, and through the first week of a new person.",
   "art": "A child at a table looking closely at one grain of salt on a sheet of dark paper, with a steel plate and a grain of rice with a thread tail beside it."
  },
  "outcomes": [

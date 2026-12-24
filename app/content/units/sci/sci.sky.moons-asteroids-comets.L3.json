@@ -7,7 +7,9 @@
   "art": "A night sky over the water tanks on city rooftops, with a bright shooting star streaking across. Far above, a comet with a glowing tail, a lumpy grey asteroid, and Jupiter with four tiny moons beside it."
  },
  "intro": {
-  "hook": "Have you ever seen a shooting star? It is not a star at all. Most shooting stars are made by grains of dust no bigger than a grain of rava. So how can something so small make a light you can see from 100 kilometres away?",
+  "hook": "Have you ever seen a shooting star? A thin line of light races across the night sky and is gone in a second. It is not a star at all. Most shooting stars are made by grains of dust no bigger than a grain of rava. On your plate, a grain of rava gives no light at all. So how can a grain that small make a light you can see from 100 kilometres away? And where could such grains come from?",
+  "again": "Most shooting stars are made by grains of dust no bigger than a grain of rava. How can a grain that small make a light you can see from 100 kilometres away? And where do such grains come from?",
+  "answer": "The grain rushes into the Earth's air very fast, about 30 kilometres every second. It cannot push the air out of its way in time, so the air in front is squashed and becomes extremely hot. The grain turns into glowing gas, high above the ground. So the light comes from the speed, and not from the size. In a meteor shower, the grains are dust that a comet left along its path as the Sun warmed its ice.",
   "text": "In this lesson you find out. You meet the smaller worlds of the solar system: moons, asteroids and comets. You make a comet from ice and dirt, and watch what happens to it in the sun. And you find out where the dust that makes shooting stars comes from.",
   "art": "A child on a terrace at night pointing at a thin streak of light in the sky, with a grain of rava shown huge in a circle beside the streak."
  },

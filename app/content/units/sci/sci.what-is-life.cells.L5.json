@@ -3,12 +3,14 @@
  "title": "Trillions of cells: your own cells, and the microbes who live with them",
  "level": 5,
  "summary": {
-  "text": "Your body has trillions of cells, far too many to count one by one. So how do scientists know the number? In this lesson you will count from one cell to trillions by doubling, estimate a crowd from one spoonful, and test how fast the bacteria on your teeth grow back.",
+  "text": "Your body has trillions of cells, far too many to count one by one. So how do scientists know the number? In this lesson you will count from one cell to trillions by doubling and estimate a crowd from one spoonful. You will also test how much of the furry coat on your teeth comes back in one night.",
   "art": "A child looking into a bathroom mirror with a torch, her front teeth showing a thin line of red colour along the gums, and a small bottle of red food colour on the basin."
  },
  "intro": {
-  "hook": "Tomorrow morning, before you brush, run your tongue slowly over your front teeth. They feel a little furry. Last night, after brushing, they felt smooth. You ate nothing while you slept. So what is the furry coat, and where did it come from?",
-  "text": "The coat is alive. It is made of bacteria, and each bacterium is one single cell. A few stayed on your teeth after brushing, and each of them divided into two, again and again, all night. Your own body is built in the same way, from cells who divide. It has about 17 trillion cells of its own, and about as many microbe cells live on it and in it. In this lesson you make the coat on your teeth show up in colour, and you find out how anyone can count to a trillion.",
+  "hook": "Tomorrow morning, before you brush, run your tongue slowly over your front teeth. They feel a little furry. Last night, after brushing, they felt smooth. You ate nothing while you slept. So what is the furry coat, and how did it grow back in one night when you ate nothing?",
+  "again": "Teeth brushed smooth at night feel furry by morning, though you ate nothing. What is the coat, and how did it grow back?",
+  "answer": "The coat is plaque, which is layers of living bacteria stuck to the tooth in a glue that they make. Brushing leaves a few bacteria on the teeth and tongue. Each one divides into two again and again, feeding on things in the saliva, and doubling grows very fast. The coat comes back first near the gums and between the teeth, where the brush reaches least. Bacteria live on every healthy person, and brushing only keeps the coat thin.",
+  "text": "Keep your guess for later. Now think about your own body. It has about 17 trillion cells of its own, and about as many microbe cells live on it and in it. In this lesson you make the coat on your teeth show up in colour, and you find out how anyone can count to a trillion.",
   "art": "A sleepy child in pyjamas at a bathroom basin in the morning, touching her front teeth with the tip of her tongue, with a toothbrush still in the holder."
  },
  "outcomes": [

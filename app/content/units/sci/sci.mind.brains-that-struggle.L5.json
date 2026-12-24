@@ -7,7 +7,9 @@
   "art": "An old woman at a sewing machine by a window, singing, while a girl beside her holds a cloth bag with a torn handle."
  },
  "intro": {
-  "hook": "A torch with a weak cell still lights up. It shines a little dimmer each day, and nobody notices. Then one evening it will not come on. Did the torch fail on that evening, or long before?",
+  "hook": "A grandmother has always known every lane near her home. Then, over a few months, she starts to lose her way on her own street. To her family the trouble seems to come suddenly. But doctors can show that the illness had been slowly damaging her brain for ten years or more. So why did nothing show for all those years? And why did the trouble then seem to arrive all at once?",
+  "again": "An illness can damage a brain for ten years or more before anyone notices. Why does nothing show for so long, and why does the trouble then seem to arrive all at once?",
+  "answer": "A signal in the brain can travel by many routes. When one route is lost, another carries the signal, so nothing shows. The loss stays hidden until too few routes are left, and then the trouble seems sudden. In the paper grid, often about half the links could go before the message stopped. The last link lost was no bigger than the first.",
   "text": "A brain is a part of the body, like a knee or a lung. Like any part, a brain can fall ill, wear out, or be built in an unusual way from the start. Many of these troubles begin years before anyone can see them. Today you find out why, with a pencil, a rubber and a grid of dots. Nothing in this lesson is a test of you, and nothing here can tell whether any person has an illness. Only a trained person who meets someone can do that. If something here worries you, tell a grown-up you trust. Asking is a brave and sensible thing to do.",
   "art": "A hand-drawn grid of sixteen dots joined by lines, with a pencil and a rubber beside it."
  },

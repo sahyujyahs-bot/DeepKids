@@ -7,8 +7,10 @@
   "art": "A sheet of newspaper torn in two ways on a kitchen table, one tear running straight and neat, the other crooked and ragged, with a paper clip snapped in two beside it."
  },
  "intro": {
-  "hook": "Take a sheet of newspaper. Tear it from top to bottom, along the columns of print. Now take another sheet and tear it from side to side. One tear runs straight as a ruled line. The other wanders and rips. It is the same newspaper, the same hands and the same effort. What is different?",
-  "text": "Nothing was added to the paper and nothing was taken away. Only the direction of the pull changed. Paper has a hidden direction built into it, and so do wood, bamboo, cloth and many other materials. In this lesson you find that direction with your own hands. You test paper, cloth and a paper clip, and you learn why a material can be strong one way and weak another, and why a property can wear out with use.",
+  "hook": "Take a sheet of newspaper. Tear it from top to bottom, along the columns of print. Now take another sheet and tear it from side to side. One tear runs straight as a ruled line. The other wanders and rips. It is the same newspaper, the same hands and the same effort. So why does the paper tear straight one way and crooked the other?",
+  "again": "Why does the same newspaper tear straight one way and crooked the other?",
+  "answer": "Paper is a thin mat of plant fibres, and most of the fibres lie one way. That direction is called the grain, and it is set when the paper is made. Along the grain, a tear runs through the gaps between lines of fibres, so it runs straight. Across the grain, a tear must break fibres and slip between them, so it wanders. So the direction of the force matters, as well as the material.",
+  "text": "Nothing was added to the paper and nothing was taken away. Only the direction of the pull changed. In this lesson you test paper, cloth and a paper clip. You find out why a material can be strong one way and weak another, and why a property can wear out with use.",
   "art": "Two hands tearing two sheets of newspaper side by side, one along the columns of print and one across them, with the straight and the crooked tear shown clearly."
  },
  "outcomes": [

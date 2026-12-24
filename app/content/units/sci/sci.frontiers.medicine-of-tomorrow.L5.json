@@ -3,11 +3,13 @@
  "title": "Medicine of tomorrow: mending genes, re-arming cells, and how a new treatment earns trust",
  "level": 5,
  "summary": {
-  "text": "In 1990 a four-year-old girl was given a working copy of a gene she lacked, carried into her cells by a virus. In 2025 a baby received a treatment built to change one letter of his own DNA. How do such treatments work, and how does anyone know they are safe? In this lesson you follow gene therapy, gene editing, re-armed immune cells, stem cells and new cancer medicines, with the failures as well as the successes. You also draw beans from a bowl to find out why a rare harm can hide from a small trial.",
+  "text": "In 1990 a four-year-old girl was given a working copy of a gene she lacked, carried into her cells by a virus. In 2025 a baby received a treatment built to change one letter of his own DNA. How do such treatments work, and how does anyone know they are safe? In this lesson you follow gene therapy, gene editing, re-armed immune cells, stem cells and new cancer medicines, with the failures as well as the successes. You also draw beans from a bowl to find out what a small trial can show and what a small trial can miss.",
   "art": "A hospital table with a small bag of cells on a drip stand, a notebook with five ruled lines, and a steel bowl of beans with one white bean among brown ones."
  },
  "intro": {
-  "hook": "Think of a strip of fever tablets that you have seen at home or in a shop. Do not open it. Somebody swallowed the very first tablet of that kind, before anyone knew what it would do. Who was that, and why did they agree?",
+  "hook": "Think of a strip of fever tablets that you have seen at home. Once, that kind of tablet was new, and nobody knew what it would do. Suppose it was first given to ten people, and all ten were fine. Why is that not enough to call the tablet safe for everyone? What more would you want to know?",
+  "again": "A new tablet is given to ten people and all ten are fine. Why is that not enough to call the tablet safe for everyone? What more would you want to know?",
+  "answer": "Ten people are too few to show a harm that touches only a few. If a harm touches one person in fifty, most trials of ten people never meet it, though it is there. A trial of many more people is far more likely to meet it. A group to compare with shows what happens without the tablet. So a treatment is called safe only after many people took it, for long enough, and were counted.",
   "text": "Every medicine in a chemist's shop was once new and untested. Today doctors are trying treatments that are stranger than tablets. One is a working gene carried by a virus. Another is a person's own defence cells given a new gene. A third changes one letter of DNA in place. Some of these have cured illnesses that had no cure. Some have failed, and a few have done harm. In this lesson you learn how each one works, what has truly been shown, and how a treatment earns the word 'safe'.",
   "art": "A girl looking at a closed strip of tablets on a table, with faint outlines of many people standing in a long line behind the strip."
  },

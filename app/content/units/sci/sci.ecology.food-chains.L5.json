@@ -7,8 +7,10 @@
   "art": "A split picture of the sea floor: on the left a sea otter floating above a tall kelp forest, on the right bare rock covered with spiny sea urchins and no otter."
  },
  "intro": {
-  "hook": "A farmer finds a rat snake in her paddy field. Her neighbours tell her to kill him. The snake has never eaten one grain of paddy. Would her harvest be bigger or smaller without him?",
-  "text": "A rat snake eats rats, and rats eat paddy. So the snake and the paddy are joined, though the snake never touches a grain. A food web is a map of all such links in one place. In this lesson you learn to read that map. You find out what happens to a web when one being disappears, and why some webs cope better than others. You also find out what keeps the numbers of plants and animals steady from year to year.",
+  "hook": "A farmer finds a rat snake in her paddy field. Her neighbours tell her to kill him. The snake has never eaten one grain of paddy. Suppose every rat snake were gone from her fields. What would happen to her harvest, and why?",
+  "again": "A rat snake never eats paddy. If all the rat snakes were gone from a paddy field, what would happen to the harvest, and why?",
+  "answer": "Rat snakes eat rats, and rats eat paddy. With the snakes gone, the rats are eaten less and become more plentiful. More rats eat more paddy, so the harvest most likely falls, though no snake ever ate paddy. A change to one being passes along the links of a food web to others. In a real web two paths can push opposite ways, so only counting in a real field tells how much.",
+  "text": "A food web is a map of who eats whom in one place. In this lesson you learn to read that map. You find out what happens to a web when one being disappears, and why some webs cope better than others. You also find out what keeps the numbers of plants and animals steady from year to year.",
   "art": "A woman farmer at the edge of a green paddy field looking at a long rat snake sliding along the bund, with a rat peeping from a hole nearby."
  },
  "outcomes": [

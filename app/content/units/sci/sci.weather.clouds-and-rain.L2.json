@@ -3,12 +3,14 @@
  "title": "Clouds and rain: how tiny drops in a cloud become rain",
  "level": 2,
  "summary": {
-  "text": "A cloud is made of tiny drops, so why do they float and not fall? In this lesson you will watch mist in a torch beam, spray a steel plate to see how many sprays it takes before a drop runs down, and draw white and grey clouds.",
+  "text": "A cloud is heavy with water, and still it floats. In this lesson you will watch mist in a torch beam. You will also spray a steel plate to see how many sprays it takes before a drop runs down, and draw white and grey clouds.",
   "art": "A big grey monsoon cloud over a row of flats, with a zoom-in circle showing tiny round drops bumping and joining into one big raindrop that falls."
  },
  "intro": {
-  "hook": "Spray one puff of mist from a spray bottle into the air, in a beam of torchlight. Then let one drop of water fall from a spoon. Which one reaches the floor first?",
-  "text": "The drop from the spoon falls straight down in a blink. The tiny drops of the mist sparkle in the light and drift slowly, and some seem to hang in the air. A cloud is made of drops even smaller than these. So how does a cloud ever make rain? In this lesson you test it yourself, with a spray bottle and a steel plate.",
+  "hook": "Tip a tumbler of water over a bucket, and the water falls straight down. A cloud is water too. One small white cloud holds as much water as a hundred elephants weigh. Yet the cloud floats in the sky for hours. Then, on some days, rain falls from a cloud. Why does the water in a cloud stay up? And what has to happen before it falls as rain?",
+  "again": "A cloud is made of water. Why does it float in the sky, and what has to happen before its water falls as rain?",
+  "answer": "A cloud is millions of tiny drops of water. Every drop falls, but a tiny drop falls very slowly, and rising air easily carries it up. So the cloud floats. Inside the cloud, tiny drops bump into each other and join. When a drop has grown big and heavy enough, it falls as rain.",
+  "text": "In this lesson you test it yourself, with a spray bottle and a steel plate.",
   "art": "A dark room with a torch beam shining across it, a sparkling puff of mist drifting in the beam, and a single big drop falling from a steel spoon beside it."
  },
  "outcomes": [

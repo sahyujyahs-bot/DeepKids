@@ -7,8 +7,10 @@
   "art": "A long rope laid across a floor with small picture cards pegged along it: a bubble-like cell, a green mat, a jellyfish shape, a fern, a flower and a tiny human at the very end."
  },
  "intro": {
-  "hook": "Feel the bottom of your backbone, just above where you sit. There is a small bony tip there. What is it for?",
-  "text": "That tip is your tailbone. Long ago, your ancestors had tails, as monkeys do. Your body still builds the first few bones of one and then stops. So your body holds a record of something your family line once had and gave up. Life's story is full of such records. Some mark a new invention, and some mark a loss. Today you will follow both.",
+  "hook": "In dark wells in Kerala lives a small catfish who has no eyes. Long ago, their ancestors had eyes and could see. Snakes come from lizards who walked on four legs. Hens come from animals who had teeth. Many people think that living beings keep getting better as time goes by. So why would a living being lose something their ancestors had? And is the story of life really a climb from worse to better?",
+  "again": "Why would living beings lose a part their ancestors had, such as eyes, legs or teeth? And is the story of life really a climb from worse to better?",
+  "answer": "A part that no longer helps often shrinks or stops working over many generations, because it costs food and losing it does no harm. In a dark well, eyes cost food and give nothing back. Nobody plans these changes: in the Copy Chain, the last drawing had lost some parts and usually gained others. Life's big inventions had costs too: oxygen gave more energy but poisoned many early cells. So life is a branching bush with no single direction, and no kind is higher.",
+  "text": "Your own body holds a record like these. Feel the bottom of your backbone, just above where you sit. The small bony tip there is your tailbone. Long ago, your ancestors had tails, as monkeys do. Your body still builds the first few bones of one and then stops. Life's story is full of such records. Some mark a new invention, and some mark a loss. Today you will follow both.",
   "art": "A side view of a child's lower spine with the small tailbone marked, beside a monkey's spine running on into a long tail."
  },
  "outcomes": [

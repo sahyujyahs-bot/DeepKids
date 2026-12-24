@@ -7,8 +7,10 @@
   "art": "A soaked rajma bean split open on a child's palm, showing the tiny baby plant tucked at one edge, with three small symbols floating above the bean: a water drop, a little sun for warmth and a swirl of air."
  },
  "intro": {
-  "hook": "Hold a few dry moong seeds in your hand. They do not move, eat or grow. Are they alive? How could you find out?",
-  "text": "Look in your kitchen. There are jars full of seeds: moong, chana, rajma, methi, rai and jeera. They can sit in a jar for a whole year and never change. But put a few moong seeds on a wet cloth tonight. If the room is warm, by tomorrow evening most of them will have a little white root. What changed? What was the seed waiting for?",
+  "hook": "Moong seeds can sit in a kitchen jar for a whole year and never change. Put a few on a wet cloth and cover them with a plate. By the next evening, most have a little white root. There is no soil under them and no sunlight on them. Why can a seed do nothing for a year in the jar, and then grow in one day on a wet cloth? And what is the root made from?",
+  "again": "A moong seed does nothing for a year in a jar. Then, on a wet cloth, the seed grows a root in a day, with no soil and no sunlight. Why? And what is the root made from?",
+  "answer": "A dry seed is alive. Inside the coat is a baby plant with a store of food, waiting. Most seeds need water, warmth and air to wake, and most do not need light or soil to start. Water lets the cells start working again, and the seed takes in oxygen to get energy from the stored food. The root and shoot grow from that food until the first green leaves can make food from sunlight.",
+  "text": "Look in your kitchen. There are jars full of seeds: moong, chana, rajma, methi, rai and jeera. In this lesson you open a seed to look inside. Then you test five cups of moong, to find out what a seed needs before they wake.",
   "art": "A row of steel kitchen jars full of dal and seeds, and in front of them a wet cloth with moong seeds that have grown little white tails."
  },
  "outcomes": [

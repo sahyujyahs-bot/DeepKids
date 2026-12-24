@@ -7,8 +7,10 @@
   "art": "A child holding a hand mirror that bounces a bright spot of sunlight onto a wall, while backwards writing on a card reads properly in the mirror."
  },
  "intro": {
-  "hook": "Pick up a steel spoon. Look at your face in the inside of the bowl. Now turn the spoon over and look at the back. What happened to your face?",
-  "text": "Inside the spoon, your face is upside down. On the back, it is the right way up, but small. The spoon makes no light of its own. Light from the room falls on your face. It bounces off your face to the spoon, and then into your eyes. This is called reflection. The two sides of the spoon curve in opposite ways, so they send the light back differently.",
+  "hook": "Stand in front of a mirror, and you see your face. Now stand in front of a white wall in the same bright room. The wall is bright too, but your face is not there. Why can you see your face in the mirror and not in the white wall?",
+  "again": "A mirror and a white wall are both bright. Why can you see your face in the mirror and not in the wall?",
+  "answer": "Light from your face bounces off both the mirror and the wall, and this bouncing is called reflection. A mirror is very smooth, so all the rays leave in the same order, each at the angle it arrived. Your eyes get the rays in order and see a clear image. A wall is covered in tiny bumps that send the rays in every direction. The rays get mixed up, so no image forms.",
+  "text": "Today you look for your face in a steel spoon and in other things at home. Then you aim a thin torch beam at a mirror and mark where it goes.",
   "art": "A child's surprised face shown twice: upside down in the hollow of a steel spoon, and right way up and small on the back of the spoon."
  },
  "outcomes": [

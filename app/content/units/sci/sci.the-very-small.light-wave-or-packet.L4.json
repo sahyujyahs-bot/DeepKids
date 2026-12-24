@@ -3,12 +3,14 @@
  "title": "Is light a ripple or a shower of packets?",
  "level": 4,
  "summary": {
-  "text": "Look at a far-off lamp through a fine cloth, and the one lamp becomes a cross of coloured spots. Point a phone camera at the same lamp in the dark, and the picture is made of grains. Is light a ripple that spreads, or a shower of tiny packets? For more than 300 years scientists argued about this, and each side had good evidence. In this lesson you weigh the evidence yourself and find out why the honest answer today is 'both, and neither exactly'.",
+  "text": "Look at a far-off lamp through a fine cloth, and the one lamp becomes a cross of coloured spots. Point a phone camera at the same lamp in the dark, and the picture is made of grains. Is light a ripple that spreads, or a shower of tiny packets? For more than 300 years scientists argued about this, and each side had good evidence. In this lesson you weigh the evidence yourself and hear what scientists say today.",
   "art": "A child holding a thin cloth up to one eye and looking at a small far lamp, which appears as a cross of coloured spots."
  },
  "intro": {
-  "hook": "Two torch beams cross in a dark room. Each one still lands exactly where it was pointed. If light were a shower of tiny balls, why do the balls from one torch never knock into the balls from the other?",
-  "text": "That question was asked more than 300 years ago, and it started one of the longest arguments in science. One side said light is a stream of tiny balls. The other side said light is a ripple, like a wave on water. Each side could point to things the other could not explain. Today you will look at the evidence for each side, some of it with your own eyes. Then you will see why neither side won, and what scientists say now.",
+  "hook": "Drop a stone in a pond, and a ripple spreads out in a ring. Throw a handful of sand, and the grains fly straight and land one by one. Now switch on a torch in a dark room. Something leaves the torch and lands on the wall. Does light travel like the ripple, or like the grains of sand? What could you look for to find out?",
+  "again": "Does light travel like a ripple on a pond, or like grains of sand thrown through the air? What have you seen that tells you?",
+  "answer": "Light spreads and adds like a wave. Through fine cloth one far lamp becomes many spots, and light from two slits makes dark stripes, which tiny balls could never do. Light also gives its energy in whole packets. Dim violet light knocks electrons out of metal at once, and bright red light knocks out none. So light travels by wave rules and is taken in as whole packets, and scientists do not agree on what light is in between.",
+  "text": "That question was asked more than 300 years ago, and it started one of the longest arguments in science. One side said light is a stream of tiny balls. The other side said light is a ripple, like a wave on water. Each side could point to things the other could not explain. Today you will look at the evidence for each side, some of it with your own eyes. Then you will hear what scientists say now.",
   "art": "Two torch beams crossing in a dark room, each landing as a clear circle on a different wall."
  },
  "outcomes": [

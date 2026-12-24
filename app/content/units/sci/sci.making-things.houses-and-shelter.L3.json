@@ -7,7 +7,9 @@
   "art": "A row of Indian homes side by side: a Kerala house with a steep tiled roof, an Assam bamboo house on stilts, a Ladakh flat-roofed mud house, a round Kutch bhunga and a city block of flats, with a child's card frame shaped like a triangle in the front."
  },
  "intro": {
-  "hook": "Make a square from four strips of card, joined at the corners with pins. Lay it flat and push one side gently. It leans over and squashes flat. Now make a triangle from three strips and push it the same way. Why does the triangle not lean?",
+  "hook": "Look at a wooden gate, or an old wooden door. It has upright planks and flat planks. Often it also has one plank that goes slantwise, from one corner to the opposite corner. Builders put slanting pieces like this in roofs, towers and bridges too. Why do you think they do that? What would happen without the slanting piece?",
+  "again": "Why do builders put a slanting piece from corner to corner in gates, roofs, towers and bridges? What would happen without it?",
+  "answer": "A frame of four pieces can lean over when it is pushed sideways. Its corners turn like hinges, and no side has to change length. A slanting piece from corner to corner turns the square into two triangles. A triangle with three fixed sides can make only one shape, so it cannot lean unless a side stretches or squashes. That is how braces and triangles help a house stand against wind and earthquakes.",
   "text": "Every home has to stay standing. Wind pushes on it, its own heavy roof presses down on it, and sometimes the ground shakes. In this lesson you test frames, roofs and tiles at home, and find out how builders all over India make houses that stand up, keep the rain out and keep people safe. You also meet houses made of mud, bamboo, stone and grass, and the people who are designing new ones.",
   "art": "A child's hands on a table, one pressing a card square that has leaned into a flat diamond, the other pressing a card triangle that stays the same."
  },

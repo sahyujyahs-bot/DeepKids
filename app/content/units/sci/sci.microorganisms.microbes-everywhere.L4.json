@@ -7,8 +7,10 @@
   "art": "A slice of bread in a sealed clear bag with green, black and white fuzzy patches, and beside it a tiny brass plate with a glass bead held up to a window."
  },
  "intro": {
-  "hook": "Hold one hair from your head up against a white wall. Now try to imagine a living being so small that about thirty-five of them, side by side, would only just span that hair's width.",
-  "text": "A hair is about the thinnest thing your eyes can see clearly. Almost everything alive on Earth is smaller than that. These beings are on your skin, in the air of this room, in the soil of every flowerpot and in the rain. They were here for about three billion years before any animal. For nearly all of human history nobody had seen even one. Today you grow some of them until they are large enough to see, and you learn who they are.",
+  "hook": "A slice of damp bread is sealed in a clear bag, and the bag is never opened. In a few days a fuzzy green and black patch grows on the bread. Nobody put anything in. For about two thousand years, most scholars said that life like this comes out of the food itself. Where does the mould really come from? And why was that so hard for anyone to find out?",
+  "again": "Mould grows on bread in a sealed bag, though nobody put anything in. Where does the mould really come from? And why was that so hard for anyone to find out?",
+  "answer": "The mould grew from spores, single tough cells who float in the air of every room and settle on everything. They were on the bread before the bag was sealed. On damp bread a spore sends out threads that branch and feed, until the patch is big enough to see. Nobody could see a spore go in, because our eyes cannot make out anything so small. It took lenses, and flasks that let air in but kept dust out, to show it.",
+  "text": "A hair is about the thinnest thing your eyes can see clearly. Almost everything alive on Earth is smaller than that. Beings this small were here for about three billion years before any animal. For nearly all of human history nobody had seen even one. Today you grow some of them until they are large enough to see, and you learn who they are.",
   "art": "A single hair crossing a white page, with a magnified circle showing rod-shaped bacteria lined up across the hair's width."
  },
  "outcomes": [

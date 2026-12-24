@@ -7,8 +7,10 @@
   "art": "A child holding a magnet over a safety pin that is jumping up to it, with faint curved lines around the magnet showing its magnetic field. Behind, the Earth with field lines looping from pole to pole and a sea turtle swimming along them."
  },
  "intro": {
-  "hook": "Try this. Hold a magnet near a steel safety pin and move it closer very slowly. Stop just before they touch. Did the pin jump to the magnet? The magnet never touched the pin. So how did the magnet move the pin?",
-  "text": "People have wondered about this for thousands of years. In Sanskrit, a magnet is called chumbaka, which means 'the one that kisses'. An old Chinese book from over 2,000 years ago calls it the 'loving stone'. In this lesson you find the real answer. A magnet has an invisible magnetic field around it, and its force acts through that field, even across air. You also find out what happens inside the iron, and why the whole Earth is a magnet too.",
+  "hook": "Hold a magnet near a steel safety pin and move it closer very slowly. Before they touch, the pin jumps to the magnet. Now do the same with a brass key. The key does not move at all. Both are made of metal. So why does the magnet attract the pin and not the key? What could be different inside them?",
+  "again": "A magnet attracts a steel pin and not a brass key, though both are metal. Why? What is different inside them?",
+  "answer": "Every electron is a tiny magnet. In most materials the electrons are in pairs that point opposite ways, so they cancel. In iron, some electrons have no partner, so each iron atom is a tiny magnet. Steel is mostly iron, and brass has no iron in it. When a magnet comes near the pin, the tiny magnets inside the pin line up, and the pin becomes a magnet too.",
+  "text": "People have wondered about this for thousands of years. In Sanskrit, a magnet is called chumbaka, which means 'the one that kisses'. An old Chinese book from over 2,000 years ago calls it the 'loving stone'. In this lesson you find out how a magnet's force acts across air and what happens inside the iron. You also find out why the whole Earth is a magnet too.",
   "art": "A child's hand holding a dark magnet stone a finger-width above a safety pin that is just lifting off a table, with a dotted line showing the gap."
  },
  "outcomes": [

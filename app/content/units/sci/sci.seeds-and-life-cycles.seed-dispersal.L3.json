@@ -3,12 +3,14 @@
  "title": "How seeds travel: wind, water, animals, bursting pods and people",
  "level": 3,
  "summary": {
-  "text": "A small peepal tree is growing from a crack high on a wall. Nobody planted them, and a tree cannot walk, so how did the seed get there? In this lesson you find out why a plant's seeds need to move away. You see how fruits are shaped to travel by wind, by water, by animals, by bursting and with people. You test why ripe fruits are coloured, and you plant a seed yourself.",
+  "text": "A small peepal tree is growing from a crack high on a wall. Nobody planted them, and a tree cannot walk, so how did the seed get there? In this lesson you find out how seeds travel, and why. You look closely at the shapes of fruits. You test why ripe fruits are coloured, and you plant a seed yourself.",
   "art": "A young peepal with heart-shaped leaves growing from a crack in a wall, with a small bird perched above and a dotted line leading back to a large tree far away."
  },
  "intro": {
-  "hook": "Look for a crack in a wall, a pavement or a drain cover near your home. Is a small plant growing there? Nobody put a seed in that crack. How did the seed arrive?",
-  "text": "A plant spends their whole life in one spot. Yet new plants keep turning up in places far from any parent: on roofs, on islands, in cracks. The only part of a plant's life when they can travel is when they are a seed. Today you will find out who and what carries seeds, and how a fruit's shape decides the way of travelling.",
+  "hook": "Look for a crack in a wall, a pavement or a drain cover near your home. Is a small plant growing there? Nobody put a seed in that crack, and the parent plant cannot walk. So how could the seed have got there? And why might a seed do better far from the parent than right beside them?",
+  "again": "A plant cannot walk. So how can a seed end up in a crack in a wall, far from the parent? And why might a seed do better away from the parent?",
+  "answer": "A plant stays in one place, so the seeds do the travelling. The shape of the fruit decides how: fluffy or winged ones go by wind, floating ones by water, and hooked ones on fur. Animals eat juicy fruits and drop the seeds somewhere else, as birds drop peepal seeds on walls. Under the parent, a seedling has to share light, water and room. A seedling a little way off meets less crowding.",
+  "text": "A plant spends their whole life in one spot. Yet new plants keep turning up in places far from any parent: on roofs, on islands, in cracks. The only part of a plant's life when they can travel is when they are a seed. Today you will find out how seeds travel, and why they need to.",
   "art": "A child crouching beside a pavement crack where a tiny plant with two leaves is growing, and looking up and around for where the seed came from."
  },
  "outcomes": [

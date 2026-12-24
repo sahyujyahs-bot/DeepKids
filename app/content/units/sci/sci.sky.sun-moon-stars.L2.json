@@ -7,8 +7,10 @@
   "art": "One sky split down the middle: the left half blue with the Sun and a pale daytime Moon, the right half dark with a crescent Moon and stars, over the same row of houses and coconut trees."
  },
  "intro": {
-  "hook": "Think of the sky at lunch time. Now think of the sky at bedtime. What is in one that is not in the other? Is anything in both?",
-  "text": "The day sky and the night sky look like two different places. They are one sky. The Sun, the Moon and the stars each come and go at their own times. People have watched those times for thousands of years, and you can learn to read them too. One rule comes first: never look at the Sun.",
+  "hook": "Think of the sky at lunch time. It is bright blue, the Sun is high, and there is not one star. Now think of the sky from the same window at bedtime. It is dark, and there are stars. What happened between lunch time and bedtime to change the sky so much? And where were the stars at lunch time?",
+  "again": "What happens between lunch time and bedtime to change the sky so much? And where are the stars at lunch time?",
+  "answer": "The sky did not change into another sky. The Earth turns round once in about 24 hours, and by evening the turning has carried us away from the Sun. So the Sun sets on the west side and the sky goes dark. The stars were above us at lunch time too. Sunlight made the whole sky so bright that their faint points of light could not be seen.",
+  "text": "People have watched the sky for thousands of years to know the time of day, the month and the season. You can learn to read the sky too. One rule comes first: never look at the Sun.",
   "art": "A child at a window drawn twice, once at noon and once at night, pointing up each time."
  },
  "outcomes": [

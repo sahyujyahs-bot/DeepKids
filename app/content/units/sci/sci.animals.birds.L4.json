@@ -7,7 +7,9 @@
   "art": "A house sparrow cracking a seed on a wall and a long-beaked godwit probing wet mud, with the faint outline of a small feathered dinosaur behind them."
  },
  "intro": {
-  "hook": "A sparrow's beak is short and thick. A godwit's beak is as long as a pencil. Why can the sparrow crack a hard seed when the godwit cannot?",
+  "hook": "A sparrow's beak is short and thick. A godwit is a shore bird, and her thin beak is as long as a pencil. The godwit's beak is much the bigger one. So why can the sparrow crack a hard seed when the godwit cannot? And why does no bird have one beak that does every job well?",
+  "again": "Why can a sparrow's short beak crack a hard seed when a godwit's long beak cannot? And why does no bird have one beak that does every job well?",
+  "answer": "A beak is two halves joined at a hinge, like a pair of scissors. The bite is strong close to the hinge and weak far from it. The tip of a short, deep beak is close to the hinge, so a sparrow bites hard. The tip of a long beak is far from the hinge, so the bite is weak, but it reaches deep and moves fast. No beak can have the hardest bite and the longest reach together.",
   "text": "A beak has two halves joined at a hinge, like a pair of scissors. In this lesson you cut stacks of newspaper with scissors, near the hinge and at the tips. You find out which part cuts hardest and which part reaches farthest. That explains why birds with different foods have different beaks. Then you read feet, nests and migration in the same way. Last, you look for a dinosaur's features on a bird at your window.",
   "art": "A child's hand holding a pair of scissors over a folded stack of newspaper, with a sparrow and a godwit drawn on a notebook page beside it."
  },

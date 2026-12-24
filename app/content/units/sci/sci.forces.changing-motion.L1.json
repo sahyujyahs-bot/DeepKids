@@ -7,8 +7,10 @@
   "art": "A girl kneeling on a tiled floor, tapping a rolling ball gently with a rolled-up newspaper, while a grown-up rolls the ball towards her."
  },
  "intro": {
-  "hook": "Roll a ball slowly across the floor. Can you make it stop without grabbing it?",
-  "text": "A rolling ball keeps going until something pushes against it. A push from behind makes it faster. A push from the front slows it or stops it. You also find out why a rolling ball stops on its own.",
+  "hook": "Roll a ball across the floor and take your hand away. Now nobody is touching the ball. It rolls slower and slower, and then it stops. Why does the ball stop, when nobody stopped it?",
+  "again": "A ball rolls across the floor. Nobody touches it, but it slows down and stops. Why?",
+  "answer": "A moving thing keeps moving until something pushes against it. The floor rubs against the rolling ball, and the air pushes against it too. These pushes go against the way the ball is moving, so they slow it down. They are small pushes, so the ball slows down slowly and then stops. On a towel the rubbing is bigger, so the ball stops sooner.",
+  "text": "Today you will tap a rolling ball from behind and from the front, and see what each tap does. You will flick a bottle cap gently and then hard. You will also watch a ceiling fan after it is switched off.",
   "art": "A ball rolling across a tiled floor towards a small child's open hand held flat in front of it."
  },
  "outcomes": [

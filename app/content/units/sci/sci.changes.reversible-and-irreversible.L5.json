@@ -7,7 +7,9 @@
   "art": "A strip of turmeric-yellow paper with one red patch and a lemon wedge beside it, next to a slice of burnt toast on a plate."
  },
  "intro": {
-  "hook": "Rub a little turmeric on white paper. Touch it with soapy water and it turns red. Touch the red with lemon juice and it is yellow again. Now think of a burnt dosa. Is there any juice that turns it back into batter?",
+  "hook": "Rub a little turmeric on white paper. Touch it with soapy water and it turns red. Touch the red with lemon juice and it is yellow again. Now think of a burnt dosa. Nothing in the kitchen turns it back into batter. Both changes made something new. So why can one be undone so easily, and the other not?",
+  "again": "Soap turns a turmeric stain red, and lemon turns it yellow again. A burnt dosa never turns back into batter. Both changes made something new. Why can one be undone so easily, and the other not?",
+  "answer": "On the turmeric paper, nothing has left. The changed turmeric, the soap and the lemon are all still there, and lemon gives back what soap took. When something burns, most of the new material leaves as gases, and the heat spreads into the air. A change is hard to undo when what it made has scattered. Going back is possible, but it costs energy from somewhere else.",
   "text": "Many books say that a change which makes a new material can never be undone. The turmeric shows that this is not always so. Today you will test how many times one chemical change can go there and back. Then you will look closely at burning, rusting and cooking, and ask what is different about them.",
   "art": "A child's hand holding a cotton bud over a yellow paper strip with red dots, a small bowl of soapy water and a cut lemon on the table."
  },

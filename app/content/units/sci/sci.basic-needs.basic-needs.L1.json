@@ -7,8 +7,10 @@
   "art": "A child counting on five fingers, with five small pictures around them: a curl of air, a steel tumbler of water, a plate of idli, a cotton shirt and a little house."
  },
  "intro": {
-  "hook": "Think of a baby, a grandmother and a crow at the window. What does each one need every single day?",
-  "text": "Say your guesses out loud first. Then count them on your fingers. In this lesson we find the five things every person needs: air, water, food, clothes and a home. We find out why we need some of them every few seconds and some only a few times a day. And we build a little home from a box, put it in front of a fan, and test which way its door should face.",
+  "hook": "This morning you put on your shirt one time. Tonight the shirt will still be on you. But you cannot eat one time and be done. You cannot drink one time, or breathe one time, and be done. Why do you need food, water and air again and again?",
+  "again": "You put on a shirt once and it stays. Why do you need food, water and air again and again?",
+  "answer": "Air, water and food go inside your body, and your body keeps using them up. Your body uses air all the time, so you breathe every few seconds, even in your sleep. Water leaves your body when you wee, sweat and breathe out, so you drink every day. Food gives you energy, so you eat a few times a day. Clothes and a home stay outside your body and keep you safe.",
+  "text": "Say your guess out loud first. In this lesson we find the five things every person needs: air, water, food, clothes and a home. We find out why we need some of them every few seconds and some only a few times a day. And we build a little home from a box, put it in front of a fan, and test which way its door should face.",
   "art": "A baby in a cradle, a grandmother with a steel tumbler, and a crow on a window ledge, each with a small thought bubble showing water, food and a roof."
  },
  "outcomes": [

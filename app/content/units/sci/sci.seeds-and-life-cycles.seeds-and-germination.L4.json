@@ -8,8 +8,10 @@
   "art": "Thirty moong seeds in three rows on a damp cloth on a steel plate, some with white roots, some swollen, some still green and wrinkled."
  },
  "intro": {
-  "hook": "Put 30 moong seeds from one packet on a wet cloth. Leave them in a warm room. Look again after 12 hours. Some seeds already have a white root. Others have not moved at all. They had the same water, the same warmth and the same air. Why did they not wake together?",
-  "text": "A packet of seeds looks like a crowd of identical things. But no two seeds are exactly alike, and every seed has their own way of waking. In this lesson you count the wake-ups hour by hour. You also find out how deep a seed can be buried, why a seedling in the dark grows long and pale, and what a tamarind seed needs before water can get in. In the end you will see why a packet that wakes all at once might be a bad thing for the seeds.",
+  "hook": "Put 30 moong seeds from one packet on a wet cloth. Leave them in a warm room. Look again after 12 hours. Some seeds already have a white root. Others have not moved at all. They had the same water, the same warmth and the same air. Why did they not wake together? And would it be better for the seeds if they all woke in the same hour?",
+  "again": "Seeds from one packet, on one wet cloth, do not wake together. Why not? And would it be better for the seeds if they all woke in the same hour?",
+  "answer": "Every seed is a little different, in size, in coat and in where the seed sat in the pod. So water reaches each baby plant at a different speed, and they wake at different times. This spread helps the seeds as a group. If all woke at the first rain, one dry spell could kill every seedling. Scientists still argue how much of the spread is small chance differences, and how much helps the plant.",
+  "text": "A packet of seeds looks like a crowd of identical things. In this lesson you count the wake-ups hour by hour. You also find out how deep a seed can be buried, why a seedling in the dark grows long and pale, and what a tamarind seed needs before water can get in.",
   "art": "A steel plate with a damp cloth and thirty moong seeds, with a clock beside it showing 12 hours later and a few white roots poking out."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "Two clear glasses side by side on a kitchen counter: one with clear water and a little heap of salt grains left on the bottom, the other with clear syrup and a row of ten empty teaspoons beside it."
  },
  "intro": {
-  "hook": "Put a spoon of salt in one glass of water and a spoon of atta in another. Stir both. One goes clear, and one goes cloudy. Why does water swallow up one and not the other?",
-  "text": "When salt disappears into water, we say it dissolves. Atta does not dissolve. It floats about as tiny bits and slowly sinks. In this lesson you test what dissolves from your own kitchen. You count how many spoons of salt and sugar a little water can take before it is full. You find out whether a strainer can catch dissolved salt. And you make lemonade that is sweet right to the last sip.",
+  "hook": "Stir a spoon of salt into one glass of water and a spoon of atta into another. The atta water turns white and cloudy. The salt water goes clear, as if no salt was ever put in. But one sip of it tastes salty. So where is the salt now? And why can you see the atta in the water, but not the salt?",
+  "again": "You stir salt into water and atta into water. Where is the salt now? And why can you see the atta, but not the salt?",
+  "answer": "The salt is still in the water. Water particles pull each salt grain apart into particles far too small to see, and these spread all through the water. That is why the water is clear and every sip tastes salty. Atta does not break up like this. It stays as bits big enough to see, which make the water cloudy and slowly settle.",
+  "text": "When salt disappears into water, we say it dissolves. Atta does not dissolve.  In this lesson you test what dissolves from your own kitchen. You count how many spoons of salt and sugar a little water can take before it is full. You find out whether a strainer can catch dissolved salt. And you make lemonade that is sweet right to the last sip.",
   "art": "Two glasses after stirring: the left one perfectly clear with a spoon beside a salt packet, the right one milky white with a spoon beside a bowl of atta."
  },
  "outcomes": [

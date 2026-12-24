@@ -3,12 +3,14 @@
  "title": "Day and night: how the spinning Earth makes them",
  "level": 3,
  "summary": {
-  "text": "The Sun seems to cross the sky, but it is not really moving. So what makes day and night? In this lesson you will show day and night with a ball and a torch, follow a shadow stick, and swing a pendulum to see the Earth turn.",
+  "text": "Every evening the light goes and the dark comes. So where is the Sun at night, and what makes day and night? In this lesson you will show day and night with a ball and a torch, follow a shadow stick, and swing a pendulum to see the Earth turn.",
   "art": "A blue Earth ball lit from one side by a bright Sun, half in daylight and half in night, with a small curved arrow showing the spin and a tiny child standing on the line between light and dark."
  },
  "intro": {
-  "hook": "Right now, as you read this, you are moving faster than an aeroplane. You are not in a car or a train. You are sitting still. So how can that be?",
-  "text": "In most of India, the ground under your feet is moving at about 1,500 kilometres an hour. A passenger jet flies at about 900. Your house, the trees, the air and you all move together, so you feel nothing. When it is afternoon here, it is night for children in America. The Sun has not gone anywhere. Their side of the Earth is facing away from it. So why can't we feel the Earth spin, and how does the spin give us day and night?",
+  "hook": "At 9 at night it is dark outside your window. Call a cousin in America at that moment, and she is eating breakfast in bright sunshine. There is only one Sun, and she can see it while you cannot. So where is the Sun during our night? And what makes our day turn into night?",
+  "again": "When it is night here, it is a sunny morning for children in America, under the same Sun. Where is the Sun during our night? What makes day turn into night?",
+  "answer": "The Sun never stops shining, and it does not go away at night. It lights only the half of the Earth that faces it, and the other half is in the Earth's own shadow. The Earth spins once in about 24 hours. So each place is carried into the sunlight for the day, and out into the dark for the night. The Sun only seems to cross the sky, because our ground is turning.",
+  "text": "People have asked this for thousands of years, and they did not all agree. Today you will say your own idea first. Then you will test it in a dark room, with a ball and a torch. Later you will swing a weight on a string, as a scientist in Paris once did.",
   "art": "A child sitting still on a chair on a rooftop in an Indian town, with speed lines behind the whole town and a faint giant curve of the Earth below, the Sun low on one side."
  },
  "outcomes": [

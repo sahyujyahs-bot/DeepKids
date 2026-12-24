@@ -7,7 +7,9 @@
   "art": "A child's finger pushing the first of ten matchboxes standing on end in a line on a tiled floor. The first few have fallen, and the rest are still standing."
  },
  "intro": {
-  "hook": "Stand five books, matchboxes or dominoes on their ends in a row, a little apart. Push only the first one. What happens to the last one? You did not touch it. So what made it fall?",
+  "hook": "Stand five books, matchboxes or dominoes on their ends in a row, a little apart. Push only the first one. The last one falls too. You did not touch it. So what made it fall?",
+  "again": "You pushed only the first domino, but the last one fell too. What made the last one fall?",
+  "answer": "Your finger pushed only the first domino. Each domino fell onto the next one and passed on some of its energy, so each effect became the cause of the next. The last domino was knocked over by the one beside it. The push travels only if every link passes it on. When one gap is too wide, or one domino is taken out, the chain stops there.",
   "text": "Things around us happen because of something. A push makes a domino fall. Rain makes a puddle. Heat makes ice melt. In this lesson you test how far apart dominoes can be and still knock each other down. You send a push through a line of coins and watch only the last coin move. You also find out how people learned that flies come from eggs, and not from rotting meat.",
   "art": "Five matchboxes standing on end in a row on the floor. A finger is about to push the first one, and a dotted arrow runs along the row to the last one."
  },

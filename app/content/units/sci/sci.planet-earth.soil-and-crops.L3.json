@@ -7,8 +7,10 @@
   "art": "A child's cupped hands holding damp brown soil, with a few sand grains, a bit of dead leaf and a small pink earthworm showing, on a balcony with potted plants behind."
  },
  "intro": {
-  "hook": "Put a spoon of soil from a flower pot into a glass of water and stir it. Some grains sink at once. The water turns cloudy and stays cloudy. Small dark bits float on top. Why does soil come apart like this in water?",
-  "text": "Soil comes apart in water because it was never one thing. It is a mix of rock grains of different sizes and pieces of plants that were once alive. In this lesson you shake soil in a jar and watch it sort itself into layers. You find out how rock becomes sand and clay, how dead leaves become humus, and how earthworms mix it all. You also find out why different soils in India grow different crops.",
+  "hook": "Put a spoon of soil from a flower pot into a glass of water and stir it. Some grains sink at once. The water turns cloudy and stays cloudy. Small dark bits float on top. Why does one spoon of soil do three different things in water? What do you think each part is, and where did it come from?",
+  "again": "Stir soil into water. Some grains sink at once, the water stays cloudy, and dark bits float. Why does soil do three different things, and what is each part?",
+  "answer": "Soil is a mix, and each part behaves in its own way in water. Most of the solid part is rock, broken into grains of three sizes. Big, heavy sand grains sink in seconds, and smaller silt grains take many minutes. Clay grains are so tiny that they stay floating for a day, which keeps the water cloudy. The dark floating bits are dead plants, lighter than water, on their way to becoming humus.",
+  "text": " In this lesson you shake soil in a jar and watch it sort itself into layers. You find out how rock becomes sand and clay, how dead leaves become humus, and how earthworms mix it all. You also find out why different soils in India grow different crops.",
   "art": "A glass of water on a kitchen counter, half cloudy brown, with grains at the bottom and tiny dark bits floating at the top, and a steel spoon beside it."
  },
  "outcomes": [

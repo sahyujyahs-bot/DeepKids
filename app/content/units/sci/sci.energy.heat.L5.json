@@ -7,8 +7,10 @@
   "art": "An ice cube on a steel plate and an ice cube on a wooden board side by side on a table, with a child's hand hovering above and a room thermometer on the wall."
  },
  "intro": {
-  "hook": "Put one palm flat on a steel plate and the other palm on a wooden table or door. Both have been in this room for hours. Which feels colder? Now guess: are they at different temperatures?",
-  "text": "A thermometer would read the same on both. Yet your two hands disagree. One of them must be telling you about something other than temperature. Today you will find out what your skin senses. Then you will sort materials into those that hurry heat along and those that hold it back.",
+  "hook": "A steel plate and a wooden board have lain in the same room all night. A thermometer shows the same number on both. Put one palm on each. The steel feels colder. Why? Now think of an ice cube on each. Will the ice melt sooner on the steel, which feels colder, or on the wood? Why do you think so?",
+  "again": "Steel and wood in the same room are at the same temperature. Why does the steel feel colder? And on which one does an ice cube melt sooner, and why?",
+  "answer": "Your palm is warmer than both, so heat flows out of it into both. Steel is a conductor and carries your heat away quickly, so your skin cools fast. Wood is an insulator and takes heat slowly. The sensors in your skin report the temperature of the skin, not of the plate. Ice is colder than both, and steel brings heat to it faster, so in most homes the ice on steel melts first.",
+  "text": "Your two hands disagree about two things at one temperature. Today you will find out what your skin senses. Then you will sort materials into those that hurry heat along and those that hold it back.",
   "art": "A child with one palm on a steel plate and one on a wooden door, with a question mark over each hand and the same reading on two small thermometers."
  },
  "outcomes": [

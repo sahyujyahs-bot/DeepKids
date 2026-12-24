@@ -3,12 +3,14 @@
  "title": "Air resistance, water resistance and upthrust: why a parachute falls slowly and a steel ship floats",
  "level": 4,
  "summary": {
-  "text": "A ball of kitchen foil sinks in a bucket, yet the same foil opened into a little boat floats. So what changed? In this lesson you find the two ways that air and water push on things. They push back on anything moving through them and push up on anything sitting in them. You use these two pushes to explain parachutes, streamlined shapes, boats and balloons.",
+  "text": "A ball of kitchen foil sinks in a bucket, yet the same foil opened into a little boat floats. So what changed? In this lesson you feel what air and water do to the things in them. You measure it with a bottle of sand hanging from rubber bands. You use what you find to explain parachutes, streamlined shapes, boats and balloons.",
   "art": "A bucket of water seen from the side, with a crumpled foil ball lying at the bottom and a small foil boat floating at the top, and a child looking in."
  },
  "intro": {
-  "hook": "Hold a big sheet of newspaper flat against your chest and walk fast across the room. Let go of it as you walk. The paper stays on you. What is holding it there?",
-  "text": "Nothing you can see is holding the paper. The air in the room is. As you walk, you run into the air, and the air pushes back on the paper. Air and water do this to everything that moves through them. They also do a second thing that is harder to notice: they push upwards on everything that sits in them. Today you will feel both pushes with your own hands, and find out how big each one is.",
+  "hook": "Take two sheets of the same paper and crumple one into a ball. Drop both together, and the ball lands first. Now take two pieces of the same kitchen foil. Squeeze one into a tight ball and fold the other into a little boat. In a bucket of water, the ball goes to the bottom and the boat stays on top. Nothing was added and nothing was taken away. So why does changing only the shape change what happens?",
+  "again": "A flat sheet of paper falls more slowly than the same paper crumpled. A foil boat floats, and the same foil in a ball sinks. Why does changing only the shape change what happens?",
+  "answer": "Air pushes back on anything that moves through it. A flat sheet faces the air with a big area, so the air pushes back harder and the sheet falls slowly. Water pushes up on everything in it, as hard as the weight of the water pushed aside. A foil ball pushes aside very little water, so the push up is tiny. A foil boat pushes aside much more, until the push up equals the foil's weight.",
+  "text": "Today you will feel what air and water do to the things in them, with your own hands. You start with a big sheet of newspaper and a walk across the room. Later you hang a bottle of sand in water and watch what the water does to it.",
   "art": "A child walking quickly across a room with a sheet of newspaper pressed flat on the chest by the air, hands held away to the sides."
  },
  "outcomes": [

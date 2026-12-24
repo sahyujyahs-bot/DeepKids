@@ -3,12 +3,14 @@
  "title": "Magnets make electricity",
  "level": 4,
  "summary": {
-  "text": "Press a bicycle dynamo against the turning tyre and the lamp lights, with no cell anywhere. So where does the electricity come from? In this lesson you spin a small toy motor by hand and watch a tiny lamp called an LED. You find that a magnet makes an electric current in a coil of wire only while one of them is moving. Then you follow that one idea to the power stations of India, where steam, falling water and wind do the turning.",
+  "text": "Press a bicycle dynamo against the turning tyre and the lamp lights, with no cell anywhere. So where does the electricity come from? In this lesson you spin a small toy motor by hand and watch a tiny lamp called an LED. You find out when a magnet can make an electric current in a coil of wire, and when it cannot. Then you follow that one idea to the power stations of India, where steam, falling water and wind do the turning.",
   "art": "A bicycle back wheel with a bottle dynamo pressed on the tyre, a wire running to a glowing front lamp, and a child looking at the dynamo."
  },
  "intro": {
-  "hook": "A torch cell can light a small bulb. A fridge magnet can hold up a drawing. Could the magnet light the bulb? What would you have to do to it?",
-  "text": "A magnet lying beside a wire lights nothing, however long you wait. But about two hundred years ago, people found that a magnet does something new when it moves near a coil of wire. While it moves, an electric current runs in the wire. Most of the electricity in your home is made this way. Today you will make a little of it with your own hand, and find out what the magnet does and what it does not do.",
+  "hook": "Some bicycles have a lamp with no cell in it. A small wheel presses on the tyre, and inside its case there is a magnet. Ride fast, and the lamp is bright. Ride slowly, and it is dim. Stop, and the lamp goes dark, though the magnet is just as strong as before. So where does the lamp get its light? And why does it go out when the wheel stops?",
+  "again": "A bicycle lamp with a magnet and no cell is bright when you ride fast and dark when you stop. Where does the light come from, and why does it go out when the wheel stops?",
+  "answer": "A magnet makes a current in a coil of wire only while the magnet or the coil is moving. A magnet that stays still makes no current, however strong it is. The turning wheel spins the magnet past a coil, so a current runs to the lamp. Faster movement gives a bigger push, so the lamp is brighter. The light's energy comes from the rider's movement, and the dynamo only passes it on.",
+  "text": "A magnet lying beside a wire lights nothing, however long you wait. But about two hundred years ago, people found a way to make a magnet drive an electric current. Most of the electricity in your home is made this way. Today you will make a little of it with your own hand, and find out what the magnet does and what it does not do.",
   "art": "A child holding a torch cell in one hand and a fridge magnet in the other, with a small unlit bulb between them and a question mark above."
  },
  "outcomes": [

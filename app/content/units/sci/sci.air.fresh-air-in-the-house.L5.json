@@ -7,7 +7,9 @@
   "art": "A room drawn in cut-away with arrows of air coming in through a low window, rising, and leaving through a small ventilator near the ceiling."
  },
  "intro": {
-  "hook": "Look up at the walls of your home, close to the ceiling. Can you find a small opening there, perhaps with a grill, slats or a fan in it? It is too high to look out of and too small to climb through. So why did the builder put it there?",
+  "hook": "Look up at the walls of your home, close to the ceiling. Can you find a small opening there, perhaps with a grill, slats or a fan in it? It is too high to look out of and too small to climb through. So why did the builder put it there, and why so high up?",
+  "again": "Many homes have a small opening high on the wall, close to the ceiling. Why did the builder put it there, and why so high up?",
+  "answer": "Breathing, cooking and burning add carbon dioxide, water vapour, warmth, smells and smoke to the air of a room. Warm air is lighter than cool air, so the cooler air pushes it up and it collects under the ceiling. The opening is high so that this warm, used air can leave where it gathers. Cooler outside air then comes in lower down, through a window or under the door. This works when the room is warmer than the outside.",
   "text": "Many houses in India have a small opening high on the wall, called a ventilator. Kitchens and bathrooms nearly always have one. A window lets in light and a view. A ventilator gives neither. It is there for something you cannot see, moving in a direction you would not guess. Today you will find that direction for yourself.",
   "art": "A child standing in a room pointing up at a small grilled opening high on the wall above a window."
  },

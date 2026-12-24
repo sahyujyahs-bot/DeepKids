@@ -7,8 +7,10 @@
   "art": "A cut-away drawing of a city flat: ants by a kitchen crack, a gecko by a tube light, a crow on the window grill, a spider in a corner, and a girl eating a carrot at the table."
  },
  "intro": {
-  "hook": "Who lives in your home? Count everyone. Did you count the ants, the gecko and the spider?",
-  "text": "Most families count only the people. But many other animals live in a flat too. Ants live in tiny cracks, a gecko hides behind a cupboard, and a spider sits in a corner. In this lesson we find the animals in our home, and then we look at our own teeth.",
+  "hook": "After dark, a gecko waits on the wall near the tube light. A line of ants walks across the kitchen floor. A spider sits in a web in a quiet corner. Nobody put them there. Why is each animal in that place, and not somewhere else in your home?",
+  "again": "A gecko waits near the light, ants walk in the kitchen and a spider sits in a quiet corner. Why is each animal in that place?",
+  "answer": "Every animal has to eat food to live, so animals live where they can find food and stay safe. The gecko waits near the light because insects fly to the light, and a gecko eats insects. The ants live in cracks close to the crumbs in the kitchen. The spider's web is in a quiet corner where insects fly in. So one flat is home to many animals.",
+  "text": "People are not the only ones who live in a flat. Many other animals live there too. In this lesson we find the animals in our home, and then we look at our own teeth.",
   "art": "A girl standing in a kitchen doorway counting on her fingers, with an ant line on the wall, a gecko on the ceiling and a crow at the window."
  },
  "outcomes": [

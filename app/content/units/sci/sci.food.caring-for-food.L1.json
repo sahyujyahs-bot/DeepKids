@@ -3,12 +3,14 @@
  "title": "Caring for food: who made my meal, and why we do not waste it",
  "level": 1,
  "summary": {
-  "text": "Three spoons of rice are left on a plate. Where do they go, and who worked to bring them there? In this lesson you find out who grew, carried and cooked your food. You test a way to take only what you can eat. You learn how extra food can safely go to people, to other animals or back to the soil.",
+  "text": "Three spoons of rice are left on a plate. Where do they go, and how did they reach your plate? In this lesson you follow your food back to the field. You test a way to take only what you can eat. You learn how extra food can safely go to people, to other animals or back to the soil.",
   "art": "A steel plate with a small heap of rice and dal, and thin lines leading from it to a paddy field, a lorry, a shop and a cooking pot."
  },
  "intro": {
-  "hook": "Look at one grain of cooked rice, or one crumb of roti or bread. How many people do you think touched it before you did?",
-  "text": "Hold the grain or crumb on your finger. Somebody grew it. Somebody carried it. Somebody sold it, and somebody cooked it. Today you will follow your food back to the field. Then you will find out what happens to food that nobody eats.",
+  "hook": "Dinner is over. A little rice is still on a plate, and it goes down the drain when the plate is washed. It was only a little rice. Yet many families say that no food should be thrown away. Why does a little leftover rice matter so much?",
+  "again": "Why does a little leftover rice matter so much?",
+  "answer": "A spoon of rice has many helpers, from the farmer to the cook. The rice plant also needed the Sun, rain, soil and small living beings. When good food is thrown away, all that work does not feed the people it was grown for. Small leftovers add up: three spoons a day for thirty days fill a big pot. Taking a small helping first, then a second one if you are still hungry, helps you take only what you can eat.",
+  "text": " Today you will follow your food back to the field. Then you will find out what happens to food that nobody eats.",
   "art": "A child's finger holding one grain of rice, with small faces of a farmer, a lorry driver, a shopkeeper and a cook around it."
  },
  "outcomes": [

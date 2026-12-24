@@ -7,8 +7,10 @@
   "art": "A child pulling two linked rubber bands hooked to a door handle, with a ruler held beside the bands and equal arrows pointing both ways."
  },
  "intro": {
-  "hook": "Press your palms together in front of your chest and push. Now make only your right hand push, and keep the left hand from pushing back at all. Can you do it?",
-  "text": "You cannot. The moment the right hand pushes, the left hand is pushing too, or the hands simply move away to the left. We usually talk as if one thing does the pushing and the other thing gets pushed. Your two palms show that this way of talking leaves something out. Today you will test this with rubber bands. Then you will ask what the test means for the biggest pair of words in science: cause and effect.",
+  "hook": "You are standing in a small boat, next to a jetty, the stone platform where boats stop. You step across onto the jetty. As you step, the boat slides away backward, behind you. You only wanted to go forward, and nobody pushed the boat. So what made the boat move back?",
+  "again": "When you step from a small boat onto a jetty, the boat slides backward. Nobody pushed the boat. What made it move back?",
+  "answer": "To step forward, your foot pushes the boat backward. Every push is between two things, and the boat pushes you forward just as hard, the opposite way. The two pushes act on two different things, so they do not cancel, and both things move. The boat is light, so the boat slides away fast. The same push moves a very heavy thing, like the Earth when you jump, far too little to see.",
+  "text": "We usually talk as if one thing does the pushing and the other thing gets pushed. Today you will test that way of talking, with two rubber bands and a ruler. Then you will ask what the test means for the biggest pair of words in science: cause and effect.",
   "art": "Two palms pressed together with one arrow on each hand, the same size, pointing at each other."
  },
  "outcomes": [

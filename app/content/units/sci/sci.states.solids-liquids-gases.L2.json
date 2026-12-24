@@ -7,8 +7,10 @@
   "art": "A glass tumbler with a bindi stuck on the side as a line, a tall thin bottle and a wide glass bowl, each holding the same amount of water at different heights, with an ice cube on a steel plate beside them."
  },
  "intro": {
-  "hook": "Fill a glass tumbler halfway with water. If you pour that water into a tall, thin bottle, will there be more water, less water, or the same?",
-  "text": "Many children say the thin bottle will have more, because the water will stand taller. Some say less. You are going to pour it and find out. Water can change its shape in a moment. An ice cube cannot. Why is that? This lesson answers that question, and you will test the answer yourself.",
+  "hook": "Pour a tumbler of water into a tall, thin bottle. The water slips in and stands tall. Pour it into a wide bowl, and it lies low and flat. Now try to push an ice cube into the thin bottle. It will not go in. But ice is frozen water. So why can water change its shape to fit anything, when ice cannot?",
+  "again": "Why can water change its shape to fit a bottle or a bowl, when an ice cube cannot?",
+  "answer": "Water is a liquid. A liquid has no shape of its own, so it flows and takes the shape of whatever holds it, and the amount stays the same. Ice is the same water as a solid, and a solid keeps its own shape. Everything is made of tiny particles. In ice they hold on tight and stay in their places, and in liquid water they stay close but slide past each other.",
+  "text": "When the water stands tall in the thin bottle, is there more water than before? Many children say yes, and some say less. You are going to pour it back and find out. You will also freeze water in a glove, and squeeze a bag of air.",
   "art": "A child holding a half-full glass tumbler over a tall thin bottle, with a thinking bubble showing the bottle full to the top."
  },
  "outcomes": [

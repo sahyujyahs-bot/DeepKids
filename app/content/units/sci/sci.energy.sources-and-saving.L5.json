@@ -3,12 +3,14 @@
  "title": "Energy sources and saving energy: where our energy comes from, what each source costs, and why the unit we do not use is the cleanest",
  "level": 5,
  "summary": {
-  "text": "Switch on a tube light: where did that light come from, and who paid for it besides the person who pays the bill? In this lesson you follow energy in a home back to its source. Coal, oil and gas finish once they are used, but sun, wind, water and biogas keep coming. You find that every source has a cost, often paid by someone far away. Then you see why saving a unit can do the work of making one.",
+  "text": "Switch on a tube light: where did that light come from, and who paid for it besides the person who pays the bill? In this lesson you follow energy in a home back to its source. Coal, oil and gas finish once they are used, but sun, wind, water and biogas keep coming. You ask what each source costs, and who pays. Then you look at what happens when a unit of electricity is saved.",
   "art": "A tube light in a small room with a thin line running from it out of the window to a coal mine, a dam, a wind turbine and the Sun."
  },
  "intro": {
-  "hook": "Rub your palms together fast for ten seconds. They get hot. Where did that heat come from? Follow it back one step at a time, as far as you can go.",
-  "text": "The heat came from your moving hands. The movement came from your muscles, and your muscles ran on your last meal. The meal was plants, or animals who ate plants, and the plants grew by catching sunlight. You have just traced an energy source. Every light, fan, bus and stove can be traced back in the same way. Today you will trace them, sort them, and ask what each one costs.",
+  "hook": "A fan is spinning in an empty room at home, and you switch it off. In your home, the only change is that the fan stops. But far away from your home, something else changes too. What changes far away when you switch off the fan? Who gains from it, and why?",
+  "again": "When you switch off a fan in an empty room, what changes far away from your home? Who gains from it, and why?",
+  "answer": "Electricity is made from another source at the moment it is used, and in India about seven units in ten come from burning coal. Only about a third of the coal's energy becomes electricity, so one unit saved at home saves about three units' worth of coal. Less coal burned means less soot and less carbon dioxide. Every way of making electricity has a cost that someone pays, often far away. A saved unit has no smoke, no dam and no mine.",
+  "text": "Rub your palms together fast for ten seconds, and they get hot. The heat came from your moving hands. The movement came from your muscles, and your muscles ran on your last meal. The meal was plants, or animals who ate plants, and the plants grew by catching sunlight. You have just traced an energy source. Every light, fan, bus and stove can be traced back in the same way. Today you will trace them, sort them, and ask what each one costs.",
   "art": "A child rubbing her palms, with small arrows leading back from the hands to a plate of idli, to a paddy field and to the Sun."
  },
  "outcomes": [

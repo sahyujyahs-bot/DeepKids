@@ -7,8 +7,10 @@
   "art": "A cut-away drawing of an Indian apartment building and its neem tree: a crow on a stick nest, pigeons on a ledge, a gecko by the tube light, an ant line on the wall, a squirrel on the wire and a child at the window with a notebook."
  },
  "intro": {
-  "hook": "Stand at a window or a door for one minute, very still. Count every animal you can see or hear. Do not forget the tiny ones. How many did you find?",
-  "text": "Most people say 'two or three'. Then they look again and find more: a crow on the wire, ants on the wall, a pigeon on the ledge above, a spider in the corner, a gecko asleep behind the calendar. We think animals live far away, in forests and zoos. But some of them live in our walls, our trees and our kitchens. Each one has their own day. They wake, eat, rest and hide at their own times. You can find those patterns by watching the same animal again and again.",
+  "hook": "The crows outside start calling at first light. The gecko on your wall comes out only after dark. The street dog in your lane sleeps through the hot afternoon. They all live in the same place. So why does each animal have their own time to be busy and their own time to rest?",
+  "again": "Crows are busy from first light, and a gecko comes out only after dark. Why does each animal have their own time to be busy and their own time to rest?",
+  "answer": "An animal's busy time is the time that helps them find food and stay safe. House geckos come out at night, when insects gather at our lights. Scientists think fruit bats fly at night partly because hawks and eagles hunt by day. In hot places many animals rest at noon, when the sun is fiercest. These repeated patterns are habits, and we find them only by watching an animal many times.",
+  "text": "Stand at a window for one minute and count the animals. Most people find two or three. Then they look again and find more: a crow on the wire, ants on the wall, a pigeon on the ledge above, a spider in the corner, a gecko asleep behind the calendar. We think animals live far away, in forests and zoos. But some of them live in our walls, our trees and our kitchens. Each one has their own day. They wake, eat, rest and hide at their own times. You can find those patterns by watching the same animal again and again.",
   "art": "A child at an open window, eyes wide, with small numbered circles drawn around a crow, an ant line, a pigeon, a spider web and a gecko."
  },
  "outcomes": [

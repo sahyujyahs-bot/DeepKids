@@ -3,12 +3,14 @@
  "title": "How the solar system was born: one spinning cloud that became the Sun, the planets and the ground under you",
  "level": 4,
  "summary": {
-  "text": "Pick up a stone: how old is it, and where was its material before there was an Earth? You roll sticky balls through puffed rice to see why a big clump grows faster than a small one. Then you follow a cloud of gas and dust from about 4.6 billion years ago. Its own gravity pulls it into a spinning disc, a Sun, eight planets, asteroids and comets. You also meet the evidence, which is rocks that fell from the sky, and what scientists still argue about, such as the Moon.",
+  "text": "Pick up a stone: how old is it, and where was its material before there was an Earth? You roll a small and a big sticky ball through puffed rice and count what each one gathers. Then you follow a cloud of gas and dust from about 4.6 billion years ago, as it becomes a Sun, eight planets, asteroids and comets. You also meet the evidence, which is rocks that fell from the sky, and what scientists still argue about, such as the Moon.",
   "art": "A wide flat disc of dust and gas seen at a slant, with a bright young Sun at the centre and small clumps growing in rings around it."
  },
  "intro": {
-  "hook": "Look at the floor, then think of the Moon, then think of the Sun. Three very different things. Could all three have been made from one cloud, on one long morning of the universe?",
-  "text": "Most of us think of the Earth as 'down here' and the sky as 'up there', as if they were two different kinds of place. Astronomers have found that the Sun, the Earth, the Moon and every planet were gathered from the same cloud at about the same time. Today you will see how gathering works with a sticky ball and a plate of puffed rice. Then you will follow the story, and check how anyone can know what happened long before there were people.",
+  "hook": "Stamp your foot on the floor. The ground is hard, and the Earth under it is a huge round ball. Astronomers say that long ago there was no Earth and no Sun. There was only a huge cloud of gas and dust, with grains smaller than grains of flour. Nobody pressed the dust together. So how could a thin cloud of gas and dust become a shining Sun, the planets and the hard ground under your foot?",
+  "again": "A thin cloud of gas and dust became a shining Sun, the planets and the hard ground under your foot. How could that happen with nobody to build them?",
+  "answer": "Gravity pulled the cloud in towards its own middle. As it shrank it spun faster and went flat, into a disc. Most of the gas piled up in the middle, was squeezed until very hot, and began to shine as the Sun. In the disc, dust grains stuck into lumps, though how lumps grew past pebble size is still argued. Bigger lumps have stronger gravity, so they gathered material faster and became planets.",
+  "text": "Most of us think of the Earth as 'down here' and the sky as 'up there', as if they were two different kinds of place. Astronomers have found that the Sun, the Earth, the Moon and every planet came from the same cloud at about the same time. Today you will roll a sticky ball over a plate of puffed rice. Then you will follow the story of the cloud, and check how anyone can know what happened long before there were people.",
   "art": "A child holding a small stone up against the evening sky, with the Moon and one bright planet above."
  },
  "outcomes": [

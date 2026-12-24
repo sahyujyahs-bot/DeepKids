@@ -7,8 +7,10 @@
   "art": "A phone ringing on the floor of a room, with curved sound lines passing through a wall to a neighbour holding their ears, and a pillow lying nearby."
  },
  "intro": {
-  "hook": "Cow dung spread on a field helps the crop grow. The same dung washed into a pond can leave the fish short of air. It is the same dung. So what makes something pollution?",
-  "text": "Ask your child to answer before you go on. Most of us think of pollution as bad things: smoke, plastic, dirty water. But the dung did not change between the field and the pond. What changed was where it went, how much arrived, and who was there to use it. Keep that puzzle in mind. Today you will test it with sound, the one kind of pollution that leaves nothing behind when it stops.",
+  "hook": "Cow dung spread on a field helps the crop grow. The same dung washed into a pond can leave the fish short of air. It is the same dung. So why is it good in one place and harmful in the other? What makes something pollution?",
+  "again": "Cow dung helps a crop grow on a field, but in a pond the same dung can harm the fish. Why? What makes something pollution?",
+  "answer": "Most things are not pollution in themselves. Air, water, soil and living beings can take in and change a certain amount of many things. In a pond, bacteria eat the waste and breathe the oxygen in the water as they work. When too much arrives, they use oxygen faster than the air can put it back, and the fish run short. So a thing becomes a pollutant when more arrives than the place can take in, or when nothing alive can break it down.",
+  "text": "Ask your child to answer before you go on.  Keep that puzzle in mind. Today you will test it with sound, the one kind of pollution that leaves nothing behind when it stops.",
   "art": "The same basket of cow dung shown twice: once being spread on a green field, once washing into a small pond with fish near the surface."
  },
  "outcomes": [

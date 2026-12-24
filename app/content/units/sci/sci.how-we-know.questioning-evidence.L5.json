@@ -7,7 +7,9 @@
   "art": "A child holding a thread with a key hanging over three upturned steel tumblers, with a second child standing behind a doorway out of sight."
  },
  "intro": {
-  "hook": "Someone tells you that a certain stone bracelet 'balances your energy', and that scientists are still debating it. How would you find out whether that is true? And how would you find out whether scientists really are debating it?",
+  "hook": "A seller holds up a stone bracelet. She says that it 'balances your energy', and that scientists are still debating it. Your aunt has worn one for a month and is sure that she feels better. Is that enough to show that the bracelet works? If not, how would you find out? And how would you find out whether scientists really are debating it?",
+  "again": "A seller says a stone bracelet 'balances your energy' and that scientists are still debating it. Someone who wears one is sure she feels better. Is that enough? If not, how would you find out whether it works, and whether scientists really are debating it?",
+  "answer": "Feeling sure is not enough, because what a person knows and hopes can change a result without their noticing. First make the claim exact, then test it blind, so that nobody in the room knows which bracelet is the real one. A result counts when strangers can repeat it. In a real debate both sides publish what they found and say what would change their view. Some debates are made up by people who gain from doubt.",
   "text": "Earlier lessons asked 'says who?' and 'is it cause or luck?'. This lesson goes to the hardest cases. Some claims use scientific words, show charts and name experts, and still are not science. Some true ideas were laughed at for years. Some arguments among scientists are real, and some are staged by people who gain from doubt. Nobody has a perfect test for telling these apart. There are good signs, though, and you can learn to use them, beginning with yourself.",
   "art": "A table with three objects: a stone bracelet with a glossy label, a newspaper cutting with a chart, and a plain notebook with a tally."
  },

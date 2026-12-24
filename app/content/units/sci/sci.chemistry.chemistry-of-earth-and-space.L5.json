@@ -3,12 +3,14 @@
  "title": "The chemistry of Earth and space: where the elements were made, molecules between the stars, and how atoms tell the Earth's age",
  "level": 5,
  "summary": {
-  "text": "The universe is almost all hydrogen and helium, yet the ground under your feet is mostly oxygen, silicon and iron. This lesson follows the elements from the first minutes of the universe, through stars, to the Earth. Stars build elements up to iron, and colliding neutron stars make gold. Cold clouds between the stars hold molecules, and meteorites carry carbon chemistry. Radioactive atoms work as clocks, and lead in a meteorite gives the Earth's age. The sea and the air stay steady because of balances, and scientists still argue about several claims.",
+  "text": "The universe is almost all hydrogen and helium, yet the ground under your feet is mostly oxygen, silicon and iron. This lesson follows the elements from the first minutes of the universe to the Earth. You find out where iron and gold were made, and how the Earth's age was measured. Cold clouds between the stars hold molecules, and meteorites carry carbon chemistry. The sea and the air stay steady because of balances, and scientists still argue about several claims.",
   "art": "A night sky with a glowing cloud of gas and stars above, and below it a cut-away of the Earth showing crust, mantle and a glowing iron core."
  },
  "intro": {
-  "hook": "Hold up a steel spoon. The iron in it is older than the Earth. How could anyone know that?",
-  "text": "You run two paper clocks side by side and read a hidden number of rounds from each. You colour a grid for what the universe is made of and set it beside the Earth. You follow starlight, radio waves and stones from the sky. The spoon's iron was dug from rock more than two hundred crore years old, and its atoms were built in stars that died before the Sun was born. By the end you can say how scientists know that, and how sure they are.",
+  "hook": "Hold up a steel spoon. The iron in it is older than the Earth itself. Where could that iron have come from? And how could anyone know?",
+  "again": "The iron in a steel spoon is older than the Earth. Where did the iron come from, and how could anyone know?",
+  "answer": "In its first minutes the universe made only hydrogen, helium and a trace of lithium. Iron was built later inside heavy stars, which exploded and threw it into space. The Sun and the Earth formed afterwards from that gas. Starlight carries dark lines that show which elements a star holds. The Earth's age is read from radioactive atoms in meteorites, and two such clocks that agree can be trusted.",
+  "text": "You run two paper clocks side by side and read a hidden number of rounds from each. You colour a grid for what the universe is made of and set it beside the Earth. You follow starlight, radio waves and stones from the sky. By the end you can say where the spoon's iron came from, how scientists know, and how sure they are.",
   "art": "A steel spoon held up against a window, with a faint star drawn inside its bowl."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A long paper strip marked 'one Sun-year' on a floor with a slightly shorter strip marked 'twelve Moon-months' beside it, a child pointing at the gap, and a wall calendar nearby."
  },
  "intro": {
-  "hook": "Think of a festival your family or a neighbour takes part in. On what date will it fall next year? Is it the same date as this year? How does anyone know?",
-  "text": "Some festivals keep the same date every year. Some slide a few weeks back and forth. Some travel right round the year. Nobody chose this to be confusing. Long before printed calendars, people fixed their festivals by the two great clocks they could all see: the Sun and the Moon. The trouble is that these two clocks do not keep time with each other. Today you will measure by how much, and then you will see what people across India and the world did about it.",
+  "hook": "Pongal comes on 14 or 15 January every year. Eid comes about 11 days earlier each year, so over the years it falls in the hot months, in the rains and in the cold months. Diwali moves too, but never by more than a few weeks. All three are kept every year, by people who watch their dates with care. So why does one festival stay on its date, one travel right round the year, and one move only a little?",
+  "again": "Pongal stays on its date, Eid travels right round the year, and Diwali moves only a little. Why do the three behave so differently?",
+  "answer": "People set festival dates by the Sun's year or by the Moon's months, and the two do not fit. Twelve Moon-months make about 354 days, which is about 11 days short of a year. Pongal follows a Sun calendar, so its date stays. Eid follows the Moon alone, so it comes about 11 days earlier each year. Diwali follows the Moon too, but an extra month is added every two or three years, so Diwali stays in its season.",
+  "text": "Nobody chose this to be confusing. Today you will find out what sets these dates. You will measure it yourself, with paper strips laid on the floor. Then you will see what people across India and the world did about it.",
   "art": "A wall calendar page with three festivals circled in different colours and arrows showing one staying put, one wobbling and one sliding backwards."
  },
  "outcomes": [

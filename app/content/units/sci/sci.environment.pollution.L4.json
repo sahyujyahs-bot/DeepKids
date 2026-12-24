@@ -7,8 +7,10 @@
   "art": "Five clear tumblers in a row on white paper, the first bright red, the next two fading to pink, the last two looking like plain water, with a small teaspoon between each pair."
  },
  "intro": {
-  "hook": "Two tumblers of water stand side by side. Both look exactly like water from the tap. Into one of them, someone stirred a spoonful of kewra essence. Can you tell which one, without tasting?",
-  "text": "Look as hard as you like, and the two look the same. Now bring each tumbler to your nose. One smells of flowers and the other of nothing. Your eyes could not find the difference, but your nose could. So when a river, a pond or a well 'looks clear', what has been checked, and what has not?",
+  "hook": "A drain pours dirty, coloured water into a wide river. A little way down, the colour has faded and the river looks clear again. Many people say the river has cleaned the dirt away. Where do you think the dirt has gone? Far down the river the water looks clean, yet people who often eat fish caught there fall ill. How could that happen?",
+  "again": "Dirty water flows into a wide river, and soon the river looks clear again. Where has the dirt gone? And how could people fall ill from eating fish caught far down the river, where the water looks clean?",
+  "answer": "Thinning does not destroy dirt. It spreads the same amount through more water, until the eyes can no longer find it. Dissolved things are too small to see, and no cloth or sand can catch them. Some pollutants, such as mercury, stay in a body and are hardly passed out. Small fish take them in and bigger fish keep even more, so those at the top of the food chain get the most.",
+  "text": "Try this with two tumblers of tap water. Ask someone to stir a spoonful of kewra essence into one of them while you look away. Look as hard as you like, and the two look the same. Now bring each tumbler to your nose. One smells of flowers and the other of nothing. Your eyes could not find the difference, but your nose could. So when a river, a pond or a well 'looks clear', what has been checked, and what has not?",
   "art": "Two identical clear tumblers on a kitchen counter, a small bottle of kewra essence and a teaspoon beside them, and a child leaning in to sniff one tumbler."
  },
  "outcomes": [

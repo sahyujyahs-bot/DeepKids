@@ -3,12 +3,14 @@
  "title": "Seasons: how plants, animals and people change through the year",
  "level": 3,
  "summary": {
-  "text": "Why is summer hotter than winter, and why do leaves turn yellow? In this lesson you will shine a torch straight and slanting to see how far its light spreads, find the hidden yellow in a green leaf, and play a game matching living things to seasons.",
+  "text": "Why is summer hotter than winter, and why do leaves turn yellow? In this lesson you will shine a torch straight and slanting to see how far its light spreads. You will also separate the colours of a green leaf on a paper strip, and play a game matching living things to seasons.",
   "art": "A round picture split into three parts: a hot summer street in Chennai with a mango seller and a neer mor pot, a monsoon street with umbrellas and frogs in a puddle, and a cool winter morning with a kolam, a shawl and ducks on a lake."
  },
  "intro": {
-  "hook": "A neem tree is dropping yellow leaves in March, the hottest, driest time of year. A week later, the same tree is covered in soft new leaves. Is the tree sick, or is she doing this on purpose?",
-  "text": "The neem tree is not sick. She is changing with the season, the way you change into cotton clothes in summer. In this lesson you look out of your window for signs of the season. You find a colour hiding inside a green leaf. You use a torch to see why summer sunlight is stronger. And you meet the koel, the frog, the pintail duck, the farmer and the fisher, who all change what they do as the year turns.",
+  "hook": "A neem tree is dropping yellow leaves in March, the hottest, driest time of year. A week later, the same tree is covered in soft new leaves. She is not dying. So why would a tree drop her leaves just when it is so hot and dry? And why do the leaves turn yellow before they fall?",
+  "again": "Why would a healthy tree drop her leaves in the hottest, driest time of year? And why do the leaves turn yellow before they fall?",
+  "answer": "Leaves lose water all the time, and in the hot, dry months the soil dries out. A big tree could lose more water than her roots can find, so she drops her leaves. Before a leaf falls, she breaks down the green and takes useful nutrients back into her branches. The yellow was in the leaf all along, hidden under the green. Animals and people also change with the season, to deal with the problem it brings.",
+  "text": "In this lesson you look out of your window for signs of the season. You separate the colours of a leaf on a paper strip. You use a torch to see why summer sunlight is stronger. And you meet the koel, the frog, the pintail duck, the farmer and the fisher, who all change what they do as the year turns.",
   "art": "A neem tree beside a block of flats, half her branches bare with yellow leaves falling and half with fresh light-green leaves and tiny white flowers, and a girl watching from a balcony."
  },
  "outcomes": [

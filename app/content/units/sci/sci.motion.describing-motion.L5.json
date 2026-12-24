@@ -7,8 +7,10 @@
   "art": "A grown-up holding a long string with four steel nuts tied along it above an upturned steel plate, and a child listening with a hand to one ear."
  },
  "intro": {
-  "hook": "A train timetable is a table of numbers. A railway controller turns it into slanting lines on a sheet of paper, and can then see at a glance where two trains will meet, hours before they do. How can a line on paper hold a journey?",
-  "text": "A line can hold a journey if one side of the paper stands for time and the other for distance. Then the slant of the line is the speed. Today you learn to read such lines. You also listen to a string of falling nuts, and from the sound you work out how things fall. The lesson before this one taught position, velocity and acceleration with dot trails. This one puts them on graphs, and takes them from a line to a floor to the open air.",
+  "hook": "Tie four steel nuts to a long string, with the same gap between each nut and the next. Hold the string up so that its bottom end just touches a steel plate on the floor, and let go. The nuts hit the plate one after another. But the clicks are not an even beat. Each click comes sooner than the one before. Why? And how would you have to space the nuts to hear an even beat?",
+  "again": "Four nuts tied to a string at equal gaps fall onto a plate, and the clicks come faster and faster. Why? And how would you space the nuts to hear an even beat?",
+  "answer": "A falling thing speeds up steadily all the way down. So in each equal stretch of time it covers more distance than in the one before: 1, 3, 5, then 7 parts. Nuts at equal gaps land closer and closer together in time. The total distances after 1, 2, 3 and 4 equal times are 1, 4, 9 and 16 parts. Nuts tied at those heights land at equal times, which gives an even beat.",
+  "text": "A railway controller draws each train's journey as a slanting line on paper. One side of the paper stands for time and the other for distance. Today you learn to read such lines. You also listen to a string of falling nuts, and from the sound you work out how things fall. The lesson before this one taught position, velocity and acceleration with dot trails. This one puts them on graphs, and takes them from a line to a floor to the open air.",
   "art": "A sheet of graph paper with several slanting lines crossing it, and small trains drawn at the ends of the lines."
  },
  "outcomes": [

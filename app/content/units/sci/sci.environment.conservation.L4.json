@@ -7,8 +7,10 @@
   "art": "A kitchen table with a glass jar of beans, a bowl of fish-shaped tokens beside a drawn pond, and a row of small paper seed packets."
  },
  "intro": {
-  "hook": "Fill a jar with beans. Take out 40, mark each with a dot, and shake them back in. Now scoop out 40 beans again. Only 6 have a dot. Without counting every bean, how many beans are in the jar?",
-  "text": "You can work it out. If 6 of the 40 beans in the second scoop have a dot, then about 6 out of every 40 beans in the jar have a dot. You marked 40 beans in all, and those 40 are about 6 out of every 40 in the jar. So the whole jar holds about 40 times 40 divided by 6 beans, which is about 270. Scientists use this method to count fish in a lake and tigers in a forest, where nobody can count every one. In this lesson you use it, and then you look at a harder question: if fish, grass and trees all grow back, why do they still run out?",
+  "hook": "A lake has fed a village for thousands of years. Every year people caught fish, and every year new young fish grew up to take their place. Then, within one lifetime, the lake is almost empty. The people stop fishing and wait. Many years later, the fish have still not come back. How can something that grows back by itself run out? And why might the lake stay empty even after people stop taking?",
+  "again": "Fish grow back by themselves. So how can a lake that fed a village for thousands of years run out of fish? And why might the fish not come back even after people stop fishing?",
+  "answer": "Fish grow back only at their own speed. The number of fish stays steady when the catch is no bigger than the number of young born. If people catch more than that year after year, the lake slowly empties. The young come from the adults who are left, so when too few adults remain, too few young are born. Then the fish may not return even after the catching stops, as with the cod off Newfoundland.",
+  "text": "Nobody can count every fish in a lake, or every tiger in a forest. In this lesson you learn how scientists count them without seeing them all, using a jar of beans. Then you run a village pond year by year, and see what happens to the fish.",
   "art": "A glass jar of dried chickpeas with a few beans marked with a dot, and a hand holding a cup of beans, three of them dotted."
  },
  "outcomes": [

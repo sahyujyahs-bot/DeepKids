@@ -3,12 +3,14 @@
  "title": "Exploring space: natural and man-made satellites, and how we learn about places we cannot visit",
  "level": 5,
  "summary": {
-  "text": "The Moon goes round the Earth, and so does the International Space Station. Nobody made the Moon and thousands of people made the station, yet both follow the same rule. In this lesson you find out why a satellite stays up, and what satellites do for people in India and everywhere. Then you find out how light, radio, weight and quake waves tell us about places nobody can stand on. You practise on a sealed jar, as space scientists practise on a sealed world.",
+  "text": "The Moon goes round the Earth, and so does the International Space Station. Nobody made the Moon and thousands of people made the station, yet both follow the same rule. In this lesson you find out why a satellite stays up, and what satellites do for people in India and everywhere. Then you find out how people learn about places nobody can stand on. You practise on a sealed jar, as space scientists practise on a sealed world.",
   "art": "A sealed jar on a table with a child listening to it, and above it a drawing of the Moon, a satellite and a radio dish joined by dotted lines."
  },
  "intro": {
-  "hook": "You are holding a sealed jar. You may not open it, look inside or taste what is in it. Can you find out what is in the jar? What would you try first?",
-  "text": "Space scientists face a sealed jar every day. Nobody can stand at the centre of the Earth. Nobody can stand on Venus, where the ground is hot enough to melt lead. Yet we know a great deal about both. This lesson has two halves. In the first you learn about satellites, the natural ones and the ones people build, and what they do for us. In the second you learn how people find out about places they cannot visit. Every such place sends out messages: its light, its pull, its radio echoes and its quakes. The skill is in reading them.",
+  "hook": "You are holding a sealed jar. You may not open it, look inside or taste what is in it. Now think of the centre of the Earth. Nobody has ever drilled deeper than about 12 kilometres, and the centre is 6,400 kilometres down. Nobody can go there. So how can anyone find out what is inside a place that cannot be opened or visited? And what would make you sure of the answer?",
+  "again": "How can anyone find out what is inside a place that nobody can open or visit? And what would make you sure of the answer?",
+  "answer": "A place nobody can visit still sends out clues, such as its pull, its quake waves and rocks that fall from it. One clue alone can fit more than one guess, as with the sealed jars. Weighing showed the Earth is much denser than surface rock, so something heavy lies deep inside. Quake waves showed a core with a liquid outer part and a solid centre. Weighing and listening agreed, and clues that agree give a better guess than any one clue.",
+  "text": "Space scientists face a sealed jar every day. Nobody can stand on Venus either, where the ground is hot enough to melt lead. Yet we know a great deal about Venus and about the centre of the Earth. This lesson has two halves. In the first you learn about satellites, the natural ones and the ones people build, and what they do for us. In the second you learn how people find out about places they cannot visit.",
   "art": "A girl holding a closed jar to her ear, with a Moon and a small satellite drawn in the window behind her."
  },
  "outcomes": [

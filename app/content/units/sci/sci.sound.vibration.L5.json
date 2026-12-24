@@ -7,8 +7,10 @@
   "art": "A child drawing a card along the teeth of a comb, with a row of separate dots on the left that crowd together into one smooth line on the right."
  },
  "intro": {
-  "hook": "Pluck a rubber band stretched over a steel tumbler. It hums, and it looks like a blur. Touch it with one finger, and the hum stops at once. What was the band doing while it hummed? And why did it keep doing it after your finger let go?",
-  "text": "The band was vibrating. It was moving back and forth far too quickly for your eyes to follow. In this lesson you slow that movement down until you can watch it. You turn separate ticks into a note with a comb. You work out how many pushes reach your ear each second. You make grains jump on a skin that nothing touches. You hear a spoon ring like a temple bell through a piece of string. By the end you can say what vibrates in a veena, a mridangam, a bansuri and your own throat.",
+  "hook": "Draw the edge of a card slowly along the teeth of a comb. Tick, tick, tick: you hear every tooth. Now draw the card along quickly. You no longer hear ticks. You hear one steady note. The comb and the card are the same as before. Why do separate ticks turn into one note when they come quickly? And what would you hear if they came faster still?",
+  "again": "A card drawn slowly along a comb gives separate ticks, and drawn quickly it gives one steady note. Why? And what would you hear if the ticks came faster still?",
+  "answer": "Each tooth bends the card and lets it snap back, and each snap gives the air one push. Above about 20 pushes a second, human ears stop hearing them one by one and hear a steady note. Faster pushes give a higher note. A string, a drum skin or the air in a flute makes a note the same way, with one push for every vibration.",
+  "text": "A thing that hums is moving back and forth, far too quickly for your eyes to follow. In this lesson you slow that movement down until you can watch it. You make grains jump on a skin that nothing touches. You hear a spoon ring like a temple bell through a piece of string. By the end you can say what vibrates in a veena, a mridangam, a bansuri and your own throat.",
   "art": "A rubber band stretched over the open mouth of a steel tumbler, drawn as a blur that is widest in the middle, with a child's finger about to touch it."
  },
  "outcomes": [

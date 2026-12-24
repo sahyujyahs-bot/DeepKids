@@ -7,7 +7,9 @@
   "art": "Two glasses of muddy water side by side: one still cloudy brown, the other clear with a layer of brown mud at the bottom and a small white phitkari crystal next to it. Behind them, a girl pours rice-washing water from a bowl into a potted tulsi plant."
  },
  "intro": {
-  "hook": "Stir a spoon of soil into a glass of water and leave it on the table. The sand sinks in seconds. But the water above it can stay cloudy all day. Clay is heavier than water, so why doesn't it sink?",
+  "hook": "Stir a spoon of soil into a glass of water and leave it on the table. The sand sinks in seconds. But the water above it can stay cloudy all day. The cloudy part is tiny bits of soil, and they are heavier than water too. So why do they not sink like the sand? And what would have to happen for them to sink?",
+  "again": "In a glass of muddy water the sand sinks in seconds, but the cloudy part can stay up all day. Why does it not sink? And what would have to happen for it to sink?",
+  "answer": "The smaller a bit is, the more slowly it sinks, because the water slows it down. Clay bits are so tiny that they can stay floating for a day or more. Each clay bit carries the same kind of electric charge, so the bits push each other away and never clump. Phitkari cancels the charges, so the bits stick together into bigger clumps called flocs. The flocs are big enough to sink.",
   "text": "Barbers and grandmothers across India keep a white crystal called phitkari, or padikaram in Tamil. In this lesson you rub a little of it in muddy water and watch what happens to the cloudiness. You find out why the tiniest bits of dirt stay up, and how cities clean river water for millions of homes. Then you look at your own home and find where clean water is lost, and how to use it twice.",
   "art": "A child's hand holding a glass of cloudy brown water up to a window, with a few grains of sand already lying at the bottom."
  },

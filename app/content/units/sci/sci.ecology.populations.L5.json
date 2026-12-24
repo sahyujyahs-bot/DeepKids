@@ -7,8 +7,10 @@
   "art": "A paper grid of 36 squares half filled with beans, a pair of dice beside it, and a hand-drawn line graph that rises steeply and then flattens."
  },
  "intro": {
-  "hook": "Put one grain of rice on the table today. Tomorrow put two, the next day four, and double it every day. On which day would you need more rice than a whole one-kilogram packet holds? Guess the day, and say why you think so.",
-  "text": "A one-kilogram packet holds roughly 50,000 grains. Most people guess a day far too late. In the first activity, Doubling Rice, you find the real day with real grains. Living beings multiply in the same doubling way. So here is the question for this lesson. If every living being can double, why is the world not buried in bacteria, or rats, or deer? What stops them, and at what number?",
+  "hook": "Two rats have young. Those young grow up and have young of their own. So a few rats become many, and many become very many. Rats have been doing this for a very long time. So why is the world not buried in rats? What stops their number from growing, and what decides where it stops?",
+  "again": "Every living being can multiply. So why is the world not buried in rats? What stops their number, and what decides where it stops?",
+  "answer": "Living beings multiply, but every one of them needs food, water and space. Growth stops at the first need that runs short. In a crowd each member gets less food, disease passes more easily and hunters gather, so births fall and deaths rise. The number settles near the largest number the place can keep alive, called the carrying capacity. No being chooses that number, and it moves with the seasons, the weather and what others do to the place.",
+  "text": "In the first activity, Doubling Rice, you put one grain on a square, two on the next and four on the next. You see how fast doubling grows. Living beings multiply in the same doubling way.",
   "art": "A child at a table placing rice grains in small heaps of 1, 2, 4 and 8, looking at an unopened packet of rice with a question mark above it."
  },
  "outcomes": [

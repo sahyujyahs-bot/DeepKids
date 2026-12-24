@@ -7,8 +7,10 @@
   "art": "A child kneeling by a bucket of water, floating a small square foil boat loaded with coins, with two earlier crumpled foil boats and a notebook of drawings beside the bucket."
  },
  "intro": {
-  "hook": "Here is a square of kitchen foil, as wide as your hand is long. Can you fold it into a boat that carries 20 coins without sinking? Most people's first boat sinks with far fewer. Why, and how do you make the next one better?",
-  "text": "Everything people make was designed by someone: your steel tumbler, your chappals, the bus and the Chandrayaan rocket. Designing means deciding what a thing is for, then planning how to make it do that job. Nobody gets it all right the first time. Engineers build, test, find the weak spot and improve. In this lesson you do exactly that, with a foil boat, a bucket of water and some coins.",
+  "hook": "You fold a boat from one square of kitchen foil and float it in a bucket. You put in coins, one at a time. After a few coins, the boat sinks. You have more foil. What would you do to make the next boat carry more coins? And how would you know which change helped?",
+  "again": "Your foil boat sinks after a few coins. What would you do to make the next boat carry more? And how would you know which change helped?",
+  "answer": "Watch closely where the water comes in first, because that place is the weak spot. Change one thing to fix it, such as taller walls for a low corner. Then test the new boat in the same way. If you change only one thing, you know what made the difference. Taller walls let a boat sink deeper and push aside more water before water spills in.",
+  "text": "Everything people make was designed by someone: your steel tumbler, your chappals, the bus and the Chandrayaan rocket. Designing means deciding what a thing is for, then planning how to make it do that job. In this lesson you work the way engineers do, with a foil boat, a bucket of water and some coins.",
   "art": "A square of shiny foil on a kitchen table next to a small heap of one-rupee coins and a steel bucket of water."
  },
  "outcomes": [

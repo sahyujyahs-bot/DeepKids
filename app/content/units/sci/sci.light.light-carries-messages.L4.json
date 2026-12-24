@@ -7,8 +7,10 @@
   "art": "A child flashing a torch across a dim room to a grown-up holding a paper code sheet, with a thin glowing glass thread running along the bottom of the picture under a drawn sea."
  },
  "intro": {
-  "hook": "Switch a torch on and off three times. Now ask the person beside you what you just said. If they cannot tell you, what was missing: more light, or something else?",
-  "text": "A flash of light reaches the other person's eyes in far less than a blink. But a flash alone says nothing. Before light can carry a message, the sender and the receiver have to agree what each pattern of flashes will mean. That agreement is called a code. Today you will make two codes, test them against each other, and then see how the same trick carries the internet.",
+  "hook": "A torch can do only two things. It can be on, or it can be off. Yet sailors have sent whole sentences from one ship to another at night, with nothing but a lamp. How can a light that is only on or off say a whole word? And what must the person watching already have, to be able to read it?",
+  "again": "All a torch can do is be on or be off. How can it say a whole word? And what must the person watching already have, to read it?",
+  "answer": "A flash alone says nothing. The sender and the receiver must first agree what each pattern of flashes means, and that shared list is a code. On and off are enough, because each extra place in a row doubles the number of patterns, and five places give 32. The light carries only the pattern, and the code turns it into meaning. Read with a different code sheet, the same flashes spell something else.",
+  "text": "A flash of light reaches the other person's eyes in far less than a blink. Today you will send a word across a room with a torch, in two different ways. You will find out which way is quicker, and which gets more letters across correctly. Then you will see how flashes of light carry the internet.",
   "art": "Two people at opposite ends of a room, one with a torch and one with a pencil and a sheet of paper, and a row of short and long dashes of light drawn between them."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "Two steel tumblers of water on a sunny terrace, one standing in the open and one inside a black cardboard box with a clear lid and a foil flap tilted towards the Sun."
  },
  "intro": {
-  "hook": "Hold the back of your hand in a patch of sunlight for ten slow breaths. Then move your hand into the shade. Nothing touched your hand. So what warmed it, and where did the warmth go?",
-  "text": "Sunlight crossed 15 crore kilometres of empty space and ended its journey on your skin. There it turned into heat. In the shade the heat left your hand again, into the air. People, lizards, butterflies and plants all use this arriving energy. Today you will build a box that lets sunlight in easily and lets heat out slowly. Then you will ask an odd question about every hot thing you know. Is it hot because heat comes in fast, or because heat leaves slowly?",
+  "hook": "Two steel tumblers of water stand side by side in the noon sun. One is out in the open. The other stands inside a black box with a clear lid. After an hour the water in the open is only warm, and the water in the box is hot. Nothing burns in the box, and no wire goes to it. So why did the same sunshine make the water in the box so much hotter?",
+  "again": "Two tumblers of water stand in the same sun, one in the open and one in a black box with a clear lid. Nothing burns in the box. Why does the water in the box get so much hotter?",
+  "answer": "The box adds no heat of its own. Sunlight turns into heat where it is absorbed, and the black inside absorbs nearly all the light. A thing gets hotter only while heat comes in faster than it leaves. In the open, moving air carries heat away, so the water soon stops getting hotter. In the box, the clear lid holds the warmed air in and the walls slow the heat's way out.",
+  "text": "Sunlight crosses 15 crore kilometres of empty space before it lands on the two tumblers. People, lizards, butterflies and plants all use this arriving energy. Today you will build a sun box of your own and test it against the open Sun.",
   "art": "A child's hand held in a bright patch of sunlight on a floor, with the other hand resting in the shade beside it."
  },
  "outcomes": [

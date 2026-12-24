@@ -7,8 +7,10 @@
   "art": "A girl holding a cloth bag of rice with her elbow bent, and a see-through view of her arm showing the upper arm bone, the two forearm bones and one muscle joined to the forearm close to the elbow."
  },
  "intro": {
-  "hook": "Bend your elbow and hold a 1 kilogram bag of rice in your hand. How hard is the muscle in your upper arm pulling: with 1 kilogram of force, with less, or with more?",
-  "text": "Most people guess 1 kilogram. The real answer is about 8 kilograms. The reason is the place where the muscle is joined to the bone. In this lesson you build a ruler arm and measure what changes when the muscle is tied in different places. You name twelve bones on a real body. You freeze one slab of plain ice and one slab of ice with torn paper inside, and drop them, to find out why a bone does not shatter like chalk. You also meet animals who wear their skeleton on the outside, and animals who have no hard skeleton at all.",
+  "hook": "Bend your elbow and hold a 1 kilogram bag of rice in your hand. To hold it there, the muscle in your upper arm has to pull with about 8 kilograms of force. Why does the muscle have to pull so much harder than the bag weighs? And what could your body gain from working this way?",
+  "again": "To hold a 1 kilogram bag of rice, the muscle in your upper arm pulls with about 8 kilograms of force. Why so much harder than the bag weighs? And what does the body gain from it?",
+  "answer": "Your forearm is a lever that turns at the elbow. The muscle is joined to the forearm close to the elbow, and the bag is far away in the hand. The hand is about 8 times as far from the elbow, so the muscle must pull about 8 times as hard. In return, a short pull moves the hand about 8 times as far and as fast. Muscles are strong but can shorten only a little.",
+  "text": "In this lesson you build a ruler arm and measure what changes when the muscle is tied in different places. You name twelve bones on a real body. You freeze one slab of plain ice and one slab of ice with torn paper inside, and drop them, to find out why a bone does not shatter like chalk. You also meet animals who wear their skeleton on the outside, and animals who have no hard skeleton at all.",
   "art": "A wooden ruler lying on a table as a model forearm, with a finger pressing one end, a stack of coins taped to the other end, and a rubber band lifting the ruler near the pressed end."
  },
  "outcomes": [

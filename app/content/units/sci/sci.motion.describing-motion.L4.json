@@ -7,8 +7,10 @@
   "art": "A steel tumbler of water on a towel being pulled along a table, shown three times: water tilted back at the start, flat in the middle and tilted forward at the stop."
  },
  "intro": {
-  "hook": "A friend phones and says, 'I saw a kite in the sky.' What three questions would you ask to know exactly what the kite was doing?",
-  "text": "You would probably ask where the kite was, how fast it was going and which way. Those three questions describe any motion at one moment. There is a fourth question that matters just as much: was any of that changing? A kite that hangs steady and a kite that dives are doing very different things. Today you will learn the exact word that goes with each question. You will also test which of them can be sensed from inside a moving thing.",
+  "hook": "You are in a bus on a smooth, straight road, with your eyes shut. For a while you can hardly tell that the bus is moving at all. Then the driver brakes, and you tip forward. At a bend you are pressed to one side. But you were moving the whole time. So why do you feel the bus speed up, slow down and turn, and not feel it while it moves steadily?",
+  "again": "In a bus you feel the starting, the braking and the bends, but not the steady moving in between. Why?",
+  "answer": "Velocity is speed together with direction. Speeding up, slowing down and turning all change the velocity, and a change of velocity is called acceleration. A body can sense acceleration and cannot sense steady velocity. In your inner ear, tiny crystals lag and bend sensing hairs when your velocity changes. At steady velocity nothing lags, just as when you sit still, so the two feel the same.",
+  "text": "A friend phones to say there was a kite in the sky. To know exactly what the kite was doing, you would probably ask where the kite was, how fast it was going and which way. Those three questions describe any motion at one moment. There is a fourth question that matters just as much: was any of that changing? A kite that hangs steady and a kite that dives are doing very different things. Today you will learn the exact word that goes with each question. You will also test which of them can be sensed from inside a moving thing.",
   "art": "A kite in the sky over rooftops with four small labels around it: where? how fast? which way? is it changing?"
  },
  "outcomes": [

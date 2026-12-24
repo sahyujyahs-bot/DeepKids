@@ -7,8 +7,10 @@
   "art": "Three small scenes side by side: a platypus curled round two small eggs in a burrow, a long dark fish with her mouth at the surface of a muddy tank making a ring on the water, and a crow on a window grill with the faint outline of a small feathered dinosaur behind her."
  },
  "intro": {
-  "hook": "Which came first in the history of animals: lungs or legs? And which came first: milk, or babies born without an egg? Say what you think, and why.",
-  "text": "Many people guess that lungs and legs arrived together, when animals first moved onto land. Many also guess that birth came before milk. In the first activity, the Feature Ladder, you tick the features of seven animals and read the order from your own table. Two animals settle the question: a fish with lungs and a mammal who lays eggs. Then you test why a fish would ever need to breathe air.",
+  "hook": "A platypus is covered in fur, and she feeds her babies milk, as a cow or a cat does. But her babies hatch out of eggs, as a crow's or a crocodile's do. Mothers with fur and milk nearly always give birth to their babies. So how could one animal come to have fur and milk, and still lay eggs? What does that tell you about how mammals came to be the way they are?",
+  "again": "A platypus has fur and milk, and still lays eggs. How could one animal come to have both? What does that tell you about how mammals got their features?",
+  "answer": "The features of a group did not arrive together, but one at a time over millions of years. The early ancestors of all mammals laid eggs, and milk began in those egg-laying ancestors. The branch that leads to the platypus split off then, and kept the old way of having young. On the other branch, much later, the eggs came to be kept inside the mother. So the platypus is no mixture of two animals, and milk is older than birth without an egg.",
+  "text": "In the first activity, the Feature Ladder, you tick the features of seven animals, and look at the shape the ticks make in your table. Then you test why a fish would ever need to breathe air.",
   "art": "A child at a table with a sheet of paper ruled into a table, with small drawings of a carp, a lungfish, a frog, a crocodile, a pigeon, a platypus and a cow down the side."
  },
  "outcomes": [

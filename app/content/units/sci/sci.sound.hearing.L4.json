@@ -7,8 +7,10 @@
   "art": "A girl sitting blindfolded in the middle of a room pointing at a spoon being clinked on a steel katori, with two faint curved lines from the katori reaching her two ears at slightly different lengths."
  },
  "intro": {
-  "hook": "Close your eyes. A friend claps somewhere in the room. Without peeking, point to where the clap came from. Now cover one ear with a cap or your hand and try again. Which time do you point better, and why?",
-  "text": "With two ears open, you point well. With one ear covered, you miss by a lot. A sound is just a wave in the air, and it carries no label that says where it came from. Your brain works out the place by comparing what the two ears hear. In this lesson you test that yourself. You also find out why a loud sound can hide a quiet one, how the inner ear sorts high and low notes, how hearing aids and signing help people who hear less, and how other animals hear with their knees, their antennae and their jaws.",
+  "hook": "Close your eyes. A friend claps somewhere in the room, and you point straight at the clap. Now cover one ear with your hand, and your friend claps again from a new place. You hear the clap clearly with your open ear, but this time your finger misses by a lot. One ear is enough to hear a clap. So why do you need two ears to tell where it came from?",
+  "again": "One ear is enough to hear a clap. So why do you need two ears to tell where the clap came from?",
+  "answer": "A sound from one side reaches the nearer ear a tiny moment earlier, and a little louder, than the far ear. The brain compares the two ears and works out the direction from those two differences. With one ear covered, the brain has nothing to compare, so it has to guess. A sound straight in front or straight behind reaches both ears together and equally loudly. That is why those two places are easy to mix up.",
+  "text": "In this lesson you test it yourself, with a spoon, a katori and your eyes shut. You also find out why a loud sound can hide a quiet one, how the inner ear sorts high and low notes, how hearing aids and signing help people who hear less, and how other animals hear with their knees, their antennae and their jaws.",
   "art": "A child in the middle of a room with a scarf over her eyes, one ear covered by a cap, pointing in the wrong direction while a parent stands to her left holding a steel katori and spoon."
  },
  "outcomes": [

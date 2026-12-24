@@ -7,8 +7,10 @@
   "art": "A strip of paper taped to a door frame with a blue pencil line and a slightly higher red line, a hardback book and a ruler beside it, and a girl in a nightdress standing against the frame."
  },
  "intro": {
-  "hook": "Are you the same height at bedtime as when you wake up in the morning?",
-  "text": "Find a shirt or frock you wore three years ago. Try it on. The sleeves stop above your wrists, and it feels tight. You grew, but you never saw yourself growing. Growing happens too slowly to watch. So people measure, and write the numbers down. In this lesson you learn how a body grows from a baby to a grown-up. You also learn to measure yourself carefully. Then you test a strange idea: that you are taller in the morning.",
+  "hook": "Find a shirt or frock that you wore three years ago, and hold it against you. It is far too small now. There is more of you today than there was then. Where did the extra you come from? And why did you never see yourself growing?",
+  "again": "You are bigger than you were three years ago. Where did the extra you come from? And why did you never see yourself growing?",
+  "answer": "A body builds new bone and muscle out of food, such as milk, dal, ragi and greens. Sleep, good health and care help the body grow too. A child grows about 5 to 6 centimetres a year. That is only about one millimetre a week, which is far too slow to see. So people measure carefully, the same way each time, and compare the numbers.",
+  "text": " In this lesson you learn how a body grows from a baby to a grown-up. You also learn to measure yourself carefully. Then you test a strange idea: that you are taller in the morning.",
   "art": "A girl of 7 trying on a small frock from when she was 4, with the sleeves far above her wrists, laughing in front of a mirror."
  },
  "outcomes": [

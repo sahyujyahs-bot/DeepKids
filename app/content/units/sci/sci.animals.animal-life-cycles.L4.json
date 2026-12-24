@@ -7,7 +7,9 @@
   "art": "A long string laid across a floor with a tiny cut piece for a mouse at one end, a longer piece for an elephant, and the longest for a tortoise, each with a small animal card at the end."
  },
  "intro": {
-  "hook": "A grown mayfly may live for only a day. A hen lives for about eight years. A giant tortoise can live for more than a hundred years. They all began as an egg. Why do lives that start the same way end up so different in length?",
+  "hook": "A mother frog lays thousands of eggs in a pond and never looks after them. A mother elephant has one calf at a time, and she feeds and guards her calf for years. Yet ponds are not packed full of frogs, and elephants have not died out. How can two such different ways of having young both work?",
+  "again": "A frog has thousands of young and looks after none. An elephant has one calf and looks after her for years. How can both ways work?",
+  "answer": "What counts is how many young live long enough to have young of their own. A frog's eggs get no care, so most are lost to hunger and predators. An elephant guards and feeds her calf, so each calf has a much better chance. Where the number of animals stays steady, a mother leaves about two grown-up young either way. Biologists still argue about how well this simple idea fits real animals.",
   "text": "Every animal goes round a life cycle, from egg or birth, to growing up, to having young of their own. In this lesson you compare the cycles of mammals, birds, insects and amphibians. You lay out how long animals live on a piece of string, you play a dice game to test whether many young or few cared-for young leave more survivors, and you meet animals that live for a day and animals that live for centuries.",
   "art": "Three animals in a row: a mayfly on a reed, a hen on a doorstep and a giant tortoise in a garden, each with a small egg drawn in front of it."
  },

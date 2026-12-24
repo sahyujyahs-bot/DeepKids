@@ -3,12 +3,14 @@
  "title": "Moon phases and eclipses: how much of the Moon is lit, and where a shadow ends",
  "level": 5,
  "summary": {
-  "text": "The Moon's dark shadow only just reaches the Earth, and in some months it falls short. So why are total solar eclipses rare? In this lesson you will measure how much of a sock Moon is lit at seven places, and find where the dark shadow of a seed ends.",
+  "text": "Half the world can watch the Moon turn dim and red. But when the Moon covers the whole Sun, only people in one narrow strip of land see it. Why? In this lesson you will measure how much of a sock Moon is lit at seven places, and find where the dark shadow of a seed ends.",
   "art": "A table at night under one round bulb: a child lifts a peppercorn on a thin stick above white paper, and the small shadow below has a dark middle with a pale grey ring round it."
  },
  "intro": {
-  "hook": "The Sun is about 400 times as wide as the Moon. So how can the small Moon cover the whole Sun in a solar eclipse? And why does it sometimes leave a bright ring of Sun showing?",
-  "text": "In this lesson you answer both questions with a coin, a plate and a lamp. First you hide a steel plate behind a coin. Then you measure how much of a model Moon is lit at seven places on its path. You lift seeds under a lamp and find where each dark shadow ends. At the end you can say why eclipses are rare and why the eclipsed Moon turns red. You can also say how people measured the Earth with a shadow.",
+  "hook": "On some nights the full Moon slowly turns dim and red, for an hour or more. Everyone on the night side of the Earth can look up and see it. Now and then the Moon covers the whole Sun, and the day turns dark. But only the people in one narrow strip of land see that, and only for a few minutes. Why can half the world watch the first, and so few people the second?",
+  "again": "Half the world can watch the full Moon turn dim and red. But when the Moon covers the whole Sun, only people in one narrow strip of land see it. Why?",
+  "answer": "In sunlight, the dark part of a shadow is a cone that narrows and ends at a point. The Moon's dark shadow is about as long as the distance to the Earth, so only its tip touches the ground. Only people inside that small dark spot see the Sun fully covered. The Earth's dark shadow is far longer, and it is wider than the Moon where the Moon crosses it. That shadow falls on the Moon itself, so everyone on the night side sees it.",
+  "text": "In this lesson you work with a coin, a plate, a sock and a lamp. First you hide a steel plate behind a coin. Then you measure how much of a model Moon is lit at seven places on its path. You lift seeds under a lamp and find where each dark shadow ends. At the end you can say why eclipses are rare and why the eclipsed Moon turns red. You can also say how people measured the Earth with a shadow.",
   "art": "A child with one eye closed holding a coin at arm's length, so that the coin exactly covers a round steel plate propped on a shelf across the room."
  },
  "outcomes": [

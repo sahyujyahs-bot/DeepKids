@@ -3,12 +3,14 @@
  "title": "Looking after pets, street animals and visiting birds",
  "level": 2,
  "summary": {
-  "text": "On a hot afternoon a dog lies panting with their tongue hanging out. Is the dog only tired, or is that tongue doing a job? In this lesson you test how a wet cloth cools a tumbler of warm water, and find out what panting is for. You also learn the five things every pet needs, and how to be kind and safe with street animals. Last, you learn why wild birds do not belong in cages, how to help visiting birds, and when an animal needs a vet.",
+  "text": "On a hot afternoon a dog lies panting with their tongue hanging out. Is the dog only tired, or is that tongue doing a job? In this lesson you wrap one tumbler of warm water in a wet cloth and one in a dry cloth, to find what panting is for. You also learn the five things every pet needs, and how to be kind and safe with street animals. Last, you learn why wild birds do not belong in cages, how to help visiting birds, and when an animal needs a vet.",
   "art": "A dog panting in the shade beside a full steel water bowl, with a sparrow drinking from a shallow clay dish on a wall behind."
  },
  "intro": {
-  "hook": "Lick the back of your hand once. Now blow on the wet patch, and then blow on the dry skin beside it. Which spot feels cooler? Why would a wet spot feel cooler than a dry one?",
-  "text": "You have just done, in a small way, what a dog does on a hot day. Animals who live with people cannot open a tap, cook a meal or walk to a doctor. They depend on us to notice what they need. Today you will find out what those needs are, for a dog, a cat, a hen, a cow and a bird at your window. You will find that the list is very like your own.",
+  "hook": "It is a hot afternoon. A dog lies in the shade, breathing fast, with a long wet tongue hanging out. The dog has not been running. By evening the water bowl is empty, though on a cool day it stays half full. Why does a dog pant on a hot day? And why must the people of the home fill the bowl more often then?",
+  "again": "Why does a dog pant on a hot day? And why must the people who look after the dog give more water then?",
+  "answer": "When water dries from a wet surface, the water takes warmth away with it. A dog has thick fur and sweats only a little, through the pads of the paws. So the dog pants, and water drying from the wet tongue and mouth cools the dog down. Panting uses up water, so on hot days a dog needs much more water than usual. A pet cannot open a tap, so the people of the home must notice and fill the bowl.",
+  "text": " Animals who live with people cannot open a tap, cook a meal or walk to a doctor. They depend on us to notice what they need. Today you will find out what those needs are, for a dog, a cat, a hen, a cow and a bird at your window. You will find that the list is very like your own.",
   "art": "A child blowing on the back of their hand, with a panting dog sitting beside them."
  },
  "outcomes": [

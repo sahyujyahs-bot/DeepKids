@@ -3,12 +3,14 @@
  "title": "Living light: how fireflies and other living things make their own light",
  "level": 3,
  "summary": {
-  "text": "A firefly makes light, and it does not get hot. How does it do that? In this lesson you will snap a glow stick, test whether warmth changes its glow, tell made light from the stored light in glow-in-the-dark stars, and invent a deep-sea creature.",
+  "text": "A firefly makes light and does not get hot. How do they do that? In this lesson you will snap a glow stick, test whether warmth changes its glow, tell made light from the stored light in glow-in-the-dark stars, and invent a deep-sea creature.",
   "art": "A night scene split in three: fireflies blinking over a paddy field, green mushrooms glowing on a fallen bamboo, and a deep-sea anglerfish with a tiny lamp on their head."
  },
  "intro": {
-  "hook": "Switch off every light in the room tonight. Wait a little. Now snap a glow stick. It shines, but it has no battery, no wire and no flame. Where is its light coming from?",
-  "text": "On summer nights before the monsoon, the trees near Bhandardara in Maharashtra begin to sparkle. Thousands of tiny lights blink on and off. They are not lamps. They are fireflies, small beetles that make light inside their own bodies. Far away, deep in the sea, an anglerfish hangs a glowing lure in front of their mouth, in total darkness. How can a living thing make light? And what does the light do for them?",
+  "hook": "A candle flame is hot. So is the flame of a diya, and so is the glowing wire in an old bulb. But on a warm night a firefly glows, and the light comes from inside their own small body. How can a firefly make light without burning themself? And what do you think the light is for?",
+  "again": "A flame is hot, but a firefly glows from inside their own body. How can a firefly make light without burning themself? And what is the light for?",
+  "answer": "A firefly makes light by chemistry inside their body. A chemical called luciferin reacts with oxygen, and a helper called luciferase makes this happen fast. A large share of the energy comes out as light and very little as heat, so it is called cold light. A glow stick also makes light when two liquids mix, with no flame. Fireflies flash to find a partner of their own kind, and other living beings use light to catch food, hide or scare attackers.",
+  "text": "On summer nights before the monsoon, the trees near Bhandardara in Maharashtra begin to sparkle. Thousands of tiny lights blink on and off. They are not lamps. They are fireflies, small beetles that make light inside their own bodies. Far away, deep in the sea, an anglerfish hangs a glowing lure in front of their mouth, in total darkness. Today you snap a glow stick, test one in warm water and one in cold, and meet living beings who glow.",
   "art": "A dark tree full of hundreds of tiny yellow-green dots of light, with a child's hand holding a glowing stick in the foreground."
  },
  "outcomes": [

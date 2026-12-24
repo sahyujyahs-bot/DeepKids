@@ -7,8 +7,10 @@
   "art": "A child on a terrace at night with a grown-up, looking slightly to one side of a faint star cluster, with one bright steady planet low in the sky."
  },
  "intro": {
-  "hook": "On a clear night, find the faintest star you can. Stare right at it. Does it fade? Now look at a spot beside it, about the width of your fist at arm's length. Does the star come back?",
-  "text": "Stargazers have used this trick for hundreds of years. It works because the middle of your eye is built for bright daylight, and the parts round the middle are built for the dark. Today you test the trick indoors, where clouds cannot spoil it. Then you take it outside, to a window or a terrace with a grown-up. A city sky is enough for everything in this lesson. One rule comes first: never look at the Sun, not through thin cloud, sunglasses, binoculars or a phone.",
+  "hook": "On a clear night, find the faintest star you can. Stare right at it. For most people the star fades away. Now look at a spot beside it, about the width of your fist at arm's length. The star comes back. The star did not change. So why can you see a faint star better when you do not look straight at it?",
+  "again": "A faint star fades when you stare at it and comes back when you look a little to one side. Why?",
+  "answer": "The star does not change. The back of the eye has two kinds of light-catching cells. Cones work in bright light, and rods work in dim light. The very centre of your sight is packed with cones and has no rods, so a faint star's light is not caught there. Look a little to one side, and the light lands on rods.",
+  "text": "Stargazers have used this trick for hundreds of years.  Today you test the trick indoors, where clouds cannot spoil it. Then you take it outside, to a window or a terrace with a grown-up. A city sky is enough for everything in this lesson. One rule comes first: never look at the Sun, not through thin cloud, sunglasses, binoculars or a phone.",
   "art": "A child's face in the dark looking a little to the left, with a faint star to the right and an arrow showing the star's light entering the side of the eye."
  },
  "outcomes": [

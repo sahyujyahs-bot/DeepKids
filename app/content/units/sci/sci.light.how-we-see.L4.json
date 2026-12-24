@@ -7,8 +7,10 @@
   "art": "A child at a table holding one finger up in front of a plain wall, with two dotted copies of the finger showing where it seems to be with the left eye and the right eye."
  },
  "intro": {
-  "hook": "Hold one finger up at arm's length, in front of a plain wall. Close your left eye and look at the finger. Now open the left eye and close the right. What happened to your finger? Did the finger really move, or did something else change?",
-  "text": "The finger did not move. But each of your eyes looks from a slightly different place, so each gets a slightly different picture. Your brain joins the two into one, and it uses the difference to tell how far away things are. In this lesson you find out how light travels from the world to your eyes in straight lines. You build a lens that makes a picture of a window. Then you measure the jump, and find out how much of what you see is worked out and not simply seen.",
+  "hook": "Hold a pencil in each hand at arm's length, with the points facing each other. Close one eye, and try to bring the two points together so that they touch. It is harder than it sounds. Now try with both eyes open, and it is easy. One eye alone sees both pencils clearly. So why is it so much easier to tell how far away things are with two eyes?",
+  "again": "Why is it easier to tell how far away things are with two eyes than with one?",
+  "answer": "Your two eyes are a few centimetres apart, so each sees a slightly different picture. Between the two pictures, near things shift a lot and far things shift only a little. The brain uses the size of that shift to work out how far away things are. With one eye closed that quick difference is missing, so judging distance gets harder. One eye can still judge distance from other clues, such as size, overlap and moving the head.",
+  "text": "Here is one more thing to try. Hold one finger up at arm's length, in front of a plain wall. Look at the finger with one eye, then swap eyes, and watch what the finger seems to do. In this lesson you find out how light travels from the world to your eyes in straight lines. You build a lens that makes a picture of a window. Then you measure the jump, and find out how much of what you see is worked out and not simply seen.",
   "art": "Two panels of the same child's view, one with the left eye closed and one with the right eye closed, with a finger in different places against a wall."
  },
  "outcomes": [

@@ -15,7 +15,9 @@
   "art": "A kitchen shelf with a steel kadai with a wooden handle, a clay pot, a woollen tea cosy and a plastic raincoat on a hook, each with a small label arrow pointing to the part that does its job."
  },
  "intro": {
-  "hook": "Think of a kadai made of chocolate, an umbrella made of paper and a chappal made of glass. What would go wrong with each one?",
+  "hook": "Look at a pressure cooker in your kitchen. The body is metal, but the handles are plastic. Many pans are the same: a metal body with a wooden or plastic handle. Why did the makers not use one material for the whole thing? What would go badly with a cooker that was all metal, or one that was all plastic?",
+  "again": "A pressure cooker is metal, but its handles are plastic. Why is it not made of one material all over? What would go badly if it were?",
+  "answer": "A material is chosen because its properties suit the job. The body must carry heat quickly from flame to food, so it is metal, a good conductor. The handle must keep heat from your hand, so it is plastic or wood, which are insulators. An all-metal cooker would burn your hand, and an all-plastic one would heat the food far too slowly. No single material does everything, so most objects are made of several materials.",
   "text": "Somebody chose the material of every object in your home. They chose steel for your tumbler, cotton for your kurta and plastic for your bucket, because each suits its job. Some choices are surprising. Water left in a clay pot stays cooler than water left in a steel bottle in the same room. A woollen sweater does not make any heat at all. In this lesson you test materials the way an engineer does, and find out why each one is right for its job.",
   "art": "A child holding a chocolate kadai that is melting on a stove, a paper umbrella going soggy in the rain, and a glass chappal with a crack, all drawn as a funny three-panel cartoon."
  },

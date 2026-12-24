@@ -7,8 +7,10 @@
   "art": "A child lying on a mat with a paper boat on the tummy, a street dog beside the mat stretching with front legs forward."
  },
  "intro": {
-  "hook": "Put one hand on your tummy and one hand on your chest. Sit still and do nothing at all. Which hand moves?",
-  "text": "You did nothing, and still a hand moved. Air went into you and came out again. Your body did that by itself. Now take one big slow breath on purpose. This time you did it. Today you find out what breath and stretching do inside you, and why people in India have practised both for a very long time.",
+  "hook": "Take a big breath and hold it. Count slowly. Soon you just have to breathe again, even if you try hard not to. Now think of last night. You were fast asleep, and you went on breathing all night long. So who makes you breathe: you, or your body? Why do you think so?",
+  "again": "You can hold your breath for a little while, and you breathe all night without trying. So who makes you breathe: you, or your body?",
+  "answer": "Both do. Your body breathes by itself, even when you sleep or forget all about it. A small part at the bottom of your brain sends the signal for every breath. You can also step in for a short time, and breathe fast, breathe slowly or hold your breath. When you hold your breath too long, your body takes over again.",
+  "text": " Today you find out what breath and stretching do inside you, and why people in India have practised both for a very long time.",
   "art": "A child sitting cross-legged with one hand on the chest and one on the tummy, small arrows showing air going in at the nose."
  },
  "outcomes": [

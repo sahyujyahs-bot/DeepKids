@@ -7,8 +7,10 @@
   "art": "A girl kneeling beside a chopping board leaned on books, watching a paper cup roll off it and curve round on the tiled floor, while a bottle rolls straight on."
  },
  "intro": {
-  "hook": "Lean a tray on two books. Put a ball at the top and let go. Now put a book at the top and let go. What happens to each one?",
-  "text": "The ball rolled down. The book stayed where it was. Nobody pushed either of them, and both were on the same slope. So why did only the ball move? In this lesson you find out how toys move. Some roll, some bounce, some spin, and some wind up and go. You test each one with things from home.",
+  "hook": "Lean a tray on two books to make a slope. Put a ball at the top and let go. It runs down. Now put a book at the top and let go. It stays where it is. You did not push either of them. Why does the ball go down and the book stay? And what could make the book move too?",
+  "again": "On the same slope, a ball runs down and a book stays where it is. Nobody pushed either of them. Why does the ball go and the book stay? And what could make the book move too?",
+  "answer": "The ball is round where it touches the tray, so it can turn over and roll. The book has flat sides, so it cannot turn over, and it stays still. A steeper slope makes the book slide down, but the book does not roll. A push or a pull from your hand would also start the book moving.",
+  "text": " In this lesson you find out how toys move. Some roll, some bounce, some spin, and some wind up and go. You test each one with things from home.",
   "art": "A tray leaned on two books, a red ball rolling off the bottom and a picture book sitting still at the top."
  },
  "outcomes": [

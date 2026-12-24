@@ -7,8 +7,10 @@
   "art": "A night sky over a flat terrace, with faint pictures around the edge: a Babylonian clay tablet, a Greek stick and shadow, an Indian copper bowl floating in water, a Chinese star map and a Maya stone calendar."
  },
  "intro": {
-  "hook": "Close your eyes. Say 'now' when you think one minute has passed. A grown-up checks with a clock. Were you early or late? Before clocks, how did people know the time at night?",
-  "text": "Your own sense of time drifts, so people looked for something steadier. They found it in the sky. The Sun rises again every morning. The Moon grows full about every 29 and a half days. The seasons come round again every 365 days. People counted these repeats and made calendars. They made water clocks to count the hours between sunset and sunrise. In this lesson you make a sinking cup clock, test how steady it is, and meet the sky-watchers who taught the world to count time.",
+  "hook": "Shut your eyes and call out 'now' when you feel one minute is over. A grown-up checks with a clock. Were you early or late? Long ago, people in every part of the world chose the sky to count their time by: the Sun, the Moon and the stars. Why the sky, and not something nearer, like a heartbeat or water dripping from a pot? And when a clock they had made did not agree with the sky, which one did they trust, and why?",
+  "again": "Why did people everywhere count time by the sky, and not by something nearer, like a heartbeat or dripping water? And when a clock they had made did not agree with the sky, which one did they trust, and why?",
+  "answer": "The sky repeats very steadily: the day, the Moon's month of about 29 and a half days, and the year. Our own sense of time drifts, as the three guesses of a minute showed. A water clock drifts a little too, as the sinking cup did, and so do calculated tables. So people trusted the sky and corrected their clocks and calendars by it, as Parameshvara did by watching eclipses. Today atomic clocks are steadier still.",
+  "text": " In this lesson you make a sinking cup clock, test how steady it is, and meet the sky-watchers who taught the world to count time.",
   "art": "A child sitting with eyes closed on a sofa, and a mother beside her watching the seconds on a wall clock."
  },
  "outcomes": [

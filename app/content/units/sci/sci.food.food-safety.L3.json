@@ -13,8 +13,10 @@
   "art": "Three steel dabbas of dal water on a kitchen shelf: one closed, one open with a fly near it, one closed with a green leaf inside, and a girl with a notebook looking at them."
  },
  "intro": {
-  "hook": "Smell a spoon of fresh curd, then a spoon of curd left out for two days. What changed? Nobody added anything to it.",
-  "text": "Food goes bad even though nobody puts anything bad into it. Tiny living beings called microbes land on it from the air, from hands and from other food. In warm food they eat and multiply, and that is what you smell when food has gone bad. In this lesson you find out how families keep food safe, and you test it with three dabbas of dal water.",
+  "hook": "At night a pot of dal is fresh and tastes good. It is left on the kitchen counter through a hot night. By morning it smells sour and has froth on top. Nobody added anything to it. What turned the dal sour? And why would the same dal have stayed fresh much longer in a fridge?",
+  "again": "What turns dal sour when it is left out on a hot night? And why does it stay fresh much longer in a fridge?",
+  "answer": "Microbes are everywhere, and some land on food from the air, hands and flies. In warm, wet food they feed and multiply, and the gases and acids they make are the sour smell and froth. They multiply by splitting in two, so in a few hours a few become millions. Cold slows them down, so food in a fridge spoils much more slowly.",
+  "text": " In this lesson you find out how families keep food safe, and you test it with three dabbas of dal water.",
   "art": "A child holding two spoons of curd, one fresh and smooth, one older with a sour, watery look, sniffing from a little distance."
  },
  "outcomes": [

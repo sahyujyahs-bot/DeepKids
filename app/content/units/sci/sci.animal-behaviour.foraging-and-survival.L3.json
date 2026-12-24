@@ -7,8 +7,10 @@
   "art": "A sunny Indian forest meadow: a herd of spotted deer grazing under a tree full of grey langur monkeys, a tiger lying low in golden grass at the edge, and a brown nightjar sitting on dry leaves in the foreground."
  },
  "intro": {
-  "hook": "Cut 20 small strips from a newspaper and 20 from plain paper. Scatter them all over an open newspaper on the floor. Now pick up as many as you can in 20 seconds, one at a time. Which ones did you miss?",
-  "text": "Picking small strips off a newspaper is like what a bird does every day when she hunts insects on a tree. The insects stay alive only if the bird misses them. In this lesson you find out how animals find their food: by grazing, browsing, chasing, waiting and trapping. You also find out how prey animals stay alive, and why a body that is hidden in one place can be easy to see in another.",
+  "hook": "A moth lands on the trunk of a tree where hungry birds hunt all day. She does not rest at once. She walks a little and turns round, this way and that, and then she stops. After that she does not move at all until dark. Why does she turn about before she stops? And why does she keep so still all day?",
+  "again": "A moth turns about on a tree trunk before she rests, and then keeps still all day. Why does she turn about, and why does she keep so still?",
+  "answer": "A body is hidden only where her colour and pattern match the place she is in. The moth turns until her pattern lines up with the cracks in the bark. The same moth on a white wall would be easy to see. She keeps still because many hunters notice movement first, even when the colours match. Over many generations, prey who were easy to see were eaten more often, so colours that stay hidden became common.",
+  "text": "A bird hunts insects on a tree every day. The insects stay alive only if the bird misses them. In this lesson you find out how animals find their food: by grazing, browsing, chasing, waiting and trapping. You also find out how prey animals stay alive.",
   "art": "A child kneeling over a newspaper spread on a floor, quickly picking up small white paper strips, while strips cut from newspaper lie unnoticed all around her hand."
  },
  "outcomes": [

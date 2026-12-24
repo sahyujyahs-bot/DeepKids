@@ -7,8 +7,10 @@
   "art": "A long V-shaped card channel sagging between two piles of books, a marble rolling down one side towards a row of four marbles at the bottom, and the last marble starting up the other side."
  },
  "intro": {
-  "hook": "Rub your palms together hard for ten seconds. Now hold them against your cheeks. Where did that heat come from? And where will it be one minute from now?",
-  "text": "Your arms moved, and the movement became heat in your palms. In a minute the heat will have gone into your cheeks and the air. No energy was made, and none will be destroyed. But some of it went where you wanted, and some did not. Today you will learn to count both parts.",
+  "hook": "A marble rolls down a slope and hits a row of still marbles. The rolling marble stops, and the last marble in the row shoots off and climbs the slope on the far side. But it never climbs as high as the first marble started. With a longer row it climbs less again. Why does less come out at the far end than went in? And where is the rest?",
+  "again": "A marble hits a row of still marbles, and the last one climbs less high than the first one started. Why does less come out at the far end than went in? And where is the rest?",
+  "answer": "Energy is never used up, and the total stays the same. At every link of a chain the energy splits, so part goes on and part goes somewhere else. Each collision makes a click and heats the glass a tiny bit, so a longer row passes on less. The rest ends as heat in the air and the things around, spread too thinly to use again. Whether we call that heat waste comes from what we wanted.",
+  "text": "Today you will follow energy along a chain, link by link. You will learn to count how much gets through each link, and to find the rest.",
   "art": "A child rubbing palms together with small heat lines rising, then holding the palms to the cheeks."
  },
  "outcomes": [

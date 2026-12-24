@@ -3,12 +3,14 @@
  "title": "Enzymes: the molecules that change your food, starting in your mouth",
  "level": 4,
  "summary": {
-  "text": "Chew a mouthful of plain rice for two whole minutes without swallowing. Many people find that it slowly begins to taste a little sweet. Nobody added sugar, so where did the sweetness come from? In this lesson you stir a little of your own saliva into thick porridge and watch what happens to it in a katori. You find out that saliva holds enzymes, molecules who cut starch into sugar, and that enzymes like them run every living cell.",
+  "text": "Chew a mouthful of plain rice for two whole minutes without swallowing. Many people find that it slowly begins to taste a little sweet. Nobody added sugar, so where did the sweetness come from? In this lesson you stir a little of your own saliva into thick porridge and watch what happens to it in a katori. You find out what your saliva holds, and why every living cell needs workers of the same kind.",
   "art": "A child chewing with a thought bubble showing a long chain of beads being snipped into pairs, beside two katoris of porridge, one thick and one runny."
  },
  "intro": {
-  "hook": "A spoon that has been in someone's mouth is dipped back into a bowl of thick payasam or custard. An hour later the bowl has gone watery. Nobody added water. What did the spoon carry in?",
-  "text": "The spoon carried a trace of saliva. Saliva is the watery liquid your mouth makes all day. It wets food so that you can swallow. It also does something much more surprising: it changes what the food is made of. Today you will test this with your own saliva, in a katori, where you can watch it happen.",
+  "hook": "Take a mouthful of plain cooked rice, with no salt and no sugar in it. Chew it slowly for two whole minutes and do not swallow. Many people find that the rice slowly turns a little sweet. Nobody put sugar in your mouth. So how did plain rice turn sweet?",
+  "again": "Plain rice chewed for two minutes turns a little sweet, though nobody added sugar. How did that happen?",
+  "answer": "Rice is mostly starch, and a starch molecule is a long chain of sugar units. The chain is too big to fit the sweetness sensors on the tongue, so starch is not sweet. Saliva holds an enzyme called amylase, who cuts the chains into small sugars that do fit. So the sweetness was in the rice all along, locked up in the chains. An enzyme speeds up one chemical change and is not used up.",
+  "text": "Saliva is the watery liquid your mouth makes all day. It wets food so that you can swallow. Today you will test what else your own saliva can do, in a katori, where you can watch it happen.",
   "art": "A bowl of thick custard with a spoon standing in it, and the same bowl later with the spoon fallen over in thin liquid."
  },
  "outcomes": [

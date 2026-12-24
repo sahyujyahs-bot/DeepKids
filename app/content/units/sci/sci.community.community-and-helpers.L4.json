@@ -7,8 +7,10 @@
   "art": "A child handing a hundred rupee note to a shopkeeper for a bag of rice, with faint lines linking the note to a farmer, a lorry driver, a bank and many other people behind them."
  },
  "intro": {
-  "hook": "Look at the last thing you ate. Count the people whose work was needed before it reached your plate. Start with the person who cooked it, and keep going back.",
-  "text": "Most children stop counting at about five people and then see that the list has hardly begun. Someone grew the grain. Someone drove the lorry. Someone made the lorry's tyres. You have never met most of these people, and they have never met you. Yet they worked for you, and other people work for them. Today you will ask how this is possible. How do millions of strangers manage to feed, teach, heal and pay each other? Part of the answer is something you carry in your pocket.",
+  "hook": "Hold a hundred rupee note. It is a small piece of printed paper. You cannot eat it, wear it or cook with it. Yet a shopkeeper who has never seen you before will hand you a big bag of rice for it, and be glad to. Why does she give real rice to a stranger, for a piece of paper?",
+  "again": "Why does a shopkeeper give real rice to a stranger, for a hundred rupee note that is only printed paper?",
+  "answer": "The shopkeeper takes the note because she trusts that other people will take it from her. Money is anything that everyone in a community agrees to accept. In the Swap Market Test, tokens let all six traders get what they wanted, and one trader refusing them left another stuck. The tokens did not change, only the agreement did. Money lets people who rely on the work of strangers exchange it without finding a perfect swap partner.",
+  "text": "Now think of the last thing you ate. Count the people whose work was needed before it reached your plate. Most children stop at about five people and then see that the list has hardly begun. Someone grew the grain. Someone drove the lorry. Someone made the lorry's tyres. You have never met most of these people, and they have never met you. Yet they worked for you, and other people work for them. Today you will ask how this is possible. How do millions of strangers manage to feed, teach, heal and pay each other? Part of the answer is something you carry in your pocket.",
   "art": "A plate of idli with thin lines running out from it to small drawings of a farmer, a salt worker, a mill, a lorry, a shop and a kitchen."
  },
  "outcomes": [

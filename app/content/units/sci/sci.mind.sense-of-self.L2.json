@@ -3,11 +3,13 @@
  "title": "A sense of self: how your body knows its own touch, voice and likes",
  "level": 2,
  "summary": {
-  "text": "Why can you not tickle yourself? Your brain knows your own touch a moment before it lands. In this lesson you will run a fair tickle test, hear your own voice the way others hear it, and play a game about what is you and what is not.",
+  "text": "Why can you not tickle yourself? In this lesson you will run a fair tickle test and hear your own voice the way others hear it. You will also play a game about what is you and what is not.",
   "art": "A girl of 7 sitting on a mat, stroking the sole of her own bare foot with a feather and looking puzzled, while a family member holds another feather and smiles."
  },
  "intro": {
-  "hook": "Can you tickle yourself?",
+  "hook": "Most people cannot tickle themselves. But when someone else tickles the same spot in the same way, they squirm and laugh. It is the same foot, and the fingers do the same thing. So why does your own touch tickle so much less than someone else's?",
+  "again": "Why does your own touch tickle so much less than someone else's touch, on the same spot, done the same way?",
+  "answer": "When you move your hand, your brain sends a message to the muscles and keeps a copy. From the copy, your brain predicts the touch you will feel. When the touch comes just as predicted, your brain turns the feeling down. Someone else's touch cannot be predicted so well, so it feels stronger and tickles. This is one way your body tells your own touch from another's.",
   "text": "Take off one sock. Stroke the bottom of your foot gently with your own finger, five times. Now ask someone at home to do the same, the same way. Which one made you want to laugh? Keep your answer in mind. Soon you will test it properly.",
   "art": "A bare child's foot with a finger stroking the sole, and beside it a second picture of a grown-up's hand doing the same."
  },

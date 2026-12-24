@@ -3,12 +3,14 @@
  "title": "Expanding with heat: how a thermometer turns growth into a number, and why water breaks the rule",
  "level": 5,
  "summary": {
-  "text": "Mix a mug of ice-cold water with a mug of warm water, and the mixture is halfway between them in temperature. So should the liquid in a thermometer stand halfway between its cold mark and its warm mark? In this lesson you build a water thermometer in a steel bottle and test exactly that. You find out how people turned the swelling of a liquid into degrees, why different liquids give different answers, and why water is the worst of all. Then you follow water down to freezing, where it swells when almost everything else shrinks.",
+  "text": "Mix a mug of ice-cold water with a mug of warm water, and the mixture is halfway between them in temperature. So should the liquid in a thermometer stand halfway between its cold mark and its warm mark? In this lesson you build a water thermometer in a steel bottle and test exactly that. You find out how people put numbers on a thermometer, and why water is the worst liquid to fill one with. Then you follow water down to freezing, where it swells when almost everything else shrinks.",
   "art": "A plain steel bottle with a clear straw sealed into its mouth, standing in a bowl of water, with three marks on the straw labelled cold, mix and warm, the mix mark much nearer the cold mark."
  },
  "intro": {
-  "hook": "Touch a steel tumbler of tap water and say how hot the water is. Use a number if you can. Now ask someone else to do the same. Did you both say the same thing?",
-  "text": "Your hand can tell hotter from colder. Your hand cannot give a number that another hand will agree with. A thermometer can. But a thermometer has no skin to feel with. A thermometer only shows a liquid getting a little bigger. Today you will find out how a little swelling was turned into degrees, and what people had to decide along the way.",
+  "hook": "Touch a steel tumbler of tap water and say how hot the water is, as a number. Ask someone else to do the same. Your two numbers may be far apart. A thermometer has no skin to feel with. It is only a thin glass tube with a little coloured liquid inside. So how can a little liquid in a tube be turned into a number for how hot something is? And what would people have to agree on, so that every thermometer gives the same number?",
+  "again": "How can a little liquid in a glass tube be turned into a number for how hot something is? What do people have to agree on, so that every thermometer gives the same number?",
+  "answer": "A liquid grows a little when heated, and a very narrow tube makes that small growth easy to see. To turn the level into a number, people mark it at two fixed points that anyone can find, such as melting ice and boiling water. Then they divide the gap into equal steps called degrees. Equal steps are true only if the liquid grows evenly, and liquids do not all agree. So people also had to choose which substance to trust.",
+  "text": "Today you will build a water thermometer in a steel bottle. Then you will test whether the marks on it can be trusted.",
   "art": "Two children each touching the same steel tumbler and holding up different numbers of fingers."
  },
  "outcomes": [

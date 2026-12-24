@@ -7,7 +7,9 @@
   "art": "A steel tumbler of rice and a steel tumbler of water, both tilted the same way: the water's top is level and the rice's top is a slope."
  },
  "intro": {
-  "hook": "Pour a handful of rice slowly from one tumbler into another. Now pour water the same way. Both pour. Both take the shape of the tumbler. A book says a liquid is 'something that pours and takes the shape of its container'. By that rule rice is a liquid. Is the rule wrong, or is rice a liquid?",
+  "hook": "Pour a handful of rice slowly from one tumbler into another. Now pour water the same way. Both pour. Both take the shape of the tumbler. A book says a liquid is 'something that pours and takes the shape of its container'. Rice does both, and yet nobody calls rice a liquid. So what is the real difference between rice and water? What does water do that a pile of rice cannot?",
+  "again": "Rice pours and takes the shape of its tumbler, as water does. So what is the real difference between rice and water?",
+  "answer": "Rice is a crowd of small solids. Each grain keeps its own shape and volume, and the pile pours only because the grains tumble and slide over each other. Water at rest spreads flat, keeps a level top when its tumbler is tilted, and has no air gaps inside. A pile of rice stands in a heap, keeps a sloping top, and has air between the grains. So pouring alone cannot tell a liquid from grains.",
   "text": "Most people feel sure that rice is a solid, and they are right. But the usual rule cannot tell you why. To sort rice from water you need better tests than 'does it pour?'. You will find them today with things from the kitchen shelf. Along the way you will meet materials that pass some tests for a solid and some for a liquid. You will have to decide what to call them.",
   "art": "Two hands pouring rice from one steel tumbler into another, with a thin stream of grains in the air between them."
  },

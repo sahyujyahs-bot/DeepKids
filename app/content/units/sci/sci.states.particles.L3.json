@@ -3,12 +3,14 @@
  "title": "Particles: where sugar goes when it dissolves",
  "level": 3,
  "summary": {
-  "text": "You stir sugar into water and it vanishes. Is it still there? In this lesson you will weigh a glass before and after the sugar dissolves, find out whether a lump, grains or powder dissolves fastest, and draw where you think the sugar went.",
+  "text": "You stir sugar into water and it vanishes. Is it still there? In this lesson you will test in three ways whether the sugar is still there. You will find out whether a lump, grains or powder dissolves fastest, and draw where you think the sugar went.",
   "art": "A clear steel-rimmed glass of water with a spoon of sugar pouring in, and beside it a zoomed-in circle showing tiny round water particles with a few sugar particles spread among them."
  },
  "intro": {
-  "hook": "Drop a spoon of sugar into a clear glass of water and stir. In a minute the grains are gone, and the water looks just like plain water. Is the sugar still in there? If it is, where is it?",
-  "text": "Most people say the sugar has 'melted' or 'gone'. Neither is right. In this lesson you find out what really happens. You test it three ways: by tasting, by weighing, and by asking ants. You also find out that sugar, water and everything else are made of tiny pieces called particles, and why some sugar dissolves faster than other sugar.",
+  "hook": "Drop a spoon of sugar into a clear glass of water and stir. In a minute the grains are gone, and the water looks just like plain water. What has happened to the sugar? And how could you find out whether all of it is still in the glass?",
+  "again": "Sugar stirred into water can no longer be seen. What has happened to it, and how could you find out whether all of it is still there?",
+  "answer": "The sugar is still in the glass. Water particles pulled sugar particles off each grain, one by one, until the grain was gone. The sugar particles are now spread among the water particles, far too small to see, and each is still sugar. Weigh a closed bottle before and after the sugar dissolves, and the weight stays the same. The water also tastes sweet.",
+  "text": "Most people say the sugar has 'melted' or 'gone'. In this lesson you find out what really happens, and you test your idea in three different ways. You also find out what sugar, water and everything else are made of, and why some sugar dissolves faster than other sugar.",
   "art": "A child's face close to a clear glass of water, looking hard for the sugar that just disappeared, with a spoon still in the glass."
  },
  "outcomes": [

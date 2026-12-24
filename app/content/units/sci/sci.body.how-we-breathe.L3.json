@@ -7,8 +7,10 @@
   "art": "A child with one hand on her chest and one on her tummy, with a see-through drawing of the nose, windpipe and two lungs over her body."
  },
  "intro": {
-  "hook": "Put one hand flat on your tummy and one on your chest. Breathe in slowly through your nose. Which hand moved first? Now try to breathe in while you keep your tummy and chest perfectly still. Can you do it?",
-  "text": "You cannot take air in without something in your body moving. Something below your lungs moves down, and your ribs move out. Only then does air come in. Today you will find out which parts move, why moving them brings air in, and where that air goes once it is inside you.",
+  "hook": "Put one hand flat on your tummy and one on your chest. Breathe in slowly through your nose. Which hand moved first? You did not blow the air in, and nobody pumped it into you. So what makes the air go into your lungs? And why do your tummy and chest have to move for it to happen?",
+  "again": "When you breathe in, what makes the air go into your lungs? And why do your tummy and chest have to move?",
+  "answer": "A lung has no muscle that can make it bigger. The diaphragm under the lungs tightens and moves down, and the rib muscles lift the ribs, so the chest has more room. The air inside the lungs is then spread thinner and presses less. The air outside presses harder, so it is pushed in through the nose. To breathe out the muscles relax, the chest gets smaller, and some air is pushed out.",
+  "text": "Now try to breathe in while you keep your tummy and chest perfectly still. Today you will find out which parts move, why moving them brings air in, and where that air goes once it is inside you.",
   "art": "A child lying on a mat with a small paper boat on her tummy, the boat rising as she breathes in."
  },
  "outcomes": [

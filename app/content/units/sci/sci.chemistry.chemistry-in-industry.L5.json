@@ -7,7 +7,9 @@
   "art": "A sack of urea and a stalk of ripe paddy on one side, an old artillery shell on the other, and one small ammonia molecule drawn between them."
  },
  "intro": {
-  "hook": "Take one deep breath. Almost four-fifths of what you breathed in was nitrogen. Your body needs nitrogen for every muscle and every strand of DNA. So why can you not use any of the nitrogen in that breath?",
+  "hook": "About a hundred years ago, chemists made a new gas to keep refrigerators cold. It did not burn. It was safe to breathe. It passed every test that anyone tried. Yet in 1987 the countries of the world agreed to stop making it. How can something that passes every test, and does its job well, still turn out to do great harm?",
+  "again": "A new gas for refrigerators passed every test and did its job well. Many years later the world agreed to stop making it. How can something that passes every test still do great harm?",
+  "answer": "The gas was tested only at ground level, where it does nothing, and nobody asked where it would go afterwards. It drifts high up, where harsh sunlight splits it. Each freed chlorine atom destroys thousands of molecules of ozone, which shields the Earth from harsh sunlight. Whatever a factory makes goes somewhere, as extra fertiliser nitrogen goes into wells, rivers and the air. So chemists now ask what else comes out, and where everything will end up.",
   "text": "You start inside an ammonia plant and see why a reaction changes when it is a million times bigger. Then you follow nitrogen from the air to a field of paddy, and to an explosive. You watch crude oil crack into small molecules, and you see how a medicine is designed to fit a target. In the experiment you use counters to compare two ways of making hydrogen, and you count what each leaves behind. The lesson ends with stories of harm, and with the questions chemists ask now.",
   "art": "A child breathing in, with pairs of blue nitrogen atoms going in and coming straight out again, unchanged."
  },

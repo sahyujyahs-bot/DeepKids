@@ -7,8 +7,10 @@
   "art": "A honeybee on a mustard flower with pollen on her legs, a ladybird on a leaf beside a few aphids, and an ant carrying a crumb, all drawn large with six legs clearly visible."
  },
  "intro": {
-  "hook": "Find an ant, or remember the last one you watched. How many legs did the ant have? Most people say 'lots'. Almost nobody has counted.",
-  "text": "The answer is six, always. Six legs is the first sign that you are looking at an insect. Insects are the animals you meet most often and look at least. There are more kinds of insects than of all other animals put together. Today you will set out food for the ants near your home and watch what they choose. Then you will find out how an insect's body works. You will also see why the same insect can be a helper in one place and a pest in another.",
+  "hook": "A caterpillar eats holes in the leaves of your curry-leaf plant, and people call her a pest. Three weeks later she has become a butterfly. Now she flies from flower to flower, and people are glad to see her. She is the same animal all along. So what makes an insect a pest or a helper?",
+  "again": "A caterpillar who eats your plant is called a pest, and the same animal as a butterfly is called a helper. So what makes an insect a pest or a helper?",
+  "answer": "'Pest' is a word about a situation, and it does not name a kind of insect. People call an insect a pest when she eats or spoils something people want, or carries illness. The same insect may help somewhere else: the caterpillar who eats leaves becomes a butterfly who carries pollen. Termites eat a door, and in the forest termites turn dead wood into soil. A farmer's loss is still real, and people hold different views on what to do.",
+  "text": "An adult insect has six legs, always. Six legs is the first sign that you are looking at an insect. Insects are the animals you meet most often and look at least. There are more kinds of insects than of all other animals put together. Today you will set out food for the ants near your home and watch what they choose. Then you will find out how an insect's body works, how insects grow up, and what their work does for people and for other living beings.",
   "art": "A child lying on the floor with chin on hands, watching a line of ants walk along the edge of a wall."
  },
  "outcomes": [

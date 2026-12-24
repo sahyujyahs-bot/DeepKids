@@ -3,12 +3,14 @@
  "title": "Body clocks and sleep: how light sets the clock in your cells, and what sleep does to a memory",
  "level": 5,
  "summary": {
-  "text": "Some mornings you wake a minute before the alarm rings. Who was keeping the time while you slept? In this lesson you measure how your own body changes from morning to night, and you meet the clocks inside your cells that make the change. You find out how light sets those clocks, and what light at night does to people, turtles and trees. Then you follow a new memory through one night, and see what scientists know and still argue about.",
+  "text": "Some mornings you wake a minute before the alarm rings. Who was keeping the time while you slept? In this lesson you measure how your own body changes from morning to night, and you find out what makes the change. You learn what light at night does to people, turtles and trees. Then you follow a new memory through one night, and see what scientists know and still argue about.",
   "art": "A child asleep under a window at dawn, with a small clock face drawn inside one enlarged body cell and a ray of morning light reaching the eye."
  },
  "intro": {
-  "hook": "Think of the last time you woke up before anyone called you. No alarm rang. Your eyes were shut. So how did your body know that morning had come?",
-  "text": "Your body keeps time even when you are fast asleep. The time is kept by clocks made of living chemistry, inside almost every cell you have. Today you will catch your own clock at work by doing one small task at four times of the day. Then you will learn what sets the clock, why the lamp and the phone matter to it, and what your brain does with the day's learning while you sleep.",
+  "hook": "Think of the last time you woke up just before anyone called you. No alarm rang. Your eyes were shut, and you had been fast asleep for hours. So how did your body know that morning had come?",
+  "again": "Sometimes you wake just before the alarm, with your eyes shut and nobody calling. How did your body know that morning had come?",
+  "answer": "The body keeps time from the inside, even in sleep. Almost every cell has a clock, in which a gene makes a protein that switches the gene off for some hours. One round takes about 24 hours. A plant in a dark cupboard and a man in a cave kept their rhythm, so the clock runs without outside signals. The clock runs a little slow, and morning light reaching the eye resets it each day.",
+  "text": "Today you will do one small task at four times of the day, and see whether your body is the same at each. Then you will find out what keeps time in a living being, and why the lamp and the phone matter. You will also find out what your brain does with the day's learning while you sleep.",
   "art": "A sleeping child with a faint dial over the chest, the Sun just below the window sill, and an alarm clock that has not yet rung."
  },
  "outcomes": [

@@ -7,8 +7,10 @@
   "art": "A steaming cup of tea on a table with small arrows of heat spreading into the room, and beside it a tray of coins being shaken by a child."
  },
  "intro": {
-  "hook": "Put one drop of ink into a tumbler of still water and watch. The ink spreads until all the water is pale blue. Now wait for the ink to gather back into one drop. How long do you think you will have to wait?",
-  "text": "You could wait your whole life. Yet nothing was destroyed when the ink spread. Every bit of ink is still in the tumbler. The same is true of the heat in a cup of tea. When the tea cools, the heat is still in the room. So what stops it going back? Today you will find that the answer is not a force at all. It is a matter of counting.",
+  "hook": "A tumbler of hot tea stands on the table. In an hour it is only as warm as the room. Its heat has not vanished. It has gone into the air of the room, and all of it is still there. So why does that heat never come back into the tea and make it hot again?",
+  "again": "When tea cools, its heat is still there in the room. Why does the heat never go back into the tea and make it hot again?",
+  "answer": "No rule forbids it, and the total energy would be the same either way. But there are few ways to arrange the energy so that it all sits in the cup. There are enormously many more ways to share it among all the particles of the room. The particles jostle at random, like shaken coins, so the energy ends up shared out. Heat gathering back into the tea is so unlikely that it is never seen.",
+  "text": "Put one drop of ink into a tumbler of still water, and the ink spreads until all the water is pale blue. Every bit of ink is still in the tumbler, yet the ink never gathers back into one drop. The heat of the tea behaves like the ink. Today you will find that the answer is not a force at all. It is a matter of counting.",
   "art": "Three tumblers in a row: a dark drop of ink just entering clear water, the ink half spread in swirls, and evenly pale blue water."
  },
  "outcomes": [

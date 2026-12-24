@@ -3,11 +3,13 @@
  "title": "Clothes: what we wear, why we wear it and what it is made of",
  "level": 1,
  "summary": {
-  "text": "A sweater keeps you warm in winter. So will a sweater wrapped round an ice cube make the ice melt faster? In this lesson you test that with two ice cubes and a woollen cloth. You find out why people wear clothes, and how cloth holds heat without making any. Then you follow cotton, silk, wool and factory-made cloth back to where each comes from, and learn how to care for them.",
+  "text": "A sweater keeps you warm in winter. So will a sweater wrapped round an ice cube make the ice melt faster? In this lesson you test that with two ice cubes and a woollen cloth. You find out why people wear clothes, and where the warmth under a sweater comes from. Then you follow cotton, silk, wool and factory-made cloth back to where each comes from, and learn how to care for them.",
   "art": "Two ice cubes on a steel plate, one bare and one wrapped in a woollen sock, with a child looking closely at both."
  },
  "intro": {
-  "hook": "Touch the cloth you are wearing right now. Rub it between two fingers. Is it smooth or rough, thick or thin? Now guess: was this cloth once part of a plant, part of an animal, or made in a factory?",
+  "hook": "On a cold morning you pull on a sweater, and soon you feel warm. But a sweater has no fire inside and no battery. So where does the warmth come from? And what do you think the same sweater would do to an ice cube wrapped inside it?",
+  "again": "A sweater has no fire inside. So where does the warmth come from when you wear one? And what does a sweater do to an ice cube wrapped inside it?",
+  "answer": "A sweater makes no heat. Your body makes heat all the time, from the food you eat. A sweater is full of tiny pockets of still air, and heat passes through still air very slowly. So your own heat stays near your skin. Round an ice cube, the same sweater slows the room's heat on its way in, so the wrapped ice melts later than the bare ice.",
   "text": "Every piece of cloth has a beginning. Some cloth begins in a field, some on a sheep's back, some with a caterpillar and some in a factory. People put cloth on their bodies for many reasons: the weather, safety, work, custom and plain comfort. Today you will find out what clothes really do for a body. One of the answers may surprise you.",
   "art": "A child pinching the sleeve of a shirt, with three small thought pictures above: a cotton plant, a sheep and a factory."
  },

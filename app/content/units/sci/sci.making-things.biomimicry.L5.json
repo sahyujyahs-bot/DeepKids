@@ -3,11 +3,13 @@
  "title": "Inventions copied from nature: six-legged robots, swimming robots and spider silk",
  "level": 5,
  "summary": {
-  "text": "A robot on wheels gets stuck in rubble, and a cockroach runs straight over it. A spider spins a thread as strong as steel wire from a drop of liquid, with no heat and no factory. What can engineers learn from living beings like these, and who deserves the credit? In this lesson you test why three feet stand firm on any floor. Then you follow robots that walk like insects and swim like fish, and the long effort to copy spider silk.",
+  "text": "A robot on wheels gets stuck in rubble, and a cockroach runs straight over it. A spider spins a thread as strong as steel wire from a drop of liquid, with no heat and no factory. What can engineers learn from living beings like these, and who deserves the credit? In this lesson you test a stand on three feet and a stand on four feet, on a bumpy floor. Then you follow robots that walk like insects and swim like fish, and the long effort to copy spider silk.",
   "art": "A six-legged robot walking over rubble beside a cockroach, with a golden orb-weaving spider's web in the background."
  },
  "intro": {
-  "hook": "Roll a toy car at a pencil lying on the floor. The car stops dead. A cockroach crossing the same pencil does not even slow down. What does a cockroach have that a wheel does not?",
+  "hook": "A cockroach runs fast over stones and broken bricks, and she does not fall. A toy car on wheels stops dead at one pencil. Engineers want a robot that can cross rubble to reach people after an earthquake. What should they copy from the cockroach, and what would be no use to copy? Why?",
+  "again": "Engineers want a robot that crosses rubble as well as a cockroach does. What should they copy from her, and what would be no use to copy? Why?",
+  "answer": "They should copy what her body does, not how she looks. She mostly runs on two sets of three legs, so the feet on the ground make a triangle. Any three points touch the ground together, so a stand on three feet does not rock. Her legs are also springy, and push back from a bump by themselves. The robot RHex has six springy legs, turned in two sets of three by a timer.",
   "text": "A wheel is a fine invention for a smooth road. On broken ground a wheel sticks, and legs keep going. So engineers who build robots for rubble and hillsides began to watch insects closely. Today you will test one thing the insects led them to, using card and drinking straws. Then you will meet robots that swim like fish, and a spider's thread that no factory has yet matched. All through, keep one question in mind. When a person copies a living being, what exactly is being copied?",
   "art": "A child with two small card stands on a table, a folded paper under one leg, and sketches of a cockroach, a fish and a spider on a page."
  },

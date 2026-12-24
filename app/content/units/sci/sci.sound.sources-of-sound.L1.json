@@ -7,8 +7,10 @@
   "art": "A girl shaking a plastic bottle half full of chana, with zigzag sound lines around it, and three more bottles lying still and silent on the table beside her."
  },
  "intro": {
-  "hook": "Close your eyes. Sit very still and listen for one whole minute. How many sounds can you hear? What is making each one?",
-  "text": "Even a quiet room is full of sounds: the fan, a bird outside, a scooter in the street, your own breathing. Every one of those sounds is made by something that is moving. In this lesson you hunt for the things that make sounds. You also find out what makes a sound loud, and what makes it soft.",
+  "hook": "A bottle with some chana inside sits on a shelf. It makes no sound at all. Pick it up and shake it, and it rattles. Put it down, and it is quiet again. Your two hands are quiet too, until you clap them. What has to happen before a bottle, or a pair of hands, can make a sound? And why is a hard shake louder than a gentle one?",
+  "again": "A bottle of chana is quiet until you shake it, and your hands are quiet until you clap. What has to happen before anything can make a sound? And why is a hard shake louder than a gentle one?",
+  "answer": "Every sound is made by something moving. When you shake the bottle, the chana hit each other and the sides of the bottle, and that makes the rattle. Hands make a clap only when they move and meet. When nothing is moving, there is no sound. A harder shake makes the chana hit the bottle harder, so the sound is louder.",
+  "text": "Even a quiet room is full of sounds: the fan, a bird outside, a scooter in the street, your own breathing.  In this lesson you hunt for the things that make sounds. You also find out what makes a sound loud, and what makes it soft.",
   "art": "A child sitting cross-legged on a mat with eyes closed, and small pictures floating around her: a ceiling fan, a crow at the window, a scooter and a ticking clock."
  },
  "outcomes": [

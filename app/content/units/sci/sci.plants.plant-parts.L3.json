@@ -7,8 +7,10 @@
   "art": "One plant with their parts labelled: fat carrot-like roots storing food underground, a stem twining up a stick, a tendril curling round a string, and wide flat leaves tilted towards the Sun."
  },
  "intro": {
-  "hook": "Look at a carrot and a potato. Both grow under the ground. Both are fat and full of food. But only one of them is a root. Which one? And how could you ever tell?",
-  "text": "A carrot and a potato look alike, but they are different parts of a plant. The carrot is a root. The potato is a stem that grows under the ground. Its 'eyes' show this, because only stems have buds like that. In this lesson you will learn to tell each part by its clues, not by where it grows. You will also find out why each part of a plant has the shape it has.",
+  "hook": "Look at a carrot and a potato. Both grow under the ground. Both are fat and full of food. Yet people who study plants say they are two different parts of a plant, and only one of them is a root. How could anyone tell which part each one is? And why would two different parts grow to look so alike?",
+  "again": "A carrot and a potato both grow under the ground, fat and full of food. How can anyone tell which part of a plant each one is? And why do two different parts look so alike?",
+  "answer": "Where a part grows does not tell you which part it is. Stems have buds and rings, and roots usually have neither. A potato's eyes are buds, set in a spiral, so the potato is a stem, and the carrot is a root. Both are fat because both store food that the leaves made. A part's shape suits its job, so two different parts with the same job can look alike.",
+  "text": "A carrot and a potato look alike, but they are different parts of a plant.  In this lesson you will learn to tell each part by its clues, not by where it grows. You will also find out why each part of a plant has the shape it has.",
   "art": "A carrot and a potato side by side on a kitchen board, a magnifying glass over the potato's eyes, a question mark between them."
  },
  "outcomes": [

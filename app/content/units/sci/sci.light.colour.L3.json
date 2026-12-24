@@ -7,8 +7,10 @@
   "art": "A beam of white sunlight entering a glass prism on a windowsill and fanning out into red, orange, yellow, green, blue and violet across a child's open palm."
  },
  "intro": {
-  "hook": "Fill a clear glass to the top with water. Stand it at the edge of a windowsill where the morning or evening Sun shines in. Now look at the floor below it. What do you notice? What do you wonder?",
-  "text": "Sunlight looks plain and white. It lights up the kitchen and nobody thinks about it. But sometimes, after the monsoon rain, a giant curve of colours hangs in the sky. Where were those colours before the rain came? Were they in the clouds? In the water? Or were they hiding inside the sunlight all along? In 1666, about 360 years ago, a young man in England called Isaac Newton darkened his room to find out. He made a small hole in the window shutter and put a glass prism in the beam of sunlight.",
+  "hook": "Fill a clear glass to the top with water. Stand it at the edge of a sunny windowsill, and look at the floor below. A strip of colours lies there, red at one end and violet at the other. The water is clear, the glass is clear and the sunlight looks white. So where did the colours come from, and what did the water do to make them show?",
+  "again": "A clear glass of water in white sunlight throws a strip of colours on the floor. Where did the colours come from, and what did the water do?",
+  "answer": "The colours were in the sunlight all along, because white sunlight is many colours mixed together. Light bends as it goes into water or glass, and again as it comes out. Each colour bends by a different amount, red the least and violet the most, so the colours spread apart. The water adds no colour of its own. We know because every way of splitting sunlight gives the same order, and spinning the colours together makes them look nearly white.",
+  "text": "Sunlight looks plain and white. It lights up the kitchen and nobody thinks about it. But sometimes, after the monsoon rain, a giant curve of colours hangs in the sky. Where were those colours before the rain came? Were they in the clouds? In the water?  In 1666, about 360 years ago, a young man in England called Isaac Newton darkened his room to find out. He made a small hole in the window shutter and put a glass prism in the beam of sunlight.",
   "art": "A dark room with a single bright beam coming through a small hole in a wooden shutter, a glass prism in its path, and a band of colours on the opposite wall."
  },
  "outcomes": [

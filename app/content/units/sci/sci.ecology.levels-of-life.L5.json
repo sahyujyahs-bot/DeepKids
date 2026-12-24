@@ -3,12 +3,14 @@
  "title": "From one living being to the whole Earth: how the levels of life depend on each other",
  "level": 5,
  "summary": {
-  "text": "The air of Mars and Venus is almost all carbon dioxide, but one fifth of Earth's air is oxygen, and nearly all of it was made by living beings. In this lesson you will run a paper planet of dark and pale daisies, and test whether a dark cloth gets warmer in sunlight.",
+  "text": "The air of Mars and Venus is almost all carbon dioxide, but one fifth of Earth's air is oxygen. Why is the Earth's air so different? In this lesson you will run a paper planet of dark and pale daisies, and test whether a dark cloth gets warmer in sunlight.",
   "art": "Three planets in a row seen from space, Venus cloudy yellow, the Earth blue and green, Mars red, with a small bar under each showing what its air is made of."
  },
  "intro": {
-  "hook": "Take one slow breath in. About one fifth of the air you just took in is oxygen. Who made that oxygen, and where? Say what you think, and why.",
-  "text": "Most people answer 'the trees near my home'. That is only a small part of the answer. The oxygen in your breath was made over a very long time by green plants, by seaweeds and by tiny green cells who float in the sea. So one breath joins you to living beings far away, and to living beings from long ago. In this lesson you find out how one living being depends on the whole living Earth. You also test whether living beings can keep a planet steady.",
+  "hook": "Take one slow breath in. About one fifth of that air is oxygen, the part your body uses. People and other animals breathe oxygen in all day and all night. Every fire uses some up too. This has gone on for millions of years. So why has the oxygen in the air not run out?",
+  "again": "Animals and fires have used up oxygen for millions of years. So why has the oxygen in the air not run out?",
+  "answer": "Oxygen does get used up, because it reacts easily: animals breathe it in, wood burns in it and iron rusts in it. It has not run out because living beings keep making it. Plants, seaweeds and some bacteria give out oxygen when they make food from carbon dioxide, water and light. Nearly all the oxygen in the air was made this way. Animals breathe out carbon dioxide and plants take it in, so the same matter goes round again and again.",
+  "text": " In this lesson you find out how one living being depends on the whole living Earth. You also test whether living beings can keep a planet steady.",
   "art": "A child at an open window taking a breath, with faint lines leading from the breath to a tree, to the sea and to a tiny green cell."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Carbon the builder: families of carbon molecules, left- and right-handed molecules, and how chemists build new ones",
  "level": 5,
  "summary": {
-  "text": "Carbon molecules fall into families, such as alcohols, acids and esters, by the small group of atoms each one carries. Some molecules come in a left hand and a right hand, and living bodies use almost only one of them. That is why the two forms of the molecule carvone smell of spearmint and of caraway, a spice like jeera. Chemists build new molecules one step at a time, using reactions named after the people who found them.",
+  "text": "Carbon molecules fall into families, such as alcohols, acids and esters, by the small group of atoms each one carries. Two molecules can also be built from the same atoms, joined in the same way, and still not be the same. You build two models to find out how. Chemists build new molecules one step at a time, using reactions named after the people who found them.",
   "art": "A sprig of mint and a small heap of caraway seeds, with two molecule drawings between them that are mirror images of each other."
  },
  "intro": {
-  "hook": "Hold up both hands, palms facing you. They have the same fingers in the same order. Now try to lay one exactly on top of the other, both palms down. Why will the thumbs not agree?",
-  "text": "The lesson on carbon showed that a carbon atom makes four bonds and builds chains and rings. This lesson asks what is hung on those chains, and how the pieces sit in space. A small group of atoms can turn a fuel into a drink, a poison or a sour taste. The arrangement of four groups around one carbon atom can turn a medicine into a harm.",
+  "hook": "Your two hands have the same fingers, joined in the same order. Yet a left glove will not go on your right hand. Now think of two smells. Spearmint smells cool and fresh. Caraway, a spice like jeera, smells warm. The thing that gives each one its smell is built from exactly the same tiny pieces, joined in exactly the same way. So how can the two be different? And how can your nose tell them apart?",
+  "again": "The smell of spearmint and the smell of caraway come from the same tiny pieces, joined in the same way. How can the two be different? And how can a nose tell them apart?",
+  "answer": "A list of the atoms does not say what a molecule is. The same atoms joined in a different order make a different substance. Even with the same joins, four different groups on one carbon atom can sit in two mirror ways, like two hands. No turning makes the two match. Mirror twins act alike in most tests, but the smell sensors in the nose are handed, so each twin fits them differently.",
+  "text": "The lesson on carbon showed that a carbon atom makes four bonds and builds chains and rings. This lesson asks what is hung on those chains. A small group of atoms can turn a fuel into a drink, a poison or a sour taste. Then you build two models from the same parts, and try to turn one until it matches the other.",
   "art": "Two open hands, palms towards the viewer, with a faint mirror line drawn between them."
  },
  "outcomes": [

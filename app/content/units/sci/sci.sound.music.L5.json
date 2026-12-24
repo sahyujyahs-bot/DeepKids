@@ -7,7 +7,9 @@
   "art": "A girl pressing a string at its middle on a veena, and beside her a steel ruler hanging over a table edge with a halved length marked in chalk."
  },
  "intro": {
-  "hook": "Stretch a rubber band over an open box and pluck it. Now press the band at its middle and pluck one half. The note jumps up. Next, hold a ruler over a table's edge and flick it. Flick it again with half as much sticking out. The note jumps up again. Is it the same jump?",
+  "hook": "A grandmother sings a lullaby in her low voice. Her granddaughter sings it back in a high voice. Every note the girl sings is higher than the note her grandmother sang in that place. Yet everyone who listens knows that it is the same tune. How can it be the same tune, when the girl has changed every note in it?",
+  "again": "A song is sung low by a grown-up and high by a child. The child sings every note higher. How can it still be the same tune?",
+  "answer": "A tune is a pattern of steps between its notes, and the notes themselves can change. The ear measures a step by how many times the frequency is multiplied, and not by how much is added. When a tune is sung higher, every frequency is multiplied by the same number. So every step between the notes keeps its size, and the tune keeps its shape.",
   "text": "Many people learn the rule 'half the length, double the note' and take it for a rule of music. Today you will test it on a string and on a ruler, and the ruler will surprise you. First you will find out what a note is. Then you will look at the patterns music is built from: steps of pitch, counted beats and returning parts. Last, you will ask what makes a sound pleasant, and whether the answer lies in the sound or in the listener.",
   "art": "A hand holding a steel ruler over a table edge, with a veena string drawn beside it, both marked with halved lengths."
  },

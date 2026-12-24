@@ -3,12 +3,14 @@
  "title": "Maps of a round world: why every flat map must be wrong about something, and who chooses what",
  "level": 5,
  "summary": {
-  "text": "On many wall maps Greenland looks as big as Africa, yet Africa is about fourteen times larger. Is the map lying, or did the mapmaker have to choose? In this lesson you draw a triangle on a ball and find that its three corners add up to more than they can on paper. That one result shows why no flat map can keep sizes, shapes, distances and directions all true together. Then you meet the surveyors of India, the sailors and singers who needed no paper, and the argument about whose map should hang in a classroom.",
+  "text": "On many wall maps Greenland looks as big as Africa, yet Africa is about fourteen times larger. Why would anyone draw a map like that? In this lesson you draw a triangle on a ball and check its three corners against the corner of a page. Then you meet the surveyors of India, the sailors and singers who needed no paper, and the argument about whose map should hang in a classroom.",
   "art": "A child holding a ball with a three-cornered shape drawn on it, beside a flat world map on which Greenland and Africa look the same size."
  },
  "intro": {
-  "hook": "Take a sheet of paper and wrap it round a ball, so that the paper lies flat against the ball everywhere. Can you do it without a single crease?",
-  "text": "The paper creases, however you try. A ball curves in every direction at once, and a sheet of paper cannot. A world map is that same problem turned round: a ball's skin has to be laid flat on paper. Something has to give way. Today you find out what gives way, who decides, and how people mapped a whole country before there were aeroplanes or satellites.",
+  "hook": "Find Greenland and Africa on a wall map of the world. On many wall maps the two look about the same size. Now find them on a globe. There, Africa is about fourteen times as large as Greenland. The people who drew the wall map knew this. So why did they draw Greenland so big? Could a very careful mapmaker draw a flat map that gets everything right, and why?",
+  "again": "On many wall maps Greenland looks as big as Africa, though Africa is about fourteen times larger. Why was it drawn that way, and could a careful mapmaker get everything right on a flat map?",
+  "answer": "The surface of a ball and a flat page follow different rules of shape. A triangle on a ball can have three right angles, and no triangle on paper can. So no flat map can keep sizes, shapes, distances and directions all true, and the mapmaker has to choose. Mercator kept compass directions straight for sailors, and the cost was stretching the map ever more towards the poles. A good map is one whose errors do not harm its job.",
+  "text": "Take a sheet of paper and try to wrap it round a ball, so that the paper lies flat against the ball everywhere. Watch what the paper does. A world map is the same job turned round: the skin of a ball has to be laid on flat paper. Today you find out what happens then and who decides how a map is drawn. You also find out how people mapped a whole country before there were aeroplanes or satellites.",
   "art": "Two hands pressing a sheet of paper round a ball, with creases fanning out from the top."
  },
  "outcomes": [

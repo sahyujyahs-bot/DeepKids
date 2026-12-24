@@ -7,8 +7,10 @@
   "art": "A girl in a flat pressing a key and a steel spoon into a round of atta dough on a steel plate, with a banana slice and a coin beside it, and a poster of a dinosaur skeleton on the wall behind."
  },
  "intro": {
-  "hook": "Nobody has ever seen a living dinosaur with a big tail and teeth. So how do we know they were real?",
-  "text": "We know from fossils. A fossil is a bone, a tooth, a shell, a footprint or a leaf print from long ago, kept in rock. Fossils are found in India too: dinosaur eggs in Gujarat, sea shells around Ariyalur in Tamil Nadu, and a stone tree trunk at Sattanur. In this lesson you find out which things leave a fossil, and how we tell which fossils are older.",
+  "hook": "Nobody has ever seen a living dinosaur with a big tail and teeth. The last big dinosaurs died long, long before there were any people. So how can we know they were real? What could be left of an animal after such a long time, what would be lost, and why?",
+  "again": "Nobody has ever seen a living big dinosaur. So how do we know they were real? What is left of an animal after such a long time, what is lost, and why?",
+  "answer": "We know from fossils, which are traces of living beings from long ago, kept in rock. Sometimes mud covers a dead body quickly, and over a very long time the mud turns into rock. Water carries minerals into the bones and turns them to stone, keeping their shape. Hard parts like bones, teeth and shells last, and soft parts usually rot away or are eaten. So the rocks keep mostly the hard parts.",
+  "text": "In this lesson you press hard things and soft things into dough, and dig down through a pile of old newspapers. Both will help you with this question.",
   "art": "A child holding up a small stone with the print of a coiled shell in it, looking at it closely, with a question mark drawn faintly above her head."
  },
  "outcomes": [

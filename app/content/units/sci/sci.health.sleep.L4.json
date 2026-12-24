@@ -7,8 +7,10 @@
   "art": "A sleeping child on a mat with a faint dream bubble, and beside the mat a dolphin with one eye open and one eye shut."
  },
  "intro": {
-  "hook": "Try to remember the exact moment you fell asleep last night. Not the minutes before. The moment itself. Can you find it?",
-  "text": "Nobody can find that moment. You were there for the lying down, and you were there for the waking up. In between, about ten hours passed, which is more than a third of your whole day. Your body was not switched off in those hours. Your brain was busy, and for some of the time it was as busy as when you are awake. This lesson is about what went on while you were not there to watch.",
+  "hook": "Last night you may have had a dream. In the dream you saw people and places, though your eyes were shut and the room was dark. Perhaps you ran, or even flew. Yet your body stayed lying in bed. How could you see with your eyes shut? And why did your body not get up and run?",
+  "again": "In a dream you see people and places with your eyes shut, and you run while your body lies in bed. How can you see with shut eyes? And why does your body not get up and run?",
+  "answer": "A dream is a world the brain builds by itself, with no light coming into the eyes. The parts that handle seeing are busy, and the parts that check for sense are quiet. Dreams are most vivid in REM sleep, when the brain is as busy as when you are awake. In REM sleep the brain also sends a signal down the spine that stops the big muscles moving. So sleep is not a brain switched off.",
+  "text": "You were there for the lying down, and you were there for the waking up. In between, about ten hours passed, which is more than a third of your whole day. This lesson is about what went on while you were not there to watch.",
   "art": "A child lying awake looking at a dark ceiling, with a small question mark where the clock would be."
  },
  "outcomes": [

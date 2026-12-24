@@ -7,8 +7,10 @@
   "art": "A paper plane with two paper clips on its nose beside a big airliner taking off, with the same curved line of air drawn over both wings. Labels: 'about 5 g', 'about 70 tonnes'. Sky background, simple and clear."
  },
  "intro": {
-  "hook": "A paper plane weighs about 5 grams. Clip one paper clip to its nose, and it weighs about 6. Will it still fly? Will it fly less far?",
-  "text": "Guess first, and say why. Then throw the plane gently across a clear room, and after that throw it firmly. Most people expect a heavier plane to drop sooner. What happens is more interesting. A heavier plane can fly nearly as far, if it flies faster. That one fact is also the reason a big jet needs a runway three kilometres long. Today you will test it with paper and paper clips. Then you will follow the same idea up to a 70 tonne airliner.",
+  "hook": "A paper plane flies across the room after one small throw. A big passenger plane cannot do that. It has to race along a runway for two or three kilometres before it can leave the ground. Why does the heavy plane need to go so fast before it can fly?",
+  "again": "A paper plane flies after one small throw. Why does a heavy passenger plane have to race along a long runway before it can leave the ground?",
+  "answer": "A wing makes lift only when air moves past it, because it sends that air downward and the air pushes it up. To fly level, the lift must equal the weight. Lift grows with the square of the speed, so twice the speed gives about four times the lift. Each square metre of an airliner's wing carries far more weight than a paper plane's wing. So the airliner must go very fast, and reaching that speed takes a long runway.",
+  "text": "Guess first, and say why. Today you will test it with paper and paper clips. Then you will follow the same idea up to a 70 tonne airliner.",
   "art": "A child launching a paper plane along a corridor with a paper clip on its nose, and a tape line on the floor measuring how far it goes."
  },
  "outcomes": [

@@ -3,12 +3,14 @@
  "title": "Engines and fridges: how heat is turned into movement, and how movement pushes heat out of a cold box",
  "level": 4,
  "summary": {
-  "text": "Put your hand near the back or the side of a fridge and you will feel heat. Why is a machine that keeps things cold hot on the outside? In this lesson you stretch and release a rubber band against your lip and find that a pull can move heat from one place to another. You learn how an engine takes heat and gives movement, and why every engine must throw some heat away. Then you learn how a fridge runs the same steps backwards to carry heat out of a cold box.",
+  "text": "Put your hand near the back or the side of a fridge and you will feel heat. Why is a machine that keeps things cold hot on the outside? In this lesson you stretch and release a rubber band against your lip and find that a pull can move heat from one place to another. You learn how an engine takes heat and gives movement, and why every engine must throw some heat away. Then you learn how a fridge runs the same steps backwards, and what that does to the heat in its box.",
   "art": "A fridge seen from the side with wavy heat lines rising from its back, a child holding a stretched rubber band to her upper lip, and a small autorickshaw engine drawn in the corner."
  },
  "intro": {
-  "hook": "An autorickshaw burns petrol and moves. A fridge takes electricity and gets cold inside. One seems to be about heat and the other about cold. What if they are the same machine, run in opposite directions?",
-  "text": "Heat moves by itself from hot things to cold things, and never the other way. Two of the most useful machines people have built both work with that flow. An engine stands in the flow of heat and takes some of it as movement. A fridge uses movement to push heat the wrong way, from a cold place to a hotter one. Today you will feel both halves of this with a rubber band. Then you will follow engines from a pressure cooker's whistle to a cyclone, and fridges from a clay pot to the hole in the ozone layer.",
+  "hook": "Hold your hand near the back or the side of a running fridge, without touching. It is warm, though the milk inside is cold. Now think of an autorickshaw that has just stopped. Heat pours off its engine and its exhaust pipe. One machine is built to keep things cold, and the other is built to move. Why do both of them give out so much heat?",
+  "again": "A fridge is built to keep things cold, and an engine is built to move. Why do both of them give out so much heat?",
+  "answer": "Heat flows by itself only from hot things to cold things. An engine takes movement from heat that is flowing from hot to cold. It can turn only part of that heat into movement, and the rest must pass on to a cooler place. A fridge does not make cold. It uses movement to carry heat out of the box, and gives that heat out into the kitchen.",
+  "text": "Today you will stretch a rubber band, touch it to your lip, and feel what a pull does to heat. Then you will follow engines from a pressure cooker's whistle to a cyclone, and fridges from a clay pot to the hole in the ozone layer.",
   "art": "Two arrows side by side: a wide arrow of heat running from a red block to a blue block with a small wheel turning in the stream, and a second arrow pushed uphill from blue to red by a turning wheel."
  },
  "outcomes": [

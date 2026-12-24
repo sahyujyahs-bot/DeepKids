@@ -7,8 +7,10 @@
   "art": "A child breathing on a steel tumbler where half the face has gone foggy, a white wall beside it, and a milk-carton periscope peeping over a garden wall."
  },
  "intro": {
-  "hook": "Hold up a steel tumbler and look at your face in the shiny side. Breathe on it. Your face vanishes into fog. Wait a few seconds. Your face comes back. The steel did not change. What did the fog do to the light?",
-  "text": "Every surface sends back some of the light that lands on it. What is different is how tidily it does it. A mirror sends light back in neat order, so you see a picture. A wall sends it back in every direction, so you see the wall itself, from anywhere in the room. In this lesson you find out why, and how polish, water and tape turn a dull surface into a shiny one. You also learn how two mirrors can send light round two corners, which is how a periscope lets you see over a wall.",
+  "hook": "Hold up a steel tumbler and look at your face in the shiny side. Breathe on it. Your face vanishes into fog. Wait a few seconds, and your face comes back. The steel did not change, and light was falling on it the whole time. So why can the clear steel show your face, when the foggy steel cannot?",
+  "again": "A shiny steel tumbler shows your face. Breathe on it, and the face is gone. Why can the clear steel show your face, when the foggy steel cannot?",
+  "answer": "Every surface sends back some of the light that lands on it. Clear steel is very smooth, so the light bounces off together, in order, and your eye sees a picture. Fog is thousands of tiny drops, and each drop is a bump. Light bounces off each bump in a different direction, so the light is scattered and no picture forms. The rule of the bounce is the same on every tiny patch.",
+  "text": "Every surface sends back some of the light that lands on it. But only some surfaces show you a picture. In this lesson you find out why, and how polish, water and tape turn a dull surface into a shiny one. You also learn how two mirrors can send light round two corners, which is how a periscope lets you see over a wall.",
   "art": "A steel tumbler with a clear reflection on one side and a foggy patch where the reflection has gone, and a ray of light drawn bouncing neatly off one side and scattering off the other."
  },
  "outcomes": [
