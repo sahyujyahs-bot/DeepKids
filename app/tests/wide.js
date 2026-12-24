@@ -131,6 +131,20 @@ async function lesson(b, w, h) {
   await p.close();
 }
 async function pages(b) {
+  // the greeting starts at the left, in the day as at night
+  for (const hour of [10, 21]) {
+    const p = await open(b, 1440, 900);
+    await p.evaluate((h) => {
+      Date.prototype.getHours = () => h;
+      render();
+    }, hour);
+    const gap = await p.evaluate(() => {
+      const x = (s) => document.querySelector(s).getBoundingClientRect().left;
+      return Math.round(x(".therotxt") - x(".thero"));
+    });
+    say(gap < 5, `Today at ${hour}:00: the greeting is at the left`, gap);
+    await p.close();
+  }
   let p = await open(b, 1440, 900);
   const row = p.locator(".daysplit .tr").nth(1),
     name = (await row.locator(".m b").innerText()).trim();
