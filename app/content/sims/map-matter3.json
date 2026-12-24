@@ -1,0 +1,47 @@
+{
+  "sci.chemistry.bonds": [
+    {"id": "slide-a-row", "title": "Slide a row: salt cracks, metal bends", "why": "Push the top rows of a salt crystal and of a metal, and see why one shatters and the other bends."}
+  ],
+  "sci.chemistry.carbon-chemistry": [
+    {"id": "mirror-twins", "title": "Mirror twins: left-hand and right-hand molecules", "why": "Turn a molecule and try to fit it on its mirror twin, as you would try a left hand in a right-hand glove."}
+  ],
+  "sci.chemistry.acids-and-bases": [
+    {"id": "buffer-sponge", "title": "The buffer: a sponge for acid", "why": "Add drops of acid to plain water and to water with a buffer, and see the buffer hold the pH until it is used up."}
+  ],
+  "sci.chemistry.chemistry-of-earth-and-space": [
+    {"id": "two-lakes", "title": "Acid rain and two lakes", "why": "Send up smoke and watch the rain turn acid, one lake suffer and the lake on limestone stay well."}
+  ],
+  "sci.chemistry.electrochemistry": [
+    {"id": "lithium-ion-cell", "title": "Inside a phone battery", "why": "Charge and use a lithium-ion cell and follow the lithium ions one way and the electrons round by the wire."}
+  ],
+  "sci.chemistry.polymers": [
+    {"id": "wisp-and-thread", "title": "From a wisp of cotton to a thread", "why": "Twist short cotton fibres, pull, and see when they slip apart and when they hold as one thread."}
+  ],
+  "sci.the-very-small.molecules": [
+    {"id": "same-atoms-two-ways", "title": "Same atoms, two molecules", "why": "Compare two molecules made of the same nine atoms joined differently, and warm them to see one is a liquid and the other a gas."}
+  ],
+  "sci.the-very-small.nucleus": [
+    {"id": "three-rays-stopper", "title": "Alpha, beta, gamma: what stops each ray", "why": "Put paper, aluminium or thick lead in the way of three kinds of ray and see which get through."}
+  ],
+  "sci.the-very-small.atoms": [
+    {"id": "gold-foil", "title": "The hidden centre of the atom", "why": "Shoot particles at gold atoms and find, from the few that bounce back, that an atom has a tiny heavy centre."}
+  ],
+  "sci.states.dissolving": [
+    {"id": "torch-beam", "title": "The torch beam test", "why": "Shine a torch through salt water, milky water and muddy water, then wait, and tell the three kinds of mixture apart."}
+  ],
+  "sci.air.air-around-us": [
+    {"id": "card-on-glass", "title": "The card on the upturned glass", "why": "Tip a full glass over with a card on it, then let air in through a hole, and see that air pushes from every side."}
+  ],
+  "sci.changes.fire": [
+    {"id": "candle-flame", "title": "A candle flame, cut open", "why": "Cut a candle flame open, blow it out and light it again through its smoke, and see that a flame burns gas."}
+  ],
+  "sci.water.water-cycle": [
+    {"id": "drop-waiting-time", "title": "How long does a drop stay?", "why": "Let time pass and see the air swap its water in days while the deep sea and the ice keep theirs for thousands of years."}
+  ],
+  "sci.weather.wind-and-air": [
+    {"id": "turning-winds", "title": "Why far-travelling winds turn", "why": "Throw a ball straight across turning ground and see the curved mark it leaves, as far-travelling winds do on the Earth."}
+  ],
+  "sci.weather.monsoon-and-oceans": [
+    {"id": "pacific-see-saw", "title": "The Pacific see-saw: El Niño and La Niña", "why": "Weaken or strengthen the trade winds and watch warm water, rain and fishes shift across the Pacific, with what that often means for India's rain."}
+  ]
+}
