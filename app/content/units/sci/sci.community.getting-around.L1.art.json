@@ -407,6 +407,17 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.1": {
+  "src": "media/img/sci.community.getting-around.L1/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.357,
+  "crop": [
+   0.0441,
+   0.0,
+   0.9559,
+   0.9386
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.community.getting-around.L1/spot.3.webp",
   "drawn": true,
