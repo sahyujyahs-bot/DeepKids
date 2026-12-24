@@ -2,6 +2,25 @@
    and 10). Engine and the way a scene is written: 12-sim-engine.js. Shared pieces: 12-sims-00-shared.js, lifeMat and
    lifeMesh (12-sims-life.js), bodyDots (12-sims-body.js), mechText (12-sims-mechanics.js), elfChosen (12-sims-earthlife.js). */
 
+// a name tag: long words get a bigger tag so they are not shrunk too small to read (tags are made for a view 10.5 away;
+// life4Lift sizes them for the real view)
+const life4Name = (S, text, at, h = 0.68) => S.label(text, at, h * Math.max(1, text.length / 12.5));
+// moves the view so that what the scene shows sits in the top two thirds of the picture, clear of the text panel, and sizes
+// the name tags for how far the view is
+const life4Lift = (S) => {
+  const { camera, orbit, T } = S,
+    d = camera.position.distanceTo(orbit.target);
+  camera.lookAt(orbit.target);
+  const up = new T.Vector3(0, 1, 0).applyQuaternion(camera.quaternion).multiplyScalar(-0.145 * d);
+  camera.position.add(up);
+  orbit.target.add(up);
+  S.scene.children
+    .filter((o) => o.userData.set)
+    .forEach((tag) => {
+      tag.scale.multiplyScalar(d / 10.5);
+      tag.userData.tw *= d / 10.5;
+    });
+};
 // a bone that can be laid between two points again and again: a rod with a round knob at each end
 const life4Bone = (T, scene, color) => {
   const mat = simMat(T, color, 0.5),
@@ -25,7 +44,7 @@ const life4Bone = (T, scene, color) => {
 const LIFE4_LIMBS = [
   {
     name: "A person's arm",
-    says: "A person's arm: one upper bone, two forearm bones, a bunch of wrist bones, then finger bones.",
+    says: "A person's arm: 1 upper bone, 2 forearm bones, wrist bones, then finger bones.",
     thick: 0.16,
     pts: [
       [-3.6, 0, -1.1, 0, 1.2, 0],
@@ -38,7 +57,7 @@ const LIFE4_LIMBS = [
   },
   {
     name: "A bat's wing",
-    says: "A bat's wing: the same bones. Her finger bones are very long and thin, and skin stretches between them.",
+    says: "A bat's wing: the same bones. Her finger bones are very long, with skin stretched between them.",
     thick: 0.07,
     pts: [
       [-3.6, -0.6, -2.3, 0.6, -0.2, 1.0],
@@ -51,7 +70,7 @@ const LIFE4_LIMBS = [
   },
   {
     name: "A whale's flipper",
-    says: "A whale's flipper: the same bones, short and thick, with extra small bones in the fingers, all inside a paddle.",
+    says: "A whale's flipper: the same bones, short and thick, with extra finger bones, inside a paddle.",
     thick: 0.24,
     pts: [
       [-3.6, 0, -2.3, 0, -0.9, 0],
@@ -64,7 +83,7 @@ const LIFE4_LIMBS = [
   },
   {
     name: "A bird's wing",
-    says: "A bird's wing: the same upper and forearm bones. Only three fingers are left, partly joined. Scientists still argue which three.",
+    says: "A bird's wing: the same upper and forearm bones, but only three fingers. Scientists still argue which three.",
     thick: 0.1,
     pts: [
       [-3.6, -0.3, -1.6, 0.5, 0.8, -0.2],
@@ -86,22 +105,23 @@ SIMS["same-bones"] = {
       fore = [life4Bone(T, scene, 0xf2c94c), life4Bone(T, scene, 0x4fb0c6)],
       wrist = lifeMesh(T, new T.SphereGeometry(1, 16, 12), lifeMat(T, 0xb388eb), [0, 0, 0]),
       fingers = Array.from({ length: 15 }, () => life4Bone(T, scene, 0x8bc34a)),
-      title = S.label("", [0, 2.75, 0], 1.1),
+      title = S.label("", [0, 2.75, 0], 1.0),
       names = [
-        S.label("1 upper bone", [0, 0, 0], 0.75),
-        S.label("2 forearm bones", [0, 0, 0], 0.75),
-        S.label("Wrist", [0, 0, 0], 0.75),
-        S.label("Fingers", [0, 0, 0], 0.75),
+        life4Name(S, "1 upper bone", [0, 0, 0]),
+        life4Name(S, "2 forearm bones", [0, 0, 0]),
+        life4Name(S, "Wrist", [0, 0, 0]),
+        life4Name(S, "Fingers", [0, 0, 0]),
       ],
       side = new T.Vector3(),
       a = new T.Vector3(),
       b = new T.Vector3();
     let chips = [];
     scene.add(wrist);
-    camera.position.set(0, 0.3, 9.3);
-    S.orbit.target.set(0, 0, 0);
+    camera.position.set(0, 0.9, 11);
+    S.orbit.target.set(0, 0.6, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const draw = (v) => {
       const i = Math.min(2, Math.floor(v)),
         k = v - i,
@@ -126,15 +146,15 @@ SIMS["same-bones"] = {
         for (let n = 0; n < 3; n++) fingers[f * 3 + n](n ? P[3 + f * 3 + n - 1] : P[2], P[3 + f * 3 + n], r * 0.6);
       names[0].position.set((P[0].x + P[1].x) / 2, (P[0].y + P[1].y) / 2 - 0.75, 0);
       names[1].position.set((P[1].x + P[2].x) / 2, (P[1].y + P[2].y) / 2 + 0.8, 0);
-      names[2].position.set(P[2].x, P[2].y - 0.9 - r, 0);
-      names[3].position.set(Math.max(...P.map((p) => p.x)) - 0.6, Math.min(...P.map((p) => p.y)) - 0.55, 0);
+      names[2].position.set(P[2].x - 0.4, P[2].y - 0.9 - r, 0);
+      names[3].position.set(Math.max(...P.map((p) => p.x)) - 0.2, Math.min(...P.map((p) => p.y)) - 0.7, 0);
       const exact = Math.abs(v - near) < 0.08;
       title.userData.set(exact ? LIFE4_LIMBS[near].name : "Changing…");
       elfChosen(chips, exact ? near : -1);
       S.say(
         exact
-          ? `${LIFE4_LIMBS[near].says} Drawn the same length, not their real sizes.`
-          : "The same bones stretch, shrink or join. Bats, whales, birds and people all inherited this set from one shared ancestor, long ago.",
+          ? `${LIFE4_LIMBS[near].says} Drawn the same length, not real size.`
+          : "The same bones stretch, shrink or join. All of them came from one shared ancestor, long ago.",
       );
     };
     const slider = S.slider("Change the limb", [0, 3, 0, 0.05], "", draw);
@@ -163,25 +183,29 @@ SIMS["blood-share"] = {
       // three small shares in front, the three big ones behind
       spot = (i) =>
         [
-          [-3.3, 1.5],
-          [0, 1.5],
-          [0, -1.5],
-          [-3.3, -1.5],
-          [3.3, -1.5],
-          [3.3, 1.5],
+          [-5.2, 2.5],
+          [0, 2.5],
+          [0, -2.5],
+          [-5.2, -2.5],
+          [5.2, -2.5],
+          [5.2, 2.5],
         ][i],
-      labels = LIFE4_BLOOD.map(([name], i) => S.label(name, [spot(i)[0], spot(i)[0] ? -0.5 : -1.1, spot(i)[1]], 0.75)),
+      labels = LIFE4_BLOOD.map(([name], i) => S.label(name, [spot(i)[0], 0, spot(i)[1] + 0.9], 0.68)),
       heart = lifeMesh(T, new T.SphereGeometry(0.42, 20, 14), lifeMat(T, 0xb3202a), [0, 0.5, 0], [1, 1.1, 0.9]);
     let effort = 0,
       numbers = false;
-    scene.add(beans, heart, simShape(T, new T.CylinderGeometry(5.4, 5.4, 0.12, 48), 0x24365c, [0, -0.07, 0]));
+    scene.add(beans, heart, simShape(T, new T.CylinderGeometry(7.4, 7.4, 0.12, 48), 0x24365c, [0, -0.07, 0]));
     LIFE4_BLOOD.forEach((_, i) =>
       scene.add(simRod(T, [0, 0.3, 0], [spot(i)[0] * 0.8, 0.06, spot(i)[1] * 0.8], 0.05, simMat(T, 0x8c1c26))),
     );
-    camera.position.set(0, 5.2, 11.2);
+    life4Name(S, "Heart", [0, 0.2, 0.8]);
+    life4Name(S, "Blood tubes", [2.7, 0.2, 0.4]);
+    life4Name(S, "Red beans = blood", [-4.6, 3.4, -2.5]);
+    camera.position.set(0, 8.5, 12.5);
     S.orbit.target.set(0, 1.3, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     const draw = () => {
       const k = effort / 100;
       let n = 0;
@@ -199,17 +223,17 @@ SIMS["blood-share"] = {
             ),
           );
         labels[i].userData.set(numbers ? `${name}: ${count}` : name);
-        if (z < 0) labels[i].position.y = Math.ceil(count / 25) * GAP + 0.6;
+        if (z < 0) labels[i].position.y = Math.ceil(count / 25) * GAP + 0.5;
       });
       beans.count = n;
       beans.instanceMatrix.needsUpdate = true;
       const litres = numbers ? ` (about ${Math.round(n / 20)} litres a minute)` : "";
       S.say(
         k < 0.15
-          ? `The heart is in the middle. At rest the gut, liver and kidneys get almost half the blood. Each bean is one small share of what the heart pumps in a minute${litres}.`
+          ? `At rest the gut, liver and kidneys get almost half the blood. Each red bean is a small share of what the heart pumps each minute${litres}.`
           : k > 0.85
-            ? `In a hard run the heart pumps about four times as much${litres}. Four fifths goes to the muscles. The gut and kidneys get less than half of before; the brain gets the same.`
-            : `As the body works harder the heart pumps more${litres}, and more of it is sent to the muscles. Numbers are rounded, for a grown-up; bodies differ.`,
+            ? `In a hard run the heart pumps about four times as much${litres}. Four fifths goes to the muscles; the brain gets the same.`
+            : `Harder work: the heart pumps more${litres} and sends more to the muscles. Rounded numbers, for a grown-up.`,
       );
     };
     S.slider("Effort", [0, 100, 0, 5], "", (v) => ((effort = v), draw()));
@@ -244,7 +268,7 @@ SIMS["gill-counterflow"] = {
       high = new T.Color(0xe23a3a),
       waterArrow = simArrow(S, 0x8fd3ff, 0.08),
       bloodArrow = simArrow(S, 0xff9b9b, 0.08),
-      out = S.label("", [0, -2.35, 0], 0.85);
+      out = S.label("", [0, -2.75, 0], 1.3);
     let against = true,
       ntu = 3,
       time = 0,
@@ -261,13 +285,17 @@ SIMS["gill-counterflow"] = {
       bloodBits.push(bit);
       scene.add(bit);
     }
-    S.label("Water", [-3, 1.5, 0], 0.8);
-    S.label("Blood", [-3, -1.5, 0], 0.8);
-    S.label("Thin skin of the gill", [2.3, 1.5, 0], 0.7);
-    camera.position.set(0, 0.6, 9.4);
-    S.orbit.target.set(0, -0.2, 0);
+    life4Name(S, "Water flow", [0, 2.1, 0]);
+    life4Name(S, "Blood flow", [0, -2.1, 0]);
+    life4Name(S, "Yellow: oxygen", [3.5, -2.1, 0]);
+    life4Name(S, "Thin skin", [3.3, 0.05, 0.6]);
+    life4Name(S, "Water", [-3.4, 0.95, 0.6]);
+    life4Name(S, "Blood", [-3.4, -0.95, 0.6]);
+    camera.position.set(0, 0.6, 11);
+    S.orbit.target.set(0, -0.3, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const place = () => {
       let n = 0;
       [water, blood].forEach((levels, ch) => {
@@ -303,8 +331,8 @@ SIMS["gill-counterflow"] = {
       out.position.x = against ? -2 : 2;
       S.say(
         against
-          ? `Blood flows against the water, as in a fish's gill. All the way along, the blood meets water holding a little more oxygen (yellow dots) than the blood has, so oxygen keeps crossing. The blood leaves with about ${got} parts of the water's 16.`
-          : `Blood flows the same way as the water. Soon both hold the same amount, and the crossing stops. The blood can never leave with more than half: here about ${got} of 16.`,
+          ? `Against the water, as in a fish's gill: it always holds a little more oxygen than the blood, so oxygen keeps crossing. Brighter blood has more oxygen.`
+          : `The same way as the water: soon both hold the same amount and the crossing stops. The blood can leave with at most half. Brighter blood has more oxygen.`,
       );
       place();
     };
@@ -347,7 +375,8 @@ SIMS["bone-mends"] = {
       skin = lifeMesh(T, new T.CapsuleGeometry(1.05, 6.4, 8, 20), skinMat, [0, 0, 0]),
       splint = new T.Group(),
       film = simShape(T, new T.PlaneGeometry(30, 22), 0x05080f, [0, 0, -2.5]),
-      stage = S.label("", [0, 2.5, 0], 1.15);
+      stage = S.label("", [0, 2.8, 0], 1.0),
+      splintName = life4Name(S, "Splint", [-2.6, 1.75, 0]);
     let time = 0,
       held = true,
       xray = false,
@@ -363,10 +392,14 @@ SIMS["bone-mends"] = {
     }
     splint.children.slice(0, 2).forEach((board) => (board.material = splintMat));
     scene.add(clot, soft, hard, skin, splint, film);
-    camera.position.set(0, 1.2, 10.5);
-    S.orbit.target.set(0, 0, 0);
+    life4Name(S, "Bone", [-3.6, 0.85, 0.6]);
+    life4Name(S, "The break", [0, -1.85, 0]);
+    life4Name(S, "Skin", [3.4, -1.5, 0.6]);
+    camera.position.set(0, 1.8, 10.5);
+    S.orbit.target.set(0, 0.6, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const draw = () => {
       const clotK = simEase(time, 0, 8) * (1 - simEase(time, 22, 40)),
         softK = simEase(time, 10, 36) * (1 - simEase(time, 42, 68)),
@@ -390,27 +423,25 @@ SIMS["bone-mends"] = {
       hard.scale.multiplyScalar(0.4 + 0.6 * hardK);
       hard.visible = hardK > 0.02;
       hardMat.opacity = xray ? 0.25 + 0.75 * hardK * simMix(0.6, 1, trim) : 1;
-      splint.visible = held;
+      splint.visible = splintName.visible = held;
       film.visible = xray;
       skinMat.opacity = xray ? 0.1 : 0.22;
       skinMat.color.set(xray ? 0xaab4c8 : 0xc98f6b);
       boneMat.color.set(xray ? 0xffffff : 0xf1e6cf);
       boneMat.emissive.set(xray ? 0x8a94a8 : 0x000000);
       const n = time < 10 ? 0 : time < 40 ? 1 : time < 70 ? 2 : 3;
-      stage.userData.set(
-        ["Hours: blood clot", "2 to 3 weeks: soft callus", "Later: hard callus", "Months on: reshaping"][n],
-      );
+      stage.userData.set(["Hours: blood clot", "Weeks: soft callus", "Later: hard callus", "Months: reshaping"][n]);
       S.say(
         (!held && n < 3
-          ? "With no splint the broken ends keep moving. The soft callus tears again and again, so mending is slow and the bone may join bent. "
+          ? "No splint: the ends keep moving, so mending is slow and the bone may join bent. "
           : !held
-            ? "The bone has joined, but bent, because nothing held the ends in line. "
+            ? "Joined, but bent: nothing held the ends in line. "
             : "") +
           [
-            "Blood from torn vessels clots round the break.",
-            `Cells move in and build a soft callus that holds the ends loosely.${xray ? " An X-ray hardly shows it: soft callus is not bone yet." : ""}`,
-            "Bone-building cells turn the soft callus into a hard lump of new bone. Now the bone can carry weight again.",
-            "Slowly the bone's own cells trim the lump away and make the bone smooth and strong. The splint only held it still: the bone did the mending.",
+            "Blood from torn vessels clots (dark red) round the break.",
+            `Cells build a soft callus (pink) that holds the ends loosely.${xray ? " An X-ray hardly shows it." : ""}`,
+            "Bone cells turn it into hard new bone (cream). Now the bone can carry weight again.",
+            "Bone cells trim the lump smooth. The splint only held it still: the bone did the mending.",
           ][n],
       );
     };
@@ -449,8 +480,11 @@ SIMS["squeeze-along"] = {
         0,
       ]),
       down = simArrow(S, 0xffffff, 0.06),
-      mouthName = S.label("Mouth", [0, 0, 0], 0.8),
-      stomachName = S.label("Stomach", [0, 0, 0], 0.8);
+      mouthName = life4Name(S, "Mouth", [0, 0, 0]),
+      stomachName = life4Name(S, "Stomach", [0, 0, 0]),
+      foodName = life4Name(S, "Food", [0, 0, 0]),
+      muscleName = life4Name(S, "Muscle (red)", [0, 0, 0]),
+      pipeName = life4Name(S, "Food pipe", [0, 0, 0]);
     let tilt = 0,
       u = 0.35, // how far along the food pipe the lump is
       squeezing = true,
@@ -467,12 +501,13 @@ SIMS["squeeze-along"] = {
       ),
     );
     scene.add(body);
-    down.set(-3.4, 1.2, 0, 0, -1.6, 0);
-    S.label("Down", [-3.4, 1.6, 0], 0.8);
-    camera.position.set(0, 0.4, 10.8);
+    down.set(4.6, 1.2, 0, 0, -1.6, 0);
+    life4Name(S, "Earth's pull", [4.6, 1.8, 0]);
+    camera.position.set(0, 0.4, 15);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const put = (label, y, out) => {
       const a = (tilt * Math.PI) / 180;
       label.position.set(-Math.sin(a) * y + Math.cos(a) * out, Math.cos(a) * y + Math.sin(a) * out, 0);
@@ -488,17 +523,21 @@ SIMS["squeeze-along"] = {
         ring.scale.set(r / 0.42, r / 0.42, 1);
         ring.material = tight ? busyMat : calmMat;
       });
-      put(mouthName, TOP + 0.75, 1.5);
-      put(stomachName, TOP - LEN - 0.6, -1.6);
+      put(mouthName, TOP + 0.75, 1.6);
+      put(stomachName, TOP - LEN - 0.6, 2.2);
+      put(foodName, y, -1.0);
+      put(pipeName, TOP - LEN * 0.5, 1.6);
+      put(muscleName, y + 1.1, -2.3);
+      muscleName.visible = squeezing;
       const headDown = tilt > 100;
       S.say(
         squeezing
           ? headDown
-            ? "Head down, the food still travels to the stomach. Rings of muscle (red) squeeze just behind it and push it uphill."
-            : "A ring of muscle (red) squeezes just behind the food and pushes it along. The rings in front relax to let it in. Tilt the body: it works every way up."
+            ? "Head down, the food still reaches the stomach: red muscle rings squeeze behind it and push it uphill."
+            : "A ring of muscle (red) squeezes behind the food and pushes it on. Tilt the body: it works every way up."
           : headDown
-            ? "Muscles switched off, head down: the food slides back towards the mouth. Only the squeeze can push it up."
-            : "Muscles switched off: the food can only slide slowly down, pulled by the Earth. Now tilt the body.",
+            ? "Muscles off, head down: the food slides back to the mouth. Only the squeeze can push it up."
+            : "Muscles off: the food only slides slowly down, pulled by the Earth. Now tilt the body.",
       );
     };
     const wave = S.slider("Squeeze wave", [0, 1, 0.35, 0.01], "", (v) => ((u = v), draw()));
@@ -556,7 +595,7 @@ SIMS["placenta-cord"] = {
       FAR = -40, // the close-up of the wall is built far below, and seen only in the small second view
       marker = lifeMesh(T, new T.SphereGeometry(0.13, 16, 12), new T.MeshBasicMaterial({ color: 0xffe14d }), [0, 0, 0]),
       nearMarker = lifeMesh(T, new T.SphereGeometry(0.16, 16, 12), marker.material, [0, FAR, 0.2]),
-      where = S.label("", [-0.6, 3.3, 0], 0.95),
+      where = S.label("", [-1.4, 3.7, 0], 1.1),
       path = new T.CatmullRomCurve3([...MOTHER, ...CORD, [-0.1, 0.3, 0]].map((p) => new T.Vector3(...p))),
       near = new T.PerspectiveCamera(30, 1, 0.1, 100),
       rnd = simRandom(5),
@@ -616,14 +655,18 @@ SIMS["placenta-cord"] = {
     );
     near.position.set(0, FAR, 6);
     near.lookAt(0, FAR, 0);
-    S.inset(near, "Up close: mother | wall | baby", [0.02, 0.02, 0.34]);
-    S.label("Placenta", [2.6, 2.75, 0], 0.8);
-    S.label("Cord", [1.35, -0.75, 0.9], 0.8);
-    S.label("Water", [-1.2, 1.9, 0], 0.8);
-    camera.position.set(-1.5, 0.6, 10.4);
+    S.inset(near, "Up close: mother | wall | baby", [0.02, 0.52, 0.3]);
+    life4Name(S, "Placenta", [4.1, 2.5, 0]);
+    life4Name(S, "Cord", [1.35, -0.75, 0.9]);
+    life4Name(S, "Warm water", [-1.0, 2.1, 0]);
+    life4Name(S, "Baby", [-1.3, -1.9, 0.8]);
+    life4Name(S, "Mother's tube", [3.0, -2.5, 0.3]);
+    life4Name(S, "Womb wall", [-2.4, -2.9, 0]);
+    camera.position.set(-1.5, 0.6, 14.5);
     S.orbit.target.set(-1.5, 0.1, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 14;
+    life4Lift(S);
     const place = () => {
       // close-up: blood cells stream down on the mother's side and up on the baby's; small dots cross the wall
       for (let i = 0; i < 36; i++) {
@@ -650,14 +693,16 @@ SIMS["placenta-cord"] = {
         onPath = leg === 0 ? simMix(0, 0.3, u / 0.35) : leg === 1 ? 0.3 : simMix(0.3, 1, simSpan(u, 0.55, 1));
       path.getPoint(onPath, marker.position);
       nearMarker.position.x = simMix(-1.1, 1.1, simSpan(u, 0.35, 0.55));
-      where.userData.set(["Mother's blood", "Crossing the wall", "Along the cord", "In the baby"][leg]);
+      where.userData.set(
+        ["Yellow dot: mother", "Yellow dot: the wall", "Yellow dot: the cord", "Yellow dot: the baby"][leg],
+      );
       S.say(
         [
-          "The baby cannot eat or breathe in the womb. The mother's blood brings food and oxygen (the yellow dot) to the placenta.",
-          "In the placenta the two bloods stay apart, with a very thin wall between them. Food and oxygen pass through the wall into the baby's blood.",
-          `The baby's blood carries the food and oxygen along the cord.${waste ? " Waste (grey dots) goes back the other way, and the mother's body gets rid of it." : ""}`,
-          "The food and oxygen reach the baby, who is growing in warm water. After birth, the place where the cord joined becomes the belly button.",
-        ][leg] + (leg === 1 ? " The picture is simple: a real placenta has many tiny branches." : ""),
+          "The baby cannot eat or breathe in the womb. The mother's blood brings food and oxygen to the placenta.",
+          "Two bloods, one very thin wall: food and oxygen pass into the baby's blood, and the bloods never mix. A real placenta has many tiny branches.",
+          `The baby's blood carries the food and oxygen along the cord.${waste ? " Waste (grey dots) goes back to the mother." : ""}`,
+          "The food and oxygen reach the baby, who grows in warm water. After birth, the cord's place becomes the belly button.",
+        ][leg],
       );
       place();
     };
@@ -676,7 +721,7 @@ SIMS["placenta-cord"] = {
 const LIFE4_SWIMMERS = [
   {
     name: "Amoeba",
-    says: "An amoeba is one cell. She pushes out false feet, flows into them, and wraps them round food. No mouth, no legs: one cell does every job.",
+    says: "One cell. She pushes out false feet and wraps them round food. No mouth, no legs: one cell does every job.",
     parts: [
       ["False foot", [2.1, 1.5, 0]],
       ["Nucleus", [-0.3, -0.75, 0]],
@@ -686,7 +731,7 @@ const LIFE4_SWIMMERS = [
   },
   {
     name: "Paramecium",
-    says: "A paramecium is one cell, covered in tiny hairs that beat like oars. Food is swept into her mouth groove, and small pumps push extra water out.",
+    says: "One cell, covered in tiny hairs that beat like oars. Food is swept into her mouth groove; small pumps push extra water out.",
     parts: [
       ["Tiny hairs", [1.6, 1.55, 0]],
       ["Mouth groove", [0.2, -1.5, 0]],
@@ -696,7 +741,7 @@ const LIFE4_SWIMMERS = [
   },
   {
     name: "Euglena",
-    says: "A euglena is one cell. Her red eyespot helps her find the light, her whip pulls her there, and her green chloroplasts make sugar from sunlight.",
+    says: "One cell. Her red eyespot finds the light, her whip pulls her there, and green chloroplasts make sugar from sunlight.",
     parts: [
       ["Whip", [2.8, -0.75, 0]],
       ["Red eyespot", [0.7, -1.25, 0]],
@@ -713,6 +758,7 @@ SIMS["pond-swimmers"] = {
       rnd = simRandom(3),
       groups = LIFE4_SWIMMERS.map(() => new T.Group()),
       names = [0, 1, 2].map(() => S.label("", [0, 0, 0], 0.8)),
+      title = S.label("", [0, 2.4, 0], 0.85),
       specks = bodyDots(S, 40, 0x9fb7d9, 0.12),
       speckAt = Array.from({ length: 40 }, () => [rnd() * 12 - 6, rnd() * 7 - 3.5, rnd() * 3 - 3]),
       v = new T.Vector3();
@@ -771,14 +817,17 @@ SIMS["pond-swimmers"] = {
         depthTest: false,
       }),
     );
-    glow.position.set(3.0, 1.9, -1);
+    glow.position.set(3.2, 2.3, -1);
     glow.scale.set(3, 3, 1);
-    const light = S.label("Light", [2.9, 2.2, 0], 0.7);
+    const light = life4Name(S, "Light", [3.2, 2.4, 0]);
+    life4Name(S, "Not real size", [3.2, -2.0, 0]);
+    life4Name(S, "Specks: water", [-3.0, -2.0, 0]);
     scene.add(glow);
-    camera.position.set(0, 0.3, 7);
-    S.orbit.target.set(0, 0, 0);
+    camera.position.set(0, 0.6, 10);
+    S.orbit.target.set(0, 0.3, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 16;
+    life4Lift(S);
     const move = () => {
       feet.forEach((foot, i) => {
         const a = [0.4, 1.7, 2.9, 4.1, 5.3][i],
@@ -815,8 +864,9 @@ SIMS["pond-swimmers"] = {
         names[i].position.set(...at);
       });
       glow.visible = light.visible = k === 2;
+      title.userData.set(LIFE4_SWIMMERS[k].name);
       elfChosen(chips, k);
-      S.say(`${LIFE4_SWIMMERS[k].says} All three are drawn the same size; really the euglena is much the smallest.`);
+      S.say(LIFE4_SWIMMERS[k].says);
       move();
     };
     chips = S.buttons(LIFE4_SWIMMERS.map((s, i) => [s.name, () => pick(i)]));
@@ -848,7 +898,9 @@ SIMS["drift-or-walk"] = {
       cargo = lifeMesh(T, new T.SphereGeometry(0.3, 18, 12), lifeMat(T, 0xf59e0b), [START, 0, 0]),
       feet = [0, 1].map(() => lifeMesh(T, new T.SphereGeometry(0.09, 10, 8), lifeMat(T, 0xffe14d), [START, -0.62, 0])),
       line = simShape(T, new T.TorusGeometry(1.2, 0.05, 8, 40), 0x7ee081, [0, 0, 0]),
-      finish = S.label("Finish", [0, 1.75, 0], 0.8),
+      finish = life4Name(S, "Finish", [0, 1.75, 0]),
+      carriedName = life4Name(S, "Carried parcel", [START, 0.75, 0]),
+      motorName = life4Name(S, "Motor protein", [START, -2.0, 0]),
       board = mechText(S, [0, 0, 0], 0.011, 3, true);
     let far = 6,
       beats = 0,
@@ -869,12 +921,15 @@ SIMS["drift-or-walk"] = {
     );
     cell.rotation.z = Math.PI / 2;
     scene.add(cell);
-    S.label("Track", [2.6, -1.25, 0], 0.7);
-    S.label("Start", [START, -1.8, 0], 0.8);
-    camera.position.set(0, 1.4, 10.6);
+    life4Name(S, "Track", [3.5, -1.25, 0]);
+    life4Name(S, "Start", [START, -1.25, 0]);
+    life4Name(S, "Blue: drifters", [-0.6, -1.25, 0]);
+    life4Name(S, "Cell", [3.9, 2.8, 0]);
+    camera.position.set(0, 1.6, 12.2);
     S.orbit.target.set(0, 0.2, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const end = () => START + (far / 12) * 8;
     const show = () => {
       for (let i = 0; i < N; i++) drifters.setMatrixAt(i, m.makeTranslation(xs[i], ys[i], zs[i]));
@@ -882,6 +937,7 @@ SIMS["drift-or-walk"] = {
       const x = Math.min(end(), START + beats * STRIDE),
         step = (x / 0.3) % 2;
       cargo.position.set(x, -0.2, 0);
+      carriedName.position.x = motorName.position.x = x;
       // the two feet take turns: one holds the track while the other swings past
       feet[0].position.set(x + (step < 1 ? step - 0.5 : 1.5 - step) * 0.3, -0.62, 0);
       feet[1].position.set(x - (step < 1 ? step - 0.5 : 1.5 - step) * 0.3, -0.62, 0);
@@ -914,8 +970,8 @@ SIMS["drift-or-walk"] = {
       line.position.x = finish.position.x = end();
       S.say(
         far <= 3
-          ? "A short way: wandering parcels (blue) get there about as soon as the one a motor protein carries (orange). Drifting is fine across a small cell."
-          : "A long way: the carried parcel goes steadily, step after step along the track. The drifters wander back and forth. Twice as far takes a drifter about four times as long.",
+          ? "A short way: the blue drifters get there about as soon as the orange parcel a motor protein carries. Drifting is fine in a small cell."
+          : "A long way: the carried parcel goes steadily along the track; the drifters wander. Twice as far takes a drifter about four times as long.",
       );
       show();
     };
@@ -960,20 +1016,22 @@ SIMS["chromosome-shuffle"] = {
         T,
         new T.SphereGeometry(1, 32, 20),
         lifeMat(T, 0xffe9a8, 0.22, { depthWrite: false }),
-        [0, -1.7, -0.3],
+        [0, -1.2, -0.3],
       ),
-      count = S.label("", [0, 3.2, 0], 0.95),
+      count = S.label("", [0, 4.3, 0], 1.1),
       seen = new Set();
     let n = 3,
       rnd = simRandom(29),
       choice = [];
     scene.add(cell, ...pairs.flat(), ...picked);
-    S.label("Pairs in the parent's cell", [0, 2.45, 0], 0.75);
-    S.label("One egg or sperm cell", [0, -3.05, 0], 0.75);
-    camera.position.set(0, 0, 10.6);
-    S.orbit.target.set(0, 0, 0);
+    const parent = S.label("", [0, 3.1, 0], 1.0);
+    life4Name(S, "Rods = chromosomes", [0, 0.6, 0]);
+    life4Name(S, "One egg or sperm cell", [0, -2.7, 0]);
+    camera.position.set(0, 0.6, 14);
+    S.orbit.target.set(0, 0.6, 0);
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 18;
+    S.orbit.maxDistance = 20;
+    life4Lift(S);
     const draw = () => {
       const gap = Math.min(1.5, 8.4 / n),
         r = gap * 0.2;
@@ -982,23 +1040,24 @@ SIMS["chromosome-shuffle"] = {
           tall = 0.55 - (i / MAX) * 0.25; // the pairs are numbered from the longest to the shortest
         pair.forEach((rod, side) => {
           rod.visible = i < n;
-          rod.position.set(x + (side ? r : -r) * 1.05, 1.2, 0);
+          rod.position.set(x + (side ? r : -r) * 1.05, 1.7, 0);
           rod.scale.set(r, tall, r);
         });
         picked[i].visible = i < n;
         picked[i].material = mats[choice[i]];
-        picked[i].position.set(x * 0.8, -1.7, 0);
+        picked[i].position.set(x * 0.8, -1.2, 0);
         picked[i].scale.set(r, tall, r);
       });
       cell.scale.set(Math.max(1.4, (n * gap * 0.8) / 2 + 0.6), 1.15, 0.6);
       const ways = 2 ** n,
         who = LIFE4_PAIRS[n];
       count.userData.set(`${ways.toLocaleString("en-IN")} different mixes`);
+      parent.userData.set(`${who || "Parent's cell"}: ${n} pairs`);
       S.say(
-        `${who ? `${who} has ${n} pairs. ` : ""}Each pair has one chromosome from the parent's mother (purple) and one from the father (green). An egg or sperm cell gets one from every pair, by chance. ${
+        `Each pair: purple from the parent's mother, green from the father. The egg or sperm cell gets one of each pair, by chance. ${
           n <= 4
-            ? `You have made ${seen.size} of the ${ways} mixes: press Shuffle to find them all.`
-            : "Real cells also swap pieces between the two of a pair, so there are far more mixes still."
+            ? `Found ${seen.size} of ${ways} mixes: press Shuffle.`
+            : "Real cells swap pieces too: even more mixes."
         }`,
       );
     };
@@ -1053,8 +1112,8 @@ SIMS["rusting-sea"] = {
       flakes = bodyDots(S, 40, 0xc8452e, 0.14),
       rnd = simRandom(8),
       seeds = Array.from({ length: 80 }, () => [rnd(), rnd(), rnd()]),
-      ironName = S.label("", [-2, 1.1, 0], 0.95),
-      airName = S.label("", [1.6, 2.75, 0], 0.95),
+      ironName = S.label("", [-2.3, 1.5, 0.8], 0.85),
+      airName = S.label("", [0, 3.0, 0.8], 1.0),
       v = new T.Vector3();
     let time = 0,
       microbes = 5,
@@ -1067,11 +1126,15 @@ SIMS["rusting-sea"] = {
       lifeMesh(T, new T.BoxGeometry(9, 1.2, 2.6), skyMat, [0, 2.6, 0]),
       simShape(T, new T.BoxGeometry(9, 0.6, 2.6), 0x5b5148, [0, -1.6, 0]),
     );
-    S.label("Oxygen-making microbes", [0, -2.4, 0], 0.95);
-    camera.position.set(0, 1.2, 10.6);
-    S.orbit.target.set(0, 0.6, 0);
+    life4Name(S, "Oxygen-making microbes", [0, -2.4, 0]);
+    life4Name(S, "Rust layers", [3.3, -0.3, 0.8]);
+    life4Name(S, "White: oxygen", [-3.3, 0.2, 0.8]);
+    life4Name(S, "Red: rust", [3.3, 0.9, 0.8]);
+    camera.position.set(0, 1.4, 13.2);
+    S.orbit.target.set(0, 0.4, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const place = () => {
       // each bubble of oxygen rises from a mound. While iron is left in the water it turns into a flake of rust, which sinks
       const live = Math.round(microbes);
@@ -1109,10 +1172,10 @@ SIMS["rusting-sea"] = {
       airName.userData.set(air > 0.05 ? "Oxygen in the air" : "Air: no oxygen yet");
       S.say(
         microbes === 0
-          ? "No microbes, no oxygen. The young sea stays green with dissolved iron, the way salt stays dissolved."
+          ? "No microbes, no oxygen. The young sea stays green with dissolved iron."
           : iron > 0.05
-            ? `Tiny microbes make oxygen from sunlight and water. Where the oxygen meets the iron, rust forms and sinks. Layer after layer it builds striped rock${rust > 0.3 ? ", like the iron ore of Kudremukh, Sandur and Bailadila" : ""}.`
-            : "The iron is used up, so the oxygen now fills the sea and leaks into the air. For many older microbes oxygen was a poison; for others it opened new ways to live. The colours are chosen to help.",
+            ? `Microbes make oxygen from sunlight. It meets the iron, and rust sinks in layers${rust > 0.3 ? ", like the iron ore of Kudremukh, Sandur and Bailadila" : ", making striped rock"}.`
+            : "Iron used up: oxygen now fills the sea and leaks into the air. To many older microbes it was a poison. Colours chosen to help.",
       );
       place();
     };
@@ -1142,20 +1205,25 @@ SIMS["dice-clock"] = {
       lines = [strip(2.0), strip(-2.0)],
       old = strip(0),
       forks = [simArrow(S, 0xcfd8ea, 0.06), simArrow(S, 0xcfd8ea, 0.06)],
-      score = S.label("", [0, 3.45, 0], 0.95);
+      score = S.label("", [0, 3.2, 0], 1.25);
     let time = 20,
       seed = 41,
       start = [],
       history = [];
-    S.label("Shared ancestor, long ago", [0, 0.75, 0], 0.8);
-    S.label("One line today", [0, 2.75, 0], 0.8);
-    S.label("Sister line today", [0, -2.75, 0], 0.8);
-    forks[0].set(-3.4, 0.5, 0, 0, 1.05, 0);
-    forks[1].set(3.4, -0.5, 0, 0, -1.05, 0);
-    camera.position.set(0, 0.2, 10.4);
-    S.orbit.target.set(0, 0.1, 0);
+    life4Name(S, "Line A", [-5.3, 2.0, 0]);
+    life4Name(S, "Ancestor", [-5.3, 0, 0]);
+    life4Name(S, "Line B", [-5.3, -2.0, 0]);
+    life4Name(S, "Passed on", [-1.9, 1.0, 0]);
+    life4Name(S, "White: differs", [2.4, 1.0, 0]);
+    life4Name(S, "DNA letters", [-2.4, -1.0, 0]);
+    life4Name(S, "Passed on", [1.9, -1.0, 0]);
+    forks[0].set(-3.4, 0.45, 0, 0, 1.1, 0);
+    forks[1].set(3.4, -0.45, 0, 0, -1.1, 0);
+    camera.position.set(0, 0.8, 12.5);
+    S.orbit.target.set(0, 0.4, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const paint = (sheet, letters, other) => {
       const { g, W, H } = sheet,
         w = W / SITES;
@@ -1200,11 +1268,11 @@ SIMS["dice-clock"] = {
       score.userData.set(`${differ} of ${SITES} letters differ`);
       S.say(
         time === 0
-          ? "Two lines have just split from one ancestor. Their DNA letters are still the same. Slide time forward."
-          : `Now and then, by chance, a letter is miscopied (white boxes show where the two lines differ). More time, more differences, so the count works like a clock. ${
+          ? "Lines A and B have just split from one ancestor, so their DNA letters still match. Slide time forward."
+          : `By chance a letter is miscopied now and then: more time, more white boxes (A and B differ). ${
               changes > differ
-                ? `But ${changes} changes happened and only ${differ} show: some hit the same spot. That is why the answer comes as a range.`
-                : "Roll again: chance gives a slightly different count each time, so the answer comes as a range."
+                ? `${changes} changes, only ${differ} show: some hit the same spot, so the answer is a range.`
+                : "Roll again: the count changes a little, so the answer is a range."
             }`,
       );
     };
@@ -1228,7 +1296,10 @@ SIMS["octopus-squeeze"] = {
       wallMat = lifeMat(T, 0x8fa3b8, 0.5, { side: T.DoubleSide, depthWrite: false }),
       wall = new T.Mesh(new T.BufferGeometry(), wallMat),
       ring = new T.Mesh(new T.TorusGeometry(BEAK, 0.025, 8, 24), new T.MeshBasicMaterial({ color: 0xffe14d })),
-      verdict = S.label("", [0, 2.7, 0], 0.95);
+      verdict = S.label("", [0, 3.1, 0], 0.9),
+      armsName = life4Name(S, "Arms", [0, 0, 0]),
+      beakName = life4Name(S, "Beak", [0, 0, 0]),
+      bodyName = life4Name(S, "Soft body", [0, 0, 0]);
     let hole = 0.5,
       push = 0.3;
     for (let arm = 0; arm < 8; arm++)
@@ -1250,11 +1321,13 @@ SIMS["octopus-squeeze"] = {
     ring.rotation.y = wall.rotation.y = Math.PI / 2;
     scene.add(beak, wall, ring, eyes[0].mesh, eyes[1].mesh);
     beak.rotation.z = -Math.PI / 2;
-    S.label("Yellow ring: beak", [0, -2.5, 0], 0.9);
-    camera.position.set(2.2, 1.8, 9.9);
+    life4Name(S, "Yellow ring: beak", [0, -2.4, 0]);
+    life4Name(S, "Wall", [0, -1.6, 0]);
+    camera.position.set(2.6, 2.2, 11.7);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const draw = () => {
       const fits = hole >= BEAK,
         // she starts on the left with her arm tips at the wall, and at 1 she is all the way through. The beak (2 back
@@ -1272,6 +1345,9 @@ SIMS["octopus-squeeze"] = {
         mesh.scale.set(r / Math.max(thin, 0.5), r * thin, r * thin);
       });
       beak.position.set(reach - 2.0, 0, 0);
+      armsName.position.set(reach - 0.3, 1.0, 0);
+      beakName.position.set(reach - 2.0, -0.95, 0);
+      bodyName.position.set(reach - 3.4, 1.25, 0);
       eyes.forEach(({ side, mesh }) => {
         const x = reach - 2.45,
           s = squeeze(x, 0.5);
@@ -1284,9 +1360,9 @@ SIMS["octopus-squeeze"] = {
       );
       S.say(
         stuck
-          ? "Her arms slip through, but her beak cannot: it is the one hard part of her body, and it will not squash. The yellow ring shows its size."
+          ? "Her arms slip through, but her beak cannot: it is the one hard part of her body, and it will not squash."
           : fits
-            ? "An octopus has no bones. Her soft body thins and stretches to pass any hole wider than her beak (yellow ring), the one hard part she has."
+            ? "An octopus has no bones. Her soft body squeezes through any hole wider than her beak (yellow ring), her one hard part."
             : "This hole is narrower than her beak (yellow ring). Push her through and see where she stops.",
       );
     };
@@ -1307,8 +1383,10 @@ SIMS["worm-water-skeleton"] = {
       ),
       bristles = rings.map(() => lifeMesh(T, new T.ConeGeometry(0.05, 0.22, 6), lifeMat(T, 0xf4e6d0), [0, 0, 0])),
       marks = Array.from({ length: 12 }, () => simShape(T, new T.BoxGeometry(0.3, 0.03, 0.12), 0x6b7f4d, [0, 0, 0])),
-      head = S.label("Head", [0, 0.75, 0], 0.8),
-      note = S.label("", [0, 2.1, 0], 1.15);
+      head = life4Name(S, "Head", [0, 0.75, 0]),
+      note = S.label("", [0, 2.5, 0], 1.3),
+      tail = life4Name(S, "Tail", [0, 0.75, 0]),
+      ringName = life4Name(S, "Ring: water in muscle", [0, 1.45, 0]);
     let squeeze = 0,
       wave = 0,
       crawling = false,
@@ -1316,10 +1394,12 @@ SIMS["worm-water-skeleton"] = {
       travelled = 0,
       lens = new Array(SEG).fill(LONG);
     scene.add(...rings, ...bristles, ...marks, simShape(T, new T.BoxGeometry(11, 0.3, 3), 0x4a3a2a, [0, -0.78, 0]));
-    camera.position.set(0, 1.1, 9.5);
-    S.orbit.target.set(0, 0.1, 0);
+    life4Name(S, "Soil", [3.6, -1.35, 1.0]);
+    camera.position.set(0, 1.4, 9.5);
+    S.orbit.target.set(0, 0.6, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const centres = (l) => {
       let x = 0;
       return l.map((len) => (x += len) - len / 2);
@@ -1347,19 +1427,17 @@ SIMS["worm-water-skeleton"] = {
         mark.position.set(((((i * 0.9 - travelled) % 10.8) + 10.8) % 10.8) - 5.4, -0.62, i % 2 ? 0.9 : -0.9),
       );
       head.position.x = after[SEG - 1] - mid;
+      tail.position.x = after[0] - mid;
+      ringName.position.x = after[3] - mid;
       note.userData.set(
-        crawling
-          ? "Thin rings reach, fat grip"
-          : squeeze > 0.95
-            ? "Half as wide, 4 times longer"
-            : "Same water, new shape",
+        crawling ? "Thin reach, fat grip" : squeeze > 0.95 ? "Half as wide, 4× longer" : "Same water, new shape",
       );
       S.say(
         crawling
-          ? "A wave of squeezing runs from head to tail. Thin rings reach forward; fat rings grip the soil with tiny bristles. So the earthworm moves ahead with no bones at all."
+          ? "A squeeze wave runs from head to tail. Thin rings reach forward; fat rings grip the soil with tiny bristles. No bones needed."
           : squeeze < 0.05
-            ? "An earthworm has no bones. Each ring of her body is a bag of water wrapped in muscle. Here the long muscles pull, so every ring is short and fat."
-            : "Ring muscles squeeze. Water cannot be squashed smaller, so each ring must get longer as it gets thinner. Water is her skeleton. Only eight rings are drawn: she has many more.",
+            ? "An earthworm has no bones. Each ring is a bag of water in muscle. Here the long muscles pull, so every ring is short and fat."
+            : "Ring muscles squeeze. Water cannot be squashed, so a thinner ring gets longer: water is her skeleton. (Eight rings drawn; she has many more.)",
       );
     };
     S.slider("Ring muscles squeeze", [0, 1, 0.4, 0.05], "", (v) => ((squeeze = v), (crawling = false), draw()));
@@ -1377,7 +1455,7 @@ SIMS["compound-eye"] = {
       H = 192,
       src = document.createElement("canvas"),
       sheet = simSheet(T, 7.2, 5.4, 512, true),
-      eye = lifeMesh(T, new T.BufferGeometry(), simMat(T, 0x8a3b2a, 0.35, { flatShading: true }), [-3.3, -2.3, 1.2]);
+      eye = lifeMesh(T, new T.BufferGeometry(), simMat(T, 0x8a3b2a, 0.35, { flatShading: true }), [-3.4, -2.0, 1.2]);
     let facets = 14,
       ours = false;
     src.width = W;
@@ -1411,13 +1489,19 @@ SIMS["compound-eye"] = {
     blob(186, 62, 9, 12, "#f08a1c");
     blob(178, 62, 2, 9, "#2a1b14");
     const data = g.getImageData(0, 0, W, H).data;
-    sheet.mesh.position.set(0.4, 0.4, 0);
+    sheet.mesh.position.set(0.4, 0.8, 0);
+    sheet.mesh.scale.setScalar(0.9);
     scene.add(sheet.mesh, eye);
-    S.label("One eye", [-3.3, -3.25, 1.2], 0.7);
-    camera.position.set(0, 0, 9.6);
-    S.orbit.target.set(0, 0, 0);
+    life4Name(S, "One fly eye", [-1.0, -2.2, 1.2]);
+    life4Name(S, "Hibiscus", [-0.33, 1.25, 0.2]);
+    life4Name(S, "Butterfly", [1.66, 1.66, 0.2]);
+    life4Name(S, "Flower", [2.15, 0.0, 0.2]);
+    const view = S.label("", [0.4, 3.75, 0], 1.0);
+    camera.position.set(0, 0.6, 13.3);
+    S.orbit.target.set(0, 0.6, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 16;
+    life4Lift(S);
     const draw = () => {
       const p = sheet.g,
         R = sheet.W / (facets * Math.sqrt(3)), // each facet is a six-sided window; `facets` of them fit across
@@ -1450,13 +1534,14 @@ SIMS["compound-eye"] = {
             p.stroke();
           }
       sheet.done();
+      view.userData.set(ours ? "A person's view" : "A fly's view");
       simReshape(eye, new T.SphereGeometry(0.85, Math.round(facets / 2) + 2, Math.round(facets / 4) + 2));
       S.say(
         ours
-          ? "This is the garden as a person's eye shows it: one lens, and a very fine picture. Switch back to the fly's view."
+          ? "The same garden through a person's eye: one lens, a very fine picture. Switch back to the fly's view."
           : facets < 20
-            ? "Each six-sided facet of the eye catches one dot of colour. With few facets the hibiscus is only a red smudge."
-            : "More facets, finer picture. A housefly has thousands of facets in each eye. Her picture is still coarser than ours, but she notices movement very quickly. This is only a rough idea: nobody knows just how the world looks to a fly.",
+            ? "Each six-sided facet catches one dot of colour. With few facets the hibiscus is only a red smudge."
+            : "More facets, finer picture. A housefly has thousands in each eye, and sees movement very fast. A rough idea only: nobody knows how a fly really sees.",
       );
     };
     S.slider("Facets across", [6, 64, 14, 2], "", (v) => ((facets = v), draw()));
@@ -1469,17 +1554,17 @@ const LIFE4_BODIES = [
   {
     name: "Starfish",
     every: 36,
-    yes: "The halves match. A starfish can be cut five ways like this: her body is arranged round a middle, like a wheel. (A real one has a small sieve plate off to one side, so she is not quite perfect.)",
+    yes: "The halves match. Five cuts work: her body is arranged round a middle, like a wheel. (A small sieve plate off to one side spoils it a little.)",
   },
   {
     name: "Jellyfish",
     every: 45,
-    yes: "The halves match. This jellyfish matches in four ways: her body is arranged round a middle, with no left or right.",
+    yes: "The halves match. Four cuts work: her body is arranged round a middle, with no left or right.",
   },
   {
     name: "Gecko",
     every: 180,
-    yes: "The halves match: a left side and a right side. This is the only cut that works. Bodies like this have a head end that goes first.",
+    yes: "The halves match: left side and right side. Only this cut works. She has a head end that goes first.",
   },
   {
     name: "Snail",
@@ -1570,7 +1655,9 @@ SIMS["cut-the-body"] = {
         side: T.DoubleSide,
         depthWrite: false,
       }),
-      verdict = S.label("", [0, 3.3, 0], 1.05);
+      verdict = S.label("", [0, 0.2, -3.5], 1.3),
+      cutName = life4Name(S, "Yellow: the cut", [0, 0, 0]);
+    life4Name(S, "White ghost: flipped half", [0, 0.3, 2.9]);
     let kind = 0,
       angle = 0,
       chips = [];
@@ -1580,10 +1667,11 @@ SIMS["cut-the-body"] = {
     flip.add(unturn);
     pivot.add(flip);
     scene.add(...real, pivot, cut);
-    camera.position.set(0, 7.4, 5.6);
+    camera.position.set(0, 9.6, 7.3);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 16;
+    life4Lift(S);
     const draw = () => {
       const { every, yes, name } = LIFE4_BODIES[kind],
         turn = (angle * Math.PI) / 180,
@@ -1592,14 +1680,15 @@ SIMS["cut-the-body"] = {
       real.forEach((g, i) => (g.visible = ghosts[i].visible = i === kind));
       cut.rotation.y = pivot.rotation.y = turn;
       unturn.rotation.y = -turn;
-      verdict.userData.set(match ? "The halves match" : "No match here");
+      verdict.userData.set(`${name}: ${match ? "halves match" : "no match"}`);
+      cutName.position.set(Math.cos(turn) * 4.1, 0.8, -Math.sin(turn) * 4.1);
       elfChosen(chips, kind);
       S.say(
         match
           ? yes
           : every
-            ? `The white ghost is the ${name.toLowerCase()} flipped over the yellow cut. Here the ghost does not sit on her body, so the two halves are not alike. Turn the cut to find where they match.`
-            : "A snail begins life with two matching sides, but her shell coils to one side. Turn the cut all the way round: the ghost never sits on her body.",
+            ? `The white ghost is the ${name.toLowerCase()} flipped over the cut. It does not sit on her body, so the halves differ. Turn the cut to find a match.`
+            : "A snail starts with two matching sides, but her shell coils to one side. At every angle the ghost misses her body.",
       );
     };
     chips = S.buttons(LIFE4_BODIES.map((b, i) => [b.name, () => ((kind = i), draw())]));
@@ -1663,18 +1752,24 @@ SIMS["shark-electric"] = {
       }),
     );
     scene.add(shark, fish, wires, lifeMesh(T, new T.BoxGeometry(11, 1.2, 4), sandMat, [0, -0.6, 0]));
-    S.label("Sand", [-3.6, -0.75, 2], 0.8);
-    const hidden = S.label("", [FISH[0], -1.6, 2], 0.8);
-    camera.position.set(0, 2.2, 10.4);
-    S.orbit.target.set(0, 0.6, 0);
+    life4Name(S, "Sand", [-3.6, -0.75, 2]);
+    const hidden = S.label("", [FISH[0], -0.45, 2.1], 0.8),
+      sharkName = life4Name(S, "Shark", [0, 0, 0]),
+      poreName = life4Name(S, "Snout pores", [0, 0, 0]);
+    life4Name(S, "Blue: electric field", [1.0, 3.9, 0]);
+    camera.position.set(0, 2.6, 12);
+    S.orbit.target.set(0, 1.3, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const draw = () => {
       const snout = x + 1.75,
         far = Math.hypot(snout - FISH[0], 1.05 - FISH[1]),
         bars = simClamp(Math.round(8 * (1.5 / far) ** 3), 0, 8), // this kind of field fades with the cube of the distance
         feels = bars >= 3;
       shark.position.set(x, 1.05, 0);
+      sharkName.position.set(x - 0.4, 1.95, 0);
+      poreName.position.set(x + 1.9, 0.35, 0);
       shark.rotation.z = feels ? -0.32 : 0;
       pores.forEach((pore) => pore.scale.setScalar(feels ? 0.09 : 0.04));
       sandMat.opacity = seeThrough ? 0.35 : 1;
@@ -1686,9 +1781,9 @@ SIMS["shark-electric"] = {
       S.say(
         feels
           ? battery
-            ? "No fish, no smell, only two wires giving the same faint electricity, and she still turns to bite at the spot. Adrianus Kalmijn tried this in 1971. It showed that the sense is electric."
-            : "Now the jelly-filled pores on her snout (yellow) feel the field. She turns to the exact spot, though she cannot see the fish under the sand."
-          : `Every living body in sea water makes a faint electric field (blue loops). The shark is still too far to feel ${battery ? "the wires" : "this flatfish"}: twice as far away, the field is about eight times fainter. The loops are drawn far stronger than the real field.`,
+            ? "Only two wires with faint electricity, and she still bites the spot. Adrianus Kalmijn tried this in 1971: the sense is electric."
+            : "The jelly-filled pores on her snout (yellow) feel the field. She turns to the spot, though she cannot see the fish under the sand."
+          : `Every living body in sea water makes a faint electric field (blue loops, drawn far too strong). She is too far to feel ${battery ? "the wires" : "it"}: twice as far, about eight times fainter.`,
       );
     };
     S.slider("Move the shark", [-3.4, 0.8, -3.2, 0.1], "", (v) => ((x = v), draw()));
