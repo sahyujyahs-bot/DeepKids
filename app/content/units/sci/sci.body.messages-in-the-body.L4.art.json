@@ -451,6 +451,17 @@
   "credit": "Illustration made with OpenArt (Seedream 4.5) from a DeepKids brief",
   "ar": 1.333
  },
+ "spot.0": {
+  "src": "media/img/sci.body.messages-in-the-body.L4/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.564,
+  "crop": [
+   0.0096,
+   0.156,
+   0.9904,
+   0.844
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.body.messages-in-the-body.L4/spot.2.webp",
   "credit": "po-po-pro, CC BY, via iNaturalist",

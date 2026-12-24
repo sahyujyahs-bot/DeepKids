@@ -355,6 +355,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.5": {
+  "src": "media/img/sci.space-time.time.L4/spot.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.387,
+  "crop": [
+   0.0365,
+   0.0742,
+   0.9635,
+   0.9258
+  ]
+ },
  "spot.6": {
   "src": "media/img/sci.space-time.time.L4/spot.6.webp",
   "drawn": true,
