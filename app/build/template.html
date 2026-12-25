@@ -23051,9 +23051,11 @@ Object.assign(ACT, {
 });
 
 /* Interest lenses: things a child notices in something they love (badminton, cooking, music…), each with the unit that
-   explains it. lenses.json holds them. A lens is the family's when one of their interests names it. */
+   explains it. lenses.json holds them. A lens is the family's by interest
+   alone, never by level: it names the interests on our list it is for, and words find it for one a family typed. */
 const lensAll = () => DATA.lenses || [];
-const lensMine = () => lensAll().filter((L) => likesNow().some((x) => L.for.includes(x.t) || ixHas(x.t, L.match)));
+const lensMine = () =>
+  lensAll().filter((L) => likesNow().some((x) => (DATA.interests?.[x.t] ? L.for.includes(x.t) : ixHas(x.t, L.match))));
 const lensKey = (L, m) => `lens:${L.k}:${m.unit}`;
 // the unit a moment leads to: the child's level, or the nearest one we have
 function lensUnit(m) {
@@ -25056,7 +25058,7 @@ function keyInfo(k) {
   }
   if (kind === "triv") {
     const P = (DATA.trivia || []).find((x) => x.k === rest),
-      l = P && (trivLevelFor(P, Math.min(5, Math.max(1, S.levels?.sci || 1))) || Object.keys(P.levels)[0]);
+      l = P && (trivLevelFor(P, ownLevel()) || Object.keys(P.levels)[0]);
     return P && { kind, title: P.name, sub: "Trivia", act: `data-act="trivgo" data-k="${esc(P.k)}" data-l="${l}"` };
   }
   return null;
@@ -28715,7 +28717,10 @@ const triedOut = (k) => !!(triedSt().done[k] || triedSt().no[k]);
 // under a thing to make or a lens moment: the button that says it was done, and the way to say "not for me"
 const triedRow = (k, name) =>
   `<div class="row triedrow">${doneBtn(triedDone(k), `data-act="tried" data-k="${esc(k)}"`)}${likeBtn(k, name, "inkheart")}${triedDone(k) ? "" : noBtn("triedno", `data-k="${esc(k)}"`, name)}</div>`;
-const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
+// the child's own level for Streams and Trivia, and the one chosen on the page
+const ownLevel = () => Math.min(5, Math.max(1, S.levels?.sci || 1));
+const strmLevel = () => ui.strmLvl || ownLevel();
+const strmGap = (B) => Math.abs(B.level - ownLevel());
 const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
 // the topic a unit sits in, as a thing to make names it ("sci.light")
 const strmTopic = (id) => id.split(".").slice(0, 2).join(".");
@@ -28770,15 +28775,16 @@ function strmOngoing(date) {
       }))
   );
 }
-// a few things to make that take days, not started yet, nearest the child's level, a different few each day
+// a few things to make that take days, not started yet, a different few each day: the child's level first, then the nearest
 function strmIdeas(n) {
-  const lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
-    L = strmItems()
-      .filter((B) => B.days && !trackSt()["make:" + B.id] && !triedOut("make:" + B.id))
-      .sort((a, b) => Math.abs(a.level - lv) - Math.abs(b.level - lv));
-  const pool = L.slice(0, 12),
-    at = uwSeed(dayNo) % Math.max(1, pool.length);
-  return [...pool.slice(at), ...pool.slice(0, at)].slice(0, n);
+  const L = strmItems().filter((B) => B.days && !trackSt()["make:" + B.id] && !triedOut("make:" + B.id));
+  return [0, 1, 2, 3, 4]
+    .flatMap((gap) => {
+      const T = L.filter((B) => strmGap(B) === gap),
+        at = uwSeed(dayNo) % Math.max(1, T.length);
+      return [...T.slice(at), ...T.slice(0, at)];
+    })
+    .slice(0, n);
 }
 const strmTrackCard = (B) =>
   B.days
@@ -29595,17 +29601,20 @@ function trivRound() {
 }
 const trivView = () => (ui.triv && ui.strmOpen === ui.triv.k ? trivRound() : trivList());
 // on Today: a round on something they like (any pack, for a child who likes trivia), with one question to taste. A pack
-// they have played right through at their level moves up a level, and one with nothing left is not offered
+// they have played right through at their level moves up a level, and one with nothing left is not offered; packs that still
+// have questions at the child's level come first
 function uwTrivia(day = dayNo) {
   const maps = intSt().map((x) => ixMap(x.t)),
     all = intSt().some((x) => x.t === "Trivia"),
-    lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
-    pool = (DATA.trivia || []).filter(
+    lv = ownLevel(),
+    fit = (DATA.trivia || []).filter(
       (P) =>
         !triedSt().no["triv:" + P.k] &&
         trivLevelFor(P, lv) &&
         (all || P.topics.some((t) => maps.some((m) => m.t.includes(t)))),
     ),
+    low = Math.min(...fit.map((P) => trivLevelFor(P, lv))),
+    pool = fit.filter((P) => trivLevelFor(P, lv) === low),
     k = uwStay(
       "trivia",
       day,
@@ -29622,7 +29631,7 @@ function uwTrivia(day = dayNo) {
     ? uwTried(
         "k-games",
         `data-act="trivgo" data-k="${P.k}" data-l="${l}"`,
-        `<span class="eyebrow">Trivia · Level ${l}</span><b>${esc(P.name)}</b><span class="sm muted">${esc(P.levels[l][uwSeed(day) % P.levels[l].length][1])}</span><span class="xs muted">${TRIVROUND} questions</span>`,
+        `<span class="eyebrow">Trivia · Level ${l}</span><b>${esc(P.name)}</b>${aboveTag(l, lv)}<span class="sm muted">${esc(P.levels[l][uwSeed(day) % P.levels[l].length][1])}</span><span class="xs muted">${TRIVROUND} questions</span>`,
         "triv:" + P.k,
       )
     : "";
@@ -35942,10 +35951,8 @@ function uwPicksFresh(day, first) {
 }
 const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 // the tag on a unit from a level above the child's, wherever one is offered
-const highTag = (id) =>
-  +id.split(".L")[1] > (S.levels?.[id.split(".")[0]] || S.levels?.sci || 3)
-    ? `<span class="hightag">↑ Higher level</span>`
-    : "";
+const aboveTag = (level, own) => (level > own ? `<span class="hightag">↑ Higher level</span>` : "");
+const highTag = (id) => aboveTag(+id.split(".L")[1], S.levels?.[id.split(".")[0]] || S.levels?.sci || 3);
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
@@ -36018,28 +36025,17 @@ function uwBite() {
 // a Today card for a thing to make, a lens moment or a trivia round: tap to open it, or say it is not for them
 const uwTried = (cls, act, body, key) =>
   `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button>${uwTools(key, key, { like: key, ink: true })}</div>`;
-// the things to make that fit their interests (the streams interests.json names in st, or on the interests' topics) and are
-// neither made nor turned down: their level and the one below first, then one level up at a time, then the easier ones
+// the things to make for their interests (tagged in interests.json; for words a family typed, or a book or game at home, found
+// by its words) that are neither made nor turned down: the nearest level to the child's that has any left
 function uwMakePool() {
   const maps = likesNow().map((x) => ixMap(x.t)),
-    lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
     fit = strmItems().filter(
       (B) =>
         !triedOut("make:" + B.id) &&
-        maps.some(
-          (m) =>
-            m.st?.includes(strmOf(B).k) ||
-            B.topics.some((t) => m.t.includes(t.split(".")[1])) ||
-            (m.w.length && ixHas([B.name, B.idea].join(" "), m.w)),
-        ),
-    );
-  return (
-    [
-      fit.filter((B) => B.level === lv || B.level === lv - 1),
-      ...[1, 2, 3, 4].map((n) => fit.filter((B) => B.level === lv + n)),
-      fit.filter((B) => B.level < lv - 1),
-    ].find((T) => T.length) || []
-  );
+        maps.some((m) => (m.st ? m.st.includes(B.id) : m.w.length && ixHas(B.name + " " + B.idea, m.w))),
+    ),
+    gap = Math.min(...fit.map(strmGap));
+  return fit.filter((B) => strmGap(B) === gap);
 }
 // the one thing to make from Streams for a day, a different one each day; one that was shown and not made can come back
 const uwMakeId = (day = dayNo) =>
@@ -36054,7 +36050,7 @@ const uwMakeId = (day = dayNo) =>
         from = liked.length ? liked : pool;
       return from[uwSeed(day) % Math.max(1, from.length)]?.id;
     },
-    (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
+    (x) => !triedOut("make:" + x) && (justBegan("make:" + x) || uwMakePool().some((B) => B.id === x)),
   );
 function uwMake(day = dayNo) {
   const B = strmItems().find((x) => x.id === uwMakeId(day));
@@ -36062,12 +36058,12 @@ function uwMake(day = dayNo) {
     ? uwTried(
         "k-project",
         `data-act="strmopen" data-id="${esc(B.id)}"`,
-        `<span class="eyebrow">Streams › ${strmOf(B).name} › Level ${B.level}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
+        `<span class="eyebrow">Streams › ${strmOf(B).name} › Level ${B.level}</span><b>${esc(B.name)}</b>${aboveTag(B.level, ownLevel())}<span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
         "make:" + B.id,
       )
     : "";
 }
-// interests they might like next: the ones that share a topic or a stream with what they already like, and that have
+// interests they might like next: the ones that share a topic or a thing to make with what they already like, and that have
 // something to make or a lens waiting
 function intSuggest() {
   const mine = intSt().map((x) => x.t),
@@ -36076,7 +36072,7 @@ function intSuggest() {
       (m.t || []).filter((t) => maps.some((x) => x.t.includes(t))).length +
       (m.st || []).filter((k) => maps.some((x) => x.st?.includes(k))).length,
     fresh = (n, m) =>
-      (m.st || []).some((k) => strmAll(k).some((B) => !triedOut("make:" + B.id))) ||
+      (m.st || []).some((id) => !triedOut("make:" + id)) ||
       lensAll().some((L) => L.for.includes(n) && L.moments.some((mo) => !triedOut(lensKey(L, mo))));
   return Object.entries(DATA.interests || {})
     .filter(([n, m]) => !mine.includes(n) && fresh(n, m))
@@ -39398,7 +39394,7 @@ function ideasHtml() {
     return strmIdeas(3)
       .map(
         (B) =>
-          `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(B.name)}</b><br><span class="xs muted">Streams › ${esc(strmOf(B).name)} · ${B.days} days</span></div><button class="btn sm line" data-act="strmtrack" data-id="${esc(B.id)}">Start</button></div>`,
+          `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(B.name)}</b> ${aboveTag(B.level, ownLevel())}<br><span class="xs muted">Streams › ${esc(strmOf(B).name)} · Level ${B.level} · ${B.days} days</span></div><button class="btn sm line" data-act="strmtrack" data-id="${esc(B.id)}">Start</button></div>`,
       )
       .join("");
   return trackIdeas(3)

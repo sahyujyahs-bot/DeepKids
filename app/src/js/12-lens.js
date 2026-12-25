@@ -1,7 +1,9 @@
 /* Interest lenses: things a child notices in something they love (badminton, cooking, music…), each with the unit that
-   explains it. lenses.json holds them. A lens is the family's when one of their interests names it. */
+   explains it. lenses.json holds them. A lens is the family's by interest
+   alone, never by level: it names the interests on our list it is for, and words find it for one a family typed. */
 const lensAll = () => DATA.lenses || [];
-const lensMine = () => lensAll().filter((L) => likesNow().some((x) => L.for.includes(x.t) || ixHas(x.t, L.match)));
+const lensMine = () =>
+  lensAll().filter((L) => likesNow().some((x) => (DATA.interests?.[x.t] ? L.for.includes(x.t) : ixHas(x.t, L.match))));
 const lensKey = (L, m) => `lens:${L.k}:${m.unit}`;
 // the unit a moment leads to: the child's level, or the nearest one we have
 function lensUnit(m) {

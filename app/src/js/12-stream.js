@@ -1051,7 +1051,10 @@ const triedOut = (k) => !!(triedSt().done[k] || triedSt().no[k]);
 // under a thing to make or a lens moment: the button that says it was done, and the way to say "not for me"
 const triedRow = (k, name) =>
   `<div class="row triedrow">${doneBtn(triedDone(k), `data-act="tried" data-k="${esc(k)}"`)}${likeBtn(k, name, "inkheart")}${triedDone(k) ? "" : noBtn("triedno", `data-k="${esc(k)}"`, name)}</div>`;
-const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
+// the child's own level for Streams and Trivia, and the one chosen on the page
+const ownLevel = () => Math.min(5, Math.max(1, S.levels?.sci || 1));
+const strmLevel = () => ui.strmLvl || ownLevel();
+const strmGap = (B) => Math.abs(B.level - ownLevel());
 const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
 // the topic a unit sits in, as a thing to make names it ("sci.light")
 const strmTopic = (id) => id.split(".").slice(0, 2).join(".");
@@ -1106,15 +1109,16 @@ function strmOngoing(date) {
       }))
   );
 }
-// a few things to make that take days, not started yet, nearest the child's level, a different few each day
+// a few things to make that take days, not started yet, a different few each day: the child's level first, then the nearest
 function strmIdeas(n) {
-  const lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
-    L = strmItems()
-      .filter((B) => B.days && !trackSt()["make:" + B.id] && !triedOut("make:" + B.id))
-      .sort((a, b) => Math.abs(a.level - lv) - Math.abs(b.level - lv));
-  const pool = L.slice(0, 12),
-    at = uwSeed(dayNo) % Math.max(1, pool.length);
-  return [...pool.slice(at), ...pool.slice(0, at)].slice(0, n);
+  const L = strmItems().filter((B) => B.days && !trackSt()["make:" + B.id] && !triedOut("make:" + B.id));
+  return [0, 1, 2, 3, 4]
+    .flatMap((gap) => {
+      const T = L.filter((B) => strmGap(B) === gap),
+        at = uwSeed(dayNo) % Math.max(1, T.length);
+      return [...T.slice(at), ...T.slice(0, at)];
+    })
+    .slice(0, n);
 }
 const strmTrackCard = (B) =>
   B.days

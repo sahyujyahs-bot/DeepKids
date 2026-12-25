@@ -92,7 +92,7 @@ function keyInfo(k) {
   }
   if (kind === "triv") {
     const P = (DATA.trivia || []).find((x) => x.k === rest),
-      l = P && (trivLevelFor(P, Math.min(5, Math.max(1, S.levels?.sci || 1))) || Object.keys(P.levels)[0]);
+      l = P && (trivLevelFor(P, ownLevel()) || Object.keys(P.levels)[0]);
     return P && { kind, title: P.name, sub: "Trivia", act: `data-act="trivgo" data-k="${esc(P.k)}" data-l="${l}"` };
   }
   return null;
