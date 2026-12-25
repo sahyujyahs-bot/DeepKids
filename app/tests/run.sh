@@ -29,6 +29,7 @@ node "$ROOT/app/tests/accounts.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/twodevices.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/synckeep.js"
 node "$ROOT/app/tests/money.mjs"
+node "$ROOT/app/tests/marking.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/keepcopy.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/synced.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/othertrack.js" http://127.0.0.1:8777/app.html
@@ -86,7 +87,7 @@ node "$ROOT/app/tests/redraw.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/alive.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/learner.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/goals.js" http://127.0.0.1:8777/app.html
-[ -f "$ROOT/web/public/app.js" ] && node "$ROOT/web/tests/test_older_family.js" && node "$ROOT/web/tests/test_copy.js"
+[ -f "$ROOT/web/public/app.js" ] && node "$ROOT/web/tests/test_older_family.js" && node "$ROOT/web/tests/test_copy.js" && node "$ROOT/web/tests/test_name.js"
 node "$ROOT/app/tests/families.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/dayagree.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/planread.js" http://127.0.0.1:8777/app.html

@@ -1663,7 +1663,7 @@
     {
      "t": "fill",
      "p": "Fill the gap: We cannot ____ air, but we can feel it when it moves.",
-     "a": "see",
+     "a": ["see"],
      "why": "Air is invisible, because light goes straight through it. We feel it when it moves against our skin."
     },
     {

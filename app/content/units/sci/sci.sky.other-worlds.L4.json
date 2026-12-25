@@ -2540,22 +2540,10 @@
   }
  ],
  "applications": [
-  {
-   "text": "Astronomers at the Physical Research Laboratory in Ahmedabad use PARAS at Mount Abu to weigh planets by the wobble of their stars. A planet's mass is found from the speed of its star's small circle.",
-   "art": "A telescope dome on a hilltop in Rajasthan at night."
-  },
-  {
-   "text": "Space telescopes such as Kepler watch about a lakh stars for dips. They look for the same small dimming every few days, then check with other telescopes.",
-   "art": "A space telescope with a long tube pointed at a field of stars."
-  },
-  {
-   "text": "Weather and climate scientists use the same idea of the greenhouse effect to understand why Venus is so hot and why the Earth's air matters for the Earth's heat.",
-   "art": "Venus and the Earth with arrows for heat held by air."
-  },
-  {
-   "text": "A steelyard or a beam balance uses the balance rule of the coins: the product of mass and distance is the same on both sides. It weighs goods without any electricity.",
-   "art": "A traditional beam balance with weights on two pans."
-  }
+  "Astronomers at the Physical Research Laboratory in Ahmedabad use PARAS at Mount Abu to weigh planets by the wobble of their stars. A planet's mass is found from the speed of its star's small circle.",
+  "Space telescopes such as Kepler watch about a lakh stars for dips. They look for the same small dimming every few days, then check with other telescopes.",
+  "Weather and climate scientists use the same idea of the greenhouse effect to understand why Venus is so hot and why the Earth's air matters for the Earth's heat.",
+  "A steelyard or a beam balance uses the balance rule of the coins: the product of mass and distance is the same on both sides. It weighs goods without any electricity."
  ],
  "spotted": [
   {

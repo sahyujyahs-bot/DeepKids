@@ -2254,14 +2254,14 @@
     {
      "t": "truefalse",
      "p": "True or false: it is fine to tell your best friend your password.",
-     "a": "false",
+     "a": false,
      "why": "A password is shared only with your parent. A best friend today may not be a best friend next month.",
      "outcome": 3
     },
     {
      "t": "fill",
      "p": "When something on a screen scares you, you stop, do not answer, keep it and ____ a trusted adult.",
-     "a": "tell",
+     "a": ["tell"],
      "why": "Telling is the step that brings help. It is never your fault, so tell the same day.",
      "outcome": 5
     },
@@ -2399,7 +2399,7 @@
     {
      "t": "truefalse",
      "p": "True or false: if you delete a sent message, every copy is gone.",
-     "a": "false",
+     "a": false,
      "why": "Deleting removes only your own copy. A friend may have read it, saved it or taken a picture of the screen.",
      "outcome": 4
     },
@@ -2418,7 +2418,7 @@
     {
      "t": "fill",
      "p": "A phone cuts a photo into small numbered pieces called ____.",
-     "a": "packets",
+     "a": ["packets"],
      "why": "Each packet has an address and a number, so the pieces can be put back in order.",
      "outcome": 1
     },
@@ -2527,7 +2527,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a false story always travels slower than a true one.",
-     "a": "false",
+     "a": false,
      "why": "In a large study of a social site, false stories reached people faster than true ones, mainly because they felt new and surprising.",
      "outcome": 6
     },

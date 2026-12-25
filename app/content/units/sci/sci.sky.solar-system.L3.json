@@ -2016,7 +2016,7 @@
     {
      "t": "fill",
      "p": "A planetary system has one star at its centre, and planets, asteroids and comets go round it. Our star is the ____.",
-     "a": "Sun",
+     "a": ["Sun"],
      "why": "The Sun is the star at the centre of our planetary system. Every planet, asteroid and comet in our system goes round it."
     },
     {

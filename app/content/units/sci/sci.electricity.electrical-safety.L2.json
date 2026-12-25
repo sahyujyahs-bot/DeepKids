@@ -1615,7 +1615,7 @@
     {
      "t": "fill",
      "p": "Never touch a switch, a plug or a socket with ________ hands.",
-     "a": "wet",
+     "a": ["wet"],
      "why": "Wet skin lets electricity into the body much more easily than dry skin."
     },
     {
@@ -1776,7 +1776,7 @@
     {
      "t": "fill",
      "p": "Plastic and rubber are called ________, because electricity does not pass through them easily.",
-     "a": "insulators",
+     "a": ["insulators"],
      "why": "Insulators keep electricity where it belongs. That is why wires, plugs and switches have plastic on the outside."
     }
    ]
@@ -1899,7 +1899,7 @@
     {
      "t": "fill",
      "p": "The wall socket in India gives about 230 volts. A torch cell gives about ________ volts.",
-     "a": "1.5",
+     "a": ["1.5"],
      "why": "A torch cell gives about 1.5 volts. 230 is about 150 times as much."
     }
    ]

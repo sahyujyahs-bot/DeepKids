@@ -1491,7 +1491,7 @@
     {
      "t": "fill",
      "p": "Ants and honeybees live together in big families called ________.",
-     "a": "colonies",
+     "a": ["colonies"],
      "why": "A colony is a big family who live together and share the work. In an ant colony, nearly all the ants are sisters."
     }
    ]
@@ -1614,7 +1614,7 @@
     {
      "t": "fill",
      "p": "The two feelers on an insect's head are called ________.",
-     "a": "antennae",
+     "a": ["antennae"],
      "why": "Antennae are the two feelers on an insect's head. Insects smell and touch with them."
     },
     {

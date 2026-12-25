@@ -1,9 +1,13 @@
 # What is space? Near, far, and whether space goes on for ever
 `sci.space-time.space.L2`
 
-**Summary.** Walk away from a bottle and it looks smaller, though it has not changed. Why? In this lesson you will hunt for the space between things, test how big a bottle looks from far away, step out near, nearer and nearest, and look into a mirror tunnel to ask if a row goes on for ever.
+**Summary.** A plane high in the sky looks as small as a bird, though the plane is far bigger. How can that be? In this lesson you will hunt for the space between things, test how big a bottle looks from far away, step out near, nearer and nearest, and look into a mirror tunnel to ask if a row goes on for ever.
 
-**Intro.** *Hold up your thumb at arm's length and close one eye. Can your small thumb hide a big building far outside your window?* A thumb is much smaller than a building. Yet if the building is far enough away, your thumb can hide it. In this lesson you find out why. You hunt for spaces in your home and count steps to near and far things. You measure how big a bottle looks from far away. Then you make a tunnel of mirrors that seems to go on for ever, and ask whether space does.
+**Intro.** *Stand at a window where you can see a big building far away. Hold up your thumb at arm's length and close one eye. Your thumb covers the whole building. But your thumb is much smaller than a building. So how can a small thumb hide a big building?*  In this lesson you find out why. You hunt for spaces in your home and count steps to near and far things. You measure how big a bottle looks from far away. Then you make a tunnel of mirrors that seems to go on for ever, and ask whether space does.
+
+**The big question, asked again at the end.** How can your small thumb hide a big building?
+
+**The idea a true answer holds (only IAm sees this).** The thumb is near your eye, and the building is far away. A thing looks smaller when it is farther away, because it takes up less of what your eyes can see. From twice as far away, a thing looks about half as tall. The building has not changed size. Only the space between you and the building makes it look small enough for a thumb to cover.
 
 ## Learning outcomes
 0. By the end I can say that space is the room around things and between them, and find spaces in my home.
@@ -211,7 +215,7 @@ Adi went back to the balcony. He held up his thumb and hid the gopuram once more
   - Check: In the hiding game, the hider holds up 'Farther'. What should the seeker do? → **Turn and go back the other way**
 ### g2 · Near to Far: a line-up card game (15 min)
 - **rules:** Cut out the ten cards. Shuffle them.; Each player in turn takes a card and puts it in the line, where they think it goes: nearest at one end, farthest at the other.; A player may move one card that is already in the line, if they give a reason.; When all ten are in the line, turn them over and read the backs from nearest to farthest.; Count how many cards were in the right place. Shuffle and play again to beat your count.
-- **Printable cards: 10 distance cards to cut out:** The tip of your nose (back: Nearest of all. It is on your own face.); The door of your room (back: A few steps away.); The nearest shop (back: Usually a short walk, a few minutes away.); A plane high in the sky (back: About 10 kilometres up. That is a walk of about 2 hours, if you could walk straight up.); The International Space Station (back: About 400 kilometres up, in outer space. People live and work on board.) [picture]; From the top of India to the bottom (back: About 3,200 kilometres, from Ladakh in the north to Kanyakumari in the south.); The Moon (back: About 384,000 kilometres away. Light from the Moon takes just over 1 second to reach you.) [picture]; The Sun (back: About 150 million kilometres away. Its light takes about 8 minutes to reach you.) [picture]; The nearest star after the Sun (back: So far that its light takes more than 4 years to reach us.); The Andromeda galaxy (back: A galaxy is a huge group of stars. This one is one of the farthest things you can see without a telescope, on a very dark night. Its light takes about 2.5 million years to reach us.) [picture]
+- **Printable cards: 10 distance cards to cut out:** The tip of your nose (back: Nearest of all. It is on your own face.) [picture]; The door of your room (back: A few steps away.) [picture]; The nearest shop (back: Usually a short walk, a few minutes away.) [picture]; A plane high in the sky (back: About 10 kilometres up. That is a walk of about 2 hours, if you could walk straight up.) [picture]; The International Space Station (back: About 400 kilometres up, in outer space. People live and work on board.) [picture]; From the top of India to the bottom (back: About 3,200 kilometres, from Ladakh in the north to Kanyakumari in the south.); The Moon (back: About 384,000 kilometres away. Light from the Moon takes just over 1 second to reach you.) [picture]; The Sun (back: About 150 million kilometres away. Its light takes about 8 minutes to reach you.) [picture]; The nearest star after the Sun (back: So far that its light takes more than 4 years to reach us.) [picture]; The Andromeda galaxy (back: A galaxy is a huge group of stars. This one is one of the farthest things you can see without a telescope, on a very dark night. Its light takes about 2.5 million years to reach us.) [picture]
 - **s1 (2 min)**  
   *Parent does:* 1. Cut out the cards together. 2. Read the rules out loud. 3. Read each card's front out loud.  
   *Parent says:* Each card is a place. Let's put them in a line, from nearest to us to farthest away.  
@@ -402,7 +406,7 @@ Adi went back to the balcony. He held up his thumb and hid the gopuram once more
 4. (sort) You are sitting on your bed. Sort these into 'near me' and 'far from me'.  
    **Answer:** my pillow → Near me; the Moon → Far from me; my toes → Near me; the Sun → Far from me; a plane in the sky → Far from me; my blanket → Near me. *Why:* Near things are a small distance away, like the pillow, toes and blanket. The plane, the Moon and the Sun are far, even though we can see them.
 5. (fill) The fan is ________ your head. The mat is below your feet.  
-   **Answer:** above. *Why:* Above means higher than something. The fan hangs up at the ceiling, higher than your head. Below means lower, like the mat under your feet.
+   **Answer:** ['above']. *Why:* Above means higher than something. The fan hangs up at the ceiling, higher than your head. Below means lower, like the mat under your feet.
 6. (truefalse) The space between your bed and the wall is completely empty, with nothing at all in it.  
    **Answer:** False. *Why:* False. It is full of air. Air is made of tiny bits too small to see, but you feel them when you wave your hand fast.
 7. (write) Name two spaces you found in the Space Hunt. Say them out loud, and a grown-up writes them down.  
@@ -427,7 +431,7 @@ Adi went back to the balcony. He held up his thumb and hid the gopuram once more
 4. (write) The Sun is about 400 times wider than the Moon. Why do they look about the same size in the sky?  
    **Answer:** The Sun is also about 400 times farther away, so it looks as small as the Moon.. *Why:* A strong answer uses distance: far things look smaller. Saying 'the Sun is small' misses that the Sun is much bigger than the Moon.
 5. (fill) In the bottle strip test, from twice as far away, the bottle looked about ________ as tall.  
-   **Answer:** half. *Why:* Twice the distance makes a thing look about half as tall. In the bottle strip test, the 1-step strip folded in half was about as long as the 2-step strip.
+   **Answer:** ['half']. *Why:* Twice the distance makes a thing look about half as tall. In the bottle strip test, the 1-step strip folded in half was about as long as the 2-step strip.
 6. (draw) Draw your three strips from the bottle strip test, side by side, and write how many steps away each was.  
    **Answer:** Three strips getting shorter: 1 step longest, 2 steps about half, 4 steps shortest.. *Why:* A strong drawing shows each strip shorter as the distance grows, with the 2-step strip about half the 1-step strip.
 7. (truefalse) In the mirror tunnel, you could count the bindis all the way to the very end.  
@@ -463,7 +467,7 @@ Adi went back to the balcony. He held up his thumb and hid the gopuram once more
 9. (label) Look at the picture of the mirror tunnel. Label the copy whose light travelled the shortest way, and the copy whose light travelled the longest way.  
    **Answer:** ['the biggest copy: shortest way', 'the smallest copy you can see: longest way']. *Why:* Each copy is seen after more bounces, so its light travels farther. Farther away looks smaller, so the smallest copy's light came the longest way.
 10. (fill) If the Sun were moved twice as far away, it would look about ________ as wide as it does now.  
-   **Answer:** half. *Why:* Twice as far makes a thing look about half as big, as in the bottle strip test. The Sun itself would not change.
+   **Answer:** ['half']. *Why:* Twice as far makes a thing look about half as big, as in the bottle strip test. The Sun itself would not change.
 
 ## Videos
 - **How far away is the Moon? The scale of the Universe** (Veritasium, 2 min) id `Bz9D6xba9Og`: Shows the Earth and Moon as small balls with the right distance between them, so a child sees how much space is between them. *Check:* Found by search: "How Far Away is the Moon? (The Scale of the Universe)" by Veritasium, 2 minutes. A parent may preview it.

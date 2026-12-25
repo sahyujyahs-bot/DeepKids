@@ -1313,7 +1313,7 @@
     {
      "t": "fill",
      "p": "Soft bodies, like a jellyfish, hardly ever become fossils, because they ________ away before mud can cover them.",
-     "a": "rot",
+     "a": ["rot"],
      "why": "Soft bodies rot away or are eaten quickly. Hard parts last long enough to be buried."
     },
     {

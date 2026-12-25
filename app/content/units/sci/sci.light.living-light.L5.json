@@ -2072,7 +2072,7 @@
     {
      "t": "truefalse",
      "p": "Violet light can feed a green glow.",
-     "a": "True",
+     "a": true,
      "why": "True. Violet has more energy than green. Some energy is lost on the way, so the glow comes out at a longer wavelength.",
      "outcome": 0
     },

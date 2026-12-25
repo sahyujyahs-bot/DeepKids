@@ -2630,7 +2630,7 @@
     {
      "t": "fill",
      "p": "A person who cleans streets and carries away garbage is a ____ worker.",
-     "a": "sanitation",
+     "a": ["sanitation"],
      "why": "Sanitation workers keep the neighbourhood healthy. In COVID-19 times, they kept working."
     }
    ]

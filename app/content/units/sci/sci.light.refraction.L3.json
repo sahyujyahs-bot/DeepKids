@@ -1057,7 +1057,7 @@
     {
      "t": "truefalse",
      "p": "True or false: if the Earth had no air, we would see the Sun for about two minutes longer each evening.",
-     "a": "False",
+     "a": false,
      "why": "False. The air bends sunlight, so we see the Sun for about two minutes after it has really set. With no air, there would be no bending, and the Sun would seem to set about two minutes earlier."
     },
     {

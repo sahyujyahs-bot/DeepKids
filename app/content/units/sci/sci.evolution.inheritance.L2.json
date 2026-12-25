@@ -1282,13 +1282,13 @@
     {
      "t": "fill",
      "p": "To get better at a skill, you need to ________.",
-     "a": "practise",
+     "a": ["practise"],
      "why": "A skill gets better each time you practise it."
     },
     {
      "t": "fill",
      "p": "The shape of your hair comes from your ________.",
-     "a": "genes",
+     "a": ["genes"],
      "why": "Hair shape is an inherited feature. It comes from the genes you got from your parents."
     }
    ]

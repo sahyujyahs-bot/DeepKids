@@ -1652,7 +1652,7 @@
     {
      "t": "fill",
      "p": "A flat creature can move forward and back, and left and right. She can never move ________.",
-     "a": "up (or down)",
+     "a": ["up (or down)"],
      "why": "A flat world has only two directions. Up and down is the third direction, which solids have and flat shapes do not."
     },
     {

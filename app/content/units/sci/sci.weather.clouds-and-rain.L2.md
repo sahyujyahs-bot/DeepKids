@@ -1,9 +1,13 @@
 # Clouds and rain: how tiny drops in a cloud become rain
 `sci.weather.clouds-and-rain.L2`
 
-**Summary.** A cloud is made of tiny drops, so why do they float and not fall? In this lesson you will watch mist in a torch beam, spray a steel plate to see how many sprays it takes before a drop runs down, and draw white and grey clouds.
+**Summary.** A cloud is heavy with water, and still it floats. In this lesson you will watch mist in a torch beam. You will also spray a steel plate to see how many sprays it takes before a drop runs down, and draw white and grey clouds.
 
-**Intro.** *Spray one puff of mist from a spray bottle into the air, in a beam of torchlight. Then let one drop of water fall from a spoon. Which one reaches the floor first?* The drop from the spoon falls straight down in a blink. The tiny drops of the mist sparkle in the light and drift slowly, and some seem to hang in the air. A cloud is made of drops even smaller than these. So how does a cloud ever make rain? In this lesson you test it yourself, with a spray bottle and a steel plate.
+**Intro.** *Tip a tumbler of water over a bucket, and the water falls straight down. A cloud is water too. One small white cloud holds as much water as a hundred elephants weigh. Yet the cloud floats in the sky for hours. Then, on some days, rain falls from a cloud. Why does the water in a cloud stay up? And what has to happen before it falls as rain?* In this lesson you test it yourself, with a spray bottle and a steel plate.
+
+**The big question, asked again at the end.** A cloud is made of water. Why does it float in the sky, and what has to happen before its water falls as rain?
+
+**The idea a true answer holds (only IAm sees this).** A cloud is millions of tiny drops of water. Every drop falls, but a tiny drop falls very slowly, and rising air easily carries it up. So the cloud floats. Inside the cloud, tiny drops bump into each other and join. When a drop has grown big and heavy enough, it falls as rain.
 
 ## Learning outcomes
 0. By the end I can say that a cloud is made of millions of tiny drops of water floating in the air.
@@ -453,7 +457,7 @@ Paati brought them hot sundal in steel bowls. "So the sky did not open after all
 9. (truefalse) A cloud that is raining holds some bigger drops among its tiny drops.  
    **Answer:** True. *Why:* Scientists flew planes through clouds and measured the drops. Clouds that were raining had bigger drops. Clouds that were not raining had almost only tiny drops.
 10. (fill) A tiny cloud drop falls only about a centimetre each ______, so it floats.  
-   **Answer:** second. *Why:* A cloud drop is so tiny that it falls very slowly. Rising air easily holds it up.
+   **Answer:** ['second']. *Why:* A cloud drop is so tiny that it falls very slowly. Rising air easily holds it up.
 ### Think Like a Cloud Scientist (challenge) (challenge, 10 questions)
 1. (write) Many people think a cloud falls when it gets heavy, like a stone. A cloud weighs as much as many elephants. Why does it stay up? Say it, and a grown-up writes it.  
    **Answer:** Its water is split into millions of tiny drops. Each tiny drop falls very slowly, and rising air holds the drops up.. *Why:* A strong answer says the weight is spread over tiny drops, and that tiny drops fall slowly. The weight of the whole cloud does not pull it down like a stone.
@@ -473,7 +477,7 @@ Paati brought them hot sundal in steel bowls. "So the sky did not open after all
 8. (truefalse) Water vapour is the white, puffy stuff you see in a cloud.  
    **Answer:** False. *Why:* Water vapour is invisible. The white you see in a cloud is made of tiny drops of liquid water.
 9. (fill) When water vapour cools high in the sky and turns into tiny drops, we say it ______.  
-   **Answer:** condenses. *Why:* Condense means turn from a gas back into liquid drops. That is how every cloud forms.
+   **Answer:** ['condenses']. *Why:* Condense means turn from a gas back into liquid drops. That is how every cloud forms.
 10. (write) In the window race, big drops swallowed small ones. How could you test whether bigger racer drops run down faster? Say it, and a grown-up writes it.  
    **Answer:** Pick a small racer and a big racer at the same height. Start them together and see which reaches the bottom first. Try it three times.. *Why:* A strong answer compares two drops fairly, from the same place, and tries more than once.
 

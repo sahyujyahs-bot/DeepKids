@@ -3,7 +3,11 @@
 
 **Summary.** Give a steel dabba the same push twice, once rolling and once sliding. Which goes further? In this lesson you will move in five ways with your body, test the dabba, hunt for things that move in each way, and test which balls bounce back up.
 
-**Intro.** *Can you move your body in five different ways? Try to roll, slide, spin, swing and bounce.* Things move in different ways. A ball rolls. A chappal slides on a wet floor. A fan spins. A swing swings. A ball bounces. In this lesson you move in all five ways, find them at home, and push one dabba two ways: does it go further when it rolls or when it slides?
+**Intro.** *Here is a round steel dabba with the lid on. First the dabba lies on its side, and you give it a push. Then the dabba stands up flat, and you give it the same push. Will the dabba go just as far both times? Why do you think so?* Things move in different ways. A ball rolls. A chappal slides on a wet floor. A fan spins. A swing swings. A ball bounces. In this lesson you move in all five ways, find them at home, and push one dabba two ways: does it go further when it rolls or when it slides?
+
+**The big question, asked again at the end.** The same dabba gets the same push, once lying on its side and once standing up flat. Does it go just as far both times? Why?
+
+**The idea a true answer holds (only IAm sees this).** The dabba goes much further lying on its side, because there it rolls. Standing flat, the dabba slides, and its whole flat bottom rubs along the floor. That rubbing is called friction, and it stops the dabba soon. When the dabba rolls, each part touches the floor for a moment and lifts off again, so it hardly rubs. So how a thing touches the floor changes how far the same push takes it.
 
 ## Learning outcomes
 0. By the end I can say the five ways things move: roll, slide, spin, swing and bounce.
@@ -159,7 +163,7 @@ That night, Kanmani lay in bed and rolled over. "I can roll," she thought. "I ca
 ## Games
 ### g1 · Five Ways: the sorting card game (10 min)
 - **rules:** Cut out the five mats, or write ROLL, SLIDE, SPIN, SWING and BOUNCE on five sheets of paper. Lay them on the floor.; Mix the 12 cards and make a pile, front side up. The grown-up reads the top card out loud.; The player shows that motion with their hands, then puts the card on a mat.; The grown-up turns the card over and reads the back. If the mat is right, the player keeps the card. The auto wheels card fits two mats, ROLL and SPIN, and either one is right.; If the player gives a good reason for a different mat, the player keeps the card too.; If the mat is wrong, the grown-up shows the right mat and slides the card under the pile for one more try. After a second wrong try, the card goes on its right mat and nobody keeps it.; The game ends when the pile is finished. The player with the most cards wins. When one child plays, try to keep 8 or more of the 12.
-- **Printable cards: 12 moving cards:** A ball going down a slope (back: ROLL); A chappal on a wet bathroom floor (back: SLIDE); A ceiling fan (back: SPIN); An oonjal, a swing seat hanging in the hall (back: SWING); A rubber ball dropped on the floor (back: BOUNCE); A coconut falling off a cart and going down the road (back: ROLL); A child going down a slide in the park (back: SLIDE); A bambaram, a wooden top (back: SPIN); Your arms when you walk (back: SWING); You jumping on a mattress (back: BOUNCE); The wheels of an auto (back: ROLL, and they also spin); A box pushed across the floor (back: SLIDE)
+- **Printable cards: 12 moving cards:** A ball going down a slope (back: ROLL) [picture]; A chappal on a wet bathroom floor (back: SLIDE) [picture]; A ceiling fan (back: SPIN) [picture]; An oonjal, a swing seat hanging in the hall (back: SWING); A rubber ball dropped on the floor (back: BOUNCE) [picture]; A coconut falling off a cart and going down the road (back: ROLL); A child going down a slide in the park (back: SLIDE); A bambaram, a wooden top (back: SPIN) [picture]; Your arms when you walk (back: SWING) [picture]; You jumping on a mattress (back: BOUNCE) [picture]; The wheels of an auto (back: ROLL, and they also spin) [picture]; A box pushed across the floor (back: SLIDE) [picture]
 - **Printable tokens: 5 mats (cut out, or write the words on five sheets of paper):** ROLL mat; SLIDE mat; SPIN mat; SWING mat; BOUNCE mat
 - **s1 (2 min)**  
   *Parent does:* 1. Make the five mats. 2. Read each word together and act it out with hands.  
@@ -415,7 +419,7 @@ That night, Kanmani lay in bed and rolled over. "I can roll," she thought. "I ca
 9. (count) In the Roll or Slide Test, the dabba slid 1 tile, then 2 tiles. How many tiles in all?  
    **Answer:** 3. *Why:* 1 tile and 2 more tiles make 3 tiles.
 10. (fill) A thing that hangs from one point and goes back and forth is ___.  
-   **Answer:** swinging. *Why:* Swinging is going back and forth while hanging from one point, like the bag on the door handle.
+   **Answer:** ['swinging']. *Why:* Swinging is going back and forth while hanging from one point, like the bag on the door handle.
 ### Why Things Move the Way They Do (stretch) (stretch, 10 questions)
 1. (perspective) Anjali, aged 7, and her brother Rohan, aged 6, look at a round steel plate.  
    **Answer:** Anjali. A plate slides when pushed flat, spins when twisted, and rolls when stood on its edge.. *Why:* A strong answer uses a test with a real plate. It also says why Rohan thought so: we usually only see plates slide on a table.
@@ -433,7 +437,7 @@ That night, Kanmani lay in bed and rolled over. "I can roll," she thought. "I ca
 7. (label) A ceiling fan is spinning. Label the part that stays still and the part that moves round in the biggest circle.  
    **Answer:** ['Stays still', 'Moves round in the biggest circle']. *Why:* A spinning thing turns round its middle. The tips are furthest from the middle, so they go round in the biggest circle.
 8. (fill) A thing that turns round and round in one place is ___.  
-   **Answer:** spinning. *Why:* Spinning is turning round in one place, like a fan or a top.
+   **Answer:** ['spinning']. *Why:* Spinning is turning round in one place, like a fan or a top.
 9. (write) A worker has to move a heavy gas cylinder across the floor. Say out loud, and a grown-up writes it down: how could she move it most easily, and why is it easier?  
    **Answer:** She can tip it onto its round edge and roll it. Rolling rubs the floor much less than dragging.. *Why:* A strong answer says to roll it and links this to the dabba rolling further than sliding.
 10. (truefalse) A cart wheel rubs the road as much as a box dragged along the same road.  

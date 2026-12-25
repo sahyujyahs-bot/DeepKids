@@ -1852,7 +1852,7 @@
     {
      "t": "fill",
      "p": "A body part that helps a living being live in their place is called an ________.",
-     "a": "adaptation",
+     "a": ["adaptation"],
      "why": "An adaptation is a body part, or a way of behaving, that helps a living being live in their habitat."
     },
     {
@@ -1988,7 +1988,7 @@
     {
      "t": "fill",
      "p": "A camel calf, her mother and her grandmother are three ________ of camels.",
-     "a": "generations",
+     "a": ["generations"],
      "why": "A generation is one step in a family. Adaptations change slowly, over very many generations."
     },
     {
@@ -2161,7 +2161,7 @@
     {
      "t": "fill",
      "p": "Mangrove trees grow ________ roots that stick up out of the mud to get air.",
-     "a": "breathing",
+     "a": ["breathing"],
      "why": "Mangrove mud has very little air in it, so many mangrove trees push breathing roots up into the air."
     },
     {

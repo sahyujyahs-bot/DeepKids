@@ -936,11 +936,7 @@
             {
               "t": "fill",
               "p": "I have ____ fingers and ____ toes.",
-              "a": [
-                "10, 10",
-                "ten, ten",
-                "10 and 10"
-              ]
+              "a": ["10", "10"]
             },
             {
               "t": "mcq",

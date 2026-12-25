@@ -3,7 +3,11 @@
 
 **Summary.** One sheet of paper over a drawing still shows it, but a pile hides it, and a torch still glows through the pile. In this lesson you will sort things from home by how much light they let through, and count how many layers of polythene, tissue and paper hide a drawing.
 
-**Intro.** *Hold one paper napkin up to a window, and light shines through it. Hold up a whole packet of napkins, and it looks dark. Where did the light go?* Some things let light through, and some things block it. But the same paper can do both. One sheet glows in the light. A thick pile looks dark. In this lesson you find out which things let light through, and you count how many layers it takes to stop it.
+**Intro.** *Hold one paper napkin up to a window, and light shines through it. Hold up a whole packet of napkins, and it looks dark. It is the same paper. So why does light get through one napkin, but not through the whole packet?* Some things let light through, and some things block it. In this lesson you find out which things let light through, and you count how many layers it takes to stop it.
+
+**The big question, asked again at the end.** Light shines through one paper napkin, but not through a whole packet. It is the same paper, so why?
+
+**The idea a true answer holds (only IAm sees this).** Each layer of paper stops some of the light and lets the rest go on. The next layer stops some more of what is left. So the light fades bit by bit, and after many layers very little or none comes out. A thin enough piece of almost anything lets some light through, and a thick enough piece stops nearly all of it. How thick a thing is matters, as well as what it is made of.
 
 ## Learning outcomes
 0. By the end I can say what transparent, translucent and opaque mean, and give a home example of each.
@@ -183,7 +187,7 @@ Varun dragged the quilt over. Nila pulled it over the sheet. Now the glow was go
 ## Games
 ### g1 · Thin or Thick? A card game (15 min)
 - **rules:** Mix the 12 cards and put them in a pile, face down.; The reader takes the top card and reads the front out loud. The reader keeps the back hidden.; Everyone else shows an answer with their hands. Hands open wide mean 'see through'. Wiggling fingers mean 'glows'. Fists mean 'dark'. Everyone says why.; The reader turns the card over and reads the back. Everyone who was right gets a point. Then the next player is the reader.; When all the cards are read, lay them face up. Find the five pairs: a thin thing and a thick thing made of the same material. Each pair you find is one more point. The window pane and the eyelids have no partner, so leave them out.; Add up the points. The most points wins. If you tie, you all win.
-- **Printable cards: 12 cards: thin and thick:** One glass of water (back: SEE THROUGH. A little water is transparent.) [picture]; The deep sea, one kilometre down (back: DARK. So much water above stops all the sunlight.); One paper napkin (back: GLOWS. One napkin is translucent.); A whole roll of toilet paper (back: DARK. Enough layers stop all the light.); A paper-thin slice of cucumber (back: GLOWS. A thin slice is translucent.); A whole cucumber (back: DARK. A thick piece is opaque.); Gold leaf, hammered much thinner than paper (back: GLOWS. Very thin gold lets green light through.); A gold bangle (back: DARK. Thick gold is opaque.); A slice of rock, ground thinner than paper (back: GLOWS. Most rocks let light through when they are this thin.); A big rock (back: DARK. A thick rock is opaque.); A clear window pane (back: SEE THROUGH. Window glass is transparent.); Your closed eyelids, facing a bright window (back: GLOWS. Eyelids are thin, so a warm red glow gets through.)
+- **Printable cards: 12 cards: thin and thick:** One glass of water (back: SEE THROUGH. A little water is transparent.) [picture]; The deep sea, one kilometre down (back: DARK. So much water above stops all the sunlight.) [picture]; One paper napkin (back: GLOWS. One napkin is translucent.) [picture]; A whole roll of toilet paper (back: DARK. Enough layers stop all the light.) [picture]; A paper-thin slice of cucumber (back: GLOWS. A thin slice is translucent.) [picture]; A whole cucumber (back: DARK. A thick piece is opaque.) [picture]; Gold leaf, hammered much thinner than paper (back: GLOWS. Very thin gold lets green light through.) [picture]; A gold bangle (back: DARK. Thick gold is opaque.) [picture]; A slice of rock, ground thinner than paper (back: GLOWS. Most rocks let light through when they are this thin.) [picture]; A big rock (back: DARK. A thick rock is opaque.) [picture]; A clear window pane (back: SEE THROUGH. Window glass is transparent.) [picture]; Your closed eyelids, facing a bright window (back: GLOWS. Eyelids are thin, so a warm red glow gets through.) [picture]
 - **s1 (2 min)**  
   *Parent does:* Read the rules together. Practise the three hand signs. Decide who reads first.  
   *Parent says:* Open hands mean see through. Wiggly fingers mean glows. Fists mean dark. Let's try each one.  
@@ -200,7 +204,7 @@ Varun dragged the quilt over. Nila pulled it over the sheet. Now the glow was go
   - Check: A glass of water is see through. The deep sea is dark. Why? → **The deep sea has much more water in the way**
 ### g2 · Window, Curtain, Wall: a moving game (8 min)
 - **rules:** Window: stand tall and make a square frame with your hands in front of your eyes, and look through it.; Curtain: sway gently from side to side, like a curtain in the breeze.; Wall: stand stiff and still, with your arms tight at your sides.; A grown-up calls out a thing. Everyone moves as fast as they can.; The grown-up says the answer. Anyone who chose differently says why. A good reason counts too.; When all 12 calls are done, count how many you got right at the first try. Try to beat that next time.
-- **Printable cards: 12 calls for the grown-up:** A glass tumbler (back: Window) [picture]; A wooden door (back: Wall); A thin cotton dupatta (back: Curtain); A clear polythene bag (back: Window); A steel almirah (back: Wall); One paper napkin (back: Curtain); A whole packet of paper napkins (back: Wall) [picture]; A dry onion skin (back: Curtain); Clean water in a bucket (back: Window); A thick quilt (back: Wall); A leaf held up to the sky (back: Curtain); Your spectacles, or a pair of reading glasses (back: Window)
+- **Printable cards: 12 calls for the grown-up:** A glass tumbler (back: Window) [picture]; A wooden door (back: Wall) [picture]; A thin cotton dupatta (back: Curtain) [picture]; A clear polythene bag (back: Window) [picture]; A steel almirah (back: Wall) [picture]; One paper napkin (back: Curtain) [picture]; A whole packet of paper napkins (back: Wall) [picture]; A dry onion skin (back: Curtain) [picture]; Clean water in a bucket (back: Window) [picture]; A thick quilt (back: Wall) [picture]; A leaf held up to the sky (back: Curtain) [picture]; Your spectacles, or a pair of reading glasses (back: Window) [picture]
 - **s1 (2 min)**  
   *Parent does:* Show the three moves. Practise each one twice.  
   *Parent says:* Window: look through your hands. Curtain: sway. Wall: stand stiff. Let's try them.  
@@ -389,7 +393,7 @@ Varun dragged the quilt over. Nila pulled it over the sheet. Now the glow was go
 6. (write) In the Layer Test, the paper pile hid your drawing, but the torch glowed through it. Is the pile translucent or opaque? How do you know? Say your answer out loud, and a grown-up writes it down.  
    **Answer:** Translucent, because light from the torch came through it, even though I could not see the drawing.. *Why:* A strong answer uses the glow as the evidence: opaque things give no glow at all.
 7. (fill) Each layer of paper stops some of the ____.  
-   **Answer:** light. *Why:* Each layer stops some light and lets the rest go on. So more layers let less light through.
+   **Answer:** ['light']. *Why:* Each layer stops some light and lets the rest go on. So more layers let less light through.
 8. (perspective) Nila, aged 7, and her cousin Varun, aged 5, hold neer dosas up to the kitchen window in Mangaluru.  
    **Answer:** Both are partly right. One dosa is translucent: light gets through, but no clear picture. A thick pile of dosas is opaque.. *Why:* A strong answer says it depends on how many layers there are, and uses evidence such as the paper squares or the cucumber slices. It is fair to both: Varun really did see light, and Nila really saw the pile go dark.
 9. (count) Look at this room. Count only the things that are transparent. Write the number.  
@@ -443,7 +447,7 @@ Varun dragged the quilt over. Nila pulled it over the sheet. Now the glow was go
    Options: Thin cloth is opaque / Layers make light brighter / More layers stop more light  
    **Answer:** More layers stop more light. *Why:* Each layer stops some light, so thick or double curtains keep a bedroom dark in the day.
 10. (fill) Light that comes out of a pile of translucent paper is a glow, not a clear ____.  
-   **Answer:** picture. *Why:* The layers scatter the light, so the picture gets mixed up, but some light still comes out.
+   **Answer:** ['picture']. *Why:* The layers scatter the light, so the picture gets mixed up, but some light still comes out.
 
 ## Videos
 - **Rock slices thinner than a human hair, made in a geology lab** (Faculty of Geosciences Utrecht University, 5 min) id `7dFdUhHPWAk`: Shows how a rock is ground into a slice so thin that light shines through it, as in the story of how we found out. *Check:* Found by search: "Thin Section Lab – Rocks thinner than a human hair" by Faculty of Geosciences Utrecht University, 5 minutes 8 seconds. A parent may preview it.

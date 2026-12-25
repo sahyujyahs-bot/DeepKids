@@ -1046,7 +1046,7 @@
     {
      "t": "fill",
      "p": "After a period, a used cloth should be washed with soap and dried fully in the ________.",
-     "a": "sun",
+     "a": ["sun"],
      "why": "Sunlight helps dry the cloth completely. A damp cloth can give a rash or infection.",
      "art": "A clean cotton cloth drying on a line in the sun."
     },

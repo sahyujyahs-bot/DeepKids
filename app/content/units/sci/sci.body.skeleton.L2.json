@@ -1810,7 +1810,7 @@
     {
      "t": "fill",
      "p": "A place where two bones meet is called a ___.",
-     "a": "joint",
+     "a": ["joint"],
      "why": "A joint is where two bones meet. Most joints let you bend or turn."
     },
     {
@@ -1911,7 +1911,7 @@
     {
      "t": "fill",
      "p": "The strong cord that joins your calf muscle to your heel bone is a ___.",
-     "a": "tendon",
+     "a": ["tendon"],
      "why": "A tendon joins a muscle to a bone. You can feel this one at the back of your ankle when you stand on tiptoe.",
      "how": "a3"
     },

@@ -3,7 +3,11 @@
 
 **Summary.** A planet beside a far star is lost in the star's glare, so how have astronomers found more than 6,000 of them? In this lesson you balance coins on a ruler and discover that a star and its planet both move round a shared balance point. That small movement of the star is how the first planets were caught. Then you ask what makes a planet good for life, meet the Goldilocks zone, and see why distance from the star is only the start of the answer.
 
-**Intro.** *Every star you see at night is a sun. Our Sun has eight planets. So do the other suns have planets too? And how could anyone tell, when even a big telescope shows a star as one dot of light?* For more than two thousand years people argued about this and nobody could check. The first planets round other stars were found only in the 1990s. Almost none of them were seen. They were found by what they do to their stars. Today you will work out one of those tricks with a ruler, a pencil and some coins. Then you will ask the harder question: on which of these worlds could anyone live?
+**Intro.** *Every star you see at night is a sun, so far away that it looks like one dot of light. A planet beside such a star is lost in the star's bright light, and even a big telescope almost never shows one. Yet astronomers say they have found thousands of these planets. They can even tell which ones are made of rock. How can anyone find out about a planet that they cannot see?* For more than two thousand years people argued about whether other suns have planets, and nobody could check. The first planets round other stars were found only in the 1990s. Almost none of them were seen. Today you will work out one of the tricks that found them, with a ruler, a pencil and some coins. Then you will ask the harder question: on which of these worlds could anyone live?
+
+**The big question, asked again at the end.** A planet beside a far star is almost never seen, even in a big telescope. How can astronomers know that it is there, and even what it is made of?
+
+**The idea a true answer holds (only IAm sees this).** Astronomers watch the star, not the planet. A star and its planet both go round a shared balance point, so the star makes a small circle, and its light turns slightly bluer and then redder. A heavier planet makes a bigger wobble. If the planet passes in front, the star dims a little at equal gaps, and the size of the dip gives the planet's width. Mass and width together tell rock from gas.
 
 ## Learning outcomes
 0. I can say what an exoplanet is and why it is so hard to see one directly.
@@ -674,10 +678,10 @@ Thenmozhi looked at the flat line and its one small dip. It did not look like no
    **Answer:** A world is habitable for some beings and not for others. *Why:* For the first living beings on the Earth, oxygen was a poison. 'Just right' depends on who is asking.
 
 ## Applications
-- {'text': "Astronomers at the Physical Research Laboratory in Ahmedabad use PARAS at Mount Abu to weigh planets by the wobble of their stars. A planet's mass is found from the speed of its star's small circle.", 'art': 'A telescope dome on a hilltop in Rajasthan at night.'}
-- {'text': 'Space telescopes such as Kepler watch about a lakh stars for dips. They look for the same small dimming every few days, then check with other telescopes.', 'art': 'A space telescope with a long tube pointed at a field of stars.'}
-- {'text': "Weather and climate scientists use the same idea of the greenhouse effect to understand why Venus is so hot and why the Earth's air matters for the Earth's heat.", 'art': 'Venus and the Earth with arrows for heat held by air.'}
-- {'text': 'A steelyard or a beam balance uses the balance rule of the coins: the product of mass and distance is the same on both sides. It weighs goods without any electricity.', 'art': 'A traditional beam balance with weights on two pans.'}
+- Astronomers at the Physical Research Laboratory in Ahmedabad use PARAS at Mount Abu to weigh planets by the wobble of their stars. A planet's mass is found from the speed of its star's small circle.
+- Space telescopes such as Kepler watch about a lakh stars for dips. They look for the same small dimming every few days, then check with other telescopes.
+- Weather and climate scientists use the same idea of the greenhouse effect to understand why Venus is so hot and why the Earth's air matters for the Earth's heat.
+- A steelyard or a beam balance uses the balance rule of the coins: the product of mass and distance is the same on both sides. It weighs goods without any electricity.
 
 ## Spotted around us
 - At a playground, watch a see-saw. When a heavier person sits nearer the middle, the see-saw can balance a lighter person sitting farther out. Notice where the middle is.

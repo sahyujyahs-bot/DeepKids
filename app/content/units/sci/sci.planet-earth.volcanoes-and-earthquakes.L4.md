@@ -3,7 +3,11 @@
 
 **Summary.** The ground under your feet feels still, yet it is travelling north-east by about 5 centimetres every year. The Earth's hard outer shell is broken into huge plates that move, stick and suddenly slip. In this lesson you pull a weighted box with a rubber band to find out if anyone can tell when it will jump. You follow India's own journey, from the lava floods of the Deccan to the rise of the Himalaya, the Bhuj earthquake, the 2004 tsunami and the volcano on Barren Island. You also find out what scientists can tell us before the ground shakes, and what nobody can.
 
-**Intro.** *On the top of Mount Everest, the rock is full of sea shells. The highest place on Earth was once the bottom of a sea. How did a sea floor get nearly 9 kilometres up into the sky?* Nobody carried it there. The ground did it, moving more slowly than your fingernails grow. The same slow movement shook Bhuj in 2001, sent the sea over the coast of Tamil Nadu in 2004, and feeds a volcano that still smokes in the Andaman Sea. In this lesson you first draw the Earth to its true scale and see how thin the ground really is. Then you pull a heavy box with a rubber band and try to say when it will jump. That small test holds the biggest honest answer about earthquakes.
+**Intro.** *In the rock at the top of Mount Everest there are sea shells. The highest place on Earth was once the bottom of a sea. Nobody carried it up there, and the ground under our feet feels perfectly still. Yet on some days, with no warning, the ground shakes hard enough to bring houses down. How did a sea floor get nearly 9 kilometres up into the sky? And why does ground that feels so still suddenly shake?* What lifted that sea floor also shook Bhuj in 2001, sent the sea over the coast of Tamil Nadu in 2004, and feeds a volcano that still smokes in the Andaman Sea. In this lesson you first draw the Earth to its true scale and see how thin the ground really is. Then you pull a heavy box with a rubber band and try to say when it will jump. That small test holds the biggest honest answer about earthquakes.
+
+**The big question, asked again at the end.** There are sea shells in the rock at the top of Mount Everest, and ground that feels perfectly still sometimes shakes with no warning. How did a sea floor get so high, and why does still ground suddenly shake?
+
+**The idea a true answer holds (only IAm sees this).** The hard outer shell of the Earth is broken into plates, and they move a few centimetres every year. India's plate moved north and reached Asia, and the sea floor between them was squeezed, folded and lifted into the Himalaya. The edges of plates do not glide. Friction holds them stuck while the rock bends and stores energy like a stretched rubber band, and when the stuck part slips, the ground shakes. Scientists can say where earthquakes are likely, but nobody can say the day.
 
 ## Learning outcomes
 0. I can describe the layers inside the Earth, and say how we know about them without ever having seen them.
@@ -579,7 +583,7 @@ After the call she sat on the steps outside and pressed both palms flat on the w
 9. (truefalse) An earthquake has one magnitude, but the shaking it causes differs from place to place.  
    **Answer:** True. *Why:* True. Magnitude measures the size at the source. How hard the ground shakes at your home depends on your distance and on the soil under you.
 10. (fill) Rain, rivers, wind and ice wear the land down slowly. This is called ________.  
-   **Answer:** erosion. *Why:* Erosion is the slow wearing away of land. Plates lift and fold land. Erosion wears it down. Both happen at the same time.
+   **Answer:** ['erosion']. *Why:* Erosion is the slow wearing away of land. Plates lift and fold land. Erosion wears it down. Both happen at the same time.
 11. (sort) Sort each clue: does it belong to runny lava or to sticky magma?  
    **Answer:** bubbles escape easily → Runny; builds a wide, low hill → Runny; blasts out clouds of ash → Sticky; builds a steep cone → Sticky; spreads in floods, as in the Deccan → Runny; traps its bubbles until it bursts → Sticky. *Why:* Runny lava lets its bubbles go and flows far. Sticky magma holds its bubbles until the push blows it apart, and what falls builds a steep cone.
 12. (write) Bhuj is far from any plate edge. Explain how it could still have a great earthquake.  

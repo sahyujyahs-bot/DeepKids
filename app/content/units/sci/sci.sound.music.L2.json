@@ -1709,7 +1709,7 @@
     {
      "t": "truefalse",
      "p": "True or false: every sound starts with something vibrating.",
-     "a": "True",
+     "a": true,
      "why": "True. A plucked band goes blurry, and your throat buzzes when you hum."
     },
     {
@@ -1807,7 +1807,7 @@
     {
      "t": "fill",
      "p": "A beat is a ___ pulse that repeats, like a clock ticking.",
-     "a": "steady",
+     "a": ["steady"],
      "why": "A beat keeps the same gap every time. It does not speed up or slow down in the middle."
     },
     {
@@ -1905,13 +1905,13 @@
     {
      "t": "truefalse",
      "p": "True or false: two people can clap different rhythms and still keep the same beat.",
-     "a": "True",
+     "a": true,
      "why": "True. In Name Rhythms, your steps stayed the same while the claps changed. The steps were the beat and the claps were the rhythm."
     },
     {
      "t": "fill",
      "p": "How fast a beat goes is called its ___.",
-     "a": "tempo",
+     "a": ["tempo"],
      "why": "A lullaby has a slow tempo and a dance song has a fast tempo."
     },
     {

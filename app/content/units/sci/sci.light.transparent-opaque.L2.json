@@ -1579,7 +1579,7 @@
     {
      "t": "fill",
      "p": "Each layer of paper stops some of the ____.",
-     "a": "light",
+     "a": ["light"],
      "why": "Each layer stops some light and lets the rest go on. So more layers let less light through."
     },
     {
@@ -1869,7 +1869,7 @@
     {
      "t": "fill",
      "p": "Light that comes out of a pile of translucent paper is a glow, not a clear ____.",
-     "a": "picture",
+     "a": ["picture"],
      "why": "The layers scatter the light, so the picture gets mixed up, but some light still comes out."
     }
    ]

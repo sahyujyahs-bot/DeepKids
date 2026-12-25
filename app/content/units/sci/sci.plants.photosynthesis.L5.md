@@ -1,9 +1,13 @@
 # Chlorophyll and starch: how a leaf catches sunlight and keeps it as food
 `sci.plants.photosynthesis.L5`
 
-**Summary.** Leaves picked at sunset and at sunrise look the same, but an iodine test shows the sunset leaf holds far more starch. Where does the starch go at night? In this lesson you will test real leaves for starch, check a white patch, and trace your meal back to the Sun.
+**Summary.** Leaves picked at sunset and at sunrise look the same. Is anything different inside them? In this lesson you will test real leaves for starch, check a white patch, and trace your meal back to the Sun.
 
-**Intro.** *Think of everything you ate yesterday. Was there one food that did not need sunlight? Say what you think, and why.* Most people find this hard to answer. Rice and dal are plants, so they needed sunlight. But what about an egg, a fish or a mushroom? In the first activity, Plate to Sun, you follow each food on a real plate backwards and see where the trail ends. After that you test real leaves. You find out what chlorophyll does, where a leaf keeps the food it makes, and what happens to that food at night. You also meet the few living beings on Earth whose food does not start with sunlight.
+**Intro.** *A plant on a balcony makes food only while light falls on the leaves. Every evening the light goes, and the plant makes nothing until morning. The roots sit in dark soil all day and all night. Yet at sunrise the whole plant is alive, roots and all. How does a plant get through a whole night with no light? And how are the roots fed, when they never see the Sun?* You start with your own plate. Was there one food you ate yesterday that did not need sunlight? In the first activity, Plate to Sun, you follow each food on a real plate backwards and see where the trail ends. After that you test real leaves. You find out what chlorophyll does, and what a leaf does with the food it makes. You also meet the few living beings on Earth whose food does not start with sunlight.
+
+**The big question, asked again at the end.** A plant makes food only in light. How does the plant get through a whole night, and how are the roots fed in the dark soil?
+
+**The idea a true answer holds (only IAm sees this).** On a sunny day a leaf makes sugar faster than the plant can use it. The leaf keeps the extra as grains of starch, and sends sugar through living tubes to the roots, which make no food. At night the leaf breaks the starch down slowly and sends the sugar to the rest of the plant. In plants that were measured, the starch lasted until dawn. How a plant sets that speed is still argued over.
 
 ## Learning outcomes
 0. By the end I can say what chlorophyll is, where it sits in a leaf, and what it does with light.
@@ -638,7 +642,7 @@ She ate the rice slowly. Then she went to find the blade.
 9. (perspective) Three people talk about who makes a plant's food.  
    **Answer:** A strong answer uses evidence: the white patch for the textbook, a food chain for the physicist, or the Red Glow for the plant scientist. It also gives a fair point to another view.. *Why:* Each is right about one part. Chlorophyll is needed, the energy is the Sun's, and only the whole chloroplast can turn that energy into sugar.
 10. (fill) When animals breathe, they take in oxygen and give out ________.  
-   **Answer:** carbon dioxide. *Why:* Animals breathe the other way round from a plant in the light. The plant takes in carbon dioxide and gives out oxygen, so the two living things keep the air in balance.
+   **Answer:** ['carbon dioxide']. *Why:* Animals breathe the other way round from a plant in the light. The plant takes in carbon dioxide and gives out oxygen, so the two living things keep the air in balance.
 11. (mcq) In the Banana Clock, the very ripe slice hardly changed colour with iodine. Why?  
    Options: It had dried out / Its food had been used up / Iodine was too weak / Its starch had turned into sugar  
    **Answer:** Its starch had turned into sugar. *Why:* A ripening banana breaks starch into sugars, and sugar gives no colour with iodine. The food is still there, as sugar.

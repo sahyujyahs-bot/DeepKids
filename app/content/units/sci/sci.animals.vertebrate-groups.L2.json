@@ -1662,7 +1662,7 @@
     {
      "t": "fill",
      "p": "Animals with a backbone are called ________.",
-     "a": "vertebrates",
+     "a": ["vertebrates"],
      "why": "Vertebrates are animals with a backbone. Animals without one are invertebrates."
     },
     {
@@ -1824,7 +1824,7 @@
     {
      "t": "fill",
      "p": "Baby frogs and toads are called ________.",
-     "a": "tadpoles",
+     "a": ["tadpoles"],
      "why": "Frogs and toads start life as tadpoles in water, with tails and gills."
     },
     {

@@ -486,7 +486,13 @@ function fxItem(u, key, it, i, n) {
   if (it.t === "fill")
     return (
       head +
-      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p>${it.bank ? `<p class="fxsm">Choose from: ${it.bank.map(esc).join(" · ")}</p>` : ""}<input class="fxin" placeholder="Type your answer"><button class="fxb" data-fx="fill" data-ans="${esc(JSON.stringify(it.a))}" data-why="${esc(it.why)}">Check</button><p class="fxwhy" hidden></p></div>`
+      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p>${it.bank ? `<p class="fxsm">Choose from: ${it.bank.map(esc).join(" · ")}</p>` : ""}${fillBoxes(
+        it,
+      )
+        .map((_, i, B) => `<input class="fxin" placeholder="${B.length > 1 ? `Gap ${i + 1}` : "Type your answer"}">`)
+        .join(
+          "",
+        )}<button class="fxb" data-fx="fill" data-ans="${esc(JSON.stringify(fillBoxes(it)))}" data-say="${esc(fillShow(it))}" data-why="${esc(it.why)}">Check</button><p class="fxwhy" hidden></p></div>`
     );
   const lines = (L, ordered) =>
       `<${ordered ? "ol" : "ul"} class="fxlist">${L.map((x) => `<li>${x}</li>`).join("")}</${ordered ? "ol" : "ul"}>`,
@@ -1703,6 +1709,7 @@ function fxCardText(sec) {
 function fxAnswerText(it) {
   const o = it.opts || it.options;
   if (it.t === "truefalse") return it.a ? "True" : "False";
+  if (it.t === "fill") return fillShow(it);
   return String(o && typeof it.a === "number" ? o[it.a] : Array.isArray(it.a) ? it.a[0] : it.a);
 }
 function fxRecordAnswer(u, key, ok, q) {
@@ -2138,12 +2145,11 @@ const FXACT = {
   },
   fill(b, { u }) {
     const q = b.closest(".fxq"),
-      v = q.querySelector("input").value,
-      A = JSON.parse(b.dataset.ans),
-      ok = fillOk(v, A);
+      typed = [...q.querySelectorAll("input")],
+      ok = JSON.parse(b.dataset.ans).every((A, i) => fillOk(typed[i].value, A));
     const w = q.querySelector(".fxwhy");
     w.hidden = false;
-    w.textContent = (ok ? "✅ Yes! " : `The answer: ${A[0]}. `) + b.dataset.why;
+    w.textContent = (ok ? "✅ Yes! " : `The answer: ${b.dataset.say}. `) + b.dataset.why;
     fxNote(q, fxMark(u, q.dataset.key, ok, q.querySelector(".fxqq").textContent), q.dataset.key);
   },
   done(b, { u, F, sec }) {

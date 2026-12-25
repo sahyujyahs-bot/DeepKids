@@ -2046,7 +2046,7 @@
     {
      "t": "fill",
      "p": "Rain, rivers, wind and ice wear the land down slowly. This is called ________.",
-     "a": "erosion",
+     "a": ["erosion"],
      "why": "Erosion is the slow wearing away of land. Plates lift and fold land. Erosion wears it down. Both happen at the same time."
     },
     {

@@ -1484,7 +1484,7 @@
     {
      "t": "fill",
      "p": "When a parent bird sits on small chicks to keep them warm, it is called ________.",
-     "a": "brooding",
+     "a": ["brooding"],
      "why": "Brooding means sitting over eggs or chicks to keep them warm. A hen broods her chicks under her wings."
     }
    ]
@@ -1621,7 +1621,7 @@
     {
      "t": "fill",
      "p": "A chick's open mouth, often with bright edges, is called the ________.",
-     "a": "gape",
+     "a": ["gape"],
      "why": "The gape is the open mouth of a chick. Many gapes have bright colours or edges."
     },
     {

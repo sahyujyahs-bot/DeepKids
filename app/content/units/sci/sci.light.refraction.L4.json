@@ -1928,7 +1928,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a torch beam that arrives along the normal into water bends a lot.",
-     "a": "False",
+     "a": false,
      "why": "False. Light that arrives along the normal does not bend at all. The bend only happens when the light arrives at a slant.",
      "outcome": 1
     },
@@ -2046,7 +2046,7 @@
     {
      "t": "truefalse",
      "p": "True or false: cooking oil floats on water, so it bends light less than water does.",
-     "a": "False",
+     "a": false,
      "why": "False. Oil is lighter than water for its size, yet it bends light more. The bend depends on how the atoms of a material react to light, and not on how heavy the material is.",
      "outcome": 3
     },
@@ -2182,7 +2182,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a block of glass with parallel sides turns a beam of light for good.",
-     "a": "False",
+     "a": false,
      "why": "False. The ray bends toward the normal going in, and by the same amount away from it coming out, so it leaves going the same way as before, only shifted sideways. A prism, whose sides are not parallel, turns a beam for good.",
      "outcome": 1
     },
@@ -2435,7 +2435,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a hollow lens can throw a sharp picture of a window onto a card.",
-     "a": "False",
+     "a": false,
      "why": "False. A hollow lens spreads the rays apart, so they never meet at a point. It can make things look smaller when you look through it, but it cannot throw a picture on a card.",
      "outcome": 7
     },

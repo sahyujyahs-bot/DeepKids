@@ -1501,7 +1501,7 @@
     {
      "t": "truefalse",
      "p": "A pill bug is an insect, like an ant.",
-     "a": "False",
+     "a": false,
      "why": "False. A pill bug has 14 legs, and an insect has 6. Pill bugs are cousins of crabs and prawns, not of ants."
     }
    ]

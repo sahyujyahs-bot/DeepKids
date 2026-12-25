@@ -1,9 +1,13 @@
 # Medicines and poisons: how new medicines are found, why germs resist them, and the poisons in plants, venom and pollution
 `sci.health.medicines-and-poisons.L5`
 
-**Summary.** A mould on a forgotten dish, a microbe in the soil, a snake's venom and a roadside periwinkle have each given people a medicine. How is a new medicine found, and why do old ones stop working? In this lesson you test leaf waters on sprouting seeds, to see why no one can tell a medicine from a poison by looking. You follow antibiotics and the germs who resist them, then venom, plant poisons and poisons that travel through air, water and food. You also learn exactly who to call in an emergency.
+**Summary.** A mould on a forgotten dish, a microbe in the soil, a snake's venom and a roadside periwinkle have each given people a medicine. How is a new medicine found, and why do old ones stop working? In this lesson you test leaf waters on sprouting seeds. You follow antibiotics and the germs who resist them, then venom, plant poisons and poisons that travel through air, water and food. You also learn exactly who to call in an emergency.
 
-**Intro.** *Here are three cups of leaf water and one cup of plain water. You will use them to water sprouting seeds. Which seeds do you think will grow best, and why?* Leaves are natural, and nothing has been added to them. Yet the water from some leaves may slow a seed, and the water from others may not. Nobody can tell which by looking. That is why scientists who search for new medicines do not guess. They test many substances against one question. Today you test leaf waters on seeds. Then you follow medicines and poisons from the soil to the hospital to the sky. You never taste or try any of them yourself, and you learn who to call if something goes wrong.
+**Intro.** *Three leaves lie on a plate. One is from a plant that can heal. One is from a plant that does nothing. One is from a plant that can make a person very ill. All three are green and natural, and nobody may taste them. How could anyone find out which leaf is which? And why is looking at them not enough?* Today you test three leaf waters and plain water on sprouting seeds. Then you follow medicines and poisons from the soil to the hospital to the sky. You never taste or try any of them yourself, and you learn who to call if something goes wrong.
+
+**The big question, asked again at the end.** Three green leaves: one can heal, one does nothing and one can make a person ill. Nobody may taste them. How could anyone find out which is which, and why is looking not enough?
+
+**The idea a true answer holds (only IAm sees this).** Where a substance comes from, or how it looks, tells nothing about what it will do in a body. What it does changes with whose body it enters, how much enters and how it gets in. Healers' long knowledge shows where to start looking, but only careful testing can tell. Scientists test substances in dishes of living cells, then in animals, and last in people who have agreed. One group gets the substance and another does not, and the two groups are compared.
 
 ## Learning outcomes
 0. You will be able to say what makes a substance a medicine or a poison, and why 'natural' does not mean safe.
@@ -619,7 +623,7 @@ A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth a
    **Answer:** Tell a grown-up at once and call 112 or the poisons helpline. *Why:* A person can look well for hours and still need a doctor. Making a person vomit can do harm. Only a doctor decides the treatment.
 12. (truefalse) A person who swallowed something harmful but looks well does not need a doctor.  
    **Answer:** False. *Why:* False. They may look well for hours and still need a doctor at once.
-13. (fill) The free poisons helpline at AIIMS in Delhi is 1800 ____ ____.  
+13. (fill) The free poisons helpline at AIIMS in Delhi is 1800 ____.  
    **Answer:** ['116 117', '116117']. *Why:* The national poisons helpline is 1800 116 117, and the call is free. For any emergency in India, call 112.
 14. (count) One bacterium splits into two every 20 minutes. How many bacteria come from one after 1 hour?  
    **Answer:** 8. *Why:* In 1 hour there are 3 splits, and 2 × 2 × 2 = 8.

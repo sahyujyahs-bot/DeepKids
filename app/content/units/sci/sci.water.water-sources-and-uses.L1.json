@@ -1498,7 +1498,7 @@
     {
      "t": "fill",
      "p": "Plants take in water through their ____.",
-     "a": "roots",
+     "a": ["roots"],
      "why": "A plant's roots are in the soil. They take in the water that soaks into the soil."
     },
     {
@@ -1566,19 +1566,19 @@
     {
      "t": "fill",
      "p": "Thirsty is how your body feels when it needs ____.",
-     "a": "water",
+     "a": ["water"],
      "why": "You feel thirsty when your body needs more water."
     },
     {
      "t": "fill",
      "p": "Rain fills rivers, lakes and ____ with water.",
-     "a": "wells",
+     "a": ["wells"],
      "why": "Rain soaks into the ground and fills wells, as well as rivers and lakes."
     },
     {
      "t": "fill",
      "p": "Out of every ten parts of Earth's surface, about ____ are covered by water.",
-     "a": "7",
+     "a": ["7"],
      "why": "About seven parts are water, and about three parts are land. Most of the water is salty sea water."
     },
     {

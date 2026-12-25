@@ -1904,7 +1904,7 @@
     {
      "t": "truefalse",
      "p": "Anyone who forgets where they put their keys has dementia.",
-     "a": "False",
+     "a": false,
      "why": "Everyone misplaces things now and then. Dementia is a lasting loss that gets in the way of daily life, much more than a slip.",
      "outcome": 1
     },
@@ -2006,7 +2006,7 @@
     {
      "t": "truefalse",
      "p": "Dopamine is a chemical that neurons use to send signals to each other.",
-     "a": "True",
+     "a": true,
      "why": "Dopamine is a signalling chemical. It helps to start and smooth movement, and also matters for wanting and learning.",
      "outcome": 3
     },
@@ -2102,16 +2102,14 @@
     {
      "t": "fill",
      "p": "About 5 to 10 children in every 100 have dyslexia. In a class of 40, that is about ____ to ____ children.",
-     "a": [
-      "2 to 4"
-     ],
+     "a": ["2", "4"],
      "why": "5 of every 100 is 2 of every 40, and 10 of every 100 is 4 of every 40. 40 ÷ 100 × 5 = 2 and 40 ÷ 100 × 10 = 4.",
      "outcome": 4
     },
     {
      "t": "truefalse",
      "p": "Writing is only about 5,000 years old, so no part of the brain grew just for reading.",
-     "a": "True",
+     "a": true,
      "why": "Speech is very old and children pick it up without lessons. Writing is recent, so each child has to rebuild some seeing and hearing circuits to read.",
      "outcome": 4
     },
@@ -2243,7 +2241,7 @@
     {
      "t": "truefalse",
      "p": "Left-handed children were once forced to write with the right hand, and nobody calls left-handedness a fault now.",
-     "a": "True",
+     "a": true,
      "why": "The change shows that what counts as a fault depends partly on custom and on what people choose to accept.",
      "outcome": 5
     },
@@ -2270,9 +2268,7 @@
     {
      "t": "fill",
      "p": "Three runs broke after 9, 16 and 11 links were rubbed out. The middle count is ____ and the average is ____.",
-     "a": [
-      "11 and 12"
-     ],
+     "a": ["11", "12"],
      "why": "Put them in order: 9, 11, 16. The middle is 11. The total is 36 and 36 ÷ 3 = 12.",
      "outcome": 0
     }
@@ -2389,7 +2385,7 @@
     {
      "t": "truefalse",
      "p": "A trial that has a comparison group can show whether a talking treatment helps.",
-     "a": "True",
+     "a": true,
      "why": "A comparison group lets researchers see what happens without the treatment, and without it a recovery could just be time passing.",
      "outcome": 2
     },

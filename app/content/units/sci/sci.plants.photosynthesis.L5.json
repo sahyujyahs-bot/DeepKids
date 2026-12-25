@@ -2231,7 +2231,7 @@
     {
      "t": "fill",
      "p": "When animals breathe, they take in oxygen and give out ________.",
-     "a": "carbon dioxide",
+     "a": ["carbon dioxide"],
      "why": "Animals breathe the other way round from a plant in the light. The plant takes in carbon dioxide and gives out oxygen, so the two living things keep the air in balance."
     },
     {

@@ -3,7 +3,11 @@
 
 **Summary.** A heavy fish does not sink, and a camel walks easily over hot sand. How? In this lesson you will use a paintbrush to see how a gill works, make a bottle fish with coins inside and find how much air stops it sinking, and play a three-clue guessing game.
 
-**Intro.** *A fish cannot breathe for long on hot sand. A camel cannot breathe under water. Why is each of them so good at living in one place, and so bad at the other?* Look at a fish and a camel side by side. The fish has flat fins, a smooth body and gills on the sides of her head. The camel has a hump, long legs, wide soft feet and very long eyelashes. Nothing about the fish would help on sand, and nothing about the camel would help under water. In this lesson you find out what each body part does, and you make a bottle fish to test how a fish stays up in the water.
+**Intro.** *A fish darts about in a pond all day, but she cannot breathe for long on hot sand. A camel walks for days over hot sand, but she cannot breathe under water. Why is each of them so good at living in one place, and so bad at living in the other?* Look at a fish and a camel side by side. The fish has flat fins, a smooth body and gills on the sides of her head. The camel has a hump, long legs, wide soft feet and very long eyelashes. Nothing about the fish would help on sand, and nothing about the camel would help under water. In this lesson you find out what each body part does, and you make a bottle fish to test how a fish stays up in the water.
+
+**The big question, asked again at the end.** A fish lives easily in water and a camel lives easily on hot sand. Why is each of them so good at living in one place, and so bad at living in the other?
+
+**The idea a true answer holds (only IAm sees this).** Every place has its own problems, and a body's parts are the answers to them. In water a fish must move, breathe and stay up, and she has fins, gills and a swim bladder. A camel has wide feet, long eyelashes and a hump of fat for the hot, dry desert. A part that helps in one place may be no help in another. These parts pass from parents to their young and change slowly over very many generations.
 
 ## Learning outcomes
 0. By the end I can say what an adaptation is, and give an example of a body part that suits a place.
@@ -225,7 +229,7 @@ That night she drew Moti and the mathi side by side in her notebook. Under Moti 
   - Check: A shark has no swim bladder. What happens if she stops swimming? → **She slowly sinks**
 ### g2 · Air In, Air Out: a moving game (10 min)
 - **rules:** Clear a space on the floor, away from sharp corners.; One player is the caller. The caller mixes the cards and reads the front of one card aloud.; Everyone else does the move on the back. If you are not sure, the caller reads the back aloud.; Anyone who does a different move sits out for one card.; After 6 cards, a new player becomes the caller. When the cards run out, mix them and use them again.; Play until everyone has had a turn as the caller.
-- **Printable cards: 12 call cards to cut out, with the move on the back:** Air in! (back: Your swim bladder fills up. Rise up tall on your toes.); Air out! (back: Your swim bladder gets smaller. Sink down into a crouch.); Tail fin! (back: Wiggle your bottom from side to side and move two steps forward.); Side fins! (back: Hold your arms out like side fins and turn round slowly.); Back fin! (back: Stand still with one hand on top of your head. Do not wobble.); Shark! (back: A shark has no swim bladder. March on the spot until the next card. If you stop, sink down into a crouch.); Hover! (back: Your swim bladder is just right. Stay perfectly still, halfway down.); Sandstorm! (back: You are a camel now. Shut your eyes and pinch your nose for a count of three.); Hot sand! (back: You are a camel. Kneel down on your knee pads.); Out of the water! (back: Your gills stick together. Freeze, then flop on the floor like a fish.); Mudskipper! (back: Hop like a mudskipper on the mud, three hops.) [picture]; Back in the water! (back: Stand up and swim with your arms. You can breathe again.)
+- **Printable cards: 12 call cards to cut out, with the move on the back:** Air in! (back: Your swim bladder fills up. Rise up tall on your toes.) [picture]; Air out! (back: Your swim bladder gets smaller. Sink down into a crouch.) [picture]; Tail fin! (back: Wiggle your bottom from side to side and move two steps forward.) [picture]; Side fins! (back: Hold your arms out like side fins and turn round slowly.) [picture]; Back fin! (back: Stand still with one hand on top of your head. Do not wobble.) [picture]; Shark! (back: A shark has no swim bladder. March on the spot until the next card. If you stop, sink down into a crouch.) [picture]; Hover! (back: Your swim bladder is just right. Stay perfectly still, halfway down.) [picture]; Sandstorm! (back: You are a camel now. Shut your eyes and pinch your nose for a count of three.) [picture]; Hot sand! (back: You are a camel. Kneel down on your knee pads.) [picture]; Out of the water! (back: Your gills stick together. Freeze, then flop on the floor like a fish.) [picture]; Mudskipper! (back: Hop like a mudskipper on the mud, three hops.) [picture]; Back in the water! (back: Stand up and swim with your arms. You can breathe again.) [picture]
 - **s1 (2 min)**  
   *Parent does:* 1. Cut out the 12 cards. 2. Clear a space. 3. Read every card aloud once together.  
   *Parent says:* Let's learn the moves first. When I say air in, what do you do?  
@@ -452,7 +456,7 @@ That night she drew Moti and the mathi side by side in her notebook. Under Moti 
    Options: A fish / A duck / A camel / A frog  
    **Answer:** 2. *Why:* A camel is suited to dry sand. A fish has fins and gills, a duck has webbed feet, and a frog can swim and breathe through damp skin.
 9. (fill) A body part that helps a living being live in their place is called an ________.  
-   **Answer:** adaptation. *Why:* An adaptation is a body part, or a way of behaving, that helps a living being live in their habitat.
+   **Answer:** ['adaptation']. *Why:* An adaptation is a body part, or a way of behaving, that helps a living being live in their habitat.
 10. (count) A rohu has 1 fin on her back, 1 tail fin, 2 fins near her head, 2 fins on her belly and 1 fin near her tail underneath. How many fins is that?  
    **Answer:** 7. *Why:* 1 and 1 is 2. 2 more is 4. 2 more is 6. 1 more is 7.
 11. (perspective) Two children in Chennai are arguing about a fish and a camel.  
@@ -478,7 +482,7 @@ That night she drew Moti and the mathi side by side in her notebook. Under Moti 
    Options: Thick fur / Wide, furry paws / A long tail to wrap round the face / Fins  
    **Answer:** 3. *Why:* Fins are for swimming. Thick fur, furry paws and a tail wrapped round the face all help a snow leopard keep warm.
 8. (fill) A camel calf, her mother and her grandmother are three ________ of camels.  
-   **Answer:** generations. *Why:* A generation is one step in a family. Adaptations change slowly, over very many generations.
+   **Answer:** ['generations']. *Why:* A generation is one step in a family. Adaptations change slowly, over very many generations.
 9. (write) Someone says a camel's hump is a water tank. What would you tell them, and how do we know?  
    **Answer:** The hump is fat, not water. We know because when a camel has little food for a long time, the hump gets smaller and flops over.. *Why:* A strong answer says what the hump is and gives a reason, such as the hump shrinking when food is short.
 10. (count) A camel has 2 toes on each foot. How many toes does she have on her 4 feet?  
@@ -511,7 +515,7 @@ That night she drew Moti and the mathi side by side in her notebook. Under Moti 
    Options: Wide feet / Long eyelashes / A saddle / A hump  
    **Answer:** 2. *Why:* A saddle is something people make and put on a camel. Wide feet, eyelashes and a hump are adaptations she was born with.
 10. (fill) Mangrove trees grow ________ roots that stick up out of the mud to get air.  
-   **Answer:** breathing. *Why:* Mangrove mud has very little air in it, so many mangrove trees push breathing roots up into the air.
+   **Answer:** ['breathing']. *Why:* Mangrove mud has very little air in it, so many mangrove trees push breathing roots up into the air.
 11. (label) Label the cactus: spines, thick green stem, waxy skin, wide roots near the top of the soil.  
    **Answer:** ['spines: the sharp points all over', 'thick green stem: the fat body of the cactus, which stores water', 'waxy skin: the shiny outside of the stem', 'wide roots: spreading under the soil, near the top']. *Why:* Spines in place of leaves lose less water. The thick stem stores water and makes food. The waxy skin keeps water in. Wide roots near the top soak up rain quickly when it comes.
 

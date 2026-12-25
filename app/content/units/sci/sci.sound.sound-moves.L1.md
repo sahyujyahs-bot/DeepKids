@@ -3,7 +3,11 @@
 
 **Summary.** How does a sound get from a ringing tumbler to your ears, and why does thunder come after the lightning? In this lesson you will walk away from a sound to see how far you can hear it, play a whisper walk, and make a paper cone to send your voice one way.
 
-**Intro.** *Shut your eyes. A grown-up will tap a spoon on a steel tumbler somewhere in the room. Point to where the sound is. How did the sound find you?* You did not touch the tumbler, and you did not see it. Still, the sound reached you. A sound starts at its source, the thing that makes it. Then it travels through the air, all the way to your ears. In this lesson you find out how far a sound can travel, which way it goes, and why far-away sounds are soft.
+**Intro.** *A pressure cooker whistles in the kitchen. You hear it in the hall. You hear it in the bedroom too, though you cannot see the cooker from there. But far down the street, nobody hears it at all. How does the whistle get to you in every room? And why can nobody hear it far away?* The thing that makes a sound is called its source. In this lesson you find out how far a sound can travel, which way it goes, and why far-away sounds are soft.
+
+**The big question, asked again at the end.** How does a cooker's whistle get to you in every room of the home? And why can nobody hear it far down the street?
+
+**The idea a true answer holds (only IAm sees this).** A sound starts at its source and travels through the air to your ears. It spreads out to every side, so you can hear it in front, behind and round a corner. A sound can also travel through a wall. The further it travels, the more it has spread out, so less of it reaches each ear. That is why a far-away sound is soft, and further still it cannot be heard.
 
 ## Learning outcomes
 0. By the end I can say that a sound travels from its source, through the air, to my ears.
@@ -197,7 +201,7 @@ It was only a whisper. But across the road, the light blinked off and on again.
 ## Games
 ### g1 · Whisper Walk (10 min)
 - **rules:** Cut out the cards and put them face down.; The whisperer stands at one end of the room or the hallway.; The walkers stand at the far end, next to each other.; The whisperer picks a card and whispers the word. If the whisperer cannot read yet, a grown-up reads the card and whispers the word to them first.; If no walker can hear it, every walker takes one step closer, and the whisperer whispers the same word again.; The first walker to say the word right keeps the card.; Everyone goes back to the far end for the next card, and the next person becomes the whisperer. When the 6 cards run out, the player with the most cards wins. If players have the same number of cards, everyone wins.
-- **Printable cards: 6 Whisper Walk word cards:** Elephant [picture]; Peacock [picture]; Coconut [picture]; Dosa; Kite; Boat
+- **Printable cards: 6 Whisper Walk word cards:** Elephant [picture]; Peacock [picture]; Coconut [picture]; Dosa [picture]; Kite [picture]; Boat [picture]
 - **s1 (2 min)**  
   *Parent does:* Cut out the cards. Read the rules together. You whisper first.  
   *Parent says:* I will whisper a word from far away. If you can't hear it, take one step closer. Let's see how close you need to come.  
@@ -412,7 +416,7 @@ It was only a whisper. But across the road, the light blinked off and on again.
 ## Worksheets
 ### Sound Travels (core) (core, 10 questions)
 1. (fill) Say the missing word. The thing that makes a sound is called the sound ____.  
-   **Answer:** source. *Why:* The sound source is the thing that makes the sound, like a bell or a cooker. The sound starts there and travels to your ears.
+   **Answer:** ['source']. *Why:* The sound source is the thing that makes the sound, like a bell or a cooker. The sound starts there and travels to your ears.
 2. (draw) Draw a bell in the middle of the page. Draw sound lines going out from the bell. Which ways do they go?  
    **Answer:** Sound lines going out on every side of the bell: up, down, left and right.. *Why:* A strong drawing shows the sound spreading out to every side, not only one way.
 3. (mcq) In the Walk Away test, which sound faded first, after only a few steps?  
@@ -439,7 +443,7 @@ It was only a whisper. But across the road, the light blinked off and on again.
 2. (truefalse) In the Walk Away test, the finger rub was too far away to hear, so the sound had stopped.  
    **Answer:** False. *Why:* False. The fingers were still rubbing, so the sound was still being made. It had spread out so much that too little of it reached your ears.
 3. (fill) Say the missing word. A sound gets ____ the further it travels.  
-   **Answer:** softer. *Why:* As a sound travels, it spreads out. So less of it reaches each ear, and it sounds softer.
+   **Answer:** ['softer']. *Why:* As a sound travels, it spreads out. So less of it reaches each ear, and it sounds softer.
 4. (mcq) Four children stand 1, 3, 6 and 10 steps from a ringing bell. Who hears the bell softest?  
    Options: The child 1 step away / The child 3 steps away / The child 6 steps away / The child 10 steps away  
    **Answer:** The child 10 steps away. *Why:* The further away you stand, the more the sound has spread out. So the child 10 steps away hears the least of it.

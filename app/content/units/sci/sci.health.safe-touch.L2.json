@@ -2094,7 +2094,7 @@
     {
      "t": "fill",
      "p": "Childline is a free number for any child who needs help or wants to talk. It is ____.",
-     "a": "1098",
+     "a": ["1098"],
      "why": "Childline 1098 is free, day and night. If someone is in danger and no trusted grown-up is near, call 112 first."
     },
     {

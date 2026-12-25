@@ -1873,7 +1873,7 @@
     {
      "t": "truefalse",
      "p": "Zero is neither positive nor negative.",
-     "a": "True",
+     "a": true,
      "why": "On a number line, zero sits between the negative numbers and the positive numbers. It belongs to neither side.",
      "outcome": 0
     },
@@ -1947,7 +1947,7 @@
     {
      "t": "truefalse",
      "p": "Ice at 0 degrees Celsius has no heat in it.",
-     "a": "False",
+     "a": false,
      "why": "Temperature measures the jiggling of atoms, and ice at 0 degrees Celsius still holds plenty of heat. Things can be much colder.",
      "outcome": 5
     },
@@ -2006,7 +2006,7 @@
     {
      "t": "truefalse",
      "p": "0 ÷ 6 = 0.",
-     "a": "True",
+     "a": true,
      "why": "Zero divided into 6 equal parts gives 0 in each. It is 6 ÷ 0 that has no answer.",
      "outcome": 2
     },
@@ -2077,7 +2077,7 @@
     {
      "t": "truefalse",
      "p": "If 6 ÷ 0 were a number n, then n × 0 would have to equal 6, which no number does.",
-     "a": "True",
+     "a": true,
      "why": "Any number multiplied by 0 gives 0. So no number can give 6 back, which is why division by zero is left undefined.",
      "outcome": 2
     },
@@ -2091,7 +2091,7 @@
     {
      "t": "truefalse",
      "p": "The best vacuum that people can make has no molecules left in it.",
-     "a": "False",
+     "a": false,
      "why": "Each pump stroke removes only a share of what is left, and the walls give off stray molecules. A real vacuum is never perfectly empty.",
      "outcome": 4
     },
@@ -2166,7 +2166,7 @@
     {
      "t": "truefalse",
      "p": "In physics, an 'observer' means a person's mind.",
-     "a": "False",
+     "a": false,
      "why": "An observer means any measuring device, such as a detector. Quantum physics does not prove any view about consciousness.",
      "outcome": 6
     },
@@ -2281,7 +2281,7 @@
     {
      "t": "truefalse",
      "p": "Scientists have watched particles pop in and out of empty space.",
-     "a": "False",
+     "a": false,
      "why": "Physicists call this a cartoon. What is measured are small effects of the vacuum's jitter on real things.",
      "outcome": 6
     },

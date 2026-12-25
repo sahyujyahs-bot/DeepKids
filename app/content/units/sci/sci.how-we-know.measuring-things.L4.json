@@ -2439,6 +2439,7 @@
    "id": "ws-core",
    "title": "Units, instruments and sensible sizes (core)",
    "tier": "core",
+   "mins": 25,
    "items": [
     {
      "t": "mcq",
@@ -2657,6 +2658,7 @@
    "id": "ws-stretch",
    "title": "Precision, instruments and odd readings (stretch)",
    "tier": "stretch",
+   "mins": 30,
    "items": [
     {
      "t": "mcq",
@@ -2873,6 +2875,7 @@
    "id": "ws-challenge",
    "title": "Faulty measuring and open questions (challenge)",
    "tier": "challenge",
+   "mins": 30,
    "items": [
     {
      "t": "mcq",

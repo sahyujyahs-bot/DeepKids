@@ -1440,7 +1440,7 @@
     {
      "t": "truefalse",
      "p": "Kalamkari painters make green by painting yellow over blue.",
-     "a": "True",
+     "a": true,
      "why": "True. Painters in Srikalahasti paint yellow over indigo blue, and the two colours together look green, as in Lakshmi's story."
     },
     {
@@ -1575,7 +1575,7 @@
     {
      "t": "fill",
      "p": "Ask a grown-up to help you write the missing word. Paint ___ some of the light that falls on it, and sends the rest back to our eyes.",
-     "a": "absorbs",
+     "a": ["absorbs"],
      "why": "To absorb is to soak up. The light that is not absorbed comes back to us, and that is the colour we see."
     },
     {

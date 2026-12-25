@@ -2445,7 +2445,7 @@
     {
      "t": "fill",
      "p": "Fill the gap: When a stretch gives a sharp pain, you ____.",
-     "a": "stop",
+     "a": ["stop"],
      "why": "A sharp pain is a message from the body. Ease off until it is only a gentle pull."
     },
     {
@@ -2550,7 +2550,7 @@
     {
      "t": "fill",
      "p": "A hiccup is when the ____ pulls down by itself.",
-     "a": "diaphragm",
+     "a": ["diaphragm"],
      "why": "The diaphragm is the flat muscle under the lungs. A hiccup is it pulling down suddenly, when you did not ask."
     },
     {

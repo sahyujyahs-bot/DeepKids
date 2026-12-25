@@ -455,7 +455,7 @@ async function runInvSort() {
   D_.busy = true;
   D_.err = "";
   render();
-  const prompt = `You help a parent in India who homeschools ${S.child || "their child"} (age ${S.age}). They told us what learning things they own${D_.files?.length ? ", and attached photos (a shelf, book covers, game boxes, toys or equipment). Read every title, author and brand you can see" : ""}.
+  const prompt = `You help a parent in India who homeschools their child (age ${S.age}). They told us what learning things they own${D_.files?.length ? ", and attached photos (a shelf, book covers, game boxes, toys or equipment). Read every title, author and brand you can see" : ""}.
 List each separate thing once. For each give: "name" (the real title or product name, as printed), "cat" (book|game|electronics|equipment|tool|other), "by" (author, publisher or maker if known, else ""), "kind" (e.g. picture book, chapter book, comic, board game, card game, puzzle, kit, instrument), "ages" (e.g. "6–9" if known, else ""), "note" (one short line on what it is or how it helps learning), "chapters" (0–4 keys from the list below that it genuinely helps with), "concepts" (0–3 ids from: ${Object.keys(RCON).join(", ")}).
 Only tag chapters and concepts that truly fit. Never invent a title you can't read; if unsure write what you see, e.g. "a blue science activity book".
 Chapters (key = label):
@@ -605,7 +605,7 @@ async function invReadBox(id, files) {
   if (!find()) return;
   (ui.readingBox = ui.readingBox || {})[id] = 1;
   render();
-  const prompt = `You help a parent in India who homeschools ${S.child || "their child"} (age ${S.age}). The photos show one thing they own, from different sides (a box, a book cover, a kit). Read everything printed on it.
+  const prompt = `You help a parent in India who homeschools their child (age ${S.age}). The photos show one thing they own, from different sides (a box, a book cover, a kit). Read everything printed on it.
 Give: "name" (the real title or product name, as printed), "by" (maker, publisher or author, else ""), "kind" (e.g. board game, science kit, picture book), "ages" (the age on the box, like "8+", else ""), "note" (one plain sentence: what it is, how many play, what a child learns from it), "chapters" (keys of up to 4 lessons it truly helps with, from the list) and "concepts" (up to 3 ideas, only if they truly fit).
 Never invent what you can't read; if unsure leave a field "".
 Chapters (key = label):

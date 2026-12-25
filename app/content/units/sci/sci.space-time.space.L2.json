@@ -1391,7 +1391,7 @@
     {
      "t": "fill",
      "p": "The fan is ________ your head. The mat is below your feet.",
-     "a": "above",
+     "a": ["above"],
      "why": "Above means higher than something. The fan hangs up at the ceiling, higher than your head. Below means lower, like the mat under your feet."
     },
     {
@@ -1533,7 +1533,7 @@
     {
      "t": "fill",
      "p": "In the bottle strip test, from twice as far away, the bottle looked about ________ as tall.",
-     "a": "half",
+     "a": ["half"],
      "why": "Twice the distance makes a thing look about half as tall. In the bottle strip test, the 1-step strip folded in half was about as long as the 2-step strip.",
      "context": "This question is about the bottle strip test. You measured how tall a bottle looked from 1, 2 and 4 steps away.",
      "how": "e1"
@@ -1741,7 +1741,7 @@
     {
      "t": "fill",
      "p": "If the Sun were moved twice as far away, it would look about ________ as wide as it does now.",
-     "a": "half",
+     "a": ["half"],
      "why": "Twice as far makes a thing look about half as big, as in the bottle strip test. The Sun itself would not change."
     }
    ]

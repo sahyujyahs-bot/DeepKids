@@ -1917,7 +1917,7 @@
     {
      "t": "fill",
      "p": "A channel or pipe that carries rainwater away from roads is called a ___.",
-     "a": "drain",
+     "a": ["drain"],
      "why": "Drains carry rainwater and used water away. When litter blocks a drain, the water stays on the road."
     },
     {

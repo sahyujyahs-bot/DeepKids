@@ -1417,13 +1417,13 @@
     {
      "t": "fill",
      "p": "A child gets features from both of their ______.",
-     "a": "parents",
+     "a": ["parents"],
      "why": "Half of a child's genes come from the mother and half from the father."
     },
     {
      "t": "fill",
      "p": "Gregor Mendel grew pea plants to find out how features are passed from parents to ______.",
-     "a": "children",
+     "a": ["children"],
      "why": "Mendel's pea plants showed that features are passed on from parents to their young."
     },
     {

@@ -1614,7 +1614,7 @@
     {
      "t": "fill",
      "p": "People who live together pass tiny living beings to each other. These tiny beings are called ______.",
-     "a": "microbes",
+     "a": ["microbes"],
      "why": "Microbes live on our skin, and pass between people who hug, hold hands and share a home."
     }
    ]

@@ -2163,7 +2163,7 @@
     {
      "t": "fill",
      "p": "Shanivar is the Indian name for Saturday. It is named after the planet ____.",
-     "a": "Saturn",
+     "a": ["Saturn"],
      "why": "Shani is the name of Saturn in Hindi, so Shanivar is Saturn's day. The planets give their names to the days of the week."
     },
     {

@@ -1501,7 +1501,7 @@
     {
      "t": "fill",
      "p": "Fill the gap: A scientist notices something, asks a ____, and tries things to find out.",
-     "a": "question",
+     "a": ["question"],
      "why": "A scientist starts with a question. Then she tries things to find the answer."
     },
     {
@@ -1595,7 +1595,7 @@
     {
      "t": "fill",
      "p": "Fill the gap: A guess becomes knowledge only after we ____ it.",
-     "a": "test",
+     "a": ["test"],
      "why": "A guess is an idea. A test shows whether the idea is right."
     },
     {

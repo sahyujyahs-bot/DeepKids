@@ -3,7 +3,11 @@
 
 **Summary.** Sit still with the fan off and you feel no air, so is there any air at all? In this lesson you will catch air in a bag, feel moving air on your skin, and blow paint around with a breath.
 
-**Intro.** *Hold your hand in front of your face and look between your fingers. Can you see anything there? Now wave your other hand fast near your cheek. What did you feel?* You saw nothing, but you felt something. That something is air. Air is all around us, but we cannot see it. In this lesson we catch air in a bag in every corner of the home. We find out when our skin can feel air, and when it cannot. And we watch what moving air can push.
+**Intro.** *Sit very still with the fan off. You feel nothing on your arms or your face. Now wave your hand fast near your cheek. You feel something on your cheek at once. What did you feel? Where was it when you were sitting still, and why could you not feel it then?* What you felt on your cheek is called air. In this lesson we catch air in a bag in every corner of the home. We find out when our skin can feel air, and when it cannot. And we watch what moving air can push.
+
+**The big question, asked again at the end.** You feel air on your cheek when you wave your hand, but not when you sit still. Where is the air when you sit still, and why can't you feel it then?
+
+**The idea a true answer holds (only IAm sees this).** Air is there all the time, in every part of the room, even in places that look empty. Waving does not make air. It moves the air that was already there. We feel air when it moves against our skin, or when we move through it. When the air is still, it still touches us, but we do not notice it.
 
 ## Learning outcomes
 0. By the end I can say that air is all around us, in every corner of our home, even where it looks empty.
@@ -185,7 +189,7 @@ Meenu lay down next to Appu under the fan. The cool air poured over them. "Ammam
 ## Games
 ### g1 · See It or Feel It? A sorting card game (12 min)
 - **rules:** Lay the three mats on the floor.; Mix the cards and put them face down.; Take turns. Pick up a card, and the grown-up reads it aloud.; Put the card on the mat you think is right, and say why.; Turn the card over to check. If you were right, keep the card. If you were wrong, put the card on the mat where it belongs, and nobody keeps it.; When all the cards are used, count your cards. The most cards wins. A tie is fine: you all win.
-- **Printable cards: 12 cards to cut out:** A stone (back: I can see it and feel it.); Water in a steel tumbler (back: I can see it and feel it.); My pillow (back: I can see it and feel it.); An idli (back: I can see it and feel it.); The air from a fan (back: I can feel it, but I can't see it.); A breeze on my face (back: I can feel it, but I can't see it.); My breath on my hand (back: I can feel it, but I can't see it.); The air coming out of a squeezed bag (back: I can feel it, but I can't see it.); A rainbow (back: I can see it, but I can't touch it.); My shadow (back: I can see it, but I can't touch it.); The Moon (back: I can see it, but I can't touch it. It is too far away.) [picture]; A star at night (back: I can see it, but I can't touch it. It is very, very far away.)
+- **Printable cards: 12 cards to cut out:** A stone (back: I can see it and feel it.) [picture]; Water in a steel tumbler (back: I can see it and feel it.) [picture]; My pillow (back: I can see it and feel it.) [picture]; An idli (back: I can see it and feel it.) [picture]; The air from a fan (back: I can feel it, but I can't see it.) [picture]; A breeze on my face (back: I can feel it, but I can't see it.) [picture]; My breath on my hand (back: I can feel it, but I can't see it.) [picture]; The air coming out of a squeezed bag (back: I can feel it, but I can't see it.) [picture]; A rainbow (back: I can see it, but I can't touch it.) [picture]; My shadow (back: I can see it, but I can't touch it.) [picture]; The Moon (back: I can see it, but I can't touch it. It is too far away.) [picture]; A star at night (back: I can see it, but I can't touch it. It is very, very far away.) [picture]
 - **Printable board: 3 sorting mats to draw or print:** I can see it and feel it (draw an eye and a hand); I can feel it, but I can't see it (draw a hand only); I can see it, but I can't touch it (draw an eye only)
 - **s1 (2 min)**  
   *Parent does:* Cut out the cards and draw the three mats. Read the mats aloud.  
@@ -424,7 +428,7 @@ Meenu lay down next to Appu under the fan. The cool air poured over them. "Ammam
 5. (write) Say it to a grown-up, who writes it down: a paper on the table stays still when the fan is off. When the fan is on, it flies off. Why?  
    **Answer:** The fan moves the air, and the moving air pushes the paper.. *Why:* A strong answer says it is moving air that pushes the paper. The air was there before, but it was still.
 6. (fill) Fill the gap: We cannot ____ air, but we can feel it when it moves.  
-   **Answer:** see. *Why:* Air is invisible, because light goes straight through it. We feel it when it moves against our skin.
+   **Answer:** ['see']. *Why:* Air is invisible, because light goes straight through it. We feel it when it moves against our skin.
 7. (label) Here is a child breathing. Draw an arrow for the air going in, and another arrow for the air coming out.  
    **Answer:** One arrow going into the nose, and one coming out of the nose or mouth.. *Why:* We breathe air in through the nose and mouth, into the chest, and then breathe it out again.
 8. (write) Say it to a grown-up, who writes it down: the air in your room looks clear, but the sky looks blue. The sky is made of air too. Why might it look blue?  

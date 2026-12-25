@@ -3,7 +3,11 @@
 
 **Summary.** Your two thumbprints grew from the same genes, so why are they different? In this lesson you will compare your two thumbprints, press unwashed hands on bread to see what they leave behind, check whether your skin flakes off with sticky tape, and learn who your trusted adults are.
 
-**Intro.** *Rub your thumb on the side of your nose, to pick up a little oil. Press it onto a clean glass or a steel tumbler. Now breathe on that spot. A swirly pattern appears. That is your thumbprint. Nobody has ever been found with the same one, not even an identical twin.* Your skin left that thumbprint on the glass without you trying. Sweat comes out of tiny holes along the ridges of your fingertips. Your fingers also pick up a little oil from your face and hair. So everything you touch keeps a faint copy of your ridges. Your thumbprint is one small sign that every outside part of your body is doing something. Each part has its own job. Some parts have guards that most people think are dirt. And every part needs its own kind of care.
+**Intro.** *Doctors tell us to scrub our hands with soap and to brush our teeth twice a day. But the same doctors tell us never to push anything into our ears to clean them, and never to dig in our noses. Why do some parts of the body need scrubbing, while other parts are best left alone?* Every outside part of your body is doing something, and each part has its own job. In this lesson you find out what each part does and how to look after it. You press unwashed hands on bread to see what they leave behind. You also take your own thumbprints, and compare your two thumbs.
+
+**The big question, asked again at the end.** Why do hands and teeth need scrubbing, while the inside of the ears and the nose is best left alone?
+
+**The idea a true answer holds (only IAm sees this).** Hands pick up germs from everything they touch, and the germs stick in the thin oil on the skin. Soap grabs that oil, and water carries it away. Germs in the mouth feed on sugar and make acid that eats into the teeth, so we brush. Earwax and nose mucus are guards, not dirt. Dust and germs stick to them, and the body moves them out, so we wipe the outside and never poke in.
 
 ## Learning outcomes
 0. I can name the external organs (skin, hair, nails, eyes, ears, nose, mouth and teeth, hands, feet and private parts) and say the job of each one.
@@ -691,7 +695,7 @@ Many years later, the government gave her uncle a reward and an honour for his w
 13. (label) Label the eye's guards on the picture: eyebrow, eyelashes, eyelid. Next to each, write one thing it keeps out of the eye.  
    **Answer:** Eyebrow above the eye: keeps sweat and rain out. Eyelashes on the edge of the lid: catch dust. Eyelid over the eye: shuts out dust and bright light, and spreads tears.. *Why:* Each guard has its own job. A strong answer puts each label in the right place and gives a real job for it.
 14. (fill) After a period, a used cloth should be washed with soap and dried fully in the ________.  
-   **Answer:** sun. *Why:* Sunlight helps dry the cloth completely. A damp cloth can give a rash or infection.
+   **Answer:** ['sun']. *Why:* Sunlight helps dry the cloth completely. A damp cloth can give a rash or infection.
 15. (truefalse) Your cousin has red, itchy eyes. A neighbour says, 'Put in these drops I have at home.' This is a good idea.  
    **Answer:** False. *Why:* False. Only a doctor can say which drops are safe. Meanwhile, wash the eyes with clean water and do not rub them.
 16. (draw) Draw your hand. Mark the places people most often forget when washing.  

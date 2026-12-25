@@ -1,9 +1,13 @@
 # Refraction: the rule of the bend, and how light gets trapped
 `sci.light.refraction.L4`
 
-**Summary.** A beam of light bends when it goes into water, and sometimes it cannot get out at all. Why? In this lesson you will measure the bend with a protractor, make a glowing water jet, build an eye that needs spectacles, and make a telescope from two lenses.
+**Summary.** How much does a beam of light bend when it goes into water, and what decides that? In this lesson you will measure the bend with a protractor and make a glowing water jet. You will also build an eye that needs spectacles, and make a telescope from two lenses.
 
-**Intro.** *A fish looks up at you from under the water. Above her, the whole sky, from one edge to the other, is squeezed into one round window. Outside that window, the underside of the water looks like a silver mirror. Why does the whole sky fit into a round window, and why is the rest silver?* You already know that light bends when it goes from air into water. Now we ask by how much, and what happens when you push the bend as far as it will go. You will measure the bend with a torch and a protractor. Then you will find out how the same rule makes a silver mirror under the water, a glowing stream of water, a sparkling diamond and the cables that carry phone calls under the sea.
+**Intro.** *A fish looks up from under the water of a pond. Straight above her, she sees the sky through the water. But when she looks off to the side, the top of the water shines like a silver mirror. In that mirror she sees the floor of the pond. It is the same water everywhere. Why is the top of the water a window when she looks straight up? And why is it a mirror when she looks to the side?* You already know that light bends when it goes from air into water. Now we ask by how much. You will measure the bend with a torch and a protractor. Then you will meet a glowing stream of water, a sparkling diamond and the cables that carry phone calls under the sea. You will find out what they share with the fish's mirror.
+
+**The big question, asked again at the end.** A fish sees the sky through the water straight above her, and a silver mirror off to the sides. Why is the top of the water a window in one place and a mirror in another?
+
+**The idea a true answer holds (only IAm sees this).** Light going from water out into air bends away from the normal, the line that stands straight up from the surface. The bigger the slant in the water, the bigger the bend. Beyond about 49 degrees from the normal, the light cannot get out at all. All of it bounces back down, so there the surface acts as a mirror. Light that meets the surface more steeply passes through, so there it is a window.
 
 ## Learning outcomes
 0. I can name the parts of a bend diagram: the surface, the normal line, the angle in and the angle out.

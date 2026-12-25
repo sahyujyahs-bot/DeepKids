@@ -2619,7 +2619,7 @@
     {
      "t": "fill",
      "p": "A band pulls a toy up two ramps. The band stretches ____ on the long ramp than on the short one.",
-     "a": "less",
+     "a": ["less"],
      "how": "e1",
      "why": "The long ramp is gentler, so the pull is smaller and the band stretches less."
     },
@@ -2821,7 +2821,7 @@
     {
      "t": "fill",
      "p": "A ramp made for wheelchairs also helps a parent with a ____.",
-     "a": "pram",
+     "a": ["pram"],
      "why": "A pram, a trolley and a suitcase on wheels all roll up the same ramp. A change for some people helps many."
     },
     {
@@ -3010,7 +3010,7 @@
     {
      "t": "fill",
      "p": "A ramp must rise no more than 1 centimetre for every ____ centimetres along.",
-     "a": "12",
+     "a": ["12"],
      "why": "India's building guidelines give 1 in 12 as the steepest slope for a wheelchair ramp."
     },
     {

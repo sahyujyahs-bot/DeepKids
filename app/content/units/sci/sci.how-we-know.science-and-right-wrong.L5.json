@@ -1831,7 +1831,7 @@
     {
      "t": "truefalse",
      "p": "A clone has the same genes as the being it was grown from.",
-     "a": "True",
+     "a": true,
      "why": "A clone grows from one cell of another individual, so the two carry the same genes. They can still differ because of their surroundings and what happens to them.",
      "outcome": 4
     },
@@ -1876,7 +1876,7 @@
     {
      "t": "truefalse",
      "p": "Moved 'problem' elephants often return, or carry the conflict somewhere else.",
-     "a": "True",
+     "a": true,
      "why": "Moving does not change why an elephant came. If crops or rations are still in reach, the trouble may return or appear in a new place.",
      "outcome": 5
     },
@@ -1940,7 +1940,7 @@
     {
      "t": "truefalse",
      "p": "Informed consent means a person agrees freely after being told truthfully what will be done and what the risks are.",
-     "a": "True",
+     "a": true,
      "why": "Both parts count. The person must be told the truth, and the person must be free to say no or to stop.",
      "outcome": 3
     },
@@ -2003,7 +2003,7 @@
     {
      "t": "truefalse",
      "p": "The birth of Dolly proved that cloning always works.",
-     "a": "False",
+     "a": false,
      "why": "Dolly was one lamb out of 277 tries. Most cloned embryos do not grow, and some clones are born ill.",
      "outcome": 4
     },
@@ -2060,7 +2060,7 @@
     {
      "t": "truefalse",
      "p": "Sam Harris argued that science can guide values. Many philosophers said he began with a value of his own.",
-     "a": "True",
+     "a": true,
      "why": "Harris said right and wrong are about the well-being of conscious creatures. Critics said 'well-being is what matters' is a value that no experiment proved.",
      "outcome": 1
     },
@@ -2104,7 +2104,7 @@
     {
      "t": "truefalse",
      "p": "A project can follow every written rule and still fail the people it was meant to help.",
-     "a": "True",
+     "a": true,
      "why": "In the vaccine project of 2009 and 2010, wardens signed consent forms in place of parents. Rules existed, yet the people they protect were not truly asked.",
      "outcome": 3
     },
@@ -2270,7 +2270,7 @@
     {
      "t": "truefalse",
      "p": "A survey of what people think is right shows what is right.",
-     "a": "False",
+     "a": false,
      "why": "A survey measures belief, which is a fact about people. It does not by itself show what is right, since people have been wrong together before.",
      "outcome": 1
     },

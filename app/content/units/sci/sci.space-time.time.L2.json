@@ -1824,7 +1824,7 @@
     {
      "t": "fill",
      "p": "The salt ran out at a ________ speed, so each spoonful took about the same time.",
-     "a": "steady",
+     "a": ["steady"],
      "why": "Steady means the same speed all the way through. That is what makes the salt cone a clock.",
      "how": "e1"
     },
@@ -1942,7 +1942,7 @@
     {
      "t": "fill",
      "p": "There are ____ days in a week, and ____ hours in a day.",
-     "a": "7, 24",
+     "a": ["7", "24"],
      "why": "A week is 7 days. A day, one spin of the Earth, is counted as 24 hours."
     },
     {

@@ -1500,7 +1500,7 @@
     {
      "t": "fill",
      "p": "When a cat's voice box buzzes very fast while she breathes in and out, the sound is called a ________.",
-     "a": "purr",
+     "a": ["purr"],
      "why": "A purr is made by the voice box, which shakes more than 20 times every second. It goes on while the cat breathes in and while she breathes out."
     },
     {
@@ -1662,7 +1662,7 @@
     {
      "t": "fill",
      "p": "A short sound that warns others that danger is near is called an ________ call.",
-     "a": "alarm",
+     "a": ["alarm"],
      "why": "An alarm call warns others of danger, like a crow's loud caws at a cat or a squirrel's fast 'chip-chip-chip'."
     }
    ]

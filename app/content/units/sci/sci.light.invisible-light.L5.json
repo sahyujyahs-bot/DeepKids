@@ -2123,7 +2123,7 @@
     {
      "t": "truefalse",
      "p": "The 21 centimetre signal of hydrogen can be seen by eye through a big enough telescope.",
-     "a": "False",
+     "a": false,
      "why": "False. It is a radio wave, and no eye can see it. A radio telescope turns it into a map.",
      "outcome": 1
     },

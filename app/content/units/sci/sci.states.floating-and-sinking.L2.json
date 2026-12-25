@@ -1851,7 +1851,7 @@
     {
      "t": "fill",
      "p": "The push of water upwards on anything put into it is called ________.",
-     "a": "upthrust",
+     "a": ["upthrust"],
      "why": "Upthrust is what you feel when you push a ball down into water. It is what holds floaters up.",
      "context": "This question is about pushing a ball down into a bucket of water and feeling the water push back.",
      "how": "a3"

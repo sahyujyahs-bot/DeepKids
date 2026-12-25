@@ -1432,7 +1432,7 @@
     {
      "t": "fill",
      "p": "Speed is how ___ something goes in a stretch of time.",
-     "a": "far",
+     "a": ["far"],
      "why": "Speed tells you how far a thing goes in a stretch of time."
     },
     {
@@ -1709,7 +1709,7 @@
     {
      "t": "truefalse",
      "p": "True or false: when you sit still on the floor, you are moving compared with the Sun.",
-     "a": "True",
+     "a": true,
      "why": "True. You are still compared with the room. But the Earth is carrying you round the Sun, very fast."
     },
     {
@@ -1733,7 +1733,7 @@
     {
      "t": "fill",
      "p": "A slow walker with a head start can win a ___ race, but usually loses a long one.",
-     "a": "short",
+     "a": ["short"],
      "why": "In a short race, the race ends before the faster walker catches up."
     }
    ]

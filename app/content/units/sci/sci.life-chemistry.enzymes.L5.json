@@ -2385,7 +2385,7 @@
     {
      "t": "fill",
      "p": "Clear egg white turns solid at about ____ degrees Celsius.",
-     "a": "60 || 62 || 65",
+     "a": ["60 || 62 || 65"],
      "why": "Egg white starts to set from about 60 degrees Celsius, as the proteins unfold and tangle.",
      "outcome": 3
     },

@@ -1,9 +1,13 @@
 # Invisible light: how telescopes see the sky our eyes cannot, from radio to gamma rays
 `sci.light.invisible-light.L5`
 
-**Summary.** The same patch of sky looks completely different through a radio dish, an infrared camera and an X-ray telescope. Why does each kind of light show something new, and why must a radio dish be so enormous? In this lesson you test how the width of an opening decides the finest detail you can see. Then you follow the whole family of light, from radio waves to gamma rays. On the way you meet the telescopes in India and in space that read each part of it.
+**Summary.** The same patch of sky looks completely different through a radio dish, an infrared camera and an X-ray telescope. Why does each kind of light show something new, and why must a radio dish be so enormous? In this lesson you test what decides the finest detail an eye or a telescope can see. Then you follow the whole family of light, from radio waves to gamma rays. On the way you meet the telescopes in India and in space that read each part of it.
 
-**Intro.** *At night, look at a car's headlamps far down a long road. At first they are one blur of light. As the car comes nearer, the blur splits into two lamps. The car did not change. So what did?* The lamps were always two. Your eye is a small opening, and a small opening can pick out only so much detail. Every telescope has the same limit, and today you will test it with a pin and a piece of card. You will also find out that the light you see is a thin slice of a much larger family. Most of what the sky sends us is light that no eye can see. Each kind needs its own telescope, and each shows what the others hide.
+**Intro.** *At night, look at a car's headlamps far down a long, straight road. At first you see one blur of light. As the car comes nearer, the blur splits into two lamps. The lamps were two all along. So why did your eye show them as one? And what would an eye, or a telescope, need in order to tell them apart from far away?* Every telescope meets the same puzzle, and today you will test it with a pin and a piece of card. You will also find out that the light you see is a thin slice of a much larger family. Most of what the sky sends us is light that no eye can see. Each kind needs its own telescope, and each shows what the others hide.
+
+**The big question, asked again at the end.** From far away, a car's two headlamps look like one blur. Why can your eye not tell them apart, and what would an eye or a telescope need in order to do it?
+
+**The idea a true answer holds (only IAm sees this).** Light is a wave, and a wave spreads out a little when it passes through an opening. This spreading is one reason light from each lamp lands in the eye as a small blurred spot. From far away the two lamps look close together, so their spots overlap and look like one. A wider opening spreads the light less, so it shows finer detail. Longer waves spread more, which is why a dish for radio waves must be enormous.
 
 ## Learning outcomes
 0. You will be able to explain what a wavelength is, and name the seven parts of the electromagnetic spectrum in order.

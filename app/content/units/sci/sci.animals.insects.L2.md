@@ -1,9 +1,13 @@
 # Insects and small creatures: counting legs, and how a tiny ant carries so much
 `sci.animals.insects.L2`
 
-**Summary.** An ant is tiny, so how big a crumb can it carry? In this lesson you will test which crumbs ants carry and count what is left, race to count whether small creatures have six legs, eight or none, and build an insect and a spider from dough.
+**Summary.** An ant is tiny, so how big a crumb can she carry? In this lesson you will test which crumbs ants carry and count what is left. You will race to count whether small creatures have six legs, eight or none. You will also build an insect and a spider from dough.
 
-**Intro.** *A crumb is moving across the kitchen floor by itself. Look closer. An ant is carrying the crumb. How can something so small carry so much?* Small creatures live all around us, even in a flat. Ants walk in lines in the kitchen. A spider waits in a corner of the bathroom. A butterfly visits the curry leaf plant on the balcony. Some of these small creatures are insects, and some are not. You can tell them apart by counting their legs. In this lesson you count legs on ants, spiders and butterflies. Then you test how big a crumb an ant can carry.
+**Intro.** *A crumb is moving across the kitchen floor by itself. Look closer. An ant is carrying the crumb, and the crumb is bigger than her head. How can someone so small carry so much? Now think of her grown as big as a dog. Could she still carry a load like that? Why do you think so?* Small creatures live all around us, even in a flat. Ants walk in lines in the kitchen. A spider waits in a corner of the bathroom. A butterfly visits the curry leaf plant on the balcony. Some of these small creatures are insects, and some are not. You can tell them apart by counting their legs. In this lesson you count legs on ants, spiders and butterflies. Then you test how big a crumb an ant can carry.
+
+**The big question, asked again at the end.** How can a tiny ant carry a crumb bigger than her head? And could she still do it if she were as big as a dog? Why?
+
+**The idea a true answer holds (only IAm sees this).** A muscle's strength comes from how thick the muscle is, but a body's weight comes from its whole size. If an ant were twice as long, wide and tall, her muscles would be about 4 times as strong. But her body would be about 8 times as heavy. So a small body is very light for the strength of its muscles, and that is why ants carry so much. An ant as big as a dog would be too heavy to carry such loads.
 
 ## Learning outcomes
 0. By the end I can say that an insect has six legs, three body parts and two feelers, and name some insects: ants, bees and butterflies.
@@ -446,7 +450,7 @@ Meenakshi looked at the biscuit tin. 'I don't know,' she said. 'But I can find o
 9. (perspective) A girl of 7 lives in Kochi. A thin-legged spider has made a web in the corner of her bathroom.  
    **Answer:** A strong answer picks one view and gives a reason. The mother is right that house spiders catch mosquitoes and flies. The girl is right that her feelings matter. The aunt finds a way that helps both the girl and the spider.. *Why:* Common house spiders are not dangerous and they catch insects. Moving a spider gently, or leaving her, both avoid harming her.
 10. (fill) Ants and honeybees live together in big families called ________.  
-   **Answer:** colonies. *Why:* A colony is a big family who live together and share the work. In an ant colony, nearly all the ants are sisters.
+   **Answer:** ['colonies']. *Why:* A colony is a big family who live together and share the work. In an ant colony, nearly all the ants are sisters.
 ### Looking Closer (stretch) (stretch, 11 questions)
 1. (odd) Three of these are insects. Which one is not?  
    Options: A mosquito / A cockroach / A spider / A ladybird beetle  
@@ -469,7 +473,7 @@ Meenakshi looked at the biscuit tin. 'I don't know,' she said. 'But I can find o
 9. (write) Someone says: 'Ants are the strongest animals in the world.' Is that right? Say what you think, and why. (Say it out loud, or a grown-up can write it for you.)  
    **Answer:** This is partly right. For their size, ants are very strong: they carry crumbs bigger than their heads. But an elephant can lift a much heavier log than any ant. The answer depends on whether you compare the load with the size of the animal.. *Why:* A strong answer says ants are strong for their size, but not the strongest in total, and explains the difference.
 10. (fill) The two feelers on an insect's head are called ________.  
-   **Answer:** antennae. *Why:* Antennae are the two feelers on an insect's head. Insects smell and touch with them.
+   **Answer:** ['antennae']. *Why:* Antennae are the two feelers on an insect's head. Insects smell and touch with them.
 11. (sort) Sort these creatures: do they spend most of their lives in the soil, or in the air and on plants?  
    **Answer:** termite → Mostly in the soil; earthworm → Mostly in the soil; butterfly → Mostly in the air or on plants; honeybee → Mostly in the air or on plants; grasshopper → Mostly in the air or on plants. *Why:* Termites and earthworms spend most of their lives in the soil. Butterflies, bees and grasshoppers live on plants and in the air, though a grasshopper lays its eggs in the soil.
 ### Small and Strong (challenge) (challenge, 10 questions)

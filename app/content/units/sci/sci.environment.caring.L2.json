@@ -1806,7 +1806,7 @@
     {
      "t": "fill",
      "p": "To keep birds safe, we ___ every loop open before it goes in the bin.",
-     "a": "snip",
+     "a": ["snip"],
      "why": "A snipped loop becomes a strip, which cannot close round a foot or a neck."
     },
     {

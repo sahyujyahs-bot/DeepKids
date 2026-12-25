@@ -2839,7 +2839,7 @@
     {
      "t": "fill",
      "p": "To make natural dye, you boil the plant parts in water, then ____ the liquid to remove the bits before you soak the cloth.",
-     "a": "strain",
+     "a": ["strain"],
      "why": "Straining pours the coloured water through a cloth or sieve, so only the liquid goes into the dye pot."
     },
     {

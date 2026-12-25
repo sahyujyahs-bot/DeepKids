@@ -3,7 +3,11 @@
 
 **Summary.** A river pebble is smooth and round, but a freshly broken stone has sharp corners. What made the pebble round? In this lesson you will shake chalk, salt and stone in a steel tiffin to see which lose their corners, test rocks with a fingernail, a coin and a key, and match rocks to jobs.
 
-**Intro.** *A broken stone has sharp corners. A river pebble is smooth and round. What made the pebble round?* Hold a pebble from a plant pot, if you have one. Run your finger over it. There are no sharp corners at all. Now look at a stone chip, or a broken piece of tile. Its edges are sharp. Both are rock. In this lesson you find out how a sharp rock can turn into a round pebble, and why some rocks wear away much faster than others. You also find out which rocks are in your home, and why people chose them.
+**Intro.** *A stone that has just broken off a hill has sharp corners. A pebble from a river is smooth and round all over. Nobody rubbed it smooth. How did the pebble get so round? And where did its sharp corners go?* Hold a pebble from a plant pot, if you have one. Run your finger over it. There are no sharp corners at all. Now look at a stone chip, or a broken piece of tile. Its edges are sharp. Both are rock. In this lesson you find out how a sharp rock can turn into a round pebble, and why some rocks wear away much faster than others. You also find out which rocks are in your home, and why people chose them.
+
+**The big question, asked again at the end.** A broken stone has sharp corners, and a river pebble is smooth and round. How did the pebble get so round, and where did its corners go?
+
+**The idea a true answer holds (only IAm sees this).** The pebble was once a sharp piece of rock. A river rolled it and knocked it against sand and other stones. Each knock took off a few tiny grains, and those grains are now sand in the river. Corners stick out, so they were knocked most and wore off first. Soft rock gets round fast, and hard rock takes a very long time.
 
 ## Learning outcomes
 0. By the end I can say what a rock is, and that most rocks are made of tiny grains called minerals.
@@ -199,8 +203,8 @@ Meenu held the pebble in one hand and the sharp chip in the other. They were the
   - Check: Why are temple steps made of granite and not chalk? → **Granite is hard, so feet do not wear it away fast**
 ### g2 · The Hill Meeting: should we dig this hill? (15 min)
 - **rules:** Each player takes a role card. With fewer than 5 players, share out all five role cards so that every role is spoken for.; Turn your role card over and read what you care about. A grown-up can read it to you.; Take turns. Say who you are and what you want for the hill, in one or two sentences.; Then lay out the three plan cards. Read the front of each one aloud, then turn it over to read what it would mean. Everyone talks about which plan is fairest.; Each player votes for one plan by putting a finger on it. Count the votes. If two plans tie, talk for one more minute and vote again.; Last, each player says one thing another player said that they agree with.
-- **Printable cards: 5 role cards to cut out:** The builder (back: You need granite to build 200 new flats and a school. Without stone, families have nowhere to live.); The woman who grazes goats on the hill (back: Your goats eat the grass on the hill every day. Where will they eat if the hill becomes a pit?); A peahen who nests on the hill (back: You lay your eggs in the bushes on the hill. The noise and the digging will scare you away.); A girl who goes to the village school (back: Your school is old and the roof leaks. A new school would need stone. But you love climbing the hill.); A scientist who studies the land (back: You know the rain soaks into the hill and fills the village wells. A deep pit could change where the water goes.)
-- **Printable cards: 3 plan cards to cut out:** Plan 1: Dig the whole hill. (back: This gives the most stone, the fastest. The hill is gone.); Plan 2: Do not dig at all. (back: The hill stays. The builder must bring stone from far away, which costs more.); Plan 3: Dig one side only, and plant trees there afterwards. (back: This gives some stone. Part of the hill stays. It takes longer.)
+- **Printable cards: 5 role cards to cut out:** The builder (back: You need granite to build 200 new flats and a school. Without stone, families have nowhere to live.) [picture]; The woman who grazes goats on the hill (back: Your goats eat the grass on the hill every day. Where will they eat if the hill becomes a pit?) [picture]; A peahen who nests on the hill (back: You lay your eggs in the bushes on the hill. The noise and the digging will scare you away.) [picture]; A girl who goes to the village school (back: Your school is old and the roof leaks. A new school would need stone. But you love climbing the hill.) [picture]; A scientist who studies the land (back: You know the rain soaks into the hill and fills the village wells. A deep pit could change where the water goes.) [picture]
+- **Printable cards: 3 plan cards to cut out:** Plan 1: Dig the whole hill. (back: This gives the most stone, the fastest. The hill is gone.) [picture]; Plan 2: Do not dig at all. (back: The hill stays. The builder must bring stone from far away, which costs more.) [picture]; Plan 3: Dig one side only, and plant trees there afterwards. (back: This gives some stone. Part of the hill stays. It takes longer.)
 - **s1 (3 min)**  
   *Parent does:* 1. Hand out the role cards. 2. Help each player read theirs.  
   *Parent says:* A company wants to dig this hill for stone. Each of you speaks for someone who cares about the hill.  
@@ -381,7 +385,7 @@ Meenu held the pebble in one hand and the sharp chip in the other. They were the
 7. (perspective) Two children are looking at a round pebble.  
    **Answer:** The second child is right for river pebbles. But the first child has a point: some shop pebbles are rounded in a machine drum by people.. *Why:* A strong answer uses knocking: soft chalk shaken in a tiffin goes round, so knocking in a river can make stone round. It also sees that people can do the same knocking in a machine.
 8. (fill) Most rocks are made of tiny grains called ________.  
-   **Answer:** minerals. *Why:* Rocks are made of grains of minerals packed together, like the specks in granite.
+   **Answer:** ['minerals']. *Why:* Rocks are made of grains of minerals packed together, like the specks in granite.
 9. (label) Here is a river from the hills to the sea, with three stones in it. Write 1 on the sharpest stone, 2 on the middle one and 3 on the roundest.  
    **Answer:** 1 on the stone high in the hills, 2 on the one in the middle, 3 on the one near the sea.. *Why:* The further a stone travels, the more it is knocked, so it gets rounder on the way down.
 10. (count) You shake chalk pieces in a tiffin. You count 20 shakes, then 20 more, then 20 more. How many shakes is that?  
@@ -402,7 +406,7 @@ Meenu held the pebble in one hand and the sharp chip in the other. They were the
 6. (truefalse) Sand on a river bank is mostly tiny bits of rock.  
    **Answer:** True. *Why:* True. Rock that is knocked and rubbed for a long time breaks into tiny grains. Most sand grains are bits of rock, often quartz.
 7. (fill) Pebbles and gravel for building are often dug out of river ________.  
-   **Answer:** beds. *Why:* The river bed is the ground under the water. Rivers leave stones there, so they can be dug out.
+   **Answer:** ['beds']. *Why:* The river bed is the ground under the water. Rivers leave stones there, so they can be dug out.
 8. (order) Put these rocks in order, from softest to hardest.  
    **Answer:** ['chalk', 'marble', 'quartz pebble']. *Why:* A fingernail scratches chalk, a coin scratches marble, and nothing at home scratches quartz.
 9. (write) Why is slate good for a roof?  

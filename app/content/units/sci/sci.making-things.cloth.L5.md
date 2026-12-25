@@ -3,7 +3,11 @@
 
 **Summary.** A T-shirt stretches when you pull it, but a handkerchief hardly moves, even if both are cotton. Why? In this lesson you will measure the stretch of woven and knitted cloth, sew stitches and test how small a stitch must be to hold mustard seeds, and sort cloth traditions from across India.
 
-**Intro.** *Take a cotton T-shirt and a cotton handkerchief. Pull each one sideways. The T-shirt stretches a lot, and the handkerchief hardly at all. Both are made of cotton thread. So why does only one of them stretch?* The answer is not in the cotton. It is in the path the thread takes. In the handkerchief, hundreds of threads cross each other, over and under. This is weaving. In the T-shirt, one long thread is pulled into row after row of loops. This is knitting. Humans are not the only animals who do this kind of work. A male baya weaver knots and weaves a hanging nest from strips of grass, using only his beak and feet. A tailorbird stitches a leaf into a cup with plant fibre. In this lesson you take cloth apart to see how it is made, and you make and test some yourself.
+**Intro.** *Take a cotton T-shirt and a cotton handkerchief. Pull each one sideways. The T-shirt stretches a lot, and the handkerchief hardly at all. Both are made of cotton thread. So why does only one of them stretch?* People make cloth from thread in more than one way. Humans are not the only animals who do this kind of work. A male baya weaver knots and weaves a hanging nest from strips of grass, using only his beak and feet. A tailorbird stitches a leaf into a cup with plant fibre. In this lesson you take cloth apart to see how it is made, and you make and test some yourself.
+
+**The big question, asked again at the end.** A cotton T-shirt stretches when you pull it, and a cotton handkerchief hardly moves. Both are cotton thread. Why does only one of them stretch?
+
+**The idea a true answer holds (only IAm sees this).** The two cloths are made of the same cotton, but the thread takes a different path in each. The handkerchief is woven: threads cross over and under each other and lie nearly straight, with no length to spare. The T-shirt is knitted from one long yarn pulled into rows of loops. When you pull it, the loops change shape and the cloth grows longer. When you let go, the loops spring back.
 
 ## Learning outcomes
 0. By the end I can explain weaving with the words warp and weft, and tell a woven cloth from a knitted one by looking and by pulling.
@@ -693,7 +697,7 @@ Paati knitted for nine evenings, and Thenmozhi knitted the plain rows when Paati
 15. (write) A sock has a ladder running down it. Explain how one broken loop caused it.  
    **Answer:** In knitted cloth each loop is held by the loop next to it in the column. When one loop breaks, the next loop has nothing to hold it and slips out, and then the one after that. The line of slipped loops is the ladder.. *Why:* A strong answer says that every loop depends on another loop, which is the cost of knitting with one thread.
 16. (fill) To make natural dye, you boil the plant parts in water, then ____ the liquid to remove the bits before you soak the cloth.  
-   **Answer:** strain. *Why:* Straining pours the coloured water through a cloth or sieve, so only the liquid goes into the dye pot.
+   **Answer:** ['strain']. *Why:* Straining pours the coloured water through a cloth or sieve, so only the liquid goes into the dye pot.
 17. (truefalse) In a running stitch, each stitch has its own separate thread, so one broken thread loses only one stitch.  
    **Answer:** False. *Why:* False. The same thread runs through every stitch of a running stitch, so a break can let the whole line come loose.
 ### Weavers, evidence and arguments (challenge) (challenge, 15 questions)

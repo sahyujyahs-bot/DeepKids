@@ -1594,7 +1594,7 @@
     {
      "t": "fill",
      "p": "The middle line where a shape folds into two matching halves is called the line of ___.",
-     "a": "symmetry",
+     "a": ["symmetry"],
      "why": "The line of symmetry cuts a shape into two halves that match."
     },
     {

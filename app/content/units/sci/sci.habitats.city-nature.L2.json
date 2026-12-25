@@ -1541,7 +1541,7 @@
     {
      "t": "fill",
      "p": "A place where birds or bats rest or sleep together is called a ______.",
-     "a": "roost",
+     "a": ["roost"],
      "why": "Mynas and parakeets roost in big trees in the evening. Fruit bats roost by hanging from big trees in the day."
     }
    ]

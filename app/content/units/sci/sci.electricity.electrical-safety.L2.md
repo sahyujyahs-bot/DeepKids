@@ -3,7 +3,11 @@
 
 **Summary.** A crow sits safely on a wire, yet children must never touch a socket. Why? In this lesson you will test how dry your hands really are after shaking, wiping and towelling, watch for birds on wires from a window, and play a snakes and ladders game about staying safe.
 
-**Intro.** *You can hold a torch cell in your hand and feel nothing. The wall socket also gives electricity. So why must you never touch it?* The electricity from a torch cell is weak. The electricity in the wall socket is very strong, strong enough to hurt or kill a person. It can travel through water, and through your body. In this lesson you test how much water stays on your hands after you wash them. You see how far a spill can run. And you learn the rules that keep you safe, and the reason for each one.
+**Intro.** *You can hold a torch cell in your hand and feel nothing. The wall socket gives electricity too. So why is the socket so dangerous to touch? And why is it even more dangerous when your hands are wet?*  In this lesson you test how much water stays on your hands after you wash them. You see how far a spill can run. And you learn the rules that keep you safe, and the reason for each one.
+
+**The big question, asked again at the end.** You can hold a torch cell safely. Why is a wall socket so dangerous to touch, and why even more with wet hands?
+
+**The idea a true answer holds (only IAm sees this).** A torch cell pushes electricity very gently, and the wall socket pushes about 150 times harder. That is strong enough to drive electricity through a person, because the body carries electricity. A shock can make muscles grip tight, burn the skin and stop the heart beating properly. Dry skin does not let electricity in easily, and wet skin lets it in much more easily. Tap water and sweat carry electricity because of the salts in them.
 
 ## Learning outcomes
 0. By the end I can say why the electricity in the wall is dangerous, and why a torch cell is safe to hold.
@@ -220,7 +224,7 @@ Amma and Ammamma looked at each other and smiled.
   - Check: Why is it dangerous to pull a friend away from a machine that is giving them a shock? → **The electricity can flow into you too**
 ### g2 · Live Wire Freeze: a moving game (10 min)
 - **rules:** The grown-up is the caller. Everyone else walks, hops or dances round the room.; The caller reads a card aloud.; If it is dangerous, everyone freezes and shouts the safe thing to do.; If it is safe, everyone keeps moving.; Anyone who freezes on a safe card, or keeps moving on a danger card, says why the card is safe or dangerous. Then they carry on.; When all 10 cards have been read, the game is over. Shuffle the cards and play again if you like.
-- **Printable cards: Caller cards to cut out:** Someone pokes a key into a socket. (back: Danger. Freeze and shout: Never poke anything into a socket.); Someone dries their hands on a towel, then switches on the light. (back: Safe. Keep moving.); A kite is stuck on a wire, and someone pulls the string. (back: Danger. Freeze and shout: Let go. Leave the kite.); Someone changes the cells in the TV remote. (back: Safe. Keep moving. Cells are weak and safe to hold.); Water is spilled next to the extension board. (back: Danger. Freeze and shout: Move away. Call a grown-up.); A grown-up holds the plug by its plastic body to unplug the mixer. (back: Safe. Keep moving.); Someone sees a wire with the copper showing. (back: Danger. Freeze and shout: Do not touch. Tell a grown-up.); Crows sit on the wire outside. (back: Safe for the crows. Keep moving. They touch only one wire.); A wire is lying in a puddle after the rain. (back: Danger. Freeze and shout: Stay far away.); Someone reads a book under a lamp, with their water bottle on the floor far away. (back: Safe. Keep moving.)
+- **Printable cards: Caller cards to cut out:** Someone pokes a key into a socket. (back: Danger. Freeze and shout: Never poke anything into a socket.) [picture]; Someone dries their hands on a towel, then switches on the light. (back: Safe. Keep moving.); A kite is stuck on a wire, and someone pulls the string. (back: Danger. Freeze and shout: Let go. Leave the kite.); Someone changes the cells in the TV remote. (back: Safe. Keep moving. Cells are weak and safe to hold.) [picture]; Water is spilled next to the extension board. (back: Danger. Freeze and shout: Move away. Call a grown-up.) [picture]; A grown-up holds the plug by its plastic body to unplug the mixer. (back: Safe. Keep moving.); Someone sees a wire with the copper showing. (back: Danger. Freeze and shout: Do not touch. Tell a grown-up.) [picture]; Crows sit on the wire outside. (back: Safe for the crows. Keep moving. They touch only one wire.) [picture]; A wire is lying in a puddle after the rain. (back: Danger. Freeze and shout: Stay far away.); Someone reads a book under a lamp, with their water bottle on the floor far away. (back: Safe. Keep moving.)
 - **s1 (2 min)**  
   *Parent does:* Cut out the cards and shuffle them. Clear a space on the floor.  
   *Parent says:* When I read a danger card, freeze like a statue and shout what to do. When it is safe, keep moving.  
@@ -439,7 +443,7 @@ Amma and Ammamma looked at each other and smiled.
    Options: No, chappals can be wet or thin, and the person could touch something else too / Yes, rubber always stops electricity / Yes, but only on Sundays  
    **Answer:** No, chappals can be wet or thin, and the person could touch something else too. *Why:* A dry, thick rubber sole helps, but chappals get wet and worn. Another part of the body could touch a wet wall or a steel tap. Nobody should touch a broken wire.
 7. (fill) Never touch a switch, a plug or a socket with ________ hands.  
-   **Answer:** wet. *Why:* Wet skin lets electricity into the body much more easily than dry skin.
+   **Answer:** ['wet']. *Why:* Wet skin lets electricity into the body much more easily than dry skin.
 8. (odd) Three of these carry electricity. Which one does not carry it easily?  
    Options: A copper wire / A steel spoon / Salty water / A plastic ruler  
    **Answer:** 3. *Why:* Copper and steel are metals, and metals are conductors. Salty water is a conductor too. Plastic is an insulator.
@@ -469,7 +473,7 @@ Amma and Ammamma looked at each other and smiled.
    Options: Drinks get warm near plugs / A spill can run into the board and carry electricity out to us / The board makes drinks taste bad  
    **Answer:** A spill can run into the board and carry electricity out to us. *Why:* In the Spill Test, half a tumbler of water ran a long way on a smooth floor. Water can carry electricity from a socket to anyone touching the puddle.
 10. (fill) Plastic and rubber are called ________, because electricity does not pass through them easily.  
-   **Answer:** insulators. *Why:* Insulators keep electricity where it belongs. That is why wires, plugs and switches have plastic on the outside.
+   **Answer:** ['insulators']. *Why:* Insulators keep electricity where it belongs. That is why wires, plugs and switches have plastic on the outside.
 ### Thinking like a safety engineer (challenge, 10 questions)
 1. (perspective) Kavya's family in Chennai has a new baby. Kavya's mother and her aunt disagree about the sockets in the flat.  
    **Answer:** A strong answer picks a side with a reason, such as 'covers are an extra wall in old sockets with no shutters', or 'shutters already do the job, and covers can go wrong'. Then it says something fair about the other side.. *Why:* This is a real disagreement among parents and safety experts. Covers may help in old sockets with no shutters. Some experts say they are not needed where sockets already have shutters.
@@ -491,7 +495,7 @@ Amma and Ammamma looked at each other and smiled.
    Options: Electricity can pass from one wire through the bird to the other wire, and hurt the bird / Nothing, because birds are always safe / The bird becomes a magnet  
    **Answer:** Electricity can pass from one wire through the bird to the other wire, and hurt the bird. *Why:* Now there is a path between two wires. A bird on one wire has no such path, so she is safe.
 10. (fill) The wall socket in India gives about 230 volts. A torch cell gives about ________ volts.  
-   **Answer:** 1.5. *Why:* A torch cell gives about 1.5 volts. 230 is about 150 times as much.
+   **Answer:** ['1.5']. *Why:* A torch cell gives about 1.5 volts. 230 is about 150 times as much.
 
 ## Videos
 - **Be Safe with Electricity** (WonderGrove Kids, 3 min) id `5Uufmn8ZpPg`: Shows in simple words why children do not touch sockets, plugs and wires, and why water and electricity must be kept apart. *Check:* Found by search: "Be Safe with Electricity [CC]" by WonderGrove Kids, 2 minutes 46 seconds. A parent may preview it.

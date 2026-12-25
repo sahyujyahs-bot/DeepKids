@@ -3,7 +3,11 @@
 
 **Summary.** Old school books say India's coast is 7,516 kilometres long. A newer count says 11,098 kilometres. The coast did not grow, so how can both be right? In this lesson you meet the units for length, mass, volume, time and temperature, and learn to choose and read the right instrument. You build a water clock from a bottle, test whether it keeps steady time, and ask what a measurement can tell us and what it cannot.
 
-**Intro.** *Measure the width of a table in hand spans. Now ask a grown-up to measure the same table in their hand spans. You get two different numbers for one table. Which number is the table's real width?* Neither number is wrong. Each of you compared the table with your own hand and counted. The table stayed the same, and the hands were different. This small puzzle is the reason people invented the metre, the kilogram and the second: units that are the same for everyone. Today you will learn how those units were chosen, how to use the instruments that carry them, and where measuring stops being simple.
+**Intro.** *Measure the width of a table in your hand spans. Then ask a grown-up to measure the same table in their hand spans. You get two numbers for one table. India's coast has two numbers too. Old school books say it is 7,516 kilometres long, and a newer count says 11,098 kilometres. Neither the table nor the coast changed. So how can careful measuring give two different numbers for one thing?* Keep your guess in mind. Today you will learn what measuring really is, how the metre, the kilogram and the second were chosen, how to use the instruments that carry them, and where measuring stops being simple.
+
+**The big question, asked again at the end.** Two hands give two numbers for one table, and India's coast has two lengths, 7,516 and 11,098 kilometres. How can careful measuring give two different numbers for one thing?
+
+**The idea a true answer holds (only IAm sees this).** Measuring is comparing a thing with a unit and counting how many fit. Two hands are two different units, so they give two numbers for one table. So people agreed on units that are the same for everyone, such as the metre. A coast is jagged at every size, so a smaller measuring step follows more bends and gives a longer answer. A measurement needs a number and a unit, and for a jagged thing like a coast, also how finely it was measured.
 
 ## Learning outcomes
 0. I can give everyday examples where measuring is needed, such as buying goods, cooking, giving medicine and telling the time.

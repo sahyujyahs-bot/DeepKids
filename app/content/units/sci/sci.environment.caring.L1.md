@@ -1,9 +1,13 @@
 # Caring for the place we share: litter, plants and small animals
 `sci.environment.caring.L1`
 
-**Summary.** A toffee wrapper dropped on the road does not stay where it falls. In this lesson you will pour a mug of water as pretend rain over litter in the bathroom to see where it goes, and make one corner of your home cleaner.
+**Summary.** In this lesson you will pour a mug of water over litter in the bathroom. The water is pretend rain, and you watch to see where it goes. You will also make one corner of your home cleaner.
 
-**Intro.** *Drop a scrap of paper in front of the fan. Where does the paper land?* The paper does not stay where you dropped it. The moving air carries it across the room. Rain does the same thing to litter outside. Litter is rubbish left where it does not belong. In this lesson we find out where litter goes, and who it meets on the way. Then we learn how to care for the plants and small animals who live near us.
+**Intro.** *Someone drops a toffee wrapper on the road and walks on. Nobody picks it up. A week later, the wrapper is not there any more. Where do you think the wrapper went, and how did it get there? Who could it hurt on the way?* Litter is rubbish left where it does not belong. In this lesson we find out where litter goes, and who it meets on the way. Then we learn how to care for the plants and small animals who live near us.
+
+**The big question, asked again at the end.** A toffee wrapper is dropped on the road, and a week later it is not there. Where did it go, and how did it get there? Who could it hurt on the way?
+
+**The idea a true answer holds (only IAm sees this).** Litter does not stay where it is dropped. A wrapper is light, so wind blows it along and rainwater carries it down the road. It can reach a drain, a river or the sea. On the way it can hurt living beings, because a cow or a bird may eat plastic or get stuck in it. Litter also piles up on drain grills, so rainwater cannot get away and the street floods.
 
 ## Learning outcomes
 0. By the end I can say what our environment is: everything around us, living and not living.
@@ -171,7 +175,7 @@ On the balcony, Ammamma's tulsi was drooping after the hot afternoon. Arun pushe
 ## Games
 ### g1 · Fly, Float or Stay: a movement game about litter (10 min)
 - **rules:** Clear a space on the floor to move in. Choose one wall to be the drain.; The grown-up mixes the cards, picks one and reads the front aloud.; Then the grown-up calls 'Wind!' or 'Rain!'.; If the thing would fly or tumble in the wind, run round the room on tiptoe with your arms out.; If the thing would float far on rain, sway and slide slowly to the drain wall. If it floats only a little way, slide a few steps and freeze.; If the thing would stay, freeze like a statue.; The grown-up reads the back of the card. Did you move the right way? Then pick the next card.; When all 10 cards have been used, the game is over. Everyone who moved the right way on most cards wins, so more than one player can win.
-- **Printable cards: 10 litter cards to cut out, with what wind and rain do on the back:** Toffee wrapper (back: Wind: flies far. Rain: floats away to the drain.); Thin plastic bag (back: Wind: flies and catches on trees. Rain: floats far.); Paper cup (back: Wind: tumbles along the ground. Rain: floats a little way, then goes soggy and stays.); Chips packet (back: Wind: flies far. Rain: floats away to the drain.); Dry leaf (back: Wind: flies. Rain: floats a little way.); Scrap of newspaper (back: Wind: flies. Rain: goes soggy and sticks down, so it stays.); Pebble (back: Wind: stays. Rain: stays.); Banana peel (back: Wind: stays. Rain: stays, or slides a tiny bit.); Steel spoon (back: Wind: stays. Rain: stays.); Coconut shell (back: Wind: stays. Rain: stays.)
+- **Printable cards: 10 litter cards to cut out, with what wind and rain do on the back:** Toffee wrapper (back: Wind: flies far. Rain: floats away to the drain.) [picture]; Thin plastic bag (back: Wind: flies and catches on trees. Rain: floats far.) [picture]; Paper cup (back: Wind: tumbles along the ground. Rain: floats a little way, then goes soggy and stays.) [picture]; Chips packet (back: Wind: flies far. Rain: floats away to the drain.) [picture]; Dry leaf (back: Wind: flies. Rain: floats a little way.) [picture]; Scrap of newspaper (back: Wind: flies. Rain: goes soggy and sticks down, so it stays.) [picture]; Pebble (back: Wind: stays. Rain: stays.) [picture]; Banana peel (back: Wind: stays. Rain: stays, or slides a tiny bit.) [picture]; Steel spoon (back: Wind: stays. Rain: stays.) [picture]; Coconut shell (back: Wind: stays. Rain: stays.) [picture]
 - **s1 (2 min)**  
   *Parent does:* 1. Cut out the 10 cards. 2. Read the front of each card aloud. 3. Clear a space and choose one wall to be the drain.  
   *Parent says:* Each card is a piece of litter. When I call 'Wind!' or 'Rain!', show me what that litter would do.  
@@ -447,7 +451,7 @@ On the balcony, Ammamma's tulsi was drooping after the hot afternoon. Arun pushe
 6. (write) Say it to a grown-up, who writes it down: name two things a tree gives us, and one way we can look after a sapling.  
    **Answer:** A tree gives shade and fresh air. We can look after a sapling by watering it when the soil is dry.. *Why:* A strong answer names two gifts, such as shade, fresh air, fruit or a home for birds. It also names one kind of care, such as water.
 7. (fill) A channel or pipe that carries rainwater away from roads is called a ___.  
-   **Answer:** drain. *Why:* Drains carry rainwater and used water away. When litter blocks a drain, the water stays on the road.
+   **Answer:** ['drain']. *Why:* Drains carry rainwater and used water away. When litter blocks a drain, the water stays on the road.
 8. (perspective) A cow is eating vegetable peels and a plastic bag outside a building in Pune.  
    **Answer:** A strong answer sees that the cow needs food and that plastic hurts her. It might say: keep bins closed, and give peels separately on a leaf, never in a plastic bag.. *Why:* Both care about the cow. The plastic is the problem, not the peels.
 9. (label) This is a potted plant. Write or say the names: leaf, stem, soil, roots, hole at the bottom.  

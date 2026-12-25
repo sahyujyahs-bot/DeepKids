@@ -1732,7 +1732,7 @@
     {
      "t": "fill",
      "p": "Choosing what to notice is called your ___.",
-     "a": "attention",
+     "a": ["attention"],
      "why": "Attention picks out a small part of everything your senses take in."
     },
     {
@@ -1985,7 +1985,7 @@
     {
      "t": "fill",
      "p": "When a sound goes on and on without changing, you get ___ to it and stop noticing it.",
-     "a": "used",
+     "a": ["used"],
      "why": "Getting used to something is called habituation."
     },
     {

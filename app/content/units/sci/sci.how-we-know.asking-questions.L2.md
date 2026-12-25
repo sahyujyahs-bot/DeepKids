@@ -1,9 +1,13 @@
 # Questions we can test: guess first, then try it
 `sci.how-we-know.asking-questions.L2`
 
-**Summary.** Can a pencil lift a bottle of rice? Thinking will not tell you, but a test will. In this lesson you will sort questions into ones you can test and ones you cannot, guess first and give a reason, then try the pencil and rice bottle and see if you were right.
+**Summary.** Can a pencil lift a bottle of rice? In this lesson you will sort questions into two kinds and try the pencil and rice bottle yourself. You will also find out whether blowing on a die brings more sixes.
 
-**Intro.** *Here is a bottle full of rice and one pencil. Push the pencil into the rice. Can you lift the whole bottle by the pencil? What do you think, and why?* You just made a prediction. A prediction is what you think will happen, and why, said before you try. Some questions can be answered by trying, like this one. Others cannot, like 'Is rice nicer than roti?' In this lesson you learn to tell the two kinds apart. You make predictions, test them, and count what happens. A wrong prediction is useful too: it shows you which idea to change.
+**Intro.** *Meena and her brother Arjun disagree about two things. First: if you push a pencil into a bottle full of rice, can you lift the whole bottle by the pencil? Second: is idli tastier than dosa? For one of these, they can find out who is right. Which one, and how should they do it? And why can they not find out for the other?* In this lesson you sort questions into two kinds. Then you try the pencil and the rice bottle yourself, shake a coin and roll a die, and count what happens.
+
+**The big question, asked again at the end.** Two children disagree: can a pencil lift a bottle of rice, and is idli tastier than dosa? For which one can they find out who is right, and how? Why not for the other?
+
+**The idea a true answer holds (only IAm sees this).** They can find out about the pencil, because they can try it and everyone watching sees the same thing. First each says what they think will happen and why, before the test. Then they try it and see whether the result matches. If it does not match, the reason shows which idea to change. 'Idli is the best food' is an opinion, which can be different for each person, so no test can answer it.
 
 ## Learning outcomes
 0. By the end I can tell which questions we can test by trying and which we cannot, and say why.
@@ -471,7 +475,7 @@ Kiran mama groaned, but he was smiling. 'Only if I get to predict first.'
    Options: We can never know anything about it / By bringing back a piece of a star / By looking at the colours in starlight  
    **Answer:** By looking at the colours in starlight. *Why:* Each material gives out its own pattern of colours. Matching the colours in starlight to these patterns shows that stars are mostly hydrogen and helium.
 5. (fill) Fill the gap: The grip between two things that touch is called ________.  
-   **Answer:** friction. *Why:* Friction held the pencil in the packed rice. It gets stronger when things press harder together.
+   **Answer:** ['friction']. *Why:* Friction held the pencil in the packed rice. It gets stronger when things press harder together.
 6. (draw) Draw the rice grains in loose rice and in packed rice, around a pencil. Show where the gaps are.  
    **Answer:** Loose rice drawn with spaces between grains. Packed rice drawn with grains touching each other and the pencil.. *Why:* A strong drawing shows that packed grains touch the pencil all round, so they grip it.
 7. (truefalse) Some questions that could not be tested long ago can be tested today.  

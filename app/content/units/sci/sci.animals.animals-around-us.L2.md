@@ -3,7 +3,11 @@
 
 **Summary.** How many legs does a body need to stand still? In this lesson you will count an ant's legs, make animals from dough with different numbers of legs to test how well they stand, and play a snap game sorting animals by what covers their bodies.
 
-**Intro.** *A crow on the window ledge has two legs. The cat downstairs has four. The ant on the kitchen floor has six. Why do animals come with so many different numbers of legs?* Animals around us look very different. A crow is covered in feathers, a cat in fur, a gecko in tiny scales and you in skin and hair. A fish swims with fins, a crow flies with wings, and a snake slides along with no legs at all. Scientists compare animals by looking at their bodies, part by part. In this lesson you count legs, compare coverings and test how many legs a body needs to stand without help.
+**Intro.** *A toy cow with four legs stands on the table by itself. A doll with two legs falls over as soon as you let go of her. You have only two legs, and so does the crow on the window ledge. So why don't you fall over when you stand still?* Animals around us look very different. A crow is covered in feathers, a cat in fur, a gecko in tiny scales and you in skin and hair. A fish swims with fins, a crow flies with wings, and a snake slides along with no legs at all. Scientists compare animals by looking at their bodies, part by part. In this lesson you count legs, compare coverings and test how many legs a body needs to stand without help.
+
+**The big question, asked again at the end.** A doll with two legs falls over when you let go. You have only two legs too. So why don't you fall over when you stand still?
+
+**The idea a true answer holds (only IAm sees this).** A body stands by itself when its weight is above the space between its feet. Three or more legs, spread out, make that space wide, but two legs give only a small place to stand. So humans and birds keep their balance by moving all the time. Your feet feel the floor, your ears feel a tilt and your eyes see you lean. Then your muscles tighten and loosen to catch you before you tip.
 
 ## Learning outcomes
 0. By the end I can sort animals by their body covering: hair or fur, feathers, scales, a shell, or bare skin.
@@ -215,7 +219,7 @@ That night the tube light went on, and the moths came, and so did Chikki.
 ## Games
 ### g1 · Covering Snap (15 min)
 - **rules:** Before you play, share out the cards between the players. Each card has a name, and most have a photo, so a child who cannot read yet can play from the photo.; Lay the five covering mats in a circle on the floor.; Mix the cards and put them face down in a pile.; One player turns over the top card and reads the name aloud.; Everyone races to put a hand on the right mat. A hand on a wrong mat means you sit out that card.; Turn the card over to check. The first hand on the right mat wins the card.; When the pile is finished, the player with the most cards wins. If two players have the same number, they both win.
-- **Printable cards: 24 animal cards to cut out, with the covering on the back:** Crow (back: Feathers) [picture]; Peacock (back: Feathers) [picture]; Penguin (back: Feathers. A bird that swims and does not fly.) [picture]; Hen (back: Feathers) [picture]; Dog (back: Hair or fur) [picture]; Cow (back: Hair or fur) [picture]; Bat (back: Hair or fur. A bat is a mammal with wings.) [picture]; You (back: Hair or fur. You have hair and skin.); Elephant (back: Hair or fur. Elephants have thin, bristly hairs.) [picture]; Squirrel (back: Hair or fur) [picture]; Fish (back: Scales) [picture]; Snake (back: Scales) [picture]; Gecko (back: Scales) [picture]; Indian pangolin (back: Scales. A pangolin is a mammal with scales!); Crocodile (back: Scales) [picture]; Snail (back: Shell or hard case) [picture]; Tortoise (back: Shell or hard case) [picture]; Crab (back: Shell or hard case) [picture]; Ant (back: Shell or hard case. An ant's outside is a hard case.) [picture]; Beetle (back: Shell or hard case) [picture]; Frog (back: Bare skin) [picture]; Earthworm (back: Bare skin) [picture]; Dolphin (back: Bare skin. A dolphin is a mammal with almost no hair.) [picture]; Butterfly (back: Scales. A butterfly's wings are covered in tiny scales!) [picture]
+- **Printable cards: 24 animal cards to cut out, with the covering on the back:** Crow (back: Feathers) [picture]; Peacock (back: Feathers) [picture]; Penguin (back: Feathers. A bird that swims and does not fly.) [picture]; Hen (back: Feathers) [picture]; Dog (back: Hair or fur) [picture]; Cow (back: Hair or fur) [picture]; Bat (back: Hair or fur. A bat is a mammal with wings.) [picture]; You (back: Hair or fur. You have hair and skin.) [picture]; Elephant (back: Hair or fur. Elephants have thin, bristly hairs.) [picture]; Squirrel (back: Hair or fur) [picture]; Fish (back: Scales) [picture]; Snake (back: Scales) [picture]; Gecko (back: Scales) [picture]; Indian pangolin (back: Scales. A pangolin is a mammal with scales!) [picture]; Crocodile (back: Scales) [picture]; Snail (back: Shell or hard case) [picture]; Tortoise (back: Shell or hard case) [picture]; Crab (back: Shell or hard case) [picture]; Ant (back: Shell or hard case. An ant's outside is a hard case.) [picture]; Beetle (back: Shell or hard case) [picture]; Frog (back: Bare skin) [picture]; Earthworm (back: Bare skin) [picture]; Dolphin (back: Bare skin. A dolphin is a mammal with almost no hair.) [picture]; Butterfly (back: Scales. A butterfly's wings are covered in tiny scales!) [picture]
 - **Printable board: 5 covering mats to lay on the floor:** Feathers; Hair or fur; Scales; Shell or hard case; Bare skin
 - **s1 (4 min)**  
   *Parent does:* 1. Share the 24 cards between you, with the animal names facing up. 2. Lay the five mats in a circle.  
@@ -234,9 +238,9 @@ That night the tube light went on, and the moths came, and so did Chikki.
   - Check: A pangolin is covered in scales, and the mother feeds her baby milk. What is a pangolin? → **A mammal**
 ### g2 · Build-a-Beast (15 min)
 - **rules:** Put the covering cards, leg cards and extra cards in three face-down piles.; On your turn, take one card from each pile. Put the cards back and mix the piles after each turn.; Everyone makes up a beast with that body in two minutes, and gives the beast a name. Draw it, or just describe it to the others.; Then everyone tries to name a real animal with that body. Each player who names a real animal earns one point.; If nobody can name one, talk about why. Is there really no animal like this? That earns everyone one point.; After three turns each, the player with the most points wins. If you are tied, you all win.
-- **Printable cards: 5 covering cards:** Feathers; Hair or fur; Scales; Shell; Bare skin
+- **Printable cards: 5 covering cards:** Feathers [picture]; Hair or fur; Scales; Shell [picture]; Bare skin
 - **Printable cards: 6 leg cards:** No legs; 2 legs; 4 legs; 6 legs; 8 legs; Many legs
-- **Printable cards: 4 extra cards:** Wings; Fins; A long tail; Nothing extra
+- **Printable cards: 4 extra cards:** Wings [picture]; Fins [picture]; A long tail; Nothing extra
 - **Printable score sheet: Beast sheet: a box to draw in, and a line for the real animal:** Covering:; Legs:; Extra:; My beast's name:; A real animal with this body:
 - **s1 (2 min)**  
   *Parent does:* Lay out the three piles. Give everyone a pencil and a beast sheet.  
@@ -521,13 +525,13 @@ That night the tube light went on, and the moths came, and so did Chikki.
 9. (label) Label the fish: tail fin, back fin, side fin, scales.  
    **Answer:** ['tail fin: at the back end', 'back fin: on top', 'side fin: just behind the head', 'scales: all over the body']. *Why:* The tail fin pushes the fish forward. The back fin keeps the fish upright. The side fins help the fish steer and stop. Scales cover the body.
 10. (fill) Animals with hair or fur, whose mothers feed them milk, are called ________.  
-   **Answer:** mammals. *Why:* Mammals have hair or fur, and mammal babies drink milk. Cows, dogs, bats and humans are mammals.
+   **Answer:** ['mammals']. *Why:* Mammals have hair or fur, and mammal babies drink milk. Cows, dogs, bats and humans are mammals.
 11. (sort) Sort these animals into pet, farm animal and wild animal.  
    **Answer:** a cat that sleeps at home and is fed every day → Pet; a buffalo kept for milk → Farm animal; a crow on the water tank → Wild animal; a hen kept for eggs → Farm animal; a gecko on the wall → Wild animal; a goldfish in a bowl at home → Pet. *Why:* Pets live with a family who look after them. Farm animals are kept for milk, eggs or work. Wild animals find their own food and home, even in a city.
 12. (sort) Sort these animals by where they mostly move: on land, in water or in the air.  
    **Answer:** a buffalo walking to the pond → On land; a rohu fish swimming → In water; a kite gliding high in the sky → In the air; a goat climbing a rock → On land; a crab in a stream → In water; a bee flying to a flower → In the air. *Why:* Land animals walk or climb, water animals swim, and flying animals use wings. Some animals, like a duck, use more than one place.
 13. (fill) A pet cannot find food at home. The family must give food and fresh ________ every day.  
-   **Answer:** water. *Why:* Every animal needs water. A pet depends on its family to give water, food and a clean place to sleep.
+   **Answer:** ['water']. *Why:* Every animal needs water. A pet depends on its family to give water, food and a clean place to sleep.
 14. (perspective) A brown street dog sleeps outside a building. Many people in the lane feed her. Two children disagree about her.  
    **Answer:** A strong answer picks one side and gives a reason, such as 'she is fed every day, like a pet' or 'no family owns her and she goes where she likes'. Then the child says what the other person has right.. *Why:* This is a real question with no single answer. Many people call such dogs community dogs: looked after by many people, but owned by no one family.
 15. (mcq) Which one is a mammal?  
@@ -566,7 +570,7 @@ That night the tube light went on, and the moths came, and so did Chikki.
    Options: The bottle rocks and stops / The bottle rolls more / The bottle sinks  
    **Answer:** The bottle rocks and stops. *Why:* The fin pushes against the water when the bottle starts to roll, so the bottle rocks and stops. A fish's back fin does the same job.
 13. (fill) A spider has eight legs, so a spider is not an ________.  
-   **Answer:** insect. *Why:* Every adult insect has six legs. Spiders have eight, so spiders are not insects.
+   **Answer:** ['insect']. *Why:* Every adult insect has six legs. Spiders have eight, so spiders are not insects.
 14. (truefalse) A whale has fins, but a whale breathes air, like you.  
    **Answer:** True. *Why:* True. Whales and dolphins breathe air through a blowhole on the top of the head. They are mammals.
 15. (write) Say one way a crow and you are the same, and one way you are different.  
@@ -601,7 +605,7 @@ That night the tube light went on, and the moths came, and so did Chikki.
 11. (label) Write the job of each fin: tail fin, back fin, side fins.  
    **Answer:** ['tail fin: pushes the fish forward', 'back fin: stops the fish rolling over', 'side fins: steer and stop']. *Why:* Each fin does a different job. The Roll Stopper test showed what a back or belly fin does.
 12. (fill) Your hair, your nails and a crow's feathers are all made of the same material, called ________.  
-   **Answer:** keratin. *Why:* Hair, nails, feathers, horns and the scales of snakes and lizards are all keratin, shaped in different ways.
+   **Answer:** ['keratin']. *Why:* Hair, nails, feathers, horns and the scales of snakes and lizards are all keratin, shaped in different ways.
 13. (sort) Sort these animals: insect, or not an insect?  
    **Answer:** an ant → Insect (6 legs); a spider → Not an insect; a butterfly → Insect (6 legs); a centipede → Not an insect; a mosquito → Insect (6 legs); an earthworm → Not an insect. *Why:* Ants, butterflies and mosquitoes have six legs. Spiders have eight, centipedes have many, and earthworms have none.
 14. (mcq) Someone says: 'All animals with wings are birds.' Which animal shows that this is wrong?  

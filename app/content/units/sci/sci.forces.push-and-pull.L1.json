@@ -1533,7 +1533,7 @@
     {
      "t": "truefalse",
      "p": "When you pull a drawer open, the drawer moves away from you.",
-     "a": "False",
+     "a": false,
      "why": "False. A pulled drawer slides out towards you. A pull moves a thing towards you."
     },
     {

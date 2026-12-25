@@ -1286,7 +1286,7 @@
     {
      "t": "fill",
      "p": "Something an animal can do from birth, without being taught, is called an ________.",
-     "a": "instinct",
+     "a": ["instinct"],
      "why": "An instinct is something an animal can do from birth, the first time, with no teaching."
     },
     {
@@ -1430,13 +1430,13 @@
     {
      "t": "fill",
      "p": "A very quick action the body does by itself, like a sneeze, is called a ________.",
-     "a": "reflex",
+     "a": ["reflex"],
      "why": "A reflex happens by itself, before you decide. Sneezing, blinking and the knee kick are reflexes."
     },
     {
      "t": "truefalse",
      "p": "A blink when something flies at your face happens before you decide to blink.",
-     "a": "True",
+     "a": true,
      "why": "True. A blink is a reflex. It happens by itself, before you decide."
     }
    ]

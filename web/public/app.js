@@ -6067,7 +6067,9 @@ function keyText(it) {
   return it.t === "mcq"
     ? it.opts[it.a]
     : it.t === "fill"
-      ? it.a.join(" / ")
+      ? fillBoxes(it)
+          .map((A) => A.join(" or "))
+          .join("; ")
       : it.t === "match"
         ? it.pairs.map((p) => p.join(" → ")).join("; ")
         : it.t === "forces"
@@ -7229,7 +7231,7 @@ function wsPackPage(w, u) {
         return p + `<ul>${it.opts.map((o) => `<li>○ ${esc(o)}</li>`).join("")}</ul>`;
       }
       if (it.t === "fill") {
-        key.push(`${n}. ${esc([].concat(it.a).join(" / "))}`);
+        key.push(`${n}. ${esc(fillBoxes(it).length > 1 ? fillShow(it) : [].concat(it.a).join(" / "))}`);
         return p;
       }
       if (it.t === "sort")
@@ -7391,7 +7393,7 @@ function ansHtml_(it, v, pad) {
     return `<p class="sm"><b>${[]
       .concat(v)
       .map((x) => esc(x || "—"))
-      .join(" · ")}</b> <span class="xs muted">Ours: ${esc(it.a.join(" · "))}</span></p>`;
+      .join(" · ")}</b> <span class="xs muted">Ours: ${esc(fillShow(it))}</span></p>`;
   if (it.t === "write") return `<p class="sm fans">${esc(v).replace(/\n/g, "<br>")}</p>`;
   if (it.t === "table")
     return `<table class="ftab"><tr>${it.cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr>${Array.from({ length: it.rows }, (_, r) => `<tr>${it.cols.map((_, ci) => `<td>${esc(v[r + "." + ci] ?? (ci === 0 && it.prefill ? it.prefill[r] || "" : ""))}</td>`).join("")}</tr>`).join("")}</table>`;
@@ -7417,7 +7419,14 @@ function wsQuestion(k, id, it, qn) {
   if (it.t === "mcq")
     b = `<div class="col" style="gap:8px">${it.opts.map((o, oi) => `<button class="opt ${v === undefined ? "" : oi === it.a ? "right" : oi === v ? "wrong" : ""}" data-act="mcq" data-k="${k}" data-id="${id}" data-o="${oi}" data-a="${it.a}" ${v !== undefined ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div>${v !== undefined ? `<div class="row sm"><span>${v === it.a ? "Right." : "The green one is our answer. Talk about why."}</span><button class="link sm" data-act="mcqreset" data-k="${k}" data-id="${id}">Try again</button></div>` : ""}`;
   else if (it.t === "fill")
-    b = `<div class="col" style="gap:8px">${it.a.map((_, bi) => `<input class="inp" id="f-${k}-${id}-${bi}" data-ans="${k}|${id}|${bi}" placeholder="Blank ${bi + 1}" value="${esc((v || [])[bi] || "")}">`).join("")}</div><div class="row"><button class="btn xs" data-act="checkfill" data-k="${k}" data-id="${id}" data-a="${esc(JSON.stringify(it.a))}">Check</button><button class="link sm" data-act="showfill" data-a="${esc(it.a.join(" · "))}">Show answers</button></div>`;
+    b = `<div class="col" style="gap:8px">${fillBoxes(it)
+      .map(
+        (_, bi, B) =>
+          `<input class="inp" id="f-${k}-${id}-${bi}" data-ans="${k}|${id}|${bi}" placeholder="${B.length > 1 ? `Gap ${bi + 1}` : "Your answer"}" value="${esc((v || [])[bi] || "")}">`,
+      )
+      .join(
+        "",
+      )}</div><div class="row"><button class="btn xs" data-act="checkfill" data-k="${k}" data-id="${id}" data-a="${esc(JSON.stringify(fillBoxes(it)))}">Check</button><button class="link sm" data-act="showfill" data-a="${esc(fillShow(it))}">Show answer</button></div>`;
   else if (it.t === "write")
     b = `<textarea class="inp" id="w-${k}-${id}" data-ans="${k}|${id}" rows="${it.lines || 3}" placeholder="Write here">${esc(v || "")}</textarea>`;
   else if (it.t === "table") {
@@ -7703,7 +7712,7 @@ Object.assign(ACT, {
   },
   checkfill(b, e, a, k) {
     const v = answerOf(k, b.dataset.id) || [],
-      good = JSON.parse(b.dataset.a).every((x, i) => fillOk(v[i], [x]));
+      good = JSON.parse(b.dataset.a).every((A, i) => fillOk(v[i], A));
     sfx(good ? "ok" : "no");
     toast(good ? "Looks right" : "Have another look");
   },
@@ -7831,7 +7840,13 @@ function qBank(u) {
           if (it.t === "mcq" && Array.isArray(it.opts) && Number.isInteger(it.a) && it.opts[it.a] != null)
             add({ q: it.p, opts: it.opts, ans: it.a, a: String(it.opts[it.a]), why: it.why, kind: "mcq" });
           else if (it.t === "fill" && it.a?.length)
-            add({ q: it.p, a: it.a.join(" / "), why: it.why, kind: "open", rote: true });
+            add({
+              q: it.p,
+              a: fillBoxes(it).length > 1 ? fillShow(it) : it.a.join(" / "),
+              why: it.why,
+              kind: "open",
+              rote: true,
+            });
           else if (it.t === "match" && it.pairs?.length)
             it.pairs
               .slice(0, 3)
@@ -7893,25 +7908,46 @@ function lastAnswers() {
   );
   return M;
 }
-// is a typed answer right? The answer must be there as whole words or a whole number: "4 legs" and "leaves" are right for
-// "4" and "leaf / leaves", but "14" is not right for "4"
+// The boxes of a fill-in question, each with the answers that are right in it: a box for each gap when every gap has its own
+// answer ("The lowest is ____, the highest is ____"); else one box, where any of the answers is right ("5", "five")
+function fillBoxes(it) {
+  const A = [].concat(it.a),
+    gaps = (it.p.match(/_{2,}/g) || []).length;
+  return A.length > 1 && gaps === A.length ? A.map((a) => [a]) : [A];
+}
+const fillShow = (it) =>
+  fillBoxes(it)
+    .map((A) => A[0])
+    .join(" · ");
+const COUNTING = "zero one two three four five six seven eight nine ten eleven twelve".split(" ");
+// is a typed answer right? The answer must be there as whole words or a whole number: "4 legs", "four" and "leaves" are right
+// for "4" and "leaf / leaves", but "14" is not right for "4", nor "1" for "1/2"
 function fillOk(typed, answers) {
   const n = (x) =>
       String(x ?? "")
         .toLowerCase()
-        .replace(/\([^)]*\)/g, " ")
+        .replace(/\([^)]*\p{L}[^)]*\)|[()]/gu, " ") // a remark in brackets goes; a point like (1, 3) keeps its numbers
+        .replace(/[½¼¾⅓⅔]/g, (c) => " " + { "½": "1/2", "¼": "1/4", "¾": "3/4", "⅓": "1/3", "⅔": "2/3" }[c])
+        .replace(/−/g, "-")
+        .replace(/(\d),(?=(?:\d\d,)*\d{3}(?!\d))/g, "$1") // 1,480 and 1,00,000
+        .replace(/(\d)\s*([,/])\s*(?=\d)/g, "$1$2")
+        .replace(new RegExp(`\\b(${COUNTING.join("|")})\\b`, "g"), (w) => COUNTING.indexOf(w))
         .replace(/\s+/g, " ")
         .trim(),
     v = n(typed);
   return (
     !!v &&
     answers
-      .flatMap((a) => String(a).split("/"))
+      .flatMap((a) => String(a).split(/\s\/\s|(?<!\d)\/|\/(?!\d)/))
       .map(n)
       .filter(Boolean)
       .some((a) => {
-        const at = a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-        return new RegExp(`(?<![\\p{L}\\p{N}]|\\d[.,]|-)${at}(?:e?s)?(?![\\p{L}\\p{N}]|[.,]\\d)`, "u").test(v);
+        const at = a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+          whole = /^\d+\/\d+$/.test(a) ? "|\\d " : ""; // "3 1/2" is not 1/2
+        return new RegExp(
+          `(?<![\\p{L}\\p{N}]|\\d[.,/]|-${whole})${at}(?:e?s)?(?![\\p{L}\\p{N}]|[.,/]\\d| \\d+/\\d)`,
+          "u",
+        ).test(v);
       })
   );
 }
@@ -9452,7 +9488,13 @@ function fxItem(u, key, it, i, n) {
   if (it.t === "fill")
     return (
       head +
-      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p>${it.bank ? `<p class="fxsm">Choose from: ${it.bank.map(esc).join(" · ")}</p>` : ""}<input class="fxin" placeholder="Type your answer"><button class="fxb" data-fx="fill" data-ans="${esc(JSON.stringify(it.a))}" data-why="${esc(it.why)}">Check</button><p class="fxwhy" hidden></p></div>`
+      `<div class="fxq" data-key="${esc(key)}">${fxLook(u, it)}${fxChart(it.chart)}<p class="fxqq">${esc(it.p)}</p>${it.bank ? `<p class="fxsm">Choose from: ${it.bank.map(esc).join(" · ")}</p>` : ""}${fillBoxes(
+        it,
+      )
+        .map((_, i, B) => `<input class="fxin" placeholder="${B.length > 1 ? `Gap ${i + 1}` : "Type your answer"}">`)
+        .join(
+          "",
+        )}<button class="fxb" data-fx="fill" data-ans="${esc(JSON.stringify(fillBoxes(it)))}" data-say="${esc(fillShow(it))}" data-why="${esc(it.why)}">Check</button><p class="fxwhy" hidden></p></div>`
     );
   const lines = (L, ordered) =>
       `<${ordered ? "ol" : "ul"} class="fxlist">${L.map((x) => `<li>${x}</li>`).join("")}</${ordered ? "ol" : "ul"}>`,
@@ -10669,6 +10711,7 @@ function fxCardText(sec) {
 function fxAnswerText(it) {
   const o = it.opts || it.options;
   if (it.t === "truefalse") return it.a ? "True" : "False";
+  if (it.t === "fill") return fillShow(it);
   return String(o && typeof it.a === "number" ? o[it.a] : Array.isArray(it.a) ? it.a[0] : it.a);
 }
 function fxRecordAnswer(u, key, ok, q) {
@@ -11104,12 +11147,11 @@ const FXACT = {
   },
   fill(b, { u }) {
     const q = b.closest(".fxq"),
-      v = q.querySelector("input").value,
-      A = JSON.parse(b.dataset.ans),
-      ok = fillOk(v, A);
+      typed = [...q.querySelectorAll("input")],
+      ok = JSON.parse(b.dataset.ans).every((A, i) => fillOk(typed[i].value, A));
     const w = q.querySelector(".fxwhy");
     w.hidden = false;
-    w.textContent = (ok ? "✅ Yes! " : `The answer: ${A[0]}. `) + b.dataset.why;
+    w.textContent = (ok ? "✅ Yes! " : `The answer: ${b.dataset.say}. `) + b.dataset.why;
     fxNote(q, fxMark(u, q.dataset.key, ok, q.querySelector(".fxqq").textContent), q.dataset.key);
   },
   done(b, { u, F, sec }) {
@@ -12906,7 +12948,7 @@ async function runInvSort() {
   D_.busy = true;
   D_.err = "";
   render();
-  const prompt = `You help a parent in India who homeschools ${S.child || "their child"} (age ${S.age}). They told us what learning things they own${D_.files?.length ? ", and attached photos (a shelf, book covers, game boxes, toys or equipment). Read every title, author and brand you can see" : ""}.
+  const prompt = `You help a parent in India who homeschools their child (age ${S.age}). They told us what learning things they own${D_.files?.length ? ", and attached photos (a shelf, book covers, game boxes, toys or equipment). Read every title, author and brand you can see" : ""}.
 List each separate thing once. For each give: "name" (the real title or product name, as printed), "cat" (book|game|electronics|equipment|tool|other), "by" (author, publisher or maker if known, else ""), "kind" (e.g. picture book, chapter book, comic, board game, card game, puzzle, kit, instrument), "ages" (e.g. "6–9" if known, else ""), "note" (one short line on what it is or how it helps learning), "chapters" (0–4 keys from the list below that it genuinely helps with), "concepts" (0–3 ids from: ${Object.keys(RCON).join(", ")}).
 Only tag chapters and concepts that truly fit. Never invent a title you can't read; if unsure write what you see, e.g. "a blue science activity book".
 Chapters (key = label):
@@ -13056,7 +13098,7 @@ async function invReadBox(id, files) {
   if (!find()) return;
   (ui.readingBox = ui.readingBox || {})[id] = 1;
   render();
-  const prompt = `You help a parent in India who homeschools ${S.child || "their child"} (age ${S.age}). The photos show one thing they own, from different sides (a box, a book cover, a kit). Read everything printed on it.
+  const prompt = `You help a parent in India who homeschools their child (age ${S.age}). The photos show one thing they own, from different sides (a box, a book cover, a kit). Read everything printed on it.
 Give: "name" (the real title or product name, as printed), "by" (maker, publisher or author, else ""), "kind" (e.g. board game, science kit, picture book), "ages" (the age on the box, like "8+", else ""), "note" (one plain sentence: what it is, how many play, what a child learns from it), "chapters" (keys of up to 4 lessons it truly helps with, from the list) and "concepts" (up to 3 ideas, only if they truly fit).
 Never invent what you can't read; if unsure leave a field "".
 Chapters (key = label):
@@ -28914,7 +28956,7 @@ const keepInMind = () =>
   (S.notes || []).length
     ? `\nThe family asked us to keep in mind:\n${S.notes
         .slice(-20)
-        .map((n) => "- " + (S.child ? n.text.replaceAll(S.child, "the child") : n.text).slice(0, 300))
+        .map((n) => "- " + nameOut(n.text).slice(0, 300))
         .join("\n")}\n`
     : "";
 // said where a parent agrees to AI, only when there is something to send. Only IAm is given what DeepKids knows of the child
@@ -29625,7 +29667,7 @@ async function runDump() {
   D_.busy = true;
   D_.err = "";
   render();
-  const prompt = `You are the planning helper inside DeepKids, a homeschool planner used by a parent in India. Today is ${new Date().toLocaleDateString("en-IN", { weekday: "long" })} ${today}. The child is ${S.child || "the child"}, age ${S.age}. The day's lessons start at ${dayDefaults().start}; lunch is at ${dayDefaults().lunch}.
+  const prompt = `You are the planning helper inside DeepKids, a homeschool planner used by a parent in India. Today is ${new Date().toLocaleDateString("en-IN", { weekday: "long" })} ${today}. The child is ${S.age} years old. The day's lessons start at ${dayDefaults().start}; lunch is at ${dayDefaults().lunch}.
 Routines and classes already in the plan:
 ${routinesText()}${keepInMind()}
 The parent wrote the message below${D_.files?.length ? " and attached photos (they may be WhatsApp screenshots, notes, timetables or receipts)" : ""}${D_.chat?.length ? ". It ends with their answers to your earlier questions" : ""}.
@@ -32809,10 +32851,11 @@ function chScore(u) {
             }
           });
         else if (it.t === "fill")
-          [].concat(v).forEach((x, bi) => {
+          fillBoxes(it).forEach((A, bi) => {
+            const x = [].concat(v)[bi];
             if (!x) return;
             n++;
-            if (fillOk(x, [].concat(it.a[bi] ?? ""))) r++;
+            if (fillOk(x, A)) r++;
           });
       }),
     ),
@@ -34895,6 +34938,23 @@ const lifeName = () =>
     .trim()
     .split(/\s+/)[0]
     .replace(/[^A-Za-z]/g, "");
+// Text without the child's name, for the AI: every question to it passes through here on its way out (callAI in
+// web/src/platform.js), so what a family types loses the name too. A short name, or one that is also a word of the lessons
+// ("Sky"), goes only when written with its capital letter
+function nameOut(text) {
+  const full = (S.child || "").trim(),
+    first = full.split(/\s+/)[0];
+  if (first.length < 2) return text;
+  const word = Object.values(DATA.units || {}).some((u) =>
+      u.title.toLowerCase().split(/\W+/).includes(first.toLowerCase()),
+    ),
+    names = [...new Set([full, first])].map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+")),
+    any = first.length > 3 && !word;
+  return String(text).replace(
+    new RegExp(`(?<![\\p{L}\\p{N}])(?:${names.join("|")})(?![\\p{L}\\p{N}])`, any ? "giu" : "gu"),
+    "the child",
+  );
+}
 // "She is interested in…", "loves…", "is into…": interests, kept per child, never on the calendar
 const INTEREST =
   /\b(?:interested in|loves?|likes?|enjoys?|is into|really into|fascinated by|obsessed with|curious about|crazy about|mad about)\s+(.+)/i;
