@@ -65,15 +65,18 @@ SIMS["moon-phases"] = {
     }
     scene.add(sunBall, earth, moon, ring);
     S.orbit.target.set(-2.2, 0, 0);
-    camera.position.set(-2.2, 15, 6.5);
+    camera.position.set(-2.2, 13.7, 5.9);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 24;
-    S.label("Sun", [-8.5, 1.4, 0]);
-    S.label("Earth", [0, 1.5, -0.2]);
-    const moonName = S.label("Moon", [0, 0.9, 0], 0.9);
+    life4Name(S, "Sun", [-8.5, 1.4, 0], 0.7);
+    life4Name(S, "Earth", [0, 1.5, -0.2], 0.7);
+    life4Name(S, "Sunlight", [-5.3, 0.3, 1.6], 0.5);
+    life4Name(S, "Moon's path", [2.9, 0, 3.6], 0.5);
+    life4Name(S, "Not to scale (tilt too big)", [-4, 0, -4.1], 0.45);
+    const moonName = life4Name(S, "Moon", [0, 0.9, 0], 0.6);
     // the sky as seen from Earth: a camera on the Earth's surface looking at the Moon, in a small box in the corner
     const sky = new T.PerspectiveCamera(20, 1, 0.1, 100);
-    S.inset(sky, "From Earth", [0.66, 0.03, 0.31]);
+    S.inset(sky, "From Earth", [0.76, 0.62, 0.22]);
     let day = 0,
       tilt = TILT,
       node = 90,
@@ -103,7 +106,7 @@ SIMS["moon-phases"] = {
                         ? "Last Quarter (half lit)"
                         : "a thin crescent, shrinking";
       S.say(
-        `Day ${d} of the Moon's month: ${name}. Half the Moon is always lit by the Sun. What changes is how much of the lit half faces Earth. (Sizes and distances are not to scale, and the tilt is drawn about four times too big.)`,
+        `Day ${d} of the Moon's month: ${name}. Half the Moon is always lit by the Sun; what changes is how much of the lit half faces Earth.`,
       );
     };
     const slider = S.slider("Day of the Moon's month", [0, MOON_MONTH, 0, 0.1], "", (v) => {
@@ -142,5 +145,6 @@ SIMS["moon-phases"] = {
       earth.rotation.y += dt * 0.2;
       if (play && !S.calm) slider.set((day + dt * 2) % MOON_MONTH);
     });
+    life4Lift(S);
   },
 };

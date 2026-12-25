@@ -10,12 +10,12 @@ function lifeButtons(S, list) {
   return [...S.gl.domElement.closest(".fxsim").querySelector(".simctl").lastElementChild.children];
 }
 
-function labelledViewer(S, parts, idle) {
+function labelledViewer(S, parts, idle, size = 0.45) {
   const { T } = S,
     ray = new T.Raycaster(),
     ndc = new T.Vector2(),
     el = S.gl.domElement,
-    tags = new Map(parts.map((p) => [p.id, S.label(p.tag || p.name, p.at, 0.45)])),
+    tags = new Map(parts.map((p) => [p.id, S.label(p.tag || p.name, p.at, size)])),
     look = new Map(),
     meshesOf = (p) => {
       const l = [];
@@ -112,6 +112,16 @@ function labelledViewer(S, parts, idle) {
   };
 }
 
+// moves the view so that what the scene shows sits in the top two thirds of the picture, clear of the text panel (names
+// are sized once, by life4Lift); for a scene that puts the camera back when the child changes the view
+const lifeLift = (S) => {
+  const { camera, orbit, T } = S,
+    d = camera.position.distanceTo(orbit.target);
+  camera.lookAt(orbit.target);
+  const up = new T.Vector3(0, 1, 0).applyQuaternion(camera.quaternion).multiplyScalar(-0.145 * d);
+  camera.position.add(up);
+  orbit.target.add(up);
+};
 const lifeMat = (T, color, opacity = 1, extra = {}) =>
   new T.MeshStandardMaterial({ color, roughness: 0.65, transparent: opacity < 1, opacity, ...extra });
 const lifeMesh = (T, geo, mat, [x, y, z], [sx, sy, sz] = [1, 1, 1]) => {
@@ -410,9 +420,9 @@ SIMS["cell-viewer"] = {
           at: [2.8, 2.2, 0.3],
         },
       ];
-    let kind = "animal";
-    const note =
-        " The parts are drawn far bigger, fewer and tidier than in a real cell, which is crowded and always moving.",
+    let kind = "animal",
+      ready = false;
+    const note = " Parts are drawn bigger, fewer and tidier than real.",
       views = {
         animal: { cam: [5.2, 3.4, 6.4], ids: aSet },
         plant: { cam: [6.2, 3.8, 7.8], ids: pSet },
@@ -426,6 +436,7 @@ SIMS["cell-viewer"] = {
       plant.visible = k === "plant";
       camera.position.set(...views[k].cam);
       S.orbit.target.set(0, 0, 0);
+      if (ready) lifeLift(S);
       viewer?.only(views[k].ids);
     };
     S.orbit.minDistance = 4;
@@ -439,9 +450,10 @@ SIMS["cell-viewer"] = {
       parts,
       () =>
         (kind === "animal"
-          ? "An animal cell, like the ones in you, cut open. Tap a part or pick one below."
-          : "A plant cell, like the ones in a mango tree, cut open. It has a wall, chloroplasts and a big vacuole that an animal cell lacks. Tap a part or pick one below.") +
+          ? "An animal cell, like those in you, cut open. Tap a part or pick one below."
+          : "A plant cell, like those in a mango tree, cut open: it has a wall, chloroplasts and a big vacuole. Tap a part below.") +
         note,
+      0.7,
     );
     S.slider("Skin and wall: see-through to solid", [0, 100, 40, 5], "%", (v) => {
       viewer?.solid(skinMat, 0.04 + v * 0.006);
@@ -455,6 +467,8 @@ SIMS["cell-viewer"] = {
         o.position.set(home.x + Math.sin(t * 0.7 + i) * 0.05, home.y + Math.cos(t * 0.6 + i * 2) * 0.05, home.z),
       );
     });
+    life4Lift(S);
+    ready = true;
   },
 };
 
@@ -585,14 +599,15 @@ SIMS["leaf-kitchen"] = {
       barFill = new T.Mesh(new T.BoxGeometry(0.46, 4, 0.22), lifeMat(T, 0xffd23d, 1, { emissive: 0x6b5200 }));
     sun.position.set(-4, 4.4, 1.6);
     scene.add(sun, barFrame, barFill);
-    const sunName = S.label("Sunlight", [-4, 3.5, 1.6], 0.45);
-    S.label("Sugar made", [-4.7, -3.0, 1.5], 0.45);
-    S.label("Water in", [2.4, -2.4, Z], 0.45);
-    S.label("Sugar out", [4.9, -2.0, Z], 0.45);
-    const dayIn = S.label("CO₂ in", [-1.5, -3.7, Z], 0.45),
-      dayOut = S.label("Oxygen out", [1.5, -3.7, Z], 0.45),
-      nightIn = S.label("Oxygen in", [-1.5, -3.7, Z], 0.45),
-      nightOut = S.label("CO₂ out", [1.5, -3.7, Z], 0.45);
+    const sunName = life4Name(S, "Sunlight", [-4, 3.5, 1.6], 0.5);
+    life4Name(S, "Sugar made", [-4.7, -3.0, 1.5], 0.5);
+    life4Name(S, "Water in", [2.4, -2.4, Z], 0.5);
+    life4Name(S, "Sugar out", [4.9, -2.0, Z], 0.5);
+    life4Name(S, "Leaf, cut open", [0.4, 2.6, Z], 0.5);
+    const dayIn = life4Name(S, "CO₂ in", [-1.5, -3.7, Z], 0.5),
+      dayOut = life4Name(S, "Oxygen out", [1.5, -3.7, Z], 0.5),
+      nightIn = life4Name(S, "Oxygen in", [-1.5, -3.7, Z], 0.5),
+      nightOut = life4Name(S, "CO₂ out", [1.5, -3.7, Z], 0.5);
 
     // the dots: light comes down onto the leaf; carbon dioxide goes in and oxygen out by the little doors; water comes up
     // from the roots; sugar goes down to the rest of the plant. Oxygen in and carbon dioxide out is the leaf's own breathing.
@@ -648,10 +663,10 @@ SIMS["leaf-kitchen"] = {
           ],
         }),
       };
-    camera.position.set(0.5, 3.4, 12);
-    S.orbit.target.set(0.3, -0.3, 1.2);
+    camera.position.set(0.5, 4.2, 14.2);
+    S.orbit.target.set(0.3, 0.2, 1.2);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 20;
+    S.orbit.maxDistance = 24;
 
     let light = 80,
       wet = 80,
@@ -679,7 +694,7 @@ SIMS["leaf-kitchen"] = {
     };
     const idle = () => {
       if (night)
-        return "Night. With no light, no sugar is made. The leaf still uses a little oxygen and gives out carbon dioxide, day and night. Plants breathe too. The dots are drawn far bigger than real gas and water.";
+        return "Night: no light, so no sugar. The leaf still breathes, day and night: a little oxygen in, carbon dioxide out. Dots are drawn far too big.";
       const pct = Math.round(Math.min(light, wet)),
         why =
           light === wet
@@ -687,7 +702,7 @@ SIMS["leaf-kitchen"] = {
             : light < wet
               ? "Light is holding it back: more light, more sugar."
               : "Water is holding it back: more water, more sugar.";
-      return `Sugar being made: ${pct}% of the most this leaf could do (CO₂ is carbon dioxide). ${why} The oxygen comes from the water, and the carbon in the sugar comes from the carbon dioxide. This is a simple picture: real leaves also need warmth and carbon dioxide. In the day the leaf makes more oxygen than it uses, so oxygen goes out.`;
+      return `Sugar being made: ${pct}% of this leaf's most. ${why} The oxygen comes from the water, the sugar's carbon from carbon dioxide (CO₂).`;
     };
     S.slider("Sunlight", [0, 100, 80, 5], "%", (v) => {
       light = v;
@@ -751,11 +766,13 @@ SIMS["leaf-kitchen"] = {
         },
       ],
       idle,
+      0.55,
     );
     look();
     S.frame((dt, t) => {
       for (const f of Object.values(flows)) f.place(t);
       sun.scale.setScalar(1 + (S.calm ? 0 : 0.04 * Math.sin(t * 2)));
     });
+    life4Lift(S);
   },
 };

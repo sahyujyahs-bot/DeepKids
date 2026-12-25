@@ -225,9 +225,15 @@ SIMS["bounce-the-beam"] = {
       arcs2 = [rayBeam(S, 0x7be0ff, { width: 0.04 }), rayBeam(S, 0xff9ec8, { width: 0.04 })],
       tags = rayTags(S),
       eye = new T.Group();
-    rayBench(S, [0, 0.7], 11.5);
+    rayBench(S, [0, 1.3], 13.6);
     rayMirror(S, mirrorA.a, mirrorA.b);
-    const second = rayMirror(S, mirrorB.a, mirrorB.b, true);
+    const second = rayMirror(S, mirrorB.a, mirrorB.b, true),
+      torchName = life4Name(S, "Torch", [0, 0, 0.3], 0.5),
+      beamName = life4Name(S, "Light beam", [0, 0, 0.3], 0.5),
+      ghostName = life4Name(S, "Picture of torch", [0, 0, 0.3], 0.5),
+      secondName = life4Name(S, "Second mirror", [4.2, 2.2, 0.3], 0.5);
+    life4Name(S, "Mirror", [1.7, -0.6, 0.3], 0.5);
+    life4Name(S, "Dark bench", [5.2, -1.9, 0.3], 0.45);
     // an eye: a white ball with a dark middle that looks back along the beam
     const pupil = new T.Mesh(new T.SphereGeometry(0.14, 12, 10), new T.MeshBasicMaterial({ color: 0x202838 }));
     pupil.position.set(0, 0, 0.26);
@@ -258,12 +264,14 @@ SIMS["bounce-the-beam"] = {
           tr = rayTrace(src, d, withSecond ? [mirrorA, mirrorB] : [mirrorA], 4),
           first = tr.hits[0],
           two = tr.hits[1];
-        second.visible = withSecond;
+        second.visible = secondName.visible = withSecond;
         beam.set(tr.pts);
+        torchName.position.set(src[0] - 0.9, src[1] + 0.55, 0.3);
+        beamName.position.set((src[0] + first.at[0]) / 2 - 1.5, (src[1] + first.at[1]) / 2 + 0.5, 0.3);
         if (torch) scene.remove(torch);
         torch = rayTorch(S, src, d, false);
         normals.segs([...norm(first, 2.8), ...(two ? norm(two, 2.4) : [])], 0.9);
-        tags.put("normal", "normal", [0, 3.35]);
+        tags.put("normal", "normal", [1.1, 2.9]);
         angles(first, 0, arcs, "a");
         if (two) angles(two, 1, arcs2, "b");
         else {
@@ -277,6 +285,8 @@ SIMS["bounce-the-beam"] = {
         if (ghostTorch) scene.remove(ghostTorch);
         ghostTorch = ghost ? rayTorch(S, [src[0], -src[1]], [-d[0], -d[1]], true) : null;
         ghostLine.segs(ghost ? rayDash(first.at, [src[0], -src[1]], 0.16, 0.14) : null, 0.7);
+        ghostName.visible = ghost;
+        ghostName.position.set(src[0] - 1, -src[1] - 0.6, 0.3);
         eye.visible = ghost;
         if (!ghost) tags.put("eye");
         if (ghost) {
@@ -286,16 +296,16 @@ SIMS["bounce-the-beam"] = {
           eye.quaternion.setFromUnitVectors(new T.Vector3(0, 0, 1), new T.Vector3(-first.dout[0], -first.dout[1], 0));
         }
         const o = rayDegrees(first.n, first.dout);
-        let t = `The torch beam bounces off the mirror. The dotted line standing straight up from the mirror is the normal. Angle in ${o}°, angle out ${o}°: always the same, both counted from the normal, not from the mirror.`;
+        let t = `The beam bounces off the mirror. Angle in ${o}°, angle out ${o}°: always equal, counted from the normal (dotted line), not from the mirror.`;
         if (angle === 0)
-          t =
-            "The beam comes straight down the normal, so it goes straight back up the normal. Angle in 0°, angle out 0°.";
+          t = "The beam comes straight down the normal, so it goes straight back up. Angle in 0°, angle out 0°.";
         if (withSecond)
           t = two
-            ? `The beam bounces twice. The two mirrors meet at a right angle, so it comes back along a line parallel to the way it went in. Road and bicycle reflectors use this. Each bounce: angle in equals angle out (${o}° here).`
+            ? "The beam bounces twice. The mirrors meet at a right angle, so it comes back parallel to the way it went in. Road and bicycle reflectors do this."
             : "This beam misses the second mirror. Make the torch angle bigger and it will hit, bounce again and come back.";
         else if (ghost)
-          t = `The eye gets light that bounced off the mirror, but it seems to come straight from behind the mirror. The ghost torch is as far behind as the real one is in front. Nothing is really there. A mirror swaps front and back, not left and right.`;
+          t =
+            "The eye gets light that bounced off the mirror, but it seems to come from behind it. Nothing is really there: the picture torch is as far behind as the real one is in front.";
         S.say(t);
       };
     S.slider("Turn the torch", [0, 80, angle, 1], "°", (v) => {
@@ -310,6 +320,7 @@ SIMS["bounce-the-beam"] = {
       withSecond = on;
       update();
     });
+    life4Lift(S);
   },
 };
 
@@ -338,7 +349,12 @@ SIMS["rule-of-the-bend"] = {
         new T.MeshStandardMaterial({ transparent: true, depthWrite: false, roughness: 0.2 }),
       ),
       buttons = [];
-    rayBench(S, [0, 0.3], 12.2);
+    rayBench(S, [0, 1.1], 13.8);
+    const torchName = life4Name(S, "Torch", [0, 0, 0.3], 0.5),
+      inName = life4Name(S, "Light in", [0, 0, 0.3], 0.5),
+      outName = life4Name(S, "Light out", [0, 0, 0.3], 0.5),
+      backName = life4Name(S, "Bounced back", [0, 0, 0.3], 0.5);
+    life4Name(S, "Surface", [5.3, -0.5, 0.3], 0.5);
     block.position.set(0, -1.8, 0);
     block.renderOrder = -1;
     scene.add(block);
@@ -364,12 +380,17 @@ SIMS["rule-of-the-bend"] = {
       if (torch) scene.remove(torch);
       torch = rayTorch(S, src, d, false);
       incoming.set([src, [0, 0]]);
+      torchName.position.set(src[0] - 0.9, src[1] + side * 0.55, 0.3);
+      inName.position.set(src[0] / 2 - 0.9, src[1] / 2 + side * 0.3, 0.3);
+      backName.position.set(back[0] * L * 0.7 + 1, back[1] * L * 0.7, 0.3);
+      outName.visible = !!t;
+      if (t) outName.position.set(t[0] * L * 0.7 + 1.1, t[1] * L * 0.7, 0.3);
       normal.segs(rayDash([0, -3.4], [0, 3.6]), 0.9);
       arcs[0].set(into.pts);
       tags.put("in", `in ${Math.round(angle)}°`, into.name);
       tags.put("normal", "normal", [0.1, 4.0]);
-      tags.put("top", "Air", [-4.7, 3.2]);
-      tags.put("bottom", mat.name, [-4.7, -3]);
+      tags.put("top", "Air", [-5.2, 1]);
+      tags.put("bottom", mat.name, [-5.2, -1.2]);
       // a little light always bounces back too: faint, except when it is all the light there is
       bounced.set(
         [
@@ -398,16 +419,16 @@ SIMS["rule-of-the-bend"] = {
         say =
           angle === 0
             ? "The beam comes straight down the normal, so it goes straight on and does not bend."
-            : `Light going from ${inside ? mat.name.toLowerCase() : "air"} into ${inside ? "air" : mat.name.toLowerCase()} ${toward}. Angle in ${Math.round(angle)}°, angle out ${out}°. Both are counted from the normal, not from the surface. The faint line is the little light that always bounces back.`;
+            : `Light going from ${inside ? mat.name.toLowerCase() : "air"} into ${inside ? "air" : mat.name.toLowerCase()} ${toward}. Angle in ${Math.round(angle)}°, out ${out}°, counted from the normal. The faint line is the little light that bounces back.`;
       } else {
         const outArc = rayArc([0, 0], [0, side], back, 1.3, 1);
         through.set(null);
         arcs[1].set(outArc.pts);
         tags.put("out", `back ${Math.round(angle)}°`, outArc.name);
-        say = `Total internal reflection! Past ${rayCritical(n1, n2).toFixed(1)}° the light cannot get out of ${mat.name.toLowerCase()} into air, so all of it bounces back inside. A fish looking up sees the sky only through a round window; beyond it, the water's top looks like a silver mirror.`;
+        say = `Total internal reflection! Past ${rayCritical(n1, n2).toFixed(1)}° the light cannot get out of ${mat.name.toLowerCase()} into air, so all of it bounces back. A fish sees the sky only through a round window.`;
       }
       if (numbers && angle > 0 && t)
-        say += ` The rule: ${n1.toFixed(2)} × sin ${Math.round(angle)}° = ${n2.toFixed(2)} × sin ${out}° (${(n1 * Math.sin(a)).toFixed(2)} and ${(n2 * Math.sin((out * Math.PI) / 180)).toFixed(2)}, the same up to rounding). It matches what we measure; the light does not choose a path.`;
+        say += ` Rule: ${n1.toFixed(2)} × sin ${Math.round(angle)}° = ${n2.toFixed(2)} × sin ${out}° (${(n1 * Math.sin(a)).toFixed(2)} and ${(n2 * Math.sin((out * Math.PI) / 180)).toFixed(2)}).`;
       if (numbers && !t)
         say += ` ${n1.toFixed(2)} × sin ${Math.round(angle)}° is bigger than 1, which no angle out can give.`;
       S.say(say);
@@ -436,5 +457,6 @@ SIMS["rule-of-the-bend"] = {
       numbers = on;
       update();
     });
+    life4Lift(S);
   },
 };

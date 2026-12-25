@@ -885,7 +885,8 @@ SIMS["drop-race"] = {
           [ta, tb] = fl.map((f) => f.land);
         let words;
         if (!air) words = `No air: ${a} and ${b} land together, whatever they weigh or look like.`;
-        else if (Math.abs(ta - tb) < 0.06) words = `${a} and ${b} land together, even if one is much heavier. Try the vacuum!`;
+        else if (Math.abs(ta - tb) < 0.06)
+          words = `${a} and ${b} land together, even if one is much heavier. Try the vacuum!`;
         else
           words = `${ta < tb ? a : b} lands first: the air pushes up on the other more, so it speeds up less. Try the vacuum!`;
         const say = words;

@@ -18,13 +18,15 @@ SIMS["germ-doubling"] = {
         d.visible = false;
         return d;
       }),
-      count = S.label("1 germ", [0, 1.2, 3.4], 0.7);
-    S.label("An example: real germs differ", [0, 0.6, 4.2], 0.4);
+      count = life4Name(S, "4,096 germs", [0, 0.3, -3.7], 0.8);
+    life4Name(S, "An example: real germs differ", [0, 0.3, -4.7], 0.5);
+    life4Name(S, "Plate", [-3.9, 0, 0.6], 0.6);
+    life4Name(S, "Green: germs", [4.1, 0.3, 0.6], 0.5);
     scene.add(plate, ...dots);
-    camera.position.set(0, 7.5, 7.5);
-    orbit.target.set(0, 0, 0);
+    camera.position.set(0, 8.2, 8.2);
+    orbit.target.set(0, 0, -0.6);
     orbit.minDistance = 6;
-    orbit.maxDistance = 14;
+    orbit.maxDistance = 16;
     let hours = 0,
       place = "warm";
     const draw = () => {
@@ -38,8 +40,8 @@ SIMS["germ-doubling"] = {
       S.say(
         `After ${hours} hour${hours === 1 ? "" : "s"} ${place === "warm" ? "in a warm kitchen" : place === "cool" ? "in a cool room" : "in a fridge"}: ${Math.floor(n).toLocaleString("en-IN")} germ${n >= 2 ? "s" : ""}. ` +
           (big
-            ? `The plate shows only ${MAXDOTS} dots, but there are many more. Each germ splits into two, then each of those splits again.`
-            : "Each germ splits into two, and then each of those splits into two again."),
+            ? `Only ${MAXDOTS} dots are drawn; there are many more. Each germ splits in two, again and again.`
+            : "Each germ splits in two, and each of those splits in two again."),
       );
     };
     S.slider("Hours", [0, 12, 0, 1], " h", (v) => ((hours = v), draw()));
@@ -48,5 +50,6 @@ SIMS["germ-doubling"] = {
       ["Cool", () => ((place = "cool"), draw())],
       ["Fridge", () => ((place = "fridge"), draw())],
     ]);
+    life4Lift(S);
   },
 };

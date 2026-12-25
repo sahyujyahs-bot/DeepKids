@@ -217,6 +217,8 @@ SIMS["magnet-field"] = {
     camera.position.set(0, 11.5, 8.2);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 26;
+    // names that ride on the magnet or the compass cannot be sized by life4Lift, so they are made the right size now
+    const near = camera.position.distanceTo(S.orbit.target) / 10.5;
 
     // the magnet: north half red, south half blue, and the letters N and S ride on it
     const bar = new T.Group(),
@@ -230,7 +232,12 @@ SIMS["magnet-field"] = {
       };
     half(HALF / 2, 0xd8413a);
     half(-HALF / 2, 0x2f6fd0);
-    bar.add(S.label("N", [HALF / 2, 1, 0], 1.3), S.label("S", [-HALF / 2, 1, 0], 1.3));
+    bar.add(
+      S.label("N", [HALF / 2, 0.7, 0], 0.9 * near),
+      S.label("S", [-HALF / 2, 0.7, 0], 0.9 * near),
+      S.label("Bar magnet", [0, 0.2, -1.5], 0.55 * near),
+      S.label("N = north, S = south", [0, 0.2, -2.2], 0.5 * near * 1.6),
+    );
     scene.add(bar);
 
     // field lines on the table. They are traced once and fixed to the magnet, because the field turns with it.
@@ -266,11 +273,13 @@ SIMS["magnet-field"] = {
         new T.CylinderGeometry(0.72, 0.72, 0.05, 40),
         new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.18 }),
       ),
-      dragMe = S.label("Drag me", [0, 1.1, 0], 0.8);
+      dragMe = S.label("Drag your compass", [0, 1.1, 0], 0.5 * near * 1.4);
     rim.rotation.x = Math.PI / 2;
     glass.position.y = -0.14;
     box.add(rim, glass, dragMe);
     scene.add(small.group, big.group, box);
+    life4Name(S, "Small compass", [4.9, 0.2, -3], 0.5);
+    life4Name(S, "Field line", [0, 0.2, 3.9], 0.5);
 
     const tell = () => {
       const c = Math.cos(turn),
@@ -281,12 +290,12 @@ SIMS["magnet-field"] = {
         toS = Math.hypot(lx + HALF, lz),
         where =
           Math.abs(toN - toS) < 1.2
-            ? "Beside the middle of the magnet, your compass needle lies along the magnet, pointing from N towards S."
+            ? "Beside the middle, your compass lies along the magnet, pointing from N towards S."
             : toN < toS
-              ? "Your compass is nearer the N pole: its pointed red end is pushed away from N."
-              : "Your compass is nearer the S pole: its pointed red end is pulled towards S.";
+              ? "Near the N pole, the red tip of your compass is pushed away from N."
+              : "Near the S pole, the red tip of your compass is pulled towards S.";
       S.say(
-        `${flips ? "You turned the magnet round, and every needle swung round with it. " : ""}${where} Each line shows the way a compass needle points: out of the N (north) pole, round, and into the S (south) pole. Lines never cross, and they crowd together near the poles, where the field is strong. The lines are only a way of drawing. The field fills all the space round the magnet, with no gaps. (The Earth's own weak field is left out here.)`,
+        `${flips ? "You flipped the magnet: every needle swung round. " : ""}${where} Lines (only a drawing) leave N and enter S, crowding near the poles; the field fills all the space.`,
       );
     };
     const aim = () => {
@@ -309,7 +318,7 @@ SIMS["magnet-field"] = {
       where: () => [spot[0], spot[2]],
       reach: 1.1,
       move(x, z) {
-        dragMe.visible = false;
+        dragMe.userData.set("Your compass");
         place(x, z);
       },
     });
@@ -344,6 +353,7 @@ SIMS["magnet-field"] = {
       aim();
       if (turn === goal) tell();
     });
+    life4Lift(S);
   },
 };
 
@@ -372,8 +382,8 @@ SIMS["coil-magnet"] = {
       lines = null,
       drawn = "",
       slide = 0;
-    S.orbit.target.set(0, 0, 0.9);
-    camera.position.set(0, 13.5, 11);
+    S.orbit.target.set(0, 0, 1);
+    camera.position.set(0, 14.5, 11.5);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 40;
     const field = (x, y, z) => {
@@ -391,17 +401,23 @@ SIMS["coil-magnet"] = {
         new T.CylinderGeometry(0.17, 0.17, 0.25, 16),
         new T.MeshStandardMaterial({ color: 0xd9dde6, roughness: 0.4 }),
       ),
-      plus = S.label("+", [0, 0, 0], 1.2),
-      minus = S.label("−", [0, 0, 0], 1.2),
-      north = S.label("N", [0, 0, 0], 1.5),
-      south = S.label("S", [0, 0, 0], 1.5);
+      plus = life4Name(S, "+ end", [0, 0, 0], 0.6),
+      minus = life4Name(S, "− end", [0, 0, 0], 0.6),
+      north = life4Name(S, "North pole", [0, 0, 0], 0.6),
+      south = life4Name(S, "South pole", [0, 0, 0], 0.6);
     body.rotation.z = bump.rotation.z = Math.PI / 2;
     cell.position.z = FRONT;
     cell.add(body, bump);
     scene.add(cell);
     // which way is north on the table
     scene.add(new T.ArrowHelper(new T.Vector3(0, 0, -1), new T.Vector3(4.6, 0, 6.9), 1.7, 0xffffff, 0.6, 0.4));
-    S.label("North", [6.3, 0, 6.1], 0.85);
+    life4Name(S, "North", [6.3, 0, 6.1], 0.55);
+    life4Name(S, "Coil of wire", [0, 0.4, -2.1], 0.55);
+    life4Name(S, "Cell", [0, 1.6, FRONT], 0.55);
+    life4Name(S, "Copper wire", [-5, 0.2, 4.7], 0.5);
+    life4Name(S, "Yellow arrows: current", [5.4, 0.4, 3.4], 0.45);
+    life4Name(S, "Compass needle", [-5.4, 0.4, -3.6], 0.5);
+    life4Name(S, "White lines: field", [3.6, 0.4, -2.8], 0.5);
 
     const grid = [];
     for (let x = -6; x < 6.1; x += 2) for (let z = -4; z < 4.1; z += 2) grid.push([x, 0, z]);
@@ -459,12 +475,12 @@ SIMS["coil-magnet"] = {
     const tell = () => {
       const middle = Math.abs(coil(0, 0, 0)[0] * amps),
         sums = numbers
-          ? ` ${turns} turns × ${amps} A = ${+(turns * amps).toFixed(1)}. In the middle of the coil the field is about ${middle.toFixed(2)} mT, about ${Math.round(middle / EARTH)} times the Earth's field in India (${EARTH} mT).`
+          ? ` ${turns} turns × ${amps} A = ${+(turns * amps).toFixed(1)}: about ${middle.toFixed(2)} mT inside, ${Math.round(middle / EARTH)} times the Earth's field in India.`
           : "";
       S.say(
         on && amps
-          ? `${swaps ? "You turned the cell round, so N and S have swapped ends. " : ""}A current goes from the cell's + end, round the coil, to its − end (the yellow arrowheads). The coil is now a magnet with a field like a bar magnet's: a north pole N at one end and a south pole S at the other. Curl the fingers of your right hand the way the current goes round the coil: your thumb points to N. More turns or more current make the field stronger: more lines are drawn, and needles further away turn. Far from the coil the Earth's own weak field wins, and the needles there still point north.${sums} The lines are only a drawing of the coil's field. They are loops that go through the inside of the coil too. A real coil gets hot, so it is joined to a small cell for a few seconds only.`
-          : "No current flows, so the coil's field is gone. Every needle has swung back to point north, pulled only by the Earth's own field. A coil is a magnet that can be switched off.",
+          ? `${swaps ? "Cell turned round: N and S swapped. " : ""}Current flows round the coil (yellow arrows): a magnet with N and S poles. More turns or current: stronger. Right thumb points to N when fingers curl with the current.${sums}`
+          : "No current: the coil's field is gone and every needle points north, pulled by the Earth's own field. A coil is a magnet you can switch off.",
       );
     };
     // draw everything again for the current as it is now
@@ -541,5 +557,6 @@ SIMS["coil-magnet"] = {
       slide += dt * cur * 0.35;
       show();
     });
+    life4Lift(S);
   },
 };
