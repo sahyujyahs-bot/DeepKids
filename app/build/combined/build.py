@@ -91,10 +91,10 @@ CHECK_T = ("mcq", "truefalse", "fill")   # the item types the app checks and rec
 
 
 SONG_UNITS = {uid for f in glob.glob(os.path.join(APP, 'content', 'songs', '*.json')) for uid in json.load(open(f)).get('units', [])}
-# the Main flow's order in every unit (mirrors FXMAIN in the app): do, think, learn, do, learn, play, think, test. Today and the
+# the Main flow's order in every unit (mirrors FXMAIN in the app): do, think, learn, do, learn, think, play, think, test. Today and the
 # Plan take a unit's parts in this order, so the parts come first that the unit's Main flow shows: the Required and Recommended
 # ones, the story, and an Optional experiment, activity and game when the unit has no other of that kind
-FXMAIN = ("intro", "activities", "ask_kids", "story", "explanations", "sims", "experiments", "how_we_found_out", "games", "roots", "big_questions", "again", "teach", "quiz")
+FXMAIN = ("intro", "activities", "story", "explanations", "sims", "experiments", "how_we_found_out", "ask_kids", "games", "roots", "big_questions", "again", "teach", "quiz")
 def main_first(u, out):
     pick = [p for p in out if p[10] != 'opt' or p[2] in ('story', 'again', 'teach')]
     for k in ('activities', 'experiments', 'games'):
@@ -395,6 +395,16 @@ def trivia_pack(P):
 data['trivia'] = [trivia_pack(P) for P in json.load(open(os.path.join(APP, 'content', 'trivia.json')))]
 # Unschooling interests (app/content/interests.json): each interest's topics and words, to find units and papers for it
 data['interests'] = json.load(open(os.path.join(APP, 'content', 'interests.json')))
+# which science units each interest is served (app/content/interest_units.json): a tag is a topic, a subtopic or one unit, the most
+# fitting first. It goes to the app as u, the ids of the units; a unit written later under a tagged subtopic joins by itself
+SCI = sorted(k for k in data['units'] if k.startswith('sci.'))
+for name, tags in json.load(open(os.path.join(APP, 'content', 'interest_units.json'))).items():
+    hits = [[k for k in SCI if (k + '.').startswith(f'sci.{t}.')] for t in tags]
+    for t, h in zip(tags, hits):
+        if not h: print(f'interest_units.json: "{t}" under {name} matches no unit')
+    data['interests'][name]['u'] = list(dict.fromkeys(k for h in hits for k in h))
+untagged = set(SCI) - {k for m in data['interests'].values() for k in m.get('u', [])}
+if untagged: print('NO INTEREST: add these to app/content/interest_units.json:', ', '.join(sorted(untagged)))
 # Journeys (app/content/journeys/*.json): the deep, many-session version of a lens, in the app only (format: content/JOURNEYS.md)
 data['journeys'] = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(APP, 'content', 'journeys', '*.json')))]
 for J in data['journeys']:

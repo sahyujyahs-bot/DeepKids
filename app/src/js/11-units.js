@@ -1130,6 +1130,7 @@ function fxTiers(u, SL) {
   return Object.fromEntries(SL.map((s) => [s.id, fxTierOf(u.id, s.id)]));
 }
 let FXSI = -1,
+  FXPLACE = null, // where the open part's row was on screen when it was opened
   FXALL = [],
   FXTICK = null;
 /* units load one file each (units/<id>.json) when first opened, so the app stays small however many there are */
@@ -1332,16 +1333,16 @@ const fxTierFilter = (f) =>
   ]
     .map(([v, n]) => `<button aria-pressed="${f === v}" data-fx="tierf" data-v="${v}">${n}</button>`)
     .join("")}</div>`;
-// the Main flow runs in one order in every unit: do, think, learn, do, learn, play, think, test. Each kind of part belongs to a stage.
+// the Main flow runs in one order in every unit: do, think, learn, do, learn, think, play, think, test. Each kind of part belongs to a stage.
 const FXMAIN = [
   "intro",
   "activities",
-  "ask_kids",
   "story",
   "explanations",
   "sims",
   "experiments",
   "how_we_found_out",
+  "ask_kids",
   "games",
   "roots",
   "big_questions",
@@ -1549,16 +1550,15 @@ function fxHoldRow(row, place) {
   else if (place == null) row.scrollIntoView({ block: "start" });
   else pg.scrollTop += row.getBoundingClientRect().top - pg.getBoundingClientRect().top - place;
 }
-// the unit's page with every part folded; after folding a part away, its row stays where it was
+// the unit's page with every part folded; the part folded away is back where it was on screen when it was opened
 function fxMap() {
   FXDIRECT = false;
-  const was = FXSI,
-    place = fxRowTop(was);
+  const was = FXSI;
   FXSI = -1;
   fxUnwatch();
   voxCtl("stop");
   const d = fxDraw(-1, "");
-  if (was >= 0 && !fxHasPlan()) fxHoldRow(d.querySelector(`.fxpart[data-s="${was}"]`), place);
+  if (was >= 0 && !fxHasPlan()) fxHoldRow(d.querySelector(`.fxpart[data-s="${was}"]`), FXPLACE);
   else d.querySelector(".fxpage").scrollTop = 0;
 }
 // unfold part `si` in place, with its cards in one column, and go to card `ci`
@@ -1581,6 +1581,10 @@ function fxShowSection(si, ci) {
     s = SL[si],
     place = fxRowTop(si);
   if (!s) return fxMap();
+  // kept on the screen: a part opened from the Start or Next button can have its row above or below what is in view
+  if (!document.querySelector(`.fxpart.open[data-s="${si}"]`))
+    FXPLACE =
+      place == null ? null : Math.min(Math.max(place, 60), document.querySelector(".fxpage").clientHeight * 0.55);
   // a part the shown tab does not list (a saved place, a link) opens in the tab that does
   if (!(ui.fxF === "all" ? s.id !== "explanations_more" : fxTabOrder(u, SL, ui.fxF || "main").includes(si)))
     ui.fxF = fxTabOrder(u, SL, "main").includes(si) ? "main" : "opt";
