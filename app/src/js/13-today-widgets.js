@@ -312,10 +312,8 @@ const chosenRows = () =>
     );
 const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 // the tag on a unit from a level above the child's, wherever one is offered
-const highTag = (id) =>
-  +id.split(".L")[1] > (S.levels?.[id.split(".")[0]] || S.levels?.sci || 3)
-    ? `<span class="hightag">↑ Higher level</span>`
-    : "";
+const aboveTag = (level, own) => (level > own ? `<span class="hightag">↑ Higher level</span>` : "");
+const highTag = (id) => aboveTag(+id.split(".L")[1], S.levels?.[id.split(".")[0]] || S.levels?.sci || 3);
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
@@ -382,28 +380,17 @@ function uwBite() {
 // a Today card for a thing to make, a lens moment or a trivia round: tap to open it, or say it is not for them
 const uwTried = (cls, act, body, key) =>
   `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button>${uwTools(key, key, { like: key, ink: true })}</div>`;
-// the things to make that fit their interests (the streams interests.json names in st, or on the interests' topics) and are
-// neither made nor turned down: their level and the one below first, then one level up at a time, then the easier ones
+// the things to make for their interests (tagged in interests.json; for words a family typed, or a book or game at home, found
+// by its words) that are neither made nor turned down: the nearest level to the child's that has any left
 function uwMakePool() {
   const maps = likesNow().map((x) => ixMap(x.t)),
-    lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
     fit = strmItems().filter(
       (B) =>
         !triedOut("make:" + B.id) &&
-        maps.some(
-          (m) =>
-            m.st?.includes(strmOf(B).k) ||
-            B.topics.some((t) => m.t.includes(t.split(".")[1])) ||
-            (m.w.length && ixHas([B.name, B.idea].join(" "), m.w)),
-        ),
-    );
-  return (
-    [
-      fit.filter((B) => B.level === lv || B.level === lv - 1),
-      ...[1, 2, 3, 4].map((n) => fit.filter((B) => B.level === lv + n)),
-      fit.filter((B) => B.level < lv - 1),
-    ].find((T) => T.length) || []
-  );
+        maps.some((m) => (m.st ? m.st.includes(B.id) : m.w.length && ixHas(B.name + " " + B.idea, m.w))),
+    ),
+    gap = Math.min(...fit.map(strmGap));
+  return fit.filter((B) => strmGap(B) === gap);
 }
 // the one thing to make from Streams for a day, a different one each day; one that was shown and not made can come back
 const uwMakeId = (day = dayNo) =>
@@ -418,7 +405,7 @@ const uwMakeId = (day = dayNo) =>
         from = liked.length ? liked : pool;
       return from[uwSeed(day) % Math.max(1, from.length)]?.id;
     },
-    (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
+    (x) => !triedOut("make:" + x) && (justBegan("make:" + x) || uwMakePool().some((B) => B.id === x)),
   );
 function uwMake(day = dayNo) {
   const B = strmItems().find((x) => x.id === uwMakeId(day));
@@ -426,12 +413,12 @@ function uwMake(day = dayNo) {
     ? uwTried(
         "k-project",
         `data-act="strmopen" data-id="${esc(B.id)}"`,
-        `<span class="eyebrow">Streams › ${strmOf(B).name} › Level ${B.level}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
+        `<span class="eyebrow">Streams › ${strmOf(B).name} › Level ${B.level}</span><b>${esc(B.name)}</b>${aboveTag(B.level, ownLevel())}<span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
         "make:" + B.id,
       )
     : "";
 }
-// interests they might like next: the ones that share a topic or a stream with what they already like, and that have
+// interests they might like next: the ones that share a topic or a thing to make with what they already like, and that have
 // something to make or a lens waiting
 function intSuggest() {
   const mine = intSt().map((x) => x.t),
@@ -440,7 +427,7 @@ function intSuggest() {
       (m.t || []).filter((t) => maps.some((x) => x.t.includes(t))).length +
       (m.st || []).filter((k) => maps.some((x) => x.st?.includes(k))).length,
     fresh = (n, m) =>
-      (m.st || []).some((k) => strmAll(k).some((B) => !triedOut("make:" + B.id))) ||
+      (m.st || []).some((id) => !triedOut("make:" + id)) ||
       lensAll().some((L) => L.for.includes(n) && L.moments.some((mo) => !triedOut(lensKey(L, mo))));
   return Object.entries(DATA.interests || {})
     .filter(([n, m]) => !mine.includes(n) && fresh(n, m))

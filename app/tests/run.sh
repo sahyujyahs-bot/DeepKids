@@ -52,6 +52,7 @@ node "$ROOT/app/tests/libsubject.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/share.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/todaystay.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/kidlevel.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/kidmakes.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/search.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/websearch.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/shelfphotos.js" http://127.0.0.1:8777/app.html
