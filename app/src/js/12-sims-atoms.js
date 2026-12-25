@@ -122,15 +122,17 @@ SIMS["atom-builder"] = {
       ),
       dummy = new T.Object3D(),
       twinkle = atomRnd(5),
-      title = S.label("", [0, 3.5, 0], 1),
-      chargeTag = S.label("", [0, 2.85, 0], 0.9),
-      cloudTag = S.label("", [0, -3.45, 0], 0.8);
-    S.label("nucleus", [0, -1.05, 0], 0.6);
+      title = S.label("", [0, 3.6, 0], 1.1),
+      chargeTag = S.label("", [0, 2.85, 0], 1.4);
+    S.label("Nucleus", [0, -1.05, 0], 0.8);
+    S.label("Red: protons", [-3.6, -2.5, 0], 0.9);
+    S.label("Grey: neutrons", [0, -2.5, 0], 0.9);
+    S.label("Blue: electrons", [3.7, -2.5, 0], 0.9);
     cloud.geometry.setAttribute("position", new T.BufferAttribute(dots, 3));
     for (const m of [protons, neutrons, beads, cloud]) m.frustumCulled = false;
     scene.add(protons, neutrons, beads, cloud, ...rings);
-    S.orbit.target.set(0, 0, 0);
-    camera.position.set(0, 0.6, 9.6);
+    S.orbit.target.set(0, -1.3, 0); // the atom sits in the top part of the picture, clear of the text panel
+    camera.position.set(0, -0.7, 12.5);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 26;
     let p = 6,
@@ -155,31 +157,32 @@ SIMS["atom-builder"] = {
         size = Math.abs(q),
         nucleus =
           p === 1 && n === 0
-            ? "This is ordinary hydrogen, the only atom with no neutron at all."
+            ? "Ordinary hydrogen: the only atom with no neutron."
             : n === 0
-              ? "No nucleus like this exists: protons push each other apart, and with no neutrons nothing can hold them together."
+              ? "No nucleus like this exists: protons push apart and nothing holds them."
               : el.stable.includes(mass)
-                ? `${el.name}-${mass} is a stable nucleus, found in nature.`
-                : `${el.name}-${mass} is not stable: a nucleus like this breaks down by itself (it is radioactive), and some mixes cannot hold together at all.${p === 6 && n === 8 ? " Carbon-14 is used to find the age of old wood and bone." : ""}`,
+                ? "A stable nucleus, found in nature."
+                : `Not stable: it breaks down by itself (radioactive).${p === 6 && n === 8 ? " Carbon-14 dates old wood and bone." : ""}`,
         charge =
           q === 0
-            ? "Charge 0: as many electrons (−) as protons (+), so this is a neutral atom."
+            ? "Charge 0: as many electrons as protons."
             : q > 0
-              ? `Charge ${size}+: ${size} fewer electron${size > 1 ? "s" : ""} than protons. An atom with a charge is called an ion.${e ? "" : " With no electrons at all, this is a bare nucleus."}`
-              : `Charge ${size}−: ${size} more electron${size > 1 ? "s" : ""} than protons. An atom with a charge is called an ion.${q < -1 ? " An atom by itself cannot hold this many extra electrons: they push each other away, and the extra ones fly off." : ""}`,
+              ? `Charge ${size}+: ${size} fewer electron${size > 1 ? "s" : ""} than protons, so an ion.${e ? "" : " A bare nucleus."}`
+              : `Charge ${size}−: ${size} more electron${size > 1 ? "s" : ""} than protons, so an ion.${q < -1 ? " An atom alone cannot hold so many extras." : ""}`,
         picture = !e
           ? ""
           : shells
-            ? " Electrons drawn in shells: a handy way to count them (2 in the first shell, then 8, then 8). The rings are not tracks: electrons do not go round like planets. A ring stands for a step of energy."
-            : " Electrons drawn as a cloud: nobody can say where an electron is, only where it is likely to be found. Each dot is one place an electron might turn up. Thick cloud: often found there.",
+            ? " Shells are steps of energy, not tracks."
+            : " Each dot is a place an electron might turn up.",
         more = numbers
-          ? ` In symbols: ${atomSuper(mass)}${el.s}${q ? (size > 1 ? atomSuper(size) : "") + (q > 0 ? "⁺" : "⁻") : ""}. Atomic number (protons) ${p}, mass number ${mass}. Electrons in each shell: ${fill.filter((c) => c).join(", ") || "none"}. Atoms of one element with different numbers of neutrons are called isotopes. Not drawn: more protons pull the cloud in closer.`
+          ? ` In symbols: ${atomSuper(mass)}${el.s}${q ? (size > 1 ? atomSuper(size) : "") + (q > 0 ? "⁺" : "⁻") : ""}. Atomic number ${p}, mass number ${mass}. Electrons per shell: ${fill.filter((c) => c).join(", ") || "none"}.`
           : "";
       title.userData.set(`${el.name}-${mass}`);
-      chargeTag.userData.set(q ? `charge ${size}${sign} (an ion)` : "charge 0");
-      cloudTag.userData.set(!e ? "no electrons" : shells ? "electron shells" : "electron cloud");
+      chargeTag.userData.set(
+        `${q ? `charge ${size}${sign} (an ion)` : "charge 0"} · ${!e ? "no electrons" : shells ? "electron shells" : "electron cloud"}`,
+      );
       S.say(
-        `${p} proton${p > 1 ? "s" : ""}: this is ${el.name.toLowerCase()} (${el.s}). The number of protons alone decides the element. Mass number ${mass}: ${p} proton${p > 1 ? "s" : ""} + ${n} neutron${n === 1 ? "" : "s"} (electrons are far too light to count). ${nucleus} ${charge}${picture}${more} Red: protons (+). Grey: neutrons (no charge). Blue: electrons (−). A model: the real nucleus is thousands of times smaller than drawn, and nothing here is really a little coloured ball.`,
+        `${p} proton${p > 1 ? "s" : ""} make this ${el.name.toLowerCase()} (${el.s}): protons alone decide the element. ${nucleus} ${charge}${picture}${more} Nucleus drawn thousands of times too big.`,
       );
     };
     const paint = () => {
@@ -277,7 +280,7 @@ const MOLECULES = [
       [0, 2],
     ],
     angle: [1, 0, 2, "104.5°"],
-    says: "One oxygen atom joined to two hydrogen atoms. The molecule is bent, at about 104.5°. Why bent? Oxygen also has two pairs of electrons that are in no join. They are not drawn, but they take up room and push the two joins towards each other.",
+    says: "One oxygen joined to two hydrogens, bent at about 104.5°. Oxygen's two unused electron pairs (not drawn) push the joins together.",
   },
   {
     name: "Carbon dioxide",
@@ -292,7 +295,7 @@ const MOLECULES = [
       [0, 2, 2],
     ],
     angle: [1, 0, 2, "180°"],
-    says: "The gas you breathe out, and that plants take in. Straight as a rod: 180°. Each oxygen is held by a double join (two shared pairs of electrons), drawn as two sticks. The carbon has no spare pairs here, so the two oxygens get as far from each other as they can.",
+    says: "The gas you breathe out and plants take in, straight at 180°. Each oxygen has a double join (two shared electron pairs), so they sit as far apart as they can.",
   },
   {
     name: "Methane",
@@ -311,7 +314,7 @@ const MOLECULES = [
       [0, 4],
     ],
     angle: [1, 0, 2, "109.5°"],
-    says: "The main gas in gobar gas. Four hydrogens round one carbon, as far from each other as they can get: the four corners of a tetrahedron (a pyramid with four faces), 109.5° between any two joins. On flat paper it is drawn as a cross with 90° corners. Turn it and see that this is not its shape.",
+    says: "The main gas in gobar gas: four hydrogens at the corners of a tetrahedron (a four-faced pyramid), 109.5° apart. Not a flat cross as on paper.",
   },
   {
     name: "Ammonia",
@@ -328,7 +331,7 @@ const MOLECULES = [
       [0, 3],
     ],
     angle: [1, 0, 2, "107°"],
-    says: "A gas with a sharp smell, used to make fertiliser. A low pyramid, about 107° between joins. Nitrogen has one pair of electrons in no join, sitting on top (not drawn), and it pushes the three hydrogens down.",
+    says: "A sharp-smelling gas used to make fertiliser: a low pyramid, about 107°. Nitrogen's unused electron pair (not drawn) sits on top and pushes the hydrogens down.",
   },
   {
     name: "Oxygen",
@@ -338,7 +341,7 @@ const MOLECULES = [
       ["O", -0.605, 0, 0],
     ],
     bonds: [[0, 1, 2]],
-    says: "The oxygen in the air is pairs of oxygen atoms, held by a double join. Two atoms can only make a straight line, so there is no angle here.",
+    says: "The oxygen in the air is pairs of atoms with a double join. Two atoms always make a straight line, so no angle here.",
   },
   {
     name: "Glucose",
@@ -347,7 +350,7 @@ const MOLECULES = [
     atoms: [["C", -1.41, 0.24, -0.05], ["C", -0.74, -0.22, 1.24], ["C", 0.73, 0.21, 1.26], ["C", 1.44, -0.23, -0.02], ["C", 0.66, 0.25, -1.24], ["O", -0.69, -0.25, -1.19], ["H", -1.42, 1.34, -0.08], ["O", -2.74, -0.25, -0.09], ["H", -3.22, 0.1, 0.67], ["H", -0.79, -1.32, 1.3], ["O", -1.41, 0.35, 2.35], ["H", -0.99, 0.03, 3.15], ["H", 0.78, 1.31, 1.35], ["O", 1.37, -0.38, 2.38], ["H", 2.29, -0.09, 2.4], ["H", 1.52, -1.33, -0.04], ["O", 2.75, 0.33, -0.05], ["H", 3.19, 0.04, -0.85], ["H", 0.64, 1.35, -1.26], ["C", 1.34, -0.27, -2.5], ["O", 0.71, 0.26, -3.66], ["H", 1.27, -1.36, -2.53], ["H", 2.39, 0.04, -2.5], ["H", 1.16, -0.09, -4.44]],
     // prettier-ignore
     bonds: [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5], [5, 0], [0, 6], [0, 7], [7, 8], [1, 9], [1, 10], [10, 11], [2, 12], [2, 13], [13, 14], [3, 15], [3, 16], [16, 17], [4, 18], [4, 19], [19, 20], [19, 21], [19, 22], [20, 23]],
-    says: "The sugar that plants make from air, water and sunlight, and that your cells use for energy. 24 atoms: a ring of five carbons and one oxygen, puckered like a chair, not flat. Round every carbon the joins are about 109° apart, as in methane.",
+    says: "The sugar plants make from air, water and sunlight, and your cells use for energy. Its ring of five carbons and one oxygen is puckered like a chair, with joins about 109° apart.",
   },
   {
     name: "Ethanol",
@@ -357,7 +360,7 @@ const MOLECULES = [
     // prettier-ignore
     bonds: [[0, 1], [1, 2], [2, 3], [1, 4], [1, 5], [0, 6], [0, 7], [0, 8]],
     angle: [0, 1, 2, "108°"],
-    says: "The alcohol in hand sanitiser. Two carbons in a row, then an oxygen that holds one hydrogen. The same nine atoms can also be joined another way, with the oxygen in the middle, and that makes a different substance.",
+    says: "The alcohol in hand sanitiser: two carbons in a row, then an oxygen holding one hydrogen. The same nine atoms joined another way make a different substance.",
   },
 ];
 function moleculeBuild(T, mol) {
@@ -403,6 +406,8 @@ SIMS["molecule-shapes"] = {
     const { T, scene, camera } = S,
       tags = Array.from({ length: 24 }, () => S.label("", [0, 0, 0], 0.4)),
       angleTag = S.label("", [0, 0, 0], 0.5),
+      titleTag = S.label("", [0, 0, 0], 1),
+      joinTag = S.label("Join (stick)", [0, 0, 0], 0.4),
       arcLine = new Float32Array(25 * 3),
       arc = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffd84a }));
     arc.geometry.setAttribute("position", new T.BufferAttribute(arcLine, 3));
@@ -424,20 +429,18 @@ SIMS["molecule-shapes"] = {
             const other = elOf(i === chosen ? j : i).name.toLowerCase();
             count[other] = (count[other] || 0) + 1;
           }
-        about = ` You tapped ${/^[AO]/.test(el.name) ? "an" : "a"} ${el.name.toLowerCase()} atom (${el.s}), joined here to ${Object.entries(
+        about = ` You tapped ${/^[AO]/.test(el.name) ? "an" : "a"} ${el.name.toLowerCase()} atom (${el.s}), joined to ${Object.entries(
           count,
         )
           .map(([name, c]) => `${c} ${name}`)
-          .join(
-            " and ",
-          )}. In molecules, ${el.name.toLowerCase()} nearly always makes ${el.joins} join${el.joins > 1 ? "s" : ""} (a double join counts as two).`;
+          .join(" and ")}. It usually makes ${el.joins} join${el.joins > 1 ? "s" : ""}.`;
       }
       S.say(
-        `${mol.name}, ${mol.formula}. ${mol.says}${about} ${
+        `${mol.says}${about} ${
           share < 0.5
-            ? "This is the ball-and-stick picture: good for seeing which atom is joined to which, and the angles. There are no sticks: a join is a pair of electrons shared by two atoms."
-            : "This is the space-filling picture: each ball reaches out to where the atom's electron cloud keeps other molecules away, so joined atoms overlap. It is closer to the room a molecule really takes."
-        } The colours are a code chemists agreed on: white hydrogen, red oxygen, dark grey carbon, blue nitrogen. Real atoms have no colour and no hard skin: each is a fuzzy cloud of electrons round a tiny nucleus. And a real molecule never keeps still: it shakes and tumbles all the time.`,
+            ? "Ball-and-stick: a join is really shared electrons, not a stick. Colours are a chemists' code."
+            : "Space-filling: balls reach to where electron clouds keep others away, so joined atoms overlap."
+        }`,
       );
     };
     const paint = () => {
@@ -473,6 +476,13 @@ SIMS["molecule-shapes"] = {
       arc.visible = angleTag.visible = !!mol.angle && share < 0.4;
       // the camera stands back as the atoms grow, so the whole molecule stays in the picture
       camera.position.setLength(2.7 * (built.reach + 0.75 + share));
+      const d = camera.position.length();
+      S.orbit.target.y = -0.12 * d; // the molecule sits in the top part of the picture, clear of the text panel
+      titleTag.scale.set(d * 0.8, d * 0.1, 1);
+      titleTag.position.set(0, 0.245 * d, 0);
+      titleTag.userData.set(`${mol.name} ${mol.formula}`);
+      joinTag.visible = share < 0.5;
+      joinTag.scale.set(d * 0.64, d * 0.08, 1);
     };
     const show = (m) => {
       if (built) {
@@ -512,6 +522,22 @@ SIMS["molecule-shapes"] = {
       }
       S.orbit.target.set(0, 0, 0);
       camera.position.set(0.25, 0.3, 1);
+      // the name of the sticks goes where it is farthest from every atom and its name
+      let far = -1;
+      for (const [b0, b1] of mol.bonds)
+        for (const [dx, dy] of [
+          [0, 0],
+          [0.5, 0],
+          [-0.5, 0],
+          [0, 0.5],
+        ]) {
+          const spot = built.atoms[b0].position.clone().add(built.atoms[b1].position).multiplyScalar(0.5);
+          spot.x += dx;
+          spot.y += dy;
+          const room = Math.min(...built.atoms.map((m) => Math.hypot(m.position.x - spot.x, m.position.y - spot.y)));
+          if (room > far) [far, joinTag.position] = [room, spot];
+        }
+      joinTag.position.z += 0.3;
       S.orbit.minDistance = built.reach + 1;
       S.orbit.maxDistance = (built.reach + 2) * 7;
       chips.forEach((b, i) => (b.textContent = (MOLECULES[i] === mol ? "● " : "") + MOLECULES[i].name));
@@ -771,26 +797,29 @@ const CRYSTALS = [
   {
     name: "Salt",
     make: () => latticeSalt(6),
+    joins: [["Guide line", 1]],
     view: [0.75, 0.55, 1.45],
-    says: "Table salt (sodium chloride): sodium ions (purple, small, +) and chloride ions (green, big, −) take turns along every row, in all three directions. Plus and minus pull on each other, and each ion is held by all six neighbours of the other kind. There are no separate salt molecules, and the thin lines are only there to show the pattern. The same pattern, repeated, makes a cube, which is why grains of salt are tiny cubes.",
-    apart:
-      "The ions are drawn small and apart so you can see inside. In a real crystal they touch: switch on Full-size atoms.",
+    says: "Table salt: small purple sodium ions (+) and big green chloride ions (−) take turns in every direction, each held by six neighbours of the other kind. There are no salt molecules; thin lines only show the pattern.",
+    apart: "Ions drawn small and apart to see inside; real ones touch (try Full-size atoms).",
   },
   {
     name: "Diamond",
     make: () => latticeDiamond(2),
+    joins: [["Join (stick)", 0]],
     view: [0.6, 0.45, 1.5],
-    says: "Diamond: carbon atoms and nothing else. Each one is joined to four others by strong joins, on and on in every direction, so the whole crystal is one giant network and not separate molecules. To scratch a diamond you must break those joins, which is why diamond is the hardest natural material known. Pencil graphite is also only carbon, stacked in sheets that slide.",
-    apart:
-      "The atoms are drawn small so you can see the joins. Switch on Full-size atoms to see how they fill the space.",
+    says: "Diamond is only carbon: each atom is joined to four others in one giant network, so scratching it means breaking those joins. It is the hardest natural material.",
+    apart: "Atoms drawn small to see the joins.",
   },
   {
     name: "Ice",
     make: () => latticeIce(3, 3, 2),
+    joins: [
+      ["Join (stick)", 0],
+      ["Hydrogen bond", 1],
+    ],
     view: [0.1, 0.08, 1.35],
-    says: "Ice: whole water molecules (one red oxygen with two white hydrogens), each holding four neighbours at arm's length. Every hydrogen points at the oxygen of the next molecule (thin lines). That locks the molecules into six-sided rings with empty tunnels through them: you are looking down the tunnels. In liquid water the molecules are not locked open like this and sit closer, so ice is lighter for its size, and floats. The six-sided rings are why snowflakes have six arms.",
-    apart:
-      "The atoms are drawn small so you can see the rings. In real ice the molecules face in jumbled directions; here they are drawn in one tidy order.",
+    says: "Ice: water molecules (red oxygen, two white hydrogens) each hold four neighbours, locked into six-sided rings with empty tunnels. So ice is lighter for its size and floats; the rings are why snowflakes have six arms.",
+    apart: "Drawn small; real ice molecules are jumbled, here in one tidy order.",
   },
 ];
 SIMS["crystal-lattices"] = {
@@ -798,6 +827,7 @@ SIMS["crystal-lattices"] = {
   run(S) {
     const { T, scene, camera } = S,
       tags = [S.label("", [0, 0, 0], 1), S.label("", [0, 0, 0], 1)],
+      joinTags = [S.label("", [0, 0, 0], 1), S.label("", [0, 0, 0], 1)],
       mark = S.label("", [0, 0, 0], 1);
     let kind = CRYSTALS[0],
       piece = null,
@@ -813,9 +843,9 @@ SIMS["crystal-lattices"] = {
           ? `${chosen.about} Tap an empty place to go back.`
           : `${
               kind.name === "Salt" && knock
-                ? "A knock has pushed the top part one step sideways. Now plus sits over plus and minus over minus. Like charges push each other away, so the crystal splits there, along a flat layer. That is why a salt crystal breaks into pieces with flat faces and square corners, and never bends."
+                ? "A knock slid the top one step: now like charges face each other and push apart, so salt splits along a flat layer. That is why it breaks into flat-faced cubes."
                 : kind.says
-            } ${full ? "These are the true sizes: neighbouring atoms touch." : kind.apart}${cut ? " The front has been sliced away: the same pattern goes on inside, layer after layer." : ""} You see ${piece.atoms.length} atoms. A real crystal the size of a grain of salt holds about a million million million, in the same pattern all the way through. The colours are a code: real atoms have no colour and no hard skin.`,
+            } ${full ? "True sizes: neighbours touch." : kind.apart}${cut ? " Front sliced away: the pattern goes on inside." : ""} You see ${piece.atoms.length} atoms; a grain of salt has about a million million million. Colours are a code.`,
       );
     const paint = () => {
       const zs = piece.atoms.map((a) => a.p[2]),
@@ -831,6 +861,10 @@ SIMS["crystal-lattices"] = {
         (a) => (salt ? (a.p[1] > 0 ? [slide, gap, 0] : [0, -gap, 0]) : [0, 0, 0]),
         full,
       );
+      kind.joins.forEach(([, want], i) => {
+        const [a, b] = piece.joinAt[i];
+        joinTags[i].visible = lat.shown[a] && lat.shown[b];
+      });
     };
     const show = (k) => {
       if (lat) {
@@ -842,25 +876,45 @@ SIMS["crystal-lattices"] = {
       }
       kind = k;
       piece = kind.make();
+      // one stick of each kind to name: the first towards the left front, the second towards the right front
+      piece.joinAt = kind.joins.map(([, want], n) =>
+        piece.links
+          .filter(([, , type]) => type === want)
+          .reduce((best, l) => {
+            const score = ([i, j]) =>
+              [0, 1, 2].reduce((t, x) => t + (piece.atoms[i].p[x] + piece.atoms[j].p[x]) * [n ? 1 : -1, 0.3, 1][x], 0);
+            return score(l) > score(best) ? l : best;
+          }),
+      );
       lat = latticeBuild(T, piece.atoms, piece.links);
       scene.add(lat.group);
       chosen = null;
       mark.visible = false;
       const reach = Math.max(...piece.atoms.map((a) => Math.hypot(...a.p))) + 1,
-        far = reach * 1.5;
+        far = reach * 2;
       tags.forEach((sp, i) => {
         sp.visible = !!piece.tags[i];
         if (!sp.visible) return;
         // long names are written on a bigger card, so the letters come out the same height
-        const size = reach * 0.14 * Math.max(1, piece.tags[i][0].length / 12);
+        const size = reach * 0.19 * Math.max(1, piece.tags[i][0].length / 12);
         sp.scale.set(size * 8, size, 1);
         sp.userData.set("");
         sp.userData.set(piece.tags[i][0]);
         sp.position.set(...piece.tags[i][1]);
       });
       mark.scale.set(reach * 1.12, reach * 0.14, 1);
-      S.orbit.target.set(0, 0, 0);
       camera.position.set(...kind.view.map((v) => v * far));
+      S.orbit.target.set(0, -0.12 * camera.position.length(), 0); // sits in the top part of the picture, clear of the text panel
+      joinTags.forEach((sp, i) => {
+        sp.visible = !!kind.joins[i];
+        if (!sp.visible) return;
+        const [a, b] = piece.joinAt[i],
+          size = reach * 0.16;
+        sp.scale.set(size * 8, size, 1);
+        sp.userData.set("");
+        sp.userData.set(kind.joins[i][0]);
+        sp.position.set(...piece.atoms[a].p.map((v, x) => (v + piece.atoms[b].p[x]) / 2));
+      });
       S.orbit.minDistance = reach * 0.6;
       S.orbit.maxDistance = far * 3;
       chips.forEach((b, i) => (b.textContent = (CRYSTALS[i] === kind ? "● " : "") + CRYSTALS[i].name));
@@ -970,7 +1024,11 @@ SIMS["salt-dissolving"] = {
       v = new T.Vector3(),
       to = new T.Vector3(),
       q = new T.Quaternion(),
-      count = S.label("", [0, H + 0.8, 0], 1.7);
+      count = S.label("", [0, H + 0.8, 0], 1.7),
+      crystalTag = S.label("Salt crystal", [0, 2.8, 0], 1);
+    S.label("Purple: sodium", [-4.6, -0.5, 0], 1);
+    S.label("Green: chloride", [0, -0.5, 0], 1);
+    S.label("Red/white: water", [4.6, -0.5, 0], 1);
     const siteAt = (i, j, k) =>
       i < 0 || j < 0 || k < 0 || i >= SIZE[0] || j >= SIZE[1] || k >= SIZE[2]
         ? null
@@ -1006,8 +1064,8 @@ SIMS["salt-dissolving"] = {
     floor.position.y = -0.09;
     for (const m of [ionMesh, oxy, hyd]) m.frustumCulled = false;
     scene.add(glass, pool, floor, ionMesh, oxy, hyd);
-    S.orbit.target.set(0, H / 2 - 0.2, 0);
-    camera.position.set(0, 4.6, 12.2);
+    S.orbit.target.set(0, 1, 0); // the glass sits in the top part of the picture, clear of the text panel
+    camera.position.set(0, 3.6, 14.5);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 24;
     let temp = 25,
@@ -1189,21 +1247,21 @@ SIMS["salt-dissolving"] = {
                   : "start",
         heat = level < 0.995 ? "" : temp >= 45 ? "warm" : temp <= 15 ? "cold" : "";
       count.userData.set(`loose: ${nFree} · in crystal: ${ions.length - nFree}`);
+      crystalTag.visible = ions.length - nFree > 6;
       if (phase + heat === said) return;
       said = phase + heat;
       S.say(
         `${
           {
-            start:
-              "A crumb of salt in water. Water molecules (red oxygen, two white hydrogens) keep knocking into the crystal.",
+            start: "A crumb of salt in water. Water molecules keep knocking into the crystal.",
             going:
-              "Dissolving. Water molecules keep knocking into the crystal. A water molecule is a little minus at its red oxygen end and a little plus at its white hydrogen ends, so it clings to the ions: oxygen towards sodium (purple, +), hydrogen towards chloride (green, −). Together they tug ions free, from the corners and edges first, and each freed ion drifts off wearing a coat of water.",
-            gone: `The crystal is gone from sight. But read the count: all ${ions.length} ions are still there, loose, spread through the water, each in a coat of water. They are too small and too spread out to see, but you could taste them, and the water is heavier by exactly the weight of the salt. This is dissolving, not melting: melting needs only heat, and no water.`,
+              "Dissolving: a water molecule is a little minus at its red oxygen and a little plus at its white hydrogens, so it clings to the ions and tugs them free, corners first. Each freed ion drifts off in a coat of water.",
+            gone: `The crystal is gone from sight, but all ${ions.length} ions are still here, loose in the water, too small to see. This is dissolving, not melting: it needs water, not heat.`,
             drying:
-              "The water is leaving as a gas (evaporating). The ions cannot leave with it. Crowded into less water, plus and minus ions pull each other back into a crystal.",
-            dry: `All the water has gone, and every one of the ${ions.length} ions is back in a crystal. Nothing was lost. This is how salt is got from sea water in the salt pans of Gujarat and Tamil Nadu. (In a real dish you would get many small crystals, not one tidy block.)`,
+              "The water is leaving as a gas. The ions cannot leave with it, so crowded together they pull back into a crystal.",
+            dry: `All the water has gone and all ${ions.length} ions are back in a crystal: how salt is made in the salt pans of Gujarat and Tamil Nadu.`,
           }[phase]
-        }${heat === "warm" ? " Warm water: the molecules move faster and knock harder, so the ions come away sooner." : heat === "cold" ? " Cold water: slower molecules and gentler knocks. The salt still dissolves, only more slowly." : ""} A model, not to scale: a real crumb of salt has millions of millions of ions, and real water molecules are packed so close that they touch. Most are left out here so you can see in. Sugar dissolves too, but as whole molecules; salt comes apart into its two kinds of ion.`,
+        }${heat === "warm" ? " Warm water: faster knocks, so ions come away sooner." : heat === "cold" ? " Cold water: slower, but it still dissolves." : ""} A model, not to scale: far fewer ions and water molecules than real.`,
       );
     };
     // for a still picture: the next few moments in one go

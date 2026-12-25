@@ -34,7 +34,7 @@ SIMS["heat-moves"] = {
       col = new T.Color(),
       dummy = new T.Object3D(),
       keep = { cond: [], conv: [], rad: [] },
-      views = { cond: [0, 0.4, 0, 11], conv: [0, 2.2, 0, 11.5], rad: [0, 0.6, 0, 11] };
+      views = { cond: [0, 0.4, 0, 11], conv: [0, 2.4, 0, 14.5], rad: [0, 0.6, 0, 11] };
     let mode = "cond",
       heat = 0.6,
       clock = 0,
@@ -91,7 +91,15 @@ SIMS["heat-moves"] = {
     cond.add(balls, condFlame, burner);
     const hotName = S.label("", [-2.7, 1.3, 0], 0.7),
       farName = S.label("", [2.7, 1.3, 0], 0.7);
-    cond.add(hotName, farName, S.label("Flame", [-4, -2.5, 0], 0.7));
+    const rodName = S.label("Steel rod", [1.8, -1.1, 0], 0.7);
+    cond.add(
+      hotName,
+      farName,
+      rodName,
+      S.label("Tiny balls", [-1.6, -1.1, 0], 0.7),
+      S.label("Flame", [-5, -1.1, 0], 0.7),
+      S.label("Burner", [-4.1, -2.4, 0], 0.7),
+    );
     const TCOND = 300; // the hottest the flame makes the end of the rod
     const advance = (sec) => {
       const steps = Math.ceil(sec / 0.0125),
@@ -130,9 +138,10 @@ SIMS["heat-moves"] = {
       hotName.userData.set(`Hot end ${Math.round(temp[0])}°C`);
       farName.userData.set(`Far end ${Math.round(temp[N - 1])}°C`);
       condFlame.userData.size(heat, t);
+      rodName.userData.set(`${matName} rod`);
     };
     const wordsCond = () =>
-      `A ${MATERIALS[matName][1]} rod, with the flame under its left end. Every little ball is a tiny piece of the rod. Hot ones shake hard and shake their neighbours. The balls stay where they are: only the shaking is passed along, and that is conduction.${matName === "Wood" ? " Wood passes the shaking on very slowly: it is an insulator." : " In a metal, tiny particles called electrons also carry the heat, which is why metals are so good at it."} Blue is cool and red is hot. (Time is sped up about four times. The balls are drawn far fewer and much bigger than real ones.)`;
+      `The flame shakes the tiny balls of the ${MATERIALS[matName][1]} rod, and they pass the shaking along: conduction.${matName === "Wood" ? " Wood is slow: an insulator." : ""} Blue is cool, red is hot. Balls drawn far bigger than real.`;
     const condRow = [];
     S.buttons(
       Object.keys(MATERIALS).map((name) => [
@@ -214,12 +223,24 @@ SIMS["heat-moves"] = {
     back.position.z = -0.94;
     glass.add(back);
     const convFlame = heatFlame(T, 0, -1.1),
-      hottest = S.label("", [0, NY * H + 0.55, 0], 0.8),
+      hottest = S.label("", [0, NY * H + 0.55, 0], 1),
       convBurner = new T.Mesh(
         new T.CylinderGeometry(0.6, 0.7, 0.3, 16),
         new T.MeshStandardMaterial({ color: 0x444a55 }),
       );
-    conv.add(S.label("Heater", [0, -1.9, 0], 0.7), glass, tracers, convFlame, convBurner, hottest);
+    const heaterName = S.label("Heater", [1.7, -1.5, 0], 0.95),
+      flameName = S.label("Flame", [-1.6, -0.9, 0], 0.95);
+    conv.add(
+      heaterName,
+      flameName,
+      glass,
+      tracers,
+      convFlame,
+      convBurner,
+      hottest,
+      S.label("Water tank", [-4, NY * H + 0.55, 0], 0.95),
+      S.label("Water bits", [4, NY * H + 0.55, 0], 0.95),
+    );
     const heaterX = () => (heater + 2 - NX / 2) * H;
     // one step of the water: the flow comes from where it is warmer on one side than the other (warm water is lighter),
     // then the warmth is carried along by the flow
@@ -286,7 +307,7 @@ SIMS["heat-moves"] = {
       convFlame.userData.size(heat, t);
     };
     const wordsConv = () =>
-      `Each dot is a bit of water. The water over the flame gets warm, and warm water is lighter than cool water, so it is pushed up. Cooler water slides in underneath, gets warm, and rises too. A loop forms: warm water up, cool water down, and the heat is carried along with the water. That is convection. Blue is cool and red is hot. (A flat slice of water, drawn with far fewer, much bigger bits than real.)`;
+      `Water over the flame warms and, being lighter, rises; cool water slides in underneath. The loop carries the heat: convection. Blue is cool, red is hot. Bits drawn far bigger than real.`;
     const convRow = [];
     S.buttons([
       ["Heat at the left", () => placeHeater(3)],
@@ -306,6 +327,8 @@ SIMS["heat-moves"] = {
       heater = h;
       convFlame.position.x = heaterX();
       convBurner.position.set(heaterX(), -1.45, 0);
+      heaterName.position.x = heaterX() + 1.7;
+      flameName.position.x = heaterX() - 1.6;
     };
     placeHeater(3);
 
@@ -362,7 +385,9 @@ SIMS["heat-moves"] = {
       ),
       airPos = new Float32Array(NA * 3),
       ground = new T.Mesh(new T.PlaneGeometry(14, 4), new T.MeshStandardMaterial({ color: 0x3a3f4d, roughness: 1 })),
-      handName = S.label("", [0, 1.9, 0], 0.7);
+      handName = S.label("", [0, 3.1, 0], 0.7),
+      cardName = S.label("Card", [0, 1.7, 0], 0.7),
+      airName = S.label("Air bits", [4.4, 1.5, 0], 0.7);
     ground.rotation.x = -Math.PI / 2;
     ground.position.set(0, -1.1, 0);
     photons.geometry.setAttribute("position", new T.BufferAttribute(photonPos, 3));
@@ -374,7 +399,20 @@ SIMS["heat-moves"] = {
       ay[n] = -1 + rnd() * 3.2;
       az[n] = (rnd() - 0.5) * 3;
     }
-    rad.add(radFlame, logs, hand, cardMesh, photons, airDots, ground, handName, S.label("Fire", [FIRE, -1.9, 0], 0.7));
+    rad.add(
+      radFlame,
+      logs,
+      hand,
+      cardMesh,
+      photons,
+      airDots,
+      ground,
+      handName,
+      cardName,
+      airName,
+      S.label("Fire", [FIRE, 0.9, 0], 0.7),
+      S.label("Heat light", [FIRE + 1.8, 1.4, 0], 0.7),
+    );
     const launch = (n) => {
       const a = (rnd() - 0.5) * 1.3,
         b = (rnd() - 0.5) * 1.3;
@@ -398,12 +436,14 @@ SIMS["heat-moves"] = {
       hand.scale.setScalar(1.3);
       cardMesh.position.set((FIRE + handX()) / 2, 0.1, 0);
       cardMesh.visible = card;
+      cardName.visible = card;
+      cardName.position.set((FIRE + handX()) / 2, 2.3, 0);
     };
     const showRad = (dt, t) => {
       const target = Math.min(48, 33 + 7 * lit());
       skin = S.calm ? target : skin + (target - skin) * (1 - Math.exp(-dt / 3));
       handMat.color.copy(col.copy(skinBase).lerp(burn, Math.min(1, (skin - 33) / 15)));
-      handName.position.set(handX(), 1.9, 0);
+      handName.position.set(handX(), 3.1, 0);
       handName.userData.set(`Hand ${skin.toFixed(1)}°C`);
       radFlame.userData.size(heat, t);
       const stop = card ? (FIRE + handX()) / 2 : handX() - 0.1;
@@ -424,7 +464,7 @@ SIMS["heat-moves"] = {
         photonPos.set([px[n], py[n], pz[n]], n * 3);
       }
       photons.geometry.attributes.position.needsUpdate = true;
-      airDots.visible = air;
+      airDots.visible = airName.visible = air;
       for (let n = 0; n < NA; n++) {
         ax[n] += (rnd() - 0.5) * 0.06;
         ay[n] += (rnd() - 0.5) * 0.06;
@@ -433,7 +473,7 @@ SIMS["heat-moves"] = {
       airDots.geometry.attributes.position.needsUpdate = true;
     };
     const wordsRad = () =>
-      `Heat from the fire reaches your hand as light you cannot see, as well as light you can (little orange dots here). It crosses the gap by itself: it does not need air, and it is how the Sun's heat crosses empty space to us. Further away, the same light spreads out over a bigger area, so less of it lands on the hand. A card in the way catches it. (The hand is held beside the fire, not above it, so rising hot air is not the cause. The dots are drawn slow; real light is far faster.)`;
+      `Orange dots show heat light crossing the gap to the hand, with no air needed: the Sun's heat crosses space this way. ${card ? "The card catches it." : "Further away, it spreads thinner."} Dots drawn slow.`;
     S.slider("Hand distance", [0.5, 3, 1.5, 0.1], " m", (v) => {
       dist = v;
       placeHand();
@@ -459,8 +499,9 @@ SIMS["heat-moves"] = {
       heatShow(keep.conv, m === "conv");
       heatShow(keep.rad, m === "rad");
       const [x, y, z, d] = views[m];
-      S.orbit.target.set(x, y, z);
-      camera.position.set(x, y + 1.2, z + d);
+      const lift = 0.145 * d; // the action sits in the top part of the picture, clear of the text panel
+      S.orbit.target.set(x, y - lift, z);
+      camera.position.set(x, y - lift + 1.2, z + d);
       S.say(words());
     };
     S.orbit.minDistance = 5;
@@ -605,21 +646,22 @@ SIMS["roller-coaster"] = {
         new T.CylinderGeometry(0.025, 0.025, 1, 6),
         new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.5 }),
       ),
-      cartName = S.label("Cart", [0, 0, 0], 0.7);
-    scene.add(pole);
+      cartName = S.label("Cart + riders", [0, 0, 0], 0.8),
+      heightName = S.label("Height", [0, 0, 0], 0.8);
+    scene.add(pole, S.label("Track", [5.2, 5, 0], 0.9), S.label("Ground", [7.4, -0.55, 0], 0.8));
 
     // the energy bars under the track, each as long as its share of the starting energy
     const BAR = 9,
       ROWS = [
-        ["Stored", 0x35b36b, -1.2],
-        ["Moving", 0xf08a24, -1.9],
-        ["Heat", 0xd8342c, -2.6],
-        ["Total", 0x8aa0d0, -3.3],
+        ["Stored energy", 0x35b36b, -0.9],
+        ["Moving energy", 0xf08a24, -1.4],
+        ["Heat energy", 0xd8342c, -1.9],
+        ["Total energy", 0x8aa0d0, -2.4],
       ],
       bars = ROWS.map(([name, color, y]) => {
-        const m = new T.Mesh(new T.BoxGeometry(1, 0.4, 0.4), new T.MeshStandardMaterial({ color }));
+        const m = new T.Mesh(new T.BoxGeometry(1, 0.3, 0.4), new T.MeshStandardMaterial({ color }));
         scene.add(m);
-        return { m, y, name, label: S.label(name, [-4.6, y, 0], 0.7) };
+        return { m, y, name, label: S.label(name, [-5.2, y, 0], 0.8) };
       });
     const showEnergy = () => {
       const p = track.at(s),
@@ -629,7 +671,7 @@ SIMS["roller-coaster"] = {
         const len = Math.max(0.001, (parts[i] / (e0 || 1)) * BAR);
         b.m.scale.x = len;
         b.m.position.set(-3 + len / 2, b.y, 0);
-        b.label.userData.set(numbers ? `${b.name} ${toKJ(parts[i]).toFixed(1)} kJ` : b.name);
+        b.label.userData.set(numbers ? `${b.name.split(" ")[0]} ${toKJ(parts[i]).toFixed(1)} kJ` : b.name);
       });
     };
     const put = () => {
@@ -640,6 +682,8 @@ SIMS["roller-coaster"] = {
       pole.scale.y = Math.max(0.001, p.y);
       pole.position.set(p.x, p.y / 2, 0);
       cartName.position.set(p.x, p.y + 1.1, 0);
+      heightName.visible = p.y > 1.4;
+      heightName.position.set(p.x + 1.1, p.y / 2, 0);
       showEnergy();
     };
     const hold = () => {
@@ -674,16 +718,15 @@ SIMS["roller-coaster"] = {
       put();
     };
     const words = () => {
-      const p = track.at(s),
-        h = Math.round(p.y * SCALE),
-        note = ` (Simplified: the cart slides and does not spin wheels, the air does not push back, and the heat is shared by the track, the wheels and the air.)`;
+      const h = Math.round(track.at(s).y * SCALE),
+        note = " Simplified model.";
       if (held)
-        return `The cart is held ${h} m up. Up here it holds stored energy, because of its height. Press Let go and watch the bars.${S.calm ? " Then press Roll a little, again and again, to move it." : ""}${note}`;
+        return `The cart is held ${h} m up, full of stored energy (green). Press Let go and watch the bars.${S.calm ? " Then press Roll a little, again and again." : ""}`;
       if (rub === 0 && heatE <= 0.02 * e0)
-        return `No rubbing at all: the stored energy turns into moving energy going down, and back into stored energy going up. Stored + moving always make the same total, so the cart climbs back to the height it started at.${note}`;
+        return `No rubbing: stored energy (green) turns into moving energy (orange) and back, so the cart climbs back to its start height. Total never changes.${note}`;
       if (!going)
-        return `The cart has stopped. All the energy it began with, from your pull up the hill, ended up as heat. The total did not change. It only changed form.${note}`;
-      return `Down the hill, stored energy (green) becomes moving energy (orange). Up the next hill it turns back. Rubbing makes heat (red) that does not turn back, so each climb ends a little lower. Look at the Total bar: it stays the same length, because energy is not lost, only changed into other kinds.${note}`;
+        return `The cart has stopped. All its energy became heat (red). The total did not change: it only changed form.${note}`;
+      return `Down the hill, green turns into orange; up the next hill it turns back. Rubbing makes heat (red) that does not turn back. Total stays the same.${note}`;
     };
     S.slider("Pull the cart up", [0.15, 1, 1, 0.01], "", (x) => {
       share = x;
@@ -722,8 +765,8 @@ SIMS["roller-coaster"] = {
       numbers = on;
       if (e0) showEnergy();
     });
-    camera.position.set(0.3, 3, 18);
-    S.orbit.target.set(0.3, 1.2, 0);
+    camera.position.set(0.3, 2.0, 22);
+    S.orbit.target.set(0.3, 0, 0);
     S.orbit.minDistance = 8;
     S.orbit.maxDistance = 30;
     going = !S.calm;
@@ -762,6 +805,7 @@ SIMS["water-cycle"] = {
       store = 0, // how much water is waiting in the cloud
       runoff = 0, // rain that has landed and is on its way to the river
       showVapour = true,
+      vapourName,
       acc = [0, 0, 0],
       sayAt = 0;
     S.ambient.intensity = 1.1;
@@ -963,25 +1007,29 @@ SIMS["water-cycle"] = {
     const draw = () => {
       cloud.scale.setScalar(Math.min(1.5, 0.35 + store / 45));
       for (const p of [vap, rain, flow]) p.pts.geometry.attributes.position.needsUpdate = true;
-      vap.pts.visible = showVapour;
+      vap.pts.visible = vapourName.visible = showVapour;
       sunGlow.scale.setScalar(0.8 + heat * 0.7);
     };
 
-    S.label("Sun", [-6.5, 9, -2], 0.7);
-    S.label("Sea", [-6.5, 0.7, 2.4], 0.7);
-    S.label("1 Evaporation", [-4.6, 2.2, 0], 0.7);
-    S.label("2 Condensation", [2.3, 7.7, 0], 0.7);
-    S.label("3 Rain", [5.4, 4.6, 1.2], 0.7);
-    S.label("4 River", [-0.9, 1.1, 1.7], 0.7);
+    S.label("Sun", [-6.5, 9, -2], 0.95);
+    S.label("Sea", [-6.5, 0.7, 2.4], 0.95);
+    S.label("Hill", [3.4, 3.6, 0], 0.95);
+    S.label("Cloud", [5.3, 6.5, 0], 0.95);
+    S.label("Palm trees", [-1.2, 3, 3], 0.9);
+    vapourName = S.label("Vapour", [-5.8, 3.4, 0], 0.95);
+    S.label("1 Evaporation", [-4.6, 2.2, 0], 0.95);
+    S.label("2 Condensation", [2.3, 7.7, 0], 0.95);
+    S.label("3 Rain", [5.4, 4.6, 1.2], 0.95);
+    S.label("4 River", [-0.9, 1.1, 1.7], 0.95);
 
     const words = () => {
       const first =
         heat < 0.05
-          ? "With no Sun, almost no water leaves the sea, the cloud empties and the rain stops."
+          ? "No Sun: almost no water leaves the sea, so the cloud empties and the rain stops."
           : store > 6
-            ? "The Sun warms the sea and water goes up as invisible vapour (the pale dots). High up it cools and becomes tiny drops of liquid water, and the drops make the cloud (not vapour!). When the cloud is heavy, rain falls on the hill and runs down the river back to the sea."
-            : "The Sun warms the sea and water goes up as invisible vapour (the pale dots). High up it cools and turns into tiny drops that gather into a cloud. Wait for the cloud to grow, then it rains.";
-      return `${first} Rain water is fresh: the salt stays in the sea. (The real journey has many more routes: plants, snow, water under the ground. Water waits for days in clouds and for thousands of years in the sea, so it is not one neat circle. Drawn small, and the vapour dots are only for us: the real vapour cannot be seen.)`;
+            ? "The Sun lifts water from the sea as vapour (pale dots) that cools into cloud drops. The heavy cloud rains on the hill and the river runs back to the sea."
+            : "The Sun lifts water from the sea as vapour (pale dots) that cools into a cloud. Wait for it to grow, then it rains.";
+      return `${first} Real vapour is invisible; the dots are only for us.`;
     };
     S.slider("Sunshine (heat)", [0, 1, 0.6, 0.05], "", (v) => {
       heat = v;
@@ -996,8 +1044,8 @@ SIMS["water-cycle"] = {
         },
       ],
     ]);
-    camera.position.set(0.5, 6.5, 15.5);
-    S.orbit.target.set(0.5, 3.2, 0);
+    camera.position.set(0.5, 5.6, 18.2);
+    S.orbit.target.set(0.5, 1.9, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 26;
     for (let i = 0; i < 700; i++) live(0.05); // the cycle is already going at the start
@@ -1327,14 +1375,17 @@ SIMS["monsoon"] = {
       scene.add(a);
       return a;
     });
-    const airName = S.label("", [monsoonX(80), 2.3, monsoonZ(22)], 0.6),
-      monthName = S.label("", [0, 0.2, monsoonZ(35.4)], 0.8),
-      tempName = S.label("", [0, 0.2, monsoonZ(1)], 0.7);
-    S.label("Arabian Sea", [monsoonX(67), 0.2, monsoonZ(11)], 0.6);
-    S.label("Bay of Bengal", [monsoonX(89), 0.2, monsoonZ(12)], 0.6);
-    S.label("Indian Ocean", [monsoonX(80), 0.2, monsoonZ(4.5)], 0.6);
-    S.label("Himalaya", [monsoonX(88), 1.4, monsoonZ(30.4)], 0.6);
-    S.label("Western Ghats", [monsoonX(68.5), 0.6, monsoonZ(17.5)], 0.6);
+    const airName = S.label("", [monsoonX(80), 2.3, monsoonZ(22)], 0.85),
+      monthName = S.label("", [0, 0.2, monsoonZ(35.4)], 1.1),
+      tempName = S.label("", [monsoonX(71), 0.3, monsoonZ(31.2)], 1.2),
+      windName = S.label("", [monsoonX(72), 0.5, monsoonZ(6.5)], 0.85),
+      rainName = S.label("Rain (blue)", [monsoonX(92), 0.8, monsoonZ(25)], 0.85);
+    S.label("Arabian Sea", [monsoonX(66), 0.2, monsoonZ(11)], 0.85);
+    S.label("Bay of Bengal", [monsoonX(90), 0.2, monsoonZ(12)], 0.85);
+    S.label("Indian Ocean", [monsoonX(80), 0.2, monsoonZ(4)], 0.85);
+    S.label("Himalaya", [monsoonX(86), 1.4, monsoonZ(30.4)], 0.85);
+    S.label("Western Ghats", [monsoonX(68.5), 0.6, monsoonZ(17.5)], 0.85);
+    S.label("India", [monsoonX(78.5), 0.2, monsoonZ(15.5)], 0.85);
 
     // rain drops falling where the rain is
     const rain = new T.Points(
@@ -1372,20 +1423,16 @@ SIMS["monsoon"] = {
 
     const words = () => {
       const [ws, ww] = monsoonWeights(day),
-        [landT, seaT] = monsoonTemps(day),
         month = MONSOON_MONTHS[Math.floor((day / 30.4) % 12)],
         front = day < 150 ? 0 : day < 189 ? 8 + ((day - 150) / 39) * 26 : 99,
         reach = front > 30 ? "all across India" : `as far north as about ${Math.round(front)}° N`;
-      let main;
       if (ws > 0.6)
-        main = `The wind has turned round. It now blows from the south-west across the warm sea, and bends to the right because the Earth is turning. It carries a lot of water. When it meets the Western Ghats it is pushed up, cools, and the water falls as rain on the sea side. The far side stays much drier. ${day < 189 ? `The rain is spreading north: so far ${reach}.` : "The rain has covered most of the land."} In the north-east it bends west along the Ganga plains.`;
-      else if (ww > 0.6)
-        main = `The land (${Math.round(landT)}°C) is cooler than the sea (${Math.round(seaT)}°C). Cool, dry air sinks over the land and blows out to sea from the north-east. Most of India is dry now. But on its way over the Bay of Bengal this wind picks up water, so the south-east coast (Tamil Nadu, Chennai) gets rain in October to December.`;
-      else if (ws > 0.05)
-        main = `The monsoon is leaving. The rain moves south and the winds grow weak. Soon the winds will turn the other way.`;
-      else
-        main = `The land (${Math.round(landT)}°C) warms faster than the sea (${Math.round(seaT)}°C), so air over the land rises (red arrow). Winds are weak and changing, and it is hot and mostly dry. The wet wind has not come yet. It arrives in June, when the belt of rain moves north.`;
-      return `${month}. ${main} Blue arrows are wet wind from the sea, tan arrows are dry wind from the land, and blue patches show rain (darker is heavier). (A simple picture. Left out: swirling winds, wet spells and dry breaks, different dates each year, the part played by the Himalaya, Tibet and the Pacific. Scientists still discuss whether the monsoon is just a giant sea breeze. Many also point to the moving belt of rain.)`;
+        return `${month}: wet wind from the south-west rises over the Western Ghats and rains on their sea side; the far side stays dry. ${day < 189 ? `The rain has spread ${reach}.` : "Rain covers most of India."} Simplified picture.`;
+      if (ww > 0.6)
+        return `${month}: the land is cooler than the sea, so dry wind blows out to sea and most of India is dry. Over the Bay of Bengal it picks up water: the south-east coast (Chennai) gets rain in October to December.`;
+      if (ws > 0.05)
+        return `${month}: the monsoon is leaving. The rain moves south and the winds weaken, soon to turn round.`;
+      return `${month}: the land warms faster than the sea, so air over the land rises (red arrows). It is hot and mostly dry; the wet wind comes in June.`;
     };
     const update = () => {
       paintMap();
@@ -1398,6 +1445,9 @@ SIMS["monsoon"] = {
         a.setColor(diff >= 0 ? 0xff5a3c : 0x4a8cff);
       });
       airName.userData.set(diff >= 0 ? "Warm air rises" : "Cool air sinks");
+      const [ws, ww] = monsoonWeights(day);
+      windName.userData.set(ws >= ww ? "Blue: wet wind" : "Tan: dry wind");
+      rainName.visible = rainGrid.some((r) => r > 0.5);
       monthName.userData.set(MONSOON_MONTHS[Math.floor((day / 30.4) % 12)]);
       tempName.userData.set(`Land ${Math.round(landT)}°C · Sea ${Math.round(seaT)}°C`);
       showWind(0);
@@ -1422,8 +1472,8 @@ SIMS["monsoon"] = {
         },
       ],
     ]);
-    camera.position.set(0, 12, 10.5);
-    S.orbit.target.set(0, 0, 0.4);
+    camera.position.set(0, 16.6, 19.6);
+    S.orbit.target.set(0, 0, 5);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 24;
     for (let i = 0; i < 40; i++) fall(0.2);
