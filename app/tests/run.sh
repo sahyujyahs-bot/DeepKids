@@ -35,6 +35,8 @@ node "$ROOT/app/tests/synced.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/othertrack.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/newlooks.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/seg.js" http://127.0.0.1:8777/app.html
+for w in 360 820 1440; do W=$w node "$ROOT/app/tests/reach.js" http://127.0.0.1:8777/app.html; done
+W=320 node "$ROOT/app/tests/pagefit.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/sizes.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/wide.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/refresher.js" http://127.0.0.1:8777/app.html
