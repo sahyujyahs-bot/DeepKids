@@ -52,9 +52,19 @@ const { chromium } = require("playwright");
       names.forEach(addInterest);
       const gap = (id) => Math.abs(+id.split(".L")[1] - S.levels.sci),
         sci = (id) => id.startsWith("sci."),
-        picks = [];
-      const best = (why) => Math.min(...ixUnits(why).filter(sci).map(gap));
-      for (let d = 0; d < 60; d++) picks.push(...uwPicksFresh(dayNo + d, !d));
+        picks = [],
+        far = [];
+      // two a day, each turned down once seen: each is at the nearest level its interest still has
+      for (let d = 0; d < 40; d++) {
+        const seen = [S.ux.board?.idea, ...uwPicks().map((x) => x.id), ...uxNo()],
+          left = names.map((t) => ixUnits(t).filter((id) => sci(id) && !seen.includes(id)));
+        uwPicks(dayNo + 1).forEach((x) => {
+          picks.push(x);
+          if (sci(x.id) && gap(x.id) && !left.some((L) => L.includes(x.id) && gap(x.id) === Math.min(...L.map(gap))))
+            far.push(x.why + ": " + x.id);
+          uxNo().push(x.id);
+        });
+      }
       const tagged = (id) => uwUnit({ id, why: "" }, 0).includes("hightag");
       const L = (t) =>
         intSt()
@@ -63,19 +73,19 @@ const { chromium } = require("playwright");
       // everything at the child's level done: the next level comes
       Object.keys(DATA.units).forEach((id) => sci(id) && !gap(id) && uxNo().push(id));
       return {
-        far: picks.filter((x) => sci(x.id) && gap(x.id) !== best(x.why)).map((x) => x.why + ": " + x.id),
-        whys: new Set(picks.map((x) => x.why)).size,
+        far,
+        unserved: names.filter((t) => !picks.some((x) => ixUnits(t).includes(x.id))),
         tags: Object.keys(DATA.units).filter((id) => sci(id) && tagged(id) !== +id.split(".L")[1] > S.levels.sci),
         lost: Object.keys(DATA.units).filter(
           (id) => sci(id) && !Object.values(DATA.interests).some((m) => m.u.includes(id)),
         ),
         light: L("Light & Shadows"),
         photo: L("Photography"),
-        next: uwPicksFresh(dayNo + 1, false).map((x) => gap(x.id)),
+        next: uwPicks(dayNo + 1).map((x) => gap(x.id)),
       };
     }, names);
     if (r.far.length) bad.push(`level ${lv}: Today passed over a nearer unit: ${r.far.slice(0, 4)}`);
-    if (r.whys < names.length) bad.push(`level ${lv}: only ${r.whys} of ${names.length} interests were served`);
+    if (r.unserved.length) bad.push(`level ${lv}: interests not served: ${r.unserved}`);
     if (r.tags.length) bad.push(`level ${lv}: the higher level tag is wrong on ${r.tags.slice(0, 4)}`);
     if (r.lost.length) bad.push("units with no interest in interest_units.json: " + r.lost);
     if (!r.next.length || r.next.some((g) => !g)) bad.push(`level ${lv}: after that level, gaps ${r.next}`);
@@ -106,7 +116,7 @@ const { chromium } = require("playwright");
       S.chosen = [];
       S.interests = [];
       ["Quantum Physics", "Prehistoric Life"].forEach(addInterest);
-      ui.shuf = (ui.shuf || 0) + 1;
+      uxSt().board = null;
       const out = [],
         look = (where, sel) => {
           const T = [...document.querySelectorAll(sel + " .hightag")].filter((e) => e.offsetParent);

@@ -115,7 +115,7 @@ function mbCard(b) {
     id = "mb-" + b.id,
     busy = ui.mbBusyId === b.id && ui.mbBusy,
     done = (k) => (k === "lessons" ? b.lessons?.length : o[k]);
-  return `<section class="card mbcard ${subjClass(b.subj)}"><div class="mbhead"><h3>${esc(b.title)}</h3><span class="pill">${SUBJ[b.subj]} · Class ${b.level}</span></div>
+  return `<section class="card mbcard ${subjClass(b.subj)}"><div class="mbhead"><h3>${esc(b.title)}</h3><span class="pill">${SUBJ[b.subj]} · ${lvlWord()} ${b.level}</span></div>
       ${b.err ? `<p class="sm note">${esc(b.err)}</p>` : ""}
       ${busy ? `<div class="mbusy" role="status"><span><i></i><i></i><i></i></span>${esc(ui.mbBusy)}<small>This can take a minute. You can leave this page; it keeps going.</small></div>` : ""}
       ${
@@ -202,7 +202,7 @@ function myBooksTab() {
       .map((s) => `<option value="${s}" ${s === subj ? "selected" : ""}>${SUBJ[s]}</option>`)
       .join("")}</select></div>
     <div class="field"><label for="mbLevel">Class</label><select class="inp" id="mbLevel">${[1, 2, 3, 4, 5]
-      .map((l) => `<option value="${l}" ${l === (S.levels?.[subj] || 3) ? "selected" : ""}>Class ${l}</option>`)
+      .map((l) => `<option value="${l}" ${l === (S.levels?.[subj] || 3) ? "selected" : ""}>${lvlWord()} ${l}</option>`)
       .join("")}</select></div></div>
     <div class="field"><label>What would you like to do with it?</label><div class="row chips">${Object.entries(MB_DO)
       .map(
@@ -626,12 +626,10 @@ function mbLessonNotes(u) {
 // the DeepKids units that match a lesson's topic, under the lesson
 function mbLessonUnits(u) {
   const b = mbBook(u.k.split("|")[1]),
-    L = topicHits([u.title, ...(b?.topics || [])].join(" "), 1, 12)
-      .filter((x) => x.k.startsWith("unit|"))
-      .slice(0, 5)
-      .map((x) => ({ id: x.k.slice(5) }));
+    L = topicHits([u.title, ...(b?.topics || [])].join(" "), 1, 20).filter((x) => x.k.startsWith("unit|")),
+    G = levelGroups(L).map(([k, t, U]) => [k, t, U.map((x) => fxUnitBtns([{ id: x.k.slice(5) }]))]);
   return L.length
-    ? `<section class="card fxnew"><span class="eyebrow">Units on this topic</span>${fxUnitBtns(L)}</section>`
+    ? `<section class="card fxnew"><span class="eyebrow">Units on this topic</span>${hitFolds("mbu", G)}</section>`
     : "";
 }
 // IAm teaches a lesson the way he teaches a unit: each part of the lesson is a part of his Main flow, in order, so the

@@ -55,7 +55,7 @@ const { chromium } = require("playwright");
   ]) {
     for (const shuf of [0, 1, 2]) {
       const p = await open({ ...base, ...extra });
-      await p.evaluate(`ui.shuf = ${shuf}; render()`);
+      await p.evaluate(`uxSt().step = { date: today, n: ${shuf} }; render()`);
       const before = await titles(p);
       const n = await p.evaluate("document.querySelectorAll('.uw .likebtn').length");
       for (let i = 0; i < n; i++) {

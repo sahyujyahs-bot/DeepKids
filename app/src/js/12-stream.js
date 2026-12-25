@@ -1137,7 +1137,7 @@ function strmGo(id) {
 function strmIdea(B) {
   const U = strmUnits(B);
   return U.length
-    ? `<div class="card"><span class="eyebrow">The idea behind this</span><div class="col">${U.map((id) => `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">A unit to learn from · Class ${id.split(".L")[1]}</span></span></button>`).join("")}</div></div>`
+    ? `<div class="card"><span class="eyebrow">The idea behind this</span><div class="col">${U.map((id) => `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">A unit to learn from · ${uwLvl(id)}</span></span></button>`).join("")}</div></div>`
     : "";
 }
 // what a build needs as a prep item: the same one in the prep lists, the shopping list and on the build's own page

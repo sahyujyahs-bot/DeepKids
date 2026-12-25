@@ -17,10 +17,10 @@ const subjStays = (board, boards, s) => subjOpen(board, boards, s) || !!S.extra?
 const BOARD_BANDS = {
   nios: {
     bands: [
-      { from: 1, to: 3, item: 3 },
-      { from: 4, to: 5, item: 5 },
+      { name: "Level A", from: 1, to: 3, item: 3 },
+      { name: "Level B", from: 4, to: 5, item: 5 },
     ],
-    note: "NIOS teaches in levels, not classes. Level A is the same as Class 3 (children join from age 7) and Level B the same as Class 5 (from age 9). We use Level A for Classes 1 to 3 and Level B for Classes 4 and 5.",
+    note: "NIOS teaches in two levels, not year by year. Level A covers Classes 1 to 3 (children join from age 7), and Level B covers Classes 4 and 5 (from age 9).",
   },
 };
 // what a board has for a subject: its chapters, and how many have a full day plan or a DeepKids lesson to teach from

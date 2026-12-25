@@ -80,7 +80,7 @@ function boardDoneItems() {
         ty: "proj",
         u: null,
         title: e.title,
-        date: e.closedAt || e.start,
+        date: e.end || e.start,
         sub: "Daily check-in" + (e.topic ? " · " + e.topic : ""),
       }),
     );
@@ -378,9 +378,10 @@ function onTrackView() {
       const pc = (n) => Math.round((100 * n) / U.length),
         bar = (cls, label, n) =>
           `<div class="trkline ${cls}"><span class="xs">${label}</span><div class="trkbar"><i style="width:${Math.max(pc(n), n ? 3 : 0)}%"></i></div><b class="sm">${n} of ${U.length}</b></div>`;
-      return `<div class="trow2 ${subjClass(s)}"><div class="row" style="justify-content:space-between"><b>${SUBJ[s]} · Class ${DATA.levels[S.levels[s]].cls}</b><span class="trkchip ${gap < 0 ? "behind" : gap > 0 ? "ahead" : "even"}">${gap < 0 ? `${-gap} behind` : gap > 0 ? `${gap} ahead` : "On track"}</span></div>
+      return `<div class="trow2 ${subjClass(s)}"><div class="row" style="justify-content:space-between"><b>${SUBJ[s]} · ${esc(levelSay(s))}</b><span class="trkchip ${gap < 0 ? "behind" : gap > 0 ? "ahead" : "even"}">${gap < 0 ? `${-gap} behind` : gap > 0 ? `${gap} ahead` : "On track"}</span></div>
+       ${pathCard(s)}
        ${bar("done", `${esc(S.child || "Your child")} has done`, done)}${bar("school", "A school would have done by now", exp)}
-       <p class="xs muted">The total is the ${U.length} topics of this class's syllabus. Topics you add yourself are extras: they are counted below and never change this total.</p>
+       <p class="xs muted">The total is the ${U.length} ${onBoardTrack() ? "topics of this class's syllabus" : "lessons of this level that school boards also teach"}. Topics you add yourself are extras: they are counted below and never change this total.</p>
        ${catchUp.length ? `<details><summary class="sm">To catch up: ${catchUp.length} topic${catchUp.length > 1 ? "s" : ""}</summary>${catchUp.map((u) => `<div class="row catchrow"><button class="plain ylrow" data-act="chapter" data-k="${u.k}">${esc(chT(u))}</button><button class="btn xs soft" data-act="catchup" data-s="${s}" data-ks="${u.k}">Do next</button></div>`).join("")}<button class="btn sm" data-act="catchup" data-s="${s}" data-ks="${esc(catchUp.map((u) => u.k).join("~"))}">Queue all ${catchUp.length} first</button></details>` : ""}
        ${extras.length ? `<details><summary class="sm">Extra topics done: ${extras.length}</summary>${extras.map((u) => `<button class="plain ylrow" data-act="chapter" data-k="${u.k}">✓ ${esc(chT(u))}</button>`).join("")}</details>` : ""}</div>`;
     })
@@ -1376,16 +1377,7 @@ const BOARDN = {
   nios: "NIOS Open Basic Education",
   waldorf: "Waldorf (Steiner) education",
 };
-const lvN = (b, l) =>
-  b === "nios"
-    ? l === 3
-      ? "Level A (≈ Class 3)"
-      : l === 5
-        ? "Level B (≈ Class 5)"
-        : "Level " + l
-    : b === "cambridge"
-      ? `Stage ${l} (≈ Class ${l})`
-      : `Class ${l}`;
+const lvN = (b, l) => (b === "cambridge" ? `Stage ${l} (≈ Class ${l})` : classSay(b, l));
 function chScore(u) {
   const k = u.k,
     P = u.c?.p,
@@ -1616,7 +1608,7 @@ function transcriptDoc() {
         .join(", ") || "DeepKids",
     ),
   )}${row("Period of home learning", D.from ? esc(fmt(D.from) + " to " + fmt(D.to)) : "")}</table>
-  <h2>Summary</h2><table><tr><th>Subject</th><th>Level working at</th><th>Chapters finished</th><th>Chapters started</th><th>Study time</th><th>Score</th><th>Grade</th></tr>${D.subs.map((x) => `<tr><td>${esc(SUBJ[x.s])}</td><td>${x.level ? "Level " + x.level + " (≈ Class " + x.level + ")" : "—"}</td><td>${x.L.filter((c) => c.fin).length}</td><td>${x.L.filter((c) => !c.fin).length}</td><td>${hmin(x.mins)}</td><td>${x.score ?? "—"}</td><td>${x.grade || "—"}</td></tr>`).join("")}</table>
+  <h2>Summary</h2><table><tr><th>Subject</th><th>Level working at</th><th>Chapters finished</th><th>Chapters started</th><th>Study time</th><th>Score</th><th>Grade</th></tr>${D.subs.map((x) => `<tr><td>${esc(SUBJ[x.s])}</td><td>${x.level ? esc(levelSay(x.s, x.level)) + (onBoardTrack() ? "" : ` (≈ Class ${x.level})`) : "—"}</td><td>${x.L.filter((c) => c.fin).length}</td><td>${x.L.filter((c) => !c.fin).length}</td><td>${hmin(x.mins)}</td><td>${x.score ?? "—"}</td><td>${x.grade || "—"}</td></tr>`).join("")}</table>
   <p class="sm">Study days: ${D.ds.length} · Total study time: ${hmin(D.mins)} · Worksheets finished: ${D.ws} · Quiz questions answered: ${D.qz} · Projects and experiments finished: ${D.proj} · Work samples kept: ${D.ups}</p>
   <h2>Coverage by board and level</h2><p class="sm muted">Share of each board's chapters covered at each level. "By equivalent" counts Science chapters of a board whose ideas were all covered through another board's chapters.</p>${D.subs.map((x) => `<h3>${esc(SUBJ[x.s])}</h3><table><tr><th>Board</th><th>Level reached</th><th>Level 1</th><th>Level 2</th><th>Level 3</th><th>Level 4</th><th>Level 5</th></tr>${x.boards.map((B) => `<tr><td>${esc(BOARDN[B.b])}</td><td>${B.reached ? esc(lvN(B.b, B.reached)) : B.working ? "Working on " + esc(lvN(B.b, B.working)) : "Not begun"}</td>${[1, 2, 3, 4, 5].map((l) => `<td>${covCell(B.lv[l])}</td>`).join("")}</tr>`).join("")}</table>`).join("")}
   <h2>Chapters studied</h2>${
@@ -1814,26 +1806,13 @@ function jPart(p) {
   }
   return h;
 }
-// the units planned for a day, whatever the track: a family's lessons, or for Unschooling the day's picks and what is going
-function prepLessons(d) {
-  const side = sideSessions(d);
-  if (!S.unschool)
-    return [
-      ...lessonsOn(d)
-        .filter((l) => !l.done)
-        .map((l) => ({ u: l.u, s: l.s, n: l.n || 1, tot: l.tot })),
-      ...side.map((x) => ({ u: x.u, s: x.subj, n: 1, tot: 1 })),
-    ];
-  const o = Math.round((parse(d) - parse(today)) / 864e5),
-    ids = [...new Set([...(o === 0 ? uwGoingIds().slice(0, 2) : []), ...uwDay(dayNo + o).map((p) => p.id)])];
-  return [
-    ...ids.flatMap((id) => {
-      const u = unitBy("unit|" + id);
-      return u ? [{ u, s: id.split(".")[0], n: 1, tot: 1 }] : [];
-    }),
-    ...side.map((x) => ({ u: x.u, s: x.subj, n: 1, tot: 1 })),
-  ];
-}
+// the units planned for a day, whatever the track
+const prepLessons = (d) => [
+  ...lessonsOn(d)
+    .filter((l) => !l.done)
+    .map((l) => ({ u: l.u, s: l.s, n: l.n || 1, tot: l.tot })),
+  ...sideSessions(d).map((x) => ({ u: x.u, s: x.subj, n: 1, tot: 1 })),
+];
 // what to read, gather and buy for the lessons planned today and tomorrow
 function learnItems() {
   const out = [],
@@ -1966,7 +1945,7 @@ function jsubView() {
   const logs = S.log.filter((l) => l.subj === s),
     Qs = quotes((u) => u.subj === s),
     W = workOf().filter((w) => unitBy(w.k)?.subj === s);
-  let h = `<section class="chero ${subjClass(s)}" style="min-height:140px"><span class="eyebrow">${lvlLabel(S.levels[s])}</span><h1>${pctTxt(x.pct)} of this level</h1><p>${x.completed} chapters finished · ${x.learning} started · ${x.parts} of ${x.allParts} parts done${logs.length ? ` · last on ${fmt(logs[0].date)}` : ""}</p>${sblob(s, "happy", "mascot sway")}</section>`;
+  let h = `<section class="chero ${subjClass(s)}" style="min-height:140px"><span class="eyebrow">${esc(levelSay(s))}</span><h1>${pctTxt(x.pct)} of this level</h1><p>${x.completed} chapters finished · ${x.learning} started · ${x.parts} of ${x.allParts} parts done${logs.length ? ` · last on ${fmt(logs[0].date)}` : ""}</p>${sblob(s, "happy", "mascot sway")}</section>`;
   h += `<section class="card"><h3 class="heading">How well</h3>${(() => {
     let ans = 0,
       tot = 0,
@@ -2015,7 +1994,7 @@ function jsubView() {
         w = wsStats(u),
         ts = u.c?.x ? chapterTasks(u) : null,
         open = ui.jopen === u.k;
-      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board]} · Class ${DATA.levels[u.level].cls} · L${u.level}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${upGrid(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
+      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board]} · ${lvlOf(u)}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${upGrid(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
     })
     .join("")}</div></section>`;
   const c = collate(s);

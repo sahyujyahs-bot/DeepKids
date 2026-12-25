@@ -333,7 +333,8 @@ p {
 nav.nav {
   position: fixed;
   z-index: 25;
-  inset: auto 0 0;
+  /* --cookie: the height of the cookie notice while it is up (web/src/consent.js) */
+  inset: auto 0 var(--cookie, 0px);
   display: flex;
   gap: 2px;
   /* the bar reaches both edges and the bottom of the screen; on a tablet its buttons keep together in the middle */
@@ -1881,7 +1882,7 @@ dialog.mini::backdrop {
 .toast {
   position: fixed;
   left: 50%;
-  bottom: calc(98px + env(safe-area-inset-bottom, 0));
+  bottom: calc(98px + var(--cookie, 0px) + env(safe-area-inset-bottom, 0));
   transform: translateX(-50%);
   z-index: 80;
   background: var(--ink);
@@ -2515,22 +2516,10 @@ dialog.mini::backdrop {
     0 0 0 2px var(--good),
     var(--shadow) !important;
 }
-.qrow {
-  display: grid;
-  grid-template-columns: 30px 1fr auto;
-  gap: 10px;
-  align-items: center;
-  padding: 10px 12px;
-  border-radius: 18px;
-  background: color-mix(in srgb, var(--c) 18%, var(--surface));
-}
 .qn {
   font: var(--t-subheading);
   color: color-mix(in srgb, var(--c) 60%, var(--ink));
   text-align: center;
-}
-.qrow .plain {
-  text-align: left;
 }
 .hello {
   display: flex;
@@ -3883,6 +3872,24 @@ button.card:active,
   gap: 8px;
   padding: 0 14px 14px;
 }
+.hits {
+  display: grid;
+  gap: 8px;
+}
+/* search results stand side by side where there is room */
+.hits .mbody {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+}
+.hits .mfold .mfold {
+  grid-column: 1 / -1;
+}
+.hits .findrow {
+  margin: 0;
+  align-content: start;
+}
+.hits .topic > .row {
+  padding: 0 12px 12px;
+}
 /* a piece of the family's own material */
 .mbhead {
   display: grid;
@@ -4944,7 +4951,7 @@ input.fxin {
 .fxfab {
   position: fixed;
   right: 12px;
-  bottom: calc(env(safe-area-inset-bottom, 0) + 80px);
+  bottom: calc(env(safe-area-inset-bottom, 0) + var(--cookie, 0px) + 80px);
   z-index: 50;
   border: 0;
   padding: 0;
@@ -9311,7 +9318,7 @@ select.inp {
 /* sign-up: pick-one rows with a clear tick, and the Continue button always in view */
 .obnav {
   position: fixed;
-  bottom: 0;
+  bottom: var(--cookie, 0px);
   left: 0;
   right: 0;
   /* the button lines up with the right edge of the questions above it */
@@ -9869,7 +9876,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 /* the interests bar: sits above the menu while the board scrolls, and opens the list */
 .uwbar {
   position: sticky;
-  bottom: calc(92px + env(safe-area-inset-bottom, 0));
+  bottom: calc(92px + var(--cookie, 0px) + env(safe-area-inset-bottom, 0));
   z-index: 5;
   display: flex;
   align-items: center;
@@ -10076,11 +10083,56 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     transform: translateX(5px);
   }
 }
-[data-act="uwshuffle"] svg {
+/* Shuffle: one capsule with two sides, a step back and the next one */
+.shufcap {
+  display: inline-flex;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.shufcap button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: var(--t-label);
+  white-space: nowrap;
+}
+.shufcap button + button {
+  border-left: 1.5px solid var(--line);
+}
+.shufcap button:disabled {
+  opacity: 0.35;
+}
+.shufcap svg {
+  width: 18px;
+  height: 18px;
   transition: transform 0.5s var(--ease-spring);
 }
-[data-act="uwshuffle"]:active svg {
-  transform: rotate(360deg);
+.shufcap button:not(:disabled):active svg {
+  transform: rotate(180deg);
+}
+/* a subject's main track and level, and the ones before it */
+.paths {
+  display: grid;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+.pathrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.uwqday {
+  margin-top: 8px;
 }
 /* the Build my plan screen: three cards stack up while sparkles twinkle */
 .buildgfx {
@@ -11231,7 +11283,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 .goalbar {
   position: fixed;
-  inset: auto 0 0;
+  inset: auto 0 var(--cookie, 0px);
   z-index: 4;
   display: grid;
   grid-template-columns: 1fr auto;

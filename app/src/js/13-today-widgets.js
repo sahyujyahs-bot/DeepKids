@@ -1,7 +1,7 @@
 /* Today for Unschooling families: no calendar, a board of widgets. Jokes and games first, then the units that best
    match what the child is curious about, what was started, a paper, one new idea outside their interests, and what the
    plan would have held (refresher, projects, check-ins). interests.json says which topics and words each interest means. */
-const uxSt = () => (S.ux = S.ux || { skip: [] });
+const uxSt = () => (S.ux = S.ux || {});
 const uxNo = () => (uxSt().no = uxSt().no || []); // units marked "Not for me": never offered again
 const ixHas = (text, words) =>
   words.some((w) => new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(text.toLowerCase()));
@@ -14,8 +14,11 @@ function ixMap(name) {
   const t = (DATA.ladder?.sci || []).find((x) => x.name.toLowerCase() === name.toLowerCase());
   return t ? { t: [ixSlugOf(t)], w: [] } : { t: [], w: [name.toLowerCase()] };
 }
-// how far a unit is from the child's level in its subject
-const lvGap = (id) => Math.abs(+id.split(".L")[1] - (S.levels?.[id.split(".")[0]] || 3));
+// how far down the list a unit's level is: the child's own first, then higher ones, then easier ones
+const lvGap = (id) => {
+  const d = +id.split(".L")[1] - (S.levels?.[id.split(".")[0]] || S.levels?.sci || 1);
+  return d >= 0 ? d : 10 - d;
+};
 const _ixUnits = {};
 // the units for an interest, the child's level first and then the others. One on our list has its science units tagged
 // (interest_units.json); for words a family typed, or a topic's name, they are found by topic and words
@@ -57,7 +60,7 @@ const ixPaperScore = (p) =>
 /* What feeds a child's topics: the interests, and what the family tells the Planner: things they did, said, places they went,
    classes they take. Each is a name (words are matched to units, and a moment's own topics come with it). */
 function ixSources() {
-  const own = intSt().map((x) => ({ name: x.t, why: x.t, ids: [] })),
+  const own = intSt().map((x) => ({ name: x.t, why: x.t, ids: [], own: true })),
     moments = lifeSt()
       .slice(-12)
       .map((m) => ({
@@ -75,8 +78,10 @@ function ixSources() {
 }
 const uwState = (id) => fxUnitSt("unit|" + id);
 const uwTime = (id) => Object.values(fxSt().time[id] || {}).reduce((a, b) => a + b, 0);
-// the day's seed: the date, moved on each time Shuffle is pressed (only for today)
-const uwSeed = (day) => day + (day === dayNo ? (ui.shuf || 0) * 17 : 0);
+// how many steps Shuffle has gone today: each brings the next day's cards to today, and Back goes one step back
+const uwStep = () => (uxSt().step?.date === today ? uxSt().step.n : 0);
+// the day's seed: the date, moved on by Shuffle (only for today)
+const uwSeed = (day) => day + (day === dayNo ? uwStep() : 0);
 const uwTopicOf = (id) => id.split(".")[1];
 /* The two lists behind the board. Interest units: what matches what they are curious about (the interests, and what the
    Planner knows), nearest level first but every level. Outside units: the rest, in the old order, with what a board
@@ -89,11 +94,11 @@ function uwLists() {
   const no = new Set(uxNo()),
     lists = src.map((x) => ({
       why: x.why,
+      own: x.own,
       ids: [...new Set([...x.ids, ...ixUnits(x.name)])].filter((id) => !no.has(id)),
     })),
     mine = new Set(lists.flatMap((l) => l.ids)),
     own = new Set(src.flatMap((x) => ixMap(x.name).t)),
-    lvl = S.levels?.sci || 3,
     board = [],
     beyond = [];
   (DATA.ladder?.sci || []).forEach((t) =>
@@ -104,7 +109,7 @@ function uwLists() {
       }),
     ),
   );
-  const near = (L) => L.slice().sort((a, b) => Math.abs(+a.split(".L")[1] - lvl) - Math.abs(+b.split(".L")[1] - lvl)),
+  const near = (L) => L.slice().sort((a, b) => lvGap(a) - lvGap(b)),
     out = [];
   // three that a board covers, then one of our own
   for (let i = 0, B = near(board), Y = near(beyond); B[i] || Y[Math.floor(i / 3)]; i++) {
@@ -132,36 +137,162 @@ function uwReorder(list) {
 // A pick is remembered per slot for the day and the Shuffle count; ok(pick) says it still stands
 function uwStay(slot, day, pick, ok) {
   if (day !== dayNo) return pick();
-  const k = day + "|" + (ui.shuf || 0),
+  const k = day + "|" + uwStep(),
     St = uxSt(),
     D = St.stay?.k === k ? St.stay : (St.stay = { k, v: {} }),
     old = D.v[slot];
   if (old != null && ok(old)) return old;
   return (D.v[slot] = pick() ?? null);
 }
-// two interests a day, one unit each: the interests move on with the date and with Shuffle, and the first visit shows the closest
-function uwPicks(day = dayNo, first = ui.uxFirst && day === dayNo && !ui.shuf) {
-  const fresh = uwPicksFresh(day, first),
-    // a unit that was started comes back every day, in the first places, until it is finished or turned down
-    going = uwGoingIds().filter((id) => !uxNo().includes(id)),
-    out = [];
-  for (let i = 0; i < 2; i++) {
-    const p = uwStay(
-      "u" + i,
-      day,
-      () =>
-        (going[i] ? { id: going[i], why: "You started this. Finish it" } : null) ||
-        fresh.find((x) => !out.some((o) => o.id === x.id)),
-      (x) =>
-        DATA.units?.[x.id] &&
-        ["none", "learning"].includes(uwState(x.id)) &&
-        !uxNo().includes(x.id) &&
-        !out.some((o) => o.id === x.id),
-    );
-    if (p) out.push(p);
-  }
-  return out;
+/* The board's days, one after the other: two units and one new idea each, worked out ahead, so that Today, the prep, the
+   shopping list and Coming up all show the same ones. A unit that was started is there every day until it is finished or
+   turned down; then comes one the family added itself, then what fits the interests. One that was on the board and not opened
+   goes to the end of its level's line, so tomorrow brings others. S.ux.board is today's board, S.ux.shown when each was on it. */
+const uwNo = (id) => uxNo().includes(id);
+const UWDAYS = 14;
+function uwDays() {
+  return drawnOnce("uwdays", () => {
+    const St = uxSt(),
+      { lists, ids, out } = uwLists(),
+      fresh = (id) => DATA.units?.[id] && uwState(id) === "none" && !uwNo(id),
+      whys = {},
+      why = (id) => whys[id];
+    if (St.board && St.board.date !== today) {
+      [...St.board.units.map((x) => x.id), St.board.idea].forEach(
+        (id) => id && ((St.shown = St.shown || {})[id] = St.board.date),
+      );
+      St.board = null;
+    }
+    const going = uwGoingIds()
+        .filter((id) => !uwNo(id))
+        .map((id) => ({ id, why: "You started this. Finish it" })),
+      // what goes deeper into something finished on another track, then what the family added to its plan
+      added = new Map([
+        ...chosenLeft().map((u) => [u.c?.unit, "You added this"]),
+        ...crossNext().map((x) => [x.to.c?.unit, `Goes deeper into ${x.from.title}`]),
+      ]),
+      first = [...new Set([...crossNext().map((x) => x.to.c?.unit), ...added.keys()])].filter((id) => id && fresh(id)),
+      line = [],
+      preOf = (id) => unitLinks({ board: "unit", c: { unit: id } }, "pre").map((k) => k.slice(5)),
+      // a unit of their own level brings what it builds on with it, even from outside their interests
+      add = (id, say) => {
+        if (line.includes(id) || !fresh(id) || first.includes(id)) return;
+        line.push(id);
+        whys[id] = say;
+        if (!lvGap(id))
+          preOf(id).forEach((k) => !lvGap(k) && add(k, `Gets ready for ${DATA.units[id].title.split(":")[0]}`));
+      };
+    ids.forEach((id) => add(id, lists.find((l) => l.ids.includes(id))?.why || ""));
+    if (!line.length) out.forEach((id) => add(id, ""));
+    const ideas = out.filter((id) => fresh(id) && !(St.wait?.[uwTopicOf(id)] > today)),
+      // the lessons each interest is at now: those of the child's own level, or the nearest higher one when none is left (a class or an outing is no wish for harder ones)
+      near = new Set(
+        lists.flatMap((l) => {
+          const L = l.ids.filter((id) => line.includes(id)),
+            g = l.own ? Math.min(...L.map(lvGap)) : 0;
+          return L.filter((id) => lvGap(id) === g);
+        }),
+      ),
+      far = (id) => (near.has(id) ? 0 : lvGap(id)),
+      // where to look for what a unit builds on: everything for one of their own level, else only its own line
+      waitsFor = (x) => (lvGap(x) ? [line.includes(x) ? line : ideas] : [line, ideas]),
+      // the next one of a line for day d: the nearest level, then not on the board yet, then the longest ago; never before
+      // one it builds on that is still to do, unless the family put it there (flat)
+      next = (L, shown, d, not, flat) => {
+        const id = L.filter(
+          (x) =>
+            !not.includes(x) &&
+            (flat || !preOf(x).some((k) => lvGap(k) < 10 && waitsFor(x).some((M) => M.includes(k)))),
+        ).sort(
+          (a, b) =>
+            (flat ? 0 : far(a) - far(b)) ||
+            not.some((x) => why(x) && why(x) === why(a)) - not.some((x) => why(x) && why(x) === why(b)) || // two interests a day
+            (shown[a] || "").localeCompare(shown[b] || ""),
+        )[0];
+        if (id) shown[id] = d;
+        return id;
+      },
+      fill = (units, shown, d) => {
+        const U = [...units],
+          has = () => U.map((x) => x.id);
+        for (const x of going) if (U.length < 2 && !has().includes(x.id)) U.push(x);
+        let id = U.length < 2 && !U.some((x) => first.includes(x.id)) && next(first, shown, d, has(), true);
+        if (id) U.push({ id, why: added.get(id) });
+        // when an interest's units were all there this week and not opened, something new of the child's level takes the second place;
+        // a harder one comes only when the easier ones are done or turned down
+        const now = (L) => L.filter((x) => !far(x)),
+          rested = (L) => L.filter((x) => !(shown[x] > addDays(d, -7)));
+        while (
+          U.length < 2 &&
+          (id = [
+            rested(now(line)),
+            ...(U.length ? [rested(now(ideas))] : []),
+            now(line),
+            now(ideas),
+            line,
+            ideas,
+          ].reduce((x, L) => x || next(L, shown, d, has()), null))
+        )
+          U.push({ id, why: why(id) });
+        return U;
+      },
+      day = (shown, d) => {
+        if (dayOff(d)) return { units: [] }; // a trip or a holiday: the cards wait for the day after
+        const units = fill([], shown, d);
+        return {
+          units,
+          idea: next(
+            ideas,
+            shown,
+            d,
+            units.map((x) => x.id),
+          ),
+        };
+      };
+    const rest = (shown) => Array.from({ length: UWDAYS - 1 }, (_, i) => day(shown, addDays(today, i + 1)));
+    if (dayOff(today)) return [{ units: [] }, ...rest({ ...St.shown })];
+    // today: what it already shows, or the day that Shuffle brought here
+    const n = uwStep();
+    let now = St.board?.step === n && St.board;
+    if (now) {
+      const seen = { ...St.shown };
+      // one started somewhere else today takes the place of one not opened yet
+      if (!n)
+        going.forEach((x) => {
+          const at = now.units.findLastIndex((y) => uwState(y.id) !== "learning");
+          if (at >= 0 && !now.units.some((y) => y.id === x.id)) now.units[at] = x;
+        });
+      now.units = fill(
+        now.units.filter((x) => (fresh(x.id) || uwState(x.id) === "learning") && !uwNo(x.id)),
+        seen,
+        today,
+      );
+      if (!fresh(now.idea) || St.wait?.[uwTopicOf(now.idea)] > today)
+        now.idea = next(
+          ideas,
+          seen,
+          today,
+          now.units.map((x) => x.id),
+        );
+    } else {
+      const seen = { ...St.shown };
+      for (let i = 0; i <= n; i++) now = day(seen, addDays(today, i));
+      // two started ones fill the board: Shuffle still brings something new beside the first of them
+      if (n && going.length > 1) {
+        const s2 = { ...St.shown };
+        let id;
+        for (let i = 0; i < n; i++) id = next(line, s2, addDays(today, i), []) || id;
+        if (id) now.units = [now.units[0], { id, why: why(id) }];
+      }
+      now = { date: today, step: n, ...now };
+    }
+    St.board = now;
+    const shown = { ...St.shown };
+    [...now.units.map((x) => x.id), now.idea].forEach((id) => id && (shown[id] = today));
+    return [now, ...rest(shown)];
+  });
 }
+const uwPicks = (day = dayNo) => uwDays()[day - dayNo]?.units || [];
 // what an Unschooling family put in its plan itself, in its own order, until it is finished
 const chosenLeft = () => (S.chosen || []).map(unitByK).filter((u) => u && rank[statusOf(u.k)] < 2);
 // the book chapters among them (Today's picks are DeepKids units, so these have rows of their own)
@@ -179,31 +310,6 @@ const chosenRows = () =>
         go: statusOf(u.k) === "learning" ? "Go on" : "Start",
       }),
     );
-// of an interest's units not begun: the science ones nearest the child's level, so the next level comes only when those are used up
-function uwNearest(ids) {
-  const free = ids.filter((id) => uwState(id) === "none"),
-    sci = (id) => id.startsWith("sci."),
-    gap = Math.min(...free.filter(sci).map(lvGap));
-  return free.filter((id) => !sci(id) || lvGap(id) === gap);
-}
-function uwPicksFresh(day, first) {
-  const seed = uwSeed(day),
-    L = uwLists()
-      .lists.map((l) => ({ why: l.why, ids: uwNearest(l.ids) }))
-      .filter((l) => l.ids.length),
-    // first, what goes deeper into something they finished on another track, then what the family added to its plan
-    out = crossNext().map((x) => ({ id: x.to.c.unit, why: `Goes deeper into ${x.from.title}` }));
-  chosenLeft().forEach((u) => {
-    if (u.board === "unit" && uwState(u.c.unit) === "none" && !out.some((o) => o.id === u.c.unit))
-      out.push({ id: u.c.unit, why: "You added this" });
-  });
-  for (let i = 0; out.length < 2 && i < Math.min(2, L.length); i++) {
-    const l = L[(first ? i : seed * 2 + i) % L.length],
-      free = l.ids.filter((id) => !out.some((o) => o.id === id));
-    if (free.length) out.push({ id: free[first ? 0 : (seed * 3) % free.length], why: l.why });
-  }
-  return out;
-}
 const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 // the tag on a unit from a level above the child's, wherever one is offered
 const highTag = (id) =>
@@ -218,7 +324,7 @@ function uwUnit({ id, why }, i) {
 // a topic in a list: a small picture, its name, where it sits, and a Start button (the same row as every other list in Plan)
 const uwRow = (id) => {
   const u = DATA.units[id];
-  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">Not started</span> ${highTag(id)}<br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span></div>${noBtn("uwno", `data-u="${esc(id)}"`, u.title)}<button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">Start</button></div>`;
+  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">${uwState(id) === "learning" ? "Started" : "Not started"}</span> ${highTag(id)}<br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span></div>${noBtn("uwno", `data-u="${esc(id)}"`, u.title)}<button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">${uwState(id) === "learning" ? "Go on" : "Start"}</button></div>`;
 };
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
@@ -257,15 +363,9 @@ function uwGame(picks, day = dayNo) {
 }
 // one idea outside their interests: what a board covers most days, our own now and then. If they take to it, it joins their interests
 function uwNew(day = dayNo) {
-  const pool = uwLists().out.filter((id) => !uxSt().skip.includes(uwTopicOf(id)) && uwState(id) === "none");
-  if (!pool.length) return "";
-  const id = uwStay(
-      "new",
-      day,
-      () => pool[uwSeed(day) % Math.min(pool.length, 12)],
-      (x) => DATA.units?.[x] && uwState(x) === "none" && !uxSt().skip.includes(uwTopicOf(x)) && !uxNo().includes(x),
-    ),
-    u = DATA.units[id],
+  const id = uwDays()[day - dayNo]?.idea;
+  if (!id) return "";
+  const u = DATA.units[id],
     t = (DATA.ladder?.sci || []).find((x) => ixSlugOf(x) === uwTopicOf(id)),
     name = t?.name || u.topic;
   return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b>${highTag(id)}<span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button></span>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: false, u: id, ink: true })}</div>`;
@@ -277,7 +377,7 @@ function uwBite() {
   uxSt().trial = null;
   addInterest(tr.name);
   save();
-  toast(`${tr.name} is now one of ${S.child || "their"} interests. More like it are on the way.`, 5000);
+  toast(`${tr.name} is now one of ${S.child ? S.child + "'s" : "their"} interests. More like it are on the way.`, 5000);
 }
 // a Today card for a thing to make, a lens moment or a trivia round: tap to open it, or say it is not for them
 const uwTried = (cls, act, body, key) =>
@@ -352,7 +452,7 @@ function intSuggest() {
 // one big why question that fits what they like (an interest, or a book or game at home); the same one stays all day
 function uwWhy(day = dayNo) {
   const words = likesNow().flatMap((x) => searchWords(x.t)),
-    L = whyAll().filter((x) => !triedOut("why:" + x.n) && words.some((w) => startsWord(x.q.toLowerCase(), w))),
+    L = whyAll().filter((x) => !triedOut("why:" + x.n) && words.some((w) => wordIn(x.q.toLowerCase(), w))),
     n = uwStay(
       "why",
       day,
@@ -390,7 +490,7 @@ function uwPaper() {
     id = uwStay(
       "paper",
       dayNo,
-      () => L[(ui.shuf || 0) % Math.max(1, L.length)]?.id,
+      () => L[uwStep() % Math.max(1, L.length)]?.id,
       (x) => L.some((q) => q.id === x),
     ),
     p = L.find((q) => q.id === id);
@@ -409,10 +509,9 @@ function uwPlan() {
       return `<button class="uw uw-plan k-${it.kind}" ${act}><span class="eyebrow">${DAYLABEL[it.kind]}</span><b>${esc(it.title.replace(DAYLABEL[it.kind] + ": ", ""))}</b><span class="xs muted">${esc(label.replace(" the project", ""))}</span></button>`;
     });
 }
-/* Parent prep for Unschooling: what to gather for the two units on the board today and the two tomorrow */
-const uwDay = (day) => uwPicks(day);
+/* Parent prep for Unschooling: what to gather for the units on the board that day */
 function uwPrep(day) {
-  const ids = [...(day === dayNo ? uwGoingIds().slice(0, 2) : []), ...uwDay(day).map((p) => p.id)],
+  const ids = uwPicks(day).map((p) => p.id),
     seen = new Set();
   return ids.flatMap((id) => {
     const u = unitBy("unit|" + id);
@@ -421,35 +520,19 @@ function uwPrep(day) {
       .map((p) => ({ ...p, unit: DATA.units[id].title }));
   });
 }
-// the plan's sessions for the shopping list: a family's lessons, or for Unschooling each day's two units
-const planSessions = () =>
-  S.unschool
-    ? [0, 1, 2, 3, 4, 5, 6].flatMap((d) =>
-        uwDay(dayNo + d).map((p) => ({
-          date: addDays(today, d),
-          subj: p.id.split(".")[0],
-          u: unitBy("unit|" + p.id),
-          n: 1,
-          tot: 1,
-        })),
-      )
-    : upcoming();
-// Up next for Unschooling: the units in the order the Planner will bring them, not a dated queue
-const uwQueue = () =>
-  `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="col" style="gap:8px">${chosenRows().join("")}${[
-    ...new Set([
-      ...chosenLeft().filter((u) => u.board === "unit"),
-      ...uwReorder(
-        Object.keys(DATA.units)
-          .map((id) => unitBy("unit|" + id))
-          .filter(Boolean),
-      ),
-    ]),
-  ]
-    .filter((u) => uwState(u.c.unit) === "none")
-    .slice(0, 12)
-    .map((u) => uwRow(u.c.unit))
+// Up next for Unschooling: the board's next days, each with its units and its new idea
+function uwQueue() {
+  const seen = new Set();
+  return `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="col" style="gap:8px">${chosenRows().join("")}${uwDays()
+    .slice(0, 7)
+    .map((D, o) => {
+      const L = [...D.units.map((x) => x.id), D.idea].filter((id) => id && !seen.has(id) && seen.add(id));
+      return L.length
+        ? `<h4 class="uwqday">${o ? (o > 1 ? shortDate(addDays(today, o)) : "Tomorrow") : "Today"}</h4>${L.map(uwRow).join("")}`
+        : "";
+    })
     .join("")}</div></section>`;
+}
 const uwPrepLeft = (L) => L.filter((p) => !prepGot(p)).length;
 const uwDayName = (off) => (off === 0 ? "today" : off === 1 ? "tomorrow" : shortDate(addDays(today, off)));
 function uwPrepCard(off = 0) {
@@ -490,20 +573,21 @@ function uwWidgets(picks, day = dayNo) {
 // Plan, for Unschooling: what is planned for one day as a list, with arrows to the days either side
 function uwPlanList() {
   const off = Math.max(0, Math.min(13, ui.uwday || 0));
-  return `<section class="sec"><div class="row uwdays"><button class="btn soft sm" data-act="uwday" data-d="-1" aria-label="The day before" ${off ? "" : "disabled"}>${icon("back")}</button><h3>${off ? shortDate(addDays(today, off)) : "Today"}</h3><button class="btn soft sm" data-act="uwday" data-d="1" aria-label="The day after" ${off < 13 ? "" : "disabled"}>${icon("next")}</button></div><div class="uwlist">${uwWidgets(uwDay(dayNo + off), dayNo + off).join("")}</div></section>`;
+  return `<section class="sec"><div class="row uwdays"><button class="btn soft sm" data-act="uwday" data-d="-1" aria-label="The day before" ${off ? "" : "disabled"}>${icon("back")}</button><h3>${off ? shortDate(addDays(today, off)) : "Today"}</h3><button class="btn soft sm" data-act="uwday" data-d="1" aria-label="The day after" ${off < 13 ? "" : "disabled"}>${icon("next")}</button></div>${offNote(addDays(today, off))}${dayOff(addDays(today, off)) ? "" : `<div class="uwlist">${uwWidgets(uwPicks(dayNo + off), dayNo + off).join("")}</div>`}</section>`;
 }
 function unschoolToday() {
   ui.uxFirst = ui.uxFirst ?? !uxSt().seen;
   uwBite();
-  const W = uwWidgets(uwPicks()),
+  const off = dayOff(today),
+    W = off ? [] : uwWidgets(uwPicks()),
     habit = dayPlan(today).find((i) => i.kind === "habit");
   uxSt().seen = 1;
   save();
   return `${linkCard()}${findBar()}${
-    ui.uxFirst && !ui.shuf
+    ui.uxFirst && !uwStep() && !off
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""
-  }<div class="row uwtools"><button class="btn soft sm" data-act="uwshuffle">${icon("shuffle")}Shuffle</button><span class="xs muted">Something different, except what you have started</span></div>${habit ? `<div class="tt compact">${tRow(habit, today, null)}</div>` : ""}${chosenRows().length ? `<section class="sec"><h2>From your plan</h2><div class="col" style="gap:8px">${chosenRows().join("")}</div></section>` : ""}<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
+  }${offNote(today)}${off ? "" : `<div class="row uwtools">${shufBtn("uwshuffle", uwStep())}<span class="xs muted">Brings the next day's cards here. What you have started stays</span></div>`}${habit ? `<div class="tt compact">${tRow(habit, today, null)}</div>` : ""}${chosenRows().length ? `<section class="sec"><h2>From your plan</h2><div class="col" style="gap:8px">${chosenRows().join("")}</div></section>` : ""}<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
 }
 Object.assign(ACT, {
   uwprep(b) {
@@ -520,9 +604,12 @@ Object.assign(ACT, {
     render();
     playEnter();
   },
-  uwshuffle() {
-    ui.shuf = (ui.shuf || 0) + 1;
+  uwshuffle(b) {
+    const n = uwStep() + +b.dataset.d;
+    if (n < 0) return;
+    uxSt().step = { date: today, n };
     sfx("flip");
+    save();
     render();
     playEnter();
   },
@@ -557,8 +644,9 @@ Object.assign(ACT, {
     fxOpen(b.dataset.u);
   },
   uwskip(b) {
-    uxSt().skip.push(b.dataset.t);
+    uxSt().wait = { ...uxSt().wait, [b.dataset.t]: addDays(today, 21) };
     sfx("flip");
+    toast("Okay, that topic can come back in three weeks");
     commit();
   },
 });

@@ -80,7 +80,7 @@ function mateCard() {
    <div class="row">${b("matenow", S.unschool ? "Start it" : "Do it today", "")}${b("mateskip", "Skip it", "soft")}${rfCan(x.to) ? b("materev", "Only revise", "soft") : ""}${b("mateok", "Keep it next", "soft")}</div>
    <p class="xs muted">Skip marks it as already learnt. Only revise does too, and asks its questions in the next refresher.</p></section>`;
 }
-const unitTrack = (u) => (u.board === "unit" ? "DeepKids" : `${BNAME[u.board]} · Class ${u.level}`);
+const unitTrack = (u) => (u.board === "unit" ? "DeepKids" : `${BNAME[u.board]} · ${lvlOf(u)}`);
 // marks a lesson done without working through it, whichever track it is on
 function markLearnt(u) {
   if (u.board === "unit") {

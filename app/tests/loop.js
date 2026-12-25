@@ -389,7 +389,7 @@ const out = [];
     render();
     const pick = rfPick(day(1));
     r.first = pick[0].k === k && pick[0].g === "fix";
-    r.kept = pick.filter((x) => x.g === "keep").length === 1 && pick.length === 4;
+    r.kept = pick.filter((x) => x.g === "keep").length === 1 && pick.length === Math.ceil(rfLen() / 5);
     // the next day it goes well: the mark goes
     today = day(1);
     S.rfm[k] = { ...S.rfm[k], open: today, ids: ["a", "b"] };
@@ -408,7 +408,7 @@ const out = [];
   }, ID);
   ok("a unit mixed up in teaching needs a refresher, from the next day", rf.state === "refresh" && rf.notToday);
   ok("a unit with a mistake goes first", rf.first);
-  ok("one of the four places is kept for a mastered unit", rf.kept);
+  ok("one of the places is kept for a mastered unit", rf.kept);
   ok("the mark goes only when the whole refresher goes well", rf.half && rf.clear && rf.stays);
 
   // 7. IAm teaching asks the question himself

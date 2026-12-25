@@ -1,7 +1,8 @@
 /* Today */
 const OURS = (i) => !["event", "todo", "prep", "plan"].includes(i.kind);
 const snzd = (i, date) => (S.snz?.[date + "|" + i.id] || 0) > nowMin();
-const evPast = (i, date) => i.kind === "event" && !i.done && !i.anytime && date === today && i.at + i.dur <= nowMin();
+const evPast = (i, date) =>
+  i.kind === "event" && !i.done && !i.missed && !i.anytime && date === today && i.at + i.dur <= nowMin();
 function pastEvCard(items) {
   const P = items.filter((i) => evPast(i, today));
   if (!P.length) return "";
@@ -20,7 +21,7 @@ function ioptsView() {
   const started = L && stepState(it).some((x) => x.ok);
   let h = `<p class="sm muted">${L ? `${esc(SUBJ[it.s])} · ${lessonPos(it.u, it.n, it.tot)}${started ? " · started" : ""}` : esc(it.sub || "")}</p><div class="col" style="gap:10px">`;
   if (L && foundation(it.u))
-    h += `<p class="xs muted">This is a Class ${foundation(it.u)} foundation unit, added so there are no gaps in the ideas. If ${esc(S.child || "your child")} already knows it, choose “Not today” and the plan moves on.</p>`;
+    h += `<p class="xs muted">This is a Level ${foundation(it.u)} foundation unit, added so there are no gaps in the ideas. If ${esc(S.child || "your child")} already knows it, choose “Not today” and the plan moves on.</p>`;
   if (L) {
     h +=
       (date === today
@@ -85,6 +86,14 @@ function calHead0(d) {
     });
   return `<div class="calhead"><button class="iconbtn sm" data-act="tday" data-d="-1" aria-label="Previous day">${icon("back")}</button><div class="calt"><b>${lab}</b><span class="xs muted">${sub}</span></div><button class="iconbtn sm" data-act="tday" data-d="1" aria-label="Next day">${icon("next")}</button>${d !== today ? `<button class="link xs" data-act="tday" data-d="0" style="margin-left:auto">Back to today</button>` : `<button class="link xs" data-act="quick" style="margin-left:auto">+ Add</button>`}</div>`;
 }
+// Shuffle for today's lessons: only while one of them is still to do
+const shufRow = (real) =>
+  real.some((i) => i.kind === "lesson" && !i.done)
+    ? `<div class="row shufrow">${shufBtn(
+        "shufday",
+        S.subjects.some((s) => stepsOf(s).length),
+      )}<span class="xs muted">Swaps today's lesson with the next one</span></div>`
+    : "";
 function noLessonNote(d) {
   const wd = parse(d).getDay(),
     DN = ["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"],
@@ -102,8 +111,8 @@ function otherDay(d) {
   const items = dayPlan(d).filter(isTask),
     past = d < today,
     dn = items.filter((i) => i.done).length;
-  return `<section class="sec cal">${calHead(d)}<p class="xs muted">${past ? `${dn} of ${items.length} done that day` : `${items.length} thing${items.length === 1 ? "" : "s"} planned`}</p>
-   ${items.length ? `${daySplit(items, d, null)}` : past ? `<p class="note">Nothing was recorded that day.</p>` : noLessonNote(d)}
+  return `<section class="sec cal">${calHead(d)}<p class="xs muted">${past ? `${dn} of ${items.length} done that day` : `${items.length} thing${items.length === 1 ? "" : "s"} planned`}</p>${past ? "" : offNote(d)}
+   ${items.length ? `${daySplit(items, d, null)}` : past ? `<p class="note">Nothing was recorded that day.</p>` : dayOff(d) ? "" : noLessonNote(d)}
    ${past ? "" : `<button class="btn soft sm" data-act="quickday" data-d="${d}" style="margin-top:12px">+ Add a plan for this day</button>`}</section>`;
 }
 // under the item that is up next (or now): its main button, and a way to say it was already done, later or skipped
@@ -327,7 +336,7 @@ function dayPane(it, date, isFocus) {
       ? [
           SUBJ[it.s],
           it.n && lessonPos(it.u, it.n, it.tot),
-          foundation(it.u) && `Foundation · Class ${foundation(it.u)}`,
+          foundation(it.u) && `Foundation · Level ${foundation(it.u)}`,
         ]
       : [it.kind !== "event" && ROLE[it.who]];
   return `<section class="daypane ${les ? subjClass(it.s) : kindClass(it)}" aria-live="polite">${les ? coverPic(it.u) : dayPic(it)}<div class="ltags">${[
@@ -383,7 +392,7 @@ function tRow(it, date, focus, pane) {
     L = it.kind === "lesson" ? lessonLines(it) : null,
     why = L && !it.done ? whyNext(it.u) : "",
     mid = L
-      ? `<div class="lmid" role="button" tabindex="0" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">${lessonPos(it.u, it.n, it.tot)}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Class ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${goalHas(it.u) ? goalMark("For your goal") : ""}${why ? `<p class="xs muted">${esc(why)}</p>` : ""}${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
+      ? `<div class="lmid" role="button" tabindex="0" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><div class="ltags"><span class="stag">${esc(SUBJ[it.s])}</span>${it.n ? `<span class="stag soft">${lessonPos(it.u, it.n, it.tot)}</span>` : ""}${foundation(it.u) ? `<span class="stag soft">Foundation · Level ${foundation(it.u)}</span>` : ""}<span class="stag soft">${mins(it.dur / 60)}</span>${tag}</div><button class="m plain" data-act="topen" data-id="${it.id}" aria-expanded="${open}"><b>${esc(chT(it.u))}</b></button>${goalHas(it.u) ? goalMark("For your goal") : ""}${why ? `<p class="xs muted">${esc(why)}</p>` : ""}${!open ? "" : it.done ? `<p class="lline"><b>Done</b> ${it.doneAt != null ? "at " + clock(it.doneAt) : "today"}</p>` : `${L.last ? `<p class="lline"><b>Last done</b> ${esc(L.last)}</p>` : ""}${L.next ? `<p class="lline"><b>Next up</b> ${esc(L.next)}</p>` : ""}`}</div>`
       : "";
   const upNext =
     !pane && (it === focus ? it.kind !== "lesson" || open : it.kind === "lesson" && open) && date === today && !it.done;
@@ -792,12 +801,12 @@ function viewToday() {
     h += `<button class="nudge" data-act="pacenudge">${youBlob("", "happy", 'width="36" height="36"')}<span>Your plan uses the standard settings. Choose your days, hours and classes</span>${icon("next")}</button>`;
   else if (S.setup && !intSt().length)
     h += `<button class="nudge" data-act="uwint">${youBlob("", "happy", 'width="36" height="36"')}<span>Add what ${esc(S.child || "your child")} loves, to get things to make and trivia</span>${icon("next")}</button>`;
-  if (!ui.tday || ui.tday === today) h += weekNote() + mateCard();
+  if (!ui.tday || ui.tday === today) h += upCard() + weekNote() + mateCard();
   if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
   h += linkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
-  h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}`;
+  h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}${offNote(today)}${shufRow(real)}`;
   if (lessonsDone || !real.length)
     h += `<section class="donecard">${blob("var(--sun)", 4, "happy", "mascot bob")}<h2>${lessons.length ? "Lessons done! Keep going?" : "Want to start something?"}</h2>${offerList()}</section>`;
   if (real.length) h += daySplit(real, today, f);

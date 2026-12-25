@@ -34,7 +34,7 @@ function searchInterest(q) {
     return;
   addInterest(q);
   save();
-  toast(`“${q}” is now one of ${S.child || "their"} interests`, 3500);
+  toast(`“${q}” is now one of ${S.child ? S.child + "'s" : "their"} interests`, 3500);
 }
 // the box to type a new interest in
 const intAddRow = () =>
@@ -67,12 +67,12 @@ function addInterest(t) {
   intQueue(x);
   return x;
 }
-// the interest's topics not yet in Up next go in, spread out; lead 0 puts newly written ones in the first slot
-function intQueue(x, lead = 2) {
+// the interest's topics not yet in the plan go in, spread through it (intLeads)
+function intQueue(x) {
   const L = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
     msg = qLinked(
       L.map((l) => lifeTarget(l.k).u),
-      lead,
+      true,
     );
   x.queued = [...x.queued, ...L.map((l) => l.k)];
   return L.length ? msg : "";
@@ -114,7 +114,7 @@ function intSync() {
     if (fill) fresh.push(x);
   });
   intUnqueue(gone);
-  fresh.forEach((x) => intQueue(x, 0));
+  fresh.forEach(intQueue);
   save();
   if (fresh.length)
     toast(

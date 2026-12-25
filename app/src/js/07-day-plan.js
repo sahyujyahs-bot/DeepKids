@@ -109,14 +109,17 @@ function daySteps(u, n, tot) {
 // a lesson's warm-up games (words, true or false, odd one out): a DeepKids unit carries its own, written from its ideas; a
 // few board chapters carry theirs
 const gameSet = (u) => (u?.board === "unit" ? DATA.units?.[u.c.unit]?.warm : u?.c?.x);
-// whose games the family plays today: a lesson planned for today if it has games, otherwise the next unit in turn, so
-// they change every day. The choice stays the same all day
+// whose games the family plays today: a lesson planned for today if it has games, otherwise the next unit in turn at the
+// child's level (or one either side), so they change every day. The choice stays the same all day
 function dailyUnit() {
   if (!UNIT_SUBJ.some((s) => S.subjects.includes(s))) return null;
   const g = gamesToday(),
     kept = g.u && unitBy(g.u);
   if (gameSet(kept)) return kept;
-  const pool = DATA.items.filter(gameSet).sort((x, y) => (x.k < y.k ? -1 : 1)),
+  const off = (u) => Math.abs(u.level - levelOf(u.subj)),
+    all = DATA.items.filter((u) => gameSet(u) && S.subjects.includes(u.subj)).sort((x, y) => (x.k < y.k ? -1 : 1)),
+    near = all.filter((u) => off(u) < 2),
+    pool = near.length ? near : all,
     u = lessonsOn(today).find((l) => gameSet(l.u))?.u || pool[dayNo % pool.length] || null;
   if (u) g.u = u.k;
   return u;
@@ -204,7 +207,7 @@ const todosOn = (date) =>
 const eventsOn = (date) =>
   [...(S.events || []), ...(S.cal?.on ? S.cal.ev || [] : [])]
     .filter((e) => !S.evoff?.[date + "|" + e.id])
-    .filter((e) => (e.rep === "weekly" ? e.days.includes(parse(date).getDay()) && date >= e.from : e.date === date))
+    .filter((e) => onDate(e, date))
     .sort((a, b) => toMins(a.start) - toMins(b.start));
 const ncertWhere = (u, w) =>
   u.board === "ncert" ? w : w.replace(/ or the NCERT PDF \(ncert\.nic\.in\/textbook\.php\)/, "");
@@ -393,8 +396,10 @@ function lessonsOn(date) {
         if (nx && !L.some((z) => z.s === s && !z.done)) L.push({ s, u: nx.u, n: nx.n, tot: nx.tot, bonus: true });
       }
     }
-    const x = upcoming().find((z) => z.subj === s && z.date === date);
-    if (x && !(date === today && ui.more[s])) L.push({ s, u: x.u, n: x.n, tot: x.tot });
+    if (!(date === today && ui.more[s]))
+      upcoming()
+        .filter((z) => z.subj === s && z.date === date) // one a day, or the two units on an Unschooling board
+        .forEach((x) => L.push({ s, u: x.u, n: x.n, tot: x.tot }));
   });
   // units the family chose to do now or tomorrow (S.now) go in front of the day's other lessons, which move later the same
   // day (past the end of the study day if need be); a unit already done that day is not added again
@@ -481,7 +486,7 @@ function openingItems(day) {
     });
 }
 function refresherItem({ date, items }) {
-  const rf = rfPlan(date);
+  const rf = !dayOff(date) && rfPlan(date);
   if (rf)
     items.push({
       id: "refresh",
@@ -643,7 +648,7 @@ function lessonItems(day) {
 // weekends: a game from a lesson, and the shelf's games that go with what was learnt in the last week
 function weekendItems(day) {
   const { date, items } = day;
-  if (!isWeekend(date)) return;
+  if (!isWeekend(date) || dayOff(date)) return;
   const gm = date >= today && weekendGame(date);
   if (gm)
     items.push({
@@ -676,7 +681,8 @@ function restItems({ d, items, place, pause }) {
 }
 // classes and outings, to-dos, today's paper, and planning the week on a Sunday
 function familyItems({ date, d, ev, items }) {
-  ev.forEach((e) =>
+  ev.forEach((e) => {
+    if (e.kind === "off") return; // the day's own note says so
     items.push({
       id: "e-" + e.id,
       at: e.start ? toMins(e.start) : 24 * 60 - 1,
@@ -686,10 +692,11 @@ function familyItems({ date, d, ev, items }) {
       kind: "event",
       ev: e,
       title: e.title,
-      sub: evSub(e) + (e.start ? "" : e.allDay ? " · all day" : " · time not set"),
-      done: !!S.tl[date + "|e-" + e.id],
-    }),
-  );
+      sub: evSub(e) + (e.start ? "" : e.allDay || e.to ? " · all day" : " · time not set"),
+      done: !!S.tl[date + "|e-" + e.id] && S.tl[date + "|e-" + e.id] !== "missed",
+      missed: S.tl[date + "|e-" + e.id] === "missed", // it did not happen: neither done nor still to do
+    });
+  });
   todosOn(date).forEach((td) =>
     items.push({
       id: "t-" + td.id,
@@ -846,7 +853,7 @@ function myQuietTime(date, items, ev, d) {
   return null;
 }
 // breaks, lunch and rest times are not things to do
-const isTask = (i) => i.kind !== "brk" && i.kind !== "rest";
+const isTask = (i) => i.kind !== "brk" && i.kind !== "rest" && !i.missed;
 // what a parent can drag into a different order on Today (classes, outings and prep keep their own times)
 const DAYMOVE = new Set(["lesson", "warm", "refresh", "paper", "exps", "mynote", "finish", "project", "habit"]);
 // A day's plan; today, snoozed items move to their new time, and a dragged order swaps the time slots
@@ -1004,7 +1011,8 @@ const FILLER = new Set([
   "oclock",
 ]);
 // whole words only: "friend" is not Friday and "money" is not Monday; "in the sun" and "she sat" are not days either
-const DAYRE =
+const DAYNAME = "(?:sun|mon|tues?|wed(?:nes)?|thu(?:rs?)?|fri|sat(?:ur)?)(?:day)?s?",
+  DAYRE =
     "(?<!\\b(?:the|in|he|she|we|they|i|who) )\\b(sun|mon|tue|wed|thu|fri|sat)(?:day|s|sday|nesday|r|rs|rsday|urday)?s?\\b",
   // "market" is not March and "decoration" is not December
   MONRE =
@@ -1082,6 +1090,7 @@ function titleOf(seg) {
   const kid = (S.child || "").toLowerCase();
   let t = seg
     .replace(/\b(after|before)\b.*$/i, "")
+    .replace(/\b20\d\d\b/g, " ")
     .replace(/\b\d{1,2}([:.]\d{2})?\s*(am|pm|a\.m\.|p\.m\.)?\b/gi, " ")
     .replace(/\b(\d{1,2})(st|nd|rd|th)\b/gi, " ")
     .replace(/[–—\-\/,:;()!?]/g, " ");
@@ -1110,7 +1119,16 @@ function splitPlans(text) {
   };
   text.split(/\n+|(?<=[.!?])\s+(?=[A-Z])|;\s*/).forEach((sent) => {
     if (HAVEW.test(sent.trim())) add(sent);
-    else sent.split(/,\s+/).forEach(add);
+    else
+      sent
+        // "swimming on Tuesday 5 pm and art on Saturday" is two plans; "Tuesday and Thursday at 5" is one
+        .split(
+          new RegExp(
+            `(?<=\\b(?:on|every|at)\\b.*)\\s+and\\s+(?!\\b${DAYNAME}\\b)(?=[a-z]+(?: [a-z]+){0,3} (?:on|every|at)\\b)|,\\s+`,
+            "i",
+          ),
+        )
+        .forEach((x) => x && add(x));
   });
   return out;
 }
@@ -1174,31 +1192,55 @@ function planWho(l, type) {
 function localParse(text) {
   const items = [],
     asks = [];
-  splitPlans(text).forEach((seg) => {
-    const l = seg.toLowerCase();
+  const miss = [];
+  splitPlans(text).forEach((said) => {
+    const ch = !HAVEW.test(said) && changeParse(said);
+    if (ch) {
+      items.push(...(ch.items || []));
+      if (ch.miss) miss.push(ch.miss);
+      return;
+    }
+    const D = planDates(said),
+      seg = D.rest,
+      l = seg.toLowerCase();
     const hv = HAVEW.exec(seg);
     if (hv) {
       items.push(...haveItems(seg.slice(hv[0].length)));
       return;
     }
     let w = whenOf(seg),
-      days = recurring(seg),
-      date = days ? null : dateWords(seg);
+      days = D.days || (D.gap || D.nth ? dayNames(seg) : recurring(seg));
+    // named days and "till March", or a class at a time on each day of a longer plan: it repeats
+    if (!days && (D.until || D.from) && dayNames(seg).length) days = dayNames(seg);
+    if (!days && D.to && w.start) days = [0, 1, 2, 3, 4, 5, 6];
+    let date = days ? null : D.date || D.from || dateWords(seg);
     const title = titleOf(seg);
     if (!title) return;
-    const type = planType(seg, w.start || days, w.start),
-      who = planWho(l, type);
+    let type = planType(seg, w.start || days, w.start);
+    const long =
+      !days && (D.to || (D.until && AWAYW.test(seg) && D.until) || (D.len && addDays(date || today, D.len - 1)));
+    if (long && !w.start && type !== "todo") type = "outing";
+    if (long && type === "todo" && !TODOW.test(seg)) type = "outing";
+    if (long) date = date || today;
+    const who = planWho(l, type);
     const it = {
       type,
       title,
       who,
       date: days ? null : date || (type === "todo" ? today : null),
+      to: long && long > date ? long : null,
       days: days || null,
+      ...(days && {
+        from: D.from || D.date || null,
+        until: D.until || D.to || (D.len ? addDays(D.from || today, D.len - 1) : null),
+        gap: D.gap,
+        nth: D.nth,
+      }),
       start: w.start || null,
       end: w.end || null,
       note: "",
       keep: true,
-      _src: seg,
+      _src: said,
     };
     if (!it.start && /\bafter\b/.test(l)) {
       const fx = fixItem({ ...it, note: seg });
@@ -1235,9 +1277,9 @@ function localParse(text) {
       if (!it.start && type !== "outing")
         asks.push({ i: items.length, need: "time", q: `What time is ${title}? (e.g. 5 to 6 pm)` });
     }
-    items.push(it, ...(days || type === "todo" ? [] : moreDates(seg, date)).map((d) => ({ ...it, date: d })));
+    items.push(it, ...(days || long || type === "todo" ? [] : moreDates(seg, date)).map((d) => ({ ...it, date: d })));
   });
-  return { items, asks };
+  return { items, asks, miss };
 }
 function pendingWork() {
   const out = [],
@@ -1338,6 +1380,7 @@ function dedupeEv() {
         e.rep,
         (e.days || []).slice().sort().join(),
         e.date || "",
+        e.to || "",
       ].join("|");
       if (seen.has(k)) return false;
       seen.add(k);
@@ -1416,7 +1459,7 @@ function evSave(quick) {
         at: Date.now(),
       };
   S.evlog = { ...(S.evlog || {}), [date + "|" + id]: rec };
-  S.tl[date + "|e-" + id] = Date.now();
+  S.tl[date + "|e-" + id] = rec.went ? Date.now() : "missed";
   if (rec.hw)
     S.todos = [
       ...(S.todos || []),
@@ -1472,7 +1515,15 @@ const dayList = (a) => {
           ? "Weekends"
           : o.map((x) => DAYS3[x]).join(", ");
 };
-const EVK = { class: "Class", online: "Online class", outing: "Outing", rest: "Rest", meal: "Meal", other: "" };
+const EVK = {
+  off: "No lessons",
+  class: "Class",
+  online: "Online class",
+  outing: "Outing",
+  rest: "Rest",
+  meal: "Meal",
+  other: "",
+};
 function evSub(e) {
   const who =
     e.who === "kid"
@@ -1480,17 +1531,17 @@ function evSub(e) {
       : e.who === "both"
         ? "Together"
         : "";
-  return [EVK[e.kind] ?? "", e.rep === "weekly" ? dayList(e.days) : "", who].filter(Boolean).join(" · ");
+  return [EVK[e.kind] ?? "", e.rep === "weekly" ? whenSay(e) : "", who].filter(Boolean).join(" · ");
 }
 function evLine(e) {
-  return `${e.rep === "weekly" ? dayList(e.days) : e.date ? fmt(e.date) : ""}${e.start ? ` · ${clock(toMins(e.start))}${e.end ? "–" + clock(toMins(e.end)) : ""}` : " · time not set"}`;
+  return `${whenSay(e)}${e.start ? ` · ${clock(toMins(e.start))}${e.end ? "–" + clock(toMins(e.end)) : ""}` : e.to || e.kind === "off" ? " · all day" : " · time not set"}`;
 }
 function routinesText() {
   return (
     (S.events || [])
       .map(
         (e) =>
-          `- id ${e.id}: "${e.title}" (${e.kind}, ${e.who}) ${e.rep === "weekly" ? "every " + dayList(e.days) : "on " + e.date} ${e.start || "?"}–${e.end || "?"}`,
+          `- id ${e.id}: "${e.title}" (${e.kind}, ${e.who}) ${e.rep === "weekly" ? "every " + dayList(e.days) + (e.until ? " until " + e.until : "") : "on " + e.date + (e.to ? " to " + e.to : "")} ${e.start || "?"}–${e.end || "?"}`,
       )
       .join("\n") || "(none yet)"
   );
@@ -1572,7 +1623,7 @@ function whenOf(txt) {
 }
 const RESTW = /\b(nap|naps|napping|sleep|sleeps|sleeping|rest|rests|resting)\b/i;
 function fixItem(x) {
-  if (["have", "update"].includes(x.type)) return x;
+  if (["have", "update", "cancel", "move", "off", "stop"].includes(x.type) || x.to) return x;
   const txt = [x.title, x.note].join(" "),
     w = whenOf(txt),
     days = x.date ? null : recurring(txt);
@@ -1683,6 +1734,7 @@ function gcMap(o) {
         .slice(-40),
     title: String(o.summary || o.title || o.name || "Busy").slice(0, 80),
     date: iso(sd),
+    to: allDay && ed > sd ? addDays(iso(ed), -1) : null, // Google ends an all-day event on the day after
     start: allDay ? null : hh(sd),
     end: allDay || !ed || isNaN(ed) ? null : hh(ed),
     who: "you",
@@ -1815,7 +1867,7 @@ async function gcSync(manual) {
 }
 // "Add to Google Calendar" on a class, outing or reminder, once the calendar is linked on the website; a weekly one repeats there too
 const gcAddBtn = (e) =>
-  window.DK_PLATFORM?.name !== "web" || !S.cal?.on || !e.start
+  window.DK_PLATFORM?.name !== "web" || !S.cal?.on || !e.start || e.gap || e.nth || e.until
     ? ""
     : e.gcal
       ? `<span class="xs muted">✓ In Google Calendar</span>`
@@ -1900,10 +1952,12 @@ function parseICS(txt) {
       en = P(e.DTEND);
     if (!s) return;
     const rr = e.RRULE || "",
-      weekly = /FREQ=(WEEKLY|DAILY)/.test(rr),
+      nth = [...rr.matchAll(/(-1|[1-5])(?:SU|MO|TU|WE|TH|FR|SA)/g)].map((x) => +x[1]),
+      weekly = /FREQ=(WEEKLY|DAILY)/.test(rr) || (/FREQ=MONTHLY/.test(rr) && nth.length > 0),
       until = (rr.match(/UNTIL=(\d{8})/) || [])[1],
+      last = en?.allDay && addDays(iso(en.d), -1), // an all-day event ends the day before the date in the file
       ds = iso(s.d);
-    if (!weekly && (ds < today || ds > lim)) return;
+    if (!weekly && ((last || ds) < today || ds > lim)) return;
     if (weekly && until && until < today.replace(/-/g, "")) return;
     let days = null;
     if (weekly) {
@@ -1925,7 +1979,14 @@ function parseICS(txt) {
       title,
       who: "you",
       date: weekly ? null : ds,
+      to: !weekly && last > ds ? last : null,
       days,
+      ...(weekly && {
+        from: ds,
+        until: until ? until.replace(/(....)(..)(..)/, "$1-$2-$3") : null,
+        gap: +(rr.match(/INTERVAL=(\d+)/) || [])[1] || 1,
+        nth: nth.length ? nth : null,
+      }),
       start: s.allDay ? null : hh(s.d),
       end: en && !en.allDay ? hh(en.d) : null,
       note: "From your calendar",

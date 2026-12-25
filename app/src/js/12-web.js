@@ -5,7 +5,7 @@ const wbSt = () => (S.wb = S.wb || { seen: {}, no: [] });
 const wbLine = (id) => id.replace(/\.L\d+$/, "");
 // the units on today's plan, for any track
 function wbTodayIds() {
-  if (S.unschool) return uwDay(dayNo).map((p) => p.id);
+  if (S.unschool) return uwPicks().map((p) => p.id);
   return dayPlan(today)
     .filter((i) => i.kind === "lesson" && !i.done && i.u)
     .flatMap((i) => (i.u.c?.unit ? [i.u.c.unit] : (i.u.c?.units || []).map((x) => x.id)));

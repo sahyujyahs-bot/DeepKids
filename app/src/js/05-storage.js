@@ -152,6 +152,7 @@ async function openAccount(acct, name) {
       console.warn("account sync failed", e);
       store = null;
       syncMode = "device";
+      setTimeout(backOnline, 15e3); // the connection may be back without the phone saying so
     }
     ui.acctLoading = false;
     padsLater();
@@ -283,6 +284,8 @@ function writeNow(known) {
         },
         () => {
           syncMode = "device";
+          clearTimeout(saveTimer);
+          saveTimer = setTimeout(() => store && writeNow(), 15e3); // until it is in the account
           return false;
         },
       );

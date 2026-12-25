@@ -162,7 +162,12 @@ async function guest(b) {
   await p.waitForTimeout(9500);
   ok("after a change, the new lesson is fetched", await weekIn(p));
   const packs = asked.filter((u) => u.endsWith(".bin"));
-  ok("and only that one", packs.length && packs.every((u) => u.includes(next)), packs.join());
+  const wk = await p.evaluate(() => weekUnits()); // the next project may have changed with it
+  ok(
+    "and nothing the week does not need",
+    packs.some((u) => u.includes(next)) && packs.every((u) => wk.some((id) => u.includes(id))),
+    packs.join(),
+  );
   await goOffline(x, true);
   await p.reload().catch(() => {});
   await isUp(p);

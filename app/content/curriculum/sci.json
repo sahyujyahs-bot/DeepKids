@@ -4911,7 +4911,8 @@
    "verify": [],
    "prerequisites": [
     "sci.plants.photosynthesis.L3",
-    "sci.plants.what-plants-need.L3"
+    "sci.plants.what-plants-need.L3",
+    "sci.plants.what-plants-need.L4"
    ],
    "go_deep": [
     "sci.plants.photosynthesis.L5",
@@ -5098,7 +5099,9 @@
     "N3-4"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.plants.plant-parts.L3"
+   ],
    "go_deep": [
     "sci.plants.plant-variety.L4",
     "sci.evolution.story-of-life.L3"
@@ -5219,7 +5222,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.plants.water-transport.L4"
+    "sci.plants.water-transport.L4",
+    "sci.what-is-life.cells.L4"
    ],
    "go_deep": [
     "sci.plants.inside-plants.L5"
@@ -5508,7 +5512,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.seeds-and-life-cycles.plant-life-cycle.L3"
+    "sci.seeds-and-life-cycles.plant-life-cycle.L3",
+    "sci.seeds-and-life-cycles.pollination.L4",
+    "sci.seeds-and-life-cycles.seeds-and-germination.L4"
    ],
    "go_deep": [
     "sci.seeds-and-life-cycles.plant-life-cycle.L5"
@@ -5543,7 +5549,9 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.seeds-and-life-cycles.plant-life-cycle.L4"
+    "sci.seeds-and-life-cycles.plant-life-cycle.L4",
+    "sci.seeds-and-life-cycles.pollination.L5",
+    "sci.seeds-and-life-cycles.seeds-and-germination.L5"
    ],
    "go_deep": [
     "sci.seeds-and-life-cycles.pollination.L5"
@@ -5618,7 +5626,8 @@
    "verify": [],
    "prerequisites": [
     "sci.seeds-and-life-cycles.pollination.L4",
-    "sci.plants.plant-parts.L3"
+    "sci.plants.plant-parts.L3",
+    "sci.plants.flower-parts-and-sexes.L5"
    ],
    "go_deep": [
     "sci.seeds-and-life-cycles.seed-dispersal.L5"
@@ -5656,7 +5665,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.seeds-and-life-cycles.pollination.L4"
+    "sci.seeds-and-life-cycles.pollination.L4",
+    "sci.seeds-and-life-cycles.seed-dispersal.L3"
    ],
    "go_deep": [
     "sci.seeds-and-life-cycles.seed-dispersal.L5"
@@ -6151,7 +6161,9 @@
    "covers": "Birds around us: feathers, beaks, nests and songs; feeding birds.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.animals.animals-around-us.L1"
+   ],
    "go_deep": [
     "sci.animals.birds.L4",
     "sci.evolution.fossils-and-extinction.L2"
@@ -6185,7 +6197,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.animals.birds.L1"
+    "sci.animals.birds.L1",
+    "sci.animals.vertebrate-groups.L4"
    ],
    "go_deep": [
     "sci.evolution.fossils-and-extinction.L4"
@@ -6221,7 +6234,9 @@
    "covers": "Ants, bees, butterflies, spiders (not insects!) and worms in the garden; counting legs.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.animals.animals-around-us.L2"
+   ],
    "go_deep": [
     "sci.animals.insects.L4",
     "sci.ecology.interdependence.L3"
@@ -6260,7 +6275,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.animals.insects.L2"
+    "sci.animals.insects.L2",
+    "sci.animals.invertebrates.L4",
+    "sci.animals.insects.L3"
    ],
    "go_deep": [
     "sci.ecology.interdependence.L4"
@@ -6759,7 +6776,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.animals.animal-babies.L2"
+    "sci.animals.animal-babies.L2",
+    "sci.animals.animal-life-cycles.L4"
    ],
    "go_deep": [
     "sci.animals.courtship-and-mates.L5"
@@ -6802,7 +6820,8 @@
    "verify": [],
    "prerequisites": [
     "sci.animals.courtship-and-mates.L4",
-    "sci.animals.animal-babies.L2"
+    "sci.animals.animal-babies.L2",
+    "sci.animals.animal-life-cycles.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -7352,7 +7371,9 @@
     "N4-9"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.habitats.habitats.L4"
+   ],
    "go_deep": [
     "sci.habitats.lands-and-lives.L5",
     "sci.ecology.biodiversity.L4"
@@ -7425,7 +7446,9 @@
    "covers": "Ponds, rivers and seas as homes; fish, frogs, lotus and algae.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.habitats.habitats.L3"
+   ],
    "go_deep": [
     "sci.habitats.water-habitats.L5",
     "sci.ecology.food-chains.L3"
@@ -7468,7 +7491,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.habitats.water-habitats.L3"
+    "sci.habitats.water-habitats.L3",
+    "sci.habitats.habitats.L4"
    ],
    "go_deep": [
     "sci.ecology.food-chains.L5"
@@ -7590,7 +7614,9 @@
    "covers": "Birds, trees, insects and street animals that share our streets.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.habitats.local-environments.L1"
+   ],
    "go_deep": [
     "sci.habitats.city-nature.L4"
    ],
@@ -7624,7 +7650,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.habitats.city-nature.L2"
+    "sci.habitats.city-nature.L2",
+    "sci.habitats.city-nature.L3"
    ],
    "go_deep": [],
    "go_wide": [
@@ -7660,7 +7687,9 @@
     "N3-6"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.habitats.habitats.L3"
+   ],
    "go_deep": [
     "sci.ecology.interdependence.L4",
     "sci.ecology.food-chains.L3"
@@ -7702,7 +7731,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.ecology.interdependence.L3"
+    "sci.ecology.interdependence.L3",
+    "sci.ecology.food-chains.L3"
    ],
    "go_deep": [
     "sci.ecology.interdependence.L5",
@@ -7954,7 +7984,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.ecology.cycles-and-decomposers.L3"
+    "sci.ecology.cycles-and-decomposers.L3",
+    "sci.ecology.food-chains.L4"
    ],
    "go_deep": [
     "sci.ecology.cycles-and-decomposers.L5"
@@ -7992,7 +8023,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.ecology.cycles-and-decomposers.L4"
+    "sci.ecology.cycles-and-decomposers.L4",
+    "sci.ecology.food-chains.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -8728,7 +8760,9 @@
    "covers": "Fossils are traces of old life; dinosaurs and the animals that came after.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.animals.animals-around-us.L2"
+   ],
    "go_deep": [
     "sci.evolution.fossils-and-extinction.L4",
     "sci.evolution.natural-selection.L4"
@@ -8768,7 +8802,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.evolution.fossils-and-extinction.L2"
+    "sci.evolution.fossils-and-extinction.L2",
+    "sci.planet-earth.rocks.L4"
    ],
    "go_deep": [
     "sci.evolution.fossils-and-extinction.L5",
@@ -8974,7 +9009,8 @@
    "verify": [],
    "prerequisites": [
     "sci.evolution.human-origins.L4",
-    "sci.evolution.story-of-life.L5"
+    "sci.evolution.story-of-life.L5",
+    "sci.evolution.closest-cousins.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -9008,7 +9044,9 @@
    "covers": "Chimpanzees, bonobos, gorillas and orangutans: how they live, play and care for each other.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.animals.animals-around-us.L2"
+   ],
    "go_deep": [
     "sci.evolution.closest-cousins.L5"
    ],
@@ -9041,7 +9079,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.evolution.closest-cousins.L2"
+    "sci.evolution.closest-cousins.L2",
+    "sci.evolution.family-tree-of-life.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -9077,7 +9116,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.evolution.story-of-life.L4"
+    "sci.evolution.story-of-life.L4",
+    "sci.classification.sorting-living-things.L4"
    ],
    "go_deep": [
     "sci.evolution.family-tree-of-life.L5"
@@ -9565,7 +9605,9 @@
    "covers": "Lice, ticks, fleas and worms; the mosquito and malaria; keeping safe.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.microorganisms.germs.L3"
+   ],
    "go_deep": [
     "sci.microorganisms.parasites.L4"
    ],
@@ -9750,7 +9792,9 @@
     "C2-4.2"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.body.body-parts.L1"
+   ],
    "go_deep": [],
    "go_wide": [
     "sci.body.teeth.L2",
@@ -9790,7 +9834,9 @@
     "C2-4.5"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.body.body-parts.L1"
+   ],
    "go_deep": [],
    "go_wide": [
     "sci.body.growing.L2",
@@ -10241,7 +10287,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.body.keeping-balance.L3"
+    "sci.body.keeping-balance.L3",
+    "sci.body.organs-inside.L4"
    ],
    "go_deep": [
     "sci.body.keeping-balance.L5"
@@ -10279,7 +10326,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.body.keeping-balance.L4"
+    "sci.body.keeping-balance.L4",
+    "sci.body.organs-inside.L5",
+    "sci.body.messages-in-the-body.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -10320,7 +10369,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.body.organs-inside.L3"
+    "sci.body.organs-inside.L3",
+    "sci.body.how-we-breathe.L3"
    ],
    "go_deep": [
     "sci.body.heart-blood-breath.L4"
@@ -10928,7 +10978,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.food.nutrients.L4"
+    "sci.food.nutrients.L4",
+    "sci.body.digestion.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -11196,7 +11247,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.senses.more-senses.L3"
+    "sci.senses.more-senses.L3",
+    "sci.senses.five-senses.L4"
    ],
    "go_deep": [
     "sci.senses.more-senses.L5"
@@ -11289,7 +11341,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.senses.perception.L3"
+    "sci.senses.perception.L3",
+    "sci.senses.five-senses.L4"
    ],
    "go_deep": [
     "sci.senses.perception.L5"
@@ -11770,7 +11823,9 @@
     "O3-8"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.microorganisms.germs.L3"
+   ],
    "go_deep": [
     "sci.food.food-safety.L4"
    ],
@@ -11804,7 +11859,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.food.food-safety.L3"
+    "sci.food.food-safety.L3",
+    "sci.microorganisms.germs.L4"
    ],
    "go_deep": [
     "sci.food.food-safety.L5"
@@ -11840,7 +11896,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.food.food-safety.L4"
+    "sci.food.food-safety.L4",
+    "sci.microorganisms.germs.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -11904,7 +11961,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.health.hygiene.L1"
+    "sci.health.hygiene.L1",
+    "sci.microorganisms.germs.L3"
    ],
    "go_deep": [
     "sci.microorganisms.germs.L3"
@@ -12358,7 +12416,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.microorganisms.germs.L4"
+    "sci.microorganisms.germs.L4",
+    "sci.health.how-diseases-spread.L2"
    ],
    "go_deep": [
     "sci.health.how-diseases-spread.L5"
@@ -12546,7 +12605,9 @@
    "covers": "The brain helps us think, remember and learn; memory games; how practice changes the brain.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.body.organs-inside.L3"
+   ],
    "go_deep": [
     "sci.mind.thinking-and-memory.L5",
     "sci.mind.thinking-without-brains.L5",
@@ -12580,7 +12641,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.mind.thinking-and-memory.L3"
+    "sci.mind.thinking-and-memory.L3",
+    "sci.mind.brain-and-nerves.L5"
    ],
    "go_deep": [
     "sci.mind.thinking-without-brains.L5",
@@ -12764,7 +12826,9 @@
    "covers": "Who am I? My body, my likes, my feelings.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.me-and-others.me-and-others.L1"
+   ],
    "go_deep": [
     "sci.mind.sense-of-self.L4"
    ],
@@ -13582,7 +13646,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.materials.using-materials.L3"
+    "sci.materials.using-materials.L3",
+    "sci.materials.properties.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -13615,7 +13680,10 @@
     "C1-4.3"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.materials.what-is-it-made-of.L1",
+    "sci.materials.properties.L1"
+   ],
    "go_deep": [
     "sci.materials.sorting-materials.L3"
    ],
@@ -13664,7 +13732,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.materials.sorting-materials.L1"
+    "sci.materials.sorting-materials.L1",
+    "sci.materials.properties.L3"
    ],
    "go_deep": [
     "sci.materials.sorting-materials.L4"
@@ -13714,7 +13783,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.materials.sorting-materials.L3"
+    "sci.materials.sorting-materials.L3",
+    "sci.materials.properties.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -13863,7 +13933,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.materials.testing-materials.L3"
+    "sci.materials.testing-materials.L3",
+    "sci.materials.properties.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -14337,7 +14408,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.states.evaporation-and-condensation.L3"
+    "sci.states.evaporation-and-condensation.L3",
+    "sci.states.particles.L4"
    ],
    "go_deep": [
     "sci.states.evaporation-and-condensation.L5"
@@ -14384,7 +14456,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.states.evaporation-and-condensation.L4"
+    "sci.states.evaporation-and-condensation.L4",
+    "sci.states.particles.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -14442,7 +14515,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.states.solids-liquids-gases.L5"
+    "sci.states.solids-liquids-gases.L5",
+    "sci.the-very-small.molecules.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -14534,7 +14608,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.states.dissolving.L3"
+    "sci.states.dissolving.L3",
+    "sci.states.particles.L4"
    ],
    "go_deep": [
     "sci.states.dissolving.L5"
@@ -14577,7 +14652,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.states.dissolving.L4"
+    "sci.states.dissolving.L4",
+    "sci.states.particles.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -14625,7 +14701,9 @@
    "covers": "What floats and what sinks; guessing before testing.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.materials.properties.L2"
+   ],
    "go_deep": [
     "sci.states.floating-and-sinking.L4"
    ],
@@ -14916,7 +14994,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.states.liquids-up-close.L3"
+    "sci.states.liquids-up-close.L3",
+    "sci.states.particles.L4"
    ],
    "go_deep": [
     "sci.states.liquids-up-close.L5"
@@ -15054,7 +15133,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.energy.heat.L3"
+    "sci.energy.heat.L3",
+    "sci.energy.heat.L4",
+    "sci.states.expanding-when-hot.L3"
    ],
    "go_deep": [
     "sci.states.expanding-when-hot.L5"
@@ -15224,7 +15305,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.states.solids-liquids-gases.L5"
+    "sci.states.solids-liquids-gases.L5",
+    "sci.states.plasma.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -15498,7 +15580,9 @@
    "covers": "What fire needs; fire safety; how humans learned to use fire.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.changes.reversible-and-irreversible.L2"
+   ],
    "go_deep": [
     "sci.changes.fire.L4"
    ],
@@ -15530,7 +15614,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.changes.fire.L3"
+    "sci.changes.fire.L3",
+    "sci.changes.chemical-reactions.L4"
    ],
    "go_deep": [
     "sci.changes.fire.L5"
@@ -15563,7 +15648,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.changes.fire.L4"
+    "sci.changes.fire.L4",
+    "sci.changes.chemical-reactions.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -15596,7 +15682,9 @@
    "covers": "Cooking changes food: melting butter, boiling rice, setting curd.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.states.solids-liquids-gases.L2"
+   ],
    "go_deep": [
     "sci.changes.kitchen-science.L4"
    ],
@@ -15630,7 +15718,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.changes.kitchen-science.L2"
+    "sci.changes.kitchen-science.L2",
+    "sci.changes.chemical-reactions.L4"
    ],
    "go_deep": [
     "sci.changes.kitchen-science.L5"
@@ -15666,7 +15755,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.changes.kitchen-science.L4"
+    "sci.changes.kitchen-science.L4",
+    "sci.changes.chemical-reactions.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -15703,7 +15793,10 @@
     "O3-7"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.basic-needs.my-house.L1",
+    "sci.materials.using-materials.L3"
+   ],
    "go_deep": [
     "sci.making-things.design-and-build.L3"
    ],
@@ -15771,7 +15864,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.materials.properties.L3"
+    "sci.materials.properties.L3",
+    "sci.basic-needs.clothes.L1"
    ],
    "go_deep": [],
    "go_wide": [
@@ -15897,7 +15991,9 @@
    "covers": "Velcro from burrs, gecko-feet tape, lotus leaves that stay clean.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.habitats.adaptations.L3"
+   ],
    "go_deep": [
     "sci.making-things.biomimicry.L5"
    ],
@@ -15967,7 +16063,9 @@
    "covers": "Wet and dry waste; where waste goes.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.materials.natural-and-made.L2"
+   ],
    "go_deep": [
     "sci.waste.sorting-waste.L3",
     "sci.waste.reduce-reuse-recycle.L3"
@@ -16115,7 +16213,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.waste.reduce-reuse-recycle.L3"
+    "sci.waste.reduce-reuse-recycle.L3",
+    "sci.ecology.cycles-and-decomposers.L3"
    ],
    "go_deep": [
     "sci.waste.compost-and-disposal.L5"
@@ -16721,7 +16820,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.forces.friction.L3"
+    "sci.forces.friction.L3",
+    "sci.forces.friction.L4"
    ],
    "go_deep": [
     "sci.forces.air-water-resistance.L5"
@@ -16831,7 +16931,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.forces.push-and-pull.L3"
+    "sci.forces.push-and-pull.L3",
+    "sci.forces.balanced-forces.L4"
    ],
    "go_deep": [
     "sci.forces.normal-force.L5"
@@ -16873,7 +16974,8 @@
    "verify": [],
    "prerequisites": [
     "sci.forces.normal-force.L4",
-    "sci.forces.push-and-pull.L3"
+    "sci.forces.push-and-pull.L3",
+    "sci.forces.balanced-forces.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -17516,7 +17618,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.forces.push-and-pull.L3"
+    "sci.forces.push-and-pull.L3",
+    "sci.forces.fields.L4"
    ],
    "go_deep": [
     "sci.forces.four-forces.L5"
@@ -17560,7 +17663,8 @@
    "verify": [],
    "prerequisites": [
     "sci.forces.four-forces.L4",
-    "sci.forces.push-and-pull.L3"
+    "sci.forces.push-and-pull.L3",
+    "sci.forces.fields.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -17603,7 +17707,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.magnets.poles.L3"
+    "sci.magnets.poles.L3",
+    "sci.magnets.poles.L4",
+    "sci.gravity.falling.L3"
    ],
    "go_deep": [
     "sci.forces.fields.L5"
@@ -17725,7 +17831,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.forces.flight.L3"
+    "sci.forces.flight.L3",
+    "sci.forces.air-water-resistance.L4",
+    "sci.forces.balanced-forces.L4"
    ],
    "go_deep": [
     "sci.forces.flight.L5"
@@ -17764,7 +17872,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.forces.flight.L4"
+    "sci.forces.flight.L4",
+    "sci.forces.air-water-resistance.L5",
+    "sci.forces.balanced-forces.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -17865,7 +17975,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.gravity.falling.L3"
+    "sci.gravity.falling.L3",
+    "sci.forces.air-water-resistance.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -17941,7 +18052,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.gravity.weight-and-mass.L3"
+    "sci.gravity.weight-and-mass.L3",
+    "sci.gravity.falling.L4"
    ],
    "go_deep": [
     "sci.gravity.weight-and-mass.L5"
@@ -18039,7 +18151,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.gravity.weight-and-mass.L3"
+    "sci.gravity.weight-and-mass.L3",
+    "sci.gravity.weight-and-mass.L4",
+    "sci.sky.solar-system.L3"
    ],
    "go_deep": [
     "sci.gravity.orbits.L5",
@@ -18076,7 +18190,8 @@
    "verify": [],
    "prerequisites": [
     "sci.gravity.orbits.L4",
-    "sci.gravity.weight-and-mass.L5"
+    "sci.gravity.weight-and-mass.L5",
+    "sci.motion.newtons-laws.L5"
    ],
    "go_deep": [
     "sci.gravity.spacetime.L5"
@@ -18113,7 +18228,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.gravity.orbits.L5"
+    "sci.gravity.orbits.L5",
+    "sci.space-time.relativity.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -18391,7 +18507,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.motion.kinds-of-motion.L2"
+    "sci.motion.kinds-of-motion.L2",
+    "sci.gravity.falling.L3"
    ],
    "go_deep": [
     "sci.motion.swings-and-pendulums.L4"
@@ -18550,7 +18667,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.forces.changing-motion.L3"
+    "sci.forces.changing-motion.L3",
+    "sci.forces.friction.L3"
    ],
    "go_deep": [
     "sci.motion.newtons-laws.L4"
@@ -18586,7 +18704,8 @@
    "verify": [],
    "prerequisites": [
     "sci.motion.newtons-laws.L3",
-    "sci.forces.changing-motion.L3"
+    "sci.forces.changing-motion.L3",
+    "sci.forces.balanced-forces.L4"
    ],
    "go_deep": [
     "sci.motion.newtons-laws.L5"
@@ -18622,7 +18741,8 @@
    "verify": [],
    "prerequisites": [
     "sci.motion.newtons-laws.L4",
-    "sci.forces.changing-motion.L3"
+    "sci.forces.changing-motion.L3",
+    "sci.forces.balanced-forces.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -18658,7 +18778,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.motion.speed.L4"
+    "sci.motion.speed.L4",
+    "sci.forces.direction-and-size.L4"
    ],
    "go_deep": [
     "sci.motion.describing-motion.L5"
@@ -18826,7 +18947,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.motion.spinning.L4"
+    "sci.motion.spinning.L4",
+    "sci.motion.momentum.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -18936,7 +19058,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.motion.kinds-of-motion.L2"
+    "sci.motion.kinds-of-motion.L2",
+    "sci.forces.changing-motion.L3"
    ],
    "go_deep": [
     "sci.motion.physics-of-sport.L5"
@@ -18986,7 +19109,8 @@
    "verify": [],
    "prerequisites": [
     "sci.motion.physics-of-sport.L3",
-    "sci.motion.kinds-of-motion.L2"
+    "sci.motion.kinds-of-motion.L2",
+    "sci.motion.newtons-laws.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -19164,7 +19288,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.energy.energy-around-us.L4"
+    "sci.energy.energy-around-us.L4",
+    "sci.energy.stored-energy.L4"
    ],
    "go_deep": [
     "sci.energy.transfers.L5",
@@ -19281,7 +19406,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.energy.energy-around-us.L4"
+    "sci.energy.energy-around-us.L4",
+    "sci.energy.renewable-and-not.L3"
    ],
    "go_deep": [
     "sci.energy.sources-and-saving.L5"
@@ -19470,7 +19596,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.energy.heat.L3"
+    "sci.energy.heat.L3",
+    "sci.states.particles.L4"
    ],
    "go_deep": [
     "sci.energy.heat.L5"
@@ -19607,7 +19734,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.energy.stored-energy.L3"
+    "sci.energy.stored-energy.L3",
+    "sci.energy.energy-around-us.L4"
    ],
    "go_deep": [
     "sci.energy.stored-energy.L5"
@@ -19642,7 +19770,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.energy.stored-energy.L4"
+    "sci.energy.stored-energy.L4",
+    "sci.energy.energy-around-us.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -19715,7 +19844,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.energy.heat-moves.L3"
+    "sci.energy.heat-moves.L3",
+    "sci.energy.heat.L4"
    ],
    "go_deep": [
     "sci.energy.heat-moves.L5"
@@ -19749,7 +19879,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.energy.heat-moves.L4"
+    "sci.energy.heat-moves.L4",
+    "sci.energy.heat.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -19833,7 +19964,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.energy.transfers.L5"
+    "sci.energy.transfers.L5",
+    "sci.energy.heat.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -19876,7 +20008,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.energy.heat-moves.L3"
+    "sci.energy.heat-moves.L3",
+    "sci.energy.heat-moves.L4"
    ],
    "go_deep": [
     "sci.energy.engines-and-fridges.L5"
@@ -20026,7 +20159,9 @@
     "C2-6.2"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.electricity.uses-of-electricity.L2"
+   ],
    "go_deep": [
     "sci.electricity.electrical-safety.L4"
    ],
@@ -20063,7 +20198,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.electricity.electrical-safety.L2"
+    "sci.electricity.electrical-safety.L2",
+    "sci.electricity.conductors-and-insulators.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -20100,7 +20236,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.electricity.uses-of-electricity.L2"
+    "sci.electricity.uses-of-electricity.L2",
+    "sci.electricity.electrical-safety.L2"
    ],
    "go_deep": [
     "sci.electricity.circuits.L4",
@@ -20147,7 +20284,8 @@
    "verify": [],
    "prerequisites": [
     "sci.electricity.circuits.L2",
-    "sci.electricity.uses-of-electricity.L2"
+    "sci.electricity.uses-of-electricity.L2",
+    "sci.electricity.simple-circuits.L4"
    ],
    "go_deep": [
     "sci.electricity.circuits.L5",
@@ -20288,7 +20426,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.electricity.circuits.L4"
+    "sci.electricity.circuits.L4",
+    "sci.electricity.switches.L3"
    ],
    "go_deep": [],
    "go_wide": [
@@ -20326,7 +20465,9 @@
    "covers": "Where we use electricity; mains and cells; keeping safe; a complete loop (cell, wires, bulb, switch); conductors and insulators; why a gap stops it",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.electricity.circuits.L2"
+   ],
    "go_deep": [
     "sci.electricity.simple-circuits.L4",
     "sci.electricity.circuits.L4",
@@ -20471,7 +20612,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.electricity.static-and-charge.L4"
+    "sci.electricity.static-and-charge.L4",
+    "sci.the-very-small.inside-the-atom.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -20509,7 +20651,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.electricity.circuits.L5"
+    "sci.electricity.circuits.L5",
+    "sci.electricity.conductors-and-insulators.L4",
+    "sci.electricity.static-and-charge.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -20584,7 +20728,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.electricity.conductors-and-insulators.L4"
+    "sci.electricity.conductors-and-insulators.L4",
+    "sci.electricity.current-and-resistance.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -20671,7 +20816,8 @@
    "verify": [],
    "prerequisites": [
     "sci.magnets.magnets-and-materials.L3",
-    "sci.materials.magnetic-materials.L3"
+    "sci.materials.magnetic-materials.L3",
+    "sci.magnets.magnets-and-materials.L4"
    ],
    "go_deep": [
     "sci.magnets.poles.L5"
@@ -20750,7 +20896,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.magnets.poles.L3"
+    "sci.magnets.poles.L3",
+    "sci.magnets.magnets-and-materials.L4"
    ],
    "go_deep": [
     "sci.magnets.poles.L5"
@@ -20793,7 +20940,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.magnets.poles.L4"
+    "sci.magnets.poles.L4",
+    "sci.magnets.magnets-and-materials.L5"
    ],
    "go_deep": [
     "sci.magnets.compass-and-earth.L5"
@@ -20840,7 +20988,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.magnets.poles.L3"
+    "sci.magnets.poles.L3",
+    "sci.magnets.poles.L4"
    ],
    "go_deep": [
     "sci.magnets.compass-and-earth.L5"
@@ -20922,7 +21071,8 @@
    "verify": [],
    "prerequisites": [
     "sci.magnets.poles.L3",
-    "sci.electricity.circuits.L4"
+    "sci.electricity.circuits.L4",
+    "sci.magnets.poles.L4"
    ],
    "go_deep": [
     "sci.magnets.electromagnets.L5"
@@ -21680,7 +21830,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.light.colour.L3"
+    "sci.light.colour.L3",
+    "sci.light.refraction.L4"
    ],
    "go_deep": [
     "sci.light.colour.L5"
@@ -21721,7 +21872,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.light.colour.L4"
+    "sci.light.colour.L4",
+    "sci.light.refraction.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -21765,7 +21917,9 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.light.light-sources.L2"
+    "sci.light.light-sources.L2",
+    "sci.light.what-is-light.L4",
+    "sci.sky.solar-system.L3"
    ],
    "go_deep": [],
    "go_wide": [
@@ -21965,7 +22119,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.light.refraction.L3"
+    "sci.light.refraction.L3",
+    "sci.light.how-we-see.L4"
    ],
    "go_deep": [
     "sci.light.refraction.L5"
@@ -22046,7 +22201,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.light.what-is-light.L3"
+    "sci.light.what-is-light.L3",
+    "sci.light.what-is-light.L4",
+    "sci.light.colour.L4"
    ],
    "go_deep": [
     "sci.light.invisible-light.L5"
@@ -22164,7 +22321,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.light.what-is-light.L5"
+    "sci.light.what-is-light.L5",
+    "sci.sound.waves.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -22203,7 +22361,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.light.what-is-light.L3"
+    "sci.light.what-is-light.L3",
+    "sci.light.what-is-light.L4"
    ],
    "go_deep": [
     "sci.light.lasers.L5"
@@ -22280,7 +22439,9 @@
    "covers": "Fireflies, glowing mushrooms and deep-sea fish make their own light.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.light.light-sources.L2"
+   ],
    "go_deep": [
     "sci.light.living-light.L5"
    ],
@@ -22317,7 +22478,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.light.living-light.L3"
+    "sci.light.living-light.L3",
+    "sci.light.living-light.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -22356,7 +22518,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.light.refraction.L3"
+    "sci.light.refraction.L3",
+    "sci.light.reflection.L4",
+    "sci.light.refraction.L4"
    ],
    "go_deep": [
     "sci.light.light-carries-messages.L5"
@@ -22540,7 +22704,9 @@
     "C1-6.2"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sound.sources-of-sound.L1"
+   ],
    "go_deep": [
     "sci.sound.hearing.L3"
    ],
@@ -22573,7 +22739,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sound.hearing.L1"
+    "sci.sound.hearing.L1",
+    "sci.sound.sources-of-sound.L3"
    ],
    "go_deep": [
     "sci.sound.hearing.L4"
@@ -22605,7 +22772,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sound.hearing.L3"
+    "sci.sound.hearing.L3",
+    "sci.sound.sound-moves.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -22685,7 +22853,9 @@
    "verify": [],
    "prerequisites": [
     "sci.sound.sound-moves.L1",
-    "sci.sound.sources-of-sound.L3"
+    "sci.sound.sources-of-sound.L3",
+    "sci.sound.sources-of-sound.L4",
+    "sci.sound.sound-moves.L2"
    ],
    "go_deep": [
     "sci.sound.sound-moves.L5",
@@ -22731,7 +22901,8 @@
    "verify": [],
    "prerequisites": [
     "sci.sound.sound-moves.L4",
-    "sci.sound.sources-of-sound.L3"
+    "sci.sound.sources-of-sound.L3",
+    "sci.sound.vibration.L5"
    ],
    "go_deep": [
     "sci.sound.vibration.L5"
@@ -22782,7 +22953,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.sound.sources-of-sound.L3"
+    "sci.sound.sources-of-sound.L3",
+    "sci.sound.sources-of-sound.L4"
    ],
    "go_deep": [
     "sci.sound.volume-and-pitch.L5"
@@ -22886,7 +23058,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sound.sources-of-sound.L1"
+    "sci.sound.sources-of-sound.L1",
+    "sci.sound.sound-moves.L2"
    ],
    "go_deep": [
     "sci.sound.music.L4"
@@ -22982,7 +23155,8 @@
    "verify": [],
    "prerequisites": [
     "sci.sound.music.L4",
-    "sci.sound.sources-of-sound.L3"
+    "sci.sound.sources-of-sound.L3",
+    "sci.sound.volume-and-pitch.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -23032,7 +23206,9 @@
    "covers": "Ripples in water, a slinky, a Mexican wave: energy moves, the water stays.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sound.sources-of-sound.L3"
+   ],
    "go_deep": [
     "sci.sound.waves.L4"
    ],
@@ -23075,7 +23251,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sound.waves.L3"
+    "sci.sound.waves.L3",
+    "sci.sound.sound-moves.L4"
    ],
    "go_deep": [
     "sci.sound.waves.L5"
@@ -23119,7 +23296,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sound.waves.L4"
+    "sci.sound.waves.L4",
+    "sci.sound.vibration.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -23235,7 +23413,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sound.volume-and-pitch.L5"
+    "sci.sound.volume-and-pitch.L5",
+    "sci.sound.waves.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -23308,7 +23487,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.sky.sun-moon-stars.L1"
+    "sci.sky.sun-moon-stars.L1",
+    "sci.sky.sun-moon-stars.L2"
    ],
    "go_deep": [
     "sci.sky.sun-moon-stars.L4",
@@ -23607,7 +23787,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sky.moon-phases.L3"
+    "sci.sky.moon-phases.L3",
+    "sci.sky.sun-moon-stars.L4"
    ],
    "go_deep": [
     "sci.sky.moon-phases.L5"
@@ -23718,7 +23899,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sky.sun-moon-stars.L4"
+    "sci.sky.sun-moon-stars.L4",
+    "sci.sky.the-sun.L4"
    ],
    "go_deep": [
     "sci.sky.stars-and-galaxies.L5",
@@ -23809,7 +23991,9 @@
    "covers": "Telescopes, rockets and astronauts; India's space missions.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sky.solar-system.L3"
+   ],
    "go_deep": [
     "sci.sky.exploring-space.L4"
    ],
@@ -23848,7 +24032,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sky.exploring-space.L3"
+    "sci.sky.exploring-space.L3",
+    "sci.gravity.orbits.L4"
    ],
    "go_deep": [
     "sci.sky.exploring-space.L5"
@@ -23933,7 +24118,9 @@
    "covers": "Looking at the night sky: Moon, bright stars, planets.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sky.sun-moon-stars.L1"
+   ],
    "go_deep": [
     "sci.sky.stargazing.L3"
    ],
@@ -23965,7 +24152,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sky.stargazing.L1"
+    "sci.sky.stargazing.L1",
+    "sci.sky.sun-moon-stars.L3"
    ],
    "go_deep": [
     "sci.sky.stargazing.L4"
@@ -24005,7 +24193,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sky.stargazing.L3"
+    "sci.sky.stargazing.L3",
+    "sci.sky.sun-moon-stars.L4"
    ],
    "go_deep": [
     "sci.sky.stargazing.L5"
@@ -24084,7 +24273,9 @@
    "covers": "Babylonian, Greek, Indian (Jyotisha), Chinese and Maya sky-watchers; calendars from the sky.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sky.sun-moon-stars.L3"
+   ],
    "go_deep": [
     "sci.sky.history-of-astronomy.L4"
    ],
@@ -24243,7 +24434,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sky.the-sun.L3"
+    "sci.sky.the-sun.L3",
+    "sci.sky.sun-moon-stars.L4"
    ],
    "go_deep": [
     "sci.sky.the-sun.L5"
@@ -24561,7 +24753,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.what-is-life.signs-of-life.L3"
+    "sci.what-is-life.signs-of-life.L3",
+    "sci.sky.solar-system.L3"
    ],
    "go_deep": [
     "sci.sky.life-beyond-earth.L5"
@@ -24607,7 +24800,9 @@
    "verify": [],
    "prerequisites": [
     "sci.sky.life-beyond-earth.L3",
-    "sci.what-is-life.signs-of-life.L4"
+    "sci.what-is-life.signs-of-life.L4",
+    "sci.sky.other-worlds.L5",
+    "sci.sky.life-beyond-earth.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -24653,7 +24848,9 @@
     "C2-5.3"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sky.sun-moon-stars.L2"
+   ],
    "go_deep": [
     "sci.day-night-seasons.day-and-night.L3"
    ],
@@ -24821,7 +25018,9 @@
    "covers": "Seasons of India: summer, monsoon, winter; what changes.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.weather.weather.L1"
+   ],
    "go_deep": [
     "sci.day-night-seasons.seasons.L3"
    ],
@@ -24863,7 +25062,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.day-night-seasons.seasons.L2"
+    "sci.day-night-seasons.seasons.L2",
+    "sci.day-night-seasons.day-and-night.L3"
    ],
    "go_deep": [
     "sci.day-night-seasons.seasons.L5"
@@ -24911,7 +25111,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.day-night-seasons.seasons.L3"
+    "sci.day-night-seasons.seasons.L3",
+    "sci.day-night-seasons.day-and-night.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -25045,7 +25246,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.day-night-seasons.day-and-night.L5"
+    "sci.day-night-seasons.day-and-night.L5",
+    "sci.planet-earth.maps-and-directions.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -25092,7 +25294,9 @@
     "C4-4.1"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.planet-earth.rocks.L4"
+   ],
    "go_deep": [
     "sci.planet-earth.structure-of-earth.L5",
     "sci.planet-earth.volcanoes-and-earthquakes.L4"
@@ -25244,7 +25448,9 @@
     "C2-1.4"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.materials.properties.L2"
+   ],
    "go_deep": [
     "sci.planet-earth.rocks.L4",
     "sci.planet-earth.soil-and-crops.L3"
@@ -25449,7 +25655,9 @@
     "N4-9"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.planet-earth.maps-and-directions.L4"
+   ],
    "go_deep": [
     "sci.planet-earth.landforms.L5"
    ],
@@ -25491,7 +25699,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.planet-earth.landforms.L4"
+    "sci.planet-earth.landforms.L4",
+    "sci.planet-earth.structure-of-earth.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -25675,7 +25884,9 @@
     "N5-10"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.ecology.interdependence.L4"
+   ],
    "go_deep": [],
    "go_wide": [
     "sci.planet-earth.structure-of-earth.L5",
@@ -25875,7 +26086,9 @@
    "covers": "Where rain comes from; clouds are tiny drops of water.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.weather.weather.L1"
+   ],
    "go_deep": [
     "sci.weather.clouds-and-rain.L4"
    ],
@@ -25907,7 +26120,9 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.weather.clouds-and-rain.L2"
+    "sci.weather.clouds-and-rain.L2",
+    "sci.states.evaporation-and-condensation.L4",
+    "sci.weather.clouds-and-rain.L3"
    ],
    "go_deep": [],
    "go_wide": [
@@ -26013,7 +26228,10 @@
    "covers": "Cyclones, floods, droughts, landslides; staying safe; how communities help.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.weather.weather.L4",
+    "sci.weather.clouds-and-rain.L4"
+   ],
    "go_deep": [],
    "go_wide": [
     "sci.weather.weather.L4",
@@ -26210,7 +26428,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.weather.wind-and-air.L3"
+    "sci.weather.wind-and-air.L3",
+    "sci.weather.clouds-and-rain.L4"
    ],
    "go_deep": [
     "sci.weather.monsoon-and-oceans.L5"
@@ -26606,7 +26825,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.water.water-sources-and-uses.L3"
+    "sci.water.water-sources-and-uses.L3",
+    "sci.states.evaporation-and-condensation.L3"
    ],
    "go_deep": [
     "sci.water.water-cycle.L5"
@@ -27575,7 +27795,9 @@
    "covers": "Scientists are curious people; stories of discoveries from India and the world.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.how-we-know.asking-questions.L1"
+   ],
    "go_deep": [
     "sci.how-we-know.stories-of-discovery.L3"
    ],
@@ -27644,7 +27866,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.how-we-know.stories-of-discovery.L3"
+    "sci.how-we-know.stories-of-discovery.L3",
+    "sci.how-we-know.stories-of-discovery.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -27714,7 +27937,8 @@
    "verify": [],
    "prerequisites": [
     "sci.how-we-know.questioning-evidence.L3",
-    "sci.how-we-know.fair-tests.L5"
+    "sci.how-we-know.fair-tests.L5",
+    "sci.how-we-know.questioning-evidence.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -27746,7 +27970,9 @@
    "covers": "Should we test medicines on animals? Should we change crops' genes? Talking about hard choices.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.how-we-know.stories-of-discovery.L4"
+   ],
    "go_deep": [
     "sci.how-we-know.science-and-right-wrong.L5"
    ],
@@ -28211,7 +28437,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.energy.transfers.L4"
+    "sci.energy.transfers.L4",
+    "sci.order-chaos.order-and-chaos.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -28320,7 +28547,9 @@
    "covers": "Games where one wins only if another loses, and games where everyone can win; does nature balance everything out?",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.me-and-others.playing-fair.L1"
+   ],
    "go_deep": [],
    "go_wide": [
     "sci.order-chaos.order-and-chaos.L4",
@@ -28353,7 +28582,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.order-chaos.entropy.L4"
+    "sci.order-chaos.entropy.L4",
+    "sci.order-chaos.chance.L4"
    ],
    "go_deep": [],
    "go_wide": [],
@@ -28389,7 +28619,9 @@
    "covers": "Dreams feel real until we wake; things we can't see but know are there (air, sounds).",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.senses.five-senses.L1"
+   ],
    "go_deep": [
     "sci.what-is-real.perception-and-reality.L4",
     "sci.what-is-real.consciousness.L2"
@@ -28422,7 +28654,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.what-is-real.perception-and-reality.L2"
+    "sci.what-is-real.perception-and-reality.L2",
+    "sci.senses.perception.L4"
    ],
    "go_deep": [
     "sci.what-is-real.consciousness.L4"
@@ -28455,7 +28688,9 @@
    "covers": "Being awake and noticing; what it feels like to be you.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.mind.sense-of-self.L2"
+   ],
    "go_deep": [
     "sci.what-is-real.consciousness.L4",
     "sci.what-is-real.other-minds.L4"
@@ -28492,7 +28727,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.what-is-real.consciousness.L2"
+    "sci.what-is-real.consciousness.L2",
+    "sci.mind.brain-and-nerves.L4"
    ],
    "go_deep": [
     "sci.what-is-real.other-minds.L4"
@@ -28530,7 +28766,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.what-is-real.consciousness.L4"
+    "sci.what-is-real.consciousness.L4",
+    "sci.animals.animal-minds.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -28737,7 +28974,9 @@
    "covers": "Flat and solid: 2D and 3D shapes; a flat creature's world.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.space-time.space.L2"
+   ],
    "go_deep": [
     "sci.space-time.dimensions.L4"
    ],
@@ -28784,7 +29023,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.space-time.dimensions.L2"
+    "sci.space-time.dimensions.L2",
+    "sci.space-time.space.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -28832,7 +29072,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.space-time.time.L4"
+    "sci.space-time.time.L4",
+    "sci.space-time.space.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -29126,7 +29367,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.the-very-small.atoms.L5"
+    "sci.the-very-small.atoms.L5",
+    "sci.the-very-small.waves-of-matter.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -29506,7 +29748,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.light.what-is-light.L5"
+    "sci.light.what-is-light.L5",
+    "sci.the-very-small.light-wave-or-packet.L4"
    ],
    "go_deep": [
     "sci.the-very-small.quantum.L5"
@@ -29686,7 +29929,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.sky.sun-moon-stars.L3"
+    "sci.sky.sun-moon-stars.L3",
+    "sci.story-of-universe.galaxies.L3"
    ],
    "go_deep": [
     "sci.story-of-universe.galaxies-and-big-bang.L5"
@@ -29725,7 +29969,8 @@
    "verify": [],
    "prerequisites": [
     "sci.story-of-universe.galaxies-and-big-bang.L3",
-    "sci.sky.sun-moon-stars.L4"
+    "sci.sky.sun-moon-stars.L4",
+    "sci.story-of-universe.galaxies.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -29806,7 +30051,8 @@
    "verify": [],
    "prerequisites": [
     "sci.story-of-universe.galaxies.L3",
-    "sci.sky.sun-moon-stars.L4"
+    "sci.sky.sun-moon-stars.L4",
+    "sci.sky.stars-and-galaxies.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -29846,7 +30092,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.story-of-universe.galaxies-and-big-bang.L3"
+    "sci.story-of-universe.galaxies-and-big-bang.L3",
+    "sci.sky.stars-and-galaxies.L4"
    ],
    "go_deep": [
     "sci.story-of-universe.big-bang.L5"
@@ -30006,7 +30253,9 @@
    "verify": [],
    "prerequisites": [
     "sci.story-of-universe.black-holes.L3",
-    "sci.gravity.falling.L3"
+    "sci.gravity.falling.L3",
+    "sci.gravity.spacetime.L5",
+    "sci.sky.stars-and-galaxies.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -30076,7 +30325,9 @@
    "covers": "My family; families of many kinds.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.family.my-family.L1"
+   ],
    "go_deep": [
     "sci.family.family.L3",
     "sci.community.community-and-helpers.L3"
@@ -30160,7 +30411,8 @@
    ],
    "verify": [],
    "prerequisites": [
-    "sci.family.family.L3"
+    "sci.family.family.L3",
+    "sci.community.neighbourhood-and-help.L2"
    ],
    "go_deep": [
     "sci.community.community-and-helpers.L4"
@@ -30248,7 +30500,9 @@
     "O3-3"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.community.festivals-around-me.L1"
+   ],
    "go_deep": [
     "sci.community.festivals.L4"
    ],
@@ -30320,7 +30574,10 @@
     "O3-10"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.community.getting-around.L1",
+    "sci.community.sending-messages.L1"
+   ],
    "go_deep": [
     "sci.community.transport-and-communication.L4"
    ],
@@ -30528,7 +30785,10 @@
     "O5-5"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.planet-earth.maps-and-directions.L4",
+    "sci.planet-earth.landforms.L4"
+   ],
    "go_deep": [],
    "go_wide": [
     "sci.india.national-identity.L5",
@@ -30572,7 +30832,9 @@
     "O5-1"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.india.states-and-features.L5"
+   ],
    "go_deep": [],
    "go_wide": [
     "sci.india.national-identity.L5",
@@ -30770,7 +31032,8 @@
    "verify": [],
    "prerequisites": [
     "sci.chemistry.elements.L2",
-    "sci.materials.what-is-it-made-of.L3"
+    "sci.materials.what-is-it-made-of.L3",
+    "sci.the-very-small.atoms.L3"
    ],
    "go_deep": [
     "sci.chemistry.elements.L5",
@@ -30822,7 +31085,8 @@
    "verify": [],
    "prerequisites": [
     "sci.chemistry.elements.L4",
-    "sci.materials.what-is-it-made-of.L3"
+    "sci.materials.what-is-it-made-of.L3",
+    "sci.the-very-small.atoms.L5"
    ],
    "go_deep": [
     "sci.chemistry.bonds.L5"
@@ -31069,7 +31333,8 @@
    "verify": [],
    "prerequisites": [
     "sci.chemistry.bonds.L3",
-    "sci.the-very-small.atoms.L3"
+    "sci.the-very-small.atoms.L3",
+    "sci.the-very-small.inside-the-atom.L4"
    ],
    "go_deep": [
     "sci.chemistry.bonds.L5"
@@ -31127,7 +31392,8 @@
    "verify": [],
    "prerequisites": [
     "sci.chemistry.bonds.L4",
-    "sci.the-very-small.atoms.L5"
+    "sci.the-very-small.atoms.L5",
+    "sci.the-very-small.inside-the-atom.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -31187,7 +31453,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.changes.chemical-reactions.L4"
+    "sci.changes.chemical-reactions.L4",
+    "sci.chemistry.elements.L4"
    ],
    "go_deep": [
     "sci.chemistry.kinds-of-reactions.L5"
@@ -31281,7 +31548,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.chemistry.kinds-of-reactions.L5"
+    "sci.chemistry.kinds-of-reactions.L5",
+    "sci.chemistry.names-and-formulas.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -31505,7 +31773,8 @@
    "verify": [],
    "prerequisites": [
     "sci.chemistry.reaction-speed.L3",
-    "sci.changes.reversible-and-irreversible.L4"
+    "sci.changes.reversible-and-irreversible.L4",
+    "sci.changes.chemical-reactions.L4"
    ],
    "go_deep": [
     "sci.chemistry.reaction-speed.L5"
@@ -31717,7 +31986,8 @@
    "verify": [],
    "prerequisites": [
     "sci.chemistry.acids-and-bases.L3",
-    "sci.materials.properties.L3"
+    "sci.materials.properties.L3",
+    "sci.changes.chemical-reactions.L4"
    ],
    "go_deep": [
     "sci.chemistry.acids-and-bases.L5"
@@ -31771,7 +32041,8 @@
    "verify": [],
    "prerequisites": [
     "sci.chemistry.acids-and-bases.L4",
-    "sci.materials.properties.L3"
+    "sci.materials.properties.L3",
+    "sci.chemistry.kinds-of-reactions.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -31827,7 +32098,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.electricity.circuits.L4"
+    "sci.electricity.circuits.L4",
+    "sci.chemistry.kinds-of-reactions.L4"
    ],
    "go_deep": [
     "sci.chemistry.electrochemistry.L5"
@@ -32046,7 +32318,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.materials.properties.L3"
+    "sci.materials.properties.L3",
+    "sci.the-very-small.atoms.L3"
    ],
    "go_deep": [
     "sci.chemistry.polymers.L4"
@@ -32085,7 +32358,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.chemistry.polymers.L3"
+    "sci.chemistry.polymers.L3",
+    "sci.chemistry.carbon-chemistry.L4"
    ],
    "go_deep": [
     "sci.chemistry.polymers.L5"
@@ -32124,7 +32398,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.chemistry.polymers.L4"
+    "sci.chemistry.polymers.L4",
+    "sci.chemistry.carbon-chemistry.L5"
    ],
    "go_deep": [],
    "go_wide": [
@@ -32477,7 +32752,8 @@
    "verify": [],
    "prerequisites": [
     "sci.chemistry-detectives.finding-out-whats-inside.L3",
-    "sci.states.dissolving.L5"
+    "sci.states.dissolving.L5",
+    "sci.materials.separating-mixtures.L4"
    ],
    "go_deep": [],
    "go_wide": [
@@ -32523,7 +32799,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.food.nutrients.L4"
+    "sci.food.nutrients.L4",
+    "sci.the-very-small.molecules.L4"
    ],
    "go_deep": [
     "sci.life-chemistry.molecules-of-life.L5"
@@ -32601,7 +32878,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.life-chemistry.molecules-of-life.L4"
+    "sci.life-chemistry.molecules-of-life.L4",
+    "sci.chemistry.reaction-speed.L4"
    ],
    "go_deep": [
     "sci.life-chemistry.enzymes.L5"
@@ -32699,7 +32977,8 @@
    "chapters": [],
    "verify": [],
    "prerequisites": [
-    "sci.evolution.inheritance.L2"
+    "sci.evolution.inheritance.L2",
+    "sci.what-is-life.cells.L3"
    ],
    "go_deep": [
     "sci.genetics.dna-and-rna.L4",
@@ -32735,7 +33014,8 @@
    "verify": [],
    "prerequisites": [
     "sci.genetics.dna-and-rna.L3",
-    "sci.evolution.inheritance.L4"
+    "sci.evolution.inheritance.L4",
+    "sci.what-is-life.inside-a-cell.L4"
    ],
    "go_deep": [
     "sci.genetics.dna-and-rna.L5",
@@ -33427,7 +33707,9 @@
    "covers": "How animals hunt, graze and hide.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.animals.animals-around-us.L3"
+   ],
    "go_deep": [
     "sci.animal-behaviour.foraging-and-survival.L5"
    ],
@@ -33497,7 +33779,9 @@
    "covers": "Birds, whales and butterflies that travel across the world every year.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.animals.animals-around-us.L3"
+   ],
    "go_deep": [
     "sci.animal-behaviour.migration.L4"
    ],
@@ -33845,7 +34129,9 @@
    "covers": "Glasses, pacemakers, brain chips and gene changes: where does fixing end and 'upgrading' begin? (a debate).",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.frontiers.gene-editing.L5"
+   ],
    "go_deep": [],
    "go_wide": [
     "sci.frontiers.gene-editing.L5",
@@ -33898,7 +34184,9 @@
    "covers": "Good touch and bad touch; our body belongs to us; saying no; telling a trusted grown-up; secrets we never keep.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.body.body-parts.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -33940,7 +34228,9 @@
    "covers": "Why babies, children and elders eat different food; mother's milk; first foods; soft food for the old; food for the sick.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.food.healthy-food.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -33961,7 +34251,9 @@
    "covers": "Care and concern for old, sick and differently abled people; ramps and aids; how to offer help; dignity and respect.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.me-and-others.me-and-others.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34003,7 +34295,9 @@
    "covers": "What phones and the internet do; using devices kindly and safely; misuse of messages and devices; telling a trusted adult.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.community.sending-messages.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34024,7 +34318,9 @@
    "covers": "Safe use of household tools, knives, scissors and the stove; hot things; heavy things; what to do after a cut or burn.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.basic-needs.staying-safe.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34045,7 +34341,10 @@
    "covers": "Sun's heat and light in daily life; solar cooker, solar cell and solar water heater and how each works; building a simple solar cooker.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.energy.energy-around-us.L3",
+    "sci.energy.heat.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34066,7 +34365,10 @@
    "covers": "Insect body parts (six legs, antennae, wings); life cycles; helpful insects (bees, silkworms, ladybirds); pests and bee-safe ways to deal with them.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.animals.animals-around-us.L3",
+    "sci.animals.insects.L2"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34087,7 +34389,9 @@
    "covers": "Small actions that keep homes, streets and rivers clean; sorting waste; not littering or spitting; community clean-ups; the Swachh Bharat mission.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.environment.caring.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34108,7 +34412,10 @@
    "covers": "Why catch rainwater; roof and ground methods; step wells, johads and tanks of India; building a model; why it refills wells.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.water.saving-water.L3",
+    "sci.water.water-cycle.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34129,7 +34436,9 @@
    "covers": "Energy sources with examples; renewable and non-renewable; what runs out and what does not; why it matters for families and India.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.energy.energy-around-us.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34150,7 +34459,9 @@
    "covers": "What a model is and what it leaves out; physical models and diagrams; how a diagram differs from a picture; using a model to explain.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.how-we-know.asking-questions.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34171,7 +34482,10 @@
    "covers": "What a mixture is; materials keep their properties in a mixture; separating by sieving, filtering, magnet, evaporation and picking; choosing a method.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.states.dissolving.L4",
+    "sci.materials.sorting-materials.L4"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34192,7 +34506,9 @@
    "covers": "Pushes, pulls, friction, gravity, magnetic and muscle force in daily life; reading the forces on everyday objects.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.forces.push-and-pull.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34213,7 +34529,9 @@
    "covers": "Why we measure; standard units for length, mass, volume, time and temperature; choosing and reading instruments; everyday measuring in India.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.how-we-know.fair-tests.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34234,7 +34552,9 @@
    "covers": "Choosing and using equipment; naming risks and how to reduce them; carrying out practical work safely; predicting and judging how close a prediction was.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.how-we-know.fair-tests.L4"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34255,7 +34575,10 @@
    "covers": "Loud sound and hearing; noise pollution from vehicles, crackers and loudspeakers; decibels; protecting the ears; sounds that warn.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sound.hearing.L4",
+    "sci.sound.volume-and-pitch.L5"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34276,7 +34599,9 @@
    "covers": "Food adulteration at awareness level; simple home tests; labels; why adulteration harms; what families and the law can do.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.food.food-safety.L5"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34297,7 +34622,9 @@
    "covers": "What albinism is: a gene that cannot make a pigment (melanin in animals). Albino animals (pink or red eyes) versus leucistic (less pigment, dark eyes) versus naturally white. Albino people in India: sun care, eyesight, dignity, no stigma. Albino plants: no chlorophyll, cannot make food, how long the seed's store lasts. How a gene change can switch a colour off. Why a white pomegranate, white jamun or white peacock is not necessarily albino.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.genetics.dna-and-rna.L4"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34318,7 +34645,10 @@
    "covers": "Pigments: chlorophyll, carotenoids, anthocyanins, betalains, and what each makes (green, orange, red-purple, magenta). Why fruit changes colour as it ripens. Why one species can be white or deep red (white pomegranate, white jamun). What colour tells bees, birds, bats and people (seeing ultraviolet, red fruit seen by birds). pH changes anthocyanin colour (turmeric and red cabbage test). Colour is not always a sign of ripeness or of sickness.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.plants.plant-parts.L3",
+    "sci.plants.photosynthesis.L4"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34360,7 +34690,9 @@
    "covers": "Rooms of a house and what each is for; light and air coming in; kinds of houses in India (flat, hut, tent, houseboat, mud house, stilt house, igloo elsewhere) and why they differ with weather and materials; houses of other beings (nest, burrow, hive).",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.basic-needs.basic-needs.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34381,7 +34713,9 @@
    "covers": "Why we wear clothes (weather, safety, work, custom, comfort); what clothes are made of (cotton, silk, wool, synthetic) and where they come from; clothes of different places in India; clothes worn by girls, boys and everyone (no clothing belongs to one sex); caring for cotton and silk clothes.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.basic-needs.basic-needs.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34402,7 +34736,9 @@
    "covers": "Where the water at home comes from (tap, tanker, well, handpump, rain); how families store it (matka, bucket, tank); clean and dirty water; small ways not to waste it; who carries water and how far.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.water.water-sources-and-uses.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34444,7 +34780,9 @@
    "covers": "What a pet or a visiting bird needs (food, water, shelter, space, company); caring for dogs, cats, hens, cows, parrots and street animals kindly; not keeping wild birds caged; feeding birds and water for birds; when an animal needs a vet.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.animals.animals-around-us.L2"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34486,7 +34824,9 @@
    "covers": "The air path: nose, windpipe, lungs, tiny air sacs; what the diaphragm and ribs do; why we breathe faster when we run; what air we breathe out; feeling and measuring breaths; what smoke and dust do; how other animals and plants breathe.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.body.organs-inside.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34507,7 +34847,9 @@
    "covers": "Layers of a tooth (enamel, dentine, pulp); how cavities start (bacteria, sugar, acid); why enamel does not grow back; fluoride; brushing and neem datun; how teeth differ across animals; tooth fairy beliefs and what dentists do.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.body.teeth.L2"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34528,7 +34870,10 @@
    "covers": "What fibre and water do in the gut; why regular bowel movements matter; habits that keep the gut and bladder healthy (water, fibre, not holding on, washing hands, toilet use); what a body does with waste; why toilet access matters.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.body.digestion.L4",
+    "sci.body.kidneys-and-waste.L4"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34549,7 +34894,9 @@
    "covers": "What bones are made of (calcium, protein, living tissue); kinds of joints (hinge, ball and socket, pivot) and how they move; how bones grow and heal; foods, sunshine and exercise for strong bones; good posture when sitting and standing; bone problems like osteoporosis.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.body.skeleton.L5"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34570,7 +34917,9 @@
    "covers": "What counts as junk food (high sugar, salt, fat, little else); how it is made and sold (adverts, packets, labels); what it does to teeth, weight and energy; reading a label; traditional snacks versus packet snacks without judgement; how to choose.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.food.balanced-diet.L5"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34591,7 +34940,10 @@
    "covers": "Illnesses linked to how we live now (type 2 diabetes, high blood pressure, overweight, anaemia from low iron); why they are rising in India; sugar and salt in food; sitting and screens; iron in food and how to get enough; what families can do together without blame.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.food.balanced-diet.L5",
+    "sci.food.junk-food.L5"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34612,7 +34964,10 @@
    "covers": "Flower parts (petals, sepals, stamens, carpel); flowers with both male and female parts (hibiscus, mustard) and with only one (papaya, pumpkin, coconut); pollination by bees, birds, bats, wind; why separate flowers exist; fertilisation and how the seed and fruit form.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.plants.plant-parts.L3",
+    "sci.seeds-and-life-cycles.pollination.L4"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34633,7 +34988,10 @@
    "covers": "Vegetative reproduction: new plants from stems (rose, sugarcane), roots (sweet potato, carrot top), leaves (Bryophyllum, begonia), tubers (potato, ginger); how it compares with seeds (sexual reproduction); why gardeners and farmers use it; what the new plant inherits.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.plants.plant-parts.L3",
+    "sci.seeds-and-life-cycles.seeds-and-germination.L5"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34654,7 +35012,9 @@
    "covers": "Why a room needs fresh air; how windows, ventilators and fans move air; warm air rises (why ventilators sit high); smoke, dust and cooking fumes indoors and chulhas; how traditional houses in India (courtyards, jaalis, wind catchers) keep air moving.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.air.air-around-us.L5"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34675,7 +35035,9 @@
    "covers": "Why food should not be wasted and how to show respect for it; who grew, carried and cooked it; taking only what we can eat; sharing leftovers safely, feeding animals and compost; riddles, rhymes and songs about food.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.food.where-food-comes-from.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34717,7 +35079,9 @@
    "covers": "Good, safe and unsafe touch; the body belongs to the child; saying no and leaving; telling more than one trusted grown-up until someone helps; not going with unknown people unless a trusted adult is present; secrets that should be told; Childline 1098 and 112.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.health.safe-touch.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34738,7 +35102,9 @@
    "covers": "How seeds and fruits travel by wind, water, animals, bursting pods and people; fruit shapes that help (parachutes, wings, hooks, floats, juicy fruits); coconut, drumstick, sal, cotton, balsam, burrs, mango, ber; why plants need seeds to move away; planting a seed.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.seeds-and-life-cycles.seeds-and-germination.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34780,7 +35146,9 @@
    "covers": "What different people eat and why (milk and soft food for babies, growing food for children, easy-to-chew food for older people); families feed each other differently and that is fine; choking safety and who feeds whom; foods in different regions of India; sharing meals; never assuming who is at home.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.food.healthy-food.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34801,7 +35169,10 @@
    "covers": "Germs are tiny living things too small to see; how colds, tummy upsets and skin troubles pass from one person to another (touch, cough and sneeze, dirty water and food, flies); washing hands with soap, covering coughs, clean water, staying home when ill; no blame for anyone who is ill; most germs are harmless or helpful; who helps when we are ill (a grown-up, a doctor, a health worker, 112 in an emergency).",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.microorganisms.microbes-everywhere.L2",
+    "sci.health.hygiene.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34822,7 +35193,9 @@
    "covers": "Wild life that lives in towns and cities (crows, pigeons, sparrows, mynas, geckos, ants, bats, street trees, ponds, wasteland); how animals and plants find food, water and shelter in a city; how city life helps and harms them; how children can look after urban nature safely; never touching wild animals; city lakes, parks, rooftop and balcony gardens in India.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.habitats.city-nature.L2"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34885,7 +35258,10 @@
    "covers": "Sound is made by shaking things; it travels through air and other things (string telephone, table knock, water) and fades with distance; echoes; loud and soft, high and low; why we cannot hear it in the same way everywhere; protecting ears from very loud sound.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sound.sources-of-sound.L1",
+    "sci.sound.sound-moves.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34906,7 +35282,10 @@
    "covers": "Water rises as vapour from sea, rivers, puddles and plants; cools and gathers into clouds; falls as rain; kinds of clouds; the monsoon in India and how families and farmers wait for it; rain gauges and measuring rain; the water cycle without false simplifying.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.states.evaporation-and-condensation.L3",
+    "sci.weather.clouds-and-rain.L2"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -34990,7 +35369,9 @@
    "covers": "What we see in the day sky and the night sky; the Sun's path and shadows; the Moon's changing shape over about a month; stars and why we see them only at night; how people in India and elsewhere have watched the sky (festivals, calendars, farmers, sailors); never look at the Sun directly.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sky.sun-moon-stars.L1"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35011,7 +35392,9 @@
    "covers": "Materials expand when heated and shrink when cooled; gaps in bridges and railway lines; a tight lid that opens in hot water; a bottle and a balloon; thermometers; why wires sag in summer; why different materials expand differently; heat, not warmth, is the word; safe hot-water handling by a grown-up.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.energy.heat.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35032,7 +35415,9 @@
    "covers": "A switch opens or closes a circuit; a working circuit with a battery, bulb and wire; making a switch from clips, foil or paper; materials that carry current and ones that stop it; switches in a home and why they are on the live side (said simply); no wall sockets or mains for any activity; hands off sockets; emergency 112.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.electricity.simple-circuits.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35053,7 +35438,9 @@
    "covers": "A ball goes along one path and can be counted; a ripple spreads out, two ripples crossing add up or cancel into patterns (water tray, rope, sound); why tiny things such as light and electrons sometimes act like one and sometimes like the other, told as a puzzle, with no equations; gentle first step to the quantum units.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sound.waves.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35074,7 +35461,10 @@
    "covers": "The evidence that light spreads like a wave (shadow edges, colours, two sets of ripples crossing) and the evidence that it comes in packets (a phone camera or solar cell counting light, the glow star needing blue not red); how scientists argued for centuries; why the answer is 'both, and neither exactly'; gentle step to the quantum units.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.the-very-small.balls-and-ripples.L3",
+    "sci.light.what-is-light.L4"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35095,7 +35485,9 @@
    "covers": "What a microcontroller is and how it differs from a phone or laptop computer; sensors, a list of instructions and outputs; where tiny computers hide in homes and streets; who decides what a machine may do; repair and e-waste.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.electricity.circuits.L5"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35116,7 +35508,10 @@
    "covers": "Longer okra pods have more seeds, but does one cause the other? In this lesson you will look for a hidden third thing in a table, toss a coin to see how often chance alone looks special, and play a card game that sorts cause from chance.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.how-we-know.fair-tests.L4",
+    "sci.how-we-know.questioning-evidence.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35137,7 +35532,10 @@
    "covers": "A discovery is not finished until someone else can repeat it. How can you write steps that a stranger can follow? In this lesson you will make a water-drop lens, test your steps on someone else, repeat Redi's jar test with a banana, and put discoveries in order.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.how-we-know.questioning-evidence.L4",
+    "sci.how-we-know.stories-of-discovery.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35158,7 +35556,9 @@
    "covers": "How does a firefly make light with no heat and no flame? In this lesson you will watch your pupils change, test how much you can see in the dark after waiting, use raw and boiled potato to see how heat stops a helper chemical, and play a game of fireflies flashing together.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.light.living-light.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35179,7 +35579,10 @@
    "covers": "A magnet pulls a nail, so does the nail pull the magnet back? In this lesson you will float a magnet on a small raft to find out, see why two nails hanging from one magnet spread into a V, and test which steels keep their magnetism.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.materials.magnetic-materials.L4",
+    "sci.magnets.magnets-and-materials.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35200,7 +35603,10 @@
    "covers": "A magnet ignores an aluminium can on the table, yet the can rolls after a magnet swished quickly past it. Why? In this lesson you will test where a magnet sticks on kitchen steel, make a can follow a magnet, and swing a magnet over four plates to see which one stops it.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.materials.properties.L4",
+    "sci.materials.magnetic-materials.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []
@@ -35221,7 +35627,10 @@
    "covers": "No telescope can see a creature on a planet trillions of kilometres away. So how do scientists look for life there? In this lesson you will tell which bottles hold living yeast from the gas they make, test how warm curd bacteria need it, and find planets from dips in starlight.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "sci.sky.other-worlds.L4",
+    "sci.sky.life-beyond-earth.L3"
+   ],
    "go_deep": [],
    "go_wide": [],
    "maths": []

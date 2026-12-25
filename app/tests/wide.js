@@ -172,7 +172,7 @@ async function pages(b) {
     const D = [...document.querySelectorAll(".wkboard .wday")],
       C = D.flatMap((d, i) => [...d.querySelectorAll(".wcard")].map((c) => ({ i, k: c.dataset.k }))),
       to = C.find((c) => c.k !== C[0].k);
-    return to && { from: to.i, to: C[0].i, k: to.k, was: dayOf(to.k) };
+    return to && { from: to.i, to: C[0].i, k: to.k, first: C[0].k, was: dayOf(to.k) };
     function dayOf(k) {
       return Object.keys(sessMap())
         .sort()
@@ -186,7 +186,8 @@ async function pages(b) {
     await p.mouse.down();
     await p.mouse.move(t.x + 40, t.y + 140, { steps: 4 });
     await p.mouse.up();
-    say(await p.evaluate((k) => S.next?.sci?.includes(k), X.k), "Plan: a lesson dragged to another day is moved", X);
+    const L = await p.evaluate(() => lessonOrder("sci").map((u) => u.k));
+    say(L.indexOf(X.k) <= L.indexOf(X.first) + 1, "Plan: a lesson dragged to another day comes with the one there", X);
   }
   // days gone by: every lesson worked on is there, ticked only when the day's lesson was done
   await p.evaluate(() => {

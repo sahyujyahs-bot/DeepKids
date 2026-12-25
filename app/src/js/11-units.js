@@ -1503,7 +1503,7 @@ function fxDraw(open, cards) {
   };
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
-    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>
+    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Level ${cls}</span><h1>${esc(u.title)}</h1>
     <div class="fxgo">${go}<button class="btn big line" data-fx="tutor">Have IAm teach me</button></div></div></header>
     <div class="fxcols"><div class="fxcol"><div class="fxask"><div>${ask ? `<h2>${esc(ask)}</h2>` : ""}<p class="fxsum">${esc(u.summary.text.slice(ask.length).trim())}</p><button class="link sm" data-fx="sum">Read all</button></div>${fxStar()}</div>${fxBuildsOn(u)}
     ${done || spent ? `<div class="fxbar"><i style="width:${(100 * mainDone) / mainL.length}%"></i></div><p class="fxsm">${mainDone} of ${mainL.length} parts of the path done${spent ? ` · ${fxMin(spent)} spent` : ""}. ${fxScore(u)}</p>` : ""}
@@ -1968,7 +1968,7 @@ function fxBuildsOn(u) {
   const id = fxEarlier(u),
     e = id && rank[fxUnitSt("unit|" + id)] < 2 ? DATA.units[id] : null;
   return e
-    ? `<p class="fxsm fxbuilds">This builds on Class ${id.split(".L")[1]}: <button class="link" data-fx="goto" data-u="${esc(id)}">${esc(e.title)}</button>. If ${esc(S.child || "your child")} has not met those ideas yet, start there, then come back. If they have, carry on.</p>`
+    ? `<p class="fxsm fxbuilds">This builds on ${uwLvl(id)}: <button class="link" data-fx="goto" data-u="${esc(id)}">${esc(e.title)}</button>. If ${esc(S.child || "your child")} has not met those ideas yet, start there, then come back. If they have, carry on.</p>`
     : "";
 }
 // under every unit: what it builds on, where it goes further, and what it connects to. The curriculum's own links come
@@ -1985,7 +1985,7 @@ function fxUnitLinks(u) {
     seen = new Set([u.id]),
     make = strmFor(u.id),
     row = (id, tag) =>
-      `<button class="menurow" data-fx="goto" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">${tag} · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${lv(id)}${rank[fxUnitSt("unit|" + id)] >= 2 ? " · ✓ done" : ""}</span></span></button>`,
+      `<button class="menurow" data-fx="goto" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">${tag} · ${esc(SUBJ[id.split(".")[0]] || "")} · Level ${lv(id)}${rank[fxUnitSt("unit|" + id)] >= 2 ? " · ✓ done" : ""}</span></span></button>`,
     sec = (h, ids, tag) => {
       const D = [...new Set(ids)].filter((id) => !seen.has(id));
       D.forEach((id) => seen.add(id));
@@ -2509,12 +2509,9 @@ function fxStamp(id) {
       if (!DATA.units?.[lk]) return;
       const k = "unit|" + lk,
         s = lk.split(".")[0];
-      if (!S.subjects.includes(s)) return;
-      if (rank[statusOf(k)] >= 2) return;
-      S.extra = { ...(S.extra || {}), [s]: [...new Set([...((S.extra || {})[s] || []), k])] };
-      S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
+      if (!S.subjects.includes(s) || uxNo().includes(lk) || statusOf(k) !== "none" || S.next?.[s]?.includes(k)) return;
       added = 1;
-      toast(`Linked lesson added to tomorrow: ${DATA.units[lk].title}`, 5000);
+      toast(`${DATA.units[lk].title} goes with this. ${qLinked([unitBy(k)])}`, 6000);
     });
   });
   if (added) setTimeout(commit, 0);

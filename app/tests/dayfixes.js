@@ -140,7 +140,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   );
   // 6. the "of N" in the school comparison does not move when a topic is added
   const oc = await p.evaluate(() => {
-    const total = () => (onTrackView().match(/The total is the (\d+) topics/) || [])[1];
+    const total = () => (onTrackView().match(/The total is the (\d+) /) || [])[1];
     const before = total(),
       s = S.subjects.includes("math") ? "math" : S.subjects[0],
       cand = Object.values(DATA.units).find(

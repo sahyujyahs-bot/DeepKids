@@ -415,8 +415,10 @@ function drawAll() {
   subjTrim();
   const main = document.getElementById("main");
   if (partsWait(main, render)) return;
+  pathSync();
   intSync();
   crossTrack();
+  levelUp();
   const place = scrollSnap(main);
   renderMain();
   scrollBack(main, place);

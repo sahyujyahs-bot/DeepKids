@@ -381,7 +381,9 @@ const say = (ok, what, more) => {
     const id = Object.keys(DATA.units).find((x) => DATA.units[x].games?.some((y) => !y.quick)),
       g = DATA.units[id].games.find((y) => !y.quick),
       d = document.createElement("div");
-    d.innerHTML = contentGroups(contentMatches(g.t, 50)).more.join("");
+    d.innerHTML = contentGroups(contentMatches(g.t, 50))
+      .find(([k]) => k === "games")[2]
+      .join("");
     const row = d.querySelector(`[data-g="${g.id}"][data-u="${id}"]`);
     if (!row) return "not found";
     main.append(d);
@@ -466,11 +468,11 @@ const say = (ok, what, more) => {
     const before = JSON.stringify(plannedUnits("sci").map((u) => u.k));
     addInterest("volcanoes");
     const x = intSt()[0],
-      had = x.queued.filter((k) => S.next.sci.includes(k)).length;
+      had = x.queued.filter((k) => plannedUnits("sci").findIndex((u) => u.k === k) < 30).length;
     addInterest("rocks");
     const both = intSt()[1].queued;
     dropInterest(x);
-    const left = x.queued.filter((k) => S.next.sci.includes(k) && !both.includes(k)).length;
+    const left = intLeads("sci").filter((u) => x.queued.includes(u.k) && !both.includes(u.k)).length;
     dropInterest(intSt()[0]);
     searchInterest("zzqqxx");
     return {
@@ -563,11 +565,7 @@ const say = (ok, what, more) => {
     qPut("les", "sci", "les:" + k, "last");
     render();
     const today_ = document.querySelector("#main").innerText;
-    return [
-      /Getting to Know Plants/.test(today_),
-      uwPicksFresh(dayNo + 1)[0],
-      /Getting to Know Plants/.test(uwQueue()),
-    ];
+    return [/Getting to Know Plants/.test(today_), uwPicks(dayNo + 1)[0], /Getting to Know Plants/.test(uwQueue())];
   });
   say(r[0] && r[1].why === "You added this" && r[2], "an Unschooling family sees the chapter and its units too", r);
 

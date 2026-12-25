@@ -1,4 +1,4 @@
-/* Search at the top of Today and in the library: results come with Do it now, Tomorrow and Add to queue; Tomorrow keeps a unit off today and puts it on tomorrow */
+/* Search at the top of Today and in the library: results come with Do it now, Tomorrow and Later; Tomorrow keeps a unit off today and puts it on tomorrow */
 const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
 const { chromium } = require("playwright");
 (async () => {
@@ -43,7 +43,7 @@ const { chromium } = require("playwright");
   const rows = await p.$$eval(".findrow", (x) => x.length);
   check("Today search lists units for a topic", rows > 0, rows);
   check(
-    "each result has Do it now, Tomorrow and Add to queue",
+    "each result has Do it now, Tomorrow and Later",
     await p.evaluate(() => {
       const r = document.querySelector(".findrow");
       return !!(
@@ -72,7 +72,7 @@ const { chromium } = require("playwright");
     const nx = (S.next || {})[f.s] || [];
     return nx.indexOf(f.k) === nx.length - 1 || nx.indexOf(f.k) >= 0;
   }, first);
-  check("Add to queue keeps it in the queue", q, "");
+  check("Later keeps it in the plan", q, "");
   await p.evaluate(() => {
     window.__req = null;
     window.__calls = [];
