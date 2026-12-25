@@ -16,6 +16,7 @@ const server = http.createServer((req, res) => { let p = decodeURIComponent(req.
     [base + 'acct_919800000001']: { path: base + 'acct_919800000001', owner: U, data: { setup: false, updatedAt: 1 } },
     [base + 'session']: { path: base + 'session', owner: U, data: { acct: null, migrated: true } } }, shared: {}, files: {} };
   await ctx.addInitScript(`if(!localStorage.getItem('fake-sb'))localStorage.setItem('fake-sb',${JSON.stringify(JSON.stringify(seed))});`);
+  await ctx.route(u => u.hostname !== 'localhost', r => r.abort()); // never the real server
   await ctx.addInitScript(FAKE);
   const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
   await p.goto('http://localhost:8789/'); await p.waitForTimeout(2500);
