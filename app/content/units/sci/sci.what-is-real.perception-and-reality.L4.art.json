@@ -329,6 +329,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.4": {
+  "src": "media/img/sci.what-is-real.perception-and-reality.L4/spot.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.439,
+  "crop": [
+   0.0,
+   0.0,
+   0.9501,
+   0.8798
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.what-is-real.perception-and-reality.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

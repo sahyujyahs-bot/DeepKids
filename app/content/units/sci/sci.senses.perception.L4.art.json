@@ -560,6 +560,28 @@
   "drawn": true,
   "ar": 1.331
  },
+ "spot.0": {
+  "src": "media/img/sci.senses.perception.L4/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.593,
+  "crop": [
+   0.0998,
+   0.1816,
+   0.7582,
+   0.6343
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.senses.perception.L4/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.381,
+  "crop": [
+   0.0441,
+   0.1202,
+   0.9117,
+   0.8798
+  ]
+ },
  "spot.4": {
   "src": "media/img/sci.senses.perception.L4/spot.4.webp",
   "credit": "Navaneeth Sini George, CC BY, via iNaturalist",
