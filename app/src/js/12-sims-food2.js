@@ -37,10 +37,10 @@ function food2View(S, [x, y, dist], [near, far]) {
 }
 
 const BURN_FOODS = [
-  // name, kilocalories in half a gram (fat gives about 9 kcal a gram, starch about 4), what is inside
-  ["Groundnut", 3, "A groundnut is about half fat."],
-  ["Dry coconut", 3.3, "Dry coconut is about two thirds fat."],
-  ["Murmura", 2, "Murmura (puffed rice) is mostly starch, with almost no fat."],
+  // name, kilocalories in half a gram (fat gives about 9 kcal a gram, starch about 4)
+  ["Groundnut", 3],
+  ["Dry coconut", 3.3],
+  ["Murmura", 2],
 ];
 SIMS["burn-a-groundnut"] = {
   title: "Burn a groundnut: how much heat is in food?",
@@ -57,11 +57,10 @@ SIMS["burn-a-groundnut"] = {
         [0.45, 0, 0],
       ),
       flame = heatFlame(T, 0, -1.85),
-      caughtDots = bodyDots(S, 40, 0xffa23d, 0.22),
-      lostDots = bodyDots(S, 40, 0xff6a3d, 0.22),
-      info = mechText(S, [0, 0, 0], 0.011, 3, true),
+      caughtDots = bodyDots(S, 40, 0xffe14d, 0.26),
+      lostDots = bodyDots(S, 40, 0xff7a3d, 0.26),
       p = new T.Vector3();
-    food2View(S, [0, 0.1, 8.6], [5, 14]);
+    food2View(S, [0, 0.3, 11.5], [6, 16]);
     scene.add(
       lifeMesh(T, new T.CylinderGeometry(0.92, 0.92, 1.7, 32, 1, true), glass, [0, 0.6, 0]),
       lifeMesh(T, new T.CylinderGeometry(0.92, 0.92, 0.04, 32), glass, [0, -0.25, 0]),
@@ -76,14 +75,20 @@ SIMS["burn-a-groundnut"] = {
       nut,
       flame,
     );
-    S.label("50 mL of water", [-2.3, 0.4, 0], 0.6);
-    const foodName = S.label("Groundnut", [-2, -1.95, 0], 0.6);
+    life4Name(S, "50 mL of water", [-2.9, 0.5, 0]);
+    life4Name(S, "Glass tumbler", [3.1, 1.9, 0]);
+    life4Name(S, "Thermometer", [0.45, 3.3, 0]);
+    life4Name(S, "Metal stand", [-3.0, -0.9, 0]);
+    life4Name(S, "Flame", [1.6, -1.95, 0]);
+    const caughtName = life4Name(S, "Heat caught", [3.0, -0.8, 0]),
+      lostName = life4Name(S, "Heat lost", [3.0, 0.4, 0]);
+    const foodName = life4Name(S, "Groundnut", [-1.9, -1.95, 0]);
     let food = 0,
       burnt = 50,
       caught = 30,
       playing = false;
     const draw = () => {
-      const [name, kcal, inside] = BURN_FOODS[food],
+      const [name, kcal] = BURN_FOODS[food],
         given = (kcal * burnt) / 100,
         toWater = (given * caught) / 100,
         temp = 28 + toWater * 20, // one kilocalorie warms 50 mL of water by 20 degrees
@@ -94,13 +99,8 @@ SIMS["burn-a-groundnut"] = {
       nut.scale.set(1.3 * (0.35 + 0.65 * left), 0.8 * (0.35 + 0.65 * left), 0.9 * (0.35 + 0.65 * left));
       nut.material.color.setHex(0xc98f52).lerp(new T.Color(0x1c1612), burnt / 100);
       foodName.userData.set(name);
-      info.set([
-        `Water: ${Math.round(temp)} °C`,
-        `Into the water: ${toWater.toFixed(1)} kcal`,
-        `Lost to the air: ${(given - toWater).toFixed(1)} kcal`,
-      ]);
       S.say(
-        `Half a gram of ${name.toLowerCase()} holds about ${kcal} kilocalories. ${inside} Fat holds more than twice the heat of the same weight of starch. The water catches only part of the heat: the rest is lost to the air.`,
+        `Half a gram of ${name.toLowerCase()} holds about ${kcal} kcal. The water catches ${toWater.toFixed(1)} kcal and reaches ${Math.round(temp)} °C; ${(given - toWater).toFixed(1)} kcal is lost to the air.`,
       );
     };
     const burnSlider = S.slider("Burnt so far", [0, 100, 50, 1], "%", (v) => {
@@ -111,6 +111,7 @@ SIMS["burn-a-groundnut"] = {
       caught = v;
       draw();
     });
+    life4Lift(S);
     S.buttons(
       BURN_FOODS.map(([name], i) => [
         name,
@@ -144,6 +145,7 @@ SIMS["burn-a-groundnut"] = {
         caughtDots.put(i, p.set(Math.sin(i * 2.4) * 0.5, -1.5 + u * 1.2, Math.cos(i * 1.7) * 0.4));
         lostDots.put(i, p.set(side * (0.5 + u * 1.9), -1.5 + u * 3.6, Math.cos(i * 1.7) * 0.5));
       }
+      caughtName.visible = lostName.visible = alight;
       caughtDots.show(alight ? Math.round((40 * caught) / 100) : 0);
       lostDots.show(alight ? Math.round((40 * (100 - caught)) / 100) : 0);
     });
@@ -196,7 +198,7 @@ SIMS["splitting-milk"] = {
         slab: near([0, 2.05, 0], 1).map((v, k) => (k === 1 ? 2.0 + (v - 2.05) * 0.4 : v * 1.4)),
       })),
       sugar = Array.from({ length: G }, inPot);
-    food2View(S, [0, 0.1, 7.4], [5, 14]);
+    food2View(S, [0, 0.35, 10.5], [5, 15]);
     scene.add(
       liquid,
       cloth,
@@ -208,6 +210,13 @@ SIMS["splitting-milk"] = {
       ),
       lifeMesh(T, new T.CylinderGeometry(1.8, 1.8, 0.08, 36), lifeMat(T, 0x9aa3ad), [0, -2.28, 0]),
     );
+    life4Name(S, "Pink protein", [-4.3, -0.2, 0]);
+    life4Name(S, "Yellow fat", [-4.3, -0.9, 0]);
+    life4Name(S, "Green sugar", [-4.3, -1.6, 0]);
+    life4Name(S, "Pot", [3.4, -2.2, 0]);
+    const liquidName = life4Name(S, "Milk", [3.4, -0.6, 0]),
+      clothName = life4Name(S, "Cloth", [2.9, 2.3, 0]),
+      curdName = life4Name(S, "Curds", [-2.4, 2.6, 0]);
     let lemon = 1,
       heat = 80,
       strain = false;
@@ -234,18 +243,19 @@ SIMS["splitting-milk"] = {
       bits.done();
       liquid.material.color.copy(milk).lerp(whey, c);
       liquid.material.opacity = 0.5 - 0.3 * c;
-      cloth.visible = strain;
+      cloth.visible = clothName.visible = curdName.visible = strain;
+      liquidName.userData.set(c < 0.05 ? "Milk" : c < 0.95 ? "Milk, curdling" : "Whey");
       S.say(
-        (c < 0.05
-          ? "Milk: pink specks of protein and yellow drops of fat float apart in water, with green specks of milk sugar. Add lemon juice, or heat the milk."
+        c < 0.05
+          ? "Protein, fat and sugar float apart in milk. Add lemon juice or heat it. (Specks drawn far too big.)"
           : c < 0.95
-            ? "The sour lemon juice lets the pink protein specks stick to each other. They gather into soft lumps and catch the yellow fat drops."
+            ? "Sour lemon juice makes the protein stick in lumps that trap the fat drops."
             : strain
-              ? "The cloth holds the curds: protein and fat, pressed into paneer. The whey is not just water: milk sugar (green), minerals and a little protein are still there."
-              : "The milk has split: lumps of curds (protein holding the fat) sit in pale, watery whey. Now strain through a cloth.") +
-          " (Real specks are far too small to see.)",
+              ? "The cloth holds the curds, pressed into paneer. The whey still has milk sugar and minerals."
+              : "The milk has split into curds (lumps of protein and fat) and watery whey. Now strain it.",
       );
     };
+    life4Lift(S);
     S.slider("Lemon juice", [0, 4, 1, 0.25], " spoons", (v) => (lemon = v));
     S.slider("Milk is heated to", [20, 90, 80, 5], " °C", (v) => (heat = v));
     S.toggle("Strain through a cloth", false, (on) => (strain = on));
@@ -273,7 +283,7 @@ SIMS["chapati-to-cell"] = {
       AMINO = [0xe8608a, 0x58c46a, 0x4fa3d9, 0xb07be0],
       scatter = Array.from({ length: N }, () => [(rnd() - 0.5) * 1.1, (rnd() - 0.5) * 1.6, (rnd() - 0.5) * 0.8]),
       order = [5, 2, 9, 0, 7, 11, 3, 8, 1, 10, 4, 6]; // the new order the cell joins amino acids in
-    food2View(S, [0, 0, 9.4], [5, 15]);
+    food2View(S, [0, 0.4, 10.5], [5, 15]);
     scene.add(
       lifeMesh(
         T,
@@ -296,10 +306,14 @@ SIMS["chapati-to-cell"] = {
       mito,
       lifeMesh(T, new T.SphereGeometry(0.22, 16, 12), lifeMat(T, 0x6f6bd6), [2.05, 0.4, 0.4]),
     );
-    S.label("Gut", [-3, 2.65, 0], 0.6);
-    S.label("Blood", [-0.2, -2.0, 0], 0.6);
-    S.label("One cell", [3, 1.65, 0], 0.6);
-    const partName = S.label("Mitochondrion", [2.9, -1.5, 0], 0.5);
+    life4Name(S, "Gut", [-3, 2.8, 0]);
+    life4Name(S, "Blood", [-0.2, -1.95, 0]);
+    life4Name(S, "One cell", [3, 2.5, 0]);
+    life4Name(S, "Fibre", [-4.6, -1.2, 0]);
+    life4Name(S, "Gut microbes", [-4.5, -2.1, 0]);
+    const partName = life4Name(S, "Mitochondrion", [2.9, -2.1, 0]),
+      sparkName = life4Name(S, "Energy", [5.4, -0.5, 0]),
+      beadName = life4Name(S, "Sugar blocks", [0, 0, 0]);
     let p = 30,
       dal = false;
     const draw = (t) => {
@@ -308,6 +322,7 @@ SIMS["chapati-to-cell"] = {
         ride = simSpan(p, 48, 72),
         enter = simSpan(p, 76, 100);
       let made = 0;
+      const mid = new T.Vector3();
       for (let i = 0; i < N; i++) {
         const late = i * 0.02, // the beads do not all go at once
           k = (a) => simClamp(a * 1.3 - late),
@@ -329,7 +344,12 @@ SIMS["chapati-to-cell"] = {
         const used = !dal && k(enter) > 0.97;
         if (used) made++;
         beads.put(i, v.x + wob, v.y + wob, v.z, used ? 0 : 0.16, dal ? AMINO[i % 4] : 0xf2c14e);
+        mid.add(v);
       }
+      mid.divideScalar(N);
+      beadName.visible = made < N;
+      beadName.userData.set(p < 8 ? (dal ? "Protein chain" : "Starch chain") : dal ? "Amino acids" : "Sugar blocks");
+      beadName.position.set(mid.x, mid.y + 0.9, 0);
       // fibre stays in the gut, where gut microbes eat it
       for (let i = 0; i < 6; i++) beads.put(N + i, -3.3 + 0.2 * Math.sin(i * 2), -1.2 - i * 0.14, 0.3, 0.09, 0x4d9a4a);
       for (let i = 0; i < 5; i++)
@@ -345,24 +365,25 @@ SIMS["chapati-to-cell"] = {
           ),
         );
       sparks.show(made * 2);
-      partName.userData.set(dal ? "Builder" : "Mitochondrion");
-      partName.position.set(dal ? 3 : 2.9, dal ? 1.2 : -1.5, 0);
+      sparkName.visible = made > 0;
+      partName.userData.set(dal ? "Protein builder" : "Mitochondrion");
       const food = dal ? "dal" : "chapati",
         block = dal ? "amino acids" : "sugar blocks";
       S.say(
         p < 8
-          ? `A bite of ${food}. ${dal ? "Protein is a long chain of building blocks called amino acids, of about 20 kinds (four colours here)." : "Starch is a long chain of sugar blocks."} (A simple path: real digestion has many more steps.)`
+          ? `A bite of ${food}: ${dal ? "protein, a long chain of amino acids (about 20 kinds, four colours here)" : "starch, a long chain of sugar blocks"}. A simple path: real digestion has more steps.`
           : p < 30
-            ? `In the gut the chain is cut into single ${block}. The green fibre cannot be cut by you: the purple gut microbes eat the fibre.`
+            ? `In the gut the chain is cut into single ${block}. You cannot cut the green fibre: the purple gut microbes eat it.`
             : p < 48
               ? `The single ${block} are small enough to pass through the gut wall into the blood.`
               : p < 76
-                ? `The blood carries the ${block} past your cells. You have about 30 trillion cells, and every one needs food.`
+                ? `Blood carries the ${block} to your cells. You have about 30 trillion cells, and each needs food.`
                 : dal
-                  ? "Inside the cell a builder joins the amino acids again, in a new order. The dal's protein has become your own protein."
-                  : "Inside the cell, mitochondria take the sugar apart with oxygen. Energy is set free (yellow sparks). Carbon dioxide and water are left over.",
+                  ? "A protein builder joins the amino acids again in a new order: the dal's protein becomes your own."
+                  : "Mitochondria take the sugar apart with oxygen and set energy free (yellow sparks). Carbon dioxide and water are left.",
       );
     };
+    life4Lift(S);
     const slider = S.slider("Follow the food", [0, 100, 30, 1], "", (x) => (p = x));
     S.buttons(JOURNEY_STOPS.map(([at, name]) => [name, () => slider.set(at)]));
     S.toggle("Dal (protein) instead", false, (on) => (dal = on));
@@ -418,10 +439,8 @@ SIMS["big-hot-pot"] = {
       wallR = lifeMesh(T, new T.BoxGeometry(0.08, 1, 0.9), steel, [-0.95, 0, 0]),
       lidPot = lifeMesh(T, new T.BoxGeometry(3.3, 0.08, 0.9), steel, [-2.5, 0, 0]),
       lidTray = lifeMesh(T, new T.BoxGeometry(4.4, 0.08, 0.9), steel, [2.3, BASE + 0.6, 0]),
-      potText = mechText(S, [-2.5, 0, 0], 0.011, 2),
-      trayText = mechText(S, [2.3, BASE + 1.5, 0], 0.011, 2),
       col = new T.Color();
-    food2View(S, [0.2, -0.9, 10.4], [6, 16]);
+    food2View(S, [-0.5, -0.6, 10], [6, 16]);
     scene.add(
       wallL,
       wallR,
@@ -432,6 +451,15 @@ SIMS["big-hot-pot"] = {
       lifeMesh(T, new T.BoxGeometry(0.08, 0.6, 0.9), steel, [0.16, BASE + 0.3, 0]),
       lifeMesh(T, new T.BoxGeometry(0.08, 0.6, 0.9), steel, [4.44, BASE + 0.3, 0]),
     );
+    life4Name(S, "Tray 4.5 cm", [2.3, -0.65, 0]);
+    const potName = life4Name(S, "Deep pot", [-2.5, 0, 0]),
+      potTemp = life4Name(S, "", [-2.5, 0, 0]),
+      trayTemp = life4Name(S, "", [2.3, -1.05, 0]),
+      lidName = life4Name(S, "Lid", [-4.9, 0, 0]),
+      wallName = life4Name(S, "Metal wall", [-5.3, 0, 0]);
+    life4Name(S, "Red: hot", [-0.6, -3.0, 0]);
+    life4Name(S, "Blue: cool", [3.2, -3.0, 0]);
+    life4Lift(S);
     let hours = 2,
       depth = 24,
       lid = true,
@@ -470,11 +498,16 @@ SIMS["big-hot-pot"] = {
         b = mid(tray),
         zone = (t) => (t > 60 ? "too hot for microbes" : t > 45 ? "warm: microbes can grow" : "microbes grow fast"),
         clock = hours === 0 ? "Just cooked" : `After ${hours} hour${hours === 1 ? "" : "s"}`;
-      potText.sp.position.y = top + 0.75;
-      potText.set([`Deep pot, ${depth} cm`, `middle ${a} °C`]);
-      trayText.set(["Shallow tray, 4.5 cm", `middle ${b} °C`]);
+      potName.position.y = top + 1.0;
+      potName.userData.set(`Pot ${depth} cm deep`);
+      potTemp.position.y = top + 0.5;
+      potTemp.userData.set(`Middle ${a} °C`);
+      trayTemp.userData.set(`Middle ${b} °C`);
+      lidName.visible = lid;
+      lidName.position.y = top + 0.2;
+      wallName.position.y = top - 0.8;
       S.say(
-        `${clock}: the middle of the deep pot is ${a} °C (${zone(a)}) and the middle of the tray is ${b} °C${b <= POT_ROOM + 3 ? ", cool enough for the fridge" : ""}. Heat leaves only at the surface, so the middle of a deep pot stays warm for hours, and spores that lived through cooking can wake up between about 5 and 60 °C. (Red is hot, blue is cool. A simple model.)`,
+        `${clock}: the deep pot is ${a} °C in the middle (${zone(a)}), the tray ${b} °C. Heat leaves only at the surface. (A simple model.)`,
       );
     };
     S.slider("Hours since cooking", [0, 10, 2, 0.5], " h", (v) => {
@@ -524,10 +557,14 @@ SIMS["salt-pulls-water"] = {
       ),
       seeds = Array.from({ length: W + O + 60 + 14 }, () => [rnd() * 2 - 1, rnd() * 2 - 1, rnd() * 2 - 1]),
       p = new T.Vector3();
-    food2View(S, [0, 0, 7.6], [5, 14]);
+    food2View(S, [0, 0.2, 10.5], [6, 17]);
     scene.add(wall, wallEdges, bag);
-    const wallName = S.label("Cell wall", [0, 2.05, 0], 0.55),
-      skinName = S.label("Thin skin", [0, -2.1, 0], 0.55);
+    const wallName = life4Name(S, "Cell wall", [0, 3.0, 0]),
+      skinName = life4Name(S, "Thin skin", [0, -2.1, 0]);
+    life4Name(S, "Blue: water", [-5.4, 1.0, 0]);
+    life4Name(S, "White: salt", [-5.4, 0.2, 0]);
+    life4Name(S, "Purple: stuff", [-5.4, -0.6, 0]);
+    life4Lift(S);
     let saltOut = 6,
       microbe = false;
     const draw = (t) => {
@@ -540,7 +577,7 @@ SIMS["salt-pulls-water"] = {
         jig = (i, s) => (t ? 0.07 * Math.sin(t * 3 + i * s) : 0);
       bag.scale.set(rx, ry, rz);
       wall.visible = wallEdges.visible = wallName.visible = !microbe;
-      skinName.position.y = -ry - 0.45;
+      skinName.position.y = -ry - 0.55;
       skinName.userData.set(microbe ? "A microbe's skin" : "Thin skin");
       for (let i = 0; i < W + O; i++) {
         const [a, b, c] = seeds[i],
@@ -581,12 +618,11 @@ SIMS["salt-pulls-water"] = {
       inside.done();
       const who = microbe ? "The microbe" : "The cucumber cell";
       S.say(
-        (vol > 1.05
-          ? `Little salt outside: more water specks (blue) go in than come out. ${who} swells${microbe ? "." : " and presses on the stiff wall, so the cucumber is crisp."}`
+        vol > 1.05
+          ? `Little salt outside: more water goes in than out, so ${who.toLowerCase()} swells${microbe ? "." : " against its stiff wall. That is a crisp cucumber."}`
           : vol > 0.9
-            ? `Inside and outside are equally strong. Water specks (blue) cross the skin both ways at the same rate, so ${who.toLowerCase()} keeps the same size.`
-            : `Salty outside (white grains): more water specks leave than enter, and ${who.toLowerCase()} shrinks. ${microbe ? "She cannot grow without water, so pickle keeps. But some spores and poisons survive salt." : "The inside pulls away from the wall and the slice goes limp."}`) +
-          ` Nothing pulls the water: each speck jiggles at random, and the salt cannot cross the skin.`,
+            ? `Inside and outside are equally strong: water crosses both ways equally, so ${who.toLowerCase()} keeps its size.`
+            : `Salty outside: more water leaves than enters, so ${who.toLowerCase()} shrinks${microbe ? ". She cannot grow, so pickle keeps; some spores survive salt." : " and goes limp."}`,
       );
     };
     S.slider("Salt outside", [0.5, 10, 6, 0.5], "", (v) => (saltOut = v));
@@ -643,7 +679,7 @@ SIMS["two-pipes-one-throat"] = {
         [0, 0, Z],
       ),
       at = new T.Vector3();
-    food2View(S, [0, -0.1, 10.4], [5, 15]);
+    food2View(S, [0, 0, 13.5], [6, 18]);
     bite.renderOrder = 6;
     flap.add(lifeMesh(T, new T.BoxGeometry(0.12, 0.62, 0.3), lifeMat(T, 0xf2d06b), [0, 0.31, 0]));
     flap.position.set(-0.2, -0.72, Z);
@@ -680,10 +716,16 @@ SIMS["two-pipes-one-throat"] = {
       flap,
       bite,
     );
-    S.label("Food pipe", [2.3, -2.6, Z], 0.6);
-    S.label("Windpipe", [-1.6, -2.6, Z], 0.6);
-    S.label("Flap", [-1.1, -0.75, Z], 0.55);
-    S.label("Nose", [-2.9, 1.9, Z], 0.5);
+    life4Name(S, "Food pipe", [2.7, -3.1, Z]);
+    life4Name(S, "Windpipe", [-1.9, -3.1, Z]);
+    life4Name(S, "Flap", [-1.2, -0.85, Z]);
+    life4Name(S, "Nose", [-3.3, 1.9, Z]);
+    life4Name(S, "Mouth", [-3.3, 0.9, Z]);
+    life4Name(S, "Tongue", [-3.3, 0.2, Z]);
+    life4Name(S, "Throat", [3.0, 1.0, Z]);
+    life4Name(S, "Blue: air", [-1.9, -2.2, Z]);
+    const biteName = life4Name(S, "Bite", [0, 0, Z]);
+    life4Lift(S);
     let p = 20,
       laugh = false,
       grape = false;
@@ -698,16 +740,18 @@ SIMS["two-pipes-one-throat"] = {
       bite.position.copy(at);
       bite.scale.setScalar(grape ? 0.27 : 0.17);
       bite.material.color.setHex(grape ? 0x7fae3c : 0xe8b45a);
+      biteName.userData.set(grape ? "Grape" : "Bite");
+      biteName.position.set(at.x + (u < 1 ? 0 : 1.2), at.y + (u < 1 ? 0.7 : 0.1), Z);
       air.count(shut > 0.5 || (wrong && grape) ? 0 : 20);
       air.place(t);
       S.say(
         wrong
-          ? `The flap was open, because you cannot laugh and swallow together. The ${grape ? "whole grape" : "bite"} went down the windpipe, the wrong way. ${grape ? "A whole grape is about as wide as a small child's windpipe and can block the air. Call a grown-up at once." : "A cough blows the bite back out. If the coughing does not stop, call a grown-up."}`
+          ? `Laughing kept the flap open, so the ${grape ? "grape" : "bite"} went down the windpipe, the wrong way. ${grape ? "A whole grape can block a small child's windpipe: call a grown-up at once." : "A cough blows it out; if it will not stop, call a grown-up."}`
           : shut > 0.5
-            ? "Swallow! The flap folds down over the windpipe, so the food slides past into the food pipe. For this moment you cannot breathe (the blue air dots stop)."
+            ? "Swallow! The flap folds over the windpipe so food slides into the food pipe. For this moment you cannot breathe: the blue air dots stop."
             : p < 30
-              ? `Air (blue dots) goes down the windpipe at the front to the lungs. Food must go down the food pipe behind. They share one throat.${grape ? " This grape was not chewed or cut." : ""}`
-              : "The food is going down the food pipe to the stomach. The flap is up again, and you can breathe.",
+              ? `Air (blue dots) goes down the windpipe to the lungs; food goes down the food pipe behind it. They share one throat.${grape ? " This grape is whole." : ""}`
+              : "The food goes down the food pipe to the stomach. The flap is up again, so you can breathe.",
       );
     };
     S.slider("Swallow", [0, 100, 20, 1], "", (v) => (p = v));
@@ -732,9 +776,8 @@ SIMS["cell-break-build"] = {
       wasteOut = flow(0xb8bcc6, MITO, [-3.6, -2.9, 0.3], 20),
       heatOut = flow(0xff6a3d, MITO, [2.6, 2.9, 0.3], 14),
       atp = flow(0xfff27a, MITO, BUILD, 40, 0.24),
-      chain = food2Bits(S, 14, new T.SphereGeometry(1, 14, 10)),
-      info = mechText(S, [0, 0, 0], 0.011, 2, true);
-    food2View(S, [0, 0, 9.2], [5, 14]);
+      chain = food2Bits(S, 14, new T.SphereGeometry(1, 14, 10));
+    food2View(S, [0, 0.1, 11], [6, 16]);
     scene.add(
       lifeMesh(
         T,
@@ -746,12 +789,16 @@ SIMS["cell-break-build"] = {
       lifeMito(T, MITO, [0, 0, 1.2], 3.2),
       lifeMesh(T, new T.SphereGeometry(0.3, 16, 12), lifeMat(T, 0x6f6bd6), BUILD),
     );
-    S.label("Sugar", [-3.9, 2.0, 0], 0.55);
-    S.label("Oxygen", [0.5, 3.1, 0], 0.55);
-    S.label("Heat", [3.4, 2.7, 0], 0.55);
-    const wasteName = S.label("Carbon dioxide + water", [-2.6, -3.1, 0], 0.55);
-    S.label("Builder", [1.7, -0.65, 0], 0.55);
-    S.label("ATP", [0.4, 0.55, 0], 0.55);
+    life4Name(S, "Sugar in", [-4.6, 1.6, 0]);
+    life4Name(S, "Oxygen in", [0.5, 3.3, 0]);
+    life4Name(S, "Heat out", [3.6, 3.1, 0]);
+    const wasteName = life4Name(S, "CO₂ + water", [-2.7, -2.5, 0]);
+    life4Name(S, "Protein builder", [3.0, -0.9, 0]);
+    life4Name(S, "ATP: energy", [-0.4, 1.5, 0]);
+    life4Name(S, "Mitochondrion", [-1.5, -1.5, 0]);
+    life4Name(S, "New protein", [4.0, 1.3, 0]);
+    life4Name(S, "A cell", [4.1, -2.0, 0]);
+    life4Lift(S);
     let sugar = 6,
       oxygen = true;
     const draw = () => {
@@ -762,7 +809,7 @@ SIMS["cell-break-build"] = {
       wasteOut.count(sugar * 2);
       heatOut.count(sugar * 1.4);
       atp.count(Math.ceil(rate * 40));
-      wasteName.userData.set(oxygen ? "Carbon dioxide + water" : "Half-used pieces");
+      wasteName.userData.set(oxygen ? "CO₂ + water" : "Half-used bits");
       for (let i = 0; i < 14; i++)
         chain.put(
           i,
@@ -773,16 +820,12 @@ SIMS["cell-break-build"] = {
           [0xe8608a, 0x58c46a, 0x4fa3d9, 0xb07be0][i % 4],
         );
       chain.done();
-      info.set([
-        `ATP from one sugar: ${oxygen ? "about 30" : "only 2"}`,
-        `New protein: ${Math.round(rate * 14)} links`,
-      ]);
       S.say(
         sugar === 0
-          ? "No sugar is coming in, so no ATP is loaded and the builder stops. (A real cell would turn to its stores.)"
+          ? "No sugar is coming in, so no ATP is made and the builder stops. (A real cell would use its stores.)"
           : oxygen
-            ? "The mitochondrion takes sugar apart with oxygen, in more than twenty small steps hidden here. Nothing burns: there is no flame. Some energy loads ATP, which carries it to the builder, and the rest leaves as heat that keeps you warm."
-            : "Without oxygen the sugar is only partly taken apart (fermentation), so each sugar loads very little ATP and building slows. Yeast in idli batter do this and give off carbon dioxide, which makes the batter rise.",
+            ? "With oxygen the mitochondrion takes sugar apart, no flame: about 30 ATP per sugar carry energy to the builder, the rest is heat."
+            : "No oxygen: sugar is only partly taken apart (fermentation), so just 2 ATP per sugar. Yeast in idli batter do this.",
       );
     };
     S.slider("Sugar coming in", [0, 10, 6, 1], "", (v) => {
@@ -847,7 +890,6 @@ SIMS["kidney-filter"] = {
       back = V([...IN, ...BALL.slice(0, 3), ...TUBE.slice(0, 4), [0.9, 1.4], ...OUT.slice(3)]),
       total = KIDNEY_BITS.reduce((n, b) => n + b[4], 0),
       bits = food2Bits(S, total, new T.SphereGeometry(1, 12, 8), new T.MeshBasicMaterial({ depthTest: false })),
-      info = mechText(S, [-2.9, -1.75, 0], 0.011, 3),
       vessel = lifeMat(T, 0xd8343a, 0.3, { depthWrite: false }),
       tube3 = (pts, r, mat) =>
         bodyTube(
@@ -857,7 +899,7 @@ SIMS["kidney-filter"] = {
           mat,
         ),
       at = new T.Vector3();
-    food2View(S, [0, 0, 9.4], [5, 15]);
+    food2View(S, [0, 0.0, 12.5], [6, 17]);
     bits.mesh.renderOrder = 4;
     scene.add(
       tube3(IN, 0.3, vessel),
@@ -872,19 +914,21 @@ SIMS["kidney-filter"] = {
       ),
       tube3(TUBE, 0.3, lifeMat(T, 0xf2d98a, 0.32, { depthWrite: false })),
     );
-    S.label("Blood in", [-3.3, 2.95, 0], 0.5);
-    S.label("Filter", [-3.5, 0.7, 0], 0.55);
-    S.label("Clean blood out", [3.0, 2.0, 0], 0.5);
-    S.label("Tube", [0.6, -0.45, 0], 0.55);
+    life4Name(S, "Blood in", [-3.7, 2.95, 0]);
+    life4Name(S, "Filter", [-3.7, 0.7, 0]);
+    life4Name(S, "Clean blood", [3.2, 2.1, 0]);
+    life4Name(S, "Tube", [0.6, -0.5, 0]);
+    life4Name(S, "To urine", [-1.0, -3.0, 0]);
+    ["Blue: water", "White: salt", "Yellow: sugar"].forEach((t, i) => life4Name(S, t, [-5.6, -0.4 - i * 0.65, 0]));
+    ["Green: urea", "Purple protein", "Red blood cell"].forEach((t, i) => life4Name(S, t, [5.6, -1.6 - i * 0.65, 0]));
+    life4Lift(S);
     let hole = 4,
       takeBack = 100;
     const draw = (t) => {
       let i = 0;
-      const lost = [];
-      for (const [name, color, size, drawn, count, kept] of KIDNEY_BITS) {
+      for (const [, color, size, drawn, count, kept] of KIDNEY_BITS) {
         const through = size < hole,
           taken = Math.round((kept * takeBack) / 100);
-        if (through && taken < count) lost.push(name === "water" && taken >= 29 ? "a little water" : name);
         for (let k = 0; k < count; k++, i++) {
           const path = !through ? stay : k < taken ? back : leave,
             u = (((i * 0.618) % 1) + t * 0.05) % 1;
@@ -900,18 +944,14 @@ SIMS["kidney-filter"] = {
         }
       }
       bits.done();
-      info.set(
-        ["Leaving in the urine:", lost.slice(0, 3).join(", ") || "nothing", lost.slice(3).join(", ")].filter(Boolean),
-      );
       S.say(
-        (hole > 7
-          ? `The holes are now so big that ${hole > 9 ? "protein and blood cells" : "protein"} slip through and are lost in the urine. A doctor's urine test looks for this sign of a hurt filter.`
+        hole > 7
+          ? `Holes so big that ${hole > 9 ? "protein and blood cells" : "protein"} slip through into the urine: a sign of a hurt filter.`
           : hole <= 2
-            ? "The holes are so small that only water gets through. The waste (green urea) stays in the blood."
+            ? "Holes so small that only water gets through, so green urea stays in the blood."
             : takeBack < 50
-              ? "The tube has stopped taking back, so water, salt and sugar (yellow) pour away with the waste. The body would dry out within hours."
-              : "Step one: the filter lets small things through and keeps big ones (blood cells, protein) in the blood. Step two: the tube takes back sugar, most salt and about 99 of every 100 parts of water. Urea (green) flows out.") +
-          " (One of about a million such units in each kidney, drawn very simply and not to scale.)",
+              ? "The tube takes back too little, so water, salt and sugar pour away with the waste."
+              : "The filter keeps big things in the blood. The tube takes back sugar, salt and most water; urea flows out. (One of a million units.)",
       );
     };
     S.slider("Size of the filter's holes", [2, 10, 4, 1], "", (v) => (hole = v));
@@ -980,15 +1020,13 @@ SIMS["gland-map"] = {
       ],
       JOB = {
         pineal:
-          "The size of a grain of rice, deep in the brain. Makes melatonin when it gets dark, which tells the body that night has come.",
-        hypo: "A part of the brain the size of an almond, where nerves and hormones meet. Sends releasing hormones down to the pituitary.",
-        pit: "The size of a pea, hanging under the hypothalamus. Makes growth hormone, and hormones that tell other glands to work.",
-        thyroid:
-          "In the front of the neck. Makes thyroid hormone, which sets how fast cells use energy and is needed to grow.",
+          "Grain-of-rice size, deep in the brain. Makes melatonin when it gets dark, telling the body night has come.",
+        hypo: "An almond-sized part of the brain where nerves and hormones meet. It tells the pituitary what to do.",
+        pit: "Pea-sized, under the hypothalamus. Makes growth hormone and hormones that tell other glands to work.",
+        thyroid: "In the front of the neck. Its hormone sets how fast cells use energy and is needed to grow.",
         adrenal:
-          "One on top of each kidney. They make adrenaline in an alarm: the heart beats faster and the liver lets out sugar.",
-        pancreas:
-          "Behind the stomach. Parts of the pancreas make insulin, which lets cells take sugar in from the blood.",
+          "One on top of each kidney. In an alarm they make adrenaline: the heart beats faster, the liver lets out sugar.",
+        pancreas: "Behind the stomach. Makes insulin, which lets cells take sugar in from the blood.",
         ovary: "Some bodies have ovaries. They make oestrogen, which brings the body's changes as a child grows up.",
         testis: "Some bodies have testes. They make testosterone, which brings the body's changes as a child grows up.",
       },
@@ -1000,8 +1038,7 @@ SIMS["gland-map"] = {
         objs: lobes.map(([x, y, z, ...size]) => ball(color, [x, y, z], size)),
         lobes,
       }));
-    food2View(S, [0, 0.1, 9.6], [3, 15]);
-    S.orbit.target.set(0, 0.3, 0);
+    food2View(S, [0, 0.5, 12.5], [3, 17]);
     scene.add(
       ghost(new T.SphereGeometry(0.78, 28, 20), [0, 2.6, 0], [0.9, 1.05, 1]),
       ghost(new T.CylinderGeometry(0.28, 0.32, 0.5, 16), [0, 1.6, 0]),
@@ -1016,9 +1053,18 @@ SIMS["gland-map"] = {
     let big = 3;
     const viewer = labelledViewer(S, parts, () =>
       big <= 1
-        ? "The glands at about their real size: some are as small as a grain of rice or a pea. Each makes a hormone, a message carried in the blood. Tap a gland, or pick a name."
-        : `The glands, drawn ${big} times too big so that you can find them. Each makes a hormone, a message carried in the blood. Ovaries and testes are both drawn: a body has one pair or the other.`,
+        ? "Glands at about real size: some are as small as a grain of rice. Each makes a hormone, a message in the blood. Tap a gland or pick a name."
+        : `Glands drawn ${big} times too big to find. Each makes a hormone, a message in the blood. A body has ovaries or testes, not both. Tap one.`,
     );
+    S.scene.children
+      .filter((o) => o.userData.set)
+      .forEach((tag) => {
+        tag.scale.multiplyScalar(1.3);
+        tag.userData.tw *= 1.3;
+      });
+    life4Name(S, "Kidneys", [2.6, -0.45, 0], 0.6);
+    life4Name(S, "Child's body", [2.8, 1.3, 0], 0.6);
+    life4Lift(S);
     S.slider("Glands drawn bigger", [1, 5, 3, 1], "×", (v) => {
       big = v;
       for (const p of parts) p.objs.forEach((o, i) => o.scale.set(...p.lobes[i].slice(3).map((s) => s * v)));
@@ -1053,13 +1099,14 @@ SIMS["body-thermostat"] = {
       bumps = food2Bits(S, 44, new T.ConeGeometry(0.5, 2, 6), lifeMat(T, 0x8a5a3c)),
       vapour = bodyDots(S, 44, 0xbfe6ff, 0.16),
       mist = bodyDots(S, 60, 0x6f9fd0, 0.13), // water already in the air
-      info = mechText(S, [0, 0, 0], 0.011, 3, true),
-      shiver = S.label("shivering", [1.9, 1.6, 0], 0.6),
+      shiver = life4Name(S, "Shivering", [2.3, 1.6, 0]),
+      bodyName = life4Name(S, "Sweat drops", [2.4, 0.2, 0]),
+      vapourName = life4Name(S, "Water vapour", [2.5, -1.2, 0]),
       p = new T.Vector3(),
       warm = new T.Color(0xc68e63),
       flushed = new T.Color(0xdc6f55),
       pale = new T.Color(0xb49c8c);
-    food2View(S, [-1.5, 0.1, 8.4], [5, 14]);
+    food2View(S, [-1.5, -0.2, 12.5], [6, 18]);
     child.add(
       lifeMesh(T, new T.SphereGeometry(0.62, 28, 20), skin, [0, 2.45, 0]),
       lifeMesh(
@@ -1082,6 +1129,8 @@ SIMS["body-thermostat"] = {
     bumps.mesh.removeFromParent();
     child.add(drops.mesh, bumps.mesh);
     scene.add(child);
+    life4Name(S, "Water in air", [-4.9, 0.6, 0]);
+    life4Lift(S);
     let air = 40,
       damp = 30;
     const draw = (t) => {
@@ -1102,26 +1151,18 @@ SIMS["body-thermostat"] = {
       vapour.show(Math.round(hot * dries * 44));
       mist.show(Math.round(damp * 0.6));
       shiver.visible = cold > 0.35;
+      bodyName.visible = hot > 0 || cold > 0.35;
+      bodyName.userData.set(hot ? "Sweat drops" : "Goosebumps");
+      vapourName.visible = hot * dries > 0.15;
       child.position.x = cold > 0.35 && t ? 0.035 * Math.sin(t * 38) : 0;
-      info.set(
-        hot
-          ? [
-              "Notice: skin and blood feel hot",
-              "Decide: the brain's hypothalamus",
-              "Act: sweat, more blood to the skin",
-            ]
-          : cold
-            ? ["Notice: skin feels cold", "Decide: the brain's hypothalamus", "Act: shiver, less blood to the skin"]
-            : ["Notice: just right", "Decide: nothing to undo", "Act: rest"],
-      );
       S.say(
         stuck
-          ? "Hot and sticky, like a monsoon afternoon. The air is already full of water, so the sweat cannot dry. Sweat drips off and cools very little, and the body starts to heat up above 37 °C. Rest in the shade and drink water."
+          ? "Hot and sticky, like a monsoon afternoon: sweat cannot dry, so it cools very little and the body can heat above 37 °C. Rest in the shade and drink water."
           : hot
-            ? "Hot air. The skin goes redder as more blood flows near the surface, and sweat comes out. Sweat cools you only when it dries (the pale dots going up). Inside, the body stays at about 37 °C."
+            ? "Hot air: the brain's hypothalamus sends more blood to the skin (redder) and makes sweat. Sweat cools only as it dries. Inside stays near 37 °C."
             : cold
-              ? "Cold air. Blood stays deeper, so the skin is paler. Tiny muscles lift the hairs (goosebumps) and big muscles shiver to make heat. Inside it is still about 37 °C, but fingers and toes are cooler."
-              : "Comfortable. The loop of notice, decide and act has little to undo. Nobody chooses this: it runs by itself, all day and all night.",
+              ? "Cold air: the hypothalamus keeps blood deeper (paler skin), makes goosebumps and shivering for heat. Inside stays near 37 °C."
+              : "Comfortable: little to undo. Notice, decide, act runs by itself, all day and all night.",
       );
     };
     S.slider("Air around you", [5, 45, 40, 1], " °C", (v) => (air = v));
@@ -1148,7 +1189,6 @@ SIMS["milk-to-adult-teeth"] = {
       gum = lifeMat(T, 0xe98d93, 0.35, { depthWrite: false }),
       milkMat = lifeMat(T, 0xffffff, 1, { roughness: 0.3 }),
       adultMat = lifeMat(T, 0xf0e2b8, 1, { roughness: 0.35 }),
-      info = mechText(S, [0, 0, 0], 0.011, 3, true),
       tooth = (mat, w, h) => {
         const g = new T.Group(),
           root = lifeMesh(T, new T.ConeGeometry(w * 0.42, 1, 12), mat, [0, -0.5, 0]);
@@ -1161,7 +1201,7 @@ SIMS["milk-to-adult-teeth"] = {
       },
       teeth = [];
     food2View(S, [0, -0.3, 8.6], [5, 14]);
-    S.camera.position.set(0, 2.2, 6.7);
+    S.camera.position.set(0, 2.4, 7.6);
     // where a tooth stands on the curve of the jaw: the front teeth face the child, the molars are at the back
     let along = 0;
     for (const [n, name, falls, comes, w] of TEETH_LOWER) {
@@ -1190,6 +1230,13 @@ SIMS["milk-to-adult-teeth"] = {
     gumMesh.position.y = 0.4;
     jaw.add(gumMesh);
     scene.add(jaw);
+    life4Name(S, "Front teeth", [0, 1.6, 1.6]);
+    life4Name(S, "Milk: white", [-3.4, 1.3, 1.0]);
+    life4Name(S, "Adult: yellow", [3.4, 1.3, 1.0]);
+    life4Name(S, "Back molars", [-4.3, 0.5, -0.6]);
+    life4Name(S, "Roots", [3.8, -0.3, 0.2]);
+    life4Name(S, "Gum", [0, -1.2, 2.0]);
+    life4Lift(S);
     let age = 7.5,
       seeIn = true;
     const draw = (t) => {
@@ -1219,14 +1266,12 @@ SIMS["milk-to-adult-teeth"] = {
       gum.transparent = seeIn;
       gum.depthWrite = !seeIn;
       jaw.scale.setScalar(0.86 + 0.14 * simSpan(age, 3, 14)); // the jaw grows, making room for bigger teeth
-      info.set([`Age about ${age}`, `Milk teeth showing: ${milkCount}`, `Adult teeth showing: ${adultCount}`]);
       S.say(
-        (age < 5.5
-          ? "A lower jaw with its 10 white milk teeth (the upper jaw has 10 more). Look inside: the yellower adult teeth are already being made in the jaw underneath."
+        age < 5.5
+          ? `Age ${age}: ${milkCount} milk and ${adultCount} adult teeth showing. Yellower adult teeth already grow under the milk teeth.`
           : age < 12.5
-            ? `${loose ? `A ${loose} is wobbling. ` : ""}An adult tooth grows up under each milk tooth. The body takes the milk tooth's root away bit by bit, so the tooth goes loose and falls. The first adult molars come in at the back at about 6, and no tooth falls out for them.`
-            : "All the milk teeth have gone. This jaw now has 14 adult teeth, 28 with the upper jaw. Up to four wisdom teeth may come much later. Adult teeth are never replaced.") +
-          " The ages are usual ones: every child is a year or two early or late.",
+            ? `Age ${age}: ${milkCount} milk, ${adultCount} adult. ${loose ? `A ${loose} wobbles. ` : ""}The body takes each milk root away, so the tooth falls. Ages are usual ones; children differ.`
+            : `Age ${age}: all ${adultCount} adult teeth are here (28 with the upper jaw). Wisdom teeth may come later. Ages are usual ones.`,
       );
     };
     S.slider("Age", [3, 14, 7.5, 0.5], " years", (v) => (age = v));
@@ -1251,17 +1296,17 @@ SIMS["one-night-of-sleep"] = {
   title: "One night of sleep, round and round",
   run(S) {
     const { T, scene } = S,
-      board = simSheet(T, 8.4, 3.6, 640),
+      board = simSheet(T, 8.4, 4.2, 640),
       { g, W, H } = board,
       blanket = lifeMesh(T, new T.CapsuleGeometry(0.62, 2.6, 8, 20), lifeMat(T, 0x4f6fd0), [0.5, -2.05, 0.1]),
       eyes = [-0.14, 0.14].map((y) =>
         lifeMesh(T, new T.SphereGeometry(0.07, 10, 8), lifeMat(T, 0x1c1612), [-2.05 + y, -1.62, 0.5], [1.5, 0.4, 0.6]),
       ),
       COLORS = ["#ffd34d", "#e8608a", "#6fc3ff", "#7b83e8"];
-    food2View(S, [0, 0.1, 9.4], [5, 14]);
+    food2View(S, [0, 0.2, 13], [6, 17]);
     blanket.rotation.z = Math.PI / 2;
     scene.add(
-      simAt(board.mesh, 0, 1.25, 0),
+      simAt(board.mesh, 0, 1.4, 0),
       blanket,
       ...eyes,
       lifeMesh(T, new T.BoxGeometry(6.2, 0.4, 2), lifeMat(T, 0x8a5a3c), [0, -2.85, 0]),
@@ -1274,17 +1319,23 @@ SIMS["one-night-of-sleep"] = {
         [-2.15, -1.92, 0],
       ),
     );
+    life4Name(S, "Bed", [3.8, -2.9, 0.5]);
+    life4Name(S, "Pillow", [-4.1, -2.5, 0.5]);
+    life4Name(S, "Sleeping child", [-2.0, -0.95, 0.5]);
+    life4Name(S, "Blanket", [1.6, -1.2, 0.5]);
+    life4Name(S, "Closed eyes", [-4.2, -1.5, 0.5]);
+    life4Lift(S);
     let hours = 0.8,
       play = false;
-    const X0 = 96,
-      rowY = (s) => 40 + s * 46,
+    const X0 = 118,
+      rowY = (s) => 58 + s * 42,
       xOf = (h) => X0 + (h / 10) * (W - X0 - 34);
     const draw = (t) => {
       const st = sleepStage(hours * 60);
       g.clearRect(0, 0, W, H);
       g.fillStyle = "rgba(8,14,32,.72)";
       g.fillRect(0, 0, W, H);
-      g.font = "600 21px sans-serif";
+      g.font = "600 27px sans-serif";
       g.textBaseline = "middle";
       SLEEP_STAGES.forEach((name, s) => {
         g.fillStyle = COLORS[s];
@@ -1295,12 +1346,13 @@ SIMS["one-night-of-sleep"] = {
       for (let m = 0; m < 600; m += 5) {
         const s = sleepStage(m + 2.5);
         g.fillStyle = COLORS[s];
-        g.fillRect(xOf(m / 60), rowY(s) - 5, (W - X0 - 34) / 120 + 1, 10);
+        g.fillRect(xOf(m / 60), rowY(s) - 6, (W - X0 - 34) / 120 + 1, 12);
       }
       g.fillStyle = "#fff";
-      g.fillRect(xOf(hours) - 2, 14, 4, 190);
+      g.fillRect(xOf(hours) - 2, 32, 4, 178);
       g.textAlign = "center";
-      for (let h = 0; h <= 10; h += 2) g.fillText(`${h} h`, xOf(h), 218);
+      g.fillText("Now", xOf(hours), 16);
+      for (let h = 0; h <= 10; h += 2) g.fillText(`${h} h`, xOf(h), 228);
       // brain waves now: big and slow in deep sleep, small and quick when awake or in REM sleep
       const [size, quick] = [
         [5, 0.5],
@@ -1312,12 +1364,12 @@ SIMS["one-night-of-sleep"] = {
       g.lineWidth = 3;
       g.beginPath();
       for (let x = X0; x < W - 12; x += 2)
-        g.lineTo(x, 252 + size * Math.sin(x * quick + t * 3) * (0.7 + 0.3 * Math.sin(x * quick * 0.37)));
+        g.lineTo(x, 286 + size * Math.sin(x * quick + t * 3) * (0.7 + 0.3 * Math.sin(x * quick * 0.37)));
       g.stroke();
       g.fillStyle = "#fff";
       g.textAlign = "left";
-      g.fillText("Brain", 8, 244);
-      g.fillText("waves", 8, 264);
+      g.fillText("Brain", 8, 272);
+      g.fillText("waves", 8, 300);
       board.done();
       // the chest rises and falls: slowest in deep sleep. In REM sleep the eyes dart under the lids
       const breath = [0.9, 1, 0.75, 0.55][st];
@@ -1329,13 +1381,12 @@ SIMS["one-night-of-sleep"] = {
       S.say(
         [
           hours > 0
-            ? "Morning: awake after about six rounds. The last dream may still be there for a minute."
+            ? "Morning: awake after about six rounds of sleep."
             : "Still awake. Slide the hours to follow the night.",
-          "REM sleep: the eyes dart under the lids and the brain is as busy as in the day. Most vivid dreams come now. The big muscles cannot move.",
+          "REM sleep: the eyes dart under the lids and the brain is busy. Most vivid dreams come now. Big muscles cannot move.",
           "Light sleep: small, quick brain waves. A quiet voice can wake the sleeper.",
-          "Deep sleep: big, slow brain waves, slow breath and slow heartbeat. It is hard to wake up now. Most deep sleep comes early in the night.",
-        ][st] +
-          " One round takes about 90 minutes in a grown-up. Every night and every sleeper is a little different from this drawing.",
+          "Deep sleep: big, slow brain waves, slow breath. Hard to wake; most comes early in the night.",
+        ][st] + " A round is about 90 minutes; every sleeper differs.",
       );
     };
     const slider = S.slider("Hours since falling asleep", [0, 10, 0.8, 0.05], " h", (v) => (hours = v));
@@ -1372,10 +1423,13 @@ SIMS["arm-muscle-pair"] = {
       cords = [0, 1].map(() =>
         lifeMesh(T, new T.CylinderGeometry(0.045, 0.045, 1, 8), lifeMat(T, 0xfaf6ea), [0, 0, 0]),
       ),
-      names = [S.label("Biceps", [2.3, 1.2, 0], 0.6), S.label("Triceps", [-2.4, 1.2, 0], 0.6)],
+      names = [life4Name(S, "Biceps", [3.6, 2.4, 0]), life4Name(S, "Triceps", [-3.6, 2.4, 0])],
+      cordName = life4Name(S, "Tendon", [0, 0, 0]),
+      foreName = life4Name(S, "Forearm bone", [0, 0, 0]),
+      handName = life4Name(S, "Hand", [0, 0, 0]),
       strong = new T.Color(0xd8343a),
       soft = new T.Color(0xeeb0a8);
-    food2View(S, [0.4, -0.1, 9.4], [5, 14]);
+    food2View(S, [0.4, -0.2, 12.5], [6, 18]);
     fore.add(
       simRod(T, [0, 0.4, 0], [0, -FORE, 0], 0.13, bone),
       lifeMesh(T, new T.SphereGeometry(0.34, 20, 14), lifeMat(T, 0xc68e63), [0, -FORE - 0.3, 0], [0.8, 1.2, 0.6]),
@@ -1389,8 +1443,10 @@ SIMS["arm-muscle-pair"] = {
       lifeMesh(T, new T.SphereGeometry(0.4, 20, 14), bone, [0, 2.4, 0]),
       lifeMesh(T, new T.SphereGeometry(0.2, 16, 12), bone, [0, -0.9, 0]),
     );
-    S.label("Shoulder", [0, 3.15, 0], 0.5);
-    S.label("Elbow", [-1.3, -1.25, 0], 0.5);
+    life4Name(S, "Shoulder", [0, 3.3, 0]);
+    life4Name(S, "Elbow", [-1.5, -1.0, 0]);
+    life4Name(S, "Upper arm bone", [-3.5, 1.3, 0]);
+    life4Lift(S);
     let bend = 40,
       bending = true,
       going = 0;
@@ -1421,13 +1477,20 @@ SIMS["arm-muscle-pair"] = {
         cords[i].position.set(x1 + ux * (belly + len) * 0.5, y1 + uy * (belly + len) * 0.5, 0);
         cords[i].rotation.z = turn;
         cords[i].scale.y = Math.max(0.01, len - belly * 0.9);
-        names[i].userData.set(`${i ? "Triceps" : "Biceps"}: ${works ? "pulling" : "relaxed"}`);
+        names[i].userData.set(`${i ? "Triceps" : "Biceps"}: ${works ? "pulls" : "rests"}`);
       });
+      cordName.position.set(ELBOW[0] + dir[0] * 0.75 + 1.3, ELBOW[1] + dir[1] * 0.75 + 0.1, 0);
+      foreName.position.set(
+        ELBOW[0] + dir[0] * 1.5 - Math.cos(a) * 1.9,
+        ELBOW[1] + dir[1] * 1.5 - Math.sin(a) * 1.9,
+        0,
+      );
+      handName.position.set(ELBOW[0] + dir[0] * (FORE + 1.0), ELBOW[1] + dir[1] * (FORE + 1.0), 0);
       S.say(
         (bending
-          ? "The biceps at the front is pulling (dark red). It gets shorter and fatter and pulls the forearm up, as when you lift a school bag. The triceps behind relaxes and is stretched long."
-          : "The triceps at the back is pulling (dark red). It gets shorter and pulls the tip of the elbow, so the arm straightens, as when you push a door. The biceps relaxes and is stretched long.") +
-          " A muscle can only pull, never push. That is why muscles work in pairs.",
+          ? "The biceps pulls (dark red), shorter and fatter, and lifts the forearm like a school bag. The triceps rests."
+          : "The triceps pulls (dark red) and straightens the arm, like pushing a door. The biceps rests.") +
+          " Muscles only pull, so they work in pairs.",
       );
     };
     const slider = S.slider("Bend the elbow", [0, 140, 40, 1], "°", (v) => {
@@ -1481,16 +1544,20 @@ SIMS["soap-lifts-oil"] = {
         return m;
       }),
       d = new T.Vector3();
-    food2View(S, [0, 0, 8.8], [5, 14]);
+    food2View(S, [0, 0.2, 10.8], [6, 16]);
     scene.add(
       oil,
       ...germs,
       lifeMesh(T, new T.BoxGeometry(8.4, 0.6, 3), lifeMat(T, 0xc68e63), [0, -2.5, 0]),
       lifeMesh(T, new T.BoxGeometry(8.4, 4.6, 3), lifeMat(T, 0x6fc3ff, 0.1, { depthWrite: false }), [0, 0.1, 0]),
     );
-    S.label("Skin", [-3.2, -2.5, 1.5], 0.55);
-    S.label("Water", [-3.1, 2.1, 1.5], 0.55);
-    const oilName = S.label("Oily dirt with germs", [0, -1.1, 1.5], 0.55);
+    life4Name(S, "Skin", [-3.2, -2.5, 1.5]);
+    life4Name(S, "Water", [-3.1, 2.1, 1.5]);
+    life4Name(S, "Blue head", [-3.0, 1.3, 0]);
+    life4Name(S, "Pale tail", [-3.0, 0.7, 0]);
+    life4Name(S, "Green germs", [-3.0, 0.1, 0]);
+    const oilName = life4Name(S, "Oily dirt", [0, -1.1, 1.5]);
+    life4Lift(S);
     let count = 10,
       rub = 0;
     const draw = (t) => {
@@ -1502,7 +1569,7 @@ SIMS["soap-lifts-oil"] = {
       oil.position.set(...at);
       oil.scale.set(...size);
       oilName.position.set(at[0], at[1] + size[1] + 0.75, 1.5);
-      oilName.userData.set(lift > 0.5 ? "A ball of oil wrapped in soap" : "Oily dirt with germs");
+      oilName.userData.set(lift > 0.5 ? "Oil in soap ball" : "Oily dirt");
       germs.forEach((m) =>
         m.position.set(
           at[0] + m.userData.dir.x * size[0],
@@ -1528,13 +1595,13 @@ SIMS["soap-lifts-oil"] = {
       });
       S.say(
         (count === 0
-          ? "Plain water runs over the oily dirt and leaves it on the skin, germs and all. Oil and water do not mix. Add soap."
+          ? "Plain water runs over the oily dirt and leaves it, germs and all. Oil and water do not mix. Add soap."
           : lift > 0.5
-            ? "Soap now wraps the oil all round, with every head facing the water. The water carries the little ball away, and the germs go with it. Such a ball is called a micelle."
+            ? "Soap wraps the oil all round, heads in the water. Water carries the ball (a micelle) away, germs too."
             : cover >= 1
-              ? "The top of the oil is covered with soap. Now rub and rinse, so that soap can get underneath."
-              : "A soap molecule has two ends. The pale tail sticks into oil. The blue head stays in water. Add more soap to cover the oil.") +
-          " Real molecules are far too small to see: millions would cover one speck of dirt.",
+              ? "The top of the oil is covered. Rub and rinse so soap can get underneath."
+              : "A soap molecule has a pale tail that sticks into oil and a blue head that stays in water. Add more soap.") +
+          " (Not to scale.)",
       );
     };
     S.slider("Soap", [0, 40, 10, 1], "", (v) => (count = v));
