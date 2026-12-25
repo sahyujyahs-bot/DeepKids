@@ -51,6 +51,7 @@ SIMS["atta-crater"] = {
       t = 0,
       last = null,
       before = null,
+      said = "",
       started = false;
     motRoom(S, 0x24385e, 0x6b5a4a);
     motBox(T, scene, [3.3, 0.3, 2.3], simMat(T, 0x9aa3ad, 0.4), [0, 0.15, 0]); // the steel tray
@@ -59,15 +60,19 @@ SIMS["atta-crater"] = {
     motBox(T, scene, [0.14, 8.6, 0.03], new T.MeshBasicMaterial({ color: 0xfff3c4 }), [2.3, TOP + 4.3, -0.4]); // the tape
     for (const mark of [20, 40, 60, 80]) {
       motBox(T, scene, [0.5, 0.04, 0.04], new T.MeshBasicMaterial({ color: 0xffffff }), [2.3, TOP + mark / 10, -0.4]);
-      S.label(`${mark} cm`, [3.5, TOP + mark / 10, -0.4], 0.62);
+      S.label(`${mark} cm`, [3.6, TOP + mark / 10, -0.4], 0.9);
     }
+    S.label("Tape measure", [3.2, TOP + 0.7, -0.4], 0.9);
+    S.label("Steel tray", [-2.6, -0.5, 1.3], 0.9);
+    S.label("Atta", [-2.6, TOP + 0.5, 1.3], 0.9);
+    const marbleName = S.label("Marble (big)", [0, 0, 0], 0.9),
+      craterName = S.label("Crater", [0, 0, 0], 0.9);
     const glass = new T.MeshStandardMaterial({ color: 0x3fa7ff, roughness: 0.2, metalness: 0.1 }),
       big = new T.Mesh(new T.SphereGeometry(1, 24, 16), glass), // the marble drawn big, so it can be seen from far
       real = new T.Mesh(new T.SphereGeometry(1, 24, 16), glass), // the marble at its real size, for the close view
       hole = new T.Mesh(new T.CircleGeometry(1, 40), new T.MeshBasicMaterial({ color: 0xf6ecd2 })),
       rim = new T.Mesh(new T.RingGeometry(0.92, 1.2, 40), new T.MeshBasicMaterial({ color: 0xcdb58a })),
-      close = new T.OrthographicCamera(-0.5, 0.5, 0.5, -0.5, 0.1, 10),
-      hud = mechText(S, [0, 0, 0], 0.017, 4, true);
+      close = new T.OrthographicCamera(-0.5, 0.5, 0.5, -0.5, 0.1, 10);
     big.layers.set(1);
     real.layers.set(2);
     for (const m of [hole, rim]) m.rotation.x = -Math.PI / 2;
@@ -89,9 +94,9 @@ SIMS["atta-crater"] = {
     close.up.set(0, 0, -1);
     close.lookAt(0, TOP, 0);
     close.layers.enable(2);
-    S.inset(close, "From above: 1 stripe = 1 cm", [0.03, 0.04, 0.36]);
-    camera.position.set(-2.6, 5, 13.5);
-    S.orbit.target.set(-2.2, 4.3, 0);
+    S.inset(close, "Crater from above: 1 stripe = 1 cm", [0.03, 0.34, 0.3]);
+    camera.position.set(-2.6, 4.1, 18);
+    S.orbit.target.set(-2.2, 1.4, 0);
     S.orbit.minDistance = 8;
     S.orbit.maxDistance = 20;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
@@ -111,11 +116,13 @@ SIMS["atta-crater"] = {
       hole.scale.setScalar(Math.max(w, 0.001));
       rim.scale.setScalar(Math.max(w, 0.001));
       hole.visible = rim.visible = w > 0;
-      hud.set(
-        [`Drop: ${cm} cm, ${marble().grams} g marble`]
-          .concat(phase === "landed" ? [`Crater: ${motNum(width())} cm wide`, `Thud: ${thud()}`] : [])
-          .concat(numbers ? [`Energy: ${motNum(joules() * 1000)} thousandths of a joule`] : []),
-      );
+      marbleName.position.set(0.1, big.position.y + big.scale.x + 0.9, 0);
+      craterName.position.set(0, TOP + 0.1, 1.5);
+      craterName.visible = w > 0;
+    };
+    const speak = (text) => {
+      said = text;
+      S.say(numbers ? `${text} Energy: ${motNum(joules() * 1000)} thousandths of a joule.` : text);
     };
     const landed = () => {
       phase = "landed";
@@ -126,20 +133,16 @@ SIMS["atta-crater"] = {
       const more = was && last.j >= was.j,
         times = was ? (more ? last.j / was.j : was.j / last.j) : 1,
         than = !was
-          ? " Now change the height and drop again."
+          ? "Change the height and drop again."
           : times < 1.05
-            ? " This drop had the same energy as the one before (lighter marble, higher drop), and dug the same crater."
-            : ` The ${more ? "new" : "earlier"} drop had ${motNum(times)} times the energy, but its crater is only ${motNum(more ? last.w / was.w : was.w / last.w, 2)} times as wide. Energy also went into the thud, the flying atta and a little warmth.`;
-      S.say(
-        `From ${cm} cm: a crater ${motNum(last.w)} cm wide and a ${thud()} thud.${than} (The marble is drawn big. Crater sizes follow a rule for sand and flour; your tray may differ.)`,
-      );
+            ? "Same energy as the drop before, same crater."
+            : `${motNum(times)}× ${more ? "more" : "less"} energy than before, but a crater only ${motNum(more ? last.w / was.w : was.w / last.w, 2)}× as ${more ? "wide" : "narrow"}. The rest went into the thud, flying atta and warmth.`;
+      speak(`${cm} cm drop: crater ${motNum(last.w)} cm wide, ${thud()} thud. ${than}`);
     };
     const ready = () => {
       phase = "ready";
       t = 0;
-      S.say(
-        `A ${marble().grams} g marble waits ${cm} cm above smooth atta. Lifting the marble higher stores more energy in the marble. Guess the crater, then press Drop.`,
-      );
+      speak(`A ${marble().grams} g marble waits ${cm} cm up, storing energy. Guess the crater, then press Drop.`);
       show();
     };
     const drop = () => {
@@ -160,7 +163,7 @@ SIMS["atta-crater"] = {
     });
     S.toggle("Show the numbers", false, (on) => {
       numbers = on;
-      if (started) show();
+      if (started) speak(said);
     });
     started = true;
     ready();
@@ -179,30 +182,24 @@ SIMS["atta-crater"] = {
 const ENGINE_STROKES = [
   {
     name: "take in",
-    petrol:
-      "Stroke 1, take in: the piston slides down, the inlet valve is open, and air mixed with a mist of petrol is drawn in.",
-    diesel: "Stroke 1, take in: the piston slides down and draws in air alone. A diesel engine has no spark plug.",
+    petrol: "the piston slides down, the inlet valve opens, and air mixed with petrol mist is drawn in.",
+    diesel: "the piston slides down and draws in air alone. A diesel engine has no spark plug.",
   },
   {
     name: "squeeze",
-    petrol:
-      "Stroke 2, squeeze: both valves are shut. The piston slides up and squeezes the mixture. Squeezing a gas heats it.",
-    diesel:
-      "Stroke 2, squeeze: the air is squeezed into about one eighteenth of its space, and gets hotter than 500 °C from the squeezing alone.",
+    petrol: "both valves shut. The piston slides up and squeezes the mixture. Squeezing a gas heats it.",
+    diesel: "the air is squeezed to a eighteenth of its space and gets hotter than 500 °C from squeezing alone.",
   },
   {
     name: "push",
-    petrol:
-      "Stroke 3, push: a spark lights the mixture. The hot gas drives the piston down. Only this stroke gives a push. The spinning wheel carries the piston through the other three.",
+    petrol: "a spark lights the mixture; hot gas drives the piston down. Only this stroke pushes (yellow arrow).",
     diesel:
-      "Stroke 3, push: diesel is sprayed into the hot air and lights at once, with no spark. The hot gas drives the piston down. Only this stroke gives a push.",
+      "diesel sprays into the hot air and lights with no spark; hot gas drives the piston down. Only this stroke pushes (yellow arrow).",
   },
   {
     name: "clear out",
-    petrol:
-      "Stroke 4, clear out: the outlet valve opens and the piston slides up, pushing the burnt gas out. That gas is still hot: heat the engine throws away.",
-    diesel:
-      "Stroke 4, clear out: the outlet valve opens and the piston pushes the burnt gas out. That gas is still hot: heat the engine throws away.",
+    petrol: "the outlet valve opens and the piston pushes the burnt gas out. That gas is still hot: wasted heat.",
+    diesel: "the outlet valve opens and the piston pushes the burnt gas out. That gas is still hot: wasted heat.",
   },
 ];
 SIMS["four-stroke-engine"] = {
@@ -246,15 +243,17 @@ SIMS["four-stroke-engine"] = {
       pin = nrgCyl(T, scene, [0.14, 0.5], steel, [0, 0, 0.1], true),
       rod = motRod(S, 0.1, steel),
       push = simArrow(S, 0xffd23f, 0.09),
-      hud = mechText(S, [0, 0, 0], 0.013, 2, true),
-      plugName = S.label("Spark plug", [0, TDC + 1.75, 0.3], 0.62),
-      inName = S.label("Air + petrol in", [-2.3, TDC + 1.2, 0], 0.62);
+      plugName = S.label("Spark plug", [0, TDC + 2.1, 0.3], 0.85),
+      inName = S.label("Air + petrol in", [-3.4, TDC + 1.2, 0], 0.85),
+      gasName = S.label("Gas (dots)", [-3.4, 3, 0], 0.85),
+      pistonName = S.label("Piston", [3.4, 3, 0], 0.85),
+      rodName = S.label("Rod", [2, 1, 0], 0.85);
     head.add(spark);
-    S.label("Burnt gas out", [2.3, TDC + 1.2, 0], 0.62);
-    S.label("Piston", [-2.2, 2.6, 0], 0.62);
-    S.label("Crank", [-2.2, 0, 0], 0.62);
-    camera.position.set(0.4, 2.6, 10);
-    S.orbit.target.set(0, 2.5, 0);
+    S.label("Valves", [3.4, TDC + 0.3, 0], 0.85);
+    S.label("Burnt gas out", [3.4, TDC + 1.2, 0], 0.85);
+    S.label("Wheel", [-2.7, -1.1, 0], 0.85);
+    camera.position.set(0.4, 1.2, 14);
+    S.orbit.target.set(0, 0.7, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 18;
     const gap = () => (2 * R) / ((diesel ? 18 : 10) - 1); // the space left above the piston at the top: 1/10 or 1/18 of the whole
@@ -310,12 +309,12 @@ SIMS["four-stroke-engine"] = {
       push.set(1.6, top + 0.3, 0.75, 0, stroke === 2 ? -1.6 * (1 - part * 0.7) : 0, 0);
       plugName.userData.set(diesel ? "Diesel sprayer" : "Spark plug");
       inName.userData.set(diesel ? "Air in" : "Air + petrol in");
-      hud.set([
-        `Stroke ${stroke + 1} of 4: ${ENGINE_STROKES[stroke].name}`,
-        `Gas: about ${Math.round(temp / 50) * 50} °C`,
-      ]);
+      gasName.userData.set(diesel ? "Air (dots)" : "Gas (dots)");
+      gasName.position.y = top + 0.35;
+      pistonName.position.y = pinY - 0.4;
+      rodName.position.set(px / 2 + 2, (py + pinY) / 2 - 0.5, 0);
       S.say(
-        `${ENGINE_STROKES[stroke][diesel ? "diesel" : "petrol"]} (Slowed down a lot. Temperatures are rough, and real valves open a little early.)`,
+        `Stroke ${stroke + 1} of 4, ${ENGINE_STROKES[stroke].name}: ${ENGINE_STROKES[stroke][diesel ? "diesel" : "petrol"]} Gas about ${Math.round(temp / 50) * 50} °C (rough).`,
       );
     };
     const slider = S.slider("Turn the crank", [0, 720, 0, 2], "°", (v) => {
@@ -378,10 +377,10 @@ SIMS["ice-stuck-at-zero"] = {
         return m;
       }),
       red = nrgCyl(T, scene, [0.07, 1], new T.MeshBasicMaterial({ color: 0xff3b30 }), [X, 0, 0.55]),
-      reading = S.label("0 °C", [X + 1.25, 4.1, 0.55], 0.8),
-      plot = frcPlot(S, [-0.4, 5, 0], 0.0086, { xmax: 20, ymax: 30, xl: "minutes", yl: "°C in the tumbler" }),
+      reading = S.label("0 °C", [X + 1.4, 4.1, 0.55], 1.1),
+      iceName = S.label("Ice", [X - 2.1, 1.9, 0], 0.85),
+      plot = frcPlot(S, [0.6, 5.7, 0], 0.0086, { xmax: 20, ymax: 30, xl: "minutes", yl: "°C in the tumbler" }),
       flows = [-1, 1].map(() => simArrow(S, 0xff7a2a, 0.09)),
-      hud = mechText(S, [0, 0, 0], 0.012, 3, true),
       warm = new T.Color(0xffa060);
     let min = 6;
     bath.renderOrder = 2;
@@ -399,9 +398,13 @@ SIMS["ice-stuck-at-zero"] = {
       2.6,
       0.55,
     ]); // the thermometer's glass
-    S.label("Warm bath, 30 °C", [X, 0.4, 1.5], 0.7);
-    camera.position.set(-0.4, 3.2, 9.2);
-    S.orbit.target.set(-0.4, 2.6, 0);
+    S.label("Warm bath, 30 °C", [X, -0.5, 1.5], 1);
+    S.label("Tumbler", [X - 2.1, 2.9, 0], 0.85);
+    S.label("Water", [X - 2.1, 1.1, 0], 0.85);
+    S.label("Thermometer", [X - 2.1, 4.1, 0.55], 0.85);
+    S.label("Heat flows in", [1.5, 1.0, 0.9], 1);
+    camera.position.set(0, 2, 13);
+    S.orbit.target.set(0, 1.2, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
@@ -431,17 +434,13 @@ SIMS["ice-stuck-at-zero"] = {
       });
       for (let m = 0; m <= min + 0.001; m += 0.25) pts.push([m, iceAfter(m).temp]);
       plot.draw([{ pts, color: "#ff8a5a" }], [[min, temp, "#fff"]]);
-      hud.set([
-        `Time: ${motNum(min)} min`,
-        left > 0 ? `Ice left: ${Math.round(left * 100)} in 100` : "All melted",
-        `Heat gone in: ${motNum(kj)} kJ`,
-      ]);
+      iceName.visible = left > 0.01;
       S.say(
         min < 0.3
-          ? "Crushed ice at 0 °C stands in a warm bath. Heat flows from the warm water into the ice (orange arrows). Guess what the thermometer will do, then slide the time."
+          ? "Crushed ice at 0 °C in a warm bath. Orange arrows are heat flowing in. Guess what the thermometer will do, then slide the time."
           : left > 0
-            ? "Heat keeps flowing in, yet the thermometer is stuck at 0 °C. All of that heat goes into melting: pulling the ice's particles out of their fixed places. See the flat line."
-            : `The last ice melted at about minute ${Math.round(ICE_MELTED)}. Only now does the heat warm the water, so the line climbs. Less heat flows as the gap to 30 °C closes. (The bath's own cooling is left out.)`,
+            ? `Minute ${motNum(min)}: ${Math.round(left * 100)} in 100 ice left, thermometer stuck at 0 °C. All the heat (${motNum(kj)} kJ so far) melts ice. See the flat line.`
+            : `Minute ${motNum(min)}: the last ice melted at about minute ${Math.round(ICE_MELTED)}. Now heat warms the water, so the line climbs. (Bath cooling left out.)`,
       );
     };
     const slider = S.slider("Time", [0, 20, 6, 0.25], " min", (v) => {
@@ -488,8 +487,7 @@ SIMS["coin-shake"] = {
         scene.add(m);
         return m;
       }),
-      bars = simPicture(S, [1.3, 3.6, -2.3], [512, 300], 0.0112),
-      hud = mechText(S, [0, 0, 0], 0.0125, 4, true);
+      bars = simPicture(S, [0, 2.7, -2.8], [512, 300], 0.0145);
     let n = 10,
       rand = heatRand(5),
       tally = Array(MAX + 1).fill(0),
@@ -509,8 +507,12 @@ SIMS["coin-shake"] = {
       [0.14, 3.9, 2.55, 0],
     ])
       motBox(T, scene, [w, 0.4, d], simMat(T, 0x8a5a2b, 0.8), [x, 0.2, z]);
-    camera.position.set(0, 7.4, 7.6);
-    S.orbit.target.set(0, 1.5, -0.6);
+    S.label("Tray", [-3.7, 0.5, 0.5], 0.9);
+    S.label("Coins", [3.7, 0.8, -0.8], 0.9);
+    S.label("H = heads up", [-2.3, 0.2, 3], 0.9);
+    S.label("T = tails up", [2.3, 0.2, 3], 0.9);
+    camera.position.set(0, 9, 11.4);
+    S.orbit.target.set(0, 0.8, 0.8);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.45;
@@ -536,15 +538,17 @@ SIMS["coin-shake"] = {
       g.font = "600 26px sans-serif";
       g.fillStyle = "#fff";
       g.textAlign = "left";
-      g.fillText("Heads in each shake: how often?", 16, 34);
+      g.fillText("Bars: shakes with this many heads", 16, 34);
       g.textAlign = "center";
       for (let k = 0; k <= n; k++) {
         const h = (tally[k] / top) * 170;
         g.fillStyle = k === n ? "#f2c84b" : "#7fb2ff";
         g.fillRect(36 + k * w + 2, 240 - h, w - 4, h + 2);
         if (k === 0 || k === n || (k === n / 2 && n > 2)) {
-          g.fillStyle = "#fff";
-          g.fillText(k === n ? "all H" : k === 0 ? "0 H" : `${k} H`, 36 + k * w + w / 2, 276);
+          g.fillStyle = k === n ? "#f2c84b" : "#fff";
+          g.textAlign = k === n ? "right" : "center";
+          g.fillText(k === n ? "all heads" : k === 0 ? "0 H" : `${k} H`, k === n ? 500 : 36 + k * w + w / 2, 276);
+          g.textAlign = "center";
         }
       }
       bars.done();
@@ -563,19 +567,14 @@ SIMS["coin-shake"] = {
         c.rotation.y = Math.PI / 2;
         c.rotation.x = from[i][2] + (to[i][2] + 4 * Math.PI - from[i][2]) * s;
       });
-      hud.set(
-        [`Coins: ${n}`, `Shakes: ${shakes}`, `All heads: ${tally[n]} times`].concat(
-          numbers ? [`Ways to land: ${nrgCount(2 ** n)}`] : [],
-        ),
-      );
     };
     const tell = () => {
       const count = heads.filter(Boolean).length,
         half = Math.floor(n / 2);
       S.say(
         shakes === 0
-          ? `${n} coins, all heads up (H). Shake the tray. How often will they all be heads again?`
-          : `This shake: ${count} heads out of ${n}. All heads is 1 way out of ${nrgCount(2 ** n)}${numbers ? `; ${half} heads is ${nrgCount(coinWays(n, half))} ways` : ""}. No rule stops all heads: there are just far more mixed ways than neat ways. Heat spreads for the same reason, with nothing pushing.`,
+          ? `${n} coins, all heads up (H). Shake the tray: how often will they all be heads again?`
+          : `Last shake: ${count} heads of ${n}. All heads came up ${tally[n]} times in ${shakes} (1 way in ${nrgCount(2 ** n)}${numbers ? `; ${half} heads has ${nrgCount(coinWays(n, half))} ways` : ""}). Mixed ways far outnumber neat ones; heat spreads the same way.`,
       );
     };
     const shake = (times) => {
@@ -615,7 +614,7 @@ SIMS["coin-shake"] = {
     ]);
     S.toggle("Show the numbers", false, (on) => {
       numbers = on;
-      if (started) tell(), show();
+      if (started) tell();
     });
     started = true;
     fresh();
@@ -632,9 +631,9 @@ SIMS["coin-shake"] = {
 
 // what can push the blades of a turbine: [button, name on the picture, colour of the push, what to say]
 const GENERATOR_PUSHES = [
-  ["Steam", "Steam", 0xe8eef5, "Heat from coal, gas or the atom boils water, and the steam pushes the blades."],
-  ["Water", "Falling water", 0x4aa8ff, "Water falling from a dam pushes the blades. The Sun lifted that water first."],
-  ["Wind", "Wind", 0x9fe0c0, "Moving air pushes the blades. The Sun set that air moving."],
+  ["Steam", "Steam push", 0xe8eef5, "Steam, boiled by coal, gas or atom heat, pushes the blades."],
+  ["Water", "Water push", 0x4aa8ff, "Water falling from a dam, lifted by the Sun, pushes the blades."],
+  ["Wind", "Wind push", 0x9fe0c0, "Wind, set moving by the Sun, pushes the blades."],
 ];
 SIMS["spin-generator"] = {
   title: "Electricity is made by spinning",
@@ -691,8 +690,7 @@ SIMS["spin-generator"] = {
       dial = new T.Mesh(new T.CircleGeometry(0.62, 32, 0, Math.PI), new T.MeshBasicMaterial({ color: 0xf5f0e0 })),
       needle = new T.Group(),
       flow = simArrow(S, 0xe8eef5, 0.1),
-      flowName = S.label("Steam", [-3.3, Y + 2.35, 0], 0.7),
-      hud = mechText(S, [0, 0, 0], 0.0125, 3, true),
+      flowName = S.label("Steam push", [-3.3, Y + 2.35, 0], 0.85),
       dim = new T.Color(0x55523a),
       lit = new T.Color(0xfff3a0);
     bulb.position.set(3, 2.75, 0);
@@ -702,20 +700,28 @@ SIMS["spin-generator"] = {
     motBox(T, needle, [0.04, 0.55, 0.02], new T.MeshBasicMaterial({ color: 0xd6402b }), [0, 0.275, 0]);
     motBox(T, scene, [0.3, 0.3, 0.3], steel, [3, 2.25, 0]);
     scene.add(bulb, glow, dial, needle);
-    S.label("Magnet: 2 poles", [0.2, Y - 2.35, 0], 0.62);
-    S.label("Coil of wire", [1.5, Y + 2.3, 0], 0.62);
-    S.label("Current meter", [3.1, 0.35, 0], 0.62);
-    camera.position.set(-0.3, 3.4, 10.6);
-    S.orbit.target.set(-0.3, 2.5, 0);
+    S.label("Magnet", [1.5, Y + 0.7, 0], 0.85);
+    S.label("Red N, blue S", [1.4, Y - 0.15, 0], 0.85);
+    S.label("Coil of wire", [1.5, Y + 2.3, 0], 0.85);
+    S.label("Current meter", [3.1, 0.2, 0], 0.85);
+    S.label("Blades", [-3.3, 0.5, 0], 0.85);
+    S.label("Shaft", [-0.5, 1.4, 0], 0.85);
+    S.label("Post", [-5, 1.4, 0.4], 0.85);
+    S.label("Post", [-1.3, 0.4, 0.4], 0.85);
+    S.label("Wire: carrier", [5.2, 1.8, 0], 0.85);
+    S.label("Bulb", [4.2, 3.0, 0], 0.85);
+    camera.position.set(-0.3, 2.4, 13);
+    S.orbit.target.set(-0.3, 1.5, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
     const tell = () => {
       const [, , , how] = GENERATOR_PUSHES[push];
+      const bulb = speed === 0 ? "off" : coils * speed < 2 ? "dim" : coils * speed < 4.5 ? "bright" : "very bright";
       S.say(
         speed === 0
-          ? "The magnet is still. A still magnet pushes no current, however strong the magnet is. Spin it."
-          : `${how} The spinning magnet pushes a current to and fro in the coil (watch the meter). Electricity carries the energy to the bulb: a carrier, not a source. (Drawn simply and slowed: many power stations spin 50 times each second.)`,
+          ? "The magnet is still. A still magnet pushes no current, however strong it is. Spin it."
+          : `${how} The spinning magnet pushes current through the coil to the bulb. ${motNum(speed, 2)} turns/s, ${coils} coils: bulb ${bulb}. (Slowed; real ones spin 50 times a second.)`,
       );
     };
     const draw = () => {
@@ -730,11 +736,6 @@ SIMS["spin-generator"] = {
       flow.g.children.forEach((m) => m.material.color.set(color));
       flow.set(-3.3, Y + 1.9, 0.9, 0, speed ? -0.5 - speed * 0.35 : 0, 0);
       flowName.userData.set(name);
-      hud.set([
-        `Spin: ${motNum(speed, 2)} turns each second`,
-        `Coils: ${coils}`,
-        `Bulb: ${speed === 0 ? "off" : coils * speed < 2 ? "dim" : coils * speed < 4.5 ? "bright" : "very bright"}`,
-      ]);
     };
     S.slider("How fast it spins", [0, 3, 1, 0.25], " turns/s", (v) => {
       speed = v;
@@ -742,7 +743,7 @@ SIMS["spin-generator"] = {
     });
     S.slider("Coils of wire", [1, 3, 2, 1], "", (v) => {
       coils = v;
-      if (started) draw();
+      if (started) tell(), draw();
     });
     S.buttons(GENERATOR_PUSHES.map(([label], i) => [label, () => ((push = i), tell(), draw())]));
     started = true;
@@ -758,7 +759,7 @@ SIMS["energy-sankey"] = {
   run(S) {
     const { T, scene, camera } = S,
       K = 0.04, // drawn units for each joule: the widths of the bands are true to the numbers
-      TOP = 5,
+      TOP = 4.5,
       X = [-6.6, -4.9, -1.2, 0.5, 3.1], // where each band starts; the last is where the light leaves
       share = [35, 82, 35], // what each link passes on, in every 100
       flat = (color) => new T.MeshBasicMaterial({ color }),
@@ -766,22 +767,21 @@ SIMS["energy-sankey"] = {
       heats = [0, 1, 2].map(() => ({
         leg: motBox(T, scene, [1, 1, 0.5], flat(0xe0453a), [0, 0, 0]),
         tip: new T.Mesh(new T.ConeGeometry(1, 0.5, 3), flat(0xe0453a)),
-        name: S.label("", [0, 0, 0], 0.6),
+        name: S.label("", [0, 0, 0], 0.85),
       })),
-      names = ["Coal", "Electricity", "At home", "Light"].map((n) => ({ n, sp: S.label(n, [0, 0, 0.4], 0.6) })),
-      hud = mechText(S, [0, 0, 0], 0.014, 2, true);
+      names = ["Coal", "Electricity", "At home", "Light"].map((n) => ({ n, sp: S.label(n, [0, 0, 0.4], 0.85) }));
     let started = false;
     motBox(T, scene, [30, 16, 0.2], flat(0x1c2536), [0, 3, -0.6]);
     ["Power station", "Power lines", "Bulb"].forEach((n, i) => {
       motBox(T, scene, [0.16, 4.6, 0.7], flat(0x9aa3ad), [X[i + 1], TOP - 2.1, 0]);
-      S.label(n, [X[i + 1] + 0.2, TOP + 0.75 + (i % 2) * 0.55, 0], 0.6);
+      S.label(n, [X[i + 1] + (i === 2 ? 1.0 : 0.2), TOP + 0.6 + (i === 0 ? 0 : 0.9), 0], 0.85);
     });
     for (const h of heats) {
       h.tip.rotation.x = Math.PI;
       scene.add(h.tip);
     }
-    camera.position.set(-1.6, 2.9, 12.4);
-    S.orbit.target.set(-1.6, 2.9, 0);
+    camera.position.set(-1.6, 1.5, 12.6);
+    S.orbit.target.set(-1.6, 1.5, 0);
     S.orbit.minDistance = 8;
     S.orbit.maxDistance = 18;
     const show = () => {
@@ -791,24 +791,27 @@ SIMS["energy-sankey"] = {
         const len = (i < 3 ? X[i + 1] : X[4] + 1.5) - X[i];
         b.scale.set(len, Math.max(j[i] * K, 0.02), 1);
         b.position.set(X[i] + len / 2, TOP - (j[i] * K) / 2, 0);
-        names[i].sp.position.set(X[i] + len / 2, TOP - (j[i] * K) / 2 + (i === 3 ? 0.55 : 0), 0.4);
+        names[i].sp.position.set(
+          i === 3 ? X[4] + 0.9 : X[i] + len / 2,
+          i === 3 ? TOP - 0.5 : i === 2 ? TOP + 0.5 : TOP - (j[i] * K) / 2,
+          0.4,
+        );
         names[i].sp.userData.set(`${names[i].n} ${motNum(j[i], j[i] < 10 ? 1 : 0)} J`);
       });
       heats.forEach((h, i) => {
         const lost = j[i] - j[i + 1],
           w = Math.max(lost * K, 0.02),
           from = TOP - j[i + 1] * K, // the heat peels off the bottom of the band and turns down
-          to = 0.9 - (i % 2) * 0.5;
+          to = 1.3 - (i % 2) * 0.5;
         h.leg.scale.set(w, from - to, 1);
         h.leg.position.set(X[i + 1] + 0.08 + w / 2, (from + to) / 2, 0);
         h.tip.scale.set(Math.max(w * 0.9, 0.12), 1, 0.3);
         h.tip.position.set(X[i + 1] + 0.08 + w / 2, to - 0.25, 0);
-        h.name.position.set(X[i + 1] + 0.08 + Math.max(w / 2, 0.5), to - 0.8, 0.4);
+        h.name.position.set(X[i + 1] + 0.08 + Math.max(w / 2, 0.5) + (i === 2 ? 1.6 : 0), to - 0.8, 0.4);
         h.name.userData.set(`Heat ${motNum(lost, lost < 10 ? 1 : 0)} J`);
       });
-      hud.set([`${share.join("% × ")}%`, `= ${motNum(j[3], 1)}% reaches your eyes`]);
       S.say(
-        `Burn coal holding 100 joules (J). Only ${motNum(j[3], 1)} J come out of the bulb as light; the other ${motNum(100 - j[3], 1)} J became heat on the way (red). The shares multiply, so mending the worst link helps most. (Band widths are true to the numbers.)`,
+        `Coal holds 100 joules (J); only ${motNum(j[3], 1)} J leave the bulb as light, ${motNum(100 - j[3], 1)} J turn to heat (red). ${share.join("% × ")}% = ${motNum(j[3], 1)}%, so mending the worst link helps most. (Bands to scale.)`,
       );
     };
     const sliders = [
@@ -859,9 +862,8 @@ SIMS["sun-box"] = {
       bounced = [-0.9, 0.9].map(() => ray(0xfff3a0, 0.05)),
       leaving = [-0.8, 0, 0.8].map(() => ray(0xff5a3a, 0.08)),
       bars = [0xffd23f, 0xff5a3a].map((c, i) =>
-        motBox(T, scene, [0.5, 1, 0.5], new T.MeshBasicMaterial({ color: c }), [3 + i * 1.3, 0, 0]),
-      ),
-      hud = mechText(S, [0, 0, 0], 0.0125, 3, true);
+        motBox(T, scene, [0.5, 1, 0.5], new T.MeshBasicMaterial({ color: c }), [4.4 + i * 1.2, 0, 0]),
+      );
     let min = 30,
       started = false;
     motRoom(S, 0x3a6ea5, 0x8a7a5a);
@@ -889,16 +891,20 @@ SIMS["sun-box"] = {
       ),
       flap = motBox(T, scene, [3.2, 2.3, 0.06], simMat(T, 0xe6ebf0, 0.15), [0, 2.63, -1.5]),
       names = {
-        lid: S.label("Clear lid", [-2.6, 1.6, 1.3], 0.6),
-        flap: S.label("Foil flap", [-1.2, 4.1, -1.5], 0.6),
-      };
+        lid: S.label("Clear lid", [-2.6, 1.7, 1.3], 0.85),
+        flap: S.label("Foil flap", [-1.6, 4.1, -1.5], 0.85),
+        lining: S.label("Black inside", [2.9, 0.4, 1.3], 0.85),
+        bounced: S.label("Bounced light", [3.2, 2.9, 0.2], 0.85),
+      },
+      barNames = [S.label("Heat in", [0, 0, 0.6], 0.85), S.label("Heat out", [0, 0, 0.6], 0.85)];
     flap.material.metalness = 0.8;
     flap.rotation.x = -0.17; // leaning back a little, so the light it catches goes down into the box
-    S.label("Sunlight", [2.3, 4.9, 1.6], 0.6);
-    S.label("Heat in", [2.7, -0.35, 0.6], 0.5);
-    S.label("Heat out", [4.5, -0.35, 0.6], 0.5);
-    camera.position.set(2.4, 4.6, 9.6);
-    S.orbit.target.set(0.9, 1.9, 0);
+    S.label("Sunlight", [2.3, 4.9, 1.6], 0.85);
+    S.label("Pot of dal", [0, 0.7, 1.5], 0.85);
+    S.label("Cardboard box", [-3.2, 0.4, 1.3], 0.85);
+    S.label("Heat leaving", [-2.9, 2.7, -0.5], 0.85);
+    camera.position.set(2.4, 3.2, 11.5);
+    S.orbit.target.set(0.9, 1.0, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.5;
@@ -917,22 +923,20 @@ SIMS["sun-box"] = {
       bars.forEach((b, i) => {
         b.scale.y = Math.max((i ? heatOut : heatIn) * 0.035, 0.02);
         b.position.y = b.scale.y / 2;
+        barNames[i].position.set(b.position.x, b.scale.y + 0.6 + i * 0.9, 0.6);
       });
-      hud.set([
-        `In the Sun: ${Math.round(min)} min`,
-        `Inside: ${Math.round(temp)} °C`,
-        `Air outside: ${SUNBOX_AIR} °C`,
-      ]);
+      names.lining.userData.set(parts.black ? "Black inside" : "Plain inside");
+      names.bounced.visible = !parts.black;
       const missing = !parts.lid
-          ? "With no lid, moving air carries the warm air away, so heat leaves fast."
+          ? "No lid: moving air carries heat away fast."
           : !parts.black
-            ? "With no black inside, most of the light bounces out again (pale arrows)."
+            ? "No black inside: most light bounces out (pale arrows)."
             : !parts.flap
-              ? "With no foil flap, less sunlight comes in."
-              : "The flap gathers light, the black absorbs it, the lid keeps warm air in.",
+              ? "No foil flap: less sunlight comes in."
+              : "Flap gathers light, black absorbs it, lid keeps heat in.",
         settled = heatOut > heatIn * 0.97;
       S.say(
-        `${missing} ${settled ? `Heat now leaves as fast as it comes in (the two bars), so the box stays at ${Math.round(temp)} °C` : `Heat is coming in faster than it leaves (the two bars), so the box is still warming`}${temp >= 90 ? ": hot enough to cook dal slowly." : "."} (A simple model: real boxes and days differ.)`,
+        `${Math.round(min)} min: inside ${Math.round(temp)} °C, outside ${SUNBOX_AIR} °C. ${missing} ${settled ? "Heat out equals heat in (the bars), so it stays put" : "Heat in beats heat out (the bars), so it is still warming"}${temp >= 90 ? ": hot enough for dal." : "."} (Simple model.)`,
       );
     };
     S.slider("Minutes in the Sun", [0, 180, 30, 5], " min", (v) => {
@@ -968,7 +972,11 @@ SIMS["ramp-work"] = {
       useful = motBox(T, scene, [1, 1, 0.05], new T.MeshBasicMaterial({ color: 0xffd23f }), [0, 0, -5.4]),
       wasted = motBox(T, scene, [1, 1, 0.05], new T.MeshBasicMaterial({ color: 0xe0453a }), [0, 0, -5.4]),
       workName = S.label("", [0, 0, -5.3], 1),
-      hud = mechText(S, [0, 0, 0], 0.014, 4, true);
+      areaName = S.label("Area = work", [0, 0, -5.3], 1),
+      crateName = S.label("Crate, 50 kg", [0, 0, 0.5], 0.85),
+      plankName = S.label("Plank", [0, 0, 1], 0.85),
+      pushName = S.label("Your push", [0, 0, 1], 0.85),
+      heatName = S.label("Friction heat", [0, 0, -5.3], 0.85);
     let len = 4,
       rough = false,
       go = 0.5,
@@ -976,10 +984,10 @@ SIMS["ramp-work"] = {
     motRoom(S, 0x24385e, 0x6b6a5a);
     motBox(T, scene, [3, K, 2], simMat(T, 0x3f6fa8, 0.8), [1.5, K / 2, 0]); // the back of the lorry, 1 m high
     for (const x of [0.7, 2.3]) nrgCyl(T, scene, [0.45, 2.2], simMat(T, 0x1d1d1d, 0.8), [x, 0.45, 0], true);
-    S.label("1 m high", [1.6, K + 0.45, 1], 0.6);
-    S.label("Push × distance", [-2.6, 6.8, -5.3], 1);
-    camera.position.set(-2.6, 3.4, 12.6);
-    S.orbit.target.set(-2.6, 2.9, 0);
+    S.label("Lorry, 1 m high", [2.2, 0.8, 1.2], 0.85);
+    S.label("Wheel", [1.5, 0.0, 1.3], 0.85);
+    camera.position.set(-2.6, 2.0, 14.4);
+    S.orbit.target.set(-2.6, 1.3, 0);
     S.orbit.minDistance = 8;
     S.orbit.maxDistance = 20;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
@@ -996,9 +1004,9 @@ SIMS["ramp-work"] = {
         cx = -len * K * cos + at * cos,
         cy = at * sin,
         // the picture on the wall: as wide as the distance, as tall as the push, so its area is the work
-        w = len * 1.3,
-        h = (WEIGHT * sin) / 100,
-        extra = rub / 100;
+        w = len,
+        h = (WEIGHT * sin) / 130,
+        extra = rub / 130;
       plank.scale.x = len * K;
       plank.rotation.z = tilt;
       plank.position.set((-len * K * cos) / 2, K / 2 - 0.06 * cos, 0);
@@ -1013,21 +1021,26 @@ SIMS["ramp-work"] = {
         0,
       );
       useful.scale.set(w, h, 1);
-      useful.position.set(-8 + w / 2, 3.4 + h / 2, -5.4);
+      useful.position.set(-8 + w / 2, 2.6 + h / 2, -5.4);
       wasted.visible = rough;
       wasted.scale.set(w, Math.max(extra, 0.01), 1);
-      wasted.position.set(-8 + w / 2, 3.4 + h + extra / 2, -5.4);
-      workName.position.set(-8 + w / 2, 2.9, -5.3);
-      workName.userData.set(`${motNum(len)} m × ${Math.round(push)} N`);
-      hud.set(
-        [`Push: ${Math.round(push)} N`, `Distance: ${motNum(len)} m`, `Work: ${Math.round(push * len)} J`].concat(
-          rough ? [`of it, heat: ${Math.round(rub * len)} J`] : [],
-        ),
+      wasted.position.set(-8 + w / 2, 2.6 + h + extra / 2, -5.4);
+      workName.position.set(-8 + w / 2, 2.1, -5.3);
+      areaName.position.set(-8 + w / 2, 3.1 + h + extra, -5.3);
+      heatName.position.set(-8 + w + 1.6, 2.6 + h + extra / 2, -5.3);
+      heatName.visible = rough;
+      crateName.position.set(crate.position.x, crate.position.y + 1, 0.5);
+      plankName.position.set(plank.position.x - 0.5, plank.position.y + 0.9, 1);
+      pushName.position.set(
+        crate.position.x - (1.2 + push / 200) * cos,
+        crate.position.y - (1.2 + push / 200) * sin - 0.6,
+        1,
       );
+      workName.userData.set(`${motNum(len)} m × ${Math.round(push)} N`);
       S.say(
         len === 1
-          ? `Straight up: a push of ${Math.round(push)} newtons (N) for 1 m. That is 500 joules (J) of work to lift the 50 kg crate. Now make the plank longer.`
-          : `A ${motNum(len)} m plank needs a push of only ${Math.round(push)} N, but for ${motNum(len)} m. The yellow box on the wall changes shape, yet its area stays 500 J: a ramp trades push for distance and never saves work.${rough ? ` Rubbing adds ${Math.round(rub * len)} J more (red), which ends as heat.` : " (No friction here: switch it on to see.)"}`,
+          ? "Straight up: a push of 500 newtons (N) for 1 m is 500 joules (J) of work to lift the 50 kg crate. Now make the plank longer."
+          : `${motNum(len)} m plank: push ${Math.round(push)} N for ${motNum(len)} m = ${Math.round(push * len)} J. The yellow box changes shape; its area stays 500 J. A ramp never saves work.${rough ? ` Rubbing adds ${Math.round(rub * len)} J (red) as heat.` : ""}`,
       );
     };
     S.slider("Length of the plank", [1, 5, 4, 0.5], " m", (v) => {
@@ -1063,9 +1076,9 @@ SIMS["tug-of-war"] = {
       ],
       rope = motRod(S, 0.035, simMat(T, 0xe8d9a8, 0.8)),
       towel = motBox(T, scene, [1.1, 0.05, 1], simMat(T, 0xf2f2f2, 1), [0, 0.025, 0]),
-      towelName = S.label("Towel", [0, 0, 0], 0.55),
-      meter = S.label("", [0, 1.5, 0], 0.62),
-      hud = mechText(S, [0, 0, 0], 0.011, 3, true);
+      towelName = S.label("Towel", [0, 0, 0], 0.75),
+      meter = S.label("", [0, 1.7, 0], 0.75),
+      pullerNames = ["Left puller", "Right puller"].map((n, i) => S.label(n, [0, 3.2 + i * 0.7, 0], 0.75));
     let pull = 100,
       onTowel = 0, // which puller sits on the towel: 0 left, 1 right, -1 nobody
       over = null,
@@ -1078,10 +1091,11 @@ SIMS["tug-of-war"] = {
       p.ropeArrow = simArrow(S, 0xffd23f, 0.07);
       p.groundArrow = simArrow(S, 0x4fd27a, 0.07);
     }
-    S.label("Rope pulls", [-START, 2.95, 0], 0.55);
-    S.label("Ground pushes", [-START, -0.4, 0.9], 0.55);
-    camera.position.set(0, 2.2, 8.6);
-    S.orbit.target.set(0, 1.1, 0);
+    S.label("Yellow = pull", [-1.5, -0.6, 0.9], 0.75);
+    S.label("Green = push", [1.5, -0.6, 0.9], 0.75);
+    S.label("Middle line", [0, 0.6, 0], 0.75);
+    camera.position.set(0, 1.0, 10.4);
+    S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 14;
     S.orbit.maxPolarAngle = Math.PI * 0.52;
@@ -1092,10 +1106,10 @@ SIMS["tug-of-war"] = {
         p = slid[0];
       S.say(
         pull === 0
-          ? "Nobody is pulling yet. Slide the pull up, and watch the yellow and green arrows on each puller."
+          ? "Nobody is pulling yet. Slide the pull up and watch the yellow and green arrows on each puller."
           : !p
-            ? `The rope pulls each puller with ${pull} newtons (N), towards the middle. The ground pushes each one back with ${pull} N, through the feet. Balanced: nobody moves. Pull harder, or move the towel.`
-            : `The rope still pulls both pullers equally, with ${pull} N. But the ground can push ${slid.length > 1 ? "them" : p.name} back with only ${Math.round(p.push)} N, so ${slid.length > 1 ? "both slide" : `${p.name} slides`}${over ? " to the line" : ""}. The winner is the one the ground pushes harder. (Rough numbers for grip.)`,
+            ? `The rope pulls each puller with ${pull} newtons (N); the ground pushes each one back with ${pull} N. Balanced: nobody moves. Pull harder, or try the towel.`
+            : `The rope pulls both with ${pull} N, but the ground pushes back only ${pullers.map((q) => `${q.name} ${Math.round(q.push)} N`).join(", ")}, so ${slid.length > 1 ? "both slide" : `${p.name} slides`}${over ? " to the line" : ""}. The one the ground pushes harder wins. (Rough numbers.)`,
       );
     };
     const fresh = () => {
@@ -1139,14 +1153,11 @@ SIMS["tug-of-war"] = {
           towel.position.x = x;
           towelName.position.set(x + p.side * 0.9, 0.3, 1);
         }
+        pullerNames[i].position.x = x;
       });
       towel.visible = towelName.visible = onTowel >= 0;
       rope.set(pullers[0].hand, 1.05, pullers[1].hand, 1.05);
       meter.userData.set(`Rope: ${pull} N each way`);
-      hud.set([
-        `Rope pulls each: ${pull} N`,
-        ...pullers.map((p) => `Ground on ${p.name}: ${Math.round(p.push)} N${p.sliding ? " (slipping)" : ""}`),
-      ]);
     };
     S.slider("Pull on the rope", [0, 300, 100, 10], " N", (v) => {
       pull = v;
@@ -1192,7 +1203,9 @@ SIMS["bend-wall"] = {
       ),
       trail = motTrail(S, 0xffffff),
       push = simArrow(S, 0xff5a3a, 0.07),
-      pushName = S.label("Wall pushes in", [0, 0.9, 0], 0.6);
+      pushName = S.label("Wall pushes in", [0, 0.9, 0], 1),
+      marbleName = S.label("Marble", [0, 0.4, 0], 1),
+      wallName = S.label("Curved wall", [0, 0.4, 0], 1);
     let end = 180,
       speed = 2.5,
       s = 0, // how far the marble has rolled
@@ -1201,9 +1214,11 @@ SIMS["bend-wall"] = {
       started = false;
     motRoom(S, 0x22335a, 0x3f6b52);
     scene.add(marble);
-    S.label("Start", [R, 0.5, LANE + 0.5], 0.55);
-    camera.position.set(-0.4, 8.4, 4.6);
-    S.orbit.target.set(-0.4, 0, -0.6);
+    S.label("Start", [R, 0.5, LANE + 0.5], 1);
+    S.label("Path (white)", [R - 3.3, 0.1, 1.5], 1);
+    S.label("Floor", [-5, 0, 3], 1);
+    camera.position.set(-0.4, 13.3, 9.7);
+    S.orbit.target.set(-0.4, 0, 1.5);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.42;
@@ -1223,10 +1238,10 @@ SIMS["bend-wall"] = {
       phase = part;
       S.say(
         part === "lane"
-          ? "The marble rolls straight towards the curved wall. Guess: where will it go when the wall ends?"
+          ? "The marble rolls straight at the curved wall. Guess: where will it go when the wall ends?"
           : part === "wall"
-            ? "The wall pushes the marble sideways, towards the middle, at every moment (red arrow). That push bends the path. A faster marble needs a bigger push."
-            : "The wall has ended, so nothing pushes sideways now. The marble goes straight on, the way it was heading at that moment. Nothing throws it outwards. (Friction is left out, so the speed stays the same.)",
+            ? "The wall pushes the marble sideways, towards the middle, all the time (red arrow). That bends the path. A faster marble needs a bigger push."
+            : "The wall has ended: nothing pushes sideways, so the marble goes straight on. Nothing throws it outwards. (No friction here.)",
       );
     };
     const fresh = () => {
@@ -1252,6 +1267,9 @@ SIMS["bend-wall"] = {
       push.set(x, 0.5, z, (-x / R) * len, 0, (-z / R) * len);
       pushName.visible = part === "wall";
       pushName.position.set(x * 0.45, 0.95, z * 0.45);
+      marbleName.position.set(x, 0.4, z + 0.9);
+      const mid = (Math.min(end, 180) * Math.PI) / 360;
+      wallName.position.set((R + 1.5) * Math.cos(mid), 0.4, -(R + 1.5) * Math.sin(mid));
       tell(part);
     };
     S.slider("How far round the wall goes", [60, 300, 180, 6], "°", (v) => {
@@ -1279,7 +1297,7 @@ SIMS["two-ropes"] = {
     const { T, scene, camera } = S,
       A = 50, // the blue rope's pull, in newtons
       GRIP = 60, // the most the floor's friction can hold the box with; a little less once it slides
-      N = 0.03, // drawn units for each newton
+      N = 0.04, // drawn units for each newton
       rig = new T.Group(),
       box = motBox(T, rig, [1, 0.8, 1], simMat(T, 0xb98a55, 0.8), [0, 0.4, 0]),
       kids = [0x2f7fbf, 0xf08a24].map((c) => {
@@ -1290,9 +1308,13 @@ SIMS["two-ropes"] = {
       ropes = kids.map(() => motBox(T, rig, [1, 0.05, 0.05], simMat(T, 0xe8d9a8, 0.8), [0, 0.6, 0])),
       arrows = [0x4aa8ff, 0xf08a24, 0xffffff, 0xff5a3a].map((c, i) => simArrow(S, c, i === 2 ? 0.1 : 0.07)),
       ghost = simArrow(S, 0xf7c48f, 0.04),
-      sumName = S.label("Together", [0, 0, 0], 0.6),
-      gripName = S.label("Friction", [0, 0, 0], 0.55),
-      hud = mechText(S, [0, 0, 0], 0.0125, 3, true);
+      sumName = S.label("Together", [0, 0, 0], 0.8),
+      gripName = S.label("Friction", [0, 0, 0], 0.8),
+      blueName = S.label("Blue rope pull", [0, 0, 0], 0.8),
+      orangeName = S.label("Orange rope pull", [0, 0, 0], 0.8),
+      copyName = S.label("Orange copy", [0, 0, 0], 0.8),
+      kidNames = ["Blue child", "Orange child"].map((n) => S.label(n, [0, 0, 0], 0.8)),
+      boxName = S.label("Box", [0, 0.5, 0], 0.8);
     let angle = 60,
       b = 50,
       moved = 0,
@@ -1302,8 +1324,8 @@ SIMS["two-ropes"] = {
     motRoom(S, 0x22335a, 0x7a6a55);
     scene.add(rig);
     box.castShadow = false;
-    camera.position.set(1, 7.6, 7.4);
-    S.orbit.target.set(1, 0.6, 0);
+    camera.position.set(1, 12, 12);
+    S.orbit.target.set(1, 0.4, 3);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.45;
@@ -1324,10 +1346,10 @@ SIMS["two-ropes"] = {
             : "not enough to beat friction, so the box stays";
       S.say(
         angle === 0
-          ? `Both ropes pull the same way, so the pulls add fully: ${A} + ${b} = ${Math.round(size)} newtons (N). That is ${goes}.`
+          ? `Both ropes pull the same way, so the pulls add: ${A} + ${b} = ${Math.round(size)} newtons (N). That is ${goes}. Friction holds up to ${GRIP} N.`
           : angle === 180
-            ? `The ropes pull opposite ways, so the pulls take away: ${Math.round(size)} N is left${size < 1 ? ", though each child still pulls hard" : ""}. That is ${goes}.`
-            : `At ${angle}° apart, pulls of ${A} N and ${b} N make ${Math.round(size)} N together, not ${A + b}. The white arrow is their sum: nobody pulls that way. It is ${goes}. (Arrows are a model of the pulls.)`,
+            ? `The ropes pull opposite ways, so the pulls take away: ${Math.round(size)} N is left. That is ${goes}. Friction holds up to ${GRIP} N.`
+            : `At ${angle}° apart, ${A} N and ${b} N make ${Math.round(size)} N together, not ${A + b}. Nobody pulls the white arrow's way. That is ${goes}. Friction holds up to ${GRIP} N.`,
       );
     };
     const fresh = () => {
@@ -1364,10 +1386,22 @@ SIMS["two-ropes"] = {
       arrows[3].set(ox - dir[0] * 0.55, 0.12, oz - dir[1] * 0.55, -dir[0] * held * N, 0, -dir[1] * held * N);
       ghost.set(ox + pa[0] * N, 1.3, oz + pa[1] * N, pb[0] * N, 0, pb[1] * N);
       sumName.visible = size > 4;
-      sumName.position.set(ox + sum[0] * N + 0.5, 1.9, oz + sum[1] * N);
+      sumName.position.set(ox + sum[0] * N + 0.9, 1.2, oz + sum[1] * N);
+      const side = (v, sign) => {
+        const len = Math.hypot(v[0], v[1]) || 1;
+        return [(-sign * v[1]) / len, (sign * v[0]) / len];
+      };
+      blueName.position.set(ox + pa[0] * N + side(pa, 1)[0] * 1.4, 1.2, oz + pa[1] * N + side(pa, 1)[1] * 0.8);
+      orangeName.position.set(ox + pb[0] * N + side(pb, -1)[0] * 1.4, 1.2, oz + pb[1] * N + side(pb, -1)[1] * 0.8);
+      copyName.position.set(ox + (pa[0] + pb[0] * 0.5) * N, 1.2, oz + (pa[1] + pb[1] * 0.5) * N);
+      copyName.visible = angle > 0 && angle < 180 && b > 5;
+      kidNames.forEach((n, i) => {
+        const side = i ? -1 : 1;
+        n.position.set(4.6 * Math.cos(h) + 1.6, 0.3, side * 3.6 * Math.sin(h) + side * 0.5);
+      });
+      boxName.position.set(ox + 1.3, 0.2, oz + 0.4);
       gripName.visible = held > 4;
       gripName.position.set(ox - dir[0] * (0.9 + held * N), 0.5, oz - dir[1] * (0.9 + held * N) + 0.5);
-      hud.set([`Blue ${A} N, orange ${b} N`, `Together: ${Math.round(size)} N`, `Friction holds up to ${GRIP} N`]);
     };
     S.slider("Angle between the ropes", [0, 180, 60, 5], "°", (val) => {
       angle = val;
@@ -1423,8 +1457,10 @@ SIMS["kick-lab"] = {
         pole: motBox(T, scene, [0.05, 1, 0.05], new T.MeshBasicMaterial({ color: 0xffd23f }), [0, -9, -0.6]),
         name: mechText(S, [0, -9, -0.6], 0.0115, 1),
       })),
-      hud = mechText(S, [0, 0, 0], 0.014, 3, true),
-      kicker = mo2Person(T, 0x2fa36b);
+      kicker = mo2Person(T, 0x2fa36b),
+      ballName = S.label("Ball", [0, 0, 0], 0.9),
+      pathName = S.label("Ball's path", [0, 0, 0], 0.9),
+      flagName = S.label("Landing flag", [0, -9, 0], 0.9);
     let deg = 45,
       speed = 18,
       air = false,
@@ -1439,10 +1475,13 @@ SIMS["kick-lab"] = {
     scene.add(ball, kicker.g);
     for (let m = 10; m <= 40; m += 10) {
       motBox(T, scene, [0.05, 0.02, 2.4], new T.MeshBasicMaterial({ color: 0xffffff }), [X0 + m * M, 0.01, 0]);
-      S.label(`${m} m`, [X0 + m * M, -0.4, 1.3], 0.6);
+      S.label(`${m} m`, [X0 + m * M, -0.4, 1.3], 0.9);
     }
-    camera.position.set(0, 3.2, 15.4);
-    S.orbit.target.set(0, 2.9, 0);
+    S.label("Kicker", [X0 - 0.45, 1.9, 0], 0.9);
+    S.label("Kick direction", [X0 + 2.4, 1.3, 0.4], 0.9);
+    S.label("Grass", [X0 + 0.4, -0.4, 1.3], 0.9);
+    camera.position.set(-0.2, 1.6, 14);
+    S.orbit.target.set(-0.2, 1.4, 0);
     S.orbit.minDistance = 9;
     S.orbit.maxDistance = 22;
     S.orbit.maxPolarAngle = Math.PI * 0.52;
@@ -1460,10 +1499,11 @@ SIMS["kick-lab"] = {
       o.pole.position.set(x, tall / 2, -0.6);
       o.name.sp.position.set(x, tall + 0.25, -0.6);
       o.name.set([`${deg}°: ${motNum(last()[0])} m`]);
+      flagName.position.set(x, tall + 1, -0.6);
       S.say(
         air
-          ? `With air, a kick at ${deg}° lands ${motNum(last()[0])} m away: shorter than with no air. Hunt for the best angle now: it is a little below 45°. (A football drawn big; spin and the kicker's body are left out.)`
-          : `With no air, a kick at ${deg}° lands ${motNum(last()[0])} m away. Try 30° and 60°: they land on the same spot, and 45° goes furthest. Then add the air. (A football drawn big; the sums leave out the kicker's body.)`,
+          ? `With air, ${deg}°: lands ${motNum(last()[0])} m away, highest ${motNum(high())} m. Shorter than with no air. The best angle is a little below 45°. (Ball drawn big.)`
+          : `No air, ${deg}°: lands ${motNum(last()[0])} m away, highest ${motNum(high())} m. Try 30° and 60°: same spot; 45° goes furthest. Then add air. (Ball drawn big.)`,
       );
     };
     const kick = () => {
@@ -1471,7 +1511,9 @@ SIMS["kick-lab"] = {
       now.clear();
       t = 0;
       flying = true;
-      S.say(`A kick at ${deg}°, ${air ? "through the air" : "with no air at all"}. Guess where the ball will land.`);
+      S.say(
+        `Kick at ${deg}°, ${speed} m each second, ${air ? "through the air" : "with no air at all"}. Guess where the ball will land.`,
+      );
       if (S.calm) landed();
     };
     const step = (dt) => {
@@ -1485,11 +1527,10 @@ SIMS["kick-lab"] = {
       ball.position.set(X0 + path[i][0] * M, path[i][1] * M + 0.2, 0);
       if (flying) now.add(ball.position.x, ball.position.y, 0);
       aim.set(X0, 0.2, 0.4, Math.cos(a) * (0.5 + speed * 0.07), Math.sin(a) * (0.5 + speed * 0.07), 0);
-      hud.set([
-        `Kick: ${deg}°, ${speed} m each second`,
-        flying ? "In the air…" : `Landed: ${motNum(last()[0])} m away`,
-        `Highest: ${motNum(high())} m`,
-      ]);
+      ballName.position.set(ball.position.x, ball.position.y + 0.8, 0);
+      const mid = path[Math.floor(path.length / 2)];
+      pathName.position.set(X0 + mid[0] * M, Math.max(0.9, mid[1] * M - 0.9), 0);
+      flagName.visible = kicks > 0;
     };
     const set = (fn) => (v) => {
       fn(v);
@@ -1537,18 +1578,19 @@ SIMS["late-news"] = {
           ball = new T.Mesh(new T.SphereGeometry(0.2, 20, 14), new T.MeshBasicMaterial({ color: 0x4aa8ff }));
         ball.position.set(x, 2, 0);
         scene.add(ball);
-        return { x, arrow: simArrow(S, 0xff8a5a, 0.06), note: mechText(S, [x, 3.55, 0], 0.011, 1) };
+        return { x, arrow: simArrow(S, 0xff8a5a, 0.06), note: mechText(S, [x, 3.55, 0], 0.0125, 1) };
       }),
-      hud = mechText(S, [0, 0, 0], 0.0125, 2, true);
+      rippleName = S.label("News ripple", [0, 0, 0], 0.9);
     let speed = 2.5,
       at = 0, // which of the two spots the charge is on now
       since = 99; // seconds since the charge was last moved
     motBox(T, scene, [30, 16, 0.2], new T.MeshBasicMaterial({ color: 0x141c30 }), [0, 2, -0.6]);
     scene.add(charge, ripple);
-    S.label("Charge", [X, 4.1, 0], 0.62);
-    S.label("Watchers", [X + 6.5, 0.35, 0], 0.62);
-    camera.position.set(-0.4, 2, 12.6);
-    S.orbit.target.set(-0.4, 2, 0);
+    S.label("Yellow charge", [X, 4.5, 0], 0.9);
+    S.label("Blue watchers", [X + 6.5, 0.4, 0], 0.9);
+    S.label("Orange = pull", [X + 6.5, 1.2, 0], 0.9);
+    camera.position.set(-0.4, 1.3, 13);
+    S.orbit.target.set(-0.4, 1.3, 0);
     S.orbit.minDistance = 8;
     S.orbit.maxDistance = 18;
     const move = () => {
@@ -1572,13 +1614,16 @@ SIMS["late-news"] = {
         w.note.set([since > 90 ? "" : knows ? `after ${motNum(far / speed)} s` : "old news"].filter(Boolean));
         told += knows ? 1 : 0;
       }
-      hud.set([`News travels ${motNum(speed)} steps a second`, `${told} of 4 watchers know`]);
+      const rx = X + reach * 0.87,
+        ry = y + reach * 0.5;
+      rippleName.visible = ripple.visible && reach > 0.8 && rx < 4.5 && ry < 6;
+      rippleName.position.set(rx, ry, 0);
       S.say(
         since > 90
           ? "Each blue watcher feels the pull of the yellow charge (orange arrows). Move the charge and watch when each arrow turns."
           : told < 4
-            ? "The charge has moved, but the far watchers' arrows still point to where it was. The news of the change spreads out as a ripple, and reaches near watchers first."
-            : "Now every watcher's arrow points to the new place. A change in a field takes time to arrive. (Slowed enormously: real news travels at the speed of light, 3 lakh km each second. From the Sun it takes 8 minutes 20 seconds. Arrows show direction only.)",
+            ? `${told} of 4 watchers know. The far arrows still point to where the charge was: the news spreads as a ripple, near watchers first.`
+            : "Now every arrow points to the new place: a change in a field takes time to arrive. (Slowed hugely: real news travels 3 lakh km a second; from the Sun, 8 min 20 s.)",
       );
     };
     S.slider("Speed of the news", [1, 5, 2.5, 0.5], "", (v) => (speed = v));
