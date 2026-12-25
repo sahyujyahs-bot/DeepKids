@@ -819,6 +819,7 @@ function chapterPage() {
   let h = `<section class="chero ${subjClass(u.subj)}"><span class="eyebrow">${u.board === "gen" ? "DeepKids track · Level " + u.level : esc(u.book)}</span><h1>${esc(u.title)}</h1><span class="sticker ${cs} self-start">${STATUS[cs]}${cs === "learning" && done(u.k) ? ` · Part ${done(u.k)} of ${sessionsFor(u)}` : ""}</span><p>${c?.p ? `${c.p.days.length} parts · about ${c.p.day_mins} minutes each` : `${fmtHours(hoursFor(u))} hours in all · ${sessionsFor(u)} lesson days at ${fmtHours(hpdOf(u.subj))} h a day`}</p>${sblob(u.subj, "happy", "mascot sway")}</section>
    ${u.board === "gen" && !u.gen.reviewed ? `<p class="note">Written by Claude when a parent searched for it. Not yet reviewed by DeepKids.</p>` : ""}
    ${chapterPlanRow(u)}
+   ${u.board === "mine" ? `<button class="btn big self-start" data-act="mbteach" data-k="${u.k}">Teach me with IAm</button>` : ""}
    
    ${
      Object.keys(tabs).length > 1
@@ -832,6 +833,7 @@ function chapterPage() {
    }`;
   if (t === "overview") {
     if (c?.p) h += packOverview(u);
+    if (u.board === "mine") h += mbLessonNotes(u);
     {
       const sh = shelfFor(u);
       if (sh.length)
@@ -1016,6 +1018,7 @@ function chapterView() {
   const u = unitBy(ui.sheet.k);
   if (u?.live) return liveView(u.live);
   if (boardPath(u)) return pathHome(u);
+  if (u?.board === "mine") return chapterPage() + mbLessonUnits(u);
   const U = u?.c?.units || [],
     M = u?.c?.more || [],
     V = u?.c?.vids || [],

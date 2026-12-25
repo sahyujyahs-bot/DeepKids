@@ -814,7 +814,8 @@ function tutVoiceTap(b) {
   b.previousElementSibling.previousElementSibling.textContent = tutVoiceSay();
 }
 // the button on a unit's page
-function fxTutor(u) {
+// `cards` is given when IAm teaches something that is not a unit (a lesson made from the family's notes)
+function fxTutor(u, cards) {
   if (!fxTutorOn()) {
     toast("IAm's lessons use AI Tutor credits. Top them up here.", 5000);
     fxClose();
@@ -823,8 +824,8 @@ function fxTutor(u) {
   const M = tutSt().units[u.id],
     d = tutDialog();
   FXU = u;
-  FXALL = FXALL?.sections && FXU === u ? FXALL : fxCards(u);
-  TUT = { u, flow: tutFlow(u), chat: [], txt: {} };
+  FXALL = cards || (FXALL?.sections && FXU === u ? FXALL : fxCards(u));
+  TUT = { u, flow: cards ? { main: cards.sections, opt: [] } : tutFlow(u), chat: [], txt: {} };
   d.querySelector(".fxmsgs").innerHTML =
     `<div class="fxm ai tutok"><b>${M?.ts ? "Welcome back!" : "IAm will teach this unit by talking with your child."}</b>
     <br>A reply takes a credit or so; the count at the top shows what is left. What your child says and types is sent to Claude, an AI model made by Anthropic, through DeepKids, and is saved so you can read it. IAm speaks aloud in a voice made by Google: the words he says, including your child's first name when he greets them, are sent to Google to be spoken. If you use the microphone, your phone's browser turns the voice into words (Chrome sends the sound to Google to do this). We don't tell Claude your child's name: it is filled in on your phone. Nothing is kept by Claude for training.

@@ -38,6 +38,9 @@ const PNG = Buffer.from(
       summary: "How seeds grow into plants.",
       goals: ["By the end your child can say what a seed needs to grow."],
       words: [["seed", "the part of a plant that grows into a new plant"]],
+      kept: ["A seed holds a baby plant.", "Water wakes it."],
+      fixed: [{ said: "Seeds need no water", right: "Seeds need water to wake", why: "Water starts growth." }],
+      added: ["Warmth helps too."],
       voices: [
         {
           who: "Village farmers",
@@ -234,6 +237,37 @@ const PNG = Buffer.from(
         () => sheet.open && document.getElementById("sheetBody").innerText.slice(0, 120).replace(/\s+/g, " "),
       )),
   );
+  out.push(
+    "lesson page: " +
+      JSON.stringify(
+        await p.evaluate(() => {
+          const x = document.getElementById("main").innerText;
+          return [
+            x.includes("Everything from your notes"),
+            x.includes("Corrected"),
+            x.includes("Added by DeepKids"),
+            !!document.querySelector('[data-act="mbteach"]'),
+          ];
+        }),
+      ),
+  );
+  out.push(
+    "IAm teaches the lesson: " +
+      JSON.stringify(
+        await p.evaluate(() => {
+          S.aiPlan = "on";
+          document.querySelector('[data-act="mbteach"]').click();
+          const [ctx, inp] = tutPrompt("", true);
+          return [
+            document.getElementById("fxTutor").open,
+            TUT.flow.main.map((s) => s.title),
+            ctx.includes("A seed holds a baby plant"),
+            ctx.includes("Seeds need water to wake"),
+          ];
+        }),
+      ),
+  );
+  await p.evaluate(() => document.getElementById("fxTutor").close());
   await p.evaluate(() => goBack());
   await p.waitForTimeout(300);
   await p.click('[data-act="mbplan"]');
