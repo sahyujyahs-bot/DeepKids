@@ -7570,14 +7570,6 @@ header.top #backTop {
   border-radius: var(--r-card);
   box-shadow: var(--shadow);
 }
-.fxlink {
-  position: relative;
-}
-.fxlinkx {
-  position: absolute;
-  top: 4px;
-  right: 4px;
-}
 .fxempty {
   overflow: hidden;
   background: #fff;
@@ -10585,13 +10577,13 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 0 16px;
   }
-  .wrap:has(> .todaygrid) > :is(.thero, .findbar, .todaygrid, .fxlink, .plannew, .sec:has(.weeknote .g3)) {
+  .wrap:has(> .todaygrid) > :is(.thero, .findbar, .todaygrid, .plannew, .sec:has(.weeknote .g3)) {
     grid-column: 1 / -1;
   }
   .wrap:has(> .todaygrid) > .thero {
     min-height: 150px;
   }
-  .wrap:has(> .todaygrid) > :not(.thero, .findbar, .todaygrid, .fxlink, .plannew) {
+  .wrap:has(> .todaygrid) > :not(.thero, .findbar, .todaygrid, .plannew) {
     order: 1;
   }
   .wrap > .todaygrid {

@@ -187,7 +187,7 @@ const GUIDEPAGE = {
 };
 // the screen the parent is on, as a key of GUIDE
 function guideScreen() {
-  if (!S.setup || ob || sheet.open || document.getElementById("fxDlg")?.open) return "";
+  if (!S.setup || ob || ui.linkGoing || sheet.open || document.getElementById("fxDlg")?.open) return "";
   if (tab === "week" || tab === "journey") return tab + ":" + seg(tab);
   if (tab === "library") return "library:" + (ui.lt || "topics");
   if (tab === "stream") return ui.strm || ui.strmOpen ? "" : "stream";
@@ -225,7 +225,7 @@ function guideCheck() {
 function guideStart(key = guideScreen(), manual = true) {
   const page = manual || !S.guide?.seen?.[guidePage(key)];
   if (!key || guideScreen() !== key || !guideSteps(key, page).length || ui.guide) return;
-  if (!manual && (S.guide?.on === false || S.guide?.seen?.[key])) return;
+  if (!manual && (isPage() || S.guide?.on === false || S.guide?.seen?.[key])) return;
   ui.guide = { key, i: 0, page };
   guideShow();
 }

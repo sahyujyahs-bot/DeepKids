@@ -1173,7 +1173,6 @@ const fxHere = () => (FXSI >= 0 ? FXALL?.sections?.[FXSI] || null : null);
 async function fxOpen(id, straightIn, from, part, sec) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
-  if (linkKey() === "unit|" + id) linkDone();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
   const pic = document.getElementById("fxDlg")?.open ? null : growFrom();
   let u;
