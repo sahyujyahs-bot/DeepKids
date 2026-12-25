@@ -9470,6 +9470,12 @@ select.inp {
 .lvrow .substate {
   grid-column: 2 / -1;
   justify-self: start;
+  text-wrap: balance;
+}
+@media (max-width: 480px) {
+  .lvrow .substate {
+    grid-column: 1 / -1;
+  }
 }
 .substate {
   font: var(--t-tag);
