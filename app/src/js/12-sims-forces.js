@@ -283,9 +283,9 @@ SIMS["spring-coins"] = {
   title: "Coin by coin: stretching a spring",
   run(S) {
     const { T, scene, camera } = S,
-      CM = 0.36, // one centimetre of stretch, in picture units
-      TOP = 5.6,
-      REST = 2.6,
+      CM = 0.26, // one centimetre of stretch, in picture units
+      TOP = 4.6,
+      REST = 2.4,
       MAXN = 14,
       steel = simMat(T, 0xb8c2cc, 0.35),
       band = simMat(T, 0xd8453a, 0.6),
@@ -295,8 +295,7 @@ SIMS["spring-coins"] = {
       coins = [...Array(MAXN)].map(() => new T.Mesh(new T.CylinderGeometry(0.5, 0.5, 0.12, 20), coinMat)),
       strands = [-0.12, 0.12].map((z) => new T.Mesh(new T.CylinderGeometry(0.14, 0.14, 1, 10), band)),
       pointer = new T.Mesh(new T.BoxGeometry(1, 0.05, 0.05), simMat(T, 0xe0453a, 0.8)),
-      panel = mechText(S, [0.6, 1.4, 0], 0.016, 2, true),
-      plot = frcPlot(S, [0.5, 6.4, 0], 0.011, { xmax: MAXN, ymax: 20, xl: "coins", yl: "stretch (cm)" }),
+      plot = frcPlot(S, [1.2, 5.4, 0], 0.011, { xmax: MAXN, ymax: 20, xl: "coins", yl: "stretch (cm)" }),
       curve = (b) => [...Array(MAXN + 1)].map((_, n) => [n, springStretch(b, n, 0)]);
     let useBand = false,
       n = 4,
@@ -310,7 +309,7 @@ SIMS["spring-coins"] = {
       rod = new T.Mesh(new T.BoxGeometry(0.08, 1, 0.08), steel),
       tray = new T.Mesh(new T.CylinderGeometry(1.2, 1.2, 0.12, 28), steel);
     bar.position.set(-3.2, TOP + 0.2, 0);
-    tray.position.y = -1.4;
+    tray.position.y = -0.9;
     pan.add(tray, ...coins);
     scene.add(bar, springHolder, pan, rod, pointer, ...strands);
     // the ruler: a mark for every centimetre, a longer one every five, from where the spring ends when empty
@@ -327,13 +326,18 @@ SIMS["spring-coins"] = {
     }
     ruler.position.x = rulerX;
     scene.add(ruler);
-    for (const cm of [5, 10, 15]) S.label(`${cm}`, [rulerX + 0.55, TOP - REST - cm * CM, 0.1], 0.6);
-    S.label("0 cm", [rulerX + 0.6, TOP - REST + 0.4, 0.1], 0.6);
-    const kindName = S.label("Steel spring", [-3.2, TOP + 0.9, 0], 0.9);
-    camera.position.set(0, 0.2, 15.8);
-    S.orbit.target.set(0, 0.2, 0);
+    for (const cm of [5, 10, 15]) life4Name(S, `${cm}`, [rulerX + 0.55, TOP - REST - cm * CM, 0.1], 0.5);
+    life4Name(S, "0 cm", [rulerX + 0.6, TOP - REST + 0.4, 0.1], 0.5);
+    life4Name(S, "Ruler", [rulerX + 0.1, TOP - REST + 1.3, 0.1], 0.5);
+    life4Name(S, "Wooden bar", [-3.2, TOP + 0.9, 0], 0.5);
+    const kindName = life4Name(S, "Steel spring", [-5.4, TOP - 1.4, 0], 0.5),
+      panName = life4Name(S, "Pan", [-5.4, 0, 0], 0.5),
+      coinsName = life4Name(S, "Coins", [-5.4, 0, 0], 0.5),
+      pointerName = life4Name(S, "Pointer", [0.6, 0, 0], 0.5);
+    camera.position.set(0, 1.3, 17.6);
+    S.orbit.target.set(0, 1.3, 0);
     S.orbit.minDistance = 8;
-    S.orbit.maxDistance = 20;
+    S.orbit.maxDistance = 24;
     S.orbit.minAzimuthAngle = -0.9;
     S.orbit.maxAzimuthAngle = 0.9;
     const SX = -3.2,
@@ -366,27 +370,29 @@ SIMS["spring-coins"] = {
         pan.position.set(SX, end - 0.6, 0);
         coins.forEach((c, i) => {
           c.visible = i < n;
-          c.position.set(i % 2 ? 0.45 : -0.45, -1.28 + Math.floor(i / 2) * 0.13, 0);
+          c.position.set(i % 2 ? 0.45 : -0.45, -0.78 + Math.floor(i / 2) * 0.13, 0);
         });
+        kindName.position.y = TOP - len / 2;
+        panName.position.y = end - 2.1;
+        coinsName.visible = n > 0;
+        coinsName.position.y = end - 1.2 + Math.ceil(n / 2) * 0.13;
+        pointerName.visible = !showPlot;
+        pointerName.position.y = end;
         pointer.scale.x = 1.9;
         pointer.position.set((SX + rulerX) / 2 - 0.1, end, 0.05);
-        const stretch = shown;
-        panel.set([`Coins ${n}`, `Stretch ${Math.max(0, stretch).toFixed(1)} cm`]);
       },
       explain = () => {
         const sp = springStretch(useBand, n, perm);
         let words;
         if (useBand)
-          words =
-            "A rubber band does not keep to the even rule: the first coin stretches it a lot, the next ones less and less.";
+          words = `${n} coin${n === 1 ? "" : "s"}: ${sp.toFixed(1)} cm. The first coin stretches the band most, then less and less.`;
         else if (n > SPRING_LIMIT)
-          words = "Past its limit! Each coin now stretches the spring more, and it will not spring back all the way.";
+          words = `${n} coins: ${sp.toFixed(1)} cm. Past its limit! Each coin stretches it more and it stays bent.`;
         else if (perm > 0)
-          words =
-            "It is longer than at the start, even with these coins. It was pulled past its limit and is bent for good.";
+          words = `${n} coin${n === 1 ? "" : "s"}: ${sp.toFixed(1)} cm. It was pulled past its limit and is bent for good.`;
         else
-          words = `${n} coin${n === 1 ? "" : "s"} stretch it ${sp.toFixed(1)} cm. Each coin adds the same stretch: double the coins, double the stretch.`;
-        const say = `${words} (Coins about 5 g each. The numbers are rough.)`;
+          words = `${n} coin${n === 1 ? "" : "s"}: ${sp.toFixed(1)} cm. Each coin adds the same stretch: double the coins, double the stretch.`;
+        const say = `${words} (Rough numbers.)`;
         if (say !== lastSay) S.say((lastSay = say));
       },
       change = () => {
@@ -444,6 +450,7 @@ SIMS["spring-coins"] = {
       }
       look();
     });
+    life4Lift(S);
   },
 };
 
@@ -497,8 +504,10 @@ SIMS["float-or-sink"] = {
       ),
       weightBar = new T.Mesh(new T.BoxGeometry(1.2, 1, 0.8), simMat(T, 0x9aa3b2, 0.8)),
       pushBar = new T.Mesh(new T.BoxGeometry(1.2, 1, 0.8), simMat(T, 0x2f8fe0, 0.8)),
-      name = S.label("Clay boat", [0, 8, 0.5], 0.9),
-      panel = mechText(S, [-4.7, 9.4, 0], 0.02, 4, true);
+      name = life4Name(S, "Clay boat", [0, 8, 0.5], 0.6),
+      coinsName = life4Name(S, "Coins", [3, 0, 0.5], 0.5),
+      plateName = life4Name(S, "Plate", [-2.6, 0, 0.5], 0.5),
+      panel = mechText(S, [-6.2, 9.4, 0], 0.02, 4, true);
     let pick = "Clay",
       shape = 1,
       coinCount = 6,
@@ -513,24 +522,26 @@ SIMS["float-or-sink"] = {
     glass.position.y = 3.5;
     water.position.set(0, 0, 0);
     for (const [bar, x] of [
-      [weightBar, 6.2],
-      [pushBar, 9.3],
+      [weightBar, 5.8],
+      [pushBar, 8],
     ]) {
       bar.position.x = x;
       const back = new T.Mesh(new T.BoxGeometry(1.5, 6.6, 0.6), simMat(T, 0x1b2a4a, 0.8));
       back.position.set(x, 3.3, -0.3);
       scene.add(bar, back);
     }
-    S.label("Its weight", [6.2, -0.8, 0.5], 0.9);
-    S.label("Push up", [9.3, -0.8, 0.5], 0.9);
+    life4Name(S, "Its weight", [5.8, 7.2, 0.5], 0.5);
+    life4Name(S, "Push up", [8, 7.9, 0.5], 0.5);
+    life4Name(S, "Water", [-3.2, 1.2, 2.7], 0.55);
+    life4Name(S, "Glass tank", [3.4, -0.6, 2.7], 0.55);
     const floor = new T.Mesh(new T.BoxGeometry(9.6, 0.3, 5.4), simMat(T, 0x55627a, 0.8));
     floor.position.y = -0.15;
     thing.add(body, plate, ...coins);
     scene.add(floor, glass, water, thing);
-    camera.position.set(3.1, 13, 14.2);
-    S.orbit.target.set(3.1, 2.6, 0);
+    camera.position.set(2, 15.3, 14);
+    S.orbit.target.set(2, 3.4, 0);
     S.orbit.minDistance = 9;
-    S.orbit.maxDistance = 24;
+    S.orbit.maxDistance = 30;
     S.orbit.minAzimuthAngle = -0.9;
     S.orbit.maxAzimuthAngle = 0.9;
     const rhoW = () => 1 + (0.2 * salt) / 100,
@@ -608,6 +619,10 @@ SIMS["float-or-sink"] = {
         pushBar.scale.y = Math.max(0.01, push / 80);
         pushBar.position.y = pushBar.scale.y / 2;
         name.position.set(0, Math.min(11, top * SC + 1.2), 0.5);
+        coinsName.visible = coinCount > 0;
+        coinsName.position.y = bottom * SC + (variant.kind === "bowl" ? dims.h * SC + 0.2 : top * SC - 0.2);
+        plateName.visible = plate.visible;
+        plateName.position.y = bottom * SC + dims.h * SC + 0.5;
         const dens = m / variant.hull;
         panel.set(
           numbers
@@ -622,26 +637,26 @@ SIMS["float-or-sink"] = {
         const first =
           ratio > 1.015
             ? variant.kind === "bowl"
-              ? "It sinks! It is too heavy now and sinks with the water that came in."
-              : "It sinks. Even with all of it under water, the water it pushes aside is lighter than it is."
+              ? "It sinks! Too heavy now, it goes down with the water that came in."
+              : "It sinks: even fully under, the water it pushes aside weighs less than it does."
             : ratio > 0.985
               ? bottom < 0.3
-                ? "It lies on the bottom, only just heavier than the water. A little more salt and it lifts."
-                : "It hangs in the middle! For its size it is exactly as heavy as the water."
-              : "It floats. It sinks in only until the water it pushes aside weighs as much as it does.";
+                ? "It lies on the bottom, only just heavier than water. More salt lifts it."
+                : "It hangs in the middle: as heavy as the water it pushes aside."
+              : "It floats: it sinks in until the water it pushes aside weighs what it does.";
         const second =
           salt > 0
-            ? "Salty water is denser: it weighs more for its size, so it pushes up harder."
+            ? "Salty water is denser, so it pushes up harder."
             : variant.kind === "bowl"
               ? ratio > 1
-                ? "A hollow shape floats only while its load stays light enough."
-                : "The hollow holds air. The thing and the air together are lighter than the water they push aside."
+                ? "A hollow shape floats only while its load stays light."
+                : "It and its air weigh less than the water pushed aside."
               : pick === "Orange"
                 ? shape
-                  ? "Without its peel, there is no air left in it."
-                  : "The peel holds lots of tiny air pockets."
-                : "It is about how heavy it is for its size, not just how heavy.";
-        const say = `${first} ${second} (A simple picture: nothing tips over.)`;
+                  ? "No peel, no air pockets."
+                  : "The peel holds tiny air pockets."
+                : "It is about weight for its size.";
+        const say = `${first} ${second}`;
         if (say !== lastSay) S.say((lastSay = say));
       },
       change = () => {
@@ -680,6 +695,7 @@ SIMS["float-or-sink"] = {
       for (let i = 0; i < 4; i++) step(Math.min(dt, 0.04) / 4);
       show();
     });
+    life4Lift(S);
   },
 };
 
@@ -791,8 +807,9 @@ SIMS["drop-race"] = {
       flashes = [0xffd75e, 0x7fe0ff].map(
         (color) => new T.Points(new T.BufferGeometry(), new T.PointsMaterial({ color, size: 0.2 })),
       ),
-      names3d = [0, 1].map((i) => S.label("", [X[i], -0.8, 0.6], 0.9)),
-      heights = [0.25, 0.5, 0.75, 1].map((f) => S.label("", [-3.75, TOP * f + 0.3, 0.3], 0.6)),
+      names3d = [0, 1].map((i) => life4Name(S, "", [X[i], 0, 0.6], 0.5)),
+      heights = [0.25, 0.5, 0.75, 1].map((f) => life4Name(S, "", [-3.5, TOP * f + 0.3, 0.3], 0.45)),
+      airName = life4Name(S, "Air dots", [3.1, 6.9, 0.6], 0.5),
       panel = mechText(S, [-6.4, 11.3, 0], 0.017, 5, true),
       specks = new T.Points(new T.BufferGeometry(), new T.PointsMaterial({ color: 0xbfd4ff, size: 0.08 }));
     let pick = [0, 5],
@@ -821,10 +838,14 @@ SIMS["drop-race"] = {
       f.geometry.setAttribute("position", new T.Float32BufferAttribute(new Float32Array(3 * 80), 3));
     scene.add(wall, ground, specks, ...group, ...flashes);
     scene.background = new T.Color(0x1d3b66);
-    camera.position.set(0, 5.2, 16.8);
-    S.orbit.target.set(0, 4.9, 0);
+    life4Name(S, "Ground", [3.2, 0.8, 0.6], 0.5);
+    life4Name(S, "Tower wall", [3.2, 3.6, 0.6], 0.5);
+    life4Name(S, "Not to scale", [0, 4.4, 0.6], 0.5);
+    life4Name(S, "Dots: 0.2 s apart", [3.0, 5.2, 0.6], 0.45);
+    camera.position.set(0, 5.5, 15.5);
+    S.orbit.target.set(0, 4.3, 0);
     S.orbit.minDistance = 9;
-    S.orbit.maxDistance = 22;
+    S.orbit.maxDistance = 24;
     S.orbit.minAzimuthAngle = -0.8;
     S.orbit.maxAzimuthAngle = 0.8;
     const flights = () =>
@@ -839,7 +860,8 @@ SIMS["drop-race"] = {
         pick.forEach((p, i) => {
           const st = fl[i].at(t),
             landed = t >= fl[i].land;
-          group[i].position.set(X[i], 0.4 + TOP * (1 - st.d / height) + (landed ? 0 : 0), 0);
+          group[i].position.set(X[i], 0.4 + TOP * (1 - st.d / height), 0);
+          names3d[i].position.y = group[i].position.y + 1.1;
           rows.push(
             numbers
               ? `${names[p]} ${landed ? "landed" : st.v.toFixed(1) + " m/s"}`
@@ -862,23 +884,24 @@ SIMS["drop-race"] = {
         const [a, b] = pick.map((p) => names[p]),
           [ta, tb] = fl.map((f) => f.land);
         let words;
-        if (!air)
-          words = `Vacuum: all the air is taken out, but gravity still pulls. Now ${a} and ${b} land together, whatever they weigh or look like.`;
-        else if (Math.abs(ta - tb) < 0.06) words = `${a} and ${b} land together, even if one is much heavier.`;
+        if (!air) words = `No air: ${a} and ${b} land together, whatever they weigh or look like.`;
+        else if (Math.abs(ta - tb) < 0.06) words = `${a} and ${b} land together, even if one is much heavier. Try the vacuum!`;
         else
-          words = `${ta < tb ? a : b} lands first. The air pushes up on the other one more as it falls, so it speeds up less.`;
-        const say = `${words} ${air ? "Try the vacuum! (A simple air model; things are drawn bigger than real.)" : "(Things are drawn bigger than real.)"}`;
+          words = `${ta < tb ? a : b} lands first: the air pushes up on the other more, so it speeds up less. Try the vacuum!`;
+        const say = words;
         if (say !== lastSay) S.say((lastSay = say));
       },
       change = () => {
         fl = flights();
         scene.background.setHex(air ? 0x1d3b66 : 0x04060c);
         specks.visible = air;
+        airName.userData.set(air ? "Air dots" : "No air");
         names3d.forEach((l, i) => l.userData.set(names[pick[i]]));
         heights.forEach((l, i) => l.userData.set(`${+(height * [0.25, 0.5, 0.75, 1][i]).toFixed(1)} m`));
         group.forEach((g, i) => {
           g.clear();
           g.add(dropShape(T, names[pick[i]]));
+          g.scale.setScalar(1.5);
         });
         explain();
         show(Math.min(now, 12));
@@ -911,6 +934,7 @@ SIMS["drop-race"] = {
     });
     change();
     if (!S.calm) clock.play();
+    life4Lift(S);
   },
 };
 
@@ -954,9 +978,12 @@ SIMS["weigh-on-worlds"] = {
       spring = new T.Mesh(new T.BoxGeometry(1, 0.05, 0.05), simMat(T, 0x444444, 0.8)),
       leftPan = new T.Mesh(new T.CylinderGeometry(0.95, 0.95, 0.1, 24), metal),
       rightPan = new T.Mesh(new T.CylinderGeometry(0.95, 0.95, 0.1, 24), metal),
-      readSpring = mechText(S, [-6.3, 8.2, 0], 0.016, 3, true),
-      readBalance = mechText(S, [0.9, 8.2, 0], 0.016, 3, true),
-      worldName = S.label("Earth", [0, -4.7, 0.5], 1);
+      worldName = life4Name(S, "Earth", [0, 6.8, 0.5], 0.8),
+      pullName = life4Name(S, "Pull", [-3.6, 0, 0.5], 0.5),
+      hungName = life4Name(S, "Sack", [-2.2, 0, 0.5], 0.5),
+      sackName = life4Name(S, "Sack", [1, 0, 0.5], 0.5),
+      weightsName = life4Name(S, "Weights", [5.8, 0, 0.5], 0.5),
+      groundName = life4Name(S, "Ground", [6.5, -2.6, 1], 0.5);
     let world = 5,
       kg = 5;
     // the spring scale: a hanging case, a dial down its front, and a hook that is pulled down by the weight
@@ -999,10 +1026,13 @@ SIMS["weigh-on-worlds"] = {
     tray.position.set(BX + 2.4, 0.5, 0);
     for (const w of weights) tray.add(w);
     scene.add(tray);
-    camera.position.set(0, 1.6, 17);
-    S.orbit.target.set(0, 1.4, 0);
+    life4Name(S, "Spring scale", [SX - 2.7, 4.2, 0.5], 0.5);
+    life4Name(S, "Balance", [BX, 3.3, 0.5], 0.5);
+    life4Name(S, "Not to scale", [-6.2, -2.6, 1], 0.45);
+    camera.position.set(0, 1.9, 18.5);
+    S.orbit.target.set(0, 1.8, 0);
     S.orbit.minDistance = 9;
-    S.orbit.maxDistance = 22;
+    S.orbit.maxDistance = 24;
     S.orbit.minAzimuthAngle = -0.8;
     S.orbit.maxAzimuthAngle = 0.8;
     scene.background = new T.Color(0x2d5f9a);
@@ -1026,14 +1056,20 @@ SIMS["weigh-on-worlds"] = {
         w.position.set(0, 0.2 + i * 0.28, 0);
       });
       worldName.userData.set(name);
-      readSpring.set(["Spring scale", `Pull on it: ${+pull.toFixed(1)} N`, `${g} N for each kg`]);
-      readBalance.set(["Balance", `Mass: ${kg} kg`, "same on every world"]);
-      const third = gas
-          ? `You could not stand on ${name}: there is no ground. This is the pull at the cloud tops.`
-          : name === "Earth"
-            ? "In shops, people say weight and mean mass. Scientists keep them apart."
-            : `That is ${(g / 9.81).toFixed(2)} times its weight on Earth.`,
-        say = `The sack has a mass of ${kg} kg, here and everywhere. Its weight on ${name} is ${+pull.toFixed(1)} N, the pull on it. The spring scale feels the pull and changes; the balance compares masses and does not. ${third} (Not to scale.)`;
+      groundName.visible = !gas;
+      const hangEnd = 1.9 - stretch - size;
+      pullName.position.y = hangEnd - 0.7;
+      pullName.userData.set(`Pull ${+pull.toFixed(1)} N`);
+      hungName.position.y = hangEnd + 0.4;
+      sackName.position.y = 0.45 + size + 0.9;
+      sackName.userData.set(`Sack ${kg} kg`);
+      weightsName.position.y = 0.5 + kg * 0.28 + 0.7;
+      weightsName.userData.set(`Weights ${kg} kg`);
+      const say = gas
+        ? `Mass is ${kg} kg on every world. ${name} has no ground: its cloud-top pull makes the spring scale show ${+pull.toFixed(1)} N. The balance does not change.`
+        : name === "Earth"
+          ? `Mass is ${kg} kg on every world. On Earth the spring scale shows ${+pull.toFixed(1)} N; the balance does not change. Shops say "weight" but mean mass.`
+          : `Mass is ${kg} kg on every world. On ${name} the spring scale shows ${+pull.toFixed(1)} N, ${(g / 9.81).toFixed(2)} times Earth's pull. The balance does not change.`;
       S.say(say);
     };
     S.slider("Mass of the sack", [1, 10, kg, 1], " kg", (x) => {
@@ -1050,6 +1086,7 @@ SIMS["weigh-on-worlds"] = {
       ]),
     );
     draw();
+    life4Lift(S);
   },
 };
 
@@ -1065,7 +1102,7 @@ SIMS["parachute-drop"] = {
     const { T, scene, camera } = S,
       TOP = 6.6, // the picture's height for the 8 m fall
       FALL = 8,
-      X = -4,
+      X = -1.2,
       stripes = document.createElement("canvas"),
       silk = new T.CanvasTexture(stripes),
       canopyMat = new T.MeshStandardMaterial({ map: silk, side: T.DoubleSide, roughness: 0.8 }),
@@ -1075,10 +1112,13 @@ SIMS["parachute-drop"] = {
       ground = new T.Mesh(new T.BoxGeometry(18, 0.4, 4), simMat(T, 0x4f7a3b, 0.8)),
       weightArrow = frcArrow(S, 0x4aa3ff),
       pushArrow = frcArrow(S, 0xff6b5e),
-      weightName = S.label("Weight", [X + 1.3, 0, 0.5], 0.8),
-      pushName = S.label("Air push", [X + 1.4, 0, 0.5], 0.8),
-      plot = frcPlot(S, [0.4, 11.4, 0], 0.012, { xmax: 10, ymax: 12, xl: "time (s)", yl: "speed (m/s)" }),
-      panel = mechText(S, [0.4, 6.1, 0], 0.016, 3, true);
+      weightName = life4Name(S, "Weight", [X + 1.3, 0, 0.5], 0.5),
+      pushName = life4Name(S, "Air push", [X + 1.4, 0, 0.5], 0.5),
+      canopyName = life4Name(S, "Canopy", [X, 0, 0.5], 0.5),
+      stringsName = life4Name(S, "Strings", [X - 1.5, 0, 0.5], 0.5),
+      loadName = life4Name(S, "Load", [X + 1.3, 0, 0.5], 0.5),
+      plot = frcPlot(S, [2.4, 10.2, 0], 0.012, { xmax: 10, ymax: 12, xl: "time (s)", yl: "speed (m/s)" }),
+      panel = mechText(S, [-6.3, 10.2, 0], 0.016, 5, true);
     stripes.width = 256;
     stripes.height = 4;
     const sg = stripes.getContext("2d");
@@ -1099,10 +1139,12 @@ SIMS["parachute-drop"] = {
     group.position.x = X;
     ground.position.y = -0.2;
     scene.add(ground, group, lines, weightArrow.g, pushArrow.g);
-    camera.position.set(0, 4.8, 17);
-    S.orbit.target.set(0, 4.8, 0);
+    life4Name(S, "Ground", [X + 5.6, 0.5, 1.5], 0.5);
+    life4Name(S, "Not to scale", [X - 4.6, 0.5, 1.5], 0.45);
+    camera.position.set(2, 5.3, 19.5);
+    S.orbit.target.set(2, 5, 0);
     S.orbit.minDistance = 10;
-    S.orbit.maxDistance = 24;
+    S.orbit.maxDistance = 26;
     S.orbit.minAzimuthAngle = -0.8;
     S.orbit.maxAzimuthAngle = 0.8;
     const R = () => width * 0.02, // the picture's canopy is drawn four times as wide as the real one
@@ -1138,8 +1180,11 @@ SIMS["parachute-drop"] = {
         pushArrow.set(X + R() + 0.3, y + 1.5, 0.3, 0, 1, Math.min(3.4, push * 2.2));
         weightName.position.set(X + 1.8, y - 0.9, 0.5);
         weightName.visible = weightArrow.g.visible;
-        pushName.position.set(X + R() + 1.2, y + 2.4, 0.5);
+        pushName.position.set(X + R() + 1.3, y + 2.4, 0.5);
         pushName.visible = pushArrow.g.visible;
+        canopyName.position.set(X, y + 1.5 + R() * 0.55 + 0.6, 0.5);
+        stringsName.position.set(X - R() * 0.6 - 1.1, y + 0.8, 0.5);
+        loadName.position.set(X + 1.1, y + 0.2, 0.5);
         const vt = k > 0 ? Math.sqrt(g / k) : 0,
           pts = [];
         for (let u = 0; u < fl.land - 0.02; u += fl.land / 60) pts.push([u, fl.at(u).v]);
@@ -1166,6 +1211,8 @@ SIMS["parachute-drop"] = {
           `Time ${t.toFixed(1)} s`,
           `Speed ${st.v.toFixed(1)} m/s`,
           t >= fl.land ? `Landed at ${fl.land.toFixed(1)} s` : name,
+          "Red dot: now",
+          ...(vt ? ["Dashed line: top speed"] : []),
         ]);
       },
       explain = () => {
@@ -1173,14 +1220,12 @@ SIMS["parachute-drop"] = {
           vt = k > 0 ? Math.sqrt(g / k) : 0,
           steady = vt > 0 && fl.at(fl.land - 0.01).v > 0.95 * vt;
         let words;
-        if (k === 0)
-          words =
-            "No air on the Moon, so nothing pushes up on the canopy. The parachute does nothing: it falls like a stone.";
+        if (k === 0) words = "No air on the Moon, so nothing pushes up on the canopy: it falls like a stone.";
         else if (!steady && world !== 0)
-          words = `${name} has very thin air, so a parachute hardly helps. The speed keeps growing until the landing.`;
+          words = `${name} has very thin air: a parachute hardly helps and the speed keeps growing.`;
         else
-          words = `The faster it falls, the harder the air pushes up. At about ${vt.toFixed(1)} m/s the push equals the weight, so it stops speeding up.`;
-        const say = `${words} Try a wider canopy, a lighter load or a hole. (Real canopies swing and flutter; this one falls straight. Drawn bigger than real.)`;
+          words = `The faster it falls, the harder the air pushes up. At about ${vt.toFixed(1)} m/s push equals weight, so it stops speeding up.`;
+        const say = `${words} Try a wider canopy, a lighter load or a hole.`;
         if (say !== lastSay) S.say((lastSay = say));
       },
       change = () => {
@@ -1222,6 +1267,7 @@ SIMS["parachute-drop"] = {
     change();
     clock = frcClock(S, now, () => fl.land + 0.5, show);
     if (!S.calm) clock.play();
+    life4Lift(S);
   },
 };
 
@@ -1248,7 +1294,11 @@ SIMS["water-pushes-up"] = {
         left: [0, 1, 2].map(() => frcArrow(S, 0xff9a3c)),
         right: [0, 1, 2].map(() => frcArrow(S, 0xff9a3c)),
       },
-      panel = mechText(S, [4.9, 9.4, 0], 0.016, 3, true);
+      panel = mechText(S, [4.9, 9.4, 0], 0.016, 3, true),
+      cubeName = life4Name(S, "Cube", [0, 0, 1.7], 0.55),
+      downName = life4Name(S, "Push down", [0, 0, 0.5], 0.5),
+      upName = life4Name(S, "Push up", [0, 0, 0.5], 0.5),
+      inName = life4Name(S, "Push in", [0, 0, 0.5], 0.5);
     let depth = 3,
       sides = true,
       numbers = false,
@@ -1256,10 +1306,13 @@ SIMS["water-pushes-up"] = {
     water.position.y = (DEEP * SC) / 2;
     glass.position.y = 5;
     scene.add(water, glass, cube);
-    camera.position.set(2.2, 7.5, 17.5);
-    S.orbit.target.set(2.2, 4.6, 0);
+    life4Name(S, "Water", [-3.4, 0.8, 2.7], 0.55);
+    life4Name(S, "Glass tank", [3.4, 1.8, 2.7], 0.55);
+    life4Name(S, "Water top", [3.4, 9.5, 2.7], 0.5);
+    camera.position.set(0, 8.4, 19.7);
+    S.orbit.target.set(0, 5.1, 0);
     S.orbit.minDistance = 9;
-    S.orbit.maxDistance = 24;
+    S.orbit.maxDistance = 26;
     S.orbit.minAzimuthAngle = -0.8;
     S.orbit.maxAzimuthAngle = 0.8;
     const floor = new T.Mesh(new T.BoxGeometry(9.6, 0.3, 5.4), simMat(T, 0x55627a, 0.8));
@@ -1273,6 +1326,12 @@ SIMS["water-pushes-up"] = {
         area = (SIDE / 100) ** 2,
         push = (cm) => 1000 * MECH_G * (cm / 100) * area; // newtons from `cm` of water above the face
       cube.position.y = cy;
+      cubeName.position.y = cy;
+      downName.visible = depth >= 1;
+      downName.position.set(0, cy + half + topDepth * PER_CM + 0.7, 0.5);
+      upName.position.set(0, cy - half - botDepth * PER_CM - 0.6, 0.5);
+      inName.visible = sides;
+      inName.position.set(-(half + (topDepth + 5) * PER_CM) - 1, cy + half - 3 * SC, 0.5);
       arrows.top.forEach((a, i) => a.set(i ? 0.7 : -0.7, cy + half + topDepth * PER_CM, 0, 0, -1, topDepth * PER_CM));
       arrows.bottom.forEach((a, i) => a.set(i ? 0.7 : -0.7, cy - half - botDepth * PER_CM, 0, 0, 1, botDepth * PER_CM));
       [arrows.left, arrows.right].forEach((list, side) =>
@@ -1289,7 +1348,7 @@ SIMS["water-pushes-up"] = {
           ? [`Down on top ${down.toFixed(1)} N`, `Up below ${up.toFixed(1)} N`, `Net up ${(up - down).toFixed(1)} N`]
           : [],
       );
-      const say = `Water pushes on every face of the cube, harder where it is deeper (orange arrows). The push up below beats the push down on top, by ${(up - down).toFixed(1)} N at any depth: the weight of the water the cube pushes aside. (The cube is held still and idealised.)`;
+      const say = `Water pushes on every side of the cube, harder where deeper (orange arrows). The push up below beats the push down on top by ${(up - down).toFixed(1)} N: the weight of the water pushed aside.`;
       if (say !== lastSay) S.say((lastSay = say));
     };
     S.slider("Depth of the cube", [0, 5, depth, 0.5], " cm", (x) => {
@@ -1304,5 +1363,6 @@ SIMS["water-pushes-up"] = {
       numbers = on;
       draw();
     });
+    life4Lift(S);
   },
 };

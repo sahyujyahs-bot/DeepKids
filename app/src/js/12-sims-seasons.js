@@ -141,6 +141,7 @@ const dateName = (d) => {
 
 // ---- Why we have seasons ---------------------------------------------------------------------------------------------
 const SEASON_ORBIT = 7; // size of the orbit in the picture
+const SEASON_EARTH = 1.6; // size of the Earth in the picture
 const SEASON_DEC = 354; // day of the year (counting 1 January as 0) of the December solstice, when the orbit angle is 0
 const SEASON_CITIES = [
   { name: "Delhi", lat: 28.6, lon: 77.2, color: 0xff9f1c },
@@ -150,13 +151,10 @@ const SEASON_CITIES = [
 const daylight = (lat, dec) =>
   (24 / Math.PI) * Math.acos(Math.max(-1, Math.min(1, -Math.tan(lat * DEG) * Math.tan(dec * DEG))));
 const seasonLine = (dec, tilt) => {
-  if (tilt < 1)
-    return "There is no lean, so neither end of the Earth ever leans toward the Sun. Every day of the year is the same: no seasons at all.";
-  if (dec > 8)
-    return "The north end leans toward the Sun. The north has summer: long days and high Sun in Delhi. Sydney, in the south, has winter at the same time.";
-  if (dec < -8)
-    return "The south end leans toward the Sun. The south has summer: long days and high Sun in Sydney. Delhi, in the north, has winter at the same time.";
-  return "Neither end leans toward the Sun right now, so day and night are about equal everywhere (an equinox). Spring is coming to one half and autumn to the other.";
+  if (tilt < 1) return "No lean, so every day of the year is the same: no seasons at all.";
+  if (dec > 8) return "The north end leans toward the Sun: summer, long days and high Sun in Delhi; winter in Sydney.";
+  if (dec < -8) return "The south end leans toward the Sun: summer, long days and high Sun in Sydney; winter in Delhi.";
+  return "Neither end leans toward the Sun: day and night are about equal everywhere (an equinox).";
 };
 SIMS["seasons"] = {
   title: "Why we have seasons",
@@ -207,29 +205,33 @@ SIMS["seasons"] = {
       scene.add(g);
       return { g, globe };
     };
-    const earth = lean(1.2, 0),
-      ghosts = [0, 90, 182, 274].map((d) => ({ d: SEASON_DEC + d, ...lean(0.75, 0.3) })),
-      ghostNames = ghosts.map((gh) => S.label(dateName(gh.d % 365), [0, 0, 0], 0.7));
-    const northPole = S.label("N", [0, 0, 0], 0.7),
-      earthName = S.label("Earth", [0, 0, 0], 0.9);
-    S.label("Sun", [0, -1.9, 0], 1);
+    const earth = lean(SEASON_EARTH, 0),
+      ghosts = [0, 90, 182, 274].map((d) => ({ d: SEASON_DEC + d, ...lean(SEASON_EARTH * 0.62, 0.3) })),
+      ghostNames = ghosts.map((gh) => life4Name(S, `Earth ${dateName(gh.d % 365)}`, [0, 0, 0], 0.5));
+    const northPole = life4Name(S, "North pole", [0, 0, 0], 0.5),
+      earthName = life4Name(S, "Earth", [0, 0, 0], 0.6);
+    life4Name(S, "Sun", [0, -1.9, 0], 0.7);
+    life4Name(S, "Earth's path", [-5.6, 0, 5.4], 0.5);
+    life4Name(S, "Not to scale", [5.2, 0, 5.6], 0.5);
+    life4Name(S, "White arrow: up", [-3.9, 0, -0.2], 0.55);
+    life4Name(S, "Yellow arrow: Sun", [-3.9, 0, 1.3], 0.55);
     // the two cities: a dot on the globe, a name, an arrow straight up from the ground and an arrow toward the Sun
     const cities = SEASON_CITIES.map((c) => {
       const dot = new T.Mesh(new T.SphereGeometry(0.07, 12, 8), new T.MeshBasicMaterial({ color: c.color })),
         up = new T.ArrowHelper(new T.Vector3(0, 1, 0), new T.Vector3(), 0.7, 0xffffff, 0.16, 0.1),
         ray = new T.ArrowHelper(new T.Vector3(0, 1, 0), new T.Vector3(), 1.1, 0xffc83d, 0.2, 0.12);
-      dot.position.copy(onEarth(T, c.lat, c.lon, 1.2));
+      dot.position.copy(onEarth(T, c.lat, c.lon, SEASON_EARTH));
       earth.globe.add(dot);
       scene.add(up, ray);
-      return { ...c, dot, up, ray, tag: S.label(c.name, [0, 0, 0], 0.7) };
+      return { ...c, dot, up, ray, tag: life4Name(S, c.name, [0, 0, 0], 0.5) };
     });
     // the Sun's own view of the Earth, in a corner
     const sunView = new T.PerspectiveCamera(30, 1, 0.1, 100);
-    S.inset(sunView, "Seen from the Sun", [0.76, 0.56, 0.22]);
+    S.inset(sunView, "Seen from the Sun", [0.78, 0.68, 0.17]);
     S.orbit.target.set(0, 0, 0);
-    camera.position.set(0, 6.5, 15);
+    camera.position.set(0, 15.4, 18.4);
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 32;
+    S.orbit.maxDistance = 36;
 
     const put = () => {
       const p = spot(day, ecc),
@@ -240,7 +242,7 @@ SIMS["seasons"] = {
       earth.g.position.copy(p);
       earth.g.rotation.z = -t;
       earthName.position.copy(p).add(new T.Vector3(0, -2.5, 0));
-      northPole.position.copy(p).addScaledVector(axisDir, 2);
+      northPole.position.copy(p).addScaledVector(axisDir, 2.6);
       sunView.position.copy(p).multiplyScalar(0.3);
       sunView.lookAt(p);
       ghosts.forEach((gh, i) => {
@@ -259,9 +261,9 @@ SIMS["seasons"] = {
       S.say(
         `${dateName(day)}. ${seasonLine(dec, tilt)}${numbers ? facts : ""} ${
           dist
-            ? "Distance is not the cause. Here the orbit is stretched a lot as a test. Being nearer the Sun warms the whole Earth at once, so it could never give summer to one half and winter to the other at the same time."
-            : "Distance is not the cause. The real orbit is almost a circle, and the Earth is nearest the Sun in early January, just when the north is coldest."
-        } Not to scale: the real Sun is far bigger and far farther away.`,
+            ? "Distance is not the cause: nearness warms the whole Earth at once, not one half."
+            : "Distance is not the cause: Earth is nearest the Sun in early January, the north's winter."
+        }`,
       );
       return { p, toSun };
     };
@@ -320,6 +322,7 @@ SIMS["seasons"] = {
         c.ray.setDirection(now.toSun);
       }
     });
+    life4Lift(S);
   },
 };
 
@@ -339,26 +342,26 @@ const flightKind = (h, v) => {
     return {
       kind: "leaves",
       circle,
-      text: "It never comes back. This is at least the escape speed, so it leaves the Earth for ever.",
+      text: "It never comes back: this is at least the escape speed.",
     };
   if (Math.abs(v - circle) < 0.01 * circle)
     return {
       kind: "circle",
       circle,
       lap,
-      text: "It goes round in a circle and keeps falling round the Earth. This is an orbit.",
+      text: "It goes round in a circle, falling round the Earth: an orbit.",
     };
   if (v < circle && (r0 * x) / (2 - x) <= EARTH_KM)
     return {
       kind: "falls",
       circle,
-      text: "Too slow. It curves a little, but the ground gets in the way and it falls back to Earth.",
+      text: "Too slow: it curves a little, then the ground gets in the way.",
     };
   return {
     kind: "oval",
     circle,
     lap,
-    text: "It goes round the Earth in an oval (an ellipse) and never lands. It is an orbit too. A thing in an oval orbit speeds up when it comes close and slows down when it is far.",
+    text: "It goes round in an oval and never lands: an orbit too. It speeds up when close and slows when far.",
   };
 };
 SIMS["newtons-mountain"] = {
@@ -387,12 +390,17 @@ SIMS["newtons-mountain"] = {
         new T.MeshStandardMaterial({ color: 0x333a4a, roughness: 0.5 }),
       ),
       ball = new T.Mesh(new T.SphereGeometry(0.1, 16, 12), new T.MeshBasicMaterial({ color: 0xffc83d })),
-      topName = S.label("Mountain top", [0, 0, 0], 0.9);
+      topName = life4Name(S, "Imagined mountain", [0, 0, 0], 0.5),
+      cannonName = life4Name(S, "Cannon", [0, 0, 0], 0.5),
+      ballName = life4Name(S, "Ball", [0, 0, 0], 0.5),
+      earlierName = life4Name(S, "Faint: earlier throw", [5.4, -3.5, 0], 0.45);
     cannon.rotation.z = -Math.PI / 2;
     scene.add(earth, mountain, cannon, ball);
-    S.label("Earth", [0, -1, 4.2], 1);
-    S.orbit.target.set(0, -1.5, 0);
-    camera.position.set(0, -1.5, 21);
+    life4Name(S, "Earth", [0, -1, 4.2], 0.6);
+    life4Name(S, "Yellow line: path", [5.4, -2.5, 0], 0.45);
+    life4Name(S, "Time 400× faster", [-5, -3, 0], 0.45);
+    S.orbit.target.set(0, 0.8, 0);
+    camera.position.set(0, 0.8, 23);
     S.orbit.minDistance = 8;
     S.orbit.maxDistance = 45;
 
@@ -401,13 +409,14 @@ SIMS["newtons-mountain"] = {
       mountain.scale.y = h * KM_TO_PICTURE;
       mountain.position.set(0, 4 + (h * KM_TO_PICTURE) / 2 - 0.05, 0);
       cannon.position.set(0.2, top + 0.05, 0);
-      topName.position.set(-1.9, top + 0.5, 0);
+      topName.position.set(-3, top + 0.7, 0);
+      cannonName.position.set(3.3, top + 0.6, 0);
     };
     // the line under the picture: what this throw does, then how it ended
     const tell = () => {
       const k = shot.kind;
       S.say(
-        `${k.text}${shot.note ? ` ${shot.note}` : ""}${numbers ? ` The speed for a circle here is ${k.circle.toFixed(1)} km every second.${k.lap ? ` One lap takes about ${Math.round(k.lap)} minutes.` : ""}` : ""} The ball is always falling toward the Earth. Sideways speed makes the ground curve away as fast as the ball falls. Not real: no mountain is this tall, so it is imagined to stand above the air, and nothing slows the ball. The mountain and Earth are to scale, but time is sped up about 400 times and the Earth does not spin here.`,
+        `${k.text}${shot.note ? ` ${shot.note}` : ""}${numbers ? ` The speed for a circle here is ${k.circle.toFixed(1)} km every second.${k.lap ? ` One lap takes about ${Math.round(k.lap)} minutes.` : ""}` : ""} The ball is always falling toward the Earth; sideways speed makes the ground curve away.`,
       );
     };
     const dropTrail = (t) => {
@@ -424,6 +433,7 @@ SIMS["newtons-mountain"] = {
           if (trails.length > 6) dropTrail(trails.shift());
         } else dropTrail(shot);
       }
+      earlierName.visible = trails.length > 0;
       const r0 = EARTH_KM + h,
         geo = new T.BufferGeometry().setAttribute(
           "position",
@@ -451,6 +461,7 @@ SIMS["newtons-mountain"] = {
     // put the ball where the flight has got to, and add a point to its path
     function mark(s) {
       ball.position.set(s.x * KM_TO_PICTURE, s.y * KM_TO_PICTURE, 0);
+      ballName.position.set(ball.position.x, ball.position.y + 1.5, 0);
       if (s.n < TRAIL_POINTS) {
         s.geo.attributes.position.setXYZ(s.n++, ball.position.x, ball.position.y, 0);
         s.geo.attributes.position.needsUpdate = true;
@@ -510,7 +521,7 @@ SIMS["newtons-mountain"] = {
           s.x *= EARTH_KM / r;
           s.y *= EARTH_KM / r;
           s.going = false;
-          s.note = `It landed after ${Math.round(s.t / 60)} minutes of flight; the path stops where it hit the ground.`;
+          s.note = `It landed after ${Math.round(s.t / 60)} minutes.`;
           tell();
         } else if (r * KM_TO_PICTURE > 30) {
           s.going = false;
@@ -520,5 +531,6 @@ SIMS["newtons-mountain"] = {
         if (s.t % 6 === 0 || !s.going) mark(s);
       }
     });
+    life4Lift(S);
   },
 };
