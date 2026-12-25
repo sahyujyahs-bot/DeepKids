@@ -96,8 +96,12 @@ const PNG = Buffer.from(
         .map((x) => x.title + "@" + x.at);
     const week = days.filter((d) => [1, 2, 3, 4, 5].includes(parse(d).getDay()) && has(d));
     // a lesson learnt on the Thursday before a weekend: that Saturday and Sunday offer the game
-    const sat = days.find((d) => parse(d).getDay() === 6);
-    S.log = [...(S.log || []), { date: addDays(sat, -2), key: u.k, subj: u.subj, kind: "lesson", title: u.title }];
+    const weekday = week.slice(0, 1).map(mine),
+      sat = days.find((d) => parse(d).getDay() === 6);
+    S.log = [
+      ...(S.log || []),
+      { date: addDays(sat, -2), key: u.k, subj: u.subj, kind: "lesson", n: 1, title: u.title },
+    ];
     render();
     const satPlan = mine(sat),
       sunPlan = mine(addDays(sat, 1)),
@@ -107,7 +111,7 @@ const PNG = Buffer.from(
       sun: sunPlan,
       mon: monPlan,
       eve: toMins(daySettings(first).eveAt),
-      weekday: week.slice(0, 1).map(mine),
+      weekday,
     };
   });
   console.log(JSON.stringify(r));

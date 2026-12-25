@@ -76,6 +76,7 @@ const out = [];
     "drawing keeps the words typed so far",
     (await p.inputValue('[data-idea="first"]')) === "They sleep in the mud until",
   );
+  await p.locator(".fxloop canvas.pad").scrollIntoViewIfNeeded();
   const c = await p.locator(".fxloop canvas.pad").boundingBox();
   await p.mouse.move(c.x + 40, c.y + 40);
   await p.mouse.down();
