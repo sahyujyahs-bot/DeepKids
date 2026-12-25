@@ -279,19 +279,21 @@ SIMS["sound-push-wave"] = {
     graph.add(curve, level);
     scene.add(dots, mine, skin, drum, graph);
     S.label("drum skin", [LEFT - 0.5, 1.75, 0], 0.7);
-    S.label("orange dot: one bit of air", [0, 2.3, 0], 1.4);
+    S.label("orange dot: one bit of air", [-1.4, 2.6, 0], 1.0);
+    S.label("blue dots: air", [4.3, 2.6, 0], 0.65);
     S.label("to your ear →", [LEFT + LEN - 0.9, -2.05, 0], 0.7);
-    const squeezed = S.label("squeezed", [0, 1.5, 0], 0.7),
-      stretched = S.label("stretched", [0, -1.5, 0], 0.7),
+    const squeezed = S.label("squeezed", [0, 1.55, 0], 0.55),
+      stretched = S.label("stretched", [0, -1.5, 0], 0.55),
       graphName = S.label("how squeezed the air is", [0, -3.8, 0], 1.2);
-    camera.position.set(-0.6, 0.4, 12.4);
+    camera.position.set(-0.6, 0.4, 14.5);
     S.orbit.target.set(-0.6, -0.5, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     const tell = () => {
       const metres = 343 / hz;
       S.say(
-        `Pitch: ${hz} hertz. The drum skin shakes ${hz} times each second, and each push squeezes the air next to it. The squeeze is handed along to your ear. Watch the orange bit of air: it only shakes back and forth where it is. The wave travels; the air does not. A higher pitch packs the squeezes closer. Louder makes each bit of air shake further. The squeezes travel at the same speed every time.${graphOn ? ` In real air these squeezes are about ${metres < 1 ? Math.round(metres * 100) + " centimetres" : metres.toFixed(1) + " metres"} apart (the wavelength) and move at about 343 metres a second.` : ""} (Slowed about ${SLOW} times. Real bits of air are far too small and too many to draw. They shake much less than this, and they also fly about on their own all the time.)${note}`,
+        `Pitch ${hz} hertz: the drum skin shakes ${hz} times a second and pushes squeezes along the air. Watch the orange dot: it only shakes in place. The wave travels; the air does not.${graphOn ? ` Squeezes are about ${metres < 1 ? Math.round(metres * 100) + " cm" : metres.toFixed(1) + " m"} apart.` : ""} (Slowed ${SLOW} times.)${note}`,
       );
     };
     S.slider("Pitch", [110, 440, 220, 10], " Hz", (v) => {
@@ -360,23 +362,25 @@ SIMS["beats-two-notes"] = {
     for (const m of [sum, top, bottom]) m.position.y = -1.3;
     inStep.position.y = outStep.position.y = 0.2;
     scene.add(one, two, sum, top, bottom, inStep, outStep);
-    S.label("note 1", [X0 - 1.5, 2.2, 0], 0.65);
-    S.label("note 2", [X0 - 1.5, 1.0, 0], 0.65);
-    S.label("both added", [X0 - 1.6, -1.3, 0], 0.65);
+    S.label("blue: note 1", [X0 - 2.3, 2.2, 0], 0.55);
+    S.label("pink: note 2", [X0 - 2.3, 1.0, 0], 0.55);
+    S.label("yellow: added", [X0 - 2.3, -1.3, 0], 0.55);
+    S.label("white: swell", [X1 - 0.6, -0.1, 0], 0.55);
     S.label("← one second →", [1, -3.5, 0], 0.7);
     const inName = S.label("in step: big", [0, 3.25, 0], 0.65),
       outName = S.label("out of step: cancel", [0, -2.85, 0], 1);
-    camera.position.set(0.2, 0, 12.2);
+    camera.position.set(0.2, 0, 14);
     S.orbit.target.set(0.2, 0, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     const tell = () => {
       const gap = Math.abs(f1 - f2);
       S.say(
         (gap
-          ? `Note 1 shakes ${f1} times a second and note 2 shakes ${f2} times. Where their crests arrive in step, they add to a bigger wave. Where a crest meets a trough, they cancel. So the two together swell and fade ${gap} ${gap === 1 ? "time" : "times"} each second: that is the gap between them (count the swells in the yellow line). These are called beats. The swelling is not a third sound: it is only the two notes added.`
-          : `Both notes shake ${f1} times a second, so they stay in step all the time. Together they make one steady, bigger wave: no swelling. Musicians tune two strings by listening for the beats to slow down and stop.`) +
-          ` (Drawn slow so that you can count. Real notes shake hundreds of times a second. The 🔊 button plays two real notes, 440 and ${440 + f2 - f1} hertz, with the same gap.)${note}`,
+          ? `Note 1 shakes ${f1} times a second, note 2 shakes ${f2}. Added (yellow), they swell and fade ${gap} ${gap === 1 ? "time" : "times"} a second: these are beats. Drawn slow so you can count.`
+          : `Both notes shake ${f1} times a second, so they stay in step: one steady, bigger wave and no beats.`) +
+          ` 🔊 plays 440 and ${440 + f2 - f1} hertz.${note}`,
       );
     };
     S.slider("Note 1", [20, 30, 24, 0.5], "", (v) => {
@@ -446,17 +450,19 @@ SIMS["standing-wave-string"] = {
     for (const m of [rope, top, bottom, hand, still]) m.position.y = -1.2;
     post.position.set(X0 + LEN + 0.12, -1.2, 0);
     scene.add(out, back, rope, top, bottom, hand, post, still);
-    S.label("wave going out →", [0, 3.3, 0], 0.85);
-    S.label("← wave bouncing back", [0, 0.4, 0], 1.05);
-    S.label("the rope: both added", [0, -3.0, 0], 1.05);
+    S.label("blue: wave going out →", [0, 3.3, 0], 1.0);
+    S.label("← pink: bouncing back", [0, 2.0, 0], 1.0);
+    S.label("yellow: the rope", [2.8, -3.1, 0], 0.8);
+    S.label("white lines: biggest swing", [-2.2, -3.1, 0], 1.0);
     S.label("hand", [X0 - 0.2, -0.5, 0], 0.6);
-    S.label("tied end", [X0 + LEN, 0.4, 0], 0.6);
+    S.label("tied end", [X0 + LEN, 0.9, 0], 0.5);
     const nodeName = S.label("still point (node)", [0, -2.2, 0], 0.8),
       bigName = S.label("biggest swing (antinode)", [0, -0.1, 0], 1.2);
-    camera.position.set(0, 0.3, 11.6);
+    camera.position.set(0, 0.3, 14);
     S.orbit.target.set(0, 0.3, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     const clock = waveClock(S, SLOW / 16);
     S.slider("Shakes a second", [1, 9, 4, 0.05], "", (v) => {
       freq = v;
@@ -475,11 +481,11 @@ SIMS["standing-wave-string"] = {
       bigName.position.y = -1.2 + Math.max(0.75, HAND * wavePhasorSize(sumAt(lam / 4)) + 0.35);
       S.say(
         (fits
-          ? `${loops} ${loops === 1 ? "loop fits" : "loops fit"} the rope exactly. Each wave that bounces back from the tied end meets the next shake in step, so the small shakes of the hand add up to a big swing. This is a standing wave: the red points stay still (nodes) and the places between them swing the most (antinodes).`
+          ? `${loops} ${loops === 1 ? "loop fits" : "loops fit"} the rope, so each bounce meets the next shake in step and the swing builds up. Red dots stay still (nodes).`
           : near
             ? `Nearly: the rope is starting to swing. Move a little until the loops fit exactly.`
-            : `No whole number of loops fits the rope now. The wave bouncing back is out of step with the next shake, so they do not build up, and the rope hardly moves.`) +
-          ` The rope swings big only at ${LOWEST}, ${LOWEST * 2}, ${LOWEST * 3}, ${LOWEST * 4} shakes a second: 1, 2, 3, 4 times its lowest note. These are its harmonics. A veena or sitar string does the same, hundreds of times a second. (Shown ${SLOW} times slower than life. The white lines mark how far the rope swings.)`,
+            : `No whole number of loops fits, so the bounced wave is out of step and the rope hardly moves.`) +
+          ` It swings big at ${LOWEST}, ${LOWEST * 2}, ${LOWEST * 3}, ${LOWEST * 4} shakes a second (harmonics), as a veena string does. Slowed ${SLOW} times.`,
       );
     });
     function sumAt(fromTiedEnd) {
@@ -549,32 +555,34 @@ SIMS["siren-rings"] = {
     van.scale.setScalar(1.3);
     jet.scale.setScalar(1.6);
     scene.add(ground, road, fronts, van, jet, you, ...edges);
+    S.label("blue rings: sound", [-5, 0.1, 2.6], 0.8);
+    S.label("road", [-6.5, 0.1, 0.2], 0.5);
     const name = S.label("ambulance", [0, 1.5, 0], 0.6),
-      ahead = S.label("", [0, 0.1, -1.7], 1.1),
-      behind = S.label("", [0, 0.1, -3], 1.1),
-      heard = S.label("", [YOU[0], 0.1, YOU[1] + 0.9], 1.1),
-      shock = S.label("edge of the cone: a shock wave", [0, 0.1, 2.2], 1.4);
-    camera.position.set(0, 10.5, 7.5);
+      ahead = S.label("", [0, 0.1, -3.2], 0.9),
+      behind = S.label("", [0, 0.1, -4.4], 0.9),
+      heard = S.label("", [YOU[0], 0.1, YOU[1] + 0.9], 0.9),
+      shock = S.label("cone edge: shock wave", [0, 0.1, 2.2], 1);
+    camera.position.set(0, 13, 9.5);
     S.orbit.target.set(0, 0, 0.2);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 22;
     S.orbit.maxPolarAngle = Math.PI * 0.45;
+    life4Lift(S);
     const clock = waveClock(S, EVERY);
     const tell = () => {
       const kmh = Math.round(mach * 343 * 3.6),
         front = Math.round(SIREN * waveDoppler(mach, 1)),
         rear = Math.round(SIREN * waveDoppler(mach, -1)),
-        left =
-          " (What the picture leaves out: real sound spreads as growing balls, not flat rings. Real squeezes from a siren are about half a metre apart and move at about 343 metres a second, so these are far too few and too slow. There is no wind, no echo, and no fading with distance here.)";
+        angle = Math.round((waveMachAngle(mach) * 180) / Math.PI);
       S.say(
         (mach === 0
-          ? `The siren stands still. Each ring is a squeeze of air spreading out. The rings are evenly spaced all round, so everyone hears the same note.`
+          ? `The siren stands still. Each ring is a squeeze of air spreading out evenly, so everyone hears the same note.`
           : mach < 1
-            ? `The siren never changes its note. But it moves on before sending the next ring, so in front the rings are bunched up: more reach your ear each second, and you hear a higher note. Behind, they are spread out: a lower note. As it passes you, the note drops.${numbers ? ` At ${kmh} km an hour a ${SIREN} hertz siren is heard as ${front} hertz in front and ${rear} hertz behind.` : ""} A real ambulance is slow next to sound (tap Ambulance): the bunching is small, but your ear catches it.`
+            ? `The siren's note never changes, but it moves on between rings: bunched in front (higher note), spread out behind (lower).${numbers ? ` At ${kmh} km an hour, ${SIREN} hertz is heard as ${front} in front, ${rear} behind.` : ""}`
             : mach === 1
-              ? `The siren moves exactly as fast as its own sound. No ring can get ahead: they all pile up at the nose into one wall of squeezed air.`
-              : `Faster than sound: a jet. The jet outruns its own rings, and their edges line up into a cone trailing behind. In front there is no sound yet. The edge of the cone is a shock wave: when it sweeps over you, you hear a boom. The boom is not one bang at the moment of "breaking the sound barrier". The cone follows the jet the whole way, and everyone it passes hears a boom.${numbers ? ` At ${mach} times the speed of sound (${kmh} km an hour) the cone's edge makes an angle of ${Math.round((waveMachAngle(mach) * 180) / Math.PI)}° with the path: the faster the jet, the narrower the cone.` : ""}`) +
-          left +
+              ? `The siren moves as fast as its sound, so no ring gets ahead: they pile up at the nose in one wall of squeezed air.`
+              : `The jet outruns its rings: their edges line up into a cone, a shock wave. Everyone it sweeps over hears a boom.${numbers ? ` At ${mach} times sound speed (${kmh} km an hour) the cone's edge is ${angle}° from the path.` : ""}`) +
+          ` Flat rings stand for balls of sound; not to scale.` +
           note,
       );
     };
@@ -633,8 +641,8 @@ SIMS["siren-rings"] = {
         pitch = got && waveDoppler(mach, (YOU[0] - got[0]) / Math.hypot(YOU[0] - got[0], YOU[1] - got[1]));
       fronts.userData.put(rings.map(([rx, rz, r]) => [rx, rz, r, 0.9 * (1 - r / MAX_R) + 0.1]));
       van.position.x = jet.position.x = name.position.x = x;
-      ahead.position.x = x + 2.4;
-      behind.position.x = x - 2.6;
+      ahead.position.x = x + 1.2;
+      behind.position.x = x - 1.2;
       ahead.userData.set(
         mach === 0 ? "same spacing as behind" : mach < 1 ? "bunched up: higher note" : "no sound here yet",
       );
@@ -664,7 +672,7 @@ SIMS["siren-rings"] = {
           e.rotation.y = side * mu;
           e.position.set(x - (Math.cos(mu) * len) / 2, 0.05, (side * Math.sin(mu) * len) / 2);
         });
-        shock.position.set(x - Math.cos(mu) * len * 0.9, 0.1, Math.sin(mu) * len * 0.9 + 0.7);
+        shock.position.set(x - Math.cos(mu) * len * 0.55, 0.1, Math.sin(mu) * len * 0.55 + 0.8);
       }
     });
   },
@@ -693,15 +701,18 @@ SIMS["two-point-ripples"] = {
     screen.rotation.x = Math.PI / 2;
     screen.position.set(0, 0.75, FAR);
     scene.add(tank, screen, ...points);
-    S.label("screen", [-SIZE / 2 + 0.7, 1.75, FAR], 0.6);
+    S.label("screen", [-SIZE / 2 + 0.7, 1.4, FAR], 0.6);
     const names = [S.label("point 1", [0, 0.3, NEAR + 0.9], 0.5), S.label("point 2", [0, 0.3, NEAR + 0.9], 0.5)],
-      bright = S.label("bright: in step", [0, 1.75, FAR], 0.75),
-      dark = S.label("dark: cancel", [0, 2.35, FAR], 0.6);
-    camera.position.set(0, 7.6, 9.2);
+      bright = S.label("bright: in step", [0, 0.25, FAR + 0.9], 0.6),
+      dark = S.label("dark: cancel", [0, 2.4, FAR], 0.6);
+    S.label("water ripples", [-2.6, 0.3, 0.3], 0.8);
+    const calmName = S.label("dark lines: calm water", [2.4, 0.3, -1.3], 1.2);
+    camera.position.set(0, 10, 12.5);
     S.orbit.target.set(0, 0, -0.4);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 22;
     S.orbit.maxPolarAngle = Math.PI * 0.47;
+    life4Lift(S);
     const clock = waveClock(S, 0.1);
     const set = () => {
       const lam = nm / 900, // the wavelength as drawn, in scene units
@@ -734,9 +745,9 @@ SIMS["two-point-ripples"] = {
       const apart = both && x < SIZE / 2 ? `about ${(2 * x).toFixed(1)} apart` : "too far apart to fit on the screen";
       S.say(
         (both
-          ? `Two points tap the water in step. Where crest meets crest the water rises higher. Where a crest meets a trough they cancel, and the water stays calm: look for the calm lines fanning out. On the screen that gives bright and dark bands, ${apart}. Bring the points closer, or make the wavelength longer (redder), and the bands spread out. The energy is not lost in the dark bands: it has gone to the bright ones.`
-          : `One point alone: rings spread out evenly, and the screen is lit smoothly with no bands. Bands need two waves that can add and cancel.`) +
-          ` Light does the same when one lamp shines through two thin openings. These bands showed Thomas Young, in 1801, that light acts as a wave. (Water ripples stand in for light here. Real light waves are far smaller: this one is ${nm} nanometres, so about ${Math.round(1e5 / nm) * 10} fit in a millimetre. Two separate torches make no bands, because their waves do not keep in step.)`,
+          ? `Two points tap the water in step: crest on crest rises, crest on trough cancels. The screen shows bright and dark bands, ${apart}. Thomas Young used this in 1801 to show light is a wave.`
+          : `One point alone: rings spread evenly and the screen is lit smoothly. Bands need two waves that can add and cancel.`) +
+          ` (Water stands in for light; real light waves are far smaller.)`,
       );
     };
     S.slider("Gap", [1, 3, 2, 0.1], "", (v) => {
@@ -752,8 +763,9 @@ SIMS["two-point-ripples"] = {
       both = on;
       set();
     });
+    calmName.visible = false;
     S.toggle("Show the calm lines", false, (on) => {
-      calmLines = on;
+      calmLines = calmName.visible = on;
     });
     S.frame(() => {
       const angle = WAVE_TAU * 0.6 * clock.t;

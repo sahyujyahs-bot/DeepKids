@@ -117,6 +117,13 @@ const mechText = (S, at, unit, rows, panel) => {
   };
 };
 
+// where a point of a turned group (x, y along its own flat side) is in the scene, for a name that rides on a lever
+const mechOn = (group, x, y, z = 0.6) => [
+  group.position.x + x * Math.cos(group.rotation.z) - y * Math.sin(group.rotation.z),
+  group.position.y + x * Math.sin(group.rotation.z) + y * Math.cos(group.rotation.z),
+  z,
+];
+
 // the worlds a pendulum can be taken to: how hard each one pulls (m/s²), and how its sky and ground look
 const PENDULUM_WORLDS = [
   { name: "Earth", g: 9.81, sky: 0x8cc4ea, ground: 0x6f9a52 },
@@ -205,12 +212,17 @@ SIMS["pendulum-lab"] = {
       }
       arc.geometry = new T.BufferGeometry().setFromPoints(pts);
     };
-    const yours = mechText(S, [0, -0.2, 0.6], 0.016, 1),
-      friend = mechText(S, [2.4, -0.2, 0.6], 0.016, 1),
-      hud = mechText(S, [-4.7, 7.1, 0.6], 0.0165, 3, true);
-    const worldTag = mechText(S, [3.6, 6.5, 0.6], 0.016, 2);
-    camera.position.set(0, 3.6, 10.2);
-    S.orbit.target.set(0, 3.2, 0);
+    const yours = mechText(S, [0, 3.65, 0.6], 0.02, 1),
+      friend = mechText(S, [2.4, 3.65, 0.6], 0.02, 1),
+      hud = mechText(S, [-4.7, 7.5, 0.6], 0.0205, 3, true);
+    const worldTag = mechText(S, [3.6, 6.4, 0.6], 0.02, 2);
+    S.label("Beam", [-3.4, 4.95, 0.4], 0.8);
+    S.label("Ground", [-4.2, 0.45, 1.6], 0.8);
+    S.label("white arc: the swing", [3.4, 0.9, 0.4], 1.2);
+    const stringName = S.label("String", [0, 0, 0.4], 0.7),
+      bobName = S.label("Bob (brass)", [0, 0, 0.7], 0.8);
+    camera.position.set(0, 3.1, 14.4);
+    S.orbit.target.set(0, 1.9, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 18;
     S.orbit.maxPolarAngle = Math.PI * 0.62;
@@ -229,12 +241,17 @@ SIMS["pendulum-lab"] = {
       stars.visible = cfg.world === 1;
       yours.sp.position.x = x;
       yours.set([`${cfg.len} m · ${cfg.coins} ${cfg.coins === 1 ? "coin" : "coins"}`]);
-      friend.set(cfg.twin ? ["Twin: 1 m"] : []);
+      friend.set(cfg.twin ? ["Teal twin: 1 m"] : []);
       worldTag.set([w.name, `gravity ${w.g}`]);
     };
     const turn = () => {
       main.group.rotation.z = p.th;
       twin.group.rotation.z = q.th;
+      const len = cfg.len * PEN_SCALE,
+        [sx, sy] = mechOn(main.group, 0, -len * 0.8),
+        [bx, by] = mechOn(main.group, 0, -len - 0.17 * Math.cbrt(cfg.coins) - 0.55);
+      stringName.position.set(sx + 0.9, sy, 0.4);
+      bobName.position.set(bx, by, 0.7);
     };
     const readout = () => {
       const lines = [];
@@ -274,23 +291,23 @@ SIMS["pendulum-lab"] = {
         w = PENDULUM_WORLDS[cfg.world];
       let t = "";
       if (what === "len")
-        t = `${cfg.len > prev.len ? "A longer" : "A shorter"} string (${cfg.len} m): one swing now takes ${s2(b)} seconds. Before it took ${s2(a)}. Longer string, slower swing.`;
+        t = `${cfg.len > prev.len ? "A longer" : "A shorter"} string (${cfg.len} m): one swing now takes ${s2(b)} seconds, before ${s2(a)}. Longer string, slower swing.`;
       else if (what === "coins")
-        t = `${cfg.coins} ${cfg.coins === 1 ? "coin" : "coins"} instead of ${prev.coins}: one swing takes ${s2(b)} seconds, the same as before. Weight does not change the time. Gravity pulls a heavy bob harder, but a heavy bob is also harder to move, and the two cancel. (A heavier bob does swing on a little longer, because the air slows it less.)`;
+        t = `${cfg.coins} ${cfg.coins === 1 ? "coin" : "coins"} instead of ${prev.coins}: one swing still takes ${s2(b)} seconds. Weight does not change the time. (A heavy bob swings on longer: air slows it less.)`;
       else if (what === "deg")
         t =
           cfg.deg <= 25 && prev.deg <= 25
             ? `Pulled back ${cfg.deg}° instead of ${prev.deg}°: one swing takes ${s2(b)} seconds, hardly different from ${s2(a)}. Small swings all take the same time.`
-            : `Pulled back ${cfg.deg}° instead of ${prev.deg}°: one swing takes ${b.toFixed(2)} seconds, before it took ${a.toFixed(2)}. A very wide swing takes a little longer. Galileo thought every swing took exactly the same time. Huygens found the small difference.`;
+            : `Pulled back ${cfg.deg}°: one swing takes ${b.toFixed(2)} seconds, before ${a.toFixed(2)}. Wide swings take a little longer, as Huygens found; Galileo thought all swings were equal.`;
       else if (what === "world")
         t =
           w.g < 9
-            ? `On ${w.at} gravity pulls less, so the bob falls back more slowly. One swing takes ${s2(b)} seconds (on Earth it takes ${s2(per({ ...cfg, world: 0 }))}).`
+            ? `On ${w.at} gravity pulls less, so one swing takes ${s2(b)} seconds (on Earth ${s2(per({ ...cfg, world: 0 }))}).`
             : w.name === "Earth"
               ? `Back on Earth: one swing takes ${s2(b)} seconds.`
-              : `At ${w.at} gravity is only a hair different from Earth's, so one swing takes ${b.toFixed(3)} seconds instead of ${per({ ...cfg, world: 0 }).toFixed(3)}. You cannot see that, but very careful clocks can.`;
+              : `At ${w.at} gravity is a hair different from Earth's: one swing takes ${b.toFixed(3)} seconds, not ${per({ ...cfg, world: 0 }).toFixed(3)}. Only careful clocks see that.`;
       else
-        t = `A ${cfg.len} m string: one swing takes about ${s2(b)} seconds. Change one thing at a time and watch the time. The white arc shows how far it swings.`;
+        t = `A ${cfg.len} m string: one swing takes about ${s2(b)} seconds. Change one thing at a time and watch the time.`;
       S.say(t);
       prev = { ...cfg };
     };
@@ -331,7 +348,7 @@ SIMS["pendulum-lab"] = {
         release();
         S.say(
           on
-            ? "The teal pendulum is a 1 m twin on Earth. Change one thing on yours. If it stays in step with the twin, that change did not alter the time."
+            ? "The teal pendulum is a 1 m twin on Earth. Change one thing on yours: if it stays in step, that change did not alter the time."
             : "The twin is gone.",
         );
       }
@@ -498,9 +515,11 @@ SIMS["lever-balance"] = {
       pg.add(bar, tag.sp);
       return { bar, tag };
     });
-    const hud = mechText(S, [-7.2, 0.3, 4], 0.0165, 4, true);
-    camera.position.set(0, 4.4, 17.5);
-    S.orbit.target.set(0, 2.2, 0);
+    const hud = mechText(S, [-6.2, 6.6, 4], 0.0185, 4, true),
+      fulcrumName = S.label("Fulcrum", [0, -0.8, 1.4], 1),
+      plankName = S.label("Plank", [0, 0, 0.6], 0.9);
+    camera.position.set(0, 1.8, 15.9);
+    S.orbit.target.set(0, 0.55, 0);
     S.orbit.minDistance = 9;
     S.orbit.maxDistance = 26;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
@@ -512,6 +531,7 @@ SIMS["lever-balance"] = {
         const { f, xR, mL, mR } = cfg;
         pg.position.set(f * SC, SEESAW_HEIGHT * SC, 0);
         fulcrum.position.x = f * SC;
+        fulcrumName.position.x = f * SC;
         plank.position.x = -f * SC;
         const seat = (x) => (x - f) * SC;
         kids.forEach((k, i) => {
@@ -528,13 +548,14 @@ SIMS["lever-balance"] = {
           b.bar.position.set(seat((x + f) / 2 + f - f), -0.14 * SC, 0.22 * SC);
           b.bar.position.x = ((x - f) / 2) * SC;
           b.tag.sp.position.set(((x - f) / 2) * SC, -0.42 * SC - 0.05, 0.22 * SC);
-          b.tag.set([`${k.role.toLowerCase()} arm ${dist(arm)}`]);
+          b.tag.set([`${k.role.toLowerCase()} arm (${["orange", "blue"][i]}) ${dist(arm)}`]);
         });
         say();
         readout();
       };
     const pose = () => {
       pg.rotation.z = -beam.a;
+      plankName.position.set(...mechOn(pg, -cfg.f * SC + 4.3, -0.7));
     };
     const readout = () => {
       const lines = [],
@@ -564,21 +585,21 @@ SIMS["lever-balance"] = {
         a = Math.abs(XL - f),
         b = Math.abs(xR - f),
         sum = turning(),
-        note = " (The plank is drawn weightless, to keep it simple.)";
+        note = " (Plank drawn weightless.)";
       let t;
       if ((XL - f) * (xR - f) > 0)
-        t = `Asha and Ravi are both on the same side of the fulcrum, so that side just goes down. A see-saw needs the fulcrum between them.`;
+        t = `Asha and Ravi sit on the same side of the fulcrum, so that side just goes down. The fulcrum must be between them.`;
       else if (Math.abs(sum) < 0.5)
         t =
           Math.abs(a - b) < 0.05
-            ? `Balanced! Both sit ${dist(a)} from the fulcrum and weigh the same, so neither side wins.`
+            ? `Balanced! Both sit ${dist(a)} from the fulcrum and weigh the same.`
             : b > a
-              ? `Balanced! Ravi sits further out (${dist(b)} against ${dist(a)}), so his lighter weight is enough. A longer arm needs less push.`
-              : `Balanced! Ravi sits closer (${dist(b)} against ${dist(a)}), so he has to weigh more than Asha. A shorter arm needs more push.`;
+              ? `Balanced! Ravi sits further out (${dist(b)} against ${dist(a)}), so his lighter weight is enough: a longer arm needs less push.`
+              : `Balanced! Ravi sits closer (${dist(b)} against ${dist(a)}), so he must weigh more than Asha: a shorter arm needs more push.`;
       else if (sum < 0)
-        t = `Asha goes down. Her weight, ${dist(a)} from the fulcrum, turns the plank more than Ravi does. To lift her, slide Ravi further out or move the fulcrum nearer to Asha. From where Ravi sits now he would need to weigh ${Math.round((mL * a) / b)} kg.`;
+        t = `Asha goes down: her weight, ${dist(a)} from the fulcrum, turns the plank more. Slide Ravi further out or the fulcrum nearer Asha. Ravi would need ${Math.round((mL * a) / b)} kg.`;
       else
-        t = `Ravi goes down. His weight, ${dist(b)} from the fulcrum, turns the plank more than Asha does. Slide him closer to the middle or move the fulcrum nearer to him.`;
+        t = `Ravi goes down: his weight, ${dist(b)} from the fulcrum, turns the plank more. Slide him closer to the middle or move the fulcrum nearer him.`;
       S.say(t + note);
     };
     const settle = () => {
@@ -648,14 +669,11 @@ SIMS["gears-turn"] = {
       },
       A = gear(0xe8821e),
       B = gear(0x2f6fd0),
-      nameA = mechText(S, [0, 0, 0.6], 0.016, 1),
-      nameB = mechText(S, [0, 0, 0.6], 0.016, 1),
-      hud = mechText(S, [0, 0, 0], 0.0165, 3, true),
+      nameA = mechText(S, [0, 0, 0.6], 0.018, 1),
+      nameB = mechText(S, [0, 0, 0.6], 0.018, 1),
+      handleName = S.label("Handle", [0, 0, 0.9], 0.8),
+      teethName = S.label("Teeth", [0, 0, 0.6], 0.8),
       radius = (n) => (n * GEAR_TOOTH) / 2;
-    // the numbers sit in a corner of the screen: the panel is a child of the camera
-    scene.add(camera);
-    camera.add(hud.sp);
-    hud.sp.position.set(-5.3, -1.7, -10);
     const backdrop = new T.Mesh(new T.PlaneGeometry(80, 40), new T.MeshBasicMaterial({ color: 0x1b2540 }));
     backdrop.position.z = -1;
     scene.add(backdrop);
@@ -669,26 +687,21 @@ SIMS["gears-turn"] = {
         const a = -cfg.turns * 2 * Math.PI;
         A.mesh.rotation.z = a;
         B.mesh.rotation.z = gearPartner(a, cfg.a, cfg.b);
-        hud.set(
-          cfg.numbers
-            ? [
-                `Gear A turned ${fmt(cfg.turns)} times`,
-                `Gear B turned ${fmt((cfg.turns * cfg.a) / cfg.b)} times`,
-                `Ratio: ${cfg.a} ÷ ${cfg.b} = ${fmt(cfg.a / cfg.b)}`,
-              ]
-            : [],
-        );
+        // the handle is the knob on gear A: its name rides round with it
+        const reach = radius(cfg.a) * 0.6;
+        handleName.position.set(A.mesh.position.x + Math.cos(a) * reach, Math.sin(a) * reach, 0.9);
+        if (cfg.numbers) say();
       },
       say = () => {
         const { a, b } = cfg;
         S.say(
-          `Gear A has ${a} teeth and gear B has ${b}. Turn A once and B turns ${fmt(a / b)} times, the other way round. ${
+          `Gear A has ${a} teeth, gear B has ${b}. Turn A once and B turns ${fmt(a / b)} times, the other way. ${
             b > a
-              ? "The bigger gear turns slower, but it turns with more strength."
+              ? "The bigger gear turns slower but stronger."
               : b < a
-                ? "The smaller gear turns faster, but with less strength."
-                : "Both are the same size, so they turn at the same speed."
-          } A gear that is bigger needs more teeth, because every tooth is the same size.`,
+                ? "The smaller gear turns faster but weaker."
+                : "Same size, same speed."
+          }${cfg.numbers ? ` A turned ${fmt(cfg.turns)} times, B ${fmt((cfg.turns * a) / b)}.` : ""}`,
         );
       },
       // draw both gears for the teeth counts, side by side, their teeth just fitting together
@@ -712,12 +725,14 @@ SIMS["gears-turn"] = {
         B.mesh.position.x = (ra + rb) / 2;
         nameA.sp.position.set(A.mesh.position.x, ra + 0.9, 0.6);
         nameB.sp.position.set(B.mesh.position.x, rb + 0.9, 0.6);
+        teethName.position.set(B.mesh.position.x + rb * 0.72, -rb * 0.72 - 0.3, 0.6);
         nameA.set([`A: ${a} teeth ↻`]);
         nameB.set([`B: ${b} teeth ↺`]);
-        // far enough back to see both whole; the child's own turn of the view is kept
-        const need = Math.max(9, (Math.max(ra, rb) + 1.6) * 2.4, (ra + rb + Math.max(ra, rb)) * 1.05);
-        S.orbit.target.set(0, 0.6, 0);
-        if (!built) camera.position.set(1.2, 2, need);
+        // far enough back to see both whole, with the gears kept in the top of the picture; the child's own turn of the
+        // view is kept
+        const need = Math.max(11, (Math.max(ra, rb) + 1.6) * 3.2, (ra + rb + Math.max(ra, rb)) * 1.05);
+        S.orbit.target.set(0, Math.max(ra, rb) + 1.5 - 0.4 * need, 0);
+        if (!built) camera.position.set(1.2, S.orbit.target.y + 1.4, need);
         else if (camera.position.distanceTo(S.orbit.target) < need)
           camera.position.sub(S.orbit.target).setLength(need).add(S.orbit.target);
         pose();
@@ -749,7 +764,7 @@ SIMS["gears-turn"] = {
     ]);
     S.toggle("Show the numbers", false, (on) => {
       cfg.numbers = on;
-      if (built) pose();
+      if (built) say();
     });
     built = true;
     build();
@@ -763,9 +778,9 @@ SIMS["gears-turn"] = {
 const LEVER_HEIGHT = 0.9; // how high the fulcrum is, in metres
 const LEVER_FAMILIES = [
   "",
-  "First family: the fulcrum is in the middle, like a see-saw or scissors.",
-  "Second family: the load is in the middle, like a wheelbarrow or a nutcracker.",
-  "Third family: the effort is in the middle, like tongs (chimta) or a broom.",
+  "First family: fulcrum in the middle, like a see-saw or scissors.",
+  "Second family: load in the middle, like a wheelbarrow or nutcracker.",
+  "Third family: effort in the middle, like tongs (chimta) or a broom.",
 ];
 SIMS["lever-families"] = {
   title: "Three families of levers",
@@ -801,19 +816,20 @@ SIMS["lever-families"] = {
         pg.add(bar);
         return bar;
       }),
-      arms = mechText(S, [-5.3, 4.0, -10], 0.0165, 2, true),
-      hud = mechText(S, [-5.3, -1.5, -10], 0.0165, 3, true);
+      armTags = [0, 1].map(() => mechText(S, [0, 0, 0], 0.016, 1)),
+      hud = mechText(S, [0, 0, 0], 0.0165, 3, true),
+      fulcrumName = S.label("Fulcrum", [0, -0.8, 1.4], 1),
+      leverName = S.label("Lever", [0, 0, 0.6], 0.9);
     fulcrum.scale.setScalar(SC);
     fulcrum.position.set(0, 0, -0.25 * SC);
     sack.scale.set(1, 0.8, 0.9);
     knot.position.y = 0.22 * SC;
     sack.add(knot);
     hand.add(fist, wrist, shaft, head);
-    pg.add(plank, sack, hand, loadTag.sp, handTag.sp);
-    scene.add(fulcrum, pg, camera);
-    camera.add(hud.sp, arms.sp);
-    camera.position.set(0, 3.6, 16);
-    S.orbit.target.set(0, 1.9, 0);
+    pg.add(plank, sack, hand, loadTag.sp, handTag.sp, ...armTags.map((a) => a.sp));
+    scene.add(fulcrum, pg);
+    camera.position.set(0, 1.9, 15.9);
+    S.orbit.target.set(0, 0.55, 0);
     S.orbit.minDistance = 9;
     S.orbit.maxDistance = 26;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
@@ -833,9 +849,11 @@ SIMS["lever-families"] = {
           top = 0.045 * SC;
         pg.position.set(f * SC, LEVER_HEIGHT * SC, 0);
         fulcrum.position.x = f * SC;
+        fulcrumName.position.x = f * SC;
         plank.position.x = -f * SC;
         // the plank turns so that the load side goes up
         pg.rotation.z = (xl >= f ? 1 : -1) * ((lift * Math.PI) / 180);
+        leverName.position.set(...mechOn(pg, ((xl + xe) / 2 - f) * SC, 0.75));
         sack.position.set(seat(xl), top + 0.16 * SC, 0);
         sack.scale.setScalar(Math.cbrt(load / 30));
         sack.scale.y *= 0.8;
@@ -850,14 +868,17 @@ SIMS["lever-families"] = {
         head.position.set(0.11 * SC, tail + way * len + way * 0.05 * SC, 0.1 * SC);
         head.rotation.z = down ? Math.PI : 0;
         loadTag.sp.position.set(seat(xl), top + 0.62 * SC, 0);
-        handTag.sp.position.set(seat(xe), hand.position.y - way * (0.62 * SC), 0);
+        handTag.sp.position.set(seat(xe), down ? hand.position.y - way * (0.62 * SC) : top + 1.0 * SC, 0);
         loadTag.set([`Load ${load} kg`]);
-        handTag.set([Number.isFinite(need) ? `Push ${kg(need)}` : "No push is enough"]);
+        handTag.set([Number.isFinite(need) ? `Push ${kg(need)} (red)` : "No push is enough"]);
         [dl, dh].forEach((d, i) => {
           armBars[i].scale.x = Math.max(0.001, d * SC);
           armBars[i].position.set((((i ? xe : xl) - f) / 2) * SC, -0.12 * SC, 0.22 * SC);
         });
-        arms.set([`Load arm (orange): ${dist(dl)}`, `Effort arm (blue): ${dist(dh)}`]);
+        [dl, dh].forEach((d, i) => {
+          armTags[i].sp.position.set((((i ? xe : xl) - f) / 2) * SC, -0.42 * SC - 0.05 - i * 0.7, 0.22 * SC);
+          armTags[i].set([`${i ? "effort" : "load"} arm (${i ? "blue" : "orange"}) ${dist(d)}`]);
+        });
         const s = Math.sin((lift * Math.PI) / 180);
         hud.set(
           cfg.numbers
@@ -873,11 +894,11 @@ SIMS["lever-families"] = {
             !Number.isFinite(need)
               ? "The hand is on the fulcrum, so it cannot turn the lever."
               : need < load - 0.05
-                ? `To lift ${load} kg the hand needs a push of only ${kg(need)}, because its arm is longer than the load's. The hand moves further than the load.`
+                ? `To lift ${load} kg the hand needs only ${kg(need)}, because its arm is longer. The hand moves further than the load.`
                 : need > load + 0.05
-                  ? `The hand has to push harder (${kg(need)}) than the load weighs, because its arm is shorter. But the load moves further and faster than the hand, like the end of a broom.`
-                  : `The arms are the same length, so the push equals the load: it only changes the direction.`
-          } Drag "Lift it" to see how far each end moves. (A weightless bar; no rubbing.)`,
+                  ? `The hand must push harder (${kg(need)}) than the load weighs, because its arm is shorter. But the load moves further and faster.`
+                  : `The arms are equal, so the push equals the load: it only changes direction.`
+          } Drag "Lift it" to see.`,
         );
       };
     let ready = false;

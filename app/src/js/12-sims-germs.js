@@ -85,7 +85,8 @@ SIMS["virus-up-close"] = {
       spikeM = lifeMat(T, 0xe05a7a),
       dnaM = lifeMat(T, 0xfff3b0, 1, { emissive: 0x887733 }),
       tailM = lifeMat(T, 0x8a7fd4);
-    camera.position.set(0, 0.6, 7.4);
+    camera.position.set(0, -0.6, 8.6);
+    orbit.target.set(0, -1.2, 0);
     orbit.minDistance = 4;
     orbit.maxDistance = 11;
     orbit.autoRotate = !S.calm;
@@ -163,7 +164,7 @@ SIMS["virus-up-close"] = {
         tag: "RNA instructions",
         job: "Instructions that tell a cell how to build more virus parts. Flu keeps its RNA in eight pieces. A virus has almost nothing else.",
         objs: [fluRna],
-        at: [0, -2.1, 0],
+        at: [0, -1.9, 0],
         rank: 9,
       },
       {
@@ -281,8 +282,8 @@ SIMS["virus-takeover"] = {
     let fit = true,
       target = 0,
       p = 0;
-    camera.position.set(1.4, 1.6, 9.2);
-    orbit.target.set(1.2, 0, 0);
+    camera.position.set(1.4, 0.3, 9.2);
+    orbit.target.set(1.2, -1.3, 0);
     orbit.minDistance = 6;
     orbit.maxDistance = 13;
     S.sun.position.set(3, 6, 8);
@@ -345,6 +346,9 @@ SIMS["virus-takeover"] = {
     v.spike.transparent = true;
     scene.add(v.g, strand);
     S.label("Cell", [-1.5, 2.1, 0], 0.5);
+    S.label("Cell's skin", [0.4, 2.75, 0], 0.5);
+    const labRna = S.label("Instructions", [1.1, 1.0, 0], 0.45),
+      labParts = S.label("New parts", [-0.2, 1.7, 0], 0.45);
     const labRec = S.label("Receptors", [3.0, -1.2, 0], 0.5),
       labVir = S.label("Virus", [4.7, 2.3, 0], 0.5),
       labRibo = S.label("Cell's tools", [-0.6, -1.5, 0], 0.45);
@@ -402,6 +406,8 @@ SIMS["virus-takeover"] = {
       labVir.position.set(at[0], at[1] + 0.75, at[2]);
       labRec.visible = p < 2;
       labRibo.visible = fit && p >= 3.6;
+      labRna.visible = strand.visible && p < 3.7;
+      labParts.visible = fit && build > 0.3;
       labVir.userData.set("Virus");
       if (fit && p >= 5.3) {
         labVir.visible = true;
@@ -412,15 +418,15 @@ SIMS["virus-takeover"] = {
     const words = () => {
       const s = Math.round(target);
       if (!fit && s >= 1)
-        return "The spikes do not fit these receptors. The virus bumps and drifts away. Nothing is copied here. Many viruses fit only some cells.";
+        return "The spikes do not fit these receptors. The virus drifts away and nothing is copied. Many viruses fit only some cells.";
       return [
-        "A virus drifts near a cell. Viruses cannot make copies alone: they need a cell's tools. Not to scale: the cell is really about 200 times wider.",
+        "A virus drifts near a cell. It cannot copy itself: it needs a cell's tools. Not to scale: the cell is really about 200 times wider.",
         "Stick: the spikes (keys) fit the receptors (locks) on the cell's skin.",
         "Enter: the cell takes the virus in.",
         "Uncoat: the coat opens and the instructions come out.",
-        "Read: the cell's own tools read the instructions, as they read the cell's own. They build coat parts and copies of the instructions.",
-        "Assemble: the new parts click together into new viruses. No builder guides them.",
-        "Leave: some push out through the skin, others leave when the cell bursts. One cell makes hundreds, drawn here as 4.",
+        "Read: the cell's own tools read the instructions and build new coat parts and copies of them.",
+        "Assemble: the new parts click together into new viruses, with no builder guiding them.",
+        "Leave: new viruses push out or burst the cell. One cell makes hundreds; here, 4.",
       ][s];
     };
     S.slider("Step", [0, 6, 0, 1], "", (x) => {
@@ -449,7 +455,7 @@ SIMS["virus-change"] = {
   run(S) {
     const { T, scene, camera, orbit } = S,
       W = 8.6,
-      spot = (g, i) => [((i + 0.5) / GERM_ROUNDS[g].length - 0.5) * W, 2.3 - g * 1.65, 0],
+      spot = (g, i) => [((i + 0.5) / GERM_ROUNDS[g].length - 0.5) * W, 2.0 - g * 1.4, 0],
       rows = GERM_ROUNDS.map((row, g) => ({
         nodes: row.map((kind, i) => {
           const at = spot(g, i),
@@ -482,10 +488,10 @@ SIMS["virus-change"] = {
             ? new T.LineSegments(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0x8aa0d0 }))
             : null,
       }));
-    camera.position.set(0, 0.4, 8.8);
-    orbit.target.set(0, 0.2, 0);
-    orbit.minDistance = 6;
-    orbit.maxDistance = 14;
+    camera.position.set(0, -1.6, 11.5);
+    orbit.target.set(0, -1.8, 0);
+    orbit.minDistance = 8;
+    orbit.maxDistance = 16;
     orbit.minAzimuthAngle = -0.7;
     orbit.maxAzimuthAngle = 0.7;
     S.sun.position.set(2, 4, 8);
@@ -500,14 +506,18 @@ SIMS["virus-change"] = {
       row.lines.geometry.setAttribute("position", new T.Float32BufferAttribute(pts, 3));
       scene.add(row.lines);
     });
-    S.label("First virus", [0, 2.95, 0], 0.5);
+    S.label("First virus", [0, 2.75, 0], 0.75);
+    const ringName = S.label("green ring: body knows it", [3.0, 2.0, 0], 0.8),
+      copyName = S.label("copy", [0, 1.1, 0], 0.55),
+      failName = S.label("faded: failed copy", [-2.3, -2.9, 0], 0.7),
+      newName = S.label("new spike shape", [3.3, 0.6, 0], 0.7);
     let round = 2,
       known = true;
     const words = [
-      "One virus with a cone-shaped spike. The body's defences know this shape: a green ring marks the viruses they know.",
-      "Inside a cell, each virus is copied. Copying makes small slips. One copy now has a ball on its spike.",
-      "More copies, more slips. The defences know the cone, so they are slower to notice the new shapes.",
-      "Faded copies were spoiled by a slip and fail. Copies the defences know less well can spread. Nothing is planned. This is why flu vaccines are made new each year.",
+      "One virus with a cone-shaped spike. The body's defences know this shape: green rings mark viruses they know.",
+      "Inside a cell, each virus is copied, with small slips. One copy now has a ball on its spike.",
+      "More copies, more slips. The defences know the cone, so they are slower to notice new shapes.",
+      "Faded copies failed from a slip. Those the defences know less well can spread. Nothing is planned; this is why flu vaccines are renewed each year.",
     ];
     const show = () => {
       rows.forEach((row, g) => {
@@ -520,6 +530,10 @@ SIMS["virus-change"] = {
         });
         if (row.lines) row.lines.visible = on;
       });
+      ringName.visible = known;
+      copyName.visible = round > 0;
+      failName.visible = round === 3;
+      newName.visible = round > 0;
       S.say(words[round]);
     };
     S.slider("Rounds of copying", [0, 3, 2, 1], "", (v) => {
@@ -612,18 +626,20 @@ SIMS["cyclone-track"] = {
       s.position.set(x, 0.02, z);
       scene.add(s);
     }
-    camera.position.set(0.8, 13, 7.6);
-    orbit.target.set(0.8, 0, -0.3);
+    camera.position.set(0.8, 13, 9.8);
+    orbit.target.set(0.8, 0, 1.9);
     orbit.minDistance = 8;
     orbit.maxDistance = 18;
     orbit.maxPolarAngle = 1.2;
     S.sun.position.set(2, 10, 3);
-    const labEye = S.label("Eye: calm", [0, 0.5, 0], 0.75),
-      labWarn = S.label("Green", [3.6, 0.2, -4.0], 0.85);
-    S.label("India", [-4.4, 0.2, -1.3], 0.9);
-    S.label("Bay of Bengal", [4.2, 0.2, 3.6], 0.8);
-    S.label("Odisha", [-1.9, 0.2, -3.5], 0.75);
-    S.label("Shelters", [-1.9, 0.2, -1.5], 0.65);
+    const labEye = S.label("Eye: calm", [0, 0.5, 0], 1.0),
+      labWarn = S.label("Green", [3.6, 0.2, -4.0], 1.3);
+    S.label("India", [-4.4, 0.2, -1.3], 1.4);
+    S.label("Bay of Bengal", [4.2, 0.2, 3.6], 1.2);
+    S.label("Odisha", [-1.9, 0.2, -3.5], 1.2);
+    S.label("Shelters", [-1.9, 0.2, -1.5], 1.0);
+    S.label("dots: storm path", [6.3, 0.2, 0.0], 0.9);
+    const labStorm = S.label("white: storm", [0, 0.5, 0], 1.0);
     let day = 2,
       warm = 29,
       story = false,
@@ -651,17 +667,17 @@ SIMS["cyclone-track"] = {
     };
     const words = () => {
       if (story)
-        return "Odisha 1999: a super cyclone, and about 10,000 people died. 2013: Phailin, also very strong, and fewer than 50 died. More than ten lakh people moved to safety in time.";
+        return "Odisha 1999: a super cyclone, and about 10,000 people died. 2013: Phailin, also very strong, and fewer than 50 died. More than ten lakh people reached safety in time.";
       const stage =
         warm < 26.5 && day < 4
-          ? "The sea is too cool, under about 26.5 °C. The storm cannot get enough energy to grow."
+          ? "The sea is too cool (under about 26.5 °C): the storm cannot grow."
           : day < 1
-            ? "A storm grows over warm sea water, which gives it energy. This path is made up to learn, not a forecast."
+            ? "A storm grows over warm sea water. This path is made up, not a forecast."
             : day < 4
               ? eye > 0
-                ? "Wind spirals in, anticlockwise, round a calm eye. Wind, rain and a storm surge are coming."
+                ? "Wind spirals in, anticlockwise, round a calm eye, bringing rain and a storm surge."
                 : "The storm is still weak, so no calm eye yet."
-              : "It crosses the coast. Away from warm water it weakens, but rain can go on.";
+              : "It crosses the coast and weakens, but rain can go on.";
       return `${stage} ${cycloneWarning(day, strength > 0.4)}`;
     };
     const update = () => {
@@ -672,6 +688,7 @@ SIMS["cyclone-track"] = {
       spin.position.set(c.x, 0.05, c.z);
       labEye.position.set(c.x + radius * 0.6 + 0.9, 0.9, c.z + radius * 0.9);
       labEye.visible = eye > 0;
+      labStorm.position.set(c.x - radius * 0.8, 0.9, c.z + radius + 1.0);
       labWarn.userData.set(cycloneWarning(day, strength > 0.4).split(":")[0]);
       dots.forEach((d, i) => (d.material = i / 2 <= day ? dotsHere : dotsLater));
       dirty = true;
@@ -740,8 +757,8 @@ SIMS["storm-surge"] = {
       water = null,
       reach = 0,
       shown = 0;
-    camera.position.set(2.4, 7, 18.5);
-    orbit.target.set(2.4, 2.2, 0);
+    camera.position.set(2.4, 5.4, 21.3);
+    orbit.target.set(2.4, 0.6, 0);
     orbit.minDistance = 10;
     orbit.maxDistance = 24;
     orbit.maxPolarAngle = 1.6;
@@ -779,11 +796,13 @@ SIMS["storm-surge"] = {
       );
     }
     scene.add(trees);
-    S.label("Sea", [-6.0, 0.6, 2.2], 0.8);
-    S.label("Village", [5.0, 4.0, 1.4], 0.8);
-    S.label("Cyclone shelter", [9.4, 7.8, 0], 0.7);
-    const labMan = S.label("Mangroves", [1.2, 3.0, 1.2], 0.7),
-      labSurge = S.label("Surge", [-3.5, 5, 0], 0.8);
+    S.label("Sea", [-6.0, 0.6, 2.2], 1.4);
+    S.label("Land", [4, -0.7, 2.4], 1.3);
+    const labPeople = S.label("People", [0, 0, 0], 1.1);
+    S.label("Village", [5.0, 4.0, 1.4], 1.4);
+    S.label("Cyclone shelter", [9.0, 8.3, 0], 1.2);
+    const labMan = S.label("Mangroves", [1.2, 3.0, 1.2], 1.2),
+      labSurge = S.label("Surge", [-3.5, 5, 0], 1.4);
     // the water: the sea raised by the surge, spilling inland as far as the land is lower than the water;
     // mangroves slow it, so inland it is lower (they cannot stop a very high one)
     const buildWater = () => {
@@ -810,17 +829,17 @@ SIMS["storm-surge"] = {
     const words = () => {
       const flooded = reach > 3;
       if (walk)
-        return "A warning came, so families walked to the cyclone shelter before the surge. The shelter stands on pillars above the water. After 1999, Odisha built hundreds, and in 2013 fewer than 50 people died.";
+        return "A warning came, so families walked to the cyclone shelter before the surge. After 1999 Odisha built hundreds; in 2013 fewer than 50 people died.";
       return flooded
-        ? `${groves ? "Mangroves slow the surge, so it is lower inland. " : ""}The sea rises ${+H.toFixed(1)} m and floods the village. Without a warning, people are still at home. Heights are drawn taller than they really are.`
-        : "The surge stays near the shore. Slide the sea higher and see when it reaches the village. Heights are drawn taller than they really are.";
+        ? `${groves ? "Mangroves slow the surge, so it is lower inland. " : ""}The sea rises ${+H.toFixed(1)} m and floods the village. Heights are drawn taller than real.`
+        : "The surge stays near the shore. Slide the sea higher to see when it reaches the village. Heights are drawn taller than real.";
     };
     const refresh = () => {
       buildWater();
       trees.visible = groves;
       labMan.visible = groves;
       labSurge.userData.set(`Surge ${+H.toFixed(1)} m`);
-      labSurge.position.set(-3.5, H + 0.8, 0);
+      labSurge.position.set(-3.5, H + 1.0, 0);
       S.say(words());
     };
     S.slider("Surge height", [0, 5, H, 0.25], " m", (v) => {
@@ -844,6 +863,7 @@ SIMS["storm-surge"] = {
           y = simMix(surgeLand(f.home), shelterY + 0.2, simSpan(shown, 0.7, 1));
         f.g.position.set(x, shown > 0.7 ? y : surgeLand(x), simMix(f.z, 0.85, shown));
       }
+      labPeople.position.set(folk[0].g.position.x, folk[0].g.position.y + 1.4, 0.8);
     });
   },
 };

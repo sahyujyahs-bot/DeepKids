@@ -124,6 +124,15 @@ function plantFlower(T, { petalColor = 0xd8274b, petals = 5, stamens = 8, styleH
   return api;
 }
 
+// name tags made for a near view get bigger when the view has to be further back, so they stay readable
+const plantBigTags = (S, k) =>
+  S.scene.children
+    .filter((o) => o.userData.set)
+    .forEach((tag) => {
+      tag.scale.multiplyScalar(k);
+      tag.userData.tw *= k;
+    });
+
 // ---------------------------------------------------------------------------------------------------------------------
 SIMS["whole-plant"] = {
   title: "Meet a whole plant",
@@ -362,36 +371,42 @@ SIMS["whole-plant"] = {
         name: "Water tubes",
         job: "Water goes up from the roots through these tubes (xylem) all the way to the leaves.",
         objs: [water],
-        at: [2.35, 3.65, 0.3],
+        at: [3.9, 3.0, 0.3],
       },
       {
         id: "sugar",
         name: "Sugar tubes",
         job: "The sugar made in the leaves goes round through these tubes (phloem), to the roots, the flower and the fruit: wherever it is needed.",
         objs: [sugar],
-        at: [2.35, 1.5, 0.3],
+        at: [3.9, 2.0, 0.3],
       },
     ];
     let sliceOn = true;
-    const base = ["roots", "stem", "leaf", "flower", "fruit", "seed"],
+    const soilName = S.label("Soil", [-2.1, -0.4, 0.95], 0.6),
+      sliceName = S.label("Slice of stem", [2.35, 3.9, 0.3], 0.45),
+      waterDots = S.label("blue dots: water", [4.0, 1.4, 0.3], 0.4),
+      sugarDots = S.label("orange dots: sugar", [4.0, 0.9, 0.3], 0.4),
+      base = ["roots", "stem", "leaf", "flower", "fruit", "seed"],
       viewer = labelledViewer(S, parts, () =>
         sliceOn
-          ? "Beside the plant is a slice through the stem, big. The blue dots are water going up the water tubes. The orange dots are sugar going round the sugar tubes. Tap a part."
-          : "A tomato plant. Tap a part, or pick one below, to see its job. Turn the plant by dragging.",
+          ? "Beside the plant is a slice of the stem, drawn big. Blue dots: water going up. Orange dots: sugar going round. Tap a part."
+          : "A tomato plant. Tap a part, or pick one below, to see its job. Drag to turn it.",
       );
-    S.orbit.target.set(0, 0.7, 0);
+    S.orbit.target.set(0, -0.4, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 16;
-    camera.position.set(0, 1.2, 9.4);
+    camera.position.set(0, 0.1, 11.5);
+    plantBigTags(S, 1.3);
     const showSlice = (on) => {
       sliceOn = on;
       slice.visible = flowW.obj.visible = flowS.obj.visible = on;
+      sliceName.visible = waterDots.visible = sugarDots.visible = on;
       flowW.count(on ? 36 : 0);
       flowS.count(on ? 36 : 0);
       viewer.only(on ? [...base, "water", "sugar"] : base);
     };
     S.toggle("Slice the stem", true, showSlice);
-    S.toggle("Show the soil", true, (on) => (soil.visible = on));
+    S.toggle("Show the soil", true, (on) => (soil.visible = soilName.visible = on));
     S.slider(
       "Turn the plant",
       [-180, 180, 20, 5],
@@ -413,10 +428,10 @@ SIMS["flower-parts"] = {
     scene.add(flower.group);
     S.sun.position.set(2, 6, 7);
     S.ambient.intensity = 1.4;
-    S.orbit.target.set(0, 0.7 * F, 0);
+    S.orbit.target.set(0, 0.25 * F, 0);
     S.orbit.minDistance = 2.5 * F;
     S.orbit.maxDistance = 8 * F;
-    camera.position.set(0, 1.0 * F, 3.7 * F);
+    camera.position.set(0, 0.5 * F, 4.4 * F);
     let kind = "both";
     const all = {
         both: ["sepal", "petal", "stamen", "stigma", "style", "ovary", "ovule"],
@@ -425,11 +440,11 @@ SIMS["flower-parts"] = {
       },
       idle = () =>
         ({
-          both: "A hibiscus flower. It has both parts: stamens that make pollen and a carpel that makes seeds. Tap a part, or pick one below.",
+          both: "A hibiscus flower with both parts: stamens make pollen, the carpel makes seeds. Tap a part, or pick one below.",
           stamens:
-            "A flower with stamens only. A pumpkin vine opens many of these. They make pollen, but a flower with no carpel can never make a pumpkin. Papaya is different: some trees have only flowers like this, and other trees only the carpel kind.",
+            "Stamens only, like many pumpkin flowers: they make pollen but cannot make a pumpkin. Papaya has whole trees with only this kind.",
           carpel:
-            "A flower with a carpel only. The same pumpkin vine opens a few of these. Only a flower with an ovary can become a pumpkin, and only after pollen reaches its stigma. (In a real pumpkin the ovary is under the petals; it is drawn inside like the others.)",
+            "A carpel only, like a few pumpkin flowers. Only a flower with an ovary can become a pumpkin, after pollen reaches its stigma. (Really the ovary sits under the petals.)",
         })[kind],
       viewer = labelledViewer(
         S,
@@ -601,7 +616,7 @@ SIMS["pollination-journey"] = {
     scene.add(tube);
     // where the bee is, over time (time 0 to 100): arrive, collect, fly across, touch the stigma, leave
     const keys = [
-        [0, -4.4, 3.6, 1.4],
+        [0, -3.3, 3.0, 1.0],
         [8, posA[0] + 0.1, posA[1] + 1.35, 0.3],
         [24, posA[0] - 0.05, posA[1] + 1.25, 0.1],
         [38, stigmaB[0] - 0.05, stigmaB[1] + 0.3, 0.3],
@@ -619,31 +634,36 @@ SIMS["pollination-journey"] = {
         return p0.map((v, k) => v + (p1[k] - v) * u);
       },
       lbl = {
-        anther: S.label("Anther: pollen", [posA[0] - 0.3, posA[1] + 1.7, 0.2], 0.4),
-        stigma: S.label("Stigma", [posB[0] + 0.75, stigmaB[1] + 0.3, 0.2], 0.4),
-        tube: S.label("Pollen tube", [posB[0] + 0.95, posB[1] + 0.85, 0.2], 0.4),
-        ovule: S.label("Ovule", [posB[0] + 1.0, posB[1] + 0.3, 0.2], 0.4),
-        ovary: S.label("Ovary", [posB[0] - 1.05, posB[1] + 0.1, 0.2], 0.4),
+        anther: S.label("Anther: pollen", [posA[0] - 0.3, posA[1] + 1.7, 0.2], 0.5),
+        stigma: S.label("Stigma", [posB[0] + 0.75, stigmaB[1] + 0.3, 0.2], 0.5),
+        tube: S.label("Pollen tube", [posB[0] + 0.95, posB[1] + 0.85, 0.2], 0.5),
+        ovule: S.label("Ovule", [posB[0] + 1.0, posB[1] + 0.3, 0.2], 0.5),
+        ovary: S.label("Ovary", [posB[0] - 1.05, posB[1] + 0.1, 0.2], 0.5),
+        bee: S.label("Bee", [0, 0, 0.4], 0.6),
+        pollen: S.label("yellow dots: pollen", [0, 0, 0.4], 0.5),
+        flowerA: S.label("Flower 1", [posA[0], -0.4, 0.3], 0.6),
+        flowerB: S.label("Flower 2 (cut)", [posB[0], -0.4, 0.3], 0.55),
+        petals: S.label("Petals", [posA[0] - 1.05, posA[1] + 0.75, 0.2], 0.5),
       };
     let names = true,
       playing = false,
       time = 0;
     const words = (tm) =>
       tm < 8
-        ? "A bee flies towards a flower. She is looking for food for herself and her young: sweet nectar and pollen. She is not doing a job for the flower. (The bee is drawn much bigger than in real life.)"
+        ? "A bee flies to a flower, looking for food for herself and her young: nectar and pollen. (The bee is drawn much too big.)"
         : tm < 24
-          ? "She grabs the anthers and pollen sticks to her hairy body. She is busy collecting food, and has no idea she is carrying pollen."
+          ? "She grabs the anthers and pollen sticks to her hairy body. She is only collecting food; she does not know she carries pollen."
           : tm < 38
-            ? "She flies to another flower of the same kind. Many plants can only make seeds with pollen from another plant of their kind."
+            ? "She flies to another flower of the same kind. Many plants make seeds only with pollen from another plant of their kind."
             : tm < 46
-              ? "Some pollen rubs off her body on to the sticky stigma. This is pollination: pollen carried from an anther to a stigma."
+              ? "Some pollen rubs off on the sticky stigma. This is pollination: pollen carried from an anther to a stigma."
               : tm < 54
-                ? "The bee goes on to other flowers, still collecting food. The flower's work is only just starting."
+                ? "The bee goes on collecting food. The flower's work is only just starting."
                 : tm < 84
-                  ? "A pollen grain on the stigma grows a thin tube down the style. It follows chemical signals from an ovule, so it does not go in a straight chute. In real life the tube is much longer than the grain."
+                  ? "The pollen grain grows a thin tube down the style, following chemical signals from an ovule. (Real tubes are much longer than the grain.)"
                   : tm < 96
-                    ? "A male cell goes down the tube and joins the egg cell inside the ovule. The petals and stamens wither. The ovule becomes a seed and the ovary begins to swell."
-                    : "The ovule is now a seed, and the ovary has grown into a fruit. One seed needs one pollen grain, so the other ovules stay empty unless more grains arrive.";
+                    ? "A male cell goes down the tube and joins the egg cell in the ovule. The petals wither, and the ovary starts to swell."
+                    : "The ovule is now a seed and the ovary has become a fruit. One seed needs one pollen grain, so other ovules stay empty unless more arrive.";
     const setTime = (tm) => {
       time = tm;
       const [x, y, z] = beeAt(tm),
@@ -664,6 +684,12 @@ SIMS["pollination-journey"] = {
       B.mats.ovary.color.setHex(swell > 0 ? (swell > 0.5 ? 0xe6a73a : 0xb9c25a) : 0x8cc063);
       ovule.scale.setScalar(0.05 * (1 + swell * 1.5));
       ovule.material = swell > 0.3 ? seedMat : B.mats.ovule;
+      lbl.bee.position.set(x, y + 0.5, z + 0.4);
+      lbl.pollen.position.set(x, y - 0.5, z + 0.4);
+      lbl.bee.visible = names;
+      lbl.pollen.visible = names && collected - dropped > 0 && tm < 50;
+      for (const k of ["flowerA", "flowerB", "petals"]) lbl[k].visible = names;
+      lbl.petals.visible = names && tm < 84;
       lbl.anther.visible = names && tm < 40;
       lbl.stigma.visible = names && tm < 84;
       lbl.tube.visible = names && tm >= 54 && tm < 84;
@@ -674,10 +700,10 @@ SIMS["pollination-journey"] = {
       S.say(words(tm));
     };
     const seedMat = lifeMat(T, 0x7a4b24);
-    S.orbit.target.set(0, 1.5, 0);
+    S.orbit.target.set(0, 0.7, 0);
     S.orbit.minDistance = 3;
     S.orbit.maxDistance = 14;
-    camera.position.set(0, 2.2, 6.6);
+    camera.position.set(0, 1.4, 8.6);
     S.sun.position.set(2, 8, 7);
     S.ambient.intensity = 1.4;
     const slider = S.slider("Time, from the first visit to the fruit", [0, 100, 0, 1], "", setTime),
@@ -809,12 +835,14 @@ SIMS["seed-wakes-up"] = {
     );
     soil.visible = true;
     const nm = {
-      soil: S.label("Soil", [-2.3, SOIL_TOP + 0.2, 0.6], 0.4),
-      seed: S.label("Seed", [0.75, 0.25, 0.7], 0.4),
-      root: S.label("Root", [0.75, -0.9, 0.7], 0.4),
-      shoot: S.label("Shoot", [-0.8, 0.9, 0.7], 0.4),
-      leaves: S.label("Seed leaves", [1.15, 1.5, 0.7], 0.4),
-      temp: S.label("Warm", [3.1, 0.95, 0.4], 0.4),
+      soil: S.label("Soil", [-2.3, SOIL_TOP + 0.2, 0.6], 0.5),
+      seed: S.label("Seed", [0.75, 0.25, 0.7], 0.5),
+      root: S.label("Root", [0.75, -0.9, 0.7], 0.5),
+      shoot: S.label("Shoot", [-0.8, 0.9, 0.7], 0.5),
+      leaves: S.label("Seed leaves", [1.15, 1.5, 0.7], 0.5),
+      temp: S.label("Warm", [3.1, 0.95, 0.4], 0.5),
+      water: S.label("blue dots: water", [-1.9, 0.1, 0.7], 0.5),
+      air: S.label("white dots: air", [-1.9, -0.8, 0.7], 0.5),
     };
     let on = { water: true, warmth: true, air: true },
       names = true,
@@ -828,21 +856,21 @@ SIMS["seed-wakes-up"] = {
         const missing = ["water", "warmth", "air"].filter((k) => !on[k]);
         if (missing.length) {
           const why = {
-            water: "A dry seed is alive but resting. It breathes very slowly and waits for water.",
-            warmth: "Too cold. The seed drinks some water but stays asleep. A cold seed can wait a long time.",
-            air: "No air: the seed is under water and cannot breathe. A seed needs air to get energy from its food store, so it does not sprout (and may go sour).",
+            water: "A dry seed is alive but resting, waiting for water.",
+            warmth: "Too cold: the seed drinks but stays asleep. It can wait a long time.",
+            air: "No air: the seed under water cannot breathe, so it does not sprout.",
           };
-          return `Missing: ${missing.join(", ")}. ${why[missing[0]]} Turn it back on and slide the days forward.`;
+          return `Missing: ${missing.join(", ")}. ${why[missing[0]]} Turn it back on and slide the days.`;
         }
         return p < 0.02
           ? swell < 1
-            ? "The seed drinks water through its coat and swells. Nothing shows yet, but the seed is already breathing and using its food store."
+            ? "The seed drinks water through its coat and swells. Nothing shows yet, but it is already breathing and using its food store."
             : "The seed is full of water and swollen. The baby plant inside is waking up."
           : p < 0.35
-            ? "The coat splits and the root comes out first, and grows down, towards the water. The seed has water, warmth and air. It needs no light and no soil to start: its own food store is doing the work."
+            ? "The coat splits and the root comes out first, growing down towards water. No light or soil needed yet: the seed's own food store does the work."
             : p < 0.8
-              ? "Now the shoot comes out and grows up as an arch, pulling the seed leaves up through the soil. The root keeps growing down and grows side roots."
-              : "The shoot straightens and the seed leaves open in the light and turn green. In between, the first true leaves begin. (A bean like this lifts its seed leaves up. A chana keeps them under the soil.)";
+              ? "The shoot comes out as an arch, pulling the seed leaves up through the soil. The root grows down and makes side roots."
+              : "The shoot straightens and the seed leaves open in the light and turn green. (A chana keeps its seed leaves under the soil.)";
       },
       update = () => {
         const swell = on.water ? Math.min(1, day / (on.warmth ? 1.2 : 6)) : 0,
@@ -915,14 +943,17 @@ SIMS["seed-wakes-up"] = {
         nm.shoot.position.set(-0.85, h * 0.5 + 0.1, 0.7);
         showNm(nm.leaves, p >= 0.8);
         nm.leaves.position.set(1.15, h + 0.3, 0.7);
+        showNm(nm.water, drops.visible);
+        showNm(nm.air, bubbles.visible);
         showNm(nm.temp, true);
         nm.temp.userData.set(on.warmth ? "Warm" : "Cold");
+        nm.soil.userData.set(flood.visible ? "Soil under water" : "Soil");
         S.say(says(swell, p));
       };
-    S.orbit.target.set(0, 0.45, 0);
+    S.orbit.target.set(0, -0.5, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 12;
-    camera.position.set(0, 1.0, 7);
+    camera.position.set(0, 0.1, 8.5);
     S.sun.position.set(2, 8, 7);
     S.ambient.intensity = 1.5;
     S.slider("Days since planting", [0, 8, 4, 0.1], " days", (v) => {
