@@ -82,7 +82,7 @@ def question_page(q, unit):
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(crumbs)]}]},
         ensure_ascii=False).replace('</', '<\\/')
     cls = f'{q["q"]} (Class {unit["level"]} {"Maths" if subj == "math" else "Science"})'
-    return path, page(cls + (' · DeepKids' if len(cls) <= 49 else ''), cut(lead, 150), path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?unit={uid}', share, body_class='mid')
+    return path, page(cls + (' · DeepKids' if len(cls) <= 49 else ''), cut(lead, 150), path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?open=why:{q["n"]}', share, body_class='mid')
 
 def build(pub):
     """Write web/public/learn/howandwhy/. Returns the page paths, for the sitemap."""
@@ -112,5 +112,5 @@ def build(pub):
             {'@type': 'ListItem', 'position': 2, 'name': 'Learn', 'item': SITE + '/learn/'},
             {'@type': 'ListItem', 'position': 3, 'name': 'How and why', 'item': SITE + BASE}]}]}, ensure_ascii=False).replace('</', '<\\/')
     share = (SITE + BASE + SUBJECT_PICTURE['sci'], 640, 640, 'Two children look closely at a seedling and a ladybird through a magnifying glass. A drawing made for DeepKids.')
-    open(os.path.join(out, 'index.html'), 'w').write(page('How and why: the questions children ask · DeepKids Gurukul', HUB_DESC, BASE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', '/', share, body_class='mid'))
+    open(os.path.join(out, 'index.html'), 'w').write(page('How and why: the questions children ask · DeepKids Gurukul', HUB_DESC, BASE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', '/?open=stream:why', share, body_class='mid'))
     return paths

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build a traffic light with a walk button (Arduino projects)</title>
+<meta name="description" content="You will build a traffic light with three LEDs. Green is on for up to five seconds, then yellow, then red. The buzzer beeps while the red light is…">
+<link rel="canonical" href="https://app.deepkids.in/learn/streams/arduino/traffic/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="DeepKids">
+<meta name="theme-color" content="#fcfcf8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DeepKids Gurukul">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Build a traffic light with a walk button (Arduino projects)">
+<meta property="og:description" content="You will build a traffic light with three LEDs. Green is on for up to five seconds, then yellow, then red. The buzzer beeps while the red light is…">
+<meta property="og:url" content="https://app.deepkids.in/learn/streams/arduino/traffic/">
+<meta property="og:image" content="https://app.deepkids.in/media/stream/traffic.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="420">
+<meta property="og:image:alt" content="Drawing: Build a traffic light with a walk button">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Build a traffic light with a walk button (Arduino projects)">
+<meta name="twitter:description" content="You will build a traffic light with three LEDs. Green is on for up to five seconds, then yellow, then red. The buzzer beeps while the red light is…">
+<meta name="twitter:image" content="https://app.deepkids.in/media/stream/traffic.jpg">
+<meta name="twitter:image:alt" content="Drawing: Build a traffic light with a walk button">
+<link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/media/fonts/fonts.css">
+<link rel="stylesheet" href="/learn/learn.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Build a traffic light with a walk button", "description": "You will build a traffic light with three LEDs. Green is on for up to five seconds, then yellow, then red. The buzzer beeps while the red light is…", "url": "https://app.deepkids.in/learn/streams/arduino/traffic/", "inLanguage": "en-IN", "image": "https://app.deepkids.in/media/stream/traffic.jpg", "provider": {"@type": "Organization", "name": "DeepKids", "url": "https://www.deepkids.in/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://app.deepkids.in/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://app.deepkids.in/learn/"}, {"@type": "ListItem", "position": 3, "name": "Streams", "item": "https://app.deepkids.in/learn/streams/"}, {"@type": "ListItem", "position": 4, "name": "Arduino projects", "item": "https://app.deepkids.in/learn/streams/arduino/"}, {"@type": "ListItem", "position": 5, "name": "Build a traffic light with a walk button", "item": "https://app.deepkids.in/learn/streams/arduino/traffic/"}]}]}</script>
+</head>
+<body class="mid">
+<div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="/?open=make:traffic">Open the app</a></div>
+<main>
+<p class="crumbs"><a href="/">Home</a> › <a href="/learn/">Learn</a> › <a href="/learn/streams/">Streams</a> › <a href="/learn/streams/arduino/">Arduino projects</a> › Build a traffic light with a walk button</p><header class="chero"><p class="eyebrow">Arduino projects · Level 5</p><h1>Build a traffic light with a walk button</h1><p class="lead">You will build a traffic light with three LEDs. Green is on for up to five seconds, then yellow, then red. The buzzer beeps while the red light is on, as at some crossings for people who cannot see the light. A push button, the walk button, ends the green early. It takes about an hour. Build and test one part at a time.</p></header>
+<figure class="fig"><img class="hero" src="/media/stream/traffic.jpg" alt="Drawing: Build a traffic light with a walk button" width="800" height="420" fetchpriority="high"></figure>
+<section><h2>What you need</h2><p>The board, USB cable, laptop with the Arduino IDE, breadboard and jumper wires from before. One red, one yellow and one green LED. Three 220 ohm resistors for the LEDs and one more for the buzzer. One push button and one piezo buzzer. A few more jumper wires. Everything comes from the same kit. The button and buzzer are the same ones you used earlier.</p></section>
+<section><h2>The idea</h2><p>A traffic light is a program that goes through a fixed order of lights, and a walk button can change that order. Making a bigger project means splitting it up, building and testing one part at a time. Giving each pin a name, such as RED or WALK, helps you and others read the code.</p></section>
+<section><h2>How it starts</h2><ol class="pts"><li>Safety first, before you plug anything in. A grown-up stays near the whole time. The board gets its power only from the USB cable, plugged into a laptop. Never connect the board, or any wire from it, to anything that plugs into a wall socket, and never add a battery. Volts say how hard electricity pushes, and the 5 volts from USB is gentle. Every LED must have a resistor in line with it. Keep wires short and tidy, so that two bare wire ends do not touch by mistake. Unplug the USB cable before you change any wire. LEDs, resistors, buttons and other small parts can be swallowed by a young child, so keep them in a box, and a grown-up keeps the box when you are not using them.</li><li>Plan before you build. The picture shows all the parts. Each LED has its own resistor, and all the LEDs and the button and the buzzer return to the same GND. Pin 10 is red, pin 9 is yellow and pin 8 is green. The button is on pin 2 and the buzzer is on pin 6. Draw your own copy and colour each LED. Having a drawing helps you find a mistake later.</li></ol><p class="more">6 more steps, each with its picture, in the app</p></section>
+<div class="cta"><h2>Do the whole thing in DeepKids Gurukul</h2><p>Every step has its own picture. Free for the first week.</p><a class="btn" href="/?open=make:traffic">Open it in the app</a></div>
+<section class="levels"><h2>More from Arduino projects</h2><a href="/learn/streams/arduino/paperboard/">Draw a board on paper and switch its pins on and off</a><a href="/learn/streams/arduino/readcode/">Read five lines of code and say what the light will do</a><a href="/learn/streams/arduino/wokwiblink/">Blink a light on screen in the free Wokwi simulator</a><a href="/learn/streams/arduino/wokwibell/">Make a doorbell light with a button in Wokwi</a><a href="/learn/streams/arduino/blinkreal/">Blink a real LED with your Arduino board</a><a href="/learn/streams/arduino/buttonlamp/">Make a button that lights an LED</a><a href="/learn/streams/arduino/buzzertune/">Play a tune on a buzzer, like a cycle bell</a><a href="/learn/streams/arduino/nightlamp/">Make a night lamp that comes on when it gets dark</a><a href="/learn/streams/arduino/reaction/">Build a reaction-time game with a light and a button</a></section>
+<p class="foot"><a href="/homeschooling-in-india/">Homeschooling in India</a> · <a href="/homeschooling-guide/">Homeschooling guide</a> · <a href="/unschooling-in-india/">Unschooling in India</a> · <a href="/learn/">Lessons</a> · <a href="/homeschool-science-curriculum-india/">Homeschool curriculum India</a> · <a href="/class-1-science/">Class 1</a> · <a href="/class-2-science/">Class 2</a> · <a href="/class-3-science/">Class 3</a> · <a href="/class-4-science/">Class 4</a> · <a href="/class-5-science/">Class 5</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot note">DeepKids Gurukul, also written Deep Kids, Deepkids or Deep Kids Gurukul: a homeschooling app for Indian families.</p>
+</main>
+</body>
+</html>

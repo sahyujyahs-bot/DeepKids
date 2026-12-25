@@ -478,7 +478,7 @@ function unschoolToday() {
     habit = dayPlan(today).find((i) => i.kind === "habit");
   uxSt().seen = 1;
   save();
-  return `${lessonLinkCard()}${findBar()}${
+  return `${linkCard()}${findBar()}${
     ui.uxFirst && !ui.shuf
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""

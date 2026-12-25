@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blink a real LED with your Arduino board (Arduino projects)</title>
+<meta name="description" content="You will plug a real board into a laptop and make its own small light blink. Then you will build a light of your own on a breadboard and make that…">
+<link rel="canonical" href="https://app.deepkids.in/learn/streams/arduino/blinkreal/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="DeepKids">
+<meta name="theme-color" content="#fcfcf8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DeepKids Gurukul">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Blink a real LED with your Arduino board (Arduino projects)">
+<meta property="og:description" content="You will plug a real board into a laptop and make its own small light blink. Then you will build a light of your own on a breadboard and make that…">
+<meta property="og:url" content="https://app.deepkids.in/learn/streams/arduino/blinkreal/">
+<meta property="og:image" content="https://app.deepkids.in/media/stream/blinkreal.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="420">
+<meta property="og:image:alt" content="Drawing: Blink a real LED with your Arduino board">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blink a real LED with your Arduino board (Arduino projects)">
+<meta name="twitter:description" content="You will plug a real board into a laptop and make its own small light blink. Then you will build a light of your own on a breadboard and make that…">
+<meta name="twitter:image" content="https://app.deepkids.in/media/stream/blinkreal.jpg">
+<meta name="twitter:image:alt" content="Drawing: Blink a real LED with your Arduino board">
+<link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/media/fonts/fonts.css">
+<link rel="stylesheet" href="/learn/learn.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Blink a real LED with your Arduino board", "description": "You will plug a real board into a laptop and make its own small light blink. Then you will build a light of your own on a breadboard and make that…", "url": "https://app.deepkids.in/learn/streams/arduino/blinkreal/", "inLanguage": "en-IN", "image": "https://app.deepkids.in/media/stream/blinkreal.jpg", "provider": {"@type": "Organization", "name": "DeepKids", "url": "https://www.deepkids.in/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://app.deepkids.in/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://app.deepkids.in/learn/"}, {"@type": "ListItem", "position": 3, "name": "Streams", "item": "https://app.deepkids.in/learn/streams/"}, {"@type": "ListItem", "position": 4, "name": "Arduino projects", "item": "https://app.deepkids.in/learn/streams/arduino/"}, {"@type": "ListItem", "position": 5, "name": "Blink a real LED with your Arduino board", "item": "https://app.deepkids.in/learn/streams/arduino/blinkreal/"}]}]}</script>
+</head>
+<body class="mid">
+<div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="/?open=make:blinkreal">Open the app</a></div>
+<main>
+<p class="crumbs"><a href="/">Home</a> › <a href="/learn/">Learn</a> › <a href="/learn/streams/">Streams</a> › <a href="/learn/streams/arduino/">Arduino projects</a> › Blink a real LED with your Arduino board</p><header class="chero"><p class="eyebrow">Arduino projects · Level 3</p><h1>Blink a real LED with your Arduino board</h1><p class="lead">You will plug a real board into a laptop and make its own small light blink. Then you will build a light of your own on a breadboard and make that blink too. You will see the same lines of code from the paper and screen versions work on real hardware. It takes about forty-five minutes. A grown-up helps with the first set-up.</p></header>
+<figure class="fig"><img class="hero" src="/media/stream/blinkreal.jpg" alt="Drawing: Blink a real LED with your Arduino board" width="800" height="420" fetchpriority="high"></figure>
+<section><h2>What you need</h2><p>An Arduino Uno or Nano clone board (about 500 to 900 rupees) and a USB cable that fits it. A laptop with the free Arduino IDE program, which you download from the Arduino website. A small breadboard, one LED, one 220 ohm resistor and a few jumper wires. A grown-up can buy a kit in a shop that sells electronics hobby kits, or online. One kit does all the projects in this stream: the breadboard, LEDs, resistors, push button, piezo buzzer, light sensor module and jumper wires together cost about 300 to 600 rupees, on top of the board. All prices here are about, and they change. A 220 ohm resistor has the colour bands red, red, brown. Any colour LED works, and a resistor from 220 to 330 ohms is fine. An Uno has sockets, so jumper wires with a pin at both ends fit it. A Nano has pins, so it needs wires with a socket at one end; ask the shop. Cheap clone boards may need a small free driver program called CH340 before the laptop can see them. If the laptop does not see the board, ask the shop, or search for CH340 driver with a grown-up.</p></section>
+<section><h2>The idea</h2><p>A board turns a program into electricity at its pins. When a pin is set HIGH, it pushes electricity out, through a resistor and an LED, and back in at GND. The LED glows only while the pin is HIGH. A resistor holds the electricity back, so that the LED is not damaged.</p></section>
+<section><h2>How it starts</h2><ol class="pts"><li>Safety first, before you plug anything in. A grown-up stays near the whole time. The board gets its power only from the USB cable, plugged into a laptop. Never connect the board, or any wire from it, to anything that plugs into a wall socket, and never add a battery. Volts say how hard electricity pushes, and the 5 volts from USB is gentle. Every LED must have a resistor in line with it. Keep wires short and tidy, so that two bare wire ends do not touch by mistake. Unplug the USB cable before you change any wire. LEDs, resistors, buttons and other small parts can be swallowed by a young child, so keep them in a box, and a grown-up keeps the box when you are not using them.</li><li>Meet the board. The metal box at one end is the USB socket, where the cable plugs in. The two rows of small holes along the long edges are the pins. One row has pins 13 down to 0. Another has 5V, GND and A0 to A5. The board also has a tiny light marked L joined inside to pin 13. Look at the picture and find each part on your board. If your board is a Nano, it is smaller, and the pin names are printed beside the pins.</li></ol><p class="more">6 more steps, each with its picture, in the app</p></section>
+<div class="cta"><h2>Do the whole thing in DeepKids Gurukul</h2><p>Every step has its own picture. Free for the first week.</p><a class="btn" href="/?open=make:blinkreal">Open it in the app</a></div>
+<section class="levels"><h2>More from Arduino projects</h2><a href="/learn/streams/arduino/paperboard/">Draw a board on paper and switch its pins on and off</a><a href="/learn/streams/arduino/readcode/">Read five lines of code and say what the light will do</a><a href="/learn/streams/arduino/wokwiblink/">Blink a light on screen in the free Wokwi simulator</a><a href="/learn/streams/arduino/wokwibell/">Make a doorbell light with a button in Wokwi</a><a href="/learn/streams/arduino/buttonlamp/">Make a button that lights an LED</a><a href="/learn/streams/arduino/buzzertune/">Play a tune on a buzzer, like a cycle bell</a><a href="/learn/streams/arduino/nightlamp/">Make a night lamp that comes on when it gets dark</a><a href="/learn/streams/arduino/reaction/">Build a reaction-time game with a light and a button</a><a href="/learn/streams/arduino/traffic/">Build a traffic light with a walk button</a></section>
+<p class="foot"><a href="/homeschooling-in-india/">Homeschooling in India</a> · <a href="/homeschooling-guide/">Homeschooling guide</a> · <a href="/unschooling-in-india/">Unschooling in India</a> · <a href="/learn/">Lessons</a> · <a href="/homeschool-science-curriculum-india/">Homeschool curriculum India</a> · <a href="/class-1-science/">Class 1</a> · <a href="/class-2-science/">Class 2</a> · <a href="/class-3-science/">Class 3</a> · <a href="/class-4-science/">Class 4</a> · <a href="/class-5-science/">Class 5</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot note">DeepKids Gurukul, also written Deep Kids, Deepkids or Deep Kids Gurukul: a homeschooling app for Indian families.</p>
+</main>
+</body>
+</html>

@@ -30,10 +30,10 @@ const likedUnits = () =>
     .sort((a, b) => (a[1] < b[1] ? 1 : -1))
     .map(([k]) => k.slice(5));
 // What a heart or a "not for me" points at, whichever track it was given on: its title, what kind of thing it is and
-// the button that opens it. Keys: unit|id, paper|id or paper:id, game|unit|game or game:unit|game, make:id, lens:..., triv:pack
+// the button that opens it. Keys: unit|id, why:n, stream:key, lens:key, paper|id or paper:id, game|unit|game or game:unit|game, make:id, lens:..., triv:pack
 const LIKEKINDS = { game: "Games", make: "Things to make", lens: "Lens moments", triv: "Trivia" };
 function keyInfo(k) {
-  const kind = (k.match(/^(unit|paper|game|make|lens|triv)[:|]/) || [])[1],
+  const kind = (k.match(/^(unit|paper|game|make|lens|triv|why|stream)[:|]/) || [])[1],
     rest = k.slice((kind || "").length + 1);
   if (kind === "unit") {
     const u = DATA.units?.[rest];
@@ -63,7 +63,21 @@ function keyInfo(k) {
       }
     );
   }
+  if (kind === "paper") {
+    const p = rsBy(rest);
+    return p && { kind, title: p.title, act: `data-act="paper" data-p="${esc(rest)}"` };
+  }
+  if (kind === "why") {
+    const x = whyBy(rest);
+    return x && { kind, title: x.q, act: `data-act="why" data-n="${x.n}"` };
+  }
+  if (kind === "stream") {
+    const s = STREAMS.find((x) => x.k === rest) || { trivia: TRIVIA, lens: LENSCARD, why: WHYCARD }[rest];
+    return s && { kind, title: s.name, act: `data-act="strmpick" data-k="${esc(rest)}"` };
+  }
   if (kind === "lens") {
+    const whole = lensAll().find((L) => L.k === rest);
+    if (whole) return { kind, title: whole.name, act: `data-act="lens" data-k="${esc(rest)}"` };
     for (const L of lensAll()) {
       const i = L.moments.findIndex((m) => lensKey(L, m) === k);
       if (i >= 0)
@@ -78,10 +92,8 @@ function keyInfo(k) {
   }
   if (kind === "triv") {
     const P = (DATA.trivia || []).find((x) => x.k === rest),
-      l = P && trivLevelFor(P, Math.min(5, Math.max(1, S.levels?.sci || 1)));
-    return (
-      P && l && { kind, title: P.name, sub: "Trivia", act: `data-act="trivgo" data-k="${esc(P.k)}" data-l="${l}"` }
-    );
+      l = P && (trivLevelFor(P, Math.min(5, Math.max(1, S.levels?.sci || 1))) || Object.keys(P.levels)[0]);
+    return P && { kind, title: P.name, sub: "Trivia", act: `data-act="trivgo" data-k="${esc(P.k)}" data-l="${l}"` };
   }
   return null;
 }
