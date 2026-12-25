@@ -167,6 +167,20 @@ let n = 0;
   await laptop.waitForTimeout(300);
   const L = db[PATH].likes;
   say(L["unit|train"] && L["unit|home"], "reopened after no internet", L);
+  // opened only to look, closed, and opened again: what the other device did meanwhile is not taken for something removed here
+  await laptop.goto(new global.URL("closed", URL).href);
+  await phone.evaluate(() => {
+    S.likes["unit|away"] = 1;
+    commit();
+    return saveNow();
+  });
+  for (let i = 0; i < 2; i++) {
+    await laptop.goto(URL);
+    await laptop.waitForFunction(() => syncMode === "account" && S.setup);
+    await laptop.waitForTimeout(300);
+    say(!!db[PATH].likes["unit|away"], `opened to look, time ${i + 1}, keeps the other's work`, db[PATH].likes);
+    if (!i) await laptop.goto(new global.URL("closed", URL).href);
+  }
   // a family wiped on one device is not brought back by the other
   await phone.evaluate(() => deleteProfile());
   await laptop.evaluate(() => saveNow());

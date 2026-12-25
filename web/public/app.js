@@ -1090,6 +1090,7 @@ async function openAccount(acct, name) {
       if (m) {
         S = { ...fresh(), ...m };
         ob = null;
+        keepHere(); // with the base above: closed now, the next opening must not take the account's news for things removed here
       }
       if (name && !S.parent?.name) S.parent = { ...(S.parent || {}), name };
       S.acct = acct;
