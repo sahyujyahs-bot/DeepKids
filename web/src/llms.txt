@@ -10,6 +10,9 @@
 - [Homeschool science curriculum for India](https://app.deepkids.in/homeschool-science-curriculum-india/): Class 1 to 5 science by topic, matched to NCERT, Cambridge Primary and NIOS chapters, with a page for each class.
 - [Unschooling in India](https://app.deepkids.in/unschooling-in-india/): what unschooling is, how it differs from homeschooling, the law and NIOS, how to start, and lessons by interest. Beside it: [unschooling vs homeschooling](https://app.deepkids.in/unschooling-vs-homeschooling/), [deschooling](https://app.deepkids.in/deschooling/), [unschooling ideas and activities](https://app.deepkids.in/unschooling-ideas/), [unschooling curriculum](https://app.deepkids.in/unschooling-curriculum/).
 - [How and why](https://app.deepkids.in/learn/howandwhy/): 50 questions children ask, answered plainly, with the different views side by side.
+- [Streams](https://app.deepkids.in/learn/streams/): things to make and do by hand, at five levels.
+- [Research papers for children](https://app.deepkids.in/learn/research/): real papers retold in plain words, with their sources.
+- [Trivia](https://app.deepkids.in/learn/trivia/): quick science and maths questions, each with why.
 - [The app](https://app.deepkids.in/): open DeepKids Gurukul.
 - [Privacy](https://app.deepkids.in/privacy): what the app keeps and why.
 

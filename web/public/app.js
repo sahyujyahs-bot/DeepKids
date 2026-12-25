@@ -9451,7 +9451,7 @@ const fxHere = () => (FXSI >= 0 ? FXALL?.sections?.[FXSI] || null : null);
 async function fxOpen(id, straightIn, from, part, sec) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
-  if (id === lessonLinkId()) lessonLinkDone();
+  if (linkKey() === "unit|" + id) linkDone();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
   const pic = document.getElementById("fxDlg")?.open ? null : growFrom();
   let u;
@@ -10353,7 +10353,7 @@ const FXACT = {
     fxScrollTo([...d.querySelectorAll(".fxgroup")].find((x) => x.dataset.g === b.dataset.g));
   },
   share(b, { u }) {
-    fxShare(u);
+    shareKey("unit|" + u.id);
   },
   sum(b, { d }) {
     b.textContent = d.querySelector(".fxsum").classList.toggle("open") ? "Show less" : "Read all";
@@ -10696,17 +10696,6 @@ function fxPS(id, p) {
   if (reached) return "pending";
   if (T > 0 || a > 0 || D["open:" + p[0]]) return "going";
   return "none";
-}
-// Share: the phone's share sheet with the unit's free preview page (/learn/<unit>/); copied where there is no sheet
-async function fxShare(u) {
-  const url = `${location.origin}/learn/${u.id.toLowerCase().replace(/\./g, "-")}/`;
-  try {
-    if (navigator.share) return await navigator.share({ title: u.title, text: `${u.title} on DeepKids`, url });
-    await navigator.clipboard.writeText(url);
-    toast("Link copied. Paste it in a message.", 4000);
-  } catch (e) {
-    if (e?.name !== "AbortError") toast(url, 8000);
-  }
 }
 function fxStates(id) {
   return drawnOnce("fxs|" + id, () => fxStatesOf(id));
@@ -11690,7 +11679,7 @@ const LENSCARD = {
   pic: { k: "cards", c: ["🏏", "🍳", "🎵"] },
 };
 function lensList(inStreams) {
-  return `${inStreams ? `<section class="sec pagetop"><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${LENSCARD.about} ★ marks your child's interests.</p></section>`}
+  return `${inStreams ? `<section class="sec pagetop">${shareHead("stream:lens", LENSCARD.name)}<p class="sm muted">${LENSCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${LENSCARD.about} ★ marks your child's interests.</p></section>`}
    <section class="sec strmlist">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))]
      .map(
        (L) =>
@@ -13602,10 +13591,10 @@ const likedUnits = () =>
     .sort((a, b) => (a[1] < b[1] ? 1 : -1))
     .map(([k]) => k.slice(5));
 // What a heart or a "not for me" points at, whichever track it was given on: its title, what kind of thing it is and
-// the button that opens it. Keys: unit|id, paper|id or paper:id, game|unit|game or game:unit|game, make:id, lens:..., triv:pack
+// the button that opens it. Keys: unit|id, why:n, stream:key, lens:key, paper|id or paper:id, game|unit|game or game:unit|game, make:id, lens:..., triv:pack
 const LIKEKINDS = { game: "Games", make: "Things to make", lens: "Lens moments", triv: "Trivia" };
 function keyInfo(k) {
-  const kind = (k.match(/^(unit|paper|game|make|lens|triv)[:|]/) || [])[1],
+  const kind = (k.match(/^(unit|paper|game|make|lens|triv|why|stream)[:|]/) || [])[1],
     rest = k.slice((kind || "").length + 1);
   if (kind === "unit") {
     const u = DATA.units?.[rest];
@@ -13635,7 +13624,21 @@ function keyInfo(k) {
       }
     );
   }
+  if (kind === "paper") {
+    const p = rsBy(rest);
+    return p && { kind, title: p.title, act: `data-act="paper" data-p="${esc(rest)}"` };
+  }
+  if (kind === "why") {
+    const x = whyBy(rest);
+    return x && { kind, title: x.q, act: `data-act="why" data-n="${x.n}"` };
+  }
+  if (kind === "stream") {
+    const s = STREAMS.find((x) => x.k === rest) || { trivia: TRIVIA, lens: LENSCARD, why: WHYCARD }[rest];
+    return s && { kind, title: s.name, act: `data-act="strmpick" data-k="${esc(rest)}"` };
+  }
   if (kind === "lens") {
+    const whole = lensAll().find((L) => L.k === rest);
+    if (whole) return { kind, title: whole.name, act: `data-act="lens" data-k="${esc(rest)}"` };
     for (const L of lensAll()) {
       const i = L.moments.findIndex((m) => lensKey(L, m) === k);
       if (i >= 0)
@@ -13650,10 +13653,8 @@ function keyInfo(k) {
   }
   if (kind === "triv") {
     const P = (DATA.trivia || []).find((x) => x.k === rest),
-      l = P && trivLevelFor(P, Math.min(5, Math.max(1, S.levels?.sci || 1)));
-    return (
-      P && l && { kind, title: P.name, sub: "Trivia", act: `data-act="trivgo" data-k="${esc(P.k)}" data-l="${l}"` }
-    );
+      l = P && (trivLevelFor(P, Math.min(5, Math.max(1, S.levels?.sci || 1))) || Object.keys(P.levels)[0]);
+    return P && { kind, title: P.name, sub: "Trivia", act: `data-act="trivgo" data-k="${esc(P.k)}" data-l="${l}"` };
   }
   return null;
 }
@@ -15827,6 +15828,105 @@ Object.assign(ACT, {
   },
 });
 
+/* Sharing by link: a unit, a stream, a thing to make, a lens, a why question, a research paper or a trivia pack. Each has a
+   free public page on the website under /learn/ (web/*_pages.py writes them), whose button opens the same thing in the app.
+   Keys are the ones keyInfo reads: unit|id, make:id, stream:key, lens:key, why:n, paper|id, triv:pack. */
+const slugOf = (t) =>
+  t
+    .toLowerCase()
+    .replace(/'/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+const SHAREHUB = { why: "howandwhy/", lens: "through/", trivia: "trivia/" }; // the streams that are not in STREAMS
+const SHAREPATH = {
+  unit: (id) => slugOf(id) + "/",
+  make: (id) => `streams/${strmOf(strmItems().find((B) => B.id === id)).k}/${id}/`,
+  stream: (k) => SHAREHUB[k] || `streams/${k}/`,
+  lens: (k) => `through/${k}/`,
+  why: (n) => `howandwhy/${slugOf(whyBy(n).q)}/`,
+  paper: (id) => `research/${id}/`,
+  triv: (k) => `trivia/${k}/`,
+};
+const sharePath = (key) => {
+  const [kind, id] = key.split(/[:|]/);
+  return "/learn/" + SHAREPATH[kind](id);
+};
+// the phone's share sheet with the public page; the link is copied where there is no sheet
+async function shareKey(key) {
+  const { title } = keyInfo(key),
+    url = location.origin + sharePath(key);
+  try {
+    if (navigator.share) return await navigator.share({ title, text: `${title} on DeepKids`, url });
+    await navigator.clipboard.writeText(url);
+    toast("Link copied. Paste it in a message.", 4000);
+  } catch (e) {
+    if (e?.name !== "AbortError") toast(url, 8000);
+  }
+}
+const shareBtn = (key, title) =>
+  `<button class="likebtn inkheart" data-act="share" data-k="${esc(key)}" aria-label="Share: ${esc(title)}">${icon("share")}</button>`;
+// the heading of a screen that can be shared
+const shareHead = (key, title) => `<div class="sech"><h1>${esc(title)}</h1>${shareBtn(key, title)}</div>`;
+// what a lens, a why question or a paper open as a page is shared as
+const sheetShareKey = () => {
+  const s = ui.sheet || {};
+  return s.mode === "lens" ? "lens:" + s.k : s.mode === "why" ? "why:" + s.n : s.mode === "paper" ? "paper|" + s.p : "";
+};
+
+/* A visitor who came from a public page (/learn/...) gets what they were reading on top of Today until they open it or close
+   the card. platform.js keeps it on the device: a unit's id, or one of the keys above */
+function linkKey() {
+  try {
+    const v = localStorage.getItem("dk-from-unit") || "",
+      key = DATA.units?.[v] ? "unit|" + v : v;
+    return keyInfo(key) ? key : "";
+  } catch (e) {
+    return "";
+  }
+}
+function linkDone() {
+  try {
+    localStorage.removeItem("dk-from-unit");
+  } catch (e) {}
+}
+function linkPic(key) {
+  const [kind, id] = key.split(/[:|]/);
+  if (kind === "make") return `media/stream/${id}.jpg`;
+  if (kind === "paper") return rsBy(id).cover.src;
+  if (kind === "stream") return strmAll(id)[0] ? `media/stream/${strmAll(id)[0].id}.jpg` : "media/ui/subj-sci.jpg";
+  return unitPic(
+    kind === "unit"
+      ? id
+      : kind === "why"
+        ? whyBy(id).u
+        : kind === "lens"
+          ? lensUnit(lensAll().find((L) => L.k === id).moments[0])
+          : Object.values(trivPack(id).levels)[0][0][0],
+  );
+}
+function linkCard() {
+  const key = linkKey();
+  if (!key) return "";
+  const unit = key.startsWith("unit|"),
+    started = unit && fxUnitSt(key) !== "none";
+  return `<section class="sec fxlink"><button class="fxcont" ${unit ? `data-act="fxopen" data-go="continue" data-u="${esc(key.slice(5))}"` : `data-act="linkopen" data-k="${esc(key)}"`}><img src="${esc(linkPic(key))}" alt=""><span><span class="xs muted">${started ? "Continue this lesson" : unit ? "From the lesson you were reading" : "From the page you were reading"}</span><b>${esc(keyInfo(key).title)}</b><span class="btn sm">${started ? "Continue" : unit ? "Start this lesson" : "Open"}</span></span></button><button class="iconbtn fxlinkx" data-act="linkx" aria-label="Close">${icon("close")}</button></section>`;
+}
+Object.assign(ACT, {
+  share(b) {
+    shareKey(b.dataset.k);
+  },
+  // opens it the way its own button would
+  linkopen(b, e) {
+    const go = htmlToEl(`<button ${keyInfo(b.dataset.k).act}></button>`).querySelector("button");
+    linkDone();
+    ACT[go.dataset.act](go, e, go.dataset.act, go.dataset.k);
+  },
+  linkx() {
+    linkDone();
+    render();
+  },
+});
+
 /* 3D scenes (list: app/content/3d_sims/MASTER.md). A scene is one entry in SIMS, written in a 12-sims-<group>.js file:
      SIMS["moon-phases"] = { title: "...", run(S) { ... } };
    run gets a stage S with the 3D library (S.T), a scene and camera, and ways to add controls: S.slider, S.buttons,
@@ -17307,7 +17407,7 @@ const strmPrep = (B) =>
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
 function strmPage(B, o) {
   const n = B.steps.length;
-  return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
+  return `<section class="sec pagetop">${shareHead("make:" + B.id, B.name)}<p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
    <section class="sec"><div class="card"><span class="eyebrow">What you need</span>${strmPrep(B)
      .map(
        (p) =>
@@ -17393,7 +17493,7 @@ function viewStream() {
   const now = STREAMS.find((s) => s.k === ui.strm);
   if (!now) return strmHome();
   const lv = strmLevel();
-  return `<section class="sec pagetop"><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
+  return `<section class="sec pagetop">${shareHead("stream:" + now.k, now.name)}<p class="sm muted">${now.about}</p></section>
    <section class="sec">
    ${strmLevelBar(lv)}
    <div class="grid2">${strmAll(now.k)
@@ -17409,6 +17509,8 @@ function viewStream() {
 Object.assign(ACT, {
   strmpick(b) {
     navPush();
+    tab = "stream";
+    ui.strmOpen = null;
     ui.strm = b.dataset.k;
     sfx("tap");
     render();
@@ -18059,7 +18161,7 @@ function trivStart(k, lv) {
 // the packs that have questions at the level chosen
 function trivList() {
   const lv = strmLevel();
-  return `<section class="sec pagetop"><h1>${TRIVIA.name}</h1><p class="sm muted">${TRIVIA.about}</p></section>
+  return `<section class="sec pagetop">${shareHead("stream:trivia", TRIVIA.name)}<p class="sm muted">${TRIVIA.about}</p></section>
    <section class="sec">${strmLevelBar(lv)}
    <div class="grid2">${(DATA.trivia || [])
      .filter((P) => P.levels[lv])
@@ -18075,7 +18177,7 @@ function trivRound() {
     P = trivPack(T.k),
     n = T.qs.length,
     q = T.qs[T.i],
-    top = `<section class="sec pagetop"><h1>${esc(P.name)}</h1>`;
+    top = `<section class="sec pagetop">${shareHead("triv:" + P.k, P.name)}`;
   if (!q)
     return `${top}<p class="sm muted">Level ${T.lv}</p></section><section class="sec"><div class="card r-you tint"><h2>${T.score} of ${n} right</h2><p>${T.score === n ? "Every one. Try the next level up." : "Each round brings different questions."}</p></div>
    <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button>${likeBtn("triv:" + T.k, "this trivia", "inkheart")}${triedSt().no["triv:" + T.k] ? "" : noBtn("triedno", `data-k="triv:${T.k}"`, "this trivia")}</div></section>`;
@@ -18236,7 +18338,7 @@ const WHYCARD = {
 };
 const whyBy = (n) => whyAll().find((x) => x.n === +n);
 function whyList(inStreams) {
-  return `${inStreams ? `<section class="sec pagetop"><h1>${WHYCARD.name}</h1><p class="sm muted">${WHYCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${WHYCARD.about}</p></section>`}
+  return `${inStreams ? `<section class="sec pagetop">${shareHead("stream:why", WHYCARD.name)}<p class="sm muted">${WHYCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${WHYCARD.about}</p></section>`}
    <section class="sec strmlist">${whyAll()
      .map(
        (x) =>
@@ -24730,7 +24832,7 @@ function unschoolToday() {
     habit = dayPlan(today).find((i) => i.kind === "habit");
   uxSt().seen = 1;
   save();
-  return `${lessonLinkCard()}${findBar()}${
+  return `${linkCard()}${findBar()}${
     ui.uxFirst && !ui.shuf
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""
@@ -25591,7 +25693,7 @@ function viewToday() {
   if (!ui.tday || ui.tday === today) h += weekNote() + mateCard();
   if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
-  h += lessonLinkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
+  h += linkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
   h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}`;
   if (lessonsDone || !real.length)
@@ -25602,26 +25704,6 @@ function viewToday() {
   h += intToday();
   h += `<button class="morebtn" data-act="moresheet">${icon("grid")}<span>More for today</span><span class="xs muted">quiz, photos, jokes, games, your reading</span></button></div>`;
   return h;
-}
-/* A visitor who came from a lesson page on the website (/learn/...) gets that lesson on top of Today until they open it or close the card */
-const lessonLinkId = () => {
-  try {
-    const id = localStorage.getItem("dk-from-unit");
-    return id && DATA.units?.[id] ? id : "";
-  } catch (e) {
-    return "";
-  }
-};
-function lessonLinkDone() {
-  try {
-    localStorage.removeItem("dk-from-unit");
-  } catch (e) {}
-}
-function lessonLinkCard() {
-  const id = lessonLinkId();
-  if (!id) return "";
-  const started = fxUnitSt("unit|" + id) !== "none";
-  return `<section class="sec fxlink"><button class="fxcont" data-act="fxopen" data-go="continue" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt=""><span><span class="xs muted">${started ? "Continue this lesson" : "From the lesson you were reading"}</span><b>${esc(DATA.units[id].title)}</b><span class="btn sm">${started ? "Continue" : "Start this lesson"}</span></span></button><button class="iconbtn fxlinkx" data-act="lessonlinkx" aria-label="Close">${icon("close")}</button></section>`;
 }
 function fxTodayTop(animate) {
   const units = Object.keys(DATA.units || {}).map((id) => ({
@@ -25652,10 +25734,6 @@ function fxTodayTop(animate) {
 Object.assign(ACT, {
   plannewx() {
     ui.planNew = null;
-    render();
-  },
-  lessonlinkx() {
-    lessonLinkDone();
     render();
   },
   ffind() {
@@ -37060,7 +37138,7 @@ const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
 function pageView() {
   const v = sheetViews()[ui.sheet.mode](),
     t = document.getElementById("sheetTitle").textContent;
-  return `<section class="sec pagetop pagehead"><div class="sech">${t ? `<h1>${esc(t)}</h1>` : ""}<button class="readbtn" data-act="readnow" aria-label="Read this page aloud">🔊</button>${sheetLikeKey() ? likeBtn(sheetLikeKey(), t, "inkheart") : ""}</div></section>${v}`;
+  return `<section class="sec pagetop pagehead"><div class="sech">${t ? `<h1>${esc(t)}</h1>` : ""}<button class="readbtn" data-act="readnow" aria-label="Read this page aloud">🔊</button>${sheetLikeKey() ? likeBtn(sheetLikeKey(), t, "inkheart") : ""}${sheetShareKey() ? shareBtn(sheetShareKey(), t) : ""}</div></section>${v}`;
 }
 function openSheet(o) {
   track("Sheet: " + o.mode);

@@ -795,7 +795,7 @@ function viewToday() {
   if (!ui.tday || ui.tday === today) h += weekNote() + mateCard();
   if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
-  h += lessonLinkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
+  h += linkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
   h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}`;
   if (lessonsDone || !real.length)
@@ -806,26 +806,6 @@ function viewToday() {
   h += intToday();
   h += `<button class="morebtn" data-act="moresheet">${icon("grid")}<span>More for today</span><span class="xs muted">quiz, photos, jokes, games, your reading</span></button></div>`;
   return h;
-}
-/* A visitor who came from a lesson page on the website (/learn/...) gets that lesson on top of Today until they open it or close the card */
-const lessonLinkId = () => {
-  try {
-    const id = localStorage.getItem("dk-from-unit");
-    return id && DATA.units?.[id] ? id : "";
-  } catch (e) {
-    return "";
-  }
-};
-function lessonLinkDone() {
-  try {
-    localStorage.removeItem("dk-from-unit");
-  } catch (e) {}
-}
-function lessonLinkCard() {
-  const id = lessonLinkId();
-  if (!id) return "";
-  const started = fxUnitSt("unit|" + id) !== "none";
-  return `<section class="sec fxlink"><button class="fxcont" data-act="fxopen" data-go="continue" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt=""><span><span class="xs muted">${started ? "Continue this lesson" : "From the lesson you were reading"}</span><b>${esc(DATA.units[id].title)}</b><span class="btn sm">${started ? "Continue" : "Start this lesson"}</span></span></button><button class="iconbtn fxlinkx" data-act="lessonlinkx" aria-label="Close">${icon("close")}</button></section>`;
 }
 function fxTodayTop(animate) {
   const units = Object.keys(DATA.units || {}).map((id) => ({
@@ -856,10 +836,6 @@ function fxTodayTop(animate) {
 Object.assign(ACT, {
   plannewx() {
     ui.planNew = null;
-    render();
-  },
-  lessonlinkx() {
-    lessonLinkDone();
     render();
   },
   ffind() {

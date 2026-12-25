@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Play a tune on a buzzer, like a cycle bell (Arduino projects)</title>
+<meta name="description" content="You will join a buzzer to a pin and play five notes of the Indian scale, Sa, Re, Ga, Ma and Pa, one after another. Then you will add the other notes…">
+<link rel="canonical" href="https://app.deepkids.in/learn/streams/arduino/buzzertune/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="DeepKids">
+<meta name="theme-color" content="#fcfcf8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DeepKids Gurukul">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Play a tune on a buzzer, like a cycle bell (Arduino projects)">
+<meta property="og:description" content="You will join a buzzer to a pin and play five notes of the Indian scale, Sa, Re, Ga, Ma and Pa, one after another. Then you will add the other notes…">
+<meta property="og:url" content="https://app.deepkids.in/learn/streams/arduino/buzzertune/">
+<meta property="og:image" content="https://app.deepkids.in/media/stream/buzzertune.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="420">
+<meta property="og:image:alt" content="Drawing: Play a tune on a buzzer, like a cycle bell">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Play a tune on a buzzer, like a cycle bell (Arduino projects)">
+<meta name="twitter:description" content="You will join a buzzer to a pin and play five notes of the Indian scale, Sa, Re, Ga, Ma and Pa, one after another. Then you will add the other notes…">
+<meta name="twitter:image" content="https://app.deepkids.in/media/stream/buzzertune.jpg">
+<meta name="twitter:image:alt" content="Drawing: Play a tune on a buzzer, like a cycle bell">
+<link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/media/fonts/fonts.css">
+<link rel="stylesheet" href="/learn/learn.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Play a tune on a buzzer, like a cycle bell", "description": "You will join a buzzer to a pin and play five notes of the Indian scale, Sa, Re, Ga, Ma and Pa, one after another. Then you will add the other notes…", "url": "https://app.deepkids.in/learn/streams/arduino/buzzertune/", "inLanguage": "en-IN", "image": "https://app.deepkids.in/media/stream/buzzertune.jpg", "provider": {"@type": "Organization", "name": "DeepKids", "url": "https://www.deepkids.in/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://app.deepkids.in/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://app.deepkids.in/learn/"}, {"@type": "ListItem", "position": 3, "name": "Streams", "item": "https://app.deepkids.in/learn/streams/"}, {"@type": "ListItem", "position": 4, "name": "Arduino projects", "item": "https://app.deepkids.in/learn/streams/arduino/"}, {"@type": "ListItem", "position": 5, "name": "Play a tune on a buzzer, like a cycle bell", "item": "https://app.deepkids.in/learn/streams/arduino/buzzertune/"}]}]}</script>
+</head>
+<body class="mid">
+<div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="/?open=make:buzzertune">Open the app</a></div>
+<main>
+<p class="crumbs"><a href="/">Home</a> › <a href="/learn/">Learn</a> › <a href="/learn/streams/">Streams</a> › <a href="/learn/streams/arduino/">Arduino projects</a> › Play a tune on a buzzer, like a cycle bell</p><header class="chero"><p class="eyebrow">Arduino projects · Level 4</p><h1>Play a tune on a buzzer, like a cycle bell</h1><p class="lead">You will join a buzzer to a pin and play five notes of the Indian scale, Sa, Re, Ga, Ma and Pa, one after another. Then you will add the other notes, change the speed, and make a cycle bell sound. It takes about forty minutes.</p></header>
+<figure class="fig"><img class="hero" src="/media/stream/buzzertune.jpg" alt="Drawing: Play a tune on a buzzer, like a cycle bell" width="800" height="420" fetchpriority="high"></figure>
+<section><h2>What you need</h2><p>The Arduino board, USB cable and laptop with the free Arduino IDE from Blink a real LED with your Arduino board. The breadboard and jumper wires from before. One piezo buzzer, with a plus mark if it has one, and one 220 ohm resistor, from the same kit. Check the kind of buzzer you have. A passive buzzer, which is often a bare disc or a module marked passive, plays any note you choose. An active buzzer has a circuit inside and plays one fixed beep, whatever the number. With an active buzzer, mostly the rhythm will change, and this is not a wiring mistake.</p></section>
+<section><h2>The idea</h2><p>Sound is air shaking. A piezo buzzer has a thin disc that shakes when electricity is switched on and off quickly. How many times it shakes in one second sets the note. That count is called the frequency, and it is measured in hertz. The tone line makes the pin switch on and off at the frequency you choose, so a list of numbers becomes a tune.</p></section>
+<section><h2>How it starts</h2><ol class="pts"><li>Safety first, before you plug anything in. A grown-up stays near the whole time. The board gets its power only from the USB cable, plugged into a laptop. Never connect the board, or any wire from it, to anything that plugs into a wall socket, and never add a battery. Volts say how hard electricity pushes, and the 5 volts from USB is gentle. Every LED, and the buzzer, must have a resistor in line with it. Keep wires short and tidy, so that two bare wire ends do not touch by mistake. Unplug the USB cable before you change any wire. LEDs, resistors, buttons and other small parts can be swallowed by a young child, so keep them in a box, and a grown-up keeps the box when you are not using them. Also, keep the buzzer away from your ears. A loud sound close to the ear can hurt.</li><li>Wire the buzzer. Unplug the cable first. Join pin 9 to a 220 ohm resistor, and join the other end of the resistor to the buzzer leg marked plus, or to either leg of a bare disc. Join the other buzzer leg to GND. Use a breadboard and jumper wires, in the same way as for an LED. The resistor keeps the sound gentle and protects the pin.</li></ol><p class="more">5 more steps, each with its picture, in the app</p></section>
+<div class="cta"><h2>Do the whole thing in DeepKids Gurukul</h2><p>Every step has its own picture. Free for the first week.</p><a class="btn" href="/?open=make:buzzertune">Open it in the app</a></div>
+<section class="levels"><h2>More from Arduino projects</h2><a href="/learn/streams/arduino/paperboard/">Draw a board on paper and switch its pins on and off</a><a href="/learn/streams/arduino/readcode/">Read five lines of code and say what the light will do</a><a href="/learn/streams/arduino/wokwiblink/">Blink a light on screen in the free Wokwi simulator</a><a href="/learn/streams/arduino/wokwibell/">Make a doorbell light with a button in Wokwi</a><a href="/learn/streams/arduino/blinkreal/">Blink a real LED with your Arduino board</a><a href="/learn/streams/arduino/buttonlamp/">Make a button that lights an LED</a><a href="/learn/streams/arduino/nightlamp/">Make a night lamp that comes on when it gets dark</a><a href="/learn/streams/arduino/reaction/">Build a reaction-time game with a light and a button</a><a href="/learn/streams/arduino/traffic/">Build a traffic light with a walk button</a></section>
+<p class="foot"><a href="/homeschooling-in-india/">Homeschooling in India</a> · <a href="/homeschooling-guide/">Homeschooling guide</a> · <a href="/unschooling-in-india/">Unschooling in India</a> · <a href="/learn/">Lessons</a> · <a href="/homeschool-science-curriculum-india/">Homeschool curriculum India</a> · <a href="/class-1-science/">Class 1</a> · <a href="/class-2-science/">Class 2</a> · <a href="/class-3-science/">Class 3</a> · <a href="/class-4-science/">Class 4</a> · <a href="/class-5-science/">Class 5</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot note">DeepKids Gurukul, also written Deep Kids, Deepkids or Deep Kids Gurukul: a homeschooling app for Indian families.</p>
+</main>
+</body>
+</html>

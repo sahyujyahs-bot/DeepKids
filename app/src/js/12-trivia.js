@@ -50,7 +50,7 @@ function trivStart(k, lv) {
 // the packs that have questions at the level chosen
 function trivList() {
   const lv = strmLevel();
-  return `<section class="sec pagetop"><h1>${TRIVIA.name}</h1><p class="sm muted">${TRIVIA.about}</p></section>
+  return `<section class="sec pagetop">${shareHead("stream:trivia", TRIVIA.name)}<p class="sm muted">${TRIVIA.about}</p></section>
    <section class="sec">${strmLevelBar(lv)}
    <div class="grid2">${(DATA.trivia || [])
      .filter((P) => P.levels[lv])
@@ -66,7 +66,7 @@ function trivRound() {
     P = trivPack(T.k),
     n = T.qs.length,
     q = T.qs[T.i],
-    top = `<section class="sec pagetop"><h1>${esc(P.name)}</h1>`;
+    top = `<section class="sec pagetop">${shareHead("triv:" + P.k, P.name)}`;
   if (!q)
     return `${top}<p class="sm muted">Level ${T.lv}</p></section><section class="sec"><div class="card r-you tint"><h2>${T.score} of ${n} right</h2><p>${T.score === n ? "Every one. Try the next level up." : "Each round brings different questions."}</p></div>
    <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button>${likeBtn("triv:" + T.k, "this trivia", "inkheart")}${triedSt().no["triv:" + T.k] ? "" : noBtn("triedno", `data-k="triv:${T.k}"`, "this trivia")}</div></section>`;

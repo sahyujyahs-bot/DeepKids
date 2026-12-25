@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make a button that lights an LED (Arduino projects)</title>
+<meta name="description" content="You will build a button and a light on a breadboard, so that the light glows only while the button is pressed, like the light on a doorbell. Then you…">
+<link rel="canonical" href="https://app.deepkids.in/learn/streams/arduino/buttonlamp/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="DeepKids">
+<meta name="theme-color" content="#fcfcf8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DeepKids Gurukul">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Make a button that lights an LED (Arduino projects)">
+<meta property="og:description" content="You will build a button and a light on a breadboard, so that the light glows only while the button is pressed, like the light on a doorbell. Then you…">
+<meta property="og:url" content="https://app.deepkids.in/learn/streams/arduino/buttonlamp/">
+<meta property="og:image" content="https://app.deepkids.in/media/stream/buttonlamp.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="420">
+<meta property="og:image:alt" content="Drawing: Make a button that lights an LED">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Make a button that lights an LED (Arduino projects)">
+<meta name="twitter:description" content="You will build a button and a light on a breadboard, so that the light glows only while the button is pressed, like the light on a doorbell. Then you…">
+<meta name="twitter:image" content="https://app.deepkids.in/media/stream/buttonlamp.jpg">
+<meta name="twitter:image:alt" content="Drawing: Make a button that lights an LED">
+<link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/media/fonts/fonts.css">
+<link rel="stylesheet" href="/learn/learn.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Make a button that lights an LED", "description": "You will build a button and a light on a breadboard, so that the light glows only while the button is pressed, like the light on a doorbell. Then you…", "url": "https://app.deepkids.in/learn/streams/arduino/buttonlamp/", "inLanguage": "en-IN", "image": "https://app.deepkids.in/media/stream/buttonlamp.jpg", "provider": {"@type": "Organization", "name": "DeepKids", "url": "https://www.deepkids.in/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://app.deepkids.in/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://app.deepkids.in/learn/"}, {"@type": "ListItem", "position": 3, "name": "Streams", "item": "https://app.deepkids.in/learn/streams/"}, {"@type": "ListItem", "position": 4, "name": "Arduino projects", "item": "https://app.deepkids.in/learn/streams/arduino/"}, {"@type": "ListItem", "position": 5, "name": "Make a button that lights an LED", "item": "https://app.deepkids.in/learn/streams/arduino/buttonlamp/"}]}]}</script>
+</head>
+<body class="mid">
+<div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="/?open=make:buttonlamp">Open the app</a></div>
+<main>
+<p class="crumbs"><a href="/">Home</a> › <a href="/learn/">Learn</a> › <a href="/learn/streams/">Streams</a> › <a href="/learn/streams/arduino/">Arduino projects</a> › Make a button that lights an LED</p><header class="chero"><p class="eyebrow">Arduino projects · Level 3</p><h1>Make a button that lights an LED</h1><p class="lead">You will build a button and a light on a breadboard, so that the light glows only while the button is pressed, like the light on a doorbell. Then you will make the light stay on for two seconds after one press. It takes about thirty minutes.</p></header>
+<figure class="fig"><img class="hero" src="/media/stream/buttonlamp.jpg" alt="Drawing: Make a button that lights an LED" width="800" height="420" fetchpriority="high"></figure>
+<section><h2>What you need</h2><p>The board, USB cable, laptop with the Arduino IDE and breadboard from Blink a real LED with your Arduino board. One LED, one 220 ohm resistor, one small push button with four legs, and some jumper wires, all from the same kit.</p></section>
+<section><h2>The idea</h2><p>A button is a gap in a wire that closes when you press it. With INPUT_PULLUP, the board holds the button pin HIGH until you press, which joins it to GND and makes it read LOW. An if line in the program turns that reading into a light.</p></section>
+<section><h2>How it starts</h2><ol class="pts"><li>Safety first, before you plug anything in. A grown-up stays near the whole time. The board gets its power only from the USB cable, plugged into a laptop. Never connect the board, or any wire from it, to anything that plugs into a wall socket, and never add a battery. Volts say how hard electricity pushes, and the 5 volts from USB is gentle. Every LED must have a resistor in line with it. Keep wires short and tidy, so that two bare wire ends do not touch by mistake. Unplug the USB cable before you change any wire. LEDs, resistors, buttons and other small parts can be swallowed by a young child, so keep them in a box, and a grown-up keeps the box when you are not using them.</li><li>Build the light first, in the same way as in Blink a real LED with your Arduino board. Pin 8 goes to a resistor, then the LED&#x27;s long leg, and the short leg goes to GND. Upload the blink program for pin 8 and check that it blinks. Then you know that the light part works. Unplug the cable before you add the button.</li></ol><p class="more">5 more steps, each with its picture, in the app</p></section>
+<div class="cta"><h2>Do the whole thing in DeepKids Gurukul</h2><p>Every step has its own picture. Free for the first week.</p><a class="btn" href="/?open=make:buttonlamp">Open it in the app</a></div>
+<section class="levels"><h2>More from Arduino projects</h2><a href="/learn/streams/arduino/paperboard/">Draw a board on paper and switch its pins on and off</a><a href="/learn/streams/arduino/readcode/">Read five lines of code and say what the light will do</a><a href="/learn/streams/arduino/wokwiblink/">Blink a light on screen in the free Wokwi simulator</a><a href="/learn/streams/arduino/wokwibell/">Make a doorbell light with a button in Wokwi</a><a href="/learn/streams/arduino/blinkreal/">Blink a real LED with your Arduino board</a><a href="/learn/streams/arduino/buzzertune/">Play a tune on a buzzer, like a cycle bell</a><a href="/learn/streams/arduino/nightlamp/">Make a night lamp that comes on when it gets dark</a><a href="/learn/streams/arduino/reaction/">Build a reaction-time game with a light and a button</a><a href="/learn/streams/arduino/traffic/">Build a traffic light with a walk button</a></section>
+<p class="foot"><a href="/homeschooling-in-india/">Homeschooling in India</a> · <a href="/homeschooling-guide/">Homeschooling guide</a> · <a href="/unschooling-in-india/">Unschooling in India</a> · <a href="/learn/">Lessons</a> · <a href="/homeschool-science-curriculum-india/">Homeschool curriculum India</a> · <a href="/class-1-science/">Class 1</a> · <a href="/class-2-science/">Class 2</a> · <a href="/class-3-science/">Class 3</a> · <a href="/class-4-science/">Class 4</a> · <a href="/class-5-science/">Class 5</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot note">DeepKids Gurukul, also written Deep Kids, Deepkids or Deep Kids Gurukul: a homeschooling app for Indian families.</p>
+</main>
+</body>
+</html>

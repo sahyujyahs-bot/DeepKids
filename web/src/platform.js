@@ -304,10 +304,10 @@
     // a shadow root, so none of the page's own styles (the sign-in screen has plenty) can move the circle off centre
     w.attachShadow({mode:"open"}).innerHTML=`<style>.c{position:absolute;inset:0;display:grid;place-items:center;font:600 18px/1.4 system-ui,sans-serif;color:#1F2440}.w{text-align:center;width:max-content;max-width:90vw}i{display:block;width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFD27A,#E5503A);animation:p 1.2s ease-in-out infinite}p{margin:0;animation:f 1.2s ease-in-out infinite alternate}@keyframes p{0%,100%{transform:scale(.82);opacity:.7}50%{transform:scale(1.08);opacity:1}}@keyframes f{from{opacity:.55}to{opacity:1}}@media(prefers-reduced-motion:reduce){i,p{animation:none}}</style><div class="c"><div class="w"><i></i><p>${t}</p></div></div>`;document.body.appendChild(w)}
   function load(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=()=>rej(new Error("load "+src));document.head.appendChild(s)})}
-  // a lesson page links here as /?unit=<id>: keep the unit on this device (the Google sign-in drops the address) so Today can offer it
-  function keepLessonLink(){try{const q=new URLSearchParams(location.search),u=q.get("unit");if(!u)return;
-    if(/^[a-z0-9.-]{3,80}$/i.test(u))localStorage.setItem("dk-from-unit",u);
-    q.delete("unit");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash)}catch(e){}}
+  // a public page links here as /?unit=<id>, or /?open=<key> for a stream, a lens and the rest (app/src/js/12-share.js): keep it on this device (the Google sign-in drops the address) so Today can offer it
+  function keepLessonLink(){try{const q=new URLSearchParams(location.search),v=q.get("unit")||q.get("open");if(!v)return;
+    if(/^((make|stream|lens|why|paper|triv):)?[a-z0-9.-]{1,80}$/i.test(v))localStorage.setItem("dk-from-unit",v);
+    q.delete("unit");q.delete("open");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash)}catch(e){}}
   /* who is signed in. The pass lasts an hour and is renewed over the internet; with none, or one too weak to answer in 6 seconds, the
      family still opens as the person already signed in on this device, and the pass is renewed when the connection is back */
   async function openSession(){let kept=null;try{const k=Object.keys(localStorage).find(k=>/^sb-.+-auth-token$/.test(k));kept=JSON.parse(localStorage.getItem(k));if(!kept?.user?.id)kept=null}catch(e){}
