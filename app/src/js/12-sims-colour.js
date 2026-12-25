@@ -812,7 +812,7 @@ SIMS["light-wave-fields"] = {
       if (yes && open.to !== null) shake.push({ from: clock.t, to: null });
       if (!yes && open.to === null) open.to = clock.t;
     });
-    S.toggle("Shaken every which way (unpolarised)", false, (yes) => {
+    S.toggle("Shaken all ways", false, (yes) => {
       mixed = yes;
       draw();
     });
@@ -1423,7 +1423,7 @@ SIMS["earth-compass"] = {
       };
     S.buttons(EARTH_PLACES.map(([w, la, lo]) => [w.replace("the ", ""), () => goTo(la, lo, w)]));
     S.toggle("Show the field loops", true, (on) => (loops.visible = loopTag.visible = on));
-    S.toggle("Show true north and the magnetic pole", false, (on) => ((showNorth = on), update()));
+    S.toggle("Show the two poles", false, (on) => ((showNorth = on), update()));
     S.toggle("Show the numbers", false, (on) => ((showNumbers = on), update()));
     // drag the probe over the globe (a touch near it takes hold; the view turns when the touch is anywhere else)
     const cv = S.gl.domElement,
