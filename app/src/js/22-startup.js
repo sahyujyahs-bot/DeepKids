@@ -1035,6 +1035,7 @@ document.addEventListener("visibilitychange", tutVisible);
 tab = savedTab();
 boot().then(() => {
   signInReturn();
+  ui.booted = true;
   linkOpen();
   pickerLost();
   newUnitsFromLink();

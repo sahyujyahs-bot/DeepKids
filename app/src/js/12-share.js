@@ -45,24 +45,89 @@ const sheetShareKey = () => {
 
 /* A link into the app (/?unit=<id> or /?open=<key>: from a public page, an email, a message) opens that very thing. platform.js
    keeps it on the device as dk-from-unit, a unit's id or one of the keys above, so it outlasts the Google sign-in. It opens once
-   the family is loaded, or as soon as a new family finishes set-up; the walkthrough of Today waits until they come back to it */
+   the family is loaded, or as soon as a new family finishes set-up; the walkthrough of Today waits until they come back to it.
+   Someone with no family here yet (not signed in, or not set up) is a visitor: they get that one thing in full, with a small bar
+   that asks them to sign in, and anything else in the app takes them to the sign-in or set-up. Nothing a visitor does is saved */
+let VISIT = false;
+const visitCame = () => sessionStorage.getItem("dk-link") === "in" && !!lsGet("dk-from-unit");
+// a stand-in family, so that every screen has one to draw for
+function visitStart() {
+  if (!visitCame() || (S.setup && !window.DK_PLATFORM?.visitor)) return;
+  VISIT = true;
+  unsub?.();
+  unsub = store = null;
+  S = {
+    ...fresh(),
+    setup: true,
+    board: "combined",
+    age: 8,
+    subjects: ["sci"],
+    levels: { sci: 3 },
+    guide: { on: false },
+  };
+  ob = null;
+}
+// the thing stays theirs to open again after they join (dk-from-unit is kept)
+function visitLeave() {
+  sessionStorage.setItem("dk-link", "out");
+  location.reload();
+}
+// where the visitor is: a unit, or the place in the app with the page on top of it
+const visitAt = () =>
+  document.getElementById("fxDlg")?.open
+    ? "unit|" + FXU.id
+    : [tab, ui.strm, ui.strmOpen, isPage() ? sheetShareKey() || ui.sheet.mode : ""].join("/").replace(/\/+$/, "");
+// how many free days are left without signing in, and the way to sign in: over the linked thing, or at the top of Today
+function signBar(over) {
+  const P = window.DK_PLATFORM,
+    left = P?.guest && P.guestLeft(),
+    [title, line, label] = P?.guest
+      ? [`${left} free day${left === 1 ? "" : "s"} left`, "Sign in or sign up to keep going.", "Sign in"]
+      : ["Enjoying this?", "Make your child's plan. It takes a minute.", "Start"];
+  return `<aside class="signbar${over ? " over" : ""}"${over ? ' id="visitBar"' : ""}><div><b>${title}</b><span>${line}</span></div><button class="btn sm" data-act="${over ? "visitgo" : "signin"}">${label}</button>${over ? `<button class="visitx" data-act="visitx" aria-label="Close">${icon("close")}</button>` : ""}</aside>`;
+}
+// after every drawing: still at the linked thing (or inside it, a build of a linked stream)? The bar shows; anywhere else, they join
+function visitCheck() {
+  if (!ui.visitAt) return;
+  if (!(visitAt() + "/").startsWith(ui.visitAt + "/")) return visitLeave();
+  if (ui.visitShut) return;
+  const d = document.getElementById("fxDlg"),
+    bar = document.getElementById("visitBar") || htmlToEl(signBar(true)).firstElementChild;
+  bar.onclick = onAct; // it sits outside the parts of the page that listen for taps
+  (d?.open ? d : document.body).append(bar);
+}
 async function linkOpen() {
+  // the account may open during start-up or only after it (googleFamily): whichever ends last opens the link
+  if (!ui.booted || !ACC || ui.lgBusy) return;
+  visitStart();
   const v = lsGet("dk-from-unit");
   if (!v || !S.setup) return;
-  lsDel("dk-from-unit");
+  if (!VISIT) lsDel("dk-from-unit");
   if (DATA.units?.[v]) {
+    (S.linked ||= {})[v] = today; // a Board family can open this one, and come back to it
+    save();
     ui.linkGoing = true;
     await fxOpen(v);
     ui.linkGoing = false;
-    return;
+  } else {
+    const at = keyInfo(v);
+    if (!at) return VISIT && visitLeave();
+    const go = htmlToEl(`<button ${at.act}></button>`).querySelector("button");
+    ACT[go.dataset.act](go, null, go.dataset.act, go.dataset.k);
   }
-  const at = keyInfo(v);
-  if (!at) return;
-  const go = htmlToEl(`<button ${at.act}></button>`).querySelector("button");
-  ACT[go.dataset.act](go, null, go.dataset.act, go.dataset.k);
+  if (!VISIT) return;
+  ui.visitAt = visitAt();
+  visitCheck();
 }
 Object.assign(ACT, {
   share(b) {
     shareKey(b.dataset.k);
+  },
+  visitgo() {
+    visitLeave();
+  },
+  visitx() {
+    ui.visitShut = true;
+    document.getElementById("visitBar").remove();
   },
 });

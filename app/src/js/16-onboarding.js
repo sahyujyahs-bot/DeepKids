@@ -23,6 +23,7 @@ function googleFamily() {
       ui.lgBusy = false;
       tab = savedTab();
       render();
+      linkOpen();
     });
   }
   return true;

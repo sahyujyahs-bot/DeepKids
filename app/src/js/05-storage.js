@@ -42,6 +42,10 @@ async function boot() {
       if (ls) S = { ...fresh(), ...JSON.parse(ls) };
     } catch (e) {}
   }
+  if (P?.visitor) {
+    ACC = "guest"; // linkOpen comes next
+    return;
+  }
   if (!ACC || S.setup) render();
   try {
     const [db, user] = await Promise.all([window.claude?.use?.("db"), window.claude?.use?.("user")]);
@@ -232,6 +236,7 @@ function baseGet() {
 // the copy on this phone; a phone with no room left says so, once each time the app is open
 let roomTold = false;
 function keepHere() {
+  if (VISIT) return;
   _answersBy = null;
   const body = JSON.stringify(keptS());
   if (lsSet(LSK(), body)) return;

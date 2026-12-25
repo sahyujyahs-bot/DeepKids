@@ -429,13 +429,14 @@ function drawAll() {
   editBtn();
   requestAnimationFrame(initPads);
   try {
-    if (ACC) fxFab();
+    if (ACC && !VISIT) fxFab();
   } catch (e) {}
   try {
     fxWay();
   } catch (e) {}
   guideCheck();
   weekKeepSoon();
+  if (VISIT) visitCheck();
 }
 function renderMain() {
   if (tab === "today" && ui.lastTab && ui.lastTab !== "today") ui.tday = null;
@@ -472,11 +473,9 @@ function renderMain() {
     return;
   }
   if (!S.setup && !ob) return startOnboarding();
-  nav.hidden = !!ob;
-  document.getElementById("me").hidden = !!ob;
-  document.getElementById("remBtn").hidden = !!ob;
+  nav.hidden = document.getElementById("me").hidden = document.getElementById("remBtn").hidden = !!ob || VISIT;
   remDraw();
-  document.getElementById("guideBtn").hidden = !!ob;
+  document.getElementById("guideBtn").hidden = !!ob || VISIT;
   document.getElementById("snd").innerHTML = icon(soundOn ? "sound" : "mute");
   document.getElementById("snd").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
   document.getElementById("me").innerHTML = meAvatar();
@@ -495,7 +494,7 @@ function renderMain() {
   const vk = ob ? "ob" : tab,
     kept = ui.lastView === vk ? keepInputs(m) : null,
     page = ob || !isPage() ? vk : [vk, ui.sheet.mode, ui.sheet.k, ui.sheet.id].join(),
-    h = `<div class="wrap">${banner}${ob ? viewOnboarding() : isPage() ? pageView() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`;
+    h = `<div class="wrap">${banner}${tab === "today" && !ob && !isPage() && window.DK_PLATFORM?.guest && !VISIT ? signBar() : ""}${ob ? viewOnboarding() : isPage() ? pageView() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`;
   ui.lastView = vk;
   // the same screen again changes only where it differs; another screen is drawn whole
   if (ui.lastPage === page) redraw(m, h);
