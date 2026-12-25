@@ -80,7 +80,14 @@ function sunGround(S, { house, stickH }) {
       ["South", 0, 1],
       ["East", 1, 0],
       ["West", -1, 0],
-    ].map(([name, x, z]) => S.label(name, [x * 5.9, 0.3, z * 5.9], 0.6));
+    ].map(([name, x, z]) => S.label(name, [x * 5.9, 0.3, z * 5.9], 0.45)),
+    names = {
+      sun: life4Name(S, "Sun", [0, 0, 0], 0.45),
+      stick: life4Name(S, "stick", [0, stickH + 0.6, 0], 0.45),
+      shadow: life4Name(S, "shadow", [0, 0.4, 0], 0.45),
+      path: life4Name(S, "Sun's path", [0, 0, 0], 0.45),
+      sky: life4Name(S, "white arcs: the sky", [0, SUN_AWAY + 0.9, 0], 0.4),
+    };
   S.gl.shadowMap.enabled = true;
   S.sun.castShadow = true;
   S.sun.shadow.mapSize.set(2048, 2048);
@@ -120,10 +127,12 @@ function sunGround(S, { house, stickH }) {
     home.add(walls, roof);
     home.position.set(2.6, 0, 1.2);
     scene.add(home);
+    life4Name(S, "house", [4, 1.9, 2.3], 0.45);
   }
   return {
     compass,
     trail,
+    names,
     // the Sun at a latitude, a day's lean (dec) and a time (hours after noon): its height, and the shadow's length in
     // sticks (Infinity when it is down), and where the shadow's tip lies
     put(lat, dec, hrs) {
@@ -136,26 +145,28 @@ function sunGround(S, { house, stickH }) {
       S.sun.intensity = up ? 2.6 * Math.min(1, y * 5) : 0;
       S.ambient.intensity = 0.3 + 0.8 * Math.max(0, Math.min(1, y * 4));
       S.gl.domElement.parentNode.style.background = sunSky(T, y);
+      names.sun.visible = sunBall.visible;
+      names.sun.position.set(x * SUN_AWAY, y * SUN_AWAY + 0.8, z * SUN_AWAY);
+      names.shadow.visible = y > 0.05;
+      if (y > 0.05) {
+        const k = Math.min(0.5, 4.2 / (Math.hypot(x, z) / y) / stickH);
+        names.shadow.position.set((-x / y) * stickH * k, 0.4, (-z / y) * stickH * k);
+      }
       return { dir: [x, y, z], alt: Math.asin(y) / DEG, len, tip: [(-x / y) * stickH, 0, (-z / y) * stickH] };
     },
     // draw the Sun's whole path for a day: from where it comes up to where it goes down
     path(lat, dec) {
       const hl = daylight(lat, dec) / 2;
       trail.geometry.dispose();
-      trail.geometry = new T.BufferGeometry().setFromPoints(
-        Array.from({ length: 61 }, (_, i) => {
-          const [x, y, z] = skyDir(lat, dec, -hl + (2 * hl * i) / 60);
-          return new T.Vector3(x * SUN_AWAY, Math.max(y, 0) * SUN_AWAY, z * SUN_AWAY);
-        }),
-      );
+      const along = Array.from({ length: 61 }, (_, i) => {
+        const [x, y, z] = skyDir(lat, dec, -hl + (2 * hl * i) / 60);
+        return new T.Vector3(x * SUN_AWAY, Math.max(y, 0) * SUN_AWAY, z * SUN_AWAY);
+      });
+      trail.geometry = new T.BufferGeometry().setFromPoints(along);
+      names.path.position.copy(along[3]).y += 0.6;
     },
   };
 }
-// the standing words about the Sun's lean for a day: south of straight overhead, or north of it
-const sunLean = (lat, dec) =>
-  dec < lat
-    ? "The Sun's path leans towards the south."
-    : "The Sun is north of straight overhead now, so its path leans towards the north.";
 // a Play and Pause button; playing() says whether it is running (never when the child asked for less motion)
 const sunPlay = (S, label) => {
   let on = false;
@@ -185,11 +196,11 @@ SIMS["sun-path-shadow"] = {
           r = g.put(place.lat, dec, hrs - 12),
           sky = sunBearing(r.dir);
         g.path(place.lat, dec);
-        const lead = `${place.name}, ${dateName(day)}, ${earthClock(hrs)} by the Sun. `;
+        const lead = `${place.name}, ${dateName(day)}, ${earthClock(hrs)}: `;
         S.say(
           r.alt <= 0
-            ? `${lead}The Sun is under the ground, because the Earth has turned away from it. No Sun, no shadow. ${sunLean(place.lat, dec)}`
-            : `${lead}The Sun is ${sunHeightWord(r.alt)} in the ${sky}, so the shadow is ${r.len > 1.5 ? "long" : r.len > 0.7 ? "medium" : "short"} and points ${sunOpposite(sky)}. ${sunLean(place.lat, dec)} The Sun is not really moving: the Earth is turning. Never look at the Sun.`,
+            ? `${lead}the Sun is under the ground, because the Earth has turned away. No Sun, no shadow.`
+            : `${lead}the Sun is ${sunHeightWord(r.alt)} in the ${sky}, so the shadow is ${r.len > 1.5 ? "long" : r.len > 0.7 ? "medium" : "short"} and points ${sunOpposite(sky)}. The Earth is turning, not the Sun. Never look at the Sun.`,
         );
       },
       time = sunClockSlider(S, "Time by the Sun", [4.5, 19.5, hrs], (v) => ((hrs = v), sync()));
@@ -201,15 +212,16 @@ SIMS["sun-path-shadow"] = {
         ["21 Jun", 171],
       ].map(([name, d]) => [name, () => ((day = d), sync())]),
     );
-    S.toggle("Show the Sun's path", true, (on) => (g.trail.visible = on));
+    S.toggle("Show the Sun's path", true, (on) => (g.trail.visible = g.names.path.visible = on));
     S.toggle("Show north, south, east, west", true, (on) => g.compass.forEach((l) => (l.visible = on)));
     S.buttons([play.button]);
     S.orbit.target.set(0, 2.4, 0);
-    S.camera.position.set(4, 5.6, 10.4);
+    S.camera.position.set(6, 8.2, 15.5);
     S.camera.fov = 34;
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 22;
     S.orbit.maxPolarAngle = Math.PI / 2 - 0.03;
+    life4Lift(S);
     S.frame((dt) => play.playing() && time.set(hrs + dt * 1.2 > 19.5 ? 4.5 : hrs + dt * 1.2));
   },
 };
@@ -233,7 +245,8 @@ SIMS["sun-height-shadow"] = {
         new T.MeshBasicMaterial({ color: 0xffffff, side: T.DoubleSide }),
       ),
       you = new T.Mesh(new T.SphereGeometry(0.1, 12, 8), new T.MeshBasicMaterial({ color: 0xff3b6b })),
-      angle = S.label("", [0, 0, 0], 0.5),
+      angle = life4Name(S, "", [0, 0, 0], 0.45),
+      rayName = life4Name(S, "Sun's ray", [0, 0, 0], 0.4),
       side = new T.PerspectiveCamera(32, 1, 0.1, 100);
     let lat = 28.6,
       day = 354,
@@ -247,7 +260,7 @@ SIMS["sun-height-shadow"] = {
     scene.add(globe, ray, tri, rim, you);
     side.position.set(8, -59.4, 0);
     side.lookAt(home.x, home.y + 0.2, home.z);
-    S.inset(side, "You are the red dot", [0.67, 0.5, 0.3]);
+    S.inset(side, "You are the red dot", [0.7, 0.52, 0.26]);
     const pts = (...p) => p.map((v) => new T.Vector3(...v)),
       redraw = () => {
         const dec = sunDecl(day),
@@ -259,24 +272,24 @@ SIMS["sun-height-shadow"] = {
         g.path(lat, dec);
         // the little Earth turned so that you are on top, lit by the very same Sun
         earthPlaceOnTop(T, globe, lat, 77);
-        ray.visible = tri.visible = angle.visible = showTri && close;
+        ray.visible = tri.visible = angle.visible = rayName.visible = showTri && close;
         if (close) {
           ray.geometry.dispose();
           ray.geometry = new T.BufferGeometry().setFromPoints(pts(sunAt, r.tip));
           tri.geometry.dispose();
           tri.geometry = new T.BufferGeometry().setFromPoints(pts(top, [0, 0, 0], r.tip));
-          angle.position.set(r.tip[0], 0.5, r.tip[2]);
+          angle.position.set(r.tip[0], 1.3, r.tip[2]);
+          rayName.position.set((sunAt[0] + r.tip[0]) / 2, (sunAt[1] + r.tip[1]) / 2 + 0.5, (sunAt[2] + r.tip[2]) / 2);
           angle.userData.set(r.alt > 88.5 ? "Sun straight overhead" : `Sun height ${Math.round(r.alt)}°`);
         }
-        const place = `${dateName(day)}, ${earthClock(hrs)} by the Sun, latitude ${lat.toFixed(1)}° N. `,
-          why =
-            "A high Sun makes a short shadow; a low Sun makes a long one. The Sun's height changes because the Earth leans, not because the Sun comes nearer. Never look at the Sun.";
+        const place = `${dateName(day)}, ${earthClock(hrs)}, ${lat.toFixed(1)}° N: `,
+          why = "High Sun, short shadow. The Earth's lean changes the Sun's height. Never look at the Sun.";
         S.say(
           r.alt <= 0
-            ? `${place}The Sun is under the ground, so there is no shadow. ${why}`
+            ? `${place}the Sun is under the ground, so no shadow.`
             : r.alt > 88.5
-              ? `${place}The Sun is straight overhead, so the stick has almost no shadow: a Zero Shadow Day! This happens only between the Tropics. ${why}`
-              : `${place}The Sun is ${Math.round(r.alt)}° above the ground, in the ${sky}. The shadow points ${sunOpposite(sky)}${numbers ? ` and is ${r.len > 30 ? "very long" : r.len.toFixed(1) + " sticks long"}` : ""}. ${why}`,
+              ? `${place}the Sun is straight overhead: almost no shadow, a Zero Shadow Day! Only between the Tropics. ${why}`
+              : `${place}the Sun is ${Math.round(r.alt)}° high in the ${sky}; the shadow points ${sunOpposite(sky)}${numbers ? ` and is ${r.len > 30 ? "very long" : r.len.toFixed(1) + " sticks long"}` : ""}. ${why}`,
         );
       },
       latS = sunSlider(
@@ -301,11 +314,12 @@ SIMS["sun-height-shadow"] = {
     S.toggle("Show the triangle", true, (on) => ((showTri = on), redraw()));
     S.toggle("Show numbers", false, (on) => ((numbers = on), redraw()));
     S.orbit.target.set(0, 2.4, 0);
-    S.camera.position.set(4, 5.6, 10.4);
+    S.camera.position.set(6, 8.2, 15.5);
     S.camera.fov = 34;
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 22;
     S.orbit.maxPolarAngle = Math.PI / 2 - 0.03;
+    life4Lift(S);
   },
 };
 
@@ -385,14 +399,18 @@ SIMS["spin-or-sun"] = {
       scene.add(
         new T.ArrowHelper(new T.Vector3(-1, 0, 0), new T.Vector3(4.0, 0.8 + z * 0.4, z), 1, 0xffc83d, 0.3, 0.17),
       );
-    S.label("Sun, far away", [4.3, 1.8, 0], 0.45);
-    S.label("Earth turns this way", [0, R * 1.35 + 0.55, 0], 0.4);
-    const you = S.label(place.name, [0, 0, 0], 0.45);
-    S.inset(look, `You, standing in ${place.name}`, [0.02, 0.03, 0.38]);
-    S.orbit.target.set(0.2, -0.9, 0);
-    camera.position.set(3.6, 2.8, 10);
+    life4Name(S, "Sun, far away", [4.3, 1.9, 0], 0.55);
+    life4Name(S, "sunlight", [3.4, -0.2, 0], 0.5);
+    life4Name(S, "Earth turns this way", [0, R * 1.35 + 0.8, 0], 0.5);
+    life4Name(S, "Earth", [1.4, -2.5, 0.5], 0.6);
+    life4Name(S, "axis", [0, -R * 1.3 - 0.5, 0], 0.5);
+    const you = life4Name(S, `${place.name} (you)`, [0, 0, 0], 0.45);
+    S.inset(look, `Your view in ${place.name}`, [0.01, 0.55, 0.26]);
+    S.orbit.target.set(0.9, -0.4, 0);
+    camera.position.set(3.7, 2.6, 12.8);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 16;
+    life4Lift(S);
 
     let hrs = 8,
       yaw = -90; // which way you look: 0 south, -90 east, 90 west (degrees)
@@ -425,13 +443,12 @@ SIMS["spin-or-sun"] = {
         you.position.copy(pos).addScaledVector(n, 0.75);
         you.visible = n.dot(camera.position.clone().normalize()) > 0.2;
         const alt = Math.asin(s) / DEG,
-          clock = `In ${place.name} it is ${earthClock(hrs)}.`,
-          end =
-            "From space the Sun stays still and the Earth turns, west to east. (Not to scale: the Sun is far bigger and farther away.)";
+          clock = `In ${place.name} it is ${earthClock(hrs)}`,
+          end = "From space the Sun stays still; the Earth turns, west to east. (Not to scale.)";
         S.say(
           alt <= 0
-            ? `${clock} It is night: the Earth has turned ${place.name} away from the Sun. ${end}`
-            : `${clock} From the ground the Sun is ${sunHeightWord(alt)} in the ${sunBearing([east.x, 0, south.x])}, and it seems to cross the sky. ${end}`,
+            ? `${clock}: night. The Earth has turned ${place.name} away from the Sun. ${end}`
+            : `${clock}: the Sun looks ${sunHeightWord(alt)} in the ${sunBearing([east.x, 0, south.x])} and seems to cross the sky. ${end}`,
         );
       },
       time = sunClockSlider(S, "Time in Delhi", [0, 24, hrs], (v) => ((hrs = v), update()));
@@ -463,7 +480,7 @@ SIMS["noon-travels-west"] = {
         const pin = new T.Mesh(new T.SphereGeometry(0.07, 12, 8), new T.MeshBasicMaterial({ color: c.color }));
         pin.position.copy(onEarth(T, c.lat, c.lon, R * 1.01));
         globe.add(pin);
-        return { pin, label: S.label("", [0, 0, 0], 0.36) };
+        return { pin, label: S.label("", [0, 0, 0], 0.85) };
       }),
       clockLine = new T.Line(
         new T.BufferGeometry().setFromPoints(
@@ -494,12 +511,16 @@ SIMS["noon-travels-west"] = {
       scene.add(
         new T.ArrowHelper(new T.Vector3(-1, 0, 0), new T.Vector3(4.4, 0.5 + z * 0.4, z), 1, 0xffc83d, 0.3, 0.17),
       );
-    S.label("Sun, far away", [4.7, 1.4, 0], 0.4);
-    S.label("Noon line", [1.1, 2.4, 0], 0.4);
+    life4Name(S, "Sun, far away", [4.7, 1.6, 0], 0.55);
+    life4Name(S, "yellow arrows: sunlight", [3.6, -1.1, 0.6], 0.5);
+    life4Name(S, "yellow arc: noon line", [1.5, 2.5, 0], 0.5);
+    life4Name(S, "Earth", [-2.3, 0.2, 1.6], 0.6);
+    const istName = life4Name(S, "pink: 82.5° E, India's clock", [0, 0, 0], 0.5);
     S.orbit.target.set(1.2, 0, 0);
-    camera.position.set(2.4, 7.6, 4.4);
+    camera.position.set(3, 9.4, 5.4);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 14;
+    life4Lift(S);
 
     let ist = 12;
     const play = sunPlay(S, "Turn the Earth"),
@@ -520,8 +541,10 @@ SIMS["noon-travels-west"] = {
             .addScaledVector(across, i ? 1.1 : -1.1);
           label.visible = n.dot(eye) > 0.25;
         });
+        istName.position.copy(onEarth(T, -8, SUN_IST_LON, R * 1.12)).applyMatrix4(globe.matrixWorld);
+        istName.visible = clockLine.visible && istName.position.clone().normalize().dot(eye) > 0.25;
         S.say(
-          `Every clock in India says ${earthClock(ist)}. By the Sun it is ${earthClock(sunTime(SUN_NOON_CITIES[0]))} in Dwarka but ${earthClock(sunTime(SUN_NOON_CITIES[1]))} in Dibrugarh (names show Sun time). The Earth turns 15° each hour, so noon travels west: 4 minutes for each degree. Noon reaches Dibrugarh about 1 hour 44 minutes before Dwarka. Indian clocks follow the pink 82.5° E line, a choice that fits no city exactly. (Earth and Sun are not to scale.)`,
+          `Every clock in India says ${earthClock(ist)}. By the Sun it is ${earthClock(sunTime(SUN_NOON_CITIES[0]))} in Dwarka but ${earthClock(sunTime(SUN_NOON_CITIES[1]))} in Dibrugarh: noon travels west, 4 minutes for each degree. (Not to scale.)`,
         );
       },
       time = sunClockSlider(S, "Indian clock (IST)", [0, 24, ist], (v) => ((ist = v), update()));
@@ -634,7 +657,8 @@ SIMS["pole-star-height"] = {
         ["Cassiopeia", 9],
         ["Orion", 16],
         ["Sirius", sirius],
-      ].map(([text, i]) => ({ i, label: S.label(text, [0, 0, 0], 0.8) }));
+      ].map(([text, i]) => ({ i, label: S.label(text, [0, 0, 0], 0.8) })),
+      pointerName = S.label("pointer stars", [0, 0, 0], 0.6);
     let lat = 28.6,
       hrs = 0,
       trailsOn = false,
@@ -675,7 +699,7 @@ SIMS["pole-star-height"] = {
         new T.LineBasicMaterial({ color: 0x6f90b8 }),
       ),
     );
-    S.inset(side, "Side view of Earth", [0.7, 0.02, 0.28]);
+    S.inset(side, "Earth side view: axis → Dhruva", [0.01, 0.58, 0.26]);
     // you stand at the middle of the ground and turn your head: dragging looks around, and does not move you
     camera.fov = 78;
     camera.position.set(0, 0.15, 0);
@@ -735,11 +759,21 @@ SIMS["pole-star-height"] = {
         ]);
         const [px, pole, pz] = where[0];
         if (focus) {
-          S.orbit.target.set(px * 0.001, 0.15 + pole * 0.001, pz * 0.001);
+          // look a little below the Pole Star, so that it stays clear of the text panel
+          const flat = Math.hypot(px, pz) || 1,
+            tilt = Math.max(-1.2, Math.asin(pole) - 12 * DEG);
+          S.orbit.target.set(
+            (px / flat) * Math.cos(tilt) * 0.001,
+            0.15 + Math.sin(tilt) * 0.001,
+            (pz / flat) * Math.cos(tilt) * 0.001,
+          );
           focus = false;
         }
+        const [mx, my, mz] = [1, 2, 3].map((k) => (at3(where[1])[k - 1] + at3(where[2])[k - 1]) / 2);
+        pointerName.position.set(mx, my + 0.6, mz);
+        pointerName.userData.up = my > 0.3;
         S.say(
-          `Latitude ${lat.toFixed(1)}° N, ${earthClock(20 + hrs)}. Dhruva, the Pole Star, is ${Math.round(Math.asin(pole) / DEG)}° above the north horizon: about the same number as your latitude. The Earth turns, so the whole sky seems to circle Dhruva, but Dhruva hardly moves. ${lat < 3 ? "At the equator it sits on the horizon. " : ""}South of the equator there is no Pole Star. Drag to look around.`,
+          `Latitude ${lat.toFixed(1)}° N, ${earthClock(20 + hrs)}: Dhruva, the Pole Star, is ${Math.round(Math.asin(pole) / DEG)}° above the north horizon, about your latitude. ${lat < 3 ? "(On the equator it sits on the horizon.) " : ""}The sky seems to circle Dhruva, which hardly moves. Drag to look around.`,
         );
       },
       latS = sunSlider(
@@ -768,6 +802,7 @@ SIMS["pole-star-height"] = {
       const gaze = camera.getWorldDirection(new T.Vector3()),
         ahead = (label, cone) => label.position.clone().normalize().dot(gaze) > cone;
       for (const { label } of names) label.visible = label.userData.up && ahead(label, 0.75);
+      pointerName.visible = pointerName.userData.up && lines.visible && ahead(pointerName, 0.75);
       for (const label of compass) label.visible = ahead(label, 0.6);
     });
     drawTrails();
@@ -829,10 +864,11 @@ SIMS["saptarishi-side"] = {
           0.27,
         ),
       ),
-      earthName = S.label("Earth (you)", [0, 0.5, 0], 0.4);
+      farName = S.label("yellow lines: how far", [0, 0, 0], 0.3),
+      earthName = S.label("Earth (you)", [0, 0.5, 0], 0.3);
+    for (const n of [...names, farName, earthName]) (n.userData.s0 = n.scale.clone()), (n.userData.tw0 = n.userData.tw);
     S.ambient.intensity = 1;
     S.sun.intensity = 0;
-    S.orbit.target.copy(mid);
     camera.fov = 38;
     S.orbit.minDistance = 1.5;
     S.orbit.maxDistance = 20;
@@ -844,13 +880,24 @@ SIMS["saptarishi-side"] = {
           .clone()
           .multiplyScalar(Math.cos(turn))
           .addScaledVector(across.clone().cross(back), Math.sin(turn))
-          .multiplyScalar(1 + 1.6 * Math.sin(turn));
-      camera.position.copy(mid).add(eye);
+          .multiplyScalar(1 + 2.8 * Math.sin(turn));
+      // the view sits a little low, so that the stars stay clear of the text panel; names grow with the distance
+      const k = Math.pow(eye.length() / back.length(), 0.7);
+      const low = (0.1 + 0.11 * Math.sin(turn)) * eye.length();
+      camera.position.copy(mid).add(eye).y -= low;
+      S.orbit.target.copy(mid).y -= low;
+      [...names, farName, earthName].forEach((n) => {
+        n.scale.copy(n.userData.s0).multiplyScalar(k);
+        n.userData.tw = n.userData.tw0 * k;
+      });
+      names.forEach((n, i) => (n.position.y = flat[i].y + lift[i] * k));
+      farName.position.copy(mid).multiplyScalar(0.5).y += 0.5 * k;
+      earthName.position.y = 0.5 * k;
       earth.visible = earthName.visible = deg > 6;
       S.say(
         deg < 6
-          ? "From Earth the seven stars look like a ladle on one flat sky. Now fly round them with the slider."
-          : `The stars are at very different distances. Kratu is ${SKY_SAPTA_LY[0]} light-years from Earth, Marichi ${SKY_SAPTA_LY[6]}, and the other five 79 to 84. They look like neighbours only from Earth. (1 light-year is about 9.5 lakh crore km. Stars drawn far bigger than life.)`,
+          ? "From Earth the seven stars look like a ladle on one flat sky. Fly round them with the slider."
+          : `The stars are at very different distances: Kratu is ${SKY_SAPTA_LY[0]} light-years away, Marichi ${SKY_SAPTA_LY[6]}, the other five 79 to 84. They look like neighbours only from Earth. (Stars drawn far too big.)`,
       );
     };
     const flyS = sunSlider(S, "Fly round", [0, 90, 0, 1], (v) => `${v}°`, fly);
@@ -859,7 +906,8 @@ SIMS["saptarishi-side"] = {
       ["From the side", () => flyS.set(90)],
     ]);
     S.toggle("Join the stars", true, (on) => (lines.visible = on));
-    S.toggle("Show how far", false, (on) => (toEarth.visible = on));
+    S.toggle("Show how far", false, (on) => (toEarth.visible = farName.visible = on));
+    farName.visible = false;
     S.toggle("Show names", true, (on) => names.forEach((n) => (n.visible = on)));
   },
 };
@@ -883,12 +931,12 @@ const SUN_LAYERS = [
   },
   {
     name: "Surface",
-    text: "There is no solid ground. The surface is only where the gas gets thin enough for light to escape. Just above is a thin pink layer, the chromosphere. Dark patches are sunspots: cooler places.",
+    text: "There is no solid ground: the surface is where the gas gets thin enough for light to escape. Dark patches are sunspots, cooler places.",
     num: "About 5,500 °C. Sunspots are about 3,800 °C.",
   },
   {
     name: "Corona",
-    text: "The Sun's outer air: thin, and hotter than the surface. We see it as a glow when the Moon covers the Sun in a total eclipse (use eclipse glasses, never your eyes).",
+    text: "The Sun's outer air: thin, and hotter than the surface. We see it as a glow in a total eclipse (use eclipse glasses, never your eyes).",
     num: "More than a million °C.",
   },
 ];
@@ -1012,7 +1060,9 @@ SIMS["cut-open-sun"] = {
         [0.98, 0.55],
         [1.2, 0.9],
       ],
-      names = SUN_LAYERS.map((l) => S.label(l.name, [0, 0, 0], 0.32));
+      names = SUN_LAYERS.map((l) => S.label(l.name, [0, 0, 0], 0.32)),
+      whole = S.label("the Sun: a ball of gas", [0, 1.4, 0], 0.5),
+      fuzz = S.label("fuzzy edge: no hard skin", [1.5, 0.6, 0], 0.5);
     let open = 100,
       pick = -1,
       numbers = false,
@@ -1021,7 +1071,8 @@ SIMS["cut-open-sun"] = {
     scene.add(shell, haze);
     S.orbit.minDistance = 3;
     S.orbit.maxDistance = 9;
-    S.camera.position.set(-3.4, 1.8, 4.2);
+    S.orbit.target.set(0, -0.8, 0);
+    S.camera.position.set(-3.4, 1, 4.2);
     S.camera.fov = 40;
     const show = () => {
         const cut = edge ? 0 : open, // looking at the fuzzy edge, the Sun is whole
@@ -1042,15 +1093,17 @@ SIMS["cut-open-sun"] = {
           n.visible = cut > 8;
           n.scale.set(i === pick ? 3 : 2.56, i === pick ? 0.38 : 0.32, 1);
         });
+        whole.visible = cut <= 8 && !edge;
+        fuzz.visible = edge;
         shell.material.opacity = edge ? 0.25 : 1;
         fog.forEach((f) => (f.visible = edge));
         const l = SUN_LAYERS[pick];
         S.say(
           edge
-            ? "There is no hard edge. The Sun is gas all the way out, and the “surface” is only where the gas becomes thin enough for light to escape. (Fog drawn on purpose; layers not to scale.)"
+            ? "There is no hard edge: the Sun is gas all the way out. The “surface” is where it gets thin enough for light to escape. (Fog drawn on purpose.)"
             : l
               ? `${l.name}: ${l.text}${numbers ? ` ${l.num}` : ""}`
-              : `The Sun is a star: a huge ball of gas. It is not a fire; deep inside, hydrogen joins to make helium and gives out energy. Tap a layer to read about it. Layers are not drawn to scale. Never look at the Sun.`,
+              : `The Sun is a star: a huge ball of gas, not a fire. Deep inside, hydrogen joins to make helium. Tap a layer to read about it. (Not to scale. Never look at the Sun.)`,
         );
       },
       slice = S.slider("Cut it open", [0, 120, open, 1], "°", (v) => ((open = v), show()));
@@ -1162,15 +1215,22 @@ SIMS["toy-torch-wall"] = {
     wall.position.set(SUN_WALL + 0.1, 2.75, 0);
     post.scale.y = 1;
     scene.add(floor, wall, toy, post, ...rays);
-    const torchName = S.label("Torch", [SUN_TORCH_AT, 2.5, 0], 0.55),
-      toyName = S.label("Toy (a card)", [0, 3.0, 0], 0.5);
-    S.label("Wall", [SUN_WALL - 0.2, 4.4, -3], 0.55);
+    const torchName = life4Name(S, "torch", [SUN_TORCH_AT, 2.5, 0], 0.6),
+      toyName = life4Name(S, "toy (a card)", [0, 3.0, 0], 0.6),
+      names = {
+        shadow: life4Name(S, "shadow", [SUN_WALL - 0.4, 1.5, 0], 0.6),
+        rays: life4Name(S, "yellow lines: light", [-3.4, 0.9, 1.8], 0.5),
+        second: life4Name(S, "second torch", [SUN_TORCH_AT, 3.3, 1.3], 0.55),
+      };
+    life4Name(S, "wall", [SUN_WALL - 0.2, 4.9, -2.6], 0.6);
+    life4Name(S, "floor", [3, 0.15, 3.8], 0.6);
     S.orbit.target.set(0.5, 1.5, 0);
-    S.camera.position.set(-9.8, 3.6, 5.4);
+    S.camera.position.set(-12.6, 4.6, 6.9);
     S.camera.fov = 45;
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 22;
     S.orbit.maxPolarAngle = Math.PI / 2 - 0.03;
+    life4Lift(S);
     const draw = () => {
       const poly = SUN_SHAPES[shape],
         outline = new T.Shape(poly.map(([a, b]) => new T.Vector2(a, b))),
@@ -1188,7 +1248,10 @@ SIMS["toy-torch-wall"] = {
       post.scale.y = 0.95;
       post.position.set(x, 0.475, 0);
       toyName.position.set(x, 2.8, 0);
-      torchName.userData.set(far ? "Sun, far away" : "Torch");
+      torchName.userData.set(far ? "Sun, far away" : "torch");
+      names.rays.visible = showRays;
+      names.rays.position.x = ((far ? x - 3 : lampX) + x) / 2;
+      names.second.visible = second && !far;
       LAMPS.forEach(([up, side], k) => {
         const { g, bulb } = lampGroups[k],
           ly = 1.5 + up,
@@ -1228,15 +1291,15 @@ SIMS["toy-torch-wall"] = {
       });
       const near = (x + 3.2) / 6.4;
       S.say(
-        `A shadow is where the light cannot reach, because the toy is in the way. ${
+        `A shadow is where the toy blocks the light. ${
           far
-            ? "Sunlight comes from so far away that the shadow is the same size as the toy, wherever the toy stands."
+            ? "Sunlight comes from so far that the shadow is the toy's size, wherever it stands."
             : near < 0.4
               ? "The toy is near the torch, so its shadow is big."
               : near > 0.7
-                ? "The toy is near the wall, so its shadow is about the size of the toy."
+                ? "The toy is near the wall, so its shadow is about its own size."
                 : "Slide the toy nearer the torch and the shadow grows."
-        } ${second ? "Two torches make two shadows. " : ""}${!far && size > 0.45 ? "A big torch gives fuzzy edges: part of the torch still lights them." : ""}`,
+        } ${second ? "Two torches, two shadows. " : ""}${!far && size > 0.45 ? "A big torch gives fuzzy edges." : ""}`,
       );
     };
     sunSlider(
