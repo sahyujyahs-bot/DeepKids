@@ -1700,6 +1700,7 @@ function pathSync() {
       }
       return;
     }
+    stepEnd(s); // a lesson Shuffle brought in was from the old level's plan
     // the old order was for the old level: only what the family chose, or set as a goal, stays in front
     S.next = {
       ...S.next,
@@ -25315,9 +25316,11 @@ function uwDays() {
       whys = {},
       why = (id) => whys[id];
     if (St.board && St.board.date !== today) {
-      [...St.board.units.map((x) => x.id), St.board.idea].forEach(
-        (id) => id && ((St.shown = St.shown || {})[id] = St.board.date),
-      );
+      // the cards of a day that turned into a day off (unwell, a trip) come again, as that evening showed
+      if (!dayOff(St.board.date))
+        [...St.board.units.map((x) => x.id), St.board.idea].forEach(
+          (id) => id && ((St.shown = St.shown || {})[id] = St.board.date),
+        );
       St.board = null;
     }
     const going = uwGoingIds()
@@ -25351,8 +25354,9 @@ function uwDays() {
         }),
       ),
       far = (id) => (near.has(id) ? 0 : lvGap(id)),
-      // where to look for what a unit builds on: everything for one of their own level, else only its own line
-      waitsFor = (x) => (lvGap(x) ? [line.includes(x) ? line : ideas] : [line, ideas]),
+      // where to look for what a unit builds on: what the family put first, and everything for one of their own level, else
+      // only its own line
+      waitsFor = (x) => [first, ...(lvGap(x) ? [line.includes(x) ? line : ideas] : [line, ideas])],
       // the next one of a line for day d: the nearest level, then not on the board yet, then the longest ago; never before
       // one it builds on that is still to do, unless the family put it there (flat)
       next = (L, shown, d, not, flat) => {

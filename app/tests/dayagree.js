@@ -200,6 +200,26 @@ const START = Date.parse("2026-12-28T10:00:00+05:30"),
     early,
   );
 
+  // a day that turns into an unwell day after its cards were shown: tomorrow is still what the evening showed
+  const ill = await u.evaluate(() => {
+    addInterest("Birds");
+    commit();
+    day(0);
+    ui.dump = {};
+    localDump("Anu is unwell today");
+    addParsed();
+    day(0);
+    const eve = uwPicks(dayNo + 1).map((x) => x.id);
+    return { eve, off: dayOff(today) };
+  });
+  await u.clock.setFixedTime(new Date(START + DAY));
+  const next = await u.evaluate(() => {
+    rollDay();
+    day(0);
+    return uwPicks().map((x) => x.id);
+  });
+  say(ill.off && next.join() === ill.eve.join(), "after an unwell day comes what that evening showed", { ill, next });
+
   // a lesson Shuffle brought in goes when the level changes
   const w = await family({ levels: { sci: 5, math: 3, eng: 3, hin: 3 } }),
     after = await w.evaluate(() => {

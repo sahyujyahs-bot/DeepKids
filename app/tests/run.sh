@@ -91,6 +91,7 @@ node "$ROOT/app/tests/learner.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/goals.js" http://127.0.0.1:8777/app.html
 [ -f "$ROOT/web/public/app.js" ] && node "$ROOT/web/tests/test_older_family.js" && node "$ROOT/web/tests/test_copy.js" && node "$ROOT/web/tests/test_name.js" && node "$ROOT/web/tests/test_guest.js"
 node "$ROOT/app/tests/families.js" http://127.0.0.1:8777/app.html
+U=http://127.0.0.1:8777/app.html node "$ROOT/app/tests/anyfamily.js" 7000 12
 node "$ROOT/app/tests/dayagree.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/planread.js" http://127.0.0.1:8777/app.html
 [ "$1" = snapshot ] && node "$ROOT/app/tests/snapshot.js" http://127.0.0.1:8777/app.html "${2:-$ROOT/app/tests/snapshots}"

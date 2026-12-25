@@ -159,9 +159,11 @@ function uwDays() {
       whys = {},
       why = (id) => whys[id];
     if (St.board && St.board.date !== today) {
-      [...St.board.units.map((x) => x.id), St.board.idea].forEach(
-        (id) => id && ((St.shown = St.shown || {})[id] = St.board.date),
-      );
+      // the cards of a day that turned into a day off (unwell, a trip) come again, as that evening showed
+      if (!dayOff(St.board.date))
+        [...St.board.units.map((x) => x.id), St.board.idea].forEach(
+          (id) => id && ((St.shown = St.shown || {})[id] = St.board.date),
+        );
       St.board = null;
     }
     const going = uwGoingIds()
