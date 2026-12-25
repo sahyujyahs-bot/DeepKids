@@ -55,7 +55,7 @@ function visitStart() {
   if (!visitCame() || (S.setup && !window.DK_PLATFORM?.visitor)) return;
   VISIT = true;
   unsub?.();
-  unsub = store = null;
+  unsub = store = opening = null;
   S = {
     ...fresh(),
     setup: true,

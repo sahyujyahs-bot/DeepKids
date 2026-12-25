@@ -28,9 +28,10 @@ let n = 0;
   const device = async () => {
     const ctx = await b.newContext({ viewport: { width: 400, height: 860 } });
     await ctx.exposeFunction("dbGet", (path) => (path in db ? copy(db[path]) : null));
-    await ctx.exposeFunction("dbSet", (path, v) => {
+    await ctx.exposeFunction("dbSet", (path, v, { at = new Date(Date.now() + ++n).toISOString(), was } = {}) => {
+      if (was !== undefined && was !== (wrote[path] || "")) return "conflict";
       db[path] = copy(v);
-      return (wrote[path] = new Date(Date.now() + ++n).toISOString());
+      wrote[path] = at;
     });
     await ctx.exposeFunction("dbStamp", (path) => wrote[path] || "");
     await ctx.addInitScript(() => {
@@ -41,11 +42,11 @@ let n = 0;
         async get() {
           online();
           const v = await window.dbGet(path);
-          return { exists: !!v, data: () => v };
+          return { exists: !!v, data: () => v, at: await window.dbStamp(path) };
         },
-        async set(v) {
+        async set(v, opt) {
           online();
-          return window.dbSet(path, v);
+          if ((await window.dbSet(path, v, opt)) === "conflict") throw { code: "conflict" };
         },
         async stamp() {
           online();

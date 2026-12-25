@@ -111,7 +111,7 @@
   async function shrink(blob,max,q){try{if(!blob.type||!blob.type.startsWith("image/")||blob.type==="image/gif"||blob.type==="image/svg+xml")return blob;const b=await createImageBitmap(blob),s=Math.min(1,max/Math.max(b.width,b.height));if(s===1&&blob.size<400*1024)return blob;const c=document.createElement("canvas");c.width=Math.round(b.width*s);c.height=Math.round(b.height*s);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(b,0,0,c.width,c.height);const out=await new Promise(r=>c.toBlob(r,"image/jpeg",q));return out&&out.size<blob.size?out:blob}catch(e){return blob}}
   async function fn(name,body){let r;try{r=await fetch((name==="claude"&&C.functionsUrl)||(C.supabaseUrl+"/functions/v1/"+name),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body)})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
     let j=null;try{j=await r.json()}catch(e){}if(!r.ok)throw err(j?.code||"unavailable",j?.message||("HTTP "+r.status));return j}
-  const snap=(row)=>({exists:!!row,data:()=>row?row.data:undefined});
+  const snap=(row)=>({exists:!!row,data:()=>row?row.data:undefined,at:row?.updated_at||""});
 
   /* ---------- db: private family documents + shared topic library ---------- */
   function makeDb(){
@@ -121,11 +121,16 @@
       if(!isPrivate(path)){const [coll,...rest]=path.split("/");return sharedDoc(coll,rest.join("/"))}
       return {
         async get(){const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw err("db_error",error.message);return snap(data)},
-        async set(obj){const at=new Date().toISOString(),{error}=await docs().upsert({path,owner:uid,data:obj,updated_at:at});if(error)throw err("db_error",error.message);return at},
+        /* with {at,was} it is written only if the copy there is still the one of `was` ("" = none yet), so two devices never write over each other */
+        async set(obj,{at=new Date().toISOString(),was}={}){const row={path,owner:uid,data:obj,updated_at:at};let res;
+          if(was===undefined)res=await docs().upsert(row);
+          else if(!was)res=await docs().insert(row);
+          else{res=await docs().update({data:obj,updated_at:at}).eq("path",path).eq("updated_at",was).select("path");if(!res.error&&!res.data.length)throw err("conflict")}
+          if(res.error)throw err(res.error.code==="23505"?"conflict":"db_error",res.error.message)},
         async stamp(){const {data,error}=await docs().select("updated_at").eq("path",path).maybeSingle();if(error)throw err("db_error",error.message);return data?new Date(data.updated_at).toISOString():""},
         async update(obj){const cur=(await this.get()).data()||{};return this.set({...cur,...obj})},
         async delete(){const {error}=await docs().delete().eq("path",path);if(error)throw err("db_error",error.message)},
-        onSnapshot(cb,onErr){let last=null,stop=false;const poll=async()=>{if(stop||document.hidden)return;try{const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw error;const v=data?.updated_at||"";if(last!==null&&v!==last)cb(snap(data));last=v}catch(e){onErr&&onErr(e)}};
+        onSnapshot(cb,onErr){let last="",stop=false;const poll=async()=>{if(stop||document.hidden)return;try{const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw error;const v=data?.updated_at||"";if(v!==last)cb(snap(data));last=v}catch(e){onErr&&onErr(e)}};
           poll();const t=setInterval(poll,60000),vis=()=>{if(!document.hidden)poll()};document.addEventListener("visibilitychange",vis);return ()=>{stop=true;clearInterval(t);document.removeEventListener("visibilitychange",vis)}}}}
     function sharedDoc(coll,id){return {
       async get(){const {data,error}=await shared().select("id,data").eq("coll",coll).eq("id",id).maybeSingle();if(error)throw err("db_error",error.message);return snap(data)},

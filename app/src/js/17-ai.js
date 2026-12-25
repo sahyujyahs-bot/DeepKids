@@ -80,6 +80,10 @@ function billingView() {
   setSheetTitle("Plan and subscription");
   return billingBody();
 }
+const subGoesOn = () => {
+  const sub = window.DK_PLATFORM?.plus?.()?.subscription;
+  return ["active", "authenticated", "pending"].includes(sub?.status) && !sub.cancel_at_period_end;
+};
 // the whole plan, shown where it is wanted (Profile > Subscription): the free week, the plans with prices, credits, payments
 function billingBody() {
   const P = window.DK_PLATFORM?.plus?.();

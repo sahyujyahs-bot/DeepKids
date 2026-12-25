@@ -110,8 +110,10 @@ async function openAccount(acct, name) {
   if (DBR && (navigator.onLine || !S.setup)) {
     ui.acctLoading = !S.setup; // until the saved family arrives, don't show set-up
     try {
-      store = DBR.doc("data/users/" + UIDR + "/acct_" + acct);
-      const snap = await store.get();
+      // `store` is set only once the two copies are joined: what is done meanwhile is kept here, and is in S by then
+      const mine = DBR.doc("data/users/" + UIDR + "/acct_" + acct);
+      opening = mine;
+      const snap = await mine.get();
       const remote = snap.exists ? snap.data() : null;
       const ks = await DBR.doc("data/users/" + UIDR + "/session")
           .get()
@@ -127,10 +129,11 @@ async function openAccount(acct, name) {
       // a Google account that has no family yet brings in the families saved under the older phone-number screen, so
       // signing in again never starts a family afresh; the fullest family (old or new) is the base and the others merge
       // into it. An account that already has its own family never takes another log-in's family, whatever the session says
+      if (opening !== mine) return; // another log-in was opened meanwhile
       const hasOwn = [local, remote, legacy].some((x) => x?.setup),
         older = !known.adopted && !hasOwn && acct.startsWith("g") ? await olderFamilies(acct) : [];
       if (local) local = S; // with what was done while the account was opening
-      let m = joinFamily(baseGet(), local, remote?.setup !== undefined ? remote : null);
+      let m = joinFamily(agreedOn(remote), local, remote?.setup !== undefined ? remote : null);
       if (remote) baseKeep(JSON.stringify(remote)); // joined now: joining it again must change nothing
       const more = [legacy, ...older]
         .filter((x) => x?.setup)
@@ -145,18 +148,18 @@ async function openAccount(acct, name) {
       if (name && !S.parent?.name) S.parent = { ...(S.parent || {}), name };
       S.acct = acct;
       S.updatedAt = older.length ? Date.now() : Math.max(S.updatedAt || 0, 1);
-      await writeNow(remote);
+      store = mine;
+      opening = null;
+      await writeNow(snap);
       await DBR.doc("data/users/" + UIDR + "/session").set({ acct, at: Date.now(), migrated: true, adopted: true });
-      unsub = store.onSnapshot(
-        (s) => {
-          const r = s.exists ? s.data() : null;
-          if (r && takeIn(r)) save(); // this device had something of its own: the account gets it too
-        },
+      // news from another device: read again in turn with the saving, as this answer may already be older than what was sent since
+      unsub = mine.onSnapshot(
+        (s) => s.exists && (!s.at || atOf(s) !== seenAt) && writeNow(),
         () => {},
       );
     } catch (e) {
       console.warn("account sync failed", e);
-      store = null;
+      store = opening = null;
       syncMode = "device";
       setTimeout(backOnline, 15e3); // the connection may be back without the phone saying so
     }
@@ -184,18 +187,24 @@ async function olderFamilies(acct) {
   }
 }
 // wipes this log-in's family (plan, progress, classes, notes), so the welcome slides, sign-in and set-up can be tried afresh
+// true once this family is gone from the account too; if the account cannot be reached, nothing is deleted anywhere
 async function deleteProfile() {
-  const acct = ACC;
+  const acct = ACC,
+    was = S;
   clearTimeout(saveTimer);
-  padsHere().forEach((pad) => lsDel(padKey(pad)));
-  (S.work || []).forEach((w) => (isVoiceHere(w) ? voiceDel(w.id) : ASSETS?.delete(w.id).catch(() => {})));
-  S = fresh();
-  S.acct = acct;
-  S.updatedAt = Date.now();
+  S = { ...fresh(), acct, updatedAt: Date.now() };
+  if (DBR && !(store && (await writeNow()) && !S.setup)) {
+    clearTimeout(saveTimer);
+    S = was;
+    return false;
+  }
   lsSet(LSK(), JSON.stringify(S));
+  const { work = [] } = was;
+  padsHere().forEach((pad) => lsDel(padKey(pad)));
+  work.forEach((w) => (isVoiceHere(w) ? voiceDel(w.id) : ASSETS?.delete(w.id).catch(() => {})));
   lsDel("dk-backup-" + acct);
   lsSet("dk-known", JSON.stringify(JSON.parse(lsGet("dk-known") || "[]").filter((x) => x.acct !== acct)));
-  if (store) await writeNow().catch(() => {});
+  return true;
 }
 async function logout() {
   if (store) {
@@ -226,7 +235,9 @@ async function logout() {
   render();
 }
 let lastSaved = 0,
-  seenAt = ""; // when the account's copy was last written by this device
+  opening = null, // the account being opened, until it is joined with what is on this device
+  seenAt = ""; // when the account's copy this device last read or wrote was written
+const atOf = (snap) => (snap.at ? new Date(snap.at).toISOString() : "");
 function baseGet() {
   try {
     return JSON.parse(lsGet(LSK_BASE()));
@@ -241,7 +252,7 @@ function keepHere() {
   _answersBy = null;
   const body = JSON.stringify(keptS());
   if (lsSet(LSK(), body)) return;
-  lsDel(LSK_BASE()); // the family itself comes before the copy it is compared with
+  [LSK_BASE(), LSK_SENT()].forEach(lsDel); // the family itself comes before the copies it is compared with
   if (lsSet(LSK(), body) || roomTold) return;
   roomTold = true;
   toast(
@@ -251,11 +262,35 @@ function keepHere() {
     9000,
   );
 }
-const baseKeep = (json) => lsSet(LSK_BASE(), json) || lsDel(LSK_BASE()); // no room: better no base than an old one
+function baseKeep(json) {
+  if (!lsSet(LSK_BASE(), json)) lsDel(LSK_BASE()); // no room: better no base than an old one
+}
+// What this device sent waits here until the account has answered. The answer can be lost on the way, or the app closed first,
+// so each device leaves its mark in what it sends (S.marks): when the account's copy carries the mark of one of these, that one
+// did arrive, and both sides agree on it
+const LSK_SENT = () => LSK_BASE() + "-sent";
+const deviceId = () => lsGet("dk-device") || (lsSet("dk-device", newId()), lsGet("dk-device") || "one");
+function sentList() {
+  try {
+    return JSON.parse(lsGet(LSK_SENT())) || [];
+  } catch (e) {
+    return [];
+  }
+}
+// the newest few; with no room for them, only the last one, or none
+const sentKeep = (list) =>
+  lsSet(LSK_SENT(), JSON.stringify(list.slice(-3))) ||
+  lsSet(LSK_SENT(), JSON.stringify(list.slice(-1))) ||
+  lsDel(LSK_SENT());
+function agreedOn(r) {
+  const base = baseGet(),
+    mark = (c) => c?.marks?.[deviceId()];
+  return mark(base) === mark(r) ? base : sentList().find((c) => mark(c) === mark(r)) || base;
+}
 // the account's copy joins what is on this device; true when this device had something the account does not
 function takeIn(r) {
   if (r.setup === undefined) return !sameData(r, S);
-  const m = joinFamily(baseGet(), S, r),
+  const m = joinFamily(agreedOn(r), S, r),
     news = !sameData(m, S);
   baseKeep(JSON.stringify(r));
   if (news) {
@@ -266,22 +301,39 @@ function takeIn(r) {
   return !sameData(m, r);
 }
 // Every save to the account goes through here, one at a time. It reads the account first, so another device's work is joined
-// in and never written over. `known` is the account's copy when it was read a moment ago
+// in and never written over; when another device writes between the reading and the writing, the account says so ("conflict")
+// and this starts again. `known` is the account's copy when it was read a moment ago
 function writeNow(known) {
   const to = store,
+    once = async (known) => {
+      // nothing new in the account since this device last read or wrote it: no need to download the family again
+      const same = !known && seenAt && to.stamp && (await to.stamp()) === seenAt,
+        snap = known || (same ? { at: seenAt } : await to.get());
+      if (store !== to) return;
+      if (snap.exists && !takeIn(snap.data())) {
+        seenAt = atOf(snap);
+        return;
+      }
+      const at = new Date().toISOString();
+      S.marks = { ...S.marks, [deviceId()]: at };
+      const body = JSON.stringify(keptS());
+      sentKeep([...sentList(), JSON.parse(body)]);
+      await to.set(JSON.parse(body), { at, was: snap.at || "" });
+      if (store !== to) return;
+      seenAt = at;
+      baseKeep(body);
+      lsDel(LSK_SENT());
+    },
     p = saving
       .then(async () => {
-        // nothing new in the account since this device last read or wrote it: no need to download the family again
-        const same = known === undefined && seenAt && to.stamp && (await to.stamp()) === seenAt,
-          snap = known === undefined && !same ? await to.get() : null,
-          r = snap ? (snap.exists ? snap.data() : null) : known;
-        if (store !== to) return;
-        if (r && !takeIn(r)) return;
-        const body = JSON.stringify(keptS());
-        const at = await to.set(JSON.parse(body));
-        if (store !== to) return;
-        seenAt = at || "";
-        baseKeep(body);
+        for (let tries = 0; ; tries++)
+          try {
+            return await once(tries ? undefined : known);
+          } catch (e) {
+            if (e?.code !== "conflict" || tries > 5) throw e;
+            seenAt = "";
+            sentKeep(sentList().slice(0, -1)); // this one was refused, so it never arrived
+          }
       })
       .then(
         () => {
@@ -358,6 +410,7 @@ function dataBox() {
   return `<p class="xs muted">One file with everything: your plan, progress, answers, routines and photos. Use it to keep a backup, or to move to the DeepKids website. <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a> · <a href="/terms.html" target="_blank" rel="noopener">Terms</a></p>
   <div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn soft sm" data-act="dexport" ${P ? "disabled" : ""}>${P?.what === "out" ? esc(P.msg) : "Save a copy"}</button><label class="btn line sm pointer">${P?.what === "in" ? esc(P.msg) : "Bring in a copy"}<input type="file" id="importFile" accept=".zip,.json,application/zip,application/json" hidden ${P ? "disabled" : ""}></label></div>`;
 }
+// the whole family as one file; true when it was made
 async function dataExport() {
   ui.dx = { what: "out", msg: "Packing…" };
   renderSheet();
@@ -387,6 +440,7 @@ async function dataExport() {
     renderSheet();
     await saveDoc(blob, name);
     if (miss) toast(`${miss} photo${miss > 1 ? "s" : ""} couldn't be added`);
+    return true;
   } catch (e) {
     ui.dx = null;
     renderSheet();
@@ -441,14 +495,11 @@ async function dataImport(file) {
   }
   if (
     !confirm(
-      `Bring in ${st.child || "this family"}'s data? It replaces what's on this device now. Your current data is kept as a backup file first.`,
+      `Bring in ${st.child || "this family"}'s data? It replaces what is here now, on all your devices.${S.setup ? " A copy of what is here now is saved as a file first." : ""}`,
     )
   )
     return;
-  try {
-    const bk = JSON.stringify({ app: "DeepKids", v: 1, exported: new Date().toISOString(), state: S });
-    lsSet("dk-backup-" + (ACC || "guest"), bk);
-  } catch (e) {}
+  if (S.setup && !(await dataExport())) return;
   ui.dx = { what: "in", msg: "Bringing it in…" };
   renderSheet();
   const W = st.work || [],

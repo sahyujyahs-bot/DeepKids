@@ -216,7 +216,7 @@ function delGrp() {
     "Delete this profile",
     "Start again from the welcome screens",
     ui.delAsk
-      ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes, notes, photos and drawings from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
+      ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes, notes, photos and drawings from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.${subGoesOn() ? " Your subscription goes on until you cancel it under Subscription." : ""}</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
       : `<p class="sm">Wipe this log-in's family and sign out, then try the welcome screens, sign-in and set-up from the start.</p><button class="btn line sm" data-act="delprofile">Delete this profile…</button>`,
     ui.delAsk,
   )}`;
@@ -627,7 +627,11 @@ Object.assign(ACT, {
   },
   delprofileyes(b, e, a, k) {
     ui.delAsk = false;
-    deleteProfile().then(logOutNow);
+    deleteProfile().then((gone) => {
+      if (gone) return logOutNow();
+      toast("Couldn't reach your account, so nothing was deleted. Try again with internet.");
+      renderSheet();
+    });
   },
   seg(b, e, a, k) {
     navPush();
