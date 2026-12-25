@@ -188,7 +188,7 @@ const ENGINE_STROKES = [
   {
     name: "squeeze",
     petrol: "both valves shut. The piston slides up and squeezes the mixture. Squeezing a gas heats it.",
-    diesel: "the air is squeezed to a eighteenth of its space and gets hotter than 500 °C from squeezing alone.",
+    diesel: "the air is squeezed to an eighteenth of its space and gets hotter than 500 °C from squeezing alone.",
   },
   {
     name: "push",
