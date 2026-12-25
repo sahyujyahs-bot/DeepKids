@@ -309,7 +309,7 @@ function becauseLikes() {
         .map((id) => unitBy("unit|" + id))
         .map(
           (u) =>
-            `<button class="plain likecard" data-act="chapter" data-k="${esc(u.k)}">${coverPic(u)}<b>${esc(u.title)}</b></button>`,
+            `<button class="plain likecard" data-act="chapter" data-k="${esc(u.k)}">${coverPic(u)}<b>${esc(u.title)}</b>${highTag(u.c.unit)}</button>`,
         )
         .join("")}</div></section>`
     : "";

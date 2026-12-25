@@ -14,15 +14,21 @@ function ixMap(name) {
   const t = (DATA.ladder?.sci || []).find((x) => x.name.toLowerCase() === name.toLowerCase());
   return t ? { t: [ixSlugOf(t)], w: [] } : { t: [], w: [name.toLowerCase()] };
 }
+// how far a unit is from the child's level in its subject
+const lvGap = (id) => Math.abs(+id.split(".L")[1] - (S.levels?.[id.split(".")[0]] || 3));
 const _ixUnits = {};
-// the units for an interest, whatever their level: its own topics before looser matches, the child's level first within each
+// the units for an interest, the child's level first and then the others. One on our list has its science units tagged
+// (interest_units.json); for words a family typed, or a topic's name, they are found by topic and words
 function ixUnits(name) {
-  const lvl = S.levels?.sci || 3,
-    key = name + "|" + lvl + "|" + (S.levels?.math || 3);
+  const key = name + "|" + (S.levels?.sci || 3) + "|" + (S.levels?.math || 3);
   if (_ixUnits[key]) return _ixUnits[key];
   const m = ixMap(name),
-    L = (id) => +id.split(".L")[1],
-    life = new Set(
+    near = (a, b) => lvGap(a) - lvGap(b);
+  if (m.u) {
+    const maths = Object.keys(DATA.units).filter((id) => m.s?.includes(id.split(".")[0]));
+    return (_ixUnits[key] = [...m.u, ...maths].sort(near));
+  }
+  const life = new Set(
       lifeGuess(name)
         .links.map((l) => l.k.replace(/^unit\|/, ""))
         .filter((id) => DATA.units?.[id]),
@@ -30,12 +36,12 @@ function ixUnits(name) {
     rows = Object.entries(DATA.units || {})
       .map(([id, u]) => {
         const p = id.split("."),
-          own = (p[0] === "sci" && m.t.includes(p[1])) || m.s?.includes(p[0]),
+          own = p[0] === "sci" && m.t.includes(p[1]),
           tier = own ? 0 : life.has(id) || ixHas(u.title + " " + (u.subtopic || ""), m.w) ? 1 : 2;
-        return { id, tier, gap: Math.abs(L(id) - (S.levels?.[p[0]] || 3)), order: u.order };
+        return { id, tier, order: u.order };
       })
       .filter((r) => r.tier < 2)
-      .sort((a, b) => a.tier - b.tier || a.gap - b.gap || a.order - b.order);
+      .sort((a, b) => a.tier - b.tier || near(a.id, b.id) || a.order - b.order);
   return (_ixUnits[key] = rows.map((r) => r.id));
 }
 // a paper is nearer to an interest when its topics are the interest's topics, or its words match
@@ -108,6 +114,7 @@ function uwLists() {
   const ids = [];
   for (let i = 0; lists.some((l) => l.ids[i]); i++)
     lists.forEach((l) => l.ids[i] && !ids.includes(l.ids[i]) && ids.push(l.ids[i]));
+  ids.sort((a, b) => lvGap(a) - lvGap(b));
   return (_uwSeq = { key, lists, ids, out });
 }
 // the Planner's order of units for an Unschooling family: interests first, a new idea after every two
@@ -172,9 +179,18 @@ const chosenRows = () =>
         go: statusOf(u.k) === "learning" ? "Go on" : "Start",
       }),
     );
+// of an interest's units not begun: the science ones nearest the child's level, so the next level comes only when those are used up
+function uwNearest(ids) {
+  const free = ids.filter((id) => uwState(id) === "none"),
+    sci = (id) => id.startsWith("sci."),
+    gap = Math.min(...free.filter(sci).map(lvGap));
+  return free.filter((id) => !sci(id) || lvGap(id) === gap);
+}
 function uwPicksFresh(day, first) {
   const seed = uwSeed(day),
-    L = uwLists().lists.filter((l) => l.ids.some((id) => uwState(id) === "none")),
+    L = uwLists()
+      .lists.map((l) => ({ why: l.why, ids: uwNearest(l.ids) }))
+      .filter((l) => l.ids.length),
     // first, what goes deeper into something they finished on another track, then what the family added to its plan
     out = crossNext().map((x) => ({ id: x.to.c.unit, why: `Goes deeper into ${x.from.title}` }));
   chosenLeft().forEach((u) => {
@@ -183,21 +199,26 @@ function uwPicksFresh(day, first) {
   });
   for (let i = 0; out.length < 2 && i < Math.min(2, L.length); i++) {
     const l = L[(first ? i : seed * 2 + i) % L.length],
-      free = l.ids.filter((id) => uwState(id) === "none" && !out.some((o) => o.id === id));
+      free = l.ids.filter((id) => !out.some((o) => o.id === id));
     if (free.length) out.push({ id: free[first ? 0 : (seed * 3) % free.length], why: l.why });
   }
   return out;
 }
 const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
+// the tag on a unit from a level above the child's, wherever one is offered
+const highTag = (id) =>
+  +id.split(".L")[1] > (S.levels?.[id.split(".")[0]] || S.levels?.sci || 3)
+    ? `<span class="hightag">↑ Higher level</span>`
+    : "";
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
-  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: "uwdone", u: id })}</div>`;
+  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${highTag(id)}${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: "uwdone", u: id })}</div>`;
 }
 // a topic in a list: a small picture, its name, where it sits, and a Start button (the same row as every other list in Plan)
 const uwRow = (id) => {
   const u = DATA.units[id];
-  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">Not started</span><br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span></div>${noBtn("uwno", `data-u="${esc(id)}"`, u.title)}<button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">Start</button></div>`;
+  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">Not started</span> ${highTag(id)}<br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span></div>${noBtn("uwno", `data-u="${esc(id)}"`, u.title)}<button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">Start</button></div>`;
 };
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
@@ -247,7 +268,7 @@ function uwNew(day = dayNo) {
     u = DATA.units[id],
     t = (DATA.ladder?.sci || []).find((x) => ixSlugOf(x) === uwTopicOf(id)),
     name = t?.name || u.topic;
-  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button></span>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: false, u: id, ink: true })}</div>`;
+  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b>${highTag(id)}<span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button></span>${uwTools("unit|" + id, u.title, { like: "unit|" + id, no: "uwno", done: false, u: id, ink: true })}</div>`;
 }
 // a new idea they spent time on, or finished, becomes an interest
 function uwBite() {

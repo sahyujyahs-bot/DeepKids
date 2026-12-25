@@ -40,6 +40,7 @@ node "$ROOT/app/tests/shop.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/sideprep.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitlinks.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitopen.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/partplace.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/parts.js"  # the built website (web/public): run python3 web/build_web.py first
 node "$ROOT/app/tests/offline.js"  # the built website too
 node "$ROOT/app/tests/sims.js" http://127.0.0.1:8777/app.html
@@ -50,6 +51,7 @@ node "$ROOT/app/tests/likes.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/libsubject.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/share.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/todaystay.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/kidlevel.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/search.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/websearch.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/shelfphotos.js" http://127.0.0.1:8777/app.html

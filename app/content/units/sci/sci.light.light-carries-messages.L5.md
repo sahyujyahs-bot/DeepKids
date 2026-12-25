@@ -772,9 +772,9 @@ Nobody answered. The lagoon went from green to grey. Far out, a single lamp was 
 - **What is information?** Engineers measure it in bits and build the world's networks on that measure. Whether information is a real ingredient of the world, like energy, or only a way of describing arrangements of matter, is argued over by physicists and philosophers.
 
 ## Questions to ask kids
-- Look at the wall of a tumbler of water from above. What do you see, and what do you think makes it?
-- If you could ask a sea cable engineer one question, what would it be?
-- A call goes as sound, then current, then numbers, then radio, then light. Which step do you find most surprising, and why?
+- Fill a clear tumbler with water. Look down through the top of the water at the inside of the tumbler's side. It can shine like a silver mirror. Why do you think that happens?
+- Messages between countries travel as light through long cables lying on the sea floor. If you met someone who repairs those cables, what would you ask them?
+- When you talk on a mobile phone, the sound of your voice is changed into electricity, then into numbers, then into radio waves, and then into light inside a cable. Which of these changes surprises you most, and why?
 
 ## Jokes
 - Why did the engineer choose glass for the message? *She wanted a clear connection.*

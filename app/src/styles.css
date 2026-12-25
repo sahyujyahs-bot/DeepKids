@@ -6216,6 +6216,21 @@ body.ai-locked [data-fx="photo"]::after {
   border-radius: 999px !important;
   font: var(--t-label) !important;
 }
+.hightag {
+  display: inline-block;
+  width: max-content;
+  max-width: 100%;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--sunbg);
+  color: var(--sunink);
+  font: var(--t-caption);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.likecard .hightag {
+  margin-top: 6px;
+}
 .pill.completed {
   background: var(--aqua) !important;
   color: #fff !important;
