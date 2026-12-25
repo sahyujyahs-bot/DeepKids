@@ -73,7 +73,6 @@ SIMS["push-the-balance"] = {
         new T.EdgesGeometry(new T.BoxGeometry(W, H, D)),
         new T.LineBasicMaterial({ color: 0xa9c0f0, transparent: true, opacity: 0.75 }),
       ),
-      panel = mechText(S, [-4, 4, 0], 0.008, 3, true),
       cold = new T.Color(0x24408f),
       hot = new T.Color(0xff6a2b),
       unit = () => {
@@ -102,18 +101,17 @@ SIMS["push-the-balance"] = {
       say = () => {
         const text = {
           start:
-            "Brown gas molecules keep joining into pale pairs, and pairs keep splitting. When joining and splitting happen equally often, the amounts hold steady. Settled is not stopped!",
-          hot: "Hotter: pairs split more often, so the balance shifts towards brown singles. Splitting takes heat in, so the shift undoes part of your heating.",
-          cool: "Cooler: fewer pairs split, so the balance shifts towards pale pairs. Joining gives heat out.",
-          squeeze:
-            "Squeezed: singles meet more often and join, which leaves fewer molecules to push on the walls. The rule tells the direction only: the gas still ends up more crowded than before.",
+            "Brown singles keep joining into pale pairs, and pairs keep splitting. When both happen equally often, the amounts hold steady.",
+          hot: "Hotter: more pairs split, so more brown singles. Splitting takes heat in, which undoes part of your heating.",
+          cool: "Cooler: fewer pairs split, so more pale pairs. Joining gives heat out.",
+          squeeze: "Squeezed: singles meet more often and join, so there are more pairs. Watch the join count.",
           release: "More room: singles meet less often, so more pairs stay split.",
-          add: "More brown gas: joining speeds up until splitting catches up. Only part of what you added ends up as pairs.",
+          add: "More brown gas: joining speeds up until splitting catches up.",
           catalyst:
-            "A catalyst speeds up joining and splitting equally. The balance is reached sooner, at the same place.",
-          plain: "Without the catalyst both directions slow down equally. The balance stays where it was.",
+            "The catalyst speeds up joining and splitting equally, so the balance comes sooner, at the same place.",
+          plain: "No catalyst: both ways slow down equally. The balance stays where it was.",
         }[why];
-        S.say(text + " (Molecules are drawn far too big.)");
+        S.say(text + " (Molecules drawn far too big.)");
       },
       step = (dt) => {
         const speed = 1.1 * Math.sqrt(heat),
@@ -184,21 +182,27 @@ SIMS["push-the-balance"] = {
         slab.position.x = x + 0.07;
         rod.position.x = x + 2.1;
         plate.material.color.copy(cold).lerp(hot, (heat - 1) / 4);
-        panel.set([
-          `Singles ${singles}   Pairs ${mols.length - singles}`,
-          `Joining: ${joins.toFixed(1)} a second`,
-          `Splitting: ${splits.toFixed(1)} a second`,
-        ]);
+        names.single.userData.set(`brown: ${singles} singles`);
+        names.pair.userData.set(`pale: ${mols.length - singles} pairs`);
+        names.rate.userData.set(`${joins.toFixed(1)} join, ${splits.toFixed(1)} split a second`);
+        names.plunger.position.x = x + 2.3;
       };
     rod.rotation.z = Math.PI / 2;
     glass.position.y = H / 2;
     scene.add(balls.mesh, haze, plate, slab, rod, glass);
-    S.label("Brown: single", [-1.7, -0.6, 0], 0.55);
-    S.label("Pale: joined pair", [1.6, -0.6, 0], 0.55);
-    camera.position.set(0.4, 2.9, 9.4);
-    S.orbit.target.set(0.4, 1.75, 0);
+    const names = {
+      single: life4Name(S, "brown: 20 singles", [-2.3, H + 0.75, 0]),
+      pair: life4Name(S, "pale: 14 pairs", [2.3, H + 0.75, 0]),
+      rate: life4Name(S, "1.3 join, 1.3 split a second", [0, H + 2.1, 0], 0.5),
+      plunger: life4Name(S, "plunger", [W / 2 + 2.3, H / 2 + 0.55, 0]),
+    };
+    life4Name(S, "hot plate", [1.6, -0.5, 1.4]);
+    life4Name(S, "glass box", [-2.4, -0.5, 1.4]);
+    camera.position.set(0.4, 3.0, 12.4);
+    S.orbit.target.set(0.4, 1.9, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 16;
+    life4Lift(S);
     add(20);
     for (let i = 0; i < 14; i++) add(1), (mols[mols.length - 1].pair = true);
     joins = splits = 1.3;
@@ -255,7 +259,6 @@ SIMS["tangled-chains"] = {
       tieMat = new T.MeshStandardMaterial({ color: 0xfff06a, emissive: 0x6b5a00, roughness: 0.4 }),
       rods = Array.from({ length: 16 }, () => new T.Mesh(new T.CylinderGeometry(0.09, 0.09, 1, 8), tieMat)),
       grips = [-1, 1].map((s) => simShape(T, new T.BoxGeometry(0.5, 2.5, 2.1), 0x8b93a8, [s * 1.7, 0, 0])),
-      panel = mechText(S, [-4, 3, 0], 0.008, 3, true),
       a = new T.Vector3(),
       b = new T.Vector3();
     let ties = [], // { i, j, on }
@@ -347,11 +350,7 @@ SIMS["tangled-chains"] = {
             }
         }
         for (const t of ties) if (t.on && gap(t.i, t.j) > 0.62) t.on = false; // pulled too hard: this tie lets go
-        let lined = 0;
-        for (let i = 0; i < N; i++) {
-          balls.put(i, pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]);
-          if (i % CHAIN_BEADS) lined += Math.abs(pos[i * 3] - pos[i * 3 - 3]) / gap(i, i - 1);
-        }
+        for (let i = 0; i < N; i++) balls.put(i, pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2]);
         balls.done();
         rods.forEach((rod, k) => {
           const t = ties[k];
@@ -360,33 +359,41 @@ SIMS["tangled-chains"] = {
         });
         grips.forEach((g, k) => (g.position.x = (k ? 1 : -1) * (1.7 + pull / 2)));
         const held = ties.filter((t) => t.on).length,
-          one = whole();
-        panel.set([
-          `Ties holding: ${held} of ${ties.length}`,
-          `Chains lined up: ${Math.round((lined / (N - CHAIN_COUNT)) * 100)}%`,
-          one ? "One piece" : pull > 0.4 ? "Pulled apart" : "Loose chains",
-        ]);
+          one = whole(),
+          shown = rods.findIndex((r) => r.visible);
+        names.count.userData.set(`ties holding: ${held} of ${ties.length}`);
+        names.tie.visible = shown >= 0;
+        if (shown >= 0) names.tie.position.fromArray(pos, ties[shown].i * 3).y += 0.55;
+        names.left.position.x = -1.7 - pull / 2;
+        names.right.position.x = 1.7 + pull / 2;
         S.say(
           (!ties.length
             ? pull > 0.4
-              ? "Nothing ties these chains together, so they slide past each other and the block comes apart, like runny glue. Add ties and pull again."
-              : "Each noodle is one long chain molecule. Pull, and see what the chains do with no ties between them."
+              ? "No ties, so the chains slide past each other and the block comes apart, like runny glue. Add ties."
+              : "Each coloured line of beads is one long chain. Pull, and see what the chains do with no ties."
             : !one
               ? held < ties.length
-                ? "The pull was too much: ties let go and the net tore. More ties make a firmer net. Let go of the pull, then tie again."
-                : "These few ties do not yet join the chains of one grip to the chains of the other, so the block still comes apart. Add more ties."
+                ? "Too much pull: ties let go and the net tore. Let go of the pull, then tie again."
+                : "These few ties do not yet join the two grips' chains, so the block comes apart. Add more ties."
               : pull > 0.4
-                ? "The yellow ties (like borax in slime) join chain to chain into one net. As you pull, the chains straighten and line up, and the block holds."
-                : "Yellow ties join chain to chain into one net: that is how borax turns glue into slime. Now pull.") +
-            " (A real chain has thousands of units. These have 11.)",
+                ? "Yellow ties (like borax in slime) join the chains into one net. Pulled, the chains line up and hold."
+                : "Yellow ties join chain to chain into one net, as borax does in slime. Now pull.") +
+            " (Real chains have thousands of beads, these 11.)",
         );
       };
     scene.add(balls.mesh, ...rods, ...grips);
-    S.label("Grip", [-1.7, 1.6, 0], 0.55);
-    camera.position.set(0, 1.4, 10);
-    S.orbit.target.set(0, 0, 0);
+    const names = {
+      left: life4Name(S, "left grip", [-1.7, 2.0, 0]),
+      right: life4Name(S, "right grip", [1.7, 2.0, 0]),
+      count: life4Name(S, "ties holding: 0 of 0", [0, 3.3, 0]),
+      tie: life4Name(S, "yellow tie", [0, 0, 0]),
+    };
+    life4Name(S, "each colour is one chain of beads", [0, -1.9, 0]);
+    camera.position.set(0, 1.4, 12);
+    S.orbit.target.set(0, 0.4, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 16;
+    life4Lift(S);
     S.slider("Ties", [0, 16, 6, 1], "", (v) => {
       wanted = v;
       tie();
@@ -430,7 +437,12 @@ SIMS["proton-dam"] = {
       atpAge = new Float32Array(6).fill(9),
       spark = simShape(T, new T.SphereGeometry(0.11, 12, 8), 0xffe45c, [0, 0, 1.3], { emissive: 0x8a6a00 }),
       ring = new T.Group(),
-      panel = mechText(S, [-5, 4, 0], 0.008, 3, true);
+      names = {
+        high: life4Name(S, "crowded side: 46 protons", [-1.8, 2.9, 0]),
+        low: life4Name(S, "other side: 18 protons", [-2.2, -2.0, 0]),
+        made: life4Name(S, "green: ATP made 0", [-2.2, -2.9, 0]),
+        spark: life4Name(S, "electron (yellow)", [0, 0.9, 1.3], 0.5),
+      };
     let food = 6,
       air = true,
       owedUp = 0,
@@ -476,13 +488,16 @@ SIMS["proton-dam"] = {
     }
     scene.add(simShape(T, new T.BoxGeometry(0.12, 1.9, 0.12), 0x8b93a8, [SYN + 0.78, -0.55, 0])); // the arm that holds the head still
     for (const p of protons) p.p = [(dice() - 0.5) * 7.4, p.side * (0.6 + dice() * 1.5), (dice() - 0.5) * 2];
-    S.label("Crowded side", [1.2, 2.7, 0], 0.6);
-    S.label("Proton pumps", [-1.7, -0.95, 1.2], 0.6);
-    S.label("ATP synthase", [SYN, -2.85, 0], 0.6);
-    camera.position.set(0, 1.2, 9.8);
+    life4Name(S, "proton pumps", [-2.2, -1.05, 1.2]);
+    life4Name(S, "membrane", [0.7, -0.75, 1.2]);
+    life4Name(S, "red dots: protons", [3, 2.9, 0], 0.55);
+    life4Name(S, "turning ring", [SYN + 0.2, 0.95, 0], 0.5);
+    life4Name(S, "ATP synthase", [SYN, -3.5, 0]);
+    camera.position.set(0, 1.2, 12.6);
     S.orbit.target.set(0, -0.3, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const up = () => protons.filter((p) => p.side > 0).length,
       // sends one resting proton from one side through the membrane at x
       send = (side, x, z) => {
@@ -495,11 +510,11 @@ SIMS["proton-dam"] = {
       say = () =>
         S.say(
           (!air
-            ? "No oxygen: nothing takes the electrons at the end of the chain, so the pumps stop. The crowd of protons drains away and ATP synthase slows to a stop."
+            ? "No oxygen: nothing takes the electrons at the end, so the pumps stop. The crowd drains away and ATP synthase slows to a stop."
             : !food
-              ? "No food: no electrons run along the pumps. The crowd of protons drains away and ATP synthase slows to a stop."
-              : "The pumps do not make ATP. They push protons (red) to one side, like water raised behind a dam. The protons flow back through ATP synthase, whose ring turns and presses out ATP (green): 3 for each full turn.") +
-            " (Not to scale. Most steps are left out.)",
+              ? "No food: no electrons run along the pumps. The crowd drains away and ATP synthase slows to a stop."
+              : "The pumps push protons to one side, like water behind a dam. They flow back through ATP synthase: its ring turns and presses out ATP, 3 per full turn.") +
+            " (Not to scale.)",
         ),
       step = (dt) => {
         const high = up(),
@@ -561,7 +576,11 @@ SIMS["proton-dam"] = {
         sparkAt = (sparkAt + dt * pumping * 0.12) % 1;
         spark.visible = pumping > 0.05;
         spark.position.x = -3.4 + sparkAt * 3.4;
-        panel.set([`Crowded side: ${high} protons`, `Other side: ${DAM_PROTONS - high}`, `ATP made: ${made}`]);
+        names.high.userData.set(`crowded side: ${high} protons`);
+        names.low.userData.set(`other side: ${DAM_PROTONS - high} protons`);
+        names.made.userData.set(`green: ATP made ${made}`);
+        names.spark.visible = spark.visible;
+        names.spark.position.x = spark.position.x;
       };
     S.slider("Food", [0, 10, 6, 1], "", (v) => {
       food = v;
@@ -591,8 +610,7 @@ SIMS["inside-a-laser"] = {
       atoms = deepBalls(T, N, 0.17),
       light = [], // { p: place, v: velocity, kind: "in" (between the mirrors), "out" (the beam), "side" (lost through the wall) }
       dots = deepBalls(T, LASER_LIGHT + 80, 0.1, { color: 0xff4a3d, emissive: 0xff2a1a, emissiveIntensity: 1.5 }),
-      lamp = simShape(T, new T.CylinderGeometry(0.16, 0.16, 7, 12), 0xffffff, [0, 1.75, 0], { emissive: 0xfff2c0 }),
-      panel = mechText(S, [-5, 4, 0], 0.008, 3, true);
+      lamp = simShape(T, new T.CylinderGeometry(0.16, 0.16, 7, 12), 0xffffff, [0, 1.75, 0], { emissive: 0xfff2c0 });
     let pump = 6,
       three = true,
       leak = 0.1;
@@ -615,14 +633,20 @@ SIMS["inside-a-laser"] = {
       return m;
     });
     scene.add(atoms.mesh, dots.mesh, lamp, tube, ...mirrors);
-    S.label("Pump lamp", [0, 2.35, 0], 0.6);
-    S.label("Mirror", [-4.05, -1.5, 0], 0.55);
-    S.label("Leaky mirror", [4.05, -1.5, 0], 0.55);
-    S.label("Beam", [5.2, 0.8, 0], 0.6);
-    camera.position.set(0.8, 2, 11.4);
+    const names = {
+      up: life4Name(S, "yellow atoms up: 27", [-2.2, -1.5, 0]),
+      light: life4Name(S, "red light: 10", [3.2, -1.5, 0]),
+      down: life4Name(S, "grey atoms down: 13", [-2.2, -2.2, 0]),
+    };
+    life4Name(S, "pump lamp", [0, 2.4, 0]);
+    life4Name(S, "mirror", [-4.05, 1.35, 0]);
+    life4Name(S, "leaky mirror", [3.3, 1.35, 0]);
+    life4Name(S, "beam out", [5.6, 0.45, 0]);
+    camera.position.set(0.8, 2, 12.6);
     S.orbit.target.set(0.8, 0.2, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     const inside = () => light.filter((l) => l.kind === "in").length,
       shine = (x, dir) => {
         const an = dice() * 6.283,
@@ -634,13 +658,13 @@ SIMS["inside-a-laser"] = {
           n = inside();
         S.say(
           (!three
-            ? "With two steps only, the pump lamp knocks atoms down as often as it lifts them. Never more than half are up (yellow), so light is swallowed as fast as it is copied. No beam."
+            ? "Two steps: the lamp knocks atoms down as often as it lifts them, so never more than half are up. Light is swallowed as fast as it is copied. No beam."
             : !pump
-              ? "No pump: the atoms drop to the lower step (grey), and they swallow any light that passes."
+              ? "No pump: the atoms drop to the grey step and swallow any light that passes."
               : ups > N / 2 && n < 20
-                ? "More atoms are up than down, yet the light cannot build up: the right mirror lets too much out, or no light has started yet. Tap Light in."
-                : "More atoms are up (yellow) than down (grey). So passing light (red) meets more atoms that add a matching copy than atoms that swallow it. The light grows between the mirrors, and a little leaves as the beam.") +
-            " (A picture of the idea: real atoms and light are not little balls.)",
+                ? "More are up, yet the light cannot build: the right mirror lets too much out, or none has started. Tap Light in."
+                : "More atoms up than down, so passing light meets more atoms that add a copy than swallow it. The light grows, and a little leaves as the beam.") +
+            " (Just a picture: atoms and light are not balls.)",
         );
       },
       step = (dt) => {
@@ -701,7 +725,10 @@ SIMS["inside-a-laser"] = {
         }
         dots.done();
         lamp.material.emissiveIntensity = pump / 8;
-        panel.set([`Atoms up: ${isUp.filter(Boolean).length} of ${N}`, `Light inside: ${inside()}`]);
+        const up = isUp.filter(Boolean).length;
+        names.up.userData.set(`yellow atoms up: ${up}`);
+        names.down.userData.set(`grey atoms down: ${N - up}`);
+        names.light.userData.set(`red light: ${inside()}`);
         if (dt) say();
       };
     for (let k = 0; k < 10; k++) shine(-3.5 + k * 0.7, k % 2 ? 1 : -1);
@@ -763,8 +790,11 @@ SIMS["tunnel-wall"] = {
       level = simShape(T, new T.BoxGeometry(3, 0.05, 0.08), 0xffe45c, [0, 1.1, 0.78], { emissive: 0x7a6800 }),
       found = [], // where electrons were found: [x, z]
       dots = deepBalls(T, 240, 0.07),
-      panel = mechText(S, [-5, 4, 0], 0.008, 2, true),
-      wallName = S.label("Wall", [0, 2, 0], 0.6);
+      wallName = life4Name(S, "wall", [0, 2, 0]),
+      names = {
+        before: life4Name(S, "orange: found before", [-2.6, -0.4, 1.4]),
+        past: life4Name(S, "green: found past", [2.6, -0.4, 1.4]),
+      };
     let tall = 1.3, // the wall's height, as a multiple of the electron's energy
       thick = 0.8,
       done = 0, // steps of the wave worked out so far
@@ -803,7 +833,7 @@ SIMS["tunnel-wall"] = {
       draw = () => {
         for (let c = 0; c < COLS; c++) {
           const x = xAt(c * 2) * TUNNEL_WIDE,
-            h = 0.01 + chanceAt(c * 2) * 6;
+            h = 0.01 + chanceAt(c * 2) * 4;
           spots.set([x, 0, 0.6, x, h, 0.6, x, h, 0.6, x, h, -0.6], c * 12);
         }
         geo.attributes.position.needsUpdate = true;
@@ -814,10 +844,8 @@ SIMS["tunnel-wall"] = {
           dots.tint(k, f && f[0] > 0 ? 0x7dff9a : 0xffb347);
         }
         dots.done();
-        panel.set([
-          `Chance to get past: ${chance < 0.01 ? "under 1" : Math.round(chance * 100)} in 100`,
-          `Found past the wall: ${past} of ${found.length}`,
-        ]);
+        names.before.userData.set(`orange: ${found.length - past} found before`);
+        names.past.userData.set(`green: ${past} found past`);
       },
       // where the wave ends up, and from that the chance of finding the electron past the wall
       finish = () => {
@@ -842,9 +870,9 @@ SIMS["tunnel-wall"] = {
       say = () =>
         S.say(
           (tall > 1
-            ? `The electron has too little energy to climb this wall: a marble would roll back every time. But the electron's wave fades inside the wall and ${chance < 0.01 ? "a tiny bit" : "some"} is left past it, so now and then the electron is found on the far side. Nothing is dug.`
-            : "Now the electron has enough energy to go over. A marble would always get past, yet part of the wave still bounces back, so some electrons are found on the near side.") +
-            " (The hill shows the chance of finding the electron. Each dot is one electron, found whole. Not to scale.)",
+            ? `Too little energy to climb, yet the wave leaks through: the electron is found past the wall about ${chance < 0.01 ? "0" : Math.round(chance * 100)} in 100 times.`
+            : "Enough energy to go over, yet part of the wave still bounces back, so some electrons are found before the wall.") +
+            " (Hill: chance of finding it. Not to scale.)",
         ),
       fresh = () => {
         load();
@@ -859,11 +887,13 @@ SIMS["tunnel-wall"] = {
     let playing = false,
       ready = false;
     scene.add(hill, wall, level, dots.mesh, simShape(T, new T.BoxGeometry(9.4, 0.1, 2.2), 0x1b2238, [0, -0.06, 0.2]));
-    S.label("Electron's energy", [-2.6, 1.4, 0.78], 0.55);
-    camera.position.set(0, 3, 8.9);
-    S.orbit.target.set(0, 0.8, 0);
+    life4Name(S, "electron's energy", [3.9, 1.1, 0.78]);
+    life4Name(S, "green hill: where it may be", [-2.4, 4.2, 0]);
+    camera.position.set(0, 4, 12.6);
+    S.orbit.target.set(0, 2.1, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 16;
+    life4Lift(S);
     S.slider("Wall height", [0.5, 3, 1.3, 0.1], "×", (v) => {
       tall = v;
       playing = false;
@@ -931,7 +961,14 @@ SIMS["three-jets"] = {
       }),
       drops = deepBalls(T, 15, 0.075, { color: 0xbfe0ff }),
       arrows = new T.Group(),
-      panel = mechText(S, [-4, 9, 0], 0.012, 4, true),
+      names = {
+        tank: life4Name(S, "glass tank", [-1, 7.8, 0], 0.5),
+        water: life4Name(S, "water", [-1, 6.5, 0], 0.5),
+        push: life4Name(S, "push arrows", [-4.3, 5.6, 0], 0.5),
+        land: ["top jet", "middle jet", "low jet"].map((n, k) =>
+          life4Name(S, `${n}: 100 cm`, [0, 1.6 + k * 1.15, 0], 0.62),
+        ),
+      },
       ruler = document.createElement("canvas"),
       g = ruler.getContext("2d");
     let depth = 28,
@@ -968,11 +1005,13 @@ SIMS["three-jets"] = {
     );
     for (const x of [-3.05, -0.05])
       for (const z of [-0.8, 0.8]) scene.add(simShape(T, new T.BoxGeometry(0.2, 3.8, 0.2), 0x9a6b3f, [x, 1.9, z]));
-    S.label("Stool", [-1.55, 2.6, 1], 0.9);
-    camera.position.set(2.9, 5, 15.5);
-    S.orbit.target.set(2.9, 3.6, 0);
+    life4Name(S, "stool", [-1.55, 2.6, 1], 0.55);
+    life4Name(S, "ruler on the floor", [6.5, -0.45, -1], 0.55);
+    camera.position.set(2.4, 4.4, 17.5);
+    S.orbit.target.set(2.4, 3.6, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 26;
+    life4Lift(S);
     // the place of a drop that left a hole a share s of its fall ago (scene units: 1 is 10 cm)
     const along = (hole, s) => {
         const fall = Math.sqrt((2 * (hole + JET_STOOL)) / 981) * s; // seconds
@@ -1016,18 +1055,22 @@ SIMS["three-jets"] = {
               ),
             );
           }
-        panel.set([
-          ...["Top", "Middle", "Low"].map((n, k) => `${n} hole: ${reach[k] ? Math.round(reach[k]) + " cm" : "dry"}`),
-          `Water: ${((wide * 16 * depth) / 1000).toFixed(1)} litres`,
-        ]);
+        names.tank.position.x = names.water.position.x = -w / 2;
+        names.push.position.x = -w - 2.4;
+        names.water.position.y = 4 + Math.max(depth, 5) / 20;
+        names.push.visible = pushes;
+        names.land.forEach((tag, k) => {
+          tag.visible = reach[k] > 0;
+          tag.userData.set(`${["top", "middle", "low"][k]} jet: ${Math.round(reach[k])} cm`);
+          tag.position.x = Math.max(reach[k] / 10, 1.8);
+        });
         S.say(
           (reach[0]
             ? "The lowest hole has the most water above it, so its jet is pushed hardest and lands farthest."
             : reach[2]
-              ? "The water line is below a hole now, so that hole is dry. The jets still running are weaker, because less water stands above them."
+              ? "The water is below a hole, so it is dry. The other jets are weaker: less water stands above them."
               : "The water is below every hole, so nothing runs out.") +
-            " Change the tank's width: the jets do not move. Depth decides the push, not the amount of water." +
-            " (A tap keeps the tank full. Air drag is left out.)",
+            " Change the width: the jets stay put. Depth decides the push. (A tap keeps it full.)",
         );
       };
     S.slider("Water depth", [2, 30, 28, 1], " cm", (v) => {
@@ -1063,8 +1106,8 @@ SIMS["charge-spiral"] = {
       lineMat = new T.MeshBasicMaterial({ color: 0x7fb4ff, transparent: true, opacity: 0.6 }),
       path = new T.Mesh(new T.BufferGeometry(), new T.MeshStandardMaterial({ color: 0xffe45c, emissive: 0x6b5a00 })),
       charge = simShape(T, new T.SphereGeometry(0.2, 18, 12), 0xff5a4f, [0, 0, 0], { emissive: 0x400808 }),
-      name = S.label("+ charge", [-3.6, 2.2, 0], 0.5),
-      panel = mechText(S, [-5, 4, 0], 0.008, 2, true);
+      name = life4Name(S, "+ charge", [-3.6, 2.2, 0]),
+      pathName = life4Name(S, "yellow: the charge's path", [0, 3.2, 0]);
     let field = 2,
       across = 1.5,
       forward = 1,
@@ -1081,11 +1124,12 @@ SIMS["charge-spiral"] = {
         scene.add(line, tip);
       }
     scene.add(path, charge);
-    S.label("Magnetic field lines", [2.2, -2, 1.3], 0.7);
-    camera.position.set(-6.5, 3.4, 8.6);
+    life4Name(S, "blue arrows: magnetic field", [2.2, -2.4, 1.3]);
+    camera.position.set(-7.8, 4.1, 10.3);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     // The field points along x. Its push on the charge is sideways to the motion and to the field (charge × velocity ×
     // field), so the charge goes round the line; t seconds after the start the charge is here:
     const rate = () => field * 1.2, // how fast it goes round (radians a second): stronger field, faster
@@ -1105,20 +1149,24 @@ SIMS["charge-spiral"] = {
         );
         charge.material.color.set(sign > 0 ? 0xff5a4f : 0x4f9bff);
         name.userData.set(sign > 0 ? "+ charge" : "− charge");
-        panel.set(
+        pathName.userData.set(
           numbers
-            ? [`Circle width: ${(radius() * 2).toFixed(1)}`, `Turns a second: ${(rate() / 6.283).toFixed(2)}`]
-            : [],
+            ? `circle ${(radius() * 2).toFixed(1)} wide, ${(rate() / 6.283).toFixed(2)} turns a second`
+            : "yellow: the charge's path",
         );
         S.say(
           (!across
-            ? "Moving straight along a field line, the charge feels no push from the field at all."
+            ? "Moving straight along a field line, the charge feels no push at all."
             : !forward
-              ? "With no speed along the line, the charge only circles the field line."
-              : "A magnetic field pushes a moving charge sideways, never forwards or backwards. So the charge circles the field line while it slides along it: a spiral.") +
-            ` A ${sign > 0 ? "negative" : "positive"} charge circles the other way. Earth's field steers charges from the Sun like this to the poles, where they light the aurora. (The lines are a drawing: the field fills all the space.)`,
+              ? "With no speed along the line, the charge only circles it."
+              : "The field pushes a moving charge sideways, so it circles the line while sliding along it: a spiral.") +
+            ` ${sign > 0 ? "A negative charge circles the other way" : "Earth's field steers charges from the Sun like this, to light the aurora"}. (Lines are a drawing: the field fills space.)`,
         );
-        charge.position.copy(spot(S.calm ? trip() / 2 : time));
+        follow(S.calm ? trip() / 2 : time);
+      },
+      follow = (t) => {
+        charge.position.copy(spot(t));
+        name.position.copy(charge.position).y += 0.7;
       };
     S.slider("Field", [1, 5, 2, 0.5], "", (v) => {
       field = v;
@@ -1143,7 +1191,7 @@ SIMS["charge-spiral"] = {
     S.frame((dt) => {
       if (S.calm) return;
       time = (time + dt) % trip();
-      charge.position.copy(spot(time));
+      follow(time);
     });
   },
 };
@@ -1161,7 +1209,10 @@ SIMS["knock-out-plate"] = {
       light = deepBalls(T, 60, 0.1),
       freed = deepBalls(T, 60, 0.06, { color: 0xffffff, emissive: 0xffffff, emissiveIntensity: 0.8 }),
       bulb = simShape(T, new T.SphereGeometry(0.42, 18, 12), 0xffffff, [-4, 0.4, 0]),
-      panel = mechText(S, [-5, 4, 0], 0.008, 3, true);
+      names = {
+        count: life4Name(S, "packets 0 · electrons freed 0", [-2.2, 4.6, 0]),
+        cost: life4Name(S, "one packet 4.4, cost to leave 3.4 (×10⁻¹⁹ J)", [-2.2, 3.8, 0], 0.55),
+      };
     let nm = 450,
       rate = 12,
       owed = 0,
@@ -1180,12 +1231,15 @@ SIMS["knock-out-plate"] = {
       simShape(T, new T.BoxGeometry(0.3, 3.2, 3.2), 0xd9c88a, [2.65, 0.4, 0], { metalness: 0.5, roughness: 0.35 }),
       simShape(T, new T.BoxGeometry(9, 0.15, 4), 0x1b2238, [-0.5, -1.4, 0]),
     );
-    S.label("Lamp", [-4, 1.35, 0], 0.6);
-    S.label("Caesium plate", [2.65, 2.4, 0], 0.6);
-    camera.position.set(-1.2, 2.2, 10.4);
+    life4Name(S, "lamp", [-4.3, 1.4, 0]);
+    life4Name(S, "caesium plate", [2.7, 2.3, 0]);
+    life4Name(S, "light packets (coloured)", [-0.2, 1.4, 0]);
+    life4Name(S, "freed electrons (white)", [-0.3, -1.1, 1.4]);
+    camera.position.set(-1.2, 2.2, 11.2);
     S.orbit.target.set(-0.6, 0.4, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     const enough = () => packetEnergy(nm) >= PLATE_COST,
       // a packet reaches the plate: if it is big enough, it may free one electron, who leaves with what is left over
       land = (to) => {
@@ -1217,19 +1271,16 @@ SIMS["knock-out-plate"] = {
         }
         light.done();
         freed.done();
-        panel.set([
-          `Packets: ${sent}   Electrons: ${out}`,
-          ...(numbers
-            ? [`One packet: ${packetEnergy(nm).toFixed(1)} × 10⁻¹⁹ J`, `Cost to leave: ${PLATE_COST} × 10⁻¹⁹ J`]
-            : []),
-        ]);
+        names.count.userData.set(`packets ${sent} · electrons freed ${out}`);
+        names.cost.visible = numbers;
+        names.cost.userData.set(`one packet ${packetEnergy(nm).toFixed(1)}, cost to leave ${PLATE_COST} (×10⁻¹⁹ J)`);
       },
       say = () =>
         S.say(
           (enough()
-            ? "Each packet of this light carries enough energy to free one electron (small and white). Brighter light sends more packets, so more electrons leave, at the same speed. Bluer light has bigger packets, so each electron leaves faster."
-            : "These packets are too small to pay an electron's cost of leaving the metal. However bright the lamp, no electron leaves: an electron takes one whole packet or none, and cannot save up small ones.") +
-            " (A model: packets of light are not little balls, and in real metal far fewer packets free an electron.)",
+            ? "Each packet has enough energy to free one electron. Brighter light sends more packets, so more electrons; bluer light makes each leave faster."
+            : "These packets are too small to pay the cost of leaving. However bright the lamp, no electron leaves: it takes one whole packet or none.") +
+            " (A model: light is not little balls; really far fewer packets free one.)",
         ),
       step = (dt) => {
         owed += rate * dt;
@@ -1290,8 +1341,8 @@ SIMS["curved-track"] = {
       points = new T.Group(), // the field points towards you
       track = new T.Mesh(new T.BufferGeometry(), new T.MeshBasicMaterial({ color: 0xffffff })),
       head = simShape(T, new T.SphereGeometry(0.16, 16, 12), 0xff5a4f, [0, 0, 0.2], { emissive: 0x401010 }),
-      fieldName = S.label("", [0, -3.5, 0], 0.6),
-      name = S.label("", [0, 3.45, 0], 0.65);
+      fieldName = life4Name(S, "blue dots: field comes out", [0, 3.15, 0], 0.55),
+      name = life4Name(S, "", [0, 0, 0.2], 0.6);
     let charge = 1,
       into = true,
       speed = 3,
@@ -1321,41 +1372,47 @@ SIMS["curved-track"] = {
         dot.position.set(x, y, -0.03);
         points.add(dot);
       }
-    S.label("Lead plate", [1.9, 0.42, 0.1], 0.5);
-    camera.position.set(0, 0, 10.4);
+    life4Name(S, "lead plate", [2.1, 0.45, 0.1], 0.5);
+    life4Name(S, "white line: its track", [-2.6, 1.9, 0.2], 0.5);
+    camera.position.set(0, 0, 15);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     // The particle comes in at the bottom, going up. The magnet's push is sideways (charge × velocity × field): with the
     // field pointing into the picture a positive charge turns left. The lead plate takes away more than half of the particle's momentum, so
     // the path curls more tightly after it: that shows which way the particle was going.
-    const put = () => {
-      let x = 0,
-        y = -2.95,
-        th = Math.PI / 2,
-        p = speed;
-      path = [];
-      for (let k = 0; k < 900 && Math.hypot(x, y) < 3; k++) {
-        path.push(new T.Vector3(x, y, 0.2));
-        const before = y;
-        x += Math.cos(th) * 0.02;
-        y += Math.sin(th) * 0.02;
-        if (before * y < 0) p /= 2.5;
-        th += ((charge * (into ? 1 : -1) * 0.4) / p) * 0.02;
-      }
-      track.geometry.dispose();
-      track.geometry = new T.TubeGeometry(new T.CatmullRomCurve3(path), path.length, 0.045, 6);
-      crosses.visible = into;
-      points.visible = !into;
-      head.material.color.set(charge > 0 ? 0xff5a4f : 0x4f9bff);
-      fieldName.userData.set(into ? "Field: into the picture" : "Field: towards you");
-      name.userData.set(charge > 0 ? "Positron (+)" : "Electron (−)");
-      head.position.copy(path[S.calm ? path.length - 1 : Math.min(at, path.length - 1)]);
-      const side = charge * (into ? 1 : -1) > 0 ? "left" : "right";
-      S.say(
-        `${charge > 0 ? "A positron is the electron's antimatter twin: as light as an electron, with the opposite charge. So the same magnet bends the track the other way" : "An electron leaves a thin line of mist in the damp gas, and the magnet bends the path"}: here to the ${side}. Above the lead plate the track curls more tightly, because the plate slowed the particle. So the particle was going up, and that tells its charge. Carl Anderson photographed such a track in 1932, after Paul Dirac's sums had predicted the positron. (A drawing of the idea, not to scale.)`,
-      );
-    };
+    const follow = () => {
+        head.position.copy(path[S.calm ? path.length - 1 : Math.min(at, path.length - 1)]);
+        name.position.set(head.position.x, head.position.y + 0.65, 0.2);
+      },
+      put = () => {
+        let x = 0,
+          y = -2.95,
+          th = Math.PI / 2,
+          p = speed;
+        path = [];
+        for (let k = 0; k < 900 && Math.hypot(x, y) < 3; k++) {
+          path.push(new T.Vector3(x, y, 0.2));
+          const before = y;
+          x += Math.cos(th) * 0.02;
+          y += Math.sin(th) * 0.02;
+          if (before * y < 0) p /= 2.5;
+          th += ((charge * (into ? 1 : -1) * 0.4) / p) * 0.02;
+        }
+        track.geometry.dispose();
+        track.geometry = new T.TubeGeometry(new T.CatmullRomCurve3(path), path.length, 0.045, 6);
+        crosses.visible = into;
+        points.visible = !into;
+        head.material.color.set(charge > 0 ? 0xff5a4f : 0x4f9bff);
+        fieldName.userData.set(into ? "blue ×: field goes in" : "blue dots: field comes out");
+        name.userData.set(charge > 0 ? "positron (+)" : "electron (−)");
+        follow();
+        const side = charge * (into ? 1 : -1) > 0 ? "left" : "right";
+        S.say(
+          `${charge > 0 ? "A positron, the electron's antimatter twin, bends the opposite way to an electron" : "An electron's path bends in the magnet"}: here to the ${side}. Past the lead plate the track curls tighter: it slowed, so it was going up. (Drawing after Anderson's 1932 photo.)`,
+        );
+      };
     S.slider("Speed", [2, 5, 3, 0.1], "", (v) => {
       speed = v;
       put();
@@ -1380,7 +1437,7 @@ SIMS["curved-track"] = {
     S.frame((dt) => {
       if (S.calm) return;
       at = (at + Math.ceil(dt * 90)) % (path.length + 60);
-      head.position.copy(path[Math.min(at, path.length - 1)]);
+      follow();
     });
   },
 };
@@ -1433,7 +1490,7 @@ SIMS["balance-atoms"] = {
     const { T, scene, camera } = S,
       balls = deepBalls(T, 4 * 13, 1),
       n = [1, 1, 1, 1], // how many of each molecule
-      panel = mechText(S, [-5, 6, 0], 0.01, 3, true),
+      sums = ["carbon", "hydrogen", "oxygen"].map((el, k) => life4Name(S, el, [(k - 1) * 4, 4.0, 0], 0.8)),
       // atoms of an element on the left (parts 0 and 1) or on the right (parts 2 and 3)
       count = (el, side) =>
         [0, 1].reduce(
@@ -1453,25 +1510,31 @@ SIMS["balance-atoms"] = {
         balls.done();
         const rows = ["C", "H", "O"].map((el) => [el, count(el, 0), count(el, 1)]),
           wrong = rows.filter((r) => r[1] !== r[2]);
-        panel.set(rows.map(([el, l, r]) => `${el}:  ${l} before,  ${r} after  ${l === r ? "✓" : "✗"}`));
+        rows.forEach(([, l, r], k) =>
+          sums[k].userData.set(`${["carbon", "hydrogen", "oxygen"][k]} ${l}→${r} ${l === r ? "✓" : "✗"}`),
+        );
         S.say(
           (wrong.length
-            ? `Not balanced yet: ${wrong.map(([el, l, r]) => `${l} ${el} before but ${r} after`).join(", ")}. Atoms cannot appear or vanish in a reaction. Change how many molecules take part until every count matches.`
+            ? "Not balanced: atoms cannot appear or vanish. Change the molecule counts until every before→after matches."
             : n[0] > 1
-              ? "Balanced too: this is the same recipe made bigger. Chemists write the smallest whole numbers: CH₄ + 2 O₂ → CO₂ + 2 H₂O."
-              : "Balanced: CH₄ + 2 O₂ → CO₂ + 2 H₂O. Every atom that goes in comes out, with new partners. This is piped cooking gas burning.") +
-            " (Grey is carbon, white is hydrogen, red is oxygen. Real atoms have no colour, and the shapes are simplified.)",
+              ? "Balanced, but the same recipe made bigger. The smallest whole numbers: CH₄ + 2 O₂ → CO₂ + 2 H₂O."
+              : "Balanced: CH₄ + 2 O₂ → CO₂ + 2 H₂O. Every atom that goes in comes out, with new partners: cooking gas burning.") +
+            " (Real atoms have no colour; shapes simplified.)",
         );
       };
     scene.add(balls.mesh, simShape(T, new T.BoxGeometry(9.6, 0.12, 2), 0x1b2238, [0, -0.06, 0]));
-    BALANCE_PARTS.forEach((part) => S.label(part.name, [part.x, -0.55, 0.6], 0.5));
+    BALANCE_PARTS.forEach((part) => life4Name(S, part.name, [part.x, -0.55, 0.6], 0.5));
+    life4Name(S, "grey = carbon", [-3.8, -1.25, 0.6], 0.6);
+    life4Name(S, "white = hydrogen", [0, -1.25, 0.6], 0.6);
+    life4Name(S, "red = oxygen", [3.6, -1.25, 0.6], 0.6);
     S.label("+", [-2.65, 0.5, 0], 0.7);
     S.label("→", [0, 0.5, 0], 1);
     S.label("+", [2.55, 0.5, 0], 0.7);
-    camera.position.set(0, 2, 11.2);
-    S.orbit.target.set(0, 1.1, 0);
+    camera.position.set(0, 2, 12);
+    S.orbit.target.set(0, 1.5, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     ["CH₄", "O₂", "CO₂", "H₂O"].forEach((label, k) =>
       S.slider(label, [1, 4, 1, 1], "", (v) => {
         n[k] = v;

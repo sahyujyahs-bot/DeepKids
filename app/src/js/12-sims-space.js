@@ -111,6 +111,17 @@ const spaceYears = (y) =>
     ? `${(+(y / 1e7).toPrecision(2)).toLocaleString("en-IN")} crore years`
     : `${+(y / 1e5).toPrecision(2)} lakh years`;
 
+// moves the view so that what it looks at sits in the top two thirds of the picture, clear of the text panel
+const spaceRaise = (S) => {
+  const { camera, orbit, T } = S;
+  camera.lookAt(orbit.target);
+  const up = new T.Vector3(0, 1, 0)
+    .applyQuaternion(camera.quaternion)
+    .multiplyScalar(-0.145 * camera.position.distanceTo(orbit.target));
+  camera.position.add(up);
+  orbit.target.add(up);
+};
+
 // ---- A star's life ------------------------------------------------------------------------------------------------------
 // mass in Suns against: the surface temperature (kelvin) of a steady star, and how long it shines steadily (years, as
 // a power of ten). Rounded from the usual tables; real stars of one mass differ a little.
@@ -168,9 +179,9 @@ const starSay = (stage, m, numbers, arrows) => {
     return "A cold cloud of gas and dust. Gravity pulls a clump together, and the squeeze heats its middle until a star lights up.";
   if (stage === "steady")
     return (
-      `A steady star, ${m} times the Sun's mass. Its colour shows how hot it is: ${starColourName(kelvin)}. It shines for roughly ${lasts}: heavier stars burn out faster.` +
-      (end === "small" ? " No star this small has ended yet: the universe is too young." : "") +
-      (arrows ? " Gravity pulls in, hot gas pushes out, and the two balance." : "") +
+      `A steady star, ${m === 1 ? "the Sun's mass" : `${m} times the Sun's mass`}. Its colour shows its heat: ${starColourName(kelvin)}. It shines for about ${lasts}; heavier stars burn out sooner.` +
+      (end === "small" ? " No star this small has ended yet." : "") +
+      (arrows ? " Gravity pulls in, hot gas pushes out: they balance." : "") +
       (numbers ? ` Surface: about ${(Math.round((kelvin - 273) / 100) * 100).toLocaleString("en-IN")} °C.` : "")
     );
   if (stage === "giant")
@@ -181,13 +192,13 @@ const starSay = (stage, m, numbers, arrows) => {
     );
   if (stage === "end")
     return heavy
-      ? "Supernova! The middle falls in and the rest is blasted out. Atoms made in the star fly off into space: many atoms in your body were made this way."
+      ? "Supernova! The middle falls in and the rest is blasted out. Atoms made in the star fly into space: many in your body began this way."
       : "The giant puffs its outer layers away as a glowing shell. Only the bare, hot middle is left.";
   if (end === "dwarf")
-    return "A white dwarf is left: a dead star as small as the Earth. In 1930 Subrahmanyan Chandrasekhar, aged 19, found that one heavier than about 1.4 Suns cannot hold itself up.";
+    return "A white dwarf: a dead star as small as the Earth. In 1930 Subrahmanyan Chandrasekhar, aged 19, found that one heavier than about 1.4 Suns cannot hold itself up.";
   if (end === "neutron")
-    return "The middle was heavier than about 1.4 Suns, the limit Subrahmanyan Chandrasekhar found in 1930. So it was crushed into a neutron star: a ball as wide as a city.";
-  return "The middle was too heavy for anything to hold up. It became a black hole, which no light can leave. Chandrasekhar's sums of 1930 first showed that gravity can win. Which stars end this way is still being worked out.";
+    return "The middle was heavier than 1.4 Suns, the limit Subrahmanyan Chandrasekhar found in 1930. So it was crushed into a neutron star as wide as a city.";
+  return "The middle was too heavy for anything to hold up: a black hole, which no light can leave. Chandrasekhar's sums of 1930 first showed that gravity can win.";
 };
 SIMS["star-life"] = {
   title: "A star's life",
@@ -211,12 +222,12 @@ SIMS["star-life"] = {
       shell = spaceGlow(T, 0x6fe0cf, 1, SPACE_SHELL),
       hole = new T.Mesh(new T.SphereGeometry(0.13, 24, 12), new T.MeshBasicMaterial({ color: 0x000000 })),
       rim = spaceGlow(T, 0xffffff, 0.62, SPACE_RIM),
-      name = S.label("", [0, 3.1, 0], 0.95),
+      name = life4Name(S, "", [0, 3.4, 0], 0.8),
       pushes = new T.Group(),
       pullIn = [],
       pushOut = [],
-      pullName = S.label("Gravity pulls in", [0, 0, 0], 0.62),
-      pushName = S.label("Hot gas pushes out", [0, 0, 0], 0.62);
+      pullName = life4Name(S, "Gravity pulls in", [0, 0, 0], 0.62),
+      pushName = life4Name(S, "Hot gas pushes out", [0, 0, 0], 0.62);
     for (let i = 0; i < 4; i++) {
       const a = (i * 90 + 20) * DEG,
         b = a + 45 * DEG,
@@ -228,9 +239,12 @@ SIMS["star-life"] = {
     pushes.add(...pullIn, ...pushOut);
     scene.add(spaceStars(T, 40), cloud, burst, star, glow, shell, hole, rim, pushes);
     S.sun.intensity = 0;
-    camera.position.set(0, 1.2, 9.5);
+    life4Name(S, "Not to scale", [-4.6, 4.1, 0], 0.55);
+    camera.position.set(0, 0.5, 9.5);
+    S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     let mass = 1,
       life = 35,
       numbers = false,
@@ -281,9 +295,9 @@ SIMS["star-life"] = {
       pushName.position.set(r + 1.5, -(r + 1.35), 0);
       name.userData.set(
         stage === "cloud"
-          ? "A cloud of gas and dust"
+          ? "Gas cloud"
           : stage === "steady"
-            ? "A steady star"
+            ? "Steady star"
             : stage === "giant"
               ? heavy
                 ? "Red supergiant"
@@ -291,14 +305,14 @@ SIMS["star-life"] = {
               : stage === "end"
                 ? heavy
                   ? "Supernova"
-                  : "A glowing shell"
+                  : "Glowing shell"
                 : end === "dwarf"
                   ? "White dwarf"
                   : end === "neutron"
                     ? "Neutron star"
                     : "Black hole",
       );
-      S.say(`${starSay(stage, mass, numbers, arrows)} (Sizes and times are squeezed to fit.)`);
+      S.say(starSay(stage, mass, numbers, arrows));
     };
     const massS = S.slider("Mass (Suns)", [0.2, 30, mass, 0.1], "", (v) => {
       mass = v;
@@ -394,8 +408,11 @@ SIMS["milky-way"] = {
       [starPos, starCol] = galaxyStars("barred", 7000, 4, 3),
       stars = spaceDots(T, starPos, 0.13, 0xffffff, starCol),
       sun = new T.Group(),
-      sunName = S.label("Sun: we are here", [0, 0, 0], 0.7),
-      middle = S.label("Centre", [0, 1.1, 0], 0.7);
+      sunName = life4Name(S, "Our Sun", [0, 0, 0], 1),
+      middle = life4Name(S, "Centre", [0, 1.1, 0], 0.9),
+      bandName = life4Name(S, "Milky Way band", [0, 0.3, 0], 0.6),
+      barName = life4Name(S, "Bar of stars", [3.1, 0.5, 0.2], 0.85),
+      armName = life4Name(S, "Spiral arm", [-4.6, 0.6, -0.3], 0.85);
     const mark = new T.Mesh(
       new T.RingGeometry(0.2, 0.27, 32),
       new T.MeshBasicMaterial({ color: 0xffe36a, side: T.DoubleSide, depthTest: false, transparent: true }),
@@ -414,7 +431,9 @@ SIMS["milky-way"] = {
     const put = () => {
       const p = sunSpot();
       sun.position.copy(p);
-      sunName.position.set(p.x, 0.75, p.z);
+      sunName.position.set(p.x, 0.75, p.z + 0.9);
+      // from the Sun the band is named beside the centre, along the disc
+      bandName.position.set((-p.z / MILKY_SUN) * 2.2, 0.3, (p.x / MILKY_SUN) * 2.2);
       if (inside) {
         // stand at the Sun's place, looking to the middle of the galaxy; dragging looks round
         S.orbit.target.copy(p);
@@ -422,8 +441,8 @@ SIMS["milky-way"] = {
       }
       S.say(
         inside
-          ? "You are at the Sun, inside the disc. Along the disc you see so many far stars that they blur into a pale band: the Milky Way of our sky. Up and down you see few. The bright bulge is the centre, towards the stars Jyeshtha and Mula. Drag to look round. (Dark dust clouds are left out.)"
-          : `Our galaxy, the Milky Way, as a map: a flat disc of stars with a bar and curling arms. The Sun is about halfway out${crore ? ` and has gone ${+(crore / MILKY_LAP).toFixed(2)} of a lap` : "; one lap takes it about 23 crore years"}. Nobody has seen our galaxy from outside: the map is worked out from inside. (Each dot stands for crores of stars. Only the Sun is moved; really every star goes round.)`,
+          ? "You stand at the Sun, inside the disc. Far stars along it blur into a pale band: the Milky Way of our sky. The bright centre lies towards Jyeshtha and Mula. Drag to look round."
+          : `Our galaxy as a map: a flat disc with a bar and curling arms. The Sun, halfway out, goes once round in 23 crore years${crore ? ` (${+(crore / MILKY_LAP).toFixed(2)} of a lap gone)` : ""}. Worked out from inside: nobody has seen it from outside. Only the Sun is moved here.`,
       );
     };
     S.slider("Crore years on", [0, 30, 0, 0.5], "", (v) => {
@@ -432,9 +451,10 @@ SIMS["milky-way"] = {
     });
     S.toggle("Look from the Sun", false, (on) => {
       inside = on;
-      sun.visible = sunName.visible = !on;
-      middle.position.y = on ? 0.55 : 1.1;
-      middle.scale.set(on ? 2.4 : 5.6, on ? 0.3 : 0.7, 1);
+      sun.visible = sunName.visible = barName.visible = armName.visible = !on;
+      bandName.visible = on;
+      middle.position.set(0, on ? 0.55 : 0.6, on ? 0 : 1.4);
+      middle.scale.set(on ? 2.4 : 7.2, on ? 0.3 : 0.9, 1);
       bulge.scale.setScalar(on ? 0.9 : 1.5);
       // from inside, every star is a dot of one size, as in the sky; on the map, near dots are drawn bigger
       Object.assign(stars.material, { sizeAttenuation: !on, size: on ? 2 : 0.13, needsUpdate: true });
@@ -444,7 +464,8 @@ SIMS["milky-way"] = {
       S.orbit.maxDistance = on ? 0.03 : 30;
       if (!on) {
         S.orbit.target.set(0, 0, 0);
-        camera.position.set(0, 8.2, 8);
+        camera.position.set(0, 9.5, 9.5);
+        spaceRaise(S);
       }
       put();
     });
@@ -455,22 +476,22 @@ const GALAXY_KINDS = [
   {
     kind: "spiral",
     name: "Spiral",
-    say: "A spiral galaxy: a flat, turning disc with curling arms. New stars are born in the blue arms; old stars fill the yellow middle. Edge-on, the arms hide. Andromeda, our big neighbour, is a spiral.",
+    say: "A spiral galaxy: a flat, turning disc with curling arms. New stars are born in the blue arms; old stars fill the yellow middle. Andromeda is one.",
   },
   {
     kind: "barred",
     name: "Barred spiral",
-    say: "A barred spiral: the arms start from the two ends of a bar of stars across the middle. Our own Milky Way is one. Edge-on, it looks like any other spiral.",
+    say: "A barred spiral: the arms start from the two ends of a bar of stars across the middle. Our own Milky Way is one.",
   },
   {
     kind: "elliptical",
     name: "Elliptical",
-    say: "An elliptical galaxy: a smooth ball or egg of mostly old, yellow-red stars, with no disc and no arms. It looks much the same from every side. The giant galaxy M87 is one.",
+    say: "An elliptical galaxy: a smooth egg of mostly old, yellow-red stars, with no disc and no arms. The giant galaxy M87 is one.",
   },
   {
     kind: "irregular",
     name: "Irregular",
-    say: "An irregular galaxy: no clear shape. Many are small and busy making new stars. The Large Magellanic Cloud, a small neighbour of ours, is often counted as one.",
+    say: "An irregular galaxy: no clear shape, often small and busy making new stars. The Large Magellanic Cloud, near ours, is often counted as one.",
   },
 ];
 // the mystery galaxies, in the order they come: [which kind, tilt in degrees]
@@ -487,12 +508,19 @@ SIMS["galaxy-shapes"] = {
   run(S) {
     const { T, scene, camera } = S,
       turn = new T.Group(),
-      name = S.label("", [0, 4.3, 0], 0.95);
+      name = life4Name(S, "", [0, 4.6, 0], 1),
+      seenName = life4Name(S, "", [5.4, 3, 0], 0.65);
     scene.add(turn, spaceStars(T, 60));
     S.sun.intensity = 0;
-    camera.position.set(0, 0, 12.5);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 30;
+    life4Name(S, "Yellow = old", [-5.6, 4.6, 0], 0.65);
+    life4Name(S, "Blue = young", [-5.6, 3.6, 0], 0.65);
+    life4Name(S, "Pink = nurseries", [-5.6, 2.6, 0], 0.65);
+    life4Name(S, "Dot: crores of stars", [5.4, 4.2, 0], 0.6);
+    camera.position.set(0, 0, 17.5);
+    S.orbit.target.set(0, 0, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 34;
+    life4Lift(S);
     let kind = 0,
       tilt = 35,
       mystery = -1, // which mystery galaxy is being guessed; -1 when its name is showing
@@ -503,10 +531,11 @@ SIMS["galaxy-shapes"] = {
     const say = () => {
       const g = GALAXY_KINDS[kind];
       name.userData.set(mystery < 0 ? g.name : "Mystery galaxy");
+      seenName.userData.set(tilt < 15 ? "Seen from above" : tilt > 75 ? "Seen edge-on" : "Seen tilted");
       S.say(
         mystery >= 0
-          ? `${guess || "A mystery galaxy, seen from one side only, as astronomers see every galaxy."} Which shape is it? Tap its name. You may tilt it to check: astronomers cannot!`
-          : `${guess}${g.say} (Each dot stands for crores of stars.)${more ? " Edwin Hubble sorted galaxies by shape in 1926, and volunteers still sort them on Galaxy Zoo. His chart is not a life story: a galaxy does not grow from one shape into the next." : ""}`,
+          ? `${guess || "A mystery galaxy."} Which shape is it? Tap its name. You may tilt it to check: astronomers cannot!`
+          : `${guess}${g.say}${more ? " Edwin Hubble sorted galaxies by shape in 1926; volunteers still do, on Galaxy Zoo. It is not a life story: a galaxy does not turn from one shape into the next." : ""}`,
       );
     };
     const build = () => {
@@ -517,7 +546,7 @@ SIMS["galaxy-shapes"] = {
         dots.material.dispose();
       }
       const [pos, col] = galaxyStars(GALAXY_KINDS[kind].kind, 5000, 2, 5 + kind);
-      dots = spaceDots(T, pos, 0.16, 0xffffff, col);
+      dots = spaceDots(T, pos, 0.24, 0xffffff, col);
       turn.add(dots);
     };
     const tiltS = S.slider("Tilt", [0, 90, tilt, 1], "°", (v) => {
@@ -578,22 +607,26 @@ SIMS["black-hole-swap"] = {
       ball = new T.Mesh(new T.SphereGeometry(1, 40, 20), new T.MeshBasicMaterial({ color: 0xffc83d })),
       glow = spaceGlow(T, 0xffb040, 1),
       rim = spaceGlow(T, 0xffffff, 0.6, SPACE_RIM),
-      middle = S.label("Sun", [0, 1.1, 0], 0.8),
+      middle = life4Name(S, "Sun", [0, 1.1, 0], 0.8),
       pull = new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(), 1.1, 0x6aa8ff, 0.32, 0.24),
-      pullName = S.label("The Sun's pull", [0, 0, 0], 0.6),
+      pullName = life4Name(S, "The Sun's pull", [0, 0, 0], 0.6),
       planets = ORRERY_PLANETS.slice(0, 4).map((p, i) => {
         const body = new T.Mesh(
           new T.SphereGeometry(p.size * 1.25, 24, 12),
           new T.MeshStandardMaterial({ color: p.color, roughness: 0.9 }),
         );
         scene.add(body, spaceRing(T, p.a * AU, 0x8aa0d0, 0.45));
-        return { ...p, body, start: i * 1.7 + 0.3, label: S.label(p.name, [0, 0, 0], 0.55) };
+        return { ...p, body, start: i * 1.7 + 0.3, label: life4Name(S, p.name, [0, 0, 0], 0.55) };
       });
     scene.add(spaceStars(T, 45), lamp, ball, glow, rim, pull);
     S.sun.intensity = 0;
-    camera.position.set(0, 9.8, 6.8);
+    life4Name(S, "Planet paths", [3.6, 0, -3.4], 0.55);
+    life4Name(S, "Not to scale", [-4.6, 0, -4.4], 0.5);
+    camera.position.set(0, 11.5, 7.5);
+    S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 26;
+    life4Lift(S);
     let squeeze = 0,
       years = 0,
       arrow = false;
@@ -612,11 +645,11 @@ SIMS["black-hole-swap"] = {
       lamp.intensity = black ? 0 : 6;
       S.ambient.intensity = black ? 0.3 : 0.5;
       middle.userData.set(black ? "Black hole" : "Sun");
-      middle.position.y = r + 0.6;
-      for (const p of planets) {
+      middle.position.y = r + 1.1;
+      for (const [i, p] of planets.entries()) {
         const a = p.start + (6.2832 * years) / p.yr;
         p.body.position.set(Math.cos(a) * p.a * AU, 0, -Math.sin(a) * p.a * AU);
-        p.label.position.set(p.body.position.x, 0.5, p.body.position.z);
+        p.label.position.set(p.body.position.x, 0.5, p.body.position.z + (i % 2 ? -0.5 : 0.5));
       }
       const earth = planets[2].body.position;
       pull.visible = pullName.visible = arrow;
@@ -625,12 +658,11 @@ SIMS["black-hole-swap"] = {
       pullName.userData.set(black ? "The same pull" : "The Sun's pull");
       pullName.position.set(earth.x * 0.72, 1.2, earth.z * 0.72);
       S.say(
-        (black
-          ? "At 6 km wide the Sun would be a black hole: no light could leave it. Yet the Earth goes round just as before! A black hole does not suck things in from far away. It would only be dark and cold here."
+        black
+          ? "At 6 km wide the Sun would be a black hole: no light could leave it. Yet the Earth goes round just as before! A black hole does not suck things in from far away. (The real Sun is too light for this.)"
           : k
             ? `The Sun is squeezed to ${wide} wide. All its matter is still there, so it pulls the Earth just as hard as before.`
-            : `The Sun is ${wide} wide. Its pull holds the planets on their paths. Squeeze it, and watch the Earth.`) +
-          " (The real Sun is too light ever to become a black hole. The Sun and planets are drawn far too big.)",
+            : `The Sun is ${wide} wide. Its pull holds the planets on their paths. Squeeze it, and watch the Earth.`,
       );
     };
     S.slider("Squeeze the Sun", [0, 100, 0, 1], "%", (v) => {
@@ -701,10 +733,13 @@ SIMS["black-hole-orbit"] = {
       haze = spaceGlow(T, 0x5f86ff, 4.4),
       edge = spaceRing(T, 1.02, 0xffffff, 0.95),
       last = spaceRing(T, 3, 0xffa040, 0.7),
-      edgeName = S.label("Edge: event horizon", [0, 0, 0], 1.25),
-      lastName = S.label("No steady circle inside", [0, 0, 0], 1.05),
+      holeName = life4Name(S, "Black hole", [0, 0, 0], 0.62),
+      edgeName = life4Name(S, "Edge: horizon", [0, 0, 0], 0.55),
+      lastName = life4Name(S, "Last orbit", [0, 0, 0], 0.55),
+      pathName = life4Name(S, "Probe's path", [0, 0, 0], 0.55),
       probe = new T.Mesh(new T.SphereGeometry(0.26, 16, 8), new T.MeshBasicMaterial({ color: 0x7dffb0 })),
-      probeName = S.label("Probe", [0, 0, 0], 1),
+      probeName = life4Name(S, "Probe", [0, 0, 0], 0.6),
+      sheetName = life4Name(S, "Curved sheet", [-8, 0, 6], 0.6),
       line = new T.Line(
         new T.BufferGeometry(),
         new T.LineBasicMaterial({ color: 0x7dffb0, transparent: true, opacity: 0.7 }),
@@ -728,9 +763,12 @@ SIMS["black-hole-orbit"] = {
     floor.rotation.x = -Math.PI / 2;
     scene.add(spaceStars(T, 70), haze, hole, floor, edge, last, probe, line, sheet);
     S.sun.intensity = 0;
-    camera.position.set(0, 11.5, 13);
+    life4Name(S, "Simple model", [-7, 0, -8], 0.6);
+    camera.position.set(0, 10, 10.5);
+    S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 45;
+    life4Lift(S);
     let far = 6,
       pct = 100,
       along = 0,
@@ -744,15 +782,15 @@ SIMS["black-hole-orbit"] = {
           words =
             path.ends === "in"
               ? gone
-                ? "The probe has crossed the edge, the event horizon. Nothing that crosses can come back, not even light, so no message from the probe will reach us."
+                ? "The probe has crossed the edge, the event horizon. Nothing that crosses can come back, not even light."
                 : pct === 100
-                  ? "Closer than 3 times the edge, no circle is steady: the smallest nudge sends the probe in."
-                  : "Too slow: the path dips too close and ends at the edge, the event horizon."
+                  ? "Closer than 3 edges no circle is steady: the smallest nudge sends the probe in."
+                  : "Too slow: the path dips too close and ends at the edge."
               : path.ends === "away"
-                ? "Too fast for the pull to hold: the probe flies away. Outside the edge, anything fast enough can still leave."
-                : `The probe goes round and round. A black hole does not suck things in: from far off it pulls like any star of the same mass.${pct === 100 ? "" : " The path turns like the petals of a flower."}`;
+                ? "Too fast for the pull to hold: the probe flies away. Outside the edge, anything fast enough can leave."
+                : `The probe goes round and round. A black hole does not suck things in from afar: it pulls like any star of its mass.${pct === 100 ? "" : " The path turns like flower petals."}`;
         S.say(
-          `${words}${curved ? " The sheet is only a model: real space bends in every direction, time bends too, and there is no 'down' to roll into." : ""}${numbers ? ` For a black hole of 10 Suns the edge is 30 km from the middle, so the probe started ${far * 30} km out.` : ""} (A simple model of the pull of a black hole that does not spin.)`,
+          `${words}${curved ? " The sheet is only a model: real space bends every way, and time too." : ""}${numbers ? ` For a 10-Sun hole the edge is 30 km out, so the probe started ${far * 30} km out.` : ""}`,
         );
       },
       move = () => {
@@ -762,6 +800,9 @@ SIMS["black-hole-orbit"] = {
         probe.position.set(x, y, z);
         probe.visible = probeName.visible = !(path.ends === "in" && along >= 99.5) && Math.hypot(x, z) < 14;
         probeName.position.set(x, y + 0.9, z);
+        const mid = path.pts[Math.floor(path.pts.length * 0.3)];
+        pathName.position.set(mid[0], dip(Math.hypot(...mid)) + 0.7, mid[1]);
+        pathName.visible = path.pts.length > 12 && Math.hypot(...mid) < 14;
         say();
       },
       draw = () => {
@@ -771,9 +812,12 @@ SIMS["black-hole-orbit"] = {
         line.geometry.setDrawRange(0, path.pts.length);
         sheet.visible = floor.visible = curved;
         hole.visible = haze.visible = !curved;
+        sheetName.visible = curved;
         edge.position.y = floor.position.y = dip(1);
         last.position.y = dip(3);
-        edgeName.position.set(0, dip(1) + (curved ? 1 : 1.9), 0);
+        sheetName.position.set(-7, dip(7), 4);
+        holeName.position.set(0, dip(1) + 0.1, 0);
+        edgeName.position.set(0, dip(1) + 0.1, -1.9);
         lastName.position.set(0, dip(3), 3.7);
         move();
       },
@@ -843,11 +887,11 @@ SIMS["expanding-space"] = {
   run(S) {
     const { T, scene, camera } = S,
       most = (2 * WEB_MOST + 1) ** 3,
-      dots = spaceDots(T, new Array(most * 3).fill(0), 0.42, 0xcfdcff),
+      dots = spaceDots(T, new Array(most * 3).fill(0), 0.5, 0xcfdcff),
       home = spaceGlow(T, 0xffe36a, 1),
       milky = spaceGlow(T, 0x7dffb0, 0.9),
-      homeName = S.label("You are here", [0, -0.85, 0], 0.85),
-      milkyName = S.label("Milky Way", [0, 0, 0], 0.85),
+      homeName = life4Name(S, "You are here", [0, -0.85, 0], 0.85),
+      milkyName = life4Name(S, "Milky Way", [0, 0, 0], 0.85),
       box = new T.LineSegments(
         new T.EdgesGeometry(new T.BoxGeometry(2 * WEB_BOX, 2 * WEB_BOX, 2 * WEB_BOX)),
         new T.LineBasicMaterial({ color: 0x8aa0d0, transparent: true, opacity: 0.35 }),
@@ -856,14 +900,20 @@ SIMS["expanding-space"] = {
       marks = ["A", "B"].map((n, i) => ({
         step: i + 1,
         arrow: new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(), 1, 0xffa040, 0.3, 0.22),
-        name: S.label(n, [0, 0, 0], 0.8),
-      }));
+        name: life4Name(S, `Galaxy ${n}`, [0, 0, 0], 0.8),
+      })),
+      arrowName = life4Name(S, "Arrow = speed", [0, WEB_BOX + 1.9, 0], 0.7);
     dots.frustumCulled = false;
     scene.add(dots, home, milky, box, ...marks.map((m) => m.arrow));
     S.sun.intensity = 0;
-    camera.position.set(9, 5.5, 12.5);
+    life4Name(S, "Dots: galaxies", [-5.4, WEB_BOX + 1, 0], 0.7);
+    life4Name(S, "Your window", [5.4, WEB_BOX + 1, 0], 0.7);
+    life4Name(S, "A simple model", [0, -WEB_BOX - 1, 0], 0.6);
+    camera.position.set(13, 8, 19);
+    S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 30;
+    life4Lift(S);
     let age = AGE_NOW,
       at = 0, // which of WEB_HOMES you stand on
       speeds = false;
@@ -892,6 +942,7 @@ SIMS["expanding-space"] = {
       const m = spot(0, 0, 0),
         seen = at > 0 && Math.max(...m.map(Math.abs)) <= WEB_BOX;
       milky.visible = milkyName.visible = seen;
+      arrowName.visible = speeds;
       milky.position.set(...m);
       milkyName.position.set(m[0], m[1] + 0.7, m[2]);
       homeName.userData.set(at ? "You are here" : "Milky Way: home");
@@ -909,12 +960,11 @@ SIMS["expanding-space"] = {
       });
       S.say(
         (age < 300
-          ? `${age} crore years after the beginning. Everything was packed closer and hotter, everywhere at once, not at one spot. The very first instant: nobody knows.`
-          : `The universe is ${age.toLocaleString("en-IN")} crore years old here. Space itself stretches, so from ${at ? "this galaxy too" : "our galaxy"} every other galaxy moves away${at ? ", even the Milky Way" : ""}. There is no middle and no edge: the box is only your window.`) +
+          ? `${age} crore years after the beginning. Everything was packed closer and hotter, everywhere at once. The very first instant: nobody knows.`
+          : `The universe is ${age.toLocaleString("en-IN")} crore years old here. Space itself stretches, so every galaxy moves away from ${at ? "this one too" : "ours"}. There is no middle or edge: the box is only your window.`) +
           (speeds
-            ? ` A is ${facts[0][0]} crore light-years away, leaving at ${facts[0][1].toLocaleString("en-IN")} km a second. B is ${facts[1][0]} crore light-years away, at ${facts[1][1].toLocaleString("en-IN")} km a second: farther, so faster. For both, distance ÷ speed = ${age.toLocaleString("en-IN")} crore years.`
-            : " The galaxies do not grow; the gaps do.") +
-          " (A model, like raisins in rising dough, except that space has no edge or middle. The stretching is drawn steady; really its speed has changed.)",
+            ? ` A: ${facts[0][0]} crore light-years, ${facts[0][1].toLocaleString("en-IN")} km a second. B: ${facts[1][0]} crore light-years, ${facts[1][1].toLocaleString("en-IN")} km a second: farther, so faster.`
+            : " The gaps grow, not the galaxies."),
       );
     };
     const ageS = S.slider("Age of universe", [200, AGE_NOW, age, 10], " crore y", (v) => {
@@ -976,9 +1026,11 @@ SIMS["comet-tail"] = {
         new T.BufferGeometry(),
         new T.LineBasicMaterial({ color: 0xcfd8f0, transparent: true, opacity: 0.6 }),
       ),
-      cometName = S.label("Comet", [0, 0, 0], 0.7),
-      gasName = S.label("Gas tail", [0, 0, 0], 0.6),
-      dustName = S.label("Dust tail", [0, 0, 0], 0.6),
+      cometName = life4Name(S, "Comet", [0, 0, 0], 0.7),
+      gasName = life4Name(S, "Gas tail", [0, 0, 0], 0.6),
+      dustName = life4Name(S, "Dust tail", [0, 0, 0], 0.6),
+      goesName = life4Name(S, "Where it goes", [0, 0, 0], 0.55),
+      pathName = life4Name(S, "Comet's path", [0, 0, 0], 0.55),
       [earth, jupiter] = [ORRERY_PLANETS[2], ORRERY_PLANETS[4]];
     path.geometry.setAttribute("position", new T.BufferAttribute(new Float32Array(200 * 3), 3));
     path.frustumCulled = gas.frustumCulled = dust.frustumCulled = false;
@@ -997,13 +1049,15 @@ SIMS["comet-tail"] = {
       path,
     );
     S.sun.intensity = 0;
-    S.label("Sun", [0, 0, -0.75], 0.7);
-    S.label("Earth's path", [-1.25, 0, 1.25], 0.5);
-    S.label("Jupiter's path", [-3.9, 0, 4.4], 0.5);
+    life4Name(S, "Sun", [0, 0, -0.75], 0.7);
+    life4Name(S, "Earth's path", [-1.1, 0, 1.1], 0.5);
+    life4Name(S, "Jupiter's path", [3.4, 0, -3.9], 0.5);
+    life4Name(S, "Not to scale", [-6, 0, -4], 0.55);
     S.orbit.target.set(-0.6, 0, 0);
-    camera.position.set(-0.6, 12.5, 7);
+    camera.position.set(-0.6, 13, 8.5);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 30;
+    life4Lift(S);
     let lap = 0.47,
       e = 0.8,
       more = false,
@@ -1046,6 +1100,8 @@ SIMS["comet-tail"] = {
       going.visible = arrow;
       going.position.set(x, 0.02, z);
       going.setDirection(new T.Vector3(vx, 0, vz));
+      goesName.visible = arrow;
+      goesName.position.set(x + vx * 1.9, 0.3, z + vz * 1.9);
       cometName.visible = r > 1.3; // near the Sun the tails name it, and the word would hide the Sun
       cometName.position.set(x - ax * 0.75, 0.2, z - az * 0.75);
       gasName.visible = dustName.visible = warm > 0.35;
@@ -1055,9 +1111,9 @@ SIMS["comet-tail"] = {
       S.say(
         `The comet is ${r.toFixed(1)} times as far from the Sun as the Earth is${more ? `, moving at ${Math.round(speed)} km a second` : ""}. ${
           warm > 0
-            ? `The Sun's warmth turns its ice to gas, which carries dust away. Both tails point away from the Sun, whichever way the comet moves${lap > 0.5 ? ": now it is leaving, tails first" : ""}.${more ? " The Sun's wind blows the gas tail straight; sunlight pushes the dust more gently, so that tail curves." : ""}`
+            ? `The Sun's warmth turns its ice to gas, which carries dust away. Both tails point away from the Sun, even when the comet is leaving.${more ? " The Sun's wind blows the gas tail straight; sunlight pushes the dust more gently, so that tail curves." : ""}`
             : "Out here it is a dark, frozen lump of ice, dust and rock with no tail."
-        } It moves fastest near the Sun.${more ? " One lap takes about six and a half years." : ""} (The Sun and comet are drawn far too big.)`,
+        }${more ? " It moves fastest near the Sun, and one lap takes about six and a half years." : ""}`,
       );
     };
     const shape = () => {
@@ -1067,6 +1123,7 @@ SIMS["comet-tail"] = {
         at.setXYZ(i, COMET_A * (Math.cos(E) - e), 0, -COMET_A * Math.sqrt(1 - e * e) * Math.sin(E));
       }
       at.needsUpdate = true;
+      pathName.position.set(-COMET_A * e, 0, -COMET_A * Math.sqrt(1 - e * e));
       draw();
     };
     const lapS = S.slider("Time on its path", [0, 100, lap * 100, 0.1], "%", (v) => {
@@ -1107,17 +1164,22 @@ SIMS["spinning-cloud"] = {
       }),
       cloud = spaceDots(T, new Array(N * 3).fill(0), 0.16, 0xbfd0ff),
       heart = spaceGlow(T, 0xffc060, 1),
-      heartName = S.label("The young Sun", [0, 1.3, 0], 0.75),
+      heartName = life4Name(S, "Cloud's middle", [0, 1.3, 0], 0.75),
       spin = new T.ArrowHelper(new T.Vector3(0, 1, 0), new T.Vector3(0, -3.2, 0), 6.4, 0x7dffb0, 0.4, 0.26),
       paths = new T.Group();
     for (const r of [0.6, 0.95, 1.3, 1.65]) paths.add(spaceRing(T, r, 0xff8a3d, 1));
     cloud.frustumCulled = false;
     scene.add(spaceStars(T, 60), cloud, heart, spin, paths);
-    S.label("Spin line", [0.9, 3.3, 0], 0.6);
+    life4Name(S, "Spin line", [1.2, 3.5, 0], 0.65);
+    life4Name(S, "Gas and dust", [-4.4, 1.4, 0], 0.65);
+    life4Name(S, "Sped up a lot", [-4.8, 4.6, 0], 0.55);
+    const pathsName = life4Name(S, "Planet paths", [2.4, 0.2, 0.8], 0.55);
     S.sun.intensity = 0;
-    camera.position.set(0, 3.8, 9.3);
+    camera.position.set(0, 4.5, 12.5);
+    S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 26;
+    life4Lift(S);
     let shrink = 30,
       rings = false;
     // how wide the cloud is now, as a part of its first width
@@ -1138,22 +1200,21 @@ SIMS["spinning-cloud"] = {
         at.needsUpdate = true;
         heart.scale.setScalar(0.4 + 1.5 * k);
         heart.material.opacity = 0.15 + 0.85 * k;
-        heartName.visible = k > 0.75;
-        paths.visible = rings;
+        heartName.userData.set(k > 0.75 ? "The young Sun" : "Cloud's middle");
+        paths.visible = pathsName.visible = rings;
         const faster = 1 / (w * w);
         S.say(
           (k < 0.15
             ? "A huge, cold cloud of gas and dust, turning very slowly. Its own gravity pulls it inwards."
             : k < 0.75
-              ? "As the cloud shrinks it spins faster, like a skater pulling in her arms. Along the spin line the gas falls in freely; sideways, the spin holds it out. So the cloud goes flat."
-              : "A flat, spinning disc with a hot middle, where the Sun lights up. The planets grew in this disc, so they all go round the same way, in nearly one plane.") +
+              ? "As the cloud shrinks it spins faster, like a skater pulling in her arms. Gas falls in along the spin line but not sideways, so it goes flat."
+              : "A flat, spinning disc with a hot middle where the Sun lights up. The planets grew in this disc, so they all go round the same way, nearly in one plane.") +
             (faster < 1.05
               ? ""
               : ` Now ${+(1 / w).toFixed(1)} times narrower, it turns ${+faster.toFixed(1)} times as fast.`) +
             (rings
-              ? " The orange rings stand for planets' paths today. A puzzle still studied: the Sun holds nearly all the matter, yet spins slowly."
-              : "") +
-            " (The real cloud shrank thousands of times, over lakhs of years.)",
+              ? " Orange rings: the planets' paths today. A puzzle still studied: the Sun holds nearly all the matter, yet spins slowly."
+              : ""),
         );
       };
     S.slider("Shrink the cloud", [0, 100, shrink, 1], "%", (v) => {

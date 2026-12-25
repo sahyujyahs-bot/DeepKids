@@ -24,28 +24,37 @@ SIMS["air-squash-water"] = {
         return b;
       },
       air = box(40, false, -4.2),
-      water = box(220, true, 0.7),
-      readout = mechText(S, [0, 0, 0], 0.0105, 1, true);
-    S.label("Air", [-2.4, 3, 0], 0.9);
-    S.label("Water", [2.5, 3, 0], 0.9);
-    camera.position.set(0, 2.2, 12.8);
-    S.orbit.target.set(0, 1.1, 0);
+      water = box(220, true, 0.7);
+    life4Name(S, "Air bits", [-2.4, 3.5, 0]);
+    life4Name(S, "Water bits", [2.5, 3.5, 0]);
+    life4Name(S, "Not to scale", [0, 4.5, 0], 0.5);
+    life4Name(S, "Heat plate", [-2.4, -0.6, 0], 0.5);
+    life4Name(S, "Heat plate", [2.5, -0.6, 0], 0.5);
+    const grips = [
+      [life4Name(S, "Plunger", [0, 2.8, 0], 0.5), -4.2],
+      [life4Name(S, "Plunger", [0, 2.8, 0], 0.5), 0.7],
+    ];
+    camera.position.set(0.9, 3, 12);
+    S.orbit.target.set(0.9, 1.7, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     let push = 0,
       warm = 1,
       numbers = false;
     const tell = () => {
       const times = warm / (1 - push / 100);
-      readout.set(numbers ? [`Air push on the walls: ×${times.toFixed(1)}`] : []);
       S.say(
-        `${push === 0 ? "Push the plungers in." : "The air squashes into less room. The water plunger soon stops: its particles already touch."} Air has lots of empty space between its particles, so they can be pushed closer. ${warm > 1 ? "Warm air: the particles fly faster and push harder on the walls." : warm < 1 ? "Cool air: the particles fly slower and push more gently." : ""}${numbers ? " The rule for the same air: push on the walls goes up as the room goes down, and up with warmth." : ""} Not to scale: particles are drawn far too big, too few and too slow. Real water squashes a tiny, tiny bit, too small to see here.`,
+        `${push === 0 ? "Push the plungers in. Air bits have space between them, so air squashes; water bits already touch." : "The air squashes into less room. The water plunger soon stops: its bits already touch."} ${warm > 1 ? "Warm air bits fly faster and push harder." : warm < 1 ? "Cool air bits fly slower and push softer." : "Bits are drawn far too big and too few."}${numbers ? ` Push on the walls: ×${times.toFixed(1)}.` : ""}`,
       );
     };
+    const grip = (i, share) => grips[i][0].position.set(grips[i][1] + 3.6 * share + 1.3, 2.8, 0);
     S.slider("Push in", [0, 70, 0, 1], "%", (v) => {
       push = v;
       air.lid(1 - v / 100);
       water.lid(1 - Math.min(v, 12) / 100);
+      grip(0, 1 - v / 100);
+      grip(1, 1 - Math.min(v, 12) / 100);
       tell();
     });
     S.slider("Warm the air", [0.3, 1.4, 1, 0.1], "", (v) => {
@@ -170,14 +179,20 @@ SIMS["which-way-air-goes"] = {
     const dots = new T.Points(geo, new T.PointsMaterial({ size: 0.3, vertexColors: true, sizeAttenuation: true }));
     dots.frustumCulled = false;
     scene.add(dots);
-    S.label("Heater", [ROOM.heaterX, -0.45, 0.9], 0.6);
-    S.label("top gap", [ROOM.x1 + 1.1, ROOM.h + 0.45, 0], 0.55);
-    S.label("bottom gap", [ROOM.x1 + 1.4, -0.45, 0], 0.55);
-    S.label("🟧 warm air  🟦 cool air", [0.5, -1.2, 0], 0.7);
-    camera.position.set(1.2, 2.4, 10);
-    S.orbit.target.set(1.2, 1.6, 0);
+    life4Name(S, "Heater", [ROOM.heaterX, -0.45, 0.9], 0.6);
+    const gapNames = {
+      top: life4Name(S, "Top gap", [ROOM.x1 + 1.2, ROOM.h + 0.5, 0], 0.55),
+      low: life4Name(S, "Bottom gap", [ROOM.x1 + 1.5, -0.45, 0], 0.55),
+    };
+    life4Name(S, "Orange = warm", [-1.2, 4.7, 0], 0.55);
+    life4Name(S, "Blue = cool", [2.2, 4.7, 0], 0.55);
+    life4Name(S, "Room", [-1.2, 3.95, 0], 0.55);
+    life4Name(S, "Street", [4.7, 1.9, 0], 0.55);
+    camera.position.set(1.6, 2.6, 11.5);
+    S.orbit.target.set(1.6, 2.1, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     let heat = 0.7,
       seed = 7;
     const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646,
@@ -197,15 +212,13 @@ SIMS["which-way-air-goes"] = {
       },
       tell = () => {
         const how = !heat
-          ? "The heater is off, so nothing makes the air move much. The bits only drift about."
+          ? "The heater is off, so the air hardly moves."
           : open.top && open.low
-            ? "The heater warms the air near it. Warm air is lighter, so cooler air around it pushes it up. It spreads along the ceiling and goes out of the top gap. Cooler air comes in at the bottom gap to take its place."
+            ? "Warm air is lighter, so it rises, runs along the ceiling and leaves by the top gap. Cool air comes in at the bottom gap."
             : open.top || open.low
-              ? "Only one gap is open. Air has to go out and come in through the same gap, so it hardly changes. The warm air stays in the room."
-              : "Both gaps are shut. The warm air rises, spreads along the ceiling, and goes round and down the cooler wall. It stays in the room.";
-        S.say(
-          `${how} That is why a ventilator sits high up. A simple model, not real air: only 360 dots, and real air moves in a far more tangled way. Heating does not make the air fresh by itself. It is the way in and the way out that do.`,
-        );
+              ? "Only one gap is open, so air must go out and in through the same gap. Little changes."
+              : "Both gaps are shut. The warm air rises, cools on the far wall and sinks. It stays in the room.";
+        S.say(`${how} A simple model: only 360 dots.`);
       },
       run = (secs) => {
         for (let t = 0; t < secs; t += 0.05) roomStep(bits, 0.05, open, heat, rnd);
@@ -224,6 +237,7 @@ SIMS["which-way-air-goes"] = {
       S.toggle(label, true, (on) => {
         open[key] = on;
         shutters[key].visible = !on;
+        gapNames[key].userData.set(`${key === "top" ? "Top" : "Bottom"}${on ? " gap" : ": shut"}`);
         tell();
       });
     if (S.calm) S.buttons([["Next moment", () => run(1.5)]]);
@@ -253,7 +267,7 @@ const MIGRANTS = [
     months: [8.5, 12, 3.5, 5.5],
     north: "Greenland and Iceland",
     south: "the seas round Antarctica",
-    fact: "Some terns fly about 70,000 km in a year. They see more daylight than any other animal, because they are in the far north in its summer and then in the far south in its summer.",
+    fact: "Some fly about 70,000 km a year, in daylight nearly all year.",
   },
   {
     name: "Bar-headed goose",
@@ -269,7 +283,7 @@ const MIGRANTS = [
     months: [10, 11, 3, 4.5],
     north: "lakes in Mongolia and Tibet",
     south: "wetlands in India",
-    fact: "They cross the Himalaya, among the highest-flying birds in the world, where the air is thin and cold.",
+    fact: "They cross the Himalaya, among the highest-flying birds.",
   },
   {
     name: "Amur falcon",
@@ -287,7 +301,7 @@ const MIGRANTS = [
     months: [9.5, 11.5, 4, 5.5],
     north: "Siberia and north-east China",
     south: "southern Africa",
-    fact: "They stop in Nagaland, at Doyang Lake, in October and November, to eat insects and fatten up. Then they cross the Arabian Sea in one flight. In all, they fly about 22,000 km there and back. Many families in Nagaland now protect them.",
+    fact: "They rest at Doyang Lake in Nagaland, where families now protect them.",
   },
   {
     name: "Demoiselle crane",
@@ -303,7 +317,7 @@ const MIGRANTS = [
     months: [9.5, 10.5, 3.5, 4.5],
     north: "Mongolia",
     south: "Rajasthan and Gujarat",
-    fact: "They fly over the high Himalaya to reach villages like Khichan in Rajasthan, where people feed them grain every winter.",
+    fact: "They reach Khichan in Rajasthan, where villagers feed them grain.",
   },
 ];
 // how far along its route (0 at home in the north, 1 at the winter place) an animal is in a month (1 to 12), and whether it is
@@ -335,7 +349,6 @@ SIMS["globe-travellers"] = {
         new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 1 }),
       ),
       marker = new T.Mesh(new T.SphereGeometry(0.1, 16, 12), new T.MeshBasicMaterial({ color: 0xffffff })),
-      panel = mechText(S, [0, 0, 0], 0.0105, 2, true),
       routes = MIGRANTS.map((a) => {
         const pts = Array.from({ length: 60 }, (_, i) => migrantPoint(T, a.route, i / 59, R + 0.03)),
           line = new T.Mesh(
@@ -352,21 +365,35 @@ SIMS["globe-travellers"] = {
     S.sun.position.set(5, 6, 9);
     india.position.copy(here(22, 79));
     scene.add(globe, marker, india);
-    const tag = (text, lat, lon, size = 0.5) => {
+    // a name on the globe; `off` moves it sideways and up on the screen so that near names do not cover each other
+    const tag = (text, lat, lon, size, off = [0, 0]) => {
       const sp = S.label(text, here(lat, lon, R + 0.25).toArray(), size);
+      sp.userData.base = sp.position.clone();
+      sp.userData.off = off;
       names.push(sp);
       return sp;
     };
-    tag("India", 12.5, 77, 0.42);
+    tag("India", 12.5, 77, 0.42, [-0.9, -0.25]);
     let pick = 1,
       month = 12,
       wholeRoute = true;
-    const ends = MIGRANTS.map((a) => [tag("", ...a.route[0], 0.42), tag("", ...a.route.at(-1), 0.42)]),
+    const flier = new T.Vector3(),
+      ends = MIGRANTS.map((a) => [
+        tag("", ...a.route[0], 0.42, [0, -0.4]),
+        tag("", ...a.route.at(-1), 0.42, [1.1, -0.1]),
+      ]),
+      here2 = S.label("", [0, 0, 0], 0.42),
+      earthName = S.label("Earth", [0, 0, 0], 0.42),
       look = () => {
         const a = MIGRANTS[pick],
           mid = a.route[Math.floor(a.route.length / 2)];
-        camera.position.copy(here(mid[0] * 0.8, mid[1], 9.6));
+        camera.position.copy(here(mid[0] * 1.1, mid[1], 11.5));
         S.orbit.target.set(0, 0, 0);
+        camera.lookAt(0, 0, 0);
+        // the text panel covers the bottom of the picture, so the globe is moved up the screen
+        const up = new T.Vector3(0, 1, 0).applyQuaternion(camera.quaternion).multiplyScalar(-1.5);
+        camera.position.add(up);
+        S.orbit.target.add(up);
       },
       tell = () => {
         const a = MIGRANTS[pick],
@@ -379,20 +406,19 @@ SIMS["globe-travellers"] = {
                 : southward
                   ? "flying south"
                   : "flying north";
-        panel.set([
-          a.name,
-          `${MONTH_NAMES[Math.round(month) - 1]}: ${share <= 0 ? "at summer home" : share >= 1 ? "at winter home" : phase}`,
-        ]);
         marker.material.color.set(a.color);
         marker.position.copy(migrantPoint(T, a.route, share, R + 0.1));
         routes.forEach((r, i) => (r.visible = wholeRoute ? true : i === pick));
         ends.forEach((e, i) => {
           const on = i === pick;
-          e[0].userData.set(on ? "summer home" : "");
+          const shown = wholeRoute || on;
+          e[0].userData.set(on ? "summer home" : shown ? `${MIGRANTS[i].short} route` : "");
           e[1].userData.set(on ? "winter home" : "");
         });
+        here2.userData.set(`${a.short}, ${MONTH_NAMES[Math.round(month) - 1]}`);
+        flier.copy(migrantPoint(T, a.route, share, R + 0.1));
         S.say(
-          `${a.name}: in ${MONTH_NAMES[Math.round(month) - 1]} they are ${phase}. ${a.fact} The dot is one traveller; the line is the route, simplified. Real routes are wider and change from year to year, and many animals stop on the way. The orange dot is India. Turn the globe with a finger.`,
+          `${a.name}: in ${MONTH_NAMES[Math.round(month) - 1]} they are ${phase}. ${a.fact} Routes are simplified.`,
         );
       };
     S.buttons(MIGRANTS.map((a, i) => [a.short, () => ((pick = i), look(), tell())]));
@@ -406,12 +432,23 @@ SIMS["globe-travellers"] = {
     });
     look();
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 16;
+    S.orbit.maxDistance = 18;
     // names on the far side of the Earth are hidden
     S.frame(() => {
+      // the dot's name floats just above it, and "Earth" sits at the lower left of the globe, whichever way it is turned
+      const up = new T.Vector3(0, 1, 0).applyQuaternion(camera.quaternion),
+        right = new T.Vector3(1, 0, 0).applyQuaternion(camera.quaternion);
+      here2.position.copy(flier).addScaledVector(up, 0.7);
+      earthName.position
+        .set(0, 0, 0)
+        .addScaledVector(right, -R * 0.78)
+        .addScaledVector(up, -R * 0.72);
       const to = camera.position.clone().normalize();
-      for (const sp of [...names, ...ends.flat()])
-        sp.visible = sp.position.clone().normalize().dot(to) > 0.25 && !!sp.userData.text;
+      for (const sp of names) {
+        const { base, off } = sp.userData;
+        sp.position.copy(base).addScaledVector(right, off[0]).addScaledVector(up, off[1]);
+        sp.visible = base.clone().normalize().dot(to) > 0.25 && !!sp.userData.text;
+      }
     });
   },
 };
@@ -435,7 +472,6 @@ SIMS["slow-string"] = {
       cursor = new T.Mesh(new T.SphereGeometry(0.11, 16, 12), new T.MeshBasicMaterial({ color: 0xffffff })),
       post = () => new T.Mesh(new T.BoxGeometry(0.3, 1.2, 0.5), new T.MeshStandardMaterial({ color: 0x8a5a2b })),
       [left, right] = [post(), post()],
-      panel = mechText(S, [0, 0, 0], 0.0105, 2, true),
       A = 0.9,
       WINDOW = 4; // seconds of slow motion drawn on the graph
     let cm = 60,
@@ -449,14 +485,23 @@ SIMS["slow-string"] = {
     for (const g of [top, bottom, axis]) g.position.y = -1.7;
     left.position.set(X0 - 0.15, 1.6, 0);
     scene.add(string, rest, graph, top, bottom, axis, cursor, left, right);
-    S.label("rest position", [0, 0.55, 0], 0.55);
-    S.label("string", [-3.2, 2.7, 0], 0.55);
+    life4Name(S, "Rest line", [-2.3, 0.85, 0], 0.5);
+    life4Name(S, "String", [-3, 2.85, 0], 0.55);
     const amp = new T.Mesh(new T.BoxGeometry(0.04, A, 0.04), new T.MeshBasicMaterial({ color: 0xff8fb8 }));
     amp.position.set(-1.6, 1.6 + A / 2, 0.2);
     scene.add(amp);
-    S.label("amplitude", [-0.6, 2.2, 0], 0.55);
-    S.label("time →", [3.2, -3.35, 0], 0.55);
-    S.label("middle of the string", [-2.2, -0.35, 0], 0.5);
+    life4Name(S, "Swing size", [-0.7, 2.55, 0], 0.5);
+    life4Name(S, "Post", [X0 - 0.15, 0.7, 0], 0.5);
+    const rightPost = life4Name(S, "Post", [0, 0.7, 0], 0.5);
+    life4Name(S, "Middle's swing", [-2.2, -0.5, 0], 0.5);
+    life4Name(S, "Dot: now", [X0 + 0.9, -2.75, 0], 0.5);
+    life4Name(S, "Time →", [3.3, -2.75, 0], 0.5);
+    life4Name(S, "Swing fades", [2.7, -0.5, 0], 0.5);
+    camera.position.set(0, 0, 12.8);
+    S.orbit.target.set(0, 0, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 20;
+    life4Lift(S);
     const clock = waveClock(S, 0.05),
       hz = () => stringHz(cm, tension, thick),
       swing = (t) => A * Math.exp(-fade * t) * Math.cos(2 * Math.PI * (hz() / STRING_SLOW) * t),
@@ -478,10 +523,10 @@ SIMS["slow-string"] = {
         string.userData.put(X0, X0 + len, (x) => a * Math.sin((Math.PI * (x - X0)) / len));
         rest.userData.put(X0, X0 + len, () => 0);
         right.position.set(X0 + len + 0.15, 1.6, 0);
+        rightPost.position.x = X0 + len + 0.15;
         cursor.position.set(X0 + (8 * t) / WINDOW, -1.7 + swing(t), 0.1);
-        panel.set([`Pitch: ${Math.round(hz())} hertz`, `Slowed ${STRING_SLOW} times`]);
         S.say(
-          `The string swings to one side of its rest position, then the other. Pitch ${Math.round(hz())} hertz means ${Math.round(hz())} swings every second. The swing slowly gets smaller and then stops: the string pushes the air (that is the sound), warms a little, and shakes its ends. Its energy goes into the air, the string and the post. A shorter, tighter or thinner string swings faster.${note}`,
+          `Pitch ${Math.round(hz())} hertz: ${Math.round(hz())} swings a second, slowed ${STRING_SLOW} times here. The swing fades as its energy goes into the air (the sound) and the posts. Shorter, tighter, thinner strings swing faster.${note}`,
         );
       },
       changed = () => (drawGraph(), draw());
@@ -501,10 +546,6 @@ SIMS["slow-string"] = {
         },
       ],
     ]);
-    camera.position.set(0, 0.4, 12.2);
-    S.orbit.target.set(0, 0.2, 0);
-    S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 20;
     S.frame(() => {
       if (!S.calm && clock.t > WINDOW + 2) clock.t = 0; // pluck again by itself
       draw();
@@ -530,7 +571,6 @@ SIMS["one-string-notes"] = {
       dead = waveCurve(T, 2, 0x8a8f9c, 0.07),
       bridge = new T.Mesh(new T.BoxGeometry(0.16, 0.8, 0.6), new T.MeshStandardMaterial({ color: 0xe8d9b0 })),
       board = new T.Mesh(new T.BoxGeometry(LEN + 0.8, 0.3, 1), new T.MeshStandardMaterial({ color: 0x7a4a24 })),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
       clock = waveClock(S, 0.05);
     let cut = 0,
       numbers = false,
@@ -542,8 +582,18 @@ SIMS["one-string-notes"] = {
       const mark = new T.Mesh(new T.BoxGeometry(0.06, 0.34, 1.04), new T.MeshBasicMaterial({ color: 0xffffff }));
       mark.position.set(X0 + n.cut * LEN, -0.2, 0);
       scene.add(mark);
-      S.label(n.name, [X0 + n.cut * LEN, -1.0, 0], 0.6);
+      life4Name(S, n.name, [X0 + n.cut * LEN, -1.55, 0], 0.55);
     }
+    life4Name(S, "Sa", [X0, -1.55, 0], 0.55);
+    life4Name(S, "Wooden board", [3, -0.95, 0], 0.5);
+    const bridgeName = life4Name(S, "Bridge", [0, -0.9, 0], 0.5),
+      ringName = life4Name(S, "Ringing part", [0, 1.75, 0], 0.55),
+      quietName = life4Name(S, "Silent part", [0, 1.2, 0], 0.5);
+    camera.position.set(0, 0.3, 9.6);
+    S.orbit.target.set(0, 0.3, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 20;
+    life4Lift(S);
     const hz = () => 220 / (1 - cut),
       near = () => STRING_NOTES.find((n) => Math.abs(n.cut - cut) < 0.012),
       draw = () => {
@@ -554,14 +604,13 @@ SIMS["one-string-notes"] = {
         dead.userData.put(X0, a, () => 0);
         dead.visible = cut > 0.005;
         bridge.position.set(a, 0.25, 0);
+        bridgeName.position.x = a;
+        ringName.position.x = a + len / 2;
+        quietName.position.x = (X0 + a) / 2;
+        quietName.visible = dead.visible;
         const n = near();
-        panel.set([
-          `Pitch: ${Math.round(hz())} hertz`,
-          n ? `${n.name}: ${n.of}` : `${Math.round((1 - cut) * 100)}% of the string rings`,
-          numbers ? `220 ÷ ${((1 - cut) * 100).toFixed(0)}% ≈ ${Math.round(hz())}` : "",
-        ]);
         S.say(
-          `${n ? `This is ${n.name}: the string that rings is ${n.of}, so the pitch is ${n.ratio} times the whole string's.` : "Slide the bridge and listen."} A shorter string swings faster, so the note is higher. Half the string gives double the pitch: the same note, one step up (an octave). 2/3 of the string gives Pa.${numbers ? " Pitch goes as 1 ÷ length." : ""} Many keyboards tune Pa a tiny bit off a pure 2/3, as a compromise so every key can play every tune.${note}`,
+          `Pitch ${Math.round(hz())} hertz. ${n ? `${n.name}: the ringing string is ${n.of}, so the pitch is ${n.ratio === "1" ? "the same as the whole string's" : `${n.ratio} times the whole string's`}.` : `${Math.round((1 - cut) * 100)}% of the string rings: slide the bridge and listen.`} A shorter string swings faster, so the note is higher.${numbers ? ` 220 ÷ ${((1 - cut) * 100).toFixed(0)}% ≈ ${Math.round(hz())}.` : ""}${note}`,
         );
       },
       pluck = () => {
@@ -584,10 +633,6 @@ SIMS["one-string-notes"] = {
       numbers = on;
       draw();
     });
-    camera.position.set(0, 1.4, 9.8);
-    S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 20;
     S.frame(() => {
       if (!S.calm && clock.t > 6) clock.t = 0;
       draw();
@@ -609,7 +654,7 @@ SIMS["quiet-street"] = {
   title: "Three ways to a quieter street",
   run(S) {
     const { T, scene, camera } = S,
-      [LISTEN, BAR0, BAR_LEN, MAX_DB] = [5, -5.5, 11, 120],
+      [LISTEN, BAR0, BAR_LEN, MAX_DB, BAR_Z] = [5, -5.5, 11, 120, -4.8],
       rings = waveFronts(T, 14, 0xffd166, 0.12),
       mat = (c) => new T.MeshStandardMaterial({ color: c, roughness: 0.85 }),
       add = (geo, c, x, y, z) => {
@@ -622,7 +667,6 @@ SIMS["quiet-street"] = {
       speaker2 = add(new T.BoxGeometry(0.7, 0.9, 0.7), 0x333844, 0, 0.45, 0.9),
       wall = add(new T.BoxGeometry(0.3, 1.8, 3.6), 0xb0a090, LISTEN - 1.2, 0.9, 0),
       bar = new T.Mesh(new T.BoxGeometry(1, 0.25, 0.5), new T.MeshBasicMaterial({ color: 0x4fd18b })),
-      panel = mechText(S, [0, 0, 0], 0.0105, 2, true),
       clock = waveClock(S, 0.4);
     add(new T.PlaneGeometry(26, 14).rotateX(-Math.PI / 2), 0x4c6b3f, 1, 0, 0);
     add(new T.BoxGeometry(2.4, 1.6, 2.4), 0xe2c9a0, LISTEN + 2.6, 0.8, -0.3); // the house
@@ -630,14 +674,23 @@ SIMS["quiet-street"] = {
     add(new T.CapsuleGeometry(0.2, 0.6, 4, 10), 0x3f7fd6, LISTEN, 0.55, 0); // the listener
     add(new T.SphereGeometry(0.22, 14, 10), 0xd9a066, LISTEN, 1.25, 0);
     const mark = new T.Mesh(new T.BoxGeometry(0.06, 0.4, 0.6), new T.MeshBasicMaterial({ color: 0xffffff }));
-    mark.position.set(BAR0 + (BAR_LEN * NOISE_SAFE) / MAX_DB, 0.1, 4);
-    bar.position.set(0, 0.12, 4);
+    mark.position.set(BAR0 + (BAR_LEN * NOISE_SAFE) / MAX_DB, 0.1, BAR_Z);
+    bar.position.set(0, 0.12, BAR_Z);
     rings.position.y = 0.03;
     scene.add(rings, bar, mark);
-    S.label("you, at the house", [LISTEN, 2, 0.4], 0.7);
-    S.label("85: ears can be harmed", [BAR0 + (BAR_LEN * NOISE_SAFE) / MAX_DB, 0.85, 4], 0.7);
-    S.label("loudness at the house →", [BAR0 + 1.6, 0.85, 4], 0.5);
-    const nameOf = S.label("", [0, 1.7, 0], 0.55);
+    life4Name(S, "You", [LISTEN, 0.2, 1.4], 0.7);
+    life4Name(S, "House", [LISTEN + 2.6, 3, -0.3], 0.7);
+    life4Name(S, "85: too loud", [BAR0 + (BAR_LEN * NOISE_SAFE) / MAX_DB, 0.9, BAR_Z], 0.7);
+    life4Name(S, "Loudness bar", [BAR0 + 1.6, 0.9, BAR_Z], 0.7);
+    const nameOf = life4Name(S, "", [0, 1.7, 0], 0.7),
+      second = life4Name(S, "Speaker 2", [0, 1.7, 0.9], 0.55),
+      ringName = life4Name(S, "Sound rings", [0, 0.2, 3.1], 0.6),
+      wallName = life4Name(S, "Wall", [LISTEN - 1.2, 2.3, 0], 0.7);
+    camera.position.set(1.5, 15, 12.5);
+    S.orbit.target.set(1.5, 0, -0.5);
+    S.orbit.minDistance = 10;
+    S.orbit.maxDistance = 26;
+    life4Lift(S);
     let src = 0,
       metres = 12,
       wallOn = false,
@@ -650,7 +703,10 @@ SIMS["quiet-street"] = {
           list = [];
         speaker.position.x = speaker2.position.x = x;
         speaker2.visible = two;
-        nameOf.position.x = x;
+        nameOf.position.x = second.position.x = x;
+        ringName.position.x = x;
+        second.visible = two;
+        wallName.visible = wallOn;
         nameOf.userData.set(NOISE_SOURCES[src].name);
         wall.visible = wallOn;
         for (let k = 0; k < 7; k++) {
@@ -667,9 +723,8 @@ SIMS["quiet-street"] = {
         bar.scale.x = len;
         bar.position.x = BAR0 + len / 2;
         bar.material.color.set(db >= NOISE_SAFE ? 0xff5b4a : db >= 65 ? 0xffc83d : 0x4fd18b);
-        panel.set([`At the house: ${Math.round(db)} dB`, db >= NOISE_SAFE ? "above the 85 line" : "below the 85 line"]);
         S.say(
-          `The ${NOISE_SOURCES[src].name.toLowerCase()} is ${Math.round(metres)} m away${wallOn ? ", with a wall in the way" : ""}. Three ways to a quieter street: a quieter source, more distance, or a wall in between. Every time the distance doubles, the sound drops by about 6 dB. A wall takes off about 10 dB.${two ? " Two speakers together are only 3 dB louder than one: decibels do not add like ordinary numbers." : ""} Numbers are for open ground. In a real street, sound bounces off walls and is louder. The distance is squeezed to fit, and the dB are typical values.`,
+          `${NOISE_SOURCES[src].name}, ${Math.round(metres)} m away${wallOn ? ", wall between" : ""}: ${Math.round(db)} dB at the house, ${db >= NOISE_SAFE ? "above" : "below"} the 85 line. Double the distance: 6 dB less. A wall: 10 dB less.${two ? " Two speakers: only 3 dB more." : ""} (Open ground, typical values.)`,
         );
       };
     S.slider("Distance", [3, 50, 12, 1], " m", (v) => {
@@ -686,10 +741,6 @@ SIMS["quiet-street"] = {
       two = on;
       draw();
     });
-    camera.position.set(1, 13, 12.5);
-    S.orbit.target.set(1, 0, 1.2);
-    S.orbit.minDistance = 10;
-    S.orbit.maxDistance = 26;
     S.frame(draw);
   },
 };
@@ -708,8 +759,7 @@ SIMS["bat-echo"] = {
       bat = new T.Group(),
       moth = new T.Group(),
       rock = new T.Mesh(new T.SphereGeometry(0.9, 7, 5), mat(0x6b6560, { flatShading: true })),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
-      said = S.label("", [BAT_X, 1.6, 0], 0.6);
+      said = life4Name(S, "", [BAT_X, 3.3, 0], 0.7);
     const wing = (group, c, w, sign) => {
       const m = new T.Mesh(new T.BoxGeometry(w, 0.04, 0.36), mat(c));
       m.position.set(0, 0, sign * (w / 2 + 0.12));
@@ -734,9 +784,18 @@ SIMS["bat-echo"] = {
     floor.position.set(-0.5, 0, 0);
     rings.position.y = echoes.position.y = 0.03;
     scene.add(floor, rings, echoes, bat, moth, rock);
-    S.label("bat", [BAT_X, 2.1, 0], 0.55);
-    S.label("rock", [BAT_X + BAT_ROCK, 1.8, 0.4], 0.55);
-    const mothName = S.label("moth", [0, 1.5, 0], 0.55);
+    life4Name(S, "Bat", [BAT_X, 1.9, 0], 0.7);
+    life4Name(S, "Rock", [BAT_X + BAT_ROCK, 1.8, 0.4], 0.7);
+    life4Name(S, "Cave floor", [-0.5, 0, 3.4], 0.55);
+    life4Name(S, "Yellow: click", [-3.6, 0, 2.1], 0.5);
+    life4Name(S, "Green: echo", [-0.6, 0, 2.1], 0.5);
+    life4Name(S, "ms: 1/1000 sec", [2.7, 0, 2.1], 0.5);
+    const mothName = life4Name(S, "Moth", [0, 1.5, 0], 0.7);
+    camera.position.set(-0.5, 10, 5.5);
+    S.orbit.target.set(-0.5, 0, 0.6);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 18;
+    life4Lift(S);
     let d = 3,
       speed = 1,
       since = 0.7, // seconds since the call (in the slowed picture)
@@ -766,28 +825,25 @@ SIMS["bat-echo"] = {
           0.8 + (S.calm ? 0 : Math.sin(flap * 0.5) * 0.1),
           0,
         );
-        mothName.position.set(mx, 1.5, 0);
+        mothName.position.set(mx, 0.3, 0.9);
+        said.position.x = heard.length && heard[0] === "moth" ? mx : BAT_X;
         const beat = S.calm ? 0.5 : Math.sin(flap * 6),
           beatM = S.calm ? 0.5 : Math.sin(flap * 14);
         wings[0].rotation.x = wings[1].rotation.x = 0.7 * beat;
         wings[2].rotation.x = wings[3].rotation.x = 0.9 * beatM;
         wings[1].rotation.x *= -1;
         wings[3].rotation.x *= -1;
-        said.userData.set(heard.length ? `echo from the ${heard[0]}!` : since >= 0 && since < 0.3 ? "click!" : "");
-        panel.set([
-          `Moth: ${d.toFixed(1)} m: echo after ${Math.round(((2 * d) / 343) * 1000)} ms`,
-          `Rock: ${BAT_ROCK} m: echo after ${Math.round(((2 * BAT_ROCK) / 343) * 1000)} ms`,
-          "ms = a thousandth of a second",
-        ]);
+        said.userData.set(heard.length ? `echo: ${heard[0]}!` : since >= 0 && since < 0.3 ? "click!" : "");
       },
       call = () => (since = 0),
       say = () =>
         S.say(
-          `The bat sends out a click, far too high for us to hear. The sound spreads out in rings (yellow). When it hits the moth or the rock, some bounces back as an echo (green). The bat hears the echo, and the time it took tells them how far away it is. A moth that is farther away gives a later echo. Here the sound is slowed about 85 times so that you can see it. In life the whole thing takes a few thousandths of a second. The cave is drawn flat. The moth's echo is weaker than the rock's because the moth is small.`,
+          `The bat's click (yellow) bounces back as an echo (green), and the wait tells them how far away it is. Moth ${d.toFixed(1)} m: echo after ${Math.round(((2 * d) / 343) * 1000)} ms. Rock ${BAT_ROCK} m: ${Math.round(((2 * BAT_ROCK) / 343) * 1000)} ms. Sound slowed 85 times.`,
         );
     S.slider("Moth distance", [1, 4, 3, 0.1], " m", (v) => {
       d = v;
       since = Math.max(since, 0.6);
+      say();
       draw();
     });
     S.slider("Speed", [0.3, 1.5, 1, 0.1], "×", (v) => (speed = v));
@@ -797,11 +853,6 @@ SIMS["bat-echo"] = {
         ? ["Step ▸", () => (since = since < 0 ? 0 : since + 0.4)]
         : ["⏸ Pause", (bt) => ((clock.on = !clock.on), (bt.textContent = clock.on ? "⏸ Pause" : "▶ Play"))],
     ]);
-    say();
-    camera.position.set(-0.5, 10, 11);
-    S.orbit.target.set(-0.5, 0, 0);
-    S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 18;
     S.frame((dt) => {
       if (clock.on) {
         flap += dt;
@@ -920,8 +971,7 @@ SIMS["spectroscope-bench"] = {
         scene.add(m);
         return m;
       }),
-      cool = new T.Mesh(new T.BoxGeometry(0.6, 0.9, 0.9), mat(0xffd27a, { transparent: true, opacity: 0.35 })),
-      panel = mechText(S, [0, 0, 0], 0.0105, 2, true);
+      cool = new T.Mesh(new T.BoxGeometry(0.6, 0.9, 0.9), mat(0xffd27a, { transparent: true, opacity: 0.35 }));
     let pick = 0,
       slit = 0.15,
       sodium = false;
@@ -942,15 +992,23 @@ SIMS["spectroscope-bench"] = {
       m.rotation.z = Math.atan2(v.y, v.x);
     });
     scene.add(strip, lamp, plateA, plateB, disc, beam, cool);
-    S.label("lamp", [-4.3, 2.4, 0], 0.55);
-    S.label("slit", [-1.5, 2.55, 0], 0.5);
-    S.label("disc (grating)", [0.4, 2.55, 0], 0.5);
-    const coolName = S.label("cool gas", [-3.4, 0.55, 0], 0.5);
-    S.label("violet", [-3.4, -2.55, 0], 0.5);
-    S.label("red", [3.6, -2.55, 0], 0.5);
+    life4Name(S, "Lamp", [-4.3, 2.4, 0], 0.55);
+    life4Name(S, "Light beam", [-2.1, 1.0, 0], 0.5);
+    life4Name(S, "Slit", [-1.5, 2.65, 0], 0.55);
+    life4Name(S, "Glass disc", [0.4, 2.65, 0], 0.55);
+    life4Name(S, "Colour rays", [-0.7, 0.35, 0], 0.5);
+    const coolName = life4Name(S, "Cool gas", [-4.0, 0.4, 0], 0.5);
+    life4Name(S, "Spectrum strip", [-3.2, -0.5, 0], 0.5);
+    life4Name(S, "violet", [-4.2, -2.55, 0], 0.5);
+    life4Name(S, "red", [3.8, -2.55, 0], 0.5);
     for (const nm of [400, 500, 600, 700])
-      S.label(`${nm}`, [-4 + ((nm - SPEC_FROM) / (SPEC_TO - SPEC_FROM)) * 8, -2.2, 0], 0.42);
-    S.label("light colour in nm →", [0, -3, 0], 0.5);
+      life4Name(S, `${nm}`, [-4 + ((nm - SPEC_FROM) / (SPEC_TO - SPEC_FROM)) * 8, -2.2, 0], 0.42);
+    life4Name(S, "Light colour in nm →", [0, -3, 0], 0.5);
+    camera.position.set(0, -0.1, 12.5);
+    S.orbit.target.set(0, -0.1, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 20;
+    life4Lift(S);
     const draw = () => {
       const src = SPECTRA[pick];
       spectrumPaint(cv, src, slit, sodium);
@@ -959,26 +1017,16 @@ SIMS["spectroscope-bench"] = {
       plateA.position.y = 1.5 + 0.5 + slit * 0.6;
       plateB.position.y = 1.5 - 0.5 - slit * 0.6;
       cool.visible = coolName.visible = sodium;
-      const kind =
-        src.kind === "smooth" && !src.dark
-          ? "smooth band"
-          : src.kind === "smooth"
-            ? "smooth, dark lines"
-            : "bright lines";
-      panel.set([`${src.name}: ${kind}`, `Slit: ${slit < 0.25 ? "narrow" : slit < 0.6 ? "middle" : "wide"}`]);
       S.say(
         [
-          "A glowing bulb is hot and solid. It gives a smooth band of every colour, like a rainbow. It has no gaps.",
-          "A sodium lamp (the orange street lamp) glows with just a pair of lines close together in yellow-orange. No other colours at all.",
+          "A hot, glowing bulb gives a smooth band of every colour, like a rainbow, with no gaps.",
+          "A sodium lamp (the orange street lamp) gives just two close lines of yellow-orange. No other colours.",
           "Hydrogen, the lightest gas, gives a red line, a blue-green line and violet ones. Every element has its own pattern, like a fingerprint.",
-          "Neon (red-orange signs) gives many lines, most of them in the orange and red.",
-          "Sunlight is a smooth band with dark lines. Cooler gas in the Sun's outer layers takes away the same colours that the gas would give out when glowing. So the dark lines show what the Sun is made of. Cecilia Payne used this in 1925 to show that stars are mostly hydrogen. (The picture shows sunlight sent in by a mirror. Never look at the Sun.)",
+          "Neon (red-orange signs) gives many lines, most of them orange and red.",
+          "Sunlight is a smooth band with dark lines: cooler gas in the Sun's outer layers takes those colours away. Cecilia Payne used them in 1925 to show stars are mostly hydrogen. Never look at the Sun.",
         ][pick] +
-          (sodium
-            ? " Cool sodium gas in front takes away the yellow-orange: dark in the smooth band, dimmer in the lamp's lines."
-            : "") +
-          (slit > 0.4 ? " A wide slit smears the lines, and close ones run together." : "") +
-          " The colours are only how a screen shows them: real light is not a picture.",
+          (sodium ? " Cool sodium gas in front takes away the yellow-orange." : "") +
+          (slit > 0.4 ? " A wide slit smears the lines." : ""),
       );
     };
     S.buttons(SPECTRA.map((s, i) => [s.name, () => ((pick = i), draw())]));
@@ -990,10 +1038,6 @@ SIMS["spectroscope-bench"] = {
       sodium = on;
       draw();
     });
-    camera.position.set(0, 0, 12.6);
-    S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 8;
-    S.orbit.maxDistance = 20;
   },
 };
 
@@ -1041,7 +1085,6 @@ SIMS["one-wave-many-names"] = {
       bar = new T.Mesh(new T.PlaneGeometry(X1 - X0, 0.36), new T.MeshBasicMaterial({ map: tex })),
       pointer = new T.Mesh(new T.ConeGeometry(0.17, 0.34, 3), new T.MeshBasicMaterial({ color: 0xffffff })),
       hand = new T.Mesh(new T.SphereGeometry(0.13, 12, 8), new T.MeshBasicMaterial({ color: 0xffffff })),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
       clock = waveClock(S, 0.08),
       g = cv.getContext("2d"),
       at = (log) => (2 - log) / DECADES; // share of the bar, from the radio end
@@ -1059,19 +1102,30 @@ SIMS["one-wave-many-names"] = {
       g.fillStyle = grad;
       g.fillRect(a - 10, 0, z - a + 20, 24);
     });
-    bar.position.set(0, -2.2, 0);
-    wave.position.y = 0.9;
+    bar.position.set(0, -0.6, 0);
+    wave.position.y = 1.2;
     scene.add(wave, bar, pointer, hand);
-    // the names sit under the bar, except the thin visible band, which has its name above
+    // the names sit under the bar in two rows so that neighbours do not touch; the thin visible band has its own row
+    const short = (name) => name.replace(" waves", "").replace("visible light", "light").replace("ultraviolet", "UV");
     for (const [i, b] of LIGHT_BANDS.entries()) {
       const end = i + 1 < LIGHT_BANDS.length ? LIGHT_BANDS[i + 1].top : -11,
         mid = X0 + ((at(b.top) + at(end)) / 2) * (X1 - X0);
-      if (i < 3 || i === 5)
-        S.label(b.name.replace(" waves", "").replace("visible light", "light"), [mid, -2.65, 0], 0.5);
+      life4Name(
+        S,
+        i === 3 ? "Light you can see" : short(b.name),
+        [mid, [-1.05, -1.6, -1.05, -2.15, -1.6, -1.05][i], 0],
+        0.5,
+      );
     }
-    S.label("light you can see", [X0 + at(-6.3) * (X1 - X0) + 0.2, -1.7, 0], 0.45);
-    S.label("UV", [X0 + at(-7.2) * (X1 - X0) + 0.1, -2.65, 0], 0.5);
-    S.label("each step along = 10 times shorter →", [0, -3.2, 0], 0.5);
+    life4Name(S, "Each step = 10× shorter →", [0, -2.75, 0], 0.5);
+    life4Name(S, "One wave (a rope)", [-2.7, 2.3, 0], 0.55);
+    life4Name(S, "White dot", [-3.1, 0.55, 0], 0.5);
+    const nowName = life4Name(S, "Now", [0, -0.05, 0], 0.5);
+    camera.position.set(0, -0.25, 11);
+    S.orbit.target.set(0, -0.25, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 18;
+    life4Lift(S);
     const loglen = () => 2 - (DECADES * s) / 100,
       draw = () => {
         const log = loglen(),
@@ -1086,18 +1140,13 @@ SIMS["one-wave-many-names"] = {
           log < -6.15 && log > -6.42 ? new T.Color(...waveColour(Math.max(380, Math.min(700, nm)))) : band.color,
         );
         wave.userData.put(-4, 4, (x) => 0.55 * Math.sin((2 * Math.PI * (x - speed * clock.t)) / lam));
-        hand.position.set(-4, 0.9 + 0.55 * Math.sin((2 * Math.PI * (-4 - speed * clock.t)) / lam), 0);
-        pointer.position.set(X0 + at(log) * (X1 - X0), -1.9, 0.01);
+        hand.position.set(-4, 1.2 + 0.55 * Math.sin((2 * Math.PI * (-4 - speed * clock.t)) / lam), 0);
+        pointer.position.set(X0 + at(log) * (X1 - X0), -0.3, 0.01);
+        nowName.position.x = pointer.position.x;
+        nowName.userData.set(`Now: ${short(band.name)}`);
         pointer.rotation.z = Math.PI;
-        panel.set([
-          `${band.name}`,
-          `one wave: ${lightLength(m)}`,
-          numbers
-            ? `a packet: ${packet >= 1000 ? +(packet / 1000).toPrecision(2) + " keV" : packet >= 0.01 ? +packet.toPrecision(2) + " eV" : packet.toExponential(0) + " eV"}`
-            : "",
-        ]);
         S.say(
-          `This is ${band.name}: ${band.use}. One wave is about ${lightLength(m)} long, about as long as ${like[1]}. Light of every kind is the same sort of wave. Only the length of one wave is different. A shorter wave needs a faster shake, so look at the white dot shake faster as the waves get shorter.${numbers ? " Shorter waves also come in bigger packets of energy: that is why X-rays can pass through you and harm cells, and radio cannot." : ""} The edges between the names are not sharp: one fades into the next. Drawn here: the waves are not to scale, only the order. The colours of the invisible bands are just labels.`,
+          `This is ${band.name}: ${band.use}. One wave is about ${lightLength(m)} long, like ${like[1]}. Shorter waves shake faster: watch the white dot.${numbers ? ` One packet of its energy: ${packet >= 1000 ? +(packet / 1000).toPrecision(2) + " keV" : packet >= 0.01 ? +packet.toPrecision(2) + " eV" : packet.toExponential(0) + " eV"}.` : ""} (Waves not to scale.)`,
         );
       };
     S.slider("Wave size", [0, 100, 55, 1], "", (v) => {
@@ -1109,10 +1158,6 @@ SIMS["one-wave-many-names"] = {
       numbers = on;
       draw();
     });
-    camera.position.set(0, -0.3, 10.8);
-    S.orbit.target.set(0, -0.3, 0);
-    S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 18;
     S.frame(draw);
   },
 };
@@ -1170,18 +1215,23 @@ SIMS["layers-and-light"] = {
         );
         scene.add(m);
         return m;
-      }),
-      panel = mechText(S, [0, 0, 0], 0.0105, 2, true);
+      });
     let kind = 1,
       count = 2;
     torch.position.set(TORCH, 0.2, 0);
     screen.position.set(SCREEN, 0.2, -0.1);
     bar.position.y = -2.2;
     scene.add(torch, screen, bar);
-    S.label("torch", [TORCH, 1.2, 0], 0.55);
-    S.label("drawing on a card", [SCREEN, 1.9, 0], 0.55);
-    S.label("sheets", [FIRST + 1.9, 1.85, 0], 0.55);
-    S.label("light that gets through →", [0, -2.75, 0], 0.55);
+    life4Name(S, "Torch", [TORCH, 1.2, 0], 0.55);
+    life4Name(S, "Light beam", [-3.3, -0.55, 0], 0.55);
+    life4Name(S, "Drawing on a card", [SCREEN, 1.9, 0], 0.55);
+    const sheetName = life4Name(S, "Sheets", [FIRST + 1.9, 1.85, 0], 0.55);
+    life4Name(S, "Light that gets through →", [0, -2.75, 0], 0.55);
+    camera.position.set(-0.5, 0.2, 13);
+    S.orbit.target.set(-0.5, 0.2, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 20;
+    life4Lift(S);
     const draw = () => {
       const { pass, color, opacity, name } = LAYER_SHEETS[kind];
       let light = 1,
@@ -1211,12 +1261,10 @@ SIMS["layers-and-light"] = {
       screen.material.color.setScalar(0.12 + 0.88 * light);
       bar.scale.x = Math.max(0.01, light * 8);
       bar.position.x = -4 + (light * 8) / 2;
-      panel.set([
-        `${count} ${count === 1 ? "layer" : "layers"} of ${name.toLowerCase()}`,
-        `${Math.round(light * 100)} of every 100 get through`,
-      ]);
+      sheetName.visible = count > 0;
+      sheetName.position.x = FIRST + (Math.max(count, 1) - 1) * GAP * 0.5;
       S.say(
-        `Each layer of ${name.toLowerCase()} lets through the same share of the light, about ${Math.round(pass * 100)} in every 100. So more layers let less through, ${count > 1 ? `and with ${count} layers only about ${Math.round(light * 100)} in 100 are left` : "but never all of it at once"}. The light that is stopped is not used up: the sheet soaks some up and warms a little (the sheets glow where they take it), and scatters some in all directions inside it. Thin sheets let light through but blur the picture behind: that is translucent. The shares here are examples: real sheets differ.`,
+        `${count} ${count === 1 ? "layer" : "layers"} of ${name.toLowerCase()}: ${Math.round(light * 100)} of every 100 parts of light get through. Each layer passes about ${Math.round(pass * 100)}; the rest warms the sheet or scatters. Thin sheets blur the picture: translucent. (Example values.)`,
       );
     };
     S.slider("Layers", [0, 6, 2, 1], "", (v) => {
@@ -1224,9 +1272,5 @@ SIMS["layers-and-light"] = {
       draw();
     });
     S.buttons(LAYER_SHEETS.map((m, i) => [m.name, () => ((kind = i), draw())]));
-    camera.position.set(-5, 2.6, 12);
-    S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 8;
-    S.orbit.maxDistance = 20;
   },
 };

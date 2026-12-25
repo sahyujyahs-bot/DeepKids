@@ -116,13 +116,15 @@ SIMS["himalaya-rising"] = {
       ),
       push = new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(0, 0, 0), 1.5, 0xffffff, 0.5, 0.36),
       names = {
-        india: S.label("India", [0, 0, 0], 0.7),
-        asia: S.label("Asia", [5.2, 1.4, 0], 0.7),
-        mid: S.label("sea", [0, 0, 0], 0.6),
-        shells: S.label("sea shells", [0, 0, 0], 0.5),
-        soft: S.label("hot, soft rock", [-2.5, -3.6, DEEP / 2], 0.5),
-      },
-      panel = elfPanel(S, 2, 13);
+        india: life4Name(S, "India", [0, 0, 0], 0.7),
+        asia: life4Name(S, "Asia", [5.2, 1.4, 0], 0.7),
+        mid: life4Name(S, "sea", [0, 0, 0], 0.6),
+        shells: life4Name(S, "sea shells", [0, 0, 0], 0.5),
+        soft: life4Name(S, "hot, soft rock", [-2.5, -3.6, DEEP / 2], 0.5),
+        push: life4Name(S, "India pushes", [0, 0, 0], 0.5),
+        layers: life4Name(S, "rock layers", [0, 0, 0], 0.5),
+        floor: life4Name(S, "old sea floor", [HIMALAYA_ASIA + 1.6, -3.5, DEEP / 2], 0.5),
+      };
     scene.add(mantle, india, asia, floor, dive, water, snow, push, ...layers, ...shells);
     camera.position.set(-0.8, 2.6, 12.8);
     S.orbit.target.set(-0.8, -0.3, 0);
@@ -131,6 +133,7 @@ SIMS["himalaya-rising"] = {
     S.orbit.maxPolarAngle = Math.PI * 0.55;
     S.orbit.minAzimuthAngle = -0.7;
     S.orbit.maxAzimuthAngle = 0.7;
+    life4Lift(S);
     let ago = 30,
       clock = ago, // the time while Play runs, moving smoothly between whole millions of years
       playing = false;
@@ -178,17 +181,17 @@ SIMS["himalaya-rising"] = {
       names.mid.userData.set(sea ? "sea" : "Himalaya");
       names.mid.position.set(left + z.wide * 0.5, sea ? 0.6 : peak + 0.7, 0);
       names.shells.position.set(shells[1].position.x + 0.3, shells[1].position.y - 0.55, DEEP / 2);
-      panel.set([
-        ago ? `${ago} million years ago` : "Today",
-        sea ? "A sea lies between" : ago ? "The rock is folding" : "Still rising",
-      ]);
+      names.push.position.set(left - 3.2, -1.7, DEEP / 2);
+      names.layers.position.set(left + z.wide * 0.5, sea ? -1.9 : lines[3][N / 2] + 0.75, DEEP / 2);
+      names.floor.visible = floor.visible;
       S.say(
-        (sea
-          ? "India is a separate land, moving north a few centimetres a year. Mud and sea shells settle in layers on the sea floor."
-          : ago
-            ? "About 50 million years ago India met Asia. India keeps pushing, so the sea-floor layers fold and rise, like a cloth pushed across a table. The shells rise too."
-            : "Today the folds are the Himalaya, with sea shells turned to stone high up. India still pushes, so the Himalaya still rises a few millimetres a year.") +
-          " Not to scale: heights are drawn too tall, the sea too narrow.",
+        `${ago ? `${ago} million years ago: ` : "Today: "}` +
+          (sea
+            ? "a sea lies between India and Asia. Mud and shells settle in layers."
+            : ago
+              ? "India met Asia and keeps pushing. The layers fold and rise, shells too."
+              : "the folds are the Himalaya, with shell-stones high up. India still pushes it up.") +
+          " Not to scale.",
       );
     };
     let quiet = false;
@@ -281,8 +284,7 @@ SIMS["soil-jar"] = {
         return m;
       }),
       leaves = new T.InstancedMesh(new T.BoxGeometry(0.2, 0.03, 0.12), simMat(T, 0x33240f, 1), 16),
-      names = SOIL_KINDS.map((k) => S.label(k.name, [R + 0.9, 0, 0], 0.55)),
-      panel = elfPanel(S, 2, 10),
+      names = SOIL_KINDS.map((k) => life4Name(S, k.name, [R + 0.9, 0, 0], 0.55)),
       at = new T.Object3D();
     scene.add(
       simAt(new T.Mesh(new T.CylinderGeometry(R, R, H, 32, 1, true), esGlass(T, 0.2)), 0, H / 2),
@@ -299,12 +301,16 @@ SIMS["soil-jar"] = {
       at.updateMatrix();
       leaves.setMatrixAt(i, at.matrix);
     }
-    S.label("dead leaves float", [0, H + 0.75, 0], 0.5);
-    camera.position.set(0, 3.8, 9.4);
-    S.orbit.target.set(0, 2.5, 0);
+    life4Name(S, "dead leaves", [-R - 1.1, H - 0.3, 0], 0.5);
+    life4Name(S, "water", [R + 1.1, H - 1.3, 0], 0.5);
+    life4Name(S, "lid", [R + 0.9, H + 0.12, 0], 0.5);
+    life4Name(S, "glass jar", [-R - 1.2, 1.2, 0], 0.5);
+    camera.position.set(0, 3.8, 14.8);
+    S.orbit.target.set(0, 2.2, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
+    life4Lift(S);
     let wait = 2, // a place along the Wait slider
       mix = 1,
       running = false,
@@ -334,26 +340,23 @@ SIMS["soil-jar"] = {
         beds[i].scale.y = tall;
         beds[i].position.y = floor + tall / 2;
         beds[i].visible = names[i].visible = down[i] > 0.04;
-        names[i].position.y = floor + tall / 2;
+        names[i].position.y = Math.max(floor + tall / 2, i ? names[i - 1].position.y + 0.55 : 0);
         floor += tall;
       });
       const muddy = 1 - (down[1] * shares[1] + down[2] * shares[2]) / (shares[1] + shares[2]);
       water.material.opacity = 0.14 + 0.5 * muddy;
       water.material.color.set(0x9fd0ee).lerp(new T.Color(0x9a6a3c), simClamp(muddy * 1.4));
       const [, when] = SOIL_WAITS[Math.round(wait)];
-      panel.set([
-        `${Math.round(wait) === wait ? "After:" : "About:"} ${when}`,
-        `Water: ${muddy > 0.5 ? "cloudy" : muddy > 0.08 ? "clearing" : "clear"}`,
-      ]);
       S.say(
-        (secs < 5
-          ? "The jar has just been shaken. Sand, silt and clay grains are all mixed up in the water."
-          : down[1] < 0.5
-            ? "The big sand grains sink in a few seconds. Silt and tiny clay grains still hang in the water, so the water is cloudy."
-            : down[2] < 0.9
-              ? "The silt has settled on the sand; that took many minutes. Clay grains are so small that the water holds them up for a day or more."
-              : "After a day or two the clay has settled too. Three layers: sand at the bottom, silt in the middle, clay on top.") +
-          " Grains are drawn far too big: real clay grains are too small to see.",
+        `${secs === 0 ? "Just shaken" : `${Math.round(wait) === wait ? "After" : "About"} ${when}`}: ` +
+          (secs < 5
+            ? "sand, silt and clay are all mixed up."
+            : down[1] < 0.5
+              ? "heavy sand has sunk; silt and clay still cloud the water."
+              : down[2] < 0.9
+                ? "silt has settled too; tiny clay still hangs in the water."
+                : "clay has settled too: sand, silt, clay in three layers.") +
+          " Grains drawn far too big.",
       );
     };
     const slider = S.slider("Wait", [0, SOIL_WAITS.length - 1, wait, 1], "", (v) => {
@@ -430,8 +433,8 @@ SIMS["heat-in-heat-out"] = {
       }),
       heat = [], // red dots on their way: { dir, r (how far from the centre), out (1 leaving, -1 coming back), asked }
       mercury = new T.Mesh(new T.CylinderGeometry(0.13, 0.13, 1, 12), new T.MeshBasicMaterial({ color: 0xff4a3a })),
-      degrees = S.label("", [3.9, 0, 0], 0.6),
-      panel = elfPanel(S, 3, 10.5),
+      degrees = life4Name(S, "", [3.9, 0, 0], 0.6),
+      out = life4Name(S, "red heat out", [2.4, 2.4, 0], 0.55),
       at = new T.Object3D();
     scene.add(
       new T.Mesh(new T.SphereGeometry(R, 40, 24), new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 0.9 })),
@@ -451,13 +454,15 @@ SIMS["heat-in-heat-out"] = {
       at.updateMatrix();
       gas.setMatrixAt(i, at.matrix);
     }
-    S.label("sunlight", [-4.3, -1.5, 0], 0.55);
-    S.label("heat out", [2.6, 2.7, 0], 0.55);
-    S.label("air", [0, -AIR - 0.55, 0], 0.5);
+    life4Name(S, "yellow sunlight", [-2.6, 2.3, 0], 0.55);
+    const gasName = life4Name(S, "gas (white)", [-1.6, -2.5, 0], 0.5);
+    life4Name(S, "ground", [0, -0.2, R + 0.3], 0.5);
+    life4Name(S, "thermometer", [3.9, -2.45, 0], 0.5);
     camera.position.set(0.6, 1, 10.2);
     S.orbit.target.set(0.6, 0, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     let amount = HEAT_NOW,
       temp = heatBalance(HEAT_NOW),
       owed = 0; // red dots waiting to leave the ground
@@ -495,12 +500,13 @@ SIMS["heat-in-heat-out"] = {
       mercury.scale.y = tall;
       mercury.position.set(3.9, -1.6 + tall / 2, 0);
       degrees.position.y = -1.6 + tall + 0.45;
-      degrees.userData.set(`${Math.round(c)} °C`);
-      panel.set(["Heat in: 100", `Heat out: ${Math.round(heatOut(temp, amount))}`, `Ground: ${Math.round(c)} °C`]);
+      degrees.userData.set(`ground ${Math.round(c)} °C`);
+      out.userData.set(`red heat out ${Math.round(heatOut(temp, amount))}`);
     };
     S.slider("Gas amount", [0, 12, amount, 1], "", (v) => {
       amount = v;
       gas.count = Math.round(v * 10);
+      gasName.visible = v > 0;
       if (S.calm) {
         temp = heatBalance(v);
         for (let i = 0; i < 160; i++) step(0.05);
@@ -508,12 +514,11 @@ SIMS["heat-in-heat-out"] = {
       draw();
       const settle = Math.round(heatBalance(v) - 273);
       S.say(
-        (v === 0
-          ? `No heat-catching gas: all the heat (red) leaves straight to space. The ground settles at about ${settle} °C.`
-          : v === HEAT_NOW
-            ? `Today's air (10). A few gases catch some of the ground's heat (red) and send some back down. The ground settles at about ${settle} °C, where heat out equals heat in.`
-            : `${v > HEAT_NOW ? "More" : "Less"} heat-catching gas than today. The ground ${v > HEAT_NOW ? "heats" : "cools"} until heat out equals heat in again, at about ${settle} °C.`) +
-          " The gases make no heat; they slow heat leaving. A simple model, not a forecast. Air drawn too thick.",
+        `Heat in is 100. ` +
+          (v === 0
+            ? `No gas: heat leaves at once; ground settles near ${settle} °C.`
+            : `${v === HEAT_NOW ? "Today's gas" : v > HEAT_NOW ? "More gas" : "Less gas"} slows heat leaving: ground settles near ${settle} °C.`) +
+          " A simple model.",
       );
     });
     if (!S.calm) for (let i = 0; i < 160; i++) step(0.05);
@@ -556,23 +561,26 @@ SIMS["three-slow-wobbles"] = {
       cap = new T.Mesh(new T.BufferGeometry(), simMat(T, 0xffffff, 0.5)),
       beam = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffd23a })),
       names = {
-        near: S.label("nearest", [0, 0.5, 0], 0.65),
-        far: S.label("farthest", [0, 0.5, 0], 0.65),
-        summer: S.label("northern summer", [0, 0, 0], 0.65),
-        sun: S.label("Sun", [0, 0, 0], 0.65),
-      },
-      panel = elfPanel(S, 3, 13.5);
+        near: life4Name(S, "nearest", [0, 0.5, 0], 0.65),
+        far: life4Name(S, "farthest", [0, 0.5, 0], 0.65),
+        summer: life4Name(S, "Earth", [0, 0, 0], 0.65),
+        sun: life4Name(S, "Sun", [0, 0, 0], 0.65),
+        path: life4Name(S, "Earth's path", [0, 0, 0], 0.5),
+        cap: life4Name(S, "snow and ice", [0, 0, 0], 0.5),
+        axis: life4Name(S, "tilted axis", [0, 0, 0], 0.5),
+      };
     earth.add(
       new T.Mesh(new T.SphereGeometry(1, 32, 20), new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 0.9 })),
       new T.Mesh(new T.CylinderGeometry(0.045, 0.045, 3.2, 8), simMat(T, 0xffffff, 0.5)),
       cap,
     );
     scene.add(sun, path, earth, beam);
-    camera.position.set(0, 6.2, 12);
+    camera.position.set(0, 7, 14.4);
     S.orbit.target.set(0, 0.4, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 20;
     S.ambient.intensity = 0.7;
+    life4Lift(S);
     let last = "swing";
     const base = wobbleSummerSun(WOBBLE_NOW);
     const draw = () => {
@@ -585,8 +593,7 @@ SIMS["three-slow-wobbles"] = {
         sunAt = new T.Vector3(A * e, 0, 0),
         lean = (WOBBLE_NOW.tilt + (now.tilt - WOBBLE_NOW.tilt) * LEAN) * DEG,
         toSun = sunAt.clone().sub(here).normalize(),
-        sunlight = wobbleSummerSun(now) / base,
-        km = Math.round(149.6 * wobbleDistance(now.swing, now.stretch));
+        sunlight = wobbleSummerSun(now) / base;
       sun.position.copy(sunAt);
       simReshape(path, new T.BufferGeometry().setFromPoints(Array.from({ length: 90 }, (_, i) => at(i * 4))));
       simReshape(beam, new T.BufferGeometry().setFromPoints([sunAt, here]));
@@ -601,22 +608,20 @@ SIMS["three-slow-wobbles"] = {
       names.near.position.set(A - 0.6, -0.2, 1.5);
       names.far.position.set(-A + 0.6, -0.2, 1.5);
       names.sun.position.set(sunAt.x, 1.1, 0);
-      names.summer.position.set(here.x, 2.2, here.z);
-      panel.set(["Far-north summer Sun:", `${Math.round(sunlight * 100)}% of today's`, `Sun ${km} million km away`]);
+      earth.updateMatrixWorld(true);
+      const tip = earth.localToWorld(new T.Vector3(0, 1.7, 0)),
+        side = here.x > 0 ? -1 : 1;
+      names.summer.position.set(here.x, here.y - 1.5, here.z + 0.4);
+      names.path.position.set(0.5, 0, A * 0.98);
+      names.axis.position.set(tip.x, tip.y + 1, tip.z);
+      names.cap.position.set(tip.x + side * 2, tip.y + 0.1, tip.z);
       S.say(
         {
-          tilt: "The tilt nods between 22.1° and 24.5° and back in 41,000 years. More tilt leans the far north further to the Sun in summer.",
-          swing:
-            "The axis swings round once in about 26,000 years, so northern summer slowly moves round the path. Today it falls near the farthest point.",
-          stretch:
-            "The path stretches to a slight oval and back in about 100,000 years. The rounder the path, the less the swing matters.",
+          tilt: "Tilt nods 22.1° to 24.5° in 41,000 years.",
+          swing: "The axis swings round in about 26,000 years.",
+          stretch: "The path stretches to an oval and back in about 100,000 years.",
         }[last] +
-          (sunlight < 0.98
-            ? " Cooler far-north summers: if they last thousands of years, snow stays and ice can grow."
-            : sunlight > 1.02
-              ? " Hotter far-north summers: more snow melts and ice shrinks."
-              : " Far-north summers are about like today's.") +
-          " Drawn too big: the oval, the tilt change, the white cap. Seasons come from the tilt, not the distance.",
+          ` Far-north summer Sun: ${Math.round(sunlight * 100)}% of today's, so ${sunlight < 0.98 ? "snow stays, ice can grow" : sunlight > 1.02 ? "more snow melts" : "ice stays as now"}. Drawn too big.`,
       );
     };
     const add = (label, key, range, unit) =>
@@ -641,6 +646,7 @@ const SUCCESSION = [
   { name: "shrubs", count: 44, rock: [210, 360, 15], soil: [2, 10, 5] },
   { name: "trees", count: 30, rock: [290, 470, 60], soil: [6, 30, 80] },
 ];
+const PLANT_TALL = [0.02, 0.16, 0.4, 0.55, 2.1]; // how tall each kind stands at full size, for its name tag
 const successionGround = (x, z) => 0.22 * Math.sin(x * 0.9 + 1) + 0.18 * Math.cos(z * 1.2) - z * 0.07;
 SIMS["rock-to-forest"] = {
   title: "Bare ground fills with life",
@@ -665,8 +671,8 @@ SIMS["rock-to-forest"] = {
         simMat(T, 0x6b4a2b, 1),
         SUCCESSION[4].count,
       ),
-      soilName = S.label("soil", [-W / 2 + 0.9, 0, D / 2 + 0.1], 0.5),
-      panel = elfPanel(S, 3, 12),
+      soilName = life4Name(S, "soil", [-W / 2 + 0.9, 0, D / 2 + 0.1], 0.5),
+      plantNames = SUCCESSION.map((k) => life4Name(S, k.name, [0, 0, 0], 0.5)),
       at = new T.Object3D(),
       xs = Array.from({ length: 41 }, (_, i) => -W / 2 + (i * W) / 40),
       front = xs.map((x) => successionGround(x, D / 2));
@@ -683,13 +689,14 @@ SIMS["rock-to-forest"] = {
       ),
     );
     rock.position.z = soil.position.z = D / 2;
-    S.label("rock", [-W / 2 + 2.6, -0.95, D / 2 + 0.1], 0.5);
+    life4Name(S, "rock", [-W / 2 + 2.6, -0.95, D / 2 + 0.1], 0.5);
     scene.add(ground, rock, soil, trunks, ...kinds);
     camera.position.set(0, 4.6, 10.6);
     S.orbit.target.set(0, 0.3, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
     S.orbit.maxPolarAngle = Math.PI * 0.48;
+    life4Lift(S);
     let year = 150,
       kept = false, // was the soil left (an old field) or is this bare rock?
       dry = false,
@@ -709,6 +716,7 @@ SIMS["rock-to-forest"] = {
     };
     const draw = () => {
       const seen = SUCCESSION.map(() => 0),
+        best = SUCCESSION.map(() => ({ grown: 0.3 })),
         deep = kept ? 1 : simClamp(Math.pow(year / 320, 1.5)); // the soil: 1 = about as thick as a finger
       SUCCESSION.forEach((k, i) => {
         const years = kept ? k.soil : k.rock;
@@ -717,6 +725,8 @@ SIMS["rock-to-forest"] = {
             grown = comes ? simClamp((year - (years[0] + s.when * (years[1] - years[0]))) / years[2]) : 0,
             big = grown * s.size * (i === 4 ? 0.45 + 0.55 * simClamp(year / 200) : 1);
           if (grown > 0.3) seen[i]++;
+          if (grown > best[i].grown)
+            best[i] = { grown, x: s.x, z: s.z, top: successionGround(s.x, s.z) + big * PLANT_TALL[i] };
           at.position.set(s.x, successionGround(s.x, s.z), s.z);
           at.scale.setScalar(Math.max(0.001, big));
           at.updateMatrix();
@@ -737,29 +747,26 @@ SIMS["rock-to-forest"] = {
           0.04,
         ),
       );
+      plantNames.forEach((tag, i) => {
+        tag.visible = !!best[i].top;
+        if (tag.visible) tag.position.set(best[i].x, best[i].top + 0.3, best[i].z);
+      });
       soilName.visible = deep > 0.15;
       soilName.position.y = front[4] - 0.24;
       const lead = seen.reduce((best, n, i) => (n > SUCCESSION[i].count * 0.25 ? i : best), -1),
         cm = kept ? "left from before" : deep < 0.05 ? "none yet" : `about ${(deep * 1.5).toFixed(1)} cm`;
-      panel.set([`Year ${year}`, `Soil: ${cm}`, lead < 0 ? "Bare ground" : `Now: ${SUCCESSION[lead].name}`]);
       S.say(
-        (kept
-          ? lead < 3
-            ? "The soil was left, with seeds and roots waiting in it. Quick plants come with the first rains, and shrubs within a few years."
-            : lead === 3
-              ? "Shrubs now, a few years on. The same steps that take centuries on rock take years here."
-              : "Young forest in ten to twenty years, though an old forest takes centuries."
-          : lead < 1
-            ? "Bare rock holds no water. Lichens settle first; they loosen grains of rock, and dust catches in them."
-            : lead < 3
-              ? "Dead lichens and dust make the first thin soil. Mosses root in it, then grasses. A finger of soil can take several hundred years."
-              : "Each arrival changed the ground for the next. Shrubs and trees could root only once there was soil.") +
-          (dry && lead > 1
-            ? " This dry place stays grassland with few trees: a full ecosystem, not a failed forest."
-            : lead === 4
-              ? " A forest keeps changing; no stage is 'the end'."
-              : "") +
-          " Who arrives, and when, is partly chance. Soil is drawn too thick.",
+        `Year ${year}, soil: ${cm}. ` +
+          (kept
+            ? lead < 3
+              ? "Seeds and roots wait in the soil: quick plants come first."
+              : "The same steps that take centuries on rock take years here."
+            : lead < 1
+              ? "Bare rock holds no water. Lichens come first and loosen the rock."
+              : lead < 3
+                ? "Dead lichens and dust make thin soil; mosses and grasses root in it."
+                : "Shrubs and trees could root only once there was soil.") +
+          (dry && lead > 1 ? " Dry places stay grassland: not a failed forest." : ""),
       );
     };
     sow();
@@ -815,7 +822,7 @@ SIMS["spin-a-tree"] = {
           node.stem = stem(SPIN_TOP - y);
           node.ball = simAt(new T.Mesh(new T.SphereGeometry(0.2, 16, 12), simMat(T, 0x7fd0ff, 0.5)), 0, SPIN_TOP - y);
           node.ball.userData.tip = node;
-          node.tag = S.label(shape, [0, 0, 0], 0.42);
+          node.tag = life4Name(S, shape, [0, 0, 0], 0.42);
           into.add(node.stem, node.ball);
           tips.push(node);
           return { leaves: 1, node };
@@ -855,12 +862,16 @@ SIMS["spin-a-tree"] = {
     root.add(stem(0.5));
     forks[0].spin.position.y = 0.5;
     scene.add(root, ring, glow);
+    const ringName = life4Name(S, "fork you swing", [0, 0, 0], 0.42),
+      glowName = life4Name(S, "shared ancestor", [0, 0, 0], 0.42);
+    life4Name(S, "root of tree", [0, 0.1, 0.4], 0.42);
     // start as a bush, not a flat page, with the tips spread out so that every name can be read
     forks.forEach((f, i) => (f.spin.rotation.y = [0, 180, 240, 330, 165, 180, 315, 300][i] * DEG));
-    camera.position.set(0, 4.4, 9.6);
-    S.orbit.target.set(0, 2.9, 0);
+    camera.position.set(0, 4.8, 12.8);
+    S.orbit.target.set(0, 3.3, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     let fork = 3, // the fork the slider swings
       pair = [tips.find((t) => t.name === "mushrooms"), tips.find((t) => t.name === "humans")];
     const line = (n) => (n ? [n, ...line(n.up)] : []), // a tip or fork and every fork below, down to the root
@@ -871,9 +882,11 @@ SIMS["spin-a-tree"] = {
         tips
           .map((t) => [t, t.ball.getWorldPosition(new T.Vector3())])
           .sort((a, b) => a[1].clone().project(camera).x - b[1].clone().project(camera).x)
-          .forEach(([t, at], i) => t.tag.position.copy(at).add(v.set(0, 0.38 + (i % 4) * 0.36, 0)));
+          .forEach(([t, at], i) => t.tag.position.copy(at).add(v.set(0, 0.4 + (i % 5) * 0.42, 0)));
         forks[fork].dot.getWorldPosition(ring.position);
         meet(...pair).dot.getWorldPosition(glow.position);
+        ringName.position.copy(ring.position).add(v.set(0.2, -0.45, 0.3));
+        glowName.position.copy(glow.position).add(v.set(0, 0.5, 0.3));
       },
       paint = () => {
         const [a, b] = pair,
@@ -888,11 +901,11 @@ SIMS["spin-a-tree"] = {
         }
         place();
         S.say(
-          `Follow the gold lines: ${a.name} and ${b.name} meet at the glowing fork, their shared ancestor. ` +
+          `Gold lines: ${a.name} and ${b.name} meet at the glowing fork, their shared ancestor. ` +
             (below
-              ? `${below.join(" and ").replace(/^./, (c) => c.toUpperCase())} join further back: more distant cousins of both. `
-              : "That is the first fork here: the most distant cousins in this tree. ") +
-            "Swing a fork: neighbours change, meeting points do not. No tip is the top. Heights are not to scale.",
+              ? `${below.join(" and ").replace(/^./, (c) => c.toUpperCase())} join further back. `
+              : "The most distant cousins here. ") +
+            "Swing a fork: meeting points stay. No tip is the top.",
         );
       };
     const slider = S.slider("Swing fork", [0, 360, 330, 5], "°", (deg) => {
@@ -967,8 +980,7 @@ SIMS["time-rope"] = {
         ),
       bead = new T.Mesh(new T.SphereGeometry(0.2, 16, 12), new T.MeshBasicMaterial({ color: 0xffd23a })),
       pin = new T.Mesh(new T.CylinderGeometry(0.02, 0.02, 1.1, 6), bead.material),
-      tag = S.label("", [0, 0, 0], 0.6),
-      panel = elfPanel(S, 3, 11.5);
+      tag = life4Name(S, "", [0, 0, 0], 0.6);
     scene.add(
       simAt(new T.Mesh(new T.BoxGeometry(8.6, 0.1, 7), simMat(T, 0x2b3350, 1)), 0, -0.05),
       piece(0, 100, 0xb9b3a6),
@@ -983,14 +995,19 @@ SIMS["time-rope"] = {
           ...ropeAt(T, cm).setY(0.3),
         ),
       );
-    S.label(
+    life4Name(S, "grey: no traces", ropeAt(T, 35).setY(0.7).toArray(), 0.5);
+    life4Name(S, "event post", ropeAt(T, 210).setY(0.85).toArray(), 0.45);
+    life4Name(S, "green: life", ropeAt(T, 300).setY(0.7).toArray(), 0.5);
+    life4Name(
+      S,
       "start",
       ropeAt(T, 0)
         .add(new T.Vector3(-0.2, 0.3, -0.7))
         .toArray(),
       0.5,
     );
-    S.label(
+    life4Name(
+      S,
       "today",
       ropeAt(T, ROPE_CM)
         .add(new T.Vector3(0.2, 0.3, 0.75))
@@ -1002,6 +1019,7 @@ SIMS["time-rope"] = {
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 18;
     S.orbit.maxPolarAngle = Math.PI * 0.45;
+    life4Lift(S);
     let cm = 100,
       asYear = false;
     const draw = () => {
@@ -1012,21 +1030,17 @@ SIMS["time-rope"] = {
       bead.position.copy(here);
       pin.position.copy(here).setY(0.65);
       tag.position.copy(here).setY(1.45);
-      tag.userData.set(on ? near[1] : "");
-      panel.set([
-        `${cm} cm along the rope`,
-        asYear ? `If it were 1 year: ${dateName((cm / ROPE_CM) * 364)}` : ago ? `${ago} crore years ago` : "Now",
-        on ? near[1] : cm < 100 ? "no trace of life" : cm < 393 ? "single cells" : "many kinds of life",
-      ]);
+      tag.userData.set(on ? near[1] : "you are here");
       S.say(
-        (on
-          ? near[2]
-          : cm < 100
-            ? "No trace of life has been found from this stretch."
-            : cm < 393
-              ? "For most of the rope, nearly all living beings are single cells. They invent most of life's chemistry."
-              : "Animals, land plants, forests and flowers all fit in the last 60 cm.") +
-          " Green rope: life has left traces. 1 mm is 10 lakh years. Dates are rough; the oldest could be off by crores of years.",
+        `${cm} cm${on ? ":" : ` along, ${asYear ? `like ${dateName((cm / ROPE_CM) * 364)} in one year` : `${ago} crore years ago`}.`} ` +
+          (on
+            ? near[2]
+            : cm < 100
+              ? "No trace of life found from this stretch."
+              : cm < 393
+                ? "Nearly all living beings are single cells."
+                : "Animals, plants, forests and flowers fit in the last 60 cm.") +
+          " 1 mm = 10 lakh years; dates are rough.",
       );
     };
     S.slider("Along rope", [0, ROPE_CM, cm, 1], " cm", (v) => {
@@ -1097,9 +1111,10 @@ SIMS["be-the-bird"] = {
         scene.add(m);
         return m;
       }),
-      panel = elfPanel(S, 3, 7.2);
+      names = [life4Name(S, "pale moth", [0, 0, 0], 0.5), life4Name(S, "dark moth", [0, 0, 0], 0.5)];
+    life4Name(S, "tree bark", [-W / 2 + 0.9, H / 2 - 0.3, 0.05], 0.5);
     scene.add(bark);
-    camera.position.set(0, 0, 7.2);
+    camera.position.set(0, 0, 9.2);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 12;
@@ -1107,6 +1122,7 @@ SIMS["be-the-bird"] = {
     S.orbit.maxAzimuthAngle = 0.5;
     S.orbit.minPolarAngle = Math.PI / 2 - 0.4;
     S.orbit.maxPolarAngle = Math.PI / 2 + 0.4;
+    life4Lift(S);
     let soot = 70,
       round = 1,
       eaten = 0,
@@ -1132,16 +1148,17 @@ SIMS["be-the-bird"] = {
       const left = moths.filter((m) => m.visible),
         darks = left.filter((m) => m.material === looks[1]).length;
       bark.material.color.setScalar(1 - 0.78 * (soot / 100));
-      panel.set([
-        `Generation ${round}`,
-        `Pale ${left.length - darks} · Dark ${darks}`,
-        `Eaten: ${eaten} of ${MOTH_EATEN}`,
-      ]);
+      names.forEach((tag, k) => {
+        const m = left.find((x) => (x.material === looks[1]) === !!k);
+        tag.visible = !!m;
+        if (m) tag.position.set(m.position.x, m.position.y + 0.42, 0.1);
+      });
       S.say(
-        (eaten >= MOTH_EATEN
-          ? "The bird is full. Press Breed: each survivor has young of the survivor's own colour."
-          : `You are the bird. Tap ${MOTH_EATEN} moths to eat them. Which ones do you spot first?`) +
-          ` ${note} No moth changes colour; the group changes, by who gets eaten. A game: real moths are less simple.`,
+        `Round ${round}: ${left.length - darks} pale, ${darks} dark. ` +
+          (eaten >= MOTH_EATEN
+            ? "Bird is full. Press Breed: young match their parent."
+            : `You are the bird: tap ${MOTH_EATEN - eaten} more moths to eat.`) +
+          ` ${note} Moths never change colour; eating changes the group.`,
       );
     };
     const eat = (m) => {
@@ -1181,10 +1198,10 @@ SIMS["be-the-bird"] = {
           const n = dark.filter(Boolean).length;
           note =
             n === 0 || n === MOTH_COUNT
-              ? `Every moth is ${n ? "dark" : "pale"} now. A lost colour returns only by a new chance change or newcomers.`
+              ? `Every moth is ${n ? "dark" : "pale"} now.`
               : round > 2
-                ? "Scientists doubted the first moth test, repeated it with care, and found the same."
-                : "The dark colour was there before the soot: a chance change in one moth's DNA.";
+                ? "Scientists re-tested this with care: same result."
+                : "Dark moths existed before the soot, by chance change in DNA.";
           settle();
           draw();
         },
@@ -1199,7 +1216,7 @@ SIMS["be-the-bird"] = {
         draw();
       },
     );
-    note = "Soot from coal smoke darkens the bark.";
+    note = "Coal soot darkens the bark.";
     settle();
     draw();
   },
@@ -1241,21 +1258,23 @@ SIMS["lucky-tumbler"] = {
         scene.add(m);
         return m;
       }),
-      panel = elfPanel(S, 2, 10),
+      beanNames = [life4Name(S, "dark bean", [0, 0, 0], 0.45), life4Name(S, "pale bean", [0, 0, 0], 0.45)],
       at = new T.Object3D();
     cv.width = 760;
     cv.height = 380;
-    scene.add(simAt(chart, 0, 2.9, -1));
+    scene.add(simAt(chart, 0, 2.3, -1));
     TUMBLER_ISLANDS.forEach(([name], i) => {
       const x = -2.85 + i * 1.9;
       scene.add(simAt(new T.Mesh(new T.CylinderGeometry(0.9, 0.9, 0.12, 32), simMat(T, 0x2f9c8f, 0.9)), x, 0, 1.2));
-      S.label(`island ${name}`, [x, 0.2, 2.45], 0.5);
+      life4Name(S, `island ${name}`, [x, 0.25, 2.5], 0.4);
     });
-    camera.position.set(0, 4.6, 9.6);
-    S.orbit.target.set(0, 2.9, 0.4);
+    life4Name(S, "chart: lines follow the islands", [0, 4.75, -1], 0.5);
+    camera.position.set(0, 3.8, 10.6);
+    S.orbit.target.set(0, 2.2, 0.4);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
     S.orbit.maxPolarAngle = Math.PI * 0.5;
+    life4Lift(S);
     let size = 8,
       round = TUMBLER_ROUNDS,
       run = 1,
@@ -1265,7 +1284,7 @@ SIMS["lucky-tumbler"] = {
       runs = TUMBLER_ISLANDS.map(() => tumblerRun(size, rnd));
     };
     const draw = () => {
-      const [x0, y0, w, h] = [70, 30, 640, 290],
+      const [x0, y0, w, h] = [110, 30, 620, 290],
         px = (r) => x0 + (r / TUMBLER_ROUNDS) * w,
         py = (share) => y0 + (1 - share) * h;
       g.fillStyle = "#101a36";
@@ -1280,13 +1299,13 @@ SIMS["lucky-tumbler"] = {
       g.stroke();
       g.setLineDash([]);
       g.fillStyle = "#fff";
-      g.font = "600 24px sans-serif";
+      g.font = "700 34px sans-serif";
       g.textAlign = "right";
       ["all dark", "half", "all pale"].forEach((t, i) =>
         g.fillText(t === "half" ? t : t.slice(4), x0 - 8, py(1 - i / 2) + 8),
       );
       g.textAlign = "center";
-      g.fillText(`round 0 to ${TUMBLER_ROUNDS}: share of dark beans`, x0 + w / 2, y0 + h + 44);
+      g.fillText(`round 0 to ${TUMBLER_ROUNDS}: share of dark beans`, x0 + w / 2, y0 + h + 48);
       runs.forEach((counts, i) => {
         g.strokeStyle = g.fillStyle = TUMBLER_ISLANDS[i][1];
         g.lineWidth = 5;
@@ -1294,17 +1313,19 @@ SIMS["lucky-tumbler"] = {
         for (let r = 0; r <= round; r++) g[r ? "lineTo" : "moveTo"](px(r), py(counts[r] / size));
         g.stroke();
         g.textAlign = "left";
-        g.fillText(TUMBLER_ISLANDS[i][0], px(round) + 8 + (i % 2) * 18, py(counts[round] / size) + 8);
+        g.fillText(TUMBLER_ISLANDS[i][0], px(round) + 8 + (i % 2) * 24, py(counts[round] / size) + 10);
       });
       chart.material.map.needsUpdate = true;
       // the beans on each island now, laid out like the seeds of a sunflower
       const big = 0.62 / Math.sqrt(size),
-        used = [0, 0];
+        used = [0, 0],
+        shown = [null, null]; // a dark bean on the first island that has one, a pale bean on the last, to point a name at
       runs.forEach((counts, i) => {
         for (let j = 0; j < size; j++) {
           const kind = j < counts[round] ? 0 : 1,
             [r, a] = [0.78 * Math.sqrt((j + 0.5) / size), j * 2.39996];
           at.position.set(-2.85 + i * 1.9 + r * Math.cos(a), 0.06 + big * 0.6, 1.2 + r * Math.sin(a));
+          if (kind || !shown[0]) shown[kind] = at.position.clone();
           at.scale.set(big, big * 0.7, big);
           at.updateMatrix();
           beans[kind].setMatrixAt(used[kind]++, at.matrix);
@@ -1314,16 +1335,19 @@ SIMS["lucky-tumbler"] = {
         m.count = used[k];
         m.instanceMatrix.needsUpdate = true;
       });
+      beanNames.forEach((tag, k) => {
+        tag.visible = !!shown[k];
+        if (shown[k]) tag.position.set(shown[k].x, 0.75, shown[k].z + 0.5);
+      });
       const lost = runs.filter((c) => c[round] === 0 || c[round] === size).length;
-      panel.set([`Groups of ${size}`, `Round ${round} of ${TUMBLER_ROUNDS}`]);
       S.say(
-        "Each round, half the beans, picked blind, leave no young; the rest each have one young of their own colour. " +
+        `Round ${round} of ${TUMBLER_ROUNDS}, ${size} beans each. Half, picked blind, leave no young. ` +
           (lost
-            ? `${lost} of 4 islands ${lost > 1 ? "have" : "has"} lost a colour for good. `
+            ? `${lost} of 4 islands lost a colour for good.`
             : size <= 16
-              ? "In a small group the share swings fast. "
-              : "In a big group the share drifts slowly. ") +
-          "Chance alone here: real change mixes chance and selection. The colours stand for gene versions.",
+              ? "Small groups swing fast."
+              : "Big groups drift slowly.") +
+          " Chance only; colours stand for gene versions.",
       );
     };
     S.slider("Group size", [8, MAX, size, 8], "", (v) => {
@@ -1445,8 +1469,8 @@ SIMS["dig-the-layers"] = {
       [W, HALF] = [6.2, 1.5],
       TALL = DIG_LAYERS.reduce((a, l) => a + l.thick, 0),
       cliff = new T.Group(),
-      tag = S.label("", [0, 0, 0], 0.55),
-      panel = elfPanel(S, 3, 10.6),
+      tag = life4Name(S, "", [0, 0, 0], 0.55),
+      grassName = life4Name(S, "grass", [0, 0, 0], 0.5),
       v = new T.Vector3();
     let top = TALL;
     const layers = DIG_LAYERS.map((l, i) => {
@@ -1456,7 +1480,7 @@ SIMS["dig-the-layers"] = {
         find = digFind(T, i);
       find.position.set(l.x, y, 0);
       cliff.add(simAt(new T.Mesh(new T.BoxGeometry(W, l.thick, HALF), mat), 0, y, -HALF / 2), front, find);
-      return { front, find };
+      return { front, find, num: life4Name(S, `layer ${i + 1}`, [0, 0, 0], 0.45) };
     });
     const grass = simAt(new T.Mesh(new T.BoxGeometry(W, 0.1, HALF), simMat(T, 0x5f9d4a, 1)), 0, TALL + 0.05, HALF / 2);
     cliff.add(grass, simAt(new T.Mesh(new T.BoxGeometry(W, 0.1, HALF), grass.material), 0, TALL + 0.05, -HALF / 2));
@@ -1465,11 +1489,12 @@ SIMS["dig-the-layers"] = {
     turner.add(cliff);
     turner.position.y = TALL / 2 + 0.2;
     scene.add(turner);
-    camera.position.set(1.5, 4.6, 9.6);
-    S.orbit.target.set(0, 2.1, 0);
+    camera.position.set(1.5, 4.8, 11.6);
+    S.orbit.target.set(0, 2.6, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 17;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
+    life4Lift(S);
     let dug = 3,
       ages = false,
       tipped = false;
@@ -1482,22 +1507,22 @@ SIMS["dig-the-layers"] = {
       turner.rotation.z = tipped ? 2.2 : 0;
       const at = DIG_LAYERS[dug - 1];
       tag.visible = dug > 0;
+      turner.updateMatrixWorld(true);
+      layers.forEach((l, i) => {
+        l.num.visible = i >= dug;
+        l.front.localToWorld(l.num.position.set(i % 2 ? W / 2 - 0.6 : -W / 2 + 0.6, 0, HALF / 2 + 0.1));
+      });
+      grassName.visible = dug === 0;
+      grass.localToWorld(grassName.position.set(0, 0.5, HALF / 2));
       if (at) {
-        turner.updateMatrixWorld(true);
         tag.position.copy(layers[dug - 1].find.getWorldPosition(v)).add(v.set(0, 0.62, 0.7));
         tag.userData.set(at.find);
       }
-      panel.set([
-        `Dug ${dug} of ${DIG_LAYERS.length} layers`,
-        at ? at.find : "nothing found yet",
-        ages && at ? at.age : "",
-      ]);
       S.say(
-        (at ? at.says : "Each layer was mud, sand or shells that settled on top of the layer before. Slide to dig.") +
-          (tipped
-            ? " The Earth's folding has tipped this block right over, so here the oldest layer is on top. Scientists then look for other clues."
-            : " A deeper layer settled earlier, so a deeper find is usually older.") +
-          " A made-up cliff: no one place has all these layers, and real cliffs have gaps.",
+        (at ? at.says : "Each layer settled on the one before. Slide to dig.") +
+          (ages && at ? ` Age: ${at.age}.` : "") +
+          (tipped ? " Folding tipped the block: oldest layer on top." : " Deeper is usually older.") +
+          " A made-up cliff.",
       );
     };
     S.slider("Dig down", [0, DIG_LAYERS.length, dug, 1], "", (n) => {
