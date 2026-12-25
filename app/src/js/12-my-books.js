@@ -450,8 +450,6 @@ Return JSON only: {"lessons":[{"title":"short, plain","pages":"which part","summ
           exp: [],
           act: [],
           proj: [],
-          read: [],
-          links: [],
           unit: title,
           p: pack,
           with: (Array.isArray(L[i].with) ? L[i].with : []).filter((k) => valid.has(k)).slice(0, 3),
@@ -476,7 +474,9 @@ Return JSON only, in this shape:
 "days":[{"n":1,"title":"…","goal":"…","steps":[{"kind":"warmup|read|talk|do|act|think|check|review","title":"…","mins":5,"do":"what the parent does and says, with the pages to read"}]}] (2 to 4 days, about 30 minutes each),
 "worksheets":[{"id":"ws1","tier":"core","title":"…","day":2,"sections":[["A. …",[{"t":"mcq","p":"question","opts":["…","…","…"],"a":0},{"t":"fill","p":"sentence with ____","a":["answer"]}]]]}] (one worksheet, 6 to 10 questions),
 "activities":[{"id":"a1","title":"…","day":1,"mins":15,"need":["…"],"steps":["…"]}] (0 to 2, using things at home),
-"check":[{"q":"question","a":"answer"}] (6 to 10 questions covering the whole lesson)}`;
+"voices":[{"who":"a real person or group","status":"accepted|debated|minority|rejected","idea":"their view","then":"how it was received back then","now":"where it stands today","ask":"a question for the child"}] (2 or 3),
+"check":[{"q":"question","a":"answer"}] (6 to 10 questions covering the whole lesson)}
+Other voices: choose people or groups whose work or way of knowing the mainstream, often western and male-led, ignored, dismissed or credited late (women, Indian and other non-western traditions, farmers, healers, people without money or schooling), and honest dissent that is still argued. Say plainly where each stands today. Use only real people and views you are sure of; if unsure of a name, describe the group ("midwives in many villages") instead.`;
 }
 // keep only well-formed parts of the AI's lesson, so every screen can rely on them
 function mbPack(p, l) {
@@ -548,7 +548,17 @@ function mbPack(p, l) {
         need: arr(a.need).map(str).filter(Boolean),
         steps: arr(a.steps).map(str).filter(Boolean),
       })),
-    voices: [],
+    voices: arr(p.voices)
+      .filter((v) => str(v?.who) && str(v?.idea))
+      .slice(0, 3)
+      .map((v) => ({
+        who: str(v.who),
+        status: ["accepted", "debated", "minority", "rejected"].includes(v.status) ? v.status : "debated",
+        idea: str(v.idea),
+        then: str(v.then),
+        now: str(v.now),
+        ask: str(v.ask),
+      })),
     check,
   };
 }
