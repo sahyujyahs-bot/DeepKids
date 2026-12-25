@@ -410,11 +410,17 @@ def check(path):
     for c in u["challenges"]:
         steps(f"challenge {c.get('id')}", c.get("flow"))
         if not c.get("general") or not c.get("creative") or not c.get("your_turn"): P(f"challenge {c.get('id')}: needs general, creative and your_turn")
+    for e in u.get("experiments") or []:
+        c = e.get("example_chart") or {}
+        if c.get("type") in ("line", "bar") and any(not isinstance(d.get("value"), (int, float)) for d in c.get("data") or []): P("example_chart: each point is one label and one number; use a table for two sets of results")
+    if any(not isinstance(x, str) for x in u.get("applications") or []): P("applications: each one is a sentence, not an object")
     def items(owner, L, n):
         if len(L) < n: P(f"{owner}: {len(L)} items (needs {n}+)")
         for i, it in enumerate(L):
             if it.get("t") not in ITEM_T: P(f"{owner} item {i + 1}: unknown type {it.get('t')}")
             if "a" not in it or not it.get("why"): P(f"{owner} item {i + 1}: needs a (answer) and why (explanation)")
+            if it.get("t") == "truefalse" and not isinstance(it.get("a"), bool): P(f"{owner} item {i + 1}: a true/false answer is true or false, without quotes")
+            if it.get("t") == "fill" and not (isinstance(it.get("a"), list) and it["a"] and all(isinstance(x, str) and x.strip() for x in it["a"])): P(f"{owner} item {i + 1}: a fill answer is a list: [\"see\"], every wording that is right, or one answer for each gap")
             if it.get("t") == "mcq" and not (isinstance(it.get("a"), int) and 0 <= it["a"] < len(it.get("opts", it.get("options", [])))): P(f"{owner} item {i + 1}: mcq answer out of range")
     young = int(u.get("level") or 3) <= 2  # Classes 1 and 2 read little: shorter worksheets
     for ws in u["worksheets"]: items(f"worksheet {ws.get('id')}", ws.get("items", []), 10 if young else 15)

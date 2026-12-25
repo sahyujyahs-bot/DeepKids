@@ -3,7 +3,11 @@
 
 **Summary.** A yellow haldi stain on a white shirt can turn red in the wash. Why? In this lesson you will test which kitchen liquids turn haldi red, hear about curious people like Tu Youyou, and play a true-or-false game about who found out what.
 
-**Intro.** *Here is an old cloth with a yellow haldi stain. When a stain like this is washed, it can turn red. What do you think turns it red?* Many grown-ups have seen a haldi stain turn red in the wash, but most never ask why. Asking why, and then trying things to find out, is what scientists do. In this lesson you become a scientist in your own kitchen. You also hear true stories of curious people who found out new things.
+**Intro.** *Here is an old cloth with a yellow haldi stain. When a stain like this is washed, it can turn red. What do you think turns it red? And how could we find out for sure what does it?* Many grown-ups have seen a haldi stain turn red in the wash, but most never ask why. Asking why, and then trying things to find out, is what scientists do. In this lesson you become a scientist in your own kitchen. You also hear true stories of curious people who found out new things.
+
+**The big question, asked again at the end.** A yellow haldi stain can turn red in the wash. What turns it red? And how can we find out for sure what does it?
+
+**The idea a true answer holds (only IAm sees this).** Soap turns the haldi red, and cooking soda does too. Haldi has a yellow colouring that soap changes to red, and lemon juice changes it back to yellow. To find out for sure, try the liquids one at a time, each in its own box on the same haldi paper. Only the liquid changes, so the red must come from that liquid. Noticing, asking why and trying things is what a scientist does.
 
 ## Learning outcomes
 0. By the end I can say what a scientist does: notices something, asks a question, and tries things to find out.
@@ -191,7 +195,7 @@ That night, Meenakshi lay in bed and looked at the ceiling fan. Why does it make
 ## Games
 ### g1 · True or False? Who Found Out (15 min)
 - **rules:** Put the TRUE sign on one side of the room and the FALSE sign on the other.; Stand in the middle. The grown-up reads a card aloud and keeps one row of tally marks on paper for each player.; Jump to TRUE or FALSE. Say why you think so.; The grown-up turns the card over and reads the back.; If you were right, you get one tally mark. If you were wrong, you get no mark, and nobody minds. A wrong guess is a good surprise.; Put the card aside and read the next one. When the cards are finished, count the marks. The player with the most marks wins. If marks are equal, everybody wins. If you are playing alone, try to beat your own count next time.
-- **Printable cards: 12 fact cards to cut out:** The Earth is round, like a ball. (back: True. People in ancient Greece and India worked this out long ago. Today, photos from space show it.); The Sun goes round the Earth. (back: False. The Earth goes round the Sun. Aryabhata in India also wrote that the Earth spins.); The Sun is a star. (back: True. The Sun is our closest star. The other stars are suns very far away.) [picture]; The Moon makes its own light. (back: False. The Moon shines because sunlight falls on it.) [picture]; Clouds are made of water. (back: True. Clouds are made of tiny drops of water, or tiny bits of ice.); Air weighs nothing at all. (back: False. Air is very light, but it does weigh something.); An octopus has three hearts. (back: True. An octopus has three hearts and blue blood.) [picture]; Plants can feel a touch. (back: True. Touch-me-not plants fold up their leaves when you touch them.) [picture]; The Earth spins round once every day. (back: True. One spin makes one day and one night.); The Himalayas are still growing taller. (back: True. They grow a tiny bit each year, too slowly to see.) [picture]; All the dinosaurs are gone. (back: False. Birds are dinosaurs. The crow at your window is one.); Soap turns yellow haldi red. (back: True. You can test this one yourself.)
+- **Printable cards: 12 fact cards to cut out:** The Earth is round, like a ball. (back: True. People in ancient Greece and India worked this out long ago. Today, photos from space show it.) [picture]; The Sun goes round the Earth. (back: False. The Earth goes round the Sun. Aryabhata in India also wrote that the Earth spins.) [picture]; The Sun is a star. (back: True. The Sun is our closest star. The other stars are suns very far away.) [picture]; The Moon makes its own light. (back: False. The Moon shines because sunlight falls on it.) [picture]; Clouds are made of water. (back: True. Clouds are made of tiny drops of water, or tiny bits of ice.) [picture]; Air weighs nothing at all. (back: False. Air is very light, but it does weigh something.) [picture]; An octopus has three hearts. (back: True. An octopus has three hearts and blue blood.) [picture]; Plants can feel a touch. (back: True. Touch-me-not plants fold up their leaves when you touch them.) [picture]; The Earth spins round once every day. (back: True. One spin makes one day and one night.) [picture]; The Himalayas are still growing taller. (back: True. They grow a tiny bit each year, too slowly to see.) [picture]; All the dinosaurs are gone. (back: False. Birds are dinosaurs. The crow at your window is one.) [picture]; Soap turns yellow haldi red. (back: True. You can test this one yourself.) [picture]
 - **Printable board: 2 signs for the floor:** TRUE (draw a big tick); FALSE (draw a big cross)
 - **s1 (2 min)**  
   *Parent does:* Cut out the cards. Put the two signs on opposite walls.  
@@ -397,7 +401,7 @@ That night, Meenakshi lay in bed and looked at the ceiling fan. Why does it make
 6. (write) Say it to a grown-up, who writes it down: how do you know soap turns haldi red?  
    **Answer:** I put soap water on haldi paper and the spot went red. The other boxes stayed yellow.. *Why:* A strong answer says what the child saw in the test. 'Paati said so' is not enough.
 7. (fill) Fill the gap: A scientist notices something, asks a ____, and tries things to find out.  
-   **Answer:** question. *Why:* A scientist starts with a question. Then she tries things to find the answer.
+   **Answer:** ['question']. *Why:* A scientist starts with a question. Then she tries things to find the answer.
 8. (label) Here is a girl being a scientist. Put an E on the part of her that notices. Put a Q on her question. Put an H on the part of her that tests.  
    **Answer:** E on her eyes, Q on the question mark above her head, H on her hands holding the cotton bud.. *Why:* Scientists notice with their senses, ask questions and test with their hands and tools.
 9. (odd) Which one is NOT a question?  
@@ -416,7 +420,7 @@ That night, Meenakshi lay in bed and looked at the ceiling fan. Why does it make
 4. (truefalse) A strange new idea must be wrong.  
    **Answer:** False. *Why:* False. A strange idea is not always wrong, and not always right. Scientists test it to find out.
 5. (fill) Fill the gap: A guess becomes knowledge only after we ____ it.  
-   **Answer:** test. *Why:* A guess is an idea. A test shows whether the idea is right.
+   **Answer:** ['test']. *Why:* A guess is an idea. A test shows whether the idea is right.
 6. (write) Say it to a grown-up, who writes it down: what is one question you wonder about? How could you test it?  
    **Answer:** For example: Does a wet cloth dry faster in the sun? I could hang one in the sun and one in the shade and check which dries first.. *Why:* A strong answer has a real question and a test that changes only one thing.
 7. (perspective) A girl in Hyderabad and her grandfather, Thatha, talk about old books.  

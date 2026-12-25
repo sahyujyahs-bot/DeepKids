@@ -1155,7 +1155,7 @@ const keepInMind = () =>
   (S.notes || []).length
     ? `\nThe family asked us to keep in mind:\n${S.notes
         .slice(-20)
-        .map((n) => "- " + (S.child ? n.text.replaceAll(S.child, "the child") : n.text).slice(0, 300))
+        .map((n) => "- " + nameOut(n.text).slice(0, 300))
         .join("\n")}\n`
     : "";
 // said where a parent agrees to AI, only when there is something to send. Only IAm is given what DeepKids knows of the child
@@ -1866,7 +1866,7 @@ async function runDump() {
   D_.busy = true;
   D_.err = "";
   render();
-  const prompt = `You are the planning helper inside DeepKids, a homeschool planner used by a parent in India. Today is ${new Date().toLocaleDateString("en-IN", { weekday: "long" })} ${today}. The child is ${S.child || "the child"}, age ${S.age}. The day's lessons start at ${dayDefaults().start}; lunch is at ${dayDefaults().lunch}.
+  const prompt = `You are the planning helper inside DeepKids, a homeschool planner used by a parent in India. Today is ${new Date().toLocaleDateString("en-IN", { weekday: "long" })} ${today}. The child is ${S.age} years old. The day's lessons start at ${dayDefaults().start}; lunch is at ${dayDefaults().lunch}.
 Routines and classes already in the plan:
 ${routinesText()}${keepInMind()}
 The parent wrote the message below${D_.files?.length ? " and attached photos (they may be WhatsApp screenshots, notes, timetables or receipts)" : ""}${D_.chat?.length ? ". It ends with their answers to your earlier questions" : ""}.

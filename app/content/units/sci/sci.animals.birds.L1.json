@@ -1519,7 +1519,7 @@
     {
      "t": "fill",
      "p": "A woodpecker chisels a round hole in a tree ________ to make a safe place for her eggs.",
-     "a": "trunk",
+     "a": ["trunk"],
      "why": "A woodpecker's strong beak can cut wood. The hole is a safe, dark nest.",
      "art": "A woodpecker on a tree trunk next to a round hole."
     },

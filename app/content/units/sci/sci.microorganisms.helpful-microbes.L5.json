@@ -3088,7 +3088,7 @@
     {
      "t": "fill",
      "p": "A wet cloth round a mud pot keeps the water inside cool, because the water drying off the cloth takes ____ from the pot.",
-     "a": "heat",
+     "a": ["heat"],
      "why": "When water dries into the air, it takes heat from what it leaves. This is evaporation. The pot loses heat, so it is cooler than the room.",
      "outcome": 1
     }

@@ -1563,7 +1563,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a ball rolling onto a rug slows down because the rug rubs against it.",
-     "a": "True",
+     "a": true,
      "why": "True. The rubbing between the rug and the ball is called friction, and it slows the ball."
     },
     {
@@ -1598,7 +1598,7 @@
     {
      "t": "fill",
      "p": "The pull of the Earth that makes a ball roll down a ramp is called ___.",
-     "a": "gravity",
+     "a": ["gravity"],
      "why": "Gravity is the Earth's pull. On a slope it pulls the ball down and speeds it up."
     },
     {

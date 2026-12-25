@@ -1,9 +1,13 @@
 # A sense of self: how your body knows its own touch, voice and likes
 `sci.mind.sense-of-self.L2`
 
-**Summary.** Why can you not tickle yourself? Your brain knows your own touch a moment before it lands. In this lesson you will run a fair tickle test, hear your own voice the way others hear it, and play a game about what is you and what is not.
+**Summary.** Why can you not tickle yourself? In this lesson you will run a fair tickle test and hear your own voice the way others hear it. You will also play a game about what is you and what is not.
 
-**Intro.** *Can you tickle yourself?* Take off one sock. Stroke the bottom of your foot gently with your own finger, five times. Now ask someone at home to do the same, the same way. Which one made you want to laugh? Keep your answer in mind. Soon you will test it properly.
+**Intro.** *Most people cannot tickle themselves. But when someone else tickles the same spot in the same way, they squirm and laugh. It is the same foot, and the fingers do the same thing. So why does your own touch tickle so much less than someone else's?* Take off one sock. Stroke the bottom of your foot gently with your own finger, five times. Now ask someone at home to do the same, the same way. Which one made you want to laugh? Keep your answer in mind. Soon you will test it properly.
+
+**The big question, asked again at the end.** Why does your own touch tickle so much less than someone else's touch, on the same spot, done the same way?
+
+**The idea a true answer holds (only IAm sees this).** When you move your hand, your brain sends a message to the muscles and keeps a copy. From the copy, your brain predicts the touch you will feel. When the touch comes just as predicted, your brain turns the feeling down. Someone else's touch cannot be predicted so well, so it feels stronger and tickles. This is one way your body tells your own touch from another's.
 
 ## Learning outcomes
 0. By the end I can say what a sense of self is: knowing that this body, these likes and these feelings are mine.
@@ -177,7 +181,7 @@ Anu crawled over again and grabbed Appa's toe. Appa squealed. Everybody laughed,
 ## Games
 ### g1 · Me or Not Me? (15 min)
 - **rules:** Make three piles on the floor: Me, Not me and Not sure. Write each name on a scrap of paper.; Mix the cards and stack them with the name side up and the fact side down.; Take turns. Pick the top card, read it aloud and put it on a pile. A grown-up reads it if you cannot yet.; Say one reason. Anyone who disagrees can say why.; Turn the card over and read the fact. You can move the card if you change your mind.; There is no winner and no single right answer. The game ends when all 12 cards are placed. Count the cards on each pile.
-- **Printable cards: 12 cards to cut out, with a fact on the back:** Your hand (back: You know your hand is yours without looking. Your brain keeps track of where it is.); A hair that fell out yesterday (back: A fallen hair is made of the same material as the hair on your head, but it no longer grows.); Your shadow (back: Your shadow is a patch where your body blocks the light. It moves when you move.); Your voice on a phone recording (back: Your family hears this voice. You hear a deeper one, through the bones of your head.); Your face in a mirror (back: In a mirror, your sides look swapped compared with a photo. Other people see you the way a photo does.); A milk tooth that fell out (back: A milk tooth grew in your mouth for years. Now a new tooth grows in its place.); The breath you just breathed out (back: Your body added water vapour and carbon dioxide to this air. Plants take in carbon dioxide.); Your name (back: Your family chose your name. It was not part of you when you were born.); Your favourite food (back: Likes are yours, but many of them change as you grow.); A feeling of being scared (back: Only you feel it from the inside. Others can only see clues.); A drawing you made (back: You made it with your hand and your ideas. It is outside your body now.); The food you ate at lunch (back: Food you eat is broken down and becomes part of your body.)
+- **Printable cards: 12 cards to cut out, with a fact on the back:** Your hand (back: You know your hand is yours without looking. Your brain keeps track of where it is.) [picture]; A hair that fell out yesterday (back: A fallen hair is made of the same material as the hair on your head, but it no longer grows.) [picture]; Your shadow (back: Your shadow is a patch where your body blocks the light. It moves when you move.) [picture]; Your voice on a phone recording (back: Your family hears this voice. You hear a deeper one, through the bones of your head.) [picture]; Your face in a mirror (back: In a mirror, your sides look swapped compared with a photo. Other people see you the way a photo does.) [picture]; A milk tooth that fell out (back: A milk tooth grew in your mouth for years. Now a new tooth grows in its place.) [picture]; The breath you just breathed out (back: Your body added water vapour and carbon dioxide to this air. Plants take in carbon dioxide.) [picture]; Your name (back: Your family chose your name. It was not part of you when you were born.) [picture]; Your favourite food (back: Likes are yours, but many of them change as you grow.) [picture]; A feeling of being scared (back: Only you feel it from the inside. Others can only see clues.) [picture]; A drawing you made (back: You made it with your hand and your ideas. It is outside your body now.) [picture]; The food you ate at lunch (back: Food you eat is broken down and becomes part of your body.) [picture]
 - **s1 (2 min)**  
   *Parent does:* Cut out the cards and make three piles.  
   *Parent says:* Some things are clearly you, some clearly not, and some are hard to decide. Let's sort them.  
@@ -420,7 +424,7 @@ Anu crawled over again and grabbed Appa's toe. Appa squealed. Everybody laughed,
 3. (write) Will a stroke on your foot tickle less if you do it yourself, or if someone else does it? Why? Say your answer out loud, and a grown-up can write it down.  
    **Answer:** My own stroke tickles less. My brain knows exactly when and how my own hand will move, so it expects the touch.. *Why:* A strong answer makes a guess and gives a reason: the brain predicts its own movements.
 4. (fill) In the tickle test we used the same feather, the same spot and the same number of ___ each time.  
-   **Answer:** strokes. *Why:* Keeping everything the same except who strokes makes the test fair.
+   **Answer:** ['strokes']. *Why:* Keeping everything the same except who strokes makes the test fair.
 5. (match) Draw a line from each thing to what it tells us.  
    **Answer:** the tickle test → my brain knows my own touch; the voice recording → I hear my voice from the inside; the then and now sheet → many likes change. *Why:* Each activity showed a different part of knowing yourself: your touch, your voice and your likes.
 6. (label) Label the picture: the way sound goes through the air, and the way sound goes through the bones of the head.  
@@ -434,7 +438,7 @@ Anu crawled over again and grabbed Appa's toe. Appa squealed. Everybody laughed,
    Options: The mirror / The photo / Both are the same  
    **Answer:** The photo. *Why:* A photo shows you the way other people see you. A mirror shows your sides swapped.
 10. (fill) When you hum with two fingers on your throat, your throat ___.  
-   **Answer:** vibrates. *Why:* Sound is made by things that vibrate, which means they shake back and forth very fast. You can feel your throat shaking.
+   **Answer:** ['vibrates']. *Why:* Sound is made by things that vibrate, which means they shake back and forth very fast. You can feel your throat shaking.
 ### Inside and Outside (stretch) (stretch, 10 questions)
 1. (mcq) Riya records her voice and says 'That's not me!' Her friend says 'That's just like you.' Who is right?  
    Options: Only Riya / Only her friend / Both: Riya hears it from the inside, her friend from the outside  

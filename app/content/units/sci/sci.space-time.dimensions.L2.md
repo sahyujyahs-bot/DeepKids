@@ -3,7 +3,11 @@
 
 **Summary.** Cut a round potato straight across and the cut side is a flat circle. So what is hiding inside a solid shape? In this lesson you will slice solids and trace the flat shapes inside, hunt for flat and solid things at home, and open a box out into a flat net and fold it back.
 
-**Intro.** *Look at a round potato. If a grown-up cuts it straight across, what shape will the cut side be? Will every slice be the same size?* A potato is solid. You can hold it, turn it and look at it from all sides. But the cut side of a slice is flat, like a drawing. In this lesson you hunt for flat and solid things at home. You slice vegetables and trace the flat shapes hidden inside them. You look along a table with your eye level with it, the way a flat creature would see. You open a box out flat, and fold it back into a solid.
+**Intro.** *Think of a girl called Pulli who is as flat as a drawing. She lives on a sheet of paper. She can slide forward, back, left and right. But for her there is no up and no down. One day a ball sinks slowly through her sheet of paper, from above it to below it. What do you think Pulli finds in her flat world as the ball passes through? Why?* A potato is solid. You can hold it, turn it and look at it from all sides. But the cut side of a slice is flat, like a drawing. In this lesson you hunt for flat and solid things at home. You slice vegetables and trace the flat shapes hidden inside them. You look along a table with your eye level with it, the way a flat creature would see. You open a box out flat, and fold it back into a solid.
+
+**The big question, asked again at the end.** A ball sinks slowly through the flat world of Pulli, the girl who lives on a sheet of paper. What does she find as the ball passes through, and why?
+
+**The idea a true answer holds (only IAm sees this).** Pulli's world has length and width, and no up. So she can meet only the part of the ball that is in her sheet, which is one flat slice. A round solid cut straight across gives circles, small near the ends and biggest in the middle. So in her world the ball is a dot, then a growing circle, then a shrinking circle. Stacked back up, the slices make the solid again.
 
 ## Learning outcomes
 0. By the end I can tell a flat (2D) shape from a solid (3D) shape, and say that a solid has length, width and height.
@@ -416,7 +420,7 @@ The next morning, Sidhu took the paper and a pencil. Next to Pulli's house, he d
 3. (draw) Draw what Pulli the flat girl would see as a ball passed slowly down through her flat world. Draw 4 boxes, one after another.  
    **Answer:** A dot, a small circle, a big circle, a small circle (or a dot).. *Why:* Pulli meets the ball one flat slice at a time. The slices start small, grow to the biggest in the middle of the ball, and shrink again, like the slices of a round potato.
 4. (fill) A flat creature can move forward and back, and left and right. She can never move ________.  
-   **Answer:** up (or down). *Why:* A flat world has only two directions. Up and down is the third direction, which solids have and flat shapes do not.
+   **Answer:** ['up (or down)']. *Why:* A flat world has only two directions. Up and down is the third direction, which solids have and flat shapes do not.
 5. (write) In the flat eyes test, a card circle and a card square both looked like lines from the edge. How could you tell them apart?  
    **Answer:** Turn them, or walk round them. The square's line got wider at the corners, but the circle's line stayed the same.. *Why:* A strong answer uses what was seen when the shapes turned: a square is wider from corner to corner, but a circle is the same width every way.
 6. (perspective) Two people are talking about the potato cube from the slice and trace test.  

@@ -2314,7 +2314,7 @@
     {
      "t": "truefalse",
      "p": "All families in India take part in the same festivals.",
-     "a": "False",
+     "a": false,
      "why": "False. Some families take part in one festival, some in many, and some in none. The only way to know is to ask."
     },
     {
@@ -2438,7 +2438,7 @@
     {
      "t": "truefalse",
      "p": "Looking at a pookalam does not use up any of it.",
-     "a": "True",
+     "a": true,
      "why": "True. A pattern is whole for each person who looks. A petal is used up only if it is taken away or rots."
     },
     {
@@ -2604,7 +2604,7 @@
     {
      "t": "truefalse",
      "p": "A festival with no drum and no lamps is not a real festival.",
-     "a": "False",
+     "a": false,
      "why": "False. Many festivals are held quietly, with prayer, a meal or visits. Many festivals share the five things, but none is needed for a day to be a festival."
     },
     {

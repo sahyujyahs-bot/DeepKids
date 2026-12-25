@@ -1,9 +1,13 @@
 # Homes near our home: a tree, a pond, a park and under a stone
 `sci.habitats.local-environments.L1`
 
-**Summary.** Lift a stone and the ground under it is dark, damp and cool. Who lives there? In this lesson you will play a memory game of homes, cover wet soil with a plate to see what happens, and feel which places are damp or dry.
+**Summary.** Lift a stone and you may find small animals underneath. Why do they live there? In this lesson you will play a memory game of homes, cover wet soil with a plate to see what happens, and feel which places are damp or dry.
 
-**Intro.** *Touch the floor in a sunny spot. Now touch the floor under a bucket or a doormat. Do they feel the same?* They do not. The floor in the sun is usually warm and dry. The floor under the bucket is often cooler and a little damp. The ground under a stone in a park is cool and damp in the same way. Lift a stone and you may find earthworms, ants and pill bugs. We will visit homes near our home, and then make a small one.
+**Intro.** *Lift a stone in a park, and put it back gently when you have looked. Under it you may find an earthworm and some little grey pill bugs. You do not see them out on the open ground in the sun. Why do they live under the stone?* Touch the floor in a sunny spot. Now touch the floor under a bucket or a doormat. Notice how each one feels. We will visit homes near our home, and then make a small one.
+
+**The big question, asked again at the end.** Earthworms and pill bugs live under a stone, and not out on the open ground in the sun. Why?
+
+**The idea a true answer holds (only IAm sees this).** A habitat gives a living being what they need. The stone keeps the sun off, so the ground below stays dark and cool, and the water stays in the soil. Earthworms breathe through their skin, so their skin must stay damp. Pill bugs dry out fast in the sun. So the ground under a stone is a good home for them, and the open sunny ground is not.
 
 ## Learning outcomes
 0. By the end I can name places near my home where plants and animals live: a park, a pond, a tree and under a stone.
@@ -185,7 +189,7 @@ The next morning, before school, Kiran lifted the tile very slowly. The soil und
   - Check: Which home is dark, damp and cool? → **Under a stone**
 ### g2 · Pill Bug Says: a crawling game (10 min)
 - **rules:** The child is a pill bug and crawls on hands and knees.; The grown-up turns over a place card and reads the front aloud.; In a dry, bright place, the pill bug crawls fast.; In a damp, dark place, the pill bug slows down and rests under the cloth that hangs over the table or chair.; If the card says someone touches you, the grown-up taps your shoulder. Roll up into a ball.; After all 8 cards, talk about it: were you resting in damp places or in dry places?
-- **Printable cards: 8 place cards for the grown-up to call out:** The hot floor in the sun (back: Dry and bright: crawl fast!); Under a flowerpot (back: Damp and dark: slow down and rest.); A dry newspaper on the balcony (back: Dry and bright: crawl fast!); Under a pile of wet leaves (back: Damp and dark: slow down and rest.); A sunny windowsill at noon (back: Dry and bright: crawl fast!); Under a stone in the park (back: Damp and dark: slow down and rest.); A dusty road (back: Dry and bright: crawl fast!); Someone touches you! (back: Roll up into a tight ball. Count to five, then uncurl.)
+- **Printable cards: 8 place cards for the grown-up to call out:** The hot floor in the sun (back: Dry and bright: crawl fast!) [picture]; Under a flowerpot (back: Damp and dark: slow down and rest.) [picture]; A dry newspaper on the balcony (back: Dry and bright: crawl fast!) [picture]; Under a pile of wet leaves (back: Damp and dark: slow down and rest.) [picture]; A sunny windowsill at noon (back: Dry and bright: crawl fast!) [picture]; Under a stone in the park (back: Damp and dark: slow down and rest.) [picture]; A dusty road (back: Dry and bright: crawl fast!) [picture]; Someone touches you! (back: Roll up into a tight ball. Count to five, then uncurl.) [picture]
 - **s1 (2 min)**  
   *Parent does:* 1. Cut out the 8 cards and mix them. 2. Drape a cloth over a table or a chair. This is the dark resting place under a stone.  
   *Parent says:* You are a pill bug now. Your body dries out in the hot sun. Listen to each place, and move the way a pill bug would.  

@@ -583,7 +583,7 @@
     {
      "t": "truefalse",
      "p": "When you jump, the Earth stops pulling you for a moment.",
-     "a": "False",
+     "a": false,
      "why": "False. The Earth pulls you all the time. You go up because your legs push, and the Earth's pull brings you back down."
     },
     {
@@ -803,7 +803,7 @@
     {
      "t": "truefalse",
      "p": "If someone took the floor away, you would stay up in the air.",
-     "a": "False",
+     "a": false,
      "why": "False. The floor is what holds you up. Without it, the Earth's pull would make you fall, like the tumbler in Take Away the Holder when the book was pulled away."
     }
    ]

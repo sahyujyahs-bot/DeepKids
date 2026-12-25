@@ -1909,7 +1909,7 @@
     {
      "t": "fill",
      "p": "A shadow is the dark patch where light is ___.",
-     "a": "blocked",
+     "a": ["blocked"],
      "why": "Something is in the way, so the light cannot reach that patch."
     },
     {
@@ -1998,7 +1998,7 @@
     {
      "t": "fill",
      "p": "You slide the toy to a new spot in front of the torch. Its shadow moves too, because the shadow always stays ___ the toy.",
-     "a": "with",
+     "a": ["with"],
      "why": "The shadow is the place the toy blocks the light. When the toy is in a new place, the blocked place is new too. Accept: next to, behind, beside, following."
     }
    ]
@@ -2079,7 +2079,7 @@
     {
      "t": "fill",
      "p": "Light travels in ___ lines, so it cannot bend round the toy.",
-     "a": "straight",
+     "a": ["straight"],
      "why": "Because light goes in straight lines, the edge of the shadow follows the edge of the toy."
     },
     {

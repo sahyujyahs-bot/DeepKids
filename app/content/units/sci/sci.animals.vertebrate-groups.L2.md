@@ -1,9 +1,13 @@
 # Animals with a backbone: five groups and how to tell them apart
 `sci.animals.vertebrate-groups.L2`
 
-**Summary.** A bat flies like a bird, so why is it not a bird? In this lesson you will find your own backbone, test with straws how many pieces a backbone needs to bend, and play a game of four animals where one does not fit, using clues to sort five animal groups.
+**Summary.** A bat flies like a bird, so why is a bat not a bird? In this lesson you will find your own backbone, and test with straws how many pieces a backbone needs to bend. You will also play a game of four animals where one does not fit, using clues to sort five animal groups.
 
-**Intro.** *Ask a grown-up to bend forward. Run your fingers down the middle of their back. You feel a row of hard bumps. Is that one long bone, or many?* The bumps you feel are bones. Together they make the backbone. A fish has a backbone too, and so do a frog, a lizard, a crow and a cow. An ant, a prawn and an earthworm do not have one. In this lesson you meet the five groups of animals with a backbone. You learn the clues that tell them apart. And you build a backbone from a straw, to find out how a row of hard bones can bend.
+**Intro.** *A bat flies through the evening sky, just as a crow does. A river dolphin swims in the water, just as a fish does. But people who study animals say that a bat is not a bird, and that a dolphin is not a fish. Why not? How would you find out which group an animal belongs to?* Ask a grown-up to bend forward, and run your fingers down the middle of their back. You feel a row of hard bumps. The bumps are bones. Together they make the backbone. A fish has a backbone too, and so do a frog, a lizard, a crow and a cow. An ant, a prawn and an earthworm do not have one. In this lesson you meet the five groups of animals with a backbone. You learn the clues that tell them apart. And you build a backbone from a straw, to find out how a row of hard bones can bend.
+
+**The big question, asked again at the end.** A bat flies and a dolphin swims. Why is a bat not a bird, and a dolphin not a fish? How do you find out which group an animal belongs to?
+
+**The idea a true answer holds (only IAm sees this).** Where an animal lives and how she moves can fool us, so we check several clues on the body. The clues are what covers the body, how the animal breathes, how the babies start, and whether mothers make milk. A bat has fur, and the mother feeds her baby milk, so a bat is a mammal. A river dolphin breathes air and drinks milk as a baby, so she is a mammal too. A fish breathes with gills.
 
 ## Learning outcomes
 0. By the end I can find my own backbone and say that it is a chain of many small bones called vertebrae.
@@ -244,7 +248,7 @@ That night Meenakshi drew two pictures side by side. One was the fish's backbone
   - Check: Which question tells you fastest if an animal is a bird? → **Does the animal have feathers?**
 ### g2 · Odd One Out: four animals, one does not fit (12 min)
 - **rules:** Put the cards face up in a pile, so the four animals show.; One player reads the four animals aloud.; Everyone thinks quietly. Then everyone points at the odd one out at the same time.; Each player who points at the right animal and says one clue gets a point.; Turn the card over and read the answer aloud to check.; The player with the most points after all 12 cards wins.
-- **Printable cards: 12 odd-one-out cards to cut out, with the answer on the back:** Crow, sparrow, bat, peacock (back: Bat. A bat is a mammal with fur. The others are birds.); Sardine, shark, river dolphin, rohu (back: River dolphin. She is a mammal who breathes air. The others are fish.); Frog, toad, house gecko, tree frog (back: House gecko. A gecko is a reptile with dry scales. The others are amphibians.); Cobra, crocodile, turtle, frog (back: Frog. A frog is an amphibian with damp skin. The others are reptiles.); Cow, goat, pangolin, cobra (back: Cobra. A cobra is a reptile. The others are mammals.); Hen, duck, crow, butterfly (back: Butterfly. A butterfly has wings but no backbone. The others are birds.); Ant, prawn, earthworm, sardine (back: Sardine. A sardine has a backbone. The others are invertebrates.); Dog, cat, human, crocodile (back: Crocodile. A crocodile is a reptile. The others are mammals, humans too.); Seahorse, shark, turtle, sardine (back: Turtle. A turtle is a reptile who breathes air. The others are fish.); Bat, elephant, duck, monkey (back: Duck. A duck is a bird. The others are mammals.); Gecko, cobra, peacock, crocodile (back: Peacock. A peacock is a bird. The others are reptiles.); Crab, snail, spider, toad (back: Toad. A toad has a backbone. The others are invertebrates.)
+- **Printable cards: 12 odd-one-out cards to cut out, with the answer on the back:** Crow, sparrow, bat, peacock (back: Bat. A bat is a mammal with fur. The others are birds.) [picture]; Sardine, shark, river dolphin, rohu (back: River dolphin. She is a mammal who breathes air. The others are fish.) [picture]; Frog, toad, house gecko, tree frog (back: House gecko. A gecko is a reptile with dry scales. The others are amphibians.) [picture]; Cobra, crocodile, turtle, frog (back: Frog. A frog is an amphibian with damp skin. The others are reptiles.) [picture]; Cow, goat, pangolin, cobra (back: Cobra. A cobra is a reptile. The others are mammals.) [picture]; Hen, duck, crow, butterfly (back: Butterfly. A butterfly has wings but no backbone. The others are birds.) [picture]; Ant, prawn, earthworm, sardine (back: Sardine. A sardine has a backbone. The others are invertebrates.) [picture]; Dog, cat, human, crocodile (back: Crocodile. A crocodile is a reptile. The others are mammals, humans too.) [picture]; Seahorse, shark, turtle, sardine (back: Turtle. A turtle is a reptile who breathes air. The others are fish.) [picture]; Bat, elephant, duck, monkey (back: Duck. A duck is a bird. The others are mammals.) [picture]; Gecko, cobra, peacock, crocodile (back: Peacock. A peacock is a bird. The others are reptiles.) [picture]; Crab, snail, spider, toad (back: Toad. A toad has a backbone. The others are invertebrates.) [picture]
 - **s1 (2 min)**  
   *Parent does:* Cut out the 12 cards. Read out the first card.  
   *Parent says:* Crow, sparrow, bat, peacock. Three are in the same group. Which one is not?  
@@ -443,7 +447,7 @@ That night Meenakshi drew two pictures side by side. One was the fish's backbone
 7. (label) Label the drawing of a child's back: neck, backbone, one vertebra, hips.  
    **Answer:** ['neck: at the top, under the head', 'backbone: the row of bones down the middle', 'one vertebra: one small bone in the row', 'hips: at the bottom of the backbone']. *Why:* The backbone runs from the neck to the hips. Each small bone in it is a vertebra.
 8. (fill) Animals with a backbone are called ________.  
-   **Answer:** vertebrates. *Why:* Vertebrates are animals with a backbone. Animals without one are invertebrates.
+   **Answer:** ['vertebrates']. *Why:* Vertebrates are animals with a backbone. Animals without one are invertebrates.
 9. (perspective) A fish seller at a market and a scientist who studies animals sort sea animals in different ways.  
    **Answer:** A strong answer sees that both ways are useful for different jobs. The fish seller's way helps shoppers and cooks. The scientist's way shows which animals have the same kind of body and are related.. *Why:* There is more than one good way to sort. The scientist's five groups are best for finding relatives. The seller's way is best for cooking and selling.
 10. (count) Count the legs: a crow, a cow and a cobra. How many legs in all?  
@@ -467,7 +471,7 @@ That night Meenakshi drew two pictures side by side. One was the fish's backbone
 8. (truefalse) All birds can fly.  
    **Answer:** False. *Why:* False. Every bird has feathers, but not every bird flies. An ostrich cannot fly, and a hen only flutters a little way.
 9. (fill) Baby frogs and toads are called ________.  
-   **Answer:** tadpoles. *Why:* Frogs and toads start life as tadpoles in water, with tails and gills.
+   **Answer:** ['tadpoles']. *Why:* Frogs and toads start life as tadpoles in water, with tails and gills.
 10. (count) In the Clue Test, when you sorted by where animals live, the mats had 5, 4 and 2 colours. How many colours was that in all?  
    **Answer:** 11. *Why:* 5 and 4 make 9. 9 and 2 make 11. With only 5 groups, 11 colours means the groups were very mixed up.
 ### Tricky Animals (challenge) (challenge, 10 questions)

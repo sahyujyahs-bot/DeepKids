@@ -3,7 +3,11 @@
 
 **Summary.** A big carton booms when you tap it, and a matchbox ticks, though both are card. Why do they sound so different? In this lesson you will make instruments from boxes, bottles and rubber bands, test which sound high and which low, and clap steady beats and the rhythm of your name.
 
-**Intro.** *Find an empty matchbox and a big empty carton. Tap the middle of each one with one finger. Listen. Both are made of card. So why does one tick and the other boom?* In this lesson you find out. You make a drum from a box, a hooter from a bottle and a one-string instrument from a rubber band. You test big and small boxes to see which sounds high and which sounds low. Then you learn to keep a steady beat, like drummers all over India do, so that a whole family band can play together.
+**Intro.** *Find an empty matchbox and a big empty carton. Tap the middle of each one with one finger, in the same way. Listen. Both are made of card, and you tapped them the same way. So why does one tick and the other boom?* In this lesson you find out. You make a drum from a box, a hooter from a bottle and a one-string instrument from a rubber band. You test big and small boxes to see which sounds high and which sounds low. Then you learn to keep a steady beat, like drummers all over India do, so that a whole family band can play together.
+
+**The big question, asked again at the end.** A matchbox and a big carton are both made of card. Tap them the same way, and one ticks and the other booms. Why?
+
+**The idea a true answer holds (only IAm sees this).** Every sound starts with something vibrating, which means moving to and fro very fast. When you tap a box, its side bends in and springs back, again and again. A small side is short and stiff, so it springs back very fast, and fast vibrations make a high sound. A big side is wide and bends easily, so it moves more slowly, and slow vibrations make a low sound. A big box also holds more air, and that lowers the sound too.
 
 ## Learning outcomes
 0. I can make an instrument from a box, a bottle or a rubber band, and show which part vibrates to make the sound.
@@ -203,7 +207,7 @@ Afterwards, Kavya sat with the carton on her lap and tapped it softly. Dhum. The
 ## Games
 ### g1 · Echo Beat Cards (15 min)
 - **rules:** Cut out the 12 cards. Mix them and put them face down in a pile.; One player is the leader. A grown-up or the leader pats a slow, steady beat on their knees to start.; The leader takes the top card secretly and plays its rhythm twice, in time with the beat.; Everyone else copies the rhythm. Each player who copies it right gets 1 point.; The leader puts the card face up with two other cards from the pile. Players point to the card they think was played. Each right guess gets 1 point.; The next player becomes the leader. When everyone has led three times, the player with the most points wins.
-- **Printable cards: 12 rhythm cards to cut out, with the sounds counted on the back:** clap, clap, clap, clap (back: 4 claps); clap, clap, rest, clap (back: 3 claps and 1 silent beat); clap, pat, clap, pat (back: 2 claps and 2 knee pats); pat, pat, clap, rest (back: 2 knee pats, 1 clap and 1 silent beat); clap, clap, pat, pat (back: 2 claps and 2 knee pats); stamp, clap, clap, rest (back: 1 stamp, 2 claps and 1 silent beat); clap, rest, clap, rest (back: 2 claps and 2 silent beats); pat, clap, clap, clap (back: 1 knee pat and 3 claps); stamp, stamp, clap, rest (back: 2 stamps, 1 clap and 1 silent beat); clap, pat, pat, clap (back: 2 claps and 2 knee pats); Say 'ta ka di mi'. Clap on 'ta', pat on the other three. (back: 1 clap and 3 knee pats); Say 'ta ki ta, ta ki ta'. Clap on the first 'ta' of each group, pat the others. (back: 2 claps and 4 knee pats)
+- **Printable cards: 12 rhythm cards to cut out, with the sounds counted on the back:** clap, clap, clap, clap (back: 4 claps) [picture]; clap, clap, rest, clap (back: 3 claps and 1 silent beat) [picture]; clap, pat, clap, pat (back: 2 claps and 2 knee pats) [picture]; pat, pat, clap, rest (back: 2 knee pats, 1 clap and 1 silent beat) [picture]; clap, clap, pat, pat (back: 2 claps and 2 knee pats) [picture]; stamp, clap, clap, rest (back: 1 stamp, 2 claps and 1 silent beat) [picture]; clap, rest, clap, rest (back: 2 claps and 2 silent beats) [picture]; pat, clap, clap, clap (back: 1 knee pat and 3 claps) [picture]; stamp, stamp, clap, rest (back: 2 stamps, 1 clap and 1 silent beat) [picture]; clap, pat, pat, clap (back: 2 claps and 2 knee pats) [picture]; Say 'ta ka di mi'. Clap on 'ta', pat on the other three. (back: 1 clap and 3 knee pats); Say 'ta ki ta, ta ki ta'. Clap on the first 'ta' of each group, pat the others. (back: 2 claps and 4 knee pats)
 - **Printable score sheet: Score sheet:** Player name; Copied it right (1 point); Named the card (1 point); Total
 - **s1 (3 min)**  
   *Parent does:* 1. Cut out the 12 cards. 2. Read one card aloud and play it together, so everyone knows what clap, pat, stamp and rest mean.  
@@ -464,7 +468,7 @@ Afterwards, Kavya sat with the carton on her lap and tapped it softly. Dhum. The
 7. (order) Three steel bowls come from one set: big, middle and small. Put them in order from the lowest ring to the highest.  
    **Answer:** ['the big bowl', 'the middle bowl', 'the small bowl']. *Why:* They are all the same steel, so only size changes the sound. The biggest bowl vibrates most slowly and rings lowest.
 8. (fill) A beat is a ___ pulse that repeats, like a clock ticking.  
-   **Answer:** steady. *Why:* A beat keeps the same gap every time. It does not speed up or slow down in the middle.
+   **Answer:** ['steady']. *Why:* A beat keeps the same gap every time. It does not speed up or slow down in the middle.
 9. (count) Clap the name 'Ar-jun', and then the name 'Ka-ma-la'. How many claps is that altogether?  
    **Answer:** 5. *Why:* Ar-jun is 2 claps and Ka-ma-la is 3 claps. 2 and 3 make 5.
 10. (label) Label the tissue-box ektara: rubber band, box, hole, pencil.  
@@ -485,7 +489,7 @@ Afterwards, Kavya sat with the carton on her lap and tapped it softly. Dhum. The
 6. (truefalse) True or false: two people can clap different rhythms and still keep the same beat.  
    **Answer:** True. *Why:* True. In Name Rhythms, your steps stayed the same while the claps changed. The steps were the beat and the claps were the rhythm.
 7. (fill) How fast a beat goes is called its ___.  
-   **Answer:** tempo. *Why:* A lullaby has a slow tempo and a dance song has a fast tempo.
+   **Answer:** ['tempo']. *Why:* A lullaby has a slow tempo and a dance song has a fast tempo.
 8. (sort) Sort these into 'a beat' or 'not a beat'.  
    **Answer:** a clock ticking → A beat; your feet when you march → A beat; a tap that drips once every second → A beat; a door slamming once → Not a beat; a dog barking now and then → Not a beat. *Why:* A beat repeats steadily with the same gap each time. One slam, or barks at odd times, do not repeat steadily.
 9. (label) Label the 8 beats of Adi talam in the picture: clap, little finger, ring finger, middle finger, clap, wave, clap, wave.  

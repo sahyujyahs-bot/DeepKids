@@ -2074,7 +2074,7 @@
     {
      "t": "truefalse",
      "p": "The air you breathe is all oxygen.",
-     "a": "False",
+     "a": false,
      "why": "False. About one fifth of the air is oxygen. Most of the rest is another gas called nitrogen."
     },
     {
@@ -2162,7 +2162,7 @@
     {
      "t": "truefalse",
      "p": "22-carat gold ornaments are pure gold, with nothing else mixed in.",
-     "a": "False",
+     "a": false,
      "why": "False. 22-carat gold is 22 parts gold and 2 parts other metals, such as copper or silver, to make it harder."
     },
     {

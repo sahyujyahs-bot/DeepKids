@@ -1,9 +1,13 @@
 # Latitude, longitude and time zones: how two numbers find any place on Earth, and why India keeps one time
 `sci.day-night-seasons.time-zones.L5`
 
-**Summary.** When the clocks in India show 12 o'clock, the Sun in Dibrugarh has already passed its highest point, while in Dwarka it is still climbing. How can one clock fit two different Suns? In this lesson you learn how two numbers, latitude and longitude, fix any place on a round Earth. You also find that longitude is a measure of time. Then you find out who chose where the counting starts, and what India gains and pays by keeping one time.
+**Summary.** When the clocks in India show 12 o'clock, the Sun in Dibrugarh has already passed its highest point, while in Dwarka it is still climbing. How can one clock fit two different Suns? In this lesson you learn how two numbers, latitude and longitude, fix any place on a round Earth. You also find that longitude is a measure of time. Then you find out where the counting starts, and what India gains and pays by keeping one time.
 
-**Intro.** *Put one dot anywhere on a plain ball. Now tell a friend on the phone exactly where the dot is. Your friend must put a dot in the same place on their own ball. What would you say?* On a sheet of paper it is easy. You can say '3 centimetres from the left edge and 5 from the top'. A ball has no edges and no corners, so there is nowhere to start measuring from. People faced this problem with the whole Earth. Their answer is a net of imaginary lines, and it uses the one thing the Earth gives us to start from: its spin. Today you will build that net. Then you will see why the same net is also a clock.
+**Intro.** *Put one dot anywhere on a plain ball. A friend on the phone has a ball too, and must put a dot in exactly the same place. People had the same problem with the whole Earth, when they wanted to say where a town or a ship was. Where on a round Earth can you start measuring from? Which starting places does the Earth itself give, and which did people have to choose? Now think about the clock too. When every clock in India shows 12, the Sun over Dibrugarh in the east is already past its highest point. Over Dwarka in the west, the Sun is still climbing. So who sets 12 o'clock, the Earth or people? Why?* On a sheet of paper it is easy. You can say '3 centimetres from the left edge and 5 from the top'. A ball has no edges and no corners, so there is nowhere to start measuring from. Today you will work out an answer on an orange. Then you will see what that answer has to do with clocks.
+
+**The big question, asked again at the end.** On a round Earth, which places to start measuring from does the Earth itself give, and which did people have to choose? And when every clock in India shows 12, the Sun is past its highest point over Dibrugarh and still climbing over Dwarka. So who sets 12 o'clock, the Earth or people? Why?
+
+**The idea a true answer holds (only IAm sees this).** The Earth's spin gives the two poles, and the equator is the circle halfway between them. Latitude is measured from the equator, and longitude from a starting line that people chose. The Earth turns towards the east, so eastern places meet the Sun first, and the Sun's noon comes 4 minutes later for each degree west. A shared clock is also agreed: India's 12 o'clock is the Sun's noon on one line, close to Mirzapur.
 
 ## Learning outcomes
 0. I can point out the poles, the equator, the two hemispheres and the Tropic of Cancer on a globe.
@@ -743,7 +747,7 @@ He thought of his school friends, still asleep in the dark, whose phones were sh
 11. (truefalse) True or false: the Earth's spin is perfectly steady, so atomic clocks add nothing.  
    **Answer:** False. *Why:* False. The Earth's spin speeds up and slows down a little, and atomic clocks are steadier.
 12. (fill) Two towns are 40 degrees apart in longitude. Their Sun times differ by ____ hours ____ minutes.  
-   **Answer:** ['2 hours 40 minutes', '2 40', '160 minutes']. *Why:* 40 times 4 is 160 minutes, which is 2 hours 40 minutes.
+   **Answer:** ['2', '40']. *Why:* 40 times 4 is 160 minutes, which is 2 hours 40 minutes.
 13. (write) Why must there be a date line somewhere on the Earth?  
    **Answer:** If you travel east and put your clock forward each zone, you gain a day by the time you return. So there must be one line where the date jumps back, and it was put in the Pacific Ocean.. *Why:* A strong answer says that the clocks and the date must agree after a trip round the world.
 14. (write) Write one question about time or places that nobody can answer yet. Say how someone might start to test it.  

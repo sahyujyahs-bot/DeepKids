@@ -860,72 +860,7 @@
      "think": "Our building's water tank is a shared pond too. What would a rule for it look like?"
     }
    ],
-   "example_chart": {
-    "type": "line",
-    "title": "Fish in the pond after each round (one family's results)",
-    "x": "Round",
-    "y": "Fish in the pond",
-    "data": [
-     {
-      "label": "Silent game",
-      "points": [
-       [
-        1,
-        2
-       ],
-       [
-        2,
-        0
-       ],
-       [
-        3,
-        0
-       ],
-       [
-        4,
-        0
-       ],
-       [
-        5,
-        0
-       ],
-       [
-        6,
-        0
-       ]
-      ]
-     },
-     {
-      "label": "Talking game",
-      "points": [
-       [
-        1,
-        20
-       ],
-       [
-        2,
-        20
-       ],
-       [
-        3,
-        20
-       ],
-       [
-        4,
-        20
-       ],
-       [
-        5,
-        20
-       ],
-       [
-        6,
-        20
-       ]
-      ]
-     }
-    ]
-   },
+   "example_chart": {"type": "table", "title": "Fish in the pond after each round (one family's results)", "data": [{"label": "Silent game", "value": "Round 1: 2 fish. Rounds 2 to 6: no fish left."}, {"label": "Talking game", "value": "Rounds 1 to 6: 20 fish every time."}]},
    "setup": [
     {
      "art": "A steel bowl with 20 chana on a floor mat, and a family sitting around it, each person with paper slips.",
@@ -2630,7 +2565,7 @@
     {
      "t": "fill",
      "p": "A person who cleans streets and carries away garbage is a ____ worker.",
-     "a": "sanitation",
+     "a": ["sanitation"],
      "why": "Sanitation workers keep the neighbourhood healthy. In COVID-19 times, they kept working."
     }
    ]

@@ -1525,7 +1525,7 @@
     {
      "t": "fill",
      "p": "What makes something happen is called the ____.",
-     "a": "cause",
+     "a": ["cause"],
      "why": "The cause comes first and makes something happen. What happens is the effect."
     }
    ]
@@ -1605,7 +1605,7 @@
     {
      "t": "fill",
      "p": "Dry chana soaked in water overnight become ____ by the morning.",
-     "a": "bigger",
+     "a": ["bigger"],
      "why": "The chana seeds soak up water through the night. The effect takes hours to show.",
      "context": "This question is about soaking chana. You measured a line of ten dry chana at night, soaked them, and measured them again in the morning.",
      "how": "p1"
@@ -1767,7 +1767,7 @@
     {
      "t": "fill",
      "p": "A chain of causes stops where one ____ is missing.",
-     "a": "link",
+     "a": ["link"],
      "why": "Each link passes the push to the next. When one is missing, as when we took out the fifth domino, the push stops there.",
      "context": "This question is about the domino gap test. You stood ten dominoes in a line, pushed the first one, and counted how many fell with three different gaps.",
      "how": "e1"

@@ -1333,7 +1333,7 @@
     {
      "t": "fill",
      "p": "In the tickle test we used the same feather, the same spot and the same number of ___ each time.",
-     "a": "strokes",
+     "a": ["strokes"],
      "why": "Keeping everything the same except who strokes makes the test fair.",
      "how": "e1"
     },
@@ -1417,7 +1417,7 @@
     {
      "t": "fill",
      "p": "When you hum with two fingers on your throat, your throat ___.",
-     "a": "vibrates",
+     "a": ["vibrates"],
      "why": "Sound is made by things that vibrate, which means they shake back and forth very fast. You can feel your throat shaking.",
      "how": "a1"
     }

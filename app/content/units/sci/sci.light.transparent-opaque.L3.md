@@ -3,7 +3,11 @@
 
 **Summary.** Why can you see clearly through glass, but not through a paper? In this lesson you will test which things let light through, find how far words can be from the paper before they blur, and make an oil spot window.
 
-**Intro.** *A frosted bathroom window lets plenty of daylight into the bathroom. Yet you cannot see the tree outside through the glass. Light gets through, so why does the picture of the tree not get through too?* Light gets through frosted glass, but the picture of the tree is lost on the way. In this lesson you will test materials from your home with a torch and a card of big letters. You will sort them into three groups: transparent, translucent and opaque. By the end you will know what happens to the picture inside a translucent material. You will also see why a few drops of oil can make some of these materials clear again.
+**Intro.** *A frosted bathroom window lets plenty of daylight into the bathroom. Yet you cannot see the tree outside through the glass. Light gets through, so why does the picture of the tree not get through too?* In this lesson you will test materials from your home with a torch and a card of big letters. You will sort them into three groups: transparent, translucent and opaque. By the end you will know what happens to the picture inside a translucent material. You will also see why a few drops of oil can make some of these materials clear again.
+
+**The big question, asked again at the end.** A frosted window lets daylight in, but you cannot see the tree outside through it. If the light gets through, why does the picture not get through too?
+
+**The idea a true answer holds (only IAm sees this).** To give a clear picture, light from the tree must come through in straight lines, all in order. Clear glass lets it do that. A translucent material, like frosted glass or butter paper, scatters the light on the way. Light bounces off many tiny edges and comes out in every direction. So the light still gets through, but light from each part of the tree is spread out and mixed, and the picture is lost.
 
 ## Learning outcomes
 0. I can say what transparent, translucent and opaque mean, and sort real things into the three groups by testing them with light.

@@ -1767,7 +1767,7 @@
     {
      "t": "fill",
      "p": "A plant growing towards light is called ______. Say the word aloud, and a grown-up can write it for you.",
-     "a": "phototropism",
+     "a": ["phototropism"],
      "why": "'Photo' means light, and 'tropism' means turning. Phototropism is turning towards light by growing."
     },
     {

@@ -2989,11 +2989,7 @@
     {
      "t": "fill",
      "p": "Two towns are 40 degrees apart in longitude. Their Sun times differ by ____ hours ____ minutes.",
-     "a": [
-      "2 hours 40 minutes",
-      "2 40",
-      "160 minutes"
-     ],
+     "a": ["2", "40"],
      "why": "40 times 4 is 160 minutes, which is 2 hours 40 minutes.",
      "outcome": 4
     },

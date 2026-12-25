@@ -33,7 +33,9 @@ function keyText(it) {
   return it.t === "mcq"
     ? it.opts[it.a]
     : it.t === "fill"
-      ? it.a.join(" / ")
+      ? fillBoxes(it)
+          .map((A) => A.join(" or "))
+          .join("; ")
       : it.t === "match"
         ? it.pairs.map((p) => p.join(" → ")).join("; ")
         : it.t === "forces"
@@ -1195,7 +1197,7 @@ function wsPackPage(w, u) {
         return p + `<ul>${it.opts.map((o) => `<li>○ ${esc(o)}</li>`).join("")}</ul>`;
       }
       if (it.t === "fill") {
-        key.push(`${n}. ${esc([].concat(it.a).join(" / "))}`);
+        key.push(`${n}. ${esc(fillBoxes(it).length > 1 ? fillShow(it) : [].concat(it.a).join(" / "))}`);
         return p;
       }
       if (it.t === "sort")
@@ -1357,7 +1359,7 @@ function ansHtml_(it, v, pad) {
     return `<p class="sm"><b>${[]
       .concat(v)
       .map((x) => esc(x || "—"))
-      .join(" · ")}</b> <span class="xs muted">Ours: ${esc(it.a.join(" · "))}</span></p>`;
+      .join(" · ")}</b> <span class="xs muted">Ours: ${esc(fillShow(it))}</span></p>`;
   if (it.t === "write") return `<p class="sm fans">${esc(v).replace(/\n/g, "<br>")}</p>`;
   if (it.t === "table")
     return `<table class="ftab"><tr>${it.cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr>${Array.from({ length: it.rows }, (_, r) => `<tr>${it.cols.map((_, ci) => `<td>${esc(v[r + "." + ci] ?? (ci === 0 && it.prefill ? it.prefill[r] || "" : ""))}</td>`).join("")}</tr>`).join("")}</table>`;
@@ -1383,7 +1385,14 @@ function wsQuestion(k, id, it, qn) {
   if (it.t === "mcq")
     b = `<div class="col" style="gap:8px">${it.opts.map((o, oi) => `<button class="opt ${v === undefined ? "" : oi === it.a ? "right" : oi === v ? "wrong" : ""}" data-act="mcq" data-k="${k}" data-id="${id}" data-o="${oi}" data-a="${it.a}" ${v !== undefined ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div>${v !== undefined ? `<div class="row sm"><span>${v === it.a ? "Right." : "The green one is our answer. Talk about why."}</span><button class="link sm" data-act="mcqreset" data-k="${k}" data-id="${id}">Try again</button></div>` : ""}`;
   else if (it.t === "fill")
-    b = `<div class="col" style="gap:8px">${it.a.map((_, bi) => `<input class="inp" id="f-${k}-${id}-${bi}" data-ans="${k}|${id}|${bi}" placeholder="Blank ${bi + 1}" value="${esc((v || [])[bi] || "")}">`).join("")}</div><div class="row"><button class="btn xs" data-act="checkfill" data-k="${k}" data-id="${id}" data-a="${esc(JSON.stringify(it.a))}">Check</button><button class="link sm" data-act="showfill" data-a="${esc(it.a.join(" · "))}">Show answers</button></div>`;
+    b = `<div class="col" style="gap:8px">${fillBoxes(it)
+      .map(
+        (_, bi, B) =>
+          `<input class="inp" id="f-${k}-${id}-${bi}" data-ans="${k}|${id}|${bi}" placeholder="${B.length > 1 ? `Gap ${bi + 1}` : "Your answer"}" value="${esc((v || [])[bi] || "")}">`,
+      )
+      .join(
+        "",
+      )}</div><div class="row"><button class="btn xs" data-act="checkfill" data-k="${k}" data-id="${id}" data-a="${esc(JSON.stringify(fillBoxes(it)))}">Check</button><button class="link sm" data-act="showfill" data-a="${esc(fillShow(it))}">Show answer</button></div>`;
   else if (it.t === "write")
     b = `<textarea class="inp" id="w-${k}-${id}" data-ans="${k}|${id}" rows="${it.lines || 3}" placeholder="Write here">${esc(v || "")}</textarea>`;
   else if (it.t === "table") {
@@ -1669,7 +1678,7 @@ Object.assign(ACT, {
   },
   checkfill(b, e, a, k) {
     const v = answerOf(k, b.dataset.id) || [],
-      good = JSON.parse(b.dataset.a).every((x, i) => fillOk(v[i], [x]));
+      good = JSON.parse(b.dataset.a).every((A, i) => fillOk(v[i], A));
     sfx(good ? "ok" : "no");
     toast(good ? "Looks right" : "Have another look");
   },

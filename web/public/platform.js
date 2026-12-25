@@ -169,7 +169,9 @@
     async function callAI(input,opts={}){const imgs=[];for(const b of (opts.images||[]).slice(0,8)){const s=await shrink(b,1568,.85);imgs.push({media_type:s.type&&s.type.startsWith("image/")?s.type:"image/jpeg",data:await toB64(s)})}
       const docs=[];for(const b of (opts.docs||[]).slice(0,2))docs.push({media_type:"application/pdf",data:await toB64(b)});
       const tutorCall=opts.log?.kind==="tutor";
-      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log,json:!!opts.json,stream:!!opts.onText&&tutorCall};
+      /* the child's name never leaves: nameOut in app/src/js/17-ai.js */
+      const bare=v=>typeof v==="string"?window.nameOut(v):Array.isArray(v)?v.map(bare):v&&typeof v==="object"?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,bare(x)])):v;
+      const body={input:bare(input),context:bare(opts.context),images:imgs,docs,tier:opts.modelTier||"default",log:opts.log,json:!!opts.json,stream:!!opts.onText&&tutorCall};
       let r;try{r=await fetch(C.functionsUrl||(C.supabaseUrl+"/functions/v1/claude"),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body),signal:opts.signal})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
       /* a lesson reply arrives as lines while it is written: {"d":words}, then {"done":true,...} or {"error":{...}} */
       if(r.ok&&(r.headers.get("content-type")||"").includes("ndjson")){let acc="",buf="",fin=null;const rd=r.body.getReader(),dec=new TextDecoder();

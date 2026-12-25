@@ -1696,7 +1696,7 @@
     {
      "t": "fill",
      "p": "Fill the gap: The grip between two things that touch is called ________.",
-     "a": "friction",
+     "a": ["friction"],
      "why": "Friction held the pencil in the packed rice. It gets stronger when things press harder together."
     },
     {

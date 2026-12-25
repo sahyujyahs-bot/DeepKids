@@ -3,7 +3,11 @@
 
 **Summary.** Mix yellow paint with blue paint and you get green, a colour that was in neither pot. In this lesson you will mix red, yellow and blue paints to see what they make, play a colour sums game, and make paints from turmeric and beetroot.
 
-**Intro.** *Here is yellow paint, and here is blue paint. There is no green paint. Can we make green anyway?* Put a blob of yellow paint and a blob of blue paint on a plate. Ask your child what colour the two paints will make when stirred together, and why. Then let them stir. A green appears that was in neither pot. Where did it come from? This lesson finds out.
+**Intro.** *Here is a pot of yellow paint and a pot of blue paint. There is no green in either pot. Stir a little of each together, and green appears. How can two paints make a colour that neither of them had?* Put a blob of yellow paint and a blob of blue paint on a plate, and let your child stir them together. Listen to their idea, and ask why they think so. Today you will mix red, yellow and blue paints and see what each pair makes.
+
+**The big question, asked again at the end.** Yellow paint and blue paint, stirred together, make green. How can two paints make a colour that neither of them had?
+
+**The idea a true answer holds (only IAm sees this).** Sunlight and lamp light are made of many colours mixed together. Each paint soaks up some of that light and sends the rest back to our eyes. Yellow paint soaks up the blue part, and blue paint soaks up the red, orange and yellow parts. Together they soak up nearly everything except green, so green is the light that is left. Two paints soak up more light than one, so the mix is also darker.
 
 ## Learning outcomes
 0. By the end I can say which colour two paints make: yellow and blue make green, red and yellow make orange, and red and blue make purple.
@@ -173,7 +177,7 @@ Lakshmi looked at the parrot, and then at her painted parrots. "So she is yellow
 ## Games
 ### g1 · Colour Sums: say what they make (10 min)
 - **rules:** Before you play, you can colour a small blob next to each colour word on the front of the cards. The words are already there, so this is just for fun.; Put the cards in a pile, colour sum side up.; On your turn, look at the top card and say what colour the two make.; Turn the card over to check. If you were right, keep the card.; If you were wrong, say what the two colours make together and put the card aside. Nobody keeps it.; When the pile is empty, the player with the most cards wins. If you have the same number, play again.
-- **Printable cards: 10 colour sum cards:** Yellow + Blue (back: Green); Red + Yellow (back: Orange); Red + Blue (back: Purple); Red + Yellow + Blue (back: Dark brown); Blue + Green (back: Blue-green, like the sea); Red + Green (back: Brown); Orange + Blue (back: Dull brown); Lots of yellow + a little blue (back: Light green); Lots of blue + a little yellow (back: Dark green); Green + lots of water (back: Pale green)
+- **Printable cards: 10 colour sum cards:** Yellow + Blue (back: Green) [picture]; Red + Yellow (back: Orange) [picture]; Red + Blue (back: Purple) [picture]; Red + Yellow + Blue (back: Dark brown) [picture]; Blue + Green (back: Blue-green, like the sea) [picture]; Red + Green (back: Brown) [picture]; Orange + Blue (back: Dull brown) [picture]; Lots of yellow + a little blue (back: Light green) [picture]; Lots of blue + a little yellow (back: Dark green) [picture]; Green + lots of water (back: Pale green) [picture]
 - **s1 (2 min)**  
   *Parent does:* 1. If you like, colour a blob by each colour word on the cards together. 2. Put the cards in a pile.  
   *Parent says:* Each card shows two colours. You say what they make together. Then we turn it over to check.  
@@ -410,7 +414,7 @@ Lakshmi looked at the parrot, and then at her painted parrots. "So she is yellow
 6. (count) In the Colour Mixing Test, you made three mixes with two paints each, and one mix with all three paints. How many new colours did you make?  
    **Answer:** 4. *Why:* Green, orange and purple make 3. The brown from all three makes 4.
 7. (fill) Ask a grown-up to help you write the missing word. Paint ___ some of the light that falls on it, and sends the rest back to our eyes.  
-   **Answer:** absorbs. *Why:* To absorb is to soak up. The light that is not absorbed comes back to us, and that is the colour we see.
+   **Answer:** ['absorbs']. *Why:* To absorb is to soak up. The light that is not absorbed comes back to us, and that is the colour we see.
 8. (draw) Draw a torch shining on yellow paint and on brown paint. Draw arrows of light coming back from each paint. Give more arrows to the paint that sends back more light.  
    **Answer:** More arrows coming back from the yellow paint, and very few from the brown.. *Why:* Brown is a mix of all three paints, so it absorbs the most light. Yellow absorbs only a little, so lots of light comes back.
 9. (mcq) A pigeon's neck shines green and then purple as they turn their head. What makes those colours?  

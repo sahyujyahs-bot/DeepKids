@@ -3,7 +3,11 @@
 
 **Summary.** When you pour water on poha it goes soft, but oil does not. Why? In this lesson you will hunt for water at home, test poha with water, oil and nothing, and play a game about the jobs water does for us.
 
-**Intro.** *Turn on the tap and fill a tumbler. Where was this water yesterday?* The water in our tap came through pipes from a tank, a well, a lake or a river. Before that, it fell as rain. All day long, we use water for many jobs. We drink it. We cook rice and dal in it. We wash our hands, our plates and our clothes with it. We pour it on plants, and we leave some out for birds. In this lesson we ask: what jobs does water do, and why is water so good at them?
+**Intro.** *Think of the jobs that water does in your home. You drink water. Rice is cooked in water. Plants are given water. Oil is runny and wet too. So why do we use water for all these jobs, and not oil?* The water in our tap came through pipes from a tank, a well, a lake or a river. Before that, it fell as rain. In this lesson we find every job that water does at home. Then we test what water does to dry poha.
+
+**The big question, asked again at the end.** Water and oil are both runny and wet. So why do we use water for drinking, cooking and watering plants, and not oil?
+
+**The idea a true answer holds (only IAm sees this).** Water can soak into many things, like poha, rice, dal, cloth and soil. Oil only coats the outside, so poha in oil stays hard. That is why we cook rice and dal in water. Every living being needs water to stay alive, and over half of your body is water. Plants take water in through their roots.
 
 ## Learning outcomes
 0. By the end I can name five jobs water does for us: drinking, cooking, washing, watering plants, and giving animals a drink.
@@ -163,8 +167,8 @@ Meenakshi looked out of the window at the dark sky. 'Thank you, rain,' she said.
 ## Games
 ### g1 · Water Jobs (15 min)
 - **rules:** Draw the five baskets on a big sheet, or put out five bowls with a job written on each. Mix the cards and put them face down in a pile.; Take turns. Turn over the top card and read it aloud (or ask the grown-up to). Say what the water is doing.; Put the card on the basket you think is right. Say why.; The grown-up reads the back of the card. The back names the right basket, such as Drinking or Plants. If the basket is right, the card stays there.; If it is wrong, the card goes to the bottom of the pile, to try again later.; With two players, take turns one after the other. With four, go round the circle. Everyone is helping to fill the baskets.; When the pile is finished, count each basket. Every basket should have 3 cards. If one has more or less, check it together.
-- **Printable cards: 15 cards to cut out:** A girl drinking from a steel tumbler (back: Drinking); A baby having a bottle of water (back: Drinking); A grandmother drinking from a clay pot (back: Drinking); Rice boiling in a pot (back: Cooking); Urad dal soaking for idli batter (back: Cooking); Dal cooking in a pressure cooker (back: Cooking); Hands being washed under a tap (back: Washing); Plates being washed in the sink (back: Washing); Clothes soaking in a bucket (back: Washing); A child watering a tulsi pot (back: Plants) [picture]; Rain falling on a rice field (back: Plants); A money plant growing in a glass of water (back: Plants) [picture]; A crow drinking from a clay saucer (back: Animals) [picture]; A cow drinking from a trough (back: Animals) [picture]; Fish swimming in a pond (back: Animals) [picture]
-- **Printable board: Five baskets to draw on a big sheet:** A basket with a tumbler drawn on it: Drinking; A basket with a cooking pot: Cooking; A basket with a soap and bubbles: Washing; A basket with a leaf: Plants; A basket with a crow: Animals
+- **Printable cards: 15 cards to cut out:** A girl drinking from a steel tumbler (back: Drinking) [picture]; A baby having a bottle of water (back: Drinking) [picture]; A grandmother drinking from a clay pot (back: Drinking) [picture]; Rice boiling in a pot (back: Cooking) [picture]; Urad dal soaking for idli batter (back: Cooking) [picture]; Dal cooking in a pressure cooker (back: Cooking) [picture]; Hands being washed under a tap (back: Washing) [picture]; Plates being washed in the sink (back: Washing) [picture]; Clothes soaking in a bucket (back: Washing) [picture]; A child watering a tulsi pot (back: Plants) [picture]; Rain falling on a rice field (back: Plants) [picture]; A money plant growing in a glass of water (back: Plants) [picture]; A crow drinking from a clay saucer (back: Animals) [picture]; A cow drinking from a trough (back: Animals) [picture]; Fish swimming in a pond (back: Animals) [picture]
+- **Printable board: Five baskets to draw on a big sheet:** A basket with a tumbler drawn on it: Drinking [picture]; A basket with a cooking pot: Cooking [picture]; A basket with a soap and bubbles: Washing [picture]; A basket with a leaf: Plants [picture]; A basket with a crow: Animals [picture]
 - **s1 (3 min)**  
   *Parent does:* 1. Cut out the 15 cards. 2. Draw the five baskets on a big sheet, or write each job on a bowl. 3. Mix the cards and put them face down.  
   *Parent says:* Water does many jobs. These five baskets are five jobs. Can you guess which job each basket is for?  
@@ -372,7 +376,7 @@ Meenakshi looked out of the window at the dark sky. 'Thank you, rain,' she said.
 6. (write) Tell a grown-up your answer, and ask them to write it down. Why do we cook rice in water and not in oil?  
    **Answer:** Water goes inside the rice and makes it soft. Oil does not go inside.. *Why:* A strong answer uses the poha test: water soaked into the poha and oil did not.
 7. (fill) Plants take in water through their ____.  
-   **Answer:** roots. *Why:* A plant's roots are in the soil. They take in the water that soaks into the soil.
+   **Answer:** ['roots']. *Why:* A plant's roots are in the soil. They take in the water that soaks into the soil.
 8. (odd) Which one is NOT a water source?  
    Options: Rain / A river / A well / A bag of rice  
    **Answer:** 3. *Why:* A water source is a place we get water from. Rain, rivers and wells give us water. A bag of rice does not.
@@ -387,11 +391,11 @@ Meenakshi looked out of the window at the dark sky. 'Thank you, rain,' she said.
    Options: Hard, like dry poha / Soft, because milk is mostly water / Shiny and hard, like poha in oil  
    **Answer:** Soft, because milk is mostly water. *Why:* Milk is mostly water. The water in the milk soaks into the poha and makes it soft.
 2. (fill) Thirsty is how your body feels when it needs ____.  
-   **Answer:** water. *Why:* You feel thirsty when your body needs more water.
+   **Answer:** ['water']. *Why:* You feel thirsty when your body needs more water.
 3. (fill) Rain fills rivers, lakes and ____ with water.  
-   **Answer:** wells. *Why:* Rain soaks into the ground and fills wells, as well as rivers and lakes.
+   **Answer:** ['wells']. *Why:* Rain soaks into the ground and fills wells, as well as rivers and lakes.
 4. (fill) Out of every ten parts of Earth's surface, about ____ are covered by water.  
-   **Answer:** 7. *Why:* About seven parts are water, and about three parts are land. Most of the water is salty sea water.
+   **Answer:** ['7']. *Why:* About seven parts are water, and about three parts are land. Most of the water is salty sea water.
 5. (order) Put the urad dal pictures in order, from first to last.  
    **Answer:** ['Dry dal in a katori', 'Dal covered with water overnight', 'Fat, soft dal']. *Why:* First the dal is dry. Then it sits in water. The water goes inside, and the dal grows fat and soft.
 6. (draw) Draw your home. Draw every place where your family uses water.  

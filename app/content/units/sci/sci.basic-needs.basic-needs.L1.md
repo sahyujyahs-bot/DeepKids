@@ -3,7 +3,11 @@
 
 **Summary.** You take a breath every few seconds and never stop. Why? In this lesson you will count the five things every person needs, build a small wind box from a box and a tissue, and find which way its door must face to keep the air calm.
 
-**Intro.** *Think of a baby, a grandmother and a crow at the window. What does each one need every single day?* Say your guesses out loud first. Then count them on your fingers. In this lesson we find the five things every person needs: air, water, food, clothes and a home. We find out why we need some of them every few seconds and some only a few times a day. And we build a little home from a box, put it in front of a fan, and test which way its door should face.
+**Intro.** *This morning you put on your shirt one time. Tonight the shirt will still be on you. But you cannot eat one time and be done. You cannot drink one time, or breathe one time, and be done. Why do you need food, water and air again and again?* Say your guess out loud first. In this lesson we find the five things every person needs: air, water, food, clothes and a home. We find out why we need some of them every few seconds and some only a few times a day. And we build a little home from a box, put it in front of a fan, and test which way its door should face.
+
+**The big question, asked again at the end.** You put on a shirt once and it stays. Why do you need food, water and air again and again?
+
+**The idea a true answer holds (only IAm sees this).** Air, water and food go inside your body, and your body keeps using them up. Your body uses air all the time, so you breathe every few seconds, even in your sleep. Water leaves your body when you wee, sweat and breathe out, so you drink every day. Food gives you energy, so you eat a few times a day. Clothes and a home stay outside your body and keep you safe.
 
 ## Learning outcomes
 0. By the end I can name the five basic needs: air, water, food, clothes and a home.
@@ -238,8 +242,8 @@ I held up a handful in the wind. It was so light that I had to close my fist to 
 ## Games
 ### g1 · Five Needs, Ten Helpers: a matching game (15 min)
 - **rules:** Lay the 5 need cards face up in a row.; Mix the 10 helper cards and put them face down in a pile.; Take turns. Pick the top helper card and read it out.; Put it under the need it gives you. Say why.; Turn it over to check. If it is in the wrong place, talk about it and move it.; When all 10 are placed, each need should have two helpers. Then, for each need, name one thing in your home that gives it.
-- **Printable cards: 5 need cards to cut out:** Air (back: We breathe air in every few seconds.); Water (back: We drink water every day.); Food (back: Food gives us energy to move, grow and stay warm.); Clothes (back: Clothes keep our skin safe from sun, cold and insects.); A home (back: A home keeps us safe from rain, sun, cold and wind.)
-- **Printable cards: 10 helper cards to cut out:** An open window (back: Air. It lets fresh air into the room.); Your nose (back: Air. You breathe in through your nose.); A steel tumbler of water (back: Water. You drink it.); A clay matka (back: Water. It keeps drinking water cool and covered.); A plate of idli and sambar (back: Food. It gives you energy.) [picture]; A banana (back: Food. Fruit gives you energy, and some water too.) [picture]; A raincoat (back: Clothes. It keeps the rain off your body.); A woollen shawl (back: Clothes. It keeps you warm on a cold night.); A roof (back: A home. It keeps off the rain and the hot sun.); A pigeon's nest on a ledge (back: A home. It is the pigeon's shelter.)
+- **Printable cards: 5 need cards to cut out:** Air (back: We breathe air in every few seconds.) [picture]; Water (back: We drink water every day.) [picture]; Food (back: Food gives us energy to move, grow and stay warm.) [picture]; Clothes (back: Clothes keep our skin safe from sun, cold and insects.) [picture]; A home (back: A home keeps us safe from rain, sun, cold and wind.) [picture]
+- **Printable cards: 10 helper cards to cut out:** An open window (back: Air. It lets fresh air into the room.) [picture]; Your nose (back: Air. You breathe in through your nose.) [picture]; A steel tumbler of water (back: Water. You drink it.) [picture]; A clay matka (back: Water. It keeps drinking water cool and covered.) [picture]; A plate of idli and sambar (back: Food. It gives you energy.) [picture]; A banana (back: Food. Fruit gives you energy, and some water too.) [picture]; A raincoat (back: Clothes. It keeps the rain off your body.) [picture]; A woollen shawl (back: Clothes. It keeps you warm on a cold night.) [picture]; A roof (back: A home. It keeps off the rain and the hot sun.) [picture]; A pigeon's nest on a ledge (back: A home. It is the pigeon's shelter.) [picture]
 - **s1 (3 min)**  
   *Parent does:* 1. Cut out the 15 cards. 2. Lay the 5 need cards face up in a row. 3. Mix the 10 helper cards face down.  
   *Parent says:* These five cards are the five things every person needs. These other cards are helpers. Each helper gives us one need.  
@@ -257,7 +261,7 @@ I held up a handful in the wind. It was so light that I had to close my fist to 
   - Note: Good answers: a window or fan for air, a tap or matka for water, the kitchen for food, a cupboard for clothes, and the roof and walls for a home.
 ### g2 · Weather Comes! Run to the right shelter (10 min)
 - **rules:** Choose one caller. The caller holds the 6 weather cards.; The caller shows a card and reads it out.; Everyone runs to the right shelter, or does the right action.; The caller reads the back of the card to check.; Each caller mixes the cards and shows three of them. Then the next player becomes the caller. The game ends when everyone has been the caller once. With two players, that is two turns.
-- **Printable cards: 6 weather cards to cut out:** Rain! (back: Get under a roof. Crawl under the table.); Wind! (back: Get behind a wall. Crouch behind the sofa, on the side away from the fan.); Hot sun! (back: Get into the shade. Put a cap or a towel on your head.); Cold night! (back: Wrap up in a shawl or a bedsheet.); Mosquitoes! (back: Pull your sleeves down to your wrists.); Thirsty! (back: Pretend to drink a tumbler of water.)
+- **Printable cards: 6 weather cards to cut out:** Rain! (back: Get under a roof. Crawl under the table.) [picture]; Wind! (back: Get behind a wall. Crouch behind the sofa, on the side away from the fan.) [picture]; Hot sun! (back: Get into the shade. Put a cap or a towel on your head.) [picture]; Cold night! (back: Wrap up in a shawl or a bedsheet.) [picture]; Mosquitoes! (back: Pull your sleeves down to your wrists.) [picture]; Thirsty! (back: Pretend to drink a tumbler of water.) [picture]
 - **s1 (2 min)**  
   *Parent does:* 1. Switch the fan on. 2. Put a shawl and a cap on a chair. 3. Show everyone the table and the sofa.  
   *Parent says:* When I show a card, run to the right shelter. The table is our roof. The sofa is our wall.  
@@ -461,7 +465,7 @@ I held up a handful in the wind. It was so light that I had to close my fist to 
 8. (truefalse) A wall stops the wind from moving at all.  
    **Answer:** False. *Why:* False. The wind goes around the wall. That is why the air behind it is calm.
 9. (fill) Fill the gap: Wind is air that is ____.  
-   **Answer:** moving. *Why:* Wind is moving air. We cannot see it, but we see what it moves, like the tissue flag.
+   **Answer:** ['moving']. *Why:* Wind is moving air. We cannot see it, but we see what it moves, like the tissue flag.
 10. (label) Here is the wind box from above, with a fan on one side. Draw arrows to show where the wind goes. Put a C where the air is calm.  
    **Answer:** Arrows curve around both sides of the box. The C is inside the box, near the door.. *Why:* A strong answer shows the wind going around the closed wall, and the calm air inside.
 11. (write) How do clothes help you on a hot day, and on a cold night? Say your answer to a grown-up, who writes it down.  

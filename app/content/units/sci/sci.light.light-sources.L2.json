@@ -1543,7 +1543,7 @@
     {
      "t": "fill",
      "p": "Darkness is what we see where no ____ is arriving.",
-     "a": "light",
+     "a": ["light"],
      "why": "Darkness is the absence of light."
     },
     {
@@ -1814,7 +1814,7 @@
     {
      "t": "fill",
      "p": "Moonlight is sunlight that has ____ off the Moon.",
-     "a": "bounced",
+     "a": ["bounced"],
      "why": "The Moon makes no light. Sunlight bounces off its grey rock and comes down to us."
     },
     {

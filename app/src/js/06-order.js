@@ -184,6 +184,7 @@ function pathSync() {
       }
       return;
     }
+    stepEnd(s); // a lesson Shuffle brought in was from the old level's plan
     // the old order was for the old level: only what the family chose, or set as a goal, stays in front
     S.next = {
       ...S.next,

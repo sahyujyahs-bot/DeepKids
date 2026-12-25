@@ -1816,7 +1816,7 @@
     {
      "t": "truefalse",
      "p": "Choosing 2 fruits from 4 for a tiffin gives 12 different tiffins, because the order of choosing matters.",
-     "a": "False",
+     "a": false,
      "why": "The answer is 6. Mango then banana is the same tiffin as banana then mango, so each pair was counted twice. 12 ÷ 2 = 6.",
      "outcome": 2
     },
@@ -1951,7 +1951,7 @@
     {
      "t": "truefalse",
      "p": "A packet of slips in sorted order has exactly 1 rising run.",
-     "a": "True",
+     "a": true,
      "why": "All the slips can be read off in counting order in one pass from left to right, so there is 1 run.",
      "outcome": 5
     },
@@ -2044,7 +2044,7 @@
     {
      "t": "truefalse",
      "p": "A riffle shuffle can turn a sorted row into a row that still has only 1 rising run.",
-     "a": "True",
+     "a": true,
      "why": "If every slip of the left half is dropped before any slip of the right half, the order does not change. This is rare, but it can happen.",
      "outcome": 5
     },
@@ -2088,7 +2088,7 @@
     {
      "t": "truefalse",
      "p": "The triangle of numbers called Meru Prastara was drawn only in India.",
-     "a": "False",
+     "a": false,
      "why": "The same triangle was drawn in Persia and China, and in Europe it carries the name of Blaise Pascal. Halayudha spelt it out in India in the 10th century CE.",
      "outcome": 3
     },
@@ -2226,7 +2226,7 @@
     {
      "t": "truefalse",
      "p": "After many riffles, the average number of rising runs in a row of 10 slips levels off near 5 or 6.",
-     "a": "True",
+     "a": true,
      "why": "A fully mixed row of 10 slips has an average of 5.5 runs. The counts approach this value and then stay close to it.",
      "outcome": 5
     },

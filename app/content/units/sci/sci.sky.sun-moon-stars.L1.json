@@ -1483,7 +1483,7 @@
     {
      "t": "fill",
      "p": "A paper moon is glued on a night page. The real Moon shines because the ____ lights it up.",
-     "a": "Sun",
+     "a": ["Sun"],
      "why": "The Moon has no light of its own. The Sun's light falls on it and bounces to our eyes."
     },
     {

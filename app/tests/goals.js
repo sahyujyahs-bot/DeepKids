@@ -224,6 +224,33 @@ async function learning(b, w, h) {
   await p.close();
 }
 
+// a goal that ends leaves the family's own order as it was, whatever they took out of the plan meanwhile
+async function orderBack(b) {
+  const p = await open(b, 400, 860);
+  const bad = await p.evaluate(() => {
+    let s = 7,
+      bad = 0;
+    const r = () => (s = (s * 48271) % 2147483647) / 2147483647,
+      keep = JSON.stringify(S),
+      all = [...new Set(levelUnits("sci", 3).map((u) => u.k))].filter((k) => !lessonDone(k));
+    for (let t = 0; t < 300; t++) {
+      const mix = [...all].sort(() => r() - 0.5),
+        L = mix.slice(0, 2 + Math.floor(r() * 8)),
+        g = { id: "g", set: today, ks: [...L.filter(() => r() < 0.4), ...mix.slice(20, 21)] };
+      S.next = { sci: [...L] };
+      goalPlace(g);
+      const gone = L.filter((k) => !g.ks.includes(k) && r() < 0.4);
+      S.next.sci = S.next.sci.filter((k) => !gone.includes(k));
+      goalUnplace(g);
+      if (S.next.sci.join() !== L.filter((k) => !gone.includes(k)).join()) bad++;
+    }
+    S = JSON.parse(keep);
+    return bad;
+  });
+  say(!bad, `the order comes back when a goal ends${bad ? ": wrong " + bad + " times of 300" : ""}`);
+  await p.close();
+}
+
 async function others(b, w, h) {
   const p = await open(b, w, h),
     at = ` (${w})`;
@@ -403,6 +430,7 @@ async function unschooling(b, w, h) {
     learning(b, 390, 844),
     learning(b, 1440, 900),
   ]);
+  await orderBack(b);
   await Promise.all([others(b, 390, 844), others(b, 1440, 900), others(b, 820, 1180)]);
   await b.close();
   console.log(bad ? `goals FAIL (${bad})` : "goals ok");

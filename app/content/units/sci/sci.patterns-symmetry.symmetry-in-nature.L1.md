@@ -3,7 +3,11 @@
 
 **Summary.** If you hold a mirror on half a butterfly, can you make a whole butterfly? In this lesson you will test butterflies, leaves, spoons and faces with a mirror, play a copy-me mirror game, and build the missing half of a butterfly from dal.
 
-**Intro.** *Look at this butterfly. Is her left side the same as her right side?* Show your child a butterfly, in a book, on a phone or at a balcony plant. Ask them to look at the wings on one side, then the other. What do they notice? Ask: if you could only see one side, could you draw the other side? Why do you think so? Don't answer yet. This lesson finds out, with a mirror.
+**Intro.** *Look at this butterfly. Cover her left wings with your hand. Can you say what the hidden wings look like? Now take a house key that has teeth along one edge. Cover the edge with the teeth. This time it is hard to say what is hidden. Why can you tell the butterfly's hidden half, but not the key's?* Show your child a butterfly, in a book, on a phone or at a balcony plant. Ask them to look at the wings on one side, then the other. What do they notice? Don't answer yet. This lesson finds out, with a mirror.
+
+**The big question, asked again at the end.** Why can you tell what a butterfly's hidden half looks like, but not the hidden half of a key with teeth along one edge?
+
+**The idea a true answer holds (only IAm sees this).** A butterfly's left side and right side match. A line down the middle of her body cuts her into two matching halves, and that is called symmetry. So one half tells you the other half: the same shape, flipped over. A key with teeth along one edge has no line with matching halves, so one half does not tell you the other. The two halves of a living being nearly match, and never exactly.
 
 ## Learning outcomes
 0. By the end I can say that a shape has symmetry when its two halves match, like a butterfly's two sides.
@@ -237,7 +241,7 @@ The next morning I come at the same time, as I always do. There is a whole kolam
   - Check: The leader lifts the arm on the window side. You are the mirror, facing the leader. Which arm do you lift? → **The arm on the window side**
 ### g2 · Two Halves or Not? Run to a side (10 min)
 - **rules:** Choose one wall for 'Two halves' and one wall for 'No'.; The reader reads the front of a card out loud. Everyone else runs to the wall they choose.; The reader reads the back of the card. Everyone at the right wall gets a point.; For cards whose back says 'Nearly', a player at the 'Two halves' wall gets a point, and so does a player who stands in the middle and says why.; After each card, the next player becomes the reader. With 2 players, you swap after every card.; Play until all 12 cards are read. The most points wins. If points are level, you both win.
-- **Printable cards: 12 thing cards:** A butterfly (back: Two halves. Her left wings match her right wings.) [picture]; A chappal (back: No. Each chappal is shaped for one foot.); A steel spoon (back: Two halves, along its length.); Your hand (back: No. Your thumb is on one side only.); A hibiscus flower (back: Two halves. Several lines work.) [picture]; The letter A (back: Two halves, down the middle.); The letter F (back: No. No line works.); A flat steel plate (thali) (back: Two halves, down the middle.); A curry leaf (back: Nearly two halves, one on each side of the middle vein.) [picture]; A door key (back: No, for most keys.); Your face (back: Nearly two halves, never exactly.); A question mark (back: No. No line works.)
+- **Printable cards: 12 thing cards:** A butterfly (back: Two halves. Her left wings match her right wings.) [picture]; A chappal (back: No. Each chappal is shaped for one foot.) [picture]; A steel spoon (back: Two halves, along its length.) [picture]; Your hand (back: No. Your thumb is on one side only.) [picture]; A hibiscus flower (back: Two halves. Several lines work.) [picture]; The letter A (back: Two halves, down the middle.) [picture]; The letter F (back: No. No line works.) [picture]; A flat steel plate (thali) (back: Two halves, down the middle.) [picture]; A curry leaf (back: Nearly two halves, one on each side of the middle vein.) [picture]; A door key (back: No, for most keys.) [picture]; Your face (back: Nearly two halves, never exactly.) [picture]; A question mark (back: No. No line works.) [picture]
 - **s1 (2 min)**  
   *Parent does:* 1. Cut out the cards. 2. Make two signs and put them on two walls. 3. Choose who reads first. 4. Explain the rules.  
   *Parent says:* The reader reads a thing. If it has two matching halves, run to this wall. If not, run to that wall.  
@@ -459,7 +463,7 @@ The next morning I come at the same time, as I always do. There is a whole kolam
 5. (draw) Draw a kolam or a rangoli that is the same on both sides of a line. Check it with a mirror.  
    **Answer:** A pattern with a line down the middle, where each loop or dot on one side has a matching one on the other side.. *Why:* A strong drawing puts each part the same distance from the line on both sides, so the mirror shows the same pattern.
 6. (fill) The middle line where a shape folds into two matching halves is called the line of ___.  
-   **Answer:** symmetry. *Why:* The line of symmetry cuts a shape into two halves that match.
+   **Answer:** ['symmetry']. *Why:* The line of symmetry cuts a shape into two halves that match.
 7. (mcq) You cut a paper butterfly. One wing comes out much bigger than the other. You rest the butterfly on a pencil along her middle. What happens?  
    Options: She balances / She flies away / She tips towards the bigger wing  
    **Answer:** She tips towards the bigger wing. *Why:* The bigger wing is heavier. The two sides no longer match, so the butterfly tips towards the heavier side.

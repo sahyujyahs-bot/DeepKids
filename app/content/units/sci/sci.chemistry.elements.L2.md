@@ -3,7 +3,11 @@
 
 **Summary.** A black silver anklet can shine again without any rubbing. How? In this lesson you will lay dark silver on foil in hot water with cooking soda and watch the shine come back, hunt at home for things made of just one element, and play a card sorting game.
 
-**Intro.** *Find an old silver anklet, toe ring or coin that has gone dark. Next to it, put a gold earring that has been worn for years. Why did the silver go dark, but not the gold?* Gold, silver, iron and copper are metals that people have used for thousands of years. Each is an element, a substance made of just one kind of atom. Atoms are the tiny pieces that everything is made of, far too small to see.
+**Intro.** *Find an old silver anklet, toe ring or coin that has gone dark. Next to it, put a gold earring that has been worn for years. The gold is still bright. Why did the silver go dark, when the gold did not? And what do you think the dark part is?* Gold, silver, iron and copper are metals that people have used for thousands of years. Each is an element, a substance made of just one kind of atom. Atoms are the tiny pieces that everything is made of, far too small to see.
+
+**The big question, asked again at the end.** Why does silver go dark, when gold stays bright? And what is the dark part?
+
+**The idea a true answer holds (only IAm sees this).** Silver joins easily with sulfur from the air, eggs and onions. The dark layer is silver atoms joined with sulfur atoms, and it is called tarnish. The silver is still there inside the dark layer. On foil in hot soda water the sulfur leaves, and the same silver shines again. Gold hardly joins with anything, so pure gold stays bright.
 
 ## Learning outcomes
 0. By the end I can say that everything is made of tiny atoms, far too small to see.
@@ -22,6 +26,10 @@
 - **Sulfur**: Sulfur is a yellow element. Tiny amounts of it are in eggs, onions, garlic and the air. *e.g.* The smell of a boiled egg comes from a gas that has sulfur in it.
 - **Tarnish**: Tarnish is a dark layer that grows on some metals. On silver, it is silver joined with sulfur, called silver sulfide: 4 Ag + 2 H2S + O2 → 2 Ag2S + 2 H2O. This shows silver, a sulfur gas (H2S) and oxygen making black silver sulfide and water. *e.g.* An old silver anklet kept in a drawer slowly turns grey, then black. That is tarnish.
 - **Alloy**: An alloy is a metal made by melting two or more elements together. An alloy is not an element. *e.g.* Brass is copper and zinc mixed. Steel is mostly iron, with a little carbon.
+- **Electron**: An electron is a tiny part of an atom that carries a minus charge. Electrons move around the middle of the atom. *e.g.* Atoms of every element have electrons, and a spark of static is electrons moving.
+- **Shell**: A shell is a ring around the middle of an atom where electrons sit. The first shell holds 2 electrons and the next holds 8. *e.g.* Oxygen has 2 electrons in its first shell and 6 in its second.
+- **Molecule**: A molecule is a group of atoms joined together by sharing electrons. *e.g.* A water molecule is one oxygen atom joined to two hydrogen atoms.
+- **Ion**: An ion is an atom that has gained or lost electrons, so it has a plus or minus charge. *e.g.* In salt, sodium is a plus ion and chlorine is a minus ion.
 
 ## Explanations
 ### Everything is made of atoms · *defined*
@@ -175,7 +183,7 @@ On Pongal morning, Lakshmi walked round the kolam in the courtyard, and her kolu
 ## Games
 ### g1 · Element or Not? A card sorting game (15 min)
 - **rules:** Draw the sorting mat on a big sheet: One element on the left, Two or more on the right.; Mix the cards and stack them, names up.; On your turn, read the top card aloud. Put it on the half you think is right, and say why.; Turn the card over and read the back. If you were right, keep the card.; If you were wrong, move the card to the correct half and leave it there. Nobody scores it.; When the stack is empty, the player with the most cards wins. If players tie, they all win.
-- **Printable cards: 16 cards to cut out:** A coin of pure gold (back: One element: gold.); Kitchen foil (back: One element: aluminium.); The oxygen in the air (back: One element: oxygen.); A diamond (back: One element: carbon.); Copper wire inside a cable (back: One element: copper.); A coin of pure silver (back: One element: silver.); Yellow sulfur powder (back: One element: sulfur.); The helium in a floating balloon (back: One element: helium.); A glass of water (back: Two elements: hydrogen and oxygen.); A spoon of salt (back: Two elements: sodium and chlorine.); A spoon of sugar (back: Three elements: carbon, hydrogen and oxygen.); A steel tumbler (back: Many elements: iron, carbon, chromium and nickel.); A brass lamp (back: Two elements mixed: copper and zinc.); Black tarnish on silver (back: Two elements: silver and sulfur.); Orange rust on a nail (back: Elements joined: iron, oxygen and hydrogen.); A banana (back: Many elements, mostly carbon, hydrogen and oxygen.) [picture]
+- **Printable cards: 16 cards to cut out:** A coin of pure gold (back: One element: gold.) [picture]; Kitchen foil (back: One element: aluminium.) [picture]; The oxygen in the air (back: One element: oxygen.) [picture]; A diamond (back: One element: carbon.) [picture]; Copper wire inside a cable (back: One element: copper.) [picture]; A coin of pure silver (back: One element: silver.) [picture]; Yellow sulfur powder (back: One element: sulfur.) [picture]; The helium in a floating balloon (back: One element: helium.) [picture]; A glass of water (back: Two elements: hydrogen and oxygen.) [picture]; A spoon of salt (back: Two elements: sodium and chlorine.) [picture]; A spoon of sugar (back: Three elements: carbon, hydrogen and oxygen.) [picture]; A steel tumbler (back: Many elements: iron, carbon, chromium and nickel.) [picture]; A brass lamp (back: Two elements mixed: copper and zinc.) [picture]; Black tarnish on silver (back: Two elements: silver and sulfur.) [picture]; Orange rust on a nail (back: Elements joined: iron, oxygen and hydrogen.) [picture]; A banana (back: Many elements, mostly carbon, hydrogen and oxygen.) [picture]
 - **Printable board: A sorting mat with two halves:** Left half: One element (draw one big dot); Right half: Two or more (draw a group of joined dots)
 - **s1 (3 min)**  
   *Parent does:* 1. Cut out the 16 cards. 2. Draw the sorting mat. 3. Stack the cards.  
@@ -193,7 +201,7 @@ On Pongal morning, Lakshmi walked round the kolam in the courtyard, and her kolu
   - Check: A steel tumbler is… → **Iron mixed with other elements**
 ### g2 · Where Do I Live? An element memory game (15 min)
 - **rules:** Cut out the 16 cards.; Mix the cards and lay them face down in four rows of four.; On your turn, turn over two cards. If one is an element and the other is a place where that element is found, keep the pair.; When you keep a pair, say one more place where that element is found.; If the two cards do not match, turn them face down again.; When all the pairs are found, the player with the most pairs wins. If players tie, they all win.
-- **Printable cards: 16 cards to cut out, making 8 pairs:** Gold; Gold earrings; Silver; A kolusu, a silver anklet; Iron; A heavy black tawa; Copper; The wire inside a cable; Aluminium; Kitchen foil; Carbon; The black in a pencil; Oxygen; The air you breathe; Helium; A balloon that floats up
+- **Printable cards: 16 cards to cut out, making 8 pairs:** Gold [picture]; Gold earrings; Silver; A kolusu, a silver anklet; Iron [picture]; A heavy black tawa; Copper [picture]; The wire inside a cable; Aluminium [picture]; Kitchen foil; Carbon; The black in a pencil; Oxygen; The air you breathe; Helium; A balloon that floats up
 - **s1 (3 min)**  
   *Parent does:* 1. Cut out the 16 cards. 2. Mix them and lay them face down in rows.  
   *Parent says:* Each element card has a partner card: a place where we find that element.  

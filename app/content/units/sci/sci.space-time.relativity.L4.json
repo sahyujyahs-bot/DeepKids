@@ -2560,22 +2560,10 @@
   }
  ],
  "applications": [
-  {
-   "text": "Every phone map, delivery app and ride-sharing app uses satellite navigation. Satellite clocks carry the relativity corrections that make the position right.",
-   "art": "A delivery scooter with a phone showing a map and satellites above."
-  },
-  {
-   "text": "NavIC, India's own system, helps fishing boats find their position and warns them of cyclones and of the sea border. The Space Applications Centre in Ahmedabad built a rubidium clock for a newer satellite.",
-   "art": "A fishing boat with a NavIC receiver and a satellite above."
-  },
-  {
-   "text": "Surveyors, farmers and railway engineers use satellite navigation to measure land and to time trains. Their results rely on exact clocks.",
-   "art": "A surveyor with a receiver on a tripod in a field."
-  },
-  {
-   "text": "Physicists use clocks to test relativity, such as a pair of clocks placed at the foot and the top of the Tokyo Skytree. The upper clock ran ahead by about 4 billionths of a second a day.",
-   "art": "A tall tower with a clock at the top and another at the foot."
-  }
+  "Every phone map, delivery app and ride-sharing app uses satellite navigation. Satellite clocks carry the relativity corrections that make the position right.",
+  "NavIC, India's own system, helps fishing boats find their position and warns them of cyclones and of the sea border. The Space Applications Centre in Ahmedabad built a rubidium clock for a newer satellite.",
+  "Surveyors, farmers and railway engineers use satellite navigation to measure land and to time trains. Their results rely on exact clocks.",
+  "Physicists use clocks to test relativity, such as a pair of clocks placed at the foot and the top of the Tokyo Skytree. The upper clock ran ahead by about 4 billionths of a second a day."
  ],
  "spotted": [
   {

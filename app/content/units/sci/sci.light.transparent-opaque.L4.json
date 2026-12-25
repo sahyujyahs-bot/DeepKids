@@ -1957,7 +1957,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a clean glass window lets all of the light through.",
-     "a": "False",
+     "a": false,
      "why": "False. A clean window passes on about nine tenths of the light. A small share bounces back, which is why you can see yourself faintly in a window at night, and a little is soaked up.",
      "outcome": 1
     },
@@ -2087,7 +2087,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a heap of clear salt crystals looks white because salt is made of a white material.",
-     "a": "False",
+     "a": false,
      "why": "False. Each salt crystal is clear. The heap looks white because the many tiny surfaces scatter light in every direction.",
      "outcome": 3
     },
@@ -2209,7 +2209,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a red fish deep in the sea is easy to spot with only sunlight.",
-     "a": "False",
+     "a": false,
      "why": "False. In the deep, only blue light is left, and a red animal soaks that blue up, so she looks black. This is one way red helps animals hide in deep water.",
      "outcome": 2
     },
@@ -2473,7 +2473,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a green glass marble could vanish completely in a perfectly matching liquid.",
-     "a": "False",
+     "a": false,
      "why": "False. A matching liquid would hide the edge, but the green glass would still soak up some colours of light. You would see a green patch where the marble is. Only a perfectly clear marble can vanish completely.",
      "outcome": 0
     },
@@ -2641,7 +2641,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a material that stops visible light must also stop radio waves.",
-     "a": "False",
+     "a": false,
      "why": "False. A brick wall stops light but lets through many radio waves, such as Wi-Fi and mobile signals, though they get weaker.",
      "outcome": 6
     },

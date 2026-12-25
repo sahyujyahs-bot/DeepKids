@@ -2075,7 +2075,7 @@
     {
      "t": "truefalse",
      "p": "If a behaviour has evolved, it cannot be changed.",
-     "a": "False",
+     "a": false,
      "why": "Height is strongly inherited, yet women in South Korea grew about 20 centimetres taller in a hundred years, because food and health improved.",
      "outcome": 1
     },
@@ -2155,7 +2155,7 @@
     {
      "t": "truefalse",
      "p": "A number that you know is meaningless cannot pull your guess.",
-     "a": "False",
+     "a": false,
      "why": "In studies, guesses moved towards a number even when people knew it was random. The pull works without our noticing.",
      "outcome": 5
     },
@@ -2223,7 +2223,7 @@
     {
      "t": "truefalse",
      "p": "Snakebite kills many more people in India each year than sharks do in the whole world, though sharks are in more films.",
-     "a": "True",
+     "a": true,
      "why": "Snakebite is estimated to kill tens of thousands in India a year, and sharks about ten in the world. Films show what is rare and dramatic.",
      "outcome": 5
     }
@@ -2261,7 +2261,7 @@
     {
      "t": "truefalse",
      "p": "A just-so story is a clever tale about why a behaviour helped ancestors, which has not been tested.",
-     "a": "True",
+     "a": true,
      "why": "Gould and Lewontin warned in 1979 that a clever story is not evidence. A tale becomes science only when it can be tested.",
      "outcome": 1
     },
@@ -2364,7 +2364,7 @@
     {
      "t": "truefalse",
      "p": "In some cities, free riders hit back by fining the generous players.",
-     "a": "True",
+     "a": true,
      "why": "In a game in 16 cities, spiteful punishment was more common where people trusted their courts and police less.",
      "outcome": 3
     },
@@ -2521,7 +2521,7 @@
     {
      "t": "truefalse",
      "p": "Heritability can change if the surroundings change.",
-     "a": "True",
+     "a": true,
      "why": "Heritability describes the spread in one group in one setting. If the food, schools or health care become more alike, the spread that goes with genes can change.",
      "outcome": 1
     },

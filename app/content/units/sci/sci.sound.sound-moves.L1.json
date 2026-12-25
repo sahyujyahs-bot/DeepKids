@@ -1243,7 +1243,7 @@
       "source",
       "ear"
      ],
-     "a": "source",
+     "a": ["source"],
      "why": "The sound source is the thing that makes the sound, like a bell or a cooker. The sound starts there and travels to your ears."
     },
     {
@@ -1417,7 +1417,7 @@
     {
      "t": "truefalse",
      "p": "In the Walk Away test, the finger rub was too far away to hear, so the sound had stopped.",
-     "a": "False",
+     "a": false,
      "why": "False. The fingers were still rubbing, so the sound was still being made. It had spread out so much that too little of it reached your ears.",
      "how": "e1"
     },
@@ -1428,7 +1428,7 @@
       "softer",
       "louder"
      ],
-     "a": "softer",
+     "a": ["softer"],
      "why": "As a sound travels, it spreads out. So less of it reaches each ear, and it sounds softer."
     },
     {

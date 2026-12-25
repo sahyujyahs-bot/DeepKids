@@ -1640,7 +1640,7 @@
     {
      "t": "fill",
      "p": "A thing that hangs from one point and goes back and forth is ___.",
-     "a": "swinging",
+     "a": ["swinging"],
      "why": "Swinging is going back and forth while hanging from one point, like the bag on the door handle."
     }
    ]
@@ -1736,7 +1736,7 @@
     {
      "t": "fill",
      "p": "A thing that turns round and round in one place is ___.",
-     "a": "spinning",
+     "a": ["spinning"],
      "why": "Spinning is turning round in one place, like a fan or a top."
     },
     {

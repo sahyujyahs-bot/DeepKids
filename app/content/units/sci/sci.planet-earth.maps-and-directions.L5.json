@@ -2610,7 +2610,7 @@
     {
      "t": "truefalse",
      "p": "A flat map can be drawn that keeps sizes, shapes, distances and directions all true at once.",
-     "a": "False",
+     "a": false,
      "why": "False. A ball and a flat page follow different rules, so every flat map must change something. Only a globe keeps all four true.",
      "outcome": 1
     },

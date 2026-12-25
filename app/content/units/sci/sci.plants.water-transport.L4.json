@@ -980,7 +980,7 @@
     {
      "t": "fill",
      "p": "A waxy coat on the outside of a leaf is called the ________.",
-     "a": "cuticle",
+     "a": ["cuticle"],
      "why": "The cuticle is waterproof. It cuts down how much water escapes through the leaf's skin, so most of the loss goes through the stomata."
     },
     {

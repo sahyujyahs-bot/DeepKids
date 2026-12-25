@@ -2375,7 +2375,7 @@
     {
      "t": "truefalse",
      "p": "Lovelock and Margulis said that living beings and their surroundings regulate each other. This means the Earth will repair any damage that people do.",
-     "a": "False",
+     "a": false,
      "why": "False. Recovery after past disasters took millions of years, and different beings returned. Lovelock himself warned against this reading.",
      "outcome": 3
     },

@@ -24,7 +24,13 @@ function qBank(u) {
           if (it.t === "mcq" && Array.isArray(it.opts) && Number.isInteger(it.a) && it.opts[it.a] != null)
             add({ q: it.p, opts: it.opts, ans: it.a, a: String(it.opts[it.a]), why: it.why, kind: "mcq" });
           else if (it.t === "fill" && it.a?.length)
-            add({ q: it.p, a: it.a.join(" / "), why: it.why, kind: "open", rote: true });
+            add({
+              q: it.p,
+              a: fillBoxes(it).length > 1 ? fillShow(it) : it.a.join(" / "),
+              why: it.why,
+              kind: "open",
+              rote: true,
+            });
           else if (it.t === "match" && it.pairs?.length)
             it.pairs
               .slice(0, 3)
@@ -86,25 +92,46 @@ function lastAnswers() {
   );
   return M;
 }
-// is a typed answer right? The answer must be there as whole words or a whole number: "4 legs" and "leaves" are right for
-// "4" and "leaf / leaves", but "14" is not right for "4"
+// The boxes of a fill-in question, each with the answers that are right in it: a box for each gap when every gap has its own
+// answer ("The lowest is ____, the highest is ____"); else one box, where any of the answers is right ("5", "five")
+function fillBoxes(it) {
+  const A = [].concat(it.a),
+    gaps = (it.p.match(/_{2,}/g) || []).length;
+  return A.length > 1 && gaps === A.length ? A.map((a) => [a]) : [A];
+}
+const fillShow = (it) =>
+  fillBoxes(it)
+    .map((A) => A[0])
+    .join(" · ");
+const COUNTING = "zero one two three four five six seven eight nine ten eleven twelve".split(" ");
+// is a typed answer right? The answer must be there as whole words or a whole number: "4 legs", "four" and "leaves" are right
+// for "4" and "leaf / leaves", but "14" is not right for "4", nor "1" for "1/2"
 function fillOk(typed, answers) {
   const n = (x) =>
       String(x ?? "")
         .toLowerCase()
-        .replace(/\([^)]*\)/g, " ")
+        .replace(/\([^)]*\p{L}[^)]*\)|[()]/gu, " ") // a remark in brackets goes; a point like (1, 3) keeps its numbers
+        .replace(/[½¼¾⅓⅔]/g, (c) => " " + { "½": "1/2", "¼": "1/4", "¾": "3/4", "⅓": "1/3", "⅔": "2/3" }[c])
+        .replace(/−/g, "-")
+        .replace(/(\d),(?=(?:\d\d,)*\d{3}(?!\d))/g, "$1") // 1,480 and 1,00,000
+        .replace(/(\d)\s*([,/])\s*(?=\d)/g, "$1$2")
+        .replace(new RegExp(`\\b(${COUNTING.join("|")})\\b`, "g"), (w) => COUNTING.indexOf(w))
         .replace(/\s+/g, " ")
         .trim(),
     v = n(typed);
   return (
     !!v &&
     answers
-      .flatMap((a) => String(a).split("/"))
+      .flatMap((a) => String(a).split(/\s\/\s|(?<!\d)\/|\/(?!\d)/))
       .map(n)
       .filter(Boolean)
       .some((a) => {
-        const at = a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-        return new RegExp(`(?<![\\p{L}\\p{N}]|\\d[.,]|-)${at}(?:e?s)?(?![\\p{L}\\p{N}]|[.,]\\d)`, "u").test(v);
+        const at = a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+          whole = /^\d+\/\d+$/.test(a) ? "|\\d " : ""; // "3 1/2" is not 1/2
+        return new RegExp(
+          `(?<![\\p{L}\\p{N}]|\\d[.,/]|-${whole})${at}(?:e?s)?(?![\\p{L}\\p{N}]|[.,/]\\d| \\d+/\\d)`,
+          "u",
+        ).test(v);
       })
   );
 }

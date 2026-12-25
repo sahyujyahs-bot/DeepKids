@@ -1592,7 +1592,7 @@
     {
      "t": "fill",
      "p": "A thing that makes a sound is called a sound ___. A grown-up can help write the word.",
-     "a": "source",
+     "a": ["source"],
      "why": "A sound source is the thing that makes a sound, like a bell, a crow or your own voice."
     },
     {

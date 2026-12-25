@@ -3,7 +3,11 @@
 
 **Summary.** Are you taller when you wake up than when you go to bed? In this lesson you will measure your height carefully at both times and compare, try on old clothes to see how you have grown, and play a game of taller, shorter or the same.
 
-**Intro.** *Are you the same height at bedtime as when you wake up in the morning?* Find a shirt or frock you wore three years ago. Try it on. The sleeves stop above your wrists, and it feels tight. You grew, but you never saw yourself growing. Growing happens too slowly to watch. So people measure, and write the numbers down. In this lesson you learn how a body grows from a baby to a grown-up. You also learn to measure yourself carefully. Then you test a strange idea: that you are taller in the morning.
+**Intro.** *Find a shirt or frock that you wore three years ago, and hold it against you. It is far too small now. There is more of you today than there was then. Where did the extra you come from? And why did you never see yourself growing?*  In this lesson you learn how a body grows from a baby to a grown-up. You also learn to measure yourself carefully. Then you test a strange idea: that you are taller in the morning.
+
+**The big question, asked again at the end.** You are bigger than you were three years ago. Where did the extra you come from? And why did you never see yourself growing?
+
+**The idea a true answer holds (only IAm sees this).** A body builds new bone and muscle out of food, such as milk, dal, ragi and greens. Sleep, good health and care help the body grow too. A child grows about 5 to 6 centimetres a year. That is only about one millimetre a week, which is far too slow to see. So people measure carefully, the same way each time, and compare the numbers.
 
 ## Learning outcomes
 0. By the end I can name the stages of a human life, from baby to older adult, and say how a body changes in each.
@@ -408,7 +412,7 @@ Arjun had stopped crying. He stood against the door on his tiptoes. "Me too," he
 8. (label) Label the drawing of a backbone: bone, disc.  
    **Answer:** ['the hard blocks are bones', 'the soft pads between them are discs']. *Why:* A backbone is a stack of small bones. The soft pads between them are discs.
 9. (fill) A newborn baby is about ___ centimetres long.  
-   **Answer:** 50. *Why:* Most newborn babies are about 50 centimetres long, a little less than two 30-centimetre school rulers laid end to end.
+   **Answer:** ['50']. *Why:* Most newborn babies are about 50 centimetres long, a little less than two 30-centimetre school rulers laid end to end.
 10. (draw) Draw yourself in clothes from three years ago. Show with arrows where they are too small.  
    **Answer:** A drawing with arrows at the wrists, knees or waist.. *Why:* A strong drawing shows the sleeves or the length too short, because arms and legs grow a lot in childhood.
 ### Measuring Growing (stretch) (stretch, 10 questions)
@@ -429,7 +433,7 @@ Arjun had stopped crying. He stood against the door on his tiptoes. "Me too," he
 7. (truefalse) True or false: astronauts get a little taller in space.  
    **Answer:** True. *Why:* True. In space nothing presses the discs of the backbone together, so astronauts get a few centimetres taller. They shrink back on Earth.
 8. (fill) A child grows about 6 centimetres in a year. In two years, that child grows about ___ centimetres.  
-   **Answer:** 12. *Why:* 6 centimetres and 6 centimetres make 12 centimetres.
+   **Answer:** ['12']. *Why:* 6 centimetres and 6 centimetres make 12 centimetres.
 9. (write) A boy of 3 wants to be measured standing on tiptoes. Why is that not fair? A grown-up can write down what you say.  
    **Answer:** Tiptoes make him look taller than he is. Every measurement must be done the same way, heels down.. *Why:* A strong answer says the method must be the same each time, so only real growing shows.
 10. (mcq) A girl of 7 grows 5 millimetres in a month. Why can she not see herself growing?  

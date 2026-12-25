@@ -2744,22 +2744,10 @@
   }
  ],
  "applications": [
-  {
-   "text": "Maps, GPS and delivery apps use two numbers for a place on the ground and a third for height. A phone needs at least four satellites to fix its place, because time is a fourth number to find.",
-   "art": "A phone showing a map pin with four satellites above."
-  },
-  {
-   "text": "Computer games and films store every object as three position numbers and then flatten the scene onto the two dimensions of a screen many times a second.",
-   "art": "A 3D shape on a screen drawn as a flat picture."
-  },
-  {
-   "text": "Engineers use frames of triangles in bridges, cranes and bicycles, because a triangle cannot slant. They count how many sticks a frame needs to stay stiff.",
-   "art": "A bridge made of triangles over a river."
-  },
-  {
-   "text": "Doctors use CT scans, which take many flat pictures of slices of the body and put them together into a three-dimensional view. This is the reverse of a shadow.",
-   "art": "A series of flat slices stacked into a solid shape."
-  }
+  "Maps, GPS and delivery apps use two numbers for a place on the ground and a third for height. A phone needs at least four satellites to fix its place, because time is a fourth number to find.",
+  "Computer games and films store every object as three position numbers and then flatten the scene onto the two dimensions of a screen many times a second.",
+  "Engineers use frames of triangles in bridges, cranes and bicycles, because a triangle cannot slant. They count how many sticks a frame needs to stay stiff.",
+  "Doctors use CT scans, which take many flat pictures of slices of the body and put them together into a three-dimensional view. This is the reverse of a shadow."
  ],
  "spotted": [
   {

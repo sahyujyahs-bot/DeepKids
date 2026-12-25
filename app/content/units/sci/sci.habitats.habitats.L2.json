@@ -1415,7 +1415,7 @@
     {
      "t": "fill",
      "p": "A habitat gives a living being water, food, air, ______ and the right warmth.",
-     "a": "shelter",
+     "a": ["shelter"],
      "why": "Shelter keeps a living being safe from the sun, the rain and danger. A nest, a burrow and a rock crack are all shelters."
     },
     {

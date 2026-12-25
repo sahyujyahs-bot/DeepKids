@@ -2337,7 +2337,7 @@
     {
      "t": "truefalse",
      "p": "A dark shadow behind a thing means very little light got through it.",
-     "a": "True",
+     "a": true,
      "why": "True. A steel plate makes a dark shadow because it is opaque and lets no light through. Butter paper lets some light through, so its shadow is pale."
     },
     {
@@ -2556,7 +2556,7 @@
     {
      "t": "truefalse",
      "p": "Boiling the water first always gives ice cubes that are perfectly clear.",
-     "a": "False",
+     "a": false,
      "why": "False. Boiled water often gives clearer ice, but the middle can still be cloudy. Tiny air bubbles trapped as the water freezes scatter light, and boiling does not remove every one.",
      "how": "a3"
     }

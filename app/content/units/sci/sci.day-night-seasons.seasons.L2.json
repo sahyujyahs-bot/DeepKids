@@ -1895,7 +1895,7 @@
     {
      "t": "fill",
      "p": "The rainy season in India is called the ___.",
-     "a": "monsoon",
+     "a": ["monsoon"],
      "why": "The monsoon is the rainy season. The word comes from the Arabic word mawsim, which means season."
     },
     {
@@ -2068,7 +2068,7 @@
     {
      "t": "fill",
      "p": "When wet clothes take two days to dry, the air is very ___.",
-     "a": "humid",
+     "a": ["humid"],
      "why": "Humid air already holds a lot of water you cannot see, so wet clothes dry slowly.",
      "how": "e2"
     }

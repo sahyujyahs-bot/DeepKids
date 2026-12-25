@@ -1583,7 +1583,7 @@
     {
      "t": "fill",
      "p": "A tiny cloud drop falls only about a centimetre each ______, so it floats.",
-     "a": "second",
+     "a": ["second"],
      "why": "A cloud drop is so tiny that it falls very slowly. Rising air easily holds it up."
     }
    ]
@@ -1703,7 +1703,7 @@
     {
      "t": "fill",
      "p": "When water vapour cools high in the sky and turns into tiny drops, we say it ______.",
-     "a": "condenses",
+     "a": ["condenses"],
      "why": "Condense means turn from a gas back into liquid drops. That is how every cloud forms."
     },
     {

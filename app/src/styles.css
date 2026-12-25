@@ -6215,6 +6215,7 @@ body.ai-locked [data-fx="photo"]::after {
   min-width: 0;
 }
 .pill {
+  flex: none;
   display: inline-block;
   padding: 3px 10px;
   background: var(--sunk);
@@ -9465,12 +9466,17 @@ select.inp {
 .lvrow .substate {
   grid-column: 2 / -1;
   justify-self: start;
+  text-wrap: balance;
+}
+@media (max-width: 480px) {
+  .lvrow .substate {
+    grid-column: 1 / -1;
+  }
 }
 .substate {
-  white-space: nowrap;
   font: var(--t-tag);
   padding: 1px 8px;
-  border-radius: 999px;
+  border-radius: var(--r-lg);
   background: color-mix(in srgb, var(--sun) 22%, var(--surface));
 }
 .substate.full {

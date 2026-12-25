@@ -3,7 +3,11 @@
 
 **Summary.** A seedling standing in a flooded field can droop like a plant in a desert, with water all around its roots. Why can it not drink? In this lesson you will sprout moong seeds in different amounts of salt, see which pulls more water out of slices, and test which sprig loses most water.
 
-**Intro.** *If you pour a glass of sea water on a potted plant, she droops within two days, though her soil is soaking wet. How can a plant die of thirst while she stands in water?* Try this at the table. Cut a cucumber into slices as thin as a coin. Lay ten slices on a plate and sprinkle a good pinch of salt over them. Come back in 20 minutes. There is a puddle on the plate, and the slices have gone floppy. The salt did not make that water. It came out of the cucumber. Whatever the salt does to a cucumber slice, it can also do to the roots of a plant.
+**Intro.** *If you pour a glass of sea water on a potted plant, she droops within two days, though her soil is soaking wet. How can a plant die of thirst while she stands in water?* Try this at the table. Cut a cucumber into slices as thin as a coin. Lay ten slices on a plate and sprinkle a good pinch of salt over them. Come back in 20 minutes. There is a puddle on the plate, and the slices have gone floppy. Where did that water come from? Whatever the salt does to a cucumber slice, it can also do to the roots of a plant.
+
+**The big question, asked again at the end.** A plant watered with sea water droops, though her soil is soaking wet. How can a plant die of thirst while she stands in water?
+
+**The idea a true answer holds (only IAm sees this).** Water moves towards the place where it is held more tightly. Water with salt dissolved in it is held tightly. A root takes water in only when her cells hold water tighter than the soil does. Sea water holds its water tighter than the root cells do, so water flows out of the roots. The plant's cells lose water and go soft, and the plant wilts in wet soil.
 
 ## Learning outcomes
 0. I can explain that water moves toward the place where it is held more tightly, and that salt and thin films of water hold it tightly.
@@ -562,7 +566,7 @@ On the way to school, Moushumi crossed the creek. The mangroves along its bank s
    Options: They swell and open the stomata wider / They lose their potassium and water, go flat, and shut the stomata / They make new water  
    **Answer:** They lose their potassium and water, go flat, and shut the stomata. *Why:* A plant in danger of drying out makes a chemical signal. It tells the guard cells to let go of potassium. Water follows out, they go flat, and the holes close.
 2. (fill) A waxy coat on the outside of a leaf is called the ________.  
-   **Answer:** cuticle. *Why:* The cuticle is waterproof. It cuts down how much water escapes through the leaf's skin, so most of the loss goes through the stomata.
+   **Answer:** ['cuticle']. *Why:* The cuticle is waterproof. It cuts down how much water escapes through the leaf's skin, so most of the loss goes through the stomata.
 3. (mcq) Why does a plant lose almost no water on a foggy morning?  
    Options: Fog air is almost as damp as the leaf, so there is hardly any slope for water to flow down / Fog is made of salt / Plants cannot move on foggy mornings  
    **Answer:** Fog air is almost as damp as the leaf, so there is hardly any slope for water to flow down. *Why:* In fog the air's pull number is about 1.4, close to the leaf's 1.5. With almost no step down, almost no water moves.

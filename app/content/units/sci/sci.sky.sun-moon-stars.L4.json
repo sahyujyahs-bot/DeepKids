@@ -2625,22 +2625,10 @@
   }
  ],
  "applications": [
-  {
-   "text": "Families use the panchang to find festival dates. It is a table made from sums of the Sun's and the Moon's places, years ahead.",
-   "art": "A family looking at a panchang on a table."
-  },
-  {
-   "text": "Fishing families and port workers use tide tables to plan when boats can leave and enter harbour. A tide table is made by adding the Moon's pull to measured high and low water at each port.",
-   "art": "A fishing boat leaving a harbour with a printed tide table pinned on the wall."
-  },
-  {
-   "text": "Farmers in Kerala use njattuvela, the 27 periods of the year named by the Sun's star, to decide when to sow and plant. The monsoon is checked with the India Meteorological Department's forecast as well.",
-   "art": "A Kerala farmer planting a pepper vine and a monsoon forecast on a phone."
-  },
-  {
-   "text": "Astronomers print the time of every eclipse years ahead, so people can plan to watch safely with certified eclipse viewers and a grown-up.",
-   "art": "Children and a grown-up wearing eclipse viewers, looking up."
-  }
+  "Families use the panchang to find festival dates. It is a table made from sums of the Sun's and the Moon's places, years ahead.",
+  "Fishing families and port workers use tide tables to plan when boats can leave and enter harbour. A tide table is made by adding the Moon's pull to measured high and low water at each port.",
+  "Farmers in Kerala use njattuvela, the 27 periods of the year named by the Sun's star, to decide when to sow and plant. The monsoon is checked with the India Meteorological Department's forecast as well.",
+  "Astronomers print the time of every eclipse years ahead, so people can plan to watch safely with certified eclipse viewers and a grown-up."
  ],
  "spotted": [
   {

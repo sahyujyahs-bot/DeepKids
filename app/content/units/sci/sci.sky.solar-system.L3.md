@@ -1,9 +1,13 @@
 # The solar system: eight planets, one Sun, and Earth is one of them
 `sci.sky.solar-system.L3`
 
-**Summary.** Neptune goes round the same Sun as the Earth, so why is it so cold and dim there? In this lesson you will test how light spreads out with distance, line up the planets in a 3-metre model, and roll a marble to see what keeps a planet going round.
+**Summary.** Neptune goes round the same Sun as the Earth, so why is it so cold and dim there? In this lesson you will shine a torch on squared paper from near and from far. You will also line up the planets in a 3-metre model, and roll a marble to see what keeps a planet going round.
 
-**Intro.** *Stand in a sunny patch by a window and hold out your hand. Feel the warmth. That warmth came from the Sun. The same Sun is shining on seven other planets right now. Do they all feel the same warmth as your hand?* In this lesson you find out whether all the planets get the same warmth from the Sun. You meet the eight planets and learn that the Earth is one of them. With a phone torch and a sheet of squared paper, you measure how light spreads out as it travels. That test shows why Mercury is scorching and Neptune is freezing and dark. You also hear how Galileo looked at Venus through a telescope and found that not everything goes round the Earth.
+**Intro.** *Stand in a sunny patch by a window and hold out your hand. Feel the warmth. The same Sun shines on Neptune, the farthest planet. Yet on Neptune it is freezing cold, and noon is dim. Neptune is far away, but nothing stands in the way of the light, and none of it is used up on the journey. So why does sunlight get weaker the farther it travels?* In this lesson you meet the eight planets and learn that the Earth is one of them. You shine a phone torch on a sheet of squared paper in a dark room, from near and from far, and count what you see. You also hear how Galileo looked at Venus through a telescope and found that not everything goes round the Earth.
+
+**The big question, asked again at the end.** The same Sun shines on the Earth and on Neptune, and nothing stands in the way of its light. So why does sunlight get weaker the farther it travels, until Neptune is cold and dim?
+
+**The idea a true answer holds (only IAm sees this).** Nothing blocks the light, but it spreads out in all directions as it travels. Twice as far away, the same light covers four times the area, so each part gets a quarter as much. Neptune is about 30 times as far from the Sun as the Earth is. So Neptune gets about 900 times less sunlight, and it is very cold and dim there. Distance is not the whole story, because a planet's air matters too.
 
 ## Learning outcomes
 0. I can name the eight planets in order from the Sun, and say that the Earth is the third planet.
@@ -515,7 +519,7 @@ Ammamma smiled. 'Another bright dot. A blue one. Us.'
 2. (sort) Sort the planets into rocky planets and giant planets.  
    **Answer:** Mercury → Rocky planet; Jupiter → Giant planet; Venus → Rocky planet; Neptune → Giant planet; Earth → Rocky planet; Saturn → Giant planet; Mars → Rocky planet; Uranus → Giant planet. *Why:* The four nearest the Sun are small and rocky. The four furthest are giants made mostly of gas, or gas and ice. A strong answer notices that the two kinds are in two groups, not mixed up.
 3. (fill) A planetary system has one star at its centre, and planets, asteroids and comets go round it. Our star is the ____.  
-   **Answer:** Sun. *Why:* The Sun is the star at the centre of our planetary system. Every planet, asteroid and comet in our system goes round it.
+   **Answer:** ['Sun']. *Why:* The Sun is the star at the centre of our planetary system. Every planet, asteroid and comet in our system goes round it.
 4. (truefalse) The Earth is not a planet. Planets are the dots up in the sky.  
    **Answer:** False. *Why:* False. The Earth goes round the Sun, like the other seven planets, so it is a planet too. From Mars, the Earth looks like a bright dot in the sky. A strong answer says the Earth only looks different because we are standing on it.
 5. (write) A street lamp lights the road brightly right under it. A few steps away, the road is much dimmer. The lamp is the same. Use what you learned in the torch test to explain why.  

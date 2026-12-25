@@ -1735,7 +1735,7 @@
     {
      "t": "fill",
      "p": "A swing goes back and ___.",
-     "a": "forth",
+     "a": ["forth"],
      "why": "A swing goes one way, then back the other way, again and again: back and forth."
     },
     {

@@ -1819,7 +1819,7 @@
     {
      "t": "fill",
      "p": "A place where two bones meet, so the body can bend, is called a ________.",
-     "a": "joint",
+     "a": ["joint"],
      "why": "Your knee, elbow and ankle are joints. A frog's long back legs bend at three joints, so they fold up small."
     },
     {
@@ -1946,7 +1946,7 @@
     {
      "t": "fill",
      "p": "A cow has no top front teeth. Instead she has a hard ________ of gum.",
-     "a": "pad",
+     "a": ["pad"],
      "why": "A cow holds grass between her bottom front teeth and the hard pad of gum on top, then tears the grass off."
     },
     {
@@ -2088,7 +2088,7 @@
     {
      "t": "fill",
      "p": "An animal who eats both plants and other animals is called an ________.",
-     "a": "omnivore",
+     "a": ["omnivore"],
      "why": "Crows, sloth bears and most humans eat both plants and animals, so they are omnivores."
     },
     {

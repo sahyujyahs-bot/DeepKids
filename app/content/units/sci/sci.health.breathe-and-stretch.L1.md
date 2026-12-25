@@ -3,7 +3,11 @@
 
 **Summary.** Hold your breath and count. Very soon your body makes you breathe again. So who is in charge of your breath, you or your body? In this lesson you feel your breath go in and out, slow it down, and notice what changes inside you. You stretch like a cat and a cobra, measure how far you can reach, and meet yoga, kabaddi and other breath-and-stretch play from India.
 
-**Intro.** *Put one hand on your tummy and one hand on your chest. Sit still and do nothing at all. Which hand moves?* You did nothing, and still a hand moved. Air went into you and came out again. Your body did that by itself. Now take one big slow breath on purpose. This time you did it. Today you find out what breath and stretching do inside you, and why people in India have practised both for a very long time.
+**Intro.** *Take a big breath and hold it. Count slowly. Soon you just have to breathe again, even if you try hard not to. Now think of last night. You were fast asleep, and you went on breathing all night long. So who makes you breathe: you, or your body? Why do you think so?*  Today you find out what breath and stretching do inside you, and why people in India have practised both for a very long time.
+
+**The big question, asked again at the end.** You can hold your breath for a little while, and you breathe all night without trying. So who makes you breathe: you, or your body?
+
+**The idea a true answer holds (only IAm sees this).** Both do. Your body breathes by itself, even when you sleep or forget all about it. A small part at the bottom of your brain sends the signal for every breath. You can also step in for a short time, and breathe fast, breathe slowly or hold your breath. When you hold your breath too long, your body takes over again.
 
 ## Learning outcomes
 0. I can feel my breath go in and out, and show which parts of my body move.
@@ -355,7 +359,7 @@ Somewhere in the middle she stopped trying. She was asleep. And her breath went 
 ## Games
 ### g1 · By Myself, On Purpose, or Both? A card game (12 min)
 - **rules:** Lay the three mats on the floor.; Mix the cards and put them in a pile, with the words face up.; Take turns. Read the top card aloud and put it on the mat you think is right. Say why.; Another player can say 'I think it belongs on a different mat' and give a reason. The player may keep the card or move it.; Turn the card over and read the back. If the card is on the right mat, keep it. If not, put it on the right mat and nobody keeps it.; When all 12 cards are used, count your cards. The most cards wins. A tie is fine.; Playing alone, try to keep all 12.
-- **Printable cards: 12 cards to cut out:** Your heart beating (back: My body does it by itself. I cannot tell my heart to stop for a moment.); Digesting your dinner (back: My body does it by itself, inside, and I am not choosing it.); A hiccup (back: My body does it by itself. The diaphragm pulls down when I did not ask.); A sneeze (back: My body does it by itself. It comes when it comes.); A real yawn (back: My body does it by itself. Nobody is sure why.); Waving to a friend (back: I choose it, on purpose.); Kicking a ball (back: I choose it, on purpose.); Singing a song (back: I choose it, on purpose.); Breathing (back: Both. My body breathes while I sleep, and I can also slow it, speed it or hold it for a short time.); Blinking (back: Both. My eyes blink by themselves, and I can blink on purpose.); Stretching after waking (back: Both. My body stretches by itself after resting, and I can also stretch on purpose.); Swallowing (back: Both. I swallow by myself all day, and I can also swallow on purpose.)
+- **Printable cards: 12 cards to cut out:** Your heart beating (back: My body does it by itself. I cannot tell my heart to stop for a moment.) [picture]; Digesting your dinner (back: My body does it by itself, inside, and I am not choosing it.) [picture]; A hiccup (back: My body does it by itself. The diaphragm pulls down when I did not ask.) [picture]; A sneeze (back: My body does it by itself. It comes when it comes.) [picture]; A real yawn (back: My body does it by itself. Nobody is sure why.) [picture]; Waving to a friend (back: I choose it, on purpose.) [picture]; Kicking a ball (back: I choose it, on purpose.) [picture]; Singing a song (back: I choose it, on purpose.) [picture]; Breathing (back: Both. My body breathes while I sleep, and I can also slow it, speed it or hold it for a short time.) [picture]; Blinking (back: Both. My eyes blink by themselves, and I can blink on purpose.) [picture]; Stretching after waking (back: Both. My body stretches by itself after resting, and I can also stretch on purpose.) [picture]; Swallowing (back: Both. I swallow by myself all day, and I can also swallow on purpose.) [picture]
 - **Printable board: 3 sorting mats to draw or print:** My body does it by itself (draw a small sleeping face); I choose it, on purpose (draw a raised hand); Both (draw a sleeping face and a raised hand)
 - **s1 (2 min)**  
   *Parent does:* Cut out the cards and draw the three mats. Read the mats aloud.  
@@ -681,7 +685,7 @@ Somewhere in the middle she stopped trying. She was asleep. And her breath went 
 4. (match) Draw a line from each being to its pose.  
    **Answer:** Tree → Vrikshasana; Cobra → Bhujangasana; Cat → Marjariasana; Mountain → Tadasana. *Why:* Yoga poses are named after beings and places. The tree is Vrikshasana, the cobra is Bhujangasana, the cat is Marjariasana and the mountain is Tadasana.
 5. (fill) Fill the gap: When a stretch gives a sharp pain, you ____.  
-   **Answer:** stop. *Why:* A sharp pain is a message from the body. Ease off until it is only a gentle pull.
+   **Answer:** ['stop']. *Why:* A sharp pain is a message from the body. Ease off until it is only a gentle pull.
 6. (order) Put the steps of one stretch in order.  
    **Answer:** ['Reach slowly until you feel a gentle pull', 'Stay for three slow breaths', 'Come back slowly']. *Why:* You reach slowly first, so the pull stays gentle. Then you stay and breathe. Then you come back slowly, because a fast change can hurt.
 7. (write) Put a hand on your tummy and breathe slowly. Say what moves, and what you think moves it.  
@@ -705,7 +709,7 @@ Somewhere in the middle she stopped trying. She was asleep. And her breath went 
 3. (count) You take about 20 breaths each minute. How many breaths in 5 minutes?  
    **Answer:** 100. *Why:* 20 + 20 + 20 + 20 + 20 = 100. Five minutes of the same 20 gives 100 breaths.
 4. (fill) A hiccup is when the ____ pulls down by itself.  
-   **Answer:** diaphragm. *Why:* The diaphragm is the flat muscle under the lungs. A hiccup is it pulling down suddenly, when you did not ask.
+   **Answer:** ['diaphragm']. *Why:* The diaphragm is the flat muscle under the lungs. A hiccup is it pulling down suddenly, when you did not ask.
 5. (sort) Which ideas do scientists agree on, and which are still being worked out?  
    **Answer:** The heartbeat slows a little on the out-breath → Scientists agree; Why we yawn → Still being worked out; Why slow breathing leaves people calmer → Still being worked out; Muscles pull on bones to move us → Scientists agree. *Why:* Scientists agree on what happens in the body. They do not agree on why we yawn or why slow breathing often calms people.
 6. (write) Your friend says, 'Only people stretch.' What do you say back? Use an animal you know.  

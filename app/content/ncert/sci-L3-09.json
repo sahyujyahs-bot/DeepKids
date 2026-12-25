@@ -925,12 +925,7 @@
             {
               "t": "fill",
               "p": "The book says we should drink ____ to ____ glasses of water every day.",
-              "a": [
-                "6 to 8",
-                "6, 8",
-                "six to eight",
-                "6-8"
-              ]
+              "a": ["6", "8"]
             }
           ]
         ],

@@ -367,6 +367,23 @@ const lifeName = () =>
     .trim()
     .split(/\s+/)[0]
     .replace(/[^A-Za-z]/g, "");
+// Text without the child's name, for the AI: every question to it passes through here on its way out (callAI in
+// web/src/platform.js), so what a family types loses the name too. A short name, or one that is also a word of the lessons
+// ("Sky"), goes only when written with its capital letter
+function nameOut(text) {
+  const full = (S.child || "").trim(),
+    first = full.split(/\s+/)[0];
+  if (first.length < 2) return text;
+  const word = Object.values(DATA.units || {}).some((u) =>
+      u.title.toLowerCase().split(/\W+/).includes(first.toLowerCase()),
+    ),
+    names = [...new Set([full, first])].map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+")),
+    any = first.length > 3 && !word;
+  return String(text).replace(
+    new RegExp(`(?<![\\p{L}\\p{N}])(?:${names.join("|")})(?![\\p{L}\\p{N}])`, any ? "giu" : "gu"),
+    "the child",
+  );
+}
 // "She is interested in…", "loves…", "is into…": interests, kept per child, never on the calendar
 const INTEREST =
   /\b(?:interested in|loves?|likes?|enjoys?|is into|really into|fascinated by|obsessed with|curious about|crazy about|mad about)\s+(.+)/i;

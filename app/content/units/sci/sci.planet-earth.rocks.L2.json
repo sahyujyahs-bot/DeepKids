@@ -1430,7 +1430,7 @@
     {
      "t": "fill",
      "p": "Most rocks are made of tiny grains called ________.",
-     "a": "minerals",
+     "a": ["minerals"],
      "why": "Rocks are made of grains of minerals packed together, like the specks in granite."
     },
     {
@@ -1520,7 +1520,7 @@
     {
      "t": "fill",
      "p": "Pebbles and gravel for building are often dug out of river ________.",
-     "a": "beds",
+     "a": ["beds"],
      "why": "The river bed is the ground under the water. Rivers leave stones there, so they can be dug out."
     },
     {

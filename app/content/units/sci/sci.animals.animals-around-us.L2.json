@@ -2053,7 +2053,7 @@
     {
      "t": "fill",
      "p": "Animals with hair or fur, whose mothers feed them milk, are called ________.",
-     "a": "mammals",
+     "a": ["mammals"],
      "why": "Mammals have hair or fur, and mammal babies drink milk. Cows, dogs, bats and humans are mammals."
     },
     {
@@ -2135,7 +2135,7 @@
     {
      "t": "fill",
      "p": "A pet cannot find food at home. The family must give food and fresh ________ every day.",
-     "a": "water",
+     "a": ["water"],
      "why": "Every animal needs water. A pet depends on its family to give water, food and a clean place to sleep.",
      "art": "A girl filling a steel bowl with water for a dog at the door of a flat."
     },
@@ -2378,7 +2378,7 @@
     {
      "t": "fill",
      "p": "A spider has eight legs, so a spider is not an ________.",
-     "a": "insect",
+     "a": ["insect"],
      "why": "Every adult insect has six legs. Spiders have eight, so spiders are not insects."
     },
     {
@@ -2588,7 +2588,7 @@
     {
      "t": "fill",
      "p": "Your hair, your nails and a crow's feathers are all made of the same material, called ________.",
-     "a": "keratin",
+     "a": ["keratin"],
      "why": "Hair, nails, feathers, horns and the scales of snakes and lizards are all keratin, shaped in different ways."
     },
     {

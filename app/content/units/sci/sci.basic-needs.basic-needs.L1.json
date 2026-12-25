@@ -1805,7 +1805,7 @@
     {
      "t": "fill",
      "p": "Fill the gap: Wind is air that is ____.",
-     "a": "moving",
+     "a": ["moving"],
      "why": "Wind is moving air. We cannot see it, but we see what it moves, like the tissue flag."
     },
     {

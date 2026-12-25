@@ -29,11 +29,14 @@ node "$ROOT/app/tests/accounts.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/twodevices.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/synckeep.js"
 node "$ROOT/app/tests/money.mjs"
+node "$ROOT/app/tests/marking.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/keepcopy.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/synced.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/othertrack.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/newlooks.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/seg.js" http://127.0.0.1:8777/app.html
+for w in 360 820 1440; do W=$w node "$ROOT/app/tests/reach.js" http://127.0.0.1:8777/app.html; done
+W=320 node "$ROOT/app/tests/pagefit.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/sizes.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/wide.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/refresher.js" http://127.0.0.1:8777/app.html
@@ -86,8 +89,9 @@ node "$ROOT/app/tests/redraw.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/alive.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/learner.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/goals.js" http://127.0.0.1:8777/app.html
-[ -f "$ROOT/web/public/app.js" ] && node "$ROOT/web/tests/test_older_family.js" && node "$ROOT/web/tests/test_copy.js"
+[ -f "$ROOT/web/public/app.js" ] && node "$ROOT/web/tests/test_older_family.js" && node "$ROOT/web/tests/test_copy.js" && node "$ROOT/web/tests/test_name.js" && node "$ROOT/web/tests/test_guest.js"
 node "$ROOT/app/tests/families.js" http://127.0.0.1:8777/app.html
+U=http://127.0.0.1:8777/app.html node "$ROOT/app/tests/anyfamily.js" 7000 12
 node "$ROOT/app/tests/dayagree.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/planread.js" http://127.0.0.1:8777/app.html
 [ "$1" = snapshot ] && node "$ROOT/app/tests/snapshot.js" http://127.0.0.1:8777/app.html "${2:-$ROOT/app/tests/snapshots}"

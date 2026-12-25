@@ -1395,7 +1395,7 @@
     {
      "t": "fill",
      "p": "A newborn baby is about ___ centimetres long.",
-     "a": "50",
+     "a": ["50"],
      "why": "Most newborn babies are about 50 centimetres long, a little less than two 30-centimetre school rulers laid end to end."
     },
     {
@@ -1500,7 +1500,7 @@
     {
      "t": "fill",
      "p": "A child grows about 6 centimetres in a year. In two years, that child grows about ___ centimetres.",
-     "a": "12",
+     "a": ["12"],
      "why": "6 centimetres and 6 centimetres make 12 centimetres."
     },
     {
@@ -1583,7 +1583,7 @@
     {
      "t": "truefalse",
      "p": "True or false: a person grows at exactly the same speed every year of their life.",
-     "a": "False",
+     "a": false,
      "why": "False. Babies grow fastest, children grow slowly and steadily, teenagers have a growth spurt, and adults do not grow taller."
     },
     {

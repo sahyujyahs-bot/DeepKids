@@ -1,9 +1,13 @@
 # Time: how we know it is passing, and how clocks and calendars count it
 `sci.space-time.time.L2`
 
-**Summary.** A spoonful of salt runs out of a paper cone in about the same time each go. Can that be a clock? In this lesson you will make a salt timer and test it, look for clues that time has passed, put events in order, and hunt the family calendar for how many dates today has.
+**Summary.** Can you make a clock out of salt and paper? In this lesson you will make a salt timer and test it, and look for clues that time has passed. You will put events in order, and hunt the family calendar for how many dates today has.
 
-**Intro.** *Close your eyes and sit still. Now open them. Did time pass? How do you know?* Most children say 'yes', and then find it hard to say how they know. Nobody can see or touch time. We notice it because things change: the fan turns, the light fades, you get hungry. In this lesson we look for clues that time has passed. Then we make a clock out of salt and paper, and test whether it keeps steady time.
+**Intro.** *Close your eyes and sit still for a little while. Now open them. You know that some time has passed. But you did not see time, hear it or touch it. So how do you know it passed? And how can a clock count something that nobody can see?*  In this lesson we look for clues that time has passed. Then we make a clock out of salt and paper, and test whether it keeps steady time.
+
+**The big question, asked again at the end.** Nobody can see time. So how do we know that time has passed, and how can a clock count it?
+
+**The idea a true answer holds (only IAm sees this).** We know time has passed when something changes: ice melts, the light at the window moves, you get hungry. A clock is anything that changes at a steady speed, with a way to count the change. In the salt timer the salt ran out steadily, so one spoonful took about the same time each try. People still argue about whether time would pass if nothing changed at all.
 
 ## Learning outcomes
 0. By the end I can put events in order, saying what came before and what came after.
@@ -209,7 +213,7 @@ The next evening, Kavya showed Arjun how to make the cone himself. 'Always one f
 ### g2 · Seconds, Minutes, Days or Years? a sorting race (15 min)
 - **rules:** Lay the four mats in a row, from Seconds to Months or years.; Mix the 12 cards and share them out.; Take turns. Put one card on the mat you think is right, and say why.; When all the cards are down, turn them over one by one to check.; Move any card that is on the wrong mat. Each card that was right scores one point.
 - **Printable board: 4 sorting mats to write on paper:** Seconds; Minutes; Hours or days; Months or years
-- **Printable cards: 12 how-long cards to cut out:** A blink (back: Seconds: less than one second.); A sneeze (back: Seconds: about one second.); Brushing your teeth well (back: Minutes: about 2 minutes.); Boiling an egg (back: Minutes: about 10 minutes.); A night's sleep for a child of 7 (back: Hours or days: about 9 to 12 hours.); Warm milk setting into curd (back: Hours or days: several hours, often overnight.); Moong seeds sprouting in a wet cloth (back: Hours or days: about one to two days.); The Moon going from full moon to the next full moon (back: Months or years: about a month, 29 and a half days.) [picture]; A baby growing inside the mother (back: Months or years: about 9 months.); The Earth going once round the Sun (back: Months or years: one year.) [picture]; Milk teeth falling out and grown-up teeth growing in (back: Months or years: about 6 years, from age 6 to 12.); Rice cooking in a pressure cooker (back: Minutes: about 10 to 20 minutes.)
+- **Printable cards: 12 how-long cards to cut out:** A blink (back: Seconds: less than one second.) [picture]; A sneeze (back: Seconds: about one second.) [picture]; Brushing your teeth well (back: Minutes: about 2 minutes.) [picture]; Boiling an egg (back: Minutes: about 10 minutes.) [picture]; A night's sleep for a child of 7 (back: Hours or days: about 9 to 12 hours.) [picture]; Warm milk setting into curd (back: Hours or days: several hours, often overnight.) [picture]; Moong seeds sprouting in a wet cloth (back: Hours or days: about one to two days.) [picture]; The Moon going from full moon to the next full moon (back: Months or years: about a month, 29 and a half days.) [picture]; A baby growing inside the mother (back: Months or years: about 9 months.) [picture]; The Earth going once round the Sun (back: Months or years: one year.) [picture]; Milk teeth falling out and grown-up teeth growing in (back: Months or years: about 6 years, from age 6 to 12.); Rice cooking in a pressure cooker (back: Minutes: about 10 to 20 minutes.) [picture]
 - **s1 (3 min)**  
   *Parent does:* 1. Write one heading on each of four sheets of paper: Seconds, Minutes, Hours or days, Months or years. 2. Cut out the 12 cards. 3. Lay the mats in a row, shortest time first.  
   *Parent says:* These mats go from very short times to very long times. Where would a blink go?  
@@ -468,7 +472,7 @@ The next evening, Kavya showed Arjun how to make the cone himself. 'Always one f
 5. (truefalse) A clock has time stored inside it.  
    **Answer:** False. *Why:* False. A clock holds something that changes steadily, like salt running or a crystal shaking. We count the change and call it time.
 6. (fill) The salt ran out at a ________ speed, so each spoonful took about the same time.  
-   **Answer:** steady. *Why:* Steady means the same speed all the way through. That is what makes the salt cone a clock.
+   **Answer:** ['steady']. *Why:* Steady means the same speed all the way through. That is what makes the salt cone a clock.
 7. (perspective) Two people, the first person and the second person, are talking about clocks.  
    **Answer:** A strong answer picks a side with a reason, for example: 'The second person, because my salt took 18 seconds every time.' Then it says what the first person has right: a wall clock is easier to read, and it can count a whole day.. *Why:* Both people see something true. A clock needs a steady change, which the salt has. Numbers and hands make a clock easier to read, but they are not what makes it a clock.
 8. (odd) Three of these can help you tell how much time has passed. Which one cannot?  
@@ -488,7 +492,7 @@ The next evening, Kavya showed Arjun how to make the cone himself. 'Always one f
 3. (truefalse) Every calendar used in India starts the new year on 1 January.  
    **Answer:** False. *Why:* False. The Tamil and Bengali new years come in the middle of April. The Islamic new year moves round the year, because it follows the Moon.
 4. (fill) There are ____ days in a week, and ____ hours in a day.  
-   **Answer:** 7, 24. *Why:* A week is 7 days. A day, one spin of the Earth, is counted as 24 hours.
+   **Answer:** ['7', '24']. *Why:* A week is 7 days. A day, one spin of the Earth, is counted as 24 hours.
 5. (write) Name two things that come round again, like Monday. Name two things that never come back.  
    **Answer:** For example: 'Monday and the rains come round again. Yesterday and my baby days never come back.'. *Why:* A strong answer separates things that repeat, like days and seasons, from changes that cannot be undone.
 6. (perspective) Two people, the first person and the second person, are arguing about time.  

@@ -1,9 +1,13 @@
 # Sun, Moon and stars: three sky rhythms that never fit together, and the festivals people built on them
 `sci.sky.sun-moon-stars.L4`
 
-**Summary.** Pongal comes on almost the same date every year, but Eid comes about 11 days earlier each year, and Diwali swings back and forth. Why? In this lesson you count the Moon's months along a year of squares and find that they do not fit. The day, the Moon's month and the year come from three separate movements, and people have joined them in different ways. You will learn to read a festival date as a message about the Sun, the Moon and the stars.
+**Summary.** Pongal comes on almost the same date every year, but Eid comes about 11 days earlier each year, and Diwali swings back and forth. Why? In this lesson you count the Moon's months along a year of squares, and see what you find. You sort festivals by the way their dates move, and learn how people in many lands have kept their calendars.
 
-**Intro.** *Ask the people at home: on what date was Diwali last year, and on what date is it this year? Now ask the same about Pongal or Makar Sankranti. One festival moved and the other stayed. Who decides?* Nobody in an office decides. Festival dates are read from the sky. Some follow the Sun, some follow the Moon, and some wait for both, with a star as well. The trouble is that the Sun's year and the Moon's months do not fit into each other. Today you will find the misfit yourself, with squared paper and a pencil, and then see what people all over the world did about it.
+**Intro.** *Ask the people at home: on what date was Diwali last year, and on what date is it this year? Now ask the same about Pongal or Makar Sankranti. Pongal comes on almost the same date every year. Diwali comes on a different date each year, sometimes weeks away from the last one. Why does one festival stay on its date, while the other moves?* Today you will count days and months on squared paper with a pencil, to find out for yourself. Then you will see how people all over the world have kept their calendars.
+
+**The big question, asked again at the end.** Pongal comes on almost the same date every year, but Diwali moves by weeks. Why?
+
+**The idea a true answer holds (only IAm sees this).** Pongal follows the Sun's year, so it comes on 14 or 15 January every year. Diwali follows the Moon's months, which come from a separate movement, the Moon going round the Earth. Twelve Moon months last about 354 days, about 11 days less than a year. So a Moon date comes earlier each year. Indian calendars add an extra month about every three years, so Diwali swings by weeks but stays in its season.
 
 ## Learning outcomes
 0. I can name the three rhythms of the sky, the day, the Moon's month and the year, and say which movement makes each one.
@@ -715,10 +719,10 @@ She looked at the cloud once more. Behind it the Moon had been going round all e
    **Answer:** She can steer by the band of stars alone. *Why:* Marie Dacke's team removed other cues and the beetles still kept straight, which shows the Milky Way is enough.
 
 ## Applications
-- {'text': "Families use the panchang to find festival dates. It is a table made from sums of the Sun's and the Moon's places, years ahead.", 'art': 'A family looking at a panchang on a table.'}
-- {'text': "Fishing families and port workers use tide tables to plan when boats can leave and enter harbour. A tide table is made by adding the Moon's pull to measured high and low water at each port.", 'art': 'A fishing boat leaving a harbour with a printed tide table pinned on the wall.'}
-- {'text': "Farmers in Kerala use njattuvela, the 27 periods of the year named by the Sun's star, to decide when to sow and plant. The monsoon is checked with the India Meteorological Department's forecast as well.", 'art': 'A Kerala farmer planting a pepper vine and a monsoon forecast on a phone.'}
-- {'text': 'Astronomers print the time of every eclipse years ahead, so people can plan to watch safely with certified eclipse viewers and a grown-up.', 'art': 'Children and a grown-up wearing eclipse viewers, looking up.'}
+- Families use the panchang to find festival dates. It is a table made from sums of the Sun's and the Moon's places, years ahead.
+- Fishing families and port workers use tide tables to plan when boats can leave and enter harbour. A tide table is made by adding the Moon's pull to measured high and low water at each port.
+- Farmers in Kerala use njattuvela, the 27 periods of the year named by the Sun's star, to decide when to sow and plant. The monsoon is checked with the India Meteorological Department's forecast as well.
+- Astronomers print the time of every eclipse years ahead, so people can plan to watch safely with certified eclipse viewers and a grown-up.
 
 ## Spotted around us
 - Look at the date line of a newspaper. Find the worldwide date, a Saka date or a regional date, and a Hijri date if there is one. Notice that they are different numbers for the same day.

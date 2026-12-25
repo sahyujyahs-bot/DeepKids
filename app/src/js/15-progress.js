@@ -1410,10 +1410,11 @@ function chScore(u) {
             }
           });
         else if (it.t === "fill")
-          [].concat(v).forEach((x, bi) => {
+          fillBoxes(it).forEach((A, bi) => {
+            const x = [].concat(v)[bi];
             if (!x) return;
             n++;
-            if (fillOk(x, [].concat(it.a[bi] ?? ""))) r++;
+            if (fillOk(x, A)) r++;
           });
       }),
     ),

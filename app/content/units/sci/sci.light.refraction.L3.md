@@ -3,7 +3,11 @@
 
 **Summary.** Why does a pencil in a glass of water look broken when it is really straight? In this lesson you will test whether the broken pencil is bent, find which water drop makes letters look biggest, and make a hidden coin appear.
 
-**Intro.** *Put a pencil in a glass of water and look at it from the side. It looks snapped in two at the water line. Pull it out. It is whole. Why does the pencil look broken in the water, when it is not?* About two thousand years ago, a Roman writer called Seneca noticed something odd. Small letters looked bigger and clearer when he read them through a glass ball filled with water. People who fish with spears know another puzzle. Fish are not quite where they look, and a spear thrown straight at them passes above them. In this lesson you will find out what happens to light at the edge of water and glass, and why it causes both of these surprises.
+**Intro.** *Put a pencil in a glass of water and look at it from the side. It looks snapped in two at the water line. Pull it out. It is whole. Why does the pencil look broken in the water, when it is not?* About two thousand years ago, a Roman writer called Seneca noticed something odd. Small letters looked bigger and clearer when he read them through a glass ball filled with water. People who fish with spears know another puzzle. Fish are not quite where they look, and a spear thrown straight at them passes above them. In this lesson you will find out why water and glass cause both of these surprises.
+
+**The big question, asked again at the end.** Why does a straight pencil look broken when it stands in a glass of water?
+
+**The idea a true answer holds (only IAm sees this).** The pencil is straight all the time, and a finger can feel that. Light from the part under water bends as it leaves the water and goes into the air. Light bends there because it travels more slowly in water than in air. Our eyes follow the light straight back, as if it had never turned. So we see the underwater part in a different place, and it does not line up with the top part.
 
 ## Learning outcomes
 0. I can say what refraction is: light bending as it goes from one see-through material into another, like from water into air.
