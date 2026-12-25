@@ -10,6 +10,21 @@ const chemRamp = (T, stops, v) => {
     [x1, c1] = stops[i];
   return new T.Color(c0).lerp(new T.Color(c1), Math.max(0, Math.min(1, (v - x0) / (x1 - x0))));
 };
+// a name tag that can change its words: it keeps the same size of letters whatever the length (chemRename)
+const chemName = (S, text, at, h = 0.45) => {
+  h *= 1.3;
+  const tag = life4Name(S, text, at, h);
+  tag.userData.h = h;
+  tag.userData.nominal = tag.scale.y;
+  return tag;
+};
+const chemRename = (tag, text) => {
+  const size = tag.userData.h * Math.max(1, text.length / 12.5),
+    k = tag.scale.y / tag.userData.nominal;
+  tag.scale.set(size * 8 * k, size * k, 1);
+  tag.userData.nominal = size;
+  tag.userData.set(text);
+};
 // a bench top under things, y = 0
 const chemBench = (S, w = 12, d = 8) => {
   const top = new S.T.Mesh(new S.T.BoxGeometry(w, 0.3, d), simMat(S.T, 0x7a5a3c, 0.9));
@@ -51,20 +66,20 @@ const CABBAGE = [
   [12, 0x7fc23a],
 ];
 const CABBAGE_LIQUIDS = [
-  ["Lemon", 2, "Lemon juice has a lot of acid. Cabbage water turns red."],
+  ["Lemon", 2, "Lemon juice is a strong acid. The cabbage water turns red."],
   ["Vinegar", 3, "Vinegar is an acid too. Pink-red."],
-  ["Curd", 4.5, "Curd is a weak acid (from the tiny living bacteria that made it). Purple-pink."],
+  ["Curd", 4.5, "Curd is a weak acid, made by tiny living bacteria. Purple-pink."],
   ["Water", 7, "Plain water is neither. The cabbage water stays violet."],
   ["Soda", 8.5, "Cooking soda in water is a weak base. Blue."],
-  ["Soap", 10, "Soap water is a base. Blue-green. Strong bases burn, so never test them by touch."],
+  ["Soap", 10, "Soap water is a base: blue-green. Strong bases burn, so never touch-test them."],
 ];
 SIMS["cabbage-colour-line"] = {
   title: "Colours of acids and bases",
   run(S) {
     const { T, scene, camera } = S,
-      spots = CABBAGE_LIQUIDS.map((_, i) => [(i % 3) * 2.3 - 2.3, 0, i < 3 ? -1.9 : 1.9]),
+      spots = CABBAGE_LIQUIDS.map((_, i) => [(i % 3) * 2.3 - 2.3, 0, i < 3 ? -2.3 : 2.3]),
       glasses = CABBAGE_LIQUIDS.map(() => chemGlass(T, 0.8, 1.7, 0x6a56d6, 0.7)),
-      tags = CABBAGE_LIQUIDS.map(() => S.label("", [0, 0, 0], 0.5));
+      tags = CABBAGE_LIQUIDS.map(() => chemName(S, "Vinegar · pH 3", [0, 0, 0], 0.5));
     let order = [0, 1, 2, 3, 4, 5], // order[slot] = which liquid stands there
       drops = 10,
       numbers = false,
@@ -75,7 +90,7 @@ SIMS["cabbage-colour-line"] = {
       g.glass.userData.i = i;
       scene.add(g.group);
     });
-    camera.position.set(0, 6.4, 9.6);
+    camera.position.set(0, 7.2, 11);
     S.orbit.target.set(0, 0.5, 0.3);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 14;
@@ -86,16 +101,16 @@ SIMS["cabbage-colour-line"] = {
           want = chemRamp(T, CABBAGE, ph);
         g.group.position.set(...spots[slot]);
         g.liquid.material.color.set(0x6a56d6).lerp(want, Math.min(1, drops / 4));
-        tags[li].position.set(spots[slot][0], 0.1, spots[slot][2] + 1.15);
-        tags[li].userData.set(numbers ? `${name} · pH ${ph}` : name);
+        tags[li].position.set(spots[slot][0], slot < 3 ? 2.2 : 0.2, spots[slot][2] + (slot < 3 ? 0 : 1.3));
+        chemRename(tags[li], numbers ? `${name} · pH ${ph}` : name);
       });
       const p = picked < 0 ? null : CABBAGE_LIQUIDS[picked];
       S.say(
-        (drops < 1 ? "Six glasses of plain red cabbage water. Add drops. " : "") +
-          (p
+        drops < 1
+          ? "Six glasses of plain cabbage water, no drops yet. Slide to add drops and watch the colours."
+          : p
             ? p[2]
-            : "Red cabbage water changes colour: red in acids, violet in water, blue and green in bases. Tap a glass.") +
-          " Never taste unknown liquids. The shade changes with the cabbage.",
+            : "Cabbage water goes red in acids, violet in water, blue-green in bases. Tap a glass.",
       );
     };
     S.slider("Drops added to each", [0, 10, 10, 1], "", (v) => ((drops = v), show()));
@@ -120,6 +135,7 @@ SIMS["cabbage-colour-line"] = {
       ],
     ]);
     S.toggle("Show pH numbers", false, (on) => ((numbers = on), show()));
+    life4Lift(S);
     atomTap(
       S,
       () => glasses.map((g) => g.glass),
@@ -169,7 +185,8 @@ SIMS["ph-ladder"] = {
         return m;
       }),
       pointer = new T.Mesh(new T.ConeGeometry(0.16, 0.34, 4), simMat(T, 0xffffff, 0.4)),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
+      pointTag = chemName(S, "You are here", [-0.9, 1, 0], 0.4),
+      dotTag = chemName(S, "Too few to see", [1.6, -0.55, 0.8], 0.42),
       mat = dots.material,
       m4 = new T.Matrix4();
     let ph = 3,
@@ -182,10 +199,12 @@ SIMS["ph-ladder"] = {
     dots.count = 0;
     dots.position.x = 1.6;
     scene.add(glass.group, dots, pointer);
-    S.label("pH 0 · acid", [-2.3, -0.6, 0], 0.35);
-    S.label("pH 14 · base", [-2.3, 4.15, 0], 0.35);
-    camera.position.set(0, 3.6, 11.5);
-    S.orbit.target.set(0, 1.5, 0);
+    chemName(S, "0 · acid", [-2.6, -0.7, 0], 0.4);
+    chemName(S, "14 · base", [-2.6, 4.35, 0], 0.4);
+    chemName(S, "pH ladder", [-2.6, 5.0, 0], 0.4);
+    chemName(S, "A glass of liquid", [1.6, 3.2, 0], 0.4);
+    camera.position.set(0, 3.8, 12.5);
+    S.orbit.target.set(0, 2.0, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 14;
     const fmt = (x) =>
@@ -205,21 +224,20 @@ SIMS["ph-ladder"] = {
       mat.color.set(acid ? 0xff5a4a : 0x4aa0ff);
       glass.liquid.material.color.set(chemRamp(T, UI, ph));
       pointer.position.set(-2.15, ph * 0.28 - 0.1, 0);
-      panel.set(
-        ph === 7
-          ? ["pH 7: neither", "the same as water"]
-          : [`pH ${ph}: ${acid ? "acid" : "base"}`, `${fmt(Math.pow(10, steps))} × ${acid ? "H⁺" : "OH⁻"} of water`],
+      pointTag.position.y = ph * 0.28 - 0.1;
+      chemRename(pointTag, `pH ${ph} · ${ph === 7 ? "neutral" : acid ? "acid" : "base"}`);
+      chemRename(
+        dotTag,
+        steps < 2
+          ? "Too few to see"
+          : steps > 5
+            ? `${acid ? "H⁺" : "OH⁻"}: far more!`
+            : `Dots: ${acid ? "H⁺" : "OH⁻"} bits`,
       );
       S.say(
-        (ph === 7
-          ? "Neutral. Hydrogen ions (H⁺) and their partners (OH⁻) are equal."
-          : `Every step is ten times: pH ${ph} has ${acid ? "H⁺" : "OH⁻"} ten times as many as one step nearer 7.`) +
-          (steps > 5
-            ? " Too many to draw: the real glass has far more."
-            : steps < 2
-              ? " Too few to draw, but never none."
-              : ` Each dot stands for many ions.`) +
-          ` Near here: ${near[1]}. The dots are much bigger than ions, and not to scale in number.`,
+        ph === 7
+          ? "pH 7 is neutral, like water: H⁺ and OH⁻ are equal. Slide to climb the ladder: ten times more each step."
+          : `pH ${ph} is ${acid ? "an acid" : "a base"}: ${fmt(Math.pow(10, steps))} times the ${acid ? "H⁺" : "OH⁻"} of water, ten times more each step. Like ${near[1]}. Dots are not to scale.`,
       );
     };
     S.frame((dt, t) => {
@@ -242,6 +260,7 @@ SIMS["ph-ladder"] = {
     ]);
     // the ladder rungs light up the one the glass sits on
     S.frame(() => rungs.forEach((m, k) => m.scale.setScalar(Math.abs(k - ph) < 0.5 ? 1.35 : 1)));
+    life4Lift(S);
   },
 };
 
@@ -270,15 +289,17 @@ SIMS["chain-length-ladder"] = {
       cMat = simMat(T, 0x5a6070, 0.4),
       hMat = simMat(T, 0xf4f4f4, 0.4),
       rod = simMat(T, 0xcfd6e4, 0.6),
-      name = S.label("", [-0.6, 3.4, 0], 0.55),
-      kindTag = S.label("", [3.5, 2.7, 0], 0.4);
+      name = chemName(S, "Heptane · 7 carbons", [-0.6, 4.1, 0], 0.55),
+      kindTag = chemName(S, "Jar: runny liquid", [3.3, 2.7, 0], 0.4);
+    chemName(S, "Carbon: grey", [-2.6, 3.0, 0], 0.4);
+    chemName(S, "Hydrogen: white", [0.2, 3.0, 0], 0.4);
     let n = 5,
       formula = false;
     S.ambient.intensity = 1.3;
     chemBench(S, 12, 5);
-    jar.group.position.set(3.5, 0, 0.4);
+    jar.group.position.set(3.3, 0, 0.4);
     scene.add(chain, jar.group, ...puffs);
-    camera.position.set(0, 2.6, 8.6);
+    camera.position.set(0, 2.6, 10.6);
     S.orbit.target.set(0.4, 1.3, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 14;
@@ -314,8 +335,8 @@ SIMS["chain-length-ladder"] = {
       chain.scale.setScalar(k);
       chain.position.set(-1.1, 1.5 - 1.2 * k, 0);
       const [state, why] = chainKind(n);
-      name.userData.set(n < 9 ? `${CHAIN_NAMES[n]} · ${n} carbon${n > 1 ? "s" : ""}` : `${n} carbons`);
-      kindTag.userData.set(state);
+      chemRename(name, n < 9 ? `${CHAIN_NAMES[n]} · ${n} carbon${n > 1 ? "s" : ""}` : `${n} carbons`);
+      chemRename(kindTag, `Jar: ${state}`);
       jarFill.visible = state !== "gas";
       jarFill.scale.set(
         state === "solid wax" ? 1 : 0.96,
@@ -325,14 +346,14 @@ SIMS["chain-length-ladder"] = {
       jarFill.material.color.set(state === "solid wax" ? 0xf3ead2 : n <= 8 ? 0xf2e6a0 : n <= 16 ? 0xe0b040 : 0xa8741c);
       puffs.forEach((m) => (m.visible = state === "gas"));
       S.say(
-        `${why}${formula ? ` Formula: C${n > 1 ? n : ""}H${2 * n + 2}.` : ""} Real fuels are mixes of many lengths, and the jar is a rough guide.`,
+        `${why}${formula ? ` Formula: C${n > 1 ? n : ""}H${2 * n + 2}.` : ""} Real fuels are mixes of many lengths.`,
       );
     };
     S.frame((dt, t) => {
       puffs.forEach((m, i) => {
         const w = S.calm ? 0 : t;
         m.position.set(
-          3.5 + Math.sin(w * 0.9 + i * 2.1) * 0.55,
+          3.3 + Math.sin(w * 0.9 + i * 2.1) * 0.55,
           0.3 + ((w * 0.35 + i * 0.13) % 1.4) + (S.calm ? i * 0.1 : 0),
           0.4 + Math.cos(w * 0.7 + i) * 0.55,
         );
@@ -340,6 +361,7 @@ SIMS["chain-length-ladder"] = {
     });
     S.slider("Carbons in the chain", [1, 30, 5, 1], "", (v) => ((n = v), draw()));
     S.toggle("Show the formula", false, (on) => ((formula = on), draw()));
+    life4Lift(S);
   },
 };
 
@@ -380,15 +402,18 @@ SIMS["hundred-grains-of-air"] = {
         C: new T.Color(0xffffff),
       },
       m4 = new T.Matrix4(),
-      panel = mechText(S, [0, 0, 0], 0.0105, 4, true),
-      tagC = S.label("", [0, 0, 0], 0.4);
+      tagC = chemName(S, "the one CO₂", [0, 0, 0], 0.4),
+      tagO = chemName(S, "Red: oxygen", [0, 3.3, 0], 0.4);
+    chemName(S, "Blue: nitrogen", [-3.3, 3.3, 0], 0.4);
+    chemName(S, "Green: argon", [3.3, 3.3, 0], 0.4);
+    chemName(S, "Box of air, not to scale", [0, -3.3, 0], 0.4);
     let n = 100,
       noOxygen = false,
       count = { N: 0, O: 0, Ar: 0, C: 0 };
     S.ambient.intensity = 1.3;
     scene.add(box, frame, grains);
     S.orbit.target.set(0, 0, 0);
-    camera.position.set(0, 1.5, 11);
+    camera.position.set(0, 1.5, 14);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 16;
     const fill = () => {
@@ -408,18 +433,13 @@ SIMS["hundred-grains-of-air"] = {
     const radius = () => (n <= 100 ? 0.2 : n <= 1000 ? 0.1 : 0.065);
     const show = () => {
       const left = noOxygen ? n - count.O : n;
-      panel.set([
-        `Grains: ${left}`,
-        `Nitrogen (blue): ${count.N}`,
-        `Oxygen (red): ${noOxygen ? 0 : count.O}`,
-        `Argon: ${count.Ar} · CO₂: ${count.C || "<1"}`,
-      ]);
-      tagC.userData.set(count.C ? "the one CO₂" : "");
+      tagO.visible = !noOxygen;
+      chemRename(tagC, count.C ? "the one CO₂" : "");
       S.say(
         (noOxygen
-          ? `Without the ${count.O} oxygen grains the rest cannot keep a fire burning, and we could not breathe it. `
-          : `About 4 grains in 5 are nitrogen and 1 in 5 is oxygen. Argon is under 1 in 100. CO₂ is about 1 grain in 2 500${n < 2400 ? ": too few for a whole grain here. Add more grains." : ": the white grain."} `) +
-          "Water vapour comes and goes with the weather (up to a few grains in 100): not drawn. Grains are much bigger than molecules.",
+          ? `${left} grains left. Without the ${count.O} oxygen grains, a fire would go out and we could not breathe.`
+          : `Of ${left} grains, about 4 in 5 are nitrogen and 1 in 5 oxygen. CO₂ is about 1 in 2 500${n < 2400 ? ": add more grains to see it" : ": the white grain"}.`) +
+          " Water vapour is not drawn.",
       );
     };
     S.frame((dt, t) => {
@@ -445,6 +465,7 @@ SIMS["hundred-grains-of-air"] = {
     });
     S.slider("Grains in the box", [100, 2500, 100, 100], "", (v) => ((n = v), fill()));
     S.toggle("Take out the oxygen", false, (on) => ((noOxygen = on), show()));
+    life4Lift(S);
   },
 };
 
@@ -487,9 +508,13 @@ SIMS["lemon-cell"] = {
       }),
       eMesh = new T.InstancedMesh(new T.SphereGeometry(0.075, 8, 6), new T.MeshBasicMaterial({ color: 0xffe14a }), 200),
       iMesh = new T.InstancedMesh(new T.SphereGeometry(0.11, 10, 8), new T.MeshBasicMaterial({ color: 0x57e08a }), 200),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
-      aTag = S.label("", [0, 0, 0], 0.4),
-      bTag = S.label("", [0, 0, 0], 0.4),
+      aTag = chemName(S, "Magnesium strip", [0, 0, 0], 0.42),
+      bTag = chemName(S, "Copper strip", [0, 0, 0], 0.42),
+      lemonTag = chemName(S, "Lemon (acid juice)", [0, 0, 0], 0.42),
+      wireTag = chemName(S, "Wire", [0, 0, 0], 0.42),
+      meterTag = chemName(S, "Meter: volts", [0, 0, 0], 0.42),
+      eTag = chemName(S, "Yellow: electrons", [0, 0, 0], 0.42),
+      iTag = chemName(S, "Green: ions", [0, 0, 0], 0.42),
       m4 = new T.Matrix4(),
       v3 = new T.Vector3();
     let pair = 0,
@@ -501,7 +526,6 @@ SIMS["lemon-cell"] = {
     S.ambient.intensity = 1.3;
     chemBench(S, 14, 6);
     scene.add(group, eMesh, iMesh);
-    S.orbit.target.set(0, 2.1, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 18;
     const wireOn = (pts) => {
@@ -583,15 +607,21 @@ SIMS["lemon-cell"] = {
       group.add(meter, needle);
       eMesh.count = eDots.length;
       iMesh.count = iDots.length;
-      camera.position.set(0, 4.6, 6 + n * 1.5);
-      aTag.position.set(xs[0] - 0.95, top + 0.5, 0.3);
-      bTag.position.set(xs[0] + 0.95, top + 0.5, 0.3);
-      aTag.userData.set(aName);
-      bTag.userData.set(bName);
-      panel.set([`${+volts.toFixed(1)} volts (about)`, `${n} lemon${n > 1 ? "s" : ""} · ${aName} + ${bName}`]);
+      // the view sits a little lower so the action is in the top of the picture, clear of the text
+      camera.position.set(0, 3.4, 9.5 + n * 1.5);
+      S.orbit.target.set(0, 0.9, 0);
+      aTag.position.set(xs[0] - 1.6, 2.0, 0.6);
+      bTag.position.set(xs[0] + 1.7, 2.0, 0.6);
+      lemonTag.position.set(xs[0], -0.55, 0.9);
+      wireTag.position.set(xs[0] - 1.3, 3.0, 0);
+      meterTag.position.set(0, 4.5, 0);
+      eTag.position.set(-3.0, 5.2, 0);
+      iTag.position.set(3.0, 5.2, 0);
+      chemRename(aTag, `${aName} strip`);
+      chemRename(bTag, `${bName} strip`);
       S.say(
         volts
-          ? `Yellow dots: electrons, only in the wire. Green dots: ions, only inside the lemon. ${aName} gives the electrons and is slowly used up. The lemon is only the path.${n > 1 ? " Cells in a row push harder." : ""}`
+          ? `About ${+volts.toFixed(1)} volts. ${aName} gives the electrons and is slowly used up. The lemon is only the path.${n > 1 ? " Lemons in a row push harder." : ""}`
           : "Two bits of the same metal give nothing, even in the lemon. The two metals must be different.",
       );
     };
@@ -632,10 +662,9 @@ SIMS["meeting-party"] = {
         new T.EdgesGeometry(new T.BoxGeometry(SIDE * 2, SIDE * 2, SIDE * 2)),
         new T.LineBasicMaterial({ color: 0x9fb4d8 }),
       ),
-      panel = mechText(S, [0, 0, 0], 0.0105, 4, true),
       graphLine = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0x35d070 })),
       graphFrame = new T.LineSegments(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0x9fb4d8 })),
-      graphTag = S.label("Product over time", [0, -3.45, 0], 0.4),
+      graphTag = chemName(S, "Green made, over time", [0, 4.5, 0], 0.4),
       m4 = new T.Matrix4(),
       ps = [];
     let each = 30,
@@ -648,10 +677,14 @@ SIMS["meeting-party"] = {
       graph = false;
     S.ambient.intensity = 1.3;
     scene.add(inst, box, graphLine, graphFrame);
-    camera.position.set(0, 1.2, 10.5);
-    S.orbit.target.set(0, -0.3, 0);
-    S.orbit.minDistance = 8;
-    S.orbit.maxDistance = 18;
+    camera.position.set(0, 1.6, 14);
+    S.orbit.target.set(0, 0.4, 0);
+    S.orbit.minDistance = 9;
+    S.orbit.maxDistance = 19;
+    chemName(S, "Blue particles", [-3.4, -3.3, 0], 0.4);
+    chemName(S, "Yellow particles", [0, -3.3, 0], 0.4);
+    chemName(S, "Green: made", [3.4, -3.3, 0], 0.4);
+    chemName(S, "Box (not to scale)", [0, 3.3, 0], 0.4);
     const speedOf = () => 0.4 + warm * 0.22; // the typical speed of a particle
     const fill = () => {
       ps.length = 0;
@@ -710,24 +743,18 @@ SIMS["meeting-party"] = {
     };
     const show = () => {
       const done = ps.filter((q) => q.k === 2).length / 2;
-      panel.set([
-        `Warmth ${warm} · ${each * 2} particles`,
-        `Meetings so far: ${meet}`,
-        `Hard enough: ${hit}`,
-        `Product: ${done} of ${each}`,
-      ]);
       S.say(
         done >= each
           ? "All used up. Press Refill to go again."
-          : "Blue and yellow react when they meet hard enough, and make green. Warmer means faster and more meetings. Few dots stand for very many.",
+          : `Blue and yellow make green when they meet hard enough. So far ${meet} meetings, ${hit} hard enough. Warmer means faster. Few dots stand for very many.`,
       );
       graphLine.visible = graphFrame.visible = graphTag.visible = graph;
       const pts = [];
-      series.forEach((y, i) => pts.push(-2.6 + (i / 79) * 5.2, -3.2 + y * 0.7 * 1.0, 0));
+      series.forEach((y, i) => pts.push(-2.6 + (i / 79) * 5.2, 3.8 + y * 0.7 * 1.0, 0));
       graphLine.geometry.setAttribute("position", new T.Float32BufferAttribute(pts, 3));
       graphFrame.geometry.setAttribute(
         "position",
-        new T.Float32BufferAttribute([-2.6, -3.2, 0, 2.6, -3.2, 0, -2.6, -3.2, 0, -2.6, -2.45, 0], 3),
+        new T.Float32BufferAttribute([-2.6, 3.8, 0, 2.6, 3.8, 0, -2.6, 3.8, 0, -2.6, 4.55, 0], 3),
       );
     };
     const draw = () => {
@@ -766,6 +793,7 @@ SIMS["meeting-party"] = {
       ]);
     S.buttons(rows);
     S.toggle("Show the graph", false, (on) => ((graph = on), show()));
+    life4Lift(S);
   },
 };
 
@@ -783,7 +811,6 @@ SIMS["powder-or-lump"] = {
       seeds = Array.from({ length: 96 }, () => [rnd() * 6.28, Math.sqrt(rnd()) * 1.5, rnd()]),
       outer = new T.Color(0xffc21a),
       inner = new T.Color(0x8a8f99),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
       m4 = new T.Matrix4();
     let p = 1,
       bubbles = 12;
@@ -793,11 +820,15 @@ SIMS["powder-or-lump"] = {
     jar.liquid.material.opacity = 0.35;
     jar.liquid.material.depthWrite = false;
     scene.add(jar.group, cubes, fizz);
-    S.label("Chalk in vinegar", [0, 4.5, 0], 0.45);
-    camera.position.set(0, 3.8, 10);
-    S.orbit.target.set(0, 1.6, 0);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 15;
+    chemName(S, "Chalk in vinegar", [0, 4.7, 0], 0.45);
+    chemName(S, "Vinegar", [-3, 3.1, 1.5], 0.45);
+    chemName(S, "Fizz bubbles", [3, 3.1, 1.5], 0.45);
+    chemName(S, "Yellow: outside", [-2, -0.7, 2.6], 0.45);
+    chemName(S, "Grey: inside", [2, -0.7, 2.6], 0.45);
+    camera.position.set(0, 4, 12.5);
+    S.orbit.target.set(0, 1.9, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 16;
     const cut = () => {
       const n = BIG / p;
       let k = 0;
@@ -814,9 +845,10 @@ SIMS["powder-or-lump"] = {
       cubes.instanceMatrix.needsUpdate = cubes.instanceColor.needsUpdate = true;
       bubbles = 12 * p;
       fizz.count = bubbles;
-      panel.set([`${p ** 3} piece${p > 1 ? "s" : ""}`, `Outside: ${p}× as much`, `Fizz: ${p}× as fast`]);
       S.say(
-        "Yellow cubes touch the vinegar. Grey ones are hidden inside. Same chalk, but cut small there is more outside, so the fizz is faster. Each cube stands for a great many particles.",
+        p === 1
+          ? "One whole lump: only the yellow outside touches the vinegar. Cut it and watch the fizz."
+          : `${p ** 3} pieces of the same chalk: ${p} times as much outside, so the fizz is ${p} times as fast. Each cube stands for very many particles.`,
       );
     };
     S.frame((dt, t) => {
@@ -829,6 +861,7 @@ SIMS["powder-or-lump"] = {
       fizz.instanceMatrix.needsUpdate = true;
     });
     S.slider("Cuts", [0, 3, 0, 1], "", (v) => ((p = 2 ** v), cut()));
+    life4Lift(S);
   },
 };
 
@@ -845,10 +878,10 @@ SIMS["energy-hill"] = {
         new T.MeshBasicMaterial({ color: 0xff6a2a, transparent: true, opacity: 0.35, depthWrite: false }),
       ),
       level = new T.Mesh(new T.BoxGeometry(8.6, 0.03, 0.05), new T.MeshBasicMaterial({ color: 0xffffff })),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
-      sayTag = S.label("", [0, 0, 0], 0.4),
-      hillTag = S.label("Hill", [0, 0, 0], 0.4),
-      hillTagDone = S.label("Energy ↑", [-3.9, 1.5, 0], 0.4);
+      sayTag = chemName(S, "takes in heat", [0, 0, 0], 0.4),
+      hillTag = chemName(S, "Energy hill (not real)", [0, 0, 0], 0.4),
+      marbleTag = chemName(S, "Marble", [0, 0, 0], 0.4),
+      levelTag = chemName(S, "Start level", [0, 0, 0], 0.4);
     let end = -1.2,
       cat = false,
       push = 2.5,
@@ -858,12 +891,13 @@ SIMS["energy-hill"] = {
       glowT = 0;
     S.ambient.intensity = 1.3;
     scene.add(land, marble, glow, level);
-    S.label("Reactants", [-3.2, -1.1, 0], 0.4);
-    S.label("Products", [3.2, -1.1, 0], 0.4);
-    camera.position.set(0, 1.2, 11);
-    S.orbit.target.set(0, 0.9, 0);
-    S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 15;
+    chemName(S, "Reactants", [-3.2, -1.1, 0], 0.4);
+    chemName(S, "Products", [3.2, -1.1, 0], 0.4);
+    chemName(S, "Energy ↑", [-3.9, 3.2, 0], 0.4);
+    camera.position.set(0, 1.5, 12.5);
+    S.orbit.target.set(0, 1.2, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 16;
     const top = () => (cat ? Math.max(1.3, Math.max(end, 0) + 0.5) : Math.max(2.6, Math.max(end, 0) + 0.9)),
       sm = (a) => {
         const u = Math.max(0, Math.min(1, (a + 2.5) / 5));
@@ -885,6 +919,7 @@ SIMS["energy-hill"] = {
       land.geometry = new T.ExtrudeGeometry(s, { depth: 1, bevelEnabled: false });
       land.position.z = -0.5;
       level.position.set(0, h(-3.2) + 0.02, 0.6);
+      levelTag.position.set(0, h(-3.2) - 0.55, 0.6);
     };
     const place = () => {
       const g = slope(x),
@@ -894,21 +929,16 @@ SIMS["energy-hill"] = {
     const show = () => {
       shape();
       hillTag.position.set(0, top() + 0.55, 0);
-      sayTag.userData.set(end < -0.05 ? "gives out heat" : end > 0.05 ? "takes in heat" : "no change");
+      chemRename(sayTag, end < -0.05 ? "gives out heat" : end > 0.05 ? "takes in heat" : "no change");
       sayTag.position.set(3.2, Math.max(end, 0) + 0.9, 0);
       glow.material.color.set(end < 0 ? 0xff6a2a : 0x4aa8ff);
-      panel.set([
-        `Hill: ${+top().toFixed(1)} units`,
-        `Products vs start: ${end > 0 ? "+" : ""}${+end.toFixed(1)}`,
-        `Push: ${push}`,
-      ]);
       S.say(
         (end < 0
-          ? "The products sit lower than the start, so the reaction gives out heat (a hand-warmer)."
+          ? "Products sit lower than the start: heat is given out (a hand-warmer)."
           : end > 0
-            ? "The products sit higher, so the reaction takes in heat (a cold pack)."
+            ? "Products sit higher than the start: heat is taken in (a cold pack)."
             : "Same height before and after.") +
-          " Push the marble over the hill. A catalyst lowers the hill. The height is energy, not a real hill, and the numbers are made up.",
+          " Push the marble over the hill; a catalyst lowers it. Made-up numbers.",
       );
     };
     const start = () => {
@@ -933,6 +963,7 @@ SIMS["energy-hill"] = {
       glow.position.set(3.2, h(3.2) + 0.2, 0.2);
       glow.scale.setScalar(0.01 + glowT * 1.1);
       place();
+      marbleTag.position.set(marble.position.x, marble.position.y + 0.6, 0.2);
     });
     S.slider("Products' energy", [-2, 1.5, -1.2, 0.1], "", (val) => ((end = val), show(), place()));
     S.slider("Push", [0, 5, 2.5, 0.25], "", (val) => ((push = val), show()));
@@ -948,7 +979,7 @@ SIMS["energy-hill"] = {
       ["Back to start", start],
     ]);
     S.toggle("Catalyst", false, (on) => ((cat = on), show(), place()));
-    void hillTagDone;
+    life4Lift(S);
   },
 };
 
@@ -1023,35 +1054,40 @@ SIMS["fire-triangle"] = {
         scene.add(m);
         return m;
       }),
-      tags = corners.map(([cx, cy], i) => S.label(names[i], [cx * 1.35, cy + (i === 2 ? 0.5 : -0.5), 0], 0.45)),
+      tags = corners.map(([cx, cy], i) =>
+        chemName(S, `No ${names[i].toLowerCase()}!`, [cx * 1.35, cy + (i === 2 ? 0.5 : -0.5), 0], 0.45),
+      ),
+      smokeTag = chemName(S, "Smoke", [-1.7, 1.5, 0], 0.45),
       level = [80, 80, 80],
       sliders = [];
     S.ambient.intensity = 1.2;
     chemBench(S, 8, 5);
     scene.add(flame);
-    camera.position.set(0, 3.2, 9);
-    S.orbit.target.set(0, 2.4, 0);
-    S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 15;
+    chemName(S, "Logs (fuel)", [0, -0.5, 1.3], 0.45);
+    chemName(S, "Fire triangle", [0, 3.7, 0], 0.45);
+    const flameTag = chemName(S, "Flame", [1.6, 1.4, 0], 0.45);
+    camera.position.set(0, 3.4, 11.5);
+    S.orbit.target.set(0, 2.6, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 16;
     const inten = () => Math.max(0, (Math.min(...level) - 12) / 68);
     const show = () => {
       const missing = level.findIndex((l) => l < 12),
         gone = missing >= 0;
       balls.forEach((m, i) => m.material.color.set(level[i] < 12 ? 0xe03a3a : 0x35d070));
       bars.forEach((m, i) => (m.visible = !gone || ![i, (i + 1) % 3].includes(missing)));
-      tags.forEach((t, i) => t.userData.set(level[i] < 12 ? `No ${names[i].toLowerCase()}!` : names[i]));
+      tags.forEach((t, i) => chemRename(t, level[i] < 12 ? `No ${names[i].toLowerCase()}!` : names[i]));
       logs.forEach((m) => m.scale.set(1, Math.max(0.05, level[0] / 100), 1));
       S.say(
-        (gone
-          ? `Out! There is no ${["fuel", "air", "heat"][missing]}. `
-          : "A fire needs all three: fuel to burn, air with oxygen, and heat. Take one away and it goes out. ") +
-          "Water cools, so it works on wood and paper. Never put water on burning oil: use a lid. It is only a picture, so never light fires to try this.",
+        gone
+          ? `Out! No ${["fuel", "air", "heat"][missing]}. Water cools wood and paper; on burning oil use a lid, never water.`
+          : "A fire needs all three: fuel, air with oxygen, and heat (green = there). Take one away and it goes out. Never light fires to try this.",
       );
     };
     S.frame((dt, t) => {
       const i = inten(),
         w = S.calm ? 0 : 1;
-      flame.visible = i > 0;
+      flame.visible = flameTag.visible = i > 0;
       cones.forEach((m, k) => {
         const f = 0.9 + 0.1 * Math.sin(t * (9 + k * 3) + k) * w;
         m.scale.set(
@@ -1065,7 +1101,7 @@ SIMS["fire-triangle"] = {
       flame.scale.setScalar(1.5);
       smoke.forEach((m, k) => {
         const on = i < 0.4 && level[0] > 12 && Math.min(level[1], level[2]) < 30 && i > 0;
-        m.visible = on;
+        m.visible = smokeTag.visible = on;
         m.position.set(Math.sin(t * 0.8 + k) * 0.3 * w, 1 + ((S.calm ? k / 8 : t * 0.25 + k / 8) % 1) * 2.2, 0);
       });
     });
@@ -1078,6 +1114,7 @@ SIMS["fire-triangle"] = {
       ["Take fuel", () => sliders[0].set(0)],
       ["Reset", () => sliders.forEach((s) => s.set(80))],
     ]);
+    life4Lift(S);
   },
 };
 
@@ -1092,16 +1129,20 @@ SIMS["starch-or-cellulose"] = {
       rod = simMat(T, 0xcfd6e4, 0.6),
       hb = simMat(T, 0x9fd0ff, 0.5),
       rnd = atomRnd(9),
-      name = S.label("", [0, 2.6, -1], 0.5);
+      name = chemName(S, "Cellulose: straight", [0, 2.9, 0], 0.5),
+      tieTag = chemName(S, "Blue lines: ties", [2.4, 2.2, 0], 0.45),
+      iodineTag = chemName(S, "Iodine", [-2.4, 2.2, 0], 0.45);
+    chemName(S, "Bead: one glucose", [-2.4, -2.1, 1], 0.45);
+    chemName(S, "Orange: side arm", [2.4, -2.1, 1], 0.45);
     let units = 16,
       starch = true,
       iodine = false;
     S.ambient.intensity = 1.3;
     scene.add(group);
-    camera.position.set(2, 6, 8.5);
-    S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 15;
+    camera.position.set(2, 6, 10);
+    S.orbit.target.set(0, 0.4, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 16;
     const add = (pts, ups, tint) => {
       pts.forEach((p, i) => {
         const b = new T.Mesh(bead, simMat(T, tint, 0.4)),
@@ -1159,17 +1200,19 @@ SIMS["starch-or-cellulose"] = {
           }
       }
       group.scale.setScalar(starch ? 1.5 : Math.min(1.1, 8.6 / (units * 0.5 + 0.5)));
-      name.userData.set(starch ? "Starch: a coil" : "Cellulose: straight");
+      chemRename(name, starch ? "Starch: a coil" : "Cellulose: straight");
+      tieTag.visible = !starch;
+      iodineTag.visible = iodine;
       S.say(
         (starch
-          ? "Glucose joined one way curls into a coil. Starch is a food store. "
-          : "Every second glucose is turned over, so the chain stays straight and lies beside others in a strong fibre: cotton, wood. ") +
+          ? "Glucose joined one way curls into a coil: starch, a food store. "
+          : "Every second glucose is turned over, so chains lie straight and strong side by side: cotton, wood. ") +
           (iodine
             ? starch
-              ? "Iodine (dark balls) slips into the coil and turns it blue-black. It is not joined, only tucked in. "
-              : "Iodine has no coil to slip into, so there is no blue-black. "
+              ? "Iodine slips into the coil: blue-black. "
+              : "Iodine finds no coil: no blue-black. "
             : "") +
-          "Beads stand for glucose rings. Real chains have hundreds to thousands.",
+          "Real chains are far longer.",
       );
     };
     S.slider("Glucose joined", [2, 20, 16, 1], "", (v) => ((units = v), draw()));
@@ -1178,5 +1221,6 @@ SIMS["starch-or-cellulose"] = {
       ["Cellulose", () => ((starch = false), draw())],
     ]);
     S.toggle("Add iodine", false, (on) => ((iodine = on), draw()));
+    life4Lift(S);
   },
 };
