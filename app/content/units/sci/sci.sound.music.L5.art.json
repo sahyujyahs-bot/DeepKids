@@ -381,6 +381,11 @@
    0.9533
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.sound.music.L5/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.4": {
   "src": "media/img/sci.sound.music.L5/spot.4.webp",
   "drawn": true,

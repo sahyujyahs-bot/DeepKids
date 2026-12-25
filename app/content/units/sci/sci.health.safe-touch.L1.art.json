@@ -504,6 +504,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.5": {
+  "src": "media/img/sci.health.safe-touch.L1/spot.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.376,
+  "crop": [
+   0.0384,
+   0.0,
+   0.9616,
+   0.9309
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.health.safe-touch.L1/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
