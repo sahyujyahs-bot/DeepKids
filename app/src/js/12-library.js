@@ -1160,7 +1160,7 @@ async function requestLesson(topic, lesson, subj, level) {
     await R.send({ topic, subj, level, lesson });
     S.askedLesson = { ...(S.askedLesson || {}), [topic.toLowerCase()]: today };
     commit();
-    toast("Thank you. DeepKids will write, review and send the full lesson within 48 hours", 4500);
+    toast("Thank you. DeepKids will write the full lesson and let you know", 4500);
     return true;
   } catch (e) {
     toast(e?.code === "rate_limited" ? e.message : "Couldn't send that just now. Please try again in a moment");
@@ -1662,6 +1662,7 @@ Object.assign(ACT, {
   },
   pin(b, e, a, k) {
     const s = b.dataset.s;
+    stepEnd(s);
     S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
     toast("That's up next");
     sheet.close();

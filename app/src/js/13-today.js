@@ -804,7 +804,7 @@ function viewToday() {
   if (!ui.tday || ui.tday === today) h += upCard() + weekNote() + mateCard();
   if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
-  h += linkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
+  h += findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
   h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}${offNote(today)}${shufRow(real)}`;
   if (lessonsDone || !real.length)

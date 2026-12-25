@@ -624,10 +624,26 @@
    0.9867
   ]
  },
+ "spot.4": {
+  "src": "media/img/sci.body.immune-system.L4/spot.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.5": {
   "src": "media/img/sci.body.immune-system.L4/spot.5.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
+ },
+ "spot.6": {
+  "src": "media/img/sci.body.immune-system.L4/spot.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.044,
+  "crop": [
+   0.0633,
+   0.0,
+   0.7812,
+   0.9974
+  ]
  },
  "story.0": {
   "src": "media/img/sci.body.immune-system.L4/story.0.webp",

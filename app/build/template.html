@@ -7574,13 +7574,40 @@ header.top #backTop {
   border-radius: var(--r-card);
   box-shadow: var(--shadow);
 }
-.fxlink {
-  position: relative;
+/* the free days left without signing in: at the top of Today, or (.over) at the foot of what a link opened */
+.signbar {
+  max-width: 560px;
+  margin: 0 auto 16px;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 12px 12px 16px;
+  background: var(--night);
+  color: #fff;
+  border-radius: var(--r-card);
+  box-shadow: var(--lift);
 }
-.fxlinkx {
-  position: absolute;
-  top: 4px;
-  right: 4px;
+.signbar.over {
+  position: fixed;
+  z-index: 60;
+  left: 12px;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0));
+  margin-bottom: 0;
+}
+.signbar :is(b, span) {
+  display: block;
+}
+.signbar span {
+  font-size: var(--fs-small);
+}
+.visitx {
+  border: 0;
+  background: none;
+  color: inherit;
+  width: 40px;
+  height: 40px;
 }
 .fxempty {
   overflow: hidden;
@@ -10589,13 +10616,13 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 0 16px;
   }
-  .wrap:has(> .todaygrid) > :is(.thero, .findbar, .todaygrid, .fxlink, .plannew, .sec:has(.weeknote .g3)) {
+  .wrap:has(> .todaygrid) > :is(.signbar, .thero, .findbar, .todaygrid, .plannew, .sec:has(.weeknote .g3)) {
     grid-column: 1 / -1;
   }
   .wrap:has(> .todaygrid) > .thero {
     min-height: 150px;
   }
-  .wrap:has(> .todaygrid) > :not(.thero, .findbar, .todaygrid, .fxlink, .plannew) {
+  .wrap:has(> .todaygrid) > :not(.signbar, .thero, .findbar, .todaygrid, .plannew) {
     order: 1;
   }
   .wrap > .todaygrid {
@@ -12447,6 +12474,10 @@ async function boot() {
       if (ls) S = { ...fresh(), ...JSON.parse(ls) };
     } catch (e) {}
   }
+  if (P?.visitor) {
+    ACC = "guest"; // linkOpen comes next
+    return;
+  }
   if (!ACC || S.setup) render();
   try {
     const [db, user] = await Promise.all([window.claude?.use?.("db"), window.claude?.use?.("user")]);
@@ -12483,6 +12514,11 @@ async function openAccount(acct, name) {
     const ls = lsGet(LSK());
     if (ls) local = JSON.parse(ls);
   } catch (e) {}
+  // with no family kept here, the copies it is compared with say nothing: what they hold was not removed, it was never here
+  [LSK_BASE(), LSK_SENT()].forEach((k) => {
+    delete noRoom[k];
+    if (!local?.setup) lsDel(k);
+  });
   // the first Google sign-in after using the app without one keeps the family made as a guest
   if (!local && acct.startsWith("g") && acct !== "guest") {
     const gs = lsGet(LSK_GUEST);
@@ -12511,8 +12547,10 @@ async function openAccount(acct, name) {
   if (DBR && (navigator.onLine || !S.setup)) {
     ui.acctLoading = !S.setup; // until the saved family arrives, don't show set-up
     try {
-      store = DBR.doc("data/users/" + UIDR + "/acct_" + acct);
-      const snap = await store.get();
+      // `store` is set only once the two copies are joined: what is done meanwhile is kept here, and is in S by then
+      const mine = DBR.doc("data/users/" + UIDR + "/acct_" + acct);
+      opening = mine;
+      const snap = await mine.get();
       const remote = snap.exists ? snap.data() : null;
       const ks = await DBR.doc("data/users/" + UIDR + "/session")
           .get()
@@ -12528,11 +12566,11 @@ async function openAccount(acct, name) {
       // a Google account that has no family yet brings in the families saved under the older phone-number screen, so
       // signing in again never starts a family afresh; the fullest family (old or new) is the base and the others merge
       // into it. An account that already has its own family never takes another log-in's family, whatever the session says
+      if (opening !== mine) return; // another log-in was opened meanwhile
       const hasOwn = [local, remote, legacy].some((x) => x?.setup),
         older = !known.adopted && !hasOwn && acct.startsWith("g") ? await olderFamilies(acct) : [];
       if (local) local = S; // with what was done while the account was opening
-      let m = joinFamily(baseGet(), local, remote?.setup !== undefined ? remote : null);
-      if (remote) baseKeep(JSON.stringify(remote)); // joined now: joining it again must change nothing
+      let m = joinFamily(agreedOn(remote), local, remote?.setup !== undefined ? remote : null);
       const more = [legacy, ...older]
         .filter((x) => x?.setup)
         .sort((a, b) => JSON.stringify(b).length - JSON.stringify(a).length);
@@ -12541,22 +12579,25 @@ async function openAccount(acct, name) {
       if (m) {
         S = { ...fresh(), ...m };
         ob = null;
+        keepHere();
       }
+      if (remote) copySet(LSK_BASE(), JSON.stringify(remote)); // joined now: joining it again must change nothing
       if (name && !S.parent?.name) S.parent = { ...(S.parent || {}), name };
       S.acct = acct;
       S.updatedAt = older.length ? Date.now() : Math.max(S.updatedAt || 0, 1);
-      await writeNow(remote);
-      await DBR.doc("data/users/" + UIDR + "/session").set({ acct, at: Date.now(), migrated: true, adopted: true });
-      unsub = store.onSnapshot(
-        (s) => {
-          const r = s.exists ? s.data() : null;
-          if (r && takeIn(r)) save(); // this device had something of its own: the account gets it too
-        },
+      store = mine;
+      opening = null;
+      // the older families are marked as brought in only once they are in this account
+      if (await writeNow(snap))
+        await DBR.doc("data/users/" + UIDR + "/session").set({ acct, at: Date.now(), migrated: true, adopted: true });
+      // news from another device: read again in turn with the saving, as this answer may already be older than what was sent since
+      unsub = mine.onSnapshot(
+        (s) => s.exists && (!s.at || atOf(s) !== seenAt) && writeNow(),
         () => {},
       );
     } catch (e) {
       console.warn("account sync failed", e);
-      store = null;
+      store = opening = null;
       syncMode = "device";
       setTimeout(backOnline, 15e3); // the connection may be back without the phone saying so
     }
@@ -12584,18 +12625,24 @@ async function olderFamilies(acct) {
   }
 }
 // wipes this log-in's family (plan, progress, classes, notes), so the welcome slides, sign-in and set-up can be tried afresh
+// true once this family is gone from the account too; if the account cannot be reached, nothing is deleted anywhere
 async function deleteProfile() {
-  const acct = ACC;
+  const acct = ACC,
+    was = S;
   clearTimeout(saveTimer);
-  padsHere().forEach((pad) => lsDel(padKey(pad)));
-  (S.work || []).forEach((w) => (isVoiceHere(w) ? voiceDel(w.id) : ASSETS?.delete(w.id).catch(() => {})));
-  S = fresh();
-  S.acct = acct;
-  S.updatedAt = Date.now();
+  S = { ...fresh(), acct, updatedAt: Date.now() };
+  if (DBR && !(store && (await writeNow()) && !S.setup)) {
+    clearTimeout(saveTimer);
+    S = was;
+    return false;
+  }
   lsSet(LSK(), JSON.stringify(S));
+  const { work = [] } = was;
+  padsHere().forEach((pad) => lsDel(padKey(pad)));
+  work.forEach((w) => (isVoiceHere(w) ? voiceDel(w.id) : ASSETS?.delete(w.id).catch(() => {})));
   lsDel("dk-backup-" + acct);
   lsSet("dk-known", JSON.stringify(JSON.parse(lsGet("dk-known") || "[]").filter((x) => x.acct !== acct)));
-  if (store) await writeNow().catch(() => {});
+  return true;
 }
 async function logout() {
   if (store) {
@@ -12626,22 +12673,46 @@ async function logout() {
   render();
 }
 let lastSaved = 0,
-  seenAt = ""; // when the account's copy was last written by this device
-function baseGet() {
+  opening = null, // the account being opened, until it is joined with what is on this device
+  seenAt = ""; // when the account's copy this device last read or wrote was written
+const atOf = (snap) => (snap.at ? new Date(snap.at).toISOString() : "");
+// The copies the family here is compared with (LSK_BASE, LSK_SENT) must never be newer than the family kept beside them: what
+// is missing here would look removed, and go from the account too. So when the phone has no room for the family as it is now,
+// they stay as they were with it, and the newer ones are held here only while the app is open
+const noRoom = {};
+let roomHere = true; // whether the family as it is now is kept on this phone
+const copyGet = (k) => {
   try {
-    return JSON.parse(lsGet(LSK_BASE()));
+    return JSON.parse(noRoom[k] ?? lsGet(k));
   } catch (e) {
     return null;
   }
+};
+function copySet(k, json) {
+  noRoom[k] = json;
+  if (!roomHere) return;
+  if (!json || !lsSet(k, json)) lsDel(k);
+  if (!json || lsGet(k)) delete noRoom[k];
 }
 // the copy on this phone; a phone with no room left says so, once each time the app is open
 let roomTold = false;
 function keepHere() {
+  if (VISIT) return;
   _answersBy = null;
   const body = JSON.stringify(keptS());
-  if (lsSet(LSK(), body)) return;
-  lsDel(LSK_BASE()); // the family itself comes before the copy it is compared with
-  if (lsSet(LSK(), body) || roomTold) return;
+  roomHere = lsSet(LSK(), body);
+  if (!roomHere) {
+    // the family itself comes before the copies it is compared with
+    const were = [LSK_BASE(), LSK_SENT()].map((k) => [k, lsGet(k)]);
+    were.forEach(([k]) => lsDel(k));
+    roomHere = lsSet(LSK(), body);
+    were.forEach(([k, v]) => {
+      noRoom[k] ??= v || "";
+      if (!roomHere && v) lsSet(k, v);
+    });
+  }
+  if (roomHere) Object.keys(noRoom).forEach((k) => copySet(k, noRoom[k]));
+  if (roomHere || roomTold) return;
   roomTold = true;
   toast(
     store
@@ -12650,37 +12721,66 @@ function keepHere() {
     9000,
   );
 }
-const baseKeep = (json) => lsSet(LSK_BASE(), json) || lsDel(LSK_BASE()); // no room: better no base than an old one
+// What this device sent waits here until the account has answered. The answer can be lost on the way, or the app closed first,
+// so each device leaves its mark in what it sends (S.marks): when the account's copy carries the mark of one of these, that one
+// did arrive, and both sides agree on it
+const LSK_SENT = () => LSK_BASE() + "-sent";
+const deviceId = () => lsGet("dk-device") || (lsSet("dk-device", newId()), lsGet("dk-device") || "one");
+const sentList = () => copyGet(LSK_SENT()) || [];
+// the newest few
+const sentKeep = (list) => copySet(LSK_SENT(), JSON.stringify(list.slice(-3)));
+function agreedOn(r) {
+  const base = copyGet(LSK_BASE()),
+    mark = (c) => c?.marks?.[deviceId()];
+  return mark(base) === mark(r) ? base : sentList().find((c) => mark(c) === mark(r)) || base;
+}
 // the account's copy joins what is on this device; true when this device had something the account does not
 function takeIn(r) {
   if (r.setup === undefined) return !sameData(r, S);
-  const m = joinFamily(baseGet(), S, r),
+  const m = joinFamily(agreedOn(r), S, r),
     news = !sameData(m, S);
-  baseKeep(JSON.stringify(r));
   if (news) {
     S = { ...fresh(), ...m };
     keepHere();
-    render();
   }
+  copySet(LSK_BASE(), JSON.stringify(r));
+  if (news) render();
   return !sameData(m, r);
 }
 // Every save to the account goes through here, one at a time. It reads the account first, so another device's work is joined
-// in and never written over. `known` is the account's copy when it was read a moment ago
+// in and never written over; when another device writes between the reading and the writing, the account says so ("conflict")
+// and this starts again. `known` is the account's copy when it was read a moment ago
 function writeNow(known) {
   const to = store,
+    once = async (known) => {
+      // nothing new in the account since this device last read or wrote it: no need to download the family again
+      const same = !known && seenAt && to.stamp && (await to.stamp()) === seenAt,
+        snap = known || (same ? { at: seenAt } : await to.get());
+      if (store !== to) return;
+      if (snap.exists && !takeIn(snap.data())) {
+        seenAt = atOf(snap);
+        return;
+      }
+      const at = new Date().toISOString();
+      S.marks = { ...S.marks, [deviceId()]: at };
+      const body = JSON.stringify(keptS());
+      sentKeep([...sentList(), JSON.parse(body)]);
+      await to.set(JSON.parse(body), { at, was: snap.at || "" });
+      if (store !== to) return;
+      seenAt = at;
+      copySet(LSK_BASE(), body);
+      copySet(LSK_SENT(), "");
+    },
     p = saving
       .then(async () => {
-        // nothing new in the account since this device last read or wrote it: no need to download the family again
-        const same = known === undefined && seenAt && to.stamp && (await to.stamp()) === seenAt,
-          snap = known === undefined && !same ? await to.get() : null,
-          r = snap ? (snap.exists ? snap.data() : null) : known;
-        if (store !== to) return;
-        if (r && !takeIn(r)) return;
-        const body = JSON.stringify(keptS());
-        const at = await to.set(JSON.parse(body));
-        if (store !== to) return;
-        seenAt = at || "";
-        baseKeep(body);
+        for (let tries = 0; ; tries++)
+          try {
+            return await once(tries ? undefined : known);
+          } catch (e) {
+            if (e?.code !== "conflict" || tries > 5) throw e;
+            seenAt = "";
+            sentKeep(sentList().slice(0, -1)); // this one was refused, so it never arrived
+          }
       })
       .then(
         () => {
@@ -12757,6 +12857,7 @@ function dataBox() {
   return `<p class="xs muted">One file with everything: your plan, progress, answers, routines and photos. Use it to keep a backup, or to move to the DeepKids website. <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a> · <a href="/terms.html" target="_blank" rel="noopener">Terms</a></p>
   <div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn soft sm" data-act="dexport" ${P ? "disabled" : ""}>${P?.what === "out" ? esc(P.msg) : "Save a copy"}</button><label class="btn line sm pointer">${P?.what === "in" ? esc(P.msg) : "Bring in a copy"}<input type="file" id="importFile" accept=".zip,.json,application/zip,application/json" hidden ${P ? "disabled" : ""}></label></div>`;
 }
+// the whole family as one file; true when it was made
 async function dataExport() {
   ui.dx = { what: "out", msg: "Packing…" };
   renderSheet();
@@ -12786,6 +12887,7 @@ async function dataExport() {
     renderSheet();
     await saveDoc(blob, name);
     if (miss) toast(`${miss} photo${miss > 1 ? "s" : ""} couldn't be added`);
+    return true;
   } catch (e) {
     ui.dx = null;
     renderSheet();
@@ -12828,7 +12930,10 @@ async function dataImport(file) {
       const Z = readZip(await file.arrayBuffer());
       data = JSON.parse(new TextDecoder().decode(Z["deepkids-data.json"]));
       for (const k in Z) if (k.startsWith("photos/")) photos[decodeURIComponent(k.slice(7))] = Z[k];
-    } else data = JSON.parse(await file.text());
+    } else {
+      data = JSON.parse(await file.text());
+      for (const k in data.photos) photos[k] = Uint8Array.from(atob(data.photos[k]), (c) => c.charCodeAt(0));
+    }
   } catch (e) {
     toast("That isn't a DeepKids file");
     return;
@@ -12840,14 +12945,11 @@ async function dataImport(file) {
   }
   if (
     !confirm(
-      `Bring in ${st.child || "this family"}'s data? It replaces what's on this device now. Your current data is kept as a backup file first.`,
+      `Bring in ${st.child || "this family"}'s data? It replaces what is here now, on all your devices.${S.setup ? " A copy of what is here now is saved as a file first." : ""}`,
     )
   )
     return;
-  try {
-    const bk = JSON.stringify({ app: "DeepKids", v: 1, exported: new Date().toISOString(), state: S });
-    lsSet("dk-backup-" + (ACC || "guest"), bk);
-  } catch (e) {}
+  if (S.setup && !(await dataExport())) return;
   ui.dx = { what: "in", msg: "Bringing it in…" };
   renderSheet();
   const W = st.work || [],
@@ -13028,6 +13130,8 @@ function stepDay(s, d) {
   S.step = { date: today, k: { ...k, [s]: d > 0 ? [...L, nx.k] : L.slice(0, -1) } };
   return true;
 }
+// what the family puts first comes first today too, not after a lesson Shuffle brought in earlier
+const stepEnd = (s) => S.step && delete S.step.k[s];
 // one button with two sides: back a step, and shuffle
 const shufBtn = (act, back, data = "") =>
   `<span class="shufcap"><button data-act="${act}" data-d="-1" ${data} aria-label="Shuffle back one step" title="Back one step" ${back ? "" : "disabled"}>${icon("back")}</button><button data-act="${act}" data-d="1" ${data}>${icon("shuffle")}Shuffle</button></span>`;
@@ -13355,14 +13459,15 @@ function sessionsLeft(u) {
   for (let n = nextPart(u, tot); n <= tot; n++) q.push({ u, n, tot });
   return q;
 }
-// every session still to come in a subject, in order
-const lessonQueue = (subj) => stepped(subj, pinOrder(subj, plannedUnits(subj).flatMap(sessionsLeft)));
-// the days those sessions fall on. `wk` is a learning goal that may use weekends for its own lessons, until its date
-function schedule(subj, limitDays = 420, fromTomorrow = false, queue = lessonQueue(subj), wk = goalWeekends()) {
+// every session still to come in a subject, in the plan's order, and the same with today's Shuffle in it
+const planQueue = (subj) => pinOrder(subj, plannedUnits(subj).flatMap(sessionsLeft));
+const lessonQueue = (subj) => stepped(subj, planQueue(subj));
+// the days those sessions fall on. Shuffle changes today only: the days after have the plan's own order again, where a lesson that was
+// shuffled in goes on tomorrow once it is begun. `wk` is a learning goal that may use weekends for its own lessons, until its date
+function schedule(subj, limitDays = 420, queue = planQueue(subj), wk = goalWeekends()) {
   const out = [];
   if (S.unschool) {
     // the board's own days first, then the rest of the plan, one a day
-    if (fromTomorrow) return schedule(subj, limitDays).filter((x) => x.date > today);
     const put = new Set();
     uwDays()
       .slice(0, limitDays)
@@ -13388,8 +13493,11 @@ function schedule(subj, limitDays = 420, fromTomorrow = false, queue = lessonQue
   for (let k = 0; k < limitDays && queue.length; k++) {
     const s = iso(d);
     const on = days.includes(d.getDay()) || (wk && isWeekend(s) && s <= wk.by && wk.ks.includes(queue[0].u.k));
-    if (on && !off[s] && !S.skips[s + "|" + subj] && !(s === today && (doneToday || fromTomorrow)))
+    if (on && !off[s] && !S.skips[s + "|" + subj] && !(s === today && doneToday)) {
+      if (s === today) queue = stepped(subj, queue);
       out.push({ date: s, subj, ...fxTake(queue, s) });
+      if (s === today && stepsOf(subj).length) queue = planAgain(subj, queue);
+    }
     d.setDate(d.getDate() + 1);
   }
   return out;
@@ -13403,6 +13511,14 @@ function pinOrder(s, q) {
     later = S.later?.[s] || [], // "Do later" holds for a started lesson too
     going = (x) => statusOf(x.u.k) === "learning" && !later.includes(x.u.k);
   return [...N, ...R.filter(going), ...readyFirst(R.filter((x) => !going(x)))];
+}
+// the plan's own order again for what is left after today's shuffled lesson
+function planAgain(s, q) {
+  const at = new Map(plannedUnits(s).map((u, i) => [u.k, i]));
+  return pinOrder(
+    s,
+    [...q].sort((a, b) => at.get(a.u.k) - at.get(b.u.k)),
+  );
 }
 // the lessons still to do in a subject, in the order they come up; lessonOrder has today's Shuffle in it too
 const lessonLine = (s) =>
@@ -13920,6 +14036,9 @@ function prepBlock(date, when) {
 }
 // gathering a thing takes about a minute; a lesson's brief takes three to read
 const prepMins = (its) => Math.max(5, Math.ceil(its.reduce((a, p) => a + (p.kind === "guide" ? 3 : 1), 0) / 5) * 5);
+// what the family chose to do on a day itself ("Do it now", "Tomorrow"), without what is finished or not for them
+const nowUnits = (date) =>
+  (S.now?.[date] || []).map(unitBy).filter((u) => u && !lessonDone(u.k) && !uxNo().includes(u.k.slice(5)));
 function lessonsOn(date) {
   const L = [];
   S.subjects.forEach((s) => {
@@ -13954,10 +14073,9 @@ function lessonsOn(date) {
   });
   // units the family chose to do now or tomorrow (S.now) go in front of the day's other lessons, which move later the same
   // day (past the end of the study day if need be); a unit already done that day is not added again
-  (S.now?.[date] || []).forEach((k) => {
-    const u = unitBy(k);
-    if (!u || rank[statusOf(k)] >= 2 || L.some((z) => z.u.k === k && z.done)) return;
-    const i = L.findIndex((z) => z.u.k === k),
+  nowUnits(date).forEach((u) => {
+    if (L.some((z) => z.u.k === u.k && z.done)) return;
+    const i = L.findIndex((z) => z.u.k === u.k),
       tot = sessionsFor(u),
       l = i >= 0 ? L.splice(i, 1)[0] : { s: u.subj, u, n: nextPart(u, tot), tot, bonus: true },
       at = L.findIndex((z) => !z.done);
@@ -14413,11 +14531,15 @@ const DAYMOVE = new Set(["lesson", "warm", "refresh", "paper", "exps", "mynote",
 let _planMemo = null;
 // the same, for any other figure a screen asks for many times: worked out once per drawn screen
 const drawnOnce = (key, work) => (_planMemo ? (key in _planMemo ? _planMemo[key] : (_planMemo[key] = work())) : work());
+// `date`'s day. Asked for outside a drawing (a tap on a tick), what it needs many times is still worked out only once
 function dayPlan(date) {
-  if (_planMemo?.[date]) return _planMemo[date];
-  const L = planFor(date);
-  if (_planMemo) _planMemo[date] = L;
-  return L;
+  if (_planMemo) return (_planMemo[date] ||= planFor(date));
+  _planMemo = {};
+  try {
+    return planFor(date);
+  } finally {
+    _planMemo = null;
+  }
 }
 function planFor(date) {
   const L = buildDayPlan(date);
@@ -17289,6 +17411,7 @@ Object.assign(ACT, {
   },
   qnext(b, e, a, k) {
     const s = b.dataset.s;
+    stepEnd(s);
     S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
     S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
     sfx("ok");
@@ -20700,6 +20823,7 @@ function fxShow(html) {
     } else d.showModal();
   }
   iamFollow();
+  if (VISIT) visitCheck(); // the new page took the bar with it
   return d;
 }
 // scroll to a card or a part, gently unless the family has asked their device for less motion
@@ -21498,7 +21622,7 @@ const fxHere = () => (FXSI >= 0 ? FXALL?.sections?.[FXSI] || null : null);
 async function fxOpen(id, straightIn, from, part, sec) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
-  if (linkKey() === "unit|" + id) linkDone();
+  if (ui.visitAt && ui.visitAt !== "unit|" + id) return visitLeave();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
   const pic = document.getElementById("fxDlg")?.open ? null : growFrom();
   let u;
@@ -22601,7 +22725,7 @@ function fxDaySteps(u, n) {
 const onBoardTrack = () => ["ncert", "cambridge", "nios"].includes(S.board);
 const onDkTrack = () => ["combined", "none"].includes(S.board);
 function dkUnitOpen(id) {
-  if (onDkTrack() || tab === "newunits") return true;
+  if (onDkTrack() || tab === "newunits" || S.linked?.[id]) return true;
   const B = boardsOn();
   return unitChapters(id).some((i) => B.includes(i.board));
 }
@@ -23692,9 +23816,13 @@ Object.assign(ACT, {
 });
 
 /* Interest lenses: things a child notices in something they love (badminton, cooking, music…), each with the unit that
-   explains it. lenses.json holds them. A lens is the family's when one of their interests names it. */
+   explains it. lenses.json holds them. A lens is the family's by interest
+   alone, never by level: it names the interests on our list it is for, and words find it for one a family typed. */
 const lensAll = () => DATA.lenses || [];
-const lensMine = () => lensAll().filter((L) => likesNow().some((x) => L.for.includes(x.t) || ixHas(x.t, L.match)));
+const lensMine = () =>
+  lensAll().filter((L) =>
+    likesNow().some((x) => L.for.includes(x.t) || (!DATA.interests?.[x.t] && ixHas(x.t, L.match))),
+  );
 const lensKey = (L, m) => `lens:${L.k}:${m.unit}`;
 // the unit a moment leads to: the child's level, or the nearest one we have
 function lensUnit(m) {
@@ -24965,7 +25093,7 @@ async function requestLesson(topic, lesson, subj, level) {
     await R.send({ topic, subj, level, lesson });
     S.askedLesson = { ...(S.askedLesson || {}), [topic.toLowerCase()]: today };
     commit();
-    toast("Thank you. DeepKids will write, review and send the full lesson within 48 hours", 4500);
+    toast("Thank you. DeepKids will write the full lesson and let you know", 4500);
     return true;
   } catch (e) {
     toast(e?.code === "rate_limited" ? e.message : "Couldn't send that just now. Please try again in a moment");
@@ -25467,6 +25595,7 @@ Object.assign(ACT, {
   },
   pin(b, e, a, k) {
     const s = b.dataset.s;
+    stepEnd(s);
     S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
     toast("That's up next");
     sheet.close();
@@ -25744,7 +25873,7 @@ function keyInfo(k) {
   }
   if (kind === "triv") {
     const P = (DATA.trivia || []).find((x) => x.k === rest),
-      l = P && (trivLevelFor(P, Math.min(5, Math.max(1, S.levels?.sci || 1))) || Object.keys(P.levels)[0]);
+      l = P && (trivLevelFor(P, ownLevel()) || Object.keys(P.levels)[0]);
     return P && { kind, title: P.name, sub: "Trivia", act: `data-act="trivgo" data-k="${esc(P.k)}" data-l="${l}"` };
   }
   return null;
@@ -26043,7 +26172,7 @@ function webAnswer(q) {
     : "";
 }
 // What to offer when what was typed has no perfect match: pages from the web (Brave, no AI), the IAm to talk it through,
-// a lesson written right now, or one DeepKids writes and sends within 48 hours. any = something already matched above.
+// a lesson written right now, or one DeepKids writes and sends later. any = something already matched above.
 function liveCard(q, any = false, ask = false) {
   if (ui.live?.q === q && !ui.live.err)
     return `<section class="card livewait">${iamFace("mini")}<div><b class="heading">Writing a lesson on “${esc(q)}”…</b><p class="xs muted">It is checked against our rules before you see it.</p><div class="lwlines"><i></i><i></i><i></i></div></div></section>`;
@@ -26058,8 +26187,8 @@ function liveCard(q, any = false, ask = false) {
     }${
       asked
         ? ""
-        : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free, in 48 hours</button>`
-    }</div>${asked ? `<p class="sm">You asked DeepKids to write this. The full lesson will come here within 48 hours.</p>` : ""}`,
+        : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free</button>`
+    }</div>${asked ? `<p class="sm">You asked DeepKids to write this. It will come here, and we will let you know.</p>` : ""}`,
     body = `${any || ask ? "" : `<p class="sm">Nothing on “${esc(q)}” yet.</p>`}${web ? webAnswer(q) : ""}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}${btns}`;
   return any
     ? `<details class="card moreopts"><summary class="sm"><b>Not quite what you wanted?</b></summary>${body}</details>`
@@ -26077,8 +26206,8 @@ function liveView(id) {
    <section class="sec"><section class="card"><b>${esc(l.indian.who)}</b><p class="sm">${esc(l.indian.what)}</p></section><section class="card"><b>${esc(l.underdog.who)}</b><p class="sm">${esc(l.underdog.what)}</p></section></section>
    <section class="card r-you tint">${
      L.requested
-       ? `<b class="heading">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here within 48 hours.</p>`
-       : `<b class="heading">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you within 48 hours.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
+       ? `<b class="heading">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here. We will let you know.</p>`
+       : `<b class="heading">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you here.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
    }${L.done ? "" : `<button class="btn sm soft" data-act="flivedone" data-id="${esc(L.id)}">I did it</button>`}</section>`;
 }
 Object.assign(ACT, {
@@ -27962,57 +28091,92 @@ const sheetShareKey = () => {
   return s.mode === "lens" ? "lens:" + s.k : s.mode === "why" ? "why:" + s.n : s.mode === "paper" ? "paper|" + s.p : "";
 };
 
-/* A visitor who came from a public page (/learn/...) gets what they were reading on top of Today until they open it or close
-   the card. platform.js keeps it on the device: a unit's id, or one of the keys above */
-function linkKey() {
-  try {
-    const v = localStorage.getItem("dk-from-unit") || "",
-      key = DATA.units?.[v] ? "unit|" + v : v;
-    return keyInfo(key) ? key : "";
-  } catch (e) {
-    return "";
+/* A link into the app (/?unit=<id> or /?open=<key>: from a public page, an email, a message) opens that very thing. platform.js
+   keeps it on the device as dk-from-unit, a unit's id or one of the keys above, so it outlasts the Google sign-in. It opens once
+   the family is loaded, or as soon as a new family finishes set-up; the walkthrough of Today waits until they come back to it.
+   Someone with no family here yet (not signed in, or not set up) is a visitor: they get that one thing in full, with a small bar
+   that asks them to sign in, and anything else in the app takes them to the sign-in or set-up. Nothing a visitor does is saved */
+let VISIT = false;
+const visitCame = () => sessionStorage.getItem("dk-link") === "in" && !!lsGet("dk-from-unit");
+// a stand-in family, so that every screen has one to draw for
+function visitStart() {
+  if (!visitCame() || (S.setup && !window.DK_PLATFORM?.visitor)) return;
+  VISIT = true;
+  unsub?.();
+  unsub = store = opening = null;
+  S = {
+    ...fresh(),
+    setup: true,
+    board: "combined",
+    age: 8,
+    subjects: ["sci"],
+    levels: { sci: 3 },
+    guide: { on: false },
+  };
+  ob = null;
+}
+// the thing stays theirs to open again after they join (dk-from-unit is kept)
+function visitLeave() {
+  sessionStorage.setItem("dk-link", "out");
+  location.reload();
+}
+// where the visitor is: a unit, or the place in the app with the page on top of it
+const visitAt = () =>
+  document.getElementById("fxDlg")?.open
+    ? "unit|" + FXU.id
+    : [tab, ui.strm, ui.strmOpen, isPage() ? sheetShareKey() || ui.sheet.mode : ""].join("/").replace(/\/+$/, "");
+// how many free days are left without signing in, and the way to sign in: over the linked thing, or at the top of Today
+function signBar(over) {
+  const P = window.DK_PLATFORM,
+    left = P?.guest && P.guestLeft(),
+    [title, line, label] = P?.guest
+      ? [`${left} free day${left === 1 ? "" : "s"} left`, "Sign in or sign up to keep going.", "Sign in"]
+      : ["Enjoying this?", "Make your child's plan. It takes a minute.", "Start"];
+  return `<aside class="signbar${over ? " over" : ""}"${over ? ' id="visitBar"' : ""}><div><b>${title}</b><span>${line}</span></div><button class="btn sm" data-act="${over ? "visitgo" : "signin"}">${label}</button>${over ? `<button class="visitx" data-act="visitx" aria-label="Close">${icon("close")}</button>` : ""}</aside>`;
+}
+// after every drawing: still at the linked thing (or inside it, a build of a linked stream)? The bar shows; anywhere else, they join
+function visitCheck() {
+  if (!ui.visitAt) return;
+  if (!(visitAt() + "/").startsWith(ui.visitAt + "/")) return visitLeave();
+  if (ui.visitShut) return;
+  const d = document.getElementById("fxDlg"),
+    bar = document.getElementById("visitBar") || htmlToEl(signBar(true)).firstElementChild;
+  bar.onclick = onAct; // it sits outside the parts of the page that listen for taps
+  (d?.open ? d : document.body).append(bar);
+}
+async function linkOpen() {
+  // the account may open during start-up or only after it (googleFamily): whichever ends last opens the link
+  if (!ui.booted || !ACC || ui.lgBusy) return;
+  visitStart();
+  const v = lsGet("dk-from-unit");
+  if (!v || !S.setup) return;
+  if (!VISIT) lsDel("dk-from-unit");
+  if (DATA.units?.[v]) {
+    (S.linked ||= {})[v] = today; // a Board family can open this one, and come back to it
+    save();
+    ui.linkGoing = true;
+    await fxOpen(v);
+    ui.linkGoing = false;
+  } else {
+    const at = keyInfo(v);
+    if (!at) return VISIT && visitLeave();
+    const go = htmlToEl(`<button ${at.act}></button>`).querySelector("button");
+    ACT[go.dataset.act](go, null, go.dataset.act, go.dataset.k);
   }
-}
-function linkDone() {
-  try {
-    localStorage.removeItem("dk-from-unit");
-  } catch (e) {}
-}
-function linkPic(key) {
-  const [kind, id] = key.split(/[:|]/);
-  if (kind === "make") return `media/stream/${id}.jpg`;
-  if (kind === "paper") return rsBy(id).cover.src;
-  if (kind === "stream") return strmAll(id)[0] ? `media/stream/${strmAll(id)[0].id}.jpg` : "media/ui/subj-sci.jpg";
-  return unitPic(
-    kind === "unit"
-      ? id
-      : kind === "why"
-        ? whyBy(id).u
-        : kind === "lens"
-          ? lensUnit(lensAll().find((L) => L.k === id).moments[0])
-          : Object.values(trivPack(id).levels)[0][0][0],
-  );
-}
-function linkCard() {
-  const key = linkKey();
-  if (!key) return "";
-  const unit = key.startsWith("unit|"),
-    started = unit && fxUnitSt(key) !== "none";
-  return `<section class="sec fxlink"><button class="fxcont" ${unit ? `data-act="fxopen" data-go="continue" data-u="${esc(key.slice(5))}"` : `data-act="linkopen" data-k="${esc(key)}"`}><img src="${esc(linkPic(key))}" alt=""><span><span class="xs muted">${started ? "Continue this lesson" : unit ? "From the lesson you were reading" : "From the page you were reading"}</span><b>${esc(keyInfo(key).title)}</b><span class="btn sm">${started ? "Continue" : unit ? "Start this lesson" : "Open"}</span></span></button><button class="iconbtn fxlinkx" data-act="linkx" aria-label="Close">${icon("close")}</button></section>`;
+  if (!VISIT) return;
+  ui.visitAt = visitAt();
+  visitCheck();
 }
 Object.assign(ACT, {
   share(b) {
     shareKey(b.dataset.k);
   },
-  // opens it the way its own button would
-  linkopen(b, e) {
-    const go = htmlToEl(`<button ${keyInfo(b.dataset.k).act}></button>`).querySelector("button");
-    linkDone();
-    ACT[go.dataset.act](go, e, go.dataset.act, go.dataset.k);
+  visitgo() {
+    visitLeave();
   },
-  linkx() {
-    linkDone();
-    render();
+  visitx() {
+    ui.visitShut = true;
+    document.getElementById("visitBar").remove();
   },
 });
 
@@ -29401,7 +29565,10 @@ const triedOut = (k) => !!(triedSt().done[k] || triedSt().no[k]);
 // under a thing to make or a lens moment: the button that says it was done, and the way to say "not for me"
 const triedRow = (k, name) =>
   `<div class="row triedrow">${doneBtn(triedDone(k), `data-act="tried" data-k="${esc(k)}"`)}${likeBtn(k, name, "inkheart")}${triedDone(k) ? "" : noBtn("triedno", `data-k="${esc(k)}"`, name)}</div>`;
-const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
+// the child's own level for Streams and Trivia, and the one chosen on the page
+const ownLevel = () => Math.min(5, Math.max(1, S.levels?.sci || 1));
+const strmLevel = () => ui.strmLvl || ownLevel();
+const strmGap = (B) => Math.abs(B.level - ownLevel());
 const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
 // the topic a unit sits in, as a thing to make names it ("sci.light")
 const strmTopic = (id) => id.split(".").slice(0, 2).join(".");
@@ -29456,15 +29623,16 @@ function strmOngoing(date) {
       }))
   );
 }
-// a few things to make that take days, not started yet, nearest the child's level, a different few each day
+// a few things to make that take days, not started yet, a different few each day: the child's level first, then the nearest
 function strmIdeas(n) {
-  const lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
-    L = strmItems()
-      .filter((B) => B.days && !trackSt()["make:" + B.id] && !triedOut("make:" + B.id))
-      .sort((a, b) => Math.abs(a.level - lv) - Math.abs(b.level - lv));
-  const pool = L.slice(0, 12),
-    at = uwSeed(dayNo) % Math.max(1, pool.length);
-  return [...pool.slice(at), ...pool.slice(0, at)].slice(0, n);
+  const L = strmItems().filter((B) => B.days && !trackSt()["make:" + B.id] && !triedOut("make:" + B.id));
+  return [0, 1, 2, 3, 4]
+    .flatMap((gap) => {
+      const T = L.filter((B) => strmGap(B) === gap),
+        at = uwSeed(dayNo) % Math.max(1, T.length);
+      return [...T.slice(at), ...T.slice(0, at)];
+    })
+    .slice(0, n);
 }
 const strmTrackCard = (B) =>
   B.days
@@ -30281,17 +30449,20 @@ function trivRound() {
 }
 const trivView = () => (ui.triv && ui.strmOpen === ui.triv.k ? trivRound() : trivList());
 // on Today: a round on something they like (any pack, for a child who likes trivia), with one question to taste. A pack
-// they have played right through at their level moves up a level, and one with nothing left is not offered
+// they have played right through at their level moves up a level, and one with nothing left is not offered; packs that still
+// have questions at the child's level come first
 function uwTrivia(day = dayNo) {
   const maps = intSt().map((x) => ixMap(x.t)),
     all = intSt().some((x) => x.t === "Trivia"),
-    lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
-    pool = (DATA.trivia || []).filter(
+    lv = ownLevel(),
+    fit = (DATA.trivia || []).filter(
       (P) =>
         !triedSt().no["triv:" + P.k] &&
         trivLevelFor(P, lv) &&
         (all || P.topics.some((t) => maps.some((m) => m.t.includes(t)))),
     ),
+    low = Math.min(...fit.map((P) => trivLevelFor(P, lv))),
+    pool = fit.filter((P) => trivLevelFor(P, lv) === low),
     k = uwStay(
       "trivia",
       day,
@@ -30308,7 +30479,7 @@ function uwTrivia(day = dayNo) {
     ? uwTried(
         "k-games",
         `data-act="trivgo" data-k="${P.k}" data-l="${l}"`,
-        `<span class="eyebrow">Trivia · Level ${l}</span><b>${esc(P.name)}</b><span class="sm muted">${esc(P.levels[l][uwSeed(day) % P.levels[l].length][1])}</span><span class="xs muted">${TRIVROUND} questions</span>`,
+        `<span class="eyebrow">Trivia · Level ${l}</span><b>${esc(P.name)}</b>${aboveTag(l, lv)}<span class="sm muted">${esc(P.levels[l][uwSeed(day) % P.levels[l].length][1])}</span><span class="xs muted">${TRIVROUND} questions</span>`,
         "triv:" + P.k,
       )
     : "";
@@ -30417,7 +30588,7 @@ Object.assign(ACT, {
 
 /* Big why questions: the questions children ask (the public "How and why" pages), each answered by one explanation of one
    unit, in the unit's own words, with the different views side by side. They sit in Streams and in Library next to Lens, and
-   come up in every search. DATA.why is [{ n, q, u (the unit), c (the explanation's name) }]. */
+   come up in every search. DATA.why is [{ n, q, u (the unit), c (the explanation's name), for (the interests it suits) }]. */
 const whyAll = () => DATA.why || [];
 const WHYCARD = {
   name: "Big why questions",
@@ -36575,6 +36746,7 @@ const UWDAYS = 14;
 function uwDays() {
   return drawnOnce("uwdays", () => {
     const St = uxSt(),
+      lv = S.levels?.sci || 3,
       { lists, ids, out } = uwLists(),
       fresh = (id) => DATA.units?.[id] && uwState(id) === "none" && !uwNo(id),
       whys = {},
@@ -36675,7 +36847,8 @@ function uwDays() {
     if (dayOff(today)) return [{ units: [] }, ...rest({ ...St.shown })];
     // today: what it already shows, or the day that Shuffle brought here
     const n = uwStep();
-    let now = St.board?.step === n && St.board;
+    // the cards on the board now, or those from before Shuffle when it goes all the way back; another level, chosen today, brings new ones
+    let now = [St.board, St.first].find((B) => B?.date === today && B.step === n && (B.lv || lv) === lv);
     if (now) {
       const seen = { ...St.shown };
       // one started somewhere else today takes the place of one not opened yet
@@ -36685,7 +36858,13 @@ function uwDays() {
           if (at >= 0 && !now.units.some((y) => y.id === x.id)) now.units[at] = x;
         });
       now.units = fill(
-        now.units.filter((x) => (fresh(x.id) || uwState(x.id) === "learning") && !uwNo(x.id)),
+        now.units.filter(
+          (x) =>
+            !uwNo(x.id) &&
+            (uwState(x.id) === "learning" ||
+              // one that came for an interest goes when the interest does
+              (fresh(x.id) && (!x.why || why(x.id) === x.why || first.includes(x.id)))),
+        ),
         seen,
         today,
       );
@@ -36706,9 +36885,10 @@ function uwDays() {
         for (let i = 0; i < n; i++) id = next(line, s2, addDays(today, i), []) || id;
         if (id) now.units = [now.units[0], { id, why: why(id) }];
       }
-      now = { date: today, step: n, ...now };
+      now = { date: today, step: n, lv, ...now };
     }
     St.board = now;
+    if (!n) St.first = now;
     const shown = { ...St.shown };
     [...now.units.map((x) => x.id), now.idea].forEach((id) => id && (shown[id] = today));
     return [now, ...rest(shown)];
@@ -36734,10 +36914,8 @@ const chosenRows = () =>
     );
 const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 // the tag on a unit from a level above the child's, wherever one is offered
-const highTag = (id) =>
-  +id.split(".L")[1] > (S.levels?.[id.split(".")[0]] || S.levels?.sci || 3)
-    ? `<span class="hightag">↑ Higher level</span>`
-    : "";
+const aboveTag = (level, own) => (level > own ? `<span class="hightag">↑ Higher level</span>` : "");
+const highTag = (id) => aboveTag(+id.split(".L")[1], S.levels?.[id.split(".")[0]] || S.levels?.sci || 3);
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
@@ -36804,28 +36982,17 @@ function uwBite() {
 // a Today card for a thing to make, a lens moment or a trivia round: tap to open it, or say it is not for them
 const uwTried = (cls, act, body, key) =>
   `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button>${uwTools(key, key, { like: key, ink: true })}</div>`;
-// the things to make that fit their interests (the streams interests.json names in st, or on the interests' topics) and are
-// neither made nor turned down: their level and the one below first, then one level up at a time, then the easier ones
+// the things to make for their interests (tagged in interests.json; for words a family typed, or a book or game at home, found
+// by its words) that are neither made nor turned down: the nearest level to the child's that has any left
 function uwMakePool() {
   const maps = likesNow().map((x) => ixMap(x.t)),
-    lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
     fit = strmItems().filter(
       (B) =>
         !triedOut("make:" + B.id) &&
-        maps.some(
-          (m) =>
-            m.st?.includes(strmOf(B).k) ||
-            B.topics.some((t) => m.t.includes(t.split(".")[1])) ||
-            (m.w.length && ixHas([B.name, B.idea].join(" "), m.w)),
-        ),
-    );
-  return (
-    [
-      fit.filter((B) => B.level === lv || B.level === lv - 1),
-      ...[1, 2, 3, 4].map((n) => fit.filter((B) => B.level === lv + n)),
-      fit.filter((B) => B.level < lv - 1),
-    ].find((T) => T.length) || []
-  );
+        maps.some((m) => (m.st ? m.st.includes(B.id) : m.w.length && ixHas(B.name + " " + B.idea, m.w))),
+    ),
+    gap = Math.min(...fit.map(strmGap));
+  return fit.filter((B) => strmGap(B) === gap);
 }
 // the one thing to make from Streams for a day, a different one each day; one that was shown and not made can come back
 const uwMakeId = (day = dayNo) =>
@@ -36840,7 +37007,7 @@ const uwMakeId = (day = dayNo) =>
         from = liked.length ? liked : pool;
       return from[uwSeed(day) % Math.max(1, from.length)]?.id;
     },
-    (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
+    (x) => !triedOut("make:" + x) && (justBegan("make:" + x) || uwMakePool().some((B) => B.id === x)),
   );
 function uwMake(day = dayNo) {
   const B = strmItems().find((x) => x.id === uwMakeId(day));
@@ -36848,12 +37015,12 @@ function uwMake(day = dayNo) {
     ? uwTried(
         "k-project",
         `data-act="strmopen" data-id="${esc(B.id)}"`,
-        `<span class="eyebrow">Streams › ${strmOf(B).name} › Level ${B.level}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
+        `<span class="eyebrow">Streams › ${strmOf(B).name} › Level ${B.level}</span><b>${esc(B.name)}</b>${aboveTag(B.level, ownLevel())}<span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
         "make:" + B.id,
       )
     : "";
 }
-// interests they might like next: the ones that share a topic or a stream with what they already like, and that have
+// interests they might like next: the ones that share a topic or a thing to make with what they already like, and that have
 // something to make or a lens waiting
 function intSuggest() {
   const mine = intSt().map((x) => x.t),
@@ -36862,7 +37029,7 @@ function intSuggest() {
       (m.t || []).filter((t) => maps.some((x) => x.t.includes(t))).length +
       (m.st || []).filter((k) => maps.some((x) => x.st?.includes(k))).length,
     fresh = (n, m) =>
-      (m.st || []).some((k) => strmAll(k).some((B) => !triedOut("make:" + B.id))) ||
+      (m.st || []).some((id) => !triedOut("make:" + id)) ||
       lensAll().some((L) => L.for.includes(n) && L.moments.some((mo) => !triedOut(lensKey(L, mo))));
   return Object.entries(DATA.interests || {})
     .filter(([n, m]) => !mine.includes(n) && fresh(n, m))
@@ -36871,10 +37038,16 @@ function intSuggest() {
     .slice(0, 4)
     .map((x) => x[0]);
 }
-// one big why question that fits what they like (an interest, or a book or game at home); the same one stays all day
+// one big why question made for one of their interests (its "for"), at any level; one the family typed, or a book or game at
+// home, is found by its words. The same one stays all day
 function uwWhy(day = dayNo) {
-  const words = likesNow().flatMap((x) => searchWords(x.t)),
-    L = whyAll().filter((x) => !triedOut("why:" + x.n) && words.some((w) => wordIn(x.q.toLowerCase(), w))),
+  const mine = likesNow().map((x) => x.t),
+    words = mine.filter((t) => !DATA.interests?.[t]).flatMap(searchWords),
+    L = whyAll().filter(
+      (x) =>
+        !triedOut("why:" + x.n) &&
+        (x.for.some((t) => mine.includes(t)) || words.some((w) => wordIn(x.q.toLowerCase(), w))),
+    ),
     n = uwStay(
       "why",
       day,
@@ -37005,7 +37178,7 @@ function unschoolToday() {
     habit = dayPlan(today).find((i) => i.kind === "habit");
   uxSt().seen = 1;
   save();
-  return `${linkCard()}${findBar()}${
+  return `${findBar()}${
     ui.uxFirst && !uwStep() && !off
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""
@@ -37879,7 +38052,7 @@ function viewToday() {
   if (!ui.tday || ui.tday === today) h += upCard() + weekNote() + mateCard();
   if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
-  h += linkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
+  h += findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
   h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}${offNote(today)}${shufRow(real)}`;
   if (lessonsDone || !real.length)
@@ -38364,10 +38537,10 @@ function goalDates(ks, wk, draft) {
   const left = ks.map(unitBy).filter((u) => u && !lessonDone(u.k));
   return [...new Set(left.map((u) => u.subj))].map((s) => {
     const mine = left.filter((u) => u.subj === s),
-      q = lessonQueue(s),
+      q = planQueue(s),
       queue = draft ? [...mine.flatMap(sessionsLeft), ...q.filter((x) => !ks.includes(x.u.k))] : q,
       need = mine.reduce((n, u) => n + sessionsLeft(u).length, 0),
-      dates = schedule(s, 900, false, queue, wk)
+      dates = schedule(s, 900, queue, wk)
         .filter((x) => ks.includes(x.u.k))
         .map((x) => x.date);
     return { s, need, dates };
@@ -38474,6 +38647,7 @@ function goalPlace(g) {
     const nx = S.next?.[s] || [];
     nx.forEach((k, i) => ks.includes(k) && (g.was[k] = nx[i + 1] || ""));
     ks.forEach((k) => planLesson(s, k));
+    stepEnd(s);
     S.next = { ...S.next, [s]: [...ks, ...nx.filter((k) => !ks.includes(k))] };
     S.later = { ...S.later, [s]: (S.later?.[s] || []).filter((k) => !ks.includes(k)) };
   });
@@ -39771,6 +39945,7 @@ function qPlace(s, k, where) {
       .map((z) => z.k)
       .filter((x) => !put.includes(x) && statusOf(x) === "learning"),
     last = where === "last";
+  if (where === "first") stepEnd(s);
   S.next = {
     ...S.next,
     [s]: last ? nx : where === "first" ? [...put, ...nx] : [...begun, ...put, ...nx.filter((x) => !begun.includes(x))],
@@ -40170,7 +40345,7 @@ function ideasHtml() {
     return strmIdeas(3)
       .map(
         (B) =>
-          `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(B.name)}</b><br><span class="xs muted">Streams › ${esc(strmOf(B).name)} · ${B.days} days</span></div><button class="btn sm line" data-act="strmtrack" data-id="${esc(B.id)}">Start</button></div>`,
+          `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(B.name)}</b> ${aboveTag(B.level, ownLevel())}<br><span class="xs muted">Streams › ${esc(strmOf(B).name)} · Level ${B.level} · ${B.days} days</span></div><button class="btn sm line" data-act="strmtrack" data-id="${esc(B.id)}">Start</button></div>`,
       )
       .join("");
   return trackIdeas(3)
@@ -40534,6 +40709,18 @@ function sessMap() {
       (by[x.date] = by[x.date] || []).push({ s: x.subj, t: chT(x.u), k: x.u.k, n: x.n, tot: x.tot }),
     ),
   );
+  // lessons the family chose for a day come first in it, as lessonsOn has them
+  Object.keys(S.now || {})
+    .filter((d) => d >= today)
+    .forEach((d) =>
+      nowUnits(d).forEach((u) => {
+        const L = (by[d] ||= []),
+          i = L.findIndex((x) => x.k === u.k),
+          tot = sessionsFor(u);
+        if (d === today && S.log.some((l) => l.date === d && l.key === u.k)) return;
+        L.unshift(i >= 0 ? L.splice(i, 1)[0] : { s: u.subj, t: chT(u), k: u.k, n: nextPart(u, tot), tot });
+      }),
+    );
   S.log.forEach((l) => {
     if (l.date <= today)
       (by[l.date] = by[l.date] || []).push({ s: l.subj, t: l.title, k: unitByK(l.key) && l.key, done: 1 });
@@ -44868,6 +45055,7 @@ Object.assign(ACT, {
   catchup(b, e, a, k) {
     const s = b.dataset.s,
       ks = b.dataset.ks.split("~");
+    stepEnd(s);
     S.next = { ...(S.next || {}), [s]: [...ks, ...((S.next || {})[s] || []).filter((x) => !ks.includes(x))] };
     sfx("ok");
     toast(ks.length > 1 ? `${ks.length} topics moved to the front of ${SUBJ[s]}` : "That's up next");
@@ -45223,6 +45411,7 @@ function googleFamily() {
       ui.lgBusy = false;
       tab = savedTab();
       render();
+      linkOpen();
     });
   }
   return true;
@@ -45643,6 +45832,7 @@ function obBuild(stay) {
       () => toast("Your plan is saved on this device only. Sign in any time from App settings to keep it safe.", 7000),
       f.n && f.need > f.have ? 9800 : 1800,
     );
+  linkOpen();
 }
 const FXPQ = {
   math: {
@@ -45900,6 +46090,10 @@ function billingView() {
   setSheetTitle("Plan and subscription");
   return billingBody();
 }
+const subGoesOn = () => {
+  const sub = window.DK_PLATFORM?.plus?.()?.subscription;
+  return ["active", "authenticated", "pending"].includes(sub?.status) && !sub.cancel_at_period_end;
+};
 // the whole plan, shown where it is wanted (Profile > Subscription): the free week, the plans with prices, credits, payments
 function billingBody() {
   const P = window.DK_PLATFORM?.plus?.();
@@ -48513,7 +48707,7 @@ const weekSay = () =>
     : `${weekHave.n} of ${weekHave.of} ${weekHave.of === 1 ? "lesson" : "lessons"} for the coming week ${weekHave.n === 1 ? "is" : "are"} on this device, with the pictures. They open without internet. Videos and IAm still need it.`;
 // back online: the account opens again if it could not be reached, and the week goes on
 function backOnline() {
-  if (ACC && DBR && !store && S?.setup) openAccount(ACC);
+  if (ACC && DBR && !store && !opening && S?.setup && !VISIT) openAccount(ACC);
   weekKeepSoon();
 }
 
@@ -48708,7 +48902,7 @@ const GUIDE = {
     [
       ".findbar",
       "Follow the plan, or follow your heart",
-      "Below is the day DeepKids planned. Or type any topic here, like volcanoes or fractions. Choose Do it now, Tomorrow or Later. If we don't have the lesson yet, we write it for you.",
+      "Below is the day DeepKids planned. Or type any topic here, like volcanoes or fractions. Choose Do it now, Tomorrow or Later. If we don't have the lesson yet, you can ask us to write it, free.",
     ],
     [".calhead", "Today's plan", "Everything planned for today, in time order. Use ‹ and › to look at other days."],
     [
@@ -48889,7 +49083,7 @@ const GUIDEPAGE = {
 };
 // the screen the parent is on, as a key of GUIDE
 function guideScreen() {
-  if (!S.setup || ob || sheet.open || document.getElementById("fxDlg")?.open) return "";
+  if (!S.setup || ob || ui.linkGoing || sheet.open || document.getElementById("fxDlg")?.open) return "";
   if (tab === "week" || tab === "journey") return tab + ":" + seg(tab);
   if (tab === "library") return "library:" + (ui.lt || "topics");
   if (tab === "stream") return ui.strm || ui.strmOpen ? "" : "stream";
@@ -48927,7 +49121,7 @@ function guideCheck() {
 function guideStart(key = guideScreen(), manual = true) {
   const page = manual || !S.guide?.seen?.[guidePage(key)];
   if (!key || guideScreen() !== key || !guideSteps(key, page).length || ui.guide) return;
-  if (!manual && (S.guide?.on === false || S.guide?.seen?.[key])) return;
+  if (!manual && (isPage() || S.guide?.on === false || S.guide?.seen?.[key])) return;
   ui.guide = { key, i: 0, page };
   guideShow();
 }
@@ -49251,7 +49445,7 @@ function delGrp() {
     "Delete this profile",
     "Start again from the welcome screens",
     ui.delAsk
-      ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes, notes, photos and drawings from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
+      ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes, notes, photos and drawings from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.${subGoesOn() ? " Your subscription goes on until you cancel it under Subscription." : ""}</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
       : `<p class="sm">Wipe this log-in's family and sign out, then try the welcome screens, sign-in and set-up from the start.</p><button class="btn line sm" data-act="delprofile">Delete this profile…</button>`,
     ui.delAsk,
   )}`;
@@ -49464,13 +49658,14 @@ function drawAll() {
   editBtn();
   requestAnimationFrame(initPads);
   try {
-    if (ACC) fxFab();
+    if (ACC && !VISIT) fxFab();
   } catch (e) {}
   try {
     fxWay();
   } catch (e) {}
   guideCheck();
   weekKeepSoon();
+  if (VISIT) visitCheck();
 }
 function renderMain() {
   if (tab === "today" && ui.lastTab && ui.lastTab !== "today") ui.tday = null;
@@ -49507,11 +49702,9 @@ function renderMain() {
     return;
   }
   if (!S.setup && !ob) return startOnboarding();
-  nav.hidden = !!ob;
-  document.getElementById("me").hidden = !!ob;
-  document.getElementById("remBtn").hidden = !!ob;
+  nav.hidden = document.getElementById("me").hidden = document.getElementById("remBtn").hidden = !!ob || VISIT;
   remDraw();
-  document.getElementById("guideBtn").hidden = !!ob;
+  document.getElementById("guideBtn").hidden = !!ob || VISIT;
   document.getElementById("snd").innerHTML = icon(soundOn ? "sound" : "mute");
   document.getElementById("snd").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
   document.getElementById("me").innerHTML = meAvatar();
@@ -49530,7 +49723,7 @@ function renderMain() {
   const vk = ob ? "ob" : tab,
     kept = ui.lastView === vk ? keepInputs(m) : null,
     page = ob || !isPage() ? vk : [vk, ui.sheet.mode, ui.sheet.k, ui.sheet.id].join(),
-    h = `<div class="wrap">${banner}${ob ? viewOnboarding() : isPage() ? pageView() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`;
+    h = `<div class="wrap">${banner}${tab === "today" && !ob && !isPage() && window.DK_PLATFORM?.guest && !VISIT ? signBar() : ""}${ob ? viewOnboarding() : isPage() ? pageView() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`;
   ui.lastView = vk;
   // the same screen again changes only where it differs; another screen is drawn whole
   if (ui.lastPage === page) redraw(m, h);
@@ -49663,7 +49856,11 @@ Object.assign(ACT, {
   },
   delprofileyes(b, e, a, k) {
     ui.delAsk = false;
-    deleteProfile().then(logOutNow);
+    deleteProfile().then((gone) => {
+      if (gone) return logOutNow();
+      toast("Couldn't reach your account, so nothing was deleted. Try again with internet.");
+      renderSheet();
+    });
   },
   seg(b, e, a, k) {
     navPush();
@@ -51001,6 +51198,8 @@ document.addEventListener("visibilitychange", tutVisible);
 tab = savedTab();
 boot().then(() => {
   signInReturn();
+  ui.booted = true;
+  linkOpen();
   pickerLost();
   newUnitsFromLink();
   loadReady();

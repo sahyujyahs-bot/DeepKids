@@ -405,6 +405,14 @@ for name, tags in json.load(open(os.path.join(APP, 'content', 'interest_units.js
     data['interests'][name]['u'] = list(dict.fromkeys(k for h in hits for k in h))
 untagged = set(SCI) - {k for m in data['interests'].values() for k in m.get('u', [])}
 if untagged: print('NO INTEREST: add these to app/content/interest_units.json:', ', '.join(sorted(untagged)))
+# the things to make each interest is served: st in interests.json names whole streams ("origami") or single activities
+# ("nature.sitspot"), and goes to the app as the ids of the activities
+MAKES = {f'{k}.{b["id"]}': b['id'] for k, B in data['stream'].items() for b in B}
+for name, m in data['interests'].items():
+    for t in m['st']: assert any((k + '.').startswith(t + '.') for k in MAKES), f'interests.json: "{t}" under {name} matches no activity'
+    m['st'] = [b for k, b in MAKES.items() if any((k + '.').startswith(t + '.') for t in m['st'])]
+untagged = set(MAKES.values()) - {b for m in data['interests'].values() for b in m['st']}
+if untagged: print('NO INTEREST: add these to st in app/content/interests.json:', ', '.join(sorted(untagged)))
 # Journeys (app/content/journeys/*.json): the deep, many-session version of a lens, in the app only (format: content/JOURNEYS.md)
 data['journeys'] = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(APP, 'content', 'journeys', '*.json')))]
 for J in data['journeys']:
@@ -423,7 +431,9 @@ for J in data['journeys']:
     assert moments, f"journey {J['id']} links to no unit"
     data['lenses'].append({'k': J['id'], 'name': J['name'], 'about': J['about'], 'for': J['for'], 'match': J['match'], 'moments': moments})
 # the "How and why" questions of the public pages (app/content/seo/howandwhy.json): each is answered by one explanation of one unit
-data['why'] = [{'n': x['n'], 'q': x['q'], 'u': x['unit'], 'c': x['concept']} for x in json.load(open(os.path.join(APP, 'content', 'seo', 'howandwhy.json')))]
+# and "for" names the interests it suits
+data['why'] = [{'n': x['n'], 'q': x['q'], 'u': x['unit'], 'c': x['concept'], 'for': x['for']} for x in json.load(open(os.path.join(APP, 'content', 'seo', 'howandwhy.json')))]
+for x in data['why']: assert x['for'] and all(i in data['interests'] for i in x['for']), f"why question {x['n']}: 'for' must name interests from interests.json"
 # good pages on other websites (app/content/web_picks.json), matched to lesson lines; a pick with no lesson in the app is dropped
 lines = {k.rsplit('.L', 1)[0] for k in data['units']}
 cfg = json.load(open(os.path.join(APP, 'content', 'web_picks.json')))

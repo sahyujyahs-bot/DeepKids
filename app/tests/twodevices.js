@@ -28,9 +28,10 @@ let n = 0;
   const device = async () => {
     const ctx = await b.newContext({ viewport: { width: 400, height: 860 } });
     await ctx.exposeFunction("dbGet", (path) => (path in db ? copy(db[path]) : null));
-    await ctx.exposeFunction("dbSet", (path, v) => {
+    await ctx.exposeFunction("dbSet", (path, v, { at = new Date(Date.now() + ++n).toISOString(), was } = {}) => {
+      if (was !== undefined && was !== (wrote[path] || "")) return "conflict";
       db[path] = copy(v);
-      return (wrote[path] = new Date(Date.now() + ++n).toISOString());
+      wrote[path] = at;
     });
     await ctx.exposeFunction("dbStamp", (path) => wrote[path] || "");
     await ctx.addInitScript(() => {
@@ -41,11 +42,11 @@ let n = 0;
         async get() {
           online();
           const v = await window.dbGet(path);
-          return { exists: !!v, data: () => v };
+          return { exists: !!v, data: () => v, at: await window.dbStamp(path) };
         },
-        async set(v) {
+        async set(v, opt) {
           online();
-          return window.dbSet(path, v);
+          if ((await window.dbSet(path, v, opt)) === "conflict") throw { code: "conflict" };
         },
         async stamp() {
           online();
@@ -167,6 +168,20 @@ let n = 0;
   await laptop.waitForTimeout(300);
   const L = db[PATH].likes;
   say(L["unit|train"] && L["unit|home"], "reopened after no internet", L);
+  // opened only to look, closed, and opened again: what the other device did meanwhile is not taken for something removed here
+  await laptop.goto(new global.URL("closed", URL).href);
+  await phone.evaluate(() => {
+    S.likes["unit|away"] = 1;
+    commit();
+    return saveNow();
+  });
+  for (let i = 0; i < 2; i++) {
+    await laptop.goto(URL);
+    await laptop.waitForFunction(() => syncMode === "account" && S.setup);
+    await laptop.waitForTimeout(300);
+    say(!!db[PATH].likes["unit|away"], `opened to look, time ${i + 1}, keeps the other's work`, db[PATH].likes);
+    if (!i) await laptop.goto(new global.URL("closed", URL).href);
+  }
   // a family wiped on one device is not brought back by the other
   await phone.evaluate(() => deleteProfile());
   await laptop.evaluate(() => saveNow());

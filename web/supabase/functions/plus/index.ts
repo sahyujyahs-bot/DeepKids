@@ -88,13 +88,20 @@ const rzp = async (method: string, path: string, body?: unknown) => {
 };
 const iso = (sec?: number | null) => (sec ? new Date(sec * 1000).toISOString() : null);
 
+// Our own database did not answer: say so by failing, so that the app tries again and Razorpay sends its message again
+// (it does for a day), instead of going on as if the family had nothing
+function must<T>(r: { data: T; error: unknown }): T {
+  if (r.error) throw new Error("database: " + JSON.stringify(r.error));
+  return r.data;
+}
+
 // The family's access: the free week starts on its first visit (set here, on the server, so it can't be changed from the app)
 async function planOf(userId: string) {
-  let { data } = await admin.from("plans").select("valid_until,trial_ends").eq("user_id", userId).maybeSingle();
+  let data = must(await admin.from("plans").select("valid_until,trial_ends").eq("user_id", userId).maybeSingle());
   if (!data) {
     const trial_ends = new Date(Date.now() + TRIAL_DAYS * 86400000).toISOString();
-    await admin.from("plans").upsert({ user_id: userId, plan: "trial", trial_ends, updated_at: new Date().toISOString() }, { ignoreDuplicates: true });
-    ({ data } = await admin.from("plans").select("valid_until,trial_ends").eq("user_id", userId).maybeSingle());
+    must(await admin.from("plans").upsert({ user_id: userId, plan: "trial", trial_ends, updated_at: new Date().toISOString() }, { ignoreDuplicates: true }));
+    data = must(await admin.from("plans").select("valid_until,trial_ends").eq("user_id", userId).maybeSingle());
   }
   return { valid_until: data?.valid_until ?? null, trial_ends: data?.trial_ends ?? null };
 }
@@ -108,13 +115,20 @@ async function tutorCreditsOf(userId: string) {
   return data?.credits ?? 0;
 }
 
-// An AI pack paid for: the call that flips created -> paid gives the credits, so a webhook and a verify never give them twice
+// An AI pack paid for: the call that flips created -> paid gives the credits, so a webhook and a verify never give them twice.
+// If the credits cannot be added, it is flipped back, so the next message about this payment adds them
 async function markPaid(orderId: string, paymentId: string) {
-  const { data: pay } = await admin.from("payments").select("*").eq("order_id", orderId).maybeSingle();
+  const pay = must(await admin.from("payments").select("*").eq("order_id", orderId).maybeSingle());
   if (!pay || (pay.kind !== "ai" && pay.kind !== "tutor")) return null;
   if (pay.status !== "paid") {
-    const { data: flipped } = await admin.from("payments").update({ status: "paid", payment_id: paymentId, paid_at: new Date().toISOString() }).eq("order_id", orderId).eq("status", "created").select("order_id");
-    if (flipped?.length) await admin.rpc(pay.kind === "tutor" ? "add_tutor_credits" : "add_ai_credits", { p_user: pay.user_id, p_n: pay.credits });
+    const flipped = must(await admin.from("payments").update({ status: "paid", payment_id: paymentId, paid_at: new Date().toISOString() }).eq("order_id", orderId).eq("status", "created").select("order_id"));
+    if (flipped?.length) {
+      const added = await admin.rpc(pay.kind === "tutor" ? "add_tutor_credits" : "add_ai_credits", { p_user: pay.user_id, p_n: pay.credits });
+      if (added.error) {
+        must(await admin.from("payments").update({ status: "created", payment_id: null, paid_at: null }).eq("order_id", orderId).select("order_id"));
+        must(added);
+      }
+    }
   }
   return await creditsOf(pay.user_id);
 }
@@ -139,13 +153,13 @@ async function razorpayPlan(p: Price): Promise<string | null> {
 // when a subscription ends, the family keeps what it paid for until then.
 async function applySub(userId: string, e: { status: string; current_end?: number | null; start_at?: number | null; charge_at?: number | null }) {
   const end = iso(e.current_end);
-  await admin.from("subscriptions").update({ status: e.status, ...(end ? { current_end: end } : {}), updated_at: new Date().toISOString() }).eq("user_id", userId);
+  must(await admin.from("subscriptions").update({ status: e.status, ...(end ? { current_end: end } : {}), updated_at: new Date().toISOString() }).eq("user_id", userId));
   let until: number | null = null;
   if (e.status === "active" && e.current_end) until = e.current_end * 1000 + GRACE_MS;
   else if (e.status === "authenticated" && (e.start_at || e.charge_at)) until = ((e.start_at ?? e.charge_at) as number) * 1000 + GRACE_MS;
   if (until) {
     const cur = (await planOf(userId)).valid_until;
-    if (!cur || new Date(cur).getTime() < until) await admin.from("plans").update({ plan: "member", valid_until: new Date(until).toISOString(), updated_at: new Date().toISOString() }).eq("user_id", userId);
+    if (!cur || new Date(cur).getTime() < until) must(await admin.from("plans").update({ plan: "member", valid_until: new Date(until).toISOString(), updated_at: new Date().toISOString() }).eq("user_id", userId));
   }
 }
 async function syncSub(userId: string, subId: string) {
@@ -160,25 +174,65 @@ async function newSubscription(user: { id: string; email?: string | null; user_m
   return { id: j.id as string, checkout: { key_id: KEY_ID, subscription_id: j.id, what: `DeepKids membership, ${periodName(price.months)}`, free_until: start_at ? new Date(start_at * 1000).toISOString() : null, email: user.email ?? "", name: user.user_metadata?.full_name ?? "" } };
 }
 
+const stop = (subId: string, atEnd: boolean) => rzp("POST", `/subscriptions/${subId}/cancel`, { cancel_at_cycle_end: atEnd ? 1 : 0 });
+const LIVE = ["active", "authenticated", "pending"];
+
 // A switch is confirmed: the new subscription becomes the family's and the old one is stopped, at the end of its paid period
 // (or at once if nothing was charged yet). If the old one cannot be stopped, the new one is too, so nobody is charged twice.
-async function adoptSwitch(userId: string, subId: string) {
-  const cur = await subscriptionOf(userId);
-  const { ok, j } = await rzp("GET", `/subscriptions/${subId}`);
-  if (!cur || !ok || j?.notes?.user_id !== userId || j?.notes?.replaces !== cur.razorpay_subscription_id || !["authenticated", "active"].includes(j.status)) return false;
-  const stopped = await rzp("POST", `/subscriptions/${cur.razorpay_subscription_id}/cancel`, { cancel_at_cycle_end: cur.status === "active" ? 1 : 0 });
-  if (!stopped.ok) { await rzp("POST", `/subscriptions/${subId}/cancel`, { cancel_at_cycle_end: 0 }); return false; }
-  await admin.from("subscriptions").update({ razorpay_subscription_id: subId, plan_key: j.notes.plan_key, current_end: cur.current_end, cancel_at_period_end: false }).eq("user_id", userId);
+// The app and the webhook can both come here at once: only the one that changes the row goes on to stop the old one.
+async function adoptSwitch(userId: string, cur: Sub, j: RzpSub) {
+  const mine = (from: string, to: string, plan_key: string) =>
+    admin.from("subscriptions").update({ razorpay_subscription_id: to, plan_key, cancel_at_period_end: false }).eq("user_id", userId).eq("razorpay_subscription_id", from).select("user_id");
+  if (!must(await mine(cur.razorpay_subscription_id, j.id, j.notes!.plan_key))?.length) return true;
+  const stopped = await stop(cur.razorpay_subscription_id, cur.status === "active");
+  if (!stopped.ok) {
+    await stop(j.id, false);
+    must(await mine(j.id, cur.razorpay_subscription_id, cur.plan_key));
+    return false;
+  }
   await applySub(userId, j);
   return true;
 }
 
-async function subscriptionOf(userId: string) {
-  const { data } = await admin.from("subscriptions").select("razorpay_subscription_id,plan_key,status,current_end,cancel_at_period_end,updated_at").eq("user_id", userId).maybeSingle();
-  return data;
+// A subscription the family approved that is not the one in its row: a plan switch, or one from an earlier payment window.
+// A family has one at a time. It becomes the family's when there is no other live one; else it is stopped. True when it is theirs.
+async function claimSub(userId: string, subId: string) {
+  const { ok, j } = await rzp("GET", `/subscriptions/${subId}`);
+  if (!ok || j?.notes?.user_id !== userId || !["authenticated", "active"].includes(j.status)) return false;
+  let cur = await subscriptionOf(userId);
+  if (cur?.razorpay_subscription_id === subId) return true;
+  if (cur && LIVE.includes(cur.status) && j.notes.replaces === cur.razorpay_subscription_id) return await adoptSwitch(userId, cur, j);
+  // one still waiting for its approval may have been approved a moment ago
+  if (cur?.status === "created") {
+    await syncSub(userId, cur.razorpay_subscription_id);
+    cur = await subscriptionOf(userId);
+  }
+  if (cur && LIVE.includes(cur.status) && !cur.cancel_at_period_end) {
+    await stop(subId, false);
+    await emailFounder("DeepKids: a second subscription was stopped", `A family approved two subscriptions. The second was stopped.\nFrom: ${await emailOf(userId)}\nStopped: ${subId} (${j.paid_count ? "it had been charged: please refund it in Razorpay" : "it had not been charged"})\nKept: ${cur.razorpay_subscription_id}`);
+    return false;
+  }
+  if (cur?.status === "created") await stop(cur.razorpay_subscription_id, false);
+  must(await admin.from("subscriptions").upsert({ user_id: userId, razorpay_subscription_id: subId, plan_key: j.notes.plan_key, status: j.status, current_end: null, cancel_at_period_end: false, updated_at: new Date().toISOString() }));
+  await applySub(userId, j);
+  return true;
+}
+
+type Sub = { razorpay_subscription_id: string; plan_key: string; status: string; current_end: string | null; cancel_at_period_end: boolean; updated_at: string };
+type RzpSub = { id: string; status: string; current_end?: number | null; start_at?: number | null; charge_at?: number | null; notes?: Record<string, string> };
+async function subscriptionOf(userId: string): Promise<Sub | null> {
+  return must(await admin.from("subscriptions").select("razorpay_subscription_id,plan_key,status,current_end,cancel_at_period_end,updated_at").eq("user_id", userId).maybeSingle());
 }
 
 Deno.serve(async (req) => {
+  try {
+    return await handle(req);
+  } catch (e) {
+    console.error("plus:", e instanceof Error ? e.message : e);
+    return reply(req, 500, { code: "unavailable", message: "Couldn't reach DeepKids just now. Try again." });
+  }
+});
+async function handle(req: Request): Promise<Response> {
   if (req.method === "OPTIONS") return new Response(null, { headers: cors(req) });
   if (req.method !== "POST") return reply(req, 405, { code: "bad_request" });
 
@@ -192,13 +246,16 @@ Deno.serve(async (req) => {
     const sub = ev?.payload?.subscription?.entity;
     if ((ev?.event === "payment.captured" || ev?.event === "order.paid") && pay?.order_id) await markPaid(pay.order_id, pay.id);
     if (typeof ev?.event === "string" && ev.event.startsWith("subscription.") && sub?.id) {
-      const { data: row } = await admin.from("subscriptions").select("user_id,plan_key").eq("razorpay_subscription_id", sub.id).maybeSingle();
+      const rowOf = async () => must(await admin.from("subscriptions").select("user_id,plan_key").eq("razorpay_subscription_id", sub.id).maybeSingle());
+      let row = await rowOf();
+      // approved, but the app was closed before it could tell us, or it came from an earlier payment window
+      if (!row && ["subscription.authenticated", "subscription.activated", "subscription.charged"].includes(ev.event) && sub.notes?.user_id && await claimSub(sub.notes.user_id, sub.id)) row = await rowOf();
       if (row) {
         await applySub(row.user_id, sub);
         if (ev.event === "subscription.charged" && pay?.id) {
-          await emailFounder("DeepKids: subscription payment received", `Payment received: ${Math.round((pay.amount ?? 0) / 100)} ${pay.currency ?? "INR"}\nFrom: ${await emailOf(row.user_id)}\nPlan: ${row.plan_key}`);
           const months = Number(String(row.plan_key).replace("m", "")) || 1;
-          await admin.from("payments").upsert({ order_id: pay.id, user_id: row.user_id, amount: pay.amount, currency: pay.currency ?? "INR", kind: "member", months, status: "paid", payment_id: pay.id, paid_at: new Date().toISOString() }, { ignoreDuplicates: true });
+          must(await admin.from("payments").upsert({ order_id: pay.id, user_id: row.user_id, amount: pay.amount, currency: pay.currency ?? "INR", kind: "member", months, status: "paid", payment_id: pay.id, paid_at: new Date().toISOString() }, { ignoreDuplicates: true }));
+          await emailFounder("DeepKids: subscription payment received", `Payment received: ${Math.round((pay.amount ?? 0) / 100)} ${pay.currency ?? "INR"}\nFrom: ${await emailOf(row.user_id)}\nPlan: ${row.plan_key}`);
         }
       }
     }
@@ -221,7 +278,7 @@ Deno.serve(async (req) => {
   if (body.action === "status") {
     let sub = await subscriptionOf(user.id);
     // if the webhook is late, ask Razorpay when a period is about to end (or has), at most every half hour
-    if (ready && sub && ["active", "authenticated", "pending"].includes(sub.status)) {
+    if (ready && sub && [...LIVE, "created"].includes(sub.status)) {
       const soon = !sub.current_end || new Date(sub.current_end).getTime() - Date.now() < 3 * 86400000;
       if (soon && Date.now() - new Date(sub.updated_at).getTime() > 30 * 60000) { await syncSub(user.id, sub.razorpay_subscription_id); sub = await subscriptionOf(user.id); }
     }
@@ -248,14 +305,15 @@ Deno.serve(async (req) => {
     const amount = Math.round(pack.inr * 100);
     const { ok, j: order } = await rzp("POST", "/orders", { amount, currency: "INR", receipt: `dk_${user.id.slice(0, 8)}_${Date.now()}`, notes: { user_id: user.id, kind: tutor ? "tutor" : "ai", product: "DeepKids", what: `${pack.credits} ${tutor ? "AI Tutor" : "AI"} credits` } });
     if (!ok || !order?.id) return reply(req, 502, { code: "unavailable", message: "Couldn't start the payment. Try again." });
-    await admin.from("payments").insert({ order_id: order.id, user_id: user.id, amount, currency: "INR", kind: tutor ? "tutor" : "ai", months: 0, credits: pack.credits });
+    // without our own note of the order, a payment for it could not be turned into credits: do not open the payment window
+    must(await admin.from("payments").insert({ order_id: order.id, user_id: user.id, amount, currency: "INR", kind: tutor ? "tutor" : "ai", months: 0, credits: pack.credits }));
     return reply(req, 200, { key_id: KEY_ID, order_id: order.id, amount, currency: "INR", what: `${pack.credits} ${tutor ? "AI Tutor" : "AI"} credits`, email: user.email ?? "", name: user.user_metadata?.full_name ?? "" });
   }
 
   if (body.action === "verify") {
     const { razorpay_order_id: o, razorpay_payment_id: p, razorpay_signature: s } = body;
     if (!o || !p || !s || !KEY_SECRET) return reply(req, 400, { code: "bad_request" });
-    const { data: pay } = await admin.from("payments").select("user_id,kind").eq("order_id", o).maybeSingle();
+    const pay = must(await admin.from("payments").select("user_id,kind").eq("order_id", o).maybeSingle());
     if (!pay || pay.user_id !== user.id) return reply(req, 404, { code: "not_found" });
     if (!same(await hmacHex(KEY_SECRET, `${o}|${p}`), s)) return reply(req, 400, { code: "bad_signature", message: "We couldn't confirm that payment." });
     await markPaid(o, p);
@@ -268,16 +326,26 @@ Deno.serve(async (req) => {
     if (!ready) return reply(req, 503, { code: "unavailable", message: "Payments aren't set up yet." });
     const price = prices().find((p) => p.months === body.months);
     if (!price) return reply(req, 400, { code: "bad_request", message: "That plan isn't available." });
-    const cur = await subscriptionOf(user.id);
-    if (cur && ["active", "authenticated", "pending"].includes(cur.status) && !cur.cancel_at_period_end) return reply(req, 409, { code: "already", message: "You already have a subscription." });
+    let cur = await subscriptionOf(user.id);
+    // one that was started and not finished may have been approved since: ask Razorpay
+    if (cur?.status === "created") {
+      await syncSub(user.id, cur.razorpay_subscription_id);
+      cur = await subscriptionOf(user.id);
+    }
+    if (cur && ["active", "authenticated"].includes(cur.status) && !cur.cancel_at_period_end) return reply(req, 409, { code: "already", message: "You already have a subscription." });
     const planId = await razorpayPlan(price);
     if (!planId) return reply(req, 502, { code: "unavailable", message: "Couldn't set up the plan. Try again." });
+    // the one before is stopped first, so that only one can ever be charged: an unfinished one, or one whose renewal keeps failing
+    // (an unfinished one that cannot be stopped is caught by claimSub if it is approved after all)
+    if (cur && ["created", "pending"].includes(cur.status) && !(await stop(cur.razorpay_subscription_id, false)).ok && cur.status === "pending") return reply(req, 502, { code: "unavailable", message: "Couldn't start the subscription. Try again." });
     const p = await planOf(user.id);
-    const free = Math.max(p.trial_ends ? new Date(p.trial_ends).getTime() : 0, p.valid_until ? new Date(p.valid_until).getTime() : 0);
+    // a period that was paid for ends on its own day, without the days of grace added to it
+    const until = (d: string | null) => (d ? new Date(d).getTime() : 0), paid = until(cur?.current_end ?? null);
+    const free = Math.max(until(p.trial_ends), paid && until(p.valid_until) <= paid + GRACE_MS ? paid : until(p.valid_until));
     const start_at = free > Date.now() + 30 * 60000 ? Math.floor(free / 1000) : undefined; // charged when the free time ends
     const made = await newSubscription(user, price, planId, start_at);
     if (!made) return reply(req, 502, { code: "unavailable", message: "Couldn't start the subscription. Try again." });
-    await admin.from("subscriptions").upsert({ user_id: user.id, razorpay_subscription_id: made.id, plan_key: planKey(price.months), status: "created", current_end: null, cancel_at_period_end: false, updated_at: new Date().toISOString() });
+    must(await admin.from("subscriptions").upsert({ user_id: user.id, razorpay_subscription_id: made.id, plan_key: planKey(price.months), status: "created", current_end: null, cancel_at_period_end: false, updated_at: new Date().toISOString() }));
     return reply(req, 200, made.checkout);
   }
 
@@ -288,7 +356,7 @@ Deno.serve(async (req) => {
     const price = prices().find((p) => p.months === body.months);
     if (!price) return reply(req, 400, { code: "bad_request", message: "That plan isn't available." });
     const cur = await subscriptionOf(user.id);
-    if (!cur || !["active", "authenticated", "pending"].includes(cur.status) || cur.cancel_at_period_end) return reply(req, 404, { code: "not_found", message: "There is no subscription to switch." });
+    if (!cur || !LIVE.includes(cur.status) || cur.cancel_at_period_end) return reply(req, 404, { code: "not_found", message: "There is no subscription to switch." });
     if (cur.plan_key === planKey(price.months)) return reply(req, 409, { code: "already", message: "You already have that plan." });
     const { j: old } = await rzp("GET", `/subscriptions/${cur.razorpay_subscription_id}`);
     const start_at = Number(old?.status === "active" ? old.current_end : old?.start_at ?? old?.charge_at) || 0;
@@ -307,7 +375,7 @@ Deno.serve(async (req) => {
     if (!cur) return reply(req, 404, { code: "not_found" });
     if (!same(await hmacHex(KEY_SECRET, `${p}|${s}`), sig)) return reply(req, 400, { code: "bad_signature", message: "We couldn't confirm that payment." });
     if (cur.razorpay_subscription_id === s) await syncSub(user.id, s);
-    else if (!(await adoptSwitch(user.id, s))) return reply(req, 502, { code: "unavailable", message: "Couldn't finish the switch. Nothing was charged." });
+    else if (!(await claimSub(user.id, s))) return reply(req, 502, { code: "unavailable", message: "You already have a subscription, so this one was stopped." });
     await emailFounder("DeepKids: new subscription", `A family subscribed.\nFrom: ${user.email ?? user.id}\nPlan: ${cur.plan_key}\nSubscription: ${s}`);
     return reply(req, 200, { ...(await planOf(user.id)), credits: await creditsOf(user.id) });
   }
@@ -315,15 +383,22 @@ Deno.serve(async (req) => {
   // Cancel: the family keeps what it has paid for until the period ends. Before the first charge, it just stops.
   if (body.action === "cancel") {
     if (!ready) return reply(req, 503, { code: "unavailable", message: "Payments aren't set up yet." });
-    const cur = await subscriptionOf(user.id);
-    if (!cur || !["active", "authenticated", "pending", "created"].includes(cur.status)) return reply(req, 404, { code: "not_found", message: "There is no subscription to cancel." });
+    let cur = await subscriptionOf(user.id);
+    // the first charge may have been taken minutes ago: ask Razorpay, so that what was paid for is kept
+    if (cur && [...LIVE, "created"].includes(cur.status)) {
+      await syncSub(user.id, cur.razorpay_subscription_id);
+      cur = await subscriptionOf(user.id);
+    }
+    if (!cur || ![...LIVE, "created"].includes(cur.status)) return reply(req, 404, { code: "not_found", message: "There is no subscription to cancel." });
     const atEnd = cur.status === "active";
-    const { ok } = await rzp("POST", `/subscriptions/${cur.razorpay_subscription_id}/cancel`, { cancel_at_cycle_end: atEnd ? 1 : 0 });
-    if (!ok) return reply(req, 502, { code: "unavailable", message: "Couldn't cancel just now. Try again." });
-    await admin.from("subscriptions").update(atEnd ? { cancel_at_period_end: true, updated_at: new Date().toISOString() } : { status: "cancelled", updated_at: new Date().toISOString() }).eq("user_id", user.id);
+    const { j: was } = atEnd ? { j: null } : await rzp("GET", `/subscriptions/${cur.razorpay_subscription_id}`);
+    if (!(await stop(cur.razorpay_subscription_id, atEnd)).ok) return reply(req, 502, { code: "unavailable", message: "Couldn't cancel just now. Try again." });
+    must(await admin.from("subscriptions").update(atEnd ? { cancel_at_period_end: true, updated_at: new Date().toISOString() } : { status: "cancelled", updated_at: new Date().toISOString() }).eq("user_id", user.id));
+    // never charged: the free time ends when it would have, without the days of grace a renewal gets
+    if (cur.status === "authenticated" && was?.start_at) must(await admin.from("plans").update({ valid_until: iso(was.start_at) }).eq("user_id", user.id).gt("valid_until", iso(was.start_at)!));
     await emailFounder("DeepKids: subscription cancelled", `A family cancelled.\nFrom: ${user.email ?? user.id}\n${atEnd ? "They keep access until the period ends." : "It had not been charged yet."}`);
     return reply(req, 200, { ok: true, ...(await planOf(user.id)) });
   }
 
   return reply(req, 400, { code: "bad_request" });
-});
+}

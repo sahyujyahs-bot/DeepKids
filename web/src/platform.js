@@ -7,12 +7,12 @@
   const C=window.DK_CONFIG||{},T=window.DK_TEST||null;
   const $=s=>document.querySelector(s);
   const ready=!!(C.supabaseUrl&&C.supabaseAnonKey)||!!T;
-  let sb=null,session=null,uid=null,GUEST=false,plus={until:null,trial:null,credits:0,tutorCredits:0,prices:[],packs:[],tutorPacks:[],payments:false,subscription:null,history:[],loaded:false};
+  let sb=null,session=null,uid=null,GUEST=false,VISITOR=false,plus={until:null,trial:null,credits:0,tutorCredits:0,prices:[],packs:[],tutorPacks:[],payments:false,subscription:null,history:[],loaded:false};
   /* config ai: false = Claude off; "plus" = only families with DeepKids Plus; true = every signed-in family */
   const AI=T?(T.ai??true):C.ai;
   /* AI works while the family has credits; the app (everything but AI) works in the free week and while membership is paid */
   const plusOn=()=>plus.credits>0;
-  /* trying the app without signing in lasts GUEST_DAYS, counted from the first visit in this browser; then Google sign-in starts the free week */
+  /* trying the app without signing in lasts GUEST_DAYS, counted from the first visit in this browser, a visit by a link too; then Google sign-in starts the free week */
   const GUEST_DAYS=3;
   const guestSince=()=>{try{let t=+localStorage.getItem("dk-guest-since");if(!t){t=Date.now();localStorage.setItem("dk-guest-since",String(t))}return t}catch(e){return Date.now()}};
   const guestLeft=()=>Math.max(0,Math.ceil((guestSince()+GUEST_DAYS*864e5-Date.now())/864e5));
@@ -73,7 +73,7 @@
     document.body.innerHTML=`<style>${css}</style><div class="dkg"><div class="box"><div class="intro"><h1>DeepKids Gurukul</h1><p class="lead">The only app homeschooling parents need.</p><p class="who">For Indian families with children aged 6 to 10.</p>
       ${ready?`<button id="dkGoogle" class="dkgo">${GOOGLE}</button>`:`<p class="err">This site isn't connected to its database yet. Fill in web/public/config.js (see web/SETUP.md).</p>`}
       ${guestOver()?"":`<button id="dkGuest" class="dkguest">Continue without signing in</button>`}
-      ${msg?`<p class="err">${msg}</p>`:""}
+      ${msg?`<p class="err">${msg}</p>`:cameByLink()?`<p class="lead">Sign in to carry on. What you were reading opens again.</p>`:""}
       <small>We use your Google account only to sign you in. Your family's plans, progress and photos are private to you. Without signing in, your plan stays on this device only. By continuing you agree to the <a href="/terms" target="_blank" rel="noopener">Terms</a> and the <a href="/privacy" target="_blank" rel="noopener">Privacy page</a>.</small></div>
       <div class="show"><div class="swipe">${FEATS.map(([n,t,d,pts,tag],i)=>`<div class="slide"><div class="pic p-${n}">${n==="intro-iam"?`<div class="iamstage"><span class="iamfig"><img class="iamf on" src="/media/ui/iam.webp" alt=""><img class="iamf" data-f="glance" src="/media/ui/iam-glance.webp" alt=""><img class="iamf" data-f="read" src="/media/ui/iam-read.webp" alt=""><img class="iamblink" src="/media/ui/iam-blink.webp" alt=""></span></div>`:`<img src="/media/ui/${n}.jpg" alt="" ${i?'loading="lazy"':'fetchpriority="high"'}>`}${MOVE[n]||""}</div><div><b>${t}</b><p>${d}</p></div><div class="pts">${pts.map(([l,x])=>`<div><i>${l}</i>${x}</div>`).join("")}</div>${tag?`<span class="tag">${tag}</span>`:""}</div>`).join("")}</div>
       <div class="dots">${FEATS.map((f,i)=>`<i${i?"":' class="on"'}></i>`).join("")}</div></div></div></div>`;
@@ -84,21 +84,22 @@
     const b=$("#dkGoogle");
     // Google's own button signs in through a pop-up, which comes back blank on phones (most of all from the home-screen
     // app), so phones use the plain button: the whole page goes to Google and comes back signed in
-    // Phones in the browser use Google's own button too, so Google shows "DeepKids" and not the database's address; iPhones and
-    // the installed home-screen app keep the plain button
-    const plainOnly=/iPhone|iPad|iPod/i.test(navigator.userAgent)||matchMedia("(display-mode: standalone)").matches;
-    if(b&&C.googleClientId&&!plainOnly)googleButton(b)}
-  /* With our own Google client id, Google's own button signs in on this page, so Google shows "DeepKids"
-     instead of the database's address. Without it (or if Google's script can't load) the plain button above is used. */
-  function googleButton(b){
-    load("https://accounts.google.com/gsi/client").then(()=>{const g=window.google?.accounts?.id;if(!g)return;
+    // Phones in the browser use Google's own button too, so Google shows "DeepKids" and not the database's address
+    if(b)googleButton(b)}
+  /* With our own Google client id, Google signs in on this page, so Google shows "DeepKids" instead of the database's address: with its
+     own button on the sign-in page, and with its one-tap card there and over a lesson opened by a link. Without the id (or if Google's
+     script can't load) the plain button above is used, and on iPhones and in the installed app. */
+  const plainGoogle=/iPhone|iPad|iPod/i.test(navigator.userAgent)||matchMedia("(display-mode: standalone)").matches;
+  async function googleHere(failed){if(!C.googleClientId||plainGoogle)return null;
+    try{await load("https://accounts.google.com/gsi/client");const g=window.google?.accounts?.id;if(!g)return null;
       const raw=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16))));
       // Google puts a nonce in the sign-in token (always, for its one-tap prompt), and the database insists on being given it: Google gets the hash, the database the original
-      crypto.subtle.digest("SHA-256",new TextEncoder().encode(raw)).then(h=>{const hex=[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,"0")).join("");
-      g.initialize({client_id:C.googleClientId,ux_mode:"popup",nonce:hex,callback:async r=>{showWait("Signing you in…");try{sessionStorage.setItem("dk-signin","1")}catch(e){}const {error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential,nonce:raw});if(error)return signInScreen("Couldn't sign in with Google. Try again.");location.reload()}});
+      const h=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(raw)),hex=[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,"0")).join("");
+      g.initialize({client_id:C.googleClientId,ux_mode:"popup",nonce:hex,callback:async r=>{showWait("Signing you in…");try{sessionStorage.setItem("dk-signin","1")}catch(e){}const {error}=await sb.auth.signInWithIdToken({provider:"google",token:r.credential,nonce:raw});if(error)return failed();location.reload()}});
       // Google offers the account already on this phone in one tap, instead of the long list of every account
-      if(!matchMedia("(display-mode: standalone)").matches)g.prompt();
-      const d=document.createElement("div");d.className="dkgo gbtn";b.replaceWith(d);g.renderButton(d,{theme:"outline",size:"large",shape:"pill",text:"continue_with",width:Math.max(200,Math.min(320,innerWidth-40))})})}).catch(()=>{})}
+      g.prompt();return g}catch(e){return null}}
+  async function googleButton(b){const g=await googleHere(()=>signInScreen("Couldn't sign in with Google. Try again."));if(!g)return;
+    const d=document.createElement("div");d.className="dkgo gbtn";b.replaceWith(d);g.renderButton(d,{theme:"outline",size:"large",shape:"pill",text:"continue_with",width:Math.max(200,Math.min(320,innerWidth-40))})}
 
   /* ---------- helpers ---------- */
   const err=(code,message)=>Object.assign(new Error(message||code),{code});
@@ -110,7 +111,7 @@
   async function shrink(blob,max,q){try{if(!blob.type||!blob.type.startsWith("image/")||blob.type==="image/gif"||blob.type==="image/svg+xml")return blob;const b=await createImageBitmap(blob),s=Math.min(1,max/Math.max(b.width,b.height));if(s===1&&blob.size<400*1024)return blob;const c=document.createElement("canvas");c.width=Math.round(b.width*s);c.height=Math.round(b.height*s);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(b,0,0,c.width,c.height);const out=await new Promise(r=>c.toBlob(r,"image/jpeg",q));return out&&out.size<blob.size?out:blob}catch(e){return blob}}
   async function fn(name,body){let r;try{r=await fetch((name==="claude"&&C.functionsUrl)||(C.supabaseUrl+"/functions/v1/"+name),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body)})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
     let j=null;try{j=await r.json()}catch(e){}if(!r.ok)throw err(j?.code||"unavailable",j?.message||("HTTP "+r.status));return j}
-  const snap=(row)=>({exists:!!row,data:()=>row?row.data:undefined});
+  const snap=(row)=>({exists:!!row,data:()=>row?row.data:undefined,at:row?.updated_at||""});
 
   /* ---------- db: private family documents + shared topic library ---------- */
   function makeDb(){
@@ -120,11 +121,16 @@
       if(!isPrivate(path)){const [coll,...rest]=path.split("/");return sharedDoc(coll,rest.join("/"))}
       return {
         async get(){const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw err("db_error",error.message);return snap(data)},
-        async set(obj){const at=new Date().toISOString(),{error}=await docs().upsert({path,owner:uid,data:obj,updated_at:at});if(error)throw err("db_error",error.message);return at},
+        /* with {at,was} it is written only if the copy there is still the one of `was` ("" = none yet), so two devices never write over each other */
+        async set(obj,{at=new Date().toISOString(),was}={}){const row={path,owner:uid,data:obj,updated_at:at};let res;
+          if(was===undefined)res=await docs().upsert(row);
+          else if(!was)res=await docs().insert(row);
+          else{res=await docs().update({data:obj,updated_at:at}).eq("path",path).eq("updated_at",was).select("path");if(!res.error&&!res.data.length)throw err("conflict")}
+          if(res.error)throw err(res.error.code==="23505"?"conflict":"db_error",res.error.message)},
         async stamp(){const {data,error}=await docs().select("updated_at").eq("path",path).maybeSingle();if(error)throw err("db_error",error.message);return data?new Date(data.updated_at).toISOString():""},
         async update(obj){const cur=(await this.get()).data()||{};return this.set({...cur,...obj})},
         async delete(){const {error}=await docs().delete().eq("path",path);if(error)throw err("db_error",error.message)},
-        onSnapshot(cb,onErr){let last=null,stop=false;const poll=async()=>{if(stop||document.hidden)return;try{const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw error;const v=data?.updated_at||"";if(last!==null&&v!==last)cb(snap(data));last=v}catch(e){onErr&&onErr(e)}};
+        onSnapshot(cb,onErr){let last="",stop=false;const poll=async()=>{if(stop||document.hidden)return;try{const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw error;const v=data?.updated_at||"";if(v!==last)cb(snap(data));last=v}catch(e){onErr&&onErr(e)}};
           poll();const t=setInterval(poll,60000),vis=()=>{if(!document.hidden)poll()};document.addEventListener("visibilitychange",vis);return ()=>{stop=true;clearInterval(t);document.removeEventListener("visibilitychange",vis)}}}}
     function sharedDoc(coll,id){return {
       async get(){const {data,error}=await shared().select("id,data").eq("coll",coll).eq("id",id).maybeSingle();if(error)throw err("db_error",error.message);return snap(data)},
@@ -163,7 +169,7 @@
     async function callAI(input,opts={}){const imgs=[];for(const b of (opts.images||[]).slice(0,8)){const s=await shrink(b,1568,.85);imgs.push({media_type:s.type&&s.type.startsWith("image/")?s.type:"image/jpeg",data:await toB64(s)})}
       const docs=[];for(const b of (opts.docs||[]).slice(0,2))docs.push({media_type:"application/pdf",data:await toB64(b)});
       const tutorCall=opts.log?.kind==="tutor";
-      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log,stream:!!opts.onText&&tutorCall};
+      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log,json:!!opts.json,stream:!!opts.onText&&tutorCall};
       let r;try{r=await fetch(C.functionsUrl||(C.supabaseUrl+"/functions/v1/claude"),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body),signal:opts.signal})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
       /* a lesson reply arrives as lines while it is written: {"d":words}, then {"done":true,...} or {"error":{...}} */
       if(r.ok&&(r.headers.get("content-type")||"").includes("ndjson")){let acc="",buf="",fin=null;const rd=r.body.getReader(),dec=new TextDecoder();
@@ -229,10 +235,13 @@
     if(plus.payments)Object.assign(window.DK_PLATFORM,{upgrade,subscribe,switchPlan,cancelSubscription,refreshPlus:plusStatus})}
 
   /* ---------- without signing in: the family's plan stays on this phone; no database, photos or AI ---------- */
-  function installGuest(){Object.assign(caps,{db:null,user:null,sample:null,assets:null,request:null,chats:null,downloads});
+  function installGuest(){
+    // left open past the last free day: coming back to it asks them to sign in, as opening it afresh does
+    document.addEventListener("visibilitychange",()=>{if(!document.hidden&&guestOver())location.reload()});
+    Object.assign(caps,{db:null,user:null,sample:null,assets:null,request:null,chats:null,downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
     try{if(sessionStorage.getItem("dk-gs")){sessionStorage.removeItem("dk-gs");window.gtag&&gtag("event","guest_start");visit("event","guest:start")}}catch(e){}
-    window.DK_PLATFORM={name:"web",guest:true,visit,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},plans:()=>fetch(C.supabaseUrl+"/functions/v1/plus",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+(C.supabaseAnonKey||""),apikey:C.supabaseAnonKey||""},body:JSON.stringify({action:"plans"})}).then(r=>r.json()),signIn:async()=>{try{await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){location.reload()}},user:()=>null,plus:()=>({on:false}),guestLeft}}
+    window.DK_PLATFORM={name:"web",guest:true,visitor:VISITOR,visit,edits:{list:async()=>[],canEdit:async()=>false},signOut:async()=>{try{localStorage.removeItem("dk-guest")}catch(e){}location.reload()},plans:()=>fetch(C.supabaseUrl+"/functions/v1/plus",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+(C.supabaseAnonKey||""),apikey:C.supabaseAnonKey||""},body:JSON.stringify({action:"plans"})}).then(r=>r.json()),signIn:async()=>{try{await sb.auth.signInWithOAuth({provider:"google",options:{redirectTo:location.origin+location.pathname}})}catch(e){location.reload()}},user:()=>null,plus:()=>({on:false}),guestLeft}}
 
   /* ---------- DeepKids Plus: status and Razorpay checkout ---------- */
   async function plusStatus(){if(!navigator.onLine)return;try{const j=await Promise.race([fn("plus",{action:"status"}),new Promise((_,rej)=>setTimeout(()=>rej(err("timeout")),6000))]);plus={until:j.valid_until||null,trial:j.trial_ends||null,credits:j.credits||0,tutorCredits:j.tutor_credits||0,prices:j.prices||[],packs:j.packs||[],tutorPacks:j.tutor_packs||[],payments:!!j.payments,subscription:j.subscription||null,history:j.history||[],loaded:true}}catch(e){console.warn("plus status",e)}}
@@ -278,17 +287,24 @@
         modal:{ondismiss:()=>fin(false)},
         handler:async r=>{try{const v=await fn("plus",{action:"verify",...r});plus.credits=v.credits??plus.credits;plus.tutorCredits=v.tutor_credits??plus.tutorCredits;await plusStatus();if((plusOn()||plus.tutorCredits>0)&&!caps.sample&&AI)caps.sample=makeSample();if(have())fin(true);else unconfirmed()}catch(e){unconfirmed()}}});
       rzp.open()})}
-  /* after the free week: the app waits here until a subscription is on; what the family did is kept */
+  /* after the free week: the app waits here until a subscription is on; what the family did is kept. Nobody is stopped while there is no way to pay */
   function paywall(){visit("event","paywall:open");return new Promise(res=>{
     document.body.innerHTML=`<style>${css}.dkg .plan{justify-content:space-between}.dkg .plan small{font-weight:500;color:#5d5670}.dkg .out{background:none;border:0;color:#5d5670;text-decoration:underline;font-size:15px}</style><div class="dkg"><div class="box" style="text-align:center"><h1>Your free week is over</h1><p>Thank you for trying DeepKids Gurukul. To carry on, choose a plan. Everything your family did is saved and waits for you.</p>
       ${plus.prices.map((p,i)=>`<button class="plan" data-i="${i}"><span>${per(p)}${monthly(p)}</span><span>${inr(p.inr)}</span></button>`).join("")}
-      ${plus.payments?"":`<p>Payments are not open yet. Please try again soon.</p>`}<p id="dkPayMsg" style="color:#c8402f"></p>
+      <p id="dkPayMsg" style="color:#c8402f"></p>
       <p style="font-size:13px">Renews automatically (card or UPI AutoPay) until you cancel. You can cancel any time in Settings, then Plan and subscription. AI help (IAm, checking photos) is an extra you top up as you need it. <a href="/terms" target="_blank" rel="noopener">Terms</a> · <a href="/privacy" target="_blank" rel="noopener">Privacy</a></p>
-      <button class="out" id="dkOut">Log out</button></div></div>`;
+      <button class="out" id="dkCopy">Save a copy of our data</button> <button class="out" id="dkOut">Log out</button></div></div>`;
+    $("#dkCopy").onclick=async e=>{const b=e.target;b.disabled=true;b.textContent="Packing…";let say="Saved. You can bring it back in Settings, Your data.";try{await saveCopy()}catch(x){say="Couldn't make the copy just now. Try again."}b.disabled=false;b.textContent="Save a copy of our data";$("#dkPayMsg").textContent=say};
     $("#dkOut").onclick=async()=>{await sb.auth.signOut();location.reload()};
     document.querySelectorAll(".plan").forEach(b=>b.onclick=async()=>{b.disabled=true;let ok=false,checking=false;
       try{ok=await subscribe(plus.prices[+b.dataset.i].months)}catch(e){checking=e?.code==="paid_unconfirmed";console.warn("pay",e)}
       if(ok){location.reload();return}b.disabled=false;$("#dkPayMsg").textContent=checking?"We're checking your payment. Wait a minute and open the app again.":"We didn't get a payment. If your bank shows one, we're checking it: open the app again in a few minutes."})})}
+
+  // everything the family has, as the one file that "Bring in a copy" reads (dataImport in app/src/js/05-storage.js), for when the app itself is waiting for a plan
+  async function saveCopy(){const {data:rows,error}=await sb.from("docs").select("path,data").like("path","data/users/"+uid+"/acct_%");if(error)throw error;
+    const state=rows.map(r=>r.data).filter(d=>d?.setup).sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0))[0];if(!state)throw err("not_found");
+    const photos={};for(const w of state.work||[])if(String(w.id).startsWith(uid+"/")){const {data}=await sb.storage.from("uploads").download(w.id);if(data)photos[w.id]=await toB64(data)}
+    const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({app:"DeepKids",v:1,exported:new Date().toISOString(),state,photos})],{type:"application/json"}));a.download="DeepKids "+new Date().toISOString().slice(0,10)+".json";a.click()}
 
   /* ---------- service worker: serves /_blob/ photos from private storage, caches the app ---------- */
   async function startSW(){if(!("serviceWorker" in navigator)||T)return;if(GUEST){navigator.serviceWorker.register("/sw.js").catch(()=>{});return}try{
@@ -304,10 +320,12 @@
     // a shadow root, so none of the page's own styles (the sign-in screen has plenty) can move the circle off centre
     w.attachShadow({mode:"open"}).innerHTML=`<style>.c{position:absolute;inset:0;display:grid;place-items:center;font:600 18px/1.4 system-ui,sans-serif;color:#1F2440}.w{text-align:center;width:max-content;max-width:90vw}i{display:block;width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFD27A,#E5503A);animation:p 1.2s ease-in-out infinite}p{margin:0;animation:f 1.2s ease-in-out infinite alternate}@keyframes p{0%,100%{transform:scale(.82);opacity:.7}50%{transform:scale(1.08);opacity:1}}@keyframes f{from{opacity:.55}to{opacity:1}}@media(prefers-reduced-motion:reduce){i,p{animation:none}}</style><div class="c"><div class="w"><i></i><p>${t}</p></div></div>`;document.body.appendChild(w)}
   function load(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=()=>rej(new Error("load "+src));document.head.appendChild(s)})}
-  // a public page links here as /?unit=<id>, or /?open=<key> for a stream, a lens and the rest (app/src/js/12-share.js): keep it on this device (the Google sign-in drops the address) so Today can offer it
+  // a public page links here as /?unit=<id>, or /?open=<key> for a stream, a lens and the rest (app/src/js/12-share.js): keep it on this device (the Google sign-in drops the address) so the app can open it (linkOpen)
   function keepLessonLink(){try{const q=new URLSearchParams(location.search),v=q.get("unit")||q.get("open");if(!v)return;
-    if(/^((make|stream|lens|why|paper|triv):)?[a-z0-9.-]{1,80}$/i.test(v))localStorage.setItem("dk-from-unit",v);
+    if(/^((make|stream|lens|why|paper|triv):)?[a-z0-9.-]{1,80}$/i.test(v)){localStorage.setItem("dk-from-unit",v);sessionStorage.setItem("dk-link","in")}
     q.delete("unit");q.delete("open");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash)}catch(e){}}
+  // someone who came by a link opens that one thing without signing in, while their free days last (visitStart in app/src/js/12-share.js); "out" once they go further
+  const linkAt=x=>{try{return sessionStorage.getItem("dk-link")===x&&!!localStorage.getItem("dk-from-unit")}catch(e){return false}},linkVisit=()=>linkAt("in"),cameByLink=()=>linkAt("out");
   /* who is signed in. The pass lasts an hour and is renewed over the internet; with none, or one too weak to answer in 6 seconds, the
      family still opens as the person already signed in on this device, and the pass is renewed when the connection is back */
   async function openSession(){let kept=null;try{const k=Object.keys(localStorage).find(k=>/^sb-.+-auth-token$/.test(k));kept=JSON.parse(localStorage.getItem(k));if(!kept?.user?.id)kept=null}catch(e){}
@@ -324,7 +342,7 @@
       own.split(",").filter(n=>P[n]).forEach(n=>{E[n]=getJSON("/data-"+n+".json",P[n]);E[n].catch(()=>{})})};
     let _c=null;const content=()=>_c||(early(),_c=getJSON("/data.json",window.DK_DATAV||window.DK_BUILD||"").then(d=>{window.DK_DATA=d}),_c.catch(()=>{}),_c);
     const appSrc="/app.js?v="+(window.DK_APPV||window.DK_BUILD||"");
-    try{if(localStorage.getItem("dk-guest")==="1"||Object.keys(localStorage).some(k=>/^sb-.+-auth-token$/.test(k))){content();fetch(appSrc).catch(()=>{})}}catch(e){content()}
+    try{if(linkVisit()||localStorage.getItem("dk-guest")==="1"||Object.keys(localStorage).some(k=>/^sb-.+-auth-token$/.test(k))){content();fetch(appSrc).catch(()=>{})}}catch(e){content()}
     if(T){sb=T.supabase;session=T.session;uid=session.user.id}
     else{let wantGuest=false;try{wantGuest=localStorage.getItem("dk-guest")==="1"}catch(e){}
       if(ready){sb=window.supabase.createClient(C.supabaseUrl,C.supabaseAnonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:"pkce"}});
@@ -335,9 +353,12 @@
         try{if(sessionStorage.getItem("dk-signin")){sessionStorage.removeItem("dk-signin");fetch(C.supabaseUrl+"/functions/v1/unit-request",{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+session.access_token,apikey:C.supabaseAnonKey},body:JSON.stringify({action:"visit"})}).catch(()=>{})}}catch(e){}
         sb.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_OUT")location.reload();if(s){session=s;saving=keepG(s)}})}
       else if(wantGuest&&!guestOver()){GUEST=true;guestSince()}
-      else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free trial period.":new URLSearchParams(location.search).get("error_description")||"")}
-    if(GUEST)installGuest();else{await plusStatus();if(plus.loaded&&!memberOn())await paywall();install()}await startSW();
+      else if(linkVisit()&&!guestOver()){GUEST=VISITOR=true;guestSince()}
+      else return signInScreen(guestOver()?`Your ${GUEST_DAYS} free days here are over. Sign in with Google to keep your plan and start your free trial period.`:new URLSearchParams(location.search).get("error_description")||"")}
+    if(GUEST)installGuest();else{await plusStatus();if(plus.payments&&!memberOn())await paywall();install()}await startSW();
     const wait=document.getElementById("dkLoading");const lp=wait?.querySelector("p");if(lp)lp.textContent="Getting your lessons ready…";
-    await content();await load(appSrc);wait?.remove()}
+    await content();await load(appSrc);wait?.remove();
+    // over the lesson a link opened: one tap signs them in, their free week starts and the lesson opens again
+    if(VISITOR)googleHere(()=>{try{sessionStorage.setItem("dk-link","out")}catch(e){}location.reload()})}
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
 })();

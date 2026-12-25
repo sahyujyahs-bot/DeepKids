@@ -81,17 +81,20 @@ function trivRound() {
 }
 const trivView = () => (ui.triv && ui.strmOpen === ui.triv.k ? trivRound() : trivList());
 // on Today: a round on something they like (any pack, for a child who likes trivia), with one question to taste. A pack
-// they have played right through at their level moves up a level, and one with nothing left is not offered
+// they have played right through at their level moves up a level, and one with nothing left is not offered; packs that still
+// have questions at the child's level come first
 function uwTrivia(day = dayNo) {
   const maps = intSt().map((x) => ixMap(x.t)),
     all = intSt().some((x) => x.t === "Trivia"),
-    lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
-    pool = (DATA.trivia || []).filter(
+    lv = ownLevel(),
+    fit = (DATA.trivia || []).filter(
       (P) =>
         !triedSt().no["triv:" + P.k] &&
         trivLevelFor(P, lv) &&
         (all || P.topics.some((t) => maps.some((m) => m.t.includes(t)))),
     ),
+    low = Math.min(...fit.map((P) => trivLevelFor(P, lv))),
+    pool = fit.filter((P) => trivLevelFor(P, lv) === low),
     k = uwStay(
       "trivia",
       day,
@@ -108,7 +111,7 @@ function uwTrivia(day = dayNo) {
     ? uwTried(
         "k-games",
         `data-act="trivgo" data-k="${P.k}" data-l="${l}"`,
-        `<span class="eyebrow">Trivia · Level ${l}</span><b>${esc(P.name)}</b><span class="sm muted">${esc(P.levels[l][uwSeed(day) % P.levels[l].length][1])}</span><span class="xs muted">${TRIVROUND} questions</span>`,
+        `<span class="eyebrow">Trivia · Level ${l}</span><b>${esc(P.name)}</b>${aboveTag(l, lv)}<span class="sm muted">${esc(P.levels[l][uwSeed(day) % P.levels[l].length][1])}</span><span class="xs muted">${TRIVROUND} questions</span>`,
         "triv:" + P.k,
       )
     : "";

@@ -483,7 +483,8 @@
     "name": "Pets and street animals",
     "about": "The dog, cat, fish or rabbit you live with, and the animals on your street, are the best biology teachers nearby. Watch them closely, and each thing you notice leads to a unit.",
     "for": [
-      "Pets"
+      "Pets",
+      "Animals"
     ],
     "match": [
       "pet",

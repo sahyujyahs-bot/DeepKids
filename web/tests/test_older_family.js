@@ -1,6 +1,6 @@
 // A family saved under the older phone-number log-in comes back when the same Google account signs in on a
 // browser with nothing saved, instead of a fresh set-up.   python3 web/build_web.py && node web/tests/test_older_family.js
-const { chromium } = require('/opt/node-tools/node_modules/playwright');
+const { chromium } = require('playwright');
 const http = require('http'), fs = require('fs'), path = require('path');
 const PUB = path.join(__dirname, '..', 'public'), FAKE = fs.readFileSync(path.join(__dirname, 'fake_supabase.js'), 'utf8');
 const server = http.createServer((req, res) => { let p = decodeURIComponent(req.url.split('?')[0]); if (p === '/') p = '/index.html'; const f = path.join(PUB, p);

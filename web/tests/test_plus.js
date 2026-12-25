@@ -12,13 +12,13 @@ const NOW = '2026-10-26T10:00:00';
 const PRICES = [{ months: 1, inr: 199 }, { months: 12, inr: 1999 }], PACKS = [{ credits: 100, inr: 99 }, { credits: 300, inr: 249 }];
 let ok = 0, bad = 0; const check = (n, v) => { v ? ok++ : bad++; console.log((v ? 'ok   ' : 'FAIL ') + n) };
 // one family on a stand-in server; the same rules as the real functions: the order is priced by the server, a paid order gives its credits once
-async function family({ trial = '2026-11-02T10:00:00Z', until = null, credits = 0, statusFails = false, initialSub = null } = {}, run) {
+async function family({ trial = '2026-11-02T10:00:00Z', until = null, credits = 0, statusFails = false, initialSub = null, closed = false } = {}, run) {
   const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 400, height: 860 } });
   await ctx.clock.install({ time: new Date(NOW) }); await ctx.addInitScript(FAKE); await ctx.addInitScript(() => { window.DK_TEST.ai = 'plus' });
-  const st = { trial, until, credits, orders: [], claude: [], sub: initialSub, history: [] };
+  const st = { trial, until, credits, closed, orders: [], claude: [], sub: initialSub, history: [] };
   const live = () => st.sub && ['active', 'authenticated'].includes(st.sub.status);
   await ctx.route('**/functions/v1/plus', async route => { const body = JSON.parse(route.request().postData()); let j = {};
-    if (body.action === 'status') { if (statusFails) return route.fulfill({ status: 500, body: '{}' }); j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits, prices: PRICES, packs: PACKS, payments: true, subscription: st.sub, history: st.history } }
+    if (body.action === 'status') { if (statusFails) return route.fulfill({ status: 500, body: '{}' }); j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits, prices: PRICES, packs: PACKS, payments: !st.closed, subscription: st.sub, history: st.history } }
     if (body.action === 'order') { const item = PACKS.find(p => p.credits === body.credits); st.orders.push({ kind: 'ai', item }); j = { key_id: 'rzp_test_x', order_id: 'order_' + st.orders.length, amount: item.inr * 100, currency: 'INR', what: item.credits + ' AI credits', email: 'parent@example.in', name: 'P' } }
     if (body.action === 'verify') { const o = st.orders[st.orders.length - 1]; st.credits += o.item.credits; st.history.unshift({ paid_at: '2026-10-26T10:00:00Z', amount: o.item.inr * 100, kind: 'ai', credits: o.item.credits }); j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits } }
     if (body.action === 'subscribe') { const item = PRICES.find(p => p.months === body.months); st.orders.push({ kind: 'member', item }); j = { key_id: 'rzp_test_x', subscription_id: 'sub_1', what: 'DeepKids membership', email: 'parent@example.in', name: 'P' } }
@@ -39,7 +39,7 @@ async function family({ trial = '2026-11-02T10:00:00Z', until = null, credits = 
   await run(p, st); check('no page errors ' + errs.slice(0, 2).join(' | '), !errs.length); await b.close();
 }
 async function setup(p) {
-  await p.fill('#obName', 'Liri'); await p.click('[data-age="8"]'); await p.click('[data-b="combined"]');
+  await p.fill('#obName', 'Liri'); await p.click('[data-age="8"]'); await p.click('[data-b="combined"]:visible');
   for (let i = 0; i < 8; i++) { await p.evaluate(() => { for (let i = 0; i < 12; i++) { const c = [...document.querySelectorAll('[data-oblvl$=":3"]')].find(x => x.getAttribute('aria-pressed') !== 'true'); if (!c) break; c.click() } }); const n = await p.$('[data-ob="next"]'); if (!n) break; await n.click(); await p.waitForTimeout(150) }
   await p.evaluate(() => { S.guide = { on: false }; ui.guide = null; document.getElementById('guide')?.remove() });
 }
@@ -131,6 +131,8 @@ async function setup(p) {
     check('membership paid: the app opens, Settings says until when', await p.evaluate(() => typeof S !== 'undefined') && /Member until/.test(await p.evaluate(() => { openSheet({ mode: 'settings' }); return document.body.textContent }))) });
   await family({ statusFails: true, trial: '2026-10-25T10:00:00Z' }, async (p) => {
     check('if the status cannot be read, the app is never locked', await p.evaluate(() => typeof S !== 'undefined')) });
+  console.log('C2. the free week is over, but payments are not set up yet');
+  await family({ trial: '2026-10-25T10:00:00Z', closed: true }, async p => check('nobody is locked out while there is no way to pay', await p.evaluate(() => typeof S !== 'undefined' && !/free week is over/.test(document.body.innerText))));
   console.log('D. trying the app as a guest lasts 3 days');
   for (const [days, shows] of [[1, 'the app'], [4, 'the sign-in page, with no guest button']]) {
     const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 400, height: 860 } });
@@ -138,7 +140,7 @@ async function setup(p) {
     const p = await ctx.newPage(); await p.goto('http://localhost:8788/'); await p.waitForTimeout(2500);
     const t = await p.evaluate(() => document.body.innerText), app = await p.evaluate(() => typeof S !== 'undefined');
     if (days === 1) check('day 2 of the try-out: the app opens', app);
-    else check('after 3 days: the sign-in page, a message, no guest button', !app && /try-out is over/.test(t) && !(await p.$('#dkGuest')) && !!(await p.$('.dkgo')));
+    else check('after 3 days: the sign-in page, a message, no guest button', !app && /free days here are over/.test(t) && !(await p.$('#dkGuest')) && !!(await p.$('.dkgo')));
     await b.close();
   }
   { const b = await chromium.launch(), ctx = await b.newContext(), p = await ctx.newPage(); await p.goto('http://localhost:8788/'); await p.waitForTimeout(1500);

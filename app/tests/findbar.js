@@ -266,8 +266,8 @@ const { chromium } = require("playwright");
     "",
   );
   check(
-    "and says DeepKids will send the full lesson within 48 hours",
-    await p.evaluate(() => document.getElementById("main").textContent.includes("within 48 hours")),
+    "and says DeepKids will write the full lesson, without promising a day",
+    await p.evaluate(() => document.getElementById("main").textContent.includes("DeepKids will write the full lesson")),
     "",
   );
   await p.evaluate(() => document.getElementById("sheet").close());

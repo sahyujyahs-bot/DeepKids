@@ -320,6 +320,11 @@
    0.88
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.day-night-seasons.seasons.L5/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.5": {
   "src": "media/img/sci.day-night-seasons.seasons.L5/spot.5.webp",
   "drawn": true,

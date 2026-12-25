@@ -330,14 +330,14 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
     strmItems().forEach((B) => (S.tried.done["make:" + B.id] = today));
     return {
       firstLevels:
-        first.length && first.every((id) => [lv, lv - 1].includes(strmItems().find((B) => B.id === id).level)),
-      moved: next.length && next.every((B) => B.level === lv + 1 && !first.includes(B.id)),
+        first.length && first.every((id) => strmItems().find((B) => B.id === id).level === lv),
+      moved: next.length && next.every((B) => Math.abs(B.level - lv) === 1 && !first.includes(B.id)),
       gone: uwMake() === "",
       more: /What else might/.test(uwMore()) && intSuggest().length > 0,
     };
   });
-  check("the Streams card starts at the child's level and the one below", mem.firstLevels);
-  check("things made or marked Not for me are not offered again, and the next level comes", mem.moved);
+  check("the Streams card starts at the child's level", mem.firstLevels);
+  check("things made or marked Not for me are not offered again, and the nearest level comes", mem.moved);
   check("when everything is made the card goes, and more interests are suggested", mem.gone && mem.more);
   const triv = await p.evaluate(() => {
     S.tried = { done: {}, no: {}, seen: {} };

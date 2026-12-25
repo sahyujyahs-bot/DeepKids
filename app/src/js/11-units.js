@@ -375,6 +375,7 @@ function fxShow(html) {
     } else d.showModal();
   }
   iamFollow();
+  if (VISIT) visitCheck(); // the new page took the bar with it
   return d;
 }
 // scroll to a card or a part, gently unless the family has asked their device for less motion
@@ -1173,7 +1174,7 @@ const fxHere = () => (FXSI >= 0 ? FXALL?.sections?.[FXSI] || null : null);
 async function fxOpen(id, straightIn, from, part, sec) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
-  if (linkKey() === "unit|" + id) linkDone();
+  if (ui.visitAt && ui.visitAt !== "unit|" + id) return visitLeave();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
   const pic = document.getElementById("fxDlg")?.open ? null : growFrom();
   let u;
@@ -2276,7 +2277,7 @@ function fxDaySteps(u, n) {
 const onBoardTrack = () => ["ncert", "cambridge", "nios"].includes(S.board);
 const onDkTrack = () => ["combined", "none"].includes(S.board);
 function dkUnitOpen(id) {
-  if (onDkTrack() || tab === "newunits") return true;
+  if (onDkTrack() || tab === "newunits" || S.linked?.[id]) return true;
   const B = boardsOn();
   return unitChapters(id).some((i) => B.includes(i.board));
 }

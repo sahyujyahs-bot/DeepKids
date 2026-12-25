@@ -241,6 +241,28 @@
    0.815
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.399,
+  "crop": [
+   0.0,
+   0.0,
+   0.9616,
+   0.9156
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.animal-behaviour.animal-communication.L5/spot.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.413,
+  "crop": [
+   0.0672,
+   0.1202,
+   0.9328,
+   0.8798
+  ]
+ },
  "spot.3": {
   "src": "media/img/sci.animal-behaviour.animal-communication.L5/spot.3.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

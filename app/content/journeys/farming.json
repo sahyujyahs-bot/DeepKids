@@ -2,7 +2,8 @@
  "id": "farming",
  "name": "Farming",
  "for": [
-  "Farming"
+  "Farming",
+  "Plants"
  ],
  "match": [
   "farm",

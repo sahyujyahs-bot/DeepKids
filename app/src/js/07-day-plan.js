@@ -369,6 +369,9 @@ function prepBlock(date, when) {
 }
 // gathering a thing takes about a minute; a lesson's brief takes three to read
 const prepMins = (its) => Math.max(5, Math.ceil(its.reduce((a, p) => a + (p.kind === "guide" ? 3 : 1), 0) / 5) * 5);
+// what the family chose to do on a day itself ("Do it now", "Tomorrow"), without what is finished or not for them
+const nowUnits = (date) =>
+  (S.now?.[date] || []).map(unitBy).filter((u) => u && !lessonDone(u.k) && !uxNo().includes(u.k.slice(5)));
 function lessonsOn(date) {
   const L = [];
   S.subjects.forEach((s) => {
@@ -403,10 +406,9 @@ function lessonsOn(date) {
   });
   // units the family chose to do now or tomorrow (S.now) go in front of the day's other lessons, which move later the same
   // day (past the end of the study day if need be); a unit already done that day is not added again
-  (S.now?.[date] || []).forEach((k) => {
-    const u = unitBy(k);
-    if (!u || rank[statusOf(k)] >= 2 || L.some((z) => z.u.k === k && z.done)) return;
-    const i = L.findIndex((z) => z.u.k === k),
+  nowUnits(date).forEach((u) => {
+    if (L.some((z) => z.u.k === u.k && z.done)) return;
+    const i = L.findIndex((z) => z.u.k === u.k),
       tot = sessionsFor(u),
       l = i >= 0 ? L.splice(i, 1)[0] : { s: u.subj, u, n: nextPart(u, tot), tot, bonus: true },
       at = L.findIndex((z) => !z.done);
@@ -862,11 +864,15 @@ const DAYMOVE = new Set(["lesson", "warm", "refresh", "paper", "exps", "mynote",
 let _planMemo = null;
 // the same, for any other figure a screen asks for many times: worked out once per drawn screen
 const drawnOnce = (key, work) => (_planMemo ? (key in _planMemo ? _planMemo[key] : (_planMemo[key] = work())) : work());
+// `date`'s day. Asked for outside a drawing (a tap on a tick), what it needs many times is still worked out only once
 function dayPlan(date) {
-  if (_planMemo?.[date]) return _planMemo[date];
-  const L = planFor(date);
-  if (_planMemo) _planMemo[date] = L;
-  return L;
+  if (_planMemo) return (_planMemo[date] ||= planFor(date));
+  _planMemo = {};
+  try {
+    return planFor(date);
+  } finally {
+    _planMemo = null;
+  }
 }
 function planFor(date) {
   const L = buildDayPlan(date);

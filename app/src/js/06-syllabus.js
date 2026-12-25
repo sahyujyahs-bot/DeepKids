@@ -203,14 +203,15 @@ function sessionsLeft(u) {
   for (let n = nextPart(u, tot); n <= tot; n++) q.push({ u, n, tot });
   return q;
 }
-// every session still to come in a subject, in order
-const lessonQueue = (subj) => stepped(subj, pinOrder(subj, plannedUnits(subj).flatMap(sessionsLeft)));
-// the days those sessions fall on. `wk` is a learning goal that may use weekends for its own lessons, until its date
-function schedule(subj, limitDays = 420, fromTomorrow = false, queue = lessonQueue(subj), wk = goalWeekends()) {
+// every session still to come in a subject, in the plan's order, and the same with today's Shuffle in it
+const planQueue = (subj) => pinOrder(subj, plannedUnits(subj).flatMap(sessionsLeft));
+const lessonQueue = (subj) => stepped(subj, planQueue(subj));
+// the days those sessions fall on. Shuffle changes today only: the days after have the plan's own order again, where a lesson that was
+// shuffled in goes on tomorrow once it is begun. `wk` is a learning goal that may use weekends for its own lessons, until its date
+function schedule(subj, limitDays = 420, queue = planQueue(subj), wk = goalWeekends()) {
   const out = [];
   if (S.unschool) {
     // the board's own days first, then the rest of the plan, one a day
-    if (fromTomorrow) return schedule(subj, limitDays).filter((x) => x.date > today);
     const put = new Set();
     uwDays()
       .slice(0, limitDays)
@@ -236,8 +237,11 @@ function schedule(subj, limitDays = 420, fromTomorrow = false, queue = lessonQue
   for (let k = 0; k < limitDays && queue.length; k++) {
     const s = iso(d);
     const on = days.includes(d.getDay()) || (wk && isWeekend(s) && s <= wk.by && wk.ks.includes(queue[0].u.k));
-    if (on && !off[s] && !S.skips[s + "|" + subj] && !(s === today && (doneToday || fromTomorrow)))
+    if (on && !off[s] && !S.skips[s + "|" + subj] && !(s === today && doneToday)) {
+      if (s === today) queue = stepped(subj, queue);
       out.push({ date: s, subj, ...fxTake(queue, s) });
+      if (s === today && stepsOf(subj).length) queue = planAgain(subj, queue);
+    }
     d.setDate(d.getDate() + 1);
   }
   return out;
@@ -251,6 +255,14 @@ function pinOrder(s, q) {
     later = S.later?.[s] || [], // "Do later" holds for a started lesson too
     going = (x) => statusOf(x.u.k) === "learning" && !later.includes(x.u.k);
   return [...N, ...R.filter(going), ...readyFirst(R.filter((x) => !going(x)))];
+}
+// the plan's own order again for what is left after today's shuffled lesson
+function planAgain(s, q) {
+  const at = new Map(plannedUnits(s).map((u, i) => [u.k, i]));
+  return pinOrder(
+    s,
+    [...q].sort((a, b) => at.get(a.u.k) - at.get(b.u.k)),
+  );
 }
 // the lessons still to do in a subject, in the order they come up; lessonOrder has today's Shuffle in it too
 const lessonLine = (s) =>

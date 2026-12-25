@@ -23,6 +23,7 @@ function googleFamily() {
       ui.lgBusy = false;
       tab = savedTab();
       render();
+      linkOpen();
     });
   }
   return true;
@@ -443,6 +444,7 @@ function obBuild(stay) {
       () => toast("Your plan is saved on this device only. Sign in any time from App settings to keep it safe.", 7000),
       f.n && f.need > f.have ? 9800 : 1800,
     );
+  linkOpen();
 }
 const FXPQ = {
   math: {

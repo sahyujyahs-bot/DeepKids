@@ -9,7 +9,22 @@
    "animal"
   ],
   "st": [
-   "nature"
+   "nature.sitspot",
+   "nature.birdcount",
+   "solarpunk.waterbowl",
+   "shadow.handshadows",
+   "origami.dog",
+   "origami.cat",
+   "research.lookagain",
+   "systems.stringweb",
+   "fossils.cousins",
+   "fossils.bonecompare",
+   "nature.square",
+   "fossils.selectiondots",
+   "nature.fieldquestion",
+   "mindlab.whohasmind",
+   "origami.frog",
+   "solarpunk.corner"
   ]
  },
  "Plants": {
@@ -23,7 +38,19 @@
    "seed"
   ],
   "st": [
-   "nature"
+   "nature.leafrub",
+   "solarpunk.seedballs",
+   "solarpunk.paperpot",
+   "kitchen.sprouts",
+   "solarpunk.dripbottle",
+   "clay.seedpot",
+   "clay.leaftile",
+   "nature.adopttree",
+   "solarpunk.compost",
+   "nature.square",
+   "heredity.seedsaving",
+   "solarpunk.corner",
+   "nature.seasonwheel"
   ]
  },
  "Evolution": {
@@ -34,7 +61,10 @@
    "evolution"
   ],
   "st": [
-   "fossils"
+   "fossils",
+   "heredity.familychart",
+   "heredity.coinbabies",
+   "heredity.seedsaving"
   ]
  },
  "Prehistoric Life": {
@@ -46,7 +76,8 @@
    "extinct"
   ],
   "st": [
-   "fossils"
+   "fossils",
+   "past.drawerdig"
   ]
  },
  "Genetics": {
@@ -59,7 +90,8 @@
    "inherit"
   ],
   "st": [
-   "heredity"
+   "heredity",
+   "fossils.cousins"
   ]
  },
  "Microorganisms": {
@@ -70,6 +102,12 @@
    "germ",
    "microb",
    "bacteria"
+  ],
+  "st": [
+   "heredity.cellmodel",
+   "kitchen.curd",
+   "solarpunk.compost",
+   "kitchen.yeast"
   ]
  },
  "Life": {
@@ -82,7 +120,13 @@
    "life"
   ],
   "st": [
-   "heredity"
+   "heredity",
+   "nature.sitspot",
+   "nature.square",
+   "fossils.cousins",
+   "fossils.timerope",
+   "fossils.bonecompare",
+   "systems.stringweb"
   ]
  },
  "Body": {
@@ -94,6 +138,19 @@
    "body",
    "heart",
    "bone"
+  ],
+  "st": [
+   "sound.feelsound",
+   "shadow.handshadows",
+   "mindlab.memorytray",
+   "dance.facestory",
+   "mindlab.blindtouch",
+   "dance.talagrid",
+   "mindlab.illusioncards",
+   "mindlab.reactionruler",
+   "fossils.bonecompare",
+   "mindlab.sleepdiary",
+   "heredity.cellmodel"
   ]
  },
  "Health": {
@@ -102,6 +159,16 @@
   ],
   "w": [
    "health"
+  ],
+  "st": [
+   "heredity.cellmodel",
+   "mindlab.memorytray",
+   "debate.sayback",
+   "mindlab.blindtouch",
+   "kitchen.curd",
+   "maps.foodmap",
+   "mindlab.reactionruler",
+   "mindlab.sleepdiary"
   ]
  },
  "Living Well": {
@@ -113,6 +180,19 @@
   "w": [
    "sleep",
    "wellbeing"
+  ],
+  "st": [
+   "nature.sitspot",
+   "research.wonderwall",
+   "debate.sayback",
+   "civics.houserules",
+   "books.faces",
+   "dance.talagrid",
+   "debate.debatenight",
+   "solarpunk.compost",
+   "systems.iceberg",
+   "mindlab.sleepdiary",
+   "systems.mapsystem"
   ]
  },
  "Food & Nutrition": {
@@ -122,6 +202,18 @@
   "w": [
    "food",
    "nutrition"
+  ],
+  "st": [
+   "kitchen.sinkfloat",
+   "systems.chain",
+   "kitchen.sprouts",
+   "kitchen.curd",
+   "systems.journey",
+   "maps.foodmap",
+   "kitchen.turmeric",
+   "kitchen.paneer",
+   "kitchen.yeast",
+   "systems.mapsystem"
   ]
  },
  "Brain": {
@@ -132,7 +224,9 @@
    "brain"
   ],
   "st": [
-   "mindlab"
+   "mindlab",
+   "magic.twentyone",
+   "magic.vanishingcoin"
   ]
  },
  "Mind": {
@@ -146,7 +240,10 @@
    "memory"
   ],
   "st": [
-   "mindlab"
+   "mindlab",
+   "debate",
+   "books.faces",
+   "magic.vanishingcoin"
   ]
  },
  "Consciousness": {
@@ -169,7 +266,9 @@
    "particle"
   ],
   "st": [
-   "quantum"
+   "quantum",
+   "kitchen.colourclimb",
+   "kitchen.crystals"
   ]
  },
  "Quantum Physics": {
@@ -199,7 +298,10 @@
    "reaction"
   ],
   "st": [
-   "kitchen"
+   "kitchen",
+   "cloth.kitchendye",
+   "cloth.bluedye",
+   "clay.kulhad"
   ]
  },
  "Material Science": {
@@ -211,7 +313,21 @@
    "material"
   ],
   "st": [
-   "paper"
+   "paper.columns",
+   "paper.bridge",
+   "paper.tower",
+   "clay.pinchpot",
+   "clay.diya",
+   "clay.kulhad",
+   "clay.matka",
+   "hardware.conductors",
+   "shadow.seethrough",
+   "research.fairwrite",
+   "past.mudwall",
+   "kitchen.warmcup",
+   "cloth.fingercord",
+   "cloth.braid3",
+   "sound.quietbox"
   ]
  },
  "Forces, Motion & Speed": {
@@ -226,7 +342,15 @@
    "friction"
   ],
   "st": [
-   "paper"
+   "kinetic",
+   "paper.spinner",
+   "origami.dart",
+   "paper.columns",
+   "paper.bridge",
+   "paper.tower",
+   "magic.risingsnake",
+   "kitchen.sinkfloat",
+   "hardware.motorfan"
   ]
  },
  "Light & Shadows": {
@@ -239,7 +363,14 @@
    "colour"
   ],
   "st": [
-   "shadow"
+   "shadow",
+   "codes.mirror",
+   "nature.shadowstick",
+   "stars.moonball",
+   "stars.eclipse",
+   "kinetic.lightcatcher",
+   "quantum.cdspectro",
+   "codes.morsetorch"
   ]
  },
  "How Things Work": {
@@ -254,7 +385,13 @@
    "how things"
   ],
   "st": [
-   "hardware"
+   "systems",
+   "hardware",
+   "kinetic.camfigure",
+   "kinetic.comebackcan",
+   "shadow.periscope",
+   "maps.needlecompass",
+   "sound.stringphone"
   ]
  },
  "Inventions & Inventors": {
@@ -262,6 +399,20 @@
   "w": [
    "inventor",
    "invention"
+  ],
+  "st": [
+   "sound.stringphone",
+   "hardware.papercircuit",
+   "shadow.periscope",
+   "hardware.switch",
+   "hardware.electromagnet",
+   "hardware.motorfan",
+   "solarpunk.solarcooker",
+   "solarpunk.potcooler",
+   "scifi.futuregadget",
+   "maps.needlecompass",
+   "kitchen.warmcup",
+   "hardware.torch"
   ]
  },
  "Space": {
@@ -276,7 +427,10 @@
    "star"
   ],
   "st": [
-   "stars"
+   "stars",
+   "scifi.planetcomic",
+   "nature.moondiary",
+   "quantum.cdspectro"
   ]
  },
  "Celestial Bodies": {
@@ -292,7 +446,9 @@
    "comet"
   ],
   "st": [
-   "stars"
+   "stars",
+   "nature.moondiary",
+   "nature.shadowstick"
   ]
  },
  "Earth Science": {
@@ -307,6 +463,21 @@
    "volcano",
    "earthquake",
    "ocean"
+  ],
+  "st": [
+   "nature.sitspot",
+   "fossils.fossilcast",
+   "fossils.fossilnotes",
+   "fossils.timerope",
+   "maps.needlecompass",
+   "maps.contourhill",
+   "maps.rivermap",
+   "nature.weather",
+   "solarpunk.raincatch",
+   "nature.seasonwheel",
+   "kitchen.crystals",
+   "solarpunk.potcooler",
+   "stars.sunrise"
   ]
  },
  "Geography": {
@@ -319,6 +490,12 @@
    "mountain",
    "river",
    "desert"
+  ],
+  "st": [
+   "maps",
+   "boardgames.chowkabara",
+   "stars.findnorth",
+   "nature.seasonwheel"
   ]
  },
  "Sustainability": {
@@ -333,7 +510,15 @@
    "climate"
   ],
   "st": [
-   "solarpunk"
+   "solarpunk",
+   "systems.stringweb",
+   "systems.journey",
+   "systems.loops",
+   "systems.bucket",
+   "systems.backfire",
+   "systems.mapsystem",
+   "hardware.solar",
+   "maps.foodmap"
   ]
  },
  "Math": {
@@ -346,7 +531,14 @@
    "maths"
   ],
   "st": [
-   "maths"
+   "maths",
+   "boardgames",
+   "kolam.predict",
+   "coding.sort",
+   "quantum.quantumdice",
+   "magic.twentyone",
+   "magic.numbertrick",
+   "research.countchart"
   ]
  },
  "Geometry": {
@@ -359,9 +551,20 @@
    "symmetry"
   ],
   "st": [
-   "maths",
+   "maths.tangram",
+   "maths.tiling",
+   "maths.folding",
+   "maths.flexagon",
+   "maths.pistring",
+   "maths.ropesquare",
+   "maths.solids",
+   "maths.onestroke",
    "kolam",
-   "origami"
+   "origami",
+   "paper.mobius",
+   "kinetic.hingedtriangles",
+   "stars.quadrant",
+   "shadow.treeheight"
   ]
  },
  "Algebra": {
@@ -369,6 +572,22 @@
   "w": [
    "algebra",
    "pattern"
+  ],
+  "st": [
+   "maths.tiling",
+   "coding.arrows",
+   "coding.rangoli",
+   "maths.magicsquare",
+   "past.doublingweights",
+   "coding.guess",
+   "magic.numbertrick",
+   "kolam.predict",
+   "codes.shift3",
+   "coding.binary",
+   "boardgames.nimsecret",
+   "maths.rhythm",
+   "coding.ifthen",
+   "kolam.dotsquare"
   ]
  },
  "Scientific Methods": {
@@ -380,7 +599,14 @@
    "scientific"
   ],
   "st": [
-   "research"
+   "research",
+   "nature.fieldquestion",
+   "nature.square",
+   "kitchen.warmcup",
+   "solarpunk.dripbottle",
+   "quiz.proofcards",
+   "quantum.hiddenshape",
+   "debate.weakdeck"
   ]
  },
  "History of Civilizations": {
@@ -392,7 +618,15 @@
    "harappa"
   ],
   "st": [
-   "past"
+   "past",
+   "boardgames.snakeladder",
+   "boardgames.pallanguzhi",
+   "boardgames.pachisi",
+   "boardgames.minichess",
+   "clay.diya",
+   "maps.oldmaps",
+   "maps.timemap",
+   "cloth.bluedye"
   ]
  },
  "Society & Rules": {
@@ -406,7 +640,10 @@
    "society"
   ],
   "st": [
-   "civics"
+   "civics",
+   "debate",
+   "boardgames.owngame",
+   "systems.iceberg"
   ]
  },
  "World Cultures": {
@@ -419,7 +656,19 @@
    "festival"
   ],
   "st": [
-   "kolam"
+   "kolam",
+   "boardgames.chowkabara",
+   "boardgames.pallanguzhi",
+   "boardgames.pachisi",
+   "words.homewords",
+   "words.manytongues",
+   "words.origins",
+   "dance.elderdance",
+   "cloth.bluedye",
+   "stars.nakshatra",
+   "past.familyrope",
+   "clay.diya",
+   "sound.tala"
   ]
  },
  "Languages": {
@@ -430,7 +679,10 @@
    "script"
   ],
   "st": [
-   "words"
+   "words",
+   "codes.firstletter",
+   "codes.pigpen",
+   "scifi.alienalphabet"
   ]
  },
  "Politics": {
@@ -441,7 +693,10 @@
    "election"
   ],
   "st": [
-   "civics"
+   "civics",
+   "debate.bothsides",
+   "debate.speechstrip",
+   "debate.petition"
   ]
  },
  "Art": {
@@ -459,7 +714,14 @@
   "via": "science",
   "st": [
    "kolam",
-   "books"
+   "books",
+   "cloth.vegprint",
+   "cloth.tiedye",
+   "cloth.printborder",
+   "clay.leaftile",
+   "paper.scene",
+   "nature.leafrub",
+   "kinetic.lightcatcher"
   ]
  },
  "Craft": {
@@ -479,7 +741,14 @@
   "via": "science",
   "st": [
    "paper",
-   "origami"
+   "clay",
+   "cloth",
+   "origami",
+   "books.minibook",
+   "kinetic.pinwheel",
+   "kinetic.mobile",
+   "solarpunk.shirtbag",
+   "kinetic.lightcatcher"
   ]
  },
  "Origami": {
@@ -497,7 +766,13 @@
   "via": "science",
   "st": [
    "origami",
-   "paper"
+   "paper",
+   "books.minibook",
+   "maths.folding",
+   "maths.flexagon",
+   "kinetic.balancebird",
+   "magic.mobiusloop",
+   "magic.risingsnake"
   ]
  },
  "Stitching": {
@@ -514,7 +789,12 @@
    "knit",
    "weav"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "cloth",
+   "solarpunk.shirtbag",
+   "kolam.dotsquare"
+  ]
  },
  "Building Things": {
   "t": [
@@ -533,7 +813,12 @@
   "via": "science",
   "st": [
    "paper",
-   "hardware"
+   "kinetic",
+   "hardware",
+   "clay.coilpot",
+   "past.mudwall",
+   "solarpunk.solarcooker",
+   "origami.box"
   ]
  },
  "Building Hardware": {
@@ -552,7 +837,8 @@
   ],
   "via": "science",
   "st": [
-   "hardware"
+   "hardware",
+   "arduino"
   ]
  },
  "Animation": {
@@ -566,7 +852,18 @@
   ],
   "via": "science",
   "st": [
-   "books"
+   "books.nowords",
+   "books.strip",
+   "books.flipbook",
+   "books.character",
+   "books.thumbs",
+   "books.comicbook",
+   "shadow.handshadows",
+   "shadow.puppets",
+   "kinetic.balancebird",
+   "kinetic.camfigure",
+   "paper.mouth",
+   "paper.scene"
   ]
  },
  "Coding": {
@@ -580,7 +877,11 @@
   ],
   "via": "science",
   "st": [
-   "coding"
+   "coding",
+   "arduino",
+   "codes.shift3",
+   "codes.wheel",
+   "codes.keyword"
   ]
  },
  "Photography": {
@@ -617,7 +918,10 @@
   ],
   "via": "science",
   "st": [
-   "sound"
+   "sound",
+   "dance.talagrid",
+   "maths.rhythm",
+   "arduino.buzzertune"
   ]
  },
  "Dance": {
@@ -630,7 +934,10 @@
   ],
   "via": "science",
   "st": [
-   "dance"
+   "dance",
+   "sound.feelsound",
+   "sound.tala",
+   "mindlab.reactionruler"
   ]
  },
  "Drama & Theatre": {
@@ -647,7 +954,20 @@
   ],
   "via": "science",
   "st": [
-   "shadow"
+   "shadow.handshadows",
+   "shadow.puppets",
+   "dance.handshapes",
+   "dance.facestory",
+   "dance.propdance",
+   "scifi.radioplay",
+   "books.faces",
+   "books.character",
+   "paper.mouth",
+   "paper.scene",
+   "books.showtell",
+   "paper.city",
+   "dance.elderdance",
+   "debate.speechstrip"
   ]
  },
  "Magic Tricks": {
@@ -662,7 +982,13 @@
   ],
   "via": "science",
   "st": [
-   "magic"
+   "magic",
+   "coding.parity",
+   "codes.mirror",
+   "mindlab.illusioncards",
+   "paper.mobius",
+   "paper.walkthrough",
+   "shadow.waterflip"
   ]
  },
  "Chess": {
@@ -677,7 +1003,8 @@
   ],
   "via": "science",
   "st": [
-   "chessplay"
+   "chessplay",
+   "boardgames"
   ]
  },
  "Puzzles": {
@@ -696,7 +1023,14 @@
   "via": "science",
   "st": [
    "codes",
-   "maths"
+   "maths",
+   "magic.numbertrick",
+   "magic.twentyone",
+   "boardgames.nimsecret",
+   "coding.bug",
+   "coding.guess",
+   "quiz.riddletrail",
+   "paper.walkthrough"
   ]
  },
  "Trivia": {
@@ -710,7 +1044,6 @@
   ],
   "via": "science",
   "st": [
-   "trivia",
    "quiz"
   ]
  },
@@ -725,7 +1058,11 @@
   ],
   "via": "science",
   "st": [
-   "debate"
+   "debate",
+   "civics.houserules",
+   "civics.gramsabha",
+   "civics.billgame",
+   "research.whosays"
   ]
  },
  "Sports & Movement": {
@@ -747,7 +1084,22 @@
    "football",
    "game"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "dance.handshapes",
+   "dance.propdance",
+   "dance.talagrid",
+   "mindlab.reactionruler",
+   "dance.floorpattern",
+   "maps.pacemap",
+   "maps.treasuremap",
+   "kinetic.comebackcan",
+   "boardgames.owngame",
+   "arduino.reaction",
+   "kinetic.balancebird",
+   "paper.spinner",
+   "origami.dart"
+  ]
  },
  "Yoga & Martial Arts": {
   "t": [],
@@ -763,7 +1115,17 @@
    "yoga",
    "martial"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "dance.handshapes",
+   "nature.sitspot",
+   "kinetic.balancebird",
+   "books.faces",
+   "dance.talagrid",
+   "mindlab.reactionruler",
+   "mindlab.sleepdiary",
+   "mindlab.blindtouch"
+  ]
  },
  "Cooking": {
   "t": [
@@ -783,7 +1145,11 @@
   ],
   "via": "science",
   "st": [
-   "kitchen"
+   "kitchen",
+   "systems.journey",
+   "maps.foodmap",
+   "clay.kulhad",
+   "solarpunk.solarcooker"
   ]
  },
  "Farming": {
@@ -802,8 +1168,19 @@
   ],
   "via": "science",
   "st": [
-   "solarpunk",
-   "nature"
+   "solarpunk.seedballs",
+   "solarpunk.paperpot",
+   "kitchen.sprouts",
+   "solarpunk.dripbottle",
+   "solarpunk.compost",
+   "nature.weather",
+   "solarpunk.raincatch",
+   "heredity.seedsaving",
+   "nature.seasonwheel",
+   "systems.journey",
+   "maps.foodmap",
+   "clay.seedpot",
+   "solarpunk.corner"
   ]
  },
  "Gardening": {
@@ -822,8 +1199,19 @@
   ],
   "via": "science",
   "st": [
-   "solarpunk",
-   "nature"
+   "solarpunk.seedballs",
+   "solarpunk.paperpot",
+   "nature.leafrub",
+   "kitchen.sprouts",
+   "solarpunk.dripbottle",
+   "solarpunk.waterbowl",
+   "clay.seedpot",
+   "solarpunk.compost",
+   "nature.adopttree",
+   "nature.square",
+   "solarpunk.raincatch",
+   "solarpunk.corner",
+   "heredity.seedsaving"
   ]
  },
  "Pets": {
@@ -839,7 +1227,18 @@
   "a": [
    "pet"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "origami.dog",
+   "origami.cat",
+   "shadow.handshadows",
+   "solarpunk.waterbowl",
+   "research.lookagain",
+   "fossils.cousins",
+   "fossils.bonecompare",
+   "mindlab.whohasmind",
+   "nature.fieldquestion"
+  ]
  },
  "Why Questions": {
   "t": [
@@ -851,7 +1250,13 @@
    "why"
   ],
   "st": [
-   "research"
+   "research",
+   "quiz.proofcards",
+   "quantum.hiddenshape",
+   "kitchen.sinkfloat",
+   "nature.fieldquestion",
+   "nature.shadowstick",
+   "systems.iceberg"
   ]
  },
  "Mysteries in Science": {
@@ -869,7 +1274,17 @@
    "unknown"
   ],
   "st": [
-   "research"
+   "quantum",
+   "research.wonderwall",
+   "research.lookagain",
+   "mindlab.illusioncards",
+   "past.drawerdig",
+   "magic.mobiusloop",
+   "magic.floatingcard",
+   "kolam.predict",
+   "codes.counting",
+   "stars.moonball",
+   "mindlab.whohasmind"
   ]
  },
  "Comics": {
@@ -879,7 +1294,14 @@
    "cartoon"
   ],
   "st": [
-   "books"
+   "books.nowords",
+   "books.strip",
+   "books.faces",
+   "books.character",
+   "books.thumbs",
+   "books.showtell",
+   "books.comicbook",
+   "scifi.planetcomic"
   ]
  },
  "Fiction": {
@@ -888,7 +1310,12 @@
    "fiction"
   ],
   "st": [
-   "books"
+   "books",
+   "scifi.whatifdeck",
+   "scifi.planetcomic",
+   "scifi.radioplay",
+   "scifi.alienalphabet",
+   "words.invent"
   ]
  },
  "Sci Fi": {
@@ -901,7 +1328,10 @@
   ],
   "via": "science",
   "st": [
-   "scifi"
+   "scifi",
+   "stars.solarwalk",
+   "codes.pigpen",
+   "quantum.zoomladder"
   ]
  }
 }

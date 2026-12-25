@@ -334,6 +334,22 @@
    0.8725
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.me-and-others.me-and-others.L1/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.93,
+  "crop": [
+   0.0,
+   0.3095,
+   1.0,
+   0.6905
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.me-and-others.me-and-others.L1/spot.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "story.0": {
   "src": "media/img/sci.me-and-others.me-and-others.L1/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

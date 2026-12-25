@@ -707,6 +707,17 @@
    0.9381
   ]
  },
+ "spot.2": {
+  "src": "media/img/sci.food.balanced-diet.L3/spot.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.474,
+  "crop": [
+   0.0384,
+   0.1304,
+   0.9616,
+   0.8696
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.food.balanced-diet.L3/spot.5.webp",
   "drawn": true,

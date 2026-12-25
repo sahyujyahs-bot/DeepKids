@@ -33,4 +33,5 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   );
   console.log("errors", errs.length ? errs.join(" | ") : "none");
   await b.close();
+  process.exit(none && some && !errs.length ? 0 : 1);
 })();

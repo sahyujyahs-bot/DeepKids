@@ -335,6 +335,22 @@
    0.9083
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.457,
+  "crop": [
+   0.0326,
+   0.1151,
+   0.9674,
+   0.8849
+  ]
+ },
+ "spot.1": {
+  "src": "media/img/sci.what-is-real.consciousness.L4/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.5": {
   "src": "media/img/sci.what-is-real.consciousness.L4/spot.5.webp",
   "drawn": true,

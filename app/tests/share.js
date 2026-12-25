@@ -1,6 +1,6 @@
 /* Share: a unit, a stream, a thing to make, a lens, a why question, a paper and a trivia pack each have a Share button that
    sends their public page (the phone's share sheet, or copied); every address the app can make is a page in web/public; and
-   what a visitor was reading on a public page (dk-from-unit) waits on Today and opens. Run python3 web/build_web.py first. */
+   a link into the app (dk-from-unit) opens that very thing, once. Run python3 web/build_web.py first. */
 const URL = process.argv[2] || "http://127.0.0.1:8777/app.html";
 const { chromium } = require("playwright");
 const fs = require("fs"),
@@ -44,7 +44,7 @@ const fs = require("fs"),
   await p.evaluate("fxExit()");
   await p.waitForFunction("!document.getElementById('fxDlg').open");
 
-  // each kind: open it the way a visitor's card does, then press its own Share button
+  // each kind: open it from a link, then press its own Share button
   const keys = await p.evaluate(() => [
     "stream:origami",
     "stream:why",
@@ -58,25 +58,18 @@ const fs = require("fs"),
     "triv:space",
   ]);
   for (const k of keys) {
-    await p.evaluate((k) => {
+    const title = await p.evaluate((k) => {
       window.sent = null;
       localStorage.setItem("dk-from-unit", k);
       ui.sheet = null;
       ui.strm = ui.strmOpen = null;
       tab = "today";
       render();
+      linkOpen();
+      return keyInfo(k).title;
     }, k);
-    const card = await p.$(".fxlink .fxcont");
-    if (!card) {
-      bad.push(k + ": no card on Today");
-      continue;
-    }
-    const title = await p.evaluate("document.querySelector('.fxlink b').textContent");
-    if (!(await p.evaluate("(async () => { const i = document.querySelector('.fxlink img'); await i.decode().catch(() => {}); return i.naturalWidth > 0; })()")))
-      bad.push(k + ": the card's picture is missing");
-    await card.click();
     await p.waitForTimeout(150);
-    if (await p.evaluate("localStorage.getItem('dk-from-unit')")) bad.push(k + ": the card stays after it is opened");
+    if (await p.evaluate("localStorage.getItem('dk-from-unit')")) bad.push(k + ": would open again next time");
     const btn = await p.$('#main [data-act="share"], main [data-act="share"]');
     if (!btn) {
       bad.push(k + ": no Share button on its screen");
@@ -106,8 +99,10 @@ const fs = require("fs"),
     if (/^(make|stream:(?!why|lens|trivia)|paper|triv|lens)/.test(k) && !fs.readFileSync(f, "utf8").includes(`/?open=${k}"`))
       bad.push(to + " does not open " + k);
   });
-  await p.evaluate("localStorage.setItem('dk-from-unit', 'make:nothing'); ui.sheet = null; tab = 'today'; render()");
-  if (await p.$(".fxlink")) bad.push("a card for a thing that does not exist");
+  const lost = await p.evaluate(
+    "localStorage.setItem('dk-from-unit', 'make:nothing'); ui.sheet = null; tab = 'today'; linkOpen(); tab + isPage()",
+  );
+  if (lost !== "todayfalse") bad.push("a link to a thing that does not exist opened " + lost);
   await b.close();
   console.log(bad.length ? "SHARE FAIL\n" + bad.join("\n") : `share: ok (${all.length} addresses)`);
   process.exit(bad.length ? 1 : 0);

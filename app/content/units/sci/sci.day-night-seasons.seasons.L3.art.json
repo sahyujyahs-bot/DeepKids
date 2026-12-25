@@ -372,6 +372,27 @@
   "drawn": true,
   "ar": 1.331
  },
+ "spot.1": {
+  "src": "media/img/sci.day-night-seasons.seasons.L3/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "spot.4": {
+  "src": "media/img/sci.day-night-seasons.seasons.L3/spot.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.249,
+  "crop": [
+   0.0,
+   0.023,
+   0.9155,
+   0.977
+  ]
+ },
+ "spot.6": {
+  "src": "media/img/sci.day-night-seasons.seasons.L3/spot.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "story.0": {
   "src": "media/img/sci.day-night-seasons.seasons.L3/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",

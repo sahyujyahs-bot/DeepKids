@@ -64,10 +64,10 @@ function goalDates(ks, wk, draft) {
   const left = ks.map(unitBy).filter((u) => u && !lessonDone(u.k));
   return [...new Set(left.map((u) => u.subj))].map((s) => {
     const mine = left.filter((u) => u.subj === s),
-      q = lessonQueue(s),
+      q = planQueue(s),
       queue = draft ? [...mine.flatMap(sessionsLeft), ...q.filter((x) => !ks.includes(x.u.k))] : q,
       need = mine.reduce((n, u) => n + sessionsLeft(u).length, 0),
-      dates = schedule(s, 900, false, queue, wk)
+      dates = schedule(s, 900, queue, wk)
         .filter((x) => ks.includes(x.u.k))
         .map((x) => x.date);
     return { s, need, dates };
@@ -174,6 +174,7 @@ function goalPlace(g) {
     const nx = S.next?.[s] || [];
     nx.forEach((k, i) => ks.includes(k) && (g.was[k] = nx[i + 1] || ""));
     ks.forEach((k) => planLesson(s, k));
+    stepEnd(s);
     S.next = { ...S.next, [s]: [...ks, ...nx.filter((k) => !ks.includes(k))] };
     S.later = { ...S.later, [s]: (S.later?.[s] || []).filter((k) => !ks.includes(k)) };
   });

@@ -153,6 +153,7 @@ const UWDAYS = 14;
 function uwDays() {
   return drawnOnce("uwdays", () => {
     const St = uxSt(),
+      lv = S.levels?.sci || 3,
       { lists, ids, out } = uwLists(),
       fresh = (id) => DATA.units?.[id] && uwState(id) === "none" && !uwNo(id),
       whys = {},
@@ -253,7 +254,8 @@ function uwDays() {
     if (dayOff(today)) return [{ units: [] }, ...rest({ ...St.shown })];
     // today: what it already shows, or the day that Shuffle brought here
     const n = uwStep();
-    let now = St.board?.step === n && St.board;
+    // the cards on the board now, or those from before Shuffle when it goes all the way back; another level, chosen today, brings new ones
+    let now = [St.board, St.first].find((B) => B?.date === today && B.step === n && (B.lv || lv) === lv);
     if (now) {
       const seen = { ...St.shown };
       // one started somewhere else today takes the place of one not opened yet
@@ -263,7 +265,13 @@ function uwDays() {
           if (at >= 0 && !now.units.some((y) => y.id === x.id)) now.units[at] = x;
         });
       now.units = fill(
-        now.units.filter((x) => (fresh(x.id) || uwState(x.id) === "learning") && !uwNo(x.id)),
+        now.units.filter(
+          (x) =>
+            !uwNo(x.id) &&
+            (uwState(x.id) === "learning" ||
+              // one that came for an interest goes when the interest does
+              (fresh(x.id) && (!x.why || why(x.id) === x.why || first.includes(x.id)))),
+        ),
         seen,
         today,
       );
@@ -284,9 +292,10 @@ function uwDays() {
         for (let i = 0; i < n; i++) id = next(line, s2, addDays(today, i), []) || id;
         if (id) now.units = [now.units[0], { id, why: why(id) }];
       }
-      now = { date: today, step: n, ...now };
+      now = { date: today, step: n, lv, ...now };
     }
     St.board = now;
+    if (!n) St.first = now;
     const shown = { ...St.shown };
     [...now.units.map((x) => x.id), now.idea].forEach((id) => id && (shown[id] = today));
     return [now, ...rest(shown)];
@@ -312,10 +321,8 @@ const chosenRows = () =>
     );
 const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 // the tag on a unit from a level above the child's, wherever one is offered
-const highTag = (id) =>
-  +id.split(".L")[1] > (S.levels?.[id.split(".")[0]] || S.levels?.sci || 3)
-    ? `<span class="hightag">↑ Higher level</span>`
-    : "";
+const aboveTag = (level, own) => (level > own ? `<span class="hightag">↑ Higher level</span>` : "");
+const highTag = (id) => aboveTag(+id.split(".L")[1], S.levels?.[id.split(".")[0]] || S.levels?.sci || 3);
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
@@ -382,28 +389,17 @@ function uwBite() {
 // a Today card for a thing to make, a lens moment or a trivia round: tap to open it, or say it is not for them
 const uwTried = (cls, act, body, key) =>
   `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button>${uwTools(key, key, { like: key, ink: true })}</div>`;
-// the things to make that fit their interests (the streams interests.json names in st, or on the interests' topics) and are
-// neither made nor turned down: their level and the one below first, then one level up at a time, then the easier ones
+// the things to make for their interests (tagged in interests.json; for words a family typed, or a book or game at home, found
+// by its words) that are neither made nor turned down: the nearest level to the child's that has any left
 function uwMakePool() {
   const maps = likesNow().map((x) => ixMap(x.t)),
-    lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
     fit = strmItems().filter(
       (B) =>
         !triedOut("make:" + B.id) &&
-        maps.some(
-          (m) =>
-            m.st?.includes(strmOf(B).k) ||
-            B.topics.some((t) => m.t.includes(t.split(".")[1])) ||
-            (m.w.length && ixHas([B.name, B.idea].join(" "), m.w)),
-        ),
-    );
-  return (
-    [
-      fit.filter((B) => B.level === lv || B.level === lv - 1),
-      ...[1, 2, 3, 4].map((n) => fit.filter((B) => B.level === lv + n)),
-      fit.filter((B) => B.level < lv - 1),
-    ].find((T) => T.length) || []
-  );
+        maps.some((m) => (m.st ? m.st.includes(B.id) : m.w.length && ixHas(B.name + " " + B.idea, m.w))),
+    ),
+    gap = Math.min(...fit.map(strmGap));
+  return fit.filter((B) => strmGap(B) === gap);
 }
 // the one thing to make from Streams for a day, a different one each day; one that was shown and not made can come back
 const uwMakeId = (day = dayNo) =>
@@ -418,7 +414,7 @@ const uwMakeId = (day = dayNo) =>
         from = liked.length ? liked : pool;
       return from[uwSeed(day) % Math.max(1, from.length)]?.id;
     },
-    (x) => !triedOut("make:" + x) && strmItems().some((B) => B.id === x),
+    (x) => !triedOut("make:" + x) && (justBegan("make:" + x) || uwMakePool().some((B) => B.id === x)),
   );
 function uwMake(day = dayNo) {
   const B = strmItems().find((x) => x.id === uwMakeId(day));
@@ -426,12 +422,12 @@ function uwMake(day = dayNo) {
     ? uwTried(
         "k-project",
         `data-act="strmopen" data-id="${esc(B.id)}"`,
-        `<span class="eyebrow">Streams › ${strmOf(B).name} › Level ${B.level}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
+        `<span class="eyebrow">Streams › ${strmOf(B).name} › Level ${B.level}</span><b>${esc(B.name)}</b>${aboveTag(B.level, ownLevel())}<span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
         "make:" + B.id,
       )
     : "";
 }
-// interests they might like next: the ones that share a topic or a stream with what they already like, and that have
+// interests they might like next: the ones that share a topic or a thing to make with what they already like, and that have
 // something to make or a lens waiting
 function intSuggest() {
   const mine = intSt().map((x) => x.t),
@@ -440,7 +436,7 @@ function intSuggest() {
       (m.t || []).filter((t) => maps.some((x) => x.t.includes(t))).length +
       (m.st || []).filter((k) => maps.some((x) => x.st?.includes(k))).length,
     fresh = (n, m) =>
-      (m.st || []).some((k) => strmAll(k).some((B) => !triedOut("make:" + B.id))) ||
+      (m.st || []).some((id) => !triedOut("make:" + id)) ||
       lensAll().some((L) => L.for.includes(n) && L.moments.some((mo) => !triedOut(lensKey(L, mo))));
   return Object.entries(DATA.interests || {})
     .filter(([n, m]) => !mine.includes(n) && fresh(n, m))
@@ -449,10 +445,16 @@ function intSuggest() {
     .slice(0, 4)
     .map((x) => x[0]);
 }
-// one big why question that fits what they like (an interest, or a book or game at home); the same one stays all day
+// one big why question made for one of their interests (its "for"), at any level; one the family typed, or a book or game at
+// home, is found by its words. The same one stays all day
 function uwWhy(day = dayNo) {
-  const words = likesNow().flatMap((x) => searchWords(x.t)),
-    L = whyAll().filter((x) => !triedOut("why:" + x.n) && words.some((w) => wordIn(x.q.toLowerCase(), w))),
+  const mine = likesNow().map((x) => x.t),
+    words = mine.filter((t) => !DATA.interests?.[t]).flatMap(searchWords),
+    L = whyAll().filter(
+      (x) =>
+        !triedOut("why:" + x.n) &&
+        (x.for.some((t) => mine.includes(t)) || words.some((w) => wordIn(x.q.toLowerCase(), w))),
+    ),
     n = uwStay(
       "why",
       day,
@@ -583,7 +585,7 @@ function unschoolToday() {
     habit = dayPlan(today).find((i) => i.kind === "habit");
   uxSt().seen = 1;
   save();
-  return `${linkCard()}${findBar()}${
+  return `${findBar()}${
     ui.uxFirst && !uwStep() && !off
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""

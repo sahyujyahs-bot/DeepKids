@@ -97,6 +97,6 @@ const weekSay = () =>
     : `${weekHave.n} of ${weekHave.of} ${weekHave.of === 1 ? "lesson" : "lessons"} for the coming week ${weekHave.n === 1 ? "is" : "are"} on this device, with the pictures. They open without internet. Videos and IAm still need it.`;
 // back online: the account opens again if it could not be reached, and the week goes on
 function backOnline() {
-  if (ACC && DBR && !store && S?.setup) openAccount(ACC);
+  if (ACC && DBR && !store && !opening && S?.setup && !VISIT) openAccount(ACC);
   weekKeepSoon();
 }
