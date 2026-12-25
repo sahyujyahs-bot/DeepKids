@@ -322,6 +322,11 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.1": {
+  "src": "media/img/sci.microorganisms.microbes-everywhere.L2/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.2": {
   "src": "media/img/sci.microorganisms.microbes-everywhere.L2/spot.2.webp",
   "drawn": true,

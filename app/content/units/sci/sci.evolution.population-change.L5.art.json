@@ -368,6 +368,17 @@
    0.91
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.evolution.population-change.L5/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.563,
+  "crop": [
+   0.0,
+   0.1739,
+   0.9693,
+   0.8261
+  ]
+ },
  "spot.2": {
   "src": "media/img/sci.evolution.population-change.L5/spot.2.webp",
   "drawn": true,

@@ -533,6 +533,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.6": {
+  "src": "media/img/sci.sky.solar-system.L5/spot.6.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
+ "spot.7": {
+  "src": "media/img/sci.sky.solar-system.L5/spot.7.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.323,
+  "crop": [
+   0.025,
+   0.0512,
+   0.9194,
+   0.9258
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.sky.solar-system.L5/story.0.webp",
   "credit": "Illustration made with OpenArt (GPT Image 2.5) from a DeepKids brief",

@@ -445,6 +445,11 @@
    0.9384
   ]
  },
+ "spot.1": {
+  "src": "media/img/sci.gravity.falling.L4/spot.1.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.2": {
   "src": "media/img/sci.gravity.falling.L4/spot.2.webp",
   "drawn": true,

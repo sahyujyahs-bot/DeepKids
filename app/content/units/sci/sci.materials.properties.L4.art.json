@@ -642,6 +642,11 @@
   "drawn": true,
   "ar": 1.0
  },
+ "spot.0": {
+  "src": "media/img/sci.materials.properties.L4/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "spot.2": {
   "src": "media/img/sci.materials.properties.L4/spot.2.webp",
   "drawn": true,
