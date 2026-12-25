@@ -442,6 +442,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.4": {
+  "src": "media/img/sci.energy.heat.L4/spot.4.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.45,
+  "crop": [
+   0.0,
+   0.0972,
+   0.9827,
+   0.9028
+  ]
+ },
  "spot.5": {
   "src": "media/img/sci.energy.heat.L4/spot.5.webp",
   "credit": "mckaysavage, CC BY 2.0, via Flickr",

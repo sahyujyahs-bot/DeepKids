@@ -291,6 +291,22 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.0": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.344,
+  "crop": [
+   0.0557,
+   0.0,
+   0.9443,
+   0.9361
+  ]
+ },
+ "spot.2": {
+  "src": "media/img/sci.habitats.where-life-lives.L4/spot.2.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "story.0": {
   "src": "media/img/sci.habitats.where-life-lives.L4/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
