@@ -27201,14 +27201,14 @@ function goalFixes({ ks, by }, D, end) {
   return out;
 }
 // the goal's lessons go to the front of the plan, ahead of everything else. Where the family had put them before is kept
-// (`was`: the lesson each one stood in front of), so stopping the goal puts them back
+// (`was`: the lessons that came after each one), so stopping the goal puts them back
 function goalPlace(g) {
   g.was = {};
   const by = {};
   g.ks.map(unitBy).forEach((u) => u && (by[u.subj] = by[u.subj] || []).push(u.k));
   Object.entries(by).forEach(([s, ks]) => {
     const nx = S.next?.[s] || [];
-    nx.forEach((k, i) => ks.includes(k) && (g.was[k] = nx[i + 1] || ""));
+    nx.forEach((k, i) => ks.includes(k) && (g.was[k] = nx.slice(i + 1)));
     ks.forEach((k) => planLesson(s, k));
     stepEnd(s);
     S.next = { ...S.next, [s]: [...ks, ...nx.filter((k) => !ks.includes(k))] };
@@ -27225,7 +27225,7 @@ function goalUnplace(g) {
       .reverse()
       .forEach(([k, next]) => {
         if (unitBy(k)?.subj !== s || lessonDone(k)) return;
-        const at = nx.indexOf(next);
+        const at = nx.findIndex((x) => next.includes(x)); // before the first of what came after it that is still there
         nx.splice(at < 0 ? nx.length : at, 0, k);
       });
     S.next = { ...S.next, [s]: nx };

@@ -32,6 +32,8 @@ const { chromium } = require("playwright");
       fxCards(u).forEach((c) => {
         const at = words(c.html).match(/undefined (min|step|question)|\[object|: undefined\b/);
         if (at) say(`"${at[0]}" on a card`, id, { p: c.key });
+        if (/(points|c[xy]|[xy][12]?|height|d)="[^"]*(NaN|undefined)/.test(c.html))
+          say("a chart with no numbers", id, { p: c.key });
       });
       const seen = new Set(),
         test = (it) => {

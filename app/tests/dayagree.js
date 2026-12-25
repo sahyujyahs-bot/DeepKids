@@ -160,6 +160,57 @@ const START = Date.parse("2026-12-28T10:00:00+05:30"),
     return { had, left: uwPicks().map((x) => x.why), int: S.interests.length };
   });
   say(gone.had && !gone.int && !gone.left.includes("Birds"), "an interest taken away takes its cards away", gone);
+  // a lesson that builds on one the family put first waits for it, even when that one is another day
+  const early = await u.evaluate(() => {
+    const all = Object.keys(DATA.units).filter((id) => id.startsWith("sci.") && id.endsWith(".L5")),
+      pre = (id) => unitLinks(unitBy("unit|" + id), "pre").filter((k) => k.endsWith(".L5")),
+      wrong = [];
+    let days = 0;
+    for (const t of ["Atoms & Particles", "Chemistry", "Space", "Animals"]) {
+      addInterest(t);
+      commit();
+      day(0);
+      const seen = new Set(uwLists().ids);
+      for (const id of all.filter((x) => pre(x).length && seen.has(x))) {
+        S.chosen = [
+          ...all
+            .filter((x) => !pre(x).length && x !== id)
+            .slice(0, 6)
+            .map((x) => "unit|" + x),
+          ...pre(id),
+        ];
+        const done = new Set();
+        day(0);
+        uwDays().forEach((d) => {
+          days++;
+          d.units.forEach((x) => {
+            if (x.id === id && !pre(id).every((k) => done.has(k))) wrong.push(id);
+            done.add("unit|" + x.id);
+          });
+        });
+      }
+      S.chosen = [];
+      act("inttoggle", { t });
+    }
+    return { wrong, days };
+  });
+  say(
+    early.days > 6 && !early.wrong.length,
+    "nothing comes before a lesson it builds on that waits in the plan",
+    early,
+  );
+
+  // a lesson Shuffle brought in goes when the level changes
+  const w = await family({ levels: { sci: 5, math: 3, eng: 3, hin: 3 } }),
+    after = await w.evaluate(() => {
+      day(0);
+      act("shufday", { d: "1" });
+      act("shufday", { d: "1" });
+      act("lvlset", { s: "sci", l: "2" });
+      day(0);
+      return lessonsOn(today).map((l) => l.u.k);
+    });
+  say(after.length && after.every((k) => k.endsWith(".L2")), "a shuffled lesson of the old level goes with it", after);
   await b.close();
   process.exit(bad ? 1 : 0);
 })();

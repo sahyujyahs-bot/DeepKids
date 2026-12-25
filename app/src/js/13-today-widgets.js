@@ -195,8 +195,9 @@ function uwDays() {
         }),
       ),
       far = (id) => (near.has(id) ? 0 : lvGap(id)),
-      // where to look for what a unit builds on: everything for one of their own level, else only its own line
-      waitsFor = (x) => (lvGap(x) ? [line.includes(x) ? line : ideas] : [line, ideas]),
+      // where to look for what a unit builds on: what the family put first, and everything for one of their own level, else
+      // only its own line
+      waitsFor = (x) => [first, ...(lvGap(x) ? [line.includes(x) ? line : ideas] : [line, ideas])],
       // the next one of a line for day d: the nearest level, then not on the board yet, then the longest ago; never before
       // one it builds on that is still to do, unless the family put it there (flat)
       next = (L, shown, d, not, flat) => {

@@ -410,6 +410,9 @@ def check(path):
     for c in u["challenges"]:
         steps(f"challenge {c.get('id')}", c.get("flow"))
         if not c.get("general") or not c.get("creative") or not c.get("your_turn"): P(f"challenge {c.get('id')}: needs general, creative and your_turn")
+    for e in u.get("experiments") or []:
+        c = e.get("example_chart") or {}
+        if c.get("type") in ("line", "bar") and any(not isinstance(d.get("value"), (int, float)) for d in c.get("data") or []): P("example_chart: each point is one label and one number; use a table for two sets of results")
     if any(not isinstance(x, str) for x in u.get("applications") or []): P("applications: each one is a sentence, not an object")
     def items(owner, L, n):
         if len(L) < n: P(f"{owner}: {len(L)} items (needs {n}+)")
