@@ -43,8 +43,7 @@ SIMS["sound-jar"] = {
       meterBox = new T.LineSegments(
         new T.EdgesGeometry(new T.BoxGeometry(0.5, 2.4, 0.5)),
         new T.LineBasicMaterial({ color: 0xa9c0f0 }),
-      ),
-      panel = mechText(S, [0, 0, 0], 0.0105, 2, true);
+      );
     base.position.y = -1.85;
     lid.position.y = 1.8;
     jar.position.y = 0;
@@ -58,24 +57,28 @@ SIMS["sound-jar"] = {
     meterBox.position.set(6.4, 0.2, 0);
     rings.forEach((r) => r.position.set(0, -0.7, 0));
     scene.add(jar, lid, base, pipe, pump, stand, watch, face, hand, dots, meter, meterBox, ...rings);
-    S.label("ticking watch", [0, 0.35, 0], 0.62);
-    S.label("pump", [4.7, -1.2, 0], 0.62);
-    S.label("what you hear", [6.4, 1.8, 0], 0.62);
-    S.label("bits of air", [-0.2, 2.5, 0], 0.62);
+    life4Name(S, "ticking watch", [0, 0.2, 0.9], 0.6);
+    life4Name(S, "glass jar", [-1.2, -2.5, 1.9], 0.6);
+    life4Name(S, "pipe", [3.2, -1.3, 0.3], 0.6);
+    life4Name(S, "pump", [4.7, -1.2, 0.3], 0.6);
+    life4Name(S, "blue dots: air", [-0.2, 2.5, 0], 0.6);
+    life4Name(S, "gold arcs: sound", [3.4, 0.4, 0.5], 0.6);
+    life4Name(S, "green bar: heard", [6.2, 2.2, 0], 0.6);
     camera.position.set(2.2, 1.2, 12.5);
     S.orbit.target.set(2.4, 0, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     // heard loudness: thinner air carries less; a little still comes through the stand and the glass, so it never reaches zero
     const heard = () => 0.04 + 0.96 * amount ** 1.5;
     const tell = () => {
       const pct = Math.round(amount * 100);
       S.say(
         pct > 85
-          ? "The watch ticks. Its shaking pushes on the air, and the air carries the tick to your ear."
+          ? "The watch shakes the air, and the air carries the tick to you. Pump the air out and watch the green bar."
           : pct > 8
-            ? `Less air (${pct}%). Fewer bits of air to hand the shaking on, so the tick gets fainter.`
-            : "Almost no air. The tick is very faint. Sound needs something to travel through. Space has no air, so it is silent there. (Real jars still let a little sound through the stand.)",
+            ? `Air left: ${pct}%. Fewer bits of air pass the shaking on, so the tick is fainter: ${Math.round(heard() * 100)}% as loud.`
+            : "Almost no air, so almost no sound. Space has no air, so it is silent. (A little still comes through the stand.)",
       );
     };
     const sync = () => {
@@ -98,7 +101,6 @@ SIMS["sound-jar"] = {
       if (!auto) amount = target = v / 100;
       sync();
       tell();
-      panel.set([`Air left: ${Math.round(amount * 100)}%`, `Heard: ${Math.round(heard() * 100)}%`]);
     });
     S.frame((dt, t) => {
       if (Math.abs(target - amount) > 0.001) {
@@ -166,8 +168,9 @@ SIMS["sound-echo"] = {
       floor = new T.Mesh(new T.BoxGeometry(14, 0.2, 3), simMat(T, 0x5b7a4a, 0.9)),
       wall = new T.Mesh(new T.BoxGeometry(0.5, 2.4, 3), simMat(T, 0xc0794a, 0.9)),
       kid = new T.Group(),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
-      wallName = S.label("fort wall", [0, 2.8, 0], 0.7);
+      wallName = life4Name(S, "fort wall", [0, 1.3, 1.8], 0.6),
+      goName = life4Name(S, "sound going", [0, 0, 0], 0.6),
+      backName = life4Name(S, "echo coming back", [0, 0, 0], 0.6);
     floor.position.set(0, -0.1, 0);
     kid.add(
       simAt(new T.Mesh(new T.CylinderGeometry(0.22, 0.28, 0.9, 12), simMat(T, 0x3a7bd5)), 0, 0.45),
@@ -175,29 +178,34 @@ SIMS["sound-echo"] = {
     );
     kid.position.set(X0, 0, 0);
     scene.add(floor, wall, kid, out, back);
-    S.label("you clap", [X0, 2, 0], 0.7);
+    life4Name(S, "you clap", [X0, 2, 0], 0.6);
+    life4Name(S, "ground", [X0 + 2.2, -0.45, 1.6], 0.5);
     camera.position.set(0, 2.5, 14);
     S.orbit.target.set(0, 1, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 22;
+    life4Lift(S);
     const echoAt = () => (2 * dist) / SPEED;
+    let said = "";
     const tell = () => {
-      const e = echoAt();
-      S.say(
-        `Clap, and the sound runs to the wall and bounces back. The wall is ${dist} metres away, so the echo comes back after ${e.toFixed(2)} seconds. ${
-          dist < 17
-            ? "That is too soon: the echo blends into your clap, and you hear no separate echo."
-            : "Far enough that you hear the clap, then the echo."
-        } Sound goes about ${SPEED} metres in a second. Slowed ${SLOW} times here.${
-          sums
-            ? ` Sum: the sound goes there and back (2 × ${dist} = ${2 * dist} m) in ${e.toFixed(2)} s. Speed = distance ÷ time = ${Math.round((2 * dist) / e)} m/s. A real stopwatch is late by about 0.2 s, so time many claps and use the average.`
-            : ""
-        }`,
-      );
+      const e = echoAt(),
+        text =
+          t < 0
+            ? `The wall is ${dist} m away. Tap Clap: the sound runs to the wall and bounces back.`
+            : t < e
+              ? `Timer: ${Math.max(t, 0).toFixed(1)} s. The sound runs to the wall (slowed ${SLOW} times here). Sound goes ${SPEED} m each second.`
+              : `The echo came back after ${e.toFixed(2)} s. ${
+                  dist < 17 ? "Too soon: it blends into your clap." : "You hear the clap, then the echo."
+                }`;
+      if (sums && t >= 0)
+        S.say(
+          (said = `${text} Sum: 2 × ${dist} m ÷ ${e.toFixed(2)} s = ${Math.round((2 * dist) / e)} m/s. A stopwatch is late by 0.2 s: time many claps.`),
+        );
+      else if (text !== said) S.say((said = text));
     };
     const place = () => {
       wall.position.set(wallX() + 0.25, 1.2, 0);
-      wallName.position.set(wallX() + 0.25, 2.9, 0);
+      wallName.position.set(wallX() + 0.25, 1.3, 1.8);
       keep.constant = wallX();
       t = Math.min(t, 99);
     };
@@ -218,8 +226,7 @@ SIMS["sound-echo"] = {
     S.frame((dt) => {
       if (t >= 0 && !S.calm) t += dt / SLOW;
       const r = SPEED * Math.max(t, 0) * PER,
-        d = dist * PER,
-        heardBack = t >= echoAt();
+        d = dist * PER;
       out.visible = t >= 0 && r > 0.05 && r < d + 0.05;
       out.position.set(X0, 0, 0);
       out.scale.setScalar(Math.max(r, 0.01));
@@ -227,19 +234,16 @@ SIMS["sound-echo"] = {
       // after the bounce, the sound looks as if it comes from a clap the same distance behind the wall
       const rb = r - d;
       back.visible = t >= 0 && rb > 0 && rb < 2 * d + 0.05;
+      goName.visible = out.visible;
+      const goY = Math.min(r * 0.71, 3);
+      goName.position.set(X0 + Math.sqrt(Math.max(0, r * r - goY * goY)), goY + 0.5, 0);
+      backName.visible = back.visible && r < 9;
+      backName.position.set(X0 + 2 * d - Math.sqrt(Math.max(0, r * r - goY * goY)), goY + 0.5, 0);
       back.position.set(X0 + 2 * d, 0, 0);
       back.scale.setScalar(Math.max(r, 0.01));
       back.material.opacity = out.material.opacity;
       if (back.visible && r > 2 * d) back.visible = false;
-      panel.set([
-        t < 0
-          ? "Tap Clap"
-          : heardBack
-            ? `Echo after ${echoAt().toFixed(2)} s`
-            : `Timer: ${Math.max(t, 0).toFixed(2)} s`,
-        `Wall: ${dist} m away`,
-        `Speed of sound: ${SPEED} m/s`,
-      ]);
+      tell();
     });
     place();
     tell();
@@ -277,9 +281,7 @@ SIMS["sound-what-shakes"] = {
       // a bansuri: the air inside the tube is what shakes
       flute = new T.Group(),
       air = waveDots(T, 70, 0x9fd0ff, 0.07),
-      name = S.label("", [0, 3.9, 0], 0.9),
-      what = S.label("", [0, -2.9, 0], 1),
-      panel = mechText(S, [0, 0, 0], 0.0105, 2, true);
+      name = life4Name(S, "Bansuri (bamboo flute)", [0, 3.4, 0], 0.5);
     fork.add(simAt(new T.Mesh(new T.CylinderGeometry(0.14, 0.14, 1.4, 12), grey), 0, -0.7));
     // flatten the square grid into a disc, so it can be a drum skin
     const flat = [];
@@ -316,10 +318,33 @@ SIMS["sound-what-shakes"] = {
     string.position.y = 0.5;
     tabla.position.y = 0.3;
     flute.position.y = 0.3;
+    // the names on the parts of each one
+    const tags = {
+      fork: [
+        ["prongs: they shake", [2.4, 0.6, 0.3]],
+        ["handle", [1.1, -2.2, 0.3]],
+      ],
+      string: [
+        ["string: it shakes", [0, 1.5, 0.3]],
+        ["bridge", [-3.1, 1.0, 0.3]],
+        ["bridge", [3.1, 1.0, 0.3]],
+        ["gourd: the body", [0, -1.4, 0.9]],
+      ],
+      tabla: [
+        ["skin: it shakes", [2.6, 0.9, 0.6]],
+        ["drum body", [0, -1.7, 0.6]],
+      ],
+      flute: [
+        ["bamboo tube", [0, 1.4, 0.3]],
+        ["blue dots: air", [0, -0.8, 0.5]],
+      ],
+    };
+    for (const k in tags) tags[k] = tags[k].map(([t, at]) => life4Name(S, t, at, 0.6));
     camera.position.set(0, 1.2, 10.5);
     S.orbit.target.set(0, 0.2, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     // each one: its name, how many times a second it really shakes (about), and what shakes
     const INFO = {
       fork: ["Tuning fork", 440, "the two prongs shake"],
@@ -330,12 +355,11 @@ SIMS["sound-what-shakes"] = {
     const show = () => {
       for (const k in parts) parts[k].visible = k === which;
       air.visible = which === "flute";
+      for (const k in tags) tags[k].forEach((tag) => (tag.visible = k === which));
       name.userData.set(INFO[which][0]);
-      what.userData.set(`Here ${INFO[which][2]}`);
       S.say(
-        `${INFO[which][0]}: ${INFO[which][2]}. In real life it shakes about ${INFO[which][1]} times each second, much too fast to see. Here it is slowed ${slow} times, and drawn shaking more than it really does, so you can see it. Every sound starts with something shaking.`,
+        `${INFO[which][0]}: ${INFO[which][2]}. Really about ${INFO[which][1]} shakes a second. Here it is slowed ${slow} times and drawn bigger. Every sound starts with shaking.`,
       );
-      panel.set([INFO[which][0], `≈ ${INFO[which][1]} shakes a second`]);
     };
     const tabs = S.buttons([
       ["Fork", () => ((which = "fork"), show())],
@@ -383,17 +407,14 @@ const BAND_STUFF = {
   copper: {
     name: "Copper (metal)",
     gap: 0,
-    note: "Its electrons are already free to move, so any push from a battery makes a current.",
   },
   silicon: {
     name: "Silicon (semiconductor)",
     gap: 1.1,
-    note: "A small gap: light with enough energy lifts electrons across. That is how a solar cell works.",
   },
   diamond: {
     name: "Diamond (insulator)",
     gap: 5.5,
-    note: "A huge gap: ordinary light cannot lift electrons across, so no current, and the light passes through. That is why diamond is clear.",
   },
 };
 const BAND_UP = 0.8; // drawn height of one electron-volt of gap
@@ -432,21 +453,23 @@ SIMS["band-gaps"] = {
         simMat(T, 0xffffff, 0.3, { emissive: 0xffc83d, emissiveIntensity: 0 }),
       ),
       wire = new T.Mesh(new T.BoxGeometry(2.2, 0.06, 0.06), simMat(T, 0xb08a4a, 0.4)),
-      gapName = S.label("", [0, 0, 0], 0.8),
-      upName = S.label("empty band: free to move", [0, 0, 0], 0.8),
-      lowName = S.label("full band: stuck in place", [0, 0, 0], 0.8),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
+      gapName = life4Name(S, "", [0, 0, 0], 0.7),
+      upName = life4Name(S, "empty band: free to move", [0, 0, 0], 0.7),
+      lowName = life4Name(S, "full band: stuck in place", [0, 0, 0], 0.7),
+      stuckName = life4Name(S, "blue dots: stuck electrons", [0, 0, 0], 0.7),
+      goldName = life4Name(S, "gold: free electrons", [0, 0, 0], 0.7),
+      lightName = life4Name(S, "white dot: light", [0, 0, 0], 0.7),
       m4 = new T.Matrix4(),
       cars = []; // electrons that have been lifted across: { x, y, vx, seat }
     lower.position.set(0, FULL / 2, 0);
     wire.position.set(W + 1.3, 0, 0);
     scene.add(lower, upper, seats, free, photon, bulb, wire);
+    life4Name(S, "wire", [W + 1.3, 0.55, 0], 0.6);
+    life4Name(S, "bulb", [W + 3.1, 1.15, 0], 0.6);
     seats.frustumCulled = free.frustumCulled = false;
     const seatAt = (i) => [-W + 0.3 + (i % 12) * ((2 * W - 0.6) / 11), 0.3 + Math.floor(i / 12) * 0.55];
-    camera.position.set(0, 4, 15.5);
-    S.orbit.target.set(1, 3, 0);
     S.orbit.minDistance = 8;
-    S.orbit.maxDistance = 24;
+    S.orbit.maxDistance = 28;
     const hole = new Set();
     const layout = () => {
       const gap = BAND_STUFF[mat].gap,
@@ -463,9 +486,15 @@ SIMS["band-gaps"] = {
       upName.visible = !metal;
       upName.position.set(0, top + 0.45, 0);
       lowName.userData.set(metal ? "one wide band, part full" : "full band: stuck in place");
-      lowName.position.set(0, -0.5, 0);
-      S.orbit.target.set(1, top / 2 + 0.3, 0);
-      camera.position.set(0, top / 2 + 1.2, Math.max(12.5, (top + 3) / 0.8));
+      goldName.position.set(W + 2, metal ? 2.9 : FULL + gap * BAND_UP + 0.4, 0);
+      // the view: the bands sit in the top two thirds of the picture, clear of the text panel
+      const d = Math.max(12.5, (top + 1.75) / 0.458),
+        ty = top + 1 - 0.414 * d; // the top of the picture is just above the bands' name
+      lowName.position.set(0, -0.45, 0);
+      stuckName.position.set(0, -0.45 - 0.08 * d, 0.3);
+      S.orbit.target.set(1, ty, 0);
+      camera.position.set(0, ty + 0.9, d);
+      wxTagSize(S, d);
       hole.clear();
       cars.length = 0;
       for (let i = 0; i < SEATS; i++) {
@@ -480,13 +509,13 @@ SIMS["band-gaps"] = {
     const tell = () => {
       const lifts = photonE >= gapNow && mat !== "copper";
       S.say(
-        `${BAND_STUFF[mat].name}. ${BAND_STUFF[mat].note} Light with ${photonE.toFixed(1)} eV in each packet is ${bandLightWords(photonE)}. ${
-          mat === "copper"
-            ? ""
-            : lifts
-              ? "That is enough to lift an electron across the gap: it can now move, and the bulb glows."
-              : "That is not enough for the gap, so no electron moves and the light passes through."
-        } Bands are a model of what electrons can do inside a solid. The gap is drawn to scale in energy; the electrons are drawn far too big. A battery pushes them to the right. Hot silicon also conducts better; hot copper conducts worse.`,
+        mat === "copper"
+          ? `${BAND_STUFF[mat].name}: no gap. Its electrons already move freely, so the bulb glows. (Electrons drawn far too big.)`
+          : `${BAND_STUFF[mat].name}: gap ${gapNow} eV. Light of ${photonE.toFixed(1)} eV is ${bandLightWords(photonE)}. ${
+              lifts
+                ? "It lifts electrons across the gap, so the bulb glows."
+                : "It cannot lift an electron across: no current, and the light passes through."
+            } (Electrons drawn far too big.)`,
       );
     };
     S.buttons([
@@ -521,6 +550,9 @@ SIMS["band-gaps"] = {
       }
       photon.position.set(px, metal ? FULL : FULL + (gap * BAND_UP) / 2, 0);
       photon.visible = !metal && (photonE < gap ? true : px < -W);
+      lightName.visible = photon.visible;
+      goldName.visible = cars.length > 0;
+      lightName.position.set(px, photon.position.y - (0.9 * camera.position.distanceTo(S.orbit.target)) / 10.5, 0);
       for (let i = cars.length - 1; i >= 0; i--) {
         const c = cars[i];
         if (c.seat >= 0 && c.rise < 1) {
@@ -548,11 +580,6 @@ SIMS["band-gaps"] = {
         1.5,
         cars.filter((c) => c.x > -W && (c.seat < 0 || c.rise >= 1)).length / 6,
       );
-      panel.set([
-        BAND_STUFF[mat].name.split(" (")[0],
-        gap ? `gap ${gap} eV` : "no gap",
-        `light ${photonE.toFixed(1)} eV`,
-      ]);
     });
     layout();
   },
@@ -578,7 +605,6 @@ SIMS["entropy-mix"] = {
         new T.BoxGeometry(0.08, 5, 4),
         new T.MeshStandardMaterial({ color: 0xffffff, transparent: true, opacity: 0.35, roughness: 0.3 }),
       ),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
       red = [];
     let up = false, // the divider has been lifted
       counting = false;
@@ -592,21 +618,24 @@ SIMS["entropy-mix"] = {
       box.paint(i, red[i] ? RED : BLUE);
     }
     const nRed = red.filter(Boolean).length;
-    S.label("red", [-2, 5.7, 0], 0.8);
-    S.label("blue", [2, 5.7, 0], 0.8);
-    camera.position.set(0, 4.8, 13.5);
-    S.orbit.target.set(0, 2.4, 0);
+    life4Name(S, "red particles", [-3.5, 5.6, 0], 0.6);
+    life4Name(S, "blue particles", [3.5, 5.6, 0], 0.6);
+    const dividerName = life4Name(S, "divider", [0, 5.6, 0], 0.6);
+    camera.position.set(0, 5.2, 16);
+    S.orbit.target.set(0, 2.5, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 22;
+    life4Lift(S);
     let said = "";
     const tell = (share) => {
-      const text = counting
-        ? `With 10 particles, the sorted start comes back by chance 1 time in 252. With our 200 it is about 1 time in 10 followed by 58 zeros. Entropy is not just "mess": it counts how many ways the same look can happen. Mixed has by far the most ways. It could un-mix by chance, but it almost never will.`
-        : !up
-          ? "Red particles on one side, blue on the other, kept apart by a divider. Lift it and watch."
-          : share > 0.45
-            ? "Mixed. Nothing pushed them to mix: they just fly about and bump. There are far, far more mixed ways to be than sorted ways, so mixing is what almost always happens."
-            : "They are mixing. Each particle just flies about; none is trying to mix. But sorted is only one way to be, and mixed is a huge number of ways.";
+      const pct = Math.round(share * 20) * 5,
+        text = counting
+          ? "Counting: with 10 particles the sorted start comes back by chance 1 time in 252. With our 200, 1 in 10 followed by 58 zeros. Mixed has far more ways."
+          : !up
+            ? "Red particles on the left, blue on the right, kept apart by a divider. Lift it and watch."
+            : share > 0.45
+              ? `Mixed: ${pct}% of the red is on the right. Nothing pushed them: mixed has far more ways to be than sorted.`
+              : `Mixing: ${pct}% of the red is on the right (fully mixed is about 50%). No particle is trying to mix; they just fly and bump.`;
       if (text !== said) S.say((said = text));
     };
     S.buttons([
@@ -614,7 +643,7 @@ SIMS["entropy-mix"] = {
         "Lift the divider",
         () => {
           up = true;
-          divider.visible = false;
+          divider.visible = dividerName.visible = false;
           if (S.calm) box.moment();
         },
       ],
@@ -636,11 +665,6 @@ SIMS["entropy-mix"] = {
         if (red[i] && box.pos[i * 3] > mid) redRight++;
       }
       const share = redRight / nRed;
-      panel.set([
-        "Red on the right side:",
-        `${Math.round(share * 100)}% (fully mixed ≈ 50%)`,
-        up ? "Divider: up" : "Divider: down",
-      ]);
       tell(share);
     });
   },
@@ -689,16 +713,17 @@ SIMS["double-pendulum-twins"] = {
         rods.concat(bobs).forEach((m) => (m.position.z = k * 0.05));
         return { rods, bobs, trail, pts, s: null };
       }),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
+      names = [life4Name(S, "orange pendulum", [0, 0, 0], 0.58), life4Name(S, "blue pendulum", [0, 0, 0], 0.58)],
+      apart = life4Name(S, "apart: 0.0 rods", [-2.7, 4.6, 0], 0.62),
       peg = new T.Mesh(new T.SphereGeometry(0.12, 12, 8), simMat(T, 0xdddddd));
-    let diff = 0.1, // degrees between the two at the start
-      clock = 0;
+    let diff = 0.1; // degrees between the two at the start
     peg.position.set(0, PIVOT, 0);
     scene.add(peg);
-    S.label("orange pendulum and blue pendulum", [0, -2.2, 0], 0.7);
-    camera.position.set(0, 0.6, 14);
-    S.orbit.target.set(0, 0.6, 0);
-    S.orbit.minDistance = 8;
+    life4Name(S, "pivot", [0.8, PIVOT + 0.2, 0], 0.58);
+    life4Name(S, "thin lines: paths", [2.7, 4.6, 0], 0.58);
+    camera.position.set(0, 1.3, 11);
+    S.orbit.target.set(0, 1.3, 0);
+    S.orbit.minDistance = 7;
     S.orbit.maxDistance = 22;
     const rad = Math.PI / 180,
       place = (tw) => {
@@ -725,7 +750,6 @@ SIMS["double-pendulum-twins"] = {
         return [x2, y2];
       },
       reset = () => {
-        clock = 0;
         twins.forEach((tw, k) => {
           tw.s = [(120 + (k ? diff : 0)) * rad, -10 * rad, 0, 0];
           const [x, y] = [
@@ -738,23 +762,20 @@ SIMS["double-pendulum-twins"] = {
       },
       advance = (secs) => {
         for (let t = 0; t < secs; t += STEP) twins.forEach((tw) => (tw.s = dpStep(tw.s, STEP)));
-        clock += secs;
         const ends = twins.map(place),
           gap = Math.hypot(ends[0][0] - ends[1][0], ends[0][1] - ends[1][1]) / L;
-        const turn = Math.abs(twins[0].s[0] - twins[1].s[0]) / rad;
-        panel.set([
-          `Time: ${clock.toFixed(1)} s`,
-          `Start difference: ${diff} degrees`,
-          `Ends apart now: ${gap.toFixed(2)} rod lengths`,
-        ]);
-        return turn;
+        names.forEach((n, k) => n.position.set(ends[k][0] + (k ? 1.3 : -1.3), ends[k][1] + 0.55, 0.4));
+        apart.userData.set(`apart: ${gap.toFixed(1)} rods`);
+        return Math.abs(twins[0].s[0] - twins[1].s[0]) / rad;
       };
     S.slider("Tiny difference at the start", [0, 2, 0.1, 0.05], "°", (v) => {
       diff = v;
       reset();
       advance(0);
       S.say(
-        `Two pendulums, each a rod with another rod hanging from it. They start in almost the same place, ${v} degrees apart. Same rules, same gravity, nothing random. At first they swing together. Then they go different ways. A tiny difference grows and grows, so nobody can say where it will go far ahead. Real pendulums can never start exactly the same. Weather is like this too.`,
+        v
+          ? `Two double pendulums start ${v}° apart. Same rules, nothing random: they swing together, then split. A tiny difference grows, like in weather.`
+          : "Both start exactly the same, so they stay together. Real pendulums can never start exactly the same.",
       );
     });
     S.buttons([
@@ -791,7 +812,7 @@ SIMS["cold-boil"] = {
       push = (color) => new T.Mesh(new T.BoxGeometry(0.7, 1, 0.7), simMat(T, color, 0.5)),
       airBar = push(0x9aa7bd),
       vapBar = push(0x58b7ff),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true);
+      bubbleName = life4Name(S, "white dots: bubbles", [0, 1.7, 1.9], 0.6);
     jar.position.y = 1.4;
     lid.position.y = 4.2;
     base.position.y = -1.4;
@@ -800,20 +821,20 @@ SIMS["cold-boil"] = {
     scene.add(jar, lid, base, water, cup, bubbles, airBar, vapBar);
     airBar.position.set(-5.4, 0, 0);
     vapBar.position.set(5.4, 0, 0);
-    S.label("air pushes down", [-5.4, 3.7, 0], 0.62);
-    S.label("water pushes up", [5.4, 3.7, 0], 0.62);
-    S.label("water", [0, -2.2, 0], 0.62);
+    life4Name(S, "grey: air pushes down", [-5.0, 3.1, 0], 0.6);
+    life4Name(S, "blue: water pushes up", [5.0, 3.1, 0], 0.6);
+    life4Name(S, "glass jar", [0, 4.9, 0], 0.6);
+    life4Name(S, "water in a cup", [0, -2.2, 0.5], 0.6);
     camera.position.set(0, 2.8, 15);
     S.orbit.target.set(0, 1.4, 0);
     S.orbit.minDistance = 8;
     S.orbit.maxDistance = 24;
+    life4Lift(S);
     const tell = () => {
       const boil = boilsAt(air),
         going = vapourPush(temp) >= air;
       S.say(
-        `${going ? "Boiling!" : "Not boiling."} Water boils when its own push (the water pushes up with its vapour) is as big as the air's push down. With ${Math.round(air)} kPa of air, water boils at ${boil.toFixed(0)} °C. This water is ${temp} °C${
-          going && temp < 60 ? ": it boils while still only warm, and it would not cook an egg" : ""
-        }. Up a mountain there is less air above, so water boils cooler: about 88 °C in Leh and about 71 °C on Everest. A pressure cooker does the opposite. (Bars are drawn to the same scale.)`,
+        `${going ? "Boiling!" : "Not boiling."} Water boils when its push up (blue) reaches the air's push down (grey). With ${Math.round(air)} kPa of air it boils at ${boil.toFixed(0)} °C; this water is ${temp} °C.`,
       );
     };
     const sliders = [
@@ -845,7 +866,7 @@ SIMS["cold-boil"] = {
         bubbles.userData.put(i, Math.cos(a) * r, going ? -1.2 + k * 2.4 : -99, Math.sin(a) * r, 0.5 + k);
       }
       bubbles.userData.done();
-      panel.set([`Water: ${temp} °C`, `Air: ${Math.round(air)} kPa`, `Boils at ${boilsAt(air).toFixed(0)} °C here`]);
+      bubbleName.visible = going;
     });
     tell();
   },
@@ -925,28 +946,30 @@ SIMS["contour-hill"] = {
           depthWrite: false,
         }),
       ),
-      top = new T.PerspectiveCamera(30, 1, 0.1, 100),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true);
+      top = new T.PerspectiveCamera(30, 1, 0.1, 100);
     lineGeo.setAttribute("position", new T.BufferAttribute(new Float32Array(contourSegments(N, levels)), 3));
     top.position.set(0, 24, 0);
     top.up.set(0, 0, -1);
     top.lookAt(0, 0, 0);
     scene.add(land, lines, sea);
-    S.inset(top, "Map from above", [0.02, 0.02, 0.32]);
-    S.label("steep side", [2.6, 1.2, 0.2], 0.55);
-    S.label("gentle side", [-3.3, 1.2, -0.2], 0.55);
-    camera.position.set(0, 7, 12.5);
-    S.orbit.target.set(0, 0.6, 0);
+    S.inset(top, "Map from above", [0.02, 0.53, 0.3]); // top left, clear of the text panel
+    life4Name(S, "steep side", [2.8, 1.3, 0.4], 0.55);
+    life4Name(S, "gentle side", [-3.5, 1.3, -0.2], 0.55);
+    life4Name(S, "hill: drawn 2.5 times too tall", [0.4, 5.2, 0], 0.55);
+    life4Name(S, "brown lines: same height", [0, 0.3, 4.9], 0.55);
+    life4Name(S, "blue: water", [4.6, 0.7, 4.3], 0.55);
+    camera.position.set(-1, 9, 16);
+    S.orbit.target.set(-2.2, 0.8, 0);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 18;
+    S.orbit.maxDistance = 24;
+    life4Lift(S);
     let level = 25;
     S.slider("Water level", [0, 80, 25, 5], " m", (v) => {
       level = v;
       sea.scale.y = Math.max(0.001, level * HILL_UP);
       sea.position.y = (level * HILL_UP) / 2;
-      panel.set([`Water: ${level} m high`, `Lines every ${HILL_STEP} m`]);
       S.say(
-        `Each brown line joins places at the same height. The water's edge is one of these lines. Where lines are close together the hill is steep; far apart, gentle. The map from above is only lines. The hill is about 400 m across and 80 m high, drawn 2.5 times too tall so you can see the slopes.`,
+        `Water is ${level} m up. Each brown line joins places at the same height (a line every ${HILL_STEP} m); the water's edge is one. Lines close together: steep. Far apart: gentle.`,
       );
     });
     S.toggle("Show the lines", true, (on) => (lines.visible = on));
@@ -982,8 +1005,9 @@ SIMS["lake-in-winter"] = {
         new T.BoxGeometry(W, 1, 2),
         new T.MeshStandardMaterial({ color: 0xeaf6ff, roughness: 0.15, transparent: true, opacity: 0.92 }),
       ),
-      names = layers.map(() => S.label("", [0, 0, 1.2], 0.55)),
-      iceName = S.label("ice", [0, 0, 1.2], 0.55),
+      names = layers.map(() => life4Name(S, "", [0, 0, 1.2], 0.5)),
+      iceName = life4Name(S, "ice", [0, 0, 1.2], 0.55),
+      fishName = life4Name(S, "fish", [0, 0, 1], 0.55),
       fish = [0, 1, 2].map(() => {
         const f = new T.Group();
         f.add(
@@ -1008,7 +1032,6 @@ SIMS["lake-in-winter"] = {
         new T.EdgesGeometry(new T.BoxGeometry(W, LAKE_DEEP, 2)),
         new T.LineBasicMaterial({ color: 0xa9c0f0 }),
       ),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true),
       cold = new T.Color(0xd5f3ff),
       warm = new T.Color(0x1d5fb0),
       mix = new T.Color();
@@ -1018,10 +1041,15 @@ SIMS["lake-in-winter"] = {
       roof = 0;
     frame.position.y = LAKE_DEEP / 2;
     scene.add(...layers, ice, frame);
-    camera.position.set(0.5, 3.2, 13.5);
-    S.orbit.target.set(0, 2.4, 0);
+    life4Name(S, "°C in each layer", [W / 2 + 0.5, LAKE_DEEP + 0.9, 1], 0.55);
+    life4Name(S, "cold air: −8 °C", [-1.5, LAKE_DEEP + 1.0, 1], 0.55);
+    life4Name(S, "water: darker blue is warmer", [-W / 2 - 1.5, LAKE_DEEP / 2, 1], 0.55);
+    life4Name(S, "lake bottom", [-W / 2 - 0.9, 0.2, 1], 0.55);
+    camera.position.set(0.5, 3.6, 12.8);
+    S.orbit.target.set(0, 3.5, 0);
     S.orbit.minDistance = 8;
-    S.orbit.maxDistance = 22;
+    S.orbit.maxDistance = 24;
+    life4Lift(S);
     const draw = () => {
       const temps = lakeTemps(weeks),
         iceT = Math.min(1, Math.max(0, (weeks - 6) / 4)) * 1.5,
@@ -1041,19 +1069,14 @@ SIMS["lake-in-winter"] = {
       ice.scale.y = Math.max(iceT, 0.01);
       ice.position.y = sinks ? iceT / 2 : LAKE_DEEP - iceT / 2;
       iceName.position.set(-W / 2 - 0.55, ice.position.y, 1);
-      panel.set([
-        `Cold for ${weeks.toFixed(1)} weeks`,
-        `Air: −8 °C`,
-        `${sinks ? "Ice sinks (pretend)" : "Ice floats (real)"}`,
-      ]);
       S.say(
         weeks < 3
-          ? "Autumn turns to winter. The top water cools first. Cold water is heavier, so it sinks and the whole lake cools together. Numbers: the temperature of each slab."
+          ? "Autumn turns to winter. Cold water is heavier and sinks, so the whole lake cools together."
           : weeks < 6
-            ? "The whole lake is near 4 °C, where water is heaviest. Now the top cools further, but water colder than 4 °C is lighter, so it stays on top. The warmest, 4 °C water settles at the bottom."
+            ? "The lake is near 4 °C, where water is heaviest. Colder water is lighter and stays on top; the 4 °C water settles at the bottom."
             : sinks
-              ? "Pretend ice were heavier than water. It would sink and pile up from the bottom, and the whole lake could freeze solid. Fish would have no home."
-              : "Ice floats, because ice takes up about 9% more room than the same water, so it is lighter. The ice is a lid. Below it the water stays about 0 to 4 °C, and fish live on in the deep, warmer water. (Drawn simply: real layers are less neat, and a real lake's ice is much thinner than its depth.)",
+              ? "Pretend ice is heavier than water: it sinks and piles up, and the lake could freeze solid. Fish would have no home."
+              : "Ice floats: it takes up about 9% more room than water, so it is lighter. Under the ice lid, fish live on in 0 to 4 °C water. (Drawn simply.)",
       );
     };
     S.slider("Weeks of winter cold", [0, 10, 7, 0.1], " weeks", (v) => ((weeks = v), draw()));
@@ -1066,6 +1089,8 @@ SIMS["lake-in-winter"] = {
         f.rotation.y = Math.cos(s) > 0 ? 0 : Math.PI;
         f.visible = roof - floor > 0.8;
       });
+      fishName.visible = fish[0].visible;
+      fishName.position.set(fish[0].position.x, fish[0].position.y + 0.7, 1);
     });
     draw();
   },
@@ -1096,8 +1121,7 @@ SIMS["rooftop-rain"] = {
       ),
       lid = new T.Mesh(new T.CylinderGeometry(1.05, 1.05, 0.12, 32), simMat(T, 0x777777)),
       ground = new T.Mesh(new T.BoxGeometry(14, 0.2, 5), simMat(T, 0x5b7a4a, 0.9)),
-      drops = waveDots(T, DROPS, 0x9fd0ff, 0.075),
-      panel = mechText(S, [0, 0, 0], 0.0105, 3, true);
+      drops = waveDots(T, DROPS, 0x9fd0ff, 0.075);
     ground.position.y = -0.1;
     wall.position.set(-2.8, 1.1, 0);
     roof.position.set(-2.8, 2.3, 0);
@@ -1107,29 +1131,28 @@ SIMS["rooftop-rain"] = {
     tank.position.set(2.8, 1.5, 0);
     lid.position.set(2.8, 3, 0);
     scene.add(ground, wall, roof, pipe, pipe2, tank, fill, lid, drops);
-    S.label("roof", [-2.8, 3.2, 0], 0.7);
-    S.label("pipe", [-1.1, 0.5, 1.25], 0.6);
-    S.label("tank: 5,000 litres", [2.8, 3.6, 0], 0.7);
-    camera.position.set(0, 3.2, 12.5);
-    S.orbit.target.set(0, 1.6, 0);
+    life4Name(S, "roof", [-2.8, 3.1, 0], 0.6);
+    life4Name(S, "wall", [-2.6, 1.4, 1.3], 0.6);
+    life4Name(S, "downpipe", [-5.3, 0.3, 1.3], 0.6);
+    life4Name(S, "pipe to tank", [-0.2, 0.7, 1.3], 0.6);
+    life4Name(S, "tank: 5,000 litres", [2.8, 3.6, 0], 0.6);
+    life4Name(S, "water in tank", [2.8, 1.4, 1.2], 0.5);
+    life4Name(S, "blue dots: rain", [-4.9, 4.9, 0.6], 0.6);
+    life4Name(S, "not to scale", [0, -0.6, 1.5], 0.5);
+    camera.position.set(0, 3.2, 16);
+    S.orbit.target.set(0, 2.4, 0);
     S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 20;
+    S.orbit.maxDistance = 24;
+    life4Lift(S);
     const litres = () => Math.max(0, (rain - (washOn ? FLUSH : 0)) * area * CATCH);
     const tell = () => {
       const l = litres(),
         days = Math.floor(Math.min(l, TANK) / PER_DAY);
       S.say(
-        `1 millimetre of rain on 1 square metre of roof is 1 litre of water. ${area} m² of roof and ${rain} mm of rain: about ${Math.round(l).toLocaleString("en-IN")} litres reach the tank.${
-          l > TANK ? " The tank is full; the extra can go down a recharge pit into the ground." : ""
-        } That is about ${days} days of drinking and cooking water for a family of four. ${
-          washOn ? "The first millimetre of rain washes the dust off the roof, so it is thrown away. " : ""
-        }The numbers are rough: real roofs, filters and rain differ. (The house and tank are not to scale.)`,
+        `1 mm of rain on 1 m² of roof = 1 litre. About ${Math.round(Math.min(l, TANK)).toLocaleString("en-IN")} litres reach the tank: ${days} days of water for four people.${
+          l > TANK ? " Tank full: extra goes to a recharge pit." : ""
+        }${washOn ? " (First wash thrown away.)" : ""}`,
       );
-      panel.set([
-        `Roof: ${area} m²`,
-        `Rain: ${rain} mm`,
-        `In the tank: ${Math.round(Math.min(l, TANK)).toLocaleString("en-IN")} L`,
-      ]);
     };
     S.slider("Roof size", [20, 200, 100, 10], " m²", (v) => ((area = v), tell()));
     S.slider("Rain that fell", [0, 100, 30, 5], " mm", (v) => ((rain = v), tell()));
