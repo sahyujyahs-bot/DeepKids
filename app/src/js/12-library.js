@@ -653,7 +653,7 @@ function tagsOf(u) {
   const T = [];
   const tag = (i) => ({
     board: i.board,
-    txt: `${BOARDS[i.board] ? BOARDS[i.board].split(" ")[0] + " · " : ""}Class ${DATA.levels[i.level].cls} · ${i.book.replace(/ · Class \d+$/, "").replace(/ \(Class \d+\)$/, "")}${/^\d+$/.test(i.n) ? (i.board === "waldorf" ? " · Block " : " · Ch ") + i.n : ""}`,
+    txt: `${i.board === "mine" ? "Your notes · " : BOARDS[i.board] ? BOARDS[i.board].split(" ")[0] + " · " : ""}Class ${DATA.levels[i.level].cls} · ${i.book.replace(/ · Class \d+$/, "").replace(/ \(Class \d+\)$/, "")}${/^\d+$/.test(i.n) ? ({ waldorf: " · Block ", mine: " · Lesson " }[i.board] || " · Ch ") + i.n : ""}`,
     k: i.k,
     subj: i.subj,
   });
@@ -728,7 +728,7 @@ function topicOverview(u, packed) {
     T = tagsOf(u),
     R = relatedOf(u),
     sub = subjectsOf(u);
-  let h = `<section class="card"><span class="eyebrow">Where this topic sits</span><div class="row">${T.length ? T.map((t) => `<span class="chip">${esc(t.txt)}</span>`).join("") : `<span class="chip">Not in a board syllabus · DeepKids topic</span>`}${sub.length > 1 ? sub.map((s) => `<span class="chip ${subjClass(s)}"><span class="dotc"></span>${SUBJ[s]}</span>`).join("") : ""}</div>
+  let h = `<section class="card"><span class="eyebrow">Where this topic sits</span><div class="row">${T.length ? T.map((t) => `<span class="chip wrap">${esc(t.txt)}</span>`).join("") : `<span class="chip">Not in a board syllabus · DeepKids topic</span>`}${sub.length > 1 ? sub.map((s) => `<span class="chip ${subjClass(s)}"><span class="dotc"></span>${SUBJ[s]}</span>`).join("") : ""}</div>
     ${packed || !summaryOf(u) ? "" : `<span class="eyebrow" style="margin-top:4px">Summary</span><p>${esc(summaryOf(u))}</p>`}</section>`;
   h += bigIdeas(u);
   if (m === "books")

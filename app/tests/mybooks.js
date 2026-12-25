@@ -38,6 +38,17 @@ const PNG = Buffer.from(
       summary: "How seeds grow into plants.",
       goals: ["By the end your child can say what a seed needs to grow."],
       words: [["seed", "the part of a plant that grows into a new plant"]],
+      voices: [
+        {
+          who: "Village farmers",
+          status: "accepted",
+          idea: "Saving the best seed.",
+          then: "Not written down.",
+          now: "Seed banks do it.",
+          ask: "Why save seed?",
+        },
+        { who: "x" },
+      ],
       days: [
         {
           n: 1,

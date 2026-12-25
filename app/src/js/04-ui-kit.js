@@ -314,15 +314,19 @@ function dayCheer() {
   }
 }
 const CHEER = ["Nice!", "Shabash!", "Well done!", "Lovely!", "One more done!", "Super!"];
+// a small bubble that floats up from (x, y); a longer sentence stays long enough to read, and the bubble stays on screen
 function burst(x, y, txt) {
   if (motionOff()) return;
-  const e = document.createElement("div");
+  const e = document.createElement("div"),
+    ms = Math.max(900, txt.length * 90);
   e.className = "burst";
   e.textContent = txt;
-  e.style.left = x + "px";
+  e.style.animationDuration = ms + "ms";
   e.style.top = y + "px";
   document.body.appendChild(e);
-  setTimeout(() => e.remove(), 900);
+  const half = e.offsetWidth / 2 + 8;
+  e.style.left = Math.max(half, Math.min(innerWidth - half, x)) + "px";
+  setTimeout(() => e.remove(), ms);
 }
 function keepInputs(root) {
   const o = {};

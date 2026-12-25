@@ -292,7 +292,7 @@ const sheetViews = () => ({
   jr: jrView,
   learn: learnView,
   player: playerView,
-  chapter: chapterView,
+  chapter: () => `<div class="col">${chapterView()}</div>`, // a page has no gap of its own between its parts
   ws: wsView,
   todo: todoView,
   folder: folderView,
