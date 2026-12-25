@@ -1075,6 +1075,7 @@ async function openAccount(acct, name) {
       // into it. An account that already has its own family never takes another log-in's family, whatever the session says
       const hasOwn = [local, remote, legacy].some((x) => x?.setup),
         older = !known.adopted && !hasOwn && acct.startsWith("g") ? await olderFamilies(acct) : [];
+      if (local) local = S; // with what was done while the account was opening
       let m = joinFamily(baseGet(), local, remote?.setup !== undefined ? remote : null);
       if (remote) baseKeep(JSON.stringify(remote)); // joined now: joining it again must change nothing
       const more = [legacy, ...older]

@@ -213,6 +213,7 @@ async function member(b) {
   x.net = true;
   await x.setOffline(false);
   ok("back online: what was done is saved to the account", await sent);
+  ok("and what was done while the account was opening is kept", (await p.evaluate(() => S.child)) === "Lir B");
   ok("signed in: no errors", !p.errs.length, p.errs.join(" | "));
   await x.close();
 }
