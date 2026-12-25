@@ -1173,7 +1173,7 @@ const fxHere = () => (FXSI >= 0 ? FXALL?.sections?.[FXSI] || null : null);
 async function fxOpen(id, straightIn, from, part, sec) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
-  if (id === lessonLinkId()) lessonLinkDone();
+  if (linkKey() === "unit|" + id) linkDone();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
   const pic = document.getElementById("fxDlg")?.open ? null : growFrom();
   let u;
@@ -2075,7 +2075,7 @@ const FXACT = {
     fxScrollTo([...d.querySelectorAll(".fxgroup")].find((x) => x.dataset.g === b.dataset.g));
   },
   share(b, { u }) {
-    fxShare(u);
+    shareKey("unit|" + u.id);
   },
   sum(b, { d }) {
     b.textContent = d.querySelector(".fxsum").classList.toggle("open") ? "Show less" : "Read all";
@@ -2418,17 +2418,6 @@ function fxPS(id, p) {
   if (reached) return "pending";
   if (T > 0 || a > 0 || D["open:" + p[0]]) return "going";
   return "none";
-}
-// Share: the phone's share sheet with the unit's free preview page (/learn/<unit>/); copied where there is no sheet
-async function fxShare(u) {
-  const url = `${location.origin}/learn/${u.id.toLowerCase().replace(/\./g, "-")}/`;
-  try {
-    if (navigator.share) return await navigator.share({ title: u.title, text: `${u.title} on DeepKids`, url });
-    await navigator.clipboard.writeText(url);
-    toast("Link copied. Paste it in a message.", 4000);
-  } catch (e) {
-    if (e?.name !== "AbortError") toast(url, 8000);
-  }
 }
 function fxStates(id) {
   return drawnOnce("fxs|" + id, () => fxStatesOf(id));
