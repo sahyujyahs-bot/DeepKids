@@ -39,13 +39,18 @@ SIMS["push-the-box"] = {
         m.visible = false;
         scene.add(m);
         return m;
-      }),
-      panel = mechText(S, [0, 0, 0], 0.012, 2, true);
+      });
     for (let i = 0; i <= 10; i += 2) {
       evBox(T, [0.05, 0.02, 3.4], 0x6b5a3a, [i, 0.01, 0], scene);
       S.label(String(i), [i, 0.05, 2.1], 0.55);
     }
     S.label("metres", [5, 0.05, 2.7], 0.5);
+    const boxName = life4Name(S, "Box", [0, 2.7, 0]),
+      bookName = life4Name(S, "Books", [0, 2.7, 0]),
+      pushName = life4Name(S, "Red arrow: push", [0, 1.4, 0]),
+      stopName = life4Name(S, "Stopped here", [0, 0.35, 1.3]),
+      lastName = life4Name(S, "Last time", [0, 0.35, 1.3]),
+      floorName = life4Name(S, "Rough floor", [8.5, 0.05, -1.0]);
     crate.castShadow = true;
     box.scale.setScalar(1.3);
     scene.add(box);
@@ -66,12 +71,21 @@ SIMS["push-the-box"] = {
         box.position.x = x;
         books.forEach((b, i) => (b.visible = i < load));
         push.set(x - 1.9 - strength * 0.1, 0.6, 0, strength * 0.1 + 0.6, 0, 0);
-        push.g.visible = !going;
-        panel.set([`Push ${strength}   Books ${load}`, `Went ${x.toFixed(1)} m`]);
+        push.g.visible = pushName.visible = !going;
+        boxName.position.x = x;
+        bookName.position.x = x + 1.6;
+        bookName.position.y = 1.7;
+        bookName.visible = load > 0;
+        boxName.position.y = load > 0 ? 3.0 : 2.0;
+        pushName.position.x = x - 2.4 - strength * 0.05;
+        stopName.visible = stops[1].visible;
+        stopName.position.x = stops[1].position.x;
+        lastName.visible = stops[0].visible;
+        lastName.position.x = stops[0].position.x;
         S.say(
           going
             ? "The box slows down. The floor rubs on it and stops it. That rub is a force called friction."
-            : "A bigger push sends the box further. Books on top make it heavier, so the same push takes it less far. A slippery floor rubs less, so the box goes further. (The numbers are made up for the picture.)",
+            : `Push ${strength}, books ${load}: it went ${x.toFixed(1)} m. A bigger push goes further; books or a rough floor make it go less far. (Made-up numbers.)`,
         );
       },
       stop = () => {
@@ -103,6 +117,7 @@ SIMS["push-the-box"] = {
     S.toggle("Slippery floor", false, (on) => {
       slippery = on;
       floor.material.color.set(on ? slick : rough);
+      floorName.userData.set(on ? "Slippery floor" : "Rough floor");
     });
     S.buttons([
       ["▶ Push!", go],
@@ -116,6 +131,7 @@ SIMS["push-the-box"] = {
         },
       ],
     ]);
+    life4Lift(S);
     if (!S.calm) go();
     else show();
   },
@@ -132,7 +148,6 @@ SIMS["table-dips"] = {
       stack = new T.Group(),
       pull = simArrow(S, 0xe0412f, 0.09),
       pushUp = simArrow(S, 0x2f9e57, 0.09),
-      panel = mechText(S, [0, 0, 0], 0.012, 2, true),
       // a zoomed-in bit of the table, drawn far below the table and shown in a small second view
       atoms = new T.Group(),
       rows = 4,
@@ -170,13 +185,18 @@ SIMS["table-dips"] = {
     scene.add(atoms);
     zoom.position.set(0, -30, 6.2);
     zoom.lookAt(0, -30, 0);
-    S.inset(zoom, "Atoms (zoomed in)", [0.7, 0.03, 0.27]);
-    S.label("Earth pulls", [-2.5, 3, 0], 0.55);
-    S.label("Table pushes", [2.5, 3, 0], 0.55);
+    S.inset(zoom, "Zoom: atoms and springs", [0.78, 0.7, 0.21]);
+    life4Name(S, "Red: Earth pulls", [-3.2, 2.1, 0]);
+    life4Name(S, "Green: table pushes", [0.2, -1.5, 0.5]);
+    life4Name(S, "Table", [3.4, -1.0, 1.6]);
+    life4Name(S, "Table leg", [-4.4, -1.4, 0.6]);
+    life4Name(S, "Floor", [4.6, -2.2, 1.6]);
+    const bookName = life4Name(S, "Books", [0, 0, 0]);
     camera.position.set(0, 2.2, 11.5);
     S.orbit.target.set(0, -0.5, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     let books = 3,
       thin = false,
       numbers = false;
@@ -205,13 +225,10 @@ SIMS["table-dips"] = {
         }),
       );
       slab.position.y = (rows - 1) * gap + 0.65;
-      panel.set(
-        numbers
-          ? [`${books} books ≈ ${books} kg`, `Earth pulls ${books * 10} N down`, `Table pushes ${books * 10} N up`]
-          : [],
-      );
+      bookName.visible = books > 0;
+      bookName.position.set(0, 0.15 - dip + books * 0.34 + 0.55, 0);
       S.say(
-        `${books ? `${books} book${books > 1 ? "s" : ""}: ` : ""}The Earth pulls the books down. The table bends a little, like a spring, and pushes back up just as hard. ${thin ? "A thin table bends more. " : ""}(The bend is drawn far too big: a real table dips too little to see.)`,
+        `${books ? `${books} book${books > 1 ? "s" : ""}: ` : ""}The Earth pulls the books down. The table bends a little, like a spring, and pushes back up just as hard. ${thin ? "A thin table bends more. " : ""}${numbers ? `${books} books ≈ ${books} kg: pull ${books * 10} N, push ${books * 10} N. ` : ""}(Bend drawn far too big.)`,
       );
     };
     S.slider("Books", [0, 8, 3, 1], "", (n) => ((books = n), show()));
@@ -234,7 +251,6 @@ SIMS["bottle-race"] = {
       LEN = 1.7,
       RUN = 5.5,
       ramp = new T.Group(),
-      panel = mechText(S, [0, 0, 0], 0.012, 3, true),
       shellMat = new T.MeshStandardMaterial({ color: 0xdde8f0, transparent: true, opacity: 0.3, roughness: 0.2 }),
       bottles = EV_BOTTLES.map((b, i) => {
         const g = new T.Group(),
@@ -255,14 +271,28 @@ SIMS["bottle-race"] = {
         g.add(spin);
         g.position.z = (i - 1) * 2.3;
         ramp.add(g);
-        return { g, spin, k: b.spin, name: b.name, label: S.label(b.name, [0, 0, 0], 0.6), s: 0, t: 0, done: null };
+        return {
+          g,
+          spin,
+          k: b.spin,
+          name: b.name,
+          label: life4Name(S, b.name, [0, 0, 0], 0.42),
+          s: 0,
+          t: 0,
+          done: null,
+        };
       });
     ramp.add(evBox(T, [8.4, 0.3, 7.2], 0xb5793a, [0, -0.15, 0]), evBox(T, [0.2, 0.5, 7], 0x1d2a44, [-3.3, 0.2, 0]));
     scene.add(ramp);
-    camera.position.set(0.5, 10, 9);
-    S.orbit.target.set(0, 1.6, 0);
+    const rampTags = [
+      [life4Name(S, "Ramp", [0, 0, 0], 0.5), [-3.4, 0.2, 3.9]],
+      [life4Name(S, "Red cap: see it turn", [0, 0, 0], 0.5), [0.6, 0.2, 3.9]],
+    ];
+    camera.position.set(0.5, 11, 11.5);
+    S.orbit.target.set(0, 2.0, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 24;
+    life4Lift(S);
     let angle = 12,
       clock = 0,
       running = false;
@@ -277,15 +307,18 @@ SIMS["bottle-race"] = {
           const w = new T.Vector3(b.g.position.x, R + 0.9, b.g.position.z);
           b.label.position.copy(ramp.localToWorld(w));
         }
-        const order = bottles.filter((b) => b.done !== null).sort((a, c) => a.done - c.done);
-        panel.set(order.map((b, i) => `${i + 1}  ${b.name}  ${b.done.toFixed(1)} s`));
+        for (const [tag, at] of rampTags) tag.position.copy(ramp.localToWorld(new T.Vector3(...at)));
       },
-      say = () =>
+      say = () => {
+        const order = bottles.filter((b) => b.done !== null).sort((a, c) => a.done - c.done);
         S.say(
           running
-            ? "Watch the stripes. Sand turns with the bottle. The water in this picture stays still inside, so less has to spin."
-            : "A thing that rolls spends some of its push on spinning. The less that has to spin, the faster it rolls. Water inside is simplified here: real water is swirled a little.",
-        ),
+            ? "Watch the red caps. Sand turns with the bottle. The water here stays still inside, so less has to spin."
+            : order.length
+              ? `Finished: ${order.map((b, i) => `${i + 1} ${b.name} ${b.done.toFixed(1)} s`).join(", ")}. Less spinning means faster rolling. (Water is simplified.)`
+              : "A rolling thing spends some of its push on spinning. The less has to spin, the faster it rolls. (Water is simplified: real water swirls a little.)",
+        );
+      },
       reset = () => {
         clock = 0;
         running = false;
@@ -350,7 +383,6 @@ SIMS["step-race"] = {
   run(S) {
     const { T, scene, camera } = S,
       END = 10,
-      panel = mechText(S, [0, 0, 0], 0.012, 2, true),
       lanes = [
         { name: "Red", color: 0xc2453a, z: -1.3, len: 0.5, rate: 2, head: 0 },
         { name: "Blue", color: 0x2f6fd0, z: 1.3, len: 0.6, rate: 2, head: 0 },
@@ -358,8 +390,9 @@ SIMS["step-race"] = {
     evSlab(S, [END + 3, 4], 0xc9b38a, [END / 2, 0]);
     evBox(T, [0.1, 0.03, 4], 0xffffff, [0, 0.01, 0], scene);
     evBox(T, [0.2, 0.03, 4], 0x1d2a44, [END, 0.01, 0], scene);
-    S.label("Start", [0, 0.2, 2.5], 0.55);
-    S.label("Finish", [END, 0.2, 2.5], 0.55);
+    life4Name(S, "Start line", [0, 0.2, 2.6]);
+    life4Name(S, "Finish line", [END, 0.2, 2.6]);
+    life4Name(S, "Footprints", [5.5, 0.1, 0]);
     for (const l of lanes) {
       const w = evWalker(T, l.color);
       l.w = w;
@@ -368,13 +401,14 @@ SIMS["step-race"] = {
         const m = evBox(T, [0.22, 0.02, 0.1], l.color, [0, 0.015, l.z], scene);
         return m;
       });
-      l.name = S.label(l.name, [0, 2.1, l.z], 0.55);
+      l.tag = life4Name(S, `${l.name}: 0.60 m × 2 = 1.2 m/s`, [0, 2.1, l.z]);
       l.d = 0;
     }
     camera.position.set(END / 2, 8, 9);
     S.orbit.target.set(END / 2, 0.3, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     let running = false,
       winner = "";
     const speed = (l) => l.len * l.rate,
@@ -383,7 +417,8 @@ SIMS["step-race"] = {
           const x = l.head + l.d;
           l.w.g.position.set(x, 0, l.z);
           l.w.pose(l.d / l.len);
-          l.name.position.set(x, 2.1, l.z);
+          l.tag.position.set(x, 2.1, l.z);
+          l.tag.userData.set(`${l.name}: ${l.len.toFixed(2)} m × ${l.rate} = ${speed(l).toFixed(1)} m/s`);
           l.marks.forEach((m, i) => {
             const mx = l.head + (i + 1) * l.len;
             m.visible = mx < END;
@@ -391,13 +426,10 @@ SIMS["step-race"] = {
             m.rotation.y = i % 2 ? 0.2 : -0.2;
           });
         }
-        panel.set(
-          lanes.map((l) => `${l.name.userData.text}: ${l.len.toFixed(2)} m × ${l.rate} = ${speed(l).toFixed(1)} m/s`),
-        );
         S.say(
           winner
-            ? `${winner} reached the finish first. Speed is how far you go in each second: the length of a step times the number of steps in a second.`
-            : "Each foot mark is one step. A longer step or more steps a second makes a faster walker. A head start helps in a short race, but a faster walker can still catch up.",
+            ? `${winner} reached the finish first. Speed = step length × steps a second, as shown above each walker.`
+            : "Each footprint is one step. Longer steps or more steps a second make a faster walker. Speed = step length × steps a second.",
         );
       },
       reset = () => {
@@ -421,7 +453,7 @@ SIMS["step-race"] = {
       if (!running) return;
       for (const l of lanes) l.d = Math.min(END - l.head, l.d + speed(l) * dt);
       const done = lanes.filter((l) => l.head + l.d >= END);
-      if (done.length && !winner) winner = done.length === 2 ? "Both" : done[0].name.userData.text;
+      if (done.length && !winner) winner = done.length === 2 ? "Both" : done[0].name;
       if (done.length === 2) running = false;
       place();
     });
@@ -450,12 +482,13 @@ SIMS["squash-and-spring"] = {
       ball = new T.Mesh(new T.SphereGeometry(R, 32, 20), simMat(T, 0xc2453a, 0.6)),
       floor = evSlab(S, [6, 3], 0xb8b0a0),
       mark = evBox(T, [3, 0.03, 0.03], 0xffd23f, [0, 0, -1.2], scene),
-      best = evBox(T, [3, 0.03, 0.03], 0x7cc4ff, [0, 0, -1.2], scene),
-      panel = mechText(S, [0, 0, 0], 0.012, 2, true);
+      best = evBox(T, [3, 0.03, 0.03], 0x7cc4ff, [0, 0, -1.2], scene);
     ball.castShadow = true;
     scene.add(ball);
-    const dropName = S.label("Dropped from here", [-2, 0, -1.2], 0.5),
-      bestName = S.label("First bounce", [2, 0, -1.2], 0.5);
+    const dropName = life4Name(S, "Yellow: dropped here", [-2, 0, -1.2]),
+      bestName = life4Name(S, "Blue: first bounce", [2.2, 0, -1.2]),
+      ballName = life4Name(S, "Rubber ball", [1.3, 0, 0]),
+      floorName = life4Name(S, "Floor", [2.4, 0.1, 1.2]);
     camera.position.set(0, 3, 7.5);
     S.orbit.target.set(0, 1.9, 0);
     S.orbit.minDistance = 5;
@@ -481,14 +514,13 @@ SIMS["squash-and-spring"] = {
       best.visible = bestName.visible = bounce > 0;
       best.position.y = apex + R;
       bestName.position.y = apex + R + 0.4;
-      panel.set([
-        `Squashed ${Math.round(Math.max(0, 1 - Math.max(y / R, 0.3)) * 100)}%`,
-        `Biggest squash ${Math.round(squashMax * 100)}%`,
-      ]);
+      ballName.position.y = y;
       S.say(
-        kind === "Rubber"
-          ? `Rubber squashes flat on the floor, then springs back and pushes the ball up again.${soft ? " A soft floor squashes too and takes some of the bounce." : ""} (The squash is drawn bigger than it really is.)`
-          : "Dough squashes on the floor and stays squashed. It does not spring back, so it does not bounce. (The squash is drawn bigger than it really is.)",
+        `${
+          kind === "Rubber"
+            ? `Rubber squashes on the floor, then springs back and pushes the ball up again.${soft ? " A soft floor takes some of the bounce." : ""}`
+            : "Dough squashes on the floor and stays squashed, so it does not bounce."
+        } Squashed ${Math.round(Math.max(0, 1 - Math.max(y / R, 0.3)) * 100)}%, most ${Math.round(squashMax * 100)}%. (Squash drawn bigger than real.)`,
       );
     };
     const reset = () => {
@@ -545,6 +577,7 @@ SIMS["squash-and-spring"] = {
     });
     const pick = (name) => () => {
       kind = name;
+      ballName.userData.set(`${name} ball`);
       ball.material.color.set(EV_BALLS[name].color);
       return S.calm ? reset() : drop(); // a child who asked for less motion taps Drop
     };
@@ -555,7 +588,17 @@ SIMS["squash-and-spring"] = {
       ["Dough ball", pick("Dough")],
       ["▶ Drop", drop],
     ]);
-    S.toggle("Soft floor", false, (on) => ((soft = on), floor.material.color.set(on ? 0x8aa86b : 0xb8b0a0), draw()));
+    S.toggle(
+      "Soft floor",
+      false,
+      (on) => (
+        (soft = on),
+        floor.material.color.set(on ? 0x8aa86b : 0xb8b0a0),
+        floorName.userData.set(on ? "Soft floor" : "Floor"),
+        draw()
+      ),
+    );
+    life4Lift(S);
     reset();
   },
 };
@@ -574,7 +617,6 @@ SIMS["material-tester"] = {
   run(S) {
     const { T, scene, camera } = S,
       volts = 3,
-      panel = mechText(S, [0, 0, 0], 0.012, 2, true),
       // a tester is a cell, two clips with a gap, and a lamp, joined by wire in a loop
       build = (y, kind) => {
         const lamp = new T.Mesh(
@@ -617,15 +659,20 @@ SIMS["material-tester"] = {
         wire(-0.85, -0.9, -3.2, -0.9);
         wire(-3.2, -0.9, -3.2, -0.6);
         for (const x of [-0.85, 0.85]) evBox(T, [0.3, 0.4, 0.4], 0xc2453a, [x, y - 0.9, 0], scene);
-        return { lamp, halo, item, kind, y };
+        life4Name(S, `${kind} tester`, [-2.5, y + 1.55, 0]);
+        life4Name(S, "Cell", [-3.2, y + 0.15, 0.5]);
+        life4Name(S, kind === "Bulb" ? "Torch bulb" : "LED lamp", [3.0, y + 1.25, 0]);
+        life4Name(S, "Wire", [0.8, y + 1.15, 0]);
+        life4Name(S, "Clips", [1.2, y - 1.5, 0]);
+        const itemName = life4Name(S, "Water", [0, y - 0.15, 0.4]);
+        return { lamp, halo, item, kind, y, itemName };
       },
       testers = [build(1.9, "Bulb"), build(-1.5, "LED")];
-    S.label("Bulb tester", [-1.8, 3.45, 0], 0.55);
-    S.label("LED tester", [-1.8, -0.1, 0], 0.55);
-    camera.position.set(0, 0.8, 12);
-    S.orbit.target.set(0, 0.7, 0);
+    camera.position.set(0, 0.8, 13.5);
+    S.orbit.target.set(0, 0.5, 0);
     S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 18;
+    S.orbit.maxDistance = 22;
+    life4Lift(S);
     let stuff = "Water",
       salt = 6;
     const ohms = () => (stuff === "Water" ? 100000 / (1 + 40 * salt) : EV_STUFF[stuff].ohms),
@@ -646,17 +693,16 @@ SIMS["material-tester"] = {
           t.item.material.transparent = stuff === "Water";
           t.item.material.opacity = stuff === "Water" ? 0.75 : 1;
         });
-        panel.set(
-          numbers
-            ? [`Bulb tester: ${(current[0] * 1000).toFixed(1)} mA`, `LED tester: ${(current[1] * 1000).toFixed(1)} mA`]
-            : [],
-        );
         const what =
           stuff === "Water"
             ? salt
               ? `salty water (${salt} spoon${salt > 1 ? "s" : ""})`
               : "plain water"
             : stuff.toLowerCase();
+        testers.forEach((t) => {
+          t.itemName.visible = stuff !== "Nothing";
+          t.itemName.userData.set(stuff === "Water" ? (salt ? "Salty water" : "Plain water") : stuff);
+        });
         S.say(
           `In the gap: ${what}. ${
             light[1] < 0.05
@@ -666,7 +712,7 @@ SIMS["material-tester"] = {
                 : light[0] > 0.05
                   ? "The bulb is dim and the LED is bright. A weaker conductor."
                   : "The LED glows but the bulb stays dark. The LED needs only a tiny current, so it notices a weak conductor. Salty water is one."
-          } Test only with small cells, never a wall socket.`,
+          }${numbers ? ` Current: bulb ${(current[0] * 1000).toFixed(1)} mA, LED ${(current[1] * 1000).toFixed(1)} mA.` : ""} Use small cells only, never a wall socket.`,
         );
       };
     let numbers = false;
@@ -758,7 +804,7 @@ SIMS["bird-and-wire"] = {
       ),
       bird = evBird(T),
       child = evWalker(T, 0x3fa34d),
-      status = S.label("", [0, 6.2, 0], 0.6),
+      status = S.label("", [0, 6.4, 0], 0.85),
       birdName = S.label("", [0, 5.3, 0], 0.5),
       cut = evBox(T, [4.4, 0.06, 0.06], 0x303644, [2.2, wireY, 0.4], scene),
       pole = (x) => {
@@ -776,10 +822,19 @@ SIMS["bird-and-wire"] = {
     evBox(T, [1, 0.8, 0.8], 0xd8c9a8, [4.9, 0.4, 0], scene);
     evBox(T, [0.7, 0.5, 0.5], 0x8a8f9c, [-4.9, 3.3, 0], scene);
     child.g.position.set(-2.4, 0, 2.6);
-    S.label("Wire 1", [-2.6, 4.55, 0.4], 0.45);
-    S.label("Wire 2", [-2.6, 3.5, -0.4], 0.45);
-    S.label("Home", [4.9, 1.3, 0], 0.45);
-    camera.position.set(0, 4.4, 9);
+    life4Name(S, "Wire 1", [-2.6, 4.6, 0.4]);
+    life4Name(S, "Wire 2", [-2.6, 3.4, -0.4]);
+    life4Name(S, "Home", [5.6, 1.5, 0]);
+    life4Name(S, "Pole", [-4.4, 1.4, 0.6]);
+    life4Name(S, "Pole", [3.6, 1.4, 0.6]);
+    life4Name(S, "Power box", [-4.9, 2.6, 0.6]);
+    life4Name(S, "Ground", [6.5, 0.1, 2.4]);
+    life4Name(S, "Gold dots: charge", [0, 2.7, 1.2]);
+    const throughName = life4Name(S, "Orange: through bird", [3.4, 5.3, 0]),
+      ringName = life4Name(S, "Orange rings: spread", [3.6, 0.5, 2.6]),
+      wetName = life4Name(S, "Wet ground", [-0.6, 0.3, 2.2]),
+      fallenName = life4Name(S, "Fallen wire", [2.8, 1.8, 1.2]);
+    camera.position.set(0, 5.2, 13.5);
     S.orbit.target.set(0, 3, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 20;
@@ -788,9 +843,9 @@ SIMS["bird-and-wire"] = {
       wet = false,
       t = 0;
     const words = [
-        "A mynah sits on one wire. The charge needs a way in and a way out. On one wire there is no way out through the bird, so it stays safe.",
-        "A big bird that touches two wires gives the charge a way in and a way out. That is not safe, and it is why we never touch wires.",
-        "A wire that has fallen: the ground is a way out, and wet ground spreads it wider. Stay far away. Call 112 and tell a grown-up.",
+        "A mynah sits on one wire. The charge has no way out through the bird, so it stays safe.",
+        "A big bird touching two wires gives the charge a way in and out. Not safe: never touch wires.",
+        "On a fallen wire the ground is a way out, and wet ground spreads it wider. Stay far away. Call 112 and tell a grown-up.",
       ],
       reach = () => (0.6 + 0.15 * power) * (wet ? 1.6 : 1),
       draw = () => {
@@ -809,7 +864,9 @@ SIMS["bird-and-wire"] = {
           m.visible = mode === 2;
           m.scale.setScalar(Math.max(0.1, reach() * ((S.calm ? 0.33 * (i + 1) : t * 3 + i / 3) % 1 || 1)));
         });
-        puddle.visible = mode === 2 && wet;
+        puddle.visible = wetName.visible = mode === 2 && wet;
+        throughName.visible = mode === 1;
+        ringName.visible = fallenName.visible = mode === 2;
         puddle.scale.setScalar(reach());
         cut.visible = mode !== 2;
       },
@@ -824,10 +881,10 @@ SIMS["bird-and-wire"] = {
         birdName.position.set(0, m === 1 ? 5.6 : 5, 0);
         birdName.userData.set(m === 1 ? "A big bird" : "A mynah");
         status.userData.set(["No way out: safe", "A way in and out!", "The ground is a way out"][m]);
-        S.say(words[m] + " (A simple picture: real lines have more wires and a much stronger push.)");
+        S.say(words[m] + " (Simple picture: real lines are much stronger.)");
         draw();
       },
-      childName = S.label("Stay far away", [-2.4, 2.3, 2.6], 0.45);
+      childName = life4Name(S, "Stay far away", [-2.4, 2.3, 2.6]);
     S.frame((dt) => {
       if (S.calm) return;
       t = (t + dt * 0.04 * power) % 1;
@@ -840,6 +897,7 @@ SIMS["bird-and-wire"] = {
       ["Bird, 2 wires", () => setMode(1)],
       ["Fallen wire", () => setMode(2)],
     ]);
+    life4Lift(S);
     setMode(0);
   },
 };
@@ -849,7 +907,6 @@ SIMS["two-bowls"] = {
   run(S) {
     const { T, scene, camera } = S,
       K = 36, // the most trees the forest holds, and the lumps in the coal heap at the start
-      panel = mechText(S, [0, 0, 0], 0.012, 3, true),
       slots = (x0) => [...Array(K)].map((_, i) => [x0 + (i % 6) * 0.85, Math.floor(i / 6) * 0.85 - 2]),
       order = [...Array(K)].map((_, i) => (i * 17 + 5) % K), // the order the slots empty in
       trunk = new T.CylinderGeometry(0.07, 0.1, 0.5, 8),
@@ -874,12 +931,17 @@ SIMS["two-bowls"] = {
         return m;
       });
     evSlab(S, [13, 5.5], 0xc8b98f, [0, -0.4]);
-    S.label("Forest: grows back", [-3.1, 2.6, 0], 0.55);
-    S.label("Coal: does not", [3.6, 2.2, 0], 0.55);
-    camera.position.set(0, 7.5, 9);
+    life4Name(S, "Forest: grows back", [-3.1, 2.0, 0]);
+    life4Name(S, "Coal: does not", [3.6, 1.6, 0]);
+    life4Name(S, "Green cones: trees", [-3.1, 0.2, 2.6]);
+    life4Name(S, "Black lumps: coal", [3.6, 0.2, 2.6]);
+    life4Name(S, "Table", [0, 0.1, -3.4]);
+    const rateName = life4Name(S, "Take 2 a year, regrow 0.3", [0, 3.3, 0]);
+    camera.position.set(0, 8.5, 10.5);
     S.orbit.target.set(0, 0.5, 0);
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 18;
+    S.orbit.maxDistance = 22;
+    life4Lift(S);
     let take = 2,
       speed = 0.3,
       year = 0,
@@ -887,19 +949,17 @@ SIMS["two-bowls"] = {
       c = K,
       clock = 0;
     const draw = () => {
+        rateName.userData.set(`Take ${take} a year, regrow ${speed}`);
         trees.forEach((g, i) => (g.visible = order.indexOf(i) < Math.round(n)));
         coal.forEach((m, i) => (m.visible = order.indexOf(i) < Math.round(c)));
-        panel.set([
-          `Year ${year}`,
-          `Trees ${Math.round(n)}   Coal ${Math.round(c)}`,
-          `Take ${take} a year  Regrow ${speed}`,
-        ]);
         S.say(
-          Math.round(n) === 0
-            ? "The forest is gone too. A renewable source can run out if we take it faster than it grows back."
-            : Math.round(c) === 0
-              ? "The coal is finished. It took millions of years to form, so it does not come back in our lifetime. The forest is still standing because it grows back."
-              : "Each year the same number is taken from both. The forest grows new trees, so it can keep going if we take slowly. The coal only goes down. (Years go fast here; a real tree takes many years to grow.)",
+          `Year ${year}: trees ${Math.round(n)}, coal ${Math.round(c)}. ${
+            Math.round(n) === 0
+              ? "The forest is gone too: a renewable source can run out if we take it faster than it grows back."
+              : Math.round(c) === 0
+                ? "The coal is finished: it took millions of years to form. The forest still stands because it grows back."
+                : "The same number is taken each year. The forest grows new trees; the coal only goes down. (Years go fast here.)"
+          }`,
         );
       },
       next = () => {
@@ -940,7 +1000,6 @@ SIMS["sieve-bench"] = {
       ],
       sieveY = 2.2,
       trayY = 0.3,
-      panel = mechText(S, [0, 0, 0], 0.012, 2, true),
       cv = document.createElement("canvas"),
       g2 = cv.getContext("2d"),
       mesh = new T.Mesh(
@@ -970,7 +1029,7 @@ SIMS["sieve-bench"] = {
         im = new T.InstancedMesh(new T.SphereGeometry(r, 10, 8), simMat(T, k.color, 0.7), k.n),
         x0 = -2.7 + ki * 1.8;
       scene.add(im);
-      S.label(`${k.name} ${k.mm} mm`, [x0, sieveY + 1.3, 0], 0.4);
+      life4Name(S, `${k.name} ${k.mm} mm`, [x0, sieveY + (ki % 2 ? 1.75 : 1.1), 0]);
       for (let i = 0; i < k.n; i++) {
         const a = i * 2.4,
           rad = 1.25 * r * Math.sqrt(i + 0.5),
@@ -988,10 +1047,13 @@ SIMS["sieve-bench"] = {
       }
     });
     for (const gr of grains) gr.at.copy(gr.home);
-    camera.position.set(0, 4.5, 9.5);
+    life4Name(S, "Sieve (holes)", [-3.2, sieveY - 0.35, 1.5]);
+    life4Name(S, "Tray", [3.6, trayY - 0.1, 1.5]);
+    camera.position.set(0, 8.5, 10.5);
     S.orbit.target.set(0, 1.3, 0);
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 16;
+    S.orbit.maxDistance = 20;
+    life4Lift(S);
     let hole = 1.5,
       shakes = 0,
       jiggle = 0;
@@ -1016,10 +1078,9 @@ SIMS["sieve-bench"] = {
       },
       show = () => {
         const n = grains.filter(through).length;
-        panel.set([`Hole ${hole} mm`, `Through ${n}   Kept ${grains.length - n}`]);
         const left = grains.filter((gr) => gr.mm < hole && !through(gr)).length;
         S.say(
-          `Only grains smaller than the holes fall through, so a sieve sorts by size. ${left ? "A few small ones still stay behind. Shake more to free them. " : ""}Separating is never perfect. (The grains and holes are drawn bigger than life.)`,
+          `Holes ${hole} mm: ${n} grains fell through, ${grains.length - n} stayed. Only grains smaller than the holes fall through. ${left ? "A few small ones stay behind: shake more. " : ""}(Grains drawn bigger than life.)`,
         );
         redraw();
         if (S.calm) for (const gr of grains) gr.at.copy(through(gr) ? gr.tray : gr.home), put(gr);

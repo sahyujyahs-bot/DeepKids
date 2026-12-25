@@ -31,7 +31,6 @@ SIMS["nerve-message"] = {
       PITCH = LEN / NODES;
     S.ambient.intensity = 1.5;
     S.sun.intensity = 1.4;
-    const panel = mechText(S, [0, 0, 0], 0.009, 3, true);
     let width = 8, // axon width in thousandths of a millimetre
       t = S.calm ? 2.4 : 0,
       play = !S.calm,
@@ -107,12 +106,18 @@ SIMS["nerve-message"] = {
         return d;
       });
       scene.add(g);
-      const label = S.label(name, [-0.3, y + 0.85, 0], 0.5);
-      return { y, wrapped, g, axon, sheaths, rings, pulse, muscle, muscleMat, drops, axonMat, label };
+      life4Name(S, name, [-1.2, y + 0.85, 0]);
+      const pulseTag = life4Name(S, "Message", [0, y - 0.6, 0]);
+      life4Name(S, "Cell body", [-3.2, y - 0.95, 0]);
+      life4Name(S, "Gap", [2.95, y - 0.8, 0]);
+      life4Name(S, "Muscle", [3.9, y + 0.85, 0]);
+      if (wrapped) {
+        life4Name(S, "Fatty wrap", [-0.9, y - 0.9, 0]);
+        life4Name(S, "Bare gaps", [1.2, y + 0.55, 0]);
+      }
+      return { y, wrapped, g, axon, sheaths, rings, pulse, muscle, muscleMat, drops, axonMat, pulseTag };
     });
-    S.label("Cell body", [-3.2, 0.9 - 0.95, 0], 0.5);
-    S.label("Gap", [2.95, -1.5 - 0.8, 0], 0.5);
-    S.label("Muscle", [3.9, 0.9 + 0.85, 0], 0.5);
+    life4Name(S, "Messengers", [1.7, 0.9 + 0.85, 0]);
     const setWidth = () => {
       const r = 0.05 + width * 0.0085;
       for (const l of lanes) {
@@ -135,6 +140,8 @@ SIMS["nerve-message"] = {
           : X0 + LEN * p;
         l.pulse.position.x = x;
         l.pulse.visible = p > 0 && p < 1;
+        l.pulseTag.visible = l.pulse.visible;
+        l.pulseTag.position.x = x;
         l.rings.forEach((r, i) => {
           const near = Math.max(0, 1 - Math.abs(x - r.position.x) / 0.5);
           r.material.emissive.setRGB(near, near * 0.55, 0);
@@ -153,12 +160,14 @@ SIMS["nerve-message"] = {
         l.muscleMat.emissive.setRGB(0.7 * twitch, 0.2 * twitch, 0.1 * twitch);
         l.muscle.scale.set(1 - 0.2 * twitch, 1 + 0.15 * twitch, 1);
         const v = realSpeed(l.wrapped);
-        lines.push(`${l.wrapped ? "Wrapped" : "Bare"}: ${mindRound(v, v < 10 ? 1 : 0)} m a second`);
+        lines.push(`${l.wrapped ? "wrapped" : "bare"} ${mindRound(v, v < 10 ? 1 : 0)} m a second`);
       }
-      if (showNums)
-        lines.push(`1 metre: ${mindRound(1 / realSpeed(false), 1)} s or ${mindRound(1 / realSpeed(true), 2)} s`);
-      else lines.push(`(slow motion)`);
-      panel.set(lines);
+      S.say(
+        `A blue message runs along each fibre, then yellow messengers cross the gap and the muscle twitches. Real speed: ${lines.join(", ")}.` +
+          (showNums
+            ? ` One metre takes ${mindRound(1 / realSpeed(false), 1)} s or ${mindRound(1 / realSpeed(true), 2)} s. Slowed down, fibres drawn short.`
+            : " Slowed down; fibres drawn short and fat."),
+      );
     };
     const slide = S.slider("Slow motion time (seconds)", [0, 9, t, 0.05], "", (v) => {
       t = v;
@@ -183,13 +192,12 @@ SIMS["nerve-message"] = {
       showNums = on;
       put();
     });
-    S.say(
-      "Press Fire. A pulse runs along each fibre, then chemical messengers cross the gap and the muscle twitches. The wrapped fibre is far faster: its pulse jumps from gap to gap. This is slowed down, and fibres are drawn short and fat. A pulse is not current in a wire: it is a wave of tiny charged particles moving in and out.",
-    );
+    put();
     S.orbit.target.set(0, -0.3, 0);
     camera.position.set(0.4, 0.2, 9.5);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 16;
+    life4Lift(S);
     S.frame((dt) => {
       if (play && !S.calm) {
         t += dt;
@@ -207,8 +215,7 @@ SIMS["reflex-arc"] = {
       V = (p) => new T.Vector3(...p);
     S.ambient.intensity = 1.5;
     S.sun.intensity = 1.3;
-    const panel = mechText(S, [0, 0, 0], 0.009, 2, true),
-      skin = lifeMat(T, 0xb97a4f),
+    const skin = lifeMat(T, 0xb97a4f),
       glass = lifeMat(T, 0xd9a777, 0.2, { depthWrite: false }),
       IN = 0xff9a2e,
       OUT = 0x5be07a;
@@ -308,10 +315,12 @@ SIMS["reflex-arc"] = {
       ),
     );
     scene.add(lifeMesh(T, new T.BoxGeometry(2.6, 0.2, 1.6), lifeMat(T, 0x7a5a3a), [3.1, -0.48, 0]));
-    S.label("Brain", [0, 4.95, 0], 0.5);
-    S.label("Spinal cord", [-1.5, 0.3, 0], 0.5);
-    S.label("Hot tawa", [3.3, -1.05, 0], 0.5);
-    S.label("Muscle", [2.35, 1.45, 0], 0.45);
+    life4Name(S, "Brain", [0, 4.95, 0]);
+    life4Name(S, "Spinal cord", [-1.9, 1.2, 0]);
+    life4Name(S, "Hot tawa", [3.3, -1.05, 0]);
+    life4Name(S, "Arm muscle", [2.55, 1.2, 0]);
+    life4Name(S, "Orange: news in", [-2.2, 2.4, 0]);
+    life4Name(S, "Green: order out", [-2.2, 0.2, 0]);
     const dotIn = mindDot(T, scene, IN),
       dotUp = mindDot(T, scene, IN),
       dotOut = mindDot(T, scene, OUT);
@@ -348,20 +357,18 @@ SIMS["reflex-arc"] = {
       const thinking = chosen ? simEase(t, TIMES.brain, 0.05) * (1 - simEase(t, TIMES.think - 0.02, TIMES.think)) : 0,
         news = simEase(t, TIMES.brain, TIMES.brain + 0.02);
       brain.material.emissive.setRGB(0.5 * news * 0.5 + 0.5 * thinking, 0.25 * news * 0.5, 0.35 * news * 0.5);
-      panel.set([
-        `${mindRound(t, 3)} seconds after the touch`,
-        chosen ? "Brain decides, then the arm moves" : "Spinal cord answers, arm moves",
-      ]);
+      const now = `${mindRound(t, 3)} s: `;
       S.say(
-        chosen
-          ? t < TIMES.brain
-            ? "Ouch, hot! News runs in along the orange nerve."
-            : t < TIMES.think
-              ? "The brain has the news and is deciding. The arm is still on the tawa."
-              : "The order comes down the green nerve. A chosen move takes about a quarter of a second."
-          : t < TIMES.pull
-            ? "Hot! The news reaches the spinal cord, which sends an order straight to the arm muscle."
-            : "The arm is already pulling away. The brain got the news too, so now you feel it. The brain can sometimes hold a reflex back.",
+        now +
+          (chosen
+            ? t < TIMES.brain
+              ? "Hot! News runs in along the orange nerve."
+              : t < TIMES.think
+                ? "The brain is deciding. The arm is still on the tawa."
+                : "The order comes down the green nerve. A chosen move takes about a quarter of a second."
+            : t < TIMES.pull
+              ? "The spinal cord sends an order straight to the arm muscle."
+              : "The arm is already pulling away. Now the brain gets the news, so you feel it."),
       );
     };
     const slide = S.slider("Time after the touch (seconds)", [0, 0.4, t, 0.005], "", (v) => {
@@ -392,6 +399,7 @@ SIMS["reflex-arc"] = {
     camera.position.set(1.2, 1.6, 11);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
+    life4Lift(S);
     S.frame((dt) => {
       if (play && !S.calm) {
         slide.set(Math.min(0.4, t + dt * 0.06));
@@ -411,8 +419,7 @@ SIMS["pupil-reflex"] = {
       R = 0.95,
       lampPos = V([2.5, 2.3, 2.2]);
     S.ambient.intensity = 1.2;
-    const panel = mechText(S, [0, 0, 0], 0.009, 2, true),
-      white = lifeMat(T, 0xf2efe8, 1, { transparent: true }),
+    const white = lifeMat(T, 0xf2efe8, 1, { transparent: true }),
       capGeo = (theta, up = 0.012) =>
         new T.SphereGeometry(R + up, 32, 6, 0, Math.PI * 2, 0, theta).rotateX(Math.PI / 2),
       eyes = [-1.25, 1.25].map((x) => {
@@ -464,9 +471,14 @@ SIMS["pupil-reflex"] = {
         return a;
       });
     scene.add(lamp);
-    S.label("Light", [lampPos.x, lampPos.y + 0.8, lampPos.z], 0.45);
-    S.label("Pupil", [-1.25, -1.3, R], 0.5);
-    S.label("Brain", [0, 1.15, -3.4], 0.5);
+    life4Name(S, "Lamp", [lampPos.x, lampPos.y + 0.8, lampPos.z], 0.45);
+    life4Name(S, "Light beams", [3.5, 1.0, 1.8], 0.5);
+    life4Name(S, "Pupil (black)", [-1.9, -1.4, R]);
+    life4Name(S, "Iris (brown)", [1.9, -1.4, R]);
+    life4Name(S, "White of eye", [-2.9, 1.3, 0.3]);
+    life4Name(S, "Brain", [0, 1.9, -3.4]);
+    life4Name(S, "Orange: news in", [-3.6, -0.5, -1.8]);
+    life4Name(S, "Green: order out", [3.8, -0.9, -0.6]);
     let light = 0.2,
       one = false,
       size = 0, // 0 to 1: how wide the pupil is right now
@@ -486,12 +498,8 @@ SIMS["pupil-reflex"] = {
         a.setDirection(d.clone().normalize());
         a.setLength(d.length() - 0.2, 0.25, 0.15);
       });
-      panel.set([
-        `Pupil: about ${mindRound(mmOf(size), 1)} mm wide`,
-        `${light > 0.6 ? "Bright light" : light > 0.3 ? "Room light" : "Dim light"}`,
-      ]);
       S.say(
-        `${light > 0.6 ? "Bright light: the pupil gets small, so less light gets in." : light < 0.3 ? "Dim light: the pupil opens wide to catch more light." : "Medium light: a middle-sized pupil."} The news goes in along the orange nerve and the order comes back along the green one. You can't stop it by trying. ${one ? "Light on one eye only: both pupils still change." : ""}`,
+        `${light > 0.6 ? "Bright light: the pupil gets small, so less light gets in." : light < 0.3 ? "Dim light: the pupil opens wide to catch more light." : "Medium light: a middle-sized pupil."} Pupil now about ${mindRound(mmOf(size), 1)} mm wide. You can't stop it by trying.${one ? " Light on one eye: both pupils still change." : ""}`,
       );
     };
     S.slider("Light", [0, 1, light, 0.01], "", (v) => {
@@ -505,10 +513,11 @@ SIMS["pupil-reflex"] = {
     });
     size = target();
     put();
-    S.orbit.target.set(0, 0.1, -0.6);
-    camera.position.set(2.0, 1.4, 8.2);
+    S.orbit.target.set(0, 0.1, -1.4);
+    camera.position.set(2.0, 4.6, 11);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 14;
+    life4Lift(S);
     S.frame((dt) => {
       const goal = target();
       if (Math.abs(goal - size) > 0.002) {
@@ -534,8 +543,7 @@ SIMS["balance-team"] = {
       FX = -1.7; // the child stands left of the middle; the bars of "how much the brain trusts each helper" stand on the right
     S.ambient.intensity = 1.5;
     S.sun.intensity = 1.4;
-    const panel = mechText(S, [0, 0, 0], 0.009, 2, true),
-      floor = lifeMesh(T, new T.CylinderGeometry(2.1, 2.1, 0.3, 32), lifeMat(T, 0x8d8f99), [FX, -0.15, 0]),
+    const floor = lifeMesh(T, new T.CylinderGeometry(2.1, 2.1, 0.3, 32), lifeMat(T, 0x8d8f99), [FX, -0.15, 0]),
       foamTop = lifeMesh(T, new T.CylinderGeometry(1.9, 2.0, 0.5, 32), lifeMat(T, 0x5fb7c9), [FX, 0.1, 0]),
       kid = new T.Group(),
       skin = lifeMat(T, 0xb97a4f),
@@ -575,6 +583,7 @@ SIMS["balance-team"] = {
     scene.add(trace);
     // bars: how much the brain trusts each helper
     const names = ["Eyes", "Ears", "Feet", "Touch"],
+      barNames = names.map((n, i) => life4Name(S, n, [1.5 + i * 0.95, 0, 0.3], 0.5)),
       bars = names.map((n, i) => {
         const b = lifeMesh(T, new T.BoxGeometry(0.5, 1, 0.5), lifeMat(T, [0x4aa3ff, 0xc18bff, 0x5be07a, 0xffa94d][i]), [
           1.5 + i * 0.95,
@@ -582,9 +591,16 @@ SIMS["balance-team"] = {
           0,
         ]);
         scene.add(b);
-        S.label(n, [1.5 + i * 1.05, -0.55, 0.3], 0.4);
         return b;
       });
+    life4Name(S, "Trust bars", [3.4, 3.3, 0]);
+    life4Name(S, "Child", [FX - 1.5, 3.4, 0]);
+    life4Name(S, "Room posts", [FX - 3.8, 2.7, 0]);
+    life4Name(S, "Yellow: sway", [FX - 1.2, -0.7, 2.6]);
+    const floorName = life4Name(S, "Floor", [FX + 2.3, -0.5, 1.2]),
+      blindName = life4Name(S, "Blindfold", [FX, 4.3, 0]),
+      postName = life4Name(S, "Post", [FX + 1.3, 3.8, 0]),
+      fingerName = life4Name(S, "Fingertip", [FX + 1.9, 1.7, 0.4]);
     let soft = 0.0,
       spin = 0,
       eyesShut = false,
@@ -624,6 +640,7 @@ SIMS["balance-team"] = {
         const h = Math.max(0.04, w[i] * 2);
         b.scale.y = h;
         b.position.y = h / 2;
+        barNames[i].position.y = h + 0.3;
       });
       foamTop.visible = soft > 0.05;
       foamTop.scale.y = 0.2 + soft * 0.8;
@@ -631,15 +648,13 @@ SIMS["balance-team"] = {
       kid.position.y = foamTop.visible ? 0.5 * (0.2 + soft * 0.8) : 0;
       trace.position.y = kid.position.y;
       eyeBand.visible = eyesShut;
-      reach.visible = wallPost.visible = finger;
+      reach.visible = wallPost.visible = postName.visible = fingerName.visible = finger;
+      blindName.visible = eyesShut;
+      floorName.userData.set(soft > 0.05 ? "Soft floor" : "Floor");
       drawTrace();
       const a = amount();
-      panel.set([
-        `Sway: ${a < 7 ? "small" : a < 11 ? "bigger" : "big"}`,
-        `Helpers the brain can trust: ${w.filter((x) => x > 0.5).length}`,
-      ]);
       S.say(
-        `${eyesShut ? "Eyes shut: only the inner ears and feet tell the brain how you lean." : "Eyes, inner ears and feet each tell the brain how you lean."} ${soft > 0.5 ? "A soft floor makes the feet's news fuzzy." : ""} ${spin > 0.5 ? "A moving room tricks the eyes." : ""} ${finger ? "A light fingertip on a post gives the brain more news." : ""} Fewer good helpers means more sway, but you rarely fall. (Sway and the yellow scribble are drawn bigger than real.)`,
+        `${eyesShut ? "Eyes shut: inner ears and feet tell the brain how you lean." : "Eyes, inner ears and feet tell the brain how you lean."} ${soft > 0.5 ? "A soft floor makes the feet's news fuzzy. " : ""}${spin > 0.5 ? "A moving room tricks the eyes. " : ""}${finger ? "A light fingertip on a post gives more news. " : ""}Fewer good helpers, more sway (now ${a < 7 ? "small" : a < 11 ? "bigger" : "big"}), but you rarely fall. (Drawn bigger.)`,
       );
     };
     S.slider("Soft floor (a folded blanket)", [0, 1, soft, 0.01], "", (v) => {
@@ -659,9 +674,10 @@ SIMS["balance-team"] = {
       put();
     });
     S.orbit.target.set(0.9, 1.6, 0);
-    camera.position.set(1.0, 3.8, 11);
+    camera.position.set(1.0, 4.6, 14.5);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 20;
+    life4Lift(S);
     S.frame((dt) => {
       roomAngle += S.calm ? 0 : dt * spin * 1.2;
       room.rotation.y = S.calm ? spin * 0.6 : roomAngle;
@@ -681,8 +697,7 @@ SIMS["dizzy-canals"] = {
       SPIN_FOR = 8; // the child spins for 8 seconds, then stops
     S.ambient.intensity = 1.6;
     S.sun.intensity = 1.2;
-    const panel = mechText(S, [0, 0, 0], 0.009, 3, true),
-      head = new T.Group(),
+    const head = new T.Group(),
       CE = [1.45, 0, 0.1], // where the right ear's canals sit in the head (drawn far bigger than real)
       ringMat = (o = 0.55) => lifeMat(T, 0xf4d9b0, o, { depthWrite: false }),
       ring = (rot) => {
@@ -726,8 +741,16 @@ SIMS["dizzy-canals"] = {
         ]).rotateY(a),
       );
     }
-    const canalName = S.label("Canal", [0, 0, 0], 0.5),
-      nose = S.label("Nose", [0, 0, 0], 0.45);
+    // names that ride on the turning head: where each sits in the head's own frame
+    const headTags = [
+      ["Nose", [0, 0.3, 3.9]],
+      ["Head", [-1.4, 0.5, -1.2]],
+      ["Ear", [-3.2, 0, 0]],
+      ["Canals", [CE[0] + 1.2, 0.5, 0.1]],
+      ["Blue: fluid", [CE[0] - 0.2, 0.5, CE[2] + 1.7]],
+      ["Orange flap", [CE[0] + 0.3, 0.5, CE[2] - 1.9]],
+    ].map(([name, at]) => ({ tag: life4Name(S, name, at), at }));
+    life4Name(S, "Floor marks", [-4.4, -2.9, -4.4]);
     let spinSpeed = 180, // degrees a second while spinning
       t = 11,
       play = false;
@@ -760,25 +783,18 @@ SIMS["dizzy-canals"] = {
       const sig = a.W ? a.signal / a.W : 0;
       flap.rotation.y = 0;
       flap.rotation.z = -sig * 0.9;
-      const feel = Math.abs(sig) < 0.12 ? "no spin" : sig > 0 ? "spin" : "spin, other way",
-        deg = (v) => Math.round((v * 180) / Math.PI),
+      const deg = (v) => Math.round((v * 180) / Math.PI),
         [c, sn] = [Math.cos(a.head), Math.sin(a.head)],
         at = (x, y, z) => [x * c + z * sn, y, -x * sn + z * c];
-      nose.position.set(...at(0, 0, 3.9));
-      canalName.position.set(...at(CE[0] + 1.0, 0.9, 1.7));
-      panel.set([
-        `Head turning: ${deg(a.wh)}° a second`,
-        `Fluid moving: ${deg(a.wf)}° a second`,
-        `Brain feels: ${feel}`,
-      ]);
+      headTags.forEach(({ tag, at: p }) => tag.position.set(...at(...p)));
       S.say(
         t < 2
-          ? "The head starts to spin. The walls of the canal move, but the fluid inside lags behind. The brain feels the spin."
+          ? "The head starts to spin. The fluid lags behind, so the brain feels the spin. (Canals are drawn far too big.)"
           : t <= SPIN_FOR
-            ? "Still spinning. The fluid slowly catches up, so the brain feels less and less spin."
+            ? `Still spinning: the fluid catches up, so the spin feels smaller. Head ${deg(a.wh)}° a second, fluid ${deg(a.wf)}°.`
             : Math.abs(sig) > 0.12
-              ? "The head has stopped, but the fluid keeps moving for a while. The brain feels a spin the other way: dizzy! The room is not moving. The fluid is."
-              : "The fluid has slowed down. The dizzy feeling is gone. (The canals are drawn far bigger than real: each is about as wide as a coin's rim.)",
+              ? "The head has stopped, but the fluid still moves, so the brain feels a spin the other way. Dizzy! The room is not moving."
+              : "The fluid has slowed down. The dizzy feeling is gone.",
       );
     };
     const slide = S.slider("Time (seconds)", [0, 24, t, 0.1], "", (v) => {
@@ -802,6 +818,7 @@ SIMS["dizzy-canals"] = {
     camera.position.set(0, 7.6, 5.6);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 14;
+    life4Lift(S);
     S.frame((dt) => {
       if (play && !S.calm) {
         slide.set(Math.min(24, t + dt));
@@ -910,13 +927,22 @@ SIMS["plant-cell-firm"] = {
     const view = new T.PerspectiveCamera(40, 1, 0.1, 50);
     view.position.set(40, 2.3, 6.6);
     view.lookAt(40, 1.9, 0);
-    S.inset(view, "The whole plant", [0.66, 0.03, 0.31]);
-    const wallName = S.label("Stiff wall", [0, 0, 0], 0.5),
-      memName = S.label("Thin skin", [0, 0, 0], 0.5),
-      vacName = S.label("Water bag", [0, 0, 0], 0.5),
-      nucName = S.label("Nucleus", [0, 0, 0], 0.5),
-      chName = S.label("Green food-makers", [0, 0, 0], 0.45);
-    const animalName = S.label("No wall", [0, 1.9, 0], 0.5);
+    S.inset(view, "The whole plant", [0.76, 0.7, 0.22]);
+    const wallName = life4Name(S, "Stiff wall", [0, 0, 0]),
+      memName = life4Name(S, "Thin skin", [0, 0, 0]),
+      vacName = life4Name(S, "Water bag", [0, 0, 0]),
+      nucName = life4Name(S, "Nucleus", [0, 0, 0]),
+      chName = life4Name(S, "Food-makers", [0, 0, 0]),
+      jellyName = life4Name(S, "Jelly", [-3.0, -0.1, H[2]]),
+      animalNames = [
+        life4Name(S, "No wall", [0, 2.2, 0]),
+        life4Name(S, "Soft skin", [-3.0, -0.9, 0.6]),
+        life4Name(S, "Nucleus", [-3.0, 0.9, 1.2]),
+        life4Name(S, "Tiny parts", [3.0, -0.9, 0.6]),
+      ];
+    life4Name(S, "Pot", [40.9, 0.4, 0.8], 0.4);
+    life4Name(S, "Stem", [41.0, 2.0, 0.3], 0.4);
+    life4Name(S, "Leaves", [41.1, 3.3, 0.3], 0.4);
     let water = 0.9,
       isAnimal = false,
       wob = 0;
@@ -926,8 +952,8 @@ SIMS["plant-cell-firm"] = {
         v = 0.25 + 0.68 * water;
       plant.visible = !isAnimal;
       animal.visible = isAnimal;
-      for (const n of [wallName, memName, vacName, nucName, chName]) n.visible = !isAnimal;
-      animalName.visible = isAnimal;
+      for (const n of [wallName, memName, vacName, nucName, chName, jellyName]) n.visible = !isAnimal;
+      for (const n of animalNames) n.visible = isAnimal;
       wall.scale.setScalar(size);
       const inner = [H[0] - 0.12, H[1] - 0.12, H[2] - 0.12].map((q) => q * size * m);
       membrane.scale.set(...inner);
@@ -938,23 +964,23 @@ SIMS["plant-cell-firm"] = {
         const p = CHLORO[i];
         c.position.set(p[0] * inner[0], p[1] * inner[1], p[2] * inner[2]);
       });
-      wallName.position.set(H[0] * size + 0.1, H[1] * size + 0.65, 0.6);
-      memName.position.set(-H[0] * size - 0.1, -H[1] * size - 0.6, 0.6);
-      vacName.position.set(0.6, 0.15, H[2]);
-      nucName.position.set(-inner[0] * 0.78, inner[1] * 0.6 + 0.65, 0.2);
-      chName.position.set(0.5, -inner[1] - 0.45 - (1 - m) * 0.0, 0.6);
+      wallName.position.set(0, H[1] * size + 0.7, 0.6);
+      memName.position.set(-3.0, -0.9, 0.6);
+      vacName.position.set(3.0, -0.2, H[2]);
+      nucName.position.set(-3.0, 0.9, 0.6);
+      chName.position.set(3.0, -1.1, 0.6);
       cellBody.scale.set(1.7 * (0.85 + 0.15 * water), 1.25 * (0.85 + 0.15 * water), 1.2 * (0.85 + 0.15 * water));
       const droop = (1 - simEase(water, 0.1, 0.8)) * 1.0;
       stem.forEach((seg, i) => (seg.rotation.z = -droop * (0.04 + 0.1 * i)));
       leaves.forEach(({ l, s }) => (l.rotation.z = -s * droop * 1.1));
       S.say(
         isAnimal
-          ? "An animal cell has no stiff wall, so it is soft and round. Animals keep their shape with bones, shells or soft body tissue."
+          ? "An animal cell has no stiff wall, so it is soft and round. Animals keep their shape with bones, shells or soft tissue."
           : water > 0.7
-            ? "Full of water: the water bag pushes the thin skin against the stiff wall. The cell is firm, like a full tyre, and the stem stands up."
+            ? "Full of water: the water bag pushes the skin against the stiff wall. The cell is firm and the stem stands up."
             : water > 0.3
               ? "Less water: the water bag shrinks, the cell goes softer and the leaves begin to droop."
-              : "Very little water: the bag is small, the skin pulls away from the wall, and the stem droops. Water brings it back. (Colours and sizes are chosen to help. A real cell is crowded and mostly clear.)",
+              : "Very little water: the skin pulls away from the wall and the stem droops. Water brings it back. (A model: a real cell is crowded.)",
       );
     };
     S.slider("Water in the plant", [0, 1, water, 0.01], "", (v) => {
@@ -965,10 +991,11 @@ SIMS["plant-cell-firm"] = {
       isAnimal = on;
       put();
     });
-    S.orbit.target.set(0, 0, 0);
-    camera.position.set(0.8, 0.5, 6.6);
+    S.orbit.target.set(0.6, 0, 0);
+    camera.position.set(1.0, 0.5, 8.6);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 13;
+    life4Lift(S);
     S.frame((dt) => {
       if (isAnimal && !S.calm) {
         wob += dt;
@@ -1005,8 +1032,7 @@ SIMS["leaf-doors"] = {
       PER = 36; // dots in each stream
     S.ambient.intensity = 1.5;
     S.sun.intensity = 1.5;
-    const panel = mechText(S, [0, 0, 0], 0.009, 2, true),
-      skin = lifeMat(T, 0x8fd18a, 0.85),
+    const skin = lifeMat(T, 0x8fd18a, 0.85),
       guardMat = lifeMat(T, 0x2f9e44);
     // the skin: flat cells that fit together, with a pore (and two guard cells) in two places
     for (let row = -3; row <= 3; row++)
@@ -1060,11 +1086,15 @@ SIMS["leaf-doors"] = {
     );
     moist.frustumCulled = false;
     scene.add(moist);
-    S.label("Pore", [SPOTS[1], 0.5, 1.2], 0.5);
-    S.label("Guard cells", [SPOTS[1] + 0.2, 0.4, -1.6], 0.45);
-    S.label("Water out", [SPOTS[1] + 1.2, 2.9, 0.4], 0.5);
-    S.label("CO₂ in", [SPOTS[1] - 1.5, 1.7, 0.4], 0.5);
-    const greaseName = S.label("Grease", [SPOTS[0], 1.0, 1.4], 0.5);
+    life4Name(S, "Pore (door)", [SPOTS[1] - 0.2, 0.5, 1.7]);
+    life4Name(S, "Pore (door)", [SPOTS[0], 0.5, -1.5]);
+    life4Name(S, "Guard cells", [SPOTS[1], 0.4, -1.9]);
+    life4Name(S, "Blue: water out", [SPOTS[1] + 1.8, 2.9, 0]);
+    life4Name(S, "Orange: CO₂ in", [SPOTS[1] + 1.8, 1.2, 0.9]);
+    life4Name(S, "Water in air", [-1.0, 3.2, 0.5]);
+    life4Name(S, "Skin cells", [-2.6, 0.3, 2.0]);
+    life4Name(S, "Working cells", [-5.4, -0.7, 3.6]);
+    const greaseName = life4Name(S, "Grease", [SPOTS[0], 1.0, 1.9]);
     let light = 0.8,
       water = 0.9,
       dry = 0.4,
@@ -1102,12 +1132,8 @@ SIMS["leaf-doors"] = {
       });
       moist.geometry.setDrawRange(0, Math.round(80 * (1 - dry)));
       grease.visible = greaseName.visible = greased;
-      panel.set([
-        `Pore: ${o < 0.1 ? "shut" : o < 0.5 ? "a little open" : "wide open"}`,
-        `Water lost: ${rate[1] < 0.05 ? "very little" : dry > 0.6 ? "a lot" : "some"}`,
-      ]);
       S.say(
-        `${o < 0.1 ? "The pore is shut: no water escapes, but no carbon dioxide gets in either." : "Open pore: carbon dioxide (orange) drifts in and water vapour (blue) drifts out."} A leaf cannot take in air without losing water. ${water < 0.4 ? "With too little water the guard cells go slack and shut the pore." : "Guard cells open when full of water and light."} The pores are drawn big: real ones are too small to see.`,
+        `${o < 0.1 ? "The pore is shut: no water escapes, but no carbon dioxide gets in either." : "Open pore: carbon dioxide drifts in and water vapour drifts out."} ${water < 0.4 ? "Too little water: the guard cells go slack and shut it." : "Guard cells open the pore when full of water and light."} (Pores are drawn big.)`,
       );
     };
     S.slider("Light", [0, 1, light, 0.01], "", (v) => {
@@ -1127,9 +1153,10 @@ SIMS["leaf-doors"] = {
       place();
     });
     S.orbit.target.set(0, 0.8, 0);
-    camera.position.set(0.3, 8.4, 6.0);
+    camera.position.set(0.3, 12.2, 9.0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 16;
+    life4Lift(S);
     S.frame((dt) => {
       if (!S.calm) {
         clock += dt;
@@ -1233,36 +1260,42 @@ SIMS["outbreak-town"] = {
         ),
       );
     }
+    life4Name(S, "Houses", [0, 1.5, -HALF - 1.8]);
+    life4Name(S, "Town square", [0, 0.6, HALF - 1.2]);
+    // the key to the colours, with the live count of each
+    const KEY_NAMES = ["Blue: well", "Orange: sick", "Green: better", "Violet: safe"],
+      key = [
+        [-HALF - 4.2, 3.4],
+        [-HALF - 4.2, 0.2],
+        [HALF + 4.2, 3.4],
+        [HALF + 4.2, 0.2],
+      ].map(([x, z], i) => life4Name(S, `${KEY_NAMES[i]} 000`, [x, 0.5, z]));
     const people = new T.InstancedMesh(new T.CapsuleGeometry(0.13, 0.3, 4, 8), lifeMat(T, 0xffffff), N),
       LOOK = [0x6fb7ff, 0xff5a3c, 0x7bdc7b, 0xc9a0ff],
       colour = new T.Color(),
       dummy = new T.Object3D();
     people.frustumCulled = false;
     scene.add(people);
-    // the little panel in the corner: counts, and the curve of how many are sick each day
+    // the little panel in the corner: the curve of how many are sick each day
     const cv = document.createElement("canvas"),
       g = cv.getContext("2d"),
       panel = new T.Sprite(new T.SpriteMaterial({ map: new T.CanvasTexture(cv), depthTest: false, transparent: true }));
     cv.width = 512;
-    cv.height = 290;
-    panel.scale.set(512 * 0.028, 290 * 0.028, 1);
+    cv.height = 170;
+    panel.scale.set(512 * 0.022, 170 * 0.022, 1);
     panel.center.set(0, 1);
     panel.renderOrder = 10;
     panel.layers.set(1);
     panel.userData = { hud: true, tw: panel.scale.x, th: panel.scale.y };
     scene.add(S.keepIn(panel));
-    const drawPanel = (w, lines) => {
-      g.clearRect(0, 0, 512, 290);
+    const drawPanel = (w) => {
+      g.clearRect(0, 0, 512, 170);
       g.fillStyle = "rgba(8,14,32,.72)";
       g.beginPath();
-      g.roundRect(2, 2, 508, 286, 18);
+      g.roundRect(2, 2, 508, 166, 18);
       g.fill();
-      g.font = "600 30px sans-serif";
-      g.textBaseline = "middle";
-      g.fillStyle = "#fff";
-      lines.forEach((t, i) => g.fillText(t, 16, 28 + i * 40));
       // the curve: days across, sick people up
-      const [x0, y0, W, Hh] = [16, 272, 480, 105],
+      const [x0, y0, W, Hh] = [16, 154, 480, 110],
         days = Math.max(40, w.day),
         peak = Math.max(0.12 * N, ...w.history);
       g.strokeStyle = "rgba(255,255,255,.5)";
@@ -1280,9 +1313,9 @@ SIMS["outbreak-town"] = {
       });
       g.stroke();
       g.lineWidth = 1;
-      g.font = "600 20px sans-serif";
+      g.font = "600 26px sans-serif";
       g.fillStyle = "#ffd9c8";
-      g.fillText("sick people, day by day", x0 + 4, y0 - Hh + 12);
+      g.fillText("Orange line: sick people each day", x0 + 4, 26);
       panel.material.map.needsUpdate = true;
     };
     let mix = 0.5,
@@ -1306,21 +1339,18 @@ SIMS["outbreak-town"] = {
         better = town.count(TOWN.BETTER),
         safe = town.count(TOWN.SAFE),
         r = town.better >= 3 ? town.spread / town.better : null;
-      drawPanel(town, [
-        `Well ${well} · Sick ${sick} · Better ${better}`,
-        `Protected ${safe} · Day ${Math.floor(town.day)}`,
-        r === null ? "Passed on to: not known yet" : `Each sick person passed it to ${mindRound(r, 1)}`,
-      ]);
+      drawPanel(town);
+      [well, sick, better, safe].forEach((n, i) => key[i].userData.set(`${KEY_NAMES[i]} ${n}`));
       S.say(
-        `Blue people are well, tall orange ones are sick, green ones are better (and safe for now), violet ones are protected by a vaccine. ${
+        `${
           sick === 0
             ? `The outbreak is over: ${town.caught} of ${N} caught it. Nobody is to blame, germs just travel.`
             : vaccinated > 0.45
               ? "So many are protected that the germ keeps meeting people it cannot enter. That also guards people who cannot be vaccinated."
               : r !== null && r < 1
-                ? "Each sick person is passing it on to fewer than one other: the outbreak fades."
-                : "Each sick person passes it on to others while they walk about."
-        } This is a tiny model: real towns have homes, travel and much more.`,
+                ? "Each sick person passes it on to fewer than one other: the outbreak fades."
+                : "Each sick person passes it on to others as they walk about."
+        } Day ${Math.floor(town.day)}.${r === null ? "" : ` Each sick person passed it to ${mindRound(r, 1)}.`} (A tiny model.)`,
       );
     };
     const fresh = () => {
@@ -1352,9 +1382,10 @@ SIMS["outbreak-town"] = {
       show();
     };
     S.orbit.target.set(0, 0, 2.2);
-    camera.position.set(0, 14.5, 11);
+    camera.position.set(0, 21, 16);
     S.orbit.minDistance = 8;
-    S.orbit.maxDistance = 28;
+    S.orbit.maxDistance = 34;
+    life4Lift(S);
     // the start: a few days in, so that there is already something to see
     advance(3);
     S.frame((dt) => {
@@ -1380,8 +1411,7 @@ SIMS["key-shop"] = {
       germList = [22, 41, 9, 27, 3, 55, 14, 35]; // the shape (its place in `order`) of each germ we can try
     S.ambient.intensity = 1.6;
     S.sun.intensity = 1.3;
-    const panel = mechText(S, [0, 0, 0], 0.009, 3, true),
-      home = Array.from({ length: M }, () => {
+    const home = Array.from({ length: M }, () => {
         const u = rnd(),
           v = rnd() * 2 - 1,
           th = rnd() * 6.283,
@@ -1439,9 +1469,12 @@ SIMS["key-shop"] = {
     patch.rotation.x = Math.PI / 2;
     germ.add(patch);
     scene.add(germ);
-    const germName = S.label("Germ", [0, 1.15, 0], 0.55);
-    S.label("Defender cells", [2.6, 3.7, 0], 0.5);
-    const fitName = S.label("Fit the germ", [0, -1.0, 2.2], 0.5);
+    life4Name(S, "Germ", [0, 1.15, 0]);
+    const patchName = life4Name(S, "Grip patch", [0, -1.0, 2.2]),
+      copyName = life4Name(S, "Copies that fit", [-2.2, 2.6, 1.2]);
+    life4Name(S, "Defender cells", [2.6, 3.5, 0]);
+    life4Name(S, "Red dots: germs", [-2.6, -3.6, 1.0]);
+    life4Name(S, "Body (the dish)", [0, -4.6, 0]);
     let kinds = 30,
       pick = 0, // which germ of germList is here
       day = 3,
@@ -1503,21 +1536,22 @@ SIMS["key-shop"] = {
       hue(shape());
       patch.material.color.copy(colour);
       patch.material.emissive.copy(colour).multiplyScalar(0.35);
-      fitName.visible = fits() && pull > 0.2;
-      germName.position.set(0, 1.15, 0);
-      panel.set([
-        `Kinds of defender: ${kinds}`,
-        fits() ? `Cells that fit: ${n0} → ${Math.max(n0, nCells)}` : "Cells that fit: none",
-        `Germs: ${w.g < 1 ? "none left" : w.g > 150 ? "very many" : "about " + Math.round(w.g)}`,
-      ]);
+      patchName.visible = fits() && pull > 0.2;
+      copyName.visible = fits() && nCells > n0;
+      const spin = germ.rotation.y;
+      patchName.position.set(Math.sin(spin) * 1.6, -0.9, Math.cos(spin) * 1.6);
+      const germsNow = w.g < 1 ? "no germs left" : w.g > 150 ? "very many germs" : `about ${Math.round(w.g)} germs`,
+        numbers = fits() ? ` Cells that fit: ${n0} → ${Math.max(n0, nCells)}, ${germsNow}.` : ` ${germsNow}.`;
       S.say(
-        fits()
+        (fits()
           ? day < 1.5
-            ? "A germ arrives. The few defender cells whose shape fits it swim over and grab on. The body does not copy the germ: it copies the defender that fits."
+            ? "A germ arrives. The few defenders whose shape fits swim over and grab on. The body copies the defender that fits."
             : w.g < 1
-              ? "Copies of the fitting defender won. The germs are gone. The body keeps some of these cells, to meet the germ faster next time."
+              ? "Copies of the fitting defender won. The body keeps some, to meet the germ faster next time."
               : "The fitting defender keeps making copies. More copies mean more germs caught."
-          : "No defender fits this germ's shape yet. The germ grows. With more kinds of defender, more germs find a fit. (A real body has millions of kinds, not 60. Colours stand for shapes here.)",
+          : "No defender fits this germ's shape, so the germ grows. More kinds of defender mean a better chance of a fit.") +
+          numbers +
+          (fits() ? "" : " (A real body has millions of kinds; colours stand for shapes.)"),
       );
     };
     S.slider("Days since the germ arrived", [0, 10, day, 0.05], "", (v) => {
@@ -1538,9 +1572,10 @@ SIMS["key-shop"] = {
       ],
     ]);
     S.orbit.target.set(0, 0, 0);
-    camera.position.set(0, 1.5, 10.5);
+    camera.position.set(0, 1.8, 15.5);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 16;
+    S.orbit.maxDistance = 22;
+    life4Lift(S);
     S.frame((dt) => {
       if (S.calm) return;
       clock += dt;
