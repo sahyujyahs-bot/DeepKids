@@ -232,7 +232,7 @@ async function orderBack(b) {
       bad = 0;
     const r = () => (s = (s * 48271) % 2147483647) / 2147483647,
       keep = JSON.stringify(S),
-      all = levelUnits("sci", 3).map((u) => u.k);
+      all = [...new Set(levelUnits("sci", 3).map((u) => u.k))].filter((k) => !lessonDone(k));
     for (let t = 0; t < 300; t++) {
       const mix = [...all].sort(() => r() - 0.5),
         L = mix.slice(0, 2 + Math.floor(r() * 8)),
