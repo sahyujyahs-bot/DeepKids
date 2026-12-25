@@ -71,15 +71,17 @@ SIMS["pair-pushers"] = {
       arm2 = motRod(S, 0.07, simMat(T, 0x2f8f8f, 0.8)),
       on1 = simArrow(S, 0xffb27a, 0.07),
       on2 = simArrow(S, 0x7fe0e0, 0.07),
-      name1 = S.label("Asha", [0, 2.35, 0.3], 0.5),
-      name2 = S.label("Ravi", [0, 2.35, 0.3], 0.5),
-      hud = mechText(S, [-2.7, 3.4, 0.6], 0.0095, 3, true);
+      name1 = life4Name(S, "Asha", [0, 2.35, 0.3], 0.8),
+      name2 = life4Name(S, "Ravi", [0, 2.35, 0.3], 0.8),
+      push1 = life4Name(S, "Push on Asha", [0, 0, 0], 0.7),
+      push2 = life4Name(S, "Push on Ravi", [0, 0, 0], 0.7);
+    life4Name(S, "Ice", [-3.0, 0.3, 0.9], 0.7);
     b.g.rotation.y = Math.PI;
     S.scene.add(a.g, b.g);
-    camera.position.set(0, 2.0, 5.8);
+    camera.position.set(0, 2.0, 8.2);
     S.orbit.target.set(0, 1.4, 0);
     S.orbit.minDistance = 5.5;
-    S.orbit.maxDistance = 12;
+    S.orbit.maxDistance = 14;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
     const pushing = () => t < PUSH,
       say = () => {
@@ -93,8 +95,8 @@ SIMS["pair-pushers"] = {
                 : "Ravi is lighter, so he moves faster.";
         S.say(
           pushing()
-            ? `Asha and Ravi push each other. Each push is ${cfg.F} newtons. The two pushes are on two different people, so they never cancel.`
-            : `Same push, same time. Asha (${cfg.m1} kg) now moves at ${motNum(v1)} m/s one way, Ravi (${cfg.m2} kg) at ${motNum(v2)} m/s the other. ${who}`,
+            ? `Asha and Ravi push each other with ${cfg.F} newtons each. The pushes are on two different people, so they never cancel.`
+            : `Same push, same time. Asha now moves at ${motNum(v1)} m/s one way, Ravi at ${motNum(v2)} m/s the other. ${who}${numbers ? " Speed = push × time ÷ mass." : ""}`,
         );
       };
     const go = () => {
@@ -137,16 +139,11 @@ SIMS["pair-pushers"] = {
       name2.position.set(s2.x + 0.5, 2.35, 0.3);
       name1.userData.set(`Asha ${cfg.m1} kg`);
       name2.userData.set(`Ravi ${cfg.m2} kg`);
-      hud.set(
-        on
-          ? [`On Asha: ${cfg.F} N to the left`, `On Ravi: ${cfg.F} N to the right`]
-          : numbers
-            ? [
-                `Asha: ${cfg.F} × ${PUSH} ÷ ${cfg.m1} = ${motNum(Math.abs(s1.v))} m/s`,
-                `Ravi: ${cfg.F} × ${PUSH} ÷ ${cfg.m2} = ${motNum(s2.v)} m/s`,
-              ]
-            : ["The pushes are over:", "no hands touching."],
-      );
+      push1.visible = push2.visible = on;
+      push1.position.set(mid - len / 2, 1.6, 0.45);
+      push2.position.set(mid + len / 2, 0.7, -0.45);
+      push1.userData.set(`Push on Asha: ${cfg.F} N`);
+      push2.userData.set(`Push on Ravi: ${cfg.F} N`);
     };
     const set = (key) => (v) => {
       cfg[key] = v;
@@ -156,9 +153,13 @@ SIMS["pair-pushers"] = {
     S.slider("Ravi's mass", [20, 80, 60, 10], " kg", set("m2"));
     S.slider("Push strength", [40, 200, 100, 20], " N", set("F"));
     S.buttons([["Push again", go]]);
-    S.toggle("Show the numbers", false, (on) => (numbers = on));
+    S.toggle("Show the numbers", false, (on) => {
+      numbers = on;
+      say();
+    });
     go();
     motClock(S, step, draw);
+    life4Lift(S);
   },
 };
 
@@ -181,17 +182,21 @@ SIMS["cart-cannon"] = {
       shot = new T.Mesh(new T.SphereGeometry(0.17, 16, 12), simMat(T, 0xe9b44c, 0.8)),
       onBall = simArrow(S, 0xffe08a, 0.07),
       onCart = simArrow(S, 0x7cc4ff, 0.07),
-      nameBall = S.label("Ball", [0, 2.4, 0.3], 0.5),
-      nameCart = S.label("Cart", [0, 2.2, 0.3], 0.5),
-      hud = mechText(S, [-3.5, 4.2, 0.6], 0.0105, 3, true);
+      nameBall = life4Name(S, "Ball", [0, 3.2, 0.3], 0.8),
+      nameCart = life4Name(S, "Cart", [0, 2.2, 0.3], 0.8),
+      pushBall = life4Name(S, "Push on ball", [0, 0, 0], 0.7),
+      pushCart = life4Name(S, "Push on cart", [0, 0, 0], 0.7),
+      speeds = life4Name(S, "", [0, 0, 0], 0.7),
+      springName = life4Name(S, "Spring", [0, 0, 0], 0.7);
+    life4Name(S, "Marks 1 m apart", [3.6, 0.15, 1.0], 0.6);
     tube.rotation.z = spring.rotation.z = Math.PI / 2;
     tube.scale.y = 0.9;
     car.g.add(tube, spring);
     S.scene.add(shot);
-    camera.position.set(0, 2.4, 6.8);
-    S.orbit.target.set(0, 1.7, 0);
+    camera.position.set(0, 2.2, 10);
+    S.orbit.target.set(0, 1.5, 0);
     S.orbit.minDistance = 5.5;
-    S.orbit.maxDistance = 12;
+    S.orbit.maxDistance = 14;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
     const mass = () => 5 + cfg.load,
       CH = () => [0.42, 0.73, 0.73, 1.05, 1.05, 1.37][cfg.load] + 0.2, // the cannon sits on top of the load
@@ -201,8 +206,8 @@ SIMS["cart-cannon"] = {
           vc = cfg.J / mass();
         S.say(
           t < PUSH + 0.5
-            ? `The spring pushes the ball forward, and the same spring pushes the cart back, with the same ${motNum(F(), 0)} newtons. Two pushes, on two different things.`
-            : `The ball (${cfg.m} kg) flies off at ${motNum(vb)} m/s. The cart (${mass()} kg) rolls back at ${motNum(vc)} m/s. The heavier one moves less. (The ball is drawn flying level; the floor is slippery.)`,
+            ? `The spring pushes the ball forward and the cart back, each with ${motNum(F(), 0)} newtons. Two pushes, on two different things.`
+            : `The ball flies off at ${motNum(vb)} m/s. The heavier cart rolls back at only ${motNum(vc)} m/s. ${numbers ? `Ball: ${cfg.m} × ${motNum(vb)}. Cart: ${mass()} × ${motNum(vc)}: the same. ` : ""}(Slippery floor, ball flying level.)`,
         );
       };
     const go = () => {
@@ -245,21 +250,19 @@ SIMS["cart-cannon"] = {
       onBall.set(cart.x + 0.7, CH(), 0.35, push ? len : 0, 0, 0);
       onCart.set(cart.x - 0.3, CH(), 0.35, push ? -len : 0, 0, 0);
       nameBall.visible = shot.visible;
-      nameBall.position.set(Math.min(ball.x, 3.4), 2.4, 0.3);
-      nameCart.position.set(cart.x - 0.2, 3.0, 0.3);
+      nameBall.position.set(Math.min(ball.x, 3.4), 3.2, 0.3);
+      nameCart.position.set(cart.x - 0.2, 2.5, 0.3);
       nameBall.userData.set(`Ball ${cfg.m} kg`);
       nameCart.userData.set(`Cart ${mass()} kg`);
-      hud.set(
-        push
-          ? [`Push on ball: ${motNum(F(), 0)} N`, `Push on cart: ${motNum(F(), 0)} N`]
-          : numbers
-            ? [
-                `Ball: ${cfg.m} × ${motNum(ball.v)} = ${motNum(cfg.m * ball.v)}`,
-                `Cart: ${mass()} × ${motNum(-cart.v)} = ${motNum(-mass() * cart.v)}`,
-                "(mass × speed, opposite ways)",
-              ]
-            : [`Ball speed: ${motNum(ball.v)} m/s`, `Cart speed: ${motNum(-cart.v)} m/s`],
-      );
+      pushBall.visible = pushCart.visible = push;
+      pushBall.position.set(cart.x + 1.2, CH() + 0.5, 0.35);
+      pushCart.position.set(cart.x - 0.8, CH() + 0.5, 0.35);
+      pushBall.userData.set(`Push on ball ${motNum(F(), 0)} N`);
+      pushCart.userData.set(`Push on cart ${motNum(F(), 0)} N`);
+      springName.position.set(cart.x + 0.1, CH() - 0.55, 0.5);
+      speeds.visible = t > PUSH;
+      speeds.position.set(-0.5, 0.15, 1.0);
+      speeds.userData.set(`Ball ${motNum(ball.v)} m/s, cart ${motNum(-cart.v)} m/s`);
     };
     const set = (key) => (v) => {
       cfg[key] = v;
@@ -269,9 +272,13 @@ SIMS["cart-cannon"] = {
     S.slider("Load on the cart", [0, 5, 1, 1], " kg", set("load"));
     S.slider("Spring push", [1, 6, 3, 0.5], "", set("J"));
     S.buttons([["Fire again", go]]);
-    S.toggle("Show the numbers", false, (on) => (numbers = on));
+    S.toggle("Show the numbers", false, (on) => {
+      numbers = on;
+      say();
+    });
     go();
     motClock(S, step, draw);
+    life4Lift(S);
   },
 };
 
@@ -301,9 +308,12 @@ SIMS["rocket-gas"] = {
       puffs = new T.InstancedMesh(new T.SphereGeometry(0.1, 8, 6), new T.MeshBasicMaterial({ color: 0xffb35c }), POOL),
       thrust = simArrow(S, 0xffe08a, 0.07),
       onGas = simArrow(S, 0xff8a7a, 0.07),
-      nameR = S.label("Rocket", [0, 1.9, 0.3], 0.5),
-      nameG = S.label("Gas", [-3.2, 0.2, 0.3], 0.5),
-      hud = mechText(S, [-3.6, 4.3, 0.6], 0.0105, 3, true);
+      nameR = life4Name(S, "Rocket", [0, 1.9, 0.3], 0.8),
+      nameG = life4Name(S, "Gas", [-3.2, 0.2, 0.3], 0.8),
+      nameP = life4Name(S, "Gas pushes rocket", [0, 0, 0], 0.6),
+      nameQ = life4Name(S, "Rocket pushes gas", [0, 0, 0], 0.6),
+      nameF = life4Name(S, "", [0, 0, 0], 0.7),
+      nameA = life4Name(S, "Air dots", [0, 0, 0], 0.7);
     sky.position.set(0, 10, -6);
     S.scene.add(sky, stars, airDots, rocket, puffs);
     puffs.frustumCulled = false;
@@ -333,19 +343,19 @@ SIMS["rocket-gas"] = {
       fin.rotation.x = s * 0.4;
     }
     rocket.add(hull, nose, tank);
-    camera.position.set(0, 2.0, 7.0);
+    camera.position.set(0, 2.0, 9.5);
     S.orbit.target.set(0, 2.0, 0);
     S.orbit.minDistance = 5.5;
-    S.orbit.maxDistance = 12;
+    S.orbit.maxDistance = 14;
     const fuelNow = () => Math.max(0, fuel),
       spent = () => fuel <= 0.001,
       say = () => {
         S.say(
           spent()
-            ? "The fuel is gone, so the push has stopped. The rocket keeps its speed: nothing pushes it and nothing slows it."
+            ? "The fuel is gone, so the push has stopped. The rocket keeps its speed: nothing pushes or slows it."
             : air
-              ? "The rocket throws gas back, and the gas pushes the rocket forward. It does not push on the air: the blue dots only slow it a little."
-              : "The rocket throws gas back, and the gas pushes the rocket forward. There is no air in space to push on. (Far from any planet, so no gravity here.)",
+              ? "The rocket throws gas back, and the gas pushes it forward, not on the air. The blue air dots only slow it a little."
+              : "The rocket throws gas back, and the gas pushes it forward. No air is needed. (Far from any planet: no gravity.)",
         );
       };
     const go = () => {
@@ -405,13 +415,17 @@ SIMS["rocket-gas"] = {
       puffs.instanceMatrix.needsUpdate = true;
       thrust.set(-1.5 + 0.9, 1.5, 0.5, len, 0, 0);
       onGas.set(-1.5 - 1.0, 1.5, -0.5, -len, 0, 0);
-      nameR.position.set(-0.8, 2.3, 0.3);
-      nameG.position.set(-3.4, 0.7, 0.3);
-      hud.set([
-        `Speed: ${motNum(v)} m/s`,
-        `Fuel left: ${motNum(fuelNow())} kg`,
-        `Push on rocket: ${motNum(hold, 0)} N`,
-      ]);
+      nameR.position.set(-0.8, 2.4, 0.3);
+      nameR.userData.set(`Rocket ${motNum(v)} m/s`);
+      nameG.position.set(-3.6, 2.2, 0.3);
+      nameP.visible = nameQ.visible = len > 0.06;
+      nameP.position.set(1.0, 0.7, 0.5);
+      nameQ.position.set(-3.6, 0.7, -0.5);
+      nameP.userData.set(`Gas pushes rocket ${motNum(hold, 0)} N`);
+      nameF.position.set(-1.2, 3.1, 0.3);
+      nameF.userData.set(`Fuel left ${motNum(fuelNow())} kg`);
+      nameA.visible = air;
+      nameA.position.set(2.8, 3.3, 0);
     };
     S.slider("Gas speed", [3, 9, 6, 1], " m/s", (x) => (cfg.u = x));
     S.slider("Burn rate", [0.5, 2, 1, 0.25], " kg/s", (x) => (cfg.rate = x));
@@ -423,6 +437,7 @@ SIMS["rocket-gas"] = {
     });
     go();
     motClock(S, step, draw);
+    life4Lift(S);
   },
 };
 
@@ -445,30 +460,31 @@ SIMS["runner-speed"] = {
     motBox(T, S.scene, [0.16, 0.08, 2.6], simMat(T, 0xd6402b, 0.8), [LEN / U / 2, 0.07, 0]); // the finish line
     for (let m = 0; m <= LEN; m += 10) {
       motBox(T, S.scene, [0.08, 0.06, 2.6], simMat(T, 0xffffff, 0.8), [m / U - LEN / U / 2, 0.06, 0]);
-      S.label(`${m} m`, [m / U - LEN / U / 2, 0.4, 1.0], 0.45);
+      life4Name(S, `${m} m`, [m / U - LEN / U / 2, 0.4, 1.0], 0.6);
     }
     const r1 = mo2Person(T, 0xe0662f),
       r2 = mo2Person(T, 0x2f8f8f),
-      hud = mechText(S, [-3.4, 3.8, 0.6], 0.0105, 4, true);
+      clock = life4Name(S, "", [0, 2.8, 0], 0.8);
+    life4Name(S, "Finish line", [LEN / U / 2 - 0.6, 1.4, 0], 0.7);
     r1.g.scale.setScalar(0.8);
     r2.g.scale.setScalar(0.8);
     r1.g.position.z = 0.55;
     r2.g.position.z = -0.55;
     S.scene.add(r1.g, r2.g);
-    const nameA = S.label("Asha", [0, 1.5, 0.55], 0.5),
-      nameB = S.label("Ravi", [0, 2.1, -0.55], 0.5);
-    camera.position.set(0, 2.2, 7.4);
-    S.orbit.target.set(0, 0.9, 0);
+    const nameA = life4Name(S, "Asha", [0, 1.5, 0.55], 0.8),
+      nameB = life4Name(S, "Ravi", [0, 2.1, -0.55], 0.8);
+    camera.position.set(0, 2.0, 9.5);
+    S.orbit.target.set(0, 1.2, 0);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 13;
+    S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
     const over = () => Math.max(d1, d2) >= LEN,
       px = (d) => d / U - LEN / U / 2,
       say = () =>
         S.say(
           over()
-            ? `Time is up at ${mo2Sec(t)} s. Asha ran ${motNum(d1)} m and Ravi ran ${motNum(d2)} m in the same time. Speed is how far you go in each second: distance ÷ time.`
-            : "Two runners, each at a steady speed, to the red finish line. Speed is how far you go in one second. The runners are drawn much bigger than the track, so you can see them.",
+            ? `Time is up at ${mo2Sec(t)} s. Asha ran ${motNum(d1)} m, Ravi ${motNum(d2)} m. Speed is distance ÷ time: how far in each second.`
+            : "Two runners at steady speeds race to the red line. Speed is how far you go in one second. The runners are drawn too big.",
         );
     const go = () => {
       d1 = d2 = t = 0;
@@ -487,17 +503,18 @@ SIMS["runner-speed"] = {
         say();
       }
       [
-        [r1, d1, nameA, 0.55, 1.5],
-        [r2, d2, nameB, -0.55, 2.1],
-      ].forEach(([r, d, name, z, h]) => {
+        [r1, d1, nameA, 0.55, 1.5, "Asha"],
+        [r2, d2, nameB, -0.55, 2.2, "Ravi"],
+      ].forEach(([r, d, name, z, h, who]) => {
         r.g.position.x = px(d);
         r.legs[0].rotation.z = Math.sin(d * 1.6) * 0.8;
         r.legs[1].rotation.z = -Math.sin(d * 1.6) * 0.8;
         name.position.set(px(d), h, z);
+        name.userData.set(
+          sum && t > 0.2 ? `${who} ${motNum(d)} ÷ ${mo2Sec(t)} = ${motNum(d / t)} m/s` : `${who} ${motNum(d)} m`,
+        );
       });
-      const row = (who, d, v) =>
-        sum && t > 0.2 ? `${who} ${motNum(d)} ÷ ${mo2Sec(t)} = ${motNum(d / t)} m/s` : `${who} has run ${motNum(d)} m`;
-      hud.set([`Stopwatch: ${mo2Sec(t)} s`, row("Asha", d1, cfg.v1), row("Ravi", d2, cfg.v2)]);
+      clock.userData.set(`Stopwatch ${mo2Sec(t)} s`);
     };
     S.slider("Asha's speed", [2, 8, 4, 1], " m/s", (v) => {
       cfg.v1 = v;
@@ -511,6 +528,7 @@ SIMS["runner-speed"] = {
     S.toggle("Show distance ÷ time", false, (on) => (sum = on));
     go();
     motClock(S, step, draw);
+    life4Lift(S);
   },
 };
 
@@ -578,18 +596,21 @@ SIMS["speedo-average"] = {
       g = dial.getContext("2d"),
       map = new T.CanvasTexture(dial),
       face = new T.Sprite(new T.SpriteMaterial({ map, depthTest: false, transparent: true })),
-      hud = mechText(S, [-3.6, 4.2, 0.6], 0.0105, 5, true),
-      signs = STRETCH.map((s) => S.label(s.short, [0, 1.8, 0.2], 0.5));
+      signs = STRETCH.map((s) => life4Name(S, s.short, [0, 1.8, 0.2], 0.8)),
+      tripName = life4Name(S, "", [-3.2, 4.3, 0.5], 0.7),
+      avgName = life4Name(S, "", [-3.2, 3.5, 0.5], 0.7);
+    life4Name(S, "Bus", [-1.6, 1.2, 0.5], 0.8);
+    life4Name(S, "Speedometer: speed now", [2.9, 4.9, 0.5], 0.7);
     dial.width = dial.height = 256;
-    face.scale.set(2.1, 2.1, 1);
-    face.position.set(2.1, 3.2, 0.5);
+    face.scale.set(2.4, 2.4, 1);
+    face.position.set(3.3, 3.4, 0.5);
     face.renderOrder = 9;
     face.layers.set(1);
     S.scene.add(face);
-    camera.position.set(0, 2.2, 8.2);
-    S.orbit.target.set(0, 1.6, 0);
+    camera.position.set(0, 2.4, 13.5);
+    S.orbit.target.set(0, 2.4, 0);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 13;
+    S.orbit.maxDistance = 18;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
     const stretch = () => (km < 2 ? 0 : km < 8 ? 1 : 2),
       aim = () => cfg[STRETCH[stretch()].key],
@@ -633,7 +654,7 @@ SIMS["speedo-average"] = {
         const time = hours * 60,
           mid = (cfg.a + cfg.b + cfg.c) / 3;
         const text = done()
-          ? `The trip took ${motNum(time)} minutes for ${TOTAL} km. Average speed = all the distance ÷ all the time = ${motNum(avg(), 0)} km/h.${middle ? ` Not the same as the middle of the three speeds (${motNum(mid, 0)}), because the bus spends more time going slowly.` : ""}`
+          ? `The trip took ${motNum(time)} minutes for ${TOTAL} km. Average = all the distance ÷ all the time = ${motNum(avg(), 0)} km/h.${middle ? ` Not the middle of the three speeds (${motNum(mid, 0)}): the bus spends more time going slowly.` : ""}`
           : `The needle shows the speed right now: ${Math.round(v)} km/h in ${STRETCH[stretch()].name}. The average so far is ${Math.round(avg())} km/h. The trip is drawn short and runs 60 times too fast.`;
         if (text !== lastSay) S.say((lastSay = text));
       };
@@ -659,17 +680,14 @@ SIMS["speedo-average"] = {
       signs.forEach((sp, i) => {
         const x = first[i] / U + world.position.x + 0.2;
         sp.visible = Math.abs(x) < 4.4;
-        sp.position.set(Math.max(-4.4, Math.min(4.4, x)), 1.9, -0.4);
+        sp.position.set(Math.max(-4.4, Math.min(4.4, x)), 2.4, -0.4);
         sp.userData.set(`${STRETCH[i].short} ${cfg[STRETCH[i].key]}`);
       });
       needle(v);
-      hud.set([
-        `Time: ${motNum(hours * 60)} min`,
-        `Distance: ${motNum(km)} km of ${TOTAL}`,
-        `Average speed: ${Math.round(avg())} km/h`,
-        `Stretch speeds: ${cfg.a}, ${cfg.b}, ${cfg.c}`,
-        ...(middle ? [`Middle of 3 speeds: ${motNum((cfg.a + cfg.b + cfg.c) / 3, 0)}`] : []),
-      ]);
+      tripName.userData.set(`${motNum(hours * 60)} min, ${motNum(km)} of ${TOTAL} km`);
+      avgName.userData.set(
+        `Average ${Math.round(avg())} km/h${middle ? `, middle ${motNum((cfg.a + cfg.b + cfg.c) / 3, 0)}` : ""}`,
+      );
       say();
     };
     const set = (key) => (x) => {
@@ -683,6 +701,7 @@ SIMS["speedo-average"] = {
     S.toggle("Compare with the middle", false, (on) => (middle = on));
     go();
     motClock(S, step, draw);
+    life4Lift(S);
   },
 };
 
@@ -695,7 +714,7 @@ SIMS["walk-graph"] = {
       TRACK = 10, // metres
       GX = -3.5, // the graph's left edge, and its width in the picture
       GW = 7,
-      GY = 2.4, // the graph's bottom, and its height
+      GY = 3.2, // the graph's bottom, and its height
       GH = 2.8,
       target = [
         [0, 0],
@@ -723,7 +742,10 @@ SIMS["walk-graph"] = {
     const walker = mo2Person(T, 0xe0662f),
       dots = mo2Dots(S, 0xffd166, 130, 0.07),
       copy = mo2Dots(S, 0x9fb4e0, 60, 0.06),
-      hud = mechText(S, [-3.3, -0.05, 0.6], 0.0105, 1, true);
+      youName = life4Name(S, "You", [0, 2.1, 0.2], 0.8),
+      clock = life4Name(S, "", [GX + GW - 0.9, GY + GH + 0.9, 0.1], 0.7),
+      copyName = life4Name(S, "Blue: walk to copy", [GX + 3.4, GY + GH - 0.95, 0.1], 0.6);
+    life4Name(S, "Yellow: your walk", [GX + 3.4, GY + GH - 0.35, 0.1], 0.6);
     for (let s = 0; s <= TIME; s += 0.2) {
       const i = target.findIndex(([a]) => a >= s),
         [a0, b0] = target[Math.max(0, i - 1)],
@@ -732,27 +754,28 @@ SIMS["walk-graph"] = {
     }
     walker.g.scale.setScalar(1);
     S.scene.add(walker.g);
-    S.label("Distance (m)", [GX - 0.2, GY + GH + 0.5, 0.1], 0.5);
-    S.label("Time (s)", [GX + GW / 2, GY - 0.45, 0.1], 0.5);
-    S.label("0", [GX - 0.3, GY, 0.1], 0.5);
-    S.label("10 m", [GX - 0.55, GY + GH, 0.1], 0.5);
-    S.label("12 s", [GX + GW, GY - 0.45, 0.1], 0.5);
-    S.label("start", [GX, 0.3, 1.0], 0.5);
-    S.label("10 m", [GX + GW, 0.3, 1.0], 0.5);
-    camera.position.set(0, 2.5, 8.6);
-    S.orbit.target.set(0, 2.55, 0);
+    life4Name(S, "Distance (m)", [GX - 1.9, GY + GH / 2, 0.1], 0.7);
+    life4Name(S, "Time (s)", [GX + GW / 2, GY - 0.45, 0.1], 0.7);
+    life4Name(S, "0", [GX - 0.3, GY, 0.1], 0.7);
+    life4Name(S, "10 m", [GX - 0.55, GY + GH, 0.1], 0.7);
+    life4Name(S, "12 s", [GX + GW, GY - 0.45, 0.1], 0.7);
+    life4Name(S, "Start", [GX, 0.3, 1.0], 0.7);
+    life4Name(S, "10 m", [GX + GW, 0.3, 1.0], 0.7);
+    copyName.visible = false;
+    camera.position.set(0, 3.4, 14.5);
+    S.orbit.target.set(0, 3.4, 0);
     S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 14;
+    S.orbit.maxDistance = 20;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
     const over = () => t >= TIME,
       say = () => {
         const text = over()
-          ? "The walk is over. Where the line was flat you stood still. Where it climbed you walked on, and where it fell you walked back."
+          ? "The walk is over. Flat line: you stood still. Climbing: you walked on. Falling: you walked back."
           : Math.abs(speed) < 0.05
-            ? "You are standing still, so the line goes flat. The distance does not change while time goes on."
+            ? "You stand still, so the line goes flat: the distance stays the same while time goes on."
             : speed > 0
-              ? `You walk on at ${motNum(speed)} m/s. The line climbs. The steeper it is, the faster you walk.`
-              : `You walk back at ${motNum(-speed)} m/s. The line goes down. The graph shows where you are, not how far you have walked.`;
+              ? `You walk on at ${motNum(speed)} m/s. The line climbs; the steeper, the faster you walk.`
+              : `You walk back at ${motNum(-speed)} m/s, so the line goes down. It shows where you are, not how far you walked.`;
         if (text !== lastSay) S.say((lastSay = text));
       };
     const go = () => {
@@ -779,7 +802,9 @@ SIMS["walk-graph"] = {
       walker.g.rotation.y = speed < -0.05 ? Math.PI : 0;
       walker.legs[0].rotation.z = swing;
       walker.legs[1].rotation.z = -swing;
-      hud.set([`Time ${mo2Sec(Math.min(t, TIME))} s · Distance ${motNum(d)} m`]);
+      youName.position.set(x, 2.1, 0.2);
+      youName.userData.set(`You ${motNum(d)} m`);
+      clock.userData.set(`Time ${mo2Sec(Math.min(t, TIME))} s`);
       say();
     };
     const slide = S.slider("Walking speed (minus is back)", [-3, 3, 1, 0.5], " m/s", (v) => (speed = v));
@@ -787,8 +812,11 @@ SIMS["walk-graph"] = {
       ["Stand still", () => slide.set(0)],
       ["Walk again", go],
     ]);
-    S.toggle("Show a graph to copy", false, (on) => (copy.mesh.visible = on));
+    S.toggle("Show a graph to copy", false, (on) => {
+      copy.mesh.visible = copyName.visible = on;
+    });
     go();
     motClock(S, step, draw);
+    life4Lift(S);
   },
 };

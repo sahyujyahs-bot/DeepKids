@@ -203,10 +203,10 @@ SIMS["cell-rooms"] = {
   run(S) {
     const cell = cellsBuild(S),
       r = cell.rooms;
-    S.camera.position.set(0.6, 1.6, 8.2);
+    S.camera.position.set(0.6, 1.6, 11.5);
     S.orbit.target.set(0, 0, -0.4);
     S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 14;
+    S.orbit.maxDistance = 24;
     let crowd = 25;
     const viewer = labelledViewer(
       S,
@@ -214,14 +214,14 @@ SIMS["cell-rooms"] = {
         {
           id: "nuc",
           name: "Nucleus",
-          job: "A room with a double skin that holds the DNA (the pale thread). Copies of single genes go out through the little doors, called pores. She is more a library than a boss: signals from the rest of the cell say which genes to copy.",
+          job: "A room with a double skin that holds the DNA (the pale thread). Copies of genes leave through the little doors, the pores. She is a library more than a boss.",
           objs: [r.nucleus],
           at: [-1.5, 1.55, -1],
         },
         {
           id: "er",
           name: "Rough ER",
-          job: "A maze of flat folded bags. The dots on them are ribosomes. A protein built there is fed inside the bag, where the chain is folded and checked.",
+          job: "Flat folded bags. The dots on them are ribosomes. A protein built here is fed inside, folded and checked.",
           objs: [r.er],
           at: [0.9, 1.5, -0.4],
         },
@@ -229,28 +229,28 @@ SIMS["cell-rooms"] = {
           id: "golgi",
           name: "Golgi body",
           tag: "Golgi",
-          job: "A stack of flat bags. Here each protein gets a label, like a postal address, and is sent on: to the membrane, to a lysosome, or out of the cell.",
+          job: "A stack of flat bags. Each protein gets a label, like a postal address, and is sent on.",
           objs: [r.golgi],
           at: [1.75, -0.05, -0.3],
         },
         {
           id: "mito",
           name: "Mitochondria",
-          job: "Rooms with two skins, where the cell uses oxygen to get energy out of food. They do other work too, and long ago their ancestors were free-living bacteria.",
+          job: "Rooms with two skins, where the cell uses oxygen to get energy from food. Long ago their ancestors were free bacteria.",
           objs: [r.mitos],
           at: [-1.7, -0.75, -0.3],
         },
         {
           id: "lyso",
           name: "Lysosomes",
-          job: "Small bags of strong juice that break down worn-out parts and swallowed germs, so the building blocks can be used again.",
+          job: "Small bags of strong juice that break down worn-out parts and swallowed germs for re-use.",
           objs: [r.lysos],
           at: [-0.2, -2.1, -0.4],
         },
         {
           id: "ribo",
           name: "Ribosomes",
-          job: "The brown dots. Each one builds proteins by reading a copy of a gene. Some float free and some sit on the rough ER. A real cell has lakhs of them.",
+          job: "The brown dots. Each builds proteins by reading a copy of a gene. A real cell has lakhs of them.",
           objs: [r.ribosomes],
           at: [-0.2, 2.2, -0.3],
         },
@@ -258,7 +258,7 @@ SIMS["cell-rooms"] = {
           id: "tracks",
           name: "Tracks and bags",
           tag: "Tracks",
-          job: "Thin tracks made of protein. Tiny walking proteins pull little bags (the blue bubbles) along them, a little like a person pulling a cart along a rope.",
+          job: "Thin protein tracks. Tiny walking proteins pull little bags (the blue bubbles) along them.",
           objs: [r.tracks, r.bags],
           at: [1.7, -1.8, 0],
         },
@@ -266,16 +266,16 @@ SIMS["cell-rooms"] = {
           id: "skin",
           name: "Cell membrane",
           tag: "Membrane",
-          job: "The thin skin round the whole cell. She lets some things in and out and keeps the rest where they are. Each room inside has a skin like this too.",
+          job: "The thin skin round the cell. She lets some things in and out and keeps the rest.",
           objs: [r.membrane],
           at: [2.0, 2.0, -0.6],
         },
       ],
       () =>
         (crowd < 60
-          ? "An animal cell cut in half. Tap a room, or pick one below. This tidy picture has far too few parts: slide Crowding up."
-          : "Nearer the truth: a real cell is packed, and everything in her moves and bumps all the time. People call a cell a city of rooms, but no city is alive: she senses, repairs herself and changes.") +
-        " The parts are drawn bigger and fewer than they are.",
+          ? "An animal cell cut in half. Tap a room name. This tidy picture has too few parts: slide Crowding up."
+          : "Nearer the truth: a real cell is packed, and everything in her keeps moving. No city is alive; she is.") +
+        " Parts are drawn bigger than true.",
     );
     S.slider("Crowding", [0, 100, 25, 5], "%", (v) => {
       crowd = v;
@@ -284,6 +284,7 @@ SIMS["cell-rooms"] = {
     });
     cell.move(0);
     S.frame((dt, t) => S.calm || cell.move(t));
+    life4Lift(S);
   },
 };
 
@@ -316,28 +317,30 @@ SIMS["protein-route"] = {
       blob = new T.Mesh(new T.SphereGeometry(0.19, 16, 12), glow(0xffe066)),
       bag = new T.Mesh(new T.SphereGeometry(0.33, 20, 14), lifeMat(T, 0x9fe3ff, 0.4)),
       tag = new T.Mesh(new T.ConeGeometry(0.09, 0.2, 8), glow(0x52e08a)),
-      name = S.label("", [0, 0, 0], 0.5);
+      name = life4Name(S, "", [0, 0, 0], 0.6);
     let toLyso = false;
     cell.crowd(20);
     cell.move(0);
     cell.rooms.ribosomes.visible = false;
     scene.add(mrna, ...chain, blob, bag, tag);
-    S.label("Nucleus", [-1.5, 1.55, -1], 0.42);
-    S.label("Rough ER", [0.9, 1.5, -0.4], 0.42);
-    S.label("Golgi", [2.1, -0.3, -0.3], 0.42);
-    S.label("Lysosome", [-1.0, -2.0, -0.4], 0.42);
-    S.label("Outside", [2.6, -2.5, -0.3], 0.42);
-    S.camera.position.set(0.6, 1.2, 8);
+    life4Name(S, "Nucleus", [-1.5, 1.55, -1], 0.6);
+    life4Name(S, "Rough ER", [0.9, 1.5, -0.4], 0.6);
+    life4Name(S, "Golgi", [2.1, -0.3, -0.3], 0.6);
+    life4Name(S, "Lysosome", [-1.0, -2.0, -0.4], 0.6);
+    life4Name(S, "Outside", [2.6, -2.5, -0.3], 0.6);
+    life4Name(S, "Mitochondria", [-2.0, -0.7, -0.3], 0.6);
+    life4Name(S, "Cell skin", [2.6, 2.3, -0.6], 0.6);
+    S.camera.position.set(0.6, 1.2, 11.5);
     S.orbit.target.set(0, -0.2, -0.4);
     S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 14;
+    S.orbit.maxDistance = 24;
 
     const SAY = [
-        "This cell sits in a gland beside your mouth. In her nucleus, one gene is copied into messenger RNA (orange). The DNA stays in the nucleus.",
-        "The RNA copy leaves through a pore, a little door in the skin of the nucleus, and travels to a ribosome on the rough ER.",
-        "The ribosome reads the copy and joins building blocks into a chain. The chain is fed into the rough ER and folds into a shape.",
-        "A little bag pinches off the rough ER and carries the folded protein to the Golgi body.",
-        "In the Golgi body the protein gets a label, like a postal address. The label says where to go.",
+        "In a cell by your mouth, one gene is copied into orange messenger RNA. The DNA stays in the nucleus.",
+        "The RNA copy leaves through a pore in the nucleus and travels to a ribosome on the rough ER.",
+        "The ribosome reads the copy and joins building blocks into a chain that folds into a shape.",
+        "A little bag carries the folded protein from the rough ER to the Golgi body.",
+        "In the Golgi body the protein gets a label, like a postal address, saying where to go.",
       ],
       draw = (t) => {
         const k = cellsStep(STOPS, t),
@@ -388,7 +391,7 @@ SIMS["protein-route"] = {
                     ? "On a track"
                     : toLyso
                       ? "At work here"
-                      : "Out of the cell",
+                      : "Let out",
         );
         name.visible = t >= 2;
         S.say(
@@ -397,14 +400,12 @@ SIMS["protein-route"] = {
               (k !== 2
                 ? ""
                 : toLyso
-                  ? " This protein is an enzyme who digests worn-out parts."
-                  : " This protein is amylase, an enzyme who cuts starch.")
+                  ? " She is an enzyme who digests worn-out parts."
+                  : " She is amylase, an enzyme who cuts starch.")
             : toLyso
-              ? "The label says lysosome. A bag carries the protein along a track to a lysosome, where enzymes like this one break down worn-out parts."
-              : "The label says out. A bag carries the protein along a track to the membrane, the bag joins the membrane, and amylase is let out into your saliva.") +
-            (k === 0 || k === 5
-              ? " A real cell makes thousands of kinds of protein at once, and everything is drawn far bigger than true."
-              : ""),
+              ? "The label says lysosome. A bag carries her along a track to a lysosome, where enzymes break down worn-out parts."
+              : "The label says out. A bag carries her along a track to the membrane, and amylase is let out into your saliva.") +
+            (k === 0 || k === 5 ? " Everything is drawn far bigger than true." : ""),
         );
       };
     const walk = cellsWalk(S, STOPS, draw),
@@ -420,6 +421,7 @@ SIMS["protein-route"] = {
     }
     choose(false);
     S.frame((dt, t) => S.calm || cell.move(t));
+    life4Lift(S);
   },
 };
 
@@ -459,10 +461,13 @@ SIMS["mitosis-walk"] = {
       ),
       spindleGeo = new T.BufferGeometry(),
       spindle = new T.LineSegments(spindleGeo, new T.LineBasicMaterial({ color: 0xffffff, transparent: true })),
-      stage = S.label("", [0, 2.45, 0], 0.62),
-      nucName = S.label("Nucleus", [0, 1.3, 0], 0.42),
-      threadName = S.label("Spindle fibres", [0, -2.0, 0], 0.42),
-      wallName = S.label("New wall", [0, -1.9, 0], 0.42),
+      stage = life4Name(S, "", [0, 2.5, 0], 0.7),
+      nucName = life4Name(S, "Nucleus", [0, 1.45, 0], 0.55),
+      threadName = life4Name(S, "Spindle fibres", [0, -2.0, 0], 0.55),
+      wallName = life4Name(S, "New wall", [0, -1.9, 0], 0.55),
+      chromName = life4Name(S, "Chromosomes", [0, 0, 0], 0.55),
+      newName = life4Name(S, "New nuclei", [0, 1.2, 0], 0.55),
+      skinName = life4Name(S, "Cell skin", [-2.9, 1.9, 0], 0.55),
       mid = new T.Vector3(),
       rest = new T.Vector3();
     let plant = false;
@@ -470,10 +475,10 @@ SIMS["mitosis-walk"] = {
     box.add(edges);
     scene.add(...halves, box, plate, nuc, ...newNucs, ...threads, spindle);
     S.ambient.intensity = 1.5;
-    S.camera.position.set(0, 0.6, 7.7);
+    S.camera.position.set(0, 0.6, 11);
     S.orbit.target.set(0, 0.1, 0);
     S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 14;
+    S.orbit.maxDistance = 24;
 
     const draw = (t) => {
       const k = cellsStep(STOPS, t),
@@ -494,6 +499,7 @@ SIMS["mitosis-walk"] = {
         mid.y *= 1 - 0.35 * pull;
         mid.lerp(rest.set(c.home[0] * 0.8, c.home[1] * 0.8, c.home[2]), loosen); // loose again in the new nucleus
         mid.x += side * (0.09 * copy * (1 - wind) + apart);
+        if (n === 4) chromName.position.set(mid.x, mid.y - 0.85, 0.5); // follows the orange chromosome
         for (let j = 0; j <= 8; j++) {
           const u = j / 8 - 0.5,
             loose = [Math.sin(u * 9 + m.userData.k * 2) * 0.28, u * 0.9, Math.cos(u * 7 + m.userData.k) * 0.22],
@@ -518,6 +524,8 @@ SIMS["mitosis-walk"] = {
       nucMat.opacity = 0.35 * (1 - simEase(t, 30, 42));
       nuc.visible = nucName.visible = nucMat.opacity > 0.03;
       newMat.opacity = 0.35 * born;
+      newName.visible = born > 0.5;
+      skinName.userData.set(plant ? "Cell wall" : "Cell skin");
       newNucs.forEach((m, i) => {
         m.visible = born > 0.05;
         m.position.x = (i ? 1 : -1) * apart;
@@ -534,15 +542,15 @@ SIMS["mitosis-walk"] = {
       stage.userData.set(`${k + 1}. ${NAMES[k]}`);
       S.say(
         [
-          "A cell before she divides. Her DNA lies loose in the nucleus, like thin thread. Only 4 chromosomes are drawn, each in a colour of her own. You have 46 in most of your cells.",
-          "First she copies all her DNA. Each thread now has a twin, joined to her. There are still 4 chromosomes, each one doubled.",
-          "Each chromosome winds up tight, and the joined twins look like an X. The wall of the nucleus breaks down.",
-          "The chromosomes line up across the middle of the cell. Thin threads called spindle fibres reach them from both ends.",
-          "The spindle fibres pull each X apart. One twin goes to each end, so each end gets one full set of 4.",
+          "Before dividing, her DNA lies loose in the nucleus. Only 4 coloured chromosomes are drawn; you have 46 in most cells.",
+          "First she copies all her DNA. Each chromosome now has a joined twin.",
+          "Each chromosome winds up tight; the twins look like an X. The nucleus wall breaks down.",
+          "The chromosomes line up in the middle. Spindle fibres reach them from both ends.",
+          "The spindle fibres pull each X apart. Each end gets one full set of 4.",
           (plant
-            ? "Two new nuclei form. A plant cell has a stiff wall and cannot pinch, so she builds a new wall from the middle outwards, called a cell plate."
-            : "Two new nuclei form. The animal cell pinches in the middle, like a balloon squeezed by a thread.") +
-            " One cell has become two daughter cells, each with the full set. A real cell is far more crowded than this drawing, and these steps take her about an hour.",
+            ? "Two new nuclei form. She builds a new wall across the middle, the cell plate."
+            : "Two new nuclei form. She pinches in the middle, like a squeezed balloon.") +
+            " One cell has become two. A real cell is more crowded.",
         ][k],
       );
     };
@@ -558,6 +566,7 @@ SIMS["mitosis-walk"] = {
       walk.redraw();
     }
     show(false);
+    life4Lift(S);
   },
 };
 
@@ -570,7 +579,7 @@ const DNA_BASE = {
   C: { pair: "G", color: 0x3f8cff, len: 0.4, name: "cytosine" },
 };
 const DNA_HALF = 0.75; // half the width of the ladder
-const DNA_NOTE = " This is a drawing of the idea: real DNA is made of atoms, with no colours and no letters on them.";
+const DNA_NOTE = " A drawing of the idea: real DNA has no colours or letters.";
 // the letters drawn on the bases, each made once for a scene
 function dnaLetters(T) {
   const made = {};
@@ -634,8 +643,9 @@ SIMS["dna-ladder"] = {
         return g;
       }),
       ghost = dnaBase(T, letters, "?", 1, 0xffffff),
-      railName = S.label("Rail", [0, 0, 0], 0.42),
-      pairName = S.label("Base pair", [0, 0, 0], 0.42);
+      railName = life4Name(S, "Rail", [0, 0, 0], 0.55),
+      pairName = life4Name(S, "Base pair", [0, 0, 0], 0.55),
+      nextName = life4Name(S, "Next base", [0, 0, 0], 0.55);
     let built = 7,
       twist = 0,
       names = false,
@@ -644,10 +654,10 @@ SIMS["dna-ladder"] = {
     ghost.userData.bar.material.opacity = 0.35;
     scene.add(...rails, ...rungs, ghost);
     S.ambient.intensity = 1.5;
-    S.camera.position.set(0, 0.4, 7.4);
+    S.camera.position.set(0, 0.4, 13);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 14;
+    S.orbit.maxDistance = 24;
 
     const look = () => {
       const turn = (twist / 100) * ((36 * Math.PI) / 180); // real DNA turns about 36 degrees from one rung to the next
@@ -655,10 +665,11 @@ SIMS["dna-ladder"] = {
         g.rotation.y = i * turn;
         g.userData.right.visible = i < built;
       });
-      ghost.visible = built < N;
+      ghost.visible = nextName.visible = built < N;
       if (built < N) {
         ghost.position.set(DNA_HALF * Math.cos(built * turn), yOf(built), -DNA_HALF * Math.sin(built * turn));
         ghost.rotation.y = built * turn;
+        nextName.position.set(DNA_HALF * Math.cos(built * turn) + 1.4, yOf(built), -DNA_HALF * Math.sin(built * turn));
       }
       rails.forEach((m, k) => {
         const pts = [];
@@ -675,17 +686,14 @@ SIMS["dna-ladder"] = {
         todo =
           built < N
             ? `Rung ${built + 1} of ${N}: which base pairs with ${want}? Pick below.`
-            : "The ladder is whole. Each side spells out the other: A with T, G with C.",
-        shape =
-          twist < 15
-            ? " Slide Twist up to see the true shape."
-            : " This twisted shape is called a double helix. Slide Twist to 0 to lay the ladder flat.";
+            : "The ladder is whole. A pairs with T, G with C.",
+        shape = twist < 15 ? " Slide Twist up for the true shape." : " The twisted shape is a double helix.";
       S.say(
         (last ? last + " " : "") +
           todo +
           shape +
           (names
-            ? " The rails are chains of sugar and phosphate. The rungs are pairs of bases, small flat groups of atoms: A is adenine, T is thymine, G is guanine, C is cytosine. There is one full turn for about every 10 rungs. A and G are the bigger bases, so a big one always meets a small one and every rung is the same width. Real DNA is about 2 nanometres wide (a hair is about 40,000 times wider), and has one wide and one narrow groove, left out here."
+            ? " A and G are big bases, T and C small, so every rung is as wide. Real DNA is about 2 nanometres wide."
             : DNA_NOTE),
       );
     };
@@ -723,6 +731,7 @@ SIMS["dna-ladder"] = {
       railName.userData.set(on ? "Sugar-phosphate rail" : "Rail");
       look();
     });
+    life4Lift(S);
   },
 };
 
@@ -757,20 +766,17 @@ SIMS["dna-copy"] = {
         });
         return bases;
       }),
-      names = [
-        S.label("Old", [-GAP - DNA_HALF - 0.3, yOf(N - 1) - 0.55, 0], 0.42),
-        S.label("New", [-GAP + DNA_HALF + 0.1, yOf(N - 1) - 0.55, 0], 0.42),
-        S.label("New", [GAP - DNA_HALF - 0.1, yOf(N - 1) - 0.55, 0], 0.42),
-        S.label("Old", [GAP + DNA_HALF + 0.3, yOf(N - 1) - 0.55, 0], 0.42),
-      ];
+      newName = life4Name(S, "New strands", [0, yOf(0) + 0.65, 0], 0.45),
+      pairName = life4Name(S, "Base pair", [0, 0, 0], 0.5);
+    [-1, 1].forEach((side) => life4Name(S, "Old strand", [side * 3.5, yOf(0) + 0.65, 0], 0.45));
     let mark = false,
       walk;
     scene.add(...oldRails, ...newRails);
     S.ambient.intensity = 1.5;
-    S.camera.position.set(0, 0, 8.4);
+    S.camera.position.set(0, 0, 13);
     S.orbit.target.set(0, -0.1, 0);
     S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 14;
+    S.orbit.maxDistance = 24;
 
     const draw = (t) => {
       const front = (t / 100) * (N + 2.6) - 0.3, // how far down the ladder the unzipping has got
@@ -803,14 +809,15 @@ SIMS["dna-copy"] = {
         m.visible = pts.length > 1;
         if (m.visible) dnaRail(T, m, pts);
       });
-      names.forEach((n) => (n.visible = t >= 94));
+      newName.visible = t >= 50;
+      pairName.position.set(DNA_HALF + open(3) * GAP + 1.1, yOf(3), 0);
       S.say(
         [
-          "One DNA ladder, drawn untwisted so that you can read the letters. A pairs only with T, and G only with C, so each side spells out the other.",
-          "The ladder unzips down the middle. On each half, new bases settle against their partners: a T where there is an A, a C where there is a G.",
-          "Each half rebuilds the half that is missing. New rails (pale gold) join the new bases into a strand.",
-          "Two ladders, each the same as the first. Each has one old strand and one new one. In a real cell a team of enzymes does the unzipping and the building, starting in thousands of places at once. That is left out here.",
-        ][k] + (mark && k ? " The glowing blue strands are the old ones." : ""),
+          "One DNA ladder, drawn flat so you can read the letters. A pairs only with T, and G only with C.",
+          "The ladder unzips down the middle. New bases settle against their partners: T opposite A, C opposite G.",
+          "Each half rebuilds the half that is missing. Pale gold rails join the new bases into a strand.",
+          "Two ladders, each the same as the first, with one old strand and one new. Real enzymes do this in thousands of places at once.",
+        ][k] + (mark && k ? " Glowing blue strands are the old ones." : ""),
       );
     };
     walk = cellsWalk(S, STOPS, draw);
@@ -819,6 +826,7 @@ SIMS["dna-copy"] = {
       oldMat.emissiveIntensity = on ? 0.9 : 0;
       walk?.redraw();
     });
+    life4Lift(S);
   },
 };
 
@@ -872,10 +880,10 @@ SIMS["enzyme-fit"] = {
       bond = new T.Mesh(new T.BoxGeometry(0.16, 0.07, 0.07), link),
       protein = new T.Group(),
       fat = new T.Group(),
-      pocketName = S.label("Pocket", [2.15, -0.45, 0.5], 0.42),
-      molName = S.label("", [0, 0, 0], 0.45),
-      pairName = S.label("Maltose (a pair)", [0, 0, 0], 0.42),
-      calciumName = S.label("Calcium", [-1.9, 1.85, 0.3], 0.42),
+      pocketName = life4Name(S, "Pocket", [2.15, -0.45, 0.5], 0.55),
+      molName = life4Name(S, "", [0, 0, 0], 0.55),
+      pairName = life4Name(S, "Maltose (a pair)", [0, 0, 0], 0.55),
+      calciumName = life4Name(S, "Calcium", [-1.9, 1.85, 0.3], 0.55),
       MOLS = {
         starch: { name: "Starch chain", from: "rice" },
         protein: { name: "Protein chain", from: "dal" },
@@ -895,10 +903,10 @@ SIMS["enzyme-fit"] = {
     });
     scene.add(back, ...lips, calcium, long, pairBit, bond, protein, fat);
     S.ambient.intensity = 1.5;
-    S.camera.position.set(0.6, 1.2, 7.6);
+    S.camera.position.set(0.6, 1.2, 12.5);
     S.orbit.target.set(0, 0.1, 0);
     S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 14;
+    S.orbit.maxDistance = 24;
 
     let kind = "starch",
       helper = false,
@@ -954,20 +962,18 @@ SIMS["enzyme-fit"] = {
         molName.userData.set(MOLS[kind].name);
         pocketName.visible = close < 0.5;
         const m = MOLS[kind],
-          rest = helper
-            ? " The green ball is a calcium atom that amylase holds: without calcium the fold is not steady. Many enzymes need a helper like this."
-            : "";
+          rest = helper ? " The green ball is a calcium atom that keeps the fold steady." : "";
         S.say(
           (starch
             ? [
-                `Molecules in your mouth bump about by chance. Here a starch chain from ${m.from} meets amylase, an enzyme in your saliva. Each bead is one sugar unit. The picture is much simplified: amylase is a chain of about 500 building blocks folded into a lumpy shape.`,
-                "The chain fits the pocket, and the pocket closes round the chain, like a glove taking the shape of a hand. A stiff lock and key is the older, simpler picture.",
-                "The closing bends and strains one link of the chain, and the link breaks.",
-                "The pocket opens and a pair of sugar units, called maltose, drifts away. Amylase is not used up: the same enzyme is ready to cut again, thousands of times. Real amylase also leaves some pieces longer than a pair.",
+                `A starch chain from ${m.from} meets amylase, an enzyme in your saliva. Each bead is one sugar unit. Real amylase is far bigger and lumpier.`,
+                "The chain fits the pocket, and the pocket closes round it, like a glove round a hand.",
+                "The closing strains one link of the chain, and the link breaks.",
+                "The pocket opens and a pair of sugar units, maltose, drifts away. Amylase is not used up: she cuts again and again.",
               ][k]
             : k === 0
               ? `Now a ${kind === "fat" ? "fat molecule" : "protein chain"} from ${m.from} bumps into amylase.`
-              : `The shape does not fit the pocket, so the pocket does not close and nothing is cut. ${kind === "fat" ? "Fats are cut by other enzymes, called lipases." : "Proteins are cut by other enzymes, called proteases."} Each enzyme does one job because of shape.`) +
+              : `It does not fit the pocket, so nothing is cut. ${kind === "fat" ? "Lipases cut fats." : "Proteases cut proteins."} Each enzyme fits one job.`) +
             rest,
         );
       };
@@ -989,13 +995,14 @@ SIMS["enzyme-fit"] = {
       calcium.visible = calciumName.visible = on;
       walk.redraw();
     });
-    S.label("Amylase", [0, -2.3, 0], 0.5);
+    life4Name(S, "Amylase (enzyme)", [0, -2.0, 0], 0.6);
     // molecules never hold still: a small tremble (not for a child who asked for less motion)
     S.frame((dt) => {
       if (S.calm) return;
       shake += dt;
       draw(now);
     });
+    life4Lift(S);
   },
 };
 
@@ -1040,16 +1047,19 @@ SIMS["enzyme-heat"] = {
       tube = lifeMesh(T, new T.CylinderGeometry(0.1, 0.1, 3.2, 12), lifeMat(T, 0xffffff, 0.25), [3.5, 0.2, 0]),
       bulb = lifeMesh(T, new T.SphereGeometry(0.24, 16, 12), lifeMat(T, 0xff5544), [3.5, -1.6, 0]),
       mercury = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 3.2, 12), bulb.material),
-      tempName = S.label("", [3.4, 2.15, 0], 0.42),
-      state = S.label("", [0, 2.8, 0], 0.6),
-      pocketName = S.label("Pocket", [-2.1, -0.5, 0.8], 0.42);
+      tempName = life4Name(S, "", [3.5, -2.2, 0], 0.55),
+      state = life4Name(S, "", [0, 3.7, 0], 0.7),
+      pocketName = life4Name(S, "Pocket", [-2.1, -0.5, 0.8], 0.55),
+      starchName = life4Name(S, "Starch chain", [0, 0, 1.3], 0.5);
     scene.add(beads, starch, ...pairs, barFrame, barFill, tube, bulb, mercury);
-    S.label("Speed", [-3.5, -2.0, 0], 0.42);
+    life4Name(S, "Work speed", [-3.5, -2.2, 0], 0.55);
+    life4Name(S, "Enzyme", [0, -1.9, 0], 0.55);
+    life4Name(S, "Sugar pairs", [2.4, 2.9, 1.3], 0.5);
     S.ambient.intensity = 1.5;
-    S.camera.position.set(0, 0.8, 8.8);
+    S.camera.position.set(0, 0.8, 13);
     S.orbit.target.set(0, 0.25, 0);
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 16;
+    S.orbit.maxDistance = 24;
 
     // Each enzyme: the temperature where the work is fastest, how far above it the work falls to nothing, where the fold
     // begins to shake loose, and where the shape is lost for good. Below the best temperature the work doubles for about
@@ -1103,24 +1113,25 @@ SIMS["enzyme-heat"] = {
         mercury.scale.y = Math.max(temp / 100, 0.01);
         mercury.position.set(3.5, -1.4 + 1.6 * Math.max(temp / 100, 0.01), 0);
         bulb.material.color.setHSL(0.62 - 0.62 * (temp / 100), 0.85, 0.55);
-        tempName.userData.set(`${temp} °C`);
+        tempName.userData.set(`Heat ${temp} °C`);
         pocketName.visible = shaky < 0.3;
         // with the pocket whole, a starch chain sits in it; with the pocket gone, the chain floats by uncut
         starch.position.set(...(ruined ? [-0.75, 1.75, 1.3] : [-0.75, 0.7, 1.3]));
+        starchName.position.set(-2.4, ruined ? 2.0 : 1.1, 1.3);
         const cold = temp < kd.best - 10 && acid < 3,
           pct = Math.round(speed * 100),
           tail = numbers ? ` (pH ${ph.toFixed(1)}; water is 7, stomach acid about 2)` : "";
         state.userData.set(ruined ? "Ruined" : shaky > 0.05 ? "Losing shape" : cold ? "Resting" : "Working");
         S.say(
           (ruined
-            ? `Ruined. ${ruined === "heat" ? "The heat" : "The strong acid"} has shaken the folded chain loose, and the pocket is gone. Every atom is still there: only the shape is lost. ${ruined === "heat" ? "Cooling" : "Taking the acid away"} does not bring the shape back. Press Fresh enzyme to try again.`
+            ? `Ruined. The ${ruined === "heat" ? "heat" : "acid"} shook the fold loose and the pocket is gone. The shape does not come back: press Fresh enzyme.`
             : acid >= 3
-              ? `Acid changes the shape too. The fold is loosening, and the work is at ${pct}% of the best speed.${hot ? "" : " In the strong acid of your stomach, amylase stops. Pepsin, a stomach enzyme who works only in strong acid, cuts proteins there."}`
+              ? `Acid changes the shape too. The fold is loosening; the work is at ${pct}% of the best speed.${hot ? "" : " Pepsin in your stomach works in strong acid."}`
               : heatShake > 0.05
-                ? `Too hot. The fold is starting to shake loose, and the work is down to ${pct}% of the best speed. A little hotter and the shape is lost for good.`
+                ? `Too hot. The fold is shaking loose and the work is down to ${pct}%. A little hotter and the shape is lost for good.`
                 : cold
-                  ? `Cold${hot ? " for this enzyme" : ""}. Molecules move slowly and meet less often, so the work is at ${pct}% of the best speed. The enzyme is resting, not broken: warm up and the work comes back.${hot ? "" : " This is one reason food keeps in a fridge."}`
-                  : `${hot ? "This enzyme from a hot-spring bacterium" : "Amylase from your saliva"} is cutting starch at ${pct}% of the best speed. ${hot ? "This enzyme works best near 70 °C and stays folded even near boiling. Such bacteria live in hot springs, as at Manikaran in Himachal Pradesh." : "This enzyme works best at about the warmth inside your body, 37 °C."} The yellow beads line the pocket. A real enzyme is a far longer chain, folded more tightly.`) +
+                  ? `Cold${hot ? " for this enzyme" : ""}: molecules meet less often, so the work is at ${pct}%. The enzyme is resting, not broken.`
+                  : `${hot ? "This hot-spring bacterium's enzyme, as at Manikaran, works best near 70 °C." : "Amylase from your saliva works best at body warmth, 37 °C."} She is cutting starch at ${pct}%. Yellow beads line the pocket.`) +
             tail,
         );
         place();
@@ -1156,5 +1167,6 @@ SIMS["enzyme-heat"] = {
       clock += dt;
       place();
     });
+    life4Lift(S);
   },
 };
