@@ -11652,7 +11652,9 @@ Object.assign(ACT, {
    alone, never by level: it names the interests on our list it is for, and words find it for one a family typed. */
 const lensAll = () => DATA.lenses || [];
 const lensMine = () =>
-  lensAll().filter((L) => likesNow().some((x) => (DATA.interests?.[x.t] ? L.for.includes(x.t) : ixHas(x.t, L.match))));
+  lensAll().filter((L) =>
+    likesNow().some((x) => L.for.includes(x.t) || (!DATA.interests?.[x.t] && ixHas(x.t, L.match))),
+  );
 const lensKey = (L, m) => `lens:${L.k}:${m.unit}`;
 // the unit a moment leads to: the child's level, or the nearest one we have
 function lensUnit(m) {
