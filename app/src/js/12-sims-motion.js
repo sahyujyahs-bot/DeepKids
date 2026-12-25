@@ -132,12 +132,15 @@ SIMS["friction-floor"] = {
       const pole = motBox(T, scene, [0.05, 1, 0.05], new T.MeshBasicMaterial({ color: 0xffffff }), [0, -9, -1]);
       return { pole, name: mechText(S, [0, -9, -1], 0.0085, 1) };
     });
-    const hud = mechText(S, [0, 3.2, 0], 0.0085, 2, true);
-    camera.position.set(1, 1.9, 5.4);
+    const ballName = life4Name(S, "Ball: 0.0 m/s", [0, 0, 0], 0.6),
+      floorName = life4Name(S, "With no friction at all", [0, 1.3, -1.2], 0.6);
+    life4Name(S, "Ramp", [-2.0, 0.6, 0], 0.6);
+    camera.position.set(1, 2.3, 7.8);
     S.orbit.target.set(1, 0.9, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 9;
     S.orbit.maxPolarAngle = Math.PI * 0.52;
+    life4Lift(S);
     const kind = () => MOT_FLOORS.find((f) => f.rub === rub),
       where = () => (kind() ? kind().on : `With friction ${rub}`);
     const roll = () => {
@@ -148,8 +151,8 @@ SIMS["friction-floor"] = {
       floor.material.color.set(f.color);
       S.say(
         rub
-          ? `${where()}: the ramp gives the ball the same speed every time. Watch how far the ball rolls before the floor's rubbing (friction) stops it.`
-          : "No friction at all: nothing rubs on the ball. Watch its speed. (No floor on Earth is like this. It is only a model.)",
+          ? `${where()}: the ramp gives the ball the same speed every time. Watch how far it rolls before friction, the floor's rubbing, stops it.`
+          : "No friction at all: nothing rubs on the ball. Watch its speed. (No real floor is like this: a model.)",
       );
     };
     const stopped = () => {
@@ -161,7 +164,7 @@ SIMS["friction-floor"] = {
       f.name.sp.position.set(x, high + 0.2, -1);
       f.name.set([`${kind() ? kind().name : rub} ${far} m`]);
       S.say(
-        `${where()} the ball rolled ${far} m. A force stopped the ball: friction, the rubbing of the floor. Less friction, a longer roll: compare the flags. (The ball is drawn big, and the air is left out.)`,
+        `${where()} the ball rolled ${far} m. Friction, the floor's rubbing, stopped it. Less friction, a longer roll: compare the flags. (Ball drawn big; no air.)`,
       );
     };
     const step = (dt) => {
@@ -184,8 +187,8 @@ SIMS["friction-floor"] = {
         told = true;
         S.say(
           rub
-            ? "On ice the ball has gone 12 m and has hardly slowed. Very little friction, so very little change. The ball keeps doing what it is doing: that is inertia."
-            : "12 m, and still at the same speed. With no force on the ball, nothing changes: the ball would roll on for ever. Things do not stop by themselves. A force stops them.",
+            ? "On ice the ball has gone 12 m and hardly slowed: very little friction, so very little change. Keeping on like this is inertia."
+            : "12 m, and still the same speed. With no force on it, the ball would roll on for ever: a force is what stops things.",
         );
       }
     };
@@ -203,8 +206,10 @@ SIMS["friction-floor"] = {
         m.name.sp.position.x = base + i;
         m.name.set([`${base + i} m`]);
       });
-      hud.sp.position.set(cx - 2.2, 3.05, 0);
-      hud.set([`Rolled: ${motNum(Math.max(0, x))} m`, `Speed: ${motNum(v)} m each second`]);
+      ballName.position.set(x, R + (x < 0 ? -x * 0.45 : 0) + 0.65, 0);
+      ballName.userData.set(`Ball: ${motNum(v)} m/s`);
+      floorName.position.x = cx + 1.8;
+      floorName.userData.set(kind() ? kind().on : "A mix of floors");
     };
     const slider = S.slider("Friction of the floor", [0, 0.3, 0.12, 0.005], "", (val) => {
       rub = val;
@@ -270,16 +275,24 @@ SIMS["bag-cart"] = {
       thread1 = motRod(S, 0.02, dark),
       thread2 = motRod(S, 0.02, dark),
       pull = simArrow(S, 0xffd23f, 0.06),
-      pullName = S.label("Pull", [0, 0, 0], 0.5),
-      hud = mechText(S, [-5.5, 7.1, 0.5], 0.0105, 4, true);
+      pullName = life4Name(S, "Pull: 0.00 N", [0, 0, 0], 0.6),
+      cartName = life4Name(S, "Cart and load", [0, 0, 0], 0.6),
+      bagName = life4Name(S, "Bag of water", [0, 0, 0], 0.6),
+      timeName = life4Name(S, "Time: 0.00 s", [X0 - 0.2, TOP + 2.7, 0], 0.7),
+      lastName = life4Name(S, "Last time: 0.00 s", [X0 - 0.2, TOP + 2.0, 0], 0.6);
     scene.add(bag);
-    S.label("1 m", [X0 + K / 2 + 0.6, TOP - 0.55, 1.2], 0.55);
+    life4Name(S, "1 m", [X0 + K / 2 + 0.6, TOP - 0.55, 1.2], 0.6);
+    life4Name(S, "Table", [-3.4, TOP - 1.6, 1.2], 0.6);
+    life4Name(S, "Pulley", [2, TOP + 0.95, 0], 0.6);
+    life4Name(S, "Thread", [1.1, TOP - 1.6, 0], 0.6);
+    life4Name(S, "Book", [X0 + K + 0.75, TOP - 0.55, 0], 0.6);
     motBox(T, scene, [K, 0.03, 0.06], new T.MeshBasicMaterial({ color: 0xffffff }), [X0 + K / 2 + 0.6, TOP + 0.02, 1]);
-    camera.position.set(-0.9, 3.9, 9.2);
-    S.orbit.target.set(-0.9, 3.5, 0);
-    S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 16;
+    camera.position.set(-0.8, 4.2, 13.4);
+    S.orbit.target.set(-0.8, 3.4, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 18;
     S.orbit.maxPolarAngle = Math.PI * 0.6;
+    life4Lift(S);
     const mass = () => CART + cfg.load,
       speedUp = () => (cfg.bag * MECH_G) / (mass() + cfg.bag), // the bag's weight has to move the cart and the bag
       grams = (kg) => `${Math.round(kg * 1000)} g`;
@@ -290,7 +303,7 @@ SIMS["bag-cart"] = {
       blocks.forEach((b, i) => (b.visible = cfg.load > i * 0.2 + 0.01));
       bag.scale.setScalar(0.42 * Math.cbrt(cfg.bag / 0.1));
       S.say(
-        `A ${grams(cfg.bag)} bag of water pulls a cart of ${grams(mass())} by a thread. Time the cart over 1 m, then change one thing only. (A model: the thread has no weight and the wheels have no friction.)`,
+        `A ${grams(cfg.bag)} bag of water pulls a ${grams(mass())} cart by a thread. Time it over 1 m, then change one thing only. (A model: no friction.)`,
       );
     };
     const finished = () => {
@@ -300,11 +313,11 @@ SIMS["bag-cart"] = {
       last = { t, bag: cfg.bag, load: cfg.load };
       let why = "";
       if (was && was.bag !== cfg.bag && was.load === cfg.load)
-        why = ` Before it took ${was.t.toFixed(2)} s. ${cfg.bag > was.bag ? "A bigger pull on the same cart changes its speed faster." : "A smaller pull on the same cart changes its speed more slowly."}`;
+        why = ` ${cfg.bag > was.bag ? "A bigger pull changes the speed faster." : "A smaller pull changes the speed more slowly."}`;
       else if (was && was.load !== cfg.load && was.bag === cfg.bag)
-        why = ` Before it took ${was.t.toFixed(2)} s. ${cfg.load > was.load ? "The same pull on more mass changes its speed more slowly." : "The same pull on less mass changes its speed faster."}`;
+        why = ` ${cfg.load > was.load ? "The same pull on more mass changes the speed more slowly." : "The same pull on less mass changes the speed faster."}`;
       S.say(
-        `The cart crossed 1 m in ${t.toFixed(2)} s.${why} The cart holds the bag back too: dropped alone, the bag would fall 1 m in ${alone.toFixed(2)} s.${numbers ? ` The cart's speed grew by ${motNum(a)} m each second, every second.` : ""}`,
+        `Crossed 1 m in ${t.toFixed(2)} s${was ? ` (before: ${was.t.toFixed(2)} s)` : ""}.${why} Dropped alone, the bag would fall 1 m in ${alone.toFixed(2)} s.${numbers ? ` Speed grows ${motNum(a)} m/s every second.` : ""}`,
       );
     };
     const step = (dt) => {
@@ -330,11 +343,13 @@ SIMS["bag-cart"] = {
       pull.set(cx + 0.6, TOP + 1.25, 0, done ? 0 : force * 1.1, 0, 0);
       pullName.position.set(cx + 0.9, TOP + 1.65, 0);
       pullName.visible = !done;
-      hud.set(
-        [`Time: ${t.toFixed(2)} s`]
-          .concat(before ? [`Last time: ${before.t.toFixed(2)} s`] : [])
-          .concat(numbers ? [`Pull: ${motNum(force, 2)} N`, `Speeds up: ${motNum(speedUp())} m/s each s`] : []),
-      );
+      pullName.userData.set(numbers ? `Pull: ${motNum(force, 2)} N` : "Pull");
+      cartName.position.set(cx - 0.1, TOP + 0.95, 0);
+      cartName.userData.set(cfg.load > 0 ? "Cart and load" : "Cart");
+      bagName.position.set(3.6, by - bag.scale.x, 0);
+      timeName.userData.set(`Time: ${t.toFixed(2)} s`);
+      lastName.visible = !!before;
+      if (before) lastName.userData.set(`Last time: ${before.t.toFixed(2)} s`);
     };
     const set = (key) => (val) => {
       cfg[key] = val / 1000;
@@ -407,14 +422,17 @@ SIMS["collision-lab"] = {
       red = motCart(S, 0xd6402b),
       arrowA = simArrow(S, 0x7cc4ff, 0.08),
       arrowB = simArrow(S, 0xff9a8a, 0.08),
-      nameA = mechText(S, [0, 0, 0.6], 0.0095, 1),
-      nameB = mechText(S, [0, 0, 0.6], 0.0095, 1),
-      hud = mechText(S, [-4.15, 5.3, 0.6], 0.0105, 5, true);
-    camera.position.set(0, 2.4, 8.6);
+      nameA = life4Name(S, "Blue cart 5 kg, -3.5 m/s", [0, 0, 0.6], 0.6),
+      nameB = life4Name(S, "Red cart 5 kg, -3 m/s", [0, 0, 0.6], 0.6),
+      pushA = life4Name(S, "Blue momentum: -17.5", [0, 0, 0.6], 0.6),
+      pushB = life4Name(S, "Red momentum: -15", [0, 0, 0.6], 0.6);
+    life4Name(S, "Track", [-5.4, 0.3, 1.2], 0.6);
+    camera.position.set(0, 2.8, 9.4);
     S.orbit.target.set(0, 2, 0);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 14;
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.55;
+    life4Lift(S);
     const mom = (m, v) => m * v,
       move = (m, v) => 0.5 * m * v * v,
       plus = (v) => (v < 0 ? `(${motNum(v)})` : motNum(v)),
@@ -428,7 +446,7 @@ SIMS["collision-lab"] = {
       blue.load(cfg.mA);
       red.load(cfg.mB);
       S.say(
-        `Momentum is mass × speed, with a direction: right is plus, left is minus (the arrows). Blue has ${cfg.mA} × ${motNum(cfg.vA)} = ${motNum(mom(cfg.mA, cfg.vA))}. Red has ${cfg.mB} × ${plus(cfg.vB)} = ${motNum(mom(cfg.mB, cfg.vB))}. Watch the total.`,
+        `Momentum is mass × speed; right is plus, left is minus. Blue: ${cfg.mA} × ${motNum(cfg.vA)} = ${motNum(mom(cfg.mA, cfg.vA))}. Red: ${cfg.mB} × ${plus(cfg.vB)} = ${motNum(mom(cfg.mB, cfg.vB))}. Watch the total.`,
       );
     };
     const result = () => {
@@ -441,11 +459,11 @@ SIMS["collision-lab"] = {
               ? "A perfect bounce (no real bounce is quite perfect)."
               : "The carts bounced apart, but more slowly than they came together.";
       S.say(
-        `${how} Total momentum before: ${motNum(before())}. After: ${motNum(now)}. The same. Each cart pushed the other just as hard, so what one lost the other gained.${
+        `${how} Total momentum before: ${motNum(before())}, after: ${motNum(now)}. The same: what one cart lost, the other gained.${
           energy
             ? lost > 0.05
-              ? ` Movement energy is different: ${motNum(lost)} of it turned into heat and sound. (The heat is only counted here, not drawn.)`
-              : " Movement energy was kept too, because the bounce was perfect."
+              ? ` Movement energy lost: ${motNum(lost)}, turned to heat and sound.`
+              : " Movement energy was kept too: a perfect bounce."
             : ""
         }`,
       );
@@ -463,39 +481,23 @@ SIMS["collision-lab"] = {
       if (hitAt !== null ? t > hitAt + 2 || Math.abs(a.x) > 3.5 || Math.abs(b.x) > 3.5 : t > 4 || b.x > 5 || a.x < -5) {
         over = true;
         if (hitAt === null)
-          S.say(
-            "The carts never met, so nothing changed: each kept its own momentum. Make the red cart slower, or send it to the left (a minus speed).",
-          );
+          S.say("The carts never met, so nothing changed. Make red slower, or send it left (a minus speed).");
       }
     };
     const draw = () => {
       const pA = mom(cfg.mA, a.v),
-        pB = mom(cfg.mB, b.v),
-        lines = [
-          "Momentum (+ is to the right)",
-          `Before: ${motNum(mom(cfg.mA, cfg.vA))} + ${plus(mom(cfg.mB, cfg.vB))} = ${motNum(before())}`,
-          `Now: ${motNum(pA)} + ${plus(+pB.toFixed(1))} = ${motNum(pA + pB)}`,
-          `Bounciness: ${cfg.bounce.toFixed(1)}`,
-        ];
-      if (energy) {
-        const was = move(cfg.mA, cfg.vA) + move(cfg.mB, cfg.vB),
-          now = move(cfg.mA, a.v) + move(cfg.mB, b.v);
-        lines.push(`Movement energy: ${motNum(was)} → ${motNum(now)}`, `Heat and sound: ${motNum(was - now)}`);
-      }
-      hud.set(lines);
+        pB = mom(cfg.mB, b.v);
       [
-        [blue, a, cfg.mA, arrowA, nameA, pA],
-        [red, b, cfg.mB, arrowB, nameB, pB],
-      ].forEach(([cart, c, m, arrow, name, p]) => {
+        [blue, a, cfg.mA, arrowA, nameA, pushA, pA, "Blue", -1.2],
+        [red, b, cfg.mB, arrowB, nameB, pushB, pB, "Red", 1.2],
+      ].forEach(([cart, c, m, arrow, name, push, p, who, side]) => {
         const top = m > 4 ? 2 : m > 2 ? 1.7 : 1.4;
         cart.g.position.x = c.x;
         arrow.set(c.x - p * 0.06, top + 0.1, 0, p * 0.12, 0, 0);
-        name.sp.position.set(
-          Math.max(-3, Math.min(3, c.x)),
-          cart === red ? -0.3 : top + 0.55,
-          cart === red ? 1.4 : 0.6,
-        ); // red's name below the track, so the two never overlap
-        name.set([`${m} kg · ${motNum(c.v)} m/s`]);
+        push.position.set(c.x + side * 1.5, top + 0.75, 0.6);
+        push.userData.set(`${who} momentum: ${motNum(p)}`);
+        name.position.set(Math.max(-3, Math.min(3, c.x)), cart === red ? -0.3 : top + 1.5, cart === red ? 1.4 : 0.6); // red's name below the track, so the two never overlap
+        name.userData.set(`${who} cart ${m} kg, ${motNum(c.v)} m/s`);
       });
     };
     const set = (key) => (v) => {
@@ -556,16 +558,19 @@ SIMS["carrom-corner"] = {
       trailS = motTrail(S, 0xffffff),
       trailC = motTrail(S, 0x202020),
       sum = [0xffffff, 0x5fb4e8, 0xffb000].map((col) => simArrow(S, col, 0.06)),
-      angle = mechText(S, [0, 0.4, 0], 0.011, 1);
-    S.label("Before", [-3, 0.3, 1.6], 0.5);
-    const sumNames = ["striker", "coin"].map((n) => S.label(n, [0, 0, 0], 0.42)),
-      nameS = S.label("Striker", [0, 0, 0], 0.5),
-      nameC = S.label("Coin", [0, 0, 0], 0.5);
-    camera.position.set(0, 7.9, 2);
-    S.orbit.target.set(0, 0, 0.05);
-    S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 14;
+      angle = life4Name(S, "Angle: 90°", [0, 0.5, 0], 0.6);
+    life4Name(S, "Before (white)", [-3, 0.3, 1.8], 0.6);
+    life4Name(S, "Carrom board", [-2.4, 0.3, -1.9], 0.6);
+    life4Name(S, "Pocket", [BX + B - 1.0, 0.3, -B + 0.8], 0.6);
+    const sumNames = ["Striker after", "Coin after"].map((n) => life4Name(S, n, [0, 0, 0], 0.6)),
+      nameS = life4Name(S, "Striker", [0, 0, 0], 0.6),
+      nameC = life4Name(S, "Coin", [0, 0, 0], 0.6);
+    camera.position.set(-0.2, 11.4, 1.3);
+    S.orbit.target.set(-0.2, 0, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.45;
+    life4Lift(S);
     const flick = () => {
       const r = RC * Math.cbrt(cfg.mass) * 1.15;
       s = { x: cfg.aim * (r + RC), y: -1.9, vx: 0, vy: SPEED, m: cfg.mass, r };
@@ -575,23 +580,21 @@ SIMS["carrom-corner"] = {
       striker.scale.set(r, 1, r);
       trailS.clear();
       trailC.clear();
-      angle.set([]);
+      angle.visible = false;
       sum.forEach((a) => (a.g.visible = false));
       sumNames.forEach((n) => (n.visible = false));
       S.say(
-        `The white striker${cfg.mass > 1 ? `, ${motNum(cfg.mass)} times as heavy as the coin,` : ", as heavy as the coin,"} is flicked straight up the board. It will hit the black coin ${cfg.aim === 0 ? "in the middle" : "on one side"}. Which way will each one go?`,
+        `The white striker (${cfg.mass > 1 ? `${motNum(cfg.mass)} times as heavy as` : "as heavy as"} the coin) is flicked up the board to hit the black coin ${cfg.aim === 0 ? "in the middle" : "on one side"}. Which way will each go?`,
       );
     };
     const explain = () => {
       const deg = Math.round((Math.acos(hit.cos) * 180) / Math.PI),
         apart = hit.stopped
-          ? "The striker hit the coin in the middle, stopped dead, and gave the coin all its momentum."
+          ? "The striker hit the coin in the middle, stopped dead, and gave it all its momentum."
           : cfg.mass === 1
-            ? `The two went off at a right angle to each other (${deg}°). That happens when both are equally heavy and the bounce is perfect.`
-            : `The striker is heavier, so it ploughs on: the angle between the two is ${deg}°, less than a right angle.`;
-      S.say(
-        `${apart} On the left, the blue arrow (striker) and the orange arrow (coin), tip to tail, reach the tip of the white arrow (before): the total momentum is kept, direction and all. (A model: a perfect bounce, no spin, discs drawn big.)`,
-      );
+            ? `They flew apart at a right angle (${deg}°): equal weights, perfect bounce.`
+            : `The striker is heavier, so it ploughs on: ${deg}° between them, less than a right angle.`;
+      S.say(`${apart} Blue arrow + orange arrow = white arrow: momentum is kept. (A model; discs drawn big.)`);
     };
     const slide = (d, dt) => {
       const v = Math.hypot(d.vx, d.vy);
@@ -653,9 +656,10 @@ SIMS["carrom-corner"] = {
           sumNames[0].visible = !hit.stopped;
           sumNames[1].visible = true;
           if (!hit.stopped) {
-            angle.sp.position.set(BX + hit.at[0], 0.5, -hit.at[1] - 0.45);
-            angle.set([`${Math.round((Math.acos(hit.cos) * 180) / Math.PI)}°`]);
+            angle.position.set(BX + hit.at[0], 0.5, -hit.at[1] - 0.65);
+            angle.userData.set(`Angle: ${Math.round((Math.acos(hit.cos) * 180) / Math.PI)}°`);
           }
+          angle.visible = !hit.stopped;
           explain();
         }
       }
@@ -666,9 +670,8 @@ SIMS["carrom-corner"] = {
     const draw = () => {
       striker.position.set(BX + s.x, 0.09, -s.y);
       coin.position.set(BX + c.x, 0.09, -c.y);
-      nameS.position.set(BX + s.x, 0.5, -s.y + 0.55);
-      nameC.position.set(BX + c.x, 0.5, -c.y - 0.5);
-      nameS.visible = nameC.visible = !hit; // after the hit the names would sit on top of the angle
+      nameS.position.set(BX + s.x, 0.5, -s.y + 0.6);
+      nameC.position.set(BX + c.x, 0.5, -c.y - 0.6);
       if (!still && drawn++ % 2 === 0) {
         trailS.add(BX + s.x, 0.06, -s.y);
         trailC.add(BX + c.x, 0.06, -c.y);
@@ -764,20 +767,31 @@ SIMS["spinning-top"] = {
     top.position.y = 0.08;
     scene.add(top);
     const axis = simArrow(S, 0xffe14d, 0.07),
-      axisName = S.label("Axis", [0, 0, 0], 0.6),
+      axisName = life4Name(S, "Axis (yellow arrow)", [0, 0, 0], 0.6),
+      pathName = life4Name(S, "Path of the axis", [0, 0, 0], 0.6),
+      spinName = life4Name(S, "Spin: 20 turns a second", [-4.6, 4.1, 0], 0.6),
+      timeName = life4Name(S, "Standing: 0.0 s", [-4.6, 3.3, 0], 0.6),
+      // names that ride on the top: how far up the axis each sits, and how far to the side (they stay on their side as
+      // the top circles)
+      onTop = [
+        ["Tip", 0.2, 1.3],
+        ["Wooden disc", 1.2, 3.4],
+        ["Coins", 1.9, -3.4],
+        ["White stripe", 2.6, 3.0],
+      ].map(([name, up, side]) => ({ tag: life4Name(S, name, [0, 0, 0], 0.55), up, side })),
+      floorName = life4Name(S, "Steel plate", [3.6, 0.4, 1.0], 0.6),
       path = motTrail(S, 0xffffff),
-      hud = mechText(S, [-4.4, 6.5, 0], 0.0105, 2, true),
       qTilt = new T.Quaternion(),
       qTurn = new T.Quaternion(),
       Y = new T.Vector3(0, 1, 0),
       Z = new T.Vector3(0, 0, 1);
-    camera.position.set(0, 6.2, 10.2);
-    S.orbit.target.set(0, 2.6, 0);
-    S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 18;
+    camera.position.set(0, 6.8, 14.2);
+    S.orbit.target.set(0, 2.8, 0);
+    S.orbit.minDistance = 9;
+    S.orbit.maxDistance = 20;
     S.orbit.maxPolarAngle = Math.PI * 0.5;
-    const floorNow = () => MOT_TOP_FLOORS[cfg.floor],
-      weights = () => (cfg.edge > 0.66 ? "at the edge" : cfg.edge < 0.34 ? "near the middle" : "halfway out");
+    life4Lift(S);
+    const floorNow = () => MOT_TOP_FLOORS[cfg.floor];
     const launch = () => {
       p = motTopBuild(cfg.edge, floorNow().rub);
       s = { th: MOT_TOP_LEAN, thd: 0, ph: 0, phd: 0, w: cfg.spin * 2 * Math.PI, psi: 0 };
@@ -785,6 +799,7 @@ SIMS["spinning-top"] = {
       fell = false;
       path.clear();
       patch.material.color.set(floorNow().color);
+      floorName.userData.set(floorNow().name);
       coins.forEach((c, i) => {
         const r = (0.004 + 0.034 * cfg.edge) * 50 - 0.05;
         c.position.set(
@@ -795,8 +810,8 @@ SIMS["spinning-top"] = {
       });
       S.say(
         cfg.spin
-          ? `The top spins ${cfg.spin} times each second on ${floorNow().on}, coins ${weights()}. Gravity pulls on the leaning top, but the fast spin will not let the axis tip: the lean circles slowly instead (precession, the white line). Rubbing at the tip slowly takes the spin away.`
-          : "No spin. The top leans a tiny bit, gravity pulls it further over, and nothing stops the fall.",
+          ? `Spinning ${cfg.spin} times a second on ${floorNow().on}. Gravity pulls it over, but fast spin turns that into a slow circle (the white path). Friction at the tip slowly uses up the spin.`
+          : "No spin: gravity pulls the leaning top over, and nothing stops the fall.",
       );
     };
     const fallen = () => {
@@ -804,8 +819,8 @@ SIMS["spinning-top"] = {
       last = { t, key: `${cfg.spin}|${cfg.edge}|${cfg.floor}` };
       S.say(
         cfg.spin
-          ? `The top stood for ${motNum(t)} seconds${was && was.key !== last.key ? ` (last time: ${motNum(was.t)})` : ""}. As the spin got slow, the wobble grew and gravity won. Coins ${weights()}: ${cfg.edge > 0.66 ? "weight far from the axis holds more spin, so the rubbing needs longer to use it up." : "move the coins to the edge and it will hold more spin and stand longer."} (A simple model: the tip stays on one spot, and the stripe is drawn turning slower than the real spin.)`
-          : `It fell in ${motNum(t)} seconds. A top that is not spinning cannot stand on its point. Give it some spin and try again.`,
+          ? `Stood ${motNum(t)} s${was && was.key !== last.key ? ` (last time: ${motNum(was.t)} s)` : ""}. As the spin slowed, gravity won. ${cfg.edge > 0.66 ? "Coins at the edge keep more spin." : "Coins at the edge would keep more spin."} (A model: tip fixed; stripe drawn slow.)`
+          : `It fell in ${motNum(t)} s: a top that is not spinning cannot stand on its point. Give it some spin.`,
       );
     };
     const step = (dt) => {
@@ -834,11 +849,12 @@ SIMS["spinning-top"] = {
         .multiply(qTurn.clone().setFromAxisAngle(Y, s.psi / 8));
       const a = Y.clone().applyQuaternion(top.quaternion);
       axis.set(a.x * 3.4, 0.08 + a.y * 3.4, a.z * 3.4, a.x * 1.7, a.y * 1.7, a.z * 1.7);
-      axisName.position.set(a.x * 4.3 + 1, a.y * 4.3, a.z * 4.3); // beside the arrow, clear of the numbers at the top left
-      hud.set([
-        `Spin: ${motNum(s.w / (2 * Math.PI), s.w < 30 ? 1 : 0)} turns a second`,
-        `${fell ? "Stood" : "Standing"} for: ${motNum(t)} s`,
-      ]);
+      axisName.position.set(a.x * 4.3 + 1.6, a.y * 4.3 + 0.2, a.z * 4.3); // beside the arrow
+      const out = Math.sin(s.th) * 5.1;
+      pathName.position.set(-out * Math.cos(s.ph), 0.7 + Math.cos(s.th) * 5.1, out * Math.sin(s.ph));
+      spinName.userData.set(`Spin: ${motNum(s.w / (2 * Math.PI), s.w < 30 ? 1 : 0)} turns a second`);
+      timeName.userData.set(`${fell ? "Stood" : "Standing"}: ${motNum(t)} s`);
+      onTop.forEach(({ tag, up, side }) => tag.position.set(a.x * up + side, 0.08 + a.y * up, a.z * up));
     };
     const set = (key) => (v) => {
       cfg[key] = v;
@@ -903,26 +919,33 @@ SIMS["spin-stool"] = {
     all.add(who);
     all.scale.setScalar(2.4);
     scene.add(all);
-    const hud = mechText(S, [-3.55, 4.85, 0], 0.0098, 3, true);
-    camera.position.set(0, 3.6, 7.6);
-    S.orbit.target.set(0, 2, 0);
-    S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 13;
+    const turnName = life4Name(S, "Turns a second: 0.00", [0, 5.3, 0], 0.7),
+      hardName = life4Name(S, "Hard to turn: 0.0", [-2.6, 4.5, 0], 0.55),
+      keptName = life4Name(S, "Amount of spin: 0.0 (kept)", [2.6, 4.5, 0], 0.55),
+      weightNames = arms.map(({ side }) => life4Name(S, side < 0 ? "Orange weight" : "Blue weight", [0, 0, 0], 0.55)),
+      ballAt = new T.Vector3();
+    life4Name(S, "Stool", [-1.5, 0.8, 0.6], 0.6);
+    life4Name(S, "Child", [-1.4, 3.5, 0], 0.6);
+    camera.position.set(0, 3.9, 9.6);
+    S.orbit.target.set(0, 2.3, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 15;
     S.orbit.maxPolarAngle = Math.PI * 0.52;
+    life4Lift(S);
     const turns = () => amount / spread(reach) / (2 * Math.PI); // turns each second
     const explain = (how) => {
       const n = turns().toFixed(2),
-        tail = " (Friction is switched off here. A real stool slows down.)";
+        tail = " (No friction here.)";
       S.say(
         how === "push"
-          ? `A push from outside adds spin: now ${n} turns each second. Only a push or a brake from outside can change the amount of spin.${tail}`
+          ? `A push from outside adds spin: now ${n} turns a second. Only a push or brake from outside changes the amount of spin.${tail}`
           : !amount
-            ? "The stool is still. Moving the weights cannot start a spin: there is no spin to share out. Press Push."
+            ? "The stool is still. Moving the weights cannot start a spin. Press Push."
             : how === "in"
-              ? `Weights pulled in: ${n} turns each second, faster than before. Nobody pushed! The amount of spin (angular momentum) is the same. With the mass close to the axis, the same amount of spin means a faster turn.${tail}`
+              ? `Weights pulled in: ${n} turns a second, faster. Nobody pushed! The amount of spin is the same, and mass near the axis turns faster.${tail}`
               : how === "out"
-                ? `Weights pushed out: ${n} turns each second, slower than before. The amount of spin is the same, but mass far from the axis is harder to turn, so the turn is slower.${tail}`
-                : `The child turns ${n} times each second, holding two weights far out. Pull the weights in with the slider, and watch the speed of the turn.${tail}`,
+                ? `Weights out: ${n} turns a second, slower. The amount of spin is the same, but mass far from the axis is harder to turn.${tail}`
+                : `Turning ${n} times a second with the weights far out. Pull them in with the slider and watch the speed.${tail}`,
       );
     };
     const draw = () => {
@@ -932,11 +955,14 @@ SIMS["spin-stool"] = {
         arm.position.x = (side * (reach + 0.12)) / 2;
         ball.position.x = side * reach;
       }
-      hud.set(
-        [`Turns each second: ${turns().toFixed(2)}`].concat(
-          numbers ? [`Hard to turn: ${motNum(spread(reach))}`, `Amount of spin: ${motNum(amount)} (kept)`] : [],
-        ),
-      );
+      turnName.userData.set(`Turns a second: ${turns().toFixed(2)}`);
+      hardName.visible = keptName.visible = numbers;
+      hardName.userData.set(`Hard to turn: ${motNum(spread(reach))}`);
+      keptName.userData.set(`Amount of spin: ${motNum(amount)} (kept)`);
+      who.updateMatrixWorld();
+      arms.forEach(({ ball }, i) => {
+        weightNames[i].position.copy(ball.getWorldPosition(ballAt)).add({ x: 0, y: i ? -1.2 : -0.6, z: 0 });
+      });
     };
     S.slider("Weights: pulled in, or held out", [0.25, 0.85, 0.85, 0.05], " m", (v) => {
       const how = v < reach ? "in" : "out";
@@ -1051,24 +1077,28 @@ SIMS["wing-in-air"] = {
       drag = simArrow(S, 0xffd23f, 0.08),
       leaves = simArrow(S, 0xffffff, 0.06),
       wind = simArrow(S, 0xffffff, 0.06),
-      liftName = S.label("Lift", [0, 0, 0.2], 0.6),
-      weightName = S.label("Weight", [0, 0, 0.2], 0.6),
-      dragName = S.label("Drag", [0, 0, 0.2], 0.55),
-      leavesName = S.label("Air goes down", [0, 0, 0.2], 0.55),
-      low = S.label("Lower pressure", [-2.9, 1.5, 0.2], 0.55),
-      high = S.label("Higher pressure", [-2.9, -1.5, 0.2], 0.55),
-      hud = mechText(S, [-6, 4.5, 0.2], 0.0125, 3, true);
+      liftName = life4Name(S, "Lift: 3300 N", [0, 0, 0.2], 0.6),
+      weightName = life4Name(S, "Weight: 3000 N", [0, 0, 0.2], 0.6),
+      dragName = life4Name(S, "Drag: 300 N", [0, 0, 0.2], 0.6),
+      leavesName = life4Name(S, "Air goes down", [0, 0, 0.2], 0.6),
+      low = life4Name(S, "Lower pressure: blue", [-5.0, 1.6, 0.2], 0.6),
+      high = life4Name(S, "Higher pressure: orange", [-5.0, -1.6, 0.2], 0.6);
     scene.add(wing);
-    wind.set(-5.9, -4, 0.2, 1.9, 0, 0);
-    S.label("Wind", [-5, -3.5, 0.2], 0.55);
-    camera.position.set(0, 0, 11.4);
+    wind.set(-5.9, -3.2, 0.2, 1.9, 0, 0);
+    dots.material.size = 0.38;
+    life4Name(S, "Wind", [-4.4, -2.7, 0.2], 0.6);
+    life4Name(S, "Wing", [-1.2, -0.7, 0.2], 0.6);
+    life4Name(S, "Air (the dots)", [4.6, 3.6, 0.2], 0.6);
+    life4Name(S, "A simple model, slowed down", [-5.2, 3.7, 0.2], 0.6);
+    camera.position.set(0, 0, 15.6);
     S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 18;
+    S.orbit.minDistance = 10;
+    S.orbit.maxDistance = 22;
     S.orbit.minAzimuthAngle = -0.7;
     S.orbit.maxAzimuthAngle = 0.7;
     S.orbit.minPolarAngle = Math.PI * 0.3;
     S.orbit.maxPolarAngle = Math.PI * 0.7;
+    life4Lift(S);
     const rad = () => (cfg.tilt * Math.PI) / 180,
       // how much of the smooth-flow lift is left: all of it up to the stall, then less and less
       grip = () => 1 - 0.55 * Math.min(1, Math.max(0, cfg.tilt - MOT_WING_STALL) / 8),
@@ -1167,29 +1197,28 @@ SIMS["wing-in-air"] = {
           : "Lift now matches the weight, so the plane flies level.";
     };
     const explain = (what, was) => {
-      const share = liftShare(),
-        model = " (A simple model, slowed down. A real wing has ends, and lifts a little less.)";
+      const share = liftShare();
       let t;
       if (stall() > 0)
-        t = `Tilted ${cfg.tilt}°: too steep. The air cannot follow the top of the wing and breaks into swirls. The wing loses much of its lift and the drag grows. This is a stall. ${flying()}`;
+        t = `Tilt ${cfg.tilt}°: too steep. The air cannot follow the top of the wing and breaks into swirls: much less lift, more drag. A stall. ${flying()}`;
       else if (Math.abs(share) < 0.04)
         t =
-          "The air is not turned up or down, the pressure above and below is the same, and there is no lift. Tilt the front of the wing up.";
+          "The air is not turned up or down, so the pressure above and below is the same: no lift. Tilt the front of the wing up.";
       else if (share < 0)
         t =
-          "The front of the wing points down, so the wing turns the air upward and the air pushes the wing down. This is lift the wrong way.";
+          "The wing's front points down, so it turns the air up and the air pushes the wing down: lift the wrong way.";
       else if (what === "speed")
-        t = `At ${cfg.speed} km/h the wing turns ${cfg.speed > was ? "more" : "less"} air every second, and throws it down ${cfg.speed > was ? "harder" : "more gently"}. Twice the speed gives four times the lift. ${flying()}`;
+        t = `At ${cfg.speed} km/h the wing turns ${cfg.speed > was ? "more" : "less"} air each second and throws it down ${cfg.speed > was ? "harder" : "more gently"}. Twice the speed, four times the lift. ${flying()}`;
       else if (what === "curved")
         t = cfg.curved
-          ? `A curved wing turns the air downward even with no tilt, so it lifts more than a flat one. ${flying()}`
-          : `A flat wing lifts too, as long as it is tilted: a paper plane's wing is flat. ${flying()}`;
+          ? `A curved wing turns the air down even with no tilt, so it lifts more than a flat one. ${flying()}`
+          : `A flat wing lifts too if it is tilted, like a paper plane's wing. ${flying()}`;
       else if (what === "tilt")
-        t = `Tilt ${cfg.tilt}°: ${cfg.tilt > was ? "more tilt turns the air further down, so there is more lift" : "less tilt turns the air less, so there is less lift"}. Above the wing the pressure is lower (blue dots), below it is higher (orange dots). ${flying()}`;
+        t = `Tilt ${cfg.tilt}°: ${cfg.tilt > was ? "more tilt turns the air further down: more lift." : "less tilt turns the air less: less lift."} Pressure is lower above (blue dots), higher below (orange). ${flying()}`;
       else
         t =
-          "The wing turns the air: behind the wing the dots head downward. The wing pushes air down, so the air pushes the wing up. You can see the same push as pressure: lower above (blue dots), higher below (orange dots). Dots that go over the top get ahead of their column, and never meet their partners again.";
-      S.say(t + model);
+          "The wing turns the air down, so the air pushes the wing up. Pressure is lower above (blue dots) and higher below (orange dots).";
+      S.say(t);
     };
     const draw = () => {
       for (let i = 0; i < N; i++) {
@@ -1226,17 +1255,11 @@ SIMS["wing-in-air"] = {
       leavesName.userData.set(Math.abs(uy / sp) < 0.03 ? "Air goes level" : uy < 0 ? "Air goes down" : "Air goes up");
       low.visible = high.visible = Math.abs(share) > 0.04 && !stall();
       leaves.g.visible = leavesName.visible = !stall(); // in a stall the air behind the wing has no one direction
-      low.position.y = share > 0 ? 1.5 : -1.5;
-      high.position.y = share > 0 ? -1.5 : 1.5;
-      hud.set(
-        numbers
-          ? [
-              `Lift: ${Math.round(share * 300) * 10} N`,
-              "Weight: 3000 N",
-              `Drag: ${Math.round(dragShare() * 300) * 10} N`,
-            ]
-          : [],
-      );
+      low.position.y = share > 0 ? 1.6 : -1.6;
+      high.position.y = share > 0 ? -1.6 : 1.6;
+      liftName.userData.set(numbers ? `Lift: ${Math.round(share * 300) * 10} N` : "Lift");
+      weightName.userData.set(numbers ? "Weight: 3000 N" : "Weight");
+      dragName.userData.set(numbers ? `Drag: ${Math.round(dragShare() * 300) * 10} N` : "Drag");
     };
     const change = (key) => (v) => {
       const was = cfg[key];
@@ -1317,7 +1340,7 @@ SIMS["paper-plane-lab"] = {
     motRoom(S, 0x2b3a5e, 0x6b5a4a);
     for (let m = 0; m <= 10; m += 2) {
       motBox(T, scene, [0.04, 0.02, 2.4], new T.MeshBasicMaterial({ color: 0xffffff }), [m, 0.01, 0]);
-      S.label(`${m} m`, [m, 0.3, 1.5], 0.5);
+      life4Name(S, `${m} m`, [m, 0.3, 1.5], 0.6);
     }
     // the plane, drawn three times its real size: a flat wing, a keel under it, a clip, and a red mark at the balance point
     const plane = new T.Group(),
@@ -1349,14 +1372,23 @@ SIMS["paper-plane-lab"] = {
     scene.add(plane);
     const trails = [motTrail(S, 0xffffff), motTrail(S, 0xffffff)],
       arrows = [0x6fe08a, 0xff7b6b, 0xffd23f].map((c) => simArrow(S, c, 0.04)),
-      names = ["Lift", "Weight", "Drag"].map((n) => S.label(n, [0, 0, 0], 0.42)),
-      hud = mechText(S, [-0.3, 6, 0], 0.0118, 3, true);
+      names = ["Lift", "Weight", "Drag"].map((n) => life4Name(S, n, [0, 0, 0], 0.6)),
+      // names that ride beside the plane, one above the other (the plane is too small to name its parts on itself)
+      parts = ["Plane: 3× real size", "Clip (grey)", "Bent edges (yellow)", "Balance point (red)"].map((n) =>
+        life4Name(S, n, [0, 0, 0], 0.55),
+      ),
+      ends = [null, null],
+      pathNames = ["This flight", "Last flight"].map((n) => life4Name(S, n, [0, 0, 0], 0.55)),
+      distName = life4Name(S, "Distance: 10.0 m", [1.6, 6.0, 0], 0.6),
+      timeName = life4Name(S, "Time: 0.0 s", [5.1, 6.0, 0], 0.6),
+      speedName = life4Name(S, "Speed: 0.0 m/s", [8.6, 6.0, 0], 0.6);
     let cur = 0;
-    camera.position.set(5.1, 2.7, 10.3);
-    S.orbit.target.set(5.1, 2.5, 0);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 16;
+    camera.position.set(5.1, 3.4, 14.6);
+    S.orbit.target.set(5.1, 3.0, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 18;
     S.orbit.maxPolarAngle = Math.PI * 0.52;
+    life4Lift(S);
     const make = () => {
       const at = 0.04 + 0.076 * cfg.clip, // where the clip sits, as a share of the length from the nose
         h = (4.5 * 0.48 + 1.5 * at) / 6; // the balance point of paper and clip together
@@ -1376,9 +1408,10 @@ SIMS["paper-plane-lab"] = {
       trails[cur].line.material.opacity = 0.3; // the last flight stays as a faint line, to compare
       cur = 1 - cur;
       trails[cur].clear();
+      ends[cur] = null;
       trails[cur].line.material.opacity = 0.95;
       S.say(
-        `Your arm gives the push (thrust) for a moment only. After that the plane glides: weight pulls down, the wings' lift holds up, drag slows. The red mark is the balance point: it moves when you slide the clip.`,
+        "Your throw gives a short push. Then the plane glides: weight pulls down, lift holds up, drag slows it. The red mark is the balance point; it moves with the clip.",
       );
     };
     const report = (out) => {
@@ -1387,20 +1420,17 @@ SIMS["paper-plane-lab"] = {
         key = `${cfg.clip}|${cfg.flap}|${cfg.throw}|`,
         other = flights[key + !cfg.heavy], // the same plane and throw with the other weight, if it has flown
         tale = flipped
-          ? "The balance point was too far back, so the plane could not hold its nose steady and tumbled. Slide the clip towards the nose."
+          ? "The balance point was too far back, so the nose tumbled. Slide the clip towards the nose."
           : stalled
-            ? "The plane swooped up, lost its speed and stalled, then dropped. That happens when the nose is too light, the back edges are bent too much, or the throw is too hard."
+            ? "It swooped up, lost speed and stalled: nose too light, back edges bent too much, or throw too hard."
             : -p.vy > 0.45 * p.vx
-              ? "The plane dived: nothing held its nose up. Bend the back edges up more, or slide the clip back a little."
-              : "A steady glide: the plane sinks a little all the time, and that sinking keeps it moving forward.",
-        [light, heavy] = cfg.heavy ? [other, { x: p.x, t }] : [{ x: p.x, t }, other],
+              ? "It dived: nothing held the nose up. Bend the back edges up more, or slide the clip back."
+              : "A steady glide: the plane sinks a little all the time, and that keeps it moving forward.",
         weighty = other
-          ? ` The ${cfg.heavy ? "light" : "heavy"} plane went ${motNum(other.x)} m in ${motNum(other.t)} s. A heavy plane needs more lift to stay up, so it has to fly faster${heavy.x <= light.x + 0.2 ? ": faster, not further" : ""}.`
+          ? ` The ${cfg.heavy ? "light" : "heavy"} plane went ${motNum(other.x)} m in ${motNum(other.t)} s.`
           : "";
       flights[key + cfg.heavy] = { x: p.x, t };
-      S.say(
-        `${out ? `The plane flew out of the picture after ${secs} s.` : `The plane flew ${far} m in ${secs} s.`} ${tale}${weighty} (A simple model, and the plane is drawn three times too big. Real paper planes are fussier.)`,
-      );
+      S.say(`${out ? `Flew out of the picture after ${secs} s.` : `Flew ${far} m in ${secs} s.`} ${tale}${weighty}`);
     };
     const step = (dt) => {
       if (landed) return;
@@ -1408,7 +1438,10 @@ SIMS["paper-plane-lab"] = {
       t += dt;
       if (t > 0.15 && Math.abs(now.angle) > MOT_PLANE.stall + 0.03) stalled = true;
       if (Math.abs(p.th) > 1.7) flipped = true;
-      if (steps++ % 4 === 0) trails[cur].add(p.x, p.y, 0);
+      if (steps++ % 4 === 0) {
+        trails[cur].add(p.x, p.y, 0);
+        ends[cur] = [p.x, p.y];
+      }
       if (p.y <= 0.06 || p.x > 10.6 || p.x < -0.6 || t > 12) {
         landed = true;
         report(p.y > 0.06);
@@ -1417,7 +1450,14 @@ SIMS["paper-plane-lab"] = {
     const draw = () => {
       plane.position.set(p.x, Math.max(p.y, 0.06) + 0.1, 0);
       plane.rotation.z = p.th;
-      hud.set([`Distance: ${motNum(p.x)} m`, `Time: ${motNum(t)} s`, `Speed: ${motNum(Math.hypot(p.vx, p.vy))} m/s`]);
+      distName.userData.set(`Distance: ${motNum(p.x)} m`);
+      timeName.userData.set(`Time: ${motNum(t)} s`);
+      speedName.userData.set(`Speed: ${motNum(Math.hypot(p.vx, p.vy))} m/s`);
+      parts.forEach((tag, i) => tag.position.set(p.x + 1.7, Math.max(p.y, 0.06) + 0.8 + i * 0.55, 0.4));
+      [cur, 1 - cur].forEach((c, i) => {
+        pathNames[i].visible = !!ends[c];
+        if (ends[c]) pathNames[i].position.set(ends[c][0] + 0.3, ends[c][1] - 0.5, 0.2);
+      });
       // the three forces, all to one scale (the light plane's weight is 0.8 long)
       const unit = 0.8 / (0.006 * MECH_G),
         y = p.y + 0.1,

@@ -1,5 +1,6 @@
 /* 3D scenes about habitats, kinds of life and plant needs (group habitats2). Engine and the way a scene is written: 12-sim-engine.js.
-   Reuses ecoCreature (12-sims-ecology.js), lifeMat and lifeMesh (12-sims-life.js), mechText (12-sims-mechanics.js). */
+   Reuses ecoCreature (12-sims-ecology.js), lifeMat and lifeMesh (12-sims-life.js), life4Name and life4Lift (12-sims-life4.js),
+   mechText (12-sims-mechanics.js). */
 
 // set how see-through every mesh in a group is (a creature or a tree made of simple shapes)
 const hb2Fade = (obj, a) =>
@@ -9,7 +10,7 @@ const hb2Fade = (obj, a) =>
     m.material.opacity = a;
   });
 // the small readout in the top-left corner; `dist` is about how far the camera stands from the middle of the scene, so
-// the words come out the same size on screen in every scene
+// the words come out the same size on screen in every scene (the scenes of 12-sims-living2.js still use it)
 const hb2Panel = (S, dist, rows) => mechText(S, [0, 0, 0], 0.0014 * dist, rows, true);
 
 /* ---------- Forest layers ---------- */
@@ -142,19 +143,37 @@ SIMS["forest-layers"] = {
     const band = lifeMesh(T, new T.BoxGeometry(7.7, 1, 2.7), lifeMat(T, 0xfff2a8, 0.18), [0, 0, 0]);
     band.material.depthWrite = false;
     scene.add(band);
-    S.label("Not to scale: real trees are far taller. Animals drawn simply", [0, -0.7, 1.4], 0.42);
-    const panel = hb2Panel(S, 14, 2);
-    S.orbit.target.set(0, 3.1, 0);
-    camera.position.set(0, 3.3, 10.5);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 16;
+    // a name on every kind of living being and on the trees; the layer names stand in a column on the left
+    for (const [name, at] of [
+      ["Frog", [-2.9, 0.85, 0.9]],
+      ["Snake", [-0.4, 0.85, 0.9]],
+      ["Fungi", [1.5, 0.85, 0.9]],
+      ["Fallen leaves", [-1.0, 0.2, 1.5]],
+      ["Grasshopper", [-1.65, 1.8, 1]],
+      ["Bush", [2.2, 1.75, 1]],
+      ["Caterpillar", [-1.2, 3.95, 0.7]],
+      ["Small tree", [1.3, 2.45, 0.9]],
+      ["Bird", [1.3, 4.3, 0.7]],
+      ["Tall tree", [0.1, 3.4, 0.8]],
+      ["Bird", [-2.3, 6.4, 1]],
+      ["Monkey", [2.0, 5.55, 0.8]],
+    ])
+      life4Name(S, name, at, 0.5);
+    HB2_LAYERS.forEach((L) => life4Name(S, L.name, [-5.2, (L.from + L.to) / 2, 1], 0.55));
+    const sunName = life4Name(S, "Sun: very little", [5.0, 0, 1], 0.5);
+    S.orbit.target.set(0, 3.4, 0);
+    camera.position.set(0, 3.6, 13.5);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 18;
+    life4Lift(S);
     const show = (lv) => {
       const L = HB2_LAYERS[lv - 1];
       groups.forEach((gr, i) => gr.forEach((o) => hb2Fade(o, i === lv - 1 ? 1 : 0.3)));
       band.scale.y = L.to - L.from;
       band.position.y = (L.from + L.to) / 2;
-      panel.set([L.name, `Sunlight: ${L.light}`]);
-      S.say(L.say);
+      sunName.position.y = (L.from + L.to) / 2;
+      sunName.userData.set(`Sun: ${L.light}`);
+      S.say(`${L.say} (Not to scale.)`);
     };
     S.slider("Level (1 = floor)", [1, 4, 4, 1], "", show);
   },
@@ -189,10 +208,12 @@ SIMS["front-or-side-eyes"] = {
       fields = [0x3da5ff, 0xff9a3d].map((c) => flat(new T.CircleGeometry(3, 64), c, 0.55)),
       eyeBalls = [0, 1].map(() => lifeMesh(T, new T.SphereGeometry(0.11, 10, 8), lifeMat(T, 0x111111), [0, 0.3, 0])),
       danger = lifeMesh(T, new T.ConeGeometry(0.22, 0.5, 12), lifeMat(T, 0xe23a3a), [0, 0.3, 0]),
-      panel = hb2Panel(S, 8.8, 3),
-      blind = S.label("Blind spot", [0, 0.2, 0], 0.4),
-      both = S.label("Both eyes", [0, 0.2, 0], 0.4),
-      alarm = S.label("Danger!", [0, 0.6, 0], 0.4);
+      blind = life4Name(S, "Blind spot", [0, 0.2, 0], 0.5),
+      both = life4Name(S, "Both eyes", [0, 0.2, 0], 0.5),
+      alarm = life4Name(S, "Danger!", [0, 0.6, 0], 0.5),
+      leftSees = life4Name(S, "Left eye: blue", [0, 0.2, 0], 0.5),
+      rightSees = life4Name(S, "Right eye: orange", [0, 0.2, 0], 0.5);
+    life4Name(S, "Head", [0.1, 0.7, 0.1], 0.5);
     scene.add(lifeMesh(T, new T.CircleGeometry(3.25, 64), lifeMat(T, 0x2f4a38), [0, 0, 0]));
     scene.children[scene.children.length - 1].rotation.x = -Math.PI / 2;
     // the head, seen from above, looking along +x
@@ -229,23 +250,21 @@ SIMS["front-or-side-eyes"] = {
       const sees = hb2Seen(d, a),
         behind = hb2Seen(180, a) === 0,
         ahead = hb2Seen(0, a) === 0;
+      leftSees.position.set(...at(a + 55, 1.6, 0.2));
+      rightSees.position.set(...at(-a - 55, 1.6, 0.2));
       blind.visible = behind || ahead;
-      blind.position.set(...at(behind ? 180 : 0, 1.9, 0.2));
+      blind.position.set(...at(behind ? 180 : 0, 2.4, 0.2));
       both.visible = twice > 30;
-      both.position.set(...at(0, 1.9, 0.2));
-      panel.set([
-        `Sees around: ${total}°`,
-        `Both eyes: ${twice}°`,
-        `Danger: ${["not seen", "seen by one eye", "seen by both eyes"][sees]}`,
-      ]);
+      both.position.set(...at(0, 2.4, 0.2));
       const eyes = twice > 60 ? "front" : total >= 300 ? "side" : "mid";
       S.say(
-        {
-          front:
-            "Eyes at the front: both eyes see the same place. That helps a hunter judge how far away the prey is. The view around is smaller.",
-          side: "Eyes at the sides: a very wide view, so prey can spot danger early. The two eyes share little, so judging distance is harder.",
-          mid: "In between. Slide the eyes to the front or the side, and move the danger around.",
-        }[eyes] + " Drawn simply.",
+        `${
+          {
+            front: "Front eyes: both see the same place, so a hunter can judge how far prey is. Small view around.",
+            side: "Side eyes: a very wide view, so prey spots danger early, but judging distance is harder.",
+            mid: "In between. Turn the eyes forward or sideways.",
+          }[eyes]
+        } Sees ${total}° around. Danger: ${["not seen", "seen by one eye", "seen by both eyes"][sees]}. (Drawn simply.)`,
       );
     };
     const sl1 = S.slider("Eyes turn out", [0, 90, a, 1], "°", (v) => ((a = v), redraw()));
@@ -254,12 +273,12 @@ SIMS["front-or-side-eyes"] = {
       ["Hunter's eyes", () => sl1.set(15)],
       ["Prey's eyes", () => sl1.set(80)],
     ]);
-    S.label("Seen from above", [0, 0.1, 3.5], 0.4);
     camera.up.set(0, 0, -1);
     S.orbit.target.set(0, 0, 0);
-    camera.position.set(0, 8.5, 2.4);
-    S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 14;
+    camera.position.set(0, 12.6, 3.5);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 18;
+    life4Lift(S);
   },
 };
 
@@ -302,7 +321,6 @@ SIMS["two-balconies"] = {
         HB2_POTS * 2,
       ),
       m4 = new T.Matrix4(),
-      panel = hb2Panel(S, 6.8, 3),
       sides = [-1, 1].map((sx) => ({
         sx,
         kinds: 6,
@@ -331,10 +349,13 @@ SIMS["two-balconies"] = {
     HB2_KINDS.forEach((k, i) => {
       const x = (i - 2.5) * 0.8;
       scene.add(lifeMesh(T, k.geo(T), lifeMat(T, k.color), [x, 0.1, 2.1]));
-      S.label(k.name, [x, 0.5, 2.1], 0.2);
+      life4Name(S, k.name, i % 2 ? [x, 0.1, 2.75] : [x, 0.5, 2.1], 0.6);
     });
-    S.label("Left balcony", [-1.0, 0.12, 1.3], 0.28);
-    S.label("Right balcony", [1.3, 0.12, 1.3], 0.28);
+    life4Name(S, "Plant kinds", [0, 0.1, 3.5], 0.6);
+    life4Name(S, "Clay pot", [-2.8, 0.5, 0.5], 0.6);
+    const sideName = [-1, 1].map((sx) =>
+      life4Name(S, `${sx < 0 ? "Left" : "Right"} balcony`, [sx * 1.3, 1.2, -0.5], 0.6),
+    );
     const draw = () => {
       const info = sides.map((sd) => {
         const n = hb2Mix(sd.kinds, sd.even);
@@ -351,14 +372,10 @@ SIMS["two-balconies"] = {
       });
       pot.instanceMatrix.needsUpdate = true;
       const word = (e) => (e > 0.9 ? "all about the same" : e > 0.6 ? "fairly balanced" : "one kind crowds the rest");
-      panel.set(
-        info.map(
-          (x, i) => `${["Left", "Right"][i]}: ${x.kinds} kinds${numbers ? ` · balance ${x.even.toFixed(2)}` : ""}`,
-        ),
-      );
-      S.say(
-        `Left: ${info[0].kinds} kinds, ${word(info[0].even)}. Right: ${info[1].kinds} kinds, ${word(info[1].even)}. Both counts matter: how many kinds, and how evenly. A model, not a real count.`,
-      );
+      const side = (i) =>
+        `${["Left", "Right"][i]}: ${info[i].kinds} kinds, ${word(info[i].even)}${numbers ? ` (balance ${info[i].even.toFixed(2)})` : ""}`;
+      sideName.forEach((tag, i) => tag.userData.set(`${["Left", "Right"][i]} balcony`));
+      S.say(`${side(0)}. ${side(1)}. Count the kinds and how even they are. (A model.)`);
     };
     const pick = (sd, key) => (v) => ((sd[key] = v), draw());
     S.slider("Left: kinds", [2, 6, 6, 1], "", pick(sides[0], "kinds"));
@@ -366,10 +383,11 @@ SIMS["two-balconies"] = {
     S.slider("Right: kinds", [2, 6, 3, 1], "", pick(sides[1], "kinds"));
     S.slider("Right: balance", [0, 1, 1, 0.05], "", pick(sides[1], "even"));
     S.toggle("Show numbers", false, (on) => ((numbers = on), draw()));
-    camera.position.set(0, 4.4, 5.2);
-    S.orbit.target.set(0, 0, 0.4);
-    S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 12;
+    camera.position.set(0, 6.0, 6.6);
+    S.orbit.target.set(0, 0, 0.9);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 14;
+    life4Lift(S);
   },
 };
 
@@ -409,10 +427,11 @@ SIMS["crowded-cups"] = {
           stems,
           leaves,
         );
-        S.label(`${n} seeds`, [x, -0.15, 1.1], 0.32);
+        life4Name(S, `${n}-seed cup`, [x, -0.2, 1.1], 0.55);
         return { n, x, stems, leaves };
       }),
-      panel = hb2Panel(S, 7, 4);
+      seedlings = life4Name(S, "Seedlings", [0, 2.6, 0.6], 0.6);
+    life4Name(S, "Soil", [-2.2, 0.85, 1.2], 0.6);
     let numbers = false,
       day = 11;
     const draw = () => {
@@ -441,25 +460,21 @@ SIMS["crowded-cups"] = {
         stems.instanceMatrix.needsUpdate = true;
         leaves.instanceMatrix.needsUpdate = true;
       });
-      panel.set(
-        numbers
-          ? [
-              "Each seedling's weight",
-              ...rel.map((r, i) => `${HB2_CUPS[i]} seeds: ${Math.round(r * 100)}% of a lone one`),
-            ]
-          : [],
-      );
+      seedlings.position.y = 0.7 + 1.1 * s * 1.45 + 0.6;
       S.say(
-        "Same soil, water and light in each cup. With more neighbours each seedling gets less, so they stay smaller, and they stretch thin to reach light. Plants of one kind need the same things, so they crowd each other most.",
+        `Same soil, water and light. More neighbours mean less for each seedling: smaller, and thin from stretching for light. Plants of one kind crowd most.${
+          numbers ? ` Weight of each, against a lone one: ${rel.map((r) => `${Math.round(r * 100)}%`).join(", ")}.` : ""
+        }`,
       );
     };
     const sl = S.slider("Days", [0, 14, day, 1], "", (v) => ((day = v), draw()));
     S.buttons([["2 days later", () => sl.set(Math.min(14, day + 2))]]);
     S.toggle("Show numbers", false, (on) => ((numbers = on), draw()));
-    camera.position.set(0, 3.2, 6.2);
-    S.orbit.target.set(0, 0.8, 0);
-    S.orbit.minDistance = 3;
-    S.orbit.maxDistance = 11;
+    camera.position.set(0, 3.2, 7.0);
+    S.orbit.target.set(0, 1.0, 0);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 13;
+    life4Lift(S);
   },
 };
 
@@ -483,10 +498,11 @@ SIMS["cut-it-up"] = {
       ],
       big = mk(1),
       small = mk(64),
-      panel = hb2Panel(S, 5.7, 3),
-      pieces = S.label("27 small pieces", [1.8, -0.35, 1.3], 0.32);
+      pieces = life4Name(S, "27 small pieces", [1.8, 2.5, 0.5], 0.6);
     scene.add(lifeMesh(T, new T.BoxGeometry(6, 0.2, 3), lifeMat(T, 0x5a3b22), [0, -0.1, 0]), ...big, ...small);
-    S.label("1 big piece", [-1.8, -0.35, 1.3], 0.32);
+    life4Name(S, "Big leaf piece", [-1.8, 1.9, 0.5], 0.6);
+    life4Name(S, "White fuzz", [0, 0.8, 0.9], 0.6);
+    life4Name(S, "Soil", [-3.4, 0.2, 1.2], 0.6);
     let cut = 3,
       day = 3,
       numbers = false,
@@ -516,17 +532,12 @@ SIMS["cut-it-up"] = {
       leafMat.color.set(0x6aa84f).lerp(new T.Color(0x5b3d22), Math.min(1, day / 12));
       fuzzMat.opacity = 0.12 + 0.3 * Math.min(1, day / 10);
       pieces.userData.set(`${cut ** 3} small pieces`);
-      panel.set(
-        numbers
-          ? [
-              `Outside at the start: ${cut}× more`,
-              `Big piece: ${Math.round(left(HB2_BLOCK))}% left`,
-              `Small pieces: ${Math.round(left(e0))}% left`,
-            ]
-          : [],
-      );
       S.say(
-        "Both heaps hold the same amount of leaf. White fuzz is a fungus eating from the outside in. Small pieces have more outside to work on, so they rot sooner. Days here are made up.",
+        `Same amount of leaf in both. White fuzz is a fungus eating from the outside in. Small pieces have more outside, so they rot sooner. (Days are made up.)${
+          numbers
+            ? ` Big piece: ${Math.round(left(HB2_BLOCK))}% left. Small pieces: ${Math.round(left(e0))}% left.`
+            : ""
+        }`,
       );
     };
     slider = S.slider("Days", [0, HB2_ROT_DAYS, day, 1], "", (v) => ((day = v), draw()));
@@ -551,10 +562,11 @@ SIMS["cut-it-up"] = {
       slider.set(Math.min(HB2_ROT_DAYS, day + dt * 3));
     });
     S.toggle("Show numbers", false, (on) => ((numbers = on), draw()));
-    camera.position.set(0, 2.4, 5.2);
-    S.orbit.target.set(0, 0.6, 0);
-    S.orbit.minDistance = 3;
-    S.orbit.maxDistance = 11;
+    camera.position.set(0, 3.2, 8.0);
+    S.orbit.target.set(0, 0.9, 0);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 12;
+    life4Lift(S);
   },
 };
 
@@ -571,7 +583,6 @@ SIMS["short-plank-barrel"] = {
   run(S) {
     const { T, scene, camera } = S,
       level = HB2_NEEDS.map((n) => n.start),
-      panel = hb2Panel(S, 7.3, 2),
       water = lifeMesh(T, new T.CylinderGeometry(0.97, 0.97, 1, 24), lifeMat(T, 0x4aa8e8, 0.6), [-1.0, 0, 0]),
       planks = HB2_NEEDS.map((n, i) => {
         const a = (i / 5) * Math.PI * 2,
@@ -582,7 +593,7 @@ SIMS["short-plank-barrel"] = {
           ]);
         m.rotation.y = -a + Math.PI / 2;
         scene.add(m);
-        const tag = S.label(n.name, [-1.0 + Math.cos(a) * 1.5, 1, Math.sin(a) * 1.5], 0.28);
+        const tag = life4Name(S, n.name, [-1.0 + Math.cos(a) * 1.5, 1, Math.sin(a) * 1.5], 0.55);
         return { m, tag, a };
       }),
       stem = lifeMesh(T, new T.CylinderGeometry(0.05, 0.07, 1, 8), lifeMat(T, 0x4c9a3a), [2.0, 0.5, 0]),
@@ -600,7 +611,9 @@ SIMS["short-plank-barrel"] = {
       mark,
       ...leaves,
     );
-    S.label("Full plank = just right", [-1.0, -0.4, 1.5], 0.3);
+    const waterName = life4Name(S, "Water level", [-3.0, 1, 0.3], 0.55),
+      plantName = life4Name(S, "Plant", [2.0, 1, 0], 0.55),
+      arrowName = life4Name(S, "Shortest", [0, 0, 0], 0.55);
     const draw = () => {
       const low = Math.min(...level),
         short = HB2_NEEDS.filter((n, i) => level[i] - low < 5).map((n) => n.name),
@@ -616,6 +629,8 @@ SIMS["short-plank-barrel"] = {
       mark.visible = low < 95;
       mark.rotation.x = Math.PI;
       mark.position.set(worst.m.position.x, worst.m.scale.y + 0.55, worst.m.position.z);
+      arrowName.visible = mark.visible;
+      arrowName.position.set(worst.m.position.x - 1.2, worst.m.scale.y + 0.8, worst.m.position.z);
       water.scale.y = Math.max(0.02, h(low) - 0.05);
       water.position.y = water.scale.y / 2;
       // the plant on the right grows as high as the water stands
@@ -631,15 +646,13 @@ SIMS["short-plank-barrel"] = {
         lf.scale.set(sz, sz * 0.35, sz * 0.7);
       });
       bloom.position.set(2.0, top + 0.1, 0);
+      plantName.position.set(2.9, top * 0.6 + 0.2, 0);
+      waterName.position.y = Math.max(0.3, water.scale.y + 0.1);
       bloom.scale.setScalar(g > 0.85 ? 1 : 0.001);
-      panel.set([
-        `Held back by: ${low >= 95 ? "nothing" : short.join(" and ")}`,
-        ...(numbers ? [`Growth: ${Math.round(g * 100)}%`] : []),
-      ]);
       S.say(
         low >= 95
-          ? "No plank is short, so the plant grows well. Real plants are not quite a barrel: a little more of one need can sometimes make up for a little less of another."
-          : `The water can only rise to the shortest plank, and the plant can only grow as much as the scarcest need allows. Raise ${short[0]} and see.`,
+          ? "No plank is short, so the plant grows well. (A model: real plants can swap a little of one need for another.)"
+          : `The water only rises to the shortest plank (${short.join(" and ")}), so the plant grows only that much. Raise ${short[0]} and see.${numbers ? ` Growth: ${Math.round(g * 100)}%.` : ""}`,
       );
     };
     HB2_NEEDS.forEach((n, i) =>
@@ -649,10 +662,11 @@ SIMS["short-plank-barrel"] = {
       }),
     );
     S.toggle("Show numbers", false, (on) => ((numbers = on), draw()));
-    camera.position.set(0.4, 4.6, 5.6);
-    S.orbit.target.set(0.4, 1.0, 0);
-    S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 13;
+    camera.position.set(0.4, 4.2, 7.6);
+    S.orbit.target.set(0.4, 1.1, 0);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 14;
+    life4Lift(S);
   },
 };
 
@@ -674,11 +688,15 @@ SIMS["mango-ripens"] = {
       bar = (x, color, name) => {
         const m = lifeMesh(T, new T.BoxGeometry(0.4, 1, 0.4), lifeMat(T, color), [x, 0, 0]);
         scene.add(m);
-        S.label(name, [x, -1.55, 0], 0.28);
+        m.userData.name = life4Name(S, name, [x, 0, 0], 0.55);
         return m;
       },
-      green = bar(2.3, 0x3f9a3a, "Green"),
-      yellow = bar(2.9, 0xf0a21c, "Yellow");
+      green = bar(2.2, 0x3f9a3a, "Green pigment"),
+      yellow = bar(3.8, 0xf0a21c, "Yellow pigment"),
+      skinName = life4Name(S, "Skin", [-1.9, -0.75, 0.9], 0.55),
+      fleshName = life4Name(S, "Flesh", [-1.5, 0.45, 0.9], 0.55),
+      stoneName = life4Name(S, "Stone", [-0.5, -0.15, 0.9], 0.55),
+      wholeName = life4Name(S, "Mango", [-0.8, -1.0, 0.9], 0.55);
     half.rotation.y = Math.PI;
     mango.add(
       whole,
@@ -692,7 +710,9 @@ SIMS["mango-ripens"] = {
     mango.rotation.z = -0.25;
     mango.position.set(-0.8, 0, 0);
     scene.add(mango, lifeMesh(T, new T.BoxGeometry(6.4, 0.1, 1.4), lifeMat(T, 0x5a3b22), [0.4, -1.1, 0]));
-    S.label("Pigments (drawn, not measured)", [2.6, 1.2, 0], 0.3);
+    life4Name(S, "Stalk", [-1.2, 1.6, 0.9], 0.55);
+    life4Name(S, "Leaf", [0.5, 1.75, 0.9], 0.55);
+    life4Name(S, "Pigments in the skin", [3.0, 1.9, 0], 0.55);
     let day = 2,
       cut = false;
     const draw = () => {
@@ -707,20 +727,25 @@ SIMS["mango-ripens"] = {
       green.position.y = -1.05 + 0.9 * chl;
       yellow.scale.y = 1.8 * car;
       yellow.position.y = -1.05 + 0.9 * car;
+      green.userData.name.position.y = -1.05 + 1.8 * chl + 0.4;
+      yellow.userData.name.position.y = -1.05 + 1.8 * car + 0.4;
+      [skinName, fleshName, stoneName].forEach((t) => (t.visible = cut));
+      wholeName.visible = !cut;
       S.say(
         chl > 0.7
-          ? "A green mango. Green chlorophyll covers the yellow-orange pigments that are already inside. Slide the days on."
+          ? "A green mango: green chlorophyll hides the yellow-orange pigments already inside. Slide the days on. (Bars are drawn, not measured.)"
           : chl > 0.25
-            ? "The green is breaking down, so the yellow-orange shows through. A ripening mango gives off a gas, ethylene, that tells the fruit and the fruits beside it to ripen."
-            : "Ripe. Little green is left, so the yellow-orange pigments (carotenoids) show. Starch has turned to sugar and the flesh is soft.",
+            ? "The green is breaking down, so yellow-orange shows through. Ripening fruit gives off ethylene gas, which tells fruits beside it to ripen."
+            : "Ripe: little green is left, so the yellow-orange carotenoids show. Starch has turned to sugar and the flesh is soft.",
       );
     };
     S.slider("Days ripening", [0, 10, day, 1], "", (v) => ((day = v), draw()));
     S.toggle("Cut it open", false, (on) => ((cut = on), draw()));
-    camera.position.set(0.4, 0.8, 6.2);
-    S.orbit.target.set(0.4, 0, 0);
-    S.orbit.minDistance = 3;
-    S.orbit.maxDistance = 10;
+    camera.position.set(1.0, 1.0, 9.6);
+    S.orbit.target.set(1.0, 0.5, 0);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 13;
+    life4Lift(S);
   },
 };
 
@@ -762,9 +787,8 @@ SIMS["mud-and-phitkari"] = {
       }),
       water = lifeMesh(T, new T.CylinderGeometry(1, 1, H, 32), lifeMat(T, 0x8a6a45, 0.2), [jarX, H / 2, 0]),
       alum = lifeMesh(T, new T.BoxGeometry(0.3, 0.3, 0.3), lifeMat(T, 0xf4f4f0), [jarX + 1.4, H + 0.45, 0]),
-      alumName = S.label("Phitkari", [jarX + 1.4, H + 0.9, 0], 0.3),
-      look = S.label("", [jarX, H + 0.45, 0], 0.34),
-      panel = hb2Panel(S, 6.7, 4);
+      alumName = life4Name(S, "Phitkari", [jarX + 1.4, H + 1, 0], 0.55),
+      look = life4Name(S, "Water: cloudy", [jarX, H + 0.5, 0], 0.55);
     water.material.depthWrite = false;
     scene.add(
       water,
@@ -778,7 +802,12 @@ SIMS["mud-and-phitkari"] = {
       ),
       lifeMesh(T, new T.BoxGeometry(6.2, 0.2, 2.4), lifeMat(T, 0x5a3b22), [0.2, -0.2, 0]),
     );
-    [0.12, 0.45, 0.85].forEach((y, i) => S.label(HB2_DIRT[i].name, [1.2, y, 0.8], 0.26));
+    life4Name(S, "Jar of muddy water", [jarX, -0.55, 1.2], 0.55);
+    [
+      [1.3, 0.15],
+      [2.7, 0.6],
+      [1.3, 1.05],
+    ].forEach(([x, y], i) => life4Name(S, `${HB2_DIRT[i].name} bits`, [x, y, 0.8], 0.55));
     let min = 8,
       phit = false,
       numbers = false;
@@ -806,27 +835,25 @@ SIMS["mud-and-phitkari"] = {
       water.material.opacity = 0.04 + haze * 0.5;
       look.userData.set(haze > 0.5 ? "Water: muddy" : haze > 0.15 ? "Water: cloudy" : "Water: clear");
       alum.visible = alumName.visible = phit;
-      panel.set(
-        numbers
-          ? [`Time: ${min} min`, `Sand on the bottom: ${settled[0]}%`, `Silt: ${settled[1]}%`, `Clay: ${settled[2]}%`]
-          : [],
-      );
       S.say(
-        haze < 0.15
-          ? "The water is clear. But clear is not safe: germs are far too small to see, so the water still needs boiling or purifying."
-          : phit
-            ? "Phitkari cancels the push between clay bits and makes a sticky jelly. The bits stick into lumps that sink. Times here are made up."
-            : "Big sand sinks fast. Fine silt sinks slowly. Tiny clay hardly sinks at all, because its bits push each other apart. Try phitkari.",
+        `${
+          haze < 0.15
+            ? "The water is clear. But clear is not safe: germs are too small to see, so boil or purify it."
+            : phit
+              ? "Phitkari cancels the push between clay bits and makes sticky lumps that sink. (Times are made up.)"
+              : "Big sand sinks fast, fine silt slowly, tiny clay hardly at all: its bits push each other apart. Try phitkari."
+        }${numbers ? ` ${min} min: settled sand ${settled[0]}%, silt ${settled[1]}%, clay ${settled[2]}%.` : ""}`,
       );
     };
     const sl = S.slider("Minutes", [0, 60, min, 1], "", (v) => ((min = v), draw()));
     S.toggle("Add phitkari", false, (on) => ((phit = on), draw()));
     S.buttons([["Shake the jar", () => sl.set(0)]]);
     S.toggle("Show numbers", false, (on) => ((numbers = on), draw()));
-    camera.position.set(0, 2.4, 6.2);
-    S.orbit.target.set(-0.2, 1.8, 0);
-    S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 12;
+    camera.position.set(0, 2.8, 9.0);
+    S.orbit.target.set(0.4, 2.0, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 15;
+    life4Lift(S);
   },
 };
 
@@ -869,8 +896,8 @@ SIMS["compost-pot"] = {
       ),
       slime = lifeMesh(T, new T.CylinderGeometry(0.84, 0.74, 0.5, 24), lifeMat(T, 0x1f2a14, 0.6), [0, 0.3, 0]),
       glass = lifeMesh(T, new T.BoxGeometry(0.2, 1, 0.2), lifeMat(T, 0xe23a3a), [2.2, 0.1, 0]),
-      panel = hb2Panel(S, 5, 3),
-      smell = S.label("", [0.4, -0.15, 1.2], 0.4);
+      smell = life4Name(S, "Smells like the first rain", [0.6, 2.45, 0.6], 0.55),
+      slimeName = life4Name(S, "Sour slime", [-2.5, -0.2, 0.6], 0.55);
     // the pot, with the front cut away so the inside shows
     scene.add(
       lifeMesh(
@@ -889,7 +916,14 @@ SIMS["compost-pot"] = {
       slime,
       glass,
     );
-    S.label("Warmth", [2.2, 1.75, 0], 0.3);
+    [
+      ["Green scraps", 1.85],
+      ["Dry browns", 1.35],
+      ["Air bubbles", 0.85],
+      ["Microbes", 0.35],
+    ].forEach(([name, y]) => life4Name(S, name, [-2.5, y, 0.6], 0.55));
+    life4Name(S, "Pot", [0, 1.8, 0.6], 0.55);
+    life4Name(S, "Thermometer", [2.3, 1.75, 0], 0.55);
     const tones = [0xe8a23a, 0x8cc04a, 0xd9c24a, 0xc9552b].map((c) => new T.Color(c));
     bits.forEach((b, i) => greens.setColorAt(i, tones[i % 4]));
     greens.instanceColor.needsUpdate = true;
@@ -922,29 +956,25 @@ SIMS["compost-pot"] = {
       });
       [greens, browns, airMesh].forEach((m) => (m.instanceMatrix.needsUpdate = true));
       microbes.material.color.set(good ? 0xffe14a : 0xb36bd6);
-      slime.visible = !good;
+      slime.visible = slimeName.visible = !good;
       glass.scale.y = 0.1 + 0.9 * (good ? work : work * 0.5);
       glass.position.y = 0.05 + glass.scale.y / 2;
       smell.userData.set(good ? "Smells like the first rain" : "Smells sour and bad");
-      panel.set([
-        `Air: ${good ? "enough" : "too little"}`,
-        `Microbes: ${good ? "using air" : "no air"}`,
-        `Work: ${work > 0.6 ? "fast" : work > 0.3 ? "medium" : "slow"}`,
-      ]);
       S.say(
         !good
-          ? "Too many wet greens and not enough air. Microbes that live without air take over, and they make a sour smell. Add dry browns or stir."
+          ? "Too many wet greens, too little air. Microbes that live without air take over and make a sour smell. Add dry browns or stir."
           : share > 0.85
-            ? "Lots of air, but too dry. Microbes need a little wetness too. Add some greens."
-            : "Dry browns make air gaps, and stirring adds more. Microbes that use air work fast. A small pot stays only a little warm; big heaps get hot.",
+            ? "Lots of air, but too dry: microbes need a little wetness too. Add some greens."
+            : `Dry browns make air gaps, stirring adds more. Microbes that use air work ${work > 0.6 ? "fast" : work > 0.3 ? "at medium speed" : "slowly"}. A small pot stays only a little warm.`,
       );
     };
     S.slider("Browns (dry)", [10, 90, share * 100, 5], "%", (v) => ((share = v / 100), draw()));
     S.slider("Stirs a week", [0, 7, stirs, 1], "", (v) => ((stirs = v), draw()));
-    camera.position.set(0, 2, 4.6);
-    S.orbit.target.set(0.6, 0.9, 0);
-    S.orbit.minDistance = 3;
-    S.orbit.maxDistance = 10;
+    camera.position.set(0.4, 2.4, 7.2);
+    S.orbit.target.set(0.4, 1.0, 0);
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 12;
+    life4Lift(S);
   },
 };
 
@@ -971,9 +1001,9 @@ SIMS["smog-lid"] = {
         HB2_SMOKE.lid / 2,
         0,
       ]),
-      lidName = S.label("Warm air lid", [-2.3, HB2_SMOKE.lid + 0.3, 1.3], 0.3),
-      coldName = S.label("Cold air", [-2.3, 0.75, 1.3], 0.3),
-      air = S.label("", [0, 3.9, 0], 0.42),
+      lidName = life4Name(S, "Warm air lid", [2.7, HB2_SMOKE.lid + 0.45, 1.3], 0.55),
+      coldName = life4Name(S, "Cold air", [2.7, 1.05, 1.3], 0.55),
+      air = life4Name(S, "Air: fairly clear", [0, 3.9, 0], 0.6),
       sources = [
         [-1.8, 1.45],
         [0, 1.25],
@@ -992,7 +1022,11 @@ SIMS["smog-lid"] = {
       scene.add(lifeMesh(T, new T.CylinderGeometry(0.07, 0.09, 0.5, 8), lifeMat(T, 0x5b4a3a), [x, y - 0.1, -0.2])),
     );
     scene.add(lifeMesh(T, new T.BoxGeometry(2.4, 0.02, 0.6), lifeMat(T, 0x2f3238), [2.1, 0.01, 0.4]));
-    S.label("Same chimneys and traffic every day", [0, -0.45, 1.4], 0.34);
+    life4Name(S, "Chimney", [-1.8, 2.05, 0.3], 0.55);
+    life4Name(S, "Chimney", [0, 1.85, 0.3], 0.55);
+    life4Name(S, "Buildings", [-3.2, 0.5, 0.5], 0.55);
+    life4Name(S, "Road with cars", [2.1, 0.3, 1.5], 0.55);
+    life4Name(S, "Smoke (grey dots)", [-1.0, 3.1, 0], 0.55);
     let on = true,
       wind = 1,
       acc = 0,
@@ -1037,10 +1071,10 @@ SIMS["smog-lid"] = {
         on
           ? windy
             ? "Wind pushes the smoke sideways, out of the city. Even under a lid, a good wind clears the air."
-            : "On still winter nights, warm air can sit like a lid over cold air (an inversion). The smoke cannot rise, so it builds up. This is why north India's air is worst in winter."
+            : "On still winter nights warm air can sit like a lid on cold air (an inversion). Smoke cannot rise, so it builds up: north India's winter smog."
           : windy
-            ? "Wind and rising air carry the smoke away. It is spread thin, not destroyed. Not to scale."
-            : "Warm smoke rises and spreads out high up. The air stays fairly clear. It is spread thin, not destroyed.",
+            ? "Wind and rising air carry the smoke away: spread thin, not destroyed. (Not to scale.)"
+            : "Warm smoke rises and spreads out high up, so the air stays fairly clear. It is spread thin, not destroyed.",
       );
     };
     const after = () => (S.calm ? run(20) : show());
@@ -1070,9 +1104,10 @@ SIMS["smog-lid"] = {
       pts.geometry.attributes.position.needsUpdate = true;
       show();
     });
-    camera.position.set(0, 3.6, 6.8);
-    S.orbit.target.set(0, 1.5, 0);
-    S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 12;
+    camera.position.set(0, 3.8, 9.6);
+    S.orbit.target.set(0, 2.0, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 15;
+    life4Lift(S);
   },
 };
