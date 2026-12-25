@@ -1178,7 +1178,8 @@ function tutVoiceTap(b) {
   b.previousElementSibling.textContent = tutVoiceSay();
 }
 // the button on a unit's page
-function fxTutor(u, focus = null) {
+// `cards` is given when IAm teaches something that is not a unit (a lesson made from the family's notes)
+function fxTutor(u, focus = null, cards = null) {
   if (!fxTutorOn()) {
     toast("IAm's lessons use AI Tutor credits. Top them up here.", 5000);
     fxClose();
@@ -1187,8 +1188,8 @@ function fxTutor(u, focus = null) {
   const M = tutSt().units[u.id],
     d = tutDialog();
   FXU = u;
-  FXALL = FXALL?.sections && FXU === u ? FXALL : fxCards(u);
-  TUT = { u, flow: tutFlow(u), chat: [], txt: {}, focus };
+  FXALL = cards || (FXALL?.sections && FXU === u ? FXALL : fxCards(u));
+  TUT = { u, flow: cards ? { main: cards.sections, opt: [] } : tutFlow(u), chat: [], txt: {}, focus };
   d.querySelector(".tutboard").hidden = true;
   delete d.querySelector(".tutboard").dataset.key;
   d.querySelector(".fxmsgs").dataset.up = "0";

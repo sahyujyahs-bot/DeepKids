@@ -407,7 +407,7 @@ async function myBooksLessons(book) {
     who = mbWho(book),
     opts = { modelTier: "default", cache: false, purpose: "DeepKids AI writes lessons from your notes." };
   const out = await mbAsk(
-    `The material below is a family's own notes or study material for ${who}. List the lessons it holds: one per subtopic, at most ${MB_MAX_LESSONS}, in its order. Only use what it teaches.
+    `The material below is a family's own notes or study material for ${who}. List the lessons it holds: one per subtopic, at most ${MB_MAX_LESSONS}, in its order. Every part of the material must fall in exactly one lesson, so nothing is left out. Only use what it teaches.
 For each, "with" lists the keys of the lessons below that it belongs with (the same topic), or [] if none fit. Only tag ones that truly fit.
 Lessons planned for this child (key = label):
 ${invContext()}
@@ -467,16 +467,21 @@ Return JSON only: {"lessons":[{"title":"short, plain","pages":"which part","summ
   toast(`${book.lessons.length} lessons made from ${title}. Add them to the plan, or open one to start.`, 6000);
 }
 function mbPackPrompt(l, who, title) {
-  return `From the material below, "${title}", write one lesson for ${who}, on this part only: "${l.title}" (${l.pages || ""}). Use what the book says; explain it plainly for the parent and the child; no poetry.
+  return `From the material below, "${title}", write one lesson for ${who}, on this part only: "${l.title}" (${l.pages || ""}). Use what the material says; explain it plainly for the parent and the child; no poetry.
+KEEP ALL OF IT: every fact, term, name, number, example, formula and step the material gives on this part must appear in the lesson (in the days, words and questions), so a child who learns from this lesson misses nothing their class taught and can answer any exam question on it. List each separate point in "kept", in short plain words.
+If the material says something wrong, do not teach the wrong version: teach the right one, kindly, and list it in "fixed". You may add what the child needs to understand it (what the material left out): list those in "added". Never drop a point of theirs to make room.
 Return JSON only, in this shape:
 {"title":"${l.title}","summary":"2-3 sentences","goals":["By the end your child can …" (2 to 4)],
 "words":[["word","plain meaning"]] (5 to 10),
 "days":[{"n":1,"title":"…","goal":"…","steps":[{"kind":"warmup|read|talk|do|act|think|check|review","title":"…","mins":5,"do":"what the parent does and says, with the pages to read"}]}] (2 to 4 days, about 30 minutes each),
 "worksheets":[{"id":"ws1","tier":"core","title":"…","day":2,"sections":[["A. …",[{"t":"mcq","p":"question","opts":["…","…","…"],"a":0},{"t":"fill","p":"sentence with ____","a":["answer"]}]]]}] (one worksheet, 6 to 10 questions),
 "activities":[{"id":"a1","title":"…","day":1,"mins":15,"need":["…"],"steps":["…"]}] (0 to 2, using things at home),
+"kept":["each point of the material on this part, short"],
+"fixed":[{"said":"what the material says","right":"what is right","why":"one plain sentence"}] (only real mistakes, else []),
+"added":["a point you added that the material lacked"] (0 to 8),
 "voices":[{"who":"a real person or group","status":"accepted|debated|minority|rejected","idea":"their view","then":"how it was received back then","now":"where it stands today","ask":"a question for the child"}] (2 or 3),
 "check":[{"q":"question","a":"answer"}] (6 to 10 questions covering the whole lesson)}
-Other voices: choose people or groups whose work or way of knowing the mainstream, often western and male-led, ignored, dismissed or credited late (women, Indian and other non-western traditions, farmers, healers, people without money or schooling), and honest dissent that is still argued. Say plainly where each stands today. Use only real people and views you are sure of; if unsure of a name, describe the group ("midwives in many villages") instead.`;
+Other voices: choose people or groups whose work or way of knowing the mainstream, often western and male-led, ignored, dismissed or credited late (women, Indian knowledge traditions such as the Vedic, Ayurvedic, Jain and Buddhist, other non-western traditions, tribal and village knowledge, farmers, healers, people without money or schooling); for a tradition say what it held, and plainly where modern evidence agrees, differs or has not yet tested it, neither dismissing nor over-claiming, and honest dissent that is still argued. Say plainly where each stands today. Use only real people and views you are sure of; if unsure of a name, describe the group ("midwives in many villages") instead.`;
 }
 // keep only well-formed parts of the AI's lesson, so every screen can rely on them
 function mbPack(p, l) {
@@ -548,6 +553,12 @@ function mbPack(p, l) {
         need: arr(a.need).map(str).filter(Boolean),
         steps: arr(a.steps).map(str).filter(Boolean),
       })),
+    kept: arr(p.kept).map(str).filter(Boolean).slice(0, 60),
+    fixed: arr(p.fixed)
+      .filter((x) => str(x?.said) && str(x?.right))
+      .slice(0, 12)
+      .map((x) => ({ said: str(x.said), right: str(x.right), why: str(x.why) })),
+    added: arr(p.added).map(str).filter(Boolean).slice(0, 8),
     voices: arr(p.voices)
       .filter((v) => str(v?.who) && str(v?.idea))
       .slice(0, 3)
@@ -581,7 +592,102 @@ function myBookRemove(id) {
 }
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
+// what a lesson keeps of the family's notes, what it corrected, and what it added
+function mbLessonNotes(u) {
+  const P = u.c.p,
+    list = (L) => `<ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`,
+    id = (n) => `ml-${u.k}-${n}`;
+  return (
+    (P.kept?.length
+      ? fold(
+          id("kept"),
+          "Everything from your notes",
+          P.kept.length,
+          `<p class="xs muted">Every point of yours is in this lesson.</p>${list(P.kept)}`,
+        )
+      : "") +
+    (P.fixed?.length
+      ? fold(
+          id("fixed"),
+          "Corrected",
+          P.fixed.length,
+          P.fixed
+            .map(
+              (x) =>
+                `<p><s>${esc(x.said)}</s><br><b>${esc(x.right)}</b>${x.why ? `<br><span class="xs muted">${esc(x.why)}</span>` : ""}</p>`,
+            )
+            .join(""),
+          true,
+        )
+      : "") +
+    (P.added?.length ? fold(id("added"), "Added by DeepKids", P.added.length, list(P.added)) : "")
+  );
+}
+// the DeepKids units that match a lesson's topic, under the lesson
+function mbLessonUnits(u) {
+  const b = mbBook(u.k.split("|")[1]),
+    L = topicHits([u.title, ...(b?.topics || [])].join(" "), 1, 12)
+      .filter((x) => x.k.startsWith("unit|"))
+      .slice(0, 5)
+      .map((x) => ({ id: x.k.slice(5) }));
+  return L.length
+    ? `<section class="card fxnew"><span class="eyebrow">Units on this topic</span>${fxUnitBtns(L)}</section>`
+    : "";
+}
+// IAm teaches a lesson the way he teaches a unit: each part of the lesson is a part of his Main flow, in order, so the
+// child's own notes, the corrections and the questions are all taught
+function mbTeach(u) {
+  const P = u.c.p,
+    sec = [],
+    cards = [],
+    part = (id, title, say) => {
+      const L = say.filter(Boolean);
+      if (!L.length) return;
+      sec.push({ id, title, emoji: "📎", kind: "mine", mins: Math.max(3, L.length * 2), n: L.length });
+      L.forEach((s, i) => cards.push({ key: `${id}.${i}`, sec: id, html: `<p>${esc(s)}</p>`, say: s }));
+    },
+    chunks = (L, n) => Array.from({ length: Math.ceil(L.length / n) }, (_, i) => L.slice(i * n, i * n + n));
+  part("o", "What this lesson is about", [P.summary, ...(P.goals || [])]);
+  P.days.forEach((d, i) =>
+    part("d" + i, `Part ${i + 1}: ${d.title}`, [d.goal, ...d.steps.map((s) => `${s.title}. ${s.do}`)]),
+  );
+  part("w", "Key words", [(P.words || []).map(([w, m]) => `${w}: ${m}`).join(". ")]);
+  part(
+    "k",
+    "Everything from your notes",
+    chunks(P.kept || [], 6).map((c) => c.join(". ")),
+  );
+  part(
+    "f",
+    "Where the notes were wrong",
+    (P.fixed || []).map((x) => `The notes say: ${x.said}. The right answer: ${x.right}. ${x.why}`),
+  );
+  part(
+    "v",
+    "Other voices",
+    (P.voices || []).map(
+      (v) => `${v.who} (${VST[v.status] || v.status}): ${v.idea} Back then: ${v.then} Today: ${v.now} Ask: ${v.ask}`,
+    ),
+  );
+  part(
+    "q",
+    "Check what you know",
+    P.check.map((c) => `Question: ${c.q} Answer: ${c.a}`),
+  );
+  cards.sections = sec;
+  const unit = {
+    id: "mine:" + u.k,
+    title: u.title,
+    summary: {
+      text: `${P.summary} This lesson was made from the family's own class notes. Every point under "Everything from your notes" is something the class taught, so teach all of them: the child must not miss one in an exam. Where the notes were wrong, say kindly what is right. Added points are extra help.`,
+    },
+  };
+  fxTutor(unit, null, cards);
+}
 Object.assign(ACT, {
+  mbteach(b) {
+    mbTeach(unitBy(b.dataset.k));
+  },
   mbmake(b, e, a, k) {
     myBooksAdd();
   },
