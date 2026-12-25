@@ -169,7 +169,7 @@
     async function callAI(input,opts={}){const imgs=[];for(const b of (opts.images||[]).slice(0,8)){const s=await shrink(b,1568,.85);imgs.push({media_type:s.type&&s.type.startsWith("image/")?s.type:"image/jpeg",data:await toB64(s)})}
       const docs=[];for(const b of (opts.docs||[]).slice(0,2))docs.push({media_type:"application/pdf",data:await toB64(b)});
       const tutorCall=opts.log?.kind==="tutor";
-      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log,stream:!!opts.onText&&tutorCall};
+      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log,json:!!opts.json,stream:!!opts.onText&&tutorCall};
       let r;try{r=await fetch(C.functionsUrl||(C.supabaseUrl+"/functions/v1/claude"),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body),signal:opts.signal})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
       /* a lesson reply arrives as lines while it is written: {"d":words}, then {"done":true,...} or {"error":{...}} */
       if(r.ok&&(r.headers.get("content-type")||"").includes("ndjson")){let acc="",buf="",fin=null;const rd=r.body.getReader(),dec=new TextDecoder();
@@ -293,11 +293,18 @@
       ${plus.prices.map((p,i)=>`<button class="plan" data-i="${i}"><span>${per(p)}${monthly(p)}</span><span>${inr(p.inr)}</span></button>`).join("")}
       <p id="dkPayMsg" style="color:#c8402f"></p>
       <p style="font-size:13px">Renews automatically (card or UPI AutoPay) until you cancel. You can cancel any time in Settings, then Plan and subscription. AI help (IAm, checking photos) is an extra you top up as you need it. <a href="/terms" target="_blank" rel="noopener">Terms</a> · <a href="/privacy" target="_blank" rel="noopener">Privacy</a></p>
-      <button class="out" id="dkOut">Log out</button></div></div>`;
+      <button class="out" id="dkCopy">Save a copy of our data</button> <button class="out" id="dkOut">Log out</button></div></div>`;
+    $("#dkCopy").onclick=async e=>{const b=e.target;b.disabled=true;b.textContent="Packing…";let say="Saved. You can bring it back in Settings, Your data.";try{await saveCopy()}catch(x){say="Couldn't make the copy just now. Try again."}b.disabled=false;b.textContent="Save a copy of our data";$("#dkPayMsg").textContent=say};
     $("#dkOut").onclick=async()=>{await sb.auth.signOut();location.reload()};
     document.querySelectorAll(".plan").forEach(b=>b.onclick=async()=>{b.disabled=true;let ok=false,checking=false;
       try{ok=await subscribe(plus.prices[+b.dataset.i].months)}catch(e){checking=e?.code==="paid_unconfirmed";console.warn("pay",e)}
       if(ok){location.reload();return}b.disabled=false;$("#dkPayMsg").textContent=checking?"We're checking your payment. Wait a minute and open the app again.":"We didn't get a payment. If your bank shows one, we're checking it: open the app again in a few minutes."})})}
+
+  // everything the family has, as the one file that "Bring in a copy" reads (dataImport in app/src/js/05-storage.js), for when the app itself is waiting for a plan
+  async function saveCopy(){const {data:rows,error}=await sb.from("docs").select("path,data").like("path","data/users/"+uid+"/acct_%");if(error)throw error;
+    const state=rows.map(r=>r.data).filter(d=>d?.setup).sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0))[0];if(!state)throw err("not_found");
+    const photos={};for(const w of state.work||[])if(String(w.id).startsWith(uid+"/")){const {data}=await sb.storage.from("uploads").download(w.id);if(data)photos[w.id]=await toB64(data)}
+    const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({app:"DeepKids",v:1,exported:new Date().toISOString(),state,photos})],{type:"application/json"}));a.download="DeepKids "+new Date().toISOString().slice(0,10)+".json";a.click()}
 
   /* ---------- service worker: serves /_blob/ photos from private storage, caches the app ---------- */
   async function startSW(){if(!("serviceWorker" in navigator)||T)return;if(GUEST){navigator.serviceWorker.register("/sw.js").catch(()=>{});return}try{

@@ -135,6 +135,8 @@ function stepDay(s, d) {
   S.step = { date: today, k: { ...k, [s]: d > 0 ? [...L, nx.k] : L.slice(0, -1) } };
   return true;
 }
+// what the family puts first comes first today too, not after a lesson Shuffle brought in earlier
+const stepEnd = (s) => S.step && delete S.step.k[s];
 // one button with two sides: back a step, and shuffle
 const shufBtn = (act, back, data = "") =>
   `<span class="shufcap"><button data-act="${act}" data-d="-1" ${data} aria-label="Shuffle back one step" title="Back one step" ${back ? "" : "disabled"}>${icon("back")}</button><button data-act="${act}" data-d="1" ${data}>${icon("shuffle")}Shuffle</button></span>`;

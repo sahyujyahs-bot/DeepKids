@@ -82,6 +82,11 @@ async function openAccount(acct, name) {
     const ls = lsGet(LSK());
     if (ls) local = JSON.parse(ls);
   } catch (e) {}
+  // with no family kept here, the copies it is compared with say nothing: what they hold was not removed, it was never here
+  [LSK_BASE(), LSK_SENT()].forEach((k) => {
+    delete noRoom[k];
+    if (!local?.setup) lsDel(k);
+  });
   // the first Google sign-in after using the app without one keeps the family made as a guest
   if (!local && acct.startsWith("g") && acct !== "guest") {
     const gs = lsGet(LSK_GUEST);
@@ -134,7 +139,6 @@ async function openAccount(acct, name) {
         older = !known.adopted && !hasOwn && acct.startsWith("g") ? await olderFamilies(acct) : [];
       if (local) local = S; // with what was done while the account was opening
       let m = joinFamily(agreedOn(remote), local, remote?.setup !== undefined ? remote : null);
-      if (remote) baseKeep(JSON.stringify(remote)); // joined now: joining it again must change nothing
       const more = [legacy, ...older]
         .filter((x) => x?.setup)
         .sort((a, b) => JSON.stringify(b).length - JSON.stringify(a).length);
@@ -143,15 +147,17 @@ async function openAccount(acct, name) {
       if (m) {
         S = { ...fresh(), ...m };
         ob = null;
-        keepHere(); // with the base above: closed now, the next opening must not take the account's news for things removed here
+        keepHere();
       }
+      if (remote) copySet(LSK_BASE(), JSON.stringify(remote)); // joined now: joining it again must change nothing
       if (name && !S.parent?.name) S.parent = { ...(S.parent || {}), name };
       S.acct = acct;
       S.updatedAt = older.length ? Date.now() : Math.max(S.updatedAt || 0, 1);
       store = mine;
       opening = null;
-      await writeNow(snap);
-      await DBR.doc("data/users/" + UIDR + "/session").set({ acct, at: Date.now(), migrated: true, adopted: true });
+      // the older families are marked as brought in only once they are in this account
+      if (await writeNow(snap))
+        await DBR.doc("data/users/" + UIDR + "/session").set({ acct, at: Date.now(), migrated: true, adopted: true });
       // news from another device: read again in turn with the saving, as this answer may already be older than what was sent since
       unsub = mine.onSnapshot(
         (s) => s.exists && (!s.at || atOf(s) !== seenAt) && writeNow(),
@@ -238,12 +244,23 @@ let lastSaved = 0,
   opening = null, // the account being opened, until it is joined with what is on this device
   seenAt = ""; // when the account's copy this device last read or wrote was written
 const atOf = (snap) => (snap.at ? new Date(snap.at).toISOString() : "");
-function baseGet() {
+// The copies the family here is compared with (LSK_BASE, LSK_SENT) must never be newer than the family kept beside them: what
+// is missing here would look removed, and go from the account too. So when the phone has no room for the family as it is now,
+// they stay as they were with it, and the newer ones are held here only while the app is open
+const noRoom = {};
+let roomHere = true; // whether the family as it is now is kept on this phone
+const copyGet = (k) => {
   try {
-    return JSON.parse(lsGet(LSK_BASE()));
+    return JSON.parse(noRoom[k] ?? lsGet(k));
   } catch (e) {
     return null;
   }
+};
+function copySet(k, json) {
+  noRoom[k] = json;
+  if (!roomHere) return;
+  if (!json || !lsSet(k, json)) lsDel(k);
+  if (!json || lsGet(k)) delete noRoom[k];
 }
 // the copy on this phone; a phone with no room left says so, once each time the app is open
 let roomTold = false;
@@ -251,9 +268,19 @@ function keepHere() {
   if (VISIT) return;
   _answersBy = null;
   const body = JSON.stringify(keptS());
-  if (lsSet(LSK(), body)) return;
-  [LSK_BASE(), LSK_SENT()].forEach(lsDel); // the family itself comes before the copies it is compared with
-  if (lsSet(LSK(), body) || roomTold) return;
+  roomHere = lsSet(LSK(), body);
+  if (!roomHere) {
+    // the family itself comes before the copies it is compared with
+    const were = [LSK_BASE(), LSK_SENT()].map((k) => [k, lsGet(k)]);
+    were.forEach(([k]) => lsDel(k));
+    roomHere = lsSet(LSK(), body);
+    were.forEach(([k, v]) => {
+      noRoom[k] ??= v || "";
+      if (!roomHere && v) lsSet(k, v);
+    });
+  }
+  if (roomHere) Object.keys(noRoom).forEach((k) => copySet(k, noRoom[k]));
+  if (roomHere || roomTold) return;
   roomTold = true;
   toast(
     store
@@ -262,28 +289,16 @@ function keepHere() {
     9000,
   );
 }
-function baseKeep(json) {
-  if (!lsSet(LSK_BASE(), json)) lsDel(LSK_BASE()); // no room: better no base than an old one
-}
 // What this device sent waits here until the account has answered. The answer can be lost on the way, or the app closed first,
 // so each device leaves its mark in what it sends (S.marks): when the account's copy carries the mark of one of these, that one
 // did arrive, and both sides agree on it
 const LSK_SENT = () => LSK_BASE() + "-sent";
 const deviceId = () => lsGet("dk-device") || (lsSet("dk-device", newId()), lsGet("dk-device") || "one");
-function sentList() {
-  try {
-    return JSON.parse(lsGet(LSK_SENT())) || [];
-  } catch (e) {
-    return [];
-  }
-}
-// the newest few; with no room for them, only the last one, or none
-const sentKeep = (list) =>
-  lsSet(LSK_SENT(), JSON.stringify(list.slice(-3))) ||
-  lsSet(LSK_SENT(), JSON.stringify(list.slice(-1))) ||
-  lsDel(LSK_SENT());
+const sentList = () => copyGet(LSK_SENT()) || [];
+// the newest few
+const sentKeep = (list) => copySet(LSK_SENT(), JSON.stringify(list.slice(-3)));
 function agreedOn(r) {
-  const base = baseGet(),
+  const base = copyGet(LSK_BASE()),
     mark = (c) => c?.marks?.[deviceId()];
   return mark(base) === mark(r) ? base : sentList().find((c) => mark(c) === mark(r)) || base;
 }
@@ -292,12 +307,12 @@ function takeIn(r) {
   if (r.setup === undefined) return !sameData(r, S);
   const m = joinFamily(agreedOn(r), S, r),
     news = !sameData(m, S);
-  baseKeep(JSON.stringify(r));
   if (news) {
     S = { ...fresh(), ...m };
     keepHere();
-    render();
   }
+  copySet(LSK_BASE(), JSON.stringify(r));
+  if (news) render();
   return !sameData(m, r);
 }
 // Every save to the account goes through here, one at a time. It reads the account first, so another device's work is joined
@@ -321,8 +336,8 @@ function writeNow(known) {
       await to.set(JSON.parse(body), { at, was: snap.at || "" });
       if (store !== to) return;
       seenAt = at;
-      baseKeep(body);
-      lsDel(LSK_SENT());
+      copySet(LSK_BASE(), body);
+      copySet(LSK_SENT(), "");
     },
     p = saving
       .then(async () => {
@@ -483,7 +498,10 @@ async function dataImport(file) {
       const Z = readZip(await file.arrayBuffer());
       data = JSON.parse(new TextDecoder().decode(Z["deepkids-data.json"]));
       for (const k in Z) if (k.startsWith("photos/")) photos[decodeURIComponent(k.slice(7))] = Z[k];
-    } else data = JSON.parse(await file.text());
+    } else {
+      data = JSON.parse(await file.text());
+      for (const k in data.photos) photos[k] = Uint8Array.from(atob(data.photos[k]), (c) => c.charCodeAt(0));
+    }
   } catch (e) {
     toast("That isn't a DeepKids file");
     return;

@@ -1166,6 +1166,7 @@ Object.assign(ACT, {
   },
   qnext(b, e, a, k) {
     const s = b.dataset.s;
+    stepEnd(s);
     S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
     S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
     sfx("ok");

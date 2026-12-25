@@ -1,6 +1,7 @@
 /* Nothing a family does is lost, whatever the connection does. Runs the app's own saving and joining code (05-storage.js,
    05-join.js) for up to three pretend devices on one account, in pretend time: each story is a random run of work, removals,
-   closing and opening, no internet, slow internet, and answers that never come back. At the end every device and the account
+   closing and opening, no internet, slow internet, answers that never come back, and (every fifth story) a phone with no room
+   left for the family, which then lives in the account only. At the end every device and the account
    must hold all of it, each minute counted once, and what was removed must stay removed.
    node synckeep.js [stories]      a story that fails prints its number and what happened; node synckeep.js 1 <number> runs it alone */
 const fs = require("fs"),
@@ -14,10 +15,13 @@ const read = (f) => fs.readFileSync(path.join(__dirname, "../src/js", f), "utf8"
   };
 const CODE = [
   read("05-join.js"),
-  ...["baseGet", "baseKeep", "sentList", "agreedOn", "openAccount", "keepHere", "takeIn", "writeNow", "save"].map((n) =>
+  ...["copySet", "agreedOn", "openAccount", "keepHere", "takeIn", "writeNow", "save"].map((n) =>
     need(new RegExp(`^(async )?function ${n}\\([^]*?^}`, "m")),
   ),
-  ...["atOf", "LSK_SENT", "deviceId", "sentKeep"].map((n) => need(new RegExp(`^const ${n} = [^;]*;`, "m"))),
+  ...["atOf", "LSK_SENT", "deviceId", "sentList", "sentKeep", "noRoom"].map((n) =>
+    need(new RegExp(`^const ${n} = [^;]*;`, "m")),
+  ),
+  need(/^const copyGet = [^]*?^};/m),
 ].join("\n");
 const copy = (v) => JSON.parse(JSON.stringify(v)),
   START = 1e12,
@@ -55,7 +59,7 @@ async function story(seed) {
     trail = [];
   const device = (name) => {
     const ls = {},
-      D = { name, net: "ok", life: 0 };
+      D = { name, net: "ok", life: 0, full: false };
     D.open = () => {
       const life = ++D.life,
         closed = () => life !== D.life;
@@ -106,14 +110,22 @@ async function story(seed) {
       };
       D.run = vm.createContext({
         ...{ ACC: "g1", UIDR: "u1", VISIT: false, S: null, store: null, opening: null, unsub: null, ob: null, ui: {} },
-        ...{ seenAt: "", saveTimer: 0, saving: Promise.resolve(), lastSaved: 0, syncMode: "", roomTold: false },
+        ...{
+          seenAt: "",
+          saveTimer: 0,
+          saving: Promise.resolve(),
+          lastSaved: 0,
+          syncMode: "",
+          roomTold: false,
+          roomHere: true,
+        },
         ...{ _answersBy: null, _unitIdx: null, TUTOR_KEEP: 9, LSK_GUEST: "guest", navigator: { onLine: true } },
         rank: { none: 0, learning: 1, completed: 2, mastered: 3 },
         console: { warn() {} },
         LSK: () => "family",
         LSK_BASE: () => "base",
         lsGet: (k) => ls[k] ?? null,
-        lsSet: (k, v) => ((ls[k] = v), true),
+        lsSet: (k, v) => !(D.full && k === "family") && ((ls[k] = v), true),
         lsDel: (k) => delete ls[k],
         fresh: empty,
         newId: () => "id-" + name,
@@ -147,16 +159,21 @@ async function story(seed) {
   const all = ["phone", "laptop", "tablet"].slice(0, 1 + (seed % 3)).map(device),
     has = new Set(),
     gone = new Set(),
-    pace = seed % 2 ? 3000 : 30000;
+    pace = seed % 2 ? 3000 : 30000,
+    tight = seed % 5 === 0;
   let minutes = 0;
   await until(now + 2000);
   for (let i = 0; i < 14; i++) {
     const D = pick(all),
       what = r();
-    if (what < 0.25) {
+    if (what < 0.25 && tight) {
+      D.full = !D.full;
+      trail.push(`${D.name} ${D.full ? "has no room left" : "has room again"}`);
+    } else if (what < 0.25) {
       D.net = pick(NETS);
       trail.push(`${D.name}'s internet: ${D.net}`);
     } else if (what < 0.33) {
+      if (tight) await until(now + 10000); // with no room and closed before it is sent, there is nowhere it could be
       D.open();
       trail.push(D.name + " closed and opened");
     } else if (what < 0.42 && has.size) {
@@ -186,7 +203,9 @@ async function story(seed) {
       mins = s.fx.time.t?.a || 0;
     if (lost.length) wrong.push(`${where} lost ${lost}`);
     if (back.length) wrong.push(`${where} has ${back} again`);
-    if (mins !== minutes) wrong.push(`${where} counts ${mins} minutes, not ${minutes}`);
+    // a phone that fills up in the middle of sending may count that one minute twice, but never loses one
+    if (tight ? mins < minutes || mins > minutes + 120 : mins !== minutes)
+      wrong.push(`${where} counts ${mins} minutes, not ${minutes}`);
   });
   return wrong.length ? `story ${seed}: ${wrong.join("; ")}\n    ${trail.join("; ")}` : "";
 }

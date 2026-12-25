@@ -90,7 +90,7 @@ Deno.serve(async (req) => {
     if (!inv) return reply(req, 403, { code: "not_granted", message: "DeepKids is invite-only for now." });
   }
 
-  let body: { input?: string | Turn[]; context?: string; purpose?: string; stream?: boolean; images?: Img[]; docs?: Img[]; tier?: string; log?: { kind?: string; question?: string; place?: string } };
+  let body: { input?: string | Turn[]; context?: string; purpose?: string; stream?: boolean; json?: boolean; images?: Img[]; docs?: Img[]; tier?: string; log?: { kind?: string; question?: string; place?: string } };
   try { body = await req.json(); } catch { return reply(req, 400, { code: "bad_request", message: "Bad JSON" }); }
   const tutor = body.log?.kind === "tutor";
 
@@ -199,8 +199,9 @@ Deno.serve(async (req) => {
       const refused = msg.stop_reason === "refusal",
         text = refused ? "" : msg.content.filter((b) => b.type === "text").map((b) => (b as { text: string }).text).join("\n").trim(),
         done = { refused, text, truncated: msg.stop_reason === "max_tokens", model: msg.model };
-      // no answer, no charge
-      if (!text) { await giveBack(); return { ...done, credits }; }
+      // no answer, no charge; nor for one that was cut off or garbled when the app asked for JSON, as it can do nothing with it
+      const unusable = !!text && body.json === true && extractJson(text) === null;
+      if (!text || unusable) { await giveBack(); return { ...done, text: "", unusable, credits }; }
       // the credit taken up front covers a typical answer; a costlier one takes the rest now
       if (tutor) {
         const { data: left } = await admin.rpc("charge_tutor", { p_user: user.id, p_amt: costIn(msg.model, inTok, outTok) });
@@ -213,7 +214,7 @@ Deno.serve(async (req) => {
       // IAm conversations are kept for the family (and as totals for DeepKids); a failure to save never stops the answer
       if ((body.log?.kind === "iam" || tutor) && body.log?.question)
         await admin.from("iam_chats").insert({ user_id: user.id, place: String(body.log.place ?? "").slice(0, 200), question: String(body.log.question).slice(0, 2000), answer: text.slice(0, 8000) }).then(() => {}, () => {});
-      return { ...done, credits };
+      return { ...done, unusable, credits };
     };
     // IAm's lessons ask for a stream: the words go out as they are written, so he can start talking at once
     if (body.stream && tutor) {
@@ -234,6 +235,7 @@ Deno.serve(async (req) => {
     }
     const r = await settle(await answer());
     if (r.refused) return reply(req, 422, { code: "refused", message: "Claude couldn't help with that one, so no credits were used. Try wording it differently.", credits: r.credits });
+    if (r.unusable) return reply(req, 422, { code: "invalid_json", message: "The answer came back incomplete, so no credits were used. Try again, with a little less in it.", credits: r.credits });
     return reply(req, 200, { text: r.text, json: extractJson(r.text), truncated: r.truncated, model: r.model, credits: r.credits });
   } catch (e) {
     await giveBack();

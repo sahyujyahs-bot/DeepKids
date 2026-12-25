@@ -20,5 +20,5 @@
 
 - Made by DeepKids. Shop: https://www.deepkids.in/
 - Ages: 6 to 10. Boards: NCERT (CBSE), Cambridge Primary, NIOS; Waldorf-style teaching is supported as a way of teaching.
-- Subjects: Maths, English, Hindi, Science. DeepKids' own topic units are most complete in Science; Maths is growing.
+- Subjects: Science on DeepKids' own track; Maths and Science on the NCERT, Cambridge Primary and NIOS tracks. More subjects will join.
 - AI is optional (DeepKids Plus). Planning, lessons and activities work without it.

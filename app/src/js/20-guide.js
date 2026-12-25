@@ -6,7 +6,7 @@ const GUIDE = {
     [
       ".findbar",
       "Follow the plan, or follow your heart",
-      "Below is the day DeepKids planned. Or type any topic here, like volcanoes or fractions. Choose Do it now, Tomorrow or Later. If we don't have the lesson yet, we write it for you.",
+      "Below is the day DeepKids planned. Or type any topic here, like volcanoes or fractions. Choose Do it now, Tomorrow or Later. If we don't have the lesson yet, you can ask us to write it, free.",
     ],
     [".calhead", "Today's plan", "Everything planned for today, in time order. Use ‹ and › to look at other days."],
     [

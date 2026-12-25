@@ -184,7 +184,7 @@ function webAnswer(q) {
     : "";
 }
 // What to offer when what was typed has no perfect match: pages from the web (Brave, no AI), the IAm to talk it through,
-// a lesson written right now, or one DeepKids writes and sends within 48 hours. any = something already matched above.
+// a lesson written right now, or one DeepKids writes and sends later. any = something already matched above.
 function liveCard(q, any = false, ask = false) {
   if (ui.live?.q === q && !ui.live.err)
     return `<section class="card livewait">${iamFace("mini")}<div><b class="heading">Writing a lesson on “${esc(q)}”…</b><p class="xs muted">It is checked against our rules before you see it.</p><div class="lwlines"><i></i><i></i><i></i></div></div></section>`;
@@ -199,8 +199,8 @@ function liveCard(q, any = false, ask = false) {
     }${
       asked
         ? ""
-        : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free, in 48 hours</button>`
-    }</div>${asked ? `<p class="sm">You asked DeepKids to write this. The full lesson will come here within 48 hours.</p>` : ""}`,
+        : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free</button>`
+    }</div>${asked ? `<p class="sm">You asked DeepKids to write this. It will come here, and we will let you know.</p>` : ""}`,
     body = `${any || ask ? "" : `<p class="sm">Nothing on “${esc(q)}” yet.</p>`}${web ? webAnswer(q) : ""}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}${btns}`;
   return any
     ? `<details class="card moreopts"><summary class="sm"><b>Not quite what you wanted?</b></summary>${body}</details>`
@@ -218,8 +218,8 @@ function liveView(id) {
    <section class="sec"><section class="card"><b>${esc(l.indian.who)}</b><p class="sm">${esc(l.indian.what)}</p></section><section class="card"><b>${esc(l.underdog.who)}</b><p class="sm">${esc(l.underdog.what)}</p></section></section>
    <section class="card r-you tint">${
      L.requested
-       ? `<b class="heading">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here within 48 hours.</p>`
-       : `<b class="heading">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you within 48 hours.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
+       ? `<b class="heading">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here. We will let you know.</p>`
+       : `<b class="heading">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you here.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
    }${L.done ? "" : `<button class="btn sm soft" data-act="flivedone" data-id="${esc(L.id)}">I did it</button>`}</section>`;
 }
 Object.assign(ACT, {

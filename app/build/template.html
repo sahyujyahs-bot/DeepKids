@@ -12514,6 +12514,11 @@ async function openAccount(acct, name) {
     const ls = lsGet(LSK());
     if (ls) local = JSON.parse(ls);
   } catch (e) {}
+  // with no family kept here, the copies it is compared with say nothing: what they hold was not removed, it was never here
+  [LSK_BASE(), LSK_SENT()].forEach((k) => {
+    delete noRoom[k];
+    if (!local?.setup) lsDel(k);
+  });
   // the first Google sign-in after using the app without one keeps the family made as a guest
   if (!local && acct.startsWith("g") && acct !== "guest") {
     const gs = lsGet(LSK_GUEST);
@@ -12566,7 +12571,6 @@ async function openAccount(acct, name) {
         older = !known.adopted && !hasOwn && acct.startsWith("g") ? await olderFamilies(acct) : [];
       if (local) local = S; // with what was done while the account was opening
       let m = joinFamily(agreedOn(remote), local, remote?.setup !== undefined ? remote : null);
-      if (remote) baseKeep(JSON.stringify(remote)); // joined now: joining it again must change nothing
       const more = [legacy, ...older]
         .filter((x) => x?.setup)
         .sort((a, b) => JSON.stringify(b).length - JSON.stringify(a).length);
@@ -12575,15 +12579,17 @@ async function openAccount(acct, name) {
       if (m) {
         S = { ...fresh(), ...m };
         ob = null;
-        keepHere(); // with the base above: closed now, the next opening must not take the account's news for things removed here
+        keepHere();
       }
+      if (remote) copySet(LSK_BASE(), JSON.stringify(remote)); // joined now: joining it again must change nothing
       if (name && !S.parent?.name) S.parent = { ...(S.parent || {}), name };
       S.acct = acct;
       S.updatedAt = older.length ? Date.now() : Math.max(S.updatedAt || 0, 1);
       store = mine;
       opening = null;
-      await writeNow(snap);
-      await DBR.doc("data/users/" + UIDR + "/session").set({ acct, at: Date.now(), migrated: true, adopted: true });
+      // the older families are marked as brought in only once they are in this account
+      if (await writeNow(snap))
+        await DBR.doc("data/users/" + UIDR + "/session").set({ acct, at: Date.now(), migrated: true, adopted: true });
       // news from another device: read again in turn with the saving, as this answer may already be older than what was sent since
       unsub = mine.onSnapshot(
         (s) => s.exists && (!s.at || atOf(s) !== seenAt) && writeNow(),
@@ -12670,12 +12676,23 @@ let lastSaved = 0,
   opening = null, // the account being opened, until it is joined with what is on this device
   seenAt = ""; // when the account's copy this device last read or wrote was written
 const atOf = (snap) => (snap.at ? new Date(snap.at).toISOString() : "");
-function baseGet() {
+// The copies the family here is compared with (LSK_BASE, LSK_SENT) must never be newer than the family kept beside them: what
+// is missing here would look removed, and go from the account too. So when the phone has no room for the family as it is now,
+// they stay as they were with it, and the newer ones are held here only while the app is open
+const noRoom = {};
+let roomHere = true; // whether the family as it is now is kept on this phone
+const copyGet = (k) => {
   try {
-    return JSON.parse(lsGet(LSK_BASE()));
+    return JSON.parse(noRoom[k] ?? lsGet(k));
   } catch (e) {
     return null;
   }
+};
+function copySet(k, json) {
+  noRoom[k] = json;
+  if (!roomHere) return;
+  if (!json || !lsSet(k, json)) lsDel(k);
+  if (!json || lsGet(k)) delete noRoom[k];
 }
 // the copy on this phone; a phone with no room left says so, once each time the app is open
 let roomTold = false;
@@ -12683,9 +12700,19 @@ function keepHere() {
   if (VISIT) return;
   _answersBy = null;
   const body = JSON.stringify(keptS());
-  if (lsSet(LSK(), body)) return;
-  [LSK_BASE(), LSK_SENT()].forEach(lsDel); // the family itself comes before the copies it is compared with
-  if (lsSet(LSK(), body) || roomTold) return;
+  roomHere = lsSet(LSK(), body);
+  if (!roomHere) {
+    // the family itself comes before the copies it is compared with
+    const were = [LSK_BASE(), LSK_SENT()].map((k) => [k, lsGet(k)]);
+    were.forEach(([k]) => lsDel(k));
+    roomHere = lsSet(LSK(), body);
+    were.forEach(([k, v]) => {
+      noRoom[k] ??= v || "";
+      if (!roomHere && v) lsSet(k, v);
+    });
+  }
+  if (roomHere) Object.keys(noRoom).forEach((k) => copySet(k, noRoom[k]));
+  if (roomHere || roomTold) return;
   roomTold = true;
   toast(
     store
@@ -12694,28 +12721,16 @@ function keepHere() {
     9000,
   );
 }
-function baseKeep(json) {
-  if (!lsSet(LSK_BASE(), json)) lsDel(LSK_BASE()); // no room: better no base than an old one
-}
 // What this device sent waits here until the account has answered. The answer can be lost on the way, or the app closed first,
 // so each device leaves its mark in what it sends (S.marks): when the account's copy carries the mark of one of these, that one
 // did arrive, and both sides agree on it
 const LSK_SENT = () => LSK_BASE() + "-sent";
 const deviceId = () => lsGet("dk-device") || (lsSet("dk-device", newId()), lsGet("dk-device") || "one");
-function sentList() {
-  try {
-    return JSON.parse(lsGet(LSK_SENT())) || [];
-  } catch (e) {
-    return [];
-  }
-}
-// the newest few; with no room for them, only the last one, or none
-const sentKeep = (list) =>
-  lsSet(LSK_SENT(), JSON.stringify(list.slice(-3))) ||
-  lsSet(LSK_SENT(), JSON.stringify(list.slice(-1))) ||
-  lsDel(LSK_SENT());
+const sentList = () => copyGet(LSK_SENT()) || [];
+// the newest few
+const sentKeep = (list) => copySet(LSK_SENT(), JSON.stringify(list.slice(-3)));
 function agreedOn(r) {
-  const base = baseGet(),
+  const base = copyGet(LSK_BASE()),
     mark = (c) => c?.marks?.[deviceId()];
   return mark(base) === mark(r) ? base : sentList().find((c) => mark(c) === mark(r)) || base;
 }
@@ -12724,12 +12739,12 @@ function takeIn(r) {
   if (r.setup === undefined) return !sameData(r, S);
   const m = joinFamily(agreedOn(r), S, r),
     news = !sameData(m, S);
-  baseKeep(JSON.stringify(r));
   if (news) {
     S = { ...fresh(), ...m };
     keepHere();
-    render();
   }
+  copySet(LSK_BASE(), JSON.stringify(r));
+  if (news) render();
   return !sameData(m, r);
 }
 // Every save to the account goes through here, one at a time. It reads the account first, so another device's work is joined
@@ -12753,8 +12768,8 @@ function writeNow(known) {
       await to.set(JSON.parse(body), { at, was: snap.at || "" });
       if (store !== to) return;
       seenAt = at;
-      baseKeep(body);
-      lsDel(LSK_SENT());
+      copySet(LSK_BASE(), body);
+      copySet(LSK_SENT(), "");
     },
     p = saving
       .then(async () => {
@@ -12915,7 +12930,10 @@ async function dataImport(file) {
       const Z = readZip(await file.arrayBuffer());
       data = JSON.parse(new TextDecoder().decode(Z["deepkids-data.json"]));
       for (const k in Z) if (k.startsWith("photos/")) photos[decodeURIComponent(k.slice(7))] = Z[k];
-    } else data = JSON.parse(await file.text());
+    } else {
+      data = JSON.parse(await file.text());
+      for (const k in data.photos) photos[k] = Uint8Array.from(atob(data.photos[k]), (c) => c.charCodeAt(0));
+    }
   } catch (e) {
     toast("That isn't a DeepKids file");
     return;
@@ -13112,6 +13130,8 @@ function stepDay(s, d) {
   S.step = { date: today, k: { ...k, [s]: d > 0 ? [...L, nx.k] : L.slice(0, -1) } };
   return true;
 }
+// what the family puts first comes first today too, not after a lesson Shuffle brought in earlier
+const stepEnd = (s) => S.step && delete S.step.k[s];
 // one button with two sides: back a step, and shuffle
 const shufBtn = (act, back, data = "") =>
   `<span class="shufcap"><button data-act="${act}" data-d="-1" ${data} aria-label="Shuffle back one step" title="Back one step" ${back ? "" : "disabled"}>${icon("back")}</button><button data-act="${act}" data-d="1" ${data}>${icon("shuffle")}Shuffle</button></span>`;
@@ -13439,14 +13459,15 @@ function sessionsLeft(u) {
   for (let n = nextPart(u, tot); n <= tot; n++) q.push({ u, n, tot });
   return q;
 }
-// every session still to come in a subject, in order
-const lessonQueue = (subj) => stepped(subj, pinOrder(subj, plannedUnits(subj).flatMap(sessionsLeft)));
-// the days those sessions fall on. `wk` is a learning goal that may use weekends for its own lessons, until its date
-function schedule(subj, limitDays = 420, fromTomorrow = false, queue = lessonQueue(subj), wk = goalWeekends()) {
+// every session still to come in a subject, in the plan's order, and the same with today's Shuffle in it
+const planQueue = (subj) => pinOrder(subj, plannedUnits(subj).flatMap(sessionsLeft));
+const lessonQueue = (subj) => stepped(subj, planQueue(subj));
+// the days those sessions fall on. Shuffle changes today only: the days after have the plan's own order again, where a lesson that was
+// shuffled in goes on tomorrow once it is begun. `wk` is a learning goal that may use weekends for its own lessons, until its date
+function schedule(subj, limitDays = 420, queue = planQueue(subj), wk = goalWeekends()) {
   const out = [];
   if (S.unschool) {
     // the board's own days first, then the rest of the plan, one a day
-    if (fromTomorrow) return schedule(subj, limitDays).filter((x) => x.date > today);
     const put = new Set();
     uwDays()
       .slice(0, limitDays)
@@ -13472,8 +13493,11 @@ function schedule(subj, limitDays = 420, fromTomorrow = false, queue = lessonQue
   for (let k = 0; k < limitDays && queue.length; k++) {
     const s = iso(d);
     const on = days.includes(d.getDay()) || (wk && isWeekend(s) && s <= wk.by && wk.ks.includes(queue[0].u.k));
-    if (on && !off[s] && !S.skips[s + "|" + subj] && !(s === today && (doneToday || fromTomorrow)))
+    if (on && !off[s] && !S.skips[s + "|" + subj] && !(s === today && doneToday)) {
+      if (s === today) queue = stepped(subj, queue);
       out.push({ date: s, subj, ...fxTake(queue, s) });
+      if (s === today && stepsOf(subj).length) queue = planAgain(subj, queue);
+    }
     d.setDate(d.getDate() + 1);
   }
   return out;
@@ -13487,6 +13511,14 @@ function pinOrder(s, q) {
     later = S.later?.[s] || [], // "Do later" holds for a started lesson too
     going = (x) => statusOf(x.u.k) === "learning" && !later.includes(x.u.k);
   return [...N, ...R.filter(going), ...readyFirst(R.filter((x) => !going(x)))];
+}
+// the plan's own order again for what is left after today's shuffled lesson
+function planAgain(s, q) {
+  const at = new Map(plannedUnits(s).map((u, i) => [u.k, i]));
+  return pinOrder(
+    s,
+    [...q].sort((a, b) => at.get(a.u.k) - at.get(b.u.k)),
+  );
 }
 // the lessons still to do in a subject, in the order they come up; lessonOrder has today's Shuffle in it too
 const lessonLine = (s) =>
@@ -14004,6 +14036,9 @@ function prepBlock(date, when) {
 }
 // gathering a thing takes about a minute; a lesson's brief takes three to read
 const prepMins = (its) => Math.max(5, Math.ceil(its.reduce((a, p) => a + (p.kind === "guide" ? 3 : 1), 0) / 5) * 5);
+// what the family chose to do on a day itself ("Do it now", "Tomorrow"), without what is finished or not for them
+const nowUnits = (date) =>
+  (S.now?.[date] || []).map(unitBy).filter((u) => u && !lessonDone(u.k) && !uxNo().includes(u.k.slice(5)));
 function lessonsOn(date) {
   const L = [];
   S.subjects.forEach((s) => {
@@ -14038,10 +14073,9 @@ function lessonsOn(date) {
   });
   // units the family chose to do now or tomorrow (S.now) go in front of the day's other lessons, which move later the same
   // day (past the end of the study day if need be); a unit already done that day is not added again
-  (S.now?.[date] || []).forEach((k) => {
-    const u = unitBy(k);
-    if (!u || rank[statusOf(k)] >= 2 || L.some((z) => z.u.k === k && z.done)) return;
-    const i = L.findIndex((z) => z.u.k === k),
+  nowUnits(date).forEach((u) => {
+    if (L.some((z) => z.u.k === u.k && z.done)) return;
+    const i = L.findIndex((z) => z.u.k === u.k),
       tot = sessionsFor(u),
       l = i >= 0 ? L.splice(i, 1)[0] : { s: u.subj, u, n: nextPart(u, tot), tot, bonus: true },
       at = L.findIndex((z) => !z.done);
@@ -14497,11 +14531,15 @@ const DAYMOVE = new Set(["lesson", "warm", "refresh", "paper", "exps", "mynote",
 let _planMemo = null;
 // the same, for any other figure a screen asks for many times: worked out once per drawn screen
 const drawnOnce = (key, work) => (_planMemo ? (key in _planMemo ? _planMemo[key] : (_planMemo[key] = work())) : work());
+// `date`'s day. Asked for outside a drawing (a tap on a tick), what it needs many times is still worked out only once
 function dayPlan(date) {
-  if (_planMemo?.[date]) return _planMemo[date];
-  const L = planFor(date);
-  if (_planMemo) _planMemo[date] = L;
-  return L;
+  if (_planMemo) return (_planMemo[date] ||= planFor(date));
+  _planMemo = {};
+  try {
+    return planFor(date);
+  } finally {
+    _planMemo = null;
+  }
 }
 function planFor(date) {
   const L = buildDayPlan(date);
@@ -17373,6 +17411,7 @@ Object.assign(ACT, {
   },
   qnext(b, e, a, k) {
     const s = b.dataset.s;
+    stepEnd(s);
     S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
     S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
     sfx("ok");
@@ -25054,7 +25093,7 @@ async function requestLesson(topic, lesson, subj, level) {
     await R.send({ topic, subj, level, lesson });
     S.askedLesson = { ...(S.askedLesson || {}), [topic.toLowerCase()]: today };
     commit();
-    toast("Thank you. DeepKids will write, review and send the full lesson within 48 hours", 4500);
+    toast("Thank you. DeepKids will write the full lesson and let you know", 4500);
     return true;
   } catch (e) {
     toast(e?.code === "rate_limited" ? e.message : "Couldn't send that just now. Please try again in a moment");
@@ -25556,6 +25595,7 @@ Object.assign(ACT, {
   },
   pin(b, e, a, k) {
     const s = b.dataset.s;
+    stepEnd(s);
     S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
     toast("That's up next");
     sheet.close();
@@ -26132,7 +26172,7 @@ function webAnswer(q) {
     : "";
 }
 // What to offer when what was typed has no perfect match: pages from the web (Brave, no AI), the IAm to talk it through,
-// a lesson written right now, or one DeepKids writes and sends within 48 hours. any = something already matched above.
+// a lesson written right now, or one DeepKids writes and sends later. any = something already matched above.
 function liveCard(q, any = false, ask = false) {
   if (ui.live?.q === q && !ui.live.err)
     return `<section class="card livewait">${iamFace("mini")}<div><b class="heading">Writing a lesson on “${esc(q)}”…</b><p class="xs muted">It is checked against our rules before you see it.</p><div class="lwlines"><i></i><i></i><i></i></div></div></section>`;
@@ -26147,8 +26187,8 @@ function liveCard(q, any = false, ask = false) {
     }${
       asked
         ? ""
-        : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free, in 48 hours</button>`
-    }</div>${asked ? `<p class="sm">You asked DeepKids to write this. The full lesson will come here within 48 hours.</p>` : ""}`,
+        : `<button class="btn sm line" data-act="freq" data-q="${esc(q)}">Ask DeepKids to write it · free</button>`
+    }</div>${asked ? `<p class="sm">You asked DeepKids to write this. It will come here, and we will let you know.</p>` : ""}`,
     body = `${any || ask ? "" : `<p class="sm">Nothing on “${esc(q)}” yet.</p>`}${web ? webAnswer(q) : ""}${ui.live?.err ? `<p class="sm err">${esc(ui.live.err)}</p>` : ""}${btns}`;
   return any
     ? `<details class="card moreopts"><summary class="sm"><b>Not quite what you wanted?</b></summary>${body}</details>`
@@ -26166,8 +26206,8 @@ function liveView(id) {
    <section class="sec"><section class="card"><b>${esc(l.indian.who)}</b><p class="sm">${esc(l.indian.what)}</p></section><section class="card"><b>${esc(l.underdog.who)}</b><p class="sm">${esc(l.underdog.what)}</p></section></section>
    <section class="card r-you tint">${
      L.requested
-       ? `<b class="heading">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here within 48 hours.</p>`
-       : `<b class="heading">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you within 48 hours.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
+       ? `<b class="heading">Thank you</b><p class="sm">DeepKids will write the full lesson, review it and send it to you here. We will let you know.</p>`
+       : `<b class="heading">Want the full lesson?</b><p class="sm">DeepKids writes it in full depth, reviews it, and sends it to you here.</p><button class="btn accent" data-act="freqfull" data-id="${esc(L.id)}">Request the full lesson</button>`
    }${L.done ? "" : `<button class="btn sm soft" data-act="flivedone" data-id="${esc(L.id)}">I did it</button>`}</section>`;
 }
 Object.assign(ACT, {
@@ -36706,6 +36746,7 @@ const UWDAYS = 14;
 function uwDays() {
   return drawnOnce("uwdays", () => {
     const St = uxSt(),
+      lv = S.levels?.sci || 3,
       { lists, ids, out } = uwLists(),
       fresh = (id) => DATA.units?.[id] && uwState(id) === "none" && !uwNo(id),
       whys = {},
@@ -36806,7 +36847,8 @@ function uwDays() {
     if (dayOff(today)) return [{ units: [] }, ...rest({ ...St.shown })];
     // today: what it already shows, or the day that Shuffle brought here
     const n = uwStep();
-    let now = St.board?.step === n && St.board;
+    // the cards on the board now, or those from before Shuffle when it goes all the way back; another level, chosen today, brings new ones
+    let now = [St.board, St.first].find((B) => B?.date === today && B.step === n && (B.lv || lv) === lv);
     if (now) {
       const seen = { ...St.shown };
       // one started somewhere else today takes the place of one not opened yet
@@ -36816,7 +36858,13 @@ function uwDays() {
           if (at >= 0 && !now.units.some((y) => y.id === x.id)) now.units[at] = x;
         });
       now.units = fill(
-        now.units.filter((x) => (fresh(x.id) || uwState(x.id) === "learning") && !uwNo(x.id)),
+        now.units.filter(
+          (x) =>
+            !uwNo(x.id) &&
+            (uwState(x.id) === "learning" ||
+              // one that came for an interest goes when the interest does
+              (fresh(x.id) && (!x.why || why(x.id) === x.why || first.includes(x.id)))),
+        ),
         seen,
         today,
       );
@@ -36837,9 +36885,10 @@ function uwDays() {
         for (let i = 0; i < n; i++) id = next(line, s2, addDays(today, i), []) || id;
         if (id) now.units = [now.units[0], { id, why: why(id) }];
       }
-      now = { date: today, step: n, ...now };
+      now = { date: today, step: n, lv, ...now };
     }
     St.board = now;
+    if (!n) St.first = now;
     const shown = { ...St.shown };
     [...now.units.map((x) => x.id), now.idea].forEach((id) => id && (shown[id] = today));
     return [now, ...rest(shown)];
@@ -38488,10 +38537,10 @@ function goalDates(ks, wk, draft) {
   const left = ks.map(unitBy).filter((u) => u && !lessonDone(u.k));
   return [...new Set(left.map((u) => u.subj))].map((s) => {
     const mine = left.filter((u) => u.subj === s),
-      q = lessonQueue(s),
+      q = planQueue(s),
       queue = draft ? [...mine.flatMap(sessionsLeft), ...q.filter((x) => !ks.includes(x.u.k))] : q,
       need = mine.reduce((n, u) => n + sessionsLeft(u).length, 0),
-      dates = schedule(s, 900, false, queue, wk)
+      dates = schedule(s, 900, queue, wk)
         .filter((x) => ks.includes(x.u.k))
         .map((x) => x.date);
     return { s, need, dates };
@@ -38598,6 +38647,7 @@ function goalPlace(g) {
     const nx = S.next?.[s] || [];
     nx.forEach((k, i) => ks.includes(k) && (g.was[k] = nx[i + 1] || ""));
     ks.forEach((k) => planLesson(s, k));
+    stepEnd(s);
     S.next = { ...S.next, [s]: [...ks, ...nx.filter((k) => !ks.includes(k))] };
     S.later = { ...S.later, [s]: (S.later?.[s] || []).filter((k) => !ks.includes(k)) };
   });
@@ -39895,6 +39945,7 @@ function qPlace(s, k, where) {
       .map((z) => z.k)
       .filter((x) => !put.includes(x) && statusOf(x) === "learning"),
     last = where === "last";
+  if (where === "first") stepEnd(s);
   S.next = {
     ...S.next,
     [s]: last ? nx : where === "first" ? [...put, ...nx] : [...begun, ...put, ...nx.filter((x) => !begun.includes(x))],
@@ -40658,6 +40709,18 @@ function sessMap() {
       (by[x.date] = by[x.date] || []).push({ s: x.subj, t: chT(x.u), k: x.u.k, n: x.n, tot: x.tot }),
     ),
   );
+  // lessons the family chose for a day come first in it, as lessonsOn has them
+  Object.keys(S.now || {})
+    .filter((d) => d >= today)
+    .forEach((d) =>
+      nowUnits(d).forEach((u) => {
+        const L = (by[d] ||= []),
+          i = L.findIndex((x) => x.k === u.k),
+          tot = sessionsFor(u);
+        if (d === today && S.log.some((l) => l.date === d && l.key === u.k)) return;
+        L.unshift(i >= 0 ? L.splice(i, 1)[0] : { s: u.subj, t: chT(u), k: u.k, n: nextPart(u, tot), tot });
+      }),
+    );
   S.log.forEach((l) => {
     if (l.date <= today)
       (by[l.date] = by[l.date] || []).push({ s: l.subj, t: l.title, k: unitByK(l.key) && l.key, done: 1 });
@@ -44992,6 +45055,7 @@ Object.assign(ACT, {
   catchup(b, e, a, k) {
     const s = b.dataset.s,
       ks = b.dataset.ks.split("~");
+    stepEnd(s);
     S.next = { ...(S.next || {}), [s]: [...ks, ...((S.next || {})[s] || []).filter((x) => !ks.includes(x))] };
     sfx("ok");
     toast(ks.length > 1 ? `${ks.length} topics moved to the front of ${SUBJ[s]}` : "That's up next");
@@ -48838,7 +48902,7 @@ const GUIDE = {
     [
       ".findbar",
       "Follow the plan, or follow your heart",
-      "Below is the day DeepKids planned. Or type any topic here, like volcanoes or fractions. Choose Do it now, Tomorrow or Later. If we don't have the lesson yet, we write it for you.",
+      "Below is the day DeepKids planned. Or type any topic here, like volcanoes or fractions. Choose Do it now, Tomorrow or Later. If we don't have the lesson yet, you can ask us to write it, free.",
     ],
     [".calhead", "Today's plan", "Everything planned for today, in time order. Use ‹ and › to look at other days."],
     [

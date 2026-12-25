@@ -153,6 +153,7 @@ const UWDAYS = 14;
 function uwDays() {
   return drawnOnce("uwdays", () => {
     const St = uxSt(),
+      lv = S.levels?.sci || 3,
       { lists, ids, out } = uwLists(),
       fresh = (id) => DATA.units?.[id] && uwState(id) === "none" && !uwNo(id),
       whys = {},
@@ -253,7 +254,8 @@ function uwDays() {
     if (dayOff(today)) return [{ units: [] }, ...rest({ ...St.shown })];
     // today: what it already shows, or the day that Shuffle brought here
     const n = uwStep();
-    let now = St.board?.step === n && St.board;
+    // the cards on the board now, or those from before Shuffle when it goes all the way back; another level, chosen today, brings new ones
+    let now = [St.board, St.first].find((B) => B?.date === today && B.step === n && (B.lv || lv) === lv);
     if (now) {
       const seen = { ...St.shown };
       // one started somewhere else today takes the place of one not opened yet
@@ -263,7 +265,13 @@ function uwDays() {
           if (at >= 0 && !now.units.some((y) => y.id === x.id)) now.units[at] = x;
         });
       now.units = fill(
-        now.units.filter((x) => (fresh(x.id) || uwState(x.id) === "learning") && !uwNo(x.id)),
+        now.units.filter(
+          (x) =>
+            !uwNo(x.id) &&
+            (uwState(x.id) === "learning" ||
+              // one that came for an interest goes when the interest does
+              (fresh(x.id) && (!x.why || why(x.id) === x.why || first.includes(x.id)))),
+        ),
         seen,
         today,
       );
@@ -284,9 +292,10 @@ function uwDays() {
         for (let i = 0; i < n; i++) id = next(line, s2, addDays(today, i), []) || id;
         if (id) now.units = [now.units[0], { id, why: why(id) }];
       }
-      now = { date: today, step: n, ...now };
+      now = { date: today, step: n, lv, ...now };
     }
     St.board = now;
+    if (!n) St.first = now;
     const shown = { ...St.shown };
     [...now.units.map((x) => x.id), now.idea].forEach((id) => id && (shown[id] = today));
     return [now, ...rest(shown)];

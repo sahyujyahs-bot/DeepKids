@@ -704,6 +704,7 @@ function qPlace(s, k, where) {
       .map((z) => z.k)
       .filter((x) => !put.includes(x) && statusOf(x) === "learning"),
     last = where === "last";
+  if (where === "first") stepEnd(s);
   S.next = {
     ...S.next,
     [s]: last ? nx : where === "first" ? [...put, ...nx] : [...begun, ...put, ...nx.filter((x) => !begun.includes(x))],
@@ -1467,6 +1468,18 @@ function sessMap() {
       (by[x.date] = by[x.date] || []).push({ s: x.subj, t: chT(x.u), k: x.u.k, n: x.n, tot: x.tot }),
     ),
   );
+  // lessons the family chose for a day come first in it, as lessonsOn has them
+  Object.keys(S.now || {})
+    .filter((d) => d >= today)
+    .forEach((d) =>
+      nowUnits(d).forEach((u) => {
+        const L = (by[d] ||= []),
+          i = L.findIndex((x) => x.k === u.k),
+          tot = sessionsFor(u);
+        if (d === today && S.log.some((l) => l.date === d && l.key === u.k)) return;
+        L.unshift(i >= 0 ? L.splice(i, 1)[0] : { s: u.subj, t: chT(u), k: u.k, n: nextPart(u, tot), tot });
+      }),
+    );
   S.log.forEach((l) => {
     if (l.date <= today)
       (by[l.date] = by[l.date] || []).push({ s: l.subj, t: l.title, k: unitByK(l.key) && l.key, done: 1 });

@@ -111,7 +111,7 @@
   async function shrink(blob,max,q){try{if(!blob.type||!blob.type.startsWith("image/")||blob.type==="image/gif"||blob.type==="image/svg+xml")return blob;const b=await createImageBitmap(blob),s=Math.min(1,max/Math.max(b.width,b.height));if(s===1&&blob.size<400*1024)return blob;const c=document.createElement("canvas");c.width=Math.round(b.width*s);c.height=Math.round(b.height*s);const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(b,0,0,c.width,c.height);const out=await new Promise(r=>c.toBlob(r,"image/jpeg",q));return out&&out.size<blob.size?out:blob}catch(e){return blob}}
   async function fn(name,body){let r;try{r=await fetch((name==="claude"&&C.functionsUrl)||(C.supabaseUrl+"/functions/v1/"+name),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body)})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
     let j=null;try{j=await r.json()}catch(e){}if(!r.ok)throw err(j?.code||"unavailable",j?.message||("HTTP "+r.status));return j}
-  const snap=(row)=>({exists:!!row,data:()=>row?row.data:undefined});
+  const snap=(row)=>({exists:!!row,data:()=>row?row.data:undefined,at:row?.updated_at||""});
 
   /* ---------- db: private family documents + shared topic library ---------- */
   function makeDb(){
@@ -121,11 +121,16 @@
       if(!isPrivate(path)){const [coll,...rest]=path.split("/");return sharedDoc(coll,rest.join("/"))}
       return {
         async get(){const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw err("db_error",error.message);return snap(data)},
-        async set(obj){const at=new Date().toISOString(),{error}=await docs().upsert({path,owner:uid,data:obj,updated_at:at});if(error)throw err("db_error",error.message);return at},
+        /* with {at,was} it is written only if the copy there is still the one of `was` ("" = none yet), so two devices never write over each other */
+        async set(obj,{at=new Date().toISOString(),was}={}){const row={path,owner:uid,data:obj,updated_at:at};let res;
+          if(was===undefined)res=await docs().upsert(row);
+          else if(!was)res=await docs().insert(row);
+          else{res=await docs().update({data:obj,updated_at:at}).eq("path",path).eq("updated_at",was).select("path");if(!res.error&&!res.data.length)throw err("conflict")}
+          if(res.error)throw err(res.error.code==="23505"?"conflict":"db_error",res.error.message)},
         async stamp(){const {data,error}=await docs().select("updated_at").eq("path",path).maybeSingle();if(error)throw err("db_error",error.message);return data?new Date(data.updated_at).toISOString():""},
         async update(obj){const cur=(await this.get()).data()||{};return this.set({...cur,...obj})},
         async delete(){const {error}=await docs().delete().eq("path",path);if(error)throw err("db_error",error.message)},
-        onSnapshot(cb,onErr){let last=null,stop=false;const poll=async()=>{if(stop||document.hidden)return;try{const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw error;const v=data?.updated_at||"";if(last!==null&&v!==last)cb(snap(data));last=v}catch(e){onErr&&onErr(e)}};
+        onSnapshot(cb,onErr){let last="",stop=false;const poll=async()=>{if(stop||document.hidden)return;try{const {data,error}=await docs().select("data,updated_at").eq("path",path).maybeSingle();if(error)throw error;const v=data?.updated_at||"";if(v!==last)cb(snap(data));last=v}catch(e){onErr&&onErr(e)}};
           poll();const t=setInterval(poll,60000),vis=()=>{if(!document.hidden)poll()};document.addEventListener("visibilitychange",vis);return ()=>{stop=true;clearInterval(t);document.removeEventListener("visibilitychange",vis)}}}}
     function sharedDoc(coll,id){return {
       async get(){const {data,error}=await shared().select("id,data").eq("coll",coll).eq("id",id).maybeSingle();if(error)throw err("db_error",error.message);return snap(data)},
@@ -164,7 +169,7 @@
     async function callAI(input,opts={}){const imgs=[];for(const b of (opts.images||[]).slice(0,8)){const s=await shrink(b,1568,.85);imgs.push({media_type:s.type&&s.type.startsWith("image/")?s.type:"image/jpeg",data:await toB64(s)})}
       const docs=[];for(const b of (opts.docs||[]).slice(0,2))docs.push({media_type:"application/pdf",data:await toB64(b)});
       const tutorCall=opts.log?.kind==="tutor";
-      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log,stream:!!opts.onText&&tutorCall};
+      const body={input,context:opts.context,images:imgs,docs,tier:opts.modelTier||"default",log:opts.log,json:!!opts.json,stream:!!opts.onText&&tutorCall};
       let r;try{r=await fetch(C.functionsUrl||(C.supabaseUrl+"/functions/v1/claude"),{method:"POST",headers:{"content-type":"application/json",authorization:"Bearer "+await token(),apikey:C.supabaseAnonKey||""},body:JSON.stringify(body),signal:opts.signal})}catch(e){throw err("unavailable","Couldn't reach DeepKids just now.")}
       /* a lesson reply arrives as lines while it is written: {"d":words}, then {"done":true,...} or {"error":{...}} */
       if(r.ok&&(r.headers.get("content-type")||"").includes("ndjson")){let acc="",buf="",fin=null;const rd=r.body.getReader(),dec=new TextDecoder();
@@ -288,11 +293,18 @@
       ${plus.prices.map((p,i)=>`<button class="plan" data-i="${i}"><span>${per(p)}${monthly(p)}</span><span>${inr(p.inr)}</span></button>`).join("")}
       <p id="dkPayMsg" style="color:#c8402f"></p>
       <p style="font-size:13px">Renews automatically (card or UPI AutoPay) until you cancel. You can cancel any time in Settings, then Plan and subscription. AI help (IAm, checking photos) is an extra you top up as you need it. <a href="/terms" target="_blank" rel="noopener">Terms</a> · <a href="/privacy" target="_blank" rel="noopener">Privacy</a></p>
-      <button class="out" id="dkOut">Log out</button></div></div>`;
+      <button class="out" id="dkCopy">Save a copy of our data</button> <button class="out" id="dkOut">Log out</button></div></div>`;
+    $("#dkCopy").onclick=async e=>{const b=e.target;b.disabled=true;b.textContent="Packing…";let say="Saved. You can bring it back in Settings, Your data.";try{await saveCopy()}catch(x){say="Couldn't make the copy just now. Try again."}b.disabled=false;b.textContent="Save a copy of our data";$("#dkPayMsg").textContent=say};
     $("#dkOut").onclick=async()=>{await sb.auth.signOut();location.reload()};
     document.querySelectorAll(".plan").forEach(b=>b.onclick=async()=>{b.disabled=true;let ok=false,checking=false;
       try{ok=await subscribe(plus.prices[+b.dataset.i].months)}catch(e){checking=e?.code==="paid_unconfirmed";console.warn("pay",e)}
       if(ok){location.reload();return}b.disabled=false;$("#dkPayMsg").textContent=checking?"We're checking your payment. Wait a minute and open the app again.":"We didn't get a payment. If your bank shows one, we're checking it: open the app again in a few minutes."})})}
+
+  // everything the family has, as the one file that "Bring in a copy" reads (dataImport in app/src/js/05-storage.js), for when the app itself is waiting for a plan
+  async function saveCopy(){const {data:rows,error}=await sb.from("docs").select("path,data").like("path","data/users/"+uid+"/acct_%");if(error)throw error;
+    const state=rows.map(r=>r.data).filter(d=>d?.setup).sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0))[0];if(!state)throw err("not_found");
+    const photos={};for(const w of state.work||[])if(String(w.id).startsWith(uid+"/")){const {data}=await sb.storage.from("uploads").download(w.id);if(data)photos[w.id]=await toB64(data)}
+    const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({app:"DeepKids",v:1,exported:new Date().toISOString(),state,photos})],{type:"application/json"}));a.download="DeepKids "+new Date().toISOString().slice(0,10)+".json";a.click()}
 
   /* ---------- service worker: serves /_blob/ photos from private storage, caches the app ---------- */
   async function startSW(){if(!("serviceWorker" in navigator)||T)return;if(GUEST){navigator.serviceWorker.register("/sw.js").catch(()=>{});return}try{
