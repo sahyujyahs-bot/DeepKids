@@ -29,11 +29,10 @@ function boneTube(T, x0, x1, r0, r1, mat) {
   m.position.x = (x0 + x1) / 2;
   return m;
 }
-// switch the "Show all names" chip off at the start, so a small picture is not covered with words
-function boneNamesOff(S) {
-  [...S.gl.domElement.closest(".fxsim").querySelectorAll(".simctl .chip")]
-    .find((b) => b.textContent === "Show all names")
-    .click();
+// sizes every name tag for how far the view is (the viewer makes them for a view 10.5 away)
+function boneFit(S) {
+  const d = S.camera.position.distanceTo(S.orbit.target);
+  S.scene.children.filter((o) => o.userData.set).forEach((tag) => natFit(tag, d * (d < 8 ? 1.6 : 1.1)));
 }
 
 SIMS["skeleton-joints"] = {
@@ -47,7 +46,7 @@ SIMS["skeleton-joints"] = {
     S.ambient.intensity = 1.3;
     S.sun.intensity = 1.5;
     S.sun.position.set(4, 8, 8);
-    camera.position.set(-6.5, 5.4, 9.5);
+    camera.position.set(-7.5, 5.4, 11);
     S.orbit.target.set(0, 4, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 24;
@@ -213,7 +212,7 @@ SIMS["skeleton-joints"] = {
         group: left.arm,
         tip: left.hand,
         set: (a, b) => left.arm.rotation.set(-a * BONE_DEG, 0, -b * BONE_DEG),
-        idle: "Shoulder: a ball-and-socket joint. The round top of the arm bone sits in a cup, so the arm can swing forward, back and out sideways.",
+        idle: "Shoulder: a ball-and-socket joint. The arm bone's round top sits in a cup, so the arm swings forward, back and sideways.",
       },
       elbow: {
         name: "Elbow",
@@ -225,7 +224,7 @@ SIMS["skeleton-joints"] = {
         group: left.fore,
         tip: left.hand,
         set: (a) => (left.fore.rotation.x = -a * BONE_DEG),
-        idle: "Elbow: a hinge joint. It opens and closes one way only, like a door. It cannot swing sideways.",
+        idle: "Elbow: a hinge joint. It opens and closes one way only, like a door.",
       },
       hip: {
         name: "Hip",
@@ -237,7 +236,7 @@ SIMS["skeleton-joints"] = {
         group: left.leg,
         tip: left.foot,
         set: (a, b) => left.leg.rotation.set(-a * BONE_DEG, 0, -b * BONE_DEG),
-        idle: "Hip: a ball-and-socket joint too. The round top of the thigh bone sits in a deep cup in the pelvis, so the leg swings forward, back and a little sideways. The cup is deeper than in the shoulder, so the hip moves less but is stronger.",
+        idle: "Hip: a ball-and-socket joint with a deeper cup than the shoulder, so it moves less but is stronger.",
       },
       knee: {
         name: "Knee",
@@ -249,7 +248,7 @@ SIMS["skeleton-joints"] = {
         group: left.shin,
         tip: left.foot,
         set: (a) => (left.shin.rotation.x = a * BONE_DEG),
-        idle: "Knee: a hinge joint. The lower leg swings back like a door, and cannot bend forward or sideways.",
+        idle: "Knee: a hinge joint. The lower leg swings back like a door, never forward or sideways.",
       },
     });
     const pose = { shoulder: [0, 0], elbow: [60, 0], hip: [0, 0], knee: [0, 0] };
@@ -263,6 +262,11 @@ SIMS["skeleton-joints"] = {
       btns = null;
 
     // the marker on the joint that is chosen: a round ball for ball-and-socket, a pin (the hinge's axle) for a hinge
+    const markName = S.label("Chosen joint", [0, 0, 0], 0.45),
+      handName = S.label("Hand", [0, 0, 0], 0.45),
+      footName = S.label("Foot", [0, 0, 0], 0.45),
+      trailName = S.label("Hand path", [0, 0, 0], 0.45);
+    S.label("Floor", [2.2, 0.35, 1.2], 0.45);
     const markGlow = { color: 0x39d0ff, transparent: true, opacity: 0.42, depthTest: false };
     const markBall = new T.Mesh(new T.SphereGeometry(0.3, 18, 12), new T.MeshBasicMaterial(markGlow)),
       markPin = new T.Mesh(new T.CylinderGeometry(0.12, 0.12, 0.7, 14), new T.MeshBasicMaterial(markGlow));
@@ -295,6 +299,8 @@ SIMS["skeleton-joints"] = {
       if (trailN === trailMax) trailPos.copyWithin(0, 3);
       else trailN++;
       p.toArray(trailPos, trailN * 3 - 3);
+      trailName.position.copy(p).add(new T.Vector3(-1, 0.45, 0.3));
+      trailName.visible = true;
       trailGeo.setDrawRange(0, trailN);
       trailGeo.attributes.position.needsUpdate = true;
     };
@@ -312,11 +318,21 @@ SIMS["skeleton-joints"] = {
       if (cur === "elbow")
         msg +=
           a > 8
-            ? ` Bent ${Math.round(a)}°: the biceps in front is pulling, so it is short and fat. The triceps behind is stretched long and thin. Deeper red means shorter and pulling.`
-            : " Arm straight. Bend it: the biceps pulls and the triceps stretches. To straighten, the triceps pulls and the biceps stretches. A muscle can only pull, never push, so they take turns.";
-      else if (m.biceps < 0.85) msg += " (The elbow is bent, so the biceps is short and the triceps long.)";
-      if (stopped) msg += " The joint has stopped here: bones and tough bands called ligaments hold it.";
-      msg += " Each muscle is drawn as one simple blob; real muscles are many strands.";
+            ? ` Bent ${Math.round(a)}°: the biceps (front) pulls, short and fat; the triceps (back) stretches. Deeper red means pulling.`
+            : " Arm straight. Bend it: the biceps pulls and the triceps stretches. Muscles only pull, so they take turns.";
+      else if (m.biceps < 0.85) msg += " The elbow is bent: biceps short, triceps long.";
+      if (stopped) msg += " Stopped here by bones and ligaments.";
+      msg += " Muscles drawn as simple blobs.";
+      // the names that follow the moving parts
+      for (const [tag, spot, dx] of [
+        [markName, j.group, 1.3],
+        [handName, left.hand, -0.9],
+        [footName, left.foot, -0.9],
+      ]) {
+        spot.getWorldPosition(tag.position);
+        tag.position.add(new T.Vector3(dx, tag === markName ? 0.7 : -0.2, 0.4));
+      }
+      trailName.userData.set(cur === "hip" || cur === "knee" ? "Foot path" : "Hand path");
       viewer?.refresh();
     };
     const move = (which, v) => {
@@ -339,7 +355,8 @@ SIMS["skeleton-joints"] = {
       const to = on ? new T.Vector3(-1.3, 5.3, 0.2) : new T.Vector3(0, 4, 0),
         dir = camera.position.clone().sub(S.orbit.target).normalize();
       S.orbit.target.copy(to);
-      camera.position.copy(to).addScaledVector(dir, on ? 4.6 : 11.5);
+      camera.position.copy(to).addScaledVector(dir, on ? 4.6 : 13.3);
+      boneFit(S);
     });
     s1 = S.slider("Bend or swing forward", [-40, 170, 0, 1], "°", (v) => move(0, v));
     s2 = S.slider("Swing sideways", [-30, 170, 0, 1], "°", (v) => move(1, v));
@@ -347,6 +364,7 @@ SIMS["skeleton-joints"] = {
       cur = id;
       stopped = false;
       trailN = 0;
+      trailName.visible = false;
       trailGeo.setDrawRange(0, 0);
       syncing = true;
       s1.set(pose[id][0]);
@@ -366,80 +384,81 @@ SIMS["skeleton-joints"] = {
     viewer = labelledViewer(
       S,
       [
-        P("skull", "Skull", "A hard box that guards the brain. Only the lower jaw moves.", [1.4, 7.6, 0]),
+        P("skull", "Skull", "A hard box that guards the brain. Only the lower jaw moves.", [1.4, 7.7, 0]),
         P(
           "collar",
           "Collarbone",
           "It holds the shoulder out from the chest so the arm can swing freely.",
-          [1.9, 6.7, 0],
+          [2.0, 6.8, 0],
         ),
         P(
           "blade",
           "Shoulder blade",
           "A flat bone at the back. It holds the cup where the arm bone's round top sits.",
-          [1.8, 5.9, -0.4],
+          [2.0, 5.9, -0.4],
         ),
         P(
           "ribs",
           "Rib cage",
-          "The ribs and breastbone make a cage round the heart and lungs. You have 12 pairs of ribs; fewer are drawn here.",
-          [2.0, 5.5, 0],
+          "A cage round the heart and lungs. You have 12 pairs of ribs; fewer are drawn.",
+          [2.0, 5.0, 0],
           { rank: 1 },
         ),
         P(
           "backbone",
           "Backbone",
-          "A chain of small bones called vertebrae. It holds you up, bends, and guards the nerves inside. Drawn with fewer, simpler bones than real.",
-          [-1.7, 5.2, -0.4],
+          "A chain of small bones (vertebrae) that holds you up, bends, and guards the nerves inside. Fewer bones drawn than real.",
+          [-1.9, 4.3, -0.4],
           { rank: 1 },
         ),
         P(
           "pelvis",
           "Pelvis",
           "A bowl of hip bones. It carries the weight of your upper body and has cups for the thigh bones.",
-          [1.8, 4.0, 0],
+          [1.9, 4.0, 0],
         ),
         P(
           "humerus",
           "Upper arm bone",
           "The humerus. Its round top fits the shoulder cup, and its lower end makes the elbow hinge.",
-          [-2.6, 5.6, 0],
+          [-2.6, 5.2, 0],
         ),
         P(
           "forearm",
           "Forearm bones",
           "Two bones side by side, the radius and the ulna. They let your hand turn over.",
-          [-2.8, 4.1, 0],
+          [-2.9, 3.4, 0],
         ),
         P(
           "femur",
           "Thigh bone",
           "The femur. It is the longest bone you have. Its round top fits the hip cup.",
-          [1.9, 3.0, 0],
+          [2.0, 3.0, 0],
         ),
-        P("kneecap", "Kneecap", "A small bone in front of the knee. It guards the joint.", [1.8, 1.95, 0.2]),
+        P("kneecap", "Kneecap", "A small bone in front of the knee. It guards the joint.", [2.0, 2.0, 0.2]),
         P(
           "tibia",
           "Shin bone",
-          "The tibia, the thick bone of the lower leg that carries your weight. A thin bone, the fibula, runs beside it (not drawn here).",
-          [1.9, 1.1, 0],
+          "The tibia, the thick lower-leg bone that carries your weight. A thin one, the fibula, runs beside it (not drawn).",
+          [2.0, 1.0, 0],
         ),
         P(
           "biceps",
           "Biceps",
           "The muscle on the front of the upper arm. It pulls the forearm up and bends the elbow. A muscle can only pull.",
-          [-2.3, 5.9, 0.3],
+          [-2.4, 6.1, 0.3],
         ),
         P(
           "triceps",
           "Triceps",
           "The muscle on the back of the upper arm. It pulls to straighten the elbow, so the pair take turns.",
-          [-2.3, 6.5, -0.3],
+          [-2.4, 7.0, -0.3],
         ),
       ],
       () => msg,
     );
-    boneNamesOff(S);
+    boneFit(S);
+    natUp(S); // the body sits in the top part of the picture, clear of the text panel
     pick("shoulder");
   },
 };
@@ -466,8 +485,8 @@ SIMS["eye-focus"] = {
     S.ambient.intensity = 1.2;
     S.sun.intensity = 1.5;
     S.sun.position.set(-3, 6, 10);
-    camera.position.set(-2.6, 0.5, 12.5);
-    S.orbit.target.set(-2.6, 0, 0);
+    camera.position.set(-0.3, 0.5, 14.5);
+    S.orbit.target.set(-0.3, 0, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 22;
 
@@ -554,8 +573,12 @@ SIMS["eye-focus"] = {
 
     // the second small view looks at the retina close up
     const closeCam = new T.PerspectiveCamera(36, 1, 0.1, 40);
-    S.inset(closeCam, "Picture on the retina", [0.66, 0.44, 0.31]);
+    S.inset(closeCam, "Picture on the retina", [0.72, 0.55, 0.26]);
 
+    const candleName = S.label("Candle", [0, 0, 0], 0.45),
+      glassName = S.label("Glasses lens", [GLASS_X, 1.3, 0], 0.45);
+    S.label("Orange: flame light", [-5.3, 3.2, 0], 0.55);
+    S.label("Blue: foot light", [-5.3, 2.5, 0], 0.55);
     const state = { dist: 4.5, lens: 0, short: false, glasses: false, auto: true };
     let viewer = null,
       msg = "",
@@ -583,8 +606,9 @@ SIMS["eye-focus"] = {
         lensSlider.set(Math.round(fat * 100));
         syncing = false;
       }
-      glass.visible = state.glasses;
+      glass.visible = glassName.visible = state.glasses;
       candle.position.set(LENS_X - dObj, 0, 0);
+      candleName.position.set(LENS_X - dObj, -1.6, 0);
       // trace the rays: each is a list of points; light changes direction at each lens by slope -= height / focal length
       const spread = [0, 0],
         meet = [0, 0];
@@ -626,19 +650,14 @@ SIMS["eye-focus"] = {
       closeCam.position.set(back - 0.5, 0, 2.3);
       closeCam.lookAt(back - 0.3, 0, 0);
       const sharp = Math.max(...spread) < 0.07,
-        focusAt = 1 / (1 / f - 1 / seen(dObj)), // where the light meets, behind the lens
-        sideTxt = state.short
-          ? "This eye is short-sighted: the eyeball is too long (drawn longer than real so you can see it)."
-          : "";
+        focusAt = 1 / (1 / f - 1 / seen(dObj)); // where the light meets, behind the lens
       msg = sharp
-        ? `Sharp! The lens is ${fat < 0.35 ? "thin" : fat > 0.7 ? "fat" : "a bit fat"} for a candle this ${dObj < 4.5 ? "near" : "far"}. The picture on the retina is upside down (the orange flame is at the bottom): the brain turns it the right way up.`
-        : `Blurry: the light meets ${focusAt > di ? "behind" : "in front of"} the retina, so each point becomes a fuzzy blob.${state.auto ? "" : " Slide the lens until it is sharp."}`;
+        ? `Sharp! The lens is ${fat < 0.35 ? "thin" : fat > 0.7 ? "fat" : "a bit fat"} for a candle this ${dObj < 4.5 ? "near" : "far"}. The picture on the retina is upside down; the brain turns it round.`
+        : `Blurry: the light meets ${focusAt > di ? "behind" : "in front of"} the retina, so points become fuzzy blobs.${state.auto ? "" : " Slide the lens until it is sharp."}`;
       if (state.short && !state.glasses && !sharp) msg += " A short-sighted eye cannot get far things sharp.";
-      if (state.glasses && state.short)
-        msg += " The hollow glasses lens spreads the light a little first, so the eye's lens can focus it.";
-      if (state.glasses && !state.short)
-        msg += " These glasses are for a short-sighted eye; a normal eye does not need them.";
-      msg += ` Orange lines: light from the flame. Blue lines: from the candle's foot. ${sideTxt} One lens here stands for the cornea and lens together (the cornea really does most of the bending); sizes are not to scale.`;
+      if (state.glasses && state.short) msg += " Hollow glasses spread the light first, so the eye can focus it.";
+      if (state.glasses && !state.short) msg += " These glasses are for a short-sighted eye.";
+      msg += `${state.short ? " Eyeball drawn too long (short sight)." : ""} One lens stands for cornea and lens together; not to scale.`;
       viewer?.refresh();
     }
     S.slider("How far the candle is", [2.6, 7.5, 4.5, 0.1], "", (v) => {
@@ -671,28 +690,28 @@ SIMS["eye-focus"] = {
           id: "cornea",
           name: "Cornea",
           job: "The clear window at the front. It bends light a lot as it comes in.",
-          at: [-1.5, 1.5, 0],
+          at: [-2.2, 2.0, 0],
           objs: [cornea],
         },
         {
           id: "iris",
           name: "Iris and pupil",
           job: "The coloured ring and the dark hole in its middle. The hole, the pupil, lets light in; it gets smaller in bright light.",
-          at: [-0.9, -1.5, 0],
+          at: [-1.5, -1.6, 0],
           objs: [iris],
         },
         {
           id: "lens",
           name: "Lens",
           job: "Clear and bendy. Tiny muscles make it thin for far things and fat for near things, so the picture stays sharp.",
-          at: [-0.3, 1.5, 0],
+          at: [-0.2, 1.5, 0],
           objs: [lens],
         },
         {
           id: "retina",
           name: "Retina",
           job: "The screen at the back. Cells on it catch the light and send signals to the brain.",
-          at: [1.6, 1.4, 0],
+          at: [1.8, 1.5, 0],
           objs: [retina],
         },
         {
@@ -706,14 +725,15 @@ SIMS["eye-focus"] = {
           id: "sclera",
           name: "White of the eye",
           job: "The tough wall that keeps the eye round.",
-          at: [0.3, -1.7, 0],
+          at: [0.8, -2.1, 0],
           objs: [sclera],
           rank: 2,
         },
       ],
       () => msg,
     );
-    boneNamesOff(S);
+    boneFit(S);
+    natUp(S); // the eye sits in the top part of the picture, clear of the text panel
     update();
   },
 };
@@ -731,7 +751,7 @@ SIMS["ear-sound"] = {
     S.ambient.intensity = 1.2;
     S.sun.intensity = 1.5;
     S.sun.position.set(2, 6, 9);
-    camera.position.set(0, 1, 9.2);
+    camera.position.set(0, 1, 9.8);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 18;
@@ -823,8 +843,10 @@ SIMS["ear-sound"] = {
     glow.userData.nopick = true;
     add(glow);
     const spotLabel = S.label("Shakes most here", [0, 0, 0], 0.4);
-    S.label("Start: high sounds", [1.0, CY + 1.05, 0.3], 0.38);
+    S.label("Start: high sounds", [1.6, CY + 1.2, 0.3], 0.38);
     S.label("Tip: low sounds", [2.7, CY - 0.65, 0], 0.38);
+    S.label("Air (dots)", [-3.6, -1.3, 0.3], 0.4);
+    S.label("Middle ear", [-0.1, -1.3, 0.3], 0.4);
 
     // the dots of air in the flap and the canal
     const N = 150,
@@ -866,17 +888,12 @@ SIMS["ear-sound"] = {
         near = hairU.filter((u) => Math.abs(u - spotU()) < 0.12),
         lost = near.filter((u) => dead[hairU.indexOf(u)]).length,
         say = [
-          `A sound ${describe(f)} (${f} shakes a second; drawn in slow motion). It shakes the air, the eardrum and the three tiny bones, and the liquid in the snail-shaped cochlea. ${f > 1200 ? "High" : f < 400 ? "Low" : "Middle"} sounds shake ${f > 1200 ? "the wide start" : f < 400 ? "the tip" : "the middle"} of the snail most, where the glowing spot is.`,
+          `A sound ${describe(f)} (${f} shakes a second, in slow motion). It shakes the eardrum, the three tiny bones and the liquid in the cochlea. ${f > 1200 ? "High" : f < 400 ? "Low" : "Middle"} sounds shake ${f > 1200 ? "the wide start" : f < 400 ? "the tip" : "the middle"} of the snail most, at the glowing spot.`,
         ];
-      if (state.loud >= 85) say.push(`${state.loud} dB is very loud. Hours of it bend and break hair cells.`);
-      if (lost)
-        say.push(
-          `${lost} of the ${near.length} hair cells here are dead for good: they do not grow back, so this pitch is harder to hear.`,
-        );
+      if (state.loud >= 85) say.push(`${state.loud} dB is very loud: hours of it break hair cells.`);
+      if (lost) say.push(`${lost} of ${near.length} hair cells here are dead for good: they do not grow back.`);
       else if (dead.some(Boolean)) say.push("Some hair cells are dead for good, but not at this pitch.");
-      say.push(
-        "Not to scale: the ear is drawn simply, the real canal is short, and you should never put anything in it.",
-      );
+      say.push("Not to scale. Never put anything in your ear.");
       return say.join(" ");
     };
     const refresh = () => {
@@ -974,29 +991,29 @@ SIMS["ear-sound"] = {
           "drum",
           "Eardrum",
           "A thin tight skin, like the skin of a tabla. Sound makes it shake.",
-          [-1.2, -1.0, 0],
+          [-1.6, -1.1, 0],
           [drum],
         ),
         part(
           "hammer",
           "Hammer",
           "The first tiny bone. It is joined to the eardrum and shakes with it.",
-          [-0.9, 1.5, 0],
+          [-1.3, 1.5, 0],
           [hammer],
         ),
-        part("anvil", "Anvil", "The second tiny bone. It passes the shaking on.", [-0.2, 1.6, 0], [anvil]),
+        part("anvil", "Anvil", "The second tiny bone. It passes the shaking on.", [-0.1, 2.0, 0], [anvil]),
         part(
           "stirrup",
           "Stirrup",
           "The third tiny bone, the smallest in your body. Its flat foot pushes on the cochlea.",
-          [0.5, 0.75, 0],
+          [-0.1, 0.45, 0],
           [stirrup],
         ),
         part(
           "cochlea",
           "Cochlea",
           "A snail-shaped tube full of liquid. The shaking makes ripples in the liquid. High sounds shake the wide start, low sounds the tip.",
-          [1.9, 1.0, 0],
+          [2.2, 1.6, 0],
           cochlea,
           { rank: 1 },
         ),
@@ -1004,7 +1021,7 @@ SIMS["ear-sound"] = {
           "hair",
           "Hair cells",
           "Tiny cells with hairs on top. The ripples bend the hairs and each cell sends a signal. Loud noise breaks them, and they do not grow back.",
-          [2.0, -1.4, 0],
+          [1.0, -1.9, 0],
           hairs,
         ),
         part(
@@ -1017,7 +1034,8 @@ SIMS["ear-sound"] = {
       ],
       () => msg,
     );
-    boneNamesOff(S);
+    boneFit(S);
+    natUp(S); // the ear sits in the top part of the picture, clear of the text panel
     refresh();
   },
 };

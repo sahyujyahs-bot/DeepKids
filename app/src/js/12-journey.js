@@ -28,7 +28,7 @@ const jnyPic = (p, says) => (!p ? "" : motionKind(p.k) ? motionSim(p, says) : co
 const jnyUnit = (u) => {
   const id = u && lensUnit({ unit: u });
   return id
-    ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The full lesson · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${id.slice(-1)}</span></span></button>`
+    ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The full lesson · ${esc(SUBJ[id.split(".")[0]] || "")} · ${uwLvl(id)}</span></span></button>`
     : "";
 };
 const jnyHead = (t, eyebrow) => `<span class="eyebrow">${esc(eyebrow)}</span>${t ? `<h3>${esc(t)}</h3>` : ""}`;

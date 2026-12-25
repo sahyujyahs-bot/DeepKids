@@ -162,7 +162,12 @@ async function guest(b) {
   await p.waitForTimeout(9500);
   ok("after a change, the new lesson is fetched", await weekIn(p));
   const packs = asked.filter((u) => u.endsWith(".bin"));
-  ok("and only that one", packs.length && packs.every((u) => u.includes(next)), packs.join());
+  const wk = await p.evaluate(() => weekUnits()); // the next project may have changed with it
+  ok(
+    "and nothing the week does not need",
+    packs.some((u) => u.includes(next)) && packs.every((u) => wk.some((id) => u.includes(id))),
+    packs.join(),
+  );
   await goOffline(x, true);
   await p.reload().catch(() => {});
   await isUp(p);
@@ -208,6 +213,7 @@ async function member(b) {
   x.net = true;
   await x.setOffline(false);
   ok("back online: what was done is saved to the account", await sent);
+  ok("and what was done while the account was opening is kept", (await p.evaluate(() => S.child)) === "Lir B");
   ok("signed in: no errors", !p.errs.length, p.errs.join(" | "));
   await x.close();
 }

@@ -50,7 +50,7 @@ function trivStart(k, lv) {
 // the packs that have questions at the level chosen
 function trivList() {
   const lv = strmLevel();
-  return `<section class="sec pagetop"><h1>${TRIVIA.name}</h1><p class="sm muted">${TRIVIA.about}</p></section>
+  return `<section class="sec pagetop">${shareHead("stream:trivia", TRIVIA.name)}<p class="sm muted">${TRIVIA.about}</p></section>
    <section class="sec">${strmLevelBar(lv)}
    <div class="grid2">${(DATA.trivia || [])
      .filter((P) => P.levels[lv])
@@ -66,7 +66,7 @@ function trivRound() {
     P = trivPack(T.k),
     n = T.qs.length,
     q = T.qs[T.i],
-    top = `<section class="sec pagetop"><h1>${esc(P.name)}</h1>`;
+    top = `<section class="sec pagetop">${shareHead("triv:" + P.k, P.name)}`;
   if (!q)
     return `${top}<p class="sm muted">Level ${T.lv}</p></section><section class="sec"><div class="card r-you tint"><h2>${T.score} of ${n} right</h2><p>${T.score === n ? "Every one. Try the next level up." : "Each round brings different questions."}</p></div>
    <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button>${likeBtn("triv:" + T.k, "this trivia", "inkheart")}${triedSt().no["triv:" + T.k] ? "" : noBtn("triedno", `data-k="triv:${T.k}"`, "this trivia")}</div></section>`;
@@ -75,7 +75,7 @@ function trivRound() {
    <section class="sec"><div class="card"><b class="heading">${esc(q.p)}</b><div class="col">${q.opts.map(([t, ok], i) => `<button class="btn sm qopt ${!done ? "soft" : ok ? "green" : i === T.pick ? "bad" : "line"}" data-act="trivans" data-c="${i}" ${done ? "disabled" : ""}>${esc(t)}</button>`).join("")}</div>
    ${
      done
-       ? `<p class="sm qwhy"><b>${q.opts[T.pick][1] ? "✓ Right." : "✗ Not this time."}</b> ${esc(q.why)}</p><button class="menurow" data-act="fxopen" data-u="${esc(q.u)}"><span><b>${esc(DATA.units[q.u].title)}</b><br><span class="xs muted">The unit this is from · Class ${q.u.slice(-1)}</span></span></button><button class="btn" data-act="trivnext">${T.i + 1 < n ? "Next question" : "See the score"}</button>`
+       ? `<p class="sm qwhy"><b>${q.opts[T.pick][1] ? "✓ Right." : "✗ Not this time."}</b> ${esc(q.why)}</p><button class="menurow" data-act="fxopen" data-u="${esc(q.u)}"><span><b>${esc(DATA.units[q.u].title)}</b><br><span class="xs muted">The unit this is from · ${uwLvl(q.u)}</span></span></button><button class="btn" data-act="trivnext">${T.i + 1 < n ? "Next question" : "See the score"}</button>`
        : ""
    }</div></section>`;
 }

@@ -32,10 +32,7 @@ function genUnits(subj, lvl) {
     .map(genUnit);
 }
 // the lessons a board keeps for a class: a board with age bands (NIOS Level A, Level B) gives its band's lessons to each class in it
-const bandItem = (board, lvl) =>
-  BOARD_CODES.includes(S.board)
-    ? (BOARD_BANDS[board]?.bands.find((b) => lvl >= b.from && lvl <= b.to)?.item ?? lvl)
-    : lvl;
+const bandItem = (board, lvl) => (BOARD_CODES.includes(S.board) ? (bandAt(board, lvl)?.item ?? lvl) : lvl);
 // the classes a family's boards have lessons for in a subject
 const boardClasses = (boards, s) =>
   [1, 2, 3, 4, 5].filter((l) =>
@@ -71,6 +68,7 @@ function addedUnits(subj, lvl) {
   );
 }
 const collate = (s) => collateAt(s, S.levels[s]);
+// the lessons one level of a subject holds, in teaching order (plannedUnits puts the levels, interests and choices in order)
 function plannedAt(s, l) {
   // the DeepKids track follows its own topic list for the class
   const L = S.board === "combined" && DATA.combined?.[s]?.[l];
@@ -88,19 +86,11 @@ function plannedAt(s, l) {
         }
       }),
     );
-    // a class's own units first; the earlier-class units of its topics follow, so the plan starts at the class they chose
-    const all = fxExpand(base),
-      early = (u) => u.board === "unit" && u.level < l;
-    return orderUnits(
-      s,
-      [...all.filter((u) => !early(u)), ...all.filter(early)],
-      [...c.ex, ...c.gen],
-      m === "plus" ? 1 : 2,
-    );
+    return mixExtra(fxExpand(base), [...c.ex, ...c.gen], m === "plus" ? 1 : 2);
   }
   const c = collateAt(s, l),
     m = modeOf();
-  if (!subjOpen(S.board, boardsOn(), s)) return orderUnits(s, [], c.ex, 1); // only what the family added
+  if (!subjOpen(S.board, boardsOn(), s)) return c.ex; // only what the family added
   let base = [];
   for (const b of [...boardsOn(), ...BORROW()]) {
     const u = c.board.filter((i) => i.board === b);
@@ -110,49 +100,17 @@ function plannedAt(s, l) {
     }
   }
   if (boardsOn()[0] === "combined") base = fxTrack(base, s, l);
-  return orderUnits(s, base, [...c.ex, ...c.gen], m === "plus" ? 1 : 2);
+  return mixExtra(base, [...c.ex, ...c.gen], m === "plus" ? 1 : 2);
 }
-function orderUnits(s, base, extra, every) {
-  const later = (S.later || {})[s] || [],
-    nx = (S.next || {})[s] || [];
-  let b = (S.shuffle || {})[s] ? smartShuffle(base, s) : base;
-  if (S.unschool) b = uwReorder(b); // interests first, a new idea after every two
+// what the family added goes between the level's own lessons, one after every one or two
+function mixExtra(base, extra, every) {
   const out = [];
-  if (!b.length || !extra.length) out.push(...b, ...extra);
-  else {
-    let j = 0;
-    b.forEach((u, i) => {
-      out.push(u);
-      if ((i + 1) % every === 0 && j < extra.length) out.push(extra[j++]);
-    });
-    out.push(...extra.slice(j));
-  }
-  const front = nx.map((k) => out.find((u) => u.k === k)).filter(Boolean),
-    back = out.filter((u) => later.includes(u.k) && !nx.includes(u.k));
-  return [...front, ...out.filter((u) => !nx.includes(u.k) && !later.includes(u.k)), ...back];
-}
-function smartShuffle(list, s) {
-  const R = rng(((S.seed || {})[s] || 7) + list.length),
-    left = [...list],
-    out = [],
-    placed = new Set(),
-    inList = new Set(list.map((u) => u.k));
-  while (left.length) {
-    const ok = left.filter((u) => prereqOf(u).every((k) => placed.has(k) || !inList.has(k) || rank[statusOf(k)] >= 2));
-    const pool = ok.length ? ok : [left[0]],
-      pick = pool[Math.floor(R() * pool.length)];
-    out.push(pick);
-    placed.add(pick.k);
-    left.splice(left.indexOf(pick), 1);
-  }
-  return out;
-}
-function plannedUnits(s) {
-  const o = [];
-  for (let l = S.levels[s]; l <= 5; l++) o.push(...plannedAt(s, l));
-  // a unit that sits in the plan of more than one level is one unit; one marked "not for me" is in no plan
-  const no = new Set(uxNo().map((id) => "unit|" + id));
-  return [...new Map(o.map((u) => [u.k, u])).values()].filter((u) => !no.has(u.k));
+  let j = 0;
+  base.forEach((u, i) => {
+    out.push(u);
+    if ((i + 1) % every === 0 && j < extra.length) out.push(extra[j++]);
+  });
+  return [...out, ...extra.slice(j)];
 }
 const everyUnit = () =>
   S.subjects.flatMap((s) =>
@@ -246,40 +204,66 @@ function sessionsLeft(u) {
   return q;
 }
 // every session still to come in a subject, in order
-const lessonQueue = (subj) => pinOrder(subj, plannedUnits(subj).flatMap(sessionsLeft));
+const lessonQueue = (subj) => stepped(subj, pinOrder(subj, plannedUnits(subj).flatMap(sessionsLeft)));
 // the days those sessions fall on. `wk` is a learning goal that may use weekends for its own lessons, until its date
 function schedule(subj, limitDays = 420, fromTomorrow = false, queue = lessonQueue(subj), wk = goalWeekends()) {
   const out = [];
+  if (S.unschool) {
+    // the board's own days first, then the rest of the plan, one a day
+    if (fromTomorrow) return schedule(subj, limitDays).filter((x) => x.date > today);
+    const put = new Set();
+    uwDays()
+      .slice(0, limitDays)
+      .forEach((D, o) =>
+        D.units.forEach(({ id }) => {
+          const u = id.startsWith(subj + ".") && unitBy("unit|" + id),
+            tot = u && sessionsFor(u);
+          if (!u) return;
+          put.add(u.k);
+          out.push({ date: addDays(today, o), subj, u, n: nextPart(u, tot), tot });
+        }),
+      );
+    lessonOrder(subj)
+      .filter((u) => !put.has(u.k))
+      .slice(0, Math.max(0, limitDays - UWDAYS))
+      .forEach((u, i) => out.push({ date: addDays(today, UWDAYS + i), subj, u, n: 1, tot: sessionsFor(u) }));
+    return out;
+  }
   const days = daysOf(subj);
   let d = parse(S.start > today ? S.start : today);
-  const doneToday = S.log.some((l) => l.date === today && l.subj === subj);
+  const doneToday = S.log.some((l) => l.date === today && l.subj === subj),
+    off = offDays();
   for (let k = 0; k < limitDays && queue.length; k++) {
     const s = iso(d);
     const on = days.includes(d.getDay()) || (wk && isWeekend(s) && s <= wk.by && wk.ks.includes(queue[0].u.k));
-    if (on && !S.skips[s + "|" + subj] && !(s === today && (doneToday || fromTomorrow)))
+    if (on && !off[s] && !S.skips[s + "|" + subj] && !(s === today && (doneToday || fromTomorrow)))
       out.push({ date: s, subj, ...fxTake(queue, s) });
     d.setDate(d.getDate() + 1);
   }
   return out;
 }
 const nextUp = (s) => lessonQueue(s)[0];
+// what is started comes before what is not, and a lesson whose groundwork is shaky waits
 function pinOrder(s, q) {
-  const pin = S.pin && S.pin[s],
-    NX = (S.next || {})[s] || [],
-    P = q.filter((x) => x.u.k === pin),
-    N = NX.flatMap((k) => q.filter((x) => x.u.k === k && x.u.k !== pin)),
-    R = q.filter((x) => x.u.k !== pin && !NX.includes(x.u.k)),
+  const NX = S.next?.[s] || [],
+    N = NX.flatMap((k) => q.filter((x) => x.u.k === k)),
+    R = q.filter((x) => !NX.includes(x.u.k)),
     later = S.later?.[s] || [], // "Do later" holds for a started lesson too
     going = (x) => statusOf(x.u.k) === "learning" && !later.includes(x.u.k);
-  return [...P, ...N, ...R.filter(going), ...readyFirst(R.filter((x) => !going(x)))];
+  return [...N, ...R.filter(going), ...readyFirst(R.filter((x) => !going(x)))];
 }
-// the lessons still to do in a subject, in the order they come up
-const lessonOrder = (s) =>
+// the lessons still to do in a subject, in the order they come up; lessonOrder has today's Shuffle in it too
+const lessonLine = (s) =>
   pinOrder(
     s,
     plannedUnits(s)
       .filter((u) => rank[statusOf(u.k)] < 2)
       .map((u) => ({ u })),
+  ).map((x) => x.u);
+const lessonOrder = (s) =>
+  stepped(
+    s,
+    lessonLine(s).map((u) => ({ u })),
   ).map((x) => x.u);
 // the opposite of logSession: the last session ticked off that day goes back to not done; the day's other sessions stay
 function unlogSession(u, date) {
@@ -339,10 +323,6 @@ const htmlToEl = (h) => {
   return t.content;
 };
 const chNo = (u) => (/^\d+$/.test(u.n) ? "Ch " + u.n : "");
-const lvlLabel = (l) => {
-  const x = DATA.levels[l];
-  return `Level ${l} · Class ${x.cls} · age ${x.age}`;
-};
 const sticker = (s) => `<span class="sticker ${s}">${STATUS[s]}</span>`;
 const PLV = ["gentle", "core", "stretch"],
   PLN = { gentle: "Gentle", core: "Core", stretch: "Stretch" },
@@ -366,14 +346,7 @@ const BNAME = {
 };
 function unitLabel(u) {
   if (!u) return "";
-  const L =
-    u.board === "ncert" || u.board === "waldorf"
-      ? "Class " + u.level
-      : u.board === "cambridge"
-        ? "Stage " + u.level
-        : u.board === "nios"
-          ? "Level " + (u.level <= 3 ? "A" : "B")
-          : "";
+  const L = ["unit", "combined", "gen", "mine", "live"].includes(u.board) ? "" : lvlOf(u);
   const n =
     u.board === "ncert"
       ? "Ch " + u.n

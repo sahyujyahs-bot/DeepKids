@@ -584,7 +584,9 @@
   ]
  },
  "Photography": {
-  "t": [],
+  "t": [
+   "light"
+  ],
   "w": [
    "camera",
    "lens",

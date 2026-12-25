@@ -54,9 +54,9 @@
     if (yes) loadGoogle();
   }
   var CSS =
-    ".b{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;justify-content:center;padding:14px 16px calc(14px + env(safe-area-inset-bottom));background:#fff6ec;color:#1f2440;border-top:2px solid #1f2440;font:15px/1.45 system-ui,sans-serif}" +
-    "p{margin:0;max-width:560px}a{color:#c8402f}.r{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}" +
-    "button{font:600 15px system-ui,sans-serif;white-space:nowrap;padding:10px 18px;border-radius:999px;border:2px solid #1f2440;cursor:pointer;background:#fff;color:#1f2440}" +
+    ".b{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;box-sizing:border-box;display:flex;gap:12px 16px;align-items:center;justify-content:center;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:#fff6ec;color:#1f2440;border-top:2px solid #1f2440;font:14px/1.35 system-ui,sans-serif}" +
+    "p{margin:0;max-width:560px}a{color:#c8402f}.r{display:flex;gap:8px;flex:none}" +
+    "button{font:600 14px system-ui,sans-serif;white-space:nowrap;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid #1f2440;cursor:pointer;background:#fff;color:#1f2440}" +
     "button.y{background:#1f2440;color:#fff}";
   function ask() {
     var host = document.createElement("div"),
@@ -66,10 +66,13 @@
       CSS +
       '</style><div class="b" role="dialog" aria-label="Cookie choice"><p>We use cookies to count visits. <a href="/privacy">Privacy</a></p>' +
       '<div class="r"><button class="n">No thanks</button><button class="y">OK</button></div></div>';
+    var up = true;
     function done(yes) {
       choose(yes);
+      up = false;
+      room();
+      removeEventListener("resize", room);
       host.remove();
-      document.documentElement.style.paddingBottom = "";
     }
     root.querySelector(".n").onclick = function () {
       done(false);
@@ -78,9 +81,17 @@
       done(true);
     };
     document.documentElement.appendChild(host); // the root, so an app that rebuilds the body cannot wipe it
-    // room at the end of the page for the bar, so what it covers can be scrolled clear of it
-    document.documentElement.style.paddingBottom =
-      root.querySelector(".b").offsetHeight + "px";
+    // room at the end of the page for the bar, and --cookie for the app: its own buttons at the foot of the screen
+    // (Build my plan, the tabs) sit above the bar, never under it
+    function room() {
+      var h = up ? root.querySelector(".b").offsetHeight + "px" : "",
+        st = document.documentElement.style;
+      st.paddingBottom = h;
+      if (h) st.setProperty("--cookie", h);
+      else st.removeProperty("--cookie");
+    }
+    room();
+    addEventListener("resize", room);
   }
   function start() {
     if (!saved()) ask();

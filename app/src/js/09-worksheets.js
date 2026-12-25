@@ -1137,7 +1137,7 @@ function wsSinglePage(ws, u) {
         p.k ? `<div class="wk"><b>${i + 1}. ${esc(ws.blocks[i].title || "")}</b><div>${p.k}</div></div>` : "",
       )
       .join("");
-  const tag = `${BOARDN[u.board] || BNAME[u.board] || "DeepKids"} · Class ${u.level} · ${esc(SUBJ[u.subj] || "")}`,
+  const tag = `${BOARDN[u.board] || BNAME[u.board] || "DeepKids"} · ${lvlOf(u)} · ${esc(SUBJ[u.subj] || "")}`,
     cs = getComputedStyle(document.documentElement),
     vars = [
       "--aqua",

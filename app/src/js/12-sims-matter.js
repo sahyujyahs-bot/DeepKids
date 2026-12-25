@@ -370,17 +370,12 @@ function particleBox(S, o) {
    touching), not set by the slider. In this small crowd the crystal melts near kT 0.35 and the liquid is nearly all gas
    by kT 1.0 (a big piece of the same stuff would melt near 0.7: small pieces melt sooner, in life too). */
 const STATE_SAYS = {
-  Solid:
-    "Solid. Each particle is held in its place by the pull of its neighbours. It is never still: it shakes on the spot, and heat makes it shake harder.",
-  Melting:
-    "Melting. The particles now shake so hard that some break out of their places and slip past their neighbours.",
-  Liquid:
-    "Liquid. The particles still touch, almost as close as in the solid, but they slide past each other. So a liquid flows: the block has slumped into a drop. (A crowd this small makes a drop. A big one would spread flat.)",
-  "Liquid and gas":
-    "Liquid with gas around. The fastest particles jump clear of the liquid and fly off alone. That is evaporation. Some fall back in.",
-  Gas: "Gas. The particles fly fast, far apart, and fill the whole box. Between them is empty space: nothing at all, not even air.",
-  "Coming together":
-    "Cooling. The particles are slower now. When slow ones meet, their pull on each other holds them together again.",
+  Solid: "Solid: each particle is held in place by its neighbours' pull. It shakes on the spot, harder with heat.",
+  Melting: "Melting: the shaking is so hard that some particles break out and slip past their neighbours.",
+  Liquid: "Liquid: the particles still touch but slide past each other, so it flows and slumps into a drop.",
+  "Liquid and gas": "Liquid with gas around: the fastest particles jump clear and fly off alone. That is evaporation.",
+  Gas: "Gas: the particles fly fast and far apart, filling the box. Between them is empty space.",
+  "Coming together": "Cooling: slower particles that meet are held together again by their pull.",
 };
 SIMS["three-states"] = {
   title: "One crowd of particles: solid, liquid, gas",
@@ -400,15 +395,21 @@ SIMS["three-states"] = {
       TRAIL = 90,
       trail = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffb04a })),
       line = new Float32Array(TRAIL * 3),
-      name = S.label("", [0, 6.7, 0], 1.3);
+      name = life4Name(S, "Liquid and gas", [0, 6.8, 0], 0.8),
+      followName = life4Name(S, "One particle", [0, 0, 0], 0.5);
     box.group.position.set(-3.5, 0, -2.5);
+    life4Name(S, "Glass box", [3.9, 5.4, 0], 0.5);
+    life4Name(S, "Heat plate", [3.6, 0.3, 2.9], 0.5);
+    life4Name(S, "Particles", [-3.8, 3.2, 2.8], 0.5);
+    life4Name(S, "Orange line: its path", [-3.2, 4.4, 2.8], 0.45);
+    life4Name(S, "A model", [-3.7, 5.4, 0], 0.5);
     trail.geometry.setAttribute("position", new T.BufferAttribute(line, 3));
     trail.frustumCulled = false;
     scene.add(trail);
-    S.orbit.target.set(0, 3, 0);
-    camera.position.set(0, 5.2, 12.2);
+    S.orbit.target.set(0, 3.3, 0);
+    camera.position.set(0, 5.6, 14.4);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 22;
+    S.orbit.maxDistance = 24;
     // the particle to follow: one on the top front edge of the block, where it can be seen
     let one = 0;
     for (let i = 1; i < box.n; i++)
@@ -440,9 +441,7 @@ SIMS["three-states"] = {
       if (now === state) return;
       state = now;
       name.userData.set(now);
-      S.say(
-        `${STATE_SAYS[now]} These are the same particles all the time: only the heat changes. This is a model, useful and always a little wrong: real particles are not hard balls and have no colour, and even a speck of dust holds far more of them than anyone could count. In real air the gaps between particles are about ten times the width of a particle; here they are only about two.`,
-      );
+      S.say(`${STATE_SAYS[now]} Same particles, only the heat changes. (A model: real ones are not balls.)`);
     };
     const mark = () => {
       const p = box.where(one);
@@ -452,6 +451,7 @@ SIMS["three-states"] = {
       line.set([p.x, p.y, p.z], (points - 1) * 3);
       trail.geometry.setDrawRange(0, points);
       trail.geometry.attributes.position.needsUpdate = true;
+      followName.position.set(p.x, p.y + 0.9, p.z + 0.5);
     };
     const slider = S.slider("Heat", [1, 10, 2, 0.1], "", (v) => {
       kT = 0.1 + 0.14 * (v - 1);
@@ -467,7 +467,7 @@ SIMS["three-states"] = {
     S.toggle("Follow one particle", true, (on) => {
       follow = on;
       box.paint(one, on ? 0xffb04a : 0x58b7ff);
-      trail.visible = on;
+      trail.visible = followName.visible = on;
     });
     S.frame((dt) => {
       if (follow) mark();
@@ -477,6 +477,7 @@ SIMS["three-states"] = {
       }
     });
     read();
+    life4Lift(S);
   },
 };
 
@@ -508,23 +509,28 @@ SIMS["syringe-squeeze"] = {
       startPush = box.n / box.volume(),
       bar = new T.Mesh(new T.BoxGeometry(1, 0.5, 0.5), new T.MeshStandardMaterial({ color: 0xffc83d })),
       UNIT = 1.05, // length of the bar for the push at the start
-      reading = S.label("", [-1.6, -1.7, 1.6], 1.6),
-      warm = S.label("", [1.2, 3.7, 0], 1.5);
+      reading = life4Name(S, "Push on the walls: ×1.0", [0, 5.5, 0], 0.5),
+      warm = life4Name(S, "Gas hotter than walls", [0, 6.2, 0], 0.5);
     box.group.position.set(-LONG / 2 - 0.6, 0.6, -1.2);
     const left = box.group.position.x;
-    bar.position.set(left, -0.6, 1.6);
+    reading.position.x = warm.position.x = left + 3.6;
+    bar.position.set(left, 4.2, 0);
     scene.add(bar);
     for (const times of [1, 2, 4, 8]) {
       const tick = new T.Mesh(new T.BoxGeometry(0.05, 0.8, 0.6), new T.MeshBasicMaterial({ color: 0xffffff }));
-      tick.position.set(left + times * UNIT, -0.6, 1.6);
+      tick.position.set(left + times * UNIT, 4.2, 0);
       scene.add(tick);
-      S.label(`×${times}`, [left + times * UNIT, -0.02, 1.6], 0.6);
+      life4Name(S, `×${times}`, [left + times * UNIT, 4.85, 0], 0.5);
     }
-    S.label("blocked tip", [left + 0.9, 3.6, 0], 0.7);
-    S.orbit.target.set(0, 1.2, 0);
-    camera.position.set(0, 3.2, 10.4);
+    life4Name(S, "Blocked tip", [left + 0.9, 0.1, 1.5], 0.5);
+    life4Name(S, "Gas particles", [left + 3.4, 0.1, 1.5], 0.5);
+    life4Name(S, "Heat plate", [left + 6.4, 0.1, 1.5], 0.5);
+    life4Name(S, "Not to scale", [left + 7.4, 5.5, 0], 0.45);
+    const plungerName = life4Name(S, "Plunger", [left + LONG * 0.5, 3.55, 0], 0.5);
+    S.orbit.target.set(0, 3.3, 0);
+    camera.position.set(0, 5.3, 13.2);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 24;
+    S.orbit.maxDistance = 26;
     let ml = START_ML,
       kelvin = START_K,
       numbers = false,
@@ -534,25 +540,24 @@ SIMS["syringe-squeeze"] = {
       const times = ((START_ML / ml) * kelvin) / START_K,
         room =
           ml === START_ML
-            ? "The gas has the room it started with."
+            ? "The gas has its starting room."
             : ml < START_ML
-              ? "The same particles have less room, so they reach the walls more often."
-              : "The same particles have more room, so they reach the walls less often. Nothing sucks the plunger back: the air outside pushes harder on it than the gas inside does.",
+              ? "Less room: the particles reach the walls more often."
+              : "More room: fewer hits on the walls. Nothing sucks the plunger: outside air pushes it.",
         heat =
           kelvin === START_K
             ? ""
             : kelvin > START_K
-              ? " Hotter particles fly faster, so they hit the walls harder and more often."
-              : " Cooler particles fly slower, so they hit the walls more gently and less often.",
+              ? " Hotter particles hit harder and more often."
+              : " Cooler particles hit more gently and less often.",
         rule = numbers
-          ? ` The rule, for the same amount of gas: pressure × volume ÷ kelvin temperature stays the same. Now it is ${+(100 * times).toFixed(0)} kPa × ${ml} mL ÷ ${kelvin} K, which is the same as 100 × 10 ÷ 300 at the start. So half the volume at the same temperature gives double the pressure. ${kelvin} K is ${kelvin - 273} °C. The rule fits only once the gas is back at the temperature of the walls: squeeze fast and the gas is hotter for a moment, and pushes harder. Squeezed very hard, the push here comes out a little above the rule, because the drawn particles take up some of the room. Real gases do the same, but only when squeezed far harder than this.`
+          ? ` Pressure × volume ÷ temperature stays the same: ${+(100 * times).toFixed(0)} kPa × ${ml} mL ÷ ${kelvin} K (${kelvin - 273} °C).`
           : "";
-      S.say(
-        `${room}${heat} ${times === 1 ? "The push on the walls is what it was at the start." : `The push on the walls should be about ${+times.toFixed(1)} times the push at the start.`}${rule} Not to scale: only 220 particles, drawn far too big and too close, so the bar trembles. Real air has so many that the push is steady. Between the particles is empty space. Never heat a closed container at home: it can burst.`,
-      );
+      S.say(`${room}${heat}${rule} Never heat a closed container.`);
     };
     S.slider("Room for the gas", [2.5, FULL_ML, START_ML, 0.5], " mL", (v) => {
       ml = v;
+      plungerName.position.x = left + LONG * (v / FULL_ML);
       box.lid(v / FULL_ML);
       tell();
     });
@@ -577,7 +582,8 @@ SIMS["syringe-squeeze"] = {
       reading.userData.set(
         `Push on the walls: ${numbers ? Math.round(times * 10) * 10 + " kPa" : "×" + times.toFixed(1)}`,
       );
-      warm.userData.set(gasT > (kelvin / START_K) * 1.12 ? "gas hotter than the walls" : "");
+      warm.userData.set(gasT > (kelvin / START_K) * 1.12 ? "Gas hotter than walls" : "");
     });
+    life4Lift(S);
   },
 };

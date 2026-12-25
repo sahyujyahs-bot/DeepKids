@@ -1137,7 +1137,7 @@ function strmGo(id) {
 function strmIdea(B) {
   const U = strmUnits(B);
   return U.length
-    ? `<div class="card"><span class="eyebrow">The idea behind this</span><div class="col">${U.map((id) => `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">A unit to learn from · Class ${id.split(".L")[1]}</span></span></button>`).join("")}</div></div>`
+    ? `<div class="card"><span class="eyebrow">The idea behind this</span><div class="col">${U.map((id) => `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">A unit to learn from · ${uwLvl(id)}</span></span></button>`).join("")}</div></div>`
     : "";
 }
 // what a build needs as a prep item: the same one in the prep lists, the shopping list and on the build's own page
@@ -1146,7 +1146,7 @@ const strmPrep = (B) =>
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
 function strmPage(B, o) {
   const n = B.steps.length;
-  return `<section class="sec pagetop"><h1>${esc(B.name)}</h1><p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
+  return `<section class="sec pagetop">${shareHead("make:" + B.id, B.name)}<p class="strmtag"><b>Activity: you do and make this</b> · ${n} steps · Level ${B.level}</p></section>
    <section class="sec"><div class="card"><span class="eyebrow">What you need</span>${strmPrep(B)
      .map(
        (p) =>
@@ -1232,7 +1232,7 @@ function viewStream() {
   const now = STREAMS.find((s) => s.k === ui.strm);
   if (!now) return strmHome();
   const lv = strmLevel();
-  return `<section class="sec pagetop"><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
+  return `<section class="sec pagetop">${shareHead("stream:" + now.k, now.name)}<p class="sm muted">${now.about}</p></section>
    <section class="sec">
    ${strmLevelBar(lv)}
    <div class="grid2">${strmAll(now.k)
@@ -1248,6 +1248,8 @@ function viewStream() {
 Object.assign(ACT, {
   strmpick(b) {
     navPush();
+    tab = "stream";
+    ui.strmOpen = null;
     ui.strm = b.dataset.k;
     sfx("tap");
     render();

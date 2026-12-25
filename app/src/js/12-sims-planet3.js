@@ -97,12 +97,17 @@ SIMS["rain-takes-litter"] = {
     things[2].mesh.rotation.z = Math.PI / 2;
     things[3].mesh = p3Ball(T, 0.3, 0x8a8f98, [0, 0, 0], scene);
     things[3].mesh.scale.y = 0.7;
-    for (const th of things) th.tag = S.label(th.name, [0, 0, 0], 0.6);
-    S.label("drain", [DRAIN, up(DRAIN) + 1.25, 0], 0.6);
-    S.label("pond", [4.5, -1.9, 1.3], 0.6);
-    const binTag = S.label("bin", [-3.4, 1.25, -1.75], 0.6);
-    camera.position.set(0.4, 3.4, 9.4);
-    S.orbit.target.set(0.4, -0.1, 0);
+    for (const th of things) th.tag = S.label(th.name, [0, 0, 0], 0.5);
+    S.label("drain", [DRAIN, up(DRAIN) + 2.5, 0], 0.5);
+    S.label("pond", [4.6, -1.9, 1.7], 0.5);
+    S.label("pipe under ground", [3.4, -2.1, 1.3], 0.45);
+    S.label("street", [-1.4, up(-1.4) - 0.7, 1.9], 0.5);
+    S.label("rain drops", [-3.4, 3, 0], 0.5);
+    const binTag = S.label("bin", [-3.4, 1.25, -1.75], 0.5),
+      waterTag = S.label("rain water", [-0.3, up(-0.3) - 0.2, 1.7], 0.45),
+      floodTag = S.label("flood", [0.7, up(0.7) + 0.9, 0.6], 0.5);
+    camera.position.set(0.4, 2.6, 11);
+    S.orbit.target.set(0.4, -1.3, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
     const draw = () => {
@@ -119,11 +124,12 @@ SIMS["rain-takes-litter"] = {
           else if (go === 1) stuck++;
         }
         th.mesh.position.set(x, y, z);
-        th.tag.position.set(x, y + 0.5 + (i % 2) * 0.4, z);
+        th.tag.position.set(x, y + 0.5 + i * 0.5, z);
         th.tag.visible = !(th.light && binOn);
       });
       const flood = stuck >= 2 ? p3Part((rain - 6) / 4) : 0;
-      water.visible = rain > 0;
+      water.visible = waterTag.visible = rain > 0;
+      floodTag.visible = flood > 0;
       water.material.opacity = 0.15 + rain * 0.03;
       puddle.visible = flood > 0;
       puddle.scale.set(0.4 + flood * 0.6, 1 + flood * 3, 1);
@@ -133,16 +139,16 @@ SIMS["rain-takes-litter"] = {
       binTag.userData.set(binOn ? "bin: 3 things" : "bin: empty");
       S.say(
         rain === 0
-          ? `A dry street on a slope. ${binOn ? "The wrapper, bag and cup are in the bin." : "A wrapper, a plastic bag, a paper cup and a pebble lie on it."} Slide the rain.`
+          ? "A dry street on a slope, with litter on it. Slide the rain."
           : binOn
-            ? "The light things are in the bin, so the rain runs clean into the drain and on to the pond. The pebble is still on the street: water cannot carry heavy things far."
-            : `Rain water runs down the slope and carries the light things with it. ${
+            ? "The light things are in the bin, so the rain runs clean into the drain. The heavy pebble stays."
+            : `Rain water carries the light things down the street. ${
                 flood
-                  ? "The bag and cup block the drain, so the street floods. "
+                  ? "The bag and cup block the drain: the street floods! "
                   : stuck
-                    ? "They pile up at the mouth of the drain. "
+                    ? "They pile up at the drain. "
                     : ""
-              }${slipped ? "The wrapper slipped through and now floats in the pond. " : ""}The heavy pebble stays. Nobody sees where litter ends up.`,
+              }${slipped ? "The wrapper reached the pond. " : ""}The heavy pebble stays.`,
       );
     };
     S.slider("Rain", [0, 10, 4, 1], "", (v) => ((rain = v), draw()));
@@ -210,12 +216,16 @@ SIMS["twin-pit-toilet"] = {
     evBox(T, [0.42, 0.3, 0.42], 0x666666, [0, -0.55, 0], scene); // the box where the pipe is turned
     heap.position.set(3.7, 0.25, 0.6);
     scene.add(soak, heap);
-    S.label("toilet", [0, 2.5, -0.2], 0.6);
-    const heapTag = S.label("safe manure", [3.5, 0.95, 0.6], 0.55);
-    camera.position.set(0, 0.8, 10.8);
-    S.orbit.target.set(0, -0.6, 0);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 18;
+    S.label("toilet", [0, 2.6, -0.2], 0.55);
+    S.label("pipe box", [0, -0.95, 0.7], 0.45);
+    S.label("brick rings", [-3.3, -0.35, 0.9], 0.45);
+    S.label("soil", [3.8, -1.7, -0.5], 0.5);
+    const heapTag = S.label("safe manure", [3.5, 0.95, 0.6], 0.5),
+      soakTag = S.label("water soaking", [0, -1.2, 1.2], 0.45);
+    camera.position.set(0, -0.6, 12);
+    S.orbit.target.set(0, -1.9, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 20;
     // what a pit is doing in a year: filling, resting, or dug out and waiting
     const stateOf = (pit) => {
       const t = years - pit.starts;
@@ -242,14 +252,16 @@ SIMS["twin-pit-toilet"] = {
       heap.scale.setScalar(Math.min(1.6, 0.8 + dugOut * 0.25));
       soak.visible = showSoak;
       soak.userData.x = pits[using].x;
+      soakTag.visible = showSoak;
+      soakTag.position.x = pits[using].x * 1.9;
       S.say(
-        `Year ${years}. One mug of water flushes the toilet into pit ${using + 1}. Water soaks out between the bricks, and the soil filters it. ${
+        `Year ${years}: flush water goes into pit ${using + 1}. ${
           other.kind === "resting"
-            ? `Pit ${2 - using} is full and resting: soil bacteria are turning the waste into dry manure, safe after about a year or two.`
+            ? `Pit ${2 - using} is full and resting while bacteria make safe manure (about a year or two).`
             : other.kind === "dug out"
-              ? `Pit ${2 - using} has been dug out: what was in it is now dry, safe manure, like soil, for fields and trees. People who do cleaning work deserve respect and safe tools.`
-              : `When this pit is full, after a few years, the family turns the pipe to pit ${2 - using}. (This design does not suit places where ground water is very near the surface.)`
-        } (Times are rough.)`,
+              ? `Pit ${2 - using} was dug out: the dry, safe manure goes to fields. Cleaning workers deserve respect.`
+              : `When it is full, the pipe is turned to the other pit. (Not for very high ground water.)`
+        }`,
       );
     };
     S.slider("Years", [0, 12, 5, 0.5], "", (v) => ((years = v), draw()));
@@ -296,13 +308,16 @@ SIMS["paper-fibres-round"] = {
     evBox(T, [6.2, 0.1, 4], 0x5a6472, [0, -2.2, 0], scene); // the tray the short bits fall into
     evBox(T, [0.5, 2.6, 0.5], 0x2a3342, [-3.6, -0.9, -0.01], scene).material = esGlass(T, 0.25);
     scene.add(fibres);
-    S.label("strength", [-3.6, 0.75, 0], 0.55);
-    S.label("sludge: bits too short", [0.4, -2.7, 1.6], 0.55);
-    const sheetTag = S.label("", [0.3, 1.5, 0], 0.65);
-    camera.position.set(-0.3, 4.2, 7.6);
-    S.orbit.target.set(-0.3, -0.8, 0);
-    S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 16;
+    S.label("strength", [-3.6, 0.75, 0], 0.5);
+    S.label("sludge: too short", [0.4, -2.8, 1.6], 0.5);
+    S.label("tray", [2.9, -2.45, 1.6], 0.45);
+    S.label("steel ball", [1.9, 1.25, 0.4], 0.45);
+    S.label("paper fibres", [-1.6, 0.6, 1.8], 0.45);
+    const sheetTag = S.label("", [0.3, 2, 0], 0.55);
+    camera.position.set(-0.3, 2.5, 10.5);
+    S.orbit.target.set(-0.3, -1.6, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 18;
     const draw = () => {
       let kept = 0,
         grip = 0;
@@ -331,17 +346,15 @@ SIMS["paper-fibres-round"] = {
       ball.position.set(1.3, torn ? -1.75 : 0.42 - (1 - strength) * 0.25, 0.4);
       sheetTag.userData.set(rounds ? `recycled ${rounds} time${rounds > 1 ? "s" : ""}` : "new paper");
       S.say(
-        `${rounds ? "" : "Paper is a mat of thin plant fibres that grip each other. "}${
-          rounds === 0
-            ? "In new paper the fibres are long, so the sheet is strong enough to hold the steel ball."
-            : `Each time paper is recycled it is soaked and stirred, and that breaks some fibres. After ${rounds} round${rounds > 1 ? "s" : ""} the fibres are shorter${kept < N ? `, and ${N - kept} of ${N} were too short and washed out as sludge` : ""}. ${
-                torn
-                  ? "The sheet tears and the ball falls through."
-                  : strength < 0.5
-                    ? "The sheet is weak."
-                    : "The sheet still holds."
-              }`
-        } ${addNew ? "Mills mix in new long fibres (pale) to keep paper strong." : "A fibre can go round about five to seven times."}${rounds ? "" : " (Fibres are drawn far bigger than they are: a few millimetres long.)"}`,
+        rounds === 0
+          ? "New paper: long fibres grip each other, so the sheet holds the steel ball. (Fibres are drawn much bigger than real.)"
+          : `Recycled ${rounds} time${rounds > 1 ? "s" : ""}: the fibres get shorter${kept < N ? `, and ${N - kept} of ${N} washed out as sludge` : ""}. ${
+              torn
+                ? "The sheet tears and the ball falls."
+                : strength < 0.5
+                  ? "The sheet is weak."
+                  : "The sheet still holds."
+            }${addNew ? " Pale new fibres keep it strong." : ""}`,
       );
     };
     S.slider("Times recycled", [0, 8, 2, 1], "", (n) => ((rounds = n), draw()));
@@ -382,12 +395,15 @@ SIMS["mix-and-unmix"] = {
       [3.75, 0, 0.1, 4.6],
     ])
       evBox(T, [w, 0.6, d], 0x65728a, [x, 0.2, z], scene);
-    S.label("wet waste", [-1.9, 1.3, -2.2], 0.65);
-    S.label("dry waste", [1.9, 1.3, -2.2], 0.65);
-    camera.position.set(0, 7.2, 6.8);
-    S.orbit.target.set(0, 0, 0.2);
-    S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 16;
+    S.label("wet: peels", [-1.9, 1.1, -2.3], 0.5);
+    S.label("dry: paper", [1.9, 1.1, -2.3], 0.5);
+    S.label("tray", [-3.2, 0.8, 2.4], 0.45);
+    S.label("divider", [0, 0.8, 2.4], 0.45);
+    const soakTag = S.label("brown: soaked", [2.3, 0.8, 2.4], 0.45);
+    camera.position.set(0, 8, 8.5);
+    S.orbit.target.set(0, 0, 2.2);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 18;
     const draw = () => {
       const mix = p3Part(shakes / MIXED_BY);
       let spoiled = 0;
@@ -407,19 +423,18 @@ SIMS["mix-and-unmix"] = {
         }
       });
       const left = 2 * EACH - sortedBack;
+      soakTag.visible = spoiled > 0;
       S.say(
         shakes === 0
           ? "Sorted: peels (wet waste) on the left, clean paper (dry waste) on the right. Slide to shake the tray."
-          : `${shakes} shake${shakes > 1 ? "s" : ""}, a moment's work, mixed everything. ${
-              spoiled
-                ? `${spoiled} of ${EACH} papers have soaked up food juice (brown), and a paper mill will not take them. `
-                : ""
+          : `${shakes} shake${shakes > 1 ? "s" : ""} mixed everything in a moment. ${
+              spoiled ? `${spoiled} of ${EACH} papers soaked up food juice and are spoiled. ` : ""
             }${
               sortedBack === 0
-                ? "Now tap to sort them back, one thing each tap."
+                ? "Tap to sort them back, one thing a tap."
                 : left
-                  ? `You have tapped ${sortedBack} times and ${left} things are still mixed.`
-                  : `It took ${sortedBack} taps to sort them again, and the soaked paper stays spoiled. Sorting is easiest at the moment you throw.`
+                  ? `${left} things are still mixed.`
+                  : `It took ${sortedBack} taps to sort again. Sort when you throw!`
             }`,
       );
     };
@@ -440,33 +455,27 @@ SIMS["water-to-the-home"] = {
       ROUTES = {
         Tap: [
           [[-4.4, 3.4, 0], "Rain falls on the hills."],
-          [[-4.1, 1.2, 0.5], "The rain runs down in streams."],
-          [[-2.5, 0.12, 0.3], "The streams fill a lake or a river."],
-          [
-            [-0.7, 0.6, 0],
-            "At the water works the water is cleaned: mud settles, sand filters it, and a little chlorine kills germs.",
-          ],
-          [[1.2, 0.15, 0], "Pumps push the clean water along a big pipe."],
-          [[1.2, 3, 0], "The pumps lift it into a high tank."],
-          [[2.2, 0.1, 0.6], "From the high tank, water runs down pipes under the street by its own weight."],
-          [[3.7, 0.9, 0.85], "The tap is the end of a long journey. Many people worked to bring this water."],
+          [[-4.1, 1.2, 0.5], "Rain runs down in streams."],
+          [[-2.5, 0.12, 0.3], "Streams fill a lake or river."],
+          [[-0.7, 0.6, 0], "At the water works the water is cleaned: mud settles, sand filters, chlorine kills germs."],
+          [[1.2, 0.15, 0], "Pumps push clean water along a big pipe."],
+          [[1.2, 3, 0], "Pumps lift it into a high tank."],
+          [[2.2, 0.1, 0.6], "From the tank, water runs down street pipes by its own weight."],
+          [[3.7, 0.9, 0.85], "The tap ends a long journey. Many people brought this water."],
         ],
         Handpump: [
           [[-4.4, 3.4, 0], "Rain falls."],
           [[-3.9, 0.05, FRONT], "Some rain soaks into the ground."],
-          [[-3.7, -1.2, FRONT], "It sinks down through the soil, which filters it."],
-          [[-2.7, -1.4, FRONT], "It fills the gaps between grains of sand and rock. This is groundwater."],
+          [[-3.7, -1.2, FRONT], "It sinks through soil, which filters it."],
+          [[-2.7, -1.4, FRONT], "It fills gaps between sand and rock: groundwater."],
           [[-2.7, 0.95, FRONT - 0.5], "A handpump lifts groundwater up a pipe. Wells and borewells reach it too."],
-          [[-0.6, 0.5, 2.1], "Someone carries it home, pot by pot. Water is heavy: one litre is one kilogram."],
+          [[-0.6, 0.5, 2.1], "Someone carries it home. One litre weighs one kilogram."],
         ],
         Tanker: [
-          [
-            [-0.7, 0.6, 0],
-            "Where no pipe reaches, or the taps run dry, a tanker lorry is filled at the works or a borewell.",
-          ],
+          [[-0.7, 0.6, 0], "Where pipes do not reach, a tanker lorry is filled at the works or a borewell."],
           [[1.6, 0.3, 0.9], "The tanker drives through the streets."],
-          [[3, 0.55, 2], "People wait for it with pots and drums."],
-          [[0.9, 0.6, 2.1], "The home fills a drum. It must last until the next tanker comes."],
+          [[3, 0.55, 2], "People wait with pots and drums."],
+          [[0.9, 0.6, 2.1], "The home fills a drum to last until the next tanker."],
         ],
       },
       lines = {},
@@ -518,6 +527,13 @@ SIMS["water-to-the-home"] = {
     S.label("tap", [4.2, 1.8, 0.8], 0.5);
     S.label("handpump", [-2.9, 1.4, FRONT], 0.5);
     S.label("tanker", [3.1, 1.15, 2], 0.5);
+    S.label("hill", [-5, 1.9, 0], 0.5);
+    S.label("cloud", [-3.3, 3.9, 0], 0.5);
+    S.label("home with drum", [-0.6, 0.1, 2.8], 0.5);
+    S.label("drum", [1.2, 0.1, 2.8], 0.5);
+    S.label("blue line: its path", [-0.5, -0.9, FRONT + 0.2], 0.5);
+    S.label("not to scale", [-3.6, -1.5, FRONT + 0.2], 0.5);
+    const dropTag = S.label("water drop", [0, 0, 0], 0.45);
     for (const [name, stops] of Object.entries(ROUTES))
       lines[name] = p3Pipe(
         T,
@@ -526,16 +542,17 @@ SIMS["water-to-the-home"] = {
         0x3db8ff,
         scene,
       );
-    camera.position.set(0, 6, 11.6);
-    S.orbit.target.set(0, 0.5, 0.8);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 20;
+    camera.position.set(0, 3, 12.7);
+    S.orbit.target.set(0, -0.9, 0.8);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 22;
     const draw = () => {
       const stops = ROUTES[route],
         at = Math.round(along * (stops.length - 1));
       for (const [name, line] of Object.entries(lines)) line.visible = name === route;
       drop.position.copy(lines[route].userData.curve.getPoint(along));
-      S.say(`${route}, step ${at + 1} of ${stops.length}: ${stops[at][1]} (Not to scale.)`);
+      dropTag.position.copy(drop.position).add({ x: -0.9, y: 0.7, z: 0.3 });
+      S.say(`${route}, step ${at + 1} of ${stops.length}: ${stops[at][1]}`);
     };
     S.slider("Follow the water", [0, 1, 0.45, 0.01], "", (u) => ((along = u), draw()));
     S.buttons(Object.keys(ROUTES).map((name) => [name, () => ((route = name), draw())]));
@@ -554,7 +571,7 @@ SIMS["ice-land-ice-sea"] = {
       floe = evBox(T, [1, 1, 1], 0xf2fbff, [-1.7, 0, 0], scene),
       cap = evBox(T, [1.9, 1, 1.9], 0xf2fbff, [2.4, 0, 0], scene),
       drips = waveDots(T, 10, 0x9fd0ff, 0.08),
-      levelTag = S.label("", [-0.4, 2.9, 1.25], 0.6);
+      levelTag = S.label("", [-0.4, 2.7, 1.25], 0.5);
     let seaMelt = 0,
       landMelt = 0;
     sea.material = new T.MeshStandardMaterial({ color: 0x2f7fd0, transparent: true, opacity: 0.6, roughness: 0.2 });
@@ -562,11 +579,14 @@ SIMS["ice-land-ice-sea"] = {
     evBox(T, [2.3, 2.1, 2.4], 0x8a6a45, [2.35, 1.05, 0], scene); // the land
     evBox(T, [7.1, 0.035, 0.03], 0xff5a4a, [0, START, 1.26], scene); // a mark at the starting level
     scene.add(drips);
-    S.label("start level", [-2.6, START - 0.3, 1.3], 0.5);
-    S.label("floating ice", [-1.7, 3.5, 0], 0.6);
-    S.label("ice on land", [2.4, 3.9, 0], 0.6);
-    camera.position.set(0, 2.6, 10.2);
-    S.orbit.target.set(0, 1.6, 0);
+    S.label("red mark: start", [-2.2, START - 0.35, 1.3], 0.5);
+    S.label("floating ice", [-1.7, 3.5, 0], 0.5);
+    S.label("ice on land", [2.4, 3.9, 0], 0.5);
+    S.label("sea water", [-1.9, 0.5, 1.3], 0.5);
+    S.label("land", [2.4, 0.9, 1.3], 0.5);
+    S.label("melt water", [0.9, 2.15, 1.1], 0.45);
+    camera.position.set(0, 1.6, 9.7);
+    S.orbit.target.set(0, 0.5, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
     const draw = () => {
@@ -594,11 +614,11 @@ SIMS["ice-land-ice-sea"] = {
       S.say(
         `${Math.round(seaMelt * 100)}% of the floating ice and ${up}% of the land ice have melted. ${
           up
-            ? "Melt water from the land is new water for the sea, so the level rises above the red mark."
+            ? "Land melt water is new water for the sea, so the level rises above the red mark. (Warm water swells too.)"
             : seaMelt
-              ? "The level has not moved: floating ice already pushes aside as much water as it turns into."
-              : "Slide to melt each kind of ice and watch the red mark."
-        } ${up ? "(Sea water also swells as it warms, which raises the level too.)" : "(In real seas, melting sea ice makes a tiny rise, because the sea is salty and the ice is not.)"}`,
+              ? "The level stays: floating ice already pushes aside as much water as it becomes. (Salty real seas rise a tiny bit.)"
+              : "Slide to melt each ice and watch the red mark."
+        }`,
       );
     };
     S.slider("Melt the floating ice", [0, 100, 50, 5], "%", (v) => ((seaMelt = v / 100), draw()));
@@ -633,21 +653,25 @@ SIMS["ice-sunlight-loop"] = {
         evBox(T, [0.5, 1, 0.5], 0xe8963a, [-3.9, 0, 0], scene),
         evBox(T, [0.5, 1, 0.5], 0xe8963a, [-3.0, 0, 0], scene),
       ],
-      capTag = S.label("ice", [-0.9, R + 0.35, 0], 0.6);
+      capTag = S.label("ice", [-1, R + 0.5, 0], 0.5);
     let push = 0,
       rounds = 0,
       loopOn = true;
     globe.rotation.y = 3.3; // India and Asia face the child
     cap.position.copy(globe.position);
     scene.add(cap);
-    evBox(T, [1.7, 0.04, 0.6], 0xffffff, [-3.45, -1.2, 0], scene);
+    evBox(T, [1.7, 0.04, 0.6], 0xffffff, [-3.45, 0.2, 0], scene);
     S.label("push", [-3.95, 2.1, 0], 0.5);
-    S.label("push + loop", [-3.1, 2.6, 0], 0.5);
-    S.label("sunlight", [4.3, 3.1, 0], 0.55);
-    camera.position.set(0, 1.2, 10.6);
-    S.orbit.target.set(0, 0.5, 0);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 18;
+    S.label("push + loop", [-3.1, 2.7, 0], 0.5);
+    S.label("sunlight", [4.1, 3.1, 0], 0.55);
+    S.label("toy Earth", [0.6, -2.9, 0], 0.6);
+    S.label("sea", [-0.9, -0.6, R], 0.5);
+    const backTag = S.label("bounced back", [1.3, 4, 0], 0.5),
+      warmTag = S.label("orange dots", [3.8, 0.8, 0], 0.55);
+    camera.position.set(0, 0.6, 12);
+    S.orbit.target.set(0, -0.9, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 20;
     const draw = () => {
       // the push, plus what each round of the loop adds: push × (1 + GAIN + GAIN² + …)
       const total = loopOn ? (push * (1 - GAIN ** (rounds + 1))) / (1 - GAIN) : push,
@@ -664,19 +688,20 @@ SIMS["ice-sunlight-loop"] = {
         ray.warm.position.set(x, y, 0);
         ray.warm.visible = !onIce;
       });
+      backTag.visible = RAYS.some((a) => a < edge);
+      warmTag.visible = RAYS.some((a) => a >= edge);
       [push, total].forEach((v, i) => {
         bars[i].scale.y = Math.max(0.03, Math.abs(v) * 0.75);
-        bars[i].position.y = -1.2 + (Math.sign(v) * bars[i].scale.y) / 2;
+        bars[i].position.y = 0.2 + (Math.sign(v) * bars[i].scale.y) / 2;
         bars[i].material.color.set(v < 0 ? 0x5aa9ff : 0xe8963a);
       });
       capTag.userData.set(total > 0 ? "less ice" : total < 0 ? "more ice" : "ice");
       S.say(
-        (push === 0
-          ? "No push: nothing changes. White ice sends sunlight back to space (white arrows). Dark sea soaks it up (orange dots)."
+        push === 0
+          ? "No push, no change. White ice bounces sunlight back (white arrows); dark sea soaks it up (orange dots)."
           : !loopOn
-            ? `A small push makes this toy Earth a little ${warmer ? "warmer" : "cooler"}, and with the loop switched off that is all.`
-            : `A small push makes this toy Earth a little ${warmer ? "warmer" : "cooler"}. So there is ${warmer ? "less" : "more"} ice, so ${warmer ? "more" : "less"} sunlight is soaked up, so it gets ${warmer ? "warmer" : "cooler"} still: a loop. After ${rounds} time${rounds === 1 ? "" : "s"} round, the change is ${(total / push).toFixed(2)} times the push. Each round adds less, so the loop settles.`) +
-          " This is a toy with made-up sizes, not a forecast. The real Earth has many loops: some grow a change, some calm it.",
+            ? `A small push makes this toy Earth a little ${warmer ? "warmer" : "cooler"}. The loop is off, so that is all.`
+            : `A small push makes this toy Earth a little ${warmer ? "warmer" : "cooler"}: ${warmer ? "less" : "more"} ice, ${warmer ? "more" : "less"} sunlight soaked up, ${warmer ? "warmer" : "cooler"} still. After ${rounds} round${rounds === 1 ? "" : "s"} the change is ${(total / push).toFixed(2)} times the push; each round adds less, so it settles. (Made-up sizes.)`,
       );
     };
     S.slider("Push (cooler or warmer)", [-2, 2, 1, 1], "", (v) => ((push = v), draw()));
@@ -703,7 +728,7 @@ SIMS["hundred-forecasts"] = {
         new T.RingGeometry(NEAR - 0.06, NEAR, 40).rotateX(-Math.PI / 2),
         new T.MeshBasicMaterial({ color: 0xffffff }),
       ),
-      countTag = S.label("", [0, 3.3, 0], 0.75);
+      countTag = S.label("", [0, 3.3, -1.5], 0.65);
     let shown = 25,
       unsure = 2;
     geo.setAttribute("position", new T.BufferAttribute(pos, 3));
@@ -727,11 +752,14 @@ SIMS["hundred-forecasts"] = {
       p3Ball(T, r, 0xdfe6f0, [-5.2 + dx, 0.9, 0], scene);
     scene.add(lines, ring);
     S.label("rain clouds now", [-4.6, 1.75, 0], 0.55);
-    S.label("town", [TOWN[0], 1.05, TOWN[1]], 0.6);
-    S.label("sea", [-3.2, 0.3, 2.4], 0.5);
-    S.label("land", [3.4, 0.3, 2.4], 0.5);
-    camera.position.set(0, 8, 7.4);
-    S.orbit.target.set(0, 0, 0.2);
+    S.label("town", [TOWN[0], 1.05, TOWN[1]], 0.55);
+    S.label("sea", [-3.2, 0.3, 2.6], 0.55);
+    S.label("land", [3.4, 0.3, 2.6], 0.55);
+    S.label("blue line: rain", [-3, 0.3, -3.4], 0.55);
+    S.label("orange line: miss", [2.4, 0.3, -3.4], 0.55);
+    S.label("rain ring", [3.3, 0.3, 1.5], 0.55);
+    camera.position.set(0, 8.2, 9.2);
+    S.orbit.target.set(0, 0, 2.2);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
     // one run: the same rules every time; only the start differs, by a tiny bit that grows along the way
@@ -764,11 +792,11 @@ SIMS["hundred-forecasts"] = {
       geo.setDrawRange(0, shown * (STEPS - 1) * 2);
       countTag.userData.set(`rain in ${rainy} of ${shown} runs`);
       S.say(
-        `Nobody can measure all the air exactly. So forecasters run the same weather rules many times, each from a start changed a tiny bit. Blue runs bring rain to the town; orange runs miss. ${
+        `Each line is one forecast run, started a tiny bit differently. Blue runs rain on the town; orange miss. ${
           shown === RUNS
-            ? `${rainy} of 100 runs: the forecast says "${rainy}% chance of rain".`
-            : `So far, ${rainy} of ${shown}. Show all 100 to read the chance.`
-        } (A picture of the method, not real weather data.)`,
+            ? `${rainy} of 100 rain: "${rainy}% chance of rain". `
+            : `${rainy} of ${shown} so far: show all 100. `
+        }(A method picture, not real data.)`,
       );
     };
     S.slider("Runs shown", [1, RUNS, 25, 1], "", (v) => ((shown = v), draw()));
@@ -787,14 +815,15 @@ SIMS["weather-station"] = {
       cups = new T.Group(),
       gusts = [0, 1, 2].map(() => simArrow(S, 0xbfe6ff, 0.08)),
       gauges = [
-        [1.5, 0.28],
-        [3.1, 0.75],
-      ].map(([x, r]) => {
+        [1.5, 0.28, "narrow"],
+        [3.1, 0.75, "wide"],
+      ].map(([x, r, kind]) => {
         p3Cyl(T, [r, r, 1.8], 0, [x, 0.9, 1], scene, esGlass(T, 0.22));
         return {
           x,
+          kind,
           fill: p3Cyl(T, [r * 0.94, r * 0.94, 1], 0x3d93e0, [x, 0, 1], scene),
-          tag: S.label("", [x, 2.25, 1], 0.55),
+          tag: S.label("", [x + 0.2, 2.35 + (kind === "wide" ? 0.65 : 0), 1], 0.5),
         };
       });
     let from = 225,
@@ -828,12 +857,15 @@ SIMS["weather-station"] = {
     }
     cups.position.set(0, 2.05, -1.2);
     scene.add(vane, cups);
-    S.label("wind vane", [-2.2, 3.45, 0], 0.55);
-    S.label("cups", [0, 2.65, -1.2], 0.55);
-    S.label("rain gauges", [2.3, 2.9, 1], 0.55);
-    camera.position.set(0.4, 4.4, 10);
-    S.orbit.target.set(0.4, 1.2, 0);
-    S.orbit.minDistance = 6;
+    S.label("wind vane", [-2.2, 3.5, 0], 0.5);
+    S.label("red: wind from", [-2.2, 4.15, 0], 0.5);
+    S.label("cups", [-0.4, 3, -1.2], 0.5);
+    S.label("rain gauges", [2.6, 4, 1], 0.5);
+    S.label("blue: wind blows", [0.2, 4.9, 0], 0.5);
+    S.label("grass", [-3.6, 0.4, 1.6], 0.5);
+    camera.position.set(0.4, 3.4, 11);
+    S.orbit.target.set(0.4, 0.6, 0.5);
+    S.orbit.minDistance = 7;
     S.orbit.maxDistance = 18;
     const draw = () => {
       const b = from * DEG,
@@ -855,10 +887,10 @@ SIMS["weather-station"] = {
         const h = Math.max(0.01, rain * MM);
         g.fill.scale.y = h;
         g.fill.position.y = h / 2;
-        g.tag.userData.set(`${rain} mm`);
+        g.tag.userData.set(`${g.kind}: ${rain} mm`);
       }
       S.say(
-        `${speed ? `The vane's red arrow points to where the wind comes from: the ${WINDS[from / 45]}${from === 225 ? " (like the monsoon wind over much of India in June)" : ""}. ` : "No wind: the cups stand still, and the vane stays where the last wind left it. "}Faster wind spins the cups faster. ${rain ? `Both rain gauges show ${rain} mm. The wide one caught more water, but over a wider floor, so the depth is the same.` : "No rain today: both gauges are empty."}`,
+        `${speed ? `The red arrow points to where the wind comes from: the ${WINDS[from / 45]}${from === 225 ? " (June's monsoon wind over much of India)" : ""}. Faster wind, faster cups.` : "No wind: the cups stand still."} ${rain ? `The wide gauge catches more water over a wider floor, so both read ${rain} mm.` : "No rain: both gauges are empty."}`,
       );
     };
     S.slider("Wind comes from", [0, 315, 225, 45], "°", (v) => ((from = v), draw()));
@@ -901,30 +933,31 @@ SIMS["thin-skin-of-air"] = {
         0,
       ],
       tags = [
-        S.label("weather: 12 km", [0, 0, 0], 0.7),
-        S.label("100 km", [0, 0, 0], 0.7),
-        S.label("station: 400 km", [0, 0, 0], 0.7),
+        S.label("weather: 12 km", [0, 0, 0], 0.6),
+        S.label("space starts: 100 km", [0, 0, 0], 0.6),
+        S.label("space station: 400 km", [0, 0, 0], 0.6),
+        S.label("blue glow: air", [0, 0, 0], 0.6),
       ];
+    S.label("Earth", [0, 0, R], 0.7);
     p3Ball(T, R, 0, [0, 0, 0], scene, new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 0.9 })).rotation.y =
       3.3; // India and Asia face the child
     station.material = new T.MeshBasicMaterial({ color: 0xffffff });
-    camera.position.set(0, 1.2, 11.5);
-    S.orbit.target.set(0, 0.6, 0);
-    S.orbit.minDistance = 4.5;
-    S.orbit.maxDistance = 18;
+    camera.position.set(0, 0.8, 12);
+    S.orbit.target.set(0, -0.7, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 20;
     S.slider("Stretch the air", [1, 10, 1, 1], "×", (k) => {
       shells.forEach((sh, i) => sh.scale.setScalar(R + LAYERS[i].km * KM * k));
       station.position.set(...at(400, -28, k));
       station.rotation.z = 28 * DEG;
-      tags[0].position.set(...at(450 / k, 74, k));
-      tags[1].position.set(...at(100 + 260 / k, 30, k));
+      tags[0].position.set(...at(450 / k, 82, k));
+      tags[1].position.set(...at(100 + 260 / k, 52, k));
       tags[2].position.set(...at(400 + 330 / k, -28, k));
+      tags[3].position.set(...at(40 + 200 / k, -85, k));
       S.say(
-        `${
-          k === 1
-            ? "This is the true scale. Can you even see the air? About three quarters of all the air, and nearly all the weather, is in the lowest 12 km or so. On a football that would be about as thick as two sheets of paper. A space station flies about 400 km up."
-            : `Here the air is drawn ${k} times too thick, so you can see its layers. The air has no sharp edge: it thins and fades. People have agreed to call 100 km up the start of space.`
-        } Every living being shares this one thin layer.`,
+        k === 1
+          ? "True scale: the air is a very thin skin. Most air and weather lie in the lowest 12 km. Every living being shares it."
+          : `The air is drawn ${k} times too thick so you can see its layers. It has no sharp edge: people agreed that space starts 100 km up.`,
       );
     });
   },
@@ -967,15 +1000,17 @@ SIMS["sleeping-leaves-clock"] = {
       sun = p3Ball(T, 0.45, 0, [0, 0, 0], scene, new T.MeshBasicMaterial({ color: 0xffd24a })),
       moon = p3Ball(T, 0.32, 0, [0, 0, 0], scene, new T.MeshBasicMaterial({ color: 0xdfe3ea })),
       box = evBox(T, [2.9, 3.3, 2.3], 0, [0, 1.65, 0], scene),
-      timeTag = S.label("", [0, 4.3, 0], 0.75),
-      boxTag = S.label("dark box", [0, 3.6, 0], 0.55);
+      timeTag = S.label("", [-3.1, 3.5, 0], 0.5),
+      boxTag = S.label("dark box", [1.3, 3.55, 1.2], 0.5),
+      skyTag = S.label("Sun", [0, 0, 0], 0.5);
     let hour = 9,
       dark = false;
     box.material = new T.MeshBasicMaterial({ color: 0x05070f, transparent: true, opacity: 0.35, depthWrite: false });
     p3Cyl(T, [4.4, 4.4, 0.2], 0x3f6f3a, [0, -0.1, 0.4], scene);
     p3Cyl(T, [0.5, 0.38, 0.6], 0xb5653a, [0, 0.3, 0], scene);
     p3Cyl(T, [0.06, 0.07, 2], 0x5f9a4a, [0, 1.4, 0], scene);
-    S.label("bean plant", [0, -0.45, 1], 0.55);
+    S.label("bean plant", [0, -0.45, 1], 0.5);
+    S.label("leaves", [1.9, 2.6, 0.8], 0.5);
     for (const f of FLOWERS) {
       p3Cyl(T, [0.04, 0.04, 0.9], 0x5f9a4a, [f.x, 0.45, f.z], scene);
       p3Ball(T, 0.15, 0xf2c94c, [f.x, 0.93, f.z], scene);
@@ -991,15 +1026,15 @@ SIMS["sleeping-leaves-clock"] = {
       });
       S.label(f.name, [f.x, -0.25 - (Math.abs(f.x) < 2 ? 0.45 : 0), f.z + 0.5], 0.5);
     }
-    camera.position.set(0, 3, 9);
-    S.orbit.target.set(0, 1.75, 0);
-    S.orbit.minDistance = 6;
+    camera.position.set(0, 2.2, 10.5);
+    S.orbit.target.set(0, -0.4, 0);
+    S.orbit.minDistance = 7;
     S.orbit.maxDistance = 18;
     const draw = () => {
       const h = hour % 24,
         sunUp = Math.max(0, Math.sin((Math.PI * (h - 6)) / 12)),
         a = (Math.PI * ((h + 18) % 12)) / 12, // how far across the sky the Sun (by day) or the Moon (by night) has gone
-        inSky = [-5 * Math.cos(a), 0.4 + 4.6 * Math.sin(a), -3],
+        inSky = [-4.6 * Math.cos(a), 0.4 + 2.4 * Math.sin(a), -3],
         ownHour = dark ? (hour * 24) / DARK_DAY : hour, // the hour the bean's own clock has reached
         up = 0.5 + 0.5 * Math.cos((2 * Math.PI * (ownHour - 13)) / 24),
         late = Math.round(hour - ownHour),
@@ -1008,6 +1043,8 @@ SIMS["sleeping-leaves-clock"] = {
       sun.visible = day;
       moon.visible = !day;
       (day ? sun : moon).position.set(...inSky);
+      skyTag.position.set(inSky[0], inSky[1] + 0.7, inSky[2]);
+      skyTag.userData.set(day ? "Sun" : "Moon");
       S.sun.position.set(inSky[0], inSky[1], 4);
       S.sun.intensity = 0.15 + 1.9 * sunUp;
       S.ambient.intensity = 0.6 + 0.6 * sunUp;
@@ -1020,9 +1057,9 @@ SIMS["sleeping-leaves-clock"] = {
           open.length ? `Open now: ${open.join(", ")}.` : "No flower here is open now."
         } ${
           dark
-            ? `In the dark box the bean still keeps time, with a clock inside their own cells. With no morning light to set it, the clock drifts: ${late ? `about ${late} hour${late > 1 ? "s" : ""} late by now` : "only a little so far"}.`
-            : "Each flower opens when their own visitors are about: bees by day, moths by night."
-        } (Hours are rough, and differ with place and season.)`,
+            ? `In the dark box the bean still keeps time with a clock inside their cells, but it drifts: ${late ? `about ${late} hour${late > 1 ? "s" : ""} late` : "only a little so far"}.`
+            : "Each flower opens when its visitors are about: bees by day, moths by night. (Hours are rough.)"
+        }`,
       );
     };
     S.slider("Hours gone by", [0, 71, 9, 1], "", (v) => ((hour = v), draw()));
@@ -1049,9 +1086,11 @@ SIMS["washing-machine-list"] = {
       drum = new T.Group(),
       water = new T.Mesh(new T.BufferGeometry(), new T.MeshBasicMaterial({ color: 0x3d93e0 })),
       spill = p3Cyl(T, [1.9, 1.9, 0.04], 0x3d93e0, [X, 0.02, 1.3], scene),
-      panel = mechText(S, [0, 0, 0], 0.0105, 6, true),
-      doorTag = S.label("", [X, -0.4, 1], 0.55),
-      waterTag = S.label("", [X, -0.95, 1], 0.55);
+      panel = mechText(S, [0, 0, 0], 0.0105, 7, true),
+      doorTag = S.label("", [X, 0.7, 1.1], 0.6),
+      waterTag = S.label("", [X, 0.2, 1.1], 0.6),
+      waterName = S.label("water", [X, 1.2, 1.2], 0.4),
+      spillTag = S.label("spilled water", [X + 1.9, 0.5, 1.5], 0.5);
     let ticks = 0,
       doorShut = true,
       sensorOk = true,
@@ -1070,10 +1109,12 @@ SIMS["washing-machine-list"] = {
     evBox(T, [1.1, 0.06, 0.8], 0x2f8f5b, [X, 3.33, 0], scene); // the board the chip sits on
     evBox(T, [0.45, 0.12, 0.45], 0x15171c, [X, 3.42, 0], scene);
     scene.add(hole, drum, water, door);
-    S.label("chip", [X, 3.95, 0], 0.6);
-    camera.position.set(0.3, 2.2, 8.8);
-    S.orbit.target.set(0.3, 1.5, 0);
-    S.orbit.minDistance = 6;
+    S.label("chip", [X, 3.95, 0], 0.55);
+    S.label("door", [X - 0.9, 2.7, 1.2], 0.5);
+    S.label("drum", [X + 0.9, 2.7, 1.2], 0.5);
+    camera.position.set(0.3, 1.2, 9.8);
+    S.orbit.target.set(0.3, 0.4, 0);
+    S.orbit.minDistance = 7;
     S.orbit.maxDistance = 18;
     const draw = () => {
       let level = 0; // how much water is in the drum: 0.5 is "full", 1 is over the top
@@ -1093,27 +1134,27 @@ SIMS["washing-machine-list"] = {
       water.geometry.dispose();
       water.geometry = new T.ExtrudeGeometry(shape, { depth: 0.01, bevelEnabled: false });
       water.visible = level > 0;
-      spill.visible = flood;
+      spill.visible = spillTag.visible = flood;
+      waterName.visible = level > 0;
       door.rotation.y = doorShut ? 0 : -1.9;
       doorTag.userData.set(`door sensor: ${doorShut ? "SHUT" : "OPEN"}`);
       waterTag.userData.set(
         `water sensor: ${!sensorOk ? "broken" : level >= 0.5 ? "FULL" : level ? "not full" : "EMPTY"}`,
       );
-      panel.set(LINES.map((t, i) => `${i === line ? ">" : "  "} ${i + 1} ${t}`));
+      panel.set(["THE CHIP'S LIST", ...LINES.map((t, i) => `${i === line ? ">" : "  "} ${i + 1} ${t}`)]);
       S.say(
         [
           doorShut
-            ? "The chip reads its list from the top. Line 1: it asks the door sensor, which says SHUT, so it may go on. Slide the clock."
-            : "Line 1: the chip asks the door sensor. It says OPEN, so the chip waits, and it will wait for ever. Shut the door.",
+            ? "Line 1: the chip asks the door sensor. It says SHUT, so the chip goes on. Slide the clock."
+            : "Line 1: the door sensor says OPEN, so the chip waits for ever. Shut the door.",
           !sensorOk
-            ? `Line 2: the chip fills and keeps asking the water sensor. The sensor is broken and never says FULL, so the chip keeps filling${flood ? " and water spills on the floor" : ""}. A chip cannot see: it believes its sensors.`
-            : "Line 2: the chip opens the water valve and keeps asking the water sensor: is it FULL yet?",
-          "Line 3: the sensor said FULL, so the chip shut the valve. Now it turns the drum to wash.",
-          "Line 4: the chip opens the drain and waits for the water sensor to say EMPTY.",
+            ? `Line 2: the water sensor is broken and never says FULL, so the chip keeps filling${flood ? " and water spills" : ""}. A chip cannot see: it believes its sensors.`
+            : "Line 2: the chip fills the drum and keeps asking the water sensor: is it FULL yet?",
+          "Line 3: the sensor said FULL, so the chip shuts the valve and turns the drum to wash.",
+          "Line 4: the chip opens the drain and waits for the sensor to say EMPTY.",
           "Line 5: the chip spins the drum fast, to fling water out of the clothes.",
-          "Line 6: beep! The list is done. The chip did just what its list said, in order, and nothing else.",
-        ][line] +
-          (line === 5 || !sensorOk ? " (A real machine's list has thousands of lines, with safety checks.)" : ""),
+          "Line 6: beep! The chip did just what its list said, in order. (Real lists have thousands of lines.)",
+        ][line],
       );
     };
     S.slider("Clock ticks", [0, 7, 2, 1], "", (v) => ((ticks = v), draw()));
@@ -1135,14 +1176,11 @@ SIMS["station-to-fan"] = {
           [-4.6, 2.4, 0],
           "A power station makes mains electricity. At Idukki in Kerala, falling water turns its machines.",
         ],
-        [[-2.7, 3.5, 0], "Tall towers carry it across the land on thick wires. Never go near these wires."],
-        [[-0.9, 3.5, 0], "The wires run for many kilometres, over fields and hills."],
-        [
-          [0.8, 2.6, 0],
-          "A transformer near your street makes the electricity weaker, to suit homes. It can still kill.",
-        ],
-        [[2.2, 2.9, 0.2], "A wire comes to the house and passes through a meter."],
-        [[3.5, 2.45, 0.2], "Wires inside the wall lead to the switch and the fan. Switch on!"],
+        [[-2.7, 3.5, 0], "Tall towers carry it on thick wires. Never go near them."],
+        [[-0.9, 3.5, 0], "The wires run many kilometres over fields and hills."],
+        [[0.8, 2.6, 0], "A transformer near your street weakens it to suit homes. It can still kill."],
+        [[2.2, 2.9, 0.2], "A wire comes to the house."],
+        [[3.5, 2.45, 0.2], "Wires in the wall lead to the switch and fan. Switch on!"],
       ],
       wire = p3Pipe(
         T,
@@ -1153,7 +1191,8 @@ SIMS["station-to-fan"] = {
       ),
       dot = p3Ball(T, 0.17, 0, [0, 0, 0], scene, new T.MeshBasicMaterial({ color: 0xfff27a })),
       gap = p3Ball(T, 0.2, 0, [-1.8, 3.5, 0], scene, new T.MeshBasicMaterial({ color: 0xff4a3a })),
-      gapTag = S.label("break in the line", [-1.8, 4.15, 0], 0.55),
+      gapTag = S.label("break in the line", [-1.8, 4.2, 0], 0.5),
+      dotTag = S.label("path dot", [0, 0, 0], 0.5),
       fan = new T.Group(),
       hand = new T.Group(),
       bulb = p3Ball(T, 0.15, 0, [4.4, 2.3, 0.2], scene, new T.MeshBasicMaterial()),
@@ -1191,18 +1230,26 @@ SIMS["station-to-fan"] = {
     evBox(T, [0.9, 0.7, 0.5], 0x8a5a3a, [4.25, 0.4, 0.5], scene);
     p3Cyl(T, [0.08, 0.08, 0.45], 0xd0453a, [4.25, 0.86, 0.5], scene).rotation.z = Math.PI / 2;
     scene.add(fan, hand);
-    S.label("power station", [-4.4, 3.45, 0], 0.55);
+    S.label("power station", [-4.4, 3.45, 0], 0.5);
     S.label("transformer", [0.8, 3.15, 0], 0.5);
-    S.label("fan", [3.5, 3.3, 0.2], 0.55);
-    S.label("clock", [2.75, 1.2, -0.8], 0.45);
-    S.label("torch", [4.25, 1.25, 0.6], 0.45);
-    camera.position.set(-0.3, 2.8, 11);
-    S.orbit.target.set(-0.3, 1.6, 0);
-    S.orbit.minDistance = 6;
+    S.label("fan", [3.1, 3.4, 0.2], 0.5);
+    S.label("clock", [2.75, 1.2, -0.8], 0.5);
+    S.label("torch", [4.25, 1.25, 0.6], 0.5);
+    S.label("tower", [-2.7, 0.6, 0.8], 0.5);
+    S.label("tower", [-0.9, 0.6, 0.8], 0.5);
+    S.label("thick wires", [-1.8, 2.7, 0.5], 0.5);
+    S.label("house", [3.5, 0.35, 1.1], 0.5);
+    S.label("bulb", [4.55, 2.85, 0.4], 0.5);
+    S.label("not to scale", [-4.4, -0.55, 1.5], 0.5);
+    camera.position.set(-0.3, 1.8, 11);
+    S.orbit.target.set(-0.3, 0.2, 0);
+    S.orbit.minDistance = 7;
     S.orbit.maxDistance = 20;
     const draw = () => {
       const at = Math.round(along * (STOPS.length - 1));
       dot.position.copy(wire.userData.curve.getPoint(along));
+      dotTag.position.copy(dot.position).add({ x: 0.1, y: -0.65, z: 0.4 });
+      dotTag.visible = !cut;
       dot.visible = !cut;
       gap.visible = gapTag.visible = cut;
       wire.material.color.set(cut ? 0x666b73 : 0xe8c24a);
@@ -1210,8 +1257,8 @@ SIMS["station-to-fan"] = {
       torch.material.color.set(cut ? 0xfff2a0 : 0x3a3f47);
       S.say(
         cut
-          ? "Power cut! Somewhere the path is broken, so no mains electricity reaches the house. The fan and the bulb stop. The torch and the wall clock keep working: they carry their own cells."
-          : `Step ${at + 1} of ${STOPS.length}: ${STOPS[at][1]} ${at === STOPS.length - 1 ? "The dot only shows the path: nothing travels all that way. The wire is already full of tiny charges, and the station's push passes along them." : "(Not to scale.)"}`,
+          ? "Power cut! The path is broken, so the fan and bulb stop. The torch and wall clock keep going: they carry their own cells."
+          : `Step ${at + 1} of ${STOPS.length}: ${STOPS[at][1]}${at === STOPS.length - 1 ? " The dot shows the path only: the wire is already full of charges, and the push passes along them." : ""}`,
       );
     };
     S.slider("Follow the wire", [0, 1, 0.3, 0.01], "", (u) => ((along = u), draw()));
@@ -1292,11 +1339,15 @@ SIMS["light-maker-or-not"] = {
       ["phone", 2.6, 0.75, 0.8],
       ["firefly", -2.9, 3.5, -0.6],
       ["Moon", 2.5, 4.2, -1.9],
+      ["room lamp", 0, 4.85, 0],
+      ["table", -3.3, 0.3, 0.9],
+      ["window", 1.2, 3.1, -1.9],
     ])
       S.label(name, [x, y, z], 0.5);
-    camera.position.set(0, 2.5, 9.4);
-    S.orbit.target.set(0, 2.1, 0);
-    S.orbit.minDistance = 5;
+    const beamTag = S.label("torch light", [-0.85, 2.05, 0.2], 0.45);
+    camera.position.set(0, 1.8, 10.2);
+    S.orbit.target.set(0, 0.9, 0);
+    S.orbit.minDistance = 6;
     S.orbit.maxDistance = 12;
     const draw = () => {
       const makers = [
@@ -1312,7 +1363,7 @@ SIMS["light-maker-or-not"] = {
       lamp.material.color.setScalar(0.08 + room * 0.92);
       torchLamp.intensity = on.torch ? 5 : 0;
       torchTip.material.color.set(on.torch ? 0xfff6d0 : 0x22262c);
-      beam.visible = on.torch;
+      beam.visible = beamTag.visible = on.torch;
       flame.visible = on.diya;
       diyaLamp.intensity = on.diya ? 2.2 : 0;
       screen.material.color.set(on.phone ? 0xa8d4ff : 0x05070a);
@@ -1320,9 +1371,9 @@ SIMS["light-maker-or-not"] = {
       S.say(
         `Making light now: ${makers.join(", ")}. ${
           lit
-            ? "The steel spoon, the mirror and the walls make no light. You see them because they send some of that light back to your eyes."
-            : "The spoon and the mirror are still on the table, but they make no light, so in the dark you cannot see them. The firefly makes light inside their own body."
-        } The Moon makes no light either: it sends back the Sun's light.`,
+            ? "The spoon, mirror and walls make no light: they send some of it back to your eyes."
+            : "The spoon and mirror make no light, so in the dark you cannot see them."
+        } The Moon sends back the Sun's light.`,
       );
     };
     S.slider("Room lamp", [0, 1, 0.2, 0.1], "", (v) => ((room = v), draw()));
@@ -1354,7 +1405,6 @@ SIMS["string-four-ways"] = {
       still = evBox(T, [1, 0.04, 0.04], 0xf2e6c0, [0, Y, 0], scene),
       fill = p3Cyl(T, [0.3, 0.3, 1], 0x3d93e0, [EDGE + 0.1, 0, 0], scene),
       swing = [1, -1].map(() => waveCurve(T, 60, 0xf2e6c0, 0.04, 0.45)),
-      panel = mechText(S, [0, 0, 0], 0.0105, 2, true),
       set = { ...BASE, pluck: 4 };
     let string = null,
       note = "";
@@ -1364,11 +1414,14 @@ SIMS["string-four-ways"] = {
     evBox(T, [0.04, 2, 0.04], 0xf2e6c0, [EDGE + 0.1, Y - 1, 0], scene);
     p3Cyl(T, [0.34, 0.34, 1.3], 0, [EDGE + 0.1, -1.65, 0], scene, esGlass(T, 0.25));
     scene.add(...swing);
-    const bridgeTag = S.label("bridge", [0, 1.55, 0], 0.55);
-    S.label("bottle of water", [EDGE - 0.6, -2.6, 0], 0.55);
-    camera.position.set(0.2, 2, 9.4);
-    S.orbit.target.set(0.2, 0, 0);
-    S.orbit.minDistance = 6;
+    const bridgeTag = S.label("bridge", [0, 1.55, 0], 0.5);
+    S.label("bottle: the pull", [EDGE - 1.6, -1.7, 0], 0.5);
+    S.label("string", [-2, 1.9, 0], 0.5);
+    S.label("fixed post", [X0 + 0.5, 1.35, 0], 0.45);
+    S.label("table", [-2.6, -0.6, 0.9], 0.5);
+    camera.position.set(0.2, -0.3, 10.5);
+    S.orbit.target.set(0.2, -1.3, 0);
+    S.orbit.minDistance = 7;
     S.orbit.maxDistance = 18;
     const hz = () => BASE.hz * (BASE.len / set.len) * Math.sqrt(set.pull / BASE.pull) * (BASE.thick / set.thick),
       end = () => X0 + set.len * CM,
@@ -1390,9 +1443,8 @@ SIMS["string-four-ways"] = {
       fill.position.y = -2.28 + fill.scale.y / 2;
       swing.forEach((line, i) => line.userData.put(X0, end(), (x) => shape(x, i ? -1 : 1)));
       if (S.calm) string.userData.put(X0, end(), (x) => shape(x, 1));
-      panel.set([`Pitch: ${f} Hz`, `Loudness: ${set.pluck < 4 ? "soft" : set.pluck < 8 ? "medium" : "loud"}`]);
       S.say(
-        `This string shakes to and fro ${f} times a second: ${f} hertz (drawn in slow motion). Pluck harder: a wider swing and a louder sound, but the same pitch. Shorter, tighter or thinner: a higher pitch. Four times the pull gives only twice the pitch.${note}`,
+        `${f} hertz: the string shakes ${f} times a second (drawn slow). Loudness: ${set.pluck < 4 ? "soft" : set.pluck < 8 ? "medium" : "loud"}. Pluck harder for louder; shorter, tighter or thinner for higher.${note}`,
       );
     };
     S.slider("Pluck (soft to hard)", [1, 10, 4, 1], "", (v) => ((set.pluck = v), draw()));
@@ -1405,9 +1457,7 @@ SIMS["string-four-ways"] = {
         () => {
           note =
             (waveBeep([{ freq: hz(), vol: set.pluck / 10 }], 1.2) ? "" : WAVE_NO_SOUND) +
-            (hz() < 130
-              ? " (A phone's small speaker can hardly play a note this low.)"
-              : " (Our ears also hear some pitches as louder than others.)");
+            (hz() < 130 ? " (A phone speaker can hardly play so low.)" : " (Ears hear some pitches louder.)");
           draw();
         },
       ],

@@ -201,13 +201,13 @@ const hsh = (s) => {
    comes first the next day, then the ones with a mistake, then the other finished ones that are not mastered; one place a day is
    kept for a mastered unit that is due. A mistake is a wrong answer, or something mixed up when the child taught the unit or
    answered its big question at the end
-   (S.rfm[unit].mix, the day it was marked): the whole unit comes back the next day until a refresher goes well. A day's refresher is at most 20 questions, 5 from each of up
-   to 4 units, taking turns across the subjects. Questions test ideas: no word meanings, fill-ins or matching. */
+   (S.rfm[unit].mix, the day it was marked): the whole unit comes back the next day until a refresher goes well. A day's refresher is as long as the family chose, two
+   minutes a question, up to 5 questions from each unit, taking turns across the subjects. Questions test ideas: no word meanings, fill-ins or matching. */
 const RF_PER = 5,
-  RF_MAX = 20,
   RF_DAYS = 2, // right on this many different days before a unit is mastered: once in one sitting may only be a good memory
   RF_SOON = 2, // days until the second time
   RF_FAR = 120; // the longest wait
+const rfLen = () => Math.max(RF_PER, Math.round(RFS().mins / 2)); // how many questions a day's refresher has
 const rfIsDk = (k) => k.startsWith("unit|");
 const rfRight = (k) => answersBy().right[k] || 0;
 const rfTitle = (k) => {
@@ -265,7 +265,7 @@ function rfQueue(date) {
 function rfPick(date) {
   const Q = rfQueue(date),
     subs = S.subjects.filter((s) => Q.some((x) => x.subj === s)),
-    max = Math.max(1, Math.min(RF_MAX / RF_PER, Math.round(RFS().mins / 10))),
+    max = Math.ceil(rfLen() / RF_PER),
     off = subs.length ? Math.floor(parse(date) / 864e5) % subs.length : 0,
     order = [...subs.slice(off), ...subs.slice(0, off)],
     pick = [],
@@ -337,7 +337,7 @@ async function rfBuild(date) {
     try {
       L = rfIsDk(x.k) ? rfDkQuestions(await fxLoad(x.k.slice(5)), x.k, date) : rfBookQuestions(unitByK(x.k), date);
     } catch (e) {}
-    L = L.filter((y) => !used.has(y.id)).slice(0, RF_PER);
+    L = L.filter((y) => !used.has(y.id)).slice(0, Math.min(RF_PER, rfLen() - slots.length));
     L.forEach((y) => {
       used.add(y.id);
       slots.push({ ty: "qz", k: x.k, g: x.g, q: y });
@@ -360,7 +360,7 @@ async function rfBuild(date) {
       built: true,
       mins: slots.length * 2,
       topics,
-      slots: slots.slice(0, RF_MAX),
+      slots,
       title: "Quick revision quiz",
       sub: `${slots.length} questions from ${topics.length} unit${topics.length > 1 ? "s" : ""}, ${n} subject${n > 1 ? "s" : ""}`,
     },
@@ -375,7 +375,7 @@ function rfPlan(date) {
   if (date < today || !RFS().days.includes(parse(date).getDay())) return null; // only on the days the family chose
   const picks = rfPick(date);
   if (!picks.length) return null;
-  const n = Math.min(RF_MAX, picks.length * RF_PER);
+  const n = Math.min(rfLen(), picks.length * RF_PER);
   return {
     date,
     mins: n * 2,
@@ -429,7 +429,7 @@ function lvqOffer() {
   const L = S.subjects.filter(fxHasPQ),
     r = ui.lvqDone;
   if (!L.length) return "";
-  return `<section class="card"><b class="heading">Check ${esc(S.child || "your child")}'s level</b><p class="sm">A 2-minute quiz per subject. It finds the class your child is at now, so the plan starts in the right place.</p>${r ? `<p class="sm"><b>${SUBJ[r.s]}: Class ${r.lvl}.</b> ${r.lvl === S.levels[r.s] ? "That's the class the plan already uses." : `The plan uses Class ${S.levels[r.s]}.`}</p>${r.lvl !== S.levels[r.s] ? `<button class="btn sm" data-act="lvqset" data-s="${r.s}" data-l="${r.lvl}">Use Class ${r.lvl} for ${SUBJ[r.s]}</button>` : ""}` : ""}<div class="row">${L.map((s) => `<button class="btn soft sm" data-act="lvq" data-s="${s}">${SUBJ[s]}</button>`).join("")}</div></section>`;
+  return `<section class="card"><b class="heading">Check ${esc(S.child || "your child")}'s level</b><p class="sm">A 2-minute quiz per subject. It finds the ${lvlWord().toLowerCase()} your child is at now, so the plan starts in the right place.</p>${r ? `<p class="sm"><b>${SUBJ[r.s]}: ${lvlWord()} ${r.lvl}.</b> ${r.lvl === S.levels[r.s] ? "That's what the plan already uses." : `The plan uses ${lvlWord()} ${S.levels[r.s]}.`}</p>${r.lvl !== S.levels[r.s] ? `<button class="btn sm" data-act="lvqset" data-s="${r.s}" data-l="${r.lvl}">Use ${lvlWord()} ${r.lvl} for ${SUBJ[r.s]}</button>` : ""}` : ""}<div class="row">${L.map((s) => `<button class="btn soft sm" data-act="lvq" data-s="${s}">${SUBJ[s]}</button>`).join("")}</div></section>`;
 }
 // the questions of a DeepKids unit's finished parts (a quiz part, a worksheet), loaded once when the quiz page opens
 const qBankOf = (u) => (rfIsDk(u.k) ? ui.dkq?.[u.k] || [] : qBank(u));
@@ -565,7 +565,7 @@ function rfsetBody() {
     mastered = stateLists().mastered;
   if (!Q.length && !mastered.length)
     return `<p class="note">No finished units to revise yet. When your child finishes a unit, a quick revision quiz from it shows up on Today and here, until they answer ${RF_PER} of its questions right on two different days.</p>`;
-  return `<p class="sm">Every unit your child finishes comes back until they answer ${RF_PER} of its questions right on two different days. After that the wait grows each time it goes well. A day's refresher is at most ${RF_MAX} questions, ${RF_PER} from each of up to ${RF_MAX / RF_PER} units, taking turns across all subjects.</p>
+  return `<p class="sm">Every unit your child finishes comes back until they answer ${RF_PER} of its questions right on two different days. After that the wait grows each time it goes well. A day's refresher has up to ${rfLen()} questions, ${RF_PER} from each unit, taking turns across all subjects.</p>
    ${box(
      "Refresher not finished",
      "Started in a refresher and left half-way. These come first tomorrow.",
@@ -617,7 +617,7 @@ async function qGen() {
   if (!U.length || !SAMPLE) return;
   ui.qgen = true;
   renderSheet();
-  const prompt = `You write quiz questions for a home-schooled Indian child in Class ${S.levels?.math || 3}. For each chapter below, write 5 short multiple-choice questions that check what the chapter teaches. Each has 4 options and exactly one right answer. Simple words.\n${U.map((u) => `k: ${u.k} | ${SUBJ[u.subj]} | ${u.book} | ${chT(u)}`).join("\n")}\nReply with only JSON: {"chapters":[{"k":"...","questions":[{"q":"...","opts":["a","b","c","d"],"ans":0}]}]}`;
+  const prompt = `You write quiz questions for a home-schooled Indian child aged ${S.age || 8}. Each chapter's class or level is given: keep its questions to that. For each chapter below, write 5 short multiple-choice questions that check what the chapter teaches. Each has 4 options and exactly one right answer. Simple words.\n${U.map((u) => `k: ${u.k} | ${SUBJ[u.subj]} | ${lvlOf(u)} | ${u.book} | ${chT(u)}`).join("\n")}\nReply with only JSON: {"chapters":[{"k":"...","questions":[{"q":"...","opts":["a","b","c","d"],"ans":0}]}]}`;
   try {
     const r = await SAMPLE.json(prompt, { modelTier: "quick" }),
       ok = new Set(U.map((u) => u.k));
@@ -822,7 +822,7 @@ Object.assign(ACT, {
     ui.lvqDone = null;
     _sess = null;
     sfx("ok");
-    toast(`${SUBJ[b.dataset.s]} now plans from Class ${b.dataset.l}`);
+    toast(`${SUBJ[b.dataset.s]} now plans from ${levelSay(b.dataset.s)}`);
     commit();
     renderSheet();
   },

@@ -52,7 +52,7 @@ const { chromium } = require("playwright");
       ACT.cpdone({ dataset: {} }, null, "cpdone", k);
       const to = S.cross.seen[k]?.to;
       return { k, first, done: statusOf(k), to, mate: to && statusOf(to), next: (S.next.sci || [])[0], up: nextUp("sci").u.k,
-        picks: S.unschool ? uwPicksFresh(dayNo + 1).map((x) => "unit|" + x.id) : [], card: document.querySelector(".matecard")?.innerText || "" };
+        picks: S.unschool ? uwPicks(dayNo + 1).map((x) => "unit|" + x.id) : [], card: document.querySelector(".matecard")?.innerText || "" };
     })()`);
     say(r.done === "completed", name + ": the NCERT chapter is done", r);
     say(r.to?.startsWith("unit|") && r.mate === "none", name + ": its DeepKids unit is not", r);

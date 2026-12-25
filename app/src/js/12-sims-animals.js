@@ -27,7 +27,7 @@ SIMS["tripod-walk"] = {
       triOn = true,
       lastSay = "";
     S.ambient.intensity = 1.2;
-    camera.position.set(1, 4.8, 5.2);
+    camera.position.set(1, 6.2, 7.2);
     S.orbit.target.set(0, 0.7, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 14;
@@ -76,8 +76,12 @@ SIMS["tripod-walk"] = {
     tri.frustumCulled = false;
     const spot = lifeMesh(T, ball, new T.MeshBasicMaterial({ color: 0xffffff }), [0, 0.06, 0], [0.12, 0.05, 0.12]);
     scene.add(tri, spot);
-    const orangeName = S.label("Orange legs", [0, 1.5, 0], 0.5),
-      tealName = S.label("Teal legs", [0, 1.5, 0], 0.5);
+    const orangeName = life4Name(S, "Orange legs", [0, 1.5, 0], 0.75),
+      tealName = life4Name(S, "Teal legs", [0, 1.5, 0], 0.75),
+      antName = life4Name(S, "Ant", [0, 2.0, 0], 0.75),
+      feelerName = life4Name(S, "Feelers", [2.1, 1.2, 0.3], 0.75),
+      triName = life4Name(S, "Feet triangle", [0, 0.3, 0], 0.75);
+    life4Name(S, "Ground", [-2.8, 0.2, 2.6], 0.75);
     const kneeOf = (hip, foot, bias) => {
       const d = foot.clone().sub(hip),
         l = Math.min(d.length(), UP + LOW - 0.001),
@@ -116,18 +120,25 @@ SIMS["tripod-walk"] = {
       });
       const A = legs.find((l) => l.orange && l.r === 1),
         B = legs.find((l) => !l.orange && l.r === 1);
+      antName.position.set(body.position.x - 0.2, body.position.y + 1.1, 0);
+      feelerName.position.set(2.1, body.position.y + 0.35, 0.3);
       orangeName.position.copy(A.foot).add(V(0, 0.5, 0.2));
       tealName.position.copy(B.foot).add(V(0, 0.5, -0.2));
-      tri.visible = triOn && touching.length === 3;
+      tri.visible = triName.visible = triOn && touching.length === 3;
       if (tri.visible) {
         const p = tri.geometry.attributes.position;
         touching.forEach((f, k) => p.setXYZ(k, f.x, 0.025, f.z));
         p.needsUpdate = true;
+        triName.position.set(
+          (touching[0].x + touching[1].x + touching[2].x) / 3,
+          0.4,
+          (touching[0].z + touching[1].z + touching[2].z) / 3 + 0.5,
+        );
       }
       return held < 0 ? "walk" : grounded < 3 ? "tip" : "three";
     };
     const words = {
-      walk: "Orange legs step, then teal legs. Three feet are always on the ground, so she does not tip.",
+      walk: "Orange legs step, then teal legs. Three feet are always down, so she does not tip.",
       three: "One leg is up, but three feet are down now. Wait a moment: the other three will step.",
       tip: "One leg is up, so only two feet hold her. She tips! A real ant would change how she steps.",
     };
@@ -138,7 +149,7 @@ SIMS["tripod-walk"] = {
         if (m.position.x < -6) m.position.x += 12;
       });
       const k = pose(),
-        say = words[k] + (triOn && k === "walk" ? " Yellow: the ground the three feet hold." : "");
+        say = words[k] + (triOn && k === "walk" ? " Yellow triangle: where three feet hold her." : "");
       if (say !== lastSay) S.say((lastSay = say));
     });
     S.slider("Speed", [0, 2, S.calm ? 0 : 1, 0.1], "", (v) => (speed = v));
@@ -148,6 +159,7 @@ SIMS["tripod-walk"] = {
     ]);
     step.title = "Move on a little";
     S.toggle("Show feet triangle", true, (on) => (triOn = on));
+    life4Lift(S);
   },
 };
 
@@ -178,10 +190,11 @@ SIMS["why-small"] = {
       dots,
       playBtn;
     scene.add(group);
-    camera.position.set(5, 6, 11);
-    S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 30;
+    S.orbit.maxDistance = 40;
+    const airName = life4Name(S, "Oxygen dots", [0, 0, 0]),
+      cellName = life4Name(S, "Cells: red = short", [0, 0, 0]),
+      LOOK = new T.Vector3(5, 6, 11).normalize();
     const lo = -3,
       hiOf = () => n + 2,
       put = (k) =>
@@ -239,7 +252,21 @@ SIMS["why-small"] = {
         group.add(cells, dots);
         place();
         paint();
-        camera.position.setLength(6 + n * 1.5);
+        // the view is as far as the body is big, with the body lifted clear of the text panel
+        const d = 8 + 1.8 * n,
+          k = d / 10.5;
+        S.orbit.target.set(0, -0.145 * d, 0);
+        camera.position.copy(LOOK).multiplyScalar(d).add(S.orbit.target);
+        for (const [tag, y] of [
+          [airName, n / 2 + 1.2],
+          [cellName, -n / 2 - 1.8],
+        ]) {
+          tag.userData.k = tag.userData.k || 1;
+          tag.scale.multiplyScalar(k / tag.userData.k);
+          tag.userData.tw *= k / tag.userData.k;
+          tag.userData.k = k;
+          tag.position.set(0, y, 0);
+        }
       },
       tick = () => {
         const hi = hiOf(),
@@ -268,8 +295,8 @@ SIMS["why-small"] = {
         const hungry = fuel.filter((f) => f < LOW).length,
           main =
             hungry === 0
-              ? "Every cell gets enough oxygen. A small body has plenty of skin for its few cells."
-              : `${hungry} of ${n ** 3} cells are short of oxygen (red). The ones in the middle are far from the skin.`;
+              ? "Every cell gets enough oxygen: a small body has plenty of skin for its few cells."
+              : `${hungry} of ${n ** 3} cells are short of oxygen (red): the ones in the middle are far from the skin.`;
         S.say(
           `${main} ${nums ? `Skin squares: ${6 * n * n}. Cells: ${n ** 3}. Skin per cell: ${(6 / n).toFixed(1)}.` : "Dots and cells are drawn huge, not to scale."}`,
         );
@@ -284,8 +311,6 @@ SIMS["why-small"] = {
       sayAt -= dt;
       if (sayAt <= 0) words(), (sayAt = 0.5);
     });
-    S.label("Oxygen dots in the water", [0, 7, 0], 0.9);
-    S.label("Cells (red = short of oxygen)", [0, -6, 0], 0.9);
     S.slider("Side of the body", [1, 8, 6, 1], " cells", (v) => (build(v), (sayAt = 0)));
     playBtn = S.buttons([
       [play ? "Pause" : "Play", () => ((play = !play), (playBtn[0].textContent = play ? "Pause" : "Play"))],
@@ -315,10 +340,10 @@ SIMS["frog-cycle"] = {
       gillMat = lifeMat(T, 0xe0524a);
     let week = 0,
       wiggle = 0;
-    camera.position.set(1, 4.6, 8.8);
-    S.orbit.target.set(1, 1.1, 0);
-    S.orbit.minDistance = 3;
-    S.orbit.maxDistance = 12;
+    camera.position.set(1, 5.2, 9.6);
+    S.orbit.target.set(1, 1.4, 0);
+    S.orbit.minDistance = 4;
+    S.orbit.maxDistance = 14;
     // a pond: water you can see into, a muddy bed and a stone to climb out onto
     const water = new T.Mesh(
       new T.BoxGeometry(8, 1.9, 4),
@@ -359,7 +384,19 @@ SIMS["frog-cycle"] = {
     frog.add(body, tail, lifeMesh(T, ball, belly, [0.15, -0.18, 0], [0.8, 0.35, 0.55]), ...eyes, ...gills);
     for (const l of [...hind, ...front]) frog.add(l.up, l.low);
     scene.add(frog);
-    const name = S.label("Frogspawn", [0, 2.8, 0], 0.7);
+    const name = life4Name(S, "Frogspawn", [0, 2.8, 0], 0.8),
+      jellyName = life4Name(S, "Tiny frogs in jelly", [0.6, 1.6, 1], 0.7),
+      // the names of the body parts stand at the sides of the animal
+      partName = (text, dx, dy) => Object.assign(life4Name(S, text, [0, 0, 1], 0.7), { dx, dy }),
+      parts = [
+        partName("Gills", 1.9, 0.5),
+        partName("Front legs", 2.1, -0.5),
+        partName("Tail", -1.9, 0.3),
+        partName("Back legs", -2.1, -0.6),
+      ];
+    life4Name(S, "Water", [-3.2, 1.7, 2.1], 0.7);
+    life4Name(S, "Mud", [-3.2, -0.5, 2.1], 0.7);
+    life4Name(S, "Stone", [3.2, 0.25, 1.4], 0.7);
     const legs = (set, hip, size, bend) =>
       set.forEach(({ s, up, low }) => {
         const h = V(hip[0], hip[1], s * hip[2]),
@@ -375,12 +412,12 @@ SIMS["frog-cycle"] = {
         : w < 2.5
           ? ["Hatchling", "The tadpole has hatched. They breathe with feathery gills on the outside."]
           : w < 5
-            ? ["Tadpole", "Gills are inside now. The tadpole swims with their tail and eats water plants."]
+            ? ["Tadpole", "Gills are inside now. They swim with their tail and eat water plants."]
             : w < 10
               ? ["Tadpole with legs", "Back legs grow first, then front legs. Lungs begin to grow inside."]
               : w < 13
                 ? ["Froglet", "Their tail is shrinking. The body takes it back in. It does not fall off."]
-                : ["Frog", "A young frog breathes air with lungs and climbs out. Times differ for every kind of frog."];
+                : ["Frog", "A young frog breathes air with lungs and climbs out. Times differ for each kind of frog."];
     const draw = () => {
       const m = simSpan(week, 8, 14),
         size = 0.3 + 0.5 * simSpan(week, 1, 10),
@@ -407,8 +444,14 @@ SIMS["frog-cycle"] = {
       frog.rotation.y = Math.sin(week * 0.6) * 0.3;
       const [label, words] = stage(week);
       name.userData.set(label);
-      name.position.set(frog.visible ? frog.position.x : -1, 3.4, 0);
-      S.say(`${words} Week ${+week.toFixed(1)}. Drawn simply; real frogs differ.`);
+      name.position.set(frog.visible ? frog.position.x : -1, 3.2, 0);
+      jellyName.visible = spawn.visible;
+      const there = [gills[0].scale.x > 0.3, front[0].up.visible, tail.visible, hind[0].up.visible];
+      parts.forEach((t, i) => {
+        t.visible = frog.visible && there[i];
+        t.position.set(frog.position.x + t.dx, frog.position.y + t.dy, 1);
+      });
+      S.say(`Week ${+week.toFixed(1)}: ${words} Drawn simply; real frogs differ.`);
     };
     S.frame((dt) => {
       if (!S.calm) wiggle += dt * 7;
@@ -420,6 +463,7 @@ SIMS["frog-cycle"] = {
       ["Back legs", () => time.set(7)],
       ["Frog", () => time.set(14)],
     ]);
+    life4Lift(S);
   },
 };
 
@@ -438,7 +482,7 @@ SIMS["butterfly-cycle"] = {
       inside = false,
       flap = 0,
       lastSay = "";
-    camera.position.set(0, 2.2, 6.2);
+    camera.position.set(0, 2.2, 7.4);
     S.orbit.target.set(0, 1.3, 0);
     S.orbit.minDistance = 3;
     S.orbit.maxDistance = 12;
@@ -510,13 +554,17 @@ SIMS["butterfly-cycle"] = {
     );
     bf.setRotationFromMatrix(new T.Matrix4().makeBasis(V(0, 1, 0), V(0, 0, 1), V(1, 0, 0)));
     scene.add(egg, cat, chrys, bf);
-    const name = S.label("Egg", [0, 2.8, 0], 0.7);
+    const name = life4Name(S, "Egg", [0, 2.8, 0], 0.9),
+      wingName = life4Name(S, "Wings", [0, 0, 0], 0.8),
+      budName = life4Name(S, "Growing wings", [0, 0, 0], 0.8);
+    life4Name(S, "Lime twig", [3, 0.3, 0.5], 0.8);
+    life4Name(S, "Lime leaf", [-2.2, 0.4, 0.9], 0.8);
     const buttons = [];
     const stageOf = (d) => (d < EGG ? 0 : d < GROWN ? 1 : d < EMERGE ? 2 : 3);
     const SAY = [
       "A Common Lime butterfly lays a tiny egg on a lime leaf. The egg is drawn much bigger than real.",
-      "The caterpillar eats leaves and grows. Young ones look like bird droppings. They shed their skin as they grow.",
-      "Inside the chrysalis the body is taken apart and built again. Not all of it: small groups of cells that waited inside grow into wings, legs and eyes.",
+      "The caterpillar eats leaves and grows, shedding their skin. Young ones look like bird droppings.",
+      "Inside the chrysalis the body is taken apart and built again. Small groups of waiting cells grow into wings, legs and eyes.",
       "The butterfly crawls out, pumps up their wings and lets them dry. Then they fly off to find nectar.",
     ];
     const draw = () => {
@@ -546,12 +594,16 @@ SIMS["butterfly-cycle"] = {
           b.scale.set(0.02 + 0.07 * p, 0.12 + 0.28 * p, 0.04 + 0.1 * p) &&
           (b.position.x = (i ? -1 : 1) * (0.1 + 0.05 * p)),
       );
-      bf.position.set(1.1 + 0.9 * fly, 1.4 + 0.8 * fly + (S.calm ? 0 : 0.12 * Math.sin(flap * 0.7) * fly), 0.4 * fly);
+      bf.position.set(1.1 + 0.9 * fly, 1.4 + 0.4 * fly + (S.calm ? 0 : 0.12 * Math.sin(flap * 0.7) * fly), 0.4 * fly);
       bf.scale.setScalar(0.35 + 0.65 * simSpan(day, EMERGE, EMERGE + 1.5));
       wings.forEach((w) => (w.rotation.x = w.userData.s * (0.3 + (S.calm ? 0.4 : 0.55 + 0.55 * Math.sin(flap * 2.2)))));
       name.userData.set(["Egg", "Caterpillar", "Chrysalis", "Butterfly"][st]);
       const at = [egg.position, rings[0].position, chrys.position, bf.position][st];
-      name.position.set(at.x, at.y + 1.1, at.z);
+      name.position.set(at.x, at.y + (st === 3 ? 1.6 : 1.1), at.z);
+      wingName.visible = st === 3;
+      wingName.position.set(bf.position.x + 1.7, bf.position.y - 0.3, bf.position.z + 0.7);
+      budName.visible = st === 2 && inside;
+      budName.position.set(chrys.position.x + 1.5, chrys.position.y + 0.3, 0.5);
       const say = `${SAY[st]} Day ${Math.round(day)}.`;
       if (say !== lastSay) S.say((lastSay = say));
       buttons.forEach((b, i) => b?.setAttribute("aria-pressed", i === st));
@@ -572,6 +624,7 @@ SIMS["butterfly-cycle"] = {
       ),
     );
     S.toggle("See inside the chrysalis", false, (on) => (inside = on));
+    life4Lift(S);
   },
 };
 
@@ -595,7 +648,9 @@ SIMS["shell-grower"] = {
       equal = false,
       shell,
       snailName,
-      oldName;
+      oldName,
+      shellName,
+      spots = [V(0, 0, 0), V(0, 0, 0), V(0, 0, 0)]; // where each name stands, on the shell (turns with it)
     group.add(blob, ...stalks);
     scene.add(group);
     camera.position.set(4, 5, 9);
@@ -608,7 +663,7 @@ SIMS["shell-grower"] = {
         idx = [],
         a = new T.Color(0xe9c48d),
         b = new T.Color(0xb98550);
-      let end, ender, endR;
+      let end, ender, endR, mid;
       for (let i = 0; i <= SEG; i++) {
         const th = (i / SEG) * TURNS * 2 * Math.PI,
           R = equal ? R0 * (1 + ((growth - 1) * th) / (2 * Math.PI)) : R0 * growth ** (th / (2 * Math.PI)),
@@ -634,6 +689,7 @@ SIMS["shell-grower"] = {
             idx.push(q, q + RING + 1, q + 1, q + 1, q + RING + 1, q + RING + 2);
           }
         (end = c), (ender = V(-Math.sin(th), 0, Math.cos(th))), (endR = rho);
+        if (i === Math.floor(SEG * 0.6)) mid = c.clone().add(V(0, rho * 1.1, 0));
       }
       const g = new T.BufferGeometry();
       g.setAttribute("position", new T.Float32BufferAttribute(pos, 3));
@@ -652,28 +708,37 @@ SIMS["shell-grower"] = {
         s.scale.x = s.scale.z = endR * 2;
       });
       g.computeBoundingBox();
-      const mid = g.boundingBox.getCenter(V(0, 0, 0)),
+      const centre = g.boundingBox.getCenter(V(0, 0, 0)),
         size = g.boundingBox.getSize(V(0, 0, 0)).length();
       group.scale.setScalar(9 / size);
-      group.position.copy(mid).multiplyScalar(-9 / size);
-      group.updateMatrixWorld(true);
-      snailName.position.copy(group.localToWorld(body.clone().add(V(0, endR * 2.2, 0)))).add(V(0, 0.5, 0));
-      oldName.position.copy(group.localToWorld(V(R0, rise * R0, 0))).add(V(0, 0.6, 0));
+      group.position.copy(centre).multiplyScalar(-9 / size);
+      spots[0] = body.clone().add(V(0, endR * 2.2, 0));
+      spots[1] = V(R0, rise * R0, 0);
+      spots[2] = mid;
     };
-    snailName = S.label("Snail lives here", [0, 0, 0], 0.7);
-    oldName = S.label("Oldest turn", [0, 0, 0], 0.6);
+    snailName = life4Name(S, "Snail", [0, 0, 0], 0.8);
+    oldName = life4Name(S, "Oldest turn", [0, 0, 0], 0.8);
+    shellName = life4Name(S, "Shell", [0, 0, 0], 0.8);
     const say = () => {
       const flat = rise < 0.15 ? " Flat, like a pond snail's coil." : rise > 0.9 ? " Tall, like a spire." : "";
       S.say(
         equal
-          ? "Equal gaps: the tube stays the same width, so this is a coiled rope, not a shell. The shape changes as it grows."
+          ? "Equal gaps: the tube stays the same width, so this is a coiled rope, not a shell."
           : `Every turn is the same shape, only bigger: the snail adds the same fraction each turn, and never leaves their shell.${flat}`,
       );
+      shellName.userData.set(equal ? "Rope coil" : "Shell");
     };
     S.slider("Grows each turn", [1.2, 3, 1.7, 0.1], "×", (v) => ((growth = v), build(), say()));
     S.slider("Flat or tall", [0, 1.2, 0.8, 0.05], "", (v) => ((rise = v), build(), say()));
     S.toggle("Equal gaps (not a shell)", false, (on) => ((equal = on), build(), say()));
-    S.frame((dt) => !S.calm && (group.rotation.y += dt * 0.25));
+    S.frame((dt) => {
+      if (!S.calm) group.rotation.y += dt * 0.25;
+      group.updateMatrixWorld(true);
+      [snailName, oldName, shellName].forEach((tag, i) =>
+        tag.position.copy(group.localToWorld(spots[i].clone())).add(V(0, [0.6, 0.4, 1.1][i], 0)),
+      );
+    });
+    life4Lift(S);
   },
 };
 
@@ -689,10 +754,10 @@ SIMS["sunflower-packing"] = {
     let angle = 137.5,
       count = 420,
       arms = 0;
-    camera.position.set(0, 11, 5);
+    camera.position.set(0, 15.5, 7);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 16;
+    S.orbit.maxDistance = 26;
     animalGround(T, scene, 4.4, 0x4a3320, -0.05);
     scene.add(seeds);
     // petals round the edge
@@ -708,6 +773,10 @@ SIMS["sunflower-packing"] = {
       petals.setMatrixAt(i, m);
     }
     scene.add(petals);
+    life4Name(S, "Petals", [3.8, 0.2, -4.9], 0.9);
+    life4Name(S, "Seeds", [0, 0.3, 0.3], 0.9);
+    life4Name(S, "Soil", [-4.4, 0.2, 4.2], 0.9);
+    const armName = life4Name(S, "Colours: 13 arms", [-2.6, 0.3, -5.6], 0.9);
     const draw = () => {
       const turn = (angle * Math.PI) / 180;
       seeds.count = count;
@@ -721,15 +790,17 @@ SIMS["sunflower-packing"] = {
         seeds.setColorAt(i, c);
       }
       seeds.instanceMatrix.needsUpdate = seeds.instanceColor.needsUpdate = true;
+      armName.visible = arms > 0;
+      armName.userData.set(`Colours: ${arms} arms`);
       let rays = 0;
       for (let q = 1; q <= 10 && !rays; q++)
         if (Math.abs((angle * q) / 360 - Math.round((angle * q) / 360)) < 0.012) rays = q;
       S.say(
         Math.abs(angle - 137.51) < 0.4
-          ? "No gaps and no straight rays: the seeds fill the head evenly. Count the curved arms: 13, 21, 34 are Fibonacci numbers. A new seed grows where there is most room; the plant does not count."
+          ? "No gaps, no straight rays: the seeds fill the head evenly. Curved arms count 13, 21, 34 (Fibonacci). The plant does not count: a new seed takes the roomiest place."
           : rays
-            ? `Only ${rays} straight rays, with big gaps between them. Seeds are wasted space. Try 137.5°.`
-            : "Gaps and curved arms show. Try 137.5° to see how evenly the seeds fill the head.",
+            ? `Only ${rays} straight rays, with big gaps: wasted space. Try 137.5°.`
+            : "Gaps and curved arms show. Try 137.5° to see the seeds fill the head evenly.",
       );
     };
     S.slider("Turn between seeds", [90, 180, 137.5, 0.1], "°", (v) => ((angle = v), draw()));
@@ -749,6 +820,7 @@ SIMS["sunflower-packing"] = {
       ]),
     );
     btns[1].title = "Colour seeds by their number, 13 groups";
+    life4Lift(S);
   },
 };
 
@@ -801,16 +873,19 @@ SIMS["water-air"] = {
     dots.frustumCulled = false;
     water.position.y = 0;
     scene.add(water, glass, dots);
-    camera.position.set(0, 1.4, 8);
+    camera.position.set(0, 1.6, 10);
     S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 14;
+    S.orbit.minDistance = 5;
+    S.orbit.maxDistance = 16;
     // a thermometer standing beside the tank
     const tube = lifeMesh(T, new T.CylinderGeometry(0.1, 0.1, 3, 10), lifeMat(T, 0xdde8f5, 0.35), [3.5, 0, 0]),
       bar = lifeMesh(T, new T.CylinderGeometry(0.05, 0.05, 1, 8), lifeMat(T, 0xe0343a), [3.5, 0, 0]),
       bulb = lifeMesh(T, ball, lifeMat(T, 0xe0343a), [3.5, -1.55, 0], [0.18, 0.18, 0.18]);
     scene.add(tube, bar, bulb);
-    const tempName = S.label("20 °C", [3.5, 1.9, 0], 0.5);
+    const tempName = life4Name(S, "20 °C", [3.5, 1.9, 0], 0.7);
+    life4Name(S, "Thermometer", [3.3, -2.1, 0], 0.7);
+    life4Name(S, "Water", [-1.4, -1.55, 1.2], 0.7);
+    life4Name(S, "White dots: air", [-1.6, 1.75, 1.2], 0.7);
     // a rohu: a river fish of India
     const fish = new T.Group(),
       silver = lifeMat(T, 0xb7c4a6),
@@ -822,7 +897,7 @@ SIMS["water-air"] = {
       lifeMesh(T, ball, lifeMat(T, 0x111111), [0.62, 0.08, 0.16], [0.05, 0.05, 0.05]),
     );
     scene.add(fish);
-    const fishName = S.label("Rohu (a fish)", [0, 0, 0], 0.5);
+    const fishName = life4Name(S, "Rohu (a fish)", [0, 0, 0], 0.7);
     const rnd = (lo, hi) => lo + Math.random() * (hi - lo),
       add = () => {
         const k = state.indexOf(0);
@@ -865,13 +940,13 @@ SIMS["water-air"] = {
       tail.rotation.y = Math.sin(t * (gasp ? 14 : 8)) * 0.5;
       fishName.position.set(fish.position.x, fish.position.y + 0.65, 0.3);
       const o = waterOxygen(temp),
-        say = `Water at ${temp} °C. The white dots are air dissolved in the water. ${
+        say = `Water at ${temp} °C, with dots of dissolved air. ${
           o < 7.8
-            ? "Little is left, so the fish comes up to gulp at the top."
+            ? "Little air is left, so the fish comes up to gulp at the top."
             : o > 11
               ? "Cold water holds lots of air, and the fish is at ease."
-              : "Warm water lets air bubble out and hold less."
-        } ${nums ? `About ${o.toFixed(1)} mg of oxygen in each litre.` : "Dots are drawn huge: real air is far too small to see."}`;
+              : "Warm water lets air bubble out and holds less."
+        } ${nums ? `About ${o.toFixed(1)} mg of oxygen in each litre.` : "Dots are drawn huge."}`;
       if (say !== lastSay) S.say((lastSay = say));
     });
     S.slider("Water warmth", [5, 40, 20, 1], " °C", (v) => {
@@ -883,6 +958,7 @@ SIMS["water-air"] = {
       tempName.position.y = -1.5 + h + 0.5;
     });
     S.toggle("Show the numbers", false, (on) => (nums = on));
+    life4Lift(S);
   },
 };
 
@@ -902,10 +978,10 @@ SIMS["two-mirrors"] = {
       where = 0.4,
       formula = false,
       sl;
-    camera.position.set(0, 11, 5);
+    camera.position.set(0, 13, 6);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 18;
+    S.orbit.maxDistance = 22;
     animalGround(T, scene, 6, 0x34406a, -0.01);
     // a small flag that is not the same as its mirror picture: a pole and a pennant pointing one way
     for (let i = 0; i < MAX; i++) {
@@ -938,8 +1014,10 @@ SIMS["two-mirrors"] = {
       scene.add(m);
       return m;
     });
-    const name = S.label("Real flag", [D, 1.7, 0], 0.5);
-    S.label("Mirrors meet here", [0, 0.6, 0.8], 0.5);
+    const name = life4Name(S, "Real flag", [D, 1.7, 0], 0.8),
+      copyName = life4Name(S, "Mirror copy", [0, 1.7, 0], 0.8),
+      mirrorNames = [0, 1].map(() => life4Name(S, "Mirror", [0, 1.1, 0], 0.8));
+    life4Name(S, "Mirrors meet", [0, 0.3, 1.7], 0.8);
     const draw = () => {
       const n = Math.round(360 / angle),
         a0 = where * angle * rad,
@@ -962,8 +1040,14 @@ SIMS["two-mirrors"] = {
           g.userData.flip.children.forEach((c) => (c.material = used === 1 ? real : image));
         }
       name.position.copy(V(D * Math.cos(a0), 1.7, D * Math.sin(a0)));
+      const second = copies[1].position,
+        at1 = -copies[1].rotation.y;
+      copyName.position.set(D * Math.cos(at1) + second.x, 1.7, D * Math.sin(at1) + second.z);
+      mirrorNames.forEach((t, i) =>
+        t.position.set(4.2 * Math.cos(i * angle * rad), 1.1, 4.2 * Math.sin(i * angle * rad) + 0.4),
+      );
       S.say(
-        `${n} flags in all: 1 real (orange) and ${n - 1} in the mirrors (teal). Each mirror one is turned the other way round.${formula ? ` 360 ÷ ${angle} = ${n}.` : ""}`,
+        `${n} flags: 1 real (orange) and ${n - 1} in the mirrors (teal), each turned the other way round.${formula ? ` 360 ÷ ${angle} = ${n}.` : ""}`,
       );
     };
     sl = S.slider("Angle between mirrors", [30, 180, 60, 1], "°", (v) => {
@@ -974,6 +1058,7 @@ SIMS["two-mirrors"] = {
     });
     S.slider("Move the flag", [0.1, 0.9, where, 0.05], "", (v) => ((where = v), draw()));
     S.toggle("Show the sum", false, (on) => ((formula = on), draw()));
+    life4Lift(S);
   },
 };
 
@@ -999,17 +1084,21 @@ SIMS["fractal-tree"] = {
     let steps = 6,
       angle = 30,
       shrink = 0.72;
-    camera.position.set(0, 4.5, 11);
-    S.orbit.target.set(0, 3.6, 0);
-    S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 22;
+    camera.position.set(0, 4.8, 14);
+    S.orbit.target.set(0, 3.7, 0);
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 26;
     animalGround(T, scene, 5, 0x3a4a2e);
     scene.add(wood, leaves);
-    S.label("Trunk: the first branch", [1.8, 0.4, 0], 0.8);
+    life4Name(S, "Trunk: first branch", [2.4, 0.9, 0], 0.8);
+    life4Name(S, "Smaller branches", [-2.8, 3, 0], 0.8);
+    life4Name(S, "Ground", [3.4, 0.1, 2.4], 0.8);
+    const leafName = life4Name(S, "Leaves", [0, 7, 0], 0.8);
     // every branch makes two smaller ones, turned the same angle to each side; each level turns the pair a quarter round
     const grow = () => {
       let nb = 0,
-        nl = 0;
+        nl = 0,
+        top = 0;
       const branch = (from, dir, len, level, twist) => {
         const to = from.clone().addScaledVector(dir, len),
           r = len * 0.09;
@@ -1022,6 +1111,7 @@ SIMS["fractal-tree"] = {
         if (level === steps) {
           m.makeScale(len * 0.3, len * 0.3, len * 0.3).setPosition(to);
           leaves.setMatrixAt(nl++, m);
+          top = Math.max(top, to.y);
           return;
         }
         const side = new T.Vector3().crossVectors(dir, Math.abs(dir.y) > 0.95 ? V(1, 0, 0) : up).normalize();
@@ -1036,16 +1126,18 @@ SIMS["fractal-tree"] = {
           );
       };
       branch(V(0, 0, 0), V(0, 1, 0), 2.2, 0, 0);
+      leafName.position.y = top + 0.9;
       wood.count = nb;
       leaves.count = nl;
       wood.instanceMatrix.needsUpdate = leaves.instanceMatrix.needsUpdate = true;
       S.say(
-        `Every branch makes two smaller branches. That is the whole rule, repeated ${steps} times: ${nb} branches. Real trees stop growing too, and are never this exact.`,
+        `Every branch makes two smaller ones: that whole rule, repeated ${steps} times, gives ${nb} branches. Real trees are never this exact.`,
       );
     };
     S.slider("Times the rule repeats", [1, MAX, steps, 1], "", (v) => ((steps = v), grow()));
     S.slider("Angle of the split", [10, 60, angle, 1], "°", (v) => ((angle = v), grow()));
     S.slider("Each branch is this long", [0.5, 0.85, shrink, 0.01], "×", (v) => ((shrink = v), grow()));
     S.frame((dt) => !S.calm && (wood.rotation.y = leaves.rotation.y += dt * 0.2));
+    life4Lift(S);
   },
 };

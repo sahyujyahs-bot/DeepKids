@@ -71,11 +71,11 @@ SIMS["colour-torches"] = {
     S.gl.shadowMap.enabled = true;
     S.sun.visible = false;
     S.ambient.intensity = 0.07;
-    camera.position.set(0, 3.6, 9.8);
-    S.orbit.target.set(0, 1.9, 0);
+    camera.position.set(0, 4.6, 14.5);
+    S.orbit.target.set(0, 2.3, 1.5);
     Object.assign(S.orbit, {
-      minDistance: 6,
-      maxDistance: 16,
+      minDistance: 8,
+      maxDistance: 20,
       minAzimuthAngle: -0.8,
       maxAzimuthAngle: 0.8,
       maxPolarAngle: 1.75,
@@ -120,7 +120,7 @@ SIMS["colour-torches"] = {
       body.position.set(x, 1.1, 5.3);
       body.rotation.y = 0;
       scene.add(body);
-      S.label(t.name, [x, 0.5, 5.3], 0.5);
+      chemName(S, `${t.name} torch`, [x, 0.3, 5.3], 0.38);
       return lamp;
     });
     // what the eye's three kinds of colour sensor get from the lit spot
@@ -134,9 +134,13 @@ SIMS["colour-torches"] = {
     back.position.z = 0.02;
     panel.add(back, ...bars);
     panel.position.set(3.7, 1.5, 0.06);
-    panel.add(S.label("Eye sensors", [0, 0.9, 0.2], 0.5));
-    panel.add(S.label("R  G  B", [0, -0.9, 0.2], 0.5));
+    chemName(S, "Eye sensors", [3.7, 2.85, 0.2], 0.38);
+    chemName(S, "red · green · blue", [3.7, 0.2, 0.2], 0.38);
     scene.add(panel);
+    const wallTag = chemName(S, "Wall: Green paper", [-3.3, 5.0, 0.1], 0.38),
+      pencilTag = chemName(S, "Pencil", [0, 3.4, 2.2], 0.38);
+    chemName(S, "Pencil shadows", [0, 0.5, 0.1], 0.38);
+    chemName(S, "Light spots", [0, 4.9, 0.1], 0.38);
     let spread = 1.3,
       wallK = 0;
     const lit = [true, true, false],
@@ -164,23 +168,22 @@ SIMS["colour-torches"] = {
             ? "All the torches are off, so the wall is dark: no light, no colour."
             : `Where ${names.join(" and ")} light ${one ? "falls" : "meet"} on the ${WALLS[wallK][0].toLowerCase()}, the wall looks ${colourLightName(seen)}.`,
           has = (n) => names.includes(n),
+          yellow = has("red") && has("green") && !has("blue") && !wallK,
           why =
             wallK && on.length
-              ? "Coloured paper sends back only its own colour of light, so other colours look dark on it."
+              ? "Coloured paper sends back only its own colour, so other lights look dark on it."
               : on.length === 3
-                ? "Red, green and blue lights added together make white."
-                : has("red") && has("green")
-                  ? "There is no yellow light here, only red and green. Your eye's red and green sensors both fire, and your brain says yellow."
+                ? "Red, green and blue light together make white."
+                : yellow
+                  ? "No yellow light here: your eye's red and green sensors both fire, and your brain says yellow."
                   : on.length === 2
-                    ? "Lights add up, so two lights together make a new colour that is brighter than each."
+                    ? "Lights add up, so two together make a new, brighter colour."
                     : on.length
                       ? "One torch, one colour."
                       : "Switch a torch on.",
-          shadows =
-            on.length > 1 ? " Each shadow of the pencil is lit by the other torches, so it takes their colour." : "";
-        S.say(
-          `${first} ${why}${shadows} Light adds up, but paint takes colours away, so paints mix differently. A screen can only imitate real light.`,
-        );
+          shadows = on.length > 1 && !yellow && !wallK ? " Pencil shadows take the other torches' colours." : "";
+        chemRename(wallTag, `Wall: ${WALLS[wallK][0]}`);
+        S.say(`${first} ${why}${shadows}`);
       },
       walls = S.buttons(
         WALLS.map(([name], k) => [
@@ -204,8 +207,12 @@ SIMS["colour-torches"] = {
       spread = v;
       aim();
     });
-    S.slider("Move the pencil back", [0.6, 4.2, 2.2, 0.1], "", (v) => pencil.position.set(0, 0, v));
+    S.slider("Move the pencil back", [0.6, 4.2, 2.2, 0.1], "", (v) => {
+      pencil.position.set(0, 0, v);
+      pencilTag.position.z = v;
+    });
     walls[0].click();
+    life4Lift(S);
   },
 };
 
@@ -219,7 +226,7 @@ const PAINT_SETS = [
       ["Blue", [0.2, 0.3, 0.9]],
     ],
     start: [0, 2, 2],
-    note: "Each paint soaks colours out of white light and sends back the rest. These three make many colours, but not all.",
+    note: "Paint does not make light: it soaks some colours out of white light and sends back the rest.",
   },
   {
     pots: [
@@ -228,7 +235,7 @@ const PAINT_SETS = [
       ["Yellow", [0.98, 0.9, 0.08]],
     ],
     start: [2, 0, 2],
-    note: "Printers use these three. Cyan soaks up red light, magenta soaks up green, yellow soaks up blue: each is the opposite of one light colour.",
+    note: "Printers use these. Cyan soaks up red light, magenta green, yellow blue.",
   },
 ];
 const paintMix = (set, drops, thick) => {
@@ -243,9 +250,9 @@ SIMS["colour-paint"] = {
   title: "Paint pots",
   run(S) {
     const { T, scene, camera } = S;
-    camera.position.set(0, 6.4, 7.6);
-    S.orbit.target.set(0, 0.6, -0.4);
-    Object.assign(S.orbit, { minDistance: 6, maxDistance: 16, maxPolarAngle: 1.45 });
+    camera.position.set(0, 8.2, 10);
+    S.orbit.target.set(0, 0.8, -0.4);
+    Object.assign(S.orbit, { minDistance: 7, maxDistance: 18, maxPolarAngle: 1.45 });
     S.sun.position.set(3, 9, 5);
     const table = new T.Mesh(
         new T.BoxGeometry(11, 0.3, 7),
@@ -281,7 +288,7 @@ SIMS["colour-paint"] = {
         lip.rotation.x = Math.PI / 2;
         lip.position.set(x, 1, -2.2);
         scene.add(pot, lip);
-        return { pot, label: S.label("", [x, 1.9, -2.2], 0.7) };
+        return { pot, label: chemName(S, "Yellow", [x, 1.9, -2.2], 0.55) };
       }),
       // the way light goes: white light in, some colours soaked up, the rest sent to the eye
       path = new T.Group(),
@@ -307,9 +314,17 @@ SIMS["colour-paint"] = {
       }),
       eye = new T.Mesh(new T.SphereGeometry(0.4, 20, 14), new T.MeshStandardMaterial({ color: 0xffffff }));
     eye.position.set(3, 2.7, 0.9);
-    path.add(into, eye, S.label("white light", [-2.9, 3.9, 0.9], 0.55), S.label("eye", [3, 3.4, 0.9], 0.55));
-    path.add(S.label("colours sent back", [2.2, 0.9, 1.4], 0.5));
+    path.add(into, eye);
     scene.add(path);
+    const pathTags = [
+        chemName(S, "White light", [-2.9, 3.9, 0.9], 0.45),
+        chemName(S, "Your eye", [3, 3.5, 0.9], 0.45),
+        chemName(S, "Colours sent back", [2.2, 1.0, 1.4], 0.45),
+      ],
+      spoonTag = chemName(S, "Spoon", [0, 1.3, 0.9], 0.5),
+      dropTag = chemName(S, "Paint drop", [0, 0, 0], 0.5);
+    chemName(S, "Mixing dish", [-2.9, 0.6, 2.4], 0.4);
+    spoonTag.visible = dropTag.visible = false;
     // a falling drop
     const drops = [];
     let set = 0,
@@ -334,22 +349,23 @@ SIMS["colour-paint"] = {
           kept = ["red", "green", "blue"].filter((c, i) => rgb[i] >= 0.35),
           mixed = used.length > 1,
           first = !used.length
-            ? "The dish is clean. Tap a pot to add a drop."
+            ? "The dish is clean. Tap a button to add a drop."
             : used.length === 3
               ? `All three together make ${colourPaintName(rgb)}, a dark muddy colour.`
               : mixed
                 ? `${used.join(" and ")} make ${colourPaintName(rgb)}, darker than the paints you began with.`
                 : `${used[0]} paint on its own looks ${colourPaintName(rgb)}.`,
           second = showPath
-            ? `White light holds every colour. This paint soaks up ${soaked.join(" and ") || "only a little light"} and sends back ${kept.join(" and ") || "almost nothing"}.`
+            ? `It soaks up ${soaked.join(" and ") || "only a little"} light and sends back ${kept.join(" and ") || "almost nothing"}.`
             : PAINT_SETS[set].note;
-        S.say(`${first} ${second} Paint does not make light: it only soaks some up.`);
+        S.say(`${first} ${second}`);
       };
     S.frame((dt) => {
       for (let k = drops.length - 1; k >= 0; k--) {
         const d = drops[k];
         d.t += dt / 0.45;
         d.mesh.position.set(d.x * (1 - d.t), 1.6 - 1.2 * d.t * d.t - 0.1, -2.2 + 3.1 * d.t);
+        dropTag.position.set(d.mesh.position.x, d.mesh.position.y + 0.6, d.mesh.position.z);
         if (d.t >= 1) {
           scene.remove(d.mesh);
           drops.splice(k, 1);
@@ -357,10 +373,11 @@ SIMS["colour-paint"] = {
           tell();
         }
       }
+      dropTag.visible = drops.length > 0;
       if (stir > 0) {
         stir -= dt;
         spoon.rotation.y += dt * 5;
-        spoon.visible = stir > 0;
+        spoon.visible = spoonTag.visible = stir > 0;
       }
     });
     const tabs = S.buttons(
@@ -373,7 +390,7 @@ SIMS["colour-paint"] = {
             pots.forEach((p, i) => {
               const [name, rgb] = PAINT_SETS[k].pots[i];
               p.pot.material.color.setRGB(...rgb, T.SRGBColorSpace);
-              p.label.userData.set(name);
+              chemRename(p.label, name);
               adds[i].textContent = `+ ${name}`;
             });
             tell();
@@ -408,15 +425,14 @@ SIMS["colour-paint"] = {
         () => {
           stir = S.calm ? 0 : 1.6;
           tell();
-          S.say(
-            "I stirred the other way. It is still the same colour. Mixed paint cannot be unmixed: you need fresh paint.",
-          );
+          S.say("Stirred the other way: still the same colour. Mixed paint cannot be unmixed. Use fresh paint.");
         },
       ],
     ]);
     S.toggle("What the paint does to light", false, (on) => {
       showPath = on;
       path.visible = on;
+      pathTags.forEach((t) => (t.visible = on));
       tell();
     });
     S.slider("How thick the paint is", [0.5, 2, 1, 0.1], "", (v) => {
@@ -424,6 +440,7 @@ SIMS["colour-paint"] = {
       tell();
     });
     tabs[0].click();
+    life4Lift(S);
   },
 };
 
@@ -438,7 +455,7 @@ SIMS["colour-prism"] = {
       SIDE = 2.8,
       SCREEN = 4.3,
       R = SIDE / Math.sqrt(3);
-    rayBench(S, [0, 0]);
+    rayBench(S, [0, 0.2], 13.5);
     // the prism: a glass triangle, turned by the child
     const corner = (a) => [R * Math.cos(a), R * Math.sin(a)],
       shape = new T.Shape(),
@@ -471,9 +488,11 @@ SIMS["colour-prism"] = {
     screen.position.set(SCREEN + 0.12, 0, -0.1);
     scene.add(prism, screen);
     const start = [-5, 1.95],
-      violet = S.label("violet", [SCREEN - 0.9, 0, 0.3], 0.55),
-      red = S.label("red", [SCREEN - 0.9, 0, 0.3], 0.55);
-    S.label("white sunlight", [-3.9, 2.7, 0.3], 0.55);
+      violet = chemName(S, "violet", [SCREEN - 0.9, 0, 0.3], 0.55),
+      red = chemName(S, "red", [SCREEN - 0.9, 0, 0.3], 0.55),
+      prismTag = chemName(S, "Glass prism", [C[0], 0.45, 0.3], 0.55);
+    chemName(S, "White sunlight", [-3.9, 2.7, 0.3], 0.55);
+    chemName(S, "Screen", [SCREEN + 0.12, 3.7, 0.3], 0.55);
     let turn = 0,
       spread = 3,
       water = false;
@@ -535,15 +554,17 @@ SIMS["colour-prism"] = {
     };
     const tell = () => {
       const state = draw();
+      chemRename(prismTag, water ? "Water prism" : "Glass prism");
       S.say(
         state.any
-          ? `Sunlight is all the colours mixed. The ${water ? "water" : "glass"} bends each colour by a different amount: violet is bent most and red least, so the colours spread out. ${spread === 1 ? "This spread is as in real " + (water ? "water." : "glass.") : "The spread is turned up " + spread + " times, so you can see it; real " + (water ? "water" : "glass") + " spreads less."} A rainbow is made in raindrops: see the raindrop picture.`
-          : "At this angle the light cannot get out of the prism's second side. It bounces back inside, as it does in a diamond. Turn the prism back.",
+          ? `Sunlight is all the colours mixed. ${water ? "Water" : "Glass"} bends violet most and red least, so they spread. ${spread === 1 ? "This is as in real " + (water ? "water." : "glass.") : "Spread turned up " + spread + " times: real " + (water ? "water" : "glass") + " spreads less."}`
+          : "At this angle the light cannot leave the second side. It bounces back inside, as in a diamond. Turn the prism back.",
       );
     };
     S.slider("Turn the prism", [-45, 15, -18, 1], "°", (v) => ((turn = v), tell()));
     S.slider("How much it spreads the colours", [1, 6, 3, 0.5], "×", (v) => ((spread = v), tell()));
     S.toggle("Water instead of glass", false, (on) => ((water = on), tell()));
+    life4Lift(S);
   },
 };
 
@@ -588,7 +609,8 @@ SIMS["colour-rainbow"] = {
       DC = [1.6, 1.3],
       RD = 1.7,
       rays = [1, 2].map((k) => RAIN_WAVES.map((nm) => dropRainbow(nm, k)));
-    rayBench(S, [0, 0]);
+    rayBench(S, [0, 0.4], 17);
+    S.orbit.maxDistance = 22;
     const world = ([x, y]) => [DC[0] + RD * x, DC[1] + RD * y],
       drop = new T.Mesh(
         new T.CircleGeometry(RD, 48),
@@ -601,8 +623,10 @@ SIMS["colour-rainbow"] = {
       arc = rayBeam(S, 0xf2c14e, { width: 0.05 }),
       eye = new T.Group(),
       swatch = new T.Mesh(new T.CircleGeometry(0.42, 24), new T.MeshBasicMaterial({ color: 0x777777 })),
-      angleName = S.label("", [0, 0, 0.3], 0.55),
-      seeName = S.label("you see", [0, 0, 0.3], 0.55);
+      angleName = chemName(S, "Angle 41.9°", [0, 0, 0.3], 0.45),
+      seeName = chemName(S, "You see: yellow", [0, 0, 0.3], 0.45),
+      eyeName = chemName(S, "Eye (drawn close)", [0, 0, 0.3], 0.45),
+      rayName = chemName(S, "Coloured rays", [0, 0, 0.3], 0.45);
     drop.position.set(DC[0], DC[1], -0.1);
     rim.position.set(DC[0], DC[1], -0.05);
     drop.material.depthWrite = false;
@@ -615,9 +639,11 @@ SIMS["colour-rainbow"] = {
     scene.add(drop, rim, eye, swatch);
     const sun = new T.Mesh(new T.CircleGeometry(0.5, 24), new T.MeshBasicMaterial({ color: 0xffc83d }));
     sun.position.set(-4.7, DC[1] + RD * 0.86, 0.1);
-    const sunName = S.label("Sun", [-4.7, DC[1] + RD * 0.86 + 0.9, 0.3], 0.55);
+    const sunName = chemName(S, "Sun", [-4.7, DC[1] + RD * 0.86 + 0.9, 0.3], 0.45),
+      beamName = chemName(S, "Sunlight", [-2.2, 0, 0.3], 0.45);
     scene.add(sun);
-    S.label("raindrop", [DC[0], DC[1] + RD + 0.6, 0.3], 0.6);
+    chemName(S, "Raindrop", [DC[0], DC[1] + RD + 0.6, 0.3], 0.45);
+    chemName(S, "Away from Sun", [DC[0] - 3.6, DC[1] + 0.4, 0.3], 0.4);
     let bounces = 1,
       look = 41.9,
       numbers = false;
@@ -638,10 +664,11 @@ SIMS["colour-rainbow"] = {
             : RAIN_WAVES[f] + ((RAIN_WAVES[f + 1] - RAIN_WAVES[f]) * (look - set[f].a)) / (set[f + 1].a - set[f].a),
         inside = bounces === 1 ? look < low : look > high,
         exit = world(set[near].pts[set[near].pts.length - 1]),
-        eyeAt = [exit[0] + dir[0] * 4.6, exit[1] + dir[1] * 4.6];
+        eyeAt = [exit[0] + dir[0] * 3.4, exit[1] + dir[1] * 3.4];
       sunBeam.set(set[3].pts.slice(0, 2).map(world), 1);
       sun.position.y = world(set[3].pts[0])[1];
       sunName.position.y = sun.position.y + 0.9;
+      beamName.position.y = sun.position.y + 0.5;
       beams.forEach((bm, i) => {
         const r = set[i],
           pts = r.pts.map(world),
@@ -655,16 +682,18 @@ SIMS["colour-rainbow"] = {
         ...(f >= 0 ? waveColour(nm) : inside ? [0.85, 0.88, 0.95] : [0.08, 0.1, 0.16]),
         T.SRGBColorSpace,
       );
-      seeName.position.set(eyeAt[0] + 1.05, eyeAt[1] - 0.6, 0.3);
-      seeName.userData.set(f >= 0 ? rainColourName(nm) : inside ? "pale light" : "nothing");
+      seeName.position.set(eyeAt[0] + 1.7, eyeAt[1] - 0.5, 0.3);
+      eyeName.position.set(eyeAt[0] - 1.9, eyeAt[1] - 0.5, 0.3);
+      rayName.position.set((exit[0] + eyeAt[0]) / 2 + 1.7, (exit[1] + eyeAt[1]) / 2 + 0.5, 0.3);
+      chemRename(seeName, `You see: ${f >= 0 ? rainColourName(nm) : inside ? "pale light" : "nothing"}`);
       // the line straight away from the Sun, and the angle between it and where the viewer looks
       line.segs(rayDash(DC, [DC[0] - 6.2, DC[1]]), 0.8);
       const a = rayArc(DC, [-1, 0], dir, 2.3, 1);
       arc.set(a.pts, 1);
-      angleName.position.set(a.name[0] - 0.2, a.name[1] - 0.3, 0.3);
-      angleName.userData.set(numbers ? `${look}°` : "");
+      angleName.position.set(a.name[0] - 1.2, a.name[1] - 0.1, 0.3);
+      chemRename(angleName, numbers ? `Angle ${look}°` : "Angle you look");
       S.say(
-        `${f >= 0 ? `Looking at a raindrop this high in the sky, you see ${rainColourName(nm)} light from it.` : inside ? "From a raindrop here you see only pale light, all the colours mixed." : "From a raindrop here no coloured light comes to you."} ${bounces === 1 ? "Sunlight goes in, bounces once off the back and comes out. Each colour bends a little differently, so red leaves a little higher in the sky than violet." : "With two bounces the colours come out the other way round: violet is higher than red. This makes the fainter second rainbow."} A rainbow is not a thing in one place: each person sees light from different drops, so yours moves with you. The eye is drawn close; really it is very far from the drop.`,
+        `${f >= 0 ? `Looking at a raindrop this high in the sky, you see ${rainColourName(nm)} light.` : inside ? "From a raindrop here you see only pale light, all colours mixed." : "From a raindrop here no coloured light comes to you."} ${bounces === 1 ? "Light bounces once off the back, so red leaves higher in the sky than violet." : "With two bounces violet is higher than red: the fainter second rainbow."} Your rainbow moves with you.`,
       );
     };
     const lookAt = S.slider("Where you look in the sky", [36, 58, 41.9, 0.1], "°", (v) => ((look = v), tell()));
@@ -680,6 +709,7 @@ SIMS["colour-rainbow"] = {
     );
     S.toggle("Show the angle", false, (on) => ((numbers = on), tell()));
     modes[0].click();
+    life4Lift(S);
   },
 };
 
@@ -716,17 +746,17 @@ SIMS["light-wave-fields"] = {
       }),
       axis = new T.Mesh(new T.CylinderGeometry(0.025, 0.025, LEN, 6), new T.MeshBasicMaterial({ color: 0x8a93b8 })),
       charge = new T.Mesh(new T.SphereGeometry(0.28, 20, 14), new T.MeshStandardMaterial({ color: 0xff5a5a }));
-    camera.position.set(4.2, 3.4, 11.2);
+    camera.position.set(4.6, 3.4, 12.6);
     S.orbit.target.set(5.2, 0, 0);
     Object.assign(S.orbit, { minDistance: 6, maxDistance: 20 });
     axis.rotation.z = Math.PI / 2;
     axis.position.x = LEN / 2;
     charge.position.x = -0.2;
     scene.add(axis, charge, ...heads.map((h) => h.mesh), ...lines);
-    S.label("electric field", [3.4, 2.2, 0], 0.7);
-    S.label("magnetic field", [7, -1.6, 2], 0.7);
-    S.label("wave goes →", [8.5, 2.3, 0], 0.65);
-    S.label("shaken charge", [0.2, -1.2, 0], 0.65);
+    chemName(S, "Orange: electric field", [3.2, 2.5, 0], 0.55);
+    chemName(S, "Blue: magnetic field", [7.4, -2.0, 2], 0.55);
+    chemName(S, "Wave goes →", [9.6, 0.5, 0], 0.55);
+    chemName(S, "Shaken charge", [0.2, -1.3, 0], 0.55);
     let wavelength = 2.8,
       mixed = false,
       who = 0;
@@ -759,7 +789,7 @@ SIMS["light-wave-fields"] = {
         const k = kind();
         S.say(
           extra ||
-            `${Math.abs(k[1] - wavelength) < 0.45 ? k[2] : "This wave is between two of the kinds on the buttons."} Waves of every kind go at the same speed, the speed of light. The arrows show how strong the electric and magnetic fields are at each spot; nothing flies along them. They need no air at all. We cannot say what a field is made of. All the waves are drawn about the same size, not to scale.`,
+            `${Math.abs(k[1] - wavelength) < 0.45 ? k[2] : "This wave is between two of the kinds on the buttons."} All waves go at the speed of light, with no air needed. Arrows show field strength; nothing flies along them. Drawn about the same size, not to scale.`,
         );
       };
     S.frame(draw);
@@ -782,12 +812,13 @@ SIMS["light-wave-fields"] = {
       if (yes && open.to !== null) shake.push({ from: clock.t, to: null });
       if (!yes && open.to === null) open.to = clock.t;
     });
-    S.toggle("Shaken every which way (unpolarised)", false, (yes) => {
+    S.toggle("Shaken all ways", false, (yes) => {
       mixed = yes;
       draw();
     });
     S.buttons([["Who found this out?", () => tell(LIGHT_WHO[who++ % LIGHT_WHO.length])]]);
     draw();
+    life4Lift(S);
   },
 };
 
@@ -807,7 +838,7 @@ const DOMAIN_MATERIALS = [
   {
     name: "Wood",
     slab: 0x9a6b3f,
-    why: "Wood has no patches that can line up. A strong magnet pushes it away only very, very faintly, far too little to feel.",
+    why: "Wood has no patches that can line up. A strong magnet pushes it away only very faintly, too little to feel.",
   },
 ];
 const domainRnd = (i, k = 0) => {
@@ -821,7 +852,7 @@ SIMS["magnet-domains"] = {
     const { T, scene, camera } = S,
       COUNT = DOMAIN_COLS * DOMAIN_ROWS,
       CX = 1.5;
-    camera.position.set(-0.9, 8.2, 6.6);
+    camera.position.set(-0.9, 9.8, 7.9);
     S.orbit.target.set(-0.9, 0, 0);
     Object.assign(S.orbit, { minDistance: 6, maxDistance: 14, maxPolarAngle: 1.4 });
     S.ambient.intensity = 1.4;
@@ -881,12 +912,15 @@ SIMS["magnet-domains"] = {
       },
       whole = bar(2.4),
       pieces = [bar(1.1), bar(1.1)],
-      title = S.label("", [CX, 0.6, -2.8], 0.6),
+      title = chemName(S, "Inside soft iron, cut open", [CX, 0.8, -2.85], 0.42),
+      magnetTag = chemName(S, "Two magnets", [0, -0.7, 0.7], 0.5),
       meter = new T.Mesh(new T.BoxGeometry(1, 0.2, 0.3), new T.MeshBasicMaterial({ color: 0xffd23d })),
       meterBack = new T.Mesh(new T.BoxGeometry(4, 0.1, 0.4), new T.MeshBasicMaterial({ color: 0x2a3350 }));
     meterBack.position.set(CX, 0.2, 2.75);
     scene.add(whole, ...pieces, meterBack, meter);
-    S.label("how magnetic", [CX, 0.4, 3.3], 0.55);
+    chemName(S, "How magnetic", [CX, 0.4, 3.4], 0.5);
+    chemName(S, "Arrow: one patch", [CX - 1.7, 0.8, -3.7], 0.42);
+    chemName(S, "Red tip: north end", [CX + 1.9, 0.8, -3.7], 0.42);
     let mat = 0,
       field = 0.12,
       temp = 20,
@@ -925,6 +959,8 @@ SIMS["magnet-domains"] = {
         const x = -3.4 + 1.6 * field;
         whole.visible = !cut;
         whole.position.x = x;
+        magnetTag.position.x = x;
+        chemRename(magnetTag, cut ? "Two magnets" : "Magnet");
         pieces.forEach((p, k) => ((p.visible = cut), (p.position.x = x + (k ? 0.95 : -0.95))));
       },
       tell = () => {
@@ -933,21 +969,19 @@ SIMS["magnet-domains"] = {
           state = !mm.domains
             ? mm.why
             : temp > CURIE
-              ? `This is hotter than about ${CURIE} °C, where iron stops being magnetic. The heat shakes the patches into a jumble, and they stay jumbled when it cools.`
+              ? `Hotter than about ${CURIE} °C, iron stops being magnetic: heat shakes the patches into a jumble, and they stay jumbled when it cools.`
               : net < 0.15
                 ? `The patches point every which way, so their pulls cancel. This ${mm.name.toLowerCase()} is not a magnet.`
                 : net < 0.92
-                  ? `The patches are ${pct}% lined up with the magnet. The nail has become a magnet itself.`
-                  : "All the patches line up. Pushing harder cannot make it any more magnetic.",
+                  ? `The patches are ${pct}% lined up with the magnet, so the nail is a magnet too.`
+                  : "All patches line up: pushing harder cannot make it more magnetic.",
           keeps =
             !mm.domains || temp > CURIE
               ? ""
               : mm.hc > 0.3
                 ? " Hard steel keeps its lining-up for years."
                 : " Soft iron forgets when the magnet goes away.";
-        S.say(
-          `${state}${keeps} ${cut ? "Cut a magnet in two and you get two magnets, each with its own N and S end." : "Each arrow is a whole patch of many atoms, not one atom. The red head is the patch's north end."}`,
-        );
+        S.say(`${state}${keeps}${cut ? " Cut a magnet in two: two magnets, each with N and S." : ""}`);
       },
       again = () => {
         for (let k = 0; k < (S.calm ? 12 : 0); k++) settle(1, 0);
@@ -970,7 +1004,7 @@ SIMS["magnet-domains"] = {
         () => {
           mat = k;
           colourPick(mats, k);
-          title.userData.set(`Inside ${d.name.toLowerCase()}, cut open`);
+          chemRename(title, `Inside ${d.name.toLowerCase()}, cut open`);
           again();
         },
       ]),
@@ -988,6 +1022,7 @@ SIMS["magnet-domains"] = {
     ]);
     S.toggle("Cut the magnet in two", false, (on) => ((cut = on), again()));
     mats[0].click();
+    life4Lift(S);
   },
 };
 
@@ -1007,9 +1042,9 @@ SIMS["magnet-coil"] = {
   run(S) {
     const { T, scene, camera } = S,
       up = new T.Vector3(0, 1, 0);
-    camera.position.set(0, 2.9, 7.3);
-    S.orbit.target.set(0, 1.45, -1);
-    Object.assign(S.orbit, { minDistance: 6, maxDistance: 18, maxPolarAngle: 1.5 });
+    camera.position.set(0, 3.5, 11.6);
+    S.orbit.target.set(0, 1.6, -1);
+    Object.assign(S.orbit, { minDistance: 8, maxDistance: 20, maxPolarAngle: 1.5 });
     S.ambient.intensity = 1.3;
     const floor = new T.Mesh(new T.PlaneGeometry(18, 9), new T.MeshStandardMaterial({ color: 0x1b2238, roughness: 1 })),
       magnet = new T.Group(),
@@ -1032,8 +1067,14 @@ SIMS["magnet-coil"] = {
     floor.position.set(0, -0.6, -0.5);
     half(MAGNET_LEN / 4, 0xd8413a);
     half(-MAGNET_LEN / 4, 0x2f6fd0);
-    magnet.add(S.label("N", [MAGNET_LEN / 4, 0.8, 0], 0.8), S.label("S", [-MAGNET_LEN / 4, 0.8, 0], 0.8));
-    coil.add(S.label("coil", [0, -1.4, 0.3], 0.6));
+    const tags = [
+      chemName(S, "N", [0, 0.8, 0], 0.5),
+      chemName(S, "S", [0, 0.8, 0], 0.5),
+      chemName(S, "Bar magnet", [0, -0.85, 0.8], 0.36),
+      chemName(S, "Field lines", [0, 0.3, 0.9], 0.36),
+      chemName(S, "Coil of wire", [0, -1.55, 0.8], 0.36),
+    ];
+    chemName(S, "Wires", [1.3, 1.3, -1.7], 0.36);
     scene.add(floor, magnet, coil);
     // the lines that draw the magnet's field, traced once and carried with the magnet
     const own = magPoles([
@@ -1075,11 +1116,11 @@ SIMS["magnet-coil"] = {
       tick.rotation.z = -k * 0.9;
       scene.add(tick);
     }
-    S.label("meter", [-1.75, 3.55, -2.1], 0.5);
-    S.label("lamp", [0, 4.65, -2.6], 0.5);
+    chemName(S, "Meter", [-1.75, 3.55, -2.1], 0.4);
+    chemName(S, "Lamp", [0, 4.65, -2.6], 0.4);
     const graph = waveCurve(T, 90, 0xffd23d, 0.07),
       graphBack = new T.Mesh(new T.PlaneGeometry(3.2, 1.5), new T.MeshBasicMaterial({ color: 0x0a0d18 })),
-      graphName = S.label("meter over time", [3.2, 3.6, -2.5], 0.5),
+      graphName = chemName(S, "Meter over time", [3.2, 3.6, -2.5], 0.4),
       history = new Array(90).fill(0);
     graphBack.position.set(3.2, 2.7, -2.55);
     graph.position.set(3.2, 2.7, -2.5);
@@ -1100,6 +1141,7 @@ SIMS["magnet-coil"] = {
           xc = coilMoves ? -rel : 0;
         magnet.position.x = xm;
         coil.position.x = xc;
+        [xm + MAGNET_LEN / 4, xm - MAGNET_LEN / 4, xm, xm - 2.3, xc].forEach((x, k) => (tags[k].position.x = x));
         dragSpot[0] = coilMoves ? xc : xm;
         [-COIL_HALF, COIL_HALF].forEach((dx, k) => {
           const a = new T.Vector3(xc + dx, 0, -COIL_RADIUS),
@@ -1137,10 +1179,10 @@ SIMS["magnet-coil"] = {
           who = coilMoves ? "coil" : "magnet";
         says(
           !moving
-            ? `Nothing is moving, so the meter stays at zero, even with the magnet inside the coil. Push the ${who} in and out, or press a button. A still magnet makes no current, however strong it is.`
+            ? `Nothing is moving, so the meter stays at zero, even with the magnet inside. Push the ${who} in and out. A still magnet makes no current, however strong.`
             : nearer
-              ? `The ${who} is moving towards the middle: the field through the coil is changing, so the meter swings and the lamp may glow. Faster, more turns or a stronger magnet make a bigger swing.`
-              : `Now they are moving apart: the meter swings the other way. It makes no difference whether the magnet or the coil moves. The thin lines only draw the field.`,
+              ? `The ${who} moves in, so the field through the coil changes: the meter swings and the lamp may glow. Faster, more turns or a stronger magnet swing it more.`
+              : `Moving apart: the meter swings the other way. It makes no difference whether the magnet or the coil moves.`,
         );
       };
     S.frame((dt, t) => {
@@ -1204,6 +1246,7 @@ SIMS["magnet-coil"] = {
       graph.visible = graphBack.visible = graphName.visible = on;
     });
     place();
+    life4Lift(S);
     if (!S.calm) run(-3.2, 0, 1.3);
   },
 };
@@ -1239,8 +1282,8 @@ SIMS["earth-compass"] = {
         new T.MeshStandardMaterial({ map: earthSkin(T), roughness: 0.9 }),
       ),
       loops = new T.Group();
-    camera.position.copy(onEarth(T, 20, 62, 7.8));
-    Object.assign(S.orbit, { minDistance: 5, maxDistance: 16 });
+    camera.position.copy(onEarth(T, 20, 62, 10));
+    Object.assign(S.orbit, { minDistance: 6, maxDistance: 18 });
     S.sun.position.set(6, 5, 9);
     scene.add(globe, loops);
     // field loops: round the axis of the model, at a few distances out
@@ -1267,20 +1310,28 @@ SIMS["earth-compass"] = {
         new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.35, side: T.DoubleSide }),
       ),
       north = new T.Mesh(new T.ConeGeometry(0.1, 0.3, 10), new T.MeshBasicMaterial({ color: 0xffffff })),
-      name = S.label("", [0, 0, 0], 0.42),
+      name = chemName(S, "Needle: the Equator", [0, 0, 0], 0.38),
+      groundTag = chemName(S, "Ground", [0, 0, 0], 0.38),
+      northTag = chemName(S, "Points north", [0, 0, 0], 0.38),
+      geoTag = chemName(S, "True north", [1.2, R + 0.4, 0], 0.38),
+      magTag = chemName(S, "Magnetic S pole", [0, 0, 0], 0.38),
+      loopTag = chemName(
+        S,
+        "Field loops",
+        across
+          .clone()
+          .multiplyScalar(-1.4 * R)
+          .toArray(),
+        0.38,
+      ),
       geoPole = new T.Group(),
       magPole = new T.Group();
     scene.add(needle.group, ground, north);
-    geoPole.add(
-      new T.Mesh(new T.ConeGeometry(0.12, 0.4, 10), new T.MeshBasicMaterial({ color: 0xffffff })),
-      S.label("true north", [1, 0.2, 0], 0.5),
-    );
+    geoPole.add(new T.Mesh(new T.ConeGeometry(0.12, 0.4, 10), new T.MeshBasicMaterial({ color: 0xffffff })));
     geoPole.position.set(0, R + 0.2, 0);
-    magPole.add(
-      new T.Mesh(new T.SphereGeometry(0.14, 12, 10), new T.MeshBasicMaterial({ color: 0xff7a3d })),
-      S.label("magnetic S pole", [-1.1, 0.4, 0], 0.5),
-    );
+    magPole.add(new T.Mesh(new T.SphereGeometry(0.14, 12, 10), new T.MeshBasicMaterial({ color: 0xff7a3d })));
     magPole.position.copy(pole).multiplyScalar(R + 0.2);
+    magTag.position.copy(magPole.position).add(new T.Vector3(-1.2, 0.5, 0));
     scene.add(geoPole, magPole);
     let lat = 13.1,
       lon = 80.3,
@@ -1327,9 +1378,11 @@ SIMS["earth-compass"] = {
           new T.Vector3(0, 1, 0).sub(n.clone().multiplyScalar(n.y)).normalize(),
         );
         north.visible = showNorth;
-        name.position.copy(n).multiplyScalar(R + 1.7);
-        name.userData.set(where || "here");
-        geoPole.visible = magPole.visible = showNorth;
+        name.position.copy(n).multiplyScalar(R + 1.9);
+        chemRename(name, `Needle: ${where || "here"}`);
+        groundTag.position.copy(ground.position).addScaledVector(east, 1.1);
+        northTag.position.copy(north.position).addScaledVector(n, 0.5);
+        northTag.visible = geoTag.visible = magTag.visible = geoPole.visible = magPole.visible = showNorth;
         const flat = Math.abs(dip) < 4,
           steep = Math.abs(dip) > 80,
           words = flat
@@ -1338,7 +1391,7 @@ SIMS["earth-compass"] = {
               ? `stands almost straight ${dip > 0 ? "down into" : "up out of"} the ground`
               : `tilts ${Math.round(Math.abs(dip))}° ${dip > 0 ? "down into" : "up out of"} the ground`;
         S.say(
-          `At ${where || "this spot"} the free needle ${words}, ${steep ? "and a flat compass would hardly know which way to point." : "and a flat compass turns to point near north."} The field turns the needle but does not pull it away. ${showNorth ? "The Arctic magnetic pole is not at true north (about 9° away in this simple model). It pulls the north-seeking end of a needle, so by a magnet's own rules it is a magnetic south pole. " : ""}${showNumbers ? `Model numbers: strength about ${Math.round(size * 31)} µT, dip ${Math.round(dip)}°, compass ${Math.abs(Math.round(dec))}° ${dec >= 0 ? "east" : "west"} of true north (real places differ by a few degrees). ` : ""}The loops are a drawing: the real field is bumpy, and about 100 times weaker than a fridge magnet's.`,
+          `At ${where || "this spot"} the free needle ${words}. ${steep ? "A flat compass would hardly know which way to point." : "A flat compass points near north."}${showNorth ? " The Arctic magnetic pole is about 9° from true north here; by a magnet's rules it is a south pole." : ""}${showNumbers ? ` Model: about ${Math.round(size * 31)} µT, dip ${Math.round(dip)}°, compass ${Math.abs(Math.round(dec))}° ${dec >= 0 ? "east" : "west"} of north.` : ""} The loops are a drawing; the real field is bumpy.`,
         );
       },
       latS = S.slider(
@@ -1355,15 +1408,22 @@ SIMS["earth-compass"] = {
       ),
       goTo = (la, lo, w) => {
         jumping = true;
-        camera.position.copy(toward(Math.max(-55, Math.min(55, la)), lo).multiplyScalar(camera.position.length()));
+        const far = camera.position.distanceTo(S.orbit.target);
+        camera.position.copy(toward(Math.max(-55, Math.min(55, la)), lo).multiplyScalar(far));
+        // look at the globe, then lift the view as at the start, so it sits clear of the text
+        S.orbit.target.set(0, 0, 0);
+        camera.lookAt(0, 0, 0);
+        const lift = new T.Vector3(0, 1, 0).applyQuaternion(camera.quaternion).multiplyScalar(-0.145 * far);
+        camera.position.add(lift);
+        S.orbit.target.add(lift);
         where = w;
         latS.set(la);
         lonS.set(lo);
         jumping = false;
       };
     S.buttons(EARTH_PLACES.map(([w, la, lo]) => [w.replace("the ", ""), () => goTo(la, lo, w)]));
-    S.toggle("Show the field loops", true, (on) => (loops.visible = on));
-    S.toggle("Show true north and the magnetic pole", false, (on) => ((showNorth = on), update()));
+    S.toggle("Show the field loops", true, (on) => (loops.visible = loopTag.visible = on));
+    S.toggle("Show the two poles", false, (on) => ((showNorth = on), update()));
     S.toggle("Show the numbers", false, (on) => ((showNumbers = on), update()));
     // drag the probe over the globe (a touch near it takes hold; the view turns when the touch is anywhere else)
     const cv = S.gl.domElement,
@@ -1403,5 +1463,6 @@ SIMS["earth-compass"] = {
     cv.addEventListener("pointercancel", drop);
     where = "Chennai";
     update();
+    life4Lift(S);
   },
 };

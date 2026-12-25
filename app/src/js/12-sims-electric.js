@@ -520,8 +520,7 @@ function circuitDraw(S, parts, o = {}) {
   return bench;
 }
 // what the dots are, said in every circuit scene
-const CIRCUIT_DOTS =
-  "The dots are a picture of charge on the move: electrons, drawn far too big and far too fast. They go from the − end of the cell, round the loop, to the + end. People draw the current arrow the other way, from + round to −: that was agreed long before anyone knew of electrons.";
+const CIRCUIT_DOTS = "Dots (electrons, too big and fast) go − round to +; arrows show current the other way.";
 
 SIMS["bulb-teams"] = {
   title: "Bulbs in a row, bulbs side by side",
@@ -530,7 +529,10 @@ SIMS["bulb-teams"] = {
       // the name of each bulb, with room above it for its numbers
       names = [0, 1, 2].map(() => mechText(S, [0, 0, 0], 0.011, 3)),
       battery = S.label("", [0.35, 0.1, 2.35], 0.95),
-      lever = S.label("", [-1.5, 0.95, 1.35], 0.7);
+      lever = S.label("", [-3.0, 0.8, 1.7], 0.7),
+      arrowName = S.label("Arrow: current", [2.35, 1, -0.2], 0.7);
+    S.label("Wire", [2.35, 0.45, 0.7], 0.7);
+    S.label("Charge (dots)", [-3.4, 0.5, -1.1], 0.6);
     let bulbs = 2,
       cells = 2,
       side = false,
@@ -542,7 +544,9 @@ SIMS["bulb-teams"] = {
       unscrew = [];
     circuitTable(S, 5.6, 4.6);
     S.orbit.target.set(0, 0.75, 0);
-    S.camera.position.set(0, 5.4, 5.7);
+    S.camera.position.set(0, 5.9, 6.3);
+    natUp(S); // the table sits in the top part of the picture, clear of the text panel
+    natUp(S);
     S.orbit.minDistance = 3;
     S.orbit.maxDistance = 20;
     S.orbit.maxPolarAngle = 1.45;
@@ -682,24 +686,24 @@ SIMS["bulb-teams"] = {
           (numbers ? `, ${whole.toFixed(2)} A` : ""),
       );
       lever.userData.set(on ? "Switch: closed" : "Switch: open");
+      arrowName.visible = arrows;
       unscrew.forEach((bt, i) => {
         bt.hidden = i >= bulbs;
         bt.textContent = `${out[i] ? "Screw in" : "Unscrew"} ${i + 1}`;
       });
-      const source = cells === 1 ? "the cell" : "the battery",
-        said = !on
-          ? "The switch is open, so there is a gap in the loop. No charge can go round, and every bulb is dark. The charges are still in the wires. They just do not move."
-          : !lit && gone
-            ? side
-              ? "Every bulb is unscrewed, so no path is a complete loop. Nothing flows."
-              : `A bulb is unscrewed. In a row there is only one path, and it now has a gap, so ${bulbs > 1 ? "every bulb goes dark" : "nothing flows"}.`
-            : side && bulbs - gone > 1
-              ? `${lit} bulbs side by side (parallel). Each has its own path to ${source} and gets the full push of ${volts} volts, so each glows ${how}, as brightly as one alone. Watch the dots split where the wire forks and join again: ${source} gives out ${lit} times the current of one bulb, so it runs down faster.${gone ? " The unscrewed bulb broke only its own branch." : ""}`
-              : side || bulbs === 1
-                ? `One bulb is in the loop. It gets the whole push of ${source}, ${volts} volts, and glows ${how}.${gone ? " The unscrewed bulb broke only its own branch: the other still has a complete loop." : ""}`
-                : `${bulbs} bulbs in a row (series). There is one path, so the bulbs share the push of ${volts} volts and it is harder to get through: less current flows and each glows ${how}. The dots go just as fast before a bulb as after it: the same current goes through every bulb, and none is used up on the way.`;
+      const said = !on
+        ? "The switch is open: a gap in the loop, so nothing moves and every bulb is dark."
+        : !lit && gone
+          ? side
+            ? "Every bulb is unscrewed: no complete loop, so nothing flows."
+            : `A bulb is unscrewed. In a row there is one path, and it has a gap, so ${bulbs > 1 ? "every bulb goes dark" : "nothing flows"}.`
+          : side && bulbs - gone > 1
+            ? `${lit} bulbs side by side (parallel): each has its own path and the full ${volts} V push, so each glows ${how}. The dots split at the fork.${gone ? " The unscrewed bulb broke only its own branch." : ""}`
+            : side || bulbs === 1
+              ? `One bulb gets the whole ${volts} V push and glows ${how}.${gone ? " The unscrewed one broke only its own branch." : ""}`
+              : `${bulbs} bulbs in a row (series): one path, so they share the ${volts} V push. Less current flows and each glows ${how}. The same current goes through every bulb; none is used up.`;
       S.say(
-        `${said} ${cells === 1 && on && lit ? "One cell pushes half as hard as two. " : ""}${CIRCUIT_DOTS}${S.calm ? " (The dots stand still here because you asked for less motion. The yellow arrows show the way the current is drawn.)" : ""}`,
+        `${said} ${cells === 1 && on && lit ? "One cell pushes half as hard as two. " : ""}${CIRCUIT_DOTS}${S.calm ? " (Dots stand still: less motion.)" : ""}`,
       );
     };
     S.slider("Bulbs", [1, 3, 2, 1], "", (v) => {
@@ -763,13 +767,18 @@ SIMS["ohms-law-bench"] = {
       bench = null,
       ready = false;
     circuitTable(S, 6.2, 4.6);
-    S.orbit.target.set(0, 1.7, 0);
-    S.camera.position.set(0, 6, 6.5);
+    S.orbit.target.set(0, 1.8, 0);
+    S.camera.position.set(0, 6.8, 7.8);
+    natUp(S); // the table sits in the top part of the picture, clear of the text panel
+    natUp(S);
     S.orbit.minDistance = 3;
     S.orbit.maxDistance = 20;
     S.orbit.maxPolarAngle = 1.45;
-    S.label("Resistor", [-1.3, 0.85, -1.2], 0.7);
-    S.label("Ammeter", [1.2, 1.02, -1.2], 0.7);
+    S.label("Resistor", [-1.3, 0.85, -1.2], 0.8);
+    S.label("Ammeter", [1.2, 1.02, -1.2], 0.8);
+    S.label("Wire", [2.6, 0.45, -0.4], 0.8);
+    S.label("Charge (dots)", [-2.6, 0.45, 0.2], 0.8);
+    const arrowName = S.label("Arrow: current", [2.6, 1.1, 0.8], 0.8);
     // the rule with today's numbers, and a graph of current against push for this resistor
     const draw = (amps) => {
       const g = board.g,
@@ -825,8 +834,9 @@ SIMS["ohms-law-bench"] = {
         watts = amps * amps * coil.ohms;
       battery.userData.set(cells === 1 ? "One cell: 1.5 V" : `Battery of ${cells} cells: ${volts} V`);
       draw(amps);
+      arrowName.visible = arrows;
       S.say(
-        `${cells === 1 ? "The cell pushes" : `The battery of ${cells} cells pushes`} with ${volts} volts. The long thin wire of the resistor holds the flow back with ${coil.ohms} ohms. The ammeter counts the flow: ${amps.toFixed(2)} amperes. More push gives more flow. More resistance gives less flow.${watts > 4 ? " The thin wire glows: the charges give up their energy there as heat." : ""}${maths ? " The yellow line is every push you could give this resistor, and the dot is now. A straight line means that twice the push gives twice the flow. This rule, Ohm's law, fits metal wires that stay cool, but not everything." : ""} ${CIRCUIT_DOTS}${S.calm ? " (The dots stand still here because you asked for less motion.)" : ""}`,
+        `${cells === 1 ? "The cell pushes" : `The battery of ${cells} cells pushes`} with ${volts} V; the resistor's thin wire holds the flow back with ${coil.ohms} ohms. The ammeter reads ${amps.toFixed(2)} A: more push gives more flow, more resistance less.${watts > 4 ? " The thin wire glows: charge gives up energy as heat." : ""}${maths ? " Yellow line: the flow for every push. Twice the push, twice the flow (Ohm's law, true for cool metal wires, not for everything)." : ""} ${CIRCUIT_DOTS}${S.calm ? " (Dots stand still: less motion.)" : ""}`,
       );
     };
     const build = () => {
@@ -904,6 +914,7 @@ SIMS["ohms-law-bench"] = {
     S.toggle("Show the current arrows", arrows, (v) => {
       arrows = v;
       bench?.arrows(v);
+      arrowName.visible = v;
     });
     S.toggle("Show V = I × R and a graph", false, (v) => {
       maths = v;
@@ -940,8 +951,8 @@ SIMS["balloon-and-hair"] = {
       dirty = true,
       lines = null,
       slider = null;
-    S.orbit.target.set(0.05, 1.25, 0);
-    camera.position.set(0.05, 1.5, 8);
+    S.orbit.target.set(0.05, 0.45, 0); // the room sits in the top part of the picture, clear of the text panel
+    camera.position.set(0.05, 0.7, 11);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 16;
     S.orbit.minAzimuthAngle = -0.5;
@@ -1017,7 +1028,13 @@ SIMS["balloon-and-hair"] = {
       ),
       firstName = S.label("Balloon", [0, 0, 0], 0.9),
       secondName = S.label("", [0, 0, 0], 0.9),
-      hairName = S.label("Hair", [HEAD[0] - 0.6, 2.8, 0], 0.9);
+      hairName = S.label("Hair", [HEAD[0] - 0.6, 2.8, 0], 0.9),
+      childName = S.label("Child", [-4.5, 0.6, 1], 0.9),
+      stringName = S.label("String", [HOOKS[0] - 0.6, HOOK_Y - 1.2, 0], 0.8),
+      railName = S.label("Rail", [0.3, HOOK_Y + 0.6, 0], 0.8),
+      fieldName = S.label("Field lines", [0.4, 3.3, 0], 0.8);
+    S.label("Red + stays", [-4.4, 4.1, 1], 0.8);
+    S.label("Blue − moves", [-4.4, 3.5, 1], 0.8);
     strings.frustumCulled = false;
     scene.add(rail, strings);
     S.label("Wall", [WALL + 0.2, 3.75, 0.2], 0.9);
@@ -1123,8 +1140,9 @@ SIMS["balloon-and-hair"] = {
         }
       });
       ends.needsUpdate = true;
-      strings.visible = rail.visible = secondName.visible = two;
-      child.visible = hairName.visible = !two;
+      strings.visible = rail.visible = secondName.visible = stringName.visible = railName.visible = two;
+      child.visible = hairName.visible = childName.visible = !two;
+      fieldName.visible = field && n > 0;
       firstName.position.set(list[0].at[0], list[0].at[1] + (two ? -1.25 : 1.2), 0);
       firstName.userData.set(!two ? "Balloon" : n ? "Rubbed" : "Not rubbed");
       if (two) {
@@ -1200,28 +1218,27 @@ SIMS["balloon-and-hair"] = {
     };
 
     const tell = () => {
-      const rule =
-          " The + and − marks are a picture. Each stands for a huge number of charges, and a + beside a − cancel. Rubbing does not make charge. It only moves electrons (−). The protons (+) stay where they are.",
+      const rule = " Only electrons (−) move; protons (+) stay.",
         said = !n
           ? atWall()
-            ? "This balloon has not been rubbed. It holds as many − as + charges, so it is neutral. It does not stick to the wall. It drops."
+            ? "Not rubbed: as many − as + charges, so neutral. It does not stick; it drops."
             : two
-              ? "Neither balloon has been rubbed. Both are neutral, so they hang straight down. Slide the slider, or go back and rub."
-              : "Nothing has been rubbed yet. The hair and the balloon each hold as many − as + charges, so they are neutral and nothing pulls. Drag the balloon to and fro over the hair to rub."
+              ? "Neither balloon is rubbed, so both are neutral and hang straight down. Use the slider to rub."
+              : "Nothing rubbed yet: hair and balloon are neutral. Drag the balloon over the hair to rub."
           : two
             ? both
-              ? `Two balloons hang side by side, away from the child. Both were rubbed on hair, so both gained electrons and both have extra − charge. Like charges push apart: the balloons swing away from each other${n < 3 ? ", only a little with so few electrons" : ""}.`
-              : "Only the yellow balloon was rubbed. The green one is neutral, yet they pull together: the yellow balloon's extra − pushes the green one's electrons to the far side, so its + is a little nearer and is pulled more than its − is pushed."
+              ? `Both balloons were rubbed on hair, so both have extra − charge. Like charges push apart: they swing away from each other${n < 3 ? ", only a little with so few electrons" : ""}.`
+              : "Only the yellow balloon was rubbed. Its extra − pushes the green one's electrons away, so the green one's + is nearer and they pull together."
             : atWall()
-              ? "The balloon sticks to the wall. The wall was never rubbed: it is still neutral. The balloon's extra − pushes the wall's electrons a tiny way back, so the wall's + is a little nearer. The pull on the near + beats the push on the − further off."
-              : `Rubbing has moved ${n} electron ${n > 1 ? "marks" : "mark"} from the hair to the balloon. The balloon gained electrons, so it has extra − charge. The hair lost them, so it has extra + charge. Unlike charges pull: the hair rises towards the balloon, more the nearer it is. Every hair is +, like its neighbours, so the hairs push apart.`;
+              ? "The balloon sticks to the wall, which is still neutral: its extra − pushes the wall's electrons back a tiny way, so the near + pulls more than the far − pushes."
+              : `Rubbing moved ${n} electron ${n > 1 ? "marks" : "mark"} from the hair to the balloon: the balloon is extra −, the hair extra +. Unlike charges pull, so the hair rises; the hairs push each other apart.`;
       S.say(
         said +
           rule +
           (field
             ? n
-              ? " The yellow lines are a picture of the electric field: the way a small + charge would be pushed, away from + and towards −. Only the charges that are out of balance are counted."
-              : " There are no field lines to draw: nothing is out of balance."
+              ? " Yellow lines: the electric field, from + towards −."
+              : " No field lines: nothing is out of balance."
             : ""),
       );
     };

@@ -50,6 +50,18 @@ function geneCrowd(S, geo, most) {
     },
   };
 }
+// a name tag for this file's scenes; geneRetext changes its words and keeps the letters the same size
+const geneTag = (S, text, at) => {
+  const tag = life4Name(S, text, at, 0.55);
+  tag.userData.n = Math.max(1, text.length / 12.5);
+  return tag;
+};
+const geneRetext = (tag, text) => {
+  const n = Math.max(1, text.length / 12.5);
+  tag.scale.multiplyScalar(n / tag.userData.n);
+  tag.userData.n = n;
+  tag.userData.set(text);
+};
 const genePlural = (n, one, many = one + "s") => `${n} ${n === 1 ? one : many}`;
 
 SIMS["copy-of-a-copy"] = {
@@ -64,12 +76,15 @@ SIMS["copy-of-a-copy"] = {
       board = simSheet(T, 8, 5.6, 640, true),
       enzyme = lifeMesh(T, new T.TorusGeometry(0.34, 0.09, 12, 28), lifeMat(T, 0xc9a2ff), [0, 0, 0.12]),
       checker = lifeMesh(T, new T.SphereGeometry(0.16, 16, 12), lifeMat(T, 0x59e07a), [0, 0, 0.2]),
-      name = S.label("copying enzyme", [0, 0, 0.3], 0.5);
+      name = geneTag(S, "enzyme", [0, 0, 0.3]),
+      checkName = geneTag(S, "checker", [0, 0, 0.3]),
+      top = geneTag(S, "DNA letters; white = changed", [0, 3.3, 0.3]);
     scene.add(board.mesh, enzyme, checker);
-    camera.position.set(0, -1.6, 8.5);
-    orbit.target.set(0, 0, 0);
-    orbit.minDistance = 4;
-    orbit.maxDistance = 12;
+    camera.position.set(0, 0, 13);
+    orbit.target.set(0, 0.6, 0);
+    orbit.minDistance = 7;
+    orbit.maxDistance = 16;
+    life4Lift(S);
     let copies = 3,
       check = false,
       seed = 7,
@@ -117,20 +132,18 @@ SIMS["copy-of-a-copy"] = {
         changed = rows[copies].filter((ch, i) => ch !== ORIGINAL[i]).length;
       enzyme.position.set(x, y, 0.12);
       checker.position.set(x + 0.36, y + 0.3, 0.2);
-      checker.visible = check;
-      name.position.set(x - 1.3, y - 0.55, 0.3);
-      name.userData.set(check ? "enzyme and checker" : "copying enzyme");
+      checker.visible = check && copies > 0;
+      name.position.set(x + 1.5, y - 0.4, 0.3);
+      checkName.position.set(x + 1.5, y + 0.35, 0.3);
+      checkName.visible = check && copies > 0;
       name.visible = enzyme.visible = copies > 0;
+      geneRetext(top, check ? "white = changed, green = mended" : "DNA letters; white = changed");
       S.say(
         (copies
-          ? `Each copy is made from the copy before. ${genePlural(changed, "letter is", "letters are")} now changed (white frames), and every later copy carries the change.`
-          : "The original line of DNA letters. Slide to copy it, then to copy the copy.") +
-          (check
-            ? ` The checker put right ${genePlural(caught, "slip")} (green frames).`
-            : copies
-              ? " Turn the checker on and compare."
-              : "") +
-          " Slips are made far more common here. A real cell slips about once in a lakh letters, and checking and repair fix nearly all of those.",
+          ? `Each copy is made from the one before: ${genePlural(changed, "letter is", "letters are")} changed (white frames) and stay changed.`
+          : "This is the original line of DNA letters. Slide to copy it, then copy the copy.") +
+          (copies ? (check ? ` The checker mended ${caught} (green).` : " Turn the checker on.") : "") +
+          " Slips here are far too common (real cells: about 1 in a lakh letters).",
       );
     };
     deal();
@@ -147,7 +160,9 @@ SIMS["cat-patches"] = {
       ORANGE = 0xf08a24,
       BLACK = 0x2b2522,
       crowd = geneCrowd(S, new T.BoxGeometry(1, 1, 1), 3072),
-      title = S.label("", [0, 1.95, 0], 0.42),
+      title = geneTag(S, "a tiny ball of cells", [0, 2.0, 0]),
+      orangeTag = geneTag(S, "orange cells: orange X", [-2.1, -1.95, 0.1]),
+      blackTag = geneTag(S, "dark cells: black X", [2.1, -1.95, 0.1]),
       inCat = (x, y) => {
         const oval = (cx, cy, rx, ry) => ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 < 1,
           ear = (cx) => y > 2.3 && y < 2.86 && Math.abs(x - cx) < 0.24 * ((2.86 - y) / 0.56),
@@ -162,10 +177,11 @@ SIMS["cat-patches"] = {
         );
       };
     scene.add(lifeMesh(T, new T.PlaneGeometry(4.5, 3.4), lifeMat(T, 0xf1ead8), [0, 0, -0.12]));
-    camera.position.set(0.5, 0.2, 5);
-    orbit.target.set(0, 0.1, 0);
-    orbit.minDistance = 3;
-    orbit.maxDistance = 9;
+    camera.position.set(0, 0, 9);
+    orbit.target.set(0, -0.1, 0);
+    orbit.minDistance = 6;
+    orbit.maxDistance = 14;
+    life4Lift(S);
     let stage = 4,
       seed = 3,
       male = false;
@@ -201,15 +217,25 @@ SIMS["cat-patches"] = {
           list.push([x - 2, y - 1.5, 0, colour, c * 0.92]);
         }
       crowd.put(list);
-      title.userData.set(stage >= 3 ? "the kitten's coat" : stage ? "a tiny ball of cells" : "the first few cells");
+      geneRetext(title, stage >= 3 ? "the kitten's coat" : stage ? "a tiny ball of cells" : "the first few cells");
+      geneRetext(
+        orangeTag,
+        male
+          ? `every cell: ${seed % 2 ? "orange" : "black"} X open`
+          : stage
+            ? "orange cells: orange X"
+            : "grey: no X chosen yet",
+      );
+      blackTag.visible = !male && stage > 0;
+      orangeTag.position.x = blackTag.visible ? -2.1 : 0;
       S.say(
         male
-          ? `This kitten has one X chromosome, with the ${seed % 2 ? "orange" : "black"} fur instruction. Every cell reads that one X, so the coat is one colour. That is why tortoiseshell cats are almost always female. (A rare male has two X and a Y.)`
+          ? `This kitten has one X chromosome, with the ${seed % 2 ? "orange" : "black"} fur instruction, so every cell reads it: one colour. Tortoiseshell cats are almost always female (a rare male has XXY).`
           : stage === 0
-            ? "Every cell of this kitten-to-be has two X chromosomes: one with the orange fur instruction, one with the black. No cell has chosen yet (grey)."
+            ? "Every cell has two X chromosomes, one with the orange fur instruction and one with the black. No cell has chosen yet (grey)."
             : stage < 3
-              ? "Each cell has shut one X, by chance. Orange cells kept the orange X open, dark cells the black X. When a cell divides, both new cells keep her choice."
-              : "Each patch grew from one early cell, who passed her choice of open X to all her daughter cells. Chance makes a new pattern for every kitten. (Drawn as flat squares; real coats are more tangled.)",
+              ? "Each cell shuts one X by chance. When she divides, both new cells keep her choice."
+              : "Each patch grew from one early cell, whose daughters all kept her choice. Every kitten gets a new pattern. (Flat squares: real coats are more tangled.)",
       );
     };
     S.slider("Cell divisions", [0, 4, 4, 1], "", (v) => ((stage = v), draw()));
@@ -271,13 +297,17 @@ SIMS["melanin-sunshade"] = {
         scene.add(dot);
       }
     }
-    S.label("UV light from the Sun", [0, 3.2, 0], 0.62);
-    S.label("melanocyte", [0, -0.82, 0.6], 0.4);
-    S.label("skin cells, DNA inside", [0, 1.62, 0.5], 0.6);
-    camera.position.set(0.6, 1.9, 6.6);
-    orbit.target.set(0, 1, 0);
-    orbit.minDistance = 3.5;
-    orbit.maxDistance = 11;
+    geneTag(S, "UV rays from the Sun (purple)", [0, 3.4, 0]);
+    geneTag(S, "melanocyte (green): same in all shades", [0, -0.82, 0.6]);
+    geneTag(S, "skin cell", [3.3, 1.2, 0.5]);
+    geneTag(S, "melanin cap", [-3.3, 1.2, 0.5]);
+    geneTag(S, "DNA (glows red if hit)", [-3.8, 0.45, 0.5]);
+    geneTag(S, "melanin parcels", [3.6, 0.3, 0.7]);
+    camera.position.set(0, 1.2, 9.5);
+    orbit.target.set(0, 1.2, 0);
+    orbit.minDistance = 6;
+    orbit.maxDistance = 14;
+    life4Lift(S);
     S.slider("Melanin made", [0, 10, 5, 1], "", (v) => {
       const stopped = Math.round(v * 0.9);
       caps.forEach((c) => ((c.visible = v > 0), c.scale.setScalar(0.45 + 0.055 * v)));
@@ -293,10 +323,9 @@ SIMS["melanin-sunshade"] = {
         n.material.emissiveIntensity = hit ? 0.8 : 0;
       });
       S.say(
-        (v === 0
-          ? "No melanin is made, as in albinism. The melanocyte is alive and working, but one step in making melanin does not work. All 10 rays here reach the DNA (red glow), so this skin needs shade and cover."
-          : `The melanocyte (green) is making ${v < 4 ? "a little" : v < 8 ? "some" : "lots of"} melanin and passing dark parcels along their arms. The parcels sit like caps over each cell's DNA and soak up UV light. Here ${10 - stopped} of 10 rays still reach the DNA (red glow).`) +
-          " Skin of every shade has about the same number of melanocytes: what differs is how busy they are. Not to scale.",
+        v === 0
+          ? "No melanin is made, as in albinism: the melanocyte works, but one step in making melanin does not. All 10 rays reach the DNA, so this skin needs shade and cover."
+          : `The melanocyte makes ${v < 4 ? "a little" : v < 8 ? "some" : "lots of"} melanin and passes dark parcels up her arms to cap each cell's DNA. ${10 - stopped} of 10 UV rays still reach the DNA. (Not to scale.)`,
       );
     });
   },
@@ -339,16 +368,18 @@ SIMS["hidden-copy"] = {
           cards.forEach((c, i) => c.material.color.set(pair[i] === "P" ? PURPLE : WHITE));
         };
       },
-      parents = [plant(-1.5, 1.9), plant(1.5, 1.9)],
-      young = [-2.25, -0.75, 0.75, 2.25].map((x) => plant(x, -0.55)),
-      tally = S.label("", [0, -2.35, 0], 1);
-    S.label("Parent 1", [-1.5, 2.65, 0], 0.45);
-    S.label("Parent 2", [1.5, 2.65, 0], 0.45);
-    S.label("4 ways the cards can meet", [0, 0.3, 0], 0.75);
-    camera.position.set(0, 0.1, 7.2);
-    orbit.target.set(0, 0.1, 0);
-    orbit.minDistance = 4;
-    orbit.maxDistance = 11;
+      parents = [plant(-2.7, 2.0), plant(2.7, 2.0)],
+      young = [-2.25, -0.75, 0.75, 2.25].map((x) => plant(x, -0.7)),
+      cardNames = [-2.7, 2.7].map((x) => geneTag(S, "purple, purple cards", [x, 0.6, 0])),
+      tally = geneTag(S, "Of 200 young: 150 purple, 50 white", [0, -2.45, 0]);
+    geneTag(S, "Parent 1", [-2.7, 2.9, 0]);
+    geneTag(S, "Parent 2", [2.7, 2.9, 0]);
+    geneTag(S, "young plants: 4 ways the cards meet", [0, 0.1, 0]);
+    camera.position.set(0, 0.3, 10.5);
+    orbit.target.set(0, 0.3, 0);
+    orbit.minDistance = 7;
+    orbit.maxDistance = 15;
+    life4Lift(S);
     let kind = [1, 1],
       grown = 40,
       seed = 7;
@@ -357,20 +388,26 @@ SIMS["hidden-copy"] = {
         rand = heatRand(seed);
       parents[0](a);
       parents[1](b);
+      [a, b].forEach((pair, i) =>
+        geneRetext(
+          cardNames[i],
+          pair === "PP" ? "purple, purple cards" : pair === "ww" ? "white, white cards" : "purple, white cards",
+        ),
+      );
       young.forEach((set, i) => set(a[i >> 1] + b[i & 1]));
       let white = 0;
       for (let n = 0; n < grown; n++)
         if (a[Math.floor(rand() * 2)] === "w" && b[Math.floor(rand() * 2)] === "w") white++;
-      tally.userData.set(`Of ${grown} young: ${grown - white} purple, ${white} white`);
+      geneRetext(tally, `Of ${grown} young: ${grown - white} purple, ${white} white`);
       const hidden = kind.filter((k) => k === 1).length;
       S.say(
-        "Each pea plant holds two cards for flower colour and gives one, by chance, to each young plant. One purple card makes the flower purple; only two white cards make white. " +
+        "Each parent gives one colour card, by chance. Purple wins: only two white cards make white. " +
           (hidden === 2
-            ? "Both parents are purple, yet each hides a white card, so about 1 young in 4 is white."
+            ? "Both hide a white card, so about 1 young in 4 is white."
             : hidden === 1
-              ? "One parent here hides a white card behind a purple one."
-              : "Neither parent here hides a card.") +
-          " Gregor Mendel counted this in peas. Most features, in peas and people, come from many genes together, not one pair.",
+              ? "One hides a white card behind a purple one."
+              : "Neither hides a card.") +
+          " (Mendel counted this in peas.)",
       );
     };
     S.slider("Young grown", [4, 200, 40, 4], "", (v) => ((grown = v), draw()));
@@ -396,12 +433,16 @@ SIMS["bean-hill"] = {
       balls = geneCrowd(S, new T.SphereGeometry(0.5, 10, 8), 300),
       path = new T.Group(),
       pathMat = lifeMat(T, 0xffd21f),
-      top = S.label("", [0, 3.6, 0], 0.8);
+      top = geneTag(S, "300 beans, 10 rows of pegs", [0, 3.75, 0]);
+    geneTag(S, "pegs", [-3.3, 2.3, 0]);
+    geneTag(S, "yellow: one bean's path", [3.9, 2.3, 0]);
+    geneTag(S, "beans that landed", [-3.9, -2.1, 0]);
     scene.add(path, lifeMesh(T, new T.BoxGeometry(7, 0.12, 0.8), lifeMat(T, 0x8a6a4a), [0, -2.92, 0]));
-    camera.position.set(0, 0.4, 9.4);
-    orbit.target.set(0, 0.3, 0);
-    orbit.minDistance = 5;
-    orbit.maxDistance = 14;
+    camera.position.set(0, 0.6, 13);
+    orbit.target.set(0, 0.8, 0);
+    orbit.minDistance = 7;
+    orbit.maxDistance = 16;
+    life4Lift(S);
     let rows = 6,
       count = 100,
       seed = 4;
@@ -443,13 +484,13 @@ SIMS["bean-hill"] = {
       geneClear(path);
       way.slice(1).forEach((p, i) => path.add(simRod(T, way[i], p, 0.035, pathMat)));
       const mid = bins.filter((_, k) => Math.abs(k - rows / 2) <= 1).reduce((a, b) => a + b, 0);
-      top.userData.set(`${count} beans, ${genePlural(rows, "row")} of pegs`);
+      geneRetext(top, `${count} beans, ${genePlural(rows, "row")} of pegs`);
       S.say(
-        `Each bean hits ${genePlural(rows, "peg")} and goes left or right by chance each time (yellow: one bean's way down). ` +
+        `Each bean goes left or right at every peg, by chance: ` +
           (rows < 3
-            ? `With so few pegs there are only ${rows + 1} places to land: ${bins.join(", ")}.`
-            : `${mid} of ${count} landed in the middle ${rows % 2 ? "two" : "three"} of the ${rows + 1} places, and only ${bins[0] + bins[rows]} at the two far ends.`) +
-          " Thirty real beans make the same hump of lengths, because many small things each nudge a bean a little. The pegboard is a likeness, not how genes work.",
+            ? `only ${rows + 1} places to land (${bins.join(", ")}).`
+            : `${mid} of ${count} land in the middle, ${bins[0] + bins[rows]} at the two far ends.`) +
+          " Many small nudges make a hump, as in real beans (a likeness, not how genes work).",
       );
     };
     S.slider("Rows of pegs", [1, 10, 6, 1], "", (v) => ((rows = v), draw()));
@@ -464,21 +505,23 @@ SIMS["handful-test"] = {
     const { T, scene, camera, orbit } = S,
       KINDS = [0x9a2f25, 0xf2e2b0, 0x2e2a2a, 0x4caf50, 0xff7a3c, 0xb98a5e, 0xffd21f, 0x4a90d9],
       SPOTS = [
-        [-1.3, -1.25],
-        [1.3, -1.25],
-        [-1.3, 1.45],
-        [1.3, 1.45],
+        [-1.75, -1.25],
+        [1.75, -1.25],
+        [-1.75, 1.45],
+        [1.75, 1.45],
       ],
       seeds = geneCrowd(S, new T.SphereGeometry(0.5, 10, 8), 420),
-      names = SPOTS.map(([x, z]) => S.label("", [x, 0.25, z - 1.2], 0.4)),
+      names = SPOTS.map(([x, z]) => geneTag(S, "Stop 3: 8 kinds", [x, 0.25, z - 1.25])),
       bowls = SPOTS.map(([x, z]) =>
         lifeMesh(T, new T.CylinderGeometry(1.05, 0.9, 0.16, 36), lifeMat(T, 0xb9c2cf), [x, -0.1, z]),
       );
+    geneTag(S, "each colour: one kind of seed", [0, 0.3, -3.6]);
     scene.add(...bowls);
-    camera.position.set(0, 6.9, 3.2);
-    orbit.target.set(0, 0, 0.1);
-    orbit.minDistance = 5;
-    orbit.maxDistance = 13;
+    camera.position.set(0, 10, 3.8);
+    orbit.target.set(0, 0, -0.9);
+    orbit.minDistance = 7;
+    orbit.maxDistance = 15;
+    life4Lift(S);
     let trips = 3,
       hand = 8,
       seed = 4;
@@ -507,13 +550,13 @@ SIMS["handful-test"] = {
       seeds.put(list);
       SPOTS.forEach((_, s) => {
         bowls[s].visible = names[s].visible = s <= trips;
-        if (s <= trips) names[s].userData.set(`${s ? "Stop " + s : "Home"}: ${genePlural(counts[s], "kind")}`);
+        if (s <= trips) geneRetext(names[s], `${s ? "Stop " + s : "Home"}: ${genePlural(counts[s], "kind")}`);
       });
       S.say(
         (trips
-          ? `A handful of ${hand} seeds, taken with eyes shut, travels on, and their children fill the next bowl. After ${genePlural(trips, "journey")}: ${genePlural(counts[trips], "kind")} of the 8. No new kind appears; some are only left behind.`
+          ? `Each journey takes ${hand} seeds, eyes shut; their children fill the next bowl. After ${genePlural(trips, "journey")}, ${counts[trips]} of 8 kinds are left, none new.`
           : "The home bowl holds 8 kinds of seed, 5 of each. Slide to send a small handful on a journey.") +
-          " Human DNA shows this pattern: most variety in Africa, a little less at each long step away. All people alive are close cousins. Real groups also mixed and moved back, which the model leaves out.",
+          " Human DNA: most variety in Africa, less with each far step. (Simplified.)",
       );
     };
     S.slider("Handful size", [4, 20, 8, 1], "", (v) => ((hand = v), draw()));
@@ -532,13 +575,17 @@ SIMS["guide-race"] = {
       TARGET = 87,
       board = simSheet(T, 8, 4.8, COLS * CELL, true),
       cas9 = lifeMesh(T, new T.SphereGeometry(0.5, 24, 16), lifeMat(T, 0x9fb7ff, 0.45), [0, 0, 0.25], [1, 0.8, 0.5]),
-      guideName = S.label("", [0, 2.85, 0], 0.5),
-      casName = S.label("Cas9", [0, 0, 0.6], 0.42);
+      guideName = geneTag(S, "Guide: ACGTACGTAC", [3.6, 3.2, 0]),
+      casName = geneTag(S, "Cas9, the cutter", [0, 0, 0.6]);
+    geneTag(S, "DNA strand: 240 letters", [-3.6, 3.2, 0]);
+    geneTag(S, "green frame: wanted place", [-3, -2.85, 0]);
+    geneTag(S, "white frame: also matches", [3, -2.85, 0]);
     scene.add(board.mesh, cas9);
-    camera.position.set(0, -1.2, 8);
-    orbit.target.set(0, 0.2, 0);
-    orbit.minDistance = 4;
-    orbit.maxDistance = 12;
+    camera.position.set(0, 0.7, 13);
+    orbit.target.set(0, 0.7, 0);
+    orbit.minDistance = 7;
+    orbit.maxDistance = 15;
+    life4Lift(S);
     let len = 2,
       seed = 21,
       strand = "";
@@ -575,13 +622,13 @@ SIMS["guide-race"] = {
       cas9.position.set(x, y, 0.25);
       cas9.scale.x = 0.5 + len * 0.4;
       casName.position.set(x, y - 0.75, 0.6);
-      guideName.userData.set(`Guide: ${guide}`);
+      geneRetext(guideName, `Guide: ${guide}`);
       S.say(
-        `Cas9 cuts wherever the letters of the guide match. This guide of ${genePlural(len, "letter")} matches ${genePlural(places, "place")} on a strand of 240 letters. ` +
+        `Cas9 cuts wherever the guide matches: this ${len}-letter guide matches ${genePlural(places, "place")}. ` +
           (places > 1
-            ? `Only one (green) is the place we want. The other ${places - 1} (white) ${places > 2 ? "are" : "is"} off-target: Cas9 would cut there too.`
-            : "Now only the place we want matches.") +
-          " Human DNA has about 300 crore letters, so a real guide is about 20 letters long. Even then a tool sometimes cuts in a wrong place, so laboratories check.",
+            ? `Only the green one is wanted; the other ${places - 1} (white) would be cut too.`
+            : "Only the wanted place matches now.") +
+          " Real guides are about 20 letters.",
       );
     };
     deal();
@@ -642,13 +689,19 @@ SIMS["take-away-a-dot"] = {
       group = new T.Group(),
       inMat = lifeMat(T, 0x4fd1c5),
       outMat = lifeMat(T, 0xff9d3c),
+      ghostMat = lifeMat(T, 0xffffff, 0.22),
       lineMat = lifeMat(T, 0xb8c4e0),
-      hubName = S.label("biggest hub", [at[hub].x, at[hub].y + 0.55, at[hub].z], 0.42);
+      hubName = geneTag(S, `biggest hub: ${deg[hub]} lines`, [at[hub].x, at[hub].y + 0.7, at[hub].z]),
+      mainName = geneTag(S, "joined group", [0, 0, 0]),
+      cutName = geneTag(S, "cut off", [0, 0, 0]),
+      goneName = geneTag(S, "dot lost", [0, 0, 0]),
+      lineName = geneTag(S, "line", [0, 0, 0]);
     scene.add(group);
-    camera.position.set(0, 1, 7.6);
+    camera.position.set(0, 1.2, 10);
     orbit.target.set(0, 0, 0);
-    orbit.minDistance = 4;
-    orbit.maxDistance = 13;
+    orbit.minDistance = 7;
+    orbit.maxDistance = 15;
+    life4Lift(S);
     orbit.autoRotate = !S.calm;
     orbit.autoRotateSpeed = 1.2;
     let lost = 3,
@@ -681,25 +734,54 @@ SIMS["take-away-a-dot"] = {
         left = N - gone.size;
       geneClear(group);
       at.forEach((p, i) => {
-        if (!gone.has(i))
-          group.add(
-            lifeMesh(
-              T,
-              new T.SphereGeometry(0.11 + 0.06 * Math.sqrt(deg[i]), 14, 10),
-              team[i] === best ? inMat : outMat,
-              [p.x, p.y, p.z],
-            ),
-          );
+        group.add(
+          lifeMesh(
+            T,
+            new T.SphereGeometry(0.11 + 0.06 * Math.sqrt(deg[i]), 14, 10),
+            gone.has(i) ? ghostMat : team[i] === best ? inMat : outMat,
+            [p.x, p.y, p.z],
+          ),
+        );
       });
       for (const [a, b] of edges)
         if (!gone.has(a) && !gone.has(b)) group.add(simRod(T, at[a].toArray(), at[b].toArray(), 0.018, lineMat));
-      hubName.visible = !noHub;
+      // each name tag goes to the dot (or line) of its kind that is farthest from the tags already placed
+      const placed = [at[hub]],
+        spotted = (name, spots) => {
+          const far = (p) => Math.min(...placed.map((q) => Math.hypot(p.x - q.x, p.y - q.y)));
+          spots.sort((a, b) => far(b) - far(a));
+          name.visible = spots.length > 0;
+          if (spots.length) {
+            name.position.set(spots[0].x, spots[0].y + 0.6, spots[0].z);
+            placed.push(spots[0]);
+          }
+        },
+        dots = (want) => at.filter((_, k) => want(k));
+      geneRetext(hubName, noHub ? "biggest hub: gone" : `biggest hub: ${deg[hub]} lines`);
+      hubName.position.set(at[hub].x, at[hub].y + 0.7, at[hub].z);
+      spotted(
+        mainName,
+        dots((k) => !gone.has(k) && team[k] === best && k !== hub),
+      );
+      spotted(
+        cutName,
+        dots((k) => !gone.has(k) && team[k] !== best),
+      );
+      spotted(
+        goneName,
+        dots((k) => gone.has(k) && k !== hub),
+      );
+      spotted(
+        lineName,
+        edges
+          .filter(([a, b]) => !gone.has(a) && !gone.has(b))
+          .map(([a, b]) => at[a].clone().add(at[b]).multiplyScalar(0.5)),
+      );
       S.say(
-        `${N} dots. The biggest hub has ${deg[hub]} lines; most dots have 1 or 2. ` +
-          (gone.size
-            ? `${noHub ? "The biggest hub" : ""}${noHub && lost ? " and " : ""}${lost ? genePlural(lost, "dot") + " picked by chance" : ""} ${gone.size > 1 ? "are" : "is"} gone. Of the ${left} dots left, ${sizes[best]} are still joined in one group (green)${left - sizes[best] ? ` and ${left - sizes[best]} are cut off (orange)` : ""}. `
-            : "All are joined in one group (green). ") +
-          "Chance mostly hits small dots, so little breaks. Losing a hub breaks a lot. Some networks in living cells look like this and some do not: this is one view.",
+        (gone.size
+          ? `${noHub ? "The biggest hub" : ""}${noHub && lost ? " and " : ""}${lost ? genePlural(lost, "dot") + " lost by chance" : ""}: of ${left} dots left, ${sizes[best]} stay joined (teal)${left - sizes[best] ? ` and ${left - sizes[best]} are cut off (orange)` : ""}.`
+          : `All ${N} dots are joined in one group (teal).`) +
+          " Chance mostly hits small dots; losing the hub breaks more. (One view of networks.)",
       );
     };
     S.slider("Dots lost by chance", [0, 10, 3, 1], "", (v) => ((lost = v), draw()));
@@ -717,12 +799,15 @@ SIMS["backbone-bend"] = {
       chain = new T.Group(),
       boneMat = lifeMat(T, 0xf3ead2),
       padMat = lifeMat(T, 0x58b4f0),
-      top = S.label("", [0, 2.5, 0], 0.75);
+      top = geneTag(S, "24 pieces, 23 joints", [0, 3.4, 0]),
+      pieceName = geneTag(S, "piece (bone)", [0, 0, 0]),
+      jointName = geneTag(S, "joint (blue pad)", [0, 0, 0]);
     scene.add(chain);
-    camera.position.set(0, 0.3, 7.6);
-    orbit.target.set(0, 0.2, 0);
-    orbit.minDistance = 4;
-    orbit.maxDistance = 13;
+    camera.position.set(0, 0.5, 8);
+    orbit.target.set(0, 0.5, 0);
+    orbit.minDistance = 6;
+    orbit.maxDistance = 15;
+    life4Lift(S);
     let pieces = 4,
       bend = 1;
     const draw = () => {
@@ -745,12 +830,17 @@ SIMS["backbone-bend"] = {
         chain.add(simRod(T, spot(pts[i], 0.06, pts[i + 1]), spot(pts[i], 0.94, pts[i + 1]), 0.26, boneMat));
         if (i) chain.add(lifeMesh(T, new T.SphereGeometry(0.2, 14, 10), padMat, spot(pts[i], 0, pts[i])));
       }
-      top.userData.set(`${genePlural(pieces, "piece")}, ${genePlural(pieces - 1, "joint")}`);
+      geneRetext(top, `${genePlural(pieces, "piece")}, ${genePlural(pieces - 1, "joint")}`);
+      const [px, py] = spot(pts[0], 0.5, pts[1]),
+        [jx, jy] = spot(pts[Math.ceil(pieces / 2)], 0, pts[Math.ceil(pieces / 2)]);
+      pieceName.position.set(px, py + 0.7, 0);
+      jointName.position.set(jx, jy - 0.7, 0);
+      jointName.visible = pieces > 1;
       S.say(
         (pieces === 1
           ? "One long piece has no joint, so the chain cannot bend at all."
-          : `Each joint (blue pad) tilts only a little, but ${genePlural(pieces - 1, "small tilt")} add up: the two ends now point ${Math.round(turn)}° apart.`) +
-          " The chain stays the same length: only the number of pieces changes. Your own backbone is a chain of 33 small bones, the vertebrae. (The tilt of a joint here is made up.)",
+          : `Each joint tilts only a little, but ${genePlural(pieces - 1, "small tilt")} add up: the two ends now point ${Math.round(turn)}° apart.`) +
+          " The chain keeps its length. Your backbone has 33 small bones, the vertebrae. (Tilts here are made up.)",
       );
     };
     S.slider("Pieces", [1, 24, 4, 1], "", (v) => ((pieces = v), draw()));
@@ -767,14 +857,16 @@ SIMS["sleeping-grip"] = {
       cordMat = lifeMat(T, 0xe5383b),
       brown = lifeMat(T, 0x6b4a36),
       dark = lifeMat(T, 0x2a2326),
-      names = ["ankle", "tendon", "toes"].map((t) => S.label(t, [0, 0, 0], 0.42)),
+      names = ["ankle", "tendon (red cord)", "toes", "myna"].map((t) => geneTag(S, t, [0, 0, 0])),
       branch = lifeMesh(T, new T.CylinderGeometry(0.36, 0.36, 4.4, 24), lifeMat(T, 0x7a5a3c), [0, 0, 0]);
     branch.rotation.x = Math.PI / 2;
+    geneTag(S, "branch", [2.6, -0.55, 0]);
     scene.add(branch, leg);
-    camera.position.set(1.3, 1.8, 6.2);
-    orbit.target.set(0, 1.35, 0);
-    orbit.minDistance = 4;
-    orbit.maxDistance = 12;
+    camera.position.set(1.3, 2, 9);
+    orbit.target.set(0, 1.6, 0);
+    orbit.minDistance = 6;
+    orbit.maxDistance = 14;
+    life4Lift(S);
     S.slider("Squat", [0, 100, 70, 5], "%", (v) => {
       const s = v / 100,
         d = 2 - 1.15 * s,
@@ -821,14 +913,15 @@ SIMS["sleeping-grip"] = {
       cord.slice(1).forEach((p, i) => leg.add(simRod(T, cord[i], p, 0.04, cordMat)));
       names[0].position.set(A[0] - 0.75, A[1] + 0.1, 0);
       names[1].position.set(A[0] / 2 - 0.9, (A[1] + B[1]) / 2 - 0.1, 0);
-      names[2].position.set(1.3, -0.05, 0);
+      names[2].position.set(1.7, -0.05, 0);
+      names[3].position.set(body[0], body[1] + 0.95, 0);
       S.say(
         (s < 0.3
-          ? "The myna stands tall. Her ankle is nearly straight, the tendon (red cord) is slack and her toes are open."
+          ? "The myna stands tall: her ankle is nearly straight, the tendon is slack and her toes are open."
           : s < 0.7
-            ? "As she squats, her ankle bends. The tendon (red cord) runs round the back of the ankle, so the bend pulls the cord and her toes begin to close."
-            : "She squats to sleep. The bent ankle pulls the tendon (red cord) tight and her toes close round the branch by themselves. Her own weight keeps them shut.") +
-          " Tiny bumps under the tendon may also lock the toes; scientists argue about how much. Try it: bend your wrist back and feel your fingers curl.",
+            ? "As she squats, her ankle bends and pulls the tendon, so her toes begin to close."
+            : "Squatting bends her ankle, which pulls the tendon tight, so her toes grip the branch by themselves.") +
+          " Tiny bumps under the tendon may also lock the toes; scientists argue how much.",
       );
     });
   },
@@ -854,17 +947,24 @@ SIMS["ant-road"] = {
           drop = lifeMesh(T, new T.SphereGeometry(0.42, 24, 12), lifeMat(T, 0xffffff, 0.85), d, [1, 0.25, 1]);
         scent.rotation.y = -turn;
         scene.add(scent, drop);
-        return { ants, scent, drop, name: S.label("", [d[0] - 0.1, 0.3, d[2] + (k ? 0.75 : -0.75)], 0.4) };
+        geneTag(S, "ants + scent", [NEST[0] + (d[0] - NEST[0]) * 0.33, 0.3, d[2] * 0.33 + (k ? 0.9 : -0.9)]);
+        return {
+          ants,
+          scent,
+          drop,
+          name: geneTag(S, "Drop 1: medium sugar", [d[0] - 0.4, 0.3, d[2] + (k ? 0.8 : -0.8)]),
+        };
       });
     scene.add(
       lifeMesh(T, new T.BoxGeometry(7.6, 0.1, 5.2), lifeMat(T, 0xeadfc6), [0, -0.08, 0]),
       lifeMesh(T, new T.CylinderGeometry(0.3, 0.3, 0.06, 20), lifeMat(T, 0x3a2a20), [NEST[0], 0, 0]),
     );
-    S.label("nest", [NEST[0] + 0.1, 0.3, -0.6], 0.42);
-    camera.position.set(0, 7.4, 4.4);
-    orbit.target.set(0, 0, 0.2);
-    orbit.minDistance = 5;
-    orbit.maxDistance = 13;
+    geneTag(S, "ant nest", [NEST[0] + 0.1, 0.3, -0.7]);
+    camera.position.set(0, 8.4, 4.6);
+    orbit.target.set(0, 0, 0);
+    orbit.minDistance = 7;
+    orbit.maxDistance = 15;
+    life4Lift(S);
     let minute = 12,
       sugar = [2, 8],
       seed = 3,
@@ -896,21 +996,20 @@ SIMS["ant-road"] = {
         out = [first, all - first];
         out.forEach((n, k) => (smell[k] = smell[k] * 0.85 + n * sugar[k] * 0.04));
       }
+      const sweet = (k) => (sugar[k] < 4 ? "weak" : sugar[k] < 8 ? "medium" : "strong");
       roads.forEach(({ scent, drop, name }, k) => {
         scent.scale.z = Math.min(0.5, 0.03 + smell[k] * 0.012);
         scent.visible = minute > 0;
         drop.material.color.setHSL(0.1, 0.9, 0.95 - sugar[k] * 0.045);
-        name.userData.set(`drop ${k + 1}: ${out[k]} ${out[k] === 1 ? "ant" : "ants"}`);
+        geneRetext(name, `Drop ${k + 1}: ${sweet(k)} sugar`);
       });
       place();
-      const sweet = (k) => (sugar[k] < 4 ? "weak" : sugar[k] < 8 ? "medium" : "strong");
       S.say(
         (minute
-          ? `Minute ${minute}: ${genePlural(out[0], "ant")} on the road to drop 1 (${sweet(0)} sugar) and ${out[1]} on the road to drop 2 (${sweet(1)} sugar).`
+          ? `Minute ${minute}: ${genePlural(out[0], "ant")} on the road to drop 1 and ${out[1]} on the road to drop 2.`
           : "One ant has found each sugar drop. Slide the minutes.") +
-          " No ant tastes both drops or gives orders. Each ant only follows scent (purple), and an ant coming home from sweeter sugar lays more scent." +
-          (sugar[0] === sugar[1] ? " With equal drops, chance decides." : "") +
-          " (A made-up model: watch real ants to test it.)",
+          (sugar[0] === sugar[1] ? " Equal drops: chance decides." : "") +
+          " No ant gives orders: each follows the stronger scent, and sweeter sugar leaves more. (A made-up model.)",
       );
     };
     S.slider("Minutes", [0, 30, 12, 1], "", (v) => ((minute = v), draw()));
@@ -929,24 +1028,27 @@ const GENE_PIECES = [
   {
     name: "Mint: node",
     bud: [0, 0.95, 0.12],
-    note: "This piece of mint stem has nodes, the places where leaves join. A bud sits at each node, so roots and new shoots grow.",
+    budTag: "bud at a node",
+    note: "This mint stem has a node, where leaves join, and a bud sits there. The bud grows roots and new shoots.",
   },
   {
     name: "Mint: no node",
-    note: "This piece of mint stem was cut between two nodes. With no bud, no cells are ready to make roots or shoots, and the piece slowly goes soft.",
+    note: "Cut between two nodes, this mint stem has no bud, so nothing is ready to make roots or shoots. The stem slowly goes soft.",
   },
   {
     name: "Potato: eye",
     bud: [0.12, 0.62, 0.3],
-    note: "A potato is a swollen underground stem, and each eye is a bud. The piece with an eye sends up a shoot and feeds her from the stored starch.",
+    budTag: "bud (the eye)",
+    note: "A potato is a swollen underground stem, and each eye is a bud. The piece with an eye sends up a shoot, fed by the stored starch.",
   },
   {
     name: "Potato: no eye",
-    note: "This piece of potato has plenty of stored food but no eye, so no bud. Nothing grows.",
+    note: "This potato piece has plenty of stored food but no eye, so no bud. Nothing grows.",
   },
   {
     name: "Carrot top",
     bud: [0, 0.45, 0.1],
+    budTag: "bud (crown)",
     note: "New leaves grow from the buds in the bit of stem at the crown. The orange part is a root with no buds, so no new carrot forms.",
   },
 ];
@@ -959,8 +1061,11 @@ SIMS["which-piece-grows"] = {
       rootMat = lifeMat(T, 0xfaf6e6),
       budMat = lifeMat(T, 0xd7ff3a, 1, { emissive: 0x99bb00 }),
       fill = lifeMat(T, 0x4f9fe0, 0.85, { side: T.DoubleSide }),
-      budName = S.label("bud", [0, 0, 0], 0.42),
-      top = S.label("", [0, 2.75, 0], 0.8);
+      budName = geneTag(S, "bud at a node", [0, 0, 0]),
+      rootName = geneTag(S, "new roots", [2.4, -0.9, 0.3]),
+      shootName = geneTag(S, "new shoot", [2.2, 1.5, 0.3]),
+      top = geneTag(S, "Potato: no eye, day 14", [0, 3.0, 0]);
+    geneTag(S, "water", [-2.4, -0.9, 0.3]);
     scene.add(
       piece,
       lifeMesh(T, new T.CylinderGeometry(1.25, 1.05, 1.7, 32, 1, false, Math.PI / 2, Math.PI), fill, [0, -0.55, 0]),
@@ -971,10 +1076,11 @@ SIMS["which-piece-grows"] = {
         [0, -0.55, 0],
       ),
     );
-    camera.position.set(0.8, 1.2, 7.4);
+    camera.position.set(0.6, 1.2, 8.5);
     orbit.target.set(0, 0.7, 0);
-    orbit.minDistance = 4;
-    orbit.maxDistance = 12;
+    orbit.minDistance = 6;
+    orbit.maxDistance = 14;
+    life4Lift(S);
     let which = 0,
       day = 14;
     const leaf = (x, y, z, size, turn) => {
@@ -1031,15 +1137,17 @@ SIMS["which-piece-grows"] = {
         if (g) roots(0, 0.02, 3, g * 0.3);
       }
       budName.visible = !!p.bud;
+      rootName.visible = shootName.visible = g > 0.25;
       if (p.bud) {
+        geneRetext(budName, p.budTag);
         piece.add(lifeMesh(T, new T.SphereGeometry(0.09, 12, 10), budMat, p.bud));
         budName.position.set(p.bud[0] + 0.75, p.bud[1], p.bud[2]);
       }
-      top.userData.set(`${p.name}, day ${day}`);
+      geneRetext(top, `${p.name}, day ${day}`);
       S.say(
         `Day ${day}. ${p.note}` +
-          (p.bud && day < 4 ? " For the first few days nothing shows." : "") +
-          " Even with a bud, a real piece sometimes rots instead, so try several. (The days are rough.)",
+          (p.bud && day < 4 ? " Nothing shows yet." : "") +
+          " Try several: a real piece may rot. (The days are rough.)",
       );
     };
     S.slider("Days", [0, 21, 14, 1], "", (v) => ((day = v), draw()));
@@ -1058,7 +1166,8 @@ SIMS["batter-rising"] = {
       microbes = geneCrowd(S, new T.SphereGeometry(0.5, 8, 6), 60),
       batter = lifeMesh(T, new T.CylinderGeometry(R - 0.06, R - 0.06, 1, 40), lifeMat(T, 0xfff3d6, 0.5), [0, 0, 0]),
       mark = lifeMesh(T, new T.TorusGeometry(R + 0.02, 0.03, 8, 48), lifeMat(T, 0xe5383b), [0, -0.3, 0]),
-      level = S.label("", [0, 2.35, 0], 0.8);
+      level = geneTag(S, "risen by about 80%", [0, 2.5, 0]),
+      microName = geneTag(S, "green microbes", [-3.5, 0.3, R + 0.1]);
     mark.rotation.x = Math.PI / 2;
     scene.add(
       batter,
@@ -1071,11 +1180,15 @@ SIMS["batter-rising"] = {
       ),
       lifeMesh(T, new T.CylinderGeometry(R, R, 0.08, 40), lifeMat(T, 0x9aa5b4), [0, -1.84, 0]),
     );
-    S.label("evening level", [0, -0.3, R + 0.1], 0.36);
-    camera.position.set(0, 1.6, 7.8);
-    orbit.target.set(0, 0.1, 0);
-    orbit.minDistance = 4.5;
-    orbit.maxDistance = 13;
+    geneTag(S, "evening level (red)", [3.7, -0.3, R + 0.1]);
+    geneTag(S, "steel pot", [3.2, -1.4, R + 0.1]);
+    geneTag(S, "white bubbles", [-3.4, 1.0, R + 0.1]);
+    geneTag(S, "batter", [-3.4, -0.5, R + 0.1]);
+    camera.position.set(0, 1.4, 9.5);
+    orbit.target.set(0, 0.3, 0);
+    orbit.minDistance = 6;
+    orbit.maxDistance = 15;
+    life4Lift(S);
     let warm = 30,
       hours = 8;
     const draw = () => {
@@ -1094,21 +1207,23 @@ SIMS["batter-rising"] = {
           .slice(140, 140 + Math.round(12 + 48 * rise))
           .map((s) => [...at(s, 0), warm > 50 ? 0x8d8d8d : 0x3fae5a, 0.09]),
       );
-      level.userData.set(
-        rise < 0.05
+      geneRetext(
+        level,
+        rise < 0.08
           ? "hardly risen"
           : rise > 0.85
             ? "nearly double"
             : `risen by about ${Math.round((rise * 90) / 10) * 10}%`,
       );
+      geneRetext(microName, warm > 50 ? "dead microbes (grey)" : "green microbes");
       S.say(
         `${hours} hours at ${warm}°C. ` +
           (warm > 50
-            ? "This is too hot: most of the microbes die (grey), so no gas is made and the batter stays flat."
+            ? "Too hot: the microbes die, no gas is made and the batter stays flat."
             : warm < 12
-              ? "In the cold the microbes are alive, but they eat and grow very slowly, so there is hardly any gas."
-              : "The bacteria and yeasts living in the batter (green, drawn far too big) eat sugars from the rice and dal and give off gas. The sticky batter traps the bubbles and rises.") +
-          " They work fastest at around 30 to 40 degrees. (The speeds are a rough sketch: your own batter is the real test.)",
+              ? "In the cold the microbes live but work very slowly, so there is hardly any gas."
+              : "Bacteria and yeasts eat sugars and give off gas; the sticky batter traps the bubbles and rises.") +
+          " Fastest at 30 to 40 degrees. (Rough sketch; microbes drawn too big.)",
       );
     };
     S.slider("Hours", [0, 12, 8, 1], " h", (v) => ((hours = v), draw()));

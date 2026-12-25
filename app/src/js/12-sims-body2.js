@@ -29,6 +29,17 @@ function body2Sector(T, r0, r1, a0, a1, len) {
   return g;
 }
 
+// makes the name tags that labelledViewer drew (small, for a close view) bigger, and lifts the view clear of the text panel
+function body2Names(S, k) {
+  life4Lift(S);
+  S.scene.children
+    .filter((o) => o.userData.set)
+    .forEach((tag) => {
+      tag.scale.multiplyScalar(k);
+      tag.userData.tw *= k;
+    });
+}
+
 SIMS["bone-inside"] = {
   title: "Inside a bone",
   run(S) {
@@ -115,11 +126,13 @@ SIMS["bone-inside"] = {
     const arrow = new T.ArrowHelper(new T.Vector3(0, -1, 0), new T.Vector3(0, 1.8, 0.9), 1, 0xff7a59, 0.5, 0.35);
     scene.add(arrow);
     const tags = [
-      S.label("Hard outer bone", [-1.5, 1.05, 0.7], 0.5),
-      S.label("Marrow", [-1.6, -0.85, 0.7], 0.5),
-      S.label("Spongy struts", [-2.6, 1.7, 0.9], 0.5),
+      life4Name(S, "Hard outer bone", [-1.9, 1.05, 0.7]),
+      life4Name(S, "Marrow", [-1.6, -0.85, 0.7]),
+      life4Name(S, "Spongy struts", [-3.1, 1.5, 0.9]),
+      life4Name(S, "Ball end", [3.3, -1.9, 0.9]),
     ];
-    const crack = S.label("Snap!", [0.5, -1.2, 0.9], 0.7);
+    const pushTag = life4Name(S, "Push", [0.9, 2.4, 0.9]),
+      crack = life4Name(S, "Snap!", [0.5, -1.2, 0.9]);
     // level 2: a slice of bone with its cells; level 3: the two materials. Both are drawn far too big.
     const slice = new T.Group(),
       stuff = new T.Group(),
@@ -157,14 +170,17 @@ SIMS["bone-inside"] = {
       lifeMesh(T, new T.SphereGeometry(0.55, 18, 12), lifeMat(T, 0x5b4a3c), [1.35, 1.55, 0.1], [1, 0.5, 1.2]),
       lifeMesh(T, new T.SphereGeometry(0.7, 20, 14), cellMat(0x9a6fd0), [1.35, 2.15, 0.1], [1.15, 0.8, 1.1]),
     );
-    const tag2 = [
-      S.label("Builder cells", [-1.1, 2.75, 0.8], 0.4),
-      S.label("Dissolver cell", [1.2, -1.3, 1.2], 0.4),
-      S.label("Sensor cells", [0, -2.1, 1.2], 0.4),
-    ];
-    tag2[1].position.set(1.2, 3.1, 0.8);
-    slice.position.y = -0.2;
-    slice.scale.setScalar(1.15);
+    const KS = 0.7, // the slice is drawn this big, and its names sit at the same places on it
+      onSlice = (text, [x, y, z]) => life4Name(S, text, [x * KS, y * KS - 1, z * KS]),
+      tag2 = [
+        onSlice("Builder cells", [-0.6, 2.8, 1]),
+        onSlice("Dissolver cell", [1.3, 3.65, 1]),
+        onSlice("Sensor cells", [0, -1.3, 1.5]),
+        onSlice("New bone", [-3, 1.7, 1]),
+        onSlice("Old bone", [0.2, 0.75, 1.1]),
+      ];
+    slice.position.y = -1;
+    slice.scale.setScalar(KS);
     // rope strands of protein and tiny crystals of mineral
     const ropes = new T.Group(),
       crystals = new T.InstancedMesh(new T.BoxGeometry(0.2, 0.07, 0.07), lifeMat(T, 0xf6f3ec), 300),
@@ -194,8 +210,9 @@ SIMS["bone-inside"] = {
       }
     }
     stuff.add(ropes, crystals);
-    stuff.scale.setScalar(1.2);
-    const tag3 = [S.label("Protein rope", [-1.2, 2.2, 0.7], 0.45), S.label("Mineral crystals", [1, -2.2, 0.7], 0.45)];
+    stuff.scale.setScalar(0.9);
+    stuff.position.y = -0.4;
+    const tag3 = [life4Name(S, "Protein rope", [-1.2, 1.3, 0.7]), life4Name(S, "Mineral crystals", [1, -1.9, 0.7])];
     scene.add(slice, stuff);
 
     let mode = "normal",
@@ -205,27 +222,27 @@ SIMS["bone-inside"] = {
     const say = () => {
       if (zoom === 2)
         return S.say(
-          "A slice of bone, drawn far too big and with only a few cells. Builders lay new bone, a dissolver clears old bone, and sensor cells feel the pushes.",
+          "A slice of bone, far too big, with only a few cells. Builders add bone, a dissolver clears old bone, sensors feel pushes.",
         );
       if (zoom === 3)
         return S.say(
           mode === "vinegar"
-            ? "The vinegar dissolved the mineral crystals. Only the protein ropes are left, so the bone bends."
+            ? "Vinegar dissolved the mineral. Only protein rope is left, so the bone bends."
             : mode === "bake"
-              ? "Baking burnt away the protein ropes. Only the mineral is left: hard, but it cracks."
-              : "Bone is two materials: stretchy protein ropes and hard mineral crystals. Far too small to see, and not to scale.",
+              ? "Baking burnt the protein rope away. Only mineral is left: hard, but it cracks."
+              : "Bone is stretchy protein rope plus hard mineral crystals. Far too small to see, not to scale.",
         );
-      const tail = " Real vinegar needs several days to soften a bone.";
       S.say(
         mode === "vinegar"
-          ? "Soaked in vinegar: the mineral is gone, so the bone bends like rubber." + (push ? "" : tail)
+          ? "Soaked in vinegar, the mineral is gone and the bone bends like rubber." +
+              (push ? "" : " Really it takes days.")
           : mode === "bake"
             ? push > 6
-              ? "Baked bone has lost its protein. It does not bend: it snaps."
-              : "Baked: the protein is gone and only hard mineral is left. Push harder."
+              ? "Baked bone lost its protein. It does not bend: it snaps."
+              : "Baked: the protein is gone, only hard mineral is left. Push harder."
             : push
-              ? "Normal bone hardly bends. Its mineral makes it hard and its protein makes it tough."
-              : "A thigh bone, cut open. A hard tube outside, spongy struts in the ends, soft marrow inside. Push it!",
+              ? "Normal bone hardly bends: mineral makes it hard, protein makes it tough."
+              : "A thigh bone, cut open: hard tube, spongy ends, soft marrow. Push it!",
       );
     };
     const draw = () => {
@@ -254,6 +271,8 @@ SIMS["bone-inside"] = {
       arrow.setLength(len, 0.5, 0.35);
       arrow.position.set(0, 0.8 + len, 0.9);
       crack.visible = snapped && zoom === 1;
+      pushTag.visible = push > 0 && zoom === 1;
+      pushTag.position.y = 0.8 + len + 0.55;
       bone.visible = zoom === 1;
       tags.forEach((t) => (t.visible = zoom === 1 && open));
       slice.visible = zoom === 2;
@@ -274,6 +293,7 @@ SIMS["bone-inside"] = {
       ["Baked", () => ((mode = "bake"), draw())],
     ]);
     S.toggle("Cut open", true, (on) => ((open = on), draw()));
+    life4Lift(S);
   },
 };
 
@@ -386,8 +406,8 @@ SIMS["tooth-cutaway"] = {
       all = new T.Group(),
       parts = {};
     S.ambient.intensity = 1.25;
-    camera.position.set(1.6, 1.2, 8.2);
-    S.orbit.target.set(1.6, -0.3, 0);
+    camera.position.set(1.6, 2, 10.9);
+    S.orbit.target.set(1.6, 0.1, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     scene.add(all);
@@ -440,7 +460,7 @@ SIMS["tooth-cutaway"] = {
     add("fibres", lines);
     // the dentine up close: a patch drawn far bigger than the tooth, with tubes running from the pulp side to the enamel side
     const patch = new T.Group();
-    patch.position.x = 0.5;
+    patch.position.set(0.5, -0.3, 0);
     patch.add(
       lifeMesh(T, new T.BoxGeometry(1.2, 3.4, 1), m.pulp, [-2.8, 0, 0]),
       lifeMesh(T, new T.BoxGeometry(4.2, 3.4, 1), m.dentine, [-0.1, 0, 0]),
@@ -458,39 +478,43 @@ SIMS["tooth-cutaway"] = {
     }
     scene.add(patch);
     const ptags = [
-      S.label("Pulp side", [-2.3, 2.2, 0.8], 0.45),
-      S.label("Dentine tubes", [0.4, -2.2, 0.8], 0.45),
-      S.label("Enamel side", [3.1, 2.2, 0.8], 0.45),
+      S.label("Pulp side", [-2.3, 1.9, 0.8], 0.45),
+      S.label("Dentine", [0.4, 1.9, 0.8], 0.45),
+      S.label("Enamel side", [3.1, 1.9, 0.8], 0.45),
+      S.label("Dentine tubes", [2.4, -2.5, 0.8], 0.45),
+      S.label("Living thread", [-1.6, -2.5, 0.8], 0.45),
     ];
     const defs = [
       [
         "enamel",
         "Enamel",
-        [-1.9, 1.5, 0.6],
+        [-2.1, 1.6, 0.6],
         "The hardest part of your body. It has no living cells, so it cannot grow back.",
       ],
       [
         "dentine",
         "Dentine",
-        [-1.9, 0.5, 0.6],
-        "Yellow, and a little softer. Tiny tubes run through it, with threads of living cells.",
+        [-2.1, 0.8, 0.6],
+        "Yellow and a little softer, with tiny tubes holding threads of living cells.",
       ],
-      ["pulp", "Pulp", [-1.9, -0.5, 0.6], "The soft middle, with blood and nerves. It is inside the root canal too."],
-      ["root", "Root coat", [-1.9, -1.5, 0.6], "A thin bone-like coat on the root. The holding fibres grow into it."],
+      ["pulp", "Pulp", [-2.1, 0, 0.6], "The soft middle, with blood and nerves, also inside the root canal."],
+      ["root", "Root coat", [-2.1, -0.8, 0.6], "A thin bone-like coat on the root. The holding fibres grow into it."],
       [
         "fibres",
         "Fibres",
-        [-1.9, -2.3, 0.6],
-        "Thousands of tiny fibres hold the tooth like a hammock. It is not stuck like a nail.",
+        [-2.1, -1.6, 0.6],
+        "Thousands of tiny fibres hold the tooth like a hammock, not stuck like a nail.",
       ],
-      ["gum", "Gum", [1.2, 1.0, 0.6], "Firm pink skin that wraps round the neck of the tooth."],
+      ["gum", "Gum", [1.4, 0.9, 0.6], "Firm pink skin that wraps round the neck of the tooth."],
       [
         "jaw",
         "Jaw bone",
-        [1.2, -3.2, 0.6],
+        [-2.1, -2.4, 0.6],
         "Living bone with a socket for the root. Teeth are not bones: bone has living cells all through.",
       ],
     ].map(([id, name, at, job]) => ({ id, name, at, job, objs: parts[id] }));
+    const ZOOM_SAY =
+      "Dentine far bigger than in life: tiny tubes run from pulp to enamel, holding threads of living cells.";
     let slide = 0.9,
       zoomed = false,
       view = null;
@@ -505,16 +529,14 @@ SIMS["tooth-cutaway"] = {
       zoomed = on;
       place();
       if (view) view.only(on ? [] : defs.map((d) => d.id));
-      if (on)
-        S.say(
-          "The dentine up close, far bigger than in life. Tiny tubes run from the pulp side to the enamel side, with threads of living cells in them.",
-        );
+      if (on) S.say(ZOOM_SAY);
     });
     view = labelledViewer(S, defs, () =>
       zoomed
-        ? "The dentine up close, far bigger than in life. Tiny tubes run from the pulp side to the enamel side, with threads of living cells in them."
-        : "A tooth cut in half, drawn with one root to keep it simple. Slide the front half away, then tap a layer.",
+        ? ZOOM_SAY
+        : "A tooth cut in half, with one root to keep it simple. Slide the front half away, then tap a layer.",
     );
+    body2Names(S, 1.5);
   },
 };
 
@@ -641,14 +663,14 @@ SIMS["embryo-fold"] = {
       put("inner", X * 0.75, -1.2, [2.4, -0.3]);
       S.say(
         f < 0.04
-          ? "A cut across a tiny flat embryo: three sheets, like layers of a dosa. Slide to fold it. (Simplified: real folding is messier.)"
+          ? "A cut across a tiny flat embryo: three sheets, like dosa layers. Slide to fold it (simplified: real folding is messier)."
           : f < 0.5
-            ? "A groove sinks along the back of the outer layer, and its edges rise and meet. The groove is closing into a tube."
+            ? "A groove sinks along the back of the outer layer. Its edges rise and meet, closing it into a tube."
             : f < 0.55
-              ? "The groove has closed into the nerve tube. Skin has closed over it. The brain and spinal cord start here."
+              ? "The groove has closed into the nerve tube, and skin has closed over it. The brain and spinal cord start here."
               : f < 0.9
-                ? "Now the sides curl under. The inner sheet is rolling into a tube. This tube will be the gut."
-                : "A tube in a tube: skin outside, the gut inside, the nerve tube on the back. The belly stays open a little, where the belly button will be.",
+                ? "Now the sides curl under. The inner sheet rolls into a tube that will be the gut."
+                : "A tube in a tube: skin outside, gut inside, nerve tube on the back. The belly stays open a little, where the belly button will be.",
       );
     };
     S.slider("Fold", [0, 1, 0.3, 0.01], "", (v) => ((f = v), draw()));
@@ -668,6 +690,7 @@ SIMS["embryo-fold"] = {
     tags = Object.fromEntries(
       parts.map((p) => [p.id, scene.children.find((o) => o.isSprite && o.userData.text === p.name)]),
     );
+    body2Names(S, 1.4);
     draw();
   },
 };
@@ -749,17 +772,22 @@ SIMS["forty-weeks"] = {
       tail = lifeMesh(T, new T.ConeGeometry(0.05, 0.16, 8), skin, [0, 0, 0]),
       cells = new T.Group(),
       fruit = new T.Mesh(new T.SphereGeometry(0.5, 24, 16), lifeMat(T, 0xffffff)),
-      womLabel = S.label("Womb", [0, 0, 0.5], 0.45),
-      plLabel = S.label("Placenta", [0, 0, 0.5], 0.4),
-      cordLabel = S.label("Cord", [0, 0, 0.5], 0.4),
-      fruitLabel = S.label("", [4.4, -2.3, 0.5], 0.42),
+      womLabel = life4Name(S, "Womb", [0, 0, 0.5]),
+      waterLabel = life4Name(S, "Water", [0, 0, 0.5]),
+      babyLabel = life4Name(S, "Baby", [-2, 0.3, 0.9]),
+      plLabel = life4Name(S, "Placenta", [0, 0, 0.5]),
+      cordLabel = life4Name(S, "Cord", [0, 0, 0.5]),
+      fruitLabel = life4Name(S, "fruit", [4.4, 0, 0.9], 0.5),
+      cellLabel = life4Name(S, "First cell", [0, -1.4, 0.9]),
+      ballLabel = life4Name(S, "Ball of cells", [0, -1.4, 0.9]),
       info = mechText(S, [0, 0, 0], 0.011, 3, true);
     let cord = null;
     S.ambient.intensity = 1.2;
     camera.position.set(0.8, 0.8, 11);
-    S.orbit.target.set(0.9, 0, 0);
+    S.orbit.target.set(0.9, 0.3, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
+    life4Lift(S);
     baby.add(head, ...torso, ...limbs, ...joints, tail);
     baby.scale.setScalar(K);
     // the first cells: one big ball, then a ball of cells
@@ -800,18 +828,24 @@ SIMS["forty-weeks"] = {
         len = 0.06 + 0.34 * Math.min(1, Math.max(0, (w - 6) / 34)) ** 0.8,
         cav = w < 12 ? 5 + 0.58 * w : w,
         ratio = cav / Math.max(crl, 0.05),
-        shown = Math.min(ratio, 2);
-      camera.position.z = 11 - 3.5 * Math.min(1, Math.max(0, (w - 12) / 16));
+        shown = Math.min(ratio, 1.7);
+      camera.position.z = 11 - 2 * Math.min(1, Math.max(0, (w - 12) / 16));
       baby.visible = embryo;
       cells.visible = w === 3;
-      first.visible = w <= 2;
+      first.visible = cellLabel.visible = w <= 2;
+      ballLabel.visible = w === 3;
       first.scale.setScalar(1);
       const H = embryo ? K * shown : 0;
       womb.visible = water.visible = embryo && seeThrough;
       womb.scale.set(H * 0.42, H * 0.5, H * 0.42);
       water.scale.set(H * 0.4, H * 0.48, H * 0.4);
       womLabel.visible = womb.visible;
-      womLabel.position.set(-H * 0.15, -H * 0.52 - 0.3, 0.9);
+      womLabel.position.set(-H * 0.12, H * 0.5 * 0.82, 0.9);
+      waterLabel.visible = womb.visible;
+      waterLabel.position.set(-H * 0.02, -H * 0.5 * 0.82, 0.9);
+      babyLabel.visible = embryo;
+      babyLabel.userData.set(w < 9 ? "Embryo" : "Baby");
+      babyLabel.position.set(-K * 0.35 - 0.9, 0.3, 0.9);
       if (embryo) {
         // the body
         const hc = spineAt(hf * 0.5).add(inward(spineAt(hf * 0.5)).multiplyScalar(0.05));
@@ -900,7 +934,7 @@ SIMS["forty-weeks"] = {
         fruit.material.color.setHex(col);
         fruit.scale.set(wd * k, cm * k, wd * k);
         fruit.position.set(Math.max(3.7, H * 0.42 + 1.2 + (wd * k) / 2), 0, 0);
-        fruitLabel.position.set(fruit.position.x, -Math.max(1.6, (cm * k) / 2 + 0.6), 0.5);
+        fruitLabel.position.set(fruit.position.x, 0, 0.9 + (wd * k) / 2);
         fruitLabel.userData.set(name);
         fruit.rotation.z = name === "a banana" ? 0.5 : 0;
       }
@@ -913,22 +947,21 @@ SIMS["forty-weeks"] = {
               heel ? [`Head to heel: ${Math.round(heel)} cm`] : [],
             ),
       );
-      const note = ratio > 2 && embryo ? " The womb is drawn smaller than real." : "";
+      const size = fruitOn && fr ? `, about as long as ${fr[1]}` : "";
       S.say(
-        (w <= 2
-          ? "Week 2: the very first cell, about as wide as a hair. It is drawn huge here."
+        w <= 2
+          ? "Week 2: the very first cell, as wide as a hair. It is drawn huge here."
           : w === 3
             ? "Week 3: a ball of cells. The first cell has split again and again."
-            : w < 8
-              ? `Week ${w}: an embryo. The body parts are starting to form. A tiny heart is beating by about week 6.`
-              : w < 13
-                ? `Week ${w}: from about week 9 a growing baby is called a foetus. Fingers and toes are formed.`
-                : w < 28
-                  ? `Week ${w}: the baby grows and moves. Fingerprints form, and sounds can be heard.`
-                  : `Week ${w}: the baby gets bigger and fatter, and the lungs get ready for air.`) +
-          note +
-          (w >= 36 ? " Babies are born between about week 37 and 42. A due date is a guess." : "") +
-          (fruitOn && fr ? ` About as long as ${fr[1]}. Fruits are rough.` : ""),
+            : (w < 8
+                ? `Week ${w}: an embryo${size}. Body parts start to form; a tiny heart beats by about week 6.`
+                : w < 13
+                  ? `Week ${w}: ${w < 9 ? "an embryo, called a foetus from about week 9" : "a foetus"}${size}. Fingers and toes are formed.`
+                  : w < 28
+                    ? `Week ${w}: the baby grows and moves${size}. Fingerprints form, and sounds can be heard.`
+                    : `Week ${w}: the baby gets bigger and fatter${size}. Lungs get ready for air.`) +
+              (w >= 36 ? " Born between week 37 and 42; the due date is a guess." : "") +
+              (ratio > 2 ? " Womb drawn too small." : ""),
       );
     };
     S.slider("Week", [2, 40, 20, 1], "", (v) => ((week = v), draw()));
@@ -970,10 +1003,10 @@ SIMS["organs-peel"] = {
       },
       sph = new T.SphereGeometry(1, 24, 16);
     S.ambient.intensity = 1.3;
-    camera.position.set(0, 0.8, 8.6);
-    S.orbit.target.set(0, 0.4, 0);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 15;
+    camera.position.set(0, 2.4, 11.5);
+    S.orbit.target.set(0, 1.6, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 22;
     scene.add(body);
     // skin: a rounded trunk, shoulders, neck, head, arms and the tops of the legs
     const capsule = (a, b, r) => {
@@ -1033,33 +1066,34 @@ SIMS["organs-peel"] = {
     add("gut", gut);
     for (const k of [1, -1]) el(sph, "kidneys", [k * 0.45, 0.1, -0.33], [0.2, 0.34, 0.15]);
     const defs = [
-      ["brain", "Brain", [-2.3, 3.1, 0.6], "Controls the body and thinks. The skull guards it."],
-      ["skull", "Skull", [2.3, 3.2, 0.6], "A hard bony helmet that guards the brain."],
-      ["lungs", "Lungs", [-2.3, 1.6, 0.6], "Two soft bags that fill with air when you breathe in."],
+      ["brain", "Brain", [-1.7, 3.2, 0.6], "Controls the body and thinks. The skull guards it."],
+      ["skull", "Skull", [1.7, 3.5, 0.6], "A hard bony helmet that guards the brain."],
+      ["lungs", "Lungs", [-2.7, 1.7, 0.6], "Two soft bags that fill with air when you breathe in."],
       [
         "ribs",
         "Ribs",
-        [2.3, 1.8, 0.6],
+        [2.7, 2.0, 0.6],
         "A cage of bones that guards the heart and lungs. The backbone is at the back.",
+        "Ribs, spine",
       ],
       [
         "heart",
         "Heart",
-        [2.3, 0.9, 0.6],
+        [2.7, 1.0, 0.6],
         "A muscle pump. It pushes blood round the body. It sits a little to the left.",
       ],
       [
         "diaphragm",
         "Diaphragm",
-        [-2.3, 0.6, 0.6],
+        [-2.7, 0.6, 0.6],
         "A sheet of muscle under the lungs. It moves down when you breathe in.",
       ],
-      ["liver", "Liver", [-2.3, -0.4, 0.6], "The body's big workshop. It sits on the right, under the diaphragm."],
-      ["stomach", "Stomach", [2.3, 0, 0.6], "A stretchy bag where food is mixed and broken down."],
-      ["gut", "Intestines", [-2.3, -1.3, 0.6], "A long coiled tube. Food is broken down and taken in here."],
-      ["kidneys", "Kidneys", [2.3, -0.9, 0.6], "Two kidneys, at the back. They clean the blood and make urine."],
-      ["skin", "Skin", [2.3, -1.9, 0.6], "Skin covers and protects the whole body."],
-    ].map(([id, name, at, job]) => ({ id, name, at, job, objs: parts[id] }));
+      ["liver", "Liver", [-2.7, -0.4, 0.6], "The body's big workshop. It sits on the right, under the diaphragm."],
+      ["stomach", "Stomach", [2.7, 0, 0.6], "A stretchy bag where food is mixed and broken down."],
+      ["gut", "Intestines", [-2.7, -1.4, 0.6], "A long coiled tube. Food is broken down and taken in here."],
+      ["kidneys", "Kidneys", [2.7, -0.9, 0.6], "Two kidneys, at the back. They clean the blood and make urine."],
+      ["skin", "Skin", [2.7, -1.9, 0.6], "Skin covers and protects the whole body."],
+    ].map(([id, name, at, job, tag]) => ({ id, name, at, job, tag, objs: parts[id] }));
     const stages = [
       ["skin"],
       ["skin", "ribs", "skull", "brain", "lungs", "heart", "diaphragm", "liver", "stomach", "gut"],
@@ -1067,10 +1101,10 @@ SIMS["organs-peel"] = {
       ["brain", "lungs", "heart", "diaphragm", "kidneys"],
     ];
     const words = [
-      "A body from outside. Slide to peel the layers away. (Colours are chosen to help: real organs are not these colours.)",
+      "A body from outside. Slide to peel the layers away. (Colours only help: real organs are not these colours.)",
       "Skin peeled away. Ribs guard the heart and lungs, and the skull guards the brain.",
-      "Bones peeled away. The heart sits between the lungs. The stomach and liver sit below.",
-      "The front organs are peeled away. Now see what sits behind: the kidneys, near the back.",
+      "Bones peeled away. The heart sits between the lungs; the stomach and liver sit below.",
+      "The front organs are peeled away. Behind them, near the back, sit the kidneys.",
     ];
     let view = null,
       stage = 1;
@@ -1081,6 +1115,7 @@ SIMS["organs-peel"] = {
     S.slider("Peel", [0, 3, 1, 1], "", (v) => ((stage = v), view && (apply(), S.say(words[stage]))));
     S.toggle("Wider build", false, (on) => body.scale.set(on ? 1.2 : 1, 1, on ? 1.12 : 1));
     view = labelledViewer(S, defs, () => words[stage]);
+    body2Names(S, 1.25);
     apply();
     view.refresh();
     S.frame((dt, t) => {
@@ -1170,28 +1205,28 @@ SIMS["size-ladder"] = {
         ["hair", "A hair", 70e-6, [0, 2.5]],
         ["yeast", "Yeast cell", 5e-6, [-1.9, 0.3]],
         ["bacterium", "Bacterium", 2e-6, [2.2, 0.3]],
-        ["virus", "Virus", 100e-9, [-1.9, -1.6]],
-        ["protein", "Protein", 5e-9, [0.2, -1.6]],
-        ["sugar", "Sugar molecule", 1e-9, [2.4, -1.7]],
+        ["virus", "Virus", 100e-9, [-1.9, -1.2]],
+        ["protein", "Protein", 5e-9, [0.2, -1.2]],
+        ["sugar", "Sugar molecule", 1e-9, [2.4, -1.25]],
       ].map(([id, name, size, at]) => {
         const o = make[id](),
-          label = S.label(name, [at[0], at[1], 0.5], 0.4);
+          label = life4Name(S, name, [at[0], at[1], 0.5], 0.75);
         o.position.set(at[0], at[1], 0);
         scene.add(o);
         return { id, name, size, at, o, label };
       });
     S.ambient.intensity = 1.4;
-    camera.position.set(0, 0.2, 9.5);
-    S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 14;
+    camera.position.set(0, 0.7, 13.5);
+    S.orbit.target.set(0, 0.2, 0);
+    S.orbit.minDistance = 8;
+    S.orbit.maxDistance = 20;
     // the ruler along the bottom: the whole bar is as wide as the picture
-    const bar = lifeMesh(T, new T.BoxGeometry(WIDE, 0.07, 0.07), lifeMat(T, 0xffffff), [0, -3.1, 0]),
-      note = S.label("", [0, -3.65, 0.5], 0.5);
+    const bar = lifeMesh(T, new T.BoxGeometry(WIDE, 0.07, 0.07), lifeMat(T, 0xffffff), [0, -2.9, 0]),
+      note = life4Name(S, "", [0, -3.4, 0.5], 0.75);
     scene.add(bar);
     for (let i = 0; i <= 8; i++)
       scene.add(
-        lifeMesh(T, new T.BoxGeometry(0.05, i % 4 ? 0.2 : 0.35, 0.05), lifeMat(T, 0xffffff), [-WIDE / 2 + i, -3.1, 0]),
+        lifeMesh(T, new T.BoxGeometry(0.05, i % 4 ? 0.2 : 0.35, 0.05), lifeMat(T, 0xffffff), [-WIDE / 2 + i, -2.9, 0]),
       );
     let z = 0.4,
       sizes = false;
@@ -1204,20 +1239,21 @@ SIMS["size-ladder"] = {
         it.o.visible = it.label.visible = shown;
         if (shown) {
           it.o.scale.setScalar(u);
-          it.label.position.set(it.at[0], it.at[1] - Math.min(u / 2 + 0.4, 1.3), 0.5);
+          it.label.position.set(it.at[0], it.at[1] - Math.min(u / 2 + 0.4, 1), 0.5);
           if (it.id === "bacterium") it.o.position.x = it.at[0] - u * 0.5;
           if (it.id === "yeast") it.o.position.x = it.at[0];
           it.label.userData.set(sizes ? `${it.name}: ${sizeWords(it.size)}` : it.name);
-        } else if (u < 0.03) small.push(it.name.toLowerCase());
+        } else if (u < 0.03) small.push(it.name.toLowerCase().replace(/ (cell|molecule)$/, ""));
       }
-      note.userData.set(sizes ? `Bar: ${sizeWords(field)}` : "10× closer each step");
+      note.userData.set(sizes ? `Ruler: ${sizeWords(field)}` : "Ruler");
       S.say(
-        "Zoom in to meet smaller and smaller things. Every picture is drawn true to the bar at the bottom, so you cannot see all of them at once." +
-          (small.length ? ` Too small to see here: ${small.join(", ")}.` : ""),
+        "Zoom in: each step is 10× closer. All are drawn true to the ruler." +
+          (small.length ? ` Too small to see: ${small.join(", ")}.` : ""),
       );
     };
     S.slider("Zoom in", [0, 6.5, 0.4, 0.05], "", (v) => ((z = v), draw()));
     S.toggle("Show sizes", false, (on) => ((sizes = on), draw()));
+    life4Lift(S);
   },
 };
 
@@ -1229,9 +1265,9 @@ SIMS["odds-gates"] = {
     const { T, scene, camera } = S,
       W = 6, // the width of a gate
       DEPTH = 1.4,
-      TOP = 3.6,
-      ROWS = [2.1, 0.7, -0.7, -2.1], // the height of each gate
-      BIN = -3.4,
+      TOP = 2.6,
+      ROWS = [1.5, 0.5, -0.5, -1.5], // the height of each gate
+      BIN = -2.6,
       MAX = 20000,
       rnd = simRandom(11),
       // every egg's place at each gate, drawn once, so the same eggs fall the same way every time
@@ -1246,20 +1282,23 @@ SIMS["odds-gates"] = {
         scene.add(...pair);
         return pair;
       }),
-      moving = bodyDots(S, MAX, 0xf7e7b0, 0.16),
-      lost = bodyDots(S, MAX, 0x8c95aa, 0.15),
-      grown = bodyDots(S, MAX, 0x5fe06f, 0.24),
+      moving = bodyDots(S, MAX, 0xf7e7b0, 0.22),
+      lost = bodyDots(S, MAX, 0x8c95aa, 0.22),
+      grown = bodyDots(S, MAX, 0x5fe06f, 0.3),
       tally = mechText(S, [0, 0, 0.6], 0.012, 5, true),
       bin = lifeMesh(T, new T.BoxGeometry(W + 0.4, 0.1, DEPTH), lifeMat(T, 0x3b6f4a), [0, BIN - 0.1, 0]),
-      binName = S.label("Adults", [0, BIN - 0.6, 0.6], 0.5),
+      binName = life4Name(S, "Adults", [0, BIN - 0.55, 0.6]),
       p = { eggs: 1000, odds: 10 };
     S.ambient.intensity = 1.3;
-    camera.position.set(0.5, 1.2, 10.5);
-    S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 15;
+    camera.position.set(0.5, 1.5, 12);
+    S.orbit.target.set(0, 0.3, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 18;
     scene.add(bin);
-    ROWS.forEach((y, i) => S.label(`${i + 1}`, [W / 2 + 0.5, y, 0.6], 0.5));
+    ROWS.forEach((y, i) => life4Name(S, `${i + 1} ${ODDS_GATES[i]}`, [W / 2 + 1, y, 0.6]));
+    life4Name(S, "Eggs", [3.2, TOP + 0.25, 0.6]);
+    life4Name(S, "Stopped eggs", [-4.2, ROWS[2] - 0.35, 0.6]);
+    life4Name(S, "Gap", [0, ROWS[0] + 0.4, 0.6]);
     let fate = [], // for each egg, how many gates it passes (0 to 4)
       counts = [],
       clock = 0;
@@ -1311,9 +1350,9 @@ SIMS["odds-gates"] = {
       const adults = counts[4],
         N = p.odds ** 4;
       S.say(
-        `${p.eggs.toLocaleString("en-IN")} eggs. At each gate only 1 egg in ${p.odds} can pass: the gap shows it. ` +
-          (adults ? `${adults} grew up. ` : "None grew up. ") +
-          `About ${N.toLocaleString("en-IN")} eggs are needed for 1 adult. The numbers show how many get past each gate. Grey eggs stop; green ones are adults. A simplified liver fluke journey.`,
+        `${p.eggs.toLocaleString("en-IN")} liver fluke eggs; each gate lets 1 in ${p.odds} pass. ` +
+          (adults ? `${adults} grew up` : "None grew up") +
+          `, and about ${N.toLocaleString("en-IN")} eggs are needed for 1 adult (simplified).`,
       );
       tally.set([`Eggs: ${counts[0]}`, ...ODDS_GATES.map((n, i) => `${i + 1} ${n}: ${counts[i + 1]}`)]);
       binName.userData.set(`Adults: ${adults}`);
@@ -1327,6 +1366,7 @@ SIMS["odds-gates"] = {
       clock += dt;
       place();
     });
+    life4Lift(S);
   },
 };
 
@@ -1390,14 +1430,14 @@ SIMS["jaws-fit-food"] = {
             ["molar", -1.4],
             ["molar", 0.4],
           ],
-          food: [grassMat, 2.1],
+          food: [grassMat, 2.1, "Grass"],
           slide: 0.5,
           tags: [
             ["Hard pad", 2.1, 1],
             ["Cutting teeth", 2.1, -1.2],
-            ["Grinding teeth", -0.5, -1.2],
+            ["Grinding teeth", -0.2, -1.2],
           ],
-          say: "A cow tears grass between a hard pad and her bottom front teeth. Then she grinds it with wide, flat back teeth, and her jaw slides side to side.",
+          say: "A cow tears grass between a hard pad and her bottom front teeth, then grinds it with flat back teeth. Her jaw slides side to side.",
         },
         tiger: {
           name: "Tiger",
@@ -1417,13 +1457,13 @@ SIMS["jaws-fit-food"] = {
             ["blade", 0.4],
             ["canine", -0.5],
           ],
-          food: [meatMat, 0.3],
+          food: [meatMat, 0.3, "Meat"],
           slide: 0,
           tags: [
             ["Tearing teeth", 1.4, 1.5],
             ["Slicing teeth", 0.3, -1.2],
           ],
-          say: "A tiger grips and tears with long pointed teeth. Her back teeth slice like scissors, and her jaw goes only up and down.",
+          say: "A tiger grips and tears with long pointed teeth; her back teeth slice like scissors. Her jaw goes only up and down.",
         },
         squirrel: {
           name: "Squirrel",
@@ -1439,13 +1479,13 @@ SIMS["jaws-fit-food"] = {
             ["molar", -1.0],
             ["molar", -1.5],
           ],
-          food: [nutMat, 1.4],
+          food: [nutMat, 1.4, "Nut"],
           slide: 0.2,
           tags: [
             ["Gnawing teeth", 1.5, 1.6],
-            ["Grinding teeth", -1.0, -1.2],
+            ["Grinding teeth", -0.2, -1.2],
           ],
-          say: "A squirrel gnaws with sharp front teeth like chisels. They never stop growing, so gnawing does not wear them away.",
+          say: "A squirrel gnaws with chisel-like front teeth. They never stop growing, so gnawing does not wear them away.",
         },
         person: {
           name: "Person",
@@ -1469,14 +1509,14 @@ SIMS["jaws-fit-food"] = {
             ["bumpy", -1],
             ["bumpy", -1.6],
           ],
-          food: [appleMat, 1.55],
+          food: [appleMat, 1.55, "Apple"],
           slide: 0.3,
           tags: [
             ["Cutting teeth", 1.6, 1.3],
-            ["Tearing tooth", 1.1, -1.2],
-            ["Grinding teeth", -0.7, -1.2],
+            ["Tearing tooth", 2.2, -1.2],
+            ["Grinding teeth", -0.3, -1.2],
           ],
-          say: "People have all four kinds. Flat front teeth cut, pointed ones tear, and bumpy back teeth crush and grind.",
+          say: "People have all four kinds: flat front teeth cut, pointed ones tear, bumpy back teeth crush and grind.",
         },
       },
       scene3 = new T.Group(),
@@ -1484,13 +1524,16 @@ SIMS["jaws-fit-food"] = {
       lower = new T.Group(),
       toothGroups = { upper: new T.Group(), lower: new T.Group() },
       food = new T.Mesh(new T.SphereGeometry(0.28, 12, 10), grassMat),
-      tags = [0, 1, 2].map(() => S.label("", [0, 0, 0.9], 0.45)),
+      tags = [0, 1, 2].map(() => S.label("", [0, 0, 0.9], 0.7)),
+      foodName = S.label("", [0, 0, 0.9], 0.7),
       HINGE = [-2.4, 0];
     S.ambient.intensity = 1.3;
-    camera.position.set(0.3, 0.5, 7.6);
+    camera.position.set(0.3, 0.7, 8.6);
     S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 14;
+    S.orbit.minDistance = 6;
+    S.orbit.maxDistance = 15;
+    life4Name(S, "Upper jaw", [-2.8, 1.1, 0.9]);
+    life4Name(S, "Lower jaw", [-2.8, -1.2, 0.9]);
     scene.add(scene3);
     scene3.add(upper, lower, food);
     upper.add(toothGroups.upper);
@@ -1529,6 +1572,8 @@ SIMS["jaws-fit-food"] = {
       toothGroups.upper.position.y = 0;
       food.material = a.food[0];
       food.position.set(a.food[1], 0, 0);
+      foodName.userData.set(a.food[2]);
+      foodName.position.set(a.food[1], -1.95, 0.9);
       if (who === "cow") food.scale.set(0.5, 1.2, 0.5);
       tags.forEach((t, i) => {
         t.visible = !!a.tags[i];
@@ -1559,6 +1604,7 @@ SIMS["jaws-fit-food"] = {
       phase = (phase + dt * 0.5) % 1;
       draw();
     });
+    life4Lift(S);
   },
 };
 
@@ -1571,7 +1617,11 @@ SIMS["sugar-acid-day"] = {
   title: "A day of sweets and acid",
   run(S) {
     const { T, scene, camera } = S,
-      SCALE = 1.45,
+      SCALE = 0.9,
+      CW = 7.1, // the chart is this wide and half as high as a third of it
+      CH = 2.4,
+      CY = 1.65, // the middle of the chart
+      TY = -2, // the tooth stands on this height
       enamel = lifeMat(T, 0xf6f3ea, 1, { roughness: 0.25, side: T.DoubleSide }),
       crown = new T.Mesh(
         new T.LatheGeometry(TOOTH.crown.map(([x, y]) => new T.Vector2(x, y)).concat([new T.Vector2(0.6, -0.4)]), 32),
@@ -1591,24 +1641,30 @@ SIMS["sugar-acid-day"] = {
       chart = document.createElement("canvas"),
       g = chart.getContext("2d"),
       tex = new T.CanvasTexture(chart),
-      panel = lifeMesh(
-        T,
-        new T.PlaneGeometry(6.4, 2.16),
-        new T.MeshBasicMaterial({ map: tex, transparent: true }),
-        [0.2, 2.15, 0],
-      ),
-      info = mechText(S, [0, 0, 0.6], 0.012, 3, true),
+      panel = lifeMesh(T, new T.PlaneGeometry(CW, CH), new T.MeshBasicMaterial({ map: tex, transparent: true }), [
+        0,
+        CY,
+        0,
+      ]),
+      nowName = life4Name(S, "Now", [0, CY + 0.7, 0.6]),
+      bugName = life4Name(S, "Bacteria: calm", [-2, TY + 0.7, 0.9]),
+      spotName = life4Name(S, "Chalky spot", [2, TY + 1, 0.9]),
       m4 = new T.Matrix4();
     chart.width = 512;
     chart.height = 173;
     S.ambient.intensity = 1.35;
-    camera.position.set(0.2, 0.3, 9.6);
-    S.orbit.target.set(0.2, 0.3, 0);
-    S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 14;
+    camera.position.set(0, 1.5, 11.5);
+    S.orbit.target.set(0, 0.7, 0);
+    S.orbit.minDistance = 7;
+    S.orbit.maxDistance = 16;
+    life4Name(S, "Yellow dot: sweet", [-2.2, 0.2, 0.6]);
+    life4Name(S, "Line dips: acid", [2.2, 0.2, 0.6]);
+    life4Name(S, "Enamel", [-2, TY + 1.4, 0.9]);
+    life4Name(S, "Gum", [2.3, TY - 0.2, 0.9]);
+    life4Name(S, "Acid zone", [-2.1, CY - 0.55, 0.6]);
     tooth.add(crown, gum, spot, pit, bugs);
     tooth.scale.setScalar(SCALE);
-    tooth.position.set(0, -2.9, 0);
+    tooth.position.set(0, TY, 0);
     scene.add(tooth, panel);
     const bugPlace = [];
     for (let i = 0; i < 90; i++) {
@@ -1650,10 +1706,8 @@ SIMS["sugar-acid-day"] = {
         Y = (p) => 150 - ((p - 4.4) / 2.6) * 125;
       g.fillStyle = "rgba(255,110,90,.28)";
       g.fillRect(40, Y(5.5), 455, 150 - Y(5.5));
-      g.fillStyle = "#ffb4a6";
-      g.font = "600 17px sans-serif";
-      g.fillText("acid: enamel loses mineral", 46, 144);
       g.fillStyle = "#cfd8f0";
+      g.font = "600 17px sans-serif";
       for (const h of [6, 10, 14, 18, 22]) g.fillText(h, X(h) - 8, 168);
       g.strokeStyle = "#7ee0a0";
       g.lineWidth = 3;
@@ -1678,19 +1732,20 @@ SIMS["sugar-acid-day"] = {
       spot.visible = loss > 0.015;
       spot.scale.setScalar(Math.min(1.8, 0.3 + loss * 9));
       pit.visible = loss > 0.12;
+      spotName.visible = spot.visible;
+      spotName.userData.set(pit.visible ? "Hole" : "Chalky spot");
+      nowName.position.x = (X(hour) / 512 - 0.5) * CW + 0.45;
+      bugName.userData.set(sour ? "Bacteria: busy" : "Bacteria: calm");
       pit.scale.set(Math.min(1.4, loss * 5), Math.min(1.4, loss * 5), 0.4);
       if (acid !== sour) {
         acid = sour;
         for (let i = 0; i < 90; i++) bugs.setColorAt(i, new T.Color(sour ? 0xff8a3c : 0x6fbf5a));
         bugs.instanceColor.needsUpdate = true;
       }
-      info.set([`Time ${clock(hour)}`, `Mouth acid: pH ${ph.toFixed(1)}`, `Enamel: ${Math.round(m)}%`]);
       S.say(
-        (sour
-          ? "Acid! The bacteria are busy with the sugar and the acid is dissolving a little enamel. "
-          : "The mouth is calm. Saliva is putting mineral back into the enamel. ") +
-          (sweets.length ? `You ate ${sweets.length} sweet${sweets.length > 1 ? "s" : ""}. ` : "No sweets yet. ") +
-          "Each sweet starts an acid time. A real day has many more things: this is a model.",
+        `${clock(hour)}, ${sweets.length} sweet${sweets.length === 1 ? "" : "s"}: ` +
+          (sour ? "acid dissolves a little enamel." : "a calm mouth; saliva puts mineral back.") +
+          ` Enamel ${Math.round(m)}%, mouth acid pH ${ph.toFixed(1)}. A model: real days are messier.`,
       );
     };
     S.slider("Time of day", [6, 22, 21, 0.25], " h", (v) => ((hour = v), draw()));
@@ -1704,5 +1759,6 @@ SIMS["sugar-acid-day"] = {
     S.frame((dt, t) => {
       if (!S.calm && acid) bugs.rotation.y = Math.sin(t * 8) * 0.01;
     });
+    life4Lift(S);
   },
 };

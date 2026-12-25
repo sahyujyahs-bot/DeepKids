@@ -30,7 +30,7 @@ const LENSCARD = {
   pic: { k: "cards", c: ["🏏", "🍳", "🎵"] },
 };
 function lensList(inStreams) {
-  return `${inStreams ? `<section class="sec pagetop"><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${LENSCARD.about} ★ marks your child's interests.</p></section>`}
+  return `${inStreams ? `<section class="sec pagetop">${shareHead("stream:lens", LENSCARD.name)}<p class="sm muted">${LENSCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${LENSCARD.about} ★ marks your child's interests.</p></section>`}
    <section class="sec strmlist">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))]
      .map(
        (L) =>
@@ -91,7 +91,7 @@ function lensView() {
         k = lensKey(L, m);
       return `<details class="card lensmo" ${L.moments.indexOf(m) === +ui.sheet.m ? "open" : ""}><summary><b>${triedDone(k) ? "✓ " : ""}${esc(m.t)}</b><span class="sm">${esc(m.see)}</span></summary>
        ${m.why ? `<p class="sm"><span class="eyebrow">Why</span>${esc(m.why)}</p>` : ""}${m.try ? `<p class="sm"><span class="eyebrow">Try</span>${esc(m.try)}</p>` : ""}${triedRow(k, m.t)}
-       ${id ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The unit that explains it · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${id.slice(-1)}</span></span></button>` : ""}</details>`;
+       ${id ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The unit that explains it · ${esc(SUBJ[id.split(".")[0]] || "")} · ${uwLvl(id)}</span></span></button>` : ""}</details>`;
     },
   ).join("")}`;
 }

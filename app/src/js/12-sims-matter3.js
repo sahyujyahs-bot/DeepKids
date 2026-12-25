@@ -5,12 +5,26 @@
    chemGlass (12-sims-chem.js), moleculeBuild and MOLECULES (12-sims-atoms.js). The small helpers `m3*` are shared by the
    scenes in this file. Sizes in the pictures are drawn for the screen, and each scene says so. */
 
-// where the child stands and looks, and how near and far the view can go
-const m3View = (S, from, at, near, far) => {
-  S.camera.position.set(...from);
-  S.orbit.target.set(...at);
+// where the child stands and looks, and how near and far the view can go. The text panel covers the bottom third of the
+// picture, so the view is pulled back a little (`out`) and the action lifted (`lift`, as a share of the picture's height)
+// into the top part; `side` moves it left (+) or right (-). Gives back `tag(text, [x, y, z], k)`, a name sized to be read
+const m3Look = (S, from, at, near, far, lift = 0.15, out = 1.12, side = 0) => {
+  const { Vector3 } = S.T,
+    to = new Vector3(...at),
+    back = new Vector3(...from).sub(to).multiplyScalar(out),
+    ahead = back.clone().negate(),
+    right = ahead
+      .clone()
+      .cross(new Vector3(0, 1, 0))
+      .normalize(),
+    up = right.clone().cross(ahead).normalize(),
+    move = up.multiplyScalar(-lift * 0.83 * back.length()).addScaledVector(right, side * 0.83 * back.length());
+  S.camera.position.copy(to.clone().add(back).add(move));
+  S.orbit.target.copy(to.add(move));
   S.orbit.minDistance = near;
-  S.orbit.maxDistance = far;
+  S.orbit.maxDistance = far * out;
+  // names are sized by how far away they are seen from, so they read about 12 px on a phone; `k` makes one smaller or larger
+  return (text, place, k = 1) => S.label(text, place, 0.088 * back.length() * k);
 };
 const m3Ball = (T, r, color, at, extra) => simShape(T, new T.SphereGeometry(r, 20, 14), color, at, extra);
 const m3Box = (T, size, color, at, extra) => simShape(T, new T.BoxGeometry(...size), color, at, extra);
@@ -19,6 +33,7 @@ const m3Box = (T, size, color, at, extra) => simShape(T, new T.BoxGeometry(...si
 SIMS["slide-a-row"] = {
   title: "Slide a row: salt cracks, metal bends",
   run(S) {
+    const tag = m3Look(S, [0, 0.8, 12], [0, 0, 0], 6, 22);
     const { T, scene } = S,
       NX = 7,
       NY = 4,
@@ -28,15 +43,15 @@ SIMS["slide-a-row"] = {
       rnd = simRandom(11),
       seaSpots = Array.from({ length: 36 }, () => [rnd() * 6.3, rnd() * 6.3, rnd() * 6.3]),
       push = simArrow(S, 0xffffff, 0.1),
-      panel = elfPanel(S, 2, 12),
-      nameA = S.label("", [-2.4, -2.7, 0.6], 0.95),
-      nameB = S.label("", [2.4, -2.7, 0.6], 0.95);
+      nameA = tag("", [-2.6, 3.3, 0.6], 0.85),
+      nameB = tag("", [2.6, 3.3, 0.6], 0.85);
     let salt = true,
       slid = 0.35,
       time = 0;
     scene.add(many.mesh, sea.mesh);
-    S.label("push", [-4.4, 1.75, 0], 0.75);
-    m3View(S, [0, 0.8, 12], [0, 0, 0], 6, 22);
+    tag("push", [-5, 1.75, 0]);
+    tag("top rows", [-5, 0.45, 0], 0.85);
+    tag("held still", [-5, -1.2, 0], 0.85);
     // how much the charges that face each other across the slip are alike: 0 opposite (they pull), 1 the same (they push)
     const alike = () => (1 - Math.cos(Math.PI * slid)) / 2,
       draw = () => {
@@ -65,24 +80,17 @@ SIMS["slide-a-row"] = {
         });
         sea.done();
         push.set(-4.6, 1, 0, 0.6 + slid * 1.2, 0, 0);
-        nameA.userData.set(salt ? "purple: sodium +" : "metal atoms (+)");
-        nameB.userData.set(salt ? "green: chlorine −" : "yellow: electrons −");
+        nameA.userData.set(salt ? "purple: sodium+" : "orange: atoms+");
+        nameB.userData.set(salt ? "green: chlorine−" : "yellow: electrons−");
         const a = alike();
-        panel.set(
-          salt
-            ? a < 0.25
-              ? ["Across the slip: + faces −", "They pull together"]
-              : a < 0.6
-                ? ["Half way: pulls and pushes", "nearly cancel"]
-                : ["Now + faces + and − faces −", "They push apart: CRACK"]
-            : ["Across the slip: atoms (+)", "and the same electron glue"],
-        );
         S.say(
           salt
-            ? a < 0.6
-              ? "Salt is held together because every plus ion sits next to minus ions. Push the top rows along and watch which charges come to face each other."
-              : "One step along, plus faces plus and minus faces minus. Like charges push apart, so the crystal splits. That is why a grain of salt shatters and never bends. This is a model: real ions are not hard balls."
-            : "In a metal the outer electrons belong to no one atom. They drift between all the atoms and hold them like glue. Slide the rows as far as you like: the glue is still there. So metal bends and can be beaten into sheets. A model: real metal bends at small faults that move.",
+            ? a < 0.35
+              ? "Salt: plus faces minus across the slip, so they pull together. Push the top rows and watch what comes to face what."
+              : a < 0.6
+                ? "Half way: some charges pull, some push, and they nearly cancel. Keep pushing."
+                : "Now plus faces plus and minus faces minus. They push apart and the crystal cracks: salt shatters, never bends. A model."
+            : "In metal, yellow electrons belong to no one atom and hold all the atoms like glue. Slide the rows far: the glue stays, so metal bends. A model.",
         );
       };
     m2Choose(S, ["Salt", "Metal"], 0, (i) => {
@@ -125,11 +133,11 @@ const m3Handed = (T, flip, faint) => {
 SIMS["mirror-twins"] = {
   title: "Mirror twins: left-hand and right-hand molecules",
   run(S) {
+    const tag = m3Look(S, [2, 1.4, 10.5], [0, -0.3, 0], 5, 20);
     const { T, scene } = S,
-      LEFT = -2.2,
+      LEFT = -2.8,
       left = m3Handed(T, false),
-      panel = elfPanel(S, 2, 12),
-      tags = M3_GROUPS.map(([name]) => [S.label(name, [0, 0, 0], 0.6), S.label(name, [0, 0, 0], 0.6)]),
+      tags = M3_GROUPS.map(([name]) => [tag(name, [0, 0, 0], 0.75), tag(name, [0, 0, 0], 0.75)]),
       mirror = lifeMesh(
         T,
         new T.PlaneGeometry(4.6, 4.6),
@@ -146,9 +154,10 @@ SIMS["mirror-twins"] = {
     left.position.x = LEFT;
     mirror.rotation.y = Math.PI / 2;
     scene.add(left, mirror);
-    S.label("mirror", [0, 2.7, 0], 0.7);
-    S.label("turn this one", [2.2, -2.7, 0], 0.75);
-    m3View(S, [2, 1.4, 10.5], [0, -0.3, 0], 5, 20);
+    tag("mirror", [0, 2.7, 0], 0.85);
+    tag("original", [LEFT, 3.5, 0], 0.85);
+    tag("twin: turn it", [-LEFT, 3.5, 0], 0.85);
+    tag("dark ball: carbon", [0, -2.3, 0.5], 0.85);
     const draw = () => {
       let same = 0;
       for (const g of [twin, ghost]) g.rotation.set((tip * Math.PI) / 180, (turn * Math.PI) / 180, 0);
@@ -161,15 +170,14 @@ SIMS["mirror-twins"] = {
         twin.userData.ends[k].getWorldPosition(b);
         tags[k][1].position.copy(b).setY(b.y + 0.62);
       });
-      panel.set([`Groups that land in place: ${same} of 4`, copy ? "an exact copy" : "a mirror twin"]);
       S.say(
         copy
           ? same === 4
             ? "All four groups land in place. An exact copy can always be turned to fit."
-            : "This one is an exact copy, not a mirror twin. Turn it until its faint shadow on the left fits all four groups."
+            : `An exact copy, not a twin: ${same} of 4 groups fit. Turn it until its faint shadow fits all four.`
           : same >= 2
-            ? "Two groups fit, and the other two have swapped places. However you turn a mirror twin, it never fits, just as a left hand never fits a right-hand glove. Living beings mostly build and use only one of the two hands."
-            : "This is lactic acid, the acid in curd: a carbon holding four different groups. Its mirror twin has the same atoms and the same joins. Turn the twin: its faint shadow lies over the first molecule. Can you make all four groups fit?",
+            ? "Two groups fit, two swapped. A mirror twin never fits, like a left hand in a right-hand glove. Living beings mostly use only one hand."
+            : "Lactic acid, the acid in curd: a carbon with four different groups. Turn the twin until its faint shadow fits the original. Can you?",
       );
     };
     m2Choose(S, ["Mirror twin", "Exact copy"], 0, (i) => {
@@ -219,6 +227,7 @@ const M3_INDICATOR = [
 SIMS["buffer-sponge"] = {
   title: "The buffer: a sponge for acid",
   run(S) {
+    const tag = m3Look(S, [0, 3.2, 11], [0, 1.7, 0], 6, 20, 0.15, 1.25, 0.12);
     const { T, scene } = S,
       FULL = M3_BUFFER.each / M3_BUFFER.drop, // drops the buffer can take
       glasses = [-1.9, 1.9].map((x) => {
@@ -228,16 +237,17 @@ SIMS["buffer-sponge"] = {
         return g;
       }),
       drips = [-1.9, 1.9].map((x) => m3Ball(T, 0.11, 0xe53935, [x, 3.5, 0])),
-      tags = [-1.9, 1.9].map((x) => S.label("", [x, 3.15, 1.3], 0.6)),
-      catchers = m2Many(T, new T.SphereGeometry(0.17, 14, 10), simMat(T, 0xffffff, 0.4), FULL),
-      panel = elfPanel(S, 2, 11.5);
+      tags = [-1.9, 1.9].map((x) => tag("", [x, 2.1, 1.3], 0.9)),
+      catchers = m2Many(T, new T.SphereGeometry(0.17, 14, 10), simMat(T, 0xffffff, 0.4), FULL);
     let drops = 4,
       time = 0;
     chemBench(S, 9, 5);
     scene.add(...drips, catchers.mesh);
-    S.label("plain water", [-1.9, -0.5, 1.4], 0.75);
-    S.label("water + buffer", [1.9, -0.5, 1.4], 0.75);
-    m3View(S, [0, 3.2, 11], [0, 1.7, 0], 6, 20);
+    tag("plain water", [-2.3, 3.2, 1.4], 0.8);
+    tag("water + buffer", [2.3, 3.2, 1.4], 0.8);
+    tag("red: acid drop", [-4.6, 4.0, 1], 0.85);
+    tag("blue: buffer", [5.4, 2.0, 1.3], 0.75);
+    tag("orange: used", [5.4, 1.3, 1.3], 0.75);
     const draw = () => {
       const ph = [m3BufferPh(drops, false), m3BufferPh(drops, true)],
         used = Math.min(FULL, drops);
@@ -246,19 +256,18 @@ SIMS["buffer-sponge"] = {
       for (let k = 0; k < FULL; k++)
         catchers.put(
           k,
-          [1.9 + ((k % 5) - 2) * 0.42, 0.55 + Math.floor(k / 5) * 0.45, 1.3],
+          [1.9 + ((k % 5) - 2) * 0.42, 1.0 + Math.floor(k / 5) * 0.45, 1.3],
           1,
           [0, 0, 0],
           k < used ? 0xf6893a : 0x7fd0ff,
         );
       catchers.done();
-      panel.set([`Drops of acid in each glass: ${drops}`, `Buffer left: ${FULL - used} of ${FULL}`]);
       S.say(
         drops === 0
-          ? "Two glasses, both coloured by an indicator that is green near pH 7. The right one also holds a buffer: a pair of chemicals (the pale blue balls) that can catch acid. Add drops of acid to both."
+          ? "Both glasses are green, near pH 7. The right one has a buffer (blue balls) that can catch acid. Add drops of acid to both."
           : drops < FULL
-            ? "One drop turns the plain water strongly acid. In the other glass each drop is caught by the buffer (a ball turns orange), so the pH hardly moves. Your blood holds its pH this way, with a buffer made from carbon dioxide."
-            : "The buffer is used up, every ball is orange, and now the pH drops fast. A buffer holds the pH steady, but only up to its limit. The balls are a model: a real glass holds countless buffer pairs.",
+            ? `Plain water turns strongly acid at once. The buffer catches each drop (${FULL - used} of ${FULL} balls still blue), so its pH hardly moves. Blood works this way.`
+            : "The buffer is used up (every ball orange), so the pH now falls fast. A buffer holds only up to its limit. The balls are a model.",
       );
     };
     S.slider("Drops of acid", [0, 16, drops, 1], "", (v) => {
@@ -277,10 +286,11 @@ SIMS["buffer-sponge"] = {
 SIMS["two-lakes"] = {
   title: "Acid rain and two lakes",
   run(S) {
+    const tag = m3Look(S, [0.6, 5.2, 13.5], [0.6, 3, 0], 7, 26);
     const { T, scene } = S,
       LAKES = [
-        { x: -0.6, bed: 0xefe6c4, name: "limestone bed" },
-        { x: 3.4, bed: 0x8f8590, name: "granite bed" },
+        { x: -0.6, bed: 0xefe6c4, name: "limestone lake" },
+        { x: 3.4, bed: 0x8f8590, name: "granite lake" },
       ],
       rnd = simRandom(5),
       rain = m2Many(T, new T.SphereGeometry(1, 6, 5), new T.MeshBasicMaterial({ color: 0xbfe2ff }), 70),
@@ -303,8 +313,8 @@ SIMS["two-lakes"] = {
           return f;
         }),
       ),
-      rainTag = S.label("", [1.4, 3.3, 1.6], 0.9),
-      lakeTags = LAKES.map((l) => S.label("", [l.x + (l.x < 0 ? -0.5 : 0.5), 1.1, 2.3], 0.75));
+      rainTag = tag("", [2.2, 6.7, 1.6], 0.85),
+      lakeTags = LAKES.map((l) => tag("", [l.x + (l.x < 0 ? -0.5 : 0.5), 1.2, 2.3], 0.8));
     let smoke = 6,
       numbers = false,
       time = 0;
@@ -319,9 +329,10 @@ SIMS["two-lakes"] = {
       ...cloud,
       rain.mesh,
     );
-    LAKES.forEach((l) => S.label(l.name, [l.x + (l.x < 0 ? -0.3 : 0.5), -0.8, 2.6], 0.75));
-    S.label("chimney", [-4.6, 2.9, 0], 0.7);
-    m3View(S, [0.6, 5.2, 13.5], [0.6, 2.2, 0], 7, 26);
+    LAKES.forEach((l) => tag(l.name, [l.x + (l.x < 0 ? -0.5 : 0.5), 2.1, 2.3], 0.8));
+    tag("chimney", [-4.6, 2.9, 0], 0.8);
+    tag("smoke", [-3.6, 4.7, 0], 0.8);
+    tag("cloud", [-3.6, 6.4, 0], 0.8);
     const rainPh = () => 5.6 - smoke * 0.14,
       lakePh = (i) => (i ? 6.6 - smoke * 0.21 : 8 - smoke * 0.03),
       draw = () => {
@@ -347,20 +358,20 @@ SIMS["two-lakes"] = {
             numbers
               ? `pH about ${ph.toFixed(1)}`
               : alive === 5
-                ? "fishes do well"
+                ? "fish are well"
                 : alive
-                  ? "fewer fishes"
-                  : "no fishes left",
+                  ? "fewer fish"
+                  : "no fish left",
           );
         });
         S.say(
           smoke < 1.5
-            ? "Even clean rain is a little acid, because carbon dioxide from the air dissolves in each drop. Both lakes are fine. Now send up smoke from burning coal."
-            : `Gases in the smoke dissolve in the cloud drops and make far stronger acids. ${
+            ? "Even clean rain is a little acid: carbon dioxide from the air dissolves in each drop. Both lakes are fine. Now send up smoke."
+            : `Smoke makes the rain much more acid. Limestone cancels acid, so its lake hardly changes. ${
                 lakePh(1) < 4.95
-                  ? "Granite cannot cancel acid, so that lake has turned too acid for its fishes. Such a lake can look beautifully clear. "
-                  : "Granite cannot cancel acid, so that lake is turning acid. "
-              }Limestone dissolves a little and cancels the acid, so its lake hardly changes. The same rain slowly eats marble buildings.`,
+                  ? "Granite cannot, so that lake is too acid for fishes, though it can look clear."
+                  : "Granite cannot, so that lake is turning acid."
+              } Such rain slowly eats marble.`,
         );
       };
     S.slider("Smoke", [0, 10, smoke, 0.5], "", (v) => {
@@ -383,6 +394,7 @@ SIMS["two-lakes"] = {
 SIMS["lithium-ion-cell"] = {
   title: "Inside a phone battery",
   run(S) {
+    const tag = m3Look(S, [0, 2, 13.5], [0, 0.6, 0], 7, 24);
     const { T, scene } = S,
       N = 16,
       WIRE = [
@@ -401,7 +413,6 @@ SIMS["lithium-ion-cell"] = {
       electrons = m2Many(T, new T.SphereGeometry(0.11, 10, 8), new T.MeshBasicMaterial({ color: 0xffe14a }), 10),
       flow = simArrow(S, 0xffe14a, 0.08),
       swim = simArrow(S, 0xc77dff, 0.08),
-      panel = elfPanel(S, 3, 12.5),
       order = ions.map((_, i) => (i * 7) % N); // which ion goes across first
     let charge = 0.7,
       way = -1,
@@ -421,11 +432,13 @@ SIMS["lithium-ion-cell"] = {
       ...ions.map((i) => i.ball),
       electrons.mesh,
     );
-    S.label("graphite layers", [-2.5, -2.6, 1], 0.85);
-    S.label("metal oxide", [2.6, -2.6, 1], 0.85);
-    S.label("phone", [0, 2.85, 0], 0.7);
-    S.label("purple: lithium ions", [0, -3.6, 1], 0.95);
-    m3View(S, [0, 2, 13.5], [0, 1.2, 0], 7, 24);
+    tag("graphite", [-2.6, -2.5, 1], 0.85);
+    tag("metal oxide", [2.7, -2.5, 1], 0.85);
+    tag("purple: lithium", [6.0, 1.2, 1], 0.8);
+    tag("yellow: electron", [6.0, 2.3, 0], 0.8);
+    tag("phone", [0, 3.55, 0.3], 0.7);
+    tag("middle wall", [0, 2.45, 1], 0.7);
+    tag("wire", [-4.7, 3.0, 0], 0.85);
     const draw = () => {
       const inGraphite = Math.round(charge * N);
       ions.forEach((ion, i) => {
@@ -443,15 +456,10 @@ SIMS["lithium-ion-cell"] = {
       electrons.done();
       flow.set(way * 1.9, 4.15, 0, -way * 1.3, 0, 0);
       swim.set(way * 0.65, -2.9, 0.9, -way * 1.3, 0, 0);
-      panel.set([
-        `Charge: ${Math.round(charge * 100)}%`,
-        `Lithium in the graphite: ${inGraphite} of ${N}`,
-        way > 0 ? "Charging: yellow electrons go left" : "In use: yellow electrons go right",
-      ]);
       S.say(
         way > 0
-          ? "Charging: the charger pushes electrons along the wire to the graphite, and lithium ions swim through the liquid to join them. Recharging runs the battery's reaction backwards. A model: a real cell has far more layers, rolled thin."
-          : "In use: lithium ions leave the graphite and swim back to the oxide layers. Their electrons cannot cross the middle wall, so they go round by the wire, through the phone, and that is the current. A swollen battery is dangerous: stop using it and tell a grown-up.",
+          ? `Charging: the charger pushes electrons round the wire, and ions swim through the liquid to the graphite (${inGraphite} of ${N} there). A model: a real cell has far more layers.`
+          : `In use: ions swim back to the oxide (${inGraphite} of ${N} still in graphite). Their electrons cannot cross the wall, so they go round through the phone: that is the current. Swollen battery? Tell a grown-up.`,
       );
     };
     meter = S.slider("Charge", [0, 1, charge, 0.05], "", (v) => {
@@ -485,6 +493,7 @@ SIMS["lithium-ion-cell"] = {
 SIMS["wisp-and-thread"] = {
   title: "From a wisp of cotton to a thread",
   run(S) {
+    const tag = m3Look(S, [0.4, 1.2, 13], [0.4, 0.4, 0], 5, 24, 0.12, 1.45);
     const { T, scene } = S,
       N = 34,
       rnd = simRandom(3),
@@ -496,8 +505,9 @@ SIMS["wisp-and-thread"] = {
       })),
       takli = new T.Group(),
       pulls = [simArrow(S, 0xff8a5c, 0.1), simArrow(S, 0xff8a5c, 0.1)],
-      panel = elfPanel(S, 3, 12),
-      takliTag = S.label("takli", [4.6, 1.2, 0], 0.7);
+      panel = elfPanel(S, 1, 15),
+      takliTag = tag("takli: spins it", [4.6, 1.6, 0], 0.85),
+      pullTags = [tag("pull", [-5, 0.8, 0], 0.85), tag("pull", [6, 0.8, 0], 0.85)];
     let twist = 3.5,
       long = 2.5,
       pull = 3;
@@ -507,7 +517,7 @@ SIMS["wisp-and-thread"] = {
       m3Ball(T, 0.1, 0x7a2e1d, [0.84, 0.55, 0]),
     );
     scene.add(takli, ...fibres.map((f) => f.mesh));
-    m3View(S, [0.4, 1.2, 13], [0.4, 0.4, 0], 5, 24);
+    tag("cotton fibres", [-1.5, 1.9, 0], 0.85);
     const draw = () => {
       const grip = 10 * (twist / 6) * (long / 4),
         slips = pull > grip + 0.01,
@@ -526,19 +536,17 @@ SIMS["wisp-and-thread"] = {
       takli.position.x = 3.6 + long * 0.4 + gap / 2;
       takli.rotation.x = twist * 2;
       takliTag.position.x = takli.position.x + 0.4;
+      pullTags[0].position.x = -3.8 - long * 0.4 - gap / 2 - 0.9;
+      pullTags[1].position.x = takli.position.x + 2.1;
       pulls[0].set(-3.8 - long * 0.4 - gap / 2, 0, 0, -0.3 - pull * 0.14, 0, 0);
       pulls[1].set(takli.position.x + 1.7, 0, 0, 0.3 + pull * 0.14, 0, 0);
-      panel.set([
-        `Pull: ${pull}`,
-        `Grip from twist: ${grip.toFixed(1)}`,
-        slips ? "The fibres SLIP apart" : "The thread HOLDS",
-      ]);
+      panel.set([`Pull ${pull} · grip ${grip.toFixed(1)}: ${slips ? "SLIPS apart" : "HOLDS"}`]);
       S.say(
         twist === 0
-          ? "A loose wisp of cotton. Each fibre is only a few centimetres long, and nothing holds one to the next, so the lightest pull slides them apart."
+          ? "A loose wisp: each cotton fibre is only a few centimetres long and nothing holds them together, so the lightest pull slides them apart."
           : slips
-            ? "The pull is stronger than the grip, so the fibres slide past each other. More twist, or longer fibres that overlap more, would hold. (The numbers only compare pull with grip.)"
-            : "Twist wraps the short fibres round each other and squeezes them, so they rub and grip. Now they share the pull and make one long thread. Hand spinners in India have spun cotton like this, on the takli and the charkha, for over four thousand years.",
+            ? "The pull beats the grip, so the fibres slide apart. More twist, or longer fibres that overlap more, would hold."
+            : "Twist wraps the short fibres round each other so they rub and grip, and share the pull as one thread. Indian hand spinners have used the takli and charkha for over 4,000 years.",
       );
     };
     S.slider("Twist", [0, 6, twist, 0.25], " turns", (v) => {
@@ -596,6 +604,7 @@ const M3_ISOMERS = [
 SIMS["same-atoms-two-ways"] = {
   title: "Same atoms, two molecules",
   run(S) {
+    const tag = m3Look(S, [0, 0.6, 13.5], [0, 0.2, 0], 6, 24, 0.15, 1.3);
     const { T, scene } = S,
       rnd = simRandom(9),
       jars = M3_ISOMERS.map((m, i) => {
@@ -617,18 +626,19 @@ SIMS["same-atoms-two-ways"] = {
             [m.x, -2.1, 0],
           ),
         );
-        S.label(m.name, [m.x, -0.4, 0], 0.9);
+        tag(m.name, [m.x, 3.4, 0], 0.85);
         return {
           liquid,
           gas,
-          tag: S.label("", [m.x, -3.7, 0], 0.85),
+          tag: tag("", [m.x, -0.5, 0], 0.85),
           spots: Array.from({ length: 14 }, () => [rnd(), rnd(), rnd()]),
         };
-      }),
-      panel = elfPanel(S, 2, 13);
+      });
     let temp = 25,
       time = 0;
-    m3View(S, [0, 0.6, 13.5], [0, 0.2, 0], 6, 24);
+    tag("grey: carbon", [-4.7, 4.6, 0.5], 0.75);
+    tag("white: hydrogen", [0, 4.6, 0.5], 0.75);
+    tag("red: oxygen", [4.7, 4.6, 0.5], 0.75);
     const draw = () => {
       const isGas = M3_ISOMERS.map((m) => temp > m.boils);
       jars.forEach((j, i) => {
@@ -646,14 +656,13 @@ SIMS["same-atoms-two-ways"] = {
         j.gas.done();
         j.tag.userData.set(isGas[i] ? "a gas" : "a liquid");
       });
-      panel.set(["Both are C₂H₆O", `Jars at ${temp} °C`]);
       S.say(
         (isGas[0]
-          ? "Above 78 °C both are gases, yet they are still two different substances. "
+          ? "Above 78 °C both are gases, yet still two different substances (both C₂H₆O)."
           : isGas[1]
-            ? "The same nine atoms, joined two ways. In ethanol the red oxygen sits at the end and holds a hydrogen, which lets the molecules cling to each other: a liquid. In dimethyl ether the oxygen sits in the middle and cannot cling: a gas. "
-            : "Below about −25 °C even dimethyl ether is a liquid. But the two still boil at very different warmths, because they are joined differently. ") +
-          "Grey is carbon, white is hydrogen. A model.",
+            ? "Both C₂H₆O: the same nine atoms, joined two ways. Ethanol's oxygen is at the end and holds a hydrogen, so molecules cling: a liquid. The ether's oxygen is in the middle and cannot cling: a gas."
+            : "Both C₂H₆O. Below −25 °C even dimethyl ether is a liquid. Yet they boil at very different warmth, because they are joined differently.") +
+          " A model.",
       );
     };
     S.slider("Warmth", [-40, 100, temp, 5], " °C", (v) => {
@@ -670,9 +679,39 @@ SIMS["same-atoms-two-ways"] = {
 
 /* the-very-small.nucleus: alpha, beta and gamma rays meet paper, aluminium and lead */
 const M3_RAYS = [
-  { name: "alpha", what: "2 protons, 2 neutrons", y: 1.5, color: 0xff5a4d, r: 0.17, n: 5, speed: 0.12, stopsAt: 1 },
-  { name: "beta", what: "a fast electron", y: 0, color: 0x5aa9ff, r: 0.09, n: 8, speed: 0.3, stopsAt: 2 },
-  { name: "gamma", what: "high-energy light", y: -1.5, color: 0xffe14a, r: 0.06, n: 40, speed: 0.5, stopsAt: 9 },
+  {
+    name: "alpha",
+    colorName: "red",
+    what: "helium nucleus",
+    y: 1.5,
+    color: 0xff5a4d,
+    r: 0.17,
+    n: 5,
+    speed: 0.12,
+    stopsAt: 1,
+  },
+  {
+    name: "beta",
+    colorName: "blue",
+    what: "fast electron",
+    y: 0,
+    color: 0x5aa9ff,
+    r: 0.09,
+    n: 8,
+    speed: 0.3,
+    stopsAt: 2,
+  },
+  {
+    name: "gamma",
+    colorName: "yellow",
+    what: "strong light",
+    y: -1.5,
+    color: 0xffe14a,
+    r: 0.06,
+    n: 40,
+    speed: 0.5,
+    stopsAt: 9,
+  },
 ];
 const M3_BARRIERS = [
   { name: "nothing in the way", thick: 0 },
@@ -683,16 +722,16 @@ const M3_BARRIERS = [
 SIMS["three-rays-stopper"] = {
   title: "Alpha, beta, gamma: what stops each ray",
   run(S) {
+    const tag = m3Look(S, [0, 0.8, 13.5], [0, 0.2, 0], 6, 24);
     const { T, scene } = S,
       rays = M3_RAYS.map((ray) => ({
         ...ray,
         dots: m2Many(T, new T.SphereGeometry(1, 12, 8), new T.MeshBasicMaterial({ color: ray.color }), ray.n),
         lamp: m3Ball(T, 0.3, 0x333a48, [4.55, ray.y, 0.3]),
-        tag: S.label("", [-2.4, ray.y + 0.65, 0], 1),
+        tag: tag("", [-2.5, ray.y + 0.5, 0], 0.8),
       })),
       wall = m3Box(T, [1, 4.6, 1.6], 0xffffff, [0, 0, 0]),
-      wallTag = S.label("", [0, 2.95, 0], 0.9),
-      panel = elfPanel(S, 3, 13);
+      wallTag = tag("", [0, 3.0, 0], 0.8);
     let barrier = 1,
       names = false,
       time = 0;
@@ -702,9 +741,9 @@ SIMS["three-rays-stopper"] = {
       wall,
       ...rays.flatMap((r) => [r.dots.mesh, r.lamp]),
     );
-    S.label("source", [-4.9, -2.75, 0], 0.7);
-    S.label("counter", [4.6, -2.75, 0], 0.7);
-    m3View(S, [0, 0.8, 13.5], [0, 0.2, 0], 6, 24);
+    tag("source", [-4.9, 2.9, 0], 0.8);
+    tag("counter", [4.9, 3.0, 0], 0.8);
+    tag("green = arrived", [4.4, 2.35, 0], 0.7);
     const draw = () => {
       const b = M3_BARRIERS[barrier];
       wall.visible = barrier > 0;
@@ -722,24 +761,18 @@ SIMS["three-rays-stopper"] = {
         }
         ray.dots.done();
         ray.lamp.material.color.set(stopped ? 0x333a48 : weak ? 0x4f7a3a : 0x7dff5a);
-        ray.tag.userData.set(names ? ray.what : ray.name);
+        ray.tag.userData.set(names ? `${ray.name}: ${ray.what}` : `${ray.colorName}: ${ray.name}`);
       });
-      panel.set(
-        rays.map(
-          (ray) =>
-            `${ray.name}: ${barrier >= ray.stopsAt ? "stopped" : ray.stopsAt === 9 && barrier === 3 ? "a little gets through" : "gets through"}`,
-        ),
-      );
       S.say(
         [
-          "An unstable nucleus can throw out three kinds of ray. With nothing in the way, all three reach the counter. (In real air, alpha particles stop after a few centimetres.)",
-          "A sheet of paper stops alpha particles. They are big and strongly charged, so they hit something at once. The dead outer layer of your skin stops them too.",
-          "A few millimetres of aluminium stop beta particles as well. Gamma rays go straight on.",
-          "Thick lead stops most gamma rays, but never quite all: each extra layer only stops a share of what is left.",
+          "An unstable nucleus throws out three kinds of ray. With nothing in the way all three reach the counter. (Real alpha stops in a few cm of air.)",
+          "Paper stops alpha: big and strongly charged, it hits something at once. The dead outer layer of your skin stops it too.",
+          "A few mm of aluminium stop beta too. Gamma goes straight on.",
+          "Thick lead stops most gamma, never quite all: each layer stops only a share of what is left.",
         ][barrier] +
           (names
-            ? " Alpha and beta are particles of matter. Gamma is not: it is light, of far higher energy than the light we see."
-            : " Drawn slow and huge: this is a model."),
+            ? " Alpha is 2 protons and 2 neutrons. Gamma is light, far stronger than the light we see."
+            : " Drawn slow and huge: a model."),
       );
     };
     S.slider("Barrier", [0, 3, barrier, 1], "", (v) => {
@@ -786,6 +819,7 @@ const m3Shot = (y0, spread) => {
 SIMS["gold-foil"] = {
   title: "The hidden centre of the atom",
   run(S) {
+    const tag = m3Look(S, [0, 0, 15.5], [0, 0, 0], 6, 28, 0.12, 1.1);
     const { T, scene } = S,
       PATH = 130,
       atoms = [-2, -1, 0, 1, 2].map((n) =>
@@ -799,7 +833,9 @@ SIMS["gold-foil"] = {
       path = m2Many(T, new T.SphereGeometry(0.055, 8, 6), new T.MeshBasicMaterial({ color: 0xff6a5a }), PATH),
       flashes = m2Many(T, new T.SphereGeometry(0.09, 8, 6), new T.MeshBasicMaterial({ color: 0x9dff7a }), 200),
       gun = m3Box(T, [0.7, 0.3, 0.3], 0x8892a6, [-5.3, 0, 0]),
-      panel = elfPanel(S, 2, 15),
+      shotTag = tag("", [-2.4, -2.2, 0], 0.8),
+      centreTag = tag("", [3.1, 0.6, 0], 0.8),
+      flashTag = tag("green: flashes", [-2.6, 4.4, 0], 0.8),
       rnd = simRandom(21);
     let aim = 0.02,
       spread = false,
@@ -812,9 +848,9 @@ SIMS["gold-foil"] = {
       gun,
       lifeMesh(T, new T.TorusGeometry(5.5, 0.05, 8, 80), lifeMat(T, 0x7f8aa3, 0.7), [0, 0, 0]),
     );
-    S.label("gold atoms", [1.9, 3.6, 0], 0.9);
-    S.label("glowing screen", [3.2, -5.2, 0], 0.9);
-    m3View(S, [0, 0, 15.5], [0, 0, 0], 6, 28);
+    tag("gold atoms", [2.7, 2.6, 0], 0.8);
+    tag("glowing screen", [4.2, 4.5, 0], 0.8);
+    tag("source", [-5.3, 1, 0], 0.8);
     const draw = () => {
       const shot = m3Shot(aim, spread);
       for (let k = 0; k < PATH; k++) {
@@ -824,6 +860,9 @@ SIMS["gold-foil"] = {
       path.done();
       gun.position.y = aim;
       centres.forEach((c) => (c.visible = !spread));
+      centreTag.userData.set(spread ? "charge spread out" : "orange: tiny centre");
+      flashTag.visible = !!counts;
+      shotTag.userData.set(`red: shot turns ${Math.round(shot.turned)}°`);
       atoms.forEach((a) => (a.material.opacity = spread ? 0.45 : 0.22));
       for (let k = 0; k < 200; k++)
         flashes.put(
@@ -832,18 +871,12 @@ SIMS["gold-foil"] = {
           counts ? 1 : 0,
         );
       flashes.done();
-      panel.set(
-        counts
-          ? [`Of 200 shots: ${counts.bent} turned a lot,`, `${counts.back} of those came back`]
-          : [
-              `This shot turns ${Math.round(shot.turned)}°`,
-              spread ? "old idea: charge spread out" : "new idea: a tiny centre",
-            ],
-      );
       S.say(
-        spread
-          ? "The old idea: the atom's plus charge is spread all through it, like a soft pudding. Then every shot would pass almost straight. But in the real test a few bounced back, so this idea had to go."
-          : "Alpha particles are shot at gold atoms. Most pass almost straight: an atom is nearly all empty. Aim at the middle and the shot bounces back off something tiny, heavy and charged, the nucleus. Hans Geiger and Ernest Marsden counted the flashes in 1909. The centre is drawn far too big: really about 1 shot in 8,000 came back.",
+        counts
+          ? `Of 200 shots, ${counts.bent} turned a lot and ${counts.back} of those came back. Green dots are flashes on the screen.`
+          : spread
+            ? "The old idea: plus charge spread through the atom like a soft pudding. Every shot would pass almost straight. But a few really bounced back, so the idea had to go."
+            : "Most alpha particles pass straight: an atom is nearly empty. Aim at the middle and one bounces off the tiny, heavy nucleus (Geiger and Marsden, 1909). Centre drawn too big: really 1 in 8,000 came back.",
       );
     };
     S.slider("Aim", [-0.6, 0.6, aim, 0.005], "", (v) => {
@@ -878,6 +911,7 @@ SIMS["gold-foil"] = {
 SIMS["torch-beam"] = {
   title: "The torch beam test",
   run(S) {
+    const tag = m3Look(S, [0, 3.4, 13.5], [0, 1.5, 0], 6, 24);
     const { T, scene } = S,
       N = 130,
       rnd = simRandom(17),
@@ -904,8 +938,9 @@ SIMS["torch-beam"] = {
         new T.CircleGeometry(0.42, 24),
         new T.MeshBasicMaterial({ color: 0xfff3a6, transparent: true }),
       ),
-      kindTag = S.label("", [0, 3.9, 0], 1.5),
-      waitTag = S.label("", [0, -0.75, 1.6], 0.8);
+      kindTag = tag("", [0, 3.9, 0], 0.85),
+      bitsTag = tag("", [3.2, 0.45, 1.2], 0.8),
+      waitTag = tag("", [0, -0.6, 1.6], 0.8);
     let size = 1,
       wait = 0,
       time = 0;
@@ -931,9 +966,11 @@ SIMS["torch-beam"] = {
         [0, 1.55, 0],
       ),
     );
-    S.label("torch", [-4.5, 0.75, 0], 0.7);
-    S.label("wall", [4.8, 3.95, 0], 0.7);
-    m3View(S, [0, 3.4, 13.5], [0, 1.5, 0], 6, 24);
+    tag("torch", [-4.5, 0.75, 0], 0.8);
+    tag("light beam", [-2.4, 2.4, 0], 0.8);
+    tag("glass", [-2.1, 0.4, 1.5], 0.8);
+    tag("light spot", [4.0, 2.75, 0], 0.8);
+    tag("wall", [5.2, 3.95, 0], 0.8);
     const draw = () => {
       const kind = size < 0.67 ? 0 : size < 1.33 ? 1 : 2,
         sunk = simClamp((wait / 60) * simClamp((size - 1.15) / 0.5)), // only bits big enough sink
@@ -957,15 +994,16 @@ SIMS["torch-beam"] = {
       inside.material.opacity = 0.04 + scatter * 0.7;
       after.material.opacity = 0.1 * through;
       spot.material.opacity = 0.08 + through * 0.92;
-      kindTag.userData.set(["solution: salt water", "colloid: milky water", "suspension: muddy water"][kind]);
+      kindTag.userData.set(["solution: salt", "colloid: milk", "suspension: mud"][kind]);
+      bitsTag.userData.set(["dots: salt bits", "dots: milk drops", "dots: mud bits"][kind]);
       waitTag.userData.set(`waited ${wait} min`);
       S.say(
         [
-          "Salt has dissolved. Its bits are single ions, far too small to bounce light aside, so the beam crosses unseen and lights the wall. (The dots are drawn so you can see them. Real ones are far too small.) They never settle.",
-          "A little milk in water. The bits are tiny drops of fat: too small to see or to sink, but big enough to bounce light sideways, so the beam glows as a path. Dust in a sunbeam does the same.",
+          "Salt has dissolved: single ions, too small to bounce light aside, so the beam crosses unseen and lights the wall. Dots drawn big to see; they never settle.",
+          "A little milk: tiny fat drops, too small to sink but big enough to bounce light sideways, so the beam glows as a path. Dust in a sunbeam does the same.",
           sunk > 0.6
-            ? "The mud bits were heavy enough to sink, and the water above has cleared. Dissolved salt and milk drops do not settle like this. Very fine mud can act like a colloid: the three kinds shade into each other."
-            : "Muddy water. The bits are big enough to see and to block the light, so little reaches the wall. Now wait, and watch what they do.",
+            ? "The mud sank and the water above has cleared. Salt and milk drops never settle like this. The three kinds shade into each other."
+            : "Muddy water: big bits that block the light, so little reaches the wall. Now wait and watch what they do.",
         ][kind],
       );
     };
@@ -989,6 +1027,7 @@ SIMS["torch-beam"] = {
 SIMS["card-on-glass"] = {
   title: "The card on the upturned glass",
   run(S) {
+    const tag = m3Look(S, [0, 0.4, 13], [0, 0.2, 0], 6, 24);
     const { T, scene } = S,
       glass = new T.Group(),
       water = simShape(T, new T.CylinderGeometry(0.93, 0.93, 2.3, 32), 0x4aa3e8, [0, 1.15, 0], {
@@ -1002,8 +1041,13 @@ SIMS["card-on-glass"] = {
       weight = simArrow(S, 0x8fd0ff, 0.09),
       inPush = simArrow(S, 0xffffff, 0.09),
       around = Array.from({ length: 8 }, () => simArrow(S, 0xd5dbe8, 0.05)),
-      panel = elfPanel(S, 2, 13),
-      pushTag = S.label("air pushes", [0, 0, 0], 0.8);
+      panel = elfPanel(S, 2, 14),
+      pushTag = tag("air pushes", [0, 0, 0], 0.8),
+      cardTag = tag("card", [0, 0, 0], 0.8),
+      waterTag = tag("water", [0, 0.7, 1.3], 0.7),
+      weightTag = tag("weight", [0, -1, 1.3], 0.7),
+      holeTag = tag("hole", [0, 0, 0], 0.8),
+      inTag = tag("air in", [0, 0, 0], 0.8);
     let tip = 180,
       holed = false,
       sizes = false,
@@ -1025,8 +1069,8 @@ SIMS["card-on-glass"] = {
       const t = (k / 8) * 6.283 + 0.39;
       a.set(Math.cos(t) * 3.3, Math.sin(t) * 3.3 + 0.2, 0, -Math.cos(t) * 0.9, -Math.sin(t) * 0.9, 0);
     });
-    S.label("air pushes from every side", [0, -3.95, 0], 1.3);
-    m3View(S, [0, 0.4, 13], [0, -0.2, 0], 6, 24);
+    tag("grey: air pushes", [3.4, 4.3, 0], 0.8);
+    tag("table", [3.4, -2.6, 1.5], 0.8);
     const draw = () => {
       const a = (tip * Math.PI) / 180,
         out = [-Math.sin(a), Math.cos(a)], // the way the mouth faces
@@ -1042,26 +1086,26 @@ SIMS["card-on-glass"] = {
       airPush.set(mouth[0] + out[0] * 1.5, mouth[1] + out[1] * 1.5, 0, -out[0] * 1.35, -out[1] * 1.35, 0);
       airPush.g.visible = !open;
       pushTag.visible = !open;
-      pushTag.position.set(mouth[0] + out[0] * 1.9, mouth[1] + out[1] * 1.9, 0);
+      pushTag.position.set(mouth[0] + out[0] * 1.9 - 1.7, mouth[1] + out[1] * 1.9 - out[1] * 0.4, 0);
       weight.set(0, 0.1, 1.05, 0, -0.7, 0);
       weight.g.visible = fall < 0.5;
       inPush.set(-out[0] * 2.5, -out[1] * 2.5, 0, out[0] * 1.2, out[1] * 1.2, 0);
       inPush.g.visible = holed;
-      panel.set(
-        sizes
-          ? ["Air on the card: like about 40 kg", "The water weighs: about 1/4 kg"]
-          : open
-            ? ["Air pushes down AND up", "so the water's weight wins"]
-            : ["Air's push on the card: huge", "Water's weight (blue): small"],
-      );
+      cardTag.position.set(card.position.x + 2, card.position.y, 0);
+      waterTag.visible = weightTag.visible = fall < 0.5;
+      holeTag.visible = holed;
+      holeTag.position.set(1.2 * Math.sin(a) + 1.5, -1.2 * Math.cos(a), 0.3);
+      inTag.visible = holed;
+      inTag.position.set(-out[0] * 3.3, -out[1] * 3.3 + 0.5, 0);
+      panel.set(sizes ? ["Air on the card: like about 40 kg", "The water weighs: about 1/4 kg"] : []);
       S.say(
         open
-          ? "The hole lets air in above the water. Now air pushes down on the water as hard as it pushes up on the card. The pushes cancel, the water's own weight wins, and out it falls."
+          ? "The hole lets air in above the water, so air pushes down as hard as up on the card. The pushes cancel, the water's weight wins, and out it falls."
           : tip < 60
-            ? "A glass full to the brim, with a card on top. Air presses on everything, from every side, all the time. Now tip the glass over."
+            ? "A glass full to the brim, with a card on top. Air presses on everything, from every side. Now tip the glass over."
             : holed
-              ? "The hole lets air reach the far end of the water. Tip the glass right over and see what that does."
-              : "Tipped over, and the card stays! The air pushes on the card far harder than the water presses on it, and no air can get in behind the water to push back. Nothing sucks: it is all push. Try it over a sink.",
+              ? "The hole lets air reach the far end of the water. Tip the glass right over and see."
+              : "Tipped over, and the card stays! Air pushes the card up far harder than the water's weight pulls down, and no air gets in behind. Nothing sucks: it is all push.",
       );
     };
     S.slider("Tip the glass", [0, 180, tip, 5], "°", (v) => {
@@ -1097,6 +1141,7 @@ const m3Drop = (T, r, h, look) => {
 SIMS["candle-flame"] = {
   title: "A candle flame, cut open",
   run(S) {
+    const tag = m3Look(S, [0, 1.3, 8.6], [0, 0.4, 0], 4, 18);
     const { T, scene } = S,
       cutAt = new T.Plane(new T.Vector3(0, 0, -1), 1),
       look = (color, opacity) => ({ color, opacity, clippingPlanes: [cutAt] }),
@@ -1111,11 +1156,12 @@ SIMS["candle-flame"] = {
       puffs = Array.from({ length: 16 }, () => [rnd() * 6.3, rnd()]),
       match = new T.Group(),
       names = [
-        S.label("yellow: glowing soot", [2.2, 2.2, 0], 1),
-        S.label("blue edge: hottest", [-2.2, 1.5, 0], 1),
-        S.label("dark: wax gas", [2, 1, 0], 0.9),
+        tag("yellow: soot", [2.1, 2.4, 0], 0.85),
+        tag("blue: hottest", [-2.1, 1.7, 0], 0.85),
+        tag("dark: wax gas", [1.9, 1.0, 0], 0.85),
       ],
-      smokeTag = S.label("white smoke: wax gas", [2.2, 2.2, 0], 1);
+      smokeTag = tag("smoke: wax gas", [2.1, 2.4, 0], 0.85),
+      matchTag = tag("lit match", [1.9, 2.4, 0], 0.85);
     let cut = 0.6,
       gravity = true,
       lit = true,
@@ -1142,9 +1188,9 @@ SIMS["candle-flame"] = {
       simShape(T, new T.CylinderGeometry(0.5, 0.5, 0.03, 28), 0xffe9a8, [0, 0.01, 0], { roughness: 0.15 }),
       simRod(T, [0, 0, 0], [0, 0.5, 0], 0.035, simMat(T, 0x2b2420)),
     );
-    S.label("melted wax", [2, -0.2, 0], 0.85);
-    S.label("wick", [-1.1, 0.45, 0], 0.7);
-    m3View(S, [0, 1.3, 8.6], [0, 0.7, 0], 4, 18);
+    tag("melted wax", [1.9, 0, 0], 0.85);
+    tag("wick", [-1.0, 0.55, 0], 0.85);
+    tag("candle", [-1.9, -0.7, 0], 0.85);
     const draw = () => {
       const flame = lit && jump === 0;
       cutAt.constant = simMix(0.7, -0.03, cut);
@@ -1155,7 +1201,7 @@ SIMS["candle-flame"] = {
       names.forEach((n, k) => (n.visible = flame && (gravity || k > 0)));
       names[2].visible = flame && dark.visible;
       smokeTag.visible = !flame;
-      match.visible = jump > 0;
+      match.visible = matchTag.visible = jump > 0;
       // the smoke: a rising trail on Earth, a round puff where nothing is up or down
       puffs.forEach(([a, b], k) => {
         const u = (k + (S.calm ? 0 : (time * 0.6) % 1)) / 16,
@@ -1166,14 +1212,15 @@ SIMS["candle-flame"] = {
       });
       smoke.done();
       match.position.set(gravity ? 0.1 : 0.9, gravity ? 0.5 + 2.6 * Math.max(jump, 0.05) : 0.6, 0.1);
+      matchTag.position.set(match.position.x + 1.7, match.position.y + 0.2, 0);
       S.say(
         !lit || jump > 0
-          ? "Blown out. The white smoke is wax gas that the hot wick is still giving off. Now bring a flame near the smoke."
+          ? "Blown out. The white smoke is wax gas still coming off the hot wick. Bring a flame near the smoke."
           : relit
-            ? "The flame ran down the smoke to the wick! So the smoke is fuel: a flame burns wax gas, not solid wax. Only watch a real candle with a grown-up."
+            ? "The flame ran down the smoke to the wick! Smoke is fuel: a flame burns wax gas, not solid wax. Try a real candle only with a grown-up."
             : gravity
-              ? "Heat melts the wax, the wick soaks it up, and the heat turns it to gas (the dark middle). The gas burns where it meets air: blue at the edge, yellow above where tiny bits of soot glow. A model: a real flame has hundreds of steps."
-              : "With no gravity nothing is 'up', so the hot gas does not rise and fresh air only drifts in slowly. The flame is a small, dim, blue ball. On Earth, heavier cool air pushes the hot gas up, and that draws in fresh air.",
+              ? "Heat melts the wax, the wick soaks it up, and heat turns it to gas (dark middle). The gas burns where it meets air: blue edge, yellow soot glowing above. A model."
+              : "No gravity, so nothing is 'up': hot gas does not rise and fresh air drifts in slowly. The flame is a small, dim, blue ball. On Earth, cool air pushes hot gas up.",
       );
     };
     S.slider("Cut the flame open", [0, 1, cut, 0.05], "", (v) => {
@@ -1236,6 +1283,7 @@ const M3_TIMES = [
 SIMS["drop-waiting-time"] = {
   title: "How long does a drop stay?",
   run(S) {
+    const tag = m3Look(S, [0, 3.2, 14], [0, 1.9, 0], 7, 26, 0.2, 1.25);
     const { T, scene } = S,
       H = 3.4,
       tanks = M3_STORES.map((store, i) => {
@@ -1256,16 +1304,17 @@ SIMS["drop-waiting-time"] = {
             0,
           ]),
         );
-        S.label(store.name, [x, -0.5 - (i % 2) * 0.65, 0.8], 0.95);
-        S.label(store.wait, [x, H + 0.55 + (i % 2) * 0.75, 0], 0.9);
+        tag(store.name, [x, -0.5 - (i % 2) * 0.65, 0.8], 0.75);
+        tag(store.wait, [x, H + 0.5 + (i % 2) * 0.7, 0], 0.8);
         return { old, fresh };
       }),
-      panel = elfPanel(S, 2, 14);
+      panel = elfPanel(S, 1, 15);
     let step = 4,
       flow = 1,
       sum = false;
     scene.add(m3Box(T, [10.6, 0.2, 2.4], 0x55606f, [0, -0.1, 0]));
-    m3View(S, [0, 3.2, 14], [0, 1.9, 0], 7, 26);
+    tag("dark: old water", [7.4, 2.4, 0], 0.85);
+    tag("pale: new water", [7.4, 1.7, 0], 0.85);
     const draw = () => {
       const [label, days] = M3_TIMES[step],
         // the share of the water that has been in its store since the start, if each store were well stirred
@@ -1278,18 +1327,13 @@ SIMS["drop-waiting-time"] = {
       });
       const changed = M3_STORES.filter((_, i) => kept[i] < 0.5).map((s) => s.name),
         same = M3_STORES.filter((_, i) => kept[i] >= 0.5).map((s) => s.name);
-      panel.set([
-        `Time passed: ${label}`,
-        flow === 1 ? "Flow: as on Earth now" : `Flow × ${flow}: every wait ÷ ${flow}`,
-      ]);
+      panel.set([`${label} passed`]);
       S.say(
         sum
-          ? "Waiting time = water stored ÷ water flowing through each year. The air holds about 13 thousand cubic km of water, and about 500 thousand fall as rain and snow each year: 13 ÷ 500 of a year is about 9 days. The sea holds a hundred thousand times more, so a drop waits far longer."
-          : `Dark blue is water that has been in its store since the start. Pale blue has come in since. ${
-              changed.length
-                ? `Mostly new water after ${label}: ${list(changed)}. `
-                : `After ${label}, every store still holds mostly the same water. `
-            }${same.length ? `Still mostly the same water: ${list(same)}. ` : ""}The tanks are drawn the same size, but the sea really holds almost all the water.`,
+          ? "Wait = water stored ÷ water flowing through each year. Air holds about 13 thousand cubic km and about 500 thousand fall yearly: 13 ÷ 500 of a year, about 9 days. The sea holds far more, so a drop waits far longer."
+          : `After ${label}: mostly new water in ${changed.length ? list(changed) : "no store"}; mostly the same water in ${
+              same.length ? list(same) : "no store"
+            }. Tanks are drawn equal: the sea really holds almost all the water.`,
       );
     };
     S.slider("Time passes", [0, M3_TIMES.length - 1, step, 1], "", (v) => {
@@ -1311,6 +1355,7 @@ SIMS["drop-waiting-time"] = {
 SIMS["turning-winds"] = {
   title: "Why far-travelling winds turn",
   run(S) {
+    const tag = m3Look(S, [0, 10.5, 8.5], [0, -1.2, 0.6], 7, 26, 0.12, 1.22, 0.2);
     const { T, scene } = S,
       R = 3.8,
       TRAIL = 60,
@@ -1319,7 +1364,9 @@ SIMS["turning-winds"] = {
       trail = m2Many(T, new T.SphereGeometry(0.09, 8, 6), new T.MeshBasicMaterial({ color: 0xff8a3d }), TRAIL),
       ball = m3Ball(T, 0.22, 0xffffff, [0, 0.35, 0]),
       rider = new T.PerspectiveCamera(45, 1, 0.1, 100),
-      panel = elfPanel(S, 2, 13);
+      end = new T.Vector3(),
+      ballTag = tag("ball", [0, 1, 0], 0.85),
+      markTag = tag("orange: its mark", [0, 0.5, 0], 0.85);
     let spin = 0.3, // turns of the ground while the ball flies; + is anticlockwise seen from above
       at = 0.75,
       flying = false;
@@ -1350,12 +1397,18 @@ SIMS["turning-winds"] = {
     scene.add(ground, straight.mesh, ball);
     for (let k = 0; k < 30; k++) straight.put(k, [(k / 29) * R, 0.35, 0]);
     straight.done();
-    S.inset(rider, "Riding on the ground", [0.6, 0.03, 0.38]);
-    S.label("pole", [0, 0.95, 0], 0.7);
-    m3View(S, [0, 10.5, 8.5], [0, -1.2, 0.6], 7, 26);
+    S.inset(rider, "Riding on the ground", [0.68, 0.46, 0.3]);
+    tag("pole", [0, 0.95, 0], 0.85);
+    tag("pale dots: straight", [1.2, 0.4, -2.3], 0.85);
+    tag("half of the Earth", [-4.6, 0.3, 0.6], 0.85);
     const draw = () => {
       ground.rotation.y = spin * at * 6.283;
       ball.position.x = at * R;
+      ballTag.position.set(at * R + 0.5, 0.6, -0.9);
+      ground.updateMatrixWorld();
+      end.set(at * R * Math.cos(spin * at * 6.283), 0.12, at * R * Math.sin(spin * at * 6.283));
+      markTag.position.copy(ground.localToWorld(end)).add({ x: -0.4, y: 0.5, z: 1 });
+      markTag.visible = at > 0.1 && spin !== 0;
       // the mark on the ground: where the ball was above the ground at each earlier moment
       for (let k = 0; k < TRAIL; k++) {
         const u = (k / (TRAIL - 1)) * at,
@@ -1363,19 +1416,14 @@ SIMS["turning-winds"] = {
         trail.put(k, [u * R * Math.cos(turn), 0.12, u * R * Math.sin(turn)]);
       }
       trail.done();
-      panel.set(
-        spin === 0
-          ? ["Ground: still", "The mark is straight"]
-          : [`Turning like the ${spin > 0 ? "north" : "south"} half`, `The mark bends ${spin > 0 ? "RIGHT" : "LEFT"}`],
-      );
       S.say(
         spin === 0
-          ? "With the ground still, the ball's straight flight leaves a straight mark."
-          : `The ball flies straight (pale dots), but the ground turns under it, so its mark on the ground is a curve (orange). Nothing pushes the ball sideways. Far-travelling winds bend the same way: to the ${
+          ? "The ground is still, so the ball's straight flight leaves a straight mark."
+          : `The ball flies straight, but the ground turns under it, so its mark curves. Nothing pushes it sideways. Far winds bend the same way: ${
               spin > 0
-                ? "right in the north half. So June's wind from across the equator reaches Kerala from the south-west"
+                ? "right in the north half, so June's wind reaches Kerala from the south-west"
                 : "left in the south half"
-            }. The disc is a model of half the Earth, seen from above its pole.`,
+            }.`,
       );
     };
     S.slider("Ground spin", [-0.5, 0.5, spin, 0.05], " turn", (v) => {
@@ -1408,6 +1456,7 @@ SIMS["turning-winds"] = {
 SIMS["pacific-see-saw"] = {
   title: "The Pacific see-saw: El Niño and La Niña",
   run(S) {
+    const tag = m3Look(S, [0, 1.2, 15], [0, 0.4, 0], 7, 28, 0.15, 1.3);
     const { T, scene } = S,
       warm = new T.Mesh(new T.BufferGeometry(), simMat(T, 0xff9a52, 0.6)),
       pool = m3Ball(T, 1, 0xe5432e, [0, -0.2, 0.86]),
@@ -1422,8 +1471,11 @@ SIMS["pacific-see-saw"] = {
       }),
       wind = simArrow(S, 0xffffff, 0.1),
       rise = simArrow(S, 0x9fdcff, 0.1),
-      panel = elfPanel(S, 2, 14),
-      riseTag = S.label("cold water rises", [3.6, -3.55, 0.9], 0.9);
+      riseTag = tag("cold water rises", [2.8, -2.3, 0.9], 0.85),
+      cloudTag = tag("rain cloud", [0, 4.5, 0], 0.85),
+      warmTag = tag("warm top water", [0, -0.9, 0.9], 0.85),
+      yearTag = tag("", [-4.5, 5.3, 0], 0.9),
+      fishTag = tag("fish", [4.6, -1.3, 0.9], 0.85);
     let trade = 1,
       story = false,
       time = 0;
@@ -1440,11 +1492,10 @@ SIMS["pacific-see-saw"] = {
       m3Box(T, [1.4, 3.8, 1.8], 0x8a6b45, [-5.7, -1.2, 0]),
       m3Box(T, [1.4, 4.4, 1.8], 0x8a6b45, [5.7, -0.9, 0]),
     );
-    S.label("Indonesia", [-5.2, 1.2, 0], 0.8);
-    S.label("Peru", [5.5, 1.75, 0], 0.8);
-    S.label("trade winds", [3.3, 0.9, 0], 0.85);
-    S.label("west", [-4.2, -3.55, 0.9], 0.7);
-    m3View(S, [0, 1.2, 15], [0, 0.2, 0], 7, 28);
+    tag("Indonesia (west)", [-4.9, 1.3, 0], 0.85);
+    tag("Peru (east)", [6.6, 3.1, 0], 0.85);
+    tag("trade winds", [2.0, 2.1, 0], 0.85);
+    tag("cold deep water", [-2.9, -2.4, 0.9], 0.85);
     const draw = () => {
       const west = 1 + 0.5 * trade, // how deep the warm layer is at each end
         east = 1 - 0.4 * trade,
@@ -1458,6 +1509,9 @@ SIMS["pacific-see-saw"] = {
       pool.position.x = poolX;
       pool.scale.set(1.5, 0.28, 0.1);
       cloud.position.set(poolX, 3.3, 0);
+      cloudTag.position.set(poolX > 0 ? poolX - 3.1 : poolX + 3.1, 3.7, 0);
+      warmTag.position.set(poolX + 0.4, -0.95, 0.9);
+      fishTag.visible = trade >= 0.3;
       drops.forEach(([x, y, z], k) =>
         rain.put(k, [poolX + x, 0.2 + ((y + time * 0.8) % 1) * 2.7, z], [0.035, 0.15, 0.035]),
       );
@@ -1466,21 +1520,15 @@ SIMS["pacific-see-saw"] = {
       rise.set(4.5, -2.8, 0.9, 0, 0.3 + trade * 1.1, 0);
       rise.g.visible = riseTag.visible = trade >= 0.6;
       fishes.forEach((f, k) => (f.visible = k < Math.round(trade * 3.4)));
-      panel.set(
-        trade < 0.6
-          ? ["El Niño: weak winds", "India: rain often weaker"]
-          : trade > 1.4
-            ? ["La Niña: strong winds", "India: often good rain"]
-            : ["A usual year", "India: rain about normal"],
-      );
+      yearTag.userData.set(trade < 0.6 ? "El Niño year" : trade > 1.4 ? "La Niña year" : "A usual year");
       S.say(
         story
-          ? "Fishers of Peru named El Niño: in some years, around Christmas, the sea turned warm and their fishes vanished. In the 1920s Gilbert Walker, searching in India for the cause of failed monsoons, found that air pressure rocks like a see-saw across this ocean. The two turned out to be one thing."
+          ? "Peru's fishers named El Niño: some Christmases the sea turned warm and their fish vanished. In the 1920s Gilbert Walker, hunting in India for why monsoons fail, found air pressure see-sawing across this ocean."
           : trade < 0.6
-            ? "El Niño: the winds have gone weak and the warm water (orange) sloshes back east. The rain goes with it, and off Peru the cold water stops rising. Far away, India's monsoon is often weaker in such years, but not always: in 1997, a very strong El Niño, India's rain was normal."
+            ? "El Niño: weak winds let the warm water (orange) slosh back east and the rain follows. Off Peru the cold water stops rising. India's monsoon is often weaker, but not always: 1997 was normal."
             : trade > 1.4
-              ? "La Niña: stronger winds pile even more warm water in the west and pull up more cold water in the east. In these years India often gets good monsoon rain."
-              : "The Pacific Ocean along the equator. Steady trade winds blow the sun-warmed top water west, where it piles up deep and warm (red) and rain falls. Off Peru, cold water full of food rises, and fishes thrive. Drawn far too deep and short: the warm layer is thin.",
+              ? "La Niña: stronger winds pile more warm water in the west and pull up more cold water in the east. India often gets good monsoon rain."
+              : "Steady trade winds push the sun-warmed top water west, where it piles up warm (orange) and rain falls. Off Peru, cold food-rich water rises. Drawn far too deep: the warm layer is thin.",
       );
     };
     S.slider("Trade winds", [0.2, 1.8, trade, 0.1], "", (v) => {

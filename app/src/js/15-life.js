@@ -34,7 +34,7 @@ function searchInterest(q) {
     return;
   addInterest(q);
   save();
-  toast(`“${q}” is now one of ${S.child || "their"} interests`, 3500);
+  toast(`“${q}” is now one of ${S.child ? S.child + "'s" : "their"} interests`, 3500);
 }
 // the box to type a new interest in
 const intAddRow = () =>
@@ -47,53 +47,80 @@ const intBox = () =>
         `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
     )
     .join("")}</span>${intAddRow()}${lensChips()}${matchAfter("int")}</div>`;
+// the units an interest links to: for one on our list, the three tagged science units nearest the child's level
+function intLinks(t) {
+  const L = lifeGuess(t).links,
+    sci = (k) => k.startsWith("unit|sci.");
+  if (!DATA.interests?.[t]) return L;
+  const near = ixUnits(t)
+    .map((id) => "unit|" + id)
+    .filter(sci)
+    .slice(0, 3);
+  return [...near.map((k) => ({ k, why: L.find((l) => l.k === k)?.why || "" })), ...L.filter((l) => !sci(l.k))];
+}
 // an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
   if (!t || intSt().some((x) => x.t.toLowerCase() === t.toLowerCase())) return;
-  const x = { id: newId(), t, date: today, links: lifeGuess(t).links, queued: [] };
+  const x = { id: newId(), t, date: today, links: intLinks(t), queued: [] };
   intSt().push(x);
   intQueue(x);
   return x;
 }
-// the interest's topics not yet in Up next go in, spread out; lead 0 puts newly written ones in the first slot
-function intQueue(x, lead = 2) {
+// the interest's topics not yet in the plan go in, spread through it (intLeads)
+function intQueue(x) {
   const L = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
     msg = qLinked(
       L.map((l) => lifeTarget(l.k).u),
-      lead,
+      true,
     );
   x.queued = [...x.queued, ...L.map((l) => l.k)];
   return L.length ? msg : "";
 }
-// an interest taken away takes its lessons with it: those not begun, and not there for another interest or something they did
-function dropInterest(x) {
-  S.interests = intSt().filter((y) => y !== x);
-  const keep = new Set([...intSt(), ...lifeSt()].flatMap((y) => y.queued || [])),
-    gone = new Set(x.queued.map((k) => lifeTarget(k).u?.k).filter((k) => k && !keep.has(k) && statusOf(k) === "none")),
+// takes an interest's lessons out of the plan: those not begun, and not there for another interest, something they did, a goal
+// or because the family chose them
+function intUnqueue(ks) {
+  const keep = new Set([
+      ...[...intSt(), ...lifeSt()].flatMap((y) => y.queued || []),
+      ...(S.goals?.learn?.ks || []),
+      ...(S.chosen || []),
+    ]),
+    gone = new Set(ks.map((k) => lifeTarget(k).u?.k).filter((k) => k && !keep.has(k) && statusOf(k) === "none")),
     out = (o) => Object.fromEntries(Object.entries(o || {}).map(([s, L]) => [s, L.filter((k) => !gone.has(k))]));
   S.next = out(S.next);
   S.extra = out(S.extra);
 }
-// a unit written after an interest was added joins it, and goes into Up next ahead of the usual spread. The first time, only
-// interests the family already queued are filled in
+function dropInterest(x) {
+  S.interests = intSt().filter((y) => y !== x);
+  intUnqueue(x.queued);
+}
+// when units are written or the child's level changes, each interest's links are found again: new ones go into Up next ahead of
+// the usual spread, and those that no longer fit leave it. The first time, only interests the family already queued are filled in
 function intSync() {
-  const stamp = Object.keys(DATA.units || {}).length + ":" + DATA.items.length;
+  const stamp = [Object.keys(DATA.units || {}).length, DATA.items.length, S?.levels?.sci || 3].join(":");
   if (!S?.setup || S.intStamp === stamp) return;
   const had = !!S.intStamp,
-    fresh = [];
+    fresh = [],
+    gone = [];
   S.intStamp = stamp;
   intSt().forEach((x) => {
-    const more = lifeGuess(x.t).links.filter((l) => !x.links.some((y) => y.k === l.k));
-    if (!more.length) return;
-    x.links = [...x.links, ...more];
-    if (had || x.queued.length) {
-      intQueue(x, 0);
-      fresh.push(x.t);
-    }
+    const L = intLinks(x.t),
+      has = (k) => L.some((l) => l.k === k),
+      more = L.some((l) => !x.links.some((y) => y.k === l.k)),
+      fill = more && (had || x.queued.length);
+    gone.push(...x.queued.filter((k) => !has(k)));
+    x.queued = x.queued.filter(has);
+    x.links = L;
+    if (fill) fresh.push(x);
   });
+  intUnqueue(gone);
+  fresh.forEach(intQueue);
   save();
-  if (fresh.length) toast(`New topics for ${fresh.join(", ")} are in Up next`, 5000);
+  if (fresh.length)
+    toast(
+      `New topics for ${fresh.length > 3 ? "their interests" : fresh.map((x) => x.t).join(", ")} are in Up next`,
+      5000,
+    );
 }
 const lifeBy = (id) => lifeSt().find((m) => m.id === id);
 // the topics a moment can link to: every DeepKids unit, and the maths, English, Hindi and social topic tags
@@ -344,7 +371,7 @@ function interestView() {
        ? `<p class="sm">${x.queued.length ? "These are in Up next, spread through the plan so the usual lessons carry on between them." : "These topics follow from it."}</p><div class="card lifelinks">${T.map(
            (t) => {
              const d = t.u && x.queued.includes(t.l.k) ? schedule(t.u.subj, 90).find((z) => z.u.k === t.u.k)?.date : "";
-             return `<div class="lifelink"><div>${lifeOpen(t)} <span class="xs muted">${esc(lifeSubj(t.l.k))}${d ? " · " + (d === today ? "today" : esc(fmt(d))) : ""}</span>${t.l.why ? `<p class="sm">${esc(t.l.why)}</p>` : ""}</div></div>`;
+             return `<div class="lifelink"><div>${lifeOpen(t)} ${t.u?.board === "unit" ? highTag(t.u.c.unit) : ""} <span class="xs muted">${esc(lifeSubj(t.l.k))}${d ? " · " + (d === today ? "today" : esc(fmt(d))) : ""}</span>${t.l.why ? `<p class="sm">${esc(t.l.why)}</p>` : ""}</div></div>`;
            },
          ).join("")}</div>`
        : `<p class="sm muted">We have no topic for this yet. It is kept, and when we write one, it goes into Up next on its own.</p>`

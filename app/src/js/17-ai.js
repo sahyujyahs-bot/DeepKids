@@ -445,7 +445,8 @@ function readOnPhone(text) {
       .filter((t) => t.length > 2),
     items = [],
     asks = [],
-    left = [];
+    left = [],
+    miss = [];
   parts.forEach((t) => {
     const I = t.match(INTEREST);
     if (I && !/\b\d|(mon|tue|wed|thu|fri|sat|sun)[a-z]*\b/i.test(t)) {
@@ -453,14 +454,15 @@ function readOnPhone(text) {
       return;
     }
     const R = localParse(t);
-    if (!R.items.length) return left.push(t);
+    miss.push(...R.miss);
+    if (!R.items.length) return R.miss.length || left.push(t);
     R.asks.forEach((a) => asks.push({ ...a, i: a.i + items.length }));
     items.push(...R.items);
   });
   const nameRe = nm ? new RegExp(`^${nm}('s)?\\s+`, "i") : null;
   for (let i = 0; i < items.length; i++) {
     const x = items[i];
-    if (x.type === "interest") continue;
+    if (x.type === "interest" || x.id || ["off", "did"].includes(x.type)) continue;
     const was = x.title;
     x.title = x.title
       .replace(nameRe || /^\b$/, "")
@@ -496,7 +498,7 @@ function readOnPhone(text) {
         if (asks[k].i === i && /which days/i.test(asks[k].q)) asks.splice(k, 1);
     }
   }
-  return { items, asks, left };
+  return { items, asks, left, miss };
 }
 function localDump(text) {
   const D_ = (ui.dump = ui.dump || {});
@@ -507,8 +509,10 @@ function localDump(text) {
     save();
   }
   D_.needAI = hard;
+  D_.err = R.miss.length
+    ? `${R.miss.join(" and ")} ${R.miss.length > 1 ? "are" : "is"} not in your plan, so there is nothing to change. Check the name under Plans added.`
+    : "";
   if (!R.items.length) {
-    D_.err = "";
     D_.items = D_.items || null;
     sfx("tap");
     render();

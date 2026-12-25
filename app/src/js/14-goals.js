@@ -377,7 +377,7 @@ const goalDraft = (kind) => ({ kind, ks: [], no: [], days: [], name: "", q: "" }
 const goalStep = (n, of) => `<p class="xs muted">Step ${n} of ${of}</p>`;
 const goalTick = (u) => {
   const on = ui.goal.ks.includes(u.k);
-  return `<button class="plain gtick" data-act="goaltick" data-k="${esc(u.k)}" aria-pressed="${on}"><i>${on ? "✓" : ""}</i><span>${esc(chT(u))}${u.level === S.levels[u.subj] ? "" : `<small>Class ${u.level}</small>`}</span><small>${goalCount(sessionsLeft(u).length, "day")}</small></button>`;
+  return `<button class="plain gtick" data-act="goaltick" data-k="${esc(u.k)}" aria-pressed="${on}"><i>${on ? "✓" : ""}</i><span>${esc(chT(u))}${u.level === S.levels[u.subj] ? "" : `<small>${lvlOf(u)}</small>`}</span><small>${goalCount(sessionsLeft(u).length, "day")}</small></button>`;
 };
 const goalList = () =>
   `<div class="qlist" data-ty="goal">${ui.goal.ks
@@ -415,7 +415,7 @@ function goalPick(wide) {
             const mine = T.filter((x) => x[0] === s),
               shown = all ? mine : mine.slice(0, wide ? 12 : TOPICS_FIRST);
             return mine.length
-              ? `<section class="sec"><h3>Class ${S.levels[s]} ${esc(SUBJ[s])}</h3><div class="topicgrid">${shown.map(tile).join("")}</div>${mine.length > shown.length ? `<button class="btn soft sm self-start" data-act="goaltopics">Show all ${mine.length} topics</button>` : ""}</section>`
+              ? `<section class="sec"><h3>${esc(levelSay(s))} ${esc(SUBJ[s])}</h3><div class="topicgrid">${shown.map(tile).join("")}</div>${mine.length > shown.length ? `<button class="btn soft sm self-start" data-act="goaltopics">Show all ${mine.length} topics</button>` : ""}</section>`
               : "";
           })
           .join("");

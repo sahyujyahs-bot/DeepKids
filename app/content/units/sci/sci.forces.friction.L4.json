@@ -2597,7 +2597,7 @@
    "why_maths": "Multiplying force by distance tells you how much energy friction costs on a journey."
   },
   {
-   "problem": "In an ideal Wrap the Thread test, the clips needed to hold a bottle are: 216 for half a turn, 36 for one turn, 6 for two turns and 1 for three turns. What rule connects the numbers, and what would four turns need?",
+   "problem": "In an ideal Wrap the Thread test, the clips needed to hold a bottle are: 216 with no turn at all, 36 for one turn, 6 for two turns and 1 for three turns. What rule connects the numbers, and what would four turns need?",
    "answer": "Divide by 6 each time. Four turns need a sixth of a clip, which is almost nothing.",
    "explain": "216 divided by 6 is 36. 36 divided by 6 is 6. 6 divided by 6 is 1. So the rule is to divide by 6. The next number is 1 divided by 6, which is a sixth of a clip. In real life, the empty bag alone would hold the bottle.",
    "math_unit": "math.patterns.number-patterns.L4",

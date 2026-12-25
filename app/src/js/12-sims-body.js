@@ -220,9 +220,11 @@ SIMS["heart-pump"] = {
     soft(BODY, [1.5, 0.35, 0.5], 0xe3b48f);
     S.label("Right lung", [-2.45, 2.35, 0], 0.55);
     S.label("Left lung", [2.45, 2.35, 0], 0.55);
-    S.label("Body", [0.2, -3.25, 0], 0.55);
-    S.label("Head, arms", [-0.5, 3.1, 0], 0.55);
-    const sound = S.label("", [2.2, -2.0, 0.5], 0.9);
+    S.label("Body", [0.2, -3.0, 0], 0.55);
+    S.label("Head, arms", [-1.3, 3.3, 0], 0.55);
+    const sound = S.label("", [2.2, -2.0, 0.5], 0.9),
+      lowName = natName(S, "Dark red: low oxygen", [-3.5, -2.9, 0], 0.45),
+      fullName = natName(S, "Bright red: has oxygen", [3.5, -2.9, 0], 0.45);
 
     // THE BLOOD'S JOURNEY: each dot follows one route and waits at a valve that is shut
     const route = (list, inAt, outAt) => {
@@ -328,20 +330,14 @@ SIMS["heart-pump"] = {
             ? "like when you walk fast or play gently"
             : "like when you run hard",
       idle = () =>
-        `${auto ? `Beating ${bpm} times a minute, ${like()}.` : "Tap One beat: the two top rooms squeeze first, then the two bottom rooms."} ` +
-        "Darker red blood, low in oxygen, comes from the body to the heart's right side and is pumped to the lungs. " +
-        "It comes back bright red, full of oxygen, to the left side, which pumps it to the whole body. " +
-        (cut ? "Cut open, you can see the valves: flap doors that open one way and snap shut, lub-dub. " : "") +
-        "You are facing this heart, so its right side is on your left. " +
-        (book
-          ? "Books often paint blood that is low in oxygen blue, to tell the two apart. Real blood is never blue. "
-          : "Blood is always red, never blue. ") +
-        "The lungs and the body are drawn tiny and close; a real trip round takes about a minute.",
+        `${auto ? `Beating ${bpm} times a minute, ${like()}.` : "Tap One beat: the top rooms squeeze first, then the bottom ones."} Dark red blood (low in oxygen) is pumped to the lungs from the right side; bright red blood (full of oxygen) is pumped round the body from the left.${cut ? " Valves are flap doors that open one way: lub-dub." : ""} ${book ? "Books paint low-oxygen blood blue; real blood is never blue." : "Blood is never blue."}`,
       paint = () => {
         [0, 1].forEach((k) => {
           for (const m of bloodMats[k]) m.color.set((book ? BOOK : REAL)[k]);
           flocks[k].dots.mat.color.set((book ? DOTS_BOOK : DOTS_REAL)[k]);
         });
+        lowName.userData.set(book ? "Blue dots: low oxygen" : "Dark red: low oxygen");
+        fullName.userData.set(book ? "Red dots: has oxygen" : "Bright red: has oxygen");
         viewer?.refresh();
       },
       INSIDE = ["valves", "wall"],
@@ -414,12 +410,12 @@ SIMS["heart-pump"] = {
           name: "Aorta",
           job: "The biggest artery. It rises from the left ventricle, arches over the heart and carries bright red blood out to every part of the body.",
           objs: aorta,
-          at: [1.1, 2.65, -0.4],
+          at: [1.2, 2.95, -0.4],
         },
       ];
 
-    camera.position.set(0.9, 0.4, 8.6);
-    S.orbit.target.set(0, -0.15, 0);
+    camera.position.set(1.1, -1.3, 14);
+    S.orbit.target.set(0, -1.7, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 18;
 
@@ -448,6 +444,8 @@ SIMS["heart-pump"] = {
     });
     viewer = labelledViewer(S, parts, idle);
     viewer.only(parts.map((p) => p.id).filter((id) => !INSIDE.includes(id)));
+    S.scene.children.filter((o) => o.userData.set).forEach((tag) => natFit(tag, 14 * 1.1)); // sized for this view
+    paint();
     flow(0, ...pose(1));
 
     S.frame((dt) => {
@@ -672,14 +670,13 @@ SIMS["chest-bellows"] = {
       },
       idle = () =>
         (dir > 0
-          ? "Breathing in. The diaphragm tightens, flattens and moves down, and small muscles lift the ribs up and out. The chest is bigger now, so the air inside has more room and presses less. The air outside presses harder, and it is pushed in. Lungs have no muscle to open themselves: you do not suck air in, you make room. "
-          : "Breathing out. The muscles relax. The diaphragm rises back into a dome and the ribs drop. The chest is smaller, so the air inside is squeezed and pushed out. ") +
+          ? "Breathing in: the diaphragm flattens and moves down, and the ribs lift up and out. The chest is bigger, so air is pushed in. Lungs cannot open themselves: you make room."
+          : "Breathing out: the muscles relax. The diaphragm rises into a dome, the ribs drop, and air is squeezed out.") +
         (!showBottle
-          ? ""
+          ? " Drag the diaphragm to try. Drawn simply."
           : hole
-            ? "With a hole in the bottle, air comes in through the hole instead, so the balloon stays flat however hard you pull. "
-            : "In the bottle, pull the sheet down and the balloon fills, though nobody blows into it. The bottle has no ribs that move. ") +
-        "Drag the diaphragm to try. Drawn simply: real lungs fill the chest right up to the ribs.",
+            ? " With a hole in the bottle, air comes in by the hole, so the balloon stays flat."
+            : " In the bottle, pull the sheet down and the balloon fills, though nobody blows."),
       tell = () => {
         const key = `${dir}${showBottle}${hole}`;
         if (key === said) return;
@@ -692,8 +689,9 @@ SIMS["chest-bellows"] = {
         holeDot.visible = hole;
         for (const t of bottleTags) t.visible = showBottle;
         holeTag.visible = showBottle && hole;
-        camera.position.set(showBottle ? 2.9 : 1.3, 1.3, showBottle ? 10.2 : 7.6);
+        camera.position.set(showBottle ? 2.9 : 1.3, 1.3, showBottle ? 13.8 : 10.4);
         S.orbit.target.set(showBottle ? 2.1 : 0, 0.85, 0);
+        natLift(S);
         pose();
         tell();
       },
@@ -724,7 +722,7 @@ SIMS["chest-bellows"] = {
           name: "Windpipe",
           job: "The tube that carries air down from the nose and mouth. Rings of firm, bendy cartilage hold it open. It splits into two tubes, one for each lung.",
           objs: windpipe,
-          at: [1.25, 2.9, -0.25],
+          at: [1.7, 2.8, -0.25],
         },
         {
           id: "breastbone",
@@ -785,6 +783,7 @@ SIMS["chest-bellows"] = {
       else view();
     });
     viewer = labelledViewer(S, parts, idle);
+    view();
     if (!auto) goal = depth;
 
     // pull the diaphragm (or the bottle's sheet) down and up with a finger
@@ -965,7 +964,9 @@ SIMS["food-journey"] = {
         S.label("Large", [X0 + 7.25, FLOOR + 0.6, 0.3], 0.6),
         S.label("Grown-up 1.6 m", [PX, FLOOR + 1.9, -0.8], 0.55),
       ],
-      clockTag = S.label("", [0, 0, 0], 0.7);
+      clockTag = S.label("", [0, 0, 0], 0.7),
+      foodName = S.label("Yellow: digested food", [3.2, -0.3, 0.3], 0.5),
+      waterName = S.label("Blue: water", [3.2, -0.8, 0.3], 0.5);
 
     // THE STATIONS: where the food is for each part of the slider (0 to 100), the path there, the real length in
     // metres from the top of the food pipe, and the hours on the clock at the start of the station
@@ -980,7 +981,7 @@ SIMS["food-journey"] = {
           ]),
           m: [-0.12, -0.12],
           hrs: 0,
-          say: "Mouth. Teeth cut and grind the bite. Saliva wets it and starts to turn starch into sugar. The tongue rolls it into a soft ball, ready to swallow.",
+          say: "Mouth. Teeth grind the bite, and saliva wets it and starts turning starch into sugar.",
         },
         {
           id: "pipe",
@@ -988,7 +989,7 @@ SIMS["food-journey"] = {
           path: pipe.userData.curve,
           m: [0, 0.25],
           hrs: 0.02,
-          say: "Food pipe, about 25 centimetres long. Rings of muscle squeeze behind the ball of food and push it down in less than 10 seconds. It is pushed, not dropped: you could swallow with your head down.",
+          say: "Food pipe, about 25 cm long. Rings of muscle squeeze the food down in under 10 seconds. It is pushed, not dropped.",
         },
         {
           id: "stomach",
@@ -996,7 +997,7 @@ SIMS["food-journey"] = {
           path: stomachPath,
           m: [0.25, 0.5],
           hrs: 0.03,
-          say: "Stomach. A stretchy bag of muscle that stores the meal and churns it with acid for 2 to 4 hours. The acid kills many microbes. The stomach lets the food out a little at a time. Only a small part of digestion happens here.",
+          say: "Stomach. A stretchy muscle bag churns the meal with acid for 2 to 4 hours. The acid kills many microbes.",
         },
         {
           id: "small",
@@ -1004,7 +1005,7 @@ SIMS["food-journey"] = {
           path: small.userData.curve,
           m: [0.5, 6.5],
           hrs: 3,
-          say: "Small intestine, for 3 to 5 hours. Most digestion happens here, with bile from the liver and juices from the pancreas. The yellow dots are digested food and the blue dots are water. They pass through the wall into the blood, which carries them first to the liver.",
+          say: "Small intestine, 3 to 5 hours. Most digestion happens here. Digested food and water pass into the blood, which goes first to the liver.",
         },
         {
           id: "large",
@@ -1012,7 +1013,7 @@ SIMS["food-journey"] = {
           path: large[0].userData.curve,
           m: [6.5, 8],
           hrs: 7,
-          say: "Large intestine, wider and shorter. It takes back water (the blue dots) and is home to trillions of bacteria, who feed on the fibre we cannot digest. The leftovers stay here for 1 to 2 days.",
+          say: "Large intestine. It takes back water. Trillions of bacteria live here and feed on fibre we cannot digest. Leftovers stay 1 to 2 days.",
         },
         {
           id: "out",
@@ -1023,7 +1024,7 @@ SIMS["food-journey"] = {
           ]),
           m: [8, 8.25],
           hrs: 40,
-          say: "The leftovers, called faeces or poo, leave the body 1 to 3 days after the bite. About three quarters is water. Much of the rest is bacteria and fibre.",
+          say: "Leftovers (faeces, or poo) leave 1 to 3 days after the bite. About three quarters is water.",
         },
       ],
       END_HRS = 48,
@@ -1079,8 +1080,8 @@ SIMS["food-journey"] = {
       idle = () =>
         where().st.say +
         (unrolled
-          ? " Here the tube is unrolled to its true length beside a grown-up: about 8 metres, and three quarters of that is small intestine. It is drawn thicker than true. Muscles keep it pulled shorter in a living person, lengths differ from person to person, and a child's tube is shorter."
-          : " The coils are drawn far shorter and tidier than they are: tap Unroll to see the true length."),
+          ? " Unrolled to true length beside a grown-up: about 8 metres, three quarters of it small intestine. A child's is shorter."
+          : " Coils drawn shorter and tidier than real: tap Unroll for the true length."),
       place = () => {
         const { i, st, k } = where(),
           size = (unrolled ? 0.16 : 0.18) * [1.05, 0.9, 1, 1 - 0.4 * k, 0.6, 0.6][i],
@@ -1090,7 +1091,7 @@ SIMS["food-journey"] = {
         bolus.position.copy(at);
         bolus.scale.setScalar(size);
         bolus.material.color.lerpColors(FOOD[i], FOOD[Math.min(i + 1, 5)], k);
-        clockTag.position.set(...(unrolled ? [0, 1.5, 0] : [1.9, 2.9, 0]));
+        clockTag.position.set(...(unrolled ? [0, 1.5, 0] : [4.0, 3.2, 0]));
         clockTag.userData.set(clockText(st.hrs + ((next ? next.hrs : END_HRS) - st.hrs) * k));
         // what goes into the blood: digested food and water from the small intestine, water from the large intestine
         const nFood = st.id === "small" ? NF : 0,
@@ -1109,6 +1110,8 @@ SIMS["food-journey"] = {
         });
         foodDots.show(nFood);
         waterDots.show(nWater);
+        foodName.visible = nFood > 0;
+        waterName.visible = nWater > 0;
         if (st.id + unrolled !== said) {
           said = st.id + unrolled;
           viewer?.refresh();
@@ -1120,7 +1123,7 @@ SIMS["food-journey"] = {
           name: "Mouth",
           job: "Teeth break the food into small pieces and saliva wets it. Your mouth makes about a litre of saliva every day.",
           objs: mouth,
-          at: [-0.95, 2.85, 0.4],
+          at: [-0.9, 3.3, 0.4],
         },
         {
           id: "pipe",
@@ -1134,7 +1137,7 @@ SIMS["food-journey"] = {
           name: "Stomach",
           job: "A stretchy bag of muscle, below the ribs on the left. It stores food, churns it and mixes it with acid. A coat of slippery mucus keeps the acid off its own wall.",
           objs: stomach,
-          at: [1.9, 1.25, 0.3],
+          at: [2.3, 1.25, 0.3],
         },
         {
           id: "small",
@@ -1155,7 +1158,7 @@ SIMS["food-journey"] = {
           name: "Liver",
           job: "Makes bile, a yellow-green liquid that breaks fat into tiny droplets, as dish soap does on a greasy plate. The small green bag under it, the gall bladder, stores the bile. Food never passes through the liver; blood carrying digested food does.",
           objs: liver,
-          at: [-1.75, 2.05, 0.3],
+          at: [-2.1, 1.9, 0.3],
         },
         {
           id: "pancreas",
@@ -1177,8 +1180,9 @@ SIMS["food-journey"] = {
         straight.visible = unrolled;
         for (const t of straightTags) t.visible = unrolled;
         viewer?.only(unrolled ? [] : parts.map((p) => p.id));
-        camera.position.set(...(unrolled ? [0, 0.3, 8.1] : [0.6, 0.2, 9.0]));
-        S.orbit.target.set(0, unrolled ? -0.75 : -0.2, 0);
+        camera.position.set(...(unrolled ? [0, 0.3, 10.2] : [0.6, 0.2, 12.6]));
+        S.orbit.target.set(0, unrolled ? -0.75 : -1.0, 0);
+        natLift(S);
         place();
       };
 

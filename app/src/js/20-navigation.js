@@ -259,7 +259,7 @@ const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
 function pageView() {
   const v = sheetViews()[ui.sheet.mode](),
     t = document.getElementById("sheetTitle").textContent;
-  return `<section class="sec pagetop pagehead"><div class="sech">${t ? `<h1>${esc(t)}</h1>` : ""}<button class="readbtn" data-act="readnow" aria-label="Read this page aloud">🔊</button>${sheetLikeKey() ? likeBtn(sheetLikeKey(), t, "inkheart") : ""}</div></section>${v}`;
+  return `<section class="sec pagetop pagehead"><div class="sech">${t ? `<h1>${esc(t)}</h1>` : ""}<button class="readbtn" data-act="readnow" aria-label="Read this page aloud">🔊</button>${sheetLikeKey() ? likeBtn(sheetLikeKey(), t, "inkheart") : ""}${sheetShareKey() ? shareBtn(sheetShareKey(), t) : ""}</div></section>${v}`;
 }
 function openSheet(o) {
   track("Sheet: " + o.mode);
@@ -303,7 +303,7 @@ const sheetViews = () => ({
   knows: knowsView,
   goal: goalView,
   player: playerView,
-  chapter: chapterView,
+  chapter: () => `<div class="col">${chapterView()}</div>`, // a page has no gap of its own between its parts
   ws: wsView,
   todo: todoView,
   folder: folderView,
@@ -415,8 +415,10 @@ function drawAll() {
   subjTrim();
   const main = document.getElementById("main");
   if (partsWait(main, render)) return;
+  pathSync();
   intSync();
   crossTrack();
+  levelUp();
   const place = scrollSnap(main);
   renderMain();
   scrollBack(main, place);

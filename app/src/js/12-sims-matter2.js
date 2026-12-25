@@ -44,27 +44,15 @@ const m2Clamp = (v, lo = 0, hi = 1) => Math.max(lo, Math.min(hi, v));
 
 /* changes.kitchen-science: one cell at the cut face of an apple. Cutting mixes what the cell kept apart. */
 const M2_APPLE = [
-  {
-    name: "Plain",
-    rate: 1,
-    says: "The enzyme joins oxygen from the air to the phenols. The changed phenols link into brown chains.",
-  },
+  { name: "Plain", rate: 1, says: "The enzyme joins oxygen to the phenols, and they link into brown chains." },
   {
     name: "Lemon",
     rate: 0.06,
-    says: "Sour lemon juice slows the enzyme, and the vitamin C in the juice turns changed phenols back. The slice stays pale for much longer.",
+    says: "Lemon juice slows the enzyme and its vitamin C undoes the change, so the slice stays pale.",
   },
-  {
-    name: "Boiled",
-    rate: 0,
-    says: "Two minutes in boiling water spoil the enzyme's shape (grey here). With no working enzyme, no brown is made.",
-  },
+  { name: "Boiled", rate: 0, says: "Boiling spoils the enzyme's shape (grey), so no brown is made." },
   { name: "Fridge", rate: 0.4, says: "Cold slows every enzyme, so the brown comes slowly." },
-  {
-    name: "In water",
-    rate: 0.05,
-    says: "Under water very little oxygen reaches the cut, so little brown is made. Cooks drop cut brinjal into water for this.",
-  },
+  { name: "In water", rate: 0.05, says: "Under water little oxygen reaches the cut, so little brown is made." },
 ];
 SIMS["cut-apple-brown"] = {
   title: "Why a cut apple turns brown",
@@ -87,10 +75,13 @@ SIMS["cut-apple-brown"] = {
       flesh = new T.MeshStandardMaterial({ color: 0xfff3cf, roughness: 0.8 }),
       slice = new T.Group(),
       names = {
-        phenol: S.label("phenols", [-1.7, 0.75, 0.6], 0.5),
-        enzyme: S.label("enzyme", [1.7, 0.6, 0.6], 0.5),
-        oxygen: S.label("oxygen in the air", [1.2, 2.95, 0], 0.75),
-        brown: S.label("brown chains", [0, -2.75, 0.6], 0.5),
+        phenol: S.label("yellow phenols", [-1.7, 0.75, 0.6], 0.7),
+        enzyme: S.label("purple enzyme", [1.7, 0.6, 0.6], 0.7),
+        oxygen: S.label("blue oxygen", [1.2, 2.9, 0], 0.7),
+        brown: S.label("brown chains", [-1.2, -2.8, 0.6], 0.7),
+        lemon: S.label("green lemon", [0, 0, 0.6], 0.7),
+        water: S.label("water", [-3.2, 1.9, 1], 0.7),
+        slice: S.label("apple slice", [-3.1, 3.9, 0], 0.7),
       };
     for (let i = 0; i < 26; i++) {
       const a = rnd() * 6.3,
@@ -100,6 +91,14 @@ SIMS["cut-apple-brown"] = {
     for (let i = 0; i < 6; i++) add(1, [(i < 3 ? 0.9 : 2.4) + (i % 3) * 0.3 - 0.3, i < 3 ? -1.3 : -0.2, 0]);
     for (let i = 0; i < 10; i++) add(2, [-3.2 + i * 0.7, 1.7 + (i % 3) * 0.45, 0]);
     for (let i = 0; i < 9; i++) add(3, [0, 0, 0]);
+    // the dots that carry a name once the cell is cut: the phenol furthest left, the enzyme furthest right, the lemon nearest the middle
+    const pickBy = (kind, score) =>
+        dots.reduce((best, d, i) => (d.kind === kind && (best < 0 || score(d) < score(dots[best])) ? i : best), -1),
+      pick = {
+        phenol: pickBy(0, (d) => d.mixed[0]),
+        enzyme: pickBy(1, (d) => -d.mixed[0]),
+        lemon: pickBy(3, (d) => Math.abs(d.mixed[0])),
+      };
     // the cell: a pale room with a green wall; the top wall is the one the knife breaks
     scene.add(
       lifeMesh(T, new T.BoxGeometry(7, 3.4, 0.1), lifeMat(T, 0xf3f7dc), [0, -0.7, -0.75]),
@@ -120,12 +119,12 @@ SIMS["cut-apple-brown"] = {
     skin.rotation.copy(face.rotation);
     skin.position.z = -0.03;
     slice.add(face, skin);
-    slice.position.set(-3.1, 3.3, 0);
-    S.label("apple slice", [-3.1, 4.15, 0], 0.5);
-    S.label("one cell, drawn huge", [1.4, 3.75, 0], 0.8);
-    camera.position.set(0, 0.6, 11.5);
-    S.orbit.target.set(0, 0.6, 0);
-    S.orbit.minDistance = 6;
+    slice.position.set(-3.1, 3.0, 0);
+    S.label("cell wall", [2.9, -2.8, 0.6], 0.7);
+    S.label("one cell", [2.0, 3.5, 0], 0.7);
+    camera.position.set(0, -1, 14);
+    S.orbit.target.set(0, -1.2, 0);
+    S.orbit.minDistance = 8;
     S.orbit.maxDistance = 20;
     let cut = true,
       mix = 1,
@@ -137,6 +136,7 @@ SIMS["cut-apple-brown"] = {
         const share = brownShare(),
           nBrown = Math.round(share * 26);
         let k = 0;
+        const seen = [];
         dots.forEach((d, i) => {
           const wob = S.calm ? 0 : 0.07,
             p = d.home.map((h, j) => m2Mix(h, d.mixed[j], mix) + wob * Math.sin(time * 2 + d.phase + j * 2));
@@ -163,21 +163,36 @@ SIMS["cut-apple-brown"] = {
           if (d.kind === 3) size = how === M2_APPLE[1] && mix > 0.5 ? 0.11 : 1e-4;
           if (d.kind === 3) color = 0xb7e04a;
           many.put(i, p, size, [0, 0, 0], color);
+          seen[i] = { p, brown: color === 0x7a4a21 };
         });
         many.done();
+        // in a whole cell the names stay on the sac and the pods; once it is cut each follows one dot, apart from the others
+        if (mix > 0.5) {
+          const [x, y] = seen[pick.phenol].p;
+          names.phenol.position.set(x, y + 0.5, 0.7);
+          names.phenol.visible = !seen[pick.phenol].brown;
+          names.enzyme.position.set(seen[pick.enzyme].p[0], seen[pick.enzyme].p[1] + 0.5, 0.7);
+          names.lemon.position.set(seen[pick.lemon].p[0], seen[pick.lemon].p[1] - 0.5, 0.7);
+        } else {
+          names.phenol.position.set(-1.7, 0.75, 0.6);
+          names.phenol.visible = true;
+          names.enzyme.position.set(1.7, 0.6, 0.6);
+        }
+        names.lemon.visible = how === M2_APPLE[1] && cut && mix > 0.5;
+        names.slice.userData.set(share > 0.5 ? "brown slice" : "apple slice");
         flesh.color.set(0xfff3cf).lerp(new T.Color(0x8a5a2b), share);
         lid.visible = !cut;
         sac.visible = pods[0].visible = pods[1].visible = mix < 0.5;
         water.visible = how === M2_APPLE[4];
-        names.phenol.visible = names.enzyme.visible = mix < 0.5;
+        names.water.visible = water.visible;
         names.brown.visible = nBrown > 2 && mix > 0.95;
-        names.oxygen.userData.set(water.visible ? "water keeps oxygen out" : "oxygen in the air");
+        names.oxygen.userData.set(water.visible ? "less oxygen" : "blue oxygen");
       },
       say = () =>
         S.say(
           !cut
-            ? "A whole cell keeps things apart: phenols (yellow) in a sac, the enzyme (purple) in small pods, oxygen (blue) outside. Nothing turns brown. Cut the cell."
-            : `The knife broke the cell, so everything mixes. ${how.says} ${brownShare() > 0.6 ? "The slice is brown now." : ""} The enzyme is drawn as a ball: a real one is a folded chain that bends. Times here are a model.`,
+            ? "A whole cell keeps phenols (yellow), the enzyme (purple) and oxygen (blue) apart, so nothing turns brown. Cut the cell."
+            : `Cut open, the cell mixes. ${how.says} Cell drawn huge, enzyme as a ball; times are a model.`,
         ),
       redo = () => (place(), say());
     S.frame((dt, t) => {
@@ -259,7 +274,7 @@ SIMS["fold-the-chain"] = {
           simMat(T, c === "D" ? 0x8a4b1f : 0x8fd3f4, 0.5),
           [0, 0, 0],
         );
-        m.userData.tag = S.label(String(i + 1), [0, 0, 0], 0.42);
+        m.userData.tag = S.label(String(i + 1), [0, 0, 0], 0.5);
         chain.add(m);
         return m;
       }),
@@ -273,7 +288,6 @@ SIMS["fold-the-chain"] = {
         new T.MeshBasicMaterial({ color: 0xffffff }),
         [0, 0, 0],
       ),
-      panel = mechText(S, [0, 0, 0], 0.012, 5, true),
       grid = new T.Group();
     for (let i = -5; i <= 5; i++)
       grid.add(
@@ -282,9 +296,28 @@ SIMS["fold-the-chain"] = {
       );
     chain.add(...links, ...touches, ring);
     scene.add(chain, grid);
-    camera.position.set(0, 0, 13);
-    S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 7;
+    // a key along the top: a small copy of each thing, with its name beside it
+    const ringMat = new T.MeshBasicMaterial({ color: 0xffffff });
+    for (const [x, y, thing, name, wide] of [
+      [-5, 3.5, lifeMesh(T, new T.SphereGeometry(0.36, 16, 12), simMat(T, 0x8a4b1f, 0.5), [0, 0, 0]), "oily bead", 2.2],
+      [
+        -1,
+        3.5,
+        lifeMesh(T, new T.SphereGeometry(0.36, 16, 12), simMat(T, 0x8fd3f4, 0.5), [0, 0, 0]),
+        "watery bead",
+        2.6,
+      ],
+      [-5, 2.8, lifeMesh(T, new T.BoxGeometry(0.5, 0.12, 0.12), touchMat, [0, 0, 0]), "point", 1.2],
+      [-1, 2.8, lifeMesh(T, new T.TorusGeometry(0.3, 0.05, 8, 24), ringMat, [0, 0, 0]), "joint to bend", 3.1],
+    ]) {
+      thing.position.set(x, y, 0.2);
+      scene.add(thing);
+      S.label(name, [x + 0.6 + wide / 2, y, 0.2], 0.7);
+    }
+    S.label("grid", [4.9, 3.5, -0.4], 0.7);
+    camera.position.set(0, -0.8, 12);
+    S.orbit.target.set(0, -0.95, 0);
+    S.orbit.minDistance = 8;
     S.orbit.maxDistance = 22;
     let bends = [1, 0, 0, 1, 1, 0, -1, 0],
       joint = 4,
@@ -316,23 +349,14 @@ SIMS["fold-the-chain"] = {
         m.rotation.z = ax === bx ? Math.PI / 2 : 0;
       });
       ring.position.set(...spot(joint), 0);
-      panel.set([
-        f.score === null ? "Two beads on one square!" : `Score: ${f.score}`,
-        ...(tried ? [`Best of all: ${all.best.score}`] : []),
-        ...(count
-          ? [
-              `10 beads: ${all.folds.toLocaleString("en-IN")} folds`,
-              "20 beads: over 4 crore",
-              "100 beads: a 42-digit count",
-            ]
-          : []),
-      ]);
       S.say(
         f.score === null
           ? "Two beads cannot sit on one square. Change a bend."
-          : tried
-            ? `The computer tried every one of the ${all.folds.toLocaleString("en-IN")} folds and kept the best: ${all.best.score} points. Only trying them all proves it is the best. A real protein chain has hundreds of beads, so nobody can try all its folds.`
-            : "A model of a protein chain. Dark beads are oily and hide from water by touching. Each yellow bar is a point: two dark beads side by side that are not chain neighbours. Bend the joint in the white ring. Real proteins fold in 3D, not on a grid.",
+          : count
+            ? `10 beads: ${all.folds.toLocaleString("en-IN")} folds. 20 beads: over 4 crore. 100 beads: a 42-digit count.`
+            : tried
+              ? `The computer tried all ${all.folds.toLocaleString("en-IN")} folds. The best has ${all.best.score} points. A real protein has too many to try.`
+              : `Score ${f.score}: each yellow bar is two oily beads touching. Bend the ringed joint for more. Real proteins fold in 3D.`,
       );
     };
     S.slider("Joint (bead)", [2, 9, 4, 1], "", (v) => ((joint = v - 1), draw()));
@@ -407,8 +431,8 @@ SIMS["ruby-or-emerald"] = {
         ball: lifeMesh(T, new T.SphereGeometry(0.22, 20, 14), simMat(T, 0xe74c3c, 0.4), [0, 0, 0]),
         rod: lifeMesh(T, new T.CylinderGeometry(0.05, 0.05, 1, 8), simMat(T, 0xd8dee9), [0, 0, 0]),
       })),
-      gemName = S.label("ruby", [0, -1.65, 0], 0.6),
-      metalName = S.label("chromium atom", [0, 4.5, 0], 0.65);
+      gemName = S.label("ruby", [0, 0, 1.4], 0.7),
+      metalName = S.label("chromium atom", [-3.2, 3.2, 0], 0.7);
     strip.width = 256;
     strip.height = 16;
     beamIn.rotation.z = beamOut.rotation.z = gem.rotation.z = Math.PI / 2;
@@ -418,7 +442,7 @@ SIMS["ruby-or-emerald"] = {
       o.rod.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), new T.Vector3(...o.d));
     });
     cage.add(metal);
-    cage.position.set(0, 3, 0);
+    cage.position.set(0, 2.5, 0);
     cage.rotation.set(0.35, 0.5, 0);
     scene.add(
       beamIn,
@@ -426,14 +450,17 @@ SIMS["ruby-or-emerald"] = {
       gem,
       cage,
       lifeMesh(T, new T.BoxGeometry(0.1, 2, 2), simMat(T, 0xf4f4f4), [4.65, 0, 0]),
-      lifeMesh(T, new T.PlaneGeometry(8.4, 0.8), new T.MeshBasicMaterial({ map: stripMap }), [0, -2.9, 0]),
+      lifeMesh(T, new T.PlaneGeometry(8.4, 0.8), new T.MeshBasicMaterial({ map: stripMap }), [0, -2.3, 0]),
     );
-    S.label("white light", [-3.2, 0.7, 0], 0.5);
-    S.label("oxygen neighbours", [0, 1.7, 0], 0.75);
-    S.label("colours that get through", [0, -3.8, 0], 0.85);
-    camera.position.set(0, 0.6, 13);
-    S.orbit.target.set(0, 0.6, 0);
-    S.orbit.minDistance = 7;
+    S.label("white light", [-3, 0.8, 0], 0.7);
+    S.label("coloured light", [2.3, 0.8, 0], 0.7);
+    S.label("screen", [4.65, 1.5, 0], 0.7);
+    S.label("zoomed in", [-3.4, 2.3, 0], 0.7);
+    S.label("oxygen (red)", [3.2, 2.7, 0], 0.7);
+    S.label("colours left", [0, -3.05, 0], 0.7);
+    camera.position.set(0, -1.4, 14);
+    S.orbit.target.set(0, -1.6, 0);
+    S.orbit.minDistance = 8;
     S.orbit.maxDistance = 22;
     let grip = 1,
       chromium = true;
@@ -467,12 +494,12 @@ SIMS["ruby-or-emerald"] = {
       gemName.userData.set(!chromium ? "clear crystal" : grip > 0.8 ? "ruby" : grip < 0.2 ? "emerald" : "in between");
       S.say(
         !chromium
-          ? "With no chromium the crystal takes no colour away, so all the white light gets through. Pure ruby crystal (corundum) and pure emerald crystal (beryl) are both colourless."
+          ? "With no chromium nothing is taken away, so all the white light gets through. Pure ruby and emerald crystals are colourless."
           : grip > 0.8
-            ? "Ruby. The oxygen neighbours hold the chromium tightly. The chromium takes away green and violet light (the dark gaps below). What is left looks red."
+            ? "Ruby: the oxygen neighbours hold the chromium tight, so it takes away green and violet (dark gaps below). Red is left."
             : grip < 0.2
-              ? "Emerald. The same chromium, held more loosely. Now yellow, red and violet light are taken away, and what is left looks green. The metal alone does not decide the colour."
-              : "Colour is light taken away. Loosen or tighten the neighbours, and the chromium takes away different colours.",
+              ? "Emerald: the same chromium, held looser, takes away yellow, red and violet. Green is left."
+              : "Colour is light taken away. Change the grip and the chromium takes away different colours.",
       );
     };
     const slider = S.slider("Neighbours' grip", [0, 1, 1, 0.05], "", (v) => ((grip = v), draw()));
@@ -484,7 +511,7 @@ SIMS["ruby-or-emerald"] = {
     S.toggle("What is simplified?", false, (on) =>
       on
         ? S.say(
-            "This is a model. Ruby and emerald are two different crystals, and here only the grip changes. Atoms have no colour of their own: the balls are coloured to tell them apart. Only about one atom in a hundred, or fewer, is chromium.",
+            "A model: ruby and emerald are different crystals, and here only the grip changes. Ball colours just tell atoms apart. Fewer than 1 atom in 100 is chromium.",
           )
         : draw(),
     );
@@ -523,8 +550,9 @@ SIMS["diamond-and-graphite"] = {
       diamond = latticeBuild(T, dia.atoms, dia.links),
       graphite = latticeBuild(T, gra.atoms, gra.links),
       arrows = [simArrow(S, 0xffd23f, 0.09), simArrow(S, 0xffd23f, 0.09)],
-      moved = S.label("this sheet slides", [2.6, 2.75, 0], 0.7),
-      locked = S.label("locked", [-2.6, 2.75, 0], 0.55);
+      moved = S.label("this sheet slides", [3.4, 2.45, 0], 0.7),
+      locked = S.label("locked", [-2.6, 2.45, 0], 0.7),
+      pushNames = [S.label("push", [-4.5, 2.3, 0], 0.6), S.label("push", [0.3, 2.3, 0], 0.6)];
     diamond.group.scale.setScalar(0.42);
     graphite.group.scale.setScalar(0.42);
     diamond.group.position.set(-2.6, 0.3, 0);
@@ -535,10 +563,12 @@ SIMS["diamond-and-graphite"] = {
       false,
     );
     scene.add(diamond.group, graphite.group);
-    S.label("diamond", [-2.6, -2.2, 0], 0.6);
-    S.label("pencil lead (graphite)", [2.6, -2.2, 0], 0.85);
-    camera.position.set(0, 5.5, 10.5);
-    S.orbit.target.set(0, 0.2, 0);
+    S.label("diamond", [-2.6, 3.0, 0], 0.7);
+    S.label("pencil lead", [2.6, 3.0, 0], 0.7);
+    S.label("balls: carbon", [-2.6, -1.9, 0], 0.7);
+    S.label("sticks: joins", [2.6, -1.9, 0], 0.7);
+    camera.position.set(0, 4.2, 10.5);
+    S.orbit.target.set(0, -1, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 22;
     S.slider("Push sideways", [0, 1, 0.35, 0.05], "", (push) => {
@@ -550,11 +580,11 @@ SIMS["diamond-and-graphite"] = {
       );
       arrows[0].set(-4.9, 1.75, 0, 0.4 + push * 1.2, 0, 0);
       arrows[1].set(0.2, 1.75, 0, 0.4 + push * 1.2, 0, 0);
-      moved.visible = locked.visible = push > 0;
+      moved.visible = locked.visible = pushNames[0].visible = pushNames[1].visible = push > 0;
       S.say(
         push
-          ? "The same push on both. In graphite the atoms lie in flat sheets with only a weak hold between sheets, so the top sheet slides like a card in a pack. That is how a pencil leaves a mark. In a diamond every atom is joined strongly to four neighbours in all directions, so nothing can slide."
-          : "Both are made of carbon atoms and nothing else. Only the way the atoms are joined differs. Push them sideways. The balls and sticks are a model: a stick stands for a strong join, and the atoms are drawn small so you can see inside.",
+          ? "Same push on both. Graphite's flat sheets hold weakly, so the top one slides like a card in a pack: that is how a pencil marks. Diamond is joined strongly every way, so it is locked."
+          : "Both are only carbon atoms: just the joins differ. Push sideways. Balls and sticks are a model, with atoms drawn small.",
       );
     });
   },
@@ -576,7 +606,11 @@ SIMS["katori-or-ball"] = {
       down = simArrow(S, 0xe74c3c, 0.08),
       up = simArrow(S, 0x3d9be9, 0.08),
       panel = mechText(S, [0, 0, 0], 0.012, 3, true),
-      bowlName = S.label("steel katori", [0, 0, 0], 0.5),
+      bowlName = S.label("steel katori", [0, 0, 0], 0.7),
+      names = {
+        weight: S.label("weight (red)", [0, 0, 1.9], 0.6),
+        push: S.label("push up (blue)", [0, 0, 1.9], 0.6),
+      },
       WATER = 8, // depth of the water, cm
       X = -3.5;
     tank.scale.setScalar(CM);
@@ -595,9 +629,11 @@ SIMS["katori-or-ball"] = {
     spoon.position.set(1.5, 0.4, 1);
     spoon.rotation.y = 0.3;
     scene.add(tank);
-    S.label("steel spoon: sinks", [2.4, -0.7, 0.6], 0.75);
-    camera.position.set(0, 2.2, 11);
-    S.orbit.target.set(0, 0.2, 0);
+    S.label("spoon: sinks", [2.4, -0.7, 0.6], 0.7);
+    S.label("water", [3, 0.5, 1.6], 0.7);
+    S.label("glass tank", [2.9, 2.15, 0.6], 0.7);
+    camera.position.set(0, 0.8, 12);
+    S.orbit.target.set(0, -1.1, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 20;
     S.orbit.maxPolarAngle = 1.55;
@@ -632,8 +668,10 @@ SIMS["katori-or-ball"] = {
         x = X * CM;
       down.set(x - 0.25, y + 0.65, 1.9, 0, -1.3, 0);
       up.set(x + 0.25, y - 0.65, 1.9, 0, 1.3 * Math.min(1, takes / grams), 0);
-      bowlName.position.set(x, tank.position.y + (bottom + r * u) * CM + 0.55, 0);
-      bowlName.userData.set(squash < 0.05 ? "steel katori" : floats ? "squashed katori" : "squashed: sinks");
+      bowlName.position.set(x, Math.max(tank.position.y + (bottom + r * u) * CM + 0.55, y + 1.05), 0);
+      names.weight.position.set(x - 2, y - 0.1, 1.9);
+      names.push.position.set(x + 2.1, y - 0.5, 1.9);
+      bowlName.userData.set(squash < 0.05 ? "steel katori" : floats ? "squashed katori" : "katori: sinks");
       panel.set(
         numbers
           ? [
@@ -645,8 +683,8 @@ SIMS["katori-or-ball"] = {
       );
       S.say(
         floats
-          ? `${squash < 0.05 ? "The katori is thin steel around a lot of air, so it is light for its size." : "Same steel, same weight, but now the katori takes up less room, so it sits deeper."} Water pushes up (blue arrow) as hard as the weight of the water pushed aside. Here that matches the katori's weight (red arrow), so the katori floats. Try a real katori and spoon: this is a model.`
-          : "Same steel, same weight. But the squashed katori takes up so little room that the water pushed aside weighs less than the steel. The push up (blue) is smaller than the weight (red), so down it goes, like the solid spoon.",
+          ? `${squash < 0.05 ? "The katori is thin steel round a lot of air." : "Same steel, but less room, so it sits deeper."} The water's push up equals the katori's weight, so it floats. A model: try a real one.`
+          : "Same steel, same weight, but so little room that the water pushed aside weighs less. The push up is smaller than the weight, so it sinks, like the spoon.",
       );
     };
     S.slider("Squash the katori", [0, 1, 0, 0.05], "", (v) => ((squash = v), draw()));
@@ -669,7 +707,7 @@ SIMS["stretch-and-let-go"] = {
     const { T, scene, camera } = S,
       TOP = 3.3,
       LONG = 2,
-      FLOOR = -3,
+      FLOOR = -2,
       bottleMat = lifeMat(T, 0xdde8f0, 0.35),
       waterMat = lifeMat(T, 0x3a8fe0, 0.85),
       strips = M2_STRIPS.map((m, i) => {
@@ -684,12 +722,13 @@ SIMS["stretch-and-let-go"] = {
         const water = lifeMesh(T, new T.CylinderGeometry(0.31, 0.31, 1, 20), waterMat, [0, 0, 0]);
         bottle.add(water);
         bottle.position.x = x;
-        S.label(m.name, [x, TOP + 0.6, 0], 0.55);
+        S.label(m.name, [x + 0.35, TOP + 0.6, 0], 0.6);
         const s = { ...m, x, upper: part(), lower: part(), bottle, water };
         scene.add(s.upper, s.lower, bottle);
         return s;
       }),
-      note = S.label("", [0, FLOOR + 0.35, 0.8], 0.8);
+      note = S.label("", [0, FLOOR + 0.35, 0.8], 0.7),
+      bottleName = S.label("water bottle", [0, 0, 0.5], 0.6);
     scene.add(
       lifeMesh(T, new T.BoxGeometry(9, 0.25, 0.5), simMat(T, 0x6e4b2a), [0, TOP + 0.12, 0]),
       lifeMesh(T, new T.BoxGeometry(9.6, 0.2, 2.4), simMat(T, 0x8d99a6), [0, FLOOR - 0.1, 0]),
@@ -700,9 +739,12 @@ SIMS["stretch-and-let-go"] = {
         -0.1,
       ]),
     );
-    S.label("start length", [-3.3, TOP - LONG - 0.3, 0.3], 0.6);
-    camera.position.set(0, 0.6, 13);
-    S.orbit.target.set(0, 0.4, 0);
+    S.label("start length", [-5.6, TOP - LONG + 0.35, 0.3], 0.6);
+    S.label("strips of:", [-5.6, TOP + 0.6, 0], 0.6);
+    S.label("shelf", [5.2, TOP + 0.12, 0], 0.6);
+    S.label("table", [5, FLOOR - 0.1, 0.8], 0.6);
+    camera.position.set(0, -0.7, 12.5);
+    S.orbit.target.set(0, -0.85, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 22;
     let load = 0,
@@ -728,13 +770,14 @@ SIMS["stretch-and-let-go"] = {
         s.water.position.y = -0.9 + s.water.scale.y / 2;
       }
       note.userData.set(load ? "" : most ? "bottles empty" : "");
+      bottleName.position.set(strips[0].x - 1.1, strips[0].bottle.position.y - 0.6, 0.5);
       S.say(
         (load
-          ? `${load} cup${load > 1 ? "s" : ""} of water in every bottle. Rubber stretches a lot, cloth a little, paper hardly at all.${broke.length ? " The paper tore without warning." : ""}${stayed.length ? " The plastic has been pulled past its limit." : ""} Now empty the bottles.`
+          ? `${load} cup${load > 1 ? "s" : ""} in every bottle. Rubber stretches most, paper hardly at all.${broke.length ? " The paper tore." : ""}${stayed.length ? " The plastic is stretched past its limit." : ""} Now empty the bottles.`
           : most
-            ? `The load is off. Rubber and cloth sprang back to the white line: they are elastic.${stayed.length ? " The plastic stayed long and thin: it does not spring back." : ""}${broke.length ? " The paper tore." : ""}`
-            : "Four strips, cut the same size, each holding an empty bottle. Pour water into the bottles.") +
-          " The numbers are a model. Test real strips and see how they differ.",
+            ? `Load off. Rubber and cloth sprang back to the white line: they are elastic.${stayed.length ? " Plastic stayed long." : ""}${broke.length ? " Paper tore." : ""}`
+            : "Four strips of the same size, each holding an empty bottle. Pour water into the bottles.") +
+          " Numbers are a model.",
       );
     };
     const slider = S.slider("Water in each bottle", [0, 7, 3, 1], " cups", (v) => {
@@ -770,17 +813,21 @@ SIMS["alloy-layers"] = {
       GAP = 0.62,
       many = m2Many(T, new T.SphereGeometry(1, 20, 14), new T.MeshStandardMaterial({ roughness: 0.45 }), ROWS * COLS),
       push = simArrow(S, 0xffd23f, 0.1),
-      name = S.label("", [0, 3.3, 0], 0.8),
-      slipName = S.label("", [0, -2.75, 0], 0.7);
+      name = S.label("", [0, 2.9, 0], 0.7),
+      slipName = S.label("", [0, -2.75, 0], 0.7),
+      tinName = S.label("tin atoms", [0, 0, 0.5], 0.6);
     scene.add(
       many.mesh,
       lifeMesh(T, new T.BoxGeometry(9.4, 0.5, 1.4), simMat(T, 0x566573), [0, -2.05, 0]),
       lifeMesh(T, new T.BoxGeometry(0.4, 2.1, 1.4), simMat(T, 0x566573), [-4.5, -1.0, 0]),
       lifeMesh(T, new T.BoxGeometry(0.4, 2.1, 1.4), simMat(T, 0x566573), [4.5, -1.0, 0]),
     );
-    S.label("held still", [3.2, -2.05, 0.8], 0.5);
-    camera.position.set(0, 0.5, 12.5);
-    S.orbit.target.set(0, 0.5, 0);
+    S.label("held still", [3.2, -2.05, 0.8], 0.6);
+    S.label("copper atoms", [-2.4, 2.25, 0.5], 0.6);
+    S.label("yellow markers", [1.4, 2.25, 0.5], 0.6);
+    S.label("push", [-5.0, 2.15, 0], 0.6);
+    camera.position.set(0, -1.2, 13);
+    S.orbit.target.set(0, -1.4, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 22;
     let force = 0.6,
@@ -807,18 +854,20 @@ SIMS["alloy-layers"] = {
           );
         }
       many.done();
+      tinName.visible = tin > 0;
+      tinName.position.set((-3 + 0.5) * GAP - 0.4, -0.7, 0.5);
       push.set(-5.6, 1.55, 0, 0.3 + force * 1.3, 0, 0);
-      name.userData.set(tin ? "bronze: copper with tin" : "pure copper");
-      slipName.userData.set(slid > 0.05 ? `top rows slid ${slid.toFixed(1)} atoms` : "nothing slides");
+      name.userData.set(tin ? "bronze (kansa)" : "pure copper");
+      slipName.userData.set(slid > 0.05 ? `slid ${slid.toFixed(1)} atoms` : "nothing slides");
       S.say(
         (tin === 0
           ? slid > 0.05
-            ? "Pure copper. Every atom is the same size, so the rows slide over each other like layers of oranges. That is why pure copper bends easily. The pale column shows how far the top has slid."
+            ? "Pure copper: every atom is one size, so rows slide over each other like layers of oranges. That is why copper bends easily."
             : "Pure copper, with only a gentle push. Push harder."
           : slid > 0.05
-            ? "The tin atoms (pale, bigger) are in the way, like marbles pushed in among oranges. It takes a much bigger push to slide the rows now."
-            : "The tin atoms (pale, bigger) are in the way, so this push cannot slide the rows. Copper with tin is bronze, the bell metal called kansa: harder than pure copper.") +
-          " This shows one effect only. In real metal the rows slip a bit at a time, and atoms have no colour.",
+            ? "The bigger tin atoms get in the way, like marbles among oranges, so it takes a much bigger push to slide the rows."
+            : "The tin atoms block this push. Bronze, copper with tin, is harder than copper.") +
+          " One effect only: real rows slip a bit at a time.",
       );
     };
     S.slider("Push", [0, 1, 0.6, 0.02], "", (v) => ((force = v), draw()));
@@ -879,16 +928,16 @@ const M2_THINGS = [
   {
     name: "Paper cup",
     says: [
-      "A paper cup, cut open. It is two materials: paper outside, and a thin plastic film inside that keeps the paper dry.",
-      "Magnified: the paper is a mat of plant fibres lying every way. The plastic film has no fibres at all. It is one smooth skin.",
+      "A paper cup cut open: paper outside and a thin plastic film inside that keeps it dry.",
+      "Magnified: paper is a mat of plant fibres lying every way. The plastic film is one smooth skin.",
     ],
     atoms: "paper",
   },
   {
     name: "Shirt",
     says: [
-      "A cotton shirt. It looks like one smooth thing.",
-      "Magnified: threads go over and under each other. Each thread is cotton fibres twisted together. The fibres grew as hairs on cotton seeds.",
+      "A cotton shirt looks like one smooth thing.",
+      "Magnified: threads go over and under each other. Each thread is twisted cotton fibres, hairs that grew on cotton seeds.",
     ],
     atoms: "cotton",
   },
@@ -896,14 +945,14 @@ const M2_THINGS = [
     name: "Spoon",
     says: [
       "A steel spoon: hard, shiny and smooth, with no parts to see.",
-      "Magnified: steel is packed grains. Each grain is a tiny crystal that grew as the hot metal cooled.",
+      "Magnified: steel is packed grains, each a tiny crystal that grew as the hot metal cooled.",
     ],
   },
   {
     name: "Stick",
     says: [
-      "A wooden stick. Look at the lines on the cut end.",
-      "Magnified: wood is bundles of long hollow cells, all lying one way. A tree made them to carry water. That is why wood splits along its length.",
+      "A wooden stick: look at the lines on the cut end.",
+      "Magnified: wood is bundles of long hollow cells, all lying one way, made by the tree to carry water. So wood splits along its length.",
     ],
     atoms: "wood",
   },
@@ -919,7 +968,8 @@ SIMS["cut-open-zoom"] = {
       wood = simMat(T, 0xa9713c),
       cloth = simMat(T, 0xf4f1ea),
       lens = lifeMesh(T, new T.TorusGeometry(3.2, 0.1, 10, 64), simMat(T, 0x2c3e50, 0.4), [0, 0, 0]),
-      tags = [0, 1, 2].map(() => S.label("", [0, 0, 0], 0.6)),
+      lensName = S.label("magnifier", [-4.5, 0, 0.3], 0.7),
+      tags = [0, 1, 2, 3, 4].map(() => S.label("", [0, 0, 0], 0.7)),
       group = (...kids) => {
         const g = new T.Group();
         if (kids.length) g.add(...kids);
@@ -1066,33 +1116,35 @@ SIMS["cut-open-zoom"] = {
       names = [
         [
           [
-            ["paper", [-2.2, 2.2, 0]],
-            ["plastic film", [1.6, -2.3, 0]],
+            ["paper cup", [-2.2, 2.4, 0]],
+            ["plastic film", [1.9, -2.4, 0]],
           ],
           [
-            ["paper fibres", [-1.3, 2.2, 0.5]],
-            ["plastic film", [1.7, -2.2, 0.5]],
+            ["paper fibres", [-1.6, 2.4, 0.5]],
+            ["plastic film", [1.9, -2.4, 0.5]],
           ],
         ],
-        [[["cotton cloth", [0, 2.5, 0]]], [["thread", [0, 2.6, 0.5]]]],
-        [[["steel", [0, 1.3, 0]]], [["one grain", [0, 2.5, 0.5]]]],
-        [[["wood", [0, 2.6, 0]]], [["long wood cells", [0, 2.8, 0.5]]]],
+        [[["cotton shirt", [0, 2.7, 0]]], [["cotton threads", [0, 2.7, 0.5]]]],
+        [[["steel spoon", [0, 1.5, 0]]], [["steel grains", [0, 2.7, 0.5]]]],
+        [[["wooden stick", [0, 2.7, 0]]], [["wood cells", [0, 2.7, 0.5]]]],
       ],
       atomNames = {
         chain: [
-          ["carbon", [-2.3, 2.25, 0.5]],
-          ["oxygen", [1.2, 2.4, 0.5]],
-          ["hydrogen", [0, -2.4, 0.5]],
+          ["cellulose chain", [-2.4, 2.6, 0.5]],
+          ["sticks: joins", [2.4, 2.6, 0.5]],
+          ["carbon (dark)", [-3, -2.5, 0.5]],
+          ["oxygen (red)", [0, -2.5, 0.5]],
+          ["hydrogen (white)", [3.1, -2.5, 0.5]],
         ],
         iron: [
-          ["iron atoms", [0, 2.3, 0.5]],
-          ["carbon atom", [1.6, -2.3, 0.5]],
+          ["iron (grey)", [-2.2, 2.4, 0.5]],
+          ["carbon (dark)", [2.2, 2.4, 0.5]],
         ],
       };
     scene.add(lens);
-    camera.position.set(0, 0.4, 10.5);
-    S.orbit.target.set(0, 0, 0);
-    S.orbit.minDistance = 5;
+    camera.position.set(0, -1.5, 12.5);
+    S.orbit.target.set(0, -1.7, 0);
+    S.orbit.minDistance = 6;
     S.orbit.maxDistance = 20;
     let thing = 0,
       step = 1;
@@ -1101,7 +1153,7 @@ SIMS["cut-open-zoom"] = {
         list = step < 3 ? names[thing][step - 1] : atomNames[t.atoms ? "chain" : "iron"];
       for (const v of views.flat()) v.visible = false;
       views[thing][step - 1].visible = true;
-      lens.visible = step > 1;
+      lens.visible = lensName.visible = step > 1;
       tags.forEach((tag, i) => {
         tag.visible = !!list[i];
         if (!list[i]) return;
@@ -1110,10 +1162,10 @@ SIMS["cut-open-zoom"] = {
       });
       S.say(
         step < 3
-          ? t.says[step - 1] + (step === 2 ? " (Drawn bigger than a real magnifying glass would show.)" : "")
+          ? t.says[step - 1] + (step === 2 ? " Magnifier not to scale." : "")
           : t.atoms
-            ? `Magnified very much more, the ${t.atoms} is long chains of atoms: carbon (dark), oxygen (red) and hydrogen (white). Paper, cotton and wood are all built of this same chain, called cellulose, which plants make. Each step zooms in a lot more than it looks. Atoms have no colour: the colours only tell them apart.`
-            : "Magnified very much more, steel is iron atoms packed in neat rows, with a few small carbon atoms tucked in between. Each step zooms in a lot more than it looks. Atoms have no colour: the colours only tell them apart.",
+            ? `Zoomed in much more, the ${t.atoms} is long chains of atoms. Paper, cotton and wood are all built of this plant chain, cellulose. Ball colours just tell atoms apart.`
+            : "Zoomed in much more, steel is iron atoms in neat rows with a few small carbon atoms tucked between. Ball colours just tell atoms apart.",
       );
     };
     S.slider("Zoom step", [1, 3, 1, 1], "", (v) => ((step = v), draw()));
@@ -1176,9 +1228,9 @@ SIMS["salt-on-ice"] = {
       ),
       reading = S.label("0 °C", [-5.1, 2.75, 0], 0.7),
       names = {
-        leave: S.label("leaving the ice", [0.3, 2.75, 0], 0.7),
-        join: S.label("joining the ice", [0.3, -2.75, 0], 0.7),
-        bit: S.label("", [3, 2.2, 0.6], 0.6),
+        leave: S.label("leaving the ice", [1.8, 2.8, 0], 0.7),
+        join: S.label("joining the ice", [-0.6, -2.8, 0], 0.7),
+        bit: S.label("", [3.4, 2.1, 0.6], 0.7),
       },
       LOW = -25, // the bottom of the thermometer, °C
       tempY = (c) => -2 + ((c - LOW) / 30) * 4;
@@ -1193,10 +1245,11 @@ SIMS["salt-on-ice"] = {
       scene.add(lifeMesh(T, new T.BoxGeometry(0.3, 0.04, 0.06), simMat(T, 0x2c3e50), [-4.85, tempY(c), 0.05]));
       S.label(String(c).replace("-", "−"), [-4.4, tempY(c), 0], 0.45);
     }
-    S.label("ice", [-2.9, 2.75, 0], 0.6);
-    S.label("water", [3.4, -2.75, 0], 0.6);
-    camera.position.set(-0.4, 0, 12.5);
-    S.orbit.target.set(-0.4, 0, 0);
+    S.label("ice particles", [-2.4, 2.8, 0], 0.7);
+    S.label("water particles", [3.3, -2.8, 0], 0.7);
+    S.label("thermometer", [-5.1, -3.1, 0], 0.6);
+    camera.position.set(-0.4, -1.8, 13);
+    S.orbit.target.set(-0.4, -2, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 22;
     let kind = "salt",
@@ -1266,15 +1319,15 @@ SIMS["salt-on-ice"] = {
       const settling = Math.abs(temp - goal) > 0.4;
       S.say(
         (grams === 0
-          ? "Wet ice at 0 °C. Water particles leave the ice (yellow arrow) and join it (white arrow) all the time, equally fast, so the ice neither grows nor shrinks. Add salt."
+          ? "Wet ice at 0 °C: water particles leave the ice (yellow arrow) and join it (white arrow) equally fast. Add salt."
           : settling
             ? temp > goal
-              ? "The dissolved bits get in the way, so fewer water particles join the ice. Just as many leave. More leaving than joining means melting, and melting takes heat, so everything gets colder."
+              ? "Dissolved bits get in the way, so fewer water particles join. More leave than join: that is melting, and melting takes heat, so it gets colder."
               : "Less in the way now: more particles join the ice than leave."
             : kind === "salt"
-              ? `Balance again: leaving has slowed in the cold until it matches joining, at about ${reading.userData.text}. That is how a kulfi seller's pot of ice and salt gets cold enough to freeze sweet milk.${grams >= 23 ? " Salt cannot take it lower than about −21 °C." : ""}`
-              : "Sugar does the same, but only a little. A sugar molecule is much bigger, so the same weight of sugar holds about ten times fewer bits to get in the way.") +
-          " A simple picture, with the particles drawn huge. A real bowl warms from the room, so you will measure less cold.",
+              ? `Balance again at about ${reading.userData.text}: leaving has slowed in the cold. That is how a kulfi seller's ice and salt freeze milk.${grams >= 23 ? " Salt cannot go below −21 °C." : ""}`
+              : "Sugar does the same, but only a little: its big molecules mean about ten times fewer bits in the way.") +
+          " Particles drawn huge; a real bowl warms from the room.",
       );
     };
     S.frame((dt, t) => {
@@ -1318,7 +1371,7 @@ SIMS["liquid-crystal-pixel"] = {
       },
       spotMat = new T.MeshBasicMaterial({ color: 0xffffff }),
       spot = lifeMesh(T, new T.CircleGeometry(1.1, 40), spotMat, [4.55, 0, 0]),
-      spotName = S.label("bright spot", [4.6, -1.75, 0], 0.6);
+      spotName = S.label("bright spot", [4.6, -1.75, 0], 0.7);
     spot.rotation.y = -Math.PI / 2;
     scene.add(
       rods.mesh,
@@ -1329,12 +1382,14 @@ SIMS["liquid-crystal-pixel"] = {
       lifeMesh(T, new T.BoxGeometry(0.15, 2.8, 2.8), simMat(T, 0x1b2631), [4.65, 0, 0]),
       lifeMesh(T, new T.BoxGeometry(0.3, 2.6, 2.6), new T.MeshBasicMaterial({ color: 0xfdfefe }), [-4.9, 0, 0]),
     );
-    S.label("lamp", [-4.9, 1.8, 0], 0.55);
-    S.label("filter 1", [-3, -1.8, 0], 0.55);
-    S.label("filter 2", [3, 1.8, 0], 0.55);
-    S.label("rod-shaped molecules", [0, -1.8, 0], 0.8);
-    camera.position.set(-4, 3.4, 12.5);
-    S.orbit.target.set(0, 0, 0);
+    S.label("lamp", [-4.9, 1.8, 0], 0.7);
+    S.label("filter 1", [-3, -1.9, 0], 0.7);
+    S.label("filter 2", [3, 1.9, 0], 0.7);
+    S.label("rod molecules", [0, -1.9, 0], 0.7);
+    S.label("light wave", [0, 1.7, 0], 0.7);
+    S.label("screen", [5.3, 1.9, 0], 0.7);
+    camera.position.set(-4, 1.7, 13.5);
+    S.orbit.target.set(0, -1.9, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 22;
     let steps = 0;
@@ -1363,18 +1418,18 @@ SIMS["liquid-crystal-pixel"] = {
       spotName.userData.set(bright > 0.6 ? "bright spot" : bright < 0.2 ? "dark spot" : "grey spot");
       S.say(
         (swing < 0.05
-          ? "No voltage. The rods twist a quarter turn from one glass to the other, and the light's wave (yellow bars) turns with them. So it fits through filter 2, which is set crosswise to filter 1. The spot is bright."
+          ? "No voltage: the rods twist a quarter turn and the light's wave (yellow bars) turns with them, so it fits through filter 2. Bright spot."
           : swing > 0.9
-            ? "The voltage has swung the rods round to face along the light. The twist is gone, so the light's wave is not turned, and filter 2 blocks it. The spot is dark. The black digits on a calculator are spots like this."
-            : "The rods are starting to swing round. Less of the light is turned, so less gets through filter 2.") +
-          " The rods are drawn huge: the real layer is thinner than a hair. They flow like a liquid but point one way like a crystal.",
+            ? "Voltage swings the rods to face along the light. The twist is gone, so filter 2 blocks it: a dark spot, like a calculator's black digits."
+            : "The rods are swinging round. Less light is turned, so less gets through filter 2.") +
+          " Rods drawn huge: the real layer is thinner than a hair.",
       );
     };
     S.slider("Voltage (steps)", [0, 10, 0, 1], "", (v) => ((steps = v), draw()));
     S.toggle("A Bengaluru discovery", false, (on) =>
       on
         ? S.say(
-            "Every liquid crystal known before 1977 was made of rod-shaped molecules like these. That year Sivaramakrishna Chandrasekhar, B. K. Sadashiva and K. A. Suresh, at the Raman Research Institute in Bengaluru, showed that flat disc-shaped molecules can make liquid crystals too. They pile up in columns.",
+            "Before 1977 every known liquid crystal had rod-shaped molecules. Then Sivaramakrishna Chandrasekhar, B. K. Sadashiva and K. A. Suresh at the Raman Research Institute, Bengaluru, found flat disc-shaped molecules make them too, piled in columns.",
           )
         : draw(),
     );
@@ -1397,8 +1452,11 @@ SIMS["lotus-leaf-drop"] = {
         new T.MeshStandardMaterial({ color: 0x8fd0ff, transparent: true, opacity: 0.6, roughness: 0.05 }),
       ),
       trail = lifeMesh(T, new T.BoxGeometry(1, 0.02, 1.3), lifeMat(T, 0x8fd0ff, 0.45), [0, 0.02, 0]),
-      leafName = S.label("", [0, -2.2, 0], 0.8),
-      dustName = S.label("dust", [1.6, 1.2, 0], 0.5),
+      leafName = S.label("", [0, -1.1, 1.8], 0.7),
+      dustName = S.label("dust", [1.6, 1.2, 0], 0.7),
+      dropName = S.label("water drop", [0, 0, 0], 0.7),
+      trailName = S.label("wet trail", [0, 0, 1.2], 0.6),
+      bumpName = S.label("tiny bumps", [-3.4, 0.8, 0], 0.6),
       VOLUME = (4 / 3) * Math.PI * 0.62 ** 3;
     leaf.add(
       lifeMesh(T, new T.BoxGeometry(9, 0.4, 3.2), simMat(T, 0x4c9a4a), [0, -0.2, 0]),
@@ -1408,9 +1466,12 @@ SIMS["lotus-leaf-drop"] = {
       trail,
     );
     leaf.rotation.z = -0.14;
+    leaf.updateMatrixWorld();
     scene.add(leaf);
-    camera.position.set(0, 3, 10.5);
-    S.orbit.target.set(0, 0, 0);
+    // a spot on the leaf (leaf measures) in the scene's own measures
+    const onLeaf = (x, y, z) => leaf.localToWorld(new T.Vector3(x, y, z));
+    camera.position.set(0, 1.4, 10.5);
+    S.orbit.target.set(0, -1.6, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 20;
     let rough = 1,
@@ -1433,10 +1494,12 @@ SIMS["lotus-leaf-drop"] = {
       drop.geometry.dispose();
       drop.geometry = new T.SphereGeometry(r, 36, 18, 0, Math.PI * 2, 0, angle);
       drop.position.set(x, tall - r * Math.cos(angle), 0);
-      let taken = 0;
+      let taken = 0,
+        next = null; // the last speck still lying on the leaf
       dust.forEach((d, i) => {
         const picked = d.x < x && i / dust.length < carries;
         if (picked) taken++;
+        else next = d;
         // dust the drop has picked up rides inside it, low down
         specks.put(
           i,
@@ -1454,16 +1517,19 @@ SIMS["lotus-leaf-drop"] = {
       trail.position.x = (x - 3.5) / 2;
       trail.position.y = tall + 0.02;
       dustName.visible = taken < dust.length;
-      leafName.userData.set(
-        rough > 0.8 ? "lotus leaf: tiny waxy bumps" : rough < 0.2 ? "a smooth leaf" : "a leaf with low bumps",
-      );
+      if (next) dustName.position.copy(onLeaf(next.x, tall + 0.7, next.z));
+      dropName.position.copy(onLeaf(x, tall + r * (1 - Math.cos(angle)) + 0.65 + (rough < 0.2 ? 0.2 : 0), 0));
+      trailName.visible = trail.visible && x > -2;
+      trailName.position.copy(onLeaf((x - 3.5) / 2, 0.1, 1.2));
+      bumpName.visible = rough > 0.3;
+      leafName.userData.set(rough > 0.8 ? "lotus leaf" : rough < 0.2 ? "smooth leaf" : "low-bump leaf");
       S.say(
         (rough > 0.8
-          ? `The drop rests only on the tips of the bumps, with air underneath, so it stays round and rolls. Dust grips the water better than the waxy tips, so the drop carries it away${taken ? `: ${taken} specks so far` : ""}. Rain washes a lotus's leaves clean.`
+          ? `The drop sits on the bump tips, stays round and rolls. Dust grips the water better than the waxy tips, so it is carried away${taken ? ` (${taken} specks so far)` : ""}.`
           : rough < 0.2
-            ? "On a smooth leaf the water touches the whole surface under it. The drop spreads flat, slides, leaves a wet trail, and the dust stays where it was."
-            : "With low bumps the drop is rounder and takes some of the dust, but not all.") +
-          " The bumps are drawn huge: real ones are far too small to see, and the drop's shape here is a simple model.",
+            ? "On a smooth leaf the water touches all of it: the drop spreads flat, leaves a wet trail, and the dust stays."
+            : "With low bumps the drop is rounder and takes some dust, not all.") +
+          " Bumps drawn huge; the drop's shape is a simple model.",
       );
     };
     S.slider("Bumps on the leaf", [0, 1, 1, 0.05], "", (v) => ((rough = v), draw()));
@@ -1477,7 +1543,7 @@ SIMS["tube-lean"] = {
   title: "How far can a tube lean?",
   run(S) {
     const { T, scene, camera } = S,
-      CM = 0.16, // scene units for each centimetre
+      CM = 0.15, // scene units for each centimetre
       table = new T.Group(),
       stand = new T.Group(),
       card = lifeMesh(T, new T.BoxGeometry(15, 0.4, 15), simMat(T, 0xe67e22), [0, 0.2, 0]),
@@ -1497,8 +1563,15 @@ SIMS["tube-lean"] = {
       bob = lifeMesh(T, new T.SphereGeometry(0.8, 12, 10), new T.MeshBasicMaterial({ color: 0xffffff }), [0, 0, 5]),
       footMat = new T.MeshBasicMaterial({ color: 0x2ecc71 }),
       foot = lifeMesh(T, new T.BoxGeometry(1, 0.3, 1.5), footMat, [0, 0.1, 8.5]),
-      pointName = S.label("balance point", [0, 0, 0], 0.7),
-      footName = S.label("base", [0, 0, 0], 0.5);
+      names = {
+        point: S.label("balance point", [0, 0, 0], 0.7),
+        foot: S.label("base", [0, 0, 0], 0.7),
+        tube: S.label("paper tube", [0, 0, 0], 0.7),
+        string: S.label("string", [0, 0, 0], 0.7),
+        bob: S.label("weight", [0, 0, 0], 0.7),
+        table: S.label("tilting table", [0, 0, 0], 0.7),
+        katori: S.label("steel katori", [0, 0, 0], 0.7),
+      };
     stand.add(
       lifeMesh(T, new T.CylinderGeometry(3.35, 3.35, 30, 28, 1, true), simMat(T, 0xfdf2d0), [0, 15, 0]),
       card,
@@ -1514,10 +1587,11 @@ SIMS["tube-lean"] = {
       foot,
     );
     table.scale.setScalar(CM);
-    table.position.set(-0.8, -2.6, 0);
-    scene.add(table, lifeMesh(T, new T.BoxGeometry(11, 0.2, 4), simMat(T, 0x566573), [0, -3.6, 0]));
-    camera.position.set(0, 1.2, 12.5);
-    S.orbit.target.set(0, 0.4, 0);
+    table.position.set(-0.8, -1, 0);
+    scene.add(table, lifeMesh(T, new T.BoxGeometry(11, 0.2, 4), simMat(T, 0x566573), [0, -2, 0]));
+    S.label("support", [4.2, -2, 0.5], 0.7);
+    camera.position.set(0, -0.5, 13.5);
+    S.orbit.target.set(0, -0.8, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 22;
     let tilt = 8,
@@ -1546,17 +1620,24 @@ SIMS["tube-lean"] = {
       foot.scale.x = half * 2;
       footMat.color.set(lands > half * 0.8 ? 0xf39c12 : 0x2ecc71);
       table.updateMatrixWorld();
-      pointName.visible = footName.visible = !fallen;
-      pointName.position.copy(table.localToWorld(new T.Vector3(-13, high + 2, 5)));
-      footName.position.copy(table.localToWorld(new T.Vector3(-half - 4, -3.5, 9)));
+      for (const n of ["point", "foot", "string", "bob"]) names[n].visible = !fallen;
+      names.katori.visible = loaded && !fallen;
+      names.foot.userData.set(wide ? "card base" : "tube's base");
+      // a name rides on the table: where it sits is given in the table's own measures
+      const hang = (name, x, y, z) => names[name].position.copy(table.localToWorld(new T.Vector3(x, y, z)));
+      hang("point", -14, high + 3, 5);
+      hang("foot", -half - 8, -4, 9);
+      hang("string", lands / 2 + 15, high / 2, 5);
+      hang("bob", lands + 9, 7, 5);
+      hang("tube", fallen ? half + 14 : -14, fallen ? half + 8 : 26, 0);
+      hang("table", 15, -5, 9);
+      hang("katori", 17, 36, 0);
       S.say(
         (fallen
-          ? `Over it goes. The string from the balance point landed outside the base. This stand tips at about ${tips}°. Stand it up and change the base or the load.`
-          : `The string hangs straight down from the balance point (red). While it lands inside the base (green strip), the stand stands. ${lands > half * 0.8 ? "It is almost at the edge now. " : ""}This stand should tip at about ${tips}°.`) +
-          (wide && !fallen
-            ? " The paper did not change: only what the tube stands on. Standing is something the tube, its base and the table do together."
-            : "") +
-          " A model: test it with a real paper tube.",
+          ? `Over it goes: the string landed outside the base. This stand tips at about ${tips}°. Stand it up and try another base or load.`
+          : `The string hangs straight down from the balance point (red). While it lands inside the base (green), the stand stands.${lands > half * 0.8 ? " Nearly at the edge!" : ""} It should tip at about ${tips}°.`) +
+          (wide && !fallen ? " Same paper: only the base changed." : "") +
+          " A model: try a real tube.",
       );
     };
     const slider = S.slider("Tilt the table", [0, 35, 8, 0.5], "°", (v) => ((tilt = v), draw()));
@@ -1573,19 +1654,19 @@ const M2_PULPS = [
     name: "Cotton rags",
     color: 0xf7f3e8,
     long: 1,
-    says: "Old cotton cloth, the way the Kagzi papermakers of Sanganer near Jaipur make paper by hand. Cotton fibres are long, so the sheet is strong.",
+    says: "Old cotton cloth, as the Kagzi papermakers of Sanganer near Jaipur use. Long fibres make a strong sheet.",
   },
   {
     name: "Grasses",
     color: 0xdcd9a6,
     long: 0.75,
-    says: "Bamboo, straw or the crushed cane left after sugar is made. Many mills in India use these in place of trees.",
+    says: "Bamboo, straw or crushed sugarcane left after sugar is made: many Indian mills use these instead of trees.",
   },
   {
     name: "Wood",
     color: 0xd9b98a,
     long: 0.55,
-    says: "Wood chips, cooked and beaten until the fibres come apart. Most paper today is made this way, and it costs trees, water and energy.",
+    says: "Wood chips, cooked and beaten until the fibres come apart. Most paper is made this way, costing trees, water and energy.",
   },
 ];
 const M2_PULP_STEPS = ["1 beat", "2 dip and lift", "3 drain", "4 press and dry", "a sheet of paper"];
@@ -1613,8 +1694,11 @@ SIMS["pulp-to-sheet"] = {
       mesh = document.createElement("canvas"),
       drips = m2Many(T, new T.SphereGeometry(0.06, 8, 6), lifeMat(T, 0x6ab7f5), 10),
       press = lifeMesh(T, new T.BoxGeometry(4.3, 0.3, 2.8), simMat(T, 0x6e4b2a), [0, 0, 0]),
-      stepName = S.label("", [0, 3.3, 0], 0.8),
-      mouldName = S.label("mould (a screen)", [3.3, 0, 0], 0.7),
+      stepName = S.label("", [0, 3.0, 0], 0.8),
+      mouldName = S.label("mould (screen)", [3.5, 0, 0], 0.7),
+      fibreName = S.label("plant fibres", [0, 0, 0.8], 0.7),
+      dripName = S.label("water drops", [3.3, 0, 0.8], 0.6),
+      pressName = S.label("press", [3.3, 0, 0.8], 0.7),
       wallMat = simMat(T, 0x7b5b3a),
       g = mesh.getContext("2d");
     mesh.width = mesh.height = 128;
@@ -1645,9 +1729,9 @@ SIMS["pulp-to-sheet"] = {
       lifeMesh(T, new T.BoxGeometry(0.2, 2.3, 3.5), wallMat, [-3, -1.75, 0]),
       lifeMesh(T, new T.BoxGeometry(0.2, 2.3, 3.5), wallMat, [3, -1.75, 0]),
     );
-    S.label("tub of water", [0, -3.4, 1.8], 0.6);
-    camera.position.set(0, 3.4, 11.5);
-    S.orbit.target.set(0, -0.2, 0);
+    S.label("tub of water", [-4.4, -1.8, 1.8], 0.7);
+    camera.position.set(0, 1.9, 13);
+    S.orbit.target.set(0, -1.7, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 22;
     let step = 1.6,
@@ -1666,6 +1750,7 @@ SIMS["pulp-to-sheet"] = {
             p = [0, 1, 2].map((k) =>
               m2Mix(m2Mix(f.lump[k], f.loose[k], freed), k === 1 ? y + 0.03 + f.mat[1] * thick : f.mat[k], on),
             );
+          if (i === 0) fibreName.position.set(p[0], p[1] + 0.7, 0.8); // the name rides above the first fibre
           many.put(
             i,
             p,
@@ -1686,18 +1771,22 @@ SIMS["pulp-to-sheet"] = {
         drips.done();
         press.visible = step > 3 && step < 3.8;
         press.position.y = y + 0.25 + 1.2 * Math.abs(step - 3.4) * 2.5;
+        pressName.visible = press.visible;
+        pressName.position.y = press.position.y;
+        dripName.visible = step > 1.5 && step < 3;
+        dripName.position.y = y - 0.9;
         stepName.userData.set(M2_PULP_STEPS[Math.min(4, Math.floor(step))]);
         S.say(
           (step < 1
-            ? `Beat. ${pulp.says} Soaked and beaten in water, the lumps come apart into single fibres.`
+            ? `Beat. ${pulp.says} The lumps come apart into single fibres.`
             : step < 2
-              ? "Dip and lift. The papermaker dips the mould into the tub and lifts it level. The screen lets water through and holds fibres back, lying every way."
+              ? "Dip and lift: the mould goes into the tub and comes up level. The screen lets water through and holds fibres back."
               : step < 3
-                ? "Drain. Water runs out through the screen. The fibres sink onto each other in a wet mat."
+                ? "Drain: water runs out through the screen and the fibres sink into a wet mat."
                 : step < 4
-                  ? "Press and dry. Pressing squeezes out more water and pushes the fibres close. As they dry they hold on to each other."
-                  : "A sheet of paper: a thin mat of plant fibres. No glue was used. The fibres hold each other where they touch.") +
-            " The fibres are drawn much bigger than real ones.",
+                  ? "Press and dry: pressing squeezes out water and pushes the fibres close. As they dry they hold each other."
+                  : "A sheet of paper: a thin mat of plant fibres, no glue. The fibres hold each other where they touch.") +
+            " Fibres drawn much bigger than real ones.",
         );
       };
     S.slider("Step", [0, 4, 1.6, 0.05], "", (v) => ((step = v), draw()));
@@ -1726,7 +1815,7 @@ SIMS["fill-the-bus"] = {
       box = new T.BoxGeometry(1, 1, 1),
       lanes = M2_RIDES.map((r, i) => ({
         ...r,
-        z: [-2.3, -1.1, 1.3][i],
+        z: [-2.3, -1.1, 0.5][i],
         many: m2Many(T, box, simMat(T, r.color, 0.5), PEOPLE),
         heads: m2Many(T, new T.SphereGeometry(0.06, 8, 6), simMat(T, 0xfde3a7), PEOPLE),
         cans: m2Many(T, new T.CylinderGeometry(0.11, 0.11, 1, 10), simMat(T, 0xf1c40f, 0.4), 34),
@@ -1734,12 +1823,14 @@ SIMS["fill-the-bus"] = {
       panel = mechText(S, [0, 0, 0], 0.012, 4, true);
     lanes.forEach((l, i) => {
       scene.add(l.many.mesh, l.heads.mesh, l.cans.mesh);
-      S.label(l.name, [-4.2, 0.5, [-2.3, -0.6, 1.7][i]], 0.45);
+      S.label(l.name, [-3.8, 0.8, [-2.4, -1.2, 0.3][i]], 0.7);
     });
-    scene.add(lifeMesh(T, new T.BoxGeometry(11.5, 0.1, 6.4), simMat(T, 0x4a4f57), [0.4, -0.05, 0]));
-    S.label("fuel for the trip", [3.9, 0.9, -3], 0.7);
-    camera.position.set(0, 8.5, 8.5);
-    S.orbit.target.set(0.3, 0, 0);
+    scene.add(lifeMesh(T, new T.BoxGeometry(11.5, 0.1, 5), simMat(T, 0x4a4f57), [0.4, -0.05, -0.8]));
+    S.label("road", [4.3, 0.3, 1.3], 0.7);
+    S.label("can = 1 litre", [3.9, 0.9, -3.1], 0.7);
+    S.label("riders: dots", [-1.6, 0.9, -3.3], 0.7);
+    camera.position.set(0, 7.2, 8.9);
+    S.orbit.target.set(0.3, 0, 1.6);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 22;
     S.orbit.maxPolarAngle = 1.5;
@@ -1797,9 +1888,9 @@ SIMS["fill-the-bus"] = {
       S.say(
         `${people} ${people > 1 ? "people go" : "person goes"} ${M2_TRIP} km. Each yellow can is one litre of fuel. ${
           best === "bus"
-            ? "The bus burns the most fuel of any one vehicle, but one bus carries everybody, so it uses the least here."
-            : `With so few riders the big bus is mostly empty seats, and the ${best} use the least. Sharing saves fuel only when the seats are filled.`
-        } ${share ? "" : "With one person in each car and scooter, the road fills up and so do the cans. "}The numbers are rough ones for a city bus, a car and a scooter: real ones differ, and a full bus burns a little more than an empty one.`,
+            ? "One full bus uses the least."
+            : `The bus is mostly empty seats, so the ${best} use the least.`
+        } ${share ? "" : "One person in each car and scooter fills the road and the cans. "}Rough numbers: a full bus burns a bit more.`,
       );
     };
     S.slider("People travelling", [1, 50, 30, 1], "", (v) => ((people = v), draw()));

@@ -134,7 +134,7 @@ SIMS["orrery"] = {
             ringGeo,
             new T.LineBasicMaterial({ color: 0x8aa0d0, transparent: true, opacity: 0.45 }),
           ),
-          label = S.label(p.name, [0, 0, 0], 0.5);
+          label = S.label(p.name, [0, 0, 0], 0.8);
         hit.userData.i = i;
         body.add(ball, hit);
         if (p.name === "Saturn") {
@@ -156,9 +156,13 @@ SIMS["orrery"] = {
     mark.renderOrder = 9;
     mark.visible = false;
     scene.add(mark);
+    const sunName = S.label("Sun", [0, 0.9, 0], 0.8),
+      pathName = S.label("Orbit path", [0, 0.1, 0], 0.8),
+      yearsName = S.label("", [0, 0.2, -7.8], 0.9);
     S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 24;
-    camera.position.set(0, 10, 8.5);
+    S.orbit.maxDistance = 26;
+    camera.position.set(0, 14.5, 15.2);
+    S.orbit.target.set(0, 0, 2.9); // the rings sit in the top part of the picture, clear of the text panel
 
     let years = 0,
       speed = 0.5,
@@ -171,17 +175,16 @@ SIMS["orrery"] = {
     const lerp = (a, b, k) => a + (b - a) * k,
       say = () => {
         const p = ORRERY_PLANETS[sel],
-          scale = real
-            ? "Real distances: see how empty space is! The planets are still drawn far too big. At this scale the Earth would be too small to see. A picture cannot show true sizes and true distances together."
-            : "Not to scale: the planets are drawn far too big, and the spaces between their paths far too small, so they fit on your screen. Real orbits are very slightly oval, drawn round here.";
-        let t = `${years.toFixed(1)} Earth years have passed. `;
+          scale = real ? "Real distances; planets drawn too big." : "Not to scale.";
+        yearsName.userData.set(`${years.toFixed(1)} Earth years gone by`);
+        let t;
         if (p) {
-          t += `${p.name}: ${p.fact} ${years / p.yr < 0.1 ? "It has hardly begun its first lap." : `It has gone round the Sun ${(years / p.yr).toFixed(1)} times so far.`} One lap, its year, takes ${p.lap}. ${orreryAgeLine(p, age)}`;
+          t = `${p.name} (its year: ${p.lap}): ${p.fact} ${orreryAgeLine(p, age)}`;
           if (numbers)
-            t += ` It is ${p.a} times as far from the Sun as the Earth is, and sunlight takes ${(p.a * 8.3).toFixed(0)} minutes to get there.`;
-        } else {
-          t += `Mercury, nearest the Sun, whizzes round in 88 days. Neptune, the farthest, takes 165 years. The farther from the Sun, the longer the year. Tap a planet to meet it.`;
-        }
+            t += ` It is ${p.a} times as far from the Sun as Earth; sunlight takes ${(p.a * 8.3).toFixed(0)} minutes to get there.`;
+        } else
+          t =
+            "Mercury goes round in 88 days, Neptune takes 165 years: the farther out, the longer the year. Tap a planet.";
         S.say(`${t} ${scale}`);
       },
       place = () => {
@@ -196,6 +199,8 @@ SIMS["orrery"] = {
           label.position.set(body.position.x, 0.55, body.position.z);
           label.visible = near;
         }
+        pathName.position.z = -orreryRadius(4, m);
+        sunName.position.y = lerp(0.9, 0.3, m);
         sunBall.scale.setScalar(lerp(1, 0.16, m));
       },
       choose = (i) => {
@@ -305,7 +310,7 @@ SIMS["earth-spin"] = {
           spot = onEarth(T, c.lat, c.lon, R * 1.01);
         pin.position.copy(spot);
         globe.add(pin);
-        return { pin, spot, label: S.label(c.name, [0, 0, 0], 0.4) };
+        return { pin, spot, label: S.label(c.name, [0, 0, 0], 0.7) };
       });
     globe.add(skin);
     sunBall.position.set(3.5, 0.8, 0);
@@ -314,11 +319,15 @@ SIMS["earth-spin"] = {
         new T.ArrowHelper(new T.Vector3(-1, 0, 0), new T.Vector3(3.2, 0.8 + z * 0.5, z), 1, 0xffc83d, 0.3, 0.17),
       );
     scene.add(globe, sunBall, axis);
-    S.label("Sun, far away", [3.1, 1.7, 0], 0.4);
-    S.label("North Pole", [0, R * 1.25 + 0.3, 0], 0.4);
-    camera.position.set(3, 3.2, 5.8);
+    S.label("Sun, far away", [3.4, 1.9, 0], 0.7);
+    S.label("Sunlight", [3.1, -0.2, 0], 0.7);
+    S.label("Earth", [-2.6, -1.9, 0], 0.7);
+    S.label("North Pole", [-1.5, R * 1.25 + 0.25, 0], 0.7);
+    S.label("Spin axis", [1.7, R * 1.25 + 0.25, 0], 0.7);
+    camera.position.set(4.5, 4.8, 8.7);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 14;
+    life4Lift(S); // the Earth sits in the top part of the picture, clear of the text panel
 
     let utc = 4,
       speed = 1,
@@ -337,12 +346,9 @@ SIMS["earth-spin"] = {
             day: "It is day: the Sun is up and lights it.",
             twilight: "It is twilight: the Sun is just below the edge, and the sky still glows.",
             night: "It is night: this place has turned away from the Sun.",
-          },
-          all = spots()
-            .map((s, i) => `${EARTH_CITIES[i].name} ${earthClock(utc + EARTH_CITIES[i].tz)} (${earthSunState(s.sinH)})`)
-            .join(", ");
+          };
         S.say(
-          `${c.name}, ${earthClock(utc + c.tz)}: ${words[st]} At this very moment: ${all}. The Earth turns from west to east, so the Sun seems to rise in the east first. The Sun does not move: the Earth turns. (Today the Sun is over the equator, so day and night are about equal everywhere. Clocks ignore daylight saving. The real Sun is much bigger and much farther away than drawn.)`,
+          `${c.name}, ${earthClock(utc + c.tz)}: ${words[st]} The Earth turns from west to east, so the Sun seems to rise in the east first. Today day and night are about equal.`,
         );
       },
       // turn the Earth to the time, and show only the names on the side facing us
@@ -354,6 +360,9 @@ SIMS["earth-spin"] = {
           pin.scale.setScalar(i === sel ? 1.8 : 1);
           label.position.copy(n.clone().multiplyScalar(R * 1.16));
           label.visible = n.dot(eye) > 0.3;
+          label.userData.set(
+            i === sel ? `${EARTH_CITIES[i].name} ${earthClock(utc + EARTH_CITIES[i].tz)}` : EARTH_CITIES[i].name,
+          );
         });
       };
     const timeS = S.slider("Time in London (24-hour clock)", [0, 24, utc, 0.05], "h", (v) => {
@@ -414,12 +423,12 @@ const earthTemp = (d) => {
 };
 const earthLayerAt = (d) =>
   d < EARTH_CRUST_KM
-    ? "You are in the crust: the thin outer skin of hard rock that we live on. Under the sea it is only about 7 km thick, under big mountains up to about 70 km. (Drawn here at 35 km, the usual thickness under land.)"
+    ? "You are in the crust: the thin hard skin we live on, about 7 km thick under the sea and up to 70 km under mountains."
     : d < EARTH_MANTLE_BASE
-      ? "You are in the mantle: hot rock, about 2,900 km thick, most of the Earth. It is solid, yet over millions of years it flows very slowly, like very stiff dough. Its hard top joins the crust to make the plates that move."
+      ? "You are in the mantle: hot solid rock, 2,900 km thick, that flows very slowly over millions of years, like stiff dough."
       : d < EARTH_CORE_BASE
-        ? "You are in the outer core: liquid iron and nickel, about 2,300 km thick. The metal moving about makes the Earth's magnetic field, which turns a compass needle."
-        : "You are in the inner core: a ball of solid iron and nickel, smaller than the Moon. It is squeezed so hard that it stays solid even though it is nearly as hot as the surface of the Sun.";
+        ? "You are in the outer core: liquid iron and nickel. Its moving makes the Earth's magnetic field."
+        : "You are in the inner core: a solid iron and nickel ball, squeezed so hard it stays solid though nearly as hot as the Sun's surface.";
 SIMS["earth-layers"] = {
   title: "Inside the Earth",
   run(S) {
@@ -444,14 +453,16 @@ SIMS["earth-layers"] = {
     S.sun.position.set(5, 6, 9);
     S.sun.intensity = 2;
     S.ambient.intensity = 0.9;
-    S.label("Crust", at(EARTH_RADIUS_KM * 1.1, 40), 0.42);
-    S.label("Mantle", at(4900, -42), 0.45);
-    S.label("Outer core", at(2300, 62), 0.45);
-    S.label("Inner core", [0.05, -0.1, 0.05], 0.4);
-    S.label("Deepest hole: 12 km", at(EARTH_RADIUS_KM * 1.2, -8), 0.38);
-    camera.position.set(4.3, 2.5, 6.6);
+    const probeName = S.label("", [0, -R - 0.4, 0.3], 1.3);
+    S.label("Crust", at(EARTH_RADIUS_KM * 1.12, 40), 0.7);
+    S.label("Mantle", at(4900, -42), 0.7);
+    S.label("Outer core", at(2300, 62), 0.7);
+    S.label("Inner core", [0.05, -0.1, 0.05], 0.7);
+    S.label("Deepest hole: 12 km", at(EARTH_RADIUS_KM * 1.3, -6), 0.7);
+    camera.position.set(6, 3.5, 9.2);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 16;
+    life4Lift(S); // the Earth sits in the top part of the picture, clear of the text panel
 
     let pct = 8,
       thick = false;
@@ -475,8 +486,9 @@ SIMS["earth-layers"] = {
       say = () => {
         const d = (pct / 100) * EARTH_RADIUS_KM,
           t = Math.round(earthTemp(d) / 100) * 100;
+        probeName.userData.set(`You are here: ${Math.round(d).toLocaleString()} km down`);
         S.say(
-          `${earthLayerAt(d)} Depth ${Math.round(d).toLocaleString()} km, about ${Math.round(EARTH_RADIUS_KM - d).toLocaleString()} km still to go to the centre. About ${t.toLocaleString()}°C here. Nobody has been here, or dug here: the deepest hole ever drilled is 12 km (Kola, Russia) and it did not even get through the crust. We know the layers from how earthquake waves travel through the Earth. The colours are labels, not what the layers look like.${thick ? " The crust is drawn 20 times too thick, so you can see it." : ""}`,
+          `${earthLayerAt(d)} About ${t.toLocaleString()}°C here. We know the layers from earthquake waves.${thick ? " Crust drawn 20 times too thick." : ""}`,
         );
       },
       dig = (v) => {
@@ -550,25 +562,25 @@ const PLATE_MODES = [
     name: "India meets Asia",
     quakes: [0.45, 0.68, 0.9],
     focus: [0, -0.5],
-    note: "Two continents are pushed together. Neither is heavy enough to sink, so the rock crumples upward into mountains, with a deep root below. This is how the Himalaya rose, as India (the Indian plate) moved north into Asia. India still moves about 5 cm a year, and the Himalaya still rise a few millimetres a year. Nepal's big earthquake of 2015 came from this squeeze: the rock sticks, then jerks.",
+    note: "Two continents push together and neither sinks, so the rock crumples up into the Himalaya, which India's push still raises. Nepal's 2015 earthquake came from this squeeze.",
   },
   {
     name: "Sea meets land",
     quakes: [0.4, 0.62, 0.85],
     focus: [1, -0.9],
-    note: "Heavy sea floor meets lighter land and slides down under it into the hot mantle, leaving a deep trench. Rock melts down there, and the melt rises to feed volcanoes. India's Andaman Islands sit along such a line, with Barren Island, India's only active volcano. The great 2004 tsunami began when this sea floor jerked.",
+    note: "Heavy sea floor slides under lighter land; the melt rises to feed volcanoes like Barren Island, India's only active one. The 2004 tsunami began as this sea floor jerked.",
   },
   {
     name: "Pull apart",
     quakes: [0.3, 0.6],
     focus: [0, -0.5],
-    note: "The ground is stretched until it splits. The middle sinks into a rift valley, hot rock rises, and new ground is made. Water can flood in and make a new sea. Africa's Rift Valley is doing this now, and the Red Sea is a young ocean. India itself broke away from Africa and Madagascar this way, long ago.",
+    note: "The ground stretches and splits; the middle sinks and hot rock rises to make new ground. Africa's Rift Valley does this now; India broke away this way long ago.",
   },
   {
     name: "Slide past",
     quakes: [],
     focus: [0, 0.05],
-    note: "Two blocks grind past each other, seen from above. The edge sticks, the road bends and strain builds (it turns red), then the rock slips with a jolt: an earthquake. The jolts come at uneven times, so we cannot say exactly when. The western edge of the Indian plate, in Pakistan and Afghanistan, is a sliding edge like this.",
+    note: "Two blocks grind past; the edge sticks, strain builds (red), then it slips: an earthquake, at uneven times. The Indian plate's western edge slides like this.",
   },
 ];
 SIMS["plate-boundaries"] = {
@@ -602,7 +614,8 @@ SIMS["plate-boundaries"] = {
       sparks = Array.from({ length: 24 }, () => ({ x: 0, y: -9, vx: 0, vy: 0 })),
       sparkPos = new T.BufferAttribute(new Float32Array(sparks.length * 3), 3),
       sparkMesh = new T.Points(new T.BufferGeometry(), new T.PointsMaterial({ color: 0xff7a1f, size: 0.09 })),
-      labels = [0, 1, 2].map(() => S.label("", [0, 0, 0], 0.45)),
+      labels = [0, 1, 2, 3, 4, 5, 6].map(() => S.label("", [0, 0, 0], 1)),
+      quakeName = S.label("Earthquake!", [0, 0, 0], 1),
       arrows = [0, 1].map(() => new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(), 1, 0xffc83d, 0.3, 0.2));
     S.sun.position.set(3, 6, 9);
     S.sun.intensity = 2.2;
@@ -610,7 +623,7 @@ SIMS["plate-boundaries"] = {
     sparkMesh.geometry.setAttribute("position", sparkPos);
     sparkMesh.frustumCulled = false;
     ring.renderOrder = 8;
-    ring.visible = false;
+    ring.visible = quakeName.visible = false;
     scene.add(world, ring, tiles, road, sparkMesh, ...arrows);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 20;
@@ -727,9 +740,13 @@ SIMS["plate-boundaries"] = {
         const fx = -3.8 + 1.6 * Math.min(1, t / 0.25) + 0.2 * t;
         flag(fx, top(fx));
         flag(3.8, top(3.8));
-        name(0, "India (plate)", -3.3, 2.1);
-        name(1, "Asia", 3.5, 2.1);
-        name(2, c > 0.4 ? "Himalaya" : "", 0, top(0) + 0.6);
+        name(0, "India (plate)", -2.6, 2.5);
+        name(1, "Asia", 2.3, 2.5);
+        name(2, c > 0.4 ? "Himalaya" : "", 0, top(0) + 0.8);
+        name(3, "Push", -3.9, 1.0);
+        name(4, "Hot mantle", 3.0, -2.2);
+        name(5, gap > 0.5 ? "Sea" : "", 0, 0.5);
+        name(6, "Flag: a place", 4.0, 1.35);
         push(0, [-4.4, 1.5, 0.3], [1, 0, 0]);
       },
       drawSubduct = () => {
@@ -800,9 +817,12 @@ SIMS["plate-boundaries"] = {
           m.visible = t > 0.3;
           world.add(m);
         }
-        name(0, "Sea floor (sinks)", -3.2, 0.7);
-        name(1, "Land", 3.8, 1.5);
-        name(2, t > 0.35 ? "Volcanoes" : "", 2.8, v[1] + 0.7);
+        name(0, "Sea floor (sinks)", -3.0, 1.2);
+        name(1, "Land", 3.9, 1.6);
+        name(2, t > 0.35 ? "Volcanoes" : "", 2.8, v[1] + 0.8);
+        name(3, "Push", -4.4, 0.15);
+        name(4, t > 0.3 ? "Melting rock" : "", 0.1, -1.6);
+        name(5, "Hot mantle", 3.0, -2.4);
         push(0, [-4.5, 0.6, 0.3], [1, 0, 0]);
         if (t > 0.55 && !S.calm) sparkle(v[0], v[1] + 0.1);
       },
@@ -856,9 +876,13 @@ SIMS["plate-boundaries"] = {
         magma.position.set(0, botC(0) - 0.25, PLATE_D / 2 + 0.01);
         world.add(magma);
         const v = cone(0, topC(0), 0.45 * plateStep(t / 0.3));
-        name(0, "Land", -3.6, 1.4);
-        name(1, "Land", 3.6, 1.4);
-        name(2, t > 0.3 ? "New sea floor" : "Rift valley", 0, 1.1);
+        name(0, "Land", -4.5, 1.2);
+        name(1, "Land", 4.5, 1.2);
+        name(2, t > 0.3 ? "New sea floor" : "Rift valley", 0, 1.3);
+        name(3, "Pull", -2.7, 1.8);
+        name(4, "Pull", 2.7, 1.8);
+        name(5, "Hot rock rising", 0, botC(0) - 0.9);
+        name(6, "Hot mantle", 3.0, -2.4);
         push(0, [-2.2, 1, 0.3], [-1, 0, 0]);
         push(1, [2.2, 1, 0.3], [1, 0, 0]);
         if (t > 0.3 && !S.calm) sparkle(v[0], v[1] + 0.1);
@@ -889,6 +913,9 @@ SIMS["plate-boundaries"] = {
         name(0, `Strain stored: ${Math.round(Math.min(1, deficit / PLATE_STRAIN_MAX) * 100)}%`, 0, 0.9, 0);
         name(1, "West block", -3.2, 0.9, -3.4);
         name(2, "East block", 3.2, 0.9, 3.4);
+        name(3, "Road", -3.7, 0.5, shift(-3.7) + 0.7);
+        name(4, "Block moves", -3.2, 0.9, -1.6);
+        name(5, "Block moves", 3.2, 0.9, 1.6);
         push(0, [-3.2, 0.3, -2.2], [0, 0, -1]);
         push(1, [3.2, 0.3, 2.2], [0, 0, 1]);
       },
@@ -899,30 +926,26 @@ SIMS["plate-boundaries"] = {
         [drawSqueeze, drawSubduct, drawRift, drawSlide][mode]();
       },
       say = () => {
-        const pace =
-          mode === 3
-            ? "Real blocks creep only a few centimetres a year; the picture speeds that up a lot."
-            : "Real plates move about as fast as a fingernail grows, around 5 cm a year. Millions of years are squeezed into seconds here, and mountains and layers are drawn taller and thicker than true.";
-        S.say(
-          `${PLATE_MODES[mode].name}. ${quake ? quake + " " : ""}${PLATE_MODES[mode].note} ${pace} A model: real ground is far more complicated.`,
-        );
+        const pace = mode === 3 ? "Real blocks creep; sped up here." : "Real plates creep; sped up here.";
+        S.say(`${quake ? quake + " " : ""}${PLATE_MODES[mode].note} ${pace}`);
       },
       view = () => {
         const side = mode !== 3;
-        camera.position.set(0, side ? 0.5 : 9, side ? 9.8 : 5.5);
-        S.orbit.target.set(0, side ? -0.8 : 0, 0);
+        camera.position.set(0, side ? -1 : 13, side ? 12.5 : 10.3);
+        S.orbit.target.set(0, side ? -2.3 : 0, side ? 0 : 2.4); // the picture sits in the top part, clear of the text panel
         S.orbit.update();
       },
       // an earthquake when the story passes a jolt going forwards: a red ring at the place it starts, and a shake
       jolt = (from, to) => {
         const list = mode === 3 ? plateJolts() : PLATE_MODES[mode].quakes;
         if (!list.some((q) => from < q && q <= to)) return;
-        quake = "Earthquake! The rock was stuck, then slipped and shook.";
+        quake = "Earthquake!";
         ring.position.set(...PLATE_MODES[mode].focus, 0.1);
         ring.rotation.x = mode === 3 ? -Math.PI / 2 : 0;
         ring.scale.setScalar(S.calm ? 1.2 : 0.2);
         ring.material.opacity = 1;
         ring.visible = true;
+        quakeName.position.set(PLATE_MODES[mode].focus[0], PLATE_MODES[mode].focus[1] + 1.2, 0.3);
         shake = S.calm ? 0 : 1;
       };
     const timeS = S.slider("Time passing (story of millions of years)", [0, 100, 40, 0.5], "%", (v) => {
@@ -962,6 +985,7 @@ SIMS["plate-boundaries"] = {
     btns[0].setAttribute("aria-pressed", true);
     view();
     S.frame((dt) => {
+      quakeName.visible = ring.visible;
       if (play && !S.calm) timeS.set(t >= 1 ? 0 : Math.min(100, t * 100 + dt * 7));
       if (ring.visible && !S.calm) {
         ring.scale.addScalar(dt * 3);

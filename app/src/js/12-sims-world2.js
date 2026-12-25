@@ -23,11 +23,16 @@ SIMS["cooling-crystals"] = {
     scene.add(
       new T.Mesh(new T.BoxGeometry(6, 1.2, 6), [side, side, new T.MeshBasicMaterial({ map: tex }), side, side, side]),
     );
-    camera.position.set(0, 9.5, 5);
-    S.orbit.target.set(0, 0, 0);
+    camera.position.set(0, 10, 9.4);
+    S.orbit.target.set(0, 0, 2.6);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 16;
-    const melt = S.label("melted rock", [0, 1.2, 0], 0.8);
+    const melt = S.label("melted rock", [0, 1.2, 0], 0.9);
+    S.label("rock slab", [-1.7, 0.9, 3.7], 0.8);
+    S.label("white: quartz", [-3.5, 0.8, -3.8], 0.7);
+    S.label("pink: feldspar", [0, 0.8, -3.8], 0.7);
+    S.label("black: mica", [3.5, 0.8, -3.8], 0.7);
+    const edges = S.label("crystal edge", [1.7, 0.9, 3.7], 0.8);
     let slow = 4,
       time = 55,
       playing = false;
@@ -55,16 +60,17 @@ SIMS["cooling-crystals"] = {
       g.putImageData(img, 0, 0);
       tex.needsUpdate = true;
       melt.visible = time < 60;
+      edges.visible = time >= 60 && slow >= 3;
       const size =
         slow >= 4
-          ? "big crystals you can see, like the grains in granite"
+          ? "big crystals, like granite"
           : slow >= 3
             ? "middle-sized crystals"
-            : "crystals so tiny that the rock looks plain, like the dark basalt of the Deccan";
+            : "tiny crystals, like the dark basalt of the Deccan";
       S.say(
         time < 100
-          ? `The melt is cooling. Crystals start at many spots and grow until they bump into each other. ${slow >= 4 ? "Cooling slowly, deep underground, gives each crystal a long time to grow." : slow <= 2 ? "Cooling fast, as lava in the open air, leaves almost no time to grow." : ""}`
-          : `All solid: ${size}. Slow cooling gives few, big crystals. Fast cooling gives many tiny ones. (In life, granite and basalt are also made of different minerals.)`,
+          ? `Crystals start at many spots and grow until they touch. ${slow >= 4 ? "Slow cooling underground gives each a long time." : slow <= 2 ? "Fast cooling, like lava in air, leaves little time." : "Look at how many there are."}`
+          : `All solid: ${size}. Slow cooling makes few, big crystals; fast makes many tiny ones. (Real granite and basalt differ in minerals too.)`,
       );
     };
     S.slider("Cooling: 1 fast, 5 slow", [1, 5, 4, 1], "", (v) => {
@@ -112,7 +118,8 @@ SIMS["wet-side-dry-side"] = {
       bars = [-1.5, 4].map((x) =>
         lifeMesh(T, new T.CylinderGeometry(0.22, 0.22, 1, 16), lifeMat(T, 0x3f8fe0), [x, 0, 1.7]),
       ),
-      names = [S.label("sea side", [-1.5, 0, 1.7], 0.85), S.label("far side", [4, 0, 1.7], 0.85)],
+      names = [S.label("sea side rain", [-1.5, 0, 1.7], 0.8), S.label("far side rain", [4, 0, 1.7], 0.8)],
+      cloudName = S.label("rain cloud", [0, 0, 0], 0.8),
       peak = S.label("Western Ghats", [0, 3, 0], 0.9);
     let hill = 2.5,
       wet = 0.9,
@@ -122,9 +129,11 @@ SIMS["wet-side-dry-side"] = {
     scene.add(land, rain, ...clouds, ...trees, ...bars, w2Box(T, [2.6, 0.5, 3], 0x2f6fd0, [-5.75, -0.27, 0]));
     for (const y of [0.6, 1.2, 1.8])
       scene.add(new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(-7, y, 0), 1.6, 0xffffff, 0.4, 0.22));
-    S.label("wet sea wind", [-5.4, 2.6, 0], 0.85);
-    camera.position.set(0, 3.5, 14.5);
-    S.orbit.target.set(0, 1.2, 0);
+    S.label("wet sea wind", [-5.2, 2.4, 0], 0.8);
+    S.label("sea", [-5.9, 0.7, 1.5], 0.8);
+    S.label("trees", [-3.3, -0.1, 1.4], 0.8);
+    camera.position.set(0, 2.6, 14);
+    S.orbit.target.set(0, -0.7, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 22;
     const build = () => {
@@ -168,8 +177,12 @@ SIMS["wet-side-dry-side"] = {
         b.position.y = ground(b.position.x) + h / 2;
         names[i].position.y = ground(b.position.x) + h + 0.45;
       });
-      peak.position.y = ground(0) + 2.2;
+      peak.position.set(1.3, ground(1.3) * 0.5, 0);
       peak.visible = hill > 0.6;
+      const wettest = fall.indexOf(Math.max(...fall)),
+        raining = fall[wettest] > 0.005;
+      cloudName.visible = raining;
+      cloudName.position.set(X0 + wettest * STEP, ground(X0 + wettest * STEP) + 2.3, 0);
       drops = [];
       fall.forEach((r, i) => {
         for (let k = 0; k < Math.round(r * 220); k++)
@@ -180,10 +193,10 @@ SIMS["wet-side-dry-side"] = {
       const times = sides[1] > 0.0005 ? sides[0] / sides[1] : 99;
       S.say(
         hill < 0.6
-          ? "Flat land: the wet wind blows straight across and drops a little rain everywhere. Raise the hills."
+          ? "Flat land: the wet wind drops a little rain everywhere. Raise the hills!"
           : times < 1.5
             ? "This wind is too dry to shed extra rain as it climbs. Both sides get about the same."
-            : "The hills push the wet wind up. High air is cold and holds less water, so rain falls on the sea side and little is left for the far side: a rain shadow. The blue bars show a year of rain. (A simple model. In life Mangaluru gets about 300 cm of rain a year, Bengaluru about 100 cm.)",
+            : "Wind pushed up the hill gets cold and drops its rain on the sea side. The far side stays dry: a rain shadow. Blue bars: a year's rain. (A model; Mangaluru gets about 300 cm, Bengaluru 100 cm.)",
       );
     };
     // rain streaks from the cloud down to the ground; t moves them
@@ -215,7 +228,8 @@ SIMS["shade-road"] = {
       road = w2Box(T, [14, 0.1, 2.2], 0x6f737c, [0, 0.05, 0]),
       soil = w2Box(T, [16, 0.1, 10], 0xb89a6a, [0, -0.02, 0]),
       sunBall = lifeMesh(T, new T.SphereGeometry(0.5, 20, 12), new T.MeshBasicMaterial({ color: 0xffd23d }), [0, 0, 0]),
-      sunName = S.label("Sun", [0, 0, 0], 0.7),
+      sunName = S.label("Sun", [0, 0, 0], 1.2),
+      shadeName = S.label("tree shade", [0, 0.3, 0], 1.2),
       trees = [-5, -3, -1, 1, 3, 5].map((x) => {
         const t = new T.Group();
         t.add(
@@ -240,9 +254,12 @@ SIMS["shade-road"] = {
       scene.add(house);
     });
     trees.forEach((t) => t.children.forEach((m) => (m.castShadow = true)));
-    S.label("neem trees", [0, 4.6, 2], 0.9);
-    camera.position.set(0, 10, 16.5);
-    S.orbit.target.set(0, 1.5, 0);
+    const treesName = S.label("neem trees", [3.4, 0.4, 4.2], 1.2);
+    S.label("road", [0.6, 0.3, -0.9], 1.2);
+    S.label("houses", [-1.5, 3.2, -3], 1.2);
+    S.label("ground", [-5.8, 0.2, 4.2], 1.2);
+    camera.position.set(0, 18, 8.8);
+    S.orbit.target.set(0, 0, 3.4);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 24;
     let hour = 10,
@@ -255,6 +272,10 @@ SIMS["shade-road"] = {
       sunBall.position.copy(dir).multiplyScalar(7);
       sunName.position.copy(sunBall.position).add(new T.Vector3(0, 0.9, 0));
       trees.forEach((t, i) => (t.visible = [2, 3, 1, 4, 0, 5].indexOf(i) < count));
+      // the shadow of the first tree's leaves: from the leaves, follow the light's way down to the ground
+      const lean = (2.7 * 0.8) / Math.max(dir.y, 0.2);
+      shadeName.visible = treesName.visible = count > 0;
+      shadeName.position.set(Math.max(-6, Math.min(6, trees[2].position.x - dir.x * lean)), 0.3, 2 - dir.z * lean);
       // how much of the road is in a tree's shadow: from points on the road, look towards the Sun
       let shaded = 0,
         all = 0;
@@ -276,8 +297,8 @@ SIMS["shade-road"] = {
         when = hour < 9 ? "Morning: long shadows" : hour > 15 ? "Evening: long shadows" : "Near noon: short shadows";
       S.say(
         count === 0
-          ? `${when}, but no trees. The whole road sits in the sun and heats up.`
-          : `${when}. About ${part} ${part === 1 ? "part" : "parts"} in 10 of the road ${part === 1 ? "is" : "are"} in tree shade. A shaded road can be 10 °C or more cooler than the same road in the sun. Trees also cool the air by giving off water.`,
+          ? `${when}, but no trees: the whole road sits in the sun and heats up.`
+          : `${when}. About ${part} in 10 parts of the road ${part === 1 ? "is" : "are"} in tree shade. Shaded road can be 10 °C or more cooler. Trees also cool the air with water.`,
       );
     };
     S.slider("Time of day", [7, 17, 10, 0.25], " h", (v) => {
@@ -301,7 +322,8 @@ SIMS["borewell-bank"] = {
       water = w2Box(T, [10, 1, 2.1], 0x2f7fe0, [0, 0, 0], 0.8),
       pit = w2Box(T, [1, 1.1, 1], 0x9a9a9a, [-3, -0.55, 0.6]),
       paving = w2Box(T, [10, 0.12, 2], 0x4a4d55, [0, 0.06, 0]),
-      table = S.label("water table", [-2.5, 0, 1.2], 0.6),
+      table = S.label("water table", [6.5, 0, 1.2], 0.7),
+      pumpName = S.label("pumped out", [4, 2.6, 1.2], 0.7),
       soaks = [-4.2, -3, -1.8, -0.6, 3.4, 4.4].map(
         (x) => new T.ArrowHelper(new T.Vector3(0, -1, 0), new T.Vector3(x, -0.1, 1.15), 0.9, 0x7fd0ff, 0.3, 0.2),
       ),
@@ -319,13 +341,16 @@ SIMS["borewell-bank"] = {
       w2Box(T, [10, 0.6, 2], 0x5a5a62, [0, -4.3, 0]),
       w2Box(T, [2.2, 2.4, 1.6], 0xe6cfa8, [1, 1.2, 0]),
     );
-    S.label("sand and gravel", [-3.2, -3.6, 1.2], 0.55);
-    S.label("borewell", [3.4, -0.6, 1.2], 0.55);
-    S.label("pumped out", [3.6, 2.6, 1.2], 0.55);
-    S.label("rain soaks in", [-2.6, 0.9, 1.2], 0.55);
-    const pitName = S.label("rain pit", [-4.2, -0.5, 1.2], 0.55);
-    camera.position.set(0, 0.5, 13);
-    S.orbit.target.set(0, -1.4, 0);
+    S.label("house", [1, 2.8, 0], 0.7);
+    S.label("soil", [-6.4, -0.5, 1.2], 0.7);
+    S.label("sand, gravel", [-6.4, -2.5, 1.2], 0.7);
+    S.label("hard rock", [-6.4, -4.3, 1.2], 0.7);
+    S.label("borewell", [3.7, -1.7, 1.2], 0.7);
+    S.label("rain soaks in", [-2.4, 0.8, 1.2], 0.7);
+    const pitName = S.label("rain pit", [-3.2, 1.9, 1.2], 0.7),
+      pavingName = S.label("paving", [-4.6, 0.9, 1.2], 0.7);
+    camera.position.set(0, -1.2, 15);
+    S.orbit.target.set(0, -2.8, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 22;
     let pump = 6,
@@ -341,6 +366,9 @@ SIMS["borewell-bank"] = {
       water.scale.y = level - FLOOR;
       water.position.y = (level + FLOOR) / 2;
       table.position.y = level + 0.35;
+      pumpName.position.y = 0.6 + pump * 0.22 + 0.4;
+      pumpName.visible = pump > 0;
+      pavingName.visible = paved;
       pit.visible = pitName.visible = hasPit;
       paving.visible = paved;
       soaks.forEach((a, i) => (a.visible = i < Math.round((soak / 7) * 6) && (i !== 1 || hasPit || !paved)));
@@ -348,12 +376,12 @@ SIMS["borewell-bank"] = {
       up.setColor(dry ? 0x777777 : 0xffd23d);
       const flow =
         soak > pump
-          ? "More water soaks in than is pumped out, so the water table rises."
+          ? "More soaks in than is pumped out: the water table rises."
           : soak < pump
-            ? "More is pumped out than soaks in, so the water table falls."
-            : "As much soaks in as is pumped out, so the water table stays where it is.";
+            ? "More is pumped out than soaks in: the water table falls."
+            : "Soaking in equals pumping: the water table stays put.";
       S.say(
-        `${flow} After ${years} years: ${dry ? "the borewell has run dry. Its pipe no longer reaches the water." : level >= TOP ? "the ground is full of water." : "the borewell still reaches water."} ${paved && !hasPit ? "Paved ground sends rain into drains, not into the soil. " : ""}${hasPit ? "A rain pit lets roof rain soak down. " : ""}(A model: in life the water table differs from place to place.)`,
+        `${flow} After ${years} years: ${dry ? "the borewell is dry." : level >= TOP ? "the ground is full of water." : "the borewell still reaches water."} ${paved && !hasPit ? "Paving sends rain to drains. " : ""}${hasPit ? "The pit lets rain soak in. " : ""}(A model.)`,
       );
     };
     S.slider("Water pumped out", [0, 10, 6, 1], "", (v) => {
@@ -391,16 +419,19 @@ SIMS["just-right-water"] = {
       ),
       planet = lifeMesh(T, new T.SphereGeometry(0.4, 24, 16), lifeMat(T, 0x2f7fd6), [0, 0, 0]),
       air = lifeMesh(T, new T.SphereGeometry(0.4, 24, 16), lifeMat(T, 0xcfe6ff, 0.3), [0, 0, 0]),
-      planetName = S.label("planet", [0, 0, 0], 0.6),
-      bandName = S.label("water can be liquid", [0, 0.3, 0], 0.9),
-      AIRS = ["hardly any air", "air like Earth's", "thick air that traps heat"];
+      planetName = S.label("planet", [0, 0, 0], 0.8),
+      stateName = S.label("", [0, 0, 0], 0.8),
+      airName = S.label("air", [0, 0, 0], 0.8),
+      orbitName = S.label("orbit", [0, 0, 0], 0.8),
+      bandName = S.label("water zone", [0, 0.3, 0], 1),
+      AIRS = ["Hardly any air", "Air like Earth's", "Thick air"];
     S.ambient.intensity = 1.4;
     S.sun.intensity = 0;
     const lamp = new T.PointLight(0xffffff, 2.5, 0, 0); // the star lights the planet the same at any distance, so the planet is easy to see
     scene.add(star, band, path, planet, air, lamp);
-    S.label("star", [0, 1.3, 0], 0.6);
-    camera.position.set(0, 11.5, 7);
-    S.orbit.target.set(0, 0, 0);
+    S.label("star", [0, 1, 0], 0.8);
+    camera.position.set(0, 9.5, 7.4);
+    S.orbit.target.set(0, 0, 1.9);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 26;
     let bright = 1,
@@ -425,23 +456,30 @@ SIMS["just-right-water"] = {
       star.material.color.set(bright < 0.5 ? 0xff7a45 : bright < 1.3 ? 0xffd25a : 0xfff1d6);
       ring(band, Math.sqrt(bright / 1.1) * K, Math.sqrt(bright / 0.3) * K);
       ring(path, far * K - 0.02, far * K + 0.02);
-      bandName.position.set(0, 0.3, -Math.sqrt(bright / 0.3) * K - 0.5);
+      bandName.position.set(0, 0.3, -Math.sqrt(bright / 0.3) * K - 0.6);
+      orbitName.position.set(-Math.cos(turn) * far * K, 0.1, -Math.sin(turn) * far * K);
+      orbitName.visible = far > 0.9;
       planet.position.set(Math.cos(turn) * far * K, 0, Math.sin(turn) * far * K);
       planet.material.color.set({ bare: 0x9a8f86, hot: 0xd9702e, ice: 0xe8f2fa, wet: 0x2f7fd6 }[state]);
       air.position.copy(planet.position);
       air.visible = thick > 0;
       air.scale.setScalar(thick === 2 ? 1.45 : 1.18);
       air.material.opacity = thick === 2 ? 0.45 : 0.22;
-      planetName.position.copy(planet.position).add(new T.Vector3(0, 0.8, 0));
+      // the three names of the planet stand in a column to its right
+      planetName.position.copy(planet.position).add(new T.Vector3(1.3, 0.1, -0.8));
+      stateName.position.copy(planet.position).add(new T.Vector3(1.3, 0.1, 0));
+      stateName.userData.set({ bare: "no liquid", hot: "too hot", ice: "too cold", wet: "just right" }[state]);
+      airName.position.copy(planet.position).add(new T.Vector3(1.3, 0.1, 0.8));
+      airName.visible = thick > 0;
       S.say(
-        `This planet has ${AIRS[thick]}. ${
+        `${AIRS[thick]}: ${
           {
-            bare: "With almost no air pressing down, water cannot stay liquid on the ground: it freezes or boils away. Mars is like this today.",
-            hot: `Too hot: any ocean would turn to steam.${thick === 2 ? " Venus is like this: hotter than Mercury, which is closer to the Sun." : ""}`,
-            ice: "Too cold: the water is ice.",
-            wet: "Just right: water can stay liquid on the ground.",
+            bare: "water cannot stay liquid on the ground, as on Mars.",
+            hot: `oceans would turn to steam.${thick === 2 ? " Venus is hotter than closer Mercury." : ""}`,
+            ice: "any water is ice.",
+            wet: "water can stay liquid.",
           }[state]
-        } The green band shows where water can be liquid if the air is right. Distance alone does not decide. (A simple model, not to scale.)`,
+        } Green band: where water can be liquid. (A model, not to scale.)`,
       );
     };
     const brightS = S.slider("Star's brightness (Sun = 1)", [0.2, 2, 1, 0.05], "", (v) => {
@@ -489,8 +527,10 @@ SIMS["where-is-the-sound"] = {
       ),
       hand = w2Box(T, [0.25, 0.9, 1.1], 0x8a5a36, [1.5, 0, 0]),
       horn = lifeMesh(T, new T.SphereGeometry(0.4, 16, 12), lifeMat(T, 0xffd23d), [0, 0, 0]),
-      hornName = S.label("sound", [0, 0, 0], 0.7),
-      tags = [S.label("", [-2.2, 0.5, 0.9], 0.8), S.label("", [2.2, 0.5, 0.9], 0.8)],
+      hornName = S.label("speaker", [0, 0, 0], 0.9),
+      waveName = S.label("slowed waves", [0, 0, 0], 0.9),
+      tags = [S.label("", [-2.2, 0.5, 0.7], 0.9), S.label("", [2.2, 0.5, 0.7], 0.9)],
+      handName = S.label("hand", [1.9, 0.5, 1.6], 0.9),
       waves = Array.from({ length: 5 }, () => {
         const m = new T.Mesh(
           new T.RingGeometry(0.97, 1, 96).rotateX(-Math.PI / 2),
@@ -507,9 +547,12 @@ SIMS["where-is-the-sound"] = {
       ...ears,
       ...waves,
     );
-    S.label("nose", [0, 0.6, -1.9], 0.55);
-    camera.position.set(0, 14, 0.01);
-    S.orbit.target.set(0, 0, 0);
+    S.label("nose", [0, 0.6, -1.9], 0.9);
+    S.label("head", [0, 0.6, 0.2], 0.9);
+    S.label("left ear", [-2.3, 0.5, -0.4], 0.9);
+    S.label("right ear", [2.3, 0.5, -0.4], 0.9);
+    camera.position.set(0, 16, 2.21);
+    S.orbit.target.set(0, 0, 2.2);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 24;
     let angle = 60,
@@ -525,7 +568,8 @@ SIMS["where-is-the-sound"] = {
     const put = () => {
       const a = (angle * Math.PI) / 180;
       horn.position.set(4.5 * Math.sin(a), 0, -4.5 * Math.cos(a));
-      hornName.position.copy(horn.position).add(new T.Vector3(0, 0.6, -0.7));
+      hornName.position.copy(horn.position).add(new T.Vector3(0, 0.6, 0).addScaledVector(horn.position, 0.22));
+      waveName.position.copy(horn.position).lerp(new T.Vector3(0, 0.6, 0), 0.5);
       const [dl, dr] = ears.map((e) => e.position.distanceTo(horn.position)),
         // one unit here is about 9 cm (half a head); sound goes about 343 m a second in air
         gap = ((Math.abs(dl - dr) * 0.09) / 343) * 1000,
@@ -533,14 +577,13 @@ SIMS["where-is-the-sound"] = {
         first = dl < dr ? 0 : 1;
       ears.forEach((e, i) => e.material.color.set(!same && i === first ? 0xffd23d : 0xc98f62));
       tags.forEach((tag, i) => tag.userData.set(same ? "same time" : i === first ? "first" : "later"));
-      hand.visible = covered;
+      hand.visible = handName.visible = covered;
       rings(0);
       S.say(
         (same
-          ? "The sound reaches both ears at the same moment. Straight ahead or straight behind? With no gap to compare, that is hard to tell."
-          : `The sound reaches the ${first ? "right" : "left"} ear first, and the other ear about ${gap.toFixed(1)} thousandths of a second later. The brain compares the two ears to find the direction.`) +
-          (covered ? " A hand blocks only part of the sound, but with less to compare, pointing gets harder." : "") +
-          " (The waves are slowed down a great deal.)",
+          ? "The sound reaches both ears together. Straight ahead or straight behind? With no gap to compare, it is hard to tell."
+          : `The ${first ? "right" : "left"} ear hears it first, the other about ${gap.toFixed(1)} thousandths of a second later. The brain uses this gap to find the direction.`) +
+          (covered ? " The hand makes pointing harder." : ""),
       );
     };
     S.slider("Where the sound is", [-180, 180, 60, 5], "°", (v) => {
@@ -575,8 +618,9 @@ SIMS["bumps-or-dents"] = {
         new T.MeshBasicMaterial({ color: 0xffd23d }),
         [0, 0, 0],
       ),
-      lampName = S.label("light", [0, 0, 0], 0.6),
-      names = SPOTS.map(([x, z, up]) => S.label(up > 0 ? "bump" : "dent", [x, 0.7, z], 0.6));
+      lampName = S.label("lamp", [0, 0, 0], 1),
+      names = SPOTS.map(([x, z, up]) => S.label(up > 0 ? "bump" : "dent", [x, 0.7, z], 1));
+    S.label("grey plate", [-3, 0.3, -3.6], 1);
     for (let i = 0; i < p.count; i++) {
       let y = 0;
       for (const [x, z, up] of SPOTS) {
@@ -589,13 +633,13 @@ SIMS["bumps-or-dents"] = {
     scene.add(new T.Mesh(geo, new T.MeshStandardMaterial({ color: 0xb9b9b9, roughness: 0.95 })), lampBall);
     S.ambient.intensity = 0.45;
     S.sun.intensity = 2.6;
-    S.orbit.target.set(0, 0, 0);
+    S.orbit.target.set(0, 0, 1.8);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 20;
     let from = 0,
       named = false,
       tilted = false;
-    const view = () => camera.position.set(0, tilted ? 5.5 : 12.5, tilted ? 12 : 0.01);
+    const view = () => camera.position.set(0, tilted ? 6.2 : 14, tilted ? 15.3 : 1.81);
     const put = () => {
       const a = (from * Math.PI) / 180,
         below = Math.abs(from) > 120,
@@ -606,11 +650,11 @@ SIMS["bumps-or-dents"] = {
       names.forEach((n) => (n.visible = named));
       S.say(
         (above
-          ? "The light comes from the top of the picture, where the brain expects light to be. The three that look like bumps really are bumps."
+          ? "Light from the top, where the brain expects it: the three that look like bumps are bumps."
           : below
-            ? "Now the light comes from the bottom. To most people the real bumps now look like dents, and the dents like bumps. The brain still guesses that light comes from above."
-            : "Light from the side: it is harder to say which are bumps.") +
-          " The plate never changes shape. Only the light moves. Tilt the view to check.",
+            ? "Light from the bottom: bumps now look like dents, and dents like bumps. The brain still guesses light comes from above."
+            : "Light from the side: harder to tell bumps from dents.") +
+          " Same plate, only the light moved. Tilt to check.",
       );
     };
     view();
@@ -647,8 +691,11 @@ SIMS["run-and-tumble"] = {
         new T.CircleGeometry(3.4, 48).rotateX(-Math.PI / 2),
         new T.MeshBasicMaterial({ map: new T.CanvasTexture(cv), transparent: true }),
       ),
-      sugarName = S.label("sugar", [0, 0.6, 0], 0.7),
-      score = S.label("", [0, 0.6, 4.4], 0.75),
+      sugarName = S.label("sugar", [0, 0.6, 0], 1.1),
+      score = S.label("", [0, 0.6, -4.2], 1.1),
+      whiteName = S.label("the white one", [0, 0.6, 0], 1.1),
+      pathName = S.label("its path", [0, 0.2, 0], 1.1),
+      beeName = S.label("bacteria", [0, 0.6, 0], 1.1),
       trailGeo = new T.BufferGeometry(),
       TRAIL = 400,
       swimmers = Array.from({ length: COUNT }, (_, i) => {
@@ -682,11 +729,13 @@ SIMS["run-and-tumble"] = {
       new T.Line(trailGeo, new T.LineBasicMaterial({ color: 0xffffff })),
       lifeMesh(T, new T.CircleGeometry(5, 48).rotateX(-Math.PI / 2), lifeMat(T, 0x1d3a5c), [0, -0.05, 0]),
     );
-    camera.position.set(0, 12.5, 4);
-    S.orbit.target.set(0, 0, 0);
+    S.label("water drop", [-4.2, 0.2, -2.6], 1.1);
+    camera.position.set(0, 16, 5.5);
+    S.orbit.target.set(0, 0, 2);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 22;
-    let food = 2.5,
+    S.orbit.maxDistance = 24;
+    let shown = 3, // the bacterium that carries the name "bacteria"; a far one, so the name stays clear of the sugar
+      food = 2.5,
       sensing = true,
       trail = [];
     const taste = (b) => Math.exp(-((b.x - food) ** 2 + b.z ** 2) / 9);
@@ -717,10 +766,20 @@ SIMS["run-and-tumble"] = {
       trailGeo.attributes.position.needsUpdate = true;
       trailGeo.setDrawRange(0, trail.length / 3);
       sugar.position.set(food, 0, 0);
-      sugarName.position.set(food, 0.6, -0.6);
-      score.userData.set(
-        `near the sugar: ${swimmers.filter((b) => Math.hypot(b.x - food, b.z) < 1.7).length} of ${COUNT}`,
-      );
+      sugarName.position.set(food, 0.6, 3);
+      // the two bacterium names stand on the sides facing away from each other
+      if (Math.hypot(swimmers[shown].x - food, swimmers[shown].z) < 2.6)
+        shown = Math.max(
+          1,
+          swimmers.findIndex((b, i) => i && Math.hypot(b.x - food, b.z) > 3.2),
+        );
+      const [w, o] = [swimmers[0], swimmers[shown]],
+        gap = Math.hypot(o.x - w.x, o.z - w.z) || 1,
+        [ax, az] = [(o.x - w.x) / gap, (o.z - w.z) / gap];
+      whiteName.position.set(w.x - ax * 1.1, 0.6, w.z - az * 1.1 - 0.3);
+      beeName.position.set(o.x + ax * 1.1, 0.6, o.z + az * 1.1 + 0.3);
+      if (trail.length > 150) pathName.position.set(trail[0], 0.2, trail[2] + 0.6);
+      score.userData.set(`${swimmers.filter((b) => Math.hypot(b.x - food, b.z) < 1.7).length}/${COUNT} at sugar`);
     };
     const jump = (seconds) => {
       for (let i = 0; i < seconds * 30; i++) step(1 / 30);
@@ -734,8 +793,8 @@ SIMS["run-and-tumble"] = {
       sensing = on;
       S.say(
         on
-          ? "Each bacterium swims straight (a run), then spins to a random new direction (a tumble). They cannot see the sugar. They only sense if there is more sugar now than a moment ago, and then put off the next tumble. Is this deciding? People still argue. (White line: one path. Drawn far bigger than life.)"
-          : "Sensing is off: now they tumble just as often whatever they taste. They wander everywhere and gather nowhere.",
+          ? "Bacteria run straight, then tumble to a new way. They cannot see sugar: when it gets stronger they put off tumbling. Is that deciding? People still argue. (Drawn far bigger than life.)"
+          : "Sensing is off: they tumble just as often whatever they taste, so they wander everywhere and gather nowhere.",
       );
     });
     S.buttons([["Jump ahead", () => jump(4)]]);
@@ -759,25 +818,29 @@ SIMS["halving-strip"] = {
         return w2Box(T, [w, 0.7, 0.2], k % 2 ? 0xffb347 : 0x4fa3e0, [-LONG / 2 + LONG - 2 * w + w / 2, 0, 0]);
       }),
       rest = w2Box(T, [1, 0.7, 0.2], 0xffffff, [0, 0, 0], 0.3),
-      restName = S.label("left over", [0, -0.8, 0], 0.6),
-      names = [0, 1, 2, 3].map((k) => S.label(`1/${2 ** (k + 1)}`, [pieces[k].position.x, 0, 0.3], 0.6));
-    scene.add(...pieces, rest, w2Box(T, [LONG, 0.7, 0.2], 0x9a7ad6, [0, 1.3, 0]));
-    S.label("one whole strip", [0, 1.3, 0.3], 0.6);
-    camera.position.set(0, 0.6, 11.5);
-    S.orbit.target.set(0, 0.6, 0);
+      restName = S.label("left over", [0, -1.5, 0], 0.7),
+      tiny = S.label("tiny pieces", [3.7, 1.3, 0.3], 0.7),
+      names = [0, 1, 2, 3].map((k) =>
+        S.label(`1/${2 ** (k + 1)}`, [pieces[k].position.x, k % 2 ? 0.7 : -0.7, 0.3], 0.7),
+      );
+    scene.add(...pieces, rest, w2Box(T, [LONG, 0.7, 0.2], 0x9a7ad6, [0, 2, 0]));
+    S.label("one whole strip", [0, 2, 0.3], 0.7);
+    camera.position.set(0, -1.15, 9.5);
+    S.orbit.target.set(0, -1.15, 0);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 20;
     S.slider("Cuts", [0, MAX, 3, 1], "", (n) => {
       const left = LONG / 2 ** n;
       pieces.forEach((p, k) => (p.visible = k < n));
       names.forEach((l, k) => (l.visible = k < n));
+      tiny.visible = n > 4;
       rest.scale.x = left;
       rest.position.x = LONG / 2 - left / 2;
       restName.position.x = Math.min(3.2, rest.position.x);
       S.say(
         n === 0
           ? "One whole strip, and a second one to cut. Cut it in half and lay one half down."
-          : `${n} ${n === 1 ? "cut" : "cuts"}. Laid down: ${n === 1 ? "1/2" : `${n < 4 ? "1/2 + 1/4" + (n === 3 ? " + 1/8" : "") : "1/2 + 1/4 + 1/8 + …"} = ${2 ** n - 1}/${2 ** n}`} of the strip. Left over: 1/${2 ** n}. The row never passes the end of the whole strip. Cut for ever, and the endless pieces add up to exactly 1.${n > 8 ? " (The newest pieces are too thin to see here.)" : ""}`,
+          : `${n} ${n === 1 ? "cut" : "cuts"}: ${n === 1 ? "1/2" : `${n < 4 ? "1/2 + 1/4" + (n === 3 ? " + 1/8" : "") : "1/2 + 1/4 + 1/8 + …"} = ${2 ** n - 1}/${2 ** n}`} laid down, 1/${2 ** n} left over. Cut for ever and the pieces add up to exactly 1.`,
       );
     });
   },
@@ -798,7 +861,14 @@ SIMS["domino-line"] = {
         return hinge;
       }),
       bell = lifeMesh(T, new T.SphereGeometry(0.22, 16, 12), lifeMat(T, 0xc9a227), [0, 0.3, 0]),
-      ding = S.label("Ding!", [0, 1.2, 0], 0.8),
+      ding = S.label("Ding!", [0, 1.8, 0], 0.9),
+      names = {
+        first: S.label("first domino", [0, 1.6, 0], 0.7),
+        rest: S.label("dominoes", [0, 0.55, 0.6], 0.7),
+        gap: S.label("gap", [0, -0.45, 0.5], 0.7),
+        bell: S.label("bell", [0, 0.95, 0], 0.7),
+        table: S.label("table", [0, -0.45, 0.5], 0.7),
+      },
       ground = w2Box(T, [1, 0.1, 1.6], 0x5a6b8a, [0, -0.05, 0]);
     scene.add(bell, ground);
     S.orbit.minDistance = 4;
@@ -835,10 +905,15 @@ SIMS["domino-line"] = {
       });
       const span = (COUNT - 1) * pitch + 2.4;
       bell.position.x = line[COUNT - 1].x + THICK / 2 + TALL * 0.8 + 0.22;
-      ding.position.x = bell.position.x;
+      ding.position.x = names.bell.position.x = bell.position.x;
       ground.scale.x = span + 1.5;
-      camera.position.set(0, 1.8 + span * 0.17, 2.5 + span * 0.97);
-      S.orbit.target.set(0, 0.4, 0);
+      names.first.position.x = line[0].x;
+      names.rest.position.x = line[5].x;
+      names.gap.position.x = (line[0].x + line[1].x) / 2;
+      names.gap.visible = !missing;
+      names.table.position.x = -span / 2 - 0.2;
+      camera.position.set(0, 0.2 + span * 0.17, 2.5 + span * 0.97);
+      S.orbit.target.set(0, -1.2, 0);
       draw();
     };
     const draw = () => {
@@ -853,12 +928,12 @@ SIMS["domino-line"] = {
       bell.material.color.set(rang ? 0xffe066 : 0xc9a227);
       S.say(
         t < 0
-          ? "Push the first domino (the yellow one). Your push is the cause. What will the effect be at the far end?"
+          ? "Push the yellow domino: your push is the cause. What will the effect be at the far end?"
           : !over
-            ? "Each falling domino pushes the next one: the effect of one push becomes the cause of the next fall."
+            ? "Each falling domino pushes the next: the effect of one push becomes the cause of the next fall."
             : all
-              ? "Every domino fell and the bell rang. One small push at the start caused a whole chain, each fall causing the next."
-              : `The chain stopped after domino ${fallen.length}. The gap there is wider than a domino is tall, so the falling domino cannot reach the next one. No push, no fall.`,
+              ? "Every domino fell and the bell rang: one small push caused a whole chain, each fall causing the next."
+              : `The chain stopped after domino ${fallen.length}: the gap there is wider than a domino is tall. No push, no fall.`,
       );
     };
     S.slider("Gap (a domino is 1 tall)", [0.2, 1.4, 0.6, 0.05], "", (v) => {
@@ -908,13 +983,17 @@ SIMS["push-the-frame"] = {
       pins = Array.from({ length: 7 }, () =>
         lifeMesh(T, new T.SphereGeometry(0.16, 12, 10), lifeMat(T, 0x555b66), [0, 0, 0]),
       ),
-      braceName = S.label("brace", [0, 0, 0.3], 0.6),
+      braceName = S.label("brace", [0, 0, 0.3], 0.7),
+      pushNames = [S.label("push", [0, 0, 0.3], 0.7), S.label("push", [0, 0, 0.3], 0.7)],
       pushes = [0, 1].map(() => new T.ArrowHelper(new T.Vector3(1, 0, 0), new T.Vector3(), 1, 0xffd23d, 0.35, 0.25));
     scene.add(...bars, brace, ...pins, ...pushes, w2Box(T, [9, 0.2, 2], 0x5a6b8a, [0, -0.2, 0]));
-    S.label("square", [-2.2, -0.75, 0.3], 0.6);
-    S.label("triangle", [2.2, -0.75, 0.3], 0.6);
-    camera.position.set(0, 1.4, 10.5);
-    S.orbit.target.set(0, 1, 0);
+    S.label("square", [-2.2, 3.2, 0.3], 0.75);
+    S.label("triangle", [2.2, 3.2, 0.3], 0.75);
+    S.label("stick", [2.2, -0.7, 0.3], 0.75);
+    S.label("corner pin", [-4.3, -0.7, 0.3], 0.75);
+    S.label("board", [0, -0.7, 0.3], 0.75);
+    camera.position.set(0, 0.7, 10.5);
+    S.orbit.target.set(0, -0.35, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 20;
     let push = 4,
@@ -943,14 +1022,15 @@ SIMS["push-the-frame"] = {
         const long = 0.3 + push * 0.13;
         pushes[i].position.set(p.x - long - 0.2, p.y, 0);
         pushes[i].setLength(long, 0.3, 0.22);
-        pushes[i].visible = push > 0;
+        pushes[i].visible = pushNames[i].visible = push > 0;
+        pushNames[i].position.set(p.x - long - 0.95, p.y, 0.3);
       });
       S.say(
         push === 0
           ? "Two frames of sticks joined at the corners by pins. Push them sideways."
           : braced
-            ? "With one slanting stick (a brace), the square is now two triangles and stands firm. Look for braces in bamboo scaffolding, roof frames and electricity towers."
-            : "The same push on both. The square leans into a diamond: its sticks keep their lengths, but its corners change their angles. A triangle cannot do that: three fixed sides allow only one shape. (The corners here are loose pins. Real buildings also have stiff joints and walls.)",
+            ? "The brace turns the square into two triangles, and it stands firm. Look for braces in bamboo scaffolding, roof frames and electricity towers."
+            : "Same push on both: the square leans into a diamond as its corners change angle. A triangle cannot: three fixed sides allow one shape. (Loose pins; real buildings have stiff joints.)",
       );
     };
     S.slider("Push", [0, 10, 4, 1], "", (v) => {
@@ -974,18 +1054,20 @@ SIMS["weave-a-cloth"] = {
       cloth = new T.Group(),
       loom = new T.Group(),
       at = (i) => (i - (WARPS - 1) / 2) * PITCH,
-      warpName = S.label("warp", [at(0) - 0.7, 0.5, -2.9], 0.85),
-      weftName = S.label("weft", [0, 0.5, 0], 0.85);
+      warpName = S.label("warp: blue", [0, 0.5, 0], 0.9),
+      weftName = S.label("weft: red", [0, 0.5, 0], 0.9),
+      barName = S.label("loom bar", [0, 0.4, -4.4], 0.9);
     for (const z of [-3.6, 3.6]) loom.add(w2Box(T, [7.4, 0.25, 0.25], 0x8a5a36, [0, -0.1, z]));
     cloth.matrixAutoUpdate = false;
     scene.add(cloth, loom);
-    camera.position.set(0, 9.5, 7.5);
-    S.orbit.target.set(0, 0, 0);
+    camera.position.set(0, 9.5, 9.7);
+    S.orbit.target.set(0, 0, 2.2);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 22;
     let rows = 5,
       twill = false,
-      slant = 0;
+      slant = 0,
+      weftAt = new T.Vector3();
     // is the weft above the warp where row j crosses warp i?
     const over = (i, j) => (twill ? (((i - j) % 4) + 4) % 4 < 2 : (i + j) % 2 === 0);
     const build = () => {
@@ -1006,20 +1088,23 @@ SIMS["weave-a-cloth"] = {
         weft.push(...(j % 2 ? row.reverse() : row));
       }
       cloth.add(simTube(T, weft, 0.11, lifeMat(T, 0xd9532f)));
-      weftName.position.set(at(WARPS) + 0.2, 0.5, at(rows - 1));
+      weftAt = new T.Vector3(at(WARPS) + 0.1, 0.5, at(rows - 1));
       pull();
     };
     function pull() {
       // pulled corner to corner, the little squares between threads turn into diamonds; no thread gets longer
       const a = (slant * 2.4 * Math.PI) / 180;
       cloth.matrix.set(Math.cos(a), 0, Math.sin(a), 0, 0, 1, 0, 0, Math.sin(a), 0, Math.cos(a), 0, 0, 0, 0, 1);
-      loom.visible = warpName.visible = slant === 0;
+      loom.visible = barName.visible = slant === 0;
+      // the names ride on the cloth as it is pulled
+      warpName.position.set(at(0) - 0.3, 0.5, -2.9).applyMatrix4(cloth.matrix);
+      weftName.position.copy(weftAt).applyMatrix4(cloth.matrix);
       S.say(
         slant > 0
-          ? "Off the loom and pulled on the slant, corner to corner: the cloth stretches a lot, because the threads swing like scissors. No thread gets longer. Pulled straight along the threads, woven cloth hardly stretches."
+          ? "Pulled on the slant, the cloth stretches a lot: the threads swing like scissors and none gets longer. Pulled along the threads, woven cloth hardly stretches."
           : twill
-            ? "Twill: the red weft goes over two blue warp threads and under two, and each row starts one thread along. That step makes slanting lines, as on jeans cloth. (One of many patterns; none is the right one. Drawn very loose.)"
-            : "Plain weave: the red weft goes over one blue warp thread and under the next. The next row does the opposite. The weft turns back at each edge, which makes a firm edge. (Drawn very loose: real cloth has many threads in each centimetre.)",
+            ? "Twill: red weft over two blue warp threads, under two, each row stepping one along. That makes slanting lines, as on jeans. (One of many patterns; drawn very loose.)"
+            : "Plain weave: red weft over one blue warp thread, under the next; the next row does the opposite. The weft turns back at each edge. (Drawn very loose.)",
       );
     }
     S.slider("Rows woven", [1, 8, 5, 1], "", (v) => {
@@ -1052,9 +1137,12 @@ SIMS["over-the-curve"] = {
       eye = lifeMesh(T, new T.SphereGeometry(0.26, 16, 12), lifeMat(T, 0xffffff), [0, 0, 0]),
       beamGeo = new T.BufferGeometry(),
       beam = new T.Line(beamGeo, new T.LineBasicMaterial({ color: 0xffd23d })),
-      lampName = S.label("lamp", [0, 0, 0], 0.9),
-      eyeName = S.label("watcher", [0, 0, 0], 0.9),
-      verdict = S.label("", [0, 4.4, 0], 1.4);
+      lampName = S.label("lamp", [0, 0, 0], 1.2),
+      eyeName = S.label("watcher", [0, 0, 0], 1.2),
+      towerNames = [S.label("tower", [0, 0, 0], 1.2), S.label("tower", [0, 0, 0], 1.2)],
+      beamName = S.label("light beam", [0, 0, 0], 1.2),
+      verdict = S.label("", [0, 5.3, 0], 1.5);
+    S.label("curved Earth", [0, -3.4, 0], 1.2);
     beamGeo.setAttribute("position", new T.Float32BufferAttribute(new Float32Array(6), 3));
     scene.add(
       ...towers,
@@ -1063,8 +1151,8 @@ SIMS["over-the-curve"] = {
       beam,
       lifeMesh(T, new T.CircleGeometry(R, 160), new T.MeshBasicMaterial({ color: 0x2f6fb0 }), [0, -R, 0]),
     );
-    camera.position.set(0, 1, 17.5);
-    S.orbit.target.set(0, -0.3, 0);
+    camera.position.set(0, -1.4, 17.5);
+    S.orbit.target.set(0, -2.2, 0);
     S.orbit.minDistance = 8;
     S.orbit.maxDistance = 40;
     const high = [0.8, 0.8];
@@ -1092,14 +1180,21 @@ SIMS["over-the-curve"] = {
       towers.forEach((t, i) => simLay(T, t, spot((i ? 1 : -1) * (apart / 2), -0.05), tops[i]));
       lamp.position.copy(tops[0]);
       eye.position.copy(tops[1]);
-      lampName.position.copy(tops[0]).add(new T.Vector3(0, 0.8, 0));
-      eyeName.position.copy(tops[1]).add(new T.Vector3(0, 0.8, 0));
+      lampName.position.copy(tops[0]).add(new T.Vector3(-1.5, 0.5, 0));
+      eyeName.position.copy(tops[1]).add(new T.Vector3(1.7, 0.5, 0));
+      towerNames.forEach((n, i) => {
+        n.position.copy(spot((i ? 1 : -1) * (apart / 2), -1.2));
+        n.visible = high[i] > 0.5;
+      });
+      beamName.position
+        .copy(clear ? tops[0].clone().add(tops[1]).multiplyScalar(0.5) : end)
+        .add(new T.Vector3(clear ? 0 : 1.2, clear ? -1.1 : 1.1, 0));
       beamGeo.attributes.position.array.set([...tops[0].toArray(), ...end.toArray()]);
       beamGeo.attributes.position.needsUpdate = true;
       beam.material.color.set(clear ? 0xffd23d : 0xff6b4a);
       verdict.userData.set(clear ? "can see the lamp" : "hidden by the curve");
       S.say(
-        `${clear ? "The straight line from lamp to watcher clears the ground, so the signal gets through." : "Light goes in a straight line, and the Earth curves away under it. The light meets the ground before the watcher. Raise them, or bring them closer."} This is why signal fires were lit on hilltops and lighthouses are tall. (The curve is drawn far too strong: from a real beach a child sees the sea out to about 4 km. Air also bends light a little, which adds a bit.)`,
+        `${clear ? "The straight line clears the ground: the signal gets through." : "The Earth curves up in the way: the light hits the ground first."} Height helps (hilltop fires, lighthouses). (Curve drawn far too strong; from a beach the sea ends about 4 km away.)`,
       );
     };
     S.slider("Lamp height", [0, 3, 0.8, 0.1], "", (v) => {
@@ -1129,7 +1224,11 @@ SIMS["bee-dance"] = {
       danceGeo = new T.BufferGeometry(),
       toFlowers = w2Bar(T, 0.04, 0xffffff),
       flowers = new T.Group(),
-      flowerName = S.label("flowers", [0, 0, 0], 0.7),
+      flowerName = S.label("flowers", [0, 0, 0], 0.95),
+      beeName = S.label("bee", [0, 0, -2.2], 0.95),
+      danceName = S.label("dance path", [0, 0, -2.2], 0.95),
+      runName = S.label("waggle run", [0, 0, -2.2], 0.95),
+      flightName = S.label("flight path", [0, 0, 0], 0.95),
       run = new T.ArrowHelper(new T.Vector3(0, 1, 0), new T.Vector3(), 1, 0xffd23d, 0.35, 0.3);
     cv.width = cv.height = 256;
     g.fillStyle = "#c98a1e";
@@ -1181,12 +1280,14 @@ SIMS["bee-dance"] = {
       new T.ArrowHelper(new T.Vector3(0, 1, 0), new T.Vector3(-2.7, 1.2, -2.5), 3.4, 0xffffff, 0.4, 0.25),
       new T.ArrowHelper(new T.Vector3(0, 0, -1), new T.Vector3(...[HIVE[0], 0.06, HIVE[1]]), 2.1, 0xffd23d, 0.3, 0.2),
     );
-    S.label("up", [-2.7, 5, -2.5], 0.8);
-    S.label("comb", [1.8, 5.2, -2.5], 0.8);
-    S.label("to the Sun", [1.5, 0.5, -2.1], 0.8);
-    S.label("hive", [-0.7, 0.3, HIVE[1] + 0.3], 0.7);
-    camera.position.set(0, 7.5, 9.5);
-    S.orbit.target.set(0, 2.2, -0.6);
+    S.label("up", [-2.7, 5.1, -2.5], 0.95);
+    S.label("honeycomb", [1.8, 6, -2.5], 0.95);
+    const sunWay = S.label("to the Sun", [-1.8, 0.3, -1], 0.95);
+    S.label("Sun", [0, 1, -2.1], 0.95);
+    const hiveName = S.label("hive", [0, 0.3, HIVE[1] + 0.6], 0.95);
+    S.label("grass", [2.6, 0.2, -1.5], 0.95);
+    camera.position.set(0, 8.5, 13.4);
+    S.orbit.target.set(0, 0.8, 0);
     S.orbit.minDistance = 5;
     S.orbit.maxDistance = 22;
     let angle = 40,
@@ -1195,7 +1296,7 @@ SIMS["bee-dance"] = {
     const put = () => {
       const a = (angle * Math.PI) / 180,
         dir = [Math.sin(a), Math.cos(a)], // on the comb: to the right, and up
-        long = 0.5 + km * 0.7,
+        long = 1 + km * 0.8,
         r = long / 2,
         side = [dir[1], -dir[0]],
         pt = (along, across) => [
@@ -1220,16 +1321,24 @@ SIMS["bee-dance"] = {
       const far = 0.3 + km * 0.72,
         patch = new T.Vector3(HIVE[0] + Math.sin(a) * far, 0.06, HIVE[1] - Math.cos(a) * far);
       flowers.position.copy(patch);
-      flowerName.position.copy(patch).add(new T.Vector3(0, 0.6, 0));
+      // on the ground, the names stand on the side of the line facing away from each other
+      const out = patch.x >= 0 ? 1 : -1;
+      flowerName.position.copy(patch).add(new T.Vector3(out * 1.5, 1.4, 0));
+      sunWay.position.x = -out * 1.8;
+      flightName.position.set(HIVE[0] + patch.x * 0.5 + out * 1.3, 0.4, (HIVE[1] + patch.z) / 2 + 0.5);
+      hiveName.position.x = -out * 1.6;
+      flightName.visible = km > 0.9;
+      danceName.position.set(...pt(0, r + 0.7), -2.2);
+      runName.position.set(...pt(-r - 1.2, 0), -2.2);
       simLay(T, toFlowers, new T.Vector3(HIVE[0], 0.06, HIVE[1]), patch);
       const turnWords =
         Math.abs(angle) < 3
           ? "straight up: fly towards the Sun"
           : Math.abs(angle) > 177
             ? "straight down: fly away from the Sun"
-            : `${Math.abs(angle)}° to the ${angle > 0 ? "right" : "left"} of straight up: fly ${Math.abs(angle)}° to the ${angle > 0 ? "right" : "left"} of the Sun`;
+            : `${Math.abs(angle)}° ${angle > 0 ? "right" : "left"} of up: fly ${Math.abs(angle)}° ${angle > 0 ? "right" : "left"} of the Sun`;
       S.say(
-        `Her waggle run points ${turnWords}. She waggles for about ${km.toFixed(1)} seconds: about ${km.toFixed(1)} km to fly (roughly a second for each kilometre). Her sisters follow the dance by touch in the dark hive. (Worked out by Karl von Frisch.)`,
+        `The waggle run points ${turnWords}. About ${km.toFixed(1)} seconds of waggling means about ${km.toFixed(1)} km. (Found by Karl von Frisch; her sisters feel the dance in the dark. Sun not to scale.)`,
       );
       walk(0.12);
     };
@@ -1241,6 +1350,7 @@ SIMS["bee-dance"] = {
         way = Math.atan2(ny - y, nx - x),
         wag = run && !S.calm ? Math.sin(part * path.length * 2.2) * 0.07 : 0;
       bee.position.set(x - Math.sin(way) * wag, y + Math.cos(way) * wag, -2.38);
+      beeName.position.set(bee.position.x, bee.position.y + 0.7, -2.2);
       bee.rotation.z = way + wag * 3;
     }
     S.slider("Flowers: angle from the Sun", [-180, 180, 40, 5], "°", (v) => {

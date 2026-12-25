@@ -1130,6 +1130,7 @@ function fxTiers(u, SL) {
   return Object.fromEntries(SL.map((s) => [s.id, fxTierOf(u.id, s.id)]));
 }
 let FXSI = -1,
+  FXPLACE = null, // where the open part's row was on screen when it was opened
   FXALL = [],
   FXTICK = null;
 /* units load one file each (units/<id>.json) when first opened, so the app stays small however many there are */
@@ -1172,7 +1173,7 @@ const fxHere = () => (FXSI >= 0 ? FXALL?.sections?.[FXSI] || null : null);
 async function fxOpen(id, straightIn, from, part, sec) {
   if (!DATA.units?.[id]) return toast("This unit isn't in the app yet");
   if (!dkUnitOpen(id)) return dkLocked();
-  if (id === lessonLinkId()) lessonLinkDone();
+  if (linkKey() === "unit|" + id) linkDone();
   track("Unit: " + DATA.units[id].title, { unit_id: id });
   const pic = document.getElementById("fxDlg")?.open ? null : growFrom();
   let u;
@@ -1332,16 +1333,16 @@ const fxTierFilter = (f) =>
   ]
     .map(([v, n]) => `<button aria-pressed="${f === v}" data-fx="tierf" data-v="${v}">${n}</button>`)
     .join("")}</div>`;
-// the Main flow runs in one order in every unit: do, think, learn, do, learn, play, think, test. Each kind of part belongs to a stage.
+// the Main flow runs in one order in every unit: do, think, learn, do, learn, think, play, think, test. Each kind of part belongs to a stage.
 const FXMAIN = [
   "intro",
   "activities",
-  "ask_kids",
   "story",
   "explanations",
   "sims",
   "experiments",
   "how_we_found_out",
+  "ask_kids",
   "games",
   "roots",
   "big_questions",
@@ -1502,7 +1503,7 @@ function fxDraw(open, cards) {
   };
   const d =
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
-    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>
+    <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Level ${cls}</span><h1>${esc(u.title)}</h1>
     <div class="fxgo">${go}<button class="btn big line" data-fx="tutor">Have IAm teach me</button></div></div></header>
     <div class="fxcols"><div class="fxcol"><div class="fxask"><div>${ask ? `<h2>${esc(ask)}</h2>` : ""}<p class="fxsum">${esc(u.summary.text.slice(ask.length).trim())}</p><button class="link sm" data-fx="sum">Read all</button></div>${fxStar()}</div>${fxBuildsOn(u)}
     ${done || spent ? `<div class="fxbar"><i style="width:${(100 * mainDone) / mainL.length}%"></i></div><p class="fxsm">${mainDone} of ${mainL.length} parts of the path done${spent ? ` · ${fxMin(spent)} spent` : ""}. ${fxScore(u)}</p>` : ""}
@@ -1549,16 +1550,15 @@ function fxHoldRow(row, place) {
   else if (place == null) row.scrollIntoView({ block: "start" });
   else pg.scrollTop += row.getBoundingClientRect().top - pg.getBoundingClientRect().top - place;
 }
-// the unit's page with every part folded; after folding a part away, its row stays where it was
+// the unit's page with every part folded; the part folded away is back where it was on screen when it was opened
 function fxMap() {
   FXDIRECT = false;
-  const was = FXSI,
-    place = fxRowTop(was);
+  const was = FXSI;
   FXSI = -1;
   fxUnwatch();
   voxCtl("stop");
   const d = fxDraw(-1, "");
-  if (was >= 0 && !fxHasPlan()) fxHoldRow(d.querySelector(`.fxpart[data-s="${was}"]`), place);
+  if (was >= 0 && !fxHasPlan()) fxHoldRow(d.querySelector(`.fxpart[data-s="${was}"]`), FXPLACE);
   else d.querySelector(".fxpage").scrollTop = 0;
 }
 // unfold part `si` in place, with its cards in one column, and go to card `ci`
@@ -1581,6 +1581,10 @@ function fxShowSection(si, ci) {
     s = SL[si],
     place = fxRowTop(si);
   if (!s) return fxMap();
+  // kept on the screen: a part opened from the Start or Next button can have its row above or below what is in view
+  if (!document.querySelector(`.fxpart.open[data-s="${si}"]`))
+    FXPLACE =
+      place == null ? null : Math.min(Math.max(place, 60), document.querySelector(".fxpage").clientHeight * 0.55);
   // a part the shown tab does not list (a saved place, a link) opens in the tab that does
   if (!(ui.fxF === "all" ? s.id !== "explanations_more" : fxTabOrder(u, SL, ui.fxF || "main").includes(si)))
     ui.fxF = fxTabOrder(u, SL, "main").includes(si) ? "main" : "opt";
@@ -1964,7 +1968,7 @@ function fxBuildsOn(u) {
   const id = fxEarlier(u),
     e = id && rank[fxUnitSt("unit|" + id)] < 2 ? DATA.units[id] : null;
   return e
-    ? `<p class="fxsm fxbuilds">This builds on Class ${id.split(".L")[1]}: <button class="link" data-fx="goto" data-u="${esc(id)}">${esc(e.title)}</button>. If ${esc(S.child || "your child")} has not met those ideas yet, start there, then come back. If they have, carry on.</p>`
+    ? `<p class="fxsm fxbuilds">This builds on ${uwLvl(id)}: <button class="link" data-fx="goto" data-u="${esc(id)}">${esc(e.title)}</button>. If ${esc(S.child || "your child")} has not met those ideas yet, start there, then come back. If they have, carry on.</p>`
     : "";
 }
 // under every unit: what it builds on, where it goes further, and what it connects to. The curriculum's own links come
@@ -1981,7 +1985,7 @@ function fxUnitLinks(u) {
     seen = new Set([u.id]),
     make = strmFor(u.id),
     row = (id, tag) =>
-      `<button class="menurow" data-fx="goto" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">${tag} · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${lv(id)}${rank[fxUnitSt("unit|" + id)] >= 2 ? " · ✓ done" : ""}</span></span></button>`,
+      `<button class="menurow" data-fx="goto" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">${tag} · ${esc(SUBJ[id.split(".")[0]] || "")} · Level ${lv(id)}${rank[fxUnitSt("unit|" + id)] >= 2 ? " · ✓ done" : ""}</span></span></button>`,
     sec = (h, ids, tag) => {
       const D = [...new Set(ids)].filter((id) => !seen.has(id));
       D.forEach((id) => seen.add(id));
@@ -2071,7 +2075,7 @@ const FXACT = {
     fxScrollTo([...d.querySelectorAll(".fxgroup")].find((x) => x.dataset.g === b.dataset.g));
   },
   share(b, { u }) {
-    fxShare(u);
+    shareKey("unit|" + u.id);
   },
   sum(b, { d }) {
     b.textContent = d.querySelector(".fxsum").classList.toggle("open") ? "Show less" : "Read all";
@@ -2415,17 +2419,6 @@ function fxPS(id, p) {
   if (T > 0 || a > 0 || D["open:" + p[0]]) return "going";
   return "none";
 }
-// Share: the phone's share sheet with the unit's free preview page (/learn/<unit>/); copied where there is no sheet
-async function fxShare(u) {
-  const url = `${location.origin}/learn/${u.id.toLowerCase().replace(/\./g, "-")}/`;
-  try {
-    if (navigator.share) return await navigator.share({ title: u.title, text: `${u.title} on DeepKids`, url });
-    await navigator.clipboard.writeText(url);
-    toast("Link copied. Paste it in a message.", 4000);
-  } catch (e) {
-    if (e?.name !== "AbortError") toast(url, 8000);
-  }
-}
 function fxStates(id) {
   return drawnOnce("fxs|" + id, () => fxStatesOf(id));
 }
@@ -2516,12 +2509,9 @@ function fxStamp(id) {
       if (!DATA.units?.[lk]) return;
       const k = "unit|" + lk,
         s = lk.split(".")[0];
-      if (!S.subjects.includes(s)) return;
-      if (rank[statusOf(k)] >= 2) return;
-      S.extra = { ...(S.extra || {}), [s]: [...new Set([...((S.extra || {})[s] || []), k])] };
-      S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
+      if (!S.subjects.includes(s) || uxNo().includes(lk) || statusOf(k) !== "none" || S.next?.[s]?.includes(k)) return;
       added = 1;
-      toast(`Linked lesson added to tomorrow: ${DATA.units[lk].title}`, 5000);
+      toast(`${DATA.units[lk].title} goes with this. ${qLinked([unitBy(k)])}`, 6000);
     });
   });
   if (added) setTimeout(commit, 0);

@@ -23,12 +23,12 @@ function combinedTopicList(sj) {
         "c",
         "Class",
         cls
-          .map((l) => `<button class="chip" aria-pressed="${lv === l}" data-act="bl" data-l="${l}">Class ${l}</button>`)
+          .map((l) => `<button class="chip" aria-pressed="${lv === l}" data-act="bl" data-l="${l}">Level ${l}</button>`)
           .join(""),
       ),
-    sum: ["Board topic units", `Class ${lv}`],
+    sum: ["Board topic units", `Level ${lv}`],
     count: `${ids.length} units`,
-    body: `<p class="xs muted">The units that cover everything any board teaches in ${SUBJ[sj].toLowerCase()} in Class ${lv}, and more. Your plan follows this list.</p><section class="fxnew">${fxUnitBtns(ids.map((id) => DATA.units[id]))}</section>${over.length ? `<div class="libgrid">${over.map(combinedCard).join("")}</div>` : ""}`,
+    body: `<p class="xs muted">The units that cover everything any board teaches in ${SUBJ[sj].toLowerCase()} at Level ${lv} (about Class ${lv}), and more. Your plan follows this list.</p><section class="fxnew">${fxUnitBtns(ids.map((id) => DATA.units[id]))}</section>${over.length ? `<div class="libgrid">${over.map(combinedCard).join("")}</div>` : ""}`,
   };
 }
 // a lesson of the DeepKids class plan, on the same card as a unit, with the picture of a unit it links to
@@ -309,7 +309,7 @@ function becauseLikes() {
         .map((id) => unitBy("unit|" + id))
         .map(
           (u) =>
-            `<button class="plain likecard" data-act="chapter" data-k="${esc(u.k)}">${coverPic(u)}<b>${esc(u.title)}</b></button>`,
+            `<button class="plain likecard" data-act="chapter" data-k="${esc(u.k)}">${coverPic(u)}<b>${esc(u.title)}</b>${highTag(u.c.unit)}</button>`,
         )
         .join("")}</div></section>`
     : "";
@@ -503,26 +503,15 @@ function thingMatches(id, name, listed = []) {
     L = [...listed, ...topicHits(name, 1, 30)]
       .filter((u) => !seen.has(u.k) && seen.add(u.k))
       .sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
-    G = contentGroups(contentMatches(name, 8)),
-    n = L.length + G.lens.length + G.streams.length + G.more.length,
-    sub = (key, title, rows) => (rows.length ? fold(`${id}-${key}`, title, rows.length, rows.join("")) : "");
+    row = (u) =>
+      `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])} · ${lvlOf(u)}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
+    G = [...levelGroups(L.slice(0, 30)).map(([k, t, U]) => [k, t, U.map(row)]), ...contentGroups(contentMatches(name))],
+    n = G.reduce((a, [, , R]) => a + R.length, 0);
   return fold(
     id,
     "What we have on it",
     n,
-    n
-      ? sub(
-          "units",
-          "Units and lessons",
-          L.slice(0, 30).map(
-            (u) =>
-              `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
-          ),
-        ) +
-          sub("streams", "Streams", G.streams) +
-          sub("lens", "Lens", G.lens) +
-          sub("more", "Games, questions and papers", G.more)
-      : `<p class="xs muted">Nothing yet. When we have something on this, it shows here.</p>`,
+    hitFolds(id, G) || `<p class="xs muted">Nothing yet. When we have something on this, it shows here.</p>`,
   );
 }
 function shelfThing(i, use) {
@@ -736,7 +725,7 @@ function tagsOf(u) {
   const T = [];
   const tag = (i) => ({
     board: i.board,
-    txt: `${BOARDS[i.board] ? BOARDS[i.board].split(" ")[0] + " · " : ""}Class ${DATA.levels[i.level].cls} · ${i.book.replace(/ · Class \d+$/, "").replace(/ \(Class \d+\)$/, "")}${/^\d+$/.test(i.n) ? (i.board === "waldorf" ? " · Block " : " · Ch ") + i.n : ""}`,
+    txt: `${i.board === "mine" ? "Your notes · " : BOARDS[i.board] ? BOARDS[i.board].split(" ")[0] + " · " : ""}${lvlOf(i)} · ${i.book.replace(/ · Class \d+$/, "").replace(/ \(Class \d+\)$/, "")}${/^\d+$/.test(i.n) ? ({ waldorf: " · Block ", mine: " · Lesson " }[i.board] || " · Ch ") + i.n : ""}`,
     k: i.k,
     subj: i.subj,
   });
@@ -811,7 +800,7 @@ function topicOverview(u, packed) {
     T = tagsOf(u),
     R = relatedOf(u),
     sub = subjectsOf(u);
-  let h = `<section class="card"><span class="eyebrow">Where this topic sits</span><div class="row">${T.length ? T.map((t) => `<span class="chip">${esc(t.txt)}</span>`).join("") : `<span class="chip">Not in a board syllabus · DeepKids topic</span>`}${sub.length > 1 ? sub.map((s) => `<span class="chip ${subjClass(s)}"><span class="dotc"></span>${SUBJ[s]}</span>`).join("") : ""}</div>
+  let h = `<section class="card"><span class="eyebrow">Where this topic sits</span><div class="row">${T.length ? T.map((t) => `<span class="chip wrap">${esc(t.txt)}</span>`).join("") : `<span class="chip">Not in a board syllabus · DeepKids topic</span>`}${sub.length > 1 ? sub.map((s) => `<span class="chip ${subjClass(s)}"><span class="dotc"></span>${SUBJ[s]}</span>`).join("") : ""}</div>
     ${packed || !summaryOf(u) ? "" : `<span class="eyebrow" style="margin-top:4px">Summary</span><p>${esc(summaryOf(u))}</p>`}</section>`;
   h += bigIdeas(u);
   if (m === "books")
@@ -857,7 +846,7 @@ function plansTab(u) {
 // what a search is looking for: its words, without the little words of a question ("what do we use … for?"), which
 // would otherwise match half of every lesson
 const SEARCHSKIP = new Set(
-  "what whats how why when where who which the and for are was were can could does did you your use used using with from this that these those into about have has not but its our out all any".split(
+  "what whats how why when where who which the and for are was were can could does did you your use used using with from this that these those into about have has not but its our out all any very".split(
     " ",
   ),
 );
@@ -901,8 +890,17 @@ function spellFix(w) {
   for (const v of vocab()) if (nearWord(w, v, w.length >= 7 ? 2 : 1)) return v;
   return w;
 }
-// the word starts a word in the text (so "fraction" finds "fractions", and "use" does not find "because")
-const startsWord = (hay, w) => new RegExp("\\b" + w).test(hay);
+// is the word in the text: 2 for the word itself or its plural, 1 when a longer word starts with it ("magnet" in "magnetic"; a
+// short one is left out, or "kit" would find "kitchen"), 0 for not
+const _wordRe = new Map();
+function wordIn(hay, w) {
+  if (!_wordRe.has(w)) {
+    const e = w.replace(/[^\w\s]/g, "\\$&");
+    _wordRe.set(w, [new RegExp(`\\b${e}(s|es|ed|ing)?\\b`), new RegExp("\\b" + e)]);
+  }
+  const [whole, start] = _wordRe.get(w);
+  return whole.test(hay) ? 2 : w.length > 4 && start.test(hay) ? 1 : 0;
+}
 function unitHay(u) {
   const X = u.board === "unit" ? DATA.units?.[u.c?.unit] : null;
   return (
@@ -926,35 +924,36 @@ function topicHits(q, min = 1, max = 12) {
       const hay = unitHay(u);
       let sc = hay.includes(q) ? 5 : 0;
       words.forEach((w) => {
-        if (startsWord(hay, w)) sc++;
+        if (wordIn(hay, w)) sc++;
       });
-      if (u.title.toLowerCase().includes(q)) sc += 5;
+      if (wordIn(u.title.toLowerCase(), q) === 2) sc += 5;
       // a word in the title says more than a word in the summary: "vinegar" finds the vinegar unit before one that only uses it
       const ti = u.title.toLowerCase();
       words.forEach((w) => {
-        if (startsWord(ti, w)) sc += 4;
+        sc += [0, 4, 7][wordIn(ti, w)];
       });
       return { u, sc };
     })
     .filter((x) => x.sc >= min)
     .sort((a, b) => b.sc - a.sc)
+    .filter((x, i, L) => x.sc >= L[0].sc / 3) // a word in passing is no match when others are about the thing itself
     .slice(0, max)
     .map((x) => x.u);
 }
 /* The rest of what DeepKids has on a word or a sentence: things to make (Streams), lens moments, games inside units and
    research papers. Searching a topic, or telling DeepKids "we played badminton", finds these next to the units. */
-function contentMatches(text, n = 3) {
+function contentMatches(text, n = 8) {
   const q = String(text || "")
       .trim()
       .toLowerCase(),
     words = q ? searchWords(q) : [];
-  if (!words.length) return { streams: [], lens: [], games: [], papers: [], why: [], n: 0 };
+  if (!words.length) return { streams: [], lens: [], games: [], papers: [], why: [], trivia: [], journeys: [], n: 0 };
   const score = (hay, strong = "") => {
     hay = hay.toLowerCase();
     let sc = hay.includes(q) ? 4 : 0;
     words.forEach((w) => {
-      if (startsWord(hay, w)) sc++;
-      if (strong && startsWord(strong.toLowerCase(), w)) sc += 4;
+      if (wordIn(hay, w)) sc++;
+      if (strong && wordIn(strong.toLowerCase(), w)) sc += 4;
     });
     return sc;
   };
@@ -992,50 +991,104 @@ function contentMatches(text, n = 3) {
       (x) => [x.q, x.c].join(" "),
       (x) => x.q,
     ),
+    trivia: top(
+      DATA.trivia || [],
+      (P) => [P.name, P.about, (P.topics || []).join(" ")].join(" "),
+      (P) => P.name,
+    ),
+    journeys: top(
+      DATA.journeys || [],
+      (J) => [J.name, J.about, (J.match || []).join(" ")].join(" "),
+      (J) => J.name,
+    ),
   };
-  out.n = out.streams.length + out.lens.length + out.games.length + out.papers.length + out.why.length;
+  out.n = Object.values(out).reduce((a, L) => a + L.length, 0);
   return out;
 }
 // one result that is not a unit: its kind above, its name, and where it opens
 const matchRow = (kind, title, act) =>
   `<div class="findrow"><button class="plain trow mrow" ${act}><span style="min-width:0;flex:1;overflow-wrap:anywhere"><span class="xs muted">${kind}</span><br><b>${esc(title)}</b></span>${icon("next")}</button></div>`;
-// what else DeepKids has on a topic, in groups: lens, streams, and games, questions and papers
+// what else DeepKids has on a topic, as [key, group name, rows]
 function contentGroups(M) {
-  return {
-    lens: M.lens.map((r) =>
-      matchRow(
-        `Learn through ${esc(r.L.name.toLowerCase())}`,
-        r.m.t,
-        `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`,
+  return [
+    [
+      "streams",
+      "Streams",
+      M.streams.map((B) =>
+        matchRow(`${esc(strmOf(B).name)} · Level ${B.level}`, B.name, `data-act="strmopen" data-id="${esc(B.id)}"`),
       ),
-    ),
-    streams: M.streams.map((B) =>
-      matchRow(
-        `Streams › ${esc(strmOf(B).name)} · Level ${B.level}`,
-        B.name,
-        `data-act="strmopen" data-id="${esc(B.id)}"`,
-      ),
-    ),
-    more: [
-      ...M.games.map((r) =>
+    ],
+    [
+      "lens",
+      "Lens",
+      M.lens.map((r) =>
         matchRow(
-          `Game · ${esc(r.u.title)}`,
+          `Learn through ${esc(r.L.name.toLowerCase())}`,
+          r.m.t,
+          `data-act="lens" data-k="${r.L.k}" data-m="${r.i}"`,
+        ),
+      ),
+    ],
+    [
+      "why",
+      "Why questions",
+      M.why.map((x) => matchRow(esc(DATA.units[x.u]?.title || ""), x.q, `data-act="why" data-n="${x.n}"`)),
+    ],
+    [
+      "games",
+      "Games",
+      M.games.map((r) =>
+        matchRow(
+          `From ${esc(r.u.title)} · ${uwLvl(r.id)}`,
           r.g.t,
           `data-act="${r.g.quick ? "qgame" : "gameopen"}" data-u="${esc(r.id)}" data-g="${esc(r.g.id)}"`,
         ),
       ),
-      ...M.why.map((x) => matchRow("Why question", x.q, `data-act="why" data-n="${x.n}"`)),
-      ...M.papers.map((p) => matchRow("Research paper", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
     ],
-  };
+    [
+      "trivia",
+      "Trivia",
+      M.trivia.map((P) =>
+        matchRow(
+          "A round of questions",
+          P.name,
+          `data-act="trivgo" data-k="${esc(P.k)}" data-l="${S.levels?.sci || 3}"`,
+        ),
+      ),
+    ],
+    [
+      "journeys",
+      "Journeys",
+      M.journeys.map((J) =>
+        matchRow(`${J.sessions.length} sessions, one after another`, J.name, `data-act="jnygo" data-k="${esc(J.id)}"`),
+      ),
+    ],
+    [
+      "papers",
+      "Research papers",
+      M.papers.map((p) => matchRow("Told for children", p.title, `data-act="paper" data-p="${esc(p.id)}"`)),
+    ],
+  ];
 }
-function contentRows(M) {
-  const G = contentGroups(M),
-    rows = [...G.lens, ...G.streams, ...G.more];
-  return rows.length
-    ? `<div class="col" style="gap:8px"><b class="sm muted">Also in DeepKids</b>${rows.join("")}</div>`
-    : "";
+// lessons by how they sit with the child's own level in that subject, as [key, group name, lessons]; the nearest level first
+const atOwn = (u) => u.level - (bandAt(u.board, levelOf(u.subj))?.item ?? levelOf(u.subj));
+function levelGroups(U) {
+  const by = (f) => U.filter((u) => f(atOwn(u))).sort((a, b) => Math.abs(atOwn(a)) - Math.abs(atOwn(b)));
+  return [
+    ["own", `${esc(S.child || "Your child")}'s level`, by((d) => !d)],
+    ["high", "Higher level", by((d) => d > 0)],
+    ["low", "Lower level", by((d) => d < 0)],
+  ];
 }
+// the groups that have something in them, each folding; the first one starts open, and a long one shows its first six
+const hitFolds = (id, G) => {
+  const long = (k, L) =>
+      L.length > 8 ? [...L.slice(0, 6), fold(`${id}-${k}-more`, "Show more", L.length - 6, L.slice(6).join(""))] : L,
+    H = G.filter(([, , L]) => L.length)
+      .map(([k, name, L], i) => fold(`${id}-${k}`, name, L.length, long(k, L).join(""), !i))
+      .join("");
+  return H && `<div class="hits">${H}</div>`;
+};
 /* The one answer to anything a family types or tells us (the search bars, an interest, something they did, an item for the
    HomeShelf): the units, then streams, lens, games and papers that match, and for what has no perfect match the web, IAm
    and the ways to get a lesson written. Every place that takes such text calls this. o.units false: no unit rows (the
@@ -1050,34 +1103,36 @@ const isQuestion = (q) =>
 function matchPanel(q, o = {}) {
   q = String(q || "").trim();
   if (!q) return "";
+  const hits = (U) =>
+    (U.length && !U.some((u) => atOwn(u) === 0)
+      ? `<p class="xs muted">Nothing on this at ${esc(S.child || "your child")}'s own level yet. The other levels have it.</p>`
+      : "") +
+    hitFolds("hits|" + q, [
+      ["live", "Written for you", liveHits(q).map(liveRow)],
+      ...levelGroups(U).map(([k, name, L]) => [k, name, L.map(findRow)]),
+      ...contentGroups(contentMatches(q)),
+    ]);
   // a question: the web and IAm answer it first, then the units that may help. A topic: our content first, then the fall-backs.
   if (o.ai !== false && isQuestion(q)) {
-    const R = topicHits(q, 5),
-      L = liveHits(q);
-    return (
-      liveCard(q, false, true) +
-      (R.length || L.length
-        ? `<b class="sm muted">Lessons that may help</b>${L.map(liveRow).join("")}${R.map(findRow).join("")}`
-        : "") +
-      contentRows(contentMatches(q))
-    );
+    const G = hits(topicHits(q, 5, 40));
+    return liveCard(q, false, true) + (G ? `<b class="sm muted">Lessons and more that may help</b>${G}` : "");
   }
-  const U = o.units === false ? [] : topicHits(q),
-    L = liveHits(q),
-    M = contentMatches(q),
-    any = U.length + L.length + M.n > 0;
-  return L.map(liveRow).join("") + U.map(findRow).join("") + contentRows(M) + (o.ai === false ? "" : liveCard(q, any));
+  const G = hits(o.units === false ? [] : topicHits(q, 1, 40));
+  return G + (o.ai === false ? "" : liveCard(q, !!G));
 }
 // under a box where something was typed in: what DeepKids has on it (ui.mq says where it was typed)
 const matchAfter = (kind) =>
   ui.mq?.k === kind ? `<section class="sec matchafter">${matchPanel(ui.mq.q)}</section>` : "";
-function topicRow(u) {
+// `tools`: buttons under it, in the same card
+function topicRow(u, tools = "") {
+  const st = statusOf(u.k),
+    end = (tools && st === "none" ? "" : pillS(st)) + "</button>" + tools + "</div>";
   if (u.board === "combined") {
     const B = (u.c?.boards || []).map((x) => `${BNAME[x.b] || x.b} ${x.ref}`).join(", ");
-    return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="chapter" data-k="${u.k}"><span class="no">✦</span><span style="min-width:0;flex:1;overflow-wrap:anywhere"><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · Class ${u.level} · Covers ${esc(B || u.c?.topic || "")}</span></span>${pillS(statusOf(u.k))}</button></div>`;
+    return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="chapter" data-k="${u.k}"><span class="no">✦</span><span style="min-width:0;flex:1;overflow-wrap:anywhere"><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · ${lvlOf(u)} · Covers ${esc(B || u.c?.topic || "")}</span></span>${end}`;
   }
   const T = tagsOf(u)[0];
-  return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="chapter" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc((u.title || "?")[0])}</span><span style="min-width:0;flex:1"><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · ${u.board === "gen" ? "DeepKids topic" + (u.gen.reviewed ? "" : " · not yet reviewed") : esc(T?.txt || u.book)}</span></span>${pillS(statusOf(u.k))}</button></div>`;
+  return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="chapter" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc((u.title || "?")[0])}</span><span style="min-width:0;flex:1"><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · ${u.board === "gen" ? "DeepKids topic" + (u.gen.reviewed ? "" : " · not yet reviewed") : esc(T?.txt || u.book)}</span></span>${end}`;
 }
 // the family chose to do this unit on this day: it goes in front of that day's other lessons, which move later the same day
 function chooseDay(s, k, date) {
@@ -1088,10 +1143,11 @@ function chooseDay(s, k, date) {
   S.now = { ...(S.now || {}), [date]: [...new Set([...(S.now?.[date] || []), k])] };
   commit();
 }
-// a search result with what a parent can do with it: do it now, tomorrow, or in the queue
+// a search result with what a parent can do with it: do it now, tomorrow, or later in the plan
 function findRow(u) {
   const a = (act) => `data-act="${act}" data-k="${esc(u.k)}" data-s="${u.subj}"`;
-  return `<div class="findrow">${topicRow(u)}<div class="row"><button class="btn xs accent" ${a("fnow")}>Do it now</button><button class="btn xs soft" ${a("fmorrow")}>Tomorrow</button><button class="btn xs soft" ${a("fqueue")}>Add to queue</button></div></div>`;
+  const tools = `<div class="row"><button class="btn xs accent" ${a("fnow")}>Do it now</button><button class="btn xs soft" ${a("fmorrow")}>Tomorrow</button><button class="btn xs soft" ${a("fqueue")}>Later</button></div>`;
+  return `<div class="findrow">${topicRow(u, tools)}</div>`;
 }
 // asking DeepKids to write a lesson that does not exist yet: it is saved, the founder is emailed, and the family is told when it is ready
 async function requestLesson(topic, lesson, subj, level) {
@@ -1172,13 +1228,11 @@ function readyCard() {
 }
 function topicsTab() {
   const q = ui.libq || "",
-    hits = topicHits(q),
     gen = SHARED.topics
       .slice()
       .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
       .slice(0, 8);
-  if (q)
-    return `<section class="sec"><p class="xs muted">${hits.length} found in the syllabuses and DeepKids topics.</p>${matchPanel(q)}</section>`;
+  if (q) return `<section class="sec">${matchPanel(q)}</section>`;
   const going = !ui.btopic && carryOnLesson(); // an opened topic has the screen to itself
   let h = `${going ? `<section class="sec"><h2>Carry on</h2>${bigCard(going, SUBJ[going.subj])}</section>` : ""}${ui.btopic ? "" : becauseLikes()}<section class="sec">`;
   const track = ui.btrack || (onDkTrack() ? "dk" : "board"),
@@ -1197,7 +1251,7 @@ function topicsTab() {
       h += `<div class="sech"><h3 class="heading">Explored by families</h3></div>${gen.map((g) => topicRow(genUnit(g))).join("")}`;
     return h + `</section>`;
   }
-  const BT = ["ncert", "cambridge", "nios", "waldorf"],
+  const BT = ["ncert", "cambridge", "nios", ...(S.board === "waldorf" ? ["waldorf"] : [])], // Waldorf only for a family on it
     B = BT.includes(ui.bb) ? ui.bb : BT.find((b) => boardsOn().includes(b)) || "ncert",
     subjs = [
       ...new Set(
@@ -1216,14 +1270,7 @@ function topicsTab() {
     ].sort(),
     lv = levels.includes(ui.bl) ? ui.bl : levels.includes(S.levels?.[sj]) ? S.levels[sj] : levels[0];
   const units = allUnits().filter((u) => u.board === B && u.subj === sj && u.level === lv),
-    lvName = (l) =>
-      B === "ncert" || B === "waldorf"
-        ? "Class " + l
-        : B === "cambridge"
-          ? "Stage " + l
-          : B === "nios"
-            ? "Level " + (l <= 3 ? "A" : "B")
-            : "Level " + l;
+    lvName = (l) => (l ? lvlOf({ board: B, level: l }) : "");
   const ctl = `${pickRow("b", "Board", BT.map((b) => `<button class="chip" aria-pressed="${B === b}" data-act="bb" data-b="${b}">${BNAME[b]}</button>`).join(""))}
    ${subjs.length > 1 ? pickRow("s", "Subject", subjs.map((s) => `<button class="chip" aria-pressed="${sj === s}" data-act="bs" data-s="${s}">${SUBJ[s]}</button>`).join("")) : ""}
    ${levels.length > 1 ? pickRow("c", B === "cambridge" ? "Stage" : B === "nios" ? "Level" : "Class", levels.map((l) => `<button class="chip" aria-pressed="${lv === l}" data-act="bl" data-l="${l}">${lvName(l)}</button>`).join("")) : ""}`,
@@ -1252,7 +1299,7 @@ function libPeek() {
     ),
     pre = (I.links?.pre || []).map((id) => DATA.units[id]).filter(Boolean),
     inPlan = plannedUnits(s).some((x) => x.k === k);
-  return `<aside class="libpeek ${subjClass(s)}"><button class="iconbtn peekx" data-act="peek" aria-label="Close">${icon("close")}</button>${coverPic(u)}<h3>${esc(I.title)}</h3><div class="ltags"><span class="stag soft">Class ${u.level}</span><span class="stag soft">${n} session${n === 1 ? "" : "s"}</span><span class="stag soft">${main.length} parts</span></div><p class="sm">${esc(I.summary?.text || "")}</p><div class="row"><button class="btn sm" data-act="fxopen" data-u="${esc(I.id)}">Open</button>${inPlan ? `<span class="xs muted">✓ In the plan</span>` : `<button class="btn line sm" data-act="fxq" data-s="${s}" data-k="${esc(k)}" data-front="1">Add to plan</button>`}</div>
+  return `<aside class="libpeek ${subjClass(s)}"><button class="iconbtn peekx" data-act="peek" aria-label="Close">${icon("close")}</button>${coverPic(u)}<h3>${esc(I.title)}</h3><div class="ltags"><span class="stag soft">${lvlOf(u)}</span><span class="stag soft">${n} session${n === 1 ? "" : "s"}</span><span class="stag soft">${main.length} parts</span></div><p class="sm">${esc(I.summary?.text || "")}</p><div class="row"><button class="btn sm" data-act="fxopen" data-u="${esc(I.id)}">Open</button>${inPlan ? `<span class="xs muted">✓ In the plan</span>` : `<button class="btn line sm" data-act="fxq" data-s="${s}" data-k="${esc(k)}" data-front="1">Add to plan</button>`}</div>
    <h4>The path</h4><ol>${main.map((p) => `<li style="--kc:${fxKC(p[2])[2]}"><span>${esc(p[1])}</span><em>${p[3]} min</em></li>`).join("")}</ol>
    ${need.length ? `<h4>You will need</h4><p class="sm">${need.slice(0, 10).map(esc).join(" · ")}${need.length > 10 ? ` and ${need.length - 10} more` : ""}</p>` : ""}
    ${pre.length ? `<h4>Comes after</h4>${pre.map((x) => `<button class="link sm" data-act="peek" data-u="${esc(x.id)}">${esc(x.title)}</button>`).join("")}` : ""}</aside>`;
@@ -1507,7 +1554,7 @@ function viewNewUnits() {
     .filter(([, L]) => L.length)
     .map(
       ([c, L]) =>
-        `<section class="fxnew"><h3 class="fxsh">Class ${c} · ${L.length} unit${L.length === 1 ? "" : "s"}</h3>${fxUnitBtns(L)}</section>`,
+        `<section class="fxnew"><h3 class="fxsh">Level ${c} · ${L.length} unit${L.length === 1 ? "" : "s"}</h3>${fxUnitBtns(L)}</section>`,
     )
     .join("")}`;
 }
@@ -1548,7 +1595,7 @@ function viewLibrary() {
   }
   if (t === "suggest") {
     const have = new Set(inv.map((i) => i.name.toLowerCase()));
-    h += `${shelfTab()}<section class="sec"><div class="sech"><h3>Games, kits and more books</h3></div><p class="sm muted">Picked for ${esc(S.child || "your child")}'s age and lessons. Links go to the shop or maker; check the price there.</p>${Object.keys(
+    h += `${shelfTab()}<section class="sec"><div class="sech"><h3>Games, kits and more books</h3></div><p class="sm muted">For ages 6 to 10, to go with the lessons. Links go to the shop or maker; check the price there.</p>${Object.keys(
       CATS,
     )
       .map((c) => {
@@ -1611,7 +1658,7 @@ Object.assign(ACT, {
   fqueue(b, e, a, k) {
     qPut("les", b.dataset.s, "les:" + k, "last");
     sfx("ok");
-    toast("Added to the end of the queue." + unitsWithSay(k));
+    toast("Added to the plan, after what is already in it." + unitsWithSay(k));
   },
   pin(b, e, a, k) {
     const s = b.dataset.s;

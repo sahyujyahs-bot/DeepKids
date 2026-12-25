@@ -1,4 +1,4 @@
-/* The refresher: at most 20 questions a day, 5 from each of up to 4 completed units, taking turns across the subjects.
+/* The refresher: two minutes a question, 5 from each completed unit, taking turns across the subjects.
    A unit is mastered at 5 right answers on two different days. A unit whose questions were not all answered comes first the next day; a completed
    unit comes back after a wait that grows each time it goes well. Concept questions only. */
 const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
@@ -63,6 +63,7 @@ const { chromium } = require("playwright");
     const subj = (k) => (rfIsDk(k) ? k.slice(5).split(".")[0] : unitByK(k)?.subj);
     const per = {};
     plan.slots.forEach((s) => (per[s.k] = (per[s.k] || 0) + 1));
+    out.len = rfLen();
     out.total = plan.slots.length;
     out.units = Object.keys(per).length;
     out.subjects = [...new Set(Object.keys(per).map(subj))].sort();
@@ -106,8 +107,8 @@ const { chromium } = require("playwright");
   });
   const t = [];
   const check = (name, ok) => t.push(`${ok ? "ok  " : "FAIL"} ${name}`);
-  check(`at most 20 questions (${r.total})`, r.total >= 5 && r.total <= 20);
-  check(`5 from each of up to 4 units (${r.units} units, min ${r.minPerUnit} each)`, r.units <= 4 && r.minPerUnit >= 5);
+  check(`two minutes a question (${r.total})`, r.total === r.len);
+  check(`5 from each unit (${r.units} units)`, r.units === Math.ceil(r.len / 5));
   check(`all subjects take turns (${r.subjects.join(", ")})`, r.subjects.length >= 3);
   check("concept questions only", r.allQuestions);
   check(`5 right answers (${r.firstRight}) and its refresher is finished`, r.firstRight >= 5 && !r.firstOpen);

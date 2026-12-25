@@ -10,7 +10,7 @@ const WHYCARD = {
 };
 const whyBy = (n) => whyAll().find((x) => x.n === +n);
 function whyList(inStreams) {
-  return `${inStreams ? `<section class="sec pagetop"><h1>${WHYCARD.name}</h1><p class="sm muted">${WHYCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${WHYCARD.about}</p></section>`}
+  return `${inStreams ? `<section class="sec pagetop">${shareHead("stream:why", WHYCARD.name)}<p class="sm muted">${WHYCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${WHYCARD.about}</p></section>`}
    <section class="sec strmlist">${whyAll()
      .map(
        (x) =>

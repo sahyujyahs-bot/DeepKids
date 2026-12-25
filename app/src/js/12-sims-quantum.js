@@ -46,7 +46,7 @@ const gapChance = (z, open, wave, kind) => {
 // builds the bench and gives its state st: change st.kind ("balls", "waves", "quanta"), st.open, st.watch, st.wave,
 // st.rate (how many a second), st.colour ([r, g, b] of a dot) and st.ripples (draw the ripple picture on the floor), then
 // call st.clear(); st.send(n) lands n at once; st.landed counts the dots. told() is called when the count changes.
-function gapBench(S, sourceName, say) {
+function gapBench(S, say) {
   const { T, scene, camera } = S,
     dice = spaceDice(11),
     st = {
@@ -57,6 +57,9 @@ function gapBench(S, sourceName, say) {
       rate: 40,
       colour: [0.6, 1, 0.7],
       ripples: false,
+      sourceName: "Electron gun",
+      dotsName: "Dots: electrons",
+      gapName: "Gap",
     },
     screen = simSheet(T, GAP_HALF * 2, 3, 384),
     floor = simSheet(T, 8, GAP_HALF * 2, 160),
@@ -83,15 +86,20 @@ function gapBench(S, sourceName, say) {
   const ground = simShape(T, new T.BoxGeometry(8.4, 0.2, GAP_HALF * 2 + 0.4), 0x1b2238, [0, -0.1, 0]);
   scene.add(ground, floor.mesh, screen.mesh, source, ...shutters, ...eyes, ...marbles);
   scene.add(wallAt(-GAP_HALF, -GAP_Z - 0.16), wallAt(-GAP_Z + 0.16, GAP_Z - 0.16), wallAt(GAP_Z + 0.16, GAP_HALF));
-  S.label("Screen", [GAP_FAR, 3.55, 0], 0.8);
-  S.label("Wall, two gaps", [0, 1.3, -1.9], 0.62);
-  S.label(sourceName, [GAP_SOURCE, 1.0, 0], 0.62);
-  const unseen = S.label("The way there: unseen", [2.3, 0.25, 1.2], 0.6),
-    count = mechText(S, [-4, 4, 0], 0.008, 1, true);
-  camera.position.set(-8.6, 5.4, 1.8);
-  S.orbit.target.set(0.5, 0.9, 0);
+  S.label("Screen", [GAP_FAR, 3.95, 0], 0.95);
+  S.label("Wall", [0, 0.45, -2.2], 0.85);
+  const sourceTag = S.label("", [GAP_SOURCE, 1.0, 0], 0.8),
+    dotsTag = S.label("", [GAP_FAR, 0.15, 0], 0.8),
+    gapTags = [-GAP_Z, GAP_Z].map((z) => S.label("Gap", [0, 1.1, z], 0.75)),
+    detector = S.label("Detector", [0.2, 1.9, 0], 0.8),
+    marbleTag = S.label("Marble", [GAP_SOURCE + 2, 0.9, 0], 0.75),
+    rippleTag = S.label("Water ripples", [-1.6, 0.3, -2.6], 0.8),
+    unseen = S.label("Unseen path", [3, 0.2, 2.1], 0.75),
+    count = mechText(S, [-4, 4.6, 0], 0.008, 1, true);
+  camera.position.set(-9.6, 9.4, 2.8);
+  S.orbit.target.set(0.5, -1.0, 0);
   S.orbit.minDistance = 5;
-  S.orbit.maxDistance = 14;
+  S.orbit.maxDistance = 18;
   S.orbit.maxPolarAngle = Math.PI * 0.48;
   S.ambient.intensity = 1.5;
   const told = () => {
@@ -165,6 +173,13 @@ function gapBench(S, sourceName, say) {
     g.strokeRect(2, 2, screen.W - 4, screen.H - 4);
     screen.done();
     shutters.forEach((m, i) => (m.visible = !st.open[i]));
+    gapTags.forEach((tag, i) => tag.userData.set(st.open[i] ? st.gapName : "Shut"));
+    sourceTag.userData.set(st.sourceName);
+    dotsTag.userData.set(st.dotsName);
+    dotsTag.visible = st.kind !== "waves";
+    marbleTag.visible = st.kind === "balls";
+    rippleTag.visible = st.kind === "waves" || st.ripples;
+    detector.visible = st.kind === "quanta" && st.watch;
     eyes.forEach((m) => (m.visible = st.kind === "quanta" && st.watch));
     floor.mesh.visible = st.kind === "waves" || st.ripples;
     marbles.forEach((m) => (m.visible = false));
@@ -209,32 +224,31 @@ SIMS["two-gap-test"] = {
       const both = st.open[0] && st.open[1],
         none = !st.open[0] && !st.open[1];
       S.say(
-        (none
+        none
           ? "Both gaps are shut, so nothing reaches the screen. Open a gap."
           : st.kind === "balls"
-            ? `Marbles go straight through ${gapsOpenWords(st.open)}. They land in ${both ? "two heaps, one behind each gap" : "one heap behind the open gap"}. No stripes.`
+            ? `Marbles go straight through ${gapsOpenWords(st.open)} and pile up ${both ? "in two heaps, one behind each gap" : "in one heap behind the open gap"}. No stripes.`
             : st.kind === "waves"
               ? both
-                ? "Ripples fan out from both gaps and cross. Where crest meets crest the water moves a lot (bright). Where crest meets trough it stays still (dark). That makes stripes."
-                : "With one gap, one fan of ripples spreads out. Nothing crosses it, so there are no stripes."
+                ? "Ripples spread from both gaps and cross. Crest meets crest: strong (bright). Crest meets trough: still (dark). That makes stripes."
+                : "One gap makes one fan of ripples. Nothing crosses, so there are no stripes."
               : st.watch
-                ? "A detector now notes which gap each electron used, and the stripes are gone! A machine is enough: nobody needs to be looking. Why this happens is still argued."
+                ? "A detector notes which gap each electron used, and the stripes vanish! A machine is enough. Why, scientists still argue."
                 : both
-                  ? "Each electron lands as one dot, like a marble. But the dots build stripes, like ripples! Nobody has seen what happens on the way, and scientists still argue about it."
-                  : "With one gap open, the electrons make one wide band and no stripes. Open both gaps again.") +
-          " Sizes are not to scale.",
+                  ? "Each electron lands as one dot, yet the dots build stripes like ripples. Nobody has seen the way there. (Not to scale.)"
+                  : "One gap open: the electrons make one wide band, no stripes. Open both gaps again.",
       );
     };
-    const st = gapBench(S, "Source", say),
-      pick = (kind, colour) => () => {
-        Object.assign(st, { kind, colour });
+    const st = gapBench(S, say),
+      pick = (kind, colour, sourceName, dotsName) => () => {
+        Object.assign(st, { kind, colour, sourceName, dotsName });
         st.clear();
         if (S.calm) st.send(300);
       };
     S.buttons([
-      ["Marbles", pick("balls", [1, 0.65, 0.25])],
-      ["Ripples", pick("waves", [0.6, 0.8, 1])],
-      ["Electrons", pick("quanta", [0.6, 1, 0.7])],
+      ["Marbles", pick("balls", [1, 0.65, 0.25], "Marble gun", "Dots: marbles")],
+      ["Ripples", pick("waves", [0.6, 0.8, 1], "Wave maker", "")],
+      ["Electrons", pick("quanta", [0.6, 1, 0.7], "Electron gun", "Dots: electrons")],
     ]);
     S.slider("How many each second", [1, 200, 40, 1], "", (v) => (st.rate = v));
     const gap = (i) => (on) => {
@@ -267,13 +281,14 @@ SIMS["light-dots-stripes"] = {
           : st.ripples
             ? "The floor shows a water-ripple picture of the pattern. It is not light itself, and no packet rides along it like a ball."
             : !both
-              ? "One slit: a wide band, no stripes. Light now lands where the dark stripes were. So with two slits, light added to light made darkness there."
+              ? "One slit: a wide band, no stripes. Light now lands where the dark stripes were: with two slits, light plus light made darkness."
               : st.landed < 400
-                ? "Very dim light lands as single dots (packets called photons). Nobody can say where the next dot will land. Turn the brightness up and wait."
-                : `Thousands of dots have built bright and dark stripes, as waves do. ${nm > 600 ? "Red light has longer waves, so its stripes sit wider apart." : nm < 480 ? "Blue and violet light have shorter waves, so their stripes sit closer." : "Try red and violet: the stripes move apart and together."} (Slits and waves are drawn far too big.)`,
+                ? "Very dim light lands as single dots (packets called photons). Nobody can say where the next one lands. Turn the brightness up."
+                : `Thousands of dots build bright and dark stripes, as waves do. ${nm > 600 ? "Red has longer waves: wider stripes." : nm < 480 ? "Blue and violet have shorter waves: closer stripes." : "Try red and violet."} (Slits drawn far too big.)`,
       );
     };
-    const st = gapBench(S, "Lamp", say);
+    const st = gapBench(S, say);
+    Object.assign(st, { sourceName: "Lamp", dotsName: "Dots of light", gapName: "Slit" });
     S.slider("Brightness (dots each second)", [1, 300, 4, 1], "", (v) => (st.rate = v));
     S.slider("Colour (wavelength)", [400, 700, 650, 10], " nm", (v) => {
       nm = v;
@@ -309,7 +324,7 @@ SIMS["half-life-box"] = {
     const { T, scene, camera } = S,
       most = 300,
       fresh = new T.Color(0xffc83d),
-      changed = new T.Color(0x39456e),
+      changed = new T.Color(0x5b6aa6),
       tray = new T.Group(),
       balls = new T.InstancedMesh(new T.SphereGeometry(0.14, 12, 8), new T.MeshBasicMaterial(), most),
       ring = new T.Mesh(new T.TorusGeometry(0.24, 0.045, 8, 24), new T.MeshBasicMaterial({ color: 0xff5fa2 })),
@@ -327,14 +342,19 @@ SIMS["half-life-box"] = {
       history = [];
     ring.rotation.x = Math.PI / 2;
     tray.add(balls, ring, simShape(T, new T.BoxGeometry(7.8, 0.1, 5.9), 0x1b2238, [0, -0.05, 0]));
-    graph.mesh.position.set(0.5, 2.5, -3.2);
+    graph.mesh.position.set(0.5, 2.9, -3.4);
     graph.mesh.rotation.x = -0.35;
     scene.add(tray, graph.mesh);
-    const watchName = S.label("Watch this one", [0, 0.8, 0], 0.62);
-    camera.position.set(0, 6.6, 9.4);
-    S.orbit.target.set(0, 1.5, -0.8);
+    const watchName = S.label("Watch this one", [0, 0.8, 0], 0.8);
+    S.label("Yellow: waiting", [-2.4, 0.2, -2.95], 0.7);
+    S.label("Dark: changed", [2.4, 0.2, -2.95], 0.7);
+    S.label("Nuclei left", [0.5, 5.1, -3.8], 0.8);
+    S.label("Dashed: exact", [5.6, 3.7, -3.4], 0.65);
+    S.label("Gold: crowd", [5.6, 2.9, -3.4], 0.65);
+    camera.position.set(0, 7.8, 12);
+    S.orbit.target.set(0, 0.3, -0.3);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 16;
+    S.orbit.maxDistance = 18;
     S.orbit.maxPolarAngle = Math.PI * 0.48;
     const draw = () => {
       const g = graph.g,
@@ -391,8 +411,8 @@ SIMS["half-life-box"] = {
       watchName.userData.set(w0 ? "Watch this one" : "Changed!");
       S.say(
         time >= HALF_SPAN
-          ? `After ${HALF_SPAN} half-lives, ${left} of ${n} are left. Press "Again": the crowd will halve on time once more, but different nuclei will go first.`
-          : `${shake ? "Shaking harder changes nothing: the halving keeps the same time. " : ""}Nobody can predict when one nucleus will change. Yet in each half-life about half of those left do change. (A model: real nuclei are not little balls. Real half-lives run from under a second to crores of years.)`,
+          ? `After ${HALF_SPAN} half-lives, ${left} of ${n} are left. Press "Again": it halves on time once more, but different nuclei go first.`
+          : `${shake ? "Shaking changes nothing. " : ""}Nobody can say when one nucleus will change, yet each half-life about half of those left do. (A model: real nuclei are not balls.)`,
       );
     };
     const watch = () => Math.min(n - 1, 7 * HALF_COLS + 9) % n;
@@ -461,7 +481,8 @@ SIMS["grow-a-shape"] = {
       edges = [],
       hud = mechText(S, [-3, 3, 0], 0.009, 3, true),
       up = new T.Vector3(0, 1, 0),
-      v = new T.Vector3();
+      v = new T.Vector3(),
+      tags = ["Old shape: blue", "Copy: green", "New edges: orange", "Corner"].map((t) => S.label(t, [0, 0, 0], 0.7));
     for (let a = 0; a < 16; a++)
       for (let j = 0; j < 4; j++)
         if (!(a & (1 << j))) {
@@ -471,9 +492,10 @@ SIMS["grow-a-shape"] = {
         }
     shape.add(...corners);
     scene.add(shape);
-    camera.position.set(3.4, 2.6, 6.2);
+    camera.position.set(3.6, 2.2, 8.6);
+    S.orbit.target.set(0, -1.1, 0);
     S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 14;
+    S.orbit.maxDistance = 18;
     let dims = 4,
       slide = 1,
       turn = 30;
@@ -506,11 +528,34 @@ SIMS["grow-a-shape"] = {
         rod.material.color.set(j === dims - 1 ? 0xffa23c : a & (1 << (dims - 1)) ? 0x5fe0c0 : 0x9db8ff);
       }
       hud.set([GROW_NAMES[full], `Corners: ${growCorners(full)}`, `Edges: ${growEdges(full)}`]);
+      // names ride on the old shape, its copy and one new edge; with no direction grown yet only a corner is named
+      const half = (on) => {
+          const pts = at.filter((_, a) => a < top && !!(a & (1 << (dims - 1))) === on);
+          return pts.reduce((m, p) => m.add(p), new T.Vector3()).multiplyScalar(1 / pts.length);
+        },
+        [oldAt, copyAt] = dims ? [half(false), half(true)] : [at[0], at[0]],
+        grown = dims > 0 && slide > 0.3;
+      // the two names move apart as the child sees the two shapes (to the side when they differ only in depth)
+      const [right, high] = [0, 1].map((c) => new T.Vector3().setFromMatrixColumn(camera.matrixWorld, c)),
+        gap = v.subVectors(oldAt, copyAt),
+        away = right.multiplyScalar(gap.dot(right)).addScaledVector(high, gap.dot(high));
+      away.length() < 0.5 ? away.set(1, 0, 0) : away.normalize();
+      away.multiplyScalar(1.7);
+      tags[0].position.copy(oldAt).add(away);
+      tags[1].position.copy(copyAt).sub(away);
+      tags[2].position
+        .addVectors(at[0], at[1 << (dims - 1)] ?? at[0])
+        .multiplyScalar(0.5)
+        .add({ x: -1.7, y: 0, z: 0 });
+      tags[3].position.copy(at[0]).add({ x: 0.6, y: -0.5, z: 0 });
+      tags[0].visible = tags[1].visible = grown && dims > 1;
+      tags[2].visible = grown;
+      tags[3].visible = !grown || dims < 2;
       const was = Math.max(0, dims - 1);
       S.say(
         dims === 0
           ? "A point: no direction to move in. Slide it along a new direction and it draws a line."
-          : `Slide a ${GROW_NAMES[was].toLowerCase()} along a new direction, at a square corner to all the old ones. You get the old shape (blue), its copy (green) and one new edge from each corner (orange): ${growEdges(was)} + ${growEdges(was)} + ${growCorners(was)} = ${growEdges(dims)} edges, ${growCorners(dims)} corners.${dims === 4 ? " This is only a shadow of the four-direction cube: nobody can build or hold the real shape. In the shadow the copy looks smaller; in truth all edges are equal." : ""}`,
+          : `Slide the ${GROW_NAMES[was].toLowerCase()} along a new direction: old shape plus its copy plus new edges makes ${growEdges(was)} + ${growEdges(was)} + ${growCorners(was)} = ${growEdges(dims)} edges.${dims === 4 ? " A shadow only: the real four-direction cube cannot be held." : ""}`,
       );
     };
     S.slider("Slide along the new direction", [0, 1, 1, 0.05], "", (s) => {
@@ -557,16 +602,19 @@ SIMS["triangle-on-a-ball"] = {
         simShape(T, new T.SphereGeometry(0.14, 16, 12), 0xffffff, [0, 0, 0], { emissive: 0x888888 }),
       ),
       names = [
-        S.label("90°", [0, 0, 0], 0.62),
-        S.label("90°", [0, 0, 0], 0.62),
-        S.label("", [0, BALL_R + 0.45, 0], 0.62),
+        S.label("Corner: 90°", [0, 0, 0], 0.7),
+        S.label("Corner: 90°", [0, 0, 0], 0.7),
+        S.label("", [0, BALL_R + 0.9, 0], 0.7),
       ],
+      walkerNames = [S.label("Walker", [0, 0, 0], 0.7), S.label("Walker", [0, 0, 0], 0.7)],
+      startName = S.label("Middle line", [0, 0, 0], 0.7),
       hud = mechText(S, [-3, 3.4, 0], 0.009, 3, true);
     scene.add(ball, grid, ...sides, ...walkers);
-    camera.position.set(0, 3.2, 9.4);
-    S.orbit.target.set(0, 1.1, 0);
+    S.label("Ball", [BALL_R + 0.9, -1.9, 0], 0.8);
+    camera.position.set(0, 3.2, 11.6);
+    S.orbit.target.set(0, -0.9, 0);
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 14;
+    S.orbit.maxDistance = 18;
     let gap = 90,
       walked = 30;
     const tube = (pts) => new T.TubeGeometry(new T.CatmullRomCurve3(pts), 48, 0.045, 6),
@@ -583,15 +631,27 @@ SIMS["triangle-on-a-ball"] = {
       sides[1].geometry = line((k) => ballSpot(T, k * 90, lons[1], BALL_R * 1.004));
       sides[2].geometry = line((k) => ballSpot(T, 0, lons[0] + k * gap, BALL_R * 1.004));
       walkers.forEach((w, i) => w.position.copy(ballSpot(T, lat, lons[i], BALL_R + 0.12)));
-      names.slice(0, 2).forEach((n, i) => n.position.copy(ballSpot(T, -9, lons[i] * 1.05, BALL_R + 0.3)));
-      names[2].userData.set(`${gap}°`);
+      // two close names would sit on each other: then one name speaks for both
+      const near = gap < 40;
+      names.slice(0, 2).forEach((n, i) => {
+        n.position.copy(ballSpot(T, -14, near ? 0 : lons[i] * 1.05, BALL_R + 0.3));
+        n.userData.set(near ? "Corners: 90°" : "Corner: 90°");
+      });
+      walkerNames.forEach((n, i) => {
+        n.position.copy(ballSpot(T, lat, near ? 0 : lons[i], BALL_R + 0.5));
+        n.position.add({ x: near ? 0 : i ? 1.3 : -1.3, y: 0.6, z: 0 });
+        n.userData.set(near ? "Walkers" : "Walker");
+      });
+      names[1].visible = walkerNames[1].visible = !near;
+      startName.position.copy(ballSpot(T, -26, 0, BALL_R + 0.2));
+      names[2].userData.set(`Pole: ${gap}°`);
       hud.set([
         `90° + 90° + ${gap}° = ${180 + gap}°`,
         "On flat paper: always 180°",
         `Walkers' gap: ${Math.round(apart * 100)}% of the start`,
       ]);
       S.say(
-        `Two walkers (white) start side by side on the middle line. Both face exactly north and walk straight. On a ball they still meet at the top! So this triangle's corners add up to ${180 + gap}°, more than the 180° of flat paper. On a saddle shape the sum is less. (A ball's skin is only an example with two directions; real space has three.)`,
+        `Two walkers start on the middle line, both facing north, and walk straight. On a ball they meet at the pole! The corners add to ${180 + gap}°, not flat paper's 180°. (A ball's skin is only an example.)`,
       );
     };
     S.slider("Gap between the walkers", [10, 180, 90, 5], "°", (v) => {
@@ -622,7 +682,7 @@ SIMS["galaxy-edge-speed"] = {
     const { T, scene, camera } = S,
       dice = spaceDice(3),
       n = 520,
-      k = 0.4, // picture units for each unit of distance
+      k = 0.31, // picture units for each unit of distance
       stars = Array.from({ length: n }, () => ({
         r: 0.4 + (GALAXY_EDGE - 0.4) * dice() ** 1.5,
         a: dice() * 6.2832,
@@ -635,20 +695,26 @@ SIMS["galaxy-edge-speed"] = {
         a: 0,
         ball: simShape(T, new T.SphereGeometry(0.13, 14, 10), 0xffc83d, [0, 0, 0], { emissive: 0xaa7a10 }),
       })),
-      names = [S.label("Inner star", [0, 0, 0], 0.6), S.label("Edge star", [0, 0, 0], 0.6)],
+      names = [S.label("Inner star", [0, 0, 0], 0.75), S.label("Edge star", [0, 0, 0], 0.75)],
       cloud = new T.Mesh(
         new T.SphereGeometry(GALAXY_EDGE * k * 1.25, 32, 20),
         new T.MeshBasicMaterial({ color: 0x9a6cff, transparent: true, opacity: 0, depthWrite: false }),
       ),
-      cloudName = S.label("Unseen matter: a guess", [0, -0.9, 4.4], 0.62),
+      cloudName = S.label("Unseen matter", [-3.6, 2.0, 0.5], 0.75),
       graph = simSheet(T, 8.6, 3.6, 512),
       hud = mechText(S, [-4, 6, 0], 0.009, 2, true);
     let halo = 0;
-    graph.mesh.position.set(0.6, 3.6, -4.2);
+    graph.mesh.position.set(0, 2.5, -3.8);
     graph.mesh.rotation.x = -0.3;
+    graph.mesh.scale.setScalar(0.75);
     scene.add(dots, cloud, graph.mesh, spaceGlow(T, 0xffe2a8, 1.6), ...marks.map((m) => m.ball));
-    camera.position.set(0, 6.4, 10.4);
-    S.orbit.target.set(0, 1.3, -1);
+    S.label("Galaxy middle", [0, -0.4, 1.2], 0.7);
+    S.label("Stars", [-2.4, 0.4, 1.4], 0.75);
+    S.label("Star speeds", [0, 4.9, -3.8], 0.8);
+    S.label("Gold: worked out", [-2.2, 4.2, -3.8], 0.75);
+    S.label("White: measured", [2.2, 4.2, -3.8], 0.75);
+    camera.position.set(0, 7.6, 12.8);
+    S.orbit.target.set(0, 0.2, -0.4);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
     const put = () => {
@@ -679,8 +745,7 @@ SIMS["galaxy-edge-speed"] = {
       g.font = "600 17px sans-serif";
       g.fillStyle = "#cfd8f5";
       g.textAlign = "center";
-      g.fillText("middle  →  distance from the middle  →  edge", x0 + w / 2, graph.H - 28);
-      g.fillText("● measured     ▬ worked out from matter", x0 + w / 2, graph.H - 6);
+      g.fillText("middle  →  distance from the middle  →  edge", x0 + w / 2, graph.H - 8);
       g.textAlign = "right";
       g.fillText("fast", x0 - 6, y0 + 14);
       g.fillText("slow", x0 - 6, y0 + h);
@@ -699,12 +764,12 @@ SIMS["galaxy-edge-speed"] = {
       hud.set([`Edge star: ${edge} km each second`, `Measured: about ${GALAXY_MEASURED}`]);
       S.say(
         halo === 0
-          ? "Count only the stars and gas we can see. Then far-out stars should go slower, as far planets do round the Sun. But Vera Rubin and Kent Ford measured galaxies (white dots): the edge does not slow down! Slide in some unseen matter."
+          ? "Counting only the stars and gas we see, far stars should go slower. Yet Vera Rubin and Kent Ford measured: the edge does not slow! Slide in unseen matter."
           : Math.abs(edge - GALAXY_MEASURED) < 12
-            ? "Now the line fits the measurements. A huge cloud of unseen 'dark matter' is one answer, but what it is, nobody knows. Another idea, called MOND, says gravity itself follows a different rule where it is very weak."
+            ? "The line fits. Unseen 'dark matter' is one answer, but nobody knows what it is. Another idea, MOND, changes gravity where it is very weak."
             : edge < GALAXY_MEASURED
-              ? "More unseen matter pulls harder, so the far stars must go faster to stay on their paths. Not enough yet: keep sliding."
-              : "Too much: now the far stars would go faster than what was measured. Slide back.",
+              ? "Unseen matter pulls harder, so far stars must go faster to stay on their paths. Not enough yet: keep sliding."
+              : "Too much: now the far stars would go faster than measured. Slide back.",
       );
     };
     S.slider("Unseen matter", [0, 150, 0, 5], "%", (v) => {
@@ -746,8 +811,12 @@ SIMS["fireflies-in-step"] = {
     );
     S.ambient.intensity = 0.5;
     S.sun.intensity = 0.5;
-    camera.position.set(0, 3.4, 10.5);
-    S.orbit.target.set(0, 3.1, 0);
+    const flyName = S.label("Firefly", [0, 0, 0], 0.85);
+    S.label("Tree", [0, 1.9, 0.6], 0.85);
+    S.label("Bright: flashing", [-2.7, 7.2, 0], 0.75);
+    S.label("Dim: waiting", [2.7, 7.2, 0], 0.75);
+    camera.position.set(0, 3.4, 13);
+    S.orbit.target.set(0, 2.3, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     S.orbit.maxPolarAngle = Math.PI * 0.52;
@@ -765,6 +834,7 @@ SIMS["fireflies-in-step"] = {
           pace: 3.9 * (1 + 0.15 * spaceBell(dice)),
         };
       });
+      flyName.position.set(...bugs.reduce((a, b) => (b.p[2] > a.p[2] ? b : a)).p).y += 0.5;
       show();
     };
     const show = () => {
@@ -782,10 +852,10 @@ SIMS["fireflies-in-step"] = {
       hud.set([`In step: ${Math.round(together * 100)}%`]);
       S.say(
         nudge === 0
-          ? "Each firefly flashes by their own clock, so the tree twinkles in no order. Slide the nudge up: now each one shifts their clock a little whenever they see others flash."
+          ? "Each firefly flashes by their own clock, so the tree twinkles in no order. Slide the nudge up: each one then shifts their clock towards the flashes they see."
           : together > 0.8
-            ? "The whole tree flashes together, and there is no leader! Each firefly only nudged their own clock towards the others. Only some kinds of fireflies do this; many kinds do not."
-            : "Each firefly shifts their own clock a little towards the flashes they see. Wait and watch: do they fall into step? A weak nudge may not be enough. (Here every firefly sees all the others.)",
+            ? "The whole tree flashes together, with no leader! Each firefly only nudged their own clock. Only some kinds of fireflies do this."
+            : "Each firefly shifts their clock a little towards the flashes they see. Wait: do they fall into step? A weak nudge may not be enough.",
       );
       return [cx, cy];
     };
@@ -833,7 +903,8 @@ SIMS["sunlight-thins"] = {
       ),
       card = simSheet(T, 1, 1, 256),
       hud = mechText(S, [-5, 4, 0], 0.009, 3, true),
-      cardName = S.label("", [0, 0, 0], 0.62);
+      cardName = S.label("", [0, 0, 0], 0.8),
+      redName = S.label("Red square", [0, 0, 0], 0.75);
     beam.rotation.z = Math.PI / 2;
     beam.position.set(THIN_SUN_X + far / 2, 0, 0);
     card.mesh.rotation.y = -Math.PI / 2;
@@ -845,14 +916,16 @@ SIMS["sunlight-thins"] = {
     const glow = spaceGlow(T, 0xffd27a, 3);
     glow.position.set(THIN_SUN_X, 0, 0);
     scene.add(glow);
-    S.label("Sun", [THIN_SUN_X, 1.0, 0], 0.7);
+    S.label("Sun", [THIN_SUN_X, 1.0, 0], 0.85);
+    S.label("Sunlight", [THIN_SUN_X + far * 0.42, 1.5, 0], 0.8);
+    S.label("Planets", [THIN_SUN_X + 3.4, -1.65, 0], 0.7);
     ORRERY_PLANETS.forEach((p) => {
       scene.add(simShape(T, new T.SphereGeometry(0.1, 12, 8), p.color, [THIN_SUN_X + thinDrawn(p.a), -2.1, 0]));
       if (["Earth", "Jupiter", "Neptune"].includes(p.name))
-        S.label(p.name, [THIN_SUN_X + thinDrawn(p.a), -2.6, 0], 0.6);
+        S.label(p.name, [THIN_SUN_X + thinDrawn(p.a), -2.6, 0], 0.7);
     });
-    camera.position.set(-9.5, 3, 8.5);
-    S.orbit.target.set(0.4, -0.5, 0);
+    camera.position.set(-11, 3.4, 10.5);
+    S.orbit.target.set(0.4, -1.8, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
     const draw = (d) => {
@@ -872,6 +945,9 @@ SIMS["sunlight-thins"] = {
       card.mesh.scale.set(x * side * 2, x * side * 2, 1);
       cardName.position.set(THIN_SUN_X + x, x * side + 0.4, 0);
       cardName.userData.set(near ? `At ${near.name}` : "Card");
+      // the red square sits in the card's top corner on the +z side; its name stands just outside that corner
+      redName.position.set(THIN_SUN_X + x, x * side - 0.1, x * side + 1.3);
+      redName.visible = d >= 1;
       // the card is d squares wide and d squares tall; one square is the size the beam had at the Earth's distance
       g.fillStyle = quantumCss([1, 0.86, 0.4], Math.min(1, 0.22 + 0.78 / d ** 1.2));
       g.clearRect(0, 0, card.W, card.H);
@@ -885,14 +961,14 @@ SIMS["sunlight-thins"] = {
       if (d >= 1) {
         g.strokeStyle = "#d1341f";
         g.lineWidth = Math.max(2, Math.min(8, cell / 5));
-        g.strokeRect(1, 1, cell, cell);
+        g.strokeRect(card.W - cell - 1, 1, cell, cell);
       }
       card.done();
       hud.set([`${d}× as far as Earth`, `Sunlight: ${strength}`, `Light takes ${took}`]);
       S.say(
         d < 1
-          ? `Nearer than Earth, the same light is squeezed into less than one square, so it is ${+(1 / (d * d)).toFixed(1)} times as strong. (Distances are squeezed to fit. The Sun and planets are not to scale.)`
-          : `At ${d} times Earth's distance, the light that filled 1 square (red) now covers ${+(d * d).toFixed(1)} squares. So each square gets less. Twice as far: a quarter as bright. The light is not used up, only spread out. (Distances are squeezed to fit. The Sun and planets are not to scale.)`,
+          ? `Nearer than Earth, the same light is squeezed into less than one square: ${+(1 / (d * d)).toFixed(1)} times as strong. (Distances squeezed; not to scale.)`
+          : `At ${d} times Earth's distance, the light of 1 square (red) covers ${+(d * d).toFixed(1)} square${d === 1 ? "" : "s"}, so each gets less: twice as far, a quarter as bright. Spread out, not used up. (Not to scale.)`,
       );
     };
     const dist = S.slider("Distance from the Sun (Earth = 1)", [0.4, 30, 2, 0.1], "×", draw);
@@ -924,8 +1000,8 @@ SIMS["orbit-heights"] = {
       wings = simShape(T, new T.BoxGeometry(0.08, 0.03, 1.2), 0x3d6fd6, [0, 0, 0]),
       path = spaceRing(T, 1, 0xffffff, 0.7),
       hud = mechText(S, [-8, 8, 0], 0.014, 3, true),
-      satName = S.label("Satellite", [0, 0, 0], 1.1),
-      pinName = S.label("Dish in India", [0, 0, 0], 1.1),
+      satName = S.label("Satellite", [0, 0, 0], 0.95),
+      pinName = S.label("Dish in India", [0, 0, 0], 0.95),
       over = onEarth(T, 0, 78, 1), // the place on the middle line straight south of the dish
       v = new T.Vector3();
     let height = 400;
@@ -938,9 +1014,14 @@ SIMS["orbit-heights"] = {
       [400, 0x7fe0ff],
       [20200, 0xffc83d],
       [ORBIT_GEO, 0xff8fb0],
-    ].forEach(([h, c]) => scene.add(spaceRing(T, 1 + h / EARTH_KM, c, 0.35)));
-    camera.position.set(0, 14, 11.5);
-    S.orbit.target.set(0, 0, 1);
+    ].forEach(([h, c], i) => {
+      scene.add(spaceRing(T, 1 + h / EARTH_KM, c, 0.35));
+      const r = 1 + h / EARTH_KM;
+      S.label(["Low (blue)", "GPS (yellow)", "TV (pink)"][i], i ? [0, 0, -r] : [r + 1.6, 0, 0], 0.95);
+    });
+    S.label("Earth", [0, 0, 1.7], 0.95);
+    camera.position.set(0, 14, 13.5);
+    S.orbit.target.set(0, 0, 3.4);
     S.orbit.minDistance = 4;
     S.orbit.maxDistance = 40;
     const draw = () => {
@@ -959,15 +1040,14 @@ SIMS["orbit-heights"] = {
       ]);
       S.say(
         (height < 2000
-          ? "Low orbit (blue ring): the space station and many Earth-watching satellites fly here. A lap takes about an hour and a half, so the ground below keeps changing."
+          ? "Low orbit (blue): the space station and Earth-watching satellites. A lap takes about 1½ hours, so the ground below keeps changing."
           : Math.abs(height - 20200) < 1500
-            ? "About 20,000 km up (yellow ring): navigation satellites such as GPS fly here, two laps a day."
+            ? "About 20,000 km up (yellow): navigation satellites such as GPS, two laps a day."
             : Math.abs(height - ORBIT_GEO) < 500
-              ? "About 36,000 km up (pink ring), one lap takes one day, the same as the Earth's turn. The satellite stays above one spot, so a roof dish can point at it all the time. India's INSAT and GSAT satellites sit here, and its NavIC navigation satellites fly at this height too."
+              ? "At 36,000 km (pink) one lap takes a day, like the Earth's turn, so the satellite hangs over one spot and a dish can point at it. India's INSAT and GSAT sit here."
               : height > ORBIT_GEO
-                ? "Higher than the pink ring, a lap takes longer than a day, so the satellite slowly falls behind the ground."
-                : "Higher is slower, and each lap is longer too.") +
-          " (The Earth and the heights are to scale; the satellite is drawn far too big.)",
+                ? "Above the pink ring a lap takes longer than a day, so the satellite slowly falls behind the ground."
+                : "Higher is slower, and each lap is longer too.") + " (Satellite drawn far too big.)",
       );
     };
     const high = S.slider("Height above the ground", [200, 40000, 400, 100], " km", (h) => {
@@ -1020,23 +1100,27 @@ SIMS["starlight-dip"] = {
       tilted = new T.Group(),
       graph = simSheet(T, 8.4, 3.1, 512),
       hud = mechText(S, [-4, 5, 0], 0.009, 2, true),
-      name = S.label("Planet", [0, 0, 0], 0.62),
+      name = S.label("Planet", [0, 0, 0], 0.8),
+      nowName = S.label("Now", [0, 0, 0], 0.7),
       eye = new T.PerspectiveCamera(14, 1, 0.1, 100),
       v = new T.Vector3();
     let place = -25,
       earths = 11,
       tilt = 0;
     tilted.add(planet, spaceRing(T, DIP_PATH, 0x9db8ff, 0.6));
-    graph.mesh.position.set(0, -3.5, 0);
+    graph.mesh.position.set(0, -3.6, 0);
+    graph.mesh.scale.setScalar(0.85);
     scene.add(star, tilted, graph.mesh, spaceGlow(T, 0xffc060, 5.5));
-    S.label("Star", [0, DIP_STAR + 0.45, 0], 0.7);
+    S.label("Star", [0, DIP_STAR + 0.5, 0], 0.85);
+    S.label("Planet's path", [-DIP_PATH * 0.95, 0.5, 0], 0.8);
+    S.label("Star's light", [-2.9, -1.9, 0], 0.8);
     eye.position.set(0, 0, 16);
     eye.lookAt(0, 0, 0);
-    S.inset(eye, "From Earth", [0.67, 0.55, 0.31]);
-    camera.position.set(0, 3.4, 13.5);
-    S.orbit.target.set(0, -1.3, 0);
+    S.inset(eye, "From Earth", [0.69, 0.5, 0.28]);
+    camera.position.set(0, 3.2, 16);
+    S.orbit.target.set(0, -2.7, 0);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 20;
+    S.orbit.maxDistance = 22;
     // how much of the star's light reaches us (1 = all) when the planet is `deg` round its path; 0 is straight in front
     const light = (deg) => {
       const r = (DIP_STAR * earths) / DIP_SUN_EARTHS,
@@ -1059,7 +1143,7 @@ SIMS["starlight-dip"] = {
       tilted.rotation.x = -tilt * DEG;
       planet.scale.setScalar(r);
       planet.position.set(Math.sin(place * DEG) * DIP_PATH, 0, Math.cos(place * DEG) * DIP_PATH);
-      name.position.copy(planet.getWorldPosition(v)).y += 0.45 + r;
+      name.position.copy(planet.getWorldPosition(v)).y += 0.6 + r;
       g.clearRect(0, 0, graph.W, graph.H);
       g.fillStyle = "rgba(8,14,32,.85)";
       g.fillRect(0, 0, graph.W, graph.H);
@@ -1084,14 +1168,21 @@ SIMS["starlight-dip"] = {
         g.fill();
       }
       graph.done();
+      const [sc, at] = [graph.mesh.scale.x, graph.mesh.position];
+      nowName.visible = Math.abs(place) <= 60;
+      nowName.position.set(
+        at.x + (px(place) / graph.W - 0.5) * 8.4 * sc,
+        at.y + (0.5 - py(now) / graph.H) * 3.1 * sc + 0.55,
+        0,
+      );
       hud.set([
         `Light now: ${(now * 100).toFixed(earths < 4 ? 3 : 2)}%`,
         `Planet: ${earths} Earth${earths > 1 ? "s" : ""} wide`,
       ]);
       S.say(
         misses
-          ? "With the path tilted this much, the planet passes above or below the star's face as seen from Earth. No dip! This way of finding planets works only when we see the path almost edge-on."
-          : `When the planet crosses the star's face, the star dims a little. A wider planet hides more. An Earth-wide planet hides only 1 part in 12,000; a Jupiter-wide one (11 Earths) about 1 part in 100. ${earths < 4 ? "Can you even see the planet? " : ""}(Star and planet widths are true to each other; the path is drawn far too small.)`,
+          ? "The planet passes above or below the star's face, so no dip! This way of finding planets works only when we see the path almost edge-on."
+          : `The star dims when the planet crosses its face. Wider planets hide more: Earth-wide, 1 part in 12,000; Jupiter-wide (11 Earths), about 1 in 100. (Path drawn far too small.)`,
       );
     };
     const mover = S.slider("Planet's place on the path", [-180, 180, -25, 1], "°", (d) => {
@@ -1127,6 +1218,7 @@ SIMS["stars-by-day"] = {
       glow = spaceGlow(T, 0xffe6a0, 7),
       moon = new T.Mesh(new T.SphereGeometry(1.14, 24, 16), new T.MeshBasicMaterial({ color: 0x0a0c14 })),
       sunName = S.label("Sun", [0, 0, 0], 1.3),
+      starsName = S.label("Stars", [-5.5, 8.6, -9], 1.2),
       night = new T.Color(0x05081a),
       day = new T.Color(0x6db7ee),
       v = new T.Vector3();
@@ -1146,8 +1238,11 @@ SIMS["stars-by-day"] = {
       simShape(T, new T.SphereGeometry(1.1, 16, 12), 0x2f7d3a, [2.6, 2.3, 0.4]),
     );
     scene.children.find((m) => m.geometry?.type === "ConeGeometry").rotation.y = Math.PI / 4;
-    camera.position.set(0, 1.8, 13);
-    S.orbit.target.set(0, 5, 0);
+    S.label("House", [-2.4, 3.6, 0], 0.9);
+    S.label("Tree", [2.6, 4.3, 0.4], 0.9);
+    S.label("Ground", [-5.2, 0.7, 1], 0.9);
+    camera.position.set(0, 1.2, 14);
+    S.orbit.target.set(0, 2.7, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
     S.orbit.maxPolarAngle = Math.PI * 0.62;
@@ -1164,21 +1259,22 @@ SIMS["stars-by-day"] = {
       moon.position.copy(sun.position).lerp(v.set(0, 1.8, 13), 0.03);
       moon.visible = covered && up > 0;
       sunName.position.copy(sun.position).y += 1.9;
-      sunName.userData.set(moon.visible ? "Moon covering the Sun" : "Sun");
+      sunName.userData.set(moon.visible ? "Moon on the Sun" : "Sun");
       sun.visible = glow.visible = sunName.visible = up > -0.08;
       sky.material.color.copy(night).lerp(day, bright);
       stars.material.opacity = Math.max(0, 1 - bright * 1.6);
+      starsName.visible = stars.material.opacity > 0.3;
       S.ambient.intensity = 0.25 + bright * 1.2;
       S.sun.intensity = bright * 2;
       S.sun.position.copy(sun.position);
       S.say(
         moon.visible
-          ? "The Moon covers the Sun for a few minutes (an eclipse). The sky goes dark, and bright stars show in the middle of the day! They were there all along."
+          ? "The Moon covers the Sun for a few minutes (an eclipse). The sky goes dark and stars show at midday! They were there all along."
           : bright > 0.6
-            ? "Day. The stars are still there, shining just the same. The Sun makes the whole sky so bright that their small light is lost in it. Never look straight at the Sun."
+            ? "Day. The stars are still there, but the Sun makes the whole sky so bright that their small light is lost. Never look straight at the Sun."
             : bright > 0.05
               ? "The sky is half bright. Only the brightest stars still show."
-              : "Night. The Sun is below the ground-line, so the sky is dark and the stars show. (The stars also wheel slowly across the sky; here they are held still.)",
+              : "Night. The Sun is below the ground, so the sky is dark and the stars show. (Really they wheel slowly; here they are held still.)",
       );
     };
     S.slider("Time of day", [0, 24, 12, 0.25], " h", (h) => {
@@ -1193,7 +1289,7 @@ SIMS["stars-by-day"] = {
 };
 
 // ---- Why Mars loops backwards ---------------------------------------------------------------------------------------------------
-const LOOP_AU = 1.6; // how big the Earth's path is drawn
+const LOOP_AU = 1.8; // how big the Earth's path is drawn
 const LOOP_MARS = 1.524; // Mars's distance from the Sun, in Earth distances
 const LOOP_MARS_YEAR = 22.57; // months Mars takes for one lap (the Earth takes 12)
 const LOOP_MONTHS = 10; // the months the scene covers; the Earth passes Mars in the middle of them
@@ -1238,14 +1334,22 @@ SIMS["mars-loops-back"] = {
       trail = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xe2603a })),
       strip = simSheet(T, 8.6, 3.4, 512),
       starsAt = Array.from({ length: 60 }, () => [dice() * 512, dice() * 180]),
-      names = ["Sun", "Earth", "Mars"].map((n) => S.label(n, [0, 0, 0], 0.62));
+      names = ["Sun", "Earth", "Mars"].map((n) => S.label(n, [0, 0, 0], 0.8)),
+      sightName = S.label("Line of sight", [0, 0, 0], 0.7),
+      smallName = S.label("Small circle", [0, 0, 0], 0.7);
     let t = 2.5,
       old = false;
-    strip.mesh.position.set(0, 3.9, -3.6);
+    strip.mesh.position.set(0, 2.7, -4.2);
     strip.mesh.rotation.x = -0.35;
+    strip.mesh.scale.setScalar(0.72);
     scene.add(sun, earth, mars, pathE, pathM, small, sight, trail, strip.mesh);
-    camera.position.set(0, 7.2, 8.8);
-    S.orbit.target.set(0, 1.7, -1.2);
+    const pathNames = [
+      S.label("Earth's path", [-LOOP_AU * 0.9 - 1.1, 0, -LOOP_AU * 0.5], 0.7),
+      S.label("Mars's path", [LOOP_AU * LOOP_MARS * 0.75 + 1.3, 0, -LOOP_AU * LOOP_MARS * 0.75 - 0.4], 0.7),
+    ];
+    const stripName = S.label("Mars among the stars", [0, 4.6, -4.2], 0.8);
+    camera.position.set(0, 9.2, 12.4);
+    S.orbit.target.set(0, 0.9, 0.7);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 18;
     const draw = () => {
@@ -1273,9 +1377,17 @@ SIMS["mars-loops-back"] = {
           }),
         );
       }
+      stripName.userData.set(back ? "Mars: backwards!" : "Mars: forwards");
+      pathNames[0].userData.set(old ? "Sun's path" : "Earth's path");
+      pathNames[1].userData.set(old ? "Big circle" : "Mars's path");
+      smallName.visible = old;
+      smallName.position.set(mx, 0.3, mz - LOOP_AU * 1.1);
       const dir = mars.position.clone().sub(earth.position).normalize();
+      sightName.position.copy(earth.position).addScaledVector(dir, 3.8).add({ x: 0, y: 0.3, z: 0 });
       sight.geometry.setFromPoints([earth.position, earth.position.clone().addScaledVector(dir, 6)]);
-      [sun, earth, mars].forEach((m, k) => names[k].position.copy(m.position).add({ x: 0, y: 0.5, z: 0 }));
+      [sun, earth, mars].forEach((m, k) =>
+        names[k].position.copy(m.position).add({ x: [0, -0.9, 0.9][k], y: 0.55, z: 0 }),
+      );
       g.clearRect(0, 0, strip.W, strip.H);
       g.fillStyle = "#070b1c";
       g.fillRect(0, 0, strip.W, strip.H);
@@ -1297,10 +1409,10 @@ SIMS["mars-loops-back"] = {
       strip.done();
       S.say(
         old
-          ? "The old picture: the Earth stands still, the Sun goes round us, and Mars rides a small circle on a big circle. It gives the very same loop in the sky! Other tests told the two pictures apart, such as the changing shapes of Venus that Galileo saw."
+          ? "The old picture: Earth stands still, the Sun circles us, and Mars rides a small circle on a big one. It makes the very same loop! Other tests, like the shapes of Venus Galileo saw, told them apart."
           : back
-            ? "The Earth, on the inside lane, is overtaking Mars. So against the far stars Mars seems to slide backwards, like a slower bus seen from a faster one. Mars never really turns round."
-            : "Both planets always go the same way round the Sun. The white line shows where we see Mars among the far stars. Watch what happens as the faster Earth catches up. (Sizes are not to scale.)",
+            ? "The Earth, on the inside lane, overtakes Mars. So against the far stars Mars seems to slide backwards, like a slower bus seen from a faster one. Mars never turns round."
+            : "Both planets go the same way round the Sun. The strip shows where we see Mars among the far stars. Watch as the faster Earth catches up. (Not to scale.)",
       );
     };
     const months = S.slider("Months", [0, LOOP_MONTHS, 2.5, 0.1], "", (m) => {

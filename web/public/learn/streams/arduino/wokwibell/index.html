@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make a doorbell light with a button in Wokwi (Arduino projects)</title>
+<meta name="description" content="You will add a push button to your simulated board, so that the light glows only while the button is pressed, like the light at a doorbell. You will…">
+<link rel="canonical" href="https://app.deepkids.in/learn/streams/arduino/wokwibell/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="DeepKids">
+<meta name="theme-color" content="#fcfcf8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DeepKids Gurukul">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Make a doorbell light with a button in Wokwi (Arduino projects)">
+<meta property="og:description" content="You will add a push button to your simulated board, so that the light glows only while the button is pressed, like the light at a doorbell. You will…">
+<meta property="og:url" content="https://app.deepkids.in/learn/streams/arduino/wokwibell/">
+<meta property="og:image" content="https://app.deepkids.in/media/stream/wokwibell.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="420">
+<meta property="og:image:alt" content="Drawing: Make a doorbell light with a button in Wokwi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Make a doorbell light with a button in Wokwi (Arduino projects)">
+<meta name="twitter:description" content="You will add a push button to your simulated board, so that the light glows only while the button is pressed, like the light at a doorbell. You will…">
+<meta name="twitter:image" content="https://app.deepkids.in/media/stream/wokwibell.jpg">
+<meta name="twitter:image:alt" content="Drawing: Make a doorbell light with a button in Wokwi">
+<link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/media/fonts/fonts.css">
+<link rel="stylesheet" href="/learn/learn.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LearningResource", "name": "Make a doorbell light with a button in Wokwi", "description": "You will add a push button to your simulated board, so that the light glows only while the button is pressed, like the light at a doorbell. You will…", "url": "https://app.deepkids.in/learn/streams/arduino/wokwibell/", "inLanguage": "en-IN", "image": "https://app.deepkids.in/media/stream/wokwibell.jpg", "provider": {"@type": "Organization", "name": "DeepKids", "url": "https://www.deepkids.in/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://app.deepkids.in/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://app.deepkids.in/learn/"}, {"@type": "ListItem", "position": 3, "name": "Streams", "item": "https://app.deepkids.in/learn/streams/"}, {"@type": "ListItem", "position": 4, "name": "Arduino projects", "item": "https://app.deepkids.in/learn/streams/arduino/"}, {"@type": "ListItem", "position": 5, "name": "Make a doorbell light with a button in Wokwi", "item": "https://app.deepkids.in/learn/streams/arduino/wokwibell/"}]}]}</script>
+</head>
+<body class="mid">
+<div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a><a class="btn sm" href="/?open=make:wokwibell">Open the app</a></div>
+<main>
+<p class="crumbs"><a href="/">Home</a> › <a href="/learn/">Learn</a> › <a href="/learn/streams/">Streams</a> › <a href="/learn/streams/arduino/">Arduino projects</a> › Make a doorbell light with a button in Wokwi</p><header class="chero"><p class="eyebrow">Arduino projects · Level 2</p><h1>Make a doorbell light with a button in Wokwi</h1><p class="lead">You will add a push button to your simulated board, so that the light glows only while the button is pressed, like the light at a doorbell. You will read the button with an if line. It takes about thirty minutes.</p></header>
+<figure class="fig"><img class="hero" src="/media/stream/wokwibell.jpg" alt="Drawing: Make a doorbell light with a button in Wokwi" width="800" height="420" fetchpriority="high"></figure>
+<section><h2>What you need</h2><p>A laptop with a browser and internet, and a grown-up beside you. The blink project from Blink a light on screen in the free Wokwi simulator, or a new Arduino Uno project. Paper and pencil.</p></section>
+<section><h2>The idea</h2><p>A board can read a button as well as switch a light. With INPUT_PULLUP, the board holds the button pin up at HIGH by itself. When you press the button, it joins the pin to GND, and the pin reads LOW. So pressed means LOW, which feels backwards but works well. An if line then decides what the light does.</p></section>
+<section><h2>How it starts</h2><ol class="pts"><li>Open your Wokwi blink project, or start a new Arduino Uno project and build the LED again. Pin 8 goes through a 220 ohm resistor to the LED&#x27;s long leg, and the LED&#x27;s short leg goes back to GND, as in the picture. Run the blink code once to check that it blinks, before you add anything.</li><li>Add a push button. Use the plus button to add the part called Pushbutton. A button has four legs, in two pairs. Use two legs that are in opposite corners, corner to corner. Those two are always on different sides of the switch. Wire one of them to pin 2 on the board. Wire the other one to a pin marked GND. Follow the picture. The button&#x27;s job is to join pin 2 to GND when pressed.</li></ol><p class="more">4 more steps, each with its picture, in the app</p></section>
+<div class="cta"><h2>Do the whole thing in DeepKids Gurukul</h2><p>Every step has its own picture. Free for the first week.</p><a class="btn" href="/?open=make:wokwibell">Open it in the app</a></div>
+<section class="levels"><h2>More from Arduino projects</h2><a href="/learn/streams/arduino/paperboard/">Draw a board on paper and switch its pins on and off</a><a href="/learn/streams/arduino/readcode/">Read five lines of code and say what the light will do</a><a href="/learn/streams/arduino/wokwiblink/">Blink a light on screen in the free Wokwi simulator</a><a href="/learn/streams/arduino/blinkreal/">Blink a real LED with your Arduino board</a><a href="/learn/streams/arduino/buttonlamp/">Make a button that lights an LED</a><a href="/learn/streams/arduino/buzzertune/">Play a tune on a buzzer, like a cycle bell</a><a href="/learn/streams/arduino/nightlamp/">Make a night lamp that comes on when it gets dark</a><a href="/learn/streams/arduino/reaction/">Build a reaction-time game with a light and a button</a><a href="/learn/streams/arduino/traffic/">Build a traffic light with a walk button</a></section>
+<p class="foot"><a href="/homeschooling-in-india/">Homeschooling in India</a> · <a href="/homeschooling-guide/">Homeschooling guide</a> · <a href="/unschooling-in-india/">Unschooling in India</a> · <a href="/learn/">Lessons</a> · <a href="/homeschool-science-curriculum-india/">Homeschool curriculum India</a> · <a href="/class-1-science/">Class 1</a> · <a href="/class-2-science/">Class 2</a> · <a href="/class-3-science/">Class 3</a> · <a href="/class-4-science/">Class 4</a> · <a href="/class-5-science/">Class 5</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p class="foot note">DeepKids Gurukul, also written Deep Kids, Deepkids or Deep Kids Gurukul: a homeschooling app for Indian families.</p>
+</main>
+</body>
+</html>

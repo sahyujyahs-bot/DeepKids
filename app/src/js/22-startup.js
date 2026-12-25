@@ -907,7 +907,7 @@ document.addEventListener(
       d.levels[Q.s] = lvl;
       d.picked = { ...(d.picked || {}), [Q.s]: 1 };
       ob.quiz = null;
-      toast(`${SUBJ[Q.s]}: starting at ${lvlLabel(lvl)}. You can change it.`, 5000);
+      toast(`${SUBJ[Q.s]}: starting at ${obLvlWord(ob.d)} ${lvl}. You can change it.`, 5000);
       render();
     }
   },

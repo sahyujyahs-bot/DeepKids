@@ -48,7 +48,9 @@ const { chromium } = require("playwright");
       addInterest("Space");
       const ids = intSt()[0].links.map((l) => l.k.slice(5));
       fxSt().done[ids[0]] = { "unit:man": today };
+      // started, then put off: Progress keeps it in view (Unschooling has it on Today)
       fxSt().done[ids[1]] = { ["open:" + DATA.units[ids[1]].parts[0][0]]: today };
+      S.later = { sci: ["unit|" + ids[1]] };
     });
     const un = name === "Unschooling",
       o = await see("overview"),

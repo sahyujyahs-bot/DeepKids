@@ -16,6 +16,27 @@ const wxBar = (m, a, b, w) => {
   m.rotation.set(0, Math.atan2(-dz, dx), Math.atan2(dy, Math.hypot(dx, dz)));
   m.scale.set(Math.hypot(dx, dy, dz) + 0.02, w, w);
 };
+// sizes every name tag for a view d away (they are made for 10.5), so they read the same at any distance
+const wxTagSize = (S, d) =>
+  S.scene.traverse((tag) => {
+    if (!tag.userData.set) return;
+    const f = d / 10.5 / (tag.userData.k ?? 1);
+    tag.scale.multiplyScalar(f);
+    tag.userData.tw *= f;
+    tag.userData.k = d / 10.5;
+  });
+// puts the view d away from `at`, seen from the direction `dir`, a little lower than that point so the action sits in the
+// top two thirds of the picture (the text panel covers the bottom third), and sizes the name tags for the distance
+const wxView = (S, at, dir, d) => {
+  const { camera, orbit, T } = S;
+  orbit.target.set(...at);
+  camera.position.set(...at).addScaledVector(new T.Vector3(...dir).normalize(), d);
+  camera.lookAt(orbit.target);
+  const down = new T.Vector3(0, 1, 0).applyQuaternion(camera.quaternion).multiplyScalar(-0.145 * d);
+  camera.position.add(down);
+  orbit.target.add(down);
+  wxTagSize(S, d);
+};
 
 /* states.expanding-when-hot: a block of particles on springs. Heat makes each one jiggle harder, and the spaces between
    them grow, because the pull between two particles gives way more easily than it pushes back. The growth is drawn
@@ -23,7 +44,7 @@ const wxBar = (m, a, b, w) => {
 SIMS["expand-jiggle"] = {
   title: "Jiggle and room",
   run(S) {
-    const { T, scene, camera } = S,
+    const { T, scene } = S,
       N = 5,
       SP = 0.5, // gap between middles of neighbours when cold
       GROW = 0.4, // how much bigger that gap is drawn at 100 °C (in life: about 0.1 % for steel)
@@ -39,8 +60,8 @@ SIMS["expand-jiggle"] = {
         new T.EdgesGeometry(new T.BoxGeometry(size0, size0, size0)),
         new T.LineBasicMaterial({ color: 0xffffff }),
       ),
-      gaugeBase = wxAdd(S, new T.BoxGeometry(1, 0.1, 0.1), 0x8890a8, [0, -0.7, 3]),
-      gauge = wxAdd(S, new T.BoxGeometry(1, 0.2, 0.2), 0xffc83d, [0, -0.7, 3]),
+      gaugeBase = wxAdd(S, new T.BoxGeometry(1, 0.1, 0.1), 0x8890a8, [0, 4.1, 1]),
+      gauge = wxAdd(S, new T.BoxGeometry(1, 0.2, 0.2), 0xffc83d, [0, 4.1, 1]),
       bars = new T.Group(),
       kinds = [
         ["steel 12", 12, 0x9aa7bd],
@@ -55,17 +76,22 @@ SIMS["expand-jiggle"] = {
     scene.add(balls, ghost, bars);
     kinds.forEach(([name, v, color], i) => {
       const len = Math.sqrt(v) * 0.06,
-        bar = wxAdd(S, new T.BoxGeometry(len, 0.2, 0.2), color, [-0.2 + len / 2, -1.7 - i * 0.75, 3]);
+        bar = wxAdd(S, new T.BoxGeometry(len, 0.2, 0.2), color, [-0.2 + len / 2, 5.5 + i * 0.65, 1]);
       bars.add(bar);
-      bars.add(S.label(name, [0.9, -1.38 - i * 0.75, 3], 0.4));
+      bars.add(life4Name(S, name, [len + 1.1, 5.5 + i * 0.65, 1], 0.45));
     });
-    S.label("size when cold", [1, 3.9, 1], 0.55);
-    S.label("room taken", [1, -0.35, 3], 0.5);
+    bars.add(life4Name(S, "how much each grows", [1.5, 7.4, 1], 0.5));
+    life4Name(S, "blue dots: particles", [-1.9, 1.6, 1.2], 0.55);
+    life4Name(S, "white box: cold size", [5, 0.9, 1.2], 0.55);
+    life4Name(S, "gold bar: room taken", [1.2, 4.8, 1], 0.55);
+    life4Name(S, "hot plate", [-2.3, 0, 2.6], 0.55);
     plate.material.emissive.set(0xff6a2b);
-    camera.position.set(3, 2.6, 11);
-    S.orbit.target.set(1.2, 0, 1.2);
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 16;
+    S.orbit.maxDistance = 24;
+    // the view makes room for the bars when they are shown
+    const view = (all) =>
+      all ? wxView(S, [1.5, 3.7, 1.2], [0.2, 0.3, 1], 17.5) : wxView(S, [1.5, 2.3, 1.2], [0.2, 0.3, 1], 10.5);
+    view(false);
     let temp = 30,
       t = 0,
       numbers = false;
@@ -95,15 +121,15 @@ SIMS["expand-jiggle"] = {
         more = Math.round((room / size0 - 1) * 100),
         feel =
           temp < 15
-            ? "Cold: the particles jiggle only a little, and sit close together."
+            ? "Cold: the particles jiggle a little and sit close."
             : temp < 60
-              ? "Warm: the particles jiggle harder, and each one needs a little more room."
-              : "Hot: the particles jiggle hard and push each other further apart.",
-        real = numbers
-          ? " In life a steel block 1 m long grows about 1.2 mm when warmed by 100 °C. Water grows about 20 times as much, and air about 300 times as much, for the same warming. The bars are squeezed to fit: air's bar would be 300 times longer than steel's."
-          : "";
+              ? "Warm: the particles jiggle harder and need a little more room."
+              : "Hot: the particles jiggle hard and push each other apart.",
+        wide = more > 0 ? more + " % wider" : "its cold size";
       S.say(
-        `${feel} The block is ${more > 0 ? more + " % wider" : "just its cold size"}. The particles do not get bigger.${real} Not to scale: here the block grows hundreds of times more than a real one, so that you can see it.`,
+        numbers
+          ? `${feel} Block: ${wide}. Warmed 100 °C, 1 m of steel grows 1.2 mm; water about 20 times more, air about 300 times. (Block drawn too big.)`
+          : `${feel} The block is ${wide}; the particles stay the same size. (Growth drawn hundreds of times too big.)`,
       );
     };
     S.slider("Heat", [0, 100, temp, 1], " °C", (v) => {
@@ -114,6 +140,7 @@ SIMS["expand-jiggle"] = {
     S.toggle("Compare steel, water, air", false, (on) => {
       numbers = on;
       bars.visible = on;
+      view(on);
       tell();
     });
     S.frame((dt) => {
@@ -129,7 +156,7 @@ SIMS["expand-jiggle"] = {
 SIMS["expand-rail"] = {
   title: "Rail and wire in the heat",
   run(S) {
-    const { T, scene, camera } = S,
+    const { T, scene } = S,
       P = 4, // the room for one rail
       PER_DEG = 0.0075, // growth of a rail drawn for each degree
       PIECES = 3,
@@ -140,8 +167,17 @@ SIMS["expand-rail"] = {
       segs = [],
       wires = [],
       sun = wxAdd(S, new T.SphereGeometry(0.6, 20, 12), 0xffc83d, [-5.8, 3.8, -2], { emissive: 0xffc83d }),
-      when = S.label("", [-5.8, 5, -2], 0.7),
-      gap = S.label("gap", [P / 2, 0.8, 0.9], 0.6);
+      when = life4Name(S, "hot sun", [-4.4, 3.2, -2], 0.6),
+      gap = life4Name(S, "gap", [P / 2, 0.8, 0.9], 0.6),
+      railNames = [
+        life4Name(S, "steel rail", [-4.6, 1.2, 0.9], 0.6),
+        life4Name(S, "wooden sleepers", [3.2, -0.7, 1.5], 0.6),
+      ],
+      wireNames = [
+        life4Name(S, "pole", [-3.4, 0.4, 0.6], 0.6),
+        life4Name(S, "pole", [3.4, 0.4, 0.6], 0.6),
+        life4Name(S, "wire", [0, 4.6, 0.3], 0.6),
+      ];
     for (let i = 0; i < PIECES; i++)
       for (const side of [-0.55, 0.55]) {
         const row = [];
@@ -166,10 +202,9 @@ SIMS["expand-rail"] = {
       wires.push(m);
     }
     scene.add(rail, wire);
-    camera.position.set(0, 6, 10);
-    S.orbit.target.set(0, 1.3, 0);
+    wxView(S, [0, 1.8, 0], [0, 0.45, 0.9], 12.5);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 20;
+    S.orbit.maxDistance = 22;
     let temp = 38,
       room = true,
       mode = "rail",
@@ -209,35 +244,37 @@ SIMS["expand-rail"] = {
       sun.scale.setScalar(0.5 + Math.max(0, temp) / 50);
       sun.material.color.set(hot ? 0xffc83d : temp > 12 ? 0xffe9a8 : 0xdde6ff);
       sun.material.emissive.set(sun.material.color);
-      when.userData.set(temp > 35 ? "hot afternoon" : temp < 12 ? "cold night" : "");
+      when.userData.set(temp > 35 ? "hot sun" : temp < 12 ? "cold moon" : "sun");
       let words;
       if (mode === "wire")
-        words = `A warm wire grows longer, so it hangs lower. A cold wire shrinks and hangs tighter. Wires are hung with some slack, so a cold night does not snap them.`;
+        words =
+          "A warm wire grows longer, so it hangs lower. A cold wire shrinks and hangs tighter. Wires are hung with slack so a cold night does not snap them.";
       else if (room)
         words =
           look.shut < 0.03
-            ? "The gap has shut: the rails have used up all their room. Any hotter and they would push on each other."
-            : "Each rail has a gap beside it. A hot rail is longer, so the gap gets smaller. Engineers leave the gap so the rail has room to grow.";
+            ? "The gap has shut: the rails used up all their room. Any hotter and they would push on each other."
+            : "Each rail has a gap beside it. A hot rail is longer, so the gap shrinks. Engineers leave it so the rail can grow.";
       else if (look.bend > 0)
         words =
-          "No gaps! The hot rails are longer, but there is nowhere for the extra length to go. They push on each other and bend sideways. This is called buckling, and it is dangerous for trains.";
+          "No gaps! The hot rails have nowhere to grow, so they push on each other and bend sideways: buckling, dangerous for trains.";
       else
         words =
           temp < 20
-            ? "No gaps. The cold rails shrink, so small gaps open between them, or the rail is pulled tight. Long real rails are welded and held down hard so they cannot bend."
-            : "No gaps. The rails fit exactly at 20 °C. Hotter than that, and they would have nowhere to grow.";
+            ? "No gaps. Cold rails shrink, so gaps open or the rail is pulled tight. Long real rails are welded and held down hard."
+            : "No gaps. The rails fit exactly at 20 °C. Hotter, and they would have nowhere to grow.";
       if (numbers)
         words +=
           mode === "wire"
-            ? " Steel grows 12 millionths of its length for each degree: a 100 m wire grows about 1.2 mm for each degree, so 36 mm for 30 °C."
-            : ` Steel grows 12 millionths of its length for each degree. A 13 m rail grows 0.16 mm for each degree: for ${temp - 20} °C from a cool day that is ${((temp - 20) * 0.156).toFixed(1)} mm.`;
-      S.say(`${words} Not to scale: the growth is drawn about 1,500 times too big, so you can see it.`);
+            ? " Steel grows 12 millionths of its length per °C: 100 m of wire grows 36 mm for 30 °C."
+            : ` Steel grows 12 millionths of its length per °C: a 13 m rail grows ${((temp - 20) * 0.156).toFixed(1)} mm for ${temp - 20} °C.`;
+      S.say(`${words} (Growth drawn about 1,500 times too big.)`);
     };
     const pick = (m) => {
       mode = m;
       rail.visible = m === "rail";
       wire.visible = m === "wire";
-      gap.visible = m === "rail";
+      gap.visible = railNames[0].visible = railNames[1].visible = m === "rail";
+      wireNames.forEach((n) => (n.visible = m === "wire"));
       heatShow([spaceControl], m === "rail");
       tell();
     };
@@ -267,7 +304,7 @@ SIMS["expand-rail"] = {
 SIMS["expand-bimetal"] = {
   title: "Two metals and a stuck lid",
   run(S) {
-    const { T, scene, camera } = S,
+    const { T, scene } = S,
       N = 20,
       LONG = 4,
       BEND = 0.0025, // how much the strip curls for each degree (1 / radius of the curl)
@@ -279,14 +316,14 @@ SIMS["expand-bimetal"] = {
       brassMat = simMat(T, 0xd4a017, 0.75, { metalness: 0.6, roughness: 0.35 }),
       steelMat = simMat(T, 0x8a96a8, 0.75, { metalness: 0.6, roughness: 0.35 }),
       lamp = wxAdd(S, new T.SphereGeometry(0.4, 18, 12), 0xffe9a8, [3.3, 0.5, 0]),
-      says = S.label("", [3.1, 1.3, 0], 0.55),
+      says = life4Name(S, "not touching: lamp off", [3.1, 1.9, 0], 0.55),
       ring = wxAdd(S, new T.TorusGeometry(1, 0.07, 10, 40), 0x9aa7bd, [0, 2.2, 0], { metalness: 0.6 }),
       cap = wxAdd(S, new T.CylinderGeometry(1, 1, 0.12, 40), 0x9aa7bd, [0, 2.4, 0], { metalness: 0.6 }),
       neck = wxAdd(S, new T.CylinderGeometry(0.9, 0.9, 0.5, 40), 0x9fd6c9, [0, 2.15, 0], {
         transparent: true,
         opacity: 0.6,
       }),
-      gapSay = S.label("", [0, 3.3, 0], 0.55);
+      gapSay = life4Name(S, "lid is loose", [0, 3.5, 0], 0.55);
     ring.rotation.x = Math.PI / 2;
     for (const [list, mat] of [
       [brass, brassMat],
@@ -309,16 +346,24 @@ SIMS["expand-bimetal"] = {
     jar.add(ring, cap, neck);
     scene.add(strip, jar);
     const names = [
-      S.label("brass grows more", [-1.4, 2.2, 0.8], 0.45),
-      S.label("steel grows less", [-1.4, 0.4, 0.8], 0.45),
-      S.label("contact", [1.9, -0.9, 0], 0.45),
+      life4Name(S, "brass (top): grows more", [-1.2, 2.3, 0.8], 0.5),
+      life4Name(S, "steel (bottom): grows less", [-0.2, 0.2, 0.8], 0.5),
+      life4Name(S, "wall clamp", [-3.2, 0.5, 0.8], 0.5),
+      life4Name(S, "contact", [1.1, -1.0, 0], 0.5),
+      life4Name(S, "wire", [2.85, 0.85, 0], 0.5),
+      life4Name(S, "lamp", [3.4, -0.4, 0], 0.5),
       lamp,
       says,
     ];
-    camera.position.set(0, 2.4, 9);
-    S.orbit.target.set(0.6, 1.2, 0);
+    const jarNames = [
+      gapSay,
+      life4Name(S, "steel lid", [-2.7, 2.6, 0.5], 0.5),
+      life4Name(S, "glass neck", [2.7, 1.9, 0.5], 0.5),
+      life4Name(S, "glass jar", [-2.5, 1.0, 0.9], 0.5),
+      life4Name(S, "jam", [2.2, 0.4, 0.9], 0.5),
+    ];
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 16;
+    S.orbit.maxDistance = 18;
     let temp = 70,
       mode = "strip";
     const bend = () => {
@@ -354,20 +399,21 @@ SIMS["expand-bimetal"] = {
       lid();
       if (mode === "strip")
         S.say(
-          `Two metals are stuck together. Brass grows more than steel when it warms, so the strip curls towards the steel. When it is cold it curls the other way. At about 60 °C the tip touches the contact and the lamp lights. A thermostat or a fire alarm can work like this. Not to scale: drawn bending much more than a real strip does.`,
+          `Brass grows more than steel when warm, so the strip curls towards the steel. At about 60 °C the tip touches the contact and the lamp lights, like a thermostat. (Bend drawn far too big.)`,
         );
       else
         S.say(
-          `A steel lid on a glass jar. Steel grows more than glass when it warms, so hot water makes the lid ring wider than the glass neck. Now the lid turns easily. The glass has not had time to warm up yet. Hot water can burn: ask a grown-up to do this. Not to scale: the gap is drawn much too big.`,
+          `Steel grows more than glass when warm, so hot water makes the lid wider than the glass neck, and it turns easily. Hot water burns: ask a grown-up. (Gap drawn too big.)`,
         );
     };
     const pick = (m) => {
       mode = m;
       strip.visible = m === "strip";
       names.forEach((o) => (o.visible = m === "strip"));
-      jar.visible = gapSay.visible = m === "jar";
-      camera.position.set(0, m === "jar" ? 4.2 : 2.4, m === "jar" ? 6.2 : 9);
-      S.orbit.target.set(m === "jar" ? 0 : 0.6, m === "jar" ? 2 : 1.2, 0);
+      jar.visible = m === "jar";
+      jarNames.forEach((o) => (o.visible = m === "jar"));
+      if (m === "jar") wxView(S, [0, 1.8, 0], [0, 0.6, 1], 9);
+      else wxView(S, [0.6, 1, 0], [0, 0.2, 1], 10.5);
       tell();
     };
     S.buttons([
@@ -388,7 +434,7 @@ SIMS["expand-bimetal"] = {
 SIMS["evap-leave-land"] = {
   title: "Water leaves and lands",
   run(S) {
-    const { T, scene, camera } = S,
+    const { T, scene } = S,
       H = 4.4, // height of the glass
       VOLUME = 6.3, // the water, as a base area times a depth
       WATER = 400, // water units at the start
@@ -410,19 +456,24 @@ SIMS["evap-leave-land"] = {
       water = wxAdd(S, new T.BoxGeometry(1, 1, 1), 0x3d8ef0, [0, 0, 0], { transparent: true, opacity: 0.6 }),
       lidPlate = wxAdd(S, new T.BoxGeometry(1, 0.1, 1), 0xd8deea, [0, H + 0.05, 0]),
       table = wxAdd(S, new T.BoxGeometry(9, 0.2, 4), 0x6b4a2f, [1.5, -0.1, 0]),
-      leaveBar = wxAdd(S, new T.BoxGeometry(0.4, 1, 0.4), 0xffa24a, [3, 0, 0]),
-      landBar = wxAdd(S, new T.BoxGeometry(0.4, 1, 0.4), 0x4aa3ff, [3.7, 0, 0]),
-      leaveName = S.label("", [3, -0.5, 0], 0.5),
-      landName = S.label("", [3.7, -0.95, 0], 0.5);
+      leaveBar = wxAdd(S, new T.BoxGeometry(0.4, 1, 0.4), 0xffa24a, [3.6, 0, 0]),
+      landBar = wxAdd(S, new T.BoxGeometry(0.4, 1, 0.4), 0x4aa3ff, [6.6, 0, 0]),
+      leaveName = life4Name(S, "orange: leaving 10", [3.6, 0, 0], 0.5),
+      landName = life4Name(S, "blue: landing 10", [6.6, 0, 0], 0.5),
+      lidName = life4Name(S, "lid", [-2.4, H + 0.5, 0], 0.5);
     dots.frustumCulled = false;
     dots.instanceMatrix.setUsage(T.DynamicDrawUsage);
     glass.position.y = H / 2;
     table.position.x = 1.8;
     scene.add(dots, glass);
-    camera.position.set(1.8, 3.2, 10.6);
-    S.orbit.target.set(1.8, 2.1, 0);
+    life4Name(S, "glass", [-2.5, 3.3, 0.5], 0.5);
+    life4Name(S, "water", [0, 0.6, 1.5], 0.5);
+    life4Name(S, "table", [-2.6, 0.45, 1.5], 0.5);
+    life4Name(S, "white dots: water vapour", [1.4, H + 1.2, 0], 0.5);
+    life4Name(S, "bars: particles each second", [5.1, 4.3, 0], 0.5);
+    wxView(S, [2.3, 2.5, 0], [0, 0.3, 1], 12.5);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 18;
+    S.orbit.maxDistance = 20;
     let width = 2.2,
       temp = 25,
       damp = 30,
@@ -497,13 +548,15 @@ SIMS["evap-leave-land"] = {
           dots.setMatrixAt(i, dummy.matrix);
         }
         dots.instanceMatrix.needsUpdate = true;
-        for (const [bar, v] of [
-          [leaveBar, leaveRate],
-          [landBar, landRate],
+        for (const [bar, v, tag] of [
+          [leaveBar, leaveRate, leaveName],
+          [landBar, landRate, landName],
         ]) {
           bar.scale.y = Math.max(0.02, v * 0.2);
           bar.position.y = bar.scale.y / 2;
+          tag.position.y = bar.scale.y + 0.55;
         }
+        lidName.visible = lid;
       },
       tell = () => {
         const net = leaveRate - landRate,
@@ -514,10 +567,10 @@ SIMS["evap-leave-land"] = {
               : net > 0.15 * leaveRate + 0.4
                 ? "More particles leave than land, so the water level goes down."
                 : net < -0.15 * leaveRate - 0.4
-                  ? "More particles land than leave, so the water level goes up."
-                  : "As many particles land as leave, so the level stays the same. Water is still leaving and landing all the time.";
+                  ? "More particles land than leave, so the level goes up."
+                  : "As many land as leave, so the level stays the same (they never stop).";
         S.say(
-          `${first} Water left: ${left} %. Leaving about ${Math.round(leaveRate)} and landing about ${Math.round(landRate)} each second. ${lid ? "The lid keeps the vapour in, so it lands again. " : ""}Vapour cannot be seen: each dot is drawn so you can, and stands for many particles. The white cloud over a kettle is tiny drops, not vapour.`,
+          `${first} Water left: ${left} %. ${lid ? "The lid keeps the vapour in, so it lands again. " : ""}Real vapour cannot be seen: each dot stands for many particles.`,
         );
       };
     for (let i = 0; i < 60; i++) step(0.1);
@@ -551,8 +604,8 @@ SIMS["evap-leave-land"] = {
       }
       if (since > 0.4) {
         since = 0;
-        leaveName.userData.set(`leaving ${Math.round(leaveRate)}`);
-        landName.userData.set(`landing ${Math.round(landRate)}`);
+        leaveName.userData.set(`orange: leaving ${Math.round(leaveRate)}`);
+        landName.userData.set(`blue: landing ${Math.round(landRate)}`);
         tell();
       }
     });
@@ -586,7 +639,7 @@ const wxWidth = (um) => (um < 100 ? `${Math.round(um)} thousandths of a millimet
 SIMS["cloud-drops"] = {
   title: "Tiny drops, big drops",
   run(S) {
-    const { T, scene, camera } = S,
+    const { T, scene } = S,
       n = 70,
       TOP = 7.2,
       BASE = 4.4,
@@ -622,13 +675,13 @@ SIMS["cloud-drops"] = {
       );
     wxAdd(S, new T.BoxGeometry(9, 0.2, 4), 0x3f7a4a, [0, -0.1, 0]);
     scene.add(drops, cloud);
-    S.label("cloud", [-3.2, 6.6, 0], 0.6);
-    S.label("ground", [-3.2, 0.5, 0], 0.5);
-    S.label("rising air", [3, 1.4, 1.2], 0.5);
-    camera.position.set(0, 4, 13);
-    S.orbit.target.set(0, 3.6, 0);
+    life4Name(S, "cloud: tiny drops of water", [-4.3, 7.4, 0], 0.55);
+    life4Name(S, "ground", [-3.6, 0.5, 0], 0.55);
+    life4Name(S, "yellow arrows: rising air", [4.3, 1.4, 1.2], 0.55);
+    life4Name(S, "blue dots: water drops", [4.3, 5.4, 0.5], 0.55);
+    wxView(S, [0, 4.6, 0], [0, 0.12, 1], 16);
     S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 20;
+    S.orbit.maxDistance = 24;
     let um = 22,
       up = 1,
       numbers = false;
@@ -657,7 +710,7 @@ SIMS["cloud-drops"] = {
                 ? "The drop falls about as fast as the air rises, so it hangs where it is."
                 : "The drop falls faster than the air rises, so it falls out of the cloud as rain.";
         S.say(
-          `A drop ${wxWidth(um)} wide falls through still air at ${speed}. ${outcome} ${numbers ? `Air rising at ${up} m each second takes the drop up at ${(up - fall).toFixed(2)} m each second (negative is down). ` : ""}A cloud is tiny drops of water like this, not vapour. Not to scale: the drops are drawn far too big. A rain drop is really about 200 times wider than a cloud drop, and a hair is about 0.07 mm wide.`,
+          `A drop ${wxWidth(um)} wide falls ${speed} in still air. ${outcome}${numbers ? ` Net: ${(up - fall).toFixed(2)} m each second (minus is down).` : ""} (Drops drawn far too big.)`,
         );
       };
     S.slider("Drop size (small to big)", [0, 100, 15, 1], "", (v) => {
@@ -695,7 +748,7 @@ SIMS["cloud-drops"] = {
 SIMS["growing-raindrop"] = {
   title: "The growing raindrop",
   run(S) {
-    const { T, scene, camera } = S,
+    const { T, scene } = S,
       TOP = 8.2,
       BASE = 3.2,
       R0 = 40, // radius of the drop at the start, micrometres: a lucky big one
@@ -708,7 +761,7 @@ SIMS["growing-raindrop"] = {
       dummy = new T.Object3D(),
       drop = wxAdd(S, new T.SphereGeometry(1, 20, 14), 0x4aa3ff, [0, TOP, 0.2]),
       bits = [1, -1].map(() => wxAdd(S, new T.SphereGeometry(1, 14, 10), 0x4aa3ff, [0, 0, 0.2])),
-      sizeName = S.label("", [2.6, TOP, 0.2], 0.55);
+      sizeName = life4Name(S, "raindrop: 0.08 mm wide", [3.6, TOP, 0.2], 0.5);
     specks.frustumCulled = false;
     wxAdd(S, new T.BoxGeometry(4.2, TOP - BASE + 0.4, 2), 0xdfe6f2, [0, (TOP + BASE) / 2, 0], {
       transparent: true,
@@ -716,12 +769,12 @@ SIMS["growing-raindrop"] = {
     });
     wxAdd(S, new T.BoxGeometry(9, 0.2, 4), 0x3f7a4a, [0, -0.1, 0]);
     scene.add(specks);
-    S.label("cloud of tiny drops", [-2.2, TOP + 0.9, 0], 0.55);
-    S.label("ground", [-3, 0.5, 0], 0.5);
-    camera.position.set(0, 4.8, 13.5);
-    S.orbit.target.set(0, 4.2, 0);
+    life4Name(S, "cloud of tiny drops", [-4.3, 7.4, 0], 0.5);
+    life4Name(S, "white dots: tiny cloud drops", [-4.6, 5.4, 0.5], 0.5);
+    life4Name(S, "ground", [-3.2, 0.5, 0], 0.5);
+    wxView(S, [0, 4.5, 0], [0, 0.12, 1], 17);
     S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 22;
+    S.orbit.maxDistance = 26;
     let thick = 3000,
       wet = 1,
       prog = 0, // share of the cloud's thickness fallen through, then on to the ground
@@ -766,7 +819,7 @@ SIMS["growing-raindrop"] = {
           b.scale.setScalar(r * 0.75);
         });
         sizeName.position.y = y + 0.1;
-        sizeName.userData.set(`${wxWidth(2 * R)} wide`);
+        sizeName.userData.set(`raindrop: ${+((2 * R) / 1000).toFixed(2)} mm wide`);
         const end = prog >= 1.3,
           D = (2 * R) / 1000,
           kind = D < 0.5 ? "a drizzle drop" : D < 2 ? "a rain drop" : "a big rain drop",
@@ -776,9 +829,9 @@ SIMS["growing-raindrop"] = {
             end
               ? `It reaches the ground as ${kind}.`
               : prog < 0.02
-                ? "A drop a little bigger than the rest starts to fall through the cloud."
-                : "As the drop falls it sweeps up the tiny drops in its way, and grows."
-          } It is ${wxWidth(2 * R)} wide now, after about ${mins} minutes. ${broke ? "It grew too big to hold together, so it broke into smaller drops. " : D > 1 ? "Big drops are flat underneath like a bun, not teardrops. " : ""}Try a thicker or wetter cloud. Simplified and sped up: the screen runs much faster than real time. Real clouds also lift a drop up again and again, so it can grow more. The tiny drops are drawn far too big.`,
+                ? "A slightly bigger drop starts to fall through the cloud."
+                : "It sweeps up tiny drops as it falls, and grows."
+          } Now ${wxWidth(2 * R)} wide, after about ${mins} minutes. ${broke ? "Too big to hold together, it broke into smaller drops. " : D > 1 ? "Big drops are flat underneath, like a bun. " : ""}(Sped up; tiny drops drawn far too big.)`,
         );
       };
     S.slider("Cloud thickness", [500, 6000, thick, 250], " m", (v) => ((thick = v), restart()));
@@ -808,7 +861,7 @@ SIMS["growing-raindrop"] = {
 SIMS["sea-breeze"] = {
   title: "Sea breeze and land breeze",
   run(S) {
-    const { T, scene, camera } = S,
+    const { T, scene } = S,
       RINGS = [
         [0.55, 14],
         [0.78, 20],
@@ -829,9 +882,10 @@ SIMS["sea-breeze"] = {
       sun = wxAdd(S, new T.SphereGeometry(0.55, 20, 12), 0xffc83d, [0, 5, -1.2], { emissive: 0xffc83d }),
       moon = wxAdd(S, new T.SphereGeometry(0.4, 20, 12), 0xdde6ff, [0, 5, -1.2], { emissive: 0x8890a8 }),
       flag = wxAdd(S, new T.BoxGeometry(0.5, 0.25, 0.03), 0xff4a3d, [-3.2, 1.5, 0.6]),
-      name = S.label("", [0, 4.6, 0.5], 0.62),
-      landT = S.label("", [3.3, -0.2, 1.7], 0.5),
-      seaT = S.label("", [-3.3, -0.2, 1.7], 0.5);
+      name = life4Name(S, "hardly any wind", [0, 5.8, 0.5], 0.62),
+      landT = life4Name(S, "", [3.3, -0.2, 1.7], 0.5),
+      seaT = life4Name(S, "", [-3.3, -0.2, 1.7], 0.5),
+      bodyName = life4Name(S, "sun", [0, 0, -1.2], 0.5);
     wxAdd(S, new T.BoxGeometry(6.5, 0.8, 3), 0x2f6fd0, [-3.25, -0.4, 0]); // the sea
     wxAdd(S, new T.CylinderGeometry(0.04, 0.04, 1.2, 8), 0x333844, [-3.2, 1.0, 0.6]); // the boat's mast
     air.frustumCulled = false;
@@ -844,12 +898,14 @@ SIMS["sea-breeze"] = {
       leaf.rotation.set(0, k * 1.25, 1.2);
       leaf.position.set(4.8 + Math.cos(k * 1.25) * 0.45, 1.7, 0.8 - Math.sin(k * 1.25) * 0.45);
     }
-    S.label("sea", [-5.4, -0.6, 1.7], 0.5);
-    S.label("land", [5.4, -0.6, 1.7], 0.5);
-    camera.position.set(0, 2.6, 13.5);
-    S.orbit.target.set(0, 1.8, 0);
+    life4Name(S, "orange dots: warm air", [-4.6, 5.8, 0.5], 0.5);
+    life4Name(S, "blue dots: cool air", [4.6, 5.8, 0.5], 0.5);
+    life4Name(S, "boat", [-4.7, 0.9, 0.8], 0.5);
+    life4Name(S, "flag: shows the wind", [-3.2, 2.6, 0.6], 0.5);
+    life4Name(S, "palm tree", [4.8, 2.9, 0.8], 0.5);
+    wxView(S, [0, 2.6, 0], [0, 0.1, 1], 14);
     S.orbit.minDistance = 7;
-    S.orbit.maxDistance = 22;
+    S.orbit.maxDistance = 24;
     let hour = 14,
       flow = 0;
     const landTemp = () => 28 + 7 * Math.sin(((hour - 9) / 24) * 2 * Math.PI),
@@ -883,7 +939,9 @@ SIMS["sea-breeze"] = {
         ]) {
           body.visible = show;
           body.position.set(-5 + 10 * (a / Math.PI), 2.2 + 3.2 * Math.sin(a), -1.2);
+          if (show) bodyName.position.set(body.position.x, body.position.y - 0.95, -1.2);
         }
+        bodyName.userData.set(day ? "sun" : "moon");
         flag.scale.x = flow >= 0 ? 1 : -1;
         flag.position.x = -3.2 + 0.25 * (flow >= 0 ? 1 : -1);
         landT.userData.set(`land ${Math.round(landTemp())} °C`);
@@ -891,10 +949,10 @@ SIMS["sea-breeze"] = {
         name.userData.set(flow > 0.15 ? "sea breeze" : flow < -0.15 ? "land breeze" : "hardly any wind");
         S.say(
           flow > 0.15
-            ? "The land is hotter than the sea. Air over the hot land warms and gets lighter. The cooler, heavier air from over the sea pushes in under it and lifts it. So near the ground the wind blows from the sea. Up high the air flows back to the sea. Orange dots are warmer air, blue dots cooler air. Wind is just moving air."
+            ? "The land is hotter. Warm air rises over it, and cooler, heavier sea air pushes in underneath: near the ground the wind blows from the sea."
             : flow < -0.15
-              ? "The land has cooled more than the sea. Now the cooler, heavier air over the land pushes out under the warmer air over the sea. So the wind blows from the land to the sea. Many fisherfolk ride the land breeze out in the early hours and the sea breeze home. Wind is just moving air."
-              : "Land and sea are about as warm as each other, so the air hardly moves. Slide the time to the afternoon or to the middle of the night.",
+              ? "The land has cooled more than the sea, so cool air flows out from the land. Many fisherfolk ride this land breeze out at dawn."
+              : "Land and sea are about as warm, so the air hardly moves. Slide the time to afternoon, or to the middle of the night.",
         );
       };
     S.slider("Time of day", [0, 24, hour, 0.5], " h", (v) => {
@@ -917,34 +975,34 @@ const WX_STAGES = [
   {
     name: "Mountain stream",
     from: 0,
-    carry: "boulders and stones",
+    dots: "boulders",
     size: 0.22,
     color: 0x8c8479,
     speed: 2.2,
-    says: "Steep and fast. The water cuts down into the rock and makes a V-shaped valley. It is strong enough to roll boulders along.",
+    says: "Steep and fast: the water cuts a V-shaped valley and is strong enough to roll boulders along.",
   },
   {
     name: "Foothills",
     from: 0.22,
-    carry: "stones and pebbles",
+    dots: "pebbles",
     size: 0.14,
     color: 0xb9ad98,
     speed: 1.4,
-    says: "The slope is gentler, so the river slows and widens. It can carry only stones and pebbles now, and the big boulders were left behind.",
+    says: "A gentler slope, so the river slows and widens. It carries only stones and pebbles now; the boulders were left behind.",
   },
   {
     name: "Plains",
     from: 0.4,
-    carry: "sand",
+    dots: "sand",
     size: 0.08,
     color: 0xd9c08a,
     speed: 0.7,
-    says: "Very gentle slope. The river swings from side to side in loops called meanders. It cuts the outside of each bend and drops sand on the inside. In a flood the silt it leaves makes farmland rich.",
+    says: "A very gentle slope: the river swings in loops (meanders), cutting one bend and dropping sand on the other. Floods leave rich silt for farms.",
   },
   {
     name: "Near the sea",
     from: 0.72,
-    carry: "fine silt",
+    dots: "fine silt",
     size: 0.045,
     color: 0x8a6a48,
     speed: 0.35,
@@ -953,11 +1011,11 @@ const WX_STAGES = [
   {
     name: "Delta",
     from: 0.85,
-    carry: "silt that it drops",
+    dots: "silt",
     size: 0.04,
     color: 0x8a6a48,
     speed: 0.25,
-    says: "The river meets the sea and slows almost to nothing. It drops its silt and splits into many channels, building new land: a delta, like the Sundarbans.",
+    says: "The river meets the sea and drops its silt, splitting into many channels that build new land: a delta, like the Sundarbans.",
   },
 ];
 SIMS["river-journey"] = {
@@ -1051,7 +1109,9 @@ SIMS["river-journey"] = {
     strip(0, X0 + 0.5, COAST, true);
     BRANCH_Z.forEach((_, k) => strip(k, COAST, END, false));
     const marker = wxAdd(S, new T.SphereGeometry(0.28, 16, 12), 0xffc83d, [0, 0, 0], { emissive: 0xffc83d }),
-      nameTag = S.label("", [0, 0, 0], 0.7),
+      nameTag = life4Name(S, "Mountain stream", [0, 0, 0], 0.6),
+      youName = life4Name(S, "yellow ball: you", [0, 0, 0], 0.5),
+      dotsName = life4Name(S, "dots: fine silt", [0, 0, 0], 0.5),
       N = 30,
       rnd = heatRand(9),
       phase = Float32Array.from({ length: N }, () => rnd() * 3 - 1.5),
@@ -1061,8 +1121,15 @@ SIMS["river-journey"] = {
       LEN = END - X0 - 0.5;
     bits.frustumCulled = false;
     scene.add(bits);
+    // names of the places along the whole river; they show only when the whole river is in view
+    const places = [
+      life4Name(S, "mountains: ice and snow", [-14, 12, 0], 0.6),
+      life4Name(S, "sea", [14.5, 1.2, -4.5], 0.6),
+      life4Name(S, "delta", [13.3, 1.5, 5.2], 0.6),
+    ];
+    places.forEach((n) => (n.visible = false));
     S.orbit.minDistance = 4;
-    S.orbit.maxDistance = 40;
+    S.orbit.maxDistance = 56;
     let along = 15, // how far along the river, per cent
       numbers = false,
       playing = !S.calm,
@@ -1076,14 +1143,26 @@ SIMS["river-journey"] = {
         stage = [...WX_STAGES].reverse().find((st) => along / 100 >= st.from);
         marker.position.set(x, y + 0.25, z);
         nameTag.position.set(x, y + 1.1, z);
-        nameTag.userData.set(stage.name);
+        nameTag.userData.set(whole ? `${stage.name}: yellow ball` : stage.name);
+        places[2].visible = whole && stage.name !== "Delta";
+        youName.visible = dotsName.visible = !whole;
+        const k = camera.position.distanceTo(S.orbit.target) / 10.5; // the names grow as the view moves back
+        nameTag.position.y = y + 1.1 * k;
+        youName.position.set(x, y + 0.1, z + 1.4 * k);
+        dotsName.position.set(x + 3.4 * k, y + 0.1, z + 1.6 * k);
+        dotsName.userData.set(`dots: ${stage.dots}`);
         bits.material.color.set(stage.color);
-        // the camera goes along with the water, unless the whole river is in view
-        const to = new T.Vector3(...(whole ? [0, 1, 0] : [x, y, z]));
+        // the camera goes along with the water, unless the whole river is in view; it looks a little below the water, so
+        // the water sits in the top two thirds of the picture
+        const d = camera.position.distanceTo(S.orbit.target),
+          to = new T.Vector3(...(whole ? [0, 1, 0] : [x, y, z])).add(
+            new T.Vector3(0, 1, 0).applyQuaternion(camera.quaternion).multiplyScalar(-0.145 * d),
+          );
         if (!whole) camera.position.add(to.clone().sub(S.orbit.target));
         S.orbit.target.copy(to);
+        wxTagSize(S, d);
         const t = Math.min(1, along / 100),
-          words = `${stage.says} It carries ${stage.carry}.${numbers ? ` About ${Math.round(real(t))} m above the sea, about ${Math.round(t * 2500)} km from the start, if this were the Ganga.` : ""} Like the Ganga: from the ice at Gangotri, over 2,500 km, to the Sundarbans. A river follows the slope, not the nearest sea. Not to scale: shorter and straighter than a real river, and low land drawn too high.`;
+          words = `${stage.says}${numbers ? ` About ${Math.round(real(t))} m above the sea and ${Math.round(t * 2500)} km from the start, if this were the Ganga.` : ""} Like the Ganga, but shorter and straighter.`;
         if (words !== said) S.say((said = words));
       },
       carry = (dt) => {
@@ -1107,6 +1186,7 @@ SIMS["river-journey"] = {
     S.buttons([["Play or pause", () => (playing = !playing)]]);
     S.toggle("See the whole river", false, (on) => {
       whole = on;
+      places[0].visible = places[1].visible = on;
       camera.position.set(on ? 0 : S.orbit.target.x, on ? 30 : 4.5, on ? 33 : 8.5 + S.orbit.target.z);
       place();
     });

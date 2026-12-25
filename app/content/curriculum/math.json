@@ -2550,7 +2550,8 @@
    "verify": [],
    "prerequisites": [
     "math.number-sense.place-value.L4",
-    "math.number-sense.counting.L2"
+    "math.number-sense.counting.L2",
+    "math.number-sense.place-value.L1"
    ],
    "go_deep": [
     "math.number-sense.big-numbers.L5"
@@ -2596,7 +2597,7 @@
    ],
    "verify": [],
    "prerequisites": [
-    "math.number-sense.place-value.L1"
+    "math.number-sense.counting.L1"
    ],
    "go_deep": [
     "math.number-sense.comparing-ordering.L2"
@@ -3016,7 +3017,9 @@
    "covers": "Zero means nothing; zero on the number line.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "math.number-sense.counting.L1"
+   ],
    "go_deep": [
     "math.number-sense.zero.L3",
     "math.number-sense.zero.L2"
@@ -7593,7 +7596,9 @@
     "C1-Gg"
    ],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "math.shapes-2d.recognising-shapes.L1"
+   ],
    "go_deep": [
     "math.shapes-3d.solid-shapes.L2",
     "math.shapes-3d.faces-edges-vertices.L3"
@@ -9239,7 +9244,9 @@
    "verify": [
     "N1-13"
    ],
-   "prerequisites": [],
+   "prerequisites": [
+    "math.number-sense.counting.L1"
+   ],
    "go_deep": [
     "math.data.sorting-and-tallies.L2",
     "math.data.pictographs.L2"
@@ -12121,7 +12128,10 @@
    "covers": "Patterns in counting with objects and on a number track: one more each time, two more each time, one fewer; staircases of blocks; saying what comes next and what is missing. The child can continue a simple growing or shrinking pattern and say what changes each time.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "math.number-sense.counting.L1",
+    "math.patterns.repeating-patterns.L1"
+   ],
    "go_deep": [
     "math.patterns.number-patterns.L2"
    ],
@@ -12280,7 +12290,9 @@
    "covers": "The equals sign means 'is the same as', not 'the answer comes next': a pan balance with blocks; 3 + 2 balances 4 + 1; making a balance level by adding or taking away. The child can say whether two sides are equal and fix them if they are not.",
    "chapters": [],
    "verify": [],
-   "prerequisites": [],
+   "prerequisites": [
+    "math.addition-subtraction.meaning.L1"
+   ],
    "go_deep": [
     "math.algebra.balance-and-missing-numbers.L2"
    ],
