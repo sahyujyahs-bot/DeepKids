@@ -215,10 +215,12 @@ SIMS["food-web"] = {
     field.scale.z = 0.7;
     scene.add(field);
     S.orbit.target.set(0, 0, 0.6);
-    camera.position.set(0, 9, 6.8);
+    camera.position.set(0, 13.3, 10.3);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 16;
-    S.label("Arrows point to the eater", [0, 0.2, -4.3], 1.1);
+    S.orbit.maxDistance = 22;
+    life4Name(S, "yellow arrow: eaten by", [-3.6, 0.1, -5.3], 0.5);
+    life4Name(S, "white dots: energy", [3.8, 0.1, -5.3], 0.5);
+    const leftName = life4Name(S, "purple arrow: leftovers", [0.1, 0.1, -5.3], 0.5);
     for (const n of names) {
       const sp = ECO_WEB[n],
         g = new T.Group(),
@@ -233,7 +235,7 @@ SIMS["food-web"] = {
       g.add(body, ring);
       g.position.set(sp.at[0], 0, sp.at[1]);
       scene.add(g);
-      nodes[n] = { g, body, ring, label: S.label(sp.name, [sp.at[0], 1.6, sp.at[1]], 0.62) };
+      nodes[n] = { g, body, ring, label: life4Name(S, sp.name, [sp.at[0], 1.2, sp.at[1]], 0.62) };
     }
     // one arrow for each "eats" link, and (switched on separately) one from each who dies to who uses the leftovers
     for (const n of names) {
@@ -252,6 +254,7 @@ SIMS["food-web"] = {
     dots.frustumCulled = false;
     dots.renderOrder = 4;
     scene.add(dots);
+    life4Lift(S);
     let leftovers = false,
       time = 1,
       m = {};
@@ -285,16 +288,17 @@ SIMS["food-web"] = {
         for (const e of edges)
           e.arrow.visible =
             (!e.dead || leftovers) && m[e.a] > 0.05 && m[e.b] > 0.05 && !removed.has(e.a) && !removed.has(e.b);
+        leftName.visible = leftovers;
         if (!removed.size)
           return S.say(
-            "A food web is many food chains joined. Each arrow points to the eater: the energy goes that way. Take someone away and see who is affected.",
+            "Each arrow points to the eater: energy goes that way. Take someone away and see who is affected.",
           );
         const parts = [`Without ${list(gone)}:`];
         if (starved.length) parts.push(`${list(starved)} find no food left.`);
-        if (less.length) parts.push(`${list(less)} may have less food and become fewer.`);
-        if (more.length) parts.push(`${list(more)} may become more, because fewer eat them.`);
-        if (!starved.length && !less.length && !more.length) parts.push("not much changes: others eat the same food.");
-        parts.push("Real webs are bigger, so changes are usually smaller. This one is simplified.");
+        if (less.length) parts.push(`${list(less)} get less food, so fewer.`);
+        if (more.length) parts.push(`${list(more)} may become more: fewer eat them.`);
+        if (!starved.length && !less.length && !more.length) parts.push("not much changes.");
+        parts.push("Simplified: real webs change less.");
         S.say(parts.join(" "));
       },
       rows = [
@@ -333,7 +337,7 @@ SIMS["food-web"] = {
       refresh();
       if (on)
         S.say(
-          "Purple arrows: when anyone dies, fungi and worms (decomposers) and vultures use the leftovers. They give goodness back to the soil, so grass can grow.",
+          "Purple arrows: fungi, worms and vultures use leftovers from the dead, and give goodness back to the soil.",
         );
     });
     S.frame((dt, t) => {
@@ -398,8 +402,8 @@ SIMS["energy-pyramid"] = {
       measure = "energy",
       share = 0.1;
     S.ambient.intensity = 1.3;
-    S.orbit.target.set(-0.35, 1.2, 0);
-    camera.position.set(-0.35, 3.4, 9.6);
+    S.orbit.target.set(-0.35, 2.1, 0);
+    camera.position.set(-0.35, 4, 10.6);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     heatGeo.setAttribute("position", new T.BufferAttribute(heatPos, 3));
@@ -415,7 +419,7 @@ SIMS["energy-pyramid"] = {
       slab.position.set(PX, i * 0.95, 0);
       grid.frustumCulled = false;
       scene.add(slab, grid);
-      slabs.push({ slab, grid, label: S.label("", [PX, i * 0.95, 0.9], 0.85) });
+      slabs.push({ slab, grid, label: life4Name(S, "", [PX, i * 0.95, 0.9], 0.85) });
     }
     for (const [key, c] of Object.entries(ECO_PYRAMIDS)) {
       icons[key] = c.levels.map((l, i) => {
@@ -460,21 +464,21 @@ SIMS["energy-pyramid"] = {
           }
           s.grid.instanceMatrix.needsUpdate = true;
         });
-        heat.visible = measure === "energy";
+        heat.visible = heatName.visible = measure === "energy";
         const e = [0, 1, 2, 3].map((i) => ecoNum(100 * Math.pow(share, i)));
         if (measure === "energy")
           S.say(
-            `The bottom level holds 100 grains of energy. The next level gets only ${e[1]}, then ${e[2]}, then ${e[3]}. Orange dots: most of the rest is lost as heat, waste, or bodies nobody eats. Widths are squashed so small levels still show.`,
+            `The bottom level holds 100 grains of energy; the next gets only ${e[1]}, then ${e[2]}, then ${e[3]}. The rest is lost as heat, waste or uneaten bodies. Widths squashed.`,
           );
         else if (measure === "mass")
           S.say(
-            "Mass is how heavy: example numbers. Here it also points up. In the open sea it can be upside-down, because tiny algae grow back so fast. Energy is never upside-down.",
+            "Mass is how heavy (example numbers): it points up here, but in the open sea it can be upside-down, as tiny algae regrow fast. Energy never is.",
           );
         else
           S.say(
             chain === "tree"
-              ? "Numbers: one tree feeds thousands of insects, so this pyramid is fat in the middle. A numbers pyramid can be upside-down. Example numbers, not measured."
-              : "Numbers: many grass plants, few snakes. Example numbers, not measured. Widths are squashed so small levels still show.",
+              ? "Numbers: one tree feeds thousands of insects, so this one is fat in the middle. Example numbers, not measured."
+              : "Numbers: many grass plants, few snakes. Example numbers, not measured. Widths squashed.",
           );
       },
       mark = (list, on) =>
@@ -490,7 +494,10 @@ SIMS["energy-pyramid"] = {
       ]);
     mark(chainBtns, 0);
     mark(measureBtns, 2);
-    S.label("Grains of energy", [GX, 3.7, 0], 0.7);
+    life4Name(S, "grains of energy", [GX, 3.7, 0], 0.7);
+    life4Name(S, "who is who", [-4.4, 3.4, 0.4], 0.55);
+    const heatName = life4Name(S, "heat lost (orange)", [PX + 0.3, 4.15, 0.5], 0.55);
+    life4Lift(S);
     S.slider("Passed on", [5, 30, 10, 1], "%", (v) => ((share = v / 100), refresh()));
     S.frame((dt, t) => {
       const e = [0, 1, 2, 3].map((i) => 100 * Math.pow(share, i));
@@ -624,9 +631,9 @@ SIMS["rats-and-snakes"] = {
           ps = peaks.s;
         S.say(
           (pr.done && ps.done && ps.t > pr.t
-            ? `Rats peaked near month ${Math.round(pr.t)}. Snakes peaked near month ${Math.round(ps.t)}: ${Math.round(ps.t - pr.t)} months later. `
-            : "Rats rise first. Then there is more food for snakes, so snakes rise a little later. ") +
-            "Each rat you see is 10 rats. Real fields are messier: weather, owls, mongooses and food all matter, and scientists still argue about what makes some waves.",
+            ? `Rats peaked near month ${Math.round(pr.t)}, snakes near month ${Math.round(ps.t)}: ${Math.round(ps.t - pr.t)} months later. `
+            : "Rats rise first; more food, so snakes rise a little later. ") +
+            "Real fields are messier: weather and other hunters matter too.",
         );
       },
       place = () => {
@@ -664,15 +671,17 @@ SIMS["rats-and-snakes"] = {
     board.mesh.position.set(0, 3.2, -2.1);
     scene.add(field, board.mesh, rats, snakes);
     S.ambient.intensity = 1.5;
-    S.orbit.target.set(0, 1.7, 0.7);
-    camera.position.set(0, 4.8, 9.6);
+    S.orbit.target.set(0, 2.6, 0.7);
+    camera.position.set(0, 5.6, 12.6);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 15;
+    S.orbit.maxDistance = 18;
     S.orbit.minAzimuthAngle = -0.9;
     S.orbit.maxAzimuthAngle = 0.9;
     S.orbit.maxPolarAngle = 1.45;
-    S.label("Field of grain", [3.3, 0.5, 3.1], 0.8);
-    S.label("1 rat drawn = 10 rats", [-2.6, 0.5, 3.1], 1);
+    life4Name(S, "field of grain", [4, 0.3, 3.5], 0.4);
+    life4Name(S, "brown = 10 rats", [-3.6, 0.3, 3.5], 0.4);
+    life4Name(S, "green = snake", [0.2, 0.3, 3.5], 0.4);
+    life4Lift(S);
     reset();
     const redo = () => {
       if (S.calm) buildAll();
@@ -778,7 +787,7 @@ SIMS["wind-seeds"] = {
           ...d,
           body,
           trail,
-          label: S.label(d.name, [0, 0, 0], 3.2),
+          label: S.label(d.name, [0, 0, 0], 2.6),
           x: 0,
           y: 0,
           vx: 0,
@@ -801,10 +810,10 @@ SIMS["wind-seeds"] = {
     ground.position.set(14, -0.5, 0);
     scene.add(tree, ground, windArrow);
     S.ambient.intensity = 1.4;
-    S.orbit.target.set(14, 5, 0);
-    camera.position.set(14, 6, 31);
+    S.orbit.target.set(14.5, 2.5, 0); // set low so the action sits in the top of the picture
+    camera.position.set(14.5, 3.2, 38.5);
     S.orbit.minDistance = 16;
-    S.orbit.maxDistance = 45;
+    S.orbit.maxDistance = 50;
     S.orbit.minAzimuthAngle = -0.5;
     S.orbit.maxAzimuthAngle = 0.5;
     S.orbit.maxPolarAngle = 1.6;
@@ -814,7 +823,10 @@ SIMS["wind-seeds"] = {
       scene.add(tick);
       S.label(`${m} m`, [m, -2.2, 3.1], 2.4);
     }
-    const windLabel = S.label("", [8, 15, 0], 2.6),
+    S.label("ground", [-4.5, -2.2, 3.1], 2.4);
+    S.label("lines: seed paths", [24, 9, 0], 2.4);
+    const treeName = S.label("tree", [0.5, 5, 0], 2.6),
+      windLabel = S.label("", [8, 13.8, 0], 2.6),
       drop = () => {
         time = 0;
         trunk.scale.set(1, height, 1);
@@ -822,9 +834,10 @@ SIMS["wind-seeds"] = {
         crown.scale.set(3.2, 2.2, 3.2);
         crown.position.set(1.2, height + 0.4, 0);
         for (const s of seeds) Object.assign(s, { x: s.off, y: height, vx: 0, vy: 0, n: 0, t: 0, landed: false });
-        windArrow.userData.aim(new T.Vector3(1, 13, 0), new T.Vector3(1 + 2.4 * wind + 0.4, 13, 0), 0, 0);
+        windArrow.userData.aim(new T.Vector3(1, 12, 0), new T.Vector3(1 + 2.4 * wind + 0.4, 12, 0), 0, 0);
+        treeName.position.y = height + 3.6;
         windLabel.userData.set(`Wind ${+wind.toFixed(1)} m/s →`);
-        S.say("All four seeds are let go together. Which stays in the air longest, and so is carried farthest?");
+        S.say("All four seeds are let go together. Which stays in the air longest and is carried farthest?");
       },
       move = (s, dt) => {
         const tauV = Math.max(0.12, s.fall / 9.8),
@@ -850,7 +863,7 @@ SIMS["wind-seeds"] = {
           s.body.position.set(s.x, s.y, 0);
           s.body.rotation.y = s.landed ? s.body.rotation.y : time * s.spin;
           s.body.rotation.z = s.kind === "madar" && !s.landed ? Math.sin(time * 3) * 0.25 : 0;
-          s.label.position.set(s.x + 2.5, s.y + 3 + i * 2.4, 0);
+          s.label.position.set(s.x + 2.8, s.y + 2 + i * 1.7, 0);
         }
         if (seeds.every((s) => s.landed)) {
           const order = [...seeds].sort((a, b) => b.x - a.x);
@@ -859,7 +872,7 @@ SIMS["wind-seeds"] = {
               order
                 .map((s) => `${s.name} ${Math.round(s.x - s.off)} m${showNumbers ? ` in ${Math.round(s.t)} s` : ""}`)
                 .join(", ") +
-              ". Seeds that fall slowly stay up longer, so the wind carries them farther. Seeds are drawn much bigger than real, and the air is simplified.",
+              ". Slow fallers stay up longer, so the wind carries them farther. Seeds drawn much bigger.",
           );
         }
       };
@@ -932,8 +945,8 @@ SIMS["sun-shade-fan"] = {
       chain = false,
       spin = 0;
     S.ambient.intensity = 1.4;
-    S.orbit.target.set(1.4, 2.7, 0);
-    camera.position.set(1.4, 3.8, 10);
+    S.orbit.target.set(1.4, 3.5, 0);
+    camera.position.set(1.4, 4.3, 17);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     for (const [i, x] of sides.entries()) {
@@ -973,11 +986,16 @@ SIMS["sun-shade-fan"] = {
       g.position.x = x;
       scene.add(g);
       branches.push({ g, water, dye, leaves, front: 0, level: 1, leafy, rate: 0 });
-      S.label(leafy ? "Leafy branch" : "Bare branch", [x, -0.7, 0.5], 0.7);
+      life4Name(S, leafy ? "leafy branch" : "bare branch", [x, -0.7, 0.5], 0.7);
     }
-    S.label("Red water", [-0.1, 0.6, 1.2], 0.55);
+    life4Name(S, "red water", [-0.1, 0.6, 1.2], 0.55);
+    life4Name(S, "water vapour", [-2, 5.4, 0.3], 0.5);
+    const dyeName = life4Name(S, "red dye climbing", [-3.7, 2, 0.5], 0.5),
+      windName = life4Name(S, "fan wind", [2.6, 4.7, 0.5], 0.5),
+      mistName = life4Name(S, "damp air", [-4.7, 3.6, -1], 0.5),
+      chainName = life4Name(S, "water chain", [0, 1.6, 0.9], 0.5);
     // the Sun and the fan
-    sunBall.position.set(-1.5, 6.4, -1);
+    sunBall.position.set(-1.5, 6.2, -1);
     fan.position.set(5.4, 3, 0);
     fan.add(lifeMesh(T, sphere, lifeMat(T, 0x555a66), [0, 0, 0], [0.2, 0.2, 0.2]));
     for (let i = 0; i < 3; i++) {
@@ -989,8 +1007,8 @@ SIMS["sun-shade-fan"] = {
     }
     fan.add(lifeMesh(T, new T.CylinderGeometry(0.06, 0.06, 2.6, 8), lifeMat(T, 0x555a66), [0.1, -1.4, 0]));
     scene.add(sunBall, fan);
-    S.label("Sun", [-1.5, 7.3, -1], 0.8);
-    S.label("Fan", [5.4, 4.6, 0], 0.8);
+    life4Name(S, "Sun", [-1.5, 7.1, -1], 0.8);
+    life4Name(S, "fan", [5.4, 4.6, 0], 0.8);
     for (const [geo, arr] of [
       [beadGeo, beadPos],
       [vapGeo, vapPos],
@@ -1007,6 +1025,7 @@ SIMS["sun-shade-fan"] = {
     for (let k = 0; k < mistN; k++)
       mistPos.set([-4 + ((k * 0.618) % 1) * 11, 0.8 + ((k * 0.37) % 1) * 5.5, -1.5 - ((k * 0.13) % 1) * 2], k * 3);
     mistGeo.attributes.position.needsUpdate = true;
+    life4Lift(S);
     const base = () => (0.1 + 0.6 * sun + 0.5 * breeze) * (1 - 0.8 * damp),
       advance = (dt) => {
         const r = base();
@@ -1025,6 +1044,12 @@ SIMS["sun-shade-fan"] = {
           b.water.position.y = 0.05 + (1.5 * b.level) / 2;
           for (const lf of b.leaves) lf.mesh.material.emissiveIntensity = b.front >= lf.y ? 0.45 : 0;
         }
+        const leafy = branches[0];
+        dyeName.visible = leafy.front > 0.05;
+        dyeName.position.y = 0.2 + leafy.front * H + 0.5;
+        windName.visible = breeze > 0.05;
+        mistName.visible = damp > 0.1;
+        chainName.visible = chain;
         sunBall.scale.setScalar(0.5 + sun * 1.1);
         mist.material.opacity = 0.15 + 0.6 * damp;
         stemMat.opacity = chain ? 0.12 : 0.4;
@@ -1032,12 +1057,12 @@ SIMS["sun-shade-fan"] = {
         const r = base();
         S.say(
           (r < 0.14
-            ? "Dim, still, damp air: only a little vapour leaves, so the red water climbs slowly."
+            ? "Dim, still, damp air: little vapour leaves, so red water climbs slowly."
             : r > 0.55
-              ? "Bright, windy or dry air: a lot of vapour leaves the leaves, so the red water climbs fast."
-              : "Leaves let water out as vapour. That pulls red water up the stem behind it.") +
-            (chain ? " Water pieces hold hands in a chain, so the pull passes all the way down." : "") +
-            " The leafy branch drinks far more than the bare one. Sped up; the numbers are made up.",
+              ? "Bright, windy or dry air: much vapour leaves, so red water climbs fast."
+              : "Leaves let water out as vapour, pulling red water up behind it.") +
+            (chain ? " Water pieces hold hands in a chain, passing the pull down." : "") +
+            " The leafy branch drinks far more than the bare one. Sped up.",
         );
       },
       reset = () => {
@@ -1127,10 +1152,10 @@ SIMS["shoot-to-light"] = {
       said = "",
       shape = null;
     S.ambient.intensity = 1.3;
-    S.orbit.target.set(0, 2.4, 0);
-    camera.position.set(0, 3.4, 10);
+    S.orbit.target.set(0, 3.3, 0);
+    camera.position.set(0, 4.3, 13.6);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 15;
+    S.orbit.maxDistance = 18;
     S.orbit.minAzimuthAngle = -0.8;
     S.orbit.maxAzimuthAngle = 0.8;
     const cup = new T.Mesh(
@@ -1147,8 +1172,13 @@ SIMS["shoot-to-light"] = {
     dots.frustumCulled = false;
     dots.renderOrder = 5;
     scene.add(cup, soil, stem, tip, lamp, dots, ...rays);
-    const lampName = S.label("Light", [0, 0, 0], 0.8),
-      tipName = S.label("Growing tip", [0, 0, 0], 0.7),
+    life4Name(S, "cup", [-1.5, 0.4, 0.9], 0.55);
+    life4Name(S, "soil", [1.5, 1.05, 0], 0.55);
+    const lampName = life4Name(S, "light", [0, 0, 0], 0.8),
+      tipName = life4Name(S, "growing tip", [0, 0, 0], 0.7),
+      shootName = life4Name(S, "shoot", [0, 0, 0], 0.7),
+      capName = life4Name(S, "cover", [0, 0, 0], 0.5),
+      growName = life4Name(S, "growth signal", [0, 0, 0], 0.5),
       theta = (i) => kappa.slice(0, i).reduce((a, b) => a + b, 0),
       points = () => {
         const p = [[...base]];
@@ -1169,7 +1199,7 @@ SIMS["shoot-to-light"] = {
         const p = points(),
           a = theta(N),
           rad = (alpha * Math.PI) / 180,
-          lampAt = [5.2 * Math.sin(rad), 1.4 + 5.2 * Math.cos(rad), 0],
+          lampAt = [4.6 * Math.sin(rad), 1.4 + 4.6 * Math.cos(rad), 0],
           raw = Math.sin(rad - a),
           strength = Math.min(1, Math.abs(covered ? 0 : ECO_LIGHTS[light][2] * raw) * 1.4),
           share = 0.5 + 0.42 * strength,
@@ -1184,6 +1214,9 @@ SIMS["shoot-to-light"] = {
         tip.rotation.z = -a;
         cap.visible = covered;
         tipName.position.set(p[N][0] + 1.3 * (a > 0 ? -1 : 1), p[N][1] + 0.5, 0);
+        shootName.position.set(p[12][0] + 1 * (a > 0 ? 1 : -1), p[12][1], 0);
+        capName.visible = covered;
+        capName.position.set(p[N][0] + 1.1 * (a > 0 ? 1 : -1), p[N][1] + 0.2, 0);
         lamp.position.set(...lampAt);
         lamp.material.color.setHex(ECO_LIGHTS[light][1]);
         lampName.position.set(lampAt[0], lampAt[1] + 0.9, 0);
@@ -1219,17 +1252,18 @@ SIMS["shoot-to-light"] = {
           );
         }
         dotGeo.attributes.position.needsUpdate = true;
+        growName.visible = showDots;
+        growName.position.set(dotPos[63] + 1.7 * shady, dotPos[64], 0.1);
         const key = covered ? "cover" : ECO_LIGHTS[light][2] < 0.5 ? "red" : strength > 0.12 ? "bend" : "done",
           line = {
-            cover:
-              "The tip is covered, so the shoot does not bend. The tip is what senses the light; the bending happens lower down.",
-            red: "Red light hardly turns the shoot. The tip's light sensors use blue light most.",
-            bend: "The orange dots (growth signal) gather on the shady side. That side grows faster, so the shoot bends towards the light.",
-            done: "The tip now faces the light, so both sides grow the same. The shoot stops bending.",
+            cover: "The tip is covered, so no bend: the tip senses the light, the bending happens lower down.",
+            red: "Red light hardly turns the shoot: the tip's sensors use blue light most.",
+            bend: "Orange dots (growth signal) gather on the shady side. It grows faster, so the shoot bends to the light.",
+            done: "The tip faces the light, so both sides grow the same: no more bending.",
           }[key];
         if (key !== said) {
           said = key;
-          S.say(`${line} The shoot cannot see. This is sped up about a thousand times; a real bend takes hours.`);
+          S.say(`${line} Sped up about a thousand times.`);
         }
       },
       settle = () => {
@@ -1260,10 +1294,12 @@ SIMS["shoot-to-light"] = {
       if (!S.calm) step(dt);
       pose(t);
     });
+    life4Lift(S);
     S.calm ? settle() : pose(0);
   },
 };
 
+const TOUCH_OUTSIDE = 6; // how many of the touch-me-not's name tags belong to the outside view
 const ECO_FOLD = 1.35; // how far a leaflet folds up at most (radians)
 const ECO_DROOP = 0.9; // how far the whole leaf drops at most
 // where a fold is, a moment after a touch: opens fast, stays folded, then slowly opens again (0 to 1)
@@ -1305,10 +1341,10 @@ SIMS["touch-me-not"] = {
       demoDone = false;
     const hold = S.calm ? 1e9 : 3.5;
     S.ambient.intensity = 1.35;
-    S.orbit.target.set(0.3, 1.2, 0);
-    camera.position.set(0.3, 2.4, 9.5);
+    S.orbit.target.set(0.3, -0.5, 0); // both views are lifted so the plant sits above the text panel
+    camera.position.set(0.3, 1.1, 13.5);
     S.orbit.minDistance = 5;
-    S.orbit.maxDistance = 14;
+    S.orbit.maxDistance = 16;
     S.orbit.minAzimuthAngle = -0.8;
     S.orbit.maxAzimuthAngle = 0.8;
     // the plant: a stem, a stalk that bends at its base joint, and four branches with leaflets in pairs
@@ -1394,11 +1430,17 @@ SIMS["touch-me-not"] = {
     joint.add(drops);
     scene.add(joint);
     const names = [
-        S.label("Touch-me-not (lajvanti)", [0.5, 4.6, 0], 0.7),
-        S.label("Joint", [1, 3.1, 0], 0.7),
-        S.label("Top cells stay full", [0.4, 2.8, 0], 0.55),
-        S.label("Bottom cells lose water", [0.4, 0.8, 0], 0.55),
-        S.label("Signal", [-1.3, 2.7, 0], 0.6),
+        life4Name(S, "touch-me-not (lajvanti)", [-2.3, 4.7, 0], 0.85),
+        life4Name(S, "fingertip", [2.4, 3.3, 0.1], 0.65),
+        life4Name(S, "leaflets", [1.8, 0.6, 0], 0.65),
+        life4Name(S, "stalk", [-2.9, 1.6, 0.2], 0.65),
+        life4Name(S, "stem", [-3.7, -0.9, 0], 0.65),
+        life4Name(S, "pot", [-1.4, -2.1, 0], 0.65),
+        life4Name(S, "joint", [1, 3.1, 0], 0.85),
+        life4Name(S, "top cells: full", [0.4, 3.0, 0], 0.65),
+        life4Name(S, "bottom: water leaves", [0.4, 0.6, 0], 0.65),
+        life4Name(S, "signal", [-1.3, 2.7, 0], 0.75),
+        life4Name(S, "blue drops: water", [3, 1.5, 0], 0.55),
       ],
       pose = () => {
         const f = ecoFold(droop, now, hold);
@@ -1421,13 +1463,11 @@ SIMS["touch-me-not"] = {
         dropGeo.attributes.position.needsUpdate = true;
         joint.visible = inside;
         leaf.visible = stem.visible = pot.visible = finger.visible = !inside;
-        names.forEach((n, i) => (n.visible = inside ? i > 0 : i === 0));
+        names.forEach((n, i) => (n.visible = inside ? i >= TOUCH_OUTSIDE : i < TOUCH_OUTSIDE));
       },
       touchAt = (where) => {
         if (strength < 0.15)
-          return S.say(
-            "That touch is too gentle: nothing happens. A touch has to be strong enough to start the signal.",
-          );
+          return S.say("Too gentle: nothing happens. A touch must be strong enough to start the signal.");
         const amt = Math.min(1, Math.max(0.4, (strength - 0.15) / 0.5)) * habit,
           ls0 = where === "tip" ? 0.15 + (PAIRS - 1) * 0.17 : 0;
         const arm = (tl, arrive) => {
@@ -1445,12 +1485,12 @@ SIMS["touch-me-not"] = {
         const gentle = habit < 0.35;
         S.say(
           (where === "tip"
-            ? "A touch at the tip starts a tiny electric signal. It runs down the stalk, and the leaflets fold one after another."
-            : "A touch near the stem starts the signal there. The whole leaf drops first, and the leaflets fold as the signal reaches them.") +
+            ? "A touch at the tip starts a tiny electric signal down the stalk; leaflets fold one after another."
+            : "A touch near the stem starts the signal there: the whole leaf drops first, then leaflets fold.") +
             (gentle
-              ? " After many touches she folds less, as if getting used to it."
-              : " Water leaves cells in the joints, and they bend.") +
-            " Does she feel it? Nobody knows; no one has shown that plants feel pain.",
+              ? " After many touches she folds less, getting used to it."
+              : " Water leaves joint cells, so they bend.") +
+            " No one has shown that plants feel pain.",
         );
         if (S.calm) pose();
       },
@@ -1476,8 +1516,8 @@ SIMS["touch-me-not"] = {
     S.toggle("Slow motion", false, (on) => (slow = on));
     S.toggle("Look inside a joint", false, (on) => {
       inside = on;
-      S.orbit.target.set(...(on ? [1, 1.9, 0] : [0.3, 1.2, 0]));
-      camera.position.set(...(on ? [1, 2.3, 6.5] : [0.3, 2.4, 9.5]));
+      S.orbit.target.set(...(on ? [1, 1, 0] : [0.3, -0.5, 0]));
+      camera.position.set(...(on ? [1, 1.4, 8.4] : [0.3, 1.1, 13.5]));
       pose();
     });
     S.frame((dt) => {
@@ -1587,8 +1627,14 @@ SIMS["seed-to-seed"] = {
       ),
       bee = new T.Group(),
       soil = new T.Mesh(new T.BoxGeometry(4.4, 2.4, 1.8), lifeMat(T, 0x9a6a3a, 0.5, { depthWrite: false })),
-      title = S.label("", [-0.6, 5.2, 0], 0.8),
-      stageNames = ECO_STAGES.map((s, i) => S.label(`${i + 1} ${s.name}`, [-3, 3.9 - i * 0.62, 0], 0.5));
+      title = life4Name(S, "", [-0.6, 4.8, 0], 0.8),
+      stageNames = ECO_STAGES.map((s, i) => life4Name(S, `${i + 1} ${s.name}`, [-3, 3.9 - i * 0.62, 0], 0.5)),
+      part = Object.fromEntries(
+        ["soil", "root", "stem", "moong seed", "leaf", "flower", "pod", "seeds", "bee"].map((n) => [
+          n,
+          life4Name(S, n, [0, 0, 0], 0.45),
+        ]),
+      );
     let day = 22,
       play = false;
     soil.position.set(0, -1.2, 0);
@@ -1600,12 +1646,13 @@ SIMS["seed-to-seed"] = {
     root.position.set(0, -0.55, 0);
     scene.add(soil, stem, root, seed, bee, ...side, ...cotyl, ...flowers, ...pods, ...seeds);
     S.ambient.intensity = 1.35;
-    S.orbit.target.set(-1, 1.4, 0);
-    camera.position.set(-1, 2.2, 8.6);
+    S.orbit.target.set(-1, 2, 0);
+    camera.position.set(-1, 2.8, 13.2);
     S.orbit.minDistance = 6;
-    S.orbit.maxDistance = 15;
+    S.orbit.maxDistance = 18;
     S.orbit.minAzimuthAngle = -0.8;
     S.orbit.maxAzimuthAngle = 0.8;
+    life4Lift(S);
     const stageOf = (d) => ECO_STAGES.reduce((a, s, i) => (d >= s.from ? i : a), 0),
       topOf = (d) => (d < 2 ? 0 : d < 5 ? (d - 2) * 0.4 : 1.2 + 2.6 * simSpan(d, 5, 32)),
       flowerAt = (i, top) => [(i % 2 ? 1 : -1) * 0.14, -0.5 + top - 0.1 - i * 0.14, 0.02 * i],
@@ -1663,13 +1710,33 @@ SIMS["seed-to-seed"] = {
           s.position.set(x, y, 0.1 * ((i % 3) - 1));
         });
         bee.visible = d >= 38 && d <= 44;
+        const first = (list, test) => list.find((_, i) => test(i));
+        part.soil.position.set(2.9, -1.2, 0.9);
+        part.root.visible = d >= 3;
+        part.root.position.set(0.7, -1.3, 0.2);
+        part.stem.visible = top > 0.6;
+        part.stem.position.set(-0.55, -0.5 + top / 2, 0.2);
+        part["moong seed"].visible = seed.visible && d < 12;
+        part["moong seed"].position.set(0.95, -0.55, 0.2);
+        const leaf = first(leaves, (i) => leaves[i].visible),
+          flower = first(flowers, (i) => flowers[i].visible),
+          pod = first(pods, (i) => pods[i].visible),
+          drop = seeds[9];
+        part.leaf.visible = !!leaf;
+        if (leaf) part.leaf.position.set(leaf.position.x + 1.15, leaf.position.y + 0.3, 0.2);
+        part.flower.visible = !!flower;
+        if (flower) part.flower.position.set(flower.position.x + 0.8, flower.position.y + 0.25, 0.2);
+        part.pod.visible = !!pod;
+        if (pod) part.pod.position.set(pod.position.x + 0.8, pod.position.y - 0.5, 0.2);
+        part.seeds.visible = drop.visible;
+        part.seeds.position.set(drop.position.x, drop.position.y - 0.4, 0.3);
+        part.bee.visible = bee.visible;
+        part.bee.position.set(bee.position.x + 0.5, bee.position.y + 0.35, 0.3);
         const st = stageOf(d);
         title.userData.set(`Day ${Math.round(d)}: stage ${st + 1} of 7`);
         title.position.x = -0.6;
         stageNames.forEach((l, i) => l.userData.set(`${i === st ? "▶ " : ""}${i + 1} ${ECO_STAGES[i].name}`));
-        S.say(
-          `${ECO_STAGES[st].say} Seven stages are a way to learn; real plants are messier, and days change with weather.`,
-        );
+        S.say(`${ECO_STAGES[st].say} Seven stages are a way to learn; real plants are messier.`);
       },
       slider = S.slider("Day", [0, 70, 22, 1], "", setDay),
       go = S.buttons([
@@ -1695,6 +1762,7 @@ SIMS["seed-to-seed"] = {
       }
       const top = topOf(day);
       bee.position.set(0.5 * Math.cos(t * 2), -0.5 + top - 0.1 + 0.1 * Math.sin(t * 3), 0.4 * Math.sin(t * 2));
+      part.bee.position.set(bee.position.x + 0.5, bee.position.y + 0.35, 0.3);
     });
     bee.position.set(0.3, -0.5 + topOf(day), 0.2);
   },
