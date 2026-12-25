@@ -12524,7 +12524,7 @@ async function openAccount(acct, name) {
     const gs = lsGet(LSK_GUEST);
     if (gs) {
       try {
-        local = JSON.parse(gs);
+        local = { ...JSON.parse(gs), guest: true }; // until it has joined the account
         lsSet(LSK_GUEST + "-kept", gs);
         lsDel(LSK_GUEST);
         padsAdopt(acct);
@@ -12570,6 +12570,8 @@ async function openAccount(acct, name) {
       const hasOwn = [local, remote, legacy].some((x) => x?.setup),
         older = !known.adopted && !hasOwn && acct.startsWith("g") ? await olderFamilies(acct) : [];
       if (local) local = S; // with what was done while the account was opening
+      // what was done before signing in is added to the family the account has; the child, track and levels stay the account's
+      if (S.guest && remote?.setup) local = { ...S, updatedAt: 0 };
       let m = joinFamily(agreedOn(remote), local, remote?.setup !== undefined ? remote : null);
       const more = [legacy, ...older]
         .filter((x) => x?.setup)
@@ -12578,6 +12580,7 @@ async function openAccount(acct, name) {
       more.forEach((x) => (m = joinFamily(null, m, { ...x, updatedAt: 0 }))); // the fullest family's own answers win
       if (m) {
         S = { ...fresh(), ...m };
+        delete S.guest;
         ob = null;
         keepHere();
       }
