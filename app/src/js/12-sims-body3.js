@@ -1,7 +1,7 @@
 /* 3D scenes about the body, food, health and medicine (list: app/content/3d_sims/batch*.md: body.body-parts, body.growing-old,
    body.gut-and-bladder-health, food.*, health.*, genetics.reading-genomes, frontiers.medicine-of-tomorrow). Engine and the
    way a scene is written: 12-sim-engine.js. Helpers from 12-sims-life.js (lifeMat, lifeMesh), 12-sims-body.js (bodyDots,
-   bodyTube), 12-sims-00-shared.js (simRandom) and 12-sims-mechanics.js (mechText) are used. */
+   bodyTube), 12-sims-00-shared.js (simRandom) and 12-sims-life4.js (life4Name, life4Lift) are used. */
 
 // a flat board whose picture is drawn in code (a graph, a page of letters): body3Board(S, width, height, [x, y, z]) gives
 // { mesh, g (the 2D drawing context), W, H (its size in pixels), done() (call after drawing) }
@@ -67,7 +67,7 @@ SIMS["skin-renews"] = {
       dark = lifeMat(T, 0x2a1c14),
       gland = lifeMat(T, 0x7fb6e8),
       coil = [];
-    camera.position.set(1.2, 1, 9.6);
+    camera.position.set(1.2, 1.2, 12.6);
     S.orbit.target.set(0, 0.2, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 15;
@@ -82,13 +82,17 @@ SIMS["skin-renews"] = {
       coil.push([1.3 + 0.24 * Math.cos(a), -2.1 + 0.05 * a, 0.95 + 0.12 * Math.sin(a)]);
     coil.push([1.3, -1.2, 0.85], [1.3, 0.4, 0.85], [1.3, 1.85, 0.85]);
     scene.add(bodyTube(T, coil, 0.05, gland));
-    S.label("Dead cells", [-3.3, 1.55, 0.9], 0.6);
-    S.label("Living cells", [-3.3, 0.5, 0.9], 0.6);
-    S.label("New cells", [-3.3, -0.3, 0.9], 0.6);
-    S.label("Hair", [2.6, 3.05, 0.85], 0.6);
-    S.label("Pore", [1.75, 2.45, 0.85], 0.6);
-    S.label("Sweat gland", [1.3, -2.65, 0.95], 0.6);
-    const mine = S.label("This cell", [0, 0, 0], 0.55);
+    life4Name(S, "Dead cells", [-3.3, 1.55, 0.9], 0.6);
+    life4Name(S, "Living cells", [-3.3, 0.5, 0.9], 0.6);
+    life4Name(S, "New cells", [-3.3, -0.3, 0.9], 0.6);
+    life4Name(S, "Hair", [2.6, 3.05, 0.85], 0.6);
+    life4Name(S, "Hair root", [3.5, -1.75, 0.85], 0.6);
+    life4Name(S, "Pore", [1.75, 2.45, 0.85], 0.6);
+    life4Name(S, "Sweat tube", [0.1, -0.85, 0.95], 0.6);
+    life4Name(S, "Sweat gland", [0.1, -1.85, 0.95], 0.6);
+    life4Name(S, "Deep skin", [-2.6, -1.9, 0.9], 0.6);
+    const mine = life4Name(S, "This cell", [0, 0, 0], 0.55);
+    life4Lift(S);
     const place = (day) => {
       let i = 0;
       for (let c = 0; c < COLS; c++)
@@ -115,13 +119,13 @@ SIMS["skin-renews"] = {
       const u = (day / TRIP) % 1;
       S.say(
         (u < 0.12
-          ? "Follow the orange cell. A new cell is born at the bottom of the outer skin, when a cell there splits in two."
+          ? "Follow the orange cell. It was just born, when a cell at the bottom of the outer skin split in two."
           : u < 0.55
-            ? "Newer cells below push the orange cell upwards. The cell grows flatter and fills with a tough material called keratin."
+            ? "New cells push the orange cell up. It grows flatter and fills with tough keratin."
             : u < 0.92
-              ? "Now the cell has died, flat and tough. Layers of dead cells make the wall that keeps water in and germs out."
-              : "The cell flakes off, as thousands do every minute. A new one is already on the way up.") +
-          " (Cells are drawn far too big. In life the trip takes a month or two.)",
+              ? "The cell has died, flat and tough. Layers of dead cells keep water in and germs out."
+              : "The cell flakes off, as thousands do every minute. A new one is on its way up.") +
+          " (Cells drawn far too big; the real trip takes a month or two.)",
       );
     };
     body3Clock(S, "Days", [0, 80, 14, 0.5], "", 5, place);
@@ -142,12 +146,12 @@ SIMS["reading-moves-away"] = {
       blurSpot = lifeMesh(T, new T.SphereGeometry(1, 16, 12), lifeMat(T, 0xffe27a), [BACK - 0.02, 0, 0]),
       rays = new T.LineSegments(new T.BufferGeometry(), new T.LineBasicMaterial({ color: 0xffe27a })),
       pos = new Float32Array(36),
-      seen = body3Board(S, 2.7, 1.1, [3.2, 2.6, 0]);
+      seen = body3Board(S, 2.7, 1.1, [3.2, 2.3, 0]);
     let age = 60,
       cm = 25,
       specs = false,
       numbers = false;
-    camera.position.set(0.5, 1.2, 10.4);
+    camera.position.set(0.5, 1.2, 12);
     S.orbit.target.set(0.5, 0.5, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
@@ -177,11 +181,16 @@ SIMS["reading-moves-away"] = {
       blurSpot,
     );
     scene.add(rays);
-    S.label("Lens", [LENS - 0.5, -1.75, 0], 0.6);
-    S.label("Back of the eye", [EYE + 1, -1.75, 0], 0.6);
-    S.label("What the eye sees", [3.2, 3.45, 0], 0.6);
-    const pageName = S.label("Page", [0, 1.1, 0], 0.6),
-      near = S.label("", [-1.8, -1.75, 0], 0.85);
+    life4Name(S, "Lens", [LENS, -1.1, 0], 0.6);
+    life4Name(S, "Back of the eye", [EYE + 0.6, -1.9, 0], 0.6);
+    life4Name(S, "What the eye sees", [3.2, 3.1, 0], 0.6);
+    life4Name(S, "Eye", [EYE + 1.6, 1.35, 0], 0.6);
+    life4Name(S, "Light spot", [BACK + 1.1, 0.5, 0], 0.5);
+    const pageName = life4Name(S, "Page", [0, 1.35, 0], 0.6),
+      lightName = life4Name(S, "Light", [0, 0.65, 0], 0.55),
+      glassName = life4Name(S, "Glasses", [0.55, 1.15, 0], 0.55),
+      near = life4Name(S, "", [-1.8, -1.9, 0], 0.85);
+    life4Lift(S);
     const draw = () => {
       // how strongly the eye must bend light for this distance (in dioptres), and the range this lens can manage
       const need = 100 / cm,
@@ -196,6 +205,9 @@ SIMS["reading-moves-away"] = {
         { g, W, H } = seen;
       page.position.x = px;
       pageName.position.x = px;
+      lightName.position.x = (px + LENS) / 2;
+      lightName.visible = LENS - px > 2.4;
+      glassName.visible = specs;
       lens.scale.set(0.32 + ((got - lo) / 14) * 0.5, 1, 1);
       glass.visible = specs;
       blurSpot.scale.set(0.03, 0.05 + blur, 0.05 + blur);
@@ -225,11 +237,11 @@ SIMS["reading-moves-away"] = {
       near.userData.set(`Sharp from ${Math.round(100 / (lo + most))} cm`);
       S.say(
         (Math.abs(miss) < 0.05
-          ? "Sharp. The lens has made itself fat enough to bend the light from the page to one point on the back of the eye."
+          ? "Sharp! The lens has fattened enough to bend the light from the page to one spot at the back of the eye."
           : miss > 0
-            ? `Blurry. For a page this close the lens must get fatter. ${age > 40 ? "An older lens is stiffer and cannot, so" : "Even a young lens has a limit:"} the light would meet behind the eye. Move the page away${specs ? "" : ", or try reading glasses"}.`
-            : "Blurry. Reading glasses bend light for close pages. For a far page they bend it too much, and it meets too early.") +
-          " (The eye is drawn far too big. Ages here are typical: many elders see well, and people differ.)",
+            ? `Blurry: the light would meet behind the eye. ${age > 40 ? "An older lens is stiffer and cannot get fatter." : "Even a young lens has a limit."} Move the page away${specs ? "" : " or try glasses"}.`
+            : "Blurry. Reading glasses bend light a lot, so for a far page it meets too early.") +
+          " (Eye drawn far too big. People differ.)",
       );
     };
     S.slider("Age", [6, 80, age, 1], " years", (v) => {
@@ -284,7 +296,7 @@ SIMS["bladder-balloon"] = {
       shown = 0, // how full the bladder is drawn (0 to 1)
       going = false,
       clock = 0;
-    camera.position.set(0, 0.4, 10);
+    camera.position.set(0, 0.4, 13);
     S.orbit.target.set(0, -0.2, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
@@ -312,12 +324,17 @@ SIMS["bladder-balloon"] = {
       nerve,
       ...pipes,
     );
-    S.label("Kidney", [-1.6, 3.3, 0], 0.6);
-    S.label("Kidney", [1.6, 3.3, 0], 0.6);
-    S.label("Food tube", [-3.2, 1.2, -1.2], 0.6);
-    S.label("Ring muscle", [1.7, -2.5, 0], 0.6);
-    const state = S.label("", [2.4, -1.2, 0], 0.65),
-      brain = S.label("To the brain", [0, 1.4, 0.3], 0.55);
+    life4Name(S, "Kidney", [-3.1, 2.6, 0], 0.6);
+    life4Name(S, "Kidney", [3.1, 2.6, 0], 0.6);
+    life4Name(S, "Food tube", [-3.6, 1.2, -1.2], 0.6);
+    life4Name(S, "Ring muscle", [2.2, -2.6, 0], 0.6);
+    life4Name(S, "Way out", [-1.3, -3.3, 0], 0.6);
+    life4Name(S, "Urine tubes", [2.8, 0.7, 0], 0.6);
+    life4Name(S, "Urine drops", [2.8, 1.5, 0], 0.55);
+    const bladder = life4Name(S, "Bladder", [-2.2, -1.3, 0.5], 0.6),
+      state = life4Name(S, "", [2.5, -1.1, 0], 0.65),
+      brain = life4Name(S, "Signal to brain", [-0.9, 1.4, 0.3], 0.55);
+    life4Lift(S);
     const full = () => Math.min(1, hours * (0.08 + 0.05 * drink));
     const draw = () => {
       const r = 1.1 * Math.cbrt(0.1 + 0.9 * shown),
@@ -329,20 +346,21 @@ SIMS["bladder-balloon"] = {
       drops.mat.color.copy(urine.material.color);
       ring.scale.setScalar(going ? 1.7 : 1);
       nerve.visible = brain.visible = signal;
+      bladder.position.y = wall.position.y;
       nerve.position.y = -2.4 + 2 * r;
       nerve.setLength(shown > 0.8 ? 2.6 : 1.8, 0.4, 0.28);
-      brain.position.y = nerve.position.y + (shown > 0.8 ? 3 : 2.2);
+      brain.position.set(-1, nerve.position.y + (shown > 0.8 ? 3 : 2.2), 0.3);
       state.userData.set(going ? "Emptying" : shown > 0.8 ? "Very full" : shown > 0.4 ? "Filling up" : "Nearly empty");
       S.say(
         (going
-          ? "The ring muscle lets go, the bladder wall squeezes, and the urine leaves. Stool leaves by a different path: the food tube behind."
+          ? "The ring muscle lets go and the bladder squeezes: the urine leaves. Stool goes a different way, by the food tube."
           : shown > 0.8
-            ? "Very full. The stretched wall sends a strong signal to the brain. Holding on for long is not good for the bladder: go when you need to."
+            ? "Very full: the stretched wall signals the brain strongly. Go when you need to; holding on long is not good."
             : shown > 0.4
-              ? "The bladder has stretched like a balloon. Sensors in its wall tell the brain: find a toilet soon."
-              : "The two kidneys clean the blood. Urine trickles down two thin tubes, drop by drop, into the bladder, and waits there.") +
-          (drink <= 2 ? " Little water makes little, dark yellow urine: time to drink." : "") +
-          " (Hours are rough, and bodies differ.)",
+              ? "The bladder stretches like a balloon. Its wall tells the brain: find a toilet soon."
+              : "Kidneys clean the blood. Urine trickles down two thin tubes into the bladder and waits.") +
+          (drink <= 2 ? " Little water: dark urine, time to drink." : "") +
+          " (Times are rough.)",
       );
     };
     const hoursSlider = S.slider("Hours since the toilet", [0, 5, hours, 0.1], " h", (v) => {
@@ -427,7 +445,7 @@ SIMS["newborn-stomach"] = {
     for (const [name, ml, [sx, sy, sz], colour, x] of things) {
       const r = radius(ml);
       scene.add(lifeMesh(T, ball, lifeMat(T, colour), [x, FLOOR + r * sy, 1], [r * sx, r * sy, r * sz]));
-      S.label(name, [x, FLOOR + 2 * r * sy + 0.35, 1], 0.55);
+      life4Name(S, name, [x, FLOOR + 2 * r * sy + 0.35, 1], 0.55);
     }
     // a teaspoon at the same scale: the bowl holds about 5 millilitres
     scene.add(
@@ -435,9 +453,11 @@ SIMS["newborn-stomach"] = {
       lifeMesh(T, ball, milk, [0, FLOOR + 0.2, 1.5], [0.62, 0.08, 0.4]),
       lifeMesh(T, new T.BoxGeometry(3, 0.06, 0.16), steel, [2.15, FLOOR + 0.16, 1.5]),
     );
-    S.label("Teaspoon", [2.6, FLOOR - 0.5, 1.5], 0.55);
-    const count = S.label("", [1.9, 2, 0], 0.8),
-      grownName = S.label("Grown-up", [1.9, 0, -1.6], 0.65);
+    life4Name(S, "Teaspoon", [2.6, FLOOR - 0.5, 1.5], 0.55);
+    const count = life4Name(S, "", [1.9, 2, 0], 1),
+      babyName = life4Name(S, "Baby's stomach", [1.9, 2, 0], 0.6),
+      grownName = life4Name(S, "Grown-up's", [1.9, 0, -1.6], 0.65);
+    life4Lift(S);
     const draw = () => {
       const ml = day <= 3 ? 5 + (day - 1) * 10 : 25 + (day - 3) * 5, // widely quoted estimates: 5 ml on day 1, 25 on day 3, 60 on day 10
         most = Math.round(ml / 5),
@@ -456,15 +476,16 @@ SIMS["newborn-stomach"] = {
       adult.position.set(1.9, FLOOR + SHAPE[1] * R, -1.6);
       grownName.visible = grown;
       grownName.position.y = FLOOR + 2 * SHAPE[1] * R + 0.25;
-      count.position.y = FLOOR + 2 * SHAPE[1] * r + 0.85;
-      count.userData.set(`${spoons} of ${most} spoon${most > 1 ? "s" : ""}`);
+      babyName.position.y = FLOOR + 2 * SHAPE[1] * r + 0.35;
+      count.position.y = babyName.position.y + 0.7;
+      count.userData.set(`${spoons} of ${most} spoon${most > 1 ? "s" : ""} of milk`);
       S.say(
-        `Day ${day} of life: the stomach holds about ${most} teaspoon${most > 1 ? "s" : ""} of milk${day === 1 ? ", and is about as big as a marble" : day === 3 ? ", and is about as big as a ber fruit" : day === 10 ? ", and is about as big as a hen's egg" : ""}. ` +
+        `Day ${day}: the stomach holds about ${most} teaspoon${most > 1 ? "s" : ""}${day === 1 ? ", like a marble" : day === 3 ? ", like a ber" : day === 10 ? ", like a hen's egg" : ""}. ` +
           (spoons >= most
-            ? "Full already! A stomach this small empties fast, so a new baby drinks a little, very often: 8 to 12 feeds in a day and night."
+            ? "Full already! It empties fast, so a baby feeds little and often: 8 to 12 times a day and night."
             : "Add milk and watch.") +
-          (grown ? " Behind is a grown-up's stomach after a full meal: about a litre, which is 200 teaspoons." : "") +
-          " (All drawn at one scale. Sizes are estimates, and babies differ.)",
+          (grown ? " Behind: a grown-up's full stomach, about a litre (200 teaspoons)." : "") +
+          " (One scale; sizes are estimates.)",
       );
     };
     S.slider("Day of life", [1, 10, day, 1], "", (v) => {
@@ -519,14 +540,17 @@ SIMS["spit-cuts-starch"] = {
     let secs = 6,
       spit = true,
       clock = 0;
-    camera.position.set(0, 0.6, 10.6);
+    camera.position.set(0, 0.6, 12.4);
     S.orbit.target.set(0, 0.2, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     scene.add(beads, links);
-    const enzymeName = S.label("Enzyme", [0, 0, 0], 0.6),
-      count = S.label("", [0, -3.45, 0], 0.7);
-    S.label("Starch chain", [0, 3.05, 0], 0.7);
+    const enzymeName = life4Name(S, "Enzyme", [0, 0, 0], 0.6),
+      unitName = life4Name(S, "Starch unit", [0, 0, 0], 0.55),
+      linkName = life4Name(S, "Link", [0, 0, 0], 0.55),
+      count = life4Name(S, "", [2.6, 3.3, 0], 0.8);
+    life4Name(S, "Starch chain", [-2.2, 3.3, 0], 0.7);
+    life4Lift(S);
     const draw = () => {
       const done = spit ? Math.min(BREAKS.length, Math.floor(secs / 3.5)) : 0,
         broken = new Set(BREAKS.slice(0, done)),
@@ -569,18 +593,23 @@ SIMS["spit-cuts-starch"] = {
         e.position.y += 0.12 + 0.06 * Math.sin(clock * 3 + k);
         e.position.z += 0.3;
       });
+      const [ub, uy] = done > 6 ? [now[12], 0.6] : [now[16], -0.6];
+      unitName.position.set(ub.x - 0.2, ub.y + uy, ub.z);
+      linkName.position.set((now[20].x + now[21].x) / 2, now[20].y - 0.55, now[20].z);
       enzymeName.visible = spit;
-      enzymeName.position.copy(enzymes[0].position).y += 1.15;
+      enzymeName.position.copy(enzymes[0].position);
+      enzymeName.position.x += 1.2;
+      enzymeName.position.y += 0.7;
       count.userData.set(done ? `${done + 1} pieces` : "1 long chain");
       S.say(
         (!spit
-          ? "Plain water wets the starch but breaks nothing. The long chains stay tangled, so the paste stays thick."
+          ? "Plain water breaks nothing. The long starch chains stay tangled and the paste stays thick."
           : !done
-            ? "Spit carries enzymes. An enzyme is a molecule whose shape fits the starch chain. The enzyme holds one link and the link breaks."
+            ? "Spit carries enzymes: molecules shaped to fit starch. An enzyme holds one link and the link breaks."
             : done < BREAKS.length
-              ? "The enzyme lets go, unchanged, and moves to another link. Piece by piece the long chain gets shorter."
-              : "Short pieces now, most of them two units long: a sugar called maltose. Short pieces slide past each other, so the paste turns runny, and a chewed chapati tastes a little sweet.") +
-          " (A real starch chain has hundreds or thousands of units.)",
+              ? "The enzyme lets go, unchanged, and finds another link. The chain gets shorter and shorter."
+              : "Short pieces, mostly maltose sugar, slide past each other: runny paste, and a chewed chapati tastes sweet.") +
+          " (Real chains have thousands of units.)",
       );
     };
     body3Clock(S, "Seconds in the mouth", [0, 40, secs, 0.5], " s", 4, (v) => {
@@ -645,16 +674,17 @@ SIMS["winnowing-wind"] = {
       size = new T.Vector3();
     let wind = 4,
       clock = 0;
-    camera.position.set(0.4, 1, 10.4);
-    S.orbit.target.set(0.4, 0, 0);
+    camera.position.set(0.4, 1, 12.6);
+    S.orbit.target.set(0.4, 0.4, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     tray.rotation.z = -0.4;
     scene.add(lifeMesh(T, new T.BoxGeometry(11, 0.12, 3.4), lifeMat(T, 0x6b5a3c), [0.4, FLOOR - 0.06, 0]), tray);
     scene.add(...heaps, ...arrows);
-    S.label("Soop", [X0 - 0.6, TOP + 1, 0], 0.6);
-    const names = [S.label("Grain", [0, 0, 0], 0.65), S.label("Husk", [0, 0, 0], 0.65)],
-      windName = S.label("Wind", [-4.3, 1.95, -0.9], 0.6);
+    life4Name(S, "Soop (tray)", [X0 - 0.6, TOP + 1, 0], 0.6);
+    const names = [life4Name(S, "Grain heap", [0, 0, 0], 0.65), life4Name(S, "Husk heap", [0, 0, 0], 0.65)],
+      windName = life4Name(S, "Wind", [-4.3, 1.95, -0.9], 0.6);
+    life4Lift(S);
     const move = () => {
       const push = wind * 0.25;
       for (const { mesh, bits, size: s } of kinds) {
@@ -675,7 +705,7 @@ SIMS["winnowing-wind"] = {
         h.visible = names[i].visible = h.position.x < 5.4;
         names[i].position.set(h.position.x, FLOOR + (i ? 0.85 : 1.1), 0.6);
       });
-      names[0].userData.set(wind < 0.5 ? "Mixed heap" : "Grain");
+      names[0].userData.set(wind < 0.5 ? "Mixed heap" : "Grain heap");
       if (wind < 0.5) names[1].visible = false;
       else if (wind < 1.5) names[1].position.y += 0.6;
       arrows.forEach((a) => ((a.visible = wind > 0), a.setLength(0.4 + push * 0.9, 0.35, 0.25)));
@@ -683,11 +713,11 @@ SIMS["winnowing-wind"] = {
       move();
       S.say(
         wind < 0.5
-          ? "No wind. Grain and husk fall straight down together into one mixed heap. Nothing is sorted."
+          ? "No wind: grain and husk fall straight down into one mixed heap. Nothing is sorted."
           : (heaps[1].visible
-              ? "The same wind blows on both. The husk is light and wide, so the air carries the husk sideways. The grain is heavy for its size and drops almost straight down."
-              : "A strong wind carries the husk right out of the picture. The grain lands a little further along, still in one heap.") +
-              " Farmers toss the grain from a tray called a soop (muram in Tamil) and let the breeze do the sorting.",
+              ? "The same wind blows on both. Light, wide husk drifts far sideways; heavy grain drops almost straight down."
+              : "A strong wind blows the husk out of the picture. The grain lands a little further on, in one heap.") +
+              " Farmers toss grain from a soop (muram in Tamil).",
       );
     };
     S.slider("Wind: still to strong", [0, 10, wind, 0.5], "", (v) => {
@@ -733,8 +763,10 @@ SIMS["dose-by-dose"] = {
         [-3.75, -0.65, 0.3],
       ),
     );
-    S.label("In the blood", [-3.75, 0.85, 0.3], 0.6);
-    const verdict = S.label("", [-3.75, -2.1, 0.3], 0.65);
+    life4Name(S, "Blood in a glass", [-3.75, 0.85, 0.3], 0.6);
+    life4Name(S, "Medicine level", [1.3, 2.8, 0], 0.6);
+    const verdict = life4Name(S, "", [-3.75, -2.1, 0.3], 0.65);
+    life4Lift(S);
     // how much medicine is in the blood at hour t: every dose adds 1, and each dose halves every HALF hours
     const level = (t) => {
       let sum = 0;
@@ -781,6 +813,21 @@ SIMS["dose-by-dose"] = {
       g.beginPath();
       g.arc(x(now), y(lvl), 9, 0, 7);
       g.fill();
+      g.font = "600 24px sans-serif";
+      g.textAlign = x(now) > W / 2 ? "right" : "left";
+      g.textBaseline = "top";
+      g.fillText("Now", x(now) + (x(now) > W / 2 ? -8 : 8), 44);
+      g.fillStyle = "#9fd3ff";
+      g.textAlign = "left";
+      g.fillText("▲ = a dose", L + 6, 12);
+      for (let t = 0; t <= SPAN; t += gap) {
+        if (missed && t === 2 * gap) continue;
+        g.beginPath();
+        g.moveTo(x(t) - 7, B - 2);
+        g.lineTo(x(t) + 7, B - 2);
+        g.lineTo(x(t), B - 16);
+        g.fill();
+      }
       board.done();
       tea.material.color.copy(CLEAR).lerp(STRONG, Math.min(1, lvl / 2.4));
       verdict.userData.set(lvl > HIGH ? "Too much" : lvl < LOW ? "Too little" : "Helps");
@@ -789,14 +836,14 @@ SIMS["dose-by-dose"] = {
         most = 0;
       for (let t = 24; t <= SPAN; t += 0.1) (least = Math.min(least, level(t))), (most = Math.max(most, level(t)));
       S.say(
-        `A dose every ${gap} hours. ` +
+        `A dose every ${gap} hours (each jump up). ` +
           (most > HIGH
-            ? "Each new dose lands before the last has left, so the medicine piles up, past the safe level."
+            ? "New doses land before the last has gone, so medicine piles up past the safe level."
             : least < LOW
-              ? "Between doses the level sinks too low to help, for hours at a time."
-              : "The level goes up and down but stays in the band that helps, day and night.") +
-          (missed ? " One missed dose leaves a gap where the level is too low." : "") +
-          " The body clears medicine all the time: the liver changes it and the kidneys take it out. Here half is gone every 4 hours. Real medicines differ, so the label gives the amount and the times. (Pretend medicine. The glass is a model of the blood.)",
+              ? "Between doses the level sinks too low to help."
+              : "The level rises and falls but stays in the band that helps.") +
+          (missed ? " The missed dose leaves a gap." : "") +
+          " Liver and kidneys clear it: here half goes every 4 hours. (Pretend medicine.)",
       );
     };
     body3Clock(S, "Hours", [0, SPAN, now, 0.25], " h", 4, (v) => {
@@ -843,7 +890,6 @@ SIMS["sugar-and-insulin"] = {
         );
         return hinge;
       }),
-      panel = mechText(S, [0, 0, 0], 0.017, 2, true),
       m = new T.Matrix4(),
       at = new T.Vector3(),
       q = new T.Quaternion(),
@@ -853,8 +899,8 @@ SIMS["sugar-and-insulin"] = {
       answer = 100,
       moving = false,
       clock = 0;
-    camera.position.set(0, 0.3, 10.6);
-    S.orbit.target.set(0, -0.1, 0);
+    camera.position.set(0, 0.3, 12.6);
+    S.orbit.target.set(0, 0.1, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     scene.add(
@@ -863,9 +909,17 @@ SIMS["sugar-and-insulin"] = {
       glucose,
       insulin,
     );
-    S.label("Blood", [-3.9, 0.75, 0.6], 0.6);
-    S.label("Muscle cell", [0, -3.15, 0.8], 0.6);
-    S.label("Door", [doorX(5) - 0.1, 0.3, 0.5], 0.55);
+    life4Name(S, "Blood", [3.7, 3.1, 0.6], 0.6);
+    life4Name(S, "Muscle cell", [2.6, -0.95, 0.8], 0.6);
+    life4Name(S, "Door", [doorX(5) - 0.1, 0.35, 0.5], 0.55);
+    life4Name(S, "Insulin spot", [doorX(0) + 0.1, -0.75, 0.5], 0.55);
+    const sugarAt = [0, 1, 2, 3, 4].reduce(
+        (a, i) => (Math.abs(inBlood[i].x - 0.5) < Math.abs(inBlood[a].x - 0.5) ? i : a),
+        0,
+      ),
+      sugarName = life4Name(S, "Glucose", [0, 0, 0], 0.55),
+      insulinName = life4Name(S, "Insulin", [0, 0, 0], 0.55);
+    life4Lift(S);
     const draw = () => {
       // the meal's glucose comes into the blood during the first hour; insulin follows the rise; open doors let glucose in
       let G = 5,
@@ -896,14 +950,16 @@ SIMS["sugar-and-insulin"] = {
         insulin.setMatrixAt(i, m.compose(at, FLIP, size.setScalar(i < sent ? 1 : 0)));
       }
       glucose.instanceMatrix.needsUpdate = insulin.instanceMatrix.needsUpdate = true;
+      sugarName.position.set(inBlood[sugarAt].x, inBlood[sugarAt].y + 0.4, 0.6);
+      insulinName.visible = sent > 0;
+      insulinName.position.set(inBlood[MEAL + 5].x, inBlood[MEAL + 5].y + 0.45, 0.6);
       doors.forEach((d, i) => (d.rotation.z = i < nOpen ? 1.35 : 0));
-      panel.set([`Glucose in the blood: ${blood}`, `Insulin sent: ${sent}`]);
       S.say(
         (answer >= 70
-          ? "A meal pours glucose (the pale balls) into the blood. The pancreas answers with insulin (blue). Insulin lands on the cell and signals: open the doors. Glucose goes in, and in about two hours the blood is back to where it began."
-          : "Here the cells answer insulin weakly. The pancreas sends more and more insulin, yet few doors open, and glucose stays high for hours. When this goes on for years it is type 2 diabetes. Many things lead to it, and blame helps no one.") +
-          (moving ? " A working muscle opens some doors even without insulin: one reason moving helps." : "") +
-          " (Simplified: a real cell has many thousands of doors.)",
+          ? "A meal floods the blood with glucose (pale balls). Insulin (blue) lands on the cell and opens its doors, so glucose goes in."
+          : "The cells answer insulin weakly: much insulin, few open doors, glucose stays high. Over years this is type 2 diabetes; blame helps no one.") +
+          (moving ? " A working muscle opens doors alone." : "") +
+          ` Now: ${blood} glucose in the blood, ${sent} insulin sent. (Real cells have thousands of doors.)`,
       );
     };
     body3Clock(S, "Hours after a meal", [0, 4, hours, 0.05], " h", 0.25, (v) => {
@@ -957,8 +1013,8 @@ SIMS["settling-bottle"] = {
       col = new T.Color();
     let kind = "Rava",
       secs = 3;
-    camera.position.set(1, 1, 10.2);
-    S.orbit.target.set(1, 0.1, 0);
+    camera.position.set(1, 1, 12.2);
+    S.orbit.target.set(1, 0.5, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     scene.add(
@@ -977,7 +1033,12 @@ SIMS["settling-bottle"] = {
       ),
       lifeMesh(T, new T.CylinderGeometry(0.55, 0.55, 0.35, 24), lifeMat(T, 0xff7a59), [0, 2.9, 0]),
     );
-    const breathName = S.label("", [3.2, -1.3, 0], 0.65);
+    const breathName = life4Name(S, "", [3.2, -0.9, 0], 0.65),
+      bitsName = life4Name(S, "", [-2.6, BASE + 0.6, 0], 0.65);
+    life4Name(S, "Water bottle", [-2.6, 1, 0], 0.6);
+    life4Name(S, "Cap", [1.1, 2.9, 0], 0.6);
+    life4Name(S, "Breathing ball", [3.2, 1.7, 0], 0.55);
+    life4Lift(S);
     const draw = () => {
       const { fall, colour, size: s } = KINDS[kind],
         swirled = 3 * (1 - Math.exp(-secs / 3)), // the swirl dies away in the first few seconds
@@ -995,13 +1056,14 @@ SIMS["settling-bottle"] = {
       bits.instanceMatrix.needsUpdate = bits.instanceColor.needsUpdate = true;
       breath.scale.setScalar(0.55 + 0.4 * (inward ? part : 1 - part));
       breathName.userData.set(inward ? "Breathe in…" : "Breathe out…");
+      bitsName.userData.set(kind === "Glitter" ? "Glitter bits" : `${kind} bits`);
       S.say(
         (secs < 2
-          ? "Shaken! Everything swirls, the way a big feeling swirls inside you. Hold the bottle still and breathe slowly with the blue ball."
+          ? "Shaken! Everything swirls, like a big feeling. Hold the bottle still and breathe slowly with the blue ball."
           : !settled
-            ? "Slowly the bits sink. Nobody pushes them down. Keeping still and waiting is enough."
-            : "Settled. The bits are all still there, resting at the bottom, and the water is clear. A big feeling is real too, and given time it settles.") +
-          " The bottle does not fix what upset you. If a big feeling stays, tell a grown-up you trust.",
+            ? "Slowly the bits sink. Nobody pushes them: keeping still and waiting is enough."
+            : "Settled: the bits rest at the bottom and the water is clear. A big feeling settles too, given time.") +
+          " If a big feeling stays, tell a grown-up you trust.",
       );
     };
     const clock = body3Clock(S, "Seconds since the shake", [0, 60, secs, 0.5], " s", 1, (v) => {
@@ -1040,20 +1102,23 @@ SIMS["same-spoon-two-pots"] = {
         return g;
       },
       pots = [pot(-3.6), pot(1.2)],
-      names = [S.label("", [0, 0, 0], 0.7), S.label("", [0, 0, 0], 0.7)],
+      names = [life4Name(S, "", [0, 0, 0], 0.9), life4Name(S, "", [0, 0, 0], 0.9)],
+      potNames = [life4Name(S, "Tumbler", [0, 0, 0], 0.7), life4Name(S, "Big pot", [0, 0, 0], 0.7)],
       PLAIN = new T.Color(0xcfeaff),
       DEEP = new T.Color(0x5b2a9e);
     let spoons = 1,
       litres = 15,
       numbers = false;
-    camera.position.set(0, 0.8, 10.4);
+    camera.position.set(0, 0.8, 11.4);
     S.orbit.target.set(0, 0, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     scene.add(lifeMesh(T, new T.BoxGeometry(10.5, 0.12, 5), lifeMat(T, 0x33405e), [0, FLOOR - 0.06, 0]));
+    life4Name(S, "Dark = salty", [-3.6, 2.9, 0], 0.7);
+    life4Lift(S);
     const draw = () => {
       [SMALL, litres].forEach((v, i) => {
-        const k = Math.cbrt(v / SMALL),
+        const k = 0.7 * Math.cbrt(v / SMALL),
           each = spoons / v, // spoons in every litre
           word = !spoons
             ? "Plain water"
@@ -1067,13 +1132,14 @@ SIMS["same-spoon-two-pots"] = {
         pots[i].scale.setScalar(k);
         pots[i].userData.water.material.color.copy(PLAIN).lerp(DEEP, 1 - Math.exp(-each / 5));
         names[i].position.set(pots[i].position.x, FLOOR + 1.15 * k + 0.45, 0);
+        potNames[i].position.set(pots[i].position.x, FLOOR + 1.15 * k + 1.2, 0);
         names[i].userData.set(numbers && spoons ? `${+each.toFixed(1)} a litre` : word);
       });
       S.say(
         (!spoons
           ? "Two pots of plain water. Add salt: the same number of spoons goes into each."
-          : `The same ${spoons > 1 ? spoons + " spoons" : "spoon"} of salt in each. In the small tumbler the water is strong. In the big pot the salt spreads through much more water and is ${litres > 4 ? "hardly noticed" : "weaker"}. (Darker colour stands for stronger. Real salt water stays clear.)${numbers ? " The numbers are spoons in each litre." : ""}`) +
-          " A dose spreads through a body in the same way, so a dose that suits a grown-up is far too much for a small child. But a child is not just a small grown-up, so a doctor works out the dose. Never taste or test a medicine yourself.",
+          : `${spoons > 1 ? spoons + " spoons" : "One spoon"} of salt in each. The tumbler is strong; the big pot spreads it through more water and is ${litres > 4 ? "hardly salty" : "weaker"}.${numbers ? " Numbers: spoons in each litre." : ""}`) +
+          " A doctor works out a child's dose the same way. Never test medicine. (Colour is pretend.)",
       );
     };
     S.slider("Spoons of salt in each", [0, 6, spoons, 1], "", (v) => {
@@ -1115,15 +1181,18 @@ SIMS["thin-edge-dough"] = {
     let mm = 12,
       force = 1.5,
       numbers = false;
-    camera.position.set(1.8, 1.6, 10);
-    S.orbit.target.set(0, -0.3, 0);
+    camera.position.set(1.8, 1.6, 12);
+    S.orbit.target.set(0, -0.2, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
     scene.add(dough, bar, push, ...felt);
     scene.add(lifeMesh(T, new T.BoxGeometry(9, 0.14, 3.6), lifeMat(T, 0x6b5a3c), [0, TOP - THICK - 0.07, 0]));
-    S.label("Dough", [-3, TOP - THICK / 2, DEEP / 2 + 0.1], 0.65);
-    const pushName = S.label("The push", [0, 0, 0], 0.6),
-      feltName = S.label("", [0, TOP - THICK - 0.7, DEEP / 2 + 0.2], 0.75);
+    life4Name(S, "Dough", [-3, TOP - THICK + 0.4, DEEP / 2 + 0.1], 0.65);
+    life4Name(S, "Table", [3.6, TOP - THICK - 0.4, DEEP / 2 + 0.2], 0.6);
+    const pushName = life4Name(S, "The push", [0, 0, 0], 0.6),
+      feltName = life4Name(S, "", [1.4, TOP - THICK + 0.4, DEEP / 2 + 0.2], 1);
+    life4Name(S, "Edge (blade)", [-3, 1.1, 0.5], 0.6);
+    life4Lift(S);
     const draw = () => {
       const w = mm / 10,
         dent = Math.min(THICK - 0.15, (2.4 * force) / mm),
@@ -1154,16 +1223,16 @@ SIMS["thin-edge-dough"] = {
         a.setLength(0.12 + each, Math.min(0.16, 0.08 + each / 3), 0.14);
       });
       feltName.userData.set(
-        numbers ? `×${+(30 / mm).toFixed(1)} on each bit` : mm <= 4 ? "Huge push here" : "Push spread out",
+        numbers ? `×${+(30 / mm).toFixed(1)} on each bit` : mm <= 4 ? "Huge push on bits" : "Small push on bits",
       );
       S.say(
         (through
-          ? "Cut through! The push is no bigger. A thin edge puts all of it on a tiny strip, so each bit of dough there feels a huge push and gives way."
+          ? "Cut through! The push is the same, but a thin edge puts it all on a tiny strip, so the dough there gives way."
           : mm > 15
-            ? "A wide edge spreads the push over a lot of dough. Each bit feels only a small push, so the dent is shallow."
-            : "Make the edge thinner. The same push lands on less dough, so each bit feels more, and the dent gets deeper.") +
-          " That is the secret of every knife, needle and tooth. It is also why your hand goes on the handle." +
-          (numbers ? " (The number compares each bit's push with a 30 mm edge.)" : ""),
+            ? "A wide edge spreads the push over lots of dough. Each bit feels little, so the dent is shallow."
+            : "Make the edge thinner: the same push lands on less dough, each bit feels more, and the dent deepens.") +
+          " That is the secret of every knife, needle and tooth." +
+          (numbers ? " (Number: each bit's push compared with a 30 mm edge.)" : ""),
       );
     };
     S.slider("Edge width", [1, 30, mm, 1], " mm", (v) => {
@@ -1217,8 +1286,8 @@ SIMS["two-point-touch"] = {
             return g;
           });
         scene.add(lifeMesh(T, new T.BoxGeometry(9.8, 0.5, 2.6), lifeMat(T, skin.colour), [0, skin.y, 0]), dots);
-        S.label(skin.name, [-2.9, skin.y - 0.62, 1.3], 0.6);
-        return { ...skin, spots, dots, patches, pencils, feels: S.label("", [2.9, skin.y - 0.62, 1.3], 0.65) };
+        life4Name(S, skin.name, [-3.4, skin.y - 0.62, 1.3], 0.6);
+        return { ...skin, spots, dots, patches, pencils, feels: life4Name(S, "", [3.4, skin.y - 0.62, 1.3], 0.7) };
       }),
       m = new T.Matrix4(),
       at = new T.Vector3(),
@@ -1227,10 +1296,14 @@ SIMS["two-point-touch"] = {
       DIM = new T.Color(0x7a4a3a),
       LIT = new T.Color(0xffe27a);
     let mm = 10;
-    camera.position.set(0, 4.6, 11.2);
+    camera.position.set(0, 4.6, 13);
     S.orbit.target.set(0, -0.2, 0);
     S.orbit.minDistance = 7;
     S.orbit.maxDistance = 17;
+    life4Name(S, "Pencil points", [-3.4, skins[0].y + 2.6, 0], 0.6);
+    life4Name(S, "Pressed sensor", [3.4, skins[0].y + 0.9, 0.5], 0.55);
+    life4Name(S, "Sensor's patch", [-0.1, skins[1].y - 0.62, 1.3], 0.55);
+    life4Lift(S);
     const draw = () => {
       for (const skin of skins) {
         // each point presses the sensor nearest to it
@@ -1249,7 +1322,7 @@ SIMS["two-point-touch"] = {
         skin.feels.userData.set(two ? "Feels like TWO" : "Feels like ONE");
       }
       S.say(
-        `Two pencil points, ${mm} mm apart, touch both skins. The dots are touch sensors. On a fingertip they are crowded, about 3 mm apart${mm >= 3 ? ", so the points press different sensors and you feel two" : ", but these points are so close that they press the same one"}. On the back they are about 4 cm apart${mm >= 40 ? ", and now the points reach two of them" : ", so both points fall in one sensor's patch and you feel one"}. (Simplified: real sensors overlap, and the brain does the telling apart. Only you can feel a touch from the inside.)`,
+        `Two pencil points, ${mm} mm apart. Dots are touch sensors, bright when pressed. Fingertip (3 mm apart): ${mm >= 3 ? "two pressed" : "one pressed"}. Back (4 cm apart): ${mm >= 40 ? "two pressed" : "just one"}. (Simplified.)`,
       );
     };
     S.slider("Gap between the points", [1, 60, mm, 1], " mm", (v) => {
@@ -1295,7 +1368,7 @@ SIMS["read-through-pore"] = {
       });
     let passed = 5,
       noisy = false;
-    camera.position.set(0, 0.6, 10.4);
+    camera.position.set(0, 0.6, 12.4);
     S.orbit.target.set(0, 0.1, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
@@ -1313,9 +1386,12 @@ SIMS["read-through-pore"] = {
       ),
       lifeMesh(T, new T.CylinderGeometry(0.035, 0.035, 7.4, 6), lifeMat(T, 0xd0d6e0), [X, 0, 0]),
     );
-    S.label("DNA strand", [X, 3.45, 0], 0.6);
-    S.label("Pore", [X + 1.25, 0.6, 0.8], 0.6);
-    S.label("Electric current", [1.9, 2.65, 0], 0.65);
+    life4Name(S, "DNA strand", [X + 1.5, 3.2, 0], 0.6);
+    life4Name(S, "Pore (hole)", [X - 1.5, 0.6, 0.8], 0.6);
+    life4Name(S, "Membrane", [X - 1.5, -0.7, 0.8], 0.6);
+    life4Name(S, "DNA letters", [X - 1.4, 1.7, 0.8], 0.6);
+    life4Name(S, "Electric current", [1.9, 2.95, 0], 0.65);
+    life4Lift(S);
     const draw = () => {
       const { g, W, H } = board,
         L = 46,
@@ -1356,13 +1432,13 @@ SIMS["read-through-pore"] = {
       g.fillStyle = "#fff";
       g.textAlign = "left";
       g.fillText(`Read: ${DNA.slice(0, Math.floor(passed))}`, 14, H - 30);
+      g.font = "600 28px sans-serif";
+      g.fillStyle = "#fff";
+      g.fillText("White line = current", L + 6, 6);
       board.done();
       S.say(
-        "One strand of DNA is pulled through a tiny hole in a protein, a nanopore. A small electric current flows through the hole. Each letter blocks the current by a different amount while passing, and a computer turns the steps back into letters. " +
-          (noisy
-            ? "Real signals wobble like this, and several letters sit in the hole at once, so the computer still makes some mistakes."
-            : "(Tidy here so you can see the steps. Real signals are noisy.)") +
-          " A reader like this can be as small as a chocolate bar.",
+        "DNA is pulled through a tiny hole in a protein, a nanopore. Each letter blocks the electric current by a different amount, and a computer turns the steps into letters. " +
+          (noisy ? "Real signals wobble, so some mistakes happen." : "(Tidy here; real signals are noisy.)"),
       );
     };
     body3Clock(S, "Letters through the pore", [0, DNA.length, passed, 0.05], "", 1.2, (v) => {
@@ -1398,7 +1474,7 @@ SIMS["body-remembers"] = {
     let day = 2,
       vaccine = false,
       clock = 0;
-    camera.position.set(0, 0.5, 10.6);
+    camera.position.set(0, 0.5, 12.6);
     S.orbit.target.set(0, 0.1, 0);
     S.orbit.minDistance = 6;
     S.orbit.maxDistance = 16;
@@ -1410,9 +1486,10 @@ SIMS["body-remembers"] = {
       lifeMesh(T, germs.geometry, germs.material, [-4.75, 3, 0]),
       lifeMesh(T, cells.geometry, cells.material, [-2.75, 3, 0], [0.8, 0.8, 0.8]),
     );
-    S.label("Germs", [-3.95, 3, 0], 0.6);
-    S.label("Defenders", [-1.6, 3, 0], 0.6);
-    const memoryName = S.label("Memory cell", [0, 0, 0], 0.55);
+    life4Name(S, "Germs", [-3.95, 3, 0], 0.6);
+    life4Name(S, "Defenders", [-1.6, 3, 0], 0.6);
+    const memoryName = life4Name(S, "Memory cell", [0, 0, 0], 0.55);
+    life4Lift(S);
     // a model of one illness: how many germs, and how many defenders who fit this germ, on each day
     const germCount = (t, v) => (v ? 12 * Math.exp(-(((t - 1.5) / 1) ** 2)) : 100 * Math.exp(-(((t - 6) / 2.2) ** 2))),
       ready = (t, v) => 1 / (1 + Math.exp(-(t - (v ? 1.2 : 6.5)) / (v ? 0.4 : 0.9))),
@@ -1442,7 +1519,7 @@ SIMS["body-remembers"] = {
       });
       germs.instanceMatrix.needsUpdate = cells.instanceMatrix.needsUpdate = rings.instanceMatrix.needsUpdate = true;
       memoryName.visible = memory;
-      memoryName.position.set(cellAt[0].x, cellAt[0].y + 0.62, cellAt[0].z);
+      memoryName.position.set(cellAt[0].x, cellAt[0].y - 0.65, cellAt[0].z);
       g.clearRect(0, 0, W, H);
       g.fillStyle = "rgba(8,14,32,.85)";
       g.fillRect(0, 0, W, H);
@@ -1451,6 +1528,11 @@ SIMS["body-remembers"] = {
       g.fillStyle = "#fff";
       g.textAlign = "left";
       g.fillText("How many germs", L + 6, 10);
+      g.textAlign = "right";
+      g.fillStyle = "#cfd6e4";
+      g.fillText(vaccine ? "dashed: no vaccine" : "dashed: vaccinated", W - 12, 10);
+      g.fillStyle = "#fff";
+      g.textAlign = "left";
       g.textAlign = "center";
       for (let t = 0; t <= SPAN; t += 7) g.fillText(t === SPAN ? "day 14" : t, Math.min(x(t), W - 50), B + 8);
       g.strokeStyle = "#ffd54a";
@@ -1480,20 +1562,23 @@ SIMS["body-remembers"] = {
       g.moveTo(x(day), 40);
       g.lineTo(x(day), B);
       g.stroke();
+      g.textAlign = x(day) > W / 2 ? "right" : "left";
+      g.textBaseline = "top";
+      g.fillText(`Day ${Math.round(day)}`, x(day) + (x(day) > W / 2 ? -6 : 6), 40);
       board.done();
       S.say(
         (vaccine
           ? day < 1
-            ? "A vaccine, given earlier, showed the body a harmless piece of this germ. Memory cells (gold rings) were made then, with no illness. Now the real germ arrives."
+            ? "A vaccine earlier showed the body a harmless piece of this germ, making memory cells (gold rings) with no illness. Now the real germ arrives."
             : day < 4
-              ? "The memory cells know this germ at once. Within hours they multiply, and the germs never become many."
+              ? "The memory cells know this germ at once and multiply within hours, so the germs never become many."
               : "Stopped early. The person may not feel ill at all, and the memory cells stay on."
           : day < 3
-            ? "A new germ arrives. No defender cell has met this germ before. The germs multiply while the defence searches for cells who fit."
+            ? "A new germ arrives. No defender has met it yet, so the germs multiply while the defence searches for cells who fit."
             : day < 8.5
-              ? "It takes days to make enough defenders who fit. Meanwhile the germs are many, and the person feels ill."
-              : "The defenders win. Most of them then die away, but a few stay for years as memory cells (gold rings), ready for next time.") +
-          " (A model. Real germs and vaccines differ, and some protection fades with time.)",
+              ? "It takes days to make enough defenders who fit. Meanwhile the germs are many and the person feels ill."
+              : "The defenders win. Most die away, but a few stay for years as memory cells (gold rings).") +
+          " (A model; real germs and vaccines differ.)",
       );
     };
     body3Clock(S, "Days since the germ arrived", [0, SPAN, day, 0.1], "", 1, (v) => {
