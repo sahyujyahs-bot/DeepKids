@@ -436,10 +436,16 @@ function intSuggest() {
     .slice(0, 4)
     .map((x) => x[0]);
 }
-// one big why question that fits what they like (an interest, or a book or game at home); the same one stays all day
+// one big why question made for one of their interests (its "for"), at any level; one the family typed, or a book or game at
+// home, is found by its words. The same one stays all day
 function uwWhy(day = dayNo) {
-  const words = likesNow().flatMap((x) => searchWords(x.t)),
-    L = whyAll().filter((x) => !triedOut("why:" + x.n) && words.some((w) => wordIn(x.q.toLowerCase(), w))),
+  const mine = likesNow().map((x) => x.t),
+    words = mine.filter((t) => !DATA.interests?.[t]).flatMap(searchWords),
+    L = whyAll().filter(
+      (x) =>
+        !triedOut("why:" + x.n) &&
+        (x.for.some((t) => mine.includes(t)) || words.some((w) => wordIn(x.q.toLowerCase(), w))),
+    ),
     n = uwStay(
       "why",
       day,

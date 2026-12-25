@@ -1,5 +1,5 @@
 /* Things to make and trivia come at the child's level first, then the nearest, and say so when they are higher; every one is
-   tagged with an interest. Lenses go by interest alone: the same ones at every level, and only those made for that interest. */
+   tagged with an interest. Lenses and why questions go by interest alone: the same ones at every level, and only those made for that interest. */
 const URL = process.argv[2] || "http://127.0.0.1:8777/app.html";
 const { chromium } = require("playwright");
 (async () => {
@@ -53,6 +53,9 @@ const { chromium } = require("playwright");
           if (!L) out.push(n + " has no lens");
           if (lensMine().some((x) => !x.for.includes(n))) out.push(`${n}: a lens not made for them: ${L}`);
           if ((lenses[n] ??= L) !== L) out.push(`${n}: the lenses change with the level`);
+          const q = whyAll().find((x) => x.n === +(uwWhy().match(/data-n="(\d+)"/) || [])[1]);
+          if (q ? !q.for.includes(n) : whyAll().some((x) => x.for.includes(n)))
+            out.push(`${n}: the why question is ${q ? q.q : "missing"}`);
           const t = uwTrivia(),
             tl = t && +t.match(/Trivia · Level (\d)/)[1];
           if (t && wrongTag(t, tl > lv)) out.push(`level ${lv}, ${n}: wrong tag on trivia`);

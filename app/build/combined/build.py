@@ -431,7 +431,9 @@ for J in data['journeys']:
     assert moments, f"journey {J['id']} links to no unit"
     data['lenses'].append({'k': J['id'], 'name': J['name'], 'about': J['about'], 'for': J['for'], 'match': J['match'], 'moments': moments})
 # the "How and why" questions of the public pages (app/content/seo/howandwhy.json): each is answered by one explanation of one unit
-data['why'] = [{'n': x['n'], 'q': x['q'], 'u': x['unit'], 'c': x['concept']} for x in json.load(open(os.path.join(APP, 'content', 'seo', 'howandwhy.json')))]
+# and "for" names the interests it suits
+data['why'] = [{'n': x['n'], 'q': x['q'], 'u': x['unit'], 'c': x['concept'], 'for': x['for']} for x in json.load(open(os.path.join(APP, 'content', 'seo', 'howandwhy.json')))]
+for x in data['why']: assert x['for'] and all(i in data['interests'] for i in x['for']), f"why question {x['n']}: 'for' must name interests from interests.json"
 # good pages on other websites (app/content/web_picks.json), matched to lesson lines; a pick with no lesson in the app is dropped
 lines = {k.rsplit('.L', 1)[0] for k in data['units']}
 cfg = json.load(open(os.path.join(APP, 'content', 'web_picks.json')))

@@ -1,6 +1,6 @@
 /* Big why questions: the questions children ask (the public "How and why" pages), each answered by one explanation of one
    unit, in the unit's own words, with the different views side by side. They sit in Streams and in Library next to Lens, and
-   come up in every search. DATA.why is [{ n, q, u (the unit), c (the explanation's name) }]. */
+   come up in every search. DATA.why is [{ n, q, u (the unit), c (the explanation's name), for (the interests it suits) }]. */
 const whyAll = () => DATA.why || [];
 const WHYCARD = {
   name: "Big why questions",
