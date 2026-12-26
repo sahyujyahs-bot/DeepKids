@@ -39,6 +39,11 @@ const fresh = () => ({
   hideHow: false,
   updatedAt: 0,
 });
+// a saved family; what it lacks (from an older version, or lost) is as in a new one
+const familyFrom = (saved) => ({
+  ...fresh(),
+  ...Object.fromEntries(Object.entries(saved || {}).filter(([, v]) => v != null)),
+});
 let S = fresh(),
   store = null,
   saving = Promise.resolve(),

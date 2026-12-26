@@ -89,13 +89,17 @@ const navSnap = () => ({
   sy: sheet.open ? sheet.scrollTop : 0,
 });
 let navHist = [],
-  navRestoring = false;
+  navRestoring = false,
+  navGoing = false; // a step back was asked of the browser and has not come yet
+// the browser's place in its own history, counted from the first screen; each step kept here knows its place (at)
+const navPlace = () => +history.state?.dk || 0;
 function navPush() {
   if (navRestoring) return;
-  navHist.push(navSnap());
+  const at = navPlace() + 1;
+  navHist.push({ ...navSnap(), at });
   if (navHist.length > 40) navHist.shift();
   try {
-    history.pushState({ dk: navHist.length }, "");
+    history.pushState({ dk: at }, "");
   } catch (e) {}
   updBack();
 }
@@ -137,9 +141,16 @@ function navBack() {
   navRestoring = false;
   updBack();
 }
-// the browser's Back button: during a new family's set-up it offers the way back to the welcome screen
+// the browser moved, by its own buttons or by navStep: the screen goes back to the same place, however many steps that is, and
+// stays when it is there already. During a new family's set-up, Back offers the way to the welcome screen
 function onPopState() {
-  if (!ob || S.setup) return navBack();
+  navGoing = false;
+  if (!ob || S.setup) {
+    const place = navPlace();
+    while (navHist.at(-2)?.at > place) navHist.pop();
+    if (navHist.at(-1)?.at > place) navBack();
+    return;
+  }
   if (!obLeave()) history.pushState({ dk: "ob" }, "");
 }
 // the Today home screen is the one place with nothing to go back to
@@ -171,13 +182,21 @@ function goBack() {
   navStep(1);
 }
 // takes the browser back as many steps, and its popstate brings the screen back; a browser that gives no step gets it here.
-// (Something opened in between has put a new step on top, and must not be closed)
+// (Something opened in between has put a new step on top, and must not be closed.) A second tap before the first has been
+// answered is the same tap, not one more step, which could leave the app
 function navStep(steps) {
+  if (navGoing) return;
   const last = navHist.at(-1);
+  navGoing = true;
   try {
     history.go(-steps);
-    setTimeout(() => navHist.at(-1) === last && navBack(), 250);
+    setTimeout(() => {
+      if (!navGoing) return;
+      navGoing = false;
+      if (navHist.at(-1) === last) navBack();
+    }, 250);
   } catch (e) {
+    navGoing = false;
     navBack();
   }
 }

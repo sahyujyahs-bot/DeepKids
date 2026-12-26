@@ -67,58 +67,91 @@ function addInterest(t) {
   intQueue(x);
   return x;
 }
-// the interest's topics not yet in the plan go in, spread through it (intLeads)
+// the interest's topics not yet in the plan go in, spread through it (intLeads). `put` keeps which chapter each topic tag
+// brought into the plan (none if it was there already), as another board or class has another chapter for it
 function intQueue(x) {
+  const own = familyExtras();
   const L = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
     msg = qLinked(
       L.map((l) => lifeTarget(l.k).u),
       true,
     );
   x.queued = [...x.queued, ...L.map((l) => l.k)];
+  intPut(x, own);
   return L.length ? msg : "";
 }
-// takes an interest's lessons out of the plan: those not begun, and not there for another interest, something they did, a goal
-// or because the family chose them
+// the lessons added to the plan by the family, not by an interest
+function familyExtras() {
+  const put = new Set(intSt().flatMap((x) => Object.values(x.put || {})));
+  return new Set(
+    Object.values(S.extra || {})
+      .flat()
+      .filter((k) => !put.has(k)),
+  );
+}
+function intPut(x, own) {
+  const extra = Object.values(S.extra || {}).flat();
+  x.queued.forEach((k) => {
+    const { u, tag } = lifeTarget(k);
+    if (tag) x.put = { ...x.put, [k]: u && extra.includes(u.k) && !own.has(u.k) ? u.k : "" }; // "": nothing to put in
+  });
+}
+// takes an interest's lessons (`ks`: its units, and the chapters it put in) out of the plan: those not begun, and not there
+// for another interest, something they did, a goal or because the family chose them
 function intUnqueue(ks) {
   const keep = new Set([
-      ...[...intSt(), ...lifeSt()].flatMap((y) => y.queued || []),
+      ...[...intSt(), ...lifeSt()].flatMap((y) => (y.queued || []).map((k) => lifeTarget(k).u?.k)),
       ...(S.goals?.learn?.ks || []),
       ...(S.chosen || []),
     ]),
-    gone = new Set(ks.map((k) => lifeTarget(k).u?.k).filter((k) => k && !keep.has(k) && statusOf(k) === "none")),
+    gone = new Set(ks.filter((k) => !keep.has(k) && statusOf(k) === "none")),
     out = (o) => Object.fromEntries(Object.entries(o || {}).map(([s, L]) => [s, L.filter((k) => !gone.has(k))]));
   S.next = out(S.next);
   S.extra = out(S.extra);
 }
 function dropInterest(x) {
   S.interests = intSt().filter((y) => y !== x);
-  intUnqueue(x.queued);
+  intUnqueue([...x.queued, ...Object.values(x.put || {})]);
 }
-// when units are written or the child's level changes, each interest's links are found again: new ones go into Up next ahead of
-// the usual spread, and those that no longer fit leave it. The first time, only interests the family already queued are filled in
+// when units are written or the child's track or level changes, each interest's links are found again: new ones go into Up next
+// ahead of the usual spread, and those that no longer fit leave it. The first time, only interests the family already queued are filled in
 function intSync() {
-  const stamp = [Object.keys(DATA.units || {}).length, DATA.items.length, S?.levels?.sci || 3].join(":");
-  if (!S?.setup || S.intStamp === stamp) return;
+  if (!S?.setup) return;
+  const stamp = [Object.keys(DATA.units || {}).length, DATA.items.length, trackKey(), JSON.stringify(S.levels)].join(
+    ":",
+  );
+  if (S.intStamp === stamp) return;
   const had = !!S.intStamp,
+    first = !S.intStamp?.includes("{"), // saved before `put` was kept: what is in the plan now is what they put there
     fresh = [],
     gone = [];
   S.intStamp = stamp;
   intSt().forEach((x) => {
     const L = intLinks(x.t),
       has = (k) => L.some((l) => l.k === k),
-      more = L.some((l) => !x.links.some((y) => y.k === l.k)),
+      more = L.some((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
       fill = more && (had || x.queued.length);
     gone.push(...x.queued.filter((k) => !has(k)));
     x.queued = x.queued.filter(has);
     x.links = L;
-    if (fill) fresh.push(x);
+    if (first) intPut(x, new Set());
+    const moved = Object.keys(x.put || {}).filter((k) => !x.queued.includes(k) || lifeTarget(k).u?.k !== x.put[k]);
+    gone.push(...moved.map((k) => x.put[k]));
+    x.queued = x.queued.filter((k) => !moved.includes(k));
+    if (moved.length) x.put = Object.fromEntries(Object.entries(x.put).filter(([k]) => !moved.includes(k)));
+    if (fill || moved.length) fresh.push(x);
   });
   intUnqueue(gone);
-  fresh.forEach(intQueue);
+  const count = () => Object.values(S.extra || {}).flat().length,
+    more = fresh.filter((x) => {
+      const n = count();
+      intQueue(x);
+      return count() > n;
+    });
   save();
-  if (fresh.length)
+  if (more.length)
     toast(
-      `New topics for ${fresh.length > 3 ? "their interests" : fresh.map((x) => x.t).join(", ")} are in Up next`,
+      `New topics for ${more.length > 3 ? "their interests" : more.map((x) => x.t).join(", ")} are in Up next`,
       5000,
     );
 }
