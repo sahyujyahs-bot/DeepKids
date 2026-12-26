@@ -36654,8 +36654,8 @@ const ixHas = (text, words) =>
 const ixSlugOf = (t) => t.levels[0]?.[1]?.[0]?.[0].split(".")[1];
 // what an interest means: from interests.json; a topic added later by its name; or just the words typed
 function ixMap(name) {
-  const m = DATA.interests?.[name];
-  if (m) return m;
+  const m = DATA.interests || {};
+  if (Object.hasOwn(m, name)) return m[name]; // a word like "constructor" is no interest of ours
   const t = (DATA.ladder?.sci || []).find((x) => x.name.toLowerCase() === name.toLowerCase());
   return t ? { t: [ixSlugOf(t)], w: [] } : { t: [], w: [name.toLowerCase()] };
 }
@@ -44665,7 +44665,7 @@ function folderData() {
       ]);
       ids.forEach((id) => {
         const w = wkOf(u.k, id);
-        if (w) pj.push({ id, title: w.title || wkTitle(u, id, id), ...w });
+        if (w && (w.q || (w.st && w.st !== "skip"))) pj.push({ id, title: w.title || wkTitle(u, id, id), ...w });
       });
       if (ws.length || qz.length || pj.length) out.push({ u, ws, qz, pj });
     });
@@ -44680,7 +44680,7 @@ function folderBody(F, flat) {
   return F.map(({ u, ws, qz, pj }, ci) => {
     const inner = `${ws.map((w) => `<div class="fws"><h4>${esc(w.title)}${w.tier ? ` <span class="xs muted">(${esc(TIER[w.tier] || "")})</span>` : ""}</h4><p class="xs muted">${w.fin ? "Finished " + fmt(w.fin) : "Started"} · ${w.ans} of ${w.tot} answered</p>${S.checks?.[w.k] ? `<p class="xs">Checked by AI from a photo, ${fmt(S.checks[w.k].d)}: ${esc(S.checks[w.k].res.summary || "")}</p>` : ""}${w.W.map(([sn, its], si) => `<p class="xs eyebrow">${esc(sn)}</p><ol class="fq">${its.map((it, ii) => `<li><p class="sm">${esc(it.p)}</p>${ansHtml(it, answerOf(w.k, si + "-" + ii), w.k + "|" + si + "-" + ii)}</li>`).join("")}</ol>`).join("")}</div>`).join("")}
     ${qz.map((q) => `<div class="fws"><h4>Quiz · Part ${q.n}</h4><p class="xs muted">${q.d ? fmt(q.d) + " · " : ""}${q.its.filter((x) => x.r).length} of ${q.its.length} got it</p><ol class="fq">${q.its.map((x) => `<li><p class="sm"><b>${esc(x.q)}</b> ${x.r ? `<span class="fok">Got it</span>` : `<span class="fno">Not yet</span>`}</p><p class="xs muted">${esc(x.a)}</p></li>`).join("")}</ol></div>`).join("")}
-    ${pj.length ? `<div class="fws"><h4>Activities, experiments and projects</h4><ul class="sm">${pj.map((p) => `<li><b>${esc(p.title)}</b> · ${p.st === "done" ? `finished ${fmt(p.done)}${p.started && p.started !== p.done ? `, started ${fmt(p.started)}` : ""}` : p.st === "started" ? `started ${fmt(p.started)}, not finished` : `in the pipeline since ${fmt(p.planned)}`}</li>`).join("")}</ul></div>` : ""}`;
+    ${pj.length ? `<div class="fws"><h4>Activities, experiments and projects</h4><ul class="sm">${pj.map((p) => `<li><b>${esc(p.title)}</b> · ${p.st === "done" ? `finished ${fmt(p.done)}${p.started && p.started !== p.done ? `, started ${fmt(p.started)}` : ""}` : p.st === "started" ? `started ${fmt(p.started)}, not finished` : `in the pipeline${p.planned ? ` since ${fmt(p.planned)}` : ""}`}</li>`).join("")}</ul></div>` : ""}`;
     const head = esc(chT(u)),
       meta = `${esc(SUBJ[u.subj])} · ${[ws.length && ws.length + " worksheet" + (ws.length > 1 ? "s" : ""), qz.length && qz.length + " quiz" + (qz.length > 1 ? "zes" : ""), pj.length && pj.length + " project" + (pj.length > 1 ? "s" : "")].filter(Boolean).join(" · ")}`;
     return flat
@@ -44931,7 +44931,7 @@ function jsubView() {
         w = wsStats(u),
         ts = u.c?.x ? chapterTasks(u) : null,
         open = ui.jopen === u.k;
-      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board]} · ${lvlOf(u)}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${upGrid(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
+      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board] || "DeepKids"} · ${lvlOf(u)}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${upGrid(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
     })
     .join("")}</div></section>`;
   const c = collate(s);

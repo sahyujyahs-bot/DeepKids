@@ -9,8 +9,8 @@ const ixHas = (text, words) =>
 const ixSlugOf = (t) => t.levels[0]?.[1]?.[0]?.[0].split(".")[1];
 // what an interest means: from interests.json; a topic added later by its name; or just the words typed
 function ixMap(name) {
-  const m = DATA.interests?.[name];
-  if (m) return m;
+  const m = DATA.interests || {};
+  if (Object.hasOwn(m, name)) return m[name]; // a word like "constructor" is no interest of ours
   const t = (DATA.ladder?.sci || []).find((x) => x.name.toLowerCase() === name.toLowerCase());
   return t ? { t: [ixSlugOf(t)], w: [] } : { t: [], w: [name.toLowerCase()] };
 }
