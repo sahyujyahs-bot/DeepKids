@@ -215,6 +215,25 @@ const upCard = () =>
   S.up
     ? `<section class="card plannew"><b class="heading">${esc(S.child || "Your child")} finished ${esc(levelSay(S.up.s, S.up.from))} ${esc(SUBJ[S.up.s])}!</b><p class="sm">The plan now brings ${esc(levelSay(S.up.s, S.up.to))}. Everything done so far is kept in Progress. You can change the ${lvlWord().toLowerCase()} in Plan settings.</p><button class="link xs" data-act="upok">Got it</button></section>`
     : "";
+// on a school board: every chapter of the subject is finished, in the child's class and the ones after it
+const allChapters = (s) => {
+  const L = BOARD_CODES.includes(S.board) ? plannedUnits(s) : [];
+  return L.length > 0 && L.every((u) => rank[statusOf(u.k)] >= 2);
+};
+// Today says so. When every subject is finished, DeepKids lessons can come next
+function allChaptersCard() {
+  const over = S.subjects.filter(allChapters),
+    left = S.subjects.filter((s) => !over.includes(s)),
+    key = S.board + "|" + over.join();
+  if (!over.length || S.allchOk === key) return "";
+  const names = (L) => L.map((s) => SUBJ[s]).join(" and "),
+    kid = esc(S.child || "Your child");
+  return `<section class="card plannew allch"><b class="heading">${kid} finished every ${left.length ? names(over) + " " : ""}chapter in ${esc(BOARDS[S.board])}!</b><p class="sm">${
+    left.length
+      ? `${names(left)} ${left.length > 1 ? "go" : "goes"} on as before.`
+      : `Next, the plan can bring DeepKids lessons in ${names(DK_OPEN)}. Everything done so far is kept in Progress, and you can go back to the school chapters in Plan settings.`
+  }</p><div class="row">${left.length ? "" : `<button class="btn sm" data-act="trackset" data-t="own">Start DeepKids lessons</button>`}<button class="link xs" data-act="allchok" data-k="${esc(key)}">${left.length ? "Got it" : "Not now"}</button></div></section>`;
+}
 // under a subject in Plan settings and Progress: the main track and level, and the ones before it
 function pathCard(s, change) {
   const m = S.main?.[s],
@@ -245,6 +264,10 @@ Object.assign(ACT, {
   },
   upok() {
     S.up = null;
+    commit();
+  },
+  allchok(b, e, a, k) {
+    S.allchOk = k;
     commit();
   },
   pathback(b) {

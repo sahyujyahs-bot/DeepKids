@@ -93,6 +93,7 @@ node "$ROOT/app/tests/goals.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/families.js" http://127.0.0.1:8777/app.html
 U=http://127.0.0.1:8777/app.html node "$ROOT/app/tests/anyfamily.js" 7000 12
 node "$ROOT/app/tests/dayagree.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/allchapters.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/backtaps.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/interestboard.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/olddata.js" http://127.0.0.1:8777/app.html

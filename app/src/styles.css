@@ -10854,6 +10854,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   height: 12px;
 }
 /* Plan settings: what changed, and the note on Today that says the plan is updated */
+.plannew {
+  margin-top: 14px;
+}
 .plannew ul,
 .planupdate ul {
   margin: 0;

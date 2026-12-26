@@ -1005,7 +1005,7 @@ function queuesView() {
     };
   h += L.length
     ? `<div class="qlist" data-ty="les" data-s="${s}">${L.map(row).join("")}</div>`
-    : `<p class="note">No chapters waiting.</p>`;
+    : `<p class="note">${allChapters(s) ? `Every ${SUBJ[s]} chapter is finished.` : "No chapters waiting."}</p>`;
   const all = plannedUnits(s).filter((u) => rank[statusOf(u.k)] < 2).length;
   if (all > 12)
     h += `<button class="btn soft sm self-start" data-act="qall">${ui.qall ? "Show only the next 12" : `Show the whole year · ${all - L.length} more`}</button>`;
