@@ -39,7 +39,7 @@ async function boot() {
   if (ACC) {
     try {
       const ls = lsGet(LSK());
-      if (ls) S = { ...fresh(), ...JSON.parse(ls) };
+      if (ls) S = familyFrom(JSON.parse(ls));
     } catch (e) {}
   }
   if (P?.visitor) {
@@ -108,7 +108,7 @@ async function openAccount(acct, name) {
       lsSet("dk-v2-migrated", "1");
     }
   }
-  S = { ...fresh(), ...(local || {}) };
+  S = familyFrom(local);
   ob = null;
   if (S.setup || !DBR) render();
   // without internet the family opens from this device, and joins its account when the connection is back (backOnline)
@@ -147,7 +147,7 @@ async function openAccount(acct, name) {
       if (older.length && more.length) m = joinFamily(null, more.shift(), m);
       more.forEach((x) => (m = joinFamily(null, m, { ...x, updatedAt: 0 }))); // the fullest family's own answers win
       if (m) {
-        S = { ...fresh(), ...m };
+        S = familyFrom(m);
         delete S.guest;
         ob = null;
         keepHere();
@@ -311,7 +311,7 @@ function takeIn(r) {
   const m = joinFamily(agreedOn(r), S, r),
     news = !sameData(m, S);
   if (news) {
-    S = { ...fresh(), ...m };
+    S = familyFrom(m);
     keepHere();
   }
   copySet(LSK_BASE(), JSON.stringify(r));
@@ -544,7 +544,7 @@ async function dataImport(file) {
       }
     }
   } else if (ids.length) miss = ids.length;
-  S = { ...fresh(), ...st, acct: S.acct };
+  S = { ...familyFrom(st), acct: S.acct };
   ui.dx = null;
   sfx("win");
   toast(miss ? `Brought in. ${miss} photo${miss > 1 ? "s" : ""} couldn't be added here.` : "All brought in");

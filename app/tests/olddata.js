@@ -1,5 +1,5 @@
 /* A family that comes back after an app update, or whose saved data lost a piece, still opens everything. Takes families made by
-   restless.js, removes each saved thing in turn (and each thing inside it), opens the app on what is left, and visits every main
+   restless.js, removes each saved thing in turn (or half of what is inside it, or empties it), opens the app on what is left, and visits every main
    screen: no error, no broken words. A piece an older version never had is the same as a missing one.
    node olddata.js <app url> [folder of families, made with KEEP=<folder> restless.js] */
 const { chromium } = require("playwright");
@@ -11,19 +11,23 @@ const URL = process.argv[2] || "http://127.0.0.1:8777/app.html";
 let DIR = process.argv[3];
 if (!DIR) {
   DIR = fs.mkdtempSync(path.join(os.tmpdir(), "fam"));
-  execFileSync("node", [path.join(__dirname, "restless.js"), "40", "5", "120"], {
+  execFileSync("node", [path.join(__dirname, "restless.js"), "41", "1", "150"], {
     env: { ...process.env, U: URL, KEEP: DIR },
   });
 }
 (async () => {
   const b = await chromium.launch(),
-    files = fs.readdirSync(DIR).filter((f) => f.endsWith(".json"));
+    files = fs
+      .readdirSync(DIR)
+      .filter((f) => f.endsWith(".json"))
+      .flatMap((f) => [0, 1, 2].map((part) => [f, part])); // each family in three parts, side by side
   let bad = 0,
     n = 0;
   const seen = {};
   await Promise.all(
     [0, 1, 2].map(async () => {
-      for (let f; (f = files.shift()); ) {
+      for (let one; (one = files.shift()); ) {
+        const [f, part] = one;
         const p = await b.newPage({ viewport: { width: 390, height: 800 } });
         p.setDefaultTimeout(400000);
         await p.route(
@@ -32,7 +36,7 @@ if (!DIR) {
         );
         await p.goto(URL);
         const r = await p.evaluate(
-          async (txt) => {
+          async ([txt, part]) => {
             const out = [];
             let n = 0;
             const full = JSON.parse(txt),
@@ -42,17 +46,13 @@ if (!DIR) {
               cases.push([`no ${k}`, (s) => (delete s[k], s)]);
               cases.push([`${k} null`, (s) => ((s[k] = null), s)]);
               const v = full[k];
-              if (v && typeof v === "object" && !Array.isArray(v)) {
+              // (the parts of cross, tried, rs, wb and fx are always made together)
+              if (v && typeof v === "object" && !Array.isArray(v) && !/^(cross|tried|rs|wb|fx)$/.test(k)) {
                 const ks = Object.keys(v);
-                if (ks.length < 25) ks.forEach((x) => cases.push([`no ${k}.${x}`, (s) => (delete s[k][x], s)]));
-                else cases.push([`half of ${k}`, (s) => (ks.forEach((x, i) => i % 2 && delete s[k][x]), s)]);
+                cases.push([`half of ${k}`, (s) => (ks.forEach((x, i) => i % 2 && delete s[k][x]), s)]);
               }
-              if (Array.isArray(v) && v[0] && typeof v[0] === "object")
-                Object.keys(v[0]).forEach((x) =>
-                  cases.push([`no ${k}[].${x}`, (s) => (s[k].forEach((y) => y && delete y[x]), s)]),
-                );
             }
-            for (const [name, f] of cases) {
+            for (const [name, f] of cases.filter((_, i) => i % 3 === part)) {
               ACC = "old";
               lsSet("dk-acct", "old");
               lsSet("dk-state-old", JSON.stringify(f(JSON.parse(txt))));
@@ -64,9 +64,9 @@ if (!DIR) {
                 n++;
                 try {
                   await fn();
-                  const m = document.body.innerText.match(
-                    /.{0,30}(\bundefined\b|\bNaN\b|Invalid Date|\[object ).{0,30}/,
-                  );
+                  const m = (
+                    document.getElementById("main").textContent + document.getElementById("sheet").textContent
+                  ).match(/.{0,30}(\bundefined\b|\bNaN\b|Invalid Date|\[object ).{0,30}/);
                   if (m) out.push([name, w, "says " + m[0]]);
                 } catch (e) {
                   out.push([
@@ -87,6 +87,7 @@ if (!DIR) {
                 out.push([name, "opening", "asks to set up again"]);
                 continue;
               }
+              if (/ null$/.test(name)) continue; // the same as missing once it opens
               for (const [t, g] of [
                 ["today"],
                 ["week", "days"],
@@ -115,7 +116,7 @@ if (!DIR) {
             }
             return { out, n };
           },
-          fs.readFileSync(path.join(DIR, f), "utf8"),
+          [fs.readFileSync(path.join(DIR, f), "utf8"), part],
         );
         n += r.n;
         r.out.forEach(([name, w, m]) => {

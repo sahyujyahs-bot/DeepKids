@@ -293,6 +293,11 @@ const fresh = () => ({
   hideHow: false,
   updatedAt: 0,
 });
+// a saved family; what it lacks (from an older version, or lost) is as in a new one
+const familyFrom = (saved) => ({
+  ...fresh(),
+  ...Object.fromEntries(Object.entries(saved || {}).filter(([, v]) => v != null)),
+});
 let S = fresh(),
   store = null,
   saving = Promise.resolve(),
@@ -989,7 +994,7 @@ async function boot() {
   if (ACC) {
     try {
       const ls = lsGet(LSK());
-      if (ls) S = { ...fresh(), ...JSON.parse(ls) };
+      if (ls) S = familyFrom(JSON.parse(ls));
     } catch (e) {}
   }
   if (P?.visitor) {
@@ -1058,7 +1063,7 @@ async function openAccount(acct, name) {
       lsSet("dk-v2-migrated", "1");
     }
   }
-  S = { ...fresh(), ...(local || {}) };
+  S = familyFrom(local);
   ob = null;
   if (S.setup || !DBR) render();
   // without internet the family opens from this device, and joins its account when the connection is back (backOnline)
@@ -1097,7 +1102,7 @@ async function openAccount(acct, name) {
       if (older.length && more.length) m = joinFamily(null, more.shift(), m);
       more.forEach((x) => (m = joinFamily(null, m, { ...x, updatedAt: 0 }))); // the fullest family's own answers win
       if (m) {
-        S = { ...fresh(), ...m };
+        S = familyFrom(m);
         delete S.guest;
         ob = null;
         keepHere();
@@ -1261,7 +1266,7 @@ function takeIn(r) {
   const m = joinFamily(agreedOn(r), S, r),
     news = !sameData(m, S);
   if (news) {
-    S = { ...fresh(), ...m };
+    S = familyFrom(m);
     keepHere();
   }
   copySet(LSK_BASE(), JSON.stringify(r));
@@ -1494,7 +1499,7 @@ async function dataImport(file) {
       }
     }
   } else if (ids.length) miss = ids.length;
-  S = { ...fresh(), ...st, acct: S.acct };
+  S = { ...familyFrom(st), acct: S.acct };
   ui.dx = null;
   sfx("win");
   toast(miss ? `Brought in. ${miss} photo${miss > 1 ? "s" : ""} couldn't be added here.` : "All brought in");
@@ -25166,8 +25171,8 @@ const ixHas = (text, words) =>
 const ixSlugOf = (t) => t.levels[0]?.[1]?.[0]?.[0].split(".")[1];
 // what an interest means: from interests.json; a topic added later by its name; or just the words typed
 function ixMap(name) {
-  const m = DATA.interests?.[name];
-  if (m) return m;
+  const m = DATA.interests || {};
+  if (Object.hasOwn(m, name)) return m[name]; // a word like "constructor" is no interest of ours
   const t = (DATA.ladder?.sci || []).find((x) => x.name.toLowerCase() === name.toLowerCase());
   return t ? { t: [ixSlugOf(t)], w: [] } : { t: [], w: [name.toLowerCase()] };
 }
@@ -30866,58 +30871,91 @@ function addInterest(t) {
   intQueue(x);
   return x;
 }
-// the interest's topics not yet in the plan go in, spread through it (intLeads)
+// the interest's topics not yet in the plan go in, spread through it (intLeads). `put` keeps which chapter each topic tag
+// brought into the plan (none if it was there already), as another board or class has another chapter for it
 function intQueue(x) {
+  const own = familyExtras();
   const L = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
     msg = qLinked(
       L.map((l) => lifeTarget(l.k).u),
       true,
     );
   x.queued = [...x.queued, ...L.map((l) => l.k)];
+  intPut(x, own);
   return L.length ? msg : "";
 }
-// takes an interest's lessons out of the plan: those not begun, and not there for another interest, something they did, a goal
-// or because the family chose them
+// the lessons added to the plan by the family, not by an interest
+function familyExtras() {
+  const put = new Set(intSt().flatMap((x) => Object.values(x.put || {})));
+  return new Set(
+    Object.values(S.extra || {})
+      .flat()
+      .filter((k) => !put.has(k)),
+  );
+}
+function intPut(x, own) {
+  const extra = Object.values(S.extra || {}).flat();
+  x.queued.forEach((k) => {
+    const { u, tag } = lifeTarget(k);
+    if (tag) x.put = { ...x.put, [k]: u && extra.includes(u.k) && !own.has(u.k) ? u.k : "" }; // "": nothing to put in
+  });
+}
+// takes an interest's lessons (`ks`: its units, and the chapters it put in) out of the plan: those not begun, and not there
+// for another interest, something they did, a goal or because the family chose them
 function intUnqueue(ks) {
   const keep = new Set([
-      ...[...intSt(), ...lifeSt()].flatMap((y) => y.queued || []),
+      ...[...intSt(), ...lifeSt()].flatMap((y) => (y.queued || []).map((k) => lifeTarget(k).u?.k)),
       ...(S.goals?.learn?.ks || []),
       ...(S.chosen || []),
     ]),
-    gone = new Set(ks.map((k) => lifeTarget(k).u?.k).filter((k) => k && !keep.has(k) && statusOf(k) === "none")),
+    gone = new Set(ks.filter((k) => !keep.has(k) && statusOf(k) === "none")),
     out = (o) => Object.fromEntries(Object.entries(o || {}).map(([s, L]) => [s, L.filter((k) => !gone.has(k))]));
   S.next = out(S.next);
   S.extra = out(S.extra);
 }
 function dropInterest(x) {
   S.interests = intSt().filter((y) => y !== x);
-  intUnqueue(x.queued);
+  intUnqueue([...x.queued, ...Object.values(x.put || {})]);
 }
-// when units are written or the child's level changes, each interest's links are found again: new ones go into Up next ahead of
-// the usual spread, and those that no longer fit leave it. The first time, only interests the family already queued are filled in
+// when units are written or the child's track or level changes, each interest's links are found again: new ones go into Up next
+// ahead of the usual spread, and those that no longer fit leave it. The first time, only interests the family already queued are filled in
 function intSync() {
-  const stamp = [Object.keys(DATA.units || {}).length, DATA.items.length, S?.levels?.sci || 3].join(":");
-  if (!S?.setup || S.intStamp === stamp) return;
+  if (!S?.setup) return;
+  const stamp = [Object.keys(DATA.units || {}).length, DATA.items.length, trackKey(), JSON.stringify(S.levels)].join(
+    ":",
+  );
+  if (S.intStamp === stamp) return;
   const had = !!S.intStamp,
+    first = !S.intStamp?.includes("{"), // saved before `put` was kept: what is in the plan now is what they put there
     fresh = [],
     gone = [];
   S.intStamp = stamp;
   intSt().forEach((x) => {
     const L = intLinks(x.t),
       has = (k) => L.some((l) => l.k === k),
-      more = L.some((l) => !x.links.some((y) => y.k === l.k)),
+      more = L.some((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
       fill = more && (had || x.queued.length);
     gone.push(...x.queued.filter((k) => !has(k)));
     x.queued = x.queued.filter(has);
     x.links = L;
-    if (fill) fresh.push(x);
+    if (first) intPut(x, new Set());
+    const moved = Object.keys(x.put || {}).filter((k) => !x.queued.includes(k) || lifeTarget(k).u?.k !== x.put[k]);
+    gone.push(...moved.map((k) => x.put[k]));
+    x.queued = x.queued.filter((k) => !moved.includes(k));
+    if (moved.length) x.put = Object.fromEntries(Object.entries(x.put).filter(([k]) => !moved.includes(k)));
+    if (fill || moved.length) fresh.push(x);
   });
   intUnqueue(gone);
-  fresh.forEach(intQueue);
+  const count = () => Object.values(S.extra || {}).flat().length,
+    more = fresh.filter((x) => {
+      const n = count();
+      intQueue(x);
+      return count() > n;
+    });
   save();
-  if (fresh.length)
+  if (more.length)
     toast(
-      `New topics for ${fresh.length > 3 ? "their interests" : fresh.map((x) => x.t).join(", ")} are in Up next`,
+      `New topics for ${more.length > 3 ? "their interests" : more.map((x) => x.t).join(", ")} are in Up next`,
       5000,
     );
 }
@@ -33177,7 +33215,7 @@ function folderData() {
       ]);
       ids.forEach((id) => {
         const w = wkOf(u.k, id);
-        if (w) pj.push({ id, title: w.title || wkTitle(u, id, id), ...w });
+        if (w && (w.q || (w.st && w.st !== "skip"))) pj.push({ id, title: w.title || wkTitle(u, id, id), ...w });
       });
       if (ws.length || qz.length || pj.length) out.push({ u, ws, qz, pj });
     });
@@ -33192,7 +33230,7 @@ function folderBody(F, flat) {
   return F.map(({ u, ws, qz, pj }, ci) => {
     const inner = `${ws.map((w) => `<div class="fws"><h4>${esc(w.title)}${w.tier ? ` <span class="xs muted">(${esc(TIER[w.tier] || "")})</span>` : ""}</h4><p class="xs muted">${w.fin ? "Finished " + fmt(w.fin) : "Started"} · ${w.ans} of ${w.tot} answered</p>${S.checks?.[w.k] ? `<p class="xs">Checked by AI from a photo, ${fmt(S.checks[w.k].d)}: ${esc(S.checks[w.k].res.summary || "")}</p>` : ""}${w.W.map(([sn, its], si) => `<p class="xs eyebrow">${esc(sn)}</p><ol class="fq">${its.map((it, ii) => `<li><p class="sm">${esc(it.p)}</p>${ansHtml(it, answerOf(w.k, si + "-" + ii), w.k + "|" + si + "-" + ii)}</li>`).join("")}</ol>`).join("")}</div>`).join("")}
     ${qz.map((q) => `<div class="fws"><h4>Quiz · Part ${q.n}</h4><p class="xs muted">${q.d ? fmt(q.d) + " · " : ""}${q.its.filter((x) => x.r).length} of ${q.its.length} got it</p><ol class="fq">${q.its.map((x) => `<li><p class="sm"><b>${esc(x.q)}</b> ${x.r ? `<span class="fok">Got it</span>` : `<span class="fno">Not yet</span>`}</p><p class="xs muted">${esc(x.a)}</p></li>`).join("")}</ol></div>`).join("")}
-    ${pj.length ? `<div class="fws"><h4>Activities, experiments and projects</h4><ul class="sm">${pj.map((p) => `<li><b>${esc(p.title)}</b> · ${p.st === "done" ? `finished ${fmt(p.done)}${p.started && p.started !== p.done ? `, started ${fmt(p.started)}` : ""}` : p.st === "started" ? `started ${fmt(p.started)}, not finished` : `in the pipeline since ${fmt(p.planned)}`}</li>`).join("")}</ul></div>` : ""}`;
+    ${pj.length ? `<div class="fws"><h4>Activities, experiments and projects</h4><ul class="sm">${pj.map((p) => `<li><b>${esc(p.title)}</b> · ${p.st === "done" ? `finished ${fmt(p.done)}${p.started && p.started !== p.done ? `, started ${fmt(p.started)}` : ""}` : p.st === "started" ? `started ${fmt(p.started)}, not finished` : `in the pipeline${p.planned ? ` since ${fmt(p.planned)}` : ""}`}</li>`).join("")}</ul></div>` : ""}`;
     const head = esc(chT(u)),
       meta = `${esc(SUBJ[u.subj])} · ${[ws.length && ws.length + " worksheet" + (ws.length > 1 ? "s" : ""), qz.length && qz.length + " quiz" + (qz.length > 1 ? "zes" : ""), pj.length && pj.length + " project" + (pj.length > 1 ? "s" : "")].filter(Boolean).join(" · ")}`;
     return flat
@@ -33443,7 +33481,7 @@ function jsubView() {
         w = wsStats(u),
         ts = u.c?.x ? chapterTasks(u) : null,
         open = ui.jopen === u.k;
-      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board]} · ${lvlOf(u)}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${upGrid(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
+      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board] || "DeepKids"} · ${lvlOf(u)}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${upGrid(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
     })
     .join("")}</div></section>`;
   const c = collate(s);
@@ -37903,13 +37941,17 @@ const navSnap = () => ({
   sy: sheet.open ? sheet.scrollTop : 0,
 });
 let navHist = [],
-  navRestoring = false;
+  navRestoring = false,
+  navGoing = false; // a step back was asked of the browser and has not come yet
+// the browser's place in its own history, counted from the first screen; each step kept here knows its place (at)
+const navPlace = () => +history.state?.dk || 0;
 function navPush() {
   if (navRestoring) return;
-  navHist.push(navSnap());
+  const at = navPlace() + 1;
+  navHist.push({ ...navSnap(), at });
   if (navHist.length > 40) navHist.shift();
   try {
-    history.pushState({ dk: navHist.length }, "");
+    history.pushState({ dk: at }, "");
   } catch (e) {}
   updBack();
 }
@@ -37951,9 +37993,16 @@ function navBack() {
   navRestoring = false;
   updBack();
 }
-// the browser's Back button: during a new family's set-up it offers the way back to the welcome screen
+// the browser moved, by its own buttons or by navStep: the screen goes back to the same place, however many steps that is, and
+// stays when it is there already. During a new family's set-up, Back offers the way to the welcome screen
 function onPopState() {
-  if (!ob || S.setup) return navBack();
+  navGoing = false;
+  if (!ob || S.setup) {
+    const place = navPlace();
+    while (navHist.at(-2)?.at > place) navHist.pop();
+    if (navHist.at(-1)?.at > place) navBack();
+    return;
+  }
   if (!obLeave()) history.pushState({ dk: "ob" }, "");
 }
 // the Today home screen is the one place with nothing to go back to
@@ -37985,13 +38034,21 @@ function goBack() {
   navStep(1);
 }
 // takes the browser back as many steps, and its popstate brings the screen back; a browser that gives no step gets it here.
-// (Something opened in between has put a new step on top, and must not be closed)
+// (Something opened in between has put a new step on top, and must not be closed.) A second tap before the first has been
+// answered is the same tap, not one more step, which could leave the app
 function navStep(steps) {
+  if (navGoing) return;
   const last = navHist.at(-1);
+  navGoing = true;
   try {
     history.go(-steps);
-    setTimeout(() => navHist.at(-1) === last && navBack(), 250);
+    setTimeout(() => {
+      if (!navGoing) return;
+      navGoing = false;
+      if (navHist.at(-1) === last) navBack();
+    }, 250);
   } catch (e) {
+    navGoing = false;
     navBack();
   }
 }
@@ -39161,6 +39218,7 @@ const filePickerOpen = () => Date.now() - (ui.picking || 0) < 120000;
 document.addEventListener(
   "click",
   (e) => {
+    if (rollDay()) setTimeout(render); // left open overnight: the first tap belongs to the new day
     if (e.target.type === "file") {
       ui.picking = Date.now();
       sessionStorage.setItem("dk-picking", ui.picking); // survives if the phone closes the page while the picker is open
