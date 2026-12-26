@@ -152,8 +152,8 @@ async function guest(b) {
   await p.reload();
   await isUp(p);
   const next = await p.evaluate(() => {
-    const now = unitsNow(),
-      u = plannedUnits("sci").find((u) => u.c?.unit && !now.has(u.c.unit));
+    const kept = weekUnits(), // one that is not on the device yet
+      u = plannedUnits("sci").find((u) => u.c?.unit && !kept.includes(u.c.unit));
     ACT.qnext({ dataset: { s: "sci" } }, null, null, u.k);
     return u.c.unit;
   });
