@@ -50706,6 +50706,7 @@ const filePickerOpen = () => Date.now() - (ui.picking || 0) < 120000;
 document.addEventListener(
   "click",
   (e) => {
+    if (rollDay()) setTimeout(render); // left open overnight: the first tap belongs to the new day
     if (e.target.type === "file") {
       ui.picking = Date.now();
       sessionStorage.setItem("dk-picking", ui.picking); // survives if the phone closes the page while the picker is open
