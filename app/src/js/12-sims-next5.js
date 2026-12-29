@@ -20,7 +20,7 @@ const nxStick = (T, scene, color, r) => {
   };
 };
 // the view of most scenes here: from the front, a little above, the picture lifted into the top of the frame
-const nxView = (S, [x, y, z], target, near = 5, far = 22) => {
+const n5View = (S, [x, y, z], target, near = 5, far = 22) => {
   S.camera.position.set(x, y, z);
   S.orbit.target.set(...target);
   S.orbit.minDistance = near;
@@ -108,7 +108,7 @@ SIMS["build-a-molecule"] = {
     let mode = NX_BUILD[0],
       count = 2;
     scene.add(group);
-    nxView(S, [0, 2, 7], [0, 1.2, 0], 4);
+    n5View(S, [0, 2, 7], [0, 1.2, 0], 4);
     const draw = () => {
       const { centre, partner, order, dirs, names } = mode,
         cap = Math.floor(dirs.length / order),
@@ -276,7 +276,7 @@ SIMS["split-water"] = {
       salt = 1,
       rate = 0,
       time = 0;
-    nxView(S, [0, 1.5, 11], [0, 0.8, 0], 6);
+    n5View(S, [0, 1.5, 11], [0, 0.8, 0], 6);
     const draw = () => {
       rate = simClamp((cells * 1.5 - 1.2) / 3.6) * (0.3 + (0.7 * salt) / 3);
       bubbles[0].count = Math.round(rate * 44);
@@ -330,7 +330,7 @@ SIMS["give-share-pool"] = {
     let mode = "give",
       k = 0.4,
       time = 0;
-    nxView(S, [0, 2, 10], [0, 1, 0], 6);
+    n5View(S, [0, 2, 10], [0, 1, 0], 6);
     const atom = (i, color, core, cloud, x, y = 0) => {
         cores[i].visible = clouds[i].visible = true;
         cores[i].material.color.setHex(color);
@@ -505,7 +505,7 @@ SIMS["salt-and-electricity"] = {
       time = 0,
       drift = 0,
       glowNow = 0;
-    nxView(S, [0, 1.5, 11], [0, 0.8, 0], 6);
+    n5View(S, [0, 1.5, 11], [0, 0.8, 0], 6);
     const bright = () => (state === "dry" ? 0 : cells / 4),
       draw = () => {
         const dry = state === "dry",
@@ -686,7 +686,7 @@ SIMS["water-dome"] = {
     S.inset(eye, "Zoom in: water", [0.6, 0.42, 0.36]);
     let drops = 26,
       soap = false;
-    nxView(S, [0, 1.8, 9.5], [0, 0.2, 0], 6);
+    n5View(S, [0, 1.8, 9.5], [0, 0.2, 0], 6);
     const draw = () => {
       const full = soap ? 14 : 40,
         h = (soap ? 0.12 : 0.2) + (soap ? 0.03 : 0.043) * Math.min(drops, full),
@@ -731,7 +731,7 @@ SIMS["wedge-splits-log"] = {
     life4Name(S, "Pushed apart", [2.2, -2.55, 0.9], 0.7);
     let angle = 25,
       driven = 0.4;
-    nxView(S, [0, 1.5, 11], [0, 0.6, 0], 6);
+    n5View(S, [0, 1.5, 11], [0, 0.6, 0], 6);
     const draw = () => {
       const half = Math.tan((angle * Math.PI) / 360),
         sunk = driven * tall,
@@ -786,7 +786,7 @@ SIMS["screw-unwrap"] = {
     scene.add(pole, thread, paper);
     let wrap = 1,
       pitch = 0.7;
-    nxView(S, [3, 2.5, 10], [0, 0.5, 0], 6);
+    n5View(S, [3, 2.5, 10], [0, 0.5, 0], 6);
     const draw = () => {
       const r = 0.5,
         len = 2 * Math.PI * r * turns,
@@ -860,7 +860,7 @@ SIMS["well-winch"] = {
     life4Name(S, "Well wall", [-3.2, -2.4, 0.9], 0.6);
     let handle = 1.2,
       turns = 0.6;
-    nxView(S, [1.5, 2.2, 10], [0, 0.3, 0], 6);
+    n5View(S, [1.5, 2.2, 10], [0, 0.3, 0], 6);
     const draw = () => {
       const a = -turns * 2 * Math.PI,
         rise = turns * 2 * Math.PI * 0.25,
@@ -938,7 +938,7 @@ SIMS["bicycle-gears"] = {
       simRod(T, [F.x, F.y, -0.2], [F.x - 0.35, F.y + 2.3, -0.2], 0.07, steel),
       simShape(T, new T.BoxGeometry(0.8, 0.12, 0.3), 0x20242c, [F.x - 0.35, F.y + 2.4, -0.2]),
     );
-    nxView(S, [0.5, 2.4, 12], [-0.2, 0.7, 0], 6);
+    n5View(S, [0.5, 2.4, 12], [-0.2, 0.7, 0], 6);
     // the chain: round both gears and along the two straight runs between them
     const loop = () => {
       const r1 = (frontN * NX_PITCH) / 2,
@@ -1049,7 +1049,7 @@ SIMS["arm-lever"] = {
     life4Name(S, "Shoulder", [-3.8, 1.6, 0.9], 0.6);
     let bend = 40,
       kg = 2;
-    nxView(S, [-0.4, 2, 10.5], [-1, 0.9, 0], 6);
+    n5View(S, [-0.4, 2, 10.5], [-1, 0.9, 0], 6);
     const draw = () => {
       const a = (bend * Math.PI) / 180,
         dir = new T.Vector3(Math.cos(a), Math.sin(a), 0),
@@ -1100,7 +1100,7 @@ SIMS["earth-moon-seesaw"] = {
     life4Name(S, "Not to scale", [-4.2, 0, -3.2], 0.6);
     let share = 1.2,
       angle = 0.8;
-    nxView(S, [0, 12, 6], [0, 0, 0.8], 6);
+    n5View(S, [0, 12, 6], [0, 0, 0.8], 6);
     const ring = (mesh, r) => simReshape(mesh, new T.RingGeometry(Math.max(0.01, r - 0.02), r + 0.02, 80));
     const draw = () => {
       const m = share / 100,
@@ -1161,7 +1161,7 @@ SIMS["scissors-and-sarota"] = {
     life4Name(S, "Pivot", [0, -0.7, 0.9], 0.55);
     let spot = 1.2,
       squeeze = 0.3;
-    nxView(S, [0, 1.5, 10.5], [0.2, 0.4, 0], 6);
+    n5View(S, [0, 1.5, 10.5], [0.2, 0.4, 0], 6);
     const draw = () => {
       const a = (simMix(26, 3, squeeze) * Math.PI) / 180,
         cutting = spot * Math.tan(a) <= 0.32,
@@ -1268,7 +1268,7 @@ SIMS["ice-floats"] = {
     eye.lookAt(0, -40, 0);
     S.inset(eye, "Zoom in: water", [0.6, 0.42, 0.36]);
     let temp = 8;
-    nxView(S, [0, 1.8, 9.5], [0, 0.2, 0], 6);
+    n5View(S, [0, 1.8, 9.5], [0, 0.2, 0], 6);
     const draw = () => {
       const frozen = simEase(-temp, -0.5, 0.5),
         c = simMix(0.45, 0.5, simClamp((temp - 4) / 16)) * (temp < 4 ? 1 + 0.03 * (4 - Math.max(temp, 0)) : 1);
