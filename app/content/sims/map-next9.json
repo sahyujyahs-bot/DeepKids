@@ -1,0 +1,73 @@
+{
+  "sci.sky.exploring-space": [
+    {
+      "id": "rocket-stages",
+      "title": "A rocket in stages",
+      "why": "Choose how much fuel and how many stages, and see why dropping empty stages gets a rocket fast enough to stay up."
+    },
+    {
+      "id": "telescope-width",
+      "title": "A wide mirror sees more",
+      "why": "Make a telescope mirror wider or cover half of it, and see how much light it gathers and how well it shows two close stars."
+    },
+    {
+      "id": "moon-weighs-planet",
+      "title": "A moon's lap weighs its planet",
+      "why": "Change a planet's weight and a moon's distance and watch how the lap time changes: that is how scientists weigh planets."
+    },
+    {
+      "id": "three-rings-gps",
+      "title": "Three rings find you",
+      "why": "Move a phone across India and switch satellites on and off to see how rings from three satellites meet at the one place where you are."
+    }
+  ],
+  "sci.sky.solar-system": [
+    {
+      "id": "far-is-slow",
+      "title": "Far from the Sun, a long year",
+      "why": "Slide a planet away from the Sun and see its year grow longer, while Earth keeps going round."
+    },
+    {
+      "id": "size-or-distance",
+      "title": "True sizes or true distances",
+      "why": "Switch between planets drawn at their true sizes and at their true distances, and see why one picture cannot show both."
+    },
+    {
+      "id": "cut-open-planets",
+      "title": "Rocky and giant planets, cut open",
+      "why": "Cut a wedge out of Earth, Mars, Jupiter and Saturn to see their layers and why the giants are so light for their size."
+    },
+    {
+      "id": "tipped-planets",
+      "title": "Planets that lean and spin",
+      "why": "Pick a planet and watch it spin on its tilted line: Earth, Mars, upright Jupiter, upside-down Venus and sideways Uranus."
+    }
+  ],
+  "sci.weather.wind-and-air": [
+    {
+      "id": "rain-belt-loop",
+      "title": "The great loops and the rain belt",
+      "why": "Slide through the months and watch the great loops of air and the belt of rain move north over India and back south."
+    },
+    {
+      "id": "kite-lift",
+      "title": "How a kite flies",
+      "why": "Change the wind and the tilt of a kite and see the lift, push, weight and string pull that keep it up."
+    },
+    {
+      "id": "windmill-lift",
+      "title": "A windmill lifts a load",
+      "why": "Change the wind speed, the blades and the load, and see how a windmill's turning lifts a weight."
+    },
+    {
+      "id": "ice-corner-loop",
+      "title": "Ice in a corner starts a loop",
+      "why": "Add ice or warmth to a tank of water and see dye dots go round in a slow loop, like air does in a breeze."
+    },
+    {
+      "id": "hot-air-lift",
+      "title": "Hot air is lighter: a balloon rises",
+      "why": "Heat the air in a balloon: the same room holds fewer bits of warm air, so it is lighter and the cool air pushes it up."
+    }
+  ]
+}
