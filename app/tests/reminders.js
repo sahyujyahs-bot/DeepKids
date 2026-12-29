@@ -43,6 +43,14 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   check("the profile button shows a picture", (await p.locator("#me .avatar").count()) === 1);
   await p.click("#remBtn");
   await p.waitForTimeout(400);
+  check(
+    "every row starts closed, and the last one is seen without scrolling",
+    await p.evaluate(() => {
+      const D = [...document.querySelectorAll(".remlist > details")];
+      return D.length >= 3 && D.every((d) => !d.open) && D.at(-1).getBoundingClientRect().bottom < innerHeight;
+    }),
+  );
+  for (const s of await p.locator(".remlist > details > summary").all()) await s.click();
   const txt = await p.locator("#sheetBody").innerText();
   check(
     "reminders list Now, To-dos and Shopping",
@@ -51,6 +59,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   await p.click('[data-act="remok"]');
   await p.waitForTimeout(300);
   check("Got it takes the due plan off the Now list", !/Now/.test(await p.locator("#sheetBody").innerText()));
+  check("a tap inside leaves the other rows open", (await p.locator('[data-fold="rem-todo"][open]').count()) === 1);
   await p.evaluate(() => {
     sheet.close();
     ui.sheet = null;

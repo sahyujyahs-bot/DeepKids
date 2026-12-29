@@ -131,16 +131,16 @@ function stepNext(s) {
 function stepDay(s, d) {
   const k = S.step?.date === today ? S.step.k : {},
     L = k[s] || [],
-    nx = d > 0 && stepNext(s);
+    nx = d > 0 && readOnce(() => stepNext(s));
   if (d > 0 ? !nx : !L.length) return false;
   S.step = { date: today, k: { ...k, [s]: d > 0 ? [...L, nx.k] : L.slice(0, -1) } };
   return true;
 }
 // what the family puts first comes first today too, not after a lesson Shuffle brought in earlier
 const stepEnd = (s) => S.step && delete S.step.k[s];
-// one button with two sides: back a step, and shuffle
+// Shuffle, and beside it, once something was shuffled, a step back
 const shufBtn = (act, back, data = "") =>
-  `<span class="shufcap"><button data-act="${act}" data-d="-1" ${data} aria-label="Shuffle back one step" title="Back one step" ${back ? "" : "disabled"}>${icon("back")}</button><button data-act="${act}" data-d="1" ${data}>${icon("shuffle")}Shuffle</button></span>`;
+  `<span class="shufcap">${back ? `<button data-act="${act}" data-d="-1" ${data} aria-label="Shuffle back one step" title="Back one step">${icon("undo")}</button>` : ""}<button data-act="${act}" data-d="1" ${data}>${icon("shuffle")}Shuffle</button></span>`;
 
 /* The main track and level: S.main[subject] is what the plan follows ({ t: track, l: level, from }). It changes only when the
    family changes it in Profile, or when a level is finished. What it was before is kept in S.mains with its own order, and can
@@ -260,7 +260,7 @@ Object.assign(ACT, {
     sfx(L.length ? "flip" : "no");
     if (!L.length) return toast("Nothing else is ready to come forward");
     commit();
-    const u = nextUp(L[0])?.u;
+    const u = readOnce(() => nextUp(L[0]))?.u;
     toast(d > 0 ? `${chT(u)} comes forward to today. The other moves to the next day.` : `Back to ${chT(u)}`, 3500);
   },
   upok() {

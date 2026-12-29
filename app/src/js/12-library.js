@@ -1801,7 +1801,7 @@ Object.assign(ACT, {
     commit();
   },
   lt(b, e, a, k) {
-    navPush();
+    if (ui.lt !== b.dataset.t) navPush();
     ui.lt = b.dataset.t;
     sfx("tap");
     render();

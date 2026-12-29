@@ -223,9 +223,9 @@ function prepFor(u, n, tot) {
   } else L = (DATA.prepgen.prep[u.subj] || []).map((p) => [p[0], p[1], p[2], ncertWhere(u, p[3])]);
   return L.map((p, i) => ({ id: `p|${u.k}|${n}|${i}`, kind: p[0], lead: p[1], task: p[2], where: p[3] }));
 }
-/* Things planned apart from lessons, as sessions the prep lists read like a unit's: stream builds that were started (or, for
-   Unschooling, the one on the board), the project coming up, a lens moment's unit or journey session, and the buy-and-collect
-   to-dos. Only today and tomorrow. */
+/* Things planned apart from the order of lessons, as sessions the prep lists read like a unit's: a lesson chosen for that day,
+   stream builds that were started (or, for Unschooling, the one on the board), the project coming up, a lens moment's unit or
+   journey session, and the buy-and-collect to-dos. Only today and tomorrow. */
 const sideLead = (L) => L.map((p) => ({ ...p, lead: 1 }));
 const BUYTODO = /^(buy|order|get|pick up|collect)\s+(.+)/i;
 // a to-do like "Buy glue" is a thing to buy; ticking it in any list ticks the to-do too
@@ -277,26 +277,35 @@ const jnyPrep = (J) =>
       : [],
   );
 // every project going or queued, or the next one
-const projectsNow = () => {
+const projectsNow = () => drawnOnce("projects", projectsGoing);
+const projectsGoing = () => {
   const L = workItems(true).filter((x) => x.ty === "proj"),
     q = new Set(wqList("proj").map((x) => x.ref)),
-    P = L.filter((x) => !x.run && (x.state === "going" || q.has(x.ref))); // one that is running has its things already
+    // one that takes days has its things already once its first day is done
+    P = L.filter((x) => (x.state === "going" || q.has(x.ref)) && !ticksOf(x.ref.slice(5)).length);
   return P.length ? P : [nextProject()].filter(Boolean);
 };
 function sideSessions(date) {
   if (date < today || date > addDays(today, 366)) return [];
   const o = Math.round((parse(date) - parse(today)) / 864e5),
     out = [],
-    add = (key, title, guide, prep) => {
+    add = (key, title, guide, prep, subj = "sci") => {
       if (prep.length)
         out.push({
           date,
-          subj: "sci",
+          subj,
           n: 1,
           tot: 1,
-          u: { k: "side|" + key, board: "side", subj: "sci", title, guide, prep },
+          u: { k: "side|" + key, board: "side", subj, title, guide, prep },
         });
     };
+  // a lesson chosen for the day itself ("Do it now", "Tomorrow"), unless its turn comes that day anyway
+  nowUnits(date)
+    .filter((u) => !upcoming().some((z) => z.date === date && z.u.k === u.k))
+    .forEach((u) => {
+      const tot = sessionsFor(u);
+      out.push({ date, subj: u.subj, u, n: nextPart(u, tot), tot });
+    });
   // Unschooling plans its board a week ahead: each day's thing to make and lens moment
   const mk = S.unschool && o < 7 ? uwMakeId(dayNo + o) : null,
     [L, m] = S.unschool && o < 7 ? uwLensPick(dayNo + o) : [],
@@ -307,7 +316,11 @@ function sideSessions(date) {
   strmItems()
     .filter(
       (B) =>
-        B.id === mk || (going && !triedOut("make:" + B.id) && (justBegan("make:" + B.id) || trackSt()["make:" + B.id])),
+        B.id === mk ||
+        (going &&
+          !triedOut("make:" + B.id) &&
+          !ticksOf("make:" + B.id).length &&
+          (justBegan("make:" + B.id) || trackSt()["make:" + B.id])),
     )
     .forEach((B) => add("make:" + B.id, B.name, B.idea || B.about, strmPrep(B)));
   if (going)
@@ -315,7 +328,7 @@ function sideSessions(date) {
       if (!pj.u.c?.unit) return;
       const id = pj.u.c.unit,
         part = (DATA.units[id]?.parts || []).find((p) => p[0] === pj.id);
-      if (part) add(pj.ref, pj.title, "", sideLead(fxPartPrep(pj.u, part)));
+      if (part) add(pj.ref, pj.title, "", sideLead(fxPartPrep(pj.u, part)), pj.u.subj);
     });
   [...new Set([...(LJ && jnyNext(LJ) ? [LJ] : []), ...(going ? jnyGoing() : [])])].forEach((J) =>
     add("jny:" + J.id, J.name, jnyNext(J).question, jnyPrep(J)),
@@ -865,16 +878,17 @@ const DAYMOVE = new Set(["lesson", "warm", "refresh", "paper", "exps", "mynote",
 let _planMemo = null;
 // the same, for any other figure a screen asks for many times: worked out once per drawn screen
 const drawnOnce = (key, work) => (_planMemo ? (key in _planMemo ? _planMemo[key] : (_planMemo[key] = work())) : work());
-// `date`'s day. Asked for outside a drawing (a tap on a tick), what it needs many times is still worked out only once
-function dayPlan(date) {
-  if (_planMemo) return (_planMemo[date] ||= planFor(date));
+// the same for work outside a drawing (a sheet, the bell, a tap): it must only read, as what it worked out is kept until it ends
+function readOnce(work) {
+  if (_planMemo) return work();
   _planMemo = {};
   try {
-    return planFor(date);
+    return work();
   } finally {
     _planMemo = null;
   }
 }
+const dayPlan = (date) => readOnce(() => (_planMemo[date] ||= planFor(date)));
 function planFor(date) {
   const L = buildDayPlan(date);
   if (date !== today) return L;

@@ -74,15 +74,11 @@ function navSubs(k) {
   ).join("");
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
+// what is open inside each tab: a step back must bring all of it back, so a new choice that adds a step is named here
+const NAVKEEP = ["seg", "lt", "btopic", "btrack", "bb", "bs", "bl", "strm", "strmOpen", "pv", "pday", "tday"];
 const navSnap = () => ({
   tab,
-  lt: ui.lt,
-  btopic: ui.btopic,
-  strm: ui.strm,
-  strmOpen: ui.strmOpen,
-  pv: ui.pv,
-  pday: ui.pday,
-  tday: ui.tday,
+  on: Object.fromEntries(NAVKEEP.map((k) => [k, k === "seg" ? { ...ui.seg } : ui[k]])),
   sheet: ui.sheet ? JSON.parse(JSON.stringify(ui.sheet)) : null,
   ctab: ui.sheet?.k ? ui.ctab[ui.sheet.k] : undefined,
   y: scrollY,
@@ -110,13 +106,7 @@ function navBack() {
   const s = navHist.pop();
   navRestoring = true;
   tab = s.tab;
-  ui.lt = s.lt;
-  ui.btopic = s.btopic;
-  ui.strm = s.strm;
-  ui.strmOpen = s.strmOpen;
-  ui.pv = s.pv;
-  ui.pday = s.pday;
-  ui.tday = s.tday;
+  Object.assign(ui, s.on);
   if (s.sheet) {
     if (s.sheet.k) {
       if (s.ctab) ui.ctab[s.sheet.k] = s.ctab;
@@ -385,7 +375,7 @@ function renderSheetBody(top) {
           ? " goalsheet"
           : "");
   const V = sheetViews();
-  const h = (V[m] || profileView)();
+  const h = readOnce(V[m] || profileView);
   updBack();
   const kept = top ? null : keepInputs(b);
   if (top) b.replaceChildren(htmlToEl(h));
@@ -494,7 +484,7 @@ function renderMain() {
   }
   if (!S.setup && !ob) return startOnboarding();
   nav.hidden = document.getElementById("me").hidden = document.getElementById("remBtn").hidden = !!ob || VISIT;
-  remDraw();
+  remSoon();
   document.getElementById("guideBtn").hidden = !!ob || VISIT;
   document.getElementById("snd").innerHTML = icon(soundOn ? "sound" : "mute");
   document.getElementById("snd").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
@@ -545,13 +535,16 @@ function navTrail() {
       if (isPage()) ui.sheet = null;
       ui.strmOpen = null;
     },
-    root = (f) => ({
+    root = () => ({
       t: names[tab] || "Today",
       go: () => {
+        const page = isPage();
         leave();
         ui.strm = null;
         ui.tday = null;
-        f?.();
+        // from one of its sections, the tab's name goes to its first one
+        if (ui.seg) delete ui.seg[tab];
+        if (tab === "library" && !page) ui.lt = "topics";
         render();
         scrollTo(0, 0);
       },
@@ -594,6 +587,15 @@ function navTrail() {
     tr.forEach((c, i) => T.push(i < tr.length - 1 ? { t: c.t, go: () => strmCrumb(c.s || "", c.l) } : { t: c.t }));
   }
   if (isPage()) T.push({ t: document.getElementById("sheetTitle")?.textContent || "" });
+  // the section a page was opened from has no other way to go: the page is put away
+  T.forEach(
+    (c) =>
+      (c.go ||= () => {
+        leave();
+        render();
+        scrollTo(0, 0);
+      }),
+  );
   return T;
 }
 function fxCrumbs() {
@@ -654,7 +656,7 @@ Object.assign(ACT, {
     });
   },
   seg(b, e, a, k) {
-    navPush();
+    if (seg(b.dataset.k) !== b.dataset.v) navPush();
     ui.seg = { ...(ui.seg || {}), [b.dataset.k]: b.dataset.v };
     sfx("tap");
     render();

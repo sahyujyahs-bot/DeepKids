@@ -83,15 +83,19 @@
   --margin: #d7372b;
   --poster: "Rozha One", Georgia, serif;
   --body: "Mukta", system-ui, sans-serif;
+  /* corners: every rounded corner is one of these */
+  --r-sm: 4px; /* bars and ticks */
   --r: 8px;
   --r-lg: 12px;
   --r-xl: 14px;
+  --r-box: 16px;
+  --r-pill: 999px;
   --lift: none;
   --night: #1e1436;
   /* the calm look (approved redesign, Nov 2026): soft white cards on paper, round pills, one red action */
   --r-card: 20px;
   --side: 340px; /* IAm's column beside a lesson on a laptop */
-  --r-btn: 14px;
+  --r-btn: var(--r-xl);
   --shadow: 0 10px 24px -18px rgba(30, 30, 60, 0.45);
   --track: #efece2;
   --sunbg: #fdf2d6;
@@ -376,12 +380,12 @@ nav.nav button {
   border: 0;
   background: 0 0;
   color: var(--muted);
-  border-radius: 20px;
+  border-radius: var(--r-card);
   height: 54px;
   display: grid;
   justify-items: center;
   align-content: center;
-  gap: 1px;
+  gap: 2px;
   font: 600 var(--fs-small) var(--body);
 }
 nav.nav button .ico {
@@ -442,13 +446,13 @@ main {
 .track {
   position: relative;
   height: 14px;
-  border-radius: 9px;
+  border-radius: var(--r);
   background: var(--sunk);
 }
 .track span {
   position: absolute;
   inset: 0 auto 0 0;
-  border-radius: 9px;
+  border-radius: var(--r);
   background: var(--forest);
   transition: width 0.5s var(--ease-out);
 }
@@ -572,7 +576,7 @@ main {
   gap: 12px;
   align-items: center;
   padding: 10px 12px;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   background: color-mix(in srgb, var(--c) 18%, var(--surface));
 }
 .offer .bl {
@@ -643,7 +647,7 @@ main {
   font: var(--t-subtitle);
   color: var(--muted);
   padding: 4px 14px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   border: 2px dashed var(--line);
   justify-self: start;
 }
@@ -663,7 +667,7 @@ main {
 }
 .joke {
   border: 0;
-  border-radius: 26px;
+  border-radius: var(--r-card);
   padding: 18px;
   text-align: left;
   display: grid;
@@ -705,37 +709,18 @@ main {
 .joke .a {
   font-size: var(--fs-body);
   padding: 10px 14px;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   background: rgba(255, 255, 255, 0.9);
   animation: pop 0.3s;
   color: #2b2340;
 }
-.expi {
+.checks {
   display: grid;
-  grid-template-columns: auto 1fr auto;
-  gap: 12px;
-  align-items: center;
-  padding: 12px;
-  border-radius: 20px;
-  background: var(--surface);
-  box-shadow: var(--lift);
+  gap: 16px;
 }
-.daybadge {
-  font: var(--t-subheading);
-  width: 52px;
-  height: 52px;
-  border-radius: 16px;
-  background: var(--pist);
-  color: #2b2340;
+.checkrow {
   display: grid;
-  place-items: center;
-  line-height: 1;
-  text-align: center;
-}
-.daybadge small {
-  display: block;
-  font: var(--t-tag);
-  letter-spacing: 0.06em;
+  gap: 6px;
 }
 textarea.inp {
   height: auto;
@@ -799,14 +784,14 @@ dialog.sheet::backdrop {
 .ptrack {
   position: relative;
   height: 18px;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   background: rgba(255, 255, 255, 0.75);
   margin: 14px 18px 6px;
 }
 .ptrack span {
   position: absolute;
   inset: 0 auto 0 0;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   background: var(--c);
   transition: width 0.4s;
 }
@@ -851,7 +836,7 @@ dialog.sheet::backdrop {
   gap: 8px;
 }
 .ask {
-  border-radius: 18px;
+  border-radius: var(--r-box);
   padding: 14px 16px;
   background: color-mix(in srgb, var(--peri) 22%, var(--surface));
 }
@@ -865,7 +850,7 @@ dialog.sheet::backdrop {
   align-items: center;
   gap: 14px;
   padding: 10px 14px;
-  border-radius: 20px;
+  border-radius: var(--r-card);
   background: var(--sunk);
 }
 .timer svg {
@@ -882,7 +867,7 @@ dialog.sheet::backdrop {
   gap: 12px;
   align-items: center;
   padding: 10px;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   background: var(--sunk);
   border: 0;
   text-align: left;
@@ -925,7 +910,7 @@ dialog.sheet::backdrop {
   font: var(--t-subheading);
   width: 38px;
   height: 38px;
-  border-radius: 13px;
+  border-radius: var(--r-lg);
   background: var(--c);
   color: #2b2340;
   display: grid;
@@ -967,7 +952,7 @@ dialog.sheet::backdrop {
 }
 .voice .say {
   padding: 12px 14px;
-  border-radius: 6px 20px 20px 20px;
+  border-radius: var(--r-sm) var(--r-card) var(--r-card) var(--r-card);
   background: var(--surface);
   box-shadow: var(--lift);
 }
@@ -1074,7 +1059,7 @@ dialog.sheet::backdrop {
 }
 .taskacts {
   display: flex;
-  gap: 18px;
+  gap: 16px;
   margin-top: 6px;
 }
 .taskrow .meta {
@@ -1109,7 +1094,7 @@ dialog.sheet::backdrop {
 .opt {
   text-align: left;
   border: 0;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   background: var(--sunk);
   padding: 12px 14px;
   width: 100%;
@@ -1155,7 +1140,7 @@ dialog.sheet::backdrop {
 }
 .token {
   border: 0;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--sunk);
   padding: 8px 14px;
   font: var(--t-subtitle);
@@ -1172,7 +1157,7 @@ dialog.sheet::backdrop {
 }
 .bucket {
   border: 2.5px dashed var(--line);
-  border-radius: 18px;
+  border-radius: var(--r-box);
   padding: 10px;
   min-height: 86px;
   display: flex;
@@ -1189,7 +1174,7 @@ dialog.sheet::backdrop {
 .pad {
   width: 100%;
   height: 220px;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   background: var(--sunk);
   touch-action: none;
   display: block;
@@ -1201,7 +1186,7 @@ dialog.sheet::backdrop {
 }
 .mitem {
   border: 0;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   padding: 10px 12px;
   background: var(--sunk);
   text-align: left;
@@ -1216,7 +1201,7 @@ dialog.sheet::backdrop {
 }
 .bar {
   height: 12px;
-  border-radius: 9px;
+  border-radius: var(--r);
   background: var(--sunk);
   overflow: hidden;
 }
@@ -1224,7 +1209,7 @@ dialog.sheet::backdrop {
   display: block;
   height: 100%;
   background: var(--c, var(--good));
-  border-radius: 9px;
+  border-radius: var(--r);
   transition: width 0.4s;
 }
 .wgrid {
@@ -1239,7 +1224,7 @@ dialog.sheet::backdrop {
 }
 .wt {
   height: 54px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   display: grid;
   place-items: center;
   font: var(--t-figure);
@@ -1281,13 +1266,13 @@ dialog.sheet::backdrop {
 }
 .kb div {
   display: flex;
-  gap: 5px;
+  gap: 6px;
 }
 .kb button {
   min-width: 31px;
   height: 48px;
   border: 0;
-  border-radius: 11px;
+  border-radius: var(--r-lg);
   background: var(--surface);
   box-shadow: 0 3px 0 var(--line);
   font: var(--t-label);
@@ -1355,7 +1340,7 @@ dialog.sheet::backdrop {
 .oddgrid button {
   height: 88px;
   border: 0;
-  border-radius: 22px;
+  border-radius: var(--r-card);
   background: var(--surface);
   box-shadow:
     0 4px 0 var(--line),
@@ -1402,7 +1387,7 @@ dialog.sheet::backdrop {
 }
 .blk {
   position: absolute;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   padding: 3px 8px;
   font: var(--t-tag);
   overflow: hidden;
@@ -1426,13 +1411,13 @@ dialog.sheet::backdrop {
 }
 .dpick {
   display: flex;
-  gap: 5px;
+  gap: 6px;
   flex-wrap: wrap;
 }
 .dpick button {
   min-width: 44px;
   height: var(--tap);
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   border: 0;
   background: var(--sunk);
   font: var(--t-label);
@@ -1519,7 +1504,7 @@ dialog.sheet::backdrop {
   font: var(--t-label);
   background: color-mix(in srgb, var(--bg) 85%, transparent);
   padding: 2px 6px;
-  border-radius: 8px;
+  border-radius: var(--r);
 }
 .node .sub {
   font: var(--t-tag);
@@ -1532,7 +1517,7 @@ dialog.sheet::backdrop {
   align-items: center;
   padding: 10px;
   border: 0;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   background: var(--surface);
   text-align: left;
   width: 100%;
@@ -1542,7 +1527,7 @@ dialog.sheet::backdrop {
   font: var(--t-subtitle);
   width: 44px;
   height: 44px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   display: grid;
   place-items: center;
   background: color-mix(in srgb, var(--c) 14%, #fff);
@@ -1708,7 +1693,7 @@ dialog.sheet::backdrop {
 .wkbars i {
   width: min(26px, 100%);
   min-height: 4px;
-  border-radius: 6px 6px 0 0;
+  border-radius: var(--r-sm) var(--r-sm) 0 0;
   background: var(--good);
 }
 .lessonrow {
@@ -1780,7 +1765,7 @@ dialog.sheet::backdrop {
     top: 24px;
     align-self: start;
     padding: 24px;
-    border-radius: 20px;
+    border-radius: var(--r-card);
     background: var(--surface);
     box-shadow: var(--shadow, 0 4px 18px rgba(43, 35, 64, 0.08));
   }
@@ -1822,7 +1807,7 @@ dialog.sheet::backdrop {
     align-content: start;
     text-align: left;
     padding: 16px;
-    border-radius: 16px;
+    border-radius: var(--r-box);
     border: 2px solid var(--line);
     background: var(--surface);
     cursor: pointer;
@@ -1944,7 +1929,7 @@ dialog.mini::backdrop {
   font: var(--t-body);
   color: var(--muted);
   padding: 12px 14px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--track);
 }
 @media (max-width: 400px) {
@@ -2082,14 +2067,14 @@ dialog.mini::backdrop {
 .trkbar {
   position: relative;
   height: 16px;
-  border-radius: 8px;
+  border-radius: var(--r);
   background: var(--sunk);
   overflow: hidden;
 }
 .trkbar i {
   position: absolute;
   inset: 0 auto 0 0;
-  border-radius: 8px;
+  border-radius: var(--r);
   background: var(--c);
 }
 .trkline {
@@ -2108,7 +2093,7 @@ dialog.mini::backdrop {
 .trkchip {
   font: var(--t-subtitle);
   padding: 3px 10px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: color-mix(in srgb, var(--good) 16%, var(--surface));
   color: var(--good);
 }
@@ -2135,7 +2120,7 @@ dialog.mini::backdrop {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   height: 30px;
-  border-radius: 10px;
+  border-radius: var(--r);
   background: var(--sunk);
   overflow: hidden;
 }
@@ -2256,7 +2241,7 @@ dialog.mini::backdrop {
 }
 .whos button {
   border: 0;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   height: 38px;
   padding: 0 14px;
   font: var(--t-label);
@@ -2275,7 +2260,7 @@ dialog.mini::backdrop {
   gap: 10px;
   align-items: center;
   padding: 10px;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   background: var(--sunk);
 }
 .parsed.off {
@@ -2292,7 +2277,7 @@ dialog.mini::backdrop {
   align-items: center;
   text-align: left;
   border: 0;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   padding: 10px 14px;
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
   font: var(--t-subtitle);
@@ -2346,7 +2331,7 @@ dialog.mini::backdrop {
 }
 .mday {
   border: 0;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--surface);
   box-shadow: var(--lift);
   min-height: 58px;
@@ -2354,7 +2339,7 @@ dialog.mini::backdrop {
   display: grid;
   align-content: start;
   justify-items: center;
-  gap: 3px;
+  gap: 4px;
 }
 .mday b {
   font: var(--t-label);
@@ -2383,12 +2368,12 @@ dialog.mini::backdrop {
 }
 .beads i.ev {
   background: var(--gum);
-  border-radius: 2px;
+  border-radius: var(--r-sm);
   transform: rotate(45deg);
   opacity: 1;
 }
 .quote {
-  border-radius: 20px;
+  border-radius: var(--r-card);
   padding: 14px 16px;
   background: color-mix(in srgb, var(--c) 22%, var(--surface));
   display: grid;
@@ -2398,7 +2383,7 @@ dialog.mini::backdrop {
   font: var(--t-subheading);
 }
 .rcardj {
-  border-radius: 18px;
+  border-radius: var(--r-box);
   background: var(--sunk);
   padding: 12px;
   display: grid;
@@ -2438,7 +2423,7 @@ dialog.mini::backdrop {
 .lwlines i {
   display: block;
   height: 8px;
-  border-radius: 4px;
+  border-radius: var(--r-sm);
   background: linear-gradient(90deg, var(--line), var(--sun), var(--line));
   background-size: 200% 100%;
   animation: lwshine 1.4s linear infinite;
@@ -2467,7 +2452,7 @@ dialog.mini::backdrop {
   margin-top: 8px;
 }
 .topic {
-  border-radius: 18px;
+  border-radius: var(--r-box);
   background: var(--surface);
   box-shadow: var(--lift);
   padding: 10px 12px;
@@ -2475,7 +2460,7 @@ dialog.mini::backdrop {
 .trow .no {
   width: 40px;
   height: 40px;
-  border-radius: 13px;
+  border-radius: var(--r-lg);
   display: grid;
   place-items: center;
   font: var(--t-subtitle);
@@ -2558,12 +2543,12 @@ dialog.mini::backdrop {
   margin-right: auto;
   min-width: 0;
   cursor: pointer;
-  border-radius: 16px;
+  border-radius: var(--r-box);
 }
 .btn.big {
   height: 54px;
   font-size: var(--fs-head);
-  border-radius: 16px !important;
+  border-radius: var(--r-box) !important;
 }
 .nudge {
   margin-top: 12px;
@@ -2574,7 +2559,7 @@ dialog.mini::backdrop {
   align-items: center;
   text-align: left;
   border: 0;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   padding: 8px 14px;
   background: color-mix(in srgb, var(--peri) 22%, var(--surface));
   font: var(--t-label);
@@ -2601,7 +2586,7 @@ dialog.mini::backdrop {
   align-items: center;
   text-align: left;
   border: 0;
-  border-radius: 20px;
+  border-radius: var(--r-card);
   padding: 12px 16px;
   background: var(--surface);
   box-shadow: var(--lift);
@@ -2636,7 +2621,7 @@ dialog.mini::backdrop {
   align-items: center;
   text-align: left;
   border: 0;
-  border-radius: 20px;
+  border-radius: var(--r-card);
   padding: 10px 14px;
   background: var(--peri);
   color: #fff;
@@ -2664,7 +2649,7 @@ dialog.mini::backdrop {
   gap: 6px;
   margin: 10px 0;
   padding: 10px 12px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: rgba(43, 35, 64, 0.04);
   border-left: 4px solid var(--c, #b6d693);
 }
@@ -2699,7 +2684,7 @@ dialog.mini::backdrop {
   justify-self: start;
   font: var(--t-caption);
   padding: 3px 10px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   background: #eee;
 }
 .vst.accepted {
@@ -2734,6 +2719,7 @@ dialog.mini::backdrop {
   font-size: var(--fs-small);
 }
 .calt {
+  flex: 1;
   display: grid;
   min-width: 92px;
   text-align: center;
@@ -2831,7 +2817,7 @@ dialog.mini::backdrop {
   align-items: center;
   gap: 6px;
   padding: 6px 10px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   background: var(--surface);
   box-shadow: inset 0 0 0 1.5px var(--line);
   font: var(--t-label);
@@ -2875,7 +2861,7 @@ dialog.mini::backdrop {
   display: grid;
   gap: 2px;
   padding: 10px 12px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   margin-bottom: 10px;
 }
 .src b {
@@ -2898,7 +2884,7 @@ dialog.mini::backdrop {
   justify-content: space-between;
   align-items: center;
   padding: 10px 14px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--surface);
 }
 .spent b {
@@ -2908,7 +2894,7 @@ dialog.mini::backdrop {
   margin-left: auto;
   min-height: var(--tap);
   padding: 6px 10px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   background: var(--surface);
   box-shadow: inset 0 0 0 1.5px var(--line);
   font: var(--t-label);
@@ -2931,7 +2917,7 @@ dialog.mini::backdrop {
   align-items: center;
   gap: 4px;
   padding: 6px 8px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   background: #2b2340;
   color: #fff;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
@@ -3019,7 +3005,7 @@ dialog #voxbar {
 .pts .ans {
   font-size: var(--fs-body);
   padding: 6px 10px;
-  border-radius: 10px;
+  border-radius: var(--r);
   background: #e3f3ec;
   color: #24553a;
 }
@@ -3028,7 +3014,7 @@ dialog #voxbar {
   gap: 6px;
   margin-top: 8px;
   padding: 8px 10px;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   background: rgba(43, 35, 64, 0.05);
 }
 .wkctl.started {
@@ -3073,14 +3059,14 @@ ol.fq {
 .fimg {
   max-width: 100%;
   width: 280px;
-  border-radius: 10px;
+  border-radius: var(--r);
   border: 1px solid rgba(43, 35, 64, 0.15);
   background: #fff;
 }
 .fans {
   background: rgba(43, 35, 64, 0.05);
   padding: 6px 10px;
-  border-radius: 10px;
+  border-radius: var(--r);
 }
 table.ftab {
   border-collapse: collapse;
@@ -3100,7 +3086,7 @@ table.ftab th {
 .bub {
   max-width: 88%;
   padding: 10px 14px;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   font-size: var(--fs-body);
 }
 .bub.cl {
@@ -3132,7 +3118,7 @@ table.ftab th {
 }
 .tile {
   background: var(--surface);
-  border-radius: 16px;
+  border-radius: var(--r-box);
   padding: 12px 14px;
   display: grid;
   gap: 2px;
@@ -3159,7 +3145,7 @@ table.ftab th {
 .tlegend i {
   width: 12px;
   height: 12px;
-  border-radius: 3px;
+  border-radius: var(--r-sm);
   display: inline-block;
 }
 i.life {
@@ -3218,7 +3204,7 @@ i.life {
   min-height: 2px;
 }
 .tstack i:last-child {
-  border-radius: 4px 4px 0 0;
+  border-radius: var(--r-sm) var(--r-sm) 0 0;
 }
 .tx {
   position: absolute;
@@ -3245,7 +3231,7 @@ i.life {
   color: #fff;
   font-size: var(--fs-small);
   padding: 8px 10px;
-  border-radius: 10px;
+  border-radius: var(--r);
   white-space: pre;
   max-width: 260px;
 }
@@ -3255,7 +3241,7 @@ i.life {
 }
 .hb {
   height: 12px;
-  border-radius: 6px;
+  border-radius: var(--r-sm);
   background: rgba(43, 35, 64, 0.07);
   overflow: hidden;
 }
@@ -3264,7 +3250,7 @@ i.life {
   height: 100%;
   background: var(--aqua);
   min-width: 6px;
-  border-radius: 0 4px 4px 0;
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
 }
 .tday summary {
   cursor: pointer;
@@ -3292,7 +3278,7 @@ table.rtab th {
 .grade {
   font: var(--t-subtitle);
   padding: 4px 12px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   background: #fff0c9;
 }
 .pk.warn {
@@ -3326,7 +3312,7 @@ table.rtab th {
   align-items: center;
   text-align: left;
   padding: 14px 16px;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   border: 2px solid rgba(43, 35, 64, 0.12);
   background: var(--surface);
   font-size: var(--fs-head);
@@ -3353,7 +3339,7 @@ table.rtab th {
 .exdots {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
+  gap: 6px;
 }
 .exdots button {
   width: 14px;
@@ -3399,7 +3385,7 @@ table.rtab th {
   gap: 2px;
   text-align: left;
   padding: 14px 16px;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   border: 2px solid rgba(43, 35, 64, 0.12);
   background: var(--surface);
   cursor: pointer;
@@ -3500,27 +3486,27 @@ a.btn {
 }
 /* a screen arrives: each block rises and settles, one after another */
 #main.enter > .wrap > * {
-  animation: dkin 0.7s var(--ease-spring) both;
+  animation: dkin 0.3s var(--ease-out) both;
 }
 #main.enter > .wrap > :nth-child(2) {
-  animation-delay: 0.08s;
+  animation-delay: 0.02s;
 }
 #main.enter > .wrap > :nth-child(3) {
-  animation-delay: 0.16s;
+  animation-delay: 0.04s;
 }
 #main.enter > .wrap > :nth-child(4) {
-  animation-delay: 0.24s;
+  animation-delay: 0.06s;
 }
 #main.enter > .wrap > :nth-child(5) {
-  animation-delay: 0.32s;
+  animation-delay: 0.08s;
 }
 #main.enter > .wrap > :nth-child(n + 6) {
-  animation-delay: 0.4s;
+  animation-delay: 0.1s;
 }
 @keyframes dkin {
   0% {
     opacity: 0;
-    transform: translateY(36px) scale(0.96);
+    transform: translateY(16px);
   }
 }
 .iopt,
@@ -3565,7 +3551,7 @@ button.card:active,
   align-items: flex-end;
   gap: 8px;
   padding: 6px;
-  border-radius: 26px;
+  border-radius: var(--r-card);
   background: var(--surface);
   border: 2px solid rgba(43, 35, 64, 0.12);
   transition: border-color 0.15s;
@@ -3592,7 +3578,7 @@ button.card:active,
   flex-wrap: wrap;
   justify-content: space-between;
   padding: 8px;
-  border-radius: 20px;
+  border-radius: var(--r-card);
 }
 .composer.tall .inp {
   order: -1;
@@ -3637,7 +3623,7 @@ button.card:active,
 .dots {
   justify-content: center;
   display: flex;
-  gap: 3px;
+  gap: 4px;
 }
 .dots i {
   width: 5px;
@@ -3667,7 +3653,7 @@ button.card:active,
   min-height: 54px;
   padding: 6px 8px 6px 6px;
   border: 0;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: linear-gradient(90deg, #ece8fb, #f7f3e8);
   color: var(--peri);
   font: var(--t-label);
@@ -3684,7 +3670,7 @@ button.card:active,
 .dumpline .dlplus {
   flex: none;
   padding: 6px 12px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--sun);
   color: var(--onbright);
   font: var(--t-subtitle);
@@ -3774,7 +3760,7 @@ button.card:active,
   color: var(--forest);
   background: #fff;
   padding: 6px 12px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   box-shadow: 0 6px 18px rgba(43, 35, 64, 0.18);
   animation: dkburst 0.9s ease-out forwards;
   width: max-content;
@@ -3888,7 +3874,7 @@ button.card:active,
   flex: none;
   min-width: 26px;
   padding: 2px 9px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--surface);
   color: var(--muted);
   font: var(--t-caption);
@@ -3934,7 +3920,7 @@ button.card:active,
   display: grid;
   gap: 6px;
   padding: 12px 14px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
   font: var(--t-label);
 }
@@ -3994,7 +3980,7 @@ button.card:active,
 .galhead {
   display: grid;
   grid-template-columns: 88px 1fr;
-  gap: 18px;
+  gap: 16px;
   align-items: center;
 }
 .galface {
@@ -4036,7 +4022,7 @@ button.card:active,
 .upgrid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 3px;
+  gap: 4px;
 }
 .uptile {
   position: relative;
@@ -4148,7 +4134,7 @@ button.card:active,
   gap: 10px;
   align-items: center;
   padding: 12px;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   background: #fff0c9;
   border: 2px dashed rgba(43, 35, 64, 0.15);
 }
@@ -4168,7 +4154,7 @@ button.card:active,
 }
 .pluslist li {
   padding: 10px 12px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--surface);
 }
 .trow {
@@ -4178,7 +4164,7 @@ button.card:active,
   gap: 10px;
   align-items: center;
   padding: 12px;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   background: var(--surface);
 }
 .trow b {
@@ -4311,11 +4297,11 @@ button.card:active,
 }
 .fl {
   display: inline-flex;
-  gap: 5px;
+  gap: 6px;
   align-items: center;
   font-size: var(--fs-small);
   padding: 4px 10px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
 }
 .fl i {
   font-style: normal;
@@ -4341,7 +4327,7 @@ button.card:active,
   width: 100%;
   padding: 14px;
   border: 1.5px solid var(--line);
-  border-radius: 16px;
+  border-radius: var(--r-box);
   background: var(--surface);
   color: var(--ink);
   text-align: left;
@@ -4411,7 +4397,7 @@ button.card:active,
   width: 100%;
   height: 72vh;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   background: #eee;
   margin-top: 8px;
 }
@@ -4497,7 +4483,7 @@ button.card:active,
   bottom: 92px;
   z-index: 9999;
   border: 0;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   padding: 10px 14px;
   font: var(--t-subtitle);
   background: #2b2340;
@@ -4535,7 +4521,7 @@ button.card:active,
 .dked {
   background: #fff;
   color: #2b2340;
-  border-radius: 20px;
+  border-radius: var(--r-card);
   padding: 16px;
   display: grid;
   gap: 10px;
@@ -4546,7 +4532,7 @@ button.card:active,
   box-sizing: border-box;
   font: var(--t-body);
   border: 2px solid #e6dfd2;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   padding: 10px;
   resize: vertical;
 }
@@ -4593,7 +4579,7 @@ html:has(.fxdlg[open]) {
 .fximg.fxsq {
   --mh: 44dvh;
   --ar: 1;
-  border-radius: 18px;
+  border-radius: var(--r-box);
 }
 .fximg.free {
   background: #fff;
@@ -4661,19 +4647,19 @@ html:has(.fxdlg[open]) {
 }
 .fxpo {
   background: var(--sunk);
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   padding: 10px 12px;
   font-size: var(--fs-body) !important;
 }
 .fxadult {
   background: color-mix(in srgb, var(--gum) 25%, var(--surface));
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   padding: 10px 12px;
   font-weight: 700;
 }
 .fxthink {
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   padding: 10px 12px;
 }
 .fxb {
@@ -4725,7 +4711,7 @@ html:has(.fxdlg[open]) {
 }
 .fxask {
   background: var(--surface);
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   padding: 10px 12px;
 }
 .fxask summary {
@@ -4746,7 +4732,7 @@ html:has(.fxdlg[open]) {
 }
 .fxcats b {
   padding: 6px 12px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   background: color-mix(in srgb, var(--aqua) 16%, var(--surface));
   font-size: var(--fs-body);
 }
@@ -4808,7 +4794,7 @@ html:has(.fxdlg[open]) {
   min-width: 0;
   overflow-wrap: anywhere;
   background: var(--surface);
-  border-radius: 20px;
+  border-radius: var(--r-card);
   padding: 16px;
   box-shadow: var(--lift);
   display: grid;
@@ -4902,7 +4888,7 @@ input.fxin {
 .sim3d {
   position: relative;
   aspect-ratio: 4/3;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   overflow: hidden;
   background: radial-gradient(ellipse at 50% 30%, #1d2a4a, #0b1226);
 }
@@ -4919,7 +4905,7 @@ input.fxin {
 }
 .tutboard .fxsim .sim3d {
   margin-inline: 0;
-  border-radius: 16px;
+  border-radius: var(--r-box);
 }
 /* on a wide screen the picture is no taller than 42% of the window, so the picture, what is happening and the sliders
    fit on the screen together */
@@ -4943,7 +4929,7 @@ input.fxin {
   max-height: 34%;
   overflow: auto;
   padding: 4px 10px;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   background: rgba(8, 14, 32, 0.7);
   color: #fff;
   font: var(--t-caption);
@@ -5070,7 +5056,7 @@ body.ai-locked .fxfab .iam::after {
   background: var(--ink);
   color: #fff;
   font: var(--t-tag);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   padding: 1px 10px;
 }
 /* I am (17-iam.js): the Guru seated on a stone step, with eyelids and a mouth laid over his face. He breathes and blinks;
@@ -5210,7 +5196,7 @@ dialog .fxfab {
 }
 .fxcbox {
   background: var(--bg);
-  border-radius: 24px 24px 0 0;
+  border-radius: var(--r-card) var(--r-card) 0 0;
   display: flex;
   flex-direction: column;
   height: 80dvh;
@@ -5272,7 +5258,7 @@ dialog .fxfab {
 .fxm {
   max-width: 85%;
   padding: 10px 14px;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   font-size: var(--fs-body);
   white-space: pre-wrap;
 }
@@ -5355,7 +5341,7 @@ dialog .fxfab {
 }
 .tutmap li {
   padding: 8px 10px;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   font-size: var(--fs-small);
   color: var(--muted);
 }
@@ -5438,7 +5424,7 @@ body:has(#fxTutor[open]) #fxFab {
 .fxcin textarea {
   flex: 1;
   border: 2px solid var(--line);
-  border-radius: 16px;
+  border-radius: var(--r-box);
   padding: 10px 12px;
   resize: none;
   font: var(--t-label);
@@ -5454,7 +5440,7 @@ body:has(#fxTutor[open]) #fxFab {
 .fxviews p {
   margin: 6px 0;
   padding: 8px 12px;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   background: var(--sunk);
 }
 
@@ -5462,7 +5448,7 @@ body:has(#fxTutor[open]) #fxFab {
   display: grid;
   gap: 4px;
   background: var(--surface);
-  border-radius: 16px;
+  border-radius: var(--r-box);
   padding: 12px 14px;
   font-size: var(--fs-body);
   box-shadow: var(--lift);
@@ -5481,7 +5467,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxpc {
   min-height: 96px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   padding: 10px;
   font: var(--t-subtitle);
   background: hsl(var(--h) 80% 93%);
@@ -5501,7 +5487,7 @@ body:has(#fxTutor[open]) #fxFab {
 .fxpc .fximg {
   --mh: 30dvh;
   width: 100%;
-  border-radius: 10px;
+  border-radius: var(--r);
   margin-bottom: 6px;
 }
 .fxpc .pcf {
@@ -5677,7 +5663,7 @@ body:has(#fxTutor[open]) #fxFab {
   display: inline-block;
   width: 12px;
   height: 12px;
-  border-radius: 4px;
+  border-radius: var(--r-sm);
   margin-right: 6px;
   vertical-align: -1px;
 }
@@ -5704,7 +5690,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxvid {
   aspect-ratio: 16/9;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   overflow: hidden;
   background: #000;
   display: grid;
@@ -5719,7 +5705,7 @@ body:has(#fxTutor[open]) #fxFab {
 .fxchart {
   margin: 4px 0;
   background: var(--surface);
-  border-radius: 18px;
+  border-radius: var(--r-box);
   padding: 12px;
   box-shadow: var(--lift);
   min-width: 0;
@@ -5823,7 +5809,7 @@ body:has(#fxTutor[open]) #fxFab {
   display: grid;
   gap: 2px;
   background: var(--surface);
-  border-radius: 16px;
+  border-radius: var(--r-box);
   padding: 12px 14px;
   box-shadow: var(--lift);
 }
@@ -5837,7 +5823,7 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxsheet {
   background: #fff;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   padding: 8px;
   overflow-x: auto;
 }
@@ -5848,7 +5834,7 @@ body:has(#fxTutor[open]) #fxFab {
 .fxexp {
   width: 100%;
   max-height: 62dvh;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   background: #000;
 }
 .fxsetup {
@@ -5869,7 +5855,7 @@ body:has(#fxTutor[open]) #fxFab {
   margin: 0;
   scroll-snap-align: start;
   background: var(--surface);
-  border-radius: 16px;
+  border-radius: var(--r-box);
   padding: 10px;
   box-shadow: var(--lift);
   display: grid;
@@ -5885,14 +5871,14 @@ body:has(#fxTutor[open]) #fxFab {
 }
 .fxsetrow .fximg {
   --mh: 100dvh;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
 }
 .fxsetrow figcaption {
   font: var(--t-subtitle);
 }
 .fxrefn {
   background: color-mix(in srgb, var(--sun) 30%, var(--surface));
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   padding: 9px 12px;
   font: var(--t-subtitle) !important;
 }
@@ -5904,7 +5890,7 @@ body:has(#fxTutor[open]) #fxFab {
   align-items: center;
   gap: 4px;
   padding: 3px 10px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: color-mix(in srgb, var(--kc) 16%, var(--surface));
   color: color-mix(in srgb, var(--kc) 75%, #000);
   font: var(--t-label);
@@ -5924,7 +5910,7 @@ body:has(#fxTutor[open]) #fxFab {
   max-width: 100%;
   max-height: 52dvh;
   margin: 0 auto;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
 }
 body.ai-locked [data-fx="askcard"]::after,
 body.ai-locked [data-fx="thinkcard"]::after,
@@ -5996,7 +5982,7 @@ body.ai-locked [data-fx="photo"]::after {
   place-items: center;
   background: color-mix(in srgb, var(--c) 14%, #fff) !important;
   color: var(--c) !important;
-  border-radius: 12px !important;
+  border-radius: var(--r-lg) !important;
 }
 .tr .t,
 .tr .num {
@@ -6083,7 +6069,7 @@ body.ai-locked [data-fx="photo"]::after {
   gap: 6px;
   white-space: nowrap;
   max-width: 100%;
-  border-radius: 999px !important;
+  border-radius: var(--r-pill) !important;
   font: var(--t-label) !important;
   background: var(--surface) !important;
   border: 1.5px solid var(--rule);
@@ -6101,7 +6087,7 @@ body.ai-locked [data-fx="photo"]::after {
   max-width: 100%;
   padding: 0 34px 0 14px;
   border: 0;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: none;
   appearance: none;
   field-sizing: content;
@@ -6251,7 +6237,7 @@ body.ai-locked [data-fx="photo"]::after {
   background: var(--sunk);
   color: var(--muted);
   white-space: nowrap;
-  border-radius: 999px !important;
+  border-radius: var(--r-pill) !important;
   font: var(--t-label) !important;
 }
 .hightag {
@@ -6259,7 +6245,7 @@ body.ai-locked [data-fx="photo"]::after {
   width: max-content;
   max-width: 100%;
   padding: 2px 9px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--sunbg);
   color: var(--sunink);
   font: var(--t-caption);
@@ -6285,7 +6271,7 @@ body.ai-locked [data-fx="photo"]::after {
   overflow-x: auto;
   scrollbar-width: none;
   background: var(--track);
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   padding: 4px;
   gap: 2px;
 }
@@ -6294,7 +6280,7 @@ body.ai-locked [data-fx="photo"]::after {
   min-height: 44px;
   padding: 0 16px;
   white-space: nowrap;
-  border-radius: 11px !important;
+  border-radius: var(--r-lg) !important;
   font: var(--t-label) !important;
   border: 0 !important;
   box-shadow: none !important;
@@ -6328,7 +6314,7 @@ body.ai-locked [data-fx="photo"]::after {
   border-color: var(--ink) !important;
 }
 :focus-visible {
-  border-radius: 10px;
+  border-radius: var(--r);
   outline: 2.5px solid var(--sun) !important;
   outline-offset: 2px;
 }
@@ -6399,7 +6385,7 @@ header.top .iconbtn {
   margin: 10px 0;
   border-left: 4px solid var(--margin) !important;
   background: #fff8f6 !important;
-  border-radius: 4px !important;
+  border-radius: var(--r-sm) !important;
 }
 .fxtruth h2 {
   font: var(--t-heading);
@@ -6417,7 +6403,7 @@ header.top .hello b {
   background: var(--sunbg) !important;
   border: 0 !important;
   color: var(--ink) !important;
-  border-radius: 12px !important;
+  border-radius: var(--r-lg) !important;
 }
 .menurow .ic .ico {
   stroke: var(--ink) !important;
@@ -6446,11 +6432,11 @@ header.top .hello b {
   width: 72px;
   height: 72px;
   object-fit: contain;
-  border-radius: 8px;
+  border-radius: var(--r);
 }
 .fxcont > span {
   display: grid;
-  gap: 3px;
+  gap: 4px;
 }
 .fxcont b {
   font: var(--t-subheading);
@@ -6459,7 +6445,7 @@ header.top .hello b {
   flex: 1;
   display: block;
   height: 8px;
-  border-radius: 4px;
+  border-radius: var(--r-sm);
   background: var(--sunk);
   overflow: hidden;
 }
@@ -6597,7 +6583,7 @@ header.top #snd {
   width: 100%;
   height: 230px;
   object-fit: cover;
-  border-radius: 18px;
+  border-radius: var(--r-box);
 }
 .fxslide2 h2 {
   font-size: var(--fs-title);
@@ -6617,7 +6603,7 @@ header.top #snd {
 }
 .fxpts div {
   display: grid;
-  gap: 3px;
+  gap: 4px;
   align-content: start;
   padding: 2px 14px 2px 0;
 }
@@ -6650,7 +6636,7 @@ header.top #snd {
 .fxdots i.on {
   background: var(--ink);
   width: 22px;
-  border-radius: 4px;
+  border-radius: var(--r-sm);
 }
 header.top {
   color: #fff;
@@ -6697,7 +6683,7 @@ header.top .wrap {
 }
 .fxfold {
   border: 1.5px solid var(--rule);
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   padding: 12px 14px;
   background: #fff;
 }
@@ -6794,7 +6780,7 @@ header.top #backTop {
   min-width: 18px;
   height: 18px;
   padding: 0 4px;
-  border-radius: 9px;
+  border-radius: var(--r);
   background: var(--tang);
   color: #fff;
   font: var(--t-tag);
@@ -6943,7 +6929,7 @@ header.top #backTop {
 }
 .rsdots {
   display: flex;
-  gap: 5px;
+  gap: 6px;
   flex-wrap: wrap;
 }
 .rsdots button {
@@ -6951,7 +6937,7 @@ header.top #backTop {
   height: 8px;
   padding: 0;
   border: 0;
-  border-radius: 4px;
+  border-radius: var(--r-sm);
   background: var(--line);
   cursor: pointer;
 }
@@ -7119,7 +7105,7 @@ header.top #backTop {
 }
 .lifeskill {
   padding: 8px 12px;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   background: color-mix(in srgb, var(--pist) 16%, var(--surface));
 }
 
@@ -7187,7 +7173,7 @@ header.top #backTop {
 .slips span {
   padding: 6px 12px;
   border: 1.5px dashed var(--ink);
-  border-radius: 8px;
+  border-radius: var(--r);
   background: var(--surface);
   font-weight: 700;
 }
@@ -7203,7 +7189,7 @@ header.top #backTop {
   min-height: 96px;
   padding: 8px;
   border: 2px solid var(--ink);
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--peri);
   color: #fff;
   font: var(--t-title);
@@ -7224,13 +7210,13 @@ header.top #backTop {
 .wsgrid {
   display: grid;
   grid-template-columns: repeat(var(--n), 1fr);
-  gap: 3px;
+  gap: 4px;
   max-width: 440px;
 }
 .wsgrid button {
   aspect-ratio: 1;
   border: 0;
-  border-radius: 6px;
+  border-radius: var(--r-sm);
   background: var(--sunk);
   color: var(--ink);
   font: var(--t-subtitle);
@@ -7285,7 +7271,7 @@ header.top #backTop {
   min-height: 216px;
   margin-top: 8px;
   overflow: hidden;
-  border-radius: 24px;
+  border-radius: var(--r-card);
   box-shadow: var(--shadow);
 }
 /* the day's picture breathes: a slow zoom and drift, so the sky feels alive */
@@ -7345,7 +7331,7 @@ header.top #backTop {
 .season.varsha i {
   width: 2px;
   height: 30px;
-  border-radius: 2px;
+  border-radius: var(--r-sm);
   background: linear-gradient(transparent, #fff);
   animation-name: rainfall;
   animation-duration: calc(0.8s + var(--w) * 0.05s);
@@ -7395,7 +7381,7 @@ header.top #backTop {
   }
 }
 #main.enter .therotxt {
-  animation: dktitle 0.8s var(--ease-out) 0.25s both;
+  animation: dktitle 0.35s var(--ease-out) both;
 }
 /* a settings card that opens: the arrow turns down */
 .planfold {
@@ -7448,7 +7434,7 @@ header.top #backTop {
 .thero p > span {
   white-space: nowrap;
   padding: 3px 10px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   background: rgb(255 255 255 / 78%);
   box-shadow: inset 0 0 0 1px rgb(31 36 64 / 10%);
 }
@@ -7472,7 +7458,6 @@ header.top #backTop {
 }
 .calhead {
   grid-template-columns: 58px 1fr 1fr;
-  padding-right: 10px;
   font: var(--t-label);
   text-align: center;
   color: var(--muted);
@@ -7518,7 +7503,7 @@ header.top #backTop {
 .tt.compact .tcard {
   gap: 10px;
   padding: 10px 12px;
-  border-radius: 16px !important;
+  border-radius: var(--r-box) !important;
   background: color-mix(in srgb, var(--c, var(--muted)) 17%, var(--surface)) !important;
   box-shadow: inset 5px 0 0 var(--c, var(--muted));
 }
@@ -7550,7 +7535,7 @@ header.top #backTop {
   height: 52px;
   padding: 0;
   overflow: hidden;
-  border-radius: 14px !important;
+  border-radius: var(--r-xl) !important;
 }
 .tcard .ic.pic img {
   width: 100%;
@@ -7757,7 +7742,7 @@ header.top #backTop {
 .jnybar {
   height: 10px;
   margin: 10px 0 4px;
-  border-radius: 5px;
+  border-radius: var(--r-sm);
   background: var(--line);
   overflow: hidden;
 }
@@ -7837,7 +7822,7 @@ header.top #backTop {
 .fxtier {
   display: inline-block;
   padding: 1px 8px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   font: var(--t-tag);
   font-style: normal;
   border: 1px solid var(--line);
@@ -7994,13 +7979,13 @@ header.top #backTop {
   width: 92px;
   height: auto;
   max-height: 130px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   object-fit: contain;
   flex: none;
 }
 .fxuc {
   display: grid;
-  gap: 3px;
+  gap: 4px;
   justify-items: start;
   min-width: 0;
 }
@@ -8020,7 +8005,7 @@ header.top #backTop {
   justify-self: start;
   margin-top: 2px;
   padding: 2px 9px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--aquabg);
   color: var(--aqua);
   font: var(--t-caption);
@@ -8186,7 +8171,7 @@ header.top #backTop {
   display: grid;
   min-width: 80px;
   padding: 10px 14px;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   background: var(--surface);
   box-shadow: var(--shadow);
   font: var(--t-body);
@@ -8317,7 +8302,7 @@ header.top #backTop {
   min-height: 44px;
   padding: 0 16px;
   border: 1.5px solid var(--rule);
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   background: var(--surface);
   font: var(--t-label);
 }
@@ -8443,7 +8428,7 @@ header.top #backTop {
   flex: none;
   display: grid;
   place-items: center;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: color-mix(in srgb, var(--kc) 16%, #fff);
   color: var(--kd);
 }
@@ -8556,7 +8541,7 @@ header.top #backTop {
   width: 44px;
   height: 44px;
   border: 0;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   background: none;
   font-size: var(--fs-head);
 }
@@ -8579,7 +8564,7 @@ header.top #backTop {
   gap: 4px;
   padding: 12px 14px;
   background: var(--sunbg);
-  border-radius: 14px;
+  border-radius: var(--r-xl);
 }
 .fxwhat b {
   font: var(--t-subtitle);
@@ -8601,7 +8586,7 @@ header.top #backTop {
 }
 .fxscene {
   overflow: hidden;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--sunk);
 }
 .fxscene svg {
@@ -8643,7 +8628,7 @@ header.top #backTop {
   width: 100%;
   min-height: 44px;
   border: 0;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   background: none;
   text-align: left;
   font: var(--t-body);
@@ -8703,7 +8688,7 @@ header.top #backTop {
   width: 100%;
   padding: 12px;
   border: 0;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--sunbg);
   font: var(--t-body);
   color: var(--ink);
@@ -8736,12 +8721,12 @@ header.top #backTop {
   gap: 6px;
   align-content: start;
   padding: 12px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--sunbg);
 }
 .ideaone img {
   width: 100%;
-  border-radius: 10px;
+  border-radius: var(--r);
 }
 .teachpics {
   display: grid;
@@ -8778,7 +8763,7 @@ header.top #backTop {
   gap: 12px;
   align-items: center;
   padding: 12px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--aquabg);
 }
 .taughttalk summary {
@@ -8800,7 +8785,7 @@ header.top #backTop {
   min-height: 48px;
   padding: 0 14px;
   border: 1.5px solid var(--rule);
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--surface);
   color: var(--muted);
   text-align: left;
@@ -9012,7 +8997,7 @@ header.top #backTop {
   }
   nav.nav button {
     flex: 0 1 68px; /* on a phone turned sideways the five share the height */
-    border-radius: 14px !important;
+    border-radius: var(--r-xl) !important;
   }
   nav.nav button[aria-current="page"] {
     box-shadow: inset 3px 0 0 var(--margin) !important;
@@ -9022,7 +9007,7 @@ header.top #backTop {
     width: min(880px, calc(100% - 48px));
     height: calc(100% - 48px);
     margin: 24px auto;
-    border-radius: 20px;
+    border-radius: var(--r-card);
     box-shadow: 0 30px 80px -30px rgba(30, 20, 50, 0.5);
   }
   .dkedb#dkEditBtn {
@@ -9108,20 +9093,11 @@ header.top #backTop {
   margin-top: 6px;
 }
 .segmain button {
-  flex: 1 1 auto;
-  min-width: 0;
   padding: 0 6px;
-}
-@media (max-width: 400px) {
-  .segmain button {
-    font-size: var(--fs-body) !important;
-  }
 }
 @media (min-width: 900px) {
   .segmain button {
-    flex: 1 0 auto;
     padding: 0 12px;
-    font-size: var(--fs-body) !important;
   }
 }
 @media (max-width: 899px) {
@@ -9243,14 +9219,14 @@ header.top #backTop {
   width: 48px;
   height: 48px;
   flex: none;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   object-fit: contain;
   background: var(--track); /* a soft tint shows while the picture loads */
 }
 .hrow img {
   width: 56px;
   height: 56px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   object-fit: contain;
 }
 .hrow > span {
@@ -9269,7 +9245,7 @@ header.top #backTop {
   width: 40px;
   height: 40px;
   flex: none;
-  border-radius: 12px;
+  border-radius: var(--r-lg);
   background: color-mix(in srgb, var(--peri) 12%, #fff);
   color: var(--peri);
 }
@@ -9302,6 +9278,30 @@ header.top #backTop {
 .nowrap {
   flex-wrap: nowrap;
 }
+/* how close the things in a row, a column or a card sit: tight, snug, or touching */
+.tight {
+  gap: 8px;
+}
+.snug {
+  gap: 4px;
+}
+.flush {
+  gap: 0;
+}
+/* takes the room that is left, and never pushes its neighbours out */
+.grow {
+  flex: 1;
+  min-width: 0;
+}
+.min0 {
+  min-width: 0;
+}
+.bold {
+  font-weight: 700;
+}
+.anyw {
+  overflow-wrap: anywhere;
+}
 .mt14 {
   margin-top: 14px;
 }
@@ -9312,7 +9312,7 @@ header.top #backTop {
 }
 .callegend i.dia {
   --c: var(--gum);
-  border-radius: 2px;
+  border-radius: var(--r-sm);
   transform: rotate(45deg);
 }
 .ringbg {
@@ -9333,7 +9333,7 @@ header.top #backTop {
 }
 .stag {
   padding: 3px 10px;
-  border-radius: 99px;
+  border-radius: var(--r-pill);
   font: var(--t-tag);
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -9420,7 +9420,7 @@ select.inp {
   height: auto;
   padding: 8px 10px;
   justify-content: center;
-  border-radius: 10px !important;
+  border-radius: var(--r) !important;
 }
 .lvlchip small {
   font: var(--t-caption);
@@ -9473,7 +9473,7 @@ select.inp {
   height: 28px;
   padding: 0;
   border: 2px solid var(--ink);
-  border-radius: 8px;
+  border-radius: var(--r);
   background: #fff;
   color: #fff;
   font: var(--t-subtitle);
@@ -9582,7 +9582,7 @@ select.inp {
 .cptagkey {
   padding: 10px 14px;
   border: 2px dashed var(--sun);
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: color-mix(in srgb, var(--sun) 12%, var(--surface));
   font-size: var(--fs-body);
 }
@@ -9610,7 +9610,7 @@ select.inp {
   flex: none;
   white-space: nowrap;
   padding: 1px 9px;
-  border-radius: 999px;
+  border-radius: var(--r-pill);
   font: var(--t-tag);
   color: var(--aqua);
   background: color-mix(in srgb, var(--aqua) 14%, var(--surface));
@@ -9643,7 +9643,7 @@ select.inp {
   flex: none;
   margin-left: auto;
   padding: 2px 9px;
-  border-radius: 6px;
+  border-radius: var(--r-sm);
   font-size: var(--fs-small);
   color: var(--muted);
   background: var(--surface);
@@ -9658,7 +9658,7 @@ select.inp {
 }
 .cpi {
   padding: 12px 14px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   border: 1px solid var(--line);
   border-left: 5px solid var(--aqua);
   background: var(--surface);
@@ -9707,7 +9707,7 @@ select.inp {
 }
 .cpcheckbox {
   padding: 16px;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   background: color-mix(in srgb, var(--sun) 22%, var(--surface));
 }
 .cplink {
@@ -9716,7 +9716,7 @@ select.inp {
   gap: 2px;
   margin-bottom: 8px;
   padding: 12px 14px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   color: var(--ink);
   background: var(--surface);
   box-shadow: var(--shadow);
@@ -9734,7 +9734,7 @@ select.inp {
   display: grid;
   gap: 10px;
   padding: 16px;
-  border-radius: 18px;
+  border-radius: var(--r-box);
   color: #fff;
   background: var(--night);
 }
@@ -9743,7 +9743,7 @@ select.inp {
 }
 .cpbox {
   padding: 12px 14px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--surface);
   box-shadow: var(--shadow);
 }
@@ -9755,7 +9755,7 @@ select.inp {
 /* motion: titles sweep in after the screen, the tab you open hops, subject headers glow, and on a mouse
    the things you can press lift and buttons catch the light (touch screens skip hover so nothing sticks) */
 #main.enter :is(h1, h2) {
-  animation: dktitle 0.8s var(--ease-spring) 0.15s both;
+  animation: dktitle 0.35s var(--ease-out) both;
 }
 @keyframes dktitle {
   0% {
@@ -9948,7 +9948,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   margin: 16px 0 90px;
   padding: 12px 16px;
   border: 0;
-  border-radius: 22px;
+  border-radius: var(--r-card);
   background: var(--surface);
   box-shadow: 0 10px 26px -10px rgba(43, 35, 64, 0.45);
   font: inherit;
@@ -10078,7 +10078,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .buildbar {
   width: min(260px, 70vw);
   height: 8px;
-  border-radius: 8px;
+  border-radius: var(--r);
   background: var(--sunk);
   overflow: hidden;
 }
@@ -10087,7 +10087,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   display: block;
   width: 40%;
   height: 100%;
-  border-radius: 8px;
+  border-radius: var(--r);
   background: var(--sun);
   animation: buildslide 1.2s ease-in-out infinite;
 }
@@ -10102,19 +10102,19 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 
 /* the Unschooling board and day list: widgets pop in one after another, and answer a touch */
 #main.enter :is(.uwcol, .uwlist) > * {
-  animation: dkpop 0.75s var(--ease-spring) both;
+  animation: dkpop 0.4s var(--ease-spring) both;
 }
 #main.enter :is(.uwcol, .uwlist) > :nth-child(2) {
-  animation-delay: 0.14s;
+  animation-delay: 0.04s;
 }
 #main.enter :is(.uwcol, .uwlist) > :nth-child(3) {
-  animation-delay: 0.28s;
+  animation-delay: 0.08s;
 }
 #main.enter :is(.uwcol, .uwlist) > :nth-child(4) {
-  animation-delay: 0.42s;
+  animation-delay: 0.12s;
 }
 #main.enter :is(.uwcol, .uwlist) > :nth-child(n + 5) {
-  animation-delay: 0.56s;
+  animation-delay: 0.16s;
 }
 @keyframes dkpop {
   0% {
@@ -10146,40 +10146,55 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     transform: translateX(5px);
   }
 }
-/* Shuffle: one capsule with two sides, a step back and the next one */
+/* the buttons under the day's date, side by side: Shuffle (with a step back beside it once used) and Add */
+.daytools {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 14px;
+}
+.daytools > * {
+  flex: 1;
+}
+@media (min-width: 900px) {
+  .daytools > * {
+    max-width: 260px;
+  }
+}
 .shufcap {
   display: inline-flex;
-  border: 1.5px solid var(--ink);
-  border-radius: 999px;
-  overflow: hidden;
-  background: var(--surface);
+  gap: 8px;
 }
-.shufcap button {
+.shufcap button:last-child {
+  flex: 1;
+}
+.shufcap button,
+.daytools > button {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  min-width: 44px;
-  min-height: 44px;
+  justify-content: center;
+  gap: 8px;
+  min-width: var(--tap);
+  min-height: var(--tap);
   padding: 0 14px;
-  border: 0;
-  background: none;
+  border: 1.5px solid var(--rule);
+  border-radius: var(--r-pill);
+  background: var(--surface);
   color: var(--ink);
   font: var(--t-label);
   white-space: nowrap;
 }
-.shufcap button + button {
-  border-left: 1.5px solid var(--line);
-}
-.shufcap button:disabled {
-  opacity: 0.35;
-}
-.shufcap svg {
+.shufcap svg,
+.daytools > button svg {
   width: 18px;
   height: 18px;
   transition: transform 0.5s var(--ease-spring);
 }
-.shufcap button:not(:disabled):active svg {
+.shufcap button:active svg {
   transform: rotate(180deg);
+}
+.remlist {
+  display: grid;
+  gap: 10px;
 }
 /* a subject's main track and level, and the ones before it */
 .paths {
@@ -10208,7 +10223,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   left: 25px;
   width: 100px;
   height: 62px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--c);
   box-shadow: var(--shadow);
   opacity: 0;
@@ -10612,7 +10627,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 /* Profile on a wide screen: the menu stays on the left, the part you chose opens on the right */
 .planstack {
   display: grid;
-  gap: 28px;
+  gap: 24px;
   max-width: 760px;
 }
 .setstack {
@@ -10685,7 +10700,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   max-height: calc(100dvh - var(--topbar) - 24px);
   overflow-y: auto;
   padding: 18px;
-  border-radius: 24px;
+  border-radius: var(--r-card);
   background: var(--surface);
   box-shadow: var(--shadow);
 }
@@ -10693,7 +10708,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   width: 132px;
   height: 132px;
   overflow: hidden;
-  border-radius: 20px;
+  border-radius: var(--r-card);
 }
 .daypane > .ic :is(img, .ico) {
   width: 100%;
@@ -10705,7 +10720,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   display: block;
   height: 210px;
   overflow: hidden;
-  border-radius: 18px;
+  border-radius: var(--r-box);
 }
 .daypane .tact {
   padding: 0;
@@ -10751,7 +10766,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   align-content: start;
   min-height: 74px;
   padding: 8px 4px;
-  border-radius: 16px;
+  border-radius: var(--r-box);
   color: var(--ink);
 }
 .wkd[aria-pressed="true"] {
@@ -10781,7 +10796,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .wcard {
   position: relative;
   overflow: hidden;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: color-mix(in srgb, var(--c) 14%, var(--surface));
   & img {
     display: block;
@@ -10795,7 +10810,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     right: 0;
     display: grid;
     place-items: center;
-    border-radius: 0 0 0 14px;
+    border-radius: 0 0 0 var(--r-xl);
     background: rgb(255 255 255 / 85%);
   }
   & button {
@@ -10824,7 +10839,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   max-height: calc(100dvh - var(--topbar) - 24px);
   overflow-y: auto;
   padding: 16px;
-  border-radius: 24px;
+  border-radius: var(--r-card);
   background: var(--surface);
   box-shadow: var(--shadow);
   & h4 {
@@ -10865,7 +10880,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: var(--r);
 }
 .thingph button {
   position: absolute;
@@ -10915,7 +10930,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   gap: 6px;
   padding: 12px;
   border: 2px solid var(--line);
-  border-radius: 14px;
+  border-radius: var(--r-xl);
 }
 .tutopt.on {
   border-color: var(--peri);
@@ -11148,7 +11163,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   }
   .skygrid {
     grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-    gap: 8px 26px;
+    gap: 8px 24px;
   }
   .skyc:nth-child(even) {
     margin-top: 30px;
@@ -11220,7 +11235,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .gdots i {
   flex: 1;
   height: 10px;
-  border-radius: 5px;
+  border-radius: var(--r-sm);
   background: color-mix(in srgb, var(--g) 22%, var(--surface));
 }
 .gdots i.on {
@@ -11259,7 +11274,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .gmark {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 6px;
   width: fit-content;
   font: var(--t-tag);
   color: color-mix(in srgb, var(--forest) 80%, var(--ink));
@@ -11271,13 +11286,13 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 .gmini {
   display: grid;
-  gap: 7px;
+  gap: 8px;
   margin-top: 6px;
   color: var(--ink);
 }
 .planfold .gmini > span {
   display: flex;
-  gap: 9px;
+  gap: 10px;
   align-items: center;
   font: var(--t-body);
 }
@@ -11328,7 +11343,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   place-items: center;
   width: 26px;
   height: 26px;
-  border-radius: 8px;
+  border-radius: var(--r);
   color: #fff;
   font: var(--t-tag);
   box-shadow: inset 0 0 0 2px var(--line);
@@ -11367,7 +11382,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   top: 10px;
   right: 10px;
   padding: 3px 10px;
-  border-radius: 20px;
+  border-radius: var(--r-card);
   background: var(--forest);
   color: #fff;
   font: var(--t-tag);
@@ -11376,7 +11391,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   display: grid;
   gap: 10px;
   padding: 14px 16px;
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--sunbg);
 }
 .gnote p {
@@ -11392,7 +11407,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   padding: 12px 16px;
   text-align: left;
   border: 1.5px solid var(--line);
-  border-radius: 14px;
+  border-radius: var(--r-xl);
   background: var(--surface);
   font: var(--t-label);
 }
@@ -11435,7 +11450,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   .gthree,
   .ghalf {
     display: grid;
-    gap: 28px;
+    gap: 24px;
     align-items: start;
     grid-template-columns: minmax(0, 1fr) 300px;
   }
@@ -11445,7 +11460,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   }
   .ghalf {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 36px;
+    gap: 32px;
   }
   .gbasket,
   .gpane {
@@ -11469,7 +11484,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     justify-content: space-between;
     gap: 8px;
     padding: 9px 12px;
-    border-radius: 12px;
+    border-radius: var(--r-lg);
     text-align: left;
     font: var(--t-label);
   }
@@ -11535,9 +11550,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="20c5eae61b8751c94c";window.DK_APPV="20c5eae61b";window.DK_DATAV="aceb7a7b16";window.DK_PARTS={"ncert-1":"c0e7df8758","ncert-2":"97f7409db7","ncert-3":"0e39133091","ncert-4":"93cfee9557","ncert-5":"9c0cd13a0e","cambridge-1":"cfb1501b9c","cambridge-2":"3f8f34eb42","cambridge-3":"3f64d5e5bd","cambridge-4":"5c02cc5c10","cambridge-5":"b1020a2b7d","nios-3":"9c7c389b26","nios-5":"e1b325490f","combined-1":"9a56af96aa","combined-3":"f398a29106","combined-2":"dc9c9e6cbb","combined-5":"a6e889421c","combined-4":"8771b97d28","stream":"1148bae249","journeys":"0227987266"};window.DK_SCENES="/scenes.js?v=a38360593b"</script>
-<script src="/config.js?v=20c5eae61b8751c94c"></script>
+<script>window.DK_BUILD="9f44db49dd8506c94c";window.DK_APPV="9f44db49dd";window.DK_DATAV="58c5011563";window.DK_PARTS={"ncert-1":"c0e7df8758","ncert-2":"97f7409db7","ncert-3":"0e39133091","ncert-4":"93cfee9557","ncert-5":"9c0cd13a0e","cambridge-1":"cfb1501b9c","cambridge-2":"3f8f34eb42","cambridge-3":"3f64d5e5bd","cambridge-4":"5c02cc5c10","cambridge-5":"b1020a2b7d","nios-3":"9c7c389b26","nios-5":"e1b325490f","combined-1":"9a56af96aa","combined-3":"f398a29106","combined-2":"dc9c9e6cbb","combined-5":"a6e889421c","combined-4":"8771b97d28","stream":"1148bae249","journeys":"0227987266"};window.DK_SCENES="/scenes.js?v=a38360593b"</script>
+<script src="/config.js?v=9f44db49dd8506c94c"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=20c5eae61b8751c94c"></script>
+<script src="/platform.js?v=9f44db49dd8506c94c"></script>
 </body>
 </html>

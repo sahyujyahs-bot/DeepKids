@@ -228,6 +228,7 @@ const ICONS = {
   warm: '<circle cx="12" cy="12" r="9"/><path d="M8.5 14a4 4 0 0 0 7 0M9 9.5h.01M15 9.5h.01" stroke-width="2.2"/>',
   brk: '<path d="M5 9h11v4a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10.5h1.5a2 2 0 0 1 0 4H16M8.5 3.5v2.5M12 3.5v2.5"/>',
   exps: '<path d="M12 21v-8M12 13c0-4-3-6.5-7.5-6.5 0 4.2 3 6.5 7.5 6.5zM12 11c0-3.5 2.4-6.5 7-6.5 0 3.5-2.4 6.5-7 6.5z"/>',
+  undo: '<path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/>',
   shuffle:
     '<path d="M4 7h3c3.5 0 5 10 9 10h4M4 17h3c1.5 0 2.6-1.4 3.5-3M20 7h-4c-1.5 0-2.6 1.4-3.5 3M17.5 4.5L20 7l-2.5 2.5M17.5 14.5L20 17l-2.5 2.5"/>',
   flag: '<path d="M6 21V4h11l-2.5 4.5L17 13H6"/>',
@@ -310,9 +311,9 @@ function streak() {
 }
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
 const FSVARS = ":root{--fs-small:12px;--fs-body:15px;--fs-head:20px;--fs-title:26px}";
-// A page's own tabs, few and short enough to fit on a phone. `attrs(v)` gives the data-act attributes that open tab v.
 // room for two things side by side: a list, and what is chosen in it (a tablet on its side, a laptop)
 const TWOMQ = matchMedia("(min-width: 1000px)");
+// a page's own tabs, few and short enough to fit on a phone. `attrs(v)` gives the data-act attributes that open tab v
 const pageTabs = (L, cur, attrs) =>
   `<div class="seg segmain">${L.map(([v, n]) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${n}</button>`).join("")}</div>`;
 // a choice as a round chip that opens the phone's own list. L is [value, name]; choosing one runs ACT[act] as if a button

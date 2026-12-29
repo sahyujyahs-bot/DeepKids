@@ -177,3 +177,9 @@ function openPicker() {
   sfx("tap");
   pick.showModal();
 }
+// Enter and the space bar press what looks like a button and is not one of the browser's own (a row that opens, a bead)
+function keyPress(e) {
+  if ((e.key !== "Enter" && e.key !== " ") || !e.target.matches?.('[role="button"]:not(button)')) return;
+  e.preventDefault();
+  e.target.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }));
+}

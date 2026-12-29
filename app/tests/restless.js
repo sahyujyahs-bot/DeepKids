@@ -148,7 +148,7 @@ const TARGETS =
                   );
             } else if (x < 0.05) {
               did.push("BACK");
-              await p.evaluate(() => history.back());
+              await p.evaluate(() => history.back()).catch(() => {}); // on the first screen this leaves the app, and the call with it
               await p.waitForTimeout(300);
               if (!(await p.evaluate(() => typeof S !== "undefined").catch(() => false))) {
                 await p.goto(URL); // left the app

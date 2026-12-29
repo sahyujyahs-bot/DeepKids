@@ -1796,6 +1796,7 @@ function shopItems(r) {
         key = shopKey(name) || name.toLowerCase(),
         g = G.get(key) || { name, url: p.url, buy: false, ids: [], got: true, first: x.date, lessons: new Set() };
       g.ids.push(p.id);
+      if (x.date < g.first) g.first = x.date;
       g.got = g.got && prepGot(p);
       g.buy = g.buy || p.kind === "buy";
       g.lessons.add(chT(x.u));
