@@ -127,7 +127,9 @@ Object.assign(ACT, {
     if (!it) return;
     const key = date + "|" + it.id;
     if (act === "iofin") {
-      logSession(it.u, "plan", it.n) ? celebrate() : smallWin();
+      if (it.u.board === "unit") unitMarked(it.u.c.unit);
+      const whole = logSession(it.u, "plan", it.n) || it.u.board === "unit";
+      whole ? celebrate() : smallWin();
       toast("Marked as done");
     } else if (act === "ioskip") {
       logSession(it.u, "skipped", it.n);
@@ -174,4 +176,10 @@ function openPicker() {
   );
   sfx("tap");
   pick.showModal();
+}
+// Enter and the space bar press what looks like a button and is not one of the browser's own (a row that opens, a bead)
+function keyPress(e) {
+  if ((e.key !== "Enter" && e.key !== " ") || !e.target.matches?.('[role="button"]:not(button)')) return;
+  e.preventDefault();
+  e.target.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }));
 }

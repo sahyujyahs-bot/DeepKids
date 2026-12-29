@@ -7,7 +7,7 @@ function combinedTopicList(sj) {
       .map(Number)
       .sort((a, b) => a - b),
     lv = cls.includes(ui.bl) ? ui.bl : cls.includes(S.levels?.[sj]) ? S.levels[sj] : cls[0],
-    L = ((DATA.combined?.[sj] || {})[lv] || []).filter((e) => unitByK(e.k)),
+    L = (DATA.combined?.[sj] || {})[lv] || [],
     // the units that map to this class's board topics, one list with no grouping by topic, the board-required ones first
     ids = [...new Set(L.flatMap((e) => (e.units || []).map((x) => x.id)))]
       .filter((id) => DATA.units?.[id])
@@ -364,11 +364,11 @@ const shelfFor = (u) =>
   );
 function invCard() {
   const D_ = ui.idump || {};
-  return `<section class="card dump"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--gum)", 7, "wow", "", 'width="48" height="48"')}<div><h3 class="heading">Tell us what you have</h3><p class="xs muted">Type a list, say it with your keyboard's mic, or add photos of a shelf, book covers or game boxes. We sort it into books, games and more, and tag each to the chapters it helps with.</p></div></div>
+  return `<section class="card dump"><div class="row nowrap">${blob("var(--gum)", 7, "wow", "", 'width="48" height="48"')}<div><h3 class="heading">Tell us what you have</h3><p class="xs muted">Type a list, say it with your keyboard's mic, or add photos of a shelf, book covers or game boxes. We sort it into books, games and more, and tag each to the chapters it helps with.</p></div></div>
    <textarea class="inp" id="invText" placeholder="Ruskin Bond's The Blue Umbrella, a magnifying glass, Ludo, Snakes and Ladders, a globe, Tinkle comics, a kids' microscope, 2 bar magnets">${esc(D_.text || "")}</textarea>
    <div class="row">${IMGOK ? `<label class="btn soft sm pointer">${icon("plus")}Photos<input type="file" id="invImg" accept="image/*" multiple hidden></label>` : lockBtn("shelf", "btn soft sm", "📷 Photos")}<span class="xs muted">${D_.files?.length ? D_.files.length + " photo" + (D_.files.length > 1 ? "s" : "") + " added" : ""}</span><button class="btn sm" data-act="isort" style="margin-left:auto" ${D_.busy ? "disabled" : ""}>${D_.busy ? "Sorting…" : "Sort it in"}</button></div>
    ${SAMPLE ? "" : `<p class="xs muted">A typed list is sorted on this phone. Reading photos uses AI credits.</p>`}${D_.err ? `<p class="sm err">${esc(D_.err)}</p>` : ""}
-   ${D_.items ? `<div class="col" style="gap:8px">${D_.items.map((it, i) => `<div class="parsed ${it.keep ? "" : "off"}"><button class="ck ${it.keep ? "on" : ""}" data-act="ikeep" data-i="${i}" aria-label="Keep">${icon("check")}</button><div style="min-width:0"><b class="subtitle">${esc(it.name)}</b><p class="xs muted">${esc([CATS[it.cat] || "Other", it.by, it.kind, it.ages].filter(Boolean).join(" · "))}</p>${(it.chapters || []).length ? `<div class="row chips">${it.chapters.map(unitByK).filter(Boolean).slice(0, 3).map(chipK).join("")}</div>` : ""}</div></div>`).join("")}<div class="row"><button class="btn green" data-act="iadd">${icon("check")}Add ${D_.items.filter((x) => x.keep).length}</button><button class="btn line sm" data-act="iclear">Clear</button></div></div>` : ""}</section>`;
+   ${D_.items ? `<div class="col tight">${D_.items.map((it, i) => `<div class="parsed ${it.keep ? "" : "off"}"><button class="ck ${it.keep ? "on" : ""}" data-act="ikeep" data-i="${i}" aria-label="Keep">${icon("check")}</button><div class="min0"><b class="subtitle">${esc(it.name)}</b><p class="xs muted">${esc([CATS[it.cat] || "Other", it.by, it.kind, it.ages].filter(Boolean).join(" · "))}</p>${(it.chapters || []).length ? `<div class="row chips">${it.chapters.map(unitByK).filter(Boolean).slice(0, 3).map(chipK).join("")}</div>` : ""}</div></div>`).join("")}<div class="row"><button class="btn green" data-act="iadd">${icon("check")}Add ${D_.items.filter((x) => x.keep).length}</button><button class="btn line sm" data-act="iclear">Clear</button></div></div>` : ""}</section>`;
 }
 // the lessons planned for this year and after, in order, so each thing owned is matched to the lesson it will be used in
 function invContext() {
@@ -578,15 +578,17 @@ async function invFindPicture(id) {
   commit();
 }
 // a photo shrunk to fit inside max pixels, as a small JPEG kept with the family
-async function shrinkPhoto(file, max) {
+// a photo drawn no bigger than max on its longer side
+async function smallCanvas(file, max) {
   const b = await createImageBitmap(file),
     k = Math.min(1, max / Math.max(b.width, b.height)),
     c = document.createElement("canvas");
   c.width = Math.round(b.width * k);
   c.height = Math.round(b.height * k);
   c.getContext("2d").drawImage(b, 0, 0, c.width, c.height);
-  return c.toDataURL("image/jpeg", 0.7);
+  return c;
 }
+const shrinkPhoto = async (file, max) => (await smallCanvas(file, max)).toDataURL("image/jpeg", 0.7);
 // the family's own photos of a thing (the box from several sides), kept small with it. When AI is on, the photos are read
 // at once, for what the thing is, who it is for, what it teaches and which lessons it goes with
 async function invPicture(id, files) {
@@ -668,7 +670,7 @@ function resCard(r, i) {
   const ch = resChapters(r),
     show = ch.slice(0, 3),
     more = ch.length - show.length;
-  return `<div class="libcard rescard"><span class="row" style="gap:6px;flex-wrap:wrap"><span class="pill">${RTYPE[r.type] || esc(r.type)}</span><span class="xs muted">Ages ${r.ages[0]}–${r.ages[1]} · ${RACC[r.access] || ""}${(r.lang || []).filter((l) => l !== "en").length ? " · " + r.lang.map((l) => l.toUpperCase()).join(", ") : ""}</span></span>
+  return `<div class="libcard rescard"><span class="row tight"><span class="pill">${RTYPE[r.type] || esc(r.type)}</span><span class="xs muted">Ages ${r.ages[0]}–${r.ages[1]} · ${RACC[r.access] || ""}${(r.lang || []).filter((l) => l !== "en").length ? " · " + r.lang.map((l) => l.toUpperCase()).join(", ") : ""}</span></span>
    <a href="${esc(r.url)}" target="_blank" rel="noopener" style="color:inherit"><b>${esc(r.title)} ↗</b></a><span class="xs muted">${esc(r.source)}</span><span class="sm">${esc(r.desc)}</span>${r.how ? `<span class="xs"><b>How to use:</b> ${esc(r.how)}</span>` : ""}
    <span class="xs"><b>${r.concepts.length ? "Idea" : "Area"}:</b> ${(r.concepts.length ? r.concepts.map((c) => esc(RCON[c]?.concept || c)) : r.strands.map((s) => esc(STRN[s] || s))).join(" · ")}</span>
    ${show.length ? `<span class="xs"><b>Fits:</b></span><div class="row chips">${show.map(chipK).join("")}${more > 0 ? `<span class="xs muted">+${more} more</span>` : ""}</div>` : ""}</div>`;
@@ -679,7 +681,7 @@ function resTab(u) {
   const ty = ui.rtc || "all",
     T = [...new Set(L.map((r) => r.type))],
     F = ty === "all" ? L : L.filter((r) => r.type === ty);
-  return `<p class="sm muted">${L.length} free and low-cost resources from trusted sites, matched to this chapter's ideas.${S.age ? ` Ones that suit age ${S.age} come first.` : ""}</p><div class="row" style="flex-wrap:wrap;gap:6px">${[["all", "All"], ...T.map((t) => [t, RTYPE[t] || t])].map(([k, n]) => `<button class="chip" aria-pressed="${ty === k}" data-act="rtc" data-t="${k}">${n}</button>`).join("")}</div><div class="grid2">${F.map(resCard).join("")}</div>`;
+  return `<p class="sm muted">${L.length} free and low-cost resources from trusted sites, matched to this chapter's ideas.${S.age ? ` Ones that suit age ${S.age} come first.` : ""}</p><div class="row tight">${[["all", "All"], ...T.map((t) => [t, RTYPE[t] || t])].map(([k, n]) => `<button class="chip" aria-pressed="${ty === k}" data-act="rtc" data-t="${k}">${n}</button>`).join("")}</div><div class="grid2">${F.map(resCard).join("")}</div>`;
 }
 function scienceTab() {
   const R = DATA.resources || [],
@@ -709,7 +711,7 @@ function scienceTab() {
      .filter(([k]) => counts[k])
      .map(([k, n]) => `<option value="${esc(k)}" ${cn === k ? "selected" : ""}>${esc(n)} (${counts[k]})</option>`)
      .join("")}</select></div>
-   <div class="row" style="flex-wrap:wrap;gap:6px">${[["all", "All"], ...Object.entries(RTYPE)]
+   <div class="row tight">${[["all", "All"], ...Object.entries(RTYPE)]
      .filter(([k]) => k === "all" || inS.some((r) => r.type === k))
      .map(([k, n]) => `<button class="chip" aria-pressed="${ty === k}" data-act="rt" data-t="${k}">${n}</button>`)
      .join("")}</div>
@@ -808,7 +810,7 @@ function topicOverview(u, packed) {
   if (u.board !== "gen" && m === "plus")
     h += `<section class="card"><span class="eyebrow">Suggested reading</span><p class="sm">${esc(u.book)}${chNo(u) ? ", " + chNo(u) : ""}${(u.c?.read || []).length ? "; " + u.c.read.map(esc).join("; ") : ""}</p></section>`;
   if (u.board === "gen" && (u.gen.books || []).length)
-    h += `<section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:4px">Books to try</span>${u.gen.books
+    h += `<section class="card flush"><span class="eyebrow" style="margin-bottom:4px">Books to try</span>${u.gen.books
       .slice(0, 5)
       .map(
         (b) =>
@@ -1007,7 +1009,7 @@ function contentMatches(text, n = 8) {
 }
 // one result that is not a unit: its kind above, its name, and where it opens
 const matchRow = (kind, title, act) =>
-  `<div class="findrow"><button class="plain trow mrow" ${act}><span style="min-width:0;flex:1;overflow-wrap:anywhere"><span class="xs muted">${kind}</span><br><b>${esc(title)}</b></span>${icon("next")}</button></div>`;
+  `<div class="findrow"><button class="plain trow mrow" ${act}><span class="grow anyw"><span class="xs muted">${kind}</span><br><b>${esc(title)}</b></span>${icon("next")}</button></div>`;
 // what else DeepKids has on a topic, as [key, group name, rows]
 function contentGroups(M) {
   return [
@@ -1129,10 +1131,10 @@ function topicRow(u, tools = "") {
     end = (tools && st === "none" ? "" : pillS(st)) + "</button>" + tools + "</div>";
   if (u.board === "combined") {
     const B = (u.c?.boards || []).map((x) => `${BNAME[x.b] || x.b} ${x.ref}`).join(", ");
-    return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="chapter" data-k="${u.k}"><span class="no">✦</span><span style="min-width:0;flex:1;overflow-wrap:anywhere"><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · ${lvlOf(u)} · Covers ${esc(B || u.c?.topic || "")}</span></span>${end}`;
+    return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="chapter" data-k="${u.k}"><span class="no">✦</span><span class="grow anyw"><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · ${lvlOf(u)} · Covers ${esc(B || u.c?.topic || "")}</span></span>${end}`;
   }
   const T = tagsOf(u)[0];
-  return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="chapter" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc((u.title || "?")[0])}</span><span style="min-width:0;flex:1"><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · ${u.board === "gen" ? "DeepKids topic" + (u.gen.reviewed ? "" : " · not yet reviewed") : esc(T?.txt || u.book)}</span></span>${end}`;
+  return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="chapter" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc((u.title || "?")[0])}</span><span class="grow"><b>${esc(u.title)}</b><br><span class="xs muted">${SUBJ[u.subj]} · ${u.board === "gen" ? "DeepKids topic" + (u.gen.reviewed ? "" : " · not yet reviewed") : esc(T?.txt || u.book)}</span></span>${end}`;
 }
 // the family chose to do this unit on this day: it goes in front of that day's other lessons, which move later the same day
 function chooseDay(s, k, date) {
@@ -1323,13 +1325,13 @@ function swapView() {
   const s = ui.sheet.s,
     cur = nextUp(s);
   setSheetTitle("Swap " + SUBJ[s] + " topic");
-  const us = plannedUnits(s).filter((u) => u.level === S.levels[s] && rank[statusOf(u.k)] < 2);
+  const us = plannedUnits(s).filter((u) => u.level === S.levels[s] && !isDone(u.k));
   const rows = us.map((u) => {
-    const need = prereqOf(u).filter((k) => rank[statusOf(k)] < 2);
+    const need = prereqOf(u).filter((k) => !isDone(k));
     return { u, need };
   });
   return `<p class="sm muted">${s === "math" ? "Maths builds on itself, so a chapter opens once the chapters before it are done." : "These chapters don't depend on each other, so any order works."}</p>
-   <section class="card" style="gap:0">${rows
+   <section class="card flush">${rows
      .map(({ u, need }, i) => {
        const isCur = cur && cur.u.k === u.k,
          ok = !need.length;
@@ -1613,7 +1615,7 @@ function viewLibrary() {
     ]
       .map(
         ([k, n]) =>
-          `<div class="sech"><h3 class="heading">${n}</h3></div><div class="card" style="gap:0">${LIB.read[k].map(([ti, d, u]) => `<a class="res" href="${esc(u)}" target="_blank" rel="noopener"><b class="subtitle">${esc(ti)} ↗</b><span class="sm muted">${esc(d)}</span></a>`).join("")}</div>`,
+          `<div class="sech"><h3 class="heading">${n}</h3></div><div class="card flush">${LIB.read[k].map(([ti, d, u]) => `<a class="res" href="${esc(u)}" target="_blank" rel="noopener"><b class="subtitle">${esc(ti)} ↗</b><span class="sm muted">${esc(d)}</span></a>`).join("")}</div>`,
       )
       .join("")}</section>`;
   if (t === "watch")
@@ -1661,9 +1663,7 @@ Object.assign(ACT, {
     toast("Added to the plan, after what is already in it." + unitsWithSay(k));
   },
   pin(b, e, a, k) {
-    const s = b.dataset.s;
-    stepEnd(s);
-    S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
+    qPlace(b.dataset.s, k, "first");
     toast("That's up next");
     sheet.close();
     smallWin();

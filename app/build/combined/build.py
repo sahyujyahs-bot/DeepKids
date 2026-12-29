@@ -444,6 +444,16 @@ for w in web:
 data['web'] = [w for w in web if w['topics']] if cfg.get('on') else []  # parked until the founder turns it on
 data['books'] = json.load(open(os.path.join(APP, 'content', 'books.json')))  # the bookshelf: the same list as the website's
 print('web picks:', len(data['web']), 'of', len(web))
+# every written unit is in the plan of its own level: the topic list above leaves some topics out of some levels, so those
+# units join as topics of their own, spread evenly among the others
+for subj in plan:
+    for cls, L in plan[subj].items():
+        has, more = {x['id'] for e in L for x in e.get('units', [])}, {}
+        for k in sorted((k for k in data['units'] if k.startswith(subj + '.') and k.endswith('.L' + cls) and k not in has), key=lambda k: SUBI[k]):
+            more.setdefault(data['units'][k]['topic'], []).append('unit|' + k)
+        new = [{"topic": slug(t), "title": t, "dk": [], "boards": [], "ch": [], "units": [{"id": k[5:], "title": data['units'][k[5:]]['title']} for k in ks], "use": ks} for t, ks in more.items()]
+        at = [(i / len(L), 0, i, e) for i, e in enumerate(L)] + [((i + 1) / (len(new) + 1), 1, i, e) for i, e in enumerate(new)]
+        plan[subj][cls] = [x[3] for x in sorted(at, key=lambda x: x[:3])]
 data['combined'] = plan
 # the topic ladder for the Library's "By topic and level" view: strand > topic > level > its subtopic lessons
 # [id, name, on a board's syllabus], whether or not the unit is written yet

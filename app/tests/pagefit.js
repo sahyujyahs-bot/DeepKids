@@ -1,9 +1,12 @@
 /* Every main screen, and everything each of its buttons opens (sheets, dialogs), at one phone or desktop width:
    nothing may be wider than the screen, except a row that is meant to scroll sideways.
+   BIG=1.3 makes every word that much larger, as a phone set to large text does.
+   PART=1/4 looks at a quarter of the screens, so that four can run side by side.
    W=320 node app/tests/pagefit.js <url> */
 const { chromium } = require("playwright");
 const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
-const W = +process.env.W || 360;
+const W = +process.env.W || 360,
+  BIG = +process.env.BIG || 1;
 (async () => {
   const b = await chromium.launch(),
     p = await (await b.newContext({ viewport: { width: W, height: 800 } })).newPage(),
@@ -14,6 +17,14 @@ const W = +process.env.W || 360;
     window.open = () => null;
   });
   await p.goto(URL);
+  await p.evaluate((x) => {
+    const R = document.documentElement,
+      at = getComputedStyle(R);
+    if (x !== 1)
+      ["small", "body", "head", "title", "display"].forEach((n) =>
+        R.style.setProperty("--fs-" + n, parseFloat(at.getPropertyValue("--fs-" + n)) * x + "px"),
+      );
+  }, BIG);
   await p.waitForTimeout(300);
   await p.fill("#lgPhone", "81234 56789");
   await p.fill("#lgName", "S");
@@ -50,6 +61,8 @@ const W = +process.env.W || 360;
     o.push(["stream", null]);
     return o.filter((x, i, a) => a.findIndex((y) => y[0] === x[0] && y[1] === x[1]) === i);
   });
+  const [part, parts] = (process.env.PART || "1/1").split("/"),
+    mine = screens.filter((x, i) => i % parts === part - 1);
   const go = async ([t, sg]) => {
     await p.evaluate(
       ([t, sg, snap]) => {
@@ -88,11 +101,15 @@ const W = +process.env.W || 360;
           if (out.length > 4) break;
         }
       }
-      return out;
+      // words that run out of their own button
+      for (const e of document.querySelectorAll(".btn,.chip,.seg button"))
+        if (e.clientWidth && e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).textOverflow !== "ellipsis")
+          out.push("cut: " + e.innerText.trim().slice(0, 40));
+      return out.slice(0, 6);
     }, W);
   const bad = [];
   let looked = 0;
-  for (const sc of screens) {
+  for (const sc of mine) {
     await go(sc);
     const name = sc.join("/");
     let w = await wide();
@@ -102,7 +119,12 @@ const W = +process.env.W || 360;
       const seen = new Set();
       return [...document.getElementById("main").querySelectorAll("button,[data-act]")]
         .filter((e) => e.getBoundingClientRect().width && !e.disabled)
-        .map((e) => (e.dataset.act || e.tagName) + "|" + (e.innerText || e.getAttribute("aria-label") || "").trim().slice(0, 30))
+        .map(
+          (e) =>
+            (e.dataset.act || e.tagName) +
+            "|" +
+            (e.innerText || e.getAttribute("aria-label") || "").trim().slice(0, 30),
+        )
         .filter((k) => !seen.has(k) && seen.add(k))
         .slice(0, 60);
     });
@@ -110,7 +132,11 @@ const W = +process.env.W || 360;
       await go(sc);
       await p.evaluate((k) => {
         const e = [...document.getElementById("main").querySelectorAll("button,[data-act]")].find(
-          (e) => (e.dataset.act || e.tagName) + "|" + (e.innerText || e.getAttribute("aria-label") || "").trim().slice(0, 30) === k,
+          (e) =>
+            (e.dataset.act || e.tagName) +
+              "|" +
+              (e.innerText || e.getAttribute("aria-label") || "").trim().slice(0, 30) ===
+            k,
         );
         if (e && !(e.tagName === "A" && e.target === "_blank")) e.click();
       }, k);

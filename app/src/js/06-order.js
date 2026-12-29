@@ -38,12 +38,13 @@ function lvlChoices(board, boards, s, now) {
 // the class or level a subject is at, in the family's own track's words
 const levelSay = (s, l = levelOf(s)) => (onBoardTrack() ? classSay(S.board, l) : `Level ${l}`);
 
-// the lessons an interest asked for that are not begun: the child's level first, then higher, then easier
+// the lessons an interest asked for that are not begun: the child's level first, then higher, then easier. Only our own lessons
+// move: a book's chapters keep the book's order, as each needs the ones before it
 function intLeads(s) {
   const lv = levelOf(s),
     far = (u) => (u.level >= lv ? u.level - lv : 10 + lv - u.level);
   return [...new Set(intSt().flatMap((x) => (x.queued || []).map((k) => lifeTarget(k).u)))]
-    .filter((u) => u && u.subj === s && statusOf(u.k) === "none")
+    .filter((u) => u?.board === "unit" && u.subj === s && statusOf(u.k) === "none")
     .sort((a, b) => far(a) - far(b));
 }
 // interest lessons go in after the first two usual ones, then one after every three
@@ -69,7 +70,7 @@ function needsFirst(list, lv, free = () => false) {
       if (!free(u))
         unitLinks(u, "pre").forEach((k) => {
           const p = at.get(k);
-          if (p && p.level >= lv && !later.has(k) && rank[statusOf(k)] < 2) go(p);
+          if (p && p.level >= lv && !later.has(k) && !isDone(k)) go(p);
         });
       out.push(u);
     };
@@ -155,7 +156,7 @@ function pathCount(m) {
         ? i.board === m.t && i.level === (bandAt(m.t, m.l)?.item ?? m.l)
         : i.board === "unit" && i.level === m.l),
   );
-  return [L.filter((u) => rank[statusOf(u.k)] >= 2).length, L.length];
+  return [L.filter((u) => isDone(u.k)).length, L.length];
 }
 function pathSync() {
   if (!S.setup || ob) return;
@@ -200,7 +201,7 @@ function levelUp() {
   S.subjects.forEach((s) => {
     const l = levelOf(s),
       U = levelUnits(s, l),
-      open = (u) => rank[statusOf(u.k)] < 2;
+      open = (u) => !isDone(u.k);
     if (!U.length || U.some(open)) return;
     const to = [1, 2, 3, 4, 5].find((n) => n > l && levelUnits(s, n).some(open));
     if (!to) return;
@@ -218,7 +219,7 @@ const upCard = () =>
 // on a school board: every chapter of the subject is finished, in the child's class and the ones after it
 const allChapters = (s) => {
   const L = BOARD_CODES.includes(S.board) ? plannedUnits(s) : [];
-  return L.length > 0 && L.every((u) => rank[statusOf(u.k)] >= 2);
+  return L.length > 0 && L.every((u) => isDone(u.k));
 };
 // Today says so. When every subject is finished, DeepKids lessons can come next
 function allChaptersCard() {

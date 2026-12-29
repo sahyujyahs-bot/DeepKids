@@ -193,7 +193,7 @@ function myBooksTab() {
     subj = ui.mbSubj || S.subjects[0] || "sci";
   const form = `<section class="card r-you tint"><span class="eyebrow">Add your notes or study material</span>
     <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. It is kept here to open any time. With AI credits, DeepKids also reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go under HomeShelf.</p>
-    <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept=".pdf,application/pdf,image/*" multiple hidden></label>
+    <label class="btn soft sm pointer self-start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept=".pdf,application/pdf,image/*" multiple hidden></label>
     ${
       f.length
         ? `<p class="xs">${f.map((x) => esc(x.name)).join(", ")}</p>
@@ -576,8 +576,7 @@ function mbPack(p, l) {
 function myBookPlan(k) {
   const u = myBookItems().find((x) => x.k === k);
   if (!u) return;
-  if (!S.subjects.includes(u.subj)) S.subjects = [...S.subjects, u.subj];
-  S.extra = { ...(S.extra || {}), [u.subj]: [...new Set([...((S.extra || {})[u.subj] || []), k])] };
+  planLesson(u.subj, k);
   sfx("ok");
   toast(`Added to the plan: ${u.title}`);
   mbSaved();

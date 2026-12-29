@@ -1090,36 +1090,8 @@ function strmFor(id) {
 }
 // open one thing to make, from the Stream or from anywhere else
 // started things (a stream activity, a lens moment) come back each day until they are done or turned down
-/* A thing to make that takes days (stream/checkins.json) can be given a check-in each day: the family taps "Get a check-in each day"
-   on it, and Today and the plan then say what to check that day, as for a seed sprouting. It stops when it is marked done or its days are over. */
+// a thing to make that takes days (stream/checkins.json) is started and followed like a unit's project (14-checkins.js)
 const trackSt = () => (triedSt().track = triedSt().track || {});
-function strmOngoing(date) {
-  return (
-    strmItems()
-      .filter(
-        (B) => B.days && trackSt()["make:" + B.id] && trackSt()["make:" + B.id] <= date && !triedOut("make:" + B.id),
-      )
-      .map((B) => {
-        const day = Math.round((parse(date) - parse(trackSt()["make:" + B.id])) / 864e5) + 1,
-          t = B.checks.filter((c) => c[0] <= day).pop(),
-          key = "make:" + B.id + "|" + date;
-        return { B, day, t, key };
-      })
-      // some are weekly (a tree visited once a week): a check-in only on the days it is due
-      .filter((x) => x.day <= x.B.days && (x.day - 1) % x.B.every === 0)
-      .map(({ B, day, t, key }) => ({
-        title: `${B.name} · day ${day} of ${B.days}` + (t ? ": " + t[2] : ""),
-        name: B.name,
-        day,
-        of: B.days,
-        look: day === 1 ? "Set it up today. Open it and follow the steps." : t ? t[2] : "",
-        key,
-        checks: (S.fxck || {})[key] || [],
-        mins: t ? +t[1] || 5 : 5,
-        open: `data-act="strmopen" data-id="${esc(B.id)}"`,
-      }))
-  );
-}
 // a few things to make that take days, not started yet, a different few each day: the child's level first, then the nearest
 function strmIdeas(n) {
   const L = strmItems().filter((B) => B.days && !trackSt()["make:" + B.id] && !triedOut("make:" + B.id));
@@ -1131,10 +1103,6 @@ function strmIdeas(n) {
     })
     .slice(0, n);
 }
-const strmTrackCard = (B) =>
-  B.days
-    ? `<div class="card"><span class="eyebrow">Takes ${B.days} days</span><p class="sm">Get a short check-in on Today each day, saying what to look at or write down.</p><button class="btn sm ${trackSt()["make:" + B.id] ? "soft" : "accent"}" data-act="strmtrack" data-id="${esc(B.id)}">${trackSt()["make:" + B.id] ? "Stop the check-ins" : "Get a check-in each day"}</button></div>`
-    : "";
 // opened within the last three days: that one comes first on Today until it is done; one opened and left longer ago goes back into the rotation
 const justBegan = (k) => beganSt()[k] && Math.round((parse(today) - parse(beganSt()[k])) / 864e5) <= 3;
 const beganSt = () => (triedSt().began = triedSt().began || {});
@@ -1165,9 +1133,9 @@ function strmPage(B, o) {
    <section class="sec"><div class="card"><span class="eyebrow">What you need</span>${strmPrep(B)
      .map(
        (p) =>
-         `<div class="taskrow ${prepGot(p) ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-pressed="${prepGot(p)}" aria-label="Got it: ${esc(B.need)}">${icon("check")}</button><div style="flex:1"><b style="font-weight:700">${esc(B.need)}</b></div><a class="btn soft xs" href="${AZ(B.need)}" target="_blank" rel="noopener">🛒 Shop</a></div>`,
+         `<div class="taskrow ${prepGot(p) ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-pressed="${prepGot(p)}" aria-label="Got it: ${esc(B.need)}">${icon("check")}</button><div class="grow"><b class="bold">${esc(B.need)}</b></div><a class="btn soft xs" href="${AZ(B.need)}" target="_blank" rel="noopener">🛒 Shop</a></div>`,
      )
-     .join("")}</div>${strmTrackCard(B)}
+     .join("")}</div>${B.days ? runCard("make:" + B.id) : ""}
    <div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
    ${strmBehind(B)}
@@ -1292,19 +1260,6 @@ Object.assign(ACT, {
     delete likeSt()[b.dataset.k.replace(/^(game|paper):/, "$1|")]; // turning a thing down takes its heart back
     sfx("flip");
     toast("Okay, we won't suggest that one again");
-    commit();
-  },
-  strmtrack(b) {
-    const k = "make:" + b.dataset.id;
-    if (trackSt()[k]) {
-      delete trackSt()[k];
-      toast("The daily check-ins have stopped");
-    } else {
-      trackSt()[k] = today;
-      beganSt()[k] ||= today;
-      toast("You will get a check-in each day on Today");
-    }
-    sfx("ok");
     commit();
   },
   strmback() {

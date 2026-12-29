@@ -10,6 +10,7 @@ addEventListener("pagehide", () => {
 });
 window.addEventListener("dk-needs-credits", needsCredits);
 window.addEventListener("online", backOnline);
+window.addEventListener("storage", tabSaved);
 document.addEventListener("error", unitPicFallback, true);
 ["pointerdown", "keydown", "scroll"].forEach((ev) =>
   document.addEventListener(ev, () => (lastTouch = Date.now()), { capture: true, passive: true }),
@@ -175,6 +176,7 @@ document.addEventListener(
   true,
 );
 document.addEventListener("keydown", fxBack);
+document.addEventListener("keydown", keyPress);
 document.addEventListener("keydown", (e) => {
   if (e.key === "Enter" && e.target.dataset?.qa !== undefined) {
     e.preventDefault();
@@ -716,7 +718,6 @@ document.addEventListener(
   true,
 );
 /* unit parts join the app's Started, Pending and History lists */
-/* hooks: stamp the date a part is finished; note the first day of a multi-day experiment or project */
 /* paper work: a parent can mark a worksheet done when it was done on paper */
 document.addEventListener(
   "click",
@@ -725,20 +726,10 @@ document.addEventListener(
     if (!b || !FXU) return;
     e.preventDefault();
     e.stopPropagation();
-    const D = (fxSt().done[FXU.id] = fxSt().done[FXU.id] || {}),
-      id = b.dataset.id,
-      undo = D["man:" + id];
-    if (undo) {
-      delete D["man:" + id];
-      delete D["sec:" + id];
-      delete triedSt().done["game:" + FXU.id + "|" + id];
-    } else {
-      D["man:" + id] = 1;
-      D["sec:" + id] = 1;
-      // a game played counts on Today too: that game is not offered again
-      if (DATA.units?.[FXU.id]?.games?.some((g) => g.id === id)) triedSt().done["game:" + FXU.id + "|" + id] = today;
-      fxStamp(FXU.id);
-    }
+    const id = b.dataset.id,
+      undo = !!fxSt().done[FXU.id]?.["man:" + id];
+    partMark(FXU.id, id, !undo);
+    runCardAgain(FXU.id + "|" + id);
     save();
     b.textContent = undo ? "Mark as done" : "✓ Done";
     b.classList.toggle("green", !undo);

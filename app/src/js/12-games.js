@@ -15,8 +15,8 @@ function gamesTab() {
     Q = G.filter((g) => g.quick);
   return `<section class="sec"><div class="card rshead"><span class="eyebrow">Play and learn</span><h2>Games</h2><p class="sm">Quick games for a spare ten minutes, puzzles to play right here, and every card and board game from the units.</p></div></section>
    <section class="sec"><div class="sech"><h3>Puzzles to play here</h3></div><div class="pzgrid">${PUZZLES.map(([k, e, t, d]) => `<button class="pzcard" data-act="pzstart" data-k="${k}"><span>${e}</span><b>${t}</b><span class="xs muted">${d}</span></button>`).join("")}<button class="pzcard" data-act="games"><span>🧩</span><b>Daily games</b><span class="xs muted">Word of the Day, True or False, Odd One Out</span></button></div></section>
-   <section class="sec"><div class="sech"><h3>Quick games: nothing to print</h3><span class="xs muted">${Q.length}</span></div><p class="xs muted">Write the few cards on paper slips, or play with nothing at all.</p><div class="card" style="gap:0">${Q.map(gameRow).join("")}</div></section>
-   <section class="sec"><div class="sech"><h3>Print-and-play games</h3><span class="xs muted">${G.length - Q.length}</span></div><div class="card" style="gap:0">${G.filter(
+   <section class="sec"><div class="sech"><h3>Quick games: nothing to print</h3><span class="xs muted">${Q.length}</span></div><p class="xs muted">Write the few cards on paper slips, or play with nothing at all.</p><div class="card flush">${Q.map(gameRow).join("")}</div></section>
+   <section class="sec"><div class="sech"><h3>Print-and-play games</h3><span class="xs muted">${G.length - Q.length}</span></div><div class="card flush">${G.filter(
      (g) => !g.quick,
    )
      .map(gameRow)

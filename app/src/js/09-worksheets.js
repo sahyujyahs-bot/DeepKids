@@ -381,12 +381,12 @@ function wsBook(ws, u) {
     })
     .join("");
   const st = ws.pages.filter((p) => p.station);
-  const cover = `<div class="wpg wcover"><div class="whd">${sblob(u.subj, "happy", "", 'width="64" height="64"')}<div style="flex:1"><div class="wtag">DeepKids Mission Book · ${esc(ws.topicTitle || "")} · ${esc(PLN?.[ws.lvl] || "")}</div><h1>${esc(ws.title)}</h1><div class="wtag">${esc(ws.blurb || "")}</div></div></div>
+  const cover = `<div class="wpg wcover"><div class="whd">${sblob(u.subj, "happy", "", 'width="64" height="64"')}<div style="flex:1;min-width:0"><div class="wtag">DeepKids Mission Book · ${esc(ws.topicTitle || "")} · ${esc(PLN?.[ws.lvl] || "")}</div><h1>${esc(ws.title)}</h1><div class="wtag">${esc(ws.blurb || "")}</div></div></div>
    <div class="wname"><span>Detective's name:</span><span>Started on:</span></div>
    ${ws.cover.map((b) => bookBlock(b, ws.id + "|c", 0).h).join("")}
    <div class="wmap"><b>Your stations</b> <span class="winst">One a day is plenty. Tick each one when it's done.</span>${st.map((p) => `<div class="wmapr"><span class="wstn">${esc(p.station)}</span><span>${esc(p.title)}</span><span class="wstt">≈ ${p.mins || 30} min ☐</span></div>`).join("")}</div>
    ${ws.need ? `<div class="wneed"><b>You'll need</b> <span class="winst">(ask a grown-up)</span><div>${ws.need.map((x) => `<span>☐ ${esc(x)}</span>`).join("")}</div></div>` : ""}<div class="winst" style="text-align:right">About ${esc(ws.hours || "3–4 hours")} in all</div></div>`;
-  const guide = `<div class="wpg wkey"><div class="whd"><div style="flex:1"><div class="wtag">For the grown-up</div><h1>Guide and answers</h1></div></div>${ws.guide ? ws.guide.map((p) => `<p class="wsm">${esc(p)}</p>`).join("") : ""}${keys.join("")}</div>`;
+  const guide = `<div class="wpg wkey"><div class="whd"><div style="flex:1;min-width:0"><div class="wtag">For the grown-up</div><h1>Guide and answers</h1></div></div>${ws.guide ? ws.guide.map((p) => `<p class="wsm">${esc(p)}</p>`).join("") : ""}${keys.join("")}</div>`;
   const css2 = `.wbp{margin-top:14px}.wbp.wnew{break-before:page;margin-top:0}.wst{break-after:avoid}.wread,.wcase,.wfacts,.wclue,.wcert,.wmap{break-inside:avoid}.wst{display:flex;gap:10px;align-items:center;background:#2B2340;color:#fff;border-radius:14px;padding:8px 12px;margin-bottom:10px}.wst b{font-size:20px;flex:1}.wstn{background:var(--sun);color:#2B2340;border-radius:10px;padding:2px 8px;font-weight:700;font-size:13px;white-space:nowrap}.wstt{font-size:12px;white-space:nowrap}.wpt{margin:0 0 8px}
    .wread{border:2.5px solid #2B2340;border-radius:16px;padding:10px 14px;margin:8px 0;overflow:hidden}.wread h3{margin:0 0 6px;font-size:19px}.wread p{margin:6px 0;font-size:14.5px;line-height:1.5}.wreadart{float:right;width:44%;margin:0 0 6px 12px;text-align:center}.wreadart svg{width:100%;max-height:230px}.wcap{font-size:12px;color:#5d5670}
    .wfacts{background:#fff6d9;border-radius:14px;padding:8px 12px;margin:8px 0;font-size:13.5px}.wfacts div{margin:3px 0}
@@ -1179,11 +1179,11 @@ function wsSinglePage(ws, u) {
    .wfoot{margin-top:12px;font-size:11px;color:#8a8399;display:flex;justify-content:space-between;border-top:1px solid #ddd;padding-top:6px}.wkey{break-before:page}.wk{margin:8px 0;font-size:13.5px}.wk .wgrid td,.wk .wcw td{width:22px;height:22px;font-size:12px}.wk svg{max-height:220px;width:auto;max-width:100%}
    .wstars{font-size:20px;letter-spacing:4px}@media screen{body{background:#eee;padding:10px}.wpg{background:#fff;padding:12mm;box-shadow:0 2px 10px rgba(0,0,0,.15)}.wkey{margin-top:16px}}`;
   return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(ws.title)} · DeepKids worksheet</title><style>${FSVARS}${css}</style></head><body>
-   <div class="wpg"><div class="whd">${sblob(u.subj, "happy", "", 'width="54" height="54"')}<div style="flex:1"><div class="wtag">${TWN()[(ws.id || "").split("|")[0]] ? `DeepKids · ${esc(TWN()[ws.id.split("|")[0]].title)} · ${PLN[ws.lvl || "core"]}` : `${tag} · ${esc(chT(u))}`}</div><h1>${esc(ws.title)}</h1></div><div class="wstars" title="How did it go?">☆☆☆</div></div>
+   <div class="wpg"><div class="whd">${sblob(u.subj, "happy", "", 'width="54" height="54"')}<div style="flex:1;min-width:0"><div class="wtag">${TWN()[(ws.id || "").split("|")[0]] ? `DeepKids · ${esc(TWN()[ws.id.split("|")[0]].title)} · ${PLN[ws.lvl || "core"]}` : `${tag} · ${esc(chT(u))}`}</div><h1>${esc(ws.title)}</h1></div><div class="wstars" title="How did it go?">☆☆☆</div></div>
    <div class="wname"><span>Name:</span><span>Date:</span></div>${ws.intro ? `<div class="wintro">${esc(ws.intro)}</div>` : ""}
    ${parts.map((p) => `<div class="wb">${p.h}</div>`).join("")}
    <div class="wfoot"><span>DeepKids · made for learning at home</span><span>About ${ws.mins || 20} minutes</span></div></div>
-   ${keys ? `<div class="wpg wkey"><div class="whd"><div style="flex:1"><div class="wtag">For the grown-up</div><h1>Answers: ${esc(ws.title)}</h1></div></div>${keys}${ws.tip ? `<p class="wintro"><b>Tip:</b> ${esc(ws.tip)}</p>` : ""}</div>` : ""}</body></html>`;
+   ${keys ? `<div class="wpg wkey"><div class="whd"><div style="flex:1;min-width:0"><div class="wtag">For the grown-up</div><h1>Answers: ${esc(ws.title)}</h1></div></div>${keys}${ws.tip ? `<p class="wintro"><b>Tip:</b> ${esc(ws.tip)}</p>` : ""}</div>` : ""}</body></html>`;
 }
 /* a chapter's own worksheet (sections of questions) as a page to print, with the answers on the last page */
 function wsPackPage(w, u) {
@@ -1237,22 +1237,22 @@ function printSheetsOwn(u) {
     mine = R.filter((x) => (x.w.lvl || "core") === p.lvl),
     rest = R.filter((x) => (x.w.lvl || "core") !== p.lvl);
   const row = (x) =>
-    `<div class="pws"><div style="min-width:0;flex:1"><span class="eyebrow">${PLN[x.w.lvl || "core"]} · ${esc(WSKIND[x.w.kind] || "Worksheet")} · ${x.w.pages ? `${x.w.pages.filter((p) => p.station).length} stations · ${esc(x.w.hours || "")}` : `≈ ${x.w.mins || 20} min`}</span><b>${esc(x.w.title)}</b><p class="xs muted">${esc(x.w.blurb || "")}</p></div><div class="col" style="gap:6px"><button class="btn sm accent" data-act="wsprint" data-k="${u.k}" data-i="${x.i}">Print</button><button class="link xs" data-act="wsview" data-k="${u.k}" data-i="${x.i}">Preview</button></div></div>`;
+    `<div class="pws"><div class="grow"><span class="eyebrow">${PLN[x.w.lvl || "core"]} · ${esc(WSKIND[x.w.kind] || "Worksheet")} · ${x.w.pages ? `${x.w.pages.filter((p) => p.station).length} stations · ${esc(x.w.hours || "")}` : `≈ ${x.w.mins || 20} min`}</span><b>${esc(x.w.title)}</b><p class="xs muted">${esc(x.w.blurb || "")}</p></div><div class="col tight"><button class="btn sm accent" data-act="wsprint" data-k="${u.k}" data-i="${x.i}">Print</button><button class="link xs" data-act="wsview" data-k="${u.k}" data-i="${x.i}">Preview</button></div></div>`;
   const topics = [...new Set(R.map((x) => x.w.topic))].map((t) => TWN()[t]?.title).filter(Boolean);
   return `<section class="card"><div class="sech"><b class="heading">🖨️ Printable worksheets</b><span class="pill">${R.length}</span></div><p class="xs muted">About ${esc(topics.join(", "))}. No textbook needed. Each prints on A4 with an answer page for you.</p>
    ${mine.length ? `<span class="eyebrow">Best for ${esc(S.child || "your child")} · ${PLN[p.lvl]} · ${PDN[p.depth]}</span>${mine.map(row).join("")}` : ""}
    ${rest.length ? `<details${mine.length ? "" : " open"}><summary class="sm"><b>Other levels (${rest.length})</b></summary>${rest.map(row).join("")}</details>` : ""}
-   ${C.length ? `<span class="eyebrow mt6">Also from official sources</span>${C.map((c) => `<div class="pws"><div style="min-width:0;flex:1"><b>${esc(c.title)}</b><p class="xs muted">${esc(c.src)}</p></div><a class="btn sm soft" href="${esc(c.url)}" target="_blank" rel="noopener">Open</a></div>`).join("")}` : ""}</section>`;
+   ${C.length ? `<span class="eyebrow mt6">Also from official sources</span>${C.map((c) => `<div class="pws"><div class="grow"><b>${esc(c.title)}</b><p class="xs muted">${esc(c.src)}</p></div><a class="btn sm soft" href="${esc(c.url)}" target="_blank" rel="noopener">Open</a></div>`).join("")}` : ""}</section>`;
 }
 function printSheets(u) {
   const h = printSheetsOwn(u),
     R = curatedFor(u);
   if (!R.length) return h;
   const row = (r) =>
-    `<a class="res" href="${esc(r.url)}" target="_blank" rel="noopener"><div style="min-width:0"><span class="eyebrow">${esc(CURT[r.type] || r.type)} · ${esc(r.source)} · ages ${r.ages[0]}–${r.ages[1]}${r.access !== "free" ? " · free account" : ""}</span><b>${esc(r.title)}</b><p class="xs">${esc(r.desc)}</p>${r.how ? `<p class="xs muted">${esc(r.how)}</p>` : ""}</div><span class="xs">open ↗</span></a>`;
+    `<a class="res" href="${esc(r.url)}" target="_blank" rel="noopener"><div class="min0"><span class="eyebrow">${esc(CURT[r.type] || r.type)} · ${esc(r.source)} · ages ${r.ages[0]}–${r.ages[1]}${r.access !== "free" ? " · free account" : ""}</span><b>${esc(r.title)}</b><p class="xs">${esc(r.desc)}</p>${r.how ? `<p class="xs muted">${esc(r.how)}</p>` : ""}</div><span class="xs">open ↗</span></a>`;
   return (
     h +
-    `<section class="card" style="gap:0"><div class="sech"><b class="heading">⭐ The best from elsewhere</b><span class="pill">${R.length}</span></div><p class="xs muted" style="margin-bottom:6px">Free worksheets, hands-on activities, stories and lessons we checked and picked for this topic, best fit for ${esc(S.child || "your child")}'s age first.</p>${R.slice(0, 6).map(row).join("")}${R.length > 6 ? `<details><summary class="sm"><b>${R.length - 6} more</b></summary>${R.slice(6).map(row).join("")}</details>` : ""}</section>`
+    `<section class="card flush"><div class="sech"><b class="heading">⭐ The best from elsewhere</b><span class="pill">${R.length}</span></div><p class="xs muted" style="margin-bottom:6px">Free worksheets, hands-on activities, stories and lessons we checked and picked for this topic, best fit for ${esc(S.child || "your child")}'s age first.</p>${R.slice(0, 6).map(row).join("")}${R.length > 6 ? `<details><summary class="sm"><b>${R.length - 6} more</b></summary>${R.slice(6).map(row).join("")}</details>` : ""}</section>`
   );
 }
 function wsViewSheet() {
@@ -1314,6 +1314,33 @@ function wkTitle(u, id, text) {
   }
   return text;
 }
+// a chapter's experiment, activity or project is started, done, skipped, or put back ("undo": back to started, "none": afresh)
+function wkMark(k, id, to, title) {
+  const key = k + "|" + id,
+    W = weekSt(),
+    w = W[key] || {};
+  w.title = title || w.title;
+  if (to !== "done" && S.tasks[k]) delete S.tasks[k][id];
+  if (to === "none" || (to === "undo" && !w.started)) {
+    delete W[key];
+    if (w.q) W[key] = { q: true, planned: w.planned, title: w.title };
+    return;
+  }
+  W[key] = w;
+  if (to === "undo") {
+    w.st = "started";
+    delete w.done;
+    delete w.doneAt;
+    return;
+  }
+  w.st = to;
+  w[to] = w[to] || today;
+  w[to + "At"] = w[to + "At"] || Date.now();
+  if (to === "done") {
+    w.started = w.started || today;
+    (S.tasks[k] = S.tasks[k] || {})[id] = w.done;
+  }
+}
 function workCtl(u, id, text) {
   const w = wkOf(u.k, id),
     st = w?.st === "planned" ? null : w?.st,
@@ -1330,13 +1357,13 @@ function workCtl(u, id, text) {
           : st === "skip"
             ? "Not doing this"
             : "Not started";
-  return `<div class="wkctl ${st || ""}"><span class="xs"><b>${esc(line)}</b>${qTag(ty, u, id, s)}</span><div class="row" style="gap:6px;flex-wrap:wrap">${st === "done" ? a("undo", "Undo", "link") : st === "skip" ? a("none", "Undo", "link") : st === "started" ? a("done", "Mark finished", "accent") + a("none", "Clear", "link") + qCtl(ty, u, id, s) : qCtl(ty, u, id, s) + a("started", "Mark started", "soft") + a("done", "Finished", "accent") + a("skip", "Not doing this", "link")}</div></div>`;
+  return `<div class="wkctl ${st || ""}"><span class="xs"><b>${esc(line)}</b>${qTag(ty, u, id, s)}</span><div class="row tight">${st === "done" ? a("undo", "Undo", "link") : st === "skip" ? a("none", "Undo", "link") : st === "started" ? a("done", "Mark finished", "accent") + a("none", "Clear", "link") + qCtl(ty, u, id, s) : qCtl(ty, u, id, s) + a("started", "Mark started", "soft") + a("done", "Finished", "accent") + a("skip", "Not doing this", "link")}</div></div>`;
 }
 function quizBtns(k, n, i, q) {
   const r = S.quiz?.[k + "|" + n]?.[i]?.r,
     b = (v, l) =>
       `<button class="btn xs ${r === v ? (v ? "accent" : "soft") : ""}" aria-pressed="${r === v}" data-act="qz" data-k="${k}" data-n="${n}" data-i="${i}" data-r="${v}" data-q="${esc(q.q)}" data-a="${esc(q.a)}">${l}</button>`;
-  return `<div class="row" style="gap:6px;margin:4px 0 8px">${b(1, "Got it")}${b(0, "Not yet")}</div>`;
+  return `<div class="row tight" style="margin:4px 0 8px">${b(1, "Got it")}${b(0, "Not yet")}</div>`;
 }
 function ansHtml(it, v, pad) {
   try {
@@ -1383,9 +1410,9 @@ function wsQuestion(k, id, it, qn) {
   const v = answerOf(k, id);
   let b = "";
   if (it.t === "mcq")
-    b = `<div class="col" style="gap:8px">${it.opts.map((o, oi) => `<button class="opt ${v === undefined ? "" : oi === it.a ? "right" : oi === v ? "wrong" : ""}" data-act="mcq" data-k="${k}" data-id="${id}" data-o="${oi}" data-a="${it.a}" ${v !== undefined ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div>${v !== undefined ? `<div class="row sm"><span>${v === it.a ? "Right." : "The green one is our answer. Talk about why."}</span><button class="link sm" data-act="mcqreset" data-k="${k}" data-id="${id}">Try again</button></div>` : ""}`;
+    b = `<div class="col tight">${it.opts.map((o, oi) => `<button class="opt ${v === undefined ? "" : oi === it.a ? "right" : oi === v ? "wrong" : ""}" data-act="mcq" data-k="${k}" data-id="${id}" data-o="${oi}" data-a="${it.a}" ${v !== undefined ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div>${v !== undefined ? `<div class="row sm"><span>${v === it.a ? "Right." : "The green one is our answer. Talk about why."}</span><button class="link sm" data-act="mcqreset" data-k="${k}" data-id="${id}">Try again</button></div>` : ""}`;
   else if (it.t === "fill")
-    b = `<div class="col" style="gap:8px">${fillBoxes(it)
+    b = `<div class="col tight">${fillBoxes(it)
       .map(
         (_, bi, B) =>
           `<input class="inp" id="f-${k}-${id}-${bi}" data-ans="${k}|${id}|${bi}" placeholder="${B.length > 1 ? `Gap ${bi + 1}` : "Your answer"}" value="${esc((v || [])[bi] || "")}">`,
@@ -1432,7 +1459,7 @@ function wsQuestion(k, id, it, qn) {
         .map((p) => p[1])
         .slice()
         .sort();
-    b = `<div class="match"><div class="col" style="gap:6px">${it.pairs.map(([l]) => `<button class="mitem ${vv[l] !== undefined ? "paired" : sel === l ? "sel" : ""}" data-act="mleft" data-k="${k}" data-id="${id}" data-x="${esc(l)}">${esc(l)}${vv[l] !== undefined ? " → " + esc(vv[l]) : ""}</button>`).join("")}</div><div class="col" style="gap:6px">${rights.map((r) => `<button class="mitem ${Object.values(vv).includes(r) ? "paired" : ""}" data-act="mright" data-k="${k}" data-id="${id}" data-x="${esc(r)}">${esc(r)}</button>`).join("")}</div></div>${Object.keys(vv).length === it.pairs.length ? `<div class="row sm"><span>${it.pairs.filter(([l, r]) => vv[l] === r).length} of ${it.pairs.length} match ours.</span><button class="link sm" data-act="mreset" data-k="${k}" data-id="${id}">Try again</button></div>` : `<p class="xs muted">Tap a word on the left, then its match.</p>`}`;
+    b = `<div class="match"><div class="col tight">${it.pairs.map(([l]) => `<button class="mitem ${vv[l] !== undefined ? "paired" : sel === l ? "sel" : ""}" data-act="mleft" data-k="${k}" data-id="${id}" data-x="${esc(l)}">${esc(l)}${vv[l] !== undefined ? " → " + esc(vv[l]) : ""}</button>`).join("")}</div><div class="col tight">${rights.map((r) => `<button class="mitem ${Object.values(vv).includes(r) ? "paired" : ""}" data-act="mright" data-k="${k}" data-id="${id}" data-x="${esc(r)}">${esc(r)}</button>`).join("")}</div></div>${Object.keys(vv).length === it.pairs.length ? `<div class="row sm"><span>${it.pairs.filter(([l, r]) => vv[l] === r).length} of ${it.pairs.length} match ours.</span><button class="link sm" data-act="mreset" data-k="${k}" data-id="${id}">Try again</button></div>` : `<p class="xs muted">Tap a word on the left, then its match.</p>`}`;
   }
   // once a choice is made, right or wrong, say the answer and why
   const why =
@@ -1457,7 +1484,7 @@ function wsItem(k, id, it, qn) {
     sel = ui.fsel?.[k + id] || it.options[0],
     res = v.checked ? forcesCheck(it, fs) : null;
   return `<div class="wsq"><span class="eyebrow">Question ${qn} · force diagram</span><p><b>${esc(it.p)}</b></p>${forceSvg(it.obj, fs)}
-   <div class="row" style="flex-wrap:wrap;gap:6px"><select class="inp" style="width:auto" data-fsel="1" data-fk="${k}" data-fid="${id}">${it.options.map((o) => `<option ${o === sel ? "selected" : ""}>${esc(o)}</option>`).join("")}</select>${Object.entries(
+   <div class="row tight"><select class="inp" style="width:auto" data-fsel="1" data-fk="${k}" data-fid="${id}">${it.options.map((o) => `<option ${o === sel ? "selected" : ""}>${esc(o)}</option>`).join("")}</select>${Object.entries(
      FDIR,
    )
      .map(
@@ -1465,7 +1492,7 @@ function wsItem(k, id, it, qn) {
          `<button class="btn xs soft" aria-label="${esc(sel)} ${d}" data-act="fadd" data-k="${k}" data-id="${id}" data-dir="${d}">${a}</button>`,
      )
      .join("")}</div>
-   ${fs.length ? `<div class="row chips" style="flex-wrap:wrap">${fs.map((f, i) => `<button class="chip" data-act="fdel" data-k="${k}" data-id="${id}" data-i="${i}">${esc(f.name)} ${FDIR[f.dir]} ✕</button>`).join("")}</div>` : `<p class="xs muted">Choose a force, then tap the way it pushes or pulls. Add every force you think acts on it.</p>`}
+   ${fs.length ? `<div class="row chips">${fs.map((f, i) => `<button class="chip" data-act="fdel" data-k="${k}" data-id="${id}" data-i="${i}">${esc(f.name)} ${FDIR[f.dir]} ✕</button>`).join("")}</div>` : `<p class="xs muted">Choose a force, then tap the way it pushes or pulls. Add every force you think acts on it.</p>`}
    <div class="row"><button class="btn xs" data-act="fcheck" data-k="${k}" data-id="${id}" ${fs.length ? "" : "disabled"}>Check</button>${v.checked && !res.ok ? `<button class="link sm" data-act="fshow" data-k="${k}" data-id="${id}">Show our answer</button>` : ""}</div>
    ${res ? `<div class="sm ${res.ok ? "good" : "note"}">${res.ok ? "All right! Every force and direction matches." : [res.right.length ? `✓ Right: ${res.right.map((f) => f.name).join(", ")}.` : "", res.wrongDir.length ? `↺ Right force, wrong direction: ${res.wrongDir.map((f) => f.name).join(", ")}.` : "", res.extra.length ? `✕ Not acting here: ${res.extra.map((f) => f.name).join(", ")}.` : "", res.missing.length ? `… ${res.missing.length} force${res.missing.length > 1 ? "s" : ""} still missing.` : ""].filter(Boolean).join(" ")}</div>` : ""}
    ${v.shown ? `<p class="xs"><b>Our answer:</b> ${it.a.map((f) => `${esc(f.name)} ${FDIR[f.dir]}`).join(", ")}</p>` : ""}</div>`;
@@ -1491,7 +1518,7 @@ function wsView() {
   const st = ui.aiws?.k === k ? ui.aiws : S.checks?.[k];
   const box = `<section class="card"><span class="eyebrow">Did it on paper?</span><p class="sm">Take a photo of the printed sheet and DeepKids AI will check it against our answers, question by question. ${SAMPLE ? "" : "(Needs AI credits.)"}</p>${SAMPLE ? `<label class="btn sm soft self-start">📷 Check a photo of the paper sheet (uses AI)<input type="file" accept="image/*" capture="environment" multiple id="wsPhoto" data-k="${k}" hidden></label>` : ""}
    ${st?.busy ? `<p class="sm">Checking…</p>` : ""}${st?.err ? `<p class="sm note">${esc(st.err)}</p>` : ""}
-   ${st?.res ? `<div class="col" style="gap:4px">${(st.res.results || []).map((r) => `<div class="sm">${r.verdict === "right" ? "✓" : r.verdict === "partly" ? "◐" : r.verdict === "not yet" ? "✕" : "?"} <b>Q${r.n}</b> ${esc(r.note || "")}</div>`).join("")}<p class="sm"><b>${esc(st.res.summary || "")}</b></p><p class="xs muted">Checked by AI: it can misread handwriting, so look over anything surprising.</p></div>` : ""}</section>`;
+   ${st?.res ? `<div class="col snug">${(st.res.results || []).map((r) => `<div class="sm">${r.verdict === "right" ? "✓" : r.verdict === "partly" ? "◐" : r.verdict === "not yet" ? "✕" : "?"} <b>Q${r.n}</b> ${esc(r.note || "")}</div>`).join("")}<p class="sm"><b>${esc(st.res.summary || "")}</b></p><p class="xs muted">Checked by AI: it can misread handwriting, so look over anything surprising.</p></div>` : ""}</section>`;
   return h + box;
 }
 // the question behind an answer: k is a chapter, or "chapter#sheet" for a worksheet of a lesson pack; id is "section-question"
@@ -1590,51 +1617,16 @@ Object.assign(ACT, {
     }, 1400);
   },
   wkst(b, e, a, k) {
-    const id = b.dataset.id,
-      to = b.dataset.to,
-      key = k + "|" + id,
-      W = weekSt(),
-      w = W[key] || {};
-    w.title = b.dataset.t || w.title;
-    const untask = () => {
-      if (S.tasks[k]) delete S.tasks[k][id];
-    };
-    if (to === "none" || (to === "undo" && !w.started)) {
-      const q = w.q;
-      delete W[key];
-      if (q) W[key] = { q: true, planned: w.planned, title: w.title };
-      untask();
-      sfx("flip");
-    } else if (to === "undo") {
-      w.st = "started";
-      delete w.done;
-      delete w.doneAt;
-      untask();
-      W[key] = w;
-      sfx("flip");
-    } else {
-      w.st = to;
-      w[to] = w[to] || today;
-      w[to + "At"] = w[to + "At"] || Date.now();
-      if (to === "done") {
-        w.started = w.started || today;
-        S.tasks[k] = S.tasks[k] || {};
-        S.tasks[k][id] = w.done;
-        sfx("win");
-        toast("Finished · saved to your Work folder");
-      } else {
-        untask();
-        sfx("ok");
-        toast(
-          to === "planned"
-            ? "Added to your pipeline · see To finish"
-            : to === "skip"
-              ? "Okay, not doing this one"
-              : "Marked started · finish it any time",
-        );
-      }
-      W[key] = w;
-    }
+    const to = b.dataset.to,
+      say = {
+        done: "Finished · saved to your Work folder",
+        planned: "Added to your pipeline · see To finish",
+        skip: "Okay, not doing this one",
+        started: "Marked started · finish it any time",
+      }[to];
+    wkMark(k, b.dataset.id, to, b.dataset.t);
+    sfx({ done: "win", none: "flip", undo: "flip" }[to] || "ok");
+    if (say) toast(say);
     commit();
   },
   qz(b, e, a, k) {

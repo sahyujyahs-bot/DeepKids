@@ -30,7 +30,7 @@ function whyNext(u) {
     love = intSt().find((x) => searchWords(x.t).some((w) => words.has(w)));
   if (love) return `Because ${kidName()} loves ${love.t}`;
   const pre = unitLinks(u, "pre"),
-    sure = pre.find((k) => statusOf(k) === "mastered") || pre.find((k) => rank[statusOf(k)] >= 2);
+    sure = pre.find((k) => statusOf(k) === "mastered") || pre.find((k) => isDone(k));
   if (sure)
     return `Builds on ${shortT(unitByK(sure))}, ${statusOf(sure) === "mastered" ? "which is mastered" : "now finished"}`;
   const from = learnedUnits().find((x) => unitLinks(x, "deep").includes(u.k));
@@ -149,8 +149,7 @@ function knowsView() {
 // lessons finished on or after a day
 const finishedSince = (d) =>
   learnedUnits().filter(
-    (u) =>
-      rank[statusOf(u.k)] >= 2 && (u.board === "unit" ? fxFinishedOn(u.c.unit) : S.progress[u.k]?.updated || "") >= d,
+    (u) => isDone(u.k) && (u.board === "unit" ? fxFinishedOn(u.c.unit) : S.progress[u.k]?.updated || "") >= d,
   );
 // a short note on the week, on Today from Saturday to Monday until it is closed
 function weekNote() {

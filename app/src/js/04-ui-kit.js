@@ -311,9 +311,9 @@ function streak() {
 }
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
 const FSVARS = ":root{--fs-small:12px;--fs-body:15px;--fs-head:20px;--fs-title:26px}";
-// A page's own tabs, few and short enough to fit on a phone. `attrs(v)` gives the data-act attributes that open tab v.
 // room for two things side by side: a list, and what is chosen in it (a tablet on its side, a laptop)
 const TWOMQ = matchMedia("(min-width: 1000px)");
+// a page's own tabs, few and short enough to fit on a phone. `attrs(v)` gives the data-act attributes that open tab v
 const pageTabs = (L, cur, attrs) =>
   `<div class="seg segmain">${L.map(([v, n]) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${n}</button>`).join("")}</div>`;
 // a choice as a round chip that opens the phone's own list. L is [value, name]; choosing one runs ACT[act] as if a button
@@ -470,7 +470,8 @@ function flower(x, y, col, i, bloomed, isNow) {
       .join("");
   return `<g class="bloom" style="animation-delay:${(i * 0.07).toFixed(2)}s"><g class="sway" style="animation-delay:${(i * 0.3).toFixed(1)}s"><path d="M${x} ${y}V${cy}" stroke="var(--forest)" stroke-width="3.2" stroke-linecap="round"/><path d="M${x} ${y - 12}q-12-2-14-12q12 0 14 10z" fill="var(--forest)"/>${pet}<circle cx="${x}" cy="${cy}" r="7.5" fill="var(--sun)"/><circle cx="${x - 2.6}" cy="${cy - 1}" r="1.3" fill="#2B2340"/><circle cx="${x + 2.6}" cy="${cy - 1}" r="1.3" fill="#2B2340"/><path d="M${x - 2.6} ${cy + 2.2}q2.6 2.6 5.2 0" stroke="#2B2340" stroke-width="1.3" fill="none" stroke-linecap="round"/></g></g>`;
 }
-function pathMap(units) {
+// `from`: how many lessons of a DeepKids level come before the first one shown
+function pathMap(units, from) {
   const n = units.length;
   if (!n) return "";
   const step = 118,
@@ -481,7 +482,7 @@ function pathMap(units) {
   let d = `M${P[0][0]} ${P[0][1]}`;
   for (let i = 1; i < n; i++)
     d += ` C${P[i - 1][0]} ${P[i - 1][1] + step * 0.55} ${P[i][0]} ${P[i][1] - step * 0.55} ${P[i][0]} ${P[i][1]}`;
-  const nextI = units.findIndex((u) => rank[statusOf(u.k)] < 2);
+  const nextI = units.findIndex((u) => !isDone(u.k));
   const deco = units
     .map((u, i) =>
       i % 3 === 1
@@ -495,7 +496,7 @@ function pathMap(units) {
        const cs = statusOf(u.k),
          ts = u.c?.x ? chapterTasks(u) : null,
          td = ts ? ts.filter((a) => taskDone(u.k, a[0])).length : 0;
-       return `<button class="node ${subjClass(u.subj)} ${cs} ${i === nextI ? "next" : ""}" style="left:${P[i][0]}%;top:${P[i][1] + 12}px" data-act="chapter" data-k="${u.k}">${i === nextI ? kidBlob("", "happy", 'width="34" height="34" style="margin-bottom:-10px"') : ""}<span class="dot">${rank[cs] >= 2 ? `<svg width="28" height="28" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z" fill="#fff"/></svg>` : /^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span class="lbl">${esc(u.title)}</span><span class="sub">${ts ? `${td}/${ts.length} tasks · ` : ""}${STATUS[cs]}</span></button>`;
+       return `<button class="node ${subjClass(u.subj)} ${cs} ${i === nextI ? "next" : ""}" style="left:${P[i][0]}%;top:${P[i][1] + 12}px" data-act="chapter" data-k="${u.k}">${i === nextI ? kidBlob("", "happy", 'width="34" height="34" style="margin-bottom:-10px"') : ""}<span class="dot">${rank[cs] >= 2 ? `<svg width="28" height="28" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5L2.5 9.3l6.6-.8z" fill="#fff"/></svg>` : u.board === "unit" ? from + i + 1 : esc(u.n)}</span><span class="lbl">${esc(u.board === "unit" ? u.title.split(": ")[0] : u.title)}</span><span class="sub">${ts ? `${td}/${ts.length} tasks · ` : ""}${STATUS[cs]}</span></button>`;
      })
      .join("")}</div>`;
 }

@@ -276,8 +276,9 @@ const PAGE = () => {
         say(`Put first ${k}, but ${lessonOrder(s)[0]?.k} is first`);
     } else if (x < 0.83 && line.length) {
       const k = line[0].k;
-      t("qlater " + k);
-      act("qlater", { s }, k);
+      t("last " + k);
+      qPlace(s, k, "last");
+      commit();
     } else if (x < 0.86) {
       const w = r();
       t("track");
