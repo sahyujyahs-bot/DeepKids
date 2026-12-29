@@ -1,0 +1,66 @@
+{
+  "sci.air.air-around-us": [
+    {
+      "id": "chana-glass",
+      "title": "The full glass of chana",
+      "why": "Pour water into a glass that looks full of grain and watch the air in the gaps bubble out."
+    },
+    {
+      "id": "hill-bottle",
+      "title": "Climb the hill with a sealed bottle",
+      "why": "Slide up a hill with a sealed bottle and a jar gauge and see them react as there is less air above."
+    },
+    {
+      "id": "balloon-bottle",
+      "title": "A balloon on a bottle in warm or cold water",
+      "why": "Stand a bottle with a balloon on its neck in cold or hot water and see the air take less or more room."
+    },
+    {
+      "id": "bottle-squash",
+      "title": "The bottle that squashes itself",
+      "why": "Cool the hot air sealed in a bottle and see the air outside push it in, while the air inside pushes less."
+    },
+    {
+      "id": "straw-hole",
+      "title": "Why a straw with a hole does not work",
+      "why": "Sip through a straw with and without a hole: the air outside pushes juice up the straw, and the hole spoils that."
+    }
+  ],
+  "sci.patterns-symmetry.symmetry-in-nature": [
+    {
+      "id": "mirror-butterfly",
+      "title": "Half a butterfly and a mirror",
+      "why": "Slide a mirror onto the middle line of half a butterfly or leaf, then compare with a real other half, which only nearly matches."
+    },
+    {
+      "id": "snowflake-grower",
+      "title": "Grow a snowflake",
+      "why": "Set how cold and how wet the air is and watch six arms grow together, nearly but never exactly the same."
+    },
+    {
+      "id": "bubble-raft",
+      "title": "A raft of bubbles",
+      "why": "Crowd more bubbles into a tray and see the middle ones press into six-sided shapes while the edge ones stay lopsided."
+    },
+    {
+      "id": "fit-back-count",
+      "title": "How many ways does it fit back?",
+      "why": "Turn and flip a square, triangle, hexagon, rectangle and odd triangle back into their outlines and count the ways each one fits."
+    },
+    {
+      "id": "pushed-strip",
+      "title": "A strip pushed from both ends",
+      "why": "Push a thin strip end to end: an even push bends it up or down, and a tiny nudge decides which way."
+    },
+    {
+      "id": "cut-across-fruit",
+      "title": "Cut across a fruit",
+      "why": "Slide a cut along okra, lemon, starfruit or cucumber, then count the matching parts and fold lines in the slice."
+    },
+    {
+      "id": "border-moves",
+      "title": "Four moves that make a border pattern",
+      "why": "Make a border by sliding, mirroring, turning or gliding one flag, and see how each move changes it."
+    }
+  ]
+}
