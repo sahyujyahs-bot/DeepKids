@@ -566,6 +566,7 @@ const ICONS = {
   warm: '<circle cx="12" cy="12" r="9"/><path d="M8.5 14a4 4 0 0 0 7 0M9 9.5h.01M15 9.5h.01" stroke-width="2.2"/>',
   brk: '<path d="M5 9h11v4a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10.5h1.5a2 2 0 0 1 0 4H16M8.5 3.5v2.5M12 3.5v2.5"/>',
   exps: '<path d="M12 21v-8M12 13c0-4-3-6.5-7.5-6.5 0 4.2 3 6.5 7.5 6.5zM12 11c0-3.5 2.4-6.5 7-6.5 0 3.5-2.4 6.5-7 6.5z"/>',
+  undo: '<path d="M9 14 4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3"/>',
   shuffle:
     '<path d="M4 7h3c3.5 0 5 10 9 10h4M4 17h3c1.5 0 2.6-1.4 3.5-3M20 7h-4c-1.5 0-2.6 1.4-3.5 3M17.5 4.5L20 7l-2.5 2.5M17.5 14.5L20 17l-2.5 2.5"/>',
   flag: '<path d="M6 21V4h11l-2.5 4.5L17 13H6"/>',
@@ -1651,16 +1652,16 @@ function stepNext(s) {
 function stepDay(s, d) {
   const k = S.step?.date === today ? S.step.k : {},
     L = k[s] || [],
-    nx = d > 0 && stepNext(s);
+    nx = d > 0 && readOnce(() => stepNext(s));
   if (d > 0 ? !nx : !L.length) return false;
   S.step = { date: today, k: { ...k, [s]: d > 0 ? [...L, nx.k] : L.slice(0, -1) } };
   return true;
 }
 // what the family puts first comes first today too, not after a lesson Shuffle brought in earlier
 const stepEnd = (s) => S.step && delete S.step.k[s];
-// one button with two sides: back a step, and shuffle
+// Shuffle, and beside it, once something was shuffled, a step back
 const shufBtn = (act, back, data = "") =>
-  `<span class="shufcap"><button data-act="${act}" data-d="-1" ${data} aria-label="Shuffle back one step" title="Back one step" ${back ? "" : "disabled"}>${icon("back")}</button><button data-act="${act}" data-d="1" ${data}>${icon("shuffle")}Shuffle</button></span>`;
+  `<span class="shufcap">${back ? `<button data-act="${act}" data-d="-1" ${data} aria-label="Shuffle back one step" title="Back one step">${icon("undo")}</button>` : ""}<button data-act="${act}" data-d="1" ${data}>${icon("shuffle")}Shuffle</button></span>`;
 
 /* The main track and level: S.main[subject] is what the plan follows ({ t: track, l: level, from }). It changes only when the
    family changes it in Profile, or when a level is finished. What it was before is kept in S.mains with its own order, and can
@@ -1780,7 +1781,7 @@ Object.assign(ACT, {
     sfx(L.length ? "flip" : "no");
     if (!L.length) return toast("Nothing else is ready to come forward");
     commit();
-    const u = nextUp(L[0])?.u;
+    const u = readOnce(() => nextUp(L[0]))?.u;
     toast(d > 0 ? `${chT(u)} comes forward to today. The other moves to the next day.` : `Back to ${chT(u)}`, 3500);
   },
   upok() {
@@ -2494,7 +2495,8 @@ const jnyPrep = (J) =>
       : [],
   );
 // every project going or queued, or the next one
-const projectsNow = () => {
+const projectsNow = () => drawnOnce("projects", projectsGoing);
+const projectsGoing = () => {
   const L = workItems(true).filter((x) => x.ty === "proj"),
     q = new Set(wqList("proj").map((x) => x.ref)),
     P = L.filter((x) => x.state === "going" || q.has(x.ref));
@@ -3081,16 +3083,17 @@ const DAYMOVE = new Set(["lesson", "warm", "refresh", "paper", "exps", "mynote",
 let _planMemo = null;
 // the same, for any other figure a screen asks for many times: worked out once per drawn screen
 const drawnOnce = (key, work) => (_planMemo ? (key in _planMemo ? _planMemo[key] : (_planMemo[key] = work())) : work());
-// `date`'s day. Asked for outside a drawing (a tap on a tick), what it needs many times is still worked out only once
-function dayPlan(date) {
-  if (_planMemo) return (_planMemo[date] ||= planFor(date));
+// the same for work outside a drawing (a sheet, the bell, a tap): it must only read, as what it worked out is kept until it ends
+function readOnce(work) {
+  if (_planMemo) return work();
   _planMemo = {};
   try {
-    return planFor(date);
+    return work();
   } finally {
     _planMemo = null;
   }
 }
+const dayPlan = (date) => readOnce(() => (_planMemo[date] ||= planFor(date)));
 function planFor(date) {
   const L = buildDayPlan(date);
   if (date !== today) return L;
@@ -9071,11 +9074,13 @@ const FXN = {
   projects: "Project",
   challenges: "Challenge",
 };
+let fxStOk; // the one already filled in: this is asked for thousands of times while a screen is drawn
 const fxSt = () => {
+  if (S.fx && S.fx === fxStOk) return S.fx;
   S.fx = S.fx || { pos: {}, done: {}, saved: {}, ref: {}, score: {} };
   for (const k of ["pos", "done", "saved", "ref", "score", "time", "day", "sess", "note", "idea"])
     S.fx[k] = S.fx[k] || {};
-  return S.fx;
+  return (fxStOk = S.fx);
 };
 let FXCUR = 0,
   FXFROM = "", // the unit the family came from when they opened an earlier class's unit
@@ -14326,7 +14331,7 @@ Object.assign(ACT, {
     commit();
   },
   lt(b, e, a, k) {
-    navPush();
+    if (ui.lt !== b.dataset.t) navPush();
     ui.lt = b.dataset.t;
     sfx("tap");
     render();
@@ -17871,29 +17876,40 @@ const CODE_PIC = {
    whatever its size; a label wider than the picture wraps onto more lines (and the picture grows to hold them).
    Run again when the screen changes size. */
 function codeFitText(root = document) {
-  const NS = "http://www.w3.org/2000/svg";
-  root.querySelectorAll("svg.cdsvg").forEach((svg) => {
-    const vb = svg.viewBox.baseVal,
-      scale = svg.getBoundingClientRect().width / vb.width;
-    if (!scale) return;
-    svg.dataset.vh ??= vb.height;
-    vb.height = +svg.dataset.vh;
-    let extra = 0;
-    svg.querySelectorAll("text").forEach((t) => {
-      if (t.closest("[transform]")) return;
+  const NS = "http://www.w3.org/2000/svg",
+    // every picture is measured, then every label is set, then every label is measured: going back and forth for each one
+    // would lay the whole page out again each time
+    pics = [...root.querySelectorAll("svg.cdsvg")]
+      .map((svg) => ({ svg, vb: svg.viewBox.baseVal, wide: svg.getBoundingClientRect().width }))
+      .filter((p) => p.wide);
+  for (const p of pics) {
+    p.svg.dataset.vh ??= p.vb.height;
+    if (p.vb.height !== +p.svg.dataset.vh) p.vb.height = +p.svg.dataset.vh;
+    p.words = [...p.svg.querySelectorAll("text")].filter((t) => !t.closest("[transform]"));
+    p.words.forEach((t) => {
       t.dataset.t ??= t.textContent;
-      t.textContent = t.dataset.t;
-      if (t.dataset.fit) t.style.fontSize = (13 / scale).toFixed(2) + "px";
+      if (t.childElementCount) t.textContent = t.dataset.t;
+      if (t.dataset.fit) t.style.fontSize = ((13 * p.vb.width) / p.wide).toFixed(2) + "px";
+    });
+  }
+  const roomFor = (t, vb) => {
+    const x = +t.getAttribute("x"),
+      anchor = t.getAttribute("text-anchor") || "start";
+    return (
+      (anchor === "middle"
+        ? 2 * Math.min(x - vb.x, vb.x + vb.width - x)
+        : anchor === "end"
+          ? x - vb.x
+          : vb.x + vb.width - x) - 1
+    );
+  };
+  for (const p of pics) p.long = p.words.filter((t) => t.getComputedTextLength() > roomFor(t, p.vb));
+  for (const { vb, long } of pics) {
+    let extra = 0;
+    long.forEach((t) => {
       const x = +t.getAttribute("x"),
         y = +t.getAttribute("y"),
-        anchor = t.getAttribute("text-anchor") || "start",
-        room =
-          (anchor === "middle"
-            ? 2 * Math.min(x - vb.x, vb.x + vb.width - x)
-            : anchor === "end"
-              ? x - vb.x
-              : vb.x + vb.width - x) - 1;
-      if (t.getComputedTextLength() <= room) return;
+        room = roomFor(t, vb);
       const lines = [];
       let cur = "";
       t.dataset.t.split(" ").forEach((w) => {
@@ -17918,7 +17934,7 @@ function codeFitText(root = document) {
       extra = Math.max(extra, y + (lines.length - 1) * lh + lh * 0.4 - (vb.y + vb.height));
     });
     if (extra > 0) vb.height += extra;
-  });
+  }
 }
 function codePic(p, says) {
   if (!p) return "";
@@ -25381,18 +25397,20 @@ function uwDays() {
           return L.filter((id) => lvGap(id) === g);
         }),
       ),
-      far = (id) => (near.has(id) ? 0 : lvGap(id)),
+      // the same for all fourteen days, and asked for at every comparison: worked out once for each unit
+      once =
+        (f, M = new Map()) =>
+        (id) =>
+          (M.has(id) ? M : M.set(id, f(id))).get(id),
+      far = once((id) => (near.has(id) ? 0 : lvGap(id))),
       // where to look for what a unit builds on: what the family put first, and everything for one of their own level, else
       // only its own line
       waitsFor = (x) => [first, ...(lvGap(x) ? [line.includes(x) ? line : ideas] : [line, ideas])],
+      early = once((x) => preOf(x).some((k) => lvGap(k) < 10 && waitsFor(x).some((M) => M.includes(k)))),
       // the next one of a line for day d: the nearest level, then not on the board yet, then the longest ago; never before
       // one it builds on that is still to do, unless the family put it there (flat)
       next = (L, shown, d, not, flat) => {
-        const id = L.filter(
-          (x) =>
-            !not.includes(x) &&
-            (flat || !preOf(x).some((k) => lvGap(k) < 10 && waitsFor(x).some((M) => M.includes(k)))),
-        ).sort(
+        const id = L.filter((x) => !not.includes(x) && (flat || !early(x))).sort(
           (a, b) =>
             (flat ? 0 : far(a) - far(b)) ||
             not.some((x) => why(x) && why(x) === why(a)) - not.some((x) => why(x) && why(x) === why(b)) || // two interests a day
@@ -25777,7 +25795,7 @@ function unschoolToday() {
     ui.uxFirst && !uwStep() && !off
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""
-  }${offNote(today)}${off ? "" : `<div class="row uwtools">${shufBtn("uwshuffle", uwStep())}<span class="xs muted">Brings the next day's cards here. What you have started stays</span></div>`}${habit ? `<div class="tt compact">${tRow(habit, today, null)}</div>` : ""}${chosenRows().length ? `<section class="sec"><h2>From your plan</h2><div class="col" style="gap:8px">${chosenRows().join("")}</div></section>` : ""}<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
+  }${offNote(today)}${off ? "" : `<div class="daytools">${shufBtn("uwshuffle", uwStep())}</div>`}${habit ? `<div class="tt compact">${tRow(habit, today, null)}</div>` : ""}${chosenRows().length ? `<section class="sec"><h2>From your plan</h2><div class="col" style="gap:8px">${chosenRows().join("")}</div></section>` : ""}<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
 }
 Object.assign(ACT, {
   uwprep(b) {
@@ -25927,16 +25945,19 @@ function calHead0(d) {
       day: "numeric",
       month: "short",
     });
-  return `<div class="calhead"><button class="iconbtn sm" data-act="tday" data-d="-1" aria-label="Previous day">${icon("back")}</button><div class="calt"><b>${lab}</b><span class="xs muted">${sub}</span></div><button class="iconbtn sm" data-act="tday" data-d="1" aria-label="Next day">${icon("next")}</button>${d !== today ? `<button class="link xs" data-act="tday" data-d="0" style="margin-left:auto">Back to today</button>` : `<button class="link xs" data-act="quick" style="margin-left:auto">+ Add</button>`}</div>`;
+  return `<div class="calhead"><button class="iconbtn sm" data-act="tday" data-d="-1" aria-label="Previous day">${icon("back")}</button><div class="calt"><b>${lab}</b><span class="xs muted">${sub}</span></div><button class="iconbtn sm" data-act="tday" data-d="1" aria-label="Next day">${icon("next")}</button></div>${d !== today ? `<div class="daytools"><button data-act="tday" data-d="0">Back to today</button></div>` : ""}`;
 }
-// Shuffle for today's lessons: only while one of them is still to do
-const shufRow = (real) =>
-  real.some((i) => i.kind === "lesson" && !i.done)
-    ? `<div class="row shufrow">${shufBtn(
-        "shufday",
-        S.subjects.some((s) => stepsOf(s).length),
-      )}<span class="xs muted">Swaps today's lesson with the next one</span></div>`
-    : "";
+// under today's date: Shuffle (only while a lesson is still to do) and Add, which a wide screen has beside its week instead
+function dayTools(real) {
+  const shuffle = real.some((i) => i.kind === "lesson" && !i.done)
+      ? shufBtn(
+          "shufday",
+          S.subjects.some((s) => stepsOf(s).length),
+        )
+      : "",
+    add = TWOMQ.matches ? "" : `<button data-act="quick">${icon("plus")}Add</button>`;
+  return shuffle || add ? `<div class="daytools">${shuffle}${add}</div>` : "";
+}
 function noLessonNote(d) {
   const wd = parse(d).getDay(),
     DN = ["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"],
@@ -26649,7 +26670,7 @@ function viewToday() {
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
   h += findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
-  h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}${offNote(today)}${shufRow(real)}`;
+  h += `<div class="todaygrid">${exploreCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}${dayTools(real)}${offNote(today)}`;
   if (lessonsDone || !real.length)
     h += `<section class="donecard">${blob("var(--sun)", 4, "happy", "mascot bob")}<h2>${lessons.length ? "Lessons done! Keep going?" : "Want to start something?"}</h2>${offerList()}</section>`;
   if (real.length) h += daySplit(real, today, f);
@@ -33884,7 +33905,17 @@ function remBell() {
 }
 function remDraw() {
   const b = document.getElementById("remBtn");
-  if (b) b.innerHTML = remBell();
+  if (b) b.innerHTML = readOnce(remBell);
+}
+// after a tap the new screen is shown first, and the bell counts again once it is on
+let remTimer;
+function remSoon() {
+  const b = document.getElementById("remBtn");
+  if (b && !b.firstChild) b.innerHTML = icon("bell");
+  requestAnimationFrame(() => {
+    clearTimeout(remTimer);
+    remTimer = setTimeout(remDraw, 400);
+  });
 }
 // every half minute: ring for a plan that has just come due, and wiggle every few minutes while to-dos wait
 let remWiggle = 0;
@@ -33916,20 +33947,50 @@ function remView() {
     P = remShop(),
     CK = remCheckins(),
     ST = remStarted(),
-    LT = teachAsks(),
-    block = (title, html) =>
-      `<section class="sec"><div class="sech"><h3 class="heading">${title}</h3></div>${html}</section>`;
-  if (!due.length && !T.length && !P.length && !soon.length && !CK.length && !ST.length && !LT)
-    return `<p class="note">Nothing to remind you of. Plans, to-dos and shopping you add show up here.</p>`;
-  return `${LT}${due.length ? block("Now", due.map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`).join("")) : ""}
-   ${CK.length ? block("Check in today", `<div class="col" style="gap:8px">${CK.map((e) => `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.name || e.title)}</b><br><span class="xs muted">Look at it and note what changed</span></div><button class="btn sm" data-act="gotab" data-tab="today">Open Today</button></div>`).join("")}</div>`) : ""}
-   ${ST.length ? block("Pick up where you left off", `<div class="col" style="gap:8px">${ST.map(startedRow).join("")}</div>`) : ""}
-   ${T.length ? block("To-dos", `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>`) : ""}
-   ${P.length ? block("Shopping to mark", P.map(([r, n]) => `<button class="menurow" data-act="gotab" data-tab="week" data-seg="shop" data-shopr="${r}"><span class="heading">🛒</span><span><b>${esc(SHOPR[r][0])}: ${n} to buy or gather</b><br><span class="xs muted">Tick what you have got</span></span>${icon("next")}</button>`).join("")) : ""}
-   ${soon.length ? block("Coming up this week", soon.map(evRow).join("")) : ""}`;
+    LT = teachDue(),
+    // one closed row for each kind, with how many are in it, so all of them are seen without scrolling
+    block = (id, title, L, html) => (L.length ? fold("rem-" + id, title, L.length, html) : ""),
+    h = [
+      block("heard", "Lessons taught, to hear", LT, LT.map(teachAsk).join("")),
+      block(
+        "now",
+        "Now",
+        due,
+        due
+          .map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`)
+          .join(""),
+      ),
+      block(
+        "check",
+        "Check in today",
+        CK,
+        CK.map(
+          (e) =>
+            `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.name || e.title)}</b><br><span class="xs muted">Look at it and note what changed</span></div><button class="btn sm" data-act="gotab" data-tab="today">Open Today</button></div>`,
+        ).join(""),
+      ),
+      block("going", "Pick up where you left off", ST, ST.map(startedRow).join("")),
+      block("todo", "To-dos", T, T.map(tdRow).join("")),
+      block(
+        "shop",
+        "Shopping to mark",
+        P,
+        P.map(
+          ([r, n]) =>
+            `<button class="menurow" data-act="gotab" data-tab="week" data-seg="shop" data-shopr="${r}"><span class="heading">🛒</span><span><b>${esc(SHOPR[r][0])}: ${n} to buy or gather</b><br><span class="xs muted">Tick what you have got</span></span>${icon("next")}</button>`,
+        ).join(""),
+      ),
+      block("soon", "Coming up this week", soon, soon.map(evRow).join("")),
+    ].join("");
+  return h
+    ? `<div class="remlist">${h}</div>`
+    : `<p class="note">Nothing to remind you of. Plans, to-dos and shopping you add show up here.</p>`;
 }
-// the bell opens the list
-const openReminders = () => openSheet({ mode: "reminders" });
+// the bell opens the list, with every row closed
+function openReminders() {
+  for (const k in ui.folds) if (k.startsWith("rem-")) delete ui.folds[k];
+  openSheet({ mode: "reminders" });
+}
 Object.assign(ACT, {
   remok(b) {
     remSeen()[remKey({ id: b.dataset.id })] = 1;
@@ -37949,15 +38010,11 @@ function navSubs(k) {
   ).join("");
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
+// what is open inside each tab: a step back must bring all of it back, so a new choice that adds a step is named here
+const NAVKEEP = ["seg", "lt", "btopic", "btrack", "bb", "bs", "bl", "strm", "strmOpen", "pv", "pday", "tday"];
 const navSnap = () => ({
   tab,
-  lt: ui.lt,
-  btopic: ui.btopic,
-  strm: ui.strm,
-  strmOpen: ui.strmOpen,
-  pv: ui.pv,
-  pday: ui.pday,
-  tday: ui.tday,
+  on: Object.fromEntries(NAVKEEP.map((k) => [k, k === "seg" ? { ...ui.seg } : ui[k]])),
   sheet: ui.sheet ? JSON.parse(JSON.stringify(ui.sheet)) : null,
   ctab: ui.sheet?.k ? ui.ctab[ui.sheet.k] : undefined,
   y: scrollY,
@@ -37984,13 +38041,7 @@ function navBack() {
   const s = navHist.pop();
   navRestoring = true;
   tab = s.tab;
-  ui.lt = s.lt;
-  ui.btopic = s.btopic;
-  ui.strm = s.strm;
-  ui.strmOpen = s.strmOpen;
-  ui.pv = s.pv;
-  ui.pday = s.pday;
-  ui.tday = s.tday;
+  Object.assign(ui, s.on);
   if (s.sheet) {
     if (s.sheet.k) {
       if (s.ctab) ui.ctab[s.sheet.k] = s.ctab;
@@ -38259,7 +38310,7 @@ function renderSheetBody(top) {
           ? " goalsheet"
           : "");
   const V = sheetViews();
-  const h = (V[m] || profileView)();
+  const h = readOnce(V[m] || profileView);
   updBack();
   const kept = top ? null : keepInputs(b);
   if (top) b.replaceChildren(htmlToEl(h));
@@ -38368,7 +38419,7 @@ function renderMain() {
   }
   if (!S.setup && !ob) return startOnboarding();
   nav.hidden = document.getElementById("me").hidden = document.getElementById("remBtn").hidden = !!ob || VISIT;
-  remDraw();
+  remSoon();
   document.getElementById("guideBtn").hidden = !!ob || VISIT;
   document.getElementById("snd").innerHTML = icon(soundOn ? "sound" : "mute");
   document.getElementById("snd").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
@@ -38419,13 +38470,16 @@ function navTrail() {
       if (isPage()) ui.sheet = null;
       ui.strmOpen = null;
     },
-    root = (f) => ({
+    root = () => ({
       t: names[tab] || "Today",
       go: () => {
+        const page = isPage();
         leave();
         ui.strm = null;
         ui.tday = null;
-        f?.();
+        // from one of its sections, the tab's name goes to its first one
+        if (ui.seg) delete ui.seg[tab];
+        if (tab === "library" && !page) ui.lt = "topics";
         render();
         scrollTo(0, 0);
       },
@@ -38468,6 +38522,15 @@ function navTrail() {
     tr.forEach((c, i) => T.push(i < tr.length - 1 ? { t: c.t, go: () => strmCrumb(c.s || "", c.l) } : { t: c.t }));
   }
   if (isPage()) T.push({ t: document.getElementById("sheetTitle")?.textContent || "" });
+  // the section a page was opened from has no other way to go: the page is put away
+  T.forEach(
+    (c) =>
+      (c.go ||= () => {
+        leave();
+        render();
+        scrollTo(0, 0);
+      }),
+  );
   return T;
 }
 function fxCrumbs() {
@@ -38528,7 +38591,7 @@ Object.assign(ACT, {
     });
   },
   seg(b, e, a, k) {
-    navPush();
+    if (seg(b.dataset.k) !== b.dataset.v) navPush();
     ui.seg = { ...(ui.seg || {}), [b.dataset.k]: b.dataset.v };
     sfx("tap");
     render();
@@ -39318,14 +39381,14 @@ document.getElementById("nav").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-tab]");
   if (!b) return;
   fxClose(); // on a big screen a unit sits beside this bar: choosing a section leaves the unit
-  playEnter();
+  if (tab !== b.dataset.tab || isPage() || ui.strmOpen) navPush();
   if (isPage()) ui.sheet = null; // a page (Quick quiz, Progress detail…) is left by choosing a section, never kept on top
-  if (tab !== b.dataset.tab) navPush();
   tab = b.dataset.tab;
   ui.strmOpen = null; // the Stream tab opens on its list, not on the thing last looked at
   sfx("tap");
   render();
   scrollTo(0, 0);
+  playEnter();
 });
 document.getElementById("snd").onclick = () => {
   soundOn = !soundOn;
@@ -39791,6 +39854,7 @@ document.addEventListener(
     if (cr) {
       e.preventDefault();
       e.stopPropagation();
+      navPush();
       CRUMBGO[+cr.dataset.crumb]?.();
       return;
     }

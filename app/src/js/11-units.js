@@ -37,11 +37,13 @@ const FXN = {
   projects: "Project",
   challenges: "Challenge",
 };
+let fxStOk; // the one already filled in: this is asked for thousands of times while a screen is drawn
 const fxSt = () => {
+  if (S.fx && S.fx === fxStOk) return S.fx;
   S.fx = S.fx || { pos: {}, done: {}, saved: {}, ref: {}, score: {} };
   for (const k of ["pos", "done", "saved", "ref", "score", "time", "day", "sess", "note", "idea"])
     S.fx[k] = S.fx[k] || {};
-  return S.fx;
+  return (fxStOk = S.fx);
 };
 let FXCUR = 0,
   FXFROM = "", // the unit the family came from when they opened an earlier class's unit

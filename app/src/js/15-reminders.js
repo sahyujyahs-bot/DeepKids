@@ -40,7 +40,17 @@ function remBell() {
 }
 function remDraw() {
   const b = document.getElementById("remBtn");
-  if (b) b.innerHTML = remBell();
+  if (b) b.innerHTML = readOnce(remBell);
+}
+// after a tap the new screen is shown first, and the bell counts again once it is on
+let remTimer;
+function remSoon() {
+  const b = document.getElementById("remBtn");
+  if (b && !b.firstChild) b.innerHTML = icon("bell");
+  requestAnimationFrame(() => {
+    clearTimeout(remTimer);
+    remTimer = setTimeout(remDraw, 400);
+  });
 }
 // every half minute: ring for a plan that has just come due, and wiggle every few minutes while to-dos wait
 let remWiggle = 0;
@@ -72,20 +82,50 @@ function remView() {
     P = remShop(),
     CK = remCheckins(),
     ST = remStarted(),
-    LT = teachAsks(),
-    block = (title, html) =>
-      `<section class="sec"><div class="sech"><h3 class="heading">${title}</h3></div>${html}</section>`;
-  if (!due.length && !T.length && !P.length && !soon.length && !CK.length && !ST.length && !LT)
-    return `<p class="note">Nothing to remind you of. Plans, to-dos and shopping you add show up here.</p>`;
-  return `${LT}${due.length ? block("Now", due.map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`).join("")) : ""}
-   ${CK.length ? block("Check in today", `<div class="col" style="gap:8px">${CK.map((e) => `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.name || e.title)}</b><br><span class="xs muted">Look at it and note what changed</span></div><button class="btn sm" data-act="gotab" data-tab="today">Open Today</button></div>`).join("")}</div>`) : ""}
-   ${ST.length ? block("Pick up where you left off", `<div class="col" style="gap:8px">${ST.map(startedRow).join("")}</div>`) : ""}
-   ${T.length ? block("To-dos", `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>`) : ""}
-   ${P.length ? block("Shopping to mark", P.map(([r, n]) => `<button class="menurow" data-act="gotab" data-tab="week" data-seg="shop" data-shopr="${r}"><span class="heading">🛒</span><span><b>${esc(SHOPR[r][0])}: ${n} to buy or gather</b><br><span class="xs muted">Tick what you have got</span></span>${icon("next")}</button>`).join("")) : ""}
-   ${soon.length ? block("Coming up this week", soon.map(evRow).join("")) : ""}`;
+    LT = teachDue(),
+    // one closed row for each kind, with how many are in it, so all of them are seen without scrolling
+    block = (id, title, L, html) => (L.length ? fold("rem-" + id, title, L.length, html) : ""),
+    h = [
+      block("heard", "Lessons taught, to hear", LT, LT.map(teachAsk).join("")),
+      block(
+        "now",
+        "Now",
+        due,
+        due
+          .map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`)
+          .join(""),
+      ),
+      block(
+        "check",
+        "Check in today",
+        CK,
+        CK.map(
+          (e) =>
+            `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.name || e.title)}</b><br><span class="xs muted">Look at it and note what changed</span></div><button class="btn sm" data-act="gotab" data-tab="today">Open Today</button></div>`,
+        ).join(""),
+      ),
+      block("going", "Pick up where you left off", ST, ST.map(startedRow).join("")),
+      block("todo", "To-dos", T, T.map(tdRow).join("")),
+      block(
+        "shop",
+        "Shopping to mark",
+        P,
+        P.map(
+          ([r, n]) =>
+            `<button class="menurow" data-act="gotab" data-tab="week" data-seg="shop" data-shopr="${r}"><span class="heading">🛒</span><span><b>${esc(SHOPR[r][0])}: ${n} to buy or gather</b><br><span class="xs muted">Tick what you have got</span></span>${icon("next")}</button>`,
+        ).join(""),
+      ),
+      block("soon", "Coming up this week", soon, soon.map(evRow).join("")),
+    ].join("");
+  return h
+    ? `<div class="remlist">${h}</div>`
+    : `<p class="note">Nothing to remind you of. Plans, to-dos and shopping you add show up here.</p>`;
 }
-// the bell opens the list
-const openReminders = () => openSheet({ mode: "reminders" });
+// the bell opens the list, with every row closed
+function openReminders() {
+  for (const k in ui.folds) if (k.startsWith("rem-")) delete ui.folds[k];
+  openSheet({ mode: "reminders" });
+}
 Object.assign(ACT, {
   remok(b) {
     remSeen()[remKey({ id: b.dataset.id })] = 1;

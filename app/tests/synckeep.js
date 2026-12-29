@@ -22,6 +22,7 @@ const CODE = [
     need(new RegExp(`^const ${n} = [^;]*;`, "m")),
   ),
   need(/^const copyGet = [^]*?^};/m),
+  read("03-state.js").match(/^const familyFrom = [^]*?^}\);/m)[0],
 ].join("\n");
 const copy = (v) => JSON.parse(JSON.stringify(v)),
   START = 1e12,

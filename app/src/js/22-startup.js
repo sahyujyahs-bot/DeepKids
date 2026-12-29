@@ -490,14 +490,14 @@ document.getElementById("nav").addEventListener("click", (e) => {
   const b = e.target.closest("button[data-tab]");
   if (!b) return;
   fxClose(); // on a big screen a unit sits beside this bar: choosing a section leaves the unit
-  playEnter();
+  if (tab !== b.dataset.tab || isPage() || ui.strmOpen) navPush();
   if (isPage()) ui.sheet = null; // a page (Quick quiz, Progress detail…) is left by choosing a section, never kept on top
-  if (tab !== b.dataset.tab) navPush();
   tab = b.dataset.tab;
   ui.strmOpen = null; // the Stream tab opens on its list, not on the thing last looked at
   sfx("tap");
   render();
   scrollTo(0, 0);
+  playEnter();
 });
 document.getElementById("snd").onclick = () => {
   soundOn = !soundOn;
@@ -963,6 +963,7 @@ document.addEventListener(
     if (cr) {
       e.preventDefault();
       e.stopPropagation();
+      navPush();
       CRUMBGO[+cr.dataset.crumb]?.();
       return;
     }

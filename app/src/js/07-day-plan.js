@@ -277,7 +277,8 @@ const jnyPrep = (J) =>
       : [],
   );
 // every project going or queued, or the next one
-const projectsNow = () => {
+const projectsNow = () => drawnOnce("projects", projectsGoing);
+const projectsGoing = () => {
   const L = workItems(true).filter((x) => x.ty === "proj"),
     q = new Set(wqList("proj").map((x) => x.ref)),
     P = L.filter((x) => x.state === "going" || q.has(x.ref));
@@ -864,16 +865,17 @@ const DAYMOVE = new Set(["lesson", "warm", "refresh", "paper", "exps", "mynote",
 let _planMemo = null;
 // the same, for any other figure a screen asks for many times: worked out once per drawn screen
 const drawnOnce = (key, work) => (_planMemo ? (key in _planMemo ? _planMemo[key] : (_planMemo[key] = work())) : work());
-// `date`'s day. Asked for outside a drawing (a tap on a tick), what it needs many times is still worked out only once
-function dayPlan(date) {
-  if (_planMemo) return (_planMemo[date] ||= planFor(date));
+// the same for work outside a drawing (a sheet, the bell, a tap): it must only read, as what it worked out is kept until it ends
+function readOnce(work) {
+  if (_planMemo) return work();
   _planMemo = {};
   try {
-    return planFor(date);
+    return work();
   } finally {
     _planMemo = null;
   }
 }
+const dayPlan = (date) => readOnce(() => (_planMemo[date] ||= planFor(date)));
 function planFor(date) {
   const L = buildDayPlan(date);
   if (date !== today) return L;

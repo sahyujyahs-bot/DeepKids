@@ -765,29 +765,40 @@ const CODE_PIC = {
    whatever its size; a label wider than the picture wraps onto more lines (and the picture grows to hold them).
    Run again when the screen changes size. */
 function codeFitText(root = document) {
-  const NS = "http://www.w3.org/2000/svg";
-  root.querySelectorAll("svg.cdsvg").forEach((svg) => {
-    const vb = svg.viewBox.baseVal,
-      scale = svg.getBoundingClientRect().width / vb.width;
-    if (!scale) return;
-    svg.dataset.vh ??= vb.height;
-    vb.height = +svg.dataset.vh;
-    let extra = 0;
-    svg.querySelectorAll("text").forEach((t) => {
-      if (t.closest("[transform]")) return;
+  const NS = "http://www.w3.org/2000/svg",
+    // every picture is measured, then every label is set, then every label is measured: going back and forth for each one
+    // would lay the whole page out again each time
+    pics = [...root.querySelectorAll("svg.cdsvg")]
+      .map((svg) => ({ svg, vb: svg.viewBox.baseVal, wide: svg.getBoundingClientRect().width }))
+      .filter((p) => p.wide);
+  for (const p of pics) {
+    p.svg.dataset.vh ??= p.vb.height;
+    if (p.vb.height !== +p.svg.dataset.vh) p.vb.height = +p.svg.dataset.vh;
+    p.words = [...p.svg.querySelectorAll("text")].filter((t) => !t.closest("[transform]"));
+    p.words.forEach((t) => {
       t.dataset.t ??= t.textContent;
-      t.textContent = t.dataset.t;
-      if (t.dataset.fit) t.style.fontSize = (13 / scale).toFixed(2) + "px";
+      if (t.childElementCount) t.textContent = t.dataset.t;
+      if (t.dataset.fit) t.style.fontSize = ((13 * p.vb.width) / p.wide).toFixed(2) + "px";
+    });
+  }
+  const roomFor = (t, vb) => {
+    const x = +t.getAttribute("x"),
+      anchor = t.getAttribute("text-anchor") || "start";
+    return (
+      (anchor === "middle"
+        ? 2 * Math.min(x - vb.x, vb.x + vb.width - x)
+        : anchor === "end"
+          ? x - vb.x
+          : vb.x + vb.width - x) - 1
+    );
+  };
+  for (const p of pics) p.long = p.words.filter((t) => t.getComputedTextLength() > roomFor(t, p.vb));
+  for (const { vb, long } of pics) {
+    let extra = 0;
+    long.forEach((t) => {
       const x = +t.getAttribute("x"),
         y = +t.getAttribute("y"),
-        anchor = t.getAttribute("text-anchor") || "start",
-        room =
-          (anchor === "middle"
-            ? 2 * Math.min(x - vb.x, vb.x + vb.width - x)
-            : anchor === "end"
-              ? x - vb.x
-              : vb.x + vb.width - x) - 1;
-      if (t.getComputedTextLength() <= room) return;
+        room = roomFor(t, vb);
       const lines = [];
       let cur = "";
       t.dataset.t.split(" ").forEach((w) => {
@@ -812,7 +823,7 @@ function codeFitText(root = document) {
       extra = Math.max(extra, y + (lines.length - 1) * lh + lh * 0.4 - (vb.y + vb.height));
     });
     if (extra > 0) vb.height += extra;
-  });
+  }
 }
 function codePic(p, says) {
   if (!p) return "";

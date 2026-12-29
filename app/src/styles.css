@@ -2704,6 +2704,7 @@ dialog.mini::backdrop {
   font-size: var(--fs-small);
 }
 .calt {
+  flex: 1;
   display: grid;
   min-width: 92px;
   text-align: center;
@@ -3470,27 +3471,27 @@ a.btn {
 }
 /* a screen arrives: each block rises and settles, one after another */
 #main.enter > .wrap > * {
-  animation: dkin 0.7s var(--ease-spring) both;
+  animation: dkin 0.3s var(--ease-out) both;
 }
 #main.enter > .wrap > :nth-child(2) {
-  animation-delay: 0.08s;
+  animation-delay: 0.02s;
 }
 #main.enter > .wrap > :nth-child(3) {
-  animation-delay: 0.16s;
+  animation-delay: 0.04s;
 }
 #main.enter > .wrap > :nth-child(4) {
-  animation-delay: 0.24s;
+  animation-delay: 0.06s;
 }
 #main.enter > .wrap > :nth-child(5) {
-  animation-delay: 0.32s;
+  animation-delay: 0.08s;
 }
 #main.enter > .wrap > :nth-child(n + 6) {
-  animation-delay: 0.4s;
+  animation-delay: 0.1s;
 }
 @keyframes dkin {
   0% {
     opacity: 0;
-    transform: translateY(36px) scale(0.96);
+    transform: translateY(16px);
   }
 }
 .iopt,
@@ -7365,7 +7366,7 @@ header.top #backTop {
   }
 }
 #main.enter .therotxt {
-  animation: dktitle 0.8s var(--ease-out) 0.25s both;
+  animation: dktitle 0.35s var(--ease-out) both;
 }
 /* a settings card that opens: the arrow turns down */
 .planfold {
@@ -7442,7 +7443,6 @@ header.top #backTop {
 }
 .calhead {
   grid-template-columns: 58px 1fr 1fr;
-  padding-right: 10px;
   font: var(--t-label);
   text-align: center;
   color: var(--muted);
@@ -9725,7 +9725,7 @@ select.inp {
 /* motion: titles sweep in after the screen, the tab you open hops, subject headers glow, and on a mouse
    the things you can press lift and buttons catch the light (touch screens skip hover so nothing sticks) */
 #main.enter :is(h1, h2) {
-  animation: dktitle 0.8s var(--ease-spring) 0.15s both;
+  animation: dktitle 0.35s var(--ease-out) both;
 }
 @keyframes dktitle {
   0% {
@@ -10072,19 +10072,19 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 
 /* the Unschooling board and day list: widgets pop in one after another, and answer a touch */
 #main.enter :is(.uwcol, .uwlist) > * {
-  animation: dkpop 0.75s var(--ease-spring) both;
+  animation: dkpop 0.4s var(--ease-spring) both;
 }
 #main.enter :is(.uwcol, .uwlist) > :nth-child(2) {
-  animation-delay: 0.14s;
+  animation-delay: 0.04s;
 }
 #main.enter :is(.uwcol, .uwlist) > :nth-child(3) {
-  animation-delay: 0.28s;
+  animation-delay: 0.08s;
 }
 #main.enter :is(.uwcol, .uwlist) > :nth-child(4) {
-  animation-delay: 0.42s;
+  animation-delay: 0.12s;
 }
 #main.enter :is(.uwcol, .uwlist) > :nth-child(n + 5) {
-  animation-delay: 0.56s;
+  animation-delay: 0.16s;
 }
 @keyframes dkpop {
   0% {
@@ -10116,40 +10116,55 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     transform: translateX(5px);
   }
 }
-/* Shuffle: one capsule with two sides, a step back and the next one */
+/* the buttons under the day's date, side by side: Shuffle (with a step back beside it once used) and Add */
+.daytools {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 14px;
+}
+.daytools > * {
+  flex: 1;
+}
+@media (min-width: 900px) {
+  .daytools > * {
+    max-width: 260px;
+  }
+}
 .shufcap {
   display: inline-flex;
-  border: 1.5px solid var(--ink);
-  border-radius: 999px;
-  overflow: hidden;
-  background: var(--surface);
+  gap: 8px;
 }
-.shufcap button {
+.shufcap button:last-child {
+  flex: 1;
+}
+.shufcap button,
+.daytools > button {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  min-width: 44px;
-  min-height: 44px;
+  justify-content: center;
+  gap: 8px;
+  min-width: var(--tap);
+  min-height: var(--tap);
   padding: 0 14px;
-  border: 0;
-  background: none;
+  border: 1.5px solid var(--rule);
+  border-radius: 999px;
+  background: var(--surface);
   color: var(--ink);
   font: var(--t-label);
   white-space: nowrap;
 }
-.shufcap button + button {
-  border-left: 1.5px solid var(--line);
-}
-.shufcap button:disabled {
-  opacity: 0.35;
-}
-.shufcap svg {
+.shufcap svg,
+.daytools > button svg {
   width: 18px;
   height: 18px;
   transition: transform 0.5s var(--ease-spring);
 }
-.shufcap button:not(:disabled):active svg {
+.shufcap button:active svg {
   transform: rotate(180deg);
+}
+.remlist {
+  display: grid;
+  gap: 10px;
 }
 /* a subject's main track and level, and the ones before it */
 .paths {

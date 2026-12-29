@@ -196,18 +196,20 @@ function uwDays() {
           return L.filter((id) => lvGap(id) === g);
         }),
       ),
-      far = (id) => (near.has(id) ? 0 : lvGap(id)),
+      // the same for all fourteen days, and asked for at every comparison: worked out once for each unit
+      once =
+        (f, M = new Map()) =>
+        (id) =>
+          (M.has(id) ? M : M.set(id, f(id))).get(id),
+      far = once((id) => (near.has(id) ? 0 : lvGap(id))),
       // where to look for what a unit builds on: what the family put first, and everything for one of their own level, else
       // only its own line
       waitsFor = (x) => [first, ...(lvGap(x) ? [line.includes(x) ? line : ideas] : [line, ideas])],
+      early = once((x) => preOf(x).some((k) => lvGap(k) < 10 && waitsFor(x).some((M) => M.includes(k)))),
       // the next one of a line for day d: the nearest level, then not on the board yet, then the longest ago; never before
       // one it builds on that is still to do, unless the family put it there (flat)
       next = (L, shown, d, not, flat) => {
-        const id = L.filter(
-          (x) =>
-            !not.includes(x) &&
-            (flat || !preOf(x).some((k) => lvGap(k) < 10 && waitsFor(x).some((M) => M.includes(k)))),
-        ).sort(
+        const id = L.filter((x) => !not.includes(x) && (flat || !early(x))).sort(
           (a, b) =>
             (flat ? 0 : far(a) - far(b)) ||
             not.some((x) => why(x) && why(x) === why(a)) - not.some((x) => why(x) && why(x) === why(b)) || // two interests a day
@@ -592,7 +594,7 @@ function unschoolToday() {
     ui.uxFirst && !uwStep() && !off
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""
-  }${offNote(today)}${off ? "" : `<div class="row uwtools">${shufBtn("uwshuffle", uwStep())}<span class="xs muted">Brings the next day's cards here. What you have started stays</span></div>`}${habit ? `<div class="tt compact">${tRow(habit, today, null)}</div>` : ""}${chosenRows().length ? `<section class="sec"><h2>From your plan</h2><div class="col" style="gap:8px">${chosenRows().join("")}</div></section>` : ""}<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
+  }${offNote(today)}${off ? "" : `<div class="daytools">${shufBtn("uwshuffle", uwStep())}</div>`}${habit ? `<div class="tt compact">${tRow(habit, today, null)}</div>` : ""}${chosenRows().length ? `<section class="sec"><h2>From your plan</h2><div class="col" style="gap:8px">${chosenRows().join("")}</div></section>` : ""}<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
 }
 Object.assign(ACT, {
   uwprep(b) {
