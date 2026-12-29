@@ -1,0 +1,51 @@
+{
+  "sci.the-very-small.nucleus": [
+    {
+      "id": "isotope-beads",
+      "title": "Build a nucleus, bead by bead",
+      "why": "Add protons and neutrons to a nucleus and see which element it is, which isotope, and whether it lasts."
+    },
+    {
+      "id": "decay-chain-walk",
+      "title": "Walk the decay chain: uranium to lead",
+      "why": "Step a uranium nucleus through its alpha and beta changes, one element after another, until it is lead."
+    },
+    {
+      "id": "binding-hill",
+      "title": "The hill: why joining and splitting give out energy",
+      "why": "Slide a nucleus along the hill of how tightly each particle is held, and see that joining small ones and splitting big ones both give out energy."
+    },
+    {
+      "id": "touching-coins",
+      "title": "Touching pairs and pushing pairs",
+      "why": "Lay coins in a block, a line or a ring, count the pairs that hold and the protons that push, and see why a nucleus cannot grow for ever."
+    },
+    {
+      "id": "steady-chain",
+      "title": "Keep the chain reaction steady",
+      "why": "Lower control rods and add water to a reactor core so the neutrons neither die out nor multiply, and see why it cannot blow up like a bomb."
+    },
+    {
+      "id": "nucleus-size",
+      "title": "How small is the nucleus?",
+      "why": "Magnify the nucleus a thousand, ten thousand, a hundred thousand times to see how tiny it is inside its atom."
+    },
+    {
+      "id": "carbon-clock",
+      "title": "The carbon-14 clock",
+      "why": "Age a piece of wood and watch carbon-14 atoms change one by one, half gone after every 5,730 years, so its age can be read."
+    }
+  ],
+  "sci.body.skeleton": [
+    {
+      "id": "muscle-threads",
+      "title": "Inside a muscle: threads that slide",
+      "why": "Zoom from a whole muscle to its fibres to the thick and thin threads, and watch the heads pull the thin threads in, and stall with no energy."
+    },
+    {
+      "id": "three-skeletons",
+      "title": "Three kinds of skeleton",
+      "why": "Compare a crab's shell outside, a fish's bones inside and an earthworm's water, with a slice across each, and watch the crab climb out of her old shell."
+    }
+  ]
+}
