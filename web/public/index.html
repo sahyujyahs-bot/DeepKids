@@ -2751,13 +2751,9 @@ dialog.mini::backdrop {
 }
 /* a subject chip also says what the subject holds: that long line wraps inside the chip on a narrow phone */
 .chip.xs {
-  white-space: normal;
-  max-width: 100%;
   font-size: var(--fs-small);
   padding: 5px 10px;
   min-height: 0;
-  height: auto;
-  text-align: left;
 }
 .extras {
   display: grid;
@@ -4458,14 +4454,6 @@ button.card:active,
   white-space: normal;
   height: auto;
 }
-#sheet .chip,
-.topic .chip,
-.chip.wrap {
-  white-space: normal;
-  height: auto;
-  min-height: var(--tap);
-  text-align: left;
-}
 .sbody > *,
 #sheetBody > * {
   min-width: 0;
@@ -6062,24 +6050,25 @@ body.ai-locked [data-fx="photo"]::after {
   position: absolute;
   inset: -8px -4px;
 }
-/* a chip is one choice among several: a round pill, the chosen one is ink */
+/* a chip is one choice among several: a round pill, the chosen one is ink. Words too long for the row take a second line */
 .chip {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  white-space: nowrap;
   max-width: 100%;
   border-radius: var(--r-pill) !important;
   font: var(--t-label) !important;
   background: var(--surface) !important;
   border: 1.5px solid var(--rule);
   color: var(--ink);
-  height: var(--tap);
+  min-height: var(--tap);
   padding: 0 14px;
+  text-align: left;
 }
 /* a chip that opens the phone's own list of choices */
 .chipsel {
   position: relative;
+  height: var(--tap);
   padding: 0;
 }
 .chipsel select {
@@ -9405,19 +9394,18 @@ select.inp {
   grid-column: 1 / -1;
   grid-row: 2;
 }
+/* five in a row; on the narrowest phone, or with large text, the last ones go to a second row */
 .lvlrow {
-  flex-wrap: nowrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--fs-body) * 3.35), 1fr));
   gap: 4px;
 }
 .lvlrow .chip {
-  flex: 1 1 0;
-  min-width: 0;
   padding-inline: 0;
 }
 .lvlchip {
   flex-direction: column;
   gap: 0;
-  height: auto;
   padding: 8px 10px;
   justify-content: center;
   border-radius: var(--r) !important;
@@ -11550,9 +11538,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   </div>
 </dialog>
 
-<script>window.DK_BUILD="9f44db49dd8506c94c";window.DK_APPV="9f44db49dd";window.DK_DATAV="58c5011563";window.DK_PARTS={"ncert-1":"c0e7df8758","ncert-2":"97f7409db7","ncert-3":"0e39133091","ncert-4":"93cfee9557","ncert-5":"9c0cd13a0e","cambridge-1":"cfb1501b9c","cambridge-2":"3f8f34eb42","cambridge-3":"3f64d5e5bd","cambridge-4":"5c02cc5c10","cambridge-5":"b1020a2b7d","nios-3":"9c7c389b26","nios-5":"e1b325490f","combined-1":"9a56af96aa","combined-3":"f398a29106","combined-2":"dc9c9e6cbb","combined-5":"a6e889421c","combined-4":"8771b97d28","stream":"1148bae249","journeys":"0227987266"};window.DK_SCENES="/scenes.js?v=a38360593b"</script>
-<script src="/config.js?v=9f44db49dd8506c94c"></script>
+<script>window.DK_BUILD="ebbf2522708506c94c";window.DK_APPV="ebbf252270";window.DK_DATAV="58c5011563";window.DK_PARTS={"ncert-1":"c0e7df8758","ncert-2":"97f7409db7","ncert-3":"0e39133091","ncert-4":"93cfee9557","ncert-5":"9c0cd13a0e","cambridge-1":"cfb1501b9c","cambridge-2":"3f8f34eb42","cambridge-3":"3f64d5e5bd","cambridge-4":"5c02cc5c10","cambridge-5":"b1020a2b7d","nios-3":"9c7c389b26","nios-5":"e1b325490f","combined-1":"9a56af96aa","combined-3":"f398a29106","combined-2":"dc9c9e6cbb","combined-5":"a6e889421c","combined-4":"8771b97d28","stream":"1148bae249","journeys":"0227987266"};window.DK_SCENES="/scenes.js?v=a38360593b"</script>
+<script src="/config.js?v=ebbf2522708506c94c"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=9f44db49dd8506c94c"></script>
+<script src="/platform.js?v=ebbf2522708506c94c"></script>
 </body>
 </html>

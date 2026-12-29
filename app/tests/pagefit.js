@@ -95,6 +95,7 @@ const W = +process.env.W || 360,
         for (const s of [d, ...d.querySelectorAll(".fxpage,.sheetbody,#sheetBody")])
           if (s.scrollWidth > s.clientWidth + 1) out.push((d.id || d.className) + " scrolls sideways");
       for (const e of document.body.querySelectorAll("*")) {
+        if (e.ownerSVGElement) continue; // a picture crops what is in it
         const r = e.getBoundingClientRect();
         if (r.width && r.right > W + 1 && getComputedStyle(e).visibility !== "hidden" && !inRow(e)) {
           out.push(e.tagName.toLowerCase() + "." + String(e.className).split(" ")[0] + " r" + Math.round(r.right));
