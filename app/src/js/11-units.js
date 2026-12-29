@@ -782,7 +782,7 @@ const FXPARTS = {
     if (u.sims?.length)
       add(
         "sims",
-        `<div class="fxtxt"><span class="fxeb">🔬 Try it in 3D</span><div class="fxlistv">${simCards(u)}</div><p class="fxsm">Drag to turn it. Use the sliders to change it.</p></div>`,
+        `<div class="fxtxt"><span class="fxeb">🔬 Try it in 3D</span><div class="fxlistv">${simCards(u)}</div></div>`,
         u.sims.map((m) => m.title).join(". "),
         { wide: 1 },
       );
