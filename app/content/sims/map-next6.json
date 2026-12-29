@@ -1,0 +1,76 @@
+{
+  "sci.energy.heat": [
+    {
+      "id": "thermo-tube",
+      "title": "How a thermometer works",
+      "why": "Warm and cool a thermometer and watch the liquid in its thin tube climb and fall as its tiny bits jiggle and spread."
+    },
+    {
+      "id": "tumblers-room",
+      "title": "Hot and cold tumblers meet the room",
+      "why": "Leave a hot and a cold tumbler in a room and watch both drift to the room's warmth on a graph."
+    },
+    {
+      "id": "cup-and-pot",
+      "title": "A hot cup and a big warm pot",
+      "why": "Compare a small hot cup with a big cooler pot: temperature tells how hot, the amount of water tells how much heat."
+    },
+    {
+      "id": "same-flame-three",
+      "title": "Same flame: water, oil and sand",
+      "why": "Heat water, oil and sand with the same flame and see which warms fastest."
+    },
+    {
+      "id": "sea-and-sand",
+      "title": "Sea and sand: day and night",
+      "why": "Slide through a day and night on a beach: the sand heats and cools fast, the sea slowly."
+    },
+    {
+      "id": "steel-or-wood",
+      "title": "Why steel feels colder than wood",
+      "why": "Touch steel, wood and foam of the same warmth and see which pulls heat from the finger fastest, so it feels coldest."
+    },
+    {
+      "id": "flask-layers",
+      "title": "Inside a flask",
+      "why": "Shut the three ways heat escapes, one by one, and watch how long the tea keeps its warmth."
+    },
+    {
+      "id": "wet-cloth",
+      "title": "A wet cloth cools the bottle",
+      "why": "Wrap a bottle in a wet cloth, add wind, and see that water leaving the cloth takes heat with it."
+    }
+  ],
+  "sci.gravity.weight-and-mass": [
+    {
+      "id": "book-push",
+      "title": "What holds the books up?",
+      "why": "Add books, tilt the table and lift with a string, and see how hard the table pushes back, with squashing dough as the proof."
+    },
+    {
+      "id": "hang-a-card",
+      "title": "Where does it balance?",
+      "why": "Hang a card from a pin, keep the plumb lines, and find the one balance point, which can even lie in the empty gap of a shape."
+    },
+    {
+      "id": "tip-box",
+      "title": "When does a box topple?",
+      "why": "Tilt a box and watch its balance point: once it is past the corner the box falls, and a tall box or a light base falls sooner."
+    },
+    {
+      "id": "spreading-square",
+      "title": "The spreading square",
+      "why": "Spray paint onto walls further and further away, count the squares, and see how a pull thins out as it spreads."
+    },
+    {
+      "id": "weigh-the-earth",
+      "title": "Weighing the Earth",
+      "why": "Move big lead balls near small ones on a wire and see the tiny twist Henry Cavendish used to weigh the Earth."
+    },
+    {
+      "id": "block-stack",
+      "title": "How far can a stack lean out?",
+      "why": "Stack blocks over a table edge and see that they stay up while the pile's balance point is over the table."
+    }
+  ]
+}
