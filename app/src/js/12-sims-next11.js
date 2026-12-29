@@ -453,59 +453,6 @@ SIMS["cube-animals"] = {
   },
 };
 
-/* ---------- Near lamp, far lamp ---------- */
-SIMS["near-far-lamp"] = {
-  title: "Why the Sun and Moon look the same size",
-  run(S) {
-    const { T, scene, camera } = S,
-      EYE = new T.Vector3(-6, 0, 0),
-      NEAR = { r: 0.3, d: 3 }, // the small lamp: its size and how far it is from the eye
-      BIG = { r: 1.2 },
-      angle = Math.atan2(0.5, 3),
-      small = simAt(new T.Mesh(new T.SphereGeometry(NEAR.r, 24, 16), n11Flat(T, 0xf5f5e0)), 0, 0, 0),
-      big = new T.Mesh(new T.SphereGeometry(BIG.r, 28, 20), n11Flat(T, 0xffa23d)),
-      edges = [0, 1, 2, 3].map(() => new T.Mesh(new T.CylinderGeometry(0.025, 0.025, 1, 6), n11Flat(T, 0xffffff, 0.6))),
-      eye = simShape(T, new T.SphereGeometry(0.25, 16, 12), 0xffffff, [EYE.x, 0, 0]),
-      cam = new T.PerspectiveCamera(44, 1, 0.1, 100),
-      bigName = life4Name(S, "Big, far", [0, 0, 0], 0.6);
-    let dist = 9;
-    // the eye looks along the middle between the two lamps
-    cam.position.copy(EYE);
-    cam.lookAt(EYE.x + 10, 0, 0);
-    small.position.set(EYE.x + NEAR.d, 0, -NEAR.d * Math.tan(angle));
-    scene.add(small, big, eye, ...edges);
-    life4Name(S, "Eye", [EYE.x, 0, 0.8], 0.6);
-    life4Name(S, "Small, near", [small.position.x, 0, small.position.z - 0.9], 0.6);
-    S.inset(cam, "What the eye sees", [0.7, 0.58, 0.26]);
-    camera.position.set(2, 15, 2.4);
-    S.orbit.target.set(2, 0, 1.4);
-    S.orbit.minDistance = 8;
-    S.orbit.maxDistance = 18;
-    life4Lift(S);
-    // two lines from the eye to the sides of a lamp
-    const sides = (k, lamp, r) => {
-      const dir = new T.Vector3().subVectors(lamp.position, EYE).normalize(),
-        side = new T.Vector3(-dir.z, 0, dir.x).multiplyScalar(r);
-      [1, -1].forEach((sg, j) => {
-        simLay(T, edges[k * 2 + j], EYE, lamp.position.clone().addScaledVector(side, sg));
-      });
-    };
-    const draw = () => {
-      big.position.set(EYE.x + dist, 0, dist * Math.tan(angle));
-      bigName.position.set(big.position.x, 0, big.position.z + BIG.r + 0.7);
-      sides(0, small, NEAR.r);
-      sides(1, big, BIG.r);
-      const same = Math.abs(BIG.r / dist - NEAR.r / NEAR.d) < 0.008;
-      S.say(
-        same
-          ? "Same size to the eye! The Sun is about 400 times wider than the Moon, and about 400 times farther (never look at it)."
-          : "The big lamp is far away, so it can look smaller. Slide it until they look the same.",
-      );
-    };
-    S.slider("Move big lamp", [5, 16, dist, 0.1], "", (v) => ((dist = v), draw()));
-  },
-};
-
 /* ---------- Inside a leaf cell: from the cell to one chloroplast ---------- */
 SIMS["chloroplast-zoom"] = {
   title: "From a leaf cell to one chloroplast",
