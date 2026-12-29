@@ -12,7 +12,7 @@ Sources are listed at the end.
 
 ## 1. The story in one page
 
-At the southern tip of India, where the Vaigai and the Tamiraparani (Porunai) reach the sea, people were making iron, burying their dead in great urns and trading pearls long before anyone wrote down a king's name. By about 250 BCE the emperor Ashoka, who ruled almost all of India, had carved in stone that the Pandyas lay **outside** his empire, as neighbours.
+**The beginning is told in full in `pandyas-chapter-1.md`.** Tamil tradition says Pandya kings held three Sangams, one after another, for 9,990 years, which puts the first Pandya nearly 12,000 years ago. The first two capitals were covered by the sea. The ground shows people making iron on the Tamiraparani by about 3300 BCE, and towns at Korkai and Keeladi by about 800 to 600 BCE. The Greek visitor Megasthenes (about 300 BCE) and the emperor Ashoka (about 250 BCE) are the first writers with a date who name the Pandyas. The kingdom was already large and well known by then, so it must have begun long before. **Always start the story from the earliest time, never from Ashoka.**
 
 Their first capital was **Korkai**, a pearl port. Their great one was **Madurai**, called Koodal, "the place where all come together". Kings wrote poems. Poets scolded kings. Ships came from Rome for pepper and pearls.
 
@@ -20,22 +20,22 @@ From about 250 to 590 CE the **Kalabhras** ruled the Pandya land. Very few recor
 
 Then two brothers fought over the throne, and the **Islamic incursion** came: Malik Kafur in 1311, and later a Sultanate in Madurai itself. The Pandyas moved south to **Tenkasi**, built a temple there, wrote poetry, and went on ruling a small kingdom into the 1600s.
 
-From Ashoka's stone to the last kings of Tenkasi is about **1,900 years**.
+The last Pandya kings ruled at Tenkasi until about 1650 CE. Counting from Tamil tradition, that is more than 11,000 years after the first one. Counting only from the first dated writing, it is about 1,900 years.
 
 ---
 
 ## 2. Were they the longest-ruling dynasty in the world?
 
-**What to write in a lesson:** *"The first firm record of the Pandya kings is a stone inscription of the emperor Ashoka, from about 250 BCE. The last Pandya kings ruled at Tenkasi until about 1650 CE. That is about 1,900 years from first to last. They did not rule all that time. For about 300 years the Kalabhras ruled instead, and for more than 200 years the Cholas did. If we add up only the years when Pandya kings ruled for themselves, it comes to about 1,200 to 1,300 years. That makes them one of the longest-ruling royal families known anywhere. Japan's royal family has ruled without a break for about 1,500 years."*
+**What to write in a lesson:** *"Tamil tradition says the first Pandya king ruled nearly 12,000 years ago. By that count, no royal family in the world is older. The oldest dated writings that name them are about 2,300 years old, and the kingdom was already large by then, so it began well before that. The last Pandya kings ruled until about 1650 CE. They did not rule all that time. For about 300 years the Kalabhras ruled instead, and for more than 200 years the Cholas did. Counting only from the dated writings, and only the years when Pandya kings ruled for themselves, it comes to about 1,200 to 1,300 years. The years before that are not counted, because we do not have dates for them. Japan's royal family has ruled without a break for about 1,500 years that can be checked, and its own tradition says about 2,700."*
 
 | Way of counting | Pandyas | Closest rival |
 |---|---|---|
-| First firm mention to last king | c. 250 BCE to c. 1650 CE: **about 1,900 years** | Japan's imperial house, firmly recorded from about 539 CE: about 1,500 years and still going |
+| Tradition | Nearly 12,000 years ago to c. 1650 CE: **more than 11,000 years** | Japan's tradition: from 660 BCE, about 2,700 years |
+| First dated writing to last king | c. 250 BCE to c. 1650 CE: **about 1,900 years** | Japan's imperial house, firmly recorded from about 539 CE: about 1,500 years and still going |
 | Only the years they really ruled, added up | Sangam c. 500, First Empire c. 330, Second Empire c. 155, Tenkasi c. 200: **about 1,200 to 1,300 years** | Japan: about 1,500, unbroken (though for long stretches the emperor had little power) |
 
-- So **by first-to-last span they are probably the longest.** **By years added up, Japan is ahead.** The founder's own sheet also says about 1,200 years.
+- By tradition, and by first-to-last span, the Pandyas are probably the longest. By dated ruling years added up, Japan is ahead. Every earlier Pandya king we can find a date for would add to the Pandya total. The founder's own sheet also says about 1,200 years.
 - One more honest point: no one can prove the kings of 1200 CE were the blood family of the kings of 200 BCE. They said they were. **[argued]**
-- Sangam starts at Ashoka here. If kings ruled Korkai earlier, as we think likely, the total goes up.
 
 ---
 
@@ -43,6 +43,9 @@ From Ashoka's stone to the last kings of Tenkasi is about **1,900 years**.
 
 | When | What | How we know |
 |---|---|---|
+| c. 9700 BCE | First Sangam begins under the first Pandya kings | [told]; our sum from the traditional numbers |
+| c. 9000 to 4000 BCE | Small stone tools on the red sand hills of Thoothukudi and Tirunelveli | [dig]; the sand is dated, not the tools |
+| by c. 5000 BCE | The rising sea covers the land between Tamil Nadu and Lanka | [dig] |
 | c. 3345 to 2500 BCE | Iron in burial urns at Sivagalai; c. 2600 BCE at Adichanallur. If the dates hold, among the oldest smelted iron anywhere | [dig], [argued]: scholars want more samples and checks |
 | c. 905 to 696 BCE | Adichanallur urn burials; bronze, iron, gold | [dig] |
 | c. 785 BCE | Korkai, one carbon date | [dig], one sample |
@@ -103,8 +106,9 @@ From Ashoka's stone to the last kings of Tenkasi is about **1,900 years**.
 - **A queen in Greek writing.** Megasthenes heard that Heracles gave the far south to his daughter **Pandaia**. Her people lived in 365 villages, and each brought tribute on its own day of the year. She had 500 elephants, 4,000 horses and 130,000 soldiers. Pliny says the "Pandae" were the only people in India **ruled by women**. **[visitor]**
   - The daily tribute has an echo: in the *Silappadikaram*, a household takes its turn to supply ghee to the palace. **[poem]**
   - **[we infer]** Behind Pandaia and Meenakshi there may be a memory of ruling women. We cannot prove it. Sangam poems name only kings.
-- **Three Sangams.** Academies of poets under the Pandyas; the first two cities were swallowed by the sea. A poem does speak of a Pahruli river, which nobody can find now, and an old king of the sea festival (Puram 9). **[we infer]** Real lost shorelines may lie behind the story. A lost continent does not: the sea bed there shows none.
+- **Three Sangams.** Academies of poets under the Pandyas; the first two cities were covered by the sea. Tradition gives them 4,440, 3,700 and 1,850 years, with 89, 59 and 49 Pandya kings. A poem does speak of a Pahruli river, which nobody can find now, and an old king of the sea festival (Puram 9). **[we infer]** The sea really did rise about 120 metres after the last ice age and cover land here, up to about 7,000 years ago. The story may be a memory of that. There was no whole lost continent.
 - **Vijaya's bride.** Lanka's chronicle says its first king sent to Madurai for a Pandya princess to be his queen. **[told]**
+- **In the Mahabharata**, a Pandya king fights for the Pandavas and is killed by Ashwatthama (Karna Parva 20).
 - **In the Ramayana**, Sugriva tells the search party to look for the golden gate of the Pandyas, set with pearls (Kishkindha 41). When that verse was added is **[argued]**.
 - **Katyayana**, a grammarian of about the 4th to 3rd c. BCE, explains how the word *Pandya* is made. **[argued]** but likely.
 - **The Vedas do not name the Pandyas.** What the poems show is Vedic learning *in* Madurai: people woke to Veda chanting, not to roosters.
@@ -365,7 +369,7 @@ Keep to rulers and armies. The Muslim families of Kayal had been neighbours and 
 ## 23. Corrections to our sheet
 | Sheet says | Use |
 |---|---|
-| Early Pandyas from 800 to 600 BCE | "First named about 250 BCE; people and towns there far older" |
+| Early Pandyas from 800 to 600 BCE | Tradition: nearly 12,000 years ago. Towns: about 800 to 600 BCE. First dated writing: about 300 to 250 BCE |
 | Early Pandyas until 600 CE | Until about 250 CE; then the Kalabhras; back about 590 |
 | Later Pandyas 1150 to 1350 | c. 1190 to 1345, then Tenkasi to c. 1650 |
 | (missing) | **First Empire, c. 590 to 920**: a whole age left out |
@@ -374,7 +378,7 @@ Keep to rulers and armies. The Muslim families of Kayal had been neighbours and 
 | Malik Kafur ended them | He raided. Civil war, the Sultanate and Vijayanagara ended the empire |
 
 ## 24. Lessons this could become (a first list)
-1. **Who the Pandyas were**, and the first stone that names them.
+1. **How far back do the Pandyas go?** Starts from the earliest time in Tamil tradition (draft: `pandyas-chapter-1.md`).
 2. **How people lived at Keeladi** (scratch your own; find north with two sticks).
 3. **The jar people** of Adichanallur and Sivagalai, and iron.
 4. **Pearls**: Korkai, the divers, the oysters, Rome.

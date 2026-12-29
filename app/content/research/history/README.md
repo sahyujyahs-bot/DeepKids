@@ -17,6 +17,9 @@ Every claim carries how we know it, in a word or two the child can use: *a stone
 - Hard things are told too: war, widows on the pyre, caste, people given to temples. Not hidden from any age.
 - "Everything began in India" is not written as a fact, because it can be knocked down. "This began here, and this is how it travelled" is written for each thing we can show, one by one.
 
+## Where a kingdom's story starts
+Start from the earliest time its people believe in, not from the first outsider who wrote about it. Then show what the ground shows, then the first dated writing, and say plainly that a kingdom already known far away must have begun long before.
+
 ## How we write it
 Direct, plain and complete. The founder's words: no lines "trying to be poetic" that fail "to convey anything properly".
 - Say the whole fact: who, what, when, where, how long, and how we know.
