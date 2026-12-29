@@ -1,6 +1,6 @@
 # The Pandyas: the full picture
 
-The people of the fish flag, of Madurai and Korkai. Everything we could gather, for writing lessons from.
+The Pandyas were kings of the far south of what is now Tamil Nadu. Their main cities were Madurai and Korkai, and their flag had a fish on it. This file holds everything we could gather about them, for writing lessons from.
 
 **How we know it** (after each fact):
 **[stone]** an inscription or copper plate · **[poem]** Sangam or later Tamil poetry · **[visitor]** a traveller or foreign writer · **[dig]** archaeology · **[chronicle]** a history written later · **[told]** legend or tradition · **[we infer]** our own working-out, with the reason · **[argued]** scholars disagree
@@ -16,7 +16,7 @@ At the southern tip of India, where the Vaigai and the Tamiraparani (Porunai) re
 
 Their first capital was **Korkai**, a pearl port. Their great one was **Madurai**, called Koodal, "the place where all come together". Kings wrote poems. Poets scolded kings. Ships came from Rome for pepper and pearls.
 
-Around 250 CE the light goes out, for about three centuries: the **Kalabhras** ruled. Around 590 **Kadungon** brought the Pandyas back, and they grew into an empire that fought Pallavas, Cheras and Lanka. In the 900s the **Cholas** took them over for more than two hundred years, but never erased them. Around 1190 they rose again, and by 1258 **Jatavarman Sundara Pandya** held the south up to Nellore and roofed Srirangam in gold. Marco Polo called their land the finest in the world.
+From about 250 to 590 CE the **Kalabhras** ruled the Pandya land. Very few records survive from that time. Around 590 **Kadungon** brought the Pandyas back, and they grew into an empire that fought Pallavas, Cheras and Lanka. In the 900s the **Cholas** conquered them and ruled their land for more than two hundred years. Pandya princes went on living there and kept rebelling. Around 1190 they became independent again, and by 1258 **Jatavarman Sundara Pandya** held the south up to Nellore and roofed Srirangam in gold. Marco Polo called their land the finest in the world.
 
 Then two brothers fought over the throne, and the **Islamic incursion** came: Malik Kafur in 1311, and later a Sultanate in Madurai itself. The Pandyas moved south to **Tenkasi**, built a temple there, wrote poetry, and went on ruling a small kingdom into the 1600s.
 
@@ -26,7 +26,7 @@ From Ashoka's stone to the last kings of Tenkasi is about **1,900 years**.
 
 ## 2. Were they the longest-ruling dynasty in the world?
 
-**What we can say proudly and safely:** *"The Pandya name was carried by kings for about 1,900 years, from Ashoka's time to the 1600s. Hardly any royal name on Earth can match that."*
+**What to write in a lesson:** *"The first firm record of the Pandya kings is a stone inscription of the emperor Ashoka, from about 250 BCE. The last Pandya kings ruled at Tenkasi until about 1650 CE. That is about 1,900 years from first to last. They did not rule all that time. For about 300 years the Kalabhras ruled instead, and for more than 200 years the Cholas did. If we add up only the years when Pandya kings ruled for themselves, it comes to about 1,200 to 1,300 years. That makes them one of the longest-ruling royal families known anywhere. Japan's royal family has ruled without a break for about 1,500 years."*
 
 | Way of counting | Pandyas | Closest rival |
 |---|---|---|
@@ -78,7 +78,7 @@ From Ashoka's stone to the last kings of Tenkasi is about **1,900 years**.
 
 ## 4. Before the kings: iron, urns and the first towns
 
-- **Iron.** At Sivagalai, iron lay in urns with charcoal and grain dated as early as 3345 BCE. Adichanallur gave about 2600 BCE. For a long time books said iron came to India from the West, around 1200 BCE. If these hold, that is turned upside down. **[dig]** Many scholars say: wonderful, now test more. **[argued]**
+- **Iron.** At Sivagalai, iron lay in urns with charcoal and grain dated as early as 3345 BCE. Adichanallur gave about 2600 BCE. For a long time books said iron came to India from the West, around 1200 BCE. If these dates are right, people in Tamil Nadu were making iron more than a thousand years before that, and did not learn it from the West. **[dig]** Many scholars say: wonderful, now test more. **[argued]**
 - **Urn burial.** People were laid in big clay jars with pots, food, tools and ornaments. **[we infer]** They believed the dead still needed things, and they had time and wealth to give away.
 - **What was taken.** In 1876 a German visitor, Jagor, carried Adichanallur finds to Berlin. The site then waited more than 15 years for carbon dates, until a court asked why. **[dig]** A good lesson on *who gets to tell history*.
 - **Keeladi**, 12 km from Madurai:
@@ -99,7 +99,7 @@ From Ashoka's stone to the last kings of Tenkasi is about **1,900 years**.
 
 - Three brothers, Cheran, Cholan and Pandiyan, lived together at Korkai, then parted to found three kingdoms.
 - They are children of the moon, and kin of the Pandavas.
-- **Meenakshi** was a Pandya princess, brought up as a warrior and crowned ruler of Madurai in her own right. She conquered the world, then met Shiva. A goddess-queen at the root of the story is worth noticing beside the next point.
+- **Meenakshi** was a Pandya princess, brought up as a warrior and crowned ruler of Madurai in her own right. She conquered the world, then met Shiva. So the city's own legend says a woman once ruled it. Compare this with the next point.
 - **A queen in Greek writing.** Megasthenes heard that Heracles gave the far south to his daughter **Pandaia**. Her people lived in 365 villages, and each brought tribute on its own day of the year. She had 500 elephants, 4,000 horses and 130,000 soldiers. Pliny says the "Pandae" were the only people in India **ruled by women**. **[visitor]**
   - The daily tribute has an echo: in the *Silappadikaram*, a household takes its turn to supply ghee to the palace. **[poem]**
   - **[we infer]** Behind Pandaia and Meenakshi there may be a memory of ruling women. We cannot prove it. Sangam poems name only kings.
@@ -145,11 +145,11 @@ Several royal kinsmen ruled at once, each with a part of the land. That is why v
 
 - **The king's circle:** five great groups (elders of the people, priests, **doctors**, astrologers, ministers). A doctor's advice was part of running the state. **[poem]**
 - **What poets told kings to their face** **[poem]**
-  - *Build tanks.* Food is earth joined with water; whoever stores water makes life (Puram 18).
+  - *Build tanks.* Food is earth joined with water; so a king who stores water gives his people food and keeps them alive (Puram 18).
   - *Tax gently.* Cut the rice and feed the elephant in balls, and a small field lasts for days. Let the elephant walk in, and the feet spoil more than the mouth eats (Puram 184, Pisirandaiyar).
   - *Be just*, even against your own people (Puram 55).
   - *Even in war, do not cut the guarded trees* (Puram 57). His reason is practical: you will need them to tie your elephant to. He knew how to talk to a king. The same poem allows burning towns.
-  - When you die, only your good deeds will be your raft (Avvaiyar, Puram 367).
+  - *Be generous.* You cannot take your land with you when you die. Only the good you have done will help you then (Avvaiyar, Puram 367).
 - **Courts** "like the pointer of a balance", leaning to neither side. **[poem]**
 - **Night police** trained from books in how thieves think. **[poem]**
 - **Villages ran themselves.** An inscription at **Keeladi itself** shows a village committee at work, more than a thousand years after the ancient town. Assemblies kept land registers, tanks, temple money and justice. **[stone]**
@@ -163,7 +163,7 @@ Several royal kinsmen ruled at once, each with a part of the land. That is why v
 
 ## 8. Madurai: a day in the city **[poem]**, mostly *Maduraikkanchi* and *Paripadal*
 
-- **Shape.** A moat, high walls, a tall gate with a god on it, its doors dark with oil. A poet says the city is a lotus: the streets are petals, the temple is the heart, the people are the pollen, the poets are the bees. Madurai's old streets still go round the temple in squares.
+- **Shape.** A moat, high walls, a tall gate with a god on it, its doors dark with oil. A poet says the city is a lotus: the streets are petals, the temple is the heart, the people are the pollen, the poets are the bees. This matches the real city: Madurai's old streets still go round the temple in squares.
 - **Before dawn.** Veda chanting; people tuning lutes; elephants being fed by hand; shop floors being plastered fresh.
 - **Day.** Streets wide as rivers. Flags for gods, for victories, for toddy shops. Old white-haired women selling flowers, betel and scented powder. Goldsmiths, gem drillers, bangle cutters sawing conch, weavers, dyers, coppersmiths, painters.
 - **Night market.** Lamps, sweets, crowds, foreign goods.
@@ -201,9 +201,9 @@ Several royal kinsmen ruled at once, each with a part of the land. That is why v
   - Tell it plainly. Ask: *was it a free choice, if the other life was made so bitter?*
 
 ### How royals loved
-- **A king's oath.** Bhutappandiyan swore: if I do not win, may I be parted from my wife with the big dark eyes (Puram 71). Of everything he had, losing her was the worst he could think of.
+- **A king's oath.** Bhutappandiyan swore: if I do not win, may I be parted from my wife with the big dark eyes (Puram 71). It is the first thing on his list of the worst things that could happen to him, before losing his kingdom.
 - **The queen who waits** (*Nedunalvadai*). It rains and the north wind blows. She lies on an ivory bed under a ceiling painted with the moon and his star Rohini, and cries, with only plain bangles on. Far off, the king is not in bed either. At midnight he walks through the rain among his wounded soldiers, one hand on a young man's shoulder.
-- **[we infer]** The ivory came from an elephant who died in battle at forty: the poem lets us see what a palace costs.
+- **[we infer]** The ivory came from an elephant who died in battle at forty: so an elephant's death in war gave the queen her bed.
 
 ### How others loved
 - Love poems name no one: "she", "he", "her friend". So everyone could feel it was about them.
@@ -212,14 +212,14 @@ Several royal kinsmen ruled at once, each with a part of the land. That is why v
 - Same poems, honest side: a wife's hurt when he goes to another woman.
 
 ### Children
-- A king wrote: you may be rich and eat with many guests, but your days are empty without a small child who toddles up, sticks a hand in the food, and smears rice and ghee everywhere (Puram 188).
+- A king wrote: you may be rich and eat with many guests, but you have not lived well without a small child who toddles up, sticks a hand in the food, and smears rice and ghee everywhere (Puram 188).
 - Toys: tops, hopscotch, dice, little carts **(check)**.
 - Boys of 13 were sent out with a little money to trade; they bought pearls on the beach, sold them on, and took food home to their mothers to cook. **[visitor]**
 
-### Who was at the bottom
-- Sangam poems have groups by work and by land, and a king who says learning beats birth. Later centuries grew harder.
+### Who was treated worst
+- Sangam poems have groups by work and by land, and a king who says learning beats birth. In later centuries, birth decided more and more of what a person could do.
 - **[stone]** Caste rules on who may use which drum (1376); people given or sold to temples; good land held by a few.
-- Pearl divers in the 1st century were "condemned criminals". **[visitor]** Remember them whenever pearls are shown.
+- Pearl divers in the 1st century were "condemned criminals". **[visitor]** Say who did this dangerous work whenever a lesson mentions pearls.
 
 ---
 
@@ -247,7 +247,7 @@ Several royal kinsmen ruled at once, each with a part of the land. That is why v
 ## 12. Medicine
 
 - **Doctors were one of the king's five great groups.** **[poem]**
-- **The minister who was a doctor.** **Marangari** of Karavandapuram came from a family of physicians. He was also chief minister, poet, fighter, and the man who began the Narasimha cave temple at Anaimalai. He died before it was done, and his brother finished it (770). **[stone]** One person, five callings. A lesson by himself.
+- **The minister who was a doctor.** **Marangari** of Karavandapuram came from a family of physicians. He was also chief minister, poet, fighter, and the man who began the Narasimha cave temple at Anaimalai. He died before it was done, and his brother finished it (770). **[stone]** He would make a good lesson.
 - **Village doctors held land** in return for care, so treatment did not depend on a fee each time. **[we infer]** from the grants.
 - **After battle, families nursed at home** (Puram 281, 296): neem leaves hung up, dark paste spread on slowly by hand, white mustard and ghee burned for smoke, bells, flute, harp and *kanji* songs through the night. **[poem]** **[we infer]** Neem and smoke may have kept flies and rot away; the music kept fear away.
 - **Siddha medicine** remembers the sage Agastya on **Pothigai**, the Pandyas' own mountain. **[told]** The hill is still one of India's richest for healing plants. Most Siddha books we hold were written down later.
@@ -255,14 +255,14 @@ Several royal kinsmen ruled at once, each with a part of the land. That is why v
 
 ## 13. Science and craft
 
-- **Water.** Tanks fed from rivers, with stone sluices (*kumizhi*) that let water out from below without breaking the bank. A 9th-century one near Tirumangalam still stands, with writing on it. **[stone]** Rivers here run only part of the year; **the whole kingdom was a machine for keeping rain**.
+- **Water.** Tanks fed from rivers, with stone sluices (*kumizhi*) that let water out from below without breaking the bank. A 9th-century one near Tirumangalam still stands, with writing on it. **[stone]** Rivers here run only part of the year; so people had to store the rain in tanks to have water for the rest of the year.
 - **Finding direction.** The palace was laid out at noon with **two sticks and their shadows** (*Nedunalvadai*). A child can do this today.
 - **Stars.** The Tamils tracked the moon through the stars, picked wedding days by Rohini, and wrote down a child's birth hour.
 - **Iron and steel.** Old smelting along the Tamiraparani. The famous Tamil crucible steel is best shown at Kodumanal and Mel-Siruvalur, **outside** the Pandya land. Say "Tamil steel", not "Pandya steel".
 - **Pearls and conch.** Divers knew wind, season, depth and the oyster beds. The season ran from April to mid-May.
 - **Cloth.** Kautilya lists **Madurai's cotton** by name among the fine ones. Greek ships bought muslin on this coast.
 - **Ships.** Outriggers, big sewn boats, port lights **(check)**.
-- **Rock cutting.** Vettuvan Koil at Kalugumalai was carved from the **top down** out of one hill, like Ellora's Kailasa, about the same time. No mistake could be put back.
+- **Rock cutting.** Vettuvan Koil at Kalugumalai was carved from the **top down** out of one hill, like Ellora's Kailasa, about the same time. If a carver cut away too much stone, there was no way to put it back.
 
 ## 14. Language and books
 
@@ -271,15 +271,15 @@ Several royal kinsmen ruled at once, each with a part of the land. That is why v
 - **Written early:** names on pots and caves in Tamil-Brahmi. Later the round **Vatteluttu**, the Pandya hand, until the Cholas brought today's Tamil script.
 - **Translation:** a copper plate boasts that the Pandyas had the **Mahabharata put into Tamil** and set up the Sangam at Madurai. **[stone]**
 - **Plays and libraries:** a temple at Sermadevi had a "treasury of Saraswati"; a dancer was paid for a drama. **[stone]**
-- Poets could be rude to kings, and were paid anyway. **[we infer]** Free speech was part of the pride of the court.
+- Poets could be rude to kings, and were paid anyway. **[we infer]** This suggests Pandya kings let poets criticise them openly.
 
 ## 15. Art, music, building
 
-- **Early:** wood, brick, painted plaster. Almost all gone; the poems are our pictures.
+- **Early:** wood, brick, painted plaster. These rot or crumble, so almost nothing is left. We know them mainly from descriptions in poems.
 - **Cave temples** (7th to 8th c.): Tirupparankunram, Anaimalai, and Vettuvan Koil with dancing ganas, monkeys, and Shiva **playing the mridangam**.
 - **Sittanavasal:** a lotus pond painted on a Jain cave ceiling, with fish, geese, elephants and people picking flowers. A Pandya king's time saw it repaired. **[stone]**
 - **Music:** the *yazh* (harp), flute, drums. *Paripadal* names the composer and tune of each song. The **Kudumiyanmalai** rock has music written as notes, 7th or 8th century; which king it belongs to is **[argued]**.
-- **Later Pandya temples:** they made the **gopuram, the gate tower, taller than the shrine**. That is why the skyline of a Tamil town looks as it does.
+- **Later Pandya temples:** they made the **gopuram, the gate tower, taller than the shrine**. This is why the tallest thing in many old Tamil towns is the temple gate.
 - **Madurai's Meenakshi temple:** the *place* is ancient and parts are Pandya (from about 1190). **Most of what we see today was built by the Nayaks**, 1560 to 1655. Our sheet gives it all to the Pandyas: correct that.
 - **Coins:** early square ones with a fish; later the double fish.
 
@@ -295,12 +295,12 @@ Several royal kinsmen ruled at once, each with a part of the land. That is why v
 ## 17. Animals and other living beings
 
 - **Elephants** fought, carried, marched, and were hand-fed. They were also caught wild **(check how)**, chained, and died in wars that were not theirs.
-- **Horses** came by ship from Arabia, thousands each year. Most died within the year: fed boiled rice and meat, with nobody who knew how to care for them. The sellers made sure no horse doctor came. **[visitor]** A sharp lesson about greed.
+- **Horses** came by ship from Arabia, thousands each year. Most died within the year: fed boiled rice and meat, with nobody who knew how to care for them. The sellers made sure no horse doctor came. **[visitor]** So the sellers earned more because the horses kept dying.
 - **Bulls:** in the pasture lands young men leapt onto a bull's hump to win a bride (*Kalittokai* 101 onward). The poem shows men gored and dying. This is the old root of **jallikattu**. The bulls did not choose it: say so.
 - **Cattle:** cows were warned before war; many people would never eat beef; oxen drew carts and treasure.
 - **Birds and wild ones:** peacocks, geese and yaks in the palace; **caged tigers** heard roaring at dawn; monkeys fed on the hill.
 - **Kind acts in poems:** a king is praised for giving his cloak to a shivering peacock and his chariot to a climbing jasmine (these were the chiefs **Pekan and Pari**, not Pandyas). **(check)**
-- **Oysters:** a pearl is an animal's way of living with a hurt. Thousands of oysters died for one string.
+- **Oysters:** an oyster makes a pearl by covering something that has got inside the shell and is hurting them. Divers had to open and kill very many oysters to find a few good pearls.
 
 ## 18. Trade and the world
 
@@ -329,18 +329,18 @@ Several royal kinsmen ruled at once, each with a part of the land. That is why v
 
 - **Army:** elephants, chariots, horses, foot; spear, bow, sword, shield. War drum with its own rites.
 - **Talaiyalanganam:** one boy king against seven.
-- **Praise and grief together.** The same poem that praises the king shows burnt fields and crying women. "More kings than the grains of sand have ruled, and died."
-- **Not clean.** Tanks broken, fields ploughed with donkeys, queens carried off, a captured commander given to an elephant. Tell it.
-- **How the Second Empire fell:** first from inside. Two brothers; a dead father; neighbours waiting.
+- **Praise and grief together.** The same poem that praises the king shows burnt fields and crying women. The poem also reminds the king that countless kings have ruled before him, and all of them died.
+- **Cruel things the Pandyas did in war:** they broke the enemy's water tanks, ploughed up his fields with donkeys, carried off his queens, and had a captured commander killed by an elephant. Include these.
+- **How the Second Empire fell:** it began with a family fight. King Kulasekhara died, and his two sons, Sundara and Vira, fought each other for the throne. While they fought, Delhi's army came from the north, and the kings of Kerala and Warangal took Pandya land.
 
 ## 20. The Islamic incursion
 
 1. **1311.** Malik Kafur, general of Ala-ud-din Khalji of Delhi, comes while the brothers fight. Cities and temples are plundered; elephants, horses and gold carried off. **[chronicle]**
-2. **He did not conquer.** Both Pandyas were still ruling afterwards, and their inscriptions go on. **[stone]** Resistance worth telling.
+2. **He did not conquer.** Both Pandyas were still ruling afterwards, and their inscriptions go on. **[stone]**
 3. **More raids**, then the **Madurai Sultanate**, c. 1330 to 1378. A stone at **Tirupputtur** says the temple was occupied and ruined by the "Tulukkar", and set right again around 1340. **[stone]**
 4. **Ibn Battuta**, himself a Muslim and the Sultan's relative by marriage, saw Hindu villagers, women and children among them, put to death with great cruelty. He wrote that he had never known another king do such a thing, and that God hastened the Sultan's end for it. **[visitor]** The strongest witness we have, because he was on the Sultan's side.
 5. **An epidemic** killed many, the Sultan's family among them.
-6. **Kumara Kampana** of Vijayanagara won Madurai back. **Gangadevi**, his wife, wrote it: groves cut down, the river's sound gone, and a goddess handing him the old sword of the Pandyas. **[poem]**
+6. **Kumara Kampana** of Vijayanagara won Madurai back. **Gangadevi**, his wife, described it in a poem: groves cut down, prayers stopped, and a goddess handing him the old sword of the Pandyas. **[poem]**
 7. Srirangam's god had been carried away to safety by the people, and came home. **[told]**, temple chronicle **(check)**.
 
 Keep to rulers and armies. The Muslim families of Kayal had been neighbours and traders for centuries, and still are.
@@ -348,11 +348,11 @@ Keep to rulers and armies. The Muslim families of Kayal had been neighbours and 
 ## 21. Why they lasted
 
 **[we infer]** from all of it:
-- Water stored in thousands of village tanks, run by villages, not by the palace. Kings fell; tanks kept working.
-- The sea: a second harvest of pearls and trade.
+- Water stored in thousands of village tanks, run by villages, not by the palace. So when a king lost his throne, farming went on.
+- The sea brought money from pearls and trade, even in years when crops failed.
 - A language people loved, tied to their city.
 - Mountains and dry land that made them hard to hold.
-- They could bend: pay the Cholas for two centuries and still remember who they were.
+- When they lost, they paid tribute, kept their family name and titles, and waited for the Cholas to weaken.
 
 ---
 
@@ -374,23 +374,23 @@ Keep to rulers and armies. The Muslim families of Kayal had been neighbours and 
 | Malik Kafur ended them | He raided. Civil war, the Sultanate and Vijayanagara ended the empire |
 
 ## 24. Lessons this could become (a first list)
-1. **Ashoka's neighbours**: who was never conquered?
-2. **Names on pots**: what Keeladi tells us (scratch your own; find north with two sticks).
+1. **Who the Pandyas were**, and the first stone that names them.
+2. **How people lived at Keeladi** (scratch your own; find north with two sticks).
 3. **The jar people** of Adichanallur and Sivagalai, and iron.
 4. **Pearls**: Korkai, the divers, the oysters, Rome.
-5. **One day in Madurai**, dawn to midnight.
+5. **One day in Madurai**, from dawn to midnight.
 6. **Five lands**: which one do you live in?
-7. **The elephant in the field**: how should a king tax?
-8. **Kannagi and the king**: when the powerful are wrong.
-9. **The boy king** and the queen who waited.
-10. **Keep the rain**: tanks and sluices (build one).
-11. **The lost village**: the man who shouted at a king.
-12. **Carved from the top**: Kalugumalai and its women teachers.
-13. **The doctor who was everything**: Marangari.
-14. **The circle**: Marco Polo's Pandya country, bathing and horses.
-15. **Gold roof, broken house**: the Second Empire and two brothers.
-16. **The incursion and the sword**: Gangadevi's poem.
-17. **The last Pandyas** of Tenkasi, and why a name lasts 1,900 years.
+7. **How much tax should a king take?** The poem about the elephant in the rice field.
+8. **Kannagi and the king** who had the wrong man killed.
+9. **The boy king** who fought seven rulers, and the poem about his queen.
+10. **How the Pandyas stored rain**: tanks and sluices (build one).
+11. **The man who asked the king for his village back** (Velvikudi).
+12. **Kalugumalai**: a temple carved from the top down, and its women teachers.
+13. **Marangari**: doctor, minister, poet, fighter and temple builder.
+14. **What Marco Polo saw** in the Pandya country.
+15. **The richest Pandya kings**, and how two brothers' fight ended their empire.
+16. **The Islamic incursion**, and how Madurai was won back, as Gangadevi tells it.
+17. **The last Pandyas** of Tenkasi, and why the Pandyas lasted so long.
 
 ---
 

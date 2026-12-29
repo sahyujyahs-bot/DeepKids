@@ -17,6 +17,13 @@ Every claim carries how we know it, in a word or two the child can use: *a stone
 - Hard things are told too: war, widows on the pyre, caste, people given to temples. Not hidden from any age.
 - "Everything began in India" is not written as a fact, because it can be knocked down. "This began here, and this is how it travelled" is written for each thing we can show, one by one.
 
+## How we write it
+Direct, plain and complete. The founder's words: no lines "trying to be poetic" that fail "to convey anything properly".
+- Say the whole fact: who, what, when, where, how long, and how we know.
+- No slogans, dramatic short fragments or grand comparisons that leave the fact out.
+- Not: "Hardly any royal name on Earth can match that." Write: "They ruled for about 1,200 to 1,300 years in all, with breaks when the Kalabhras and the Cholas ruled instead."
+- Lesson titles say what the lesson is about.
+
 ## Practical
 - Vaidehi Herbert's Sangam translations are all rights reserved: use them to understand, retell in our own words, never paste.
 - Before lessons are written by helpers: ask the founder which model, how many, and the rough cost.
