@@ -7,6 +7,8 @@ Fails the build when the stylesheet or an inline style="" in the code:
   - sets a font-weight other than 400, 600 or 700 (bold or regular inside a role, for emphasis),
   - sets a font-family (the role carries it),
   - sets a line-height other than 1, 0, normal or inherit (the role carries it),
+  - sets a rounded corner to anything but a corner token (--r…), 0, or a percentage (a circle, a leaf),
+  - sets a gap that is not one of the spacing steps (0 2 4 6 8 10 12 14 16 20 24 32 56),
   - sets a role together with a size, weight or family of its own (that is a second, hidden role).
 Printable documents' own CSS (a window of their own) is not checked: it is not the app's text."""
 import glob, os, re, sys
@@ -40,6 +42,8 @@ def check_block(label, sel, body):
         elif n == 'font-weight' and v not in ('400', '600', '700', 'inherit'): bad.append(f"{label}: {sel}: font-weight: {v}")
         elif n == 'font-family' and v != 'inherit': bad.append(f"{label}: {sel}: font-family: {v} (the role carries the font)")
         elif n == 'line-height' and v not in ('1', '0', 'normal', 'inherit'): bad.append(f"{label}: {sel}: line-height: {v} (the role carries it)")
+        elif n == 'border-radius' and not all(re.fullmatch(r'var\(--r(-\w+)?\)|0|\d+%|inherit', x) for x in v.split()): bad.append(f"{label}: {sel}: border-radius: {v} (use a corner token: var(--r-card))")
+        elif n in ('gap', 'row-gap', 'column-gap') and not all(re.fullmatch(r'0|(2|4|6|8|10|12|14|16|20|24|32|56)px|inherit|normal', x) for x in v.split()): bad.append(f"{label}: {sel}: {n}: {v} (use a spacing step)")
     if 'font' in names and any(re.fullmatch(rf'var\(--t-({ROLES})\)', v) for n, v in ds if n == 'font'):
         extra = [n for n in names if n in ('font-size', 'font-family')]
         if extra: bad.append(f"{label}: {sel}: a role and {extra[0]} in one rule")
@@ -53,4 +57,4 @@ for f in sorted(glob.glob(os.path.join(SRC, 'js', '*.js'))):
 if bad:
     print('Type system: these are not part of it (see DESIGN.md "Type"):')
     print('\n'.join(sorted(set(bad))[:60])); print(f'{len(set(bad))} in all'); sys.exit(1)
-print('type system: every text rule uses a role, a size step or a weight; nothing else')
+print('type system: every text rule uses a role, a size step or a weight, every corner and gap one of the steps')

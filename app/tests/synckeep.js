@@ -1,7 +1,7 @@
 /* Nothing a family does is lost, whatever the connection does. Runs the app's own saving and joining code (05-storage.js,
    05-join.js) for up to three pretend devices on one account, in pretend time: each story is a random run of work, removals,
-   closing and opening, no internet, slow internet, answers that never come back, and (every fifth story) a phone with no room
-   left for the family, which then lives in the account only. At the end every device and the account
+   closing and opening, no internet, slow internet, answers that never come back, (every fifth story) a phone with no room
+   left for the family, which then lives in the account only, and (every other one) two tabs of the app open on the laptop. At the end every device and the account
    must hold all of it, each minute counted once, and what was removed must stay removed.
    node synckeep.js [stories]      a story that fails prints its number and what happened; node synckeep.js 1 <number> runs it alone */
 const fs = require("fs"),
@@ -9,19 +9,22 @@ const fs = require("fs"),
   vm = require("vm");
 const read = (f) => fs.readFileSync(path.join(__dirname, "../src/js", f), "utf8"),
   storage = read("05-storage.js"),
-  need = (re) => (storage.match(re) || [])[0] || fail("05-storage.js no longer has " + re),
+  need = (re, from = storage) => (from.match(re) || [])[0] || fail("the app's code no longer has " + re),
   fail = (m) => {
     throw new Error(m);
   };
 const CODE = [
   read("05-join.js"),
-  ...["copySet", "agreedOn", "openAccount", "keepHere", "takeIn", "writeNow", "save"].map((n) =>
-    need(new RegExp(`^(async )?function ${n}\\([^]*?^}`, "m")),
-  ),
-  ...["atOf", "LSK_SENT", "deviceId", "sentList", "sentKeep", "noRoom"].map((n) =>
+  ...`copySet agreedOn openAccount keepHere takeIn writeNow save hereKeep hereRead hereWrite otherTab tabSaved`
+    .split(" ")
+    .map((n) => need(new RegExp(`^(async )?function ${n}\\([^]*?^}`, "m"))),
+  ...["atOf", "LSK_SENT", "deviceId", "sentList", "sentKeep", "noRoom", "hereAt"].map((n) =>
     need(new RegExp(`^const ${n} = [^;]*;`, "m")),
   ),
   need(/^const copyGet = [^]*?^};/m),
+  need(/^const tabTurn = [^]*?^  }\);/m),
+  need(/^const TABID = [^]*?tabWrote = 0;/m),
+  need(/^const familyFrom = [^]*?^}\);/m, read("03-state.js")),
 ].join("\n");
 const copy = (v) => JSON.parse(JSON.stringify(v)),
   START = 1e12,
@@ -57,12 +60,14 @@ async function story(seed) {
     empty = () => ({ updatedAt: 0, todos: [], log: [], fx: { done: {}, time: {} }, qa: {} }),
     account = { data: { ...empty(), setup: true, updatedAt: 1 }, at: "2001-01-01T00:00:00.000Z" },
     trail = [];
-  const device = (name) => {
-    const ls = {},
-      D = { name, net: "ok", life: 0, full: false };
+  const device = (name, first) => {
+    // two tabs share what is kept on the laptop, and each is told when the other writes it
+    const ls = first?.ls || {},
+      D = { ls, name, net: "ok", life: 0, full: false };
     D.open = () => {
       const life = ++D.life,
         closed = () => life !== D.life;
+      D.freed?.();
       // one trip to the account: it can fail before it arrives, or arrive and its answer get lost
       const trip = async (act) => {
         const slow = D.net === "slow",
@@ -108,7 +113,25 @@ async function story(seed) {
           return () => {};
         },
       };
+      // the browser's own lock: one tab holds it at a time, and closing the tab frees it
+      const Q = (ls.locks ||= []),
+        next = () => {
+          while (Q[0]?.closed()) Q.shift();
+          if (!Q[0] || Q[0].has) return;
+          Q[0].has = true;
+          const e = Q[0];
+          e.f().then(() => (Q[0] === e && Q.shift(), next()));
+        },
+        locks = {
+          request: async (_, o, f) => {
+            const e = { closed, f, has: false };
+            Q.push(e);
+            next();
+          },
+        };
+      D.freed = next;
       D.run = vm.createContext({
+        AbortController,
         ...{ ACC: "g1", UIDR: "u1", VISIT: false, S: null, store: null, opening: null, unsub: null, ob: null, ui: {} },
         ...{
           seenAt: "",
@@ -119,13 +142,18 @@ async function story(seed) {
           roomTold: false,
           roomHere: true,
         },
-        ...{ _answersBy: null, _unitIdx: null, TUTOR_KEEP: 9, LSK_GUEST: "guest", navigator: { onLine: true } },
+        ...{ _answersBy: null, _unitIdx: null, TUTOR_KEEP: 9, LSK_GUEST: "guest", navigator: { onLine: true, locks } },
         rank: { none: 0, learning: 1, completed: 2, mastered: 3 },
         console: { warn() {} },
         LSK: () => "family",
         LSK_BASE: () => "base",
         lsGet: (k) => ls[k] ?? null,
-        lsSet: (k, v) => !(D.full && k === "family") && ((ls[k] = v), true),
+        lsSet(k, v) {
+          if (D.full && k === "family") return false;
+          ls[k] = v;
+          (D.tabs || []).forEach((T) => T !== D && later(5, () => T.run.tabSaved?.({ key: k })));
+          return true;
+        },
         lsDel: (k) => delete ls[k],
         fresh: empty,
         newId: () => "id-" + name,
@@ -156,11 +184,16 @@ async function story(seed) {
     D.open();
     return D;
   };
-  const all = ["phone", "laptop", "tablet"].slice(0, 1 + (seed % 3)).map(device),
+  const all = ["phone", "laptop", "tablet"].slice(0, 1 + (seed % 3)).map((name) => device(name)),
     has = new Set(),
     gone = new Set(),
     pace = seed % 2 ? 3000 : 30000,
     tight = seed % 5 === 0;
+  if (all.length > 1 && !tight && seed % 2) {
+    const two = device("laptop's second tab", all[1]);
+    all[1].tabs = two.tabs = [all[1], two];
+    all.push(two);
+  }
   let minutes = 0;
   await until(now + 2000);
   for (let i = 0; i < 14; i++) {

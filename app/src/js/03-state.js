@@ -39,10 +39,11 @@ const fresh = () => ({
   hideHow: false,
   updatedAt: 0,
 });
-// a saved family; what it lacks (from an older version, or lost) is as in a new one
+// a saved family; what it lacks (from an older version, or lost) is as in a new one. `tabs` belongs to the copy, not
+// to the family (05-storage.js)
 const familyFrom = (saved) => ({
   ...fresh(),
-  ...Object.fromEntries(Object.entries(saved || {}).filter(([, v]) => v != null)),
+  ...Object.fromEntries(Object.entries(saved || {}).filter(([k, v]) => v != null && k !== "tabs")),
 });
 let S = fresh(),
   store = null,

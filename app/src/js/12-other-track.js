@@ -40,7 +40,7 @@ function crossTrack() {
     old = S.cross?.main !== main;
   if (old) S.cross = { main, seen: {} };
   const seen = S.cross.seen,
-    finished = (k) => rank[statusOf(k)] >= 2,
+    finished = (k) => isDone(k),
     foreign = onBoardTrack() ? Object.keys(fxSt().done).map((id) => "unit|" + id) : Object.keys(S.progress);
   let changed = old;
   Object.keys(seen).forEach((k) => {
@@ -83,10 +83,8 @@ function mateCard() {
 const unitTrack = (u) => (u.board === "unit" ? "DeepKids" : `${BNAME[u.board]} · ${lvlOf(u)}`);
 // marks a lesson done without working through it, whichever track it is on
 function markLearnt(u) {
-  if (u.board === "unit") {
-    const D = fxSt().done;
-    D[u.c.unit] = { ...(D[u.c.unit] || {}), "unit:man": today };
-  } else S.progress[u.k] = { sessions: 0, ...(S.progress[u.k] || {}), status: "completed", updated: today };
+  if (u.board === "unit") unitMarked(u.c.unit);
+  else chapterMark(u.k, true);
   qDrop(u.subj, u.k);
 }
 // the family's answer about the lesson that `k` led to

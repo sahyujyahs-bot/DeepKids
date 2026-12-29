@@ -48,7 +48,7 @@ function guestPlans() {
   }
   const J = ui.plans;
   return J?.prices?.length
-    ? `<div class="col" style="gap:8px">${J.prices.map((p) => `<div class="row" style="justify-content:space-between">${planLine(p)}</div>`).join("")}</div><p class="xs muted">${J.trial_days ? `The first ${J.trial_days} days are free. ` : ""}Nothing is charged until the free trial period ends.</p>`
+    ? `<div class="col tight">${J.prices.map((p) => `<div class="row between">${planLine(p)}</div>`).join("")}</div><p class="xs muted">${J.trial_days ? `The first ${J.trial_days} days are free. ` : ""}Nothing is charged until the free trial period ends.</p>`
     : "";
 }
 // the family's plan in plain words: which day of the free week, when it ends, what is paid and when it renews
@@ -99,7 +99,7 @@ function billingBody() {
       sub && ["active", "authenticated", "pending", "created"].includes(sub.status) && !sub.cancel_at_period_end,
     busy = ui.bill?.busy,
     planRow = (p, act, label) =>
-      `<div class="row" style="justify-content:space-between">${planLine(p)}<button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${busy && ui.bill.m === p.months ? "Opening…" : label}</button></div>`,
+      `<div class="row between">${planLine(p)}<button class="btn sm" data-act="${act}" data-m="${p.months}" ${busy ? "disabled" : ""}>${busy && ui.bill.m === p.months ? "Opening…" : label}</button></div>`,
     plans = P.prices.map((p) => planRow(p, "subscribe", ending ? renewLabel(p) : "Subscribe")).join(""),
     longer = live && !ending ? P.prices.filter((p) => p.months > sub.months) : [],
     switches = longer.map((p) => planRow(p, "switchplan", renewLabel(p))).join(""),
@@ -115,22 +115,22 @@ function billingBody() {
   const hist = (P.history || [])
     .map(
       (h) =>
-        `<div class="row" style="justify-content:space-between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.kind === "tutor" ? `${h.credits} AI Tutor credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
+        `<div class="row between"><span class="xs">${dayOf(h.paid_at)} · ${h.kind === "ai" ? `${h.credits} AI credits` : h.kind === "tutor" ? `${h.credits} AI Tutor credits` : h.months === 12 ? "Yearly membership" : "Monthly membership"}</span><span class="xs">${rupees(h.amount)}</span></div>`,
     )
     .join("");
   const email = window.DK_PLATFORM?.user?.()?.email;
   return `<section class="card"><span class="eyebrow">Your plan${email ? ` · signed in as ${esc(email)}` : ""}</span><b class="subtitle">${esc(planSay(P))}</b>
     ${live ? "" : `<p class="sm">You are not on a monthly or yearly plan yet. Nothing is charged until you subscribe.</p>`}
     <p class="sm"><b>Auto-pay:</b> ${esc(autoPaySay(sub))}</p>
-    ${now ? `<div class="row" style="justify-content:space-between">${planLine(now)}<span class="pill completed">Your plan${sub.current_end ? ` · renews on ${dayOf(sub.current_end)}` : ""}</span></div>` : ""}
+    ${now ? `<div class="row between">${planLine(now)}<span class="pill completed">Your plan${sub.current_end ? ` · renews on ${dayOf(sub.current_end)}` : ""}</span></div>` : ""}
     ${cancellable ? `<button class="btn line sm self-start" data-act="cancelsub" ${busy ? "disabled" : ""}>${live ? "Cancel subscription" : "Cancel the auto-pay set-up"}</button>` : ""}
-    ${switches ? `<div class="col" style="gap:8px">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
-    ${live && !ending ? "" : `${chargeNote}<div class="col" style="gap:8px">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
+    ${switches ? `<div class="col tight">${switches}</div><p class="xs muted">Nothing extra is charged today. You confirm auto-pay once more (₹5, refunded), and the new plan starts on ${dayOf(sub.current_end || P.trial)}, when your ${sub.current_end ? "current period" : "free trial period"} ends. Until then you keep your current plan.</p>` : ""}
+    ${live && !ending ? "" : `${chargeNote}<div class="col tight">${plans || `<p class="sm">Plans open soon.</p>`}</div>`}
     <p class="xs muted">${cancellable ? "A subscription renews by itself until you cancel it here, any time, and you keep what you paid for until the period ends." : "A subscription renews by itself (card or UPI AutoPay) and you can cancel it here, any time."} Payments are taken by Razorpay. <a href="/terms.html" target="_blank" rel="noopener">Terms</a> · <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a></p>${ui.bill?.err ? `<p class="sm err">${esc(ui.bill.err)}</p>` : ""}</section>
   <section class="card"><span class="eyebrow">AI credits · for everyday help</span><b class="subtitle">${P.credits > 0 ? `${P.credits} left` : "None yet"}</b><p class="xs muted">For clearing doubts with IAm, checking notes and photos of work, and the like. The lessons, plans and worksheets never need credits. A short answer takes one credit, a long one a few.</p><button class="btn soft sm self-start" data-act="plus" data-r="chat">Top up AI credits</button></section>
   ${tutorCard(P)}
   <section class="card"><span class="eyebrow">Where your credits went · last 30 days</span>${usageBody()}</section>
-  ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col" style="gap:6px">${hist}</div></section>` : ""}`;
+  ${hist ? `<section class="card"><span class="eyebrow">Payments</span><div class="col tight">${hist}</div></section>` : ""}`;
 }
 // the phone's voice: pitch and speed are set here; which voice speaks is chosen in the phone's own settings
 function phoneVoiceTune() {
@@ -189,11 +189,11 @@ function usageBody() {
     tutorKind = (r) => r.kind === "tutor" || r.kind === "voice",
     sum = (f) => one(rows.filter(f).reduce((a, r) => a + Number(r.credits), 0)),
     total = `${sum(tutorKind)} AI Tutor credits and ${sum((r) => !tutorKind(r))} AI credits`;
-  return `<b class="subtitle">${total} used</b><div class="col" style="gap:6px">${Object.values(by)
+  return `<b class="subtitle">${total} used</b><div class="col tight">${Object.values(by)
     .sort((a, b) => b.credits - a.credits)
     .map(
       (g) =>
-        `<div class="row" style="justify-content:space-between"><span class="xs">${esc(name(g))} · ${g.n} ${g.kind === "voice" ? "sentences" : g.n > 1 ? "answers" : "answer"}</span><span class="xs"><b>${one(g.credits)}</b></span></div>`,
+        `<div class="row between"><span class="xs">${esc(name(g))} · ${g.n} ${g.kind === "voice" ? "sentences" : g.n > 1 ? "answers" : "answer"}</span><span class="xs"><b>${one(g.credits)}</b></span></div>`,
     )
     .join("")}</div>`;
 }
@@ -310,7 +310,7 @@ function plusView() {
   return `<div class="exdone">${blob("var(--sun)", 6, "wow", "", 'width="76" height="76"')}<h2 class="heading">DeepKids AI</h2>${r ? `<p class="sm"><b>${esc(PLUSR[r] || "")}</b> needs AI credits.</p>` : ""}${left > 0 ? `<p class="sm">You have <b>${left}</b> AI credit${left > 1 ? "s" : ""} left.</p>` : ""}<p class="xs muted">The lessons, plans and worksheets never need credits. Only the AI helpers do, one credit each time.</p></div>
   ${plusList()}
   ${pend ? `<div class="ask"><span class="eyebrow">Your message is kept</span>“${esc(pend.text.slice(0, 160))}${pend.text.length > 160 ? "…" : ""}”<br><span class="xs muted">Once you have credits, we ask before reading it. No need to type it again.</span></div>` : ""}
-  <div class="col" style="gap:10px;margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Top up AI credits"}</button><button class="btn line sm" data-act="texit">Not now</button></div>
+  <div class="col" style="margin-top:12px"><button class="btn accent" data-act="plusgo" ${waiting && !window.DK_PLATFORM?.upgrade ? "disabled" : ""}>${waiting && !window.DK_PLATFORM?.upgrade ? "You're on the list ✓" : "Top up AI credits"}</button><button class="btn line sm" data-act="texit">Not now</button></div>
   ${waiting && !window.DK_PLATFORM?.upgrade ? `<p class="xs muted center">${window.DK_PLATFORM?.guest ? "Sign in with Google to top up AI credits." : "AI credits open soon. We'll let you know here as soon as they do."}</p>` : ""}`;
 }
 async function plusGo() {

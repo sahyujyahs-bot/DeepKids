@@ -1,6 +1,6 @@
 """Finds code nobody uses, so it can go: functions and constants defined in app/src/js but never referred to,
 CSS classes in styles.css that no JS or HTML mentions (classes built from a prefix, like "s-" + subject, count as
-used), and button actions (case "x" in 21-actions.js) that no button sends. Part of `npm run lint`: must print nothing."""
+used), and button handlers (ACT and FXACT) that no button sends. Part of `npm run lint`: must print nothing."""
 import glob, os, re, sys
 from collections import Counter
 R = os.path.join(os.path.dirname(__file__), "..")
@@ -38,11 +38,14 @@ dyn = set(re.findall(r"([a-zA-Z]+-)\$\{", alljs)) | {p + "-" for p in re.findall
 for c in sorted(cls):
     if c not in inhay and not any(c.startswith(p) for p in dyn):
         bad.append(f"styles.css .{c} is never used")
-# 3. actions no button sends
-acts = js[R + "/src/js/21-actions.js"]
-emit = set(re.findall(r'data-act="([^"$]+)"', alljs)) | set(re.findall(r'act:\s*"([^"]+)"', alljs))
-for c in sorted(set(re.findall(r'case "([^"]+)":', acts))):
-    if c not in emit and not re.search(r"[\"'`]" + re.escape(c) + r"[\"'`]", alljs.replace('case "' + c + '"', "")):
-        bad.append(f'21-actions.js: no button sends data-act="{c}"')
+# 3. button handlers (ACT.name and FXACT.name) that no button sends and no code calls: the name appears nowhere else
+text = alljs + html
+for f, s in js.items():
+    for m in re.finditer(r"^Object\.assign\((ACT|FXACT), \{\n(.*?)^\}\);|^const (FXACT) = \{\n(.*?)^\};", s, re.M | re.S):
+        A, body = m.group(1) or m.group(3), m.group(2) or m.group(4)
+        for n in re.findall(r"^  (?:async )?(\w+)(?:\(|:|,$)", body, re.M):
+            attr = "data-act" if A == "ACT" else "data-fx"
+            if not re.search(rf"""{A}\.{n}\b|["'`]{n}["'`]|{attr}=\\?["']?{n}\b""", text):
+                bad.append(f'{os.path.basename(f)}: no button sends {attr}="{n}"')
 print("\n".join(bad) if bad else "dead code: none")
 sys.exit(1 if bad else 0)

@@ -127,7 +127,9 @@ Object.assign(ACT, {
     if (!it) return;
     const key = date + "|" + it.id;
     if (act === "iofin") {
-      logSession(it.u, "plan", it.n) ? celebrate() : smallWin();
+      if (it.u.board === "unit") unitMarked(it.u.c.unit);
+      const whole = logSession(it.u, "plan", it.n) || it.u.board === "unit";
+      whole ? celebrate() : smallWin();
       toast("Marked as done");
     } else if (act === "ioskip") {
       logSession(it.u, "skipped", it.n);
