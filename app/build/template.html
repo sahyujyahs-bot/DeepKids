@@ -21307,7 +21307,7 @@ const FXPARTS = {
     if (u.sims?.length)
       add(
         "sims",
-        `<div class="fxtxt"><span class="fxeb">🔬 Try it in 3D</span><div class="fxlistv">${simCards(u)}</div><p class="fxsm">Drag to turn it. Use the sliders to change it.</p></div>`,
+        `<div class="fxtxt"><span class="fxeb">🔬 Try it in 3D</span><div class="fxlistv">${simCards(u)}</div></div>`,
         u.sims.map((m) => m.title).join(". "),
         { wide: 1 },
       );
@@ -28298,7 +28298,7 @@ function simCards(u) {
   return u.sims
     .map(
       (m) =>
-        `<div class="fxslide"><p><b>${esc(m.title)}</b>${m.why ? " " + esc(m.why) : ""}</p><div class="fxvid fxsim" data-sim="${esc(m.id)}"><button class="fxb" data-fx="sim">🔬 Try it in 3D</button></div></div>`,
+        `<div class="fxslide"><p><b>${esc(m.title)}</b>${m.why ? "<br>" + esc(m.why) : ""}</p><p class="fxsm">Drag the picture to turn it. Move the sliders to change it.</p><div class="fxvid fxsim" data-sim="${esc(m.id)}"><button class="fxb" data-fx="sim">🔬 Try it in 3D</button></div></div>`,
     )
     .join("");
 }
