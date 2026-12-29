@@ -100,5 +100,11 @@ node "$ROOT/app/tests/olddata.js" http://127.0.0.1:8777/app.html
 DAYS=60 node "$ROOT/app/tests/longtime.js" http://127.0.0.1:8777/app.html
 U=http://127.0.0.1:8777/app.html node "$ROOT/app/tests/restless.js" 50 3 200
 node "$ROOT/app/tests/planread.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/lessonorder.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/tracking.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/subjectlists.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/twotabs.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/projects.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/newsubject.js" http://127.0.0.1:8777/app.html
 [ "$1" = snapshot ] && node "$ROOT/app/tests/snapshot.js" http://127.0.0.1:8777/app.html "${2:-$ROOT/app/tests/snapshots}"
 exit 0

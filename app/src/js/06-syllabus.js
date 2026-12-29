@@ -67,7 +67,6 @@ function addedUnits(subj, lvl) {
     (i) => i.subj === subj && ex.includes(i.k) && !(i.board === main && i.level >= lvl),
   );
 }
-const collate = (s) => collateAt(s, S.levels[s]);
 // the lessons one level of a subject holds, in teaching order (plannedUnits puts the levels, interests and choices in order)
 function plannedAt(s, l) {
   // the DeepKids track follows its own topic list for the class
@@ -99,7 +98,7 @@ function plannedAt(s, l) {
       break;
     }
   }
-  if (boardsOn()[0] === "combined") base = fxTrack(base, s, l);
+  if (boardsOn()[0] === "combined") base = fxExpand(base);
   return mixExtra(base, [...c.ex, ...c.gen], m === "plus" ? 1 : 2);
 }
 // what the family added goes between the level's own lessons, one after every one or two
@@ -149,6 +148,7 @@ function statusOf(k) {
 }
 const done = (k) => (k.startsWith("unit|") ? fxLogged(k.slice(5)) : S.progress[k]?.sessions || 0);
 const rank = { none: 0, learning: 1, completed: 2, refresh: 2, mastered: 3 };
+const isDone = (k) => rank[statusOf(k)] >= 2; // finished, whatever came after
 const daysOf = (s) => S.days[s] || DEF_DAYS[s];
 const hpdOf = (s) => (S.hpd && S.hpd[s]) || DEF_HPD[s];
 const DEF_UNIT_H = {
@@ -199,7 +199,7 @@ const partsSay = (u) => {
 function sessionsLeft(u) {
   const q = [],
     tot = sessionsFor(u);
-  if (rank[statusOf(u.k)] >= 2 || (done(u.k) >= tot && skippedParts(u.k).length)) return q;
+  if (isDone(u.k) || (done(u.k) >= tot && skippedParts(u.k).length)) return q;
   for (let n = nextPart(u, tot); n <= tot; n++) q.push({ u, n, tot });
   return q;
 }
@@ -269,7 +269,7 @@ const lessonLine = (s) =>
   pinOrder(
     s,
     plannedUnits(s)
-      .filter((u) => rank[statusOf(u.k)] < 2)
+      .filter((u) => !isDone(u.k))
       .map((u) => ({ u })),
   ).map((x) => x.u);
 const lessonOrder = (s) =>
@@ -277,9 +277,18 @@ const lessonOrder = (s) =>
     s,
     lessonLine(s).map((u) => ({ u })),
   ).map((x) => x.u);
+// a book chapter is marked done without going through its parts here, or taken back: one that was begun is begun again
+function chapterMark(k, on) {
+  const p = S.progress[k] || { sessions: 0 };
+  S.progress[k] = { ...p, status: on ? "completed" : p.sessions ? "learning" : "none", updated: today };
+}
 // the opposite of logSession: the last session ticked off that day goes back to not done; the day's other sessions stay
 function unlogSession(u, date) {
-  if (u.board === "unit") S.tl[date + "|unticked|" + u.k] = Date.now(); // the unit's clock must not tick it done again
+  if (u.board === "unit") {
+    S.tl[date + "|unticked|" + u.k] = Date.now(); // the unit's clock must not tick it done again
+    const D = fxSt().done[u.c.unit];
+    if (D?.["unit:man"] === date) delete D["unit:man"]; // "We already did it" had marked it done
+  }
   const at = S.log.findIndex((l) => l.date === date && l.key === u.k && l.kind !== "skipped");
   if (at < 0) return;
   const [row] = S.log.splice(at, 1),
@@ -295,7 +304,7 @@ function unlogSession(u, date) {
 function logSession(u, kind, n) {
   delete S.tl[today + "|unticked|" + u.k];
   const d = new Date(),
-    over = rank[statusOf(u.k)] >= 2;
+    over = isDone(u.k);
   if (u.board === "unit") n = done(u.k) + 1;
   else {
     const p = S.progress[u.k] || { status: "none", sessions: 0 },
@@ -321,7 +330,7 @@ function logSession(u, kind, n) {
     t: d.getTime(),
   });
   S.log = S.log.slice(0, 3000);
-  const now = !over && rank[statusOf(u.k)] >= 2;
+  const now = !over && isDone(u.k);
   if (now && u.board !== "unit") noteEvent("Lesson done: " + u.k); // a unit says so itself (fxStamp)
   return now;
 }

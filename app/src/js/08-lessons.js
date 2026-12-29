@@ -47,7 +47,7 @@ function combTabBasic(u, t) {
     <section class="card"><span class="eyebrow">Project${pr.days?.length ? ` · days ${pr.days.join(" and ")}` : ""}</span><h3 class="heading">${esc(pr.title)}</h3><ol class="sm">${pr.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol><p class="xs muted">You end up with: ${esc(pr.outcome)}</p></section>`;
   }
   if (t === "books")
-    return `<section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:6px">Books on this topic</span>${P.books.map((b) => `<a class="res" href="${esc(amz(b))}" target="_blank" rel="noopener"><div style="min-width:0"><b>${esc(b.title)}</b><span class="xs muted"> · ${esc(b.author)}</span><p class="xs">${esc(b.for[0].toUpperCase() + b.for.slice(1))} · ages ${esc(b.age)}. ${esc(b.why)}</p></div><span class="xs">amazon.in ↗</span></a>`).join("")}<p class="xs muted mt6">Links open an amazon.in search for the book. Many are also in libraries.</p></section>`;
+    return `<section class="card flush"><span class="eyebrow" style="margin-bottom:6px">Books on this topic</span>${P.books.map((b) => `<a class="res" href="${esc(amz(b))}" target="_blank" rel="noopener"><div class="min0"><b>${esc(b.title)}</b><span class="xs muted"> · ${esc(b.author)}</span><p class="xs">${esc(b.for[0].toUpperCase() + b.for.slice(1))} · ages ${esc(b.age)}. ${esc(b.why)}</p></div><span class="xs">amazon.in ↗</span></a>`).join("")}<p class="xs muted mt6">Links open an amazon.in search for the book. Many are also in libraries.</p></section>`;
   return "";
 }
 function combTabWithBook(u, t) {
@@ -765,7 +765,7 @@ function chapterPlanRow(u) {
   return `<div class="row">${inPlan ? `<span class="pill completed" style="align-self:center">✓ ${isNextUp(u) ? "Next up" : "In the plan · no. " + qPos(u)} in ${SUBJ[u.subj]}</span>${isNextUp(u) ? "" : `<button class="btn sm" data-act="qnext" data-s="${u.subj}" data-k="${u.k}">Do this next</button>`}<button class="btn line sm" data-act="gotab" data-tab="week" data-seg="next" data-qs="${u.subj}">See the queue</button>` : viaUnits ? `<span class="pill completed" style="align-self:center">✓ In your plan, through its units</span><button class="btn line sm" data-act="gotab" data-tab="week" data-seg="next" data-qs="${u.subj}">See the queue</button>` : u.board === "unit" && !dkUnitOpen(u.c?.unit) ? `<span class="xs muted">🔒 On the DeepKids track</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to the plan")}</div>`;
 }
 const chapterLogRow = (u) =>
-  `<button class="btn line sm self-start" data-act="logk" data-k="${u.k}">Log a session today</button>${rank[statusOf(u.k)] < 2 ? `<button class="link xs self-start" data-act="status" data-k="${u.k}" data-s="completed">Already knows this? Mark it done</button>` : ""}`;
+  `<button class="btn line sm self-start" data-act="logk" data-k="${u.k}">Log a session today</button>${!isDone(u.k) ? `<button class="link xs self-start" data-act="cpdone" data-k="${u.k}">Already knows this? Mark it done</button>` : ""}`;
 // the tabs a chapter has: a DeepKids-made pack, a book chapter with our lesson plans, or one with only its own text
 function chapterTabs(u) {
   const c = u.c,
@@ -831,7 +831,7 @@ const CHAPTERTAB = {
     if (x && m !== "books")
       h += `<section class="card ${subjClass(u.subj)}"><span class="eyebrow">What to learn</span>${x.learn.map((l, i) => `<div class="idea"><span class="k">${i + 1}</span><p>${esc(l)}</p></div>`).join("")}</section>`;
     if (m === "books" && c?.x?.cur)
-      h += `<section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:6px">Curated resources</span>${c.x.cur.map(([w, src, url, how]) => `<a class="res" href="${esc(url)}" target="_blank" rel="noopener"><span class="xs muted">${esc(src)} ↗</span><b>${esc(w)}</b></a>`).join("")}</section>`;
+      h += `<section class="card flush"><span class="eyebrow" style="margin-bottom:6px">Curated resources</span>${c.x.cur.map(([w, src, url, how]) => `<a class="res" href="${esc(url)}" target="_blank" rel="noopener"><span class="xs muted">${esc(src)} ↗</span><b>${esc(w)}</b></a>`).join("")}</section>`;
     return h + chapterLogRow(u);
   },
   plans: (u) => plansTab(u),
@@ -866,27 +866,27 @@ const CHAPTERTAB = {
       const r = re && H.find((a) => re.test(a[0]));
       return r ? `<span class="chip">${mins(r[1])}${r[2] > 1 ? ` over ${r[2]} days` : ""}</span>` : "";
     };
-    return `<section class="card ${subjClass(u.subj)}"><div class="sech"><h3>${dn} of ${ts.length} done</h3></div><div class="bar"><span style="width:${(dn / ts.length) * 100}%;background:var(--c)"></span></div></section><section class="card" style="gap:0">${ts
+    return `<section class="card ${subjClass(u.subj)}"><div class="sech"><h3>${dn} of ${ts.length} done</h3></div><div class="bar"><span style="width:${(dn / ts.length) * 100}%;background:var(--c)"></span></div></section><section class="card flush">${ts
       .map(([id, , ttl, desc]) => {
         const d = taskDone(u.k, id),
           kind = id.replace(/\d+$/, "");
-        return `<div class="taskrow ${d ? "done" : ""}"><button class="ckb" data-act="task" data-k="${u.k}" data-id="${id}" aria-label="${d ? "Mark not done" : "Mark done"}: ${esc(ttl)}">${icon("check")}</button><div><div class="row" style="gap:8px">${icon(kind)}<b>${esc(ttl)}</b></div><p class="sm" style="margin-top:4px">${esc(desc)}</p><div class="meta">${hh(id)}${kind === "ws" ? `<button class="btn xs" data-act="ws" data-k="${u.k}">Open worksheet</button>` : ""}${kind === "proj" ? `<button class="btn xs soft" data-act="startexp" data-title="${esc(ttl)}" data-topic="${esc(u.title)}">Track it daily</button>` : ""}${photoBtn(u.k, "Photo")}</div></div></div>`;
+        return `<div class="taskrow ${d ? "done" : ""}"><button class="ckb" data-act="task" data-k="${u.k}" data-id="${id}" aria-label="${d ? "Mark not done" : "Mark done"}: ${esc(ttl)}">${icon("check")}</button><div><div class="row tight">${icon(kind)}<b>${esc(ttl)}</b></div><p class="sm" style="margin-top:4px">${esc(desc)}</p><div class="meta">${hh(id)}${kind === "ws" ? `<button class="btn xs" data-act="ws" data-k="${u.k}">Open worksheet</button>` : ""}${kind === "proj" ? `<button class="btn xs soft" data-act="startexp" data-title="${esc(ttl)}" data-topic="${esc(u.title)}">Track it daily</button>` : ""}${photoBtn(u.k, "Photo")}</div></div></div>`;
       })
       .join("")}</section>`;
   },
   worksheet(u) {
     const x = u.c.x;
     const q = x.wsd.reduce((a, s) => a + s[1].length, 0);
-    return `<section class="card"><span class="eyebrow">Worksheet</span><h3 class="heading">${x.wsd.length} sections, ${q} questions</h3><div class="col" style="gap:6px">${x.wsd.map(([t2, its]) => `<div class="row" style="justify-content:space-between"><span>${esc(t2)}</span><span class="xs muted">${its.length} questions</span></div>`).join("")}</div><button class="btn" data-act="ws" data-k="${u.k}">${taskDone(u.k, "ws") ? "Open again (finished)" : "Start the worksheet"}</button></section>`;
+    return `<section class="card"><span class="eyebrow">Worksheet</span><h3 class="heading">${x.wsd.length} sections, ${q} questions</h3><div class="col tight">${x.wsd.map(([t2, its]) => `<div class="row between"><span>${esc(t2)}</span><span class="xs muted">${its.length} questions</span></div>`).join("")}</div><button class="btn" data-act="ws" data-k="${u.k}">${taskDone(u.k, "ws") ? "Open again (finished)" : "Start the worksheet"}</button></section>`;
   },
   play(u) {
     const c = u.c,
       x = c.x;
-    return `<section class="qcard" style="background:var(--gum)"><span class="eyebrow">Chapter game</span><h2>${esc(c.game[0])}</h2><p>${esc(c.game[1])}</p></section><section class="card" style="gap:0"><span class="eyebrow" style="margin-bottom:6px">Curated from around the world</span>${x.cur.map(([w, src, url, how]) => `<a class="res" href="${esc(url)}" target="_blank" rel="noopener"><span class="xs muted">${esc(src)} ↗</span><b>${esc(w)}</b><span class="sm muted">${esc(how)}</span></a>`).join("")}</section>`;
+    return `<section class="qcard" style="background:var(--gum)"><span class="eyebrow">Chapter game</span><h2>${esc(c.game[0])}</h2><p>${esc(c.game[1])}</p></section><section class="card flush"><span class="eyebrow" style="margin-bottom:6px">Curated from around the world</span>${x.cur.map(([w, src, url, how]) => `<a class="res" href="${esc(url)}" target="_blank" rel="noopener"><span class="xs muted">${esc(src)} ↗</span><b>${esc(w)}</b><span class="sm muted">${esc(how)}</span></a>`).join("")}</section>`;
   },
   read(u) {
     const c = u.c;
-    return `<section class="card" style="gap:0">${[`${u.book}${chNo(u) ? ", " + chNo(u) : ""}`, ...(c.links || []), ...(c.read || [])].map((r) => `<div class="res"><b>${esc(r)}</b></div>`).join("")}</section>`;
+    return `<section class="card flush">${[`${u.book}${chNo(u) ? ", " + chNo(u) : ""}`, ...(c.links || []), ...(c.read || [])].map((r) => `<div class="res"><b>${esc(r)}</b></div>`).join("")}</section>`;
   },
 };
 function chapterPage() {
@@ -1002,7 +1002,7 @@ function pathHome(u) {
       vid: (u.c.vids || []).length + (u.c.tvids || []).length,
       res: resourcesFor(u).length + (u.c.more || []).length,
     },
-    done = rank[statusOf(u.k)] >= 2;
+    done = isDone(u.k);
   return `<div class="cp ${subjClass(u.subj)}"><header class="fxhd"><div class="fxcover">${pic}</div>
    <div class="fxtitle"><span class="fxeb2">${esc(BNAME[u.board] || u.board.toUpperCase())} · ${SUBJ[u.subj]} · ${esc(u.book)} · ${esc(P.source.replace(/^.*?(Chapter \d+(?: \(pages [^)]*\))?).*$/i, "$1"))}</span><h1>${esc(u.title)}</h1><span class="fxlab">About this chapter</span><p class="fxsum">${esc(P.summary)}</p><button class="link sm" data-act="cpsum">Read all</button>
    <div class="fxtiles"><span><b>${P.days.length}</b>parts</span><span><b>${n("ask")}</b>questions</span><span><b>${n("do")}</b>activities</span></div></div></header>
@@ -1166,20 +1166,15 @@ Object.assign(ACT, {
   },
   qnext(b, e, a, k) {
     const s = b.dataset.s;
-    stepEnd(s);
-    S.next = { ...(S.next || {}), [s]: [k, ...((S.next || {})[s] || []).filter((x) => x !== k)] };
-    S.later = { ...(S.later || {}), [s]: ((S.later || {})[s] || []).filter((x) => x !== k) };
+    qPlace(s, k, "first");
     sfx("ok");
     commit();
     toast(nextMsg(s, k), 5000);
     if (sheet.open) renderSheet();
   },
   cpdone(b, e, a, k) {
-    const p = S.progress[k] || { sessions: 0 },
-      was = rank[p.status || "none"] >= 2;
-    p.status = !was ? "completed" : p.sessions ? "learning" : "none"; // taken back: a chapter begun is begun again
-    p.updated = today;
-    S.progress[k] = p;
+    const was = isDone(k);
+    chapterMark(k, !was);
     sfx(was ? "flip" : "win");
     toast(was ? "Marked as not done" : "Marked as done");
     commit();
@@ -1222,16 +1217,7 @@ Object.assign(ACT, {
   startexp(b, e, a, k) {
     addExp(b.dataset.title, b.dataset.topic, b.dataset.look);
     sfx("ok");
-    toast("Started. Tick it once a day under Daily check-ins.");
-    commit();
-  },
-  status(b, e, a, k) {
-    const p = S.progress[k] || { sessions: 0 };
-    p.status = b.dataset.s;
-    p.updated = today;
-    S.progress[k] = p;
-    sfx("tick");
-    toast(`Marked: ${b.textContent.trim()}`);
+    toast("Started. Today will ask about it each day");
     commit();
   },
   logk(b, e, a, k) {

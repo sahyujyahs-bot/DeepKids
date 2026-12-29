@@ -62,11 +62,11 @@ function learnedUnits() {
     ...S.log.filter((l) => l.kind !== "skipped").map((l) => l.key),
     ...Object.keys(S.progress || {}).filter((k) => partsDone(k) > 0 || rank[S.progress[k].status] >= 2),
   ]);
-  return [...ks].map(unitByK).filter((u) => u && S.subjects.includes(u.subj) && !bookScience(u));
+  return [...ks].map(unitByK).filter((u) => u && S.subjects.includes(u.subj) && !boardBookHere(u));
 }
-// on the DeepKids track, science quizzes and refreshers come from DeepKids lessons, never from a board book's chapter
-const bookScience = (u) =>
-  S.board === "combined" && u.subj === "sci" && ["ncert", "cambridge", "nios"].includes(u.board);
+// on the DeepKids track, quizzes and refreshers in a subject it teaches come from its own lessons, never from a board book's chapter
+const boardBookHere = (u) =>
+  S.board === "combined" && DK_OPEN.includes(u.subj) && ["ncert", "cambridge", "nios"].includes(u.board);
 /* every answer to every question, from part quizzes, units, trivia, quick quizzes and refreshers; the latest one counts */
 function lastAnswers() {
   const M = {};
@@ -276,7 +276,7 @@ function rfQueue(date) {
   Object.keys(DATA.units || {}).forEach(
     (id) => rank[fxUnitSt("unit|" + id)] >= 2 && add("unit|" + id, id.split(".")[0]),
   );
-  learnedUnits().forEach((u) => u.board !== "unit" && rank[statusOf(u.k)] >= 2 && add(u.k, u.subj));
+  learnedUnits().forEach((u) => u.board !== "unit" && isDone(u.k) && add(u.k, u.subj));
   Object.keys(M).forEach((k) => M[k].open && add(k, rfIsDk(k) ? k.slice(5).split(".")[0] : unitByK(k)?.subj));
   const ord = { open: 0, fix: 1, learn: 2, keep: 3 };
   return out.sort(
@@ -431,11 +431,11 @@ function qCard(q, state) {
   window._qmap = window._qmap || {};
   window._qmap[q.id] = q;
   const opts = q.opts
-    ? `<div class="col" style="gap:6px">${q.opts.map((o, i) => `<button class="btn sm qopt ${res == null ? "soft" : i === q.ans ? "green" : i === ch ? "bad" : "line"}" data-act="qans" data-id="${q.id}" data-c="${i}" ${res != null ? "disabled" : ""}>${esc(String(o))}</button>`).join("")}</div>`
+    ? `<div class="col tight">${q.opts.map((o, i) => `<button class="btn sm qopt ${res == null ? "soft" : i === q.ans ? "green" : i === ch ? "bad" : "line"}" data-act="qans" data-id="${q.id}" data-c="${i}" ${res != null ? "disabled" : ""}>${esc(String(o))}</button>`).join("")}</div>`
     : "";
   const open = !q.opts
     ? res == null
-      ? `<details><summary class="sm muted">Show the answer</summary><p class="sm">${esc(q.a)}</p></details><div class="row" style="gap:6px"><button class="btn xs accent" data-act="qans" data-id="${q.id}" data-r="1">Got it</button><button class="btn xs soft" data-act="qans" data-id="${q.id}" data-r="0">Not yet</button></div>`
+      ? `<details><summary class="sm muted">Show the answer</summary><p class="sm">${esc(q.a)}</p></details><div class="row tight"><button class="btn xs accent" data-act="qans" data-id="${q.id}" data-r="1">Got it</button><button class="btn xs soft" data-act="qans" data-id="${q.id}" data-r="0">Not yet</button></div>`
       : `<p class="sm"><b>Answer:</b> ${esc(q.a)}</p>`
     : "";
   return `<div class="qcard"><b class="heading">${esc(q.q)}</b>${opts}${open}${res != null ? `<p class="sm qwhy"><b>${res ? "✓ Right." : "✗ Not yet."}</b>${q.opts ? ` The answer: ${esc(q.a)}.` : ""}${q.why ? ` ${esc(q.why)}` : ""}</p>` : ""}</div>`;
@@ -564,7 +564,7 @@ function quizRunView() {
   }
   const st = R.cur?.id === q.id ? R.cur : null,
     u = unitByK(q.k);
-  return `<div class="row" style="justify-content:space-between"><span class="eyebrow">Question ${R.i + 1} of ${R.qs.length}${left != null ? ` · <span id="qzleft">${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}</span> left` : ""}</span><button class="link xs" data-act="qzstop">Stop</button></div>
+  return `<div class="row between"><span class="eyebrow">Question ${R.i + 1} of ${R.qs.length}${left != null ? ` · <span id="qzleft">${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}</span> left` : ""}</span><button class="link xs" data-act="qzstop">Stop</button></div>
    <span class="xs muted">${esc(chT(u))} · ${esc(SUBJ[u?.subj] || "")}</span>${qCard(q, st)}${st ? `<button class="btn accent wide" data-act="qznext">${R.i + 1 < R.qs.length ? "Next question" : "See the score"}</button>` : ""}`;
 }
 function quizPastView() {
@@ -587,7 +587,7 @@ function rfsetBody() {
     row = (k, subj, right) =>
       `<div class="sm">• <b>${esc(rfTitle(k))}</b> <span class="xs muted">${esc(SUBJ[subj] || "")} · ${right} of ${RF_PER} right</span></div>`,
     box = (title, note, L) =>
-      `<section class="card"><div class="sech"><b class="heading">${title}</b><span class="pill">${L.length}</span></div><p class="xs muted">${note}</p>${L.length ? `<div class="col" style="gap:4px">${L.join("")}</div>` : `<p class="xs muted">None yet.</p>`}</section>`,
+      `<section class="card"><div class="sech"><b class="heading">${title}</b><span class="pill">${L.length}</span></div><p class="xs muted">${note}</p>${L.length ? `<div class="col snug">${L.join("")}</div>` : `<p class="xs muted">None yet.</p>`}</section>`,
     learn = (needs) => Q.filter((x) => x.g === (needs ? "fix" : "learn")).map((x) => row(x.k, x.subj, x.right)),
     mastered = stateLists().mastered;
   if (!Q.length && !mastered.length)

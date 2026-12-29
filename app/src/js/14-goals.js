@@ -44,7 +44,7 @@ const GOAL_ASKS = {
 const goalOf = (kind) => S.goals?.[kind];
 const goalDay = (d) => parse(d).toLocaleDateString("en-IN", { day: "numeric", month: "long" });
 const goalCount = (n, what) => `${n} ${what}${n === 1 ? "" : "s"}`;
-const lessonDone = (k) => rank[statusOf(k)] >= 2;
+const lessonDone = (k) => isDone(k);
 // the last day of a span that starts on `from`: a week, one or three months, a year
 function goalSpan(from, len) {
   if (len === "w") return addDays(from, 6);
@@ -174,9 +174,7 @@ function goalPlace(g) {
     const nx = S.next?.[s] || [];
     nx.forEach((k, i) => ks.includes(k) && (g.was[k] = nx.slice(i + 1)));
     ks.forEach((k) => planLesson(s, k));
-    stepEnd(s);
-    S.next = { ...S.next, [s]: [...ks, ...nx.filter((k) => !ks.includes(k))] };
-    S.later = { ...S.later, [s]: (S.later?.[s] || []).filter((k) => !ks.includes(k)) };
+    qFront(s, ks);
   });
   if (!S.unschool) return;
   g.chose = g.ks.filter((k) => !(S.chosen || []).includes(k));

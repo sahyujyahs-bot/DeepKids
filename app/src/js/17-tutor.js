@@ -335,11 +335,10 @@ const tutName = (t) => String(t).replace(/\{name\}/gi, lifeName() || "friend");
 
 // the parts IAm says he has finished are marked done, so the unit page and the plan know
 function tutMark(ids) {
-  const id = TUT.u.id,
-    D = (fxSt().done[id] = fxSt().done[id] || {}),
-    secs = (ids || []).map(tutSec).filter(Boolean);
-  secs.forEach((x) => (D["man:" + x.id] = 1));
-  if (secs.length) fxStamp(id);
+  (ids || [])
+    .map(tutSec)
+    .filter(Boolean)
+    .forEach((x) => partMark(TUT.u.id, x.id));
 }
 // what the child told him they think about the unit's opening question, kept where the page keeps it. The first idea is kept as it
 // was first said
@@ -558,6 +557,15 @@ function tutDraw() {
 }
 // Pause: IAm stops talking and the words stop appearing, and he picks up from the same sentence when the child taps Play, or comes
 // back to the app. If the child says something while he is paused, he answers it first and then carries on from where he stopped.
+// stops the voice where it is: the sound, its timers and the phone's own voice
+function tutHush(T, sy) {
+  clearInterval(sy?.tick);
+  clearTimeout(sy?.wait);
+  clearTimeout(sy?.dog);
+  T.say = null;
+  T.audio?.pause();
+  if ("speechSynthesis" in window) speechSynthesis.cancel();
+}
 function tutPause(auto) {
   const T = TUT,
     sy = T?.say;
@@ -565,12 +573,7 @@ function tutPause(auto) {
   T.paused = auto === true ? "auto" : "hand";
   if (sy) {
     T.held = sy;
-    T.say = null;
-    clearInterval(sy.tick);
-    clearTimeout(sy.wait);
-    clearTimeout(sy.dog);
-    T.audio?.pause();
-    if ("speechSynthesis" in window) speechSynthesis.cancel();
+    tutHush(T, sy);
   }
   tutStopListen();
   tutPauseDraw();
@@ -673,12 +676,7 @@ function tutStopTalk() {
   const T = TUT;
   if (!T) return;
   const sy = T.say;
-  T.say = null;
-  T.audio?.pause();
-  clearInterval(sy?.tick);
-  clearTimeout(sy?.wait);
-  clearTimeout(sy?.dog);
-  if ("speechSynthesis" in window) speechSynthesis.cancel();
+  tutHush(T, sy);
   tutStopListen();
   if (sy) {
     sy.shown = 1e9;

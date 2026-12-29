@@ -38,7 +38,7 @@ async function boot() {
   }
   if (ACC) {
     try {
-      const ls = lsGet(LSK());
+      const ls = hereRead();
       if (ls) S = familyFrom(JSON.parse(ls));
     } catch (e) {}
   }
@@ -79,7 +79,7 @@ async function openAccount(acct, name) {
   seenAt = "";
   let local = null;
   try {
-    const ls = lsGet(LSK());
+    const ls = hereRead();
     if (ls) local = JSON.parse(ls);
   } catch (e) {}
   // with no family kept here, the copies it is compared with say nothing: what they hold was not removed, it was never here
@@ -114,6 +114,7 @@ async function openAccount(acct, name) {
   // without internet the family opens from this device, and joins its account when the connection is back (backOnline)
   if (DBR && (navigator.onLine || !S.setup)) {
     ui.acctLoading = !S.setup; // until the saved family arrives, don't show set-up
+    const endTurn = await tabTurn();
     try {
       // `store` is set only once the two copies are joined: what is done meanwhile is kept here, and is in S by then
       const mine = DBR.doc("data/users/" + UIDR + "/acct_" + acct);
@@ -137,6 +138,7 @@ async function openAccount(acct, name) {
       if (opening !== mine) return; // another log-in was opened meanwhile
       const hasOwn = [local, remote, legacy].some((x) => x?.setup),
         older = !known.adopted && !hasOwn && acct.startsWith("g") ? await olderFamilies(acct) : [];
+      otherTab();
       if (local) local = S; // with what was done while the account was opening
       // what was done before signing in is added to the family the account has; the child, track and levels stay the account's
       if (S.guest && remote?.setup) local = { ...S, updatedAt: 0 };
@@ -158,8 +160,10 @@ async function openAccount(acct, name) {
       S.updatedAt = older.length ? Date.now() : Math.max(S.updatedAt || 0, 1);
       store = mine;
       opening = null;
+      seenAt = atOf(snap);
+      endTurn();
       // the older families are marked as brought in only once they are in this account
-      if (await writeNow(snap))
+      if (await writeNow())
         await DBR.doc("data/users/" + UIDR + "/session").set({ acct, at: Date.now(), migrated: true, adopted: true });
       // news from another device: read again in turn with the saving, as this answer may already be older than what was sent since
       unsub = mine.onSnapshot(
@@ -171,6 +175,8 @@ async function openAccount(acct, name) {
       store = opening = null;
       syncMode = "device";
       setTimeout(backOnline, 15e3); // the connection may be back without the phone saying so
+    } finally {
+      endTurn();
     }
     ui.acctLoading = false;
     padsLater();
@@ -207,7 +213,7 @@ async function deleteProfile() {
     S = was;
     return false;
   }
-  lsSet(LSK(), JSON.stringify(S));
+  hereWrite(S);
   const { work = [] } = was;
   padsHere().forEach((pad) => lsDel(padKey(pad)));
   work.forEach((w) => (isVoiceHere(w) ? voiceDel(w.id) : ASSETS?.delete(w.id).catch(() => {})));
@@ -265,18 +271,82 @@ function copySet(k, json) {
   if (!json || !lsSet(k, json)) lsDel(k);
   if (!json || lsGet(k)) delete noRoom[k];
 }
+// DeepKids may be open in two tabs, which share the copy on this phone and may write it at the same moment. So each copy says
+// which tab wrote it, as the count of its writes, and the last one of every other tab it was made from (`tabs`). A tab keeps the last few
+// copies it wrote or read: the newest of them that the other tab's copy was made from is what the two are compared with
+const TABID = Math.random().toString(36).slice(2);
+let tabCopies = [], // [{ by, n, json }], oldest first
+  tabSeen = {}, // the last copy of each tab that is in this one
+  tabWrote = 0;
+const hereAt = () => tabCopies.at(-1)?.json;
+function hereKeep(json) {
+  const { tabs } = JSON.parse(json);
+  tabCopies = [...tabCopies, { by: tabs?.by, n: tabs?.n, json }].slice(-4);
+  Object.entries(tabs?.seen || {}).forEach(([k, n]) => (tabSeen[k] = Math.max(tabSeen[k] || 0, n)));
+}
+function hereRead() {
+  const json = lsGet(LSK());
+  tabCopies = [];
+  if (json) hereKeep(json);
+  return json;
+}
+// false when the phone has no room left
+function hereWrite(F) {
+  const n = tabWrote + 1,
+    others = Object.entries(tabSeen).filter(([k]) => k !== TABID),
+    json = JSON.stringify({
+      ...F,
+      tabs: { by: TABID, n, seen: { ...Object.fromEntries(others.slice(-3)), [TABID]: n } },
+    });
+  if (!lsSet(LSK(), json)) return false;
+  tabWrote = n;
+  hereKeep(json);
+  return true;
+}
+// what another tab wrote joins what is here. "over": it was written without this tab's last work, which is to be written again
+function otherTab() {
+  const now = lsGet(LSK());
+  if (!now || now === hereAt() || VISIT) return "";
+  const theirs = JSON.parse(now),
+    seen = theirs.tabs?.seen || {},
+    from = tabCopies.filter((c) => !c.by || seen[c.by] >= c.n).at(-1),
+    over = (seen[TABID] || 0) < tabWrote;
+  S = familyFrom(joinFamily(from ? familyFrom(JSON.parse(from.json)) : null, S, familyFrom(theirs)));
+  hereKeep(now);
+  return over ? "over" : "news";
+}
+// One tab at a time talks to the account, as both compare it with the same copies. Resolves to what ends its turn; a tab that
+// has waited 20 seconds (the other may be asleep) goes ahead
+const tabTurn = () =>
+  new Promise((go) => {
+    if (!navigator.locks) return go(() => {});
+    const wait = new AbortController(),
+      late = setTimeout(() => wait.abort(), 20e3);
+    navigator.locks
+      .request("dk-save-" + ACC, { signal: wait.signal }, () => {
+        clearTimeout(late);
+        return new Promise(go);
+      })
+      .catch(() => go(() => {}));
+  });
+// the other tab saved: this one shows it too
+function tabSaved(e) {
+  const got = e.key === LSK() && ACC && S.setup && otherTab();
+  if (got === "over") save();
+  if (got) render();
+}
 // the copy on this phone; a phone with no room left says so, once each time the app is open
 let roomTold = false;
 function keepHere() {
   if (VISIT) return;
   _answersBy = null;
-  const body = JSON.stringify(keptS());
-  roomHere = lsSet(LSK(), body);
+  otherTab();
+  roomHere = hereWrite(keptS());
   if (!roomHere) {
     // the family itself comes before the copies it is compared with
     const were = [LSK_BASE(), LSK_SENT()].map((k) => [k, lsGet(k)]);
     were.forEach(([k]) => lsDel(k));
-    roomHere = lsSet(LSK(), body);
+    roomHere = hereWrite(keptS());
     were.forEach(([k, v]) => {
       noRoom[k] ??= v || "";
       if (!roomHere && v) lsSet(k, v);
@@ -308,6 +378,7 @@ function agreedOn(r) {
 // the account's copy joins what is on this device; true when this device had something the account does not
 function takeIn(r) {
   if (r.setup === undefined) return !sameData(r, S);
+  if (otherTab()) keepHere(); // the copy below may be one the other tab agreed on
   const m = joinFamily(agreedOn(r), S, r),
     news = !sameData(m, S);
   if (news) {
@@ -320,14 +391,16 @@ function takeIn(r) {
 }
 // Every save to the account goes through here, one at a time. It reads the account first, so another device's work is joined
 // in and never written over; when another device writes between the reading and the writing, the account says so ("conflict")
-// and this starts again. `known` is the account's copy when it was read a moment ago
-function writeNow(known) {
+// and this starts again
+function writeNow() {
   const to = store,
-    once = async (known) => {
+    once = async () => {
       // nothing new in the account since this device last read or wrote it: no need to download the family again
-      const same = !known && seenAt && to.stamp && (await to.stamp()) === seenAt,
-        snap = known || (same ? { at: seenAt } : await to.get());
+      const same = seenAt && to.stamp && (await to.stamp()) === seenAt,
+        snap = same ? { at: seenAt } : await to.get();
       if (store !== to) return;
+      if (same && otherTab()) keepHere();
+      if (same && sameData(keptS(), copyGet(LSK_BASE()))) return; // nothing new here either
       if (snap.exists && !takeIn(snap.data())) {
         seenAt = atOf(snap);
         return;
@@ -341,17 +414,25 @@ function writeNow(known) {
       seenAt = at;
       copySet(LSK_BASE(), body);
       copySet(LSK_SENT(), "");
+      // no room for the family as it is now: all that the older copy on this phone holds is in the account, so it is what the
+      // two agree on when the app is opened again
+      if (!roomHere && lsGet(LSK())) lsSet(LSK_BASE(), lsGet(LSK()));
     },
     p = saving
       .then(async () => {
-        for (let tries = 0; ; tries++)
-          try {
-            return await once(tries ? undefined : known);
-          } catch (e) {
-            if (e?.code !== "conflict" || tries > 5) throw e;
-            seenAt = "";
-            sentKeep(sentList().slice(0, -1)); // this one was refused, so it never arrived
-          }
+        const endTurn = await tabTurn();
+        try {
+          for (let tries = 0; ; tries++)
+            try {
+              return await once();
+            } catch (e) {
+              if (e?.code !== "conflict" || tries > 5) throw e;
+              seenAt = "";
+              sentKeep(sentList().slice(0, -1)); // this one was refused, so it never arrived
+            }
+        } finally {
+          endTurn();
+        }
       })
       .then(
         () => {
@@ -426,7 +507,7 @@ function sciMerge() {
 function dataBox() {
   const P = ui.dx;
   return `<p class="xs muted">One file with everything: your plan, progress, answers, routines and photos. Use it to keep a backup, or to move to the DeepKids website. <a href="/privacy.html" target="_blank" rel="noopener">Privacy</a> · <a href="/terms.html" target="_blank" rel="noopener">Terms</a></p>
-  <div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn soft sm" data-act="dexport" ${P ? "disabled" : ""}>${P?.what === "out" ? esc(P.msg) : "Save a copy"}</button><label class="btn line sm pointer">${P?.what === "in" ? esc(P.msg) : "Bring in a copy"}<input type="file" id="importFile" accept=".zip,.json,application/zip,application/json" hidden ${P ? "disabled" : ""}></label></div>`;
+  <div class="row"><button class="btn soft sm" data-act="dexport" ${P ? "disabled" : ""}>${P?.what === "out" ? esc(P.msg) : "Save a copy"}</button><label class="btn line sm pointer">${P?.what === "in" ? esc(P.msg) : "Bring in a copy"}<input type="file" id="importFile" accept=".zip,.json,application/zip,application/json" hidden ${P ? "disabled" : ""}></label></div>`;
 }
 // the whole family as one file; true when it was made
 async function dataExport() {

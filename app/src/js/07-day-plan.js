@@ -280,7 +280,7 @@ const jnyPrep = (J) =>
 const projectsNow = () => {
   const L = workItems(true).filter((x) => x.ty === "proj"),
     q = new Set(wqList("proj").map((x) => x.ref)),
-    P = L.filter((x) => x.state === "going" || q.has(x.ref));
+    P = L.filter((x) => !x.run && (x.state === "going" || q.has(x.ref))); // one that is running has its things already
   return P.length ? P : [nextProject()].filter(Boolean);
 };
 function sideSessions(date) {
@@ -401,7 +401,8 @@ function lessonsOn(date) {
     }
     if (!(date === today && ui.more[s]))
       upcoming()
-        .filter((z) => z.subj === s && z.date === date) // one a day, or the two units on an Unschooling board
+        // one a day, or the two units on an Unschooling board, without the one ticked or skipped today
+        .filter((z) => z.subj === s && z.date === date && !L.some((x) => x.done && x.u.k === z.u.k))
         .forEach((x) => L.push({ s, u: x.u, n: x.n, tot: x.tot }));
   });
   // units the family chose to do now or tomorrow (S.now) go in front of the day's other lessons, which move later the same
@@ -473,7 +474,7 @@ function openingItems(day) {
       sub: fin.length > 1 ? `${fin.length} things started · you choose which to finish` : "One thing left half-done",
       done: !!S.tl[date + "|finish"],
     });
-  const pj = date >= today ? nextProject() : null;
+  const pj = date >= today ? projectOn(date) : null;
   if (pj)
     items.push({
       id: "project",
@@ -482,9 +483,9 @@ function openingItems(day) {
       who: "both",
       kind: "project",
       title: "Project: " + pj.title,
-      sub: `${chT(pj.u)} · ${SUBJ[pj.u.subj]}`,
+      sub: `${chT(pj.u)} · ${SUBJ[pj.u.subj]}${pj.days > 1 ? ` · takes ${pj.days} days` : ""}`,
       pj,
-      done: !!S.tl[date + "|project"] || projectDoneOn(pj, date),
+      done: !!pj.over,
     });
 }
 function refresherItem({ date, items }) {
@@ -505,21 +506,21 @@ function refresherItem({ date, items }) {
 }
 function checkInItems({ date, items, place }) {
   // daily check-ins (a seed sprouting, a multi-day part, a thing to make that takes days) come on any day, with or without lessons
-  const open = [...S.exps.filter((e) => !e.closed && e.start <= date), ...ongoingNow(date)];
+  const open = checkIns(date),
+    dur = Math.min(
+      30,
+      open.reduce((a, e) => a + e.mins, 0),
+    );
   if (open.length)
     items.push({
       id: "exps",
-      at: place(fxOM(open)),
-      dur: fxOM(open),
+      at: place(dur),
+      dur,
       who: "both",
       kind: "exps",
       title: "Daily check-ins",
-      sub:
-        open
-          .map((e) => (e.of ? `${e.name} · day ${e.day} of ${e.of}` : e.name || e.title))
-          .slice(0, 2)
-          .join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
-      done: open.every((e) => e.checks.includes(date)),
+      sub: open.map(checkSay).slice(0, 2).join(" · ") + (open.length > 2 ? ` +${open.length - 2}` : ""),
+      done: open.every((e) => e.done),
     });
 }
 // the home shelf and the family's notes go with the lessons they match: a book is read a few pages each night, a game is
@@ -663,7 +664,7 @@ function weekendItems(day) {
       title: "Game: " + gm.title,
       sub: `Weekend game · from ${chT(gm.u)}`,
       pj: gm,
-      done: !!S.tl[date + "|game"] || projectDoneOn(gm, date),
+      done: !!gm.over,
     });
   S.log
     .filter((l) => l.kind !== "free" && l.date < date && l.date >= addDays(date, -7))
@@ -1349,8 +1350,8 @@ function nudgeCard() {
     .filter((p) => p.m <= free)
     .slice(0, 2);
   if (!P.length) return "";
-  return `<section class="card nudge-card"><div class="row" style="flex-wrap:nowrap;gap:10px">${blob("var(--sun)", 6, "wow", "nb", 'width="40" height="40"')}<div><b class="heading">${free >= 120 ? "Free time now" : `${hmin(free)} free now`}. Finish one?</b><p class="xs muted">Nothing else is planned${free < 120 ? " until then" : ""}.</p></div></div>
-    ${P.map((p) => `<div class="row nrow"><div style="flex:1;min-width:0"><b class="sm">${esc(p.t)}</b><br><span class="xs muted">${esc(p.sub)} · ≈ ${hmin(p.m)}</span></div><button class="btn sm" ${p.act}>${p.go}</button></div>`).join("")}
+  return `<section class="card nudge-card"><div class="row nowrap">${blob("var(--sun)", 6, "wow", "nb", 'width="40" height="40"')}<div><b class="heading">${free >= 120 ? "Free time now" : `${hmin(free)} free now`}. Finish one?</b><p class="xs muted">Nothing else is planned${free < 120 ? " until then" : ""}.</p></div></div>
+    ${P.map((p) => `<div class="row nrow"><div class="grow"><b class="sm">${esc(p.t)}</b><br><span class="xs muted">${esc(p.sub)} · ≈ ${hmin(p.m)}</span></div><button class="btn sm" ${p.act}>${p.go}</button></div>`).join("")}
     <div class="row" style="gap:16px"><button class="link sm" data-act="nudgeoff">Not now</button></div></section>`;
 }
 let lastNote = 0;
@@ -1422,7 +1423,7 @@ function evpreView() {
   setSheetTitle(e ? e.title : "Plan");
   if (!e) return "";
   const day = date === today ? "today" : fmt(date);
-  return `<div class="exdone">${kidBlob("mascot")}<h2 class="heading">${esc(e.title)}</h2><p>${e.start ? `Starts at <b>${clock(toMins(e.start))}</b> ${esc(day)}.` : ""} You can mark it done once it has started.</p><div class="col" style="gap:10px;width:100%"><button class="btn line" data-act="evcancel" data-id="${esc(id)}" data-date="${date}">Cancel it for ${esc(day)}</button><button class="btn" data-act="texit">Keep it</button></div><p class="xs muted">Cancelling frees the time for lessons that day. You can undo it.</p></div>`;
+  return `<div class="exdone">${kidBlob("mascot")}<h2 class="heading">${esc(e.title)}</h2><p>${e.start ? `Starts at <b>${clock(toMins(e.start))}</b> ${esc(day)}.` : ""} You can mark it done once it has started.</p><div class="col" style="width:100%"><button class="btn line" data-act="evcancel" data-id="${esc(id)}" data-date="${date}">Cancel it for ${esc(day)}</button><button class="btn" data-act="texit">Keep it</button></div><p class="xs muted">Cancelling frees the time for lessons that day. You can undo it.</p></div>`;
 }
 const MOODS = [
   ["great", "Went well"],
@@ -1437,16 +1438,16 @@ function evdoneView() {
   if (!e) return "";
   const kid = esc(S.child || "your child");
   return `<p class="sm muted">${esc(fmt(date))}${e.start ? " · " + clock(toMins(e.start)) + (e.end ? "–" + clock(toMins(e.end)) : "") : ""}. A few quick questions so DeepKids knows what happened. Skip any.</p>
-  <div class="chat"><div class="bub cl">Did ${kid} go?</div><div class="row" style="gap:8px"><button class="chip" aria-pressed="${F.went !== false}" data-act="evf" data-k="went" data-v="1">Yes, went</button><button class="chip" aria-pressed="${F.went === false}" data-act="evf" data-k="went" data-v="0">Missed it</button></div>
+  <div class="chat"><div class="bub cl">Did ${kid} go?</div><div class="row tight"><button class="chip" aria-pressed="${F.went !== false}" data-act="evf" data-k="went" data-v="1">Yes, went</button><button class="chip" aria-pressed="${F.went === false}" data-act="evf" data-k="went" data-v="0">Missed it</button></div>
   ${
     F.went === false
       ? `<div class="bub cl">What happened?</div><div class="qa"><input class="inp" id="evf-note" placeholder="Unwell, teacher on leave, holiday…" value="${esc(F.note || "")}"></div>`
       : `<div class="bub cl">What did they cover?</div><div class="qa"><textarea class="inp" id="evf-covered" rows="2" placeholder="e.g. Plants: parts of a flower, did a worksheet">${esc(F.covered || "")}</textarea></div>
-  <div class="bub cl">How did it go?</div><div class="row" style="gap:8px">${MOODS.map(([k, l]) => `<button class="chip" aria-pressed="${F.mood === k}" data-act="evf" data-k="mood" data-v="${k}">${l}</button>`).join("")}</div>
+  <div class="bub cl">How did it go?</div><div class="row tight">${MOODS.map(([k, l]) => `<button class="chip" aria-pressed="${F.mood === k}" data-act="evf" data-k="mood" data-v="${k}">${l}</button>`).join("")}</div>
   <div class="bub cl">Any homework?</div><div class="qa"><input class="inp" id="evf-hw" placeholder="Leave empty if none" value="${esc(F.hw || "")}"></div>
   <div class="bub cl">Anything the teacher said, or to follow up?</div><div class="qa"><input class="inp" id="evf-note" placeholder="Optional" value="${esc(F.note || "")}"></div>`
   }</div>
-  <div class="row" style="gap:10px;margin-top:10px"><button class="btn green" data-act="evsave">Save</button><button class="link sm" data-act="evsave" data-quick="1">Just mark it done</button></div>`;
+  <div class="row" style="margin-top:10px"><button class="btn green" data-act="evsave">Save</button><button class="link sm" data-act="evsave" data-quick="1">Just mark it done</button></div>`;
 }
 function evSave(quick) {
   const { date, id } = ui.sheet,
@@ -2007,15 +2008,15 @@ function calendarCard() {
     err = C.err
       ? `<p class="sm err">${esc(GCERR[C.err] || "Couldn't read your calendar (" + C.err + "). Try Refresh.")}</p>`
       : "";
-  const ics = `<details class="mt6"><summary class="link sm pointer">Use Apple or Outlook? Import a file instead</summary><p class="xs muted">Export an .ics file and pick it here. You choose what to keep. A file doesn't update by itself.</p><label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose an .ics file<input type="file" id="icsFile" accept=".ics,text/calendar" hidden></label></details>`;
+  const ics = `<details class="mt6"><summary class="link sm pointer">Use Apple or Outlook? Import a file instead</summary><p class="xs muted">Export an .ics file and pick it here. You choose what to keep. A file doesn't update by itself.</p><label class="btn soft sm pointer self-start">${icon("plus")}Choose an .ics file<input type="file" id="icsFile" accept=".ics,text/calendar" hidden></label></details>`;
   if (C.on) {
     const n = (C.ev || []).filter((e) => e.date >= today).length,
       L = C.list || [];
-    return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="heading">Google Calendar is linked</h3><p class="xs muted">${n} event${n === 1 ? "" : "s"} in the next 60 days${C.at ? " · updated " + new Date(C.at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) : ""}. It refreshes by itself while DeepKids is open, and the day plan works around it.</p></div></div>
-    ${L.length > 1 ? `<div class="col" style="gap:6px"><span class="xs muted">Calendars to show</span><div class="row">${L.map((c) => `<button class="chip" aria-pressed="${(C.cals || []).includes(c.id)}" data-act="gccal" data-id="${esc(c.id)}">${esc(c.name)}</button>`).join("")}</div></div>` : ""}
+    return `<section class="card"><div class="row nowrap">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="heading">Google Calendar is linked</h3><p class="xs muted">${n} event${n === 1 ? "" : "s"} in the next 60 days${C.at ? " · updated " + new Date(C.at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }) : ""}. It refreshes by itself while DeepKids is open, and the day plan works around it.</p></div></div>
+    ${L.length > 1 ? `<div class="col tight"><span class="xs muted">Calendars to show</span><div class="row">${L.map((c) => `<button class="chip" aria-pressed="${(C.cals || []).includes(c.id)}" data-act="gccal" data-id="${esc(c.id)}">${esc(c.name)}</button>`).join("")}</div></div>` : ""}
     ${err}<div class="row"><button class="btn soft sm" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Refreshing…" : "Refresh now"}</button><button class="link sm" data-act="gcoff">Unlink</button></div>${ics}</section>`;
   }
-  return `<section class="card"><div class="row" style="flex-wrap:nowrap;gap:12px">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="heading">Link your calendar</h3><p class="xs muted">Classes, tuitions, outings and busy times flow in by themselves and stay up to date. DeepKids reads your calendar and only adds something when you tell it to.</p></div></div>
+  return `<section class="card"><div class="row nowrap">${blob("var(--sky)", 14, "happy", "", 'width="46" height="46"')}<div><h3 class="heading">Link your calendar</h3><p class="xs muted">Classes, tuitions, outings and busy times flow in by themselves and stay up to date. DeepKids reads your calendar and only adds something when you tell it to.</p></div></div>
     <button class="btn accent sm self-start" data-act="gcsync" ${busy ? "disabled" : ""}>${busy ? "Connecting…" : "Connect Google Calendar"}</button>${err}<p class="xs muted">${window.DK_PLATFORM?.name === "web" ? "Google asks once to let DeepKids read your calendar. After that it stays linked." : "First time: claude.ai asks you to add Google Calendar under Settings → Connectors and to allow DeepKids to read it."}</p>${ics}</section>`;
 }
 const PREP_KW = [
@@ -2115,7 +2116,7 @@ async function prepBriefHtml(u, n, tot) {
         `${x.label || ""}${x.title && x.title !== x.label ? ": " + String(x.title).split(/[:—–]/)[0].trim() : ""}${x.mins ? " (" + Math.round(x.mins * 60) + " min)" : ""}`,
     )
     .join(" · ");
-  return `<section class="card ${subjClass(u.subj)}" style="gap:4px"><div class="row" style="gap:8px"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${lessonPos(u, n, tot)}</span></div><b class="heading">${esc(chT(u))}</b>
+  return `<section class="card ${subjClass(u.subj)} snug"><div class="row tight"><span class="dotc"></span><span class="eyebrow">${esc(SUBJ[u.subj])} · ${lessonPos(u, n, tot)}</span></div><b class="heading">${esc(chT(u))}</b>
     ${line("Start by asking:", ask)}${line("Today:", today)}${line("By the end, your child can:", can)}</section>`;
 }
 function prepFillBriefs() {
@@ -2169,7 +2170,7 @@ function prepView() {
         places
           .map(
             ([label, L]) =>
-              `<section class="card" style="gap:0"><div class="sech"><h3 class="heading">${label}</h3><span class="pill">${L.length}</span></div>${L.map(row).join("")}</section>`,
+              `<section class="card flush"><div class="sech"><h3 class="heading">${label}</h3><span class="pill">${L.length}</span></div>${L.map(row).join("")}</section>`,
           )
           .join("")
       : `<section class="card r-you"><p class="sm">Nothing to gather for ${when === "am" ? "today" : "tomorrow"}.</p></section>`) +

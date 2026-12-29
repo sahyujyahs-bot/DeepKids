@@ -306,7 +306,7 @@ function uwDays() {
 }
 const uwPicks = (day = dayNo) => uwDays()[day - dayNo]?.units || [];
 // what an Unschooling family put in its plan itself, in its own order, until it is finished
-const chosenLeft = () => (S.chosen || []).map(unitByK).filter((u) => u && rank[statusOf(u.k)] < 2);
+const chosenLeft = () => (S.chosen || []).map(unitByK).filter((u) => u && !isDone(u.k));
 // the book chapters among them (Today's picks are DeepKids units, so these have rows of their own)
 const chosenRows = () =>
   chosenLeft()
@@ -334,7 +334,7 @@ function uwUnit({ id, why }, i) {
 // a topic in a list: a small picture, its name, where it sits, and a Start button (the same row as every other list in Plan)
 const uwRow = (id) => {
   const u = DATA.units[id];
-  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(u.title)}</b> <span class="pill">${uwState(id) === "learning" ? "Started" : "Not started"}</span> ${highTag(id)}<br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span></div>${noBtn("uwno", `data-u="${esc(id)}"`, u.title)}<button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">${uwState(id) === "learning" ? "Go on" : "Start"}</button></div>`;
+  return `<div class="trow"><img class="tpic" src="${esc(unitPic(id))}" alt="" loading="lazy"><div class="grow"><b>${esc(u.title)}</b> <span class="pill">${uwState(id) === "learning" ? "Started" : "Not started"}</span> ${highTag(id)}<br><span class="xs muted">${esc(u.topic)} · ${uwLvl(id)}</span></div>${noBtn("uwno", `data-u="${esc(id)}"`, u.title)}<button class="btn xs soft" data-act="fxopen" data-u="${esc(id)}">${uwState(id) === "learning" ? "Go on" : "Start"}</button></div>`;
 };
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
@@ -508,8 +508,10 @@ const DAYLABEL = { refresh: "Refresher", project: "Project", exps: "Check-ins", 
 function uwPlan() {
   const seen = new Set();
   return dayPlan(today)
-    .filter((i) => DAYLABEL[i.kind] && !i.done && !seen.has(i.kind) && seen.add(i.kind))
+    .filter((i) => DAYLABEL[i.kind] && (!i.done || i.kind === "exps") && !seen.has(i.kind) && seen.add(i.kind))
     .map((it) => {
+      if (it.kind === "exps")
+        return `<div class="uw k-exps"><span class="eyebrow">${DAYLABEL.exps}</span>${checkRows(checkIns(today))}</div>`;
       const [act, label] = itemAction(it, `data-id="${it.id}" data-date="${today}"`);
       return `<button class="uw uw-plan k-${it.kind}" ${act}><span class="eyebrow">${DAYLABEL[it.kind]}</span><b>${esc(it.title.replace(DAYLABEL[it.kind] + ": ", ""))}</b><span class="xs muted">${esc(label.replace(" the project", ""))}</span></button>`;
     });
@@ -528,7 +530,7 @@ function uwPrep(day) {
 // Up next for Unschooling: the board's next days, each with its units and its new idea
 function uwQueue() {
   const seen = new Set();
-  return `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="col" style="gap:8px">${chosenRows().join("")}${uwDays()
+  return `<section class="sec"><div class="sech"><h3>Coming up for ${esc(S.child || "your child")}</h3></div><div class="col tight">${chosenRows().join("")}${uwDays()
     .slice(0, 7)
     .map((D, o) => {
       const L = [...D.units.map((x) => x.id), D.idea].filter((id) => id && !seen.has(id) && seen.add(id));
@@ -592,7 +594,7 @@ function unschoolToday() {
     ui.uxFirst && !uwStep() && !off
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""
-  }${offNote(today)}${off ? "" : `<div class="row uwtools">${shufBtn("uwshuffle", uwStep())}<span class="xs muted">Brings the next day's cards here. What you have started stays</span></div>`}${habit ? `<div class="tt compact">${tRow(habit, today, null)}</div>` : ""}${chosenRows().length ? `<section class="sec"><h2>From your plan</h2><div class="col" style="gap:8px">${chosenRows().join("")}</div></section>` : ""}<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
+  }${offNote(today)}${off ? "" : `<div class="row uwtools">${shufBtn("uwshuffle", uwStep())}<span class="xs muted">Brings the next day's cards here. What you have started stays</span></div>`}${habit ? `<div class="tt compact">${tRow(habit, today, null)}</div>` : ""}${chosenRows().length ? `<section class="sec"><h2>From your plan</h2><div class="col tight">${chosenRows().join("")}</div></section>` : ""}<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
 }
 Object.assign(ACT, {
   uwprep(b) {
@@ -630,8 +632,7 @@ Object.assign(ACT, {
     commit();
   },
   uwdone(b) {
-    const D = (fxSt().done[b.dataset.u] = fxSt().done[b.dataset.u] || {});
-    D["unit:man"] = today;
+    unitMarked(b.dataset.u);
     sfx("ok");
     toast("Marked as done");
     commit();

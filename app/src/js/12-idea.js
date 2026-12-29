@@ -120,9 +120,7 @@ function ideaKeep(u, w, x) {
 }
 // "The same question again" and "You're the teacher" are done when the child has done them, however short a time it took
 function loopDone(u, part) {
-  const D = (fxSt().done[u.id] = fxSt().done[u.id] || {});
-  D["man:" + part] = 1;
-  fxStamp(u.id);
+  partMark(u.id, part);
   // its Done button, at the foot of the card, says so
   const row = document.querySelector(`#fxDlg .fxc .fxrow:has(> [data-fx="did"][data-id="${part}"])`);
   if (row) row.outerHTML = fxDoneRow(u, { id: part });
