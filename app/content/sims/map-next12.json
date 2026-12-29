@@ -1,0 +1,26 @@
+{
+  "sci.sky.moon-phases": [
+    { "id": "dough-moon", "title": "Light a dough Moon", "why": "Moving the light round a cratered Moon shows why craters stand out at the day-night line." },
+    { "id": "moon-tides", "title": "Tides and the Moon", "why": "Two ocean bulges follow the Moon and Sun, so there are two high tides a day, biggest at New and Full Moon." },
+    { "id": "moonrise-later", "title": "Moonrise comes later", "why": "The Moon rises about 50 minutes later each day, and its age tells when it rises and sets." },
+    { "id": "earth-from-moon", "title": "Earth from the Moon", "why": "From the Moon, Earth stays in one place in the sky and shows phases, or never rises on the far side." },
+    { "id": "eclipse-maker", "title": "Eclipse maker", "why": "The Moon's tilted path is why eclipses do not happen every month: the shadows usually miss." }
+  ],
+  "sci.day-night-seasons.day-and-night": [
+    { "id": "foucault-swing", "title": "Foucault's pendulum", "why": "A swing keeps its line in space while the floor turns under it, which shows the Earth really spins." },
+    { "id": "orange-earth", "title": "Faster at the equator", "why": "Every place turns once in a day, but places near the equator make a bigger circle, so they move faster." },
+    { "id": "spin-sun-day", "title": "Spin day and Sun day", "why": "The Earth must spin a little more than once to bring the Sun back to the same place, so a day is slightly longer than one spin." },
+    { "id": "planet-days", "title": "A day on each planet", "why": "Planets spin at very different speeds, so a day lasts 10 hours on Jupiter and 243 Earth days on Venus." }
+  ],
+  "sci.sky.sun-moon-stars": [
+    { "id": "near-far-lamp", "title": "Near lamp, far lamp", "why": "How big a light looks depends on its size and its distance, which is why the Sun and Moon look alike in size." }
+  ],
+  "sci.day-night-seasons.sun-appears-to-move": [
+    { "id": "jantar-mantar", "title": "Jaipur's giant sundial", "why": "The shadow of a stone wall tells the hour on a curved scale, as in the Jantar Mantar built by Sawai Jai Singh II." }
+  ],
+  "sci.day-night-seasons.time-zones": [
+    { "id": "find-address", "title": "Find the address on the globe", "why": "Two numbers, latitude and longitude, fix any place on the Earth." },
+    { "id": "zero-line", "title": "Choose the zero line", "why": "People chose where longitude starts (Greenwich, Ujjain or Paris), while the equator is fixed by the Earth's spin." },
+    { "id": "wide-country-clock", "title": "A clock for a wide country", "why": "One clock for a wide country is simple, but the Sun rises about two hours earlier in the east than in the west." }
+  ]
+}
