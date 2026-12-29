@@ -1,0 +1,46 @@
+{
+  "sci.changes.fire": [
+    {
+      "id": "where-wax-goes",
+      "title": "Where does the wax go?",
+      "why": "Slide through a burning and count the carbon, hydrogen and oxygen atoms before and after: none is lost, and they leave as carbon dioxide and water, or as soot when there is little air."
+    },
+    {
+      "id": "blue-or-yellow",
+      "title": "Blue or yellow flame",
+      "why": "Open the air hole of a gas burner and watch a yellow, sooty flame turn blue and clean, with a pan that blackens or stays clear."
+    },
+    {
+      "id": "davy-lamp",
+      "title": "Davy's lamp in a coal mine",
+      "why": "Add or remove the metal mesh around a lamp flame in mine gas, and see the mesh carry heat away until a strong draught makes it fail."
+    },
+    {
+      "id": "wool-paper-balance",
+      "title": "Lighter or heavier after burning?",
+      "why": "Burn steel wool and paper on a balance and see air join the wool while the paper's gases float away."
+    },
+    {
+      "id": "flame-happening",
+      "title": "A flame is a happening",
+      "why": "Mark some dots in a flame and in a water stream and watch them flow out while the shape stays the same."
+    },
+    {
+      "id": "smoke-crawl-low",
+      "title": "Smoke in a room: stay low",
+      "why": "Watch hot smoke fill a room from the ceiling down and see why crawling low to the door keeps the head in clearer air."
+    }
+  ],
+  "sci.what-is-life.cells": [
+    {
+      "id": "cells-stay-small",
+      "title": "Why cells stay small",
+      "why": "Grow a cell and see that food soaking in through her skin cannot reach the middle of a big one, then split her into smaller cells."
+    },
+    {
+      "id": "microbe-map",
+      "title": "Where microbes live on you",
+      "why": "Pick a place on the body, such as teeth, skin or gut, and look at the tiny microbes that live there."
+    }
+  ]
+}
