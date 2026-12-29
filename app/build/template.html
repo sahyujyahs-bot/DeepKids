@@ -2725,13 +2725,9 @@ dialog.mini::backdrop {
 }
 /* a subject chip also says what the subject holds: that long line wraps inside the chip on a narrow phone */
 .chip.xs {
-  white-space: normal;
-  max-width: 100%;
   font-size: var(--fs-small);
   padding: 5px 10px;
   min-height: 0;
-  height: auto;
-  text-align: left;
 }
 .extras {
   display: grid;
@@ -4432,14 +4428,6 @@ button.card:active,
   white-space: normal;
   height: auto;
 }
-#sheet .chip,
-.topic .chip,
-.chip.wrap {
-  white-space: normal;
-  height: auto;
-  min-height: var(--tap);
-  text-align: left;
-}
 .sbody > *,
 #sheetBody > * {
   min-width: 0;
@@ -6036,24 +6024,25 @@ body.ai-locked [data-fx="photo"]::after {
   position: absolute;
   inset: -8px -4px;
 }
-/* a chip is one choice among several: a round pill, the chosen one is ink */
+/* a chip is one choice among several: a round pill, the chosen one is ink. Words too long for the row take a second line */
 .chip {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  white-space: nowrap;
   max-width: 100%;
   border-radius: var(--r-pill) !important;
   font: var(--t-label) !important;
   background: var(--surface) !important;
   border: 1.5px solid var(--rule);
   color: var(--ink);
-  height: var(--tap);
+  min-height: var(--tap);
   padding: 0 14px;
+  text-align: left;
 }
 /* a chip that opens the phone's own list of choices */
 .chipsel {
   position: relative;
+  height: var(--tap);
   padding: 0;
 }
 .chipsel select {
@@ -9379,19 +9368,18 @@ select.inp {
   grid-column: 1 / -1;
   grid-row: 2;
 }
+/* five in a row; on the narrowest phone, or with large text, the last ones go to a second row */
 .lvlrow {
-  flex-wrap: nowrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(calc(var(--fs-body) * 3.35), 1fr));
   gap: 4px;
 }
 .lvlrow .chip {
-  flex: 1 1 0;
-  min-width: 0;
   padding-inline: 0;
 }
 .lvlchip {
   flex-direction: column;
   gap: 0;
-  height: auto;
   padding: 8px 10px;
   justify-content: center;
   border-radius: var(--r) !important;
@@ -23907,7 +23895,7 @@ function jnyHome(J) {
   return `<section class="sec"><p class="sm muted">${esc(J.about)}</p>
    <div class="jnybar" role="img" aria-label="${n} of ${J.sessions.length} sessions done"><i style="width:${Math.round((n / J.sessions.length) * 100)}%"></i></div>
    <p class="xs muted">${n} of ${J.sessions.length} sessions done</p>
-   ${next ? `<button class="btn" data-act="jnygo" data-k="${J.id}" data-s="${next.id}">${n ? "Continue" : "Start"}: ${esc(next.title)}</button>` : ""}
+   ${next ? `<button class="btn" data-act="jnygo" data-k="${J.id}" data-s="${next.id}">${n ? "Continue" : "Start"}: session ${J.sessions.indexOf(next) + 1}</button>` : ""}
    ${n ? `<button class="btn soft" data-act="jnygo" data-k="${J.id}" data-s="_book">${esc(J.book.title)}</button>` : ""}</section>
    <section class="sec">${J.sessions
      .map(
@@ -24874,7 +24862,7 @@ function topicOverview(u, packed) {
     T = tagsOf(u),
     R = relatedOf(u),
     sub = subjectsOf(u);
-  let h = `<section class="card"><span class="eyebrow">Where this topic sits</span><div class="row">${T.length ? T.map((t) => `<span class="chip wrap">${esc(t.txt)}</span>`).join("") : `<span class="chip">Not in a board syllabus · DeepKids topic</span>`}${sub.length > 1 ? sub.map((s) => `<span class="chip ${subjClass(s)}"><span class="dotc"></span>${SUBJ[s]}</span>`).join("") : ""}</div>
+  let h = `<section class="card"><span class="eyebrow">Where this topic sits</span><div class="row">${T.length ? T.map((t) => `<span class="chip">${esc(t.txt)}</span>`).join("") : `<span class="chip">Not in a board syllabus · DeepKids topic</span>`}${sub.length > 1 ? sub.map((s) => `<span class="chip ${subjClass(s)}"><span class="dotc"></span>${SUBJ[s]}</span>`).join("") : ""}</div>
     ${packed || !summaryOf(u) ? "" : `<span class="eyebrow" style="margin-top:4px">Summary</span><p>${esc(summaryOf(u))}</p>`}</section>`;
   h += bigIdeas(u);
   if (m === "books")

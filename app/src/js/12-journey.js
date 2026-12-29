@@ -97,7 +97,7 @@ function jnyHome(J) {
   return `<section class="sec"><p class="sm muted">${esc(J.about)}</p>
    <div class="jnybar" role="img" aria-label="${n} of ${J.sessions.length} sessions done"><i style="width:${Math.round((n / J.sessions.length) * 100)}%"></i></div>
    <p class="xs muted">${n} of ${J.sessions.length} sessions done</p>
-   ${next ? `<button class="btn" data-act="jnygo" data-k="${J.id}" data-s="${next.id}">${n ? "Continue" : "Start"}: ${esc(next.title)}</button>` : ""}
+   ${next ? `<button class="btn" data-act="jnygo" data-k="${J.id}" data-s="${next.id}">${n ? "Continue" : "Start"}: session ${J.sessions.indexOf(next) + 1}</button>` : ""}
    ${n ? `<button class="btn soft" data-act="jnygo" data-k="${J.id}" data-s="_book">${esc(J.book.title)}</button>` : ""}</section>
    <section class="sec">${J.sessions
      .map(
