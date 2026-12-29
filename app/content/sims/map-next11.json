@@ -1,0 +1,63 @@
+{
+  "sci.gravity.falling": [
+    {
+      "id": "top-speed-fall",
+      "title": "How fast can a falling thing go?",
+      "why": "Drop a skydiver and watch the pull down and the air push grow equal, so the speed stops growing."
+    },
+    {
+      "id": "fall-worlds",
+      "title": "The same drop on four worlds",
+      "why": "Drop the same ball on the Moon, Earth, Mars and Jupiter and compare how long each fall takes."
+    },
+    {
+      "id": "galileo-ramp",
+      "title": "Galileo's ramp: a slowed-down fall",
+      "why": "A ball rolls down a ramp past flags at equal beats, and the growing gaps show it speeds up evenly."
+    },
+    {
+      "id": "dough-dents",
+      "title": "Dents in dough",
+      "why": "Drop a ball from different heights onto dough and compare the dents: twice the speed makes about four times the dent."
+    },
+    {
+      "id": "cube-animals",
+      "title": "Cube animals: why a mouse survives a fall",
+      "why": "Build small and big animals from cubes and see that big ones have less skin for the air to grip for each bit of weight."
+    }
+  ],
+  "sci.sky.sun-moon-stars": [
+    {
+      "id": "near-far-lamp",
+      "title": "Why the Sun and Moon look the same size",
+      "why": "Move a big far lamp until it looks as big as a small near one, as the Sun and Moon do in our sky."
+    }
+  ],
+  "sci.plants.photosynthesis": [
+    {
+      "id": "chloroplast-zoom",
+      "title": "From a leaf cell to one chloroplast",
+      "why": "Zoom from a whole leaf cell into one chloroplast, the tiny green kitchen where sunlight is caught."
+    },
+    {
+      "id": "pond-day",
+      "title": "The pond's day",
+      "why": "Watch the oxygen in a pond rise in sunlight and fall at night, and see why the fish gulp just before dawn."
+    },
+    {
+      "id": "starch-day-night",
+      "title": "Starch in a leaf, day and night",
+      "why": "Test a leaf with iodine at dawn and dusk, with foil and a white patch, to see where starch is made."
+    },
+    {
+      "id": "doors-at-night",
+      "title": "Leaf doors: day and night",
+      "why": "Compare rice, sugarcane and pineapple leaves and when they open their doors to take in carbon dioxide."
+    },
+    {
+      "id": "carbon-trip",
+      "title": "A carbon atom's trip",
+      "why": "Follow one carbon atom from the air into a leaf and a mango, then on to a person, a fire or the soil."
+    }
+  ]
+}
