@@ -18,13 +18,11 @@ const remDue = (e) => e.date === today && !!e.start && toMins(e.start) <= nowMin
 const remTodos = () => (S.todos || []).filter((t) => !t.done && (!t.date || t.date <= today));
 const REMSHOP = ["tomorrow", "week", "next"];
 const remShop = () => REMSHOP.map((r) => [r, shopItems(r).filter((g) => !g.got).length]).filter(([, n]) => n > 0);
-// daily check-ins not yet done today (a plant growing, a multi-day part of a unit), and streams or lens moments that were
-// started and not finished: a nudge to come back to them
+// check-ins not done yet today, and streams or lens moments that were started and not finished: a nudge to come back to them
 const remCheckins = () =>
-  [
-    ...(S.exps || []).filter((e) => !e.closed && e.start <= today && !e.checks.includes(today)),
-    ...ongoingNow(today).filter((e) => !(e.checks || []).includes(today)),
-  ].slice(0, 6);
+  checkIns(today)
+    .filter((e) => !e.done)
+    .slice(0, 6);
 const remStarted = () => startedItems().filter((x) => x.stream);
 const remCount = () =>
   teachDue().length +
@@ -95,15 +93,7 @@ function remView() {
           .map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`)
           .join(""),
       ),
-      block(
-        "check",
-        "Check in today",
-        CK,
-        CK.map(
-          (e) =>
-            `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.name || e.title)}</b><br><span class="xs muted">Look at it and note what changed</span></div><button class="btn sm" data-act="gotab" data-tab="today">Open Today</button></div>`,
-        ).join(""),
-      ),
+      block("check", "Check in today", CK, checkRows(CK)),
       block("going", "Pick up where you left off", ST, ST.map(startedRow).join("")),
       block("todo", "To-dos", T, T.map(tdRow).join("")),
       block(

@@ -101,6 +101,7 @@ function navPush() {
 }
 function navBack() {
   if (!navHist.length) return;
+  document.getElementById("fxChat")?.close(); // IAm's talk, open on top, goes with the step
   if (document.getElementById("fxDlg")?.open) fxClose(); // Back from a unit closes the unit first
   const s = navHist.pop();
   navRestoring = true;
@@ -489,7 +490,7 @@ function renderMain() {
   document.getElementById("snd").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
   document.getElementById("me").innerHTML = meAvatar();
   document.getElementById("hello").innerHTML =
-    `<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
+    `<div class="min0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
   sessionStorage.setItem("dk-tab", tab);
   nav.innerHTML = NAV.map(
     ([k, n]) =>

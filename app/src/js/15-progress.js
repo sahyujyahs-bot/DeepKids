@@ -14,7 +14,7 @@ function boardDoneItems() {
     W = weekSt(),
     last = {};
   S.log.forEach((l) => {
-    if (!last[l.key] || l.date > last[l.key]) last[l.key] = l.date;
+    if (l.kind !== "skipped" && (!last[l.key] || l.date > last[l.key])) last[l.key] = l.date;
   });
   const keys = new Set([
     ...Object.keys(last),
@@ -29,7 +29,7 @@ function boardDoneItems() {
     .forEach((u) => {
       const P = u.c?.p,
         dt = (v) => (typeof v === "string" ? v : "");
-      if (rank[statusOf(u.k)] >= 2)
+      if (u.board !== "unit" && isDone(u.k))
         out.push({
           ty: "les",
           u,
@@ -94,15 +94,15 @@ function unitDoneItems(out) {
     const D = fxSt().done[id] || {},
       P = DATA.units[id].parts || [],
       X = fxStates(id);
-    // a unit marked done whole is one line, on the day it was marked
-    if (typeof D["unit:man"] === "string")
+    // a finished unit is one line, on the day its last main part was done or it was marked
+    if (isDone(u.k))
       out.push({
         ty: "les",
         u,
-        title: "The whole unit, marked as done",
+        title: D["unit:man"] ? "The whole lesson, marked as done" : "The whole lesson, finished",
         sub2: u.title,
         go: "See it",
-        date: D["unit:man"],
+        date: fxFinishedOn(id),
         open: `data-act="chapter" data-k="${esc(u.k)}"`,
       });
     P.forEach((p, i) => {
@@ -357,11 +357,10 @@ function onTrackView() {
         mine = new Set((S.extra || {})[s] || []), // topics the family added themselves are extras, never part of the class's total
         U = all.filter((u) => u.level === S.levels[s] && (S.board !== "combined" || fxReq(u)) && !mine.has(u.k));
       if (!U.length) return "";
-      const isDone = (u) => rank[statusOf(u.k)] >= 2,
-        done = U.filter(isDone).length,
+      const done = U.filter((u) => isDone(u.k)).length,
         exp = Math.round(Y.gone * U.length),
         gap = done - exp,
-        catchUp = U.filter((u) => !isDone(u)).slice(0, Math.max(0, -gap)),
+        catchUp = U.filter((u) => !isDone(u.k)).slice(0, Math.max(0, -gap)),
         // topics done at any level count as extras, whatever level the family chose for the subject
         extras = [
           ...new Map(
@@ -371,14 +370,14 @@ function onTrackView() {
                 .filter((id) => id.split(".")[0] === s)
                 .map((id) => unitBy("unit|" + id)),
             ]
-              .filter((u) => u && u.subj === s && isDone(u) && !U.includes(u))
+              .filter((u) => u && u.subj === s && isDone(u.k) && !U.includes(u))
               .map((u) => [u.k, u]),
           ).values(),
         ];
       const pc = (n) => Math.round((100 * n) / U.length),
         bar = (cls, label, n) =>
           `<div class="trkline ${cls}"><span class="xs">${label}</span><div class="trkbar"><i style="width:${Math.max(pc(n), n ? 3 : 0)}%"></i></div><b class="sm">${n} of ${U.length}</b></div>`;
-      return `<div class="trow2 ${subjClass(s)}"><div class="row" style="justify-content:space-between"><b>${SUBJ[s]} · ${esc(levelSay(s))}</b><span class="trkchip ${gap < 0 ? "behind" : gap > 0 ? "ahead" : "even"}">${gap < 0 ? `${-gap} behind` : gap > 0 ? `${gap} ahead` : "On track"}</span></div>
+      return `<div class="trow2 ${subjClass(s)}"><div class="row between"><b>${SUBJ[s]} · ${esc(levelSay(s))}</b><span class="trkchip ${gap < 0 ? "behind" : gap > 0 ? "ahead" : "even"}">${gap < 0 ? `${-gap} behind` : gap > 0 ? `${gap} ahead` : "On track"}</span></div>
        ${pathCard(s)}
        ${bar("done", `${esc(S.child || "Your child")} has done`, done)}${bar("school", "A school would have done by now", exp)}
        <p class="xs muted">The total is the ${U.length} ${onBoardTrack() ? "topics of this class's syllabus" : "lessons of this level that school boards also teach"}. Topics you add yourself are extras: they are counted below and never change this total.</p>
@@ -394,7 +393,7 @@ function onTrackView() {
 function startedSec() {
   const U = startedItems();
   return U.length
-    ? `<section class="sec"><button class="plain sech foldhead" data-act="startedfold" aria-expanded="${!ui.startedFold}"><h3>Started, to finish</h3><span class="xs muted">${U.length} · ${ui.startedFold ? "Show ▸" : "Hide ▾"}</span></button>${ui.startedFold ? "" : `<div class="col" style="gap:8px">${U.map(startedRow).join("")}</div>`}</section>`
+    ? `<section class="sec"><button class="plain sech foldhead" data-act="startedfold" aria-expanded="${!ui.startedFold}"><h3>Started, to finish</h3><span class="xs muted">${U.length} · ${ui.startedFold ? "Show ▸" : "Hide ▾"}</span></button>${ui.startedFold ? "" : `<div class="col tight">${U.map(startedRow).join("")}</div>`}</section>`
     : "";
 }
 function viewJourneyTabs() {
@@ -572,7 +571,7 @@ function testSection() {
       ? `<p class="xs muted">Tests the ${esc(BOARDN[boardOf(T.board)])} ${esc(lvN(boardOf(T.board), L))} syllabus. Subjects:</p><div class="row">${subs.map((s) => `<button class="chip ${subjClass(s)}" aria-pressed="${!(T.off || []).includes(s)}" data-act="tsub" data-s="${s}">${esc(SUBJ[s])} · ${tChaps(T.board, s, L).length} ch</button>`).join("")}</div>`
       : `<p class="sm err">${boardOf(T.board) === "nios" ? "NIOS has Level A (≈ Class 3) and Level B (≈ Class 5), so pick joining Class 4 or Class 6." : "We don't have that syllabus yet."}</p>`;
   }
-  h += `<div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn accent sm" data-act="tmake" ${G || !subs.length ? "disabled" : ""}>${G ? `Writing ${esc(SUBJ[G.s] || "")} (${G.i} of ${G.n})…` : t ? "Make a new paper" : "Make the question paper"}</button></div>${G ? `<p class="xs muted">This takes about a minute a subject. Keep this open.</p>` : ""}`;
+  h += `<div class="row"><button class="btn accent sm" data-act="tmake" ${G || !subs.length ? "disabled" : ""}>${G ? `Writing ${esc(SUBJ[G.s] || "")} (${G.i} of ${G.n})…` : t ? "Make a new paper" : "Make the question paper"}</button></div>${G ? `<p class="xs muted">This takes about a minute a subject. Keep this open.</p>` : ""}`;
   if (t) {
     const sc = tScore(t),
       fin = tDone(t);
@@ -582,7 +581,7 @@ function testSection() {
         ? `<p class="sm"><b>Score: ${sc.right} / ${sc.n} (${sc.pct}%) · Grade ${sc.grade}</b></p><table class="rtab"><tr><th>Subject</th><th>Marks</th><th>%</th><th>Grade</th><th>Time</th></tr>${sc.R.map((r) => `<tr><td>${esc(SUBJ[r.s])}</td><td>${r.right} / ${r.n}</td><td>${r.pct}%</td><td>${r.grade}</td><td>${r.mins ? r.mins + " min" : "—"}</td></tr>`).join("")}</table>`
         : `<p class="sm">${t.subjects.filter((x) => t.done?.[x.s]).length} of ${t.subjects.length} subjects done. ${esc(S.child || "Your child")} can do one subject at a time.</p>`
     }
-    <div class="row" style="gap:10px;flex-wrap:wrap">${fin ? "" : `<button class="btn green sm" data-act="tstart">${Object.keys(t.ans).length ? "Carry on the test" : "Start the test"}</button>`}<button class="btn soft sm" data-act="tdl" data-d="paper">Question paper</button>${fin ? `<button class="btn soft sm" data-act="tdl" data-d="cert">Score certificate</button><button class="btn soft sm" data-act="tdl" data-d="key">Answer key and marking</button><button class="btn soft sm" data-act="tdl" data-d="sheet">Marked answer sheet</button>` : ""}</div>
+    <div class="row">${fin ? "" : `<button class="btn green sm" data-act="tstart">${Object.keys(t.ans).length ? "Carry on the test" : "Start the test"}</button>`}<button class="btn soft sm" data-act="tdl" data-d="paper">Question paper</button>${fin ? `<button class="btn soft sm" data-act="tdl" data-d="cert">Score certificate</button><button class="btn soft sm" data-act="tdl" data-d="key">Answer key and marking</button><button class="btn soft sm" data-act="tdl" data-d="sheet">Marked answer sheet</button>` : ""}</div>
     ${fin ? "" : `<p class="xs muted">Hand the phone to ${esc(S.child || "your child")}. Answers stay hidden until every subject is finished.</p>`}</div>`;
   }
   return h + `</section>`;
@@ -604,10 +603,10 @@ function examView() {
     un = X.qs.filter((_, i) => t.ans[s + "|" + i] === undefined).length,
     last = E.qi === n - 1,
     prevP = E.qi > 0 ? X.qs[E.qi - 1].passage : "";
-  return `<div class="exq ${subjClass(s)}"><div class="row" style="justify-content:space-between"><span class="eyebrow">${esc(SUBJ[s])} · Question ${E.qi + 1} of ${n}</span><span class="xs muted">${n - un} answered</span></div>
+  return `<div class="exq ${subjClass(s)}"><div class="row between"><span class="eyebrow">${esc(SUBJ[s])} · Question ${E.qi + 1} of ${n}</span><span class="xs muted">${n - un} answered</span></div>
     <div class="exdots">${X.qs.map((_, i) => `<button class="${i === E.qi ? "on" : ""} ${t.ans[s + "|" + i] !== undefined ? "ans" : ""}" data-act="tjump" data-i="${i}" aria-label="Question ${i + 1}"></button>`).join("")}</div>
     ${q.passage ? `<div class="ask exp"><span class="eyebrow">${q.passage === prevP ? "Same passage" : "Read this"}</span>${esc(q.passage)}</div>` : ""}
-    <p class="exqt">${esc(q.q)}</p><div class="col" style="gap:10px">${q.opts.map((o, i) => `<button class="exopt" aria-pressed="${v === i}" data-act="tans" data-i="${i}"><b>${ABCD[i]}</b><span>${esc(o)}</span></button>`).join("")}</div>
+    <p class="exqt">${esc(q.q)}</p><div class="col">${q.opts.map((o, i) => `<button class="exopt" aria-pressed="${v === i}" data-act="tans" data-i="${i}"><b>${ABCD[i]}</b><span>${esc(o)}</span></button>`).join("")}</div>
     <div class="row between mt14"><button class="btn line sm" data-act="tmove" data-d="-1" ${E.qi ? "" : "disabled"}>Back</button>${last ? `<button class="btn green sm" data-act="tfin">${un ? `Finish ${esc(SUBJ[s])} (${un} not answered)` : `Finish ${esc(SUBJ[s])}`}</button>` : `<button class="btn sm" data-act="tmove" data-d="1">${v === undefined ? "Skip" : "Next"}</button>`}</div></div>`;
 }
 const DOCCSS = `body{font:14px/1.5 system-ui,sans-serif;color:#222;max-width:820px;margin:24px auto;padding:0 16px}h1{font-size:22px;margin:0}h2{font-size:17px;margin:24px 0 6px;border-bottom:2px solid #333;padding-bottom:3px}table{border-collapse:collapse;width:100%;margin:6px 0}th,td{border:1px solid #bbb;padding:5px 8px;text-align:left;vertical-align:top}th{background:#f2f2f2}.muted{color:#666}.sm{font-size:12px}ol{padding-left:22px}li{margin:10px 0;break-inside:avoid}.op{display:block;margin:2px 0 2px 6px}.ok{color:#1e7a3c;font-weight:700}.no{color:#b03a2e;font-weight:700}.pass{border-left:3px solid #999;padding:4px 10px;margin:6px 0;background:#f7f7f7}.sig{display:flex;gap:40px;margin-top:40px}.sig div{flex:1;border-top:1px solid #333;padding-top:4px;font-size:12px}.cert{border:6px double #555;padding:28px;text-align:center}.cert h1{font-size:26px}.big{font-size:34px;font-weight:800;margin:6px 0}.tw{overflow-x:auto}@media(max-width:520px){.cert{padding:14px}.big{font-size:26px}th,td{padding:4px 5px;font-size:12.5px}}@media print{body{margin:0}h2{break-after:avoid}}`;
@@ -775,17 +774,17 @@ function bundleSection() {
   const ck = (grp, id, label, sub, dis) =>
     `<label class="zrow ${dis ? "off" : ""}"><input type="checkbox" data-zip="${grp}" value="${esc(id)}" ${Z[grp].has(id) && !dis ? "checked" : ""} ${dis ? "disabled" : ""}><span><b class="sm">${label}</b>${sub ? `<br><span class="xs muted">${sub}</span>` : ""}</span></label>`;
   let h = `<section class="card"><span class="eyebrow">For the school</span><h3 class="heading">Make one folder to send</h3><p class="sm">Tick what to include. DeepKids puts it all in one .zip folder you can save, then send by WhatsApp, email or anything else.</p>
-  <div class="col" style="gap:6px">${ck("docs", "transcript", "Transcript", "Coverage by board and level, chapters, scores, attendance")}${ck("docs", "cert", "Score certificate", fin ? "" : "After the test is finished", !fin)}${ck("docs", "paper", "Question paper", t ? "" : "Make a paper first", !t)}${ck("docs", "key", "Answer key and marking", fin ? "" : "After the test is finished", !fin)}${ck("docs", "sheet", "Marked answer sheet", fin ? "" : "After the test is finished", !fin)}${ck("docs", "work", "Projects and experiments list", "With start and finish dates")}</div>`;
+  <div class="col tight">${ck("docs", "transcript", "Transcript", "Coverage by board and level, chapters, scores, attendance")}${ck("docs", "cert", "Score certificate", fin ? "" : "After the test is finished", !fin)}${ck("docs", "paper", "Question paper", t ? "" : "Make a paper first", !t)}${ck("docs", "key", "Answer key and marking", fin ? "" : "After the test is finished", !fin)}${ck("docs", "sheet", "Marked answer sheet", fin ? "" : "After the test is finished", !fin)}${ck("docs", "work", "Projects and experiments list", "With start and finish dates")}</div>`;
   if (W.length)
-    h += `<details class="mt8"><summary class="link sm pointer">Worksheets with answers · ${Z.ws.size} of ${W.length} ticked</summary><div class="col" style="gap:6px;margin-top:6px"><div class="row"><button class="link xs" data-act="zall" data-g="ws" data-v="1">Tick all</button><button class="link xs" data-act="zall" data-g="ws" data-v="0">Untick all</button></div>${W.map((w) => ck("ws", w.k, esc(w.title), `${esc(chT(w.u))} · ${w.fin ? "finished " + esc(fmt(w.fin)) : w.ans + " of " + w.tot + " answered"}`)).join("")}</div></details>`;
+    h += `<details class="mt8"><summary class="link sm pointer">Worksheets with answers · ${Z.ws.size} of ${W.length} ticked</summary><div class="col tight" style="margin-top:6px"><div class="row"><button class="link xs" data-act="zall" data-g="ws" data-v="1">Tick all</button><button class="link xs" data-act="zall" data-g="ws" data-v="0">Untick all</button></div>${W.map((w) => ck("ws", w.k, esc(w.title), `${esc(chT(w.u))} · ${w.fin ? "finished " + esc(fmt(w.fin)) : w.ans + " of " + w.tot + " answered"}`)).join("")}</div></details>`;
   if (U.length)
-    h += `<details class="mt8"><summary class="link sm pointer">Photos and files · ${[...Z.up].filter((id) => U.some((w) => w.id === id)).length} of ${U.length} ticked</summary><div class="col" style="gap:6px;margin-top:6px"><div class="row"><button class="link xs" data-act="zall" data-g="up" data-v="1">Tick all</button><button class="link xs" data-act="zall" data-g="up" data-v="0">Untick all</button></div>${U.map((w) => ck("up", w.id, esc(w.title || w.name || "Upload"), `${esc(fmt(w.date))}${w.k && unitByK(w.k) ? " · " + esc(chT(unitByK(w.k))) : ""}`)).join("")}</div></details>`;
-  h += `<div class="row" style="gap:10px;flex-wrap:wrap;margin-top:10px"><button class="btn accent sm" data-act="zmake" ${P?.busy ? "disabled" : ""}>${P?.busy ? esc(P.busy) : "Make the folder"}</button></div>`;
+    h += `<details class="mt8"><summary class="link sm pointer">Photos and files · ${[...Z.up].filter((id) => U.some((w) => w.id === id)).length} of ${U.length} ticked</summary><div class="col tight" style="margin-top:6px"><div class="row"><button class="link xs" data-act="zall" data-g="up" data-v="1">Tick all</button><button class="link xs" data-act="zall" data-g="up" data-v="0">Untick all</button></div>${U.map((w) => ck("up", w.id, esc(w.title || w.name || "Upload"), `${esc(fmt(w.date))}${w.k && unitByK(w.k) ? " · " + esc(chT(unitByK(w.k))) : ""}`)).join("")}</div></details>`;
+  h += `<div class="row" style="margin-top:10px"><button class="btn accent sm" data-act="zmake" ${P?.busy ? "disabled" : ""}>${P?.busy ? esc(P.busy) : "Make the folder"}</button></div>`;
   if (P?.blob) {
     const sh = !!(
       navigator.canShare && navigator.canShare({ files: [new File([P.blob], P.name, { type: "application/zip" })] })
     );
-    h += `<div class="pk"><b>${esc(P.name)}</b><p class="xs muted">${P.count} files · ${(P.blob.size / 1048576).toFixed(1)} MB${P.miss ? ` · ${P.miss} photo${P.miss > 1 ? "s" : ""} couldn't be added` : ""}</p><div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn green sm" data-act="zsave">Save the folder</button>${sh ? `<button class="btn soft sm" data-act="zshare">Share…</button>` : ""}<a class="btn soft sm" href="https://wa.me/?text=${encodeURIComponent(zipMsg())}" target="_blank" rel="noopener">WhatsApp</a><a class="btn soft sm" href="mailto:?subject=${encodeURIComponent((S.child || "Student") + " – home education records")}&body=${encodeURIComponent(zipMsg() + "\n\n(The folder is attached.)")}" target="_blank" rel="noopener">Email</a></div><p class="xs muted">${sh ? "Share… sends the folder straight to WhatsApp, email or any app. " : ""}For WhatsApp or email: save the folder first, then attach it from your Downloads.</p></div>`;
+    h += `<div class="pk"><b>${esc(P.name)}</b><p class="xs muted">${P.count} files · ${(P.blob.size / 1048576).toFixed(1)} MB${P.miss ? ` · ${P.miss} photo${P.miss > 1 ? "s" : ""} couldn't be added` : ""}</p><div class="row"><button class="btn green sm" data-act="zsave">Save the folder</button>${sh ? `<button class="btn soft sm" data-act="zshare">Share…</button>` : ""}<a class="btn soft sm" href="https://wa.me/?text=${encodeURIComponent(zipMsg())}" target="_blank" rel="noopener">WhatsApp</a><a class="btn soft sm" href="mailto:?subject=${encodeURIComponent((S.child || "Student") + " – home education records")}&body=${encodeURIComponent(zipMsg() + "\n\n(The folder is attached.)")}" target="_blank" rel="noopener">Email</a></div><p class="xs muted">${sh ? "Share… sends the folder straight to WhatsApp, email or any app. " : ""}For WhatsApp or email: save the folder first, then attach it from your Downloads.</p></div>`;
   }
   return h + `</section>`;
 }
@@ -861,31 +860,6 @@ async function zipBuild() {
   }
   render();
 }
-async function zipSave() {
-  const P = ui.zip;
-  if (!P?.blob) return;
-  try {
-    const dl = await window.claude?.use?.("downloads");
-    if (dl) {
-      await dl.save({ filename: P.name, data: P.blob });
-      toast("Saved");
-      return;
-    }
-  } catch (e) {
-    if (e?.code === "declined") return;
-  }
-  try {
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(P.blob);
-    a.download = P.name;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    toast("Saved");
-  } catch (e) {
-    toast("Couldn't save here");
-  }
-}
 async function zipShare() {
   const P = ui.zip;
   if (!P?.blob) return;
@@ -914,12 +888,7 @@ function tdlDoc(d) {
 const UPK = ["worksheet", "drawing", "notebook", "experiment", "craft", "outing", "reading", "certificate", "other"];
 async function shrink(f, max = 900) {
   try {
-    const b = await createImageBitmap(f),
-      s = Math.min(1, max / Math.max(b.width, b.height)),
-      c = document.createElement("canvas");
-    c.width = Math.round(b.width * s);
-    c.height = Math.round(b.height * s);
-    c.getContext("2d").drawImage(b, 0, 0, c.width, c.height);
+    const c = await smallCanvas(f, max);
     return await new Promise((r) => c.toBlob(r, "image/jpeg", 0.8));
   } catch (e) {
     return null;
@@ -1182,13 +1151,19 @@ function trackData() {
     day(k.slice(0, j)).did.push({ t: "ev", title: e?.title || "Class", r });
   });
   exploreDone().forEach((x) => x.date && day(x.date).did.push({ t: "explore", x }));
-  (S.exps || []).forEach((e) => (e.checks || []).forEach((d) => day(d).did.push({ t: "check", title: e.title })));
+  S.exps.forEach((e) => e.checks.forEach((d) => day(d).did.push({ t: "check", title: e.title })));
+  Object.entries(S.fxck || {}).forEach(([k, v]) => {
+    const R = v?.length && runOf(k.slice(0, -11));
+    if (R) day(k.slice(-10)).did.push({ t: "check", title: R.name });
+  });
   lifeSt().forEach((m) => {
     day(m.date).l += +m.mins || 0;
     day(m.date).did.push({ t: "life", title: m.title, m });
   });
   return D;
 }
+// a day of learning: some time was spent, or something was done and not only skipped
+const learnt = (x) => dTot(x) > 0 || x.did.some((y) => !y.sk && (y.t !== "ev" || y.r.went));
 const dTot = (x) =>
   Object.values(x.m).reduce((a, b) => a + b, 0) + Object.values(x.e).reduce((a, b) => a + b, 0) + (x.l || 0);
 /* one line of the day's log, by what was done; ch is the chapter name */
@@ -1248,13 +1223,13 @@ function trackView() {
       .filter((d) => d <= today)
       .sort()
       .reverse(),
-    study = ds.filter((d) => dTot(T[d]) > 0 || T[d].did.some((x) => x.t === "lesson"));
+    study = ds.filter((d) => learnt(T[d]));
   const all = study.reduce((a, d) => a + dTot(T[d]), 0),
     wk = study.filter((d) => d > addDays(today, -7)).reduce((a, d) => a + dTot(T[d]), 0),
     F = fxSt(),
     fin =
-      Object.keys(S.progress || {}).filter((k) => rank[statusOf(k)] >= 2).length +
-      Object.keys({ ...F.done, ...F.time }).filter((id) => rank[statusOf("unit|" + id)] >= 2).length;
+      Object.keys(S.progress || {}).filter((k) => isDone(k)).length +
+      Object.keys({ ...F.done, ...F.time }).filter((id) => isDone("unit|" + id)).length;
   let h = `<div class="tiles"><div class="tile"><b>${hmin(all)}</b><span>studied in all</span></div><div class="tile"><b>${study.length}</b><span>study days</span></div><div class="tile"><b>${hmin(study.length ? all / study.length : 0)}</b><span>a study day, on average</span></div><div class="tile"><b>${hmin(wk)}</b><span>in the last 7 days</span></div><div class="tile"><b>${fin}</b><span>topics finished</span></div></div>`;
   h += trackPeriod(T);
   return h;
@@ -1312,7 +1287,7 @@ function trackPeriod(T) {
    ${P === "day" ? "" : trackChart(T, days)}
    ${
      Object.keys(by).length
-       ? `<div class="col" style="gap:8px">${SUBJ_KEYS.filter((s) => by[s])
+       ? `<div class="col tight">${SUBJ_KEYS.filter((s) => by[s])
            .map(
              (s) =>
                `<div class="hbar"><span class="sm"><b>${esc(SUBJ[s])}</b> · ${hmin(by[s])}</span><div class="hb"><i style="width:${(by[s] / mx) * 100}%;background:${CHC[s]}"></i></div></div>`,
@@ -1444,10 +1419,9 @@ function chScore(u) {
     score = w ? Math.round((parts.reduce((a, p) => a + p[0] * p[1], 0) / w) * 100) : null;
   // marked done by the parent, without going through it here: the day they did that
   const hand =
-    cov < 1 &&
-    (u.board === "unit" ? fxSt().done[u.c.unit]?.["unit:man"] : rank[statusOf(k)] >= 2 && S.progress[k].updated);
+    cov < 1 && (u.board === "unit" ? fxSt().done[u.c.unit]?.["unit:man"] : isDone(k) && S.progress[k].updated);
   const last = S.log
-    .filter((l) => l.key === k)
+    .filter((l) => l.key === k && l.kind !== "skipped")
     .map((l) => l.date)
     .sort();
   return {
@@ -1460,7 +1434,7 @@ function chScore(u) {
     prac,
     score,
     grade: score == null ? "" : GRADE(score),
-    fin: rank[statusOf(k)] >= 2 || partsDone(k) >= sessionsFor(u),
+    fin: isDone(k),
     from: last[0] || hand,
     to: last[last.length - 1] || hand,
   };
@@ -1480,14 +1454,14 @@ function schoolData() {
       .map((id) => unitBy("unit|" + id)),
     studied = [
       ...Object.keys(S.progress || {})
-        .filter((k) => done(k) > 0 || rank[statusOf(k)] >= 2)
+        .filter((k) => done(k) > 0 || isDone(k))
         .map(unitByK),
       ...fxStarted,
     ].filter((u) => u && u.board !== "gen"),
     sc = studied.map(chScore),
     T = trackData(),
     ds = Object.keys(T)
-      .filter((d) => dTot(T[d]) > 0 || T[d].did.some((x) => x.t === "lesson"))
+      .filter((d) => learnt(T[d]))
       .sort();
   const finK = new Set(sc.filter((x) => x.fin).map((x) => x.u.k)),
     stK = new Set(sc.map((x) => x.u.k)),
@@ -1564,7 +1538,7 @@ function schoolView() {
     f = (k, l, type = "text", ph = "") =>
       `<div class="field"><label for="sch-${k}">${l}</label><input class="inp" id="sch-${k}" type="${type}" data-sch="${k}" value="${esc(I[k] || "")}" placeholder="${esc(ph)}"></div>`;
   let h = `<p class="sm muted">A full record of what ${esc(S.child || "your child")} has covered at home, by board and level, with scores. Download it as a transcript for the new school.</p>
-  <div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn accent sm" data-act="tsave">Download transcript</button><button class="btn soft sm" data-act="tprint">Print or save as PDF</button></div>
+  <div class="row"><button class="btn accent sm" data-act="tsave">Download transcript</button><button class="btn soft sm" data-act="tprint">Print or save as PDF</button></div>
   <details class="card"><summary><b>Details for the school</b> <span class="xs muted">· optional</span></summary><div class="fgrid" style="margin-top:10px">${f("dob", "Date of birth", "date")}${f("to", "School applying to", "text", "e.g. Kendriya Vidyalaya, Indiranagar")}${f("cls", "Class applying for", "text", "e.g. Class 4")}${f("contact", "Parent phone or email")}</div><div class="field"><label for="sch-note">A note for the school</label><textarea class="inp" id="sch-note" data-sch="note" rows="3" placeholder="How you homeschool, strengths, anything they should know">${esc(I.note || "")}</textarea></div></details>`;
   h += testSection();
   h += `<div class="tiles"><div class="tile"><b>${D.ds.length}</b><span>study days${D.from ? ` since ${esc(fmt(D.from))}` : ""}</span></div><div class="tile"><b>${hmin(D.mins)}</b><span>of study</span></div><div class="tile"><b>${D.subs.reduce((a, x) => a + x.L.filter((c) => c.fin).length, 0)}</b><span>chapters finished</span></div><div class="tile"><b>${D.ws}</b><span>worksheets finished</span></div></div>`;
@@ -1632,11 +1606,11 @@ function transcriptDoc() {
   ${lifeTranscript()}${exploreTranscript()}${quizTranscript()}${testTranscript()}<h2>How scores are worked out</h2><p class="sm">${SCORE_NOTE}</p><p class="sm">Study time is measured while lessons are open in the app; days without timing use the planned lesson length and are included in totals.</p>
   <h2>Declaration</h2><p class="sm">I confirm that this record reflects my child's home learning.</p><div class="sig"><div>Parent / guardian signature</div><div>Date</div></div></body></html>`;
 }
-async function saveDoc(html, name) {
+async function saveDoc(data, name) {
   try {
     const dl = await window.claude?.use?.("downloads");
     if (dl) {
-      await dl.save({ filename: name, data: html });
+      await dl.save({ filename: name, data });
       toast("Saved");
       return;
     }
@@ -1645,14 +1619,14 @@ async function saveDoc(html, name) {
   }
   try {
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([html], { type: "text/html" }));
+    a.href = URL.createObjectURL(data instanceof Blob ? data : new Blob([data], { type: "text/html" }));
     a.download = name;
     document.body.appendChild(a);
     a.click();
     a.remove();
     toast("Saved");
   } catch (e) {
-    toast("Couldn't save here. Try Print instead.");
+    toast("Couldn't save here");
   }
 }
 function printDoc(html) {
@@ -1755,7 +1729,7 @@ function folderBody(F, flat) {
 function folderView() {
   setSheetTitle("Work folder");
   const F = folderData();
-  return `<p class="sm muted">Every worksheet with your child's answers, every quiz, and every project with its dates. Read it here any time, or save a copy.</p><div class="row" style="gap:10px;flex-wrap:wrap"><button class="btn accent sm" data-act="fsave" ${F.length ? "" : "disabled"}>Save a copy (.html)</button><button class="btn soft sm" data-act="fprint" ${F.length ? "" : "disabled"}>Print or save as PDF</button></div>${folderBody(F, false)}`;
+  return `<p class="sm muted">Every worksheet with your child's answers, every quiz, and every project with its dates. Read it here any time, or save a copy.</p><div class="row"><button class="btn accent sm" data-act="fsave" ${F.length ? "" : "disabled"}>Save a copy (.html)</button><button class="btn soft sm" data-act="fprint" ${F.length ? "" : "disabled"}>Print or save as PDF</button></div>${folderBody(F, false)}`;
 }
 function folderDoc(F0) {
   const F = F0 || folderData(),
@@ -1844,7 +1818,7 @@ function learnView() {
       L.length
         ? `<p class="xs"><b>${title}</b></p>${L.map(
             (p) =>
-              `<div class="taskrow ${prepGot(p) ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-pressed="${prepGot(p)}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b style="font-weight:700">${esc(p.task.replace(/^(Gather|Get): /, ""))}</b><p class="xs muted">${esc(p.where || "")}</p></div></div>`,
+              `<div class="taskrow ${prepGot(p) ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-pressed="${prepGot(p)}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b class="bold">${esc(p.task.replace(/^(Gather|Get): /, ""))}</b><p class="xs muted">${esc(p.where || "")}</p></div></div>`,
           ).join("")}`
         : "",
     day = (d, name) => {
@@ -1861,7 +1835,7 @@ function learnView() {
                   ? DATA.prepgen.guide[l.u.subj]
                   : summaryOf(l.u)),
             mine = items.filter((p) => p.u.k === l.u.k);
-          return `<section class="card ${subjClass(l.s)}"><div class="row" style="gap:8px">${sblob(l.s, "happy", "", 'width="32" height="32"')}<b class="heading">${esc(l.u.title)}</b></div>${guide ? `<p class="sm">${esc(guide)}</p>` : ""}${group(
+          return `<section class="card ${subjClass(l.s)}"><div class="row tight">${sblob(l.s, "happy", "", 'width="32" height="32"')}<b class="heading">${esc(l.u.title)}</b></div>${guide ? `<p class="sm">${esc(guide)}</p>` : ""}${group(
             "Read",
             mine.filter((p) => LEARNK.has(p.kind)),
           )}${group(
@@ -1886,19 +1860,22 @@ function photoBtn(k, label) {
 function workOf(k) {
   return (S.work || []).filter((w) => !k || w.k === k);
 }
-// parts done and parts in all, for a chapter or unit; a DeepKids-track unit counts every part done, in any order
+// parts done and parts in all, for a chapter or unit; a DeepKids-track unit counts its Required and Recommended parts, the
+// ones that finish it
 function unitParts(u) {
   if (u.k.startsWith("unit|")) {
-    const X = fxStates(u.k.slice(5));
-    return [X.filter((x) => x === "done").length, X.length];
+    const n = fxCoreOf(fxParts(u)).length;
+    return [isDone(u.k) ? n : Math.round(fxCover(u) * n), n];
   }
   const n = sessionsFor(u);
-  return [rank[statusOf(u.k)] >= 2 ? n : Math.min(done(u.k), n), n];
+  return [isDone(u.k) ? n : Math.min(done(u.k), n), n];
 }
 // the exact share, to one decimal place: 5 of 412 parts is 1.2%
 const pctTxt = (p) => (Math.round(p * 1000) / 10).toString() + "%";
+// the lessons of the child's level in a subject, in the order of the plan
 function subjStats(s) {
-  const us = collate(s).board,
+  const lev = new Set(levelUnits(s, levelOf(s))),
+    us = plannedUnits(s).filter((u) => lev.has(u)),
     P = us.map(unitParts),
     tot = P.reduce((a, x) => a + x[1], 0),
     dn = P.reduce((a, x) => a + x[0], 0);
@@ -1907,9 +1884,7 @@ function subjStats(s) {
     pct: tot ? dn / tot : 0,
     parts: dn,
     allParts: tot,
-    sessions: dn,
-    total: tot,
-    completed: us.filter((u) => rank[statusOf(u.k)] >= 2).length,
+    completed: us.filter((u) => isDone(u.k)).length,
     learning: us.filter((u) => statusOf(u.k) === "learning").length,
   };
 }
@@ -1943,10 +1918,11 @@ function jsubView() {
     x = subjStats(s);
   setSheetTitle(SUBJ[s] + " journey");
   const kid = esc(S.child || "Your child");
-  const logs = S.log.filter((l) => l.subj === s),
+  const logs = S.log.filter((l) => l.subj === s && l.kind !== "skipped"),
+    word = onBoardTrack() ? "chapters" : "lessons",
     Qs = quotes((u) => u.subj === s),
     W = workOf().filter((w) => unitBy(w.k)?.subj === s);
-  let h = `<section class="chero ${subjClass(s)}" style="min-height:140px"><span class="eyebrow">${esc(levelSay(s))}</span><h1>${pctTxt(x.pct)} of this level</h1><p>${x.completed} chapters finished · ${x.learning} started · ${x.parts} of ${x.allParts} parts done${logs.length ? ` · last on ${fmt(logs[0].date)}` : ""}</p>${sblob(s, "happy", "mascot sway")}</section>`;
+  let h = `<section class="chero ${subjClass(s)}" style="min-height:140px"><span class="eyebrow">${esc(levelSay(s))}</span><h1>${pctTxt(x.pct)} of this level</h1><p>${x.completed} of ${x.us.length} ${word} finished · ${x.learning} started · ${x.parts} of ${x.allParts} parts done${logs.length ? ` · last on ${fmt(logs[0].date)}` : ""}</p>${sblob(s, "happy", "mascot sway")}</section>`;
   h += `<section class="card"><h3 class="heading">How well</h3>${(() => {
     let ans = 0,
       tot = 0,
@@ -1959,9 +1935,10 @@ function jsubView() {
       if (w) {
         ans += w.ans;
         tot += w.tot;
-        mq += w.mq;
-        mr += w.mr;
       }
+      const c = chScore(u);
+      mq += c.n;
+      mr += c.r;
       if (u.c?.x) {
         const ts = chapterTasks(u);
         tt += ts.length;
@@ -1969,11 +1946,12 @@ function jsubView() {
       }
     });
     return `<div class="stack3">${[
-      [tot ? `${ans}/${tot}` : "–", "worksheet answers"],
-      [mq ? Math.round((mr / mq) * 100) + "%" : "–", "multiple-choice right"],
-      [tt ? `${tk}/${tt}` : "–", "tasks done"],
+      [mq ? Math.round((mr / mq) * 100) + "%" : "–", mq ? `right, of ${mq} answers` : "answers right"],
+      tot && [`${ans}/${tot}`, "worksheet answers"],
+      tt && [`${tk}/${tt}`, "tasks done"],
       [Qs.length, "big-question answers"],
     ]
+      .filter(Boolean)
       .map(([n, l]) => `<div class="rcardj"><b class="num">${n}</b><span class="xs muted">${l}</span></div>`)
       .join("")}</div>`;
   })()}</section>`;
@@ -1988,19 +1966,28 @@ function jsubView() {
   const fr = [...new Set(logs.filter((l) => l.kind === "free").map((l) => l.title))];
   if (fr.length)
     h += `<section class="card"><h3 class="heading">Learned beyond the syllabus</h3><div class="row">${fr.map((t) => `<span class="chip">${esc(t)}</span>`).join("")}</div></section>`;
-  h += `<section class="sec"><div class="sech"><h3>Every topic</h3><span class="xs muted">tap for details</span></div><div class="col" style="gap:8px">${x.us
-    .map((u) => {
+  h += `<section class="sec"><div class="sech"><h3>Every ${onBoardTrack() ? "chapter" : "lesson"}</h3><span class="xs muted">tap for details</span></div><div class="col tight">${x.us
+    .map((u, i) => {
       const cs = statusOf(u.k),
-        ul = S.log.filter((l) => l.key === u.k),
+        ul = logs.filter((l) => l.key === u.k),
         w = wsStats(u),
         ts = u.c?.x ? chapterTasks(u) : null,
         open = ui.jopen === u.k;
-      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${/^\d+$/.test(u.n) ? u.n : esc(u.n)}</span><span style="min-width:0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board] || "DeepKids"} · ${lvlOf(u)}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Lesson days</span><b>${Math.min(done(u.k), sessionsFor(u))} of ${sessionsFor(u)}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${upGrid(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
+      return `<div class="topic ${subjClass(u.subj)}"><button class="plain trow" data-act="jopen" data-k="${u.k}"><span class="no">${u.board === "unit" ? i + 1 : esc(u.n)}</span><span class="min0"><b>${esc(u.title)}</b><br><span class="xs muted">${BOARDS[u.board] || "DeepKids"} · ${lvlOf(u)}</span></span>${pillS(cs)}</button>${open ? `<div class="tdet"><div class="kv"><span>Parts done</span><b>${unitParts(u).join(" of ")}</b><span>Started</span><b>${ul.length ? fmt(ul[ul.length - 1].date) : "Not yet"}</b><span>Last session</span><b>${ul.length ? fmt(ul[0].date) : "–"}</b>${ts ? `<span>Tasks</span><b>${ts.filter((a) => taskDone(u.k, a[0])).length} of ${ts.length}</b>` : ""}${w ? `<span>Worksheet</span><b>${w.ans} of ${w.tot} answered${w.mq ? `, ${w.mr}/${w.mq} choices right` : ""}</b>` : ""}</div>${upGrid(workOf(u.k))}<div class="row"><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Open chapter</button>${photoBtn(u.k)}</div></div>` : ""}</div>`;
     })
     .join("")}</div></section>`;
-  const c = collate(s);
-  h += `<section class="sec"><div class="sech"><h3>Learning path</h3></div>${[...new Set(c.board.map((u) => u.book))]
-    .map((b) => `<p class="eyebrow">${esc(b)}</p>${pathMap(c.board.filter((u) => u.book === b))}`)
+  // the path: a board's books whole; a DeepKids level is long, so from the last lesson finished to the next ten
+  const next = x.us.findIndex((u) => !isDone(u.k)),
+    from = onBoardTrack() ? 0 : Math.max(0, next - 2),
+    path = x.us.slice(from, onBoardTrack() ? undefined : from + 12);
+  h += `<section class="sec"><div class="sech"><h3>Learning path</h3></div>${[...new Set(path.map((u) => u.book))]
+    .map(
+      (b) =>
+        `<p class="eyebrow">${esc(b)}</p>${pathMap(
+          path.filter((u) => u.book === b),
+          from,
+        )}`,
+    )
     .join("")}</section>`;
   return h;
 }
@@ -2011,19 +1998,19 @@ const ring = (p, col) =>
    or the whole subject when the plan is a board's chapters. */
 function skyGroups() {
   const finished = [...Object.keys(S.progress), ...Object.keys(fxSt().done).map((id) => "unit|" + id)]
-      .filter((k) => rank[statusOf(k)] >= 2)
+      .filter((k) => isDone(k))
       .map(unitByK)
       .filter(Boolean),
     G = {};
   S.subjects.forEach((s) => {
-    const plan = plannedAt(s, S.levels[s]),
+    const plan = levelUnits(s, levelOf(s)),
       byArea = plan.some((u) => u.board === "unit"),
       L = new Map([...plan, ...finished.filter((u) => u.subj === s)].map((u) => [u.k, u]));
     L.forEach((u) => {
       const topic = DATA.units?.[u.board === "unit" ? u.c.unit : u.c?.units?.[0]?.id]?.topic,
         name = (byArea && topic && areaOf(s, topic)) || SUBJ[s];
       (G[name] = G[name] || { name, L: [], D: [] }).L.push(u);
-      if (rank[statusOf(u.k)] >= 2) G[name].D.push(u);
+      if (isDone(u.k)) G[name].D.push(u);
     });
   });
   return Object.values(G);
@@ -2112,7 +2099,7 @@ function skyView() {
   const g = skyGroups().find((x) => x.name === ui.sheet.g);
   setSheetTitle(ui.sheet.g);
   if (!g) return `<p class="note">Nothing here yet.</p>`;
-  return `<p class="sm muted">${g.D.length} of ${g.L.length} finished. Tap one to open it.</p><div class="col" style="gap:8px">${[
+  return `<p class="sm muted">${g.D.length} of ${g.L.length} finished. Tap one to open it.</p><div class="col tight">${[
     ...g.D,
     ...g.L.filter((u) => !g.D.includes(u)),
   ]
@@ -2127,7 +2114,7 @@ function overviewView() {
     G = skyGroups(),
     lit = G.reduce((n, g) => n + g.D.length, 0),
     T = trackData(),
-    days = Object.keys(T).filter((d) => d <= today && (dTot(T[d]) > 0 || T[d].did.length)),
+    days = Object.keys(T).filter((d) => d <= today && learnt(T[d])),
     week = days.filter((d) => d > addDays(today, -7)).reduce((n, d) => n + dTot(T[d]), 0),
     made = doneItems().filter((x) => ["make", "proj", "exp", "act"].includes(x.ty)).length,
     // to look at again: a question whose last answer was wrong
@@ -2137,7 +2124,7 @@ function overviewView() {
     fig = (n, name) => `<div><b>${n}</b><span class="xs muted">${name}</span></div>`,
     list = (title, L, row) =>
       L.length
-        ? `<section class="sec"><h2>${title}</h2><div class="col" style="gap:8px">${L.slice(0, 3).map(row).join("")}</div></section>`
+        ? `<section class="sec"><h2>${title}</h2><div class="col tight">${L.slice(0, 3).map(row).join("")}</div></section>`
         : "",
     menu = (attrs, art, name, line) =>
       `<button class="menurow" ${attrs}>${art}<span><b>${name}</b><br><span class="xs muted">${line}</span></span>${icon("next")}</button>`,
@@ -2175,8 +2162,7 @@ Object.assign(ACT, {
   catchup(b, e, a, k) {
     const s = b.dataset.s,
       ks = b.dataset.ks.split("~");
-    stepEnd(s);
-    S.next = { ...(S.next || {}), [s]: [...ks, ...((S.next || {})[s] || []).filter((x) => !ks.includes(x))] };
+    qFront(s, ks);
     sfx("ok");
     toast(ks.length > 1 ? `${ks.length} topics moved to the front of ${SUBJ[s]}` : "That's up next");
     commit();
@@ -2310,7 +2296,7 @@ Object.assign(ACT, {
     zipBuild();
   },
   zsave(b, e, a, k) {
-    zipSave();
+    if (ui.zip?.blob) saveDoc(ui.zip.blob, ui.zip.name);
   },
   zshare(b, e, a, k) {
     zipShare();

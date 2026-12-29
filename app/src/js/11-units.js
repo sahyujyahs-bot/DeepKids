@@ -1617,7 +1617,7 @@ function fxShowSection(si, ci) {
       si,
       FXCARDS.map(
         (c, i) =>
-          `<section class="fxc${F.done[u.id]?.[c.key] ? " isdone" : ""}" data-i="${i}" data-key="${esc(c.key)}">${`<div class="fxch"><span class="fxmeta">${c.label || (last > 0 ? `${i + 1} of ${last + 1}` : "")}</span><button data-fx="save" aria-label="Save this card" aria-pressed="${!!F.saved[u.id]?.[c.key]}">${F.saved[u.id]?.[c.key] ? "❤️" : "🤍"}</button><button data-fx="read" aria-label="Read this card aloud">🔊</button></div>`}${c.html.replace(/<span class="fxeb">([^<]*)<\/span>/, (m, t) => (same(t) ? "" : m))}${i === last ? fxDoneRow(u, s) : ""}</section>`,
+          `<section class="fxc${F.done[u.id]?.[c.key] ? " isdone" : ""}" data-i="${i}" data-key="${esc(c.key)}">${`<div class="fxch"><span class="fxmeta">${c.label || (last > 0 ? `${i + 1} of ${last + 1}` : "")}</span><button data-fx="save" aria-label="Save this card" aria-pressed="${!!F.saved[u.id]?.[c.key]}">${F.saved[u.id]?.[c.key] ? "❤️" : "🤍"}</button><button data-fx="read" aria-label="Read this card aloud">🔊</button></div>`}${c.html.replace(/<span class="fxeb">([^<]*)<\/span>/, (m, t) => (same(t) ? "" : m))}${i ? "" : runCard(u.id + "|" + s.id)}${i === last ? fxDoneRow(u, s) : ""}</section>`,
       ).join(""),
     ),
     page = d.querySelector(".fxpage"),
@@ -1661,12 +1661,7 @@ function fxGo(si, ci) {
     u = FXU,
     s = FXALL?.sections?.[si];
   if (u && s) {
-    const p = (DATA.units?.[u.id]?.parts || []).find((q) => q[0] === s.id),
-      D = (fxSt().done[u.id] = fxSt().done[u.id] || {});
-    if (p && (p[5] || 1) > 1 && !D["start:" + p[0]]) {
-      D["start:" + p[0]] = today;
-      save();
-    }
+    const D = (fxSt().done[u.id] = fxSt().done[u.id] || {});
     fxStamp(u.id);
     if (!D["open:" + s.id]) {
       D["open:" + s.id] = today;
@@ -2051,10 +2046,9 @@ const FXACT = {
     fxOpen(b.dataset.u);
   },
   unitdone(b, { u, F }) {
-    const D = (F.done[u.id] = F.done[u.id] || {});
-    if (D["unit:man"]) delete D["unit:man"];
+    if (F.done[u.id]?.["unit:man"]) delete F.done[u.id]["unit:man"];
     else {
-      D["unit:man"] = today;
+      unitMarked(u.id);
       smallWin();
       toast("Marked as done");
     }
@@ -2404,7 +2398,6 @@ async function fxOpenExperiment(uid) {
     ids = (u?.experiments || []).map((e) => e.id);
   await fxOpen(uid, false, "", "", FXALL?.sections?.find?.((x) => ids.includes(x.id))?.id);
 }
-const fxDaysSince = (d) => Math.round((parse(today) - parse(d)) / 864e5);
 function fxPS(id, p) {
   const F = fxSt(),
     D = F.done[id] || {},
@@ -2417,15 +2410,9 @@ function fxPS(id, p) {
     // things to do with the hands only when the family says so; answers count for a quiz or worksheet
     stayed = !FXDO.includes(p[2]) && T >= (p[3] || 1) * 60,
     reached = stayed || (FXANS.includes(p[2]) && p[4] > 0 && ok);
-  if (reached && ok) {
-    if ((p[5] || 1) > 1) {
-      const s0 = D["start:" + p[0]];
-      if (!s0 || fxDaysSince(s0) < p[5] - 1) return "going";
-    }
-    return "done";
-  }
+  if (reached && ok) return "done";
   if (reached) return "pending";
-  if (T > 0 || a > 0 || D["open:" + p[0]]) return "going";
+  if (T > 0 || a > 0 || D["open:" + p[0]] || running(id + "|" + p[0])) return "going";
   return "none";
 }
 function fxStates(id) {
@@ -2434,7 +2421,9 @@ function fxStates(id) {
 function fxStatesOf(id) {
   const I = DATA.units?.[id] || {},
     P = I.parts || [],
-    S0 = P.map((p) => fxPS(id, p)),
+    F = fxSt();
+  if (!F.done[id] && !F.time[id]) return P.map(() => "none"); // never opened, as most are
+  const S0 = P.map((p) => fxPS(id, p)),
     sp = fxCoreOf(P).map((p) => p[0]),
     pos = (x) => sp.indexOf(x),
     last = Math.max(-1, ...sp.map((x, j) => (S0[P.findIndex((p) => p[0] === x)] === "done" ? j : -1)));
@@ -2444,6 +2433,12 @@ function fxStatesOf(id) {
 function fxUnitSt(k) {
   return drawnOnce("fxu|" + k, () => fxUnitStOf(k));
 }
+// the units with a session ticked on Today: begun, even when none of their parts was opened here
+const unitsTicked = () =>
+  drawnOnce(
+    "ticked",
+    () => new Set(S.log.filter((l) => l.kind !== "skipped" && l.key?.startsWith("unit|")).map((l) => l.key)),
+  );
 function fxUnitStOf(k) {
   const id = k.slice(5),
     I = DATA.units?.[id];
@@ -2455,22 +2450,41 @@ function fxUnitStOf(k) {
   // one goes to the refresher
   const core = P.map((p, i) => [p, X[i]]).filter(([p]) => sp.has(p[0]));
   if (fxSt().done[id]?.["unit:man"] || (core.length && core.every(([, x]) => x === "done"))) return "completed";
-  return X.some((x) => x !== "none") || Object.keys(fxSt().done[id] || {}).some((d) => d.startsWith("open:"))
+  return X.some((x) => x !== "none") ||
+    Object.keys(fxSt().done[id] || {}).some((d) => d.startsWith("open:")) ||
+    unitsTicked().has(k)
     ? "learning"
     : "none";
 }
-// the day a unit was finished: when the family marked it, or the last day a part of it was done
+// the day a unit was finished: when the family marked it, or the day the last of its main parts was done
 function fxFinishedOn(id) {
   const D = fxSt().done[id] || {};
   return (
     D["unit:man"] ||
-    Object.keys(D)
-      .filter((k) => k.startsWith("at:"))
-      .map((k) => D[k])
+    fxCoreOf(DATA.units[id].parts || [])
+      .map((p) => D["at:" + p[0]] || "")
       .sort()
       .at(-1) ||
     ""
   );
+}
+// the family (or IAm, or its last day) says a part is done, or takes that back
+function partMark(id, part, on = true, date = today) {
+  const D = (fxSt().done[id] = fxSt().done[id] || {}),
+    game = "game:" + id + "|" + part;
+  ["man:", "sec:"].forEach((k) => (on ? (D[k + part] = 1) : delete D[k + part]));
+  if (on) {
+    // a game played counts on Today too: that game is not offered again
+    if (DATA.units?.[id]?.games?.some((g) => g.id === part)) triedSt().done[game] = date;
+    fxStamp(id, date);
+  } else {
+    delete D["at:" + part];
+    delete triedSt().done[game];
+  }
+}
+// the family says the whole unit is done, without going through its parts here
+function unitMarked(id) {
+  (fxSt().done[id] = fxSt().done[id] || {})["unit:man"] = today;
 }
 // Today ticks a unit's lesson done when its day's parts are all done, or the day's time is used up, whichever comes first
 function fxLogSession(id) {
@@ -2487,7 +2501,7 @@ function fxLogSession(id) {
   save();
 }
 // Dates every part that is now done; a part done just now also adds its linked units to the plan
-function fxStamp(id) {
+function fxStamp(id, date = today) {
   const F = fxSt(),
     D = F.done[id] || {}, // kept only once there is something in it: History asks this of every unit
     parts = DATA.units?.[id]?.parts || [],
@@ -2496,7 +2510,7 @@ function fxStamp(id) {
     added = 0;
   parts.forEach((p) => {
     if (!D["at:" + p[0]] && fxPS(id, p) === "done") {
-      D["at:" + p[0]] = today;
+      D["at:" + p[0]] = date;
       F.done[id] = D;
       changed = 1;
     }
@@ -2534,27 +2548,6 @@ const FXWT = {
   games: "game",
   challenges: "act",
 };
-function fxTrack(rungs, s, l) {
-  const U = (id) => unitBy("unit|" + id),
-    req = [],
-    more = [],
-    over = [];
-  rungs.forEach((r) => {
-    const L = (r.c?.units || [])
-      .map((x) => x.id)
-      .filter((id) => DATA.units?.[id])
-      .sort((a, b) => (DATA.units[a].order || 0) - (DATA.units[b].order || 0));
-    if (!L.length) {
-      over.push(r);
-      return;
-    }
-    L.forEach((id) => {
-      const u = U(id);
-      if (u) (DATA.units[id].req ? req : more).push(u);
-    });
-  });
-  return [...req, ...over, ...more];
-}
 const fxReq = (u) => u?.board !== "unit" || !!DATA.units?.[u.c?.unit]?.req;
 /* one sprint week each quarter: weeks 12, 25 and 38 from the start; only board-required lessons are planned that week */
 function fxSprint(date) {
@@ -2568,45 +2561,6 @@ function fxTake(queue, date) {
   }
   return queue.shift();
 }
-/* ongoing multi-day experiments and projects from units: today's check-in and its minutes */
-// everything with a check-in today: a unit's multi-day part, and a thing to make that takes days
-const ongoingNow = (date) => [...fxOngoing(date), ...strmOngoing(date)];
-function fxOngoing(date) {
-  const out = [];
-  Object.keys(DATA.units || {}).forEach((id) => {
-    const D = fxSt().done[id] || {};
-    (DATA.units[id].parts || []).forEach((p) => {
-      if ((p[5] || 1) < 2) return;
-      const s0 = D["start:" + p[0]];
-      if (!s0 || s0 > date) return;
-      const day = Math.round((parse(date) - parse(s0)) / 864e5) + 1;
-      if (day > p[5] || fxPS(id, p) === "done") return;
-      const t = (p[8] || []).find((x) => x[0] === day);
-      out.push({
-        title: `${p[1]} · day ${day} of ${p[5]}` + (t ? ": " + t[2] : ""),
-        name: p[1],
-        day,
-        of: p[5],
-        look: t ? t[2] : "",
-        key: id + "|" + p[0] + "|" + date,
-        open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
-        checks: (S.fxck || {})[id + "|" + p[0] + "|" + date] || [],
-        mins: t ? +t[1] || 5 : 5,
-      });
-    });
-  });
-  return out;
-}
-// ticks a day's check-in, or takes it back: a unit's multi-day part or a thing to make (its key ends in the day), and an
-// experiment of the family's own
-const fxTick = (key, on) => {
-  S.fxck = { ...(S.fxck || {}), [key]: on ? [key.slice(-10)] : [] };
-};
-const expTick = (x, date, on) => {
-  x.checks = [...x.checks.filter((d) => d !== date), ...(on ? [date] : [])].sort();
-};
-const fxOM = (open) => Math.min(30, 5 + open.filter((e) => e.of).reduce((a, e) => a + e.mins, 0));
-/* linked units: when a part is finished, the units it links to (a maths problem's maths unit, a project's units) join tomorrow's plan */
 /* the DeepKids-track year plan (DATA.combined) lists topics in teaching order; each topic with written units is taught through
    them (board-required units in place, DeepKids-only units after the board topics) */
 function fxExpand(base) {
@@ -2621,7 +2575,7 @@ function fxExpand(base) {
             .sort((a, b) => (DATA.units[a].order || 0) - (DATA.units[b].order || 0))
         : [];
     if (!L.length) {
-      out.push(r);
+      (fxReq(r) ? out : more).push(r);
       return;
     }
     L.forEach((id) => {
@@ -2629,7 +2583,7 @@ function fxExpand(base) {
       if (u) (DATA.units[id].req ? out : more).push(u);
     });
   });
-  return [...out, ...more];
+  return [...new Set([...out, ...more])]; // a unit can belong to two topics
 }
 function fxWarmUnit(date) {
   const L = lessonsOn(date || today).map((l) => l.u);
@@ -2690,7 +2644,7 @@ function fxPractiseAll() {
   const U = fxRefs(),
     done = Object.keys(DATA.units || {}).filter((id) => rank[fxUnitSt("unit|" + id)] >= 2),
     R = S.fxRev || {},
-    L = learnedUnits().filter((u) => u.board !== "unit" && rank[statusOf(u.k)] >= 2);
+    L = learnedUnits().filter((u) => u.board !== "unit" && isDone(u.k));
   const due = (id) => {
     const r = R[id] || { n: 0 };
     const D = fxSt().done[id] || {},
@@ -2704,18 +2658,18 @@ function fxPractiseAll() {
     return last ? addDays(last, FXGAP[Math.min(r.n, 3)]) : today;
   };
   const w = U.length
-    ? `<p class="xs"><b>Questions to try again</b></p>${U.map((x) => `<div class="row" style="justify-content:space-between"><span class="sm">${esc(DATA.units[x.id].title)} · ${x.n} question${x.n > 1 ? "s" : ""}</span><button class="btn sm" data-fxprac="${esc(x.id)}">Try ${x.n === 1 ? "it" : x.n}</button></div>`).join("")}`
+    ? `<p class="xs"><b>Questions to try again</b></p>${U.map((x) => `<div class="row between"><span class="sm">${esc(DATA.units[x.id].title)} · ${x.n} question${x.n > 1 ? "s" : ""}</span><button class="btn sm" data-fxprac="${esc(x.id)}">Try ${x.n === 1 ? "it" : x.n}</button></div>`).join("")}`
     : "";
   const d =
     done.length || L.length
       ? `<p class="xs" style="margin-top:10px"><b>Finished units, to keep fresh</b></p>${done
           .map((id) => {
             const dd = due(id);
-            return `<div class="row" style="justify-content:space-between"><span class="sm">${esc(DATA.units[id].title)} · <span class="muted">${dd <= today ? "due now" : "next review " + fmt(dd)}</span></span><button class="btn soft sm" data-act="fxpart" data-fxrev="${esc(id)}" data-u="${esc(id)}" data-p="quiz">Review</button></div>`;
+            return `<div class="row between"><span class="sm">${esc(DATA.units[id].title)} · <span class="muted">${dd <= today ? "due now" : "next review " + fmt(dd)}</span></span><button class="btn soft sm" data-act="fxpart" data-fxrev="${esc(id)}" data-u="${esc(id)}" data-p="quiz">Review</button></div>`;
           })
           .join(
             "",
-          )}${L.map((u) => `<div class="row" style="justify-content:space-between"><span class="sm">${esc(chT(u))}</span><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Review</button></div>`).join("")}`
+          )}${L.map((u) => `<div class="row between"><span class="sm">${esc(chT(u))}</span><button class="btn soft sm" data-act="chapter" data-k="${u.k}">Review</button></div>`).join("")}`
       : "";
   return w || d
     ? `<section class="card">${w}${d}<p class="xs muted">The daily plan takes about ${RFS().mins} minutes from this list, most due first.</p></section>`
