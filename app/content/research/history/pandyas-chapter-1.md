@@ -72,7 +72,7 @@ Think about it. Megasthenes was in the north, about 2,000 km away, and people th
 
 **What we think:** the people of this land had lived here for thousands of years. Their chiefs grew into kings slowly, long before Ashoka. The first Pandya was probably already an old family story by the time Ashoka's message was cut in the rock.
 
-**What people still argue about:** many historians do not count the three Sangams as history, because nothing with a date has been found to support them. They begin the Pandyas at about 300 BCE. Only a small part of this land has been dug so far: about 2 parts in every 100 at Keeladi. The date has already moved back several times as people dug more.
+**What people still argue about:** many historians do not count the three Sangams as history, because nothing with a date has been found to support them. They begin the Pandyas at about 300 BCE. Only a small part of this land has been dug so far: about 2 parts in every 100 at Keeladi. The date has already moved back as people dug more: Keeladi was first thought to be about 2,300 years old, and is now put at about 2,600 or more.
 
 ## To talk about
 - Your family has a story from before anyone wrote it down. Who told it to you? What could you look for to check it?
@@ -86,7 +86,7 @@ Draw a line 12 steps long on the ground with chalk. Each step is 1,000 years. Ma
 
 ### Notes for us, not for the family
 - Three Sangams: Nakkirar's commentary on *Iraiyanar Akapporul*, 7th to 8th century. The numbers are from summaries; check them in Buck and Paramasivan's translation (1997). 9,990 and 197 are our own sums.
-- Mahabharata: Karna Parva 20. Ramayana: Kishkindha 41. Ashoka: Rock Edicts 2 and 13 **(read the text again before the lesson goes in)**. "Medicines": edict 2.
+- Mahabharata: Karna Parva 20. Ramayana: Kishkindha 41. Ashoka: Rock Edict 2 names the Pandyas and says he sent medical care and healing plants for people and animals (checked); Rock Edict 13 names them again.
 - Sea: Quaternary Research 2022 on the Ramasetu region puts the sea's return from about 8,500 years ago; other sources say about 7,000. Do not write that a whole lost continent existed.
 - Virumandi: R. M. Pitchappan's team, 12 people of 250 tested carried the marker (M130). Reports give 50,000 to 70,000 years. News reports only; find the paper.
 - Red sand hills: the sand is dated, the tools themselves are not.

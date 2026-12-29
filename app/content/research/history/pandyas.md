@@ -26,7 +26,7 @@ The last Pandya kings ruled at Tenkasi until about 1650 CE. Counting from Tamil 
 
 ## 2. Were they the longest-ruling dynasty in the world?
 
-**What to write in a lesson:** *"Tamil tradition says the first Pandya king ruled nearly 12,000 years ago. By that count, no royal family in the world is older. The oldest dated writings that name them are about 2,300 years old, and the kingdom was already large by then, so it began well before that. The last Pandya kings ruled until about 1650 CE. They did not rule all that time. For about 300 years the Kalabhras ruled instead, and for more than 200 years the Cholas did. Counting only from the dated writings, and only the years when Pandya kings ruled for themselves, it comes to about 1,200 to 1,300 years. The years before that are not counted, because we do not have dates for them. Japan's royal family has ruled without a break for about 1,500 years that can be checked, and its own tradition says about 2,700."*
+**What to write in a lesson:** *"Tamil tradition says the first Pandya king ruled nearly 12,000 years ago. The oldest dated writings that name them are about 2,300 years old, and the kingdom was already large by then, so it began well before that. The last Pandya kings ruled until about 1650 CE. They did not rule all that time. For about 300 years the Kalabhras ruled instead, and for more than 200 years the Cholas did. Counting only from the dated writings, and only the years when Pandya kings ruled for themselves, it comes to about 1,200 to 1,300 years. The years before that are not counted, because we do not have dates for them. Japan's royal family has ruled without a break for about 1,500 years that can be checked, and its own tradition says about 2,700."*
 
 | Way of counting | Pandyas | Closest rival |
 |---|---|---|
@@ -34,7 +34,8 @@ The last Pandya kings ruled at Tenkasi until about 1650 CE. Counting from Tamil 
 | First dated writing to last king | c. 250 BCE to c. 1650 CE: **about 1,900 years** | Japan's imperial house, firmly recorded from about 539 CE: about 1,500 years and still going |
 | Only the years they really ruled, added up | Sangam c. 500, First Empire c. 330, Second Empire c. 155, Tenkasi c. 200: **about 1,200 to 1,300 years** | Japan: about 1,500, unbroken (though for long stretches the emperor had little power) |
 
-- By tradition, and by first-to-last span, the Pandyas are probably the longest. By dated ruling years added up, Japan is ahead. Every earlier Pandya king we can find a date for would add to the Pandya total. The founder's own sheet also says about 1,200 years.
+- Do not write "the oldest royal family in the world by tradition": Sumer's and Egypt's old king lists claim even longer times.
+- By first-to-last span, the Pandyas are probably the longest. By dated ruling years added up, Japan is ahead. Every earlier Pandya king we can find a date for would add to the Pandya total. The founder's own sheet also says about 1,200 years.
 - One more honest point: no one can prove the kings of 1200 CE were the blood family of the kings of 200 BCE. They said they were. **[argued]**
 
 ---
