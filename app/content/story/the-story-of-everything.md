@@ -386,61 +386,29 @@ I almost did not notice them. But one of those crumbs was going to be special & 
 
 ## The crash that made the Moon
 
-So there were these crumbs, going round and round the baby Sun. Rock, ice, dust and a lot of leftover gas. If you had seen them, you wouldn't have given them a second look. I almost didn't. I had just watched stars live and die, and here was some dust.
+The Sun took almost everything in that cloud for herself. What was left was dust, rock, gas and ice, all of it going round her. Yes, ice. Water was there before the Earth was there. Hydrogen from my first few minutes and oxygen from the stars that died had met on tiny grains of dust in the cold dark space, and joined. Two hydrogen atoms and one oxygen atom together is called **water**. It was so cold that the water froze as soon as it formed. So some of the water you drank today is older than your Sun. You humans put an expiry date on water bottles. I find that very funny.
 
-But you know by now what happens with crumbs.
+The dust grains were too small for my sister Gravity to do much with them. But they had tiny charges, positive and negative, and we know what opposites do. So they stuck to each other and became pebbles, and the pebbles became rocks. When the rocks became as big as mountains, their bend in us became big enough to pull in others, and then Gravity did what she always does. More came in, so the bend became bigger, so even more came in. The same chain reaction that made the galaxies made the planets too. The universe doesn't have many ideas. It has a few and it uses them again and again, in all sizes.
 
-At first the dust was too light for Gravity to bother with. It stuck together the way fluff collects under your bed. Nobody puts it there, but every time you look, there is more. (Tiny bits of dust carry tiny charges, plus and minus, and they cling to each other.) Fluff became pebbles. Pebbles became boulders. And when some of them were as big as a hill, or a city, they were heavy enough to bend Space and me properly. Then my sister Gravity took over. Whatever came near them rolled in. The bigger they got, the more rolled in, and the more rolled in, the bigger they got. You have heard this before. It is how the galaxies began. She has only one trick, and she has never needed another.
+Near the Sun it was too hot for ice to stay, so the planets there were made of rock and metal. The Earth is one of them. Far away from the Sun there was a lot of ice, so the planets there grew huge and pulled in the gases also. Jupiter is one of those. But this did not happen peacefully. There were many small planets in the beginning, and their paths crossed, and they kept crashing into each other. Some broke and some joined together and became bigger. This went on for a few crore years. Order was forming, and chaos was right there with it, as always.
 
-Close to the Sun it was too hot for ice, so the crumbs there were rock and metal. They grew into small, hard planets. Far away, it was cold and there was a lot of ice, and those planets grew big and pulled in the gas too. That's why Jupiter is a giant and has no ground for you to stand on.
+All these crashes made the young Earth so hot that her rocks melted. The entire planet was melted rock. Humans call this a **magma ocean**. The iron in her was heavier than the rest, so most of it sank to the centre, and the lighter rock came up. That iron is called the **core** and it is still there, about 2,900 kilometres below you. This is the same iron we saw in the middle of the dying stars. The outer part of the core is still melted and it keeps moving, and this makes the whole Earth a magnet. When your compass shows you north, it is because of iron from dead stars moving around under your feet.
 
-It was not a peaceful time. There were many baby planets, dozens of them, crossing each other's paths and crashing. When two crashed, sometimes they broke, and sometimes they became one bigger planet. This went on for a few crore years.
+And then the big crash happened. There was another young planet, about the size of Mars. Humans call her **Theia**. Her path and the Earth's path crossed, and one day both of them were at the same place at the same time. She broke apart completely, and a part of the Earth also broke. People say it was a terrible accident. I was there, and I didn't see anything terrible or good about it. Those are your words. Two planets met, and after that nothing was the same for either of them.
 
-One of those that kept growing was your Earth.
+Most of Theia sank into the Earth and became a part of her. So the planet you live on is actually two planets. The rest of the melted rock, from both of them, was thrown up into space. It could not escape because of the Earth's bend, and it was moving too fast to fall back in. So it kept going round her, and slowly it came together, and that became the **Moon**. Well, slowly for you. Some humans think it took less than a hundred years, and some think it took only a few hours. They can ask me, but they don't know how to.
 
-I am going to call the Earth she. She has fed every living being you know and has never sent a bill. What else would I call her?
+The Moon was very close to the Earth then. She would have looked more than ten times wider than she looks to you now. And the Earth was spinning so fast that one full day was over in maybe five or six hours. But the Moon has her own bend, and it pulls on the Earth, more on the side that is near her and less on the side that is far. This stretches the Earth a little, and her oceans a lot more. That is what you call **tides**. And because the Earth is spinning, this stretching works like a brake and slows her down. As the Earth slows down, the Moon moves away from her. This is happening even now. Your days are getting longer, and the Moon goes about four centimetres farther every year. It is so slow that no human notices. I notice.
 
-You would not have recognised her. No sea, no trees, no blue sky. With so many rocks crashing into her, she became so hot that the rock melted. She was a ball of glowing, melted stone. This is called a **magma ocean**, and magma is just rock that has melted. You couldn't have stood on her. There was nowhere to stand.
+After the crash the Earth was not standing straight either. She was tilted, and she still is. Because of this tilt, one half of her gets more of the Sun for some months, and then the other half does. This is why you have seasons. If the two planets had missed each other, even by a little, there might be no Moon, no summer and no winter, and maybe no you. Almost. I told you, the story of the universe hangs on that word.
 
-Now, iron is heavy. You remember iron, from the middle of the dying star? When the Earth was melted, most of her iron sank slowly down to the centre, and the lighter rock floated up. The iron in the middle is called the **core**. It is still there, right below you, about 2,900 kilometres down, and it is as hot as the face of the Sun. On the outside it is melted and always churning, and that churning makes the whole Earth a magnet. So a needle in a compass is pointing north because of iron from stars that died before there was a north.
+Then the crashes became fewer and the Earth started cooling down. The top of the melted rock became hard, like the layer that forms on top of hot milk. This is called the **crust**, and all of you live on it. You fight over it too, and draw lines on it and give the pieces names. It is only the cooled top of a ball of hot rock, and it is still moving. The lines don't stay where you draw them. But that story is for later.
 
-And then came the crash.
+Now, back to the water. Some of the ice and water was already inside the rocks that made the Earth. Some of it came later with rocks from far away that crashed into her. Humans are still trying to find out how much came from where. When she was hot, all this water came out of the melted rock as steam and stayed above her as thick clouds. When she cooled down enough, the steam became water again and it rained. It must have rained for thousands of years, maybe much longer. The rocks were so hot that the rain became steam again and went back up, and came down again. This went on until the rocks were cool enough for the water to stay. It filled up all the low places, and that was the first ocean.
 
-There was another young planet, about as big as Mars, and her path crossed the Earth's. Humans have named her **Theia**. They were not enemies. Nobody was angry. They were both falling round the Sun, as they had always been, and one day they were in the same place at the same time. I am usually blamed for this kind of thing. But I only do the time. The place is my sister's department.
+You may think that this makes the Earth special. But water is everywhere. Mars had rivers once, and now what is left there is mostly ice. There are moons around Jupiter and Saturn that have entire oceans under their ice. The Earth just happened to be not too close to the Sun and not too far from her, and heavy enough to hold on to her air. So her water could stay liquid and open under the sky. That's all. Rock is everywhere, water is everywhere, oxygen and carbon and iron are everywhere that stars have died. There was nothing in her that wasn't somewhere else also.
 
-It was the worst day the Earth has ever had. Theia broke apart. So did a good part of the Earth. Most of Theia sank into the Earth and stayed. So she is still here. You have been walking about on two planets all your life, and nobody told you.
-
-But a lot of melted rock, from both of them, was thrown up into space. It didn't fly away, because the Earth's bend held it. It didn't all fall back either, because it was moving too fast sideways. So it went round and round her, in a hot, glowing ring. And you know what happens with crumbs.
-
-They rolled together, and that was the **Moon**.
-
-It took less than a hundred years, and some humans think it was only a few hours. For me that is nothing. I looked away and there was a Moon. So when you look at her tonight, you are looking at a piece of the Earth, and a piece of Theia, thrown out in a crash and never let go of.
-
-When she was born, she was very close. She would have looked more than ten times as wide as she does now, dark red and glowing, filling up the sky. There was nobody to see her. It's a pity. I have seen a lot, and I still think about that one.
-
-The Earth was spinning so fast after the crash that a whole day was over in about five or six hours. Imagine your school timetable. But then the Moon started slowing her down.
-
-This is how. The Moon has a bend of her own, and it pulls on the Earth. It pulls the side facing her a bit more than the far side, so the Earth gets stretched a little. Later, when there was a sea, the sea was stretched too, and that is what a **tide** is. But the Earth is spinning, and all this stretching drags on her, like a brake on a cycle wheel. So she spins a little slower. And as she slows, the Moon moves a little farther away. They have been doing this for more than 400 crore years. The day has grown from about six hours to 24, and it is still growing. The Moon is still leaving, by about four centimetres every year. Your fingernails grow at about the same speed. So if you ever feel that a day is too short, wait. It's getting longer. You will need to wait for some crores of years, but I have plenty of me.
-
-The crash did one more thing, probably. It left the Earth leaning to one side. She has been leaning ever since, and because she leans, one half of her faces the Sun more for some months, and then the other half does. That is why you have seasons. So mangoes come in summer because of a crash. Humans call it an accident. I don't know what to call it. If those two had missed each other by a little, there would be no Moon, and I don't know who would be reading this, or if anybody would.
-
-Slowly, the crashes became fewer. The top of the Earth cooled and went hard, like the skin on hot milk. That hard skin is called the **crust**. It's thin, and you live on it.
-
-And now I have to tell you about water, because I promised that one of those crumbs would be special.
-
-I told you once that you couldn't make a drop of water out of hydrogen and helium. You needed oxygen, and for oxygen you needed a star. Well, by now many stars had lived and died, and there was plenty. Two atoms of hydrogen and one of oxygen, holding on to each other, that is **water**. So there was already water out there between the stars, frozen on the dust. Some of it was locked inside the rocks that made the Earth. Some came later, on icy rocks from farther out that crashed into her. How much came from where? Humans are still arguing. I'm enjoying it.
-
-At first she was too hot for seas. The water came out of the melted rock as steam, and hung around her in thick, heavy clouds. She kept cooling. And then one day it rained.
-
-It rained like it has never rained since. You may think you know rain, because you have seen a monsoon. This rain fell on hot stone and hissed and went up again as steam, and came down again, and it went on for longer than there have been humans. Until at last the stone was cool enough, and some of the water stayed down. It found the low places. The low places filled, and joined up.
-
-And there was a sea.
-
-She was not blue at first, humans think. She may even have been green, because of the iron in her. And the Moon, still huge and close, dragged that water up and down in enormous tides, over the bare rock, twice in each short day. Wet, dry. Wet, dry. The whole place was stones, salt, hot springs, lightning and mud, being stirred.
-
-Nobody was alive yet. Not one being, anywhere on her. I have to say, it didn't look like much was going to happen.
-
-But something in that mud had started to make copies of herself.
+And still, something happened here that I have not told you about in any of the chapters so far. I have seen particles, elements, stars and planets being born and dying, and none of them ever tried to stay. In that warm water, on that rock, something began to make copies of herself. She wanted to stay. Or it looked that way to me.
 
 ### What people have found
 - The Earth and the other planets are about 457 crore years old. We know this from the oldest bits of rock that fall from the sky as meteorites.
@@ -452,9 +420,10 @@ But something in that mud had started to make copies of herself.
 
 ### What nobody knows yet
 - What exactly happened in the crash. Some scientists think there were many smaller crashes, and not one big one.
-- Where most of our water came from.
+- Where most of our water came from. Some scientists have worked out that a good part of it, perhaps up to half, is older than the Sun.
 - Whether life could have begun here without the Moon.
-- What colour the first sea was.
+- How long a day was after the crash. Five or six hours is a guess from sums, and the sums do not all agree.
+- How long it rained before there was an ocean.
 
 ### What the wise have said, and who disagrees
 - Many peoples of India have their own stories of how the land began. The Santals tell of an earthworm who brought up the soil from under the water, when there was only sea. They give the credit to a very small being.
