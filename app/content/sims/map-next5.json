@@ -1,0 +1,71 @@
+{
+  "sci.chemistry.bonds": [
+    {
+      "id": "build-a-molecule",
+      "title": "Build a molecule: every hand holds on",
+      "why": "Add hydrogens to carbon, nitrogen and oxygen and see each atom has a set number of hands, so water is H₂O and methane is CH₄."
+    },
+    {
+      "id": "split-water",
+      "title": "Split water with a battery",
+      "why": "Add battery cells and salt, and see hydrogen and oxygen bubble off the two wires in a 2 to 1 ratio."
+    },
+    {
+      "id": "give-share-pool",
+      "title": "Give, share or pool: three ways to bond",
+      "why": "Move electrons from sodium to chlorine, share them between two chlorines, or pool them among metal atoms, and see which bond makes which kind of stuff."
+    },
+    {
+      "id": "salt-and-electricity",
+      "title": "Salt and electricity: the lamp",
+      "why": "Try a dry salt crystal, salt in water and melted salt between two wires, and see the lamp light only when the ions are free to move."
+    },
+    {
+      "id": "water-dome",
+      "title": "Why water sticks to itself",
+      "why": "Add drops to a coin until a dome of water forms, zoom in to see water molecules pulling on each other, then add soap and watch the dome sag."
+    },
+    {
+      "id": "ice-floats",
+      "title": "Why ice floats",
+      "why": "Cool water to ice and watch its molecules lock into open rings with gaps, so ice is lighter than water and floats."
+    }
+  ],
+  "sci.forces.simple-machines": [
+    {
+      "id": "wedge-splits-log",
+      "title": "A wedge splits a log",
+      "why": "Drive a thin or a fat wedge into a log and see a small push down become a big push sideways."
+    },
+    {
+      "id": "screw-unwrap",
+      "title": "A screw is a ramp wrapped round",
+      "why": "Unwrap the thread of a screw into a long ramp and wrap it back, with threads close together or far apart."
+    },
+    {
+      "id": "well-winch",
+      "title": "The well winch: a long handle",
+      "why": "Change the length of the winch handle and see how much lighter the push gets and how much further the hand travels."
+    },
+    {
+      "id": "bicycle-gears",
+      "title": "Bicycle gears: easy or fast",
+      "why": "Pick a front gear and a back gear, turn the pedals, and see how many times the wheel turns for each pedal turn."
+    },
+    {
+      "id": "arm-lever",
+      "title": "Your arm is a lever",
+      "why": "Bend your arm and hold a weight, and see how much harder the muscle must pull because it joins so close to the elbow."
+    },
+    {
+      "id": "earth-moon-seesaw",
+      "title": "Earth and Moon on a see-saw",
+      "why": "Change the Moon's weight and see the point the Earth and Moon both circle move, like the balance point of a see-saw."
+    },
+    {
+      "id": "scissors-and-sarota",
+      "title": "Scissors and the sarota: two levers",
+      "why": "Slide a nut along the blades of a sarota and squeeze, and see the push on the nut grow as it gets nearer the hinge."
+    }
+  ]
+}

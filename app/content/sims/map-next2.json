@@ -1,0 +1,76 @@
+{
+  "sci.forces.friction": [
+    {
+      "id": "contact-spots",
+      "title": "Where two surfaces really touch",
+      "why": "Press two bumpy blocks together and see that they touch at only a few tiny spots, which grow as you press harder."
+    },
+    {
+      "id": "friction-forward",
+      "title": "Which way does friction push?",
+      "why": "Step through a walk, then walk on ice, and see that the ground's friction pushes you forward."
+    },
+    {
+      "id": "atoms-jiggle",
+      "title": "Rubbing makes atoms jiggle",
+      "why": "Rub two blocks faster or harder and watch their atoms jiggle and warm up."
+    },
+    {
+      "id": "rollers-balls",
+      "title": "Sliding, rollers and ball bearings",
+      "why": "Pull the same loaded box sliding, on rollers and on balls, and see how much less pull rolling needs."
+    },
+    {
+      "id": "moon-goodbye",
+      "title": "The Moon's slow goodbye",
+      "why": "Slide through hundreds of millions of years and see tidal friction lengthen the day and push the Moon away."
+    }
+  ],
+  "sci.sky.moons-asteroids-comets": [
+    {
+      "id": "dust-trail",
+      "title": "Crossing a comet's dust trail",
+      "why": "Move the Earth round the Sun and see that a meteor shower comes on the days the Earth crosses a comet's dust trail."
+    },
+    {
+      "id": "shooting-star-glow",
+      "title": "Why a shooting star glows",
+      "why": "Drop grains and rocks of different size and speed into the air and see which burn up as meteors and which land as meteorites."
+    },
+    {
+      "id": "three-moons",
+      "title": "Three moons cut open",
+      "why": "Cut open Ganymede, Europa and Titan to see the metal, rock, ice and hidden oceans inside these moons."
+    },
+    {
+      "id": "empty-belt",
+      "title": "How empty is the asteroid belt?",
+      "why": "Fly into the asteroid belt and see that its rocks are millions of kilometres apart, not crowded like in films."
+    },
+    {
+      "id": "asteroid-day",
+      "title": "The day the asteroid came",
+      "why": "Change the hour the asteroid arrives to see which part of the turning Earth faces it, and what the dust did after the hit."
+    },
+    {
+      "id": "tap-aside",
+      "title": "Tap it aside",
+      "why": "Tap an asteroid early or late, softly or harder, and see why an early small push turns a hit into a miss."
+    },
+    {
+      "id": "moons-keep-step",
+      "title": "Three moons that keep step",
+      "why": "Watch Io, Europa and Ganymede go round Jupiter in step and meet at the same spot each time, which squeezes and warms them."
+    },
+    {
+      "id": "rock-often",
+      "title": "Small rocks often, big rocks rarely",
+      "why": "Slide the size of a space rock from a sand grain to 10 km and see how long we wait for one to meet the Earth."
+    },
+    {
+      "id": "dirty-snowball",
+      "title": "A comet's dirty snowball",
+      "why": "Cut open a comet and watch sunlight turn its ice to gas, carrying dust into jets and a tail while a dark crust grows."
+    }
+  ]
+}
