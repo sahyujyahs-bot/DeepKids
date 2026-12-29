@@ -1,0 +1,76 @@
+{
+  "sci.sky.stargazing": [
+    {
+      "id": "moon-follows",
+      "title": "Does the Moon follow you?",
+      "why": "Walk along and see the near tree slide past while the far hill hardly moves and the Moon stays put."
+    },
+    {
+      "id": "star-shift",
+      "title": "A near star seems to shift",
+      "why": "Carry the Earth round the Sun and watch a near star seem to slide against the faraway stars."
+    },
+    {
+      "id": "planets-road",
+      "title": "The planets all stay on one road",
+      "why": "Slide through two years and see that Venus stays near the Sun and every planet lies in one thin band."
+    },
+    {
+      "id": "meteor-point",
+      "title": "A meteor shower comes from one point",
+      "why": "Turn to look along parallel meteor tracks and see them seem to spread from a single point."
+    },
+    {
+      "id": "moon-stations",
+      "title": "The Moon's 27 stations",
+      "why": "Slide through the Moon's lap and see it rest at a new one of the 27 star groups the Indian sky-watchers named."
+    },
+    {
+      "id": "wandering-pole",
+      "title": "The wandering pole",
+      "why": "Slide through thousands of years and watch the Earth's axis wander round a circle, passing Thuban, Dhruva and Vega."
+    },
+    {
+      "id": "twinkle-steady",
+      "title": "Twinkling star, steady planet",
+      "why": "Wobble the air over a star and a planet and see why the star flickers while the planet keeps steady."
+    },
+    {
+      "id": "look-beside",
+      "title": "The faint star that comes back",
+      "why": "Look a little to one side of a faint star and see its light land among the rods of the eye, which work best in the dark."
+    }
+  ],
+  "sci.sky.other-worlds": [
+    {
+      "id": "zone-moves",
+      "title": "The zone moves with the star",
+      "why": "Swap a dim red star for a bright one and slide a planet in and out to see where water can stay liquid."
+    },
+    {
+      "id": "rocky-worlds",
+      "title": "Three rocky worlds",
+      "why": "Change the heat-trapping gas on Mars, Earth and Venus and watch the ground temperature follow."
+    },
+    {
+      "id": "wind-strips-air",
+      "title": "The wind that strips a planet's air",
+      "why": "Switch a magnetic field on and off and watch the Sun's wind blow a planet's air away or sweep round it."
+    },
+    {
+      "id": "small-cools-first",
+      "title": "Small worlds cool first",
+      "why": "Melt three lumps of ice of different sizes, then switch to worlds and see the small one lose its heat first."
+    },
+    {
+      "id": "twilight-ring",
+      "title": "A town on the twilight ring",
+      "why": "Walk from the sunny side of a planet that always faces its star to the dark side, and find the mild ring between."
+    },
+    {
+      "id": "gas-fingerprint",
+      "title": "Reading a planet's air in starlight",
+      "why": "Switch gases on and off and see which colours of starlight each one swallows, the fingerprint that lets us read a far planet's air."
+    }
+  ]
+}
