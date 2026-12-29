@@ -1,0 +1,68 @@
+{
+  "sci.microorganisms.germs": [
+    {
+      "id": "glitter-trail-flat",
+      "title": "The glitter trail in a flat",
+      "why": "Follow pretend germs (glitter) from one pair of hands to door handles, taps and other people who never met, then wash or wipe to break the trail."
+    },
+    {
+      "id": "smoke-two-doors",
+      "title": "One door or two: smoke in a room",
+      "why": "Let smoke fill a room and open one door, two doors or a fan to see that fresh air carries it away fastest through two openings."
+    },
+    {
+      "id": "two-maps-catching",
+      "title": "Which illness is catching? Two maps",
+      "why": "Watch a cold spread from house to house in one town while an illness that is not catching appears here and there in another, and see how the two maps differ."
+    },
+    {
+      "id": "be-john-snow",
+      "title": "Be John Snow: the pump map",
+      "why": "Plot cholera cases on an 1854 street map, see them gather round one water pump, and take off its handle."
+    },
+    {
+      "id": "blocked-artery",
+      "title": "A blocked artery",
+      "why": "Cut an artery open, slide the years and the risks, and see fat narrow the pipe until a clot can stop the blood. It is not catching."
+    }
+  ],
+  "sci.sound.waves": [
+    {
+      "id": "push-or-shake-spring",
+      "title": "Push wave and shake wave",
+      "why": "Push and shake the end of a long spring and watch one coloured coil: in a push wave it moves along the spring, in a shake wave it moves up and down. Sound is a push wave."
+    },
+    {
+      "id": "tsunami-shore",
+      "title": "A tsunami reaches the shore",
+      "why": "Let a tsunami cross the sea and rise as the water gets shallow, then move the clay village uphill or switch on the early warning to keep people safe."
+    },
+    {
+      "id": "tap-faster-tank",
+      "title": "Tap faster, waves bunch up",
+      "why": "Tap a tank of water faster or make it deeper and watch the crests bunch up or stretch out, with a ruler for one wave length."
+    },
+    {
+      "id": "ripples-gap",
+      "title": "Ripples through a gap",
+      "why": "Send ripples at a wall with a gap and see them spread out when the gap is narrow and go straight on when it is wide."
+    },
+    {
+      "id": "ripples-shallow-patch",
+      "title": "Ripples into shallow water",
+      "why": "Send ripples over a shallow patch and see that they get shorter there while the taps keep the same pace."
+    }
+  ],
+  "sci.sky.birth-of-solar-system": [
+    {
+      "id": "frost-line-disc",
+      "title": "The frost line",
+      "why": "Slide a ruler out from the young Sun to see where water and dry ice freeze, and why rocky planets formed close in and giant planets far out."
+    },
+    {
+      "id": "moon-giant-impact",
+      "title": "How the Moon may have been made",
+      "why": "Play the giant crash that may have made the Moon, change how Theia hits the young Earth, and compare it with the idea that Earth and Moon grew together."
+    }
+  ]
+}
