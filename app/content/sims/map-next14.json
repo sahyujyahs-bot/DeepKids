@@ -1,0 +1,78 @@
+{
+  "sci.motion.swings-and-pendulums": [
+    {
+      "id": "peg-test",
+      "title": "Peg test: the swing climbs back",
+      "why": "A bob swings back up to the height it started from, even when a peg shortens the string, because height and moving trade places."
+    },
+    {
+      "id": "pendulum-wave",
+      "title": "Pendulum wave: fifteen swingers",
+      "why": "Fifteen pendulums, each a little shorter than the last, drift in and out of step and draw a moving wave."
+    },
+    {
+      "id": "clocks-in-step",
+      "title": "Two clocks fall into step",
+      "why": "Two pendulum clocks on one loose beam slowly swing as mirror twins, with nobody in charge."
+    },
+    {
+      "id": "pendulum-clock",
+      "title": "Inside a pendulum clock",
+      "why": "See the beat-keeper, the toothed wheel and the falling weight of a pendulum clock, and watch a longer rod make it run slow."
+    },
+    {
+      "id": "sand-patterns",
+      "title": "Sand patterns from two swings",
+      "why": "A funnel on a Y of strings swings two ways at once and draws loops in sand; the top strings set the shape."
+    },
+    {
+      "id": "height-and-hit",
+      "title": "Height and hit: how far does the box slide?",
+      "why": "Swing a bob into a box from different heights and weights and measure how far the box slides."
+    }
+  ],
+  "sci.motion.spinning": [
+    {
+      "id": "whirler",
+      "title": "The whirler: why a circle needs a pull",
+      "why": "Whirl a sock on a string, see the pull the string must give, and let go to watch it fly off straight."
+    },
+    {
+      "id": "turntable-coins",
+      "title": "Coins on a turntable",
+      "why": "Speed up a turntable and see which coins slide off first: the outer ones, light and heavy together."
+    },
+    {
+      "id": "bucket-loop",
+      "title": "Whirl a bucket of water",
+      "why": "Whirl a bucket in a vertical circle: above a minimum speed the water stays in even upside down."
+    },
+    {
+      "id": "kadai-marble",
+      "title": "The marble in the kadai",
+      "why": "Swirl a marble round a kadai and see it ride higher up the side the faster it goes, with the push arrows that make the circle."
+    }
+  ],
+  "sci.forces.changing-motion": [
+    {
+      "id": "bounce-slow",
+      "title": "A bounce in slow motion",
+      "why": "Slow a bouncing ball down to see the squash and spring back, and see where each bounce's lost movement goes."
+    },
+    {
+      "id": "make-mountains",
+      "title": "Make mountains from clay",
+      "why": "Push two plates together over clay layers and watch them fold and rise, as the Himalayas did when India met Asia."
+    },
+    {
+      "id": "inside-a-bend",
+      "title": "Inside a bend: squash and stretch",
+      "why": "Press a foam bar, a flat sheet, a folded sheet and a tube to see the squashed and stretched sides of every bend."
+    },
+    {
+      "id": "clay-drop",
+      "title": "The clay drop test",
+      "why": "Drop a clay ball from different heights and compare the patties it leaves: the higher the drop, the wider and thinner the patty."
+    }
+  ]
+}
