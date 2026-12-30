@@ -1,0 +1,68 @@
+{
+  "sci.day-night-seasons.seasons": [
+    {
+      "id": "slant-patch",
+      "title": "Straight or slanting light",
+      "why": "Tilt a card under a beam of light and count the squares it covers: slanting light spreads thin and warms less, which is why the Sun's slant, not its distance, makes seasons."
+    },
+    {
+      "id": "noon-overhead",
+      "title": "The Sun straight overhead",
+      "why": "Slide through the year and watch the line where the noon Sun is overhead travel between the two limits, then find the days a stick has no shadow in Kanyakumari or Chennai."
+    },
+    {
+      "id": "orbit-true",
+      "title": "The year's path, to scale",
+      "why": "See that the Earth's real path round the Sun is almost a circle, then stretch it to see how little it differs: the nearest and farthest distances are only 3 in 100 apart."
+    },
+    {
+      "id": "lean-worlds",
+      "title": "Worlds that lean",
+      "why": "Send Earth, Mars, Jupiter and Uranus round the Sun and see how the lean of each world, not its distance, decides its seasons, from none on Jupiter to extreme on Uranus."
+    }
+  ],
+  "sci.animal-behaviour.migration": [
+    {
+      "id": "midnight-sun",
+      "title": "The midnight Sun",
+      "why": "Turn the Earth through a day and slide the date to see why the far north has 24 hours of daylight in summer, a bright nursery for migrating birds, while the equator stays near 12."
+    },
+    {
+      "id": "himalaya-goose",
+      "title": "Over the Himalaya",
+      "why": "Lift a bar-headed goose from the plains to the top of Everest and watch a box of air thin out, so each breath brings less oxygen."
+    },
+    {
+      "id": "sun-compass",
+      "title": "A bird's Sun compass",
+      "why": "Move the Sun through the day, set the bird's body clock wrong, or tip a mirror, and see how a bird that steers by the Sun needs a clock to find her way."
+    },
+    {
+      "id": "dip-angle",
+      "title": "A needle that dips",
+      "why": "Walk from the equator to the north and watch a free needle tip steeper into the ground, which is one way a bird could feel how far north she is."
+    },
+    {
+      "id": "star-turn",
+      "title": "Stars turn round the Pole Star",
+      "why": "Turn the night sky and see every star circle one that stays still, the Pole Star, which birds and travellers can use to find north."
+    }
+  ],
+  "sci.body.organs-inside": [
+    {
+      "id": "heart-pace",
+      "title": "Who sets the heart's pace",
+      "why": "See the heart's own pacemaker patch, slow it with the brake nerve, speed it up with exercise or adrenaline, and read the beats on a pulse line."
+    },
+    {
+      "id": "lung-bags",
+      "title": "Lump or tiny air bags",
+      "why": "Cut a lump into smaller and smaller bits and see its skin grow, which is why lungs are made of millions of tiny air bags and not one big bag."
+    },
+    {
+      "id": "breath-urge",
+      "title": "Why you must breathe",
+      "why": "Hold a breath for longer and longer and watch oxygen, carbon dioxide and the urge to breathe: the urge comes from carbon dioxide building up, not from oxygen running out."
+    }
+  ]
+}
