@@ -447,7 +447,7 @@ const n17Bearing = (deg, r, y = 0) => [r * Math.sin((deg * Math.PI) / 180), y, -
 // where the Sun is as a compass bearing, for an hour of the day: it moves about 15° an hour, from the east at 6 to the west at 18
 const n17SunAt = (hour) => 90 + 15 * (hour - 6);
 const n17Turn = (deg) => ((((deg + 180) % 360) + 360) % 360) - 180;
-SIMS["sun-compass"] = {
+SIMS["starling-sun-compass"] = {
   title: "A bird's Sun compass",
   run(S) {
     const { T, scene } = S,
