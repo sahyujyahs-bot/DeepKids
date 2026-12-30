@@ -391,7 +391,8 @@ SIMS["lotus-stem"] = {
     pond.renderOrder = -1;
     pond.material.depthWrite = false;
     scene.add(stem, leaf, pond, mud, root, slice, ...rootHairs);
-    holes.forEach(([x, z]) => scene.add(simRod(T, [x, 3.4, z], [x, -3.0, z], 0.07, lifeMat(T, 0xcfeffc, 0.7))));
+    const channel = lifeMat(T, 0xcfeffc, 0.15 + 0.55 * flow); // the air channels glow brighter with more flow
+    holes.forEach(([x, z]) => scene.add(simRod(T, [x, 3.4, z], [x, -3.0, z], 0.07, channel)));
     life4Name(S, "Leaf", [-2.4, 3.9, 0.5], 0.62);
     life4Name(S, "Air holes in the stem", [-3.5, 1.6, 0.8], 0.62);
     life4Name(S, "Pond water", [-3.0, -0.6, 1.2], 0.6);
@@ -401,6 +402,7 @@ SIMS["lotus-stem"] = {
     n16View(S, [0, 0.6, 19.5], [0.4, 0.2, 0], [8, 28]);
     S.slider("Air flowing down", [0, 1, 0.7, 0.05], "", (v) => {
       flow = v;
+      channel.opacity = 0.15 + 0.55 * v;
       S.say(
         v < 0.05
           ? "No air is moving. Mud has almost no air, so a root would be stuck with nothing to breathe."
