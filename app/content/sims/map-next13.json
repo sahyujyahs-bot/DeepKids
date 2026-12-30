@@ -1,0 +1,21 @@
+{
+  "sci.planet-earth.volcanoes-and-earthquakes": [
+    { "id": "runny-sticky-magma", "title": "Runny or sticky magma", "why": "Make the magma runny or sticky and add gas, and see lava pour out gently or the trapped gas blast rock and ash high." },
+    { "id": "ride-indian-plate", "title": "Ride the Indian plate", "why": "Slide through 180 million years and follow the Indian land from Gondwana, past the Deccan lava floods, into Asia where the Himalaya rise." },
+    { "id": "quake-dots-lines", "title": "Dots that make lines", "why": "Turn a globe of earthquake and volcano dots to see them fall in lines along the plate edges, and find the places that break the rule." },
+    { "id": "shake-towers", "title": "Every building has its own beat", "why": "Change the beat of the shaking ground and see the tower whose own sway time matches it sway the most." },
+    { "id": "liquid-sand", "title": "Sand that turns liquid", "why": "Shake loose sand full of water and watch a house sink and tip, while the same house on rock only shakes." }
+  ],
+  "sci.planet-earth.maps-and-directions": [
+    { "id": "sun-compass", "title": "The Sun compass", "why": "Move the Sun through the day and turn a child to see that left and right turn with you, while north, south, east and west stay put." },
+    { "id": "hidden-hills-box", "title": "The hidden hills box", "why": "Poke sticks through holes in a closed box to map the hills inside, then open it to see what the gaps between measurements missed." },
+    { "id": "flatten-the-globe", "title": "Flatten the globe", "why": "Peel the globe's skin flat into two world maps and see that one keeps directions and the other keeps sizes, but none keeps everything." }
+  ],
+  "sci.gravity.orbits": [
+    { "id": "whirl-pouch", "title": "Whirl a pouch on a thread", "why": "Change the pull and the thread's length to see how long one lap takes, then let go and watch the pouch fly straight on." },
+    { "id": "balance-point-orbit", "title": "Round a shared balance point", "why": "Make the Moon heavier and see the point that both the Earth and the Moon go round move out from inside the Earth." },
+    { "id": "float-in-orbit", "title": "Falling together", "why": "Put the same cabin on a tall tower or in orbit: gravity pulls almost as hard in both, but in orbit everything falls together and the scale reads zero." },
+    { "id": "orbit-for-each-job", "title": "An orbit for each job", "why": "Run the hours for a low orbit, an orbit over the poles and a far orbit, and see which ground each satellite passes over." },
+    { "id": "how-high-is-space", "title": "How high is space?", "why": "Climb from a plane's height to the space station and on to the Moon, with everything drawn to one true scale." }
+  ]
+}
