@@ -1,0 +1,83 @@
+{
+  "sci.animals.animal-bodies": [
+    {
+      "id": "wide-feet",
+      "title": "Wide feet on soft sand",
+      "why": "Slide the weight up and watch a camel's wide foot stay on top of the sand while a deer's narrow hoof sinks."
+    },
+    {
+      "id": "woodpecker-hit",
+      "title": "A woodpecker's pecking head",
+      "why": "Step through one peck in slow motion and compare two ideas about why her head is not hurt."
+    },
+    {
+      "id": "push-to-move",
+      "title": "Push back, go forward",
+      "why": "Slide through one stroke of a horse, bird, fish or squid and see what each pushes on to move."
+    },
+    {
+      "id": "beaks-fit-food",
+      "title": "Beaks fit the food",
+      "why": "Pick an Indian bird and a food and see which beaks fit which meals: seeds, nectar, fish, meat or weeds."
+    }
+  ],
+  "sci.animals.invertebrates": [
+    {
+      "id": "sponge-pump",
+      "title": "A sponge: a body that pumps water",
+      "why": "Turn the beating hairs up and add dye to see water enter the pores and leave by the big hole."
+    },
+    {
+      "id": "starfish-feet",
+      "title": "A starfish's water-powered feet",
+      "why": "Slide a squeeze along an arm and watch each bulb push water into a tube foot that stretches and sticks."
+    },
+    {
+      "id": "five-ways-to-breathe",
+      "title": "Five ways to breathe",
+      "why": "Pick a worm, fish, locust, spider or snail and watch oxygen travel into each one's breathing part."
+    },
+    {
+      "id": "octopus-nerves",
+      "title": "Octopus: three hearts and clever arms",
+      "why": "Peel the skin, show the three hearts and the arm nerve cords, and poke an arm to watch the signal run."
+    },
+    {
+      "id": "crab-moult",
+      "title": "Outgrowing the armour: moulting",
+      "why": "Slide through time as a crab outgrows her shell, splits it, is soft for a while and hardens again, bigger."
+    }
+  ],
+  "sci.habitats.water-habitats": [
+    {
+      "id": "lotus-stem",
+      "title": "Air holes in a lotus stem",
+      "why": "See air run from the leaf down the stem's holes to the roots in mud, which has almost no air."
+    },
+    {
+      "id": "lake-layers",
+      "title": "Warm on top, cold below: lake layers",
+      "why": "Turn up the sun and the wind to see warm water float on cold, and how stirring carries air to the bottom."
+    },
+    {
+      "id": "salty-fish",
+      "title": "River fish and sea fish",
+      "why": "Slide the salt in the water and see which way water seeps through a fish's skin, and why rohu and pomfret cannot swap homes."
+    },
+    {
+      "id": "mangrove-roots",
+      "title": "Mangrove roots that breathe air",
+      "why": "Slide the tide and see the Sundarbans mangrove's pencil roots breathe in the air, then wait when the sea covers them."
+    },
+    {
+      "id": "swim-bladder",
+      "title": "A fish's gas bag: rise and sink",
+      "why": "Change the gas in a fish's swim bladder and watch the push up and the pull down decide whether she rises or sinks."
+    },
+    {
+      "id": "gills-in-air",
+      "title": "Gills in water and in air",
+      "why": "Lower the water and watch the thin gill threads stick together, leaving too little surface for oxygen."
+    }
+  ]
+}
