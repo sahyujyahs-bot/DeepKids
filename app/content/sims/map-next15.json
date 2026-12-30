@@ -1,0 +1,83 @@
+{
+  "sci.forces.flight": [
+    {
+      "id": "pitch-roll-yaw",
+      "title": "How a plane turns",
+      "why": "Move the ailerons, the elevator and the rudder, and see that a plane turns by rolling and letting the tilted lift pull it round."
+    },
+    {
+      "id": "seed-spinner",
+      "title": "A seed that spins down",
+      "why": "Change the wing length of a spinning seed and compare its slow fall with a bare seed's."
+    },
+    {
+      "id": "geese-v",
+      "title": "Why geese fly in a V",
+      "why": "Move a goose sideways behind the leader and find where the rising air beside the wing tip makes flying easier."
+    },
+    {
+      "id": "shape-drag",
+      "title": "Shapes in the wind",
+      "why": "Put a flat plate, a ball, a pointed cone and a drop shape in the wind and see that the messy air behind decides the drag."
+    },
+    {
+      "id": "air-bumps-wing",
+      "title": "Lift is molecules bumping",
+      "why": "Tilt a wing in moving air and watch more air molecules bump the underside than the top."
+    }
+  ],
+  "sci.evolution.story-of-life": [
+    {
+      "id": "copy-the-chain",
+      "title": "Copy the chain",
+      "why": "Copy a chain of RNA letters again and again, set how often a letter goes wrong, and see changes pile up and get passed on."
+    },
+    {
+      "id": "hot-vent",
+      "title": "A hot vent on the sea floor",
+      "why": "Set how hot the vent water is, switch between a black smoker and an alkaline vent, and see warm water rise through the cold sea."
+    },
+    {
+      "id": "soap-skin",
+      "title": "A skin that forms by itself",
+      "why": "Add fatty molecules to water and watch them close into a hollow bubble by themselves, then add salt and see the skin fail."
+    },
+    {
+      "id": "wet-dry-pool",
+      "title": "A pool that dries and fills",
+      "why": "Let a warm pool dry and fill many times and watch loose building blocks join into longer chains, which the open sea does not allow."
+    },
+    {
+      "id": "bush-not-ladder",
+      "title": "A bush, not a ladder",
+      "why": "Slide back through time on a branching bush of life and see that every living line, from bacteria to people, is the same age."
+    },
+    {
+      "id": "first-cell-size",
+      "title": "How small were the first cells?",
+      "why": "Zoom in from a pen dot to one hair to a single cell, and see that about fifty of the smallest cells fit across a hair."
+    }
+  ],
+  "sci.ecology.how-ecosystems-change": [
+    {
+      "id": "soil-remembers",
+      "title": "The soil remembers",
+      "why": "Water a pot of soil as dug and a pot of roasted soil, sow nothing, and see sprouts come from seeds that were waiting in the ground."
+    },
+    {
+      "id": "starfish-pool",
+      "title": "The starfish and the rock",
+      "why": "Take the starfish off a rocky shore and watch mussels crowd out the other kinds, year by year."
+    },
+    {
+      "id": "wolves-willow",
+      "title": "Wolves, elk and willows",
+      "why": "Switch the wolves and the other changes on and off to see what happened in Yellowstone, and why scientists still argue about how much the wolves did."
+    },
+    {
+      "id": "lake-tips",
+      "title": "A lake that tips",
+      "why": "Add sewage until a clear lake turns green, then cut it back and see that the lake does not clear until the cut is much bigger."
+    }
+  ]
+}
