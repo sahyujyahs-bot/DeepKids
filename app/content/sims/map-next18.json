@@ -1,0 +1,78 @@
+{
+  "sci.weather.monsoon-and-oceans": [
+    {
+      "id": "monsoon-march",
+      "title": "The monsoon marches north",
+      "why": "Slide through late May, June and July and watch the rain reach Kerala, split into two branches and cover India in about five weeks."
+    },
+    {
+      "id": "ocean-turns-round",
+      "title": "An ocean whose currents turn round",
+      "why": "Slide through the months to see the currents of the northern Indian Ocean reverse with the wind, cold rich water rise, and the ocean's own see-saw."
+    },
+    {
+      "id": "bump-under-sea",
+      "title": "Time a bump: a tray and the Pacific",
+      "why": "Change the depth of water in a tray and time a bump across it, then see the same kind of slow wave cross the Pacific under the sea."
+    },
+    {
+      "id": "land-sea-bowls",
+      "title": "Sand and water under the same Sun",
+      "why": "Slide through a day and watch a bowl of sand heat and cool far faster than a bowl of water, and the wind between them turn round."
+    }
+  ],
+  "sci.what-is-life.cells-divide": [
+    {
+      "id": "two-dances",
+      "title": "Two dances: mitosis and meiosis",
+      "why": "Step through mitosis and meiosis side by side and see where they part: one makes two cells with the full set, the other four cells with half."
+    },
+    {
+      "id": "fold-and-count",
+      "title": "Count the doublings: one cell to trillions",
+      "why": "Press Double again and again and watch one cell become two, four, eight, and after about 45 rounds the trillions of a grown body."
+    },
+    {
+      "id": "root-tip-marks",
+      "title": "Where does a root grow?",
+      "why": "Slide the days and watch ink marks on a moong root: only those beside the tip move apart, and a root without her tip stops."
+    },
+    {
+      "id": "paddle-to-hand",
+      "title": "From a paddle to a hand",
+      "why": "Slide through weeks six to eight and watch the cells between the fingers die on time, which frees the fingers."
+    },
+    {
+      "id": "cells-last",
+      "title": "The replacement race: how long cells last",
+      "why": "Slide the days and see the gut lining rebuilt every few days, skin every month, red blood cells every four months, and brain nerve cells never."
+    },
+    {
+      "id": "double-trouble",
+      "title": "Double trouble: why eggs and sperm get half",
+      "why": "See the chromosome number double in every generation when nobody halves it, then switch on the halving that meiosis does."
+    }
+  ],
+  "sci.what-is-life.cells": [
+    {
+      "id": "you-to-a-cell",
+      "title": "The size ladder: from you to a cell",
+      "why": "Step down from yourself to a hand, an ant, a mustard seed, an onion cell, a red blood cell and a bacterium, each ten times smaller."
+    },
+    {
+      "id": "onion-and-cheek",
+      "title": "Under the lens: onion skin and cheek cells",
+      "why": "Magnify a piece of onion skin and a cheek smear and see the brick-like plant cells and the soft animal cells appear."
+    },
+    {
+      "id": "potato-in-salt",
+      "title": "A potato cell in salt water",
+      "why": "Add salt to the water round a potato cell and watch water cross her skin both ways, until she shrinks from her wall and goes limp."
+    },
+    {
+      "id": "limp-to-crisp",
+      "title": "Limp to crisp: why a plant stands up",
+      "why": "Give a wilted plant water and watch the water bag in each cell swell and press on the cell wall until the stem stands."
+    }
+  ]
+}
