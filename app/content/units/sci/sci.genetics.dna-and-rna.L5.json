@@ -47,19 +47,23 @@
    "tier": "req"
   },
   {
-   "concept": "The two strands of DNA run in opposite directions",
+   "concept": "The two sides of the DNA ladder face opposite ways",
    "status": "defined",
-   "definition": "Each DNA strand has a direction, because each link of the chain has a front end and a back end. In the double helix, one strand runs one way and the partner runs the other way.",
-   "description": "Each side rail of the DNA ladder is a chain of sugar and phosphate links, and each link is lopsided. One end is different from the other, like a row of arrows all pointing the same way. Chemists call the two ends the 5-prime end and the 3-prime end, written 5' and 3'. In a double helix the two strands point in opposite ways. Where one strand runs 5' to 3' from left to right, the partner runs 5' to 3' from right to left. This looks like a small detail. It decides how copying has to be done, as the next cards show.",
+   "definition": "Each DNA strand has a front end and a back end, because every link in the chain faces the same way. In the double helix, the two strands face opposite ways.",
+   "description": "Think of children standing in a line, all facing the same way. The line has a front and a back. One side of the DNA ladder, called a strand, is like that line. It is a chain of small links, and every link faces the same way. So a strand has a front end and a back end. Now look at the picture. On the left side the links point up. On the right side they point down. The two strands of DNA always face opposite ways, like two lines of children side by side, one facing the door and one facing the window.",
    "examples": [
-    "A two-lane road has traffic going one way on the left side and the other way on the right.",
-    "Two children lying side by side head to toe fit a narrow mat. DNA strands pair in that way."
+    "On a two-lane road, the traffic on one side goes one way and the traffic on the other side goes the opposite way.",
+    "Turn the picture upside down. One side still points up and the other still points down."
    ],
    "perspectives": [],
    "one_view": "The opposite directions of the strands were shown by chemistry and X-ray work in the 1950s and 1960s. There is one honest view.",
-   "art": "A ladder with a row of small arrows on the left rail pointing up and a row on the right rail pointing down, the ends labelled 5' and 3'.",
-   "context": "This card adds one fact about the ladder, the direction of each strand, that the rest of copying depends on.",
-   "tier": "req"
+   "art": "A ladder whose two sides are chains of arrow-shaped links. The left side points up and the right side points down, with the front and back of each side marked.",
+   "context": "This card shows that each side of the DNA ladder has a front and a back. The cards on copying depend on it.",
+   "tier": "req",
+   "more": [
+    "Why does this matter? When a cell copies DNA, new links can be added only at the front of a strand. So the two sides cannot be copied in the same way. The next cards show how the cell manages it.",
+    "In other books you will see the front called the 3' end (say “three prime”) and the back called the 5' end (“five prime”). Each link holds a sugar with five carbon atoms, and chemists number them 1 to 5. At the front of the strand is carbon number 3, and at the back is carbon number 5."
+   ]
   },
   {
    "concept": "Copying is done by a team of enzymes, starting at thousands of places at once",
@@ -77,10 +81,10 @@
    "tier": "req"
   },
   {
-   "concept": "DNA polymerase can build in only one direction, and only by adding to a starter",
+   "concept": "The copying enzyme can add letters only at the front of a strand, and needs a starter",
    "status": "defined",
    "definition": "DNA polymerase adds new letters only to the 3' end of a growing strand. The enzyme cannot begin a strand from nothing. An enzyme called primase first lays down a short starter made of RNA, called a primer.",
-   "description": "DNA polymerase has two limits. First, the enzyme can add a letter only to one end of the growing chain, the 3' end. So every new strand grows in one direction only. Second, the enzyme cannot start on a bare strand. There must already be a short piece to add to. Another enzyme, primase, makes that piece. Primase lays down about ten letters of RNA, matched to the DNA. This starter is called a primer. The polymerase then extends the primer with DNA. Later the RNA primer is removed and the gap is filled with DNA. So every copying of DNA begins with a little RNA.",
+   "description": "DNA polymerase, the enzyme who builds the new strand, has two limits. The first is direction. The enzyme can add a new letter only at the front of the growing strand, the 3' end. So a strand grows forwards and never backwards. The second is the start. The enzyme can only add to a piece that is already there. So another enzyme, primase, first lays down a short starter of about ten letters, called a primer. The primer is made of RNA, a close cousin of DNA. DNA polymerase then adds DNA letters to the front of it. Later the RNA is taken out and DNA is put in its place.",
    "examples": [
     "A mason can add bricks only to the top of a wall, and needs a first row to build upon.",
     "A zip slider moves only one way to close the zip."
@@ -92,19 +96,22 @@
    "tier": "req"
   },
   {
-   "concept": "So one new strand is made in one smooth run and the other in short pieces: the Okazaki fragments",
+   "concept": "One new strand is made in one long piece, and the other in many short pieces",
    "status": "defined",
    "definition": "At an opening DNA ladder, one new strand, the leading strand, is built continuously. The other, the lagging strand, is built backwards in short pieces called Okazaki fragments, which an enzyme called ligase joins.",
-   "description": "Here is the puzzle. The ladder opens in one direction. The two old strands point opposite ways. But the polymerase builds one way only. On one old strand that is easy. The polymerase follows the opening ladder in one smooth run. This is the leading strand. On the other old strand the polymerase must build away from the opening. So a new primer is laid each time more ladder opens, and a short piece is built backwards from it. In 1968 Reiji Okazaki and Tsuneko Okazaki, at Nagoya University in Japan, found these short pieces. After Reiji died in 1975, Tsuneko Okazaki went on to show that each piece begins with an RNA primer. An enzyme called ligase joins the pieces.",
+   "description": "To be copied, the ladder opens bit by bit, like a zip. Each old strand then needs a new partner. In the picture the zip opens towards the right. The top new strand has its front towards the zip. So the enzyme follows the zip and builds one long piece. This is called the leading strand. The bottom new strand has to face the other way, so it grows away from the zip. Each time the zip opens a little more, a new bare stretch appears behind it. The enzyme has to start again there and build another short piece. This is called the lagging strand. Another enzyme, ligase, joins the short pieces into one strand.",
    "examples": [
     "In human cells each piece is about 100 to 200 letters long. In bacteria the pieces are about ten times longer.",
     "A tailor hemming a long sari border by back-stitch makes many short stitches, each one starting ahead and sewn backwards to meet the last."
    ],
    "perspectives": [],
    "one_view": "The short pieces have been caught and measured in many kinds of cell. There is one honest account.",
-   "art": "A Y-shaped opening ladder with one new strand drawn as a long unbroken arrow and the other as a row of short arrows pointing the opposite way.",
+   "art": "An opening ladder with the zip opening towards the right. Along the top old strand one long arrow points towards the zip. Along the bottom old strand three short arrows point away from it.",
    "context": "This card solves the puzzle of the two directions: one strand is made smoothly and the other in short stitched pieces.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Reiji Okazaki and Tsuneko Okazaki, at Nagoya University in Japan, found the short pieces in 1968. They are called Okazaki fragments. After Reiji died in 1975, Tsuneko went on to show that each piece begins with an RNA primer."
+   ]
   },
   {
    "concept": "The copying team checks its own work",
@@ -775,8 +782,8 @@
   },
   {
    "term": "5' and 3' ends",
-   "meaning": "The two different ends of a DNA strand. Chemists call one end 5-prime and the other 3-prime. The two strands of a ladder point in opposite directions.",
-   "example": "In a double helix, one strand runs from 5' to 3' left to right, and the other runs right to left.",
+   "meaning": "The names of the two ends of a DNA strand. The 3' end (three prime) is the front, where new letters are added. The 5' end (five prime) is the back.",
+   "example": "If one strand of a ladder has its front at the top, the other has its front at the bottom.",
    "art": "A ladder with arrows up the left rail and down the right rail, with the ends labelled."
   },
   {
