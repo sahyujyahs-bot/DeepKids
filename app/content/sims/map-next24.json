@@ -1,0 +1,88 @@
+{
+  "sci.energy.stored-energy": [
+    {
+      "id": "roll-back-jar",
+      "title": "The roll-back jar",
+      "why": "Wind the rubber band inside a jar by more or fewer turns, let go, and see how far the stored energy rolls the jar back."
+    },
+    {
+      "id": "three-hole-bottle",
+      "title": "Three holes in a bottle",
+      "why": "Change the water level and see which hole shoots furthest, which shows why a water tank sits on the roof."
+    },
+    {
+      "id": "bounce-heights",
+      "title": "The bounce ratio",
+      "why": "Drop a ball from different heights and see each bounce return to the same share of the height before, while the rest spreads out as heat and sound."
+    },
+    {
+      "id": "same-height-roads",
+      "title": "Same height, two roads",
+      "why": "Roll marbles down a steep ramp and a long one from the same height and compare how far they go, on smooth ramps and rough ones."
+    },
+    {
+      "id": "nail-pendulum",
+      "title": "The nail pendulum",
+      "why": "Catch a pendulum's thread on a nail and see the bob still climb to its start height: only height counts, not the road."
+    },
+    {
+      "id": "marble-hills",
+      "title": "Marble on the hills",
+      "why": "Place a marble on hills that stand for stored energy and see a stable valley, a tippy hilltop, and a small dip that needs only a small push to empty."
+    }
+  ],
+  "sci.forces.fields": [
+    {
+      "id": "clip-on-leash",
+      "title": "A clip on a leash",
+      "why": "Widen the gap between a magnet and a clip on a thread, slide paper or steel between, and see the field drawn as a map of arrows."
+    },
+    {
+      "id": "wind-and-warmth",
+      "title": "Arrows and numbers: two kinds of field",
+      "why": "Let a breeze into a room and compare a field that needs an arrow at each point (wind) with one that needs only a number (warmth)."
+    },
+    {
+      "id": "wandering-north",
+      "title": "The magnet pole that wanders",
+      "why": "Slide the years from 1900 to 2020 and watch the Earth's north magnetic pole drift away from the pole the Earth spins round."
+    },
+    {
+      "id": "arrow-three-numbers",
+      "title": "Three numbers of an arrow",
+      "why": "Turn and tilt a phone in the Earth's field: its three numbers change, but the total does not."
+    },
+    {
+      "id": "metal-shell",
+      "title": "A metal shell keeps a field out",
+      "why": "Put a metal shell near an electric charge and see the field vanish inside, then open a gap and see some get in."
+    }
+  ],
+  "sci.health.how-diseases-spread": [
+    {
+      "id": "sneeze-drops",
+      "title": "Where a sneeze goes",
+      "why": "Follow the big drops and tiny specks of a sneeze, then try an elbow, a mask and an open window to see what each one stops."
+    },
+    {
+      "id": "germ-three-links",
+      "title": "The chain of three links",
+      "why": "Follow germs by air, touch, water and mosquito through a way out, a path across and a way in, and block any one link to break the chain."
+    },
+    {
+      "id": "marked-hand",
+      "title": "The marked hand",
+      "why": "See a mark pass from hand to tumbler to hand to door, and compare what water alone and soap take off."
+    },
+    {
+      "id": "dip-or-pour",
+      "title": "Dip or pour: the drinking water pot",
+      "why": "Serve water from a matka by dipping a tumbler, by a long-handled ladle or by a tap, and see which keeps hands and their germs out."
+    },
+    {
+      "id": "mask-mesh",
+      "title": "A mask is a mesh",
+      "why": "Zoom into a mask's fibres, add layers or a gap at the edge, and count which drops are caught and which slip through."
+    }
+  ]
+}
