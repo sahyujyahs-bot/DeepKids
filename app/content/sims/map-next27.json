@@ -1,0 +1,83 @@
+{
+  "sci.states.plasma": [
+    {
+      "id": "gas-to-plasma",
+      "title": "From gas to plasma, bit by bit",
+      "why": "Heat and squeeze a box of hydrogen and count how many atoms have lost an electron, to see that gas turns into plasma gradually."
+    },
+    {
+      "id": "tube-light-glow",
+      "title": "A tube light: plasma you can touch",
+      "why": "Turn up the electric push in a tube light and see fast electrons make cool atoms give out light."
+    },
+    {
+      "id": "star-line-detective",
+      "title": "Read a star by its dark lines",
+      "why": "Change a star's heat and watch which dark lines show in its rainbow, as Meghnad Saha and Cecilia Payne read what stars are made of."
+    },
+    {
+      "id": "radio-sky-bounce",
+      "title": "Radio that bounces off the sky",
+      "why": "Change how fast a radio wave swings, by day and by night, and see when the plasma layer in the sky sends it back to a far town."
+    },
+    {
+      "id": "aurora-ring",
+      "title": "The Sun's wind and the aurora ring",
+      "why": "Strengthen the Sun's wind and watch the Earth's magnetic bubble squash and the aurora ring swell towards Ladakh."
+    },
+    {
+      "id": "magnet-bottle",
+      "title": "A ring of magnets to hold plasma",
+      "why": "Change the magnets and the twist of the field in a fusion machine and see when the hot plasma stays off the wall."
+    }
+  ],
+  "sci.the-very-small.atoms": [
+    {
+      "id": "paper-to-atom",
+      "title": "Cut paper in half, again and again",
+      "why": "Count the cuts that take a strip of paper down to a seed, a hair, a cell, an atom and an atom's centre."
+    },
+    {
+      "id": "electron-dot-cloud",
+      "title": "Looks that build a cloud",
+      "why": "Add looks at an electron one dot at a time and see a cloud of chances appear where books draw a track."
+    },
+    {
+      "id": "proton-vs-electrons",
+      "title": "One proton against 1,836 electrons",
+      "why": "Pile electrons on a balance until they weigh as much as one proton, to see where an atom's weight is."
+    },
+    {
+      "id": "neutron-turns-proton",
+      "title": "A neutron turns into a proton",
+      "why": "Step through one down quark turning into an up quark, and check that the charges still add up."
+    }
+  ],
+  "sci.the-very-small.inside-the-atom": [
+    {
+      "id": "atom-pictures",
+      "title": "Six pictures of the atom",
+      "why": "Step from Dalton's ball to today's cloud and see what evidence each picture explained and what it could not."
+    },
+    {
+      "id": "jump-colour-lines",
+      "title": "Energy steps and colour lines",
+      "why": "Drop hydrogen's electron from one energy step to another and read the exact colour of light that comes out."
+    },
+    {
+      "id": "held-wave-fits",
+      "title": "Only whole waves fit",
+      "why": "Fit waves on a veena string and round a ring, and see why an electron in an atom can have only certain energies."
+    },
+    {
+      "id": "orbital-shapes",
+      "title": "Shapes of the chance clouds",
+      "why": "Build four of hydrogen's clouds dot by dot and see that each is a map of chances with places the electron is never found."
+    },
+    {
+      "id": "shell-filler",
+      "title": "Fill the shells: who gives, who takes",
+      "why": "Add protons from hydrogen to argon, watch the shells fill, and see which atoms give electrons away and which take them."
+    }
+  ]
+}
