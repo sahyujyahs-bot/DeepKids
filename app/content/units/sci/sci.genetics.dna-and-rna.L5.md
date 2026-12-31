@@ -25,7 +25,7 @@
 - **Strand**: One long side rail of the DNA ladder, made of sugar and phosphate with a base on each link. *e.g.* Each half of the ladder is one strand.
 - **Double helix**: The twisted-ladder shape of DNA, with two strands wound round each other. *e.g.* A twisted rope is a double helix.
 - **Semi-conservative copying**: Copying in which each new double strand keeps one old strand and gains one new strand. *e.g.* After one copying, each of the two new DNA molecules holds one old strand and one new strand.
-- **5' and 3' ends**: The two different ends of a DNA strand. Chemists call one end 5-prime and the other 3-prime. The two strands of a ladder point in opposite directions. *e.g.* In a double helix, one strand runs from 5' to 3' left to right, and the other runs right to left.
+- **5' and 3' ends**: The names of the two ends of a DNA strand. The 3' end (three prime) is the front, where new letters are added. The 5' end (five prime) is the back. *e.g.* If one strand of a ladder has its front at the top, the other has its front at the bottom.
 - **Replication**: The copying of DNA before a cell divides. *e.g.* A cell in your bone marrow replicates its DNA before it makes two new cells.
 - **Origin**: A place on DNA where copying begins. A human cell has many thousands of origins. *e.g.* Many painters starting at different places finish a long wall sooner.
 - **Enzyme**: A molecule made by a living cell who speeds up one chemical change and is not used up. *e.g.* DNA polymerase is an enzyme who builds DNA.
@@ -84,28 +84,28 @@ The twisted-ladder shape of DNA, found in 1953, suggested that each half rebuild
 - e.g. If old and new were mixed all along, the DNA would have grown lighter with each round and never given a fully light band.
 - **James Watson and Francis Crick, in 1953:** The pairing of the bases at once suggests a way of copying: separate the strands and build a partner on each.
 - **Max Delbrück, in 1954:** Two strands wound round each other hundreds of times cannot simply be pulled apart without tangling. He proposed that the strands are cut and rejoined in pieces. The test showed otherwise, and enzymes that relieve the twisting were found later.
-### The two strands of DNA run in opposite directions · *defined*
-**Definition:** Each DNA strand has a direction, because each link of the chain has a front end and a back end. In the double helix, one strand runs one way and the partner runs the other way.
+### The two sides of the DNA ladder face opposite ways · *defined*
+**Definition:** Each DNA strand has a front end and a back end, because every link in the chain faces the same way. In the double helix, the two strands face opposite ways.
 
-Each side rail of the DNA ladder is a chain of sugar and phosphate links, and each link is lopsided. One end is different from the other, like a row of arrows all pointing the same way. Chemists call the two ends the 5-prime end and the 3-prime end, written 5' and 3'. In a double helix the two strands point in opposite ways. Where one strand runs 5' to 3' from left to right, the partner runs 5' to 3' from right to left. This looks like a small detail. It decides how copying has to be done, as the next cards show.
-- e.g. A two-lane road has traffic going one way on the left side and the other way on the right.
-- e.g. Two children lying side by side head to toe fit a narrow mat. DNA strands pair in that way.
+Think of children standing in a line, all facing the same way. The line has a front and a back. One side of the DNA ladder, called a strand, is like that line. It is a chain of small links, and every link faces the same way. So a strand has a front end and a back end. Now look at the picture. On the left side the links point up. On the right side they point down. The two strands of DNA always face opposite ways, like two lines of children side by side, one facing the door and one facing the window.
+- e.g. On a two-lane road, the traffic on one side goes one way and the traffic on the other side goes the opposite way.
+- e.g. Turn the picture upside down. One side still points up and the other still points down.
 ### Copying is done by a team of enzymes, starting at thousands of places at once · *defined*
 **Definition:** DNA replication is the copying of DNA. It begins at places called origins. At each origin an enzyme called helicase opens the ladder, and enzymes called DNA polymerases build the new strands.
 
 DNA does not copy alone. A team of enzymes does the work. Helicase is the enzyme who opens the ladder, breaking the weak bonds between paired bases. DNA polymerase is the enzyme who builds a new strand, adding one letter at a time to match the old strand. Arthur Kornberg found the first DNA polymerase in 1956. In a human cell a polymerase adds about 30 letters each second. A human cell must add about 1,200 crore new letters, 600 crore on each new strand. One polymerase working alone from one end would need more than ten years. So the cell starts at many thousands of origins, a few thousand at a time, and not all at the same moment. From each, two teams work outwards in opposite directions. The whole job takes about eight hours.
 - e.g. A bacterium has one ring of DNA and one origin. Their polymerases add about a thousand letters a second and finish in about 40 minutes.
 - e.g. Painting a long compound wall goes faster when twenty painters each start at a different spot.
-### DNA polymerase can build in only one direction, and only by adding to a starter · *defined*
+### The copying enzyme can add letters only at the front of a strand, and needs a starter · *defined*
 **Definition:** DNA polymerase adds new letters only to the 3' end of a growing strand. The enzyme cannot begin a strand from nothing. An enzyme called primase first lays down a short starter made of RNA, called a primer.
 
-DNA polymerase has two limits. First, the enzyme can add a letter only to one end of the growing chain, the 3' end. So every new strand grows in one direction only. Second, the enzyme cannot start on a bare strand. There must already be a short piece to add to. Another enzyme, primase, makes that piece. Primase lays down about ten letters of RNA, matched to the DNA. This starter is called a primer. The polymerase then extends the primer with DNA. Later the RNA primer is removed and the gap is filled with DNA. So every copying of DNA begins with a little RNA.
+DNA polymerase, the enzyme who builds the new strand, has two limits. The first is direction. The enzyme can add a new letter only at the front of the growing strand, the 3' end. So a strand grows forwards and never backwards. The second is the start. The enzyme can only add to a piece that is already there. So another enzyme, primase, first lays down a short starter of about ten letters, called a primer. The primer is made of RNA, a close cousin of DNA. DNA polymerase then adds DNA letters to the front of it. Later the RNA is taken out and DNA is put in its place.
 - e.g. A mason can add bricks only to the top of a wall, and needs a first row to build upon.
 - e.g. A zip slider moves only one way to close the zip.
-### So one new strand is made in one smooth run and the other in short pieces: the Okazaki fragments · *defined*
+### One new strand is made in one long piece, and the other in many short pieces · *defined*
 **Definition:** At an opening DNA ladder, one new strand, the leading strand, is built continuously. The other, the lagging strand, is built backwards in short pieces called Okazaki fragments, which an enzyme called ligase joins.
 
-Here is the puzzle. The ladder opens in one direction. The two old strands point opposite ways. But the polymerase builds one way only. On one old strand that is easy. The polymerase follows the opening ladder in one smooth run. This is the leading strand. On the other old strand the polymerase must build away from the opening. So a new primer is laid each time more ladder opens, and a short piece is built backwards from it. In 1968 Reiji Okazaki and Tsuneko Okazaki, at Nagoya University in Japan, found these short pieces. After Reiji died in 1975, Tsuneko Okazaki went on to show that each piece begins with an RNA primer. An enzyme called ligase joins the pieces.
+To be copied, the ladder opens bit by bit, like a zip. Each old strand then needs a new partner. In the picture the zip opens towards the right. The top new strand has its front towards the zip. So the enzyme follows the zip and builds one long piece. This is called the leading strand. The bottom new strand has to face the other way, so it grows away from the zip. Each time the zip opens a little more, a new bare stretch appears behind it. The enzyme has to start again there and build another short piece. This is called the lagging strand. Another enzyme, ligase, joins the short pieces into one strand.
 - e.g. In human cells each piece is about 100 to 200 letters long. In bacteria the pieces are about ten times longer.
 - e.g. A tailor hemming a long sari border by back-stitch makes many short stitches, each one starting ahead and sewn backwards to meet the last.
 ### The copying team checks its own work · *defined*
