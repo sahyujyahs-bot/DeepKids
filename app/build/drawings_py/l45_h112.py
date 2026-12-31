@@ -128,14 +128,22 @@ def offset(p0, p1, d):
     dx, dy = p1[0] - p0[0], p1[1] - p0[1]; L = math.hypot(dx, dy); nx, ny = -dy / L * d, dx / L * d
     return (p0[0] + nx, p0[1] + ny), (p1[0] + nx, p1[1] + ny)
 def along(p0, p1, t): return (p0[0] + (p1[0] - p0[0]) * t, p0[1] + (p1[1] - p0[1]) * t)
-b = title('Leading and lagging strands') + rect(380, 400, 18, 170, DARK, 9) + rect(412, 400, 18, 170, DARK, 9) + ''.join(thin(398, y, 412, y, BASE['ATGC'[i % 4]], 6) for i, y in enumerate(range(415, 560, 30)))
-L0, L1, R0, R1 = (389, 400), (190, 120), (421, 400), (620, 120)
+def strand_arrow(p, q, col):
+    L = math.dist(p, q); ux, uy = (q[0] - p[0]) / L, (q[1] - p[1]) / L; hx, hy = q[0] - ux * 24, q[1] - uy * 24
+    return thin(p[0], p[1], hx, hy, col, 10) + poly([(q[0], q[1]), (hx - uy * 13, hy + ux * 13), (hx + uy * 13, hy - ux * 13)], col)
+b = title('One new strand follows the zip, one goes back') + rect(380, 430, 18, 130, DARK, 9) + rect(412, 430, 18, 130, DARK, 9) + ''.join(thin(398, y, 412, y, BASE['ATGC'[i % 4]], 6) for i, y in enumerate(range(447, 550, 30)))
+L0, L1, R0, R1 = (389, 432), (190, 130), (421, 432), (610, 130)
 for p0, p1 in ((L0, L1), (R0, R1)): b += thin(p0[0], p0[1], p1[0], p1[1], DARK, 18)
-a, c = offset(L0, L1, -42); b += arrow(a[0], a[1], c[0], c[1]).replace('class="o"', 'class="o" style="stroke:#4aa3df"') + T(190, 95, 'Leading')
-for k in range(4):
-    a, c = offset(R0, R1, 50); p, q = along(a, c, .26 + .22 * k), along(a, c, .10 + .22 * k)
-    b += arrow(p[0], p[1], q[0], q[1]).replace('class="o"', 'class="o" style="stroke:#e8593b"')
-put(DNA, 'expl.4', b + T(620, 95, 'Lagging') + T(400, 590, 'Old strands unzip upwards'))
+a, c = offset(L0, L1, -44)
+b += strand_arrow(along(a, c, .08), along(a, c, .97), BLUE)
+a, c = offset(R0, R1, 48)
+for k, (t0, t1) in enumerate(((.10, .36), (.43, .68), (.75, .97))):
+    m = along(a, c, (t0 + t1) / 2)
+    b += strand_arrow(along(a, c, t1), along(a, c, t0), ORG) + circ(m[0] + 38, m[1], 17, '#fff') + T(m[0] + 38, m[1] + 7, str(k + 1))
+b += arrow(410, 410, 410, 292) + T(410, 244, 'The zip opens') + T(410, 270, 'this way') + T(410, 590, 'The ladder is still closed here')
+b += T(170, 96, 'Leading strand', 't') + T(170, 124, 'one long run', 's') + T(640, 96, 'Lagging strand', 't') + T(640, 124, 'short pieces', 's')
+b += T(150, 500, 'Built in the same') + T(150, 526, 'direction as the zip') + T(650, 500, 'Each piece is built') + T(650, 526, 'backwards: 1, 2, 3')
+put(DNA, 'expl.4', b)
 b = title('Proofreading: wrong letter out, right letter in') + rect(400, 270, 190, 210, '#f9d9a8', 60)
 for i, c in enumerate('GACTGA'): b += bead(100 + i * 80, 430, c, 24)
 for i, c in enumerate('CTGAC'): b += bead(100 + i * 80, 330, c, 24)

@@ -92,18 +92,18 @@
    "tier": "req"
   },
   {
-   "concept": "So one new strand is made in one smooth run and the other in short pieces: the Okazaki fragments",
+   "concept": "One new strand is made in one long run, and the other in short pieces",
    "status": "defined",
-   "definition": "At an opening DNA ladder, one new strand, the leading strand, is built continuously. The other, the lagging strand, is built backwards in short pieces called Okazaki fragments, which an enzyme called ligase joins.",
-   "description": "Here is the puzzle. The ladder opens in one direction. The two old strands point opposite ways. But the polymerase builds one way only. On one old strand that is easy. The polymerase follows the opening ladder in one smooth run. This is the leading strand. On the other old strand the polymerase must build away from the opening. So a new primer is laid each time more ladder opens, and a short piece is built backwards from it. In 1968 Reiji Okazaki and Tsuneko Okazaki, at Nagoya University in Japan, found these short pieces. After Reiji died in 1975, Tsuneko Okazaki went on to show that each piece begins with an RNA primer. An enzyme called ligase joins the pieces.",
+   "definition": "At the place where the ladder opens, the enzyme builds one new strand in one long run, the leading strand. The other new strand is built in short pieces, the lagging strand.",
+   "description": "Think of the ladder opening like a zip, from the bottom to the top. The enzyme can move only one way along an old strand. On one old strand, that way is the way the zip opens. So the enzyme follows the zip and builds the new strand in one long run. This is the leading strand. The other old strand points the other way, so the enzyme must build backwards, towards the part that opened earlier. The enzyme cannot wait for the whole zip to open. So each time a little more opens, the enzyme lays a primer and builds a short piece backwards. These pieces are the Okazaki fragments, and ligase joins them.",
    "examples": [
-    "In human cells each piece is about 100 to 200 letters long. In bacteria the pieces are about ten times longer.",
-    "A tailor hemming a long sari border by back-stitch makes many short stitches, each one starting ahead and sewn backwards to meet the last."
+    "Reiji Okazaki and Tsuneko Okazaki found the short pieces in 1968. In humans each piece is about 100 to 200 letters long. In bacteria the pieces are about ten times longer.",
+    "A carpet is being rolled out to the right, but you can only walk to the left. So you wait until a short stretch is unrolled, run to its far end and walk back over it. Then you wait for the next stretch."
    ],
    "perspectives": [],
    "one_view": "The short pieces have been caught and measured in many kinds of cell. There is one honest account.",
-   "art": "A Y-shaped opening ladder with one new strand drawn as a long unbroken arrow and the other as a row of short arrows pointing the opposite way.",
-   "context": "This card solves the puzzle of the two directions: one strand is made smoothly and the other in short stitched pieces.",
+   "art": "A Y-shaped opening ladder. The zip opens upwards. One new strand is a long arrow pointing up, the same way. The other is three short numbered arrows, each pointing back down towards the closed end.",
+   "context": "This card explains why one new strand is built in one long run and the other in short pieces.",
    "tier": "req"
   },
   {
