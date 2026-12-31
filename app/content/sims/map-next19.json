@@ -1,0 +1,98 @@
+{
+  "sci.light.what-is-light": [
+    {
+      "id": "romer-late-moon",
+      "title": "Rømer's late moon",
+      "why": "Move the Earth round the Sun and see Jupiter's moon Io appear up to 17 minutes late, which is how Ole Rømer found that light takes time."
+    },
+    {
+      "id": "old-starlight",
+      "title": "How old is this light?",
+      "why": "Pick the Moon, the Sun, a planet, a star or a galaxy and see how long ago the light you see left, from a second to 25 lakh years."
+    },
+    {
+      "id": "sail-on-sunlight",
+      "title": "Sailing on sunlight",
+      "why": "Change the size of a mirror sail and the days gone by, and see the tiny push of sunlight add up to a great speed."
+    },
+    {
+      "id": "light-dots-stripes",
+      "title": "Light: dots that build stripes",
+      "why": "Turn light very dim and watch single dots slowly build bright and dark stripes."
+    },
+    {
+      "id": "knock-out-plate",
+      "title": "Light knocks electrons out",
+      "why": "Slide the colour and the brightness of a lamp and find that only packets of light that are big enough free electrons from a metal."
+    },
+    {
+      "id": "comet-tail",
+      "title": "A comet's two tails",
+      "why": "Move a comet round its long path to see its tails grow, point away from the Sun, and its speed change."
+    }
+  ],
+  "sci.light.reflection": [
+    {
+      "id": "mirror-front-back",
+      "title": "What a mirror really swaps",
+      "why": "Stand a child before a mirror and see that the red hand stays on the same side: a mirror swaps front and back, not left and right."
+    },
+    {
+      "id": "rough-or-smooth",
+      "title": "Smooth or rough?",
+      "why": "Make a surface bumpier, then wet it, and see why a smooth thing shines like a mirror and a rough thing looks dull."
+    },
+    {
+      "id": "periscope-two-turns",
+      "title": "A periscope: two turns",
+      "why": "Tilt the two mirrors of a periscope until light from a kite turns twice and reaches an eye behind a wall."
+    },
+    {
+      "id": "katori-mirror",
+      "title": "A katori mirror: gather or spread",
+      "why": "Shine light into the inside and onto the back of a steel katori and see one gather the rays to a focus and the other spread them."
+    },
+    {
+      "id": "two-mirrors",
+      "title": "Two mirrors and many copies",
+      "why": "Close two mirrors like a book and count the copies of a flag: 360 divided by the angle."
+    }
+  ],
+  "sci.light.refraction": [
+    {
+      "id": "bent-pencil",
+      "title": "The pencil that looks bent",
+      "why": "Pour water round a pencil and move the eye to see why the pencil looks bent, though only the path of the light is."
+    },
+    {
+      "id": "fish-window",
+      "title": "The fish's round window",
+      "why": "Turn a fish's gaze upward and find the round window through which she sees the whole sky, and the mirror all round it."
+    },
+    {
+      "id": "make-a-lens",
+      "title": "Make a lens",
+      "why": "Change how much a lens bulges and what it is made of, or make it hollow, and watch where the rays meet."
+    },
+    {
+      "id": "two-lens-telescope",
+      "title": "A telescope from two lenses",
+      "why": "Change and slide the eye lens of a two-lens telescope to get a sharp view, and see why the far thing looks bigger and upside down."
+    },
+    {
+      "id": "shimmer-road",
+      "title": "The shimmering road",
+      "why": "Heat a road and lower the eye to see light from the sky curve upward through hot air and look like water on the road."
+    },
+    {
+      "id": "gravity-lens",
+      "title": "Gravity's lens",
+      "why": "Slide a far star behind a heavy galaxy and see its light bent round by two paths into arcs, or into a ring."
+    },
+    {
+      "id": "water-drop-lens",
+      "title": "The water-drop lens",
+      "why": "Change the size of the hole and see how a smaller, rounder drop makes the dots of a photo look bigger."
+    }
+  ]
+}
