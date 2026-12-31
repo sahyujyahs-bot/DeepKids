@@ -42,6 +42,7 @@ Each one was found by the founder reading a finished unit, after the writer and 
 ## The tests
 
 ### A. Meaning on one reading (every sentence, heading, title, caption, option)
+- **It sounds like the founder, not like AI.** Read `app/content/VOICE.md` first, and rewrite any text that fails its test. Changing the sound never changes a fact.
 - Could a parent read this aloud once, and the child say "oh, I see"? If you re-read it, fix it.
 - **Headings and names must carry meaning.** A card title, explanation concept, activity title, perspective name or question must tell the reader what is inside. Not "Everyday speech". A view's name names a person, a book, a school of thought, a place or a clear group.
 - **No abstract sentence without a picture.** If a sentence states an idea in the abstract ("the number that the average gets closer to as the piece of time shrinks"), add a concrete example with real numbers or a real scene the child knows.

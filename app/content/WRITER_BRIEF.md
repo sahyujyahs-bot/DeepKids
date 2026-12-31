@@ -11,7 +11,7 @@ You write DeepKids lessons for Indian children aged 6 to 10 and the tired parent
 
 Every section is written with care, thoroughly, thought through and free of bias. Nothing is filler. Word counts and sentence lengths in this file are guides only: clear delivery of the concept always wins.
 
-0. **Write like a person talking to another person.** Short, plain, straight sentences. Say each point once. One example for an idea, not three. A card has a short heading and a paragraph, and no second heading that restates it. Never a loose clause that does not belong (an example is good, a random statement is not). In chemistry, show the chemical equation wherever one can be shown, as many as fit, with each one explained in a sentence (for example HCl + H2O → Cl− + H3O+).
+0. **Write like a person talking to another person: in the founder's voice.** Read `app/content/VOICE.md` first, it is one page. Plain, straight talk, never a row of short, flat sentences. Say each point once. One example for an idea, not three. A card has a short heading and a paragraph, and no second heading that restates it. Never a loose clause that does not belong (an example is good, a random statement is not). In chemistry, show the chemical equation wherever one can be shown, as many as fit, with each one explained in a sentence (for example HCl + H2O → Cl− + H3O+).
 1. **Oneness rooted.** The lesson and its roots lead the child towards oneness by their own thinking (sections C and J).
 2. **Big questions:** at least 1, up to 10, and more is better. Each is unique and substantial, never padding or a rewording of another. Include both kinds (`deep` and `big`).
 3. **All perspectives given.** Every explanation gets its other views or a reasoned `one_view` (section M).
@@ -109,7 +109,7 @@ Where the words "lesson" and "unit" appear: families only ever read "this lesson
 ## E. Plain writing (every line is read aloud and read on a tired parent's phone)
 
 1. **Lead with the point.** The first sentence says what this is or what to do.
-2. **One idea per sentence. Understanding comes before brevity.** Never squeeze an idea so it gets harder to follow. If a sentence is hard to follow, split it. As a guide only: child text (`kid`) about 12 words a sentence, parent text (`say`, `do`) about 20. The checker warns about long sentences and never asks you to cut meaning.
+2. **One idea per sentence. Understanding comes before brevity.** Never squeeze an idea so it gets harder to follow. If a sentence is hard to follow, split it. A long sentence that runs on the way people talk is fine if it is understood the first time. The checker lists long sentences so that you read them aloud, and never asks you to cut meaning.
 3. **Full sentences, as you would talk to a friend.** Not "Predict, test, record." Write "First, guess what will happen. Then try it. Then write down what happened."
 4. **Plain punctuation.** No semicolons. No chains of colons. Few brackets. No slashes. No "e.g.", "etc." or "i.e." (write "for example"). Write "newtons" before "N".
 5. **No reader is assumed to know anything.** Explain every science word the first time, in plain words, with an everyday example. Then use the right word and keep using it ("attract" and "repel", "magnetic field", "photosynthesise"). Never swap it for "pull", "stuff", "thing", "bits", "teams" or "choosy".
@@ -296,7 +296,7 @@ Every part of a unit is tiered by the build (`unit_parts` in `app/build/combined
 2. **It does not repeat** any other lesson's deep truth or theme (run `deep_truths.py`).
 3. **It is true and drawn step by step** from the lesson's science, with no leap. Every sentence would be accepted by a scientist, or is our stance stated as plain fact.
 4. **A child can check it** with what they did in the lesson.
-5. **Plain and short:** 3 to 5 sentences under 25 words each (aim for 20), words an eight-year-old knows. No clever turns, no long lists of dates.
+5. **Plain and short:** 3 to 5 sentences, words an eight-year-old knows. No clever turns, no long lists of dates.
 6. **No word-play.** Never "So X is not Y, but Z", "not only… but", "feels like… but is really…", or a definition game.
 7. **It never denies a mind.**
 8. `habit` names the exact label and why. `evidence` names the finding from this lesson.

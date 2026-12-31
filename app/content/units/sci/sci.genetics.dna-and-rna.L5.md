@@ -1,290 +1,290 @@
 # DNA and RNA at work: the team that copies DNA, the messages RNA carries, and how a code of three letters becomes a protein
 `sci.genetics.dna-and-rna.L5`
 
-**Summary.** A message is written in a row of letters with no spaces. If you begin reading one letter late, do you get almost the same message, or a different one? In this lesson you translate a strip of RNA letters into a chain of coloured squares, and then start one letter late and see what happens. You meet the team of enzymes that copies DNA, the RNA messages that carry one gene at a time, and the small adaptors that give the code its meaning. You also meet the questions that are still open, such as how much of DNA does anything at all.
+**Summary.** What happens if you read a message but start one letter late? Do you get nearly the same message, or something completely different? In this lesson you will try it yourself. You'll take a strip of RNA letters, turn it into a chain of colours, and then start one letter late and see what you get. We'll also meet the enzymes who copy your DNA, the RNA messages that carry one gene at a time, and the small molecules who connect the letters to the pieces of a protein. And there are some things nobody knows yet, like how much of our DNA really does something.
 
-**Intro.** *Inside each of your cells are long messages written in only four letters, with no spaces between them. The cell reads a message and builds a part of your body from it. Scientists once took a single letter out of the middle of such a message, and the part that was built was ruined. Then they took out three letters in a row, and the part came out nearly whole. Why would losing three letters do less harm than losing one?* An earlier lesson showed DNA as a twisted ladder of four bases, and showed that each half can rebuild the other. That is the plan. This lesson is about the work. Who opens the ladder? Why is one new strand made smoothly and the other in short pieces stitched together? How does a cell copy out one gene as RNA without copying everything? And where does the meaning of the code live: in the DNA, or in whoever reads the DNA?
+**Intro.** *Inside your cells there are very long messages, written with only four letters and no spaces. The cell reads a message and makes a part of you from it. Now, some scientists took one letter out of a message like this, and what the cell made was ruined. Then they took out three letters in a row, and it came out nearly fine! How can losing three letters be better than losing one?* In an earlier lesson we saw that DNA is a twisted ladder with four letters, and that each half can be used to build the other half. But who does the building? Who opens the ladder? Why is one new side made in one go, and the other in many small pieces? When a cell needs only one gene, how does the cell copy just that one? And here is something to think about all through this lesson: how does GCU come to mean anything at all? Is the meaning in the DNA, or in whoever is reading the DNA?
 
-**The big question, asked again at the end.** A cell's message is a row of letters with no spaces. Taking out one letter ruins it, and taking out three in a row leaves it nearly whole. Why?
+**The big question, asked again at the end.** Take one letter out of a cell's message and what the cell makes is ruined. Take out three in a row and it's nearly fine. Why?
 
-**The idea a true answer holds (only IAm sees this).** The cell reads the letters in groups of three, starting from a fixed place. Each group of three stands for one building block of a protein. Take out one letter, and every group after the gap is made of different letters, so most of the blocks change. Take out three letters in a row, and only one group is lost. The groups after the gap stay the same.
+**The idea a true answer holds (only IAm sees this).** Because the cell reads three letters at a time, starting from a fixed place. Every three letters stand for one piece of a protein. If you take out one letter, all the letters after it move up by one, so nearly every group after that is different, and so are the pieces. But if you take out three in a row, the groups after the gap are the same as before. You lose just a piece or two, and the rest is fine.
 
 ## Learning outcomes
-0. I can describe the experiment that showed each new DNA molecule keeps one old strand.
-1. I can name the main members of the team that copies DNA and say what each does.
-2. I can explain why one new strand is made in short pieces, and why the ends of chromosomes need caps.
-3. I can explain how a cell copies one gene into RNA, switches genes on and off, and edits the message.
-4. I can translate RNA letters into amino acids with a code table, and show what happens when reading starts one letter late.
-5. I can explain what tRNA and the loading enzymes do, and why the meaning of the code depends on them.
-6. I can give two questions about DNA and RNA on which scientists still disagree.
+0. I can tell how people found out that each new DNA ladder keeps one old side.
+1. I can name the main enzymes who copy DNA and say what each one does.
+2. I can explain why one new strand is made in short pieces, and why chromosomes need caps at their ends.
+3. I can explain how a cell copies one gene into RNA, how genes are switched on and off, and how the message is cut and joined.
+4. I can use the code table to turn RNA letters into amino acids, and show what happens if I start one letter late.
+5. I can explain what tRNA and the loading enzymes do, and why the code would mean nothing without them.
+6. I can tell you two things about DNA and RNA that scientists still don't agree on.
 
 ## Terms
-- **DNA**: A very long molecule in every cell that carries the instructions for building and running a living being. DNA is a twisted ladder of four kinds of base. *e.g.* Most of your cells each hold about two metres of DNA, folded very small.
-- **RNA**: A molecule like DNA, usually a single strand, that carries a copy of one gene, or does work in the cell. RNA uses U where DNA uses T. *e.g.* A message RNA carries one gene from the DNA to a ribosome.
-- **Base**: One of the four kinds of letter in DNA: A, T, G and C. In RNA the letters are A, U, G and C. *e.g.* The rung of a DNA ladder is a pair of bases, A with T or G with C.
-- **Strand**: One long side rail of the DNA ladder, made of sugar and phosphate with a base on each link. *e.g.* Each half of the ladder is one strand.
-- **Double helix**: The twisted-ladder shape of DNA, with two strands wound round each other. *e.g.* A twisted rope is a double helix.
-- **Semi-conservative copying**: Copying in which each new double strand keeps one old strand and gains one new strand. *e.g.* After one copying, each of the two new DNA molecules holds one old strand and one new strand.
+- **DNA**: A very long molecule in your cells, shaped like a twisted ladder. The order of the four letters along the ladder is what the cell reads to make proteins. *e.g.* If you could stretch out all the DNA in just one of your cells, it would be about two metres long. Taller than you!
+- **RNA**: A close relative of DNA. Usually a single strand, with U where DNA has T. Some RNAs carry a copy of a gene, and some do work in the cell. *e.g.* When a cell needs a protein, one gene is copied into RNA, and the RNA goes to a ribosome.
+- **Base**: One of the four letters of DNA: A, T, G and C. In RNA they are A, U, G and C. *e.g.* Each step of the DNA ladder is two bases holding on to each other, A with T, or G with C.
+- **Strand**: One side of the DNA ladder, a long line of tiny links with one base on each link. *e.g.* Open the ladder down the middle and you have two strands.
+- **Double helix**: The twisted-ladder shape of DNA, where two strands go round and round each other. *e.g.* Take two long strings and twist them together. That's the shape.
+- **Semi-conservative copying**: The way DNA is copied, where each new ladder has one old side and one new side. *e.g.* 'Semi' means half. So half of the old ladder is kept in each new one.
 - **5' and 3' ends**: The names of the two ends of a DNA strand. The 3' end (three prime) is the front, where new letters are added. The 5' end (five prime) is the back. *e.g.* If one strand of a ladder has its front at the top, the other has its front at the bottom.
-- **Replication**: The copying of DNA before a cell divides. *e.g.* A cell in your bone marrow replicates its DNA before it makes two new cells.
-- **Origin**: A place on DNA where copying begins. A human cell has many thousands of origins. *e.g.* Many painters starting at different places finish a long wall sooner.
-- **Enzyme**: A molecule made by a living cell who speeds up one chemical change and is not used up. *e.g.* DNA polymerase is an enzyme who builds DNA.
-- **Helicase**: The enzyme who opens the DNA ladder by breaking the weak bonds between the paired bases. *e.g.* Helicase moves along the ladder like a zip slider.
-- **DNA polymerase**: The enzyme who builds a new DNA strand by adding one letter at a time to match the old strand. The enzyme also checks each letter. *e.g.* A human DNA polymerase adds about 30 letters each second.
-- **Primase**: The enzyme who lays down a short RNA starter, because DNA polymerase cannot begin a strand from nothing. *e.g.* A mason needs a first row of bricks before building higher.
-- **Primer**: The short starter piece of RNA, about ten letters, that DNA polymerase builds on. *e.g.* Every new DNA strand begins with a little RNA.
-- **Leading strand**: The new strand that is built in one smooth run, following the opening ladder. *e.g.* The leading strand grows the same way as the opening of the ladder.
-- **Lagging strand**: The new strand that is built backwards in short pieces, because the polymerase can only build one way. *e.g.* A tailor sewing a border by back-stitch makes many short stitches.
-- **Okazaki fragment**: One of the short pieces of the lagging strand, about 100 to 200 letters long in humans. Reiji Okazaki and Tsuneko Okazaki found them in 1968. *e.g.* Each fragment begins with an RNA primer.
-- **Ligase**: The enzyme who joins the short pieces of DNA into one unbroken strand. *e.g.* Ligase stitches the Okazaki fragments together.
-- **Proofreading**: The checking of each new letter by DNA polymerase. A wrong letter is cut out and replaced before the enzyme moves on. *e.g.* Proofreading brings copying slips down from about one in a lakh to about one in a crore.
-- **Mutation**: A change in the order of letters in DNA. *e.g.* A rare copying slip that stays in the DNA is a mutation.
-- **Chromosome**: One long DNA molecule wound round proteins into a compact package. A human cell has 46. *e.g.* Every human cell has 46 chromosomes in its nucleus.
-- **Telomere**: A cap of repeated letters at each end of a chromosome. In humans the repeat is TTAGGG. *e.g.* A telomere is like the plastic tip on a shoelace.
-- **Telomerase**: The enzyme who rebuilds telomeres, using a small piece of RNA as the pattern. Elizabeth Blackburn and Carol Greider found the enzyme in 1984. *e.g.* Cells that make blood keep telomerase active.
-- **PCR**: Polymerase chain reaction: a way of making many copies of one chosen stretch of DNA in a tube, by repeated heating and cooling. *e.g.* After 30 rounds of PCR there are about 100 crore copies.
-- **Gene**: A stretch of DNA that carries the information for one protein or one working RNA. Scientists use the word without one agreed definition. *e.g.* A moong seed has the genes for the shape of a moong leaf.
-- **Transcription**: The copying of one stretch of DNA into a single strand of RNA. *e.g.* A cell transcribes a gene many times to make many messages.
-- **RNA polymerase**: The enzyme who copies a gene into RNA. The enzyme needs no primer. *e.g.* RNA polymerase opens a bubble of about a dozen base pairs and moves along.
-- **Promoter**: A stretch of DNA just before a gene, where RNA polymerase begins. *e.g.* A promoter is like the start line of a race.
-- **Repressor**: A protein who sits on the DNA near a promoter and blocks a gene until a signal removes the repressor. *e.g.* In a gut bacterium, a repressor blocks the genes for cutting lactose until lactose arrives.
-- **Lactose**: The sugar in milk. *e.g.* A gut bacterium switches on lactose-cutting genes only when lactose is there.
-- **Nucleus**: The compartment in a cell of an animal, plant or fungus where the DNA is kept. *e.g.* Your DNA is inside the nucleus of each of your cells.
-- **Splicing**: The cutting out of introns from a new RNA and the joining of the exons into the finished message. *e.g.* A film editor cuts out scenes and joins the rest into a film.
-- **Intron**: A stretch of a new RNA that is cut out and not used in the finished message. *e.g.* Introns are copied into RNA and then removed.
-- **Exon**: A stretch of RNA that stays in the finished message and is joined to the other exons. *e.g.* A typical human gene has about eight or nine exons.
-- **Protein**: A long chain of amino acids, folded into one exact shape. Proteins do most of the work in a cell. *e.g.* Muscle, hair and the enzymes of your cells are mostly proteins.
-- **Amino acid**: One of twenty kinds of small piece that are joined in a chain to make a protein. *e.g.* Dal, milk and eggs give you the amino acids that your cells use.
-- **Codon**: A group of three RNA letters that stands for one amino acid, or for stop. *e.g.* GCU is a codon that means the amino acid alanine.
-- **Reading frame**: The way a row of letters is grouped into threes, set by where reading begins. Start one letter late and every codon changes. *e.g.* AUGGCUGAA read in threes is AUG, GCU, GAA, and from the second letter it is UGG, CUG.
-- **Start codon**: The codon AUG, where reading nearly always begins. It means the amino acid methionine. *e.g.* A ribosome looks for AUG to begin reading a message.
-- **Stop codon**: A codon that tells the ribosome to end the chain. There are three: UAA, UAG and UGA. *e.g.* The chain ends when the ribosome reaches UAA.
-- **tRNA**: Transfer RNA, a small folded RNA shaped like an L. One end reads a codon and the other end carries one amino acid. *e.g.* A tRNA is like a plug adaptor with a socket on one end and a pin on the other.
-- **Anticodon**: The three letters at one tip of a tRNA that pair with a codon on the message. *e.g.* A tRNA with anticodon CGA pairs with the codon GCU.
-- **Loading enzyme**: One of twenty enzymes who attach the right amino acid to the right tRNAs. They keep the meaning of the code. *e.g.* Twenty loading enzymes, one for each amino acid, keep the code table true.
-- **Ribosome**: A large machine of RNA and protein that moves along a message and joins amino acids into a chain. The joining is done by the ribosome's RNA. *e.g.* Many ribosomes can read one message together, like buses on one route.
-- **Central dogma**: The rule that sequence information passes from DNA to RNA to protein and never from protein back. Francis Crick stated it in 1958. *e.g.* The rule leaves room for RNA being copied back into DNA.
-- **Reverse transcriptase**: An enzyme who copies RNA into DNA. Howard Temin, Satoshi Mizutani and David Baltimore found the enzyme in 1970. *e.g.* The virus HIV uses this enzyme to copy their RNA into DNA.
-- **Virus**: A tiny package of DNA or RNA inside a protein coat, who can be copied only inside a living cell. *e.g.* The influenza virus carries RNA.
-- **MicroRNA**: A tiny RNA who switches off another gene's message by pairing with it. *e.g.* Victor Ambros, Rosalind Lee and Rhonda Feinbaum found the first one in a small worm in 1993.
-- **Genome**: One complete set of a living being's DNA. *e.g.* The human genome is about 300 crore base pairs in one set.
-- **Epigenetic mark**: A small chemical tag on DNA that affects whether a gene is read without changing the letters. *e.g.* A tagged gene is usually kept switched off.
-- **Methyl group**: A small group of one carbon atom and three hydrogen atoms that cells attach to some C bases as a tag. *e.g.* A methyl group on a gene usually keeps the gene switched off.
-- **Bija**: The Sanskrit word for seed. In the Charaka Samhita, bija also means what a new being grows from. *e.g.* The word bija is used for a plant seed and for the seed of a being.
-- **Minimal cell**: A cell built by people to have as few genes as possible while still growing and dividing. The smallest so far has 473 genes. *e.g.* In 2016 a team found that 149 of the 473 genes had no known job.
-- **Mitochondrion**: A small compartment inside a cell where most ATP is made. Mitochondria carry a small ring of their own DNA. *e.g.* In human mitochondria, UGA means tryptophan and not stop.
-- **Particle**: A very small piece of something. A ribosome is a particle made of RNA and protein. *e.g.* A grain of rice is made of crores of crores of particles of starch.
+- **Replication**: Copying all of the DNA before a cell divides, so that both new cells get a full set. *e.g.* Cells in the middle of your bones do this all day, because your body needs new blood cells all the time.
+- **Origin**: A place on the DNA where copying starts. One human cell has many thousands of them. *e.g.* If copying started at only one place, one cell would take years.
+- **Enzyme**: A molecule made by a living cell, who makes one particular change happen fast and is not used up. *e.g.* Chew a piece of roti for a long time and it starts to taste sweet. An enzyme in your spit is cutting the starch into sugar.
+- **Helicase**: The enzyme who opens the DNA ladder by breaking the weak bonds between the pairs. *e.g.* Helicase goes first. Nobody else in the team can copy until the ladder is open.
+- **DNA polymerase**: The enzyme who builds a new DNA strand, adding one letter at a time to match the old strand, and checking each one. *e.g.* In your cells, about 30 letters every second.
+- **Primase**: The enzyme who makes the short starter of RNA, because DNA polymerase can't start from nothing. *e.g.* Primase makes about ten letters, and then DNA polymerase takes over.
+- **Primer**: The short starter, about ten letters of RNA, that DNA polymerase adds on to. *e.g.* Later the primer is taken out and DNA is put there instead.
+- **Leading strand**: The new strand that is made in one long piece, because its front faces the zip as it opens. *e.g.* The enzyme here just follows the zip.
+- **Lagging strand**: The new strand that is made in many short pieces, because its front faces away from the zip. *e.g.* Each time the zip opens a little more, a new short piece has to be started.
+- **Okazaki fragment**: One of the short pieces of the lagging strand, about 100 to 200 letters long in humans. *e.g.* They are named after Tsuneko Okazaki and Reiji Okazaki, who found them in 1968.
+- **Ligase**: The enzyme who joins the short pieces of DNA into one long strand. *e.g.* 'Ligare' means to tie, in Latin. So ligase is the one who ties.
+- **Proofreading**: When DNA polymerase checks each new letter, and cuts out a wrong one before going on. *e.g.* Without proofreading, about one letter in a lakh would be wrong. With it, about one in a crore.
+- **Mutation**: A change in the letters of the DNA that stays there. *e.g.* If a copying mistake is missed by all the checking, it becomes a mutation.
+- **Chromosome**: One very long DNA molecule, wound tightly around proteins so that it fits. *e.g.* Most of your cells have 46 chromosomes.
+- **Telomere**: The cap at each end of a chromosome, made of the same few letters again and again. In us it's TTAGGG. *e.g.* A little of the cap is lost each time the DNA is copied, and the genes stay safe.
+- **Telomerase**: The enzyme who builds the caps again, copying from a small piece of RNA that they carry. *e.g.* The cells who make your blood keep using telomerase, because they have to go on dividing.
+- **PCR**: A way to make crores of copies of one piece of DNA in a tube, by heating and cooling the tube again and again. The full name is polymerase chain reaction. *e.g.* The Covid tests done on swabs in laboratories used PCR.
+- **Gene**: A stretch of DNA that is used to make one protein, or one working RNA. Scientists don't all agree on the exact meaning. *e.g.* A moong seed has genes that help to shape the moong leaf.
+- **Transcription**: Copying one stretch of DNA into RNA. *e.g.* When your muscles need more of a protein, the gene for it is transcribed again and again.
+- **RNA polymerase**: The enzyme who copies a gene into RNA. They don't need a starter. *e.g.* They open a small bubble in the ladder, about a dozen pairs long, and move along.
+- **Promoter**: The stretch of DNA just before a gene, where RNA polymerase starts. *e.g.* If something is sitting on the promoter, the gene can't be copied.
+- **Repressor**: A protein who sits on the DNA near a promoter and keeps a gene off, until something makes them leave. *e.g.* In E. coli, one repressor keeps the genes for cutting lactose off until there is lactose.
+- **Lactose**: The sugar in milk. *e.g.* Some people get a stomach ache from milk because their body makes very little of the enzyme that cuts lactose.
+- **Nucleus**: The part of a cell, closed off by its own membrane, where most of the DNA is kept. *e.g.* Animals, plants and fungi have one in their cells. Bacteria don't, so their DNA is just inside the cell.
+- **Splicing**: Cutting the introns out of a new RNA, and joining the exons to make the finished message. *e.g.* It happens inside the nucleus, before the message goes out to a ribosome.
+- **Intron**: A part of a new RNA that is cut out and not used in the message. *e.g.* Many of our introns are much longer than the exons next to them.
+- **Exon**: A part of a new RNA that stays, and is joined to the other exons. *e.g.* A usual human gene has about eight or nine exons.
+- **Protein**: A long chain of amino acids, folded into its own shape. Proteins do most of the work in a cell. *e.g.* Your hair is made of protein, and so is most of the dry part of your muscles.
+- **Amino acid**: A small molecule. About twenty kinds of them are joined in different orders to make proteins. *e.g.* When you eat dal, your body breaks the proteins in it into amino acids, and builds your own proteins with them.
+- **Codon**: Three RNA letters in a row that stand for one amino acid, or for stop. *e.g.* GCU is a codon. It means alanine.
+- **Reading frame**: How the letters get grouped into threes. It depends on where you start. *e.g.* AUGGCUGAA is AUG, GCU, GAA if you start at the first letter. Start at the second and it's UGG, CUG.
+- **Start codon**: The codon where reading begins, nearly always AUG. It also means the amino acid methionine. *e.g.* So almost every new protein begins with methionine. Often it is cut off later.
+- **Stop codon**: A codon that means the protein is finished. There are three: UAA, UAG and UGA. *e.g.* No tRNA pairs with these in the usual way, so the chain is let go.
+- **tRNA**: Transfer RNA. A small RNA folded into an L, with three letters at one end to pair with a codon, and an amino acid at the other end. *e.g.* It's like the adaptor you use when your plug doesn't fit the wall.
+- **Anticodon**: The three letters at one end of a tRNA, which pair with a codon on the message. *e.g.* The anticodon CGA pairs with the codon GCU, when you write them so that the partners face each other.
+- **Loading enzyme**: One of the twenty enzymes who put the right amino acid on the right tRNA. *e.g.* If one of them did it wrong each time, the same message would give a different protein.
+- **Ribosome**: The place where proteins are made. A ribosome is made of RNA and protein, moves along the message, and joins the amino acids into a chain. *e.g.* One of your cells can have lakhs of them, even crores.
+- **Central dogma**: Francis Crick's rule from 1958. Once the letters have been turned into a protein, you can't get the letters back out. *e.g.* RNA can be copied back into DNA. The rule allows that.
+- **Reverse transcriptase**: An enzyme who copies RNA into DNA. *e.g.* The virus HIV has one. Howard Temin and Satoshi Mizutani, and separately David Baltimore, first found such an enzyme in other viruses, in 1970.
+- **Virus**: A tiny packet of DNA or RNA with a coat of protein. They can make more of themselves only inside a living cell. *e.g.* The flu virus carries RNA, not DNA.
+- **MicroRNA**: A very small RNA who pairs with a message and keeps that message from being used. *e.g.* The first one was found in a tiny worm in 1993, by Victor Ambros, Rosalind Lee and Rhonda Feinbaum.
+- **Genome**: All the DNA of a living being, one full set. *e.g.* One set of ours has about 300 crore pairs of letters.
+- **Epigenetic mark**: A small chemical tag on the DNA. It changes whether a gene is used, but not the letters. *e.g.* A gene with tags on it is usually kept off.
+- **Methyl group**: One carbon atom with three hydrogen atoms. Cells put this on some of the Cs in DNA as a tag. *e.g.* If a gene has many of these near its start, it is usually kept off.
+- **Bija**: The Sanskrit word for seed. In the Charaka Samhita, bija also means the seed that a new child grows from. *e.g.* We still say beej for the seeds we sow.
+- **Minimal cell**: A cell with as few genes as people could manage, who can still grow and divide. The smallest one has 473 genes. *e.g.* When it was made in 2016, nobody knew what 149 of those genes do.
+- **Mitochondrion**: A small part inside a cell where most of the ATP is made, which the cell uses for energy. Mitochondria have a little DNA of their own. *e.g.* In your mitochondria UGA means tryptophan, not stop.
+- **Particle**: A very small piece of something. *e.g.* A speck of dust is made of crores and crores of much smaller particles.
 
 ## Explanations
 ### How we know each new DNA keeps one old strand: the test by Meselson and Stahl · *defined*
 **Definition:** When a cell copies DNA, each of the two new double strands is made of one old strand and one newly built strand. This is called semi-conservative copying.
 
-The twisted-ladder shape of DNA, found in 1953, suggested that each half rebuilds the other. But two other ways were possible. The old ladder might stay whole and a wholly new one be made. Or old and new pieces might be mixed all along both. In 1958 Matthew Meselson and Franklin Stahl tested this. They grew bacteria on food with a heavy kind of nitrogen, so that all their DNA was heavy. Then they moved the bacteria to ordinary food. After one round of copying, all the DNA weighed exactly midway between heavy and light. After two rounds, half was midway and half was light. Only half-old, half-new copying fits both results.
-- e.g. If the old ladder stayed whole, the first round would have given two kinds of DNA, heavy and light, and none in between.
-- e.g. If old and new were mixed all along, the DNA would have grown lighter with each round and never given a fully light band.
-- **James Watson and Francis Crick, in 1953:** The pairing of the bases at once suggests a way of copying: separate the strands and build a partner on each.
-- **Max Delbrück, in 1954:** Two strands wound round each other hundreds of times cannot simply be pulled apart without tangling. He proposed that the strands are cut and rejoined in pieces. The test showed otherwise, and enzymes that relieve the twisting were found later.
+DNA is a ladder with two sides, and each side tells us what the other side must be. So when a cell copies DNA, you would think the ladder opens and each old side gets a new partner. Sounds right? But we can't say it's true only because it sounds right. There are two other ways it could happen.
+- e.g. Try it with paper strips. Put two red strips side by side. Now pull them apart and give each one a white partner. Do it once more. You have four pairs now. How many of them still have some red?
+- e.g. So when one ladder becomes two, which one is the original? Neither. Each of them has half of it.
+- **James Watson and Francis Crick, in 1953:** The way the letters pair already tells us how copying could work. Open the ladder and build a new partner on each side.
+- **Max Delbrück, in 1954:** But the two strands are wound round each other so many times. If you just pull them apart, won't they get tangled? He thought the strands must be cut and joined again, piece by piece. The weighing test showed it doesn't happen like that. But his worry about the tangle was right, and later people found enzymes who undo it.
 ### The two sides of the DNA ladder face opposite ways · *defined*
 **Definition:** Each DNA strand has a front end and a back end, because every link in the chain faces the same way. In the double helix, the two strands face opposite ways.
 
-Think of children standing in a line, all facing the same way. The line has a front and a back. One side of the DNA ladder, called a strand, is like that line. It is a chain of small links, and every link faces the same way. So a strand has a front end and a back end. Now look at the picture. On the left side the links point up. On the right side they point down. The two strands of DNA always face opposite ways, like two lines of children side by side, one facing the door and one facing the window.
-- e.g. On a two-lane road, the traffic on one side goes one way and the traffic on the other side goes the opposite way.
-- e.g. Turn the picture upside down. One side still points up and the other still points down.
+Imagine you and your friends standing in a line, one behind the other, all facing the door. This line has a front and it has a back, right? One side of the DNA ladder is just like that, a long line of tiny links, all facing the same way. We call it a strand.
+- e.g. Stand facing a friend and both of you put your right hand up. Your right hand is on one side, and theirs is on the other. The two strands are like that, the same kind of thing, turned the opposite way.
+- e.g. Turn the picture of the ladder upside down. One side still faces up and the other still faces down. So there is no 'correct' way up for DNA.
 ### Copying is done by a team of enzymes, starting at thousands of places at once · *defined*
 **Definition:** DNA replication is the copying of DNA. It begins at places called origins. At each origin an enzyme called helicase opens the ladder, and enzymes called DNA polymerases build the new strands.
 
-DNA does not copy alone. A team of enzymes does the work. Helicase is the enzyme who opens the ladder, breaking the weak bonds between paired bases. DNA polymerase is the enzyme who builds a new strand, adding one letter at a time to match the old strand. Arthur Kornberg found the first DNA polymerase in 1956. In a human cell a polymerase adds about 30 letters each second. A human cell must add about 1,200 crore new letters, 600 crore on each new strand. One polymerase working alone from one end would need more than ten years. So the cell starts at many thousands of origins, a few thousand at a time, and not all at the same moment. From each, two teams work outwards in opposite directions. The whole job takes about eight hours.
-- e.g. A bacterium has one ring of DNA and one origin. Their polymerases add about a thousand letters a second and finish in about 40 minutes.
-- e.g. Painting a long compound wall goes faster when twenty painters each start at a different spot.
+Who copies DNA? Not one molecule working alone. It's a whole team of enzymes. An enzyme is a molecule made by a living cell, who makes one particular change happen very fast. One of them, helicase, opens the ladder. Another, DNA polymerase, comes behind and builds the new strand, one letter at a time, matching the old one.
+- e.g. Bacteria have just one ring of DNA and one origin. But their polymerases are much faster than ours, about a thousand letters a second, so they finish in about 40 minutes.
+- e.g. If twenty of you paint a long compound wall, each starting at a different spot, you will finish much sooner than one person who starts at one end. That's why the cell has so many origins.
 ### The copying enzyme can add letters only at the front of a strand, and needs a starter · *defined*
 **Definition:** DNA polymerase adds new letters only to the 3' end of a growing strand. The enzyme cannot begin a strand from nothing. An enzyme called primase first lays down a short starter made of RNA, called a primer.
 
-DNA polymerase, the enzyme who builds the new strand, has two limits. The first is direction. The enzyme can add a new letter only at the front of the growing strand, the 3' end. So a strand grows forwards and never backwards. The second is the start. The enzyme can only add to a piece that is already there. So another enzyme, primase, first lays down a short starter of about ten letters, called a primer. The primer is made of RNA, a close cousin of DNA. DNA polymerase then adds DNA letters to the front of it. Later the RNA is taken out and DNA is put in its place.
-- e.g. A mason can add bricks only to the top of a wall, and needs a first row to build upon.
-- e.g. A zip slider moves only one way to close the zip.
+So who does the copying? An enzyme called DNA polymerase. They sit at the front of the new strand and add one letter, then the next, then the next, and the strand keeps growing forwards. Can they add a letter at the back? No, not even one.
+- e.g. When people copy DNA in a tube, they have to put the starters in themselves. If they forget, nothing gets copied, even if there is plenty of DNA polymerase in the tube.
+- e.g. Why is the starter made of RNA? One idea is that most mistakes happen right at the beginning, and a bit of RNA is easy to spot and take out later. So the beginning gets made again, properly. We are not sure yet.
 ### One new strand is made in one long piece, and the other in many short pieces · *defined*
 **Definition:** At an opening DNA ladder, one new strand, the leading strand, is built continuously. The other, the lagging strand, is built backwards in short pieces called Okazaki fragments, which an enzyme called ligase joins.
 
-To be copied, the ladder opens bit by bit, like a zip. Each old strand then needs a new partner. In the picture the zip opens towards the right. The top new strand has its front towards the zip. So the enzyme follows the zip and builds one long piece. This is called the leading strand. The bottom new strand has to face the other way, so it grows away from the zip. Each time the zip opens a little more, a new bare stretch appears behind it. The enzyme has to start again there and build another short piece. This is called the lagging strand. Another enzyme, ligase, joins the short pieces into one strand.
-- e.g. In human cells each piece is about 100 to 200 letters long. In bacteria the pieces are about ten times longer.
-- e.g. A tailor hemming a long sari border by back-stitch makes many short stitches, each one starting ahead and sewn backwards to meet the last.
+Now think of the DNA ladder opening like a zip, a little at a time. In the picture, the zip is opening towards the right. Both old strands need a new partner, and both new partners can grow only at the front. So what happens?
+- e.g. Try it. Cover a long strip of paper with a cloth, and ask someone to pull the cloth off slowly, towards the right. Draw one line following the cloth. Now draw a second line, but this time you can only draw towards the left. You have to keep stopping and starting again, right?
+- e.g. In your cells each short piece is about 100 to 200 letters long. In bacteria the pieces are about ten times longer.
 ### The copying team checks its own work · *defined*
 **Definition:** Proofreading is the checking of each newly added letter by DNA polymerase. A wrongly paired letter is cut out and replaced before the enzyme moves on.
 
-A polymerase adds about 30 letters a second and still makes very few slips. One reason is the fit. A wrong base does not sit well against its partner. Even so, about one letter in a lakh goes in wrong. The polymerase senses the poor fit, backs up one step, cuts the wrong letter off and tries again. This is called proofreading. It brings the slips down to about one in a crore. A second team follows behind and catches most of the rest. In the end about one letter in a hundred crore is copied wrongly. The few changes that remain are called mutations, and another lesson is about them.
-- e.g. Copying the whole of a 500-page book by hand with one wrong letter would still be far less exact than a cell.
-- e.g. The proofreading needs a 3' end to cut back from. Some scientists think this is why polymerases build in one direction only.
+Thirty letters a second, and hardly any mistakes. How? First of all, a wrong letter doesn't fit. A pairs with T and G pairs with C, so if the polymerase puts a wrong letter there, the pair sits badly. Even then, about one letter in a lakh goes in wrong.
+- e.g. One cell of yours adds about 1,200 crore letters when the DNA is copied. If one in a hundred crore is wrong, that's only about 12 wrong letters in the whole cell.
+- e.g. To cut out a wrong letter, the polymerase has to be at the front of the strand. Some scientists think this is why they build in one direction only.
 ### The very end of a chromosome cannot be copied fully, so chromosomes have caps called telomeres · *defined*
 **Definition:** A telomere is a stretch of DNA at each end of a chromosome, made of one short sequence repeated thousands of times. Telomerase is an enzyme who rebuilds telomeres.
 
-The short-pieces method leaves a problem at the very end of a strand. When the last primer is removed, there is nothing beyond it to build from. So a little of the end is lost at every copying. Chromosomes are protected by caps called telomeres. In humans a telomere is the six letters TTAGGG repeated a few thousand times. A telomere carries no gene, so losing some of the repeats does no harm at first. In 1984 Carol Greider, then a student, and Elizabeth Blackburn found an enzyme who rebuilds these caps, and named the enzyme telomerase. Telomerase carries a small piece of RNA and uses that RNA as the pattern for the repeats. Cells that must divide for a whole lifetime, such as the cells that make blood, keep telomerase active.
-- e.g. The plastic tip on a shoelace stops the lace from fraying.
-- e.g. Bacteria have ring-shaped DNA with no ends, and so have no such problem.
-- **Leonard Hayflick, in 1961:** Human cells grown in dishes divide about fifty times and then stop. The shortening of telomeres was later found to be one cause of this limit.
-- **Researchers who study ageing today:** Telomeres shorten with age, but animals with long telomeres do not always live longer. Most think telomeres are one part of ageing among several, and the size of that part is argued.
+Remember the strand that is made in short pieces? Every piece needs a starter. Later the starter is taken out, and the gap is filled with DNA by adding on to the piece next door. But what about the very last one, right at the end of the chromosome? There is no piece next door. So that gap stays empty, and the new strand is a little shorter. Every single time.
+- e.g. The plastic tip on your shoelace does a job like this, it stops the end from fraying. But the tip doesn't get shorter each time you tie your shoes. A telomere does, each time the DNA is copied.
+- e.g. Bacteria don't have this problem at all. Their DNA is a ring, and a ring has no ends.
+- **Leonard Hayflick, in 1961:** He grew human cells in dishes, and saw that they divide about fifty times and then stop. Much later people found that telomeres getting shorter is one of the reasons.
+- **Researchers who study ageing today:** Telomeres do get shorter as we get older. But animals with long telomeres don't always live longer. So most of them think telomeres are one part of ageing, along with other things. How big a part? They are still arguing about it.
 ### PCR: people borrowed the cell's copying method to copy DNA in a tube · *defined*
 **Definition:** PCR, the polymerase chain reaction, is a way of making many copies of one chosen stretch of DNA in a small tube, by repeated heating and cooling with a DNA polymerase and two primers.
 
-Once the team was understood, people could use it. In 1983 the American chemist Kary Mullis thought of a way to copy one chosen stretch of DNA. Put the DNA in a tube with building blocks, a polymerase and two short primers that match the two ends of the stretch. Heat the tube to separate the strands. Cool it so the primers settle on. The polymerase builds from each primer. Now there are two copies. Repeat, and there are four. Each round doubles the number. After 30 rounds there are about 100 crore copies. The polymerase used comes from a bacterium of hot springs, and stays folded through the heating.
-- e.g. During the Covid years, laboratories across India used this method to find the virus's RNA in swabs, after first copying the RNA into DNA.
-- e.g. Forest departments use it on tiger droppings to tell which tiger passed by.
+When people saw how a cell copies DNA, they thought, can we do this too, in a tube? In 1983 Kary Mullis, a chemist in America, worked out a way. It's called PCR.
+- e.g. During Covid, laboratories all over India used PCR to look for the RNA of the virus in people's swabs. PCR copies only DNA, so they had to copy the RNA into DNA first.
+- e.g. Forest departments use it on tiger droppings. There is a little of the tiger's DNA in there, so they can tell which tiger walked past without ever seeing the tiger.
 ### To use a gene, a cell copies that one stretch into RNA · *defined*
 **Definition:** Transcription is the copying of one stretch of DNA into a single strand of RNA. The enzyme RNA polymerase does this. RNA uses the base U where DNA uses T, and has a slightly different sugar.
 
-Copying all the DNA is for making a new cell. Using the DNA is different. The cell copies out only the stretch needed, as RNA. An enzyme called RNA polymerase opens a small bubble of about a dozen base pairs. The enzyme reads one of the two strands and builds a matching strand of RNA, then moves along. Behind the bubble the DNA closes again, unchanged. The RNA is a single strand. RNA's sugar has one more oxygen atom than DNA's, which makes RNA easier to break down. That suits a message. Most RNA messages last from a few minutes to a few hours and are then taken apart, so the cell can change what is being made.
-- e.g. One gene can be copied into hundreds of RNA messages, as one page in a library can be photocopied many times while the book stays on the shelf.
-- e.g. DNA polymerase needs a primer, but RNA polymerase does not.
+All that copying was for making a new cell. But most of the time your cell is not making a new cell. The cell just needs one thing, say, a protein for your muscles. Should all the DNA be copied for that? No, only that one stretch, that one gene. And this copy is made of RNA, not DNA.
+- e.g. One gene can be copied into hundreds of RNA messages. It's like photocopying one page of a library book for the whole class. The book stays in the library.
+- e.g. Remember that DNA polymerase needs a starter? RNA polymerase doesn't. They can start on their own.
 ### Genes have switches, and a cell turns a gene on only when the product is needed · *defined*
 **Definition:** A promoter is a stretch of DNA just before a gene where RNA polymerase begins. A repressor is a protein who sits on the DNA near a promoter and blocks the gene until a signal removes the repressor.
 
-How does RNA polymerase know where a gene starts? Just before each gene is a stretch of DNA called a promoter, which the polymerase recognises. And how does a cell choose which genes to copy? In 1961 François Jacob and Jacques Monod in Paris worked this out for one case. The gut bacterium E. coli has genes for enzymes that take in and cut lactose, the sugar of milk. With no lactose about, a protein called a repressor sits on the DNA and blocks those genes. When lactose arrives, a form of the sugar attaches to the repressor. The repressor changes shape and falls off, and the genes are copied. The cell senses the food and makes only what is needed.
-- e.g. A street light with a sensor stays off by day and comes on only when the light fades.
-- e.g. Your skin cells and your liver cells hold the same genes and have different ones switched on.
-- **Jacques Monod, in 'Chance and Necessity', 1970:** This is pure mechanism. A shape fits a shape, and the appearance of purpose comes from chemistry alone.
-- **Barbara McClintock, in her Nobel lecture of 1983:** She described the genome as sensing unusual events and responding to them, and urged scientists to look closely at how cells respond.
+Almost every cell in your body has the same genes. The cells in your eye have the genes for digesting food too, but they don't use them. So there must be some way to switch genes on and off, right?
+- e.g. When the lactose is finished, the repressor goes back and sits on the DNA again. So nothing is made that isn't needed.
+- e.g. Some street lights work like this too. They have a sensor, and they come on only when it gets dark. Nobody has to go and press a switch.
+- **Jacques Monod, in his book 'Chance and Necessity', 1970:** Nobody here knows anything. One shape fits into another, that's all. It looks as if the cell has a purpose, but it's only chemistry.
+- **Barbara McClintock, in her Nobel lecture of 1983:** The cell senses when something unusual happens, and responds to it. She asked scientists to look closely at how cells do this.
 ### In cells with a nucleus, the RNA message is cut and joined before use · *defined*
 **Definition:** Splicing is the removal of stretches called introns from a new RNA and the joining of the remaining stretches, called exons, into the finished message.
 
-In 1977 two laboratories in the United States found something nobody expected. Louise Chow and Richard Roberts in one, and Susan Berget and Phillip Sharp in the other, compared a gene with the finished RNA message. The message was much shorter. Long stretches in the middle of the gene were missing from it. These stretches, called introns, are copied into RNA and then cut out. The pieces that remain, called exons, are joined. A typical human gene has about eight or nine exons. A cell can join them in different ways and leave some out. So one gene can give several different proteins. Humans have about 20,000 protein-coding genes and make several times that many kinds of protein.
-- e.g. A film editor cuts hours of recording into a two-hour film, and can cut a different version from the same recording.
-- e.g. Bacteria have almost no introns. Their messages are used as they are made.
+In 1977 some scientists took a gene and the finished RNA message made from that gene, and compared the two. They should be the same length, right? They were not. The message was much shorter. Big stretches from the middle of the gene were just missing.
+- e.g. Think of someone making a film. They shoot for many hours and then cut it down to two hours. From the same shooting they could also make a short trailer.
+- e.g. A usual human gene has about eight or nine exons. Bacteria have almost no introns, so they use their messages just as they are.
 ### The message is read in groups of three letters, from a fixed starting point · *defined*
 **Definition:** A codon is a group of three RNA letters that stands for one amino acid. The reading frame is the way the letters are grouped into threes, set by where reading begins.
 
-A message in RNA has no spaces. A row such as AUGGCUGAA is read in threes: AUG, GCU, GAA. Each group of three is a codon and stands for one amino acid. But the grouping depends on where you start. Begin one letter late and the same row reads UGG, CUG, and every codon is different. In 1961 Francis Crick, Sydney Brenner, Leslie Barnett and Richard Watts-Tobin showed this with a virus. Removing one letter from a gene ruined the protein. Removing three letters in a row left it nearly whole. So the code is read in threes from a fixed start. That start is nearly always the codon AUG.
-- e.g. THE CAT ATE THE RAT, with the first letter dropped and the threes kept, becomes HEC ATA TET HER AT.
-- e.g. Many old palm-leaf manuscripts in India were written with no spaces between the words, so the reader had to find where each word starts. A ribosome has only the start codon to go by.
+Read this: AUGGCUGAA. Can you tell where one word ends and the next one begins? The cell can't either, there are no spaces. So the cell just goes by threes: AUG, GCU, GAA. Each group of three letters is called a codon, and a codon stands for one amino acid, which is one piece of a protein.
+- e.g. Take THE CAT ATE THE RAT and drop the first letter, but still read in threes. You get HEC ATA TET HER AT.
+- e.g. Many old palm-leaf books in India were written without spaces between the words. But the reader knew the language, so they could work out where each word began. A ribosome doesn't know any words. AUG is all there is to go by.
 ### The code table: 64 codons for 20 amino acids, read by Nirenberg, Matthaei and Khorana · *defined*
 **Definition:** There are 64 possible codons. Sixty-one stand for the 20 amino acids, so most amino acids have several codons. Three codons mean stop.
 
-Four letters taken three at a time give 64 codons. Life uses 20 amino acids. So most amino acids have more than one codon. Leucine has six. Tryptophan has one. Three codons mean 'stop here'. The first codon was read in 1961, when Marshall Nirenberg and Heinrich Matthaei fed an RNA made only of U to a cell juice and got a chain of one amino acid, phenylalanine. Har Gobind Khorana then made RNAs with exact repeating patterns to read the rest. Codons that differ only in the third letter often mean the same amino acid. So many single-letter slips change nothing. A few beings read a codon or two differently. In human mitochondria, UGA means tryptophan and not stop.
-- e.g. GCU, GCC, GCA and GCG all mean the amino acid alanine.
-- e.g. In the early 1970s Khorana's team also built a gene made wholly by chemistry, a gene for a tRNA, joining 77 base pairs in order.
-- **Francis Crick, in 1968:** The code is a frozen accident. Any assignment would have served, and once life depended on one, it could no longer change.
-- **Researchers such as Stephen Freeland and Laurence Hurst, in 1998:** The real code softens the effect of slips far better than nearly all of a million random codes tried on a computer. That suggests the code was improved by selection before it froze.
+How many codons can there be? You have four choices for the first letter, four for the second and four for the third. 4 × 4 × 4, that makes 64. But living beings use only about 20 amino acids. So what are all the others doing?
+- e.g. CUU, CUC, CUA, CUG, UUA and UUG all mean leucine. But AUG is the only codon for methionine, and it's also the start.
+- e.g. In the early 1970s Khorana's team did something nobody had done before. They built a whole gene from chemicals, joining 77 pairs of letters in the right order.
+- **Francis Crick, in 1968:** It's an accident that got stuck. Any other table would also have worked. But once living beings depended on this one, changing it would spoil everything, so it stayed.
+- **Researchers such as Stephen Freeland and Laurence Hurst, in 1998:** They made a million other tables on a computer and checked how much harm a one-letter mistake does in each. The real one was better than nearly all of them. So maybe it wasn't just an accident. Maybe it got better little by little, before it got stuck.
 ### tRNA is the adaptor: one end reads a codon and the other end carries the amino acid · *defined*
 **Definition:** A transfer RNA, or tRNA, is a small folded RNA. One end has three letters, the anticodon, that pair with a codon. The other end carries the matching amino acid.
 
-An amino acid and a codon have no likeness. Nothing in the shape of alanine fits the letters GCU. In 1955 Francis Crick guessed that there must be small adaptor molecules, each able to hold one amino acid and to recognise one codon. In 1958 Mahlon Hoagland and Paul Zamecnik found them. They are small RNAs, about 75 to 90 letters long, folded into an L shape. They are called transfer RNA, or tRNA. At one tip are three letters, the anticodon, which pair with a codon on the message. At the other tip hangs the amino acid. In 1965 Robert Holley read the full letter order of one tRNA, the first for any RNA.
-- e.g. A plug adaptor has pins on one side that fit the wall socket and holes on the other that fit a foreign plug.
-- e.g. An interpreter at a meeting must know both languages. A tRNA 'knows' base pairing at one end and holds an amino acid at the other.
+The message says GCU, and GCU means alanine. But there is nothing in alanine that looks like GCU, or fits GCU. They have nothing to do with each other. So who brings the two together?
+- e.g. If the message says GCU, the tRNA who pairs there has CGA. Check it: G with C, C with G, U with A.
+- e.g. Robert Holley and his team were the first to read all the letters of a tRNA, in 1965. Nobody had read any RNA fully before that. It took them about seven years to get enough of that one tRNA from yeast and read the 77 letters.
 ### The meaning of the code is kept by twenty loading enzymes · *defined*
 **Definition:** An aminoacyl-tRNA synthetase is an enzyme who attaches one kind of amino acid to the tRNAs meant for that amino acid. There are twenty kinds, one for each amino acid.
 
-Who puts the right amino acid on each tRNA? Twenty enzymes do, one for each amino acid. Each has a pocket for one amino acid and a surface that recognises the right tRNAs. They err about once in ten thousand loadings. Here lies a deep point. In 1962 a team including François Chapeville and Seymour Benzer loaded a tRNA with one amino acid and then changed that amino acid chemically into another. The ribosome used the tRNA as usual and put the changed amino acid into the protein. So the ribosome never checks the amino acid. The code table is true only because these twenty enzymes keep it true. Change one of them, and the same DNA would mean something else.
-- e.g. A post office delivers whatever is in the envelope. The address is right only if the person who filled the envelope got it right.
-- e.g. Engineers have added new loading enzymes to bacteria, so that one codon now puts in an amino acid that nature does not use.
-- **Christian de Duve, in 1988:** He called the matching done by these enzymes a second genetic code, older and more basic than the codon table.
-- **Marcello Barbieri and others who study biological codes:** A code is a set of pairings that chemistry does not force and that some agent keeps. On this view the cell holds real conventions, as a language does. Many biologists think 'convention' is only a manner of speaking.
+So who puts the right amino acid on each tRNA? There are twenty enzymes for this, one for each amino acid. Each of them holds their own amino acid in a pocket, finds the right tRNA, and joins the two. They get it wrong only about once in ten thousand times.
+- e.g. If you put the wrong letter in an envelope, the post office will still deliver it to the address. They read the address, they don't open the envelope. The ribosome is like that too.
+- e.g. People have used this. They gave bacteria a new loading enzyme, and now one codon in those bacteria brings an amino acid that living beings don't usually use.
+- **Christian de Duve, in 1988:** He called this matching a second genetic code. He thought it is older than the table of codons, and that the table depends on it.
+- **Marcello Barbieri and others who study codes in living beings:** Chemistry doesn't force GCU to mean alanine. Someone has to keep it that way, just as people keep the meaning of a word. So cells really do have rules of their own, like a language. Many biologists don't agree, and say 'rules' is only a way of talking.
 ### The ribosome joins the amino acids, and the working centre of the ribosome is RNA · *defined*
 **Definition:** A ribosome is a large particle of RNA and protein that moves along an RNA message, takes in loaded tRNAs one by one and joins their amino acids into a chain. The joining is done by the ribosome's RNA.
 
-The ribosome has two parts that close round the message. Inside are three seats for tRNAs. A loaded tRNA enters the first seat and pairs with the codon there. The growing chain is passed onto the new amino acid. The ribosome shifts along by one codon, and the emptied tRNA leaves from the third seat. A human ribosome adds about five amino acids a second. From about 1980 the Israeli scientist Ada Yonath worked to grow crystals of ribosomes, which most colleagues thought could not be done. She used ribosomes from heat-loving microbes, because they are sturdy. In 2000 the full shapes were mapped. At the spot where amino acids are joined there is only RNA, with no protein nearby.
-- e.g. Many ribosomes follow one another along a single message, like buses along one route.
-- e.g. Several antibiotics work by blocking the ribosomes of bacteria, which differ slightly from ours.
-- **Harry Noller, in 1992:** He removed nearly all the protein from ribosomes and found that they could still join amino acids. He concluded that RNA does the work, years before the shape was seen.
-- **Ada Yonath, Thomas Steitz and Venkatraman Ramakrishnan, who shared the Nobel Prize in Chemistry in 2009:** Their maps showed the joining site atom by atom and confirmed that the ribosome is an RNA machine helped by proteins.
+Now we have the message, and we have the tRNAs carrying their amino acids. Where do they all meet? At the ribosome. The ribosome has two parts, and they close around the message like a bun around a tikki.
+- e.g. Many ribosomes can follow each other along one message, like buses on the same route. Each one makes a full protein.
+- e.g. Some antibiotics work by blocking the ribosomes of bacteria. Ours are a little different, so ours can go on working.
+- **Harry Noller, in 1992:** He took nearly all the protein out of ribosomes, and they could still join amino acids. So he said that the RNA must be doing it. This was years before anyone saw the shape.
+- **Ada Yonath, Thomas Steitz and Venkatraman Ramakrishnan, who shared the Nobel Prize in Chemistry in 2009:** They made maps that show every atom at the place where the joining happens. The maps showed that Noller was right. The RNA does the joining, and the proteins help.
 ### Information passes from DNA to RNA to protein, sometimes from RNA back to DNA, and never from protein back · *defined*
 **Definition:** Sequence information in cells passes from DNA to DNA, from DNA to RNA and from RNA to protein. In some cases it passes from RNA to DNA. It has never been found to pass from protein back to RNA or DNA.
 
-In 1958 Francis Crick stated a rule. Once the order of letters has been turned into the order of amino acids in a protein, it cannot get back out. He called this the central dogma. Many people wrongly took it to mean 'DNA makes RNA makes protein, and nothing else'. Then Howard Temin, studying a virus who causes tumours in chickens, proposed that the virus copies their RNA into DNA. He was doubted for six years. In 1970 Temin with Satoshi Mizutani, and David Baltimore separately, found the enzyme who does it, named reverse transcriptase. Crick's careful rule still stood. Telomerase works the same way, and so do the laboratory tests that find RNA viruses.
-- e.g. The virus HIV copies their RNA into DNA with reverse transcriptase, and some medicines against HIV block this enzyme.
-- e.g. No enzyme is known who can read a protein's amino acids and write out the matching RNA.
-- **Francis Crick, in 1958 and again in 1970:** The rule is only about sequence passing out of protein. He later said 'dogma' was a poor choice of word, because he meant a bold guess and not a belief beyond doubt.
-- **Biologists such as Denis Noble:** The rule is true and narrow. Proteins and the whole cell decide which DNA is read, when and how. So influence runs in every direction, even if letter order does not.
+DNA to RNA to protein. Can it also go backwards? Can a cell look at a protein and write out the RNA for it?
+- e.g. The virus HIV also copies their RNA into DNA. Some medicines against HIV work by blocking the enzyme who does this.
+- e.g. Look at the code table again. Alanine has four codons. So even if you know that a protein has alanine at some place, you can't tell which of the four was in the gene.
+- **Francis Crick, in 1958 and again in 1970:** The rule is only about the order of letters. It can't come back out of a protein. Later he said 'dogma' was a bad word to choose, because he meant a bold guess, and people thought it meant something you are not allowed to doubt.
+- **Biologists such as Denis Noble:** The rule is true, but it's a small one. Proteins and the whole cell decide which genes are read, and when, and how much. So the cell also acts on the DNA. It's not only one way.
 ### Most RNA is never translated, and scientists disagree about how much of our DNA does anything · *debated*
 **Definition:** Only about 1 to 2 parts in 100 of human DNA codes for protein. Much of the rest is copied into RNA at some time. How much of that has a job is disputed.
 
-Only a small part of human DNA, about 1 to 2 parts in 100, spells out proteins. Yet most of the rest is copied into RNA somewhere, sometime. Some of these RNAs have clear jobs. In 1993 Victor Ambros, Rosalind Lee and Rhonda Feinbaum found a tiny RNA in a small worm who switches off another gene's message by pairing with it. Gary Ruvkun's laboratory showed how. Thousands of such microRNAs are now known. But what of the rest? In 2012 a large project called ENCODE reported that about 80 parts in 100 of human DNA shows some activity. Critics replied that activity is not the same as usefulness. The argument continues.
-- e.g. An onion has about five times as much DNA in each cell as a human. If nearly all DNA were needed, why would an onion need five times more?
-- e.g. Some stretches once called junk have turned out to hold switches for genes far away.
-- **The ENCODE project's lead writers, in 2012:** Most of the genome is copied, bound by proteins or chemically marked in some cell type. They counted all of that as function.
-- **Critics such as Dan Graur and T. Ryan Gregory:** A stretch has a function only if losing it would matter to the being. By that test, studies comparing species suggest somewhere between about 5 and 15 parts in 100 of human DNA is needed (Graur and colleagues put it at under 10).
+How much of your DNA is for making proteins? Take a guess. Half? It's only about 1 or 2 parts in 100. So what is all the rest doing?
+- e.g. About half of our DNA is made of stretches that got copied and pasted into new places again and again, over a very long time.
+- e.g. Some stretches that people used to call junk turned out to be switches, for genes that are quite far away.
+- **The main writers of the ENCODE project, in 2012:** Most of our DNA is copied into RNA, or held by proteins, or tagged, in some kind of cell. They counted all of this as doing a job.
+- **Others such as Dan Graur and T. Ryan Gregory:** A stretch has a job only if losing it would matter to the being. If you count like this, and compare different animals, only about 5 to 15 parts in 100 of our DNA is needed. Graur's team says less than 10.
 ### Cells copy chemical marks on DNA as well as the letters · *debated*
 **Definition:** An epigenetic mark is a small chemical tag on DNA, or on the proteins DNA is wound round, that affects whether a gene is read without changing the letters.
 
-The letters are not all that is copied. Cells attach small chemical tags, called methyl groups, to some C bases. A tagged gene is usually kept switched off. When DNA is copied, the new strand has no tags at first. An enzyme then reads the tags on the old strand and puts matching tags on the new one. So a skin cell's daughters remember to be skin cells. The embryologist Conrad Waddington coined the word epigenetics in 1942 for such influences beyond the genes. Food, stress and surroundings can change some tags during a life. Whether such changes pass to children and grandchildren in humans is disputed.
-- e.g. A honeybee larva fed royal jelly becomes a queen, and a larva with the same DNA fed plain food becomes a worker. The two end up with different tags.
-- e.g. In a calico cat, each patch of fur colour shows which of two X chromosomes was switched off in that patch.
-- **Researchers such as Edith Heard, who study these marks in mammals:** In mammals nearly all tags are wiped clean when eggs and sperm are made. Passing on of acquired tags is rare at most, and the human studies are weak.
-- **Researchers such as Eva Jablonka:** In plants and small worms, passing on of acquired marks over several generations is well shown. Inheritance is wider than DNA letters, and humans should not be assumed to be an exception.
+Your skin cells and your liver cells have the same letters. But when a skin cell divides, you get two skin cells, never a liver cell. How do the new ones know what they are?
+- e.g. Every honeybee larva could become a queen or a worker. The ones who are fed plenty of royal jelly become queens. The DNA letters could be exactly the same, but the tags end up different.
+- e.g. Have you seen a cat with orange and black patches? Those cats have two X chromosomes in each cell, and one of them is switched off. In each patch, the colour tells you which one was switched off there.
+- **Researchers such as Edith Heard, who study these tags in mammals:** In mammals nearly all the tags are wiped clean when eggs and sperm are made. So passing them on must be very rare, if it happens at all. The studies on humans are not strong enough to say.
+- **Researchers such as Eva Jablonka:** In plants and small worms, tags that changed during a life have been passed on for several generations. So it's not only the letters that are inherited. Why should we think humans are any different?
 ### Bija and its parts: how Charaka's school of medicine in ancient India thought about what is passed on · *idea*
 **Definition:** In the Charaka Samhita, an Ayurvedic text compiled around two thousand years ago, bija means the seed from which a new being grows. The text speaks of parts of the seed that correspond to parts of the body.
 
-People thought carefully about heredity long before DNA. The Charaka Samhita, in its section on the body called the Sharirasthana, says that a new being arises from several things together. It names what comes from the two who provide the seed, and also the food that nourishes, what suits the growing child, the mind and the self. The text also speaks of the seed as having parts. If one part of the seed is damaged, the text says, the organ that grows from that part is affected. This is a striking guess that heredity comes in separate pieces. It seems to have been reasoned from observation, and was not found by experiment.
-- e.g. Greek writers of the Hippocratic school, about 400 BCE, proposed that tiny pieces from every part of the body gather to form the seed.
-- e.g. Gregor Mendel's pea experiments, printed in 1866, gave the first tested evidence for separate pieces of heredity.
-- **The Charaka Samhita, Sharirasthana:** A being is shaped by many sources together, and the seed is only one of them. Food, surroundings and mind are named beside it.
-- **Many historians of Indian medicine:** Such passages show careful reasoning from observation. They should be read in their own terms. To claim that they described genes or DNA reads later science back into them.
+Long before anyone knew about DNA, people were asking the same question. Why do children look like the people they come from? What is it that gets passed on?
+- e.g. People in Greece were thinking about it too. Around 400 BCE some of their doctors wrote that tiny pieces from every part of the body come together to make the seed.
+- e.g. The first person to test it was Gregor Mendel. He grew thousands of pea plants and counted, and in 1866 he published what he found. What is passed on really does come in separate pieces.
+- **The Charaka Samhita, in the part on the body, called Sharirasthana:** Many things together make a being, and the seed is only one of them. Food, surroundings and mind also count.
+- **Many historians of Indian medicine:** These people looked carefully and thought carefully, and we should read what they actually said. If we say that they knew about genes or DNA, we are putting our own ideas into their book.
 ### People can write a whole genome, and still do not know what a third of the simplest cell's genes do · *idea*
 **Definition:** A minimal cell is a cell built by people to have as few genes as possible while still growing and dividing. The smallest one made so far has 473 genes.
 
-How well do we understand copying and reading? One test is to build. In 2010 a team led by Craig Venter, Hamilton Smith and Clyde Hutchison made the whole DNA of a small bacterium by chemistry, about 10 lakh base pairs, and placed that DNA in a cell of a related kind. The cell lived and divided, run by the written genome. In 2016 the team cut the genome down, gene by gene, to the fewest the cell could live with: 473. Then came the honest surprise. Nobody could say what 149 of those genes do. They are needed for life, and their jobs were unknown. Since then some have been worked out, and many have not.
-- e.g. The team's cell still needed an existing living cell to start in. Nobody has built a living cell from chemicals alone.
-- e.g. E. coli has about 4,300 genes and a rice plant about 37,000.
-- **Craig Venter and his team:** Life can be described as a DNA software system. Write the software correctly and the cell follows.
-- **Critics of the 'software' picture, such as the historian of science Evelyn Fox Keller:** The written DNA did nothing until that DNA sat inside a living cell full of enzymes, ribosomes and membranes made by earlier cells. The reader was borrowed, and nobody can yet write a reader.
+If you really understand how something works, you should be able to make it, right? So some people tried. In 2010 Craig Venter, Hamilton Smith, Clyde Hutchison and their team made the whole DNA of a small bacterium, starting from chemicals. That was about 10 lakh pairs of letters. Then they put this DNA into a cell of another, closely related kind of bacterium. And the cell lived, and divided!
+- e.g. The team made the DNA, but they did not make the cell. They needed a living cell to put the DNA into. Nobody has made a living cell from chemicals alone.
+- e.g. 473 is really very few. E. coli, who live in your gut, have about 4,300 genes, and a rice plant has about 37,000.
+- **Craig Venter and his team:** DNA is like software. If you write it correctly and put it into a cell, the cell does what it says.
+- **Others, such as the historian of science Evelyn Fox Keller:** That DNA did nothing at all until it was inside a living cell, a cell that was already full of enzymes, ribosomes and membranes made by earlier cells. So who was reading the software? They had to borrow the reader, and nobody knows how to write a reader yet.
 
 ## Mostly agreed
-- The twisting that builds up ahead of an opening DNA ladder is relieved by enzymes who cut a strand, let the strand turn and rejoin the ends. *How we know:* In 1971 James Wang found the first of these enzymes, now called topoisomerases, in bacteria. Without them, copying stalls within a short distance. Some antibiotics and some cancer medicines work by blocking them.
-- The first full letter order of an RNA showed that RNA molecules fold back on themselves into exact shapes. *How we know:* Robert Holley's team at Cornell University took about seven years to purify one tRNA from yeast and read the 77 letters of the molecule, finishing in 1965. The order showed stretches that could pair with each other, giving a clover-leaf pattern. X-ray work in 1974 showed the folded L shape.
-- Modified letters in an RNA message can keep a cell from destroying the message as foreign. *How we know:* In 2005 Katalin Karikó and Drew Weissman showed that RNA made with one changed base did not set off the alarm that ordinary laboratory-made RNA does. This made RNA vaccines possible, and they received the Nobel Prize in Physiology or Medicine in 2023.
+- When the DNA ladder is opened, the part ahead gets twisted tighter and tighter. There are enzymes who fix this. They cut a strand, let it turn, and join it again. *How we know:* James Wang found the first of these enzymes in bacteria in 1971. They are called topoisomerases. Without them the copying soon gets stuck. Some antibiotics and some cancer medicines work by blocking them.
+- RNA doesn't stay a straight line. The strand folds back on itself into its own exact shape. *How we know:* Robert Holley and his team at Cornell University read all 77 letters of one tRNA from yeast. It took them about seven years, and they finished in 1965. When they looked at the letters, they saw that some parts could pair with other parts of the same strand, and that would fold it into a clover leaf. In 1974 X-ray pictures showed the full shape, an L.
+- If you change one kind of letter in an RNA message a little, the cell doesn't treat the message as an invader. *How we know:* Usually, when RNA made in a laboratory is put into cells, they raise an alarm. In 2005 Katalin Karikó and Drew Weissman showed that with one changed letter the alarm doesn't go off. RNA vaccines became possible because of this, and the two of them got the Nobel Prize in 2023.
 
 ## How we found out
-**George Gamow, Francis Crick, Marianne Grunberg-Manago, Severo Ochoa, Marshall Nirenberg, Heinrich Matthaei, Har Gobind Khorana, Robert Holley, 1954 to 1966.** After the shape of DNA was found in 1953, the question was how four letters could spell twenty amino acids. At first people tried to solve it by pure thought. In 1954 the physicist George Gamow proposed that amino acids fit into diamond-shaped holes between the bases. In 1957 Francis Crick and two colleagues proposed a 'comma-free' code so neat that it gave exactly twenty meaningful codons. Both ideas were admired, because they were clever and gave the right number. Both were wrong. The answer came from the laboratory bench. In 1955 Marianne Grunberg-Manago, working in Severo Ochoa's laboratory in New York, had found an enzyme that strings RNA letters together without any pattern to copy. In 1961 Marshall Nirenberg and Heinrich Matthaei used that enzyme to make RNA of U alone, added that RNA to juice from broken bacteria, and got a protein made of one amino acid. Har Gobind Khorana, who was born in a village called Raipur, in Punjab in British India, now in Pakistan, built RNAs with exact repeats and settled most of the remaining codons. By 1966 all 64 had been read.  
-*What people believed before:* People thought the code could be worked out by reasoning about shapes and numbers. Gamow's diamond code and Crick's comma-free code were believable because each gave exactly twenty amino acids. Experiments with artificial RNA showed that the real code is neither: it has several codons for most amino acids and is read from a fixed start.
+**George Gamow, Francis Crick, Marianne Grunberg-Manago, Severo Ochoa, Marshall Nirenberg, Heinrich Matthaei, Har Gobind Khorana, Robert Holley, 1954 to 1966.** By 1953 people knew the shape of DNA. Now the question was, how can four letters spell twenty amino acids? At first people tried to work it out just by thinking. In 1954 George Gamow, a physicist, said that maybe there are diamond-shaped holes between the letters, and each amino acid fits into its own hole. In 1957 Francis Crick and two others came up with a code that gives exactly twenty codons that make sense. Both ideas were so clever, and both gave the right number, twenty. And both were wrong! You can't always find out by thinking. Someone has to test it. In 1955 Marianne Grunberg-Manago, working in Severo Ochoa's laboratory in New York, had found an enzyme who joins RNA letters together without copying from anything. In 1961 Marshall Nirenberg and Heinrich Matthaei used this enzyme to make an RNA of only U, added that RNA to the juice of broken bacteria, and got a protein with only one amino acid in it. That was the first codon anyone read. Har Gobind Khorana was born in Raipur, a village in Punjab in British India, which is in Pakistan now. He made RNAs with patterns that repeat exactly, and that settled most of the others. By 1966 all 64 had been read.  
+*What people believed before:* People thought they could work out the code just by thinking about shapes and numbers. Gamow's diamond code and Crick's comma-free code both gave exactly twenty amino acids, so people believed them. When the experiments were done, it was neither. The real code has more than one codon for most amino acids, and it's read in threes from a fixed start.
 
 ## Challenging perspectives
-- **Most of the human genome has a function.** (The ENCODE project, 2012; *debated*)  
-  For: About 80 parts in 100 of the genome is copied into RNA, bound by proteins or chemically marked in at least one kind of cell.  
-  Against: Beings with similar bodies have wildly different amounts of DNA. Most of the human genome changes freely between species, as unneeded sequence would. About half of it is made of copied mobile elements.
-- **The genetic code is a frozen accident and could just as well have been different.** (Francis Crick, 1968; *debated*)  
-  For: Nothing in chemistry forces most codons to mean what they do. Engineers can reassign codons in bacteria, and a few natural variants exist.  
-  Against: The real code reduces the harm of slips better than nearly all random codes. Some amino acids do show a weak chemical liking for their own codons or anticodons, as Michael Yarus's group has reported.
-- **DNA is a program, and a cell is a machine that runs it.** (Many molecular biologists since the 1960s, and Craig Venter's team; *debated*)  
-  For: A genome written by chemistry and placed in a cell took over that cell. Changing a gene changes the being in predictable ways.  
-  Against: A program needs a computer built separately. In life the 'computer' is made by the 'program', and the program is read, cut, tagged and repaired by the computer. Writers such as Denis Noble and Evelyn Fox Keller say the comparison hides this loop.
-- **Experiences of grandparents change the health of grandchildren through marks on DNA.** (Marcus Pembrey, Lars Olov Bygren and colleagues, from studies of a Swedish parish, 2000s; *minority*)  
-  For: Records from Överkalix suggested links between food supply in a grandparent's childhood and length of life in grandchildren. In worms and plants such passing on is well shown.  
-  Against: The human studies are small, and families share food habits and surroundings as well as DNA. In mammals most marks are erased when eggs and sperm form.
+- **Most of our DNA has a job.** (The ENCODE project, 2012; *debated*)  
+  For: About 80 parts in 100 of our DNA is copied into RNA, or held by proteins, or tagged, in at least one kind of cell.  
+  Against: Living beings with bodies very much alike can have very different amounts of DNA. Most of our DNA has also been changing freely over time, as you would expect if nobody needed those letters. And about half of it is made of stretches that got copied and pasted again and again.
+- **The code is an accident that got stuck. It could just as well have been a different one.** (Francis Crick, 1968; *debated*)  
+  For: Nothing in chemistry forces most codons to mean what they mean. People have changed the meaning of a codon in bacteria, and a few living beings already read one or two codons differently.  
+  Against: The real code does less harm when there is a mistake than nearly all the random codes people have tried. Also, some amino acids do stick a little to their own codons or anticodons, as Michael Yarus's group has reported. So it may not be only an accident.
+- **DNA is a program, and the cell is a computer that runs it.** (Many molecular biologists since the 1960s, and Craig Venter's team; *debated*)  
+  For: When people made a whole genome from chemicals and put it in a cell, the cell began to live by the new genome. And if you change a gene, you can often tell what will change in the living being.  
+  Against: Someone builds a computer first, and then you put a program in. But in a cell, the DNA is used to make the 'computer', and the 'computer' reads, cuts, tags and repairs the DNA. Each one makes the other. Writers such as Denis Noble and Evelyn Fox Keller say we forget this when we call it a program.
+- **What happened to your grandparents can change your health, through tags on the DNA.** (Marcus Pembrey, Lars Olov Bygren and colleagues, from studies of a Swedish parish, 2000s; *minority*)  
+  For: In Överkalix, a small place in Sweden, old records seemed to show a link between how much food people had as children and how long their grandchildren lived. And in worms and plants, tags really are passed on.  
+  Against: The studies on humans are small. Families also share the same food, the same home and the same habits, not just DNA. And in mammals most tags are wiped clean when eggs and sperm are made.
 
 ## Roots
 You have translated a strip of letters into a chain, and seen it change when you began one letter late. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the One-Letter-Late Test, the same strip of letters gave a different chain when you began one letter later. Nothing on the strip had changed. Nothing on the strip said where a word begins, or which square belongs to which three letters. Your starting point and your code table supplied that. So the instructions for a living being belong to the DNA and the cell's readers together.  
-*Habit it breaks:* We call DNA 'the blueprint' or 'the instructions' and picture the whole being written inside one molecule. That makes DNA look like a complete thing that could stand alone. The test shows that letters need a reader, and in a cell the reader is tRNAs, loading enzymes and ribosomes, made by an earlier cell.  
-*Evidence:* Starting at letter 1, the strip should give ten amino acids and a stop. Starting at letter 2, eight of the ten should be different. Starting at letter 3, the chain should stop after one.
+**Deep truth.** In the One-Letter-Late Test you used the same strip each time. You started one letter later, and you got a different chain. Nothing on the strip changed. And nothing on the strip told you where to start, or which three letters mean what. You brought that, with your starting point and your code table. It's the same in a cell. The instructions for a living being are not in the DNA alone. They are in the DNA and the cell's readers together.  
+*Habit it breaks:* We often say DNA is 'the blueprint', as if the whole of you is written inside one molecule, and that molecule could be complete all alone. But you just saw that letters need a reader. In a cell, the readers are the tRNAs, the loading enzymes and the ribosomes, and all of them were made by a cell that came before.  
+*Evidence:* If you start at letter 1, you should get ten amino acids and then stop. If you start at letter 2, eight of the ten should be different. If you start at letter 3, the chain should stop after just one.
 
-- *who am i:* You did not begin as a strand of DNA alone. You began as a living cell, with DNA and with the readers of DNA already at work. Those readers were made by an earlier cell, and that cell's by an earlier one. So you are a reading that has never stopped, and no one part of you holds the whole.
-- *what is life:* A row of letters in a tube does nothing. A cell without DNA cannot renew their parts. Life is the two together, each making the other possible. Every known living being reads the letters in nearly the same way, which tells us they all descend from the same first readers.
-- *what is this world:* A message is not found in marks alone, on a palm leaf or in a cell. It appears where marks meet something that can respond to them. The living world is full of such meetings. Looking closely, it is hard to find any thing whose meaning sits wholly inside that thing.
+- *who am i:* You didn't begin as a strand of DNA all alone. You began as a living cell, with the DNA in it, and with everyone who reads the DNA already working. That cell came from cells before, and those came from cells before them. It never stopped in between. So which part of you is really 'you'? Is it the DNA, or the readers, or neither of them alone?
+- *what is life:* DNA in a tube, all alone, does nothing. A cell with no DNA can't make new parts, and after some time the cell dies. Life goes on only when both are together. And nearly every living being reads the letters in the same way, so all of us, the tiger and the paddy and the bacteria in your curd, must have come from the same first readers.
+- *what is this world:* Is a message in the marks, or in the one who reads them? On a palm leaf, the scratches say nothing until someone who knows the script comes along. In a cell, the letters mean nothing until a tRNA pairs with them. Look around you for something that has a meaning all alone, with nobody and nothing to meet it. Can you find even one?
 
-The code of life is kept by twenty enzymes, and those enzymes are themselves made by reading the code. Neither comes first inside a cell. Each is there because the other is. That is a plain finding of biochemistry, and it loosens the picture of a world made of separate, self-contained things. A gene needs a cell to mean anything, as a word needs a language. Consciousness is the ground in which both the letters and their reading arise, and a living being is that ground reading itself. Many scientists do not take this last step, and their view is given below.
+Twenty enzymes keep the code. But how are those enzymes made? By reading the code! So which one comes first, the code or the enzymes? Inside a cell, neither. Each one is there because the other is there. This is not a belief, it's what we find when we look at cells. We usually think of the world as separate things, each one complete in itself. But a gene without a cell means nothing, just like a word without a language. Can you go one step further? Then the letters are not one thing and the reader another. Both come up in the same consciousness, and a living being is that consciousness reading itself. Many scientists don't take this last step, and you can read what one of them says below.
 
-- **Zhuangzi, chapter 26:** The fish trap exists because of the fish. Once you have the fish, you can forget the trap. Words exist because of meaning. Once you have the meaning, you can forget the words. (Zhuangzi was speaking of how people cling to words. A cell does something of the same shape. The RNA message is made to carry a meaning to the ribosome, and when the protein is made the message is taken apart. The letters were for the sake of what they led to.)
-- **Bhartrihari, Vakyapadiya, about the 5th century CE:** The grammarian Bhartrihari taught that the meaning of a sentence is grasped as a whole. It is not present in any single sound, and the sounds only reveal it to a listener who knows the language. (This is a teaching about human speech. The lesson finds a parallel in the cell that can be tested. No single base means anything. Three together mean something only in a fixed frame, and only to a cell whose tRNAs are loaded in the usual way.)
-- **Mundaka Upanishad 1.1.7:** As a spider sends out and draws in a thread, as plants grow from the earth, as hair grows on a living person, so everything here arises from the imperishable. (The verse gives pictures of something that brings forth from within, with no outside maker. A cell reading DNA is such a case on a small scale. The readers are built from the text, and the text is copied by the readers, with nobody outside directing. The Upanishad speaks of the ground of all things, which science does not measure.)
-- Science (settled): The genetic code is nearly the same in all known living beings, and its meaning depends on enzymes that are themselves made by using the code.
-- Science (open): How the first pairing of letters and amino acids arose, before there were enzymes to keep it, is not known.
-- Other view, Richard Dawkins, in 'The Selfish Gene', 1976: Genes are what last. Bodies and cells are temporary vehicles that genes build in order to be copied. On this view the reader serves the text, and a living being is best understood as a gene's way of making more genes. Nothing beyond chemistry and selection is needed to explain it.
-- Practice, Reading without words (3 min): Sit together and look at one line of writing in a script neither of you can read. A packet from another state or a line on a currency note will do. Look at it for five slow breaths. Notice that you see shapes clearly and nothing more. Now look at a line in a script you read easily, for five breaths. Notice that you cannot stop the meaning from arriving. The ink is the same kind of ink. Sit quietly for a moment with that difference.
-- Ask: When you read a word, where is the meaning: on the page, in you, or somewhere between?
-- Ask: Your cells read DNA in a way inherited from the earliest life. What else do you do that was handed down to you without anyone deciding to teach it?
-- Ask: If the readers of DNA are made by reading DNA, can either be called the beginning?
+- **Zhuangzi, chapter 26:** The fish trap exists because of the fish. Once you have the fish, you can forget the trap. Words exist because of meaning. Once you have the meaning, you can forget the words. (Zhuangzi was talking about how we hold on to words. But see what a cell does. The RNA message is made only to bring its meaning to the ribosome. Once the protein is made, the message is taken apart. It's not needed any more.)
+- **Bhartrihari, Vakyapadiya, about the 5th century CE:** Bhartrihari studied language. He said that we understand a sentence all at once, as a whole. The meaning is not sitting in any one of the sounds. The sounds only bring it out, for someone who knows the language. (He was talking about how people speak. But we can check something like this in a cell. One letter means nothing. Three letters mean something, but only if you start at the right place, and only in a cell where the tRNAs are loaded in the usual way.)
+- **Mundaka Upanishad 1.1.7:** A spider sends out thread and pulls the thread back in. Plants grow out of the earth. Hair grows on a living person. In the same way, everything here comes out of that which never dies. (In all three, something comes from inside. Nobody is standing outside making it. A cell reading DNA is a little like that. The readers are made from the letters, the letters are copied by the readers, and nobody outside is telling them what to do. But the Upanishad is talking about where everything comes from, and science can't measure that.)
+- Science (settled): The code is nearly the same in all the living beings we know. And what it means depends on enzymes who are themselves made by using the code.
+- Science (open): How did the first letters come to stand for the first amino acids, before there were any enzymes to keep it that way? We don't know.
+- Other view, Richard Dawkins, in 'The Selfish Gene', 1976: Genes are what last. Bodies die, but genes get copied and go on. So he says that genes build bodies in order to be copied, and a living being is a gene's way of making more genes. If you see it like this, the reader is there for the sake of the letters. Chemistry and selection are enough to explain it, and nothing more is needed.
+- Practice, Reading without words (3 min): Sit together and find one line in a script that neither of you can read. A packet from another state will do, or a line on a ten-rupee note. Look at it for five slow breaths. You can see the shapes very clearly, but that's all. Now look at a line you can read, for five breaths, and try not to read it. Can you? The meaning comes by itself. But it's the same ink, isn't it? Sit quietly with that for a little while.
+- Ask: When you read a word, where is the meaning? On the page, in you, or somewhere in between?
+- Ask: Your cells read DNA the way the very first cells did. What else do you do that came down to you, though nobody ever decided to teach you?
+- Ask: The readers of DNA are made by reading DNA. So can you say which one is the beginning?
 
 ## Deep and big questions
-- *deep:* The same row of letters gives a different protein if reading starts one letter late. So where is the message: in the letters, or in the reading? (hint: Imagine the same strip handed to a reader who starts in a different place. Has the strip changed?)
-- *deep:* Nothing in chemistry makes GCU mean alanine. Twenty enzymes keep it so. Is the genetic code a law of nature, or a custom that all life keeps? (hint: Compare it with driving on the left. Then ask who or what keeps each rule in place.)
-- *deep:* To copy DNA a cell needs proteins, and to make proteins a cell needs DNA. How could such a loop ever have started? (hint: Look for a molecule in this lesson that can both carry letters and do work.)
-- *deep:* Every copying of DNA begins with a short piece of RNA, and telomerase carries RNA inside. What might these be telling us about which molecule is older? (hint: Think about how old habits survive inside new ways of doing things, like a hand-pump kept beside a tap.)
-- *deep:* If most of an onion's DNA and much of ours does nothing useful, why do cells keep copying all of that DNA? (hint: Ask whether a cell has any way of knowing which stretches are useful, and what it would cost to find out.)
-- *big:* A written genome did nothing until it was put inside a living cell. What does that say about the idea that DNA 'contains' a living being? (hint: Think about what a recipe needs besides paper and ink before there is a meal.)
-- *big:* Tsuneko Okazaki, Louise Chow and Rosalind Lee did key experiments, and others' names became better known. How should credit for a discovery be shared? (hint: List the different kinds of work a discovery needs. Then ask which kinds usually get remembered, and why.)
-- *big:* A bacterium makes lactose-cutting enzymes only when lactose is present. Does the bacterium know something about their surroundings? (hint: Decide what you mean by 'know'. Would a person who acts correctly on a fact, without words for it, know that fact?)
-- *big:* People can now both read and write DNA. What should be decided before anyone writes the DNA of a new kind of living being, and who should decide? (hint: Think about who would be affected: the new being, other living beings, and people who had no say.)
+- *deep:* The same row of letters gives a different protein if you start one letter late. So where is the message, in the letters or in the reading? (hint: Give the same strip to two people, and ask them to start at different places. Did the strip change?)
+- *deep:* Nothing in chemistry makes GCU mean alanine. Twenty enzymes keep the code the way it is. So is the code a law of nature, or is it more like a custom that living beings keep? (hint: In India we drive on the left. Is that a law of nature? What keeps it going? Now ask the same about the code.)
+- *deep:* To copy DNA, a cell needs proteins. To make proteins, a cell needs DNA. Then how did it ever start? (hint: Is there any molecule in this lesson who can carry letters and also do work?)
+- *deep:* Every new strand of DNA begins with a bit of RNA. Telomerase carries RNA. The ribosome joins amino acids with RNA. Why is RNA everywhere? What could that tell us about which one came first? (hint: In some old houses there is still a hand pump next to the tap. What does the pump tell you about that house?)
+- *deep:* If a lot of the DNA in an onion does nothing useful, and maybe a lot of ours too, why do cells go on copying all of it? (hint: How would a cell know which parts are useful? And what would it take to find out and throw the rest away?)
+- *big:* People made a whole genome from chemicals, and it did nothing until they put it inside a living cell. So can we say that DNA 'contains' a living being? (hint: You have a recipe for biryani on a piece of paper. What else do you need before you can eat?)
+- *big:* Tsuneko Okazaki, Louise Chow and Rosalind Lee did some of the most important experiments here, but other names became more famous. How should we decide who gets the credit when something is found? (hint: Think of all the kinds of work that go into finding something out. Which of these do people remember, and which do they forget? Why?)
+- *big:* E. coli make the enzymes for cutting lactose only when there is lactose. So do they know that the lactose is there? (hint: First decide what you mean by 'know'. If someone does the right thing every time but can't say why, do they know?)
+- *big:* Now people can read DNA and also write it. Before someone writes the DNA of a new kind of living being, what should be decided first? And who should decide? (hint: Who will be affected by it? The new being, other living beings around, and people who were never asked.)
 
 ## Story: The Leaf Nobody Could Read
-*A made-up story set in Thanjavur, Tamil Nadu. The people and the bundle are imagined. What is real: the Saraswathi Mahal Library in Thanjavur holds thousands of palm-leaf manuscripts, many of them in Sanskrit, and Grantha script was used for Sanskrit in the Tamil country. Palm leaves last a few hundred years in this climate, so old texts survived by being copied again and again. That the genetic code is kept by loading enzymes and tRNAs is real science.*
+*This story is made up. It happens in Thanjavur, in Tamil Nadu, and the people and the bundle are imagined. But some of it is real. The Saraswathi Mahal Library in Thanjavur does have thousands of palm-leaf manuscripts, many of them in Sanskrit, and people in the Tamil country did write Sanskrit in the Grantha script. Palm leaves last only a few hundred years in our weather, so old books survived because people kept copying them. And it's true that the meaning of the code is kept by the loading enzymes and the tRNAs.*
 
 The trunk had not been opened since before Nachiyar was born. It belonged to Ruqaiya aunty next door, who was moving to a smaller house, and Nachiyar, who was ten, had been called in to help carry. Under a pile of brass lamps lay a bundle of palm leaves, long and narrow, tied between two wooden boards.
 
@@ -314,431 +314,441 @@ Ruqaiya aunty was pleased. 'So I was right. The message was in the leaf all alon
 
 Nobody answered.
 
-'I work beside people who study cells,' she went on. 'They tell me your body has the same arrangement. The DNA in each cell is a long row of four letters, without gaps. Enzymes copy the DNA stroke for stroke, as the copyists did, and others check the copy. But the letters mean nothing by themselves. Small molecules called tRNAs do the reading. Each one matches three letters at one end and carries one building block at the other. Twenty enzymes load them correctly. Change those enzymes, and the same DNA would spell something else, as this leaf spelt nonsense for Ilango.'
+'I have friends who study cells,' she went on. 'They tell me it's the same inside your body. The DNA in your cells is a long, long row of four letters, with no gaps. Enzymes copy this row letter by letter, like the people who copied these leaves, and others check the copy. But the letters don't mean anything by themselves. Small molecules called tRNAs do the reading. Each one matches three letters at one end, and carries one piece of a protein at the other. And there are twenty enzymes who put the right piece on each one. If you changed those enzymes, the same DNA would say something else. Just as this leaf said nonsense when Ilango read it.'
 
 Ilango did not mind being the example. He was thinking. 'But I can choose to learn Grantha. Can a cell choose a different way to read?'
 
-'Not that anyone has seen. And here is the strange part. A tiger, a paddy plant, a mushroom and the bacteria in curd all read the letters the same way. One script, one way of reading, across all of life, handed down from cell to cell without a break.'
+'Not that anyone has seen. And here is the strange part. A tiger, a paddy plant, a mushroom and the bacteria in curd all read the letters the same way. One script, one way of reading, across all of life, passed on from cell to cell, and it never stopped.'
 
 'Like a family that never forgot the script,' said Nachiyar.
 
 'A very large family,' said Dr. Meenakshi.
 
-On the way out, Nachiyar carried the bundle. It weighed almost nothing. The leaf had kept its strokes for two hundred years through heat and insects, and all that time it had said nothing to anyone who opened the trunk. It needed Dr. Meenakshi. And Dr. Meenakshi had needed a teacher, who had needed a teacher.
+On the way out, Nachiyar carried the bundle. It weighed almost nothing. For two hundred years the writing had been sitting there, through the heat and the insects, and nobody who opened the trunk could tell what it said. Then they met Dr. Meenakshi, who could read it because someone had taught her. And someone had taught that person too.
 
 'Aunty,' said Nachiyar, 'which is older, do you think? The writing, or the reading?'
 
 Ruqaiya aunty stopped on the palace steps. 'Ask me something easier,' she said. But she kept thinking about it all the way home.
 
-**For the parent:** A row of marks carries a message only for a reader who holds the matching way of reading. DNA is copied letter for letter by enzymes who need no understanding, and is given meaning by tRNAs and their loading enzymes. The instructions belong to the DNA and the readers together, and every living being on Earth has inherited the same way of reading.
+**For the parent:** A row of marks says something only to someone who knows how to read those marks. DNA is like that too. Enzymes copy the letters without needing to understand them. The letters mean something only because there are tRNAs, and the enzymes who load them. So the instructions are not in the DNA alone. They are in the DNA and the readers together. And nearly every living being on Earth reads in the same way, because all of us got it from the same very old cells.
 
-- Ask: Ruqaiya aunty said the message was in the leaf all along. Dr. Meenakshi asked whether the leaf would say anything if nobody could read Grantha. What do you think, and why?
-- Ask: Nachiyar asked which is older, the writing or the reading. Can there be writing before there is any reader? What would that mean for the first DNA?
-- Ask: The copyists matched each stroke without understanding the words. Is copying without understanding still a kind of knowing?
+- Ask: Ruqaiya aunty said the message was in the leaf all along. Dr. Meenakshi asked, what if nobody could read Grantha any more, would the leaf still say anything? What do you think, and why?
+- Ask: Nachiyar asked which is older, the writing or the reading. Can there be writing before there is anyone to read it? Then what about the very first DNA?
+- Ask: The people who copied the leaves matched every stroke without understanding the words. Did they know something, or not?
 
 ## Games
 ### g1 · Adaptors at the Ribosome: a card game about how a message is read (25 min)
-- **rules:** Lay the 11 message cards in a row, with the codon side up, in the order shown, from codon 1 to the stop card. Shuffle the 20 tRNA cards, deal 3 to each player and put the rest face down as a draw pile.; Players take turns, going round the table. The ribosome reads one codon at a time, from the left, so only the next codon can be matched.; On your turn, look at the next unmatched message card. If one of your tRNA cards has an anticodon that pairs with that codon, you may place it under the codon. The pairing is letter for letter: A pairs with U, and G pairs with C. Then turn the message card over and check the back.; If the card pairs correctly, you keep it and score 1 point. If it does not pair, the card goes to the bottom of the draw pile and you lose 1 point if you have any.; If you cannot or do not want to place a card, you draw one card from the draw pile. If the draw pile is empty, you pass.; When the 10th codon has a tRNA under it, the stop card is turned over and read aloud. The chain is finished.; The player with the most points wins. Tied players share the win. Playing alone, try to finish with the fewest turns.; With 2, 3 or 4 players nothing changes except the number of hands. In this game the pairing must be exact. Real cells are a little looser at the third letter, which is a detail left out here.
-- **Printable cards: 11 message cards, two-sided:** Message codon 1: AUG (back: Needs a tRNA with anticodon UAC, which carries Met. The anticodon pairs with the codon letter for letter: A with U, U with A, G with C.) [picture]; Message codon 2: GCU (back: Needs a tRNA with anticodon CGA, which carries Ala. The anticodon pairs with the codon letter for letter: G with C, C with G, U with A.) [picture]; Message codon 3: GAA (back: Needs a tRNA with anticodon CUU, which carries Glu. The anticodon pairs with the codon letter for letter: G with C, A with U, A with U.) [picture]; Message codon 4: UUC (back: Needs a tRNA with anticodon AAG, which carries Phe. The anticodon pairs with the codon letter for letter: U with A, U with A, C with G.) [picture]; Message codon 5: AAA (back: Needs a tRNA with anticodon UUU, which carries Lys. The anticodon pairs with the codon letter for letter: A with U, A with U, A with U.); Message codon 6: GGU (back: Needs a tRNA with anticodon CCA, which carries Gly. The anticodon pairs with the codon letter for letter: G with C, G with C, U with A.); Message codon 7: CUU (back: Needs a tRNA with anticodon GAA, which carries Leu. The anticodon pairs with the codon letter for letter: C with G, U with A, U with A.); Message codon 8: ACC (back: Needs a tRNA with anticodon UGG, which carries Thr. The anticodon pairs with the codon letter for letter: A with U, C with G, C with G.); Message codon 9: GAC (back: Needs a tRNA with anticodon CUG, which carries Asp. The anticodon pairs with the codon letter for letter: G with C, A with U, C with G.); Message codon 10: UGG (back: Needs a tRNA with anticodon ACC, which carries Trp. The anticodon pairs with the codon letter for letter: U with A, G with C, G with C.); Message codon 11: UAA (stop) (back: No tRNA reads a stop codon. Nobody plays a card here. The ribosome lets go, the chain is finished, and the game ends.) [picture]
+- **rules:** Put the 11 message cards in a row with the codon side up, from codon 1 to the stop card. Shuffle the 20 tRNA cards, give 3 to each player, and keep the rest face down in a pile.; Take turns, going round. A ribosome reads one codon at a time from the left, so only the next codon can be matched.; On your turn, look at the next message card. If you have a tRNA whose letters pair with the codon, put that tRNA under the card. A pairs with U, and G pairs with C. Then turn the message card over and check.; If it fits, you get 1 point. If it doesn't, your card goes to the bottom of the pile, and you lose 1 point if you have any.; If you can't play a card, or don't want to, take one from the pile. If the pile is empty, you pass.; When the 10th codon has its tRNA, turn over the stop card and read it aloud. The chain is finished.; The player with the most points wins. If two of you have the same points, you both win. If you are playing alone, try to finish in as few turns as you can.; It's the same for 2, 3 or 4 players. In this game all three letters must pair exactly. In a real cell the third letter can be a little loose, but we'll leave that out here.
+- **Printable cards: 11 message cards, two-sided:** Message codon 1: AUG (back: Needs a tRNA with anticodon UAC, which carries Met. The anticodon pairs with the codon letter for letter: A with U, U with A, G with C.) [picture]; Message codon 2: GCU (back: Needs a tRNA with anticodon CGA, which carries Ala. The anticodon pairs with the codon letter for letter: G with C, C with G, U with A.) [picture]; Message codon 3: GAA (back: Needs a tRNA with anticodon CUU, which carries Glu. The anticodon pairs with the codon letter for letter: G with C, A with U, A with U.) [picture]; Message codon 4: UUC (back: Needs a tRNA with anticodon AAG, which carries Phe. The anticodon pairs with the codon letter for letter: U with A, U with A, C with G.) [picture]; Message codon 5: AAA (back: Needs a tRNA with anticodon UUU, which carries Lys. The anticodon pairs with the codon letter for letter: A with U, A with U, A with U.); Message codon 6: GGU (back: Needs a tRNA with anticodon CCA, which carries Gly. The anticodon pairs with the codon letter for letter: G with C, G with C, U with A.); Message codon 7: CUU (back: Needs a tRNA with anticodon GAA, which carries Leu. The anticodon pairs with the codon letter for letter: C with G, U with A, U with A.); Message codon 8: ACC (back: Needs a tRNA with anticodon UGG, which carries Thr. The anticodon pairs with the codon letter for letter: A with U, C with G, C with G.); Message codon 9: GAC (back: Needs a tRNA with anticodon CUG, which carries Asp. The anticodon pairs with the codon letter for letter: G with C, A with U, C with G.); Message codon 10: UGG (back: Needs a tRNA with anticodon ACC, which carries Trp. The anticodon pairs with the codon letter for letter: U with A, G with C, G with C.); Message codon 11: UAA (stop) (back: No tRNA pairs with a stop codon, so nobody plays a card here. The ribosome lets go, the chain is finished, and so is the game.) [picture]
 - **Printable cards: 20 tRNA cards:** tRNA. Anticodon AGG. Carries Ser.; tRNA. Anticodon CAA. Carries Val.; tRNA. Anticodon AGA. Carries Ser.; tRNA. Anticodon CAG. Carries Val.; tRNA. Anticodon UGG. Carries Thr.; tRNA. Anticodon GAA. Carries Leu.; tRNA. Anticodon ACA. Carries Cys.; tRNA. Anticodon AAG. Carries Phe.; tRNA. Anticodon GUU. Carries Gln.; tRNA. Anticodon UAC. Carries Met.; tRNA. Anticodon ACC. Carries Trp.; tRNA. Anticodon CCA. Carries Gly.; tRNA. Anticodon AAA. Carries Phe.; tRNA. Anticodon CUG. Carries Asp.; tRNA. Anticodon AAU. Carries Leu.; tRNA. Anticodon CUU. Carries Glu.; tRNA. Anticodon CGA. Carries Ala.; tRNA. Anticodon CAU. Carries Val.; tRNA. Anticodon UUU. Carries Lys.; tRNA. Anticodon UAA. Carries Ile.
-- **Printable score sheet: Score sheet, to copy by hand: one row for each player and a column for each of the 10 codons:** A tick for each tRNA you place correctly.; A cross for each wrong card that is sent back.; Total at the end.
+- **Printable score sheet: Score sheet, to copy by hand: one row for each player and a column for each of the 10 codons:** A tick for each tRNA you place correctly.; A cross for each wrong card that goes back.; Your total at the end.
 - **g1s1 (6 min)**  
-  *Parent does:* Cut out the 11 message cards and the 20 tRNA cards. Lay out the message cards in order. Shuffle the tRNA cards, deal 3 to each player and put the rest face down as a draw pile. Read one message card and one tRNA card aloud together, and talk about how the pairing works.  
+  *Parent does:* Cut out the cards, lay out the message in order, deal 3 tRNA cards each and keep the rest in a pile.  
   *Parent says:* In a cell, a tRNA has three letters at one tip, the anticodon, and an amino acid at the other. The anticodon pairs with a codon, letter for letter, as in the pairing rule. A pairs with U and G pairs with C. Which anticodon would pair with the codon GCU?  
-  *Child mode:* Cut out the cards. Lay out the message. Deal 3 cards to each player.
+  *Child mode:* Cut out the 11 message cards and the 20 tRNA cards. Keep the message cards in a row, from codon 1 to the stop card. Shuffle the tRNA cards, give 3 to each player, and keep the rest face down in a pile. Remember who pairs with whom: A with U, and G with C. So which tRNA would pair with GCU?
   - Ask: Which anticodon pairs with GCU? (good: CGA.; G pairs with C, C pairs with G, and U pairs with A.)
-  - Note: Cutting is for the grown-up if the child is under 8. The message cards are two-sided, so the player can check the back. The anticodons are written in the same left-to-right order as the codon so that the pairing is easy to see. In real cells the two run in opposite directions, so a real anticodon is written backwards.
+  - Note: GCU pairs with CGA. If the child is under 8, please do the cutting. On our cards the anticodon is written so that each letter faces its partner, to make it easy. In real cells the two run in opposite directions, so in a science book you will see the anticodon written the other way round.
 - **g1s2 (15 min)**  
-  *Parent does:* Play as the rules say. After each placement, turn the message card over and read aloud what that tRNA carries. After all 10 are placed, read out the whole chain.  
+  *Parent does:* Play by the rules, and say aloud which amino acid comes each time.  
   *Parent says:* Which of your cards pairs with the next codon? Check it. What does that tRNA carry?  
-  *Child mode:* Take turns. Place a tRNA that pairs with the next codon, or draw a card.
+  *Child mode:* Take turns. Look at the next message card. Do you have a tRNA whose three letters pair with the codon there? Put that tRNA under the card, then turn the message card over and check. If you don't have one, take a card from the pile. Each time a card fits, say aloud which amino acid came.
   - Ask: How did you decide which card to play? (good: Check the anticodon letter by letter against the codon.; Look for the pairs A with U and G with C.)
+  - Note: Check the letters one by one: A with U, G with C. If a wrong card is played it goes to the bottom of the pile, so it will come round again.
 - **g1s3 (4 min)**  
-  *Parent does:* Read the finished chain: Met, Ala, Glu, Phe, Lys, Gly, Leu, Thr, Asp, Trp. Talk about why a ribosome needs the tRNAs, and about who put the right cargo on each tRNA.  
+  *Parent does:* Read the finished chain aloud, and say who made sure each tRNA carried the right amino acid.  
   *Parent says:* Where does the meaning come from? The tRNA's anticodon pairs with the message. Who made sure each tRNA carries the right cargo?  
-  *Child mode:* Read the chain. Say who made sure each tRNA carries the right cargo.
-  - Think: The ribosome never checks the amino acid. Twenty loading enzymes do. What would happen if one of them put the wrong amino acid on a tRNA?
+  *Child mode:* Read out your whole chain, from Met to Trp. You just did what a ribosome does! But who made sure that each tRNA was carrying the right amino acid? Did you check that, or did you just believe the card?
+  - Note: The chain is Met, Ala, Glu, Phe, Lys, Gly, Leu, Thr, Asp, Trp. The players match only the letters, and that's all the ribosome does too. In a cell, the twenty loading enzymes put the right amino acid on each tRNA. In this game, whoever printed the cards did that.
+  - Think: Suppose one card had the right letters, but the wrong amino acid written on it. Would anyone playing have noticed?
 
 ## Experiments
 ### e1 · The One-Letter-Late Test: what does it do to a message if reading starts one letter late? (56 min, 2 days)
-- **question:** If a cell begins reading a row of RNA letters one letter late, does the protein change a little or a lot?
-- **predict:** Before you translate, guess how many of the ten amino acids will stay the same if reading begins at the second letter. Say why you think so.
-- **fair test:** The same strip of letters is read three times, once from the first letter, once from the second and once from the third. Only the starting place changes. The same code table is used every time. Each translation is done twice, by two people or on two days, because a slip in reading the table is easy to make.
-- **record:** Fill in the table. Then write what I thought, what I saw and why. Add one sentence on what this paper test cannot tell us.
-- **results table:** Where reading starts | Amino acids translated | How many of the first ten amino acids are the same as from the first letter
-- **schedule:** day 1: Translate the strip from the first, second and third letter, and then change four third letters and translate again. (49 min); day 2: Check each translation with a second person, or check it again yourself, and write what you found. (7 min)
+- **question:** If a cell starts reading RNA letters one letter late, does the protein change a little or a lot?
+- **predict:** First you'll get ten amino acids by starting at the first letter. If you start at the second letter instead, how many of the ten do you think will stay the same? Why?
+- **fair test:** Use the same letters and the same code table every time, and change only the place where you start. It's easy to look at the wrong line in the table, so do each one twice, or ask someone else to check.
+- **record:** Fill in the table. Then write what you thought would happen, what you saw, and why you think it happened. Add one line about what a paper test like this can't tell us.
+- **results table:** Where you start | The amino acids you get | How many of the ten are the same as the first time
+- **schedule:** day 1: Read the strip from the first, the second and the third letter. Then change four letters and read it again. (49 min); day 2: Check everything once more, or ask someone to check it, and write what you found. (7 min)
 - **s1 (5 min)**  
-  *Parent does:* Show your child the idea of a reading frame. Write the three words CAT, ATE and RAT without gaps as CATATERAT. Ask your child to read it in threes from the first letter, and then from the second letter. Say that a cell reads a message of RNA letters in the same way, in threes, from a fixed place.  
+  *Parent does:* Write CATATERAT with no gaps and read it in threes from the first letter, then from the second letter.  
   *Parent says:* Here is a row of letters with no gaps. Read it in threes from the first letter. Now read it again, starting one letter late. What happens to the words? Do you think a cell's message behaves in the same way?  
-  *Child mode:* Read CATATERAT in threes from the first letter. Read it again from the second letter.
-  - Ask: What happened to the words when you started one letter late? (good: They became different, or nonsense.; Nothing stayed the same.)
+  *Child mode:* Write CATATERAT on a piece of paper, with no gaps. Read it three letters at a time from the first letter. You get CAT, ATE, RAT. Now read it again, but start at the second letter. What do you get? A cell reads RNA like this too, three letters at a time, from a fixed place.
+  - Ask: What happened to the words when you started one letter late? (good: They changed, and stopped making sense.; Nothing stayed the same.)
+  - Note: From the second letter it's ATA, TER, and then AT is left over. Nothing makes sense any more, and that's the whole idea of this experiment.
 - **s2 (8 min)**  
-  *Parent does:* Write the message on a paper strip with no gaps: AUGGCUGAAUUCAAAGGUCUUACCGACUGGUAA. It has 33 letters. Check the count. Then copy the code table below onto a sheet of paper. Each short name stands for one amino building block, and Stop ends the chain. U row: UUU Phe, UUC Phe, UUA Leu, UUG Leu, UCU Ser, UCC Ser, UCA Ser, UCG Ser, UAU Tyr, UAC Tyr, UAA Stop, UAG Stop, UGU Cys, UGC Cys, UGA Stop, UGG Trp. C row: CUU Leu, CUC Leu, CUA Leu, CUG Leu, CCU Pro, CCC Pro, CCA Pro, CCG Pro, CAU His, CAC His, CAA Gln, CAG Gln, CGU Arg, CGC Arg, CGA Arg, CGG Arg. A row: AUU Ile, AUC Ile, AUA Ile, AUG Met, ACU Thr, ACC Thr, ACA Thr, ACG Thr, AAU Asn, AAC Asn, AAA Lys, AAG Lys, AGU Ser, AGC Ser, AGA Arg, AGG Arg. G row: GUU Val, GUC Val, GUA Val, GUG Val, GCU Ala, GCC Ala, GCA Ala, GCG Ala, GAU Asp, GAC Asp, GAA Glu, GAG Glu, GGU Gly, GGC Gly, GGA Gly, GGG Gly.  
+  *Parent does:* Write the 33 letters on three strips with no gaps, and count them. The code table is on this card and on the cards that need it.  
   *Parent says:* This strip is a message of RNA. Each group of three letters is a codon, and each codon means one amino acid. This is the code table. It has 64 codons. Why do you think there are 64?  
-  *Child mode:* Write the strip with no gaps. Copy the code table onto a sheet.
-  - Note: This is a paper model. The table is real, and the strip is made up. Use the short names or give each amino acid its own colour. If the table is hard to use, make a smaller table that lists only the codons you will need. The table is written with the letters in the usual order U, C, A, G. Key to the short names: Ala alanine, Arg arginine, Asn asparagine, Asp aspartic acid, Cys cysteine, Gln glutamine, Glu glutamic acid, Gly glycine, His histidine, Ile isoleucine, Leu leucine, Lys lysine, Met methionine, Phe phenylalanine, Pro proline, Ser serine, Thr threonine, Trp tryptophan, Tyr tyrosine, Val valine.
+  *Child mode:* Now a real message. Write these 33 letters on a long strip of paper, with no gaps: AUGGCUGAAUUCAAAGGUCUUACCGACUGGUAA. The picture shows them too, a few at a time. Count yours. Is it 33? Make three strips like this. Keep the code table below ready. You'll use it to find what each group of three letters means.
+  - Note: The table is the real one that cells use. The message is made up. If the table looks like too much, copy out only the lines you need. Here are the full names: Ala alanine, Arg arginine, Asn asparagine, Asp aspartic acid, Cys cysteine, Gln glutamine, Glu glutamic acid, Gly glycine, His histidine, Ile isoleucine, Leu leucine, Lys lysine, Met methionine, Phe phenylalanine, Pro proline, Ser serine, Thr threonine, Trp tryptophan, Tyr tyrosine, Val valine.
 - **s3 (10 min)**  
-  *Parent does:* Mark off the strip in threes from the first letter. Look up each codon in the table. Write the short name from the table under it, or lay a coloured square. You should get ten short names and then a stop.  
+  *Parent does:* Mark the strip in threes from the first letter and look up each group until you reach a stop.  
   *Parent says:* We begin at the first letter. Look up AUG first. Which amino acid is it? Keep going until you reach a stop. How many amino acids do you get?  
-  *Child mode:* Mark the strip in threes from the first letter. Look up each codon. Lay a colour for each short name.
-  - Ask: What do you get from the first letter? (good: Ten short names, from Met to Trp, and then a stop.; Any answer that lists the table's names.)
-  - Note: From the first letter the codons are AUG, GCU, GAA, UUC, AAA, GGU, CUU, ACC, GAC, UGG and UAA. That is Met, Ala, Glu, Phe, Lys, Gly, Leu, Thr, Asp, Trp and Stop. AUG is also the start codon.
+  *Child mode:* Take the first strip. Draw a line after every three letters, starting from the first letter. The first group is AUG. Find AUG in the table. It says Met, so write Met under it, or put a coloured square there. Do this for every group till you reach a stop. Keep one colour for each name.
+  - Ask: Which amino acids did you get? (good: Ten of them, from Met to Trp, and then a stop.; Any answer that lists the names from the table.)
+  - Note: It should be AUG, GCU, GAA, UUC, AAA, GGU, CUU, ACC, GAC, UGG, UAA. That gives Met, Ala, Glu, Phe, Lys, Gly, Leu, Thr, Asp, Trp and then Stop. So ten amino acids.
 - **s4 (4 min)**  
-  *Parent does:* Before translating again, ask your child to guess how many of the ten amino acids will stay the same if reading starts at the second letter. Write the guess down and do not correct it.  
+  *Parent does:* Guess how many of the ten will stay the same from the second letter, and write it down.  
   *Parent says:* If we start one letter late, how many of the ten will stay the same? None? A few? Most? Why do you think so?  
-  *Child mode:* Guess how many of the ten will stay the same from the second letter.
+  *Child mode:* Before you go on, make a guess. If you start at the second letter instead of the first, how many of your ten amino acids will stay the same? Write your guess down, and why you think so.
   - Ask: How many do you think will stay the same? (good: Any guess with a reason, such as 'none, because every group of three changes'.; Any honest guess.)
+  - Note: Any guess is fine. Please don't say if it's right or wrong, they will find out in the next step.
 - **s5 (8 min)**  
-  *Parent does:* Make a fresh copy of the strip. Mark off threes from the second letter. You should get ten codons and two letters left over. Look up each codon, write the short name or lay a coloured square, and compare each place with the first translation. Count how many of the first ten are the same.  
+  *Parent does:* Mark the second strip in threes from the second letter, look up each group, and compare with the first strip.  
   *Parent says:* This time the first codon is UGG, not AUG. What do you get? How many places are the same as before?  
-  *Child mode:* Mark the strip in threes from the second letter. Translate. Count how many are the same.
-  - Ask: How many of the ten stayed the same? (good: Only two, Lys and Leu, and these are the same by chance.; A small number.)
-  - Note: From the second letter the codons are UGG, CUG, AAU, UCA, AAG, GUC, UUA, CCG, ACU and GGU. That is Trp, Leu, Asn, Ser, Lys, Val, Leu, Pro, Thr and Gly. Only place 5, Lys, and place 7, Leu, match the first translation, and that is by chance.
+  *Child mode:* Take the second strip. Leave out the first letter, A, and start from the second one. Draw a line after every three letters. The first group is now UGG. Look up each group and write its name. Now put this strip under the first one and compare, place by place. How many of the ten are the same?
+  - Ask: How many of the ten stayed the same? (good: Only two, Lys and Leu, and that was by chance.; Very few.)
+  - Note: It should be UGG, CUG, AAU, UCA, AAG, GUC, UUA, CCG, ACU, GGU, and two letters are left over. That gives Trp, Leu, Asn, Ser, Lys, Val, Leu, Pro, Thr, Gly. Only two are the same as before, Lys in place 5 and Leu in place 7, and that's just by chance.
 - **s6 (6 min)**  
-  *Parent does:* Make a fresh copy and mark off threes from the third letter. Look up each codon. Write down where a stop appears, and count how many places are the same as the first translation.  
+  *Parent does:* Mark the third strip in threes from the third letter, look up each group, and see where a stop comes.  
   *Parent says:* Now we start two letters late. What happens? Does a stop appear? Where?  
-  *Child mode:* Mark the strip in threes from the third letter. Translate. Look for a stop.
-  - Ask: What happened this time? (good: A stop came very early, after one amino acid.; None of the places was the same.)
-  - Note: From the third letter the codons are GGC, UGA, AUU, CAA, AGG, UCU, UAC, CGA, CUG and GUA. That is Gly and then Stop. UGA is a stop, so the chain ends after one amino acid. None of the ten places is the same as the first translation.
+  *Child mode:* Take the third strip. This time leave out the first two letters and start from the third. Look up each group again. Does a stop come? Where? If a real cell read it like this, how long would the protein be?
+  - Ask: What happened this time? (good: A stop came very early, after one amino acid.; None of them was the same.)
+  - Note: It starts with GGC, UGA. That's Gly and then Stop, so the chain ends after just one amino acid. If you carry on past the stop to compare, the rest is AUU, CAA, AGG, UCU, UAC, CGA, CUG, GUA, and none of the ten places is the same as the first time.
 - **s7 (8 min)**  
-  *Parent does:* Go back to the first frame. Change only the third letter of four codons: codon 3 GAA to GAG, codon 4 UUC to UUA, codon 6 GGU to GGA and codon 9 GAC to GAA. Guess how many of the ten will change. Then translate and count how many are the same.  
+  *Parent does:* On the first strip change the last letter of groups 3, 4, 6 and 9 as shown. Guess, then look them up.  
   *Parent says:* Now we change only the last letter of four codons. How many of the ten amino acids do you think will change? Why do you think so?  
-  *Child mode:* Change the third letter of four codons as shown. Guess, then translate.
-  - Ask: How many changed, and why did most stay the same? (good: Two changed, and eight stayed the same.; A slip in the last letter often leaves the meaning alone.)
-  - Note: After the changes, the message is Met, Ala, Glu, Leu, Lys, Gly, Leu, Thr, Glu, Trp and Stop. Eight of the ten amino acids are the same as in the first translation. Codons 3 and 6 mean the same amino acid after the change, and codons 4 and 9 do not.
+  *Child mode:* Go back to the first strip. Now we'll keep the same starting place, and change only the last letter in four groups. Group 3: GAA becomes GAG. Group 4: UUC becomes UUA. Group 6: GGU becomes GGA. Group 9: GAC becomes GAA. How many amino acids will change this time? Guess first, then look them up.
+  - Ask: How many changed? Why did the others stay the same? (good: Two changed and eight stayed the same.; Often a change in the last letter still means the same amino acid.)
+  - Note: GAG is still Glu, and GGA is still Gly, so those two stay the same. UUA is Leu, not Phe, and GAA is Glu, not Asp, so those two change. So we changed four letters, and eight of the ten amino acids are still the same.
 - **s8 (7 min)**  
-  *Parent does:* Fill in the results table. Then ask another person to check each translation, or check them yourself the next day. Write what I thought, what I saw and why. Then say what the test cannot tell us. It shows how the code behaves on paper. It does not show how a real ribosome finds its start.  
+  *Parent does:* Fill in the table, have it checked, and write what you found.  
   *Parent says:* What did we find? What did starting one letter late do? What did changing a third letter do? What does this not tell us?  
-  *Child mode:* Fill in the table. Ask someone to check your work. Write what you found.
-  - Note: Day 2 is for checking. If the two translations differ, look at the code table together and find the slip. That is how copyists in old libraries worked.
-  - Think: The strip never changed, and yet the protein did. Where is the message: in the letters, or in the reading?
+  *Child mode:* Fill in your results table. Then ask someone to check your work, or check it yourself tomorrow. What did starting one letter late do? What did changing a last letter do? Write it down in your own words.
+  - Note: If two people get different answers, look at the table together and find where it went wrong. This test shows what the code does on paper. It doesn't show how a real ribosome finds the place to start, so talk about that too.
+  - Think: The strip never changed, but the protein did. So where is the message, in the letters or in the reading?
 
 ## Activities
 ### a1 · The lost letters: is losing one worse than losing three? (25 min)
-- **record:** Write down the message you read each time: with nothing missing, with 1 letter out, and with 3 letters out. Beside each one, write how many words after the gap still make sense. The words are ours. A real message uses only the letters A, U, G and C, and each group of three stands for one building block of a protein.
+- **record:** Write down the message you got each time: with all the letters, with 1 letter out, and with 3 letters out. Next to each one, write how many words after the gap still make sense. We used our own words here. A real message has only the letters A, U, G and C, and each group of three stands for one piece of a protein.
 - **a1s1 (6 min)**  
   *Parent does:* Tear the paper into 18 pieces and write one letter on each. Lay them out in order with no spaces: THEBIGCATSAWTHEHEN.  
   *Parent says:* A cell's messages have no spaces between the words. How do you think the cell knows where a word ends?  
-  *Child mode:* Tear a sheet of paper into 18 small pieces. Write one letter on each piece: T H E B I G C A T S A W T H E H E N. Lay them out in this order, with no spaces between them.
+  *Child mode:* Tear a sheet of paper into 18 small pieces. Write one letter on each piece: T H E B I G C A T S A W T H E H E N. Keep them in this order, with no spaces in between, because a cell's message has no spaces either.
 - **a1s2 (3 min)**  
   *Parent does:* Read the letters aloud in threes from the first one: THE BIG CAT SAW THE HEN.  
   *Parent says:* Read three letters, then the next three. What does the message say?  
-  *Child mode:* A cell reads three letters at a time, starting from the first one. Read your letters the same way. You get THE BIG CAT SAW THE HEN. In a cell, each group of three names one building block of a protein.
-  - Ask: We are going to take out one letter near the start, the B. How many words will still make sense? (good: Any guess with a reason.)
+  *Child mode:* A cell reads three letters at a time, starting from the first one. Read yours like that. You get THE BIG CAT SAW THE HEN. In a cell, every three letters stand for one piece of a protein.
+  - Ask: In the next step we will take out just one letter, the B. How many words will still make sense? (good: Any guess with a reason.)
 - **a1s3 (4 min)**  
   *Parent does:* Take out the B and close the gap. Read in threes from the first letter. You get THE IGC ATS AWT HEH EN.  
   *Parent says:* Only one letter is gone. What has happened to the words after it?  
-  *Child mode:* Take out the B. Slide the other letters along to close the gap. Now read in threes again, starting from the first letter. Write down what you get.
-  - Ask: Only one letter is missing. Why did every word after the gap change? (good: Every letter after the gap moved up one place, so each group of three is made of different letters.)
-  - Note: Only THE, the word before the gap, still makes sense.
+  *Child mode:* Take out the B and slide the other letters along to close the gap. Now read in threes again, from the first letter. What do you get? Write it down.
+  - Ask: Only one letter is missing. Why did every word after the gap change? (good: All the letters after the gap moved up by one, so every group of three is different now.)
+  - Note: You get THE IGC ATS AWT HEH EN. Only THE still makes sense, because it comes before the gap.
 - **a1s4 (4 min)**  
   *Parent does:* Put the B back. Take out B, I and G and close the gap. Read in threes from the first letter. You get THE CAT SAW THE HEN.  
   *Parent says:* Now three letters are gone. Will this be worse than losing one, or better? Why?  
-  *Child mode:* Put the B back. Now take out three letters in a row: B, I and G. Before you close the gap, guess what will happen. Then close it, read in threes and write down what you get.
+  *Child mode:* Put the B back. Now take out three letters in a row: B, I and G. Before you close the gap, what do you think will happen? Will it be worse than losing one letter, or better? Then close it, read in threes and write down what you get.
   - Ask: Which words changed this time? (good: None. One word is lost, and all the others are the same.)
+  - Note: You get THE CAT SAW THE HEN. One word is gone, and all the others are fine.
 - **a1s5 (4 min)**  
   *Parent does:* Put the letters back. Take out I, G and C, which are parts of two words. Close the gap and read in threes. You get THE BAT SAW THE HEN.  
   *Parent says:* These three letters come from two different words. What do you think will be left?  
-  *Child mode:* Perhaps that worked only because we took out a whole word. Put the letters back and test it. This time take out I, G and C. Close the gap, read in threes and write down what you get.
-  - Ask: Which words are damaged, and which are safe? (good: BIG and CAT became BAT. SAW, THE and HEN are safe.)
-  - Note: BIG and CAT have become one new word, BAT. Every word after it is right again.
+  *Child mode:* But maybe that worked only because we took out one whole word? Let's check. Put the letters back, and this time take out I, G and C. Close the gap, read in threes and write down what you get.
+  - Ask: Which words got spoiled, and which are still fine? (good: BIG and CAT turned into BAT. SAW, THE and HEN are fine.)
+  - Note: You get THE BAT SAW THE HEN. BIG and CAT have turned into one new word, BAT. After that, every word is right again.
 - **a1s6 (4 min)**  
   *Parent does:* Put the three messages side by side. In 1961 Francis Crick, Leslie Barnett, Sydney Brenner and Richard Watts-Tobin added and removed letters in a gene of a virus. One change ruined the gene. Three changes of the same kind close together could make it work again.  
   *Parent says:* Why does losing three letters do less harm than losing one?  
-  *Child mode:* Look at your three messages. In 1961 Francis Crick, Sydney Brenner and their team did this to a gene of a virus. With one letter out, the gene stopped working. With three out, it could work again. That is how they worked out that cells read in threes.
-  - Note: The groups after the gap line up again when three letters are gone, because three is one whole group.
-  - Think: What would happen if you took out two letters? What about six? Guess first, then try it.
+  *Child mode:* Look at your three messages together. In 1961 Francis Crick, Leslie Barnett, Sydney Brenner and Richard Watts-Tobin did this with a gene of a virus. When they took one letter out, the gene stopped working. When three were out, close together, it could work again. So now can you say how they knew that cells read in threes?
+  - Note: Three letters make one whole group. So when three are gone, all the groups after the gap line up again, just as before. In 1961 they added letters as well as taking them out, and the same thing happened.
+  - Think: What if you take out two letters? And what about six? Guess first, then try it.
 ### a2 · Many painters, one wall: why copying starts in many places (25 min)
-- **record:** Write the three times in a table. Work out how many times faster the four-person copy was than the one-person copy.
+- **record:** Write the three times in a table. How many times faster were four people than one?
 - **a2s1 (6 min)**  
-  *Parent does:* Write this row of 60 letters on a strip with no gaps, and mark it into four pieces of 15 with pencil lines: ATGCCGTAACGTTAGCTAGGCTATCGATCCGATTAGCCGATAGGCTAACGTCGATGCATC. Check the count. Make three blank strips of the same length for the copies.  
+  *Parent does:* Write the 60 letters on a strip, mark four parts of 15, and cut three empty strips of the same length.  
   *Parent says:* A cell must add about 1,200 crore new letters. One worker would take years. How could a team do it faster? Today we copy 60 letters, one person, two people and four people. Which do you think will be fastest?  
-  *Child mode:* Write the 60 letters on a strip. Mark the four pieces.
-  - Ask: How much faster do you think four people will be than one? (good: About four times faster, or less, because of the joining.; Any guess with a reason.)
-  - Note: The row is made up. Any 60 letters of A, T, G and C will do. If there are only two people, do rounds 1 and 2 only.
+  *Child mode:* Write these 60 letters on a long strip, with no gaps: ATGCCGTAACGTTAGCTAGGCTATCGATCCGATTAGCCGATAGGCTAACGTCGATGCATC. The picture shows them in rows of 15, so you can check yours. Now draw a pencil line after every 15 letters, so you have four equal parts. Also cut three empty strips of the same length for the copies.
+  - Ask: If four people do it, how much faster will it be than one person? (good: About four times, or a little less because of the taping.; Any guess with a reason.)
+  - Note: Any 60 letters of A, T, G and C will do, this row is made up. If only two of you are at home, do rounds 1 and 2, and guess what round 3 would be.
 - **a2s2 (5 min)**  
-  *Parent does:* Round 1: one person copies all 60 letters onto a blank strip, looking at the original. Start the stopwatch at the word go, and stop it when the last letter is written. Write the time.  
+  *Parent does:* Round 1: one person copies all 60 letters while someone times it. Write the time down.  
   *Parent says:* Copy every letter, in order. Ready, go. How long did it take?  
-  *Child mode:* Copy all 60 letters. The grown-up times you.
+  *Child mode:* Round 1. One person copies all 60 letters on an empty strip. Someone else starts the stopwatch when they say go, and stops it when the last letter is written. Write the time down.
   - Ask: How long did one person take? (good: A number of seconds, usually about 60 to 150.; Any honest time.)
 - **a2s3 (6 min)**  
-  *Parent does:* Round 2: two people each copy one half, 30 letters each, at the same moment on separate strips. Stop the stopwatch when both have finished and the two halves are taped together at the line. Write the time.  
+  *Parent does:* Round 2: two people copy 30 letters each at the same time, then tape the halves. Stop the clock after the taping.  
   *Parent says:* Now two of you start at the same moment, at two different places. When both are done, join the halves with tape. How long this time?  
-  *Child mode:* Copy 30 letters each. Then tape the halves. The grown-up times you.
-  - Ask: How long did two people take, including the joining? (good: About half the time, plus a few seconds to join.; Any honest time.)
+  *Child mode:* Round 2. Two people copy at the same time, one the first 30 letters and the other the last 30, on separate pieces. When both are done, tape the two halves together. Stop the clock only after the taping. How long did it take this time?
+  - Ask: Was it half the time? If not, why not? (good: A bit more than half, because of the taping.; Any honest time.)
 - **a2s4 (8 min)**  
-  *Parent does:* Round 3: four people each copy one piece of 15 letters, at the same moment on separate strips. Stop the stopwatch when all four are done and the pieces are taped together. Write the time. Work out how many times faster this was than round 1.  
+  *Parent does:* Round 3: four people copy 15 letters each at the same time, then tape the parts in order. Stop the clock and compare with round 1.  
   *Parent says:* Four starting places this time. When the pieces are joined, how long did it take? How many times faster than one person is that?  
-  *Child mode:* Four people copy 15 letters each. Tape the pieces. The grown-up times you.
+  *Child mode:* Round 3. Four people copy at the same time, one part of 15 letters each. Tape the four parts together in the right order, and then stop the clock. How many times faster was it than one person? To find out, divide the time of round 1 by the time of round 3.
   - Ask: Was four people four times faster than one? Why or why not? (good: Not quite, because of the joining and because some pieces take longer.; A cell has ligase for joining.)
-  - Think: A cell copies from many thousands of origins. What do you think the cell needs to do at the end, when all the pieces meet?
+  - Note: It's usually not quite four times faster, because the taping takes time and one person is always slower than the others. In a cell it's ligase who joins the pieces.
+  - Think: A cell starts copying at many thousands of places. At the end, all those pieces also have to be joined. Who does the taping in a cell?
 ### a3 · Cut and join: one message, two proteins (20 min)
-- **record:** Write the two finished messages and say what the second one leaves out.
+- **record:** Write both messages. What is missing in the second one?
 - **a3s1 (8 min)**  
-  *Parent does:* On the strip, write five parts in order with lines between them. Exon 1: RICE and one space. Intron 1: XQZVK. Exon 2: AND DAL and one space. Intron 2: PLMNJ. Exon 3: WITH GHEE. Colour the introns grey. Read the whole strip aloud, with the grey parts.  
+  *Parent does:* Write the five parts on the strip with lines between them, colour the two introns grey, and read it all aloud.  
   *Parent says:* This is a gene. The coloured parts are exons and the grey parts are introns. A cell first copies the whole gene. Then what do you think the cell does with the grey parts?  
-  *Child mode:* Write the five parts. Colour the grey ones. Read it aloud.
+  *Child mode:* Take a long strip of paper and write five parts on it, one after the other, with a line between each: RICE, then XQZVK, then AND DAL, then PLMNJ, then WITH GHEE. Colour XQZVK and PLMNJ grey. These two are the introns. The other three are the exons. Now read the whole strip aloud, grey parts too!
   - Ask: What do you think happens to the grey parts? (good: They are cut out.; Any guess with a reason.)
+  - Note: This strip is the first copy of the gene, made of RNA. A cell copies the whole gene first, with the parts that will be thrown away.
 - **a3s2 (6 min)**  
-  *Parent does:* Cut out the two grey introns and throw them away. Join the three coloured exons end to end with tape and read the message aloud. Write it down. It should read RICE AND DAL WITH GHEE.  
+  *Parent does:* Cut out the grey parts, tape the other three together in the same order, and read it.  
   *Parent says:* The cell has cut out the introns and joined the exons. Read the message. What does it say?  
-  *Child mode:* Cut out the grey parts. Join the coloured parts. Read the message.
+  *Child mode:* Cut out the two grey parts and throw them away. Tape the other three together in the same order. What does it say now? Write it down.
   - Ask: What does the finished message say? (good: RICE AND DAL WITH GHEE.; The message with all three exons.)
-  - Note: Use blunt scissors. Under the age of 8, a grown-up cuts.
+  - Note: It should say RICE AND DAL WITH GHEE. Use blunt scissors, and if the child is under 8, please do the cutting for them.
 - **a3s3 (6 min)**  
-  *Parent does:* Now make a second message from the same exons by leaving out the middle exon. Join exon 1 and exon 3 only. Read it aloud. Write it down. It should read RICE WITH GHEE. Say what one gene has given.  
+  *Parent does:* Make a second message without the middle exon, and compare it with the first.  
   *Parent says:* The same gene gives a second message when a cell joins the exons differently. What does this one say? What does this tell us about one gene and many proteins?  
-  *Child mode:* Join the first and third parts only. Read the new message.
-  - Ask: How can one gene give two different proteins? (good: The cell joins the exons in different ways.; Splicing can leave some exons out.)
-  - Think: A human gene has about eight or nine exons, and a cell can leave some out. What might that do for a cell with only 20,000 genes?
+  *Child mode:* Now the same gene, but in another cell. This cell leaves out the middle exon too. Write RICE and WITH GHEE on a new piece of paper, or cut out AND DAL from your strip and tape the rest. What does it say now? So how many different messages can you get from one gene?
+  - Ask: How can one gene give two different proteins? (good: The cell can leave some exons out when it joins them.; The exons are joined in a different way.)
+  - Note: It should say RICE WITH GHEE. The order of the exons stays the same, only some are left out.
+  - Think: You have only about 20,000 genes for proteins. But a gene usually has eight or nine exons, and some can be left out. So what do you think, how many kinds of protein could you make?
 
 ## Projects
 ### p1 · Our own three-letter code: invent it, send a message, and decode it (75 min, 3 days)
-- **record:** Keep the table and the message. Write how many cells each meaning has, and how many symbols were wrong when the partner started one symbol late.
-- **schedule:** day 1: Make your code table: fill 64 cells with 20 meanings, a start and a stop. (30 min); day 2: Write a message of at least 8 letters in your code and give it to your partner with no table. (25 min); day 3: Your partner decodes it with your table, then starts one symbol late, and you compare. (20 min)
+- **record:** Keep your table and your message. Write how many boxes each letter has, and how many letters came out wrong when your partner started one shape late.
+- **schedule:** day 1: Make your code table: 64 boxes, 20 letters, a start and a stop. (30 min); day 2: Write a message with at least 8 letters, and give it to your partner without the table. (25 min); day 3: Your partner reads it with the table, and then starts one shape late. (20 min)
 - **p1s1 (30 min)**  
-  *Parent does:* Choose four symbols: a circle, a square, a triangle and a star, or four colours. With three symbols for each codon, there are 64 codons. Draw four grids of 4 by 4 cells, one for each first symbol, with the second and third symbols along the sides. Choose 20 letters of the alphabet, leaving out 6 that you rarely use. Give one cell the meaning START and one or more cells the meaning STOP. Fill all 64 cells so that every cell has a meaning, and give common letters such as E, A and T more cells than rare ones. Check that you used every letter at least once.  
+  *Parent does:* Draw four grids of 16 boxes, choose 20 letters, and fill all 64 boxes with letters, one START and at least one STOP.  
   *Parent says:* The cell has 64 codons for 20 amino acids and a stop. Our code has 64 cells for 20 letters, a start and a stop. Which letters will you give more cells? Why?  
-  *Child mode:* Draw four grids of 16 cells. Fill all 64 cells with 20 letters, a start and a stop.
-  - Ask: Which letters did you give more cells, and why? (good: The common ones, so that slips in a message cost less.; Any reasoned choice.)
-  - Note: Keep the two ends of the project simple: the child needs 64 cells filled, and nothing more. The real code gives leucine, serine and arginine six codons each and tryptophan and methionine one each.
+  *Child mode:* Choose four shapes: a circle, a square, a triangle and a star. Three shapes in a row will mean one letter. Draw four grids of 16 boxes, one grid for each first shape. Put the second shape down the side and the third shape along the top. That's 64 boxes. Now choose 20 letters of the alphabet, and leave out 6 that you hardly use. Fill every box with a letter, or with START or STOP. Use START once. Give letters you use a lot, like E and A, more boxes.
+  - Ask: Which letters did you give more boxes, and why? (good: The ones we use most, so that a mistake does less harm.; Any choice with a reason.)
+  - Note: All 64 boxes should be filled, and all 20 letters should be there at least once. That's all it needs. In the real code it's like this too: leucine, serine and arginine have six codons each, and tryptophan and methionine have only one.
 - **p1s2 (25 min)**  
-  *Parent does:* Write a secret message of at least 8 letters, using your code, as a row of symbols with no gaps. Begin with your START symbols and end with your STOP symbols. Give the row of symbols to a partner. Keep the table to yourself.  
+  *Parent does:* Write a message of at least 8 letters in your code, with START and STOP and no gaps, and give it to your partner without the table.  
   *Parent says:* Write your message in your code, with no gaps. Without the table, can your partner decode it? Why or why not?  
-  *Child mode:* Write a message in your code with no gaps. Give it to your partner without the table.
+  *Child mode:* Write a secret message with at least 8 letters. Start with START, then three shapes for each letter, then STOP at the end, and no gaps anywhere. Give it to your partner, but don't show them your table. Can they read it?
+  - Note: Let them try for a while without the table. They can see every shape clearly, and still it says nothing.
   - Wait: Give your partner the message and keep the table
 - **p1s3 (20 min)**  
-  *Parent does:* Give the partner the table. The partner decodes from the START, writes down the message, and checks it. Then the partner starts one symbol late and decodes again. Compare the two. Count how many letters are different.  
+  *Parent does:* Give your partner the table and let them read the message, then ask them to start one shape late and compare.  
   *Parent says:* With the table, you can read it. What happens if you start one symbol late? What does this tell you about your code and about DNA?  
-  *Child mode:* Your partner decodes your message. Then your partner starts one symbol late.
+  *Child mode:* Now give your partner the table. Can they read it now? Then ask them to start one shape late and read it again. Write down what they get, and count how many letters are different.
   - Ask: What happened when your partner started one symbol late? (good: Almost every letter was different.; The message became nonsense.)
-  - Note: Check that the child's table has every cell filled. If a message does not decode, look for a cell that was used twice or skipped.
-  - Think: Nothing in your message changed, and yet it said something different. Where was the meaning: in the symbols, in the table, or in the reader?
+  - Note: If the message doesn't come out right, look for a mistake in the writing first, and then for a box that was read wrongly.
+  - Think: You didn't change anything in the message, but now it says something else. So where was the meaning? In the shapes, in the table, or in the one who reads?
 
 ## Challenges
-### ch1 · A code that survives slips: make a code in which a copying slip often changes nothing (40 min)
-- **problem:** Design a code table of 64 cells, with 8 meanings, so that as many one-letter slips as possible leave the meaning the same. Test your table by counting. There is more than one good answer.
-- **your turn:** Invent your own code table with 8 meanings. How many of your slips are silent? Is the best code the one with the most silent slips, or does a code need other things too?
-- **constraints:** Use the four letters A, U, G and C, three letters for each codon, so 64 cells in all.; Use 8 meanings and use every meaning at least once.; A slip is a change of one letter in one codon, which gives 9 slips for each codon.; Count the slips that leave the meaning the same, in the third letter and in all three places.; Compare with the real code, in which about 69 of every 100 third-letter slips are silent and about 24 of every 100 slips in all three places are silent.
-- **general:** Give all four codons that share the first two letters the same meaning, so that every slip in the third letter is silent.; Give the commonest meanings the most cells, so that slips of the commonest letters cost the least.; Put meanings that are alike in neighbouring boxes.
-- **creative:** Give the boxes that share the second letter a similar group of meanings, so that slips in the first letter move you to a similar meaning.; Split some boxes in two, as the real code does, so that more meanings fit.; Leave a few cells meaning stop, so that a bad slip ends the message quickly.
+### ch1 · A code that survives slips: can you make a code where a mistake often changes nothing? (40 min)
+- **problem:** Make your own code table with 64 boxes and only 8 meanings. When one letter is changed by mistake, the meaning should stay the same as often as possible. There's more than one good way to do it, and you can find out how good yours is by counting.
+- **your turn:** Make your own table with 8 meanings. How many slips are safe? And is the best code only the one with the most safe slips, or does a code need something else too?
+- **constraints:** Use the four letters A, U, G and C, three for each codon. So there are 64 boxes.; Use 8 meanings, and use each one at least once.; A slip means one letter in a codon has changed. So each codon has 9 slips.; Count the slips that keep the meaning the same, first in the third letter only, and then in all three places.; Then compare with the real code. There, about 69 in 100 third-letter slips change nothing, and about 24 in 100 of all slips.
+- **general:** Give a whole row, the four codons with the same first two letters, one meaning. Then every slip in the third letter is safe.; Give the meanings you use most the most boxes, so a slip there does the least harm.; Put meanings that are alike next to each other. Then even a bad slip gives you something close.
+- **creative:** Let codons with the same second letter have meanings that are alike. Then a slip in the first letter takes you to something similar. The real code does this a little.; Split some rows into two meanings, as the real code does, so that more meanings fit.; Keep a few boxes for stop, so that if things go very wrong, the message ends early.
 - **ch1s1 (12 min)**  
-  *Parent does:* Draw the four grids, one for each first letter, with the second letter down the side and the third across the top. Colour each of the 64 cells with one of 8 colours, each colour at least once. This is your first try. Then choose one codon and write its nine slips: three in each place. Count how many leave the colour the same.  
+  *Parent does:* Draw the four grids, colour all 64 boxes with 8 colours, then write the nine slips of one codon and count how many keep its colour.  
   *Parent says:* We have 8 meanings to give to 64 cells. A slip changes one letter. How can you colour the grid so that many slips change nothing? Which colouring do you think will do best?  
-  *Child mode:* Draw the four grids. Colour all 64 cells with 8 colours. Check one codon's nine slips.
-  - Ask: How can you colour the cells so that a slip in the third letter changes nothing? (good: Give all four cells that share the first two letters the same colour.; Any answer that groups the cells.)
+  *Child mode:* Draw four grids of 16 boxes, one for each first letter: U, C, A and G. Put the second letter down the side and the third letter along the top. Colour every box with one of your 8 colours, and use each colour at least once. Now pick one codon, like GCU, and write down its nine slips: change the first letter in three ways, then the second, then the third. How many of the nine have the same colour as GCU?
+  - Ask: How can you colour the boxes so that a slip in the third letter changes nothing? (good: Give the whole row the same colour, because those four have the same first two letters.; Any answer that puts the same colour together.)
+  - Note: A slip means one letter has changed by mistake. The code is safe if the slip lands on a box of the same colour, because then the meaning is still the same.
 - **ch1s2 (14 min)**  
-  *Parent does:* Score your table. For every codon, count how many of its 9 slips leave the colour the same. Add up the 64 counts and divide by 576, which is 64 × 9, and write it as a per cent. Also count the third-letter slips alone, 3 for each codon, which is 192 in all. Compare with the real code.  
+  *Parent does:* Count the slips that keep the same colour for all 64 codons, divide by 576 for the per cent, and do the same for the third letter with 192.  
   *Parent says:* What per cent of your slips are silent? How does your code compare with the real code? Where does your code do better and worse?  
-  *Child mode:* Count the silent slips. Work out the per cent.
-  - Ask: What fraction of the third-letter slips are silent in your table? (good: All of them, if the four cells with the same first two letters share a colour.; A number you counted.)
-  - Note: If all four cells that share the first two letters have the same colour, every third-letter slip is silent, which is 192 of 192. The real code is not as tidy: only about 69 of every 100 third-letter slips are silent, because some boxes are split in two.
+  *Child mode:* Now find out how good your whole table is. For each codon, count how many of its 9 slips keep the same colour. Add up all 64 numbers. There are 64 × 9 = 576 slips in all, so divide your total by 576 and multiply by 100. That's your per cent. Then do it only for slips in the third letter. There are 64 × 3 = 192 of those. Which one is higher?
+  - Ask: How many of the third-letter slips are safe in your table? (good: All of them, if every row has one colour.; A number they counted.)
+  - Note: There is a quick way. If four boxes in a row have the same colour, then all three third-letter slips are safe for each of them, so there's no need to count those one by one. If every row is one colour, it's 192 out of 192. In the real code only about 69 in 100 third-letter slips are safe, because some rows have two meanings.
 - **ch1s3 (14 min)**  
-  *Parent does:* Try again. Colour the grids so that slips in the first and second letters also give the same colour or a close one. For example, group colours so that neighbouring boxes share a colour. Score the new table the same way and compare.  
+  *Parent does:* Colour a second table that makes more slips safe, count again and compare.  
   *Parent says:* Can you improve your first table? What did you change? Which slips are hardest to make silent?  
-  *Child mode:* Try a better colouring. Score it and compare.
-  - Think: The real code was not designed. It is likely to have been improved by selection and then frozen. Do you think there is a best possible code?
+  *Child mode:* Try to beat your first table. Which slips still change the colour? Can you move the colours around so that slips in the first or second letter are also safe? Colour a new table, count again and compare the two.
+  - Think: Nobody sat down and designed the real code. Maybe it got better little by little, and then got stuck. Do you think there is one best code?
 
 ## Worksheets
 ### Copying and reading the letters (core) (core, 15 questions)
 1. (mcq) After one copying, each new double strand of DNA has...  
    Options: one old strand and one new strand / two new strands / two old strands  
-   **Answer:** one old strand and one new strand. *Why:* Each old strand serves as a pattern for a new partner. So each new ladder keeps one old strand.
+   **Answer:** one old strand and one new strand. *Why:* Each old strand is used to build a new partner. So each new ladder has one old side.
 2. (truefalse) One enzyme copies all of the DNA alone.  
-   **Answer:** False. *Why:* False. A team of enzymes does the work, including helicase, primase, polymerase and ligase.
+   **Answer:** False. *Why:* False. A whole team does it. Helicase opens the ladder, primase makes the starter, polymerase builds and ligase joins.
 3. (fill) Four letters taken three at a time give ____ possible codons.  
-   **Answer:** ['64', 'sixty-four']. *Why:* 4 × 4 × 4 = 64. Sixty-one codons stand for amino acids and three mean stop.
+   **Answer:** ['64', 'sixty-four']. *Why:* 4 × 4 × 4 = 64. Of these, 61 stand for amino acids and three mean stop.
 4. (match) Match each enzyme to its job.  
-   **Answer:** helicase → opens the ladder; primase → lays down a short RNA starter; DNA polymerase → builds the new strand; ligase → joins short pieces together. *Why:* Each member of the copying team has one job, and the jobs follow one another along the ladder.
+   **Answer:** helicase → opens the ladder; primase → lays down a short RNA starter; DNA polymerase → builds the new strand; ligase → joins short pieces together. *Why:* Each one does one job, one after the other: open, start, build, join.
 5. (mcq) Which enzyme copies one gene into RNA?  
    Options: Helicase / Ligase / RNA polymerase  
-   **Answer:** RNA polymerase. *Why:* RNA polymerase reads one strand of the DNA at a gene and builds a matching strand of RNA.
+   **Answer:** RNA polymerase. *Why:* RNA polymerase reads one strand of the DNA at a gene, and builds a matching strand of RNA.
 6. (order) Put these in order for how a gene becomes a protein.  
-   **Answer:** ['The gene is copied into RNA', 'The RNA message reaches a ribosome', 'tRNAs bring amino acids to the codons', 'The amino acids are joined into a chain']. *Why:* A gene is copied into RNA first. The ribosome then reads the RNA and joins the amino acids.
+   **Answer:** ['The gene is copied into RNA', 'The RNA message reaches a ribosome', 'tRNAs bring amino acids to the codons', 'The amino acids are joined into a chain']. *Why:* First the gene is copied into RNA. Then the ribosome reads the RNA and joins the amino acids.
 7. (sort) Sort each one by whether it is copying DNA or reading a gene.  
-   **Answer:** helicase opening the ladder → Copying DNA; RNA polymerase making a message → Reading a gene; a ribosome joining amino acids → Reading a gene; ligase joining short pieces → Copying DNA; telomerase rebuilding a cap → Copying DNA. *Why:* Copying DNA makes new DNA for a new cell. Reading a gene uses the DNA to make RNA and protein.
+   **Answer:** helicase opening the ladder → Copying DNA; RNA polymerase making a message → Reading a gene; a ribosome joining amino acids → Reading a gene; ligase joining short pieces → Copying DNA; telomerase rebuilding a cap → Copying DNA. *Why:* When DNA is copied, you get new DNA for a new cell. When a gene is read, you get RNA, and then a protein.
 8. (count) A telomere is the six letters TTAGGG repeated 3,000 times. How many letters is that?  
    **Answer:** 18000. *Why:* 6 × 3,000 = 18,000 letters.
 9. (write) AUG, GGC and UUU mean Met, Gly and Phe, and UAA means stop. Read AUGGGCUUUUAA in threes from the first letter. What is the chain?  
-   **Answer:** Met, Gly, Phe, and then stop. AUG GGC UUU UAA.. *Why:* A good answer groups the letters in threes from the first letter, names the three amino acids and says that UAA ends the chain.
-10. (draw) Draw an opening DNA ladder as a Y. Show the leading strand as a long arrow and the lagging strand as short arrows.  
-   **Answer:** A Y-shaped opening ladder, with one long arrow on one new strand and several short arrows pointing the other way on the other new strand.. *Why:* The leading strand follows the opening of the ladder in one run. The lagging strand is built backwards, in short pieces.
+   **Answer:** Met, Gly, Phe, and then stop. AUG GGC UUU UAA.. *Why:* Look for three things: the letters are grouped in threes from the first one, the three amino acids are right, and it says that UAA ends the chain.
+10. (draw) Draw the DNA ladder opening, like a Y. Show the leading strand as one long arrow, and the lagging strand as many short arrows.  
+   **Answer:** A Y-shaped opening ladder, with one long arrow on one new strand and several short arrows pointing the other way on the other new strand.. *Why:* One new strand follows the zip as it opens, so it's one long piece. The other faces away from the zip, so it's made in short pieces.
 11. (mcq) What does a tRNA do?  
    Options: Pairs with a codon and carries an amino acid / Joins the amino acids into a chain / Opens the DNA ladder  
-   **Answer:** Pairs with a codon and carries an amino acid. *Why:* A tRNA is an adaptor between the letters of the message and the amino acids. The ribosome joins the amino acids.
-12. (perspective) Does a cell sense and respond, or does a shape simply fit a shape?  
-   **Answer:** Answers vary. A strong answer says that the chemistry is agreed by both, and that the argument is about what words such as sense, know and respond should mean.. *Why:* Both scientists accept the same chemistry. They differ in what to call it. No view is marked right.
+   **Answer:** Pairs with a codon and carries an amino acid. *Why:* A tRNA connects the letters of the message to the amino acids. The ribosome does the joining.
+12. (perspective) When the repressor leaves the DNA, does the cell sense the lactose and respond? Or does one shape just fit into another?  
+   **Answer:** There's no one right answer. A strong answer notices that both of them agree on the chemistry, and that they are really arguing about what words like 'sense' and 'know' should mean.. *Why:* Both of them agree on the chemistry. They don't agree on what to call it. So neither answer is marked right.
 13. (odd) Which is the odd one out, and why? Helicase, polymerase, ligase, ribosome.  
-   **Answer:** The ribosome, because the ribosome joins amino acids into a protein. The other three work on DNA.. *Why:* Helicase, polymerase and ligase are the copying team. The ribosome reads RNA and builds proteins.
+   **Answer:** The ribosome. It joins amino acids into a protein, and the other three work on DNA.. *Why:* Helicase, polymerase and ligase copy DNA. The ribosome reads RNA and makes proteins.
 14. (truefalse) A chromosome loses a little of its end each time the DNA is copied.  
-   **Answer:** True. *Why:* True. When the last primer is removed there is nothing to build from, so a little is lost. The telomere caps carry no genes, so a little loss does no harm at first.
+   **Answer:** True. *Why:* True. When the last starter is taken out, there is nothing next to it to build from, so a little is lost. But the caps have no genes in them, so at first it does no harm.
 15. (label) Draw a ribosome on a message strand. Label the three seats, a tRNA, and the growing chain of amino acids.  
-   **Answer:** Two rounded parts closed round a message strand. Three numbered seats, a tRNA in one with an amino acid at the top and the chain rising out of the top.. *Why:* The ribosome has three seats for tRNAs, takes in a loaded tRNA, and joins its amino acid to the growing chain.
+   **Answer:** Two rounded parts closed round a message strand. Three numbered seats, a tRNA in one with an amino acid at the top and the chain rising out of the top.. *Why:* The ribosome has three seats. A loaded tRNA comes in, and its amino acid is joined to the chain.
 ### Frames, adaptors and edits (stretch) (stretch, 15 questions)
 1. (mcq) One letter is removed from the middle of a gene. What is the effect?  
    Options: Every codon after the gap changes, so the protein is badly changed / Only one amino acid is lost / Nothing, because the code does not use letters  
-   **Answer:** Every codon after the gap changes, so the protein is badly changed. *Why:* The reading frame shifts, so every later group of three is different.
+   **Answer:** Every codon after the gap changes, so the protein is badly changed. *Why:* All the letters after the gap move up by one, so every group of three after that is different.
 2. (mcq) Three letters in a row are removed from the middle of a gene. What is the effect?  
    Options: Every later amino acid changes / Only one amino acid is lost, and the rest stay in order / The gene is read backwards  
-   **Answer:** Only one amino acid is lost, and the rest stay in order. *Why:* A whole codon is gone, but the frame is kept, so the later codons are the same.
+   **Answer:** Only one amino acid is lost, and the rest stay in order. *Why:* One whole group of three is gone. The groups after the gap are the same as before.
 3. (truefalse) The ribosome checks that each amino acid on a tRNA matches the anticodon.  
-   **Answer:** False. *Why:* False. The ribosome never checks the amino acid. The twenty loading enzymes keep the code true.
+   **Answer:** False. *Why:* False. The ribosome only matches the letters. The twenty loading enzymes have to get the amino acid right before that.
 4. (fill) Introns are cut out of a new RNA, and the ____ are joined into the finished message.  
-   **Answer:** ['exons', 'exon']. *Why:* Introns are removed. The exons stay and are joined.
+   **Answer:** ['exons', 'exon']. *Why:* Introns are cut out and thrown away. The exons stay and are joined.
 5. (match) Match each name to what was found.  
-   **Answer:** Reiji and Tsuneko Okazaki → short pieces on the lagging strand; Kary Mullis → a way of copying DNA in a tube; Howard Temin → an enzyme who copies RNA into DNA; Elizabeth Blackburn and Carol Greider → telomerase. *Why:* Each one added a piece to the story: how DNA is copied, how it is copied in a tube, how RNA can be copied back, and how the ends are kept.
+   **Answer:** Reiji and Tsuneko Okazaki → short pieces on the lagging strand; Kary Mullis → a way of copying DNA in a tube; Howard Temin → an enzyme who copies RNA into DNA; Elizabeth Blackburn and Carol Greider → telomerase. *Why:* All of these were found in different places and years, and each one tells us a little more about how DNA is copied.
 6. (order) Put these steps of the lagging strand in order.  
-   **Answer:** ['A primer is laid down', 'A short piece is built backwards from the primer', 'The RNA primer is removed and the gap is filled with DNA', 'Ligase joins the pieces']. *Why:* Each piece begins with a primer. Later the primers are replaced with DNA, and ligase joins the pieces.
+   **Answer:** ['A primer is laid down', 'A short piece is built backwards from the primer', 'The RNA primer is removed and the gap is filled with DNA', 'Ligase joins the pieces']. *Why:* Every piece starts with a primer. Later the primers are changed into DNA, and ligase joins all the pieces.
 7. (sort) Sort each statement as agreed or still argued about.  
-   **Answer:** each new DNA keeps one old strand → Agreed; most human DNA has a job → Still argued; a codon has three letters → Agreed; marks on DNA pass from grandparents to grandchildren in humans → Still argued; DNA polymerase checks its work → Agreed. *Why:* Agreed ideas have been tested many times. Argued ideas have evidence on both sides, or too little evidence.
+   **Answer:** each new DNA keeps one old strand → Agreed; most human DNA has a job → Still argued; a codon has three letters → Agreed; marks on DNA pass from grandparents to grandchildren in humans → Still argued; DNA polymerase checks its work → Agreed. *Why:* The agreed ones have been tested many times. For the others, either there is evidence on both sides, or there isn't enough yet.
 8. (count) PCR doubles the number of copies in each round. How many copies are there after 10 rounds, starting from 1 piece?  
-   **Answer:** 1024. *Why:* 2 × 2 ten times is 2 to the power 10, which is 1,024.
-9. (write) A post office delivers whatever is in the envelope. Use this to explain why the code table is true only because of twenty enzymes.  
-   **Answer:** The ribosome delivers whatever amino acid the tRNA carries, as the post office delivers whatever is in the envelope. If an enzyme put the wrong amino acid on a tRNA, the protein would come out wrong. So the loading enzymes keep the code true.. *Why:* A good answer says that the ribosome never checks the amino acid and that the loading enzymes decide which amino acid sits on each tRNA.
+   **Answer:** 1024. *Why:* Multiply 2 by itself ten times, 2^10, and you get 1,024.
+9. (write) A post office delivers whatever is in the envelope, without checking. Use this to explain why the code table is true only because of twenty enzymes.  
+   **Answer:** The ribosome puts in whatever amino acid the tRNA is carrying, just as the post office delivers whatever is in the envelope. So if an enzyme put the wrong amino acid on a tRNA, the protein would come out wrong. The code table is true only because those twenty enzymes load the tRNAs correctly.. *Why:* A good answer says that the ribosome never checks the amino acid, and that the loading enzymes decide what each tRNA carries.
 10. (draw) Write AUGGCUGAA. Draw brackets for threes from the first letter, then a second row with brackets from the second letter.  
-   **Answer:** AUG GCU GAA from the first letter. UGG CUG AA from the second letter, with the last two letters left over.. *Why:* The same letters give different groups of three, so the codons are different.
-11. (perspective) What should it mean to say that a stretch of DNA has a function?  
-   **Answer:** Answers vary. A strong answer says that the two sides are counting different things, and says what kind of test would settle each.. *Why:* The two sides are not disagreeing about the facts as much as about what the word means. No view is marked right.
+   **Answer:** AUG GCU GAA from the first letter. UGG CUG AA from the second letter, with the last two letters left over.. *Why:* The letters are the same, but the groups of three are different, so the codons are different.
+11. (perspective) When can we say that a stretch of DNA has a function?  
+   **Answer:** There's no one right answer. A strong answer notices that the two sides are counting different things, and says how you could test each one.. *Why:* Both sides agree on most of the facts. They don't agree on what the word 'function' should mean. So neither is marked right.
 12. (mcq) A message RNA usually lasts minutes to hours and is then taken apart. How does that help a cell?  
    Options: The cell never needs to copy DNA again / The message is used up by the ribosome / The cell can change what it makes quickly  
-   **Answer:** The cell can change what it makes quickly. *Why:* Short-lived messages mean that when a cell stops copying a gene, the protein stops being made soon after. The cell can respond.
+   **Answer:** The cell can change what it makes quickly. *Why:* If a message doesn't last long, then when the cell stops copying a gene, that protein also stops being made soon after. So the cell can change quickly.
 13. (odd) Which is the odd one out, and why? Helicase, telomerase, reverse transcriptase, a promoter.  
-   **Answer:** A promoter, because a promoter is a stretch of DNA and the others are enzymes.. *Why:* A promoter is a place on the DNA where RNA polymerase begins. The other three are enzymes.
+   **Answer:** The promoter. It's a stretch of DNA, and the others are enzymes.. *Why:* A promoter is a place on the DNA, where RNA polymerase starts. The other three are enzymes.
 14. (truefalse) All scientists agree that most human DNA has a job.  
-   **Answer:** False. *Why:* False. The ENCODE project and its critics disagree, partly about what 'job' means.
+   **Answer:** False. *Why:* False. ENCODE says most of it does something, and others don't agree. Part of the argument is about what 'job' means.
 15. (write) Why did Meselson and Stahl use bacteria whose DNA was heavy, before moving them to ordinary food?  
-   **Answer:** The heavy DNA could be told apart from the light DNA by weight. Moving the bacteria to light food made all new DNA light, so after each copying they could see how much old heavy and new light DNA each molecule held.. *Why:* A good answer says that the weight let them tell old DNA from new DNA after copying.
+   **Answer:** Heavy DNA and light DNA can be told apart by weight. When the bacteria were moved to light food, all the new DNA was light. So after each copying they could see how much old heavy DNA and how much new light DNA was in each ladder.. *Why:* A good answer says that they could tell old DNA from new DNA by the weight.
 ### Fair tests and open questions (challenge) (challenge, 15 questions)
 1. (mcq) Remove the second A from AUGAAAUUUUAA to give AUGAAUUUUAA. What happens to the protein?  
    Options: The codons after the gap change / Nothing changes / The first codon changes  
-   **Answer:** The codons after the gap change. *Why:* AUG stays the same. The rest reads AAU UUU AA, so later codons are different. One letter was removed, and the frame shifted.
+   **Answer:** The codons after the gap change. *Why:* AUG is still the same. After that it's AAU UUU AA, so the codons after the gap are different. One letter was taken out and everything moved up by one.
 2. (count) A telomere has 6,000 letters and loses 100 letters at each copying. After how many copyings is it gone?  
-   **Answer:** 60. *Why:* 6,000 ÷ 100 = 60 copyings. Real cells shorten more slowly, and some keep telomerase.
+   **Answer:** 60. *Why:* 6,000 ÷ 100 = 60 times. In real cells it's slower than this, and some cells have telomerase to build the caps again.
 3. (truefalse) A repressor sitting on a gene always means the gene is useless.  
-   **Answer:** False. *Why:* False. A repressor only blocks the gene for the time being. The cell can switch the gene on when the signal arrives.
+   **Answer:** False. *Why:* False. The gene is only blocked for now. When the lactose or some other signal comes, the gene can be used.
 4. (fill) A cell must add 1,200 crore new letters. One polymerase adds 30 each second. One polymerase alone needs about ____ years. Give a whole number.  
-   **Answer:** ['13', 'thirteen']. *Why:* 12,000,000,000 ÷ 30 = 400,000,000 seconds, which is about 12.7 years. So about 13 years.
-5. (write) A friend says the DNA letters hold the whole being. Reply using a palm leaf or a tRNA.  
-   **Answer:** The letters need a reader. A palm leaf in Grantha script means nothing to someone who cannot read Grantha, and DNA needs tRNAs, loading enzymes and ribosomes. These readers were made by an earlier cell, so a being comes from the letters and the readers together.. *Why:* A strong answer says that letters need a reader, and names the readers in a cell.
+   **Answer:** ['13', 'thirteen']. *Why:* 12,000,000,000 ÷ 30 = 400,000,000 seconds, and that is about 12.7 years. So about 13.
+5. (write) A friend says, 'All of you is written in your DNA.' Answer them, using a palm leaf or a tRNA.  
+   **Answer:** Letters need someone to read them. If you can't read Grantha, a palm leaf in Grantha tells you nothing. In the same way, DNA needs tRNAs, loading enzymes and ribosomes, and those were made by a cell that came before. So I come from the letters and the readers together.. *Why:* A strong answer says that letters need a reader, and names who the readers are in a cell.
 6. (order) Put these in order from the one that happened first to the one that happened last.  
-   **Answer:** ["Meselson and Stahl's test of copying", 'Nirenberg and Matthaei read the first codon', 'Temin and Baltimore found reverse transcriptase', "Venter's team made a cell with a written genome"]. *Why:* Meselson and Stahl worked in 1958, Nirenberg and Matthaei in 1961, Temin and Baltimore in 1970, and Venter's team in 2010.
+   **Answer:** ["Meselson and Stahl's test of copying", 'Nirenberg and Matthaei read the first codon', 'Temin and Baltimore found reverse transcriptase', "Venter's team made a cell with a written genome"]. *Why:* Meselson and Stahl did it in 1958, Nirenberg and Matthaei in 1961, Temin and Baltimore in 1970, and Venter's team in 2010.
 7. (match) Match each idea to who proposed it.  
-   **Answer:** a comma-free code → Francis Crick and colleagues; a diamond-hole code → George Gamow; RNA works in the ribosome → Harry Noller; strands are cut and rejoined in pieces → Max Delbrück. *Why:* Each idea was careful and clever. Some turned out wrong, and some were confirmed by experiments.
-8. (mcq) The twenty loading enzymes made it possible for a code to be kept. What question does that lead to?  
+   **Answer:** a comma-free code → Francis Crick and colleagues; a diamond-hole code → George Gamow; RNA works in the ribosome → Harry Noller; strands are cut and rejoined in pieces → Max Delbrück. *Why:* All of these were clever ideas. The first, second and last turned out to be wrong, and Noller was right.
+8. (mcq) The code is kept by twenty loading enzymes. What question does that bring up?  
    Options: Whether DNA has a double helix / Whether ribosomes have three seats / How the code began, since the enzymes are made with the code  
-   **Answer:** How the code began, since the enzymes are made with the code. *Why:* The enzymes are proteins, and proteins are made with the code. How the first pairing came about is an open question.
+   **Answer:** How the code began, since the enzymes are made with the code. *Why:* The enzymes are proteins, and proteins are made using the code. So how did the very first ones come about? Nobody knows.
 9. (odd) Which is the odd one out? ENCODE's 80 per cent, 5 to 15 per cent, 1 to 2 per cent, 100 per cent.  
-   **Answer:** 100 per cent, because no one claims it. The others are the numbers that scientists give for different meanings of function.. *Why:* About 1 to 2 per cent of human DNA codes for protein, 5 to 15 per cent is thought to be needed, and 80 per cent shows some activity.
+   **Answer:** 100 per cent, because nobody says that. Scientists do give the other three, for different meanings of the word function.. *Why:* About 1 to 2 per cent of our DNA is for making proteins, 5 to 15 per cent may be needed, and about 80 per cent is seen doing something.
 10. (sort) Sort each one by whether it carries a letter, a reading or a copy.  
-   **Answer:** DNA → Carries letters; a ribosome → Does the reading; DNA polymerase → Does the copying; a message RNA → Carries letters; a loading enzyme → Does the reading. *Why:* DNA and message RNA carry the letters. Ribosomes, tRNAs and loading enzymes read them. Polymerase and helicase copy them.
+   **Answer:** DNA → Carries letters; a ribosome → Does the reading; DNA polymerase → Does the copying; a message RNA → Carries letters; a loading enzyme → Does the reading. *Why:* DNA and the message carry the letters. Ribosomes, tRNAs and loading enzymes do the reading. Polymerase and helicase do the copying.
 11. (count) Four people each copy 15 of 60 letters at once, then 8 seconds join the pieces. One person copies 1 letter a second. How many seconds for four?  
-   **Answer:** 23. *Why:* Each person copies 15 letters in 15 seconds, and joining takes 8 more, so 15 + 8 = 23 seconds. One person alone needs 60 seconds.
-12. (write) Is the genetic code a law of nature or a custom that all life keeps? Argue one side.  
-   **Answer:** Answers vary. One side says nothing in chemistry forces GCU to mean alanine, so the code is a kept custom. The other side says the code is shaped by chemistry and by selection, so it is not arbitrary. A strong answer gives a reason and says what the other side would reply.. *Why:* A good answer takes a side, gives a reason and answers the other side.
+   **Answer:** 23. *Why:* Each person writes 15 letters in 15 seconds, and all four write at the same time. Then 8 seconds to join. 15 + 8 = 23. One person alone would need 60.
+12. (write) Is the genetic code a law of nature, or a custom that living beings keep? Pick a side and argue for it.  
+   **Answer:** There's no one right answer. You could say that nothing in chemistry forces GCU to mean alanine, so the code is a custom that is kept. Or you could say that chemistry and selection both shaped the code, so it isn't just any custom. A strong answer gives a reason, and also says what the other side would say.. *Why:* A good answer picks a side, gives a reason, and also says what the other side would say.
 13. (draw) Draw the three kinds of molecule at a ribosome: the message, a tRNA and the growing chain. Label each.  
-   **Answer:** A message strand along the bottom, an L-shaped tRNA with its anticodon paired to the message and a bead at its top tip, and a chain of beads rising away from the ribosome.. *Why:* The tRNA pairs with the message at one end and holds an amino acid at the other. The beads become the chain.
-14. (perspective) Two views on the meaning of the genetic code.  
-   **Answer:** Answers vary. A strong answer asks for a test that separates accident from selection, such as comparing other possible codes, or finding a weak chemical liking between amino acids and codons.. *Why:* Both views have evidence. Scientists have not settled the argument, and neither is marked right.
-15. (mcq) A scientist says 'DNA is a program, and a cell is the computer that runs it'. What is a fair criticism?  
+   **Answer:** A message strand along the bottom, an L-shaped tRNA with its anticodon paired to the message and a bead at its top tip, and a chain of beads rising away from the ribosome.. *Why:* One end of the tRNA pairs with the message, and the other end holds an amino acid. The beads join up into the chain.
+14. (perspective) How did the genetic code come to be the way it is? Here are two views.  
+   **Answer:** There's no one right answer. A strong answer asks for a test that could tell an accident from selection. For example, compare it with other possible codes, or see if amino acids stick to their own codons.. *Why:* There is evidence for both, and scientists are still arguing. So neither is marked right.
+15. (mcq) Someone says, 'DNA is a program, and the cell is the computer that runs it.' What is a fair answer to that?  
    Options: Computers cannot read letters / A cell's readers are made by its own program / Programs cannot be copied  
-   **Answer:** A cell's readers are made by its own program. *Why:* A program needs a computer built separately. In a cell, the readers are made by reading the DNA, and the DNA is copied and tagged by the readers. Some biologists say the picture hides this loop.
+   **Answer:** A cell's readers are made by its own program. *Why:* A computer is built first and the program is put in later. But in a cell, the DNA is used to make the readers, and the readers copy the DNA. Some biologists say the word 'program' hides this.
 
 ## Videos
-- **DNA Replication (Updated)** (Amoeba Sisters, 8 min) id `Qqe4thU-os8`: To see how DNA is copied, strand by strand, by a team of enzymes. *Check:* 
-- **Eukaryotic Translation (Protein Synthesis), Animation.** (Alila Medical Media, 4 min) id `qIwrhUrvX-k`: To see a ribosome read a messenger RNA and build a protein, one letter-set at a time. *Check:* 
-- **The Ada Yonath Story** (Weizmann Canada, 6 min) id `s0WBK0R3QQA`: To hear how a scientist who was told her ribosome work could not be done found the ribosome's shape. *Check:* 
+- **DNA Replication (Updated)** (Amoeba Sisters, 8 min) id `Qqe4thU-os8`: You can watch the ladder open and see each enzyme do their part. *Check:* 
+- **Eukaryotic Translation (Protein Synthesis), Animation.** (Alila Medical Media, 4 min) id `qIwrhUrvX-k`: You can watch a ribosome move along a message and make a protein, three letters at a time. *Check:* 
+- **The Ada Yonath Story** (Weizmann Canada, 6 min) id `s0WBK0R3QQA`: People told Ada Yonath that her work on ribosomes could never succeed. See what she did. *Check:* 
 
 ## Quiz
-1. (mcq) Bacteria with heavy DNA copy twice in light food. What share of the DNA molecules still holds an old strand?  
+1. (mcq) Bacteria whose DNA is all heavy are moved to light food, and they copy their DNA twice. How many of the DNA ladders still have an old strand in them?  
    Options: All of them / None of them / Half of them  
-   **Answer:** Half of them. *Why:* After the first copying, each molecule has one old and one new strand. After the second, two of the four molecules hold an old strand, and two are fully new.
-2. (mcq) Why was it worth testing how DNA is copied, when the pairing rule already suggested a way?  
-   Options: The shape fitted two other ways of copying too, so only a test could choose / Tests are needed only when scientists argue about names / The pairing rule had been shown to be wrong  
-   **Answer:** The shape fitted two other ways of copying too, so only a test could choose. *Why:* The shape suggested one way, but copying could also keep the old ladder whole or mix old and new. The heavy-nitrogen test chose between them.
-3. (mcq) A cell had no helicase at all. What would stall?  
-   Options: The new strands would be built backwards / The ladder would not open, so copying could not start / The RNA primers would be too long  
-   **Answer:** The ladder would not open, so copying could not start. *Why:* Helicase opens the ladder by breaking the weak bonds between the pairs. Without that, the polymerase has no strand to read.
-4. (mcq) A cell has plenty of DNA polymerase but no primase. What follows?  
+   **Answer:** Half of them. *Why:* After the first copying, every ladder has one old side and one new side. After the second there are four ladders for each one you started with. Two of them have an old side, and two are fully new.
+2. (mcq) The way the letters pair already told us how DNA might be copied. Then why did anyone need to test it?  
+   Options: There were two other ways it could happen, and only a test could tell which one is true / Tests are needed only when scientists argue about names / The pairing had been shown to be wrong  
+   **Answer:** There were two other ways it could happen, and only a test could tell which one is true. *Why:* The old ladder could have stayed whole, or old and new bits could have been mixed. Weighing the DNA showed which one really happens.
+3. (mcq) Suppose a cell had no helicase at all. What would go wrong?  
+   Options: The new strands would be built backwards / The ladder would not open, so copying could not start / The starters would be too long  
+   **Answer:** The ladder would not open, so copying could not start. *Why:* Helicase opens the ladder. If the ladder stays closed, the polymerase has no open strand to copy from.
+4. (mcq) A cell has plenty of DNA polymerase but no primase. What happens?  
    Options: No new strand can start, because the polymerase needs a starter / The new strands are built, but in the wrong order / The old strands are copied twice  
-   **Answer:** No new strand can start, because the polymerase needs a starter. *Why:* DNA polymerase cannot begin a strand from nothing. Primase lays down the short RNA piece that the polymerase builds on.
-5. (mcq) A polymerase builds in one direction only, and the two old strands run opposite ways. What follows?  
-   Options: Both strands are built in one smooth run / Only one strand is ever built / One new strand is built backwards, in short pieces  
-   **Answer:** One new strand is built backwards, in short pieces. *Why:* On one old strand the polymerase follows the opening ladder in one run. On the other it must build away from the opening, so a new piece starts each time more ladder opens.
-6. (mcq) Bacteria have ring-shaped DNA. Why do they not need telomeres?  
+   **Answer:** No new strand can start, because the polymerase needs a starter. *Why:* DNA polymerase can only add to something that is already there. Primase makes that first short piece of RNA.
+5. (mcq) The polymerase can build in one direction only, and the two old strands face opposite ways. So what happens?  
+   Options: Both new strands are made in one long piece / Only one new strand is ever made / One new strand is made in many short pieces  
+   **Answer:** One new strand is made in many short pieces. *Why:* On one side the polymerase follows the zip as it opens, and makes one long piece. On the other side they have to move away from the zip, so each time it opens a little more, a new piece has to be started.
+6. (mcq) The DNA of bacteria is a ring. Why don't they need telomeres?  
    Options: Bacteria never copy their DNA / A ring has no ends to shorten / Rings are copied without a polymerase  
-   **Answer:** A ring has no ends to shorten. *Why:* The shortening happens at the very end of a strand. A ring of DNA has no end.
-7. (mcq) A repressor is sitting on the DNA just before a gene. What is the gene doing?  
-   Options: It is switched off until a signal removes the repressor / It is being cut into introns / It is being copied twice as fast  
-   **Answer:** It is switched off until a signal removes the repressor. *Why:* A repressor blocks the gene. When the right sugar or signal arrives, the repressor falls off and RNA polymerase can begin.
-8. (mcq) A gene has 8 exons, and one cell joins them all while another leaves two out. What is the result?  
+   **Answer:** A ring has no ends to shorten. *Why:* The DNA gets shorter only at the very end of a strand. A ring has no end.
+7. (mcq) A repressor is sitting on the DNA, just before a gene. What is happening to the gene?  
+   Options: It is off, until something makes the repressor leave / It is being cut into introns / It is being copied twice as fast  
+   **Answer:** It is off, until something makes the repressor leave. *Why:* The repressor is blocking the way. When the right sugar comes along, the repressor falls off and RNA polymerase can start.
+8. (mcq) A gene has 8 exons. One cell joins all of them. Another cell leaves two out. What do you get?  
    Options: Two copies of the same protein / No protein at all / Two different proteins from one gene  
-   **Answer:** Two different proteins from one gene. *Why:* Splicing can join the exons in different ways, so one gene can give several different proteins.
-9. (mcq) The row AUGAAAUUUUAA is read in threes. From the second letter, the first codon is UGA, a stop. What does this show?  
-   Options: A stop codon cannot be read from a second letter / Starting one letter late can give a completely different message / The letters themselves have changed  
-   **Answer:** Starting one letter late can give a completely different message. *Why:* The letters never changed. A different starting place gave different groups of three, and so a different message.
-10. (mcq) The codons GCU and GCC both mean alanine. A slip changes GCU into GCC in a gene. What happens to the protein?  
+   **Answer:** Two different proteins from one gene. *Why:* Different exons are joined, so the two messages are different, and so are the two proteins.
+9. (mcq) Read AUGAAAUUUUAA in threes from the first letter and you get AUG, AAA, UUU, UAA. Start at the second letter and the first codon is UGA, which means stop. What does this show?  
+   Options: A stop codon can't be read from the second letter / If you start one letter late you can get a completely different message / The letters themselves have changed  
+   **Answer:** If you start one letter late you can get a completely different message. *Why:* All the letters are the same as before. But the groups of three are different, so the message is different.
+10. (mcq) GCU and GCC both mean alanine. In a gene, a mistake changes GCU into GCC. What happens to the protein?  
    Options: Nothing changes, because both mean alanine / The protein gets a stop in the middle / The protein is one amino acid shorter  
-   **Answer:** Nothing changes, because both mean alanine. *Why:* Codons that differ only in the third letter often mean the same amino acid, so many slips change nothing.
-11. (mcq) A tRNA has the anticodon CGA, and the tRNA meets the codon GCU on a message. What is true?  
-   Options: The tRNA joins the amino acids into a chain / The tRNA reads the amino acid on the other end / The anticodon pairs with the codon, and the other end carries an amino acid  
-   **Answer:** The anticodon pairs with the codon, and the other end carries an amino acid. *Why:* The tRNA is an adaptor. One end pairs with the codon by the pairing rule, and the other end carries the amino acid. The ribosome joins the amino acids.
-12. (mcq) Scientists changed the amino acid on a loaded tRNA, and the ribosome still used it. What does this show?  
-   Options: The amino acid decides which codon is read / The ribosome reads the anticodon and does not check the amino acid / tRNAs cannot be loaded  
-   **Answer:** The ribosome reads the anticodon and does not check the amino acid. *Why:* The ribosome never checks the amino acid. The meaning of the code is kept by the twenty loading enzymes that put the right amino acid on each tRNA.
-13. (mcq) Scientists disagree about how much of human DNA has a job. What is part of the reason?  
-   Options: They use the word 'job' to mean different things / DNA has no stretches that are not genes / Nobody has ever copied human DNA  
-   **Answer:** They use the word 'job' to mean different things. *Why:* One side counts any activity as a job. The other counts a stretch only if losing it would matter to the being. The two sides measure different things.
-14. (mcq) Which of these is still an open question?  
+   **Answer:** Nothing changes, because both mean alanine. *Why:* The new codon means the same amino acid, so the protein is just the same. Many mistakes in the last letter of a codon are like this.
+11. (mcq) A tRNA with the anticodon CGA meets the codon GCU on the message. Which of these is true?  
+   Options: The tRNA joins the amino acids into a chain / The tRNA reads the amino acid on its other end / The anticodon pairs with the codon, and the other end carries an amino acid  
+   **Answer:** The anticodon pairs with the codon, and the other end carries an amino acid. *Why:* G pairs with C, C with G, and U with A. The amino acid is hanging at the other end of the tRNA. The joining is done later by the ribosome.
+12. (mcq) Scientists changed the amino acid while it was hanging on a tRNA, and the ribosome still used it. What does this show?  
+   Options: The amino acid decides which codon is read / The ribosome only matches the letters, and never checks the amino acid / tRNAs can't be loaded  
+   **Answer:** The ribosome only matches the letters, and never checks the amino acid. *Why:* The ribosome doesn't look at what the tRNA is carrying. So it all depends on the twenty enzymes who load the tRNAs correctly.
+13. (mcq) Scientists don't agree on how much of our DNA has a job. What is one reason?  
+   Options: They don't mean the same thing when they say 'job' / All of our DNA is genes / Nobody has ever copied human DNA  
+   **Answer:** They don't mean the same thing when they say 'job'. *Why:* One side counts anything that the DNA is seen doing. The other side counts a stretch only if losing it would matter. So they are counting different things.
+14. (mcq) Which of these does nobody know yet?  
    Options: Whether RNA has uracil / Whether DNA is copied by polymerases / How the genetic code first began  
-   **Answer:** How the genetic code first began. *Why:* The code needs loading enzymes, and those are made by using the code, so how the first pairings arose is not known. The other two have been answered many times.
+   **Answer:** How the genetic code first began. *Why:* The code needs loading enzymes, and those are made by using the code. So how did it begin? We don't know. The other two were answered long ago.
 
 ## Applications
-- PCR copies chosen pieces of DNA in a tube. Laboratories across India used PCR tests on swabs to find the Covid virus, after first copying the virus's RNA into DNA. Ask a grown-up if they had such a test.
-- Forest departments use PCR on droppings and hair to tell which tiger passed by, without ever meeting the tiger.
-- Katalin Karikó and Drew Weissman found that a changed base keeps a cell from destroying an RNA message as foreign. This made RNA vaccines possible, and they received the Nobel Prize in 2023.
-- Many medicines against HIV block the enzyme reverse transcriptase, and some antibiotics block the ribosomes of bacteria, which differ slightly from ours. Ask a doctor or a pharmacist how such medicines are tested.
-- Ada Yonath grew crystals of ribosomes from heat-loving microbes, and shared the Nobel Prize in Chemistry in 2009 for mapping them. Her maps help companies to design new antibiotics.
-- Bacteria have a repressor that switches off lactose-cutting genes until lactose is there. Engineers use such switches to make microbes produce a medicine only when they are given a chosen sugar.
-- Researchers can now write whole genomes by chemistry. In 2010 a team led by Craig Venter wrote the DNA of a small bacterium and placed that DNA in a cell, which then lived and divided.
+- PCR makes crores of copies of one piece of DNA. During Covid, laboratories all over India used it to find the RNA of the virus in swabs, after copying the RNA into DNA first. Ask the grown-ups at home if they had this test.
+- Forest departments use PCR on droppings and hair to find out which tiger passed by. They don't even have to meet the tiger.
+- Katalin Karikó and Drew Weissman found that with one changed letter, the cell doesn't destroy an RNA message as an invader. RNA vaccines came from this, and they got the Nobel Prize in 2023.
+- Many medicines for HIV block reverse transcriptase. Some antibiotics block the ribosomes of bacteria, which are a little different from ours. If you know a doctor or a pharmacist, ask them how a medicine like this is tested.
+- Ada Yonath grew crystals of ribosomes from microbes who live in hot places, and shared the Nobel Prize in Chemistry in 2009 for the maps made from them. People use these maps when they design new antibiotics.
+- Remember the repressor who keeps the lactose genes off until there is lactose? People use switches like this to get microbes to make a medicine, but only when they are given a certain sugar.
+- People can now make a whole genome from chemicals. In 2010 Craig Venter's team did this for a small bacterium and put the DNA in a cell, and the cell lived and divided.
 
 ## Spotted around us
-- Look at a ten-rupee or twenty-rupee note and find the panel with the value written in many scripts. Notice that you can read some lines and not others, though the ink is the same.
-- Look at a shoelace and find the plastic tip. Notice that the tip protects the end from fraying, as a telomere cap does for the end of a chromosome.
-- Close a zip slowly and open it again. Notice how a slider moves in one direction only to join or part the two sides, as helicase opens the DNA ladder.
-- Read a street sign or a hoarding that is written with no gaps between the words. Notice how your eyes find where each word starts, and what could go wrong if you began a letter late.
-- Stand at a two-lane road and watch the traffic. Notice that the two lanes go in opposite directions, as the two strands of DNA do.
-- Watch a film editor's work, or a short film made from many clips. Notice that the film is made from pieces cut out of a much longer recording, as an RNA message is made by splicing.
+- Take a ten-rupee or twenty-rupee note and find the panel where the value is written in many scripts. Which lines can you read? It's the same ink for all of them.
+- Look at the plastic tip of a shoelace. What happens to the lace when the tip comes off? The caps on your chromosomes protect the ends in the same way.
+- Open a zip slowly and watch the two sides come apart. When DNA is copied the ladder opens like this, a little at a time. But a cell doesn't wait for the whole zip to open. The copying begins right behind.
+- Look for a shop board or a web address that has no spaces between the words. How do your eyes know where each word starts? Now begin one letter late. Can you still read it?
+- Look at the vehicles on a two-lane road, from somewhere safe. One lane goes this way and the other goes that way, side by side. The two strands of DNA are like that too.
+- Next time you watch a film, notice every time the picture jumps to a new place or a new angle. Somebody cut there and joined two pieces. RNA messages are cut and joined too, before the cell uses them.
 
 ## Open questions
-- **How did the genetic code begin?** The code needs loading enzymes, and those enzymes are proteins made with the code. Ideas include an early world in which RNA did both jobs, and weak chemical likings between amino acids and certain letters. No experiment has yet rebuilt the first step.
-- **How much of the human genome has a job?** Estimates run from about 10 to 80 parts in 100, depending on what counts as a job. Testing each stretch by removing it is slow, and a stretch may matter only in rare conditions.
-- **Why are the genes of animals, plants and fungi split into pieces by introns?** Splitting allows one gene to give several proteins, but it is unclear whether introns arose for that or spread first as mobile DNA and were put to use later.
-- **What do the still-unknown genes of the minimal cell do?** They are needed for the cell to live, and their proteins look like nothing with a known job. Working out each one takes years.
-- **Can changes in the marks on DNA made during a life be passed on in humans?** It happens in plants and worms. In mammals most marks are erased between generations, and human studies cannot easily separate marks from shared food, home and habits.
+- **How did the genetic code begin?** The code needs loading enzymes. But those are proteins, and proteins are made using the code! So how did it start? Maybe long ago RNA did both jobs. Maybe some amino acids stuck a little to certain letters. Nobody has been able to make the first step happen in an experiment yet.
+- **How much of our DNA has a job?** Some say about 10 parts in 100 and some say 80. It depends on what you call a job. You could take out each stretch and see what goes wrong, but that is very slow. And some stretches may matter only once in a while.
+- **Why are the genes of animals, plants and fungi cut up by introns?** Because of introns, one gene can give several proteins. But did introns come for that reason? Or did they first spread around as DNA that jumps from place to place, and get used only later? We can't tell yet.
+- **What do the unknown genes in the simplest cell do?** The cell can't live without them. But their proteins don't look like any protein whose job we know. Finding out about even one of them can take years.
+- **In humans, can tags on the DNA that changed during a life be passed on to children?** It happens in plants and worms. In mammals most tags are wiped clean before a new life begins. And in human families it's hard to say what came from the tags, and what came from eating the same food and living in the same home.
 
 ## Questions to ask kids
-- If you read a line of Tamil, Bengali or Urdu that you cannot read, what do you see, and what does a reader see?
-- A friend says the message is in the letters. Is a message in a closed book that nobody can read?
-- Why might a cell have kept the same code for billions of years, even though no law of nature forces it?
-- If four of you copy a long line at the same moment, what must happen at the end for the line to make sense?
-- A recipe tells you what to cook. Who or what must be there before the recipe becomes a meal?
-- What would you want to know before anyone writes the DNA of a new kind of living being?
+- Look at a line in Tamil, Bengali, Urdu or any script you can't read. What do you see? What does someone who can read it see?
+- A friend says the message is in the letters. Then what about a book that nobody in the world can read any more, is there a message in it?
+- No law of nature says GCU must mean alanine. Then why have cells kept the same code for so long?
+- If four of you copy one long line at the same time, a part each, what do you have to do at the end so that it makes sense?
+- A recipe tells you what to cook. What and who do you need before there is any food?
+- Suppose someone wants to write the DNA for a new kind of living being. What would you want to ask them first?
 
 ## Jokes
 - Why did the scientist read only three letters at a time? *Any more would be a codon-fusion!*
-- What do you call a gene after splicing? *The director's cut.*
-- What has caps on both ends and gets a little shorter every time it is copied? *A chromosome.*
-- Why do DNA scientists never get lost? *They always know where to start: at AUG.*
-- Why did the copyist and the checker get on so well? *One kept making slips and the other kept catching them.*
+- What do you call an RNA message after splicing? *The director's cut.*
+- What has a cap at both ends and gets a little shorter every time? *A chromosome. (A pencil has only one.)*
+- Why does a ribosome never ask where to start? *The message always says AUG!*
+- Why does DNA polymerase never need an eraser? *There is one built in.*
 - Why does PCR never run out of ideas? *It doubles them every round.*
-- Why did the cook say her recipe was like DNA? *It needs a reader before it turns into dinner.*
-- What do you call four painters who start a wall at four different places? *A very fast origin story.*
-- Why is copying the lagging strand like a tailor's back-stitch? *Both go a little backwards to get ahead.*
+- Why is a recipe like DNA? *You can stare at it all day and there will still be no dinner.*
+- Twenty painters start on one wall at twenty different places. What do you call that? *A very fast origin story.*
+- What did the lagging strand say to the leading strand? *Go ahead, I'll come in bits.*
 
 ## Connected maths
-- A human cell must add about 1,200 crore new letters when it copies its DNA: 600 crore base pairs, with a new letter on each of two strands. One DNA polymerase adds about 30 letters each second. How many years would one polymerase need, working alone from one end? Two polymerases would need how long? Each origin has two forks and each fork has two polymerases, four in all. How many origins working together would finish in 8 hours? **About 12.7 years for one. About 6.3 years for two. At least about 3,500 origins.**. 1,200 crore = 12,000,000,000. 12,000,000,000 ÷ 30 = 400,000,000 seconds. There are 86,400 seconds in a day, so that is about 4,630 days, or about 12.7 years. Two polymerases take half as long, about 6.3 years. In 8 hours there are 8 × 60 × 60 = 28,800 seconds. Four polymerases at one origin add 120 letters a second, which is 3,456,000 letters in 8 hours. 12,000,000,000 ÷ 3,456,000 is about 3,472, so about 3,500 origins at the least. Real cells use many thousands, a few thousand at a time. (queues `math.number-sense.large-numbers.L5`)
-- PCR doubles the number of copies in each round. Starting with one piece of DNA, how many copies are there after 10 rounds, 20 rounds and 30 rounds? Say the 30-round answer in crores, to the nearest ten crore. **1,024 after 10 rounds. 10,48,576, which is about 10 lakh, after 20 rounds. 107,37,41,824, which is about 110 crore, after 30 rounds.**. Each round multiplies by 2, so after n rounds there are 2 to the power n copies. 2^10 = 1,024. 2^20 = 1,048,576, which is about 10 lakh. 2^30 = 1,073,741,824, which is about 107 crore, or about 110 crore to the nearest ten crore. (queues `math.algebra.powers-and-exponents.L5`)
-- There are 61 codons that stand for amino acids. A slip changes one letter, and each codon has 9 slips, 3 in each place. Of the 183 slips in the third place, 126 leave the amino acid the same. Of all 549 slips, 134 leave it the same. What per cent of third-place slips are silent? What per cent of all slips are silent? Why are the two per cents so different? **About 69 per cent of third-place slips and about 24 per cent of all slips. Slips in the first and second place almost always change the amino acid.**. 61 × 3 = 183 and 61 × 9 = 549. 126 ÷ 183 is about 0.689, so about 69 per cent. 134 ÷ 549 is about 0.244, so about 24 per cent. Third-place slips are often silent because codons that differ only in the third letter often mean the same amino acid. Slips in the other two places rarely are. (queues `math.fractions.percentages.L5`)
+- When a human cell copies its DNA, about 1,200 crore new letters have to be added. That's because there are 600 crore pairs, and each of the two old strands needs a new partner. One DNA polymerase adds about 30 letters a second. If one polymerase did all of it alone, how many years would it take? What if there were two? Now, each origin opens both ways, and there are two polymerases on each side, so four in all. How many origins would you need to finish in 8 hours? **One would take about 12.7 years. Two would take about 6.3 years. To finish in 8 hours you need at least about 3,500 origins.**. 1,200 crore is 12,000,000,000. Divide by 30 and you get 400,000,000 seconds. There are 86,400 seconds in a day, so that's about 4,630 days, or about 12.7 years. With two polymerases it takes half as long, about 6.3 years. Now for 8 hours. 8 × 60 × 60 is 28,800 seconds. The four polymerases at one origin add 4 × 30 = 120 letters a second, so in 8 hours they add 120 × 28,800 = 3,456,000 letters. 12,000,000,000 ÷ 3,456,000 is about 3,472. So you need about 3,500 origins at least. Real cells use many thousands, a few thousand at a time. (queues `math.number-sense.large-numbers.L5`)
+- In PCR the number of copies doubles in every round. If you begin with one piece of DNA, how many will you have after 10 rounds? After 20? After 30? For 30 rounds, give your answer in crores, to the nearest ten crore. **After 10 rounds, 1,024. After 20 rounds, 10,48,576, which is about 10 lakh. After 30 rounds, 107,37,41,824, which is about 110 crore.**. You multiply by 2 in each round. So after 10 rounds it's 2 multiplied by itself 10 times, which we write as 2^10, and that is 1,024. After 20 rounds it's 2^20, which is 10,48,576, about 10 lakh. After 30 rounds it's 2^30, which is 107,37,41,824. That's about 107 crore, or 110 crore to the nearest ten crore. (queues `math.algebra.powers-and-exponents.L5`)
+- There are 61 codons that stand for amino acids. A slip changes one letter. Each codon can have 9 different slips, 3 at each of its three places. If you count all the slips in the third place, there are 183, and in 126 of them the amino acid stays the same. If you count all the slips in all three places, there are 549, and in 134 of them the amino acid stays the same. What per cent of the third-place slips change nothing? What per cent of all the slips change nothing? Why are the two so different? **About 69 per cent of the third-place slips, and about 24 per cent of all slips. A slip in the first or second place nearly always changes the amino acid.**. First check the totals. 61 × 3 = 183 and 61 × 9 = 549. Now 126 ÷ 183 is about 0.689, so about 69 per cent. And 134 ÷ 549 is about 0.244, so about 24 per cent. Codons that differ only in the last letter often mean the same amino acid, like GCU and GCC. That's why so many third-place slips change nothing. In the other two places that hardly ever happens. (queues `math.fractions.percentages.L5`)
 
 ## Song
 Four Letters, Three at a Time (sci.genetics.L5): Topic-level song
@@ -746,19 +756,19 @@ Four Letters, Three at a Time (sci.genetics.L5): Topic-level song
 ## Links
 
 ## Things to buy
-- [A glue stick or a roll of cellotape](https://www.amazon.in/s?k=glue+stick) (tool): The copying race and the splicing activity need something to join paper strips. About Rs 20 to 40. Used in a2, a3. Instead, use a little flour and water paste, or a few pins.
-- [A pack of coloured paper or sticky notes](https://www.amazon.in/s?k=coloured+sticky+notes) (material): The One-Letter-Late Test uses coloured squares for amino acids, and the code project uses colours. About Rs 30 to 60. Used in e1, p1, ch1. Instead, use coloured pencils on plain paper, or write the three-letter names.
-- [A set of coloured pencils (12 colours)](https://www.amazon.in/s?k=coloured+pencils+12) (material): The code table challenge and the squares need many colours. About Rs 40 to 120. Used in ch1, e1, p1. Instead, use two or three colours and write short names in the other cells.
-- [A kitchen timer or a stopwatch (optional)](https://www.amazon.in/s?k=kitchen+timer+digital) (tool): The copying race needs exact times. About Rs 100 to 250. A phone stopwatch also works. Used in a2. Instead, use a phone stopwatch, or a clock with a second hand.
-- [A pack of plain A4 paper (a ream is plenty)](https://www.amazon.in/s?k=a4+paper+ream) (material): The strips for the test, the code and the splicing are cut from plain paper. About Rs 80 to 150. Used in e1, a1, a2, a3, p1, ch1. Instead, use the back of old printed sheets, or a long strip of newspaper margin.
+- [A glue stick or a roll of cellotape](https://www.amazon.in/s?k=glue+stick) (tool): For joining the paper strips in the copying race and in Cut and join. About Rs 20 to 40. Used in a2, a3. You can also use a paste of flour and water, or a few pins.
+- [A pack of coloured paper or sticky notes](https://www.amazon.in/s?k=coloured+sticky+notes) (material): One colour for each amino acid in the One-Letter-Late Test, and for your own code. About Rs 30 to 60. Used in e1, p1, ch1. You can also colour plain paper, or just write the short names.
+- [A set of coloured pencils (12 colours)](https://www.amazon.in/s?k=coloured+pencils+12) (material): The code table challenge needs 8 colours. About Rs 40 to 120. Used in ch1, e1, p1. You can also use two or three colours and write short names in the other boxes.
+- [A kitchen timer or a stopwatch (optional)](https://www.amazon.in/s?k=kitchen+timer+digital) (tool): For timing the copying race. About Rs 100 to 250. The stopwatch on a phone is just as good. Used in a2. Use the stopwatch on a phone, or a clock with a second hand.
+- [A pack of plain A4 paper (a ream is plenty)](https://www.amazon.in/s?k=a4+paper+ream) (material): For cutting all the strips in this lesson. About Rs 80 to 150. Used in e1, a1, a2, a3, p1, ch1. You can also use the back of old printed sheets, or the plain edge of a newspaper.
 
 ## Warm-up
-- How many codons are there, and how many amino acids? → 64 codons and 20 amino acids. Most amino acids have more than one codon.
-- What does the enzyme helicase do? → Opens the DNA ladder by breaking the weak bonds between the paired bases.
-- What is the start codon? → AUG, which means methionine.
-- How are the letters of AUGGCU grouped into codons? → AUG and GCU. Two codons.
-- What is the pairing rule for RNA? → A pairs with U, and G pairs with C.
-- What joins the short pieces of the lagging strand? → The enzyme ligase.
+- How many codons are there, and how many amino acids? → There are 64 codons and about 20 amino acids. So most amino acids have more than one codon.
+- What does the enzyme helicase do? → Helicase opens the DNA ladder, by breaking the weak bonds between the pairs.
+- What is the start codon? → AUG. It also means the amino acid methionine.
+- How are the letters of AUGGCU grouped into codons? → AUG and GCU, so two codons.
+- Which letter pairs with which in RNA? → A pairs with U, and G pairs with C.
+- What joins the short pieces of the lagging strand? → An enzyme called ligase.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1
