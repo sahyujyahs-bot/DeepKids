@@ -1,0 +1,78 @@
+{
+  "sci.sound.sound-moves": [
+    {
+      "id": "n32-spread-out",
+      "title": "Sound spreads out",
+      "why": "Ring a bell and see its sound spread to every side and fade; a paper cone sends more one way."
+    },
+    {
+      "id": "n32-be-the-air",
+      "title": "Be the air",
+      "why": "Watch a push handed along a row of air bits, and see it go faster in water and steel."
+    },
+    {
+      "id": "n32-flash-thunder",
+      "title": "Flash and thunder",
+      "why": "Count the seconds from lightning to thunder and turn them into the distance of the storm."
+    },
+    {
+      "id": "n32-string-phone",
+      "title": "String telephone",
+      "why": "Tighten, loosen or touch a string between two cups and see when the wiggles reach the other cup."
+    }
+  ],
+  "sci.sound.sources-of-sound": [
+    {
+      "id": "n32-tap-or-blow",
+      "title": "Tap or blow a bottle",
+      "why": "Change the water and see that tapping and blowing make the pitch go opposite ways."
+    },
+    {
+      "id": "n32-chladni",
+      "title": "Sand on a singing plate",
+      "why": "Slide the note and watch sand gather on the still lines of a shaking plate."
+    },
+    {
+      "id": "n32-instruments",
+      "title": "What shakes in Indian instruments",
+      "why": "See the string of a veena, the skin of a tabla and the air in a bansuri shake, and what changes the note."
+    },
+    {
+      "id": "n32-twang-ruler",
+      "title": "The twanging ruler",
+      "why": "Change how much ruler sticks out and see long ones shake slowly and short ones fast."
+    },
+    {
+      "id": "n32-voice-box",
+      "title": "Your voice: a buzz in the throat",
+      "why": "See the voice folds open and close in the throat and how tighter folds make a higher voice."
+    }
+  ],
+  "sci.sound.hearing": [
+    {
+      "id": "n32-cup-ear",
+      "title": "Catching sound with an ear",
+      "why": "Turn the sound round and see how much a person's ear, a cupped hand or a cat's turning ear catches."
+    },
+    {
+      "id": "n32-hearing-ranges",
+      "title": "Who can hear which pitch?",
+      "why": "Slide the pitch and see which animals, and people, can hear it; each ear fits its own life."
+    },
+    {
+      "id": "n32-balance-tubes",
+      "title": "Balance tubes in the ear",
+      "why": "Turn a head and stop it to see how fluid in a tube bends tiny hairs, and why you feel dizzy after spinning."
+    },
+    {
+      "id": "n32-ear-pop",
+      "title": "Why ears pop",
+      "why": "Go up high and see the ear drum bulge, then swallow to let the air even out."
+    },
+    {
+      "id": "n32-feel-music",
+      "title": "Feel the beat",
+      "why": "See a drum beat shake the skin, a balloon and the floor, so sound can be felt as well as heard."
+    }
+  ]
+}
