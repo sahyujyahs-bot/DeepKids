@@ -1,0 +1,88 @@
+{
+  "sci.plants.plant-senses": [
+    {
+      "id": "root-feels-down",
+      "title": "Roots down, shoots up",
+      "why": "Turn a pot of seedlings and see the root bend back to grow down and the shoot to grow up, with heavy grains sinking in the cells."
+    },
+    {
+      "id": "flytrap-two-touches",
+      "title": "The flytrap and two touches",
+      "why": "Touch the trigger hairs of a Venus flytrap once or twice and see that she closes only when the second touch comes before the memory of the first fades."
+    },
+    {
+      "id": "plant-news-paths",
+      "title": "News through plants, air and soil",
+      "why": "Follow a caterpillar's bite through a maize plant, through the air to a neighbour and a wasp, and through fungus threads underground, with the debated part marked."
+    },
+    {
+      "id": "bose-growth-lever",
+      "title": "Bose's growth magnifier",
+      "why": "Change the lever, the warmth and a touch, and read the pen's trace to see how J. C. Bose made a shoot's tiny growth visible."
+    },
+    {
+      "id": "tendril-coils",
+      "title": "A tendril finds the pole",
+      "why": "Slide time after a tendril touches a pole and see the touched side grow less and the far side more, so she coils round."
+    },
+    {
+      "id": "day-length-flowers",
+      "title": "When do plants flower?",
+      "why": "Change the hours of daylight and flash a light at night to see that rice flowers in long nights and wheat in short ones, so plants sense the length of the night."
+    }
+  ],
+  "sci.seeds-and-life-cycles.plant-life-cycle": [
+    {
+      "id": "flower-becomes-fruit",
+      "title": "A flower becomes a fruit",
+      "why": "Slide the days from an open okra flower to the fruit, and cut it open to see that the ovary became the fruit and held the seeds."
+    },
+    {
+      "id": "ripe-in-a-bag",
+      "title": "Ripe in a bag",
+      "why": "Shut a raw mango in a bag with or without a ripe banana, or put it in the fridge, and watch the ethylene gas and the ripening."
+    },
+    {
+      "id": "fern-two-bodies",
+      "title": "A fern's two bodies",
+      "why": "Step from a dust-like spore to a green heart, swimming sperm, a baby fern and a grown fern with spore dots."
+    },
+    {
+      "id": "bad-year-field",
+      "title": "The bad year test",
+      "why": "Let dice choose bad years for an annual and a perennial field, and see that neither way of living is always better."
+    }
+  ],
+  "sci.senses.more-senses": [
+    {
+      "id": "train-window",
+      "title": "The train beside you",
+      "why": "Switch which train moves and show the platform to see why eyes and ears can disagree about whether you are moving."
+    },
+    {
+      "id": "viper-heat-eye",
+      "title": "A pit viper's heat eye",
+      "why": "Warm or cool the mouse, hide him under a cloth and move him away to see what a snake's heat pits sense in the dark."
+    },
+    {
+      "id": "bird-magnetic-compass",
+      "title": "A compass in a bird",
+      "why": "Turn the magnet and send a migrating bird off to see that she follows the Earth's magnetic field, while the two guesses for her sensor stay open."
+    },
+    {
+      "id": "bee-ultraviolet",
+      "title": "A bee sees a light we cannot",
+      "why": "Slide in the ultraviolet a honeybee sees and find the landing mark on the flower, one way of sensing that is different, not better."
+    },
+    {
+      "id": "bat-echo-call",
+      "title": "A bat listens to echoes",
+      "why": "Move a moth nearer and farther and see that the echo of the bat's call takes longer to come back the farther away the moth is."
+    },
+    {
+      "id": "elephant-ground-rumble",
+      "title": "An elephant feels the ground",
+      "why": "See a far elephant's rumble ripple through the ground to the feet of a listening elephant, a sense we mostly do not use."
+    }
+  ]
+}
