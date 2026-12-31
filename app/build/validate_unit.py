@@ -44,7 +44,7 @@ def plain(u, P):
     for k in ("games", "experiments", "activities", "projects", "challenges"):
         walk(u.get(k, []))
     walk(u.get("roots", {}).get("practice", {}))
-    if long_: W.append(f"{len(long_)} sentences may be hard to follow (child about 12 words, parent about 20; WRITING.md rule 2). Split each into two if it is hard, but never cut meaning for the count: " + " | ".join(long_[:3]))
+    if long_: W.append(f"{len(long_)} sentences may be hard to follow (WRITING.md rule 2). Read each aloud: split it only if it is not understood the first time, and keep it if it runs on like talk (VOICE.md): " + " | ".join(long_[:3]))
 # The tired-parent test: what a script can measure about whether a parent can follow the text on one reading
 # (the rest is judged by the reviewer in app/content/REVIEW_BRIEF.md)
 def _syll(w):
@@ -81,7 +81,7 @@ def parent_test(u):
         for m in ERA.finditer(t):
             if 100 <= int(m.group(1)) <= 1500 and not path.endswith("intro.answer"): eras.append(f"{path}: '{m.group(0)}' needs CE or BCE")
     if hard: W.append(f"reads too hard for a tired parent ({len(hard)} passages above reading grade 10; aim for 8 or less). Rewrite in shorter, plainer sentences with a real example. Hardest: " + " | ".join(f"{g} {p}: {t}…" for g, p, t in sorted(hard, reverse=True)[:3]))
-    if longs: W.append(f"{len(longs)} sentences over 26 words in family text (the story is not counted). Split them. Longest: " + " | ".join(f"{p}: {t}…" for n, p, t in sorted(longs, reverse=True)[:3]))
+    if longs: W.append(f"{len(longs)} sentences over 26 words in family text (the story is not counted). Read them aloud and split only the ones that are hard to follow (VOICE.md). Longest: " + " | ".join(f"{p}: {t}…" for n, p, t in sorted(longs, reverse=True)[:3]))
     if eras: W.append(f"{len(eras)} years with no era: " + " | ".join(eras[:3]))
     # science words used but never explained: a parent cannot be assumed to know them (found in review: "light has no mass")
     allt = " ".join(t for _, t in blocks).lower()

@@ -87,7 +87,7 @@ The twisted-ladder shape of DNA, found in 1953, suggested that each half rebuild
 ### The two sides of the DNA ladder face opposite ways · *defined*
 **Definition:** Each DNA strand has a front end and a back end, because every link in the chain faces the same way. In the double helix, the two strands face opposite ways.
 
-Think of children standing in a line, all facing the same way. The line has a front and a back. One side of the DNA ladder, called a strand, is like that line. It is a chain of small links, and every link faces the same way. So a strand has a front end and a back end. Now look at the picture. On the left side the links point up. On the right side they point down. The two strands of DNA always face opposite ways, like two lines of children side by side, one facing the door and one facing the window.
+Imagine you and your friends standing in a line, one behind the other, all facing the door. This line has a front and it has a back, right? One side of the DNA ladder is just like that, a long line of tiny links, all facing the same way. We call it a strand.
 - e.g. On a two-lane road, the traffic on one side goes one way and the traffic on the other side goes the opposite way.
 - e.g. Turn the picture upside down. One side still points up and the other still points down.
 ### Copying is done by a team of enzymes, starting at thousands of places at once · *defined*
@@ -99,13 +99,13 @@ DNA does not copy alone. A team of enzymes does the work. Helicase is the enzyme
 ### The copying enzyme can add letters only at the front of a strand, and needs a starter · *defined*
 **Definition:** DNA polymerase adds new letters only to the 3' end of a growing strand. The enzyme cannot begin a strand from nothing. An enzyme called primase first lays down a short starter made of RNA, called a primer.
 
-DNA polymerase, the enzyme who builds the new strand, has two limits. The first is direction. The enzyme can add a new letter only at the front of the growing strand, the 3' end. So a strand grows forwards and never backwards. The second is the start. The enzyme can only add to a piece that is already there. So another enzyme, primase, first lays down a short starter of about ten letters, called a primer. The primer is made of RNA, a close cousin of DNA. DNA polymerase then adds DNA letters to the front of it. Later the RNA is taken out and DNA is put in its place.
+So who does the copying? An enzyme called DNA polymerase. They sit at the front of the new strand and add one letter, then the next, then the next, and the strand keeps growing forwards. Can they add a letter at the back? No, not even one.
 - e.g. A mason can add bricks only to the top of a wall, and needs a first row to build upon.
 - e.g. A zip slider moves only one way to close the zip.
 ### One new strand is made in one long piece, and the other in many short pieces · *defined*
 **Definition:** At an opening DNA ladder, one new strand, the leading strand, is built continuously. The other, the lagging strand, is built backwards in short pieces called Okazaki fragments, which an enzyme called ligase joins.
 
-To be copied, the ladder opens bit by bit, like a zip. Each old strand then needs a new partner. In the picture the zip opens towards the right. The top new strand has its front towards the zip. So the enzyme follows the zip and builds one long piece. This is called the leading strand. The bottom new strand has to face the other way, so it grows away from the zip. Each time the zip opens a little more, a new bare stretch appears behind it. The enzyme has to start again there and build another short piece. This is called the lagging strand. Another enzyme, ligase, joins the short pieces into one strand.
+Now think of the DNA ladder opening like a zip, a little at a time. In the picture, the zip is opening towards the right. Both old strands need a new partner, and both new partners can grow only at the front. So what happens?
 - e.g. In human cells each piece is about 100 to 200 letters long. In bacteria the pieces are about ten times longer.
 - e.g. A tailor hemming a long sari border by back-stitch makes many short stitches, each one starting ahead and sewn backwards to meet the last.
 ### The copying team checks its own work · *defined*

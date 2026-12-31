@@ -50,7 +50,7 @@
    "concept": "The two sides of the DNA ladder face opposite ways",
    "status": "defined",
    "definition": "Each DNA strand has a front end and a back end, because every link in the chain faces the same way. In the double helix, the two strands face opposite ways.",
-   "description": "Think of children standing in a line, all facing the same way. The line has a front and a back. One side of the DNA ladder, called a strand, is like that line. It is a chain of small links, and every link faces the same way. So a strand has a front end and a back end. Now look at the picture. On the left side the links point up. On the right side they point down. The two strands of DNA always face opposite ways, like two lines of children side by side, one facing the door and one facing the window.",
+   "description": "Imagine you and your friends standing in a line, one behind the other, all facing the door. This line has a front and it has a back, right? One side of the DNA ladder is just like that, a long line of tiny links, all facing the same way. We call it a strand.",
    "examples": [
     "On a two-lane road, the traffic on one side goes one way and the traffic on the other side goes the opposite way.",
     "Turn the picture upside down. One side still points up and the other still points down."
@@ -61,8 +61,9 @@
    "context": "This card shows that each side of the DNA ladder has a front and a back. The cards on copying depend on it.",
    "tier": "req",
    "more": [
-    "Why does this matter? When a cell copies DNA, new links can be added only at the front of a strand. So the two sides cannot be copied in the same way. The next cards show how the cell manages it.",
-    "In other books you will see the front called the 3' end (say “three prime”) and the back called the 5' end (“five prime”). Each link holds a sugar with five carbon atoms, and chemists number them 1 to 5. At the front of the strand is carbon number 3, and at the back is carbon number 5."
+    "And the other side? That's a line too, standing right next to the first one, but facing the window. So if one strand is going up, the other is going down. Always. In you, in the crow outside, in the mango tree.",
+    "In other books you will see the front called the 3' end (say “three prime”) and the back called the 5' end (“five prime”). Strange names, right? They come from the sugar in each link. The sugar has five carbon atoms, and chemists number them 1 to 5. Number 3 is at the front and number 5 is at the back.",
+    "But why should we care which way they face? Because when your cell copies the DNA, new links can join only at the front of the line, never at the back. So the two sides can't be copied the same way. How do you think the cell manages it?"
    ]
   },
   {
@@ -84,7 +85,7 @@
    "concept": "The copying enzyme can add letters only at the front of a strand, and needs a starter",
    "status": "defined",
    "definition": "DNA polymerase adds new letters only to the 3' end of a growing strand. The enzyme cannot begin a strand from nothing. An enzyme called primase first lays down a short starter made of RNA, called a primer.",
-   "description": "DNA polymerase, the enzyme who builds the new strand, has two limits. The first is direction. The enzyme can add a new letter only at the front of the growing strand, the 3' end. So a strand grows forwards and never backwards. The second is the start. The enzyme can only add to a piece that is already there. So another enzyme, primase, first lays down a short starter of about ten letters, called a primer. The primer is made of RNA, a close cousin of DNA. DNA polymerase then adds DNA letters to the front of it. Later the RNA is taken out and DNA is put in its place.",
+   "description": "So who does the copying? An enzyme called DNA polymerase. They sit at the front of the new strand and add one letter, then the next, then the next, and the strand keeps growing forwards. Can they add a letter at the back? No, not even one.",
    "examples": [
     "A mason can add bricks only to the top of a wall, and needs a first row to build upon.",
     "A zip slider moves only one way to close the zip."
@@ -93,13 +94,17 @@
    "one_view": "These two limits hold for every DNA polymerase studied, in every kind of living being. Why they hold is part of an open question about how copying first arose.",
    "art": "A single old strand with a short red RNA starter on the strand and a blue DNA strand growing from the end of the starter, with an arrow showing one direction.",
    "context": "This card gives the two limits of the copying enzyme, which lead to a puzzle in the next card.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "And there is one more thing they can't do. They can't start from nothing, they can only add to a piece that is already there. Then who makes the first piece? Another enzyme, called primase. They lay down a short starter of about ten letters, called a primer, and now DNA polymerase has something to add to.",
+    "But look at the red bit in the picture. The starter is not DNA at all, it's RNA, a close relative of DNA. Later the RNA is taken out and DNA is put there instead. So whenever your cells copy DNA, every new strand begins with a little bit of RNA."
+   ]
   },
   {
    "concept": "One new strand is made in one long piece, and the other in many short pieces",
    "status": "defined",
    "definition": "At an opening DNA ladder, one new strand, the leading strand, is built continuously. The other, the lagging strand, is built backwards in short pieces called Okazaki fragments, which an enzyme called ligase joins.",
-   "description": "To be copied, the ladder opens bit by bit, like a zip. Each old strand then needs a new partner. In the picture the zip opens towards the right. The top new strand has its front towards the zip. So the enzyme follows the zip and builds one long piece. This is called the leading strand. The bottom new strand has to face the other way, so it grows away from the zip. Each time the zip opens a little more, a new bare stretch appears behind it. The enzyme has to start again there and build another short piece. This is called the lagging strand. Another enzyme, ligase, joins the short pieces into one strand.",
+   "description": "Now think of the DNA ladder opening like a zip, a little at a time. In the picture, the zip is opening towards the right. Both old strands need a new partner, and both new partners can grow only at the front. So what happens?",
    "examples": [
     "In human cells each piece is about 100 to 200 letters long. In bacteria the pieces are about ten times longer.",
     "A tailor hemming a long sari border by back-stitch makes many short stitches, each one starting ahead and sewn backwards to meet the last."
@@ -110,7 +115,9 @@
    "context": "This card solves the puzzle of the two directions: one strand is made smoothly and the other in short stitched pieces.",
    "tier": "req",
    "more": [
-    "Reiji Okazaki and Tsuneko Okazaki, at Nagoya University in Japan, found the short pieces in 1968. They are called Okazaki fragments. After Reiji died in 1975, Tsuneko went on to show that each piece begins with an RNA primer."
+    "The top one is easy. The front faces the zip, so the enzyme just follows the zip as it opens, and makes one long piece. We call this one the leading strand.",
+    "But the bottom one faces the other way, remember? So here the enzyme moves away from the zip. And by then the zip has opened a little more behind them, and there is a new bare stretch waiting. So another short piece has to be started there. And then another. And another. That's why this one is made in many short pieces, and we call it the lagging strand. In the end one more enzyme, ligase, joins all the pieces into one.",
+    "How do we know? Tsuneko Okazaki and Reiji Okazaki, at Nagoya University in Japan, found these short pieces in 1968, so they are called Okazaki fragments. Reiji died in 1975. Tsuneko carried on, and showed that every piece begins with a starter made of RNA."
    ]
   },
   {
