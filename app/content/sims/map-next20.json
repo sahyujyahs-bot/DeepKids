@@ -1,0 +1,63 @@
+{
+  "sci.electricity.simple-circuits": [
+    {
+      "id": "thin-thick-wire",
+      "title": "Thin wire, thick wire",
+      "why": "Make one part of a loop thinner and watch it heat and glow while the thick wire stays cool."
+    },
+    {
+      "id": "home-in-parallel",
+      "title": "Why homes are wired side by side",
+      "why": "Switch lamps and a fan on and off in a battery model of a house and see the others stay on."
+    },
+    {
+      "id": "inside-a-bulb",
+      "title": "Inside a light bulb",
+      "why": "See the thin wire that glows, follow the dots in at the tip and out at the side, and break the wire."
+    }
+  ],
+  "sci.electricity.static-and-charge": [
+    {
+      "id": "charge-ladder",
+      "title": "The charge ladder",
+      "why": "Pick two materials, rub them, and see which one gives electrons to the other."
+    },
+    {
+      "id": "two-tapes",
+      "title": "Two tapes: two kinds of charge",
+      "why": "Hang a top tape and a bottom tape and see same kinds push apart and different kinds pull together."
+    },
+    {
+      "id": "charge-push-pull",
+      "title": "Charges: push, pull and distance",
+      "why": "Change two charges and the distance between them and watch the push or pull and the field lines."
+    },
+    {
+      "id": "metal-box-shield",
+      "title": "A metal box keeps the field out",
+      "why": "Close up the gaps in a metal box and watch the field inside fall to nothing."
+    }
+  ],
+  "sci.electricity.special-materials": [
+    {
+      "id": "transistor-switch",
+      "title": "A switch with nothing that moves",
+      "why": "Turn the gate push up and down and see electrons cross the channel and light a lamp."
+    },
+    {
+      "id": "super-cold-wire",
+      "title": "Zero resistance when very cold",
+      "why": "Cool a disc below its critical temperature and watch the resistance drop to zero and a magnet float."
+    },
+    {
+      "id": "peel-to-one-layer",
+      "title": "Peeling graphite to one layer",
+      "why": "Peel layers of carbon off a stack, down to one atom thick, and see how it looks and why it is strong."
+    },
+    {
+      "id": "zoom-into-chip",
+      "title": "Zooming into a computer chip",
+      "why": "Zoom from a phone's chip down to one switch and then the silicon atoms it is made of."
+    }
+  ]
+}
