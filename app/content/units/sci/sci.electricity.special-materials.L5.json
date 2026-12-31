@@ -1268,87 +1268,141 @@
  "activities": [
   {
    "id": "a1",
-   "title": "Gap Dice: how a gap decides what conducts when it is cold and when it is hot",
+   "title": "Jump the Gap: why silicon conducts better when it is hot",
    "mins": 20,
    "days": 1,
-   "context": "You roll dice to model how an electron jumps a gap, and you see that a metal always conducts, an insulator hardly ever does, and a semiconductor does more as it is warmed.",
+   "context": "Electricity flows through a solid when electrons, tiny parts of its atoms, have room to move. In silicon and in diamond the electrons are packed in with no room. They can move only if they get enough energy to jump to an empty place. In this game chickpeas are the electrons and dice are the heat. You find out why hot silicon lets more electricity through than cold silicon, and why diamond lets almost none through.",
    "materials": [
     {
-     "item": "four dice, or one die rolled four times",
-     "qty": 4
+     "item": "10 chickpeas, or 10 buttons",
+     "qty": 10
+    },
+    {
+     "item": "2 dice. If you have none, write 1 to 6 on six paper slips. Pick one without looking, then put it back. For two dice, do this twice",
+     "qty": 2
     },
     {
      "item": "a sheet of paper and a pencil",
      "qty": 1
-    },
-    {
-     "item": "a results table with three rows and three columns",
-     "qty": 1
     }
    ],
-   "record": "Fill in the table of jumps for each material and temperature. Then write one sentence on what happened to the semiconductor as it was warmed.",
+   "safety": "Dice and chickpeas can choke a child under five. Keep them away from younger children.",
+   "record": "Write your four numbers: cold silicon, hot silicon, cold diamond and hot diamond. Then finish this sentence: “Hot silicon lets more electricity through because…”. Dice are luck, so your numbers will differ from another family's. If cold and hot silicon came out nearly the same, throw 10 more times for each. The numbers 6 and 12 are made up for the game. In real materials too, diamond's gap is much wider than silicon's.",
    "setup": [
     {
-     "art": "Two blocks drawn on paper, a full lower band and an empty upper band, with a gap between them.",
-     "caption": "1. Draw two bands with a gap between them."
+     "art": "Two pairs of boxes on paper. Silicon's boxes are close together and diamond's are far apart. Bottom boxes say FULL and top boxes say EMPTY.",
+     "caption": "1. Draw two boxes for silicon and two for diamond."
     },
     {
-     "art": "A table with rows for metal, semiconductor and insulator and columns for cold, warm and hot.",
-     "caption": "2. Draw a table with three rows and three columns."
+     "art": "Ten chickpeas in silicon's bottom box, with the words 1 chickpea = 1 electron.",
+     "caption": "2. Put 10 chickpeas in silicon's bottom box."
     },
     {
-     "art": "Dice on the table beside a tally of jumps in each box.",
-     "caption": "3. Roll the dice and write a tally in each box."
+     "art": "One die showing 6, and one chickpea moved up to silicon's top box.",
+     "caption": "3. Cold silicon: throw one die. A 6 lets one chickpea jump."
+    },
+    {
+     "art": "Two dice showing 4 and 3, and one chickpea moved up to silicon's top box.",
+     "caption": "4. Hot silicon: throw two dice. A total of 6 or more lets one chickpea jump."
+    },
+    {
+     "art": "Two dice showing 6 and 6 beside diamond's boxes, which have a wide gap between them.",
+     "caption": "5. Diamond: only a total of 12 lets one chickpea jump."
+    },
+    {
+     "art": "A table with silicon and diamond down the side, cold and hot along the top, and a question mark in each box.",
+     "caption": "6. Compare your four numbers."
     }
    ],
    "flow": [
     {
      "id": "a1s1",
-     "mins": 5,
-     "do": "Draw two blocks on paper, with a gap between them. The lower block stands for a full band of electrons, and the upper block for an empty band. An electron may jump the gap only if it gets enough energy, and the dice stand for that energy. Cold is 2 dice, warm is 3 dice and hot is 4 dice. A roll is a jump if the total beats the gap number: a semiconductor needs 11 or more, and an insulator needs 21 or more. A metal has no gap, so it always counts as a jump.",
-     "say": "The dice are like the shaking of atoms, which sometimes gives an electron a big push. Which material do you think will jump most often when it is cold?",
-     "kid": "Draw two bands with a gap. Draw a table with 3 rows and 3 columns.",
-     "adult": false,
-     "parent": "Dice are small parts and a choking risk for children under five. Keep them out of reach of a younger brother or sister."
+     "mins": 3,
+     "do": "Help your child draw the two pairs of boxes. Silicon's boxes are two fingers apart and diamond's are a whole hand apart. Bottom boxes are FULL and top boxes are EMPTY.",
+     "say": "Silicon is what computer chips are made of. What is different about the two drawings?",
+     "kid": "Draw two boxes for silicon, one above the other, two fingers apart. Draw two boxes for diamond, but leave a whole hand between them. Write FULL in each bottom box and EMPTY in each top box. The space between the boxes is called the gap.",
+     "adult": false
     },
     {
      "id": "a1s2",
-     "mins": 4,
-     "do": "Ask for a prediction. For which material will the number of jumps grow most as it is warmed? Write the guess.",
-     "say": "A metal has no gap. What do you expect for the semiconductor and the insulator as the dice get hotter?",
-     "kid": "Guess which material changes most between cold and hot.",
+     "mins": 2,
+     "do": "Put the 10 chickpeas in silicon's bottom box. Agree what they stand for before you play.",
+     "say": "Which box would an electron need to be in to move along?",
+     "kid": "Put 10 chickpeas in silicon's bottom box. Each one is an electron. This box is packed, so no electron can move along and no electricity flows. An electron that jumps to the top box has room to move.",
      "adult": false,
      "ask": [
       {
-       "q": "Which material will jump most often when it is cold, and which least?",
+       "q": "What could give an electron enough energy to jump?",
        "good": [
-        "A metal most, and the insulator least.",
-        "The semiconductor is in between."
+        "Heat.",
+        "Light can do it too."
        ]
       }
      ]
     },
     {
      "id": "a1s3",
-     "mins": 8,
-     "do": "Roll 10 times for each box of the table. For a metal write 10 jumps without rolling. For a semiconductor, roll 2 dice 10 times and count the rolls that total 11 or more, then do the same with 3 dice and with 4. For an insulator, roll 2, 3 and 4 dice 10 times each and count the rolls that total 21 or more. Write the numbers of jumps.",
-     "say": "How many jumps did the semiconductor have when cold, warm and hot? What about the insulator?",
-     "kid": "Roll the dice 10 times for each box. Count the jumps. Write the numbers.",
+     "mins": 3,
+     "do": "Throw one die 10 times. Only a 6 is enough to cross silicon's gap. Move one chickpea up for each 6 and write the number.",
+     "say": "Only a 6 is enough to jump. How many jumps do you think you will get in 10 throws?",
+     "kid": "First, the silicon is cold. Cold means one die. Throw it 10 times. Each time you get a 6, move one chickpea to the top box. Write down how many jumped.",
      "adult": false,
-     "parent": "Exact chances are about 1 in 12 for 2 dice, 1 in 2 for 3 dice and 5 in 6 for 4 dice for the semiconductor. For the insulator, 2 and 3 dice can never make 21, and 4 dice make it about 1 time in 37. Your 10 rolls will wobble around those numbers."
+     "parent": "On average 1 or 2 chickpeas jump. None at all is possible too.",
+     "ask": [
+      {
+       "q": "Now we make the silicon hot. Will more chickpeas jump, or fewer? Why do you think so?",
+       "good": [
+        "More, because heat gives the electrons more energy."
+       ]
+      }
+     ]
     },
     {
      "id": "a1s4",
-     "mins": 3,
-     "do": "Compare the table with the guess. Ask your child to say how the three materials differ when cold and when hot, and to write one sentence about the semiconductor. Say that real gaps are fixed amounts of energy, and the dice are chance.",
-     "say": "A semiconductor conducts a little when cold and better when warm. Does your table show that?",
-     "kid": "Say what the table shows for each material. Write one sentence about the semiconductor.",
+     "mins": 4,
+     "do": "Put the chickpeas back. Throw two dice together 10 times. The gap has not changed, so 6 is still enough. Move one chickpea up for each total of 6 or more and write the number.",
+     "say": "The gap is the same as before. What has changed?",
+     "kid": "Put all the chickpeas back in the bottom box. Now the silicon is hot. Hot means two dice. Throw both 10 times and add them each time. If the total is 6 or more, move one chickpea to the top box. Write down how many jumped.",
      "adult": false,
-     "parent": "This model shows why warming helps a semiconductor and not a metal. It cannot show real electrons or the real size of a gap.",
-     "think": "If you could add a trace of another element to lower the gap, which row of the table would change?"
+     "parent": "On average about 7 chickpeas jump.",
+     "ask": [
+      {
+       "q": "The gap stayed the same. So why did the number change?",
+       "good": [
+        "Two dice usually give a bigger total. Heat gives electrons more energy, so more of them can cross the same gap."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s5",
+     "mins": 5,
+     "do": "Move the chickpeas to diamond's bottom box. A jump now needs 12. Throw one die 10 times for cold, then two dice 10 times for hot. If your child sees that one die can never make 12, they can write 0 and skip those throws.",
+     "say": "Diamond's gap is much wider. What do you think will happen?",
+     "kid": "Put the 10 chickpeas in diamond's bottom box. Its gap is wide, so a chickpea needs 12 to jump. For cold, throw one die 10 times. For hot, throw two dice 10 times. Write down how many jumped each time.",
+     "adult": false,
+     "parent": "Cold is always 0. Hot is usually 0 and sometimes 1, because two dice make 12 about once in 36 throws.",
+     "ask": [
+      {
+       "q": "Can one die ever make 12? What does that tell you about cold diamond?",
+       "good": [
+        "No. The electrons in cold diamond do not get enough energy to cross, so no electricity flows."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s6",
+     "mins": 3,
+     "do": "Look at the four numbers together. Ask your child to put them in order, from the most electricity to the least, and to say why.",
+     "say": "Which one lets the most electricity through, and why?",
+     "kid": "Look at your four numbers. More chickpeas in the top box means more electricity can flow. Which one would let the most electricity through? Which would let the least?",
+     "adult": false,
+     "parent": "Silicon is called a semiconductor because it conducts only sometimes. Diamond is an insulator. This game leaves out why metals conduct a little worse when they are hot: their shaking atoms get in the electrons' way.",
+     "think": "In a copper wire the electrons already have room to move, so there is no gap to jump. What would a copper electron need to throw?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Gap Dice: how a gap decides what conducts when it is cold and when it is hot\": four dice, sheet of paper and a pencil, results table with three rows and three columns. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Two pairs of boxes on paper, silicon's close together and diamond's far apart, with chickpeas in the bottom boxes, one jumping up in silicon, and two dice."
   },
   {
    "id": "a2",
