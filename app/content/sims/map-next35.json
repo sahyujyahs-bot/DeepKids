@@ -1,0 +1,83 @@
+{
+  "sci.energy.heat-moves": [
+    {
+      "id": "ladle-line",
+      "title": "Heat climbs a ladle",
+      "why": "Heat the end of a steel, copper or wooden handle and see the jiggle of its dots pass along, while no dot leaves its place."
+    },
+    {
+      "id": "diya-spiral",
+      "title": "A diya turns a paper spiral",
+      "why": "Turn the flame up and down and see warm air rise and turn a paper spiral, while cooler air slides in at the bottom."
+    },
+    {
+      "id": "colour-currents",
+      "title": "Colour currents: hot and cold drops",
+      "why": "Add a hot red drop and a cold blue drop to a glass of water and see one float up and the other sink."
+    },
+    {
+      "id": "dark-white-shiny",
+      "title": "Dark, white and shiny in the Sun",
+      "why": "Leave a black, a white and a shiny tin in the Sun and see which takes in the sunlight and warms most."
+    },
+    {
+      "id": "sun-across-space",
+      "title": "The Sun's heat crosses empty space",
+      "why": "Slide a card into the Sun's rays and see that the heat crosses the gap with nothing to carry it, with or without air."
+    }
+  ],
+  "sci.energy.work-and-power": [
+    {
+      "id": "lift-or-hold",
+      "title": "Lift, hold, walk or lower: is it work?",
+      "why": "Lift, hold, carry and lower a bucket and see when the hand does work on it and when it does none."
+    },
+    {
+      "id": "push-angle",
+      "title": "A push at an angle: how much of it works?",
+      "why": "Tilt a push on a block and see that only the part along the floor does work, with the work counted in joules."
+    },
+    {
+      "id": "lift-power",
+      "title": "Lift fast, lift slow: power",
+      "why": "Lift the same bottle slowly and quickly and see that the work is the same but the power is bigger for the quick lift."
+    },
+    {
+      "id": "one-unit-bill",
+      "title": "One unit on the bill",
+      "why": "Switch a fan, bulb, TV and geyser on for some hours and see how many units of electricity they use, one unit being 1,000 watts for an hour."
+    }
+  ],
+  "sci.states.floating-and-sinking": [
+    {
+      "id": "peeled-orange",
+      "title": "The orange that sinks without its peel",
+      "why": "Take the peel off an orange bit by bit and see it float lower, then sink, while the air-filled peel keeps floating."
+    },
+    {
+      "id": "boat-load-line",
+      "title": "A foil boat and its load line",
+      "why": "Fold up the sides of a foil boat, add coins and change the water, and see it push aside water as heavy as itself."
+    },
+    {
+      "id": "density-tower",
+      "title": "A tower of honey, water and oil",
+      "why": "Drop a cork, bead, grape and nut into layers of honey, water and oil and see each stop where the liquid below is denser."
+    },
+    {
+      "id": "straw-hydrometer",
+      "title": "A straw that weighs water and milk",
+      "why": "Add salt to the water and see a weighted straw stand higher, then try milk and see what one reading can and cannot tell."
+    },
+    {
+      "id": "bottle-diver",
+      "title": "The bottle diver",
+      "why": "Squeeze a bottle and see the air in a small diver shrink, so the push up gets less than its weight and it sinks."
+    },
+    {
+      "id": "sub-tanks",
+      "title": "A submarine floods its tanks",
+      "why": "Fill the ballast tanks with water or air and see the submarine sink, hang in the water or rise."
+    }
+  ]
+}

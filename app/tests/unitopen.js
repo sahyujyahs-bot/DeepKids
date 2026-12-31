@@ -189,10 +189,45 @@ const W = +process.env.W || 360;
     }
   }
   check(
-    `every part of all ${ids.length} units fits a ${W}px screen` + (wideParts.length ? ` (${wideParts.length} do not)` : ""),
+    `every part of all ${ids.length} units fits a ${W}px screen` +
+      (wideParts.length ? ` (${wideParts.length} do not)` : ""),
     !wideParts.length,
   );
   wideParts.slice(0, 12).forEach((x) => t.push("     " + x));
+  // 7. every step of every unit shows its note for the parent, and fits the screen with its folded lines open
+  const steps = { notes: 0, lost: [], wide: [] };
+  for (const i of ids) {
+    const r = await p.evaluate(async (i) => {
+      await fxOpen(i);
+      const pg = document.querySelector("#fxDlg .fxpage"),
+        out = { notes: 0, lost: [], wide: [] };
+      for (const kind of ["activities", "experiments", "games", "projects", "challenges"])
+        for (const x of FXU[kind] || []) {
+          const box = document.createElement("div");
+          box.innerHTML = fxFlowCards(FXU, kind, x)
+            .filter((c) => c.step)
+            .map((c) => `<section class="fxc" data-step="${c.step.id}">${c.html}</section>`)
+            .join("");
+          box.querySelectorAll("details").forEach((d) => (d.open = true));
+          pg.append(box);
+          for (const s of x.flow.filter((s) => s.parent)) {
+            out.notes++;
+            const card = box.querySelector(`[data-step="${s.id}"]`);
+            if (![...card.querySelectorAll("details p")].some((e) => e.textContent === s.parent))
+              out.lost.push(`${i} ${x.id}.${s.id}`);
+          }
+          if (pg.scrollWidth > pg.clientWidth + 1) out.wide.push(`${i} ${x.id}`);
+          box.remove();
+        }
+      return out;
+    }, i);
+    steps.notes += r.notes;
+    steps.lost.push(...r.lost);
+    steps.wide.push(...r.wide);
+  }
+  check(`${steps.notes} notes for the parent are all shown`, steps.notes && !steps.lost.length);
+  check(`every step fits a ${W}px screen with its folded lines open`, !steps.wide.length);
+  [...steps.lost.slice(0, 8), ...steps.wide.slice(0, 8)].forEach((x) => t.push("     " + x));
   if (errs.length) check("no page errors " + errs.slice(0, 2).join(" | "), false);
   console.log(t.join("\n"));
   const n = t.filter((x) => x.startsWith("FAIL")).length;

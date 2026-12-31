@@ -1,0 +1,78 @@
+{
+  "sci.chemistry.acids-and-bases": [
+    {
+      "id": "antacid-showdown",
+      "title": "Antacid showdown: cancelling an acid",
+      "why": "Add scoops of antacid powder to stomach acid and watch the cabbage colour move from red to purple, for a strong and a weak acid."
+    },
+    {
+      "id": "strong-not-big",
+      "title": "Strong is not the same as a lot",
+      "why": "Compare a small amount of strong acid with a big amount of weak acid, and count the free acid ions and the powder each needs."
+    },
+    {
+      "id": "stomach-wall",
+      "title": "Why the stomach does not burn",
+      "why": "Thin the mucus coat on a slice of stomach wall and see the acid, which the stomach makes on purpose, reach the wall."
+    },
+    {
+      "id": "soil-ph-fields",
+      "title": "Soil pH and the crops of India",
+      "why": "Change the pH of the soil and see why tea, rice and cotton each do best in different soil, and how lime helps."
+    },
+    {
+      "id": "haldi-and-cabbage",
+      "title": "Haldi or cabbage: two colour tests",
+      "why": "Slide from acid to base and compare turmeric paper, which changes only for a base, with cabbage water, which changes for both."
+    }
+  ],
+  "sci.chemistry.reaction-speed": [
+    {
+      "id": "helper-peroxide",
+      "title": "The helper that is not used up",
+      "why": "Add a potato helper to hydrogen peroxide, warm it, and watch bubbles of oxygen speed up, until it is too hot for the helper."
+    },
+    {
+      "id": "change-ribbon",
+      "title": "The change ribbon: quick to slow",
+      "why": "Slide along a ribbon of changes, from a bond breaking to the Iron Pillar of Delhi, where each tick is ten times longer."
+    },
+    {
+      "id": "film-a-reaction",
+      "title": "Filming a bond break",
+      "why": "Step through a bond breaking in far less than a trillionth of a second and see the flash pictures scientists take."
+    },
+    {
+      "id": "kitchen-speed",
+      "title": "The kitchen clock: warm and cool",
+      "why": "Change the warmth of a kitchen and see how long curd, batter, apple and rice take to change."
+    }
+  ],
+  "sci.chemistry.polymers": [
+    {
+      "id": "grow-a-chain",
+      "title": "Grow a chain, unit by unit",
+      "why": "Join loose units one by one into a chain, as a factory does for plastic and nylon and a plant does for cotton, and see when a drop of water lets go."
+    },
+    {
+      "id": "bends-or-snaps",
+      "title": "Bends when warm, or stays hard",
+      "why": "Warm two plastics, one with few ties between its chains and one with ties everywhere, and see which softens and which stays stiff."
+    },
+    {
+      "id": "plastic-journey",
+      "title": "Where thrown-away plastic goes",
+      "why": "Change how much plastic is collected and see how much reaches kabadiwalas and recycling, and how much ends up in landfill or on roads and rivers."
+    },
+    {
+      "id": "sort-the-plastics",
+      "title": "Plastic numbers: sink or float",
+      "why": "Pick a plastic number and drop the object in water to see if it floats or sinks, as recyclers do when sorting, and what it can become."
+    },
+    {
+      "id": "chain-family",
+      "title": "Chains made by plants, animals and factories",
+      "why": "Compare the chains in cotton, silk, wool, rubber, plastic and nylon: which repeat one unit and which use many kinds."
+    }
+  ]
+}

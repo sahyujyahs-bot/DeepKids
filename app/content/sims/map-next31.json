@@ -1,0 +1,78 @@
+{
+  "sci.story-of-universe.big-bang": [
+    {
+      "id": "band-clock-marks",
+      "title": "The stretching band clock",
+      "why": "Stretch a marked band, choose any mark as home, and see that distance divided by speed gives the same time for every mark."
+    },
+    {
+      "id": "universe-timeline-strip",
+      "title": "1,380 crore years on one strip",
+      "why": "Step from the first minutes to today, see what happened at each stage, and meet the people who found each clue."
+    },
+    {
+      "id": "red-shift-ruler",
+      "title": "Red shift and the wrong ruler",
+      "why": "Slide a galaxy farther away to see its dark lines shift to the red, then swap in the 1929 ruler that made the universe seem younger than the Earth."
+    },
+    {
+      "id": "oldest-light-sky",
+      "title": "The oldest light, all round the sky",
+      "why": "Turn the sky of the oldest light and make its tiny warm and cool patches stronger until they show."
+    },
+    {
+      "id": "helium-bean-sum",
+      "title": "The helium sum",
+      "why": "Change how many neutrons there were in the first minutes and see how much helium forms, then compare with what the sky shows."
+    },
+    {
+      "id": "fog-clears-light",
+      "title": "When the fog cleared",
+      "why": "Cool the early universe and watch electrons join atoms, so that light stops being knocked about and runs straight."
+    },
+    {
+      "id": "steady-or-bang",
+      "title": "Two ideas: Big Bang or Steady State",
+      "why": "Let space grow under two rival ideas, see what each one says should happen, and find the test that told them apart."
+    }
+  ],
+  "sci.story-of-universe.black-holes": [
+    {
+      "id": "escape-speed-throw",
+      "title": "Can it escape?",
+      "why": "Throw things at different speeds from the Moon, the Earth, Jupiter, the Sun and a black hole's edge, and see which come back."
+    },
+    {
+      "id": "three-star-endings",
+      "title": "Three endings of a star",
+      "why": "Set how heavy a dead star's core is and see what holds it up: a white dwarf, a neutron star or a black hole."
+    },
+    {
+      "id": "black-hole-shadow",
+      "title": "Light near a black hole",
+      "why": "Aim a ray of light past a black hole to see when it is bent and when it is caught, and why a photograph shows a dark shadow."
+    },
+    {
+      "id": "unseen-partner-star",
+      "title": "Find the unseen partner",
+      "why": "Change the mass of a hidden partner and watch how a star swings, the way astronomers found the first black hole."
+    }
+  ],
+  "sci.story-of-universe.dark-matter-and-energy": [
+    {
+      "id": "hidden-coins-seesaw",
+      "title": "The hidden coins see-saw",
+      "why": "Balance a see-saw against coins hidden under a paper tent and work out how many there are without looking."
+    },
+    {
+      "id": "bullet-cluster-pull",
+      "title": "Two clusters crash: where is the pull?",
+      "why": "Run two clusters of galaxies through each other and see the gas fall behind while the pull goes on with the galaxies."
+    },
+    {
+      "id": "universe-budget-100",
+      "title": "The universe as 100 squares",
+      "why": "Colour 100 squares for atoms, dark matter and dark energy, and see how the shares change as space grows."
+    }
+  ]
+}

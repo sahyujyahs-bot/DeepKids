@@ -9434,11 +9434,12 @@ function fxOpenSong(id) {
   FXSI = -2;
   fxSolo("🎵 Song", `<section class="fxc"><div class="fxtxt">${fxSongHtml(sg)}</div></section>`);
 }
-// a step's full instructions (amounts, rules, what is written on the strip), folded under the child's short line when they say more
+// folded under the child's short line of a step: the full instructions (amounts, rules, what is written on the strip) when they
+// say more, and the note for the parent (what a good answer is, how to keep it fair, what to do if it goes wrong)
+const fxFold = (name, text) =>
+  text ? `<details class="fxlook"><summary>${name}</summary><p>${esc(text)}</p></details>` : "";
 const fxFull = (s) =>
-  s.do?.length > s.kid.length * 1.25
-    ? `<details class="fxlook"><summary>Full instructions</summary><p>${esc(s.do)}</p></details>`
-    : "";
+  fxFold("Full instructions", s.do?.length > s.kid.length * 1.25 && s.do) + fxFold("For the parent", s.parent);
 /* an activity, experiment, game, project or challenge: one opening card that says what we are doing and why, what is
    needed and how it is done (title, things to gather, safety and the pictures are said once, here), then one card for
    each step with only that step on it, then what to write down at the end */
