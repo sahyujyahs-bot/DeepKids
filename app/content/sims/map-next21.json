@@ -1,0 +1,78 @@
+{
+  "sci.genetics.dna-and-rna": [
+    {
+      "id": "helix-shadow",
+      "title": "A coil and its shadow: how DNA's shape was found",
+      "why": "Turn a coil, a rod and a ring in front of a lamp and see which shadow makes X shapes, then look at a drawing of Franklin and Gosling's X-ray picture."
+    },
+    {
+      "id": "gene-to-rna",
+      "title": "Copy one gene into RNA",
+      "why": "Slide through time to watch the DNA open at one gene, an RNA copy grow letter by letter and leave the nucleus for a ribosome."
+    },
+    {
+      "id": "three-letter-words",
+      "title": "The ribosome reads three letters at a time",
+      "why": "Step the ribosome along the RNA, then start one letter late and see every three-letter word, and so the whole protein chain, change."
+    },
+    {
+      "id": "two-metres-speck",
+      "title": "Two metres of DNA in a speck",
+      "why": "Zoom in five steps from a cell to the nucleus, a chromosome, the spools and the double helix, with how many of each fit in a millimetre."
+    }
+  ],
+  "sci.chemistry.carbon-chemistry": [
+    {
+      "id": "five-carbons",
+      "title": "Five carbons: how many skeletons?",
+      "why": "Choose which carbons the fourth and fifth carbon hold, and find the three different skeletons that the same five carbons and twelve hydrogens can make."
+    },
+    {
+      "id": "rings-join",
+      "title": "Glucose rings join: starch and cotton",
+      "why": "Join glucose rings one by one, count the water let go, and see why the starch chain curls while the cellulose chain runs straight."
+    },
+    {
+      "id": "acid-meets-alcohol",
+      "title": "Families: an acid and an alcohol make an ester",
+      "why": "See the small group that makes an alcohol and the one that makes an acid, then slide them together to make an ester and one molecule of water."
+    },
+    {
+      "id": "carbon-dice",
+      "title": "Carbon Trail: roll the die",
+      "why": "Be one carbon atom and roll the die twelve times to travel between air, leaf, animal, soil, sea, plastic and deep underground."
+    }
+  ],
+  "sci.microorganisms.parasites": [
+    {
+      "id": "louse-and-comb",
+      "title": "The louse, her egg and the comb",
+      "why": "Change the gap between the teeth of a comb and sweep it along the hair to find which comb catches a louse, and which catches her egg."
+    },
+    {
+      "id": "claw-on-a-hair",
+      "title": "How a louse holds on: claw and thumb",
+      "why": "Close a louse's claw round one hair and pull, to see why washing and shaking do not move her."
+    },
+    {
+      "id": "cloth-filter",
+      "title": "Guinea worm and the folded cloth",
+      "why": "Fold a cloth over a pot and choose its weave to hold back the copepods who carry baby Guinea worms."
+    },
+    {
+      "id": "journey-wheel",
+      "title": "The journey wheel: find the weakest link",
+      "why": "Follow a liver fluke, a tapeworm, a filaria worm or a scabies mite round the five stages of the journey, then cut one link and see the journey stop."
+    },
+    {
+      "id": "pond-race",
+      "title": "The pond race: why no kind stays the safest",
+      "why": "Step through eight generations of pond snails and flukes and watch the commonest kind of snail lose the lead again and again."
+    },
+    {
+      "id": "night-worms",
+      "title": "Filaria: baby worms who keep time",
+      "why": "Slide through a day and night to see the baby filaria worms come into the blood under the skin at night, when the Culex mosquito bites."
+    }
+  ]
+}
