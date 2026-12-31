@@ -1,0 +1,78 @@
+{
+  "sci.states.particles": [
+    {
+      "id": "n26-still-colour",
+      "title": "Colour spreads by itself",
+      "why": "Drop colour into still water, warm or cool it, and watch the colour spread with no stirring at all."
+    },
+    {
+      "id": "n26-pollen-jiggle",
+      "title": "The pollen grain that jiggles",
+      "why": "Watch a big grain get knocked about by water particles, and change its size and the heat."
+    },
+    {
+      "id": "n26-squeeze-three",
+      "title": "The squeeze test: air, water, both",
+      "why": "Push the plungers of three syringes and see why air squashes and water does not."
+    },
+    {
+      "id": "n26-drop-zoom",
+      "title": "Zoom into a drop of water",
+      "why": "Slide from a drop down to its molecules and then one atom, with the sizes and the count."
+    },
+    {
+      "id": "n26-smell-spread",
+      "title": "How a smell crosses a room",
+      "why": "Light an incense stick, add a fan or warm the room, and see how long its smell takes to reach you."
+    }
+  ],
+  "sci.states.liquids-up-close": [
+    {
+      "id": "n26-syrup-race",
+      "title": "A race of thick and thin liquids",
+      "why": "Race water, oil, honey and ketchup down a slope, warm them up, and shake the ketchup."
+    },
+    {
+      "id": "n26-water-skin",
+      "title": "The skin on water",
+      "why": "Watch a water strider stand on the skin of a pond, then add soap and see what happens to the skin."
+    },
+    {
+      "id": "n26-joined-vessels",
+      "title": "Joined vessels: water finds its level",
+      "why": "Pour water into four joined vessels of different shapes and lift one, and see the water top stay level."
+    },
+    {
+      "id": "n26-hydraulic-arm",
+      "title": "A push that goes everywhere in water",
+      "why": "Push a small piston to lift a heavy brick on a big one, and see what air in the tube does."
+    },
+    {
+      "id": "n26-round-drops",
+      "title": "Why drops are round",
+      "why": "Change the size of a drop on a waxy leaf, glass or a lotus leaf, with and without soap, and see its shape."
+    },
+    {
+      "id": "n26-foam-angles",
+      "title": "Soap films meet at 120\u00b0",
+      "why": "Move one post and watch three soap films always meet at the same angle, like the walls of a foam."
+    }
+  ],
+  "sci.states.evaporation-and-condensation": [
+    {
+      "id": "n26-why-it-cools",
+      "title": "Why drying cools the water",
+      "why": "Watch the fastest water particles fly off the top and the average speed fall, then put on an oil lid."
+    },
+    {
+      "id": "n26-dew-point",
+      "title": "Why a cold glass gets wet outside",
+      "why": "Cool a glass, warm the room and change how damp the air is, and see when drops form on the glass."
+    },
+    {
+      "id": "n26-kettle-cloud",
+      "title": "Steam you cannot see, and the cloud you can",
+      "why": "Follow steam from a kettle spout: unseen vapour first, then a white cloud of tiny drops."
+    }
+  ]
+}

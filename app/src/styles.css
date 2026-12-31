@@ -4736,6 +4736,9 @@ html:has(.fxdlg[open]) {
 .fxabc {
   list-style: upper-alpha;
 }
+.fxlook {
+  overflow-wrap: anywhere; /* a long row of letters stays on the screen */
+}
 .fxlook summary {
   font: var(--t-subtitle);
   color: var(--aqua);

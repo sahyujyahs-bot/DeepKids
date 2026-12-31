@@ -1,0 +1,88 @@
+{
+  "sci.weather.climate-change": [
+    {
+      "id": "sun-by-latitude",
+      "title": "One sunbeam, straight or slanting",
+      "why": "Slide a sunbeam from the Equator towards the pole and see the same light spread over more ground, so each bit of ground gets less heat."
+    },
+    {
+      "id": "rain-shadow-ghats",
+      "title": "The wet side and the dry side",
+      "why": "Raise mountains in the path of a wet sea wind and see the rain fall on the sea side, leaving the far side dry."
+    },
+    {
+      "id": "gas-catches-heat",
+      "title": "Which gas catches a heat ray?",
+      "why": "Send a heat ray past nitrogen, oxygen and carbon dioxide and see which molecule catches it, shakes, and sends it out again in any direction."
+    },
+    {
+      "id": "carbon-stores",
+      "title": "Buried carbon goes back to the air",
+      "why": "Slide from 1750 to today and watch burning move buried carbon into the air and the sea, with what is measured and what is estimated."
+    },
+    {
+      "id": "air-count-1958",
+      "title": "Counting carbon dioxide since 1958",
+      "why": "Follow the daily count of carbon dioxide on Mauna Loa year by year, and look closely at the small wave that plants make each year."
+    },
+    {
+      "id": "ice-stupa-cone",
+      "title": "Flat ice or an ice stupa?",
+      "why": "Pile the same ice flat or into a cone, as people in Ladakh do, and see how many days of spring Sun each shape lasts."
+    }
+  ],
+  "sci.weather.ice-ages": [
+    {
+      "id": "lower-the-sea",
+      "title": "Lower the sea: India and Sri Lanka join",
+      "why": "Lower the sea by up to 120 metres, as in the last cold time, and watch a bridge of dry land join India and Sri Lanka."
+    },
+    {
+      "id": "snow-pile-years",
+      "title": "When does a snow pile grow?",
+      "why": "Set the winter snow and the summer melt, run ten years, and see that ice builds up only where summer cannot melt all of winter's snow."
+    },
+    {
+      "id": "ice-core-read",
+      "title": "Read an ice core",
+      "why": "Move down a core of ice layer by layer and read the years, the snowfall, the ash, the dust and the bubbles of old air."
+    },
+    {
+      "id": "ice-carves-valley",
+      "title": "Ice carves a valley",
+      "why": "Slide through a cold time and watch a glacier grind a river's V-shaped valley into a U, leaving a moraine and far-travelled boulders."
+    },
+    {
+      "id": "tree-ring-rain",
+      "title": "A tree keeps a record of the rain",
+      "why": "Choose each year's rain and watch a tree add a wide or thin ring, the way old teak trees in India kept a record of past monsoons."
+    }
+  ],
+  "sci.planet-earth.landforms": [
+    {
+      "id": "deccan-lava-steps",
+      "title": "Lava floods build the Deccan",
+      "why": "Pile up floods of lava, then let rain and rivers work for millions of years, to see the steps and the black soil of the Deccan form."
+    },
+    {
+      "id": "tray-river-delta",
+      "title": "A river in a tray builds a delta",
+      "why": "Change the slope, the rain and the grass on a tray of soil and see how much soil the water carries off and drops as a delta."
+    },
+    {
+      "id": "floating-mountains",
+      "title": "Mountains float, with deep roots",
+      "why": "Float thick and thin blocks, first wood on water and then crust on mantle, and see that the highest block also reaches deepest."
+    },
+    {
+      "id": "coral-atoll-ring",
+      "title": "A sinking volcano and a ring of coral",
+      "why": "Let a volcano island sink over millions of years while corals keep building upward, and see a ring of reef, an atoll like those of Lakshadweep, form."
+    },
+    {
+      "id": "walking-dune",
+      "title": "A dune that walks",
+      "why": "Change the wind and the years and watch sand hop up one side of a dune and slide down the other, so the whole dune moves, unless plants hold it."
+    }
+  ]
+}

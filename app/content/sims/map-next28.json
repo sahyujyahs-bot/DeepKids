@@ -1,0 +1,78 @@
+{
+  "sci.water.rivers": [
+    {
+      "id": "river-tray",
+      "title": "The tray river",
+      "why": "Tilt a sand tray and pour water to see a river cut a channel and drop its sand as a small delta."
+    },
+    {
+      "id": "meander-oxbow",
+      "title": "A bend moves, then is cut off",
+      "why": "Slide through the years and watch a river's bends swing wider until it breaks through and leaves an ox-bow lake."
+    },
+    {
+      "id": "river-bend-slice",
+      "title": "Across a river's bend",
+      "why": "Slice across a bend to see fast water cutting the outside bank and slow water dropping sand on the inside, so the river moves sideways."
+    },
+    {
+      "id": "dam-valley",
+      "title": "A dam in the valley",
+      "why": "Raise the dam and open or close its gates to see the lake, the village it covers, and what reaches the town and fields below, with or without a flood."
+    },
+    {
+      "id": "pebbles-downriver",
+      "title": "Stones along a river",
+      "why": "Slide from the mountain to the sea and watch big sharp rocks wear down into round pebbles and then sand."
+    },
+    {
+      "id": "snow-or-rain-river",
+      "title": "A river of snow, a river of rain",
+      "why": "Go through the months to see the Ganga, fed by snow and rain, keep flowing while the rain-fed Godavari nearly dries before the monsoon."
+    },
+    {
+      "id": "flood-silt",
+      "title": "A flood and the silt it leaves",
+      "why": "Make a flood bigger to see the river spill onto the plain, then show what it leaves behind for the fields."
+    },
+    {
+      "id": "godavari-east",
+      "title": "The Godavari goes east",
+      "why": "Slide along the Godavari from its start near the Arabian Sea to the Bay of Bengal and see it run downhill the whole way, with the height stretched."
+    }
+  ],
+  "sci.water.water-cycle": [
+    {
+      "id": "salt-stays-behind",
+      "title": "Salt stays behind",
+      "why": "Boil salty water and see that only steam rises, so the cup holds water with no salt and the salt is left in the pot."
+    },
+    {
+      "id": "rain-many-routes",
+      "title": "Where does the rain go?",
+      "why": "Pour rain on forest, field or town ground and see how much runs off, soaks in, dries up or is used by plants."
+    },
+    {
+      "id": "dew-night",
+      "title": "Dew on a clear night",
+      "why": "Slide through a night to see grass get colder than the dew point and grow drops, and add a cloud blanket to stop them."
+    }
+  ],
+  "sci.weather.clouds-and-rain": [
+    {
+      "id": "cloud-base-parcel",
+      "title": "Where a cloud begins",
+      "why": "Push a bubble of air up from hot ground, a hill or meeting air, and change the heat and damp to see where its cloud begins."
+    },
+    {
+      "id": "sky-ladder",
+      "title": "The sky ladder: ten clouds",
+      "why": "Pick each of ten kinds of cloud to see its shape, its usual height and whether it brings rain."
+    },
+    {
+      "id": "drop-on-speck",
+      "title": "A drop begins on a speck",
+      "why": "Cool the air round a speck of dust, salt, pollen or a bacterium and watch water vapour gather into a drop."
+    }
+  ]
+}

@@ -397,6 +397,11 @@ function fxOpenSong(id) {
   FXSI = -2;
   fxSolo("🎵 Song", `<section class="fxc"><div class="fxtxt">${fxSongHtml(sg)}</div></section>`);
 }
+// a step's full instructions (amounts, rules, what is written on the strip), folded under the child's short line when they say more
+const fxFull = (s) =>
+  s.do?.length > s.kid.length * 1.25
+    ? `<details class="fxlook"><summary>Full instructions</summary><p>${esc(s.do)}</p></details>`
+    : "";
 /* an activity, experiment, game, project or challenge: one opening card that says what we are doing and why, what is
    needed and how it is done (title, things to gather, safety and the pictures are said once, here), then one card for
    each step with only that step on it, then what to write down at the end */
@@ -442,7 +447,7 @@ function fxFlowCards(u, kind, x) {
       step: s,
       label: `Step ${i + 1} of ${n} · ${s.mins} min`,
       html: `<div class="fxtxt fxstp">${pic ? (st.scene ? `<div class="fxscene">${fxScene(st)}</div>` : fxImg(u, `setup.${x.id}.${i}`, st.art || "", "fxsq")) : fxHow(u, s)}${s.adult ? `<p class="fxadult">🧑 A grown-up needs to be here for this step.</p>` : ""}
-    <p class="fxkid"><b class="fxnum">${i + 1}</b>${esc(s.kid)}</p>${fxChart(s.chart)}
+    <p class="fxkid"><b class="fxnum">${i + 1}</b>${esc(s.kid)}</p>${fxFull(s)}${fxChart(s.chart)}
     ${s.check ? fxMcq(u, `chk.${x.id}.${s.id}`, s.check.q, s.check.options, s.check.a, s.check.why || "", s.check) : ""}${s.wait ? `<p class="fxsm">⏳ ${esc(s.wait)}: DeepKids brings this back on the right day.</p>` : ""}
     ${s.think ? `<p class="fxthink">🤔 ${esc(s.think)}</p>` : !s.check && s.ask?.[0]?.q ? `<p class="fxthink">💬 ${esc(s.ask[0].q)}</p>` : ""}<button class="fxb fxdone" data-fx="done" data-key="step.${x.id}.${s.id}">✓ Done</button></div>`,
     });
@@ -1626,7 +1631,7 @@ function fxShowSection(si, ci) {
     at = (i) => {
       FXCUR = i;
       bar.style.width = (100 * (i + 1)) / FXCARDS.length + "%";
-      fxSt().pos[u.id] = { s: si, c: i, k: s.kind };
+      fxSt().pos[u.id] = { s: si, c: i, k: s.kind, t: Date.now() };
       save();
     };
   // the card crossing a line a third of the way down the screen is the one being read

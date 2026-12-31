@@ -48,7 +48,7 @@ const { chromium } = require("playwright");
       addInterest("Space");
       const ids = intSt()[0].links.map((l) => l.k.slice(5));
       fxSt().done[ids[0]] = { "unit:man": today };
-      // started, then put off: Progress keeps it in view (Unschooling has it on Today)
+      // started, then put off: Progress keeps it in view
       fxSt().done[ids[1]] = { ["open:" + DATA.units[ids[1]].parts[0][0]]: today };
       S.later = { sci: ["unit|" + ids[1]] };
     });
@@ -81,9 +81,7 @@ const { chromium } = require("playwright");
     if (o.text.includes("Beyond the syllabus") === un) bad.push(name + ": Beyond the syllabus is in the wrong place");
     if (l.rows !== "Child,Parent,Plan settings,App settings,Voice,Subscription")
       bad.push(name + ": the Profile should list its six parts, got " + l.rows);
-    // Unschooling shows its started lessons on Today, so Progress lists them only on the other tracks
-    if (l.going !== (un ? 0 : 1))
-      bad.push(name + ": Progress should list " + (un ? 0 : 1) + " started lesson(s) with Finish, got " + l.going);
+    if (l.going !== 1) bad.push(name + ": Progress should list 1 started lesson with Finish, got " + l.going);
     if (c.text.includes("Beyond the syllabus") !== un)
       bad.push(name + ": School should hold Beyond the syllabus for Unschooling only");
     await see("overview");

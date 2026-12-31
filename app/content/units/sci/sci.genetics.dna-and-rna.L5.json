@@ -1269,105 +1269,138 @@
  "activities": [
   {
    "id": "a1",
-   "title": "Drop one, drop three: how the first reading frame tests were done",
+   "title": "The lost letters: is losing one worse than losing three?",
    "mins": 25,
    "days": 1,
-   "context": "This is a paper test like the one that Francis Crick and his colleagues did in 1961. You delete one letter from the middle of a message, and then three letters, and see which message survives.",
+   "context": "A cell reads a message three letters at a time, with no spaces between the words. You will make a message like that from paper letters. Then you take letters out and see how much of it you can still read. You find out why losing one letter can spoil a whole message, and losing three does much less harm.",
    "materials": [
     {
-     "item": "the strip and code table from the One-Letter-Late Test",
+     "item": "a sheet of paper torn into 18 small pieces",
      "qty": 1
     },
     {
-     "item": "a new paper strip",
-     "qty": 2
-    },
-    {
-     "item": "a pencil and an eraser",
+     "item": "a pencil",
      "qty": 1
     },
     {
-     "item": "coloured pencils",
+     "item": "a table or floor to lay the pieces on",
      "qty": 1
     }
    ],
-   "schedule": [
-    {
-     "day": 1,
-     "mins": 25,
-     "what": "Delete one letter, then three letters, translate each, and compare."
-    }
-   ],
-   "record": "Fill in a table with the message, the amino acids that follow, and how many of the amino acids after the gap are changed.",
+   "record": "Write down the message you read each time: with nothing missing, with 1 letter out, and with 3 letters out. Beside each one, write how many words after the gap still make sense. The words are ours. A real message uses only the letters A, U, G and C, and each group of three stands for one building block of a protein.",
    "setup": [
     {
-     "art": "The 33-letter strip with letter number 10 crossed out with a pencil.",
-     "caption": "1. Copy the strip and cross out letter number 10, the first U of UUC."
+     "art": "Eighteen paper pieces in two lines, one letter on each: THEBIGCATSAWTHEHEN.",
+     "caption": "1. Lay out 18 letters with no spaces."
     },
     {
-     "art": "A new strip with the letters closed up and brackets under each three.",
-     "caption": "2. Close up the gap, mark off threes from the start, and translate."
+     "art": "The same letters coloured in groups of three.",
+     "caption": "2. Read three letters at a time."
     },
     {
-     "art": "A third strip with letters 10, 11 and 12 crossed out and the strip closed up.",
-     "caption": "3. Do it again with three letters crossed out, letters 10 to 12."
+     "art": "The letter B lifted out of the message.",
+     "caption": "3. Take out the B and close the gap."
+    },
+    {
+     "art": "The letters B, I and G lifted out of the message.",
+     "caption": "4. Take out B, I and G and close the gap."
+    },
+    {
+     "art": "The letters I, G and C lifted out of the message.",
+     "caption": "5. Take out I, G and C and close the gap."
+    },
+    {
+     "art": "The three messages that are left, one under the other, in groups of three.",
+     "caption": "6. Compare the three messages."
     }
    ],
    "flow": [
     {
      "id": "a1s1",
-     "mins": 8,
-     "do": "Write the 33-letter strip again. Cross out letter number 10, which is the first U of the fourth codon UUC. Close up the gap and write the new strip. Mark off threes from the start and translate with the code table.",
-     "say": "In 1961 scientists took one letter out of a gene in a virus and the protein was ruined. Let us try it on paper. What do you think will happen to the amino acids after the gap?",
-     "kid": "Cross out letter 10. Close up the gap. Translate in threes.",
+     "mins": 6,
+     "do": "Tear the paper into 18 pieces and write one letter on each. Lay them out in order with no spaces: THEBIGCATSAWTHEHEN.",
+     "say": "A cell's messages have no spaces between the words. How do you think the cell knows where a word ends?",
+     "kid": "Tear a sheet of paper into 18 small pieces. Write one letter on each piece: T H E B I G C A T S A W T H E H E N. Lay them out in this order, with no spaces between them.",
+     "adult": false
+    },
+    {
+     "id": "a1s2",
+     "mins": 3,
+     "do": "Read the letters aloud in threes from the first one: THE BIG CAT SAW THE HEN.",
+     "say": "Read three letters, then the next three. What does the message say?",
+     "kid": "A cell reads three letters at a time, starting from the first one. Read your letters the same way. You get THE BIG CAT SAW THE HEN. In a cell, each group of three names one building block of a protein.",
      "adult": false,
      "ask": [
       {
-       "q": "What do you think will happen after the gap?",
+       "q": "We are going to take out one letter near the start, the B. How many words will still make sense?",
        "good": [
-        "Most of the amino acids after the gap will change.",
         "Any guess with a reason."
        ]
       }
      ]
     },
     {
-     "id": "a1s2",
-     "mins": 8,
-     "do": "Now write the strip again and cross out letters 10, 11 and 12, which are the whole codon UUC. Close up the gap and translate. Compare with the first translation.",
-     "say": "Now three letters are gone in a row. What do you think will happen this time?",
-     "kid": "Cross out letters 10 to 12. Close up the gap. Translate.",
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Take out the B and close the gap. Read in threes from the first letter. You get THE IGC ATS AWT HEH EN.",
+     "say": "Only one letter is gone. What has happened to the words after it?",
+     "kid": "Take out the B. Slide the other letters along to close the gap. Now read in threes again, starting from the first letter. Write down what you get.",
      "adult": false,
+     "parent": "Only THE, the word before the gap, still makes sense.",
      "ask": [
       {
-       "q": "What do you think will happen after losing three letters?",
+       "q": "Only one letter is missing. Why did every word after the gap change?",
        "good": [
-        "Only one amino acid will be lost, and the rest will be the same.",
-        "A guess that names the reading frame."
+        "Every letter after the gap moved up one place, so each group of three is made of different letters."
        ]
       }
      ]
     },
     {
-     "id": "a1s3",
-     "mins": 9,
-     "do": "Compare. With one letter deleted, count how many of the seven amino acids after the gap are different from the first translation. With three letters deleted, count the same. Write what you see.",
-     "say": "What happened with one letter and with three? Why did the three-letter case save the message?",
-     "kid": "Compare the two. Count how many changed after the gap.",
+     "id": "a1s4",
+     "mins": 4,
+     "do": "Put the B back. Take out B, I and G and close the gap. Read in threes from the first letter. You get THE CAT SAW THE HEN.",
+     "say": "Now three letters are gone. Will this be worse than losing one, or better? Why?",
+     "kid": "Put the B back. Now take out three letters in a row: B, I and G. Before you close the gap, guess what will happen. Then close it, read in threes and write down what you get.",
      "adult": false,
      "ask": [
       {
-       "q": "Why did losing three letters do less harm than losing one?",
+       "q": "Which words changed this time?",
        "good": [
-        "Three letters is a whole codon, so the reading frame stays the same.",
-        "The frame was kept."
+        "None. One word is lost, and all the others are the same."
        ]
       }
-     ],
-     "parent": "With one letter deleted the translation is Met, Ala, Glu, Ser, Lys, Val, Leu, Pro, Thr, Gly. Five of the seven amino acids after the gap are different, and two, Lys and Leu, are the same by chance. With three letters deleted the translation is Met, Ala, Glu, Lys, Gly, Leu, Thr, Asp, Trp, Stop. Only the Phe is lost. All the others are the same and in order."
+     ]
+    },
+    {
+     "id": "a1s5",
+     "mins": 4,
+     "do": "Put the letters back. Take out I, G and C, which are parts of two words. Close the gap and read in threes. You get THE BAT SAW THE HEN.",
+     "say": "These three letters come from two different words. What do you think will be left?",
+     "kid": "Perhaps that worked only because we took out a whole word. Put the letters back and test it. This time take out I, G and C. Close the gap, read in threes and write down what you get.",
+     "adult": false,
+     "parent": "BIG and CAT have become one new word, BAT. Every word after it is right again.",
+     "ask": [
+      {
+       "q": "Which words are damaged, and which are safe?",
+       "good": [
+        "BIG and CAT became BAT. SAW, THE and HEN are safe."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s6",
+     "mins": 4,
+     "do": "Put the three messages side by side. In 1961 Francis Crick, Leslie Barnett, Sydney Brenner and Richard Watts-Tobin added and removed letters in a gene of a virus. One change ruined the gene. Three changes of the same kind close together could make it work again.",
+     "say": "Why does losing three letters do less harm than losing one?",
+     "kid": "Look at your three messages. In 1961 Francis Crick, Sydney Brenner and their team did this to a gene of a virus. With one letter out, the gene stopped working. With three out, it could work again. That is how they worked out that cells read in threes.",
+     "adult": false,
+     "parent": "The groups after the gap line up again when three letters are gone, because three is one whole group.",
+     "think": "What would happen if you took out two letters? What about six? Guess first, then try it."
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Drop one, drop three: how the first reading frame tests were done\": paper strip, pencil, eraser, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "Eighteen paper pieces with one letter on each, in two lines, with the letter B lifted out of its place."
   },
   {
    "id": "a2",

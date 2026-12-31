@@ -161,10 +161,9 @@ const say = (ok, what, more) => {
       .slice(0, 4);
     ids.forEach((id) => (fxSt().time[id] = { [DATA.units[id].parts[0][0]]: 30 }));
     commit();
-    const now = unitsNow(),
-      L = startedItems().map((x) => x.u?.k);
+    const L = startedItems().map((x) => x.u?.k);
     return {
-      missing: ids.filter((id) => !now.has(id) && !L.includes("unit|" + id)),
+      missing: ids.filter((id) => !L.includes("unit|" + id)),
       twice: L.length - new Set(L).size,
     };
   });

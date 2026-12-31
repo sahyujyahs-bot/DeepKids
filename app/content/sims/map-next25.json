@@ -1,0 +1,93 @@
+{
+  "sci.sky.the-sun": [
+    {
+      "id": "lens-sun-dot",
+      "title": "The lens and the Sun dot",
+      "why": "Slide a lens up and down over black or white paper and see the same sunlight gathered into a tiny hot dot, with the safety rule on screen."
+    },
+    {
+      "id": "eight-minute-wait",
+      "title": "The 8-minute wait",
+      "why": "Follow a flash of light from the Sun past Mercury and Venus to the Earth, and see why we always see the Sun as it was 8 minutes ago."
+    },
+    {
+      "id": "photon-coin-walk",
+      "title": "Light's random walk out of the Sun",
+      "why": "Step a bit of light through thick gas, where each bump sends the light a new way, and see why the way out takes so many steps."
+    },
+    {
+      "id": "protons-join",
+      "title": "Protons join in the Sun's core",
+      "why": "Raise the heat and the squeeze on a box of protons and count how rarely two join, which is why the Sun uses its fuel slowly."
+    },
+    {
+      "id": "sun-storm-race",
+      "title": "A Sun storm arrives in three parts",
+      "why": "Run the clock after a flare and see its light, its fast particles and its gas cloud reach the Earth minutes, an hour and days later."
+    }
+  ],
+  "sci.sky.stars-and-galaxies": [
+    {
+      "id": "spreading-torch-cards",
+      "title": "The spreading torch",
+      "why": "Move a torch away from a wall and count the squares its light spreads over, to see why brightness alone cannot tell how far a star is."
+    },
+    {
+      "id": "star-lineup-chart",
+      "title": "The star line-up",
+      "why": "Pick each of 16 real stars on a chart of colour and true brightness, see the star's size beside the Sun, and find the three groups."
+    },
+    {
+      "id": "orion-side-view",
+      "title": "Orion from the side",
+      "why": "Walk round Orion's seven bright stars and watch the picture pull apart, because the stars are at very different distances."
+    },
+    {
+      "id": "old-starlight",
+      "title": "How old is this light?",
+      "why": "Pick the Moon, the Sun, a planet, a star or a galaxy and see how long ago the light you see left, from a second to 25 lakh years."
+    }
+  ],
+  "sci.sky.history-of-astronomy": [
+    {
+      "id": "aryabhata-boat",
+      "title": "Aryabhata's boat: who is moving?",
+      "why": "Watch a boat and the turning Earth from outside, then ride along, and see why Aryabhata wrote that the stars only seem to move."
+    },
+    {
+      "id": "two-city-shadows",
+      "title": "Two sticks measure the Earth",
+      "why": "Compare noon shadows in Bengaluru and a city further north, and use the angle to find how big the Earth is, as Eratosthenes did."
+    },
+    {
+      "id": "sinking-cup-clock",
+      "title": "The sinking bowl clock",
+      "why": "Float a copper bowl with a tiny hole, change the hole, and see how the old Indian ghati cut a day and a night into 60 parts."
+    },
+    {
+      "id": "jantar-mantar",
+      "title": "Jaipur's giant sundial",
+      "why": "The shadow of a stone wall tells the hour on a curved scale, as in the Jantar Mantar built by Sawai Jai Singh II."
+    },
+    {
+      "id": "wang-zhenyi-eclipse",
+      "title": "Wang Zhenyi's lamp, table and mirror",
+      "why": "Move a mirror round a table in the light of a lamp, as Wang Zhenyi did in China, and make an eclipse of the Moon and of the Sun."
+    },
+    {
+      "id": "kepler-equal-areas",
+      "title": "Kepler's ellipse: equal slices",
+      "why": "Stretch a planet's path and see that each month's slice has the same area, so the planet is fast near the Sun and slow far away."
+    },
+    {
+      "id": "pins-thread-ellipse",
+      "title": "Two pins and a loop of thread",
+      "why": "Move two pins and draw the oval a planet's path makes, with the Sun at one pin."
+    },
+    {
+      "id": "foucault-swing",
+      "title": "Foucault's pendulum",
+      "why": "A swing keeps its line in space while the floor turns under it, which shows the Earth really spins."
+    }
+  ]
+}
