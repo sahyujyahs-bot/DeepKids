@@ -84,6 +84,40 @@ const navSnap = () => ({
   y: scrollY,
   sy: sheet.open ? sheet.scrollTop : 0,
 });
+/* The phone may close the app while the family is in another one, and start it afresh when they come back. Where they were
+   (the tab, the page, the open lesson and its card) is kept for this browser tab when they leave, and opened again that day */
+function placeKeep() {
+  if (!ACC || !S.setup || ob || VISIT) return;
+  const unit = document.getElementById("fxDlg")?.open &&
+    FXU &&
+    FXSI >= -1 && { id: FXU.id, card: FXSI >= 0 ? FXCARDS[FXCUR]?.key : "", list: ui.fxF };
+  try {
+    sessionStorage.setItem("dk-place", JSON.stringify({ ...navSnap(), acct: ACC, day: today, page: isPage(), unit }));
+  } catch (e) {}
+}
+async function placeBack() {
+  if (!ACC || !S.setup || ob || VISIT) return; // the family is not here yet: asked again once it is
+  const at = JSON.parse(sessionStorage.getItem("dk-place") || "null");
+  sessionStorage.removeItem("dk-place");
+  if (at?.acct !== ACC || at.day !== today || lsGet("dk-from-unit") || location.hash === "#new-units") return;
+  tab = at.tab;
+  Object.assign(ui, at.on);
+  try {
+    if (at.page) {
+      navPush();
+      ui.sheet = at.sheet;
+    }
+    render();
+  } catch (e) {
+    ui.sheet = null; // a page that cannot be drawn again without what it was opened with
+    render();
+  }
+  requestAnimationFrame(() => scrollTo(0, at.y));
+  if (!at.unit) return;
+  ui.fxF = at.unit.list;
+  await fxOpen(at.unit.id, false, "", at.unit.card);
+  FXDIRECT = false;
+}
 let navHist = [],
   navRestoring = false,
   navGoing = false; // a step back was asked of the browser and has not come yet

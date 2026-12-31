@@ -4740,6 +4740,9 @@ html:has(.fxdlg[open]) {
 .fxabc {
   list-style: upper-alpha;
 }
+.fxlook {
+  overflow-wrap: anywhere; /* a long row of letters stays on the screen */
+}
 .fxlook summary {
   font: var(--t-subtitle);
   color: var(--aqua);
@@ -20940,6 +20943,11 @@ function fxOpenSong(id) {
   FXSI = -2;
   fxSolo("🎵 Song", `<section class="fxc"><div class="fxtxt">${fxSongHtml(sg)}</div></section>`);
 }
+// a step's full instructions (amounts, rules, what is written on the strip), folded under the child's short line when they say more
+const fxFull = (s) =>
+  s.do?.length > s.kid.length * 1.25
+    ? `<details class="fxlook"><summary>Full instructions</summary><p>${esc(s.do)}</p></details>`
+    : "";
 /* an activity, experiment, game, project or challenge: one opening card that says what we are doing and why, what is
    needed and how it is done (title, things to gather, safety and the pictures are said once, here), then one card for
    each step with only that step on it, then what to write down at the end */
@@ -20985,7 +20993,7 @@ function fxFlowCards(u, kind, x) {
       step: s,
       label: `Step ${i + 1} of ${n} · ${s.mins} min`,
       html: `<div class="fxtxt fxstp">${pic ? (st.scene ? `<div class="fxscene">${fxScene(st)}</div>` : fxImg(u, `setup.${x.id}.${i}`, st.art || "", "fxsq")) : fxHow(u, s)}${s.adult ? `<p class="fxadult">🧑 A grown-up needs to be here for this step.</p>` : ""}
-    <p class="fxkid"><b class="fxnum">${i + 1}</b>${esc(s.kid)}</p>${fxChart(s.chart)}
+    <p class="fxkid"><b class="fxnum">${i + 1}</b>${esc(s.kid)}</p>${fxFull(s)}${fxChart(s.chart)}
     ${s.check ? fxMcq(u, `chk.${x.id}.${s.id}`, s.check.q, s.check.options, s.check.a, s.check.why || "", s.check) : ""}${s.wait ? `<p class="fxsm">⏳ ${esc(s.wait)}: DeepKids brings this back on the right day.</p>` : ""}
     ${s.think ? `<p class="fxthink">🤔 ${esc(s.think)}</p>` : !s.check && s.ask?.[0]?.q ? `<p class="fxthink">💬 ${esc(s.ask[0].q)}</p>` : ""}<button class="fxb fxdone" data-fx="done" data-key="step.${x.id}.${s.id}">✓ Done</button></div>`,
     });
@@ -22169,7 +22177,7 @@ function fxShowSection(si, ci) {
     at = (i) => {
       FXCUR = i;
       bar.style.width = (100 * (i + 1)) / FXCARDS.length + "%";
-      fxSt().pos[u.id] = { s: si, c: i, k: s.kind };
+      fxSt().pos[u.id] = { s: si, c: i, k: s.kind, t: Date.now() };
       save();
     };
   // the card crossing a line a third of the way down the screen is the one being read
@@ -24323,15 +24331,8 @@ const LIBT = [
   ["liked", "Liked"],
   ["disliked", "Disliked"],
 ];
-// the unit worked on last and not finished, on any track; else the lesson the plan has going
-function carryOnLesson() {
-  const D = fxSt().day,
-    last = (id) => Object.keys(D[id]).sort().at(-1) || "",
-    id = Object.keys(D)
-      .filter((x) => DATA.units?.[x] && statusOf("unit|" + x) === "learning")
-      .sort((a, b) => last(b).localeCompare(last(a)))[0];
-  return id ? unitBy("unit|" + id) : lessonsGoing()[0]?.u;
-}
+// the lesson worked on last and not finished, on any track
+const carryOnLesson = () => lessonsGoing()[0]?.u;
 // units for one thing the child likes, a different one each day
 function becauseLikes() {
   const no = new Set(uxNo()),
@@ -39958,30 +39959,49 @@ function workItems(all) {
     when = (x) => (on[x.u.k] ??= fxFinishedOn(x.u.c.unit));
   return [...left.sort((a, b) => when(b).localeCompare(when(a))), ...out];
 }
-// every lesson started and not finished, on any track, board, class or subject: it stays until it is done or turned down
+// when a lesson was last worked on: the moment for a unit (only the day for older work and for chapters), 0 when not known
+function lessonAt(k) {
+  const id = k.slice(5),
+    F = fxSt(),
+    day = k.startsWith("unit|")
+      ? [...Object.keys(F.day[id] || {}), ...Object.values(F.done[id] || {})]
+          .filter((d) => /^\d{4}-/.test(d))
+          .sort()
+          .at(-1)
+      : S.progress[k]?.updated;
+  return F.pos[id]?.t || (day ? +parse(day) : 0);
+}
+const latestFirst = (L) =>
+  L.map((x) => [x, lessonAt(x.u.k)])
+    .sort((a, b) => b[1] - a[1])
+    .map(([x]) => x);
+// every lesson started and not finished, on any track, board, class or subject, the latest first: it stays until it is done
+// or turned down
 function lessonsGoing() {
   const keys = [...Object.keys(S.progress), ...Object.keys(DATA.units || {}).map((id) => "unit|" + id)];
-  return keys
-    .filter((k) => statusOf(k) === "learning" && !uxNo().includes(k.slice(5)))
-    .map(unitByK)
-    .filter(Boolean)
-    .map((u) => {
-      const id = u.k.startsWith("unit") && DATA.units?.[u.k.slice(5)] ? u.k.slice(5) : "",
-        X = id && fxStates(id);
-      return {
-        ref: "les:" + u.k,
-        ty: "les",
-        u,
-        id: "",
-        title: chT(u),
-        state: "going",
-        sub: id
-          ? `${X.filter((x) => x === "done").length} of ${DATA.units[id].parts?.length || 0} parts done · ${fxLogged(id)} of ${sessionsFor(u)} sessions`
-          : partsSay(u),
-        open: `data-act="chapter" data-k="${u.k}"`,
-        go: "Open",
-      };
-    });
+  return latestFirst(
+    keys
+      .filter((k) => statusOf(k) === "learning" && !uxNo().includes(k.slice(5)))
+      .map(unitByK)
+      .filter(Boolean)
+      .map((u) => ({ u })),
+  ).map(({ u }) => {
+    const id = u.k.startsWith("unit") && DATA.units?.[u.k.slice(5)] ? u.k.slice(5) : "",
+      X = id && fxStates(id);
+    return {
+      ref: "les:" + u.k,
+      ty: "les",
+      u,
+      id: "",
+      title: chT(u),
+      state: "going",
+      sub: id
+        ? `${X.filter((x) => x === "done").length} of ${DATA.units[id].parts?.length || 0} parts done · ${fxLogged(id)} of ${sessionsFor(u)} sessions`
+        : partsSay(u),
+      open: `data-act="chapter" data-k="${u.k}"`,
+      go: "Open",
+    };
+  });
 }
 function wqList(ty) {
   const its = workItems().filter((x) => x.ty === ty && x.q),
@@ -40140,9 +40160,7 @@ function finishList() {
       .map((x) => x.title),
   ];
 }
-/* Started and left: what is still going on (the unit in its subject's lesson time, a project with its daily check-in, a
-   stream or lens that comes back each day) is not listed here. What was started and then swapped out, skipped, shuffled
-   away or forgotten is. */
+// the units of today and the next seven days
 function unitsNow() {
   const ids = new Set();
   if (S.unschool) uwPicks().forEach((p) => ids.add(p.id));
@@ -40156,13 +40174,13 @@ function unitsNow() {
 const expLeft = (e) =>
   !e.closed &&
   Math.round((parse(today) - parse(e.checks?.length ? e.checks[e.checks.length - 1] : e.start)) / 864e5) >= 2;
+/* Everything started and not finished, the latest first. A lesson is always listed, also when the plan holds it for today or
+   later this week, so one that was opened can always be found again. (A stream or lens that Today is showing is not.) */
 function startedItems() {
-  const now = unitsNow(),
-    inNow = (x) => now.has(x.u?.k?.slice(5));
   // a started unit once: its lesson row, not also a row for each part of it
-  const lessons = lessonsGoing().filter((x) => !inNow(x)),
-    inLessons = (x) => lessons.some((l) => l.u?.k === x.u?.k);
-  const out = [...lessons, ...workItems().filter((x) => x.state === "going" && !inNow(x) && !inLessons(x))];
+  const lessons = lessonsGoing(),
+    inLessons = (x) => lessons.some((l) => l.u.k === x.u.k);
+  const out = latestFirst([...lessons, ...workItems().filter((x) => x.state === "going" && !inLessons(x))]);
   // streams and lens moments that were started, not done, and are not the one Today is showing
   const shown = new Set(["make:" + (uxSt().stay?.v?.make || "")]);
   strmItems()
@@ -40200,7 +40218,6 @@ const startedRow = (x) =>
     ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill learning" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
     : taskRow(x);
 function goingView() {
-  // only what was started and left: see startedItems
   const L = bySubj(startedItems().filter((x) => !x.stream)),
     SX = startedItems().filter((x) => x.stream),
     ex = (S.exps || []).filter(expLeft);
@@ -49526,6 +49543,40 @@ const navSnap = () => ({
   y: scrollY,
   sy: sheet.open ? sheet.scrollTop : 0,
 });
+/* The phone may close the app while the family is in another one, and start it afresh when they come back. Where they were
+   (the tab, the page, the open lesson and its card) is kept for this browser tab when they leave, and opened again that day */
+function placeKeep() {
+  if (!ACC || !S.setup || ob || VISIT) return;
+  const unit = document.getElementById("fxDlg")?.open &&
+    FXU &&
+    FXSI >= -1 && { id: FXU.id, card: FXSI >= 0 ? FXCARDS[FXCUR]?.key : "", list: ui.fxF };
+  try {
+    sessionStorage.setItem("dk-place", JSON.stringify({ ...navSnap(), acct: ACC, day: today, page: isPage(), unit }));
+  } catch (e) {}
+}
+async function placeBack() {
+  if (!ACC || !S.setup || ob || VISIT) return; // the family is not here yet: asked again once it is
+  const at = JSON.parse(sessionStorage.getItem("dk-place") || "null");
+  sessionStorage.removeItem("dk-place");
+  if (at?.acct !== ACC || at.day !== today || lsGet("dk-from-unit") || location.hash === "#new-units") return;
+  tab = at.tab;
+  Object.assign(ui, at.on);
+  try {
+    if (at.page) {
+      navPush();
+      ui.sheet = at.sheet;
+    }
+    render();
+  } catch (e) {
+    ui.sheet = null; // a page that cannot be drawn again without what it was opened with
+    render();
+  }
+  requestAnimationFrame(() => scrollTo(0, at.y));
+  if (!at.unit) return;
+  ui.fxF = at.unit.list;
+  await fxOpen(at.unit.id, false, "", at.unit.card);
+  FXDIRECT = false;
+}
 let navHist = [],
   navRestoring = false,
   navGoing = false; // a step back was asked of the browser and has not come yet
@@ -50405,6 +50456,8 @@ addEventListener("pagehide", () => {
     writeNow();
   }
 });
+addEventListener("pagehide", placeKeep);
+document.addEventListener("visibilitychange", () => document.hidden && placeKeep());
 window.addEventListener("dk-needs-credits", needsCredits);
 window.addEventListener("online", backOnline);
 document.addEventListener("error", unitPicFallback, true);
@@ -51435,6 +51488,7 @@ tab = savedTab();
 boot().then(() => {
   signInReturn();
   ui.booted = true;
+  placeBack();
   linkOpen();
   pickerLost();
   newUnitsFromLink();
@@ -51459,4 +51513,7 @@ document.addEventListener("input", (e) => {
     document.querySelector('[data-act="psave"]')?.removeAttribute("disabled");
   }
 });
+
+// back where the family was, at once when it is kept on this device (else when its account has opened, above)
+placeBack();
 </script>

@@ -8,6 +8,8 @@ addEventListener("pagehide", () => {
     writeNow();
   }
 });
+addEventListener("pagehide", placeKeep);
+document.addEventListener("visibilitychange", () => document.hidden && placeKeep());
 window.addEventListener("dk-needs-credits", needsCredits);
 window.addEventListener("online", backOnline);
 document.addEventListener("error", unitPicFallback, true);
@@ -1038,6 +1040,7 @@ tab = savedTab();
 boot().then(() => {
   signInReturn();
   ui.booted = true;
+  placeBack();
   linkOpen();
   pickerLost();
   newUnitsFromLink();
@@ -1062,3 +1065,6 @@ document.addEventListener("input", (e) => {
     document.querySelector('[data-act="psave"]')?.removeAttribute("disabled");
   }
 });
+
+// back where the family was, at once when it is kept on this device (else when its account has opened, above)
+placeBack();

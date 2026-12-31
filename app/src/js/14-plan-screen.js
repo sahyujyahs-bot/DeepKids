@@ -595,30 +595,49 @@ function workItems(all) {
     when = (x) => (on[x.u.k] ??= fxFinishedOn(x.u.c.unit));
   return [...left.sort((a, b) => when(b).localeCompare(when(a))), ...out];
 }
-// every lesson started and not finished, on any track, board, class or subject: it stays until it is done or turned down
+// when a lesson was last worked on: the moment for a unit (only the day for older work and for chapters), 0 when not known
+function lessonAt(k) {
+  const id = k.slice(5),
+    F = fxSt(),
+    day = k.startsWith("unit|")
+      ? [...Object.keys(F.day[id] || {}), ...Object.values(F.done[id] || {})]
+          .filter((d) => /^\d{4}-/.test(d))
+          .sort()
+          .at(-1)
+      : S.progress[k]?.updated;
+  return F.pos[id]?.t || (day ? +parse(day) : 0);
+}
+const latestFirst = (L) =>
+  L.map((x) => [x, lessonAt(x.u.k)])
+    .sort((a, b) => b[1] - a[1])
+    .map(([x]) => x);
+// every lesson started and not finished, on any track, board, class or subject, the latest first: it stays until it is done
+// or turned down
 function lessonsGoing() {
   const keys = [...Object.keys(S.progress), ...Object.keys(DATA.units || {}).map((id) => "unit|" + id)];
-  return keys
-    .filter((k) => statusOf(k) === "learning" && !uxNo().includes(k.slice(5)))
-    .map(unitByK)
-    .filter(Boolean)
-    .map((u) => {
-      const id = u.k.startsWith("unit") && DATA.units?.[u.k.slice(5)] ? u.k.slice(5) : "",
-        X = id && fxStates(id);
-      return {
-        ref: "les:" + u.k,
-        ty: "les",
-        u,
-        id: "",
-        title: chT(u),
-        state: "going",
-        sub: id
-          ? `${X.filter((x) => x === "done").length} of ${DATA.units[id].parts?.length || 0} parts done · ${fxLogged(id)} of ${sessionsFor(u)} sessions`
-          : partsSay(u),
-        open: `data-act="chapter" data-k="${u.k}"`,
-        go: "Open",
-      };
-    });
+  return latestFirst(
+    keys
+      .filter((k) => statusOf(k) === "learning" && !uxNo().includes(k.slice(5)))
+      .map(unitByK)
+      .filter(Boolean)
+      .map((u) => ({ u })),
+  ).map(({ u }) => {
+    const id = u.k.startsWith("unit") && DATA.units?.[u.k.slice(5)] ? u.k.slice(5) : "",
+      X = id && fxStates(id);
+    return {
+      ref: "les:" + u.k,
+      ty: "les",
+      u,
+      id: "",
+      title: chT(u),
+      state: "going",
+      sub: id
+        ? `${X.filter((x) => x === "done").length} of ${DATA.units[id].parts?.length || 0} parts done · ${fxLogged(id)} of ${sessionsFor(u)} sessions`
+        : partsSay(u),
+      open: `data-act="chapter" data-k="${u.k}"`,
+      go: "Open",
+    };
+  });
 }
 function wqList(ty) {
   const its = workItems().filter((x) => x.ty === ty && x.q),
@@ -777,9 +796,7 @@ function finishList() {
       .map((x) => x.title),
   ];
 }
-/* Started and left: what is still going on (the unit in its subject's lesson time, a project with its daily check-in, a
-   stream or lens that comes back each day) is not listed here. What was started and then swapped out, skipped, shuffled
-   away or forgotten is. */
+// the units of today and the next seven days
 function unitsNow() {
   const ids = new Set();
   if (S.unschool) uwPicks().forEach((p) => ids.add(p.id));
@@ -793,13 +810,13 @@ function unitsNow() {
 const expLeft = (e) =>
   !e.closed &&
   Math.round((parse(today) - parse(e.checks?.length ? e.checks[e.checks.length - 1] : e.start)) / 864e5) >= 2;
+/* Everything started and not finished, the latest first. A lesson is always listed, also when the plan holds it for today or
+   later this week, so one that was opened can always be found again. (A stream or lens that Today is showing is not.) */
 function startedItems() {
-  const now = unitsNow(),
-    inNow = (x) => now.has(x.u?.k?.slice(5));
   // a started unit once: its lesson row, not also a row for each part of it
-  const lessons = lessonsGoing().filter((x) => !inNow(x)),
-    inLessons = (x) => lessons.some((l) => l.u?.k === x.u?.k);
-  const out = [...lessons, ...workItems().filter((x) => x.state === "going" && !inNow(x) && !inLessons(x))];
+  const lessons = lessonsGoing(),
+    inLessons = (x) => lessons.some((l) => l.u.k === x.u.k);
+  const out = latestFirst([...lessons, ...workItems().filter((x) => x.state === "going" && !inLessons(x))]);
   // streams and lens moments that were started, not done, and are not the one Today is showing
   const shown = new Set(["make:" + (uxSt().stay?.v?.make || "")]);
   strmItems()
@@ -837,7 +854,6 @@ const startedRow = (x) =>
     ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill learning" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
     : taskRow(x);
 function goingView() {
-  // only what was started and left: see startedItems
   const L = bySubj(startedItems().filter((x) => !x.stream)),
     SX = startedItems().filter((x) => x.stream),
     ex = (S.exps || []).filter(expLeft);

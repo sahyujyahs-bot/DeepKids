@@ -287,15 +287,8 @@ const LIBT = [
   ["liked", "Liked"],
   ["disliked", "Disliked"],
 ];
-// the unit worked on last and not finished, on any track; else the lesson the plan has going
-function carryOnLesson() {
-  const D = fxSt().day,
-    last = (id) => Object.keys(D[id]).sort().at(-1) || "",
-    id = Object.keys(D)
-      .filter((x) => DATA.units?.[x] && statusOf("unit|" + x) === "learning")
-      .sort((a, b) => last(b).localeCompare(last(a)))[0];
-  return id ? unitBy("unit|" + id) : lessonsGoing()[0]?.u;
-}
+// the lesson worked on last and not finished, on any track
+const carryOnLesson = () => lessonsGoing()[0]?.u;
 // units for one thing the child likes, a different one each day
 function becauseLikes() {
   const no = new Set(uxNo()),
