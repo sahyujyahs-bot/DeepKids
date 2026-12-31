@@ -46,7 +46,7 @@
    "context": "This card shows how an idea about copying DNA was tested against two rival ideas and chosen by the result.",
    "tier": "req",
    "more": [
-    "Maybe the old ladder stays whole, and a completely new one is made next to it. Or maybe little bits of old and new get mixed, all along both ladders. All three ways are in the picture. How would you find out which one is true?",
+    "Maybe the old ladder stays whole, and a completely new one is made next to it. Or maybe little bits of old and new get mixed, all along both ladders. The picture below shows all three ways. How would you find out which one is true?",
     "In 1958 Matthew Meselson and Franklin Stahl did it by weighing. They grew bacteria on food with a heavy kind of nitrogen. The bacteria used this nitrogen to make their DNA, so all their DNA became heavy. Then they were moved to ordinary food. So from now on any new DNA would be light, and the old DNA would still be heavy.",
     "After one copying, all the DNA weighed exactly in between. So the old ladder did not stay whole, because then some would be heavy and some would be light. After two copyings, half was in between and half was light. So it wasn't bits mixed everywhere either, because then nothing would ever be fully light. Only one way is left: each new ladder has one old side and one new side."
    ],
@@ -1284,14 +1284,14 @@
      "mins": 8,
      "do": "Write the 33 letters on three strips with no gaps, and count them. The code table is on this card and on the cards that need it.",
      "say": "This strip is a message of RNA. Each group of three letters is a codon, and each codon means one amino acid. This is the code table. It has 64 codons. Why do you think there are 64?",
-     "kid": "Now a real message. Write these 33 letters on a long strip of paper, with no gaps: AUGGCUGAAUUCAAAGGUCUUACCGACUGGUAA. Count them. Is it 33? Make three strips like this. Keep the code table below ready. You'll use it to find what each group of three letters means.",
+     "kid": "Now a real message. Write these 33 letters on a long strip of paper, with no gaps: AUGGCUGAAUUCAAAGGUCUUACCGACUGGUAA. The picture shows them too, a few at a time. Count yours. Is it 33? Make three strips like this. Keep the code table below ready. You'll use it to find what each group of three letters means.",
      "adult": false,
      "parent": "The table is the real one that cells use. The message is made up. If the table looks like too much, copy out only the lines you need. Here are the full names: Ala alanine, Arg arginine, Asn asparagine, Asp aspartic acid, Cys cysteine, Gln glutamine, Glu glutamic acid, Gly glycine, His histidine, Ile isoleucine, Leu leucine, Lys lysine, Met methionine, Phe phenylalanine, Pro proline, Ser serine, Thr threonine, Trp tryptophan, Tyr tyrosine, Val valine.",
      "chart": {
       "type": "table",
-      "title": "The code table",
+      "title": "The code table. The top row shows the second letter.",
       "cols": [
-       "Second letter U",
+       "U",
        "C",
        "A",
        "G"
@@ -1415,9 +1415,9 @@
      "parent": "It should be AUG, GCU, GAA, UUC, AAA, GGU, CUU, ACC, GAC, UGG, UAA. That gives Met, Ala, Glu, Phe, Lys, Gly, Leu, Thr, Asp, Trp and then Stop. So ten amino acids.",
      "chart": {
       "type": "table",
-      "title": "The code table",
+      "title": "The code table. The top row shows the second letter.",
       "cols": [
-       "Second letter U",
+       "U",
        "C",
        "A",
        "G"
@@ -1559,9 +1559,9 @@
      "parent": "It should be UGG, CUG, AAU, UCA, AAG, GUC, UUA, CCG, ACU, GGU, and two letters are left over. That gives Trp, Leu, Asn, Ser, Lys, Val, Leu, Pro, Thr, Gly. Only two are the same as before, Lys in place 5 and Leu in place 7, and that's just by chance.",
      "chart": {
       "type": "table",
-      "title": "The code table",
+      "title": "The code table. The top row shows the second letter.",
       "cols": [
-       "Second letter U",
+       "U",
        "C",
        "A",
        "G"
@@ -1685,9 +1685,9 @@
      "parent": "It starts with GGC, UGA. That's Gly and then Stop, so the chain ends after just one amino acid. If you carry on past the stop to compare, the rest is AUU, CAA, AGG, UCU, UAC, CGA, CUG, GUA, and none of the ten places is the same as the first time.",
      "chart": {
       "type": "table",
-      "title": "The code table",
+      "title": "The code table. The top row shows the second letter.",
       "cols": [
-       "Second letter U",
+       "U",
        "C",
        "A",
        "G"
@@ -1811,9 +1811,9 @@
      "parent": "GAG is still Glu, and GGA is still Gly, so those two stay the same. UUA is Leu, not Phe, and GAA is Glu, not Asp, so those two change. So we changed four letters, and eight of the ten amino acids are still the same.",
      "chart": {
       "type": "table",
-      "title": "The code table",
+      "title": "The code table. The top row shows the second letter.",
       "cols": [
-       "Second letter U",
+       "U",
        "C",
        "A",
        "G"
@@ -2142,7 +2142,7 @@
      "mins": 6,
      "do": "Write the 60 letters on a strip, mark four parts of 15, and cut three empty strips of the same length.",
      "say": "A cell must add about 1,200 crore new letters. One worker would take years. How could a team do it faster? Today we copy 60 letters, one person, two people and four people. Which do you think will be fastest?",
-     "kid": "Write these 60 letters on a long strip, with no gaps: ATGCCGTAACGTTAGCTAGGCTATCGATCCGATTAGCCGATAGGCTAACGTCGATGCATC. Count them. Now draw a pencil line after every 15 letters, so you have four equal parts. Also cut three empty strips of the same length for the copies.",
+     "kid": "Write these 60 letters on a long strip, with no gaps: ATGCCGTAACGTTAGCTAGGCTATCGATCCGATTAGCCGATAGGCTAACGTCGATGCATC. The picture shows them in rows of 15, so you can check yours. Now draw a pencil line after every 15 letters, so you have four equal parts. Also cut three empty strips of the same length for the copies.",
      "adult": false,
      "ask": [
       {
@@ -2539,16 +2539,16 @@
    "context": "This is a card game in which the players act as the tRNAs at a ribosome. A message of codons lies in a row, and the players race to place the tRNA whose anticodon pairs with each codon in turn.",
    "setup": [
     {
-     "art": "Eleven message cards in order, with the stop card last.",
-     "caption": "1. Lay out the message cards in order."
-    },
-    {
-     "art": "Two players with three tRNA cards each, and a pile in the middle.",
-     "caption": "2. Three tRNA cards each, the rest in a pile."
+     "art": "Message cards in a row, two players with three tRNA cards each, and a pile in the middle.",
+     "caption": "1. Lay out the message, give 3 tRNA cards each, and keep the rest in a pile."
     },
     {
      "art": "A tRNA card with CGA under the message card GCU.",
-     "caption": "3. Match the next message card."
+     "caption": "2. Match the next message card."
+    },
+    {
+     "art": "All the codons with the amino acid that came for each one, ending in stop.",
+     "caption": "3. Read out the finished chain."
     }
    ],
    "printables": [

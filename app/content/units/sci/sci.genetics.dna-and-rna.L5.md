@@ -378,7 +378,7 @@ Ruqaiya aunty stopped on the palace steps. 'Ask me something easier,' she said. 
 - **s2 (8 min)**  
   *Parent does:* Write the 33 letters on three strips with no gaps, and count them. The code table is on this card and on the cards that need it.  
   *Parent says:* This strip is a message of RNA. Each group of three letters is a codon, and each codon means one amino acid. This is the code table. It has 64 codons. Why do you think there are 64?  
-  *Child mode:* Now a real message. Write these 33 letters on a long strip of paper, with no gaps: AUGGCUGAAUUCAAAGGUCUUACCGACUGGUAA. Count them. Is it 33? Make three strips like this. Keep the code table below ready. You'll use it to find what each group of three letters means.
+  *Child mode:* Now a real message. Write these 33 letters on a long strip of paper, with no gaps: AUGGCUGAAUUCAAAGGUCUUACCGACUGGUAA. The picture shows them too, a few at a time. Count yours. Is it 33? Make three strips like this. Keep the code table below ready. You'll use it to find what each group of three letters means.
   - Note: The table is the real one that cells use. The message is made up. If the table looks like too much, copy out only the lines you need. Here are the full names: Ala alanine, Arg arginine, Asn asparagine, Asp aspartic acid, Cys cysteine, Gln glutamine, Glu glutamic acid, Gly glycine, His histidine, Ile isoleucine, Leu leucine, Lys lysine, Met methionine, Phe phenylalanine, Pro proline, Ser serine, Thr threonine, Trp tryptophan, Tyr tyrosine, Val valine.
 - **s3 (10 min)**  
   *Parent does:* Mark the strip in threes from the first letter and look up each group until you reach a stop.  
@@ -458,7 +458,7 @@ Ruqaiya aunty stopped on the palace steps. 'Ask me something easier,' she said. 
 - **a2s1 (6 min)**  
   *Parent does:* Write the 60 letters on a strip, mark four parts of 15, and cut three empty strips of the same length.  
   *Parent says:* A cell must add about 1,200 crore new letters. One worker would take years. How could a team do it faster? Today we copy 60 letters, one person, two people and four people. Which do you think will be fastest?  
-  *Child mode:* Write these 60 letters on a long strip, with no gaps: ATGCCGTAACGTTAGCTAGGCTATCGATCCGATTAGCCGATAGGCTAACGTCGATGCATC. Count them. Now draw a pencil line after every 15 letters, so you have four equal parts. Also cut three empty strips of the same length for the copies.
+  *Child mode:* Write these 60 letters on a long strip, with no gaps: ATGCCGTAACGTTAGCTAGGCTATCGATCCGATTAGCCGATAGGCTAACGTCGATGCATC. The picture shows them in rows of 15, so you can check yours. Now draw a pencil line after every 15 letters, so you have four equal parts. Also cut three empty strips of the same length for the copies.
   - Ask: If four people do it, how much faster will it be than one person? (good: About four times, or a little less because of the taping.; Any guess with a reason.)
   - Note: Any 60 letters of A, T, G and C will do, this row is made up. If only two of you are at home, do rounds 1 and 2, and guess what round 3 would be.
 - **a2s2 (5 min)**  

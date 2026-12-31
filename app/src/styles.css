@@ -4606,6 +4606,7 @@ html:has(.fxdlg[open]) {
 .fxtxt p,
 .fxtxt li {
   font-size: var(--fs-head);
+  overflow-wrap: anywhere; /* a long row of letters stays on the screen */
 }
 .fxtxt ul {
   margin: 0;

@@ -64,7 +64,7 @@ def swap():
     for x, n, f in ((200, 'Cys', '#f6c744'), (600, 'Ala', '#f3a08f')):
         b += trna(x, 160, n, 'ACA', f) + ''.join(box(x - 60 + k * 40, 340, 40, 42, PALE[0], c, 26) for k, c in enumerate('UGU')) + thin(x - 150, 390, x + 150, 390, OLD, 10)
         b += big(x, 432, 'UGU on the message', 26) + big(x, 500, n + ' goes into the protein', 28, INK if n == 'Cys' else RED)
-    return b + thin(400, 40, 400, 520, GREY, 4) + big(400, 565, 'The letters match, so the ribosome uses it. It never looks at the top.', 23, TEAL)
+    return b + thin(400, 40, 400, 520, GREY, 4) + big(400, 565, 'The ribosome matches only the letters.', 30, TEAL)
 def shorter():
     b = big(400, 60, 'A little of the cap is lost at every copying', 31)
     for k, (s, c) in enumerate((('at first', 6), ('later', 4), ('much later', 2))):
@@ -185,12 +185,11 @@ def slips():
             for i, l in enumerate(s): b += big(100 + c * 260 + i * 40, 202 + r * 100, l, 40, RED if i == c else INK)
     return b + big(400, 510, 'For each one, ask: is the colour', 30) + big(400, 550, 'the same as the colour of GCU?', 30)
 def cards(n):
-    L = cod(MSG, 0); b = big(400, 50, ('Message cards in a row, stop card last', 'Three tRNA cards each, the rest in a pile', 'Match the next message card')[n], 31)
+    L = cod(MSG, 0); b = big(400, 50, ('Three tRNA cards each, the rest in a pile', 'Match the next message card')[n], 31)
     for k, c in enumerate(L):
-        if n and k > 5: break
-        b += box(22 + k % 6 * 127, 80 + k // 6 * 170, 115, 140 if not n else 100, '#f3a08f' if c == 'UAA' else PALE[0], c, 36)
-    if n == 0: return b + big(400, 480, '11 cards, codon side up', 30, TEAL)
-    if n == 1:
+        if k > 5: break
+        b += box(22 + k % 6 * 127, 80, 115, 100, PALE[0], c, 36)
+    if n == 0:
         for p, (x, H) in enumerate(((40, ('CGA', 'AAG', 'CAU')), (530, ('UAC', 'CCA', 'AGG')))): b += ''.join(box(x + i * 78, 260, 72, 110, '#d9c7f0', a, 26) for i, a in enumerate(H)) + big(x + 114, 420, f'player {p + 1}', 28)
         return b + ''.join(box(350 + i * 8, 260 - i * 8, 90, 120, '#8a6bb8') for i in range(4)) + big(400, 420, 'pile', 28)
     for i, (a, z) in enumerate(zip('GCU', 'CGA')): b += box(240 + i * 110, 240, 100, 84, PALE[0], a, 46) + thin(290 + i * 110, 330, 290 + i * 110, 364, TEAL, 8) + box(240 + i * 110, 370, 100, 84, '#d9c7f0', z, 46)
@@ -207,7 +206,7 @@ out = {
     'setup.a3.0': gene(), 'setup.a3.1': cutout(), 'setup.a3.2': second(),
     'setup.p1.0': grids(True), 'setup.p1.1': filled(), 'setup.p1.2': message(),
     'setup.ch1.0': grids(False), 'setup.ch1.1': coloured(), 'setup.ch1.2': slips(),
-    'setup.g1.0': cards(0), 'setup.g1.1': cards(1), 'setup.g1.2': cards(2),
+    'setup.g1.0': cards(0), 'setup.g1.1': cards(1), 'setup.g1.2': big(400, 60, 'The finished chain', 32) + strip(110, MSG, 0),
 }
 
 if __name__ == '__main__':

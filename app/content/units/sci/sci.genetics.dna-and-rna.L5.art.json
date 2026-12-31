@@ -78,12 +78,12 @@
  "expl.14.0": {
   "src": "media/img/sci.genetics.dna-and-rna.L5/expl.14.0.webp",
   "drawn": true,
-  "ar": 1.364,
+  "ar": 1.346,
   "crop": [
-   0.0238,
+   0.0262,
    0.04,
-   0.9512,
-   0.93
+   0.9425,
+   0.9333
   ]
  },
  "expl.15": {
@@ -588,17 +588,6 @@
  "setup.g1.0": {
   "src": "media/img/sci.genetics.dna-and-rna.L5/setup.g1.0.webp",
   "drawn": true,
-  "ar": 1.607,
-  "crop": [
-   0.01,
-   0.025,
-   0.9725,
-   0.8067
-  ]
- },
- "setup.g1.1": {
-  "src": "media/img/sci.genetics.dna-and-rna.L5/setup.g1.1.webp",
-  "drawn": true,
   "ar": 1.839,
   "crop": [
    0.01,
@@ -607,8 +596,8 @@
    0.705
   ]
  },
- "setup.g1.2": {
-  "src": "media/img/sci.genetics.dna-and-rna.L5/setup.g1.2.webp",
+ "setup.g1.1": {
+  "src": "media/img/sci.genetics.dna-and-rna.L5/setup.g1.1.webp",
   "drawn": true,
   "ar": 1.457,
   "crop": [
@@ -616,6 +605,17 @@
    0.025,
    0.9725,
    0.89
+  ]
+ },
+ "setup.g1.2": {
+  "src": "media/img/sci.genetics.dna-and-rna.L5/setup.g1.2.webp",
+  "drawn": true,
+  "ar": 2.227,
+  "crop": [
+   0.01,
+   0.04,
+   0.98,
+   0.5867
   ]
  },
  "setup.p1.0": {
