@@ -1,0 +1,88 @@
+{
+  "sci.planet-earth.structure-of-earth": [
+    {
+      "id": "quake-shadow-zone",
+      "title": "Earthquake waves and the shadow",
+      "why": "Send the waves of an earthquake through the Earth and see where the wiggle waves never arrive, which is how the liquid core and its solid centre were found."
+    },
+    {
+      "id": "wiggle-meets-liquid",
+      "title": "A push gets through, a wiggle does not",
+      "why": "Send a push wave and a wiggle wave through rock and into a liquid, and see which one arrives on the far side."
+    },
+    {
+      "id": "rock-too-light",
+      "title": "Too heavy to be only rock",
+      "why": "Grow an iron core inside an Earth of rock until a litre of it weighs as much as a litre of the real Earth."
+    },
+    {
+      "id": "iron-sinks",
+      "title": "Heavy iron sinks to the middle",
+      "why": "Heat the young Earth and slide the time to watch heavy iron sink and light rock rise into layers."
+    },
+    {
+      "id": "seafloor-stripes",
+      "title": "The sea floor keeps a record",
+      "why": "Slide through five million years and watch new sea floor form at a ridge and record each flip of the Earth's magnetic field in matching stripes."
+    },
+    {
+      "id": "hot-spot-trail",
+      "title": "A hot spot leaves a trail",
+      "why": "Slide through 66 million years as India rides over a hot spot that built the Deccan, Lakshadweep, the Maldives and Chagos, and is under Réunion today."
+    }
+  ],
+  "sci.ecology.food-chains": [
+    {
+      "id": "meal-three-exits",
+      "title": "Where the energy of a meal goes",
+      "why": "Feed a caterpillar, a chital, a tiger or a child and count how much of the meal's energy is not taken in, leaves as heat, or becomes new body."
+    },
+    {
+      "id": "dead-leaf-chain",
+      "title": "A dead leaf starts a food chain",
+      "why": "Follow fifty mangrove leaves: a few are eaten alive, and the rest fall and feed crabs, fungi, tiny grazers, prawns and a heron."
+    },
+    {
+      "id": "atoms-round-energy-through",
+      "title": "Atoms go round, energy goes through",
+      "why": "Watch the same carbon atoms go round from air to plant to chital to fungi, while energy comes in as light and leaves as heat."
+    },
+    {
+      "id": "narrow-wide-web",
+      "title": "Two webs: which one holds?",
+      "why": "Take one being out of a web where each eater has one food, and out of a web where eaters have several, and count who goes hungry."
+    },
+    {
+      "id": "otter-urchin-kelp",
+      "title": "Sea otter, urchin, kelp",
+      "why": "Change the number of sea otters and see the urchins and the kelp forest change two steps below them."
+    },
+    {
+      "id": "mautam-rat-boom",
+      "title": "Bamboo fruit, rats and owls",
+      "why": "Slide through three years in Mizoram as the bamboo fruits, the rats boom and crash, and the owls and snakes follow late."
+    }
+  ],
+  "sci.evolution.family-tree-of-life": [
+    {
+      "id": "fewest-changes",
+      "title": "Which tree needs the fewest changes?",
+      "why": "Try three family trees for a shark, a dolphin and a cow and count the changes each one needs."
+    },
+    {
+      "id": "brinjal-ruler",
+      "title": "The brinjal family on a ruler",
+      "why": "Slide back along a ruler of million years and watch the lines of tomato, potato, brinjal and chilli join one by one."
+    },
+    {
+      "id": "fast-slow-gene",
+      "title": "Fast gene, slow gene",
+      "why": "Let chance change a fast gene and a slow gene and see why the fast one is a good clock for short times and fills up over long ones."
+    },
+    {
+      "id": "sideways-genes",
+      "title": "A tree or a web?",
+      "why": "Add genes that passed sideways between branches and watch the tree of life begin to look like a web."
+    }
+  ]
+}
