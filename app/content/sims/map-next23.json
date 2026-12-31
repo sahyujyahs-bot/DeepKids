@@ -1,0 +1,78 @@
+{
+  "sci.animals.insects": [
+    {
+      "id": "insect-or-not",
+      "title": "Insect or not?",
+      "why": "Pick an ant, spider, worm or centipede, count the legs and the body parts, and see why only the ant is an insect."
+    },
+    {
+      "id": "insect-inside",
+      "title": "Inside an insect",
+      "why": "See through the hard skin to the air tubes, the long heart and the gut, and watch air go in at holes along the sides."
+    },
+    {
+      "id": "pollen-carrier",
+      "title": "A bee carries pollen",
+      "why": "Make the bee hairy or smooth and count how many flowers get pollen on their stigma as she visits one after another."
+    },
+    {
+      "id": "colony-begins",
+      "title": "How an ant colony begins",
+      "why": "Slide through a year to see one queen alone, then eggs, grubs, cocoons, the first small workers and the nest growing room by room."
+    },
+    {
+      "id": "grow-up-two-ways",
+      "title": "Two ways to grow up",
+      "why": "Slide through time to see a grasshopper grow up as a wingless copy of the adult, and a butterfly change completely inside a chrysalis."
+    }
+  ],
+  "sci.body.heart-blood-breath": [
+    {
+      "id": "pulse-detective",
+      "title": "Your pulse and your breath",
+      "why": "Slide from asleep to running and watch the heart beat faster, the lungs fill faster and the pulse line bunch up."
+    },
+    {
+      "id": "great-swap",
+      "title": "The great swap in the lungs",
+      "why": "Make the air-bag wall thicker or climb a mountain and see how oxygen and carbon dioxide cross more slowly."
+    },
+    {
+      "id": "heart-plans",
+      "title": "Three heart plans",
+      "why": "Follow one drop of blood round a fish, a frog and a person, and count how many times it passes through the heart."
+    },
+    {
+      "id": "bird-one-way",
+      "title": "One-way air in a bird",
+      "why": "Step through a bird's two-breath cycle to see air flow through her lung one way only, then switch to a person's lung where air goes in and out the same way."
+    },
+    {
+      "id": "never-empty",
+      "title": "Lungs are never empty",
+      "why": "Breathe out as hard as you can, breathe quietly, then breathe in fully, and see that some air always stays in the lungs."
+    }
+  ],
+  "sci.ecology.populations": [
+    {
+      "id": "doubling-limits",
+      "title": "Doubling cannot go on for ever",
+      "why": "Let trees double on an island with and without limits and see the fast-climbing curve turn into a levelling one; change the room and the level moves."
+    },
+    {
+      "id": "reindeer-island",
+      "title": "Reindeer on an island",
+      "why": "Start with more or fewer reindeer and watch lichen run out, then the herd crash, in a game shaped like the real St Matthew Island story."
+    },
+    {
+      "id": "rabbits-australia",
+      "title": "Rabbits spread over Australia",
+      "why": "Drag the years from 1859 to 1960 to see rabbits spread from one release, and switch the fence and the 1950 virus on and off."
+    },
+    {
+      "id": "fierce-mild-virus",
+      "title": "A fierce virus and a mild virus",
+      "why": "Change how fast a virus kills and watch how many rabbits catch it: a virus that kills too fast cannot travel far."
+    }
+  ]
+}
