@@ -267,7 +267,7 @@ function pupDraw() {
 function pupFacts(u) {
   return `UNIT: ${u.title}. ${u.summary.text}
 WHAT THE UNIT TEACHES:
-${u.explanations.map((x, i) => `[${i}] ${x.concept}: ${String(x.definition || "")} ${String(x.description || "").slice(0, 700)}`).join("\n")}
+${u.explanations.map((x, i) => `[${i}] ${x.concept}: ${String(x.definition || "")} ${cardText(x).slice(0, 700)}`).join("\n")}
 STILL ARGUED ABOUT OR NOT KNOWN (any view on these is fine, never a mistake): ${[...(u.challenging || []).map((c) => c.claim), ...(u.open_questions || []).map((q) => q.q)].filter(Boolean).join(" | ")}`;
 }
 const PUPSTUDENT = (age) =>

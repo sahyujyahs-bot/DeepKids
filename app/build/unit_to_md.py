@@ -24,7 +24,7 @@ w("\n## Explanations")
 for x in u["explanations"]:
     w(f"### {x['concept']} · *{x['status']}*")
     if x.get("definition"): w(f"**Definition:** {x['definition']}\n")
-    w(x.get("description", "")); [w(f"- e.g. {e}") for e in x["examples"]]
+    w("\n\n".join([x.get("description", "")] + [m for m in x.get("more") or [] if isinstance(m, str)])); [w(f"- e.g. {e}") for e in x["examples"]]
     [w(f"- **{p['who']}:** {p['explanation']}") for p in x.get("perspectives", [])]
 w("\n## Mostly agreed"); [w(f"- {a['text']} *How we know:* {a['evidence']}") for a in u["agreed"]]
 h = u.get("how_we_found_out")

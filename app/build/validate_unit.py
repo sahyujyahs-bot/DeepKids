@@ -8,6 +8,7 @@ ITEM_T = {"mcq", "fill", "match", "sort", "truefalse", "order", "write", "draw",
 FLOW = ("games", "projects", "experiments", "activities", "challenges")
 
 W = []
+WHY = os.path.join(os.path.dirname(__file__), "..", "content", "seo", "howandwhy.json")
 # lines that read as filler: say what actually happens instead (WRITING.md rule 18)
 STOCK = ("let's finish like real scientists", "let’s finish like real scientists")
 # slogans that fit any unit, so they say nothing about this one (PHILOSOPHY.md)
@@ -412,8 +413,8 @@ def check(path):
     for c in u["challenges"]:
         steps(f"challenge {c.get('id')}", c.get("flow"))
         if not c.get("general") or not c.get("creative") or not c.get("your_turn"): P(f"challenge {c.get('id')}: needs general, creative and your_turn")
-    for e in u.get("experiments") or []:
-        c = e.get("example_chart") or {}
+    for x in u.get("experiments") or []:
+        c = x.get("example_chart") or {}
         if c.get("type") in ("line", "bar") and any(not isinstance(d.get("value"), (int, float)) for d in c.get("data") or []): P("example_chart: each point is one label and one number; use a table for two sets of results")
     if any(not isinstance(x, str) for x in u.get("applications") or []): P("applications: each one is a sentence, not an object")
     def items(owner, L, n):
@@ -492,6 +493,9 @@ def check(path):
     if len(u["warmup"]) < 5: P("warmup: 5+ quick questions")
     parent_test(u)
     hidden = [i for k in FLOW for x in u.get(k, []) for i in [x.get("id")] if i not in u["plan"].get("default_order", [])] + [w.get("id") for w in u.get("worksheets", []) if w.get("id") not in u["plan"].get("default_order", [])]
+    # a "How and why" question opens one card by its title
+    gone = [q["q"] for q in json.load(open(WHY)) if q["unit"] == u["id"] and q["concept"] not in [x["concept"] for x in u["explanations"]]]
+    if gone: P("a How and why question opens a card whose title has changed (put the new title in content/seo/howandwhy.json): " + ", ".join(gone))
     if hidden: P("these parts are written but missing from plan.default_order, so families never see them: " + ", ".join(map(str, hidden)))
     ke, kt = writers_kit(u, path)
     for x in ke: P(x)

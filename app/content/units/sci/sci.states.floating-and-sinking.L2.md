@@ -1,136 +1,230 @@
-# Floating and sinking: why a heavy rolling pin floats and a light coin sinks
+# Floating and sinking: what floats, what sinks, and why a big steel ship stays up
 `sci.states.floating-and-sinking.L2`
 
-**Summary.** A heavy wooden rolling pin floats, but a light coin sinks. What decides it? In this lesson you will line up kitchen things by how heavy they feel, guess first, then test them in a bucket of water, and push things down to feel the water push back.
+**Summary.** Some heavy things stay on top of the water and some light things go straight to the bottom. In this lesson you'll hold things from your own kitchen, guess what each one will do, and then try them in a bucket of water. After that we'll find out why it happens, and how a ship made of steel can stay on top of the sea.
 
-**Intro.** *Hold a wooden rolling pin in one hand and a one-rupee coin in the other. The rolling pin is much heavier. Now put both into a bucket of water. The heavy rolling pin floats. The light coin goes straight to the bottom. So what decides if a thing floats or sinks? Why do you think so?* Most people guess that the heavy rolling pin will sink and the light coin will float. You are going to drop them in and see. Then you will test many more things from the kitchen. Your own test will show you what decides.
+**Intro.** *Hold a wooden rolling pin in one hand and a one-rupee coin in the other. The rolling pin pulls your hand down, and you can hardly feel the coin. If you put them both in a bucket of water, one of them goes straight to the bottom and the other stays on top. Which one do you think goes down, and what decides it?* Say your guess out loud now, and tell somebody why you think so. You'll find out in the Bucket Test, where you put ten things from your kitchen in water, one at a time, and see what each one does.
 
-**The big question, asked again at the end.** A heavy wooden rolling pin floats, and a light coin sinks. So what decides if a thing floats or sinks?
+Some of them may surprise you, and they surprise a lot of grown-ups too. Those are the ones to think about, because we want to know why they did it.
 
-**The idea a true answer holds (only IAm sees this).** How heavy a thing feels does not decide if it floats. For a solid lump, what it is made of decides. Wood weighs less than the water that would fill the same space, so wood floats, in a big piece or a tiny one. Steel and potato weigh more than that water, so they sink. Water pushes up on everything, and air inside a thing helps it float.
+By the end you'll also know how a ship can float. It's made of steel, and it's much heavier than your whole house with everybody in it, and still it stays on top of the sea.
+
+**The big question, asked again at the end.** The heavy rolling pin stayed on top of the water and the light coin went to the bottom. So what decides if a thing floats or sinks?
+
+**The idea a true answer holds (only IAm sees this).** It depends on how heavy a thing is for its size. Take a piece of wood, and some water that fills exactly as much space. The wood is lighter than that water, so the water can hold it up, whether the piece is big or small. Steel is nearly eight times as heavy as the same amount of water, so a steel coin sinks. A steel ship floats because most of the space inside it is filled with air, and air weighs very little.
 
 ## Learning outcomes
-0. By the end I can say what float and sink mean, and test a thing to find out which it does.
-1. By the end I can make a guess before a test and give a reason for it.
+0. By the end I can say what floating and sinking mean, and test a thing to find out which it does.
+1. By the end I can guess before a test and say why I think so.
 2. By the end I can show that a heavy thing can float and a light thing can sink.
-3. By the end I can show that a big piece and a small piece of the same material both float, or both sink.
-4. By the end I can say that water pushes up on things put into it, and that air inside a thing helps it float.
+3. By the end I can show that a big piece and a small piece of the same material do the same thing in water.
+4. By the end I can say that water pushes up on things, and that air inside a thing helps it float, even a steel ship.
 5. By the end I can name things around me in India that float or sink, and say why.
 
 ## Terms
-- **Float**: A thing floats when it stays at the top of the water. If you push it under and let go, it comes back up. *e.g.* A lemon floats in a bucket of water. Push it down, let go, and it bobs back up.
-- **Sink**: A thing sinks when it goes down to the bottom of the water and stays there. *e.g.* A one-rupee coin sinks to the bottom of a bucket.
-- **Prediction**: A prediction is a guess about what will happen, made before you test it, with a reason. *e.g.* 'The potato will sink, because it feels heavy and hard.' That is a prediction.
-- **Test**: A test is when you try something to find out what really happens. *e.g.* Putting the potato in the water is the test. It shows if your prediction was right.
-- **Material**: A material is what a thing is made of, such as wood, steel, plastic or wax. *e.g.* A rolling pin is made of wood. A spoon is made of steel.
-- **Upthrust**: Upthrust is the push of water upwards on anything put into it. You can feel it when you push a ball down into water. *e.g.* Push a ball into a bucket. The water pushes it back up. That push is upthrust.
-- **Air space**: An air space is a tiny gap filled with air inside a thing. A thing with many air spaces weighs less than a solid thing of the same size. *e.g.* An apple has lots of air spaces inside, so it floats.
+- **Float**: When a thing stays at the top of the water and doesn't go down to the bottom, we say it floats. You can push it under with your finger, and when you let go it comes back up. *e.g.* An apple floats. If you push it down in a bucket and let go, it comes up to the top again.
+- **Sink**: When a thing goes down through the water to the bottom and stays there, we say it sinks. *e.g.* A one-rupee coin sinks, and it lies at the bottom of the bucket till you put your hand in and take it out.
+- **Prediction**: A guess about what will happen, made before you try it, and with a reason for it. *e.g.* Before the potato goes into the water you say, "It will sink, because it feels hard and heavy." That's your prediction.
+- **Test**: Trying a thing out to see what really happens. *e.g.* When you put the potato into the water and look, you're doing a test, and it tells you if your guess was right.
+- **Material**: What a thing is made of. Wood is a material, and so are steel, plastic, glass and wax. *e.g.* A rolling pin is made of wood and a spoon is made of steel, so they're made of two different materials.
+- **Upthrust**: The upward push that water gives to anything you put in it. *e.g.* When you press a ball down into a bucket, you can feel the water pushing it back up at you. That push is the upthrust.
+- **Air space**: A small gap inside a thing, with only air in it. Air weighs very little, so a thing with many of these gaps is light for its size. *e.g.* An apple has so many tiny air spaces that about a quarter of it is air, and that's why it floats.
 
 ## Explanations
 ### Floating and sinking · *defined*
-**Definition:** A thing floats if it stays at the top of the water and comes back up when you push it under and let go. A thing sinks if it goes to the bottom and stays there.
+**Definition:** A thing floats if it stays at the top of the water and comes back up when you push it under. It sinks if it goes to the bottom and stays there.
 
-In the bucket test, you pushed each thing under with a finger, then let go. The lemon and the rolling pin came back up, so they float. The coin, the spoon and the potato stayed on the bottom, so they sink. A bottle cap floats high, and an ice cube floats low. Both are floating.
-- e.g. A lemon bobs back up when you let go, so it floats.
-- e.g. A steel spoon stays at the bottom, so it sinks.
-- e.g. An ice cube floats, but most of it stays under the water.
-- **Aristotle:** Taught that the shape of a thing decides if it floats, and that a thin flat piece floats because it cannot cut through water.
-- **Galileo:** In 1612 he argued against this, and showed that what matters is how heavy a thing is for its size, not its shape. His view agreed with Archimedes.
-### Weight alone does not decide · *defined*
-**Definition:** A heavy thing can float, and a light thing can sink. How heavy a thing feels in your hand does not tell you if it will float.
+Put an apple in a bucket of water and it stays at the top. Press it down with your finger, and when you let go it comes back up. When a thing does this, we say it floats.
 
-In your hand, the wooden rolling pin felt much heavier than the coin. Many children guess the rolling pin will sink. But in the bucket, the rolling pin floated and the coin sank. A big log floats down a river, while a small stone sinks. A huge ship floats, while a tiny steel pin sinks. So we cannot tell by weight alone.
-- e.g. A wooden rolling pin is heavy and floats.
-- e.g. A one-rupee coin is light and sinks.
-- e.g. A whole coconut is heavy and floats.
-- **Everyday view:** Heavy things sink and light things float. It is what our hands tell us.
-- **Archimedes:** Showed that what matters is how heavy a thing is compared with the water it pushes aside. A huge ship floats and a small pebble sinks.
-### What it is made of decides · *defined*
-**Definition:** For a solid lump of one material, what the material is decides if it floats. A big piece and a small piece of the same material do the same thing.
+Now drop a steel spoon in. It goes down to the bottom, and it lies there till you put your hand in and take it out. We say it sinks.
 
-The whole potato sank, and so did a piece as small as your fingernail. The big rolling pin floated, and so did a tiny matchstick. Here is why. Imagine a piece of wood, and a bowl of water that takes up the same space. The wood weighs less than the water, so wood floats. A piece of steel or potato weighs more than the water that would fill the same space. So steel and potato sink.
-- e.g. A whole potato and a tiny piece of potato both sink.
-- e.g. A big rolling pin and a small matchstick, both wood, both float.
-- e.g. A steel spoon and a steel key both sink.
-- **Aristotle:** Said the shape of a thing decides if it floats, so a flat piece of iron floats and a ball does not.
-- **Archimedes and Galileo (1612):** Said it depends on what the thing weighs compared with the water it pushes aside. Galileo defended this against scholars who followed Aristotle.
-### Water pushes up: upthrust · *defined*
-**Definition:** Water pushes up on anything put into it. This push is called upthrust.
+Does a thing have to be completely above the water to be floating? No. Look at an ice cube in a glass of water. Nearly all of it is under the water and only a little bit sticks out at the top, but it isn't going down to the bottom, so it's floating. A plastic bottle cap is floating too, and it sits much higher.
 
-When you pushed the ball down, you felt the water push back. When you let go, the ball jumped up. Water pushes up on a coin too, but the push is too small to hold the coin up, so the coin sinks. A thing floats when the push of the water is enough to hold up its whole weight.
-- e.g. A ball pushed under water jumps back up when you let go.
-- e.g. You can feel the water push up on a lemon when you press it down.
-- e.g. A coin gets a tiny push up, but not enough, so it sinks.
-- **Archimedes:** In the 200s BCE he stated that the upward push equals the weight of the water pushed aside.
-- **Simon Stevin and Blaise Pascal:** In the 1500s and 1600s showed that pressure in water grows with depth. The bottom of an object is pushed up harder than the top is pushed down, and the difference is the upthrust.
-### Air inside helps things float · *defined*
-**Definition:** Air is very light. A thing with lots of air inside weighs less than a solid thing of the same size, so it is more likely to float.
+In the Bucket Test you push each thing under before you decide. Why do we need to do that? It's because a very thin, light thing, like a steel pin, can sometimes lie on top of the water for a while though it doesn't really float. When you push it under you find out, because a thing that floats will come back up to you.
+- e.g. If you could draw lines on an ice cube to make ten equal parts, about nine of them would be under the water and one would be above it.
+### A heavy thing can float, and a light thing can sink · *defined*
+**Definition:** How heavy a thing feels in your hand doesn't tell you if it will float. A heavy thing can float and a light thing can sink.
 
-An orange peel is full of tiny pockets of air. With its peel on, the whole orange floats. Peeled, the orange usually sinks. An apple floats because it has many air spaces between its cells. Thermocol is mostly air, so it floats very high. A life jacket is full of foam with air in it, so it helps a person float.
-- e.g. A whole orange floats, and a peeled orange usually sinks.
-- e.g. An apple floats because of the air spaces inside it.
-- e.g. Thermocol is mostly air, and it floats high.
-- **River people of Punjab and Sindh:** Cross rivers on the mashak, a sealed animal skin filled with air, and make rafts of them. The air in the skin carries the load.
-- **Fish biologists:** Find that many fish have a swim bladder, a bag of gas. By adding or removing gas, a fish can float or sink without effort.
-### Another way to stay on top: the skin of water · *defined*
-**Definition:** The top of water holds together like a very thin, stretchy skin. Very small, light things can rest on this skin without floating in the usual way.
+When you held the rolling pin and the coin, the rolling pin was much, much heavier. You'd need about sixty one-rupee coins to weigh as much as one wooden rolling pin. So most people say the rolling pin will sink, because heavy things go down, don't they?
 
-A steel pin laid very gently on still water can rest on top. Push it under, and it sinks, because steel is heavier than water. The skin of the water held it up, not upthrust. Agnes Pockels, a woman in Germany, studied this skin in her own kitchen with a tray of water and a button. She was not allowed to study at a university, yet in 1891 the science journal Nature printed her letter about it.
-- e.g. A steel pin laid gently on still water can rest on top.
-- e.g. Pond skaters, insects that walk on ponds, stand on the skin of the water.
-- e.g. Pushed under, the pin sinks.
-- **Physicists:** Explain that water molecules pull on each other, so the surface acts like a stretched skin. It is called surface tension.
-- **Water strider researchers:** Found in 2003 that the insect's long legs are covered in tiny hairs that trap air and dent the surface, so the insect does not break through. It walks on water by using its legs as small oars.
+But in the bucket the heavy rolling pin stayed on top, and the little coin went to the bottom.
+
+It's the same with much bigger things. The trunk of a tree can be so heavy that ten people can't lift it, and still it floats down a river, and if you throw a small stone in after it, the stone sinks.
+
+So if somebody asks you whether a thing will float, and all you know is that it's heavy, you can't tell them yet. There's something else we have to find out about it.
+- e.g. A whole coconut is so heavy that you may need both hands for it, and it floats.
+- e.g. A steel pin is so light that you can hardly feel it in your hand, and when you push it under the water it sinks.
+- **Most people, before they try it:** They say that heavy things sink and light things float. It's a sensible guess, because bricks and stones do sink, and dry leaves and feathers do float.
+- **Archimedes, who lived in Sicily about 2,250 years ago:** He said that we have to compare a thing with the water that would fill the same space. Then it makes sense that a big log floats and a small pebble sinks.
+### A big piece and a small piece do the same thing · *defined*
+**Definition:** Every solid piece of the same material does the same thing in water, whether the piece is big or small.
+
+The potato sank. Maybe it sank because it was too big? We can check that easily. Cut off a piece as small as your fingernail and drop it in, and you'll see that it sinks as well.
+
+Now try it with wood. The big rolling pin floats, and a matchstick is also wood, but it's tiny, and it floats too.
+
+So being big or small didn't change anything. The potato and its little piece did the same thing because both are potato, and the rolling pin and the matchstick did the same thing because both are wood. What a thing is made of is called its material, and that's what we have to look at.
+
+This works when the piece is solid, which means that it's filled up with the same material all the way through. Some things are hollow, like a steel bowl or an empty bottle with its cap on, and there's a lot of air inside them. They can do something different, and we'll come to them when we talk about ships.
+- e.g. If you break a wax candle into ten pieces, all ten of them float.
+- **Aristotle, in Greece, about 2,350 years ago:** He thought that the shape was important. He said that a thin flat piece of iron stays on top because it's too wide to cut through the water, and that a round piece goes down.
+- **Galileo, in Italy, in 1612 CE:** He argued with the people who followed Aristotle. He said that what matters is how heavy a thing is for its size, and that a flat shape only makes it go up or down more slowly.
+### Is it lighter or heavier than the same amount of water? · *defined*
+**Definition:** A thing floats if it's lighter than the water that would fill the same space, and it sinks if it's heavier.
+
+Why does wood float and steel sink? To find out we have to compare them, but it isn't fair to compare a big rolling pin with a little coin. We need pieces that are all the same size.
+
+So imagine you have a piece of wood, a piece of potato and a piece of steel, each one cut exactly as big as a bar of soap. And imagine a box made of very thin plastic, also as big as that bar of soap, and filled up with water. (The plastic is so thin that we don't have to count its weight.) Now all four of them fill the same amount of space.
+
+Put the wood on one side of a balance and the box of water on the other side. The water goes down, so the wood is lighter. If you put the potato there instead of the wood, the potato goes down, but only a little, because it's just a bit heavier than the water. And the steel? It's so heavy that you'd need nearly eight of those boxes of water on the other side to make the balance level.
+
+Now think of what they did in the bucket. Wood is lighter than the same amount of water, and we saw it float. Potato and steel are both heavier than the same amount of water, and they sank. It happens like this with everything we put in water, so now you can answer the question. A thing floats if it's lighter than the water that would fill the same space, and if it's heavier, it sinks.
+
+But the rolling pin was heavy, you may say. Yes, because it's a big piece of wood. It's still lighter than water of the same size. If somebody made you a rolling pin of the same size out of steel, it would weigh about as much as two big one-litre bottles of water. So we say that steel is heavy for its size, and that wood is light for its size.
+- e.g. Candle wax is lighter than the same amount of water, and so is the plastic that most bottle caps are made of, so both of them float.
+- e.g. There are a few kinds of wood that are heavier than water, like the black heart of an ebony tree, and they sink.
+### Water pushes up on everything you put in it · *defined*
+**Definition:** Water pushes up on anything you put in it. This push is called upthrust.
+
+Press a plastic ball down into a bucket of water with both hands. You have to press hard, and it feels as if somebody under the water is pushing the ball back up at you. It's the water that's pushing, and when you let go, the ball jumps up.
+
+But why would water push? Look at the top of the water while you press the ball down, and you'll see it go up a little. The ball needs space to be in, so the water that was there had to move, and the only place it could go was up.
+
+Water is heavy, and it always goes down if it can. You've seen this when somebody spills water on the stairs. So now the water that had to go up is pressing to come down again, back into the place where the ball is, and it presses on the ball from every side.
+
+And the deeper you go, the harder the water presses. Why is that? The water deep down has all the other water sitting on top of it, and that's a lot of weight. The water near the top has hardly any water above it. The bottom of the ball is deeper than the top of the ball, so the push from below is the strongest one, and the ball gets pushed up.
+
+This push is called upthrust. Thrust is another word for a strong push, and we say upthrust because this one goes up.
+
+Is it only for balls? No, water pushes up on everything you put in it, and on everybody. It pushes up on a coin, on a stone, and on you. That's why you feel so light when you stand in a swimming pool or in a pond.
+- e.g. You can feel it with an apple too. Press it under with one finger and you'll feel a small push back.
+- **Simon Stevin, in the Netherlands, in 1586 CE:** He worked out that water presses harder the deeper you go.
+- **Blaise Pascal, in France, about seventy years later:** He showed that water presses in all directions, so it also presses sideways and upwards.
+### Why doesn't the push hold up the coin? · *defined*
+**Definition:** The water pushes up with as much strength as the weight of the water that had to move away. If the thing weighs less than that it comes up, and if it weighs more it goes down.
+
+If water pushes up on everything, then why does the coin still sink? It's because two things are happening to the coin together. Its weight is pulling it down and the water is pushing it up, and the stronger one wins. So we need to know how strong the push is.
+
+Think of the place where the coin is now. Before the coin came, that place was full of water, and that bit of water wasn't falling to the bottom, because the water around it was holding it up. Now the coin is there instead, and the water around it still pushes just as strongly as before. So it can hold up as much as that bit of water weighed, and no more than that.
+
+A one-rupee coin is small, and it takes the place of only about ten drops of water. So the water can hold up as much as ten drops weigh. But the coin is made of steel, and it weighs nearly as much as eighty drops. The push isn't enough, and the coin goes down.
+
+Now push the rolling pin under. It's big, so it takes the place of a lot of water, about a full glass. That much water weighs more than the rolling pin does, because wood is lighter than the same amount of water. So this time the push is stronger than the weight, and when you let go, the rolling pin comes up.
+
+Do you see why being heavy isn't enough to make a thing sink? A big log is heavy, but it also takes the place of a lot of water, so it gets a very big push.
+- e.g. A stone feels lighter when you lift it under the water than when you lift it out of the water, because the water is pushing up on it while it's in there.
+### Air inside a thing helps it float · *defined*
+**Definition:** Air weighs very little. A thing with a lot of air inside is light for its size, so it floats more easily.
+
+Put an orange in water, and it floats. Now peel it and put it back in, and most oranges will sink. That's strange, isn't it? It's lighter now than it was with its peel on, so you might think it would float even better.
+
+Look at the inside of the peel. It's white and soft, a bit like a sponge, and it's full of tiny gaps with only air in them. Air weighs very little. So the peel makes the orange a lot bigger, but only a little heavier.
+
+With the peel on, the whole orange is a bit lighter than the same amount of water, so it floats. Without the peel it's nearly all juice, and orange juice has sugar in it, which makes it a little heavier than plain water. So the peeled orange goes down, usually quite slowly.
+
+Many things that float have air in them. About a quarter of an apple is air, in gaps too small to see. Thermocol, the white stuff that comes packed around a new TV, is nearly all air.
+
+And wood has air in it too. When the tree was alive, water went up through very thin tubes in the trunk, and in dry wood those tubes are empty and have only air in them. (If a log lies in a river for a very long time, water gets into the tubes, and then even a log can sink.)
+- e.g. A life jacket is filled with foam, and foam is full of little bubbles of air. That's how it keeps a person's head above the water.
+- **People who live by the rivers of Punjab and Sindh:** They used to cross deep rivers on a mashak, which is an animal's skin sewn shut and blown full of air. They also tied many of them together to make a raft.
+- **Biologists who study fish:** They found that many fish have a small bag of gas inside their body, called a swim bladder. When a fish puts more gas into it, the bag gets bigger, a bit like a balloon when you blow into it. Then the fish takes the place of more water, so the push gets stronger and the fish goes up. To go down, the fish takes some of the gas out again.
+### How a ship made of steel can float · *defined*
+**Definition:** A ship is hollow and full of air. The steel and the air together are lighter than the water that would fill the same space, so the ship floats.
+
+We've seen a steel spoon go straight to the bottom, and a steel coin too. So how can a whole ship, made of thousands and thousands of pieces of steel, stay on top of the sea?
+
+Try it with a small steel katori. Put it gently on the water with its open side up, and it floats, though it's made of steel like the spoon. Now press one edge down till the water runs in, and the katori sinks.
+
+It's the same katori, so the steel hasn't changed. What changed is that it had air in it before, and now it has water. But why does the air make such a difference? Suppose you could press all that steel together into a solid lump. It would be about as big as a large marble, and it would take the place of only a little water, so it would get only a small push. When the same steel is made into a katori, it's spread out thin around a lot of air, and the whole katori takes the place of much more water. So it gets a much bigger push, and it weighs the same as before.
+
+A ship is like a very big katori with a roof. If you could cut one open you'd see a steel wall all round, and inside it rooms and engines and big spaces for the things it carries, and air everywhere in between. Put the steel and the air and the people and all their things together, and the whole ship is still lighter than the water that would fill a space as big as the ship.
+
+INS Vikrant is one of the biggest ships ever built in India. It was built in Kochi, it's as long as about 25 buses in a line, and it weighs as much as about ten thousand elephants. It doesn't sink, because it takes the place of so much water that the push is just as big as all that weight.
+
+And if a ship gets a big hole in it? Then water runs in and takes the place of the air, like it did in your katori, and if nobody can stop it, the ship sinks.
+- e.g. The round boats on the Kaveri, called coracles, work in the same way. They're made of bamboo with a waterproof cover outside, and there's only air and people inside.
+### Why some things float high and some float low · *defined*
+**Definition:** A floating thing goes down into the water only till the push is as strong as its weight. A thing that's very light for its size needs only a little of itself under the water.
+
+Look at the things that are floating in your bucket. The bottle cap is mostly above the water, and more than half of the rolling pin is under it, and the ice cube is nearly all under. Why don't they all float at the same height?
+
+Imagine a block of wood coming up from the bottom. While it's completely under the water, it takes the place of a lot of water, and the push is stronger than its weight, so it keeps going up. Then the top of it comes out into the air. That part isn't taking the place of any water now, so the push gets smaller. The more of it comes out, the smaller the push gets, till the push is just as strong as the weight. The block stops there, and that's how high it floats.
+
+Thermocol is so light that a very small push is enough for it, so only a little of it has to be in the water. Ice is just a bit lighter than the same amount of water, so nearly all of it has to be under before the push is big enough.
+
+You can see this with your katori. Put coins into it one by one while it's floating. It gets heavier with every coin, so it needs a bigger push, and it goes down a little to get it. If you put in too many, the water comes in over the edge and it all goes to the bottom.
+- e.g. A ship goes lower in the water when it's loaded, and it comes up again when the load is taken off.
+### Lying on the skin of the water · *defined*
+**Definition:** The top of the water holds together a little, like a thin stretched skin, and a very light thing can lie on it. That isn't the same as floating.
+
+A steel pin sinks. But if the water is very still and you lay the pin down very softly, it can stay on top. (It's easier if you lay the pin on a small piece of tissue paper on the water. The paper gets wet and goes down, and the pin stays.) So is the pin floating?
+
+Push it under with your finger and see. It goes to the bottom and doesn't come back, so it wasn't floating. The pin is very light, but steel is still much heavier than the same amount of water, so the upthrust can't hold it up. Something else was holding the pin.
+
+Water is made of very, very tiny bits, much too small to see, and they all pull on each other. The ones at the very top have nobody above them to pull on, so they hold on to the ones next to them and below them, and the top of the water becomes a bit like a thin cloth stretched tight. There's no real cloth there, of course, only water, but it's strong enough to carry a pin. If you look from the side you can see the water bend down a little under it. A spoon is too heavy, and it goes straight through.
+
+Pond skaters walk on it. They're insects with long, thin legs, and you can see them on ponds and slow streams. Their legs have thousands of tiny hairs which keep the water off, so they don't get wet and they don't break through.
+
+Agnes Pockels lived in Germany, and she studied this skin in her own kitchen, because in her time women weren't allowed to study at the university there. She used a tray of water and a button, and measured how hard the water held on to the button. In 1891 the science journal Nature printed a letter she had written about it.
+- e.g. Dust and pollen can also lie on this skin, and that's one reason why still water often looks dusty on top.
+- **Physicists:** They call it surface tension. Surface means the top of the water, and tension means being pulled tight.
+- **David Hu, Brian Chan and John Bush, in the United States, in 2003 CE:** They filmed pond skaters very closely, and saw that they move by rowing with their middle legs, a bit like a person rowing a boat.
 
 ## Mostly agreed
-- A thing floats or sinks depending on what it is made of, and on any air inside it, not on how heavy or how big it is. *How we know:* In the bucket test, the heavy rolling pin floated, the light coin sank, and a tiny piece of potato sank like the whole potato.
-- Water pushes up on everything put into it. This push is called upthrust. *How we know:* You can feel it when you push a ball down into water, and see it when you let go and the ball jumps up.
-- Air inside a thing makes the whole thing weigh less than a solid thing of the same size, and helps it float. *How we know:* A whole orange floats, and the same orange usually sinks once its air-filled peel is taken off.
+- A solid thing floats if it's lighter than the water that would fill the same space, and sinks if it's heavier. *How we know:* You can check it on a kitchen scale. Fill a small box with water and weigh it, and then weigh a piece of wood and a piece of metal as big as the box. The wood weighs less than the water, and the metal weighs a lot more.
+- Water pushes up on everything you put in it. *How we know:* Hang a stone from a rubber band and the band stretches. When you lower the stone into water, the band gets shorter again, because now the water is carrying a part of the stone's weight.
+- Air inside a thing makes it light for its size, so it floats more easily. *How we know:* When water gets into a floating katori or a ship and takes the place of the air, it sinks, though the steel is the same as before.
 
 ## How we found out
-**Archimedes of Syracuse, and the people who saved his book: Johan Ludvig Heiberg, and Abigail Quandt and her team at the Walters Art Museum, About 250 BCE (the book), 1229 (written over), 1906 (found again), from 1999 (read again).** About 2,250 years ago, Archimedes lived in Syracuse, a Greek city on the island of Sicily. Many people thought heavy things sink and light things float. But a big, heavy log floats, while a small pebble sinks. Archimedes worked out a better rule and wrote it in a book called On Floating Bodies. He said a floating thing sinks into the water until the water it has pushed aside weighs as much as the whole thing. His book was nearly lost. In the year 1229, someone scraped the writing off its pages and wrote prayers over them. In 1906, the scholar Johan Ludvig Heiberg found the faint old words under the prayers. Later, a team at the Walters Art Museum in the United States read even more. Abigail Quandt, a book expert there, spent years taking the crumbling pages apart safely.  
-*What people believed before:* That heavy things sink and light things float. Archimedes showed that what matters is how heavy a thing is compared with the water it pushes aside, so a heavy log can float and a small pebble can sink.
+**Archimedes of Syracuse, and the people who saved his book: Johan Ludvig Heiberg, and Abigail Quandt and her team at the Walters Art Museum, About 250 BCE (the book), 1229 CE (written over), 1906 CE (found again), from 1999 CE (read again).** About 2,250 years ago a man called Archimedes lived in Syracuse, a Greek city by the sea, on the island of Sicily. Everybody there had seen big logs float and little pebbles sink, and many people still said that heavy things sink and light things float.
+
+Archimedes worked out a rule that fits the log and the pebble too. When a thing is put in water, some of the water has to move away to make space for it. He said that a floating thing goes down into the water till the water it has moved away weighs as much as the whole thing, and there it stops. He wrote this in a book called On Floating Bodies.
+
+That book was nearly lost. In those days books were written by hand, and the pages were made from animal skin and cost a lot. In the year 1229 CE somebody needed pages for a prayer book, so they scraped the old writing off and wrote prayers on top of it.
+
+Nearly seven hundred years later, in 1906, Johan Ludvig Heiberg from Denmark was looking at the prayer book, and he saw faint Greek writing under the prayers. It was the book by Archimedes! Many parts were still too faint to read. So from 1999 a team at the Walters Art Museum in the United States worked on it with special cameras. Abigail Quandt took the old book apart page by page, so that every page could be seen properly, and the pages were so crumbly that it took her years.  
+*What people believed before:* Many people said that heavy things sink and light things float, though anybody by a river could see a big log stay on top and a small pebble go down.
 
 ## Challenging perspectives
-- **Heavy things sink and light things float.** (A very common guess, by children and grown-ups; *rejected*)  
-  For: Many heavy things do sink, like a brick or a steel vessel full of water. Many light things float, like a leaf or a feather.  
-  Against: A heavy wooden rolling pin floats and a light coin sinks. A big ship floats. What a thing is made of, and the air inside it, matters more than its weight.
-- **Big things sink and small things float.** (Another common guess; *rejected*)  
-  For: Big things are often heavier, so people expect them to sink.  
-  Against: A tiny piece of potato sinks just like the whole potato, and a tiny matchstick floats just like a big rolling pin. Size does not decide.
-- **Archimedes worked out his idea in the bath, and ran through the streets shouting 'Eureka!', which means 'I have found it!'** (A famous story, first written by the Roman writer Vitruvius about 200 years after Archimedes died; *debated*)  
-  For: The story is old, and it fits Archimedes, who did write a real book about floating.  
-  Against: Nobody wrote it down while Archimedes was alive. Historians are not sure it happened the way the story says.
+- **Heavy things sink and light things float.** (Many children and grown-ups, before they try it; *rejected*)  
+  For: A brick is heavy and it sinks. A dry leaf and a feather are light and they float. If you've only seen these, it looks true.  
+  Against: A wooden rolling pin is heavy and it floats, and a coin is light and it sinks. You have to ask if the thing is heavier or lighter than the same amount of water.
+- **Big things sink and small things float.** (People who have seen big stones sink and small leaves float; *rejected*)  
+  For: Big things are often heavy, so it seems right that they'd go down.  
+  Against: A piece of potato as small as your fingernail sinks like the whole potato, and a big log floats like a matchstick.
+- **Archimedes got his idea in the bath, and he was so happy that he ran through the streets shouting "Eureka!", which means "I have found it!"** (Vitruvius, a Roman builder who wrote this story down about 200 years after Archimedes died; *debated*)  
+  For: The story is very old, and Archimedes really did write a book about floating.  
+  Against: Nobody who lived at the same time as Archimedes wrote about it, at least not in anything we still have. So we can't be sure that it happened.
 
 ## Roots
-We have guessed and tested what floats and what sinks, cut a potato small, and peeled an orange. Now we ask what floating tells us about things, and about ourselves.
+You've seen what floats and what sinks, and you've found out why. Now let's think about what that has to do with us.
 
-**Deep truth.** In the bucket test, the heavy wooden rolling pin floated and the light coin sank. A tiny piece of potato sank, just like the whole potato. So size and weight alone do not decide if a thing floats. For a solid lump, what it is made of decides.  
-*Habit it breaks:* We judge things by how big they look and how heavy they feel in the hand. The bucket test showed that floating depends on what a thing is made of, and the hand cannot feel that.  
-*Evidence:* In the bucket test, the heaviest thing, the rolling pin, floated, and one of the lightest, the coin, sank. A fingernail-sized piece of potato sank, and a matchstick floated like the rolling pin.
+**Deep truth.** The rolling pin looked as if it would sink, and it floated. We had looked at how big it was and felt how heavy it was, but we didn't really know it till we put it in the water.  
+*Habit it breaks:* We do this with each other too, and with cats and cows and crows. We look at somebody for a moment, or hear one thing about them, and we think we know what they're like. Most of the time we've only noticed what was easy to notice.  
+*Evidence:* In the Bucket Test one of the heaviest things, the rolling pin, floated, and the coin, which was one of the lightest, sank. A tiny piece of potato sank, and a tiny matchstick floated.
 
-- *who am i:* Your body weighs about the same as the water that would fill the space your body takes up. Breathe in deeply, and the air in your lungs helps you float.
-- *what is life:* A coconut floats across the sea and grows into a palm on a new island. Floating is one way life travels.
-- *what is this world:* The same water holds up a bamboo coracle on the Kaveri and a floating island on Loktak Lake, and lets a clay idol sink in Mumbai.
+- *who am i:* Your body weighs nearly the same as the water that would fill the space you take up. That's why a big breath of air is enough to help you float. So when you're in the water and breathing in, are you holding yourself up, or is the water holding you, or is it the air?
+- *what is life:* A coconut can float across the sea for weeks and then grow into a palm on another island. She goes wherever the water takes her, and she has everything with her that she needs to start growing, wherever she lands.
+- *what is this world:* The same kind of water holds up a bamboo coracle on the Kaveri and whole floating islands on Loktak Lake, and lets a clay idol go down in the sea at Mumbai. The water pushes up on every one of them. What happens then depends on the two of them together, the water and the one who's in it.
 
-A coin, a rolling pin and a potato are different things, and they all go into the same water. What each one does there depends on what it is made of. Everything is conscious, and each kind of thing behaves in the water in its own way.
+Does a rolling pin float all by itself? It can't, it needs the water. We can only say that it floats when the two of them are together. Maybe it's like that with you as well, and you're never you all by yourself, but always with somebody, and with air, and water, and the ground. Many sages went further and said that there's one consciousness, and that the water, the wood and you all come up in it.
 
-- **Anguttara Nikaya 3.65 (the Kalama Sutta):** “Etha tumhe, kālāmā, mā anussavena, mā paramparāya, mā itikirāya, mā piṭakasampadānena, mā takkahetu, mā nayahetu, mā ākāraparivitakkena, mā diṭṭhinijjhānakkhantiyā, mā bhabbarūpatāya, mā samaṇo no garūti.” The Buddha told the Kalama people not to believe something only because it is often said, or because it seems right. When you know for yourselves, he said, then accept it. (Many people say heavy things sink. You did not just believe it. You tested it, and the rolling pin floated.)
-- **Udana 6.4, the blind men and the elephant:** “ediso, deva, hatthī seyyathāpi suppo. / ediso, deva, hatthī seyyathāpi thūṇo.” Some blind men each touched one part of an elephant. One felt the leg and said an elephant is like a pillar. One felt the ear and said it is like a winnowing basket. Each was sure, and each knew only one part. (Your hand told you only one thing about the rolling pin: how heavy it is. The bucket test showed you another: what it is made of. You needed both to understand it.)
-- Science (settled): Archimedes' rule: a floating thing sinks into the water until the water it pushes aside weighs as much as the whole thing.
-- Science (settled): Water presses harder the deeper you go. So it pushes harder on the bottom of a thing than on its top, and that difference is upthrust.
-- Other view, Many physicists: Many scientists who study matter say water, wood and coins have no awareness at all. They explain floating fully with weight and the push of the water, and they find no need for a mind to explain it.
-- Practice, Float on your breath (3 min): Lie down on your back on the floor. Put one hand on your chest. Breathe in slowly and deeply. Feel your chest rise. Now breathe out slowly. Feel it fall. Do this three times. In water, a big breath in helps a person float. The air inside you makes your body weigh less than the water that would fill the same space.
-- Ask: The rolling pin felt heavy, but it floated. Can you think of something else where your hand or eyes would guess wrong?
-- Ask: What else could you test to find out if size matters, using wood or potato?
-- Ask: Your hand and the bucket told you different things. When two tests disagree, which one do you trust?
+- **Anguttara Nikaya 3.65 (the Kalama Sutta):** “Etha tumhe, kālāmā, mā anussavena, mā paramparāya, mā itikirāya, mā piṭakasampadānena, mā takkahetu, mā nayahetu, mā ākāraparivitakkena, mā diṭṭhinijjhānakkhantiyā, mā bhabbarūpatāya, mā samaṇo no garūti.” The Kalama people asked the Buddha whom they should believe, because every teacher told them something else. He told them not to believe a thing only because people have always said it, or because it sounds right, or because their teacher said it. When you know it for yourselves, he said, then you can accept it. (Many people say that heavy things sink. You didn't just believe them, you tried it, and the rolling pin floated.)
+- **Udana 6.4, the blind men and the elephant:** “ediso, deva, hatthī seyyathāpi suppo. / ediso, deva, hatthī seyyathāpi thūṇo.” Some blind men each touched one part of an elephant. One of them felt the leg, and said that an elephant is like a pillar. Another one felt the ear, and said that an elephant is like a winnowing basket, the flat basket used for cleaning rice. Each of them was sure that he was right, and each of them knew only one part of the elephant. (Your hand told you one thing about the rolling pin, that it was heavy. That was true, but it wasn't everything. You needed the water to find out more.)
+- Science (settled): Archimedes' rule: a floating thing goes down into the water till the water it has moved away weighs as much as the whole thing.
+- Science (settled): Water presses harder the deeper you go. So it presses harder on the bottom of a thing than on its top, and that's what pushes the thing up.
+- Other view, Many physicists: They say that water and wood have no awareness at all. They can explain everything about floating with the weight of the thing and the push of the water, and they don't see a reason to add anything to that.
+- Practice, Breathing and floating (3 min): Lie down on your back on the floor and put one hand on your chest. Breathe in slowly till your chest is full, and feel your hand go up. Now breathe out slowly, and feel it come down. Do this three times. If you were lying in water, you'd float a little higher every time you breathed in, because the air makes you bigger and hardly any heavier.
+- Ask: Have you ever thought you knew what somebody was like, and then you found out something else about them?
+- Ask: You thought that the rolling pin would sink, or maybe you didn't. How did it feel when you saw what it did?
+- Ask: Your hand said one thing about the rolling pin and the bucket showed you another. Was your hand wrong?
 
 ## Deep and big questions
-- *deep:* The rolling pin felt heavy in your hand, yet it floated. Why do our hands guess wrong about floating? (hint: Your hand feels how heavy the whole thing is. But floating depends on what the thing is made of and on the air inside it, and your hand cannot feel that.)
-- *deep:* A peeled orange sinks and a whole orange floats. What does the orange lose when its peel comes off? (hint: What is inside the peel that the juicy part does not have?)
-- *deep:* When you are in water, you float a little better after a big breath in. What does that tell you about your own body? (hint: Where does the air go when you breathe in?)
-- *big:* Coconuts can float across the sea to new islands and grow there. How do you think plants that cannot float travel to new places? (hint: Think of seeds that fly, seeds that stick to fur, and seeds that birds eat.)
-- *big:* We guess before we test. Why is it worth guessing, if the test will show us the answer anyway? (hint: What did you learn when your guess was wrong?)
+- *deep:* The rolling pin felt so heavy in your hand, and still it floated. What is it that your hand can't tell you about a thing? (hint: Your hand feels how heavy the whole thing is. What else did you need to know before you could say if it floats?)
+- *deep:* An orange gets lighter when you peel it, and then it sinks. Can you explain that to somebody who doesn't believe you? (hint: What does the peel have a lot of, that the juicy part doesn't?)
+- *deep:* When you're in water, you float a little better after you take a big breath in. Why do you think that is? (hint: Where does the air go, and what does your chest do when you breathe in?)
+- *big:* Coconuts can float across the sea and grow on a new island. How do you think plants travel if their seeds can't float? (hint: Think of seeds that fly in the wind, seeds that stick to your clothes, and seeds in fruits that birds eat.)
+- *big:* We made a guess before every test. Why should we guess at all, if the water is going to show us the answer anyway? (hint: Which thing surprised you the most? Would it have surprised you if you hadn't guessed?)
 
 ## Story: The Coconut That Would Not Sink
 *Kanji is rice cooked soft in plenty of water, eaten in Kerala, often on rainy days. Ammamma and Appooppa are Malayalam words for a mother's mother and a mother's father. Nila, Hari and their grandparents are made up.*
@@ -151,7 +245,7 @@ Nila looked at the rice grains lying on the bottom. Each grain was tiny and ligh
 
 Ammamma smiled. She took a big steel bucket and filled it half full with water from the tap. "Let us find out," she said. "But first, each of you must guess. And you must say why."
 
-She put a row of things on the floor. There was a wooden rolling pin, a one-rupee coin, a lemon, a potato, a steel spoon and a whole coconut with its brown hair still on.
+She put a row of things on the floor. There was a wooden rolling pin, a one-rupee coin, an apple, a potato, a steel spoon and a whole coconut with its brown hair still on.
 
 Hari picked up the coconut. It was the heaviest thing in the row. He needed both hands.
 
@@ -173,9 +267,9 @@ Then Hari lifted the big coconut and let it go. Splash! It went under, then bobb
 
 Hari's mouth fell open. "But it is so heavy," he said.
 
-"Coconuts float very well," said Ammamma. "A coconut can float across the sea for weeks. When she lands on a new beach, she can grow into a new palm. That is how coconut palms reached many far islands."
+"Coconuts float very well," said Ammamma. "A coconut with her thick outer coat still on can float across the sea for weeks, and when she lands on a new beach she can grow into a new palm. That is how coconut palms reached many far islands."
 
-They tried the rest. The lemon floated. The spoon sank. The potato sank.
+They tried the rest. The apple floated, but the spoon went down, and so did the potato.
 
 "Maybe the potato is too big," said Hari. "A tiny piece will float."
 
@@ -185,7 +279,7 @@ They tried the rest. The lemon floated. The spoon sank. The potato sank.
 
 Ammamma cut a piece of potato as small as Hari's fingernail. Hari dropped it in. It sank, just like the whole potato.
 
-Nila thought hard. "So it is not how big it is," she said. "And it is not how heavy it is. It is what it is made of. Every piece of potato sinks. Wood floats, big or small."
+Nila thought hard. "So it doesn't matter how big it is, or how heavy it feels," she said. "I think it's what it is made of. Every piece of potato sinks, and wood floats even when it's big."
 
 To check, she found a used matchstick and put it on the water. The tiny stick floated, just like the big wooden rolling pin.
 
@@ -203,260 +297,257 @@ Hari ran to him. "Appooppa, guess! Will this heavy rolling pin float or sink?"
 
 "The coin will float," said Appooppa. "It is so light."
 
-Hari shook his head. He told Appooppa what Nila had found. It was not how heavy a thing was, and not how big. It was what the thing was made of.
+Hari shook his head. He told Appooppa what Nila had found. You couldn't tell from how heavy a thing was, or from how big it was. You had to know what it was made of.
 
 Appooppa dropped the coin in, and it sank. He laughed. "I have lived for seventy years," he said, "and today a five-year-old taught me about floating."
 
 "Nila taught me first," said Hari.
 
-"And the bucket taught all of us," said Ammamma, and she put the rice on to cook.
+Ammamma put the rice on to cook. Hari was already looking round the kitchen for something else to put in the bucket.
 
-**For the parent:** Whether a thing floats does not depend on how heavy or how big it is. A heavy rolling pin and a heavy coconut float, a light coin sinks, and a tiny piece of potato sinks like the whole potato. What a thing is made of decides. Guessing first, then testing, shows us when our guess was wrong.
+**For the parent:** Nila and Hari found out that a heavy coconut can float and a light coin can sink, and that a tiny piece of potato sinks just like the whole potato. So they stopped asking how big or how heavy a thing was, and asked what it was made of. They also found out how useful it is to guess first, because then you notice when you were wrong.
 
-- Ask: Why did Hari think the coconut would sink?
-- Ask: What did the tiny piece of potato show Nila?
-- Ask: Why did Ammamma make them guess before every test?
+- Ask: Why did Hari think that the coconut would sink?
+- Ask: What did Nila find out from the tiny piece of potato?
+- Ask: Why do you think Ammamma wanted them to guess before every test?
 
 ## Games
 ### g1 · Float or Sink? Guess, then flip (15 min)
-- **rules:** Make the board: write FLOAT at the top and SINK at the bottom of a big sheet.; Shuffle the 16 cards and put them face down in a pile.; Take turns. Turn over the top card and read it out. Put it on FLOAT or SINK, and say why.; Then flip the card and read the back. A right guess with a reason scores one tally mark.; When all 16 cards are placed, count the tally marks. Playing alone, try to beat your own score next time.
-- **Printable board: The two-zone board, made on a big sheet of paper:** Top half: write FLOAT. Colour it blue if you like.; Bottom half: write SINK. Colour it brown if you like, like the bottom of a bucket.
-- **Printable cards: 16 thing cards to cut out:** A wooden rolling pin (back: Floats. Wood is lighter than the water that would fill the same space.) [picture]; A one-rupee coin (back: Sinks. Steel is heavier than the water that would fill the same space.) [picture]; A lemon (back: Floats. It bobs back up when you push it down.) [picture]; A raw potato (back: Sinks. Even a tiny piece of potato sinks.) [picture]; A whole coconut (back: Floats. Coconuts can float across the sea to new islands.) [picture]; An ice cube (back: Floats. Most of the ice stays under the water.) [picture]; A steel spoon (back: Sinks. Steel is heavier than the water that would fill the same space.) [picture]; A metal key (back: Sinks. Metal is heavier than the water that would fill the same space.) [picture]; A glass marble (back: Sinks. Glass is heavier than the water that would fill the same space.) [picture]; An apple (back: Floats. An apple has lots of air spaces inside.) [picture]; A piece of thermocol (back: Floats very high. Thermocol is mostly air.) [picture]; A whole orange (back: Floats. Its peel is full of tiny air pockets.) [picture]; A peeled orange (back: Usually sinks. Without the peel, it has lost its air pockets.) [picture]; A wooden matchstick (back: Floats, just like a big piece of wood.) [picture]; A short piece of candle (back: Floats. Candle wax is lighter than the water that would fill the same space.) [picture]; A plastic bottle cap (back: Floats. Most bottle caps are made of a plastic lighter than water.) [picture]
+- **rules:** Draw a line across the middle of a big sheet of paper. Write FLOAT in the top half and SINK in the bottom half.; Mix up the 16 cards and put them in a pile with the pictures facing up. Don't look at the backs.; Take turns. Take the card on top, read it out, put it on FLOAT or on SINK, and say why you think so.; Now turn the card over and read the back. If you were right and you gave a reason, you get one tally mark.; When all 16 cards are used up, count the tally marks. If you're playing alone, try to get more the next time.
+- **Printable board: The board, made on a big sheet of paper:** Top half: write FLOAT. You can colour it blue, like water.; Bottom half: write SINK. You can colour it brown, like mud at the bottom of a pond.
+- **Printable cards: 16 thing cards to cut out:** A wooden rolling pin (back: Floats. Wood is lighter than the same amount of water.) [picture]; A one-rupee coin (back: Sinks. It's made of steel, and steel is much heavier than the same amount of water.) [picture]; A small plastic ball (back: Floats very high. It's full of air.) [picture]; A raw potato (back: Sinks. Potato is a little heavier than the same amount of water, so even a tiny piece sinks.) [picture]; A whole coconut (back: Floats. Coconuts can float across the sea to other islands.) [picture]; An ice cube (back: Floats, but very low. Nearly all of it is under the water.) [picture]; A steel spoon (back: Sinks. Steel is much heavier than the same amount of water.) [picture]; A metal key (back: Sinks. The metal in a key is much heavier than the same amount of water.) [picture]; A glass marble (back: Sinks. Glass is heavier than the same amount of water.) [picture]; An apple (back: Floats. About a quarter of an apple is air.) [picture]; A piece of thermocol (back: Floats very high. Thermocol is nearly all air.) [picture]; A whole orange (back: Floats. Its peel is full of tiny gaps with air in them.) [picture]; A peeled orange (back: Usually sinks. The air was in the peel, and now the peel is gone.) [picture]; A wooden matchstick (back: Floats, like a big piece of wood.) [picture]; A short piece of candle (back: Floats. Candle wax is a little lighter than the same amount of water.) [picture]; A plastic bottle cap (back: Floats. Most bottle caps are made of a plastic that's a little lighter than water.) [picture]
 - **Printable score sheet: Score sheet:** Player name; Right guesses (tally marks); Total
 - **s1 (3 min)**  
-  *Parent does:* 1. Make the board with your child. 2. Cut out the cards. 3. Read the first card together.  
-  *Parent says:* Every card goes on float or sink. Before you put it down, say why you think so.  
-  *Child mode:* Write FLOAT and SINK on the board. Cut out the cards. Read the first one.
+  *Parent does:* Help your child make the board and cut out the cards. Put the pile with the pictures facing up, so that nobody sees the answers.  
+  *Parent says:* Every card has to go on float or on sink. And you have to say why before you turn it over.  
+  *Child mode:* Take a big sheet of paper and draw a line across the middle. Write FLOAT at the top and SINK at the bottom. Cut out the cards and put them in a pile with the pictures facing up. The answers are on the back, so don't look.
 - **s2 (10 min)**  
-  *Parent does:* 1. Take turns with the cards. 2. The player places the card and gives a reason. 3. Flip it and score.  
-  *Parent says:* Read the card out loud, for example, 'A whole coconut.' Then ask: float or sink? Why?  
-  *Child mode:* Turn over a card. Float or sink? Say why. Then flip it.
-  - Ask: Why did you put the coconut where you did? (good: Heavy things can float.; It is like the rolling pin.)
-  - Note: The coconut, the peeled orange and the coin catch most players out. Ask what happened in the bucket test: 'What did the rolling pin do?'
+  *Parent does:* Take turns. The player puts the card on the board and gives a reason, and then turns it over. A right guess with a reason gets a tally mark.  
+  *Parent says:* A whole coconut. Float or sink? Why?  
+  *Child mode:* Take the card on top and read it out. Put it on FLOAT or on SINK, and say why. Then turn it over and read the back. If you were right, make a tally mark for yourself. Now it's the next player's turn.
+  - Ask: Why did you put the coconut there? (good: It's heavy, but heavy things can float.; It's like the rolling pin.)
+  - Note: The coconut, the peeled orange and the coin are the ones most people get wrong. If your child is stuck, ask what the rolling pin did in the Bucket Test.
 - **s3 (2 min)**  
-  *Parent does:* 1. Pick out the sink cards and put them in a row. 2. Ask the question below.  
-  *Parent says:* Pick out all the cards that sink. Put them in a row.  
-  *Child mode:* Look at the row of sink cards.
-  - Ask: What are most of the sinkers made of? (good: Metal and glass.; Steel.)
+  *Parent does:* Pick out the cards that sink and lay them in a row together.  
+  *Parent says:* Here are all the ones that sink. What are they made of?  
+  *Child mode:* Find all the cards that sink and put them in a row. Say what each one is made of. Are many of them made of the same kind of material?
+  - Ask: Which of them are made of metal? And what are the others made of? (good: The coin, the spoon and the key are metal.; The marble is glass, and the other two are a potato and an orange.)
 ### g2 · Bob Up, Sink Down: a moving game (10 min)
-- **rules:** Clear a space in the room.; One person is the caller. Everyone else starts standing.; The caller reads the front of a card out loud. The players move: tall for float, low for sink.; The caller reads the back, so everyone can check. Anyone who moved the wrong way says why the card is right.; After 12 cards, a new player becomes the caller.
-- **Printable cards: 12 call cards to cut out:** A wooden rolling pin! (back: Float: stand up tall on tiptoe.) [picture]; A coin! (back: Sink: crouch down low and stay there.) [picture]; A coconut! (back: Float: stand tall, even though coconuts are heavy.) [picture]; A steel spoon! (back: Sink: crouch down low.) [picture]; A lemon, pushed under! (back: Start low, then spring up tall: a floater comes back up.) [picture]; A tiny piece of potato! (back: Sink: crouch low, just like a whole potato.) [picture]; An ice cube! (back: Float low: stand, but bend your knees. Most of the ice stays under water.) [picture]; A piece of thermocol! (back: Float high: stand on tiptoe with arms up.) [picture]; A peeled orange! (back: Sink slowly: crouch down very slowly.) [picture]; A whole orange! (back: Float: stand tall. The peel holds air.) [picture]; A key! (back: Sink: crouch low.) [picture]; A matchstick! (back: Float: stand tall, just like the rolling pin.) [picture]
+- **rules:** Clear some space in the room.; One person is the caller, and everybody else stands up.; The caller reads the front of a card out loud. Stand up tall if that thing floats, and crouch down low if it sinks.; Then the caller reads the back, and everybody checks. If you moved the wrong way, say why the card is right.; After all 12 cards somebody else is the caller.
+- **Printable cards: 12 call cards to cut out:** A wooden rolling pin! (back: Float: stand up tall on your toes.) [picture]; A coin! (back: Sink: crouch down low and stay there.) [picture]; A coconut! (back: Float: stand up tall. Coconuts are heavy, and they float.) [picture]; A steel spoon! (back: Sink: crouch down low.) [picture]; A ball, pushed under! (back: Crouch down first and then jump up tall, because a ball comes back up.) [picture]; A tiny piece of potato! (back: Sink: crouch down low. It sinks like a whole potato.) [picture]; An ice cube! (back: Float low: stand, but bend your knees. Most of the ice is under the water.) [picture]; A piece of thermocol! (back: Float high: stand on your toes with your arms up.) [picture]; A peeled orange! (back: Sink slowly: crouch down very, very slowly.) [picture]; A whole orange! (back: Float: stand up tall. There's air in the peel.) [picture]; A key! (back: Sink: crouch down low.) [picture]; A matchstick! (back: Float: stand up tall, like you did for the rolling pin.) [picture]
 - **s1 (2 min)**  
-  *Parent does:* 1. Cut out the cards. 2. Clear a space. 3. Show the two moves.  
-  *Parent says:* Floaters stand up tall. Sinkers crouch down low and stay there.  
-  *Child mode:* Float: stand tall. Sink: crouch low.
+  *Parent does:* Cut out the cards, clear some space and show the two moves.  
+  *Parent says:* If it floats, stand up as tall as you can. If it sinks, crouch down and stay there.  
+  *Child mode:* There are only two moves. If the thing floats, stand up as tall as you can. If it sinks, crouch down low and stay there. Try both of them once before you start.
 - **s2 (7 min)**  
-  *Parent does:* 1. Read each card. 2. Wait for the players to move. 3. Read the back to check.  
+  *Parent does:* Read a card, wait till everybody has moved, and then read the back.  
   *Parent says:* A coconut! What do you do?  
-  *Child mode:* Listen to the card. Stand tall or crouch low.
-  - Note: With only one child and one grown-up, the grown-up plays too, and the child is the caller for half the cards.
+  *Child mode:* Listen to the card and move right away. Stand up tall if the thing floats, and crouch down low if it sinks. Then listen to the back of the card. If you moved the wrong way, say why the card is right.
+  - Note: If there are only two of you, take turns being the caller, so each of you reads six cards.
 - **s3 (1 min)**  
-  *Parent does:* 1. At the end, ask the question below.  
-  *Parent says:* Some cards are tricky. Let us look back.  
-  *Child mode:* Think about the cards where you moved the wrong way.
-  - Ask: Which card tricked you? (good: The coconut, because it is heavy.; The tiny piece of potato.)
+  *Parent does:* Ask which cards were hard, and take those out to look at again.  
+  *Parent says:* Which one tricked you?  
+  *Child mode:* Think of the cards where you moved the wrong way. Find one of them and say why that thing really floats or sinks.
+  - Ask: Which card tricked you? (good: The coconut, because it's heavy.; The tiny piece of potato.)
 
 ## Experiments
 ### e1 · The Bucket Test: guess, then find out what floats (25 min)
-- **question:** Which things float and which sink? Do heavy things always sink, and do small things always float?
-- **predict:** Hold each thing in your hand. Will it float or sink? Why do you think so? Then guess: will a tiny piece of potato do the same as the whole potato, and why?
-- **fair test:** We use the same bucket of water for every thing. We put each thing in gently, push it to the bottom with a finger, and let go. If it comes back up, it floats. If it stays down, it sinks. We test each thing twice, because one try can give an odd result by chance.
-- **record:** Fill in the table as you go. At the end, lay the floaters on one side of the towel and the sinkers on the other, and take a photo. Or draw the bucket with the floaters on top and the sinkers on the bottom. Count your right guesses with tally marks.
+- **question:** Which things float and which ones sink? Do heavy things always sink, and do small things always float?
+- **predict:** Hold each thing in your hand. Will it float or sink, and why do you think so? And if the whole potato sinks or floats, what will a tiny piece of it do, and why?
+- **fair test:** Every thing goes into the same bucket with the same water, and we do the same with each one. We put it in softly, push it to the bottom with a finger, and let go. If it comes back up it floats, and if it stays down it sinks. We do it twice with each thing, because once could be a mistake.
+- **record:** Fill in the table while you go. At the end put everything that floated on one side of the towel and everything that sank on the other side, and take a photo. You can also draw the bucket, with the floating things at the top and the others at the bottom.
 - **results table:** Thing | Heavy or light in my hand? | My guess: float or sink? | What it did | Was my guess right?
 - **s1 (4 min)**  
-  *Parent does:* 1. Fill the bucket half full and put it on a towel. 2. Line up the ten things. 3. Your child holds each one, then sorts them into heavy and light.  
-  *Parent says:* Hold each thing. Which feel heavy? Which feel light? Put the heavy ones on one side.  
-  *Child mode:* Hold each thing. Is it heavy or light? Make two piles.
-  - Ask: Which is heavier, the rolling pin or the coin? (good: The rolling pin, by a lot.)
-  - Note: This step matters. Your child will use how heavy each thing felt to make their guesses. Write heavy or light in the table.
+  *Parent does:* Fill the bucket to half and stand it on a towel. Let your child hold every thing and put the heavy ones on one side and the light ones on the other. Write heavy or light in the table.  
+  *Parent says:* Hold each one. Does it feel heavy, or light? Put the heavy ones on this side.  
+  *Child mode:* Put your ten things in a row next to the bucket. Pick them up one by one and feel how heavy they are. Put the heavy ones on one side and the light ones on the other side.
+  - Ask: Which is heavier, the rolling pin or the coin? (good: The rolling pin, it's much heavier.)
+  - Note: Your child will probably use heavy and light to make the guesses, so it helps to have it written down. If the wooden rolling pin is too long for your bucket, use a big wooden spoon.
 - **s2 (4 min)**  
-  *Parent does:* 1. Point to each thing in turn. 2. Your child says float or sink, and why. 3. Write each guess in the table.  
-  *Parent says:* Now it is time to guess. For each thing, tell me what you think will happen, and why.  
-  *Child mode:* Pick up a thing. Say what you think it will do, and why.
-  - Ask: Will the rolling pin float or sink? Why do you think so? (good: It will sink, because it is heavy.; It will sink, because it is big and heavy.; Wood floats, so it will float.)
-  - Note: Do not say if a guess is right. Most children say heavy things sink. Any guess with a reason is a good guess.
+  *Parent does:* Point to the things one by one. Your child says float or sink, and why. Write every guess in the table before anything goes into the water.  
+  *Parent says:* What do you think this one will do? And why do you think so?  
+  *Child mode:* Before anything gets wet, guess. Point to each thing and say if it will float or sink, and say why you think so. Ask somebody to write your guesses in the table.
+  - Ask: Will the rolling pin float or sink? Why do you think so? (good: It will sink, because it's so heavy.; It will float, because wood floats.)
+  - Note: Don't say if a guess is right, even if your child asks. Any guess with a reason is a good one.
 - **s3 (8 min)**  
-  *Parent does:* 1. Your child puts in one thing at a time. 2. They push it to the bottom with a finger and let go. 3. Write what it did. 4. Take it out before the next one.  
-  *Parent says:* Put it in gently. Now push it down to the bottom and let go. Did it come back up? Then it floats.  
-  *Child mode:* Put it in. Push it down. Let go. Did it come up?
-  - Ask: What did the rolling pin do? (good: It floated, even though it is heavy.)
-  - Ask: What did the coin do? (good: It sank, even though it is light.)
-  - Note: Pushing each thing down and letting go makes sure a tiny thing is not just resting on the top of the water. Expect: rolling pin, lemon, bottle cap, apple, ice and candle float. Coin, potato, spoon and key sink. If a bottle cap fills with water, empty it and lay it flat side down. A few lemons and apples hold less air than most, and they sink. If yours does, write what it did. That is a real result.
-  - Check: The heavy rolling pin floated, and the light coin sank. What does that show? → **How heavy a thing is does not decide if it floats**
+  *Parent does:* Let your child put in one thing at a time, push it to the bottom with a finger and let go. Write down what it did, take it out, and go on to the next one. Do each thing twice.  
+  *Parent says:* Put it in softly. Now push it right down to the bottom, and let go. Is it coming back?  
+  *Child mode:* Put one thing in the water, softly. Push it down to the bottom with your finger, and then take your finger away. If it comes back up it floats, and if it stays down there it sinks. Do it once more to be sure, and take it out before you try the next one.
+  - Ask: What did the rolling pin do, and what did the coin do? (good: The rolling pin floated, though it's heavy.; The coin sank, though it's light.)
+  - Note: We push everything under because a light little thing can rest on top of the water without really floating. The rolling pin, ball, bottle cap, apple, ice cube and candle should come back up. The coin, potato, spoon and key should stay down. If the bottle cap fills with water, empty it and put it in again with its flat side down. If you have a nimbu, try that too, but don't promise anything. Some nimbus float and many of them sink, because their peel is thin and has little air in it. Whatever you see is a real result, so write it down.
+  - Check: The heavy rolling pin floated and the light coin sank. What does that tell us? → **You can't tell from how heavy a thing feels if it will float**
 - **s4 (5 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up cuts a piece of potato as small as a fingernail. 2. Your child guesses, then drops it in. 3. Then they guess and test a matchstick.  
-  *Parent says:* The whole potato sank. Now we try a tiny piece. What do you think it will do, and why?  
-  *Child mode:* Say what you think the tiny piece will do. Then drop it in.
-  - Ask: What did the tiny piece of potato do? (good: It sank, like the whole potato.)
-  - Ask: What did the matchstick do? (good: It floated, like the rolling pin.)
-  - Note: Many children think a small piece will float. It sinks. If you compared a spoonful of potato with a spoonful of water, the potato would weigh a little more. Push it down if it rests on the top.
+  *Parent does:* A grown-up cuts a piece of potato as small as a fingernail. Your child guesses first and then drops it in, pushes it under and lets go. Then do the same with a used matchstick.  
+  *Parent says:* The whole potato sank. What will this tiny piece do? And why?  
+  *Child mode:* Ask a grown-up to cut off a piece of potato as small as your fingernail. What do you think it will do in the water, and why? Drop it in, push it under and let go. Then guess again and try the matchstick in the same way.
+  - Ask: What did the tiny piece of potato do, and what did the matchstick do? (good: The potato piece sank, like the whole potato.; The matchstick floated, like the rolling pin.)
+  - Note: Many children are sure that the small piece will float. It sinks, because every piece of potato, big or small, is a little heavier than the same amount of water. If it rests on top, it only needs a push to get it under.
 - **s5 (4 min)**  
-  *Parent does:* 1. Count the right guesses with tally marks. 2. Ask the questions below. 3. Listen before you explain.  
-  *Parent says:* Let us count the right guesses. Which ones surprised you?  
-  *Child mode:* Count your right guesses with tally marks. Which ones surprised you?
-  - Ask: What decides if a thing floats? (good: Not how heavy it is.; Not how big it is.; What it is made of.)
-  - Note: After your child answers, say it plainly. Weight and size do not decide. For a solid lump, what it is made of decides. Imagine equal-sized pieces of wood, water and steel. The wood weighs less than the water, so it floats. The steel weighs more than the water, and so does the potato, so they sink. A steel bowl floats when it sits on the water with its open side up, because the hollow inside is full of air. The bowl and its air together weigh less than the water that would fill the whole space the bowl takes up. A ship floats for the same reason. Push the bowl down so that water pours in, and it sinks.
-  - Think: A steel spoon sinks. What do you think a steel bowl will do? Try it with a small steel katori, set gently on the water with the open side up.
+  *Parent does:* Count the right guesses together with tally marks, and then ask the question below. Let your child answer before you explain anything.  
+  *Parent says:* How many did you get right? And which one surprised you the most?  
+  *Child mode:* Make one line for every guess that was right. When you get to the fifth one, draw it across the other four, so they're easy to count. How many did you get right? Which one surprised you the most?
+  - Ask: So what decides if a thing floats? (good: Not how heavy it feels.; Not how big it is.; What it's made of.)
+  - Note: First let your child say it in their own words. Then you can add the reason. Think of pieces of wood, water and steel that are all the same size. The wood is lighter than the water, so it floats. The steel is much heavier than the water, and the potato is a little heavier, so they sink. A steel katori floats, though it's steel, because it's hollow. The katori and the air in it together are lighter than the water that would fill the same space. Ships float for the same reason.
+  - Think: A steel spoon sinks. What do you think a steel katori will do? Put a small one on the water very gently, with its open side up. Then press one edge down till water runs in.
 ### e2 · The Orange Test: does the peel help an orange float? (20 min)
-- **question:** Does an orange float because of its peel?
-- **predict:** The whole orange floats. Will it still float without its peel? Will the peel float on its own? Why do you think so?
-- **fair test:** We use the same orange and the same bucket of water each time. We push it down and let go each time. We test the peeled orange three times, because it sinks slowly and can be hard to judge.
-- **record:** Fill in the table. You can also draw each one in the water, at the place it ended up, or take a photo of the bowl.
+- **question:** Does an orange need its peel to float?
+- **predict:** What will the orange do with its peel on? What will it do without the peel, and what will the peel do on its own? Why do you think so?
+- **fair test:** We use the same orange and the same water every time, and we push it under and let go in the same way. We try the peeled orange three times, because it goes down slowly and it's easy to make a mistake.
+- **record:** Fill in the table. You can also draw the bowl each time and show where the orange was, at the top or at the bottom.
 - **results table:** What we tested | My guess: float or sink? | What it did
 - **s1 (3 min)**  
-  *Parent does:* 1. Your child puts the whole orange in the water. 2. They push it down and let go.  
-  *Parent says:* Does the whole orange float or sink? Push it down and let go.  
-  *Child mode:* Put the orange in. Push it down. Let go. Float or sink?
-  - Ask: What does the whole orange do? (good: It floats.; It floats low, with only the top showing.)
+  *Parent does:* Let your child put the whole orange into the water, push it under and let go.  
+  *Parent says:* What does it do when you push it under and let go?  
+  *Child mode:* Put the whole orange in the water. Push it under with your hand and let go. Does it float or does it sink?
+  - Ask: What does the whole orange do? (good: It floats.; It floats low, and only the top of it is out of the water.)
 - **s2 (6 min)**  
-  *Parent does:* 1. Your child peels the orange over a plate. 2. They look at the inside of the peel. 3. Ask for a guess and a reason.  
-  *Parent says:* Feel the inside of the peel. It is soft and spongy. Now take a guess, and say why.  
-  *Child mode:* Peel the orange. Feel the soft white inside of the peel.
-  - Ask: Will the peeled orange float? (good: Yes, because it is lighter now.; No, because the peel was helping.)
-  - Note: Children often say it will float better, because it is lighter. Write the guess down.
+  *Parent does:* Let your child peel the orange over a plate and feel the inside of the peel. Ask for a guess and a reason, and write it down.  
+  *Parent says:* Feel the white part inside. What is it like? And what will the orange do now, without its peel?  
+  *Child mode:* Take the orange out and peel it over a plate. Feel the white part on the inside of the peel. Is it hard, or soft like a sponge? Now guess what the orange will do in the water without its peel, and say why you think so.
+  - Ask: Will the peeled orange float? (good: Yes, because it's lighter now.; No, because the peel was helping it.)
+  - Note: Many children say that it will float even better, because it's lighter now. That's a good reason, so write it down and let the water answer.
 - **s3 (6 min)**  
-  *Parent does:* 1. Your child puts the peeled orange in and lets go. 2. Then they put in the pieces of peel. 3. Test the peeled orange three times.  
-  *Parent says:* Put the peeled orange in. Push it down and let go. What happens? Now try the peel.  
-  *Child mode:* Put the peeled orange in. Let go. What happens? Now try the peel.
-  - Ask: What did the peeled orange do? (good: It sank.; It went down slowly.)
-  - Ask: What did the peel do? (good: It floated.)
-  - Note: The peeled orange usually sinks slowly. If it still floats, peel off more of the white layer and try again. The peel floats because it is full of tiny pockets of air.
-  - Check: The whole orange floated, but the peeled orange sank. Why? → **The peel is full of tiny air pockets, which helped it float**
+  *Parent does:* Let your child put the peeled orange in, push it under and let go, three times in all. Then try the pieces of peel.  
+  *Parent says:* Put it in and let go. Where is it going? Now try the peel.  
+  *Child mode:* Put the peeled orange in the water, push it under and let go. Watch it for a while, because it can be slow. Do this three times. Then put the pieces of peel in the water and see what they do.
+  - Ask: What did the peeled orange do, and what did the peel do? (good: The orange went down slowly.; The peel floated.)
+  - Note: Most peeled oranges sink slowly. If yours still floats, pull off more of the white part and try again, because that's where the air is. The peel floats because it's full of tiny gaps with air in them.
+  - Check: The orange floated with its peel on, and sank without it. Why? → **The peel has a lot of air in it, and that helped the orange float**
 - **s4 (5 min)**  
-  *Parent does:* 1. Ask the question below. 2. Wash your hands. Then share a fresh orange and eat it together. Do not eat the orange from the bucket.  
-  *Parent says:* The air in the peel helped the orange float. A life jacket is full of foam, and the foam holds air.  
-  *Child mode:* Wash your hands. Share a fresh orange and eat it. Do not eat the one from the bucket.
-  - Ask: Why does a life jacket help a person float? (good: It is full of air, like the peel.; It is made of light foam.)
-  - Note: An apple has many tiny air spaces between its cells. That is why it floats even without its skin.
-  - Think: An apple floats with or without its skin. Where do you think an apple keeps its air?
+  *Parent does:* Wash your hands, and then share the fresh orange. Don't eat the one that was in the bucket. Ask the question below while you eat.  
+  *Parent says:* The air in the peel helped the orange. Where else have you seen something full of air that helps people float?  
+  *Child mode:* Wash your hands and share the fresh orange with somebody. Don't eat the one that was in the bucket, because the water wasn't clean enough to drink. While you eat, think of a life jacket. How does it help a person float?
+  - Ask: How does a life jacket help a person float? (good: It's full of foam, and the foam has air in it.; It has air in it, like the peel.)
+  - Note: The air in an apple is all through the white part that we eat, in gaps too small to see. That's why it floats with or without its skin.
+  - Think: An apple still floats after you take its skin off. So where do you think an apple keeps its air?
 
 ## Activities
 ### a1 · Heavy in the Hand: line up the kitchen (7 min)
-- **record:** Take a photo of your line, the heaviest first. Or say the order out loud to your grown-up.
+- **record:** Take a photo of your line with the heaviest thing first, or tell somebody the order from the heaviest to the lightest.
 - **s1 (4 min)**  
-  *Parent does:* 1. Give your child two things at a time, one for each hand. 2. They say which is heavier. 3. Swap things around until your child has worked out the order of all five.  
-  *Parent says:* Hold one in each hand. Which one pulls your hand down more?  
-  *Child mode:* Hold one thing in each hand. Which is heavier?
-  - Ask: Which is the heaviest of all? (good: The rolling pin.; The potato.)
-  - Note: A wooden rolling pin and a potato are usually the heaviest. The coin is the lightest. Your child can close their eyes to feel the weight better, if they like.
+  *Parent does:* Give your child two things at a time, one for each hand, and let them say which one is heavier. Keep changing one of the two till they know the order of all five.  
+  *Parent says:* Hold one in each hand. Which one is pulling your hand down more?  
+  *Child mode:* Take two of the things and hold one in each hand, with your arms out. Which one pulls your hand down more? That's the heavier one. Keep it, and try it against another one, till you know which of the five is the heaviest and which is the lightest.
+  - Ask: Which one is the heaviest of all? (good: The rolling pin.; The coin is the lightest.)
+  - Note: The rolling pin is usually the heaviest and the coin is always the lightest. The potato and the apple can come out either way, it depends on how big they are. It's easier to feel the weight with closed eyes.
 - **s2 (3 min)**  
-  *Parent does:* 1. Your child puts the five things in a line, heaviest first. 2. Ask the question below. 3. Leave the line out for the bucket test.  
-  *Parent says:* Now look at your line. Many people think heavy things sink. Keep this line for the bucket test.  
-  *Child mode:* Look at your line. Push the ones you think will sink to one side.
-  - Ask: Which ones will sink? (good: The heavy ones, the rolling pin and the potato.; I am not sure.)
-  - Note: Do not correct the guess. The bucket test will show that weight alone does not decide.
+  *Parent does:* Let your child put the five things in a line, the heaviest first, and then push the ones that they think will sink a little to one side. Leave everything like that for the Bucket Test.  
+  *Parent says:* Here's your line. Now which of these do you think will go to the bottom if we put them in water?  
+  *Child mode:* Put all five in a line, the heaviest first and the lightest last. Now think of a bucket of water. Which ones will go to the bottom? Push those a little to one side, and leave them there till the Bucket Test.
+  - Ask: Which ones do you think will sink, and why? (good: The heavy ones, because heavy things go down.; I'm not sure.)
+  - Note: Don't say if the guess is right. Most people choose the heavy ones, and the Bucket Test will show that it isn't so simple.
 ### a2 · What Floats in the Rice Water? (10 min)
-- **record:** Keep the two piles side by side on the plate and take a photo. Say or write one way they are different.
+- **record:** Keep the two little piles next to each other on the plate and take a photo. Then say or write one thing that's different about them.
 - **s1 (4 min)**  
-  *Parent does:* 1. Your child puts the rice in the bowl of water. 2. They swish it with their hand. 3. Wait a few seconds, then look at the top.  
-  *Parent says:* Swish the rice with your hand. Wait a few seconds. Then look closely at the top of the water.  
-  *Child mode:* Swish the rice in the water. Look at the top.
-  - Ask: What do you see on top? (good: Little flakes.; Some grains.; Dust.)
-  - Note: Floaters are usually husk flakes, dust, broken bits or empty grains. Some rice has very few. That is a result too: it means the rice is clean and full.
+  *Parent does:* Let your child put the rice into the bowl of water, swish it with one hand, and wait for about ten seconds.  
+  *Parent says:* Swish it round with your hand. Now wait, and look at the top of the water.  
+  *Child mode:* Put the rice into the bowl of water and swish it round with your hand. Then take your hand out and wait till you've counted to ten. Look closely at the top of the water. Is there anything there?
+  - Ask: What can you see at the top? (good: Little thin flakes.; One or two grains.; Dust.)
+  - Note: What comes up is mostly husk (the thin dry coat of the rice), dust, broken bits and empty grains. If the rice is very clean there may be almost nothing, and then you can write that down.
 - **s2 (6 min)**  
-  *Parent does:* 1. Your child scoops the floaters onto the plate. 2. They put a few sunken grains beside them. 3. Look closely, with a magnifying glass if you have one.  
-  *Parent says:* Put the floaters next to the grains that sank. Look at them closely.  
-  *Child mode:* Look closely at both piles. How are they different?
-  - Ask: Why do you think these bits floated? (good: They are thin and dry, like paper.; They are empty inside.; They have air in them.)
-  - Note: Farmers use the same idea to check seeds. Full, healthy seeds usually sink in water. Empty or damaged seeds float, because they hold air instead of food.
-  - Check: Some rice bits floated and most grains sank. What does that tell you? → **The floaters are made differently, or hold air**
+  *Parent does:* Let your child scoop the floating bits onto a white plate with the spoon, and put a few grains from the bottom next to them.  
+  *Parent says:* Put them next to each other. What's different about them?  
+  *Child mode:* Scoop up what's floating with a spoon and put it on a white plate. Take a few grains from the bottom and put them next to it. Look at both very closely, with a magnifying glass if you have one. What's different about them?
+  - Ask: Why do you think these bits float? (good: They're thin and dry, like paper.; They're empty inside.; There's air in them.)
+  - Note: Farmers use this to choose seeds. They put the seeds in water, and the full, healthy ones usually go to the bottom. The empty or damaged ones have air where the food should be, so they float and can be taken out.
+  - Check: A few bits of rice floated and most of the grains sank. Why? → **The ones that floated have air in them, or they're thin dry husk**
 ### a3 · Push It Down: feel the water push back (8 min)
-- **problem:** Water pushes up on things put into it. You will push a lemon and a ball down into water, and feel how strong the push is. The push has a name: upthrust.
-- **record:** Tell your grown-up which way the water pushed the ball, and point with your hand. Or draw the ball under the water with an arrow.
+- **problem:** Water pushes up on everything you put in it. How strong is that push? You can feel it in your hands.
+- **record:** Show somebody with your hand which way the water pushed the ball. Or draw the ball under the water, with an arrow for the push.
 - **s1 (3 min)**  
-  *Parent does:* 1. Your child pushes the lemon down to the bottom with one finger. 2. Then they let go. 3. Ask the question below.  
-  *Parent says:* Push the lemon down with one finger. Do you feel anything pushing back? Now let go.  
-  *Child mode:* Push the lemon down. Feel it push back? Let go.
-  - Ask: What did you feel? (good: A small push up.; The lemon pushed back up.)
+  *Parent does:* Let your child press the apple under the water with one finger and hold it there for a moment before letting go.  
+  *Parent says:* Press it down with one finger. Can you feel anything?  
+  *Child mode:* Put the apple in the bucket and press it down with one finger, till it's completely under the water. Hold it there and count to three. Do you feel something pushing against your finger? Now let go and see what the apple does.
+  - Ask: What did you feel? (good: A little push against my finger.; The apple wanted to come up.)
 - **s2 (5 min)**  
-  *Parent does:* 1. Your child pushes the ball down slowly with both hands. 2. They notice that it is hard to push, and feel it jump when they let go. 3. They keep their face back from the splash.  
-  *Parent says:* Push the ball down slowly. Feel the water push back. Now let go.  
-  *Child mode:* Push the ball down slowly with both hands. Then let go and step back.
-  - Ask: Was the ball harder to push down than the lemon? (good: Yes, much harder.; It pushed back hard the whole way down.)
-  - Note: The push of water upwards is called upthrust. When you push a ball under, it takes the place of some water, and the water pushes back. A big ball takes the place of a lot of water, so the push is big. Water pushes up on a coin too, but only a little, so the coin sinks.
+  *Parent does:* Let your child press the ball down slowly with both hands, then let go. The ball can jump out of the water, so they should keep their face back.  
+  *Parent says:* Now the ball. Go slowly. Is it harder than the apple?  
+  *Child mode:* Now take the ball and press it down slowly with both hands, till it's completely under the water. Is it harder to press than the apple was? Keep your face back from the bucket, and let go. What does the ball do?
+  - Ask: Was the ball harder to press down than the apple? (good: Yes, much harder.; I had to push it with both hands.)
+  - Note: The push of the water is called upthrust. It's as strong as the weight of the water that had to move away. An apple is only a little lighter than that much water, so you feel a small push. A ball is full of air and weighs almost nothing, so nearly all of the push is left for your hands to feel. (If your ball is very small, its push is small too. Take a bigger one, or a closed empty plastic box.)
   - Check: Why did the ball jump up when you let go? → **The water pushed it up**
 
 ## Projects
 
 ## Challenges
 ### c1 · Rescue the Coin: make a sinker float (20 min)
-- **problem:** Put a one-rupee coin in a bucket of water, and it sinks. Find a way to make the coin stay at the top of the water while you count to ten.
-- **your turn:** Think of your own way. Test it. Then try to rescue two coins, then three. How many coins can your floater hold?
-- **constraints:** Do not bend, cut or break the coin.; Use only things from home.; The coin must be at the top of the water, not held by your hand.
-- **general:** Tape the coin on top of a piece of thermocol, which floats very high.; Make a flat raft. Tie 6 to 8 wooden ice-cream sticks side by side with rubber bands, and lay the coin on top.
-- **creative:** Tape the coin to a lemon. Does the lemon still float? Test it and see.; Put the coin in a small steel katori and float the katori. A katori floats because the hollow inside is full of air. The katori and its air together weigh less than the water that would fill all the space the katori takes up.
+- **problem:** When you put a one-rupee coin in a bucket of water, it sinks. Find a way to keep it on top of the water while you count slowly to ten.
+- **your turn:** Now think of a way that isn't written here, and try it. Then put two coins on it, and then three. How many can it hold before it goes down?
+- **constraints:** You can't bend, cut or break the coin.; Use only things that you have at home.; The coin has to stay on top of the water, and you can't hold it with your hand.
+- **general:** Tape the coin on top of a piece of thermocol. Thermocol floats so high that the coin stays dry.; Make a raft. Put 6 to 8 wooden ice-cream sticks next to each other, hold them together with rubber bands, and lay the coin on top.
+- **creative:** Tape the coin to an apple. The apple is strong enough to carry it, but will the coin stay on top, or will the apple roll over? Try it and see.; Put the coin in a small steel katori and let the katori float. Most of the space in the katori has air in it, so the katori and the coin together are still lighter than the water that would fill the same space.
 - **s1 (4 min)**  
-  *Parent does:* 1. Drop the coin in to show it sinks. 2. Read the rules together. 3. Ask the question below.  
-  *Parent says:* The coin sinks on its own. Think of the things that floated in the bucket test.  
-  *Child mode:* Look at the things on the table. Pick one that might hold the coin up.
-  - Ask: What could you use? (good: Thermocol, because it floats high.; Wooden sticks, tied together.)
+  *Parent does:* Let your child drop the coin in, to see that it sinks. Read the three rules together before they choose anything.  
+  *Parent says:* On its own the coin goes down. Which things stayed on top in the Bucket Test?  
+  *Child mode:* Drop the coin in the water and watch it sink, then take it out. Now look at the things on the table and remember which ones floated. Pick one that you think could hold the coin up.
+  - Ask: What could you use, and why? (good: Thermocol, because it floats very high.; Some sticks tied together.)
 - **s2 (12 min)**  
-  *Parent does:* 1. Your child chooses a floater and fixes the coin to it. 2. They put it in the water and count to ten. 3. If it sinks, they try another way.  
-  *Parent says:* Try your idea. Count to ten. If it sinks, what could you change?  
-  *Child mode:* Try your idea. Count to ten. Did the coin stay up?
-  - Note: Thermocol always works. A raft of sticks works if you use enough sticks. A rolling pin does not work, because it rolls over. A lemon may or may not hold a coin, so it is a real test. Let your child try more than one way.
+  *Parent does:* Let your child put the coin on the floating thing, or tape it there, and put it in the water. Count to ten together. If it goes down, let them change something and try again.  
+  *Parent says:* Let's count slowly. If it goes down, what could you change?  
+  *Child mode:* Put the coin on top of the thing you chose, or tape it there. Put it in the water, take your hand away and count slowly to ten. Did the coin stay on top? If it didn't, change something and try again.
+  - Note: Thermocol always works. A raft of sticks works if there are enough sticks. A rolling pin won't work, because it rolls over, and an apple may roll over too. Let your child find that out, and let them try more than one way.
 - **s3 (4 min)**  
-  *Parent does:* 1. Ask the questions below. 2. Then try two or three coins.  
-  *Parent says:* Which floater held the coin best?  
-  *Child mode:* Now try two coins, then three. How many can your floater hold?
-  - Ask: Why did the thermocol hold the coin up? (good: Thermocol is mostly air.; It floats very high, so it can hold up the coin as well.)
-  - Note: A ship is hollow and full of air, like the katori. The whole ship with its air weighs less than the water that would fill all the space the ship takes up. That is why a steel ship floats.
-  - Think: A big ship is made of steel, and steel sinks. What do you think holds a ship up?
+  *Parent does:* Add one coin at a time and count them together.  
+  *Parent says:* Which one could hold the most coins?  
+  *Child mode:* Put a second coin on, and then a third. Keep adding coins one by one till it goes down. How many could it hold? If you've tried two ways, which one was better?
+  - Ask: Why can thermocol hold up so many coins? (good: It's nearly all air.; It floats very high, so it can carry something heavy.)
+  - Note: A ship is hollow and has a lot of air inside, like the katori. The whole ship, with the air in it, is lighter than the water that would fill the same space, so it floats.
+  - Think: A big ship is made of steel, and steel sinks. So what do you think is holding the ship up?
 
 ## Worksheets
 ### Float or Sink? (core) (core, 12 questions)
 1. (match) Draw a line from each word to what it means.  
-   **Answer:** Float → stays at the top, and comes back up when pushed under; Sink → goes to the bottom and stays there; Prediction → a guess with a reason, made before a test; Upthrust → the push of water upwards. *Why:* These are the main words in this lesson. A floater comes back up, a sinker stays down, and we guess before we test.
-2. (mcq) In the bucket test, which one floated?  
+   **Answer:** Float → stays at the top, and comes back up when you push it under; Sink → goes to the bottom and stays there; Prediction → a guess with a reason, made before you try it; Upthrust → the upward push of the water. *Why:* A thing that floats comes back up to you and a thing that sinks doesn't. The prediction is what you say before the test, and the upthrust is the push you feel in your hands when you press a ball down.
+2. (mcq) Which of these floated in the Bucket Test?  
    Options: The one-rupee coin / The wooden rolling pin / The steel spoon  
-   **Answer:** The wooden rolling pin. *Why:* The rolling pin floated, though it was the heaviest. Picking the coin may mean thinking light things always float.
-3. (sort) Sort these into float and sink.  
-   **Answer:** a lemon → Float; a metal key → Sink; an ice cube → Float; a raw potato → Sink; a candle → Float; a steel spoon → Sink. *Why:* The lemon, ice and candle float. The key, potato and spoon sink. Metal and potato are heavier than the water that would fill the same space.
-4. (draw) Draw the bucket from the bucket test. Draw the things that floated at the top, and the things that sank at the bottom.  
-   **Answer:** A bucket with the rolling pin, lemon and other floaters at the top, and the coin, spoon and potato on the bottom.. *Why:* A strong drawing puts the heavy rolling pin at the top and the light coin at the bottom, and labels them.
+   **Answer:** The wooden rolling pin. *Why:* The rolling pin floated, though it was the heaviest of the three. If you chose the coin, maybe you were thinking that light things always float. The coin is light, but steel is heavy for its size.
+3. (sort) Which of these float, and which ones sink?  
+   **Answer:** a plastic ball → Float; a metal key → Sink; an ice cube → Float; a raw potato → Sink; a candle → Float; a steel spoon → Sink. *Why:* The ball, the ice cube and the candle are lighter than the same amount of water, so they float. The key, the potato and the spoon are heavier than the same amount of water, so they sink.
+4. (draw) Draw your bucket from the Bucket Test. Show where each thing was at the end.  
+   **Answer:** A bucket with the rolling pin, the ball and the other floating things at the top, and the coin, the spoon, the key and the potato on the bottom.. *Why:* The heavy rolling pin should be at the top in your drawing, and the light coin at the bottom. Write the names next to them.
 5. (truefalse) A small thing always floats.  
-   **Answer:** False. *Why:* False. A coin and a tiny piece of potato are small, and they sink. A small thing floats only if it is made of something lighter than water, like wood.
-6. (write) In the bucket test, the rolling pin felt heavy, yet it floated. Why? Say your answer out loud, and a grown-up writes it down.  
-   **Answer:** Because it is made of wood. Wood is lighter than the water that would fill the same space, so it floats, even when it is a big heavy piece.. *Why:* A strong answer says that weight does not decide, and names the material, wood.
-7. (count) You guess for 10 things in the bucket test. You get 6 right. How many do you get wrong?  
-   **Answer:** 4. *Why:* 10 take away 6 is 4. A wrong guess is useful too: it shows where our first idea did not match what happened.
-8. (label) Label each picture: float or sink.  
-   **Answer:** ['coconut: float', 'coin: sink', 'thermocol: float']. *Why:* The coconut is heavy but floats. Thermocol is mostly air and floats very high. The coin sinks.
-9. (perspective) The first child, aged 8, and her friend the second child, aged 7, see a big wooden log floating in a river.  
-   **Answer:** A strong answer agrees with the second child and gives evidence: the tiny matchstick floated like the big rolling pin, and the tiny potato piece sank like the whole potato. It also says the first child is right that shape can matter for some things, like a steel bowl, which is worth testing.. *Why:* Both children give a reason. The bucket test showed that for a solid lump, the material decides, not the size. Shape and air inside can matter for hollow things, such as a steel bowl or a ship.
-10. (odd) Three of these float. Which one sinks?  
+   **Answer:** False. *Why:* That's not true. A coin is small and it sinks, and so does a tiny piece of potato. A small thing floats only if it's lighter than the same amount of water, like a matchstick.
+6. (write) The rolling pin felt heavy in your hand, but it floated. Why? Say your answer, and somebody can write it down for you.  
+   **Answer:** It's made of wood, and wood is lighter than the same amount of water. So it floats, even when it's a big, heavy piece.. *Why:* A good answer says that it's made of wood. It's even better if you say that wood is lighter than the same amount of water.
+7. (count) You made 10 guesses in the Bucket Test, and 6 of them were right. How many were wrong?  
+   **Answer:** 4. *Why:* 10 take away 6 is 4. The wrong ones are useful too, because they show you what you need to think about again.
+8. (write) A coconut, a coin and a piece of thermocol go into a bucket of water. Which ones float, and which one floats the highest? Why?  
+   **Answer:** The coconut and the thermocol float, and the coin sinks. The thermocol floats the highest, because it's nearly all air.. *Why:* The coconut is heavy, but it's lighter than the same amount of water, so it floats. Thermocol is so light that only a little of it goes under the water. The coin is steel, and it sinks.
+9. (perspective) Zoya is 8 and Kabir is 7. They're looking at a big wooden log floating in a river.  
+   **Answer:** Kabir is right about the log. The tiny matchstick floated like the big rolling pin, and the tiny piece of potato sank like the whole potato. But Zoya noticed the shape, and that's worth testing, because a steel katori floats and a lump of steel doesn't.. *Why:* When a thing is solid, a big piece and a small piece of it do the same. Shape matters when a thing is hollow and can hold air, like a katori or a ship.
+10. (odd) Three of these float and one sinks. Which one sinks?  
    Options: An apple / A wooden matchstick / A glass marble / A plastic bottle cap  
-   **Answer:** 2. *Why:* A glass marble sinks, because glass is heavier than the water that would fill the same space. The other three float.
-11. (mcq) You want to know if a tiny piece of potato floats. What should you do first?  
-   Options: Drop it in and see / Ask a friend / Guess, and say why  
-   **Answer:** Guess, and say why. *Why:* First you guess and give a reason. Then the test shows if you were right. Guessing first helps you notice what surprised you.
-12. (fill) The push of water upwards on anything put into it is called ________.  
-   **Answer:** ['upthrust']. *Why:* Upthrust is what you feel when you push a ball down into water. It is what holds floaters up.
+   **Answer:** 2. *Why:* Glass is heavier than the same amount of water, so the marble sinks. The apple, the matchstick and the bottle cap all float.
+11. (mcq) You want to find out if a tiny piece of potato floats. What do you do first?  
+   Options: Drop it in the water / Ask a friend to do it / Guess what it will do, and say why  
+   **Answer:** Guess what it will do, and say why. *Why:* If you guess first, the test can show you if you were right. If you drop it in first, you won't know what you would have thought, and you may not even notice that it's surprising.
+12. (fill) The upward push that water gives to anything you put in it is called ________.  
+   **Answer:** ['upthrust']. *Why:* It's called upthrust. You can feel it when you press a ball down into a bucket of water.
 ### Air, Upthrust and Good Tests (stretch) (stretch, 11 questions)
-1. (mcq) In the orange test, what happened to the orange after it was peeled?  
-   Options: It usually sank / It floated higher / It broke into pieces  
-   **Answer:** It usually sank. *Why:* The peel is full of tiny air pockets. Without it, the orange is heavier than the water that would fill the same space, so it usually sinks. Picking 'floated higher' means thinking lighter always floats.
-2. (write) Why does a life jacket help a person float? Say your answer out loud, and a grown-up writes it down.  
-   **Answer:** A life jacket is full of foam with air in it. Air is very light. The jacket and the person together weigh less than the water that would fill the same space, so they float.. *Why:* A strong answer links the jacket to the orange peel or to thermocol: things full of air float.
-3. (order) Put the steps of a good test in order.  
-   **Answer:** ['Guess, and say why', 'Put the thing in the water, push it down and let go', 'Write down what happened']. *Why:* We guess first, so the test can show us if our idea was right. Then we test. Then we write it down, so we remember.
-4. (draw) Draw a ball being pushed down into water. Draw an arrow to show which way the water pushes.  
-   **Answer:** A ball under water, with hands on top, and an arrow pointing up from under the ball.. *Why:* A strong drawing shows the arrow pointing up. That push is upthrust.
-5. (perspective) Two cooks are washing rice. Some flakes and grains float to the top.  
-   **Answer:** A strong answer picks a side with a reason, such as 'floaters are often empty, so they have little food in them'. It also says what the other is right about, such as 'some floating grains may be fine, and wasting food is not good'.. *Why:* Both have a point. Floating bits are often husk, dust or empty grains with little food. Some may be whole grains that held a bubble of air. Looking closely before throwing them away is fair to both views.
-6. (truefalse) Water pushes up on a coin, even though the coin sinks.  
-   **Answer:** True. *Why:* True. Water pushes up on everything put into it. The push on a coin is too small to hold up the coin's weight, so it sinks.
-7. (write) Someone says: 'A tiny piece of potato will float, because it is so light.' What test would you show them, and what would they see?  
-   **Answer:** Cut a tiny piece of potato and drop it in water. Push it down and let go. It sinks, just like the whole potato.. *Why:* A strong answer describes a real test and says what happens. It shows that the material, not the size, decides.
-8. (label) Look at the apple cut in half. Label the part that helps it float.  
-   **Answer:** ['the tiny air spaces: they make the apple weigh less']. *Why:* An apple has many tiny air spaces between its cells. Air is very light, so the apple floats.
-9. (mcq) A big wooden block and a small wooden button are dropped into water. What will happen?  
+1. (mcq) What happens to most oranges when you put them in water without their peel?  
+   Options: They sink / They float higher than before / They break into pieces  
+   **Answer:** They sink. *Why:* The peel has a lot of air in it. Without the peel an orange is a little heavier than the same amount of water, so it goes down. If you chose 'float higher', maybe you thought that a lighter thing always floats better.
+2. (write) How does a life jacket help a person float? Say your answer, and somebody can write it down for you.  
+   **Answer:** It's filled with foam, and the foam is full of little bubbles of air. Air weighs very little. So the person and the jacket together are lighter than the same amount of water, and they float.. *Why:* A good answer says that there's air in the jacket. You can compare it with the orange peel or with thermocol.
+3. (order) Put these three steps of a good test in order.  
+   **Answer:** ['Guess, and say why', 'Put the thing in the water, push it under and let go', 'Write down what happened']. *Why:* First you guess, so that the test can show you if you were right. Then you try it. You write it down at the end, so that you don't forget what you saw.
+4. (draw) Draw a ball that's being pressed down into water. Draw an arrow for the water's push.  
+   **Answer:** A ball under the water with hands on top of it, and an arrow under the ball that points up.. *Why:* Your arrow should point up, because the water pushes the ball upwards. That push is the upthrust.
+5. (perspective) Meera aunty is a cook in Chennai, and Fathima is 9. They're washing rice, and a few flakes and grains come up to the top.  
+   **Answer:** You can choose either one if you give a reason. Meera aunty is right that the floating bits are mostly husk and empty grains with very little food in them. Fathima is right that we shouldn't waste food, and a few of the grains may be good ones with an air bubble stuck to them.. *Why:* You can find out by looking closely before you throw them away. Husk is thin and brown, and an empty grain breaks easily when you press it.
+6. (truefalse) Water pushes up on a coin, though the coin sinks.  
+   **Answer:** True. *Why:* That's true. Water pushes up on everything you put in it. The push on the coin is smaller than the coin's weight, so the coin goes down all the same.
+7. (write) Somebody says, "A tiny piece of potato will float, because it's so light." What could you show them?  
+   **Answer:** Cut off a tiny piece of potato and put it in water. Push it under and let go. They'll see it sink, like the whole potato.. *Why:* A good answer tells them what to do and what they'll see. Then they don't have to believe you, they can see it for themselves.
+8. (draw) Draw an apple cut in half. Something inside helps the apple float. Put little dots where you think it is, and write its name.  
+   **Answer:** Half an apple with little dots all over the white part, and the word air.. *Why:* About a quarter of an apple is air, in tiny gaps all through the white part. That makes the apple lighter than the same amount of water. The gaps are too small to see, so the dots show where they are.
+9. (mcq) You drop a big wooden block and a small wooden button into water. What happens?  
    Options: Both float / The block sinks, the button floats / Both sink  
-   **Answer:** Both float. *Why:* Both are made of wood, and wood is lighter than the water that would fill the same space. Big or small, they both float. Picking 'the block sinks' means thinking big things sink.
-10. (count) In the bucket test, 6 things floated and 4 sank. How many things were tested in all?  
-   **Answer:** 10. *Why:* 6 and 4 make 10. Counting floaters and sinkers helps us see that most of the kitchen things floated.
-11. (write) A coconut can float across the sea and grow on a new island. How does floating help the coconut palm? Say your answer out loud, and a grown-up writes it down.  
-   **Answer:** The coconut floats across the sea to a beach far away. There she can grow into a new palm, where no palm grew before.. *Why:* A strong answer says floating carries the seed to new places to grow.
+   **Answer:** Both float. *Why:* Both are made of wood, and wood is lighter than the same amount of water. So both of them float, the big one and the small one.
+10. (count) In the Bucket Test 6 things floated and 4 things sank. How many things did you try?  
+   **Answer:** 10. *Why:* 6 and 4 make 10.
+11. (write) A coconut can float across the sea to another island. How does that help the coconut palm? Say your answer, and somebody can write it down for you.  
+   **Answer:** The sea carries the coconut to a beach far away. There she can grow into a new palm, in a place where there may not have been any.. *Why:* A good answer says that floating takes the seed to a new place. A palm can't walk there herself.
 
 ## Videos
 - **Sink or float?** (SciShow Kids, 6 min) id `eQuW8G2QV_Q`: Shows children guessing first, then testing everyday things in a tub of water. *Check:* Found by search: "Sink or Float?" by SciShow Kids, 5 minutes 51 seconds. A parent may preview it.
@@ -464,108 +555,109 @@ Appooppa dropped the coin in, and it sank. He laughed. "I have lived for seventy
 - **Coconuts and seed dispersal** (Adventures With Eric, 5 min) id `-ThRQo6lOXo`: Shows coconuts floating on the sea and sprouting on a beach. *Check:* Found by search: "300_16 Coconuts and Seed Dispersal 2016 Updated Version" by Adventures With Eric, 4 minutes 52 seconds. A parent may preview it.
 
 ## Quiz
-1. (mcq) What does 'float' mean?  
-   Options: It goes to the bottom and stays there / It melts in the water / It stays at the top and comes back up when pushed under  
-   **Answer:** It stays at the top and comes back up when pushed under. *Why:* A floater stays at the top. Push it under, let go, and it comes back up. Picking 'goes to the bottom' mixes it up with sinking.
+1. (mcq) What do we mean when we say that a thing floats?  
+   Options: It goes to the bottom and stays there / It melts in the water / It stays at the top, and comes back up when you push it under  
+   **Answer:** It stays at the top, and comes back up when you push it under. *Why:* A thing that floats comes back up when you let go of it. If it goes to the bottom and stays there, it sinks.
 2. (mcq) Which of these sinks?  
    Options: A wooden spoon / A plastic bottle cap / A steel spoon  
-   **Answer:** A steel spoon. *Why:* Steel is heavier than the water that would fill the same space, so a steel spoon sinks. Wood and most bottle caps float.
-3. (mcq) You are about to test a cucumber. What is a good prediction?  
-   Options: 'It will float.' / 'It will float, because it feels light.' / 'Let's see.'  
-   **Answer:** 'It will float, because it feels light.'. *Why:* A prediction is a guess with a reason. 'Let's see' is not a guess. 'It will float' has no reason.
-4. (mcq) A heavy rolling pin floated and a light coin sank. What does this show?  
-   Options: Heavy things always sink / Weight alone does not decide if a thing floats / Coins are magic  
-   **Answer:** Weight alone does not decide if a thing floats. *Why:* If heavy things always sank, the rolling pin would have sunk. Weight alone does not decide.
-5. (mcq) A whole coconut is very heavy. In water, it...  
-   Options: floats / sinks / breaks  
-   **Answer:** floats. *Why:* A whole coconut floats, though it is heavy. Coconuts can float across the sea.
-6. (mcq) The whole potato sank. What does a tiny piece of the same potato do?  
-   Options: It floats, because it is small / It sinks, just like the whole potato / It floats halfway  
-   **Answer:** It sinks, just like the whole potato. *Why:* Potato is a little heavier than the water that would fill the same space, so every piece sinks. Picking 'floats' means thinking small things float.
-7. (mcq) A big log of wood and a small twig of the same wood are put in water. What happens?  
-   Options: The log floats, the twig sinks / Both float / Both sink  
-   **Answer:** Both float. *Why:* Both are made of the same wood, so both float. Size does not decide.
-8. (mcq) You push a ball down into a bucket of water. What do you feel?  
-   Options: The water pulling it down / The water pushing it back up / Nothing at all  
-   **Answer:** The water pushing it back up. *Why:* Water pushes up on anything put into it. This push is called upthrust.
-9. (mcq) Why does a whole orange float, when a peeled orange usually sinks?  
-   Options: The peel is heavy / The peel is full of tiny air pockets / The juice floats  
-   **Answer:** The peel is full of tiny air pockets. *Why:* Air is very light. The peel's air pockets mean the whole orange weighs less than a solid ball of that size would. If the peel were heavy, the peeled orange would float better, and it does not.
-10. (mcq) At Hogenakkal on the Kaveri river, people ride in round boats called coracles. Why do coracles float?  
-   Options: They are made of steel / The river is too shallow to sink in / They are made of light, woven bamboo with a waterproof cover, and hold air inside  
-   **Answer:** They are made of light, woven bamboo with a waterproof cover, and hold air inside. *Why:* Coracles are made of woven bamboo with a waterproof cover underneath. Bamboo floats, and the round bowl shape holds air above the water.
-11. (mcq) In the kitchen, which of these floats to the top when you wash rice?  
-   Options: Full, heavy grains / Thin dry husks and empty grains / Small stones  
-   **Answer:** Thin dry husks and empty grains. *Why:* Husks and empty grains are thin and light, or hold air, so they float. Full grains and stones sink.
+   **Answer:** A steel spoon. *Why:* Steel is much heavier than the same amount of water, so the steel spoon goes to the bottom. Wood and most bottle caps are lighter than the same amount of water.
+3. (mcq) You want to test a cucumber. Which one is a good prediction?  
+   Options: "It will float." / "It will float, because I think it has air inside." / "Let's see."  
+   **Answer:** "It will float, because I think it has air inside.". *Why:* A prediction is a guess with a reason, and only the second one has a reason. It may turn out to be wrong, and that's all right.
+4. (mcq) A heavy rolling pin floats and a light coin sinks. What does that show?  
+   Options: Heavy things always sink / You can't tell from how heavy it feels if a thing will float / Coins have magic in them  
+   **Answer:** You can't tell from how heavy it feels if a thing will float. *Why:* If heavy things always sank, the rolling pin would have gone to the bottom. You also have to know how heavy a thing is for its size.
+5. (mcq) A whole coconut is so heavy that you need both hands. What does it do in water?  
+   Options: It floats / It sinks / It breaks  
+   **Answer:** It floats. *Why:* It floats, though it's so heavy. Coconuts can float across the sea for weeks.
+6. (mcq) A whole potato sinks. What does a tiny piece of it do?  
+   Options: It floats, because it's small / It sinks, like the whole potato / It stays in the middle  
+   **Answer:** It sinks, like the whole potato. *Why:* Every piece of potato is a little heavier than the same amount of water, so every piece sinks, even one as small as your fingernail.
+7. (mcq) A big log and a small twig from the same tree fall into a river. What happens?  
+   Options: The log floats and the twig sinks / Both of them float / Both of them sink  
+   **Answer:** Both of them float. *Why:* They're made of the same wood, and it's lighter than the same amount of water. So the big piece and the small piece both float.
+8. (mcq) You press a ball down into a bucket of water. What do you feel?  
+   Options: The water pulling it down / The water pushing it up / Nothing at all  
+   **Answer:** The water pushing it up. *Why:* Water pushes up on everything you put in it. This push is called upthrust.
+9. (mcq) An orange floats with its peel on. Why does it usually sink without the peel?  
+   Options: The peel is very heavy / The peel has a lot of air in it / The juice floats  
+   **Answer:** The peel has a lot of air in it. *Why:* The peel is full of tiny gaps with air in them, and air weighs very little. Without the peel the orange is nearly all juice, and that's a little heavier than the same amount of water.
+10. (mcq) On the Kaveri river people ride in round boats called coracles. Why does a coracle float?  
+   Options: It's made of steel / The river is too shallow for it to sink / It's hollow, with a waterproof cover outside and air inside  
+   **Answer:** It's hollow, with a waterproof cover outside and air inside. *Why:* A coracle is like a big katori made of bamboo. Water can't get in through the cover, so there's air inside, and the whole boat is lighter than the water that would fill the same space.
+11. (mcq) You're washing rice. What comes up to the top?  
+   Options: Full grains of rice / Dry husk and empty grains / Small stones  
+   **Answer:** Dry husk and empty grains. *Why:* Dry husk is light for its size, and an empty grain has air in it. Full grains and stones are heavier than the same amount of water, so they stay at the bottom.
 
 ## Applications
-- Farmers put seeds in water before sowing. Full, healthy seeds usually sink, and empty or damaged seeds float, so they can be taken out.
-- Fishers in Kerala, Odisha and Gujarat tie floats to the top edge of their nets, so the net hangs in the water like a curtain.
-- Life jackets are full of foam with air in it, so they help a person float.
-- Some recycling plants put chopped plastic in water. Some kinds of plastic float and others sink, so they can be sorted.
-- Many cooks check an egg by putting it in water. A fresh egg sinks. A very old egg may float, because air has got inside.
+- Before they sow, many farmers put their seeds in water. The full, healthy seeds usually sink, and the empty or damaged ones float, so they can take those out.
+- People who fish in Kerala, Odisha and Gujarat tie floats along the top edge of their nets, so the net hangs down in the water like a curtain.
+- Life jackets are filled with foam, which has a lot of air in it, and that keeps a person's head above the water.
+- Some recycling plants cut old plastic into small pieces and put it all in water. Some kinds of plastic float and other kinds sink, so they can be separated.
+- Many cooks put an egg in water to see how old it is. A fresh egg sinks. An egg gets more and more air inside while it gets older, so a very old one may float.
 
 ## Spotted around us
-- Round boats made of woven bamboo, carrying people across a river.
-- Houseboats made of wood, floating on the backwaters.
-- Floating islands of plants, soil and roots on a lake, in a picture or a video.
-- Clay Ganesha and Durga idols sinking in water after festivals. Clay is heavier than the water that would fill the same space.
+- A round boat made of bamboo, called a coracle. People cross rivers in it.
+- Wooden houseboats floating on the backwaters in Kerala.
+- Floating islands made of plants, soil and roots on Loktak Lake in Manipur. If you can't go there, look for them in a video.
+- A clay idol of the goddess Lakshmi going down in the water after a festival. Many families do this with clay idols of Ganesha and Durga too. Clay is heavier than the same amount of water, so the idol sinks.
 - Fishing nets on a beach, with a row of floats along the top edge.
-- Husks floating to the top when someone washes rice or dal in a steel vessel.
+- Husk coming up to the top when somebody washes rice or dal.
 
 ## Open questions
-- **When did people first make boats or rafts?** The oldest boat ever found is a dugout canoe about 10,000 years old, found in the Netherlands. But people reached Australia across the sea more than 50,000 years ago, so they must have floated on something much earlier. Those rafts were made of wood or plants that rotted away, so nobody knows what they looked like.
-- **How exactly do phumdis, the floating islands of Loktak Lake, form, and why are they changing?** Scientists know phumdis are mats of plants, roots and soil. But they still study how fast new ones form, and why many have grown thinner or moved since a dam was built on the lake in the 1980s.
+- **When did people first make a boat or a raft?** The oldest boat that anybody has found is about 10,000 years old. It's a tree trunk that was hollowed out, and it was found in the Netherlands. But people came to Australia across the sea more than 50,000 years ago, so they must have floated on something long before that. Wood and plants rot away, so nobody has found those rafts, and we don't know what they looked like.
+- **How do the floating islands of Loktak Lake form, and why are they changing?** They're called phumdis, and we know that they're made of plants, roots and soil. But scientists are still finding out how fast a new one grows. Many of them have become thinner or moved to another place since a dam was built there in the 1980s, and people are still studying why.
+- **How did Archimedes find out his rule about floating?** We still have his book, and in it he shows that the rule has to be true. But he doesn't say what gave him the idea, or if he tried it out with real things in water first. The story about the bath was written down about two hundred years later, so nobody can be sure.
 
 ## Questions to ask kids
-- What on your plate today would float? What would sink? How could you check?
-- Which do you think floats: a cucumber or a carrot? Why?
-- When you have a bath, does a full mug float or sink? What about an empty mug?
-- Why do you think boats are not made of potato?
-- What is something heavy that floats, that you have seen?
+- What's on your plate today that would float? What would sink? How could you check?
+- Which one do you think floats, a cucumber or a carrot? Why do you think so?
+- Does a mug full of water float? And an empty one? Try it the next time you have a bath.
+- Have you ever seen something very heavy floating? What was it?
+- If you have a nimbu at home, guess what it will do in water. Then try two or three of them. Do they all do the same thing?
 
 ## Jokes
-- Why did the coin go to the bottom of the bucket? *It wanted to make a deep impression!*
-- What did the lemon say when it was pushed under the water? *You can't keep a good lemon down!*
-- Why was the potato so calm at the bottom of the bucket? *It had sunk in.*
-- What is a rolling pin's favourite thing to do in water? *Just roll with it!*
-- What did the orange peel say to the orange? *Keep me on, or you will sink!*
-- What did the ice cube say to the spoon? *I'll stay cool on top, you go down and explore.*
-- Why did the coconut never worry about the sea? *She always kept her head above water!*
-- Why does the coin never win a floating race? *It always goes down in the first round!*
+- What did the bucket say to the coin? *"You look a bit down today."*
+- What did the potato say at the bottom of the bucket? *"Wait, let it sink in."*
+- What did the orange say to its peel? *"Please don't leave me. I can't even float without you."*
+- Why does the ice cube never win at hide and seek? *A little bit of it is always sticking out.*
+- Why is the coin so bad at swimming lessons? *It goes straight to the deep end.*
+- How does a coconut go on holiday? *She just drops into the sea and waits.*
+- Why did the rolling pin laugh at the coin? *"You said I was the heavy one!"*
+- What did the water say to the ball? *"Don't push me, or I'll push you back."*
 
 ## Connected maths
-- Here are 10 guesses from a bucket test. Draw a tally mark for each right guess: rolling pin wrong, coin wrong, lemon right, potato right, spoon right, bottle cap right, apple right, key right, ice right, candle wrong. How many were right? How many were wrong? **7 right and 3 wrong.**. Count the tally marks: 7 right. 10 take away 7 is 3 wrong. The wrong guesses were the rolling pin, the coin and the candle. Two of them, the rolling pin and the coin, were the surprises about heavy and light. (queues `math.data.sorting-and-tallies.L2`)
-- Sort these made-up results into two columns, float and sink, and draw a block for each: rolling pin floated, coin sank, lemon floated, potato sank, spoon sank, cap floated, apple floated, key sank, ice floated, candle floated. Which column is taller? What are most of the sinkers made of? **Float has 6 blocks and sink has 4, so float is taller. Most of the sinkers are metal: the coin, the spoon and the key.**. 6 is more than 4. Looking at the sink column shows a pattern: three of the four sinkers are metal. The fourth is the potato. (queues `math.data.sorting-and-tallies.L2`)
-- Made-up numbers: a rolling pin is put on one side of a homemade balance, and coins on the other. It takes 60 coins to balance the rolling pin. Which is heavier, the rolling pin or one coin? In the bucket test, the rolling pin floated and one coin sank. What does that tell you? **The rolling pin is heavier: as heavy as 60 coins. Yet it floated and a coin sank, so weight does not decide floating.**. 60 coins balance one rolling pin, so the rolling pin is much heavier than one coin. If heavy things always sank, the rolling pin would sink first. It did not. (queues `math.weight-capacity.weight.L1`)
-- A grown-up cuts a potato in half. Then she cuts each half in half again. How many pieces are there now? If the whole potato sank, how many of the pieces will sink? What if she cuts each piece in half once more? **4 pieces, and all 4 will sink. Cut again, there are 8 pieces, and all 8 will sink.**. 1 potato makes 2 halves, and 2 halves make 4 quarters. Every piece is still potato, and potato sinks, so every piece sinks. 4 pieces cut in half make 8. (queues `math.addition-subtraction.meaning.L2`)
+- Here are ten guesses from a Bucket Test. Make one tally mark for every right guess. Rolling pin: wrong. Coin: wrong. Ball: right. Potato: right. Spoon: right. Bottle cap: right. Apple: right. Key: right. Ice cube: right. Candle: wrong. How many were right, and how many were wrong? **7 were right and 3 were wrong.**. When you count the tally marks you get 7. There were 10 guesses, and 10 take away 7 is 3. The three wrong ones were the rolling pin, the coin and the candle. (queues `math.data.sorting-and-tallies.L2`)
+- Here's what ten things did in a made-up Bucket Test. The rolling pin, ball, bottle cap, apple, ice cube and candle floated. The coin, potato, spoon and key sank. Make two columns, one for float and one for sink, and draw a block for every thing. Which column is taller? What are most of the things in the sink column made of? **The float column is taller. It has 6 blocks, and the sink column has 4. Most of the things that sank are metal: the coin, the spoon and the key.**. 6 is more than 4. In the sink column three things out of four are made of metal, and the fourth one is the potato. (queues `math.data.sorting-and-tallies.L2`)
+- Somebody puts a rolling pin on one side of a balance and one-rupee coins on the other side. The balance is level when there are 60 coins on it. Which is heavier, the rolling pin or one coin? In water the rolling pin floats and one coin sinks. What does that tell you? **The rolling pin is much heavier. It weighs as much as 60 coins. But it floats and the coin sinks, so being heavy isn't enough to make a thing sink.**. It takes 60 coins to balance one rolling pin, so one coin is much lighter. If heavy things always sank, the rolling pin would have gone to the bottom too, because it's much heavier than the coin. (Your rolling pin may weigh a little more or a little less than 60 coins.) (queues `math.weight-capacity.weight.L1`)
+- A grown-up cuts a potato in half, and then cuts each half in half again. How many pieces are there? The whole potato sank. How many of the pieces will sink? And what if every piece is cut in half once more? **There are 4 pieces, and all 4 will sink. If each one is cut in half once more there are 8, and all 8 will sink.**. One potato gives 2 halves, and 2 halves give 4 pieces. When you cut 4 pieces in half you get 8. Every piece is still potato, and potato is a little heavier than the same amount of water, so every piece sinks. (queues `math.addition-subtraction.meaning.L2`)
 
 ## Song
 Same Water, New Shape (sci.states.L2): Topic-level song for Solids, liquids, gases and particles L2
 
 ## Links
-- [PhET Density simulation](https://phet.colorado.edu/en/simulations/density) · simulation: A free online simulation for the parent to explore with the child. Drop blocks of different materials into water and see which float.
-- [Visvesvaraya Industrial and Technological Museum](https://www.vismuseum.gov.in) · place · Bengaluru: A large science museum with hands-on galleries.
-- Hogenakkal, on the Kaveri river · place · Dharmapuri district, Tamil Nadu: Families can ride in round bamboo coracles and see how they float.
+- [PhET Density simulation](https://phet.colorado.edu/en/simulations/density) · simulation: A free page for a parent and child to use together. You can put blocks of different materials in water and see which ones float.
+- [Visvesvaraya Industrial and Technological Museum](https://www.vismuseum.gov.in) · place · Bengaluru: A big science museum where you can try many things with your own hands.
+- Hogenakkal, on the Kaveri river · place · Dharmapuri district, Tamil Nadu: You can ride in a round bamboo coracle here, and see how it floats.
 
 ## Things to buy
-- [A magnifying glass](https://www.amazon.in/s?k=magnifying+glass+kids) (tool): Used in What Floats in the Rice Water?. About ₹30 to ₹120. A water drop on clear plastic magnifies a little. Used in a2. Get it before What Floats in the Rice Water?.
-- [Wooden ice-cream sticks (a pack)](https://www.amazon.in/s?k=ice+cream+sticks+wooden+pack) (material): Used in Rescue the Coin: make a sinker float. About ₹20 to ₹50 for about 50. Pencils or small twigs can stand in. Used in c1. Get it before Rescue the Coin: make a sinker float.
-- [Whole seeds for sprouting (moong, chana or beans)](https://www.amazon.in/s?k=whole+moong+dal) (material): Used in What Floats in the Rice Water?. Less than ₹20. Use whole seeds from the grocery shop, never split dal. Used in a2. Get it before What Floats in the Rice Water?.
-- [Marbles (a few)](https://www.amazon.in/s?k=glass+marbles+pack) (material): Used in The Bucket Test: guess, then find out what floats. About ₹10 to ₹40. Small round stones or dried chana. Used in e1. Get it before The Bucket Test: guess, then find out what floats.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch. Print the game and the core worksheet before the first session.
+- [A magnifying glass](https://www.amazon.in/s?k=magnifying+glass+kids) (tool): For looking closely at what floats when you wash rice. About ₹30 to ₹120. If you don't have one, a drop of water on clear plastic makes things look a little bigger. Used in a2. Get it before you wash the rice in What Floats in the Rice Water?
+- [Wooden ice-cream sticks (a pack)](https://www.amazon.in/s?k=ice+cream+sticks+wooden+pack) (material): For making a raft in Rescue the Coin. About ₹20 to ₹50 for about 50. You can also use pencils or small twigs. Used in c1. Get them before Rescue the Coin.
+- [Whole seeds for sprouting (moong, chana or beans)](https://www.amazon.in/s?k=whole+moong+dal) (material): If you like, put a handful of whole seeds in water after the rice, and see which ones float. Less than ₹20. Buy whole seeds from the grocery shop and not split dal. Used in a2. Get them before What Floats in the Rice Water?
+- [Marbles (a few)](https://www.amazon.in/s?k=glass+marbles+pack) (material): One more thing to try in the Bucket Test, if you want to. About ₹10 to ₹40. A small round stone works too. Used in e1. Get them before the Bucket Test.
+- [Printed pages for the game cards and the worksheets]() (material): You can print the game cards and the worksheets. A copy shop takes about ₹1 to ₹2 for a page, and plain paper is fine. Used in g1, g2, ws-core, ws-stretch. Print the game and the first worksheet before you start.
 
 ## Warm-up
-- Name one thing that floats. → A lemon, a rolling pin, a coconut, an ice cube, a leaf.
-- Name one thing that sinks. → A coin, a steel spoon, a key, a potato, a stone.
-- Does a heavy thing always sink? → No. A heavy rolling pin or a coconut floats.
-- Does a tiny piece of potato float? → No. It sinks, like the whole potato.
-- What is upthrust? → The push of water upwards on anything put into it.
-- Why does a whole orange float? → Its peel is full of tiny air pockets.
+- Name something that floats. → An apple, a rolling pin, a coconut, an ice cube or a leaf.
+- Name something that sinks. → A coin, a steel spoon, a key, a potato or a stone.
+- Do heavy things always sink? → No. A heavy rolling pin floats, and so does a coconut.
+- Does a tiny piece of potato float? → No. It sinks like the whole potato.
+- What is upthrust? → The upward push that water gives to anything you put in it.
+- Why does an orange with its peel on float? → Because the peel is full of tiny gaps with air in them, and air weighs very little.
 
 ## Plan
-- Start options: intro, a1, e1, story, g1, cards
-- Default order: intro → a1 → e1 → summary → terms → explanations → roots → quiz → story → g1 → a3 → ws-core → e2 → a2 → g2 → agreed → challenging → how_we_found_out → c1 → ws-stretch → videos → big_questions → open_questions
+- Start options: intro, a1, e1, story
+- Default order: intro → a1 → e1 → a3 → e2 → summary → terms → explanations → roots → quiz → story → g1 → ws-core → a2 → g2 → agreed → challenging → how_we_found_out → c1 → ws-stretch → videos → big_questions → open_questions
 - Core: a1, e1, a3, g1, ws-core
 
 ## Sources
@@ -583,3 +675,8 @@ Same Water, New Shape (sci.states.L2): Topic-level song for Solids, liquids, gas
 - Phumdis and Keibul Lamjao National Park, Loktak Lake, Manipur, home of the sangai deer. The Ithai barrage was built in the early 1980s.
 - The Pesse canoe, the Netherlands, about 10,000 years old. People reached Australia by sea more than 50,000 years ago.
 - Anguttara Nikaya 3.65 (Kalama Sutta). Udana 6.4 (Tittha Sutta).
+- Lemons usually float and limes usually sink (Steve Spangler Science, Floating Lemons and Sinking Limes). The Indian nimbu is a thin-peeled lime, so a ball and an apple are used here instead of a lemon.
+- Water striders row with their middle legs: Hu, Chan and Bush, Nature 424 (2003). Their legs are covered with tiny hairs that keep water off: Gao and Jiang, Nature 432 (2004).
+- INS Vikrant: built at Cochin Shipyard, Kochi, 262 metres long, about 45,000 tonnes when fully loaded (Ministry of Defence, Press Information Bureau, 2022).
+- Wood: the solid part is about one and a half times as heavy as water, and dry wood floats because of the air in its hollow cells.
+- Steel is about 7.8 times as heavy as the same volume of water. A one-rupee coin of 3 to 5 grams takes the place of about half a millilitre of water, which is about ten drops.

@@ -660,7 +660,7 @@ SIMS["material-tester"] = {
         wire(-3.2, -0.9, -3.2, -0.6);
         for (const x of [-0.85, 0.85]) evBox(T, [0.3, 0.4, 0.4], 0xc2453a, [x, y - 0.9, 0], scene);
         life4Name(S, `${kind} tester`, [-2.5, y + 1.55, 0]);
-        life4Name(S, "Cell", [-3.2, y + 0.15, 0.5]);
+        life4Name(S, "Battery", [-3.2, y + 0.15, 0.5]);
         life4Name(S, kind === "Bulb" ? "Torch bulb" : "LED lamp", [3.0, y + 1.25, 0]);
         life4Name(S, "Wire", [0.8, y + 1.15, 0]);
         life4Name(S, "Clips", [1.2, y - 1.5, 0]);

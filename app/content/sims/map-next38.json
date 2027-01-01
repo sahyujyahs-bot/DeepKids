@@ -2,8 +2,8 @@
   "sci.electricity.circuits": [
     {
       "id": "cells-bulbs-count",
-      "title": "Cells and bulbs: how bright?",
-      "why": "Add cells, turn one round and add a bulb to see brightness, push and flow change, and two cells facing opposite ways cancel."
+      "title": "Batteries and bulbs: how bright?",
+      "why": "Add batteries, swap the ends of one and add a bulb to see brightness, push and flow change, and see two batteries that push against each other cancel out."
     },
     {
       "id": "wire-crawl",
@@ -22,8 +22,8 @@
     },
     {
       "id": "cell-round-parts",
-      "title": "Turn the cell round: bulb, LED, motor",
-      "why": "Turn the cell round with a bulb, an LED and a motor in the loop: the bulb does not mind, the LED stops, and the motor spins the other way."
+      "title": "Swap the battery's ends: bulb, LED, motor",
+      "why": "Swap the battery's ends with a bulb, an LED and a motor in the loop: the bulb does not mind, the LED stops, and the motor spins the other way."
     }
   ],
   "sci.electricity.current-and-resistance": [
@@ -50,7 +50,7 @@
     {
       "id": "same-all-round",
       "title": "The flow is not used up",
-      "why": "Read three flow meters round a loop, before and after the bulb, and see they agree; the cell gives energy and the bulb gives it out."
+      "why": "Read three flow meters round a loop, before and after the bulb, and see they agree; the battery gives energy and the bulb gives it out."
     },
     {
       "id": "meter-places",

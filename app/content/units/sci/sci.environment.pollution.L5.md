@@ -3,7 +3,11 @@
 
 **Summary.** A phone alarm rings in a room. Three steps away it is useful, and through the wall it is a nuisance to the neighbour. So is the alarm pollution or not? You measure how far a sound travels and what stops it, then use that to meet four kinds of pollution: air, water, soil and noise. You learn how pollutants get into bodies, what the air quality number means, and who pays when a river is used as a drain.
 
-**Intro.** *Cow dung spread on a field helps the crop grow. The same dung washed into a pond can leave the fish short of air. It is the same dung. So what makes something pollution?* Ask your child to answer before you go on. Most of us think of pollution as bad things: smoke, plastic, dirty water. But the dung did not change between the field and the pond. What changed was where it went, how much arrived, and who was there to use it. Keep that puzzle in mind. Today you will test it with sound, the one kind of pollution that leaves nothing behind when it stops.
+**Intro.** *Cow dung spread on a field helps the crop grow. The same dung washed into a pond can leave the fish short of air. It is the same dung. So why is it good in one place and harmful in the other? What makes something pollution?* Ask your child to answer before you go on.  Keep that puzzle in mind. Today you will test it with sound, the one kind of pollution that leaves nothing behind when it stops.
+
+**The big question, asked again at the end.** Cow dung helps a crop grow on a field, but in a pond the same dung can harm the fish. Why? What makes something pollution?
+
+**The idea a true answer holds (only IAm sees this).** Most things are not pollution in themselves. Air, water, soil and living beings can take in and change a certain amount of many things. In a pond, bacteria eat the waste and breathe the oxygen in the water as they work. When too much arrives, they use oxygen faster than the air can put it back, and the fish run short. So a thing becomes a pollutant when more arrives than the place can take in, or when nothing alive can break it down.
 
 ## Learning outcomes
 0. I can say what makes something a pollutant: the amount, the place and who is there to take it in.

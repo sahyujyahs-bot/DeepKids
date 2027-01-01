@@ -172,7 +172,7 @@ SIMS["oersted-wire"] = {
     n37Add(S, new T.CylinderGeometry(4.1, 4.1, 0.1, 48), simMat(T, 0xf3ead6, 0.9), [0, -0.05, 0]);
     n37Line(S, [0, -1.2, 0], [0, 3.3, 0], 0.08, N37_COPPER);
     n37Tag(S, "Wire", [-0.8, 3.1, 0]);
-    n37Tag(S, "Cells", [2.3, 0.75, 2.7]);
+    n37Tag(S, "Batteries", [2.3, 0.75, 2.7]);
     simArrow(S, 0x3d6fd0, 0.06).set(-3.4, 0.1, 1.0, 0, 0, -2.0);
     n37Tag(S, "North", [-3.4, 0.5, -1.4]);
     n37View(S, [0, 6.6, 8.2]);
@@ -204,13 +204,13 @@ SIMS["oersted-wire"] = {
           : wire < 25
             ? "This far out the wire's field is weaker than the Earth's, so the needles stay close to north."
             : flip
-              ? "The cell is flipped, so the ring of needles points the other way round. 'Current' is drawn from + to −, by an old choice."
+              ? "The battery's ends are swapped, so the ring of needles points in the opposite direction. 'Current' is drawn from + to −, by an old choice."
               : "The current makes a field that goes round the wire, so the needles try to make a ring. Nearer the wire the field is stronger.",
       );
     };
     S.slider("Current", [0, 5, 4, 0.5], " A", (v) => ((amps = v), draw()));
     S.slider("How far", [1, 6, 2, 0.5], " cm", (v) => ((cm = v), draw()));
-    S.toggle("Flip cell", false, (on) => ((flip = on), draw()));
+    S.toggle("Swap battery ends", false, (on) => ((flip = on), draw()));
   },
 };
 
@@ -251,7 +251,7 @@ SIMS["nail-electromagnet"] = {
     n37Line(S, [-4.0, 1.9, 0], [X - 0.27, 2.05, 0], 0.035, N37_COPPER);
     n37Line(S, [-4.0, 0.9, 0], [-3.7, 0.5, 0], 0.035, N37_COPPER);
     n37Line(S, [-3.15, 0.5, 0], [X - 0.27, 0.78, 0], 0.035, N37_COPPER);
-    n37Tag(S, "Cells", [-4.3, 2.6, 0]);
+    n37Tag(S, "Batteries", [-4.3, 2.6, 0]);
     n37Tag(S, "Switch", [-3.5, 0.05, 0]);
     n37Tag(S, "Coil", [X + 0.85, 1.35, 0]);
     n37Tag(S, "Compass", [X + 2.0, -1.3, 0]);
@@ -293,21 +293,21 @@ SIMS["nail-electromagnet"] = {
       n37Retag(patchTag, !iron ? "No patches" : lined >= 1 ? "All lined up" : "Arrow = patch");
       S.say(
         !on
-          ? "Switched off, the pins drop. The cells, wire and nail are all still there: the magnet was the moving charge."
+          ? "Switched off, the pins drop. The batteries, wire and nail are all still there: the magnet was the moving charge."
           : !coils
             ? "No turns of wire round the nail, so no magnet. Wind some on."
             : !iron
               ? "A coil on a pencil is a weak magnet. The iron nail's own tiny magnet patches are what make it strong."
               : lined >= 1
-                ? "Every patch in the nail is lined up, so more turns or cells add almost nothing. That is the ceiling."
-                : "More turns or more cells line up more patches in the nail, and more pins hang on. Each arrow stands for a patch of many atoms.",
+                ? "Every patch in the nail is lined up, so more turns or batteries add almost nothing. That is the ceiling."
+                : "More turns or more batteries line up more patches in the nail, and more pins hang on. Each arrow stands for a patch of many atoms.",
       );
     };
     S.slider("Turns", [0, 60, 20, 10], "", (v) => ((coils = v), draw()));
-    S.slider("Cells", [1, 3, 1, 1], "", (v) => ((stack = v), draw()));
+    S.slider("Batteries", [1, 3, 1, 1], "", (v) => ((stack = v), draw()));
     S.toggle("Switch on", true, (v) => ((on = v), draw()));
     S.toggle("Iron nail", true, (v) => ((iron = v), draw()));
-    S.toggle("Flip cells", false, (v) => ((flip = v), draw()));
+    S.toggle("Swap battery ends", false, (v) => ((flip = v), draw()));
   },
 };
 
@@ -339,7 +339,7 @@ SIMS["jumping-foil"] = {
     [-2.4, 2.4].forEach((z) => n37Line(S, [0, -0.9, z], [0, 0.6, z], 0.05, N37_DARK));
     n37Tag(S, "Foil strip", [-1.3, 0.1, 2.5]);
     n37Tag(S, "Field (drawn)", [-1.9, 1.6, 0]);
-    n37Tag(S, "Cells", [-1.6, -1.35, 2.4]);
+    n37Tag(S, "Batteries", [-1.6, -1.35, 2.4]);
     n37View(S, [2.4, 3.6, 6.4]);
     const draw = () => {
       const [cos, sin] = [Math.cos(tilt * DEG), Math.sin(tilt * DEG)],
@@ -387,12 +387,12 @@ SIMS["jumping-foil"] = {
             ? "The magnet is at the end now, so its field runs along the strip, and the push is gone. Only a field across the current pushes."
             : flipCell && flipMagnet
               ? "Both are flipped, and the strip jumps the first way again. The push is across the current and across the field."
-              : "The strip jumps sideways: not towards the magnet, and not along the current. Flip the cells or the magnet and it jumps the other way.",
+              : "The strip jumps sideways: not towards the magnet, and not along the current. Swap the batteries' ends or flip the magnet and it jumps the other way.",
       );
     };
     S.slider("Current", [0, 3, 2, 0.25], " A", (v) => ((amps = v), draw()));
     S.slider("Turn magnet", [0, 90, 0, 5], "°", (v) => ((tilt = v), draw()));
-    S.toggle("Flip cells", false, (v) => ((flipCell = v), draw()));
+    S.toggle("Swap battery ends", false, (v) => ((flipCell = v), draw()));
     S.toggle("Flip magnet", false, (v) => ((flipMagnet = v), draw()));
     S.toggle("2 magnets", false, (v) => ((two = v), draw()));
   },
@@ -430,7 +430,7 @@ SIMS["split-ring-motor"] = {
     });
     n37Cell(S, [0, -1.9, 1.7]);
     n37Tag(S, "Brush", [1.5, -0.7, 1.7]);
-    n37Tag(S, "Cell", [0, -2.4, 1.7]);
+    n37Tag(S, "Battery", [0, -2.4, 1.7]);
     n37View(S, [1.4, 1.4, 10.3]);
     // +1 when the current in side A comes towards the child. With the split ring, side A is fed from whichever brush it
     // is next to, so the current in it swaps as the loop passes upright
@@ -817,7 +817,7 @@ SIMS["faraday-ring"] = {
     n37Disc(S, 0.8, 0xf3f5fa, [3.7, 0.6, 0]);
     n37Line(S, [1.2, 1.2, 0], [3.2, 1.2, 0], 0.035, 0x6fd08c);
     n37Line(S, [1.2, 0, 0], [3.2, 0, 0], 0.035, 0x6fd08c);
-    n37Tag(S, "Cell", [-4.5, 2.1, 0]);
+    n37Tag(S, "Battery", [-4.5, 2.1, 0]);
     n37Tag(S, "Switch", [-3.4, -1.0, 0]);
     n37Tag(S, "Coil 1", [-2.9, 0.6, 0]);
     n37Tag(S, "Iron ring", [CX, CY, 0]);

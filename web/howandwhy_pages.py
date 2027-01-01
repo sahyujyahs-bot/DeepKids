@@ -4,6 +4,7 @@ Each answer is the unit's own written explanation (app/content/seo/howandwhy.jso
 Where the explanation has different views, they are shown side by side. Called by web/build_web.py after unit_pages.build.
 """
 import glob, json, os, shutil
+from PIL import Image
 from unit_pages import ROOT, SITE, QUESTIONS, esc, slug, cut, page, unit_picture
 
 BASE = '/learn/howandwhy/'
@@ -47,18 +48,34 @@ def neighbours(q):
         if r['n'] not in seen: seen.add(r['n']); out.append(r)
     return out[:3]
 
+def card_pictures(e, i, unit, path):
+    """The pictures inside the explanation as (paragraph they follow, figure html, source file, name on the page)"""
+    last, out = len(e.get('more') or []), []
+    for j, pc in enumerate(e.get('pics') or []):
+        img = (unit.get('img') or {}).get(f'expl.{i}.{j}')
+        src = os.path.join(ROOT, 'app', 'content', img['src']) if img else ''
+        if not os.path.isfile(src): continue
+        w, h = Image.open(src).size
+        name = f'{j + 1}' + os.path.splitext(src)[1]
+        credit = f' Picture: {esc(img["credit"])}' if img.get('credit') else ''
+        out.append((min(pc.get('at', last), last), f'<figure class="fig"><img class="hero" src="{path}{name}" alt="{esc(pc.get("art") or pc["caption"])}" width="{w}" height="{h}" loading="lazy">'
+                    f'<figcaption class="note">{esc(pc["caption"])}{credit}</figcaption></figure>', src, name))
+    return out
+
 def question_page(q, unit):
-    e = next(x for x in unit['explanations'] if x['concept'] == q['concept'])
+    i, e = next((i, x) for i, x in enumerate(unit['explanations']) if x['concept'] == q['concept'])
     path = f'{BASE}{q["slug"]}/'
     subj, topic = q['unit'].split('.')[:2]
     uid, title = unit['id'], unit['title']
     desc_text = e['description'].strip()
     lead = (e.get('definition') or '').strip() or sentences_head(desc_text)
-    body = desc_text if e.get('definition') else desc_text[len(lead):].strip()
+    paras = [desc_text if e.get('definition') else desc_text[len(lead):].strip()] + [m if isinstance(m, str) else '' for m in e.get('more') or []]
+    pics = card_pictures(e, i, unit, path)
+    body = ''.join((f'<p>{esc(p)}</p>' if p else '') + ''.join(fig for at, fig, _, _ in pics if at == k) for k, p in enumerate(paras))
     fig, share = picture(q, unit, path)
     b = [f'<p class="crumbs"><a href="/">Home</a> › <a href="/learn/">Learn</a> › <a href="{BASE}">How and why</a> › {esc(q["q"])}</p>',
          f'<header class="chero"><p class="eyebrow">How and why</p><h1>{esc(q["q"])}</h1><p class="lead">{esc(lead)}</p></header>', fig]
-    if body: b.append(f'<section><h2>The longer answer</h2><p>{esc(body)}</p></section>')
+    if body: b.append(f'<section><h2>The longer answer</h2>{body}</section>')
     exs = [x for x in e.get('examples') or [] if x]
     if exs: b.append('<section><h2>Look at it this way</h2><ul class="pts">' + ''.join(f'<li>{esc(x)}</li>' for x in exs[:3]) + '</ul></section>')
     views = e.get('perspectives') or []
@@ -78,11 +95,11 @@ def question_page(q, unit):
     ld = json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'FAQPage', 'name': q['q'], 'url': SITE + path, 'inLanguage': 'en-IN', 'image': share[0],
          'isPartOf': {'@type': 'CollectionPage', 'name': 'How and why', 'url': SITE + BASE},
-         'mainEntity': {'@type': 'Question', 'name': q['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': (lead + ' ' + body).strip(), 'url': SITE + path}}},
+         'mainEntity': {'@type': 'Question', 'name': q['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': ' '.join(p for p in [lead] + paras if p), 'url': SITE + path}}},
         {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': u} for i, (n, u) in enumerate(crumbs)]}]},
         ensure_ascii=False).replace('</', '<\\/')
     cls = f'{q["q"]} (Class {unit["level"]} {"Maths" if subj == "math" else "Science"})'
-    return path, page(cls + (' · DeepKids' if len(cls) <= 49 else ''), cut(lead, 150), path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?open=why:{q["n"]}', share, body_class='mid')
+    return path, page(cls + (' · DeepKids' if len(cls) <= 49 else ''), cut(lead, 150), path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', f'/?open=why:{q["n"]}', share, body_class='mid'), pics
 
 def build(pub):
     """Write web/public/learn/howandwhy/. Returns the page paths, for the sitemap."""
@@ -95,9 +112,10 @@ def build(pub):
         if any(q['unit'] == uid for q in QUESTIONS): units[uid] = json.load(open(f))
     paths = [BASE]
     for q in QUESTIONS:
-        path, doc = question_page(q, units[q['unit']])
+        path, doc, pics = question_page(q, units[q['unit']])
         os.makedirs(os.path.join(pub, path.strip('/')), exist_ok=True)
         open(os.path.join(pub, path.strip('/'), 'index.html'), 'w').write(doc)
+        for _, _, src, name in pics: shutil.copy(src, os.path.join(pub, path.strip('/'), name))
         paths.append(path)
     b = ['<p class="crumbs"><a href="/">Home</a> › <a href="/learn/">Learn</a> › How and why</p>', '<header class="chero"><p class="eyebrow">How and why</p><h1>How and why: the questions children ask</h1>',
          '<p class="lead">Children ask big questions. Here are %d of them, answered plainly. Where scientists or traditions see it differently, you will see the different views side by side, and what nobody knows yet. Each answer leads to the lesson in DeepKids Gurukul that goes deeper.</p></header>' % len(QUESTIONS),

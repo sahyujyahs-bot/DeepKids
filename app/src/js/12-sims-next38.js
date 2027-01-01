@@ -164,7 +164,7 @@ const n38Num = (v, digits = 2) => (+v).toFixed(digits);
 
 // ---------- electricity: cells and bulbs ----------
 SIMS["cells-bulbs-count"] = {
-  title: "Cells and bulbs: how bright?",
+  title: "Batteries and bulbs: how bright?",
   run(S) {
     const { T } = S,
       loop = [
@@ -179,7 +179,7 @@ SIMS["cells-bulbs-count"] = {
       cellX = [-3.2, -1.45, 0.3],
       cells = cellX.map((x) => n38Cell(S, [x, 1.35])),
       bulbs = [n38Bulb(S, [0, -1.35]), n38Bulb(S, [1.7, -1.35])],
-      names = cellX.map((x, i) => life4Name(S, `cell ${i + 1}`, [x, 2.45], 0.6)),
+      names = cellX.map((x, i) => life4Name(S, `battery ${i + 1}`, [x, 2.45], 0.6)),
       plus = cellX.map((x) => S.label("+", [x + 1.1, 1.95, 0], 0.7)),
       minus = cellX.map((x) => S.label("−", [x - 1.0, 0.7, 0], 0.7)),
       bulbNames = [life4Name(S, "bulb", [0, -0.45], 0.6), life4Name(S, "bulb 2", [1.7, -0.45], 0.6)],
@@ -192,7 +192,7 @@ SIMS["cells-bulbs-count"] = {
       flips = [false, false, false],
       phase = 0,
       speed = 0;
-    const turn = S.buttons(cellX.map((_, i) => [`Turn cell ${i + 1}`, () => ((flips[i] = !flips[i]), draw())])),
+    const turn = S.buttons(cellX.map((_, i) => [`Swap ends ${i + 1}`, () => ((flips[i] = !flips[i]), draw())])),
       draw = () => {
         const net = flips.slice(0, n).reduce((a, f) => a + (f ? -1 : 1), 0),
           push = net * 1.5,
@@ -218,11 +218,11 @@ SIMS["cells-bulbs-count"] = {
         amps.userData.set(`${n38Num(amp)} amps of flow`);
         S.say(
           net === 0
-            ? "The cells push against each other, so the push is 0 volts. Nothing flows and the bulb stays dark."
+            ? "The batteries push against each other, so the push is 0 volts. Nothing flows and the bulb stays dark."
             : `${n38Num(Math.abs(push), 1)} volts push ${n38Num(amp)} amps through ${nb === 1 ? "the bulb" : "both bulbs"}. ${level > 2 ? "Too bright: a small bulb could burn out!" : level > 0.9 ? "It glows well." : "It glows dimly."} The dots are a picture of the flow.`,
         );
       };
-    S.slider("Cells in a row", [1, 3, 2, 1], "", (v) => ((n = v), draw()));
+    S.slider("Batteries in a row", [1, 3, 2, 1], "", (v) => ((n = v), draw()));
     S.slider("Bulbs in a row", [1, 2, 1, 1], "", (v) => ((nb = v), draw()));
     S.frame((dt) => {
       if (S.calm) return;
@@ -309,7 +309,7 @@ SIMS["wire-crawl"] = {
       since = on && S.calm ? 8 : 0;
       draw();
     });
-    S.slider("Push of the cells", [1, 3, 1, 1], "", (v) => ((push = v), draw()));
+    S.slider("Push of the batteries", [1, 3, 1, 1], "", (v) => ((push = v), draw()));
     S.frame((dt, t) => {
       if (S.calm) return;
       phase -= dt * speed;
@@ -516,8 +516,8 @@ SIMS["water-rope-loops"] = {
       good = [tag("", -2.1, 2.7), tag("", 2.4, 2.7)],
       bad = [tag("", -2.1, -2.7), tag("", 2.4, -2.7)],
       names = {
-        water: [tag("pump (the cell)", -2.4, 0.3), tag("paddle (the bulb)", 0, -0.55)],
-        rope: [tag("hand wheel (the cell)", -2.4, 0.3), tag("rough block (the bulb)", 0, -0.55)],
+        water: [tag("pump (the battery)", -2.4, 0.3), tag("paddle (the bulb)", 0, -0.55)],
+        rope: [tag("hand wheel (the battery)", -2.4, 0.3), tag("rough block (the bulb)", 0, -0.55)],
       };
     for (let i = 0; i < 4; i++) {
       const a = loop[i],
@@ -736,13 +736,13 @@ SIMS["fork-test-three"] = {
       S.say(
         n === 0
           ? "Every branch is open, so the flow has no way round. Screw a bulb in."
-          : `The flow splits at the fork and joins again: the branch amps add up to the main amps. ${n === 1 ? "One branch takes all of it." : "More branches let more flow leave the cells, so bulb A glows brighter."}`,
+          : `The flow splits at the fork and joins again: the branch amps add up to the main amps. ${n === 1 ? "One branch takes all of it." : "More branches let more flow leave the batteries, so bulb A glows brighter."}`,
       );
     };
     S.toggle("Bulb B screwed in", true, (on) => ((active[0] = on), draw()));
     S.toggle("Bulb C screwed in", true, (on) => ((active[1] = on), draw()));
     S.toggle("Add branch D", false, (on) => ((active[2] = on), draw()));
-    S.slider("Cells in the row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries in the row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
     S.frame((dt) => {
       if (S.calm) return;
       sec.forEach((s) => {
@@ -971,7 +971,7 @@ const N38_CHAINS = [
   {
     name: "Torch",
     steps: [
-      ["Cell: stored", 0x9b6bff],
+      ["Battery: stored", 0x9b6bff],
       ["Wires: electrical", 0xffd23f],
       ["Bulb: changes it", 0xff9f43],
     ],
@@ -980,7 +980,7 @@ const N38_CHAINS = [
       ["Warmth", 0.92, 0xff6b3d],
     ],
     says: [
-      "The cell holds stored energy. Nothing moves yet.",
+      "The battery holds stored energy. Nothing moves yet.",
       "The wires pass it on as electrical energy.",
       "The bulb changes it into two kinds of energy.",
       "A plain bulb gives a little light and a lot of warmth. It all adds up: none is lost.",
@@ -1538,10 +1538,10 @@ SIMS["same-all-round"] = {
       speed = amp;
       flow.draw(walk, phase);
       S.say(
-        `Every meter reads ${n38Num(amp)} amps: the bulb does not use up the flow. The cell gives energy and the bulb passes it out as light and warmth.`,
+        `Every meter reads ${n38Num(amp)} amps: the bulb does not use up the flow. The battery gives energy and the bulb passes it out as light and warmth.`,
       );
     };
-    S.slider("Cells in a row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries in a row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
     S.slider("Bulbs in a row", [1, 2, 1, 1], "", (v) => ((nb = v), draw()));
     S.frame((dt) => {
       if (S.calm) return;
@@ -1627,7 +1627,7 @@ SIMS["meter-places"] = {
         flow.draw(walk, phase);
         S.say(
           vLine
-            ? "The voltmeter is in the line: it almost lets nothing through, so the flow stops and the bulb goes dark. It still reads the cell's push."
+            ? "The voltmeter is in the line: it almost lets nothing through, so the flow stops and the bulb goes dark. It still reads the battery's push."
             : short
               ? "The ammeter lets everything through, so across the bulb it is a shortcut: the bulb goes dark and the flow is huge. A real meter could be damaged."
               : "The ammeter sits in the line and counts the flow. The voltmeter sits across the bulb and reads its push.",
@@ -1641,7 +1641,7 @@ SIMS["meter-places"] = {
       ["Voltmeter across bulb", () => ((vLine = false), draw())],
       ["Voltmeter in line", () => ((vLine = true), draw())],
     ]);
-    S.slider("Cells in a row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries in a row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
     S.frame((dt) => {
       if (S.calm) return;
       phase += dt * speed * 0.3;
@@ -1653,7 +1653,7 @@ SIMS["meter-places"] = {
 
 // ---------- electricity: which way round? ----------
 SIMS["cell-round-parts"] = {
-  title: "Turn the cell round: bulb, LED, motor",
+  title: "Swap the battery's ends: bulb, LED, motor",
   run(S) {
     const { T, scene } = S,
       loop = [
@@ -1746,14 +1746,14 @@ SIMS["cell-round-parts"] = {
       flow.draw(walk, phase);
       S.say(
         part === "bulb"
-          ? "A plain bulb lights just the same either way: the flow only goes the other way round."
+          ? "A plain bulb lights just the same either way: the flow only goes in the opposite direction."
           : part === "led"
             ? ok
               ? "The flow enters the LED by its long leg, so it lights."
               : "The flow arrives the wrong way and the LED lets nothing through, so it stays dark."
             : round
               ? "The flow goes the other way, so the motor spins the other way."
-              : "The flow goes round and the motor spins. Turn the cell round and watch it change.",
+              : "The flow goes round and the motor spins. Swap the battery's ends and watch it change.",
       );
     };
     S.buttons([
@@ -1761,8 +1761,8 @@ SIMS["cell-round-parts"] = {
       ["LED", () => ((part = "led"), draw())],
       ["Motor", () => ((part = "motor"), draw())],
     ]);
-    S.toggle("Cell turned round", false, (on) => ((round = on), draw()));
-    S.slider("Cells in a row", [1, 3, 2, 1], "", (v) => ((pull = v), draw()));
+    S.toggle("Battery's ends swapped", false, (on) => ((round = on), draw()));
+    S.slider("Batteries in a row", [1, 3, 2, 1], "", (v) => ((pull = v), draw()));
     S.frame((dt) => {
       if (S.calm) return;
       phase += dt * speed * 0.3;

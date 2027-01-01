@@ -12857,7 +12857,7 @@ const chemPath = (T, pts) => {
   };
 };
 SIMS["lemon-cell"] = {
-  title: "A cell made from a lemon",
+  title: "A battery made from a lemon",
   run(S) {
     const { T, scene, camera } = S,
       group = new T.Group(),
@@ -24350,7 +24350,7 @@ SIMS["bulb-teams"] = {
         );
       });
       battery.userData.set(
-        (cells === 1 ? "One cell: 1.5 V" : `Battery, ${cells} cells: ${volts} V`) +
+        (cells === 1 ? "One battery: 1.5 V" : `${cells} batteries: ${volts} V`) +
           (numbers ? `, ${whole.toFixed(2)} A` : ""),
       );
       lever.userData.set(on ? "Switch: closed" : "Switch: open");
@@ -24371,7 +24371,7 @@ SIMS["bulb-teams"] = {
               ? `One bulb gets the whole ${volts} V push and glows ${how}.${gone ? " The unscrewed one broke only its own branch." : ""}`
               : `${bulbs} bulbs in a row (series): one path, so they share the ${volts} V push. Less current flows and each glows ${how}. The same current goes through every bulb; none is used up.`;
       S.say(
-        `${said} ${cells === 1 && on && lit ? "One cell pushes half as hard as two. " : ""}${CIRCUIT_DOTS}${S.calm ? " (Dots stand still: less motion.)" : ""}`,
+        `${said} ${cells === 1 && on && lit ? "One battery pushes half as hard as two. " : ""}${CIRCUIT_DOTS}${S.calm ? " (Dots stand still: less motion.)" : ""}`,
       );
     };
     S.slider("Bulbs", [1, 3, 2, 1], "", (v) => {
@@ -24379,7 +24379,7 @@ SIMS["bulb-teams"] = {
       out.fill(false);
       build();
     });
-    S.slider("Cells in the battery", [1, 2, 2, 1], "", (v) => {
+    S.slider("Batteries", [1, 2, 2, 1], "", (v) => {
       cells = v;
       build();
     });
@@ -24500,11 +24500,11 @@ SIMS["ohms-law-bench"] = {
       const cells = volts / 1.5,
         amps = Math.abs(bench.amps[0]),
         watts = amps * amps * coil.ohms;
-      battery.userData.set(cells === 1 ? "One cell: 1.5 V" : `Battery of ${cells} cells: ${volts} V`);
+      battery.userData.set(cells === 1 ? "One battery: 1.5 V" : `${cells} batteries: ${volts} V`);
       draw(amps);
       arrowName.visible = arrows;
       S.say(
-        `${cells === 1 ? "The cell pushes" : `The battery of ${cells} cells pushes`} with ${volts} V; the resistor's thin wire holds the flow back with ${coil.ohms} ohms. The ammeter reads ${amps.toFixed(2)} A: more push gives more flow, more resistance less.${watts > 4 ? " The thin wire glows: charge gives up energy as heat." : ""}${maths ? " Yellow line: the flow for every push. Twice the push, twice the flow (Ohm's law, true for cool metal wires, not for everything)." : ""} ${CIRCUIT_DOTS}${S.calm ? " (Dots stand still: less motion.)" : ""}`,
+        `${cells === 1 ? "The battery pushes" : `The ${cells} batteries push`} with ${volts} V; the resistor's thin wire holds the flow back with ${coil.ohms} ohms. The ammeter reads ${amps.toFixed(2)} A: more push gives more flow, more resistance less.${watts > 4 ? " The thin wire glows: charge gives up energy as heat." : ""}${maths ? " Yellow line: the flow for every push. Twice the push, twice the flow (Ohm's law, true for cool metal wires, not for everything)." : ""} ${CIRCUIT_DOTS}${S.calm ? " (Dots stand still: less motion.)" : ""}`,
       );
     };
     const build = () => {
@@ -27286,7 +27286,7 @@ SIMS["material-tester"] = {
         wire(-3.2, -0.9, -3.2, -0.6);
         for (const x of [-0.85, 0.85]) evBox(T, [0.3, 0.4, 0.4], 0xc2453a, [x, y - 0.9, 0], scene);
         life4Name(S, `${kind} tester`, [-2.5, y + 1.55, 0]);
-        life4Name(S, "Cell", [-3.2, y + 0.15, 0.5]);
+        life4Name(S, "Battery", [-3.2, y + 0.15, 0.5]);
         life4Name(S, kind === "Bulb" ? "Torch bulb" : "LED lamp", [3.0, y + 1.25, 0]);
         life4Name(S, "Wire", [0.8, y + 1.15, 0]);
         life4Name(S, "Clips", [1.2, y - 1.5, 0]);
@@ -40294,7 +40294,7 @@ SIMS["coil-magnet"] = {
     scene.add(new T.ArrowHelper(new T.Vector3(0, 0, -1), new T.Vector3(4.6, 0, 6.9), 1.7, 0xffffff, 0.6, 0.4));
     life4Name(S, "North", [6.3, 0, 6.1], 0.55);
     life4Name(S, "Coil of wire", [0, 0.4, -2.1], 0.55);
-    life4Name(S, "Cell", [0, 1.6, FRONT], 0.55);
+    life4Name(S, "Battery", [0, 1.6, FRONT], 0.55);
     life4Name(S, "Copper wire", [-5, 0.2, 4.7], 0.5);
     life4Name(S, "Yellow arrows: current", [5.4, 0.4, 3.4], 0.45);
     life4Name(S, "Compass needle", [-5.4, 0.4, -3.6], 0.5);
@@ -40360,7 +40360,7 @@ SIMS["coil-magnet"] = {
           : "";
       S.say(
         on && amps
-          ? `${swaps ? "Cell turned round: N and S swapped. " : ""}Current flows round the coil (yellow arrows): a magnet with N and S poles. More turns or current: stronger. Right thumb points to N when fingers curl with the current.${sums}`
+          ? `${swaps ? "Battery's ends swapped: N and S swapped. " : ""}Current flows round the coil (yellow arrows): a magnet with N and S poles. More turns or current: stronger. Right thumb points to N when fingers curl with the current.${sums}`
           : "No current: the coil's field is gone and every needle points north, pulled by the Earth's own field. A coil is a magnet you can switch off.",
       );
     };
@@ -69151,7 +69151,7 @@ SIMS["thin-thick-wire"] = {
       [-1.3, 1.5, -4, 1.5],
       [-4, 1.5, -4, -1.5],
     ].forEach(([a, b, c, d]) => scene.add(simRod(T, [a, b, 0], [c, d, 0], 0.15, copper)));
-    life4Name(S, "Cell", [-2.9, 0, 0.3]);
+    life4Name(S, "Battery", [-2.9, 0, 0.3]);
     life4Name(S, "Thick wire: stays cool", [0, -2.4, 0.3]);
     life4Name(S, "Blue dots = flow", [2.4, 0.2, 0.3]);
     n20Fit(S, 3.9, -2.9, 5.2);
@@ -69174,12 +69174,12 @@ SIMS["thin-thick-wire"] = {
         heat > 0.6
           ? "The same dots go round everywhere. The thin part is a tight squeeze, so it gets hot and glows."
           : heat > 0.1
-            ? "A little warm. Try a thinner wire or more cells to make it glow."
+            ? "A little warm. Try a thinner wire or more batteries to make it glow."
             : "The wire is as thick as the rest, so the dots slip through and it stays cool.",
       );
     };
     S.slider("Thickness", [1, 5, 1, 1], "", (v) => ((size = v), draw()));
-    S.slider("Cells", [1, 3, 2, 1], "", (v) => ((push = v), draw()));
+    S.slider("Batteries", [1, 3, 2, 1], "", (v) => ((push = v), draw()));
     const move = (dt) => {
       at += dt * 0.025 * push;
       for (let i = 0; i < 26; i++) {
@@ -69261,7 +69261,7 @@ SIMS["home-in-parallel"] = {
     };
     names.forEach((n, i) => S.toggle(n, true, (v) => ((on[i] = v), draw())));
     S.toggle("Main", true, (v) => ((main = v), draw()));
-    S.slider("Cells", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
     const move = (dt) => {
       at += dt * 0.12 * cells;
       const xmax = [0, 1, 2].filter(lit).reduce((mx, i) => Math.max(mx, X[i]), -4.6);
@@ -69367,7 +69367,7 @@ SIMS["inside-a-bulb"] = {
     life4Name(S, "Thin wire", [2.4, 1.9, 0.4]);
     life4Name(S, "Tip contact", [-2.8, -1.3, 0.4]);
     life4Name(S, "Side contact", [2.9, -0.3, 0.4]);
-    life4Name(S, "Cell", [0, CY - 0.85, 0.4]);
+    life4Name(S, "Battery", [0, CY - 0.85, 0.4]);
     n20Fit(S, 3.1, -3.3, 3.8);
     let push = 2,
       cut = false,
@@ -69383,11 +69383,11 @@ SIMS["inside-a-bulb"] = {
         cut
           ? "The thin wire is broken, so the loop is open. No dots can go round and the bulb stays dark."
           : push === 0
-            ? "No cell, no push, no glow. The dots wait."
+            ? "No battery, no push, no glow. The dots wait."
             : "Dots go in at the tip, through the thin wire and out at the side. The thin wire is the part that glows.",
       );
     };
-    S.slider("Cells", [0, 3, 2, 1], "", (v) => ((push = v), draw()));
+    S.slider("Batteries", [0, 3, 2, 1], "", (v) => ((push = v), draw()));
     S.toggle("Break the wire", false, (v) => ((cut = v), draw()));
     const move = (dt) => {
       at += dt * 0.03 * push;
@@ -69768,7 +69768,7 @@ SIMS["transistor-switch"] = {
     life4Name(S, "Gate", [0, 1.3, Z]);
     life4Name(S, "Silicon", [0, -0.6, Z + 0.2], 0.5);
     life4Name(S, "Lamp", [1.2, 4.3, Z]);
-    life4Name(S, "Cell", [-1.6, 4.2, Z]);
+    life4Name(S, "Battery", [-1.6, 4.2, Z]);
     life4Name(S, "Red dots = push on the gate", [0, 2.1, Z], 0.5);
     n20Fit(S, 4.6, -1.2, 4.6, 0, 0.3);
     const draw = () => {
@@ -92674,7 +92674,7 @@ SIMS["oersted-wire"] = {
     n37Add(S, new T.CylinderGeometry(4.1, 4.1, 0.1, 48), simMat(T, 0xf3ead6, 0.9), [0, -0.05, 0]);
     n37Line(S, [0, -1.2, 0], [0, 3.3, 0], 0.08, N37_COPPER);
     n37Tag(S, "Wire", [-0.8, 3.1, 0]);
-    n37Tag(S, "Cells", [2.3, 0.75, 2.7]);
+    n37Tag(S, "Batteries", [2.3, 0.75, 2.7]);
     simArrow(S, 0x3d6fd0, 0.06).set(-3.4, 0.1, 1.0, 0, 0, -2.0);
     n37Tag(S, "North", [-3.4, 0.5, -1.4]);
     n37View(S, [0, 6.6, 8.2]);
@@ -92706,13 +92706,13 @@ SIMS["oersted-wire"] = {
           : wire < 25
             ? "This far out the wire's field is weaker than the Earth's, so the needles stay close to north."
             : flip
-              ? "The cell is flipped, so the ring of needles points the other way round. 'Current' is drawn from + to −, by an old choice."
+              ? "The battery's ends are swapped, so the ring of needles points in the opposite direction. 'Current' is drawn from + to −, by an old choice."
               : "The current makes a field that goes round the wire, so the needles try to make a ring. Nearer the wire the field is stronger.",
       );
     };
     S.slider("Current", [0, 5, 4, 0.5], " A", (v) => ((amps = v), draw()));
     S.slider("How far", [1, 6, 2, 0.5], " cm", (v) => ((cm = v), draw()));
-    S.toggle("Flip cell", false, (on) => ((flip = on), draw()));
+    S.toggle("Swap battery ends", false, (on) => ((flip = on), draw()));
   },
 };
 
@@ -92753,7 +92753,7 @@ SIMS["nail-electromagnet"] = {
     n37Line(S, [-4.0, 1.9, 0], [X - 0.27, 2.05, 0], 0.035, N37_COPPER);
     n37Line(S, [-4.0, 0.9, 0], [-3.7, 0.5, 0], 0.035, N37_COPPER);
     n37Line(S, [-3.15, 0.5, 0], [X - 0.27, 0.78, 0], 0.035, N37_COPPER);
-    n37Tag(S, "Cells", [-4.3, 2.6, 0]);
+    n37Tag(S, "Batteries", [-4.3, 2.6, 0]);
     n37Tag(S, "Switch", [-3.5, 0.05, 0]);
     n37Tag(S, "Coil", [X + 0.85, 1.35, 0]);
     n37Tag(S, "Compass", [X + 2.0, -1.3, 0]);
@@ -92795,21 +92795,21 @@ SIMS["nail-electromagnet"] = {
       n37Retag(patchTag, !iron ? "No patches" : lined >= 1 ? "All lined up" : "Arrow = patch");
       S.say(
         !on
-          ? "Switched off, the pins drop. The cells, wire and nail are all still there: the magnet was the moving charge."
+          ? "Switched off, the pins drop. The batteries, wire and nail are all still there: the magnet was the moving charge."
           : !coils
             ? "No turns of wire round the nail, so no magnet. Wind some on."
             : !iron
               ? "A coil on a pencil is a weak magnet. The iron nail's own tiny magnet patches are what make it strong."
               : lined >= 1
-                ? "Every patch in the nail is lined up, so more turns or cells add almost nothing. That is the ceiling."
-                : "More turns or more cells line up more patches in the nail, and more pins hang on. Each arrow stands for a patch of many atoms.",
+                ? "Every patch in the nail is lined up, so more turns or batteries add almost nothing. That is the ceiling."
+                : "More turns or more batteries line up more patches in the nail, and more pins hang on. Each arrow stands for a patch of many atoms.",
       );
     };
     S.slider("Turns", [0, 60, 20, 10], "", (v) => ((coils = v), draw()));
-    S.slider("Cells", [1, 3, 1, 1], "", (v) => ((stack = v), draw()));
+    S.slider("Batteries", [1, 3, 1, 1], "", (v) => ((stack = v), draw()));
     S.toggle("Switch on", true, (v) => ((on = v), draw()));
     S.toggle("Iron nail", true, (v) => ((iron = v), draw()));
-    S.toggle("Flip cells", false, (v) => ((flip = v), draw()));
+    S.toggle("Swap battery ends", false, (v) => ((flip = v), draw()));
   },
 };
 
@@ -92841,7 +92841,7 @@ SIMS["jumping-foil"] = {
     [-2.4, 2.4].forEach((z) => n37Line(S, [0, -0.9, z], [0, 0.6, z], 0.05, N37_DARK));
     n37Tag(S, "Foil strip", [-1.3, 0.1, 2.5]);
     n37Tag(S, "Field (drawn)", [-1.9, 1.6, 0]);
-    n37Tag(S, "Cells", [-1.6, -1.35, 2.4]);
+    n37Tag(S, "Batteries", [-1.6, -1.35, 2.4]);
     n37View(S, [2.4, 3.6, 6.4]);
     const draw = () => {
       const [cos, sin] = [Math.cos(tilt * DEG), Math.sin(tilt * DEG)],
@@ -92889,12 +92889,12 @@ SIMS["jumping-foil"] = {
             ? "The magnet is at the end now, so its field runs along the strip, and the push is gone. Only a field across the current pushes."
             : flipCell && flipMagnet
               ? "Both are flipped, and the strip jumps the first way again. The push is across the current and across the field."
-              : "The strip jumps sideways: not towards the magnet, and not along the current. Flip the cells or the magnet and it jumps the other way.",
+              : "The strip jumps sideways: not towards the magnet, and not along the current. Swap the batteries' ends or flip the magnet and it jumps the other way.",
       );
     };
     S.slider("Current", [0, 3, 2, 0.25], " A", (v) => ((amps = v), draw()));
     S.slider("Turn magnet", [0, 90, 0, 5], "°", (v) => ((tilt = v), draw()));
-    S.toggle("Flip cells", false, (v) => ((flipCell = v), draw()));
+    S.toggle("Swap battery ends", false, (v) => ((flipCell = v), draw()));
     S.toggle("Flip magnet", false, (v) => ((flipMagnet = v), draw()));
     S.toggle("2 magnets", false, (v) => ((two = v), draw()));
   },
@@ -92932,7 +92932,7 @@ SIMS["split-ring-motor"] = {
     });
     n37Cell(S, [0, -1.9, 1.7]);
     n37Tag(S, "Brush", [1.5, -0.7, 1.7]);
-    n37Tag(S, "Cell", [0, -2.4, 1.7]);
+    n37Tag(S, "Battery", [0, -2.4, 1.7]);
     n37View(S, [1.4, 1.4, 10.3]);
     // +1 when the current in side A comes towards the child. With the split ring, side A is fed from whichever brush it
     // is next to, so the current in it swaps as the loop passes upright
@@ -93319,7 +93319,7 @@ SIMS["faraday-ring"] = {
     n37Disc(S, 0.8, 0xf3f5fa, [3.7, 0.6, 0]);
     n37Line(S, [1.2, 1.2, 0], [3.2, 1.2, 0], 0.035, 0x6fd08c);
     n37Line(S, [1.2, 0, 0], [3.2, 0, 0], 0.035, 0x6fd08c);
-    n37Tag(S, "Cell", [-4.5, 2.1, 0]);
+    n37Tag(S, "Battery", [-4.5, 2.1, 0]);
     n37Tag(S, "Switch", [-3.4, -1.0, 0]);
     n37Tag(S, "Coil 1", [-2.9, 0.6, 0]);
     n37Tag(S, "Iron ring", [CX, CY, 0]);
@@ -93986,7 +93986,7 @@ const n38Num = (v, digits = 2) => (+v).toFixed(digits);
 
 // ---------- electricity: cells and bulbs ----------
 SIMS["cells-bulbs-count"] = {
-  title: "Cells and bulbs: how bright?",
+  title: "Batteries and bulbs: how bright?",
   run(S) {
     const { T } = S,
       loop = [
@@ -94001,7 +94001,7 @@ SIMS["cells-bulbs-count"] = {
       cellX = [-3.2, -1.45, 0.3],
       cells = cellX.map((x) => n38Cell(S, [x, 1.35])),
       bulbs = [n38Bulb(S, [0, -1.35]), n38Bulb(S, [1.7, -1.35])],
-      names = cellX.map((x, i) => life4Name(S, `cell ${i + 1}`, [x, 2.45], 0.6)),
+      names = cellX.map((x, i) => life4Name(S, `battery ${i + 1}`, [x, 2.45], 0.6)),
       plus = cellX.map((x) => S.label("+", [x + 1.1, 1.95, 0], 0.7)),
       minus = cellX.map((x) => S.label("−", [x - 1.0, 0.7, 0], 0.7)),
       bulbNames = [life4Name(S, "bulb", [0, -0.45], 0.6), life4Name(S, "bulb 2", [1.7, -0.45], 0.6)],
@@ -94014,7 +94014,7 @@ SIMS["cells-bulbs-count"] = {
       flips = [false, false, false],
       phase = 0,
       speed = 0;
-    const turn = S.buttons(cellX.map((_, i) => [`Turn cell ${i + 1}`, () => ((flips[i] = !flips[i]), draw())])),
+    const turn = S.buttons(cellX.map((_, i) => [`Swap ends ${i + 1}`, () => ((flips[i] = !flips[i]), draw())])),
       draw = () => {
         const net = flips.slice(0, n).reduce((a, f) => a + (f ? -1 : 1), 0),
           push = net * 1.5,
@@ -94040,11 +94040,11 @@ SIMS["cells-bulbs-count"] = {
         amps.userData.set(`${n38Num(amp)} amps of flow`);
         S.say(
           net === 0
-            ? "The cells push against each other, so the push is 0 volts. Nothing flows and the bulb stays dark."
+            ? "The batteries push against each other, so the push is 0 volts. Nothing flows and the bulb stays dark."
             : `${n38Num(Math.abs(push), 1)} volts push ${n38Num(amp)} amps through ${nb === 1 ? "the bulb" : "both bulbs"}. ${level > 2 ? "Too bright: a small bulb could burn out!" : level > 0.9 ? "It glows well." : "It glows dimly."} The dots are a picture of the flow.`,
         );
       };
-    S.slider("Cells in a row", [1, 3, 2, 1], "", (v) => ((n = v), draw()));
+    S.slider("Batteries in a row", [1, 3, 2, 1], "", (v) => ((n = v), draw()));
     S.slider("Bulbs in a row", [1, 2, 1, 1], "", (v) => ((nb = v), draw()));
     S.frame((dt) => {
       if (S.calm) return;
@@ -94131,7 +94131,7 @@ SIMS["wire-crawl"] = {
       since = on && S.calm ? 8 : 0;
       draw();
     });
-    S.slider("Push of the cells", [1, 3, 1, 1], "", (v) => ((push = v), draw()));
+    S.slider("Push of the batteries", [1, 3, 1, 1], "", (v) => ((push = v), draw()));
     S.frame((dt, t) => {
       if (S.calm) return;
       phase -= dt * speed;
@@ -94338,8 +94338,8 @@ SIMS["water-rope-loops"] = {
       good = [tag("", -2.1, 2.7), tag("", 2.4, 2.7)],
       bad = [tag("", -2.1, -2.7), tag("", 2.4, -2.7)],
       names = {
-        water: [tag("pump (the cell)", -2.4, 0.3), tag("paddle (the bulb)", 0, -0.55)],
-        rope: [tag("hand wheel (the cell)", -2.4, 0.3), tag("rough block (the bulb)", 0, -0.55)],
+        water: [tag("pump (the battery)", -2.4, 0.3), tag("paddle (the bulb)", 0, -0.55)],
+        rope: [tag("hand wheel (the battery)", -2.4, 0.3), tag("rough block (the bulb)", 0, -0.55)],
       };
     for (let i = 0; i < 4; i++) {
       const a = loop[i],
@@ -94558,13 +94558,13 @@ SIMS["fork-test-three"] = {
       S.say(
         n === 0
           ? "Every branch is open, so the flow has no way round. Screw a bulb in."
-          : `The flow splits at the fork and joins again: the branch amps add up to the main amps. ${n === 1 ? "One branch takes all of it." : "More branches let more flow leave the cells, so bulb A glows brighter."}`,
+          : `The flow splits at the fork and joins again: the branch amps add up to the main amps. ${n === 1 ? "One branch takes all of it." : "More branches let more flow leave the batteries, so bulb A glows brighter."}`,
       );
     };
     S.toggle("Bulb B screwed in", true, (on) => ((active[0] = on), draw()));
     S.toggle("Bulb C screwed in", true, (on) => ((active[1] = on), draw()));
     S.toggle("Add branch D", false, (on) => ((active[2] = on), draw()));
-    S.slider("Cells in the row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries in the row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
     S.frame((dt) => {
       if (S.calm) return;
       sec.forEach((s) => {
@@ -94793,7 +94793,7 @@ const N38_CHAINS = [
   {
     name: "Torch",
     steps: [
-      ["Cell: stored", 0x9b6bff],
+      ["Battery: stored", 0x9b6bff],
       ["Wires: electrical", 0xffd23f],
       ["Bulb: changes it", 0xff9f43],
     ],
@@ -94802,7 +94802,7 @@ const N38_CHAINS = [
       ["Warmth", 0.92, 0xff6b3d],
     ],
     says: [
-      "The cell holds stored energy. Nothing moves yet.",
+      "The battery holds stored energy. Nothing moves yet.",
       "The wires pass it on as electrical energy.",
       "The bulb changes it into two kinds of energy.",
       "A plain bulb gives a little light and a lot of warmth. It all adds up: none is lost.",
@@ -95360,10 +95360,10 @@ SIMS["same-all-round"] = {
       speed = amp;
       flow.draw(walk, phase);
       S.say(
-        `Every meter reads ${n38Num(amp)} amps: the bulb does not use up the flow. The cell gives energy and the bulb passes it out as light and warmth.`,
+        `Every meter reads ${n38Num(amp)} amps: the bulb does not use up the flow. The battery gives energy and the bulb passes it out as light and warmth.`,
       );
     };
-    S.slider("Cells in a row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries in a row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
     S.slider("Bulbs in a row", [1, 2, 1, 1], "", (v) => ((nb = v), draw()));
     S.frame((dt) => {
       if (S.calm) return;
@@ -95449,7 +95449,7 @@ SIMS["meter-places"] = {
         flow.draw(walk, phase);
         S.say(
           vLine
-            ? "The voltmeter is in the line: it almost lets nothing through, so the flow stops and the bulb goes dark. It still reads the cell's push."
+            ? "The voltmeter is in the line: it almost lets nothing through, so the flow stops and the bulb goes dark. It still reads the battery's push."
             : short
               ? "The ammeter lets everything through, so across the bulb it is a shortcut: the bulb goes dark and the flow is huge. A real meter could be damaged."
               : "The ammeter sits in the line and counts the flow. The voltmeter sits across the bulb and reads its push.",
@@ -95463,7 +95463,7 @@ SIMS["meter-places"] = {
       ["Voltmeter across bulb", () => ((vLine = false), draw())],
       ["Voltmeter in line", () => ((vLine = true), draw())],
     ]);
-    S.slider("Cells in a row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries in a row", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
     S.frame((dt) => {
       if (S.calm) return;
       phase += dt * speed * 0.3;
@@ -95475,7 +95475,7 @@ SIMS["meter-places"] = {
 
 // ---------- electricity: which way round? ----------
 SIMS["cell-round-parts"] = {
-  title: "Turn the cell round: bulb, LED, motor",
+  title: "Swap the battery's ends: bulb, LED, motor",
   run(S) {
     const { T, scene } = S,
       loop = [
@@ -95568,14 +95568,14 @@ SIMS["cell-round-parts"] = {
       flow.draw(walk, phase);
       S.say(
         part === "bulb"
-          ? "A plain bulb lights just the same either way: the flow only goes the other way round."
+          ? "A plain bulb lights just the same either way: the flow only goes in the opposite direction."
           : part === "led"
             ? ok
               ? "The flow enters the LED by its long leg, so it lights."
               : "The flow arrives the wrong way and the LED lets nothing through, so it stays dark."
             : round
               ? "The flow goes the other way, so the motor spins the other way."
-              : "The flow goes round and the motor spins. Turn the cell round and watch it change.",
+              : "The flow goes round and the motor spins. Swap the battery's ends and watch it change.",
       );
     };
     S.buttons([
@@ -95583,8 +95583,8 @@ SIMS["cell-round-parts"] = {
       ["LED", () => ((part = "led"), draw())],
       ["Motor", () => ((part = "motor"), draw())],
     ]);
-    S.toggle("Cell turned round", false, (on) => ((round = on), draw()));
-    S.slider("Cells in a row", [1, 3, 2, 1], "", (v) => ((pull = v), draw()));
+    S.toggle("Battery's ends swapped", false, (on) => ((round = on), draw()));
+    S.slider("Batteries in a row", [1, 3, 2, 1], "", (v) => ((pull = v), draw()));
     S.frame((dt) => {
       if (S.calm) return;
       phase += dt * speed * 0.3;
@@ -102688,7 +102688,7 @@ SIMS["split-water"] = {
       cellsOn(cells);
       S.say(
         rate === 0
-          ? "Too weak: the battery cannot break water apart. Add cells. Never the wall socket."
+          ? "Too weak: the battery cannot break water apart. Add batteries. Never the wall socket."
           : `Hydrogen bubbles at the minus wire, twice as many as oxygen at the plus wire. ${salt < 0.5 ? "Add salt: plain water carries little current." : "Salt helps the current."}`,
       );
     };
@@ -102707,7 +102707,7 @@ SIMS["split-water"] = {
       });
       water.forEach((g, i) => (g.rotation.z = i * 1.3 + (S.calm ? 0 : time * 0.6)));
     });
-    S.slider("Battery cells", [0, 4, 3, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries", [0, 4, 3, 1], "", (v) => ((cells = v), draw()));
     S.slider("Salt spoons", [0, 3, 1, 0.5], "", (v) => ((salt = v), draw()));
   },
 };
@@ -102990,7 +102990,7 @@ SIMS["salt-and-electricity"] = {
         },
       ]),
     );
-    S.slider("Battery cells", [0, 4, 2, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries", [0, 4, 2, 1], "", (v) => ((cells = v), draw()));
   },
 };
 
@@ -109798,7 +109798,7 @@ SIMS["station-to-fan"] = {
       torch.material.color.set(cut ? 0xfff2a0 : 0x3a3f47);
       S.say(
         cut
-          ? "Power cut! The path is broken, so the fan and bulb stop. The torch and wall clock keep going: they carry their own cells."
+          ? "Power cut! The path is broken, so the fan and bulb stop. The torch and wall clock keep going: they carry their own batteries."
           : `Step ${at + 1} of ${STOPS.length}: ${STOPS[at][1]}${at === STOPS.length - 1 ? " The dot shows the path only: the wire is already full of charges, and the push passes along them." : ""}`,
       );
     };
@@ -118698,7 +118698,7 @@ SIMS["switch-build"] = {
     ]);
     const bench = circuitDraw(S, parts);
     bench.arrows(S.calm);
-    life4Name(S, "Cell", [0, 0.1, 2.2], 0.7);
+    life4Name(S, "Battery", [0, 0.1, 2.2], 0.7);
     life4Name(S, "Bulb", [1.1, 1.7, -1], 0.7);
     life4Name(S, "Moving clip", [-0.6, 1.0, -1], 0.6);
     life4Name(S, "Card: no current", [-0.6, 0.1, -0.2], 0.55);
@@ -118750,7 +118750,7 @@ SIMS["two-switches-one-bulb"] = {
       ready = false;
     switchBench(S, 5.6, 4.6, [0, 6.2, 6], 1.7);
     const home = S.orbit.target.clone();
-    life4Name(S, "Cell", [0, 0.1, 2.2], 0.7);
+    life4Name(S, "Battery", [0, 0.1, 2.2], 0.7);
     switchNames(S, [2.35, 0.4, 0.2], [-2.35, 0.4, 0.2], [-2.35, 0.9, 1.0]);
     const bar = (a, b, x0, x1, z, k) => ({
       kind: "switch",
@@ -118970,7 +118970,7 @@ SIMS["staircase-switches"] = {
     bench.arrows(S.calm);
     life4Name(S, "Downstairs switch", [-1.9, 0.1, 1.3], 0.6);
     life4Name(S, "Upstairs switch", [1.9, 0.1, 1.3], 0.6);
-    life4Name(S, "Cell", [1.7, 0.6, -1.9], 0.6);
+    life4Name(S, "Battery", [1.7, 0.6, -1.9], 0.6);
     switchNames(S, [-2.5, 0.4, -0.9], [2.5, 0.4, -0.9], [0, 1.0, 1.7]);
     life4Name(S, "Path A", [0, 0.5, -0.8], 0.6);
     life4Name(S, "Path B", [0, 0.5, 0.8], 0.6);
@@ -119087,7 +119087,7 @@ const CIRCUIT_FAULTS = [
   "A gap in a wire",
   "The bulb is unscrewed",
   "Only one wire",
-  "The cell is turned round",
+  "The battery's ends are swapped",
   "Wavy wires",
 ];
 
@@ -119098,7 +119098,7 @@ SIMS["circuit-faults"] = {
     let bench = null,
       fault = 0;
     switchBench(S, 5.6, 4.6, [0, 7.6, 7.2], 2.5);
-    life4Name(S, "Cell", [0, 0.1, 2.2], 0.7);
+    life4Name(S, "Battery", [0, 0.1, 2.2], 0.7);
     life4Name(S, "Bulb", [0, 1.7, -1.2], 0.7);
     const gapName = life4Name(S, "Gap", [-1.7, 0.9, 0.55], 0.7);
     switchNames(S, [2.2, 0.4, 0.2], [-2.3, 0.4, -0.5], [-2.3, 0.9, 0.9]);
@@ -119188,11 +119188,11 @@ SIMS["circuit-faults"] = {
       board.done();
       S.say(
         [
-          "Charge goes out of one end of the cell, through the bulb and back to the other end. The ring has no gaps, so the bulb lights.",
+          "Charge goes out of one end of the battery, through the bulb and back to the other end. The ring has no gaps, so the bulb lights.",
           "One wire has a gap, so charge cannot get all the way round. The bulb stays dark. The gap can be anywhere.",
           "The bulb is out of its holder, so the ring is open there. Screw it in and it lights.",
-          "A bulb needs a wire to each end of the cell. One wire gives no way back, so it stays dark.",
-          "The bulb still lights: only the ring matters, not which way the cell faces. The dots now go the other way round.",
+          "A bulb needs a wire to each end of the battery. One wire gives no way back, so it stays dark.",
+          "The bulb still lights: only the ring matters, not which end of the battery is where. The dots now go round in the opposite direction.",
           "The wires wave but still make one ring, so the bulb is as bright as before. The shape of the wire does not matter.",
         ][fault] + (fault ? "" : " The dots are drawn far too big and fast."),
       );
@@ -119249,8 +119249,8 @@ SIMS["short-circuit-fuse"] = {
       ready = false;
     switchBench(S, 5.6, 4.6);
     life4Name(S, "Bulb", [0, 0.1, 0.25], 0.6);
-    life4Name(S, "Cell", [-0.5, 0.45, 1.5], 0.6);
-    life4Name(S, "Cell", [0.5, 0.45, 1.5], 0.6);
+    life4Name(S, "Battery", [-0.5, 0.45, 1.5], 0.6);
+    life4Name(S, "Battery", [0.5, 0.45, 1.5], 0.6);
     switchNames(S, [2.35, 0.4, 0.4], [-2.35, 0.4, 0.4], [-2.35, 0.9, 1.0]);
     const hotName = life4Name(S, "Orange glow: hot", [0, 1.2, -1.8], 0.6);
     [
@@ -119344,7 +119344,7 @@ SIMS["short-circuit-fuse"] = {
         lit = switchLit(bench, parts);
       names.fuse.userData.set(blown && fused ? "Fuse: melted" : fused ? "Fuse" : "Plain wire");
       names.cut.userData.set(shorted ? "Short-cut: closed" : "Short-cut: open");
-      names.amps.userData.set(numbers ? `Battery: ${now.toFixed(2)} A` : "Battery: 2 cells");
+      names.amps.userData.set(numbers ? `Battery: ${now.toFixed(2)} A` : "2 batteries");
       const heat = fused && blown ? 0 : Math.min(1, (whole * whole) / 100);
       hotName.visible = heat > 0.3;
       hotCell.forEach((sp, i) => {
@@ -119357,7 +119357,7 @@ SIMS["short-circuit-fuse"] = {
           : blown && fused
             ? `The short-cut let a huge current rush round, and the thin fuse wire melted. The loop is cut and all stays safe. Open the short-cut and fit a new fuse.`
             : shorted
-              ? `The short-cut holds nothing back, so a huge current rushes round and the bulb goes dark. Without a fuse the wires get hot and could start a fire. Never short-circuit a real cell.`
+              ? `The short-cut holds nothing back, so a huge current rushes round and the bulb goes dark. Without a fuse the wires get hot and could start a fire. Never short-circuit a real battery.`
               : `The bulb holds the charge back, so only a small current flows and the bulb is ${lit ? "lit" : "dark"}. A fuse is a thin wire that melts if too much current comes. ${SWITCH_MAINS}`,
       );
     };
@@ -119545,7 +119545,7 @@ SIMS["capacitor-flash"] = {
       [-2, 1.95],
       [0, 1.95],
     ]);
-    life4Name(S, "Cell", [-3.0, 0.1, 1.2], 0.5);
+    life4Name(S, "Battery", [-3.0, 0.1, 1.2], 0.5);
     life4Name(S, "Thin wire", [-3.1, 0.1, 0.2], 0.5);
     life4Name(S, "Charge switch", [-3.4, 0.1, -0.8], 0.5);
     life4Name(S, "Bulb", [3.0, 0.1, 0.8], 0.5);
@@ -119604,7 +119604,7 @@ SIMS["capacitor-flash"] = {
         d.geometry.attributes.position.needsUpdate = true;
       });
       names.mode.userData.set(
-        mode === "charge" ? "Cell joined: charging" : mode === "flash" ? "Bulb joined: flashing" : "Nothing joined",
+        mode === "charge" ? "Battery joined: charging" : mode === "flash" ? "Bulb joined: flashing" : "Nothing joined",
       );
       board.sp.visible = shown;
       const g = board.g,
@@ -119642,7 +119642,7 @@ SIMS["capacitor-flash"] = {
       update();
       S.say(
         m === "charge"
-          ? "The cell pushes electrons onto the bottom plate (blue −) and pulls them off the top (red +). The thin wire makes this slow."
+          ? "The battery pushes electrons onto the bottom plate (blue −) and pulls them off the top (red +). The thin wire makes this slow."
           : m === "flash"
             ? "The charge rushes through the bulb in a flash, much faster than it came in, and fades as the plates empty. Never open a camera flash: it can hurt you."
             : "Nothing is joined, but the plates keep their charge: extra electrons below (blue −), as many missing above (red +).",
@@ -120555,7 +120555,7 @@ const w2Sign = (T, text, colour) =>
 
 // ---------- electricity: one cell, one wire, one bulb ----------
 SIMS["one-cell-one-wire"] = {
-  title: "One cell, one wire, one bulb",
+  title: "One battery, one wire, one bulb",
   run(S) {
     const { T, scene, camera } = S,
       metal = simMat(T, 0xc9ccd4, 0.35, { metalness: 0.5 }),
@@ -120712,14 +120712,14 @@ SIMS["one-cell-one-wire"] = {
             ? "The loop is complete: charge dots flow through the thin wire and the bulb glows. Follow the dots round."
             : touch === "none" && end !== "none"
               ? "The bulb is lifted off, so there is a gap and no flow. The bulb is dark."
-              : "Dark: only one metal part touches the cell, so the loop is not complete. Where must the wire go?",
+              : "Dark: only one metal part touches the battery, so the loop is not complete. Where must the wire go?",
       );
     };
     S.buttons(
       [
         ["To the tip", "tip"],
         ["To the side", "side"],
-        ["To the cell top", "top"],
+        ["To the battery top", "top"],
         ["Loose", "none"],
       ].map(([name, to]) => [name, () => ((end = to), draw())]),
     );
@@ -120818,7 +120818,7 @@ SIMS["one-way-gate"] = {
     const place = () => {
       for (const c of carriers) c.mesh.position.set(c.side * (gap + c.f * (2.9 - gap)), c.y, c.z * 1.1);
     };
-    S.slider("Push of the cell", [-3, 3, 2.6, 0.1], " V", (x) => {
+    S.slider("Push of the battery", [-3, 3, 2.6, 0.1], " V", (x) => {
       push = x;
       // the empty band at the junction: thin when the cell pushes the gate's way, wide when the cell is turned round
       gap = push >= 0 ? Math.max(0.1, 0.4 - 0.17 * push) : 0.4 + 0.33 * -push;
@@ -120831,16 +120831,16 @@ SIMS["one-way-gate"] = {
       cell.visible = push !== 0;
       place();
       panel.set([
-        push > 0 ? "Cell: + end to the p side" : push < 0 ? "Cell turned round" : "No cell",
+        push > 0 ? "Battery: + end to the p side" : push < 0 ? "Battery's ends swapped" : "No battery",
         flowing ? "Current flows: light!" : "No current",
       ]);
       S.say(
         flowing
           ? "Electrons (blue balls) and holes (white rings) meet at the junction and give out light. A hole is a missing electron."
           : push > 0
-            ? "The cell pushes the right way, but not hard enough yet. A red LED needs nearly 2 volts."
+            ? "The battery pushes the right way, but not hard enough yet. A red LED needs nearly 2 volts."
             : push < 0
-              ? "The cell is turned round: the empty band grows and nothing crosses. J. C. Bose in Kolkata used such a gate over 100 years ago."
+              ? "The battery's ends are swapped: the empty band grows and nothing crosses. J. C. Bose in Kolkata used such a gate over 100 years ago."
               : "The n side has spare electrons, the p side has holes. The balls and rings are a model: nobody sees them like this.",
       );
     });
