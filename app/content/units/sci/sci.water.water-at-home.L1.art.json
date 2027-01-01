@@ -454,6 +454,17 @@
   "drawn": true,
   "ar": 1.333
  },
+ "spot.5": {
+  "src": "media/img/sci.water.water-at-home.L1/spot.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.405,
+  "crop": [
+   0.0,
+   0.0,
+   0.9655,
+   0.9156
+  ]
+ },
  "spot.6": {
   "src": "media/img/sci.water.water-at-home.L1/spot.6.webp",
   "drawn": true,

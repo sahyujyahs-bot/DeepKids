@@ -243,6 +243,22 @@
    0.9683
   ]
  },
+ "spot.0": {
+  "src": "media/img/sci.sound.sound-moves.L2/spot.0.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.366,
+  "crop": [
+   0.0614,
+   0.0844,
+   0.9386,
+   0.9156
+  ]
+ },
+ "spot.3": {
+  "src": "media/img/sci.sound.sound-moves.L2/spot.3.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
+ },
  "story.0": {
   "src": "media/img/sci.sound.sound-moves.L2/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
