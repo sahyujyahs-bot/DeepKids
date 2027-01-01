@@ -242,6 +242,9 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
         if x['youtube'] not in {y.get('youtube') for y in kv + u['videos']}: kv.append(x)
     if kv: u['khan'] = [{"title": x['title'], "channel": x['channel'], "youtube": x['youtube'], "mins": x['mins'], "why": x['matches'] + (" Pitched older: best watched together." if x['pitch'].startswith('older') else "")} for x in kv]
     # the full unit is its own file (app/units/<id>.json, loaded when opened); data.json keeps a small index entry
+    # our own working records never go to families
+    u.pop('playtest', None)
+    for x in u.get('explanations', []): x.pop('one_view', None)
     os.makedirs(os.path.join(APP, 'units'), exist_ok=True)
     json.dump(u, open(os.path.join(APP, 'units', u['id'] + '.json'), 'w'), ensure_ascii=False, separators=(",", ":"))
     TRIVIA_Q[u['id']] = trivia_questions(u)
