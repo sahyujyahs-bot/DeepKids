@@ -1,0 +1,83 @@
+{
+  "sci.magnets.electromagnets": [
+    {
+      "id": "oersted-wire",
+      "title": "A current turns the compasses",
+      "why": "Switch a current through a wire, reverse it, and move the compasses nearer and farther to see the field that goes round the wire."
+    },
+    {
+      "id": "nail-electromagnet",
+      "title": "A nail, a coil and some pins",
+      "why": "Add turns and cells, swap the nail for a pencil, and switch off, to see what makes an electromagnet strong and where its strength stops growing."
+    },
+    {
+      "id": "jumping-foil",
+      "title": "The foil that jumps sideways",
+      "why": "Send a current through a loose foil strip over a magnet and see it pushed sideways, then flip the cells, the magnet or both."
+    },
+    {
+      "id": "split-ring-motor",
+      "title": "A loop that keeps turning: the motor",
+      "why": "Watch the pushes on a loop of wire between two magnets, and see why the current must swap every half turn for a motor to keep turning."
+    },
+    {
+      "id": "two-wires-push-pull",
+      "title": "Two wires that push and pull",
+      "why": "Run currents the same way or opposite ways in two hanging wires and see them pull together or push apart."
+    },
+    {
+      "id": "speaker-cone",
+      "title": "How a loudspeaker shakes the air",
+      "why": "Change the current in a coil that sits in a magnet and see the cone move out and in and push the air."
+    }
+  ],
+  "sci.magnets.electricity-from-magnets": [
+    {
+      "id": "loop-generator",
+      "title": "Turn a loop, make a current",
+      "why": "Turn a loop between two magnets, watch the push go one way and then the other, and join a lamp to feel the push-back."
+    },
+    {
+      "id": "magnet-slow-fall",
+      "title": "The magnet that falls slowly",
+      "why": "Drop the same magnet down a plastic pipe and a copper pipe and see swirling currents in the copper slow it down."
+    },
+    {
+      "id": "faraday-ring",
+      "title": "Two coils on an iron ring",
+      "why": "Switch one coil on and off and see the meter on the other coil kick only while the field is changing, the idea inside the grey box on the pole."
+    },
+    {
+      "id": "two-motors-one-wire",
+      "title": "One motor turns another",
+      "why": "Turn one toy motor to make a second one spin, then hold the second still and see why the first gets harder to turn."
+    },
+    {
+      "id": "turbine-to-lamp",
+      "title": "From the turbine to the lamps",
+      "why": "Switch lamps on in a house and see the power station need more push, whether it runs on water, wind or coal."
+    },
+    {
+      "id": "spark-rings-bell",
+      "title": "A spark rings a bell through a wall",
+      "why": "Send radio waves from a spark through a brick wall or at a metal sheet, as Jagadish Chandra Bose did in Kolkata in 1895."
+    }
+  ],
+  "sci.magnets.compass-and-earth": [
+    {
+      "id": "compass-fooled",
+      "title": "What fools a compass?",
+      "why": "Bring a steel almirah and a magnet near a compass and see the needle follow the total of all the fields, then make them cancel."
+    },
+    {
+      "id": "ship-compass-errors",
+      "title": "A ship's compass and its errors",
+      "why": "Turn a toy ship with steel on board through a full circle, read the compass error at each heading, and cancel it with a small magnet."
+    },
+    {
+      "id": "churning-core",
+      "title": "The churning iron that makes the field",
+      "why": "Slide through thousands of years to see the magnetic pole wander and the field flip, and stop the churning to see the field fade."
+    }
+  ]
+}

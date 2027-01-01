@@ -1,0 +1,58 @@
+{
+  "sci.forces.balanced-forces": [
+    {
+      "id": "marble-balances",
+      "title": "Balanced: bowl, flat or hill?",
+      "why": "Nudge a marble on a bowl, a flat and a hill and see that only the bowl brings it back, though the forces balance on all three."
+    },
+    {
+      "id": "three-or-four-legs",
+      "title": "Three legs or four: does the table rock?",
+      "why": "Raise a stone under one leg and see a four-legged table rock while a three-legged one only tilts."
+    },
+    {
+      "id": "load-sharing-bands",
+      "title": "Two bands share a load",
+      "why": "Slide a bag along a ruler held by two rubber bands and watch the nearer band take more of the weight."
+    }
+  ],
+  "sci.forces.direction-and-size": [
+    {
+      "id": "tip-to-tail-arrows",
+      "title": "Tip to tail: two pulls together",
+      "why": "Change two pulls and the angle between them, and see the arrow for both together, or split it into east and north parts."
+    },
+    {
+      "id": "cross-the-river",
+      "title": "Cross the river: where the boat points and where it goes",
+      "why": "Point a boat across a river with a current and see that the way it points and the way it goes are different arrows added together."
+    },
+    {
+      "id": "walk-the-arrows",
+      "title": "Walk the arrows: how far, and how far from the start",
+      "why": "Walk round a village and back, and compare the length of the path with the straight arrow from the start."
+    }
+  ],
+  "sci.forces.stretching-springs": [
+    {
+      "id": "springs-row-or-side",
+      "title": "Springs in a row, or side by side",
+      "why": "Hang coins on two springs joined end to end and on two side by side, and compare how far each pair stretches."
+    },
+    {
+      "id": "shake-the-spring",
+      "title": "Shake the spring at its own beat",
+      "why": "Shake a hanging weight faster and slower to find the beat at which it swings widest."
+    },
+    {
+      "id": "atoms-on-springs",
+      "title": "A solid zoomed in: atoms on springs",
+      "why": "Pull a block of atoms and see every bond stretch a little, then spring back."
+    },
+    {
+      "id": "coil-spring-wire",
+      "title": "A coil spring is one long wire",
+      "why": "Pull a coil spring and then unwind it to see it is one long wire."
+    }
+  ]
+}

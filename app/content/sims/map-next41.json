@@ -1,0 +1,83 @@
+{
+  "sci.light.shadows": [
+    {
+      "id": "puppet-screen",
+      "title": "Shadow puppets: lamp, puppet, screen",
+      "why": "Slide a leather puppet towards the lamp or the screen and change the lamp's size to see the shadow grow, shrink, sharpen and blur, as in tholu bommalata of Andhra and togalu gombeyaata of Karnataka."
+    },
+    {
+      "id": "shadow-tall-as-me",
+      "title": "My shadow through the day",
+      "why": "Slide the time from morning to evening and watch the Sun's height, the length of a child's shadow and the way it points change, with a button for the moment the shadow is as long as the child is tall."
+    },
+    {
+      "id": "sundial-tilt",
+      "title": "A sundial that keeps even time",
+      "why": "Tilt the stick of a sundial and move between Chennai, Jaipur and Leh to see that its shadow keeps to the hour lines only when the tilt equals the place's latitude, and see the dial run ahead of or behind a clock through the year."
+    }
+  ],
+  "sci.light.how-we-see": [
+    {
+      "id": "light-path-eye",
+      "title": "How the light gets to your eye",
+      "why": "Switch a lamp on and off, move a mango and put a hand in the way to see that we see only when light bounces off a thing and comes into the eye, and test the old idea that the eye sends out rays."
+    },
+    {
+      "id": "pinhole-candle",
+      "title": "A picture through a tiny hole",
+      "why": "Make the hole in a card bigger and smaller and move a candle to see a pinhole picture turn bright and blurry or dim and sharp, and always upside down."
+    },
+    {
+      "id": "two-eyes-depth",
+      "title": "Two eyes, two pictures",
+      "why": "Look down on a head with two eyes, move a near pencil and widen the eye gap, and see each eye's picture shift; close one eye to see what is lost."
+    },
+    {
+      "id": "blind-spot-eye",
+      "title": "The spot where the eye cannot see",
+      "why": "Slide a dot until its picture falls on the place at the back of the eye where the nerve leaves, and watch it vanish from what you see, because that spot has no light-catching cells."
+    },
+    {
+      "id": "rods-cones-night",
+      "title": "Why colours fade at night",
+      "why": "Turn the light down and wait in the dark to see colours drain to grey as the cone cells go quiet and the rod cells, which work in dim light, take over."
+    },
+    {
+      "id": "pupil-shapes",
+      "title": "Pupils of many shapes",
+      "why": "Change the light and look at a person's round pupil, a cat's slit and a goat's bar, and see how each shape opens and shuts and what it suits."
+    }
+  ],
+  "sci.light.living-light": [
+    {
+      "id": "belly-lights-fish",
+      "title": "Belly lights: the vanishing fish",
+      "why": "Turn a fish's belly lights up and down and change the depth until the hunter looking up sees only water: lights that match the light from above hide her."
+    },
+    {
+      "id": "anglerfish-lure",
+      "title": "The anglerfish and her lantern",
+      "why": "Switch the lure's glow on and off and let a little fish swim near, to see how a deep-sea anglerfish uses the light of her glowing bacteria partners to catch food."
+    },
+    {
+      "id": "bacteria-crowd-glow",
+      "title": "Bacteria that glow as a crowd",
+      "why": "Add bacteria to a flask and watch their signal build up until the whole crowd switches on a glow, then see the same thing in a squid's light organ; the bacteria do not count, the signal level flips a switch."
+    },
+    {
+      "id": "glow-mushrooms",
+      "title": "Mushrooms that glow in the dark",
+      "why": "Slide from day to night to see a bamboo log in the rain forest of Meghalaya light up with glowing mushrooms, and call beetles that may carry their spores."
+    },
+    {
+      "id": "firefly-code",
+      "title": "Firefly flash codes",
+      "why": "Set how many flashes a flying firefly makes and how long he pauses, to match the flash code of a waiting female of his own kind, who answers only to her own code."
+    },
+    {
+      "id": "sparkling-sea",
+      "title": "The sparkling sea",
+      "why": "Make waves bigger and send a fish through the water to see tiny glowing sea cells flash blue when they are jostled, as on some Chennai and Kerala beaches at night."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "sci.order-chaos.entropy": [
+    {
+      "id": "coin-rows-count",
+      "title": "Count the rows of coins",
+      "why": "Lay out every row that two to six coins can make and count how many rows are mixed and how many are all heads."
+    },
+    {
+      "id": "coins-drift",
+      "title": "Coins drift to a mix",
+      "why": "Turn over one coin at a time, picked by chance, and watch a row of all heads drift to about half with nothing pushing."
+    },
+    {
+      "id": "hot-cold-blocks",
+      "title": "Hot and cold blocks touch",
+      "why": "Touch a hot block to a cold one and watch chance knocks share the jiggle out until the two are level."
+    },
+    {
+      "id": "backwards-film",
+      "title": "The film played backwards",
+      "why": "Play ink spreading, an egg breaking and a ball bouncing forwards and backwards, and find which films look wrong in reverse."
+    },
+    {
+      "id": "bose-counting",
+      "title": "Bose's way of counting",
+      "why": "Count the ways balls can sit in two halves of a box, then make the balls the same, as Satyendra Nath Bose did for light."
+    },
+    {
+      "id": "demon-door",
+      "title": "Maxwell's demon at the door",
+      "why": "Let a made-up demon sort fast and slow bits through a door, and see the notes the demon must keep and wipe."
+    },
+    {
+      "id": "one-in-twenty-out",
+      "title": "Sunlight in, heat rays out",
+      "why": "See the Earth take in a few big packets of sunlight and send out about twenty small packets of heat for each."
+    }
+  ],
+  "sci.order-chaos.order-and-chaos": [
+    {
+      "id": "paper-leaf-drop",
+      "title": "Paper leaf or paper ball",
+      "why": "Drop a paper ball and a flat paper leaf again and again and compare where each one lands."
+    },
+    {
+      "id": "dome-and-bowl",
+      "title": "The kadai dome and the bowl",
+      "why": "Let marbles go on an upturned kadai and in a bowl, and see a hair's gap grow on one and a big gap vanish in the other."
+    },
+    {
+      "id": "lorenz-wings",
+      "title": "Two paths on Lorenz's wings",
+      "why": "Start two paths of a small model of weather almost together and watch them part, yet stay on the same shape."
+    },
+    {
+      "id": "pond-insects-rule",
+      "title": "One rule for a pond of insects",
+      "why": "Turn up how fast the insects multiply and see one short rule give a steady pond, a swinging pond and chaos."
+    },
+    {
+      "id": "flock-no-leader",
+      "title": "A flock with no leader",
+      "why": "Switch three simple rules on and off and see a flock form though each bird watches only the seven nearest."
+    }
+  ],
+  "sci.energy.laws-of-energy": [
+    {
+      "id": "gas-through-door",
+      "title": "Gas through an open door",
+      "why": "Open a door between two rooms and count how often all the bits of gas are back on one side, with few bits and with many."
+    },
+    {
+      "id": "meeting-temperature",
+      "title": "Warm and cold water meet",
+      "why": "Mix cups of warm and cold water and see the meeting temperature land nearer the bigger share."
+    },
+    {
+      "id": "matka-fast-leave",
+      "title": "A matka: the fastest ones leave",
+      "why": "Watch the fastest bits of water fly off a wet clay pot, cooling the water left behind, in dry air and in damp air."
+    },
+    {
+      "id": "neem-pays-heat",
+      "title": "A neem seedling pays in heat",
+      "why": "Grow a neem seedling with and without sunlight and compare the order built with the heat spread outside."
+    }
+  ]
+}

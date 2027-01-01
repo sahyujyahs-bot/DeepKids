@@ -1,0 +1,83 @@
+{
+  "sci.electricity.circuits": [
+    {
+      "id": "cells-bulbs-count",
+      "title": "Cells and bulbs: how bright?",
+      "why": "Add cells, turn one round and add a bulb to see brightness, push and flow change, and two cells facing opposite ways cancel."
+    },
+    {
+      "id": "wire-crawl",
+      "title": "The switch: light at once, charges crawl",
+      "why": "Close the switch and see the bulb light at once while each electron only crawls; the old current arrow and the electrons point opposite ways."
+    },
+    {
+      "id": "circuit-twins",
+      "title": "A circuit and its drawing",
+      "why": "Follow the loop on the real circuit and on its drawing together, then bend the wires and see that the drawing keeps only what is joined to what."
+    },
+    {
+      "id": "water-rope-loops",
+      "title": "Water loop and rope loop: right and wrong",
+      "why": "Switch between a water loop and a rope loop for a circuit and read what each picture gets right and what it gets wrong."
+    },
+    {
+      "id": "cell-round-parts",
+      "title": "Turn the cell round: bulb, LED, motor",
+      "why": "Turn the cell round with a bulb, an LED and a motor in the loop: the bulb does not mind, the LED stops, and the motor spins the other way."
+    }
+  ],
+  "sci.electricity.current-and-resistance": [
+    {
+      "id": "fork-test-three",
+      "title": "The fork test: current splits and joins",
+      "why": "Unscrew a branch bulb or add a third branch and read the amps in each wire: the branches always add up to the main flow."
+    },
+    {
+      "id": "who-obeys-ohm",
+      "title": "Who obeys Ohm's law?",
+      "why": "Slide the push and watch a copper wire and salty water stay on a straight line while a bulb and an LED curve, so Ohm's law is a good rule for some things only."
+    },
+    {
+      "id": "cups-more-doors",
+      "title": "Cups: more doors, faster flow",
+      "why": "Run three cups with one, two and three holes and see that more ways out give a faster flow, like more branches in a circuit."
+    },
+    {
+      "id": "dimmer-dial",
+      "title": "A dimmer: more wire, less flow",
+      "why": "Slide the contact along a coil of thin wire to put more or less of it in the loop and see the flow and the bulb change."
+    },
+    {
+      "id": "same-all-round",
+      "title": "The flow is not used up",
+      "why": "Read three flow meters round a loop, before and after the bulb, and see they agree; the cell gives energy and the bulb gives it out."
+    },
+    {
+      "id": "meter-places",
+      "title": "Where do the meters go?",
+      "why": "Put an ammeter in the line or across the bulb and a voltmeter across or in the line, and see which ways give a reading and which stop the bulb."
+    }
+  ],
+  "sci.energy.transfers": [
+    {
+      "id": "energy-chain-three",
+      "title": "Energy chains: torch, kettle, marble",
+      "why": "Follow a packet of energy along three chains, see it change form at each step and split into a small and a large share, with none lost."
+    },
+    {
+      "id": "marble-relay-row",
+      "title": "The marble relay: the share passed on",
+      "why": "Roll the first marble into a row and set how much each hit sends to warmth and sound, to see that a smaller share is passed on at every step."
+    },
+    {
+      "id": "efficiency-links",
+      "title": "Link by link: efficiencies multiply",
+      "why": "Set how much each link keeps (power station, wires, bulb) and watch the arrows narrow, so the share that reaches the light is the three shares multiplied."
+    },
+    {
+      "id": "rub-warm-zoom",
+      "title": "Rubbing warms: zoom into two surfaces",
+      "why": "Zoom into two rubbing surfaces, make them rougher and rub for longer, and watch the atoms jiggle more and the warmth rise as movement turns to heat."
+    }
+  ]
+}
