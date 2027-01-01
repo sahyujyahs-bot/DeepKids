@@ -4743,6 +4743,9 @@ html:has(.fxdlg[open]) {
 .fxlook {
   overflow-wrap: anywhere; /* a long row of letters stays on the screen */
 }
+.fxlook > * + * {
+  margin-top: 12px;
+}
 .fxlook summary {
   font: var(--t-subtitle);
   color: var(--aqua);

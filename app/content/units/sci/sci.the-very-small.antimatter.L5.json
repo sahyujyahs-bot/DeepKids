@@ -36,7 +36,8 @@
    "perspectives": [],
    "one_view": "That atoms hold protons, neutrons and electrons, and that charge comes in two kinds, is measured and agreed.",
    "art": "An atom drawn as a small centre of plus-marked and plain balls with minus-marked dots circling it, beside a balloon lifting strands of hair.",
-   "context": "This card explains atoms, electrons, protons and electric charge, which the next cards build on."
+   "context": "This card explains atoms, electrons, protons and electric charge, which the next cards build on.",
+   "tier": "req"
   },
   {
    "concept": "Every kind of particle has an opposite twin with the same mass and the opposite charge",
@@ -51,7 +52,8 @@
    "perspectives": [],
    "one_view": "The existence of antiparticles and their matching masses are measured and agreed.",
    "art": "Two columns of small balls facing each other like reflections: an electron marked minus opposite a positron marked plus, and a proton marked plus opposite an antiproton marked minus.",
-   "context": "This card says what an antiparticle is, with the electron and the proton as examples."
+   "context": "This card says what an antiparticle is, with the electron and the proton as examples.",
+   "tier": "req"
   },
   {
    "concept": "What is flipped in the twin and what stays the same",
@@ -65,7 +67,8 @@
    "perspectives": [],
    "one_view": "Which properties are flipped is fixed by the mathematics of the theory and confirmed by measurement.",
    "art": "A neutron and an antineutron drawn as circles each holding three small quarks, with the fractions written on each quark and '= 0' under both.",
-   "context": "This card explains exactly how a twin differs from its particle, and covers particles with no charge."
+   "context": "This card explains exactly how a twin differs from its particle, and covers particles with no charge.",
+   "tier": "rec"
   },
   {
    "concept": "Antimatter was first found on paper: Paul Dirac's equation had one answer too many",
@@ -87,7 +90,8 @@
     }
    ],
    "art": "A blackboard showing a square-root sum with two arrows to 'plus 2' and 'minus 2'. Below it, Dirac's equation with two arrows: one to 'electron', one to a shadowy 'anti-electron?' in a dotted outline. Chalk look, short labels.",
-   "context": "This card tells how antimatter was predicted from mathematics before anyone saw it."
+   "context": "This card tells how antimatter was predicted from mathematics before anyone saw it.",
+   "tier": "rec"
   },
   {
    "concept": "Carl Anderson's photograph of 1932: a track that curved the wrong way",
@@ -109,7 +113,8 @@
     }
    ],
    "art": "A round photograph of a cloud chamber with a grey bar across the middle and one thin curved line crossing it, curving more tightly above the bar than below.",
-   "context": "This card tells how the first antiparticle was actually seen."
+   "context": "This card tells how the first antiparticle was actually seen.",
+   "tier": "rec"
   },
   {
    "concept": "When a particle meets its twin, both vanish and light flies out",
@@ -123,7 +128,8 @@
    "perspectives": [],
    "one_view": "Annihilation and the energy of its gamma rays are measured every day in hospitals and laboratories.",
    "art": "An electron and a positron drawn approaching each other, then a small star-burst, then two wavy arrows leaving in exactly opposite directions.",
-   "context": "This card explains what happens when matter and antimatter meet."
+   "context": "This card explains what happens when matter and antimatter meet.",
+   "tier": "req"
   },
   {
    "concept": "The flash obeys Einstein's rule that mass is stored energy",
@@ -137,13 +143,14 @@
    "perspectives": [],
    "art": "A balance with one gram of matter on one pan and one gram of antimatter on the other, a bright flash between them. Beside it a small town of lit houses under a calendar page marked 'one year'. Labels: 'matter', 'antimatter', 'flash'.",
    "context": "This card connects the flash of annihilation to the rule that mass is stored energy.",
-   "one_view": "That mass is stored energy, and how much, has been measured in nuclear reactions and in annihilation, and physicists agree on it."
+   "one_view": "That mass is stored energy, and how much, has been measured in nuclear reactions and in annihilation, and physicists agree on it.",
+   "tier": "req"
   },
   {
    "concept": "Science can measure energy exactly, and still has no final answer to what energy is",
    "status": "idea",
    "definition": "Energy is a number that physicists calculate and that stays the same through every change. Science has no final account of what energy is.",
-   "description": "The last card used the word energy again and again. So what is it? You have met it in a moving cricket ball, a hot tawa and a bright lamp. For each, physicists calculate a number. They find that the total of all the numbers stays the same through every change. A ball's energy of motion turns into heat in the ground, and the total does not change. This is very useful. But it does not say what energy is made of. The physicist Richard Feynman wrote that we have no knowledge of what energy is. We know only that a number we calculate stays the same.",
+   "description": "We say that mass is stored energy, and that the energy flies away as light. So what is energy? You have met it in a moving cricket ball, a hot tawa and a bright lamp. For each, physicists calculate a number. They find that the total of all the numbers stays the same through every change. A ball's energy of motion turns into heat in the ground, and the total does not change. This is very useful. But it does not say what energy is made of. The physicist Richard Feynman wrote that we have no knowledge of what energy is. We know only that a number we calculate stays the same.",
    "examples": [
     "A cricket ball, a hot tawa and a lit lamp hold energy in three different forms. In every change, the total of all the forms stays the same.",
     "The question 'what is energy?' is like the question 'what is space?'. We can measure both and use both, and nobody has a final account of either."
@@ -159,7 +166,8 @@
     }
    ],
    "art": "A cricket ball in flight, a hot tawa on a stove and a lit lamp, each with a small number tag beside it, and at the bottom a bar labelled 'total stays the same'. Arrows turn the ball's number into heat in the ground.",
-   "context": "This card says plainly where science has no final definition: what energy is."
+   "context": "This card says plainly where science has no final definition: what energy is.",
+   "tier": "opt"
   },
   {
    "concept": "The reverse also happens: light can turn into a particle and its twin",
@@ -178,7 +186,8 @@
    ],
    "art": "A wavy arrow arriving near a small nucleus and splitting into two spiral tracks curling in opposite directions, one marked minus and one marked plus.",
    "context": "This card shows that light and matter can turn into each other in both directions, always keeping the charge count.",
-   "one_view": "Light with enough energy makes a particle and its twin together. This is measured, and physicists agree. What a particle really is, is argued, as a later card shows."
+   "one_view": "Light with enough energy makes a particle and its twin together. This is measured, and physicists agree. What a particle really is, is argued, as a later card shows.",
+   "tier": "req"
   },
   {
    "concept": "Antimatter is around you: in bananas, in thunderstorms and in rays from space",
@@ -192,7 +201,8 @@
    "perspectives": [],
    "one_view": "These natural sources of positrons are measured. How many positrons in cosmic rays come from an unknown source is a separate, open question.",
    "art": "A banana, a tender coconut and a thundercloud above them, each with a small plus-marked dot leaving it.",
-   "context": "This card shows that antimatter is a natural, everyday thing in tiny amounts."
+   "context": "This card shows that antimatter is a natural, everyday thing in tiny amounts.",
+   "tier": "opt"
   },
   {
    "concept": "A PET scan uses positrons to show which cells in the body are most active",
@@ -206,7 +216,8 @@
    "perspectives": [],
    "one_view": "How a PET scanner works is established engineering.",
    "art": "A person lying inside a ring of detectors, with one small spot inside the body sending two straight lines out to opposite sides of the ring.",
-   "context": "This card shows a real use of antimatter in hospitals, including in India."
+   "context": "This card shows a real use of antimatter in hospitals, including in India.",
+   "tier": "rec"
   },
   {
    "concept": "At CERN, physicists build whole atoms of antimatter and hold them in magnetic traps",
@@ -220,7 +231,8 @@
    "perspectives": [],
    "one_view": "The making and trapping of antihydrogen is reported by several separate teams and agreed.",
    "art": "A long metal pipe with rings of magnets around it and a small cloud of dots floating in the middle, not touching the walls.",
-   "context": "This card tells how whole atoms of antimatter are made and kept."
+   "context": "This card tells how whole atoms of antimatter are made and kept.",
+   "tier": "opt"
   },
   {
    "concept": "Antihydrogen gives off the same colours of light as hydrogen",
@@ -234,13 +246,14 @@
    "perspectives": [],
    "one_view": "The measurement is published and has not been disputed. Finer tests are under way.",
    "art": "Two identical bar-code-like strips of coloured lines, one labelled hydrogen and one labelled antihydrogen.",
-   "context": "This card asks if an anti-atom behaves exactly like an atom, using its light as the test."
+   "context": "This card asks if an anti-atom behaves exactly like an atom, using its light as the test.",
+   "tier": "opt"
   },
   {
    "concept": "Antimatter falls down, not up",
    "status": "defined",
    "definition": "In 2023 the ALPHA-g experiment at CERN found that antihydrogen atoms released from a trap fall downward, as ordinary atoms do.",
-   "description": "Because antimatter has opposite charge, some people wondered if gravity might push it upward. Einstein's theory of gravity says no. In that theory everything falls the same way, whatever it is made of. Nobody had checked directly, because the pull of gravity on one atom is extremely weak. In 2023 the ALPHA-g team built a tall, upright trap. They held antihydrogen in it, then slowly opened the top and the bottom together and counted where the atoms came out. About four atoms in five left through the bottom. That is what ordinary hydrogen would do in the same trap. So antimatter is not anti-gravity. The test was not yet fine enough to say that antimatter falls at exactly the same rate. It showed clearly that antimatter does not fall up.",
+   "description": "Because antimatter has opposite charge, some people wondered if gravity might push it upward. Einstein's theory of gravity says no. In that theory everything falls the same way, whatever it is made of. Nobody had checked directly, because the pull of gravity on one atom is extremely weak. In 2023 the ALPHA-g team built a tall, upright trap. They held antihydrogen in it (an atom of antihydrogen is an antiproton with a positron around it), then slowly opened the top and the bottom together and counted where the atoms came out. About four atoms in five left through the bottom. That is what ordinary hydrogen would do in the same trap. So antimatter is not anti-gravity. The test was not yet fine enough to say that antimatter falls at exactly the same rate. It showed clearly that antimatter does not fall up.",
    "examples": [
     "Stories in which antimatter floats or lifts spaceships have no support from this measurement.",
     "Two other teams at CERN, called GBAR and AEgIS, are building different tests of the same question."
@@ -256,13 +269,14 @@
     }
    ],
    "art": "A tall upright tube with a cloud of dots in the middle, a few dots leaving from the top and many more leaving from the bottom.",
-   "context": "This card answers the question of whether gravity acts on antimatter in the usual direction."
+   "context": "This card answers the question of whether gravity acts on antimatter in the usual direction.",
+   "tier": "rec"
   },
   {
    "concept": "Antimatter bombs and antimatter engines belong to films, and the numbers show why",
    "status": "defined",
    "definition": "Antimatter cannot serve as a fuel or a weapon. Making it takes far more energy than it gives back, and only tiny amounts can be made or stored.",
-   "description": "In films, a small jar of antimatter can destroy a city or drive a starship. The sums for the energy are right. Everything else is wrong. Antimatter is not dug up. It must be made, and making it costs far more energy than it returns. For each antiproton CERN catches, about a million protons are fired. All the antimatter CERN has ever made, if it met matter at once, would light one electric bulb for a few minutes. To collect a single gram at today's rate would take longer than the age of the Earth. And there is nowhere to keep it. The traps hold a few atoms, in a magnet the size of a room. So antimatter is a tool for asking questions about nature, and for scanning patients.",
+   "description": "In films, a small jar of antimatter can destroy a city or drive a starship. The sums for the energy are right. Everything else is wrong. Antimatter is not dug up. It must be made, and making it costs far more energy than it returns. For each antiproton that is caught at CERN, a big physics laboratory in Europe, about a million protons are fired. All the antimatter CERN has ever made, if it met matter at once, would light one electric bulb for a few minutes. To collect a single gram at today's rate would take longer than the age of the Earth. And there is nowhere to keep it. The traps hold a few atoms, in a magnet the size of a room. So antimatter is a tool for asking questions about nature, and for scanning patients.",
    "examples": [
     "Engineers have studied antimatter rockets on paper, because no fuel packs more energy into a gram. The studies all end at the same wall: there is no way to make the fuel.",
     "In 2024, CERN tested moving trapped particles in a lorry across its own site, as a first move towards carrying antiprotons to other laboratories."
@@ -270,7 +284,8 @@
    "perspectives": [],
    "one_view": "The amounts made and the energy costs are published by CERN, and no physicist disputes them.",
    "art": "Two scenes: on the left a film poster showing a glowing jar blowing up a city, on the right a room-sized magnet and an arrow pointing to a tiny spot labelled 'a few atoms'. Labels: 'in films', 'in a real laboratory'.",
-   "context": "This card sets the film stories about antimatter beside the real amounts."
+   "context": "This card sets the film stories about antimatter beside the real amounts.",
+   "tier": "rec"
   },
   {
    "concept": "The great puzzle: the universe should have made equal amounts, and almost nothing should be left",
@@ -292,7 +307,8 @@
     }
    ],
    "art": "A huge crowd of paired dots, black with white, fading into a glow, and one single dot left standing with a small galaxy drawn inside it.",
-   "context": "This card states the biggest open question about antimatter."
+   "context": "This card states the biggest open question about antimatter.",
+   "tier": "req"
   },
   {
    "concept": "Could far-off galaxies be made of antimatter? Astronomers have looked",
@@ -314,7 +330,8 @@
     }
    ],
    "art": "A map of the sky with two coloured regions and a bright seam drawn between them, crossed out, beside a second map with no seam.",
-   "context": "This card deals with the natural guess that the missing antimatter is simply far away."
+   "context": "This card deals with the natural guess that the missing antimatter is simply far away.",
+   "tier": "opt"
   },
   {
    "concept": "A first clue: Chien-Shiung Wu showed that nature can tell left from right",
@@ -336,7 +353,8 @@
     }
    ],
    "art": "A woman scientist beside a tall cold flask, and a diagram of an atom with more arrows leaving downward than upward, shown beside its mirror image with the arrows reversed.",
-   "context": "This card tells the first discovery that nature is not perfectly even-handed, and credits the scientist who made it."
+   "context": "This card tells the first discovery that nature is not perfectly even-handed, and credits the scientist who made it.",
+   "tier": "opt"
   },
   {
    "concept": "A second clue: matter and antimatter do not behave quite alike, though the difference found is far too small",
@@ -358,7 +376,8 @@
     }
    ],
    "art": "A see-saw with a ball marked 'matter' and a ball marked 'antimatter', tilted by a hair's width, and a ruler showing the tilt needed is much larger than the tilt measured.",
-   "context": "This card explains the known difference between matter and antimatter, and why the difference found is not enough to solve the puzzle."
+   "context": "This card explains the known difference between matter and antimatter, and why the difference found is not enough to solve the puzzle.",
+   "tier": "opt"
   },
   {
    "concept": "Could a particle be its own twin? For the neutrino, nobody knows",
@@ -380,7 +399,8 @@
     }
    ],
    "art": "A particle looking into a mirror and seeing exactly itself, beside an electron looking into a mirror and seeing a positron.",
-   "context": "This card asks if every particle of matter must have a separate twin, which is not yet known."
+   "context": "This card asks if every particle of matter must have a separate twin, which is not yet known.",
+   "tier": "opt"
   },
   {
    "concept": "What is an antiparticle? Three pictures that give the same answers",
@@ -407,7 +427,8 @@
     }
    ],
    "art": "Three small panels: a row of seats with one empty seat labelled 'hole'; a wavy line with an arrow pointing backward along a clock labelled 'backward in time'; and a sheet with one bump up and one dip down labelled 'opposite ripple'.",
-   "context": "This card shows that even the question 'what is an antiparticle?' has several answers, and says where science runs out."
+   "context": "This card shows that even the question 'what is an antiparticle?' has several answers, and says where science runs out.",
+   "tier": "opt"
   },
   {
    "concept": "Opposites that arise together: an old idea, and how it differs from antimatter",
@@ -429,7 +450,8 @@
     }
    ],
    "art": "A yin and yang sign on the left and a pair of spiral cloud-chamber tracks on the right, with a dotted line between them marked 'alike in shape, different in kind'.",
-   "context": "This card gives an ancient view of opposites, with its exact source, and says honestly how it differs from the physics."
+   "context": "This card gives an ancient view of opposites, with its exact source, and says honestly how it differs from the physics.",
+   "tier": "opt"
   }
  ],
  "agreed": [
@@ -1321,7 +1343,8 @@
      "think": "What would it mean if nature had a slight lean to one side?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The mirror test: which things look the same in a mirror?\": shiny steel plate or a small mirror, paper and a pencil, kolam or rangoli drawn on paper, clock face. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"The mirror test: which things look the same in a mirror?\": shiny steel plate or a small mirror, paper and a pencil, kolam or rangoli drawn on paper, clock face. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   },
   {
    "id": "a2",
@@ -1404,7 +1427,8 @@
      "think": "The neutron has zero charge, yet its twin is different from it. What is flipped inside it?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Build a proton, a neutron and their twins from quark cards\": 12 paper slips, pencil, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a proton, a neutron and their twins from quark cards\": 12 paper slips, pencil, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   },
   {
    "id": "a3",
@@ -1491,7 +1515,8 @@
      "think": "A doctor sees a map of busy cells. What else would you want to know before you decide what the map means?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The scan detective: find the busiest spot from four pairs of clicks\": large sheet of paper, plate or a bowl, ruler and a pencil, clock face. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"The scan detective: find the busiest spot from four pairs of clicks\": large sheet of paper, plate or a bowl, ruler and a pencil, clock face. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   }
  ],
  "projects": [

@@ -37,7 +37,7 @@
    "one_view": "People have looked at cells through microscopes for more than 350 years, and every living being looked at so far is made of one cell or many.",
    "art": "A hand, a small patch of its skin made bigger to show many cells, and one of those cells made bigger to show the nucleus.",
    "context": "What a cell is, and where the nucleus is.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "Cells are much too small to see with your eyes. If you put a few of your skin cells in a row, the row would only be as wide as one hair from your head. And you aren't made only of skin cells. Your bones, your muscles, your brain and your blood are all made of cells, about 30 lakh crore of them in a grown-up. A neem tree, a house crow and a mushroom are made of cells too, and a bacterium is one single cell living alone.",
     "Now let's go inside one cell. The outside is a very thin skin. Most of the inside is a watery jelly with many small parts floating in it, and somewhere near the middle there's a round bag with a thin skin of its own. This bag is called the nucleus. What is kept inside the nucleus is what this whole lesson is about."
@@ -64,7 +64,7 @@
    "concept": "Inside the nucleus there is a very long thread called DNA",
    "status": "defined",
    "definition": "DNA is a very long, thin molecule found in nearly every cell. Cells use the DNA to build a body and keep the body running. The letters stand for deoxyribonucleic acid.",
-   "description": "If you could open a nucleus, you'd find long threads inside, much thinner than anything you've ever seen, all folded up to fit. These threads are DNA. (The letters are short for deoxyribonucleic acid, a name that even grown-ups don't say very often.)",
+   "description": "Your body is made of cells, tiny living pieces much too small to see, and most of them have a nucleus, which is a small round bag inside the cell. If you could open a nucleus, you'd find long threads inside, much thinner than anything you've ever seen, all folded up to fit. These threads are DNA. (The letters are short for deoxyribonucleic acid, a name that even grown-ups don't say very often.)",
    "examples": [
     "A skin cell, a bone cell and a nerve cell in your body each have a full set of your DNA, the same in all three."
    ],
@@ -90,7 +90,8 @@
      "art": "On the left a molecule of water: one oxygen atom with two hydrogen atoms. On the right a short piece of a DNA thread made of a great many atoms, going off the edge of the picture.",
      "caption": "A molecule of water has 3 atoms. A molecule of DNA has crores of atoms in a long line, and this is only a tiny piece of one."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "DNA is shaped like a ladder that has been twisted",
@@ -121,7 +122,8 @@
      "art": "The same ladder twisted, so that the two sides wind around each other. A bracket marks one full turn and says 'about 10 rungs'.",
      "caption": "Twist the ladder and you have the shape of DNA. One full turn takes about 10 rungs."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "What the sides and the rungs of the ladder are made of",
@@ -191,7 +193,8 @@
      "art": "Three words made of letter tiles: TAP, PAT, APT. Under them three rows of base blocks: ATG, GTA, TAG.",
      "caption": "The same three letters in a different order make a different word. It's the same with bases."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "The pairing rule: A goes only with T, and G goes only with C",
@@ -237,7 +240,7 @@
    "one_view": "The shapes of the four bases have been measured atom by atom, and the two pairs follow from those shapes.",
    "art": "A big base and a small base fitting together between the two strands.",
    "context": "The reason for the pairing rule: size, and hydrogen bonds.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "First the size. A and G are the bigger bases, each made of two small rings of atoms joined together, and T and C are the smaller ones, with one ring each. A rung always has one big base and one small base. Two big ones wouldn't have room between the two strands, and two small ones wouldn't reach each other across the gap. One big and one small is exactly the right width, and that's why the ladder is the same width all the way along.",
     "But A is big and C is small. Why can't those two pair? For that we have to see what holds a pair together. It isn't glue. On the edge of each base, some spots are very slightly positive and some are very slightly negative (like the plus and minus ends of a battery, but far weaker). A plus spot on one base pulls a minus spot on the other base, if the two are facing each other. One such pull is called a hydrogen bond, because the plus spot is always a hydrogen atom.",
@@ -277,7 +280,7 @@
    "context": "How DNA is copied, step by step.",
    "tier": "req",
    "more": [
-    "First the ladder is opened down the middle, like a zip. The weak hydrogen bonds between the two bases of each pair let go, and the two strands move apart. Each of them still has a row of bases, which now stick out with nothing in front of them.",
+    "First the ladder is opened down the middle, like a zip. The two bases of each pair are held together only by weak pulls, called hydrogen bonds. These let go, and the two strands move apart. Each of them still has a row of bases, which now stick out with nothing in front of them.",
     "Floating around in the nucleus there are lots of loose pieces, each one a single base with a sugar and a phosphate already fixed on. (The cell makes these pieces out of the food you eat.) They keep bumping into the open strands. When a loose piece with T bumps into an A that has no partner, the two fit and hold. A piece with G or C that bumps into that A doesn't fit, and drifts away again. In this way every base on the old strand gets the right partner, one after another, and the new pieces get joined to each other, sugar to phosphate, to make a new strand.",
     "The same thing happens on the other old strand. At the end there are two ladders where there was one. Look at what each is made of: one old strand, and one new strand built on the old one. And both ladders have exactly the same order of bases as the first ladder had.",
     "The DNA doesn't do the opening and the joining. The cell has tiny machines for each of these jobs, called enzymes. (Nearly all enzymes are proteins, and we're coming to proteins next.) One kind of enzyme opens the ladder. Another kind moves along each open strand and joins the new pieces together, and the same enzyme checks each base just after putting that base in, and takes out a wrong one. In a bacterium these enzymes add several hundred bases every second.",
@@ -299,7 +302,8 @@
      "art": "Two complete ladders side by side, with the same order of bases. In each, one strand is dark and labelled 'old' and the other is light and labelled 'new'.",
      "caption": "Two ladders, the same as the first. Each has one old strand and one new strand."
     }
-   ]
+   ],
+   "fold": 5
   },
   {
    "concept": "Proteins do most of the work, and each protein is a chain folded into a shape",
@@ -373,7 +377,8 @@
      "art": "A cell with its nucleus. Inside the nucleus is DNA. A single wavy strand labelled 'messenger RNA' is passing through a gap in the skin of the nucleus, labelled 'pore', into the rest of the cell.",
      "caption": "The messenger RNA goes out through a pore. The DNA stays in the nucleus."
     }
-   ]
+   ],
+   "fold": 5
   },
   {
    "concept": "Three bases stand for one amino acid",
@@ -390,7 +395,7 @@
    "tier": "req",
    "more": [
     "If one base stood for one amino acid, there could be only 4 amino acids, so that won't do. What if the bases are taken two at a time? Count how many different twos there are: AA, AU, AG, AC, then UA, UU, UG, UC, then the ones starting with G and with C. It comes to 4 × 4 = 16, which is still fewer than 20. Taken three at a time there are 4 × 4 × 4 = 64, and that's more than enough.",
-    "Three is what cells use. The messenger RNA is read three bases at a time, and each group of three is called a codon. A codon is the cell's name for one amino acid. The codon G, G, C stands for the amino acid glycine, and the codon A, A, A stands for lysine.",
+    "Three is what cells use. The messenger RNA is read three bases at a time, and each group of three is called a codon. The ones who do this are ribosomes, the protein-building machines of the cell. A ribosome moves along the messenger RNA, codon by codon, and joins the amino acids in that order. A codon is the cell's name for one amino acid. The codon G, G, C stands for the amino acid glycine, and the codon A, A, A stands for lysine.",
     "But 64 is many more than 20. What happens to the extra ones? Most amino acids simply have more than one codon (glycine has four: GGU, GGC, GGA and GGG). And three of the 64 codons don't stand for any amino acid at all. They mean 'stop here, the chain is finished'. One codon, AUG, stands for the amino acid methionine and also marks the place to start.",
     "The full list, which says what each of the 64 codons stands for, is called the genetic code.",
     "Now we can say how a thread holds information. The order of bases in a gene gives the order of codons in the messenger RNA, the codons give the order of amino acids, the order of amino acids decides how the chain folds, and the fold decides what the protein does."
@@ -420,7 +425,7 @@
    "one_view": "These experiments are a matter of record, and the three scientists were given the Nobel Prize for them in 1968.",
    "art": "A test tube with a strip of RNA reading UUUUUU going in and a chain of identical beads coming out.",
    "context": "How scientists found out what each codon stands for.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "In 1961 two scientists in America, Marshall Nirenberg and Heinrich Matthaei, tried something simple. In the laboratory they made an RNA that had only one base, U, again and again, UUUUUU all the way along. They put this RNA into a tube with the juice of broken bacteria, which still had everything a cell uses to make protein. The protein chain that came out was made of only one amino acid, phenylalanine, again and again. So the codon UUU had to stand for phenylalanine. That was the first codon anybody knew.",
     "But an RNA made only of U can tell you only about UUU. To find the others, somebody had to make RNA with an exact order of bases, decided beforehand, and that was very difficult chemistry. The person who managed it was Har Gobind Khorana. He was born in 1922 in Raipur, a small village in Punjab (it's in Pakistan now), studied in Lahore, and later worked in Canada and America.",
@@ -437,6 +442,9 @@
      "art": "A strip of RNA reading UCU CUC UCU CUC, with brackets under each three. Under them a chain of four beads in two colours taking turns: serine, leucine, serine, leucine.",
      "caption": "Khorana's RNA, read in threes, has two codons taking turns, and the chain has two amino acids taking turns."
     }
+   ],
+   "quiz": [
+    12
    ]
   },
   {
@@ -521,7 +529,7 @@
    "one_view": "How often mutations happen has been measured by reading DNA directly, and scientists agree on it.",
    "art": "Two rows of bases that are the same except for one base.",
    "context": "What a mutation is and why most make no difference.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "A change in the order of bases is called a mutation. Copying isn't the only way to get one. The ultraviolet light in strong sunshine can damage a base, and so can some chemicals, such as those in cigarette smoke.",
     "It may sound frightening, but you have some yourself. Each of us is born with about sixty or seventy changes that neither of our biological parents has. (The biological parents are the two people whose cells joined to start us.) Most of these changes do nothing at all. Why not? For one thing, most of the DNA isn't inside any gene. And even inside a gene, you saw that most amino acids have several codons, so a changed base often still gives the same amino acid: GGC and GGA both stand for glycine.",
@@ -538,7 +546,8 @@
      "art": "Two small examples side by side. On the left the codon GGC changes to GGA, and both point to the same bead, glycine: 'no change in the protein'. On the right the codon GAG changes to GUG, pointing to two different beads, glutamic acid and valine: 'one amino acid is different'.",
      "caption": "Some changed codons still give the same amino acid, and some don't."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "One changed base: sickle cell",
@@ -552,7 +561,7 @@
    "one_view": "The change in the gene, the change in the protein and the protection against malaria have all been measured many times.",
    "art": "A round red blood cell beside a curved one.",
    "context": "An example of one mutation and what follows from it.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "Because of that one base, one amino acid in the haemoglobin chain is different (valine is there, where glutamic acid should be). The changed haemoglobin can still carry oxygen. The trouble comes after the oxygen has been given away: then these haemoglobin molecules stick to one another and make long stiff rods, and the rods push the red blood cell out of shape. A normal red blood cell is a soft round disc. These become curved and pointed, like a sickle, the curved knife used for cutting paddy.",
     "You have two copies of nearly every gene, one from each biological parent. A person who has the change in both copies has sickle cell disease. The curved cells are stiff, so they get stuck in the thinnest blood vessels, and they break easily. The person gets bouts of bad pain, tires quickly, and needs a doctor's care all through life.",
@@ -569,7 +578,8 @@
      "art": "On the left a normal red blood cell, a round disc with a shallow dent in the middle, labelled 'round and soft'. On the right a curved, pointed cell shaped like a sickle, labelled 'curved and stiff'. Beside it a small drawing of a sickle.",
      "caption": "A normal red blood cell and a sickle cell. The dent in the middle of the round one is only a dip. Red blood cells have no nucleus."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "All humans share almost all their DNA, and DNA gives no reason to rank people",
@@ -611,7 +621,8 @@
     "Now think of your whole body. A grown-up has about 3 lakh crore cells with a nucleus. (Red blood cells are far more in number, but they have none.) Two metres in each comes to about 600 crore kilometres of DNA in one person, which is enough to go to the Sun and come back about 20 times.",
     "And if you wanted to read out one set, one base every second, without stopping to eat or sleep, it would take you about 95 years."
    ],
-   "pics": []
+   "pics": [],
+   "fold": 2
   },
   {
    "concept": "DNA is wound up into chromosomes",
@@ -637,7 +648,8 @@
      "art": "Four drawings joined by arrows. A bare DNA ladder. The same DNA wound twice around each of a row of small round spools. The row of spools coiled into a thicker rope. An X shape made of two thick arms joined at one point, labelled 'a chromosome just before the cell divides'.",
      "caption": "DNA is wound around spools of protein, the string of spools is coiled, and the coil is folded again."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Having more DNA doesn't make a living being 'higher'",
@@ -707,7 +719,8 @@
     "If you add up all the stretches that hold the order for proteins, they come to only 1 or 2 bases in every 100 of human DNA, and what the rest is for is something scientists still argue about.",
     "So scientists use the word 'gene' every day, to find things and count them and study what happens when one changes, and they use it well, without being able to say exactly where a gene begins and ends."
    ],
-   "pics": []
+   "pics": [],
+   "fold": 2
   },
   {
    "concept": "The ribosome joins the amino acids, and Venki Ramakrishnan helped to show how",
@@ -741,7 +754,8 @@
      "art": "A ribosome drawn as a small part below and a big part above, with a messenger RNA strip passing between them. The codon GGC is inside the ribosome and the transfer RNA with CCG is paired with it, carrying glycine. The chain so far, methionine and glycine, is growing out of the top. An arrow shows the ribosome moving along the strip. A second transfer RNA, carrying lysine, waits outside.",
      "caption": "The transfer RNA that pairs with the codon stays, and the amino acid that came with that transfer RNA is joined to the chain."
     }
-   ]
+   ],
+   "fold": 5
   },
   {
    "concept": "Nearly all life on Earth uses the same genetic code",
@@ -762,7 +776,8 @@
     "Did it have to be this way? As far as chemists can tell, no. Nothing forces GGC to mean glycine, and a great many other lists would work just as well. So why would every living being use the same one? The simplest explanation is that they all got it from the same place. All life on Earth comes down from the same early ancestors, who were already using this list, and every cell since then has been a copy of a copy of theirs.",
     "Sharing one code has a very practical result. If a gene is taken from one living being and put into another, the second one can still use that gene. Since about 1980 the human gene for insulin has been put into bacteria and into yeast, who then make human insulin, the very same protein. Most people with diabetes who need insulin now take insulin made this way."
    ],
-   "pics": []
+   "pics": [],
+   "fold": 2
   },
   {
    "concept": "Heredity: DNA is passed on, but DNA alone doesn't settle who anyone becomes",
@@ -886,7 +901,8 @@
      "art": "Two drawings. On the left an RNA strand lying straight, its bases reading A U G C C U, labelled 'holds information in the order of bases'. On the right an RNA strand folded into a lump with a groove, cutting a short strand in two, labelled 'folded up, does work like an enzyme'.",
      "caption": "RNA can do both jobs."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "Viruses carry DNA or RNA, and nobody can say for sure if they are alive",
@@ -946,7 +962,8 @@
      "art": "Two columns of short dark bands, like two different bar codes, side by side. One is labelled 'tiger 1' and the other 'tiger 2'. The bands are at different heights in the two columns.",
      "caption": "Two DNA fingerprints. Each band is one of the short stretches that vary, and the pattern is different for each tiger."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Changing DNA, and how far people should go",
@@ -1665,7 +1682,8 @@
      "think": "With 64 groups and only 21 things to name, what do you think the cell does with the extra ones?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Why three bases? Count all the possible words\": four coloured pencils, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"Why three bases? Count all the possible words\": four coloured pencils, paper, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   },
   {
    "id": "a2",
@@ -1770,7 +1788,8 @@
      "think": "Why would a cell make an RNA copy, and not use the DNA directly?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Build a protein from a messenger RNA strip\": strip of paper with a messenger RNA written on it, coloured paper clips, string or a long strip of card, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"Build a protein from a messenger RNA strip\": strip of paper with a messenger RNA written on it, coloured paper clips, string or a long strip of card, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   },
   {
    "id": "a3",
@@ -1869,7 +1888,8 @@
      "think": "Is there anything about you that is only DNA?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"DNA, surroundings or both? Sort twelve things\": twelve small slips of paper, three sheets of paper labelled Mostly DNA, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"DNA, surroundings or both? Sort twelve things\": twelve small slips of paper, three sheets of paper labelled Mostly DNA, pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   },
   {
    "id": "a4",
@@ -1981,7 +2001,8 @@
      "think": "What did Franklin have to know already, before she could read her pattern?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"A helix and its shadow: guess the shape from the pattern\": torch that runs on cells, coil made by winding a pipe cleaner or thin wire round a pencil and sliding it off, straight pencil, bangle or a ring of card, plain wall in a dim room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"A helix and its shadow: guess the shape from the pattern\": torch that runs on cells, coil made by winding a pipe cleaner or thin wire round a pencil and sliding it off, straight pencil, bangle or a ring of card, plain wall in a dim room, paper and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   }
  ],
  "projects": [
@@ -2704,7 +2725,8 @@
    ],
    "a": 2,
    "why": "They knew the codons in the RNA because they'd made that RNA themselves, and they could see which amino acids were in the protein. Putting the two side by side told them what each codon stands for.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 12
   },
   {
    "t": "mcq",

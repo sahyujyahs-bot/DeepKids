@@ -195,7 +195,8 @@
      "art": "Rain falling back into the sea, water going up from a puddle, and water going up from a tree.",
      "caption": "Three shorter ways that water can take."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "What water is made of",
@@ -272,7 +273,7 @@
    "one_view": "You can check all of this yourself in the Evaporation Race, and people who make dryers, salt and dried mango use it every day.",
    "art": "Cool water with short arrows and 1 molecule above it, and warm water with long arrows and 4 molecules above it.",
    "context": "Sun, wind, a wide plate, dry air: why does each of them help?",
-   "tier": "req",
+   "tier": "rec",
    "more": [
     "The first is warmth. When water gets warmer, its molecules move faster, so many more of them are fast enough to get out.",
     "The next one is wind. Some of the molecules that got out fall back into the water again, because they're still flying about just above it. Wind carries them off before they can do that.",
@@ -315,7 +316,7 @@
    "one_view": "Scientists mean the gas you can't see when they say steam or vapour. At home most people call the white puff steam too, and that's fine as long as you know which one you mean.",
    "art": "A kettle with a dashed ring around the clear gap at the spout, and a white puff of tiny drops further up.",
    "context": "Clouds, mist and the puff from a cooker are white. Water vapour isn't, and the difference matters for everything about clouds.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "Ask a grown-up to boil some water in a kettle, and look at the spout from a safe distance. Right at the tip of the spout there's a small gap where you see nothing at all. That empty-looking gap is the real steam. It's water vapour, very hot, rushing out.",
     "A little further from the spout it meets the cooler air of the kitchen. There the vapour turns back into drops of water, so tiny that they float, and there are so many of them together that you see them as a white puff. Then watch the end of the puff. It fades away, because the tiny drops evaporate again and you can't see them any more.",
@@ -359,7 +360,8 @@
      "caption": "The drops on the outside were in the air of your room a few minutes ago."
     }
    ],
-   "how": "e4"
+   "how": "e4",
+   "fold": 3
   },
   {
    "concept": "Why it's cold high up in the sky",
@@ -373,7 +375,7 @@
    "one_view": "Balloons with thermometers go up from hundreds of places in the world every day, and they've been measuring this for more than a hundred years.",
    "art": "The same 12 dots of air at the ground, 1 kilometre up and 2 kilometres up. The ring around them gets bigger as they go up.",
    "context": "Clouds need cold. Why is the sky cold, when it's closer to the Sun?",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "The Sun is so far away that a hill makes no difference to it. What matters is the air. Sunlight goes through the air without warming it much, and it warms the ground. Then the ground warms the air that's touching it. So the warm air is at the bottom, and warm air goes up, because it's lighter than the cooler air around it.",
     "Now think of all the air above your head. It has weight, and it's pressing down on the air near the ground, so the air down here is squeezed. When a bit of air goes up, there's less air above it pressing down, so it isn't squeezed so much any more and it spreads out. Spreading out makes it colder.",
@@ -391,13 +393,14 @@
      "art": "Two cycle pumps. In one the 12 dots of air are spread out, in the other they're squeezed at the bottom.",
      "caption": "Squeezed air gets warmer. Going up, the opposite happens."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "What a cloud is made of",
    "status": "defined",
    "definition": "A cloud is a great many tiny drops of water, or tiny bits of ice, floating in the air. Each one formed on a speck of dust, salt, smoke or pollen.",
-   "description": "On the cold tumbler, the vapour had steel to stick to. But what is there to stick to in the middle of the sky?",
+   "description": "High up in the sky it's cold, much colder than on the ground. ('Why it's cold high up in the sky' tells you why.) So when water vapour gets up there, it can turn back into drops. On the cold tumbler, the vapour had steel to stick to. But what is there to stick to in the middle of the sky?",
    "examples": [
     "Smoke from an agarbatti works as a cloud seed too, and you'll use it in A Cloud in a Jar."
    ],
@@ -437,7 +440,7 @@
    "one_view": "Scientists have measured how fast drops of every size fall, and the big ones always fall faster than the small ones. The elephants are an estimate for one middle-sized cloud, and other clouds can have much less water or much more.",
    "art": "Fifty tiny circles in a row above a line marked 1 millimetre, and a ruler below.",
    "context": "Water falls when you let go of it. So what's keeping a cloud up?",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "Take a ruler and look at one millimetre, the smallest gap on it. You could put about fifty cloud drops side by side in that gap. When something is as small as that, the air holds it back a lot as it falls, like the dust you see floating in a beam of sunlight. A cloud drop sinks only about one centimetre in a second, so it would need more than a day to come down from a cloud one kilometre up.",
     "And usually it doesn't even get that far, because the warm air that made the cloud is still coming up from below, and it's going up faster than the drops are sinking. So they stay up. If a few do come out at the bottom, they get into warmer air and evaporate before you'd ever notice them.",
@@ -459,7 +462,8 @@
      "art": "A cloud marked 500,000 kilograms and a hundred small elephants.",
      "caption": "There are really a hundred elephants here. You can count one row and one column."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "How tiny drops become rain",
@@ -527,7 +531,7 @@
    "one_view": "Nobody can measure every bit of it, so the numbers are estimates and they change a little from one study to the next. That more goes back up than runs to the sea, all of them agree on.",
    "art": "Twenty buckets in two rows, 13 light blue and 7 dark blue.",
    "context": "We know where rain comes from now. Where does it go after it has wet your street?",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "If you could catch all the rain that falls on land in 20 big buckets, about 13 of them would go straight back up into the air. They'd evaporate from puddles and wet soil, or they'd be drunk by plants and come out through their leaves. Only about 7 buckets get to the sea.",
     "Some of those 7 run down the slope into streams and rivers. The rest take a slow way. They soak into the ground and go down between the grains of soil and sand till they reach a place where all the gaps are already full of water. We call that groundwater, and it's what you bring up from a well. Even this water isn't standing still, it's creeping downhill, and after months or years or sometimes thousands of years it comes out in a spring, or a river, or the sea.",
@@ -544,7 +548,8 @@
      "art": "A hill cut open. Water goes up from a tree and a river, runs down a river to the sea, and sinks into the ground.",
      "caption": "The grey-blue part isn't a lake under the ground. It's sand and stones with water in all the gaps."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Why rain isn't salty",
@@ -571,7 +576,8 @@
      "caption": "The white squares are salt. You won't find even one of them above the water."
     }
    ],
-   "how": "e1"
+   "how": "e1",
+   "fold": 2
   },
   {
    "concept": "Why the sea is salty when rivers aren't",
@@ -585,7 +591,7 @@
    "one_view": "Scientists agree on where the salt comes from. How salty the sea was hundreds of millions of years ago is harder to find out, and they're still working on that.",
    "art": "The sea cut open, with white squares of salt in it. A river brings salt in. Some salt goes into the mud at the bottom, and some lies as a white bed where a bit of sea has dried up. Blue arrows show water going up.",
    "context": "Fresh rivers run into the sea all the time, and it still tastes of salt.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "River water does have salt in it, though, so little that your tongue can't find it. Rain that runs over rocks and through soil picks up tiny bits of salt from them, and the river carries these down to the sea. (Some salt also comes out of cracks in the floor of the sea, where hot water has been through the rock.)",
     "When the river water gets to the sea, it can go up into the air again. The salt it brought can't go with it. Next day some more water comes with a little more salt, and again only the water goes up. The salt stays in the sea for millions of years, so you can imagine how much of it has come together there.",
@@ -611,7 +617,7 @@
    "one_view": "Everyone agrees that plants do this. How much of the water going up from the land comes through plants is less certain. Most studies say more than half, and some say a good deal more.",
    "art": "A tree with its roots. Blue arrows go from the roots up the trunk, and red arrows show water leaving the leaves.",
    "context": "You water a plant every day. Where does it all go?",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "It starts at the roots, which drink from the soil. From there the water goes up the stem in very thin pipes, thinner than a hair, and into the leaves. On each leaf, mostly on the underside, there are holes that are too small to see, and the plant can open and close them. They have to be opened to let in the air the plant needs for making food, and whenever they're open, water gets out.",
     "How does water go up a tree as tall as a house, without a pump? The molecules are holding on to each other, as you know. When one of them leaves from the leaf at the top, it pulls the next one up behind it, and that one pulls the next, all the way down to the root.",
@@ -634,7 +640,10 @@
      "caption": "The same water can fall as rain several times on its way inland."
     }
    ],
-   "how": "e3"
+   "how": "e3",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "Why wet skin feels cold",
@@ -648,7 +657,7 @@
    "one_view": "Anyone can measure it. Wrap a wet cloth around a thermometer and it shows a lower temperature than a dry one beside it, and weather stations all over the world use that to find out how much vapour is in the air.",
    "art": "Wet skin with fast and slow molecules in the water, and then the fast ones leaving and only slow ones staying.",
    "context": "Your breath is warm. So why does it make a wet hand cold?",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "Remember which molecules get away from the water, it's always the fastest ones. The slow ones are left behind. Slow molecules mean cooler water, so the wet patch gets colder, and it cools your skin. This is why we sweat. When sweat evaporates, it takes heat off you, and under a fan it goes even quicker.",
     "So evaporating always needs heat from somewhere. On your hand it comes from your skin, and when a puddle dries it comes from the ground and the sunshine."
@@ -665,7 +674,7 @@
    "concept": "What takes the water up, and what brings it down",
    "status": "defined",
    "definition": "The Sun's warmth makes the water go up into the air. The Earth's pull brings it down again as rain and rivers.",
-   "description": "When your hand dries, the heat for it comes from your skin. Now think of the whole sea, with water going up from it day and night. That needs a huge amount of heat. Where could so much heat come from?",
+   "description": "Water needs heat to evaporate. When your wet hand dries, the heat for it comes from your skin, and that's why your hand feels cold. Now think of the whole sea, with water going up from it day and night. That needs a huge amount of heat. Where could so much heat come from?",
    "examples": [
     "When you throw a ball up, your arm does the lifting and the Earth brings the ball back. With water it's the Sun that does the part of your arm."
    ],
@@ -705,7 +714,7 @@
    ],
    "art": "The Sun warms the sea, a red arrow goes up from the sea to a cloud, and yellow wavy lines of heat come out of the cloud.",
    "context": "The Sun gives the water energy. What does that word mean?",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "We use the word for whatever it is that lets a thing move, get warm or change. A rolling ball has energy, and so does a cup of hot milk. Nobody can show you a piece of it, but you can see what it does.",
     "And you can follow it. Sunlight warms the sea, and the fast molecules take that energy up with them into the air. High up, when they come together and make a drop, it comes out again as heat. Scientists can measure it at every step, and when they add it all up, none of it is ever missing.",
@@ -731,7 +740,7 @@
    "one_view": "Balloons sent up through clouds find that air which is making drops cools more slowly than dry air going up. The extra warmth has to come from the drops. How exactly the electricity gets sorted out inside the cloud, they still argue about.",
    "art": "Six separate molecules as a gas, and then the same six together in a drop with wavy yellow lines of heat coming out.",
    "context": "A small white cloud can turn into a storm in an afternoon.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "Water took up heat when it evaporated, and the molecules carried that energy with them into the sky. When they come together again and make a drop, the energy comes out, as heat. So every drop that forms gives out a little heat and warms the air around it.",
     "Warm air goes up. So the air inside the cloud rises higher, gets to where it's colder, more vapour turns into drops, more heat comes out, and it rises again. As long as there's plenty of wet air coming in from below, it keeps going, and the cloud can get more than ten kilometres tall, higher than Mount Everest.",
@@ -749,7 +758,8 @@
      "art": "A small cloud at 1 o'clock, a taller one at 2 o'clock and a huge dark tower with lightning at 4 o'clock.",
      "caption": "Each cloud is made of the one before it, with more drops and more heat."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "The monsoon: wet wind from the sea",
@@ -775,7 +785,8 @@
      "art": "A map of India with blue arrows of wet wind coming from the Arabian Sea and from the Bay of Bengal, the Western Ghats and the Meghalaya hills.",
      "caption": "The small green triangles are mountains. Look where the wind meets them."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Why one side of the mountain gets all the rain",
@@ -789,7 +800,7 @@
    "one_view": "Rain has been measured in these towns every day for more than a hundred years, so the difference is very well known.",
    "art": "The sea, Mumbai, the mountains with rain on the sea side, and Pune on the dry side.",
    "context": "Two cities, one row of mountains between them, and three times as much rain in one of them.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "Between them are the Western Ghats, a long row of mountains along the coast. The wet wind from the sea can't go through a mountain, so it has to go over. And when air goes up it gets colder, as we saw, so the vapour turns into drops, the clouds get thick and it rains, and rains, on the side that faces the sea.",
     "By the time the air comes over the top, most of its water has already fallen. Then it goes down the other side, and air that goes down gets squeezed again and becomes warmer, so the drops that are left dry up. This is why it stays so much drier there. We call it the rain shadow, because the mountain keeps the rain off, a bit like you keep the sunlight off the ground behind you.",
@@ -802,7 +813,11 @@
      "caption": "mm means millimetres of rain in a year. The mountains are made much steeper here than they really are."
     }
    ],
-   "how": "a5"
+   "how": "a5",
+   "fold": 3,
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "Why does the monsoon come at all?",
@@ -827,7 +842,7 @@
    ],
    "art": "Hot land with air rising from it, and wet air moving in from the cooler sea.",
    "context": "Everyone knows that the monsoon comes in June. Why it comes is a harder question.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "The oldest one starts from something you can feel at any beach. On a sunny afternoon the sand burns your feet while the water is still cool, because land heats up much faster than the sea. The hot air over the land goes up, and cooler air from the sea comes in to fill its place, and that's the sea breeze. Now imagine the whole of India as the hot sand and the whole Indian Ocean as the cool water. Could the monsoon be a sea breeze that lasts for months?",
     "The second idea looks at the whole Earth. Around its middle there's a belt of clouds where air is always rising and it rains a lot. This belt moves during the year, because it follows the place where the Sun is strongest. In January it's south of the middle line, and in July it has moved north, and then it's right over India.",
@@ -864,7 +879,7 @@
    "one_view": "Cassini and Huygens measured this from close by, so scientists agree that it rains methane. How often it rains, and where the methane keeps coming from, they still don't know.",
    "art": "The moon Titan, half in shadow, against black space.",
    "context": "What would rain be like on a world where water is always frozen?",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "Titan is so cold, about 180 degrees below zero, that water is always frozen there. The ice is as hard as rock, and the hills and pebbles are made of it. So if it rains, it can't be raining water.",
     "It rains methane. On the Earth methane is a gas, and if your kitchen has piped gas, that's mostly what you're burning. On Titan it's cold enough for methane to be a liquid. It evaporates from lakes, makes clouds, and falls in big drops, slowly, because Titan pulls on things much less than the Earth does. Then it runs down in rivers to the lakes.",
@@ -886,6 +901,10 @@
      "art": "A flat orange ground with round pebbles lying on it.",
      "caption": "The ground of Titan, photographed by Huygens. The pebbles are made of ice, and the big ones are about as long as your hand."
     }
+   ],
+   "fold": 3,
+   "quiz": [
+    13
    ]
   },
   {
@@ -917,7 +936,8 @@
      "art": "A storm cloud with white balls of ice in it and strong wind blowing up, and a hailstone cut open with rings inside.",
      "caption": "The cut hailstone is made much bigger here so that you can see its rings."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "The real shape of a raindrop",
@@ -943,7 +963,8 @@
      "art": "A small round drop, a bigger drop shaped like a bun, and a very big one pushed up in the middle and breaking.",
      "caption": "All of them are falling down, so the air pushes at them from below."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "How long a drop stays in each place",
@@ -970,7 +991,8 @@
      "caption": "From the quickest to the slowest."
     }
    ],
-   "how": "a6"
+   "how": "a6",
+   "fold": 2
   },
   {
    "concept": "People are in the water cycle too",
@@ -1001,7 +1023,8 @@
      "art": "A box with 100 blue dots, marked cooler air, and a box with 107 dots, 7 of them red, marked 1 degree warmer.",
      "caption": "Seven more in every hundred doesn't look like much, but over a whole monsoon cloud it's a lot of water."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Living beings in the clouds",
@@ -1065,7 +1088,8 @@
      "art": "Six buckets marked rain and one bucket marked river.",
      "caption": "What Perrault found at the Seine. Five of the six buckets went somewhere else, and you know where now."
     }
-   ]
+   ],
+   "fold": 3
   }
  ],
  "agreed": [
@@ -3803,7 +3827,8 @@
    ],
    "a": 1,
    "why": "The roots drink water from the soil, it goes up the stem, and it comes out through tiny holes in the leaves. When you tie a bag over some leaves, you can catch it.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -3827,7 +3852,8 @@
    ],
    "a": 2,
    "why": "The air gets colder when it's pushed up, so it rains on the side where the wind comes from. Not much water is left for the far side. That dry side is called the rain shadow.",
-   "outcome": 5
+   "outcome": 5,
+   "card": 20
   },
   {
    "t": "mcq",
@@ -3863,7 +3889,8 @@
    ],
    "a": 2,
    "why": "It's about 180 degrees below zero there, so water is ice as hard as rock. But methane, which is a gas here, is a liquid in that cold. It falls from clouds and runs down in rivers to the lakes.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 22
   }
  ],
  "applications": [

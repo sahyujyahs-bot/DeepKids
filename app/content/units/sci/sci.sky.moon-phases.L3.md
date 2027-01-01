@@ -121,7 +121,7 @@ Does that mean the Moon doesn't turn? Try it yourself. Put a chair in the middle
 
 The Moon does the same. It turns round once in about 27 and a third days, and it goes round the Earth once in exactly the same time. So it is always turning just enough to keep the same side facing us. In the picture a small red arrow is stuck on that side of the Moon. At each of the four places the arrow points at the Earth, and it has pointed right, up, left and down on the way, which is one full turn.
 
-And if the Moon didn't turn at all? Walk round the chair again, but this time keep facing the door the whole way. Now the chair sees your face, then your side, then your back, then your other side. If the Moon were like that, we would get to see every side of it in the course of a month.
+And if the Moon didn't turn at all? Walk round the chair again, but this time keep facing the door the whole way. Now the chair sees your face, then your side, then your back, then your other side. If the Moon were like that, we would get to see every side of it in the course of a month. Is it only luck, then, that the two take the same time? No. Long ago the Moon turned faster, and the Earth's pull slowed the turning down till the two matched. ('How the Earth slowed the Moon's turning' tells you how.)
 - e.g. Most of the big moons of other planets keep one side towards their planet in the same way. Jupiter's moons Io, Europa, Ganymede and Callisto all do.
 - e.g. Pluto and its moon Charon both do it to each other. Each always shows the other the same side.
 ### How the Earth slowed the Moon's turning · *defined*
@@ -271,7 +271,7 @@ A tithi isn't exactly a day. It is the time the Moon takes to move one step furt
 
 Now there's a problem. Twelve Moon months make about 354 days. The year of the seasons, from one summer to the next, is about 365 days. So twelve Moon months fall 11 days short every year. If nobody did anything about it, Diwali would come 11 days earlier each year, and after some years it would be in summer. So about once every three years, when the shortfall has grown to about a month, the calendar adds one whole extra month, called adhik maas, and the festivals are back in their seasons. That keeps Diwali in autumn and Ugadi in spring.
 
-Not every calendar does this. The Islamic calendar follows only the Moon and adds no extra month, so Ramzan and Eid come about 11 days earlier every year and slowly move through all the seasons. Chinese, Jewish and Buddhist calendars follow the Moon too. Even Easter is set by the Moon: it is the Sunday after the first full Moon of spring.
+Not every calendar does this. The Islamic calendar follows only the Moon. Each of its months begins when people see the first thin crescent after the new Moon, just after sunset, and that's why everybody looks for the Moon on the evening before Eid. This calendar adds no extra month, so Ramzan and Eid come about 11 days earlier every year and slowly move through all the seasons. Chinese, Jewish and Buddhist calendars follow the Moon too. Even Easter is set by the Moon: it is the Sunday after the first full Moon of spring.
 - e.g. Diwali is on Amavasya. Holi, Karthigai Deepam, Guru Purnima, Buddha Purnima and Sharad Purnima are on full Moons. Ugadi comes just after a new Moon, and Eid begins when the new crescent is first seen.
 - e.g. Festivals that follow the Sun stay on nearly the same date each year. Makar Sankranti and Pongal are around 14 January, and Vishu is around 14 April.
 ### Living beings who keep time by the Moon · *debated*

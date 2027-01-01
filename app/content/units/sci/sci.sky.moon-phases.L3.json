@@ -263,7 +263,8 @@
    "perspectives": [],
    "one_view": "People have watched this order for thousands of years and it has never changed.",
    "context": "The names of the Moon's shapes, the order they come in, and how to tell a growing Moon from a shrinking one.",
-   "tier": "req"
+   "tier": "req",
+   "fold": 4
   },
   {
    "concept": "Why the Moon's month is 29 and a half days",
@@ -287,7 +288,7 @@
    "perspectives": [],
    "one_view": "Both numbers have been measured for more than two thousand years, and they come out the same every time.",
    "context": "Why a new Moon comes every 29 and a half days, though the Moon goes round the Earth in 27 and a third.",
-   "tier": "req"
+   "tier": "opt"
   },
   {
    "concept": "Each Moon shape rises at its own time",
@@ -314,7 +315,7 @@
    "perspectives": [],
    "one_view": "Moonrise times are printed in calendars years ahead and they come true every day.",
    "context": "The Moon is not only a night thing. Each of its shapes rises and sets at its own time, and this is why.",
-   "tier": "req",
+   "tier": "rec",
    "chart": {
     "type": "table",
     "title": "When each Moon shape is up (roughly, and it varies through the year)",
@@ -350,7 +351,8 @@
       "Noon"
      ]
     ]
-   }
+   },
+   "fold": 4
   },
   {
    "concept": "Why we always see the same face of the Moon",
@@ -360,7 +362,7 @@
    "more": [
     "Does that mean the Moon doesn't turn? Try it yourself. Put a chair in the middle of the room and walk round it slowly, keeping your face towards the chair all the time. The chair only ever sees your face. But think of what you were facing on the way: one wall, then the next, then the third, then the fourth. You have faced every wall of the room, so you did turn round, exactly once, in one walk round the chair.",
     "The Moon does the same. It turns round once in about 27 and a third days, and it goes round the Earth once in exactly the same time. So it is always turning just enough to keep the same side facing us. In the picture a small red arrow is stuck on that side of the Moon. At each of the four places the arrow points at the Earth, and it has pointed right, up, left and down on the way, which is one full turn.",
-    "And if the Moon didn't turn at all? Walk round the chair again, but this time keep facing the door the whole way. Now the chair sees your face, then your side, then your back, then your other side. If the Moon were like that, we would get to see every side of it in the course of a month."
+    "And if the Moon didn't turn at all? Walk round the chair again, but this time keep facing the door the whole way. Now the chair sees your face, then your side, then your back, then your other side. If the Moon were like that, we would get to see every side of it in the course of a month. Is it only luck, then, that the two take the same time? No. Long ago the Moon turned faster, and the Earth's pull slowed the turning down till the two matched. ('How the Earth slowed the Moon's turning' tells you how.)"
    ],
    "pics": [
     {
@@ -407,7 +409,10 @@
    "perspectives": [],
    "one_view": "Scientists have worked out the sums, and they see the same thing in the moons of other planets, so they agree on how it happened.",
    "context": "Why the Moon's turning matches its trip round the Earth so exactly: the Earth's pull slowed it down, like a brake.",
-   "tier": "req"
+   "tier": "opt",
+   "quiz": [
+    8
+   ]
   },
   {
    "concept": "The far side of the Moon is not dark",
@@ -434,7 +439,8 @@
    ],
    "art": "The far side of the Moon, photographed from a spacecraft: craters everywhere and hardly any dark plains.",
    "context": "The side of the Moon that we never see gets as much sunlight as our side, and it looks very different. Nobody is sure why yet.",
-   "tier": "opt"
+   "tier": "opt",
+   "fold": 3
   },
   {
    "concept": "Earthshine: the Earth lights up the Moon's night",
@@ -461,7 +467,8 @@
    "one_view": "Spacecraft near the Moon have photographed the bright Earth lighting up the Moon's night side, so everyone agrees.",
    "art": "The Earth seen from near the Moon, big and bright above the Moon's grey ground.",
    "context": "Why you can sometimes see the whole round Moon faintly when only a thin crescent is lit: the Earth is shining on it.",
-   "tier": "opt"
+   "tier": "opt",
+   "fold": 2
   },
   {
    "concept": "How was the Moon made?",
@@ -583,7 +590,8 @@
    "perspectives": [],
    "one_view": "The same thing makes our sunsets red. The Moon also looks darker in an eclipse when there is more dust in the Earth's air, which fits.",
    "context": "In a total lunar eclipse the Moon goes red and doesn't vanish. The red light is sunlight that has bent through the Earth's air.",
-   "tier": "req"
+   "tier": "opt",
+   "fold": 3
   },
   {
    "concept": "Why we don't get an eclipse every month",
@@ -615,7 +623,8 @@
    "perspectives": [],
    "one_view": "The tilt has been measured, and eclipses come exactly when the sums done with this tilt say they will.",
    "context": "Eclipses need the Sun, the Earth and the Moon in a straight line. The Moon's tilted path is why that happens only now and then, and it is where the names Rahu and Ketu come in.",
-   "tier": "rec"
+   "tier": "rec",
+   "fold": 4
   },
   {
    "concept": "Aryabhata explains the Moon and eclipses, 499 CE",
@@ -635,7 +644,8 @@
    "one_view": "His book has come down to us, so there is no doubt about what he wrote. What Brahmagupta really thought is still discussed.",
    "art": "Aryabhata writing on palm-leaf pages by lamplight, with a drawing beside him of the Sun, the Earth's shadow and a darkened Moon.",
    "context": "About 1,500 years ago an Indian astronomer explained the Moon's light and eclipses with shadows. What he wrote, and who argued with him.",
-   "tier": "opt"
+   "tier": "opt",
+   "fold": 3
   },
   {
    "concept": "Wang Zhenyi's eclipse in a garden",
@@ -684,7 +694,7 @@
     "In Indian calendars a month is one round of the Moon's shapes. It has two halves. Shukla Paksha is the bright half, from Amavasya to Purnima, when the Moon is growing, and Krishna Paksha is the dark half, when the Moon is shrinking. Each half has 15 Moon days, called tithis, so a month has 30 tithis. In much of North India the month ends on Purnima, and in much of South and West India it ends on Amavasya.",
     "A tithi isn't exactly a day. It is the time the Moon takes to move one step further away from the Sun in the sky, where a step is one thirtieth of the whole way round (12 degrees out of 360). The Moon goes a little faster on some parts of its path and a little slower on others, so a tithi can be a few hours shorter or longer than a day.",
     "Now there's a problem. Twelve Moon months make about 354 days. The year of the seasons, from one summer to the next, is about 365 days. So twelve Moon months fall 11 days short every year. If nobody did anything about it, Diwali would come 11 days earlier each year, and after some years it would be in summer. So about once every three years, when the shortfall has grown to about a month, the calendar adds one whole extra month, called adhik maas, and the festivals are back in their seasons. That keeps Diwali in autumn and Ugadi in spring.",
-    "Not every calendar does this. The Islamic calendar follows only the Moon and adds no extra month, so Ramzan and Eid come about 11 days earlier every year and slowly move through all the seasons. Chinese, Jewish and Buddhist calendars follow the Moon too. Even Easter is set by the Moon: it is the Sunday after the first full Moon of spring."
+    "Not every calendar does this. The Islamic calendar follows only the Moon. Each of its months begins when people see the first thin crescent after the new Moon, just after sunset, and that's why everybody looks for the Moon on the evening before Eid. This calendar adds no extra month, so Ramzan and Eid come about 11 days earlier every year and slowly move through all the seasons. Chinese, Jewish and Buddhist calendars follow the Moon too. Even Easter is set by the Moon: it is the Sunday after the first full Moon of spring."
    ],
    "examples": [
     "Diwali is on Amavasya. Holi, Karthigai Deepam, Guru Purnima, Buddha Purnima and Sharad Purnima are on full Moons. Ugadi comes just after a new Moon, and Eid begins when the new crescent is first seen.",
@@ -723,7 +733,10 @@
    ],
    "art": "Three pictures: corals under a full Moon with tiny pink eggs rising, a dung beetle rolling a ball under the Moon, and a lion out on a dark night with no Moon.",
    "context": "Corals, dung beetles and lions all live by the Moon in some way. Whether people do too is still argued about.",
-   "tier": "rec"
+   "tier": "opt",
+   "quiz": [
+    18
+   ]
   },
   {
    "concept": "The Earth and the Moon go round each other",
@@ -752,10 +765,7 @@
    "one_view": "The Earth's small circle has been measured, and the laser timings are repeated every year.",
    "context": "The Moon doesn't go round a still Earth. Both go round a point they share, and each has changed the other.",
    "tier": "opt",
-   "quiz": [
-    6,
-    7
-   ]
+   "fold": 4
   },
   {
    "concept": "The perfect eclipse will not last for ever",
@@ -781,7 +791,8 @@
    "perspectives": [],
    "one_view": "The sizes and distances have been measured very exactly, and so has the Moon's slow move away from us.",
    "context": "The Moon fits over the Sun almost exactly in a total solar eclipse. That is a piece of luck of our time, and the Moon is slowly moving out of it.",
-   "tier": "opt"
+   "tier": "opt",
+   "fold": 3
   }
  ],
  "agreed": [
@@ -3168,8 +3179,7 @@
    ],
    "a": 1,
    "why": "The Earth turns round once a day, so the whole sky seems to move over us from east to west. The Moon also goes round the Earth, which is why it rises about 50 minutes later each day. It does not rise and set because of anything the Sun does to it.",
-   "outcome": 2,
-   "card": 20
+   "outcome": 2
   },
   {
    "t": "mcq",
@@ -3181,8 +3191,7 @@
    ],
    "a": 1,
    "outcome": 2,
-   "why": "We see one face only because the Moon turns exactly once in each trip round us. If it turned twice, it would show us every side of itself in a month. 'The same face' forgets that one face stays towards us only because the turning and the trip take the same time.",
-   "card": 20
+   "why": "We see one face only because the Moon turns exactly once in each trip round us. If it turned twice, it would show us every side of itself in a month. 'The same face' forgets that one face stays towards us only because the turning and the trip take the same time."
   },
   {
    "t": "mcq",
@@ -3194,7 +3203,8 @@
    ],
    "a": 1,
    "outcome": 2,
-   "why": "The Earth's pull has already slowed the Moon until one face stayed towards us, so that part is finished. But the Moon's pull on our seas works like a gentle brake on the Earth's turning. Our days get longer by about 2 thousandths of a second in every hundred years."
+   "why": "The Earth's pull has already slowed the Moon until one face stayed towards us, so that part is finished. But the Moon's pull on our seas works like a gentle brake on the Earth's turning. Our days get longer by about 2 thousandths of a second in every hundred years.",
+   "card": 7
   },
   {
    "t": "mcq",
@@ -3316,7 +3326,8 @@
    ],
    "a": 2,
    "outcome": 6,
-   "why": "Millions of red crabs walk to the sea and let their eggs go when the Moon is a shrinking half Moon, which is when the tide rises and falls the least. Many corals also let out their eggs together soon after a full Moon. Mango trees and sunflowers do not follow the Moon in this way."
+   "why": "Millions of red crabs walk to the sea and let their eggs go when the Moon is a shrinking half Moon, which is when the tide rises and falls the least. Many corals also let out their eggs together soon after a full Moon. Mango trees and sunflowers do not follow the Moon in this way.",
+   "card": 19
   }
  ],
  "applications": [

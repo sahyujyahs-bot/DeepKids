@@ -75,7 +75,7 @@ You can't look inside an atom with your eyes, and an ordinary microscope won't h
 
 They measured something that atoms do. Then they asked, what would an atom have to be like inside, for this to happen? The answer is a kind of picture, or sometimes only a set of rules, and we call it a model. You keep a model as long as it explains what people measure. When somebody measures something that doesn't fit, the model has to be changed, or someone has to think of a new one.
 
-For the atom there have been five famous models. John Dalton made his to explain how much of one gas joins with another. J. J. Thomson had found that there's charge inside atoms, and Ernest Rutherford had tiny particles that bounced back from thin metal. Niels Bohr wanted to explain the colours of glowing hydrogen. The fifth one, the quantum model, explains all of these, and we still use it. When you read about each one, look for what it couldn't explain, because that's why somebody had to make the next one.
+For the atom there have been five famous models. John Dalton made his to explain how much of one gas joins with another. (His atom was only a hard ball. Chemists still use it when they count atoms, because for counting a ball is enough.) J. J. Thomson had found that there's charge inside atoms, and Ernest Rutherford had tiny particles that bounced back from thin metal. Niels Bohr wanted to explain the colours of glowing hydrogen. The fifth one, the quantum model, explains all of these, and we still use it. When you read about each one, look for what it couldn't explain, because that's why somebody had to make the next one.
 - e.g. A road map of Chennai and a metro map of Chennai are both right, and each leaves out something the other one shows. Models of the atom are like that too.
 - e.g. Chemists still use Dalton's ball when they want to count atoms, because for counting it gives the right answer.
 - **Ernst Mach, a physicist in Vienna in the late 1800s:** He said that science should talk only about what can be observed. Nobody had seen an atom, so for him atoms were a useful way of doing sums and he wouldn't call them real. People say that when someone talked of atoms he asked, 'Have you seen one?'
@@ -111,7 +111,7 @@ Then in 1909 Hans Geiger and Ernest Marsden in Manchester fired particles at thi
 ### Why an electron can't be going round like a planet · *defined*
 **Definition:** A charge that keeps changing direction gives off light and loses energy. So by the old laws of electricity an electron circling a nucleus would fall into it almost at once.
 
-After this test people imagined the atom like a tiny Sun with planets, the nucleus in the middle and the electrons going round it. You may have seen it drawn like that on books and stickers. The Earth has been going round the Sun for more than four hundred crore years and hasn't fallen in, so why shouldn't an electron do the same?
+In 1911 Ernest Rutherford worked out that all the plus in an atom is in a tiny, heavy nucleus. He knew it because very fast particles were fired at thin metal, and a few of them bounced straight back. After that people imagined the atom like a tiny Sun with planets, the nucleus in the middle and the electrons going round it. You may have seen it drawn like that on books and stickers. The Earth has been going round the Sun for more than four hundred crore years and hasn't fallen in, so why shouldn't an electron do the same?
 
 The trouble is that an electron has charge, and when something with charge keeps changing its speed or its direction, it gives off light or radio waves. A radio tower works like that, electrons are pushed up and down in the metal and radio waves go out. An electron that's going round is changing its direction all the time, so it should be giving off light all the time.
 
@@ -152,7 +152,7 @@ While the electron stays on a level it doesn't give off any light. (By the laws 
 
 So now the four lines make sense. A drop from level 3 to level 2 always leaves exactly the same energy, so it's always the same red. From 4 to 2 you get the blue-green, and from 5 and from 6 you get the two violets. There's no other level in between, so there's no other colour in between either. And the electricity in the tube keeps knocking electrons up to the higher levels again, so the glow goes on.
 
-Bohr also worked out Balmer's number, 364.5, from things that people had measured long before, like the charge and the mass of the electron. So they had to take him seriously. But his model worked only for hydrogen, which has one electron. Helium has two, and there the numbers came out wrong. And why should only some energies be allowed? He didn't know that either.
+A teacher called Johann Balmer had already found a rule that gives the wavelengths of these four lines. There's a number in it, 364.5, and nobody knew where it came from. Bohr worked out that number from things that people had measured long before, like the charge and the mass of the electron. So they had to take him seriously. But his model worked only for hydrogen, which has one electron. Helium has two, and there the numbers came out wrong. And why should only some energies be allowed? He didn't know that either.
 - e.g. We say 'up' and 'down', but an electron on level 3 isn't up in the air. It has more energy, and it's usually found further from the nucleus.
 - e.g. A glow-in-the-dark sticker works with levels too. Light lifts electrons in it, and they come back down slowly, so it goes on glowing after you switch off the lamp.
 - **Ernest Rutherford, in a letter to Bohr in March 1913:** He liked what Bohr had done, but he asked a hard question. The colour depends on where the electron stops. So how does it know, when it starts, where it's going to stop? Bohr's model had no answer.
@@ -208,7 +208,7 @@ Orbitals come in groups. The ones in a group are about the same size and have ab
 
 How many orbitals are in each shell? That depends on how many wave patterns fit, and Schrödinger's equation tells you. In shell 1 there's only one that fits, a round one. In shell 2 there are four: a round one and three that are in two parts. These three have the same shape, but one points left and right, one up and down, and one front and back. In the bigger shells more patterns fit, 9 in shell 3 and 16 in shell 4.
 
-Each orbital can hold two electrons, so now it's only counting. Shell 1 has room for 2. Shell 2 has 4 orbitals, so 8 electrons. Shell 3 has room for 18 and shell 4 for 32. (Look at 1, 4, 9 and 16. Do you know these numbers? They're 1 times 1, 2 times 2, 3 times 3 and 4 times 4.)
+Each orbital can hold two electrons and no more. (The two have to be different in one thing, which is called spin and can only be up or down. 'Only two electrons fit in one orbital' tells you about it.) So now it's only counting. Shell 1 has room for 2. Shell 2 has 4 orbitals, so 8 electrons. Shell 3 has room for 18 and shell 4 for 32. (Look at 1, 4, 9 and 16. Do you know these numbers? They're 1 times 1, 2 times 2, 3 times 3 and 4 times 4.)
 
 Chemists knew the numbers 2, 8, 18 and 32 long before this, because that's how the elements arrange themselves when you put the ones that behave alike together. They had no idea where the numbers came from. Then the same numbers came out of an equation for a wave, together with Pauli's rule, and it's one of the best reasons we have to trust the quantum model.
 - e.g. For shell 3 you do 3 times 3, which is 9 orbitals, and 9 times 2 is 18 electrons.
@@ -852,9 +852,9 @@ Nobody on the bank had an answer to that, and Selvarani went back to her rake.
 10. (mcq) Iron rusts in damp air, and somebody says, 'Iron wants to give its electrons to oxygen.' How could you say it better?  
    Options: Iron already has a full outer shell / Iron is lighter than oxygen / When iron and oxygen have joined, there's less energy in them than before, and the rest has gone out  
    **Answer:** When iron and oxygen have joined, there's less energy in them than before, and the rest has gone out. *Why:* We can't measure what iron wants. We can measure the energy before and after, and after rusting it's less.
-11. (mcq) In 1962 Neil Bartlett made a compound of xenon. Why was that so important?  
-   Options: It showed that a rule in all the books was wrong / It showed that xenon is a metal / It showed that chlorine wants electrons  
-   **Answer:** It showed that a rule in all the books was wrong. *Why:* Everybody had learned that noble gases can't form compounds. Bartlett looked at the measured numbers, saw that it might work, and tried it.
+11. (mcq) The wire in an old light bulb gets so hot that air would burn it, so the bulb is filled with argon. Why doesn't the argon do anything to the wire?  
+   Options: Argon holds its electrons strongly, and it has no low place free for another one / Argon has no electrons to give / Argon is too heavy to get near the wire  
+   **Answer:** Argon holds its electrons strongly, and it has no low place free for another one. *Why:* Argon is 2, 8, 8. Pulling an electron off it costs a lot, and a new one would have to start shell 4, where hardly anything would hold it. So there's no energy to be gained either way, and nothing happens.
 12. (mcq) Which of these do physicists still argue about?  
    Options: How many electrons argon has / What an electron is doing when nothing detects it / Which colours glowing hydrogen gives  
    **Answer:** What an electron is doing when nothing detects it. *Why:* You can count argon's electrons and measure hydrogen's colours. But what an electron does when nothing detects it, nobody has been able to find out.
@@ -934,9 +934,9 @@ Why the Very Small Is Strange (sci.the-very-small.L5): Topic-level song
 - Helium, neon and argon are alike in something. What is it? → They hardly join with anything, because their outer electrons are held strongly and there's no good place for another.
 
 ## Plan
-- Start options: e1, story, big_questions, cards, g1, a1
-- Default order: intro → e1 → summary → terms → explanations → story → a1 → g1 → how_we_found_out → agreed → challenging → ch1 → big_questions → open_questions → roots → quiz → a2 → a3 → p1 → ws-core → ws-stretch → ws-challenge
-- Core: e1, a1, g1
+- Start options: e1, story, big_questions, cards, g1, a3
+- Default order: intro → e1 → summary → terms → explanations → story → a3 → g1 → how_we_found_out → agreed → challenging → ch1 → big_questions → open_questions → roots → quiz → a2 → a1 → p1 → ws-core → ws-stretch → ws-challenge
+- Core: e1, a3, g1
 
 ## Sources
 - DeepKids writer rules (RULES_COMBINED.md) and the founder's rules restated on 9 December 2026

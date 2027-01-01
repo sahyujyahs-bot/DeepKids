@@ -75,7 +75,7 @@
    "description": "You can't look inside an atom with your eyes, and an ordinary microscope won't help either. An atom is thousands of times smaller than one wave of the light we see with. So how did anyone draw that picture with a nucleus and electrons?",
    "more": [
     "They measured something that atoms do. Then they asked, what would an atom have to be like inside, for this to happen? The answer is a kind of picture, or sometimes only a set of rules, and we call it a model. You keep a model as long as it explains what people measure. When somebody measures something that doesn't fit, the model has to be changed, or someone has to think of a new one.",
-    "For the atom there have been five famous models. John Dalton made his to explain how much of one gas joins with another. J. J. Thomson had found that there's charge inside atoms, and Ernest Rutherford had tiny particles that bounced back from thin metal. Niels Bohr wanted to explain the colours of glowing hydrogen. The fifth one, the quantum model, explains all of these, and we still use it. When you read about each one, look for what it couldn't explain, because that's why somebody had to make the next one."
+    "For the atom there have been five famous models. John Dalton made his to explain how much of one gas joins with another. (His atom was only a hard ball. Chemists still use it when they count atoms, because for counting a ball is enough.) J. J. Thomson had found that there's charge inside atoms, and Ernest Rutherford had tiny particles that bounced back from thin metal. Niels Bohr wanted to explain the colours of glowing hydrogen. The fifth one, the quantum model, explains all of these, and we still use it. When you read about each one, look for what it couldn't explain, because that's why somebody had to make the next one."
    ],
    "examples": [
     "A road map of Chennai and a metro map of Chennai are both right, and each leaves out something the other one shows. Models of the atom are like that too.",
@@ -128,7 +128,7 @@
    ],
    "art": "Two rows of jars. 1 gram of hydrogen and 8 grams of oxygen make 9 grams of water. With 10 grams of oxygen there are still 9 grams of water and 2 grams of oxygen left.",
    "context": "The first modern model of the atom, and the weighing it came from.",
-   "tier": "req",
+   "tier": "opt",
    "pics": [
     {
      "at": 0,
@@ -168,7 +168,7 @@
    ],
    "art": "Thomson's pink ball with electrons sitting in it, beside Nagaoka's heavy centre with a ring of electrons.",
    "context": "Two sensible models that competed, and the test that decided between them.",
-   "tier": "req",
+   "tier": "opt",
    "pics": [
     {
      "at": 1,
@@ -186,7 +186,7 @@
    "concept": "Why an electron can't be going round like a planet",
    "status": "defined",
    "definition": "A charge that keeps changing direction gives off light and loses energy. So by the old laws of electricity an electron circling a nucleus would fall into it almost at once.",
-   "description": "After this test people imagined the atom like a tiny Sun with planets, the nucleus in the middle and the electrons going round it. You may have seen it drawn like that on books and stickers. The Earth has been going round the Sun for more than four hundred crore years and hasn't fallen in, so why shouldn't an electron do the same?",
+   "description": "In 1911 Ernest Rutherford worked out that all the plus in an atom is in a tiny, heavy nucleus. He knew it because very fast particles were fired at thin metal, and a few of them bounced straight back. After that people imagined the atom like a tiny Sun with planets, the nucleus in the middle and the electrons going round it. You may have seen it drawn like that on books and stickers. The Earth has been going round the Sun for more than four hundred crore years and hasn't fallen in, so why shouldn't an electron do the same?",
    "more": [
     "The trouble is that an electron has charge, and when something with charge keeps changing its speed or its direction, it gives off light or radio waves. A radio tower works like that, electrons are pushed up and down in the metal and radio waves go out. An electron that's going round is changing its direction all the time, so it should be giving off light all the time.",
     "Light carries energy away. (Energy is a number that physicists work out. It tells you how much it takes to move something, to heat it or to pull it apart, and if you add up all of it, before and after, the total is always the same. What it finally is, nobody can say.) That energy has to come from the electron. So it has a little less energy, and it comes a little closer to the nucleus. There it goes round faster, gives off more light and comes closer still, till it falls in. For a hydrogen atom you can work out how long that takes, and it's about a hundred-billionth of a second.",
@@ -227,7 +227,7 @@
    "one_view": "Anyone with a hydrogen lamp and a prism can see these lines, and they've been measured again and again for more than a hundred and fifty years.",
    "art": "Two rows. Sunlight goes through a prism and spreads into every colour. Light from glowing hydrogen goes through a prism and gives four thin lines on black.",
    "context": "The measurement that the next models had to explain: an atom gives off only certain exact colours.",
-   "tier": "req",
+   "tier": "rec",
    "pics": [
     {
      "at": 1,
@@ -258,14 +258,15 @@
    "one_view": "The rule agrees with the measured lines, so nobody doubts it. What people didn't have in 1885 was the reason.",
    "art": "A table with the sums for 3, 4, 5 and 6, giving 656, 486, 434 and 410.",
    "context": "The number rule that Bohr later explained.",
-   "tier": "rec",
+   "tier": "opt",
    "pics": [
     {
      "at": 1,
      "art": "A table with the sums for 3, 4, 5 and 6, giving 656, 486, 434 and 410.",
      "caption": "The same sum four times, starting with 3, 4, 5 and 6."
     }
-   ]
+   ],
+   "fold": 2
   },
   {
    "concept": "Bohr's guess: an electron can have only some energies",
@@ -275,7 +276,7 @@
    "more": [
     "While the electron stays on a level it doesn't give off any light. (By the laws of electricity it should, and Bohr couldn't say why it doesn't. He just said that this is how it must be.) But when it drops from a higher level to a lower one, it has some energy left over, and this goes out of the atom as light. If the drop is small there's less energy, and you get red. If the drop is bigger you get blue-green or violet, because violet light carries more energy than red.",
     "So now the four lines make sense. A drop from level 3 to level 2 always leaves exactly the same energy, so it's always the same red. From 4 to 2 you get the blue-green, and from 5 and from 6 you get the two violets. There's no other level in between, so there's no other colour in between either. And the electricity in the tube keeps knocking electrons up to the higher levels again, so the glow goes on.",
-    "Bohr also worked out Balmer's number, 364.5, from things that people had measured long before, like the charge and the mass of the electron. So they had to take him seriously. But his model worked only for hydrogen, which has one electron. Helium has two, and there the numbers came out wrong. And why should only some energies be allowed? He didn't know that either."
+    "A teacher called Johann Balmer had already found a rule that gives the wavelengths of these four lines. There's a number in it, 364.5, and nobody knew where it came from. Bohr worked out that number from things that people had measured long before, like the charge and the mass of the electron. So they had to take him seriously. But his model worked only for hydrogen, which has one electron. Helium has two, and there the numbers came out wrong. And why should only some energies be allowed? He didn't know that either."
    ],
    "examples": [
     "We say 'up' and 'down', but an electron on level 3 isn't up in the air. It has more energy, and it's usually found further from the nucleus.",
@@ -333,7 +334,7 @@
    ],
    "art": "A string tied at two ends, swinging as one loop, two loops and three loops. A fourth string with two and a half loops misses its knot and is crossed out.",
    "context": "The reason for the energy levels: a wave that is held can only have certain patterns.",
-   "tier": "req",
+   "tier": "rec",
    "pics": [
     {
      "at": 0,
@@ -345,7 +346,8 @@
      "art": "A string held by two knots beside an electron's cloud held by the nucleus.",
      "caption": "On the left the knots do the holding, on the right the red nucleus does it."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "An orbital is a map of where you may find the electron",
@@ -419,14 +421,15 @@
    ],
    "art": "A box with an up arrow and a down arrow in it, marked full. A third arrow goes to an empty box higher up.",
    "context": "The rule that keeps electrons from all going into the lowest orbital.",
-   "tier": "req",
+   "tier": "opt",
    "pics": [
     {
      "at": 1,
      "art": "A box with an up arrow and a down arrow in it, marked full. A third arrow goes to an empty box higher up.",
      "caption": "Each box is an orbital, and each arrow is an electron. The red arrows are spin up and the blue one is spin down."
     }
-   ]
+   ],
+   "fold": 2
   },
   {
    "concept": "Why the shells have room for 2, 8, 18 and 32",
@@ -435,7 +438,7 @@
    "description": "Orbitals come in groups. The ones in a group are about the same size and have about the same energy, and we call such a group a shell. Shell 1 is the smallest and the closest to the nucleus, shell 2 is bigger, and it goes on like that outwards.",
    "more": [
     "How many orbitals are in each shell? That depends on how many wave patterns fit, and Schrödinger's equation tells you. In shell 1 there's only one that fits, a round one. In shell 2 there are four: a round one and three that are in two parts. These three have the same shape, but one points left and right, one up and down, and one front and back. In the bigger shells more patterns fit, 9 in shell 3 and 16 in shell 4.",
-    "Each orbital can hold two electrons, so now it's only counting. Shell 1 has room for 2. Shell 2 has 4 orbitals, so 8 electrons. Shell 3 has room for 18 and shell 4 for 32. (Look at 1, 4, 9 and 16. Do you know these numbers? They're 1 times 1, 2 times 2, 3 times 3 and 4 times 4.)",
+    "Each orbital can hold two electrons and no more. (The two have to be different in one thing, which is called spin and can only be up or down. 'Only two electrons fit in one orbital' tells you about it.) So now it's only counting. Shell 1 has room for 2. Shell 2 has 4 orbitals, so 8 electrons. Shell 3 has room for 18 and shell 4 for 32. (Look at 1, 4, 9 and 16. Do you know these numbers? They're 1 times 1, 2 times 2, 3 times 3 and 4 times 4.)",
     "Chemists knew the numbers 2, 8, 18 and 32 long before this, because that's how the elements arrange themselves when you put the ones that behave alike together. They had no idea where the numbers came from. Then the same numbers came out of an equation for a wave, together with Pauli's rule, and it's one of the best reasons we have to trust the quantum model."
    ],
    "examples": [
@@ -457,7 +460,8 @@
      "art": "Rows of boxes: 1 for shell 1, 4 for shell 2, 9 for shell 3 and 16 for shell 4, with an up arrow and a down arrow in every box.",
      "caption": "Count the boxes, then the arrows."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Building the first 18 atoms, one electron at a time",
@@ -515,13 +519,17 @@
    ],
    "art": "Shell 3 with 8 filled lower places and 10 empty higher places. Shell 4's first two places lie between them, and the 19th electron is in one of these.",
    "context": "Why shell 3 seems to stop at 8, and where the filling rule goes wrong.",
-   "tier": "rec",
+   "tier": "opt",
    "pics": [
     {
      "at": 2,
      "art": "Shell 3 with 8 filled lower places and 10 empty higher places. Shell 4's first two places lie between them, and the 19th electron is in one of these.",
      "caption": "Grey dots are places that are already full, dashed rings are free places. The red dot is potassium's 19th electron."
     }
+   ],
+   "fold": 3,
+   "quiz": [
+    7
    ]
   },
   {
@@ -578,13 +586,16 @@
    ],
    "art": "The first 18 elements in eight columns with the number of outer electrons above each column. The first column is pink, the seventh green and the eighth violet.",
    "context": "How shells explain the rows and columns of the periodic table.",
-   "tier": "req",
+   "tier": "opt",
    "pics": [
     {
      "at": 1,
      "art": "The first 18 elements in eight columns with the number of outer electrons above each column. The first column is pink, the seventh green and the eighth violet.",
      "caption": "Pink: one outer electron. (Hydrogen is a gas and not a metal, so it's the odd one there.) Green: seven, with one free place. Violet: full, or 8."
     }
+   ],
+   "quiz": [
+    9
    ]
   },
   {
@@ -651,7 +662,8 @@
      "art": "A line with caesium 0.8, sodium 0.9, hydrogen 2.2, carbon 2.6, chlorine 3.2, oxygen 3.4 and fluorine 4.0.",
      "caption": "Pauling's scale. The bigger the number, the stronger the pull."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Do atoms want a full shell? Let's count the energy",
@@ -711,7 +723,7 @@
    "one_view": "People have mapped this pattern with X-rays since 1913, and salt was one of the first crystals they did. Nobody disagrees about it.",
    "art": "One layer of a salt crystal: small sodium ions marked plus and bigger chloride ions marked minus, taking turns in straight rows. One sodium ion is ringed.",
    "context": "What a salt crystal looks like inside, and why salt is so different from sodium and chlorine.",
-   "tier": "req",
+   "tier": "opt",
    "pics": [
     {
      "at": 1,
@@ -745,7 +757,8 @@
      "art": "Two drawings of neon. On the left an electron is pulled away, which costs 22. On the right a new electron finds no free place and hardly any pull.",
      "caption": "The two things an atom could do, and why neither happens with neon."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "Neil Bartlett makes a noble gas react",
@@ -765,7 +778,7 @@
    "one_view": "Anyone with the right laboratory can make these compounds and weigh them, so nobody doubts them. People remember Bartlett because he trusted a measured number more than a rule in a book.",
    "art": "Three bars. Neon 21.6, oxygen with two atoms joined 12.1, xenon 12.1.",
    "context": "A rule in every textbook that turned out to be wrong, and how one person noticed.",
-   "tier": "rec",
+   "tier": "opt",
    "pics": [
     {
      "at": 1,
@@ -777,7 +790,8 @@
      "art": "A flask of colourless xenon and a flask of dark red gas, and then a flask with an orange-yellow solid at the bottom.",
      "caption": "The two gases, and what came out when they met."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Sharing electrons, and everything between sharing and giving",
@@ -797,7 +811,7 @@
    "one_view": "You can measure how differently two atoms pull, and from that you can tell quite well where the electrons will be. Chemists agree that one kind of join changes slowly into the other.",
    "art": "Three rows. Two chlorine atoms with the shared pair in the middle, hydrogen and oxygen with the pair near oxygen, and sodium and chlorine with the electron on chlorine.",
    "context": "How giving, taking and sharing belong together.",
-   "tier": "rec",
+   "tier": "opt",
    "pics": [
     {
      "at": 1,
@@ -809,7 +823,8 @@
      "art": "A block of copper with rows of plus ions and small blue electrons spread everywhere between them.",
      "caption": "Copper. The orange balls stay in their rows, and the blue electrons move about."
     }
-   ]
+   ],
+   "fold": 2
   },
   {
    "concept": "Your cells live by handing electrons along",
@@ -836,7 +851,8 @@
      "art": "Four round proteins in a thin skin. An electron goes from food to the first, then to the second, third and fourth, and then to oxygen.",
      "caption": "Follow the red dot from left to right."
     }
-   ]
+   ],
+   "fold": 2
   },
   {
    "concept": "Why gold is yellow",
@@ -870,7 +886,8 @@
      "art": "A silvery disc marked 'sums without relativity' and a yellow disc marked 'sums with relativity'.",
      "caption": "What the sums say about the colour of gold."
     }
-   ]
+   ],
+   "fold": 2
   },
   {
    "concept": "Is this the last model of the atom?",
@@ -900,13 +917,16 @@
    ],
    "art": "The five models in a row, from Dalton's ball to the cloud, and then an empty frame with a question mark.",
    "context": "What the quantum model leaves open, and what science can't say yet about matter.",
-   "tier": "rec",
+   "tier": "opt",
    "pics": [
     {
      "at": 2,
      "art": "The five models in a row, from Dalton's ball to the cloud, and then an empty frame with a question mark.",
      "caption": "Five models so far."
     }
+   ],
+   "quiz": [
+    12
    ]
   }
  ],
@@ -1560,7 +1580,8 @@
      "think": "If the swap alone is a loss, where is the real reason for it?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Full Shell Test: seeds on three rings, and who gives, who takes\": large sheet of paper, pencil and a ruler, piece of thread about 30 centimetres long, 18 small seeds of one kind, sheet of notebook paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"The Full Shell Test: seeds on three rings, and who gives, who takes\": large sheet of paper, pencil and a ruler, piece of thread about 30 centimetres long, 18 small seeds of one kind, sheet of notebook paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   }
  ],
  "activities": [
@@ -1659,7 +1680,8 @@
      "think": "Balmer found the rule in 1885, and for 28 years nobody knew why it worked. Would you say that people understood it?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Crowding Strip: where do hydrogen's colour lines fall?\": strip of paper 32 centimetres long and about 4 centimetres wide, pencil and coloured pencils, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"The Crowding Strip: where do hydrogen's colour lines fall?\": strip of paper 32 centimetres long and about 4 centimetres wide, pencil and coloured pencils, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   },
   {
    "id": "a2",
@@ -1735,7 +1757,8 @@
      "think": "Shells explain the big drops, and they can't explain the small dips. So is the idea of shells right or wrong?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"The Energy Mountain Range: the cost of pulling one electron off the first 18 atoms\": squared paper or a graph page, pencil and a ruler, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"The Energy Mountain Range: the cost of pulling one electron off the first 18 atoms\": squared paper or a graph page, pencil and a ruler, coloured pencils. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   },
   {
    "id": "a3",
@@ -1810,7 +1833,8 @@
      "think": "There are places in shell 5 that no atom has ever filled. Are they there?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Boxes for Electrons: why the shells hold 2, 8, 18 and 32\": squared paper or a plain page, pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"Boxes for Electrons: why the shells hold 2, 8, 18 and 32\": squared paper or a plain page, pencil, ruler. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   }
  ],
  "projects": [
@@ -3365,7 +3389,8 @@
    ],
    "a": 2,
    "why": "An electron goes to the free place with the lowest energy. The free places in shell 3 are a little higher than the first place of shell 4. So having room isn't enough.",
-   "outcome": 3
+   "outcome": 3,
+   "card": 14
   },
   {
    "t": "mcq",
@@ -3389,7 +3414,8 @@
    ],
    "a": 1,
    "why": "It isn't hard to make a table that fits what everybody already knows. But if you say beforehand what will be found, and it's found, there must be something in it.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 16
   },
   {
    "t": "mcq",
@@ -3405,15 +3431,15 @@
   },
   {
    "t": "mcq",
-   "p": "In 1962 Neil Bartlett made a compound of xenon. Why was that so important?",
+   "p": "The wire in an old light bulb gets so hot that air would burn it, so the bulb is filled with argon. Why doesn't the argon do anything to the wire?",
    "opts": [
-    "It showed that a rule in all the books was wrong",
-    "It showed that xenon is a metal",
-    "It showed that chlorine wants electrons"
+    "Argon holds its electrons strongly, and it has no low place free for another one",
+    "Argon has no electrons to give",
+    "Argon is too heavy to get near the wire"
    ],
    "a": 0,
-   "why": "Everybody had learned that noble gases can't form compounds. Bartlett looked at the measured numbers, saw that it might work, and tried it.",
-   "outcome": 5
+   "why": "Argon is 2, 8, 8. Pulling an electron off it costs a lot, and a new one would have to start shell 4, where hardly anything would hold it. So there's no energy to be gained either way, and nothing happens.",
+   "outcome": 4
   },
   {
    "t": "mcq",
@@ -3425,7 +3451,8 @@
    ],
    "a": 1,
    "why": "You can count argon's electrons and measure hydrogen's colours. But what an electron does when nothing detects it, nobody has been able to find out.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 26
   }
  ],
  "applications": [
@@ -3687,7 +3714,7 @@
    "big_questions",
    "cards",
    "g1",
-   "a1"
+   "a3"
   ],
   "default_order": [
    "intro",
@@ -3696,7 +3723,7 @@
    "terms",
    "explanations",
    "story",
-   "a1",
+   "a3",
    "g1",
    "how_we_found_out",
    "agreed",
@@ -3707,7 +3734,7 @@
    "roots",
    "quiz",
    "a2",
-   "a3",
+   "a1",
    "p1",
    "ws-core",
    "ws-stretch",
@@ -3715,7 +3742,7 @@
   ],
   "core": [
    "e1",
-   "a1",
+   "a3",
    "g1"
   ],
   "spine": [
