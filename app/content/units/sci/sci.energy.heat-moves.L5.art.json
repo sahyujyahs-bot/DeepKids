@@ -324,6 +324,17 @@
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
   "ar": 1.332
  },
+ "spot.5": {
+  "src": "media/img/sci.energy.heat-moves.L5/spot.5.webp",
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.346,
+  "crop": [
+   0.0595,
+   0.0,
+   0.9405,
+   0.9309
+  ]
+ },
  "story.0": {
   "src": "media/img/sci.energy.heat-moves.L5/story.0.webp",
   "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
