@@ -47,7 +47,7 @@ def both():
     return big(400, 60, 'The bulb and the LED in one loop', 34) + b + bulb(265, top - 54, False) + resistor(410, top) + led(545, top - 92, True) + wire(f'M591,{top - 24} L600,{top - 24} L600,{top}', B) + wire(f'M499,{top} L470,{top}', '#6b7280') + cells(400, bot) + big(265, top + 62, 'bulb', 28) + big(410, top + 62, 'resistor', 28) + big(560, top + 62, 'LED', 28) + big(400, 560, 'The bulb may be too dim to see.', 28, TEAL)
 
 out = {'hook': hook(), 'setup.e1.0': one(bulb_loop(400, 140), 'A full loop', 'The bulb lights up'), 'setup.e1.1': guess(),
-       'setup.e1.2': one(bulb_loop(400, 140, True), 'Swap the two wires at the cells', 'The bulb still lights up'), 'setup.e1.3': legs(True), 'setup.e1.4': legs(False), 'setup.e1.5': both()}
+       'setup.e1.2': one(bulb_loop(400, 140, True), 'Swap the two wires on the batteries', 'The bulb still lights up'), 'setup.e1.3': legs(True), 'setup.e1.4': legs(False), 'setup.e1.5': both()}
 
 if __name__ == '__main__':
     os.makedirs(sys.argv[1], exist_ok=True)

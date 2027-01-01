@@ -20629,6 +20629,16 @@ function fxImg(u, key, brief, cls) {
   if (!url) return "";
   return `<div class="fximg ${cls || ""}${p?.credit ? " free" : ""}"${p?.ar ? ` style="--ar:${p.ar}"` : ""} data-e="${em}"><img${fxTrim(p)} loading="lazy" alt="${esc(brief || "")}" src="${esc(url)}" onerror="fxImgBad(this)" onload="this.parentNode.classList.remove('broken')">${p?.credit ? `<small class="fxcredit">${esc(p.credit)}</small>` : ""}</div>`;
 }
+// the pictures inside a card (`key`.0, `key`.1…), each right after the paragraph that talks about it: `at` counts
+// paragraphs (0 is the first of `last` + 1); a picture without `at` comes after the last one
+const fxPics = (u, key, pics, k, last) =>
+  (pics || [])
+    .map((pc, j) =>
+      Math.min(pc.at ?? last, last) === k
+        ? `${fxImg(u, `${key}.${j}`, pc.art)}<p class="fxsm">${esc(pc.caption)}</p>`
+        : "",
+    )
+    .join("");
 const FXPAL = ["#FD8326", "#4CC9C0", "#8C93C7", "#53A373", "#FF8BB4", "#6DB4F2", "#FFD65C", "#B6D693"];
 /* one shape for a "row" chart: "circle:red", "square", "triangle:blue", "rectangle", or "?" for the gap to fill */
 const FXSHAPE = { red: "#d7372b", blue: "#2f6fb5", yellow: "#e8a317", green: "#3c8a3f", ink: "#1f2440" };
@@ -21139,7 +21149,16 @@ const FXPARTS = {
   intro(u, add) {
     add(
       "intro",
-      `${loopOn(u) ? fxImg(u, "hook", u.intro.hook_art) : fxImg(u, "intro", u.intro.art)}<div class="fxtxt"><span class="fxeb">${u.id.startsWith("math.") ? "🧩 Puzzle · try it first" : "👀 Before we begin"}</span><h2>${esc(u.intro.hook)}</h2>${u.intro.chart ? fxChart(u.intro.chart) : ""}${u.id.startsWith("math.") ? `<details class="fxask"><summary>What is this about?</summary><p>${esc(u.intro.text)}</p></details>` : loopOn(u) ? `${loopBox("first")}<div class="ideamore">${fxImg(u, "intro", u.intro.art)}<p>${esc(u.intro.text)}</p></div>` : `<p>${esc(u.intro.text)}</p>`}</div>`,
+      `${loopOn(u) ? fxImg(u, "hook", u.intro.hook_art) : fxImg(u, "intro", u.intro.art)}<div class="fxtxt"><span class="fxeb">${u.id.startsWith("math.") ? "🧩 Puzzle · try it first" : "👀 Before we begin"}</span><h2>${esc(u.intro.hook)}</h2>${u.intro.chart ? fxChart(u.intro.chart) : ""}${
+        u.id.startsWith("math.")
+          ? `<details class="fxask"><summary>What is this about?</summary><p>${esc(u.intro.text)}</p></details>`
+          : loopOn(u)
+            ? `${loopBox("first")}<div class="ideamore">${fxImg(u, "intro", u.intro.art)}${u.intro.text
+                .split("\n\n")
+                .map((t, k, L) => `<p>${esc(t)}</p>${fxPics(u, "intro", u.intro.pics, k, L.length - 1)}`)
+                .join("")}</div>`
+            : `<p>${esc(u.intro.text)}</p>`
+      }</div>`,
       `${u.intro.hook} ${loopOn(u) ? `(The big question: ${u.intro.again}) ` : ""}${u.intro.text}`,
     );
   },
@@ -21208,7 +21227,7 @@ const FXPARTS = {
       if (fxSplit(u) && (x.tier === "opt") !== (o === "explanations_more")) return; // the cards are split between the two parts by their tag
       add(
         "expl." + i,
-        `${fxImg(u, "expl." + i, x.art)}<div class="fxtxt"><span class="fxeb">💡 ${x.status === "defined" ? (x.perspectives?.length ? "Agreed, with other ways to see it" : "Agreed definition") : x.status === "idea" ? "Best idea so far, not settled" : fxWho(u)[0] + " disagree"}${x.tier ? ` · <i class="fxtier" data-t="${x.tier}">${FXTIER[x.tier]}</i>` : ""}${x.quiz?.length ? ` · <i class="fxtier" data-t="quiz">In the quiz</i>` : ""}</span><h2>${esc(x.concept)}</h2><p>${esc(x.description || "")}</p>${(x.more || []).map((m) => (typeof m === "string" ? `<p>${esc(m)}</p>` : fxChart(m))).join("")}${(x.pics || []).map((pc, j) => `${fxImg(u, `expl.${i}.${j}`, pc.art)}<p class="fxsm">${esc(pc.caption)}</p>`).join("")}${fxChart(x.chart)}${x.perspectives.map((p) => `<div class="fxvoice"><b>${esc(p.who)}</b><p>${esc(p.explanation)}</p></div>`).join("")}<ul class="fxsm">${x.examples.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>${(folded.of[i] || []).map((a) => `<p class="fxsm"><b>How we know:</b> ${esc(a.evidence)}</p>${fxChart(a.chart)}`).join("")}</div>`,
+        `${fxImg(u, "expl." + i, x.art)}<div class="fxtxt"><span class="fxeb">💡 ${x.status === "defined" ? (x.perspectives?.length ? "Agreed, with other ways to see it" : "Agreed definition") : x.status === "idea" ? "Best idea so far, not settled" : fxWho(u)[0] + " disagree"}${x.tier ? ` · <i class="fxtier" data-t="${x.tier}">${FXTIER[x.tier]}</i>` : ""}${x.quiz?.length ? ` · <i class="fxtier" data-t="quiz">In the quiz</i>` : ""}</span><h2>${esc(x.concept)}</h2><p>${esc(x.description || "")}</p>${fxPics(u, "expl." + i, x.pics, 0, (x.more || []).length)}${(x.more || []).map((m, k) => (typeof m === "string" ? `<p>${esc(m)}</p>` : fxChart(m)) + fxPics(u, "expl." + i, x.pics, k + 1, x.more.length)).join("")}${fxChart(x.chart)}${x.perspectives.map((p) => `<div class="fxvoice"><b>${esc(p.who)}</b><p>${esc(p.explanation)}</p></div>`).join("")}<ul class="fxsm">${x.examples.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>${(folded.of[i] || []).map((a) => `<p class="fxsm"><b>How we know:</b> ${esc(a.evidence)}</p>${fxChart(a.chart)}`).join("")}</div>`,
         x.concept + ". " + (x.description || ""),
       );
     });

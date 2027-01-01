@@ -84,7 +84,7 @@ sh app/tests/run.sh                   # every family type, every button, and a u
 - The founder is not a programmer: keep replies short and plain.
 
 ## Spending (the founder pays for every token)
-- Helpers (agents, workflows) never use Opus. Use Haiku for simple checks and lookups, Sonnet for writing, drawing and review. Set the model on every helper explicitly.
+- Helpers (agents, workflows): Fable and Opus write and draw, Sonnet does every check and review (the founder's choice, January 2027). Haiku only for simple lookups. Set the model on every helper explicitly.
 - Before starting any helper job, of any size, ask the founder which model to use (suggest one), and say how many helpers and a rough cost. Wait for her answer.
 - Run big jobs in small batches (about 10 units at a time) so they can be stopped.
 - Prefer one combined preview over many screenshot rounds.
