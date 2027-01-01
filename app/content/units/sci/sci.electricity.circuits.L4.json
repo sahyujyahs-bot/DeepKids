@@ -145,7 +145,8 @@
      "art": "A loop with a gap in the wire. The electrons stand still and the bulb is dark.",
      "caption": "With a gap in the loop nobody can move on, so nothing moves anywhere."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Voltage is how hard a battery pushes, and we measure it in volts",
@@ -172,7 +173,7 @@
    ],
    "art": "An AA battery with the bump marked plus, the flat end marked minus, and 1.5 V on the label.",
    "context": "Here the push of a battery gets its name, voltage, and its unit, the volt.",
-   "tier": "req",
+   "tier": "rec",
    "more": [
     "Does a bigger battery push harder, then? There's a fat one called D, for big torches, about as thick as three of your fingers together. Its label also says 1.5 V, so it pushes exactly as hard as the thin AA. How hard a battery pushes depends on which chemicals are in it, and these two have the same kind. The fat one only has more of them, so it can go on pushing for longer.",
     "1.5 volts is a small push. You can put a finger on each end of an AA battery and you won't feel anything, because your skin hardly lets any electricity through. A wall socket pushes with 230 volts, and your skin can't stop that."
@@ -188,7 +189,8 @@
      "art": "A thin AA battery and a fat D battery standing side by side, both with 1.5 V on the label.",
      "caption": "Both push equally hard. The fat one goes on for longer."
     }
-   ]
+   ],
+   "fold": 2
   },
   {
    "concept": "Batteries in a row, all facing the same way, add their pushes",
@@ -219,7 +221,8 @@
      "art": "Two loops side by side. With one battery the bulb is dull orange, with two it is bright.",
      "caption": "The same bulb on one battery and on two."
     }
-   ]
+   ],
+   "fold": 2
   },
   {
    "concept": "A battery that faces the wrong way pushes against the others",
@@ -296,7 +299,7 @@
    "one_view": "The speed of the electrons can be worked out from the current and the thickness of the wire, and measurements agree with it.",
    "art": "A loop full of electrons, before and after the switch is closed. Afterwards every electron has a small arrow, also those in the filament.",
    "context": "This answers a question that many children ask when they hear how slow electrons are.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "Remember that the wire was full of electrons before you did anything. So the bulb doesn't have to wait for the ones that are just leaving the battery. When you close the loop, all of them start to move at the same time, near the battery, in the middle of the wire and also inside the filament. The electrons that first light up the bulb were sitting in the filament all along.",
     "You can try this with marbles. Open a thick book, and lay ten marbles in the valley between the pages so that they touch. Push the first one a little, as far as your finger is wide. The last one moves at the same moment, and it has moved just as little as the first. No marble went from one end to the other, only the push did, and the push was fast.",
@@ -313,7 +316,8 @@
      "art": "Ten marbles in a row, touching. A finger pushes the first one, and the whole row has moved a little.",
      "caption": "Above: ten marbles, touching. Below: the first one was pushed a little, and the last one has moved as well."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Resistance is how much something holds the current back, and we measure it in ohms",
@@ -363,7 +367,7 @@
    "one_view": "How hot a filament gets at each voltage has been measured many times, and everyone gets the same answer.",
    "art": "Four boxes in a row joined by arrows: bigger push, more current, hotter filament, brighter light.",
    "context": "This joins voltage, current and brightness together, which is the main idea of the lesson.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "The colour changes as well. When a filament is just hot enough to glow, it's dark red. If it gets hotter it turns orange, then yellow, and when it's hotter than 2,000 degrees Celsius the light is almost white. (Water boils at 100 degrees, and an iron for clothes gets to about 200.) So from the colour of an old torch you can tell how hot the filament is, and that tells you how hard the batteries are still pushing."
    ],
@@ -384,7 +388,7 @@
    "concept": "Too much push burns out a bulb",
    "status": "defined",
    "definition": "Every bulb is made for a certain voltage, which is written on it. If the push is much bigger than that, the filament gets too hot, breaks in one place, and the bulb never lights up again.",
-   "description": "So why don't we use three batteries, or ten, and get a really bright light? Because the filament has to survive it. It's made of tungsten, which was chosen because it melts only at about 3,400 degrees Celsius. No other metal can take so much heat. On two batteries our bulb is hot but safe, and on three it's hotter than it was made for.",
+   "description": "A bulb is brighter on two batteries than on one, because a bigger push sends more current through the filament, and that makes it hotter. So why don't we use three batteries, or ten, and get a really bright light? Because the filament has to survive it. It's made of tungsten, which was chosen because it melts only at about 3,400 degrees Celsius. No other metal can take so much heat. On two batteries our bulb is hot but safe, and on three it's hotter than it was made for.",
    "examples": [
     "The old kind of house bulb in India was made for 230 volts. If you join it to two AA batteries it doesn't glow at all.",
     "And the other way about, a torch bulb on a wall socket would burst at once and could hurt you badly. Nothing in this lesson is ever joined to a wall socket."
@@ -393,7 +397,7 @@
    "one_view": "Bulb makers test this every day, and the melting point of tungsten has been measured many times.",
    "art": "Three drawings of a filament. First it is whole, with one place a little thinner. Then the thin place is white hot and thinner. Then it has broken there.",
    "context": "You need this to keep your bulbs, and yourself, safe in the experiments.",
-   "tier": "req",
+   "tier": "rec",
    "more": [
     "No filament is equally thick all the way along. Somewhere there's a place that's a tiny bit thinner than the rest, and because it's thinner, it gets the hottest. Some of the metal there goes off into the bulb like steam from hot water, so that place gets even thinner, and then even hotter, until it melts through. What you see is a bulb that shines very white for a short time and then goes dark. Now the filament has a gap in it, so the loop is broken for good. We say the bulb has burnt out.",
     "That's why you should look for the number on the metal side of a bulb before you use it. If it says 2.5 V, two batteries are the most it can take. (Two give 3 volts, which is a little more than 2.5, but a little is all right.)"
@@ -448,7 +452,7 @@
    "one_view": "Fuses and circuit breakers are tested before they're sold, and electricians everywhere agree on how they work.",
    "art": "Two small glass tubes. In the first a thin wire runs from end to end. In the second the wire has melted in the middle.",
    "context": "Here you find out what protects the wires in your house.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "One way is to put in a fuse. It's a short piece of thin wire, often inside a small glass tube, and all the current has to go through it. If the current gets too large, this thin wire is the first thing that gets hot enough to melt. Then there's a gap in the loop, the current stops, and the wires in the wall never get hot enough to start a fire. Somebody has to repair what went wrong, and then a new fuse goes in.",
     "Most homes in India now have circuit breakers for this. They're a row of switches in a box near the electricity meter, and when the current is too large, the switch jumps to off by itself. Once the fault is repaired, a grown-up can push it up again, so you don't need a new one each time."
@@ -464,7 +468,8 @@
      "art": "A row of six switches in a box, five up and one down.",
      "caption": "Circuit breakers. The fourth one has switched itself off."
     }
-   ]
+   ],
+   "fold": 2
   },
   {
    "concept": "If you add a bulb in the row, every bulb gets dimmer",
@@ -520,7 +525,7 @@
    ],
    "art": "A loop with two batteries, two equally bright bulbs and three meters, each showing 0.2 A.",
    "context": "Very many people get this wrong at first, and the second experiment tests it.",
-   "tier": "req",
+   "tier": "rec",
    "more": [
     "If you try it with two bulbs of the same kind, they're equally bright. Swap the two bulbs and still nothing changes. That's because no electrons are used up in a bulb. Every electron that goes into the filament comes out on the other side. If more went in than came out, they'd pile up in there and push back all the others, and the whole loop would stop. So in one loop, the same number of electrons goes past every spot each second. It doesn't matter if you look before the first bulb, between the two, or after the second.",
     "But the bulb gives out light and heat, so it must be taking something? It takes energy. The battery gives energy to the electrons when it pushes them, and when they bump into the atoms of the filament they pass it on. Think of a bicycle. No link of the chain is used up when it goes round the back wheel, and the same links come round again and again. But your legs are getting tired, because the energy comes from them. In the circuit it comes from the chemicals in the battery. (The electrons aren't hooked together like the links of a chain, of course. They only keep pushing each other along.)"
@@ -551,7 +556,7 @@
    "one_view": "Measurements with meters fit this rule every time, and everybody agrees on it.",
    "art": "Two loops. One battery with one bulb, and two batteries with two bulbs. All three bulbs are the same dull orange.",
    "context": "Here the two halves of the rule come together, and you can use it in the experiment and in the card game.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "This means you can tell how bright a bulb will be before you build anything. Take the number of batteries, and if some face against the others, take the net push. Then divide by the number of bulbs in the row. If you get 2, the bulbs are bright, and if you get 1, they're dull. With one and a half they're in between. If you get less than 1, they're very dim or dark, because you may see a faint red glow or nothing at all. That depends on your bulbs and on how dark your room is. And if you get 3, they burn out. (All this is for our bulbs marked 2.5 V on batteries of 1.5 volts. Other bulbs need a different number of batteries.)",
     "Try it with four batteries, one of them facing against the others, and two bulbs. Three push one way and one pushes against them, so the net push is 2. Divide that by two bulbs and you get 1. So both bulbs will be dull.",
@@ -573,6 +578,9 @@
      "art": "Four batteries in a loop, the second one facing against the others, with two dull bulbs.",
      "caption": "3 take away 1 is 2, and 2 divided by 2 bulbs is 1."
     }
+   ],
+   "quiz": [
+    5
    ]
   },
   {
@@ -588,7 +596,7 @@
    "one_view": "Battery makers measure how long their batteries last with different currents, and they all find the same thing.",
    "art": "Two batteries with a see-through side. The one joined to a bright bulb is nearly empty after a few hours, the one joined to a wall clock is still nearly full.",
    "context": "Here you find out what you pay for a brighter light.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "A fresh AA battery can keep a torch bulb going for several hours. In a wall clock the same battery lasts for a year or even longer, because the clock takes about a thousand times less current.",
     "So if you add a battery to make a bulb brighter, more current goes through all the batteries and they run down sooner. If you add a second bulb in the row, the current is smaller and they last longer, but then your light is dull.",
@@ -606,6 +614,10 @@
      "art": "Two batteries next to each other, both bumps joined to one wire and both flat ends joined to another, with a dull bulb in the loop.",
      "caption": "Two batteries next to each other. The bulb gets 1.5 volts, as it does from one. This is only to look at, so don't build it."
     }
+   ],
+   "fold": 3,
+   "quiz": [
+    11
    ]
   },
   {
@@ -621,7 +633,7 @@
    "one_view": "People have opened these batteries and looked, so there's nothing to argue about.",
    "art": "A rectangular 9 volt battery with one side open. Inside are six thin cells, each marked 1.5 V.",
    "context": "Here you see where people use batteries and cells in a row.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "One single cell of any kind can't push very hard. It depends on the chemicals in it, and for all the common kinds it's somewhere between 1 and 4 volts. So when people need more, they do what you did on the table and put several in a row. The battery of a car has six parts of about 2 volts each, which makes 12 volts. An electric car has hundreds or even thousands of cells, and many of them together give nearly 400 volts.",
     "A solar panel on a roof is made in the same way. Each dark square on it is called a solar cell. There are no chemicals in it that get used up. It pushes electrons when sunlight falls on it, but only with about half a volt, so a big panel has 60 or 72 of these squares in a row.",
@@ -643,6 +655,10 @@
      "art": "A solar panel with 60 dark squares and the sun above it.",
      "caption": "This panel has 60 solar cells. Each gives about half a volt, and together they give about 30."
     }
+   ],
+   "fold": 3,
+   "quiz": [
+    12
    ]
   },
   {
@@ -674,7 +690,8 @@
      "art": "The same three bulbs on three batteries, all dull orange, with a meter showing 0.2 A.",
      "caption": "The same loop with two more batteries. Nothing was repaired."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "A longer path holds the current back more, and that's how a dimmer works",
@@ -733,7 +750,8 @@
      "art": "Two bars. The long one is for the 60 watt bulb and is nearly all heat with a small piece of light. The short one is for the 9 watt LED bulb and has the same piece of light and much less heat.",
      "caption": "The yellow part is light, and it's the same size in both. The red part is heat. (Worked out roughly.)"
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "A buzzer gets louder and a motor turns faster",
@@ -936,7 +954,8 @@
      "art": "Three pairs of charges. Plus and plus push apart, minus and minus push apart, plus and minus pull together.",
      "caption": "What charge does: the same kinds push each other away, and different kinds pull each other."
     }
-   ]
+   ],
+   "fold": 2
   }
  ],
  "agreed": [
@@ -3447,7 +3466,8 @@
    ],
    "a": 0,
    "why": "Divide the batteries by the bulbs: 8 ÷ 4 = 2. So each bulb gets what a single bulb gets on two batteries.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 16
   },
   {
    "t": "mcq",
@@ -3519,7 +3539,8 @@
    ],
    "a": 1,
    "why": "A bigger push makes a larger current, and it goes through all the batteries in the row. So the chemicals in each of them are used up sooner.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 17
   },
   {
    "t": "mcq",
@@ -3531,7 +3552,8 @@
    ],
    "a": 2,
    "why": "However big it is, one solar cell pushes with only about half a volt. With 60 of them in a row you get about 30 volts.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 18
   }
  ],
  "applications": [

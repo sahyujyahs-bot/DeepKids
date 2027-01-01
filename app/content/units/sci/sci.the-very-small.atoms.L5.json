@@ -52,7 +52,8 @@
     "All of these have one cause. When two things rub against each other, something gets left on one of them that wasn't there before, on the pen, on the sweater, on you after the slide. We call it electric charge, or just charge.",
     "So what is charge, and can we look at it? We can't. It isn't a powder or a liquid, nobody can pour it into a cup, and no microscope shows it. We know it's there only from what it does, which is that a thing carrying charge pushes or pulls other things without touching them. What exactly moved onto the pen when you rubbed it is something we can say only after we've been inside an atom, so we'll come back to the pen then.",
     "And why must your hair be dry? Because water lets charge leak away. On a damp monsoon day the air itself is wet enough to carry the charge off the pen almost as fast as you rub it on, and then the paper hardly moves."
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "There are two kinds of charge",
@@ -109,7 +110,8 @@
      "art": "A pen marked with minus signs above one bit of paper, drawn large. Inside the paper the plus signs sit near the top, close to the pen, and the minus signs near the bottom. A long arrow pulls the top up and a short arrow pushes the bottom down.",
      "caption": "The pen pulls the near side more than it pushes the far side, so the paper goes up."
     }
-   ]
+   ],
+   "fold": 5
   },
   {
    "concept": "Everything is made of atoms",
@@ -137,7 +139,8 @@
      "art": "A ruler with one millimetre division marked. A magnifying circle opens out from that one millimetre and shows a row of small round atoms side by side, with the words 'about 40 lakh iron atoms in a row'.",
      "caption": "One millimetre on your ruler, and the row of iron atoms that would cross it. Only a few of the 40 lakh are drawn."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "An atom is built from three kinds of piece",
@@ -172,7 +175,8 @@
      "art": "A hydrogen atom. One red proton in the middle and around it a soft cloud, darker near the middle and fading outwards, with the label 'the one electron, spread out like a cloud'.",
      "caption": "Hydrogen, the smallest atom. Its one electron isn't at any one spot. The cloud shows where it's likely to be."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "The number of protons decides which atom it is",
@@ -278,7 +282,7 @@
    "concept": "A whole atom has no charge, and an ion has",
    "status": "defined",
    "definition": "An atom is neutral when it holds as many electrons as protons. An atom that has gained or lost electrons carries a charge and is called an ion.",
-   "description": "A sodium atom has 11 protons, which is 11 amounts of positive charge, and it has 11 electrons, which is 11 amounts of negative. (Sodium is one of the two elements in the salt you eat.) Eleven of one kind and eleven of the other cancel exactly, so the atom as a whole is neutral. It's the same for any atom that has been left alone, it has as many electrons as protons.",
+   "description": "A sodium atom has 11 protons, which is 11 amounts of positive charge, and it has 11 electrons, which is 11 amounts of negative. (Sodium is one of the two elements in the salt you eat.) Eleven of one kind and eleven of the other cancel exactly, so the atom as a whole is neutral. (Why the charge of an electron and the charge of a proton match so perfectly, nobody knows yet.) It's the same for any atom that has been left alone, it has as many electrons as protons.",
    "examples": [
     "When a nerve in your finger sends a signal, sodium ions and potassium ions flow in and out through tiny gates in the skin of the nerve cell.",
     "A phone battery works by moving lithium ions from one side to the other. Each one is a lithium atom that has lost one electron.",
@@ -313,7 +317,8 @@
      "art": "A square pattern of balls in rows, small ones marked plus and bigger ones marked minus, arranged so that every plus has a minus on each side of it. Short arrows between neighbours show them pulling each other.",
      "caption": "A grain of salt: sodium ions (plus) and chloride ions (minus), each pulled by its neighbours."
     }
-   ]
+   ],
+   "fold": 6
   },
   {
    "concept": "Nearly all the weight of an atom is in its nucleus",
@@ -380,7 +385,8 @@
      "art": "A thin gold sheet seen from the side as a row of atoms, each with a tiny dot for its nucleus. Five arrows come from the left. Four go straight through the atoms, missing the dots. One hits a dot and turns back.",
      "caption": "Most of the particles go straight through the gold. Only the one that hits a nucleus comes back."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "How little room the nucleus takes",
@@ -442,7 +448,8 @@
      "art": "A fingertip pressing on a table top, and beside it a big circle showing the same place much enlarged. In the circle, two atoms of the skin above and two atoms of the table below, each a nucleus inside a pale cloud marked with minus signs. Between the upper and lower clouds a small gap, with arrows pushing the two pairs apart.",
      "caption": "Enlarged very much: the electron clouds of your skin and of the table push each other away, and a gap stays between them."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "Electrons can't be crowded into the same place",
@@ -456,7 +463,7 @@
    "perspectives": [],
    "art": "A lithium atom with two electrons close in and the third further out.",
    "context": "The second, stronger reason why solid things stay solid: a rule that stops electrons from being crowded together.",
-   "tier": "req",
+   "tier": "opt",
    "one_view": "That electrons can't be pressed into the same place is tested and agreed, and chemistry depends on it. Why nature has such a rule for electrons and not for light is a deeper question in physics.",
    "more": [
     "Think of the seats in a bus. Around a nucleus there are only certain places where an electron can be, and each of these places can take two electrons and no more. (Even those two have to differ in one way, they spin in opposite directions.) The places nearest the nucleus get filled first. When they're full, the next electron has to go into a place further out, even though the nucleus is pulling it inwards all the time.",
@@ -476,7 +483,8 @@
      "art": "Two atoms being pushed together by two big arrows from the sides. Each has a nucleus and a ring of electrons with the word 'full'. Where the two rings meet, a small cross, and the words 'no free place here'.",
      "caption": "The places in each atom are full, so the electrons of one can't move into the other."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "The space around a charge has a field in it",
@@ -504,7 +512,7 @@
    ],
    "art": "A charged pen with field lines going out from it.",
    "context": "What a field is. We need it to look again at the part of an atom that seems to be empty.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "Scientists answer this with an idea called a field. A thing that has charge changes the space all around it. At every point near the pen, the space is now such that a charged thing put there will be pushed or pulled. This reach of the pen's pull, spread through the space around it, is called its electric field.",
     "The field is strong close to the pen and gets weaker as you go further from it, which is why the paper jumps only when the pen is quite near. And the field is there whether there's any paper under the pen or not. The paper only shows you what was already there.",
@@ -570,7 +578,8 @@
      "art": "Two pictures side by side with a title over each. Left, 'what the theory said': two short level lines at exactly the same height, one with a small round cloud drawn on it and one with a dumb-bell shaped cloud. Right, 'what was measured': the same two lines, but the one with the round cloud is a little higher, and a small bracket between them is named 'a tiny gap'. An arrow at the side says 'more energy is higher up'.",
      "caption": "The theory said the two states have the same energy. The measurement found one a little higher."
     }
-   ]
+   ],
+   "fold": 5
   },
   {
    "concept": "When a star squeezes its atoms: a white dwarf",
@@ -610,7 +619,8 @@
      "art": "Three circles with their widths written under them: a very large yellow one cut off by the edge of the picture, named 'the Sun, about 14 lakh km wide', a small blue one named 'the Earth, about 12,700 km', and a white one the same size as the Earth named 'a white dwarf, about the same as the Earth'. A note says the Sun is not drawn to scale.",
      "caption": "A white dwarf is about as big as the Earth and has about as much mass as the Sun."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Squeezed further: a neutron star",
@@ -653,7 +663,8 @@
      "art": "A small ball spinning, with an arrow around it to show the spin, and two narrow beams coming out of opposite sides. One beam points at a small Earth with a dish telescope on it. A strip at the bottom shows evenly spaced blips, named 'one blip for each turn'.",
      "caption": "A pulsar. Each time the beam sweeps past the Earth, the telescope hears a blip."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "Same protons, different neutrons: isotopes",
@@ -691,7 +702,8 @@
      "art": "Three nuclei in a row. Each has 6 red protons. The first has 6 white neutrons and is named carbon-12, the second has 7 and is named carbon-13, the third has 8 and is named carbon-14. Under each, the sum: 6 + 6 = 12, 6 + 7 = 13, 6 + 8 = 14.",
      "caption": "Three isotopes of carbon. The red protons are always 6. Only the white neutrons change."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "What holds the nucleus together",
@@ -737,7 +749,8 @@
      "art": "Two rows. Top row: two protons touching, with a thin arrow pushing them apart and a thick arrow pulling them together, and the words 'almost touching: the strong pull wins'. Bottom row: two protons a few widths apart with only the thin push arrows, and the words 'a little apart: only the push is left'.",
      "caption": "The strong force reaches only between pieces that almost touch."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "An atom weighs less than its own pieces",
@@ -780,7 +793,8 @@
      "art": "Four separate balls, two red and two white, with arrows moving them together into one nucleus. Wavy yellow lines go out from the nucleus, named 'light and heat go out, and 0.03 units of mass go with them'.",
      "caption": "When the pieces join, energy leaves, and a little mass leaves with it."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "A neutron left by itself turns into a proton",
@@ -827,7 +841,8 @@
      "art": "Four boxes in a row named 'start', 'after 10 minutes', 'after 20 minutes', 'after 30 minutes'. The first holds 40 white dots, the second 20 white and 20 red, the third 10 white and 30 red, the fourth 5 white and 35 red. Under the boxes: 'white: still a neutron. red: now a proton.'",
      "caption": "Every 10 minutes, about half of the neutrons that are left turn into protons."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "Protons and neutrons are made of quarks",
@@ -875,6 +890,7 @@
      "caption": "Two ups and a down make a proton. One up and two downs make a neutron."
     }
    ],
+   "fold": 5,
    "quiz": [
     9
    ]
@@ -920,6 +936,7 @@
      "caption": "The quark's charge goes up by one, and the electron carries one away, so the total stays the same."
     }
    ],
+   "fold": 4,
    "quiz": [
     10
    ]
@@ -965,7 +982,8 @@
      "art": "Two drawings of five balls with a question mark between them. Left, named 'one tight bag?': all five close together inside one circle. Right, named 'or a three and a pair?': three inside one dashed circle and two inside another, the two circles just touching.",
      "caption": "Two ideas of how the five are held. Nobody knows yet which is right."
     }
-   ]
+   ],
+   "fold": 5
   },
   {
    "concept": "How big is a proton?",
@@ -1055,7 +1073,7 @@
    "perspectives": [],
    "art": "An electron dropping from a higher step to a lower one and giving out light.",
    "context": "Why each element gives light of its own colours. This is what lets us read the light of a star.",
-   "tier": "rec",
+   "tier": "opt",
    "one_view": "The colours of each element have been measured in laboratories for more than 150 years, and they come out the same every time. Everyone agrees on them.",
    "more": [
     "It comes from the electrons. An electron in an atom can't have just any amount of energy (energy is roughly what it takes to make something move or change). It can only have certain fixed amounts. You can think of them as the steps of a staircase, where an electron can be on one step or on another and never in between. That's as far as the comparison goes, though, because these steps aren't heights, they're amounts of energy.",
@@ -1103,7 +1121,7 @@
    ],
    "art": "The bright lines of a hydrogen lamp above the dark lines in sunlight, at the same places.",
    "context": "How the light of a star tells us which atoms are in it, and that they are the same atoms as here.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "Spread sunlight out with a prism and you get the whole rainbow, from violet to red. But look at it very carefully, with good instruments, and you find thin dark lines across it, places where a colour is missing. One of them is at 656 nanometres, exactly where hydrogen has its red line, and there are others at hydrogen's other three places.",
     "Why are they dark, when the lines of a hydrogen lamp are bright? The hot, thick inside of the Sun gives out light of every colour. On its way out, this light has to pass through the thinner and cooler gas near the Sun's surface. An atom can take in exactly the same colours that it can give out (it's the same step, going up this time and not down). So the hydrogen there takes its own four colours out of the light passing through it, and leaves dark gaps in just those places. A dark line at each of hydrogen's places means there's hydrogen in the Sun.",
@@ -1122,6 +1140,10 @@
      "art": "A cut through the Sun: a bright middle named 'hot inside: gives every colour', and a thin outer layer named 'cooler gas: takes out its own colours'. An arrow of light goes from the middle out through the layer towards a small telescope.",
      "caption": "Light of every colour leaves the inside, and the gas it passes through takes out a few exact colours."
     }
+   ],
+   "fold": 4,
+   "quiz": [
+    11
    ]
   }
  ],
@@ -2041,7 +2063,8 @@
      "think": "Quarks have only parts of a whole charge, and nobody has ever found one by itself. What does that tell you?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Thread a proton and a neutron from quark beads\": 7 small beads in two colours, thread or thin string, paper strips and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"Thread a proton and a neutron from quark beads\": 7 small beads in two colours, thread or thin string, paper strips and a pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   },
   {
    "id": "a2",
@@ -2140,7 +2163,8 @@
      "think": "How hot a star is also changes which lines show up. How could that make a star look as if one kind of atom were missing from it?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Read the starlight: which atoms are in the mystery star?\": paper strips 6 centimetres long, ruler with millimetres, coloured pencils, sharp pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"Read the starlight: which atoms are in the mystery star?\": paper strips 6 centimetres long, ruler with millimetres, coloured pencils, sharp pencil. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   },
   {
    "id": "a3",
@@ -2217,7 +2241,8 @@
      "think": "How many times would you have to see 2.4 before you believed the rule was wrong?"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Find the smallest amount of charge from oil drops\": paper and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"Find the smallest amount of charge from oil drops\": paper and a pencil, calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
+   "late": true
   }
  ],
  "projects": [
@@ -3389,7 +3414,8 @@
    ],
    "a": 3,
    "why": "Each kind of atom has its own set of colours, like a fingerprint. If the whole set matches, that atom is there.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 27
   },
   {
    "t": "mcq",
@@ -3765,7 +3791,7 @@
    "big_questions",
    "cards",
    "g1",
-   "a1"
+   "a3"
   ],
   "default_order": [
    "intro",
@@ -3773,7 +3799,7 @@
    "summary",
    "terms",
    "explanations",
-   "a1",
+   "a3",
    "story",
    "g1",
    "how_we_found_out",
@@ -3786,14 +3812,14 @@
    "roots",
    "quiz",
    "p1",
-   "a3",
+   "a1",
    "ws-core",
    "ws-stretch",
    "ws-challenge"
   ],
   "core": [
    "e1",
-   "a1",
+   "a3",
    "g1"
   ],
   "spine": [

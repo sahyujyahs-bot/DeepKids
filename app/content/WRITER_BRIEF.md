@@ -259,6 +259,13 @@ Every part of a unit is tiered by the build (`unit_parts` in `app/build/combined
 - **Required:** `intro`, `explanations`, `quiz`, the first experiment, the first activity, and any part a quiz question needs (its `how`).
 - **Recommended:** `roots` (with its deep truth), `big_questions`, `terms`, `how_we_found_out`.
 - **Optional:** everything else. It is still fully written.
+
+**Tags on the core ideas** (`tier` on each explanation: `req`, `rec`, `opt`). Keep every card; only the tag decides what the main flow holds.
+- The main flow (required and recommended) is what a child must have met to answer the big question, understand the idea and do the main quiz: about 6 or 7 cards for Level 2, 10 for Level 3, 9 to 12 for Level 4, 10 to 14 for Level 5. Extra examples, history, records and side stories are Optional. A card about staying safe is never Optional.
+- The main cards, read alone and in order, must make sense: nothing used before it is explained. If a main card leans on an Optional one, add a line to the main card.
+- **Quiz:** at most 3 questions come from Optional cards. Mark the question with `card` (the card's number) and the card with `quiz` (the question numbers); the app then shows both.
+- **Read more:** `fold` is the number of the paragraph in `more` where the extra detail starts (`"fold": 3` keeps `description`, `more[0]` and `more[1]` in view). What is in view explains the idea fully by itself. Fold only further examples, history, records or a finer point, never a warning, a word used later or anything a quiz question needs. Many cards need no fold. Don't cut words to avoid one.
+- An activity or experiment that needs the cards first gets `"late": true`, and is shown after them.
 - What a family does first must work in a city flat with things most homes have. No garden, park, stones, fire or hard-to-find items. Garden and park activities are welcome later, marked "if you have a garden or a park nearby". Put lead times in the plan.
 
 ---

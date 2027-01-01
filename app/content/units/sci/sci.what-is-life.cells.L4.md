@@ -56,7 +56,7 @@ Inside the skin she's full of a thick jelly, which is mostly water with thousand
 
 And the darker dot is her nucleus. It's a round bag with a skin of its own, and in it she keeps the instructions for building everything she's made of. They aren't on paper, of course. They're written in a very long and very thin thread called DNA, and we'll see later how anyone can write in a thread.
 
-So if you look inside nearly any cell, in you or in the crow outside or in the mango tree, you'll find a skin, a jelly and instructions. Why do we say 'nearly'? Because there are cells who have instructions but no nucleus to keep them in, and there are even some who have thrown their instructions away. You have both kinds in your body right now.
+So if you look inside nearly any cell, in you or in the crow outside or in the mango tree, you'll find a skin, a jelly and instructions. Why do we say 'nearly'? Because there are cells who have instructions but no nucleus to keep them in (bacteria are like that), and there are even some who have thrown their instructions away. You have both kinds in your body right now.
 - e.g. A hen's egg looks just like a picture of a cell, with a skin, something runny and a round yolk in the middle. But the yolk isn't the nucleus. The whole yolk is one single cell, packed with food, and the white and the shell are outside her.
 ### What a cell's skin is made of · *defined*
 **Definition:** The cell membrane is two layers of fat molecules, with their tails facing each other and their heads towards the water on both sides.
@@ -72,11 +72,11 @@ The two layers together are so thin that you'd have to pile up about ten thousan
 ### Who gets through a cell's skin · *defined*
 **Definition:** Small molecules such as oxygen slip between the fat molecules. Sugar needs a carrier protein. Pumps use energy to push things the other way, and big things can't cross.
 
-A cell needs food and oxygen from outside, and she has to get rid of her waste, so things must be able to cross her skin. But if everything could cross, her jelly would leak out and that would be the end of her. So how does a skin made of fat let some things through and not the others?
+A cell needs food and oxygen from outside, and she has to get rid of her waste, so things must be able to cross her skin. But if everything could cross, her jelly would leak out and that would be the end of her. Her skin is made of fat molecules, standing side by side in two thin layers. (A molecule is the smallest bit of something that is still that thing. 'What a cell's skin is made of' shows you what these ones look like.) So how does a skin made of fat let some things through and not the others?
 
 Some things are so small that they don't need any help. An oxygen molecule can slip in between the fat molecules and come out on the other side. Carbon dioxide, which is part of the cell's waste, goes out in the same way.
 
-A sugar molecule is bigger, and it mixes with water and not with fat, so it can't get past all those oily tails. For sugar there's a helper sitting in the skin. Helpers like this are proteins. Proteins are big molecules folded up into all kinds of shapes, and a cell uses them for nearly everything she does. The ones who carry sugar have a place in the middle where a sugar molecule just fits. When one gets in there, they change their shape a little, close on the outside and open on the inside, and the sugar drops off into the jelly.
+A sugar molecule is bigger, and it mixes with water and not with fat, so it can't get past the oily middle of the skin. For sugar there's a helper sitting in the skin. Helpers like this are proteins. Proteins are big molecules folded up into all kinds of shapes, and a cell uses them for nearly everything she does. The ones who carry sugar have a place in the middle where a sugar molecule just fits. When one gets in there, they change their shape a little, close on the outside and open on the inside, and the sugar drops off into the jelly.
 
 So far everything has gone from the side where there's a lot of it to the side where there's less, and that happens by itself, like people spreading out from a crowded room. But sometimes the cell needs the opposite. Salt keeps leaking into her, and she has to send it out again, though there's much more salt outside already. For this she has pumps. They're proteins too, but they can work only if they're given energy, as you need energy to push your cycle up a slope. Even when you're fast asleep, a big part of the energy your cells use goes into running these pumps.
 
@@ -160,7 +160,7 @@ Press a cucumber with your finger, and then press your own arm. Both are made of
 
 She has a cell wall. It's a stiff layer made of threads of cellulose, which is the same stuff that cotton and paper are made of. Water and sugar can go through the wall easily because there are gaps between the threads, so it's still the skin inside that sorts out who gets in. What the wall does is hold the cell in shape, and that's why plant cells look like boxes stacked together.
 
-In the green parts of a plant, the cells also have chloroplasts, which are little green organelles. They catch sunlight, and with it they make sugar out of water and carbon dioxide from the air. The plant lives on that sugar, and a leaf looks green only because of them. In a root under the ground there's no light, so the cells there don't have any.
+In the green parts of a plant, the cells also have chloroplasts, which are little green organelles. (Organelles are the small working parts inside a cell. Mitochondria are organelles too.) They catch sunlight, and with it they make sugar out of water and carbon dioxide from the air. The plant lives on that sugar, and a leaf looks green only because of them. In a root under the ground there's no light, so the cells there don't have any.
 
 The third thing is a big bag of water in the middle, with sugar and salts dissolved in it. It's called the vacuole. In a grown-up plant cell it's so big that the jelly and the nucleus get pushed to the sides. Some of your cells have small bags like this, but nothing anywhere near this size.
 
@@ -236,9 +236,9 @@ How does she find the food? Every cell leaks tiny amounts of stuff into the wate
 ### The paramecium, who has to keep pumping out water · *defined*
 **Definition:** A paramecium swims with tiny hairs called cilia. Water keeps entering her by osmosis, and she pumps it out with contractile vacuoles.
 
-In the same pond there's somebody faster. A paramecium is about a fifth of a millimetre long, so if you have good eyes you can just see her as a white speck moving in the water. She's one cell, shaped like the bottom of a slipper, with thousands of tiny hairs all over her. The hairs are called cilia, and they beat like oars, and she swims. If she bumps into something she goes backwards, turns a little and tries again.
+There are living beings who are one single cell, and that's all of them. One of them lives in ponds, and she's called a paramecium. She's about a fifth of a millimetre long, so if you have good eyes you can just see her as a white speck moving in the water. She's shaped like the bottom of a slipper, with thousands of tiny hairs all over her. The hairs are called cilia, and they beat like oars, and she swims. If she bumps into something she goes backwards, turns a little and tries again.
 
-She eats bacteria, mostly. On one side of her there's a groove, a bit like a shallow drain, and the hairs in it beat so that water and bacteria get swept along to the end, where her mouth is. It's only a small opening in her. The food collects there in a bubble, and when the bubble is full it comes loose and goes around in her jelly while the food gets broken up, as it did in the amoeba.
+She eats bacteria, mostly. On one side of her there's a groove, a bit like a shallow drain, and the hairs in it beat so that water and bacteria get swept along to the end, where her mouth is. It's only a small opening in her. The food collects there in a bubble, and when the bubble is full it comes loose and goes around in her jelly while the food gets broken up. (The amoeba, who is also one single cell, eats with a bubble like this too.)
 
 But she has a problem. There's more dissolved inside her than in the pond. You know what that means for the water, don't you? It keeps coming in through her skin, all day and all night. A plant cell has a stiff wall that stops her from swelling too much, and a paramecium doesn't have one, so if she did nothing she'd get bigger and bigger and then burst.
 

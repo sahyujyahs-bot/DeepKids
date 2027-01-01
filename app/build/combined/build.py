@@ -95,11 +95,14 @@ SONG_UNITS = {uid for f in glob.glob(os.path.join(APP, 'content', 'songs', '*.js
 # Plan take a unit's parts in this order, so the parts come first that the unit's Main flow shows: the Required and Recommended
 # ones, the story, and an Optional experiment, activity and game when the unit has no other of that kind
 FXMAIN = ("intro", "activities", "story", "explanations", "sims", "experiments", "how_we_found_out", "ask_kids", "games", "roots", "big_questions", "again", "teach", "quiz")
+def late_at(order): return order.index('explanations') + .5   # an activity marked `late` needs the core ideas first (mirrors FXLATE in the app)
+def late_ids(u): return [x['id'] for k in ('activities', 'experiments') for x in u.get(k, []) if x.get('late')]
 def main_first(u, out):
+    late = late_ids(u)
     pick = [p for p in out if p[10] != 'opt' or p[2] in ('story', 'again', 'teach')]
     for k in ('activities', 'experiments', 'games'):
         if not any(p[2] == k for p in pick) and any(p[2] == k for p in out): pick.append(next(p for p in out if p[2] == k))
-    pick.sort(key=lambda p: FXMAIN.index(p[2]) if p[2] in FXMAIN else FXMAIN.index('games') + .5)
+    pick.sort(key=lambda p: late_at(FXMAIN) if p[0] in late else FXMAIN.index(p[2]) if p[2] in FXMAIN else FXMAIN.index('games') + .5)
     return pick + [p for p in out if p not in pick]
 def unit_parts(u):
     """The unit's parts in the order the app's feed shows them (mirrors fxCards/fxSecMeta in the app), each as
@@ -115,7 +118,7 @@ def unit_parts(u):
     ents = {x['id']: (k, x) for k in FLOWK for x in u.get(k, [])}
     ents.update({w['id']: ('worksheets', w) for w in u.get('worksheets', [])})
     # the same teaching order in every unit (mirrors FXORDER in the app): notice, try, explain, practise, apply, go deeper
-    order.sort(key=lambda o: FXORDER.index(k) if (k := ents[o][0] if o in ents else o.replace('_more', '')) in FXORDER else len(FXORDER))
+    order.sort(key=lambda o: late_at(FXORDER) if o in ents and ents[o][1].get('late') else FXORDER.index(k) if (k := ents[o][0] if o in ents else o.replace('_more', '')) in FXORDER else len(FXORDER))
     out = []
     for o in order:
         if o in ents:
@@ -249,7 +252,7 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
     json.dump(u, open(os.path.join(APP, 'units', u['id'] + '.json'), 'w'), ensure_ascii=False, separators=(",", ":"))
     TRIVIA_Q[u['id']] = trivia_questions(u)
     sub0 = SUB.get(u['id'], {})
-    data['units'][u['id']] = {"id": u['id'], "title": u['title'], "topic": t['name'], "subtopic": sub0.get('name', ''), "parts": unit_parts(u), "req": bool(sub0.get("chapters")), "jokes": [[j.get("j", ""), j.get("a", ""), j.get("src", "unit")] for j in u.get("jokes", [])], "order": SUBI.get(u["id"], 9999), "games": unit_games(u), "summary": {"text": u['summary']['text']}, **({"warm": u["warm"]} if u.get("warm") else {}), "song": u.get('song', {}),
+    data['units'][u['id']] = {"id": u['id'], "title": u['title'], "topic": t['name'], "subtopic": sub0.get('name', ''), "parts": unit_parts(u), **({"late": late_ids(u)} if late_ids(u) else {}), "req": bool(sub0.get("chapters")), "jokes": [[j.get("j", ""), j.get("a", ""), j.get("src", "unit")] for j in u.get("jokes", [])], "order": SUBI.get(u["id"], 9999), "games": unit_games(u), "summary": {"text": u['summary']['text']}, **({"warm": u["warm"]} if u.get("warm") else {}), "song": u.get('song', {}),
                               **card_pic(u['id'], u.get('img') or {}), "v": hashlib.md5(json.dumps(u, sort_keys=True).encode()).hexdigest()[:10]}
     ref = {"id": u['id'], "title": u['title']}
     # 1. the unit is a lesson like any other: search, browse and related links find it through data['items']

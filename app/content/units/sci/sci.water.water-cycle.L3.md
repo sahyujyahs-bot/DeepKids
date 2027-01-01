@@ -129,7 +129,7 @@ For every kilometre it goes up, the air gets about 10 degrees cooler. If it's 30
 ### What a cloud is made of · *defined*
 **Definition:** A cloud is a great many tiny drops of water, or tiny bits of ice, floating in the air. Each one formed on a speck of dust, salt, smoke or pollen.
 
-On the cold tumbler, the vapour had steel to stick to. But what is there to stick to in the middle of the sky?
+High up in the sky it's cold, much colder than on the ground. ('Why it's cold high up in the sky' tells you why.) So when water vapour gets up there, it can turn back into drops. On the cold tumbler, the vapour had steel to stick to. But what is there to stick to in the middle of the sky?
 
 There's dust. The air is full of tiny specks that you can't see, dust from the roads and fields, smoke, pollen from flowers, and grains of salt that are left when sea spray dries. When the air gets cold enough, water molecules stick to one of these specks, and more of them stick to those, and after a while there's a tiny round drop with the speck inside it. One speck makes one drop. Scientists call such a speck a condensation nucleus, and you can call it a cloud seed.
 
@@ -220,7 +220,7 @@ So evaporating always needs heat from somewhere. On your hand it comes from your
 ### What takes the water up, and what brings it down · *defined*
 **Definition:** The Sun's warmth makes the water go up into the air. The Earth's pull brings it down again as rain and rivers.
 
-When your hand dries, the heat for it comes from your skin. Now think of the whole sea, with water going up from it day and night. That needs a huge amount of heat. Where could so much heat come from?
+Water needs heat to evaporate. When your wet hand dries, the heat for it comes from your skin, and that's why your hand feels cold. Now think of the whole sea, with water going up from it day and night. That needs a huge amount of heat. Where could so much heat come from?
 
 If nothing warmed the sea up again, it would get colder and colder and fewer molecules would leave. But the Sun keeps warming it, every day, all over the world. So it's the Sun that gets the water up into the sky.
 
