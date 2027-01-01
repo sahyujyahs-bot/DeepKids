@@ -18,6 +18,15 @@ Keep: every id, every fact that is right, the sources, `playtest` and its notes,
 5. The one picture on top of a card (`expl.<card>`) stays only if it is clear and true and not repeated below. Look at every old picture before you keep it: many are vague. Drop the weak ones.
 6. Moving or splitting cards shifts their numbers. Move the pictures with them: `python3 app/build/move_art.py <unit id> expl.7=expl.10 expl.3=-` (all moves in one call; `-` drops one).
 
+## The path through the lesson (learnt from the first ten)
+The first ten came out clear but far too long to get through, and one asked a child to build atoms before shells had been explained. So, for every lesson:
+1. **Keep every card and all its explaining. Use the tags to keep the path short.** The main path (`req` and `rec`) is about 6 or 7 cards for Level 2 (fewer for Level 1), 10 for Level 3, 9 to 12 for Level 4, 10 to 14 for Level 5. It holds all that a child must learn: what answers the big question, what the outcomes promise, what the main quiz asks. More examples, history, records and side stories are `opt`. A card on staying safe is never `opt`.
+2. **Read only the main cards, in order, as the child.** Nothing may lean on an optional card. Where one does, add a line that explains it there.
+3. **Read more** (`fold`, see WRITER_BRIEF.md section I): choose card by card. What stays in view explains the idea fully. Never fold a warning, a word used later, or anything a quiz question needs. Never shorten an explanation to keep a card small.
+4. **Quiz:** at most 3 questions from optional cards, each marked with `card`, and the card with `quiz`. Every other question is answered by what is in view on a main card.
+5. **Nothing before its theory.** For each activity, experiment, game and worksheet ask: what must the child know already, and which main card taught it? If it needs the cards, give it `"late": true`. The first activity and first experiment are always Required, so put the clearest and simplest first. One that a child can't follow after one reading is rewritten, or moved to Optional.
+6. Say what every number, strip, line, arrow and column stands for, the moment it appears, and why the child is making it.
+
 ## The opening
 `intro.hook` is the question at the top: a real thing the child can picture, told plainly, ending in the question. `intro.again` asks it again at the end and `intro.answer` (3 to 6 sentences, 85 words at most) answers it. `intro.text` in two or three paragraphs (blank line between). `intro.hook_art` describes the picture keyed `hook`. `intro.pics` works like a card's `pics`, keyed `intro.<n>`.
 
@@ -56,5 +65,6 @@ You check; you don't rewrite. Read VOICE.md and this page, then the whole lesson
 3. **Sounds like AI:** what VOICE.md says to take out. Quote it.
 4. **Pictures:** in the wrong place, cut, overlapping, too small to read, missing where the words alone are hard, steps and pictures not matching in number.
 5. **Lost:** something in the old lesson (`git show HEAD:<file>`) that a family would miss.
+6. **The path:** read the main cards alone, in order, then the first activity and experiment. List anything used before it is taught, any main question whose answer isn't in view on a main card, more than 3 questions from optional cards, a warning under "Read more", and a main path longer than the numbers above.
 
 Don't pad the list. Leave out matters of taste. If a part is clean, say so in a line. Change no file.
