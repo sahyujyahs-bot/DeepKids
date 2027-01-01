@@ -34,6 +34,7 @@ function boardDoneItems() {
           ty: "les",
           u,
           title: chT(u),
+          from: lessonDates(u.k)[0],
           date: last[u.k] || S.progress[u.k]?.updated || "",
           open: `data-act="chapter" data-k="${u.k}"`,
         });
@@ -80,6 +81,7 @@ function boardDoneItems() {
         ty: "proj",
         u: null,
         title: e.title,
+        from: e.start,
         date: e.end || e.start,
         sub: "Daily check-in" + (e.topic ? " · " + e.topic : ""),
       }),
@@ -94,15 +96,16 @@ function unitDoneItems(out) {
     const D = fxSt().done[id] || {},
       P = DATA.units[id].parts || [],
       X = fxStates(id);
-    // a unit marked done whole is one line, on the day it was marked
-    if (typeof D["unit:man"] === "string")
+    // a finished unit has a line of its own, with the day it was begun and the day it was finished
+    if (rank[statusOf(u.k)] >= 2)
       out.push({
         ty: "les",
         u,
-        title: "The whole unit, marked as done",
+        title: "The whole lesson",
         sub2: u.title,
         go: "See it",
-        date: D["unit:man"],
+        from: lessonDates(u.k)[0],
+        date: fxFinishedOn(id),
         open: `data-act="chapter" data-k="${esc(u.k)}"`,
       });
     P.forEach((p, i) => {
@@ -113,6 +116,7 @@ function unitDoneItems(out) {
           title: `Part ${i + 1} of ${P.length} done: ${p[1]}`,
           sub2: u.title,
           go: "See it",
+          from: lessonDates(u.k, p[0])[0],
           date: D["at:" + p[0]] || "",
           open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
         });
@@ -172,6 +176,7 @@ function exploreDone() {
           ty: "make",
           sub2: B.name,
           title: strmOf(B).name,
+          from: beganSt()[key],
           date,
           u: unitOf(strmUnits(B)[0]),
           open: `data-act="strmopen" data-id="${esc(id)}"`,
@@ -184,6 +189,7 @@ function exploreDone() {
           ty: "lens",
           sub2: m.t,
           title: "Learn through " + L.name.toLowerCase(),
+          from: beganSt()[key],
           date,
           u: unitOf(lensUnit(m)),
           open: `data-act="lens" data-k="${esc(L.k)}" data-m="${L.moments.indexOf(m)}"`,
@@ -308,7 +314,7 @@ function doneHistory() {
     row = (x) => {
       const what = x.sub2 || (x.u ? chT(x.u) : ""),
         part = x.title.replace(" done:", " ·");
-      return `<button class="hrow" ${x.open || ""}><img src="${esc(x.pic || (x.u ? lessonPic(x.u) : subjPic("dks")))}" alt="" loading="lazy"><span><b>${esc(what || part)}</b>${what ? `<span class="sm">${esc(part)}</span>` : ""}<span class="xs muted">${DONE_TYPES[x.ty][1]} ${x.ty === "life" ? "Done outside lessons" : DONE_TYPES[x.ty][0].replace(/ies$/, "y").replace(/zzes$/, "z").replace(/s$/, "")}${x.u ? " · " + esc(SUBJ[x.u.subj]) : ""}${x.sub ? " · " + esc(x.sub) : ""}</span></span></button>`;
+      return `<button class="hrow" ${x.open || ""}><img src="${esc(x.pic || (x.u ? lessonPic(x.u) : subjPic("dks")))}" alt="" loading="lazy"><span><b>${esc(what || part)}</b>${what ? `<span class="sm">${esc(part)}</span>` : ""}<span class="xs muted">${DONE_TYPES[x.ty][1]} ${x.ty === "life" ? "Done outside lessons" : DONE_TYPES[x.ty][0].replace(/ies$/, "y").replace(/zzes$/, "z").replace(/s$/, "")}${x.u ? " · " + esc(SUBJ[x.u.subj]) : ""}${x.sub ? " · " + esc(x.sub) : ""}</span><span class="xs muted">${datesSay([x.from, x.date])}</span></span></button>`;
     },
     shown = L.slice(0, n),
     days = [...new Set(shown.map((x) => x.date || ""))];

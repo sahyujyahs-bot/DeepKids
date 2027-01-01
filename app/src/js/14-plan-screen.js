@@ -607,6 +607,27 @@ function lessonAt(k) {
       : S.progress[k]?.updated;
   return F.pos[id]?.t || (day ? +parse(day) : 0);
 }
+// the day a lesson was begun and the day it was finished, or one part of it, from what was kept of it ("" when not known)
+function lessonDates(k, part) {
+  const first = (L) => L.filter((d) => /^\d{4}-/.test(d)).sort()[0] || "",
+    over = rank[statusOf(k)] >= 2;
+  if (!k.startsWith("unit|")) {
+    const days = S.log.filter((l) => l.key === k && l.kind !== "skipped").map((l) => l.date),
+      P = S.progress[k] || {};
+    return [first([...days, P.start]), over ? days.sort().at(-1) || P.updated || "" : ""];
+  }
+  const id = k.slice(5),
+    F = fxSt(),
+    D = F.done[id] || {};
+  if (part) return [first(["open:", "start:"].map((w) => D[w + part])), D["at:" + part] || ""];
+  return [first([...Object.keys(F.day[id] || {}), ...Object.values(D)]), over ? fxFinishedOn(id) : ""];
+}
+const datesSay = ([from, to]) =>
+  from && from === to
+    ? "Started and finished " + fmt(to)
+    : [from && "Started " + fmt(from), to && "Finished " + fmt(to)].filter(Boolean).join(" · ");
+// the same on a line of its own in a row, or nothing when no date is known
+const datesLine = (D) => (datesSay(D) ? `<br><span class="xs muted">${datesSay(D)}</span>` : "");
 const latestFirst = (L) =>
   L.map((x) => [x, lessonAt(x.u.k)])
     .sort((a, b) => b[1] - a[1])
@@ -774,7 +795,7 @@ function viewTasks() {
   return h + (k === "going" ? goingView() : k === "new" ? newView() : queuesView());
 }
 const taskRow = (x, extra = "") =>
-  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? (x.state === "going" ? `<span class="pill learning" style="font-size:var(--fs-small)">Started</span>` : `<span class="pill">Not started</span>`) : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
+  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? (x.state === "going" ? `<span class="pill learning" style="font-size:var(--fs-small)">Started</span>` : `<span class="pill">Not started</span>`) : stPills(x)}<br><span class="xs muted">${x.ty === "les" && !x.id ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${x.state === "going" ? datesLine(lessonDates(x.u.k, x.id)) : ""}${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
 function grouped(list, empty, rowFn) {
   const by = Object.keys(WORK_TYPES)
     .map((t) => [t, list.filter((x) => x.ty === t)])
@@ -827,6 +848,7 @@ function startedItems() {
         title: B.name,
         st: "going",
         sub: `Streams › ${strmOf(B).name} · Level ${B.level}`,
+        from: beganSt()["make:" + B.id],
         open: `data-act="strmopen" data-id="${esc(B.id)}"`,
         go: "Continue",
         stream: 1,
@@ -841,6 +863,7 @@ function startedItems() {
           title: m.t,
           st: "going",
           sub: `Learn through ${L.name.toLowerCase()}`,
+          from: beganSt()[k],
           open: `data-act="lens" data-k="${L.k}" data-m="${i}"`,
           go: "Continue",
           stream: 1,
@@ -851,7 +874,7 @@ function startedItems() {
 }
 const startedRow = (x) =>
   x.stream
-    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill learning" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
+    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill learning" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span>${datesLine([x.from])}</div><button class="btn sm" ${x.open}>${x.go}</button></div>`
     : taskRow(x);
 function goingView() {
   const L = bySubj(startedItems().filter((x) => !x.stream)),
@@ -874,7 +897,7 @@ function goingView() {
       .map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);
-        return `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.title)}</b><br><span class="xs muted">Day ${day}${e.topic ? " · " + esc(e.topic) : ""}${c ? " · checked today" : ""}</span><br>${doneBtn(false, `data-act="close" data-e="${e.id}"`)}</div><button class="btn xs ${c ? "soft" : "accent"}" data-act="check" data-e="${e.id}">${c ? "Checked ✓" : "Check today"}</button></div>`;
+        return `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.title)}</b><br><span class="xs muted">Day ${day}${e.topic ? " · " + esc(e.topic) : ""}${c ? " · checked today" : ""}</span>${datesLine([e.start])}<br>${doneBtn(false, `data-act="close" data-e="${e.id}"`)}</div><button class="btn xs ${c ? "soft" : "accent"}" data-act="check" data-e="${e.id}">${c ? "Checked ✓" : "Check today"}</button></div>`;
       })
       .join("")}</div></section>`;
   return h;

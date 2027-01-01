@@ -238,7 +238,7 @@ Object.assign(ACT, {
     const L = S.live[b.dataset.id],
       k = "live|" + L.id;
     chooseDay(L.subj, k, today); // it joins today's plan like any lesson, and stays there to open again
-    S.progress[k] = S.progress[k] || { status: "learning", sessions: 0, updated: today };
+    S.progress[k] = S.progress[k] || { status: "learning", sessions: 0, start: today, updated: today };
     commit();
     sfx("flip");
     openSheet({ mode: "chapter", k });

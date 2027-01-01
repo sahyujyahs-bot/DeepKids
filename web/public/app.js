@@ -6026,6 +6026,7 @@ Object.assign(ACT, {
   status(b, e, a, k) {
     const p = S.progress[k] || { sessions: 0 };
     p.status = b.dataset.s;
+    if (p.status === "learning") p.start ||= today;
     p.updated = today;
     S.progress[k] = p;
     sfx("tick");
@@ -14822,7 +14823,7 @@ Object.assign(ACT, {
     const L = S.live[b.dataset.id],
       k = "live|" + L.id;
     chooseDay(L.subj, k, today); // it joins today's plan like any lesson, and stays there to open again
-    S.progress[k] = S.progress[k] || { status: "learning", sessions: 0, updated: today };
+    S.progress[k] = S.progress[k] || { status: "learning", sessions: 0, start: today, updated: today };
     commit();
     sfx("flip");
     openSheet({ mode: "chapter", k });
@@ -28463,6 +28464,27 @@ function lessonAt(k) {
       : S.progress[k]?.updated;
   return F.pos[id]?.t || (day ? +parse(day) : 0);
 }
+// the day a lesson was begun and the day it was finished, or one part of it, from what was kept of it ("" when not known)
+function lessonDates(k, part) {
+  const first = (L) => L.filter((d) => /^\d{4}-/.test(d)).sort()[0] || "",
+    over = rank[statusOf(k)] >= 2;
+  if (!k.startsWith("unit|")) {
+    const days = S.log.filter((l) => l.key === k && l.kind !== "skipped").map((l) => l.date),
+      P = S.progress[k] || {};
+    return [first([...days, P.start]), over ? days.sort().at(-1) || P.updated || "" : ""];
+  }
+  const id = k.slice(5),
+    F = fxSt(),
+    D = F.done[id] || {};
+  if (part) return [first(["open:", "start:"].map((w) => D[w + part])), D["at:" + part] || ""];
+  return [first([...Object.keys(F.day[id] || {}), ...Object.values(D)]), over ? fxFinishedOn(id) : ""];
+}
+const datesSay = ([from, to]) =>
+  from && from === to
+    ? "Started and finished " + fmt(to)
+    : [from && "Started " + fmt(from), to && "Finished " + fmt(to)].filter(Boolean).join(" · ");
+// the same on a line of its own in a row, or nothing when no date is known
+const datesLine = (D) => (datesSay(D) ? `<br><span class="xs muted">${datesSay(D)}</span>` : "");
 const latestFirst = (L) =>
   L.map((x) => [x, lessonAt(x.u.k)])
     .sort((a, b) => b[1] - a[1])
@@ -28630,7 +28652,7 @@ function viewTasks() {
   return h + (k === "going" ? goingView() : k === "new" ? newView() : queuesView());
 }
 const taskRow = (x, extra = "") =>
-  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? (x.state === "going" ? `<span class="pill learning" style="font-size:var(--fs-small)">Started</span>` : `<span class="pill">Not started</span>`) : stPills(x)}<br><span class="xs muted">${x.ty === "les" ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
+  `<div class="trow"><img class="tpic" src="${esc(lessonPic(x.u))}" alt="" loading="lazy"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> ${x.ty === "les" ? (x.state === "going" ? `<span class="pill learning" style="font-size:var(--fs-small)">Started</span>` : `<span class="pill">Not started</span>`) : stPills(x)}<br><span class="xs muted">${x.ty === "les" && !x.id ? "" : esc(chT(x.u)) + " · "}${esc(SUBJ[x.u.subj])} · ${esc(x.sub)}</span>${x.state === "going" ? datesLine(lessonDates(x.u.k, x.id)) : ""}${extra}</div><button class="btn xs ${x.state === "going" ? "accent" : "soft"}" ${x.open}>${x.go}</button></div>`;
 function grouped(list, empty, rowFn) {
   const by = Object.keys(WORK_TYPES)
     .map((t) => [t, list.filter((x) => x.ty === t)])
@@ -28683,6 +28705,7 @@ function startedItems() {
         title: B.name,
         st: "going",
         sub: `Streams › ${strmOf(B).name} · Level ${B.level}`,
+        from: beganSt()["make:" + B.id],
         open: `data-act="strmopen" data-id="${esc(B.id)}"`,
         go: "Continue",
         stream: 1,
@@ -28697,6 +28720,7 @@ function startedItems() {
           title: m.t,
           st: "going",
           sub: `Learn through ${L.name.toLowerCase()}`,
+          from: beganSt()[k],
           open: `data-act="lens" data-k="${L.k}" data-m="${i}"`,
           go: "Continue",
           stream: 1,
@@ -28707,7 +28731,7 @@ function startedItems() {
 }
 const startedRow = (x) =>
   x.stream
-    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill learning" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span></div><button class="btn sm" ${x.open}>${x.go}</button></div>`
+    ? `<div class="trow"><div style="min-width:0;flex:1"><b>${esc(x.title)}</b> <span class="pill learning" style="font-size:var(--fs-small)">Started</span><br><span class="xs muted">${esc(x.sub)}</span>${datesLine([x.from])}</div><button class="btn sm" ${x.open}>${x.go}</button></div>`
     : taskRow(x);
 function goingView() {
   const L = bySubj(startedItems().filter((x) => !x.stream)),
@@ -28730,7 +28754,7 @@ function goingView() {
       .map((e) => {
         const day = Math.round((parse(today) - parse(e.start)) / 864e5) + 1,
           c = e.checks.includes(today);
-        return `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.title)}</b><br><span class="xs muted">Day ${day}${e.topic ? " · " + esc(e.topic) : ""}${c ? " · checked today" : ""}</span><br>${doneBtn(false, `data-act="close" data-e="${e.id}"`)}</div><button class="btn xs ${c ? "soft" : "accent"}" data-act="check" data-e="${e.id}">${c ? "Checked ✓" : "Check today"}</button></div>`;
+        return `<div class="trow"><span class="tic">🌱</span><div style="min-width:0;flex:1"><b>${esc(e.title)}</b><br><span class="xs muted">Day ${day}${e.topic ? " · " + esc(e.topic) : ""}${c ? " · checked today" : ""}</span>${datesLine([e.start])}<br>${doneBtn(false, `data-act="close" data-e="${e.id}"`)}</div><button class="btn xs ${c ? "soft" : "accent"}" data-act="check" data-e="${e.id}">${c ? "Checked ✓" : "Check today"}</button></div>`;
       })
       .join("")}</div></section>`;
   return h;
@@ -30619,10 +30643,7 @@ function readyFirst(L) {
 }
 // why this lesson, now: one short reason, or "" when it is simply next in the plan
 function whyNext(u) {
-  const st = statusOf(u.k),
-    X = u.board === "unit" ? fxStates(u.c.unit) : [];
-  if (st === "learning")
-    return X.length ? `Started: ${X.filter((x) => x === "done").length} of ${X.length} parts done` : "";
+  if (statusOf(u.k) === "learning") return datesSay(lessonDates(u.k));
   const words = new Set(searchWords(chT(u))),
     love = intSt().find((x) => searchWords(x.t).some((w) => words.has(w)));
   if (love) return `Because ${kidName()} loves ${love.t}`;
@@ -31579,6 +31600,7 @@ function boardDoneItems() {
           ty: "les",
           u,
           title: chT(u),
+          from: lessonDates(u.k)[0],
           date: last[u.k] || S.progress[u.k]?.updated || "",
           open: `data-act="chapter" data-k="${u.k}"`,
         });
@@ -31625,6 +31647,7 @@ function boardDoneItems() {
         ty: "proj",
         u: null,
         title: e.title,
+        from: e.start,
         date: e.end || e.start,
         sub: "Daily check-in" + (e.topic ? " · " + e.topic : ""),
       }),
@@ -31639,15 +31662,16 @@ function unitDoneItems(out) {
     const D = fxSt().done[id] || {},
       P = DATA.units[id].parts || [],
       X = fxStates(id);
-    // a unit marked done whole is one line, on the day it was marked
-    if (typeof D["unit:man"] === "string")
+    // a finished unit has a line of its own, with the day it was begun and the day it was finished
+    if (rank[statusOf(u.k)] >= 2)
       out.push({
         ty: "les",
         u,
-        title: "The whole unit, marked as done",
+        title: "The whole lesson",
         sub2: u.title,
         go: "See it",
-        date: D["unit:man"],
+        from: lessonDates(u.k)[0],
+        date: fxFinishedOn(id),
         open: `data-act="chapter" data-k="${esc(u.k)}"`,
       });
     P.forEach((p, i) => {
@@ -31658,6 +31682,7 @@ function unitDoneItems(out) {
           title: `Part ${i + 1} of ${P.length} done: ${p[1]}`,
           sub2: u.title,
           go: "See it",
+          from: lessonDates(u.k, p[0])[0],
           date: D["at:" + p[0]] || "",
           open: `data-act="fxpart" data-u="${esc(id)}" data-p="${esc(p[0])}"`,
         });
@@ -31717,6 +31742,7 @@ function exploreDone() {
           ty: "make",
           sub2: B.name,
           title: strmOf(B).name,
+          from: beganSt()[key],
           date,
           u: unitOf(strmUnits(B)[0]),
           open: `data-act="strmopen" data-id="${esc(id)}"`,
@@ -31729,6 +31755,7 @@ function exploreDone() {
           ty: "lens",
           sub2: m.t,
           title: "Learn through " + L.name.toLowerCase(),
+          from: beganSt()[key],
           date,
           u: unitOf(lensUnit(m)),
           open: `data-act="lens" data-k="${esc(L.k)}" data-m="${L.moments.indexOf(m)}"`,
@@ -31853,7 +31880,7 @@ function doneHistory() {
     row = (x) => {
       const what = x.sub2 || (x.u ? chT(x.u) : ""),
         part = x.title.replace(" done:", " ·");
-      return `<button class="hrow" ${x.open || ""}><img src="${esc(x.pic || (x.u ? lessonPic(x.u) : subjPic("dks")))}" alt="" loading="lazy"><span><b>${esc(what || part)}</b>${what ? `<span class="sm">${esc(part)}</span>` : ""}<span class="xs muted">${DONE_TYPES[x.ty][1]} ${x.ty === "life" ? "Done outside lessons" : DONE_TYPES[x.ty][0].replace(/ies$/, "y").replace(/zzes$/, "z").replace(/s$/, "")}${x.u ? " · " + esc(SUBJ[x.u.subj]) : ""}${x.sub ? " · " + esc(x.sub) : ""}</span></span></button>`;
+      return `<button class="hrow" ${x.open || ""}><img src="${esc(x.pic || (x.u ? lessonPic(x.u) : subjPic("dks")))}" alt="" loading="lazy"><span><b>${esc(what || part)}</b>${what ? `<span class="sm">${esc(part)}</span>` : ""}<span class="xs muted">${DONE_TYPES[x.ty][1]} ${x.ty === "life" ? "Done outside lessons" : DONE_TYPES[x.ty][0].replace(/ies$/, "y").replace(/zzes$/, "z").replace(/s$/, "")}${x.u ? " · " + esc(SUBJ[x.u.subj]) : ""}${x.sub ? " · " + esc(x.sub) : ""}</span><span class="xs muted">${datesSay([x.from, x.date])}</span></span></button>`;
     },
     shown = L.slice(0, n),
     days = [...new Set(shown.map((x) => x.date || ""))];
@@ -33929,7 +33956,7 @@ function remSoon() {
   if (b && !b.firstChild) b.innerHTML = icon("bell");
   requestAnimationFrame(() => {
     clearTimeout(remTimer);
-    remTimer = setTimeout(remDraw, 400);
+    remTimer = setTimeout(remDraw, 800);
   });
 }
 // every half minute: ring for a plan that has just come due, and wiggle every few minutes while to-dos wait
@@ -38717,17 +38744,21 @@ const fieldTouched = (e) =>
       ? [...e.options].some((o) => o.selected !== o.defaultSelected) && e.selectedIndex > 0
       : e.value !== e.defaultValue;
 function redraw(root, html) {
-  // a row of the day that changes size (ticked, so it folds; the next one, so it opens) does it smoothly
+  // a row of the day that changes size (ticked, so it folds; the next one, so it opens) has its full size at once, and the rows
+  // under it slide to their new place: a busy phone may pause the slide, but never shows a card cut in half
   const rows = motionOff() ? [] : [...root.querySelectorAll(".tr[data-r]")].map((e) => [e, e.offsetHeight]);
   const touched = [...root.querySelectorAll("input,select,textarea")].filter(fieldTouched);
   redrawIn(root, htmlToEl(html), (a, b) => a.isEqualNode(b) && !touched.some((e) => a.contains(e)));
-  const moved = rows.map(([e, was]) => [e, was, e.isConnected ? e.offsetHeight : 0]);
-  for (const [e, was, now] of moved)
-    if (now && was && Math.abs(now - was) > 6)
-      e.animate(
-        [was, now].map((h) => ({ height: h + "px", overflow: "hidden", alignItems: "start" })),
-        { duration: 360, easing: "cubic-bezier(0.2, 0.8, 0.3, 1)" },
-      );
+  let by = 0;
+  for (const [e, was] of rows) {
+    if (!e.isConnected) continue;
+    if (by)
+      e.animate([{ transform: `translateY(${by}px)` }, { transform: "none" }], {
+        duration: 360,
+        easing: "cubic-bezier(0.2, 0.8, 0.3, 1)",
+      });
+    by += was - e.offsetHeight;
+  }
 }
 function redrawIn(old, neu, same) {
   const want = [...neu.childNodes];
