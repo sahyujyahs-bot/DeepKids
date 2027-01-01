@@ -115,7 +115,7 @@
     "Moving the brick closer to the stone makes the load arm shorter and the mechanical advantage bigger."
    ],
    "perspectives": [],
-   "one_view": "Mechanical advantage is a ratio that can be measured directly, so there is one view of it.",
+   "one_view": "Mechanical advantage is a ratio that can be measured directly.",
    "art": "A crowbar on a brick lifting a stone, with the 100 centimetre and 10 centimetre arms marked and a small arrow of 200 newtons and a large arrow of 2,000 newtons.",
    "context": "This card puts a number on how much a lever multiplies a force.",
    "tier": "req"
@@ -173,7 +173,7 @@
     "Load a wheelbarrow close to the wheel. The shorter the load arm, the lighter the barrow feels."
    ],
    "perspectives": [],
-   "one_view": "That the effort arm is longer than the load arm follows from the order of the parts, so there is no second view.",
+   "one_view": "That the effort arm is longer than the load arm follows from the order of the parts.",
    "art": "A wheelbarrow in side view with the wheel marked fulcrum, the sand marked load in the middle and the hands marked effort at the handles.",
    "context": "This card describes the second class of lever and why it always multiplies force.",
    "tier": "req"
@@ -340,7 +340,7 @@
     "A pulley wheel on a well turns about its centre. The rope on each side hangs at the same distance from the centre, so a single fixed pulley is an equal-armed lever."
    ],
    "perspectives": [],
-   "one_view": "That a wheel and axle follows the lever rule can be checked with a screwdriver and a ruler, so there is one view.",
+   "one_view": "That a wheel and axle follows the lever rule can be checked with a screwdriver and a ruler.",
    "art": "A screwdriver seen end-on, drawn as a large circle for the handle and a small circle for the shaft, with a lever drawn across both to show the long and short arms.",
    "context": "This card shows that several other simple machines are levers in a round shape.",
    "tier": "opt"
@@ -356,7 +356,7 @@
     "Friction is not always the enemy: a screw jack stays up under a car only because friction stops the screw from turning back."
    ],
    "perspectives": [],
-   "one_view": "That friction turns some work into heat has been measured in every machine tested, so there is one view.",
+   "one_view": "That friction turns some work into heat has been measured in every machine tested.",
    "art": "A lever with a small wavy heat mark at its fulcrum, a thick arrow of work going in and a slightly thinner arrow coming out.",
    "context": "This card explains why a real machine always gives back a little less than it is given.",
    "tier": "rec"

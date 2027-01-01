@@ -114,7 +114,7 @@
     "On a hot night, many people find it cooler to sleep on a mat on the floor than on a high bunk."
    ],
    "perspectives": [],
-   "one_view": "The weight of air at different temperatures has been measured precisely, and there is one view on this.",
+   "one_view": "The weight of air at different temperatures has been measured precisely.",
    "art": "A room in cut-away coloured red near the ceiling and blue near the floor, with a child on a stool reaching up into the red layer.",
    "context": "This card explains why warm air rises, which the next card uses to explain where ventilators are placed.",
    "tier": "req"
@@ -130,7 +130,7 @@
     "A chimney over a wood fire works the same way: the taller the chimney, the stronger the draught."
    ],
    "perspectives": [],
-   "one_view": "The stack effect is measured and used by building engineers, and there is one view on how it works.",
+   "one_view": "The stack effect is measured and used by building engineers.",
    "art": "A tall room with a low window and a high ventilator, with cool blue arrows entering low and warm red arrows leaving high.",
    "context": "This card explains why ventilators are useful in houses and why they are placed near the ceiling.",
    "tier": "req"
@@ -226,7 +226,7 @@
     "A generator or a vehicle engine is never run in a closed garage or room."
    ],
    "perspectives": [],
-   "one_view": "How carbon monoxide acts on the blood has been measured since the work of Claude Bernard in the 1850s, and there is one view.",
+   "one_view": "How carbon monoxide acts on the blood has been measured since the work of Claude Bernard in the 1850s.",
    "art": "A closed room with a glowing coal sigri and no smoke visible, with a small picture of a red blood cell where grey dots have taken the seats meant for blue oxygen dots.",
    "context": "This card names the most dangerous gas from burning indoors and gives the safety rule that follows from it.",
    "tier": "opt"

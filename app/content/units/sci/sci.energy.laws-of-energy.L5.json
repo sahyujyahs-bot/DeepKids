@@ -35,7 +35,7 @@
     "A phone that feels hot after a long video call has turned some of its battery's energy into heat instead of light and sound."
    ],
    "perspectives": [],
-   "one_view": "The first law has held in every measurement for about 180 years, so there is one view to give here. The question of what energy is comes in a later card.",
+   "one_view": "The first law has held in every measurement for about 180 years. The question of what energy is comes in a later card.",
    "art": "A bar marked '100 joules of fuel' on the left, and on the right two bars marked 'about 30 movement' and 'about 70 heat', joined by an equals sign.",
    "context": "This card states the first law of energy and shows the count for a petrol engine.",
    "tier": "req"
@@ -79,7 +79,7 @@
     "A large lake cools very slowly on a cold night, because so much energy is spread among so many particles."
    ],
    "perspectives": [],
-   "one_view": "The particle picture of temperature has been confirmed in many ways since about 1900, so there is one view to give.",
+   "one_view": "The particle picture of temperature has been confirmed in many ways since about 1900.",
    "art": "Two boxes of dots: one with dots moving fast with long motion lines marked 'hot', one with dots moving slowly with short lines marked 'cold'.",
    "context": "This card says what temperature and heat each mean in terms of moving particles.",
    "tier": "req"
@@ -95,7 +95,7 @@
     "Milk taken from the fridge and left on the counter stops getting warmer once it reaches the temperature of the room."
    ],
    "perspectives": [],
-   "one_view": "Thermal equilibrium is observed every time and is the basis of all temperature measurement, so there is one view to give.",
+   "one_view": "Thermal equilibrium is observed every time and is the basis of all temperature measurement.",
    "art": "A hot spoon in cold water at the start with two different thermometer readings, and later the same spoon and water with two equal readings.",
    "context": "This card gives the zeroth law, which is the reason a thermometer can be trusted.",
    "tier": "rec"
@@ -111,7 +111,7 @@
     "Hot sambar poured over cold rice ends with both at one temperature in between."
    ],
    "perspectives": [],
-   "one_view": "No exception to this direction of heat flow has ever been seen in everyday amounts of matter, so there is one view to give. Later cards explain why, and how sure 'never' is.",
+   "one_view": "No exception to this direction of heat flow has ever been seen in everyday amounts of matter. Later cards explain why, and how sure 'never' is.",
    "art": "A hot block and a cold block touching, with fast dots on the hot side striking slow dots on the cold side, and one wide arrow marked 'heat' from hot to cold.",
    "context": "This card states the second law and shows the particle collisions behind it.",
    "tier": "req"
@@ -127,7 +127,7 @@
     "Rice and dal poured into one jar and shaken become mixed. Shaking them longer does not separate them."
    ],
    "perspectives": [],
-   "one_view": "This is counting, and anyone can check the counts, so there is one view to give.",
+   "one_view": "This is counting, and anyone can check the counts.",
    "art": "A tray of 10 coins all heads up beside a tray of the same coins after a shake showing a mix, with the labels '1 way' and '252 ways for five and five'.",
    "context": "This card uses coins to show why random shaking leads from a neat arrangement to a mixed one.",
    "tier": "req"
@@ -200,7 +200,7 @@
     "In 2002 a team in Canberra, Australia, followed a tiny bead held in water by a beam of light. Over fractions of a second, the bead sometimes gained energy from the water in a way that lowered entropy. Over longer times this stopped happening."
    ],
    "perspectives": [],
-   "one_view": "Since Boltzmann's time physicists have agreed that the second law is statistical. Experiments on very small things confirm it, so there is one view to give.",
+   "one_view": "Since Boltzmann's time physicists have agreed that the second law is statistical. Experiments on very small things confirm it.",
    "art": "Three trays with 2, 10 and 100 coins, each labelled with the chance of all heads: 1 in 4, 1 in 1,024, and 1 in a number with 30 zeros.",
    "context": "This card shows that the second law rests on chance, and why it is still safe to rely on for anything large.",
    "tier": "opt"
@@ -216,7 +216,7 @@
     "The steam locomotives that still pull the Nilgiri Mountain Railway up to Coonoor let their used steam out into the cool hill air."
    ],
    "perspectives": [],
-   "one_view": "Carnot's limit has been tested against every kind of engine for two centuries, so there is one view to give.",
+   "one_view": "Carnot's limit has been tested against every kind of engine for two centuries.",
    "art": "A box marked 'engine' between a red block marked 'hot' and a blue block marked 'cold', with a wide arrow of heat entering, a medium arrow marked 'work' leaving sideways and a medium arrow of heat going on to the cold block.",
    "context": "This card explains why every engine wastes some heat, however well it is built.",
    "tier": "req"
@@ -232,7 +232,7 @@
     "A bucket of water on a roof can turn a small wheel on its way down. The same water lying in a puddle cannot."
    ],
    "perspectives": [],
-   "one_view": "The difference between gathered and spread-out energy is measured exactly by entropy, so there is one view to give.",
+   "one_view": "The difference between gathered and spread-out energy is measured exactly by entropy.",
    "art": "A full petrol can marked 'gathered: can do work' beside a street scene with faint heat shimmer everywhere marked 'spread out: same joules, little use'.",
    "context": "This card answers a fair question: if energy is conserved, what do we use up?",
    "tier": "req"
@@ -248,7 +248,7 @@
     "The outdoor unit of an air conditioner blows hot air into the street."
    ],
    "perspectives": [],
-   "one_view": "How a fridge works is engineering that is built and measured daily, so there is one view to give.",
+   "one_view": "How a fridge works is engineering that is built and measured daily.",
    "art": "A cut-away fridge with a loop of pipe: blue inside where heat enters from food, red at the back where heat leaves into the room, and a small motor on the loop.",
    "context": "This card shows how a fridge makes its inside cold without breaking the second law.",
    "tier": "rec"
@@ -264,7 +264,7 @@
     "In northern Nigeria in the 1990s the teacher Mohammed Bah Abba put one clay pot inside another with wet sand between them. It kept vegetables fresh for days without electricity."
    ],
    "perspectives": [],
-   "one_view": "Evaporative cooling is well measured and explained by particle motion, so there is one view to give.",
+   "one_view": "Evaporative cooling is well measured and explained by particle motion.",
    "art": "A clay pot with a damp outer surface, small wavy arrows of vapour leaving it into dry air, and a zoom-in showing fast molecules escaping through pores.",
    "context": "This card explains how a clay pot, used across India for thousands of years, cools water within the laws of energy.",
    "tier": "opt"
@@ -348,7 +348,7 @@
     "Travellers' reports from about 250 years ago describe shallow clay pans of water set out in open fields in northern and eastern India. On clear still nights a thin layer of ice formed by morning, as the water lost heat to the dark sky."
    ],
    "perspectives": [],
-   "one_view": "Satellites measure the sunlight arriving and the heat rays leaving, so there is one view to give.",
+   "one_view": "Satellites measure the sunlight arriving and the heat rays leaving.",
    "art": "The Earth with a few thick yellow arrows arriving from the Sun on one side and many thin red arrows leaving into dark space on the other.",
    "context": "This card follows the energy of sunlight in and out of the Earth and shows what the Earth actually uses.",
    "tier": "opt"
@@ -364,7 +364,7 @@
     "Helium becomes liquid only at about 4 kelvin. Heike Kamerlingh Onnes first managed this in the Netherlands in 1908."
    ],
    "perspectives": [],
-   "one_view": "The value of absolute zero is measured and agreed across the world, so there is one view to give.",
+   "one_view": "The value of absolute zero is measured and agreed across the world.",
    "art": "A tall thermometer with two scales side by side, Celsius and kelvin, marked at boiling water, a room, melting ice, Antarctica's record and the bottom at 0 kelvin.",
    "context": "This card gives absolute zero and the kelvin scale that starts from it.",
    "tier": "opt"
@@ -380,7 +380,7 @@
     "Because of its leftover motion, liquid helium at ordinary pressure does not freeze solid however cold it gets."
    ],
    "perspectives": [],
-   "one_view": "The third law fits every cooling experiment done so far, so there is one view to give.",
+   "one_view": "The third law fits every cooling experiment done so far.",
    "art": "A staircase going down towards a floor marked '0 kelvin', with each step half the height of the one before, and a tiny cloud of atoms on the lowest drawn step.",
    "context": "This card gives the third law and corrects the common statement that all motion stops at absolute zero.",
    "tier": "rec"

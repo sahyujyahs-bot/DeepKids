@@ -73,7 +73,7 @@
    ],
    "art": "A vertical column of labelled materials ordered by density, with a blue line at 1 for water, cork, teak and ice drawn floating above the line, and glass, steel and gold drawn sunk below it.",
    "context": "This card gives the density numbers of common materials and the rule that predicts floating or sinking.",
-   "one_view": "Only one view exists about the rule. Comparing a density with water's is well tested and not disputed. The perspective above is about who first measured the numbers.",
+   "one_view": "Comparing a density with water's is well tested and not disputed.",
    "tier": "req"
   },
   {

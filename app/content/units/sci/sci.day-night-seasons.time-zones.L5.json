@@ -35,7 +35,7 @@
     "At the North Pole, every direction you can walk is south."
    ],
    "perspectives": [],
-   "one_view": "The poles are fixed by the Earth's spin, which can be measured, so there is one view of where they are.",
+   "one_view": "The poles are fixed by the Earth's spin, which can be measured.",
    "art": "An orange with a knitting needle through it, a curved arrow showing the spin, and the two points where the needle passes through marked North Pole and South Pole.",
    "context": "This card shows why the poles are the natural starting points for finding places on a round Earth.",
    "tier": "req"
@@ -51,7 +51,7 @@
     "Ecuador is named after the equator."
    ],
    "perspectives": [],
-   "one_view": "The equator's place follows from the poles, so there is one view of where it lies.",
+   "one_view": "The equator's place follows from the poles.",
    "art": "A globe with the two poles marked and a bold circle round the middle, the top half shaded one colour and labelled Northern Hemisphere, the bottom half another colour and labelled Southern Hemisphere.",
    "context": "This card places the equator and the two hemispheres, which latitude is measured from.",
    "tier": "req"
@@ -67,7 +67,7 @@
     "A place south of the equator has a latitude marked South. Cape Town in South Africa is at about 34 degrees South."
    ],
    "perspectives": [],
-   "one_view": "Latitude is an angle measured from the equator, which is fixed by the Earth's spin, so there is one view of it.",
+   "one_view": "Latitude is an angle measured from the equator, which is fixed by the Earth's spin.",
    "art": "A cut-away globe showing the angle from the centre of the Earth between the equator and Chennai, and circles of latitude drawn round the globe getting smaller towards the pole.",
    "context": "This card explains what latitude measures and which way its lines run.",
    "tier": "req"
@@ -131,7 +131,7 @@
     "Chennai is at about 80 degrees East and Bengaluru at about 77 and a half degrees East."
    ],
    "perspectives": [],
-   "one_view": "Once a starting line is fixed, longitude is a measured angle, so there is one view of it. The choice of starting line has more than one view, and the next cards give them.",
+   "one_view": "Once a starting line is fixed, longitude is a measured angle. The choice of starting line has more than one view, and the next cards give them.",
    "art": "A globe seen from above the North Pole with lines of longitude spreading out like the segments of an orange, and a side view showing them meeting again at the South Pole.",
    "context": "This card explains what longitude measures and why its lines meet at the poles.",
    "tier": "req"
@@ -218,7 +218,7 @@
     "Places on the same line of longitude, such as Kanyakumari and Delhi nearly are, have their local noon at almost the same moment."
    ],
    "perspectives": [],
-   "one_view": "The 4 minutes come from sharing the 1,440 minutes of a day among the 360 degrees of one turn. So the number is exact, and there is one view.",
+   "one_view": "The 4 minutes come from sharing the 1,440 minutes of a day among the 360 degrees of one turn. So the number is exact.",
    "art": "The Earth seen from above the North Pole with the Sun to one side, lines of longitude marked every 15 degrees, and a small clock on each showing one hour apart.",
    "context": "This card works out the link between degrees of longitude and minutes of time.",
    "tier": "req"
@@ -234,7 +234,7 @@
     "In the early 1000s CE the scholar Al-Biruni, who lived for years in India, worked out the longitudes of many cities. He compared the Indian and Greek methods."
    ],
    "perspectives": [],
-   "one_view": "That a time difference gives a longitude difference follows directly from the Earth's steady turning, so there is one view.",
+   "one_view": "That a time difference gives a longitude difference follows directly from the Earth's steady turning.",
    "art": "A traveller on a ship looking at the Sun at its highest while holding a watch that shows 1 o'clock, with an arc on a small globe marking 15 degrees between ship and home.",
    "context": "This card shows why finding longitude is the same problem as knowing the time somewhere else.",
    "tier": "rec"

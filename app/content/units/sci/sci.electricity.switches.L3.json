@@ -33,7 +33,7 @@
     "Lifting one end of a foil strip off a cell is a switch too, only a clumsy one."
    ],
    "perspectives": [],
-   "one_view": "This is how every switch is built, so there is one view.",
+   "one_view": "This is how every switch is built.",
    "art": "A loop of wire with a cell and a bulb, drawn twice: with a small gap and the bulb dark, and with the gap closed by a metal strip and the bulb lit.",
    "context": "This card says what a switch is, using the idea of a circuit as a complete loop.",
    "tier": "req"
@@ -48,7 +48,7 @@
     "A closed circuit is a complete loop. An open circuit is a loop with a gap in it."
    ],
    "perspectives": [],
-   "one_view": "These are agreed names, so there is one view.",
+   "one_view": "Everyone who works with electricity has agreed on these two names.",
    "art": "Two pairs of pictures. A tap marked closed: no water beside a switch marked closed: current flows. Below, a drawbridge raised beside an open switch with a gap. Notebook style.",
    "context": "This card sorts out two words that often confuse people: open and closed.",
    "tier": "req"
@@ -79,7 +79,7 @@
     "In a torch with a metal case, the case itself is often part of the loop, and the sliding button moves a strip to touch it."
    ],
    "perspectives": [],
-   "one_view": "This is a description of how switches are built, so there is one view.",
+   "one_view": "This is a description of how switches are built.",
    "art": "A paper clip switch on card with three labels: 'contacts' on the two pins, 'mover' on the clip and 'insulating body' on the card.",
    "context": "This card names the parts of a switch and says which must be conductors and which insulators.",
    "tier": "req"
@@ -94,7 +94,7 @@
     "If you use an LED in place of a bulb, use one sold for 3 volts, with two AA cells in a row. It lights only one way round. If it stays dark, turn it round."
    ],
    "perspectives": [],
-   "one_view": "This is a building method, so there is one view. Other good designs exist, and the child is free to invent one.",
+   "one_view": "This is a building method. Other good designs exist, and the child is free to invent one.",
    "art": "A paper clip switch in step form: two split pins pushed through a card 3 cm apart, a paper clip hooked on one, foil strips leading to an AA cell and a small torch bulb. Numbered steps 1 to 3.",
    "context": "This card shows how to make a real switch at home, with a small cell only and never the wall socket.",
    "tier": "rec"
@@ -133,7 +133,7 @@
     "A slide switch on a toy and a rocker switch on a wall are both stay-put switches."
    ],
    "perspectives": [],
-   "one_view": "These are kinds of switch that can be seen and taken apart, so there is one view.",
+   "one_view": "These are kinds of switch that can be seen and taken apart.",
    "art": "Six small drawings in a row: a bell push, a rocker switch, a slide switch, a float in a tank, a reed switch with a magnet, and a street light with a sensor. Each with a short label.",
    "context": "This card shows the many kinds of switch, which all still only open or close a gap.",
    "tier": "rec"
@@ -220,7 +220,7 @@
     "A third wire, the earth wire, joins the metal body of a fridge or iron to the ground. If there is a fault, the current goes into the ground and not through a person."
    ],
    "perspectives": [],
-   "one_view": "This is the wiring rule that electricians follow for safety, so there is one view.",
+   "one_view": "This is the wiring rule that electricians follow for safety.",
    "art": "Two simple drawings of a lamp and switch side by side. The left has the switch on the live wire and the lamp holder marked safe. The right has the switch on the neutral wire and a warning sign on the holder.",
    "context": "This card says simply why the place of a switch matters in a home, though it does not matter in a small cell loop.",
    "tier": "rec"
@@ -280,7 +280,7 @@
     "Railway signals have long been worked by rooms full of relays, which stop two trains from being sent onto the same track."
    ],
    "perspectives": [],
-   "one_view": "How a relay works is settled, so there is one view.",
+   "one_view": "How a relay works is settled.",
    "art": "A coil of wire round an iron core pulling a metal strip down onto a contact, with a small cell on the coil's circuit and a lamp on the second circuit.",
    "context": "This card shows a switch that is worked by another circuit, which lets switches control each other.",
    "tier": "opt"

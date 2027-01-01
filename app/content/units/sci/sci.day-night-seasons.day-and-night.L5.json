@@ -32,7 +32,7 @@
     "The lesson on day and night for Class 4 follows sunrise across India from Guwahati to Mumbai."
    ],
    "perspectives": [],
-   "one_view": "The shape of the edge follows from lighting a ball from one side, and photographs from space show it. There is one view.",
+   "one_view": "The shape of the edge follows from lighting a ball from one side, and photographs from space show it.",
    "art": "A globe lit from the right with the ring between light and dark drawn as a dotted circle, and two small arrows on it marked 'crossing into light' and 'crossing out of light'.",
    "context": "This card gives the name and the shape of the edge between day and night.",
    "tier": "req"
@@ -47,7 +47,7 @@
     "People on a ship in the Pacific and people in Kenya can stand on the ring at the same moment, one group at dusk and the other at dawn."
    ],
    "perspectives": [],
-   "one_view": "This follows directly from the ring and is checked every day by sunrise and sunset tables. There is one view.",
+   "one_view": "This follows directly from the ring and is checked every day by sunrise and sunset tables.",
    "art": "A globe seen from above the North Pole with the ring as a line across it, India on one end of the line marked 'sunrise' and the east coast of North America near the other end marked 'sunset'.",
    "context": "This card shows that a sunrise and a sunset can be one event, seen from two sides of the world.",
    "tier": "req"
@@ -62,7 +62,7 @@
     "Because America is a little short of opposite, India and New York can be in daylight together for a short while. In March and September this lasts about two hours a day. In June it is longer, and in December there is almost none."
    ],
    "perspectives": [],
-   "one_view": "Antipodes are found by simple geometry on a globe. There is one view.",
+   "one_view": "Antipodes are found by simple geometry on a globe.",
    "art": "A cut-away globe with a straight needle through its centre from Chennai to a point in the Pacific Ocean, and New York marked a little to one side of that point.",
    "context": "This card finds the point opposite India and shows that North America is nearly, but not quite, opposite.",
    "tier": "req"
@@ -78,7 +78,7 @@
     "Many people in Indian cities work at night so that they can speak with customers in the American day."
    ],
    "perspectives": [],
-   "one_view": "The differences are set by law in each country and are simple sums. There is one view.",
+   "one_view": "The differences are set by law in each country and are simple sums.",
    "art": "Two clock faces side by side, one labelled Madurai showing 8 in the evening with a dark window, one labelled New York showing 9:30 in the morning with a bright window.",
    "context": "This card shows how to work out the clock time in North America from the time in India.",
    "tier": "req"
@@ -94,7 +94,7 @@
     "In your torch test, a small near torch gives a sharp edge on the ball, and a wide light gives a soft one."
    ],
    "perspectives": [],
-   "one_view": "These amounts are measured and used in every table of sunrise and sunset. There is one view.",
+   "one_view": "These amounts are measured and used in every table of sunrise and sunset.",
    "art": "A globe with a bright half, then three narrow bands of fading light labelled 6, 12 and 18 degrees, then a fully dark part covering about a third.",
    "context": "This card corrects the round statement that 'half the Earth is lit', and explains twilight as a band.",
    "tier": "req"
@@ -167,7 +167,7 @@
     "In 1984 Rakesh Sharma, the first Indian in space, saw India from orbit."
    ],
    "perspectives": [],
-   "one_view": "These are photographs that anyone can look up. There is one view.",
+   "one_view": "These are photographs that anyone can look up.",
    "art": "A satellite view of the Earth's disc centred on India, with the right-hand edge fading into night and a few city lights showing in the dark part.",
    "context": "This card shows how the whole pattern of day and night is now photographed from space.",
    "tier": "rec"
@@ -182,7 +182,7 @@
     "Crew members report trouble sleeping, and their body clocks drift. The lesson on rhythms of nature explains body clocks."
    ],
    "perspectives": [],
-   "one_view": "The orbit times are measured and the crew timetable is published. There is one view.",
+   "one_view": "The orbit times are measured and the crew timetable is published.",
    "art": "The Earth with a small space station on a circle close round it, the circle half over the lit side and half over the dark side, and the number 16 beside a small rising Sun.",
    "context": "This card uses the space station to separate two things: the turning that gives light and dark, and the clock people share.",
    "tier": "opt"
@@ -225,7 +225,7 @@
     "The Earth's quick turn matters too. No place is left in the dark long enough to freeze hard."
    ],
    "perspectives": [],
-   "one_view": "The heat gained and lost by day and night is measured from the ground and by satellites. There is one view.",
+   "one_view": "The heat gained and lost by day and night is measured from the ground and by satellites.",
    "art": "A globe with yellow arrows of sunlight arriving on the lit side and wavy red arrows of heat leaving from both sides, with a cloud sending some red arrows back down on the night side.",
    "context": "This card explains why nights are cooler, when the coldest moment comes, and why deserts swing more than coasts.",
    "tier": "rec"
@@ -240,7 +240,7 @@
     "The same daily turn happens beside large lakes and between valleys and mountains."
    ],
    "perspectives": [],
-   "one_view": "Sea and land breezes are measured by every coastal weather station. There is one view.",
+   "one_view": "Sea and land breezes are measured by every coastal weather station.",
    "art": "A coast drawn twice: by day with an arrow of wind from sea to land and rising air over the land, and by night with the arrow reversed.",
    "context": "This card shows a wind caused by day and night that reverses on every coast each day.",
    "tier": "rec"
@@ -255,7 +255,7 @@
     "As the ring of sunset passes, radio operators along it get a short spell of very long-distance contact."
    ],
    "perspectives": [],
-   "one_view": "The daily change of the ionosphere is measured continuously around the world. There is one view.",
+   "one_view": "The daily change of the ionosphere is measured continuously around the world.",
    "art": "The Earth's curve drawn twice: by day a radio wave soaked up in a low layer, and by night the wave bouncing off a high layer to a far town.",
    "context": "This card shows a change in the upper air at nightfall that lets radio reach far places.",
    "tier": "opt"
@@ -270,7 +270,7 @@
     "Photographs from the space station show the green layer clearly above the dark ground."
    ],
    "perspectives": [],
-   "one_view": "Airglow is measured from the ground and from orbit. There is one view.",
+   "one_view": "Airglow is measured from the ground and from orbit.",
    "art": "The curved edge of the dark Earth seen from orbit with a thin pale green line just above it and stars beyond.",
    "context": "This card shows that the dark side of the Earth gives out a faint light of its own.",
    "tier": "opt"
@@ -309,7 +309,7 @@
     "A pond full of water plants has the most dissolved oxygen in the late afternoon and the least just before sunrise. Fish in crowded ponds sometimes gasp at the surface at dawn for this reason."
    ],
    "perspectives": [],
-   "one_view": "The daily swing of carbon dioxide and oxygen is measured in forests, fields and ponds. There is one view.",
+   "one_view": "The daily swing of carbon dioxide and oxygen is measured in forests, fields and ponds.",
    "art": "A globe with green leaves on the lit side giving out small circles of oxygen, and on the dark side leaves, a deer and a mushroom all giving out small circles of carbon dioxide.",
    "context": "This card shows that the living world works differently on the lit and dark sides of the Earth at every moment.",
    "tier": "opt"

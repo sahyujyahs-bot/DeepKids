@@ -34,7 +34,7 @@
     "A cardboard carton is the same kind of mat, made thick or built up in layers."
    ],
    "perspectives": [],
-   "one_view": "That paper is a mat of fibres can be seen with a magnifying glass, so there is one honest view here.",
+   "one_view": "That paper is a mat of fibres can be seen with a magnifying glass.",
    "art": "A magnified circle on a notebook page showing a criss-cross mat of thin pale fibres.",
    "context": "This card says what paper is, before we ask where the fibres come from.",
    "tier": "req"
@@ -68,7 +68,7 @@
     "Cotton has almost no lignin, so cotton rags need only soaking and beating."
    ],
    "perspectives": [],
-   "one_view": "How wood is turned into pulp is a matter of record in every mill, so there is one honest view here.",
+   "one_view": "How wood is turned into pulp is a matter of record in every mill.",
    "art": "A cut log with a zoom-in showing fibres stuck side by side with brown glue between them, and beside it a tub of water with the same fibres floating free.",
    "context": "This card explains why wood cannot be made into paper until its fibres are freed, and the two ways mills free them.",
    "tier": "req"
@@ -85,7 +85,7 @@
     "Hold a currency note up to the light. The pale picture you see is a watermark. A raised design on the screen made the mat thinner there, so more light passes through."
    ],
    "perspectives": [],
-   "one_view": "Every papermaker, by hand or by machine, forms a sheet this way, so there is one honest view here.",
+   "one_view": "Every papermaker, by hand or by machine, forms a sheet this way.",
    "art": "A papermaker lifting a framed mesh out of a tub, with water streaming through and a thin pale layer left on top.",
    "context": "This card shows how loose fibres in water become one flat sheet.",
    "tier": "req"
@@ -164,7 +164,7 @@
     "The shine on a magazine page is a coat of very fine white clay, which is ground rock."
    ],
    "perspectives": [],
-   "one_view": "The effect of sizing can be tested with one drop of ink, so there is one honest view here.",
+   "one_view": "The effect of sizing can be tested with one drop of ink.",
    "art": "A paper napkin with a wide fuzzy ink blot beside a notebook page with a small sharp ink dot.",
    "context": "This card explains what is added to paper so that people can write on it.",
    "tier": "opt"
