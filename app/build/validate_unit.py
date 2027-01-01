@@ -238,6 +238,13 @@ def writers_kit(u, path):
     if ha: T.append(f"humans set apart from animals, or a being called lesser ({len(ha)}): write 'humans and other animals' (WRITING.md rule 29). See: '{ha[0]}'")
     # 5. many perspectives, open debates, open questions
     ex = u.get("explanations", [])
+    # tags: every card has one, a question from an Optional card says so and the card knows it, and "Read more" starts inside the card
+    for n, x in enumerate(ex, 1):
+        if not x.get("tier"): E.append(f"explanations {n}: no tier (req, rec or opt)")
+        if x.get("fold") and not 1 <= x["fold"] <= len(x.get("more") or []): E.append(f"explanations {n}: fold {x['fold']} is not one of its paragraphs")
+        asks = [i for i, q in enumerate(u.get("quiz", []), 1) if q.get("card") == n]
+        if sorted(x.get("quiz") or []) != asks: E.append(f"explanations {n}: its quiz list {x.get('quiz')} is not the questions marked with this card {asks}")
+        if asks and x.get("tier") != "opt": E.append(f"explanations {n}: quiz questions {asks} are marked as from an Optional card, and it is not Optional")
     stock = lambda t: "is a plain meaning, a rule people agreed on" in str(t)
     sw = lambda t: {w for w in re.findall(r"[a-z]+", str(t).lower()) if len(w) > 2 and w not in SMALL}
     exw = [sw(f"{x.get('concept')} {x.get('definition')} {x.get('description')}") for x in ex]

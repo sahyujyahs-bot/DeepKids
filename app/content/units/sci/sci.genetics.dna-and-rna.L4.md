@@ -83,7 +83,7 @@ Now let's go inside one cell. The outside is a very thin skin. Most of the insid
 ### Inside the nucleus there is a very long thread called DNA · *defined*
 **Definition:** DNA is a very long, thin molecule found in nearly every cell. Cells use the DNA to build a body and keep the body running. The letters stand for deoxyribonucleic acid.
 
-If you could open a nucleus, you'd find long threads inside, much thinner than anything you've ever seen, all folded up to fit. These threads are DNA. (The letters are short for deoxyribonucleic acid, a name that even grown-ups don't say very often.)
+Your body is made of cells, tiny living pieces much too small to see, and most of them have a nucleus, which is a small round bag inside the cell. If you could open a nucleus, you'd find long threads inside, much thinner than anything you've ever seen, all folded up to fit. These threads are DNA. (The letters are short for deoxyribonucleic acid, a name that even grown-ups don't say very often.)
 
 What is a thread of DNA made of? Atoms, like everything else you can touch. An atom is a tiny piece of matter, so small that one grain of salt has more atoms in it than there are people on Earth. When a few atoms hold on to each other and stay together, the group is called a molecule. A molecule of water has only three atoms, two of hydrogen and one of oxygen.
 
@@ -163,7 +163,7 @@ Hydrogen bonds are weak, much weaker than what holds the sugars and phosphates t
 
 Before a cell divides into two, all the DNA has to be copied, so that each of the two new cells gets the full set. You already know what makes this possible: each strand tells you what the other must be.
 
-First the ladder is opened down the middle, like a zip. The weak hydrogen bonds between the two bases of each pair let go, and the two strands move apart. Each of them still has a row of bases, which now stick out with nothing in front of them.
+First the ladder is opened down the middle, like a zip. The two bases of each pair are held together only by weak pulls, called hydrogen bonds. These let go, and the two strands move apart. Each of them still has a row of bases, which now stick out with nothing in front of them.
 
 Floating around in the nucleus there are lots of loose pieces, each one a single base with a sugar and a phosphate already fixed on. (The cell makes these pieces out of the food you eat.) They keep bumping into the open strands. When a loose piece with T bumps into an A that has no partner, the two fit and hold. A piece with G or C that bumps into that A doesn't fit, and drifts away again. In this way every base on the old strand gets the right partner, one after another, and the new pieces get joined to each other, sugar to phosphate, to make a new strand.
 
@@ -214,7 +214,7 @@ A messenger RNA is a row of bases, and there are four kinds of base. A protein i
 
 If one base stood for one amino acid, there could be only 4 amino acids, so that won't do. What if the bases are taken two at a time? Count how many different twos there are: AA, AU, AG, AC, then UA, UU, UG, UC, then the ones starting with G and with C. It comes to 4 × 4 = 16, which is still fewer than 20. Taken three at a time there are 4 × 4 × 4 = 64, and that's more than enough.
 
-Three is what cells use. The messenger RNA is read three bases at a time, and each group of three is called a codon. A codon is the cell's name for one amino acid. The codon G, G, C stands for the amino acid glycine, and the codon A, A, A stands for lysine.
+Three is what cells use. The messenger RNA is read three bases at a time, and each group of three is called a codon. The ones who do this are ribosomes, the protein-building machines of the cell. A ribosome moves along the messenger RNA, codon by codon, and joins the amino acids in that order. A codon is the cell's name for one amino acid. The codon G, G, C stands for the amino acid glycine, and the codon A, A, A stands for lysine.
 
 But 64 is many more than 20. What happens to the extra ones? Most amino acids simply have more than one codon (glycine has four: GGU, GGC, GGA and GGG). And three of the 64 codons don't stand for any amino acid at all. They mean 'stop here, the chain is finished'. One codon, AUG, stands for the amino acid methionine and also marks the place to start.
 

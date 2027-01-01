@@ -170,7 +170,7 @@
     "The edge of the patch is her skin. (We'll call a cell 'she', because she's alive.) The skin goes all the way around her, like the skin of a balloon goes around the air in it, and it keeps what's inside her apart from everything outside. Its proper name is the cell membrane, and you'll see both names in this lesson.",
     "Inside the skin she's full of a thick jelly, which is mostly water with thousands of different things in it. That's the cytoplasm, and we say it 'sy-toe-plaz-um'. Most of her work gets done there, like breaking up food and building new parts for herself.",
     "And the darker dot is her nucleus. It's a round bag with a skin of its own, and in it she keeps the instructions for building everything she's made of. They aren't on paper, of course. They're written in a very long and very thin thread called DNA, and we'll see later how anyone can write in a thread.",
-    "So if you look inside nearly any cell, in you or in the crow outside or in the mango tree, you'll find a skin, a jelly and instructions. Why do we say 'nearly'? Because there are cells who have instructions but no nucleus to keep them in, and there are even some who have thrown their instructions away. You have both kinds in your body right now."
+    "So if you look inside nearly any cell, in you or in the crow outside or in the mango tree, you'll find a skin, a jelly and instructions. Why do we say 'nearly'? Because there are cells who have instructions but no nucleus to keep them in (bacteria are like that), and there are even some who have thrown their instructions away. You have both kinds in your body right now."
    ],
    "pics": [
     {
@@ -197,7 +197,7 @@
    "perspectives": [],
    "art": "Two rows of fat molecules with their tails facing each other and water on both sides.",
    "context": "Explains what the membrane is, so the next ones can say who gets through it.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "To see how, we have to go down to molecules. A molecule is the smallest bit of something that is still that thing, so the smallest bit of sugar you can have is one sugar molecule. One single grain of sugar has crores of crores of them. The cell's skin is made of fat molecules, and each of them has two different ends. We call one end the head, and it mixes easily with water. At the other end there are two long tails, and they don't mix with water at all, just like the oil in your bowl.",
     "Now what happens if you put a lot of these in water? The tails end up away from the water, but there's water everywhere, outside the cell and in her jelly as well. So the molecules settle side by side in two layers, with the tails of one layer facing the tails of the other, and then only the heads are touching water. Nobody has to come and arrange them. The water around them is always moving and bumping into them, and they get pushed about until they're sitting like this, and then they stay.",
@@ -215,13 +215,14 @@
      "caption": "A small piece of a cell's skin, seen from the side. Count the layers: there are two."
     }
    ],
-   "one_view": "You can mix fat molecules like these with water in a laboratory and watch the layers form, so everyone agrees about this."
+   "one_view": "You can mix fat molecules like these with water in a laboratory and watch the layers form, so everyone agrees about this.",
+   "fold": 3
   },
   {
    "concept": "Who gets through a cell's skin",
    "status": "defined",
    "definition": "Small molecules such as oxygen slip between the fat molecules. Sugar needs a carrier protein. Pumps use energy to push things the other way, and big things can't cross.",
-   "description": "A cell needs food and oxygen from outside, and she has to get rid of her waste, so things must be able to cross her skin. But if everything could cross, her jelly would leak out and that would be the end of her. So how does a skin made of fat let some things through and not the others?",
+   "description": "A cell needs food and oxygen from outside, and she has to get rid of her waste, so things must be able to cross her skin. But if everything could cross, her jelly would leak out and that would be the end of her. Her skin is made of fat molecules, standing side by side in two thin layers. (A molecule is the smallest bit of something that is still that thing. 'What a cell's skin is made of' shows you what these ones look like.) So how does a skin made of fat let some things through and not the others?",
    "examples": [
     "Alcohol molecules are small and mix with both water and fat, so they cross easily. That's how the alcohol made by yeast gets out of her."
    ],
@@ -231,7 +232,7 @@
    "tier": "req",
    "more": [
     "Some things are so small that they don't need any help. An oxygen molecule can slip in between the fat molecules and come out on the other side. Carbon dioxide, which is part of the cell's waste, goes out in the same way.",
-    "A sugar molecule is bigger, and it mixes with water and not with fat, so it can't get past all those oily tails. For sugar there's a helper sitting in the skin. Helpers like this are proteins. Proteins are big molecules folded up into all kinds of shapes, and a cell uses them for nearly everything she does. The ones who carry sugar have a place in the middle where a sugar molecule just fits. When one gets in there, they change their shape a little, close on the outside and open on the inside, and the sugar drops off into the jelly.",
+    "A sugar molecule is bigger, and it mixes with water and not with fat, so it can't get past the oily middle of the skin. For sugar there's a helper sitting in the skin. Helpers like this are proteins. Proteins are big molecules folded up into all kinds of shapes, and a cell uses them for nearly everything she does. The ones who carry sugar have a place in the middle where a sugar molecule just fits. When one gets in there, they change their shape a little, close on the outside and open on the inside, and the sugar drops off into the jelly.",
     "So far everything has gone from the side where there's a lot of it to the side where there's less, and that happens by itself, like people spreading out from a crowded room. But sometimes the cell needs the opposite. Salt keeps leaking into her, and she has to send it out again, though there's much more salt outside already. For this she has pumps. They're proteins too, but they can work only if they're given energy, as you need energy to push your cycle up a slope. Even when you're fast asleep, a big part of the energy your cells use goes into running these pumps.",
     "And what about something really big, like a grain of starch from your roti? It's thousands of times wider than the skin is thick, so there's no helper that could carry it. So your body has to cut the starch up into sugar first. Your spit begins it while you chew, and most of it gets done in your intestines, and after that the sugar can go in. (A few kinds of cells can also fold their skin right around something big and swallow it. You'll see an amoeba do that.)"
    ],
@@ -252,7 +253,8 @@
      "caption": "The red dots are bits of salt. The pump sends them out to where there are more of them already."
     }
    ],
-   "one_view": "The shapes of many of these helpers and pumps have been worked out atom by atom, so how they carry things is well known."
+   "one_view": "The shapes of many of these helpers and pumps have been worked out atom by atom, so how they carry things is well known.",
+   "fold": 4
   },
   {
    "concept": "Where the water goes when there's salt outside",
@@ -304,7 +306,7 @@
    "perspectives": [],
    "art": "A cell cut open, showing her nucleus, mitochondria and threads in the jelly.",
    "context": "Shows what the cytoplasm does and introduces the word organelle.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "It's in this crowd that food gets broken up and new proteins get built, and the waste that comes out of all that goes to the skin to be let out. Small molecules don't need anybody to carry them. They get bumped about so fast that one can cross the whole cell in less than a second. Bigger things get carried along thin threads that run all through the jelly.",
     "Some of the work is done in special parts that have their own skin around them, and we call these parts organelles, which means 'little organs'. You've met one already, the nucleus. Soon you'll meet the mitochondria, where a cell gets her energy, and in plants there are two more.",
@@ -322,7 +324,8 @@
      "caption": "One cell of a Hydrilla leaf. The arrows show which way the jelly is flowing. The blue part is a big bag of water that plant cells have in the middle, and a little later we'll see what it does for them."
     }
    ],
-   "one_view": "You can watch the flowing with a school microscope, so there's nothing to argue about here."
+   "one_view": "You can watch the flowing with a school microscope, so there's nothing to argue about here.",
+   "fold": 3
   },
   {
    "concept": "Where a cell gets her energy",
@@ -335,7 +338,7 @@
    "perspectives": [],
    "art": "A mitochondrion cut open, with sugar and oxygen going in and ATP coming out.",
    "context": "Explains where the energy for the pumps and everything else comes from.",
-   "tier": "req",
+   "tier": "rec",
    "more": [
     "In the jelly of nearly all your cells there are small parts shaped a bit like beans. These are the mitochondria, and if you're talking about only one of them you say mitochondrion. Sugar from your food gets broken into smaller pieces in the jelly first, and then the pieces go into the mitochondria. There they're joined with the oxygen you breathed in. Energy comes out of this, and what's left at the end is water and carbon dioxide. You breathe the carbon dioxide out. (What is energy? Nobody can show you a piece of it. It's what it takes to move something, or to warm it, or to build it, and scientists can measure how much of it was needed.)",
     "The mitochondria can't just throw the energy into the jelly, it would only turn into heat. They use it to make small molecules called ATP, and these work a bit like money. They're made in one place, and then they can be spent anywhere in the cell, on a pump in her skin, or on building a protein, or on pulling a muscle tight.",
@@ -348,7 +351,8 @@
      "caption": "The zigzag line is a second skin folded up inside. On those folds most of the ATP gets made."
     }
    ],
-   "one_view": "How mitochondria do this has been worked out in great detail, and several Nobel Prizes were given for it."
+   "one_view": "How mitochondria do this has been worked out in great detail, and several Nobel Prizes were given for it.",
+   "fold": 3
   },
   {
    "concept": "Where the instructions are kept",
@@ -374,7 +378,8 @@
      "caption": "There are only ten spools here so that you can see them. In your cells each nucleus has crores."
     }
    ],
-   "one_view": "The four kinds of links and how they're wound up are known very well, and laboratories read DNA every day."
+   "one_view": "The four kinds of links and how they're wound up are known very well, and laboratories read DNA every day.",
+   "fold": 3
   },
   {
    "concept": "How a cell uses her instructions",
@@ -387,7 +392,7 @@
    "perspectives": [],
    "art": "A part of the DNA is copied, the copy goes out, and a ribosome reads the copy and builds a protein.",
    "context": "Shows how instructions in a thread turn into something built, and why the nucleus isn't the boss.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "When she needs a protein, only the part of the DNA that says how to build that protein is copied. (A part like that is called a gene, and you have about twenty thousand.) The copy is made of RNA, who is very much like DNA but much shorter, and who can get out through one of the openings in the nucleus. In the jelly a ribosome takes hold of the copy. Ribosomes are tiny builders, and this one moves along the copy from one end to the other and joins the pieces of the protein in the order that the copy says.",
     "Nearly all the cells in your body have the same DNA. So why is a cell in your eye so different from a cell in your bone? Because they copy different parts of that DNA. A bone cell has the instructions for an eye as well, but she never copies them.",
@@ -401,7 +406,8 @@
      "caption": "1: one part of the DNA has been copied. 2: the red copy goes out. 3: a ribosome moves along the copy and builds. The coloured balls are the pieces of the new protein."
     }
    ],
-   "one_view": "These steps have been seen and measured in every kind of living being that anyone has tested."
+   "one_view": "These steps have been seen and measured in every kind of living being that anyone has tested.",
+   "fold": 3
   },
   {
    "concept": "Cells who have no nucleus",
@@ -414,7 +420,7 @@
    "perspectives": [],
    "art": "A bacterium with her DNA loose in the jelly, and a red blood cell losing her nucleus.",
    "context": "Explains the 'nearly' in 'nearly every cell' and shows that a cell can work without a nucleus.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "A bacterium has a skin, and she has a jelly, and she has DNA, usually in one big loop. But she has no bag to keep her DNA in, so the loop is just there in the jelly with everything else. She can even start building a protein while the copy is still being made, because she doesn't have to wait for the copy to come out from anywhere. She's much smaller than your cells, too. Most bacteria are about a thousandth of a millimetre wide and two or three times as long as that. So eight of them lying side by side would reach across one of your red blood cells, or about three if they lie one behind the other.",
     "Your red blood cells have no nucleus either, but for a different reason, since they did have one when they were young. They're made inside your bones, and just before they go into the blood they push the nucleus out. That leaves more room for the red stuff that carries oxygen. But now there's no DNA, so when a part wears out she can't build a new one. She lasts about four months, and then your body takes her apart and uses the pieces again."
@@ -447,7 +453,7 @@
    "tier": "req",
    "more": [
     "She has a cell wall. It's a stiff layer made of threads of cellulose, which is the same stuff that cotton and paper are made of. Water and sugar can go through the wall easily because there are gaps between the threads, so it's still the skin inside that sorts out who gets in. What the wall does is hold the cell in shape, and that's why plant cells look like boxes stacked together.",
-    "In the green parts of a plant, the cells also have chloroplasts, which are little green organelles. They catch sunlight, and with it they make sugar out of water and carbon dioxide from the air. The plant lives on that sugar, and a leaf looks green only because of them. In a root under the ground there's no light, so the cells there don't have any.",
+    "In the green parts of a plant, the cells also have chloroplasts, which are little green organelles. (Organelles are the small working parts inside a cell. Mitochondria are organelles too.) They catch sunlight, and with it they make sugar out of water and carbon dioxide from the air. The plant lives on that sugar, and a leaf looks green only because of them. In a root under the ground there's no light, so the cells there don't have any.",
     "The third thing is a big bag of water in the middle, with sugar and salts dissolved in it. It's called the vacuole. In a grown-up plant cell it's so big that the jelly and the nucleus get pushed to the sides. Some of your cells have small bags like this, but nothing anywhere near this size.",
     "And the rest is the same in both of you. You have a skin, a jelly, a nucleus and mitochondria in your cells, and so does she."
    ],
@@ -472,7 +478,7 @@
    "perspectives": [],
    "art": "Four animal cells of different shapes.",
    "context": "Shows that 'plant or animal' is not the whole list.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "A red blood cell is a small round disc, and she bends, so she can get through very narrow tubes. A cheek cell is flat, and lots of them lie over one another and cover the inside of your mouth. The muscle cells that push food along in your gut are long with pointed ends, and they get shorter when they pull. And a nerve cell has a long thin arm, because she has to get a message to someone far away.",
     "So is everybody alive made of either plant cells or animal cells? Look at a mushroom. Her cells have a wall, so you'd say she's a plant. But the wall is made of something else, called chitin, the same stuff that's in the shell of a prawn. And she has no chloroplasts, so she can't make sugar from light and has to get her food out of the wood or soil she's growing in. She's a fungus, and fungi are a group of their own.",
@@ -490,7 +496,8 @@
      "caption": "A tick means yes and a cross means no. Look at the last row."
     }
    ],
-   "one_view": "Biologists agree that fungi and bacteria are separate from plants and animals. They do still argue about how to group the many beings who are one cell with a nucleus."
+   "one_view": "Biologists agree that fungi and bacteria are separate from plants and animals. They do still argue about how to group the many beings who are one cell with a nucleus.",
+   "fold": 3
   },
   {
    "concept": "Why a plant can stand up without bones",
@@ -503,7 +510,7 @@
    "perspectives": [],
    "art": "Two plant cells, one with a full vacuole pressing on the wall and one with a small vacuole.",
    "context": "Answers the question at the start of the lesson.",
-   "tier": "rec",
+   "tier": "req",
    "more": [
     "Take a small cardboard box and press its sides, and they go in easily. Now put a balloon in the box and blow it up till it fills the box. The balloon pushes on the sides from the inside, and when you press again the box feels hard. In a plant cell the vacuole is like the balloon and the wall is like the box. When there's enough water the vacuole is so full that it presses the jelly and the skin hard against the wall, and the whole cell is firm.",
     "A stem is thousands and thousands of firm little boxes stuck to one another, so it stands. But water is always going out of the leaves into the air. If the roots can't bring in as much as goes out, the vacuoles get smaller and stop pressing, and the boxes go soft, and that's what you're seeing when a plant droops. If you water her in time the vacuoles fill up and she's standing again.",
@@ -553,7 +560,8 @@
      "caption": "The round shapes are cells. Look at the bottom row after the touch."
     }
    ],
-   "one_view": "How the water moves is well known. What the folding is for is still being studied."
+   "one_view": "How the water moves is well known. What the folding is for is still being studied.",
+   "fold": 3
   },
   {
    "concept": "Why cells are so small",
@@ -622,7 +630,7 @@
    "perspectives": [],
    "art": "An amoeba eating a smaller cell, in four steps.",
    "context": "Shows that one cell can do all the work of living.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "How does she go anywhere without legs? She has no fixed shape, so she pushes out a part of herself like an arm, her jelly flows into it, and the rest of her comes along behind. Then she pushes out another one.",
     "And she has no mouth, so how does she eat? When she comes to a smaller cell she pushes out an arm on each side of her food. The two arms meet on the far side, and now the food is inside, in a small bubble made of her own skin. She lets juices into the bubble that break the food up, like the juices in your stomach do. The useful parts go through the bubble's skin into her jelly. What she can't use stays in the bubble, and she pushes it out again.",
@@ -635,13 +643,14 @@
      "caption": "The green ball is the food and the purple one is her nucleus. Look at how the bubble at 3 is made out of her own skin."
     }
    ],
-   "one_view": "People have watched amoebas eat under microscopes for more than two hundred years. Whether she feels anything while she's doing it is another question, and nobody can answer that one yet."
+   "one_view": "People have watched amoebas eat under microscopes for more than two hundred years. Whether she feels anything while she's doing it is another question, and nobody can answer that one yet.",
+   "fold": 3
   },
   {
    "concept": "The paramecium, who has to keep pumping out water",
    "status": "defined",
    "definition": "A paramecium swims with tiny hairs called cilia. Water keeps entering her by osmosis, and she pumps it out with contractile vacuoles.",
-   "description": "In the same pond there's somebody faster. A paramecium is about a fifth of a millimetre long, so if you have good eyes you can just see her as a white speck moving in the water. She's one cell, shaped like the bottom of a slipper, with thousands of tiny hairs all over her. The hairs are called cilia, and they beat like oars, and she swims. If she bumps into something she goes backwards, turns a little and tries again.",
+   "description": "There are living beings who are one single cell, and that's all of them. One of them lives in ponds, and she's called a paramecium. She's about a fifth of a millimetre long, so if you have good eyes you can just see her as a white speck moving in the water. She's shaped like the bottom of a slipper, with thousands of tiny hairs all over her. The hairs are called cilia, and they beat like oars, and she swims. If she bumps into something she goes backwards, turns a little and tries again.",
    "examples": [
     "If you put her in water that's a little salty, she doesn't have to pump as often. Can you say why?"
    ],
@@ -650,7 +659,7 @@
    "context": "Uses osmosis to explain what a pond creature has to do all the time.",
    "tier": "rec",
    "more": [
-    "She eats bacteria, mostly. On one side of her there's a groove, a bit like a shallow drain, and the hairs in it beat so that water and bacteria get swept along to the end, where her mouth is. It's only a small opening in her. The food collects there in a bubble, and when the bubble is full it comes loose and goes around in her jelly while the food gets broken up, as it did in the amoeba.",
+    "She eats bacteria, mostly. On one side of her there's a groove, a bit like a shallow drain, and the hairs in it beat so that water and bacteria get swept along to the end, where her mouth is. It's only a small opening in her. The food collects there in a bubble, and when the bubble is full it comes loose and goes around in her jelly while the food gets broken up. (The amoeba, who is also one single cell, eats with a bubble like this too.)",
     "But she has a problem. There's more dissolved inside her than in the pond. You know what that means for the water, don't you? It keeps coming in through her skin, all day and all night. A plant cell has a stiff wall that stops her from swelling too much, and a paramecium doesn't have one, so if she did nothing she'd get bigger and bigger and then burst.",
     "So she pumps it out. She has two pumps, one towards each end. Each of them is a round bag with little tubes around it, like a star. The tubes collect water from her jelly and it goes into the bag, and when the bag is full it squeezes and pushes the water out through a tiny opening in her skin. Then it begins to fill again. In pond water this can happen several times in a minute, and it never stops as long as she lives. The name for a pump like this is a contractile vacuole. 'Contract' means to get smaller, and that's what the bag does."
    ],
@@ -679,7 +688,7 @@
    "perspectives": [],
    "art": "A euglena with her chloroplasts, tail, red spot and light sensor labelled.",
    "context": "Shows a cell who fits neither 'plant' nor 'animal', and how one cell can steer.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "She has a long thin tail, called a flagellum. It's at her front end and not at the back, and when it beats it pulls her through the water.",
     "She needs light for her sugar, so she swims towards it. But how can one cell tell where light is coming from? Near the bottom of the tail there's a small sensor that notices light, and next to it there's a red spot. She turns round and round as she swims, and whenever the red spot comes between the light and the sensor, the sensor is in its shade. So she gets a flicker that changes with her direction, and she can steer by it.",
@@ -692,7 +701,11 @@
      "caption": "The yellow dot is the light sensor and the red spot is right beside it."
     }
    ],
-   "one_view": "That she turns towards light is easy to see. Exactly how the red spot and the sensor work together is still being studied."
+   "one_view": "That she turns towards light is easy to see. Exactly how the red spot and the sensor work together is still being studied.",
+   "fold": 3,
+   "quiz": [
+    7
+   ]
   },
   {
    "concept": "The bacterium who moved in and stayed",
@@ -707,7 +720,7 @@
    "perspectives": [],
    "art": "A small bacterium getting inside a bigger cell, dividing there, and becoming mitochondria.",
    "context": "Tells where mitochondria and chloroplasts came from and how we can tell.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "Because that's what they were. More than a hundred crore years ago a small bacterium got inside a bigger cell. Maybe the big one had swallowed her as food and couldn't digest her, or maybe she had pushed her way in. Anyway she stayed alive in there, and when the big cell divided, there were some of her children in both halves.",
     "It turned out well for both of them. The bacterium was very good at getting energy out of food with oxygen, and the big cell could use that energy. And the bacterium got food and a safe place. After a very, very long time neither of them could live without the other. By then the bacterium had lost most of her DNA, because in there she didn't need most of those instructions, and some of the rest had moved into the big cell's nucleus. So she wasn't a separate being any more. We call her great-great-grandchildren mitochondria, and they're in you.",
@@ -720,7 +733,10 @@
      "caption": "The purple ring in each small one is her own loop of DNA, and you'll find a ring at 4 as well. We've given the big cell a nucleus from the start, but nobody is sure that she had one when the bacterium moved in. Maybe the nucleus came later."
     }
    ],
-   "one_view": "Nearly all biologists agree that this happened. How it began, and whether the bigger cell already had a nucleus, they still argue about."
+   "one_view": "Nearly all biologists agree that this happened. How it began, and whether the bigger cell already had a nucleus, they still argue about.",
+   "quiz": [
+    11
+   ]
   },
   {
    "concept": "How did the first cell begin?",
@@ -2955,7 +2971,8 @@
    ],
    "a": 1,
    "why": "A euglena does both. An amoeba has no tail and no chloroplasts, and a yeast can't swim.",
-   "outcome": 4
+   "outcome": 4,
+   "card": 18
   },
   {
    "t": "mcq",
@@ -3003,7 +3020,8 @@
    ],
    "a": 1,
    "why": "They still have a small loop of DNA like a bacterium's, and they still divide in two by themselves.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 19
   },
   {
    "t": "mcq",

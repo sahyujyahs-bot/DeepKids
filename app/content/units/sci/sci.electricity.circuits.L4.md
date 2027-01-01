@@ -188,7 +188,7 @@ The colour changes as well. When a filament is just hot enough to glow, it's dar
 ### Too much push burns out a bulb · *defined*
 **Definition:** Every bulb is made for a certain voltage, which is written on it. If the push is much bigger than that, the filament gets too hot, breaks in one place, and the bulb never lights up again.
 
-So why don't we use three batteries, or ten, and get a really bright light? Because the filament has to survive it. It's made of tungsten, which was chosen because it melts only at about 3,400 degrees Celsius. No other metal can take so much heat. On two batteries our bulb is hot but safe, and on three it's hotter than it was made for.
+A bulb is brighter on two batteries than on one, because a bigger push sends more current through the filament, and that makes it hotter. So why don't we use three batteries, or ten, and get a really bright light? Because the filament has to survive it. It's made of tungsten, which was chosen because it melts only at about 3,400 degrees Celsius. No other metal can take so much heat. On two batteries our bulb is hot but safe, and on three it's hotter than it was made for.
 
 No filament is equally thick all the way along. Somewhere there's a place that's a tiny bit thinner than the rest, and because it's thinner, it gets the hottest. Some of the metal there goes off into the bulb like steam from hot water, so that place gets even thinner, and then even hotter, until it melts through. What you see is a bulb that shines very white for a short time and then goes dark. Now the filament has a gap in it, so the loop is broken for good. We say the bulb has burnt out.
 

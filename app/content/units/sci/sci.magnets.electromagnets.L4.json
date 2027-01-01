@@ -98,7 +98,8 @@
      "art": "Two drawings of a compass with a copper wire lying over it, running the same way as the needle. In the first, one end of the wire is not touching the battery and the needle lies along the wire, pointing north. In the second, both ends of the wire touch the battery and the needle has swung to one side.",
      "caption": "On the left the wire isn't joined to the battery and the needle points north. On the right it is joined, a current is going through it, and the needle has swung aside."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "The magnetic field goes around the wire in circles",
@@ -113,7 +114,7 @@
    "perspectives": [],
    "art": "Looking straight down on a card with a wire coming up through a hole in its middle. Four compasses sit on the card around the wire, on a dotted ring. Each needle lies along the ring, and the red ends all point the same way around.",
    "context": "The shape of the field around one wire, which is the reason the wire gets wound into a coil.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "When the compass was above the wire the needle turned one way, and when he put it below the wire the needle turned exactly the opposite way. To one side of the wire it pointed up and to the other side it pointed down. If you follow the needle from place to place, it leads you in a circle around the wire, and it never points at the wire at all.",
     "So the magnetic field of a wire goes around the wire, like a ring threaded on it. There are rings like this all along the length of the wire, small ones close to it and bigger ones further out. (The rings aren't things you could touch. They only tell you which way a compass needle would point.)",
@@ -132,7 +133,8 @@
      "caption": "The wires on the battery have been swapped, so the current now goes down, away from you. Every needle has turned to face the opposite way around the ring."
     }
    ],
-   "one_view": "The rings around a wire have been mapped with compasses and iron filings countless times, and everyone agrees on them."
+   "one_view": "The rings around a wire have been mapped with compasses and iron filings countless times, and everyone agrees on them.",
+   "fold": 4
   },
   {
    "concept": "Winding the wire into a coil puts the fields of all its turns together",
@@ -150,7 +152,7 @@
    "context": "Why the wire is wound into a coil: every turn adds its field to the others.",
    "tier": "req",
    "more": [
-    "Start with one loop. Bend the wire into a ring and send a current through it. At every point of the ring the field still goes around the wire in small circles, as before. Now look at what those small circles do in the middle of the ring. The circle around the left side of the ring comes up through the middle, and so does the circle around the right side, and the ones around the front and the back as well. (It has to be so. The current that is coming towards you on one side of the ring is going away from you on the opposite side, and we saw that the circles turn the opposite way when the current does.) So inside the ring all the small fields point the same way and add up, and outside the ring they're spread out and weak.",
+    "Start with one loop. Bend the wire into a ring and send a current through it. The field of a wire goes around the wire in small circles, with the wire in the middle of each circle, and it does so at every point of the ring. Now look at what those small circles do in the middle of the ring. The circle around the left side of the ring comes up through the middle, and so does the circle around the right side, and the ones around the front and the back as well. (It has to be so. The current that is coming towards you on one side of the ring is going away from you on the opposite side, and when a current goes the opposite way, its circles go around the opposite way too.) So inside the ring all the small fields point the same way and add up, and outside the ring they're spread out and weak.",
     "One loop is still weak. But nothing stops us from making a second loop next to the first with the same wire, and a third, and fifty. Wire wound like this is called a coil, and each loop in it is called a turn. The same current goes through every turn, one after the other, and each turn makes its own field through the middle. Inside the coil they all add up, so a coil of fifty turns has a field through its middle many times as strong as one loop has (close to fifty times, if the turns are packed tightly together).",
     "Where does this field go? It runs straight along the inside of the coil, comes out at one end, spreads out and curves back around the outside, and goes in again at the other end. A bar magnet's field has the same shape. And the coil behaves like a bar magnet: one end of it is a north pole and the other end is a south pole, and a compass held near each end will show you which is which. But it's made of nothing except copper wire, and when the current stops it's only a coil of wire again."
    ],
@@ -239,7 +241,8 @@
      "caption": "An iron core. The same coil on a pencil lifts nothing, and on a nail it lifts pins."
     }
    ],
-   "one_view": "Everyone who builds electromagnets uses these three things, and they have been measured many times."
+   "one_view": "Everyone who builds electromagnets uses these three things, and they have been measured many times.",
+   "fold": 4
   },
   {
    "concept": "Swap the wires on the battery, and the two poles of the electromagnet change places",
@@ -254,7 +257,7 @@
    "perspectives": [],
    "art": "A nail electromagnet joined to an AA battery, with a compass just beyond its tip. One of the two wires has a small piece of blue tape on it, and that wire is on the bump of the battery. The white end of the compass needle points at the tip of the nail and the red end points away, and the tip is marked N.",
    "context": "Something no permanent magnet can do: the poles of an electromagnet can be swapped.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "Hold a compass near the tip of the nail while the current is on, and see which end of the needle swings towards the tip. Say it's the white end, as in the first picture. The red end of a compass needle is its north pole and the white end is its south pole, and a south pole is pulled by a north pole, so the tip of the nail must be a north pole. (The head of the nail, at the other end, is then a south pole.) With your own nail it may be the red end that swings in, because that depends on which way you wound the wire.",
     "Now swap the two wires on the battery, so that the wire that was on the bump is on the flat end, and the wire that was on the flat end is on the bump. The current now goes through the coil in the opposite direction. We saw that the field around a wire goes around the opposite way when the current does. So the field of the whole coil now points the opposite way along the nail, and the tiny magnets in the iron line up facing the opposite way too. Hold the compass near the tip again, and this time the other end of the needle, the red one, swings towards it. The tip has become a south pole.",
@@ -273,7 +276,8 @@
      "caption": "The two wires have been swapped, and now the wire with the blue tape is on the flat end. The red end of the needle is pulled towards the tip, so the tip has become a south pole."
     }
    ],
-   "one_view": "That the poles change places when the current goes the opposite way has been measured many times, and everyone agrees on it."
+   "one_view": "That the poles change places when the current goes the opposite way has been measured many times, and everyone agrees on it.",
+   "fold": 3
   },
   {
    "concept": "Who made the first electromagnets",
@@ -286,7 +290,7 @@
    "perspectives": [],
    "art": "A horseshoe of iron with 18 turns of bare wire around it, each turn a little apart from the next, holding up a block of iron at its two ends.",
    "context": "The people who made the first electromagnets, and how the coat on the wire came about.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "But we said that bare turns mustn't touch, or the current crosses straight from one to the next. Sturgeon's wire had no coat on it, so how did it work? He painted the iron with varnish first, so that the current couldn't go from the wire into the iron, and he kept the turns apart so that they never touched each other. That is why he could fit only about 18 of them. His horseshoe weighed about 200 grams, and with the current on it held up about 4 kilograms of iron, which is twenty times its own weight.",
     "A few years later Joseph Henry, a teacher in the United States, thought of covering the wire instead. He wrapped his copper wire in silk thread. Now it didn't matter if the turns touched, so he could wind hundreds of them, in layers one on top of another. By about 1831 his electromagnets were lifting hundreds of kilograms. The coated wire you wind around your nail works the same way as Henry's silk."
@@ -358,7 +362,7 @@
    "perspectives": [],
    "art": "A nail electromagnet drawn twice, as if you could see inside the nail. On the left the wire is on the battery, the small arrows inside all point the same way and four pins hang from the tip. On the right one end of the wire has been lifted off the battery, the arrows point in all directions again, three pins are falling and one pin still hangs on.",
    "context": "What is special about an electromagnet: it can be switched off.",
-   "tier": "rec",
+   "tier": "req",
    "more": [
     "Take the nail first. While the current is on, the coil's field is holding the tiny magnets in the iron in line. When the current stops, that field is gone and nothing is holding them any more. In iron they can turn very easily, so most of them swing back to pointing in all directions, their pulls cancel again, and the pins drop. Iron that lets go of its magnetism like this is called soft iron. (It isn't soft to touch. 'Soft' here only means that it becomes a magnet easily and stops being one just as easily.)",
     "A needle is made of hard steel. Steel is iron with a little carbon mixed into it, and the carbon sits in between the iron atoms and gets in the way, so the tiny magnets can't turn easily. That makes them harder to line up, which is why you needed 40 strokes. But once they are lined up they're stuck there, and so the needle stays a magnet.",
@@ -408,7 +412,8 @@
      "caption": "Go to the right and the current is bigger. Go up and the magnet is stronger. At first the magnet gets stronger quickly, and once the iron is full it hardly gets stronger at all."
     }
    ],
-   "one_view": "That iron becomes saturated has been measured, and everyone agrees on it."
+   "one_view": "That iron becomes saturated has been measured, and everyone agrees on it.",
+   "fold": 3
   },
   {
    "concept": "Magnets hidden in your home: some are permanent magnets and some are electromagnets",
@@ -461,7 +466,7 @@
    ],
    "art": "A bar magnet being pushed into a coil of wire, with an arrow showing it moving in. The coil is joined by two wires to a round meter, and the meter's pointer has swung to the right of zero.",
    "context": "The reverse effect, which is how nearly all electricity is made.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "In 1831 Michael Faraday, in London, found what they had all missed. He joined a coil to a meter, which is an instrument with a pointer that moves when a current goes through it. With a magnet lying still inside the coil the pointer stayed at zero, just as everyone had found. But at the moment he pushed the magnet in, the pointer jumped, and it stayed away from zero for as long as the magnet kept moving. When he pulled the magnet out the pointer jumped to the other side, which means that the current was going the opposite way.",
     "So a magnet sitting still does nothing to a wire, however strong it is. The magnetic field inside the coil has to be changing, getting stronger or weaker, and only while it is changing are the electrons in the wire pushed along. This is called electromagnetic induction.",
@@ -484,6 +489,10 @@
      "art": "The same coil and meter, with the bar magnet being pulled out of the coil and an arrow showing it moving away. The meter's pointer has swung to the left of zero.",
      "caption": "The magnet is being pulled out. The pointer swings to the left, so the current is now going the opposite way."
     }
+   ],
+   "fold": 4,
+   "quiz": [
+    12
    ]
   },
   {
@@ -519,7 +528,7 @@
    ],
    "art": "The tip of a nail electromagnet on the left and a steel pin on the right, with an empty gap between them. A large question mark stands in the gap, and a small arrow on the pin shows it being pulled towards the nail.",
    "context": "Where the science of magnets stops: the field is used every day, and nobody knows what it finally is.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "What we can do with a field is measure it. With a compass, or with better instruments, we can find its direction and its strength at any point, and we can work out beforehand what they will be, correct to many decimal places. That part is as sure as anything in science.",
     "What a field is has been answered in different ways, and some of them are given below. Many physicists today say that fields are the most basic things there are, and that even particles like electrons are ripples in them. But that still doesn't tell us what a field itself is. It's the same with energy, which fields are said to carry: physicists can calculate exactly how much of it there is, and can't finally say what it is. We don't know yet. What do you think is in the gap?"
@@ -530,6 +539,9 @@
      "art": "The tip of a nail electromagnet on the left and a steel pin on the right, with an empty gap between them. A large question mark stands in the gap, and a small arrow on the pin shows it being pulled towards the nail.",
      "caption": "The pin is pulled across the gap before anything touches it. What is in the gap?"
     }
+   ],
+   "quiz": [
+    13
    ]
   },
   {
@@ -545,7 +557,7 @@
    "perspectives": [],
    "art": "On the left, under a green tick, one ordinary AA battery. On the right, under a red cross, a rechargeable battery, a button battery, a wall socket, a car battery, a phone and a power bank.",
    "context": "Why the coil heats up, and the safety rule for every electromagnet made at home.",
-   "tier": "opt",
+   "tier": "rec",
    "more": [
     "Whenever a current goes through a wire it heats the wire a little, and a bigger current heats it much more. In a torch the current has to go through the bulb or the LED, which lets only a small current pass. Your coil has nothing like that in it. It is only copper wire from one end of the battery to the other, and copper lets a current through very easily, so the current is many times bigger than in a torch. A path like this, with almost nothing to hold the current back, is called a short circuit.",
     "The big current is what makes your nail a good magnet, but it also heats the wire and empties the battery fast. So hold the wire on the battery for about five seconds, then take it off and wait half a minute before the next try.",
@@ -733,7 +745,8 @@
      "art": "The same wire and the same speck, still being pushed sideways towards the wire. Now the child is riding along beside the speck, and the speck has no arrow for moving. The wire is marked with a few extra charges. The child's words are 'the speck is still, so I call it an electric push'.",
      "caption": "Seen by someone riding along with the speck. The speck isn't moving for the rider, the wire has a little extra charge, and the same push is called electric."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "A fridge magnet has no battery: where a permanent magnet gets its magnetism",
@@ -856,7 +869,8 @@
      "art": "The outline of a child's head and chest, with a red heart on the chest. Thin looped lines spread out from the heart, through the chest and into the air in front. A small box on a stand, marked 'sensor', is placed near the chest.",
      "caption": "The heart's magnetic field reaches out beyond the chest, and a very sensitive instrument can pick it up. The lines are drawn far stronger than the field really is."
     }
-   ]
+   ],
+   "fold": 2
   },
   {
    "concept": "How strong is a magnet? The tesla",
@@ -882,7 +896,8 @@
      "caption": "Magnetic fields from weak to strong, in teslas. The steps on the ladder aren't equal: the fridge magnet is a hundred times the Earth, and the laboratory magnet is nine lakh times the Earth."
     }
    ],
-   "one_view": "These strengths are measured values, and everyone agrees on them."
+   "one_view": "These strengths are measured values, and everyone agrees on them.",
+   "fold": 2
   },
   {
    "concept": "The strongest magnets have no iron: coils that carry a current without getting hot",
@@ -3669,7 +3684,8 @@
    ],
    "a": 0,
    "why": "A current makes a magnetic field, and a changing magnetic field makes a current. Each can make the other, which is why scientists treat them as one force.",
-   "outcome": 6
+   "outcome": 6,
+   "card": 13
   },
   {
    "t": "mcq",
@@ -3681,7 +3697,8 @@
    ],
    "a": 2,
    "why": "A field can be measured and worked out very exactly. What a field is made of has no agreed answer, and it is one of the open questions.",
-   "outcome": 7
+   "outcome": 7,
+   "card": 14
   }
  ],
  "applications": [

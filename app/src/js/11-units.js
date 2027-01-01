@@ -477,13 +477,16 @@ function fxFlowCards(u, kind, x) {
     });
   return C;
 }
-// everything one explanation card says, and the same with its pictures between the paragraphs
+// everything one explanation card says, and the same with its pictures between the paragraphs. `fold` is the paragraph where the
+// extra detail starts: from there on it waits under "Read more"
 const cardText = (x) => [x.description || "", ...(x.more || []).filter((m) => typeof m === "string")].join("\n\n");
 function fxCardBody(u, i) {
   const x = u.explanations[i],
     more = x.more || [],
-    pics = (k) => fxPics(u, "expl." + i, x.pics, k, more.length);
-  return `<p>${esc(x.description || "")}</p>${pics(0)}${more.map((m, k) => (typeof m === "string" ? `<p>${esc(m)}</p>` : fxChart(m)) + pics(k + 1)).join("")}`;
+    pics = (k) => fxPics(u, "expl." + i, x.pics, k, more.length),
+    rest = more.map((m, k) => (typeof m === "string" ? `<p>${esc(m)}</p>` : fxChart(m)) + pics(k + 1)),
+    fold = x.fold ? rest.splice(x.fold - 1).join("") : "";
+  return `<p>${esc(x.description || "")}</p>${pics(0)}${rest.join("")}${fold && `<details class="fxlook"><summary>Read more</summary>${fold}</details>`}`;
 }
 // a clue for a question answered wrong: the core idea of the unit that says most about it, never the answer itself
 function fxClue(u, q) {
@@ -600,6 +603,8 @@ const FXORDER = [
   "links",
   "buy",
 ];
+// an activity or experiment marked `late` can't be done before the core ideas are read, so it comes right after them
+const FXLATE = (order) => order.indexOf("explanations") + 0.5;
 // the field a unit belongs to, for the words on its cards
 const fxWho = (u) =>
   u.id.startsWith("math.") ? ["Mathematicians", "mathematicians", "maths"] : ["Scientists", "scientists", "science"];
@@ -926,6 +931,7 @@ function fxCards(u) {
   for (const w of u.worksheets) all[w.id] = ["worksheets", w];
   // the same teaching order in every unit: notice, try, explain, practise, apply, go deeper; each part only refers to earlier ones
   const rk = (o) => {
+    if (all[o]?.[1].late) return FXLATE(FXORDER);
     const i = FXORDER.indexOf(all[o]?.[0] || o.replace("_more", ""));
     return i < 0 ? FXORDER.length : i;
   };
@@ -1421,7 +1427,9 @@ const FXSTAGE = {
 // unit's parts)
 const fxTabOrder = (u, SL, f) => {
   if (f === "all") return [];
-  const at = (k) => {
+  const late = DATA.units[u.id]?.late || [],
+    at = ({ kind: k, id }) => {
+      if (late.includes(id)) return FXLATE(FXMAIN);
       const i = FXMAIN.indexOf(k);
       return k === "mine" ? FXMAIN.length : i < 0 ? FXMAIN.indexOf("games") + 0.5 : i;
     },
@@ -1431,7 +1439,7 @@ const fxTabOrder = (u, SL, f) => {
       .map((k) => SL.findIndex((s, i) => s.kind === k && !pick.some((j) => SL[j].kind === k)))
       .filter((i) => i >= 0)
       .concat(pick)
-      .sort((a, b) => at(SL[a].kind) - at(SL[b].kind) || a - b);
+      .sort((a, b) => at(SL[a]) - at(SL[b]) || a - b);
   return f === "main"
     ? main
     : SL.map((s, i) => i)

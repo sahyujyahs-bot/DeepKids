@@ -166,7 +166,7 @@
     }
    ],
    "art": "A bucket of water. A rolling pin and a matchstick float at the top. A potato and a tiny piece of potato lie on the bottom.",
-   "tier": "req",
+   "tier": "rec",
    "more": [
     "Now try it with wood. The big rolling pin floats, and a matchstick is also wood, but it's tiny, and it floats too.",
     "So being big or small didn't change anything. The potato and its little piece did the same thing because both are potato, and the rolling pin and the matchstick did the same thing because both are wood. What a thing is made of is called its material, and that's what we have to look at.",
@@ -271,7 +271,7 @@
    "perspectives": [],
    "one_view": "Archimedes wrote this rule down about 2,250 years ago. People who build ships still use it, and it has been checked again and again.",
    "art": "A coin under water. A short blue arrow points up and a long black arrow points down.",
-   "tier": "req",
+   "tier": "opt",
    "more": [
     "Think of the place where the coin is now. Before the coin came, that place was full of water, and that bit of water wasn't falling to the bottom, because the water around it was holding it up. Now the coin is there instead, and the water around it still pushes just as strongly as before. So it can hold up as much as that bit of water weighed, and no more than that.",
     "A one-rupee coin is small, and it takes the place of only about ten drops of water. So the water can hold up as much as ten drops weigh. But the coin is made of steel, and it weighs nearly as much as eighty drops. The push isn't enough, and the coin goes down.",
@@ -334,7 +334,8 @@
      "art": "A matchstick, and next to it a small bit of it shown much bigger, with thin tubes running along the wood.",
      "caption": "The pale blue parts are the thin tubes in the wood, and there's only air in them."
     }
-   ]
+   ],
+   "fold": 3
   },
   {
    "concept": "How a ship made of steel can float",
@@ -348,10 +349,10 @@
    "perspectives": [],
    "one_view": "Before they cut any steel, ship builders work out how much water the ship will push away, and the finished ship floats as deep as they worked out.",
    "art": "Two buckets with the same steel katori. In the first it is full of air and floats. In the second it is full of water and lies on the bottom.",
-   "tier": "req",
+   "tier": "rec",
    "more": [
     "Try it with a small steel katori. Put it gently on the water with its open side up, and it floats, though it's made of steel like the spoon. Now press one edge down till the water runs in, and the katori sinks.",
-    "It's the same katori, so the steel hasn't changed. What changed is that it had air in it before, and now it has water. But why does the air make such a difference? Suppose you could press all that steel together into a solid lump. It would be about as big as a large marble, and it would take the place of only a little water, so it would get only a small push. When the same steel is made into a katori, it's spread out thin around a lot of air, and the whole katori takes the place of much more water. So it gets a much bigger push, and it weighs the same as before.",
+    "It's the same katori, so the steel hasn't changed. What changed is that it had air in it before, and now it has water. But why does the air make such a difference? The more water a thing takes the place of, the harder the water pushes it up. Suppose you could press all that steel together into a solid lump. It would be about as big as a large marble, and it would take the place of only a little water, so it would get only a small push. When the same steel is made into a katori, it's spread out thin around a lot of air, and the whole katori takes the place of much more water. So it gets a much bigger push, and it weighs the same as before.",
     "A ship is like a very big katori with a roof. If you could cut one open you'd see a steel wall all round, and inside it rooms and engines and big spaces for the things it carries, and air everywhere in between. Put the steel and the air and the people and all their things together, and the whole ship is still lighter than the water that would fill a space as big as the ship.",
     "INS Vikrant is one of the biggest ships ever built in India. It was built in Kochi, it's as long as about 25 buses in a line, and it weighs as much as about ten thousand elephants. It doesn't sink, because it takes the place of so much water that the push is just as big as all that weight.",
     "And if a ship gets a big hole in it? Then water runs in and takes the place of the air, like it did in your katori, and if nobody can stop it, the ship sinks."
@@ -372,7 +373,8 @@
      "art": "A ship cut open from the side: a grey steel wall all round, rooms marked 'air', and a few boxes at the bottom.",
      "caption": "The grey part is steel, and most of the space inside has air in it."
     }
-   ]
+   ],
+   "fold": 4
   },
   {
    "concept": "Why some things float high and some float low",
@@ -386,7 +388,7 @@
    "perspectives": [],
    "one_view": "You can measure how deep a block sits in the water with a ruler, and it comes out the same every time, so people agree about this.",
    "art": "Three buckets with a block of wood. It's all under, then a part is out, then it stops. The blue arrow gets shorter each time and the black one stays the same.",
-   "tier": "rec",
+   "tier": "opt",
    "more": [
     "Imagine a block of wood coming up from the bottom. While it's completely under the water, it takes the place of a lot of water, and the push is stronger than its weight, so it keeps going up. Then the top of it comes out into the air. That part isn't taking the place of any water now, so the push gets smaller. The more of it comes out, the smaller the push gets, till the push is just as strong as the weight. The block stops there, and that's how high it floats.",
     "Thermocol is so light that a very small push is enough for it, so only a little of it has to be in the water. Ice is just a bit lighter than the same amount of water, so nearly all of it has to be under before the push is big enough.",
@@ -443,7 +445,8 @@
      "art": "A pond skater standing on the water of a pond on long thin legs.",
      "caption": "A pond skater on a pond in Tamil Nadu. Look at the water around the ends of the legs."
     }
-   ]
+   ],
+   "fold": 3
   }
  ],
  "agreed": [

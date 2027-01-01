@@ -179,7 +179,7 @@ That small amount is the charge of one electron. An electron carries exactly one
 ### A whole atom has no charge, and an ion has · *defined*
 **Definition:** An atom is neutral when it holds as many electrons as protons. An atom that has gained or lost electrons carries a charge and is called an ion.
 
-A sodium atom has 11 protons, which is 11 amounts of positive charge, and it has 11 electrons, which is 11 amounts of negative. (Sodium is one of the two elements in the salt you eat.) Eleven of one kind and eleven of the other cancel exactly, so the atom as a whole is neutral. It's the same for any atom that has been left alone, it has as many electrons as protons.
+A sodium atom has 11 protons, which is 11 amounts of positive charge, and it has 11 electrons, which is 11 amounts of negative. (Sodium is one of the two elements in the salt you eat.) Eleven of one kind and eleven of the other cancel exactly, so the atom as a whole is neutral. (Why the charge of an electron and the charge of a proton match so perfectly, nobody knows yet.) It's the same for any atom that has been left alone, it has as many electrons as protons.
 
 But the electrons are on the outside, and one of them can leave, or an extra one can come and join. Suppose the sodium atom loses one electron. Now it has 11 protons and only 10 electrons, so one positive amount has nothing to cancel it, and the atom as a whole has a charge of plus one. An atom with a charge is called an ion.
 
@@ -1085,9 +1085,9 @@ Why the Very Small Is Strange (sci.the-very-small.L5): Topic-level song
 - Nobody can pour charge into a cup or see it. How do we know it's there? → From what it does: it pushes or pulls things without touching them.
 
 ## Plan
-- Start options: e1, story, big_questions, cards, g1, a1
-- Default order: intro → e1 → summary → terms → explanations → a1 → story → g1 → how_we_found_out → agreed → challenging → ch1 → a2 → big_questions → open_questions → roots → quiz → p1 → a3 → ws-core → ws-stretch → ws-challenge
-- Core: e1, a1, g1
+- Start options: e1, story, big_questions, cards, g1, a3
+- Default order: intro → e1 → summary → terms → explanations → a3 → story → g1 → how_we_found_out → agreed → challenging → ch1 → a2 → big_questions → open_questions → roots → quiz → p1 → a1 → ws-core → ws-stretch → ws-challenge
+- Core: e1, a3, g1
 
 ## Sources
 - Existing DeepKids lessons on the atom: sci.the-very-small.atoms.L3, sci.the-very-small.inside-the-atom.L4 and sci.the-very-small.particle-zoo.L5 (read to avoid repeating them)

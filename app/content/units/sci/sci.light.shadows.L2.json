@@ -118,7 +118,8 @@
    "perspectives": [],
    "art": "A hand in torch light with a dark patch on the wall behind it.",
    "tier": "req",
-   "one_view": "Everyone who tests a shadow with a torch and a hand finds the same thing, and scientists everywhere describe a shadow in this way."
+   "one_view": "Everyone who tests a shadow with a torch and a hand finds the same thing, and scientists everywhere describe a shadow in this way.",
+   "fold": 4
   },
   {
    "concept": "A shadow needs three things",
@@ -157,7 +158,8 @@
    "perspectives": [],
    "art": "Three small scenes: torch off, hand away, and a torch shining out of a window.",
    "tier": "req",
-   "one_view": "This comes straight from a test that any family can repeat, and it comes out the same way every time, so people agree about it."
+   "one_view": "This comes straight from a test that any family can repeat, and it comes out the same way every time, so people agree about it.",
+   "fold": 4
   },
   {
    "concept": "Light goes in straight lines",
@@ -202,7 +204,8 @@
    "perspectives": [],
    "art": "Straight lines of light from a torch, some stopped by a hand.",
    "tier": "req",
-   "one_view": "That light keeps a straight path through air has been tested for more than two thousand years and is used every day by builders and surveyors, so nobody who studies light disputes it."
+   "one_view": "That light keeps a straight path through air has been tested for more than two thousand years and is used every day by builders and surveyors, so nobody who studies light disputes it.",
+   "fold": 4
   },
   {
    "concept": "A shadow has the same shape as the thing",
@@ -236,7 +239,8 @@
    "perspectives": [],
    "art": "Straight lines from a torch past the fingertips of a hand to the fingertips of its shadow.",
    "tier": "req",
-   "one_view": "This follows directly from light going straight, and anyone can see it in every shadow they make, so people agree about it."
+   "one_view": "This follows directly from light going straight, and anyone can see it in every shadow they make, so people agree about it.",
+   "fold": 3
   },
   {
    "concept": "Nearer the light, bigger shadow",
@@ -283,7 +287,8 @@
    "perspectives": [],
    "art": "The same toy near the wall with a small shadow and near the torch with a tall one.",
    "tier": "req",
-   "one_view": "The sizes can be measured with a ruler and worked out beforehand from the distances, and the two always agree, so people agree about it."
+   "one_view": "The sizes can be measured with a ruler and worked out beforehand from the distances, and the two always agree, so people agree about it.",
+   "fold": 3
   },
   {
    "concept": "Which side a shadow falls on",
@@ -358,7 +363,7 @@
    ],
    "perspectives": [],
    "art": "A toy with a low torch and a long shadow, and the same toy with a high torch and a short shadow.",
-   "tier": "rec",
+   "tier": "opt",
    "one_view": "Anyone can measure this with a torch and a ruler, and it is how sundials have told the time for thousands of years, so people agree about it."
   },
   {
@@ -390,8 +395,9 @@
    ],
    "perspectives": [],
    "art": "A steel plate making a round shadow, and the same plate turned edge-on making a thin line.",
-   "tier": "rec",
-   "one_view": "This is what every shadow does, and it can be checked with any plate and torch, so people agree about it."
+   "tier": "opt",
+   "one_view": "This is what every shadow does, and it can be checked with any plate and torch, so people agree about it.",
+   "fold": 2
   },
   {
    "concept": "Sharp shadows and fuzzy shadows",
@@ -430,8 +436,12 @@
    ],
    "perspectives": [],
    "art": "Two hand shadows, one small with a clean edge and one big with a soft grey edge.",
-   "tier": "rec",
-   "one_view": "The grey band can be worked out exactly from the size of the light and the distances, and it matches what is seen, so people agree about it."
+   "tier": "opt",
+   "one_view": "The grey band can be worked out exactly from the size of the light and the distances, and it matches what is seen, so people agree about it.",
+   "fold": 4,
+   "quiz": [
+    10
+   ]
   },
   {
    "concept": "How a shadow play works",
@@ -486,8 +496,9 @@
    ],
    "perspectives": [],
    "art": "A map of India with four shadow-play states marked.",
-   "tier": "rec",
-   "one_view": "These are facts about what is performed where, recorded by the puppeteers and by India's Sangeet Natak Akademi. Where shadow plays first began is not known, and that is in the questions nobody has answered yet."
+   "tier": "opt",
+   "one_view": "These are facts about what is performed where, recorded by the puppeteers and by India's Sangeet Natak Akademi. Where shadow plays first began is not known, and that is in the questions nobody has answered yet.",
+   "fold": 2
   },
   {
    "concept": "Two lights, two shadows",
@@ -2253,7 +2264,8 @@
    ],
    "a": 0,
    "why": "Your hand is now far from the wall. Spots near the edge of the shadow get light from a part of the torch's bright front and not from all of it, so they are grey and the edge looks soft.",
-   "outcome": 2
+   "outcome": 2,
+   "card": 9
   },
   {
    "t": "mcq",

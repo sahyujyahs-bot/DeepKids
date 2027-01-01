@@ -106,7 +106,8 @@ function voxUtter(t) {
 /* The word being said is marked on the screen. The page itself is not changed (a mark inside it would be lost at the next redraw):
    the browser paints the word's place, ::highlight(reading) in styles.css. An old browser without this only reads. */
 const VOXWORD = /[\p{L}\p{M}\p{N}]+(?:['’][\p{L}\p{M}]+)*/gu,
-  VOXSKIP = ".spent,.secbar,.kind,button,.ptrack,svg,.tasks-inline,summary,.xs.muted,#voxbar,.readbtn",
+  VOXSKIP =
+    ".fxlook:not([open]),.spent,.secbar,.kind,button,.ptrack,svg,.tasks-inline,summary,.xs.muted,#voxbar,.readbtn",
   VOXBLOCK = "h1,h2,h3,h4,p,li,div,section,figure,figcaption,td,th,span";
 let voxTick = null,
   voxPace = 0; // milliseconds a letter at normal speed, learnt from the sentences already said
