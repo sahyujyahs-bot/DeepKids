@@ -180,7 +180,7 @@
    "perspectives": [],
    "art": "Four small drawings in a row: a neem tree, a cow, a mushroom and a round bacterium, with a stone drawn apart from them.",
    "context": "This is the first card, and it says what life means in this lesson, before anything is built.",
-   "one_view": "There is no second view about what living things do. Where views differ is the exact definition of life, and this card says plainly that science has none.",
+   "one_view": "Where views differ is the exact definition of life, and this card says plainly that science has none.",
    "tier": "req"
   },
   {
@@ -195,7 +195,7 @@
    "art": "A large round cell drawn in cross-section: the membrane as a ring, water inside, and small machine shapes working.",
    "context": "This card gives the cell, which every later card needs.",
    "definition": "A cell is a tiny bag with a skin around it, and is the smallest part of a living being that is alive by itself.",
-   "one_view": "Biologists agree that living beings are made of cells, so there is one view here.",
+   "one_view": "Biologists agree that living beings are made of cells.",
    "tier": "req"
   },
   {
@@ -210,7 +210,7 @@
    "art": "A long twisted ladder of DNA with the letters A, C, G and T along it, one short stretch marked gene, and the whole loop marked genome.",
    "context": "This card gives the three words, DNA, gene and genome, that the rest of the lesson uses.",
    "definition": "DNA is the long molecule that carries a living being's instructions; one instruction is a gene, and all of them together are the genome.",
-   "one_view": "These meanings are agreed by all biologists, so there is one view here.",
+   "one_view": "These meanings are agreed by all biologists.",
    "tier": "req"
   },
   {
@@ -225,7 +225,7 @@
    "art": "Three panels: a single gene moving between two cells, a genome being rewritten letter by letter, and a machine making a long DNA strand.",
    "context": "This card sorts the jobs that news reports mix up, so the next cards can take them one at a time.",
    "definition": "Synthetic biology covers three jobs: moving a gene, rewriting a genome, and making a genome from chemicals.",
-   "one_view": "This card only sorts the work into kinds. The arguments come later, over what each kind should be allowed to do.",
+   "one_view": "The arguments come later, over what each kind should be allowed to do.",
    "tier": "req"
   },
   {
@@ -240,7 +240,7 @@
    "art": "A tall steel tank in a factory beside a drawing of an insulin pen, with a single yeast cell drawn large on a label.",
    "context": "This card shows the oldest and plainest of the three jobs, and a place in India where it is done.",
    "definition": "A living factory is a tank of bacteria or yeast carrying an added gene, so that they make something useful.",
-   "one_view": "The history of insulin from bacteria is well recorded, so there is one view here. Arguments about price and access come in the card on who decides.",
+   "one_view": "The history of insulin from bacteria is well recorded. Arguments about price and access come in the card on who decides.",
    "tier": "req"
   },
   {
@@ -428,7 +428,7 @@
    "art": "A map of India with three small icons: a yeast tank, a water sample and a robot arm.",
    "context": "This card widens the picture from one medicine to many jobs, and shows where the work happens in India.",
    "definition": "A biosensor is a living being, or a part of one, designed to give a signal when they meet a chosen chemical.",
-   "one_view": "The work in India is described by the institutes themselves, so there is one view of what is being done. Views on safety come in the later cards.",
+   "one_view": "The work in India is described by the institutes themselves. Views on safety come in the later cards.",
    "tier": "opt"
   },
   {
@@ -443,7 +443,7 @@
    "art": "A book beside a tiny speck of DNA on a fingertip, with a line of A, C, G and T letters between them.",
    "context": "This card shows that writing DNA is not only about making living beings.",
    "definition": "DNA storage means writing information as DNA letters, then reading the letters back with a machine.",
-   "one_view": "The books and the way they were read back are in the published papers, so there is one view here.",
+   "one_view": "The books and the way they were read back are in the published papers.",
    "tier": "opt"
   },
   {
@@ -539,7 +539,7 @@
    "art": "A laboratory door with a sealed window and an approval notice beside it, and a child at a table outside with paper strips and a notebook.",
    "context": "This card says plainly where this work may be done, and what you do at home instead.",
    "definition": "Making, changing or growing microbes is laboratory work that needs training, approved rooms and permission from the authorities.",
-   "one_view": "Scientists, governments and safety committees all agree on this, so there is one view here.",
+   "one_view": "Scientists, governments and safety committees all agree on this.",
    "tier": "rec"
   },
   {

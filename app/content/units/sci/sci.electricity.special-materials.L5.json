@@ -94,7 +94,7 @@
     "A doped region in a chip can be narrower than a hundredth of the width of a hair."
    ],
    "perspectives": [],
-   "one_view": "Doping is measured and controlled atom by atom in every chip factory. There is one account of how it works.",
+   "one_view": "Doping is measured and controlled atom by atom in every chip factory.",
    "art": "A grid of silicon atoms each with four links, with one atom marked P that has a spare electron drifting away, and beside it a grid with one atom marked B that has one link missing.",
    "context": "This card explains why chip silicon is made slightly impure on purpose.",
    "tier": "req"

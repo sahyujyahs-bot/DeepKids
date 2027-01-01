@@ -50,7 +50,7 @@
     "The Eiffel Tower in Paris is made of iron and stands a little taller on a hot summer day. Reports differ on how much: the tower's own website says a few millimetres, and some news reports say 12 to 15 centimetres. Nobody measures it every day."
    ],
    "perspectives": [],
-   "one_view": "These are measured numbers that engineers use every day, so there is one view.",
+   "one_view": "These are measured numbers that engineers use every day.",
    "art": "A 13-metre rail drawn at dawn and at noon, with a magnifying circle on the end showing 8 millimetres of extra length beside a fingernail for scale.",
    "context": "This card puts a number on expanding, and shows why it matters for long things such as rails and bridges.",
    "tier": "req"
@@ -66,7 +66,7 @@
     "The steel lid of a jar is a wide, shallow ring with a top on it. When it is heated, its opening grows."
    ],
    "perspectives": [],
-   "one_view": "The ball and ring test gives the same answer every time it is done, so scientists hold one view here.",
+   "one_view": "The ball and ring test gives the same answer every time it is done.",
    "art": "A metal ring on a handle and a metal ball on a chain, drawn twice: the ball resting on the cold ring, and the ball falling through the heated ring.",
    "context": "This card corrects a common guess: heating makes a hole bigger, and never smaller.",
    "tier": "rec"
@@ -147,7 +147,7 @@
     "An aluminium pan grows nearly twice as much as a steel pan of the same size when both are on the same heat."
    ],
    "perspectives": [],
-   "one_view": "These amounts are measured in laboratories and printed in engineers' tables, so there is one view.",
+   "one_view": "These amounts are measured in laboratories and printed in engineers' tables.",
    "art": "Four bars of equal length labelled aluminium, brass, steel and glass, each with a different small coloured tip showing its extra length after heating.",
    "context": "This card shows that each material has its own amount of expanding, and gives the reason.",
    "tier": "req"
@@ -186,7 +186,7 @@
     "John Harrison, an English clockmaker, is credited with making the first bimetallic strip in the 1750s for his sea clocks."
    ],
    "perspectives": [],
-   "one_view": "The bending follows directly from the two different amounts of expanding, so there is one view.",
+   "one_view": "The bending follows directly from the two different amounts of expanding.",
    "art": "A two-coloured strip drawn straight when cold and curved when hot, with the brass side marked on the outside of the curve.",
    "context": "This card shows what happens when two materials that expand differently are forced to stay together.",
    "tier": "opt"
@@ -302,7 +302,7 @@
     "A power line is heated by the current in it as well as by the Sun. It hangs lowest on hot afternoons, when many fans and coolers are running."
    ],
    "perspectives": [],
-   "one_view": "Line engineers work out the sag for each temperature from measured tables, so there is one view.",
+   "one_view": "Line engineers work out the sag for each temperature from measured tables.",
    "art": "Two poles with one wire drawn twice, a shallow blue curve marked 'winter morning' and a deeper red curve marked 'summer afternoon'.",
    "context": "This card explains why overhead wires hang loose, and why the looseness changes with the season.",
    "tier": "rec"
@@ -355,7 +355,7 @@
     "A metal called invar, a mix of iron and nickel, expands only about a tenth as much as steel. It is used in careful measuring tools and clocks."
    ],
    "perspectives": [],
-   "one_view": "These exceptions are measured and agreed, so there is one view.",
+   "one_view": "These exceptions are measured and agreed.",
    "art": "A stretched rubber band holding up a small weight, drawn cold and hot, with the hot band shorter and the weight lifted slightly.",
    "context": "This card shows that the rule of expanding has exceptions besides water.",
    "tier": "opt"
@@ -435,7 +435,7 @@
     "The 13-metre rail of this lesson is 13 metres only at one temperature. At noon it is 13 metres and 8 millimetres."
    ],
    "perspectives": [],
-   "one_view": "The history of the metre and the reference temperature of measuring tools are matters of record, so there is one view.",
+   "one_view": "The history of the metre and the reference temperature of measuring tools are matters of record.",
    "art": "A metal bar with an X-shaped end resting in a tray of melting ice, with a label reading '1 metre at 0 degrees Celsius'.",
    "context": "This card shows that even the tool we measure with expands, so every size goes with a temperature.",
    "tier": "opt"

@@ -34,7 +34,7 @@
     "A coin at the bottom of a steel bowl comes into view when water is poured in, because its light bends at the surface on the way out."
    ],
    "perspectives": [],
-   "one_view": "That light slows in glass and water has been measured directly since 1850. There is one view.",
+   "one_view": "That light slows in glass and water has been measured directly since 1850.",
    "art": "A row of marching children crossing at a slant from a road onto sand, the row bending, beside a light beam bending as it enters water.",
    "context": "This card explains why light bends at a surface: it changes speed there.",
    "tier": "req"
@@ -73,7 +73,7 @@
     "For diamond the critical angle is only about 24 degrees. A cut diamond is shaped so that light inside is reflected many times before it gets out, and that gives the sparkle. Cutters in Surat are reported to cut most of the world's diamonds."
    ],
    "perspectives": [],
-   "one_view": "Total internal reflection follows from the law of refraction and is measured in every school laboratory. There is one view.",
+   "one_view": "Total internal reflection follows from the law of refraction and is measured in every school laboratory.",
    "art": "Three rays inside water meeting the surface: one steep ray passing out, one at the critical angle running along the surface, and one slanted ray reflected back down.",
    "context": "This card explains the mirror that keeps light inside glass, and says when it appears.",
    "tier": "req"
@@ -89,7 +89,7 @@
     "Isaac Newton noticed the same effect with a lens pressed on a prism, about two hundred years before Bose measured it."
    ],
    "perspectives": [],
-   "one_view": "The short reach of the wave beyond the surface is measured and used in instruments. There is one view.",
+   "one_view": "The short reach of the wave beyond the surface is measured and used in instruments.",
    "art": "A zoomed-in surface of glass with a light wave reflecting inside and a faint fading glow just outside, and a fingertip ridge touching the glow and drawing light out.",
    "context": "This card explains why a touch breaks the mirror in your tumbler, and names the Indian scientist who measured it.",
    "tier": "rec"
@@ -119,7 +119,7 @@
     "Technicians who join sea cables line up two cores under a microscope and melt them together with a small electric spark."
    ],
    "perspectives": [],
-   "one_view": "The link between core width and the number of paths is worked out from wave sums and confirmed by measurement. There is one view.",
+   "one_view": "The link between core width and the number of paths is worked out from wave sums and confirmed by measurement.",
    "art": "Two fibres side by side: a thick core with three zigzag paths and a smeared pulse at the end, and a thin core with one straight path and a sharp pulse at the end.",
    "context": "This card explains why the light-carrying core of a long-distance fibre is thinner than a hair.",
    "tier": "req"
@@ -134,7 +134,7 @@
     "In ordinary fibre glass, wavelengths near 1,300 nanometres spread least."
    ],
    "perspectives": [],
-   "one_view": "Dispersion in glass is measured for every fibre that is sold. There is one view.",
+   "one_view": "Dispersion in glass is measured for every fibre that is sold.",
    "art": "A sharp pulse entering a long fibre and coming out wider, with its leading edge tinted one colour and its trailing edge another.",
    "context": "This card gives the second reason a flash smears on a long trip, and how engineers undo it.",
    "tier": "rec"
@@ -150,7 +150,7 @@
     "The fibre makers build glass from gases, layer by layer, so that almost no stray metal gets in."
    ],
    "perspectives": [],
-   "one_view": "Fading by a fixed fraction is measured on every cable and follows from how scattering and absorption work. There is one view.",
+   "one_view": "Fading by a fixed fraction is measured on every cable and follows from how scattering and absorption work.",
    "art": "A long fibre marked every 15 kilometres, with a bar above each mark showing the light left: full, half, quarter, eighth.",
    "context": "This card explains how a signal fades, and tells how glass was made clear enough for long distances.",
    "tier": "req"
@@ -165,7 +165,7 @@
     "Because the light is invisible and strong enough to harm an eye, nobody should ever look into the end of a working fibre."
    ],
    "perspectives": [],
-   "one_view": "The loss of glass at each wavelength is measured and agreed. There is one view.",
+   "one_view": "The loss of glass at each wavelength is measured and agreed.",
    "art": "A graph-like valley drawn between two slopes labelled scattering on the left and absorption on the right, with the lowest point marked 1,550.",
    "context": "This card explains why the light in a fibre is invisible infrared of one special wavelength.",
    "tier": "req"
@@ -180,7 +180,7 @@
     "The boosters in the deep sea get their electric power through a copper tube in the cable, fed from the shore at several thousand volts."
    ],
    "perspectives": [],
-   "one_view": "How these amplifiers work is settled, and nearly every long cable uses them. There is one view.",
+   "one_view": "How these amplifiers work is settled, and nearly every long cable uses them.",
    "art": "A weak small pulse entering a short glowing coil of fibre fed by a pump laser, and a tall strong pulse of the same shape leaving it.",
    "context": "This card explains how light is boosted with light inside the cable itself.",
    "tier": "opt"
@@ -210,7 +210,7 @@
     "Polarising sunglasses pass light that shakes in one direction and block the other. Fibres use both directions as two separate lanes."
    ],
    "perspectives": [],
-   "one_view": "These methods are in everyday use on long cables. There is one view.",
+   "one_view": "These methods are in everyday use on long cables.",
    "art": "A grid of sixteen dots, each dot labelled with four digits of 0 and 1, and an arrow from one flash of light to one dot.",
    "context": "This card explains how one flash of light carries several bits, and so how one fibre carries so much.",
    "tier": "opt"
@@ -226,7 +226,7 @@
     "By most estimates, more than 95 parts in 100 of all data between continents goes through cables on the sea floor, and not through satellites."
    ],
    "perspectives": [],
-   "one_view": "This is how telephone networks are built today. There is one view.",
+   "one_view": "This is how telephone networks are built today.",
    "art": "A strip of eight small pictures in a row: a mouth, a microphone, a row of digits, a tower, a fibre under waves, a tower, a phone, an ear.",
    "context": "This card follows a phone call across the ocean step by step and says what it is made of at each step.",
    "tier": "req"
@@ -242,7 +242,7 @@
     "Newer satellites fly only a few hundred kilometres up, so their delay is small."
    ],
    "perspectives": [],
-   "one_view": "These delays are worked out from measured speeds and distances. There is one view.",
+   "one_view": "These delays are worked out from measured speeds and distances.",
    "art": "A globe with a cable along the sea floor marked 75 thousandths of a second and a path up to a high satellite and down again marked a quarter of a second.",
    "context": "This card works out how long a call takes to cross an ocean, and why a satellite call has a pause.",
    "tier": "opt"

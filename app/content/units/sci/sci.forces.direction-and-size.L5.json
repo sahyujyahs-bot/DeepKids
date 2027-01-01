@@ -82,7 +82,7 @@
     "An auto meter charges for distance. A bird flying home cares about displacement."
    ],
    "perspectives": [],
-   "one_view": "Distance and displacement are fixed definitions, so there is one view of them.",
+   "one_view": "Distance and displacement are fixed definitions.",
    "art": "A map of a walk: 400 metres east to a temple tower, then 300 metres north to a market, with a straight 500 metre arrow from the start to the end.",
    "context": "This card shows a scalar and a vector side by side in one walk.",
    "tier": "req"
@@ -190,7 +190,7 @@
     "Two pullers 120 degrees apart do the work of only one."
    ],
    "perspectives": [],
-   "one_view": "The resultant at each angle is a fact of geometry. Every value in this card can be drawn and measured.",
+   "one_view": "The resultant at each angle is a fact of geometry.",
    "art": "A table of six angles with six small drawings of two ropes on a cart, each with the total in newtons: 200, 173, 141, 100, 52 and 0.",
    "context": "This card shows how the angle alone changes what two fixed pulls can do.",
    "tier": "rec"

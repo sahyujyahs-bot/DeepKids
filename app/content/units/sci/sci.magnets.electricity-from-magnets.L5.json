@@ -225,7 +225,7 @@
     "India, Europe and most of Asia and Africa use 50 hertz. North America uses 60 hertz."
    ],
    "perspectives": [],
-   "one_view": "The link between rotor speed, number of poles and frequency is exact arithmetic, so there is no rival view.",
+   "one_view": "The link between rotor speed, number of poles and frequency is exact arithmetic.",
    "art": "A cutaway of a large generator with a spinning electromagnet inside a ring of fixed coils, a turbine at one end and wires leaving at the other.",
    "context": "This card connects the toy motor to real generators, and shows where 50 hertz comes from.",
    "tier": "rec"

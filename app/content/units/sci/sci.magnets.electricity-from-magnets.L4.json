@@ -94,7 +94,7 @@
     "A dynamo lamp flickers and fades as a cycle slows down at a speed breaker."
    ],
    "perspectives": [],
-   "one_view": "These three rules were measured by Faraday and have been checked ever since, so there is one view to give.",
+   "one_view": "These three rules were measured by Faraday and have been checked ever since.",
    "art": "Three small pictures: a slow magnet and a fast magnet, a coil with few turns and a coil with many, a weak magnet and a strong one, each with a small and a large meter reading.",
    "context": "This card says what decides how big the electrical push is, and names that push as voltage.",
    "tier": "req"
@@ -110,7 +110,7 @@
     "Turning the magnet so that its south pole goes in first also reverses the current."
    ],
    "perspectives": [],
-   "one_view": "The reversal of the current is seen on any meter, so there is one view to give.",
+   "one_view": "The reversal of the current is seen on any meter.",
    "art": "A magnet going into a coil with the meter needle to the left, and the magnet coming out with the needle to the right, with arrows on the wire showing the current turned round.",
    "context": "This card shows that the current's direction follows the direction of the movement, and names alternating and direct current.",
    "tier": "rec"
@@ -126,7 +126,7 @@
     "A hand-crank torch works the same way: your hand turns gears, and the gears spin a small generator."
    ],
    "perspectives": [],
-   "one_view": "How a bicycle dynamo is built can be seen by opening one, so there is one view to give.",
+   "one_view": "How a bicycle dynamo is built can be seen by opening one.",
    "art": "A cut-open bottle dynamo showing the ribbed wheel on the tyre, the spinning round magnet, the still coil around it and a wire leading to the lamp.",
    "context": "This card opens up the bicycle dynamo and shows the moving magnet and the still coil inside.",
    "tier": "req"
@@ -142,7 +142,7 @@
     "A hand-crank generator turns easily with nothing joined to it. Join a lamp to it and the handle gets stiffer."
    ],
    "perspectives": [],
-   "one_view": "Lenz's law has matched every measurement since 1834, so there is one view to give.",
+   "one_view": "Lenz's law has matched every measurement since 1834.",
    "art": "A magnet being pushed towards a coil, with the coil's near end marked N and a small arrow showing the coil repelling the magnet.",
    "context": "This card gives Lenz's law: the current made by a moving magnet always resists that movement.",
    "tier": "rec"
@@ -157,7 +157,7 @@
     "A dynamo that lit a lamp and cost the cyclist no effort would make energy from nothing. No such machine has ever worked."
    ],
    "perspectives": [],
-   "one_view": "Every measurement of induction fits the conservation of energy, so there is one view to give.",
+   "one_view": "Every measurement of induction fits the conservation of energy.",
    "art": "A hand turning a crank joined to a small generator and a bright lamp, with an arrow marked 'your work' going in and an arrow marked 'light and heat' coming out.",
    "context": "This card explains why the current must resist the movement: otherwise energy would come from nowhere.",
    "tier": "opt"
@@ -196,7 +196,7 @@
     "Take the cells out of a toy car and push it along the floor. Its turning wheels spin the motor, which then makes a very small current."
    ],
    "perspectives": [],
-   "one_view": "Engineers build and measure such machines every day, so there is one view to give.",
+   "one_view": "Engineers build and measure such machines every day.",
    "art": "One small motor drawn twice: on the left a cell joined to it and the shaft spinning, on the right a hand spinning the shaft and an LED joined to it glowing.",
    "context": "This card shows that the machine you spin in the investigation is the same machine that spins a toy's wheels.",
    "tier": "req"
@@ -212,7 +212,7 @@
     "The magnets inside a large generator are usually electromagnets, fed with a small current of their own."
    ],
    "perspectives": [],
-   "one_view": "This is how power stations are built, and it can be seen by visiting one, so there is one view to give.",
+   "one_view": "This is how power stations are built, and it can be seen by visiting one.",
    "art": "A turbine wheel with blades on a long shaft joined to a generator, with three arrows marked steam, water and wind pointing at the blades.",
    "context": "This card names the turbine, the wheel that turns the generator in a power station.",
    "tier": "rec"
@@ -280,7 +280,7 @@
     "An electric eel makes strong electric pulses with special cells in their body, using chemistry and no magnets."
    ],
    "perspectives": [],
-   "one_view": "These other ways of making a current are well measured, so there is one view to give.",
+   "one_view": "These other ways of making a current are well measured.",
    "art": "Three small pictures in a row: a solar panel in the Sun, a cut-open torch cell, and a generator, with only the generator showing a magnet.",
    "context": "This card stops a false simplification: induction is the main way to make electricity, and not the only way.",
    "tier": "rec"
@@ -296,7 +296,7 @@
     "If the country's generators are loaded too heavily, they slow down a little. The frequency of the whole grid then drops slightly, and engineers watch this number all day."
    ],
    "perspectives": [],
-   "one_view": "The frequency and voltage of the mains are set by law and measured all the time, so there is one view to give.",
+   "one_view": "The frequency and voltage of the mains are set by law and measured all the time.",
    "art": "A wavy line going above and below a middle line, marked 'one second' with 50 small waves, beside a small drawing of a magnet turning in a coil.",
    "context": "This card links the back-and-forth current in house wiring to the turning of the generators, with a safety warning.",
    "tier": "opt"
@@ -312,7 +312,7 @@
     "A wireless phone charger has a coil in the pad and a coil in the phone, with no metal joining them."
    ],
    "perspectives": [],
-   "one_view": "Transformers are built and measured by the million, so there is one view to give.",
+   "one_view": "Transformers are built and measured by the million.",
    "art": "Two coils wound on opposite sides of an iron ring, one joined to a wavy alternating supply and the other to a lamp, with dotted loops of magnetism running round the ring.",
    "context": "This card shows induction with no moving magnet at all: one coil's changing current makes a current in another.",
    "tier": "opt"
@@ -359,7 +359,7 @@
     "A phone receives calls because radio waves induce tiny currents in its aerial."
    ],
    "perspectives": [],
-   "one_view": "That light and radio are electromagnetic waves has been tested for over a century, so there is one view to give.",
+   "one_view": "That light and radio are electromagnetic waves has been tested for over a century.",
    "art": "A wave drawn as two sets of arrows at right angles, one marked electric and one marked magnetic, moving away from a small aerial.",
    "context": "This card follows induction outward to light and radio waves, which are changing electric and magnetic fields making each other.",
    "tier": "opt"

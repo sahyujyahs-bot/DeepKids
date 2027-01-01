@@ -50,7 +50,7 @@
     "The gaps between the threads of a thin cloth are about 100 to 200 light waves wide. That is small enough to spread light by an amount your eye can see."
    ],
    "perspectives": [],
-   "one_view": "The link between gap size, wavelength and spreading holds for water, sound, radio and light, and has been measured for each. There is one view.",
+   "one_view": "The link between gap size, wavelength and spreading holds for water, sound, radio and light, and has been measured for each.",
    "art": "Two drawings side by side: long water waves spreading in wide curves after a narrow gap, and short waves going almost straight through a wide gap.",
    "context": "This card explains why sound bends round a door and light seems not to: the gap must be near the size of the wave.",
    "tier": "req"
@@ -66,7 +66,7 @@
     "The lesson on invisible light uses this same rule to explain why a radio telescope has to be so large."
    ],
    "perspectives": [],
-   "one_view": "This rule is measured in every optics laboratory and follows from the sums for waves. There is one view.",
+   "one_view": "This rule is measured in every optics laboratory and follows from the sums for waves.",
    "art": "A wide slit with a narrow fan of light behind it, and a narrow slit with a wide fan of light behind it.",
    "context": "This card states the surprise of the cloth test: smaller gaps spread light wider, and red spreads more than blue.",
    "tier": "req"
@@ -125,7 +125,7 @@
     "Tilt a disc under a lamp and the colours slide. The angle between the lamp, the disc and your eye has changed."
    ],
    "perspectives": [],
-   "one_view": "How a grating works is settled and is used in every instrument that sorts light by colour. There is one view.",
+   "one_view": "How a grating works is settled and is used in every instrument that sorts light by colour.",
    "art": "A side view of a disc surface with evenly spaced ridges, white light coming in, and red, green and blue rays leaving at three different angles.",
    "context": "This card explains why a disc shows rainbows: its evenly spaced track sends each colour a different way.",
    "tier": "req"
@@ -141,7 +141,7 @@
     "A bird's feather is grown by the bird, bar by bar, to a spacing finer than most cloth."
    ],
    "perspectives": [],
-   "one_view": "These are recorded observations and anyone can repeat them at home. There is one view.",
+   "one_view": "These are recorded observations and anyone can repeat them at home.",
    "art": "A feather held before a small lamp with a row of coloured spots beside it, and next to it a square of cloth with a cross of spots.",
    "context": "This card gives the history of the cloth and feather patterns that you test in this lesson.",
    "tier": "opt"
@@ -157,7 +157,7 @@
     "Camera lenses look faintly purple or green because of their thin coatings."
    ],
    "perspectives": [],
-   "one_view": "Thin-film colours are measured and used to check the thickness of coatings in factories. There is one view.",
+   "one_view": "Thin-film colours are measured and used to check the thickness of coatings in factories.",
    "art": "A cross-section of a soap film with one ray splitting into a reflection from the top surface and a reflection from the bottom surface.",
    "context": "This card explains the colours of bubbles and oil as two reflections adding or cancelling.",
    "tier": "req"
@@ -211,7 +211,7 @@
     "A detector of the same kind, LIGO-India, is planned in Hingoli district in Maharashtra."
    ],
    "perspectives": [],
-   "one_view": "Measuring by fringes is standard practice in science and industry. There is one view.",
+   "one_view": "Measuring by fringes is standard practice in science and industry.",
    "art": "A light beam split by a slanted glass plate into two paths at right angles, each with a mirror at its end, and the joined beams making rings on a screen.",
    "context": "This card shows how counting bright and dark bands measures lengths, and that the metre was once defined this way.",
    "tier": "opt"
@@ -227,7 +227,7 @@
     "Electron microscopes use electrons, whose waves are far shorter than light waves, and so show far smaller things."
    ],
    "perspectives": [],
-   "one_view": "The limit and the ways round it are both measured facts. There is one view.",
+   "one_view": "The limit and the ways round it are both measured facts.",
    "art": "Two glowing points drawn three times: far apart as two clear spots, closer as two overlapping blurs, and closest as one single blur.",
    "context": "This card explains why light itself limits how small a thing we can see, and how that limit was passed.",
    "tier": "opt"
@@ -318,7 +318,7 @@
     "Dennis Gabor, born in Hungary, worked out the idea in 1947 while trying to improve electron microscopes. He received the Nobel Prize in Physics in 1971."
    ],
    "perspectives": [],
-   "one_view": "How a hologram records and rebuilds a wave is fully understood and used in industry. There is one view.",
+   "one_view": "How a hologram records and rebuilds a wave is fully understood and used in industry.",
    "art": "A laser beam split in two, one part bouncing off a mango onto a film and the other going straight to the film, with fine stripes shown on the film.",
    "context": "This card explains what a hologram stores that a photograph does not, and how it gives back a picture with depth.",
    "tier": "rec"
@@ -333,7 +333,7 @@
     "Scratch a hologram, and the picture gets a little dimmer all over. No one part of the scene is lost."
    ],
    "perspectives": [],
-   "one_view": "This follows directly from how the film is exposed, and anyone with a hologram on film can check it. There is one view.",
+   "one_view": "This follows directly from how the film is exposed, and anyone with a hologram on film can check it.",
    "art": "A hologram plate showing a mango, and beside it a small broken piece of the plate showing the same whole mango, smaller and less sharp.",
    "context": "This card explains why a piece of a hologram still shows the whole picture.",
    "tier": "opt"
@@ -349,7 +349,7 @@
     "Engineers use holograms to measure how a surface bends by less than a wavelength."
    ],
    "perspectives": [],
-   "one_view": "The difference between a diffraction hologram and a reflection trick is a matter of how each is made. There is one view.",
+   "one_view": "The difference between a diffraction hologram and a reflection trick is a matter of how each is made.",
    "art": "On the left a foil hologram sticker under a lamp with colours fanning from it, and on the right a stage with a tilted clear sheet reflecting a picture from below.",
    "context": "This card tells who made holograms work and how to tell a real hologram from a stage trick.",
    "tier": "rec"

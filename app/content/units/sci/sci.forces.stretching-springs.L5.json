@@ -106,7 +106,7 @@
     "If the answers came out as 0.5, 0.5, 0.45 and 0.38, the rule would be failing for the last two loads."
    ],
    "perspectives": [],
-   "one_view": "This is arithmetic on a measured rule, so there is one honest view of it.",
+   "one_view": "This is arithmetic on a measured rule.",
    "art": "A spring stretched 7 centimetres by an unknown bag, with a calculation beside it: 7 divided by 2 equals 3.5 newtons.",
    "context": "This card turns the rule round, which is what makes weighing with a spring possible.",
    "tier": "rec"

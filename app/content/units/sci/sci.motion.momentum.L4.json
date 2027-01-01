@@ -34,7 +34,7 @@
     "A big ship coming into Kochi harbour starts slowing far out at sea. A huge mass moving even slowly takes a long time to stop."
    ],
    "perspectives": [],
-   "one_view": "This is an everyday observation that anyone can repeat, so there is one view to give.",
+   "one_view": "This is an everyday observation that anyone can repeat.",
    "art": "Two steel tumblers rolling at the same speed, one empty and one full of rice, each meeting a finger, with a small and a large 'push' mark.",
    "context": "This card starts from what your hand already knows: both heaviness and speed make a mover hard to stop.",
    "tier": "req"
@@ -82,7 +82,7 @@
     "Two children of equal mass on a see-saw are a different matter: that is balance of weight, and not momentum, because nothing is moving."
    ],
    "perspectives": [],
-   "one_view": "That momentum adds with its direction is checked in every collision ever measured, so there is one view to give.",
+   "one_view": "That momentum adds with its direction is checked in every collision ever measured.",
    "art": "Two equal trolleys with arrows pointing at each other marked +2 and -2, then the same two stuck together and still, marked 'total 0'.",
    "context": "This card shows that momentum has a direction, so equal and opposite momentums cancel to zero.",
    "tier": "req"
@@ -98,7 +98,7 @@
     "A cricket ball held in a bowler's hand before the run-up has zero momentum compared with the pitch."
    ],
    "perspectives": [],
-   "one_view": "This follows directly from the definition of momentum, so there is one view to give.",
+   "one_view": "This follows directly from the definition of momentum.",
    "art": "A parked truck marked 'momentum 0' and a mosquito in flight marked 'momentum: tiny, but more than 0'.",
    "context": "This card separates momentum from heaviness: a thing at rest has none.",
    "tier": "opt",
@@ -117,7 +117,7 @@
     "When a commentator says a ball 'hit the pad with great force', the ball arrived with momentum, and the force appeared only during the hit."
    ],
    "perspectives": [],
-   "one_view": "The difference between force and momentum is part of the agreed definitions of physics, so there is one view to give.",
+   "one_view": "The difference between force and momentum is part of the agreed definitions of physics.",
    "art": "A ball in mid-air with a momentum arrow and the label 'no push here', and beside it the ball touching a bat with a force arrow at the point of contact.",
    "context": "This card separates two words that are often mixed up: a force acts on a thing, and momentum is carried by a thing.",
    "tier": "req"
@@ -133,7 +133,7 @@
     "A batter follows through with the bat so that the bat stays on the ball a little longer and gives the ball more momentum."
    ],
    "perspectives": [],
-   "one_view": "This rule is Newton's second law written for momentum, and it is tested constantly, so there is one view to give.",
+   "one_view": "This rule is Newton's second law written for momentum, and it is tested constantly.",
    "art": "Two catches of the same ball: stiff hands with a tall thin bar marked 'big force, short time', and hands moving back with a low wide bar marked 'small force, long time'.",
    "context": "This card shows why catching with moving hands hurts less: the same change in momentum is spread over more time.",
    "tier": "req"
@@ -149,7 +149,7 @@
     "The sand in a long-jump pit and the thick mats under a high jump lengthen the landing."
    ],
    "perspectives": [],
-   "one_view": "Crash tests and hospital records agree that belts and helmets save lives, so there is one view to give.",
+   "one_view": "Crash tests and hospital records agree that belts and helmets save lives.",
    "art": "A side view of a car stopping suddenly with a belted child held gently in the seat, and beside it a helmet cut open to show the foam layer squashing.",
    "context": "This card uses momentum to explain why seat belts, airbags and helmets work.",
    "tier": "req"
@@ -165,7 +165,7 @@
     "On a table, friction is a force from outside the coins, so the coins slowly lose momentum to the table. The law still holds once the table and the Earth are counted."
    ],
    "perspectives": [],
-   "one_view": "Conservation of momentum has held in every measurement from carrom coins to galaxies, so there is one view to give.",
+   "one_view": "Conservation of momentum has held in every measurement from carrom coins to galaxies.",
    "art": "Two equal coins before a hit with one arrow on the left coin, and after the hit with the same-sized arrow on the right coin, joined by an equals sign.",
    "context": "This card states the law of conservation of momentum and explains the word 'conserved'.",
    "tier": "req"
@@ -182,7 +182,7 @@
     "A garden hose turned on full will jerk backward if nobody is holding the nozzle end."
    ],
    "perspectives": [],
-   "one_view": "Recoil follows directly from conservation of momentum and is seen everywhere, so there is one view to give.",
+   "one_view": "Recoil follows directly from conservation of momentum and is seen everywhere.",
    "art": "A child stepping from a small canoe to a jetty with a forward arrow on the child and an equal backward arrow on the canoe.",
    "context": "This card shows recoil: a forward push always comes with an equal backward one.",
    "tier": "req"
@@ -198,7 +198,7 @@
     "An astronaut on a spacewalk who throws a spanner one way drifts slowly the other way."
    ],
    "perspectives": [],
-   "one_view": "Every spacecraft that has changed course in space confirms this, so there is one view to give.",
+   "one_view": "Every spacecraft that has changed course in space confirms this.",
    "art": "A rocket in black space with a large backward arrow on its exhaust gas and an equal forward arrow on the rocket, and no ground or air drawn.",
    "context": "This card explains rockets by recoil and corrects the idea that a rocket pushes against air.",
    "tier": "rec"
@@ -214,7 +214,7 @@
     "A table-tennis ball thrown at a football bounces straight back, and the football barely moves, though the football has gained a little forward momentum."
    ],
    "perspectives": [],
-   "one_view": "The sharing of momentum in collisions is measured and agreed, so there is one view to give.",
+   "one_view": "The sharing of momentum in collisions is measured and agreed.",
    "art": "A carrom board seen from above with a striker hitting a coin off-centre, and arrows showing the coin leaving up-left and the striker leaving up-right.",
    "context": "This card applies conservation of momentum to carrom shots, including shots at an angle.",
    "tier": "opt"
@@ -230,7 +230,7 @@
     "The click you hear when two carrom coins meet is a little kinetic energy leaving as sound."
    ],
    "perspectives": [],
-   "one_view": "This difference between the two quantities is measured in every collision experiment, so there is one view to give.",
+   "one_view": "This difference between the two quantities is measured in every collision experiment.",
    "art": "Two clay balls flying together and sticking in a still lump with small heat marks, beside two steel balls flying together and bouncing apart.",
    "context": "This card shows a collision where momentum is conserved while kinetic energy turns into heat and bending.",
    "tier": "rec"
@@ -302,7 +302,7 @@
     "When you land from the jump, you give the Earth's momentum back, and the two of you are as you were."
    ],
    "perspectives": [],
-   "one_view": "The Earth's recoil is too small to measure, but it follows from a law that has never failed, so there is one view to give.",
+   "one_view": "The Earth's recoil is too small to measure, but it follows from a law that has never failed.",
    "art": "A child in mid-jump with an upward arrow, and the Earth below with a downward arrow so small that a magnifying glass is drawn over it.",
    "context": "This card follows conservation of momentum to a surprising place: every jump and every step moves the Earth.",
    "tier": "opt"
@@ -342,7 +342,7 @@
     "A spinning skater who pulls in her arms turns faster, because her angular momentum has to stay the same."
    ],
    "perspectives": [],
-   "one_view": "These conservation laws are among the most thoroughly tested statements in science, so there is one view to give.",
+   "one_view": "These conservation laws are among the most thoroughly tested statements in science.",
    "art": "Three pairs of 'before' and 'after' boxes with equals signs between them, labelled energy, momentum and electric charge, each showing a different sharing of the same total.",
    "context": "This card widens the idea: momentum is one of several quantities that nature keeps the same.",
    "tier": "rec"
@@ -357,7 +357,7 @@
     "Vast numbers of neutrinos from the Sun pass through your thumbnail every second without touching anything."
    ],
    "perspectives": [],
-   "one_view": "The neutrino has been detected many times since 1956, so there is one view to give.",
+   "one_view": "The neutrino has been detected many times since 1956.",
    "art": "An atom throwing out an electron in one direction, with a dotted arrow in another direction marked 'missing momentum' and a faint particle on it labelled 'neutrino'.",
    "context": "This card tells how trusting a conservation law led to the discovery of the neutrino.",
    "tier": "opt"
@@ -373,7 +373,7 @@
     "Laboratories use tightly focused beams of light to hold and move single living cells without touching them."
    ],
    "perspectives": [],
-   "one_view": "The momentum of light has been measured since about 1900 and is used by spacecraft, so there is one view to give.",
+   "one_view": "The momentum of light has been measured since about 1900 and is used by spacecraft.",
    "art": "A square, shiny sail in space with rays of sunlight striking it and a small arrow showing the sail being pushed away from the Sun.",
    "context": "This card says plainly that 'mass times velocity' is a simplification, because light has momentum and no mass.",
    "tier": "opt"
@@ -411,7 +411,7 @@
     "Energy, momentum and charge have been tested just as sharply since, and have passed every time."
    ],
    "perspectives": [],
-   "one_view": "Wu's result was repeated by other teams within weeks and is not disputed, so there is one view to give.",
+   "one_view": "Wu's result was repeated by other teams within weeks and is not disputed.",
    "art": "A spinning atom throwing electrons mostly upward, beside its mirror image throwing them mostly downward with a cross through it.",
    "context": "This card shows that a conservation law is a claim that can fail a test, and tells how Chien-Shiung Wu showed one that did.",
    "tier": "opt"

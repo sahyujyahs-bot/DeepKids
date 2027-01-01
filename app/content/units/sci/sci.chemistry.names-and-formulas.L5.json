@@ -206,7 +206,7 @@
     "Chlorine becomes chloride, oxygen becomes oxide, sulfur becomes sulfide and nitrogen becomes nitride."
    ],
    "perspectives": [],
-   "one_view": "This is a naming rule that chemists everywhere have agreed to follow, so there is one view of how to apply it.",
+   "one_view": "This is a naming rule that chemists everywhere have agreed to follow.",
    "art": "Two word cards, 'sodium' and 'chlorine', with scissors cutting '-ine' off the second and a new '-ide' card taking its place.",
    "context": "This card gives the first naming rule, for a metal joined to a non-metal.",
    "tier": "req",
@@ -447,7 +447,7 @@
     "An aluminium atom gives away three electrons: Al → Al³⁺ + 3 e⁻."
    ],
    "perspectives": [],
-   "one_view": "That ions exist and carry these charges has been measured in many ways, so chemists hold one view on it. How the idea was fought over comes in a later card.",
+   "one_view": "That ions exist and carry these charges has been measured in many ways. How the idea was fought over comes in a later card.",
    "art": "A sodium atom handing one small electron to a chlorine atom, with a plus sign appearing on the first and a minus sign on the second.",
    "context": "This card explains what an ion is, which the next rules all depend on.",
    "tier": "req",

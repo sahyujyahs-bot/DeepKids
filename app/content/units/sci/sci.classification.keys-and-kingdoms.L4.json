@@ -33,7 +33,7 @@
     "A forest guard in Periyar identifies a footprint as a sloth bear's and not a wild pig's."
    ],
    "perspectives": [],
-   "one_view": "This card only says what the word identify means in science, and scientists use the word in this one way.",
+   "one_view": "Scientists everywhere use the word identify in this same way.",
    "art": "A parakeet on a window grille, and beside the bird an open notebook page with a drawing and the words 'rose-ringed parakeet'.",
    "context": "This card says what identifying is, and how it differs from sorting things into groups.",
    "tier": "req"
@@ -48,7 +48,7 @@
     "A printed key in a field guide is often written as numbered pairs of lines. Each line ends with a name or with the number of the next pair."
    ],
    "perspectives": [],
-   "one_view": "This card describes how the tool is built, and there is no second view about its shape.",
+   "one_view": "Every branching key is built like this, and people who use keys agree on it.",
    "art": "A small upside-down tree drawn on paper: one question at the top, two questions below, and four seeds at the four branch ends.",
    "context": "This card shows what a branching key looks like, using four kitchen seeds.",
    "tier": "req"
@@ -104,7 +104,7 @@
     "A key to city birds may start with: Is the bird a house crow? In many Indian towns that one question settles a large share of sightings."
    ],
    "perspectives": [],
-   "one_view": "The two shapes can be drawn and counted, so there is one view of which is shorter.",
+   "one_view": "The two shapes can be drawn and counted.",
    "art": "Two keys for eight seeds side by side: one wide and three rows deep, one a long staircase seven steps deep.",
    "context": "This card compares a balanced key with a one-at-a-time key, and says when each is useful.",
    "tier": "rec"
@@ -135,7 +135,7 @@
     "When a scientist's specimen fits no branch well, that is sometimes the first sign of a kind nobody has described."
    ],
    "perspectives": [],
-   "one_view": "A key holds only the names its maker put in, so there is one view about this limit.",
+   "one_view": "A key holds only the names its maker put in.",
    "art": "A branching key ending in eight named bowls, with a peanut wrongly placed in the bowl labelled 'chana'.",
    "context": "This card explains why a key gives a wrong name to anything outside the group it was made for.",
    "tier": "req"
@@ -354,7 +354,7 @@
     "Bergey's Manual, first printed in 1923, has been a standard book for identifying bacteria by such tests."
    ],
    "perspectives": [],
-   "one_view": "The tests and their use are standard laboratory practice, and there is no second view about how they work as a key.",
+   "one_view": "The tests and their use are standard laboratory practice.",
    "art": "Two microscope views side by side, one of purple rods and one of pink rods, under a yes-or-no question box.",
    "context": "This card shows that a key can use tests of what a being does, which is how hospital laboratories name bacteria.",
    "tier": "opt"
@@ -369,7 +369,7 @@
     "Plant clinics for farmers use printed keys that start from the damage seen on a leaf and end at a likely cause."
    ],
    "perspectives": [],
-   "one_view": "That these tools share the branching shape is plain to see, so one view is enough here.",
+   "one_view": "That these tools share the branching shape is plain to see.",
    "art": "Three small branching charts in a row labelled 'nurse', 'phone repair' and 'computer', each ending in action boxes.",
    "context": "This card shows where the branching shape of a key is used in medicine, repair and computing.",
    "tier": "opt"

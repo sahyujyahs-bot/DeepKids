@@ -61,7 +61,7 @@
     "The exact number depends on how far you stand and on the make of the thing. A meter or a phone app gives the number for the place where it is held."
    ],
    "perspectives": [],
-   "one_view": "The decibel scale is an agreed standard, so there is one honest view. The numbers for everyday sounds are rough and vary with distance and make.",
+   "one_view": "The decibel scale is an agreed standard. The numbers for everyday sounds are rough and vary with distance and make.",
    "art": "A ladder of sounds from a rustling leaf at the bottom to a firecracker at the top, each rung with its decibel number.",
    "context": "This card says what a decibel number means before the next card shows how decibels add.",
    "tier": "req"
@@ -77,7 +77,7 @@
     "If a classroom of 40 children measures 80 decibels, 20 children talking the same way would measure about 77."
    ],
    "perspectives": [],
-   "one_view": "This is how the decibel scale is defined, so there is only one honest view.",
+   "one_view": "This is how the decibel scale is defined.",
    "art": "One horn labelled 90 dB, two horns labelled 93 dB, ten horns labelled 100 dB, drawn as growing piles of small energy blocks.",
    "context": "This card shows the special arithmetic of decibels, which is needed to read every number later in the lesson.",
    "tier": "rec"
@@ -190,7 +190,7 @@
     "A single very loud bang close to the ear can cause lasting loss in one moment. Doctors call this acoustic trauma."
    ],
    "perspectives": [],
-   "one_view": "The reflex and its timing have been measured many times in clinics, so there is only one honest view.",
+   "one_view": "The reflex and its timing have been measured many times in clinics.",
    "art": "Three tiny ear bones with a small muscle pulling the last one, and a timeline below showing a cracker's bang arriving long before the muscle tightens.",
    "context": "This card describes the ear's built-in protection and shows exactly why it fails against crackers and other bangs.",
    "tier": "req"
@@ -334,7 +334,7 @@
     "A baby cannot move away or say that they are hurt, so the family must carry the baby away from the sound."
    ],
    "perspectives": [],
-   "one_view": "Source, path and time are the three parts of every hearing-protection plan used by health agencies, so there is only one honest view.",
+   "one_view": "Source, path and time are the three parts of every hearing-protection plan used by health agencies.",
    "art": "Three panels: a hand turning a volume knob down, a child walking away from a loudspeaker and putting in earplugs, and a clock with a short slice shaded.",
    "context": "This card gives the three levers that protect hearing, with real numbers for earplugs and cotton wool.",
    "tier": "req"
@@ -349,7 +349,7 @@
     "Earplugs do not make a friend's voice vanish. They make everything softer, so you can still follow talk beside you."
    ],
    "perspectives": [],
-   "one_view": "Health agencies give these numbers as rough guides, and they agree on them, so there is only one honest view.",
+   "one_view": "Health agencies give these numbers as rough guides, and they agree on them.",
    "art": "Three ears side by side: one with a foam plug, one with ear muffs and one with a puff of cotton wool, each with a bar showing how many decibels it cuts.",
    "context": "This card gives real numbers for earplugs, ear muffs and cotton wool, so that a family can choose well.",
    "tier": "opt"

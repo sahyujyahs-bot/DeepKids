@@ -33,7 +33,7 @@
     "A cricket scorer's run chart is a graph of the same family, with overs across and runs up."
    ],
    "perspectives": [],
-   "one_view": "How to draw such a graph is an agreed convention. There is one view.",
+   "one_view": "How to draw such a graph is an agreed convention.",
    "art": "A graph with minutes along the bottom and kilometres up the side, a rising line of joined dots, and a small bus drawn beside the line.",
    "context": "This card shows how to put a journey on paper as a line.",
    "tier": "req"
@@ -49,7 +49,7 @@
     "A flat step in a train's line is a halt at a station."
    ],
    "perspectives": [],
-   "one_view": "That slope means speed follows from how the graph is drawn. There is one view.",
+   "one_view": "That slope means speed follows from how the graph is drawn.",
    "art": "One graph with three lines from the same starting point: a steep line labelled fast, a gentle line labelled slow and a flat line labelled at rest.",
    "context": "This card explains how to read speed from the slant of the line.",
    "tier": "req"
@@ -65,7 +65,7 @@
     "The graph shows how far along the route a mover is. It does not show the bends of the road."
    ],
    "perspectives": [],
-   "one_view": "These readings follow from the way the graph is drawn. There is one view.",
+   "one_view": "These readings follow from the way the graph is drawn.",
    "art": "A graph with one line that climbs, runs flat and comes back down to zero, and a second line from the other side crossing it, with the crossing point circled.",
    "context": "This card shows how a graph gives direction and meeting points.",
    "tier": "req"
@@ -95,7 +95,7 @@
     "A line that crosses below zero means the mover has turned round and is going the other way."
    ],
    "perspectives": [],
-   "one_view": "This is the agreed way to draw and read the graph. There is one view.",
+   "one_view": "This is the agreed way to draw and read the graph.",
    "art": "Two small graphs side by side for the same bus trip: a curved distance-time graph and, beside it, a velocity-time graph made of a rising line, a flat line and a falling line.",
    "context": "This card introduces a second graph, of velocity against time, and shows that its slant is the acceleration.",
    "tier": "req"
@@ -134,7 +134,7 @@
     "A ball rolling down a smooth slope follows the same pattern, more slowly."
    ],
    "perspectives": [],
-   "one_view": "The pattern follows from steady acceleration and is confirmed by measurement, when air slows the falling thing very little. There is one view.",
+   "one_view": "The pattern follows from steady acceleration and is confirmed by measurement, when air slows the falling thing very little.",
    "art": "A vertical string with four nuts at heights marked 1, 4, 9 and 16, and beside it the gaps between them marked 1, 3, 5 and 7.",
    "context": "This card gives the pattern of distances for steady speeding-up, which you hear in the string test.",
    "tier": "req"
@@ -150,7 +150,7 @@
     "A cyclist going at 6 metres per second brakes at 2 metres per second each second. She stops in 3 seconds and covers 9 metres while stopping."
    ],
    "perspectives": [],
-   "one_view": "These rules are arithmetic that follows from the definition of steady acceleration. There is one view.",
+   "one_view": "These rules are arithmetic that follows from the definition of steady acceleration.",
    "art": "A velocity-time graph with a sloping line starting above zero, the height at the end labelled v, the starting height labelled u, and the area under the line shaded in two parts, a rectangle and a triangle.",
    "context": "This card gives the two rules for steady acceleration, in words and in symbols, with worked examples.",
    "tier": "rec"
@@ -166,7 +166,7 @@
     "An arrow 5 long with parts 3 and 4 fits a right-angled triangle, because 3 times 3 plus 4 times 4 equals 5 times 5."
    ],
    "perspectives": [],
-   "one_view": "Splitting arrows into components is mathematics that every branch of physics uses. There is one view.",
+   "one_view": "Splitting arrows into components is mathematics that every branch of physics uses.",
    "art": "A playground seen from above with one slanted arrow from a child, and two dotted arrows, one pointing east and one north, forming a right-angled triangle with it.",
    "context": "This card moves from a line to a flat surface, where velocity needs an arrow and two numbers.",
    "tier": "rec"
@@ -182,7 +182,7 @@
     "On a giant wheel at a fair, a slow turn feels gentle and a fast turn presses you into the seat."
    ],
    "perspectives": [],
-   "one_view": "The rule is derived from geometry and confirmed in every measurement of circular motion. There is one view.",
+   "one_view": "The rule is derived from geometry and confirmed in every measurement of circular motion.",
    "art": "A car on a curved road seen from above, with an arrow along the road for velocity and a second arrow from the car pointing to the centre of the curve.",
    "context": "This card gives the size of the acceleration in a turn and shows why speed matters so much on a bend.",
    "tier": "opt"
@@ -230,7 +230,7 @@
     "Étienne-Jules Marey built a camera shaped like a gun in 1882, to take twelve pictures a second of birds in flight."
    ],
    "perspectives": [],
-   "one_view": "These are recorded results from photographs and measurements. There is one view.",
+   "one_view": "These are recorded results from photographs and measurements.",
    "art": "A strip of six frames showing a galloping horse, with one frame where all four hooves are off the ground and tucked under the body circled.",
    "context": "This card shows how rows of photographs turned fast motion into something that can be measured.",
    "tier": "opt"
