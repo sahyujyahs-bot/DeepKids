@@ -1483,9 +1483,10 @@
      "mins": 5,
      "do": "Put a dot in the middle of the big sheet and tie one end of the thread to the pencil. Somebody holds the thread down on the dot with a finger, so that 3 centimetres are free between the finger and the pencil. Keep the thread tight and draw a circle around the dot. Do the same with 6 centimetres and with 9 centimetres. Then mark the places for electrons with small dots: 2 on the smallest ring, opposite each other, 8 on the middle ring and 8 on the outer ring.",
      "say": "These rings are the first three shells of an atom, and the dot in the middle is the nucleus. Every small dot is a place for one electron. Shell 3 has room for 18, but for these atoms we need only 8 of the places. You'll find out why on one of the cards.",
-     "kid": "Put a dot in the middle of the paper and tie the thread to your pencil. Ask somebody to hold the thread on the dot, with 3 centimetres of thread left to the pencil. Draw a ring around the dot. Then draw a ring with 6 centimetres of thread and one with 9 centimetres. Mark 2 dots on the small ring, 8 on the middle one and 8 on the big one.",
+     "kid": "Put a dot in the middle of the paper and tie the thread to your pencil. Ask somebody to hold the thread on the dot, with 3 centimetres of thread left to the pencil. Draw a ring around the dot. Then draw a ring with 6 centimetres of thread and one with 9 centimetres. Mark 2 dots on the small ring, 8 on the middle one and 8 on the big one. The marks show how many electrons go on each ring. The first shell has room for only 2. The second has room for 8, and for the first 18 atoms the third one also takes 8.",
      "adult": false,
-     "parent": "It doesn't matter if the rings are wobbly. What counts is how many places there are on each."
+     "parent": "It doesn't matter if the rings are wobbly. What counts is how many places there are on each.",
+     "know": "An atom has a tiny middle part called the nucleus, and around it there are electrons. The electrons are in groups called shells, some closer to the nucleus and some further out. You're going to draw this as rings, where the dot is the nucleus, each ring is a shell and each seed will be one electron. In a real atom the shells aren't lines, a drawing just makes the counting easy."
     },
     {
      "id": "s2",
@@ -1503,7 +1504,8 @@
         "Any guess is fine if there's a reason for it."
        ]
       }
-     ]
+     ],
+     "know": "Every atom has its own number of electrons. When two atoms meet, an electron can go over from one atom to the other, and mostly it's the electrons on the outermost ring that do this."
     },
     {
      "id": "s3",
@@ -1532,7 +1534,8 @@
       ],
       "a": 1,
       "why": "Rings 1 and 2 have no free places, so the seed has to start ring 3. If you thought of the middle ring, count its places again. All 8 are taken."
-     }
+     },
+     "know": "Each new atom in this list has one electron more than the one before it, so you can make the next atom just by adding one seed. Electrons take a place close to the nucleus first, and that's why you fill the small ring before the next one."
     },
     {
      "id": "s4",
@@ -1549,7 +1552,8 @@
         "Carbon or silicon, because 4 is just in the middle."
        ]
       }
-     ]
+     ],
+     "know": "An atom with only 1, 2 or 3 electrons on its outermost ring holds them weakly, so they come off easily. An atom with 5, 6 or 7 has free places on that ring, and it pulls electrons in strongly."
     },
     {
      "id": "s5",
@@ -1631,7 +1635,8 @@
      "do": "Cut a strip of paper 32 centimetres long. An A4 page is a little shorter than that, so cut two pieces and tape them together. Draw a line 1 centimetre from the left end and write 360 there. Measure 30 centimetres to the right from it, draw another line and write 660. Mark every centimetre in between. Each centimetre on the strip is 10 nanometres of wavelength.",
      "say": "Every colour of light has its own wavelength, and we measure it in nanometres. This strip is like a ruler for light, with violet on the left and red on the right.",
      "kid": "Make a strip of paper 32 centimetres long. One page is too short for that, so tape two pieces together. Make a line 1 centimetre from the left end and write 360. Measure 30 centimetres from there, make another line and write 660. Mark every centimetre in between. Each centimetre stands for 10 nanometres.",
-     "adult": false
+     "adult": false,
+     "know": "If you put hydrogen gas in a glass tube and send electricity through it, it glows. Pass that light through a prism and you see only a few thin coloured lines. Every colour of light has its own wavelength, which is the length of one wave, and it's so short that we measure it in nanometres (a nanometre is a millionth of a millimetre). Your strip will be a ruler for these wavelengths, and on it you'll mark where the lines are."
     },
     {
      "id": "a1s2",
@@ -1649,7 +1654,8 @@
        ]
       }
      ],
-     "parent": "The four answers are about 656, 486, 434 and 410. On the strip that's about 29.6, 12.6, 7.4 and 5.0 centimetres."
+     "parent": "The four answers are about 656, 486, 434 and 410. On the strip that's about 29.6, 12.6, 7.4 and 5.0 centimetres.",
+     "know": "In 1885 a teacher called Johann Balmer found a rule that gives the wavelength of each line. Choose a whole number, 3 or bigger, and multiply it by itself. That's your first answer. Take away 4 from it, and that's your second answer. Then multiply 364.5 by the first answer and divide by the second. The number 364.5 is one that Balmer found by trying, till the rule fitted the lines he knew."
     },
     {
      "id": "a1s3",
@@ -1726,7 +1732,8 @@
      "do": "Draw two lines on squared paper, one along the bottom and one up the left side. Along the bottom write the 18 symbols in order: H, He, Li, Be, B, C, N, O, F, Ne, Na, Mg, Al, Si, P, S, Cl, Ar. Up the side write 0 to 25, one square for each number. Before you draw a bar, ask which atom will lose its electron most easily and which one will hold it most strongly.",
      "say": "We're going to draw how much energy it takes to pull one electron off each atom, in electron volts. Which atom do you think will let go most easily?",
      "kid": "Draw one line along the bottom and one up the side. Write the atoms along the bottom: H, He, Li, Be, B, C, N, O, F, Ne, Na, Mg, Al, Si, P, S, Cl, Ar. Write 0 to 25 up the side, one square for each. Now guess: who lets go of an electron most easily, and who holds on most strongly?",
-     "adult": false
+     "adult": false,
+     "know": "The electrons of an atom are held by the pull of its middle part, the nucleus. To pull one off you have to put in energy, and some atoms need more of it than others. We measure it in electron volts, which are very tiny amounts of energy. The letters you'll write are the short names of the atoms, like H for hydrogen and Na for sodium. They're in order, and each atom has one electron more than the one before."
     },
     {
      "id": "a2s2",
@@ -1735,14 +1742,15 @@
      "say": "Look at the heights while you're drawing. Where do they go up, and where do they suddenly drop?",
      "kid": "Draw a bar for each atom, this many squares high: H 13.6, He 24.6, Li 5.4, Be 9.3, B 8.3, C 11.3, N 14.5, O 13.6, F 17.4, Ne 21.6, Na 5.1, Mg 7.6, Al 6.0, Si 8.2, P 10.5, S 10.4, Cl 13.0, Ar 15.8. Half a square more or less doesn't matter.",
      "adult": false,
-     "parent": "Helium is the tallest at 24.6. Lithium and sodium are the two shortest."
+     "parent": "Helium is the tallest at 24.6. Lithium and sodium are the two shortest.",
+     "know": "One square stands for one electron volt, so a tall bar means that the atom holds its electron strongly, and a short bar means that the electron comes off easily."
     },
     {
      "id": "a2s3",
      "mins": 8,
      "do": "Colour the bars of helium, neon and argon. Each is the tallest in its row. Then colour the two shortest bars, lithium and sodium, in another colour. Draw an arrow where the bars suddenly drop, and ask what the atoms just after the drop have in common. Then look at the small dips. Boron is lower than beryllium, and oxygen is lower than nitrogen. This has to do with the different orbitals inside a shell, and the shells alone can't explain it.",
      "say": "Which atom comes right after each tall bar? Where is its outer electron?",
-     "kid": "Colour the bars for helium, neon and argon red, and the two shortest ones, lithium and sodium, blue. Draw an arrow at the two biggest drops. What do the atoms right after the drops have in common?",
+     "kid": "Colour the bars for helium, neon and argon red, and the two shortest ones, lithium and sodium, blue. Draw an arrow at the two biggest drops. What do the atoms right after the drops have in common? Here's something that helps. Electrons sit in groups around the nucleus, called shells. Helium, neon and argon have a full outermost group, and the atom after each of them has to start a new one, further out.",
      "adult": false,
      "ask": [
       {
@@ -1801,8 +1809,9 @@
      "mins": 5,
      "do": "Draw 1 box and write 'shell 1' beside it. Below it draw 4 boxes in a row for shell 2, below that 9 boxes for shell 3, and then 16 boxes for shell 4 (two rows of 8 are fine). Each box is one orbital. Two electrons fit in a box, one with spin up and one with spin down, so we draw them as an arrow up and an arrow down. Draw them in the first box.",
      "say": "Every box is one orbital. Two electrons fit in it, one with spin up and one with spin down, and then it's full. So how many electrons fit in shell 1?",
-     "kid": "Draw 1 box for shell 1. Under it draw 4 boxes for shell 2, then 9 for shell 3, and 16 for shell 4. In the first box draw one arrow up and one arrow down. These are its two electrons.",
-     "adult": false
+     "kid": "Draw 1 box for shell 1. Under it draw 4 boxes for shell 2, then 9 for shell 3, and 16 for shell 4. In the first box draw one arrow up and one arrow down. Each arrow is one electron. They point opposite ways because two electrons in the same orbital must differ in one thing, which is called spin and can only be up or down.",
+     "adult": false,
+     "know": "An electron isn't at one fixed spot in an atom. It has a region around the middle where you may find it, and that region is called an orbital. One orbital has room for two electrons and no more. Orbitals come in groups, and a group is called a shell. Shell 1 is the closest to the middle of the atom and has only one orbital, shell 2 has four, shell 3 has nine and shell 4 has sixteen. Here we draw every orbital as a box."
     },
     {
      "id": "a3s2",

@@ -566,11 +566,13 @@ Slowly, the shadow slid away, exactly as it had slid across the bronze mirror in
 - **s2 (5 min)**  
   *Parent does:* 1. Hold the lime between the torch and the football, about 30 centimetres from the football. 2. Move it until its shadow falls on the football. 3. Measure with the ruler how wide the dark spot is.  
   *Parent says:* This is a solar eclipse, because the Moon is between the Sun and the Earth. Look at the Earth. How much of it is inside the Moon's shadow?  
+  *Know this first:* When the Moon comes between the Sun and the Earth, its shadow falls on the Earth. The people inside the dark spot see the Sun covered up, and that's called a solar eclipse.  
   *Child mode:* Hold the lime between the torch and the football, about 30 centimetres from the football. Find the lime's shadow on the football and measure how wide the dark spot is. Is the whole football dark?
   - Ask: If you were a tiny person standing on the football, where would you have to stand to see the torch covered? (good: Inside the dark spot.; Only in the shadow, not on the rest of the ball.)
 - **s3 (5 min)**  
   *Parent does:* 1. Take the lime to the far side of the football, about 30 centimetres behind it. 2. Move it into the football's shadow. 3. Look at how much of the lime is dark.  
   *Parent says:* Now it is a lunar eclipse, because the Earth is between the Sun and the Moon. How much of the Moon is inside the Earth's shadow?  
+  *Know this first:* When the Earth comes between the Sun and the Moon, its shadow falls on the Moon and the Moon goes dark. That's a lunar eclipse.  
   *Child mode:* Take the lime behind the football, about 30 centimetres away, and move it into the football's shadow. How much of the lime goes dark?
   - Check: Which shadow could cover the whole of the other ball? → **The football's shadow covered the whole lime**
 - **s4 (3 min)**  
@@ -644,6 +646,7 @@ Slowly, the shadow slid away, exactly as it had slid across the bronze mirror in
 - **s1 (6 min) · grown-up needed**  
   *Parent does:* 1. Find the date of the next Amavasya on a calendar. 2. Two or three days after it, go to a window or balcony that faces west, just after sunset. 3. Look low in the sky, near where the Sun went down, for a thin crescent. 4. Draw it with the buildings under it, or take a photo, and write the date and the time.  
   *Parent says:* We are going to keep a Moon diary for about two weeks. Tonight the Moon is a thin crescent, close to where the Sun has set. Which side of it is lit?  
+  *Know this first:* On some nights we can't see the Moon at all, and that night is called Amavasya, or new Moon. About two weeks later the Moon is a full circle, and that's Purnima, or full Moon. Start one to three days after Amavasya. Your calendar at home may have both marked.  
   *Child mode:* Just after sunset, go with a grown-up to a window that faces west and look low in the sky for a thin curved Moon. Draw it with the buildings under it, or take a photo. Write the date and the time beside it.
   - Note: A thin crescent sets soon after the Sun, so look within an hour of sunset. In a city the buildings may hide it, and then you can look the next evening, when it will be higher. Try to look at the same time each evening. Seen from India, the thin evening crescent often lies on its back like a boat.
 - **s2 (22 min) · grown-up needed**  
@@ -671,6 +674,7 @@ Slowly, the shadow slid away, exactly as it had slid across the bronze mirror in
 - **s1 (6 min)**  
   *Parent does:* 1. Write one festival on each slip of paper. Use these 12: Diwali, Holi, Karthigai Deepam, Guru Purnima, Buddha Purnima, Eid al-Fitr, Vinayaka Chaturthi, Ugadi, Makar Sankranti, Pongal, Vishu and Christmas. 2. Find each one on the calendar together.  
   *Parent says:* Let's find our festivals on the calendar. Look at the little Moon pictures. Is there a full Moon on that day, a new Moon, or no Moon sign at all?  
+  *Know this first:* Some festivals are fixed by the Moon. Diwali comes at the new Moon, when the Moon can't be seen, and Holi comes around the full Moon. Others go by the Sun, and they come on the same date, or nearly the same, every year.  
   *Child mode:* Find each festival on the calendar, and look for a little Moon sign on its date. Is it a full Moon, a new Moon, or no sign at all?
 - **s2 (8 min)**  
   *Parent does:* 1. Sort the slips into two piles: festivals that go by the Moon, and festivals that go by the Sun. 2. Then look up the same festivals for last year, on the internet or on an old calendar, and compare the dates.  
@@ -691,11 +695,13 @@ Slowly, the shadow slid away, exactly as it had slid across the bronze mirror in
 - **s1 (8 min) · grown-up needed**  
   *Parent does:* 1. Two to four days after Amavasya, go to a window or balcony that faces west, within an hour after sunset. 2. Find the thin crescent Moon low in the west. 3. Look carefully at the dark part of it, with binoculars if you have them.  
   *Parent says:* Look at the dark part of the Moon. Can you make out the whole round Moon, glowing very faintly? Where could that light be coming from?  
+  *Know this first:* Wait for the second to the fourth evening after Amavasya, the night when the Moon can't be seen at all.  
   *Child mode:* Find the thin Moon low in the west after sunset, and look at the dark part of it. Can you see the rest of the round Moon as a faint grey circle? That light came from the Sun, bounced off the Earth and fell on the Moon.
   - Note: The faint glow is earthshine: sunlight that has bounced off the Earth onto the Moon and back to our eyes. Leonardo da Vinci explained it about 500 years ago. It is easiest to see on a thin crescent in a sky that is getting dark. In a city the haze and the lights often hide it, so it is quite normal not to see it. Binoculars help a great deal, and you can try again next month.
 - **s2 (7 min) · grown-up needed**  
   *Parent does:* 1. Two to five days after Purnima, go out in the morning, between sunrise and about 9 o'clock. 2. Stand where a wall or a tree hides the Sun. 3. Look in the western half of the sky for the pale Moon.  
   *Parent says:* Does the Moon come out only at night? Let's look this morning, on the side of the sky away from the Sun.  
+  *Know this first:* Purnima is the night of the full Moon. After that the Moon rises later every night, so it's still up in the morning.  
   *Child mode:* On a morning two to five days after Purnima, go out with a grown-up and stand where a wall or a tree hides the Sun. Look at the western sky, on the side away from the Sun. Can you find the Moon there, pale and white?
   - Note: On Purnima the Earth is between the Sun and the Moon, so the lit half of the Earth faces away from the Moon. From the Moon you would see a dark Earth. The Earth's shape as seen from the Moon is always the opposite of the Moon's shape as seen from here.
   - Check: Why can you see the Moon in the daytime? → **The Moon is still up in the sky, and it is bright enough to see against the blue**
@@ -706,7 +712,7 @@ Slowly, the shadow slid away, exactly as it had slid across the bronze mirror in
 - **s1 (3 min)**  
   *Parent does:* Choose who is who. One player is the young Earth, glowing hot. One is Theia, a planet about the size of Mars. If there are more players, they are lumps of hot rock. With only two players, a dupatta and some cushions or balls are the hot rock.  
   *Parent says:* About four and a half billion years ago the Earth was young and hot, and there was no Moon in its sky. Another planet, called Theia, was coming straight towards it.  
-  *Child mode:* Choose who you are: the young Earth, or the planet Theia, which is about as big as Mars. Anyone else is a lump of hot rock. There is no Moon in the sky yet!
+  *Child mode:* Choose who you are: the young Earth, or the planet Theia. Most scientists think that a planet about as big as Mars once crashed into the Earth, and they call that planet Theia. Nobody can visit it now, because it broke up in the crash. Anyone else is a lump of hot rock. There is no Moon in the sky yet!
 - **s2 (7 min)**  
   *Parent does:* 1. Theia moves slowly towards the Earth and pretends to hit it on one side, not in the middle. 2. The Earth spins round. 3. The hot rock swirls round the Earth in a ring: the rock players walk round holding the dupatta, or, with two players, the dupatta is laid in a ring on the floor round the Earth. 4. Slowly the rock gathers into one Moon: the rock players huddle together and walk round the Earth, or, with two players, the cushions or balls are pushed into one lump and put beside the Earth.  
   *Parent says:* Theia hits the Earth on its side. Hot rock splashes out and swirls round the Earth in a ring. Now, slowly, the lumps come together. What have they made?  

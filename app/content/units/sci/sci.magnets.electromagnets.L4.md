@@ -572,12 +572,14 @@ High in the cabin, Mumtaz akka pressed the switch, and the iron fell like rain.
 - **s1 (4 min)**  
   *Parent does:* Show your child the nail, the wire and the battery, and say that they are going to make a magnet out of them. Ask for a guess about 20, 40 and 60 turns and about a coil with no nail, and write it down with the reason. Say that the wire and the battery can get hot, so you will be next to them for every test.  
   *Parent says:* Can a nail with wire wound around it become a magnet? Will more turns lift more pins? What will happen with no nail inside? Why do you think so?  
+  *Know this first:* If you wind wire around a nail and join the wire to a battery, electricity goes through the wire, and the nail becomes a magnet. A magnet that works like this is called an electromagnet. Each time the wire goes around the nail once, that's one turn.  
   *Child mode:* Look at the nail, the wire and the battery. Guess how many pins the nail will lift with 20 turns of wire, with 40 and with 60, and how many a coil with no nail will lift. Write your guesses and your reason.
   - Ask: Do you think more turns will lift more pins, fewer, or the same? (good: More, because each turn adds to the pull.; Any guess that comes with a reason.)
   - Note: Don't correct the guess, because the test itself will show whether it was right.
 - **s2 (6 min) · grown-up needed**  
   *Parent does:* A grown-up scrapes the coat off the last 2 centimetres of each end of the wire with sandpaper, till the bare metal shines. If the wire has a plastic coat, a grown-up can strip it with scissors. Check that both ends are bare, and keep the wire away from any wall socket.  
   *Parent says:* The wire has a coat on it. Why do you think the coat has to come off at the two ends? And what would happen in the coil if the coat were missing in the middle of the wire?  
+  *Know this first:* This wire has a thin coat that doesn't let electricity through, so that it can't jump from one turn to the next. At the two ends the coat must come off, or the battery can't push any electricity into the wire.  
   *Child mode:* Ask a grown-up to scrape the coat off the last 2 centimetres of each end of the wire. Look at both ends and check that you can see shiny metal.
   - Note: Bare metal has to touch the battery, or no current can go. The coat on the rest of the wire stops the current from crossing straight from one turn to the next where they touch.
 - **s3 (5 min)**  
@@ -627,6 +629,7 @@ High in the cabin, Mumtaz akka pressed the switch, and the iron fell like rain.
 - **e2s1 (3 min)**  
   *Parent does:* Show your child the compass and ask which end of its needle is painted. Say that the coil will be joined to the battery for 5 seconds at a time. Ask for a guess and write it down.  
   *Parent says:* A compass needle is a small magnet. What do you think it will do near the tip of the nail when the current is on? And what will it do after the two wires on the battery are swapped?  
+  *Know this first:* Every magnet has two ends that behave differently, and we call them its north pole and its south pole. A north pole pulls a south pole, and two poles of the same kind push each other away. The needle of a compass is a magnet too, so it can show us which pole is at the tip of the nail.  
   *Child mode:* Look at the compass and find the painted end of its needle. Guess what the needle will do near the nail when the current is on, and what it will do after the two wires are swapped on the battery. Write your guess.
   - Note: Don't correct the guess.
 - **e2s2 (5 min)**  
@@ -660,11 +663,13 @@ High in the cabin, Mumtaz akka pressed the switch, and the iron fell like rain.
 - **a1s1 (5 min) · grown-up needed**  
   *Parent does:* A grown-up holds the needle. Touch the plain needle to the pins and see whether it lifts any. Bring the compass near it and see whether the compass needle moves.  
   *Parent says:* A sewing needle is made of steel. Do you think it is a magnet? How could we find out?  
+  *Know this first:* You're going to turn a needle into a magnet. First let's see what the needle does before that.  
   *Child mode:* Ask a grown-up to hold the needle. Touch it to the pins and count how many it lifts. Write down the number.
   - Note: A plain needle should lift no pins. If it lifts one, it may have a little magnetism already. That is fine, write it down.
 - **a1s2 (8 min) · grown-up needed**  
   *Parent does:* Lay the needle flat on the table. Put one end of the magnet on the needle at its eye and slide it slowly along to the point. Lift the magnet up and away, carry it back through the air in a wide curve, and put it down at the eye again. Slide it the same way about 40 times. Never slide it back along the needle.  
   *Parent says:* Why do you think we lift the magnet away and carry it back through the air? What would happen if we slid it back along the needle?  
+  *Know this first:* The needle is made of steel, and steel is full of very tiny magnets that point every way, so they cancel each other. When you slide a magnet along the needle, always the same way, more and more of them turn to point the same way, and then they pull together.  
   *Child mode:* Lay the needle flat. Put one end of the magnet on the needle at its eye (the end with the hole) and slide it slowly to the point. Lift the magnet up, carry it back through the air and put it down at the eye again. Do this 40 times, always the same way. Never slide it back along the needle.
   - Note: Sliding back along the needle undoes part of each stroke. If the needle lifts nothing afterwards, stroke it 20 more times or use a stronger magnet. A fridge magnet or a weak toy magnet often can't make a needle into a magnet. Use a large bar magnet or the ring magnet from an old loudspeaker. Never use the small, very strong magnet balls or beads sold as toys. With a weak magnet, stroke 100 times and test with the compass, which shows even a weak pull. If nothing works, leave this activity and use the nail magnet.
 - **a1s3 (6 min) · grown-up needed**  
@@ -676,6 +681,7 @@ High in the cabin, Mumtaz akka pressed the switch, and the iron fell like rain.
 - **a1s4 (6 min)**  
   *Parent does:* Float a small piece of leaf or foam in a bowl of water and lay the needle on it. Keep steel things and magnets away from the bowl. Wait a minute and see which way the needle turns. Check with the compass.  
   *Parent says:* What do you think the needle will do on the water? Which way will it lie?  
+  *Know this first:* The Earth is a big magnet too. A magnet that can turn freely turns till it lies north and south, and a magnet like that is called a compass.  
   *Child mode:* Float a small piece of leaf in a bowl of water and lay the needle on it. Keep the magnet and anything made of steel away from the bowl. Wait one minute and see which way the needle lies. Check it with the compass.
   - Ask: Which way did the floating needle lie? (good: North and south, like a compass needle.; Any answer that matches what you saw. Check it with the compass.)
   - Note: The needle should turn slowly till it lies north and south. If it doesn't, stir the water gently and move the bowl away from anything made of steel. Afterwards dry the needle and put it away safely.
@@ -697,6 +703,7 @@ High in the cabin, Mumtaz akka pressed the switch, and the iron fell like rain.
 - **a2s3 (6 min)**  
   *Parent does:* Look at the table together. The things that pulled the clip have permanent magnets. Then ask which other things at home have a motor or a bell inside, like a ceiling fan, a mixer, a washing machine, a pump or a doorbell. Say that these have electromagnets inside, which can't be tested with a clip.  
   *Parent says:* The things that pulled the clip hold with no wire going to them. What about a ceiling fan? It has coils inside. When are those coils magnets?  
+  *Know this first:* There are two kinds of magnets in a home. A permanent magnet is a magnet all the time and needs no electricity. An electromagnet is a coil of wire, and it's a magnet only while electricity goes through the wire. Motors and bells have electromagnets inside.  
   *Child mode:* Look at your list. Write 'permanent magnet' next to every thing that pulled the clip. Then add the things at home that have a motor or a bell inside, like a fan, a mixer and a doorbell, and write 'electromagnet' next to them.
   - Ask: Which things at home have electromagnets? (good: A ceiling fan, a mixer, a washing machine, a pump and a doorbell.; Anything with a motor or a bell.)
   - Note: A ceiling fan, a mixer and a pump each have a motor with coils of wire, and the coils are electromagnets while the current is on. Don't take any of them apart.
@@ -707,6 +714,7 @@ High in the cabin, Mumtaz akka pressed the switch, and the iron fell like rain.
 - **a3s1 (4 min) · grown-up needed**  
   *Parent does:* Lay the compass flat on a table, away from steel things and magnets. Wait for the needle to settle and note which way it points. Say that the Earth's own magnetic field is holding it there. Ask your child to guess what a wire with a current in it will do to the needle.  
   *Parent says:* The compass needle is a small magnet. If a wire with a current in it acts like a magnet too, what will the needle do? And what will it do when the current stops?  
+  *Know this first:* The needle of a compass is a small magnet that can turn, and it points north and south. If something else pushes it aside, there must be another magnet near it. And when you join a wire to a battery, electricity flows through the wire, and we call that a current.  
   *Child mode:* Put the compass flat on the table, away from scissors, pins and anything else made of steel. Wait till the needle stops moving. Guess what the needle will do when a wire lying over it has a current in it, and write your guess.
   - Note: Keep steel things, like scissors, pins and a steel table, away from the compass.
 - **a3s2 (5 min) · grown-up needed**  
@@ -737,6 +745,7 @@ High in the cabin, Mumtaz akka pressed the switch, and the iron fell like rain.
 - **a4s1 (4 min) · grown-up needed**  
   *Parent does:* Lay the magnet on a tray and cover it with a sheet of thin paper. Ask your child to guess what iron filings will do when they are sprinkled on the paper. If you have no filings, a grown-up cuts a small pinch of steel wool into tiny bits with scissors.  
   *Parent says:* The magnet is under the paper. What do you think the filings will do? Where do you think most of them will collect?  
+  *Know this first:* A magnet can pull a pin without touching it. The space around a magnet where you can notice its pull is called its magnetic field. We can't see it, but iron filings can show us where it goes.  
   *Child mode:* Put the magnet on a tray and lay a sheet of thin paper over it. Guess what the iron filings will do when you sprinkle them on the paper, and where most of them will collect.
   - Note: Work over a tray so that the filings don't spread. Keep them away from eyes and mouths.
 - **a4s2 (7 min)**  

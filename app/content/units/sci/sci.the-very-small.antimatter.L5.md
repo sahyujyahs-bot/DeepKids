@@ -364,6 +364,7 @@ Meenakshi held the steel plate beside the wall. In the plate, a left-turning sna
 - **e1s1 (4 min)**  
   *Parent does:* Sort the beans into two heaps by colour. Count out 40 of each and keep the rest aside. Draw the results table on a sheet. Every time you take beans out, take one dark bean and one pale bean together. Never take two of the same colour.  
   *Parent says:* Each pair of beans is a twin pair: a particle and its twin. They leave together. What do you think will be left at the end?  
+  *Know this first:* Everything you can touch is matter, and it's made of tiny particles. Each kind of particle has a twin, which is like it in nearly everything but has the opposite electric charge. These twins are called antimatter. When a particle meets its twin, both of them vanish and light comes out. When the universe was very young there were huge numbers of both, and they met and vanished in pairs. Here the black beans are the particles and the white beans are the twins.  
   *Child mode:* Sort the beans by colour. Draw the table. Every time, take out one of each colour together.
   - Note: No colour is special. Pick one colour to call black and one white. If you have no beans, tear paper into small squares and colour half of them with a pen.
 - **e1s2 (5 min)**  
@@ -407,12 +408,13 @@ Meenakshi held the steel plate beside the wall. In the plate, a left-turning sna
 - **a1s2 (10 min)**  
   *Parent does:* Check each drawing in the mirror. Then try your right hand, a clock face with numbers, a leaf and a shell if you have one. Say whether the reflection looks the same or different. Write each in the right list.  
   *Parent says:* Is the mirror kolam the same as the real one? Does the mirror spiral turn the same way? Which is different?  
-  *Child mode:* Check each thing in the mirror. Write it in the list of same or different.
+  *Child mode:* Check each thing in the mirror. Write it in the list of same or different. When something looks the same in a mirror, we say that it has mirror symmetry. For a long time physicists were sure that the forces of nature would look the same in a mirror too. Then in 1957 Chien-Shiung Wu tested one of them, called the weak force, and it didn't.
   - Ask: What makes a thing look different in a mirror? (good: It turns one way, such as a spiral or a hand, and the mirror turns it the other way.; It has a handedness, a left and a right.)
   - Note: A symmetric shape such as the letter A or a simple kolam looks the same. A spiral shell, the letter R, a hand and a clock face look different, because they turn one way.
 - **a1s3 (5 min)**  
   *Parent does:* Talk about nature itself. Before 1956, nobody had tested whether one of nature's forces behaves the same in a mirror. Wu tested it and found that it does not.  
   *Parent says:* Everyone believed nature has no favourite hand. Can you think of a rule that seems too obvious to test?  
+  *Know this first:* People had been sure about the mirror, and nobody had checked until Wu did.  
   *Child mode:* Think of one thing you are sure of that nobody has checked. How could you check it?
   - Note: Wu's experiment used atoms of cobalt cooled close to the lowest possible temperature. The result is a measured fact. This activity only shows what 'a different look in a mirror' means.
   - Think: What would it mean if nature had a slight lean to one side?
@@ -421,6 +423,7 @@ Meenakshi held the steel plate beside the wall. In the plate, a left-turning sna
 - **a2s1 (6 min)**  
   *Parent does:* Write on the slips: 'up quark, plus two-thirds' on 2 slips, 'down quark, minus one-third' on 4 slips, 'anti-up, minus two-thirds' on 2 slips and 'anti-down, plus one-third' on 4 slips. That is 12 slips in all.  
   *Parent says:* A quark is a very small particle. Protons and neutrons are built from three quarks each. Which will you build first?  
+  *Know this first:* The middle of every atom is made of protons and neutrons, and each of these is made of three smaller particles called quarks. Two kinds are in there, called up and down. Quarks have electric charge, which can be plus or minus. An up quark has plus two-thirds and a down quark has minus one-third. Each of them also has a twin with the opposite charge, so an anti-up has minus two-thirds and an anti-down has plus one-third.  
   *Child mode:* Write 12 slips: 2 up, 4 down, 2 anti-up and 4 anti-down. Write the charge on each.
   - Note: Quarks are never found alone. The charges of up and down are fractions, which is why the slips have fractions.
 - **a2s2 (8 min)**  
@@ -432,6 +435,7 @@ Meenakshi held the steel plate beside the wall. In the plate, a left-turning sna
 - **a2s3 (6 min)**  
   *Parent does:* Now flip every slip. Build the antiproton from two anti-up quarks and one anti-down quark, and the antineutron from one anti-up and two anti-down. Add up each.  
   *Parent says:* What do you expect the antiproton and antineutron to add up to? Why has the antineutron a twin if its charge is zero?  
+  *Know this first:* The twin of a proton is called an antiproton, and the twin of a neutron is an antineutron. To build a twin, take the twin of every quark in it.  
   *Child mode:* Build the antiproton and the antineutron. Add the charges. Write what you notice.
   - Note: Antiproton: −2/3 − 2/3 + 1/3 = −1. Antineutron: −2/3 + 1/3 + 1/3 = 0. The antineutron is not the neutron, because each quark inside is flipped.
   - Think: The neutron has zero charge, yet its twin is different from it. What is flipped inside it?
@@ -440,11 +444,13 @@ Meenakshi held the steel plate beside the wall. In the plate, a left-turning sna
 - **a3s1 (6 min)**  
   *Parent does:* Trace a plate to draw a big circle on the paper. Put 12 marks round it, evenly spaced, in the same places as the numbers on a clock. Write the numbers 1 to 12 outside the marks. Explain that each pair of clicks comes from two detectors at the two ends of a straight line, and the busy spot is somewhere on that line.  
   *Parent says:* In a PET scan, a positron meets an electron and two gamma rays fly out in opposite directions. Two detectors click together. Where could the spot be?  
+  *Know this first:* A PET scan is a test in a hospital that shows which cells in the body are working hardest. The person gets a little sugar that gives off positrons, and busy cells take in more of it. A positron is the twin of an electron. As soon as it meets an electron in the body, both vanish, and two rays fly out in opposite directions. A ring of detectors around the person notices both rays at the same moment. Your ring will be that ring, and each number is one detector.  
   *Child mode:* Draw a ring with 12 marks like a clock. Write 1 to 12 outside it.
   - Note: Spacing the marks by eye is fine, because small errors only move the crossing a little.
 - **a3s2 (8 min)**  
   *Parent does:* The detectors clicked in four pairs: 12 and 4, then 1 and 6, then 2 and 9, then 3 and 11. For each pair, draw a straight line from one mark to the other, with a ruler. Look at where the lines cross.  
   *Parent says:* Draw a line for each pair. What do the lines do near one spot?  
+  *Know this first:* Each pair of numbers is two detectors that noticed a ray at the same moment. The two rays flew apart in a straight line, so they started somewhere on the line between the two numbers.  
   *Child mode:* Draw a line for 12 and 4, for 1 and 6, for 2 and 9, and for 3 and 11. Look where they cross.
   - Ask: Why is the busy spot at the crossing and not at the middle of one line? (good: Each line only tells us the spot is somewhere along it, and the spot lies on every line, so it is where they cross.; One line is not enough, and four lines cross at one place.)
   - Note: The four lines cross at one point, closer to the 1 and 2 side than to the centre. Hand-drawn lines may miss by a few millimetres, so treat a small triangle as the crossing.

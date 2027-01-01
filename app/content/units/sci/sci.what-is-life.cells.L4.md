@@ -489,6 +489,7 @@ That evening Anjana took the seedling out of the salty tumbler and put her in pl
 - **s1 (5 min)**  
   *Parent does:* Show the three cups and say what will go into each. Ask your child to guess which strip will be the stiffest and which the floppiest, and why. Write down the guess and the reason.  
   *Parent says:* One cup will have plain water, one a little salt and one a lot of salt. We'll leave potato strips in them for 40 minutes. What do you think will happen?  
+  *Know this first:* A potato is made of crores of very tiny living pieces, called cells. Each cell has a thin skin around her and a lot of water inside, and water can go through that skin both ways. When the cells are full of water the potato is stiff.  
   *Child mode:* There'll be three cups. A has plain water, B has a little salt in it, and C has a lot. We'll leave potato strips in them for 40 minutes. Which strip do you think will be the floppiest at the end? Write down your guess and your reason.
   - Ask: Why do you think that one will be the floppiest? (good: Salt takes something out of the potato.; Salt makes things dry.; The salt does something to the water inside.)
   - Note: Don't say if the guess is right or not. Any guess with a reason is good. Write it at the top of the results table.
@@ -529,6 +530,7 @@ That evening Anjana took the seedling out of the salty tumbler and put her in pl
 - **s1 (10 min) · grown-up needed**  
   *Parent does:* Put the egg in the jar and cover it completely with vinegar. Ask what might happen to the shell, and watch the bubbles for a few minutes. Cover the jar loosely.  
   *Parent says:* What do you think the vinegar will do to the shell? And if the shell goes, what will keep the egg together?  
+  *Know this first:* Inside the hard shell of an egg there's a thin skin, all the way round. Water can pass through it, and bigger things can't. The skin around a cell works in a similar way, but a cell is far too small to hold, so we'll use an egg.  
   *Child mode:* Guess what the vinegar will do to the shell. Then put the egg carefully in the jar, pour in vinegar till the egg is covered, and watch it for a few minutes. What can you see on the shell?
   - Ask: What can you see on the shell? (good: Bubbles.; Tiny bubbles all over it.; It's fizzing.)
   - Note: Vinegar is an acid, and the shell is made of a kind of chalk (calcium carbonate). The acid breaks it up, and carbon dioxide gas comes out as bubbles. Keep the jar out of the sun. If your kitchen is very hot, keep it in the fridge, and then the shell may need 3 days. With 2 to 4 children, give each pair an egg, or take turns to measure.
@@ -566,11 +568,13 @@ That evening Anjana took the seedling out of the salty tumbler and put her in pl
 - **s1 (5 min)**  
   *Parent does:* Leave the bunch of herbs on the counter overnight, out of the fridge and out of the sun.  
   *Parent says:* Let's leave this out tonight. How do you think it'll look tomorrow morning?  
+  *Know this first:* A plant is made of crores of tiny living pieces called cells, far too small to see. Each cell is like a little bag with water inside. When the cells are full they press on each other and the stem stands up, and when they lose water it goes limp.  
   *Child mode:* Put the bunch on the counter and leave it there till tomorrow. How do you think it will look in the morning? And what could you do then to make it stand up again?
   - Note: In a warm kitchen coriander goes limp in a few hours. If it's still firm in the morning, just leave it for longer.
 - **s2 (25 min) · grown-up needed**  
   *Parent does:* Stir 2 level teaspoons of salt into 200 millilitres of water. A grown-up cuts 1 centimetre off the end of every stem. Divide the bunch into two halves. Stand one half in 200 millilitres of plain water and the other in the salty water, and label them. Measure how high the tallest stem comes above the rim at the start, after 30 minutes and after 60 minutes. Look at them after 15 minutes too, and take photos.  
   *Parent says:* Both halves have the same amount of water now, and one of them is salty. Which one do you think will stand up?  
+  *Know this first:* The skin of a cell lets water through both ways, in and out. Salt can't get through so easily. We'll see what salty water does to the cells.  
   *Child mode:* Stir 2 level teaspoons of salt into one tumbler of water, and keep the other one plain. When your grown-up has cut the ends off the stems, stand half the bunch in each. Measure how high the tallest stem comes above the rim. Then look at both again after 15, 30 and 60 minutes. Which half is standing up?
   - Ask: How are the two halves different now? (good: One is standing up.; One is still floppy.; The leaves in plain water feel firm.)
   - Note: In plain water the herb usually stands up in 30 to 90 minutes, and in salty water it stays limp or gets worse. Cold water works faster, and it also helps if some of the leaves are in the water. If you see no change in either, leave both for two hours. With 2 to 4 children, make four small bunches and let each child watch one. Why it happens: water goes up the cut stems to the leaf cells. In plain water the vacuoles fill, press on the walls, and the leaf goes firm. When it's very salty outside, more water goes out of the cells than comes in, so they can't fill. For the think question: plain water keeps the cells full, so the vegetables stay crisp. Salty water would make them lose water and go limp.
@@ -583,6 +587,7 @@ That evening Anjana took the seedling out of the salty tumbler and put her in pl
 - **s1 (5 min)**  
   *Parent does:* Show the two cubes. Ask which will melt first, a whole cube or the same amount of ice crushed up, and why. Write down the guess and the reason.  
   *Parent says:* These two are the same size. If we crush one of them, will it melt faster or slower than the other, or just the same?  
+  *Know this first:* Your body is made of very tiny pieces called cells, and everything a cell needs has to come in through her skin. So it matters how much outside she has for what's inside. We can't try that on a cell, but we can try it on ice, because ice also takes in warmth only from the outside.  
   *Child mode:* Here are two ice cubes of the same size. One stays whole and one gets crushed into little pieces. Which one will be all water first? Write down your guess and why you think so.
   - Ask: Why do you think that one will melt first? (good: More of the ice touches the air.; The little pieces are thin.; There's more outside where it can get warm.)
 - **s2 (5 min) · grown-up needed**  
@@ -604,13 +609,14 @@ That evening Anjana took the seedling out of the salty tumbler and put her in pl
 - **s1 (10 min)**  
   *Parent does:* Put everything on the table. Say the parts of a cell: the skin (membrane), the jelly (cytoplasm), the nucleus, the mitochondria, and for the plant cell also the stiff wall, the green chloroplasts and the big bag of water (vacuole). Let your child choose a kitchen thing for each part.  
   *Parent says:* What could be the jelly? And what would you take for the nucleus, or for the stiff wall?  
+  *Know this first:* Every living being is made of cells, which are tiny living pieces. A cell has a thin skin called the membrane, and inside it there's a watery jelly. In the jelly is the nucleus, a round bag that holds the cell's instructions, and there are mitochondria, which get energy out of food. A plant cell has three more things: a stiff wall outside the skin, green chloroplasts that make sugar with sunlight, and a big bag of water called the vacuole.  
   *Child mode:* Look at all the things on the table and choose one for each part of a cell. What could be the jelly? What's green and small, like a chloroplast? What's stiff enough for a wall? Say why you chose each one.
   - Ask: Which part of a cell could the box be? (good: The cell wall.; The stiff thing that only plants have.)
   - Note: There's no single right choice. Show them the list in the picture only if they get stuck.
 - **s2 (20 min)**  
   *Parent does:* Build the animal cell first. Spoon curd into a zip bag, put in a dough ball for the nucleus and a few rajma beans for the mitochondria, and close the bag. For the plant cell, line the box with the thin plastic sheet, which is her skin, and the box is her wall. Put in curd, a dough ball, rajma, green peas for chloroplasts, and the closed bag of water. Push the bag of water up against the wall, because that's what a full vacuole does.  
   *Parent says:* Which one shall we build first? What does the plant cell need that this one doesn't?  
-  *Child mode:* For the animal cell, put curd in a zip bag, add a dough ball and a few rajma beans, and close it well. For the plant cell, put the plastic sheet in the box first. Then put in curd, a dough ball, rajma, green peas and the bag of water, and push the bag of water against the side of the box.
+  *Child mode:* For the animal cell, put curd in a zip bag, add a dough ball and a few rajma beans, and close it well. The bag is the skin, the curd is the jelly, the dough ball is the nucleus and the rajma beans are mitochondria. For the plant cell, put the plastic sheet in the box first. Then put in curd, a dough ball, rajma, green peas and the bag of water, and push the bag of water against the side of the box.
   - Note: If you have no zip bag, a katori with cling film over it will do. In the animal cell you can add a very small bag of water, since some animal cells have small vacuoles. With 2 to 4 children, let each pair build one cell. Wash hands before and after, and throw the food away at the end.
   - Check: What does your plant cell have that your animal cell doesn't? → **The box, the green peas and the big bag of water**
 - **s3 (10 min)**  
@@ -628,6 +634,7 @@ That evening Anjana took the seedling out of the salty tumbler and put her in pl
 - **s1 (8 min)**  
   *Parent does:* Measure the longest side of 3 dry raisins and write the numbers. Stir 2 level teaspoons of salt into 100 millilitres of water. Pour the salty water into one cup and 100 millilitres of plain water into the other. Put 6 raisins in each, and label the cups. Guess how they'll look tomorrow.  
   *Parent says:* A raisin was a fat, round grape once. Do you think we could get the water back in? Would it matter if the water is salty?  
+  *Know this first:* A raisin is a dried grape, and a grape is made of tiny pieces called cells. Each of them has a thin skin, and water can pass through it. When the grape was dried, most of the water went out.  
   *Child mode:* Measure how long 3 raisins are and write it down. Pour plain water into one cup, and very salty water into the other. Put 6 raisins in each cup and leave them till tomorrow morning. How do you think each lot will look?
   - Ask: Which raisins do you think will change more, and why? (good: The ones in plain water, because they're dry inside.; They'll soak up water.; The salty ones, because salt is strong.)
   - Note: Use raisins from the same packet and the same amount of water in both cups. They need 8 to 12 hours. With 2 to 4 children, each can have their own two cups.

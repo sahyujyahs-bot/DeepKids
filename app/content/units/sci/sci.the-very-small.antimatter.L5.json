@@ -1176,7 +1176,8 @@
      "say": "Each pair of beans is a twin pair: a particle and its twin. They leave together. What do you think will be left at the end?",
      "kid": "Sort the beans by colour. Draw the table. Every time, take out one of each colour together.",
      "adult": false,
-     "parent": "No colour is special. Pick one colour to call black and one white. If you have no beans, tear paper into small squares and colour half of them with a pen."
+     "parent": "No colour is special. Pick one colour to call black and one white. If you have no beans, tear paper into small squares and colour half of them with a pen.",
+     "know": "Everything you can touch is matter, and it's made of tiny particles. Each kind of particle has a twin, which is like it in nearly everything but has the opposite electric charge. These twins are called antimatter. When a particle meets its twin, both of them vanish and light comes out. When the universe was very young there were huge numbers of both, and they met and vanished in pairs. Here the black beans are the particles and the white beans are the twins."
     },
     {
      "id": "e1s2",
@@ -1319,7 +1320,7 @@
      "mins": 10,
      "do": "Check each drawing in the mirror. Then try your right hand, a clock face with numbers, a leaf and a shell if you have one. Say whether the reflection looks the same or different. Write each in the right list.",
      "say": "Is the mirror kolam the same as the real one? Does the mirror spiral turn the same way? Which is different?",
-     "kid": "Check each thing in the mirror. Write it in the list of same or different.",
+     "kid": "Check each thing in the mirror. Write it in the list of same or different. When something looks the same in a mirror, we say that it has mirror symmetry. For a long time physicists were sure that the forces of nature would look the same in a mirror too. Then in 1957 Chien-Shiung Wu tested one of them, called the weak force, and it didn't.",
      "adult": false,
      "ask": [
       {
@@ -1340,7 +1341,8 @@
      "kid": "Think of one thing you are sure of that nobody has checked. How could you check it?",
      "adult": false,
      "parent": "Wu's experiment used atoms of cobalt cooled close to the lowest possible temperature. The result is a measured fact. This activity only shows what 'a different look in a mirror' means.",
-     "think": "What would it mean if nature had a slight lean to one side?"
+     "think": "What would it mean if nature had a slight lean to one side?",
+     "know": "People had been sure about the mirror, and nobody had checked until Wu did."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The mirror test: which things look the same in a mirror?\": shiny steel plate or a small mirror, paper and a pencil, kolam or rangoli drawn on paper, clock face. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
@@ -1396,7 +1398,8 @@
      "say": "A quark is a very small particle. Protons and neutrons are built from three quarks each. Which will you build first?",
      "kid": "Write 12 slips: 2 up, 4 down, 2 anti-up and 4 anti-down. Write the charge on each.",
      "adult": false,
-     "parent": "Quarks are never found alone. The charges of up and down are fractions, which is why the slips have fractions."
+     "parent": "Quarks are never found alone. The charges of up and down are fractions, which is why the slips have fractions.",
+     "know": "The middle of every atom is made of protons and neutrons, and each of these is made of three smaller particles called quarks. Two kinds are in there, called up and down. Quarks have electric charge, which can be plus or minus. An up quark has plus two-thirds and a down quark has minus one-third. Each of them also has a twin with the opposite charge, so an anti-up has minus two-thirds and an anti-down has plus one-third."
     },
     {
      "id": "a2s2",
@@ -1424,7 +1427,8 @@
      "kid": "Build the antiproton and the antineutron. Add the charges. Write what you notice.",
      "adult": false,
      "parent": "Antiproton: −2/3 − 2/3 + 1/3 = −1. Antineutron: −2/3 + 1/3 + 1/3 = 0. The antineutron is not the neutron, because each quark inside is flipped.",
-     "think": "The neutron has zero charge, yet its twin is different from it. What is flipped inside it?"
+     "think": "The neutron has zero charge, yet its twin is different from it. What is flipped inside it?",
+     "know": "The twin of a proton is called an antiproton, and the twin of a neutron is an antineutron. To build a twin, take the twin of every quark in it."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Build a proton, a neutron and their twins from quark cards\": 12 paper slips, pencil, sheet of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
@@ -1484,7 +1488,8 @@
      "say": "In a PET scan, a positron meets an electron and two gamma rays fly out in opposite directions. Two detectors click together. Where could the spot be?",
      "kid": "Draw a ring with 12 marks like a clock. Write 1 to 12 outside it.",
      "adult": false,
-     "parent": "Spacing the marks by eye is fine, because small errors only move the crossing a little."
+     "parent": "Spacing the marks by eye is fine, because small errors only move the crossing a little.",
+     "know": "A PET scan is a test in a hospital that shows which cells in the body are working hardest. The person gets a little sugar that gives off positrons, and busy cells take in more of it. A positron is the twin of an electron. As soon as it meets an electron in the body, both vanish, and two rays fly out in opposite directions. A ring of detectors around the person notices both rays at the same moment. Your ring will be that ring, and each number is one detector."
     },
     {
      "id": "a3s2",
@@ -1502,7 +1507,8 @@
        ]
       }
      ],
-     "parent": "The four lines cross at one point, closer to the 1 and 2 side than to the centre. Hand-drawn lines may miss by a few millimetres, so treat a small triangle as the crossing."
+     "parent": "The four lines cross at one point, closer to the 1 and 2 side than to the centre. Hand-drawn lines may miss by a few millimetres, so treat a small triangle as the crossing.",
+     "know": "Each pair of numbers is two detectors that noticed a ray at the same moment. The two rays flew apart in a straight line, so they started somewhere on the line between the two numbers."
     },
     {
      "id": "a3s3",

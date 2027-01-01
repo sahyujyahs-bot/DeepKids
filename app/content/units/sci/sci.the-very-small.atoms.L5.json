@@ -1844,7 +1844,8 @@
        ]
       }
      ],
-     "parent": "Keep the beads away from children under 5. If you have no beads, dried rajma, rice grains and kala chana work just as well, or dots cut from paper of three colours. The sizes in this model aren't the real ones: a real electron is far lighter than a proton, and a real nucleus is far smaller than this circle."
+     "parent": "Keep the beads away from children under 5. If you have no beads, dried rajma, rice grains and kala chana work just as well, or dots cut from paper of three colours. The sizes in this model aren't the real ones: a real electron is far lighter than a proton, and a real nucleus is far smaller than this circle.",
+     "know": "Everything you can touch is made of atoms, which are far too small to see. An atom is made of three kinds of pieces. Protons and neutrons sit together in the middle, and that middle is called the nucleus. Electrons are around it. You'll build atoms with a bead for each piece."
     },
     {
      "id": "s2",
@@ -1868,7 +1869,7 @@
      "mins": 7,
      "do": "Read out the red and white counts from the note below, and let the child guess the black count before checking. Each atom is made by changing the one before it, adding beads or taking some away. The child writes every count in the table and adds the three numbers for the total.",
      "say": "Lithium, beryllium, boron, nitrogen, oxygen, fluorine and neon are next. Each time, guess how many black beads it needs before you count the red ones.",
-     "kid": "Now build the other seven, one after another. You don't have to start from nothing each time, just change the atom that's already on the sheet by adding beads or taking some away. Before you put down the black beads for each one, guess how many it'll need, and then check. The counts, as red, white, black, are: lithium 3, 4, 3. Beryllium 4, 5, 4. Boron 5, 6, 5. Nitrogen 7, 7, 7. Oxygen 8, 8, 8. Fluorine 9, 10, 9. Neon 10, 10, 10. Write each one in the table and add the three numbers to get the total.",
+     "kid": "Now build the other seven, one after another. You don't have to start from nothing each time, just change the atom that's already on the sheet by adding beads or taking some away. An atom that's been left alone has as many electrons as it has protons. Before you put down the black beads for each one, guess how many it'll need, and then check. The counts, as red, white, black, are: lithium 3, 4, 3. Beryllium 4, 5, 4. Boron 5, 6, 5. Nitrogen 7, 7, 7. Oxygen 8, 8, 8. Fluorine 9, 10, 9. Neon 10, 10, 10. Write each one in the table and add the three numbers to get the total.",
      "adult": false,
      "ask": [
       {
@@ -1912,7 +1913,8 @@
        ]
       }
      ],
-     "parent": "The sodium atom is now a sodium ion, written Na+. It still has 11 protons, so it is still sodium."
+     "parent": "The sodium atom is now a sodium ion, written Na+. It still has 11 protons, so it is still sodium.",
+     "know": "Protons and electrons have something called charge, which makes them pull each other. There are two kinds of it, and we call them plus and minus. Every proton has 1 plus and every electron has 1 minus, and one of each cancel out. A neutron has no charge at all."
     },
     {
      "id": "s6",
@@ -2018,7 +2020,8 @@
         "Plus 2 and plus 2 and minus 1 make plus 3 thirds, which is one whole amount. This is a proton."
        ]
       }
-     ]
+     ],
+     "know": "In the middle of every atom there are protons and neutrons. Each of them is made of three smaller pieces, called quarks. Quarks have charge, as the proton does, and charge can be plus or minus. There are two kinds of quarks in there, one called up and one called down (they're only names, and have nothing to do with directions)."
     },
     {
      "id": "a1s2",
@@ -2051,7 +2054,8 @@
        ]
       }
      ],
-     "parent": "The antineutrino (the opposite twin of a neutrino) has no charge, so a bead for it would add nothing to the sum. The weak force does this change. There was no electron inside the neutron beforehand. It is made as the change happens."
+     "parent": "The antineutrino (the opposite twin of a neutrino) has no charge, so a bead for it would add nothing to the sum. The weak force does this change. There was no electron inside the neutron beforehand. It is made as the change happens.",
+     "know": "If a neutron is left alone, outside an atom, it doesn't last. After some minutes one of its down quarks turns into an up quark, and it isn't a neutron any more. Let's do it with the beads."
     },
     {
      "id": "a1s4",
@@ -2116,7 +2120,7 @@
      "mins": 5,
      "do": "The child cuts a paper strip 6 centimetres long and marks it from 400 at the left end to 700 at the right, with a mark at every centimetre (each centimetre is 50). The left end is coloured violet, the middle green and the right end red. This strip stands for the colours of light, in nanometres.",
      "say": "Light has a wavelength, and we measure it in nanometres. Violet light is near 400 and red light is near 700. Each centimetre on your strip is 50 nanometres.",
-     "kid": "Cut a strip of paper 6 centimetres long. Write 400 at the left end and 700 at the right end, and make a mark at every centimetre in between, so that the marks are 400, 450, 500, 550, 600, 650 and 700. Colour the left end violet, the middle green and the right end red. This strip stands for the colours of light. The numbers are wavelengths in nanometres (a nanometre is a millionth of a millimetre), and each centimetre on your strip is 50 of them.",
+     "kid": "Cut a strip of paper 6 centimetres long. Write 400 at the left end and 700 at the right end, and make a mark at every centimetre in between, so that the marks are 400, 450, 500, 550, 600, 650 and 700. Colour the left end violet, the middle green and the right end red. This strip stands for the colours of light. Light travels as waves, and each colour has its own wavelength, which is the length of one wave. The numbers are wavelengths in nanometres (a nanometre is a millionth of a millimetre), and each centimetre on your strip is 50 of them.",
      "adult": false,
      "parent": "To find where a line goes, take 400 away from its wavelength and divide by 50. That gives how many centimetres it is from the left end. So 656 is at 5.1 centimetres."
     },
@@ -2125,7 +2129,7 @@
      "mins": 7,
      "do": "Three more strips are made like the first, one for each atom. Hydrogen's lines go at 410, 434, 486 and 656. Helium's go at 447, 502, 588 and 668. Sodium has one strong line, at 589. The note below gives each place in centimetres from the left end.",
      "say": "Each kind of atom makes lines at its own colours and nowhere else. Mark them with a sharp pencil. These three strips are the fingerprints of three atoms.",
-     "kid": "Make three more strips marked just like the first, one each for hydrogen, helium and sodium, and write the name on each. Every kind of atom gives out light only at its own colours, and you're going to mark those colours as thin pencil lines. Measure from the left end. Hydrogen has lines at 0.2 cm, 0.7 cm, 1.7 cm and 5.1 cm (these are 410, 434, 486 and 656 nanometres). Helium has lines at 0.9 cm, 2.0 cm, 3.8 cm and 5.4 cm (447, 502, 588 and 668). Sodium has one line, at 3.8 cm (589). Use a sharp pencil so that the lines are thin.",
+     "kid": "Make three more strips marked just like the first, one each for hydrogen, helium and sodium, and write the name on each. When a gas glows, every kind of atom in it gives out light only at its own colours, and you're going to mark those colours as thin pencil lines. Measure from the left end. Hydrogen has lines at 0.2 cm, 0.7 cm, 1.7 cm and 5.1 cm (these are 410, 434, 486 and 656 nanometres). Helium has lines at 0.9 cm, 2.0 cm, 3.8 cm and 5.4 cm (447, 502, 588 and 668). Sodium has one line, at 3.8 cm (589). Use a sharp pencil so that the lines are thin.",
      "adult": false,
      "ask": [
       {
@@ -2203,9 +2207,10 @@
      "mins": 5,
      "do": "The child writes the charges of the seven drops in a column: 4.8, 11.2, 3.2, 8.0, 12.8, 6.4 and 9.6, and then sorts them from the smallest to the largest.",
      "say": "Tiny drops of oil can carry charge, and these seven drops had these charges. Put them in order, smallest first.",
-     "kid": "Seven tiny oil drops were measured, and these were their charges: 4.8, 11.2, 3.2, 8.0, 12.8, 6.4 and 9.6. Write them in a column in order, with the smallest at the top and the largest at the bottom.",
+     "kid": "Seven tiny oil drops were measured, and these were their charges (in a unit that's far too tiny for everyday use, so we leave its name out): 4.8, 11.2, 3.2, 8.0, 12.8, 6.4 and 9.6. Write them in a column in order, with the smallest at the top and the largest at the bottom.",
      "adult": false,
-     "parent": "The unit is 10 to the power minus 19 coulomb. The charge of one electron is about 1.6 of these units, which is what the child should find. The numbers have been rounded."
+     "parent": "The unit is 10 to the power minus 19 coulomb. The charge of one electron is about 1.6 of these units, which is what the child should find. The numbers have been rounded.",
+     "know": "Charge is what makes a rubbed balloon stick to a wall. It sits on electrons, which are tiny pieces of every atom. About a hundred years ago people wanted to know if charge can come in any amount, or only in certain steps, as money does. So they sprayed oil into very tiny drops, which pick up a few extra electrons, and measured the charge on one drop after another."
     },
     {
      "id": "a3s2",
@@ -2221,7 +2226,8 @@
         "They're all whole numbers: 2, 3, 4, 5, 6, 7 and 8. So charge comes in whole amounts."
        ]
       }
-     ]
+     ],
+     "know": "If charge comes in steps, two drops can only differ by whole steps. So the gaps between the drops can show you how big one step is."
     },
     {
      "id": "a3s3",
