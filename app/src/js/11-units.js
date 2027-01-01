@@ -2141,11 +2141,11 @@ const FXACT = {
     return S1[k] && toast("Saved");
   },
   read(b, { sec }) {
-    speak(fxCardText(sec));
+    speak(fxCardText(sec), sec);
   },
   readall(b, { u }) {
     const sx = +b.dataset.n ? u.more_stories[b.dataset.n - 1] : u.story;
-    return speak(sx.title + ". " + sx.text.join(" "));
+    return speak(sx.title + ". " + sx.text.join(" "), b.closest(".fxstack"));
   },
   flip(b) {
     b.classList.toggle("on");
