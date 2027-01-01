@@ -37270,7 +37270,11 @@ function voxUtter(t) {
    the browser paints the word's place, ::highlight(reading) in styles.css. An old browser without this only reads. */
 const VOXWORD = /[\p{L}\p{M}\p{N}]+(?:['’][\p{L}\p{M}]+)*/gu,
   VOXSKIP =
+<<<<<<< origin/claude/peaceful-newton-t24buk
     "details:not([open]),.spent,.secbar,.kind,button,.ptrack,svg,.tasks-inline,summary,.xs.muted,#voxbar,.readbtn",
+=======
+    ".fxlook:not([open]),.spent,.secbar,.kind,button,.ptrack,svg,.tasks-inline,summary,.xs.muted,#voxbar,.readbtn",
+>>>>>>> HEAD
   VOXBLOCK = "h1,h2,h3,h4,p,li,div,section,figure,figcaption,td,th,span";
 let voxTick = null,
   voxPace = 0; // milliseconds a letter at normal speed, learnt from the sentences already said
