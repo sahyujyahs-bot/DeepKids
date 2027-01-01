@@ -3,524 +3,683 @@
  "title": "Semiconductors, superconductors and nano-materials: materials that conduct only sometimes, materials with no resistance at all, and what changes when things get very small",
  "level": 5,
  "summary": {
-  "text": "Join a torch bulb to two cells and it lights up. Swap the two wires, and it still lights up. But do the same with an LED, and it lights up only one way. Swap the wires, and it stays dark. What is inside the LED that makes the difference? In this lesson you test it yourself, and see how billions of these one-way gates make a computer chip. You also meet materials that carry current with no loss at all, and carbon peeled so thin that it is one atom thick.",
+  "text": "Join a torch bulb to two cells and it lights up, and it still lights up when you swap the two wires. An LED doesn't! It lights up one way and stays dark the other way, and in this lesson you will test that yourself and find out what is inside that makes the difference. Then we'll see how thousands of crores of switches, made in almost the same way, become the chip in a phone. We'll also meet materials that carry current with no loss at all, and a sheet of carbon that is just one atom thick, which was first peeled off with ordinary sticky tape.",
   "art": "Two small circuits side by side with two AA cells each: in one an LED glows, in the other the same LED turned round is dark."
  },
  "intro": {
   "hook": "Take a torch bulb and two cells. Join one wire from plus to the bulb, and another wire from the bulb back to minus. The bulb lights up. Now swap the two wires at the cells, so the one that was on plus is on minus, and the one that was on minus is on plus. The bulb still lights up! Now what about an LED, that tiny light you see on a phone charger? Join it, and it lights up. But swap the wires, and it stays dark. They are the same cells and the same wires. So why does the LED light up only one way?",
   "again": "A torch bulb lights up even if you swap the two wires at the cells. An LED lights up one way, and stays dark when you swap them. Why does the LED light up only one way?",
-  "answer": "Inside an LED, two kinds of semiconductor are joined together. One kind has a few spare electrons, and the other has a few empty places for electrons, called holes. Where they meet there is a thin layer with no electrons free to move, so it works like a closed gate. Join the cells one way, and they push the electrons and the holes towards this layer. It gets thinner, and current flows. Swap the wires, and they get pulled away from it. The layer gets wider, and almost nothing flows.",
-  "text": "You may know that metals conduct electricity and that plastic and glass do not. The lesson 'Conductors and insulators' for Class 4 shows that the line between the two is less sharp than it looks. This lesson is about the materials on and beyond that line. Semiconductors conduct only when something lets them. Superconductors conduct perfectly when they are cold enough. And when a material is made only a few atoms across, its colour, its strength and the way it conducts can all change, with no change in what it is made of.",
+  "answer": "Inside an LED, two kinds of semiconductor are joined together. One kind has a few spare electrons. The other has a few empty places for electrons, called holes. Where they meet there is a thin layer with no free electrons, and it works like a closed gate. Join the cells one way, and they push electrons and holes into this layer, so the gate opens and current flows. Swap the wires, and they get pulled away. The layer becomes wider, and almost nothing flows.",
+  "text": "You already know that metals let electricity through, and that plastic and glass don't. If you did 'Conductors and insulators' in Class 4, you also saw that the line between the two is not as sharp as it looks. So what about the materials sitting right on that line? Some let electricity through only when something helps them, like heat or light. We call them semiconductors, and your phone is full of them. Some let it through with no loss at all, if you make them cold enough. And some change their colour, or become much stronger, just because you made them very, very small. Nothing else was changed! We'll meet all of them here.",
   "art": "A row of three small pictures: a grey silicon wafer covered in tiny squares, a small magnet floating above a dark frosted disc, and a strip of sticky tape with a grey smudge on it.",
   "hook_art": "Four small loops. A bulb joined to two cells is lit, and still lit after the wires are swapped. An LED is lit one way and dark after the wires are swapped."
  },
  "outcomes": [
-  "I can explain, using energy bands and gaps, why a metal conducts, an insulator does not, and a semiconductor conducts only sometimes.",
-  "I can say what doping is, what a hole is, and why a trace of another element changes silicon so much.",
-  "I can explain why current passes through an LED in one direction only, and test it with two AA cells.",
-  "I can describe how a transistor works as a switch with no moving parts, and name people who are usually left out of its story.",
-  "I can say what a superconductor is, name two things it does, and explain in outline why electrons in it meet no resistance.",
-  "I can give examples of how a material's colour or strength changes when it is made a few nanometres across, including graphene and the wootz steel of South India.",
-  "I can describe how a claim of a room-temperature superconductor was tested by other laboratories, and what they found."
+  "I can explain why a metal conducts, why glass doesn't, and why silicon conducts only sometimes, using bands and gaps.",
+  "I can say what a hole is, what doping is, and why a few different atoms change silicon so much.",
+  "I can test an LED with two AA cells, and explain why current goes through it only one way.",
+  "I can explain how a transistor switches current on and off with nothing moving but electrons, and name some of the people who are usually left out of its story.",
+  "I can say what a superconductor is, tell two things that it does, and explain roughly why the electrons meet no resistance.",
+  "I can give examples of materials that change when they are made a few nanometres wide, like red gold and graphene, and tell the story of wootz steel.",
+  "I can tell how LK-99 was tested by other laboratories, and what they found."
  ],
  "explanations": [
   {
-   "concept": "In a solid, the allowed energies of electrons form bands with gaps between them, and the bands decide what conducts",
+   "concept": "Why do metals let electricity through, and glass not? It depends on whether the electrons have any free places to go",
    "status": "defined",
    "definition": "In a solid the energy levels of the atoms merge into broad ranges called bands, separated by gaps that no electron can have. A material conducts if electrons have empty states close by in energy to move into.",
-   "description": "An electron in a single atom can have only certain energies. The lesson 'Inside the atom' for Class 5 explains why. In a solid, countless atoms sit side by side, and their energy levels merge into wide ranges called bands. Between bands lie gaps, energies that no electron in the solid can have. To carry a current, an electron must be able to pick up a little extra energy and move. In a metal the top band is only part full, so electrons have empty states right next to them, and they move easily. In an insulator the top filled band is completely full, and the next band is far above, across a wide gap. The electrons have nowhere to go.",
+   "description": "Imagine a bus where every single seat is taken, and nobody is allowed to stand. Can anyone change seats? No, because there is nowhere to go. Now imagine the same bus half empty. Everyone can move about easily. Electrons in a solid are something like this. They can't have just any energy they like. Only certain energies are allowed, and those are the seats.",
    "examples": [
-    "A half-empty bus: people can shift seats easily. A completely full bus with the next bus far away: nobody can move.",
-    "Diamond has a gap of about 5.5 electron volts, a small unit of energy. That is far more than heat at room temperature can supply, so diamond is an insulator."
+    "The gap in diamond is about 5.5 electron volts. An electron volt is a very tiny amount of energy, the size we use for single electrons. The heat in your room gives an electron only about 0.03 of it at a time, so in diamond hardly any electron ever gets across."
    ],
    "perspectives": [],
-   "one_view": "Felix Bloch in 1928 and Alan Wilson in 1931 worked out this picture. It predicts which elements are metals and which are insulators, and the bands can be mapped directly by knocking electrons out of a solid with light. It is agreed.",
+   "one_view": "Felix Bloch in 1928 and Alan Wilson in 1931 worked this out. It tells us correctly which materials are metals and which are insulators. We can even measure the bands, by knocking electrons out of a solid with light. So there is not much argument about this one.",
    "art": "Three pairs of horizontal bands: a half-filled band for a metal, a full band with a wide gap and an empty band above for an insulator, and a full band with a narrow gap for a semiconductor.",
    "context": "This card gives the picture of bands and gaps that the rest of the lesson uses.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "In one single atom these allowed energies are like separate steps, which we saw in 'Inside the atom'. But in a solid, crores and crores of atoms are sitting side by side, and their steps come so close together that they become one wide range. We call it a band. Between one band and the next there is a gap, and no electron in that solid can have an energy inside the gap.",
+    "So what happens in a metal? The top band is only partly full. There are free places right next to the electrons, so when you join a cell, they start moving at once. And in glass or diamond? The band is completely full, and the next one, which is empty, is far above, across a wide gap. The electrons are all there, there are plenty of them, but they have nowhere to go. So no current.",
+    "One thing about the bus. The seats in a bus are places, and a band is a range of energies, not a place. So use the bus to remember it, but don't take it too far."
+   ],
+   "pics": [
+    {
+     "art": "Three rows of seats. In the metal row half the seats are empty. In the insulator row all are full and the empty row is far above. In the semiconductor row all are full and the empty row is just above.",
+     "caption": "Full seats and free seats in a metal, in glass and in silicon. The arrow shows who can move."
+    }
+   ]
   },
   {
-   "concept": "A semiconductor has a small gap, so heat or light can lift a few electrons across and let it conduct",
+   "concept": "In a semiconductor the gap is small, so a little heat or light is enough to let some current through",
    "status": "defined",
    "definition": "A semiconductor is a material with a full band and an empty band separated by a small gap. It conducts a little at room temperature, and better when it is heated or lit.",
-   "description": "Silicon has the same arrangement of bands as diamond, with a gap of only about 1.1 electron volts. At room temperature the jiggling of the atoms now and then gives one electron enough energy to jump the gap. In pure silicon roughly one atom in five lakh crore has given an electron to the upper band. That is very few, so pure silicon conducts poorly. Warm it, so more electrons jump, so it conducts better. Shine light on it, and each particle of light with enough energy lifts one electron. Metals do the opposite: they conduct worse when hot. Michael Faraday noticed this odd behaviour in 1833, in a compound of silver, long before anyone could explain it. A material whose conduction you can turn up and down is a material you can control.",
+   "description": "Now take silicon. Its full band and empty band are arranged just like diamond's. But the gap is much smaller, only about 1.1 electron volts. The atoms in a solid are always jiggling, even in your room, and once in a while one electron gets enough energy from that jiggling to jump across. Now that electron has lots of free places around, and can carry current.",
    "examples": [
-    "A solar-powered calculator goes blank when you cover its dark strip, because the strip conducts only when light falls on it.",
-    "Silicon, germanium and compounds such as gallium arsenide are the semiconductors used most."
+    "Cover the dark strip on a solar calculator with your finger, and the numbers fade. The strip is a semiconductor, and you just took away its light. (Some calculators have a small battery inside too, and those won't fade.)",
+    "Michael Faraday noticed this in 1833 with a compound of silver. It conducted better when he heated it, and nobody could tell him why for almost a hundred years."
    ],
    "perspectives": [
     {
-     "who": "Wolfgang Pauli, a leading physicist, in a letter of 1931",
-     "explanation": "Pauli advised a colleague not to work on semiconductors. He called the subject a filthy mess and doubted that semiconductors as a class existed at all. The samples of the time were so impure that no two behaved alike, and his distrust was reasonable."
+     "who": "Wolfgang Pauli, a famous physicist, in a letter in 1931",
+     "explanation": "He told a friend not to work on semiconductors at all. He called them a filthy mess! And he had a reason. The pieces they had in those days were so impure that no two of them behaved the same."
     },
     {
      "who": "Alan Wilson, in the same year",
-     "explanation": "Wilson showed that a small band gap would explain every odd behaviour that had been measured. He was right, though it took fifteen more years, and far purer crystals, to prove it."
+     "explanation": "He said a small gap would explain all the strange things people had measured. He was right. But it took about fifteen more years, and much cleaner crystals, before everyone could see it."
     }
    ],
    "art": "A narrow gap between a full lower band and an empty upper band, with a few electrons hopping up, pushed by small wavy arrows of heat and a ray of light.",
    "context": "This card explains what makes a semiconductor conduct only sometimes.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "How many jump? Very few. In pure silicon at room temperature, about one for every five lakh crore atoms. So pure silicon lets only a tiny current through.",
+    "But what if you warm the silicon? The atoms jiggle more, more electrons jump, and more current flows. Or shine a light on it. Light comes in small packets, and each packet that has enough energy lifts one electron across. And now see what a metal does. When you heat a metal, it conducts worse! Its electrons were already free, so heat doesn't add any. It only makes the atoms jiggle and get in their way.",
+    "So here is a material where you can turn the current up and down, like the volume on a speaker. That's why we call it a semiconductor, and that's why it is so useful."
+   ]
   },
   {
-   "concept": "When an electron jumps the gap it leaves a hole, and the hole moves like a positive charge",
+   "concept": "When an electron jumps, an empty place is left behind, and the empty place moves too. We call it a hole",
    "status": "defined",
    "definition": "A hole is a missing electron in an otherwise full band. As neighbouring electrons step into the empty place, the hole moves the opposite way, and it behaves as if it were a particle with positive charge.",
-   "description": "An electron that jumps to the upper band leaves an empty place behind in the lower band. A neighbouring electron can step into that empty place. Now the empty place is where the neighbour was. Another electron steps in, and the empty place moves again. Each electron moves one step, and the empty place travels a long way in the opposite direction. Physicists call it a hole. It is far simpler to follow the one hole than the many electrons, and the hole behaves in every test like a particle carrying positive charge. So a semiconductor has two kinds of carrier: electrons in the upper band and holes in the lower band. Both carry current.",
+   "description": "Sit in a row of five chairs with three friends, so that one chair stays empty. Let it be the one at the right end. Now the person next to it moves one chair to the right. Then the next person does the same, and the next, and the next. What happened to the empty chair? It went all the way to the left! Each person moved only one chair, but the empty chair travelled across the whole row.",
    "examples": [
-    "A row of seats with one empty: as each person shifts one seat to the left, the empty seat travels to the right.",
-    "In 1879 Edwin Hall found a way to tell the sign of moving charges with a magnet. In some materials his test gives positive carriers, which puzzled people until holes were understood."
+    "Try it at home with chairs or with coins. Keep five places and four coins, and move one coin at a time into the empty place. Follow the empty place with your finger.",
+    "In 1879 Edwin Hall found a way to tell, with a magnet, whether the moving charges are negative or positive. In some materials the answer came out positive, and people were puzzled for years. It was the holes."
    ],
    "perspectives": [
     {
-     "who": "Physicists who use the idea every day",
-     "explanation": "A hole has a charge, a speed and even a mass that can be measured. It is as real as anything else in a solid. Physicists call such things quasi-particles."
+     "who": "Physicists who work with holes every day",
+     "explanation": "A hole has a charge, a speed and even a mass, and you can measure all three. So for them a hole is as real as anything else in a solid."
     },
     {
-     "who": "A sceptic's view, often put to students",
-     "explanation": "Nothing positive is actually moving. Only electrons move. On this view the hole is a clever way of counting, and to call an absence a particle is a figure of speech."
+     "who": "Someone who doubts it",
+     "explanation": "Nothing positive is actually moving there. Only electrons are moving. So a hole is a clever way of counting, and they wouldn't call an empty place a thing. What do you think?"
     }
    ],
    "art": "A row of dots with one gap, drawn three times, the gap one step further right each time and a small arrow showing each dot stepping left.",
    "context": "This card introduces the hole, an absence that behaves like a moving positive charge.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "The same thing happens in silicon. An electron jumps to the upper band, and an empty place is left behind in the lower one. An electron next door steps into the empty place, and now the empty place is where that electron was. Then the next one steps in, and so on. This empty place is called a hole.",
+    "An electron has a negative charge. So when one is missing, that spot is a little positive, and as the spot moves, it's as if a positive charge is moving. In every test we do, a hole behaves like that.",
+    "So there are two kinds of carriers in a semiconductor: electrons in the upper band, and holes in the lower one. They move in opposite directions, and both of them carry current."
+   ],
+   "pics": [
+    {
+     "art": "Five chairs drawn in four rows. In each row one more child has moved one chair to the right, and the empty chair is one place further left.",
+     "caption": "Each child moves just one chair to the right. Watch the empty chair go left."
+    }
+   ]
   },
   {
-   "concept": "Doping: one foreign atom in a million changes how silicon conducts by lakhs of times",
+   "concept": "Put one different atom among ten lakh silicon atoms, and the silicon conducts lakhs of times better",
    "status": "defined",
    "definition": "Doping is the adding of a very small, controlled amount of another element to a semiconductor. Depending on the element, it supplies extra electrons, making n-type material, or extra holes, making p-type material.",
-   "description": "A silicon atom has four outer electrons, and all four are used in joining to its four neighbours. Replace one silicon atom with phosphorus, which has five. Four join the neighbours, and the fifth is left over and wanders free. Add one phosphorus atom per million silicon atoms, and the free electrons outnumber those of pure silicon by lakhs of times. This is n-type silicon. Replace a silicon atom with boron, which has three outer electrons, and one join is an electron short. That is a hole. Silicon doped with boron is p-type. Chip makers first purify silicon until fewer than one atom in a hundred crore is foreign. Then they add the chosen atoms back, in exact amounts, in exact places. The so-called impurity is the part that does the work.",
+   "description": "A silicon atom has four electrons on the outside. And in a crystal each atom has four neighbours, so all four electrons get used up in holding hands with them. Nobody is left over. Now take out one silicon atom and put a phosphorus atom there. Phosphorus has five. Four of them hold the neighbours, and the fifth? That one has nothing to do, and wanders off through the crystal.",
    "examples": [
-    "The n stands for negative carriers, electrons. The p stands for positive carriers, holes. Both kinds of doped silicon are electrically neutral overall.",
-    "A doped region in a chip can be narrower than a hundredth of the width of a hair."
+    "Is n-type silicon negatively charged, then? No. The phosphorus atom brought an extra electron, but it also has one extra positive charge in its centre. So the whole piece is still neutral. Only the free electron can move, and the positive charge stays where it is.",
+    "One doped part in a chip can be less than a hundredth of the width of your hair."
    ],
    "perspectives": [],
-   "one_view": "Doping is measured and controlled atom by atom in every chip factory. There is one account of how it works.",
+   "one_view": "Chip factories do this every day and measure it very exactly, so everyone agrees on how it works.",
    "art": "A grid of silicon atoms each with four links, with one atom marked P that has a spare electron drifting away, and beside it a grid with one atom marked B that has one link missing.",
    "context": "This card explains why chip silicon is made slightly impure on purpose.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "So if you put one phosphorus atom for every ten lakh silicon atoms, you get lakhs of times more free electrons than pure silicon has. From just one in ten lakh! We call this n-type silicon, n for negative, because the extra carriers are electrons.",
+    "What if you use boron? Boron has only three. So one hand is left empty, and that's a hole. This is p-type silicon, p for positive, because the extra carriers are holes. Adding atoms on purpose like this is called doping.",
+    "Now here is something funny. Chip makers first clean the silicon until there is less than one wrong atom in a hundred crore. So much trouble! And then they put some other atoms back in. Why clean it at all then? Because the ones they removed could have been anything, sitting anywhere. The ones they put in are chosen, counted, and put exactly where they're needed."
+   ],
+   "pics": [
+    {
+     "art": "Silicon atoms joined by pairs of dots. In the left picture a phosphorus atom has one extra dot floating free. In the right picture a boron atom has one link with an empty ring.",
+     "caption": "Left: phosphorus has one electron left over. Right: boron is one short, so there is a hole."
+    }
+   ]
   },
   {
-   "concept": "Where p-type meets n-type, current can pass one way only, and that border is what a diode and an LED are",
+   "concept": "Join a p-type side to an n-type side, and current can pass only one way. That is what's inside an LED",
    "status": "defined",
    "definition": "A p-n junction is the border between p-type and n-type regions of one crystal. It lets current flow easily in one direction and blocks it in the other. A device made of one junction is a diode, and a diode that gives off light is an LED.",
-   "description": "Put p-type and n-type silicon together in one crystal. At the border, free electrons from the n side fall into holes on the p side. This leaves a thin layer with no carriers at all, and it acts as a barrier. Join a cell with its plus end to the p side, and it pushes electrons and holes towards the border. The barrier thins, and current flows. Swap the wires, so that plus is joined to the n side, and the electrons and holes are pulled away from the border. The barrier widens, and almost nothing flows. So the junction is a one-way gate. In an LED, each electron that drops into a hole at the border gives out its spare energy as a particle of light. The size of the gap sets the colour. In the One-Way Test you check the gate with two AA cells.",
+   "description": "Remember the LED that stayed dark when you swapped the wires? Now we can look inside. One side is p-type, with lots of holes. The other side is n-type, with lots of free electrons. They meet in the middle, all in one crystal. So what do the electrons near the border do? They fall into the holes near the border. Now there are no free electrons and no holes left in that thin part, so nothing there can carry current. It's like a closed gate.",
    "examples": [
-    "A solar cell is the same border run backwards: light makes pairs of electrons and holes, and the junction sorts them to opposite sides.",
-    "The physicist Herbert Kroemer summed it up in a short saying: the interface is the device."
+    "A solar cell is almost the same thing, working in the opposite direction. Light falls on the border and makes electrons and holes, and the border sends them to different sides. So you get a current from light, and an LED gives you light from a current."
    ],
    "perspectives": [],
-   "one_view": "The behaviour of a p-n junction was explained by William Shockley in 1949 and has been confirmed in billions of devices.",
+   "one_view": "William Shockley explained this border in 1949, and it has been tested in crores and crores of parts since then. Engineers and physicists agree on it.",
    "art": "A bar split into a p half with holes and an n half with electrons, a thin clear layer at the border, and two small pictures below: cells one way with arrows flowing, cells the other way with the clear layer grown wide.",
    "context": "This card explains the one-way gate that the main investigation tests.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "Now join the cells so that plus goes to the p side. The holes get pushed towards the border, and the electrons also get pushed towards it from their side. They fill up the empty layer, the gate opens, and current flows.",
+    "Swap the wires, so plus goes to the n side. Now the electrons are pulled towards plus, away from the border, and the holes are pulled away too. The empty layer becomes even wider, and almost no current gets through. That's why your LED stayed dark. Nothing was broken, and nothing inside turned or closed like a door.",
+    "But where does the light come from? When an electron drops into a hole, there's some energy left over, and in an LED this energy comes out as light. If the gap is small you get red light, and if it is bigger you get blue. So the colour comes from the material inside, not from the plastic cover. A part that lets current through only one way is called a diode, and that's the D in LED: light-emitting diode."
+   ],
+   "pics": [
+    {
+     "art": "Two bars, each half p-type with rings and half n-type with dots. In the upper one plus is joined to the p side, the middle layer is thin and arrows cross. In the lower one plus is joined to the n side and the middle layer is wide.",
+     "caption": "Rings are holes, dots are electrons. The white part in the middle is the gate."
+    }
+   ]
   },
   {
-   "concept": "The first semiconductor devices: Jagadish Chandra Bose's crystal detector, and the LED that was found three times",
+   "concept": "Jagadish Chandra Bose used crystals as one-way gates in Calcutta, long before anyone knew how they worked",
    "status": "defined",
    "definition": "A crystal detector is a contact between a metal point and a semiconductor crystal that passes current better one way than the other, and so can detect radio waves.",
-   "description": "The one-way gate was in use long before it was understood. In 1874 Ferdinand Braun in Germany found that some crystals pass current better in one direction. In the 1890s, in Calcutta, Jagadish Chandra Bose built detectors for radio waves from crystals of galena, an ore of lead, touched by a metal point. He was reluctant to patent his work, and friends pressed him to. The American patent, granted in 1904, is counted among the first for a semiconductor device. The physicist Nevill Mott is reported to have said, many years later, that Bose was decades ahead of his time. Light from such a contact was studied in detail in the 1920s by a young Russian, Oleg Losev, who died in the siege of Leningrad in 1942.",
+   "description": "Did people have to understand all this before they could use it? Not at all! In the 1890s in Calcutta, Jagadish Chandra Bose was working with radio waves. You can't see or feel a radio wave, so how would you know that one has come? He needed a detector. One kind he built was a crystal of galena, which is an ore of lead, with a metal point just touching it. Current passed better one way than the other, and that made it possible to notice the waves.",
    "examples": [
-    "Early radio sets were called crystal sets, because they used such a contact, nicknamed a cat's whisker.",
-    "A bright blue LED proved very hard to make. Isamu Akasaki, Hiroshi Amano and Shuji Nakamura managed it in the early 1990s, and white LED lamps became possible."
+    "The first home radios were called crystal sets, because they had a crystal with a thin wire touching it. People called that wire a cat's whisker.",
+    "Blue LEDs were very hard to make. Isamu Akasaki, Hiroshi Amano and Shuji Nakamura managed it in the early 1990s. That's how we got white LED bulbs, because you need blue to make white."
    ],
    "perspectives": [
     {
      "who": "Historians of radio and of Indian science",
-     "explanation": "Bose's detectors worked at very short wavelengths that nobody else used for fifty years, and he published openly so that others could build on them. They argue that his place in the history of semiconductors is still under-recognised."
+     "explanation": "Bose's detectors worked with very short waves that hardly anyone else used for the next fifty years. And he told everyone openly how he did it. They feel he still doesn't get enough credit."
     },
     {
      "who": "Historians of the LED",
-     "explanation": "Losev published many papers and understood that the light was not from heat, yet his work was forgotten for decades. The usual story begins in the 1960s in America, and it leaves him out."
+     "explanation": "Losev understood that the light was not coming from heat, and he wrote it all down. Still, most books begin the LED story in America in the 1960s, and leave him out."
     }
    ],
    "art": "A small rough grey crystal in a brass holder with a fine wire touching it, beside a sketch of a laboratory bench with brass radio apparatus of the 1890s.",
    "context": "This card credits early workers on semiconductor devices, including one in Calcutta and one in Russia.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Bose didn't really want to patent his work. A patent says that nobody else may make your invention without asking you, and he wanted others to be able to use what he found. His friends kept pushing him, and in 1904 he got an American patent for it. It's one of the first ever given for a semiconductor device.",
+    "And the LED? That one was found three times! In 1907 Henry Round in England saw a crystal glow when he passed a current through it, and wrote a very short note about it. In the 1920s a young man in Russia, Oleg Losev, studied this light for years and wrote many papers. He died in 1942, when Leningrad was under siege, and people forgot his work. Then in the 1960s engineers in America made LEDs again, and those are the ones that came to our homes."
+   ]
   },
   {
-   "concept": "A transistor is a switch with no moving parts: a small voltage decides whether current can cross",
+   "concept": "A transistor is a switch that has no moving parts. A small voltage turns it on and off",
    "status": "defined",
    "definition": "A transistor is a semiconductor device with three connections. A small voltage or current at one connection controls a larger current between the other two, so it can act as a switch or as an amplifier.",
-   "description": "Take a strip of p-type silicon with an n-type region at each end. Current cannot cross from one end to the other, because the middle has no free electrons to carry it. Now lay a thin layer of insulator over the middle, with a metal plate on top, called the gate. Put a small positive voltage on the gate. It attracts electrons into a thin channel just under the insulator, and current flows from end to end. Remove the voltage, and the channel vanishes. Nothing has moved except electrons, so the switch can open and close billions of times a second and does not wear out as a moving switch does. The lesson 'Switches' for Class 4 shows how switches can count and decide. A chip does that with transistors.",
+   "description": "When you press the light switch at home, a piece of metal inside moves and touches another piece. You can hear the click. Now imagine a switch where nothing moves except electrons. That's a transistor.",
    "examples": [
-    "This kind of transistor was first made at Bell Laboratories in 1959, and shown in 1960, by Mohamed Atalla, born in Egypt, and Dawon Kahng, born in Korea. Nearly every transistor in the world today is of their kind.",
-    "A transistor can also make a weak signal stronger, which is how a hearing aid or a radio works."
+    "Almost every transistor in the world today is of this kind. It was made at Bell Laboratories in America in 1959, by Mohamed Atalla, who was born in Egypt, and Dawon Kahng, who was born in Korea.",
+    "A transistor can also make a weak signal stronger. That's what happens inside a hearing aid."
    ],
    "perspectives": [
     {
-     "who": "The usual account, and the Nobel Prize of 1956",
-     "explanation": "The transistor was invented in December 1947 at Bell Laboratories in the United States by John Bardeen and Walter Brattain, with William Shockley adding a sturdier design weeks later. Their work came first in practice and was rightly honoured."
+     "who": "The story you will find in most books, and the Nobel Prize of 1956",
+     "explanation": "John Bardeen and Walter Brattain made the first transistor in December 1947 at Bell Laboratories, and a few weeks later William Shockley thought of a stronger design. All three got the prize."
     },
     {
-     "who": "Historians who look more widely",
-     "explanation": "Julius Lilienfeld had patented the idea of such a switch in the 1920s and could not build one with the materials of his day. Herbert Mataré and Heinrich Welker made a working transistor in Paris in 1948 without knowing of the American one. Atalla and Kahng's design, the one that conquered the world, won no Nobel Prize."
+     "who": "Historians who looked at more people",
+     "explanation": "Julius Lilienfeld had patented the idea back in the 1920s, but nobody could make materials good enough to build it. Herbert Mataré and Heinrich Welker made one in Paris in 1948, without knowing about the American one. And Atalla and Kahng, whose design is in your phone, never got a Nobel Prize."
     }
    ],
    "art": "A cross-section of a transistor: two n regions in a p base, a thin insulating layer and a metal gate on top, with a thin channel of electrons drawn under the gate joining the two ends.",
    "context": "This card explains how a transistor switches, and who is left out of its usual story.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "How do you make one? Take a piece of p-type silicon, and make a small n-type part at each end. Can current go from one end to the other? No, because the middle is p-type, and it has no free electrons to carry the current across.",
+    "Now put a very thin layer of an insulator over the middle, and a small metal plate on top of it. This plate is called the gate. Give the gate a small positive voltage. Positive attracts negative, right? So electrons come and gather just under the insulator, and they make a thin path from one end to the other. We call it a channel. Now current flows! Take the voltage away, and the electrons go away too, and the path is gone.",
+    "Nothing had to move but electrons, so this switch can go on and off hundreds of crores of times in one second, and it doesn't get worn out like the one on your wall. And if you have switches, you can count and decide with them, as we did in 'Switches' in Class 4. A chip does all its work like that, with transistors."
+   ],
+   "pics": [
+    {
+     "art": "Two cross-sections of a transistor. With no voltage on the gate the middle is empty and the current stops. With plus on the gate, electrons line up under the insulator and current crosses.",
+     "caption": "Above: the gate is off. Below: the gate is on, and electrons make a path."
+    }
+   ]
   },
   {
-   "concept": "A chip is billions of transistors drawn on one piece of silicon with light",
+   "concept": "A chip is thousands of crores of transistors, all made together on one small piece of silicon",
    "status": "defined",
    "definition": "An integrated circuit, or chip, is a single piece of semiconductor on which very many transistors and their connecting wires have been made together, layer by layer.",
-   "description": "Early computers used transistors made one by one and wired by hand. In 1958 and 1959 Jack Kilby and Robert Noyce, working separately, showed how to make many transistors and their wiring together on one piece of semiconductor. Today a thin round slice of silicon is coated with a light-sensitive layer. A pattern is shone onto it, the lit parts are washed away, and atoms are added or removed through the openings. This is repeated dozens of times. The chip in a phone holds more than a thousand crore transistors, and its smallest parts are only tens of atoms across. Around 1980 Lynn Conway and Carver Mead worked out simple rules that let students design chips, and that opened the field to thousands of new engineers.",
+   "description": "The first computers with transistors were made by hand. Somebody had to take each transistor and join its wires, one by one. Now think of a phone chip. It's smaller than your fingernail, and it can have more than a thousand crore transistors. If you joined one every second, without sleeping, it would take you more than three hundred years! So how do they make it?",
    "examples": [
-    "India's Semi-Conductor Laboratory at Mohali in Punjab makes chips for the country's space programme, and many of the world's chips are designed in Bengaluru, Hyderabad and Chennai.",
-    "Lynn Conway had been dismissed by the company IBM in 1968 when she told them she was changing her life to live as a woman. The company apologised to her in 2020."
+    "Many of the world's chips are designed in Bengaluru, Hyderabad and Chennai. And at Mohali in Punjab, the Semi-Conductor Laboratory makes chips for India's space programme.",
+    "In 1968 the company IBM dismissed Lynn Conway, when she told them she was going to live as a woman. She started again from the beginning, and her work changed the whole field. IBM said sorry to her in 2020, fifty-two years later."
    ],
    "perspectives": [],
-   "one_view": "How chips are made is engineering fact, and the records of Kilby, Noyce, Conway and Mead are published.",
+   "one_view": "Chips are made like this every day, and what Kilby, Noyce, Conway and Mead did is written in their own papers.",
    "art": "A round shiny wafer covered in a grid of tiny squares, with a zoom circle showing criss-crossing lines, and a second zoom showing a few rows of atoms.",
    "context": "This card explains what a chip is and how so many transistors are made at once.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "They don't make them one by one. They make all of them at once, using light. First they take a thin round slice of very pure silicon and cover it with a layer that changes when light falls on it. Then they shine a pattern on it, like a shadow picture. The parts where the light fell get washed away, and now there are openings. Through these openings they add the phosphorus or boron, or take away some material, just in those places.",
+    "Then they cover it again, shine the next pattern, and do it all over again, dozens of times, one layer on top of another. The smallest parts come out only some tens of atoms wide.",
+    "The idea of making many transistors and their wires together in one piece came from Jack Kilby in 1958 and Robert Noyce in 1959. They were working separately. And around 1980 Lynn Conway and Carver Mead wrote down simple rules for designing a chip, so simple that students could do it. After that thousands of new people could become chip designers."
+   ],
+   "pics": [
+    {
+     "art": "Five small pictures in a row: a slice of silicon, the slice with a yellow layer, light falling through a pattern, openings where the light fell, and dots going in through the openings.",
+     "caption": "One round of making a chip. They repeat this dozens of times."
+    }
+   ]
   },
   {
-   "concept": "Chips kept shrinking for sixty years, and now the electrons leak through walls that are only a few atoms thick",
+   "concept": "Transistors kept getting smaller for sixty years. Now some walls are so thin that electrons go straight through",
    "status": "debated",
    "definition": "Moore's law is the observation that the number of transistors on a chip has doubled about every two years. It is a trend and not a law of nature, and engineers disagree about whether it has ended.",
-   "description": "In 1965 Gordon Moore noticed that the number of transistors that fitted on a chip was doubling at a steady rate. The doubling went on for about sixty years. But a transistor is made of atoms, and it cannot be smaller than a few of them. When the insulating layer under the gate is only a few atoms thick, electrons do something a ball could never do. They pass straight through it. The lesson 'Particles that behave like waves' explains this tunnelling. A switch that leaks when it is off wastes energy as heat. Chip makers have answered with new shapes of transistor, new insulating materials and stacks of layers. Each step now costs far more than the last.",
+   "description": "In 1965 Gordon Moore noticed something. Every year or two, the number of transistors people could fit on a chip became double. And it went on like that for about sixty years! That's why a phone today can do more than a computer that once filled a whole room. But can it go on for ever? A transistor is made of atoms. You can't make a wall thinner than an atom.",
    "examples": [
-    "A chip the size of a fingernail can give off as much heat for its area as a cooking hot plate, which is why computers need fans.",
-    "A single factory for the newest chips costs more than a lakh crore rupees."
+    "For its size, a busy computer chip can give out as much heat as a hot plate in the kitchen. That's why computers need fans.",
+    "One factory for the newest chips costs more than one lakh crore rupees."
    ],
    "perspectives": [
     {
-     "who": "Engineers and company heads who say the trend has ended",
-     "explanation": "The cost of each transistor has stopped falling, and the size labels on new chips no longer match any real length. On this view the doubling is over, and progress must come from better design."
+     "who": "Engineers who say the doubling is over",
+     "explanation": "Transistors are not getting cheaper any more, and the size written on a new chip is not the real size of anything in it. They say we have to get better now by designing better."
     },
     {
-     "who": "Engineers and company heads who say it continues",
-     "explanation": "Transistors are now stacked upwards and whole chips are stacked on chips, so the count in a package is still rising. On this view the trend has changed its method and not stopped."
+     "who": "Engineers who say it is still going on",
+     "explanation": "Transistors are being stacked on top of each other, and chips on top of chips. So the number in one package is still going up, just in a different way."
     }
    ],
    "art": "A staircase of chips shrinking step by step from left to right, ending at a wall a few atoms thick with a faint electron shown on both sides of it at once.",
    "context": "This card shows the limit that the size of atoms sets on chips, and a live argument among engineers.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "And the trouble starts even before that. Remember the thin insulator under the gate? It is there to stop electrons. When you throw a ball at a wall, the ball comes back, always. But if the wall is only a few atoms thick, some electrons just turn up on the other side! They didn't break the wall, and they didn't climb over. This is called tunnelling, and it happens because an electron also behaves like a wave. 'Particles that behave like waves' is all about this.",
+    "So the switch is off, but a little current is still leaking through. In one transistor that's nothing. In a thousand crore of them it's a lot of wasted energy, and the phone gets warm.",
+    "Chip makers found ways around it. They changed the shape of the transistor, they used other insulators, and they started building upwards, in layers. But each new step costs much more than the one before."
+   ]
   },
   {
-   "concept": "A superconductor carries current with no resistance at all, and the man who made the measurement is seldom named",
+   "concept": "Make some metals cold enough, and their resistance doesn't just get small. It becomes zero",
    "status": "defined",
    "definition": "A superconductor is a material whose electrical resistance drops to exactly zero below a certain temperature, called its critical temperature.",
-   "description": "Every ordinary wire resists current a little, and the lost energy becomes heat. On 8 April 1911, in Leiden in the Netherlands, mercury was cooled in liquid helium to about 4 kelvins, which is 4 degrees above the lowest possible temperature. Its resistance did not just become small. It vanished. The laboratory was led by Heike Kamerlingh Onnes, who received the Nobel Prize in 1913. His notebook gives the date as 8 April. Many accounts say the measurements were made by his assistant Gilles Holst, with the technician Gerrit Flim running the cooling machine. A current started in a ring of superconductor keeps going with no battery. In later tests a current has circled for years with no loss that could be measured. The Class 4 lesson on conductors introduces superconductors in one card.",
+   "description": "When current goes through a wire, the electrons keep bumping along, and some energy is lost as heat. Every ordinary wire does this, even copper. We call it resistance. If you cool the wire, the resistance gets smaller. So what would you expect if you go on cooling it? It should get smaller and smaller, right? That's what people thought.",
    "examples": [
-    "Lead, tin and aluminium become superconductors when cold enough. Copper, silver and gold, the best ordinary conductors, do not.",
-    "Calculations from such tests suggest that the current would last for an extremely long time, far longer than a human life."
+    "Lead, tin and aluminium become superconductors when they are cold enough. And copper, silver and gold, the best conductors in your home? They don't! However much we have cooled them, they have not become superconductors.",
+    "In the Class 4 lesson on conductors there was one card about superconductors. This is the longer story."
    ],
    "perspectives": [
     {
-     "who": "The custom of Onnes's laboratory, and of many laboratories then",
-     "explanation": "The head of the laboratory planned the work and signed the papers alone. By that custom the discovery was his."
+     "who": "How things were done in Onnes's laboratory, and in many others then",
+     "explanation": "The head planned the work and signed the paper, alone. So by their custom, it was his discovery."
     },
     {
-     "who": "Historians who have studied the laboratory notebooks",
-     "explanation": "Holst did the delicate electrical measurements, and some accounts say he was first to see the resistance vanish. Some historians hold that he should be named as co-discoverer. He later founded a famous industrial laboratory."
+     "who": "Historians who read the old notebooks",
+     "explanation": "Holst did the difficult electrical measurements, and he may have been the first person to see it happen. Some of them say his name should be there along with Onnes. He later started a famous laboratory of his own."
     }
    ],
    "art": "A graph with temperature along the bottom and resistance up the side: a line sloping gently down and then dropping straight to zero at 4.2 kelvins.",
    "context": "This card says what a superconductor is and credits the people who took the readings.",
-   "tier": "req"
+   "tier": "req",
+   "more": [
+    "On 8 April 1911, in Leiden in the Netherlands, they cooled some mercury with liquid helium, down to about 4 kelvins. That's 269 degrees below zero! And at that point the resistance didn't just become small. It was suddenly gone. They checked their instruments, because they thought something was wrong. But it was true. A material like this is called a superconductor.",
+    "So what happens if you start a current in a ring made of a superconductor, and then take the battery away? The current keeps going, round and round. In one test it went on for more than two years, and nobody could measure any loss at all.",
+    "And who found it? The prize went to Heike Kamerlingh Onnes, the head of the laboratory. But Gilles Holst was the one taking the readings that day, and Gerrit Flim was running the cooling machine. Their names are not in most books."
+   ]
   },
   {
-   "concept": "A superconductor also pushes magnetic fields out of itself, which is why a magnet floats above it",
+   "concept": "A superconductor also pushes magnets' fields out of itself. That's why a magnet can float above it",
    "status": "defined",
    "definition": "The Meissner effect is the pushing out of a magnetic field from the inside of a material as it becomes a superconductor.",
-   "description": "For twenty years a superconductor was thought of as simply a perfect conductor. In 1933 Walther Meissner and Robert Ochsenfeld in Berlin found something more. When a material turns superconducting, any magnetic field inside it is pushed out. Currents start up by themselves in its surface, and they make a field that exactly cancels the field inside. A perfect conductor would not do this. It would simply keep whatever field it already had. So superconductivity is a state of matter of its own, as different from an ordinary metal as ice is from water. Since the superconductor pushes the magnet's field away, a small magnet placed above it is held up in the air. This needs very cold liquids and is seen in laboratories and videos, and not at home.",
+   "description": "You may have seen a video of a small magnet floating in the air over a black disc, with cold mist all around. Nothing is holding it up, no thread, no glue. The disc is a superconductor. So why does the magnet float?",
    "examples": [
-    "In some superconductors the magnet's field threads through in thin tubes, and these pin the magnet in place so firmly that the pair can be turned upside down.",
-    "If the field is made too strong, the superconductivity is destroyed and the material becomes an ordinary metal again."
+    "In some superconductors the field does get in, but only through very thin tubes, and these tubes hold the magnet in its place. Then you can even turn the whole thing upside down and the magnet won't fall.",
+    "If you bring a magnet that is too strong, it stops being a superconductor and becomes an ordinary metal again.",
+    "Please don't try this at home. It needs liquids so cold that they can hurt your skin badly."
    ],
    "perspectives": [],
-   "one_view": "The pushing out of magnetic fields is a standard test for superconductivity, and every claimed superconductor is expected to pass it. Science uses the word 'matter' for whatever has mass and takes up room, and has no final definition of it.",
+   "one_view": "Scientists use this as a test. If someone says they have found a new superconductor, it has to push the field out as well.",
    "art": "A dark disc sitting in a shallow dish of cold mist with a small cube magnet floating a finger-width above it, and curved field lines bending round the disc.",
    "context": "This card gives the second mark of a superconductor, and why it counts as a separate state of matter.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Around a magnet there is a magnetic field, the area where it can pull or push. This field goes through most things, through your hand, through a book, through copper. But in 1933 Walther Meissner and Robert Ochsenfeld in Berlin found that when a material becomes a superconductor, it pushes the field out of itself. Small currents start flowing in its surface, all by themselves, and they make their own field which cancels the magnet's field inside.",
+    "So the magnet and the disc are pushing each other away, and if the push is as strong as the magnet's weight, the magnet stays up there.",
+    "But isn't that just because there is no resistance? No, and this is what surprised everyone. If it only had zero resistance, it would keep whatever field was already inside. It wouldn't throw it out. So a superconductor is not just a very good wire. It's a different state altogether, like ice is different from water."
+   ],
+   "pics": [
+    {
+     "art": "Left: field lines of a magnet pass straight through an ordinary warm disc. Right: the same disc when cold, with the lines bending around it and the magnet floating above.",
+     "caption": "The same disc, warm and then very cold. The curved lines are the magnet's field."
+    }
+   ]
   },
   {
-   "concept": "Why resistance vanishes: electrons join in pairs, and all the pairs move as one wave",
+   "concept": "Why does the resistance go? The electrons join up in pairs, and all the pairs move together like one wave",
    "status": "defined",
    "definition": "In an ordinary superconductor, electrons are linked in pairs through tiny movements of the positive ions of the metal. The pairs all share one quantum state, so they cannot be knocked off course one at a time.",
-   "description": "Resistance comes from electrons being knocked about one at a time by the jiggling atoms. In 1957 John Bardeen, Leon Cooper and Robert Schrieffer explained how that can stop. An electron moving through a metal pulls the positive ions slightly towards its path. A second electron is attracted to that slightly positive trail. So two electrons, which normally repel each other, become weakly linked through the ions. A linked pair behaves like a single particle of the kind that can share a state. At low temperature all the pairs fall into one shared wave that fills the whole wire. To slow the current you would have to disturb all the pairs at once, and a single jiggling atom cannot do that.",
+   "description": "Imagine you are walking through a crowded market. People keep bumping into you, so you slow down. An electron in an ordinary wire is a bit like that. The atoms are jiggling, the electrons get knocked about one at a time, and that's resistance. So how can it stop completely? It took people forty-six years to find out. John Bardeen, Leon Cooper and Robert Schrieffer explained it in 1957.",
    "examples": [
-    "A clue came in 1950: a metal made of heavier atoms of the same element becomes a superconductor at a slightly lower temperature. So the ions must be part of the cause.",
-    "Schrieffer was a student, and by his own account the idea for describing the paired electrons came to him on an underground train in New York."
+    "How did they guess the ions had something to do with it? In 1950 people found that if you make the same metal with slightly heavier atoms, it has to be cooled a little more. Why would the weight of the atoms matter, if only the electrons were doing it?",
+    "Schrieffer was still a student then. He said the idea of how to write it down came to him in an underground train in New York."
    ],
    "perspectives": [],
-   "one_view": "The theory of Bardeen, Cooper and Schrieffer predicts measured values for metals such as lead and tin closely and is accepted for them. Bardeen is the only person to have received the Nobel Prize in physics twice, for the transistor and for this. The lesson 'Strange states of matter' describes the same kind of shared wave in helium and in cold gases.",
+   "one_view": "For metals like lead and tin, this explanation gives numbers very close to what we measure, so physicists accept it. John Bardeen is the only person who got the Nobel Prize in physics twice, once for the transistor and once for this. In 'Strange states of matter' you will find the same kind of wave in helium.",
    "art": "A lattice of plus ions with one electron leaving a slightly bunched trail behind it and a second electron following the trail, and above, many such pairs joined by one long smooth wave.",
    "context": "This card explains why a superconductor has no resistance.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "The atoms in a metal have given away some electrons, so what is left of each atom is positive. We call them ions. When an electron goes past, these positive ions are pulled a little towards the electron's path. So now there's a place behind the electron that is slightly more positive than usual. And another electron gets attracted to that. But don't two electrons push each other away? Yes, they do. Here the small pull from the ions wins, but only if it's very cold. So the two become a pair, very loosely joined, and they can be quite far apart.",
+    "And pairs can do something that single electrons can't. All of them can be in the same state together, like one big wave filling the whole wire. Now if an atom wants to knock one pair, it's not enough to disturb that one. It would have to disturb all of them, and a little jiggle can't do that. So nothing slows them down."
+   ]
   },
   {
-   "concept": "In 1986 a ceramic became a superconductor at a temperature nobody expected, and there is still no agreed explanation",
+   "concept": "In 1986 something like a clay pot became a superconductor, and we still don't know exactly why",
    "status": "debated",
    "definition": "High-temperature superconductors are materials, many of them oxides of copper, that become superconducting well above the temperatures at which metals do. How their electrons pair is not agreed.",
-   "description": "By the 1980s the record stood at about 23 kelvins, and many physicists believed about 30 was the limit. Ceramics, the family of materials that includes clay pots, are usually insulators. In 1986 Georg Bednorz and Alex Müller in Zurich tried one anyway, an oxide containing copper, and it became a superconductor at about 35 kelvins. Within months Paul Chu, Maw-Kuen Wu and their teams found a related oxide that works at 93 kelvins. That mattered a great deal. It is above 77 kelvins, the temperature of liquid nitrogen, which is cheap, where liquid helium is costly. Nearly forty years later, physicists agree that the electrons form pairs. They do not agree on what links them. The pairing through ions that works for metals is too weak.",
+   "description": "Would you try to pass electricity through a clay cup? Ceramics are usually insulators, so nobody expected much from them. The best superconductor at that time needed 23 kelvins, which is 250 degrees below zero, and many physicists were sure it could never go much higher than 30. Then in 1986 Georg Bednorz and Alex Müller in Zurich tried a ceramic with copper and oxygen in it. It became a superconductor at about 35.",
    "examples": [
-    "A meeting of physicists in New York in March 1987 on the new materials ran through the night, with a huge crowd packing the hall.",
-    "Within weeks of the news, laboratories in India, including C. N. R. Rao's, had made the new oxides and were studying them."
+    "In March 1987 there was a meeting about these new materials in New York. So many physicists came that they couldn't all fit in the hall, and the talks went on through the night.",
+    "Laboratories in India, including C. N. R. Rao's in Bengaluru, had made the new materials within weeks."
    ],
    "perspectives": [
     {
      "who": "Philip Anderson, with Ganapathy Baskaran of Chennai and Zou Zhou, in 1987",
-     "explanation": "In these oxides, they proposed, neighbouring electrons are already linked in pairs by their magnetism, even in the insulating state. Remove some electrons and the pairs become free to move. This 'resonating valence bond' idea is still one of the leading approaches."
+     "explanation": "They said that the electrons next to each other are already in pairs, because each electron is like a tiny magnet and neighbours line up in opposite directions. Take out a few electrons, and the pairs become free to move. Many people still work on this idea."
     },
     {
-     "who": "Other theorists, such as Douglas Scalapino and David Pines",
-     "explanation": "They hold that the electrons are paired by passing ripples of magnetism between them, in a way closer to the older theory with magnetism in place of the ions. Experiments have not yet clearly chosen between the accounts."
+     "who": "Douglas Scalapino, David Pines and others",
+     "explanation": "They say it is closer to the old explanation. There the electrons were joined by the movement of ions. Here it is small ripples of magnetism passing between them. The experiments have not settled who is right."
     }
    ],
    "art": "A thermometer with marks at 4, 23, 35, 77 and 93 kelvins, a jug labelled liquid nitrogen at 77, and a small black ceramic tablet beside the 93 mark.",
    "context": "This card tells of a discovery that broke a believed limit, and of a theory that is still missing.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "Everyone rushed to their laboratories. Within months Paul Chu and Maw-Kuen Wu and their teams had one that worked at 93 kelvins. That's still very cold, 180 degrees below zero. So why were they so excited? Because liquid nitrogen is at 77 kelvins, and it is cheap, about as cheap as milk in many places. Liquid helium, which you needed earlier, costs much, much more.",
+    "So how does it work? The electrons make pairs here too, everyone agrees on that. But what is joining them? The pull of the ions, which we saw in the last card, is too weak to do it at these temperatures. It's been almost forty years, and we still don't know."
+   ]
   },
   {
-   "concept": "Claims of superconductors at room temperature are tested by other laboratories, and several have not survived",
+   "concept": "People have said many times that they found a superconductor for a warm room. Then others tried it",
    "status": "debated",
    "definition": "A room-temperature superconductor would have zero resistance at about 20 to 30 degrees Celsius. Some materials come close under enormous pressure. No claim at ordinary pressure has been confirmed.",
-   "description": "A superconductor that worked in a warm room, without squeezing, would change how electricity is carried and stored. So claims draw great attention, and they must pass a hard test: other laboratories must be able to repeat them. Since 2015, compounds rich in hydrogen have been shown to superconduct at up to about minus 23 degrees Celsius. They do so only when squeezed between diamonds to more than fifteen lakh times the pressure of the air. In July 2023 a team in Korea announced a material called LK-99 that they said worked in a warm room at ordinary pressure. Within weeks, laboratories around the world had made it, among them the National Physical Laboratory in Delhi. They found no superconductivity. The odd readings were traced to an impurity of copper sulphide.",
+   "description": "What if we had a superconductor that worked in your room, without any cooling? Wires could carry electricity across the whole country with no loss. Whoever found it would be famous the same day! So every time someone says they have it, the whole world looks. And then other laboratories make the same material and test it. If it's true, it should work for them too, right?",
    "examples": [
-    "In 2018 two researchers in Bengaluru reported signs of superconductivity near room temperature in tiny grains of gold and silver. Another physicist noticed that two separate curves in their paper had the same pattern of random wiggles. The claim has not been confirmed by others.",
-    "Two widely reported papers from an American laboratory, published in 2020 and 2023, were later withdrawn by the journal after doubts about how the data had been handled."
+    "In 2018 two researchers in Bengaluru, Dev Kumar Thapa and Anshu Pandey, said they saw signs of it near room temperature, in tiny grains of gold and silver. Another physicist looked carefully at their graphs, and saw that two different lines had exactly the same little wiggles. That shouldn't happen. No other laboratory has confirmed it so far.",
+    "Two papers from a laboratory in America, in 2020 and 2023, were taken back by the journal, because there were doubts about how the numbers were handled."
    ],
    "perspectives": [
     {
-     "who": "Physicists who think a room-temperature superconductor at ordinary pressure will be found",
-     "explanation": "No law of physics forbids it, the record has risen from 4 kelvins to roughly 250 in a century, and the hydrogen compounds prove that the pairing can survive heat."
+     "who": "Physicists who think we will find one",
+     "explanation": "No law says it is impossible. In about a hundred years we have gone from 4 kelvins to about 250, and the hydrogen materials show that the pairs can survive without extreme cold."
     },
     {
-     "who": "Physicists who are doubtful",
-     "explanation": "Every material that works when warm needs crushing pressure, and every claim without pressure has failed checking. They warn that the size of the prize tempts people to announce too soon."
+     "who": "Physicists who doubt it",
+     "explanation": "Everything that works near room temperature needs that crushing pressure, and everything without the pressure has failed when others tested it. They also say that with such a big prize, people announce too early."
     }
    ],
    "art": "A small dark flake between the tips of two diamonds pressed together, and beside it a row of laboratory benches in different countries each holding the same small grey pellet.",
    "context": "This card shows how science checks an exciting claim, with examples from Korea, India and the United States.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "In July 2023 a team in Korea said they had one, and they called it LK-99. Within weeks people all over the world were making it, also in Delhi at the National Physical Laboratory. And did it work? No. Nobody else found superconductivity. The strange readings had come from another material that got mixed in, copper sulphide.",
+    "But there is something real too. Since 2015 we know that some materials with a lot of hydrogen become superconductors at about 23 degrees below zero. That's as cold as a winter day in Ladakh, much warmer than all the others. So why don't we use them? Because you have to squeeze them between two diamonds, with a pressure more than fifteen lakh times that of the air around you. The moment you stop squeezing, it's over."
+   ]
   },
   {
-   "concept": "Superconductors at work: scanners, particle rings, fusion magnets and floating trains",
+   "concept": "Where are superconductors used today? In hospital scanners, in huge science machines, and in a train that floats",
    "status": "defined",
    "definition": "A coil of superconducting wire can carry a very large current without heating, and so can make a magnetic field far stronger and steadier than an ordinary electromagnet can.",
-   "description": "An electromagnet made of copper wire heats up, and the stronger the field you want, the worse the heating. A coil of superconducting wire has no such limit. The scanners in hospitals that make pictures of the inside of the body, called MRI scanners, use such coils, kept at about 4 kelvins by liquid helium. So do the ring of magnets at the particle laboratory CERN and the magnets that hold the plasma in fusion machines, including one at Gandhinagar in Gujarat. In Japan a test train floating on superconducting magnets reached 603 kilometres per hour in 2015. A different device is made of a superconducting ring with two thin breaks. It measures magnetic fields so faint that it can pick up the signals of a working brain from outside the head.",
+   "description": "Maybe someone in your family has gone for an MRI scan. You lie inside a big round machine, it makes loud noises, and the doctors get pictures of the inside of your body. For that you need a very strong magnet. You can make a magnet by passing current through a coil of wire. But if you want it that strong, a copper coil gets so hot that it's very hard to keep it going.",
    "examples": [
-    "The magnetic field of the brain is about a hundred million times weaker than the Earth's, or weaker still.",
-    "The current in a hospital scanner's coil is started once and can then circle for years. The helium keeps it cold."
+    "When your brain works, it makes a magnetic field too, a very, very weak one, more than ten crore times weaker than the Earth's. A tiny ring of superconductor with two thin breaks in it can pick that up from outside your head.",
+    "How does a coil with current become a magnet? That's in the lessons on electromagnets."
    ],
    "perspectives": [],
-   "one_view": "These uses are everyday engineering. The lessons on electromagnets explain how a coil makes a magnetic field.",
+   "one_view": "These are machines people use every day, so there's no argument about this one.",
    "art": "Four small pictures: a hospital scanner with a person lying in its tunnel, a curved row of long blue magnets in a tunnel, a train floating above a track, and a helmet of sensors on a child's head.",
    "context": "This card lists what superconductors are used for today.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "A coil made of a superconductor doesn't heat up, because there is no resistance. So that's what is inside an MRI machine. Liquid helium keeps the coil at about 4 kelvins. They start the current once, and it goes on for years, without a battery and without a plug for the coil. The electricity is needed only for the cooling and for everything else in the machine.",
+    "The same kind of coils are used at CERN in Europe, in a ring 27 kilometres long, to bend the path of very fast particles. And in Gandhinagar in Gujarat, scientists use them to hold very hot gas in its place, in a machine that studies how the Sun makes its energy. In Japan a test train floats above its track with such magnets. In 2015 it went at 603 kilometres an hour."
+   ]
   },
   {
-   "concept": "At a few nanometres across, a material's colour depends on its size: red gold, and quantum dots",
+   "concept": "Gold is yellow. But if you make the pieces small enough, gold is red",
    "status": "defined",
    "definition": "A nanometre is a billionth of a metre. A nano-material has pieces between about 1 and 100 nanometres across. At that size the same substance can have a different colour and different behaviour, set by the size of the pieces.",
-   "description": "A hair is about 80,000 nanometres thick, and a small atom is about a fifth of one nanometre across. A lump of gold is yellow. Gold in pieces about 20 nanometres across, spread through glass or water, looks ruby red. In so small a piece all the free electrons slosh together, and they take up green light most strongly. In 1857 Michael Faraday made such red gold in water, and some of his bottles are still red today. Semiconductors change even more. A crystal of one compound that is 6 nanometres across glows red, and a crystal of the same compound 2 nanometres across glows blue. The electron's wave is squeezed into a smaller space, and a wave in a smaller space has bigger steps of energy. These crystals are called quantum dots.",
+   "description": "What colour is gold? Yellow, of course. Now break it into smaller and smaller pieces. Still yellow. But go on until each piece is only about 20 nanometres wide, and mix them in water. Now the water is red, like a ruby! It's the same gold. Nobody added any colour.",
    "examples": [
-    "A Roman glass cup from about the 4th century CE, the Lycurgus Cup, looks green with light in front of it and red with light behind it. Its glass holds tiny particles of gold and silver.",
-    "Alexei Ekimov, Louis Brus and Moungi Bawendi received the Nobel Prize in 2023 for finding and making quantum dots. Some television screens use them."
+    "Michael Faraday made red gold water in 1857. Some of his bottles are still there in London, and they're still red.",
+    "There's a Roman cup, about 1,600 years old, that looks green when light falls on it from the front, and red when you put a light inside it. The glass has tiny bits of gold and silver in it. Did the glass makers know why? We don't think so.",
+    "Alexei Ekimov, Louis Brus and Moungi Bawendi got the Nobel Prize in 2023 for quantum dots."
    ],
    "perspectives": [],
-   "one_view": "The link between the size of a particle and its colour is measured and is used in factories. It follows from the same wave rule that gives atoms their energy levels.",
+   "one_view": "We can measure how the colour changes with the size, and factories use it every day, so scientists agree on this.",
    "art": "A row of five small glass tubes glowing blue, green, yellow, orange and red, with a dot under each growing from very small to larger.",
    "context": "This card says what 'nano' means and shows that colour can depend on size alone.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "How small is that? A nanometre is so tiny that your hair is about 80,000 nanometres thick. So you could put 4,000 of those gold pieces in a line across one hair.",
+    "So why red? White light has all the colours in it. In such a small piece, all the free electrons move back and forth together, and they take in green light the most. What's left of the light when the green is gone looks red to us.",
+    "With semiconductors it's even more surprising. Take one particular compound. Make crystals 6 nanometres wide, and they glow red. Make them 2 nanometres wide, and the same compound glows blue. An electron is also a wave, and when you squeeze that wave into a smaller space, its steps of energy get bigger. Bigger steps give bluer light. These little crystals are called quantum dots, and some TV screens use them."
+   ],
+   "pics": [
+    {
+     "art": "A row of five crystals growing from 2 to 6 nanometres, glowing blue, green, yellow, orange and red.",
+     "caption": "The same material every time. Only the size is different."
+    }
+   ]
   },
   {
-   "concept": "Graphene: one layer of the carbon in a pencil, peeled off with sticky tape",
+   "concept": "Graphene is one single layer of the carbon in your pencil, and it was peeled off with sticky tape",
    "status": "defined",
    "definition": "Graphene is a sheet of carbon atoms one atom thick, joined in a pattern of hexagons. Graphite, the grey material in a pencil, is a stack of such sheets.",
-   "description": "The grey core of a pencil is graphite, which is carbon in flat sheets stacked like a pile of paper. Within a sheet the atoms are joined very strongly. Between sheets the hold is weak, which is why a pencil leaves a mark. In 2004 Andre Geim and Konstantin Novoselov in Manchester pressed sticky tape onto graphite, peeled it off, and peeled again and again. Among the flakes they found sheets a single atom thick. One sheet is called graphene. For its weight it is the strongest material ever measured. It conducts electricity very well, and it is almost transparent. A pencil flake a tenth of a millimetre thick is a stack of about three lakh sheets. The lessons on conductors mention graphene. Here you can try the peeling yourself.",
+   "description": "Take your pencil and draw a line. What came off on the paper? It's called lead, but there's no lead in it. It's graphite, which is carbon. In graphite the carbon atoms are joined in flat sheets, one on top of another, like a pile of paper. Within one sheet they hold each other very strongly. But one sheet holds the next one only weakly, so they slide off easily. And that's how a pencil writes.",
    "examples": [
-    "Halve a stack of three lakh sheets 18 times and you are down to about one sheet.",
-    "Carbon sheets rolled into tubes a nanometre wide are called nanotubes. Mildred Dresselhaus spent decades working out their properties and was known as the queen of carbon science."
+    "Here's some maths for you. If you halve a pile of three lakh sheets, and halve it again, and again, how many times till only one is left? About 18.",
+    "If you roll a sheet of graphene into a tube, you get a nanotube. Mildred Dresselhaus studied carbon like this for decades, and people called her the queen of carbon."
    ],
    "perspectives": [
     {
-     "who": "The Nobel committee, which honoured Geim and Novoselov in 2010",
-     "explanation": "They were the first to isolate single sheets, to show how to find them, and to measure how electrons move in them. That opened the whole field."
+     "who": "The Nobel committee, who gave Geim and Novoselov the prize in 2010",
+     "explanation": "They were the first to take out single sheets, show others how to find them, and measure how electrons move in them. After that thousands of people could work on it."
     },
     {
-     "who": "Other researchers, including Walter de Heer, who wrote to the committee",
-     "explanation": "Philip Wallace had worked out the theory of a single sheet in 1947, Hanns-Peter Boehm had reported very thin carbon layers in 1962, and other groups were growing thin sheets by other methods in 2004. They argued that the committee's account gave too little credit to this earlier and parallel work."
+     "who": "Some other researchers, like Walter de Heer, who wrote to the committee",
+     "explanation": "Philip Wallace had worked out how a single sheet should behave, back in 1947. Hanns-Peter Boehm saw very thin carbon layers in 1962. And others were growing thin sheets in different ways in 2004. They felt the committee didn't say enough about all these people."
     }
    ],
    "art": "A strip of sticky tape with a grey smudge being peeled from a second strip, and a zoom circle showing a flat honeycomb of atoms one layer thick.",
    "context": "This card explains what graphene is, how it was first isolated and who else had a part in it.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "So can you get just one sheet? In 2004 Andre Geim and Konstantin Novoselov in Manchester did it with sticky tape! They stuck the tape on graphite, pulled it off, and there were some layers on the tape. They folded the tape on itself and pulled it apart, and the layers got thinner. Again, and again, and again. In the end, among all the small flakes, they found some that were just one atom thick. That single sheet is called graphene.",
+    "For its weight, graphene is the strongest material anyone has measured. It conducts electricity very well, and you can almost see through it. And it's just carbon, the same as in your pencil.",
+    "How many sheets are there in a small flake from your pencil? If it's a tenth of a millimetre thick, about three lakh. In the Tape Peel Test you can try the peeling yourself."
+   ],
+   "pics": [
+    {
+     "art": "A thick stack of sheets, then half the stack on each of two tapes, then thinner, then a single sheet with its honeycomb of atoms.",
+     "caption": "Every time you peel, the pile splits and gets thinner."
+    }
+   ]
   },
   {
-   "concept": "The same sheets, twisted by about one degree, become a superconductor",
+   "concept": "Put one sheet of graphene on another, turn it by about one degree, and it becomes a superconductor",
    "status": "defined",
    "definition": "When one sheet of graphene is laid on another and turned by about 1.1 degrees, the pair shows new electrical states, including superconductivity at very low temperature.",
-   "description": "A single sheet of graphene conducts well and is not a superconductor. In 2018 a group led by Pablo Jarillo-Herrero laid one sheet on another and turned the top sheet by about 1.1 degrees. The two honeycomb patterns then drift in and out of step, and make a much larger pattern, the way two layers of net curtain do. At that exact angle the electrons are slowed almost to a stop and begin to act on each other strongly. Cooled to under 2 kelvins, the twisted pair became a superconductor. Turned on by a small voltage, it became an insulator instead. Nothing was added. The carbon atoms are the same, and only the angle between the sheets changed. Allan MacDonald and Rafi Bistritzer had predicted a 'magic angle' in 2011.",
+   "description": "Do you have mosquito netting or a net curtain at home? Put two pieces one on top of the other, and turn the upper one just a little. You will see big dark and light patches which weren't there before. Turn it a little more, and the patches change. Now do the same with two sheets of graphene.",
    "examples": [
-    "The first author of the 2018 papers, Yuan Cao, was then a young graduate student.",
-    "Hold two pieces of fine net or mesh cloth together and turn one slightly. Large bands appear and change with the angle."
+    "Yuan Cao, the first name on those papers, was a student, just 21 years old.",
+    "Rafi Bistritzer and Allan MacDonald had worked out in 2011 that something special should happen near 1.1 degrees. They called it the magic angle."
    ],
    "perspectives": [],
-   "one_view": "The result has been repeated in several laboratories. Why the twisted sheets superconduct is not yet agreed, and it is listed under open questions.",
+   "one_view": "Other laboratories have done it too and got the same result. Why it happens is still an open question, and you'll find it in our list of open questions.",
    "art": "Two honeycomb sheets laid one over the other with a small twist, making a larger flower-like pattern of light and dark patches.",
    "context": "This card shows a material's electrical state being changed by arrangement alone.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "One sheet of graphene conducts well, but it's not a superconductor. In 2018 Pablo Jarillo-Herrero and his team in America put one sheet on top of another, and turned it by about 1.1 degrees. That's very little. On a clock, the minute hand moves that much in eleven seconds! And when they cooled it to less than 2 kelvins, it became a superconductor.",
+    "Nothing was added. It's the same carbon, the same two sheets. Only the angle was different. So what does the angle do? The two honeycombs make big patches, like your nets. At just this angle the electrons become very, very slow, and then they start to affect each other strongly. By changing a small voltage, the team could also make the same two sheets stop conducting. So it's a superconductor or an insulator, whichever they want.",
+    "But why do the slow electrons pair up? We don't know yet."
+   ],
+   "pics": [
+    {
+     "art": "Two honeycomb nets, first exactly on top of each other, then with the upper one turned a little so that large light and dark patches appear.",
+     "caption": "Left: two nets lying exactly the same way. Right: one is turned a little. (We turned it more than 1.1 degrees here, so that you can see the patches.)"
+    }
+   ]
   },
   {
-   "concept": "South India's wootz steel had nano-structures in it centuries before the word existed",
+   "concept": "Smiths in South India made a famous steel, with parts in it so small that nobody could see them until 2006",
    "status": "defined",
    "definition": "Wootz was a steel made in sealed clay crucibles in South India from at least two thousand years ago. Blades forged from it have been found to contain wires and tubes a few nanometres across.",
-   "description": "Long before anyone spoke of nano-materials, smiths in South India were making one. They sealed iron with plant matter in small clay pots and heated them for hours, until the iron took up carbon and melted into a small cake of steel. In Tamil the steel is called urukku and in Kannada ukku, and traders turned the word into 'wootz'. The cakes were carried to West Asia and forged into the famous Damascus blades, which had a wavy pattern on the surface and kept a very sharp edge. In 2006 a team in Dresden in Germany dissolved a piece of a 17th-century blade in acid and looked at what was left with a powerful microscope. They found wires of hard iron carbide a few nanometres thick, and carbon nanotubes.",
+   "description": "More than two thousand years ago, smiths in South India put iron and some bits of plants into a small clay pot, closed it, and kept it in a very hot fire for hours. The iron took in carbon from the plants, it melted, and when they broke the pot open there was a small round cake of steel. In Tamil it's called urukku, and in Kannada ukku. Traders from far away couldn't say it properly, and it became 'wootz'.",
    "examples": [
-    "Traces of early crucible steel-making have been found at sites in Tamil Nadu and Telangana.",
-    "The skill died out in the 1800s, and modern smiths and scientists are still trying to reproduce the old blades fully."
+    "People have found old places where this steel was made, in Tamil Nadu and in Telangana.",
+    "In the 1800s this work stopped, and the knowledge was lost. Smiths and scientists today are still trying to make blades exactly like those."
    ],
    "perspectives": [
     {
-     "who": "The Dresden team, in 2006",
-     "explanation": "The nano-wires and tubes may explain how the blades could be both very hard and not brittle. The smiths had found, by long trial, a recipe that grows them."
+     "who": "The team in Dresden, in 2006",
+     "explanation": "They think the tiny wires and tubes may be the reason the blades were so hard, and still didn't break easily. The smiths tried for generations, and found a way of making steel that grows them."
     },
     {
-     "who": "Other metallurgists, such as John Verhoeven, who worked with a bladesmith to remake the steel",
-     "explanation": "They hold that the blade's qualities are explained by bands of carbide particles formed around traces of elements in the Indian ores, and that the role of the nanotubes is unproved. The rods seen under the microscope, they say, may be iron carbide and not nanotubes. Both sides agree that the smiths' knowledge was real and was gained without any theory of atoms."
+     "who": "Others who study metals, like John Verhoeven, who made such steel again with a bladesmith",
+     "explanation": "They say bands of a hard material called carbide explain it, and that these formed because of small amounts of other elements in the Indian iron. They are not sure the tubes did anything, or even that they were nanotubes. But both sides agree that the smiths really knew their work."
     }
    ],
    "art": "A small clay crucible broken open to show a round cake of steel, a curved blade with a wavy watered pattern beside it, and a zoom circle showing fine threads.",
    "context": "This card credits South Indian steel-makers with a nano-structured material, and gives the argument about what made it special.",
-   "tier": "opt"
+   "tier": "opt",
+   "more": [
+    "These cakes were carried to West Asia, and the smiths there made swords out of them, the Damascus blades. They were famous everywhere. They had a pattern like flowing water on the surface, and they stayed sharp for very long.",
+    "In 2006 a team in Dresden in Germany took a tiny piece of a blade from the 1600s, dissolved it in acid, and looked at what was left under a very strong microscope. They found wires only a few nanometres thick, and tiny tubes of carbon. Nanotubes, in a sword made centuries before anyone had that word!",
+    "Did the smiths know? They didn't know about atoms. But they knew exactly which iron, which plants, how hot and how long, and they could make it again and again. That's also knowing, isn't it?"
+   ]
   },
   {
-   "concept": "Living beings built nano-materials long before people did",
+   "concept": "Peacocks, geckos, lotus leaves and bacteria were building at this tiny size long before us",
    "status": "defined",
    "definition": "Many living beings grow structures a few tens or hundreds of nanometres across, which give them colours, grip, water-shedding surfaces or a magnetic sense.",
-   "description": "The blue of a peacock's feather is not a dye. The feather holds rows of tiny rods, spaced a few hundred nanometres apart, and only blue and green light is reflected strongly from spacings of that size. A gecko walks up glass on millions of hairs, each splitting into tips roughly 200 nanometres wide, so fine that they cling by the weak attraction between molecules. A lotus leaf is covered in bumps of wax so small that water cannot wet it, and drops roll off carrying the dust. Some bacteria who live in mud grow chains of magnetic crystals, each about 50 nanometres long, inside their single cell. The chain acts as a compass needle, and the bacteria swim along the Earth's magnetic field.",
+   "description": "The next time you find a peacock feather, turn it slowly in the light. The blue changes, doesn't it? If it was a dye, like the blue in your shirt, it would stay the same from every side. There's no blue dye in the feather. There are rows of very tiny rods, a few hundred nanometres apart, and rows with that spacing send back mostly blue and green light to your eyes.",
    "examples": [
-    "The Italian doctor Salvatore Bellini reported the magnetic bacteria in 1963, and his report stayed almost unread. Richard Blakemore found them again in 1975.",
-    "Engineers have copied the gecko's hairs to make dry sticky pads and the lotus leaf to make paints that stay clean."
+    "Salvatore Bellini, a doctor in Italy, saw these bacteria in 1963 and wrote about them, but hardly anyone read it. Richard Blakemore found them again in 1975.",
+    "People have learnt from all of them. There are dry sticky pads made like a gecko's toe, and paints that stay clean like a lotus leaf."
    ],
    "perspectives": [],
-   "one_view": "These structures have been photographed with electron microscopes and measured. Scientists agree on how each one works.",
+   "one_view": "All of this has been photographed with electron microscopes and measured, and scientists mostly agree on how each one works.",
    "art": "Four zoom circles: rows of tiny rods in a peacock feather, the split hair tips of a gecko's toe, a water drop sitting on a bumpy lotus leaf, and a bacterium with a chain of dark crystals inside.",
    "context": "This card shows that nano-materials are common in the living world.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "And how does a gecko walk up the wall, and even on the ceiling? No glue, no suction. Under each toe there are lakhs of tiny hairs, and each hair splits into hundreds of tips, only about 200 nanometres wide. All molecules attract each other a little when they're very, very close. These tips are so fine that they get that close to the wall. One tip holds almost nothing, but with crores of them the gecko can hang from one toe!",
+    "Pour some water on a lotus leaf, and the drops roll away like beads and take the dust along. The leaf has tiny bumps of wax, so the water can't spread.",
+    "The ones who surprise me most are some bacteria living in the mud. Inside their one single cell they make a row of tiny magnets, each about 50 nanometres long. The row works like the needle of a compass, and they swim along the Earth's magnetic field."
+   ]
   },
   {
-   "concept": "Are nano-materials safe for bodies, rivers and soil? The evidence is incomplete",
+   "concept": "Are such tiny materials safe, for us and for those who live in the rivers? We don't know enough yet",
    "status": "debated",
    "definition": "Because a substance in nano-sized pieces can behave differently from the same substance in bulk, its effects on living beings have to be tested separately, and for many nano-materials this has only partly been done.",
-   "description": "A material that changes colour and strength when made small may also change in how it acts on living cells. Very small particles can pass through barriers in a body that stop larger ones. Silver in nano-sized pieces kills bacteria, so silver has been put into socks, bandages and washing machines. Studies have shown that much of it washes out into drains. It can then harm the helpful bacteria who clean waste water and who live in river mud. Some nano-materials have been tested and found harmless in normal use. For many others the long-term studies have not been done. This is not a reason for fear of everything called nano. It is a reason to ask, of each new material, where it will end up and who will meet it there.",
+   "description": "If something changes its colour when you make it very small, couldn't it also change what it does inside a living body? Yes, it could. Very tiny pieces can get into places where bigger ones can't go. So we have to check.",
    "examples": [
-    "Nano-sized titanium dioxide is used in many sunscreens. Tests show it stays on the surface of healthy skin, and its effect on corals and sea life is still being studied.",
-    "Soot from diesel engines and cooking fires is a nano-material nobody designed, and it is a well-known danger to lungs."
+    "Many sunscreens have tiny pieces of titanium dioxide. Tests show that they stay on top of healthy skin and don't go in. What they do to corals and others in the sea is still being studied.",
+    "Smoke from diesel engines and from cooking fires also has nano-sized bits. Nobody designed those, and we know very well that they harm the lungs."
    ],
    "perspectives": [
     {
-     "who": "Makers of nano-materials and many toxicologists",
-     "explanation": "Most engineered nano-materials are bound inside solid products and never reach a body. Those tested at realistic amounts have mostly shown little harm. Rules should be based on measured risk, material by material."
+     "who": "Companies who make nano-materials, and many scientists who study poisons",
+     "explanation": "Mostly these tiny pieces are fixed inside something solid and never come out. The ones tested in normal amounts have mostly done little harm. So they say, check each material separately and then decide."
     },
     {
-     "who": "Environmental scientists and public-health groups",
-     "explanation": "Products are being sold faster than they are studied, and the beings most exposed are bacteria, worms and fish, who are seldom tested. They argue that a material should be shown to be safe before it is washed into rivers, and not after."
+     "who": "Scientists who study rivers and soil, and public-health groups",
+     "explanation": "Things are being sold faster than anyone can test them. The ones who get most of it are bacteria, worms and fish, and they're hardly ever tested. So they say, first show that it's safe, and only then let it go into the river."
     }
    ],
    "art": "A sock in a washing machine with tiny specks flowing out through a pipe into a river, where small fish and a zoom circle of bacteria are shown.",
    "context": "This card asks what happens to nano-materials after use, with the views of those who make them and those who study rivers.",
-   "tier": "rec"
+   "tier": "rec",
+   "more": [
+    "Take silver. Tiny pieces of silver kill bacteria, so companies put them in socks, in bandages, even in washing machines. Your socks don't smell, very nice! But when you wash them, a lot of the silver comes out and goes down the drain. And then? There are bacteria who clean our dirty water, and bacteria who live in the mud of the river, and we need them. The silver can't tell which bacteria are which. It can harm them too.",
+    "So should we be afraid of everything that says nano? No. Some of these materials were tested and nothing bad was found when people used them normally. But many others have not been tested for long enough. So with every new material we should ask: where will it go after we have used it? And who lives there?"
+   ]
   }
  ],
  "agreed": [
   {
-   "text": "The volt is now defined with the help of superconductors.",
-   "evidence": "In 1962 Brian Josephson, a 22-year-old student in Cambridge, predicted that pairs of electrons would tunnel between two superconductors across a thin barrier, and that a steady voltage across it would produce a current that swings at an exact rate. John Bardeen publicly doubted him. Experiments confirmed the effect within a year, and national laboratories now use arrays of such junctions as their standard for the volt."
+   "text": "Today the whole world measures the volt with the help of superconductors.",
+   "evidence": "If you put two superconductors very close, with a very thin wall between them, pairs of electrons tunnel through the wall. Brian Josephson worked this out in 1962, when he was a student of 22. He also said that if you put a steady voltage across the wall, the current will swing back and forth at an exact rate. John Bardeen, who already had a Nobel Prize, said in public that he didn't believe it. Within a year experiments showed that the student was right. The swinging is so exact that laboratories now use it to check what one volt is."
   },
   {
-   "text": "Many other materials can be peeled or grown as sheets one or a few atoms thick.",
-   "evidence": "Since 2004, single layers have been made of boron nitride, which is an insulator, and of molybdenum disulphide, which is a semiconductor, among many others. Researchers stack different sheets like the pages of a book to make new materials."
+   "text": "Graphene is not the only one. Many other materials can also be made one atom or a few atoms thick.",
+   "evidence": "Since 2004 people have made single sheets of boron nitride, which is an insulator, and of molybdenum disulphide, which is a semiconductor, and many more. They put different sheets on top of each other, like making a sandwich, and get materials that nobody had before."
   },
   {
-   "text": "Silicon for chips is grown as single crystals weighing a hundred kilograms or more.",
-   "evidence": "A small seed crystal is dipped into molten silicon and drawn slowly upward while turning. The atoms of the melt line up with those of the seed, and a single cylinder of crystal up to 30 centimetres across grows over a day or two. The method was first found by the Polish chemist Jan Czochralski in 1916, reportedly after he dipped his pen into molten tin by mistake."
+   "text": "The silicon for chips is grown as one single crystal, and it can weigh more than a hundred kilograms.",
+   "evidence": "They take a small crystal, just touch it to melted silicon, and pull it up very slowly while turning it. The atoms in the melted silicon join on in the same pattern as the small crystal. After a day or two there is one long round crystal, up to 30 centimetres across. Jan Czochralski in Poland found this method in 1916. The story goes that he dipped his pen into melted tin by mistake, when he wanted to dip it in the ink!"
   }
  ],
  "challenging": [
   {
-   "claim": "A superconductor that works at room temperature and ordinary pressure will be found.",
-   "who": "Many researchers in the field, against a cautious group who point to the record of failed claims",
-   "for": "No known law forbids it. Hydrogen-rich compounds already superconduct at about minus 23 degrees Celsius under pressure, and the record has risen steadily for a century.",
-   "against": "Every warm superconductor found so far needs enormous pressure, and every claim at ordinary pressure, including LK-99 in 2023, has failed when others tried to repeat it.",
+   "claim": "One day we will find a superconductor that works in a warm room, without any squeezing.",
+   "who": "Many people who work on superconductors, and others who tell them to be careful",
+   "for": "No law we know says it can't be. Some materials with lots of hydrogen already do it at about 23 degrees below zero, under very high pressure. And in the last hundred years the temperature has gone up again and again.",
+   "against": "All the warm ones so far need that enormous pressure. And every time someone said they had one without the pressure, like LK-99 in 2023, others tried and it didn't work.",
    "status": "debated",
    "context": "The most sought-after material in this field. Nobody can say whether it exists."
   },
   {
-   "claim": "Tiny grains of gold and silver superconduct near room temperature.",
+   "claim": "Tiny grains of gold and silver become a superconductor near room temperature.",
    "who": "Dev Kumar Thapa and Anshu Pandey, at the Indian Institute of Science in Bengaluru, in 2018",
-   "for": "They reported a sudden drop in resistance and a sign of magnetic field being pushed out, in a material made of silver particles set in gold.",
-   "against": "The physicist Brian Skinner pointed out that two sets of their data showed the same pattern of random noise, which should not happen. No other laboratory has confirmed the effect. The authors revised their paper in 2019 and kept their claim, and as far as we found it has been neither retracted nor confirmed.",
+   "for": "They put tiny silver particles inside gold. They saw the resistance drop suddenly, and they saw signs that the magnetic field was being pushed out.",
+   "against": "Brian Skinner, another physicist, saw that two sets of their numbers had exactly the same random wiggles. Random things shouldn't repeat like that. Nobody else has been able to confirm it. In 2019 the two changed their paper but still said they were right. As far as we could find, nobody has shown yet that it's true, and they haven't taken it back either.",
    "status": "minority",
    "context": "A claim from India that was questioned openly and has not been settled. It shows how a careful reader can test a paper without doing any experiment."
   },
   {
-   "claim": "Carbon nanotubes are what made Damascus blades of wootz steel so good.",
-   "who": "Marianne Reibold, Peter Paufler and their co-authors, in 2006",
-   "for": "Nanotubes and nano-wires were found in a blade from the 1600s, and such structures are known to strengthen materials.",
-   "against": "John Verhoeven and others explain the blades' qualities by bands of carbide particles, and note that nanotubes have been looked for in only a few samples.",
+   "claim": "The Damascus blades were so good because of carbon nanotubes in the steel.",
+   "who": "Marianne Reibold, Peter Paufler and their team, in 2006",
+   "for": "They found nanotubes and very thin wires in a blade from the 1600s, and we know that such things can make a material stronger.",
+   "against": "John Verhoeven and others say bands of carbide are enough to explain it. And only a few pieces of old blades have been checked for nanotubes.",
    "status": "debated",
    "context": "A real finding whose importance is disputed."
   },
   {
-   "claim": "The shrinking of transistors has come to an end.",
-   "who": "Some heads of chip companies and engineers, against others in the same industry",
-   "for": "The cost per transistor has stopped falling, and parts are now only tens of atoms across.",
-   "against": "Stacking transistors and chips upward keeps the count rising.",
+   "claim": "Transistors have stopped shrinking.",
+   "who": "Some heads of chip companies and engineers say so, and others in the same companies say no",
+   "for": "They are not getting cheaper any more, and their parts are already only tens of atoms wide.",
+   "against": "People now stack transistors and chips on top of each other, so the number in one package keeps going up.",
    "status": "debated",
    "context": "An argument about a trend, in which both sides agree on the physical limit set by atoms."
   }
  ],
  "big_questions": [
   {
-   "q": "Chip makers remove nearly every foreign atom from silicon and then put a few back on purpose. What, then, is an impurity?",
+   "q": "Chip makers take out nearly every wrong atom from the silicon, and then they put a few back on purpose. So what is an impurity?",
    "kind": "deep",
-   "hint": "Ask who is deciding what belongs, and for what purpose."
+   "hint": "Who decides what belongs there and what doesn't? And for what?"
   },
   {
-   "q": "A hole is a missing electron, and yet it has a charge, a speed and a mass that can be measured. Can the absence of a thing be a thing?",
+   "q": "A hole is just a place where an electron is missing. But you can measure its charge, its speed and its mass. So can something that is not there be a thing?",
    "kind": "deep",
-   "hint": "Think of the empty seat in a row, a shadow, and a bubble in water. What can each of them do?"
+   "hint": "Think of the empty chair in the row, or a shadow, or a bubble in water. What can each of them do?"
   },
   {
-   "q": "In the One-Way Test, neither half of the LED could have made the gate alone. Where, then, is the gate?",
+   "q": "In the LED, neither side can be a gate alone. So where is the gate?",
    "kind": "deep",
-   "hint": "Try to point to it. Is it in the p side, in the n side, or somewhere else?"
+   "hint": "Try to put your finger on it. Is it on the p side? The n side? Or somewhere else?"
   },
   {
-   "q": "South Indian smiths made a nano-structured steel without knowing about atoms. Did they understand what they were making?",
+   "q": "The smiths in South India made steel with nano-sized parts, without knowing anything about atoms. Did they understand what they were making?",
    "kind": "big",
-   "hint": "Decide what 'understand' means. Does it need a theory, or is being able to make it again and again enough?"
+   "hint": "What does it mean to understand? Do you need to explain it, or is it enough if you can make it again and again?"
   },
   {
-   "q": "Holst took the readings, and Onnes took the prize. Bose published openly, and others took out patents. Who owns a discovery?",
+   "q": "Holst took the readings, and Onnes got the prize. Bose told everyone how he did it, and others took patents. So who does a discovery belong to?",
    "kind": "big",
-   "hint": "Think about the person with the idea, the person with the hands, and the person who paid for the laboratory."
+   "hint": "Think of the person who had the idea, the person who did it with their hands, and the person who paid for the laboratory."
   },
   {
-   "q": "Pauli, a great physicist, called semiconductors a filthy mess not worth studying. Why are experts sometimes the last to see what a neglected subject is worth?",
+   "q": "Pauli was a great physicist, and he called semiconductors a filthy mess that nobody should waste time on. How can someone who knows so much be so wrong?",
    "kind": "big",
-   "hint": "Ask what made the subject look messy in 1931, and what had to change before it looked clean."
+   "hint": "What did it really look like in 1931? And what had to change before people could see it clearly?"
   },
   {
-   "q": "Laboratories in many countries tested LK-99 within weeks and found it was not a superconductor. Was the original announcement a failure of science, or science working as it should?",
+   "q": "In a few weeks laboratories everywhere tested LK-99 and found that it didn't work. So did science fail here, or did science work well?",
    "kind": "big",
-   "hint": "List what went wrong and what went right, from the first claim to the last test."
+   "hint": "Make two lists: what went wrong, and what went right, from the first day to the last test."
   },
   {
-   "q": "Two sheets of the same carbon, turned by one degree, change from a conductor into a superconductor. Is the superconductivity in the carbon, or in the angle?",
+   "q": "Two sheets of the same carbon. You turn one of them by one degree, and it becomes a superconductor! So is the superconductor in the carbon, or in the angle?",
    "kind": "deep",
-   "hint": "Ask what you would have to list to describe the material completely."
+   "hint": "If you had to tell a friend on the phone how to make this, what would you have to tell them?"
   },
   {
-   "q": "Silver in tiny pieces kills harmful bacteria in a bandage and helpful bacteria in a river. Who should decide whether it goes into socks?",
+   "q": "Tiny silver kills the bad bacteria in your bandage. It also kills the good bacteria in the river. Who should decide if it can go into socks?",
    "kind": "big",
-   "hint": "Think about who gains, who is harmed, and which of them gets asked."
+   "hint": "Who gets something out of it? Who gets hurt? And which of them does anyone ask?"
   }
  ],
  "story": {
@@ -529,43 +688,43 @@
   "read_aloud": true,
   "note": "A made-up story set in Thanjavur in Tamil Nadu, a real centre of mridangam making. The people and the workshop are imagined. What is real: the black patch on the right-hand face of a mridangam is made from a paste of cooked rice and a dark mineral powder, built up in thin layers. C. V. Raman studied Indian drums and reported in 1920, and more fully in 1934, that the patch gives the drum overtones that fit together musically, which a plain skin does not have. The musician T. M. Krishna argues in his 2020 book Sebastian and Sons that mridangam makers, many of them from Dalit Christian families, have long been left on the edge of the music world. Pure silicon conducts poorly and doped silicon conducts well.",
   "text": [
-   "The workshop was behind a row of shops near the old palace in Thanjavur. Drums without skins stood along the wall like a row of wooden pots. Arulmary sat on the floor with a finished mridangam across her lap, rubbing black paste onto the middle of its right-hand skin with the heel of her hand.",
-   "Kamakshi, who was ten, had come with her aunt Vasuki to collect a drum for her music teacher. Vasuki aunty designed computer chips in Bengaluru and could never wait quietly anywhere. She was already walking up and down, reading messages.",
+   "The workshop was behind a row of shops near the old palace in Thanjavur. Along the wall stood drums that had no skins yet, like a row of wooden pots. Arulmary was sitting on the floor with a finished mridangam on her lap, rubbing black paste on the middle of its right side with her hand.",
+   "Kamakshi, who was ten, had come with her aunt Vasuki to pick up a drum for her music teacher. Vasuki aunty designed computer chips in Bengaluru, and she could never wait anywhere quietly. She was already walking up and down and reading her messages.",
    "'What is the black part for?' asked Kamakshi.",
-   "Arulmary did not answer in words. She picked up a second drum, one with a bare skin and no patch, and struck it. Dhup. It was a flat sound, over at once, like a slap on a full sack.",
-   "Then she struck the finished drum beside her. Dheem. The note rang, clear and sweet, and hung in the room.",
-   "'Same wood,' said Arulmary. 'Same skin, from the same goat. The only difference is the soru.' She showed the bowl: cooked rice mashed with a fine black powder. 'A little, rubbed in. Dried. A little more. Thirty layers, forty. Too little and the note is muddy. Too much and it is dead. In the middle, like this, and not at the edge.'",
-   "'So you make the skin dirty on purpose,' said Kamakshi.",
+   "Arulmary didn't say anything. She took another drum, one with a plain skin and no black patch, and hit it. Dhup. The sound was flat, and it was over at once, like when you slap a full sack of rice.",
+   "Then she hit the finished one. Dheem. This one rang, clear and sweet, and they could hear it in the room for a long time.",
+   "'Same wood,' said Arulmary. 'Same skin, from the same goat. Only the soru is different.' She showed them the bowl. It was cooked rice, mashed with a fine black powder. 'I rub in a little and let it dry. Then a little more. Thirty layers, sometimes forty. If I put too little, the sound is not clear. If I put too much, it's dead. And it has to be here, in the middle, not at the edge.'",
+   "'So you make the clean skin dirty, on purpose!' said Kamakshi.",
    "Vasuki aunty looked up from her phone. 'Say that again.'",
-   "'She puts stuff on a clean skin, and then it sings.'",
-   "'That is my whole job,' said Vasuki aunty. She came and sat down on the floor, which surprised everyone. 'We take silicon and clean it until there is not one wrong atom in a hundred crore. And that perfect silicon is useless. It hardly carries any current. Then we put in a wrong atom, phosphorus or boron. One in a million. In the right place, and not everywhere. Too little and nothing happens. Too much and it is ruined. Then it works.'",
-   "Arulmary considered this. 'You call it a wrong atom?'",
-   "'We call it a dopant. Before it goes in, the factory calls the same atom an impurity and spends crores keeping it out.'",
-   "'I would not call the soru an impurity,' said Arulmary. 'The skin without it is not a mridangam yet. It is only a skin.'",
-   "Kamakshi struck the bare drum softly with one finger. Dhup. 'Why does the patch make it ring?'",
-   "'There was a scientist who asked that,' said Vasuki aunty. 'C. V. Raman. A plain round skin makes many sounds at once, and they do not fit together, so the ear hears a thud. Raman found that the weight of the patch in the middle shifts those sounds until they fit, like the notes of a string. He wrote that the drum's acoustic perfection was a remarkable testimony to the inventiveness and musical taste of the people who first made it.'",
+   "'She takes a clean skin and puts something on it, and then it sings.'",
+   "'But that's my job! That's exactly what I do,' said Vasuki aunty. She came and sat down on the floor, and that surprised everyone. 'We take silicon and clean it till there isn't even one wrong atom in a hundred crore. And then that perfect silicon is no use to us. It hardly carries any current. So we put in a wrong atom, phosphorus or boron, just one in ten lakh, in the right place. If we put too little, nothing happens. If we put too much, it's spoilt. Just right, and it works.'",
+   "Arulmary thought about it. 'You call it a wrong atom?'",
+   "'We call it a dopant. But before we put it in, the same atom is called an impurity, and the factory spends crores of rupees to keep it out.'",
+   "'I wouldn't call the soru an impurity,' said Arulmary. 'Without it this is not a mridangam yet. It's only a skin.'",
+   "Kamakshi hit the plain drum softly with one finger. Dhup. 'But why does the patch make it ring?'",
+   "'There was a scientist who asked the same thing,' said Vasuki aunty. 'C. V. Raman. When you hit a plain round skin, it makes many sounds together, and they don't match each other. So you hear a thud. Raman found that the patch makes the middle heavier, and that changes the sounds, till they match like the notes of a string. He wrote that the people who first made this drum must have been very inventive, and must have had a very good ear for music.'",
    "'Did he write their names?' asked Arulmary.",
-   "Vasuki aunty was quiet for a moment. 'No. I do not think he knew them.'",
-   "'My grandfather made drums for great players,' said Arulmary. 'The player's name is on the concert poster. I have never seen a maker's name on a poster.' She said it without anger, as a fact about posters.",
-   "Kamakshi looked at the patch. It was a little thicker in the middle and thinned to nothing at its edge, as smooth as a river stone.",
-   "'How do you know when it is right?'",
-   "'I strike it and listen. Then I add a little, or I scrape a little off.'",
-   "'We do the same,' said Vasuki aunty. 'We measure, and add, and measure. Only our hammer is electricity.'",
+   "Vasuki aunty didn't answer for a moment. 'No. I don't think he knew them.'",
+   "'My grandfather made drums for very famous players,' said Arulmary. 'The player's name is on the poster. I have never seen the drum maker's name on one.' She wasn't angry. She said it the way you would say that it rained yesterday.",
+   "Kamakshi looked closely at the patch. It was thicker in the middle, and got thinner and thinner till there was nothing at the edge. It felt very smooth.",
+   "'How do you know when it's done?'",
+   "'I hit it and listen. Then I put a little more, or I scrape a little off.'",
+   "'So do we,' said Vasuki aunty. 'We measure, we add a little, we measure again.'",
    "'But you know why yours works,' said Kamakshi. 'You know about the atoms.'",
-   "'I know the theory,' said Vasuki aunty. 'She knows the note. If you gave me this bowl I could not make that drum ring in a year. And the people who first made the patch had no theory at all. They had ears, and patience, and each other.'",
+   "'I know why, yes,' said Vasuki aunty. 'But she can hear when it's right. If you gave me this bowl, I couldn't make that drum ring even in a year. And the first people who made the patch didn't know why either. They listened, they tried again and again, and they taught each other.'",
    "Arulmary held out the bowl. 'Put your finger in.'",
-   "Kamakshi did. The paste was warm and gritty.",
-   "'On the bare one. In the middle. A very little.'",
-   "Kamakshi rubbed a dab the size of a coin onto the plain skin. Arulmary fanned it dry with a piece of cardboard and nodded at her to strike.",
-   "It was still mostly a thud. But somewhere inside the thud there was now the thin beginning of a note.",
-   "'Thirty-nine layers to go,' said Arulmary.",
-   "Kamakshi struck it again and listened. She wondered how many people had listened to that thin note before anyone wrote a word about it, and what else was known only in somebody's hands."
+   "Kamakshi did. The paste was warm, and it felt like wet sand.",
+   "'Now on the plain one. In the middle. Very little.'",
+   "Kamakshi rubbed on a small bit, about as big as a coin. Arulmary fanned it dry with a piece of cardboard, and showed her with her hand: now hit it.",
+   "It was still a thud, mostly. But there was something else in it now, very faint. Was that a note?",
+   "'Only thirty-nine more layers,' said Arulmary.",
+   "Kamakshi hit it again and listened. How many people had sat like this and listened, before anyone wrote a word about it? And what else do people know with their hands, that nobody has written down yet?"
   ],
-  "epiphany": "Kamakshi saw that the patch on the drum and the dopant in a chip are the same kind of thing: a small amount of something foreign, put in the right place, that makes a material do what the pure material cannot. She also saw that people can know this in their hands for centuries before anyone explains it, and that those people are seldom named.",
+  "epiphany": "The black patch on the drum and the few different atoms in a chip do the same kind of work. Each one is a little bit of something else, in the right place, and then the material can do what it couldn't do when it was pure. And Kamakshi saw one more thing. People can know how to do something with their hands for hundreds of years before anyone explains it, and we hardly ever hear their names.",
   "ask": [
-   "Arulmary would not call the soru an impurity, and the chip factory calls phosphorus one until it is needed. Who is right about the word?",
-   "Vasuki aunty knew the theory and could not make the drum ring. Arulmary could make it ring and had no theory of sound waves. What does each of them know?",
-   "Raman praised the inventors of the drum and did not name any maker. What would it have taken for him to be able to name them?"
+   "Arulmary says the soru is not an impurity. The chip factory calls phosphorus an impurity, until they need it. Who do you think is right?",
+   "Vasuki aunty knows why, but she can't make the drum ring. Arulmary can make it ring, but nobody taught her about sound waves. What does each of them know?",
+   "Raman praised the people who first made this drum, but he didn't name anyone. What could he have done to find their names?"
   ],
   "art": [
    "A woman sitting on a workshop floor with a mridangam across her lap, rubbing a black patch onto its skin with the heel of her hand, with a row of unfinished drum shells behind her.",
@@ -574,83 +733,83 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of the 1800s, materials were sorted into conductors and insulators. The few that fell between were called poor conductors, and their behaviour changed from one sample to the next, so they seemed useless for careful science. In 1833 Michael Faraday saw one conduct better when heated, the reverse of a metal. In 1874 Ferdinand Braun found crystals that passed current one way. In the 1890s Jagadish Chandra Bose in Calcutta made such crystals into detectors of radio waves. In 1911 Gilles Holst and Heike Kamerlingh Onnes saw the resistance of cold mercury vanish. In 1931 Alan Wilson explained semiconductors by a small gap in the allowed energies. During the 1940s chemists learned to grow very pure single crystals, and the erratic behaviour disappeared. In 1947 John Bardeen and Walter Brattain made the first transistor. In 2004 Andre Geim and Konstantin Novoselov peeled graphite down to one layer. The in-between materials had seemed a mess because they were dirty, and once they were clean, their sensitivity to tiny amounts of other atoms became the most useful thing about them.",
+  "story": "For a long time people put every material into one of two boxes: it conducts, or it doesn't. But some didn't fit in either box. They conducted a little, and one piece behaved differently from the next piece of the same thing. Who wants to study something like that? So they were mostly left alone.\n\nStill, a few people noticed odd things. In 1833 Michael Faraday saw one of them conduct better when it was hot, and metals do the opposite. In 1874 Ferdinand Braun found crystals that let current through better one way. In the 1890s Jagadish Chandra Bose in Calcutta used such crystals to catch radio waves. And then in 1911, in Leiden, Gilles Holst and Heike Kamerlingh Onnes saw the resistance of very cold mercury disappear.\n\nIn 1931 Alan Wilson explained the in-between materials with a small gap. So why did one piece behave so differently from another? Because they were dirty! A few atoms of something else are enough to change everything, and nobody knew those atoms were there. In the 1940s people learned to grow very pure crystals, and now every piece behaved the same. In 1947 John Bardeen and Walter Brattain made the first transistor.\n\nSo what had looked like a mess was the most useful thing about these materials. A few atoms change everything, and that means you can change them just as you want. And in 2004 Andre Geim and Konstantin Novoselov showed that even pencil graphite had a surprise in it, if you go down to one single layer.",
   "who": "Michael Faraday, Ferdinand Braun, Jagadish Chandra Bose, Gilles Holst, Heike Kamerlingh Onnes, Alan Wilson, John Bardeen, Walter Brattain, Andre Geim, Konstantin Novoselov",
   "when": "1833 to 2004",
-  "wrong_idea": "Materials are either conductors or insulators, and those in between are only bad conductors of no special interest."
+  "wrong_idea": "People thought a material either conducts or doesn't, and that the ones in between are just bad conductors, not worth anyone's time."
  },
  "roots": {
-  "context": "You have tested an LED's one-way gate and seen how a trace of another atom, or a twist of one degree, changes what a material does. Now we ask where a material's powers really lie.",
+  "context": "You saw the LED light up one way and not the other. You saw that a few different atoms, or a turn of one degree, can change what a material does. So where is the power of a material, really? That's what we look at here.",
   "deep_truth": {
-   "truth": "In the One-Way Test, the LED lit up when its long leg was joined towards plus, and stayed dark when you swapped the wires. The cells, the wires and the LED were the same both times, and a torch bulb in the same circuit lit up both times. Inside the LED, two kinds of doped crystal meet, and the one-way gate is the border between them. Neither side could make a gate alone. So what the chip in a phone does is done at the borders between its materials.",
-   "habit": "We say a chip is 'made of silicon' and suppose its powers come from that substance, as a knife's sharpness comes from its steel. We think of a border as the place where one thing stops. In a chip the borders are where everything happens, and the few foreign atoms that set them up are the part we call impurity.",
-   "evidence": "The bulb lit in both directions and the LED in only one. Current passes the border between p-type and n-type silicon one way and is blocked the other way, and a transistor is two such borders with a gate between them."
+   "truth": "You tested one LED. When its long leg was towards plus it lit up, and when you swapped the wires it stayed dark. Was it a different LED? No. It was the same one, with the same cells. And we saw that inside there is a p side and an n side, and that neither of them can be a gate alone. Cut them apart, and the gate is gone. You won't find it in one piece or in the other. So where was it? It was there only because the two had met.",
+   "habit": "We say that a chip is made of silicon, and so we think that what it can do comes from the silicon, like we say a knife is sharp because of its steel. And we think of a border as a place where something ends. But in a chip, almost everything happens at the borders.",
+   "evidence": "The bulb lit both ways, and the LED only one way. Current goes across a p and n border one way and not the other. A transistor has two such borders, and a gate that decides what happens between them."
   },
   "three": {
-   "who_am_i": "Your nerves, your eyes and every cell of your body work at borders too: thin membranes where two different sides meet and charges are sorted. Much of what you are is done at meeting places, and not inside any one substance.",
-   "what_is_life": "Living beings were building at the scale of nanometres long before people, and they control what crosses each border in their bodies with great exactness. A cell that lost its borders would be a drop of mixed chemicals. Science has no final definition of life, and keeping borders is one thing all known living beings do.",
-   "what_is_this_world": "The same carbon is pencil mark, diamond and superconductor, depending on how its atoms are arranged and what they meet. The world's variety comes far more from arrangements and meetings than from a long list of different stuffs."
+   "who_am_i": "Your body has borders too. Every cell in you has a thin skin around it, and different things are kept inside and outside. When you think, or see, or move your hand, charges are crossing those thin skins. So can you find yourself in any one piece? Or are you also there in the meeting of them all?",
+   "what_is_life": "Every living being we know keeps a border, and decides what comes in and what goes out. Even the smallest bacterium does it. If the border goes, everything mixes, and that life is over. We don't have a final answer to what life is. But we have not found anyone living without a border yet.",
+   "what_is_this_world": "Pencil lead, diamond, and two twisted sheets that become a superconductor: it's all the same carbon. What's different is only how the atoms sit together. So the world doesn't need a long list of different stuff to be so full of different things. The same few kinds can meet in so many ways."
   },
-  "thread": "The lesson began by asking why a trace of the wrong atom matters. It found that pure silicon does very little, and that chips work because of the few foreign atoms and the borders they create. A hole, which is an absence, carries current. A twist between two sheets makes a superconductor. Each time, the thing that mattered was a relation: between two regions, two sheets, an atom and its neighbours. Consciousness is the ground in which these relations arise, and no thing in it has its nature by itself. Science has no final definition of consciousness. Most scientists do not take this last step, and their view is given below.",
+  "thread": "A few different atoms make silicon work. An empty place carries current. Two sheets of carbon, turned a little, become something new. Did you notice? Each time, it was not about one thing. It was about one thing with another. Not one of them is what it is all by itself. Is anything? Are you? We can go one step further and say that there is one consciousness, and that all these things, and you, and I, come up in it, always together and never apart. Science has no final answer on what consciousness is. Many scientists don't take this last step, and you can read below what they say.",
   "teachings": [
    {
     "source": "Tao Te Ching, chapter 11",
-    "teaching": "Thirty spokes meet at a hub, and the empty hole in the hub makes the wheel useful. Clay is shaped into a pot, and the empty space inside makes the pot useful. So what is there gives the form, and what is not there gives the use.",
-    "link": "A hole in a semiconductor is an absence that carries current, and the layer with no carriers at a junction is what makes the gate. Lao Tzu was speaking of how to live and to rule, and not of silicon. The lesson's science gives an exact case of his thought."
+    "teaching": "Thirty spokes come together at the centre of a wheel, and there is a hole in the centre, where the axle goes. Without that hole you can't use the wheel. You make a pot out of clay, but what do you use? The empty space inside. So what is there gives us the shape, and what is not there is what we use.",
+    "link": "In silicon a hole is a place where something is missing, and it carries current. And in the LED, the gate is the layer that has no free electrons. Lao Tzu was not talking about silicon, he was talking about how to live. But it fits, doesn't it?"
    },
    {
     "source": "Nagarjuna, Mulamadhyamakakarika, chapter 24, about the 2nd century CE",
-    "teaching": "Nagarjuna, a Buddhist philosopher of South India, is read as teaching that whatever arises does so in dependence on other things, and that nothing has a nature that belongs to it alone.",
-    "link": "An LED's one-way gate does not belong to the p side or the n side. It arises where they meet. Nagarjuna's claim is about everything that exists, and physics tests only particular cases, of which this is one."
+    "teaching": "Nagarjuna was a Buddhist philosopher from South India. Most people who study him understand him like this: everything comes up depending on other things, and nothing is what it is all by itself.",
+    "link": "The gate in the LED doesn't belong to the p side or to the n side. It's there only when they meet. Nagarjuna said this about everything there is. Physics can only test one case at a time, and this is one of them."
    }
   ],
   "science": [
    {
-    "text": "The electrical behaviour of a solid cannot be found from one atom of it. It appears only when very many atoms are arranged together, and it changes with the arrangement.",
+    "text": "You can't find out how a solid conducts by looking at one of its atoms. It happens only when very many atoms are together, and it changes when you arrange them differently.",
     "status": "settled"
    },
    {
-    "text": "Why electrons pair up in copper-oxide superconductors and in twisted graphene is not known, though both have been studied for years.",
+    "text": "Nobody knows yet why electrons pair up in the copper oxide superconductors, or in twisted graphene, though people have studied both for years.",
     "status": "open"
    }
   ],
   "other_view": {
-   "who": "Most physicists and engineers, and thinkers in the physicalist tradition",
-   "view": "A junction works because of the measured energies of electrons on each side, and that is a complete account. Saying that the gate 'lies in the relation' is a way of talking and adds nothing that can be tested. The properties of materials follow from atoms and the laws of quantum physics, with no need for a ground of consciousness."
+   "who": "Most physicists and engineers, and philosophers who think that everything is physical",
+   "view": "We have measured the energies of the electrons on both sides, and that explains the gate completely. If you say that the gate is 'in the meeting', it's a nice way to say it, but there's nothing new in it that we could test. Atoms and the laws of quantum physics are enough, and we don't need consciousness to explain a chip."
   },
   "practice": {
    "title": "Noticing borders",
    "mins": 3,
    "say": "Sit quietly and rest one hand on the table or the floor. Close your eyes. Notice the place where your palm meets the surface. What you feel there is not your hand alone and not the table alone. It happens only where they meet. Now notice the air passing in at your nostrils, a border between you and the room. Take five slow breaths, paying attention only to that border. Then open your eyes and look for one more border in the room where something is happening.",
-   "kid": "Rest your hand on the table and close your eyes. Feel the place where your hand meets it. Then feel the air at the edge of your nose for five slow breaths. Open your eyes and find one more border where something is happening."
+   "kid": "Put your hand on the table and close your eyes. Can you feel where your hand ends and the table begins? Look for that place for a while. Then feel the air at the tip of your nose, going in and out, for five slow breaths. Where does the air stop being outside and become you? Now open your eyes, and find one more place where two things meet and something is happening."
   },
   "ask": [
-   "If the gate is at the border and not in either side, what else in your life happens only where two things meet?",
-   "The drum maker and the chip maker both add a little of something foreign to make a thing work. Is there something like that in a group of friends, or in a language?",
-   "A hole is an absence that does work. What absences do work in your day?"
+   "The gate is there only where the two sides meet. What else in your life is there only when two meet?",
+   "The drum maker and the chip maker both add a little of something different, and then it works. Is there something like that in your group of friends? Or in the language you speak?",
+   "An empty place can do work. Which empty places do work for you every day?"
   ],
   "art": "A child's hand resting flat on a wooden table, with a soft glow drawn only along the line where the palm meets the wood."
  },
  "open_questions": [
   {
-   "q": "What links the electron pairs in high-temperature superconductors?",
-   "why_open": "Nearly forty years after their discovery, several theories compete, and no experiment has clearly chosen one. Without an agreed theory, nobody can predict which new materials to try."
+   "q": "In the 1986 kind of superconductor, what is joining the electrons into pairs?",
+   "why_open": "It's almost forty years now, and there are many explanations, but no experiment has clearly shown which one is right. And as long as we don't know, nobody can say which material to try next."
   },
   {
-   "q": "Is there a material that superconducts in a warm room at ordinary pressure?",
-   "why_open": "No law of physics forbids it and no confirmed example exists. Every claim so far has needed enormous pressure or has failed when other laboratories tested it."
+   "q": "Is there a material that is a superconductor in a warm room, without being squeezed?",
+   "why_open": "No law says there can't be one. But we haven't found any. All of them so far either needed enormous pressure, or didn't work when others tested them."
   },
   {
-   "q": "Why does graphene twisted by 1.1 degrees superconduct?",
-   "why_open": "The slowing of the electrons at the magic angle is understood. Whether they pair through vibrations of the atoms, as in ordinary metals, or in some new way, is argued about, and the measurements so far point both ways."
+   "q": "Why do two sheets of graphene become a superconductor when one is turned by 1.1 degrees?",
+   "why_open": "We understand why the electrons slow down there. But why do they pair up? Is it the jiggling of the atoms, as in ordinary metals, or something new? The measurements so far don't all say the same thing."
   },
   {
-   "q": "What will computers be made of when silicon transistors can shrink no further?",
-   "why_open": "Sheets one atom thick, nanotubes, devices that use the electron's spin, and quantum computers are all being tried. None can yet be made by the billion as cheaply and reliably as silicon."
+   "q": "What will we make computers from when silicon transistors can't get any smaller?",
+   "why_open": "People are trying sheets one atom thick, nanotubes, quantum computers and more. But nobody can make any of these by the crore, as cheaply and as reliably as silicon."
   },
   {
-   "q": "What happens to man-made nano-materials in soil, rivers and bodies over many years?",
-   "why_open": "The particles are hard to track once they leave a product, they change as they go, and long studies on the many living beings who meet them have barely begun."
+   "q": "What happens to these tiny man-made materials after many years in soil, in rivers and in bodies?",
+   "why_open": "Once they come out of a product, it's very hard to follow them, and they change on the way. And very few studies have gone on long enough, with all the different beings who meet them."
   }
  ],
  "sources": {
@@ -727,290 +886,290 @@
  "terms": [
   {
    "term": "Conductor",
-   "meaning": "A material that lets electric charge move through it easily.",
-   "example": "A copper wire is a conductor.",
+   "meaning": "A material that lets electricity through easily.",
+   "example": "The copper inside a wire is a conductor.",
    "art": "A copper wire with arrows of charge."
   },
   {
    "term": "Insulator",
-   "meaning": "A material that does not let electric charge move through it.",
-   "example": "Plastic round a wire is an insulator.",
+   "meaning": "A material that hardly lets any electricity through.",
+   "example": "The plastic around a wire is an insulator. That's why you can hold the wire.",
    "art": "A wire inside a plastic covering."
   },
   {
    "term": "Semiconductor",
-   "meaning": "A material that conducts only a little, but whose conduction can be turned up and down by heat, light or a trace of another element.",
-   "example": "Silicon in a computer chip is a semiconductor.",
+   "meaning": "A material that lets only a little electricity through, but you can turn it up and down with heat, light, or a few atoms of something else.",
+   "example": "The silicon in a computer chip.",
    "art": "A bar of grey silicon with a dial."
   },
   {
    "term": "Electron",
-   "meaning": "A very light piece of an atom with negative electric charge.",
-   "example": "Electrons moving along a wire make a current.",
+   "meaning": "A very tiny part of an atom, with a negative charge.",
+   "example": "When electrons move along a wire, we call it a current.",
    "art": "A row of small dots drifting along a wire."
   },
   {
    "term": "Atom",
-   "meaning": "The smallest piece of an element that is still that element.",
-   "example": "A silicon atom has four outer electrons.",
+   "meaning": "The smallest piece of an element that is still that element. In its centre are protons, which are positive, and around them are electrons, which are negative.",
+   "example": "A silicon atom has four electrons on the outside.",
    "art": "A small ball with four dots on its edge."
   },
   {
    "term": "Energy band",
-   "meaning": "A wide range of energies that the electrons in a solid are allowed to have.",
-   "example": "In a metal the top band is only part full.",
+   "meaning": "A whole range of energies that the electrons in a solid can have.",
+   "example": "In a metal the top band is only partly full, so electrons can move.",
    "art": "A tall block with levels shaded."
   },
   {
    "term": "Band gap",
-   "meaning": "The range of energies between two bands that no electron in the solid can have.",
-   "example": "Diamond has a wide gap, and so it is an insulator.",
+   "meaning": "The energies between two bands, which no electron in that solid can have.",
+   "example": "Diamond's gap is wide, so it doesn't conduct. Silicon's is small.",
    "art": "Two blocks with a gap between them."
   },
   {
    "term": "Electron volt",
-   "meaning": "A tiny unit of energy that physicists use for single atoms and electrons.",
+   "meaning": "A very tiny amount of energy. We use it for single electrons and atoms.",
    "example": "The gap in silicon is about 1.1 electron volts.",
    "art": "A coin marked eV beside an atom."
   },
   {
    "term": "Hole",
-   "meaning": "A missing electron in an otherwise full band, which moves like a positive charge.",
-   "example": "A row of seats with one empty: the empty seat moves as each person shifts.",
+   "meaning": "A place where an electron is missing. It moves like a positive charge.",
+   "example": "In a row of chairs with one empty, the empty chair moves when people shift.",
    "art": "A row of dots with one empty place."
   },
   {
    "term": "Doping",
-   "meaning": "Adding a very small, exact amount of another element to a semiconductor to change how it conducts.",
-   "example": "One phosphorus atom for each million silicon atoms.",
+   "meaning": "Adding a very small, counted amount of some other atoms to a semiconductor, so that it conducts the way you want.",
+   "example": "One phosphorus atom for every ten lakh silicon atoms.",
    "art": "A grid of silicon atoms with one different atom."
   },
   {
    "term": "N-type",
-   "meaning": "Silicon doped so it has extra free electrons, which are negative carriers.",
-   "example": "Silicon with phosphorus is n-type.",
+   "meaning": "Silicon with extra free electrons. N is for negative.",
+   "example": "Silicon with a little phosphorus in it.",
    "art": "A grid with a free dot wandering."
   },
   {
    "term": "P-type",
-   "meaning": "Silicon doped so it has extra holes, which act like positive carriers.",
-   "example": "Silicon with boron is p-type.",
+   "meaning": "Silicon with extra holes. P is for positive.",
+   "example": "Silicon with a little boron in it.",
    "art": "A grid with an empty place."
   },
   {
    "term": "Junction",
-   "meaning": "The border between p-type and n-type material in one crystal, which lets current pass one way.",
-   "example": "A diode is a single junction.",
+   "meaning": "The border where a p-type side and an n-type side meet in one crystal. Current can pass it only one way.",
+   "example": "Inside your LED there is one junction.",
    "art": "Two blocks side by side, one marked p and one marked n."
   },
   {
    "term": "Diode",
-   "meaning": "A device that lets current pass in one direction and blocks it in the other.",
-   "example": "An LED is a diode that gives light.",
+   "meaning": "A part that lets current go one way and stops it the other way.",
+   "example": "An LED is a diode that also gives light.",
    "art": "A one-way arrow in a circuit."
   },
   {
    "term": "LED",
-   "meaning": "A light-emitting diode: a diode that gives out light when current passes the right way.",
-   "example": "Torches and lamps at home use LEDs.",
+   "meaning": "Short for light-emitting diode. It gives light when current goes through it the right way.",
+   "example": "The little light on a phone charger.",
    "art": "A small bulb with two legs."
   },
   {
    "term": "Solar cell",
    "meaning": "A junction that makes electricity when light falls on it.",
-   "example": "A solar calculator has a dark solar strip.",
+   "example": "The dark strip on a solar calculator.",
    "art": "A dark panel with a sun above."
   },
   {
    "term": "Crystal detector",
-   "meaning": "A metal point touching a crystal, which passes current one way and so detects radio waves.",
-   "example": "Jagadish Chandra Bose built such detectors in Calcutta in the 1890s.",
+   "meaning": "A metal point touching a crystal. Current passes better one way, and with that you can notice radio waves.",
+   "example": "Jagadish Chandra Bose built them in Calcutta in the 1890s.",
    "art": "A needle touching a crystal."
   },
   {
    "term": "Transistor",
-   "meaning": "A semiconductor switch with three connections that has no moving parts.",
-   "example": "A phone chip holds more than a thousand crore transistors.",
+   "meaning": "A switch made of a semiconductor, with no moving parts.",
+   "example": "There are more than a thousand crore of them in a phone chip.",
    "art": "A small block with three legs."
   },
   {
    "term": "Gate",
-   "meaning": "The connection of a transistor that decides whether current can pass between the other two.",
-   "example": "A small voltage on the gate opens a channel.",
+   "meaning": "The part of a transistor that decides if current can go through or not.",
+   "example": "A small voltage on the gate makes a path for the electrons.",
    "art": "A small plate over a channel."
   },
   {
    "term": "Chip",
-   "meaning": "A piece of silicon on which very many transistors and their wires have been made together.",
-   "example": "The chip in a phone is smaller than a fingernail.",
+   "meaning": "A small piece of silicon with very many transistors and their wires, all made together.",
+   "example": "The chip in a phone is smaller than your fingernail.",
    "art": "A small square with tiny lines."
   },
   {
    "term": "Silicon",
-   "meaning": "A grey element, the second most common in the Earth's crust, used in nearly all chips.",
-   "example": "Sand is made of silicon and oxygen.",
+   "meaning": "A grey element used in nearly all chips. There's more of it in the Earth's crust than any other element except oxygen.",
+   "example": "Most sand is silicon and oxygen joined together.",
    "art": "A grey crystal with a shine."
   },
   {
    "term": "Tunnelling",
-   "meaning": "The way a particle can pass through a wall that it would not have energy to climb over.",
-   "example": "Electrons tunnel through very thin walls in a chip.",
+   "meaning": "When a very tiny thing like an electron gets to the other side of a wall, though it doesn't have enough energy to go over it.",
+   "example": "Electrons leak through the thin walls in a chip.",
    "art": "A ball passing through a thin wall."
   },
   {
    "term": "Resistance",
-   "meaning": "How much a material holds back an electric current.",
-   "example": "A thin wire has more resistance than a thick wire of the same length.",
+   "meaning": "How much a material holds back the current.",
+   "example": "A thin wire has more resistance than a thick one of the same length.",
    "art": "A narrow pipe and a wide pipe."
   },
   {
    "term": "Superconductor",
-   "meaning": "A material whose resistance drops to exactly zero below a certain temperature.",
-   "example": "Mercury became one at about 4 kelvins in 1911.",
+   "meaning": "A material whose resistance becomes zero when it is cold enough.",
+   "example": "Mercury, at about 4 kelvins.",
    "art": "A ring of wire with a current circling."
   },
   {
    "term": "Critical temperature",
    "meaning": "The temperature below which a material becomes a superconductor.",
-   "example": "Lead has a critical temperature of about 7 kelvins.",
+   "example": "For lead it is about 7 kelvins.",
    "art": "A thermometer with a line marked."
   },
   {
    "term": "Kelvin",
-   "meaning": "The unit of temperature that counts upward from absolute zero. 0 degrees Celsius is roughly 273 kelvins.",
+   "meaning": "A way of counting temperature that starts from the coldest there can be. 0 degrees Celsius is about 273 kelvins.",
    "example": "Liquid helium is at about 4 kelvins.",
    "art": "Two scales, Celsius and kelvin, side by side."
   },
   {
    "term": "Magnetic field",
-   "meaning": "The region round a magnet or a current where a moving charge feels a sideways push.",
-   "example": "A magnet floating over a superconductor sits in its own field.",
+   "meaning": "The area around a magnet or a current where it can push or pull.",
+   "example": "Bring two magnets close, and you can feel the push or pull before they touch.",
    "art": "Curved lines round a magnet."
   },
   {
    "term": "Electron pair",
-   "meaning": "Two electrons linked so that they move together as one unit.",
-   "example": "In a superconductor the pairs all move as one wave.",
+   "meaning": "Two electrons who are loosely joined and move together.",
+   "example": "In a superconductor all the pairs move like one wave.",
    "art": "Two dots joined by a wavy line."
   },
   {
    "term": "Ceramic",
-   "meaning": "A hard material made by baking, such as clay or a pot, usually an insulator.",
-   "example": "Some ceramics based on copper oxide are superconductors.",
+   "meaning": "A hard material made by baking, like a clay pot or a tile.",
+   "example": "Most ceramics are insulators, but some with copper and oxygen become superconductors.",
    "art": "A clay pot."
   },
   {
    "term": "Pressure",
-   "meaning": "How hard something pushes on each bit of surface it touches.",
-   "example": "Some hydrogen compounds superconduct only under crushing pressure.",
+   "meaning": "How hard something is pushing on each bit of a surface.",
+   "example": "A pencil point hurts more than its flat end, because the same push is on a smaller spot.",
    "art": "Arrows pressing on a block."
   },
   {
    "term": "Nanometre",
-   "meaning": "A billionth of a metre. A hair is about 80,000 nanometres thick.",
-   "example": "Gold pieces 20 nanometres across look ruby red.",
+   "meaning": "A very, very small length. There are a hundred crore of them in one metre.",
+   "example": "Your hair is about 80,000 nanometres thick.",
    "art": "A hair beside a very short line marked 1 nm."
   },
   {
    "term": "Nano-material",
-   "meaning": "A material whose pieces are between about 1 and 100 nanometres across, which can behave differently from the same substance in bulk.",
-   "example": "Wootz steel contains wires a few nanometres thick.",
+   "meaning": "A material with pieces only about 1 to 100 nanometres wide. It can behave differently from a big piece of the same thing.",
+   "example": "Gold pieces 20 nanometres wide look red.",
    "art": "A grain made of tiny dots."
   },
   {
    "term": "Quantum dot",
-   "meaning": "A tiny crystal of a few nanometres that glows a colour set by its size.",
-   "example": "A crystal 2 nanometres across glows blue and one 6 nanometres across glows red.",
+   "meaning": "A crystal only a few nanometres wide. Its colour depends on its size.",
+   "example": "2 nanometres wide glows blue, and 6 nanometres wide glows red.",
    "art": "Two dots glowing blue and red."
   },
   {
    "term": "Graphite",
-   "meaning": "Carbon in flat sheets stacked like a pile of paper. It is the grey core of a pencil.",
-   "example": "A pencil mark is a trail of graphite flakes.",
+   "meaning": "Carbon in flat sheets, one on top of another, like a pile of paper.",
+   "example": "The 'lead' in your pencil is graphite.",
    "art": "A pile of thin sheets."
   },
   {
    "term": "Graphene",
-   "meaning": "A sheet of carbon one atom thick, joined in hexagons.",
-   "example": "Geim and Novoselov peeled graphene from graphite with sticky tape in 2004.",
+   "meaning": "One single sheet of carbon, just one atom thick.",
+   "example": "It was first peeled from graphite with sticky tape in 2004.",
    "art": "A honeycomb of dots."
   },
   {
    "term": "Nanotube",
-   "meaning": "A sheet of carbon rolled into a tube about a nanometre wide.",
-   "example": "Nanotubes were found in old Damascus steel.",
+   "meaning": "A sheet of carbon rolled into a tube, about one nanometre wide.",
+   "example": "Some were found in a very old Damascus blade.",
    "art": "A rolled-up honeycomb tube."
   },
   {
    "term": "Wootz",
-   "meaning": "A steel made in sealed clay pots in South India, called urukku in Tamil.",
-   "example": "Wootz was carried to West Asia and forged into Damascus blades.",
+   "meaning": "A steel made in closed clay pots in South India. In Tamil it is called urukku.",
+   "example": "It was carried to West Asia and made into Damascus blades.",
    "art": "A clay pot and a bright blade."
   },
   {
    "term": "Impurity",
-   "meaning": "A foreign atom in a material. In a chip, a chosen impurity is the part that does the work.",
-   "example": "Phosphorus in silicon is a chosen impurity.",
+   "meaning": "An atom of something else inside a material.",
+   "example": "Phosphorus in silicon. In a chip we put it there on purpose.",
    "art": "A grid with one different atom."
   },
   {
    "term": "Magnetism",
-   "meaning": "The pull or push of magnets, and of electric currents, on certain materials and on moving charges.",
-   "example": "A magnet floats above a superconductor because of magnetism.",
+   "meaning": "The push and pull of magnets, and of electric currents.",
+   "example": "It holds a magnet on your fridge door.",
    "art": "A magnet with curved field lines."
   },
   {
    "term": "Vibration",
-   "meaning": "A quick back-and-forth movement.",
-   "example": "A guitar string vibrates when plucked.",
+   "meaning": "Moving back and forth very quickly.",
+   "example": "A guitar string, when you pluck it.",
    "art": "A string drawn as a blur."
   },
   {
    "term": "Molecule",
-   "meaning": "Two or more atoms joined together and acting as one piece.",
-   "example": "A water molecule has two hydrogen atoms and one oxygen atom.",
+   "meaning": "Two or more atoms joined together.",
+   "example": "Two hydrogen atoms and one oxygen atom make a water molecule.",
    "art": "Three joined balls in a bent shape."
   },
   {
    "term": "Wavelength",
-   "meaning": "The length of one wave. Colours of light have different wavelengths.",
-   "example": "Blue light has a shorter wavelength than red light.",
+   "meaning": "The distance from the top of one wave to the top of the next.",
+   "example": "Blue light has shorter waves than red light.",
    "art": "A long and a short wave side by side."
   },
   {
    "term": "Gravity",
-   "meaning": "The pull between things with mass. Science can say how it acts and has no final account of what it is.",
-   "example": "A dropped coin falls because of gravity.",
+   "meaning": "The pull between everything that has mass. We know how it works, but nobody can say finally what it is.",
+   "example": "You jump up, and you come back down.",
    "art": "A coin falling."
   },
   {
    "term": "Plasma",
-   "meaning": "A gas in which many atoms are split into charges that act together.",
-   "example": "The Sun and lightning are plasma.",
+   "meaning": "A gas so hot, or so full of energy, that its atoms have come apart into charges.",
+   "example": "The Sun is plasma, and so is lightning.",
    "art": "A glowing tube."
   },
   {
    "term": "Matter",
-   "meaning": "What we call whatever has mass and takes up room. Science has no final definition of what matter is.",
-   "example": "Silicon, steel and a seed are all matter.",
+   "meaning": "Everything that has mass and takes up room. Nobody has a final answer on what it is.",
+   "example": "A stone, a seed, the air, and you.",
    "art": "Objects labelled matter with a question mark."
   },
   {
    "term": "Energy",
-   "meaning": "A number physicists work out that stays the same when things change. Science has no final definition of what energy is.",
-   "example": "The energy of an electron's jump across a gap shows as a flash of light.",
+   "meaning": "A number that stays the same in total, whatever happens. It only changes its form. Nobody can say finally what it is.",
+   "example": "In an LED, the energy of the current comes out as light.",
    "art": "An arrow showing energy leaving as light."
   },
   {
    "term": "Radio wave",
-   "meaning": "An invisible wave of light-like energy used to carry radio and phone signals.",
-   "example": "Bose's crystals detected radio waves.",
+   "meaning": "A wave like light, but you can't see it. We use it to send sound and messages.",
+   "example": "Your phone sends and gets radio waves all day.",
    "art": "A wave leaving an aerial."
   },
   {
    "term": "Circuit",
-   "meaning": "A complete loop of wires and parts that a current can go round.",
-   "example": "A cell, a bulb and wires make a circuit.",
+   "meaning": "A full loop that current can go around.",
+   "example": "A cell, two wires and a bulb.",
    "art": "A loop of wire with a cell and a bulb."
   }
  ],
