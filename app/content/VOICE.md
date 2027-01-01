@@ -26,6 +26,7 @@ Do not copy her typing slips or shorthand. Do not do all nine in every card: a c
 - Neat threes, and a wise line to close every paragraph.
 - Dressed-up words: whispers, reminds us, dance, tapestry, journey, profound, gentle.
 - A comparison dropped in with no reason ("A zip slider moves only one way"), or two comparisons for one idea.
+- "Turn the bulb round", "either way round", "the other way round". The founder asked what it meant. Say what the hands do: "swap the two wires at the cells, so the one that was on plus is on minus".
 - Names, years and numbers packed into one paragraph. Tell what happened, then who.
 
 ## The test

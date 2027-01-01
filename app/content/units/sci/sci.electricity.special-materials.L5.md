@@ -1,13 +1,13 @@
 # Semiconductors, superconductors and nano-materials: materials that conduct only sometimes, materials with no resistance at all, and what changes when things get very small
 `sci.electricity.special-materials.L5`
 
-**Summary.** A torch bulb lights whichever way round you connect the cells. An LED lights one way and stays dark the other way. What inside the LED can tell one direction from the other? In this lesson you test that one-way gate and learn how billions of such gates make a computer chip. You also meet materials that carry current with no loss at all, and carbon peeled so thin that it is one atom thick.
+**Summary.** Join a torch bulb to two cells and it lights up. Swap the two wires, and it still lights up. But do the same with an LED, and it lights up only one way. Swap the wires, and it stays dark. What is inside the LED that makes the difference? In this lesson you test it yourself, and see how billions of these one-way gates make a computer chip. You also meet materials that carry current with no loss at all, and carbon peeled so thin that it is one atom thick.
 
-**Intro.** *Join a torch bulb to two cells, and it lights. Turn the bulb round, and it lights just the same. An LED, the tiny light on a phone charger, is different. Joined one way round, it glows. Turned the other way, it stays dark. The cells and the wires have not changed. How can a tiny light tell one direction from the other?* You may know that metals conduct electricity and that plastic and glass do not. The lesson 'Conductors and insulators' for Class 4 shows that the line between the two is less sharp than it looks. This lesson is about the materials on and beyond that line. Semiconductors conduct only when something lets them. Superconductors conduct perfectly when they are cold enough. And when a material is made only a few atoms across, its colour, its strength and the way it conducts can all change, with no change in what it is made of.
+**Intro.** *Take a torch bulb and two cells. Join one wire from plus to the bulb, and another wire from the bulb back to minus. The bulb lights up. Now swap the two wires at the cells, so the one that was on plus is on minus, and the one that was on minus is on plus. The bulb still lights up! Now what about an LED, that tiny light you see on a phone charger? Join it, and it lights up. But swap the wires, and it stays dark. They are the same cells and the same wires. So why does the LED light up only one way?* You may know that metals conduct electricity and that plastic and glass do not. The lesson 'Conductors and insulators' for Class 4 shows that the line between the two is less sharp than it looks. This lesson is about the materials on and beyond that line. Semiconductors conduct only when something lets them. Superconductors conduct perfectly when they are cold enough. And when a material is made only a few atoms across, its colour, its strength and the way it conducts can all change, with no change in what it is made of.
 
-**The big question, asked again at the end.** A torch bulb lights whichever way round you join it to the cells. An LED lights one way and stays dark the other way. How can the LED tell one direction from the other?
+**The big question, asked again at the end.** A torch bulb lights up even if you swap the two wires at the cells. An LED lights up one way, and stays dark when you swap them. Why does the LED light up only one way?
 
-**The idea a true answer holds (only IAm sees this).** Inside an LED two kinds of semiconductor meet. One has a trace of atoms that give spare electrons, and the other a trace that leaves holes. At the border a thin layer with no carriers forms, and it acts as a barrier. Cells joined one way push electrons and holes to the border, the barrier thins and current flows. Joined the other way they pull the carriers away, the barrier widens and almost nothing flows.
+**The idea a true answer holds (only IAm sees this).** Inside an LED, two kinds of semiconductor are joined together. One kind has a few spare electrons, and the other has a few empty places for electrons, called holes. Where they meet there is a thin layer with no electrons free to move, so it works like a closed gate. Join the cells one way, and they push the electrons and the holes towards this layer. It gets thinner, and current flows. Swap the wires, and they get pulled away from it. The layer gets wider, and almost nothing flows.
 
 ## Learning outcomes
 0. I can explain, using energy bands and gaps, why a metal conducts, an insulator does not, and a semiconductor conducts only sometimes.
@@ -100,7 +100,7 @@ A silicon atom has four outer electrons, and all four are used in joining to its
 ### Where p-type meets n-type, current can pass one way only, and that border is what a diode and an LED are · *defined*
 **Definition:** A p-n junction is the border between p-type and n-type regions of one crystal. It lets current flow easily in one direction and blocks it in the other. A device made of one junction is a diode, and a diode that gives off light is an LED.
 
-Put p-type and n-type silicon together in one crystal. At the border, free electrons from the n side fall into holes on the p side. This leaves a thin layer with no carriers at all, and it acts as a barrier. Connect a cell one way round, and it pushes electrons and holes towards the border. The barrier thins, and current flows. Connect it the other way, and the carriers are pulled away from the border. The barrier widens, and almost nothing flows. So the junction is a one-way gate. In an LED, each electron that drops into a hole at the border gives out its spare energy as a particle of light. The size of the gap sets the colour. In the One-Way Test you check the gate with two AA cells.
+Put p-type and n-type silicon together in one crystal. At the border, free electrons from the n side fall into holes on the p side. This leaves a thin layer with no carriers at all, and it acts as a barrier. Join a cell with its plus end to the p side, and it pushes electrons and holes towards the border. The barrier thins, and current flows. Swap the wires, so that plus is joined to the n side, and the electrons and holes are pulled away from the border. The barrier widens, and almost nothing flows. So the junction is a one-way gate. In an LED, each electron that drops into a hole at the border gives out its spare energy as a particle of light. The size of the gap sets the colour. In the One-Way Test you check the gate with two AA cells.
 - e.g. A solar cell is the same border run backwards: light makes pairs of electrons and holes, and the junction sorts them to opposite sides.
 - e.g. The physicist Herbert Kroemer summed it up in a short saying: the interface is the device.
 ### The first semiconductor devices: Jagadish Chandra Bose's crystal detector, and the LED that was found three times · *defined*
@@ -244,7 +244,7 @@ A material that changes colour and strength when made small may also change in h
 ## Roots
 You have tested an LED's one-way gate and seen how a trace of another atom, or a twist of one degree, changes what a material does. Now we ask where a material's powers really lie.
 
-**Deep truth.** In the One-Way Test, the LED lit with the cells one way round and stayed dark the other way. The cells, the wires and the LED were the same both times, and a torch bulb in the same circuit lit both ways. Inside the LED, two kinds of doped crystal meet, and the one-way gate is the border between them. Neither side could make a gate alone. So what the chip in a phone does is done at the borders between its materials.  
+**Deep truth.** In the One-Way Test, the LED lit up when its long leg was joined towards plus, and stayed dark when you swapped the wires. The cells, the wires and the LED were the same both times, and a torch bulb in the same circuit lit up both times. Inside the LED, two kinds of doped crystal meet, and the one-way gate is the border between them. Neither side could make a gate alone. So what the chip in a phone does is done at the borders between its materials.  
 *Habit it breaks:* We say a chip is 'made of silicon' and suppose its powers come from that substance, as a knife's sharpness comes from its steel. We think of a border as the place where one thing stops. In a chip the borders are where everything happens, and the few foreign atoms that set them up are the part we call impurity.  
 *Evidence:* The bulb lit in both directions and the LED in only one. Current passes the border between p-type and n-type silicon one way and is blocked the other way, and a transistor is two such borders with a gate between them.
 
@@ -370,44 +370,44 @@ Kamakshi struck it again and listened. She wondered how many people had listened
   - Think: If the prize can only go to three people, who should decide, and how?
 
 ## Experiments
-### e1 · The One-Way Test: a bulb lights both ways, and an LED only one way (35 min)
-- **question:** If you turn a torch bulb round in a loop with two cells, it still lights. If you turn an LED round, does it?
-- **predict:** Before you connect anything, guess. Will the torch bulb light both ways round? Will the LED light both ways round? Say why you think so.
-- **fair test:** The same two cells, the same wires and the same bulb or LED are used in every test. The only thing that changes is which way round the part is joined. The LED always has its small resistor in the loop. Each way round is tried three times, because one try could be a loose wire.
+### e1 · The One-Way Test: swap the wires, and see if a bulb and an LED still light up (35 min)
+- **question:** If you swap the two wires at the cells, a torch bulb still lights up. Does an LED?
+- **predict:** Before you connect anything, guess. If you swap the wires, will the torch bulb still light up? Will the LED? Why do you think so?
+- **fair test:** You use the same two cells, the same wires and the same bulb or LED in every test. The only thing you change is which end goes to plus. The LED always has its small resistor in the loop. You try each one three times, because one try could just be a loose wire.
 - **safety:** Use AA cells only. Never use coin cells or small magnets, which are a swallowing danger. If a child swallows one, call 112 at once. Never join an LED straight across the cells: it needs the resistor in the loop, or far too much current flows and the LED burns out. Never join the two wire ends of the cell holder to each other, because that shorts the cells and the wires can get hot. The torch bulb gets warm, so do not hold it for long. Keep the LED and resistor legs away from young children, because they are small parts. Do not test anything joined to a wall socket. If you have no resistor, do not use a bare LED. Use a ready-made LED torch, or a bought 3 volt LED that already has its resistor fitted, or do the bulb steps now and the LED steps after a grown-up has bought a resistor, which costs very little.
 - **record:** Fill in the table for the bulb, the LED and the LED with the bulb in one loop. Then write one sentence each for what I think, what I saw and why.
-- **results table:** Part | Which way round | Try 1: lit or dark | Try 2 | Try 3
+- **results table:** Part | What is joined to plus | Try 1: lit or dark | Try 2 | Try 3
 - **s1 (6 min)**  
   *Parent does:* Join a wire from the plus end of the cell holder to one side of the bulb holder. Join a second wire from the other side of the bulb holder to the minus end. The bulb should light. If it does not, check that the cells are fresh and that every bare end touches metal. Keep the table ready.  
   *Parent says:* A torch bulb has two connections. We will join it in a loop and see if it matters which way round the cells push.  
-  *Child mode:* Join the bulb to the cells with two wires. Check that it lights.
-  - Note: The plus end of a cell holder is the end with the spring or flat tip marked plus. Many holders have a red wire at plus.
+  *Child mode:* Take one wire and join the plus end of the cells to one side of the bulb. Take another wire and join the other side of the bulb to the minus end. Now it's a full loop. Does the bulb light up? If it doesn't, press the ends together, one of them may not be touching.
+  - Note: Plus is the end marked +. On most cell holders it has a red wire.
 - **s2 (3 min)**  
   *Parent does:* Ask for the prediction and the reason. Write both at the top of the results page. Do not say who is right.  
   *Parent says:* If we swap the wires at the cells, will the bulb still light? Will an LED be the same?  
-  *Child mode:* Guess. Will the bulb light both ways? Will the LED? Write your guess and your reason.
-  - Ask: Does it matter to a bulb which way round the current goes? (good: No, a bulb lights whichever way the current goes.; Any honest guess with a reason.)
+  *Child mode:* Now guess before you try. If you swap the two wires at the cells, so the plus wire goes to minus and the minus wire goes to plus, will the bulb still light up? And will an LED? Write down your guess, and why you think so.
+  - Ask: Does it matter to a bulb which wire is on plus? (good: No, a bulb lights up whichever wire is on plus.; Any honest guess with a reason.)
 - **s3 (6 min)**  
   *Parent does:* Swap the two wires at the cell holder, so that what was joined to plus is now joined to minus. Look at the bulb. Swap them back and look again. Do this three times in all. Write lit or dark each time.  
   *Parent says:* Does the bulb mind which way round the cells are joined?  
-  *Child mode:* Swap the wires at the cells. Look at the bulb. Do it three times.
+  *Child mode:* Now swap the two wires at the cells. The one that was on plus goes to minus, and the one that was on minus goes to plus. Look at the bulb. Swap them back and look again. Do this three times, and write 'lit' or 'dark' each time.
   - Note: The bulb should light every time, with the same brightness.
 - **s4 (6 min)**  
   *Parent does:* Take the bulb out of the loop. Join the plus end of the cells to one leg of a resistor. Join the other leg of the resistor to the long leg of an LED. Join the short leg of the LED to the minus end. Do not leave out the resistor. The LED should light. If it does not, check that the cells are fresh and that the long leg is towards the plus end.  
   *Parent says:* The long leg of an LED is its plus side. Why do you think we put a resistor in?  
-  *Child mode:* Join cells, resistor and LED in a loop with the long leg towards plus. Check that it lights.
+  *Child mode:* Take the bulb out and use an LED now. Look at its two legs. One is longer than the other, right? Join plus to the resistor, the other end of the resistor to the long leg of the LED, and the short leg to minus. Never leave out the resistor, because without it the LED burns out. Does the LED light up?
   - Note: The resistor keeps the current low enough that the LED is not damaged. Two AA cells give about 3 volts, and a red LED keeps about 2 volts across itself, so the resistor takes about 1 volt. A 100 ohm resistor then lets about 10 milliamps flow, which is 1 volt divided by 100 ohms. Fresh cells and an LED that uses a little less than 2 volts can raise this to about 15 milliamps. A small red LED is usually rated about 20 milliamps, so it is safe. Straight across the cells, about ten times as much would flow, and the LED would burn out. If you have only a 220 ohm resistor, use that. The LED will be a little dimmer. Use a red LED. White and blue LEDs need more than 3 volts and may not light.
 - **s5 (8 min)**  
-  *Parent does:* Turn the LED round, so that the long leg is towards minus and the short leg is towards the resistor. Look at it. Turn it back and look again. Do this three times in all, and write lit or dark each time. Then swap the two wires at the cell holder instead of turning the LED, and try that three times.  
+  *Parent does:* Take the LED out and put it back with its legs swapped, so that the long leg is towards minus and the short leg is joined to the resistor. Look at it. Swap the legs back and look again. Do this three times in all, and write lit or dark each time. Then leave the LED as it is and swap the two wires at the cell holder instead, and try that three times.  
   *Parent says:* Which way does the LED light? Does swapping the cells give the same result as turning the LED?  
-  *Child mode:* Turn the LED round. Look. Turn it back. Do it three times. Then swap the cell wires.
-  - Ask: What does the LED do that the bulb did not do? (good: It lights in one direction only.; It stays dark when turned the other way.)
+  *Child mode:* Take the LED out and put it back with its legs swapped, so the short leg is joined to the resistor and the long leg goes to minus. Look at it. Swap the legs back and look again. Do this three times, and write 'lit' or 'dark' each time. Then leave the LED as it is, swap the two wires at the cells, and see if the same thing happens.
+  - Ask: What does the LED do that the bulb did not do? (good: It lights up only one way.; It stays dark when its legs are swapped.)
   - Note: The LED should light only with the long leg towards plus. If it lights both ways or never, check the resistor and the legs.
 - **s6 (6 min)**  
-  *Parent does:* Put the torch bulb and the LED with its resistor in one loop, one after the other. Look at both, then turn only the LED round and look again. Write what you see. Finish with the three sentences: what I think, what I saw, why.  
+  *Parent does:* Put the torch bulb, the resistor and the LED in one loop, one after the other. Look at both, then swap only the LED's legs and look again. Write what you see. Finish with the three sentences: what I think, what I saw, why.  
   *Parent says:* Is the loop any different when the LED is the wrong way round, though the bulb is the same?  
-  *Child mode:* Put the bulb and the LED in one loop. Look at both. Turn the LED round. Look again.
-  - Note: The LED should light and the bulb may be too dim to see, because the resistor keeps the current small. Turned round, both are dark, because the LED blocks the current. This test shows only that an LED is a one-way gate. It cannot show what is inside it.
+  *Child mode:* Now put both in one loop: plus, then the bulb, then the resistor, then the LED's long leg, and the short leg to minus. Look at both of them. Then swap only the LED's legs and look again. Now write three sentences: what you thought, what you saw, and why you think it happened.
+  - Note: The LED should light and the bulb may be too dim to see, because the resistor keeps the current small. With the LED's legs swapped, both are dark, because the LED blocks the current. This test shows only that an LED is a one-way gate. It cannot show what is inside it.
   - Think: Neither half of the LED could make a gate alone. Where is the gate, then?
 ### e2 · The Tape Peel Test: do thinner layers of pencil lead look paler? (30 min)
 - **question:** If you split a patch of pencil graphite again and again with sticky tape, does each new layer look paler?
@@ -614,7 +614,7 @@ Kamakshi struck it again and listened. She wondered how many people had listened
 4. (fill) Boron has 3 outer electrons and silicon has 4. Silicon doped with boron is ____-type.  
    **Answer:** ['p']. *Why:* One join is an electron short, which is a hole, a positive carrier. P stands for positive.
 5. (sort) Sort each fact.  
-   **Answer:** lights with the cells either way round → The bulb; lights only with the long leg towards plus → The LED; is a one-way gate → The LED; has a thin wire that glows → The bulb; needs a small resistor in its loop → The LED. *Why:* A bulb has no direction. An LED is a gate with a direction and needs a resistor to keep the current low.
+   **Answer:** lights up even when you swap the wires → The bulb; lights only with the long leg towards plus → The LED; is a one-way gate → The LED; has a thin wire that glows → The bulb; needs a small resistor in its loop → The LED. *Why:* A bulb has no direction. An LED is a gate with a direction and needs a resistor to keep the current low.
 6. (match) Match each pair to what they did.  
    **Answer:** Atalla and Kahng → made the design most transistors use today; Kilby and Noyce → made the first chips; Conway and Mead → made design rules that let students design chips; Jagadish Chandra Bose → built crystal detectors for radio waves. *Why:* Each helped bring semiconductors to everyday use, and several were left out of the usual story.
 7. (order) Order by date: Bose's detectors (1890s), the first chip (1958), the transistor (1947), the blue LED (early 1990s).  
@@ -694,8 +694,8 @@ Kamakshi struck it again and listened. She wondered how many people had listened
    Options: It gets dimmer, because the loop has more resistance and less current flows / It gets brighter, because there are more parts / It stays the same, because the cells are the same  
    **Answer:** It gets dimmer, because the loop has more resistance and less current flows. *Why:* Two resistors in a row resist more than one, so less current flows and the LED is dimmer. The cells have not changed, but the loop has.
 6. (mcq) A torch bulb and an LED with its resistor sit in one loop. The LED glows and the bulb looks dark. Why?  
-   Options: The LED takes all the energy / The same small current flows through both, and a bulb needs far more current than an LED to glow / The bulb is turned the wrong way round  
-   **Answer:** The same small current flows through both, and a bulb needs far more current than an LED to glow. *Why:* In a single loop the current is the same everywhere. The resistor keeps it small, enough for an LED and far too small for a bulb. A bulb has no wrong way round.
+   Options: The LED takes all the energy / The same small current flows through both, and a bulb needs far more current than an LED to glow / The bulb's two wires are swapped  
+   **Answer:** The same small current flows through both, and a bulb needs far more current than an LED to glow. *Why:* In a single loop the current is the same everywhere. The resistor keeps it small, enough for an LED and far too small for a bulb. And a bulb lights up even if you swap its wires.
 7. (mcq) The insulating layer under a transistor's gate is now only a few atoms thick. What goes wrong?  
    Options: The layer melts at room temperature / The gate runs out of electrons / Electrons pass straight through the layer, so the switch leaks even when it is off  
    **Answer:** Electrons pass straight through the layer, so the switch leaks even when it is off. *Why:* At this thickness electrons tunnel through a wall that a ball could never pass. The leak wastes energy as heat.
@@ -724,7 +724,7 @@ Kamakshi struck it again and listened. She wondered how many people had listened
 - Wootz steel, called urukku in Tamil, was made in South India for centuries and carried to West Asia. Look for pictures of Damascus blades and think of the smiths who made the steel.
 
 ## Spotted around us
-- Look at a mobile phone charger or an LED bulb. Notice the tiny light that glows. It is an LED, and it works only one way round.
+- Look at a mobile phone charger or an LED bulb. Notice the tiny light that glows. It is an LED, so it lights up only when its long leg is joined towards plus.
 - Look at a solar calculator and cover its dark strip. Notice whether the display fades. The strip is a semiconductor junction.
 - Look at a street lamp at night and see if it is a white LED or an older orange lamp. LEDs are diodes.
 - Look at a bicycle wheel or a cable tie and notice a one-way gate. Compare it with an LED, which has no moving part.

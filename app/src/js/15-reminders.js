@@ -49,7 +49,7 @@ function remSoon() {
   if (b && !b.firstChild) b.innerHTML = icon("bell");
   requestAnimationFrame(() => {
     clearTimeout(remTimer);
-    remTimer = setTimeout(remDraw, 400);
+    remTimer = setTimeout(remDraw, 800);
   });
 }
 // every half minute: ring for a plan that has just come due, and wiggle every few minutes while to-dos wait

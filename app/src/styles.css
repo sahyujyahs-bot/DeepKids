@@ -3498,7 +3498,6 @@ a.btn {
 .exopt,
 .offer,
 .chip,
-.tcard,
 .uw,
 button.card,
 .tile {
@@ -3508,7 +3507,6 @@ button.card,
 .exopt:active,
 .menurow:active,
 .chip:active,
-.tcard:active,
 .uw:active,
 button.card:active,
 .tile:active {
