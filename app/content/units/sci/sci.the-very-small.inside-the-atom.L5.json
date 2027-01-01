@@ -248,7 +248,7 @@
    "description": "656, 486, 434 and 410. Do you see any pattern in these numbers? They get closer together, but it's hard to say more than that. In 1885 Johann Balmer, who taught at a girls' school in Basel in Switzerland, found a rule that gives all four of them.",
    "more": [
     "You start with a whole number, say 3. Multiply it by itself and you get 9. Take away 4 from that and you get 5. Now work out 364.5 times 9, divided by 5. It comes to about 656, and that's the red line! If you start with 4, you get 16 and then 12, and the sum gives 486. With 5 it gives 434 and with 6 it gives 410.",
-    "You can go on with 7, 8 and 9. Those lines are really there as well, just past the violet, where our eyes see very badly. (You'll work them out yourself in the Crowding Strip.)",
+    "You can go on with 7, 8 and 9. Those lines are really there as well, just past the violet, where our eyes see very badly. (In the Crowding Strip activity you'll work them out yourself, and find out where the 4 and the 364.5 come from.)",
     "Balmer didn't know why his rule worked, and nobody else did. Why should the light from a gas have anything to do with 3, 4, 5 and 6? It stayed like that for 28 years."
    ],
    "examples": [
@@ -1591,10 +1591,10 @@
  "activities": [
   {
    "id": "a1",
-   "title": "The Crowding Strip: where are hydrogen's lines?",
-   "mins": 20,
+   "title": "The Crowding Strip: why does hydrogen glow in just these colours?",
+   "mins": 32,
    "days": 1,
-   "context": "You work out the lines of glowing hydrogen with Balmer's rule and mark them on a strip of paper. Then you go on with the same rule and see where it takes you.",
+   "context": "When hydrogen gas glows, its light has only a few thin lines of colour. You mark them on a paper strip, and then you find out why they are just there and not anywhere else. In the end you work out where more lines must be, ones that your eyes can hardly see.",
    "materials": [
     {
      "item": "paper for a strip 32 centimetres long and about 4 centimetres wide (two pieces taped together, because an A4 page is too short)",
@@ -1617,15 +1617,27 @@
     },
     {
      "art": "The strip with four lines: red at 656, blue-green at 486, violet at 434 and 410.",
-     "caption": "2. The four lines that you can see in glowing hydrogen."
+     "caption": "2. The four lines that people measured in glowing hydrogen."
+    },
+    {
+     "art": "Six levels. Four electrons drop to level 2, from 3, 4, 5 and 6, with arrows coloured red, blue-green and two violets.",
+     "caption": "3. Each colour is one drop that ends on level 2."
+    },
+    {
+     "art": "Three lines: the top, level 3 four parts below it, and level 2 nine parts below it. A red arrow of five parts goes from level 3 to level 2.",
+     "caption": "4. The whole way is 9 parts, and the red drop is 5 of them."
+    },
+    {
+     "art": "A table with the sums for levels 3, 4, 5 and 6, giving 656, 486, 434 and 410.",
+     "caption": "5. The same sum for each level."
     },
     {
      "art": "The strip with four more thin lines to the left of 410.",
-     "caption": "3. The next four lines are to the left of 410."
+     "caption": "6. The next four lines are to the left of 410."
     },
     {
      "art": "The strip with all the lines and a thick mark at 364.5.",
-     "caption": "4. The thick mark is 364.5, where the lines stop. Below are the gaps."
+     "caption": "7. The thick mark is 364.5, where the lines stop. Below are the gaps."
     }
    ],
    "flow": [
@@ -1634,16 +1646,16 @@
      "mins": 3,
      "do": "Cut a strip of paper 32 centimetres long. An A4 page is a little shorter than that, so cut two pieces and tape them together. Draw a line 1 centimetre from the left end and write 360 there. Measure 30 centimetres to the right from it, draw another line and write 660. Mark every centimetre in between. Each centimetre on the strip is 10 nanometres of wavelength.",
      "say": "Every colour of light has its own wavelength, and we measure it in nanometres. This strip is like a ruler for light, with violet on the left and red on the right.",
-     "kid": "Make a strip of paper 32 centimetres long. One page is too short for that, so tape two pieces together. Make a line 1 centimetre from the left end and write 360. Measure 30 centimetres from there, make another line and write 660. Mark every centimetre in between. Each centimetre stands for 10 nanometres.",
+     "kid": "Make a strip of paper 32 centimetres long. One page is too short for that, so tape two pieces together. Make a line 1 centimetre from the left end and write 360. Measure 30 centimetres from there, make another line and write 660. Mark every centimetre in between.",
      "adult": false,
-     "know": "If you put hydrogen gas in a glass tube and send electricity through it, it glows. Pass that light through a prism and you see only a few thin coloured lines. Every colour of light has its own wavelength, which is the length of one wave, and it's so short that we measure it in nanometres (a nanometre is a millionth of a millimetre). Your strip will be a ruler for these wavelengths, and on it you'll mark where the lines are."
+     "know": "If you put hydrogen gas in a glass tube and send electricity through it, it glows. Send that light through a prism, which is a block of glass that spreads light into its colours, and you see only a few thin lines. To say exactly which colour a line has, people measure its wavelength. Light is a wave, and the wavelength is how long one wave is. It's so short that we count it in nanometres, and there are ten lakh of them in one millimetre. Red light has longer waves and violet light has shorter ones. Your strip will be a ruler for these lengths. We start it at 360 and end it at 660 only because all the lines we want are in between. One centimetre stands for 10 nanometres, so that the strip isn't too long."
     },
     {
      "id": "a1s2",
-     "mins": 6,
-     "do": "Work out hydrogen's four lines with Balmer's rule. Start with 3. 3 times 3 is 9, and 9 minus 4 is 5. Now 364.5 times 9, divided by 5, is about 656. Do the same with 4, 5 and 6. To find the place on the strip, take away 360 and divide by 10. That's how many centimetres the line is from your 360 mark. Draw 656 in red, 486 in blue-green, and 434 and 410 in violet.",
-     "say": "Try it with 3 first. Do you get the red line that the lamp really shows?",
-     "kid": "Start with 3. 3 times 3 is 9, and 9 minus 4 is 5, so work out 364.5 times 9, divided by 5. You get about 656, and that's the red line. To find its place, take away 360 and divide by 10. That gives 29.6, so measure 29.6 centimetres from your 360 mark and draw a red line there. Now do the same with 4, 5 and 6, and mark each one on your strip. For 4 it's 364.5 times 16, divided by 12, and that line is blue-green. For 5 it's 364.5 times 25, divided by 21, and for 6 it's 364.5 times 36, divided by 32. Those two are violet.",
+     "mins": 4,
+     "do": "Mark the four lines that people have measured in glowing hydrogen: 656 in red, 486 in blue-green, and 434 and 410 in violet. To find the place of each, take away 360 (the strip starts there) and divide by 10 (one centimetre is 10 nanometres). That's how many centimetres the line is from your 360 mark.",
+     "say": "These numbers come from measuring the light. Where does the red one go on our strip?",
+     "kid": "Put the four lines on your strip. The strip starts at 360, so for the red line take 360 away from 656. That leaves 296 nanometres. Every centimetre is 10 nanometres, so divide by 10, and you get 29.6. Measure 29.6 centimetres from your 360 mark and draw a red line there. Do the same with 486 in blue-green, and with 434 and 410 in violet.",
      "adult": false,
      "ask": [
       {
@@ -1654,15 +1666,53 @@
        ]
       }
      ],
-     "parent": "The four answers are about 656, 486, 434 and 410. On the strip that's about 29.6, 12.6, 7.4 and 5.0 centimetres.",
-     "know": "In 1885 a teacher called Johann Balmer found a rule that gives the wavelength of each line. Choose a whole number, 3 or bigger, and multiply it by itself. That's your first answer. Take away 4 from it, and that's your second answer. Then multiply 364.5 by the first answer and divide by the second. The number 364.5 is one that Balmer found by trying, till the rule fitted the lines he knew."
+     "parent": "On the strip the four lines are at about 29.6, 12.6, 7.4 and 5.0 centimetres. Red light has the longest waves that we can see, and violet light the shortest.",
+     "know": "These four numbers weren't worked out by anybody. People looked at the light from glowing hydrogen and measured it, and they got 656 for the red line, 486 for the blue-green one, and 434 and 410 for the two violet ones. It's the same four every time, wherever the hydrogen comes from."
+    },
+    {
+     "id": "a1s3b",
+     "mins": 4,
+     "do": "Look at the picture together. Each line across is a level, an amount of energy that the electron may have. Find the four arrows. They all end on level 2, and they start on 3, 4, 5 and 6. Write these four numbers above the lines on the strip: 3 above 656, 4 above 486, 5 above 434 and 6 above 410.",
+     "say": "Each colour is one drop. Which drop is the smallest, and which colour does it give?",
+     "know": "Hydrogen has one electron. In an atom an electron can have only certain amounts of energy, and we call them levels. It's like a staircase, where you can stand on a step but not between two steps. The electricity in the tube lifts the electron up to a higher level, and then it drops down again. The energy it loses on the way goes out as light. A small drop gives light with little energy, and that has long waves, like red. A bigger drop gives light with more energy, and that has shorter waves, like violet.",
+     "kid": "Look at the four arrows in the picture. Each one is a drop, and all of them end on level 2. The red light comes from a drop from level 3. Blue-green comes from level 4, and the two violets come from 5 and 6. Write 3 above your red line, 4 above the blue-green one, and 5 and 6 above the two violet ones.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is there no line between the red one and the blue-green one?",
+       "good": [
+        "There's no level between 3 and 4, so the electron can't drop from there."
+       ]
+      }
+     ],
+     "parent": "Drops that end on level 1 or on level 3 happen too, but their light is ultraviolet or infrared, and our eyes can't see it. That's why we look only at the ones that end on level 2."
+    },
+    {
+     "id": "a1s4b",
+     "mins": 6,
+     "do": "Read the picture with your child. From the top down to level 2 there are 9 parts, and from the top down to level 3 there are 4. So from level 3 to level 2 it's 9 minus 4, which is 5 parts. The light of this drop has only 5 of the 9 parts of the energy, so its wave is longer: 364.5 times 9, divided by 5.",
+     "say": "The whole way is 9 parts, and our electron drops only 5 of them. Will its wave be longer or shorter than 364.5?",
+     "know": "Can we work out the red line, if we know the levels? First we need the biggest drop that ends on level 2. That's from the very top, where the electron is just about to leave the atom. The light from this drop has a wavelength of 364.5 nanometres. Now, how far below the top are the levels? Level 1 is the lowest. Physicists found that level 2 is only a quarter as far below the top as level 1 is, because 2 times 2 is 4. Level 3 is only a ninth as far, because 3 times 3 is 9. To compare a quarter with a ninth, we cut both into small parts of the same size. Then level 2 is 9 parts below the top and level 3 is 4 parts below it, as you see in the picture.",
+     "kid": "Count the parts in the picture. From the top to level 2 it's 9 parts, and from the top to level 3 it's 4 parts. So when the electron drops from level 3 to level 2, it drops 9 minus 4, which is 5 parts. Its light has only 5 of the 9 parts of energy. Less energy means a longer wave, so the wave must be longer than 364.5. Work out 364.5 times 9, divided by 5. What do you get? Compare it with the red line on your strip.",
+     "adult": false,
+     "parent": "The answer is 656.1, and the measured red line is at 656. Half the energy would mean a wave twice as long, and in the same way 5 ninths of the energy means a wave that's 9 fifths as long. For the two levels: a quarter is 9 thirty-sixths and a ninth is 4 thirty-sixths, so each small part is a thirty-sixth."
+    },
+    {
+     "id": "a1s5b",
+     "mins": 5,
+     "do": "Do the same sum for levels 4, 5 and 6. The first number is the level times itself: 16, 25, 36. The 4 to take away is always the same, because it's 2 times 2 and every drop ends on level 2. So for level 4 it's 364.5 times 16, divided by 12. For level 5 it's 364.5 times 25, divided by 21. For level 6 it's 364.5 times 36, divided by 32.",
+     "say": "We take away 4 every time. Do you remember which level the 4 comes from?",
+     "know": "It goes the same way for every level. The first number is the level multiplied by itself, and it was 9 for level 3. The number we take away is always 4, because all these drops end on level 2, and 2 times 2 is 4. What's left is the size of the drop.",
+     "kid": "Try level 4. 4 times 4 is 16, and 16 minus 4 is 12, so work out 364.5 times 16, divided by 12. Is it where your blue-green line is? Now do level 5 and level 6 by yourself in the same way, and compare the answers with your violet lines.",
+     "adult": false,
+     "parent": "The answers are 486, about 434 and about 410, the same as the measured lines. Johann Balmer found this rule in 1885 just by trying numbers, and he didn't know about levels. Niels Bohr explained it in 1913."
     },
     {
      "id": "a1s3",
      "mins": 6,
-     "do": "Before you work anything out, let your child guess. What would the rule give for 7, 8, 9 and 10? Will those lines be to the left or to the right of 410? Then work them out. For 7 it's 364.5 times 49, divided by 45. For 8 it's 364.5 times 64, divided by 60. For 9 it's 364.5 times 81, divided by 77. For 10 it's 364.5 times 100, divided by 96. That gives about 397, 389, 383 and 380.",
+     "do": "Before you work anything out, let your child guess. Where will the lines from levels 7, 8, 9 and 10 be, to the left or to the right of 410? Then work them out like before. For 7 it's 364.5 times 49, divided by 45. For 8 it's 364.5 times 64, divided by 60. For 9 it's 364.5 times 81, divided by 77. For 10 it's 364.5 times 100, divided by 96. That gives about 397, 389, 383 and 380.",
      "say": "If we go on with bigger and bigger numbers, what do you think the left end of the strip will look like?",
-     "kid": "Guess first: where will the lines for 7, 8, 9 and 10 be? Then work them out. 364.5 times 49, divided by 45. 364.5 times 64, divided by 60. 364.5 times 81, divided by 77. 364.5 times 100, divided by 96. Take away 360 each time, divide by 10, and mark them.",
+     "kid": "Guess first: where will the lines from levels 7, 8, 9 and 10 be? Then work them out like before. For level 7, 7 times 7 is 49, and 49 minus 4 is 45, so it's 364.5 times 49, divided by 45. Do 8, 9 and 10 the same way. Then take away 360, divide by 10, and mark each one on your strip.",
      "adult": false,
      "ask": [
       {
@@ -1673,17 +1723,19 @@
        ]
       }
      ],
-     "parent": "On the strip these lines are at about 3.7, 2.9, 2.3 and 2.0 centimetres. They're at the edge of what our eyes can see and beyond it, but instruments find them just there."
+     "parent": "On the strip these lines are at about 3.7, 2.9, 2.3 and 2.0 centimetres. They're at the edge of what our eyes can see and beyond it, but instruments find them just there.",
+     "know": "There are levels above 6 too, and an electron can drop from any of them to level 2. The higher it starts, the more energy comes out, and the shorter the wave. Our eyes can hardly see these lines or can't see them at all, but instruments can."
     },
     {
      "id": "a1s4",
      "mins": 5,
-     "do": "Try the rule with a big number. 100 times 100 is 10,000, so it's 364.5 times 10,000, divided by 9,996, and that's nearly 364.5 again. The bigger the number, the closer you come to 364.5, and you never get below it. Mark 364.5 on the strip, 0.45 centimetres from the 360 mark. Then measure the gaps between neighbouring lines and write them under the strip.",
-     "say": "The lines come closer and closer to 364.5 and never pass it. Bohr could explain that. The higher levels are closer and closer together, and if an electron gets more energy than the highest one, the atom can't hold it any more.",
-     "kid": "Now use the same rule with a really big number, 100. 100 times 100 is 10,000, and when you take away 4 you have 9,996. So work out 364.5 times 10,000, divided by 9,996. What do you notice? Mark 364.5 on your strip, nearly half a centimetre from the 360 mark. Then measure the gaps between the lines and write them down.",
+     "do": "Try level 100. 100 times 100 is 10,000, and when you take away 4 it's 9,996. So it's 364.5 times 10,000, divided by 9,996, and that's nearly 364.5 again. An electron that starts so high is nearly at the top already, so its drop is nearly the whole way. Mark 364.5 on the strip, 0.45 centimetres from the 360 mark. Then measure the gaps between neighbouring lines and write them under the strip.",
+     "say": "The lines come closer and closer to 364.5 and never pass it, because the higher levels are closer and closer together. And above the top there are no levels, the electron has left the atom.",
+     "kid": "Now try level 100. 100 times 100 is 10,000, and when you take away 4 you have 9,996. So work out 364.5 times 10,000, divided by 9,996. How close is it to 364.5? Mark 364.5 on your strip, nearly half a centimetre from the 360 mark. That's where the lines stop. Then measure the gaps between the lines and write them down. What happens to the gaps, and why?",
      "adult": false,
-     "parent": "All these lines come from drops that end on level 2. Drops that end on other levels give light that we can't see. The strip doesn't tell us why the rule needs whole numbers, that comes from the electron's wave.",
-     "think": "Balmer found the rule in 1885, and for 28 years nobody knew why it worked. Would you say that people understood it?"
+     "parent": "The gaps get smaller because the levels get closer together near the top. Why the electron can have only these levels comes from its wave, and the card about the electron as a wave tells you about that.",
+     "think": "Balmer found the rule in 1885 by trying numbers, and for 28 years nobody knew why it worked. Would you say that people understood it?",
+     "know": "Level 100 is very close to the top. You remember that the drop from the very top gives 364.5, and that no drop to level 2 can be bigger than that."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The Crowding Strip: where do hydrogen's colour lines fall?\": strip of paper 32 centimetres long and about 4 centimetres wide, pencil and coloured pencils, phone calculator. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
