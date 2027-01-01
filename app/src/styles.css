@@ -2892,6 +2892,11 @@ dialog.mini::backdrop {
   align-items: center;
   gap: 8px;
 }
+/* the word being read aloud */
+::highlight(reading) {
+  background-color: #ffd54a;
+  color: #1f2440;
+}
 #voxbar {
   position: fixed;
   left: 50%;

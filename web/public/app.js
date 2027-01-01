@@ -11179,11 +11179,11 @@ const FXACT = {
     return S1[k] && toast("Saved");
   },
   read(b, { sec }) {
-    speak(fxCardText(sec));
+    speak(fxCardText(sec), sec);
   },
   readall(b, { u }) {
     const sx = +b.dataset.n ? u.more_stories[b.dataset.n - 1] : u.story;
-    return speak(sx.title + ". " + sx.text.join(" "));
+    return speak(sx.title + ". " + sx.text.join(" "), b.closest(".fxstack"));
   },
   flip(b) {
     b.classList.toggle("on");
@@ -37258,13 +37258,122 @@ function voxUtter(t) {
   u.pitch = voxPitch();
   return u;
 }
-function speak(text) {
+/* The word being said is marked on the screen. The page itself is not changed (a mark inside it would be lost at the next redraw):
+   the browser paints the word's place, ::highlight(reading) in styles.css. An old browser without this only reads. */
+const VOXWORD = /[\p{L}\p{M}\p{N}]+(?:['’][\p{L}\p{M}]+)*/gu,
+  VOXSKIP = ".spent,.secbar,.kind,button,.ptrack,svg,.tasks-inline,summary,.xs.muted,#voxbar,.readbtn",
+  VOXBLOCK = "h1,h2,h3,h4,p,li,div,section,figure,figcaption,td,th,span";
+let voxTick = null,
+  voxPace = 0; // milliseconds a letter at normal speed, learnt from the sentences already said
+// every word on screen in these parts of the page, in order, with its place
+function voxLive(roots) {
+  const spots = [];
+  let all = "",
+    was = null;
+  for (const root of roots) {
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    while (w.nextNode()) {
+      const n = w.currentNode,
+        block = n.parentElement.closest(VOXBLOCK);
+      if (n.parentElement.closest(VOXSKIP + ",.fxeb,.fxkp,.fxloop,.fxnum,[hidden],style,script")) continue;
+      if (block !== was) all += " ";
+      was = block;
+      spots.push({ n, at: all.length });
+      all += n.data;
+    }
+  }
+  let i = 0;
+  return [...all.matchAll(VOXWORD)].map((m) => {
+    const end = m.index + m[0].length,
+      g = new Range();
+    while (spots[i + 1]?.at <= m.index) i++;
+    g.setStart(spots[i].n, m.index - spots[i].at);
+    let j = i;
+    while (spots[j + 1]?.at < end) j++;
+    g.setEnd(spots[j].n, Math.min(end - spots[j].at, spots[j].n.length));
+    return { k: m[0].toLowerCase(), g };
+  });
+}
+// where each word of each sentence stands on the screen; a word that isn't there has no place, and the mark stays on the one before
+function voxPlaces(pieces, roots) {
+  const live = window.CSS?.highlights ? voxLive(roots) : [],
+    is = (w, l) => l && (l.k === w.k || (w.eye && l.k === "iam"));
+  let at = 0;
+  return pieces.map((t) => {
+    const words = [...voxSay(t).matchAll(VOXWORD)].map((m) => ({
+        k: m[0].toLowerCase(),
+        eye: m[0] === "Eye",
+        i: m.index,
+      })),
+      want = Math.min(4, words.length);
+    let best = 0,
+      from = at;
+    for (let s = at; s < live.length && best < want; s++) {
+      let n = 0;
+      while (n < want && is(words[n], live[s + n])) n++;
+      // the start of the sentence, further on only when all of it is there
+      if (n > best && (n === want || s < at + 40)) [best, from] = [n, s];
+    }
+    if (best || !words.length) at = from;
+    for (const w of words) {
+      const k = live.slice(at, at + 8).findIndex((l) => is(w, l));
+      if (k < 0) continue;
+      w.g = live[at + k].g;
+      at += k + 1;
+    }
+    return { t, words };
+  });
+}
+function voxMark(g) {
+  if (!window.CSS?.highlights) return;
+  if (!g) return void CSS.highlights.delete("reading");
+  const was = [...(CSS.highlights.get("reading") || [])][0],
+    seen = (r) => r.height > 0 && r.top > 90 && r.bottom < innerHeight - 90,
+    r = g.getBoundingClientRect();
+  CSS.highlights.set("reading", new Highlight(g));
+  // the page follows the voice, unless the family has scrolled away to look at something else
+  if (!r.height || seen(r) || (was && !seen(was.getBoundingClientRect()))) return;
+  let box = g.startContainer.parentElement;
+  while (box && !(box.scrollHeight > box.clientHeight + 4 && /auto|scroll/.test(getComputedStyle(box).overflowY)))
+    box = box.parentElement;
+  (box || document.scrollingElement).scrollBy({
+    top: r.top - innerHeight * 0.3,
+    behavior: motionOff() ? "auto" : "smooth",
+  });
+}
+// says one sentence and moves the mark with it: by the phone's own word signals, or by the time a word takes if its voice gives none
+function voxFollow(u, { words }) {
+  const size = u.text.length,
+    at = (c) => voxMark(words.filter((w) => w.g && w.i <= c).pop()?.g || words.find((w) => w.g)?.g);
+  let signals = false,
+    t0 = 0;
+  clearInterval(voxTick);
+  u.onstart = () => {
+    t0 = Date.now();
+    at(0);
+    voxTick = setInterval(() => {
+      if (signals || voxPaused) return clearInterval(voxTick);
+      at(Math.min(size, ((Date.now() - t0) * voxRate()) / (voxPace || 65)));
+    }, 80);
+  };
+  u.onboundary = (e) => {
+    if (!voxOn || voxPaused || e.name === "sentence") return;
+    signals = true;
+    at(e.charIndex);
+  };
+  return () => {
+    clearInterval(voxTick);
+    if (t0 && size > 20) voxPace = ((Date.now() - t0) * voxRate()) / size;
+  };
+}
+// roots: the parts of the page the text was taken from
+function speak(text, ...roots) {
   if (!("speechSynthesis" in window)) {
     toast("Read-aloud isn't available on this phone's browser.");
     return;
   }
   speechSynthesis.cancel();
-  voxQ = voxSentences(text);
+  voxQ = voxPlaces(voxSentences(text), roots);
   voxDone = [];
   voxOn = !!voxQ.length;
   voxPaused = false;
@@ -37276,14 +37385,18 @@ function voxNext() {
   const t = voxQ.shift();
   if (!t) {
     voxOn = false;
+    voxMark();
     voxBar();
     return;
   }
   voxCur = t;
   voxDone.push(t);
-  const u = voxUtter(t);
+  const u = voxUtter(t.t),
+    said = voxFollow(u, t);
   u.onend = () => {
-    if (voxCur === t) setTimeout(voxNext, S.voiceGap ?? 450);
+    if (voxCur !== t) return;
+    said();
+    setTimeout(voxNext, S.voiceGap ?? 450);
   };
   u.onerror = () => {
     if (voxCur === t && !voxPaused) setTimeout(voxNext, 50);
@@ -37297,6 +37410,8 @@ function voxCtl(c) {
     voxQ = [];
     voxPaused = false;
     voxCur = "";
+    clearInterval(voxTick);
+    voxMark();
     speechSynthesis.cancel();
     voxBar();
     return;
@@ -37361,9 +37476,11 @@ function voxBar() {
 function readable(el) {
   if (!el) return "";
   const c = el.cloneNode(true);
-  c.querySelectorAll(
-    ".spent,.secbar,.kind,button,.ptrack,svg,.tasks-inline,summary,.xs.muted,#voxbar,.readbtn",
-  ).forEach((x) => x.remove());
+  c.querySelectorAll(VOXSKIP).forEach((x) => x.remove());
+  // labels side by side, and a line under another, are words of their own; a table is read with a beat between its boxes
+  c.querySelectorAll("div,span").forEach((x) => x.append(" "));
+  c.querySelectorAll("p,li,table,ul,ol").forEach((x) => x.prepend(" "));
+  c.querySelectorAll("td,th").forEach((x) => x.append(", "));
   c.querySelectorAll("h1,h2,h3,p,li,.ask,.src b,.src span,.eyebrow,.idea,.kv span,.kv b").forEach((x) =>
     x.append(" ¶ "),
   );
@@ -37378,18 +37495,18 @@ function readable(el) {
 // what is read: the lesson player's step, else the window that is open, else the page on screen (a page is drawn in #main)
 function readNow() {
   const st = document.querySelector("#sheetBody .stage, #main .stage");
-  if (st) return speak(readable(st));
-  if (sheet.open)
-    return speak(
-      document.getElementById("sheetTitle").textContent + ". " + readable(document.getElementById("sheetBody")),
-    );
-  speak(readable(document.getElementById("main")));
+  if (st) return speak(readable(st), st);
+  const title = document.getElementById("sheetTitle"),
+    body = document.getElementById("sheetBody"),
+    main = document.getElementById("main");
+  if (sheet.open) return speak(title.textContent + ". " + readable(body), title, body);
+  speak(readable(main), main);
 }
 function autoRead() {
   if (S.autoRead && ui.sheet?.mode === "player")
     setTimeout(() => {
       const st = document.querySelector("#sheetBody .stage, #main .stage");
-      if (st) speak(readable(st));
+      if (st) speak(readable(st), st);
     }, 250);
 }
 
