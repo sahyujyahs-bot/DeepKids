@@ -1,275 +1,456 @@
 # The particle zoo: quarks, electrons, neutrinos, the Higgs boson, and the fields they are ripples in
 `sci.the-very-small.particle-zoo.L5`
 
-**Summary.** A proton is made of three quarks. Add up the masses of the three quarks, and you get about one hundredth of the mass of the proton. Where is the rest? In this lesson you meet the 17 kinds of particle that physicists have found. You see the giant machines that find them, and the Higgs boson that took 48 years to catch. You also learn why physicists now say that a particle is a ripple in a field, and what their table of particles still leaves out.
+**Summary.** A proton, one of the tiny pieces inside every atom, is made of three smaller pieces called quarks. But if you add up what the three quarks weigh, you get only about one hundredth of the proton. In this lesson we'll find out where the rest comes from, and meet all 17 kinds of particle that physicists know, along with the huge machines that find them. You'll also see why physicists now say that a particle is really a ripple, and what they still can't explain.
 
-**Intro.** *Hold out your hand, palm up, and count slowly to ten. About ten tiny particles from the sky have just passed straight through your palm. Did you feel anything?* Those particles are called muons. They are made high in the air when rays from space strike it, and they pass through roofs, hands and floors. In the same ten seconds, a far greater number of even lighter particles from the Sun, called neutrinos, passed through your hand too. None of these are the particles your hand is built from. Over the last hundred years physicists found so many kinds of particle that they joked about a zoo. Today you learn how the zoo was sorted into one small table, and what the table says the world is made of.
+**Intro.** *Put three mangoes in a cloth bag and weigh it. The scale shows what the three mangoes weigh, and a little more for the cloth. Now go deep inside your own body, to a proton, a tiny piece that's in every atom. There are three smaller pieces in it, and people have worked out how much those three weigh. But the proton weighs about a hundred times more than the three of them together! So where does the rest of its weight come from?* We'll start with an atom and go inside, one step at a time. You don't need to know anything about quarks before that. A few sums with thirds will come, and we'll do them by counting little plus and minus marks on paper cards.
+
+A hundred years ago people thought that everything was made of just two particles, the electron and the proton. Then more were found, and more, till there were hundreds, and physicists joked that they were running a zoo. Later the whole zoo got sorted into one small table with only 17 kinds in it.
+
+At the end you'll know what's in that table, how anyone can find a thing that's gone before you can blink, and what the table says nothing about.
+
+**The big question, asked again at the end.** The three pieces inside a proton weigh only about one hundredth of what the proton weighs. Where does the rest of the weight come from?
+
+**The idea a true answer holds (only IAm sees this).** A proton is made of two up quarks and one down quark. Their own masses add up to about 9, and the proton's mass is about 938, so the quarks are only about 1 part in 100. The rest is energy. The quarks rush about at nearly the speed of light, and the gluons between them hold energy too. Energy that's held inside something adds to its mass. So nearly all of your own weight is energy inside protons and neutrons.
 
 ## Learning outcomes
-0. You will be able to name the three kinds of particle that all everyday matter is built from: up quarks, down quarks and electrons.
+0. You will be able to name the three kinds of particle that everything you can touch is built from.
 1. You will be able to add the charges of quarks to build a proton and a neutron.
-2. You will be able to explain that most of a proton's mass comes from energy inside it, and only about one hundredth from the quarks' own mass.
-3. You will be able to say what neutrinos and muons are, and why we do not notice them.
-4. You will be able to name the force-carrying particles and say which force each one carries.
-5. You will be able to explain what the Higgs field does and how the Higgs boson was found.
-6. You will be able to describe how a collider makes new particles and how a detector records them.
-7. You will be able to explain what physicists mean when they say a particle is a ripple in a field, and name three things the Standard Model does not explain.
+2. You will be able to explain why a proton weighs about a hundred times more than the three quarks in it.
+3. You will be able to say what neutrinos and muons are, and why we don't notice them going through us.
+4. You will be able to name the particles that carry forces, and say which force each one carries.
+5. You will be able to explain what the Higgs field does, and what the Higgs boson is.
+6. You will be able to describe how a collider makes new particles and how a detector finds them.
+7. You will be able to explain why physicists call a particle a ripple in a field, and name three things their table doesn't explain.
 
 ## Terms
-- **Atom**: The tiny building block of ordinary things, with a small centre and electrons around it. *e.g.* A steel tumbler is made of crores of crores of crores of atoms.
-- **Nucleus**: The tiny centre of an atom, made of protons and neutrons. *e.g.* A hydrogen atom has a nucleus of one proton.
-- **Proton**: A particle in the nucleus with a charge of plus 1. It is made of two up quarks and one down quark. *e.g.* Every atom of the same element has the same number of protons.
-- **Neutron**: A particle in the nucleus with no charge. It is made of one up quark and two down quarks. *e.g.* A helium nucleus has two protons and two neutrons.
-- **Electron**: A very light particle with a charge of minus 1. As far as anyone can tell, it is not made of anything smaller. *e.g.* Electrons flowing through a wire make an electric current.
-- **Quark**: A particle that is a building piece of protons and neutrons. It is never found alone. *e.g.* A proton holds three quarks.
-- **Up quark**: A kind of quark with a charge of plus two-thirds. *e.g.* A proton holds two up quarks.
-- **Down quark**: A kind of quark with a charge of minus one-third. *e.g.* A proton holds one down quark and a neutron holds two.
-- **Electric charge**: A property of particles that makes some push and some pull. It comes in two kinds, positive and negative. *e.g.* A comb rubbed on dry hair picks up small bits of paper because of charge.
-- **Strong force**: The force that holds quarks together inside protons and neutrons. It does not weaken as quarks move apart. *e.g.* It is the strongest of the four forces we know, over very short distances.
-- **Gluon**: The particle that carries the strong force between quarks. *e.g.* Gluons pass between the quarks of a proton like glue.
-- **Mass**: How much stuff something is made of, which makes it hard to push. Einstein showed that mass is a store of energy. *e.g.* A kilogram packet of rice has more mass than a spoon of it.
-- **Energy**: A word for the amount that decides what can change. Science has no final definition of energy, only working ones, and a number that stays the same through every change. *e.g.* A moving cricket ball has energy of motion, and energy is stored in the proton's quarks and gluons.
-- **MeV**: A very small unit of energy and mass used for particles. A proton is about 938 MeV. *e.g.* An up quark is about 2 MeV and a down quark about 5 MeV, rounded.
-- **Neutrino**: A particle with no charge and a very small mass that almost never bumps into anything. *e.g.* Billions of neutrinos from the Sun pass through your thumbnail every second.
-- **Muon**: A heavier copy of the electron that breaks up in a tiny fraction of a second. *e.g.* Muons made high in the air reach the ground and pass through roofs.
-- **Family (generation)**: One of three sets of matter particles. The second and third families are heavier copies of the first. *e.g.* The muon belongs to the second family, with the charm quark and the strange quark.
-- **Lepton**: A kind of particle that does not feel the strong force, such as the electron, the muon and the neutrinos. *e.g.* The electron is the lepton found in every atom.
-- **Cosmic rays**: Fast particles that rain down on Earth from space. *e.g.* Cosmic rays hitting the air make showers of particles, including muons.
-- **Photographic plate**: A flat piece of film that shows a dark track where a fast particle passes through it. *e.g.* Bibha Chowdhuri left plates on mountains near Darjeeling to catch cosmic ray tracks.
-- **Force carrier**: A particle that is passed between two things to make a force between them. *e.g.* The photon carries the electromagnetic force.
-- **Photon**: One packet of light. It carries the electromagnetic force. *e.g.* Two magnets push apart because photons pass between them.
-- **Weak force**: The force that can change one kind of particle into another, such as a down quark into an up quark. *e.g.* It is why the Sun shines and why carbon-14 slowly changes into nitrogen.
-- **W and Z particles**: The heavy particles that carry the weak force. *e.g.* A W particle weighs as much as about 86 protons.
-- **Boson**: A kind of particle that can gather in the same state as others of its kind. All the force carriers are bosons. *e.g.* A laser beam is a huge crowd of photons in one state.
-- **Fermion**: A kind of particle that cannot share its state with another of its kind. All the matter particles are fermions. *e.g.* Electrons in an atom stack up in layers because they cannot share one state.
-- **Field**: In physics, something that has a value at every point in space. The ripples in a field are what we call particles. *e.g.* The air has a temperature at every point in a room, and a field has a value at every point of space.
-- **Ripple**: A small moving bump in something that spreads, such as a field or a rope. *e.g.* A flick of a skipping rope sends one ripple along it.
-- **Standard Model**: The tested theory of the 17 known particles and three of the four forces. *e.g.* It predicts the results of experiments to many decimal places.
-- **Higgs field**: A field that fills all of space. Particles that feel it have mass of their own. *e.g.* The photon does not feel it, so it has no mass.
-- **Higgs boson**: A ripple in the Higgs field. It was found at CERN in 2012. *e.g.* It lasts less than a billionth of a trillionth of a second.
-- **Collider**: A machine that speeds up particles and crashes them together to make new ones. *e.g.* The Large Hadron Collider at CERN is a ring 27 kilometres round.
-- **Detector**: A device built in layers around a crash to record the paths and energies of the pieces. *e.g.* ATLAS and CMS are detectors at the Large Hadron Collider.
-- **Wavelength**: The distance from one crest of a wave to the next crest. Shorter waves show smaller details. *e.g.* An electron microscope uses waves shorter than light, so it shows a virus.
-- **Five sigma**: A very strict test of a discovery, with about 1 chance in 35 lakh that the result is only a fluke. *e.g.* The Higgs boson announcement passed it.
-- **Dark matter**: A kind of matter nobody has seen, guessed because galaxies behave as if they have extra pull. *e.g.* None of the 17 known particles could be dark matter.
-- **Paramanu**: The tiny uncuttable unit of matter in the old Indian Vaisheshika teaching of Kanada. *e.g.* Kanada argued that if cutting went on for ever, a mustard seed and a mountain would be the same size.
-- **Molecule**: Two or more atoms joined together, such as a water molecule with two hydrogen atoms and one oxygen atom. *e.g.* A drop of water holds crores of crores of water molecules.
-- **Gravity**: The pull between things that have mass, which makes things fall. Science has no final account of why gravity exists, and it is not in the table of particles. *e.g.* A dropped mango falls to the floor because of gravity.
-- **Space**: A word for the room in which things sit and move, and also for the emptiness between stars. Science has no final account of what space is, and some physicists think it can bend. *e.g.* Between the Earth and the Sun is space that light crosses in about eight minutes.
-- **Antiparticle**: The opposite twin of a particle, with the same mass and the opposite electric charge. *e.g.* An antiquark is the opposite twin of a quark.
+- **Atom**: A tiny building block of things, with a small, heavy centre and electrons around it. *e.g.* It takes about three crore atoms in a line to be as long as a grain of rice.
+- **Nucleus**: The tiny, heavy centre of an atom. It's made of protons and neutrons. *e.g.* The nucleus of a hydrogen atom is just one proton.
+- **Proton**: A particle in the nucleus with a charge of plus 1. It has two up quarks and one down quark in it. *e.g.* Every atom of gold has 79 protons, and if it had 80 it wouldn't be gold.
+- **Neutron**: A particle in the nucleus with no charge. It has one up quark and two down quarks in it. *e.g.* The nucleus of helium, the gas in balloons, has two protons and two neutrons.
+- **Electron**: A very light particle with a charge of minus 1. Nobody has found anything smaller inside. *e.g.* When electrons move along a wire, we call it an electric current.
+- **Quark**: A particle that protons and neutrons are made of. Nobody can get one out alone. *e.g.* There are three quarks in every proton.
+- **Up quark**: The kind of quark with a charge of plus two-thirds. *e.g.* A proton has two of them and a neutron has one.
+- **Down quark**: The kind of quark with a charge of minus one-third. *e.g.* A proton has one of them and a neutron has two.
+- **Electric charge**: What makes some particles pull each other and others push each other away. There are two kinds, plus and minus. *e.g.* A plastic comb that you rub on dry hair picks up bits of paper because of charge.
+- **Strong force**: The force that holds quarks together. It doesn't get weaker when they move apart. *e.g.* It pulls on a quark about as hard as the weight of a loaded lorry.
+- **Gluon**: The particle that carries the strong force between quarks. *e.g.* The name comes from glue, because gluons hold quarks together.
+- **Mass**: What makes a thing heavy and hard to push. Energy held inside a thing adds to its mass. *e.g.* A full bucket is harder to lift and harder to push than an empty one, because it has more mass.
+- **Energy**: What makes it possible to move, heat or break something. We can measure how much there is, but science has no final answer to what it is. *e.g.* A cricket ball that's flying has energy, and so has a stretched rubber band.
+- **MeV**: A tiny unit for the energy and the mass of particles. *e.g.* A proton is about 938 MeV, and an electron is about half an MeV.
+- **Neutrino**: A particle with no charge and almost no mass. It goes through nearly everything. *e.g.* Crores and crores of neutrinos from the Sun go through your thumbnail every second.
+- **Muon**: A heavy copy of the electron that breaks up after about two millionths of a second. *e.g.* Muons are made high up in the air and come through the roof of your house.
+- **Family (generation)**: One of three groups of four matter particles. The second and third are heavier copies of the first. *e.g.* The muon is in the second family, with the charm quark, the strange quark and a neutrino.
+- **Lepton**: One of six particles that the strong force doesn't act on: the electron, the muon, the tau and three neutrinos. *e.g.* The electron is the only lepton that's in atoms.
+- **Cosmic rays**: Fast particles that fly through space and hit the Earth's air from all sides. *e.g.* When cosmic rays hit the air, they make showers of new particles, and some of these are muons.
+- **Photographic plate**: A piece of glass with a coating that turns dark where a fast particle goes through. Old cameras used such plates too. *e.g.* Bibha Chowdhuri left plates on mountains near Darjeeling to catch particles from space.
+- **Force carrier**: A particle that passes between two things and makes them pull or push each other. *e.g.* The photon is the carrier of the electromagnetic force.
+- **Photon**: One tiny packet of light. Photons also carry the electromagnetic force. *e.g.* A lamp sends out crores and crores of photons every second.
+- **Weak force**: The force that can turn one kind of particle into another. *e.g.* In the Sun it turns some protons into neutrons, and without that the Sun wouldn't shine as we know it.
+- **W and Z particles**: The heavy particles that carry the weak force. *e.g.* One W particle is as heavy as about 86 protons.
+- **Boson**: A kind of particle that can crowd together, any number in the same state. It's named after Satyendra Nath Bose. *e.g.* In the light of a laser there are crores of photons, all moving together.
+- **Fermion**: A kind of particle that never shares its state with another one of the same kind. *e.g.* Electrons are fermions, and that's why they can't all crowd around the nucleus.
+- **Field**: Something that has a value at every place. *e.g.* The air in your room has a temperature at every place, so temperature is a field.
+- **Ripple**: A small wave that moves along in something. *e.g.* If you flick one end of a rope, a ripple runs to the other end.
+- **Standard Model**: The tested theory of the 17 kinds of particle we know and of three of the four forces. *e.g.* With it, people worked out that there should be a Higgs boson, long before anyone found one.
+- **Higgs field**: A field that fills all of space and gives some particles their own mass. *e.g.* Photons don't act with it, and so they have no mass.
+- **Higgs boson**: A ripple in the Higgs field. It was found at CERN in 2012. *e.g.* It breaks up so quickly that nobody can see it, only its pieces.
+- **Collider**: A machine that makes particles almost as fast as light and crashes them together. *e.g.* The Large Hadron Collider near Geneva is a ring 27 kilometres round.
+- **Detector**: A machine around the place of a crash that records the paths and the energy of what flies out. *e.g.* The detector CMS is about as tall as a building of five floors.
+- **Wavelength**: The distance from the top of one wave to the top of the next. *e.g.* Red light has a longer wavelength than blue light.
+- **Five sigma**: A strict rule for saying that you've found something. Pure luck would give such a result only about once in 35 lakh tries. *e.g.* The Higgs boson was announced only after both teams had reached it.
+- **Dark matter**: Something in the sky that nobody can see, but that pulls on stars and galaxies. *e.g.* There seems to be about five times more dark matter than ordinary matter.
+- **Paramanu**: The smallest piece, which can't be cut, in the old Indian teaching of the Vaisheshika school. *e.g.* Kanada is remembered as the one who first taught about paramanu.
+- **Molecule**: Two or more atoms that are joined together. *e.g.* In a molecule of water, two hydrogen atoms are joined to one oxygen atom.
+- **Gravity**: The pull between things that have mass. We can work out how strong it is, but science hasn't settled what it is. *e.g.* A ripe mango falls from the tree because of gravity.
+- **Space**: What we call the room in which everything is and moves. Science has no final answer to what it is. *e.g.* Light needs about eight minutes for the space between the Sun and us.
+- **Antiparticle**: The opposite twin of a particle, with the same mass and the opposite charge. *e.g.* The electron's twin is called the positron, and it has a charge of plus 1.
 
 ## Explanations
-### Everything you can touch is built from three kinds of particle · *defined*
-**Definition:** Ordinary matter is made of up quarks and down quarks, which form protons and neutrons, and of electrons.
+### Everything you can touch is built from just three kinds of particle · *defined*
+**Definition:** Everything you can touch is made of up quarks and down quarks, which make protons and neutrons, and of electrons.
 
-A grain of rice, a steel tumbler and your thumb are made of atoms. An atom has a tiny centre, called the nucleus, with electrons around it. The nucleus is made of protons and neutrons. For a long time these were thought to be the smallest pieces. They are not. A proton is made of three smaller particles called quarks: two of a kind named 'up' and one of a kind named 'down'. A neutron is made of one up quark and two down quarks. The electron, as far as anyone can tell, is not made of anything smaller. So every material thing you have ever touched is built from just three kinds of particle: up quarks, down quarks and electrons.
-- e.g. A water molecule holds 10 electrons, 28 up quarks and 26 down quarks.
-- e.g. The names 'up' and 'down' are only labels. Nothing about the quarks points upward or downward.
-### Quarks carry fractions of electric charge, and the fractions add up to whole numbers · *defined*
-**Definition:** An up quark has a charge of plus two-thirds and a down quark has a charge of minus one-third. In every particle found, the quark charges add up to a whole number.
+Take a grain of rice, a steel tumbler and your own thumb. They don't look or feel like each other at all. But if you could cut each one into smaller and smaller pieces, you'd come to atoms in all three. Atoms are so small that it takes about three crore of them in a line to be as long as one grain of rice.
 
-Electric charge is the property that makes a rubbed comb pick up bits of paper. It comes in two kinds, positive and negative. The electron's charge is called minus 1 and the proton's is plus 1. Quarks have charges that are fractions of these. An up quark has plus two-thirds. A down quark has minus one-third. Now add. Two ups and a down give two-thirds plus two-thirds minus one-third, which is plus 1. That is the proton. One up and two downs give two-thirds minus one-third minus one-third, which is zero. That is the neutron. Many physicists found the fractions hard to accept, since nobody had ever measured a fraction of a charge.
-- e.g. Three up quarks together give a charge of plus 2. Such a particle exists. It is called the Delta-plus-plus and lasts a very short time.
-- e.g. Gell-Mann took the word 'quark' from a line in a novel by the Irish writer James Joyce. Zweig called them 'aces'. Zweig's paper was never accepted by a journal.
-- **Murray Gell-Mann, in California in 1964:** Gell-Mann proposed quarks in 1964. At first he wrote of them as a mathematical device for sorting particles, and avoided saying they were real objects.
-- **George Zweig, at CERN in 1964:** Working separately in 1964, Zweig proposed the same particles. He held from the start that they were real and inside the proton. Some senior physicists told him this was nonsense. Experiments four years later supported him.
-### Quarks are never found alone, because the force that holds them does not weaken with distance · *defined*
-**Definition:** The strong force holds quarks together by means of particles called gluons. Its pull stays about the same however far apart the quarks are drawn, so a single quark cannot be pulled free.
+Right in the middle of an atom is a tiny, heavy centre that we call the nucleus, and around it are the electrons. The nucleus is made of two kinds of particle, protons and neutrons. (A particle just means a very tiny piece of something.) For a long time people thought this was where it ended, and that a proton had nothing inside it.
 
-Nature has four basic forces, and a later card lists them all. The one that holds quarks together is called the strong force. Pull two magnets apart and the pull fades quickly. The force between quarks behaves differently. It is carried by particles named gluons, because they glue. As two quarks move apart, the pull between them does not fade. It stays about as strong as the weight of a loaded lorry, acting on a thing far smaller than an atom. Try to drag one quark out of a proton, and the energy you put in keeps growing. Before the quark comes free, that energy turns into a new quark and an antiquark. An antiquark is the quark's opposite twin, with the same mass and the opposite charge. You end up with two complete particles and still no lone quark. A stick behaves in a similar way. Snap a stick and you get two sticks, each with two ends. You never get one end alone.
-- e.g. In 1968, at the Stanford accelerator in California, electrons fired into protons bounced as if off three small hard points inside. This was the first direct sign of quarks.
-- e.g. In 1979, at a laboratory in Hamburg, collisions showed three sprays of particles where two were expected. The third spray was the mark of a gluon. The Chinese-born physicist Sau Lan Wu was one of the leaders of that work.
-### The three quarks give only about one hundredth of a proton's mass · *defined*
-**Definition:** About 99 parts in 100 of the mass of a proton come from the energy of the moving quarks and the gluons that bind them. Only about 1 part in 100 comes from the quarks' own masses.
+But it has. Inside every proton there are three smaller particles, called quarks. Two of them are of a kind named up, and one is of a kind named down. A neutron also has three, but there it's one up and two downs. The names are only labels, by the way. Nothing about an up quark points up.
 
-Mass is how much stuff something holds. It is what a weighing scale reads. Physicists weigh particles in a tiny unit called the MeV. A proton weighs about 938 MeV. An up quark weighs about 2 MeV and a down quark about 5 MeV. Two ups and a down come to about 9 MeV. That is roughly 1 part in 100 of the proton. So where is the rest? Inside the proton, the quarks rush about at nearly the speed of light, and the gluon force between them holds a great deal of energy. In 1905 Einstein showed that energy held in a place adds to the mass of that place. The proton's mass is mostly that trapped energy. The same holds for the neutron. So when you stand on a weighing scale, nearly all of the number you read comes from energy moving inside protons and neutrons.
-- e.g. A child who weighs 30 kilograms has about 300 grams of quark and electron mass. The other 29.7 kilograms come from energy held inside protons and neutrons.
-- e.g. In 2008 a team led by Stephan Dürr and Zoltán Fodor calculated the proton's mass on supercomputers from the theory of the strong force alone. They came within a few parts in 100 of the measured value.
-- **Isaac Newton, in the first definition of his 'Principia' of 1687:** Newton defined mass as the quantity of matter in a thing. On this view, more weight means more matter packed in.
-- **Albert Einstein in 1905, and the physicist Frank Wilczek today:** Mass is a measure of the energy a thing holds when it is at rest. Wilczek calls the result 'mass without mass': the bulk of our weight comes from moving quarks and gluons that weigh almost nothing themselves.
-- **Richard Feynman, in his Lectures on Physics, volume 1, chapter 4:** Feynman wrote that physics has no knowledge of what energy is. Physicists can calculate mass and energy to many decimal places. Science has no final account of what the numbers measure.
-### The neutrino: a particle that hardly ever bumps into anything, so trillions pass through you unnoticed · *defined*
-**Definition:** A neutrino is a particle with no electric charge and a very small mass that hardly ever interacts with other matter.
+And what about the electron, is there something inside it too? People have hit electrons as hard as they can to find out, and so far nothing smaller has come up. So let's count the kinds we have now: up quarks, down quarks and electrons. That's all you need to build the rice, the tumbler and your thumb, and also the crow outside and the mango tree.
+- e.g. One molecule of water, which is the smallest bit of water there can be, has 10 electrons, 28 up quarks and 26 down quarks.
+### Quarks have thirds of a charge, and the thirds add up to whole numbers · *defined*
+**Definition:** An up quark has a charge of plus two-thirds and a down quark has minus one-third. In a proton they add up to plus 1, and in a neutron to zero.
 
-Along with the up quark, the down quark and the electron, nature has a fourth light particle, and it builds nothing. The neutrino has no electric charge and almost no mass. It ignores the strong force. So neutrinos pass through nearly everything. The Sun makes them in huge numbers. About 100 trillion pass through your body every second, by day from above and by night from below, after crossing the whole Earth.
-- e.g. A neutrino could pass through lead as thick as the distance light travels in a year. It would still have about an even chance of coming out the other side.
-### How the neutrino was found: a guess in 1930, a catch in 1956, and a deep mine in Karnataka · *defined*
-**Definition:** Wolfgang Pauli proposed the neutrino in 1930 to explain missing energy. Clyde Cowan and Frederick Reines caught neutrinos in 1956. A team in the Kolar Gold Fields detected neutrinos made in the air in 1965.
+If you rub a plastic comb on dry hair, it picks up tiny bits of paper. What is pulling them? We call it electric charge, and some particles have it and some don't. There are two kinds, and people named them plus and minus. A plus and a minus pull each other. Two pluses push each other away, and so do two minuses.
 
-In 1930 the Austrian physicist Wolfgang Pauli faced a puzzle. When some atoms change, a little energy seemed to go missing. He proposed that a very light particle with no charge carries it away. He feared he had invented a particle nobody could ever detect. In 1956 Clyde Cowan and Frederick Reines caught a few neutrinos beside a nuclear reactor, where they are made in great numbers. In 1965 a team worked 2.3 kilometres down in the Kolar Gold Fields of Karnataka. They were among the first to detect neutrinos made in the air. These neutrinos come from cosmic rays, which are fast particles from space that strike the air. The deep rock above them blocked most other particles from space.
-- e.g. The Kolar team came from the Tata Institute of Fundamental Research in Mumbai, with partners from Osaka in Japan and Durham in England. It included M. G. K. Menon and B. V. Sreekantan.
-- e.g. Reines received the Nobel Prize in 1995. Cowan had died in 1974.
-### Nature made two heavier copies of each matter particle, and nobody knows why · *defined*
-**Definition:** The matter particles come in three families. The second and third families are heavier copies of the first, and they break up quickly into first-family particles.
+If you put a plus and an equal minus together, they cancel, and from outside there's no charge at all. So we can add charges like numbers. An electron has a charge of minus 1 and a proton has plus 1. Why exactly 1? Because people decided to use the electron's charge for measuring, the way we use one rupee for counting money, and then the proton's charge turned out to be just as big, only plus.
 
-Physicists group the matter particles in sets of four, called families. The up quark, the down quark, the electron and one neutrino make the first family. They are enough to build every atom. Yet nature has two more families. The second holds the charm quark, the strange quark, the muon and a second neutrino. The third holds the top quark, the bottom quark, the tau and a third neutrino. Each is a copy of its first-family partner, with the same charge and a bigger mass. The muon is an electron about 207 times heavier. The top quark is nearly as heavy as a whole atom of gold. The heavy copies do not last. A muon breaks up in about two millionths of a second. That makes 12 matter particles in all. When the muon was identified in the 1930s, the physicist Isidor Rabi asked, 'Who ordered that?' Nobody has answered him.
-- e.g. The top quark was the last quark found, in 1995 at Fermilab near Chicago.
-- e.g. In 1973 Makoto Kobayashi and Toshihide Maskawa showed something about a third family. It would let particles and their antiparticles, their opposite twins, behave slightly differently. The third family was found afterwards.
-- **Most particle physicists:** The three families are a measured fact with no accepted reason. Measurements at CERN in the 1990s showed there are exactly three light neutrinos, so a fourth family like the others is very unlikely.
-- **Theorists who work on deeper models, such as string theorists:** The number three may come from the shape of hidden dimensions or from smaller parts inside quarks. None of these ideas has been tested.
-### Before big machines, particles were found in rays from space, and Bibha Chowdhuri caught some on photographic plates · *defined*
-**Definition:** Cosmic rays are fast particles from space. When they strike the air they make showers of other particles, including muons, which reach the ground.
+But the proton is made of three quarks, so their three charges must add up to plus 1. How? Cut one whole charge into three equal parts, and each part is one third. An up quark has two such parts and they're plus, so we write +2/3. A down quark has one part and it's minus, so we write −1/3.
 
-Where did people first find particles heavier than the electron, such as the muon? In rays from space. Space is full of fast protons and other atom centres, called cosmic rays. When one hits the air high above us, the crash makes a shower of new particles. Many are muons, and these reach the ground. In the 1930s and 1940s, cosmic rays were the only way to find new particles. A particle passing through a photographic plate leaves a thin dark track that can be studied under a microscope. From about 1938, Bibha Chowdhuri and Debendra Mohan Bose of Kolkata left such plates for months on mountains around Darjeeling. They found tracks of particles heavier than electrons and lighter than protons, and published the results in the journal Nature. Wartime shortages kept them from getting the finer plates they needed. In 1947 Cecil Powell's team in England used those finer plates and found a new particle, the pion.
-- e.g. Powell received the Nobel Prize in 1950. His team used the method that Chowdhuri and Bose had begun, and they received no share.
-- e.g. A muon should break up after travelling less than a kilometre. Muons reach the ground from about 15 kilometres up because, for anything moving near the speed of light, time runs slowly.
-- e.g. A star has since been named Bibha in her honour.
-### Forces are carried by particles too: the photon, the gluon, and the W and Z · *defined*
-**Definition:** Nature has four basic forces. For three of them, the best current theory says they act by passing carrier particles. Photons carry the electromagnetic force, gluons the strong force, and W and Z particles the weak force.
+Now count the parts in a proton. Two up quarks bring four plus parts, and the down quark brings one minus part, which cancels one of the pluses. Three plus parts are left, and three thirds make one whole, so that's plus 1. In a neutron, one up quark brings two plus parts and the two downs bring two minus parts. They all cancel, and nothing is left. That's why a neutron has no charge, and that's where it got its name, from neutral.
 
-Physicists know four basic forces. Gravity holds you to the floor. The electromagnetic force holds atoms together and stops your hand passing through the table. The strong force holds quarks together. The weak force changes one kind of particle into another. How does a force reach across empty space? In the modern account, two particles affect each other by passing a third particle between them. For the electromagnetic force, that carrier is the photon, the packet of light. For the strong force, the carrier is the gluon. For the weak force, there are three carriers, called W-plus, W-minus and Z. Gravity is the odd one out. No carrier of gravity has been found, and gravity is not part of the theory of particles set out in a later card.
-- e.g. When two magnets push apart, the push is carried by photons passing between them. These photons cannot be seen as light.
-- e.g. Picture two skaters on ice throwing a heavy ball back and forth. Each throw and each catch pushes them apart. This picture is a simplification, because it cannot show how carriers also make things attract.
-- **Isaac Newton, in a letter of 1693:** Newton wrote that for one body to act on another across empty space, with nothing in between, was an idea he found absurd. He could describe gravity and admitted he could not say how it reaches.
-- **Michael Faraday, in London in the 1840s:** Faraday proposed that a magnet fills the space around it with a field, and that the field does the pushing. The carrier-particle account grew out of his idea.
-### All particles belong to one of two clans: bosons, named after Satyendra Nath Bose, and fermions · *defined*
-**Definition:** Fermions are particles that cannot share the same state, and all matter particles are fermions. Bosons are particles that can gather in the same state, and all force carriers are bosons.
+How did anybody come to think of thirds? In 1964 Murray Gell-Mann in America and George Zweig at CERN, a big laboratory near Geneva, were each trying to sort the many particles people had found. Both saw that everything fits if there are smaller pieces with charges in thirds. Many physicists didn't like it at all, because nobody had ever measured anything except whole charges. Then fast electrons were shot at protons and neutrons, and the way they were pushed aside agreed with the thirds.
+- e.g. Three up quarks together have six plus parts, which makes plus 2. There really is such a particle. It's called the Delta-plus-plus, and it breaks up almost at once.
+- e.g. Gell-Mann took the word 'quark' from a book by the Irish writer James Joyce. Zweig called them 'aces', but that name didn't stay.
+- **Murray Gell-Mann, in 1964:** He wrote about quarks at first as a handy way to do the maths, and was careful not to say that they were real things inside the proton.
+- **George Zweig, in 1964:** He was sure from the beginning that they were real pieces inside the proton. Some senior physicists told him this was nonsense, and his paper was never printed in a journal. Four years later the experiments started to show that he had been right.
+### Nobody can pull one quark out, because the pull doesn't get weaker · *defined*
+**Definition:** The strong force holds quarks together, and gluons carry it. It pulls just as hard when the quarks are further apart, so a quark never comes out alone.
 
-The 12 matter particles all share one habit. Two of the same kind will not sit in exactly the same state. A state says where a particle is and how it moves, a little like a numbered seat in a cinema. This is why electrons in an atom stack up in layers and why matter takes up room. Such particles are called fermions, after the Italian physicist Enrico Fermi. The force carriers have the opposite habit. Any number of them can pile into the same state. A laser beam is a huge crowd of photons doing exactly this. These particles are called bosons, after Satyendra Nath Bose. In 1924 Bose, then teaching in Dhaka, worked out the right way to count photons. A British journal turned his paper down. He posted it to Albert Einstein, who translated it into German and had it published. The lesson 'Light comes in packets' tells what Bose found.
-- e.g. The name 'boson' was coined by Paul Dirac. Bose never received a Nobel Prize, though several were given for work that built on his.
-- e.g. A neutron star is held up against its own gravity by the refusal of neutrons, which are fermions, to share a state.
-### The weak force changes one particle into another, and it is why the Sun shines · *defined*
-**Definition:** The weak force can turn a down quark into an up quark, or the reverse. It is carried by the heavy W and Z particles and acts only over very short distances.
+Can we take one quark out of a proton and look at it? People have tried for more than fifty years, and nobody has managed. To see why, think of two fridge magnets that are stuck together. Getting them apart is hard at first, but when there are a few centimetres between them you hardly feel any pull. With distance, the pull has become weak.
 
-The other forces push and pull. The weak force also transforms. It can turn a down quark into an up quark, which turns a neutron into a proton. Without this, the Sun could not shine, because the first stage of the Sun's fuel-burning needs a proton to become a neutron. The weak force is weak because its carriers are very heavy. A W particle weighs as much as about 86 protons, so it can be passed only across a tiny distance. In 1957 E. C. George Sudarshan, born in Kerala, and his teacher Robert Marshak found the correct form of the weak force. In the 1960s Sheldon Glashow, Abdus Salam and Steven Weinberg showed that the weak force and the electromagnetic force are two sides of one force. The W and Z were found at CERN in 1983.
-- e.g. Abdus Salam was born in 1926 in Jhang, in the Punjab of undivided India. He shared the Nobel Prize in 1979.
-- e.g. Carbon dating of old wood and bone works because the weak force slowly turns carbon-14 into nitrogen.
-- **E. C. George Sudarshan:** Sudarshan felt for the rest of his life that his discovery with Marshak had been passed over. Richard Feynman later acknowledged in public that they had found the rule first.
-- **The Nobel committees:** No prize was given for the form of the weak force. The 1979 prize went to the later work that joined it with electromagnetism.
-### Fields are the real stuff of the universe, and a particle is a ripple in a field · *defined*
-**Definition:** In the Standard Model, each kind of particle is a small, countable ripple of energy in a field of its own that fills all of space.
+The pull between quarks doesn't do that. It's called the strong force, and when quarks move apart it goes on pulling just as hard, about as hard as the weight of a loaded lorry. Imagine a pull like that on something far smaller than an atom! It's carried by particles that go back and forth between the quarks, and they're named gluons, because they work like glue.
 
-Hold a magnet near a pin. The space around the magnet has something in it that pulls the pin. Physicists call that something a field. A field is a thing that has a value at every point in space, as the air has a temperature at every point in a room. In the modern theory, the whole universe is filled with fields: one for electrons, one for each kind of quark, one for photons, and one for each of the other particles. Where a field is calm, we say there is nothing there. Where it carries one small ripple of energy, we say there is a particle. This is why every electron in the universe is exactly alike. They are all ripples of the same field. What a field is made of, science cannot say.
-- e.g. Pluck a veena string and it carries a wave. The wave is not a separate object riding on the string. It is the string moving.
-- e.g. When a particle and its opposite twin meet and vanish, no thing has left the universe. Two ripples have flattened and passed their energy to another field.
-- e.g. A simplification: a field ripples in whole numbers of particles, one particle, two particles, and never one and a half.
-- e.g. The word 'space' has no final definition. We use it for where things are and how far apart they lie, and nobody knows what space itself is.
-- **Most physicists who work on the theory, such as Steven Weinberg and David Tong:** The fields are the basic things, and particles are what we see of them. The equations are written for fields from start to finish.
-- **Physicists who calculate with Feynman's diagrams:** Feynman's diagrams of particles meeting and parting are still how most calculations are done. Many physicists use particles as the working picture, and they do not claim that this settles what is basic.
-- **Philosophers of physics such as Doreen Fraser and David Wallace:** They disagree about whether the mathematics describes fields, particles, or something for which we have no everyday word. The theory predicts well without settling this.
-### The Standard Model is one table of 17 kinds of particle · *defined*
-**Definition:** The Standard Model is the tested theory of the known particles and three of the four forces. It lists 6 quarks, 6 leptons, 4 kinds of force carrier and the Higgs boson.
+So say you get hold of one quark and start pulling. You have to keep pulling with the same huge force all the way, and the energy you put in goes on piling up in the stretch between the quarks. (Energy is our word for what makes it possible to move, heat or break something.) Long before the quark is free, there's so much of it that it turns into two new particles, a quark and an antiquark. An antiquark is a quark's opposite twin, with the same mass and the opposite charge.
 
-By the 1950s, experiments had found hundreds of kinds of short-lived particle. Physicists called it a zoo. One joked that the finder of a new particle should be fined and not given a prize. Then the zoo was sorted. Nearly all the creatures in it turned out to be different groupings of a few quarks. What remains is a short list called the Standard Model. It has 6 quarks. It has 6 leptons, which are the electron, the muon, the tau and the three neutrinos. It has 4 kinds of force carrier: the photon, the gluon, the W and the Z. And it has one more particle, the Higgs boson. That makes 17. From these, and the rules for how their fields affect each other, the theory predicts the results of experiments to many decimal places.
-- e.g. The pion found in 1947 is a quark bound to an antiquark. The proton is three quarks. Hundreds of other particles are built the same two ways.
-- e.g. In 1961 Murray Gell-Mann and Yuval Ne'eman sorted the zoo into patterns of eight. Gell-Mann named the scheme the Eightfold Way, borrowing the name of the Buddha's Eightfold Path as a joke. He said later that it had nothing to do with Buddhist teaching.
-### The Higgs field gives quarks, electrons and the W and Z their own mass · *defined*
-**Definition:** The Higgs field fills all of space. Particles that interact with it strongly have a large mass of their own, and particles that do not interact with it, such as the photon, have none.
+And they don't stay alone either. The new quark goes back to the proton and fills the empty place, and the antiquark joins the quark that you were pulling. So now you have two complete particles, and still no single quark. It's a little like breaking a stick because you want just one end of it. You get two sticks, and each of them has two ends again. (With a stick nothing new is made, though, and here two new particles really are.)
+- e.g. People have looked for a single quark in rocks, in sea water and even in dust from the Moon, and never found one.
+### How we know there are quarks, if nobody can take one out · *defined*
+**Definition:** In 1968 fast electrons shot at protons were sometimes thrown far to the side, as if they had met small hard points inside.
 
-The equations of the Standard Model have a strange feature. They work only if the basic particles have no mass at all. Yet electrons and quarks do have mass, and the W and Z are very heavy. In 1964, three groups found a way out. Suppose all of space is filled with one more field, and suppose this field is never zero, even in empty space. Particles that feel this field are slowed in a way that acts exactly like having mass. The field is named after the British physicist Peter Higgs, one of the six people who worked this out. The Higgs field gives quarks their own small masses. It does not supply the 99 parts in 100 of your weight that come from the energy inside protons.
-- e.g. A common picture is a famous cricketer walking through a crowded room and being slowed by fans, while an unknown person walks straight through. This is a simplification. The Higgs field does not drag on moving things the way a crowd or honey would.
+Imagine a closed box that you aren't allowed to open. You could push thin sticks in through small holes and feel where they stop, and after many tries you'd have a good idea of what's inside. In 1968, at Stanford in California, physicists did something like this with protons. Their sticks were electrons, made very fast in a machine three kilometres long.
+
+Suppose the proton was soft and the same all through, like a ball of dough. Then every electron would go through it and bend only a little. Most of them did just that. But some were thrown far to the side, which can happen only if there's something very small in there that pushes back hard. When people worked through all the numbers, they fitted three tiny points with the charges of up and down quarks.
+
+The gluon was caught in a different way. In 1979, in Hamburg in Germany, electrons were crashed into their opposite twins to make a quark and an antiquark, and these two would show up as two sprays of particles flying apart. But sometimes there were three sprays. The third one came from a gluon. The physicist Sau Lan Wu, who was born in Hong Kong, was one of the leaders of that work.
+- e.g. A doctor taps on your chest and listens, and can tell what's inside without opening it. Shooting electrons at a proton isn't so different.
+### The three quarks are only about one hundredth of a proton's mass · *defined*
+**Definition:** A proton's mass is about 938 MeV. Its two up quarks and one down quark have about 9 MeV together, which is about 1 part in 100.
+
+Now let's weigh the proton. What a scale shows us is mass, which is what makes a thing heavy and also hard to push. For rice we use grams. But a proton is so light that you'd need 6 with 23 zeros after it, that many protons, to get one gram. So physicists use a far smaller unit. It's called the MeV, and you just say the three letters, em ee vee.
+
+Counted in MeV, a proton is about 938. People measured that, for example by sending protons past a strong magnet. The magnet bends the path of a light particle a lot and of a heavy one only a little, so from the bend you can tell the mass. Why such an odd number and not 1,000? Because the MeV wasn't made for weighing protons. It comes from work with electricity, and 938 is just what the proton turned out to be.
+
+And the quarks? You can't send one quark alone past a magnet, since nobody can get one out. So their masses were worked out in a roundabout way, by measuring many different particles that have quarks inside. An up quark comes to about 2 MeV and a down quark to about 5.
+
+So let's add. Two ups and a down are 2 and 2 and 5, and that's 9. But the whole proton is 938! Nine out of 938 is about 1 part in 100. It's as if your three mangoes went into the bag and the bag then weighed a hundred times more than the mangoes do. What do you think the rest could be?
+- e.g. A down quark is a bit heavier than an up quark, and that's one reason why a neutron, with its two downs, is a tiny bit heavier than a proton.
+### The rest of the proton's mass is energy · *defined*
+**Definition:** About 99 parts in 100 of a proton's mass come from the energy of its moving quarks and of the gluons between them. Energy that's held inside something adds to its mass.
+
+The rest of the proton's mass is energy. That sounds odd, because energy isn't something you can put in a bag. So let's go slowly.
+
+You know energy from many places. A rolling ball has some because it's moving, and a stretched rubber band has some because it's stretched. What energy really is, science can't finally say. But we can measure how much there is, and it's never lost, it only changes from one form into another.
+
+In 1905 Albert Einstein worked out something nobody had expected. If a thing has energy held inside it, that energy makes it heavier. So a stretched rubber band really is a tiny bit heavier than the same band lying loose. You'll never notice, and no kitchen scale can show it, because even a lot of energy adds only a very, very small mass.
+
+With a proton it's the other way, because the quarks themselves have so little mass and there's so much energy. They rush about at nearly the speed of light, in a space far smaller than an atom, and the gluons pulling at them hold energy as well. Put all of that together and you have about 929 of the 938 MeV.
+
+Neutrons are the same, and you are made of protons and neutrons, plus electrons that weigh almost nothing. So when you stand on a weighing scale, nearly all of the number you see is energy. If you weigh 30 kilograms, the quarks and electrons themselves are only about 300 grams, as much as a big packet of biscuits. The other 29.7 kilograms are movement and pull inside your protons and neutrons.
+
+Can anyone check this? In 2008 a team in Europe gave big computers only the rules of the strong force and a few starting numbers, and let them calculate how heavy a proton should be. The answer came within a few parts in 100 of what we measure.
+- e.g. A charged phone battery is heavier than an empty one, too, but the difference is less than a millionth of a gram.
+- **Isaac Newton, in his book 'Principia' of 1687:** Newton took mass to be the amount of matter in a thing. Seen like that, a heavier thing simply has more matter packed in it.
+- **Albert Einstein in 1905, and the physicist Frank Wilczek today:** Mass tells you how much energy a thing holds while it's at rest. Wilczek calls our weight 'mass without mass', since most of it comes from quarks and gluons that have almost none of their own.
+- **Richard Feynman, in his Lectures on Physics:** Feynman wrote that in physics we have no knowledge of what energy is. We can work out the numbers very exactly, and still not know what it is that they count.
+### The neutrino goes through you, and through the whole Earth, and hardly ever hits anything · *defined*
+**Definition:** A neutrino is a particle with no charge and almost no mass. It hardly ever acts on anything else, so it goes straight through nearly everything.
+
+Up quarks, down quarks and electrons are enough to build everything, but there are more particles than that. One of them builds nothing at all, and crores and crores of them are going through you while you read this. It's called the neutrino (say new-TREE-no), which is Italian for the little neutral one.
+
+Why doesn't it bump into you? Your atoms are mostly empty, with a small nucleus and a few electrons, so what stops your hand at the table is not that there's no room. It's that the electrons in both push each other away. A neutrino has no charge, so they don't push it. The strong force can't hold it either. There's one more force, the weak force, that can act on it, but only if the neutrino comes extremely close to a quark or an electron, and that almost never happens.
+
+Most of our neutrinos come from the Sun, which makes them all the time while it shines. About 100 trillion go through your body every second. (That's a 1 with 14 zeros.) In the daytime they come from above. At night the Sun is on the other side of the Earth, so they come up through the whole Earth, then through your bed and through you, and go on into space.
+
+You may ask how we can count something that goes through everything. Once in a while, one of them does hit. So people fill a huge tank with water deep under the ground, put light sensors all around it, and wait for the few tiny flashes. From how many they catch, they can work out how many must be going past.
+- e.g. If you built a wall of lead as thick as the distance light travels in a whole year, about half of the Sun's neutrinos would still come out on the other side.
+### How the neutrino was found, and a deep mine in Karnataka · *defined*
+**Definition:** Wolfgang Pauli thought of the neutrino in 1930 because some energy was missing. Clyde Cowan and Frederick Reines caught some in 1956, and in 1965 a team in the Kolar Gold Fields caught neutrinos made in the air.
+
+Some atoms change into another kind of atom all by themselves, and an electron flies out when they do. Around 1930 people measured the energy before and after, and some was missing each time. That worried them a lot, because energy is never lost. In the same year Wolfgang Pauli, from Austria, made a guess. Maybe a second particle flies out too, one so light and with so little effect on anything that nobody had noticed it. He was afraid that he had thought of something nobody could ever find.
+
+It took 26 years. Clyde Cowan and Frederick Reines put tanks of liquid next to a nuclear power plant in America, because such a plant makes huge numbers of neutrinos, and in 1956 they caught a few every hour. Reines got the Nobel Prize for it in 1995. Cowan had died in 1974, and the prize isn't given to people who have died.
+
+Neutrinos are made above our heads as well, when fast particles from space hit the air. To catch those you have to get away from all the other particles that rain down, and the best way is to go under a lot of rock. India had just the place, the Kolar Gold Fields in Karnataka, where the mines were more than two kilometres deep. In 1965 a team with M. G. K. Menon and B. V. Sreekantan, from the Tata Institute in Mumbai, working with people from Osaka in Japan and Durham in England, put their detectors 2.3 kilometres down. They were among the very first in the world to catch neutrinos made in the air.
+- e.g. Pauli wrote about his idea in a letter to some friends at a meeting. He didn't go himself, because he wanted to go to a ball.
+### The muon is a heavy copy of the electron, and it rains down on us all day · *defined*
+**Definition:** A muon is like an electron but about 207 times heavier. Muons are made when fast particles from space hit the air, and they reach the ground and go through us.
+
+Hold out your hand with the palm up. Before you've finished reading this line, a muon has most likely gone through it. A muon (say MEW-on) is a copy of the electron. It has the same charge, minus 1, and it's just as tiny, but it's about 207 times heavier.
+
+Where do they come from? Space is full of fast particles, mostly protons, that fly about in all directions, and we call them cosmic rays. When one of them hits the air, far higher than aeroplanes fly, the crash has so much energy that it makes a whole shower of new particles. Most of those are gone again very soon, but many turn into muons, and the muons come all the way down to us. About one goes through each square centimetre of ground every minute.
+
+So why don't we feel them? A muon is moving at nearly the speed of light, and on its way through you it only gives a tiny push to some of the electrons it passes. Your body can't tell. It goes through the roof in the same way, and through many metres of rock. It has always been like that, for everyone who ever lived here.
+
+If there's a heavy copy of the electron, why isn't anything built from it? Because it doesn't last. After about two millionths of a second a muon breaks up, and what's left is an ordinary electron and two neutrinos. You can't build anything from something that's gone so quickly.
+- e.g. Muons go through stone as well, but not all of them get through very thick stone. In 2017 people counted muons inside the Great Pyramid in Egypt and found a large empty space that nobody had known about.
+### Muons should be gone before they reach us, but their time runs slowly · *defined*
+**Definition:** A muon lasts about two millionths of a second, which is time enough for less than a kilometre. It reaches the ground from 15 kilometres up because time runs slowly for something that moves at nearly the speed of light.
+
+Here's something odd about muons. They last about two millionths of a second. Even at the speed of light, how far can you get in that time? Light goes about 300 metres in one millionth of a second, so in two millionths it's about 600 metres. But the muons are made 15 kilometres above us. They should all be gone long before they get here. And still, one comes through your hand every second.
+
+What's going on is that time doesn't run the same for everybody. When something moves at nearly the speed of light, its time runs slower than ours. If a muon had a little watch, that watch would show two millionths of a second when the muon breaks up, as it always does. But on our watch, down here, twenty or thirty times as long has gone by, and that's enough to reach the ground.
+
+Albert Einstein worked this out in 1905, long before anyone knew about muons. In the 1940s people counted muons on a mountain and then again lower down, and far more were still there at the bottom than there should have been. The numbers fitted only if the muons' time was running slowly.
+
+Does it happen to you when you run, or sit in a train? Yes, but by so little that no clock you have could show it. Very exact clocks that flew round the world in aeroplanes did show it.
+- e.g. The satellites that tell your phone where you are go round the Earth quickly, and their clocks have to be corrected every day, because time doesn't run quite the same for them as for us.
+### Bibha Chowdhuri caught particles on plates left on a mountain · *defined*
+**Definition:** From about 1938 Bibha Chowdhuri and Debendra Mohan Bose left photographic plates on mountains near Darjeeling and found the tracks of particles heavier than electrons and lighter than protons.
+
+In the 1930s there were no big machines. If you wanted to find a new particle, you had to wait for one to come from space. But how do you catch something you can't see? With a photographic plate. That's a flat piece of glass covered with the same stuff that was used in old cameras, and where light falls on it, it turns dark. A fast particle does the same. It leaves a thin line of dark specks on its way through, and you can look at the line with a microscope.
+
+More particles come down high up on a mountain, because there's less air above you. So Bibha Chowdhuri, a young physicist from Kolkata, and her teacher Debendra Mohan Bose wrapped plates so that no light could get in, and left them for months at Darjeeling and, still higher, at Sandakphu.
+
+How can you tell from a line of specks who made it? A slow or heavy particle leaves specks close together, and a light one gets pushed about more, so its line wanders. From that, Chowdhuri and Bose worked out the mass. Some tracks came from particles heavier than an electron and lighter than a proton. They printed this in the science journal Nature in 1941 and 1942.
+
+To be certain which particles these were, they needed better plates, and because of the Second World War there were none to be had in India. In 1947 Cecil Powell's team in England got such plates, used the same method, and found a new particle that is called the pion. Powell got the Nobel Prize in 1950. Chowdhuri and Bose got no share of it, though in a book from 1959 Powell wrote that theirs had been the first try at this method.
+
+Bibha Chowdhuri went on with her work on cosmic rays for many years, also deep down in the Kolar Gold Fields. In 2019 a star was given the name Bibha, for her.
+- e.g. Chowdhuri was one of very few women in physics in India then. She was the only woman in her M.Sc. class in Calcutta, in 1936.
+### There are two heavier copies of every matter particle, and nobody knows why · *defined*
+**Definition:** The matter particles come in three families of four. The second and third families are heavier copies of the first, and the heavy ones break up very quickly.
+
+Up quark, down quark, electron, and one kind of neutrino. Physicists call these four a family, and every atom there is can be built from just this family (the neutrino doesn't even help). You'd think that's enough. But there are two more families.
+
+You already know one of the others, the muon, which is a heavy copy of the electron. The second family has the charm quark, which is a heavy copy of the up quark, the strange quark, a heavy copy of the down quark, then the muon, and another kind of neutrino. In the third family they're called top quark, bottom quark, tau, and a third neutrino. So that's three families with four each, 12 kinds in all.
+
+A copy has the same charge as the one in the first family, and only the mass is bigger, sometimes by a huge amount. A single top quark, which as far as we know has no parts, weighs nearly as much as a whole atom of gold. And the heavy ones don't last. They turn into the light ones of the first family in a tiny part of a second, which is why you never find them in rice or in your thumb.
+
+So what are they for? When people understood that the muon was simply a heavy electron, the physicist Isidor Rabi asked, 'Who ordered that?', as if a waiter had brought the wrong dish. Nobody has been able to tell him.
+- e.g. The top quark was the last quark to be found, in 1995, at Fermilab near Chicago.
+- e.g. In 1973, before anyone had seen a third family, Makoto Kobayashi and Toshihide Maskawa in Japan worked out that one would explain why some particles and their opposite twins don't behave quite the same.
+- **Most particle physicists:** There are three families because that's what we measured, and we don't know the reason. Measurements at CERN in the 1990s showed just three kinds of light neutrino, so a fourth family like these is very unlikely.
+- **People who work on deeper theories, such as string theory:** The number three may come from hidden directions of space, or from smaller pieces inside the quarks. Nobody has been able to test any of these ideas yet.
+### Forces are carried by particles too: photons, gluons, and the W and Z · *defined*
+**Definition:** There are four basic forces. Photons carry the electromagnetic force, gluons carry the strong force, and W and Z particles carry the weak force. No carrier has been found for gravity.
+
+If you push a door, your hand touches it. But hold two magnets a little apart and they push each other with nothing in between. How does one magnet reach the other? Before we get to that, let's see how many kinds of push and pull there are, because when physicists looked carefully at all of them they found only four.
+
+You know gravity, which holds you on the ground. The electromagnetic force is the one between charges, and between magnets too. It holds electrons in their atoms, and it stops your hand from going through the table. The strong force holds quarks together. And there's the weak force, which can do something the others can't. It can turn one kind of particle into another, like a down quark into an up quark.
+
+Now, how do they reach across? The best theory we have says that two particles act on each other by passing a third one between them, and we call this one a carrier. Think of two people on skates who throw a heavy ball to each other. The one who throws rolls back a little, and the one who catches is pushed back too, so they move apart, though they never touched. (With a ball you can only push. Carriers can also pull, so please don't take the picture too far.)
+
+Each force has its own carrier. For the electromagnetic force it's the photon, which is also what light is made of, tiny packets of light. For the strong force it's the gluon. The weak force has the W particles, one plus and one minus, and the Z. And gravity? Nobody has found a carrier for gravity, and it doesn't fit into this theory at all.
+- e.g. When two magnets push each other apart, the photons that do it aren't light that you could see. They pass from one to the other and nobody else gets to catch them.
+- **Isaac Newton, in a letter from 1693:** Newton could work out exactly how strong gravity is. But he found it absurd that one thing should act on another far away with nothing in between, and he said openly that he didn't know how gravity does it.
+- **Michael Faraday, in London in the 1840s:** Faraday thought that the space around a magnet is filled with something, a field, and that the field does the pushing. Today's idea of carriers grew out of his.
+### The weak force turns one particle into another, and that's why the Sun shines · *defined*
+**Definition:** The weak force can turn a down quark into an up quark, or an up quark into a down quark. Its carriers, the W and Z, are very heavy, so it reaches only a tiny distance.
+
+Most forces push or pull. The weak force can also change what a particle is. Take a neutron, which has one up quark and two downs. If the weak force turns one of the downs into an up, there are two ups and one down, and you know what that is, it's a proton. This happens to any neutron that is left alone, after about a quarter of an hour. An electron and a neutrino fly out as well.
+
+In the Sun it happens the other way. The Sun shines because small nuclei join to make bigger ones, and that gives off energy. It starts with two protons. But two protons won't stay together, so one of them has to change into a neutron while they meet, and only the weak force can do that. Without it, the Sun wouldn't shine the way we know.
+
+Why is it called weak? Its carriers are very heavy. One W particle weighs as much as about 86 protons, and something so heavy can only be passed over a tiny distance, much less than the width of a proton. So two particles have to come extremely close before the weak force can do anything, and mostly they don't. That's good for us, because it makes the Sun burn slowly, for billions of years.
+
+People in many countries worked this out. In 1957 E. C. George Sudarshan, who was born in Kerala, and his teacher Robert Marshak found the right form of the weak force. In the 1960s Sheldon Glashow, Abdus Salam and Steven Weinberg showed that the weak force and the electromagnetic force are really two sides of one force. The W and Z that they expected were found at CERN in 1983.
+- e.g. Abdus Salam grew up in Jhang in the Punjab, which was in undivided India then and is in Pakistan now. He shared the Nobel Prize in 1979.
+- e.g. When people find out how old a piece of wood or bone is by carbon dating, they use the weak force. It slowly turns one kind of carbon into nitrogen, and the less is left, the older the thing is.
+- **E. C. George Sudarshan:** For the rest of his life Sudarshan felt that his and Marshak's work had been passed over. Richard Feynman later said in public that the two of them had found the rule first.
+- **The Nobel committees:** No prize was given for finding the form of the weak force. The prize in 1979 went to the later work that joined it with electromagnetism.
+### Some particles crowd together and some never do: bosons, named after Satyendra Nath Bose, and fermions · *defined*
+**Definition:** No two fermions of the same kind can be in the same state, and all matter particles are fermions. Any number of bosons can, and all force carriers are bosons.
+
+Think of a cinema with numbered seats, where only one person can sit in each. Electrons are like that. Instead of seats they have states, and a state says where the electron is and how it's moving. No two electrons can be in exactly the same one. That's why the electrons in an atom can't all crowd around the nucleus, and why things take up space instead of falling together. Quarks and neutrinos have the same rule. Particles like these are called fermions, after Enrico Fermi from Italy.
+
+Photons don't have this rule at all. Any number of them can be in the same state, all doing exactly the same thing, as if the whole cinema sat in one seat. In the light of a laser pointer there are crores and crores of photons moving together like this. Gluons, W and Z belong here as well. These particles are called bosons, and that name comes from an Indian physicist, Satyendra Nath Bose.
+
+In 1924 Bose was teaching in Dhaka. He found the right way to count photons, by treating them as so alike that you can't tell which is which. A British journal turned his paper down. So he posted it to Albert Einstein and asked what he thought, and Einstein translated it into German himself and got it printed. Paul Dirac from England later made up the word boson to honour Bose. He never got a Nobel Prize, though several were given for work that grew out of his.
+- e.g. A neutron star is a star that has fallen together till there's almost nothing but neutrons. Gravity pulls very hard there, and one thing that stops it from falling in further is that neutrons, being fermions, won't share a state.
+### A particle is a ripple in a field · *defined*
+**Definition:** A field is something that has a value at every place in space. Each kind of particle has its own field, and one particle is one small ripple in it.
+
+So far we've drawn particles as little balls. But are they? Physicists today say something quite different, and for that we need to know what a field is.
+
+Think of the air in your room. It has a temperature near the window, another one above the stove, and another by your feet. At every place, there's a temperature. Something that has a value at every place, like this, is called a field. There's one around a magnet too. You can't see it, but hold a pin anywhere near and the pin gets pulled, here more and there less.
+
+Now, the theory says that all of space is filled with fields, and there's one for each kind of particle, one for electrons, one for up quarks, one for photons, and so on. They're in this room, inside you, and between the stars. Where the electron field is calm, we say there's nothing. Where there's one small ripple in it, we say there's an electron.
+
+Think of a ripple on a pond. It isn't a separate thing that somebody put on the water, it's the water itself moving. In the same way an electron isn't sitting in the electron field, it's the field moving. And this explains something people had wondered about for a long time. Why is every electron exactly like every other one, here and in the furthest star? Because all of them are ripples of one and the same field.
+
+A pond isn't the same, though, and we should say where. On a pond you can make a ripple of any size, a big one or half of it. A field only ever has whole ones, one electron, two electrons, never one and a half. And a pond is made of water. What a field is made of, nobody knows.
+- e.g. Pluck a string of a veena and there's a wave on it. You can't take the wave off and put it in your pocket, because it's only the string moving.
+- e.g. When a particle and its opposite twin meet, both are gone, and light comes out. Two ripples have gone flat, and their energy has moved to the photon field.
+- e.g. We say that fields fill space. But what space itself is, science has no final answer for that either.
+- **Most physicists who work on the theory, such as David Tong:** The fields are what's really there, and particles are what we notice of them. All the equations are about fields, from beginning to end.
+- **Physicists who calculate with Feynman's diagrams:** Most calculations are still done with little drawings of particles that meet and part. Thinking of particles works very well, and that doesn't have to settle what's underneath.
+- **Philosophers of physics, such as Doreen Fraser and David Wallace:** They don't agree on whether the maths is about fields, about particles, or about something we have no everyday word for. The theory gives the right numbers whichever it is.
+### The Standard Model: all known particles in one table of 17 · *defined*
+**Definition:** The Standard Model is the tested theory of the particles we know and of three of the four forces. Its table has 6 quarks, 6 leptons, 4 kinds of force carrier and the Higgs boson.
+
+By the 1960s people had found hundreds of different particles, most of them gone in a flash. They called it the particle zoo. One physicist joked that for finding a new one you shouldn't get a prize any more, you should pay a fine.
+
+Then it turned out that nearly all of them were made of quarks, put together in different ways, like hundreds of words made from a few letters. So what we need to list is only the letters. You've met most of them already. Let's put them in a table.
+
+First come the particles of matter. You know the up quark, the down quark, the electron and the neutrino. Each of these four has two copies. The muon is a heavy copy of the electron, and the electron has a still heavier one, the tau. The up quark's copies are named charm and top, the down quark's are strange and bottom, and there are three kinds of neutrino. Four kinds with three of each, so that's 12. Six of them are quarks. The other six don't feel the strong force, and we call them leptons.
+
+Then there are the four carriers of forces, the photon, the gluon, the W and the Z. (W plus and W minus are counted as one kind.) And one is left that is neither matter nor a carrier of these forces. That's the Higgs boson, and it needs some explaining of its own. So it's 12 and 4 and 1, which is 17.
+
+This table, and the rules for how the 17 act on each other, is called the Standard Model. With it you can work out what will happen in an experiment before you do it, and in some cases the answer has been right to ten decimal places and more.
+- e.g. The pion, which was found in 1947, is a quark with an antiquark. The proton is three quarks. Nearly all the animals of the zoo are built in one of these two ways.
+- e.g. In 1961 Murray Gell-Mann and Yuval Ne'eman sorted the zoo into groups of eight. Gell-Mann called this the Eightfold Way, after the Buddha's Eightfold Path. He meant it as a joke, and said later that it had nothing to do with Buddhism.
+### The Higgs field gives quarks and electrons their own small masses · *defined*
+**Definition:** The Higgs field fills all of space and is never zero. Particles that act with it have mass of their own, and particles that don't, like the photon, have none. The Higgs boson is a ripple in this field.
+
+We said that an up quark has about 2 MeV of mass, and a down quark about 5. An electron has about half an MeV. These aren't energy of something moving inside, since there's nothing inside them that we know of. So where do they get it from? For a long time the equations couldn't say. They worked beautifully, but only if all these particles had no mass whatsoever, and that's plainly wrong.
+
+In 1964 six people in three groups found a way out, and one of them was Peter Higgs in Edinburgh. They thought there could be one more field that fills all of space. The other fields are calm at zero in empty space. This one isn't. Even in the emptiest place, where there's nothing at all, it has a value, and it's the same everywhere.
+
+Particles can act with this field or not, and some do it more strongly than others. Photons don't act with it at all, and they have no mass. Electrons do, but only a little, so they have a small mass. Quarks do it more, and a W particle very much more, so it's heavy. The more strongly a particle acts with the field, the bigger its mass.
+
+You may hear that the field is like honey, or like a crowd that slows you down. That isn't quite right. Honey slows you until you stop, and a particle flying through empty space isn't slowed down by the Higgs field at all. It just has more mass, and so it's harder to push.
+
+So is the Higgs field what makes you heavy? Many people say so, but think of the proton. Its quarks have 9 MeV, and that's the part that comes from the Higgs field. The other 929 are energy of movement and gluons, and the Higgs field has hardly anything to do with them.
+
+And how could anyone find out if there's such a field? If it's there, then you should be able to make a ripple in it, if you hit hard enough. A ripple in a field is a particle, and this one is called the Higgs boson. (Boson is the name for particles that can crowd together, after the Indian physicist Satyendra Nath Bose.) To make that ripple, people had to build the biggest machine in the world.
 - e.g. The six were Robert Brout and François Englert in Brussels, Peter Higgs in Edinburgh, and Gerald Guralnik, Carl Hagen and Tom Kibble in London.
-- **Peter Higgs, François Englert and the other four, in 1964:** A field that fills space would solve the mass problem, and its ripples would show up as a new particle that could be looked for.
-- **Sceptics before 2012, including Stephen Hawking:** Hawking bet 100 dollars that the particle would never be found. Others built theories in which mass arose without any such field. The discovery settled the bet.
-### A collider makes new particles by turning the energy of motion into mass · *defined*
-**Definition:** A particle collider speeds up particles to nearly the speed of light and crashes them together. The energy of the crash can turn into new particles that were not there before.
+- **Peter Higgs, François Englert and the other four, in 1964:** A field that fills space would explain how particles can have mass. And it can be tested, because ripples in it should show up as a new particle.
+- **People who doubted it before 2012, such as Stephen Hawking:** Hawking bet 100 dollars that the particle would never be found. Others had theories in which mass comes about without any such field. When the Higgs boson was found, he paid.
+### A collider makes new particles out of movement · *defined*
+**Definition:** A collider makes particles almost as fast as light and crashes them together. Some of the energy of the crash turns into new particles that weren't there before.
 
-A collider does not break protons open to see what falls out, like cracking a coconut. It does something stranger. Einstein's rule says energy can become mass. So if two protons crash with enough energy, that energy can turn into particles far heavier than a proton. The Large Hadron Collider at CERN is a ring of pipe 27 kilometres round, in a tunnel about 100 metres under the ground. Protons circle it 11,000 times each second, in both directions, at 99.999999 parts in 100 of the speed of light. More than a thousand long magnets steer them. The magnets are cooled to about minus 271 degrees Celsius, which is colder than outer space. At four points the two beams cross, and up to a billion pairs of protons collide every second.
-- e.g. A Higgs boson is 133 times heavier than a proton. It can come out of a crash of two protons only because the protons bring so much energy of motion.
-- e.g. Cosmic rays strike the air with far more energy than any collider reaches. A collider's advantage is that the crashes happen where the detector is waiting.
-- **Physicists planning a larger collider at CERN, about 90 kilometres round:** Higher energy and a greater number of collisions are the surest way to find what lies beyond the present table of particles.
-- **Critics such as the physicist Sabine Hossenfelder:** No theory gives a firm promise of new particles within reach of a bigger machine. They argue the very large cost might be better spent on other experiments.
-### To see smaller things you need more energy, which is why the machines are so big · *defined*
-**Definition:** The smaller the detail to be studied, the shorter the wavelength needed, and a shorter wavelength needs a higher energy.
+If you want to know what's in a coconut, you break it, and what comes out was inside all along. You might think a collider does that with protons. It doesn't. When two fast protons crash, particles come out that were never inside them, and some of those are more than a hundred times heavier than a proton.
 
-You cannot feel the shape of a grain of sand with a cricket bat. To learn about a small shape, you must probe it with something smaller. Every particle also behaves like a wave. A wave has a wavelength, the distance from one crest to the next, and it cannot show details much smaller than that. Visible light has a wavelength of about half a thousandth of a millimetre, so a light microscope cannot show an atom. A fast particle has a shorter wavelength, and the faster it goes, the shorter the wavelength gets. So seeing smaller things needs higher energies. Higher energies need longer tunnels and stronger magnets. The Large Hadron Collider can show details down to about 10⁻¹⁹ metres. That is a metre divided by ten 19 times, or about one ten-thousandth of the width of a proton.
-- e.g. A light microscope shows a cell. An electron microscope, with shorter waves, shows a virus. A collider shows the inside of a proton.
-- e.g. Ernest Lawrence's first particle accelerator, built in 1931, fitted in the palm of a hand.
-### Nobody sees a Higgs boson: detectors record the pieces, and the proof is in the counting · *defined*
-**Definition:** Heavy particles break up almost at once. A detector records the tracks and energies of the pieces, and physicists work backward and count how often a pattern appears.
+How can that be? You know from the proton that energy adds to mass. It also works like this, that energy can turn into new particles, with their own mass. A fast proton has a huge amount of energy because it's moving. When two of them crash head on, all that movement stops in one tiny place, and the energy has to go somewhere. Some of it becomes new particles. So the faster the protons, the heavier the particles you can make.
 
-A Higgs boson lasts about a tenth of a billionth of a trillionth of a second. It breaks up before it has moved the width of an atom. What flies out are ordinary, lasting particles: photons, electrons, muons. The detector around the crash is built in layers, like an onion several storeys high. Inner layers trace the paths of charged particles as a magnet bends them. Outer layers measure how much energy each particle carries. From the pieces, physicists work out the mass of whatever broke up. One event proves nothing, because ordinary crashes can give the same pieces by chance. So they collect many millions of crashes and look for a small excess at one mass. They announce a discovery only when the odds of a fluke are below about 1 in 35 lakh. Physicists call this 'five sigma'.
+The biggest collider is the Large Hadron Collider, at CERN, which is near Geneva, on the border of Switzerland and France. It's a pipe that goes round in a ring, 27 kilometres long, in a tunnel about 100 metres under the fields and villages. Protons fly round in it both ways, so close to the speed of light that they go round 11,000 times in one second. Protons would rather fly straight, so more than a thousand big magnets along the ring keep bending their path.
+
+At four places the two beams cross, and up to a billion pairs of protons crash there every second. Around each of these places is a huge detector that records what flies out.
+
+For the magnets to be strong enough, the cables in them have to carry electricity without getting hot at all. That works only if they're kept very cold, so the whole ring is cooled to about minus 271 degrees Celsius. That's colder than space between the stars.
+- e.g. A Higgs boson is as heavy as 133 protons, and it can come out of a crash of just two of them.
+- e.g. Cosmic rays hit the air with far more energy than any collider can give. But nobody knows where the next one will hit, and in a collider the crash happens just where the detector is.
+- **Physicists who are planning a bigger collider at CERN, about 90 kilometres round:** More energy and more crashes are the surest way to find out whether there's something beyond the table we have.
+- **Others, such as the physicist Sabine Hossenfelder:** No theory can promise that a bigger machine will find anything new. It costs so much that the money might do more good in many smaller experiments.
+### To see something smaller you need more energy · *defined*
+**Definition:** A wave can't show anything much smaller than its own wavelength. Faster particles have shorter wavelengths, so to see smaller things you need more energy.
+
+Close your eyes and try to find out the shape of a grain of sand by poking it with a cricket bat. You can't, the bat is far too big. With a pin you'd have a chance. To find out about something small, you need something smaller to touch it with.
+
+We see things with light, and light is a wave. The distance from the top of one wave to the top of the next is called the wavelength, and a wave can't show you anything that's much smaller than that. For the light we see, it's about half a thousandth of a millimetre. That's fine for the cells of your body. But an atom is thousands of times smaller, so the light just washes over the atom as if nobody was there, the way a big sea wave washes over a pebble.
+
+So we need shorter waves. And here something helps that people found out in the 1920s. Every particle also behaves like a wave. The faster it goes, the more energy it has and the shorter its wavelength. Electron microscopes use this. They shoot fast electrons and can show a virus. If you want to see what's inside a proton, you have to go much faster still, and for that you need a very long tunnel and very strong magnets.
+
+How small can we go today? The Large Hadron Collider can show things about ten thousand times smaller than a proton. People write this as 10⁻¹⁹ metres, which means you take one metre and divide it by ten, 19 times one after another.
+- e.g. In 1931 Ernest Lawrence and the student Stanley Livingston in California built the first machine that made particles fast by sending them round and round. It was small enough to hold in one hand.
+### Nobody sees a Higgs boson: people find it by its pieces, and by counting · *defined*
+**Definition:** A Higgs boson breaks up almost at once. A detector records the pieces, and physicists count how often the pieces add up to the same mass.
+
+A Higgs boson doesn't last. It's gone before it has moved even as far as the width of an atom, and no camera could ever take its picture. So how can anybody say that they've found one?
+
+Think of a forest guard who finds the pugmarks of a leopard in the mud. She didn't see the leopard, but she can tell that one was there, and how big. A Higgs boson leaves something behind as well. It breaks up into ordinary particles, for example two photons, and these do last long enough to be caught.
+
+For that, a detector is built all around the place of the crash, in layers, like an onion as tall as a building of five floors or more. The inner layers record the path of every particle that has a charge. There's a big magnet too, and it bends these paths, and from the bend you get the charge and how fast and heavy the particle is. The outer layers stop the particles and measure how much energy each one had.
+
+If you add up the energy of the pieces and where they were going, you can work out how heavy the thing was that broke up. But two photons can come from many other things in the crash as well. So one crash tells you nothing. People look at crores of crashes, work out the mass for each, and make a chart of how often each mass comes up. If nothing special is there, the chart is a smooth slope. If there's a real particle, there's a little bump at its mass.
+
+On 4 July 2012, after 48 years of waiting, two teams at CERN each showed such a bump, at the same place. It was at 125 GeV, which is as heavy as 133 protons. (A GeV is a thousand MeV.) That was the Higgs boson.
+
+And couldn't the bump just be luck? If you throw a dice many times, you'll sometimes get five sixes in a row, and it means nothing. So they have a rule. They say they've found something only when such a bump would come up by pure luck in less than about 1 out of 35 lakh tries. They call that five sigma. And two teams with different detectors had to see it.
 - e.g. Only about one crash in a billion makes a Higgs boson.
-- e.g. In 2011 a team reported neutrinos travelling faster than light. Careful checking found a loose cable. Waiting for strong odds and for a second experiment guards against such errors.
-- **Experimental physicists:** A particle is known by its traces, in the same way a forest guard knows a leopard by her pugmarks. Enough matching traces, checked by a second team, count as seeing.
-- **The sociologist of science Andrew Pickering, in 'Constructing Quarks', 1984:** What counts as a particle depends on choices: which machines were built, which data were kept, which theory guided the search. He argues that a different history could have given a different, equally workable table. Most physicists reply that the particles would be found by anyone who looked.
-### The Higgs boson was found at CERN in 2012, with Indian teams in the experiments · *defined*
-**Definition:** The Higgs boson is a ripple in the Higgs field. Two experiments at CERN announced its discovery on 4 July 2012, with a mass of about 125 GeV, or about 133 times the mass of a proton.
+- e.g. In 2011 a team reported neutrinos that were faster than light. They asked others to check, and it turned out that one cable hadn't been plugged in properly. That's why one team alone isn't enough.
+- **Physicists in the teams ATLAS and CMS:** You know a particle by its traces, just as a forest guard knows a leopard by the pugmarks. If there are enough traces that fit, and a second team finds the same, then that counts as having found it.
+- **Andrew Pickering, who studies how science is done, in his book 'Constructing Quarks' of 1984:** People chose which machines to build, which data to keep and which theory to follow. He argues that with other choices we might now have a different table that works just as well. Most physicists answer that the particles would be found by anyone who looks.
+### The people who found the Higgs boson, and India's part in it · *defined*
+**Definition:** Two teams at CERN, ATLAS and CMS, announced the Higgs boson on 4 July 2012. Each had about 3,000 people, and Indian groups were part of CMS.
 
-The last cards showed how a collider makes heavy particles and how a detector records their pieces. Now for the search these machines were built for. If the Higgs field is real, a hard enough knock should make it ripple, and the ripple would be a new particle. Finding it took 48 years. On 4 July 2012, two separate teams at CERN, called ATLAS and CMS, each announced a new particle. Its mass is written as 125 GeV. One GeV is 1,000 MeV, so this is about 133 times the mass of a proton. It matched what the theory expected of the Higgs boson. Each team had about 3,000 members from dozens of countries. Indian groups had helped to build parts of the CMS detector and to study its data. They came from the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University, Delhi University and other places. Peter Higgs and François Englert shared the Nobel Prize in 2013.
-- e.g. ATLAS was led at the time by the Italian physicist Fabiola Gianotti. In 2016 she became the first woman to head CERN.
-- e.g. The Raja Ramanna Centre for Advanced Technology in Indore supplied parts for the collider's magnets and precise supports.
-- e.g. India became an associate member of CERN in 2017. A statue of Nataraja given by India stands on the CERN grounds.
-### What the Standard Model leaves out: gravity, dark matter, neutrino masses and the missing antimatter · *idea*
-**Definition:** The Standard Model does not include gravity. It has no particle that could be dark matter. It does not explain the masses of neutrinos or the excess of matter over antimatter.
+When Peter Higgs and the five others had their idea in 1964, there was no machine that could test it. It took 48 years till the Large Hadron Collider was built and had made enough crashes. On 4 July 2012 the two teams, ATLAS and CMS, told everyone what they had found. Peter Higgs was sitting in the room. He was 83 years old by then, and he had tears in his eyes.
 
-The Standard Model has passed every laboratory test, and it is incomplete. First, it leaves out gravity altogether. 'Gravity' is our word for the pull between masses. Science has no final definition of it, and cannot yet say what it is. Second, astronomers measure about five times more unseen matter than visible matter in galaxies. This is called dark matter, and none of the 17 particles can be it. Third, the model first said neutrinos have no mass. In 1998 an experiment in Japan showed that neutrinos change kind as they travel, which can happen only if they have mass. Fourth, the model cannot explain why the universe kept matter and lost antimatter. Fifth, it has about 19 numbers, such as particle masses, that are put in by hand with no reason given.
-- e.g. The neutrino finding of 1998 came from the Super-Kamiokande detector, a tank of 50,000 tonnes of very pure water under a mountain in Japan. Takaaki Kajita shared the 2015 Nobel Prize for it, with Arthur McDonald, who led a similar study in Canada.
-- e.g. The top quark is more than 3 lakh times heavier than the electron. Nobody knows why.
-- **Physicists who expect new particles, such as those who work on supersymmetry:** The gaps will be filled by further particles, perhaps heavier than present machines can make.
-- **Physicists such as Mordehai Milgrom, who proposed a change to the law of gravity in 1983:** Dark matter may not be a particle at all. The law of gravity may need changing at very large distances. Most astronomers find the particle idea fits more of the evidence, and the question is open.
-### Is a quark the end of the road? Old and new answers to 'what is the smallest thing?' · *idea*
-**Definition:** Quarks and electrons have shown no inner parts down to the smallest sizes tested. It is not known if they are truly the smallest things, or if 'smallest thing' is the right idea at all.
+Each team had about 3,000 people from many countries, and nobody could have done it alone. Somebody had to design magnets, somebody had to lay thousands of kilometres of cable and somebody had to write the programs. ATLAS was led by Fabiola Gianotti from Italy, who later became the first woman to head CERN.
 
-Each time people said a thing could not be cut, a smaller layer was found. Are quarks and electrons the last layer? So far, experiments show them as points with no size, down to about 10⁻¹⁸ metres, a thousand times smaller than a proton. In India, the sage Kanada, traditional author of the Vaisheshika Sutra, is linked with the teaching that matter is built of tiny, uncuttable, everlasting units called paramanu. In Greece, Democritus taught much the same. These were arguments from reasoning, made without experiments. The paramanu were of earth, water, fire and air. Neither they nor Democritus's atoms were the atoms of chemistry. Buddhist thinkers answered that nothing lasts, and that what we call a thing is a stream of brief events. The field picture, with its ripples, has something of both.
-- e.g. A later argument in the Nyaya-Vaisheshika tradition ran like this. If cutting could go on for ever, a mustard seed and a mountain would each have endless parts and should be the same size. So cutting must stop somewhere.
-- e.g. In 1974 Jogesh Pati, a physicist born in Odisha, and Abdus Salam proposed that quarks and electrons are made of smaller parts, which they named preons. No experiment has found any.
-- **Kanada, traditional author of the Vaisheshika Sutra, an early text of the Vaisheshika school:** The world is built from uncuttable paramanu. Later teachers of the school said they join in twos and threes to make everything we see. The units last for ever, and only their groupings change.
-- **Buddhist thinkers of the school of momentariness, such as Dharmakirti in about the 7th century CE:** No lasting unit exists. Each thing is a rapid series of moments, each causing the next, and the sense of a solid object is put together by the mind.
-- **Particle physicists such as Steven Weinberg and Frank Wilczek today:** Quarks and electrons are treated as having no parts. Many theorists suspect a deeper layer, such as strings. There is no evidence for one yet. It is fair to say that the old thinkers asked the same question. It is not fair to say they predicted quarks.
+Groups from India helped to build parts of the CMS detector and to study what it recorded. They came from the Tata Institute of Fundamental Research and the Bhabha Atomic Research Centre in Mumbai, from Panjab University, Delhi University and other places. A centre in Indore, named after Raja Ramanna, sent magnets and the supports on which the collider's big magnets stand. In 2017 India became an associate member of CERN.
+
+In 2013 Peter Higgs and François Englert got the Nobel Prize. It can't be shared by more than three people, so the thousands who did the experiment weren't on it, and neither were the others who had had the same idea. Robert Brout, who had worked it out together with Englert, had died the year before the discovery.
+- e.g. There's a big statue of Nataraja, the dancing Shiva, on the grounds of CERN. It was a gift from India.
+### What the table leaves out: gravity, dark matter, and more · *idea*
+**Definition:** The Standard Model says nothing about gravity. It has no particle that could be dark matter, it doesn't explain the masses of neutrinos, and it can't say why there is matter at all.
+
+The Standard Model has passed every test in the laboratory. You might think that we're finished then, and that everything is in the table. But there are some big things it says nothing about.
+
+Gravity isn't in it. We use the word gravity for the pull between things that have mass, and we can work out how strong it is. What it really is, science hasn't settled, and nobody has found a way to fit it in with the other three forces.
+
+Then there's something in the sky that we can't see. Stars go round in their galaxies so fast that they should fly off, unless something else is pulling on them too. There must be about five times more of it than of all the matter we know. It gives no light, so it's called dark matter, and none of the 17 particles fits.
+
+And there are the neutrinos. The table first had them with no mass at all. But in 1998 people in Japan saw that neutrinos change from one of their three kinds into another while they travel, and they can do that only if they have some mass. How much, and where it comes from, we don't know yet.
+
+There's one more that is really about all of us. For every particle there's an opposite twin, an antiparticle, and when the two meet, both are gone. As far as we know, the universe began with almost equal amounts of both. Then everything should have disappeared. But a little matter was left over, and that's what you, the Earth and the stars are made of. Why was there some left? The table can't say.
+
+And the table doesn't tell us why its own numbers are what they are. There are about 19 of them, like the mass of the electron, that people had to measure and write in by hand.
+- e.g. The neutrinos in Japan were caught in Super-Kamiokande, a tank with 50,000 tonnes of very clean water under a mountain. Takaaki Kajita shared the Nobel Prize for this in 2015 with Arthur McDonald, who led a similar experiment in Canada.
+- e.g. A top quark is more than 3 lakh times heavier than an electron. Nobody knows why it should be so much.
+- **Physicists who expect new particles:** There are probably more particles that will fill these gaps. They may be too heavy for the machines we have now.
+- **Mordehai Milgrom, who suggested a change to the law of gravity in 1983:** Dark matter may not be a particle at all. Perhaps gravity itself works a little differently over very large distances. Most astronomers think that a particle fits better with what they see, but the question is open.
+### Is a quark the smallest thing there is? · *idea*
+**Definition:** Nobody has found anything inside quarks and electrons so far. We don't know if they are the smallest things, or even if there has to be a smallest thing.
+
+People once thought that atoms can't be cut, and then they found the nucleus. They thought the same about the nucleus, and then about the proton. So is the quark really the end? So far, when people look at quarks and electrons, they see no parts at all, and they have looked at sizes ten thousand times smaller than a proton. But we can't look any closer than that, so we don't know.
+
+This question is very old. In India the sage Kanada is remembered as the author of the Vaisheshika Sutra. It teaches that everything is made of tiny pieces that can't be cut and that last forever, and they're called paramanu. In Greece, Democritus taught something quite similar. They had no experiments, they got there by thinking. And they didn't mean what we mean by atoms today. For the Vaisheshika teachers there were paramanu of earth, water, fire and air.
+
+Buddhist thinkers didn't agree with them. They said that nothing lasts, and that what we call a thing is really a row of very short moments, one leading to the next. If you think of particles as ripples that come and go in fields, which of the two does it sound more like to you?
+- e.g. Later teachers of Kanada's school had a nice argument. If you could go on cutting forever, a mustard seed and a mountain would both have endlessly many parts, so they'd have to be equally big. They aren't, so there must be an end to the cutting.
+- e.g. In 1974 Jogesh Pati, who was born in Odisha, and Abdus Salam suggested that quarks and electrons are made of something smaller. They called these pieces preons. So far nobody has found one.
+- **Kanada, and the teachers of the Vaisheshika school:** The world is built from paramanu that can't be cut. They join in twos and threes to make everything we see. They last forever, and only the way they're put together changes.
+- **Buddhist thinkers such as Dharmakirti, in about the 7th century CE:** There's no smallest thing that lasts. Each thing is a quick row of moments, each one causing the next, and it's our mind that makes a solid object out of them.
+- **Particle physicists today, such as Frank Wilczek:** We treat quarks and electrons as if they had no parts, because we've found none. Many think there may be something deeper, such as tiny strings, but nobody has seen any sign of it. The old thinkers asked the same question as we do. That doesn't mean they knew about quarks.
 
 ## Mostly agreed
-- The strong force between quarks grows weaker when the quarks are very close together. *How we know:* David Gross, Frank Wilczek and David Politzer worked this out in 1973, and collider measurements at many energies confirm it. Inside a proton the quarks move almost freely when close and are held hard when they move apart. The three shared the Nobel Prize in 2004.
-- The Higgs boson interacts more strongly with heavier particles, in proportion to their mass. *How we know:* Since 2012 the ATLAS and CMS teams have measured how often the Higgs boson breaks up into each kind of particle. The rates rise with the mass of the particle, as the theory requires, for every case measured so far.
-- There are exactly three kinds of light neutrino. *How we know:* Between 1989 and 1995, a collider at CERN made about 170 lakh Z particles and measured how quickly they break up. The rate fits three kinds of neutrino and rules out two or four.
-- Beams of protons from accelerators are used to treat some cancers. *How we know:* A proton beam gives up most of its energy at a set depth, so it can be aimed at a tumour with less harm to tissue in front and behind. Hospitals in several countries, including India, run such centres. The machines grew out of particle research.
-- The World Wide Web was invented at CERN so that physicists could share data. *How we know:* Tim Berners-Lee wrote the proposal in 1989 while working at CERN. In 1993 CERN released the software for anyone to use without payment.
+- When quarks are very close together, the strong force between them is weak. *How we know:* David Gross, Frank Wilczek and David Politzer worked this out in 1973, and crashes in many colliders have shown that it's true. Inside a proton the quarks can move about almost freely, and only when they try to get away are they held hard. The three got the Nobel Prize for it in 2004.
+- The heavier a particle is, the more strongly the Higgs boson acts with it. *How we know:* Since 2012 the teams ATLAS and CMS have counted how often the Higgs boson breaks up into each kind of particle. In every case they've measured so far, the numbers go up with the mass, just as the theory said they would.
+- There are exactly three kinds of light neutrino. *How we know:* Between 1989 and 1995 a collider at CERN made about 170 lakh Z particles, and people measured how quickly they break up. If there were a fourth light neutrino it would happen faster, and with only two it would be slower. The measurement fits three.
+- Protons made fast by a machine can be used to treat some cancers. *How we know:* A fast proton gives up most of its energy at one depth in the body, and doctors can choose that depth. So the tumour gets the most, and the healthy parts in front of it and behind it get less. Hospitals in several countries do this, in India too. The machines grew out of the ones that were built for physics.
+- The World Wide Web was invented at CERN. *How we know:* Tim Berners-Lee worked there and wrote down the idea in 1989, because physicists in many countries needed a way to share what they had. In 1993 CERN let everybody use it without paying.
 
 ## How we found out
-**Bibha Chowdhuri, Debendra Mohan Bose, Cecil Powell, César Lattes, Giuseppe Occhialini, Murray Gell-Mann, Yuval Ne'eman, George Zweig, E. C. George Sudarshan, Robert Marshak, Abdus Salam, Sheldon Glashow, Steven Weinberg, Peter Higgs, François Englert, Robert Brout, Sau Lan Wu, Fabiola Gianotti, and the ATLAS and CMS teams, 1930 to 2012.** In 1930 physicists held that everything was made of just two particles, the proton and the electron. It fitted the atoms they knew. Then the list grew. The neutron was found in 1932 and the muon in 1936. From about 1938 Bibha Chowdhuri and D. M. Bose recorded tracks of middle-weight particles on plates in the Himalayas. Cecil Powell's team, with the Brazilian César Lattes and the Italian Giuseppe Occhialini, found the pion in 1947. By 1960 accelerators had turned up hundreds of particles, and the simple picture was gone. In 1961 Murray Gell-Mann and Yuval Ne'eman sorted them into patterns. In 1964 Gell-Mann and George Zweig proposed quarks. In 1968 electrons fired into protons at Stanford struck hard points inside. Through the 1970s the theory of quarks, gluons and the joined weak and electromagnetic forces was assembled by many people, including Abdus Salam. The W and Z were found in 1983, the top quark in 1995 and the Higgs boson in 2012.  
-*What people believed before:* All matter is made of protons and electrons, which have no inner parts. It was believable because those two particles were enough to explain every atom then known.
+**Bibha Chowdhuri, Debendra Mohan Bose, Cecil Powell, César Lattes, Giuseppe Occhialini, Murray Gell-Mann, Yuval Ne'eman, George Zweig, E. C. George Sudarshan, Robert Marshak, Abdus Salam, Sheldon Glashow, Steven Weinberg, Peter Higgs, François Englert, Robert Brout, Sau Lan Wu, Fabiola Gianotti, and the ATLAS and CMS teams, 1930 to 2012.** In 1930 most physicists thought that everything was made of two particles, protons and electrons. That was enough for all the atoms they knew. But then the list began to grow. The neutron was found in 1932 and the muon in 1936.
+
+For new ones people had to wait for particles from space. From about 1938 Bibha Chowdhuri and D. M. Bose caught some on photographic plates in the mountains near Darjeeling, and in 1947 Cecil Powell, César Lattes and Giuseppe Occhialini found the pion with better plates. Then came machines that could make particles, and by about 1960 there were so many that nobody could keep them in order.
+
+In 1964 Murray Gell-Mann and George Zweig saw that everything would fit if most of these particles were made of a few quarks. Hardly anyone believed it, till in 1968 electrons that were shot at protons hit something small and hard inside. In the 1970s many people together put the whole theory in order, and Abdus Salam was one of them. It said there should be a few more particles, and they were found one after another, the W and Z in 1983, the top quark in 1995 and the Higgs boson in 2012.  
+*What people believed before:* Everything is made of protons and electrons, and these have nothing inside. It was a sensible thing to think then, because those two were enough to explain every atom that people knew.
 
 ## Challenging perspectives
-- **The table of particles is partly a product of the choices physicists made, and a different history could have produced a different table.** (Andrew Pickering, in 'Constructing Quarks' (1984); *minority*)  
-  For: Experiments are designed with a theory in mind, and data that do not fit are often set aside as noise. The quark picture won partly because it suited the machines and methods that physicists already had.  
-  Against: The Standard Model has since predicted particles, such as the top quark and the Higgs boson, that were then found at the predicted masses. Most physicists take that as a sign the particles were there to be found.
-- **Quarks and electrons are made of still smaller particles.** (Jogesh Pati and Abdus Salam in 1974, and later Haim Harari and others; *minority*)  
-  For: The three families look like a pattern, and patterns in the past have meant inner parts. The table of chemical elements was explained by the parts of the atom.  
-  Against: Colliders have probed down to about 10⁻¹⁹ metres and found no structure. Working models of inner parts have trouble explaining why quarks are so light.
-- **Every known particle has a heavier partner particle that has not yet been found.** (Supersymmetry theorists, from the early 1970s; *debated*)  
-  For: The partners would explain why the Higgs boson is as light as it is, and the lightest partner could be the dark matter.  
-  Against: The Large Hadron Collider has searched since 2010 and found no partner. The simplest versions of the idea are now ruled out.
-- **A much larger collider should be built next.** (CERN's planning groups and many particle physicists; *debated*)  
-  For: Only higher energies and far more collisions can study the Higgs boson closely and search for new particles directly.  
-  Against: Sabine Hossenfelder and others point out that no theory now gives a reliable promise of new particles in reach. The cost, of well over a lakh crore rupees, could fund many smaller experiments.
+- **The table of particles came out the way it did partly because of choices that people made. With another history we might have another table.** (Andrew Pickering, in 'Constructing Quarks' (1984); *minority*)  
+  For: People plan an experiment with a theory in mind, and what doesn't fit is often put aside as a mistake. Pickering says quarks won partly because they suited the machines and methods people already had.  
+  Against: The theory has since said that there must be a top quark and a Higgs boson, and both were then found. Most physicists think that this couldn't have happened if the table were only a matter of choice.
+- **Quarks and electrons are made of something still smaller.** (Jogesh Pati and Abdus Salam in 1974, and later Haim Harari and others; *minority*)  
+  For: The three families look like a pattern, and when there was a pattern before, there were smaller parts behind it. The chemical elements are an example. Their pattern comes from the parts of the atom.  
+  Against: People have looked at sizes ten thousand times smaller than a proton and have seen no parts. It's also hard to explain how quarks could be so light if they had parts packed into such a tiny space.
+- **Every particle that we know has a heavier partner that nobody has found yet.** (Physicists who work on supersymmetry, from the early 1970s on; *debated*)  
+  For: These partners would explain why the Higgs boson isn't much heavier than it is. And the lightest of them could be the dark matter.  
+  Against: The Large Hadron Collider has been looking since 2010 and hasn't found a single one. The simplest forms of the idea are ruled out now.
+- **People should build a much larger collider next.** (The planning groups at CERN, and many particle physicists; *debated*)  
+  For: With more energy and many more crashes, you could study the Higgs boson closely and look for new particles directly.  
+  Against: Sabine Hossenfelder and others say that no theory gives us a good reason to expect anything new there. It would cost well over a lakh crore rupees, and that could pay for many smaller experiments.
 
 ## Roots
-You have built protons from quark cards and found that the quarks give only a hundredth of the mass. Now we ask what that tells us about what things are made of, and about ourselves.
+You've added up three quarks and found that they're only about a hundredth of a proton. What does that tell us about what things are made of, and about ourselves?
 
-**Deep truth.** You added the masses of two up quarks and one down quark and got about 9. The proton they make weighs about 938. The other 929 comes from the quarks' motion and the gluon force that binds them. Nearly all the weight of your body is of this kind. So what a weighing scale reads is mostly energy held in a small space.  
-*Habit it breaks:* We take weight to mean the amount of stuff in a thing, as if matter were tiny hard lumps and heaviness were the number of lumps. That makes matter and energy look like two different kinds of thing. The sum shows that the lumps account for a hundredth and that the rest is activity.  
-*Evidence:* With the quark cards, an up quark is about 2 MeV and a down quark about 5 MeV, so a proton's three quarks come to about 9 MeV. The measured mass of a proton is about 938 MeV. Supercomputer calculations of the energy inside the proton give the missing share.
+**Deep truth.** You added the masses of two up quarks and one down quark and got about 9. The proton they're in has about 938. The other 929 are the quarks rushing about and the gluons that hold them. Nearly all the weight of your body is like this. So what a scale shows is mostly energy that's held in a very small space.  
+*Habit it breaks:* We think of weight as how much stuff there is in a thing, as if matter was made of tiny hard lumps and a heavy thing just had more of them. Then matter and energy seem to be two quite different things. But the sum says that the lumps are only one part in a hundred, and the rest is something going on.  
+*Evidence:* On your quark cards an up quark is about 2 MeV and a down quark about 5, so the three in a proton come to about 9. A real proton was measured at about 938. And when big computers work out the energy inside a proton from the rules of the strong force, they get the part that was missing.
 
-- *who am i:* Your body feels like a solid object that you own. Its weight is almost all energy in motion inside protons, and its particles are ripples in fields that fill the whole universe. When you look for the 'stuff' that is you, you find activity that has no edge at your skin.
-- *what is life:* A living cell and a pebble are built from the same up quarks, down quarks and electrons. The difference between them is in how the particles are arranged and what the arrangement does. Knowing this, life looks less like a special substance and closer to a special pattern of one shared activity.
-- *what is this world:* The table says the world is 17 kinds of ripple in fields that are everywhere at once. The moon, a mango and a monsoon cloud are the same fields in different motion. What the fields are, nobody can say.
+- *who am i:* Your body feels like a solid thing that belongs to you. But nearly all its weight is energy inside protons and neutrons, and its particles are ripples in fields that don't stop at your skin. They go on through the room and out to the stars. So if you look for the stuff that's you, where does it end?
+- *what is life:* You, a neem tree and a pebble are made of the same up quarks, down quarks and electrons. No special particle has ever been found that only living beings have. What's different is how they're put together and what goes on between them, and it never stands still.
+- *what is this world:* The table says that there are 17 kinds of field, and they're everywhere at once. The Moon, a mango and a rain cloud are ripples in the same fields, only put together in different ways. What the fields themselves are, nobody can say.
 
-We began by looking for the smallest hard pieces of the world. At the bottom we found no hard pieces. We found fields that fill all space, and particles that are their ripples, and weight that is mostly motion. Every electron in a leaf in Wayanad and in a star at the far side of the galaxy is a ripple of one and the same field. Some traditions say that the fields and their ripples arise from one ground, and that the many things are that ground in motion. Physics does not say that. Physics says only that the fields are what its best equations are about, and that it does not know what a field is.
+We went looking for the smallest hard pieces of the world. What we found at the bottom wasn't hard and wasn't really pieces. There are fields that fill all of space, and particles are ripples in them, and weight is mostly energy. An electron in a leaf in Wayanad and an electron in a star on the far side of the galaxy are ripples in one and the same field. Some old traditions say that even the many fields come from one ground, and that all things are this one ground, moving. Physics doesn't say that. It says that its best equations are about fields, and that it doesn't know what a field is.
 
-- **Chandogya Upanishad 6.12:** Uddalaka asks his son Shvetaketu to break open a banyan fruit, and then one of the tiny seeds inside. 'What do you see?' 'Nothing.' The father says that from this fine essence which he cannot see, the great banyan tree stands. (The teaching is about the self and not about protons. The lesson's science has a like surprise. Open the proton to find what makes it heavy, and the three quarks hold almost none of the weight. The bulk comes from what cannot be picked out as a piece.)
-- **Nagarjuna, Mulamadhyamakakarika 24.18, about the 2nd century CE:** Whatever arises in dependence on other things, that is called emptiness. Nagarjuna, a Buddhist philosopher of South India, taught that nothing has a stand-alone nature of its own. (Nagarjuna was reasoning about all things and knew no physics. In the field picture, a particle is not a stand-alone lump either. It is a ripple that exists only as a state of its field, and it has its mass only through other fields.)
-- **Baruch Spinoza, Ethics, Part 1, proposition 14, published in 1677:** There is only one substance, and every particular thing is a way in which that one substance exists for a time. (Spinoza argued from pure reasoning. Physics does not have one field. It has many. But it does say that each electron is a passing form of one electron field, which is closer to Spinoza's picture than to a world of separate grains.)
-- Science (settled): About 99 parts in 100 of the mass of ordinary matter is the energy of quarks and gluons inside protons and neutrons.
-- Science (open): Particles are best described as ripples in fields that fill space. What a field is, beyond its mathematics, is not known.
-- Other view, Democritus of Abdera, as quoted by Sextus Empiricus, and physicists such as Steven Weinberg: Democritus said that sweet and bitter, hot and cold exist by custom, and that in truth there are only atoms and empty space. Weinberg held a modern form of this. The world is particles and fields obeying impersonal laws, and there is nothing behind them and no meaning in them. On this view the many separate things are simply real, and talk of one ground adds nothing that can be tested.
-- Practice, Feeling the weight of a hand (3 min): Sit down and rest one hand on your knee, palm up. Close your eyes. Feel how heavy the hand is. Now breathe in slowly, and as you breathe out, think: this weight is not a pile of tiny lumps. It is energy moving inside every proton, too fast to follow. Do this for five breaths. Then lift the hand a little and feel the weight again. Open your eyes. Tell me if the hand felt any different when you thought of its weight as motion.
-- Ask: The three quark cards added up to 9, and the proton weighs 938. What do you now think 'heavy' means?
-- Ask: If every electron is a ripple of the same field, where does one thing stop and the next begin?
-- Ask: People looked for the smallest hard piece and found fields with no pieces. What does that tell you about the question they started with?
+- **Chandogya Upanishad 6.12:** Uddalaka asks his son Shvetaketu to break open the fruit of a banyan, and then one of the tiny seeds in it, and to say what he sees. He sees nothing. His father tells him that the whole great banyan stands from this fine essence that he can't see. (This is about the self, and not about protons. But something similar happened to us. We opened the proton to see what makes it heavy, and there was hardly any weight in the three pieces we found. Most of it came from what we can't pick out as a piece.)
+- **Nagarjuna, Mulamadhyamakakarika 24.18, about the 2nd century CE:** Whatever depends on other things for being there, he calls empty. Nagarjuna was a Buddhist philosopher from South India, and he taught that nothing is what it is all by itself. (Nagarjuna thought about all things, and didn't know about particles. But a particle as a ripple isn't a thing that stands by itself either. Without its field there's no ripple, and even its mass comes from how it acts with other fields.)
+- **Baruch Spinoza, Ethics, Part 1, proposition 14, published in 1677:** There's only one substance, and each single thing is a way in which that one substance exists for some time. (Spinoza got there only by thinking. Physics has many fields and not one. But it does say that every electron is the one electron field, moving for a while in one place, and that's closer to Spinoza than to a world of separate little grains.)
+- Science (settled): About 99 parts in 100 of the mass of ordinary things is the energy of quarks and gluons inside protons and neutrons.
+- Science (open): Particles are best described as ripples in fields that fill space. What a field is, apart from the maths, nobody knows.
+- Other view, Democritus of Abdera, as quoted by Sextus Empiricus, and physicists such as Steven Weinberg: Democritus said that sweet and bitter, hot and cold are only how things seem to us, and that really there are just atoms and empty space. Weinberg thought something similar. There are particles and fields that follow laws, nothing stands behind them, and there's no purpose to be found in them. Seen like this, the many separate things are simply real, and to say that they're all one ground adds nothing that anyone could test.
+- Practice, Feeling the weight of a hand (3 min): Sit down and rest one hand on your knee, palm up. Close your eyes. Feel how heavy your hand is. Breathe in slowly, and while you breathe out, think of all the protons in your hand, and of the quarks in them that never stop moving. This weight is their energy. Stay with it for five breaths. Then lift your hand a little and feel the weight again. Open your eyes. Was it any different?
+- Ask: Three quarks came to 9 and the proton to 938. What do you think 'heavy' means now?
+- Ask: If every electron is a ripple in the same field, where does one thing stop and the next one begin?
+- Ask: People looked for the smallest hard piece and found fields, which have no pieces. Was there something wrong with the question?
 
 ## Deep and big questions
-- *deep:* If an electron is a ripple in a field, and all electrons are ripples of the same field, in what sense are there many electrons? (hint: Think about waves on the sea at Kovalam. Are they many things or one thing moving?)
-- *deep:* Nobody has seen a quark alone, and nobody ever will. What makes physicists confident that quarks are real? (hint: List other things you believe in without having seen them alone, and ask what your reasons are.)
-- *deep:* Nearly all your weight is energy moving inside protons. Does that change what you mean when you say something is 'solid' or 'heavy'? (hint: Try describing a stone to someone without using any word that means 'stuff'.)
-- *deep:* Nature needs only the first family of particles to build atoms. What might the two heavier families be for, or does 'for' make no sense here? (hint: Consider what the third family made possible for matter and antimatter, and whether a use is the same as a reason.)
-- *big:* Bibha Chowdhuri lacked better photographic plates because of a war and a colonial economy. How much of who makes a discovery depends on where they are born? (hint: Think about what a scientist needs besides a good idea.)
-- *big:* The Higgs discovery had about 6,000 authors. When thousands of people find something together, who has discovered it? (hint: Compare it with who builds a temple, a bridge or a film.)
-- *big:* Is it right to spend lakhs of crores of rupees on a machine to find particles that have no known use? (hint: Find one thing in daily life that came from research nobody expected to be useful, and one need that the same money could meet.)
-- *deep:* Each time people found the 'smallest thing', a smaller one turned up. Is there a smallest thing, or is the question shaped by how we like to think? (hint: Ask what Kanada, a Buddhist thinker and a physicist would each say, and what evidence each would want.)
-- *deep:* A particle is known only by the traces it leaves. Is there a difference between a thing and the sum of its traces? (hint: Think about how you know a friend who lives far away and only sends letters.)
+- *deep:* If every electron is a ripple in the same field, are there really many electrons? (hint: Think of waves on the sea at Kovalam. Would you say there are many things, or one thing that's moving?)
+- *deep:* Nobody has ever seen a quark alone. So why are physicists certain that quarks are real? (hint: Is there anything you're certain about, though you've never seen it by itself? What makes you certain?)
+- *deep:* Nearly all your weight is energy inside protons and neutrons. Does that change what you mean by 'solid' or 'heavy'? (hint: Try to tell somebody what a stone is without using the word 'stuff'.)
+- *deep:* One family of particles is enough to build every atom. What are the two heavier families for, or is that a question you can't ask? (hint: Does everything in nature have to be for something? How would you find out?)
+- *big:* Bibha Chowdhuri couldn't get better plates because of a war, and because India was ruled by another country. How much does it depend on where you're born whether you get to discover something? (hint: Besides a good idea, what else does a scientist need?)
+- *big:* About 6,000 people worked on finding the Higgs boson. When so many find something together, who has discovered it? (hint: Who made a big temple, or a film? Is it one person?)
+- *big:* Is it right to spend lakhs of crores of rupees to look for particles that nobody has a use for? (hint: Look for something you use every day that came out of research nobody expected to be useful. Then think of something else that the money could do.)
+- *deep:* Every time people thought they had the smallest thing, there was something smaller. Is there a smallest thing at all? (hint: What would Kanada say to this, and a Buddhist thinker, and a physicist? What would each of them need to see before changing their mind?)
+- *deep:* We know a particle only by the traces it leaves. Is there more to a thing than all its traces? (hint: Think of a friend who lives far away and whom you know only from messages.)
 
 ## Story: The Leopard Nobody Saw
-*Tsering, Pema and the tea garden near Darjeeling are made up. Bibha Chowdhuri and Debendra Mohan Bose are real, as are their photographic plates left on the mountains around Darjeeling from about 1938, their papers in Nature, the wartime lack of finer plates, Cecil Powell's Nobel Prize of 1950, and a star later named Bibha in her honour. What Bibha Chowdhuri thought or said on the mountain is not recorded, and the story does not invent it.*
+*Tsering, Pema and the tea garden near Darjeeling are made up. Bibha Chowdhuri and Debendra Mohan Bose are real, and so are their photographic plates on the mountains from about 1938, their papers in Nature, the lack of better plates during the war, Cecil Powell's Nobel Prize in 1950, and the star that was named Bibha. Nobody wrote down what Bibha Chowdhuri thought or said on the mountain, so the story doesn't say either.*
 
 The path above the tea garden was soft after rain, and Pema, the forest guard, walked it slowly with her eyes on the ground. Tsering, who was ten, walked behind her and looked at the same ground and saw mud.
 
@@ -299,7 +480,7 @@ Tsering had not.
 
 'So she discovered it.'
 
-Pema was quiet for a few steps. 'She and her teacher printed what they found. But their plates were coarse, like trying to read prints in gravel. Finer plates were made in England, and there was a war on, and none could be had here. A few years later a man in England, Cecil Powell, used the fine plates and read the tracks clearly. He was given the greatest prize in science. Many have said since that her work deserved more notice. The prize was his all the same.'
+Pema was quiet for a few steps. 'She and her teacher printed what they found. But their plates were coarse, as if you had to read prints in gravel. Finer plates were made in England, and there was a war on, and none could be had here. A few years later a man in England, Cecil Powell, used the fine plates and read the tracks clearly. He was given the greatest prize in science. Many have said since that her work deserved more notice. The prize was his all the same.'
 
 Tsering kicked a stone. 'That is not right.'
 
@@ -317,398 +498,434 @@ Pema smiled a little. 'What do you have of the leopard?'
 
 Far below, something moved in the tea bushes, or perhaps it was the wind.
 
-**For the parent:** Every particle in the table is known the way the leopard was known that morning: by traces that agree with each other and that a second reader can check. The story leaves open whether a thing is anything more than all its traces.
+**For the parent:** Nobody saw the leopard that morning, and nobody has ever seen a particle either. We know both by their traces, when many of them fit together and somebody else can check. Whether a thing is anything more than all its traces, the story leaves for you to think about.
 
-- Ask: Pema would not trust one print. What made her willing to write the leopard in the book?
-- Ask: Bibha Chowdhuri had the idea and the skill, and lacked the fine plates. What else, besides cleverness, decides who makes a discovery?
-- Ask: Pema said that even seeing the leopard is 'another kind of print'. Do you agree? Is there any way to know a thing except by what it does to something else?
+- Ask: Pema didn't want to trust a single print. What had to happen before she would write the leopard in the book?
+- Ask: Bibha Chowdhuri had the idea and knew how to do it, but she couldn't get the better plates. Besides being clever, what else decides who discovers something?
+- Ask: Pema says that even if you see the leopard, that's only another kind of print. Do you agree? Can you know a thing in any other way than by what it does to something else?
 
 ## Games
 ### g1 · Build the Atom Race: a card game of 36 cards (25 min)
-- **rules:** Shuffle the 36 cards and deal 7 to each player. Put the rest face down as the draw pile, and turn the top card over beside it to start the discard pile.; On your turn, draw one card, either the top card of the draw pile or the top card of the discard pile. Then, if you can, lay down a set from your hand. Then discard one card face up.; A set is a proton, a neutron or a hydrogen atom, as the recipe card says. When you lay one down, say the charge of every card and say what they add up to. If you cannot say it, the other players help, and you lay the set down on your next turn.; A hydrogen atom is a proton and an electron. You may lay down a proton first and add an electron to it later. The proton scores 1 point and the electron added to it scores 2 more.; A neutrino cannot be used in any set. If you draw one, keep it or discard it.; The first player to lay down both a hydrogen atom and a neutron wins at once.; If the draw pile runs out, shuffle the discard pile and turn it over to make a new draw pile. If it runs out a second time and nobody has won, the game ends. The player with the most points wins. If two players tie, they both win.; A player with no set to lay down can still draw and discard each turn. Nobody ever has to pass.; Playing alone: deal yourself 7 cards and play draw and discard as above. Count how many turns it takes to lay down a hydrogen atom and a neutron, and next time try to beat that number.
-- **Printable cards: 36 cards: 12 up quarks, 12 down quarks, 8 electrons and 4 neutrinos:** Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Neutrino. Charge 0. It passes through everything and builds nothing, so you cannot use it.; Neutrino. Charge 0. It passes through everything and builds nothing, so you cannot use it.; Neutrino. Charge 0. It passes through everything and builds nothing, so you cannot use it.; Neutrino. Charge 0. It passes through everything and builds nothing, so you cannot use it.
-- **Printable recipe card: Recipe card: what you can lay down:** Proton: 2 up quarks and 1 down quark. Charge plus 1. Worth 1 point.; Neutron: 1 up quark and 2 down quarks. Charge 0. Worth 2 points.; Hydrogen atom: 1 proton and 1 electron. Total charge 0. Worth 3 points.; The winning set: one hydrogen atom and one neutron laid down by the same player. That is 3 up quarks, 3 down quarks and 1 electron.
-- **Printable score sheet: Score sheet, to copy by hand: one row for each player:** Write each player's name down the left side.; Next to each name, write the sets laid down and their points.; At the end, write each player's total.
+- **rules:** Shuffle the 36 cards and give 7 to each player. Put the rest in a pile with the backs up. That's the draw pile. Turn over its top card and lay it next to the pile. That's the start of the open pile.; When it's your turn, take one card, either from the draw pile or the top one from the open pile. If you have a set in your hand, you can lay it down. At the end of your turn, put one card on the open pile.; A set is a proton, a neutron or a hydrogen atom, as the recipe card shows. When you lay one down, say the charge of each card and what they add up to. If you can't, the others help you, and you lay it down in your next turn.; You can lay down a proton first and add the electron later to make it a hydrogen atom. The proton gives 1 point, and adding the electron gives 2 more.; A neutrino doesn't fit in any set. If you get one, you can keep it or put it on the open pile.; Whoever is first to have both a hydrogen atom and a neutron on the table wins at once.; If the draw pile is empty, shuffle the open pile and use it again. If it's empty a second time and nobody has won, the game is over and the player with the most points wins. If two players have the same, both win.; If you have no set, just take a card and put one down. You never have to miss a turn.; If you play alone, take 7 cards and play in the same way. Count how many turns you need for a hydrogen atom and a neutron, and try to do it in fewer next time.
+- **Printable cards: 36 cards: 12 up quarks, 12 down quarks, 8 electrons and 4 neutrinos:** Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Up quark. Charge plus two-thirds.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Down quark. Charge minus one-third.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Electron. Charge minus 1.; Neutrino. Charge 0. It goes through everything and builds nothing, so you can't use it in a set.; Neutrino. Charge 0. It goes through everything and builds nothing, so you can't use it in a set.; Neutrino. Charge 0. It goes through everything and builds nothing, so you can't use it in a set.; Neutrino. Charge 0. It goes through everything and builds nothing, so you can't use it in a set.
+- **Printable recipe card: Recipe card: what you can lay down:** Proton: 2 up quarks and 1 down quark. Charge plus 1. Worth 1 point.; Neutron: 1 up quark and 2 down quarks. Charge 0. Worth 2 points.; Hydrogen atom: 1 proton and 1 electron. Charge 0 altogether. Worth 3 points.; To win: one hydrogen atom and one neutron. For both you need 3 up quarks, 3 down quarks and 1 electron.
+- **Printable score sheet: Score sheet, to copy by hand: one row for each player:** Write the names of the players down the left side.; Next to each name, write the sets they've laid down and the points for them.; At the end, add up the points.
 - **g1s1 (5 min)**  
-  *Parent does:* Cut out the 36 cards and shuffle them. Read the recipe card together and check the charge of each set.  
-  *Parent says:* Every set must add up to a whole number. Check a proton: two ups and one down. What do the charges add up to?  
-  *Child mode:* Cut out the cards. Read the recipe card. Check that a proton adds up to plus 1.
-  - Note: Cutting is for a grown-up if the child is under 8. If there are many players, add a second set of cards.
+  *Parent does:* Cut out the 36 cards and read the recipe card together. Check the charge of each set by counting thirds.  
+  *Parent says:* Let's check the proton. Two ups and a down. How many thirds are plus, and how many are minus?  
+  *Know this first:* Protons and neutrons are the two kinds of particle in the middle of an atom, and each is made of three quarks. An up quark has a charge of plus two-thirds and a down quark has minus one-third, so they're counted in thirds. Plus and minus cancel each other, and three thirds make one whole. An electron has a charge of minus 1, and it's found around the middle of the atom. The smallest atom is hydrogen, which is just one proton and one electron. A neutrino has no charge, and it goes through everything and builds nothing.  
+  *Child mode:* Cut out the cards and look at the recipe card. Check that a proton really comes to plus 1. Two ups are four thirds, all plus. One down is one third, and it's minus, so it cancels one of them. Three thirds are left, and that's one whole.
+  - Note: If there are three or four of you, print the cards twice. Help with the scissors if your child still needs that.
 - **g1s2 (15 min)**  
-  *Parent does:* Play the game. Draw, lay down sets, say the charges, and discard.  
-  *Parent says:* Which cards do you need next? What would the charges add up to?  
-  *Child mode:* Draw a card. Lay down a set and say its charges. Then discard one card.
-  - Ask: You hold an up quark, an up quark and an electron. What card do you need for a hydrogen atom? (good: A down quark, to make a proton with the two ups.; One down quark, and then the electron makes it zero.)
-  - Note: Most of the learning is in the charge-saying. With 2 players the game often ends in about 12 turns each. If the draw pile runs out, the points decide.
+  *Parent does:* Play the game. When somebody lays down a set, everyone listens to the charges and checks the sum.  
+  *Parent says:* Which card are you waiting for? Say your charges before you lay them down.  
+  *Child mode:* Take a card. If you have a set, lay it down and say the charges out loud. A set is a proton, a neutron or a hydrogen atom. Then put one card on the open pile. You win when you have a hydrogen atom and a neutron on the table.
+  - Ask: You have two up quarks and an electron. Which card do you need for a hydrogen atom? (good: A down quark, because then the two ups and the down are a proton.)
+  - Note: With two players it usually takes about 12 turns each. Most of the learning is in saying the charges, so please don't skip that.
 - **g1s3 (5 min)**  
-  *Parent does:* When the game ends, talk about which cards were hardest to get and why the neutrinos were no use.  
-  *Parent says:* Which card did you wait for? Why do you think the neutrino builds nothing?  
-  *Child mode:* Which card did you wait for? Why did the neutrino build nothing?
-  - Think: Atoms are built from just three kinds of particle. Does that seem a lot, or very few, for a whole world?
+  *Parent does:* Talk about which card each of you was waiting for, and why nobody could use the neutrinos.  
+  *Parent says:* Which card did you wait for the longest?  
+  *Child mode:* Which card did you wait for the longest? And why couldn't anybody build something with a neutrino?
+  - Note: Neutrinos have no charge, and the force that holds quarks together doesn't act on them, so nothing keeps them in an atom.
+  - Think: Three kinds of cards were enough to build atoms. Does that seem like a lot for a whole world, or very little?
 
 ## Experiments
-### e1 · Build It From Quarks: which groups of cards give whole-number charges, and what do they weigh? (30 min)
-- **question:** If you make groups of quark cards with charges of plus two-thirds and minus one-third, which groups add up to a whole number? Do the masses of the three quarks add up to the mass of a proton?
-- **predict:** Before you add, guess. Will every group of three cards give a whole-number charge, and will the three quark masses come near a proton's mass? Say why you think so.
-- **fair test:** The cards stay the same in every group: the same charges and the same masses. Only the number of up cards and down cards in each group changes. Every group of two, three and four cards that the six cards allow is tried, so no group is missed.
-- **record:** Fill in the table for every group. Write which groups give a whole-number charge. Then add the masses of a proton's and neutron's quarks and compare them with the real masses. Write one sentence each for what I think, what I saw and why.
-- **results table:** Group of cards | Charge, as fractions | Charge, as a whole number or not | Mass of the cards added up | Name, if there is one
-- **e1s1 (5 min)**  
-  *Parent does:* Cut six cards from paper. On three of them write 'up quark, charge plus two-thirds, mass about 2'. On the other three write 'down quark, charge minus one-third, mass about 5'. Draw the results table. Explain that the masses are in a tiny unit called an MeV and are rounded.  
-  *Parent says:* Physicists weigh particles in a tiny unit. Up weighs about 2 and down about 5. We will see what they add up to.  
-  *Child mode:* Make 3 up cards and 3 down cards. Write the charge and the mass on each. Draw the table.
-  - Note: Quarks are never found alone. These are paper stand-ins. The numbers 2 and 5 are rounded.
-- **e1s2 (6 min)**  
-  *Parent does:* Make a guess before adding anything. Write down a guess. Will every group of three give a whole-number charge? Will three quark masses come near a proton's mass of about 938? Then list every different group of three cards that you can make from 3 ups and 3 downs. There are four. They hold three ups, two ups and a down, one up and two downs, or three downs.  
-  *Parent says:* Which groups of three can we make? What do you think each group adds up to? Why do you think so?  
-  *Child mode:* Write your guess. Then list the 4 groups of three cards you can make.
-  - Ask: Do you think every group of three gives a whole number? Why? (good: Maybe, because thirds add up to whole numbers in threes.; Not sure. We have to add them.)
-  - Note: Do not say who is right. The sums will answer.
-- **e1s3 (8 min)**  
-  *Parent does:* Add the charges of each group as fractions, and write each answer. Name the proton and the neutron. Then try groups of two cards and groups of four cards in the same way and write the answers.  
-  *Parent says:* Add each group. Two ups and a down: two-thirds plus two-thirds minus one-third. What does that make?  
-  *Child mode:* Add the charges of each group of three. Then try groups of two and groups of four. Which give whole numbers?
-  - Note: The answers are: three ups, plus 2. Two ups and a down, plus 1, the proton. One up and two downs, zero, the neutron. Three downs, minus 1. The first and last are real particles that last a very short time. Groups of two give 4/3, 1/3 and −2/3. The groups of four that six cards allow give 5/3, 2/3 and −1/3. None of these is a whole number. In nature, a lone quark never appears, and whole charges come from three quarks.
-  - Check: A group has one up quark and two down quarks. What is its charge? → **Zero**
-- **e1s4 (6 min)**  
-  *Parent does:* Add the masses. A proton is two ups and a down: 2 plus 2 plus 5. A neutron is one up and two downs: 2 plus 5 plus 5. Then write the proton's real mass beside it: about 938, and the neutron's about 940. Work out about how many parts in 100 the quarks' own masses are.  
-  *Parent says:* How near is your sum to a real proton? What is missing?  
-  *Child mode:* Add the masses for the proton and the neutron. Write the real masses beside them. How big is the gap?
-  - Ask: What do you notice about the sum and the real mass? (good: The sum is far less, about a hundredth.; Nearly all the mass is missing from the three cards.)
-  - Note: The proton's three quarks add up to about 9, and the proton is about 938. The neutron's quarks add up to about 12, and the neutron is about 940. The quarks' own masses are about 1 part in 100. The rest is the energy of the quarks moving and of the gluon force that holds them. The numbers are rounded.
-- **e1s5 (5 min)**  
-  *Parent does:* Write what I think, what I saw and why. Say what the cards cannot tell us.  
-  *Parent says:* What did the cards show about charge? What did they show about mass? What can paper not show us?  
-  *Child mode:* Write what I think, what I saw and why. Write one thing the cards cannot show.
-  - Note: The cards show the sums and nothing more. They cannot show why quarks are never found alone, or how the missing mass is made. A supercomputer sum that starts only from the theory of the strong force comes within a few parts in 100 of the proton's measured mass. The masses of 2 and 5 are rounded, and lighter or heavier values are used in some books.
-  - Think: If three quarks weigh so little, where is the rest of a proton's mass? What does that say about what 'solid' means?
+### e1 · Build It From Quarks: which groups of cards give whole-number charges, and what do they weigh? (34 min)
+- **question:** If you put quark cards together in different ways, which groups have a whole-number charge? And do the three quarks in a proton weigh as much as the proton?
+- **predict:** Before you add anything, guess. Will every group of three cards give a whole number? Will the masses of three quarks come anywhere near the mass of a proton? Write down why you think so.
+- **fair test:** Every up card is the same and every down card is the same, all the way through. Only the number of ups and downs in a group changes. And we try every group of three, two and four that we can make with six cards, so that we don't miss one.
+- **record:** Fill in one row for every group. Under the table, write the mass of a proton's three quarks and the mass of a real proton. Then write one sentence each for what you thought, what you saw, and what you think the reason is.
+- **results table:** Group of cards | Plus marks left, or minus marks left | Charge | Is it a whole number? | Name, if it has one
+- **e1s1 (6 min)**  
+  *Parent does:* Cut a sheet of paper into six cards. On three of them write 'up' and draw two red plus marks. On the other three write 'down' and draw one blue minus mark. Read the explanation above together first, and look at the picture.  
+  *Parent says:* These cards are our quarks. What's the difference between an up and a down?  
+  *Know this first:* Everything you can touch is made of atoms. In the middle of every atom there are tiny particles called protons and neutrons, and inside each of those are three even smaller ones, called quarks. There are two kinds in there, named up and down. Quarks have electric charge. That's what makes a rubbed comb pick up bits of paper, and it comes in two kinds, plus and minus. People count charge in units the size of the charge of a proton, and call that plus 1. A quark has less than one whole. If you cut a whole charge into three equal parts, an up quark has two of those parts, and they're plus. A down quark has one part, and it's minus. So on our cards each mark stands for one third of a charge.  
+  *Child mode:* Cut six cards from paper. Write 'up' on three of them and draw two red plus marks on each. Write 'down' on the other three and draw one blue minus mark on each.
+  - Note: These numbers weren't chosen by us. Two physicists, Murray Gell-Mann and George Zweig, worked them out in 1964, and experiments have agreed with them since. In books you'll see them written as +2/3 and −1/3.
+- **e1s2 (4 min)**  
+  *Parent does:* Practise with one up card and one down card. A plus and a minus cancel each other, so cross them out as a pair, on a scrap of paper and not on the cards. One plus mark is left, and that's one third of a charge. Ask whether that is a whole number.  
+  *Parent says:* Here are two pluses and one minus. Which ones cancel? What's left?  
+  *Know this first:* A plus and a minus of the same size cancel each other, like one step forward and one step back. So you only have to count the marks that are left over. Three marks of the same kind make one whole charge: three plus marks are plus 1, and three minus marks are minus 1. If nothing is left, the charge is zero, and zero counts as a whole number too.  
+  *Child mode:* Take one up card and one down card. Draw their marks on a scrap of paper, two plus and one minus. Cross out one plus together with the minus. What's left? It's one plus mark, which is one third. Three thirds would make one whole, so this isn't a whole number.
+  - Note: If your child has done fractions, they can also write it as 2/3 − 1/3 = 1/3. Counting marks gives the same answer, so nobody needs fractions for this.
+- **e1s3 (5 min)**  
+  *Parent does:* Find all the different groups of three cards. There are four: three ups, two ups and a down, one up and two downs, and three downs. Write them in the table. Before anybody adds, write down a guess: will all four give a whole number?  
+  *Parent says:* Which groups of three can we make? Do you think all of them will come out whole?  
+  *Child mode:* How many different groups of three can you make? The order doesn't matter, so up, up, down is the same as down, up, up. Write each group in its own row. Now guess, will all of them give a whole number? Write your guess on top, with the reason.
+  - Ask: Do you think every group of three gives a whole number? Why? (good: Maybe, because the parts are thirds and there are three cards.; I'm not sure, one of them might not.)
+  - Note: Please don't say who's right yet. The counting will show it.
+- **e1s4 (7 min)**  
+  *Parent does:* Take one group of three at a time, lay out the cards, draw all their marks and cross out the pairs. Count what's left and write the charge in the table. Then find the two groups that have a name: the one with plus 1 is a proton, and the one with zero is a neutron.  
+  *Parent says:* Two ups and a down. How many pluses are there, and how many minuses? What's left?  
+  *Know this first:* A proton has a charge of plus 1, and people measured that long before anyone knew about quarks. A neutron has no charge at all. So if quarks are real, one group has to come out as plus 1 and one as zero.  
+  *Child mode:* Lay out your first group and draw all its marks. Cross out every plus that has a minus, and count what's left. Three marks make one whole, and six make two. Write the charge in the table and do the same with the other groups. Then look for the one with plus 1, and write 'proton' next to it. The one with zero is a neutron.
+  - Note: Three ups: six plus, so plus 2. Two ups and a down: four plus and one minus, three plus left, so plus 1, the proton. One up and two downs: two plus and two minus, so zero, the neutron. Three downs: three minus, so minus 1. All four groups really exist in nature, but the first and the last break up almost at once.
+  - Check: A group has one up quark and two down quarks. What's its charge? → **Zero**
+- **e1s5 (4 min)**  
+  *Parent does:* Now try groups of two cards and groups of four, and count in the same way. Is any of them a whole number?  
+  *Parent says:* Three cards worked. Will two cards work? Or four?  
+  *Child mode:* Now make groups of two cards: up and up, up and down, down and down. Count the marks that are left. Then make groups of four. Does any of them come out as a whole number?
+  - Ask: What's special about three? (good: Only the groups of three came out whole.; With two or four there's always a third left over, or two.)
+  - Note: Two cards: 4 plus, 1 plus, or 2 minus marks are left, so 4/3, 1/3 and −2/3. Four cards: 5 plus, 2 plus, or 1 minus mark are left, so 5/3, 2/3 and −1/3. None of them is whole. In nature nobody has ever found a particle with a charge that isn't whole, and nobody has found two quarks or four quarks by themselves either.
+- **e1s6 (5 min)**  
+  *Parent does:* Write the mass on each card, 2 on every up and 5 on every down. Lay out a proton again and add: 2 and 2 and 5. Then write the mass of a real proton next to it, 938. Do the same for the neutron, 2 and 5 and 5, and the real one is 940.  
+  *Parent says:* Our three quarks come to this. And a real proton? How much is missing?  
+  *Know this first:* Mass is what makes a thing heavy, and we measure it in grams. A proton is far too light for grams, so physicists use a tiny unit, the MeV (say em ee vee). A proton was measured at about 938 of these units and a neutron at about 940. Nobody can weigh one quark by itself, since nobody can get one out. But from measuring many particles with quarks inside, people worked out that an up quark is about 2 and a down quark about 5.  
+  *Child mode:* Write 2 on each up card and 5 on each down card. That's how heavy they are. Lay out your proton and add the three numbers. Now write 938 next to it, because that's what a real proton weighs. How much is missing? Then do the neutron too, whose real number is 940.
+  - Ask: What do you notice when you look at the two numbers? (good: The three quarks are far too light.; Nearly everything is missing.)
+  - Note: The proton's quarks come to 9 and the neutron's to 12. That's only about 1 part in 100 of the real mass. It isn't a mistake in the sum. The rest is energy held inside the proton, and the cards of this lesson explain that later, so you can leave it as a puzzle for now.
+- **e1s7 (3 min)**  
+  *Parent does:* Write down the three sentences, and then one thing that paper cards can't show.  
+  *Parent says:* What surprised you? And what is there about real quarks that our cards can't show?  
+  *Child mode:* Write one sentence about what you thought before, one about what you saw, and one about what you think the reason is. Then write one thing that paper quarks can't show you.
+  - Note: Paper cards lie still and can be taken apart. Real quarks rush about, and nobody has ever taken one out of a proton.
+  - Think: If the three quarks weigh so little, what else could be in there that makes a proton heavy?
 
 ## Activities
 ### a1 · A packet and two teaspoons: the weight of three quarks (15 min)
-- **record:** Draw the two on a balance. Write the ratio. Write one sentence on where the missing mass is.
-- **a1s1 (5 min)**  
-  *Parent does:* Hold a 1 kilogram packet of rice in one hand. Say that this stands for a proton. Now measure two level teaspoons of rice into a bowl and hold the bowl in the other hand. Say that this stands for the three quarks' own masses, which come to about 1 part in 100.  
-  *Parent says:* The packet is the proton. The two spoons of rice are what the three quarks weigh by themselves. Which is heavier? How many times?  
-  *Child mode:* Hold the packet in one hand and the bowl in the other. Which is heavier? Guess how many times.
-  - Note: Two level teaspoons of raw rice come to about 8 to 10 grams. A 1 kilogram packet is about 100 times that, and the real ratio of the proton to its quarks is about 100 to 1.
-- **a1s2 (6 min)**  
-  *Parent does:* If you have a kitchen scale, weigh the bowl and the packet and work out how many times heavier the packet is. Then think of a child who weighs 30 kilograms. About 1 part in 100 of that is 300 grams. Find something that weighs about 300 grams, such as a packet of biscuits.  
-  *Parent says:* The packet is about how many times heavier than the spoons? If you weigh 30 kilograms, the quarks' own mass in you would be about 300 grams. Where is the other 29 kilograms and a bit?  
-  *Child mode:* Weigh both if you can. Find something that weighs about 300 grams. Where is the rest of your weight?
-  - Ask: Where does the rest of the packet's weight come from, in the proton? (good: From the energy of the moving quarks and the gluon force.; From energy held inside the proton.)
-  - Note: If your child's weight is known, work out 1 part in 100 of it. The 1 in 100 is a share for quarks, and the electrons add a little.
-- **a1s3 (4 min)**  
-  *Parent does:* Draw the two on a balance. Write what the picture means for the word 'heavy'.  
-  *Parent says:* What do you think 'heavy' really means, if most of it is energy moving about?  
-  *Child mode:* Draw the packet and the bowl on a balance. Write what is odd about it.
-  - Note: Science has no final account of what energy is. Say so, and ask the child what they think.
-  - Think: If nearly all your weight is energy, is a stone solid?
-### a2 · Muons through your palm: how many fall on your hand each minute? (20 min)
-- **record:** Write the area of your palm in square centimetres. Write the number of muons for 10 seconds, 1 minute, 1 hour and 1 day.
+- **record:** Draw the packet and the spoons next to each other and write under each what it stands for. Write how many grams of you are quarks and electrons.
+- **a1s1 (4 min)**  
+  *Parent does:* Put a 1 kilogram packet of rice on the table. It stands for one whole proton. Measure two level teaspoons of rice into a small bowl. That stands for the three quarks. If you have a kitchen scale, weigh both.  
+  *Parent says:* The packet is the proton. How much rice do you think we need for its three quarks?  
+  *Know this first:* In the middle of every atom there are particles called protons, and in each proton are three smaller ones, called quarks. A proton's mass has been measured, and in the tiny units that physicists use it's about 938. The three quarks together come to only about 9, and that's about one part in a hundred. Now take a packet of 1 kilogram, which is 1,000 grams. One part in a hundred of it is 10 grams. Two level teaspoons of rice are about 10 grams, so that's where the two spoons come from.  
+  *Child mode:* Put the packet of rice in front of you. That's your proton. Now put two level teaspoons of rice into a small bowl. That's how much its three quarks weigh. If you have a kitchen scale, check both.
+  - Note: A level teaspoon of raw rice is 4 to 5 grams. A little more or less doesn't matter here.
+- **a1s2 (3 min)**  
+  *Parent does:* Let your child hold the packet in one hand and the bowl in the other, and say how the two feel.  
+  *Parent says:* Close your eyes. Which hand has the quarks?  
+  *Know this first:* The rest isn't more pieces like these. The quarks rush about inside the proton at nearly the speed of light, and they're held together by particles called gluons. All that movement and pulling is energy. Albert Einstein found out that energy held inside something makes it heavier. In a proton there's so much of it, and the quarks are so light, that nearly all of the weight is energy.  
+  *Child mode:* Hold the packet in one hand and the bowl in the other, and close your eyes. One hand has the whole proton, and the other has all the quarks that are in it. What could the rest be?
+  - Ask: Where does the rest of the proton's weight come from? (good: From the energy of the quarks rushing about.; From energy in there, and the gluons.)
+- **a1s3 (5 min)**  
+  *Parent does:* Work out the same share for your child. Take the weight in kilograms and multiply it by 10, and that's one part in a hundred, in grams. For 30 kilograms it's 300 grams. Find something in the kitchen that weighs about that much.  
+  *Parent says:* You're made of protons and neutrons too. How much of you is really quarks and electrons?  
+  *Know this first:* You're made of atoms, and nearly all the weight of an atom is in its protons and neutrons. So one part in a hundred is true for you as well. Why multiply by 10? One kilogram is 1,000 grams, and one part in a hundred of 1,000 is 10. So for every kilogram of you, it's 10 grams.  
+  *Child mode:* How many kilograms do you weigh? Multiply that by 10. The answer is in grams, and it's what all the quarks and electrons in you weigh by themselves. Find something in the kitchen that weighs about as much. Everything else that the scale shows is energy.
+  - Note: If your child doesn't like being weighed, use 30 kilograms as an example. The electrons add very little, for 30 kilograms less than 10 grams.
+- **a1s4 (3 min)**  
+  *Parent does:* Draw the packet and the bowl, and write under each what it stands for.  
+  *Parent says:* How would you explain this to someone who thinks a stone is heavy because it's full of stuff?  
+  *Child mode:* Draw the packet and the bowl next to each other. Write 'the whole proton' under the packet and 'its three quarks' under the bowl. Then write one sentence about what the rest is.
+  - Note: If your child asks what energy is, you can say that nobody has a final answer. We can measure how much there is, and that's all.
+  - Think: If nearly all of a stone's weight is energy, what makes it feel so solid?
+### a2 · Muons through your hand: how many in a minute? (20 min)
+- **record:** Write down how many squares your hand covers, and how many muons go through it in 1 minute, 1 hour and 1 day.
 - **a2s1 (8 min)**  
-  *Parent does:* Spread your hand flat on squared paper and trace round it with a pencil. Count every whole square inside the outline. Then count the squares that are about half covered, and divide that number by 2. Add the two numbers.  
-  *Parent says:* The paper has 1 centimetre squares. How many squares does your hand cover? Count the whole ones first, and then the half ones.  
-  *Child mode:* Trace your hand. Count whole squares. Count half squares and halve the number. Add them.
-  - Note: A child's palm has an area of about 40 to 80 square centimetres. If you have no squared paper, draw a grid of 1 centimetre squares with a ruler.
+  *Parent does:* Put your child's hand flat on squared paper, with the fingers together, and trace around it. Count the squares that are completely inside the line. Then count the ones that are about half inside, and take half of that number. Add the two.  
+  *Parent says:* Every square is 1 centimetre on each side. How many squares is your hand?  
+  *Know this first:* We want to know how big your hand is, because a bigger hand catches more. For that we use squares that are 1 centimetre long and 1 centimetre wide. One of these is called a square centimetre. The number of squares your hand covers is its area.  
+  *Child mode:* Put your hand flat on squared paper with the fingers together, and draw around it. Tick every square that's completely inside, and count them. Then count the ones that are about half inside, and take half of that number, because two halves make a whole. Add both numbers.
+  - Note: A child's hand with the fingers comes to about 60 to 100 squares. If your paper has smaller squares, draw lines with a ruler so that each square is 1 centimetre.
 - **a2s2 (8 min)**  
-  *Parent does:* About one muon passes through each square centimetre of ground in each minute. With your palm facing the sky, work out the muons for 1 minute. Then work out the number for 10 seconds, 1 hour and 1 day.  
-  *Parent says:* If each square centimetre gets about one muon a minute, how many does your palm get in a minute? In ten seconds? In a day?  
-  *Child mode:* Multiply your area by 1 for one minute. Divide by 6 for 10 seconds. Multiply by 60 for an hour, and by 24 for a day.
-  - Ask: How many muons does your palm get in a day? (good: The area times 60 times 24, which is a number in the tens of thousands.; Tens of thousands, for a palm of about 80 square centimetres.)
-  - Note: For a palm of 80 square centimetres, the numbers are about 80 a minute, about 13 in 10 seconds, about 4,800 in an hour and about 115,000 in a day. The rate is about 1 per square centimetre per minute at the ground, and it changes a little with height and weather.
+  *Parent does:* About one muon goes through each square centimetre every minute. So the number of squares is also the number of muons in one minute. Multiply by 60 for an hour, and then by 24 for a day.  
+  *Parent says:* One muon for each square in a minute. So how many for your whole hand?  
+  *Know this first:* A muon is a tiny particle, a lot like an electron but about 207 times heavier. Fast particles fly through space all the time, and when they hit the air high above us, the crash makes new particles, and many of them are muons. They come down nearly as fast as light. People have counted them with detectors in many places. Near the ground, about one goes through each square centimetre every minute, if the surface lies flat. So that number was measured. It's a little more on a mountain, because there's less air above you.  
+  *Child mode:* About one muon goes through each of your squares every minute. So how many go through your whole hand in a minute? It's the same as the number of squares. An hour has 60 minutes, so multiply by 60. A day has 24 hours, so multiply that by 24. Write all three down.
+  - Ask: How many go through your hand in a day? (good: About a lakh, if my hand has 70 squares.; The number of squares times 60 times 24.)
+  - Note: For a hand of 80 squares it's about 80 in a minute, 4,800 in an hour and a little over 1,15,000 in a day.
 - **a2s3 (4 min)**  
-  *Parent does:* Ask why we feel nothing. Write one reason.  
-  *Parent says:* Thousands of particles pass through your hand and you feel nothing. Why do you think?  
-  *Child mode:* Why do you feel nothing? Write your reason.
-  - Note: Muons are made high in the air by cosmic rays. They pass through roofs and hands, and they rarely hit anything in the body. Neutrinos from the Sun pass through in far greater numbers.
-  - Think: What else might be passing through you right now that you cannot feel?
+  *Parent does:* Ask why we don't feel any of it, and let your child write one reason.  
+  *Parent says:* More than a lakh in a day, and you don't feel a single one. Why not?  
+  *Know this first:* A muon is far smaller than an atom, and it goes through you in far less than a millionth of a second. On the way it gives only a tiny push to some of the electrons in your atoms. That's much too little for your skin to notice. It has always been like this, for everyone on Earth, and our bodies are used to it.  
+  *Child mode:* So many particles, and you don't feel any of them. How can that be? Write down the reason in your own words.
+  - Note: Nobody has to worry about this. It's a small, normal part of what has always reached us from space.
+  - Think: What else could be going through you right now without your noticing?
 ### a3 · A rope as a field: make one ripple, then two (15 min)
-- **record:** Draw the rope with one ripple, and with two. Write what happens when two ripples meet.
+- **record:** Draw the rope with one ripple, and with two. Write what happened when two ripples met.
 - **a3s1 (5 min)**  
-  *Parent does:* Two people sit on the floor at the two ends of a stretched rope. They hold it just above the floor and pull it fairly tight. One person flicks their end once, quickly, sideways. Watch the ripple run along the rope.  
-  *Parent says:* The rope is a field. One flick makes one ripple. That ripple is like one particle. Where does the ripple go?  
-  *Child mode:* Hold one end of the rope. Flick it once, sideways. Watch the ripple travel.
-  - Note: A skipping rope is fine. A long dupatta also works. Pull it fairly tight so the ripple travels clearly.
+  *Parent does:* Sit on the floor, one person at each end of the rope. Hold it a little above the floor and pull it fairly tight. One of you flicks the end to the side once, quickly, and both watch what runs along the rope.  
+  *Parent says:* The whole rope is our field. Now flick it once. What's that running along?  
+  *Know this first:* A field is something that has a value at every place, like the air in a room, which has a temperature at every place. Physicists say that all of space is filled with fields that we can't see, and one of them is the electron field. Where it's calm, there's nothing. Where there's one small ripple in it, we say there's an electron. Our rope is going to be the electron field, and a ripple on it is going to be an electron.  
+  *Child mode:* Sit on the floor and hold one end of the rope, and somebody else holds the other end. Pull it fairly tight. Flick your end to the side once, quickly. Something runs along the rope. Did any part of the rope really travel to the other end?
+  - Note: Pull the rope tight enough that it doesn't hang, or the ripple dies out quickly. A long dupatta works too. Flick it sideways along the floor and not upwards, so that nobody gets hit in the face.
 - **a3s2 (6 min)**  
-  *Parent does:* Send two ripples, one after another. Count them. Then both people send one ripple at the same moment, one from each end, and watch them meet in the middle. Do they bounce, stop or pass through?  
-  *Parent says:* How many ripples can you make? What happens when two meet?  
-  *Child mode:* Send two ripples. Count them. Then send one from each end at once. What do they do when they meet?
-  - Ask: What happens when two ripples meet? (good: They pass through each other and carry on.; They add together for a moment and then separate.)
-  - Note: Pulses on a rope pass through each other and continue. For a moment they add together. This is a picture of how the ripples of a field behave, and it is only a comparison.
+  *Parent does:* Send two ripples, one shortly after the other, and count them. Then each person flicks at the same moment, one from each end. Watch the middle. Do the ripples bounce back, do they stop, or do they go through each other?  
+  *Parent says:* What will happen when they meet? Guess first.  
+  *Child mode:* Send two ripples, one right after the other. Now you have two electrons! Then flick at the same time as the other person, and watch the middle of the rope. Do the ripples bounce back, stop, or go through each other? Try it a few times till you're certain.
+  - Ask: What happened when the two ripples met? (good: They went through each other and went on.; The bump got big for a moment, and then there were two again.)
+  - Note: They go through each other. For a moment they're at the same place and make one tall bump. If you both flick to the same side, it's easier to see.
 - **a3s3 (4 min)**  
-  *Parent does:* Draw the rope with one ripple and with two. Ask what is the rope and what is the ripple. Then say where the comparison fails.  
-  *Parent says:* Is the ripple a separate thing on the rope, or is it the rope moving? How many ropes are there?  
-  *Child mode:* Draw the rope with one ripple and with two. Is the ripple a thing, or the rope moving?
-  - Note: The comparison fails because a rope ripple can be any size, and a field's ripples come in whole numbers: one particle, two particles, never one and a half. Science has no answer yet on what a field is made of.
-  - Think: All electrons are ripples of one field. In what way are there many electrons, and in what way only one field?
+  *Parent does:* Draw the rope with one ripple and with two. Talk about what was the same both times. Then say where the rope isn't like a real field.  
+  *Parent says:* How many ripples did we have? And how many ropes?  
+  *Know this first:* A rope isn't like a real field in every way. You can flick it a little or a lot and get a small ripple or a big one. The electron field has only whole ripples, one electron, two electrons, never one and a half. Also, a rope goes in one line, but a field fills all of space. And a rope is made of thread, and nobody knows what a field is made of.  
+  *Child mode:* Draw your rope with one ripple, and again with two. How many ropes did you need for two electrons? Could you take a ripple off the rope and put it in your pocket?
+  - Think: If all electrons are ripples in one field, are there many electrons, or is there really just one thing?
 
 ## Projects
-### p1 · The table of 17: a one-page poster of the known particles, made over five days (75 min, 5 days)
-- **record:** Keep the poster. On the back, write a count of each group and a list of the things the table does not explain.
-- **schedule:** day 1: Draw the table frame and fill in the 6 quarks. (15 min); day 2: Fill in the 6 leptons. (15 min); day 3: Fill in the 4 force carriers. (15 min); day 4: Add the Higgs boson, and list what the table leaves out. (15 min); day 5: Count the 17 particles and explain the poster to someone. (15 min)
+### p1 · The table of 17: a poster of all known particles, made over five days (75 min, 5 days)
+- **record:** Keep the poster. On the back, write how many particles each group has, and the list of things the table can't explain.
+- **schedule:** day 1: Draw the frame and fill in the 6 quarks. (15 min); day 2: Fill in the 6 leptons. (15 min); day 3: Fill in the 4 carriers of forces. (15 min); day 4: Add the Higgs boson, and write what the table leaves out. (15 min); day 5: Count the 17 and explain the poster to someone. (15 min)
 - **p1s1 (15 min)**  
-  *Parent does:* On day 1, draw a frame with four labelled groups: quarks, leptons, force carriers and the Higgs boson. Fill in the 6 quarks. In the first family are up, plus two-thirds, and down, minus one-third. In the second are charm, plus two-thirds, and strange, minus one-third. In the third are top, plus two-thirds, and bottom, minus one-third.  
-  *Parent says:* There are six quarks, in three families. Each family has one quark with plus two-thirds and one with minus one-third. Which family holds the two that build you?  
-  *Child mode:* Draw the frame. Write the 6 quarks and their charges. Circle the two that build a proton.
-  - Note: The heavier quarks break up quickly into up and down quarks. Only up and down are in everyday matter. If a day is missed, do that day's work on the next day. The poster does not spoil.
+  *Parent does:* Draw a frame for the table: four rows of three boxes, a column of four boxes to the right of them, and one box on top of the column. Leave space at the bottom. Fill in the first two rows. Row one: up, charm, top, each +2/3. Row two: down, strange, bottom, each −1/3.  
+  *Parent says:* Six quarks. Which two of them are in you?  
+  *Know this first:* Quarks are the particles inside protons and neutrons, which are in the middle of every atom. Only two kinds are in everyday things, up and down. The other four are heavier copies of these two, and they break up almost at once, so they're only seen in special experiments. The fraction is the electric charge. Plus and minus are the two kinds of charge, and quarks have thirds of a whole one. All copies of the up quark have +2/3, and all copies of the down quark have −1/3.  
+  *Child mode:* Draw four rows with three boxes each. Next to them draw a column of four boxes, and one more box above it. Leave some space at the bottom. Now fill in the first two rows. In the first row write up, charm and top, and +2/3 in each. In the second row write down, strange and bottom, and −1/3 in each. Draw a circle around the two that are in your body.
+  - Note: The names are just names that physicists gave them. If you miss a day, go on the next day. The poster can wait.
 - **p1s2 (15 min)**  
-  *Parent does:* On day 2, fill in the 6 leptons. In the first family are the electron, minus 1, and a neutrino, 0. In the second are the muon, minus 1, and a neutrino, 0. In the third are the tau, minus 1, and a neutrino, 0.  
-  *Parent says:* The leptons are the electron and its two heavier copies, and three neutrinos. Which is found in every atom?  
-  *Child mode:* Write the 6 leptons and their charges. Circle the one found in every atom.
+  *Parent does:* Fill in the next two rows. Row three: electron, muon, tau, each −1. Row four: three boxes for the three kinds of neutrino, each 0. They're called electron neutrino, muon neutrino and tau neutrino.  
+  *Parent says:* These six are called leptons. Which one of them is in every atom?  
+  *Know this first:* There's a strong force that holds quarks together. Six particles don't feel it, and these six are called leptons. The electron is one of them. The muon and the tau are heavier copies of the electron, and they don't last. The other three are neutrinos. They have no charge and almost no mass, and they go through nearly everything.  
+  *Child mode:* In the third row write electron, muon and tau, and −1 in each. In the fourth row write electron neutrino, muon neutrino and tau neutrino, and 0 in each. Draw a circle around the one that's in every atom.
+  - Note: The circle goes around the electron.
 - **p1s3 (15 min)**  
-  *Parent does:* On day 3, fill in the 4 force carriers: the photon for the electromagnetic force, the gluon for the strong force, and the W and Z for the weak force. Write beside them: gravity has no carrier found yet.  
-  *Parent says:* Each force is passed between two things by a carrier. Which carrier makes magnets push apart? Which holds quarks together?  
-  *Child mode:* Write the 4 force carriers and the force each carries. Write that gravity has none found yet.
-  - Ask: Which force is not in the table? (good: Gravity, because no carrier of gravity has been found.; Gravity is not part of the Standard Model.)
+  *Parent does:* Fill in the four boxes at the side: photon, gluon, W and Z. Next to each write the force that it carries. Under them write that no carrier for gravity has been found.  
+  *Parent says:* Each of these carries a force from one thing to another. Which one holds the quarks together?  
+  *Know this first:* How does a magnet push another magnet without touching it? Physicists say that the two pass a particle between them, and they call it a carrier. The photon, which light is made of too, carries the electromagnetic force, the one between charges and between magnets. The gluon carries the strong force between quarks. W and Z carry the weak force, which can turn one kind of particle into another. There's one more force, gravity, which makes things fall. Nobody has found a carrier for that one.  
+  *Child mode:* In the column at the side write photon, gluon, W and Z. Next to the photon write 'electromagnetic force', next to the gluon 'strong force', and next to W and Z 'weak force'. Under the column write 'gravity: none found yet'.
+  - Ask: Which force isn't in the table? (good: Gravity, because nobody has found a particle that carries it.)
+  - Note: There are really two W particles, one plus and one minus, but in the table they count as one kind.
 - **p1s4 (15 min)**  
-  *Parent does:* On day 4, add the Higgs boson to its own box and say what the Higgs field does in one line. Then write a list of what the table leaves out: gravity, dark matter, neutrino masses, why matter and not antimatter, and 19 or so numbers put in by hand.  
-  *Parent says:* The table is incomplete. What would you add to the list of what it leaves out?  
-  *Child mode:* Add the Higgs box and write one line on the Higgs field. Write what the table leaves out.
-  - Note: This list matches the card on what the Standard Model leaves out. The number 19 is approximate.
+  *Parent does:* Put the Higgs boson in the last box and write one line about the Higgs field. At the bottom write a list of what the table doesn't explain: gravity, dark matter, the masses of the neutrinos, and why there is any matter at all.  
+  *Parent says:* The table is full now. But what does it say nothing about?  
+  *Know this first:* Physicists say that all of space is filled with fields, and that every particle is a small ripple in one of them. The Higgs field is the one that gives quarks and electrons their own small masses. A ripple in this field is the Higgs boson. It was found in 2012. Now the list. Dark matter is something in the sky that nobody can see, but it pulls on the stars, and no particle in the table fits. Neutrinos have a tiny mass, and the table doesn't say where it comes from. And every particle has an opposite twin that it disappears with when they meet, so there should be nothing left, and still here we are.  
+  *Child mode:* Write 'Higgs boson' in the last box. Next to it write in your own words what the Higgs field does. Then make a list at the bottom with the title 'What the table can't explain', and write gravity, dark matter, the masses of the neutrinos, and why there is matter.
+  - Note: There's one more gap. About 19 numbers in this theory had to be measured, and nobody can say why they are what they are.
 - **p1s5 (15 min)**  
-  *Parent does:* On day 5, count the particles in each group and check that they come to 17. Explain the poster to someone at home and answer one question that they ask.  
-  *Parent says:* Count the boxes. Do they come to 17? What would you tell someone about the table?  
-  *Child mode:* Count the particles. Explain the poster to someone. What did they ask?
-  - Note: The count is 6 quarks, 6 leptons, 4 carriers and the Higgs boson, which is 17. If the child gets 18 or 16, count the W and Z separately.
-  - Think: Why do you think physicists call a table with only 17 things a triumph, and also incomplete?
+  *Parent does:* Count the particles in each group, and check that it's 17. Then your child explains the poster to someone at home who hasn't seen it, and answers one question.  
+  *Parent says:* Six and six and four and one. Is that 17? Now, who are you going to explain it to?  
+  *Child mode:* Count your boxes. There should be 6 quarks, 6 leptons, 4 carriers and 1 Higgs boson, and that's 17. Now explain your poster to someone at home. Ask them for one question about it, and write the question down, even if you can't answer it.
+  - Note: If it's not 17, look at W and Z first, because they need a box each.
+  - Think: Physicists are proud of this table, and they also say that it can't be the whole story. How can both be true?
 
 ## Challenges
-### ch1 · Read the traces: tell three hidden things apart from their prints in flour (30 min)
-- **problem:** A grown-up presses three hidden objects into three trays of flour while you look away. Find out what each one was from the prints alone, and check your reading with a second reader. There is more than one good way.
-- **safety:** Flour is safe to touch. Do not breathe in a cloud of it, and wipe up spills with a damp cloth so that nobody slips. Keep the hidden objects too big to swallow, away from children under 5, and wash hands afterwards.
-- **your turn:** Design your own way of telling two prints apart. What would make your reading more certain? What traces do you think a Higgs boson leaves, if it breaks up before we can see it?
-- **constraints:** You may not touch or see the hidden objects until the end.; You may look at the prints from any side, measure them and draw them.; Write your guess for each print, with a reason and how sure you are.; A second person must read the same prints without hearing your guess.
-- **general:** Make a reference library by pressing known objects into flour and comparing each hidden print with the library.; Measure the width and the depth of each print and compare the numbers with those of known objects.; Ask a second person to read the prints without hearing your guess, and compare.
-- **creative:** Shine a torch low across the flour from one side so that the shadows make the edges of the print stand out.; Press a sheet of thin paper gently over the print and rub with a pencil to copy its shape.; Take a photograph of each print from above, and look at it on a phone screen so that you can enlarge it.
+### ch1 · Read the traces: what made these three prints in flour? (30 min)
+- **problem:** Somebody presses three hidden things into three plates of flour while you look away. Find out from the prints what each one was. Then let a second person read the same prints. There's more than one good way to do it.
+- **safety:** Flour is fine to touch, but don't blow into it or breathe in a cloud of it, because it irritates the lungs. Keep it away from a flame, since flour in the air can catch fire. Wipe up what falls on the floor, so that nobody slips. Use only things that are too big to swallow if there's a child under 5 in the house, and wash your hands at the end. Don't eat the flour afterwards.
+- **your turn:** Think of your own way to tell two prints apart that look nearly the same. And what would you look for if the thing broke into two pieces before it touched the flour? That's what a Higgs boson does.
+- **constraints:** You can't touch or see the hidden things till the end.; You can look at the prints from every side, measure them and draw them.; Write down your guess for each print, with a reason, and say how certain you are.; A second person has to read the same prints without knowing what you wrote.
+- **general:** Press things you know into flour first, and compare each hidden print with them.; Measure how wide and how deep each print is, and measure the things you suspect too.; Ask a second person to read the prints without telling them your guess.
+- **creative:** Hold a torch low at the side of the plate. The shadows make the edges of the print much easier to see.; Lay thin paper over the print very lightly and rub with a soft pencil, to copy its shape.; Take a photograph from straight above and make it bigger on a phone.
 - **ch1s1 (6 min)**  
-  *Parent does:* A grown-up spreads flour about 1 centimetre thick in three shallow trays and smooths each with the back of a spoon. While the child looks away, the grown-up chooses three small objects, presses one into each tray, lifts it out and hides it. The objects must be different, for example a coin, a bottle cap and the bowl of a spoon.  
-  *Parent says:* Look away while I make the prints. Then you must work out what made each one, without ever seeing it.  
-  *Child mode:* Look away while the prints are made. Then you read them.
-  - Note: Press firmly and lift straight up so that the print is clear. Use objects that leave a clear shape and keep the objects out of sight.
+  *Parent does:* Spread flour about 1 centimetre thick on all four plates and smooth it with the back of a spoon. Your child looks away. Press a different thing into each of three plates, lift it straight up and hide it. Keep the fourth plate smooth.  
+  *Parent says:* Look away now. I'm making three prints, and you have to find out what made them.  
+  *Know this first:* Some particles, like the Higgs boson, are gone long before anyone could see them. But they leave something behind that can be measured, and from that people work out what was there. Your flour does the same job. It keeps a mark after the thing is gone.  
+  *Child mode:* Spread flour on four plates and make it smooth. Then turn around and don't look while the three prints are made.
+  - Note: Press firmly and lift straight up, so that the edge stays sharp. Don't use anything small enough to swallow if there's a child under 5 in the house.
 - **ch1s2 (12 min)**  
-  *Parent does:* Look at each print. Measure its width and how deep it is, and draw its outline. Note whether the edge is round or straight, and whether the pattern inside has lines or a smooth floor. Then make your own prints of 6 other small objects in a fourth tray and compare. Write a guess for each print with a reason and how sure you are.  
-  *Parent says:* What does the print tell you about the object? Which of your own prints is most like it?  
-  *Child mode:* Measure and draw each print. Make prints of other objects to compare. Write a guess for each, with a reason.
-  - Ask: Which part of a print is the best clue to what made it? (good: The shape of its outline, because it matches the object's edge.; The width and the pattern inside, because they match the object's size and surface.)
-  - Note: One mark can mislead, so compare with prints you make yourself. This is what physicists do with traces: they compare each track with tracks of known particles.
+  *Parent does:* Look at each print. Measure how wide and how deep it is, and draw its edge. Is the edge round or straight, smooth or toothed? Is the bottom flat or hollow? Then your child presses six other small things into the fourth plate to compare. Write a guess for each print, with the reason.  
+  *Parent says:* What does this print tell you? Is there one of yours that looks like it?  
+  *Child mode:* Look at each print closely. Measure how wide it is, and draw its edge. Is the bottom flat, or deeper in the middle? Now press six things you know into the fourth plate, and compare. Write a guess for each of the three prints, and the reason for it.
+  - Ask: What in the print helps you the most? (good: The shape and the size of the edge.; The pattern at the bottom, because only some things have one.)
+  - Note: Physicists do the same. They know what the marks of an electron or a muon look like, and they compare every new mark with those. If the fourth plate gets full, smooth it and start again.
 - **ch1s3 (12 min)**  
-  *Parent does:* A second reader looks at the same three prints without hearing the first reader's guess, and writes their own guesses. Then compare. Where you agree, you trust the reading more. Where you disagree, look again and see why. At the end, reveal the hidden objects.  
-  *Parent says:* Did the second reader agree with you? What does it tell you when two readers agree? What if they disagree?  
-  *Child mode:* Let a second person read the prints without hearing your guess. Compare. Then reveal the objects.
-  - Note: Agreement from a second reader is why a discovery in physics needs a second team. Hope for some wrong guesses, since they teach as much.
-  - Think: A particle is known only by its traces. Is a thing more than the sum of all its traces?
+  *Parent does:* A second person reads the same three prints without knowing your child's guesses, and writes their own. Then compare the two lists. Where they don't agree, both look again. At the end, show the hidden things.  
+  *Parent says:* You both wrote 'coin' for the first one. Does that make you more certain? And what about the second?  
+  *Know this first:* Why a second person? Anyone can make a mistake, or see what they hope to see. If somebody who doesn't know your answer gets the same one, a mistake is much less likely. That's why two separate teams looked for the Higgs boson, and people were certain only when both had found it.  
+  *Child mode:* Ask somebody else to read the prints, and don't tell them what you wrote. Then put the two lists next to each other. Where you don't agree, look again together. When you're both done, ask to see the hidden things.
+  - Note: It's good if one guess is wrong. Then you can find out which mark was misleading.
+  - Think: Suppose you could never see the hidden thing, only its prints. Would you still say you know what it is?
 
 ## Worksheets
-### Quarks, charges and everyday matter (core) (core, 15 questions)
-1. (mcq) Which are the smallest known pieces of a proton?  
+### Quarks, charges and what things are made of (core) (core, 15 questions)
+1. (mcq) What is a proton made of?  
    Options: Electrons / Quarks / Atoms  
-   **Answer:** Quarks. *Why:* A proton is made of three quarks. Electrons are outside the nucleus, and an atom is far bigger than a proton.
-2. (fill) Every material thing you touch is built from up quarks, down quarks and ____.  
-   **Answer:** ['electrons']. *Why:* Up quarks and down quarks make protons and neutrons, and electrons circle the nucleus.
-3. (count) A particle has two up quarks and one down quark. Write its charge as a whole number.  
-   **Answer:** 1. *Why:* Two-thirds plus two-thirds minus one-third is three-thirds, which is 1.
-4. (sort) Sort each group of three quarks by its charge.  
-   **Answer:** up, up, down → Charge plus 1; up, down, down → Charge 0; down, up, up → Charge plus 1; down, down, up → Charge 0. *Why:* Count the ups. Two ups and a down give plus 1, and one up and two downs give zero. The order of the quarks does not change the total.
-5. (truefalse) A single quark has a charge that is a whole number.  
-   **Answer:** False. *Why:* False. Quarks carry plus two-thirds or minus one-third, and whole charges come from groups.
-6. (write) Explain why the number on a weighing scale is mostly energy and not mostly quarks.  
-   **Answer:** The three quarks of a proton weigh only about a hundredth of the proton. The rest is the energy of the moving quarks and the gluon force, and by Einstein's rule that energy counts as mass.. *Why:* A strong answer says that the quarks' own masses are a small share and that the rest is the energy inside protons and neutrons.
-7. (match) Match each carrier to the force it carries.  
-   **Answer:** Photon → The electromagnetic force; Gluon → The strong force; W and Z particles → The weak force; Gravity → No carrier has been found yet. *Why:* Three of nature's four forces have a carrier in the Standard Model. Gravity is the odd one out.
-8. (mcq) Which kind of particle passes through your body in huge numbers every second, coming from the Sun?  
+   **Answer:** Quarks. *Why:* There are three quarks in a proton. Electrons are around the middle of an atom, not inside a proton, and an atom is far bigger than a proton.
+2. (fill) Everything you can touch is built from up quarks, down quarks and ____.  
+   **Answer:** ['electrons']. *Why:* Up and down quarks make protons and neutrons. With electrons around them you have atoms.
+3. (count) An up quark has a charge of +2/3 and a down quark has −1/3. A particle has two ups and one down. Write its charge as a whole number.  
+   **Answer:** 1. *Why:* Four plus thirds and one minus third leave three plus thirds, and that's one whole. So it's plus 1, a proton.
+4. (sort) Each group has three quarks. Up is +2/3 and down is −1/3. Sort the groups by their charge.  
+   **Answer:** up, up, down → Charge plus 1; up, down, down → Charge 0; down, up, up → Charge plus 1; down, down, up → Charge 0. *Why:* Only the number of ups and downs matters, not the order. Two ups and a down give plus 1, and one up and two downs give zero.
+5. (truefalse) A single quark has a charge that's a whole number.  
+   **Answer:** False. *Why:* It's false. An up quark has plus two-thirds and a down quark has minus one-third. Only in groups do they make a whole.
+6. (write) The number on a weighing scale is mostly energy and only a little bit quarks. Explain how that can be.  
+   **Answer:** The three quarks in a proton have only about a hundredth of its mass. The rest is the energy of the quarks rushing about and of the gluons that hold them. Energy held inside something adds to its mass.. *Why:* A good answer says two things: the quarks themselves have only a small part of the mass, and energy held inside adds the rest.
+7. (match) A force can be carried from one thing to another by a particle. Match each particle to the force that it carries. One of the four has none that we know.  
+   **Answer:** Photon → The electromagnetic force, between charges; Gluon → The strong force, between quarks; W and Z particles → The weak force, which can change one particle into another; Nothing found yet → Gravity. *Why:* Three of the four forces have carriers that people have found. For gravity nobody has found one.
+8. (mcq) Which of these go through your body in huge numbers every second and come from the Sun?  
    Options: Neutrinos / Protons / Gluons  
-   **Answer:** Neutrinos. *Why:* Neutrinos have no charge and very little mass, and they pass through nearly everything. Protons and gluons stay inside atoms.
-9. (draw) Draw a proton as three quarks. Label each with its charge and write the sum.  
-   **Answer:** A circle holding three small circles: two marked up with plus two-thirds and one marked down with minus one-third, with the sum plus 1 written below.. *Why:* The sum of the three charges is plus 1, which is the proton's charge.
-10. (truefalse) Gravity is part of the Standard Model's table of particles.  
-   **Answer:** False. *Why:* False. No carrier of gravity has been found, and gravity is not in the table.
-11. (order) Put these in order from biggest to smallest.  
-   **Answer:** ['An atom', 'A nucleus', 'A proton', 'A quark']. *Why:* An atom is far bigger than its nucleus. A proton is a part of the nucleus, and a quark is a part of the proton.
-12. (perspective) What is mass?  
-   **Answer:** Answers vary. A strong answer says that the proton's mass is mostly energy, which fits Einstein, and that Newton's picture is a good rule for everyday things.. *Why:* A proton's mass comes mostly from energy, so Einstein's view fits it. Science has no final account of what energy is.
-13. (odd) Which is the odd one out, and why? Electron, muon, tau, up quark.  
-   **Answer:** The up quark. The other three are leptons, and the up quark is a quark.. *Why:* Leptons do not feel the strong force and quarks do.
-14. (write) A friend says particles are tiny hard balls. Write what a physicist today would say instead, in two sentences.  
-   **Answer:** A particle is a small ripple in a field that fills all of space. All electrons are ripples of the same field, which is why they are exactly alike.. *Why:* A strong answer says that particles are ripples in fields, and that science cannot yet say what a field is made of.
-15. (mcq) In 1964 Higgs and others said a field fills space. What did they say a ripple of it would be?  
-   Options: A force that could be switched off / A kind of light / A new particle that could be looked for  
-   **Answer:** A new particle that could be looked for. *Why:* A ripple in the Higgs field is the Higgs boson. The prediction told experimenters what to look for, and it was found in 2012.
+   **Answer:** Neutrinos. *Why:* Neutrinos have no charge and almost no mass, so nearly nothing stops them. The protons and gluons in you stay where they are, inside your atoms.
+9. (draw) Draw a proton with its three quarks. Write the charge on each one, and the sum under it.  
+   **Answer:** A circle with three small circles in it, two marked up and +2/3, and one marked down and −1/3. Under it: +1.. *Why:* Two-thirds and two-thirds, take away one-third, is one whole.
+10. (truefalse) Gravity is in the table of 17 particles.  
+   **Answer:** False. *Why:* It's false. Nobody has found a particle that carries gravity, and the theory of the 17 says nothing about it.
+11. (order) Put these in order, the biggest first.  
+   **Answer:** ['An atom', 'A nucleus', 'A proton', 'A quark']. *Why:* Each one is a part of the one before. The nucleus is in the atom, the proton is in the nucleus, and the quark is in the proton.
+12. (perspective) What is mass? Here are two people who thought about it.  
+   **Answer:** There's more than one good answer. Most of a proton's mass is energy, and that fits Einstein. Newton's idea still works well for a bag of rice or a stone.. *Why:* Look at where the 938 comes from. Only about 9 of it is the quarks.
+13. (odd) Which one doesn't belong with the others, and why? Electron, muon, tau, up quark.  
+   **Answer:** The up quark. The muon and the tau are heavy copies of the electron, and the up quark is a quark.. *Why:* The strong force holds quarks, and it doesn't act on the electron and its copies. (Another good reason counts too. The electron and the up quark last, and the muon and the tau don't.)
+14. (write) A friend says that particles are tiny hard balls. What would a physicist today say? Write two sentences.  
+   **Answer:** A particle is a small ripple in a field that fills all of space. All electrons are ripples in the same field, and that's why they're all exactly alike.. *Why:* A good answer has the field in it and the ripple. It's fine to add that nobody knows what a field is made of.
+15. (mcq) In 1964 Peter Higgs and others said that there's a field that fills all of space. What did they expect a ripple in it to be?  
+   Options: A force that you can switch off / A new kind of light / A new particle that people could look for  
+   **Answer:** A new particle that people could look for. *Why:* A ripple in a field is a particle. This one is the Higgs boson, and it was found in 2012.
 ### Masses, forces and machines (stretch) (stretch, 15 questions)
-1. (count) The three quarks of a neutron weigh about 12 and the neutron weighs about 940. About how many parts in 100 of the neutron's mass are the quarks' own?  
-   **Answer:** about 1. *Why:* 12 ÷ 940 is about 0.013, which is about 1 part in 100.
-2. (mcq) Which group of three quarks has a charge of minus 1?  
+1. (count) The three quarks of a neutron have about 12 MeV together, and the whole neutron has about 940. (MeV is a tiny unit of mass.) About how many parts in 100 are the quarks?  
+   **Answer:** about 1. *Why:* 12 divided by 940 is about 0.013. That's a little more than 1 part in 100.
+2. (mcq) Up is +2/3 and down is −1/3. Which group of three quarks has a charge of minus 1?  
    Options: Two down quarks and one up quark / Three down quarks / Three up quarks  
-   **Answer:** Three down quarks. *Why:* Three downs give minus one-third three times, which is minus 1. Two downs and an up give zero, and three ups give plus 2.
-3. (truefalse) Two up quarks and a down quark weigh almost the same as a proton.  
-   **Answer:** False. *Why:* False. They weigh about a hundredth of a proton. The rest is the energy inside.
-4. (sort) Sort each particle by whether it is matter or a force carrier.  
-   **Answer:** electron → Matter particle; photon → Force carrier; up quark → Matter particle; gluon → Force carrier; neutrino → Matter particle; W particle → Force carrier. *Why:* Matter particles build things, and carriers are passed between particles to make forces.
-5. (mcq) Two protons crash with enough energy to make a particle 133 times heavier than a proton. Where does the mass come from?  
-   Options: The protons' own mass added up / The magnets of the machine / The energy of motion of the protons  
-   **Answer:** The energy of motion of the protons. *Why:* Einstein's rule says that energy can become mass. The protons bring so much energy of motion that some of it turns into a heavy new particle.
-6. (write) Why can one crash in a detector not prove that a new particle exists?  
-   **Answer:** Ordinary crashes can give the same pieces by chance. Physicists need many millions of crashes to see a small excess at one mass, and a second team to agree.. *Why:* A strong answer says one event can be a fluke and that many events and a second team make a discovery.
+   **Answer:** Three down quarks. *Why:* Three downs are three minus thirds, and that's one whole minus. Two downs and an up come to zero, and three ups come to plus 2.
+3. (truefalse) Two up quarks and a down quark have nearly the same mass as the proton they're in.  
+   **Answer:** False. *Why:* It's false. They have only about a hundredth of it, and the rest is energy held inside the proton.
+4. (sort) Some particles are matter, and some carry a force from one thing to another. Sort these.  
+   **Answer:** electron → Matter particle; photon → Carries a force; up quark → Matter particle; gluon → Carries a force; neutrino → Matter particle; W particle → Carries a force. *Why:* Photons carry the electromagnetic force, gluons the strong force and W particles the weak force. The others are in the matter part of the table, though the neutrino builds nothing.
+5. (mcq) Two protons crash, and out comes a particle that's 133 times heavier than a proton. Where does all that mass come from?  
+   Options: From the mass of the two protons / From the magnets of the machine / From the energy the protons had because they were so fast  
+   **Answer:** From the energy the protons had because they were so fast. *Why:* Energy can turn into new particles with their own mass. The faster the protons, the more energy there is, and the heavier the particles can be.
+6. (write) A detector records what flies out of a crash. Why can't people say from one single crash that they've found a new particle?  
+   **Answer:** The same pieces can also come from ordinary crashes, just by chance. Only when you look at crores of crashes can you see whether one mass comes up more often than it should, and then a second team has to find it too.. *Why:* A good answer says that one crash can be chance, and that you have to count many.
 7. (fill) The Higgs boson is a ripple in the Higgs ____.  
-   **Answer:** ['field']. *Why:* A particle is a ripple of its field, and the Higgs boson is the ripple of the Higgs field.
-8. (draw) Draw a detector around a crash, with an inner layer that traces paths and an outer layer that measures energy.  
-   **Answer:** Circles drawn one inside another around a crash point, an inner layer marked 'paths of charged particles bent by a magnet' and an outer layer marked 'energy of each particle'.. *Why:* Inner layers trace paths as a magnet bends them, and outer layers measure how much energy each piece has.
-9. (perspective) Are particles or fields the basic things?  
-   **Answer:** Answers vary. A strong answer notes that the theory predicts well either way, so no experiment so far chooses between them.. *Why:* Both are held by serious physicists, and the theory works whichever view is taken.
-10. (match) Match each particle to a fact.  
-   **Answer:** Muon → A heavier copy of the electron that breaks up quickly; Neutrino → No charge, and passes through almost everything; Electron → Found in every atom; Top quark → The last quark found, and very heavy. *Why:* Each fact fits the particle named. The muon and the top quark are heavier copies of first-family particles.
-11. (mcq) Which is a gap in the Standard Model?  
-   Options: It has no particle that could be dark matter / It cannot predict the electron's charge / It has no force carrier for light  
-   **Answer:** It has no particle that could be dark matter. *Why:* Astronomers measure dark matter, and none of the 17 particles can be it. The photon, a carrier of light, is in the model.
-12. (write) Kanada and Democritus argued for tiny uncuttable pieces. Write one way their idea is like the quark story, and one way it is different.  
-   **Answer:** Like: both ask what the smallest pieces of matter are. Different: they argued from reasoning, without experiments, and their pieces were not quarks.. *Why:* A strong answer names the shared question and the different evidence.
-13. (truefalse) Bibha Chowdhuri and D. M. Bose recorded tracks on photographic plates of particles heavier than electrons and lighter than protons.  
-   **Answer:** True. *Why:* True. They left plates on mountains near Darjeeling and read the tracks under a microscope.
-14. (count) A detector sees 1 Higgs boson in every 1,000,000,000 crashes. About how many Higgs bosons are made in 5,000,000,000 crashes?  
-   **Answer:** 5. *Why:* 5,000,000,000 ÷ 1,000,000,000 = 5.
-15. (mcq) Why is the weak force weak?  
-   Options: Its carriers have no mass / Its carriers are very heavy, so it acts only over tiny distances / It only acts on light particles  
-   **Answer:** Its carriers are very heavy, so it acts only over tiny distances. *Why:* A W particle weighs as much as about 86 protons, so it can be passed only across a tiny distance.
+   **Answer:** ['field']. *Why:* Every particle is a ripple in its own field.
+8. (draw) Draw a detector around a crash. Show an inner layer that records paths, and an outer layer that stops the particles and measures their energy.  
+   **Answer:** Circles one inside the other, with the crash in the middle. Lines go out from the crash and are bent in the inner part. They end in the outer part.. *Why:* A magnet bends the paths of charged particles, and the inner layers show that. The outer layers measure the energy.
+9. (perspective) Is a field what's really there, or a particle?  
+   **Answer:** There's no finished answer. The theory gives the same numbers whichever way you think of it, so no experiment so far can choose between the two.. *Why:* Good physicists work in both ways.
+10. (match) Match each particle to what's true about it.  
+   **Answer:** Muon → A heavy copy of the electron that rains down from the sky; Neutrino → Has no charge and goes through nearly everything; Electron → Is in every atom; Top quark → The heaviest quark, a copy of the up quark. *Why:* The muon and the top quark are both heavier copies, and they break up quickly.
+11. (mcq) Which of these is something that the table of 17 particles can't explain?  
+   Options: What dark matter is / How magnets push each other / What light is made of  
+   **Answer:** What dark matter is. *Why:* Dark matter is something in the sky that pulls on stars and that nobody can see, and no particle in the table fits. Light is made of photons, which also carry the push between magnets, and they're in the table.
+12. (write) Long ago, Kanada in India and Democritus in Greece both taught that everything is made of tiny pieces that can't be cut. Write one way in which this is like the story of quarks, and one way in which it's different.  
+   **Answer:** Alike: they also asked what the smallest pieces of everything are. Different: they got there only by thinking, without experiments, and the pieces they meant weren't quarks.. *Why:* A good answer has the same question in it, and a different way of finding the answer.
+13. (truefalse) Bibha Chowdhuri and D. M. Bose left photographic plates on mountains. On them were tracks of particles heavier than electrons and lighter than protons.  
+   **Answer:** True. *Why:* It's true. A fast particle leaves a line of dark specks in such a plate. They read the lines under a microscope and worked out the mass.
+14. (count) About one crash in 1,000,000,000 makes a Higgs boson. How many Higgs bosons would you expect from 5,000,000,000 crashes?  
+   **Answer:** 5. *Why:* The second number is five times the first one.
+15. (mcq) The carriers of the weak force, W and Z, are very heavy, about as heavy as 90 protons. What does that do to the weak force?  
+   Options: It pulls harder than all the others / It reaches only a tiny distance, so it acts very rarely / It acts only on heavy things  
+   **Answer:** It reaches only a tiny distance, so it acts very rarely. *Why:* Something so heavy can be passed only over a very tiny distance. So two particles have to come extremely close before the weak force can do anything, and that's why it's called weak.
 ### Reading traces and weighing arguments (challenge) (challenge, 15 questions)
-1. (mcq) A friend says: 'The Higgs field gives me my weight.' What is missing?  
-   Options: The Higgs field gives only the quarks' small masses, and most weight is energy inside protons / Nothing, because the friend is right / The Higgs field gives weight only to the Earth  
-   **Answer:** The Higgs field gives only the quarks' small masses, and most weight is energy inside protons. *Why:* Most of your weight comes from energy inside protons and neutrons. The Higgs field gives quarks and electrons their own small masses.
-2. (truefalse) In 2011 a report that neutrinos travel faster than light was confirmed.  
-   **Answer:** False. *Why:* False. Careful checking found a loose cable. Strong odds and a second experiment guard against such errors.
-3. (write) Explain why a discovery in physics is trusted only when a second team agrees.  
-   **Answer:** One team can make a mistake, such as a loose cable. A second team with different equipment that finds the same thing is much less likely to share the mistake.. *Why:* A strong answer names the risk of an error and says what a second team adds.
-4. (perspective) Should CERN build a collider 90 kilometres round?  
-   **Answer:** Answers vary. A strong answer weighs a possible discovery against cost and says what extra information would help.. *Why:* Both views are held by serious physicists, and the machine has not been approved.
-5. (mcq) Which is a fair thing to say about Kanada's paramanu and quarks?  
-   Options: Kanada discovered quarks / Kanada asked the same kind of question, but he did not predict quarks / Kanada's paramanu are the same as quarks  
-   **Answer:** Kanada asked the same kind of question, but he did not predict quarks. *Why:* The old thinkers asked about the smallest pieces and argued from reasoning. Their pieces were not the quarks of the Standard Model.
-6. (write) Andrew Pickering says the table of particles was partly shaped by the choices of physicists. Give one point for and one against.  
-   **Answer:** For: experiments are designed with a theory in mind, and some data are set aside as noise. Against: the model predicted the top quark and the Higgs boson, and they were found at the predicted masses.. *Why:* A strong answer gives one reason on each side.
-7. (count) A child weighs 30 kilograms. About 1 part in 100 is the mass of quarks and electrons themselves. About how many grams is that?  
-   **Answer:** 300. *Why:* 1 part in 100 of 30 kilograms is 0.3 kilograms, which is 300 grams.
-8. (fill) The weak force is weak because its carriers, the W and Z, are very ____.  
-   **Answer:** ['heavy']. *Why:* A W particle weighs about as much as 86 protons, and heavy carriers can reach only a tiny distance.
-9. (odd) Which is the odd one out, and why? Photon, gluon, W particle, electron.  
-   **Answer:** The electron. The other three carry forces, and the electron is a matter particle.. *Why:* Photons carry the electromagnetic force, gluons the strong force and W particles the weak force.
-10. (match) Match each person or group to their part in the Higgs story.  
-   **Answer:** Peter Higgs → One of six who worked out the field in 1964; Fabiola Gianotti → Led ATLAS when it announced the discovery; Indian groups → Helped build and study the CMS detector; RRCAT Indore → Supplied magnet parts and precise supports. *Why:* Thousands of people took part. Each did a different part of the work.
-11. (draw) Draw what happens in a crash of two protons: two beams in, a burst of new particles out.  
-   **Answer:** Two arrows meeting at a point from opposite sides, and many lines spraying out from the point in all directions.. *Why:* Energy of motion becomes new particles, and the detector records the pieces.
-12. (mcq) Why can a lone quark never be pulled free?  
-   Options: Quarks are too small to hold / Quarks repel each other / The pull between quarks does not fade, so the energy makes a new quark and its twin first  
-   **Answer:** The pull between quarks does not fade, so the energy makes a new quark and its twin first. *Why:* As you pull, the energy you put in grows until it turns into a new pair of particles. You get two complete particles and no lone quark.
-13. (write) Write one question about the particle zoo that nobody can answer yet, and how someone might start to find out.  
-   **Answer:** Questions such as why there are three families, what dark matter is, or what a field is made of. A start could be a bigger collider, an underground detector or a better theory.. *Why:* A strong answer asks a real open question and names a way to begin.
-14. (truefalse) Muons reach the ground only because time runs slowly for things that move near the speed of light.  
-   **Answer:** True. *Why:* True. A muon lasts a very short time, and the slowing of its time lets it reach the ground from high in the air.
-15. (mcq) Physicists disagree on whether the maths describes fields, particles, or something else. What follows?  
-   Options: The theory predicts well without settling the question / The theory is wrong / Nothing can be calculated  
-   **Answer:** The theory predicts well without settling the question. *Why:* Calculations work whichever view is taken. What the maths describes is an open question.
+1. (mcq) A friend says, 'I have my weight from the Higgs field.' What would you tell them?  
+   Options: Only a tiny part. Most of it is energy inside your protons and neutrons / That's right, all of it / No, the Higgs field only makes the Earth heavy  
+   **Answer:** Only a tiny part. Most of it is energy inside your protons and neutrons. *Why:* The Higgs field gives quarks and electrons their own small masses, which come to about one part in a hundred of you.
+2. (truefalse) In 2011 a team measured neutrinos that seemed to be faster than light. Later it was found that they really are.  
+   **Answer:** False. *Why:* It's false. One cable hadn't been plugged in properly. When it was put right, the neutrinos weren't faster than light.
+3. (write) Why do physicists trust a discovery only when a second team has found the same?  
+   **Answer:** One team can make a mistake, like a cable that isn't plugged in properly. It's very unlikely that another team with other machines makes the same mistake.. *Why:* A good answer says what can go wrong, and how the second team helps.
+4. (perspective) A collider is a ring where particles are crashed together. Should CERN build one that's 90 kilometres round?  
+   **Answer:** There's no single right answer. A good one thinks about what might be found and what it costs, and says what else you'd need to know.. *Why:* Serious physicists are on both sides of this.
+5. (mcq) Kanada taught long ago that everything is made of tiny pieces called paramanu, which can't be cut. What's a fair thing to say about this?  
+   Options: Kanada discovered quarks / He asked the same question as physicists today, but he didn't know about quarks / Paramanu is the old word for quark  
+   **Answer:** He asked the same question as physicists today, but he didn't know about quarks. *Why:* He got there by thinking and not by experiments. His pieces were of earth, water, fire and air, and they weren't quarks.
+6. (write) Andrew Pickering says that the table of particles came out as it did partly because of choices people made, such as which machines to build. Write one reason for this and one against.  
+   **Answer:** For: people plan experiments with a theory in mind, and they may put aside what doesn't fit. Against: the theory said there should be a top quark and a Higgs boson, and then both were really found.. *Why:* A good answer has a reason on each side, and not only the one you like better.
+7. (count) A child weighs 30 kilograms. The quarks and electrons themselves are about 1 part in 100 of that. How many grams is it?  
+   **Answer:** 300. *Why:* 30 kilograms is 30,000 grams, and one part in a hundred of that is 300 grams.
+8. (fill) Two particles must come extremely close before the weak force can act. That's because its carriers, the W and Z, are very ____.  
+   **Answer:** ['heavy']. *Why:* One W is as heavy as about 86 protons, and something so heavy can be passed only over a tiny distance.
+9. (odd) Which one doesn't belong with the others, and why? Photon, gluon, W particle, electron.  
+   **Answer:** The electron. The other three carry forces, and the electron is a particle of matter.. *Why:* The photon carries the electromagnetic force, the gluon the strong force and the W the weak force.
+10. (match) Many people had a part in the story of the Higgs boson. Use what you've read, and match them.  
+   **Answer:** Peter Higgs → One of six people who had the idea of the field in 1964; Fabiola Gianotti → Led the team ATLAS when the discovery was announced; Groups from Mumbai, Delhi and Chandigarh → Helped to build the detector CMS and to study what it recorded; A centre in Indore → Sent magnets and supports for the big ring. *Why:* Thousands of people worked on it, and each did a different part.
+11. (draw) Draw two fast protons that crash, and what comes out.  
+   **Answer:** Two arrows that come from opposite sides and meet in one point. From that point many lines go out in all directions.. *Why:* The energy of the two fast protons turns into new particles, and they fly out in all directions.
+12. (mcq) Why can nobody pull one quark out of a proton?  
+   Options: Quarks are too small to get hold of / Quarks push each other away / The pull doesn't get weaker, and the energy you put in turns into new quarks  
+   **Answer:** The pull doesn't get weaker, and the energy you put in turns into new quarks. *Why:* As you pull, more and more energy piles up. Before the quark is free, that energy becomes a new quark and its opposite twin. So in the end you have two complete particles again.
+13. (write) Write one question about particles that nobody can answer yet, and how somebody might begin to look for the answer.  
+   **Answer:** For example: why there are three families, what dark matter is, or what a field is made of. People might build a bigger collider, put a detector deep underground, or work on a better theory.. *Why:* A good answer has a question that's really open, and a first step.
+14. (truefalse) A muon breaks up so soon that it could go only about 600 metres, if its time ran like ours. Still, muons reach the ground from 15 kilometres up, because time runs slowly for things that are nearly as fast as light.  
+   **Answer:** True. *Why:* It's true. On our watch the muon lasts twenty or thirty times as long, and that's enough to get here.
+15. (mcq) Some physicists think that fields are what's really there, some think of particles, and some say that it's something we have no word for. What does that mean for the theory?  
+   Options: It still gives the right numbers, whichever of them is right / It must be wrong / Nobody can calculate anything with it  
+   **Answer:** It still gives the right numbers, whichever of them is right. *Why:* The sums come out the same whichever way you think about it. What's behind them is still an open question.
 
 ## Videos
-- **Your Mass is NOT From the Higgs Boson** (Veritasium, 7 min) id `Ztc6QPNUqls`: Explains that the Higgs field gives quarks and electrons their own small masses, not most of our weight. *Check:* 
-- **How does the Large Hadron Collider Work? | Colossal Machines | National Geographic UK** (National Geographic UK, 2 min) id `euaPmKtjfR8`: A short look at the big ring and magnets at CERN where particles are sent around and collided. *Check:* 
-- **Why Protons Are Still Such a Mystery to Scientists** (SciShow, 6 min) id `nFoDOSzBM2I`: A SciShow look at the proton and the quarks and gluons inside it, and why it is still puzzling. *Check:* 
+- **Your Mass is NOT From the Higgs Boson** (Veritasium, 7 min) id `Ztc6QPNUqls`: Shows that the Higgs field gives quarks and electrons their own small mass, and that most of our weight comes from somewhere else. *Check:* 
+- **How does the Large Hadron Collider Work? | Colossal Machines | National Geographic UK** (National Geographic UK, 2 min) id `euaPmKtjfR8`: A short look at the big ring and its magnets at CERN. *Check:* 
+- **Why Protons Are Still Such a Mystery to Scientists** (SciShow, 6 min) id `nFoDOSzBM2I`: What's inside a proton, and what people still find puzzling about it. *Check:* 
 
 ## Quiz
-1. (mcq) Which three kinds of particle build everything you can touch?  
+1. (mcq) Which three kinds of particle is everything you can touch built from?  
    Options: Muons, neutrinos and electrons / Photons, gluons and neutrinos / Up quarks, down quarks and electrons  
-   **Answer:** Up quarks, down quarks and electrons. *Why:* Every material thing is built from up quarks, down quarks and electrons. Muons and neutrinos pass through us and build nothing, and photons and gluons carry forces.
-2. (mcq) Which quarks does a neutron hold?  
+   **Answer:** Up quarks, down quarks and electrons. *Why:* Up and down quarks make protons and neutrons, and with electrons you have atoms. Muons and neutrinos only go through us, and photons and gluons carry forces.
+2. (mcq) Which quarks are in a neutron?  
    Options: One up quark and two down quarks / Two up quarks and one down quark / Three up quarks  
-   **Answer:** One up quark and two down quarks. *Why:* A neutron has no charge, and one up and two down quarks give two-thirds minus one-third minus one-third, which is zero. Two ups and a down make the proton.
-3. (mcq) Which group of quarks has a whole-number charge?  
-   Options: One up quark and one down quark / Two up quarks and a down quark / Two up quarks and two down quarks  
-   **Answer:** Two up quarks and a down quark. *Why:* Add the thirds. Two ups and a down give plus 1. One up and one down give plus one-third, and two ups and two downs give plus two-thirds, so neither is a whole number.
-4. (mcq) A group has charges of plus two-thirds, minus one-third and minus one-third. What is the total?  
-   Options: Zero / Plus 1 / Minus two-thirds  
-   **Answer:** Zero. *Why:* Two-thirds take away two-thirds leaves zero. If you chose plus 1, you added the second and third charges with the wrong sign.
+   **Answer:** One up quark and two down quarks. *Why:* One up brings two plus thirds, and two downs bring two minus thirds, so they cancel. A neutron has no charge. Two ups and a down make a proton.
+3. (mcq) Which of these groups has a charge that's a whole number?  
+   Options: One up quark and one down quark / Two up quarks and one down quark / Two up quarks and two down quarks  
+   **Answer:** Two up quarks and one down quark. *Why:* Two ups have four plus thirds and a down has one minus third, so three thirds are left, and that's plus 1. The first group has one third left and the last one has two.
+4. (mcq) A group has one quark with +2/3 and two quarks with −1/3 each. What's the charge altogether?  
+   Options: Zero / Plus 1 / Minus 2/3  
+   **Answer:** Zero. *Why:* The two minus thirds cancel the two plus thirds, and nothing is left. If you got plus 1, you may have missed that the last two are minus.
 5. (mcq) Where does most of a proton's mass come from?  
-   Options: The quarks' own masses added together / The electrons around it / The energy of the moving quarks and the gluon force  
-   **Answer:** The energy of the moving quarks and the gluon force. *Why:* The quarks' own masses come to about a hundredth of the proton. The energy held in the motion and the force between them makes up nearly all the rest. Electrons are outside the proton.
-6. (mcq) When you stand on a weighing scale, what does most of the number come from?  
-   Options: The Higgs field giving you weight / Energy inside protons and neutrons / The air pressing on you  
-   **Answer:** Energy inside protons and neutrons. *Why:* Nearly all of your weight is the energy inside protons and neutrons. The Higgs field gives quarks and electrons only their own small masses.
-7. (mcq) Why do we not notice muons and neutrinos passing through our bodies?  
-   Options: They very rarely bump into the atoms of our bodies / They are too big to feel / They are stopped by our skin  
-   **Answer:** They very rarely bump into the atoms of our bodies. *Why:* These particles pass straight through almost everything. They are not big, and they are not stopped by skin.
-8. (mcq) A muon should break up before it reaches the ground, yet muons reach the ground. Why?  
-   Options: Muons never break up / Moving near light speed makes its time run slowly / Muons are made on the ground  
-   **Answer:** Moving near light speed makes its time run slowly. *Why:* For anything moving near the speed of light, time runs slowly, so the muon lasts longer as seen from the ground. Muons do break up, and they are made high in the air.
-9. (mcq) Which particle carries the electromagnetic force?  
+   Options: From the masses of its three quarks / From the electrons around it / From energy held inside it  
+   **Answer:** From energy held inside it. *Why:* The three quarks are only about 9 of the 938. The rest is the energy of the quarks rushing about and of the gluons. Electrons aren't inside a proton at all.
+6. (mcq) You stand on a weighing scale. What is most of the number that it shows?  
+   Options: Mass that the Higgs field gives you / Energy inside your protons and neutrons / Air that presses on you  
+   **Answer:** Energy inside your protons and neutrons. *Why:* Nearly all your weight is energy inside protons and neutrons. The Higgs field gives quarks and electrons only their own masses, and those are about one part in a hundred.
+7. (mcq) Why don't we notice the muons and neutrinos that go through us?  
+   Options: They do almost nothing to our atoms on the way / They're too big to feel / They stop at our skin  
+   **Answer:** They do almost nothing to our atoms on the way. *Why:* A neutrino hardly ever hits anything, and a muon gives only tiny pushes to a few electrons. They're very small, and they don't stop at the skin.
+8. (mcq) Muons last only long enough to go about 600 metres. But they reach us from 15 kilometres up. How?  
+   Options: They never really break up / Their time runs slowly because they're so fast / They're made close to the ground  
+   **Answer:** Their time runs slowly because they're so fast. *Why:* For something that moves at nearly the speed of light, time runs slowly. On our watch the muon lasts much longer, so there's time to reach the ground.
+9. (mcq) Which particle carries the electromagnetic force, the one between charges?  
    Options: The photon / The gluon / The W particle  
-   **Answer:** The photon. *Why:* The photon is the packet of light and it carries the electromagnetic force. The gluon carries the strong force and the W particle carries the weak force.
-10. (mcq) Which force can turn a down quark into an up quark, and is why the Sun shines?  
+   **Answer:** The photon. *Why:* The photon, which light is made of too. The gluon carries the strong force, and the W carries the weak force.
+10. (mcq) The Sun can shine only because some protons turn into neutrons. Which force does that?  
    Options: The strong force / Gravity / The weak force  
-   **Answer:** The weak force. *Why:* The weak force changes one kind of particle into another. The strong force holds quarks together, and gravity is not part of the table of particles.
+   **Answer:** The weak force. *Why:* Only the weak force can turn one kind of particle into another. The strong force holds quarks together, and gravity only pulls.
 11. (mcq) What does the Higgs field do?  
-   Options: It gives you most of your weight / It gives particles that feel it a mass of their own / It makes particles move faster  
-   **Answer:** It gives particles that feel it a mass of their own. *Why:* Particles that feel the field have mass of their own, and the photon, which does not, has none. Most of your weight is energy inside protons and neutrons.
-12. (mcq) Why does a detector at a collider record the pieces and not the Higgs boson itself?  
-   Options: The Higgs boson is too big to fit / Detectors can only see light / The Higgs boson breaks up almost at once  
-   **Answer:** The Higgs boson breaks up almost at once. *Why:* A Higgs boson lasts far too briefly to be seen. Physicists work out its mass from the pieces that fly out.
-13. (mcq) Why do physicists need higher energies to see smaller things?  
-   Options: A faster particle has a shorter wavelength, and waves show only details larger than themselves / Small things are always heavier / Higher energy makes things bigger  
-   **Answer:** A faster particle has a shorter wavelength, and waves show only details larger than themselves. *Why:* A wave cannot show details much smaller than its own wavelength. Faster particles have shorter wavelengths, so they show finer detail.
-14. (mcq) If an electron is a ripple in a field, what follows for two electrons?  
-   Options: They are two different fields / They are exactly alike, as ripples of the same field / One of them is a copy of the other  
-   **Answer:** They are exactly alike, as ripples of the same field. *Why:* All electrons are ripples of one electron field, which is why every electron is exactly alike.
-15. (mcq) Which of these is NOT a gap in the Standard Model?  
-   Options: What dark matter is / Why there are three families / The existence of the Higgs boson  
-   **Answer:** The existence of the Higgs boson. *Why:* The Higgs boson was found in 2012. The model has no particle for dark matter and gives no reason for three families.
+   Options: It gives you most of your weight / It gives some particles a mass of their own / It slows particles down till they stop  
+   **Answer:** It gives some particles a mass of their own. *Why:* Quarks, electrons and the W and Z get their own mass from it. Most of your weight is energy inside protons, and the field doesn't slow anything down the way honey does.
+12. (mcq) Why do people look for the pieces of a Higgs boson and not for the Higgs boson itself?  
+   Options: The Higgs boson is too big for the detector / A detector can see only light / The Higgs boson breaks up almost at once  
+   **Answer:** The Higgs boson breaks up almost at once. *Why:* It's gone before it has moved as far as the width of an atom. The pieces last longer, and from them people work out how heavy it was.
+13. (mcq) Why do people need more energy to see smaller things?  
+   Options: Faster particles have a shorter wavelength / Small things are always heavier / Energy makes small things grow  
+   **Answer:** Faster particles have a shorter wavelength. *Why:* A wave can't show anything much smaller than its own wavelength. With more energy the particles are faster and their wavelength is shorter, so they can show smaller things.
+14. (mcq) Why is every electron exactly like every other electron?  
+   Options: They're all made in the same place / They're all ripples in the same field / They're all copies of the first one  
+   **Answer:** They're all ripples in the same field. *Why:* There's one electron field everywhere, and each electron is one small ripple in it. That's why an electron here and one in a far star are the same.
+15. (mcq) Which of these can the table of 17 particles explain?  
+   Options: What dark matter is / Why matter was left over / How the photon carries a force  
+   **Answer:** How the photon carries a force. *Why:* The photon is in the table, as the carrier of the electromagnetic force. No particle in the table could be dark matter, and the table can't say why there's any matter left.
 
 ## Applications
-- An electron microscope uses fast electrons, whose waves are far shorter than light, to show things such as a virus. A college or science museum in a large city may have one on show. A photograph of a virus taken this way shows a size no light microscope can reach.
-- Hospital scanners, such as the PET scanner, use ways of catching single particles that were first worked out in physics laboratories. A scan in a city hospital rests on the same kind of detector idea as the layers at CERN.
-- Cancer centres in several countries, including India, use proton beams to treat certain tumours. The beams come from machines that grew out of physics laboratories. Ask a doctor, or look at a hospital's website, to find the nearest such centre.
-- Carbon dating of old wood and bone works because the weak force slowly turns carbon-14 into nitrogen. A museum label that says an object is 2,000 years old may rest on this, so ask how the age was found.
-- The Sun shines because the weak force turns protons into neutrons in the first stage of its fuel-burning. Every sunny day on a terrace in Chennai or Delhi is a use of the weak force.
-- Indian groups helped to build and study the CMS detector at CERN. They include the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University and Delhi University. The Raja Ramanna Centre for Advanced Technology in Indore supplied parts for the collider's magnets and precise supports.
-- Neutrinos made by cosmic rays in the air were detected 2.3 kilometres down in the Kolar Gold Fields of Karnataka in 1965. The rock above the detector shielded it from other particles.
-- Supercomputers can calculate the mass of a proton from the theory of the strong force alone. In 2008 a team came within a few parts in 100 of the measured value, which shows the theory works.
+- An electron microscope uses fast electrons in place of light. Their waves are much shorter, so it can show a virus, which no ordinary microscope can. Some colleges and science museums have one, and if yours does, ask if you may look.
+- When somebody in a hospital has a PET scan, a ring of detectors around the patient catches single photons, one by one. Detectors like these were first built by people who study particles.
+- Some hospitals, in India too, treat certain cancers with a beam of fast protons. The protons come from a machine that was first invented to study what's inside atoms.
+- How do people know that an old piece of wood is 2,000 years old? Often by carbon dating. There's a little of a special carbon in all living beings, and after they die the weak force slowly turns it into nitrogen. The less of it is left, the older the wood.
+- The Sun shines because the weak force turns some of the protons there into neutrons. Whenever clothes dry on a terrace in Chennai or Delhi, that has something to do with the weak force.
+- Parts of the CMS detector at CERN were built with groups from the Tata Institute of Fundamental Research, the Bhabha Atomic Research Centre, Panjab University and Delhi University. A centre in Indore sent magnets for the big ring.
+- Neutrinos go through rock and other particles don't, so people look for neutrinos deep underground. In 1965 it was done 2.3 kilometres down in the Kolar Gold Fields of Karnataka.
+- How do you test a theory of something you can't see? In 2008 people let big computers work out the mass of a proton from the rules of the strong force. The answer was only a few parts in 100 away from the measured one.
 
 ## Spotted around us
-- Look at a steel tumbler, a grain of rice and your own thumb. Notice that all three are built from the same three kinds of particle: up quarks, down quarks and electrons.
-- Stand on a weighing scale at a kirana shop or at home. Notice that nearly all the number comes from energy moving inside protons and neutrons, and only about a hundredth from the quarks' own masses.
-- On a sunny day, hold up your palm to the sky, and never look at the Sun. Notice that muons pass through it every second without a sound, and neutrinos from the Sun pass through in far greater numbers.
-- Rub a plastic comb on dry hair and pick up bits of paper. Notice that this pull comes from electric charge, the property the quarks carry as fractions.
-- Flick a skipping rope or a dupatta held tight. Notice the single ripple that runs along it and the way two ripples pass through each other, like particles in a field.
-- Look at the web address in your browser. Notice that the web began at CERN, among the same physicists who found the Higgs boson.
+- Look at a steel tumbler, a grain of rice and your own thumb. They're so different, and all three are built from up quarks, down quarks and electrons.
+- Stand on a weighing scale, at home or at a shop. Nearly all of the number it shows is energy inside your protons and neutrons, and only about one part in a hundred is the quarks and electrons themselves.
+- Hold out your hand with the palm up, and count slowly to ten. About ten or more muons have just gone through it. (If you're outside, don't look at the Sun while you do this.)
+- Rub a plastic comb on dry hair and hold it close to some tiny bits of paper. What pulls them up is electric charge, and your quarks have it too, in thirds.
+- Hold a dupatta or a rope fairly tight with somebody and flick one end. A ripple runs along it, and it isn't a separate thing, it's the rope moving. Physicists think of particles in a similar way.
+- Look at a web address in a browser, which often starts with www. Those letters stand for World Wide Web, and it was invented at CERN, where people found the Higgs boson.
 
 ## Open questions
-- **Why are there three families of matter particles?** The first family alone can build every atom. The Standard Model records three families and gives no reason for the number.
-- **Why do the particles have the masses they have?** The Higgs field explains how a particle can have mass. It does not explain why the top quark is more than 3 lakh times heavier than the electron. The values are measured and put into the theory by hand.
-- **What are the masses of the neutrinos, and how do they get them?** Experiments show the masses are not zero and give only the gaps between them. The Standard Model as first written gave neutrinos no mass at all.
-- **What is dark matter?** Astronomers measure its pull on stars and galaxies. No particle of it has been caught in decades of searching, and none of the 17 known particles fits.
-- **Are quarks and electrons made of anything smaller?** They show no inner parts down to about 10⁻¹⁹ metres. Smaller sizes are beyond present machines.
-- **What is a field?** The equations say how fields behave with great accuracy. They do not say what a field is made of, or why there are these fields and not others.
-- **Is the Higgs boson the only particle of its kind?** Many theories beyond the Standard Model have several Higgs-like particles. Only one has been found so far.
+- **Why are there three families of matter particles?** With the first family alone you can build every atom. We've measured that there are three, and no theory that has been tested says why.
+- **Why do the particles have just these masses?** The Higgs field tells us how a particle can have mass. It doesn't tell us why the top quark has more than 3 lakh times as much as the electron. People measured these numbers and put them into the theory.
+- **How heavy are neutrinos, and where do they get their mass from?** Experiments show that they do have mass, and how much the three kinds differ. How heavy each one is, nobody has been able to measure yet.
+- **What is dark matter?** We can measure how it pulls on stars and galaxies. People have been looking for a particle of it for decades and haven't caught one, and none of the 17 fits.
+- **Is there something smaller inside quarks and electrons?** So far nobody has seen any parts, down to sizes about ten thousand times smaller than a proton. We have no machine that can look closer.
+- **What is a field?** The equations say very exactly what fields do. They don't say what a field is made of, or why there are these fields and no others.
+- **Is there only one kind of Higgs boson?** Many theories have several of them. Only one has been found so far.
 
 ## Questions to ask kids
-- If a proton's quarks weigh so little, where is the rest of its weight, and what does that say about the word 'solid'?
-- Nobody has ever seen a quark alone. Why do you think physicists are sure quarks are real?
-- A leopard is known by pugmarks, and a particle by its tracks. What do you know only by its traces?
-- If all electrons are ripples of one field, is there one electron or many?
-- Why do you think nature made two heavier copies of every matter particle?
-- Bibha Chowdhuri found tracks first but the prize went to someone else. What would be fair?
-- Is it right to spend a very large amount of money on a machine that might find nothing new?
-- If Kanada, a Buddhist thinker and a physicist were in one room, what would each ask the others?
+- If a proton's quarks weigh so little, what is the rest of its weight? And what does 'solid' mean then?
+- Nobody has ever seen a quark alone. Would you still say they're real? Why?
+- A leopard is known by the pugmarks and a particle by its track. What do you know only by its traces?
+- If all electrons are ripples in one field, is there one electron or are there many?
+- Why do you think there are two heavier copies of every matter particle?
+- Bibha Chowdhuri and her teacher were the first to try the method, and the prize went to somebody else. What would be fair?
+- Would you spend a very large amount of money on a machine that may find nothing new?
+- If Kanada, a Buddhist thinker and a physicist sat in one room, what would they ask each other?
 
 ## Jokes
-- Why do quarks never walk alone? *They need two friends to make a proton.*
-- Why did the neutrino go through the wall? *It never even noticed there was a wall.*
-- Why did the physicist leave photographic plates on a mountain in the Himalayas? *To catch the particles that came down for a visit.*
-- Why was the quark so shy? *Nobody has ever found one alone.*
-- Why did the gluon always get the job? *It was great at keeping a team together.*
-- A neutron walks into a tea shop and asks, 'How much for a chai?' *The shopkeeper says, 'For you, no charge.'*
-- Why did one physicist say that the finder of a new particle should be fined? *There were already too many animals in the zoo.*
-- Why do muons make poor friends? *They break up in a few millionths of a second.*
+- Why do quarks never go out alone? *They can't. They're glued to their friends.*
+- Why did the neutrino go through the wall? *What wall?*
+- What did the detector say to the Higgs boson? *You again? You left before I could say hello!*
+- How many quarks does it take to change a bulb? *Three. And nobody can get one of them to come alone.*
+- Why is the gluon always invited to parties? *Because everyone sticks around.*
+- A neutron goes into a tea shop and asks, 'How much for a chai?' *'For you, no charge.'*
+- An atom says, 'Help, I've lost an electron!' The other one asks, 'Are you sure?' *'Yes, I'm positive!'*
+- Why should you never make plans with a muon? *In two millionths of a second they break up with you.*
 
 ## Connected maths
-- A proton has two up quarks of charge plus two-thirds and one down quark of charge minus one-third. Add the charges. Then add the charges of one up quark and two down quarks, and say which particle that is. **Proton plus 1. One up and two downs give zero, a neutron.**. 2/3 + 2/3 − 1/3 = 3/3 = 1. 2/3 − 1/3 − 1/3 = 0/3 = 0. (queues `math.fractions.operations.L5`)
-- The three quarks of a proton weigh about 9 and the proton weighs about 938. About what percentage of the proton's mass is the quarks' own mass? **About 1 per cent.**. 9 ÷ 938 is about 0.0096, which is about 1 per cent. (queues `math.fractions.decimals-and-percentages.L5`)
-- If each square centimetre gets about one muon a minute, how many muons pass through a palm of 70 square centimetres in a day? **About 100,000.**. 70 × 60 × 24 = 100,800 muons in a day. (queues `math.time.duration.L5`)
-- A collider makes up to a billion crashes a second, and about one in a billion makes a Higgs boson. About how many Higgs bosons could that give each second at most? **About 1 a second.**. 1,000,000,000 ÷ 1,000,000,000 = 1. (queues `math.number-sense.big-numbers.L5`)
-- The Large Hadron Collider can show details down to 10⁻¹⁹ metres. A proton is about 10⁻¹⁵ metres across. How many times smaller than a proton is 10⁻¹⁹ metres? **10,000 times smaller.**. 10⁻¹⁵ ÷ 10⁻¹⁹ = 10⁴ = 10,000. (queues `math.number-sense.powers-and-roots.L5`)
+- A proton has two up quarks with +2/3 each and one down quark with −1/3. Add the charges. Then do the same for one up quark and two down quarks. Which particle is that? **The proton has plus 1. The other one has zero, and it's a neutron.**. 2/3 + 2/3 is 4/3, and take away 1/3 and you have 3/3, which is 1. For the other, 2/3 − 1/3 − 1/3 leaves nothing. (queues `math.fractions.operations.L5`)
+- The three quarks of a proton have about 9 MeV together, and the whole proton has about 938 MeV. About what percentage is that? **About 1 per cent.**. Divide 9 by 938 and you get about 0.0096. Times 100, that's 0.96, so about 1 per cent. (queues `math.fractions.decimals-and-percentages.L5`)
+- About one muon goes through each square centimetre every minute. How many go through a hand of 70 square centimetres in a day? **About 1,00,000.**. In one minute it's 70. In an hour it's 70 × 60 = 4,200, and in a day 4,200 × 24 = 1,00,800. (queues `math.time.duration.L5`)
+- In a collider there can be a hundred crore crashes in one second, and about one in a hundred crore makes a Higgs boson. About how many Higgs bosons is that in a second, and in an hour? **About 1 in a second, and about 3,600 in an hour.**. A hundred crore divided by a hundred crore is 1. An hour has 60 × 60 = 3,600 seconds. (queues `math.number-sense.big-numbers.L5`)
+- A proton is about 10⁻¹⁵ metres wide. The Large Hadron Collider can show things as small as 10⁻¹⁹ metres. How many times smaller is that? **10,000 times smaller.**. 10⁻¹⁵ means one metre divided by ten, 15 times. For 10⁻¹⁹ you divide by ten 4 more times, and 10 × 10 × 10 × 10 is 10,000. (queues `math.number-sense.powers-and-roots.L5`)
 
 ## Song
 Why the Very Small Is Strange (sci.the-very-small.L5): Topic-level song
@@ -716,19 +933,19 @@ Why the Very Small Is Strange (sci.the-very-small.L5): Topic-level song
 ## Links
 
 ## Things to buy
-- [Printing: 4 to 5 pages of the game cards and worksheets]() (printing): For the 36 cards of the race game, the recipe card and the worksheets. About ₹2 to ₹5 a page at a print shop. Used in g1, ws-core, ws-stretch, ws-challenge. Copy the cards by hand onto 36 slips of paper.
-- [A packet of plain paper slips or index cards](https://www.amazon.in/s?k=index+cards+plain+100) (material): For the quark cards and the game. About ₹40 to ₹80. Used in e1, g1. Tear a used sheet of paper into slips.
-- [A squared notebook with 1 centimetre squares](https://www.amazon.in/s?k=graph+notebook+1+cm) (material): For tracing the palm in the muon activity. About ₹30 to ₹60. Used in a2. Draw 1 centimetre squares on plain paper with a ruler.
-- [Chart paper, 2 sheets](https://www.amazon.in/s?k=chart+paper+white) (material): For the poster of 17 particles. About ₹10 to ₹20 a sheet at a stationery shop. Used in p1. Join four sheets of plain paper with tape.
-- [A kitchen scale, optional](https://www.amazon.in/s?k=kitchen+weighing+scale) (tool): To weigh the packet and the rice in the packet activity. About ₹300 to ₹600. Used in a1. Skip the scale and compare by holding the packet and the bowl, or ask a grocer to weigh them.
+- [Printing: 4 to 5 pages with the game cards and worksheets]() (printing): For the 36 cards of the race game, the recipe card and the worksheets. It's about ₹2 to ₹5 a page at a print shop. Used in g1, ws-core, ws-stretch, ws-challenge. Write the cards by hand on 36 slips of paper.
+- [A packet of plain paper slips or index cards](https://www.amazon.in/s?k=index+cards+plain+100) (material): For the quark cards and the game. About ₹40 to ₹80. Used in e1, g1. Cut up a sheet of paper that's been used on one side.
+- [A notebook with squares of 1 centimetre](https://www.amazon.in/s?k=graph+notebook+1+cm) (material): For tracing your hand in the muon activity. About ₹30 to ₹60. Used in a2. Draw squares of 1 centimetre on plain paper with a ruler.
+- [Chart paper, 2 sheets](https://www.amazon.in/s?k=chart+paper+white) (material): For the poster of the 17 particles. About ₹10 to ₹20 a sheet at a stationery shop. Used in p1. Join four sheets of plain paper with tape.
+- [A kitchen scale, only if you want one](https://www.amazon.in/s?k=kitchen+weighing+scale) (tool): To weigh the packet and the two spoons of rice. About ₹300 to ₹600. Used in a1. You don't need it. Holding the packet and the bowl is enough, or ask at a grocery shop if they'll weigh them for you.
 
 ## Warm-up
-- Which three kinds of particle make up everything you can touch? → Up quarks, down quarks and electrons.
-- What do the charges of an up, an up and a down quark add up to? → Plus 1. That is the proton.
-- About how much of a proton's mass is its three quarks' own mass? → About a hundredth.
-- What carries the strong force between quarks? → Gluons.
-- What is a particle in the modern picture? → A small ripple in a field that fills space.
-- Name one thing the Standard Model leaves out. → Gravity, dark matter, the masses of neutrinos, or why matter is left over.
+- Which three kinds of particle is everything you can touch built from? → Up quarks, down quarks and electrons.
+- Two up quarks and a down quark: what charge do they have together? → Plus 1, and that's a proton.
+- How much of a proton's mass is the mass of its three quarks? → About one part in a hundred. The rest is energy.
+- What holds the quarks together? → The strong force, and gluons carry it.
+- What do physicists today say a particle is? → A small ripple in a field that fills all of space.
+- Name one thing that the table of 17 doesn't explain. → Gravity, dark matter, the masses of neutrinos, or why there's any matter left.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, a2

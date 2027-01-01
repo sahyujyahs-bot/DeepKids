@@ -1,270 +1,408 @@
 # Inside the atom: a tiny heavy centre, electrons around it, and how anyone found out
 `sci.the-very-small.inside-the-atom.L4`
 
-**Summary.** Nobody has ever looked inside an atom with their eyes, so how do we know what is in there? In this lesson you find the shape of a hidden thing by rolling marbles at it. Hans Geiger, Ernest Marsden and Ernest Rutherford used the same idea to find the atom's centre. You meet the three parts of an atom, the protons, neutrons and electrons, and learn how tiny the centre is. You also learn why the well-known drawing of an atom, with balls going round like planets, is a useful picture that is not quite true.
+**Summary.** Nobody can look inside an atom, so how do we know what's in there? First you'll find the shape of a hidden thing by rolling marbles at it. Hans Geiger, Ernest Marsden and Ernest Rutherford did almost the same with atoms, and they found that there's a tiny, heavy centre. You'll meet the three parts of an atom, which are protons, neutrons and electrons, and see why the number of protons makes gold gold. And you'll find out why the well-known drawing, with little balls going round like planets, isn't quite true.
 
-**Intro.** *There is a closed box on the table. You may not open it, ever. You may shake it, tilt it and listen. How much could you find out about what is inside?* An atom is like that box. It is far too small to see into, and it can never be opened and looked at. Yet scientists know that an atom has a tiny heavy centre, with much lighter electrons spread around it. They found this out by throwing things at atoms and watching what came back. Today you will use the same method on a hidden shape. Then you will follow the discoveries, one part of the atom at a time.
+**Intro.** *Imagine a closed box on the table. You may never open it, and you can't see through it. Scientists had just this trouble with the atom, one of the tiny pieces that everything is made of. Nobody can open an atom or look into it. So how can anyone find out what's inside, and how sure can they be?* There's a way to learn about a thing you can't see, and you'll try it yourself today. Somebody hides a small object under a board, and you find its shape only by rolling marbles at it. No peeping!
+
+After that we go inside the atom, one part at a time, in the order in which people found them. You don't have to know anything about atoms before you start.
+
+**The big question, asked again at the end.** Nobody can open an atom or look into it. So how can anyone find out what's inside, and how sure can they be?
+
+**The idea a true answer holds (only IAm sees this).** You send something at it and watch what comes back. Scientists fired tiny, fast particles at thin gold. Nearly all of them went straight through, and a very few came back, so there had to be something small and heavy in the middle of each atom. More tests showed more, and the picture was changed each time something didn't fit. So we can be very sure of some things, like the heavy centre, and the picture may still get better.
 
 ## Learning outcomes
 0. I can name the three parts of an atom and say where each one is.
-1. I can find the shape of a hidden thing from the way marbles bounce off it. I can explain how this is like the gold foil test.
-2. I can tell how J. J. Thomson found the electron and how Geiger, Marsden and Rutherford found the nucleus.
-3. I can say how small the nucleus is compared with the whole atom, using a scale I can picture.
+1. I can find the shape of a hidden thing from the way marbles bounce off it, and say how the gold foil test was like that.
+2. I can tell how J. J. Thomson found the electron, and how Geiger, Marsden and Rutherford found the nucleus.
+3. I can say how small the nucleus is compared with the whole atom, with an example I can picture.
 4. I can explain that the number of protons decides which element an atom is.
-5. I can explain why the drawing of electrons circling like planets is a simplified model, and what the cloud picture says.
-6. I can say what radioactivity is, name one use, and give the safety rule.
+5. I can explain why electrons going round like planets is only a simple drawing, and what the cloud picture says.
+6. I can say what radioactivity is, name one use of it, and say what to do if I see the warning sign.
 7. I can name two things about the inside of the atom that nobody knows yet.
 
 ## Terms
-- **atom**: The smallest piece of an element that is still that element. Atoms are far too small to see, and they are made of even smaller parts. *e.g.* A gold ring is made of gold atoms. About ten million atoms side by side would make a line one millimetre long.
-- **element**: A kind of matter made of only one kind of atom, such as gold, iron or oxygen. *e.g.* A copper wire is the element copper. Every atom in it has the same number of protons.
-- **particle**: A very small piece of matter, such as an atom or one of the parts inside an atom. *e.g.* A grain of smoke is made of many particles. An electron is a particle far smaller than an atom.
-- **electric charge**: A property of matter that comes in two kinds, called positive and negative. Scientists can measure charge exactly. What charge finally is, nobody can yet say. *e.g.* A plastic comb rubbed on dry hair gains charge, and it can lift small bits of paper.
-- **positive**: One of the two kinds of electric charge. Protons carry it. *e.g.* The name positive was chosen by Benjamin Franklin in the 1700s. It could just as well have been the other way round.
-- **negative**: The other kind of electric charge. Electrons carry it. *e.g.* A comb rubbed on dry hair picks up electrons from the hair, so the comb becomes negative.
-- **attract**: To pull towards. Opposite charges attract each other. *e.g.* A positive and a negative charge pull together, like two opposite ends of a pair of magnets.
-- **repel**: To push away. Charges of the same kind repel each other. *e.g.* Two strips of tape pulled off a table in the same way push each other apart.
-- **electron**: A very light particle with negative electric charge, found outside the nucleus of an atom. *e.g.* It takes about 1,800 electrons to weigh as much as the lightest atom. The charge that you move to a comb by rubbing is made of electrons.
-- **mass**: How much matter a thing has. We use the word for how hard a thing is to speed up or slow down. *e.g.* A full steel tumbler has more mass than an empty one, so it is harder to push along a table.
-- **gravity**: The pull that every bit of matter has on every other bit of matter. Scientists can measure how gravity acts very exactly. Nobody yet knows what gravity is at its deepest level. *e.g.* A mango falls to the ground because the Earth and the mango pull on each other. Gravity is far too weak to matter between single atoms.
-- **model**: A picture, a drawing or a description that scientists build to explain what they have measured. It is kept while it fits the evidence and changed when it does not. *e.g.* A drawing of an atom is a model. So is a map that shows where a street dog is most often found.
-- **plum pudding model**: J. J. Thomson's guess that an atom is a soft ball of positive charge with electrons dotted through it, like raisins in a bun. *e.g.* A raisin bun has dough all through it and raisins scattered in the dough. Thomson's atom was soft all the way through.
-- **radioactive**: Describes an atom of an unstable kind. Sooner or later it throws out a particle or a ray and becomes a different kind of atom. *e.g.* Uranium is radioactive. The tiny fast particles that Rutherford used came from a radioactive material.
-- **gold foil test**: The test in which fast particles were fired at a very thin sheet of gold, to find what is inside an atom. *e.g.* Nearly all the particles went straight through. A few bounced back, which showed that the atom has a tiny heavy centre.
-- **nucleus**: The tiny, heavy, positively charged centre of an atom. It holds protons and neutrons. *e.g.* If an atom were as wide as your room, its nucleus would be a speck about as thin as a hair.
-- **proton**: A particle in the nucleus with one positive charge. The number of protons decides which element an atom is. *e.g.* An atom with six protons is always carbon. An atom with eight is always oxygen.
-- **neutron**: A particle in the nucleus with no electric charge. It weighs about the same as a proton. *e.g.* A helium nucleus has two protons and two neutrons, which is why it weighs about as much as four protons.
-- **isotope**: One of the kinds of atom of one element. They have the same number of protons and different numbers of neutrons. *e.g.* Most carbon atoms have six neutrons, a few have seven, and a very few have eight. All of them are carbon.
-- **strong force**: The attraction that holds the protons and neutrons of a nucleus together. It is much stronger than the push between protons, and it acts only across a nucleus. *e.g.* Two magnets with like ends together push apart. The strong force holds protons together against a push like that.
-- **energy**: A word we use for what lets things happen. Movement, heat and light are some forms of it. Science has no final answer to what energy is. We use the word to keep track of changes. *e.g.* An electron in an atom can have only certain amounts of energy. It gives out light when it drops to a lower one.
-- **energy level**: One of the fixed amounts of energy that an electron in an atom can have. It is like a step of a ladder, with nothing between the steps. *e.g.* Hot sodium gives out yellow light. The colour is the size of one step in the sodium atom.
-- **electron cloud**: A map of where an electron is likely to be found around a nucleus. It is thick where finding the electron is likely and thin where it is unlikely. *e.g.* A map that shows where a street dog is most often found tells you where to look, and not where she is this minute.
-- **exclusion principle**: The rule that no two electrons in an atom can be in exactly the same state. So the electrons must fill different levels. *e.g.* People fill the seats in a hall one to a seat. When the front row is full, the next person sits farther back.
-- **boson**: A kind of particle that can crowd into one state with any number of others. Light is made of bosons. The name honours Satyendra Nath Bose. *e.g.* Any number of particles of light can share one state, unlike electrons.
-- **ion**: An atom that has lost or gained one or more electrons, so that it carries an electric charge. It is still the same element, because its protons have not changed. *e.g.* When salt dissolves in water, its atoms are in the form of ions.
-- **radioactivity**: The change of an unstable nucleus into a different nucleus, in which it throws out particles or rays. *e.g.* Henri Becquerel noticed in 1896 that uranium fogs a wrapped photographic plate. Marie Curie gave this its name.
-- **half-life**: The time in which half of the atoms of a radioactive kind have changed. Each kind has its own fixed half-life. *e.g.* A radioactive kind of carbon has a half-life of about 5,730 years, and it is used to date things that were once alive.
-- **radiation warning sign**: A sign with three black blades on a yellow ground. It means radioactive material. Keep away, and tell a grown-up. *e.g.* Hospitals and laboratories use the sign on doors and boxes that hold radioactive material.
-- **quark**: A particle that protons and neutrons are made of. Each proton and each neutron holds three. *e.g.* A proton holds two 'up' quarks and one 'down' quark. A neutron holds one up and two down.
-- **matter**: Whatever things are made of. Science has working meanings for matter and no final one. *e.g.* A stone, a neem tree and your own body are all matter, made from the same few kinds of particle.
-- **field**: Something that fills a region of space and can push or pull on things in it. Many physicists think of a particle as a small ripple in a field. *e.g.* A magnet's pull spreads round it. You can see it when iron filings line up near the magnet.
-- **antimatter**: Matter made of particles that match ordinary particles in mass but have the opposite charge. *e.g.* A positron is the antimatter twin of an electron. When the two meet, both vanish and light comes out.
-- **positron**: The antimatter twin of the electron. It has the same mass and a positive charge. *e.g.* A PET scan in a hospital uses a safe, tiny amount of a substance that gives off positrons.
-- **fundamental particle**: A particle that has no parts, as far as any test so far can tell. *e.g.* Electrons and quarks look like points with no inside in every test made so far. Nobody knows if a bigger machine would find parts.
-- **evidence**: Something we can see, measure or test that helps to show whether an idea is right or wrong. *e.g.* The way marbles bounce is evidence for the shape of the hidden object under the board.
-- **scatter**: To send in many directions after a hit. Scientists study how a beam of particles scatters to learn what it hit. *e.g.* The few particles that bounced straight back from the gold foil told Rutherford that the nucleus is heavy.
+- **atom**: The smallest piece of an element that is still that element. It's far too small to see, and it has even smaller parts inside. *e.g.* A gold ring is made of gold atoms. About ten million of the smallest atoms, side by side, make a line one millimetre long.
+- **element**: Something that's made of only one kind of atom, such as gold, iron or oxygen. *e.g.* A copper wire is the element copper. Every atom in it has 29 protons.
+- **particle**: A very small piece of something, such as an electron or a proton. *e.g.* Geiger and Marsden fired particles at gold that were far smaller than an atom.
+- **electric charge**: What makes some particles pull each other and others push each other away. There are two kinds, positive and negative. We can measure it very exactly, but nobody can say what it really is. *e.g.* If you rub a plastic comb on dry hair, charge goes across, and the comb can pick up bits of paper.
+- **positive**: One of the two kinds of electric charge, written as plus (+). Protons have it. *e.g.* The word doesn't mean good here. Benjamin Franklin chose the two names in the 1700s.
+- **negative**: The other kind of electric charge, written as minus (−). Electrons have it. *e.g.* A comb that you've rubbed on dry hair is negative, because it has taken some electrons from the hair.
+- **attract**: To pull towards each other. Two different kinds of charge attract each other. *e.g.* A proton is plus and an electron is minus, so they attract each other. That's why the electron stays in the atom.
+- **repel**: To push each other away. Two charges of the same kind repel each other. *e.g.* Two strips of tape that you've pulled off a table in the same way repel each other.
+- **electron**: A very light particle with a negative charge. Electrons are around the nucleus in every atom. *e.g.* It takes about 1,800 electrons to weigh as much as one hydrogen atom, the lightest atom there is.
+- **mass**: How much matter a thing has. The more mass, the harder it is to push, and the heavier it feels. *e.g.* A steel tumbler full of water has more mass than an empty one, so it takes a harder push to slide it along the table.
+- **gravity**: The pull between all things that have mass. We can measure it very exactly, but what it is at the deepest level, nobody knows yet. *e.g.* A mango falls because the Earth and the mango pull each other. Between two atoms this pull is far too weak to matter.
+- **model**: A picture or a description that explains what people have measured. We keep it as long as it fits, and change it when something doesn't. *e.g.* The ball, the bun, the planets and the cloud are all models of the atom.
+- **plum pudding model**: J. J. Thomson's model of the atom. The plus is spread all through it like the dough of a bun, and the electrons sit in it like raisins. *e.g.* It explained everything that people knew in 1904, until a few particles came straight back from a thin sheet of gold.
+- **radioactive**: An atom is radioactive if its nucleus will change on its own, sooner or later, and throw out a particle or a ray. *e.g.* Uranium is radioactive. The particles in the gold foil test came from radioactive atoms too.
+- **gold foil test**: The test in which Geiger and Marsden fired tiny, fast particles at a very thin sheet of gold, to find out what's inside an atom. *e.g.* Nearly all the particles went straight through. A very few came back, so there's something small and heavy in the middle of the atom.
+- **nucleus**: The tiny, heavy centre of an atom. The protons and neutrons are in it, and it has a plus charge. *e.g.* If a hydrogen atom were as wide as a cricket ground, its nucleus would be as big as a mustard seed. (If you have more than one, they're called nuclei.)
+- **proton**: A particle in the nucleus with one positive charge. The number of protons says which element the atom is. *e.g.* An atom with six protons is always carbon, and one with eight is always oxygen.
+- **neutron**: A particle in the nucleus with no electric charge. It weighs about the same as a proton. *e.g.* Helium has two protons and two neutrons. That's why it weighs about as much as four protons.
+- **isotope**: One of the kinds of atom of the same element. They have the same number of protons but different numbers of neutrons. *e.g.* Most carbon atoms have six neutrons, a few have seven, and a very few have eight. They're all carbon.
+- **strong force**: The pull that holds the particles of a nucleus together. It's much stronger than the push between the protons, but it works only when they're almost touching. *e.g.* A gold nucleus has 79 protons that all push each other away, and the strong force keeps them in.
+- **energy**: What we need to make something move, get hot or light up. We can measure it, but science can't say what it really is. *e.g.* The food you eat gives you energy to run. An electron that drops to a lower level gives out energy as light.
+- **energy level**: One of the fixed amounts of energy that an electron in an atom can have. In between there's nothing, as between two steps of a ladder. *e.g.* The yellow light of a sodium lamp comes from electrons that drop from one energy level to a lower one.
+- **electron cloud**: A map of where an electron is likely to be found around the nucleus. It's thick where that's likely, and thin where it's not. *e.g.* Put a dot on a map each time you see the street dog, and after a month you know where to look for her, though not where she is now.
+- **exclusion principle**: The rule that two electrons in an atom can't be in exactly the same state. So they have to fill different levels. *e.g.* People in a hall sit one on each seat. When the front row is full, the next person sits further back.
+- **boson**: A kind of particle that can crowd together, any number of them in the same state. Particles of light are bosons. They're named after Satyendra Nath Bose. *e.g.* In a laser very many particles of light are in the same state. Electrons can't do that.
+- **ion**: An atom that has lost one or more electrons, or has some extra ones. So it has an electric charge. It's still the same element. *e.g.* In salt all the atoms are ions. The sodium ones are plus and the chlorine ones are minus.
+- **radioactivity**: It happens when a nucleus changes on its own into a different one. It throws out particles or rays as it does. *e.g.* In 1896 Henri Becquerel saw that uranium makes a photographic plate go dark, even through black paper. Marie Curie gave this its name.
+- **half-life**: The time in which half of the atoms of a radioactive kind have changed. Each kind has its own. *e.g.* One kind of carbon has a half-life of about 5,730 years, and people use it to find out how old a piece of wood is.
+- **radiation warning sign**: A sign with three black blades on yellow. It means that there's radioactive material here. Stay away, and tell a grown-up. *e.g.* In hospitals you can see it on the doors of some scanning rooms.
+- **quark**: A particle that protons and neutrons are made of. There are three in each proton and three in each neutron. *e.g.* A proton has two quarks of the kind called up, and one of the kind called down.
+- **matter**: Whatever things are made of. We use the word every day, but what matter finally is, science can't say. *e.g.* A stone, a neem leaf and your hand are all matter, made of the same few kinds of particles.
+- **field**: Something that fills a place and can push or pull on things in it, though you can't see it. Many physicists think that a particle is a small ripple in a field. *e.g.* Put a paper over a magnet and sprinkle iron powder on it. The powder lines up, and you can see where the magnet's field is.
+- **antimatter**: Matter made of particles that have the same mass as the ordinary ones, and the opposite charge. *e.g.* The positron is the electron's opposite. When the two meet, both are gone and light flies out.
+- **positron**: The antimatter partner of the electron. It has the same mass, and a plus charge. *e.g.* In a PET scan in a hospital, positrons help doctors to see inside the body.
+- **fundamental particle**: A particle that has no parts, as far as any test can tell. *e.g.* Electrons and quarks look like that in every test so far. Nobody knows if a stronger machine would find something inside.
+- **evidence**: Something we can see, measure or test that helps us find out if an idea is right. *e.g.* The way the marbles bounce is evidence for the shape of the thing under the board.
+- **scatter**: To send things off in many directions when they hit something. *e.g.* Gold scattered a few of Geiger and Marsden's particles, and that showed them the nucleus.
 
 ## Explanations
-### For more than two thousand years, the atom was pictured as a hard ball with nothing inside · *defined*
+### For a long time, people thought an atom was a hard ball with nothing inside · *defined*
 **Definition:** An atom is the smallest piece of an element, such as gold or oxygen, that is still that element.
 
-Long ago, thinkers in India and Greece reasoned that if you keep cutting a thing, you must reach a piece that cannot be cut. They had no way to test this. The Greek word 'atomos' means 'cannot be cut'. In the early 1800s the English teacher John Dalton used atoms to explain why substances join in fixed amounts. He pictured each atom as a tiny solid ball. For nearly a hundred years after Dalton, that was the picture. An atom had no parts, by its very name.
-- e.g. About ten million atoms side by side would make a line one millimetre long.
-- e.g. A gold ring is made of gold atoms. In Dalton's picture, each one was a solid ball of gold with no inside.
-- **Kanada, who started the Vaisheshika school in India, more than two thousand years ago:** Kanada taught that everything is built of paramanu, pieces too small to see that cannot be divided or destroyed. Later teachers of his school said that they join in twos and threes to make the things we see. Scholars do not agree on when he lived.
-- **Democritus of Greece, about 400 BCE:** Democritus taught that there are only atoms and empty space. Atoms differ in shape and size, and they hook together to make all things.
-- **Jain thinkers:** Jain texts also describe a smallest particle of matter, also called paramanu. They hold that such particles can combine, and that one particle takes up one point of space.
-### A rubbed comb picks up paper, which shows that matter holds electric charge · *defined*
-**Definition:** Electric charge is a property of matter that comes in two kinds, called positive and negative. Unlike charges attract each other, and like charges repel.
+Take a piece of aluminium foil from the kitchen and tear it in half. Now tear one half again, and again. After about ten times it's too small for your fingers, but imagine that you could go on, with a knife as fine as you like. Would you ever come to a piece that can't be cut?
 
-Run a dry plastic comb through dry hair a few times, then hold it near tiny bits of paper. The paper should jump to the comb. Nothing was added to the comb that you can see. Rubbing moved something from the hair to the comb. That something is electric charge. There are two kinds. Two things with the same kind push each other away. Two things with different kinds attract. If rubbing can move charge, then charge must already be inside ordinary matter. Scientists can measure charge exactly. What charge finally is, nobody can say.
-- e.g. On a dry day, a nylon shirt pulled off over your head may crackle. That is charge jumping back.
-- e.g. The American scientist Benjamin Franklin chose the names 'positive' and 'negative' in the 1700s. The names could just as well have been the other way round.
-### J. J. Thomson found the electron, a piece far lighter than any atom · *defined*
-**Definition:** An electron is a particle with a negative electric charge. It is about 1,800 times lighter than the lightest atom.
+People in India and in Greece were asking this more than two thousand years ago. Many of them said yes, there must be a last piece somewhere, or what would things be built from? In India, Kanada called that piece paramanu. The Greek word was atomos, which means 'cannot be cut', and that's where our word atom comes from. They had no way to test it, they only thought about it very carefully.
 
-In 1897, in Cambridge in England, J. J. Thomson studied a glowing beam inside a glass tube with nearly all the air pumped out. He bent the beam with magnets and with charged plates. From the bending he worked out that the beam was made of particles with negative charge. Each was far lighter than a hydrogen atom, the lightest atom there is. He got the same particles whatever metal he used in the tube. So these particles were inside every kind of atom. The atom had a part, and the 'uncuttable' was cut.
-- e.g. It takes about 1,836 electrons to weigh as much as one hydrogen atom.
-- e.g. Robert Millikan's laboratory in Chicago measured the charge on one electron, from about 1909. His student Harvey Fletcher worked on it too. He was left off the first paper and got little credit.
-- e.g. The charge you move to a comb by rubbing it is made of electrons.
-### Thomson's guess: the electrons sit in a soft ball of positive charge · *defined*
-**Definition:** A model is a picture or description that scientists build to explain what they have measured. It is kept while it fits the evidence and changed when it does not.
+In the early 1800s a schoolteacher in England, John Dalton, had measurements to think about. One gram of hydrogen gas always joins with about eight grams of oxygen gas to make water, and if you put in more oxygen, the extra is just left over. That makes sense if gases come in tiny pieces, and the pieces always join in the same numbers. So Dalton pictured each atom as a small hard ball, with one kind of ball for gold and a different kind for oxygen. When something is made of only one kind of atom, we call it an element. Gold is an element, and so are oxygen, iron and copper.
 
-An atom as a whole has no charge. If there are negative electrons in it, there must be positive charge to balance them. Nobody knew where. In 1904 Thomson made a sensible guess. The positive charge is spread through the whole atom, like the dough of a bun, and the electrons are dotted in it like raisins. This was called the plum pudding model. It fitted everything known at the time. In the same year a physicist in Japan made a very different guess.
-- e.g. In a raisin bun, the dough fills the bun and the raisins are scattered through it. Thomson's atom was soft all the way through, with no hard centre.
-- e.g. A model need not be an object. A drawing, a sum or a story can be a model, if it lets you predict what a test will show.
-- **J. J. Thomson, in 1904:** Positive charge fills the atom evenly. The electrons arrange themselves inside it in rings, held in place by the balance of attraction and repulsion.
-- **Hantaro Nagaoka, at the University of Tokyo, in 1904:** The atom has a large positive centre with electrons circling it in rings, like the rings of Saturn. Nagaoka gave up the idea a few years later because the rings would not be steady. He was closer to the truth than he knew.
-### The test: fire tiny fast particles at a very thin sheet of gold · *defined*
-**Definition:** To find out what you cannot see, send something at it and study how that something comes back.
+How small is an atom? If you put ten million of the smallest ones side by side, the line is just one millimetre long. (Dalton couldn't know that. It was measured about a hundred years later.) And for most of those years people were happy with the hard ball. But if there's nothing inside an atom, some things are hard to explain, and you can see one of them with a comb.
+- e.g. A copper wire is made of copper atoms, and nothing else. In Dalton's picture each one is a hard ball of copper.
+- e.g. Dalton's ball is still useful. If you only want to count atoms, you don't need to know what is inside.
+- **Kanada, who started the Vaisheshika school in India, more than two thousand years ago:** Kanada taught that everything is built of paramanu, pieces too small to see that can't be divided or destroyed. Later teachers of his school said they join in twos and threes to make the things we see. Scholars don't agree on when he lived.
+- **Democritus of Greece, about 400 BCE:** There are only atoms and empty space, Democritus said. The atoms have different shapes and sizes, and they hook on to each other to make all things.
+- **Jain thinkers:** Jain texts also have a smallest piece of matter, and they call it paramanu too. These pieces can join, and one of them takes up just one point of space.
+### A rubbed comb picks up paper, so there is electric charge in ordinary things · *defined*
+**Definition:** Electric charge comes in two kinds, positive and negative. Two charges of the same kind push each other away, and two different ones pull each other.
 
-In 1909 in Manchester, Hans Geiger and a very young student, Ernest Marsden, ran a test set by Ernest Rutherford. They aimed a narrow stream of tiny, fast, positive particles at gold foil far thinner than a hair. These particles came from a radioactive material kept in a lead box. A screen around the foil gave a tiny flash wherever a particle struck. If atoms were soft all through, as Thomson pictured, every particle should pass nearly straight through. Geiger and Marsden sat in the dark for hours and counted flashes.
-- e.g. Throw a tennis ball at a hanging bedsheet and the ball pushes through with hardly a turn. That is what the plum pudding model predicted.
-- e.g. In the Hidden Shape test you roll marbles under a board and watch where they come out. You are doing what Geiger and Marsden did.
-- e.g. Radioactive materials are handled only in special laboratories, never at home.
-### A few particles bounced straight back, so the atom has a tiny, heavy centre · *defined*
-**Definition:** The nucleus is the tiny, heavy, positively charged centre of an atom.
+Run a dry plastic comb through dry hair about 20 times, and then hold it close to some tiny bits of paper. They jump up to the comb! Nobody touched them, and the comb looks just the same as before. So what changed?
 
-Nearly all the particles went straight through the gold, as expected. But a very few came back towards the side they had come from. In their first careful count, about one in every 8,000 did. Rutherford said later that it was almost as surprising as firing a huge shell at tissue paper and having it come back at you. A soft bun cannot turn a fast particle round. Only something very small, very heavy and positive could do it. In 1911 Rutherford gave the answer. Almost all of an atom's matter, and all its positive charge, is packed into a tiny centre. He called it the nucleus.
-- e.g. Most particles missed the nucleus and sailed through. That showed the nucleus is a very small target.
-- e.g. The few that came back had run almost head-on into a nucleus. That showed it is heavy and repels positive particles strongly.
+When you rub, something goes from your hair to the comb. We call it electric charge. There are two kinds of it, positive and negative, and we write them as plus (+) and minus (−). Two pluses push each other away, and so do two minuses, but a plus and a minus pull each other. (Positive doesn't mean good here. Benjamin Franklin chose the two names in the 1700s, and he could just as well have given them the opposite way.)
+
+But nobody rubbed the paper, so why does it jump? The paper has plus and minus in it too, the same amount of each, all mixed up. The comb is minus now. When it comes close, the minus in the paper is pushed a little away from it, and the plus ends up a little nearer. What is nearer gets pulled harder, so the paper goes up.
+
+So there was charge in your hair and in the paper all the time, before you did anything. And if everything is made of atoms, the charge has to be somewhere in the atoms. A plain hard ball has no place for that. We can measure charge very exactly, by the way, but what it really is, nobody can say yet.
+- e.g. On a dry day a nylon shirt may crackle when you pull it off over your head. That's charge jumping back.
+- e.g. On a damp day the comb may do nothing. There's water in the air, and it lets the charge leak away.
+### J. J. Thomson found the electron, a piece of every atom · *defined*
+**Definition:** An electron is a very small particle with a negative charge. It is about 1,800 times lighter than the lightest atom.
+
+In 1897 J. J. Thomson was working in Cambridge, in England, with a glass tube. Most of the air had been pumped out of it, and there were pieces of metal inside. When he joined the metal to strong electricity, a thin beam came out of it, went down the tube and made a glowing spot at the far end. Nobody was sure what the beam was. Some people thought it was a kind of light.
+
+So he tested it with charge. He had two metal plates in the tube, one plus and one minus, and the beam had to pass between them. It bent towards the plus plate! Light wouldn't do that. The beam had to be made of something with charge, and because it was pulled by the plus, its charge was minus.
+
+Then he looked at how easily it bent. Think of a plastic ball and an iron ball rolling past you. If you give each one the same little push from the side, the plastic ball turns off its path a lot more, because it's light. Thomson's beam turned so easily that its pieces had to be very light, much lighter than any atom. Later measurements say that about 1,800 of them weigh as much as one hydrogen atom, and hydrogen is the lightest atom there is.
+
+He changed the metal in the tube, and it made no difference. The same pieces came out every time, so they must be in every kind of atom. We call them electrons. (A piece as small as this is called a particle.) When you rub a comb on your hair, what goes across is electrons, and that's why the comb becomes minus.
+- e.g. In Chicago, from about 1909, Robert Millikan's laboratory measured how much charge one electron has. His student Harvey Fletcher did much of the work, but his name was left off the first paper, and he got little credit.
+- e.g. Old television sets, the deep heavy ones, had a tube like Thomson's. A beam of electrons drew the picture on the glass from behind.
+### Thomson's model: the electrons sit in a soft ball of plus · *defined*
+**Definition:** A model is a picture or a description that explains what has been measured. We keep it as long as it fits, and change it when it doesn't.
+
+So there are electrons in every atom, and every electron is minus. But if you hold a gold ring near bits of paper, nothing jumps. The ring as a whole has no charge. That means there must be some plus in its atoms too, just enough to balance the minus. Where is it? Nobody knew.
+
+In 1904 Thomson made a guess. He said that the plus is spread all through the atom, like the dough in a raisin bun, and the electrons are sitting in it like the raisins. There was nothing hard in the middle, and nothing heavy. (People later called this the plum pudding model, after an English sweet with dried fruit in it.)
+
+When scientists can't see a thing, they make a picture of it that explains what they've measured so far. We call that a model. It can be a drawing, or something you build, or only a few sums. A good model also tells you what to expect in the next test. If the test comes out like that, you keep the model. If it doesn't, you have to change it. And Thomson's model explained everything that anyone knew in 1904.
+
+In the same year Hantaro Nagaoka in Tokyo made a different one. In his model all the plus was in a big ball in the middle, with the electrons going round it in a ring, like the rings of Saturn. So now there were two pictures of the atom, and nobody could look inside to see which was better.
+- e.g. A globe is a model of the Earth. It shows you where the countries are, though it tells you nothing about the inside.
+- e.g. A weather forecast comes from a model too, and that one is made only of numbers. It's kept because it is right most of the time.
+- **J. J. Thomson, in 1904:** The plus fills the whole atom evenly. The electrons arrange themselves inside it in rings, and stay where the pulls and pushes are balanced.
+- **Hantaro Nagaoka, at the University of Tokyo, in 1904:** There's a large plus ball in the middle and the electrons go round it in a ring, like the rings of Saturn. Nagaoka gave the idea up a few years later, because such rings wouldn't stay steady. But he was right about the middle.
+### The test: fire tiny, fast particles at a very thin sheet of gold · *defined*
+**Definition:** If you can't see a thing, send something at it and watch what comes back.
+
+How do you test what's inside something you can't see? You can do it with marbles. Somebody hides a thing under a board, and you roll marbles at it. A marble that comes out on the far side met nothing on its way. One that comes straight back has hit a flat side, and if the marbles go off at many different angles, the thing is probably round. (That's the Hidden Shape experiment in this lesson.)
+
+In 1909, in Manchester in England, Hans Geiger and a young student called Ernest Marsden did this with atoms. Ernest Rutherford, who led their laboratory, had asked for the test. Their 'marbles' were particles, far smaller than an atom, very fast, and with a plus charge. They came from a radioactive material, which means that its atoms throw out such particles on their own. It was kept in a lead box with one small hole, so that only a thin stream came out.
+
+The stream went to a sheet of gold, beaten so thin that more than a hundred of them together would only be as thick as one hair. Why gold? Because you can beat it thinner than any other metal, and the fewer atoms there are in the way, the better you can see what one atom does. Around it there was a screen that gave a tiny flash of light wherever a particle hit it. Geiger and Marsden sat in the dark for hours and counted the flashes.
+
+Now, what should happen if Thomson's model is right? In his atom the plus is spread out thin, and the electrons are far too light to push a fast particle away. So every particle should go through the gold and come out almost straight, the way a cricket ball goes through a sheet of tissue paper, with hardly a turn.
+- e.g. The gold leaf on a Thanjavur painting is beaten as thin as this. You can't pick it up with your fingers, it tears or blows away.
+- e.g. Radioactive materials are handled only by trained people in special laboratories, never at home.
+### A few particles came straight back, so the atom has a tiny, heavy centre · *defined*
+**Definition:** The nucleus is the tiny, heavy, positive centre of an atom.
+
+Nearly all the particles went straight through the gold, as everybody had expected. But some turned a long way off their path, and a very few came back to the side they had started from! Geiger and Marsden counted them. When they tried a sheet of platinum, which is another heavy metal, about one in every 8,000 came back.
+
+One in 8,000 sounds like almost nothing. So why did it matter? Because if the atom was soft like a bun, it should have been none at all. Rutherford said later that it was almost as surprising as firing a huge shell from a cannon at a piece of tissue paper, and having it come back and hit you.
+
+So what could throw a fast plus particle back? It must be plus itself, because plus pushes plus away. It must be heavy too. If it were light, the particle would only knock it out of the way and go on. And it has to be very small, because nearly all the particles missed it. In 1911 Rutherford put this together. All the plus of an atom, and almost everything that makes it heavy, is in one tiny place in the middle. We call that the nucleus.
+
+One thing isn't like the marbles. A marble touches the box it bounces off, but a particle doesn't touch the nucleus. The nearer it comes, the harder the two pluses push each other, until the particle stops and goes back. If it passes a little to the side, its path only bends. So bends and bounces both tell you where the nucleus is.
+- e.g. Nearly all of them missed. That's how we know that the nucleus is a very small target.
+- e.g. The same test has been done with silver, copper, aluminium and other metals, and every time there's a small heavy centre.
 ### How small the nucleus is, and how heavy · *defined*
-**Definition:** The nucleus is about ten thousand to one lakh times narrower than the atom. Yet it holds more than 99.9 per cent of the atom's mass.
+**Definition:** The nucleus is about ten thousand to one lakh times narrower than the atom, and it has more than 99.9 per cent of the atom's mass.
 
-Picture a hydrogen atom blown up until it is as wide as a cricket ground. Its nucleus would be about the size of a mustard seed on the pitch. That seed would hold nearly all the atom's matter. The single electron, far lighter, would be spread through the rest of the ground. Matter in a nucleus is packed unbelievably tightly. A teaspoon filled with nothing but nuclei, touching each other, would weigh roughly a billion tonnes.
-- e.g. A hydrogen atom is about one ten-millionth of a millimetre wide. Its nucleus is roughly 60,000 times narrower still.
+How small is small? Let's take the smallest atom, hydrogen, and imagine it blown up until it's as wide as a cricket ground, about 120 metres from one side to the other. Then its nucleus, in the middle of the pitch, would be as big as a mustard seed.
+
+Where does the mustard seed come from? People have measured how wide the atom is and how wide its nucleus is, and for hydrogen the nucleus is about 60,000 times narrower. We chose 120 metres, because that's about a cricket ground. That is 120,000 millimetres. Divide it by 60,000 and you get 2 millimetres, which is a mustard seed. (In other atoms the nucleus is ten thousand to one lakh times narrower than the atom.)
+
+But almost all the mass of the atom is in that seed. Mass is how much matter there is in a thing. The more mass it has, the harder it is to push and the heavier it feels in your hand. If the whole hydrogen atom weighed 1,000 grams, the nucleus would be more than 999 of them. The electron, which has the whole rest of the ground to itself, would be about half a gram.
+
+So the matter in a nucleus is packed very, very tightly. If you could fill a teaspoon with nothing but nuclei (that's the word for more than one nucleus), all touching each other, it would weigh about a hundred crore tonnes. There's nothing like that on the Earth, but there are some dead stars that are packed almost like this, and they are called neutron stars.
+- e.g. A hydrogen atom is about one ten-millionth of a millimetre wide, and its nucleus is about 60,000 times narrower still.
 - e.g. Of every 1,000 grams of your body, less than half a gram is electrons. Almost all the rest is nuclei.
-### Is an atom 'mostly empty space'? It depends what you mean by empty · *defined*
-**Definition:** The space around the nucleus holds very little mass, but it is filled by the atom's electrons and their electric attraction and repulsion.
+### Is an atom mostly empty? It depends on what you mean by empty · *defined*
+**Definition:** Around the nucleus there is very little mass, but the electrons and their charge are there.
 
-Many books say that an atom is mostly empty space. In one way that is true. Nearly all the mass sits in the tiny nucleus. But the rest of the atom is not a hollow with nothing in it. The electrons are spread through it, and their electric charge fills it. That is a large part of why your hand does not sink through the table. The electrons at the surface of your hand and the electrons at the surface of the table repel each other. So 'empty' is a word to use with care. A word of care: science has no final definition of 'space' either. We use it for the room in which things sit and move, and physicists still argue about what space itself is.
-- e.g. A ceiling fan that is switched off has wide gaps between its blades. Switched on, the blades are everywhere at once and nothing gets through. Do not test this with your hand.
-- e.g. When you press on a table, no atom of your finger slides in among the atoms of the table.
-- **Many school books and popular science writers:** If you count only where the mass is, an atom is more than 99.99 per cent empty. Saying so shakes our feeling that solid things are packed full.
-- **Physicists who work with atoms:** An electron is not a speck with empty road around it. Its charge is spread through the whole atom. That spread-out charge is what gives a thing its size and its hardness, so they prefer not to call it empty.
-### The nucleus holds protons, and the number of protons names the element · *defined*
-**Definition:** A proton is a particle in the nucleus with one positive charge. Every atom of the same element has the same number of protons.
+Many books say that an atom is mostly empty space. And if nearly all the mass is in a nucleus as small as a mustard seed on a cricket ground, that sounds right. But then why doesn't your hand go through the table? If your hand is mostly empty and the table is mostly empty, they should slide through each other.
 
-What is the nucleus made of? Rutherford found that the nucleus of hydrogen, the lightest atom, is a single positive particle. In 1920 he named it the proton. Other nuclei hold more protons. The number of protons is what makes an atom the element it is. One proton is always hydrogen. Six is always carbon. Eight is always oxygen. Seventy-nine is always gold. An atom with no overall charge has as many electrons outside as protons inside.
-- e.g. In 1913 the young English physicist Henry Moseley showed by measurement that each element has its own whole number of positive charges. He was killed in the First World War in 1915, at the age of 27.
-- e.g. Lead has 82 protons and gold has 79. To turn lead into gold you would have to take three protons out of each nucleus. This has been done for a few atoms in huge machines, at a cost far above the worth of the gold.
-### Neutrons: the particles with no charge that were missing from the count · *defined*
+It's because the electrons are there. They don't have much mass, but they have charge, and they are spread through the whole atom around the nucleus. When you put your hand on the table, the electrons on the outside of your hand come close to the electrons on the outside of the table. Minus pushes minus away. There's also a rule that two electrons can't be squeezed into just the same place and way of being, and the two together stop your hand.
+
+So is it empty? If you ask where the mass is, then yes, mostly. If you ask where the charge is, then no, it's all through the atom. Both are true, and it's only the word that is tricky. (The word 'space' is tricky too. We use it for the room that things are in, and physicists still don't agree on what space itself is.)
+- e.g. When a ceiling fan is running you can't put anything between the blades, though there are wide gaps when it's off. Never try this with your hand.
+- e.g. When you press on a table, none of the atoms of your finger goes in among the atoms of the table.
+- **Many school books and popular science writers:** If you look only at where the mass is, an atom is more than 99.99 per cent empty. It's good to say so, because we feel that solid things are packed full, and they aren't.
+- **Physicists who work with atoms:** An electron isn't a speck on an empty road. Its charge is spread through the whole atom, and that's what gives a thing its size and its hardness. So they would rather not call it empty.
+### The nucleus has protons, and the number of protons says which element it is · *defined*
+**Definition:** A proton is a particle in the nucleus with one positive charge. All atoms of one element have the same number of protons.
+
+What is a nucleus made of? Rutherford found that the nucleus of hydrogen, the lightest one, is a single particle with a plus charge. In 1920 he named it the proton. Every other nucleus has more of them. One proton has one plus, and that's exactly as much as the one minus of an electron.
+
+If you know how many protons there are, you know which element it is. One proton is always hydrogen. Carbon, the black stuff in a pencil, has 6. Oxygen has 8 and gold has 79. And if you could put one more proton into a carbon nucleus, you wouldn't have a slightly bigger carbon. You'd have nitrogen, one of the gases in the air.
+
+But who counted them? In 1913 a young physicist in England, Henry Moseley, fired electrons at one element after another and measured the X-rays that came out. From each element to the next they changed by one equal step, as if something in the atom went up by exactly one each time. That something is the plus charge of the nucleus, so the number of protons.
+
+An atom usually has as many electrons around the nucleus as protons in it. Carbon has 6 of each, so the plus and the minus are equal and the whole atom has no charge. But an atom can lose an electron, or get an extra one. Then it has a charge, and we call it an ion. It's still carbon, because nobody has touched the protons.
+- e.g. Moseley was killed in the First World War in 1915, when he was only 27. He had shown that some elements were still missing, and they were all found later.
+- e.g. Lead has 82 protons and gold has 79. To make gold from lead you'd have to take three protons out of every nucleus. It has been done with a few atoms in huge machines, and it cost far more than the gold was worth.
+### Neutrons, the particles without a charge · *defined*
 **Definition:** A neutron is a particle in the nucleus with no electric charge. It weighs about the same as a proton.
 
-There was a puzzle. A helium nucleus has two protons, but it weighs about as much as four. Rutherford guessed in 1920 that the nucleus also holds a particle with no charge. A particle with no charge is very hard to catch, because charged plates and magnets do not bend its path. In 1932 James Chadwick found it and named it the neutron. Atoms of one element can have different numbers of neutrons. These are called isotopes of the element.
-- e.g. Every carbon atom has 6 protons. Most have 6 neutrons as well. A few have 7, and a very few have 8. All are carbon.
-- e.g. The word 'isotope' was suggested in 1913 by Margaret Todd, a Scottish doctor and writer, to the chemist Frederick Soddy. It means 'same place', because isotopes share one place in the table of elements.
-- e.g. A neutron outside a nucleus does not last. On average it changes into a proton and other particles in about 15 minutes.
-### Protons repel each other, so something stronger must hold the nucleus together · *defined*
-**Definition:** The strong force is an attraction between the particles of a nucleus. It is far stronger than electric repulsion, but it reaches only across a nucleus.
+Here's something odd. Helium, the gas in balloons that fly up, has two protons. So its nucleus should weigh twice as much as hydrogen's, which has one. But it weighs four times as much! What's the rest? It can't be two more protons, because then there would be four plus charges, and there are only two.
 
-Like charges repel. So the protons squeezed into a nucleus should fly apart. They do not. There must be a stronger attraction holding them. It is called the strong force. It acts on protons and neutrons alike, and only when they are almost touching. Step a little outside the nucleus and it fades to nothing. That is why we never notice it in daily life. In 1935 the Japanese physicist Hideki Yukawa predicted that a new particle carries this force.
-- e.g. Two strong magnets held with like ends together push apart. Protons push apart in the same way, and the strong force overcomes that push.
-- e.g. In the early 1940s in Calcutta, Bibha Chowdhuri and Debendra Mohan Bose put photographic plates up in the hills near Darjeeling. They found tracks of particles like Yukawa's. Wartime shortages kept them from getting better plates. In 1947 a team in England led by Cecil Powell, using better plates, was credited with the find. Historians still discuss how far the Calcutta tracks showed the same particle. Many say that Chowdhuri's work deserves more credit.
-### The planet picture had a flaw, and Niels Bohr mended it with fixed energy levels · *defined*
-**Definition:** An energy level is one of the fixed amounts of energy that an electron in an atom can have. An electron gives out light when it drops from a higher level to a lower one.
+Rutherford guessed in 1920 that there's another particle in the nucleus, about as heavy as a proton but with no charge at all. That's very hard to find. People had found electrons and protons by bending their paths with charged plates and magnets, and these do nothing to a particle without charge. James Chadwick found it in 1932, by watching how hard it knocked other particles forward. It's called the neutron. So helium has 2 protons and 2 neutrons, and that makes four.
 
-After 1911 people drew electrons circling the nucleus like planets round the Sun. But there was a flaw. By the laws known then, a circling charge must give off light, lose energy and spiral into the nucleus in an instant. Atoms plainly do not collapse. In 1913 the Danish physicist Niels Bohr proposed a new rule. An electron can have only certain fixed energies, like the steps of a ladder, with nothing in between. On a step it does not give off light. When it drops to a lower step, it gives out light of one exact colour.
-- e.g. Hot sodium gives out a strong yellow light. That is why many street lamps are yellow. The colour is the size of one electron step in the sodium atom.
-- e.g. Each element gives its own set of colours, like a signature. Astronomers use these to tell what stars are made of.
-- **Niels Bohr, in 1913:** Fixed levels explain exactly the colours of light that hydrogen gives out, which no earlier model could do. Bohr could not say why only those levels are allowed.
-- **Physicists of the 1920s, such as Werner Heisenberg and Erwin Schrodinger:** Bohr's ladder is right, but his electron still runs on a track like a tiny planet. That part does not fit later tests. The levels belong to something that is not a small ball on a path.
-### An electron in an atom is better pictured as a cloud than as a ball on a track · *defined*
-**Definition:** The electron cloud is a map of where an electron is likely to be found around a nucleus. It is thick where finding the electron is likely and thin where it is unlikely.
+Two atoms of the same element can have different numbers of neutrons. Every carbon atom has 6 protons, or it wouldn't be carbon. Most of them have 6 neutrons, a few have 7, and a very few have 8. We call these the isotopes of carbon. In a green leaf all three are mixed together, and you couldn't tell them apart by looking.
 
-In 1926 Erwin Schrodinger wrote an equation that treats the electron in an atom as a kind of standing wave around the nucleus. The equation does not give a path. It gives the chance of finding the electron at each place. Draw that chance as shading and you get a cloud. This is the picture scientists use today, and it predicts measurements very exactly. The drawing of little balls on rings is kept because it is easy to draw. It is a simplified model.
-- e.g. For hydrogen in its lowest level the cloud is a fuzzy ball, thickest near the nucleus.
-- e.g. A map of where a street dog is most often found tells you where to look. It does not tell you where she is this minute. The electron cloud is a map of that kind.
-- **Niels Bohr and Werner Heisenberg:** Before it is measured, the electron has no exact place. The cloud is all there is to say. In physics a 'measurement' means any meeting with a detector or another particle. It does not need a mind.
-- **Albert Einstein:** The equation works, but it must be an incomplete description. He held that a full theory would say where the electron really is.
-- **Louis de Broglie, and later David Bohm:** The electron is a real particle with a real place at every moment, and it is guided by a real wave. This picture gives the same predictions and is held by a smaller group.
-### Why atoms take up room: no two electrons in an atom can be in the same state · *defined*
-**Definition:** The exclusion principle says that two electrons cannot share exactly the same state. So the electrons of an atom must fill different levels, one above another.
+Now we have all three parts of the atom. The protons and the neutrons are together in the nucleus, and the electrons are around it.
+- e.g. The word isotope was suggested in 1913 by Margaret Todd, a Scottish doctor and writer, to the chemist Frederick Soddy. It means 'same place', because isotopes have the same place in the table of elements.
+- e.g. A neutron that is alone, outside a nucleus, doesn't last. After about 15 minutes on average it changes into a proton and two other particles.
+### Something very strong holds the nucleus together · *defined*
+**Definition:** The strong force pulls the particles of a nucleus together. It is much stronger than the push between protons, but it reaches only as far as the next few particles.
 
-If attraction pulls electrons towards the nucleus, why do they not all crowd into the lowest level? In 1925 Wolfgang Pauli found the rule. No two electrons in an atom may be in exactly the same state. The lowest level takes two, and then it is full. The next electrons must go higher and farther out. This stacking gives big atoms their size, and it gives each element its own behaviour. Light is different. Any number of particles of light can share one state.
-- e.g. A row of seats in a hall holds one person per seat. When the front row is full, the next person sits farther back. Electrons fill an atom in that way.
-- e.g. In 1924 Satyendra Nath Bose, teaching at Dhaka, worked out the correct way to count particles of light. He sent his paper to Albert Einstein, who had it published. Particles that can crowd into one state are now called bosons, after Bose.
-### The outermost electrons are the part of an atom that meets the world · *defined*
-**Definition:** An ion is an atom that has lost or gained one or more electrons, so that it carries an electric charge.
+Plus pushes plus away. In a gold nucleus there are 79 protons, all plus, and all squeezed into a tiny space. So why doesn't the nucleus fly apart?
 
-The nucleus is buried deep in the middle. When two atoms meet, only their outer electrons come near each other. So almost everything we notice about matter is the work of outer electrons: touch, colour, how things join, and electric current in a wire. Outer electrons can also be knocked off. An atom that has lost or gained electrons is called an ion. It is still the same element, because its protons have not changed.
-- e.g. When you rub a comb on hair, outer electrons move from one to the other. No nucleus is disturbed.
-- e.g. In 1920 the Bengali physicist Meghnad Saha wrote an equation for how heat knocks electrons off atoms. It lets astronomers read a star's temperature from its light. In 1925 Cecilia Payne used it to show that stars are made mostly of hydrogen.
-### Some nuclei are unstable and change on their own: radioactivity · *defined*
-**Definition:** Radioactivity is the change of an unstable nucleus into a different nucleus, in which it throws out particles or rays.
+There must be something that pulls them together, and it has to be stronger than that push. It's called the strong force. It works between protons, between neutrons, and between a proton and a neutron, and it doesn't care about charge. But it only works when they're almost touching. A little further away it's gone, and that's why we never notice it in daily life.
 
-Most nuclei last for ever, as far as anyone can tell. Some do not. A nucleus with a poor balance of protons and neutrons will, sooner or later, throw out a particle or a ray and become a different nucleus. In 1896 Henri Becquerel in Paris noticed that uranium fogs a wrapped photographic plate. Marie Curie studied this, named it radioactivity, and with Pierre Curie found two new elements, polonium and radium. The fast particles from radioactive atoms were the 'bullets' used in the gold foil test.
-- e.g. Marie Curie is the only person to have won Nobel Prizes in two different sciences, physics in 1903 and chemistry in 1911.
-- e.g. Nobody then knew that strong radiation harms the body. Marie Curie's health suffered, and her notebooks are still kept in protective boxes.
-- e.g. A weak natural radiation is always around us, from rocks, from space and even from the potassium in a banana. Bodies have always lived with this small amount.
-### Radioactive atoms are used as clocks, medicines and a source of heat, always with care · *defined*
-**Definition:** A half-life is the time in which half of the atoms of a radioactive kind have changed. Each kind has its own fixed half-life.
+This is also a reason for the neutrons. They pull with the strong force and they don't push, because they have no charge. So they help to hold the protons together, and big nuclei need a lot of them. Gold has 79 protons and 118 neutrons.
 
-A radioactive kind of atom changes at a steady rate that nothing ordinary can hurry or slow. Half of any amount changes in a fixed time, called the half-life. That makes a clock. A radioactive isotope of carbon has a half-life of about 5,730 years, and it is used to date things that were once alive. Doctors use other radioactive atoms to take pictures inside the body and to treat cancer. Power stations use the heat from splitting uranium nuclei to boil water and make electricity.
-- e.g. Charcoal from the old town dug up at Keeladi, near Madurai, was dated with carbon. In 2019 the Tamil Nadu archaeology department reported an age of about 2,600 years. Some archaeologists ask how far that one date can be applied to the whole site.
-- e.g. India has nuclear power stations at Kudankulam and Kalpakkam in Tamil Nadu and at Tarapur in Maharashtra, among other places.
-- e.g. The safety rule: a sign with three black blades on yellow means radioactive material. Never touch or go near anything that carries it, and tell a grown-up.
-- **Doctors, archaeologists and engineers who use radioactive atoms:** Used behind shielding, in measured amounts, by trained people, these atoms find illness early, date the past and make electricity without smoke.
-- **People who live near nuclear plants, and scientists who study the risks:** The waste stays harmful for a very long time and must be stored safely for thousands of years. Accidents are rare but serious. They ask that every power station be open about how safe it is, and some prefer other sources of electricity.
+In 1935 Hideki Yukawa in Japan worked out that there should be a new particle that carries this force between them. In the early 1940s Bibha Chowdhuri and Debendra Mohan Bose in Calcutta found tracks of particles like that. They had put photographic plates high up in the hills near Darjeeling, where more particles arrive from space. Because of the war they couldn't get better plates. In 1947 a team in England led by Cecil Powell had them, and it was credited with the find. Historians still discuss how much the Calcutta tracks showed, and many say that Chowdhuri should be much better known.
+- e.g. Hold two strong magnets so that they push each other apart, and squeeze them together with your hands. Your hands do there what the strong force does in a nucleus.
+### Why electrons can't go round the nucleus like planets · *defined*
+**Definition:** A charge that goes round in a circle gives off light and loses energy, so an electron on a planet's path would fall into the nucleus.
+
+Once people knew that there's a heavy nucleus in the middle, they drew the electrons going round it, like planets round the Sun. It looks sensible. The nucleus is plus and pulls the electrons, just as the Sun pulls the planets. You'll still see this drawing everywhere.
+
+But there's something wrong with it, and physicists knew it at once. When a charge goes round and round, it gives off light. (A radio tower works like this. Electrons are pushed up and down in it, and it gives off radio waves, which are a kind of light we can't see.) Light takes energy away. So the electron would lose energy all the time and come closer and closer to the nucleus.
+
+How long would it take? Less than one thousand-millionth of a second. Every atom in the world would have shrunk to nothing before you could blink. But your table is still there, and so are you. So electrons in an atom can't be doing that, and the model had to be changed again.
+- e.g. Planets have no electric charge to speak of, so they don't lose their energy like this, and the Earth has been going round the Sun for more than 450 crore years.
+### Electrons have fixed levels of energy, like the steps of a ladder · *defined*
+**Definition:** An energy level is one of the fixed amounts of energy that an electron in an atom can have. When it drops to a lower level, it gives out light.
+
+On a ladder you can stand on the second step or on the third, but never in between. In 1913 Niels Bohr in Denmark said that an electron in an atom is like that. It can have only certain amounts of energy, and nothing in between. (Energy is what we need to make something happen, to move it, heat it or light it up. What energy really is, science can't say.)
+
+Each of these fixed amounts is called an energy level. On the lowest one the electron can't lose any more, because there is no lower step to go to. So it doesn't fall into the nucleus.
+
+What happens when it drops from a higher level to a lower one? It has less energy than before, and the difference goes out as light. A big drop gives light with a lot of energy, like violet, and a smaller one gives light with less, like red. Because the levels are fixed, the drops are fixed too, so each element gives out its own few colours and no others.
+
+You can see this in the street. The strong yellow-orange lamps on some roads have sodium in them, and that yellow is one drop of an electron in a sodium atom. Astronomers look at the light of a star in the same way, and the colours tell them which elements are in it, though nobody has ever been there.
+- e.g. Fireworks get their colours like this. Sodium makes the yellow ones, and copper the blue and green ones.
+- **Niels Bohr, in 1913:** Fixed levels explain the colours of glowing hydrogen exactly, and no earlier model could do that. But Bohr couldn't say why only these levels are allowed.
+- **Physicists of the 1920s, such as Werner Heisenberg and Erwin Schrodinger:** The levels are right, but Bohr's electron still runs on a track like a tiny planet, and that doesn't fit later tests. Whatever has these levels, it isn't a small ball on a path.
+### An electron is better pictured as a cloud than as a ball on a track · *defined*
+**Definition:** The electron cloud is a map of where an electron is likely to be found around the nucleus. It is thick where we are likely to find it, and thin where we are not.
+
+In most drawings of an atom there's a ball in the middle and smaller balls going round it on rings, like planets round the Sun. For a while people really thought it was so. But it can't be. An electron has charge, and a charge that goes round and round gives off light and loses energy. It would fall into the nucleus in much less than a blink, and there would be no atoms at all.
+
+So what does an electron do? In 1926 Erwin Schrodinger wrote an equation for it, which is a rule in numbers. It doesn't say where the electron is going. It says how likely you are to find it at each place, if you look for it. We can draw that with dots, many of them where it's likely and only a few where it's not, and then we get a cloud. The dots aren't electrons, mind you. Hydrogen has just one electron, and the whole cloud belongs to that one.
+
+Imagine there's a street dog near your house, and every time you see her you put a dot on a map. After a month there are lots of dots by the tea shop and only a few at the far end of the road. The map tells you where to look for her, but not where she is right now. The electron cloud is that kind of map. There's one difference, though. The dog is always somewhere, even when nobody is looking. Is that true of the electron too? Scientists still don't agree.
+
+The cloud fits everything that people have measured, and very exactly, so that's the model scientists use today. You'll still find the rings in books, because they're easy to draw and you can count the electrons on them. That's fine, as long as you know that nothing is really running round on those rings.
+- e.g. The cloud of hydrogen's electron is a round ball, thickest in the middle, when the electron has its lowest energy.
+- e.g. The cloud has no sharp edge. When we say how wide an atom is, we mean the part where the electron is nearly always found.
+- **Niels Bohr and Werner Heisenberg:** Before it's measured, the electron has no exact place, and the cloud is all there is to say. ('Measured' here means that it meets a detector or another particle. Nobody has to be watching.)
+- **Albert Einstein:** The equation works, but it can't be the whole story. Einstein thought that a full theory would tell us where the electron really is.
+- **Louis de Broglie, and later David Bohm:** The electron is a real particle, in a real place all the time, and a real wave guides it. This gives the same answers as the others, and a smaller number of physicists think so.
+### Why atoms take up room: electrons can't all crowd into the lowest level · *defined*
+**Definition:** The exclusion principle says that two electrons in an atom can't be in exactly the same state.
+
+The nucleus pulls all the electrons. So you'd think that in a big atom, like gold with its 79, all of them would crowd together in the lowest place, as near to the nucleus as they can get. Then a gold atom would be tiny. But it's bigger than a hydrogen atom. Why?
+
+In 1925 Wolfgang Pauli found the rule. He said that no two electrons in an atom can be in exactly the same state. (The state is everything you can say about an electron in an atom: how much energy it has, what its cloud is like, and one thing more, called spin, which has only two kinds.) It's called the exclusion principle, because each electron excludes the others, it keeps them out.
+
+So the lowest level has room for only two electrons, one of each spin. When it's full, the next ones have to go to a higher level, further out, and that one fills up too. It's a bit like a hall with one seat for each person. When the front row is full, you have to sit further back. That's why atoms take up room, and why there's something solid to stand on.
+
+Light is different. Any number of light particles can be in the same state. In 1924 Satyendra Nath Bose, who was teaching at Dhaka, worked out how to count them. He sent his paper to Albert Einstein, who saw how good it was and had it printed. Particles that can crowd together like this are called bosons, after Bose.
+- e.g. The lowest level takes 2 electrons and the next one takes 8. In the Class 5 lesson 'Inside the atom' you'll use this to see why some atoms join and others don't.
+### What the outside electrons do · *defined*
+**Definition:** The outermost electrons are the ones that meet other atoms. Touch, colour, joining and electric current all come from electrons.
+
+When two people shake hands, only their hands meet. It's like that with atoms. The nucleus is deep in the middle, and when two atoms come close, only their outside electrons meet.
+
+So almost everything you notice about things is done by these electrons. Two atoms join when their outside electrons move over or are shared. Most colours come from electrons too. In a copper wire the outside electrons can wander from atom to atom, and when they all drift one way, we call it an electric current. And when you rub a comb on your hair, some of the outside electrons go across.
+
+An atom that has lost or gained an electron has a charge, and it's called an ion. In a grain of salt every atom is an ion. Each sodium atom has given one electron to a chlorine atom, so one is plus and the other is minus, and they pull each other.
+
+Heat can knock electrons off as well, if it's strong enough. In 1920 Meghnad Saha, a physicist from Bengal, wrote an equation that says how many atoms lose electrons at each temperature. With it astronomers could tell how hot a star is from its light. In 1925 Cecilia Payne used it to show that stars are made mostly of hydrogen.
+- e.g. When food is cooked, when iron rusts and when you digest your lunch, outside electrons are moving from one atom to another. The nuclei don't change.
+### Some nuclei change on their own, and that is radioactivity · *defined*
+**Definition:** Radioactivity is the change of an unstable nucleus into a different one. It throws out particles or rays as it changes.
+
+Most atoms stay as they are, as far as anyone can tell. The gold atoms in an old ring are older than the Earth. But some nuclei don't last. The protons in a nucleus push each other, something called the strong force holds them together, and it only works well with a good number of neutrons. If there are too many neutrons or too few, the nucleus will throw something out, sooner or later. It may be a particle, or a ray, which is energy that flies off like light. What's left is a different nucleus, often of a different element! We say such an atom is radioactive.
+
+How did anyone notice? In 1896, in Paris, Henri Becquerel put some crystals made with uranium on a photographic plate. That's a glass plate that goes dark where light falls on it, and people used it in cameras. He had wrapped it in black paper, so no light could get in. It went dark all the same. Something was coming out of the uranium and going through the paper. Marie Curie studied this and named it radioactivity, and together with Pierre Curie she found two new elements, polonium and radium.
+
+People have found uses for it. The particles in the gold foil test came from radioactive atoms. Doctors use tiny amounts to see inside the body, and stronger ones to treat cancer. And with a radioactive kind of carbon you can find out how old a piece of charcoal is, because the carbon changes at a steady speed.
+
+But these particles and rays can harm living beings, and you can't see, smell or feel them. So there's a sign for it, three black blades on yellow. If you see it on a door or a box, don't touch anything, stay away and tell a grown-up. (A very small amount is always around us. It comes from rocks, from space, and even from a banana, and our bodies have always lived with that.)
+- e.g. Marie Curie is the only person who has won Nobel Prizes in two different sciences, physics in 1903 and chemistry in 1911.
+- e.g. Nobody knew then that strong radiation harms the body. Marie Curie became ill from it, and her notebooks are still kept in lead-lined boxes.
+### How radioactive atoms work as a clock · *defined*
+**Definition:** A half-life is the time in which half of the atoms of a radioactive kind have changed. Each kind has its own.
+
+Imagine 800 radioactive atoms of one kind. Nobody can tell which of them will change next. But if you wait, after some time half of them have changed and 400 are left. Wait for the same time again and half of those have gone, so there are 200. Then 100, and so on. That time is called the half-life.
+
+Each kind of radioactive atom has its own half-life. For some it's less than a second, and for others it's billions of years. Heat doesn't change it, and cold or squeezing doesn't either. And because nothing we do in daily life makes it faster or slower, it's a very good clock.
+
+How do you read it? There's a radioactive kind of carbon with a half-life of about 5,730 years (people measured that by counting how many atoms change each minute). A tree takes in a little of it all the time while she's alive. When she dies, no more comes in, and what she has slowly goes away. So if a piece of old wood has only half as much of it as a living tree, the tree died about 5,730 years ago. And if it has a quarter, that's two half-lives.
+
+At Keeladi near Madurai people are digging up an old town, and they dated its charcoal in this way. In 2019 the archaeology department of Tamil Nadu said that one piece was about 2,600 years old. Some archaeologists ask how much one date can tell us about the whole town.
+- e.g. Rocks are dated in the same way, with uranium. Its half-life is about 450 crore years, and that's how we know that the Earth is about as old as that.
+### Radioactive atoms in hospitals and power stations · *defined*
+**Definition:** Trained people use radioactive atoms to see inside the body, to treat cancer and to make electricity, always behind thick walls.
+
+Why would a doctor put something radioactive into a person, if it can do harm? Because a tiny amount can show what nothing else shows. The atoms are mixed into something the body uses, like a kind of sugar. They go where the sugar goes, and give off rays from there. A machine outside picks the rays up and makes a picture. Doctors choose atoms with a short half-life (that's how long it takes for half of them to change), so that soon hardly any are left.
+
+Strong rays can also kill cancer cells. They're aimed from several sides, so that they all meet at the cancer, and the healthy parts around it get less.
+
+In a nuclear power station the heavy nuclei of uranium are split in two. That gives a lot of heat, the heat boils water, and the steam turns a big wheel that makes electricity. India has such power stations at Kudankulam and Kalpakkam in Tamil Nadu, at Tarapur in Maharashtra and in some other places.
+
+All this is done by trained people behind thick walls of concrete or lead, because the rays can harm them too. If you ever see the sign with three black blades on yellow, stay away from whatever it's on and tell a grown-up.
+- e.g. Some smoke alarms have a tiny bit of a radioactive material closed up inside. It's safe as long as nobody opens it, so never take one apart.
+- **Doctors, archaeologists and engineers who use radioactive atoms:** Behind thick walls, in measured amounts and used by trained people, these atoms find illness early, tell us the age of old things and make electricity without smoke.
+- **People who live near nuclear plants, and scientists who study the risks:** The waste stays harmful for a very long time and has to be kept safe for thousands of years. Accidents are rare, but they're serious. So people ask every power station to be open about how safe it is, and some would rather have other kinds of electricity.
 ### Protons and neutrons have parts too, called quarks · *defined*
-**Definition:** A quark is a particle that protons and neutrons are made of. Each proton and each neutron holds three.
+**Definition:** A quark is a particle that protons and neutrons are made of. There are three in each proton and three in each neutron.
 
-The atom was 'uncuttable' and had parts. Could the proton have parts too? In 1964 Murray Gell-Mann and George Zweig, working separately, proposed that it does, and Gell-Mann named them quarks. In 1968 a team in California repeated Rutherford's method one level down. They fired very fast electrons at protons. Some bounced off at wide angles, as if they had struck small hard points inside. A proton holds two 'up' quarks and one 'down' quark. A neutron holds one up and two down.
-- e.g. An up quark has a charge of plus two-thirds and a down quark has minus one-third. Two ups and a down add up to plus one, which is the proton's charge.
-- e.g. Nobody has ever pulled a single quark out alone. The attraction between quarks does not fade as they move apart.
-### Where an atom's mass comes from, and why nobody can yet say what matter finally is · *idea*
-**Definition:** Mass is the measure of how hard a thing is to speed up or slow down, and of how strongly gravity acts on it. Most of the mass of an atom comes from energy inside its protons and neutrons.
+The atom couldn't be cut, people said, and then it had parts. So what about the proton? Does it have something inside?
 
-You might think a proton's mass is the mass of its three quarks added up. It is not. The three quarks account for only about one part in a hundred. The rest is the energy of the quarks rushing about and of the force that holds them in. Albert Einstein showed in 1905 that energy and mass are two measures of one thing. So most of the mass of your body is energy, held in a very small space. We use the word 'matter' every day. What matter finally is, science cannot yet say.
-- e.g. Wind up a spring, and it weighs a tiny bit more than before, because it now holds more energy. The difference is far too small for any kitchen scale.
-- e.g. Physicists can calculate with energy very exactly. The physicist Richard Feynman told his students that physics does not know what energy is.
-- **Most particle physicists today:** The deepest things are fields that fill all of space. What we call a particle is a small ripple in a field. On this view an electron is a ripple in the electron field.
-- **The Vaisheshika school of Kanada:** The paramanu are real, lasting things, and the world is built from them. Change is their joining and parting.
-- **Buddhist thinkers such as Nagarjuna, about the 2nd century CE:** Look for a final solid thing that exists by itself, and you do not find one. Each thing is there only in dependence on other things.
-### Every particle has an opposite twin, called antimatter · *defined*
-**Definition:** Antimatter is made of particles that match ordinary particles in mass but have the opposite charge. When a particle meets its twin, both vanish and their energy comes out as light.
+In 1964 Murray Gell-Mann and George Zweig, who were working separately, both said that it does. Gell-Mann called the pieces quarks. But nobody had seen any sign of them. Then in 1968 a team in California did what Geiger and Marsden had done, only much smaller. They fired very fast electrons at protons, and some of them came off at wide angles. So there was something small and hard in the proton, just as there's a nucleus in the atom.
 
-In 1928 the English physicist Paul Dirac wrote an equation for the electron. It had a second answer that nobody expected: a particle like the electron with a positive charge. In 1932 Carl Anderson found it in the tracks of particles that rain on the Earth from space. It was named the positron. When an electron and a positron meet, both disappear and two rays of light fly out. Hospitals use this in a kind of body scan.
-- e.g. In the 1930s Homi Bhabha worked out how electrons and positrons bounce off each other. Physicists still call this Bhabha scattering. He later founded the Tata Institute of Fundamental Research in Mumbai.
-- e.g. A PET scan uses a safe, tiny amount of a substance that gives off positrons. The rays of light from each meeting show doctors where the substance has gone in the body.
-### Is there a smallest part? Nobody knows if electrons and quarks are made of anything · *idea*
-**Definition:** A fundamental particle is one that has no parts, as far as any test so far can tell.
+There are two kinds of quark in ordinary things, and they're called up and down (only names, they have nothing to do with directions). A proton has two ups and one down. A neutron has one up and two downs.
 
-Three times, people thought they had reached the smallest piece. The atom had parts. The nucleus had parts. The proton had parts. Today electrons and quarks look like points with no size and no inside, in every test anyone has made. But a test can only look as closely as its machine allows. The largest machine, the Large Hadron Collider near Geneva, has found no parts in them. A larger machine might. Nobody knows.
-- e.g. Scientists from many Indian institutes take part in the experiments at the Large Hadron Collider.
-- e.g. Each time, parts were found by the same method: throw something small and fast at the thing, and see if anything bounces off the inside.
-- **Physicists who work on string theory:** Electrons and quarks may be tiny vibrating strings, far too small for any machine built so far. There is no experimental evidence for this yet.
-- **Physicists who stay with what is tested:** Until a test shows a size or a part, the honest statement is that electrons and quarks are point-like, as far as we can see. They may truly be the end of the line.
-- **Thinkers such as Kanada and Democritus:** Cutting must stop somewhere, or things would be made of nothing. Others, in India and Greece, answered that cutting need never stop. That old argument is still alive.
+An up quark has plus two-thirds of a charge, and a down quark has minus one-third. So in a proton that's two-thirds and two-thirds, minus one-third, and it comes to exactly 1. For a neutron you get two-thirds minus one-third minus one-third, which is 0. And that's just right, because a neutron has no charge.
+- e.g. Nobody has ever pulled out one quark alone. The pull between them doesn't get weaker when they move apart, as it does with magnets, so they always stay together.
+### Where the mass of an atom comes from · *idea*
+**Definition:** Mass is how hard a thing is to push, and how strongly gravity pulls it. Most of the mass of an atom is the energy inside its protons and neutrons.
+
+There are three quarks in a proton. So if you add up what three quarks weigh, you should get the weight of a proton, shouldn't you? You don't. You get only about one part in a hundred. Where are the other 99?
+
+It's the energy inside the proton. The quarks are rushing about in there, very fast, and the force that holds them together is very strong. That's a lot of energy in a very small space. And in 1905 Albert Einstein had shown that energy has mass. If you wind up a toy car, it weighs a tiny bit more than before, because there's energy in the spring now. (Far too little for any kitchen scale.)
+
+So most of what you weigh isn't small solid bits. It's energy, closed up in the protons and neutrons of your body. Then what is matter, really? We use the word every day for whatever things are made of, but science can't say what it finally is. It can't say what energy is either. Richard Feynman, who knew as much about it as anyone, told his students just that.
+- e.g. Hot water weighs a tiny bit more than the same water when it's cold, because it has more energy. Nobody could feel it.
+- **Most particle physicists today:** The deepest things are fields, which fill all of space. What we call a particle is a small ripple in a field, so an electron is a ripple in the electron field.
+- **The Vaisheshika school of Kanada:** The paramanu are real, they last for ever, and the world is built of them. When something changes, they're joining or coming apart.
+- **Buddhist thinkers such as Nagarjuna, about the 2nd century CE:** Look for a last solid thing that exists all by itself, and you won't find one. Each thing is there only because of other things.
+### Every particle has an opposite, called antimatter · *defined*
+**Definition:** Antimatter is made of particles that have the same mass as ordinary ones and the opposite charge. When a particle meets its opposite, both are gone and light flies out.
+
+In 1928 Paul Dirac in England wrote an equation for the electron. It worked very well, but it had two answers. One was the electron. The other was a particle that is just like an electron, with the same mass, only with a plus charge. Nobody had ever seen such a thing.
+
+Four years later Carl Anderson in America found it. Particles rain down on us from space all the time, and he was taking pictures of their tracks. One track was just like an electron's, but the magnet had bent it to the opposite side. So its charge was plus. It's called the positron.
+
+And when an electron meets a positron? Both of them are gone, and two flashes of light fly off in opposite directions. Nothing is lost, because all their mass has become the energy of the light. The proton has an opposite as well, and so has the neutron, and all of these together are called antimatter.
+
+Hospitals use this every day. In a PET scan a person is given a tiny amount of something that gives off positrons. Each one soon meets an electron in the body, the two flashes fly out, and the machine works out where they came from. In the 1930s Homi Bhabha worked out how electrons and positrons bounce off each other, and physicists still call it Bhabha scattering. He later founded the Tata Institute of Fundamental Research in Mumbai.
+- e.g. Nobody knows why the whole world around us is made of matter, and there's hardly any antimatter anywhere.
+### Is there a smallest piece? Nobody knows · *idea*
+**Definition:** A fundamental particle is one that has no parts, as far as any test can tell.
+
+How many times have people thought that they had the smallest piece? First it was the atom, and then there was a nucleus in it. The nucleus turned out to have protons and neutrons in it. And in 1968 a team in California fired very fast electrons at protons, much as Geiger and Marsden had fired particles at gold, and found that there's something in the proton too. These pieces are called quarks. There are three in every proton and three in every neutron.
+
+So do quarks have something inside? And electrons? Nobody knows. In every test so far they're like points, with no size and no inside that anyone can find. But a test can find only what its machine is strong enough to find. The faster you can throw your particles, the smaller the things they show you. The strongest machine we have is the Large Hadron Collider near Geneva, in a ring-shaped tunnel 27 kilometres long. It hasn't found any parts in them. A stronger one might, or perhaps there aren't any.
+
+There are other things about the atom that nobody can say yet. We don't know what electric charge really is. And we don't know if an electron has an exact place before something meets it, or only its cloud. You may find some questions of your own that nobody has answered.
+- e.g. People from many Indian institutes work on the experiments at the Large Hadron Collider.
+- **Physicists who work on string theory:** Electrons and quarks may be tiny strings that vibrate, far too small for any machine that has been built. No experiment has shown this so far.
+- **Physicists who stay with what is tested:** As long as no test shows a size or a part, the honest thing to say is that electrons and quarks are like points, as far as we can see. Perhaps there really is nothing inside.
+- **Thinkers such as Kanada and Democritus:** The cutting must stop somewhere, or things would be made of nothing. But others in India and Greece answered that it need never stop. People still argue about it.
 
 ## Mostly agreed
-- Single atoms can be picked up and placed one at a time. *How we know:* In 1981 Gerd Binnig and Heinrich Rohrer built a microscope that feels a surface with a needle one atom wide at its tip. In 1989 Don Eigler's team used such a needle to spell the letters IBM with 35 xenon atoms.
-- A beam of electrons can make ripples of bright and dark, as water waves do. *How we know:* In 1927 Clinton Davisson and Lester Germer in the United States, and George Paget Thomson in Scotland, sent electrons at thin crystals. The electrons spread into rings of bright and dark, as waves do. J. J. Thomson had found the electron as a particle. His son showed that it also acts as a wave.
-- Nuclei can be split and can be joined, and both give out energy. *How we know:* In 1938 Otto Hahn and Fritz Strassmann found barium after firing neutrons at uranium. Lise Meitner, with her nephew Otto Frisch, explained that the uranium nucleus had split in two. The Nobel Prize for this went to Hahn alone. Many historians say that Meitner's part was undervalued. Joining of light nuclei is what powers the Sun.
-- Every second, cosmic rays from far away pass through each of us. *How we know:* Cosmic rays are fast particles from space. Detectors on mountains, in balloons and deep in mines count them. Indian physicists ran detectors deep in the Kolar Gold Fields in Karnataka for many years to study them.
+- People can pick up single atoms and put them down one at a time. *How we know:* In 1981 Gerd Binnig and Heinrich Rohrer built a microscope that feels a surface with a needle. Its tip ends in a single atom. In 1989 Don Eigler and his team used such a needle to write three letters with 35 atoms of xenon, which is a gas.
+- Electrons can make patterns of bright and dark rings, as waves do. *How we know:* In 1927 Clinton Davisson and Lester Germer in America, and George Paget Thomson in Scotland, sent electrons at crystals. They came out in a pattern of bright and dark places, which you get from waves and never from little balls. J. J. Thomson had found the electron as a particle, and it was his son who showed that it's like a wave too.
+- A nucleus can be split, and two small ones can be joined. Both can give out a lot of energy. *How we know:* In 1938 Otto Hahn and Fritz Strassmann fired neutrons at uranium and found the element barium in it, which is much lighter. Lise Meitner and her nephew Otto Frisch explained it: the uranium nucleus had split in two. The Nobel Prize went to Hahn alone, and many historians say that Meitner should have shared it. In the Sun small nuclei join, and that's where the sunlight comes from.
+- Particles from space are passing through each of us all the time. *How we know:* They're called cosmic rays. People count them with detectors on mountains, in balloons and deep down in mines. In India physicists did this for many years in the Kolar Gold Fields in Karnataka, more than two kilometres under the ground.
 
 ## How we found out
-**Walther Bothe, Herbert Becker, Irene Joliot-Curie, Frederic Joliot, James Chadwick, 1930 to 1932.** After the proton was named in 1920, most physicists believed that a nucleus held protons and electrons packed together. It fitted what they saw, because some radioactive nuclei throw out electrons, so electrons seemed to be in there. But the numbers would not work for many nuclei. In 1930 in Germany, Walther Bothe and Herbert Becker struck the light metal beryllium with fast particles. It gave off a strange ray that passed through thick lead. In Paris in early 1932, Irene Joliot-Curie and Frederic Joliot found that this ray could knock protons out of wax. They took it for a very strong kind of light. In Cambridge, James Chadwick did not think light could hit that hard. He measured how fast the ray knocked forward nuclei of different weights. The results fitted only one answer: a particle about as heavy as a proton, with no charge. In a few weeks of work he had the neutron.  
-*What people believed before:* That the nucleus is made of protons and electrons. It was believable because electrons really do fly out of some nuclei. We now know that such an electron is made at the moment a neutron changes into a proton. It was not sitting inside beforehand.
+**Franco Rasetti, Walther Bothe, Herbert Becker, Irene Joliot-Curie, Frederic Joliot, James Chadwick, 1929 to 1932.** Around 1920 most physicists thought that a nucleus had protons and electrons in it, packed together. They had a reason. Some radioactive nuclei throw out electrons, so the electrons must have been in there, mustn't they? But for some nuclei, this didn't match what physicists measured.
+
+Take nitrogen. Its nucleus weighs as much as 14 protons, but its charge is only plus 7. So if it were made of protons and electrons, there would have to be 14 protons and 7 electrons to cancel half of the plus. That's 21 particles, an odd number. Now, a nucleus with an odd number of particles behaves differently from one with an even number. You can tell which it is from the light that the nitrogen gas sends back when you shine a lamp on it. (C. V. Raman had found in Calcutta in 1928 how to read such light.) In 1929 Franco Rasetti measured it in nitrogen, and the nucleus behaved like an even number. So something was wrong with the protons and electrons.
+
+In 1930, in Germany, Walther Bothe and Herbert Becker fired fast particles at a light metal called beryllium. A strange ray came out of it that went straight through thick lead. In Paris, in early 1932, Irene Joliot-Curie and Frederic Joliot held wax in front of this ray, and it knocked protons out of the wax. (Wax has a lot of hydrogen in it, and the nucleus of a hydrogen atom is just one proton.) They thought it was a very strong kind of light.
+
+James Chadwick in Cambridge read about this and couldn't believe that light can push so hard. So he let the ray hit light nuclei and heavier ones, and measured how fast each of them was knocked away. Only one thing fitted all his numbers: a particle about as heavy as a proton, with no charge. It took him a few weeks, and he had found the neutron.  
+*What people believed before:* That a nucleus is made of protons and electrons. It was a good guess, because electrons really do fly out of some nuclei. Now we know that such an electron is made in the moment when a neutron changes into a proton. It wasn't in there before.
 
 ## Challenging perspectives
-- **The positive charge of an atom is spread evenly through the whole atom, with electrons dotted in it.** (J. J. Thomson, in 1904; *rejected*)  
-  For: It explained why an atom has no overall charge, and it used only things that had been found.  
-  Against: In the early counts about one particle in 8,000 bounced back. A spread-out soft charge could never do that.
+- **The plus charge is spread evenly through the whole atom, with electrons dotted in it.** (J. J. Thomson, in 1904; *rejected*)  
+  For: It explained why a whole atom has no charge, and it needed only things that people had already found.  
+  Against: A few fast particles came straight back from thin metal. With platinum it was about one in 8,000. A plus that's spread out thin could never throw a particle back.
 - **Before it is measured, an electron in an atom has no definite place at all.** (Niels Bohr, Werner Heisenberg and most physicists who followed them; *debated*)  
-  For: The equations that treat the electron as a spread-out cloud predict every measurement made so far. In the 1960s John Bell designed tests, and they have since been carried out. The results rule out many simple pictures in which the electron has a hidden exact place.  
-  Against: Einstein thought this could not be the whole story. De Broglie and Bohm built a picture with real places and a guiding wave that gives the same predictions. The tests have not ruled that picture out.
+  For: The equations that treat the electron as a cloud have given the right answer for every measurement so far. In the 1960s John Bell thought of a way to test some simple ideas of a hidden exact place. The tests were done, and those simple ideas failed.  
+  Against: Einstein thought that this couldn't be the whole story. De Broglie and Bohm made a picture in which the electron does have a place, and a wave guides it. It gives the same answers, and no test has ruled it out.
 - **Electrons and quarks are made of smaller things.** (Physicists such as Jogesh Pati and Abdus Salam, in the 1970s, and others since; *minority*)  
-  For: There are many kinds of quark and electron-like particle, arranged in a pattern. A pattern of many kinds has usually meant smaller parts underneath, as it did for atoms.  
-  Against: No experiment has found any size or inner part in an electron or a quark, even at the highest energies reached.
+  For: There are several kinds of quarks, and several relatives of the electron, and they fit into a pattern. When there was a pattern among the atoms, it was because they had smaller parts inside.  
+  Against: No experiment has found any size or any part in an electron or a quark, not even in the strongest machines.
 
 ## Roots
-We have been learning what is inside an atom, and how people found out without ever seeing in. Now we ask what that tells us about ourselves and the world.
+We've seen what is inside an atom, and how people found out without ever looking in. What does that tell us about the world, and about ourselves?
 
-**Deep truth.** In the Hidden Shape test, you drew the thing under the board from the way the marbles bounced. More rolls gave you a better drawing, and the thing itself never changed. Scientists drew the atom as a hard ball, then a bun with raisins, then a tiny Sun with planets, then a cloud. Atoms stayed the same through all four drawings. So the atom in your book is a drawing made from bounces, and a better drawing may still come.  
-*Habit it breaks:* We look at the picture of an atom, with its balls and rings, and take the picture for the atom. A drawing that is easy to remember starts to feel like a photograph. The history shows four different drawings of one unchanged thing.  
-*Evidence:* Two people rolling at the same hidden shape can draw it differently. Both drawings improve with more rolls. In history, the gold foil result made scientists drop the bun drawing. The colours of glowing gases made them drop the planet drawing.
+**Deep truth.** In the Hidden Shape you drew the thing under the board from what the marbles did. With more rolls your drawing got better, and the thing itself never changed. Scientists drew the atom as a hard ball, then as a bun with raisins, then as a tiny Sun with planets, and now as a cloud. The atoms were the same all along. So the atom in your book is a drawing that people made from what came back, and one day there may be a better one.  
+*Habit it breaks:* We see a picture of an atom with balls and rings, and after a while we think that's what an atom is. A drawing that's easy to remember starts to feel like a photograph.  
+*Evidence:* Two people who roll marbles at the same hidden thing can draw it differently, and both drawings get better with more rolls. When particles came back from the gold, scientists had to give up the bun. And because a circling electron would fall into the nucleus, they had to give up the planets too.
 
-- *who am i:* Your body is made of about seven thousand million million million million atoms. Every one is built from the same three kinds of particle as a stone or a star. Most of your mass is energy moving inside protons. You are not so much a statue as a pattern that keeps going.
-- *what is life:* A neem tree, a crow and a bacterium are built from protons, neutrons and electrons, exactly as a pebble is. No special 'living particle' has ever been found. Whatever life is, it lies in how these same parts are arranged and what they do together.
-- *what is this world:* Gold, air, water and bone look like different stuff. Inside, they differ only in how many of three particles are in each atom. The world's variety comes from number and arrangement. And all we know of this inside comes from meeting it, never from standing outside and looking in.
+- *who am i:* Your body is made of about seven thousand million million million million atoms. Each of them is made of the same three kinds of particles as a stone or a star. And most of what you weigh is energy inside the protons and neutrons. The atoms in you come and go with what you eat and breathe, and you are still you. So what is it that stays?
+- *what is life:* A neem tree, a crow and a bacterium are made of protons, neutrons and electrons, and so is a pebble. Nobody has ever found a special particle for life. So whatever life is, we have to look for it in how these parts are put together, and in what they do with each other.
+- *what is this world:* Gold, air, water and bone look like completely different stuff. But inside they differ only in how many of the three particles are in each atom, and in how the atoms are joined. And all we know about this comes from meeting it, from sending something and seeing what comes back. Nobody has ever stood outside the world and looked in.
 
-The inside of the atom teaches two things at once. The first is that everything is made of the same few parts. So the line between you and the rest of the world is not a line in the material. The second is that we know the world only by what comes back when we reach towards it, as you knew the hidden shape. The knower is always part of the meeting. Some traditions go one step further. They say that consciousness is the ground from which the particles, the meeting and the knower arise. Science has no test for that step, and many scientists do not take it. Their view is given below.
+Everything is made of the same few parts, so there's no line in the material where you end and the rest of the world begins. And we know this world only by what comes back when we reach out to it, as you did with the marbles. Whoever wants to know is always part of it. Some traditions go one step further and say that consciousness comes first, and that the particles, the meeting and the one who knows all arise in it. Science has no test for that, and many scientists don't think so. You'll find their view below.
 
-- **Kanada, in the Vaisheshika Sutra:** Everything we can see and touch is built from pieces too small to see, which later teachers of his school said join in pairs and threes. We know of them by reasoning from what we can see. (Kanada had no gold foil and no beam of particles. He still reached the two ideas in this lesson: that things have a hidden small structure, and that it must be worked out from its effects.)
-- **Kena Upanishad, in its opening part:** The teacher points to that which the eye cannot see, and by which the eye sees. That, he says, is the real, and not what people take to be the real. (The sage is speaking of the ground of all knowing, and not of atoms. The lesson gives a small picture of the same shape: what things are made of is never seen, and it is what makes seeing possible.)
-- **The Jain teaching of anekantavada, often told through the story of the blind people and the elephant:** Reality has many sides. Each person who touches one part of the elephant speaks truly and incompletely. A wise person holds each view as 'true in one way'. (The ball, the bun, the planet picture and the cloud each caught one side of the atom. Scientists still use the simple ones where they work, knowing what each leaves out.)
-- Science (debated): The physicist Werner Heisenberg wrote in the 1950s that what we observe is nature as our way of questioning shows it. It is not nature apart from our questions.
-- Science (settled): Every atom of every element is built from protons, neutrons and electrons, and no particle special to living things has been found.
-- Other view, Scientific realists, such as the philosopher Ian Hacking: Electrons are not just drawings. Engineers shoot beams of them, steer them and build machines with them. Hacking argued that a thing you can use as a tool is as real as anything gets. On this view the models are getting closer and closer to how the atom truly is, with or without anyone knowing it.
-- Practice, Knowing by touch (3 min): Ask your child to close their eyes. Put a small safe object from the kitchen in their hands, such as a spoon or a lemon. Say: 'Do not guess the name yet. For three slow breaths, only notice what comes back to your fingers: cold or not, heavy or light, smooth or rough.' Wait. Then say: 'Now open your eyes and look at it for three breaths. Notice that light is coming off it into your eyes.' Wait. Then ask: 'Which told you more about what it really is, your fingers or your eyes?' Do not answer for them.
-- Ask: If you could shrink and stand inside an atom, what do you think you would notice, and with which sense?
+- **Kanada, in the Vaisheshika Sutra:** Everything we can see and touch is built of pieces too small to see. Later teachers of his school said that they join in twos and threes. We can know about them by thinking carefully about what we do see. (Kanada had no gold sheet and no particles to fire. Still he came to two ideas that are in this lesson: things have a small hidden structure, and you have to work it out from what it does.)
+- **Kena Upanishad, in its opening part:** The teacher speaks of that which the eye can't see, and by which the eye sees. That is what's real, he says, and not the things that people take to be real. (The teacher means the ground of all knowing, and not atoms. But there's something alike in it. Nobody can see what things are made of, and our eyes, which do the seeing, are made of it too.)
+- **The Jain teaching of anekantavada, often told through the story of the blind people and the elephant:** What is real has many sides. Each person who touches one part of the elephant says something true, and none of them has the whole elephant. A wise person takes each view as true in one way. (The ball, the bun, the planets and the cloud each caught something true about the atom. Scientists still use the simple ones where they work, and they know what each one leaves out.)
+- Science (debated): The physicist Werner Heisenberg wrote in the 1950s that what we see is not nature by itself. It is nature as it answers the questions we ask.
+- Science (settled): Every atom of every element is made of protons, electrons and (nearly always) neutrons, and no special particle for living things has been found.
+- Other view, Scientific realists, such as the philosopher Ian Hacking: Electrons aren't only drawings. Engineers make beams of them, steer them and build machines with them. Hacking said that if you can use a thing as a tool, it's as real as anything can be. So our models are coming closer and closer to how the atom really is, whether anybody knows about it or not.
+- Practice, Knowing by touch (3 min): Ask your child to close their eyes. Put something small and safe from the kitchen in their hands, such as a spoon or a lemon. Say: 'Don't guess the name yet. Take three slow breaths and only notice what you feel. Is it cold? Heavy? Smooth?' Wait. Then say: 'Now open your eyes and look at it for three breaths. Light is coming from it into your eyes.' Wait. Then ask: 'What told you more about it, your fingers or your eyes?' Don't answer for them.
+- Ask: If you could shrink and stand inside an atom, what would you notice, and with which of your senses?
 - Ask: The same three particles make a pebble and a crow. Where would you look for the difference between them?
-- Ask: Is there anything you know about that you did not learn from something coming back to you?
+- Ask: Is there anything you know that didn't come to you from something coming back?
 
 ## Deep and big questions
-- *deep:* Nobody has seen inside an atom. Everything we know comes from what bounced off or what light came out. Is that really knowing, or is it very good guessing? (hint: Think about how you knew the shape under the board, and how sure you were after five rolls and after fifty.)
-- *deep:* The drawing of an atom changed from a ball, to a bun, to a tiny Sun with planets, to a cloud. If the next drawing is different again, were the old ones wrong, or were they partly right? (hint: Ask what each drawing still explains correctly, and what each one cannot explain.)
-- *deep:* A gold atom and a lead atom are built from the same three kinds of particle. Only the numbers differ. So what is 'gold', if no part of a gold atom is golden? (hint: Think about a word and its letters. Where does the meaning of the word live?)
-- *deep:* Your hand never truly touches the table. The outer electrons of each repel the other across a tiny gap. So what do you mean when you say you touched something? (hint: Describe what you feel, then describe what the electrons do, and see if both can be called touching.)
-- *big:* Marie Curie's discoveries cure illness today, and they harmed her own body because nobody knew the danger. Should people study things before knowing if they are safe? (hint: Think about who takes the risk, who gets the benefit, and how anyone could find out the danger without looking.)
-- *big:* Bibha Chowdhuri, Harvey Fletcher and Lise Meitner did important work and others got most of the credit. Why does it matter who is remembered? (hint: Think about a time when you did part of a job. Then think about who decides to become a scientist, and whose stories they hear.)
-- *deep:* Three times people said 'this is the smallest piece', and three times they were wrong. Should we expect a fourth time? (hint: Ask what would count as evidence that the cutting has really stopped.)
-- *big:* If most of what makes you heavy is energy in motion, in what sense are you a solid thing? (hint: Think of a whirlpool in a river: it has a shape and a place, and it is made only of moving water.)
-- *big:* The same three particles build a stone, a neem tree, a crow and you. What, then, makes them different from each other? (hint: Compare what things are made of with how the parts are arranged and what they are doing.)
+- *deep:* Nobody has seen inside an atom. All that we know comes from what bounced off, or from the light that came out. Is that really knowing, or is it very good guessing? (hint: Think of the shape under the board. How sure were you after five rolls, and how sure after fifty?)
+- *deep:* First the atom was drawn as a ball, then as a bun, then as a tiny Sun with planets, and now as a cloud. If the next drawing is different again, were the old ones wrong, or were they partly right? (hint: What does each drawing still explain, and what can't it explain?)
+- *deep:* A gold atom and a lead atom are made of the same three kinds of particles, only the numbers are different. None of these particles is golden. So what is 'gold'? (hint: Think of a word and its letters. Is the meaning in any one of the letters?)
+- *deep:* When you touch a table, the electrons of your hand and the electrons of the table push each other away. So what do you mean when you say that you've touched something? (hint: Say what you feel first, and then what the electrons do. Could both be touching?)
+- *big:* Marie Curie's discoveries help sick people today, and they harmed her own body, because nobody knew about the danger. Should people study something before they know if it's safe? (hint: Who takes the risk, and who gets the good of it? And how could anyone find out about the danger without looking?)
+- *big:* Bibha Chowdhuri, Harvey Fletcher and Lise Meitner did important work, and others got most of the credit. Why does it matter who is remembered? (hint: Remember a time when you did part of a job and someone else was thanked. And think of children who want to do science, and whose stories they hear.)
+- *deep:* People have said 'this is the smallest piece' of the atom, then of the nucleus and then of the proton, and each time there was something inside. Should we expect it to happen again? (hint: What would you have to see before you believed that there's really nothing smaller?)
+- *big:* Most of your weight comes from energy inside your protons and neutrons, and not from little solid bits. So in what way are you a solid thing? (hint: Think of a whirlpool in a river. It has a shape and a place, and it's made only of water that is passing through.)
+- *big:* The same three particles make a stone, a neem tree, a crow and you. What makes you all so different from each other? (hint: Compare what you're made of with how it's all put together, and with what it's doing.)
 
 ## Story: The Chest Nobody Could Open
-*A made-up story set in Mattancherry, Kochi. The people, the shop and the chest are imagined. What is real: some blind people learn about a room from the echoes of a tongue click or a cane tap, small insect-eating bats find their food by echoes, and Hans Geiger, Ernest Marsden and Ernest Rutherford learned about the atom's centre from particles bouncing off gold. What is inside the chest is never told, on purpose.*
+*This is a made-up story from Mattancherry in Kochi. The people, the shop and the chest are imagined. But some blind people really do learn about a room from the echo of a tongue click or a cane, and small bats find insects by their echoes. And Hans Geiger, Ernest Marsden and Ernest Rutherford really did learn about the centre of the atom from particles that bounced off thin gold. The story never tells what's in the chest, on purpose.*
 
 The chest had come with the shop. It was made of dark wood with brass corners, as long as a cricket bat and as high as a stool. It had a lock and no key. Ammini chechi, who sold old furniture in Mattancherry, had asked three locksmiths. Each one had said the lock was rusted through, and that the chest would have to be broken to get in.
 
@@ -314,380 +452,403 @@ That evening Biju walked Ameena home. Small bats were out over the lane, hunting
 
 Biju stopped walking. He looked at the wall of the lane, lit orange by the street lamp. He was not looking into the wall. He was catching what came off it. He had always called that seeing.
 
-**For the parent:** Nobody has ever opened an atom and looked in. All of it was learned from what bounced back. Biju sees that his own eyes work the same way, by catching what comes off things.
+**For the parent:** Nobody has ever opened an atom and looked in. People learnt all of it from what came back. And Biju notices that his own eyes do that too, because they only catch the light that comes off things.
 
-- Ask: Biju's drawing fitted a ledger, a stack of plates and a stone tablet. What one more test could they do, without opening the chest, to choose between them?
-- Ask: Is Ameena right that seeing is 'a quicker way of knocking'? What is the same, and what is different?
-- Ask: If the chest is never opened, can the children ever be sure what is inside? Does that matter?
-- Ask: A bat, Ameena and Biju each find out about the lane in a different way. Do they find the same lane?
+- Ask: Biju's drawing fitted a book with iron clasps, a stack of brass plates and a stone tablet. What one more test could they do to find out which it is, without opening the chest?
+- Ask: Ameena says that seeing is only a quicker way of knocking. Is she right? What's the same about the two, and what's different?
+- Ask: If nobody ever opens the chest, can the children ever be sure what's in it? Does that matter?
+- Ask: A bat, Ameena and Biju each know the lane in a different way. Is it the same lane?
 
 ## Games
 ### g1 · Build the Atom: a card game about protons, neutrons and electrons (25 min)
-- **rules:** Lay the 8 element cards face up in a row. Each player takes one. Two players may build the same element, because each element has two cards.; Each player draws 4 part cards and keeps them hidden. Put the rest face down as the draw pile. Draw a small circle for the nucleus on a sheet of paper. Electrons go outside the circle.; On your turn, draw the top card of the draw pile. Or take the top card of the discard pile. If you do that, you must place at least one card on your atom that turn.; Then place any cards from your hand on your atom. Protons and neutrons go in the nucleus circle. Electrons go outside it. You may not place more cards of a kind than your element card asks for.; At the end of your turn, if you hold more than 6 cards, discard down to 6.; An atom is complete when it has exactly the protons, neutrons and electrons that its element card shows. Say 'Complete'. Score the points on the card and write them on your score sheet. Put the atom's cards on the discard pile.; After you complete an atom, take another element card from the row if one is left. If none is left, you stop building and keep drawing and discarding.; The game ends when the draw pile runs out. Finish the round, so that everyone has the same number of turns. An atom that is not complete scores nothing.; The player with the most points wins. If there is a tie, the tied players share the win.; Say it aloud each time: the number of protons names the element, and the electrons balance the protons.
+- **rules:** Lay the 8 element cards face up in a row. Each player takes one. Two players may build the same element, because each element has two cards.; Each player takes 4 part cards and keeps them hidden. Put the rest face down as the draw pile. Draw a small circle for the nucleus on a sheet of paper.; On your turn, take the top card of the draw pile. Or take the top card of the discard pile, but then you must put down at least one card in that turn.; Then put down any cards that your atom needs. Protons and neutrons go inside the circle, and electrons go outside it. Don't put down more of a kind than your element card asks for.; At the end of your turn, if you hold more than 6 cards, discard down to 6.; Your atom is complete when it has exactly the protons, neutrons and electrons on its element card. Say 'Complete!' and write down the points. Put the atom's cards on the discard pile.; Then take another element card from the row, if there is one. If there isn't, you've finished building, and you only draw and discard. Once in the game, you may swap your element card for another one from the row.; The game ends when the draw pile runs out. Finish the round, so that everyone has the same number of turns. An atom that is not complete scores nothing.; The player with the most points wins. If there is a tie, the tied players share the win.; Each time an atom is complete, say its name and its number of protons aloud, because that number is what makes it this element.
 - **Printable cards: 18 proton cards:** Proton 1 of 18. Positive charge. Goes in the nucleus.; Proton 2 of 18. Positive charge. Goes in the nucleus.; Proton 3 of 18. Positive charge. Goes in the nucleus.; Proton 4 of 18. Positive charge. Goes in the nucleus.; Proton 5 of 18. Positive charge. Goes in the nucleus.; Proton 6 of 18. Positive charge. Goes in the nucleus.; Proton 7 of 18. Positive charge. Goes in the nucleus.; Proton 8 of 18. Positive charge. Goes in the nucleus.; Proton 9 of 18. Positive charge. Goes in the nucleus.; Proton 10 of 18. Positive charge. Goes in the nucleus.; Proton 11 of 18. Positive charge. Goes in the nucleus.; Proton 12 of 18. Positive charge. Goes in the nucleus.; Proton 13 of 18. Positive charge. Goes in the nucleus.; Proton 14 of 18. Positive charge. Goes in the nucleus.; Proton 15 of 18. Positive charge. Goes in the nucleus.; Proton 16 of 18. Positive charge. Goes in the nucleus.; Proton 17 of 18. Positive charge. Goes in the nucleus.; Proton 18 of 18. Positive charge. Goes in the nucleus.
 - **Printable cards: 18 neutron cards:** Neutron 1 of 18. No charge. Goes in the nucleus.; Neutron 2 of 18. No charge. Goes in the nucleus.; Neutron 3 of 18. No charge. Goes in the nucleus.; Neutron 4 of 18. No charge. Goes in the nucleus.; Neutron 5 of 18. No charge. Goes in the nucleus.; Neutron 6 of 18. No charge. Goes in the nucleus.; Neutron 7 of 18. No charge. Goes in the nucleus.; Neutron 8 of 18. No charge. Goes in the nucleus.; Neutron 9 of 18. No charge. Goes in the nucleus.; Neutron 10 of 18. No charge. Goes in the nucleus.; Neutron 11 of 18. No charge. Goes in the nucleus.; Neutron 12 of 18. No charge. Goes in the nucleus.; Neutron 13 of 18. No charge. Goes in the nucleus.; Neutron 14 of 18. No charge. Goes in the nucleus.; Neutron 15 of 18. No charge. Goes in the nucleus.; Neutron 16 of 18. No charge. Goes in the nucleus.; Neutron 17 of 18. No charge. Goes in the nucleus.; Neutron 18 of 18. No charge. Goes in the nucleus.
 - **Printable cards: 18 electron cards:** Electron 1 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 2 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 3 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 4 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 5 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 6 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 7 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 8 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 9 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 10 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 11 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 12 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 13 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 14 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 15 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 16 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 17 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.; Electron 18 of 18. Negative charge. Goes outside the nucleus, in the electron cloud.
 - **Printable cards: 8 element cards:** Hydrogen. 1 proton, 0 neutrons and 1 electron. Worth 1 point.; Hydrogen. 1 proton, 0 neutrons and 1 electron. Worth 1 point.; Helium. 2 protons, 2 neutrons and 2 electrons. Worth 2 points.; Helium. 2 protons, 2 neutrons and 2 electrons. Worth 2 points.; Lithium. 3 protons, 4 neutrons and 3 electrons. Worth 3 points.; Lithium. 3 protons, 4 neutrons and 3 electrons. Worth 3 points.; Beryllium. 4 protons, 5 neutrons and 4 electrons. Worth 4 points.; Beryllium. 4 protons, 5 neutrons and 4 electrons. Worth 4 points.
 - **Printable score sheet: Score sheet, to copy by hand: one row for each atom that a player completes, and a total:** Atom 1. Element and points: ____; Atom 2. Element and points: ____; Atom 3. Element and points: ____; Atom 4. Element and points: ____; Atom 5. Element and points: ____; Atom 6. Element and points: ____; Atom 7. Element and points: ____; Total points: ____
 - **g1s1 (5 min)**  
-  *Parent does:* Cut out the 54 part cards and the 8 element cards. Shuffle the part cards. Lay out the element cards. Each player takes one, draws 4 cards and draws a nucleus circle on paper.  
-  *Parent says:* Each of you will build one atom. The element card says how many protons, neutrons and electrons it needs. Which element will you take?  
-  *Child mode:* Cut out the cards. Choose an element. Draw 4 cards.
-  - Note: Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time. Read the rules aloud once before the first turn. The neutron numbers shown are those of the most common kind of each atom.
+  *Parent does:* Cut out the cards, shuffle the part cards and lay out the element cards. Each player takes one element card and 4 part cards, and draws a circle for the nucleus.  
+  *Parent says:* Your element card tells you which parts your atom needs. Which element will you take?  
+  *Know this first:* An atom has three kinds of parts. Protons have a plus charge and neutrons have no charge, and both are in the middle of the atom, which is called the nucleus. Electrons have a minus charge and they're around the nucleus. The number of protons says which element the atom is: one is hydrogen, two is helium (the gas in balloons that fly up), three is lithium and four is beryllium, which are two light metals. An atom with no charge has as many electrons as protons. The neutron numbers on the cards were measured. They're the numbers that most atoms of that element have.  
+  *Child mode:* Cut out all the cards. Shuffle the 54 part cards and put them in a pile, face down. Lay the 8 element cards in a row, face up. Each of you takes one element and 4 part cards, and draws a small circle on a sheet of paper. That circle is the nucleus.
+  - Note: Read the rules aloud once before the first turn. Keep the cards in an envelope for the next time.
 - **g1s2 (8 min)**  
-  *Parent does:* Play the first few turns. Draw a card, then place the protons, neutrons and electrons that your element needs. Discard down to six cards.  
-  *Parent says:* Which cards do you need? Which ones can you put down now?  
-  *Child mode:* Draw a card. Place cards on your atom. Keep six or fewer.
-  - Ask: Why does an atom need the same number of electrons as protons? (good: The charges cancel, so the atom has no overall charge.; Positive and negative balance.)
-  - Note: Hold cards you cannot place yet. A card you do not need can be discarded, and another player might want it from the discard pile.
+  *Parent does:* Play the first few turns. Draw a card, place what fits, and keep no more than six cards in your hand.  
+  *Parent says:* What does your atom still need? Can you put anything down?  
+  *Child mode:* On your turn, take one card. Then put down all the cards that your atom needs: protons and neutrons in the circle, electrons outside it. If you have more than 6 cards left in your hand, put some on the discard pile.
+  - Ask: Why does an atom need as many electrons as protons? (good: So that plus and minus are equal.; Then the whole atom has no charge.)
+  - Note: You can also take the top card of the discard pile, if you place at least one card in that turn.
 - **g1s3 (10 min)**  
-  *Parent does:* Keep playing until the draw pile runs out. Finish the round so that each player has had the same number of turns. Complete as many atoms as you can.  
-  *Parent says:* Which atom will you finish next? What would change if it had one more proton?  
-  *Child mode:* Keep playing. Complete atoms. Stop when the pile runs out.
-  - Ask: What would an atom with one extra proton be? (good: A different element.; The next element in the list.)
-  - Note: If the draw pile runs out sooner than the players would like, the rules say the game ends. That is the point: no one is stuck forever.
+  *Parent does:* Play until the draw pile runs out, and finish the round so that everyone has had the same number of turns.  
+  *Parent says:* Which atom will you finish next? What would it be if it had one more proton?  
+  *Child mode:* When your atom has everything its card asks for, say 'Complete!' and the name of the element, and write down the points. Put the atom's cards on the discard pile and take a new element card. Go on until the pile is used up.
+  - Ask: What if you add one proton to helium? (good: Then it isn't helium any more.; It's lithium, the next element.)
+  - Note: If someone is stuck for a long time, they're allowed to change their element card once.
 - **g1s4 (2 min)**  
-  *Parent does:* Add up the points. Say who won. Ask what was hard about getting a big atom.  
-  *Parent says:* Who won? Which element was hardest to build? Why?  
-  *Child mode:* Add up your points. Say who won.
-  - Ask: Why was beryllium harder to finish than hydrogen? (good: It needs more parts, 13 against 2.; It has more protons, neutrons and electrons.)
-  - Note: Hydrogen needs 2 cards and beryllium needs 13, but beryllium is worth 4 points. There is no single best choice.
-  - Think: If a game had a 20-proton element, how many cards would you need?
+  *Parent does:* Add up the points and talk about the atoms.  
+  *Parent says:* Which one was the hardest? Why?  
+  *Child mode:* Add up your points. Who has the most? Which atom was the hardest to build?
+  - Ask: Why is beryllium harder than hydrogen? (good: It needs 13 cards, and hydrogen needs 2.; It has more protons, neutrons and electrons.)
+  - Note: Hydrogen needs only 2 cards for 1 point. Beryllium needs 13 cards for 4 points. So small atoms are quicker, and big ones are worth more.
+  - Think: Calcium has 20 protons and 20 neutrons, in most of its atoms. How many cards would you need for one?
 
 ## Experiments
 ### e1 · The Hidden Shape: what is under the board? (40 min)
-- **question:** A flat-sided object is hidden under a board. You may not look. Can you draw its shape only from where rolled marbles come out?
-- **predict:** Before rolling anything, guess the shape of the hidden object and say why you think so. Will marbles that hit the middle of a flat side come straight back, or turn off?
-- **fair test:** The marbles are always rolled the same gentle speed from marked spots, and from the same distance, on a flat floor. The object stays in one place and the board stays on the same four books, which sit only at its corners. Every spot is rolled once. Any spot where the marble does not go straight through is rolled twice more, because one roll can be a fluke. The helper who hides the object keeps it secret until the very end.
-- **safety:** Marbles are a choking risk for children under five. Keep them out of reach of small children.
-- **record:** Draw the board's outline on the paper. For each of the 40 spots, write whether the marble went straight through, came back, or turned left or right. Then draw the shape that you think is under the board, say why, and look.
-- **results table:** Side of the board | Spot (1 to 10) | Roll 1 (straight, back, left, right) | Roll 2 (only if roll 1 was not straight) | Roll 3 (same)
+- **question:** Somebody hides a thing under a board and you may not look. Can you draw its shape, only from what rolled marbles do?
+- **predict:** Before you roll anything, guess what the hidden thing could be. And think about one marble: if it rolls straight at a flat side, where will it go, and why do you think so? And if it hits a round thing?
+- **fair test:** Roll every marble gently, at the same speed and straight across, so that only the hidden thing can turn it. The thing is taped down and the board stays on its four books, so nothing moves between rolls. Roll once from each spot. If a marble doesn't go straight through, roll twice more from that spot, because one roll can go wrong by accident. Whoever hid the thing keeps the secret until the end.
+- **safety:** Marbles are dangerous for children under five, who may put them in the mouth and choke. Count them before and after, and keep small brothers and sisters away.
+- **record:** Draw a line on the paper for what each marble did: straight through, back, or off to one side. Then draw the shape you think is under the board, say why, and only then look.
+- **results table:** Side of the board | Spot (1 to 10) | Roll 1 (straight, back, left or right) | Roll 2 (only if roll 1 wasn't straight) | Roll 3 (same)
 - **s1 (6 min)**  
-  *Parent does:* Lay the paper on a smooth floor. Put one book under each corner of the board. Only about 5 centimetres of each book should be under it, so that the middle of every side stays open. The board should rest about 3 centimetres above the paper. Draw round the board. Then mark 10 start spots along each side, in a row centred on the middle of that side. Put them about 10 centimetres from the board and 2 centimetres apart. Number them 1 to 10.  
-  *Parent says:* We will find a hidden shape without lifting the board. First we build the test. Why do you think we need ten spots on each side?  
-  *Child mode:* Lay the paper down. Put the board on the books. Mark ten start spots on each side.
-  - Note: The gap under the board must be wider than a marble. Test it with one marble before you begin. The spots should lie along a line parallel to each side. With spots 2 centimetres apart, an object about 5 centimetres wide is met by 2 or 3 spots on each side. A smaller object is hard to draw. A smooth floor makes the marbles roll straight.
+  *Parent does:* Lay the paper on a smooth floor. Put one book under each corner of the board, with only about 5 centimetres of each book under it, so that the middle of every side stays open. Draw round the board. Mark ten start spots along each side, in a row that's centred on the middle of that side, 10 centimetres from the board and 2 centimetres apart. Number them 1 to 10.  
+  *Parent says:* We'll find a hidden shape without lifting the board. Why do you think we need so many spots?  
+  *Know this first:* We chose these numbers, and here's why. The hidden thing will be about 5 centimetres wide. If the spots are 2 centimetres apart, two or three marbles from each side will hit it, and the others will miss. So you can see where it begins and where it ends. Ten spots cover 18 centimetres, which fits in the open middle of every side. And 10 centimetres away from the board gives you room to roll.  
+  *Child mode:* Put the paper on a smooth floor and a book under each corner of the board, so that there's a gap of about 3 centimetres below it. Try one marble, it must roll under easily. Draw round the board. Then make ten dots along each of the four sides, in a row, 10 centimetres away from the board and 2 centimetres apart, and number them 1 to 10.
+  - Note: Test the gap with a marble first. The start spots must be in a line that runs along the side of the board, so that every marble can roll straight across.
 - **s2 (3 min)**  
-  *Parent does:* The helper hides the object under the middle of the board while the child is out of the room. The helper tapes it to the paper so that a marble cannot push it. The object must be shorter than the gap under the board.  
-  *Parent says:* Look away while I hide something under the board. Do not peek. You will find out what it is by rolling marbles.  
-  *Child mode:* Look away. A helper hides one shape under the board.
-  - Note: If you are on your own with the child, hide it yourself while the child is in another room. Do not say what it is. Choose a shape with flat sides, such as a matchbox or a round lid.
+  *Parent does:* The helper hides the thing under the middle of the board while the child is away, and tapes it to the paper so that a marble can't push it. It must be lower than the gap.  
+  *Parent says:* Look away while I hide something. You'll find out what it is only with marbles.  
+  *Child mode:* Go out of the room, or close your eyes. Your helper tapes one thing to the paper, under the middle of the board. No peeping!
+  - Note: If there are only two of you, hide it yourself while your child is in another room. A matchbox or a round lid works well. Don't say what it is.
 - **s3 (3 min)**  
-  *Parent does:* Ask for a guess about the shape and the reason. Write both at the top of the page.  
-  *Parent says:* What do you think is hidden? Why do you think so? How could a marble tell you?  
-  *Child mode:* Guess the hidden shape. Write what you think and why.
-  - Ask: If a marble hits a flat side head-on, which way do you think it goes? (good: It comes back along the way it went.; It bounces straight back.)
-  - Ask: If a marble hits a round object, which way do you think it goes? (good: It goes off at an angle.; It could go off in many directions.)
-  - Note: Any guess with a reason is a good guess. Do not say whether it is right.
+  *Parent does:* Ask for a guess about the hidden thing, and about the two marbles in the picture. Write both down.  
+  *Parent says:* What do you think is hidden? How could a marble tell you about it?  
+  *Child mode:* What could be under there? Write down your guess. Then look at the picture and say where each marble will go after it hits.
+  - Ask: If a marble rolls straight at a flat side, where does it go? (good: It comes back the way it went.; It bounces straight back.)
+  - Ask: And if it hits a round thing? (good: It goes off to one side.; It depends on where it hits.)
+  - Note: Any guess is good here. Don't say if it's right.
 - **s4 (9 min)**  
-  *Parent does:* Roll from sides 1 and 2. At each spot, roll a marble once, gently along a ruler, towards the board. Watch where it comes out. Mark a tick if it goes straight through. Mark an arrow if it comes back or turns. Roll twice more from every spot where it came back or turned.  
-  *Parent says:* Roll gently and the same each time. Does the marble go straight, come back or turn? Which spots make it do something different?  
-  *Child mode:* Roll from spots 1 to 10 on two sides. Roll each spot once. Mark what the marble does. Roll twice more where it came back or turned.
-  - Ask: What does it tell you when a marble goes straight through? (good: Nothing is in the way on that path.; The object is not on that line.)
-  - Note: Roll at the same speed each time. A gentle push, not a flick. Most spots at the edges should send the marble straight through. A few spots near the middle may send it back or off to one side. Fetch the marbles after each spot. If you are not sure what it did, roll it again.
+  *Parent does:* Roll from the ten spots on two sides that are next to each other. A ruler laid on the floor helps to roll straight. Draw a line for each marble on the paper. Where a marble came back or turned, roll twice more.  
+  *Parent says:* Gently, and the same each time. Does this one go through, come back or turn?  
+  *Child mode:* Start with two sides of the board. From each spot, roll a marble gently and straight across. If it comes out on the far side, draw a straight line through. If it comes back or goes off to one side, draw an arrow that shows where it went. Then roll two more from that spot, to see if it does the same again.
+  - Ask: What does it tell you when a marble goes straight through? (good: There's nothing on that line.; The hidden thing is somewhere else.)
+  - Note: It should be a push and not a flick. Most marbles at the ends of the row should go through, and a few near the middle should come back or turn. If you aren't sure what one did, roll it again.
 - **s5 (9 min)**  
-  *Parent does:* Do the same from sides 3 and 4. The marbles that came back or turned in the first two sides will help you to guess where the object is. Roll twice more from every spot where a marble came back or turned.  
-  *Parent says:* Where do the marbles come back? What shape would send them back that way?  
-  *Child mode:* Roll from the other two sides. Mark what the marbles do.
-  - Ask: Where on the board did the marbles do something different from the rest? (good: Near the middle, where the object is.; At the spots that line up with the object.)
-  - Note: If a marble does not come out, wait a moment. It may have stopped under the board. Tilt the board a little to free it, and do not look at the object.
+  *Parent does:* Roll from the last two sides in the same way, with two more rolls wherever a marble came back or turned.  
+  *Parent says:* Where do they come back? What kind of side would send them back like that?  
+  *Child mode:* Now do the same from the other two sides. Look at all your lines. Is there a place in the middle that no marble went through?
+  - Ask: Where did the marbles do something different? (good: Near the middle, where the thing is.; Only from a few of the spots.)
+  - Note: If a marble doesn't come out, it has stopped under the board. Tilt the board a little to get it out, and don't look at the hidden thing.
 - **s6 (4 min)**  
-  *Parent does:* Look at all your marks. Draw the shape that you think is hidden, with its sides and corners, on a clean part of the paper. Write the sentence: I think the shape is ... because ...  
-  *Parent says:* Where are the sides? Are they flat, or curved? How long is each one? Draw what the marbles told you.  
-  *Child mode:* Draw the hidden shape from your marks. Say why.
-  - Ask: Which marks tell you where a flat side is? (good: The ones that came back along their path.; The ones that all bounced the same way.)
-  - Note: A round object should send marbles off at many angles. A flat side should send them back the same way each time. This is the same kind of reasoning as in the gold foil test.
+  *Parent does:* Draw the shape on the paper, with its sides and corners, so that it fits all the lines. Write: I think it is … because …  
+  *Parent says:* Are its sides flat or curved? How long is each one? What did the marbles tell you?  
+  *Child mode:* Draw the shape that you think is there, in the place where no marble went through. Did the marbles come straight back? Then draw a flat side. Did they go off at different angles? Then it's probably round, or you hit a corner. Write one sentence that says why you drew it like this.
+  - Ask: Which lines tell you that there's a flat side? (good: The ones that came straight back.; The ones that all turned the same way.)
+  - Note: A flat side that faces the marbles sends them all back the same way. A round thing sends them off at many angles. A matchbox that lies turned will send them all off to the same side.
 - **s7 (4 min)**  
-  *Parent does:* Roll twenty more times at the spots where you are least sure. Add what you find to your drawing, and change it if you must.  
-  *Parent says:* Which part of your drawing are you least sure about? Which spots will help there?  
-  *Child mode:* Roll twenty more marbles where you are unsure. Improve your drawing.
-  - Ask: Why do more rolls improve the drawing? (good: Each roll tests one more path.; The gaps in the picture get filled in.)
-  - Note: Let the child choose the spots. More rolls in a few chosen places teach more than more rolls everywhere.
+  *Parent does:* Roll twenty more times, at the places where the child isn't sure, for example at the corners. Improve the drawing.  
+  *Parent says:* Which spots will help you most now?  
+  *Child mode:* Which part of your drawing are you least sure of? Roll twenty more marbles there, from any spot and at any angle you like. Change your drawing if you have to.
+  - Ask: Why do more rolls make the drawing better? (good: Each one tries a new path.; They fill the gaps.)
+  - Note: Let your child choose. Twenty is only a number we picked, enough to check three or four places well. New angles tell you more than the same line again.
 - **s8 (2 min)**  
-  *Parent does:* Lift the board and look at the object. Compare it with your drawing. Write three sentences: what I think, what I saw, why.  
-  *Parent says:* How close was your drawing? Which part was hardest to find? What can marbles not tell you about the object?  
-  *Child mode:* Lift the board. Compare. Write what you think, what you saw and why.
-  - Ask: What could marbles not tell you about the hidden object? (good: Its colour.; What it is made of, or how tall it is.)
-  - Note: Real atoms do not touch the particles they bounce. They repel them over a small distance. The nucleus is also far smaller for its atom than any object is for its board. The test cannot show that, so it is only a picture of the method.
-  - Think: If the object had been a shape with a hole in it, how many more rolls would you have needed?
-### e2 · Rubbed things: can you move electric charge, and are there two kinds? (25 min)
-- **question:** When you rub a plastic comb on dry hair, does it pick up paper? When you pull two strips of tape off a table, do they push or pull each other?
-- **predict:** Before you rub anything, guess. Will a comb pick up small bits of paper before it is rubbed? After it is rubbed? Why do you think so?
-- **fair test:** The same comb, the same bits of paper and the same number of strokes are used each time. The comb is held the same distance from the paper, about one finger-width. Each try is repeated three times, because dry air and dry hair change the result from day to day.
-- **record:** Write how many bits of paper jumped after each try. Write what the two tape strips did. Then write three sentences: what I think, what I saw, why.
-- **results table:** Try | Strokes | Bits of paper that jumped | Tape strips: pushed, pulled or nothing
+  *Parent does:* Lift the board and compare the thing with the drawing. Write the three sentences.  
+  *Parent says:* How close were you? What could the marbles never tell you?  
+  *Child mode:* Lift the board and look! Put your drawing next to the real thing. What did you get right? Write three sentences: what you thought, what you saw, and why.
+  - Ask: What can marbles not tell you about the hidden thing? (good: Its colour.; What it's made of, or how high it is.)
+  - Note: Scientists never get to lift the board. An atom can't be opened, so they can only go on testing. And two things are different with atoms. The particles don't touch the nucleus, they're pushed away before they reach it, and the nucleus is far smaller for its atom than this thing is for its board.
+  - Think: Scientists can never lift the board and look. How would you decide that you've rolled enough?
+### e2 · The rubbed comb: can you move electric charge, and are there two kinds? (25 min)
+- **question:** What happens when you hold a rubbed comb over bits of paper? And when you pull two strips of tape off a table, do they pull each other or push each other away?
+- **predict:** Will the comb pick up bits of paper before you rub it? And after you rub it? Say why you think so.
+- **fair test:** Use the same comb and the same bits of paper, hold the comb one finger-width above them each time, and rub 20 times each time. Then only the rubbing is different. Do it three times, because it also depends on how dry the air and your hair are.
+- **record:** Write how many bits of paper jumped each time, and what the two strips of tape did. Then write three sentences: what you thought, what you saw, and why.
+- **results table:** Try | How many times you rubbed | Bits of paper that jumped | Tape strips: pushed, pulled or nothing
 - **s1 (4 min)**  
-  *Parent does:* Cut 20 tiny bits of paper or tissue and spread them on the table. Hold the plain comb one finger-width above them and look. Count how many bits jump.  
-  *Parent says:* Does the plain comb pick anything up? Write the number. We will try again after rubbing.  
-  *Child mode:* Spread the bits of paper. Hold the plain comb above them. Count.
-  - Note: The room should be as dry as you can find, such as a cool morning with the window shut. A very damp day can stop the effect. If nothing works at the end, write 'no effect today' and try again on a drier day.
+  *Parent does:* Tear about 20 tiny bits of tissue or paper and spread them on the table. Hold the plain comb one finger-width above them and count how many jump.  
+  *Parent says:* Does the comb pick anything up? Write down the number. We'll need it to compare.  
+  *Know this first:* We try the comb before rubbing so that we have something to compare with. If the bits jump only after you've rubbed it, then it's the rubbing that did it.  
+  *Child mode:* Tear a piece of thin paper into about 20 tiny bits, each as big as a fingernail or smaller, and spread them on the table. Hold your comb one finger-width above them. Don't rub it yet. How many bits jump?
+  - Note: Choose the driest place you have and switch off the fan. If the air is very damp, the whole thing may not work.
 - **s2 (3 min)**  
-  *Parent does:* Ask for the guess and the reason. Write both on the results page.  
-  *Parent says:* What will the comb do after it is rubbed? Why do you think so?  
-  *Child mode:* Guess what the comb will do after rubbing. Write your reason.
-  - Ask: What do you think rubbing changes about the comb? (good: Something moves from the hair to the comb.; The comb gets something it did not have.)
-  - Note: Do not name charge yet. Let the child say what they think.
+  *Parent does:* Ask for a guess and a reason, and write both down.  
+  *Parent says:* What do you think will change? Why?  
+  *Child mode:* What will happen when you've rubbed the comb on your hair? Write your guess and your reason.
+  - Ask: What could rubbing do to the comb? (good: Something could go from the hair to the comb.; It could make the comb warm, or sticky.)
+  - Note: Let your child say it in their own words. The name for it comes after they've seen it.
 - **s3 (6 min)**  
-  *Parent does:* Rub the comb through dry hair 20 times, or on a dry woollen or nylon cloth. Hold it one finger-width above the paper bits. Count how many jump. Do this three times and write each number.  
-  *Parent says:* What happens to the bits of paper? Is it the same each time? Why do you think the comb can do this?  
-  *Child mode:* Rub the comb 20 times. Hold it above the paper. Count. Do it three times.
-  - Ask: Where did the 'something' on the comb come from? (good: From the hair, by rubbing.; It was moved from the hair to the comb.)
-  - Note: Most families see several bits jump. If none jump, rub 20 more strokes and use dry hair or a dry woollen cloth. If still nothing, try the balloon on dry hair.
+  *Parent does:* Rub the comb through dry hair 20 times, or on a dry woollen or nylon cloth. Hold it above the bits and count how many jump. Do this three times.  
+  *Parent says:* Look at that! Is it the same each time? Where did this come from, do you think?  
+  *Child mode:* Pull the comb through dry hair 20 times. Now hold it one finger-width above the bits of paper. Count how many jump. Do it three times, and rub 20 times again each time.
+  - Ask: Nothing touched the paper. What do you think is on the comb now? (good: Something from my hair.; Something I can't see, and it pulls the paper.)
+  - Note: Hair with oil in it won't work. Use a dry woollen or nylon cloth instead, or a balloon on dry hair. Twenty strokes is only a number we chose. What matters is to do the same number each time.
 - **s4 (8 min)**  
-  *Parent does:* Tear two strips of sticky tape, each about 15 centimetres long. Fold a small tab at the end of each. Press both strips side by side on the table. Pull them off quickly, hold them by the tabs and bring them near each other. Then press one strip on top of the other, pull them apart quickly and bring them near each other again.  
-  *Parent says:* Do the two strips push or pull each other the first time? What about the second time? Why might they be different?  
-  *Child mode:* Pull two tape strips off the table. Bring them near. Then try the stuck-together pair.
-  - Ask: What do your two tries suggest about electric charge? (good: There are two kinds of charge.; Strips with the same kind push apart, and strips with different kinds pull together.)
-  - Note: Pulled off the table side by side, the strips should push apart. Pulled apart after being stuck together, they should pull towards each other. Both effects need dry air. Tape may stick to a hand or a sleeve, so hold the tabs only.
+  *Parent does:* Do the tape test twice, first with two strips pulled off the table side by side, and then with two strips that were stuck on top of each other. Hold them only by the folded ends.  
+  *Parent says:* Do they push each other away or pull each other? And the second time? What's different?  
+  *Know this first:* What went from your hair to the comb is called electric charge. When you pull tape off something quickly, charge moves too, and the tape is left with some. Two things with the same kind of charge push each other away, and two things with different kinds pull each other. The two strips from the table were pulled off in just the same way, so what kind should they have, the same or different? And two strips that are pulled off each other?  
+  *Child mode:* Cut two strips of tape, each about 15 centimetres long, and fold one end of each to hold it by. Stick both on the table, side by side. Pull them off quickly and bring them near each other. What do they do? Now stick one strip on the table and the other one on top of it. Peel both off together, then pull them apart quickly and bring them near each other again. Is it the same as before?
+  - Ask: What did the two tries show you? (good: There are two kinds of charge.; The same kind pushes apart, and different kinds pull.)
+  - Note: Two strips from the table should swing away from each other. Two that were pulled off each other should swing together. If they only hang there, the air is too damp, or your hand is so near that they swing towards it.
 - **s5 (4 min)**  
-  *Parent does:* Write the three sentences: what I think, what I saw, why. Then talk about what the test cannot tell us.  
-  *Parent says:* Rubbing moved something. What might it be? Can this test tell us what charge is?  
-  *Child mode:* Write what you think, what you saw and why.
-  - Ask: What can this test not tell us about charge? (good: It cannot say what charge finally is.; It cannot say what is moving, such as electrons.)
-  - Note: The test cannot tell us what charge is. Scientists can measure charge exactly, and nobody can yet say what it finally is. It also does not show that electrons moved. That comes from other tests.
-  - Think: If rubbing can move charge, where must charge be before rubbing?
+  *Parent does:* Write the three sentences. Then talk about what this test can't show.  
+  *Parent says:* The comb got something from your hair. Where was it before? Can this test tell us what it really is?  
+  *Child mode:* Write three sentences: what you thought, what you saw, and why you think it happened. Where was the charge before you rubbed the comb?
+  - Ask: What can this test not tell us? (good: What charge really is.; What exactly went from the hair to the comb.)
+  - Note: The charge was in the hair and the comb all the time, in their atoms. The test doesn't show that it's electrons that move. People found that in other ways. And what charge really is, nobody can say yet.
+  - Think: Nobody put any charge into your hair. So where must it have been all the time?
 
 ## Activities
-### a1 · An atom as wide as your room: how big is the nucleus? (20 min)
-- **record:** Write the width of the room in millimetres, the sum you used, and the width of the model nucleus. Draw the room with the atom in it.
+### a1 · An atom 6 metres wide: how big is the nucleus? (20 min)
+- **record:** Write down your guess, the sum, and the answer. Draw the big atom with its tiny nucleus.
 - **a1s1 (5 min)**  
-  *Parent does:* Measure the width of a room, such as a bedroom or a hall, in metres. Round it to the nearest half metre. A room 5 metres wide works well.  
-  *Parent says:* Imagine a hydrogen atom as wide as this room. How wide do you think its nucleus would be? As wide as your fist? A coin? A grain of rice?  
-  *Child mode:* Measure how wide your room is. Guess how wide the nucleus would be.
-  - Ask: Before we work it out, how wide do you think the nucleus would be? (good: Any guess is fine, such as a coin or a grain of rice.; Smaller than anything in the room.)
-  - Note: Write down the guess. Most children guess something like a marble or a coin.
+  *Parent does:* Mark the middle of the atom on the floor with tape and measure 3 metres from there, along a corridor or from room to room. That's half of the atom, so the whole atom is 6 metres wide. Write down the child's guess for the size of the nucleus.  
+  *Parent says:* We are blowing up a hydrogen atom until it's 6 metres wide. How big would the thing in its middle be?  
+  *Know this first:* Everything is made of atoms, and they're far too small to see. In the middle of every atom there's something called the nucleus, which is small and heavy. Around it are the electrons, which are very light. Today we take the smallest atom, called hydrogen, which has only one electron. Why 6 metres? We chose that number, because it makes the sum come out easily.  
+  *Child mode:* Put a small piece of tape on the floor. That's the middle of your atom. Now measure 3 metres from there and stand on that spot. You're at the edge of the atom, and the whole atom goes round you to the same distance on every side. How big do you think its nucleus is, there on the tape? As big as a football? A laddoo? Write down your guess.
+  - Ask: What's your guess for the nucleus? (good: Any guess is fine.; A marble, or something smaller.)
+  - Note: Most people guess something like a laddoo or a marble. Just write it down.
 - **a1s2 (6 min)**  
-  *Parent does:* Change the width into millimetres. For 5 metres that is 5,000 millimetres. Divide by 60,000. For 5,000 millimetres the answer is about 0.08 millimetres.  
-  *Parent says:* In a hydrogen atom the nucleus is about 60,000 times narrower than the atom. So divide the room by 60,000. What do you get?  
-  *Child mode:* Change metres to millimetres. Divide by 60,000. Write the answer.
-  - Ask: Is 0.08 millimetres more or less than a millimetre? (good: Less. It is about a twelfth of a millimetre.; Much less, about the width of a hair.)
-  - Note: A hydrogen atom's nucleus is about 60,000 times narrower than the atom. For other atoms the number runs from ten thousand to a hundred thousand. Say 'about'. For a different room width, work the sum in the same way.
+  *Parent does:* Work it out on paper: 6 metres = 6,000 millimetres, and 6,000 × 10 = 60,000 tenths of a millimetre. The nucleus is one part out of 60,000, so it's one tenth of a millimetre wide.  
+  *Parent says:* Look at one millimetre on the ruler. Now imagine it cut into ten. That's how wide the nucleus is!  
+  *Know this first:* People have measured how wide a hydrogen atom is, and how wide its nucleus is. The atom is about 60,000 times wider. So imagine the whole width of the atom cut into 60,000 equal parts. The nucleus takes up just one of them. That's why we look for 60,000 equal parts in our 6 metres.  
+  *Child mode:* Now work it out. The atom is 60,000 times wider than its nucleus, so we have to share our 6 metres into 60,000 equal parts, and the nucleus gets just one of them. 6 metres is 6,000 millimetres. If you cut each millimetre into 10, that makes 6,000 times 10, which is 60,000 parts. So each part is a tenth of a millimetre, and that's how wide the nucleus is here.
+  - Ask: Is that more or less than a millimetre? (good: Less. Ten of them fit in one millimetre.; Much less, I could hardly see it.)
+  - Note: If your child knows decimals, one tenth of a millimetre is written 0.1 millimetre.
 - **a1s3 (5 min)**  
-  *Parent does:* Find a hair and hold it against white paper. Compare its width with the answer. A hair is about 0.05 to 0.1 millimetre wide. Then wave your arms about the room, to show where the electron cloud would be.  
-  *Parent says:* The nucleus would be about as thin as one hair, in the middle of the room. Where would the electron be?  
-  *Child mode:* Hold a hair against the paper. That is about the width of the nucleus. Wave your arms for the cloud.
-  - Ask: If the room is the atom, where is almost all of the atom's mass? (good: In the nucleus, the hair-wide speck.; In the tiny centre.)
-  - Note: Hairs differ in width, so the match is only about right. The cloud of the electron fills the whole room. The nucleus holds almost all of the mass, though it is a very small part of the width.
+  *Parent does:* Hold a hair against the millimetre marks of a ruler. Then tape it down at the middle of the atom, and go and stand at the edge, 3 metres away.  
+  *Parent says:* That's the nucleus, only as long as it's wide, so it's a tiny speck of this hair. And where's the electron?  
+  *Know this first:* Someone with a good microscope can measure a hair. A thick one is about one tenth of a millimetre wide, so ten of them side by side make one millimetre.  
+  *Child mode:* What do you have at home that's as thin as that? A hair! Hold one against a ruler, and then tape it to the middle of your atom. Go back to the edge and look. Can you still see it?
+  - Ask: Who is heavier, the nucleus or the electron? (good: The nucleus. It has almost all the mass.; The tiny speck has nearly all of it.)
+  - Note: Hairs are between about 0.05 and 0.1 millimetre wide, so a thick one fits best, and it's only about right. The nucleus is a tiny ball, so only a speck of the hair counts and not its whole length.
 - **a1s4 (4 min)**  
-  *Parent does:* Draw the room as a big circle with a tiny dot in the middle and a shaded cloud filling the rest. Write the width of the nucleus beside the dot.  
-  *Parent says:* Is an atom mostly empty space? What would you say, now that you have seen how small the nucleus is?  
-  *Child mode:* Draw the room as the atom. Put a tiny dot in the middle.
-  - Ask: Is the rest of the room really empty? (good: It holds the electron cloud, so 'empty' is a word to use with care.; The electrons fill it with charge.)
-  - Note: Physicists argue about the word 'empty'. Most of the mass sits in the nucleus. The rest of the atom holds the electron cloud and its electric charge. This is why a hand rests on a table and does not sink into it.
-  - Think: If the nucleus is so small, what does your hand touch when it touches a table?
-### a2 · A dot cloud: a map of likely places, not a path (15 min)
-- **record:** Write the number of dots in the middle circle, in the next ring and in the outer ring. Describe the shape of your cloud in one sentence.
+  *Parent does:* Draw the big atom with its nucleus and its electron cloud, and write the two sizes next to it. Compare with the guess.  
+  *Parent says:* Would you call the rest of the atom empty? What's in it?  
+  *Know this first:* Where in the big circle is the electron? Nobody can point at it and say, here. Scientists can only say where it's likely to be, and they draw that as a cloud around the nucleus. So the dots you draw aren't many electrons. They're the places where the one electron may be found.  
+  *Child mode:* Draw your atom as a big circle with a tiny dot in the middle. Then fill the rest with light pencil dots, for the electron. Write next to it: 6 metres wide, nucleus as thin as a hair. Was your guess close?
+  - Ask: Is the rest of the atom empty? (good: The electron is there, as a cloud.; There's almost no mass in it, but there's charge.)
+  - Note: If you ask where the mass is, the atom is nearly empty. But the electron, with its charge, is spread through all of it. Both answers are good, if your child can say what they mean.
+  - Think: If the nucleus is so small, what does your hand meet when you put it on a table?
+### a2 · A dot cloud: where is it likely to be? (15 min)
+- **record:** Write how many dots there are in the middle circle, in the next ring, in the outer ring and outside. Say in one sentence what your cloud looks like.
 - **a2s1 (4 min)**  
-  *Parent does:* Draw a small cross in the middle of a sheet. Draw three rings round it, 2, 4 and 6 centimetres from the cross. A round lid or a compass will help.  
-  *Parent says:* This is a target. The cross is the nucleus. We will make a cloud of dots round it.  
-  *Child mode:* Draw a cross and three rings round it.
-  - Note: The rings need not be perfect. The aim is only to count the dots in each ring.
+  *Parent does:* Draw the cross and the three circles. A compass is easiest, but circles drawn by hand are fine.  
+  *Parent says:* The cross is the nucleus, the middle of an atom. What we make round it will be the cloud.  
+  *Know this first:* An atom has a tiny, heavy middle called the nucleus, and very light particles called electrons around it. In many drawings the electrons go round on rings, but that isn't how it is. Nobody can say exactly where an electron will be found. People can only say where it's likely. Today you'll make a picture like that, with dots. We chose circles 2 centimetres apart only because that's easy to measure and fits on the page.  
+  *Child mode:* Draw a small cross in the middle of a sheet of paper. Then draw three circles round it, 2 centimetres, 4 centimetres and 6 centimetres away from the cross.
+  - Note: The circles are only there to help with counting, so they don't need to be perfect.
 - **a2s2 (6 min)**  
-  *Parent does:* Close your eyes. Hold a blunt pencil about a hand's width above the cross. Aim for the cross and tap one dot. Lift the pencil up, aim again and tap another. Tap 50 dots without looking.  
-  *Parent says:* Aim for the cross each time. Where do you think most dots will land?  
-  *Child mode:* Close your eyes. Aim at the cross. Tap 50 dots.
-  - Ask: Where do you think most dots will land? (good: Close to the cross.; In the middle rings.)
-  - Note: Keep the hand at the same height. Count the taps aloud. A child may peek, and that is fine, but ask them to try not to.
+  *Parent does:* The child taps 50 dots with closed eyes, always aiming at the cross. Count aloud for them.  
+  *Parent says:* Aim at the cross every time. Where will most of them land, do you think?  
+  *Know this first:* Why 50? With only five dots you'd see no pattern, and 50 is enough to see one and still quick to count.  
+  *Child mode:* Close your eyes and hold the pencil a hand's width above the cross. Aim at the cross and tap once. Lift your hand, aim again and tap again. Do this 50 times and keep your eyes closed. Someone else can count.
+  - Ask: Where do you think most of the dots will be? (good: Near the cross.; All over the place!)
+  - Note: The hand should go up to the same height each time. If they peep now and then, it doesn't matter.
 - **a2s3 (5 min)**  
-  *Parent does:* Open your eyes. Count the dots in the middle circle, in the next ring and in the outer ring. Write the numbers. Look at the shape of the cloud.  
-  *Parent says:* Are there more dots near the cross or far from it? Can you tell the path of any single dot?  
-  *Child mode:* Count the dots in each ring. Describe the cloud.
-  - Ask: Can you tell from the dots where the next dot will land? (good: Not exactly. We can only say where it is likely to land.; We can say which ring it is likely to land in.)
-  - Note: Most dots should be close to the cross. If yours are all over the place, tap again with a steadier aim. For an electron, scientists disagree about whether there is a hidden exact place. This activity cannot settle that, because here the spread comes from a wobbly hand.
-  - Think: If you could see only the cloud and not the dots one by one, what would you still know?
+  *Parent does:* Count the dots in each ring and write the numbers down. Look at the whole cloud.  
+  *Parent says:* Could you have told me where dot number 20 would land? And can you tell me where the next one is likely to land?  
+  *Know this first:* Each dot is one try. Where there are many dots, a dot is likely to land, and where there are few, it's less likely. Scientists draw the electron in an atom like this, and call it an electron cloud. It's thick where the electron is likely to be found. All the dots together can belong to just one electron.  
+  *Child mode:* Open your eyes! Count the dots in the middle circle, then between the first and second circle, then between the second and third, and then outside. Where are they close together, and where are there only a few?
+  - Ask: Can you say where the next dot will land? (good: Not exactly, only where it's likely.; Probably near the cross.)
+  - Note: Most dots should be in the two inner parts. If they're all over the page, try again from a little lower. One thing is different with electrons. Your dots are spread out because your hand wobbles. With an electron nobody's hand wobbles, and scientists still argue about why there's only a 'likely' and no exact place.
+  - Think: If somebody gave you only the finished cloud, what could you say about the next dot, and what couldn't you say?
 ### a3 · Give the credit: a thank-you card for someone who was left out (20 min)
-- **record:** On the card, write the person's name, what they did, who was given the credit, and one thing you would say to thank them.
+- **record:** On the card, write the person's name, what they did, who got the credit, and one thing you'd like to say to them.
 - **a3s1 (6 min)**  
-  *Parent does:* Find the lesson cards about Harvey Fletcher and the charge on the electron. Find the cards about Bibha Chowdhuri and D. M. Bose, about Margaret Todd and the word isotope, and about Marie Curie. Read two of them. Pick one person.  
-  *Parent says:* Which of these people would you like to write to? Why?  
-  *Child mode:* Read about two people. Pick one.
-  - Note: Use only what the lesson cards say. Do not add dates or facts from memory. If your child wants to write about someone else, help them to look the person up in a library book.
+  *Parent does:* Read the four short stories together. The child chooses one person.  
+  *Parent says:* Who would you like to write to? Why?  
+  *Know this first:* Harvey Fletcher was a student in Chicago. Around 1909 he did much of the work when his teacher Robert Millikan measured the charge of an electron, one of the very light particles in every atom. Fletcher's name was left off the first paper, and only Millikan got the Nobel Prize.
+
+Bibha Chowdhuri worked in Calcutta. In the early 1940s she and D. M. Bose found the tracks of a new particle from space. A few years later a team in England, with better material, got the credit.
+
+Margaret Todd was a doctor and writer in Scotland. She thought of the word 'isotope', which every chemist uses. People remember Frederick Soddy, who used it, and hardly anyone knows it was hers.
+
+Lise Meitner was a physicist from Austria. In 1938 she and her nephew Otto Frisch explained that the heavy middle of a uranium atom had split in two. Only Otto Hahn got the Nobel Prize for it.  
+  *Child mode:* Read about these four people, or ask someone to read it to you. Which one would you like to thank? Choose one.
+  - Note: Use only what the stories say, so that nothing untrue gets into the card. If your child would like to write to someone else, look that person up together first.
 - **a3s2 (8 min)**  
-  *Parent does:* Write the card. Put the person's name, what they did, who got most of the credit, and a line of thanks. Draw a picture on the front, such as a gold atom or a photographic plate.  
-  *Parent says:* What did this person do? Who got the credit? What would you say to thank them?  
-  *Child mode:* Write the card. Say what the person did. Say who got the credit. Add a thank-you line.
-  - Ask: Why might a person's work be forgotten? (good: Those with power may be listed first.; Women and workers in small labs were often left out.)
-  - Ask: Does it change the science if the wrong person gets the credit? (good: The science is the same, but the story is not true.; It changes who gets to carry on the work.)
-  - Note: Credit is sometimes debated, and historians do not always agree. Say what the lesson says, and say 'the lesson says'. It is fine to be unsure.
+  *Parent does:* Write and draw the card.  
+  *Parent says:* What did they do? What would you like to say to them?  
+  *Child mode:* Fold a sheet of paper to make a card. Write the person's name, what they did, and who got most of the credit. Then write your thank-you, in your own words. Draw something on the front that goes with their work.
+  - Ask: Why was this person left out, do you think? (good: Someone more powerful was named first.; She was a woman, and people didn't expect it then.)
+  - Ask: Is the science different if the wrong person gets the credit? (good: No, but the story isn't true then.; Other children never hear who did it.)
+  - Note: Historians don't always agree on who should get how much credit, so 'many people say' is a good way to put it.
 - **a3s3 (6 min)**  
-  *Parent does:* Read the card aloud to a grown-up or a friend. Talk about why it matters who is remembered. Keep the card.  
-  *Parent says:* Why does it matter who is remembered? Whose name do you think should be in the books?  
-  *Child mode:* Read your card aloud. Talk about why credit matters.
-  - Ask: Why does it matter who is remembered in science? (good: People remember who they can follow.; Children see who can be a scientist.)
-  - Note: There is no single right answer. Let the child think. You may ask: what would you do if you were the one left out?
-  - Think: Is there someone in your own life who did a lot of work and did not get thanked?
+  *Parent does:* The child reads the card aloud. Talk about it, and keep it where others can see it.  
+  *Parent says:* Why does it matter who is remembered?  
+  *Child mode:* Read your card to someone at home or to a friend. Did they know this name?
+  - Ask: Why does it matter who is remembered? (good: It's only fair.; Then others think they can do it too.)
+  - Note: There's no one right answer. You could ask what your child would do if it happened to them.
+  - Think: Is there someone in your own life who did a lot of work and nobody thanked them?
 
 ## Projects
-### p1 · The kitchen table of elements: find ten elements at home (70 min, 5 days)
-- **safety:** Look at things only. Do not open batteries, bulbs, thermometers or tins of chemicals. Do not taste. Keep away from flames and sharp edges.
-- **record:** Make a table with these columns: the item, the element, its number of protons, and whether the element is pure or joined to another. Then make a poster.
-- **schedule:** day 1: Search the kitchen for carbon, aluminium, iron and copper. Write each find in the list. (15 min); day 2: Search the bathroom, the toolbox and the stationery for more elements, and find the elements in water, salt and chalk. (15 min); day 3: Draw a nucleus and an electron cloud for the smaller elements. Write the proton number in each nucleus. (15 min); day 4: Ask a friend or a grown-up to guess which things on your list are elements and which are joined. (10 min); day 5: Make the poster and show it. (15 min)
+### p1 · Ten elements at home (70 min, 5 days)
+- **safety:** Only look at the things. Don't open batteries, bulbs, thermometers or tins, and don't taste anything. Stay away from flames and sharp edges. If you use a magnet, keep small ones away from little children, because swallowing them is an emergency.
+- **record:** Make a table with four columns: the thing, the element in it, its number of protons, and whether the element is alone or joined with others. Then make a poster.
+- **schedule:** day 1: Search the kitchen for carbon, aluminium, iron and copper. Write each find in the list. (15 min); day 2: Search the bathroom, the toolbox and the stationery for more elements, and find the elements in water, salt and chalk. (15 min); day 3: Draw an atom for four of the elements, with the number of protons in the nucleus. (15 min); day 4: Ask someone to guess which things on your list are one element and which are joined. (10 min); day 5: Make the poster and show it. (15 min)
 - **p1s1 (15 min)**  
-  *Parent does:* Search the kitchen for items made of one element. Pencil lead and charcoal are carbon, which has 6 protons. Aluminium foil is aluminium, which has 13 protons. An iron nail or an old iron tawa is mostly iron, with 26 protons. A copper wire or vessel is copper, with 29 protons. Write each find and its number in the table.  
-  *Parent says:* Which things in the kitchen do you think are made of just one element? Which numbers tell you which element it is?  
-  *Child mode:* Search the kitchen. Write each find, its element and its number of protons.
-  - Ask: If two things are both iron, what do their atoms share? (good: The same number of protons, 26.; The proton number is what makes them iron.)
-  - Note: Steel is mostly iron. Pencil lead is graphite, which is carbon. A tawa may be iron or steel. Only look and test with a magnet. Iron should stick to a magnet, and aluminium and copper should not.
+  *Parent does:* Find the four things in the picture and write the element and its number of protons in the table.  
+  *Parent says:* What do you think this is made of? Is it one element?  
+  *Know this first:* Everything is made of atoms, and every atom has a tiny middle called the nucleus. In it there are particles called protons. The number of protons says what kind of atom it is. If a thing has only one kind of atom in it, we call that an element. Gold is one and iron is one. There are 118 elements that we know. You can't count protons at home, but physicists have measured them with X-rays for every element, and the numbers here come from that.  
+  *Child mode:* Look for four things in the kitchen that are made of just one element, or almost: a pencil (the black part is carbon, 6 protons), aluminium foil (aluminium, 13), an iron nail or tawa (iron, 26) and a copper wire or pot (copper, 29). Write each one in your table.
+  - Ask: If two things are both iron, what's the same about their atoms? (good: They all have 26 protons.; The number of protons.)
+  - Note: Steel is mostly iron with a little carbon in it. Most iron things stick to a magnet, though some stainless steel doesn't. Aluminium and copper don't stick.
 - **p1s2 (15 min)**  
-  *Parent does:* Search the bathroom, a toolbox and a pencil case. A steel spoon or a nail is mostly iron. Add the elements that are joined: water holds hydrogen, 1 proton, and oxygen, 8 protons. Salt holds sodium, 11 protons, and chlorine, 17 protons. Chalk holds calcium, 20 protons, with carbon and oxygen.  
-  *Parent says:* Which of these things are one element, and which are two or more joined together? How can you tell?  
-  *Child mode:* Search for more things. Mark which ones are joined elements.
-  - Ask: Why is water not an element? (good: It has two kinds of atom joined, hydrogen and oxygen.; An element has only one kind of atom.)
-  - Note: Do not open a battery or a light bulb. Do not use a mercury thermometer. Only look at things that are whole. If your family has a gold ring, gold has 79 protons. That is a nice extra and it is not needed.
+  *Parent does:* Add water, salt and chalk to the table. With the four from the kitchen that makes nine elements: carbon, aluminium, iron, copper, hydrogen, oxygen, sodium, chlorine and calcium. Find one more, for example gold (79) in a ring, silver (47) or the zinc (30) on a shiny grey bucket.  
+  *Parent says:* Salt looks like one thing. What are the two elements in it?  
+  *Know this first:* Atoms of different elements can join, and then you get something new. Sodium is a soft metal and chlorine is a green gas, and joined together they are the salt you eat.  
+  *Child mode:* Now look for things in which elements are joined. In water it's hydrogen (1 proton) and oxygen (8). In salt it's sodium (11) and chlorine (17). In chalk it's calcium (20), with carbon and oxygen. Write them down and mark them as joined. With the four from the kitchen that makes nine elements. For the tenth, look for gold (79 protons) in a ring, silver (47), or a shiny grey bucket, which is covered with zinc (30).
+  - Ask: Why isn't water an element? (good: It has two kinds of atoms in it.; It's hydrogen and oxygen joined.)
+  - Note: Only look at the things, and don't open anything. You can't see from outside what's joined. Chemists found that out by taking the things apart.
 - **p1s3 (15 min)**  
-  *Parent does:* Pick four elements from your list. Draw a nucleus as a small circle and write the number of protons inside it. Draw the same number of electron dots in a cloud round it. For carbon, draw 6 dots. For aluminium, draw 13. For iron and copper, write the number and say the dots are too many to draw.  
-  *Parent says:* How many electrons does an atom with no charge have? Where do you draw them?  
-  *Child mode:* Draw a nucleus and a cloud for four elements. Write the proton number.
-  - Ask: Why do you draw the same number of electron dots as protons? (good: So that the charges cancel.; An atom with no overall charge has equal numbers.)
-  - Note: The cloud is drawn as shaded dots, not as little balls on tracks. The electrons are not placed exactly. Say that a drawing is a model.
+  *Parent does:* Draw four atoms, with the proton number in the nucleus and the electrons as dots in a light cloud.  
+  *Parent says:* How many electrons does it need, so that it has no charge?  
+  *Know this first:* Around the nucleus there are electrons. A proton has one plus charge and an electron has one minus charge. If there are equal numbers of both, they cancel, and the whole atom has no charge. That's why you draw as many dots as protons.  
+  *Child mode:* Choose four of your elements. For each one, draw a small circle for the nucleus and write the number of protons in it. Then draw just as many dots around it, for the electrons. For carbon that's 6 dots. If there are too many dots to draw, just write the number.
+  - Ask: Why as many dots as protons? (good: So that plus and minus are equal.; Otherwise the atom would have a charge.)
+  - Note: Any places for the dots will do. Nobody can say exactly where an electron is.
 - **p1s4 (10 min)**  
-  *Parent does:* Ask a friend or a grown-up to look at your list and guess which things are one element and which are joined. Then show them your answers.  
-  *Parent says:* Did they guess the same as you? Which one surprised them?  
-  *Child mode:* Ask someone to guess. Show your answers.
-  - Ask: Which item was hardest to decide? (good: Steel, because it is a mixture that is mostly iron.; Salt, because it looks like one thing but is two elements.)
-  - Note: Some answers are hard, because many everyday things are mixtures. That is an honest point. Say it.
+  *Parent does:* Let someone guess, and then show them the answers.  
+  *Parent says:* Which one did they get wrong? Did it surprise you too?  
+  *Child mode:* Cover the last column of your table. Ask someone at home which of your things are one element and which are joined. Did they get them right?
+  - Ask: Which one was the hardest? (good: Salt, because it looks like one thing.; Steel, because it's a mixture.)
+  - Note: Steel isn't easy. It's nearly all iron with a little carbon mixed in, so it's a mixture.
 - **p1s5 (15 min)**  
-  *Parent does:* Make a poster. Draw each element's name, the item that holds it, and its number of protons in a big circle. Put it where the family can see it. Add one question you still have.  
-  *Parent says:* What do all the things in your home have in common at the smallest level?  
-  *Child mode:* Make the poster. Put it on the wall.
-  - Ask: What does a neem tree, a crow and a steel spoon share at the smallest level? (good: They are all built from protons, neutrons and electrons.; The same three kinds of particle.)
-  - Note: This is the point of the project. The world's variety comes from number and arrangement of the same few particles. If you miss a day, do two steps in one sitting. Days 1 to 3 can be done in any order.
-  - Think: If everything is built from the same three particles, what makes a spoon different from a crow?
+  *Parent does:* Make the poster and put it up.  
+  *Parent says:* What do all these things have in common, deep inside?  
+  *Child mode:* Make a poster with a circle for each of your ten elements. Write the name, the number of protons, and where you found it. Put it up where everyone can see it. At the bottom, write one question you still have.
+  - Ask: What do a neem tree, a crow and a steel spoon have in common? (good: They're all made of atoms.; Protons, neutrons and electrons, all three of them.)
+  - Note: If you missed a day, do two steps together. Ten is only a number we chose, and a poster with eight is fine.
+  - Think: If it's the same three particles everywhere, what makes a spoon so different from a crow?
 
 ## Challenges
-### ch1 · A shield for a beam: how thin can you make a wall that hides a torch? (30 min)
-- **problem:** Build a wall from things at home that hides the glow of a torch in a dark place. Use as few layers and as little thickness as you can. There is more than one good answer.
-- **your turn:** Design your own wall from what you have at home. Test it three times and write the thickness. What does your wall stop well, and what could still get past it? Do you think any wall could stop everything?
-- **constraints:** Use only things from home, such as paper, newspaper, foil, cloth, cardboard and plastic bags.; Work in a dark cupboard or a dark room. Never look straight into the torch.; Test each wall three times and write what you see.; Count the layers, and measure the thickness of the thinnest wall that hides the glow.; Use a battery torch or a phone torch. Use no mains electricity.
-- **general:** Stack sheets of paper until the glow is hidden, and count them.; Use a layer of foil, which hides the glow in one thin layer.; Fold a sheet several times to make a thick wall in a small space.
-- **creative:** Sandwich foil between two sheets of paper, so that the foil cannot tear.; Make a bent wall like a tunnel, so that light cannot slip past the sides.; Use a thick dark cloth with a layer of cardboard, so that a soft wall holds a hard one.
+### ch1 · Build a shield: how thin can a wall be and still stop the light of a torch? (30 min)
+- **problem:** Build a small wall from things at home that stops the light of a torch in a dark room. Use as little as you can. There's more than one good answer.
+- **your turn:** Design your own wall and test it three times. Write down what it's made of and how thick it is. What does it stop well? What could still get past it?
+- **constraints:** Use only things from home, such as paper, newspaper, foil, cloth, cardboard and plastic bags.; Work in a dark room. Never look straight into the torch, because the bright light can hurt your eyes. Look at the wall of the room.; Test each of your walls three times and write down what you see.; Count the layers, and measure how thick your best wall is.; Use only a battery torch or the torch of a phone.
+- **general:** Stack sheets of paper until the light is gone, and count them.; Use one layer of foil.; Fold one large sheet a few times.
+- **creative:** Put the foil between two sheets of paper, so that it can't tear.; Make the wall into a tunnel around the front of the torch, so that no light gets past the sides.; Use thick dark cloth with cardboard behind it.
 - **ch1s1 (5 min)**  
-  *Parent does:* Go into a dark cupboard or a dark room. Lay the torch on a table pointing at the wall. Hold one sheet of paper in front of the torch. Look at the glow from the side, not from the front. Write what you see.  
-  *Parent says:* How much of the glow gets through one sheet of paper? Can you see the torch's glow?  
-  *Child mode:* Test one sheet of paper. Write how much glow gets through.
-  - Note: Never look into the torch. Look at the glow on the wall or on a sheet. The test shows the idea of a shield. Radioactivity is not light, and real shields use thick materials such as lead or concrete.
+  *Parent does:* Lay the torch down so that it shines at a wall about one metre away. Hold one sheet of paper against the front of the torch and look at the patch of light on the wall.  
+  *Parent says:* How much light gets through one sheet?  
+  *Know this first:* A shield is a layer that stops something from getting through. In hospitals and power stations there are shields of lead or thick concrete, because of the rays from radioactive atoms. (These are atoms that change on their own and throw out particles or rays.) Light is a different thing, but the question is the same: how much do I need, so that nothing I can notice gets through?  
+  *Child mode:* Go into a dark room. Lay the torch on a table so that it shines at the wall. Hold one sheet of paper right in front of it. Look at the wall, never into the torch. Can you still see the light there?
+  - Note: Sit beside or behind the torch, so that nobody looks into it.
 - **ch1s2 (10 min)**  
-  *Parent does:* Add one sheet of paper at a time to the wall. Count how many it takes until you cannot see any glow. Do this three times and write the counts.  
-  *Parent says:* How many sheets did it take? Was it the same each time? What could change the count?  
-  *Child mode:* Add paper one sheet at a time. Count how many hide the glow.
-  - Ask: Why does adding more layers help? (good: Each layer stops some of the light.; Light that gets through one layer meets the next.)
-  - Note: The count of sheets depends on the paper. Newspaper and plain paper differ. Write the kind of paper next to the count.
+  *Parent does:* Add sheets one at a time and count them until the patch of light is gone. Repeat twice.  
+  *Parent says:* How many did it take? Was it the same number each time?  
+  *Child mode:* Add one more sheet, and then another. Count how many sheets it takes until you can't see any light on the wall. Do it three times.
+  - Ask: Why does one more sheet help? (good: Each sheet stops some of the light.; What gets through one sheet meets the next one.)
+  - Note: Count again after your eyes have got used to the dark. You'll probably need more sheets then, and that's worth talking about.
 - **ch1s3 (10 min)**  
-  *Parent does:* Try other materials. Test one layer of foil, one of cloth, one of cardboard and one of a plastic bag. Then try mixing them, such as foil between two sheets of paper. Find the thinnest wall that hides the glow.  
-  *Parent says:* Which material hides the glow best in one layer? Which mix is thinnest?  
-  *Child mode:* Test foil, cloth and cardboard. Find the thinnest wall.
-  - Ask: Which material would you use first for a real shield? Why? (good: The one that blocks the most for its thickness.; The one that works with fewer layers.)
-  - Note: Foil usually hides the glow in one layer, but it may tear. Keep an open mind. Different materials stop different things. A real wall for radioactivity must be tested with the right instruments, and never by children.
+  *Parent does:* Test one layer of each material, then mixes of them.  
+  *Parent says:* Which one stops the most with just one layer?  
+  *Child mode:* Now try one layer of foil, one of cloth, one of cardboard and one of plastic bag. Then put two things together, if you like. Which wall is the thinnest one that still stops the light?
+  - Ask: Which one would you choose, and why? (good: The one that stops the light with the thinnest layer.; Foil with paper on both sides, because foil tears.)
+  - Note: Foil usually stops all of it in one layer, unless it has a hole. For rays from radioactive atoms it's different. Paper stops some kinds, and for others you need thick lead.
 - **ch1s4 (5 min)**  
-  *Parent does:* Choose your thinnest working wall. Measure its thickness. Write why it works, and one way to improve it.  
-  *Parent says:* Which wall do you think is the best? Why? Is there only one best wall?  
-  *Child mode:* Pick your best wall. Write why it works.
-  - Note: Do not rank the walls. Two walls with different layers can both be good. If two walls both hide the glow, say that both are good answers.
-  - Think: What would you do if the torch were ten times brighter?
+  *Parent does:* Choose the best wall, measure it and write about it.  
+  *Parent says:* Why this one? What would you change?  
+  *Know this first:* One sheet is too thin for a ruler. But ten of them on top of each other are ten times as thick, and that you can measure. Then you divide by 10 and get the thickness of one.  
+  *Child mode:* Choose your best wall. How thick is it? If it's too thin to measure, stack ten layers of the same stuff, measure the stack and divide by ten. Write down why your wall works and what you'd make better.
+  - Note: Don't put the walls in order. Two very different ones can both be good.
+  - Think: What would you have to change if the torch were ten times brighter?
 
 ## Worksheets
 ### Parts, tests and sizes (core) (core, 15 questions)
 1. (sort) Sort each one by its electric charge.  
-   **Answer:** a proton → Positive; an electron → Negative; a neutron → No charge; a whole nucleus → Positive. *Why:* A nucleus holds protons and neutrons. The neutrons add no charge, so the protons make the nucleus positive.
+   **Answer:** a proton → Positive; an electron → Negative; a neutron → No charge; a whole nucleus → Positive. *Why:* The neutrons in a nucleus have no charge, and the protons are plus. So the whole nucleus is plus.
 2. (match) Match each part to its place and its charge.  
-   **Answer:** proton → in the nucleus, positive; neutron → in the nucleus, no charge; electron → outside the nucleus, negative. *Why:* The nucleus holds the two heavy kinds of particle. The light electrons are in the cloud round it.
+   **Answer:** proton → in the nucleus, positive; neutron → in the nucleus, no charge; electron → outside the nucleus, negative. *Why:* The two heavy kinds of particles are in the nucleus. The light electrons are in the cloud around it.
 3. (truefalse) Almost all of an atom's mass is in its nucleus.  
-   **Answer:** True. *Why:* True. The nucleus is a tiny part of the atom's width, but it holds nearly all the mass. Electrons are far lighter.
-4. (mcq) Marbles rolled under a board from ten spots all come out the far side without turning. What can you say?  
-   Options: It is a round object / It is a triangle / The hidden object is not on those paths  
-   **Answer:** The hidden object is not on those paths. *Why:* A marble that goes straight through met nothing. It tells you where the object is not. A round or triangular shape would have turned some of them.
+   **Answer:** True. *Why:* True. The nucleus is a tiny part of the atom's width, but the electrons around it are so light that they hardly count.
+4. (mcq) You roll marbles under a board from ten spots, and all of them come out on the far side without turning. What can you say?  
+   Options: The hidden thing is round / The hidden thing is a triangle / The hidden thing isn't on those ten lines  
+   **Answer:** The hidden thing isn't on those ten lines. *Why:* A marble that goes straight through met nothing. So it tells you where the hidden thing is not. A round thing or a triangle on that line would have turned some of them.
 5. (fill) The number of ____ in a nucleus decides which element an atom is.  
-   **Answer:** ['protons', 'proton']. *Why:* Every atom of one element has the same number of protons. The number of neutrons can change, and the atom is still the same element.
+   **Answer:** ['protons', 'proton']. *Why:* All atoms of one element have the same number of protons. The number of neutrons can be different, and it's still the same element.
 6. (order) Put these discoveries in order.  
-   **Answer:** ['The electron is found', 'The nucleus is found', 'The proton is named', 'The neutron is found']. *Why:* Each discovery used the one before it. Finding the electron showed atoms have parts. The nucleus came from the bounce-back test. The proton and the neutron were found in the nucleus later.
-7. (write) A friend says you cannot know what is inside a closed box without opening it. What would you reply?  
-   **Answer:** A good answer says that you can learn a lot from what comes back when you tilt, tap, weigh or roll things at the box. It adds that your picture may be wrong and that more tests can improve it.. *Why:* A strong answer names a way to get evidence without looking, and says that the picture can be improved but never proved perfect.
-8. (draw) Draw the atom as scientists picture it today. Show a nucleus and an electron cloud. Label both.  
-   **Answer:** A tiny dot or small ball at the middle labelled nucleus, with protons and neutrons inside. A big shaded fuzzy cloud round it labelled electron cloud, thick near the middle and thin at the edge.. *Why:* The cloud is shaded, not drawn as balls on rings, because it shows where an electron is likely to be found.
-9. (perspective) Is the picture of electrons circling like planets useful or misleading?  
-   **Answer:** Answers vary. A strong answer says the ring picture is useful for a first look and for counting electrons. The cloud picture is needed to explain how atoms behave. Neither is called wrong, but one leaves out more than the other.. *Why:* Both views are fair. The ring picture is a simplified model, and the cloud fits more measurements.
-10. (count) A model atom is 5 metres wide. Its model nucleus is 50,000 times narrower. How many millimetres wide is that?  
-   **Answer:** 0.1. *Why:* 5 metres is 5,000 millimetres. 5,000 ÷ 50,000 = 0.1 millimetre, which is about the width of a hair.
+   **Answer:** ['The electron is found', 'The nucleus is found', 'The proton is named', 'The neutron is found']. *Why:* First Thomson found the electron, in 1897, and then people knew that an atom has parts. The particles that came back from the gold showed the nucleus, in 1911. In 1920 the proton got its name, and the neutron was found last, in 1932.
+7. (write) A friend says, 'You can't know anything about a closed box without opening it.' What would you say?  
+   **Answer:** You can find out a lot from what comes back when you tilt it, tap it, weigh it or roll something at it. Your picture may not be quite right, but more tests make it better.. *Why:* A good answer names a way to find out without looking, and says that the picture can still change.
+8. (draw) Draw an atom as scientists picture it today. Show the nucleus and the electron cloud, and write their names.  
+   **Answer:** A tiny dot in the middle with the name nucleus. Around it many dots or soft shading with the name electron cloud, thick near the middle and thin further out.. *Why:* The cloud is drawn with dots and not with balls on rings, because it shows where an electron is likely to be found.
+9. (perspective) Electrons going round like planets: is that a useful drawing, or does it mislead us?  
+   **Answer:** Answers can differ. A good one says that the rings are fine for a first look and for counting electrons, and that you need the cloud to say how atoms really behave.. *Why:* Both of them have a point. The rings are a simple drawing, and the cloud fits what people have measured.
+10. (count) You imagine an atom that is 5 metres wide. Its nucleus is 50,000 times narrower. How many millimetres wide is that? (5 metres is 5,000 millimetres.)  
+   **Answer:** 0.1. *Why:* 5,000 ÷ 50,000 = 0.1, so it's one tenth of a millimetre, about as thin as a thick hair.
 11. (mcq) Which of these is a use of radioactive atoms?  
    Options: Finding the age of old charcoal / Making a torch brighter / Cooking rice faster  
-   **Answer:** Finding the age of old charcoal. *Why:* Radioactive carbon in charcoal changes at a steady rate, so it works as a clock. A torch and a cooker work in other ways.
+   **Answer:** Finding the age of old charcoal. *Why:* A radioactive kind of carbon changes at a steady speed, so it's like a clock in the charcoal. A torch and a cooker have nothing to do with it.
 12. (truefalse) J. J. Thomson found the electron by looking at atoms through a very strong microscope.  
-   **Answer:** False. *Why:* False. Nobody can see atoms with an ordinary microscope. Thomson bent a glowing beam with magnets and charged plates and worked out what it was made of.
+   **Answer:** False. *Why:* False. You can't see inside an atom with a microscope. Thomson bent a beam with charged plates and magnets, and worked out from that what the beam was made of.
 13. (fill) To find a hidden shape, send something at it and study what comes ____.  
-   **Answer:** ['back', 'off', 'out']. *Why:* What bounces back or turns tells you where the shape is. The same idea found the nucleus.
+   **Answer:** ['back', 'off', 'out']. *Why:* What comes back tells you where the hidden thing is. People found the nucleus in the same way.
 14. (write) Write one question about atoms that nobody can answer yet.  
-   **Answer:** Examples: do electrons and quarks have parts? What is electric charge? Why is there so little antimatter? Why does one nucleus change now and not later?. *Why:* A good open question is one that a test might answer one day.
+   **Answer:** For example: is there anything inside an electron? What is electric charge? Does an electron have an exact place when nothing meets it?. *Why:* Any question that nobody has answered is good. It's even better if you can think of a test for it.
 15. (odd) Which is the odd one out, and why? Proton, neutron, electron, nucleus.  
-   **Answer:** The nucleus, because it is a group of particles. The other three are each one kind of particle.. *Why:* A nucleus is made of protons and neutrons, so it is not one kind of particle.
+   **Answer:** The nucleus, because it's made of protons and neutrons together. The other three are single particles. (Or the electron, because it's the only one that's not in the nucleus.). *Why:* There can be more than one good answer, as long as you can say why.
 ### Reasoning from bounces (stretch) (stretch, 15 questions)
-1. (mcq) A marble comes out on the far side, 20 centimetres to the left of where you aimed. What does that suggest?  
-   Options: The board is too high / It hit a slanting side or a corner / The object has only flat sides facing it  
-   **Answer:** It hit a slanting side or a corner. *Why:* A marble that hits a slanting side or a corner is turned off its path. A marble that hits a flat side head-on comes straight back. A high board would not turn it.
-2. (mcq) A model says all particles go straight through. A test shows a few bounce back. What should scientists do?  
-   Options: Change the model / Ignore the few that bounced / Stop doing tests  
-   **Answer:** Change the model. *Why:* A model is kept only while it fits the evidence. A few bounces that the model cannot explain are a reason to change it.
+1. (mcq) You roll a marble straight across. It comes out on the far side, but 20 centimetres to the left. What did it probably meet?  
+   Options: Nothing at all / A slanting side or a corner / A flat side that faced it  
+   **Answer:** A slanting side or a corner. *Why:* A slanting side or a corner turns a marble off its path. A flat side that faces it would send it straight back. If it had met nothing, it would have come out straight across.
+2. (mcq) A model says that all the particles will go straight through. In the test a few come back. What should scientists do?  
+   Options: Change the model / Forget the few that came back / Stop testing  
+   **Answer:** Change the model. *Why:* We keep a model only as long as it fits what we see. If it can't explain those few, something in it has to change.
 3. (truefalse) An atom's width is set mostly by where its electrons are, not by its nucleus.  
-   **Answer:** True. *Why:* True. The electron cloud fills the atom. The nucleus holds the mass but is a tiny part of the width.
-4. (fill) The nucleus holds nearly all an atom's ____, but little of its width.  
-   **Answer:** ['mass']. *Why:* The nucleus is small and very heavy. The light electrons spread out to make the width.
-5. (sort) Sort each change by what it does to the element.  
-   **Answer:** adding one proton → Makes a different element; adding one neutron → Stays the same element; losing one electron → Stays the same element; losing one proton → Makes a different element. *Why:* The number of protons names the element. Neutrons and electrons can change and the element stays. A change in the number of protons gives a different element.
-6. (match) Match each drawing to the finding that made scientists drop it.  
-   **Answer:** A solid ball with no inside → Electrons were found coming out of every metal; A bun with raisins → A few fast particles bounced straight back; Electrons circling like planets → Such atoms would give off light and collapse, and they do not. *Why:* Each drawing met a result that it could not explain. That is how models are improved.
+   **Answer:** True. *Why:* True. The electron cloud fills the whole atom. The nucleus has nearly all the mass, but it's only a tiny speck in the middle.
+4. (fill) The nucleus has nearly all the ____ of an atom, though it's only a tiny part of its width.  
+   **Answer:** ['mass']. *Why:* The nucleus is small and very heavy. The light electrons are spread out around it and make the atom as wide as it is.
+5. (sort) What happens to the element? Sort each change.  
+   **Answer:** adding one proton → Makes a different element; adding one neutron → Stays the same element; losing one electron → Stays the same element; losing one proton → Makes a different element. *Why:* Only the number of protons decides which element it is. You can change the neutrons or the electrons, and it's still the same one.
+6. (match) Match each drawing of the atom with the reason why people gave it up.  
+   **Answer:** A hard ball with nothing inside → Electrons came out of every metal; A bun with raisins → A few fast particles came straight back; Electrons going round like planets → They would lose energy and fall into the nucleus. *Why:* Each time something didn't fit the drawing, and so people had to make a new one.
 7. (order) Put these in order from widest to narrowest.  
-   **Answer:** ['A human hair', 'An atom', 'A nucleus', 'A proton']. *Why:* A hair is wider than the atoms in it. An atom is far wider than its nucleus. A proton is a part of a nucleus, so it is narrower again.
-8. (write) Explain why twenty more rolls improve your drawing but cannot prove it is perfect.  
-   **Answer:** Each new roll tests one more path, so gaps in the drawing get filled. But some paths are never tried. A shape that fits every roll could still differ in a place that nobody tested.. *Why:* A strong answer says evidence can raise our trust in a picture without proving it.
-9. (draw) Draw how an electron cloud differs from a planet's track. Use dots or shading, and label both.  
-   **Answer:** A planet's track drawn as a single ring with a dot on it, labelled track. An electron cloud drawn as shaded dots, thick near the middle and thin at the edge, labelled cloud.. *Why:* A track says where the thing is at every moment. A cloud says only where it is likely to be found.
-10. (perspective) What is an electron in an atom?  
-   **Answer:** Answers vary. A strong answer asks for a test whose result differs between the views. Tests so far give the same result for all three, so no view is marked right.. *Why:* All three views give the same predictions so far. Scientists still disagree about what the cloud means.
-11. (mcq) Why do the electrons of a big atom not all sit in the lowest level?  
-   Options: They push each other too hard to stay together / The nucleus pushes them out / No two can share one state, so some go higher  
-   **Answer:** No two can share one state, so some go higher. *Why:* The exclusion principle says that two electrons cannot be in exactly the same state. The lowest level takes two, and the rest stack up above them.
-12. (count) In a model atom 120 metres wide, the nucleus is 60,000 times narrower. How many millimetres wide is the nucleus?  
-   **Answer:** 2. *Why:* 120 metres is 120,000 millimetres. 120,000 ÷ 60,000 = 2 millimetres, about a mustard seed.
+   **Answer:** ['A human hair', 'A gold atom', 'A gold nucleus', 'A proton']. *Why:* A hair has very many atoms across it. An atom is far wider than its nucleus. And a proton is only one part of a nucleus (when the nucleus has more than one).
+8. (write) Twenty more rolls make your drawing better. Why can't they prove that it's perfect?  
+   **Answer:** Every new roll tries one more path, so the gaps get smaller. But there are always paths that nobody tried, and the thing could be different just there.. *Why:* More evidence can make us more sure. It can't prove that nothing else is possible.
+9. (draw) Draw the track of a planet. Next to it, draw the cloud of an electron. Write the names under them.  
+   **Answer:** The track is one ring with a dot on it. The cloud is many dots, close together near the middle and few further out.. *Why:* The track says where the planet will be at each moment. The cloud only says where the electron is likely to be found.
+10. (perspective) Scientists use the same cloud for the electron, but they don't agree on what the electron itself is doing.  
+   **Answer:** Answers can differ. A good one asks for a test that comes out differently for each view. So far they all give the same results, so nobody can say which one is right.. *Why:* All three give the same answers in every test so far, and scientists still argue about it.
+11. (mcq) Two electrons in an atom can never be in exactly the same state, and the lowest level has room for just two. Where does the third electron of a lithium atom go?  
+   Options: Into the lowest level too / Into the nucleus / Into a higher level, further out  
+   **Answer:** Into a higher level, further out. *Why:* The lowest level is full with two. So the third one has to go to the next level, and that's why lithium atoms are bigger than helium atoms.
+12. (count) An atom is blown up until it's 120 metres wide. That's 120,000 millimetres. Its nucleus is 60,000 times narrower. How many millimetres wide is it?  
+   **Answer:** 2. *Why:* 120,000 ÷ 60,000 = 2 millimetres, about as big as a mustard seed.
 13. (truefalse) Gold and lead atoms are built from different kinds of particle.  
-   **Answer:** False. *Why:* False. Both are built from protons, neutrons and electrons. Only the numbers differ.
-14. (write) Three times, people thought they had found the smallest piece. What would you need to see before saying electrons are the smallest?  
-   **Answer:** Tests at higher and higher energies that find no size and no parts, from many experiments. A good answer adds that a bigger machine might still find something, so we can only say 'so far'.. *Why:* The strongest answers say what is needed and admit that no test can prove there is nothing smaller.
-15. (odd) Which is the odd one out, and why? Carbon dating, a PET scan, reading with a torch, treating cancer.  
-   **Answer:** Reading with a torch, because the other three use radioactive atoms.. *Why:* A torch works by light from a bulb. The others use the changes of radioactive atoms.
+   **Answer:** False. *Why:* False. Both have protons, neutrons and electrons, only not in the same numbers. Gold has 79 protons and lead has 82.
+14. (write) People often thought they had found the smallest piece, and then there was something inside. What would you have to see before you said that electrons are the smallest?  
+   **Answer:** Many tests, with stronger and stronger machines, that find no size and no parts. And still you could only say 'so far', because the next machine may find something.. *Why:* A good answer says what you'd need, and also that no test can prove there's nothing smaller.
+15. (odd) Which is the odd one out, and why? Finding the age of old charcoal, treating cancer with rays, reading with a torch, making electricity from uranium.  
+   **Answer:** Reading with a torch, because the other three use radioactive atoms.. *Why:* A torch gives light from a small bulb or LED. In the other three, something happens in the nuclei of atoms.
 ### What would count as evidence? (challenge) (challenge, 15 questions)
-1. (mcq) Two people draw different shapes, and both fit every roll so far. What should they do next?  
-   Options: Roll from new angles that tell the shapes apart / Choose the one they like best / Stop, because rolls can never help  
-   **Answer:** Roll from new angles that tell the shapes apart. *Why:* A test that gives different results for the two shapes can decide between them. Choosing by liking is not evidence, and stopping gives up too early.
-2. (truefalse) The gold foil test showed what the nucleus is made of.  
-   **Answer:** False. *Why:* False. It showed that a nucleus exists, small, heavy and positive. What is inside it was found later.
-3. (mcq) A test finds an electron at many different distances in the same level. Which picture fits?  
+1. (mcq) Two people draw different shapes, and both of them fit all the rolls so far. What should they do next?  
+   Options: Roll where the two shapes would turn a marble differently / Take the one they like better / Stop, because more rolls never help  
+   **Answer:** Roll where the two shapes would turn a marble differently. *Why:* If a marble should go one way for one shape and another way for the other, that roll can decide between them.
+2. (truefalse) The gold foil test showed that there are protons and neutrons in the nucleus.  
+   **Answer:** False. *Why:* False. It showed only that there's a nucleus, and that it's small, heavy and plus. What's in it was found out later.
+3. (mcq) Hydrogen atoms have one electron. If you find it again and again, in many atoms that are all alike, it's at a different distance from the nucleus each time. Which picture fits?  
    Options: Electrons on fixed tracks / Electrons inside the nucleus / The cloud picture  
-   **Answer:** The cloud picture. *Why:* A cloud has no single distance. A fixed track would always give the same distance. The nucleus is much smaller than the places where electrons are found.
+   **Answer:** The cloud picture. *Why:* On a ring the electron would be at the same distance every time. In a cloud it can be near or far, and some distances are more likely than others.
 4. (fill) An atom has 6 protons and 8 neutrons. Its nucleus holds ____ particles in all.  
-   **Answer:** ['14']. *Why:* 6 + 8 = 14. This is an isotope of carbon with two more neutrons than the usual kind.
-5. (write) What would count as evidence for the cloud picture of the electron? What would count against it?  
-   **Answer:** For: the cloud picture predicts measured colours and sizes of atoms very exactly. Against: a test that finds an electron following one exact path, or a result that the cloud cannot predict. A strong answer says what each would show.. *Why:* Naming evidence on both sides shows you can test an idea and not only believe it.
+   **Answer:** ['14']. *Why:* 6 + 8 = 14. It's an isotope of carbon with two more neutrons than most carbon atoms have.
+5. (write) What would count as evidence for the cloud picture of the electron? And what would count against it?  
+   **Answer:** For it: the cloud gives the right size and the right colours of atoms, again and again. Against it: a test that finds an electron running along one exact path, or something that comes out differently from what the cloud says.. *Why:* If you can say what would count against an idea, you can test it, and you don't only have to believe it.
 6. (perspective) Are electrons real?  
-   **Answer:** Answers vary. A strong answer says that using a thing to make something else happen is a reason to trust it. It also says that a model can be useful without being complete. Neither view is marked right.. *Why:* The disagreement is about how much a useful model tells us about what is really there.
+   **Answer:** Answers can differ. A good one says that using a thing to make something else happen is a good reason to trust that it's there. And a model can be useful even if something is missing from it.. *Why:* The disagreement is about how much a useful model tells us about what is really there.
 7. (odd) Which question is the odd one out? What is charge? How wide is a hydrogen atom? Do electrons have parts?  
    **Answer:** How wide is a hydrogen atom? It has been measured. The others are open questions.. *Why:* Open questions have no agreed answer yet. A width can be measured and has an agreed value.
-8. (draw) Draw a board from above with a hidden shape. Add arrows for three marble paths that would reveal the shape.  
-   **Answer:** A rectangle for the board with a shape in the middle. Three arrows: one passing the shape, one hitting a flat side and coming back, and one bouncing off a corner at an angle.. *Why:* Paths that hit the shape tell you where its edges are. Paths that miss it tell you where it is not.
-9. (match) Match each puzzle to the finding that solved it.  
-   **Answer:** A helium nucleus weighs about as much as four protons but has two → A particle with no charge, the neutron; Protons push each other apart but a nucleus holds together → A stronger attraction that works at very short range; Circling electrons should lose energy and spiral in → Electrons can have only fixed energy levels. *Why:* Each puzzle was a gap between a model and the evidence. A new idea closed each gap, and each idea was then tested.
-10. (write) Write a question about the inside of an atom that nobody can answer. Say what test might help.  
-   **Answer:** Any open question with a test. One example: ask whether electrons have parts, and try a bigger machine. Another: ask why there is little antimatter, and compare matter and antimatter more closely.. *Why:* A good open question names something that could be measured one day.
-11. (mcq) A scan uses radioactive atoms with a very short life. Why is a short life useful?  
-   Options: They make the scan cheaper / They are gone from the body soon after / They cannot be detected  
-   **Answer:** They are gone from the body soon after. *Why:* Atoms that change quickly stop giving off rays soon, so the body is exposed for less time. Short life does not make the atoms hard to detect.
-12. (count) A model nucleus is 1 millimetre wide. The atom is 100,000 times wider. How wide is the model atom, in metres?  
-   **Answer:** 100. *Why:* 1 millimetre × 100,000 = 100,000 millimetres, which is 100 metres, about a cricket ground.
-13. (truefalse) If a better test shows that electrons have a size, the picture of electrons as points must change.  
-   **Answer:** True. *Why:* True. Point-like is the picture that fits every test so far. A test that found a size would force a new picture.
-14. (mcq) Which of these is known to be made of smaller parts?  
-   Options: A proton / An electron / A positron  
-   **Answer:** A proton. *Why:* A proton holds three quarks. No test has found parts in an electron, and a positron is the electron's antimatter twin.
-15. (write) Some people who made discoveries were left out of the credit. Why does that happen, and why does it matter?  
-   **Answer:** Reasons: some people had little power, such as women or workers in small laboratories. Others had poor equipment, or a famous team published first. Why it matters: children may think that only some kinds of people do science, and the true story of how we know is lost.. *Why:* A good answer gives a reason and says what is lost when credit goes wrong.
+8. (draw) Draw a board from above, with a hidden shape under it. Add the paths of three marbles that would help you find the shape.  
+   **Answer:** One marble that goes past the shape and straight through, one that hits a flat side and comes back, and one that hits a corner or a round part and goes off to one side.. *Why:* The ones that hit it tell you where its sides are, and the ones that miss it tell you where it isn't.
+9. (match) Each of these was a puzzle once. Match it with what people found out.  
+   **Answer:** A helium nucleus weighs as much as four protons but has only two → There are particles with no charge in it, the neutrons; Protons push each other away, but the nucleus stays together → A stronger pull works when they almost touch; Electrons going round like planets would fall in → They can't be running on tracks like that. *Why:* Each time, something that people had measured didn't fit their picture. So they looked for what was missing, and then tested it.
+10. (write) Write a question about the inside of an atom that nobody can answer. What test might help?  
+   **Answer:** For example: does an electron have parts? Try a stronger machine. Or: does an electron have an exact place before something meets it? Look for a test where the two answers would come out differently.. *Why:* It's a good question if you can say what one could measure to find out.
+11. (mcq) For a scan, doctors put a few radioactive atoms into the body and watch where they go. They choose atoms that change very quickly, half of them in an hour or two. Why?  
+   Options: It makes the scan cheaper / Hardly any are left in the body the next day / They can't be detected  
+   **Answer:** Hardly any are left in the body the next day. *Why:* When an atom has changed, it gives off no more rays. So after a day hardly any of them are left, and the body meets the rays for only a short time.
+12. (count) A mustard seed 2 millimetres wide is the nucleus of a big model atom. The atom is 50,000 times wider. How wide is it, in metres?  
+   **Answer:** 100. *Why:* 2 millimetres × 50,000 = 100,000 millimetres, and that's 100 metres, nearly as wide as a cricket ground.
+13. (truefalse) In every test so far, electrons look like points with no size. If a better test one day finds that they have a size, that picture has to change.  
+   **Answer:** True. *Why:* True. It's only the picture that fits all the tests up to now.
+14. (mcq) Which of these do we know to have smaller parts inside?  
+   Options: A proton / An electron / Neither of them  
+   **Answer:** A proton. *Why:* There are three quarks in a proton. In an electron no test has found any parts.
+15. (write) Some people found out important things and were left out when others got the credit. Why does that happen, and why does it matter?  
+   **Answer:** Why it happens: women, students and people in small laboratories often had less say, or a more famous team was heard first. Why it matters: it isn't fair, and children get the idea that only some kinds of people do science.. *Why:* A good answer gives a reason, and says what we lose by it.
 
 ## Videos
 - **Rutherford Gold Foil Experiment - Backstage Science** (BackstageScience, 4 min) id `XBqHkraf8iE`: To see the gold foil test drawn step by step, and why a few particles bounced straight back from the centre of the atom. *Check:* 
@@ -697,79 +858,79 @@ Biju stopped walking. He looked at the wall of the lane, lit orange by the stree
 ## Quiz
 1. (mcq) An atom has 5 electrons and no overall charge. How many protons does it have?  
    Options: 3 / 5 / 8  
-   **Answer:** 5. *Why:* An atom with no overall charge has as many protons as electrons, so that the charges cancel.
+   **Answer:** 5. *Why:* Every proton has one plus and every electron has one minus. If the atom has no charge, there must be equal numbers of them.
 2. (mcq) Neutrons have no charge. Why were they hard to find?  
    Options: Magnets and charged plates cannot bend their path / They are far too heavy / They hide inside electrons  
-   **Answer:** Magnets and charged plates cannot bend their path. *Why:* Scientists find charged particles by bending their paths. A particle with no charge does not bend. Neutrons are about as heavy as protons, not too heavy.
-3. (mcq) You roll marbles at a hidden shape. Some come straight back along their path. What does that suggest?  
-   Options: Nothing is there / A round object is there / A flat side faces them  
-   **Answer:** A flat side faces them. *Why:* A flat side sends a marble back the way it came. A round object would turn marbles at many angles. If nothing were there, marbles would pass through.
-4. (mcq) You roll marbles at a hidden shape from only three spots. Why is your drawing weak?  
-   Options: Marbles show only round shapes / Three spots leave most of it untested / A drawing can never improve  
-   **Answer:** Three spots leave most of it untested. *Why:* Each spot tests one path. Most of the shape lies on paths that you did not try. Extra spots and extra rolls make the drawing better.
-5. (mcq) Only a very few particles bounced back from the gold foil. What does that show about the nucleus?  
-   Options: It is as wide as the atom / The foil was too thick / It is a very small target  
-   **Answer:** It is a very small target. *Why:* Most particles missed the nucleus and went through. Only the few that came near it bounced back. A nucleus as wide as the atom would turn most of them.
-6. (mcq) Thomson's beam bent the same way whatever metal he used. What did that show?  
-   Options: Every kind of atom holds electrons / Only one metal has electrons / Electrons are bigger than atoms  
-   **Answer:** Every kind of atom holds electrons. *Why:* The same particles came from every metal, so they are part of every kind of atom. Electrons are far lighter than atoms.
-7. (mcq) A model atom is 100 metres wide. Its model nucleus is 10,000 times narrower. How wide is that?  
+   **Answer:** Magnets and charged plates cannot bend their path. *Why:* People found electrons and protons by bending their paths with charged plates and magnets. A neutron has no charge, so nothing happens to its path. It isn't too heavy, it weighs about the same as a proton.
+3. (mcq) You roll marbles at a hidden thing, and some come straight back the way they went. What does that tell you?  
+   Options: There's nothing there / There's a round thing there / There's a flat side that faces them  
+   **Answer:** There's a flat side that faces them. *Why:* A flat side sends a marble back the way it came. A round thing would send them off at many angles, and if there were nothing, they'd go through.
+4. (mcq) You roll marbles at a hidden thing from only three spots, and then you draw it. Why can't you trust the drawing much?  
+   Options: Marbles can find only round things / Most of it hasn't been tested / A drawing can never get better  
+   **Answer:** Most of it hasn't been tested. *Why:* Each marble tests one line. With three lines most of the thing is still unknown, and more rolls from more spots would help.
+5. (mcq) Only a very few particles came back from the thin metal. What does that tell you about the nucleus?  
+   Options: It's as wide as the atom / It's very light / It's very small  
+   **Answer:** It's very small. *Why:* Nearly all the particles missed it, so it must be very small. If it were light, it couldn't throw a fast particle back at all.
+6. (mcq) Thomson changed the metal in his tube, and the same light particles came out every time. What did that show?  
+   Options: There are electrons in every kind of atom / Only one metal has electrons / Electrons are bigger than atoms  
+   **Answer:** There are electrons in every kind of atom. *Why:* If they come out of every metal, they must be a part of every kind of atom. And they're far lighter than any atom.
+7. (mcq) An atom is blown up until it's 100 metres wide. That's 10,000 centimetres. Its nucleus is 10,000 times narrower. How wide is that?  
    Options: 1 millimetre / 1 centimetre / 1 metre  
-   **Answer:** 1 centimetre. *Why:* 100 metres is 10,000 centimetres. 10,000 ÷ 10,000 = 1 centimetre. The nucleus is a tiny part of the width.
+   **Answer:** 1 centimetre. *Why:* 10,000 centimetres divided by 10,000 is 1 centimetre. So in an atom as wide as a cricket ground, the nucleus is as small as a pea or a seed.
 8. (mcq) Atom A has 9 protons and 10 neutrons. Atom B has 9 protons and 9 neutrons. What are they?  
    Options: Two different elements / The same isotope / Isotopes of one element  
-   **Answer:** Isotopes of one element. *Why:* The same number of protons means the same element. Different numbers of neutrons make them different isotopes of it.
-9. (mcq) A nucleus gains one proton and nothing else changes. What happens to the element?  
+   **Answer:** Isotopes of one element. *Why:* Both have 9 protons, so they're the same element. They have different numbers of neutrons, and that makes them isotopes.
+9. (mcq) A nucleus gets one more proton. What happens to the element?  
    Options: It becomes a different element / It stays the same element / It becomes an ion  
-   **Answer:** It becomes a different element. *Why:* The number of protons names the element. One more proton makes the next element. An ion has a different number of electrons.
-10. (mcq) Why is the picture of electrons circling like tiny planets only a simplified model?  
-   Options: Atoms have no electrons / Electrons fit a cloud of likely places better / Electrons really are planets  
-   **Answer:** Electrons fit a cloud of likely places better. *Why:* Tests fit the cloud picture better than tracks. The ring picture is kept because it is easy to draw, but it leaves out how electrons behave.
-11. (mcq) A cloud picture is thick in one place. What does thick mean?  
+   **Answer:** It becomes a different element. *Why:* The number of protons says which element it is, so now it's another one. It would be an ion if only the number of electrons had changed.
+10. (mcq) Why is the drawing with electrons going round like planets only a simple model?  
+   Options: Atoms have no electrons / Electrons are more like a cloud of likely places / Electrons are too heavy to go round  
+   **Answer:** Electrons are more like a cloud of likely places. *Why:* An electron that went round like that would lose energy and fall into the nucleus. The cloud fits what people have measured. The rings are still used because they're easy to draw.
+11. (mcq) The electron cloud is thick in one place. What does that mean?  
    Options: The electron is likely to be found there / The electron is heavier there / The electron is slower there  
-   **Answer:** The electron is likely to be found there. *Why:* The cloud is a map of likely places. Thick means a high chance of finding the electron there, and not a change in weight or speed.
+   **Answer:** The electron is likely to be found there. *Why:* The cloud is a map of likely places. It says nothing about how heavy or how fast the electron is.
 12. (mcq) You see a yellow sign with three black blades on a box. What do you do?  
    Options: Open the box a little / Touch it with a glove / Keep away and tell a grown-up  
-   **Answer:** Keep away and tell a grown-up. *Why:* The sign means radioactive material. Only trained people with the right shielding handle it. A glove gives no protection.
-13. (mcq) Why can the change of radioactive atoms work as a clock?  
-   Options: It runs faster in the cold / Nothing ordinary speeds it or slows it / It stops at night  
-   **Answer:** Nothing ordinary speeds it or slows it. *Why:* Heat, cold and squeezing do not change the rate. A steady rate lets counting tell the time that has passed.
-14. (mcq) Which question about the inside of atoms is still open?  
-   Options: Whether electrons and quarks have parts / Whether atoms have protons / Whether electrons are negative  
-   **Answer:** Whether electrons and quarks have parts. *Why:* No test has found parts in electrons or quarks, but a bigger machine might. The other two are settled by measurement.
+   **Answer:** Keep away and tell a grown-up. *Why:* The sign means radioactive material, and its rays can harm you even if you can't see or feel them. Gloves don't stop all of them. Only trained people may handle it.
+13. (mcq) Radioactive atoms in old charcoal can tell us its age. Why do they work like a clock?  
+   Options: They change faster in the cold / Nothing in daily life makes them faster or slower / They stop changing at night  
+   **Answer:** Nothing in daily life makes them faster or slower. *Why:* Heat, cold and squeezing make no difference to them. Because they change at a steady speed, you can work out how much time has gone by.
+14. (mcq) Which of these does nobody know yet?  
+   Options: If electrons have parts inside / If atoms have protons / If electrons are negative  
+   **Answer:** If electrons have parts inside. *Why:* No test has found any parts in an electron, but a stronger machine might. The other two have been measured many times.
 
 ## Applications
-- Hospitals use PET scans to see inside the body. The patient is given a tiny safe amount of a substance that gives off positrons. Each time a positron meets an electron, light flies out and a machine records where it came from.
-- Archaeologists date old charcoal and wood with radioactive carbon. It changes at a steady rate, so it works as a clock. In 2019 the Tamil Nadu archaeology department reported that charcoal at Keeladi, near Madurai, is about 2,600 years old. Some archaeologists ask how far that date reaches across the whole site.
-- Some of the electricity in Indian homes comes from nuclear power stations. They split heavy nuclei to make heat. Their waste stays harmful for a very long time, so it must be kept safe.
-- Astronomers read what stars are made of from their colours. Each element gives out and takes in its own exact colours, so a star's light carries a signature that shows its elements.
-- A photocopier uses electric charge. It puts a pattern of charge on a drum. Black powder sticks to the charged parts. The powder is then pressed on to the paper. It is the same effect as the comb and the paper.
-- Some smoke alarms hold a tiny sealed radioactive source. Smoke changes a small flow of charge in the alarm and sets it off. Never take an alarm apart.
+- In hospitals a PET scan shows what's going on inside the body. The person gets a tiny amount of something that gives off positrons, which are like electrons with a plus charge. Each one soon meets an electron, two flashes of light fly out, and the machine works out where they came from.
+- People who study old places find out the age of charcoal and wood with a radioactive kind of carbon. It changes at a steady speed, so it works like a clock. In 2019 the Tamil Nadu archaeology department said that a piece of charcoal from Keeladi, near Madurai, is about 2,600 years old. Some archaeologists ask how much one date can tell us about the whole town.
+- Some of the electricity in Indian homes comes from nuclear power stations, where heavy nuclei are split to make heat. What's left over stays harmful for a very long time, so it has to be kept safe.
+- Astronomers can tell what a star is made of from its light. Each element gives out its own colours and no others, so they look for these colours in the starlight.
+- A photocopier works with electric charge. The machine puts charge on a drum in the shape of the letters, black powder sticks to the charged places, and then it's pressed on the paper. It's the same thing that your comb does with bits of paper.
+- Some smoke alarms have a tiny bit of radioactive material closed up inside. It makes a small electric current flow through the air in the alarm. Smoke gets in the way of this current, and the alarm goes off. Never open one.
 
 ## Spotted around us
-- On a dry day, pull off a synthetic dupatta, a nylon shirt or a woollen shawl in a dim room. Listen for a crackle. That is charge jumping back, as with the comb.
-- Look at the street lamps on your road at night. A strong yellow lamp is glowing sodium. Its colour comes from electrons dropping between steps in the atom.
-- After combing dry hair in the morning, watch the strands rise towards the comb. Notice that the hair strands rise away from each other. Like charges push apart.
-- Rub a balloon on dry hair and stick it to a wall. Notice how long it stays. Notice that on a damp day it falls much sooner.
-- If you pass a hospital or a clinic, look for the yellow sign with three black blades on a door of a scanning room. Notice that the sign says to keep away. Do not go in.
-- Pick up a closed parcel, a tin or a school bag. Tilt it, tap it and listen. Guess what is inside from the weight and the sounds. Then open it and see how close you were.
+- On a dry day, take off a nylon shirt, a synthetic dupatta or a woollen shawl in a dark room and listen. Does it crackle? That's charge jumping back, the same charge that's on a rubbed comb.
+- Look at the street lamps on your road at night. If one is strong yellow-orange, there's sodium in it. Each bit of that light came from an electron that dropped to a lower energy in a sodium atom.
+- Comb your hair on a dry morning and watch it. The hairs rise up to the comb, and they stand away from each other, because they all have the same kind of charge.
+- Rub a balloon on dry hair and put it on a wall. How long does it stay? Try again on a damp day, and it will fall much sooner.
+- If you go to a hospital, look for a yellow sign with three black blades on the door of a scanning room. It means stay away, so look at it only from outside.
+- Take a closed parcel, a tin or somebody's school bag (ask first). Tilt it, shake it a little and listen. Guess what's inside, and then open it. How close were you?
 
 ## Open questions
-- **Do electrons and quarks have any inside?** Every test so far shows them as points with no size. A test can only see down to a certain smallness, set by the energy of the machine. Smaller parts could be hiding below that.
-- **What does the electron cloud tell us about the electron itself?** All physicists use the same equation and get the same predictions. They disagree about whether the electron has an exact place before it is measured. No experiment has yet been able to decide between the main views.
-- **Why does one radioactive nucleus change now, and another of the same kind a thousand years from now?** The half-life of a large number of nuclei can be measured very exactly. Nothing found so far tells which single nucleus will change next. Most physicists think there is no hidden cause, and some are not satisfied with that.
-- **Why is the universe made of matter, with hardly any antimatter?** In experiments, matter and antimatter are made in equal amounts. If the young universe had made exactly equal amounts, they would have destroyed each other. A tiny difference in how they behave has been measured, and it is far too small to explain what we see.
-- **What is electric charge?** Physics says exactly how charges act on each other and can measure charge to many decimal places. It does not say what charge is, or why the electron and the proton have charges of exactly the same size.
+- **Do electrons and quarks have anything inside?** Quarks are the small particles in every proton and neutron. In every test so far, quarks and electrons look like points with no size. But a test can find only what its machine is strong enough to show, so there could be something smaller.
+- **Does an electron have an exact place when nothing is meeting it?** All physicists use the same equation for the electron cloud and get the same answers. But they don't agree on what it means for the electron itself. So far no experiment has been able to decide between the main views.
+- **Why does one radioactive nucleus change now, and another one of the same kind only in a thousand years?** If there are very many of them, we can say exactly how long it takes until half have changed. But nothing that anyone has found tells us which one will be next. Most physicists think there's no hidden reason, and some aren't happy with that.
+- **Why is the world made of matter, with hardly any antimatter?** Antimatter is made of particles just like ours but with the opposite charge. In experiments we always get equal amounts of the two. If it was like that at the beginning, they would have destroyed each other, and we wouldn't be here. People have found a tiny difference between them, but it's far too small to explain this.
+- **What is electric charge?** We know exactly how charges pull and push each other, and we can measure them to many decimal places. But nobody can say what charge is, or why the plus of a proton is exactly as big as the minus of an electron.
 
 ## Questions to ask kids
-- If you could never open a box, how would you find out what is inside?
-- Which of your own senses works by catching what bounces off things?
-- Which things in your home do you think are the same element all the way through?
+- If you could never open a box, how would you find out what's inside?
+- Which of your senses work by catching what comes off things?
+- Which things in your home are one element all the way through, do you think?
 - Which picture of the atom do you like best, the planets or the cloud? Why?
-- What would you want to know about the electron that nobody knows yet?
-- When you touch a table, what do you think is really happening between your hand and the table?
-- Why do you think some scientists were left out when the credit was given?
-- What question would you ask Marie Curie, if you could meet her?
+- What would you like to know about electrons that nobody knows yet?
+- When you touch a table, what's really happening between your hand and the table?
+- Why were some scientists left out when others got the credit?
+- What would you ask Marie Curie, if you could meet her?
 
 ## Jokes
 - A neutron walks into a shop and asks, 'How much for a laddoo?' *The shopkeeper says, 'For you, no charge.'*
@@ -779,13 +940,12 @@ Biju stopped walking. He looked at the wall of the lane, lit orange by the stree
 - What did the marble say when it hit the hidden wall? *'I'm back!'*
 - Why did the physicist bring a bag of marbles to the party? *To scatter the guests.*
 - Why is an electron cloud so hard to question? *It never gives a straight answer.*
-- Why did the nucleus get so much attention? *It was small, heavy and always at the centre of things.*
 - Why did the electron get a speeding ticket? *It was last seen everywhere at once.*
 
 ## Connected maths
-- An atom is blown up until it is as wide as a room 6 metres wide. Its nucleus is about 60,000 times narrower. How wide is the model nucleus, in millimetres? Compare it with a hair, which is about 0.1 millimetre wide. **0.1 millimetre, about the width of a hair.**. 6 metres is 6,000 millimetres. 6,000 ÷ 60,000 = 0.1 millimetre. A hair is about 0.1 millimetre wide, so the nucleus would be about as wide as a hair. (queues `math.measurement-basics.scale-models.L4`)
-- Quarks carry fractions of a charge. Count plus two-thirds for each up quark and minus one-third for each down quark. A proton has two ups and a down, and a neutron has one up and two downs. Add the charges of each. What are the totals? **Proton: plus 1. Neutron: 0.**. Proton: 2/3 + 2/3 − 1/3 = 4/3 − 1/3 = 3/3 = 1. Neutron: 2/3 − 1/3 − 1/3 = 2/3 − 2/3 = 0. (queues `math.number-sense.negative-numbers.L4`)
-- A line of ten million atoms, side by side, is one millimetre long. A hair is about 0.1 millimetre across. About how many atoms in a row would cross a hair? How many would make a line one metre long? **About 1 million across a hair. About 10,000 million in a metre.**. One tenth of a millimetre holds one tenth of 10 million, which is 1 million atoms. A metre is 1,000 millimetres. 1,000 × 10 million = 10,000 million, which is 1,000 crore. (queues `math.number-sense.big-numbers.L4`)
+- An atom is blown up until it's 12 metres wide, as long as a bus. Its nucleus is 60,000 times narrower. (People have measured that for hydrogen.) How wide is the nucleus, in millimetres? And how many hairs side by side is that, if a hair is 0.1 millimetre wide? **0.2 millimetre, as wide as two hairs side by side.**. 12 metres is 12,000 millimetres. 12,000 ÷ 60,000 = 0.2 millimetre. One hair is 0.1 millimetre wide, so that's two hairs. (queues `math.measurement-basics.scale-models.L4`)
+- Protons and neutrons are made of smaller particles called quarks, three in each. There are two kinds. An 'up' quark has a charge of plus two-thirds, and a 'down' quark has minus one-third. A proton has two ups and one down. A neutron has one up and two downs. Add up the charges. What do you get for each? **Proton: plus 1. Neutron: 0.**. Proton: 2/3 + 2/3 − 1/3 = 4/3 − 1/3 = 3/3 = 1. Neutron: 2/3 − 1/3 − 1/3 = 2/3 − 2/3 = 0. (queues `math.number-sense.negative-numbers.L4`)
+- Ten million of the smallest atoms, side by side, make a line one millimetre long. A hair is about 0.1 millimetre wide. How many atoms in a row would go across a hair? And how many would make a line one metre long? **About 1 million across a hair. About 10,000 million in a metre.**. One tenth of a millimetre holds one tenth of 10 million, which is 1 million atoms. A metre is 1,000 millimetres. 1,000 × 10 million = 10,000 million, which is 1,000 crore. (queues `math.number-sense.big-numbers.L4`)
 
 ## Song
 Inside the Very Small (sci.the-very-small.L4): Topic-level song
@@ -802,9 +962,9 @@ Inside the Very Small (sci.the-very-small.L4): Topic-level song
 - [Clear sticky tape, one roll](https://www.amazon.in/s?k=cellophane+tape) (material): For the tape charge test and to hold the hidden object. About ₹20 to ₹40. Used in e1, e2. Use a masking tape or ask a shop to cut you a metre.
 - [A few balloons](https://www.amazon.in/s?k=balloons+pack) (material): A backup for the comb test on damp days. About ₹10 to ₹30 for a packet. Used in e2. Use a plastic ruler or a plastic pen, rubbed on dry hair.
 - [A plastic comb](https://www.amazon.in/s?k=plastic+comb) (tool): For the rubbed comb test. About ₹10 to ₹30. Used in e2. Use a plastic ruler or a plastic spoon.
-- [A measuring tape of 5 metres](https://www.amazon.in/s?k=measuring+tape+5+metre) (tool): To measure a room for the model atom. About ₹40 to ₹120. Used in a1. Count your steps and measure one step with a ruler.
+- [A measuring tape of 5 metres](https://www.amazon.in/s?k=measuring+tape+5+metre) (tool): To measure 3 metres for the big atom. About ₹40 to ₹120. Used in a1. Count your steps and measure one step with a ruler.
 - [A small torch with a battery](https://www.amazon.in/s?k=led+torch+battery) (tool): For the shield challenge. About ₹100 to ₹250. Used in ch1. Use the torch of a phone.
-- [A roll of aluminium foil](https://www.amazon.in/s?k=aluminium+foil+roll) (material): A thin shield layer and an element to find. About ₹40 to ₹90. Used in ch1, p1. Use the foil from a packet of sweets or a medicine strip.
+- [A roll of aluminium foil](https://www.amazon.in/s?k=aluminium+foil+roll) (material): To stop the light of the torch, and as an element to find. About ₹40 to ₹90. Used in ch1, p1. Use the foil from a packet of sweets or a medicine strip.
 - [A small magnet](https://www.amazon.in/s?k=fridge+magnet) (tool): To test which things hold iron. About ₹20 to ₹60. Used in p1. Use a magnet from an old fridge door or a toy.
 - [Printing the game cards and the three worksheets](https://www.amazon.in/s?k=a4+printing+paper) (print): The card game needs 62 cut-out cards, and the worksheets need paper. About ₹10 to ₹30 at a print shop. Used in g1, ws-core, ws-stretch, ws-challenge. Copy the cards by hand on card or old paper, and answer the worksheets in a notebook.
 
@@ -813,13 +973,13 @@ Inside the Very Small (sci.the-very-small.L4): Topic-level song
 - Which part of an atom has a negative charge? → The electron.
 - What do like charges do to each other? → They repel, which means they push apart.
 - What is the nucleus? → The tiny, heavy centre of an atom.
-- About how many atoms side by side make a line one millimetre long? → About ten million.
-- What does the word 'isotope' mean? → One of the kinds of atom of one element, with a different number of neutrons.
-- What is a model, in science? → A picture or description that explains what we measured. We change it if the evidence does not fit.
+- About how many of the smallest atoms, side by side, make a line one millimetre long? → About ten million.
+- What are isotopes of an element? → Atoms with the same number of protons and different numbers of neutrons.
+- What is a model, in science? → A picture or a description that explains what we've measured. If something doesn't fit, we change it.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1
-- Default order: intro → e1 → summary → terms → explanations → story → e2 → g1 → a1 → how_we_found_out → agreed → challenging → a2 → ch1 → big_questions → open_questions → roots → quiz → a3 → p1 → ws-core → ws-stretch → ws-challenge
+- Default order: intro → e1 → summary → terms → explanations → story → e2 → a1 → g1 → a2 → how_we_found_out → agreed → challenging → ch1 → big_questions → open_questions → roots → quiz → a3 → p1 → ws-core → ws-stretch → ws-challenge
 - Core: e1, e2, g1
 
 ## Sources
