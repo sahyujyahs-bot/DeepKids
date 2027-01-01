@@ -10,17 +10,21 @@ const fieldTouched = (e) =>
       ? [...e.options].some((o) => o.selected !== o.defaultSelected) && e.selectedIndex > 0
       : e.value !== e.defaultValue;
 function redraw(root, html) {
-  // a row of the day that changes size (ticked, so it folds; the next one, so it opens) does it smoothly
+  // a row of the day that changes size (ticked, so it folds; the next one, so it opens) has its full size at once, and the rows
+  // under it slide to their new place: a busy phone may pause the slide, but never shows a card cut in half
   const rows = motionOff() ? [] : [...root.querySelectorAll(".tr[data-r]")].map((e) => [e, e.offsetHeight]);
   const touched = [...root.querySelectorAll("input,select,textarea")].filter(fieldTouched);
   redrawIn(root, htmlToEl(html), (a, b) => a.isEqualNode(b) && !touched.some((e) => a.contains(e)));
-  const moved = rows.map(([e, was]) => [e, was, e.isConnected ? e.offsetHeight : 0]);
-  for (const [e, was, now] of moved)
-    if (now && was && Math.abs(now - was) > 6)
-      e.animate(
-        [was, now].map((h) => ({ height: h + "px", overflow: "hidden", alignItems: "start" })),
-        { duration: 360, easing: "cubic-bezier(0.2, 0.8, 0.3, 1)" },
-      );
+  let by = 0;
+  for (const [e, was] of rows) {
+    if (!e.isConnected) continue;
+    if (by)
+      e.animate([{ transform: `translateY(${by}px)` }, { transform: "none" }], {
+        duration: 360,
+        easing: "cubic-bezier(0.2, 0.8, 0.3, 1)",
+      });
+    by += was - e.offsetHeight;
+  }
 }
 function redrawIn(old, neu, same) {
   const want = [...neu.childNodes];

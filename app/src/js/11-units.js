@@ -593,7 +593,7 @@ const FXPARTS = {
   intro(u, add) {
     add(
       "intro",
-      `${loopOn(u) ? "" : fxImg(u, "intro", u.intro.art)}<div class="fxtxt"><span class="fxeb">${u.id.startsWith("math.") ? "🧩 Puzzle · try it first" : "👀 Before we begin"}</span><h2>${esc(u.intro.hook)}</h2>${u.intro.chart ? fxChart(u.intro.chart) : ""}${u.id.startsWith("math.") ? `<details class="fxask"><summary>What is this about?</summary><p>${esc(u.intro.text)}</p></details>` : loopOn(u) ? `${loopBox("first")}<div class="ideamore">${fxImg(u, "intro", u.intro.art)}<p>${esc(u.intro.text)}</p></div>` : `<p>${esc(u.intro.text)}</p>`}</div>`,
+      `${loopOn(u) ? fxImg(u, "hook", u.intro.hook_art) : fxImg(u, "intro", u.intro.art)}<div class="fxtxt"><span class="fxeb">${u.id.startsWith("math.") ? "🧩 Puzzle · try it first" : "👀 Before we begin"}</span><h2>${esc(u.intro.hook)}</h2>${u.intro.chart ? fxChart(u.intro.chart) : ""}${u.id.startsWith("math.") ? `<details class="fxask"><summary>What is this about?</summary><p>${esc(u.intro.text)}</p></details>` : loopOn(u) ? `${loopBox("first")}<div class="ideamore">${fxImg(u, "intro", u.intro.art)}<p>${esc(u.intro.text)}</p></div>` : `<p>${esc(u.intro.text)}</p>`}</div>`,
       `${u.intro.hook} ${loopOn(u) ? `(The big question: ${u.intro.again}) ` : ""}${u.intro.text}`,
     );
   },

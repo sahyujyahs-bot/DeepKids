@@ -1228,6 +1228,7 @@ Object.assign(ACT, {
   status(b, e, a, k) {
     const p = S.progress[k] || { sessions: 0 };
     p.status = b.dataset.s;
+    if (p.status === "learning") p.start ||= today;
     p.updated = today;
     S.progress[k] = p;
     sfx("tick");

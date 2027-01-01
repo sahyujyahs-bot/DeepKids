@@ -22,10 +22,7 @@ function readyFirst(L) {
 }
 // why this lesson, now: one short reason, or "" when it is simply next in the plan
 function whyNext(u) {
-  const st = statusOf(u.k),
-    X = u.board === "unit" ? fxStates(u.c.unit) : [];
-  if (st === "learning")
-    return X.length ? `Started: ${X.filter((x) => x === "done").length} of ${X.length} parts done` : "";
+  if (statusOf(u.k) === "learning") return datesSay(lessonDates(u.k));
   const words = new Set(searchWords(chT(u))),
     love = intSt().find((x) => searchWords(x.t).some((w) => words.has(w)));
   if (love) return `Because ${kidName()} loves ${love.t}`;
