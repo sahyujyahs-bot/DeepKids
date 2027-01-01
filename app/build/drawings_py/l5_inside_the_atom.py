@@ -366,9 +366,14 @@ FOUR = [(656, SPEC[656], -14), (486, SPEC[486], -14), (434, SPEC[434], -14), (41
 MORE = [(397, '#8a3fd1', 0), (389, '#8a3fd1', 0), (383, '#8a3fd1', 0), (380, '#8a3fd1', 0)]
 save('setup.a1.0', 'A ruler for light', strip() + rect(500, 222, 46, 126, '#f2cf5b', 3) + big(523, 395, 'tape', 25) + arrow(400, 200, 731, 200, 4) + arrow(400, 200, 71, 200, 4) + big(400, 180, '30 centimetres', 27) + big(400, 440, 'Two pieces taped together, 1 centimetre free at each end', 25), '1 centimetre on the strip is 10 nanometres')
 save('setup.a1.1', 'Hydrogen’s four lines', strip(250, FOUR) + big(400, 455, 'Place on the strip: take away 360, divide by 10', 26) + big(400, 495, 'Red: 656 − 360 = 296, so 29.6 cm', 26), None)
-save('setup.a1.2', 'Now 7, 8, 9 and 10', strip(250, FOUR + MORE) + big(190, 120, '397, 389, 383, 380', 26, SPEC[410]) + line([(150, 130), (132, 242)], 3), 'They come closer and closer together')
+save('setup.a1.5', 'Now 7, 8, 9 and 10', strip(250, FOUR + MORE) + big(190, 120, '397, 389, 383, 380', 26, SPEC[410]) + line([(150, 130), (132, 242)], 3), 'They come closer and closer together')
 X0 = 70 + .45 * 22
-save('setup.a1.3', 'Where the lines stop', strip(250, FOUR + MORE) + line([(X0, 240), (X0, 340)], 6) + big(135, 120, '364.5', 27) + line([(110, 132), (X0 + 2, 234)], 3) + big(400, 450, 'Gaps in centimetres, from the right:', 26) + big(400, 490, '17.0,  5.2,  2.4,  1.3,  0.8,  0.6,  0.3', 28), None)
+save('setup.a1.6', 'Where the lines stop', strip(250, FOUR + MORE) + line([(X0, 240), (X0, 340)], 6) + big(135, 120, '364.5', 27) + line([(110, 132), (X0 + 2, 234)], 3) + big(400, 450, 'Gaps in centimetres, from the right:', 26) + big(400, 490, '17.0,  5.2,  2.4,  1.3,  0.8,  0.6,  0.3', 28), None)
+# setup.a1.2 is the picture of expl.7.1 and setup.a1.4 is that of expl.6.0
+Y9 = lambda n: 120 + 40 * n
+def parts(x, a, b, text, col, side=1): return arrow(x, Y9(a), x, Y9(b), 5, col) + big(x + 16 * side, (Y9(a) + Y9(b)) / 2 + (9 if (a + b) % 2 else 29 if (b - a) % 4 == 0 else 9), text, 28, col, 'start' if side > 0 else 'end')
+save('setup.a1.3', 'Where 9, 4 and 5 come from', ''.join(line([(215, Y9(n)), (700, Y9(n))], 1, 'stroke="#c9bfa4"') for n in range(1, 9)) + ''.join(line([(215, Y9(n)), (700, Y9(n))], 6) + big(200, Y9(n) + 9, t, 26, INK, 'end') for n, t in ((0, 'the top'), (4, 'level 3'), (9, 'level 2')))
+     + parts(270, 0, 9, '9 parts', INK) + parts(430, 0, 4, '4 parts', INK) + parts(590, 4, 9, '5 parts', RED) + circ(590, Y9(4) - 14, 12, BLUE), 'The red drop has 5 of the 9 parts of energy')
 save('flow.a1', 'The Crowding Strip', strip(250, FOUR + MORE), 'Hydrogen’s lines, each in its own place')
 
 # ---------- a2 bars ----------
