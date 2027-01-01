@@ -109,6 +109,16 @@ const DIR = path.join(__dirname, "../units"),
   if (SHOT) await p.screenshot({ path: SHOT + "/open.png" });
   await card.locator("summary", { hasText: "Read more" }).click();
   check("a second tap closes it", (await words()) === shut);
+  const step = await p.evaluate(() => {
+    fxGo(
+      FXALL.sections.findIndex((s) => s.id === "a3"),
+      0,
+    );
+    const s = FXU.activities.find((x) => x.id === "a3").flow[0],
+      sec = [...document.querySelectorAll("#fxDlg .fxc")].find((c) => c.textContent.includes(s.kid));
+    return { shown: sec.innerText.includes(s.know), read: fxCardText(sec) === s.know + " " + s.kid };
+  });
+  check("a step teaches what it needs, and reads it aloud", step.shown && step.read, JSON.stringify(step));
   const quiz = UNITS.flatMap((u) =>
     (u.quiz || [])
       .map((q, i) => [u.id + " " + (i + 1), q.card && u.explanations[q.card - 1], i + 1])

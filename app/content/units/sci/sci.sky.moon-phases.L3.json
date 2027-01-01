@@ -2109,7 +2109,8 @@
         "Only in the shadow, not on the rest of the ball."
        ]
       }
-     ]
+     ],
+     "know": "When the Moon comes between the Sun and the Earth, its shadow falls on the Earth. The people inside the dark spot see the Sun covered up, and that's called a solar eclipse."
     },
     {
      "id": "s3",
@@ -2127,7 +2128,8 @@
       ],
       "a": 2,
       "why": "The football is much bigger than the lime, so its shadow is big enough to cover the whole lime, while the lime's shadow makes only a small spot on the football. That is why everyone who can see the Moon sees a lunar eclipse, but only the people in one small patch see a total solar eclipse. If you chose 'both', you may have thought that the two shadows must be the same size."
-     }
+     },
+     "know": "When the Earth comes between the Sun and the Moon, its shadow falls on the Moon and the Moon goes dark. That's a lunar eclipse."
     },
     {
      "id": "s4",
@@ -2469,7 +2471,8 @@
      "kid": "Just after sunset, go with a grown-up to a window that faces west and look low in the sky for a thin curved Moon. Draw it with the buildings under it, or take a photo. Write the date and the time beside it.",
      "adult": true,
      "parent": "A thin crescent sets soon after the Sun, so look within an hour of sunset. In a city the buildings may hide it, and then you can look the next evening, when it will be higher. Try to look at the same time each evening. Seen from India, the thin evening crescent often lies on its back like a boat.",
-     "context": "A Moon diary is a record of the Moon's shape, its place in the sky and the time, kept night after night, so that you can find the pattern yourself. On the first evening you look for a thin crescent just after sunset."
+     "context": "A Moon diary is a record of the Moon's shape, its place in the sky and the time, kept night after night, so that you can find the pattern yourself. On the first evening you look for a thin crescent just after sunset.",
+     "know": "On some nights we can't see the Moon at all, and that night is called Amavasya, or new Moon. About two weeks later the Moon is a full circle, and that's Purnima, or full Moon. Start one to three days after Amavasya. Your calendar at home may have both marked."
     },
     {
      "id": "s2",
@@ -2573,7 +2576,8 @@
      "do": "1. Write one festival on each slip of paper. Use these 12: Diwali, Holi, Karthigai Deepam, Guru Purnima, Buddha Purnima, Eid al-Fitr, Vinayaka Chaturthi, Ugadi, Makar Sankranti, Pongal, Vishu and Christmas. 2. Find each one on the calendar together.",
      "say": "Let's find our festivals on the calendar. Look at the little Moon pictures. Is there a full Moon on that day, a new Moon, or no Moon sign at all?",
      "kid": "Find each festival on the calendar, and look for a little Moon sign on its date. Is it a full Moon, a new Moon, or no sign at all?",
-     "context": "In the Festival Calendar Hunt you find out from a calendar which festivals go by the Moon and which go by the Sun. You begin by finding twelve festivals on this year's calendar."
+     "context": "In the Festival Calendar Hunt you find out from a calendar which festivals go by the Moon and which go by the Sun. You begin by finding twelve festivals on this year's calendar.",
+     "know": "Some festivals are fixed by the Moon. Diwali comes at the new Moon, when the Moon can't be seen, and Holi comes around the full Moon. Others go by the Sun, and they come on the same date, or nearly the same, every year."
     },
     {
      "id": "s2",
@@ -2660,7 +2664,8 @@
      "kid": "Find the thin Moon low in the west after sunset, and look at the dark part of it. Can you see the rest of the round Moon as a faint grey circle? That light came from the Sun, bounced off the Earth and fell on the Moon.",
      "adult": true,
      "parent": "The faint glow is earthshine: sunlight that has bounced off the Earth onto the Moon and back to our eyes. Leonardo da Vinci explained it about 500 years ago. It is easiest to see on a thin crescent in a sky that is getting dark. In a city the haze and the lights often hide it, so it is quite normal not to see it. Binoculars help a great deal, and you can try again next month.",
-     "context": "Earthshine is a faint glow on the dark part of a thin crescent Moon. On an evening soon after Amavasya, you look for it."
+     "context": "Earthshine is a faint glow on the dark part of a thin crescent Moon. On an evening soon after Amavasya, you look for it.",
+     "know": "Wait for the second to the fourth evening after Amavasya, the night when the Moon can't be seen at all."
     },
     {
      "id": "s2",
@@ -2682,7 +2687,8 @@
       "why": "The Moon rises about 50 minutes later each day, so for about half of every month it is up in the sky during part of the day. It is far brighter than any star, and so it shows even against the blue sky. 'Two Moons' is a lovely idea, but there is only one, and the pale Moon of the morning is the same Moon you saw at night."
      },
      "think": "When we see a thin crescent Moon from the Earth, someone standing on the Moon would see a big, nearly full Earth. What would the Earth look like from the Moon on Purnima?",
-     "parent": "On Purnima the Earth is between the Sun and the Moon, so the lit half of the Earth faces away from the Moon. From the Moon you would see a dark Earth. The Earth's shape as seen from the Moon is always the opposite of the Moon's shape as seen from here."
+     "parent": "On Purnima the Earth is between the Sun and the Moon, so the lit half of the Earth faces away from the Moon. From the Moon you would see a dark Earth. The Earth's shape as seen from the Moon is always the opposite of the Moon's shape as seen from here.",
+     "know": "Purnima is the night of the full Moon. After that the Moon rises later every night, so it's still up in the morning."
     }
    ],
    "context": "There are two short sky watches here. On an evening soon after Amavasya you look for earthshine, the faint glow on the dark part of a crescent Moon. On a morning soon after Purnima you find the Moon in the blue daytime sky.",
@@ -2727,7 +2733,7 @@
      "mins": 3,
      "do": "Choose who is who. One player is the young Earth, glowing hot. One is Theia, a planet about the size of Mars. If there are more players, they are lumps of hot rock. With only two players, a dupatta and some cushions or balls are the hot rock.",
      "say": "About four and a half billion years ago the Earth was young and hot, and there was no Moon in its sky. Another planet, called Theia, was coming straight towards it.",
-     "kid": "Choose who you are: the young Earth, or the planet Theia, which is about as big as Mars. Anyone else is a lump of hot rock. There is no Moon in the sky yet!",
+     "kid": "Choose who you are: the young Earth, or the planet Theia. Most scientists think that a planet about as big as Mars once crashed into the Earth, and they call that planet Theia. Nobody can visit it now, because it broke up in the crash. Anyone else is a lump of hot rock. There is no Moon in the sky yet!",
      "context": "Act It Out: the Night the Moon Was Born is a short play about a giant crash between the young Earth and another planet, which is how most scientists think the Moon was made. You begin by choosing who is who."
     },
     {

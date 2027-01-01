@@ -613,6 +613,7 @@ Somewhere under these same clouds, she thought, was Mandvi. Maybe it was raining
 - **s1 (4 min) · grown-up needed**  
   *Parent does:* 1. Hang the dark cloth behind the jar. 2. A grown-up pours hot water into the jar, about 3 fingers deep. 3. Swirl it gently so that the sides get warm and wet. 4. Put the steel plate on top, with the ice cubes on it.  
   *Parent says:* Down here it's like the warm sea, and up there, under the ice, it's cold like high up in the sky.  
+  *Know this first:* There's water in the air even when you can't see it. It's a gas called water vapour. When it gets cold, it can turn back into tiny drops, and lots of tiny drops together are a cloud. In the jar the hot water gives us the vapour, and the ice makes the air cold.  
   *Child mode:* Hang the dark cloth behind the jar. A grown-up pours in the hot water, about 3 fingers deep. Put the steel plate on top of the jar and the ice on the plate. Now watch the air just under the plate.
 - **s2 (3 min)**  
   *Parent does:* Watch for 1 minute. Shine a torch through the side if you have one. Write down how thick the mist is.  
@@ -752,11 +753,13 @@ Somewhere under these same clouds, she thought, was Mandvi. Maybe it was raining
 - **s1 (3 min)**  
   *Parent does:* Learn three cloud names together. Puffy ones that look like cauliflower are cumulus. Flat grey sheets are stratus. Thin streaks very high up are cirrus.  
   *Parent says:* The names are Latin, and they only say what the cloud looks like. Cumulus means heap, stratus means layer and cirrus means curl of hair. Which ones do we have today?  
+  *Know this first:* Clouds are made of very tiny drops of water (high up, where it's very cold, they can be bits of ice). They come in different shapes, and people have given the shapes names.  
   *Child mode:* Lie down and look up, but never at the Sun. Can you find a puffy heap (cumulus), a flat grey sheet (stratus) or thin streaks like hair (cirrus)?
   - Note: Luke Howard, a London chemist who loved watching the sky, chose these names in 1802, and weather scientists all over the world still use them.
 - **s2 (12 min)**  
   *Parent does:* 1. Choose one small puffy cloud. 2. Stretch your arm out straight, hold up your fingers side by side, and count how many fingers wide the cloud is. Write the number down. 3. Do it again after 5 minutes and after 10 minutes, with the same arm. Look at it past something that doesn't move, like a tree or the edge of a roof, so that you don't lose it.  
   *Parent says:* Look at the edges. Are they sharp, or are they fuzzy and coming apart?  
+  *Know this first:* When new drops form in a cloud it gets bigger. When its drops dry up into the air, it gets smaller.  
   *Child mode:* Choose one small puffy cloud. Stretch out your arm, hold up your fingers and count how many fingers wide it is. Write the number down. Do it again after 5 minutes and after 10 minutes, with the same arm. Is your cloud growing or shrinking?
   - Note: Many small puffy clouds are gone in 10 or 15 minutes, because drier air gets mixed in at the edges and the drops evaporate. Others grow, because more vapour keeps coming up from below. If there's no cloud at all, do this on another day. If the whole sky is grey, watch a gap in the clouds and see whether it opens or closes.
 - **s3 (5 min)**  
@@ -773,6 +776,7 @@ Somewhere under these same clouds, she thought, was Mandvi. Maybe it was raining
 - **s2 (6 min)**  
   *Parent does:* Dance the water cycle in five parts. 1. Crouch low, as water in the sea. 2. Get up slowly with wavy arms, as the water evaporates. 3. Float about and come close to the others, as a cloud. 4. Jump and drop down, as rain. 5. Crawl or slide back to where you began, as a river running to the sea. Do it 2 or 3 times.  
   *Parent says:* You're water in the sea, and the Sun is warming you. Go up slowly. Now you're a cloud, so come close together. You're getting bigger and heavier, and now you fall!  
+  *Know this first:* Water goes round and round between the sea, the sky and the land, and we call that the water cycle. The Sun warms the sea, and some of the water goes up into the air as a gas that you can't see. That's called evaporating. High up it's cold, so the gas turns into tiny drops, and they make a cloud. The drops join till they're heavy, and fall as rain. Now do it with your body.  
   *Child mode:* Crouch low, you're the sea. Get up slowly with wavy arms, you're evaporating. Float around and come close to the others, now you're a cloud. Jump and drop, you're rain! Then crawl back to where you began, like a river going to the sea.
   - Check: In the dance you got up slowly from the 'sea'. Which part of the water cycle was that? → **Evaporation**
 - **s3 (3 min)**  
@@ -787,13 +791,14 @@ Somewhere under these same clouds, she thought, was Mandvi. Maybe it was raining
 - **s1 (8 min) · grown-up needed**  
   *Parent does:* 1. A grown-up boils the kettle. 2. The grown-up holds the cold plate with a towel, tilted like the side of a mountain, about 20 centimetres above the spout. 3. Watch the drops come on the plate and run off its lower edge.  
   *Parent says:* Let's say the kettle is the warm sea and what comes out of it is the wet wind. And this cold plate is the Western Ghats. What do you think will happen?  
+  *Know this first:* From June to September a wet wind blows from the sea over India and brings most of our rain. It's called the monsoon. When this wind meets mountains it has to go up, and high up it's cold, so the water in the air turns into drops. In our kitchen the steam is the wet wind, and the cold plate is the mountain.  
   *Child mode:* A grown-up holds a cold plate in the steam of the kettle, tilted like a mountain. You stay more than an arm's length away, because steam burns. Watch the plate. Can you see drops forming and running off the low edge? That's your rain.
   - Note: You'll see drops after a few seconds, and soon they drip. When the plate gets warm it stops working, so have a second cold plate ready. One thing is different on real mountains. There it isn't the rock that's cold. The wind is pushed up the slope, and air that goes up gets colder.
   - Check: In Make a Monsoon, why did drops form on the plate? → **The cold plate cooled the vapour, so it turned into drops**
 - **s2 (10 min)**  
   *Parent does:* 1. Open the map of India. 2. Lay the string from the Arabian Sea to the coast of Kerala, and put a sticky note there that says 'about 1 June'. 3. Lead the string up the west coast to Mumbai and then across to Delhi. 4. Put a blue sticky note on Mumbai and a yellow one on Pune, which is just over the Western Ghats.  
   *Parent says:* The monsoon gets to Kerala around the first of June and then moves north, week after week. By about the eighth of July it's raining all over India. And look at these two, Mumbai and Pune. They're so close, and Mumbai gets about three times as much rain.  
-  *Child mode:* Lay the string on the map from the Arabian Sea to Kerala. That's where the monsoon arrives, around 1 June, so put a note there. Lead the string up the coast to Mumbai and then across to Delhi. Now put a blue note on Mumbai and a yellow note on Pune, just behind the mountains.
+  *Child mode:* Lay the string on the map from the Arabian Sea to Kerala. That's where the monsoon arrives, around 1 June, so put a note there. Lead the string up the coast to Mumbai and then across to Delhi. Now put a blue note on Mumbai and a yellow note on Pune, just behind the mountains. The wind comes from the sea side, so Mumbai gets a lot of rain. By the time the air comes down behind the mountains, much of its water has already fallen, and Pune gets much less.
   - Ask: Mumbai and Pune are so close together. Why do you think Pune gets much less rain? (good: The wind has to go over the mountains and it rains there first.; There isn't much water left when it gets to the other side.)
 - **s3 (7 min)**  
   *Parent does:* Find Meghalaya on the map, in the North-East. Put a sticky note on Mawsynram and Sohra, which is also called Cherrapunji.  
@@ -804,6 +809,7 @@ Somewhere under these same clouds, she thought, was Mandvi. Maybe it was raining
 - **s1 (5 min)**  
   *Parent does:* Write one card for each: AIR, RIVER, PUDDLE, PLANT, SEA, DEEP ICE (the ice in Antarctica). Ask your child to peg them on the line, with the shortest stay first.  
   *Parent says:* A drop of water stays in some of these for a very short time and in others for ages. What do you think, which one does it leave first?  
+  *Know this first:* Water is always moving from one place to another, like from the sea into the air and from a river into the sea. In some places it stays only for a short while, and in others very long.  
   *Child mode:* Write six cards: AIR, RIVER, PUDDLE, PLANT, SEA, DEEP ICE (that's the ice in Antarctica). Where does a drop of water stay for the shortest time? Peg that card first, and go on till you get to the longest. Just guess.
 - **s2 (6 min)**  
   *Parent does:* Write the real times on the cards and move them into the right order. Puddle: hours or days. Plant: hours to days. Air: about 9 days. River: weeks to months. Sea: about 3,000 years. Deep ice in Antarctica: lakhs of years.  

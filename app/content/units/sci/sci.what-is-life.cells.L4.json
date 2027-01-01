@@ -2179,7 +2179,8 @@
       }
      ],
      "parent": "Don't say if the guess is right or not. Any guess with a reason is good. Write it at the top of the results table.",
-     "context": "You guess before you start."
+     "context": "You guess before you start.",
+     "know": "A potato is made of crores of very tiny living pieces, called cells. Each cell has a thin skin around her and a lot of water inside, and water can go through that skin both ways. When the cells are full of water the potato is stiff."
     },
     {
      "id": "s2",
@@ -2379,7 +2380,8 @@
       }
      ],
      "parent": "Vinegar is an acid, and the shell is made of a kind of chalk (calcium carbonate). The acid breaks it up, and carbon dioxide gas comes out as bubbles. Keep the jar out of the sun. If your kitchen is very hot, keep it in the fridge, and then the shell may need 3 days. With 2 to 4 children, give each pair an egg, or take turns to measure.",
-     "context": "You put the egg in vinegar and guess."
+     "context": "You put the egg in vinegar and guess.",
+     "know": "Inside the hard shell of an egg there's a thin skin, all the way round. Water can pass through it, and bigger things can't. The skin around a cell works in a similar way, but a cell is far too small to hold, so we'll use an egg."
     },
     {
      "id": "s2",
@@ -2514,7 +2516,8 @@
      "say": "Let's leave this out tonight. How do you think it'll look tomorrow morning?",
      "kid": "Put the bunch on the counter and leave it there till tomorrow. How do you think it will look in the morning? And what could you do then to make it stand up again?",
      "parent": "In a warm kitchen coriander goes limp in a few hours. If it's still firm in the morning, just leave it for longer.",
-     "context": "You let the herb go limp."
+     "context": "You let the herb go limp.",
+     "know": "A plant is made of crores of tiny living pieces called cells, far too small to see. Each cell is like a little bag with water inside. When the cells are full they press on each other and the stem stands up, and when they lose water it goes limp."
     },
     {
      "id": "s2",
@@ -2546,7 +2549,8 @@
       "a": 1,
       "why": "The walls were there before, and so was the green. What had gone was the water, and now it's back in the vacuoles, pressing on the walls."
      },
-     "context": "You put the two halves in water and watch them."
+     "context": "You put the two halves in water and watch them.",
+     "know": "The skin of a cell lets water through both ways, in and out. Salt can't get through so easily. We'll see what salty water does to the cells."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Limp to Crisp: bring a wilted herb back to life\": 1 bunch of coriander, 2 tumblers, 200 millilitres of plain water and 200 millilitres of strong salt water, knife used by a grown-up. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -2609,7 +2613,8 @@
        ]
       }
      ],
-     "context": "You guess before you start."
+     "context": "You guess before you start.",
+     "know": "Your body is made of very tiny pieces called cells, and everything a cell needs has to come in through her skin. So it matters how much outside she has for what's inside. We can't try that on a cell, but we can try it on ice, because ice also takes in warmth only from the outside."
     },
     {
      "id": "s2",
@@ -2722,14 +2727,15 @@
       }
      ],
      "parent": "There's no single right choice. Show them the list in the picture only if they get stuck.",
-     "context": "You choose what will stand for what."
+     "context": "You choose what will stand for what.",
+     "know": "Every living being is made of cells, which are tiny living pieces. A cell has a thin skin called the membrane, and inside it there's a watery jelly. In the jelly is the nucleus, a round bag that holds the cell's instructions, and there are mitochondria, which get energy out of food. A plant cell has three more things: a stiff wall outside the skin, green chloroplasts that make sugar with sunlight, and a big bag of water called the vacuole."
     },
     {
      "id": "s2",
      "mins": 20,
      "do": "Build the animal cell first. Spoon curd into a zip bag, put in a dough ball for the nucleus and a few rajma beans for the mitochondria, and close the bag. For the plant cell, line the box with the thin plastic sheet, which is her skin, and the box is her wall. Put in curd, a dough ball, rajma, green peas for chloroplasts, and the closed bag of water. Push the bag of water up against the wall, because that's what a full vacuole does.",
      "say": "Which one shall we build first? What does the plant cell need that this one doesn't?",
-     "kid": "For the animal cell, put curd in a zip bag, add a dough ball and a few rajma beans, and close it well. For the plant cell, put the plastic sheet in the box first. Then put in curd, a dough ball, rajma, green peas and the bag of water, and push the bag of water against the side of the box.",
+     "kid": "For the animal cell, put curd in a zip bag, add a dough ball and a few rajma beans, and close it well. The bag is the skin, the curd is the jelly, the dough ball is the nucleus and the rajma beans are mitochondria. For the plant cell, put the plastic sheet in the box first. Then put in curd, a dough ball, rajma, green peas and the bag of water, and push the bag of water against the side of the box.",
      "parent": "If you have no zip bag, a katori with cling film over it will do. In the animal cell you can add a very small bag of water, since some animal cells have small vacuoles. With 2 to 4 children, let each pair build one cell. Wash hands before and after, and throw the food away at the end.",
      "check": {
       "t": "mcq",
@@ -2834,7 +2840,8 @@
       }
      ],
      "parent": "Use raisins from the same packet and the same amount of water in both cups. They need 8 to 12 hours. With 2 to 4 children, each can have their own two cups.",
-     "context": "You put the raisins in and guess."
+     "context": "You put the raisins in and guess.",
+     "know": "A raisin is a dried grape, and a grape is made of tiny pieces called cells. Each of them has a thin skin, and water can pass through it. When the grape was dried, most of the water went out."
     },
     {
      "id": "s2",

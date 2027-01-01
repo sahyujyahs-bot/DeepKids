@@ -547,7 +547,8 @@ Devika looked at it for a long time. 'Itha,' she said, 'when something is that s
 - **s1 (6 min)**  
   *Parent does:* Check that both bulbs are the same kind and have 2.5 V on the metal side. Tear 8 strips of kitchen foil, each about 1 centimetre wide and 12 centimetres long, and fold each one lengthwise once so it doesn't tear. Practise with one battery. Lay the battery on the table and press the tip of the bulb against the bump. Press one end of a foil strip on the flat end of the battery, and wrap the other end of the strip round the metal side of the bulb. The foil must not touch the tip of the bulb.  
   *Parent says:* The electrons come out at the flat end, go along the foil and into the bulb through its metal side. Then they go through the filament, out at the tip, and back into the battery at the bump. Can you follow that way with your finger?  
-  *Child mode:* Look for 2.5 V on the metal side of both bulbs. Tear 8 strips of foil, each as wide as your finger and about 12 centimetres long, and fold each one once along its length so it's stronger. Now make your first loop. Lay a battery on the table and press the tip of the bulb against the bump. Press one end of a foil strip on the flat end of the battery, and wrap the other end round the metal side of the bulb. Does it light up? Don't leave any loop joined for longer than 30 seconds, so the batteries last.
+  *Know this first:* A battery pushes electricity round a loop, out at one end and back in at the other. The loop has to go through the bulb, in at the tip and out at the metal side (or the other way round), and then the bulb lights up.  
+  *Child mode:* Look for 2.5 V on the metal side of both bulbs. The V means volts, which is how we measure a battery's push, and 2.5 is the push this bulb is made for. One of your batteries has 1.5. Tear 8 strips of foil, each as wide as your finger and about 12 centimetres long, and fold each one once along its length so it's stronger. Now make your first loop. Lay a battery on the table and press the tip of the bulb against the bump. Press one end of a foil strip on the flat end of the battery, and wrap the other end round the metal side of the bulb. Does it light up? Don't leave any loop joined for longer than 30 seconds, so the batteries last.
   - Note: If the bulb doesn't light up, press both ends harder, and check that the foil touches the metal side of the bulb and not the tip. Tape helps to hold the foil on the battery. A bulb holder, if you have one, makes all of this easier. Use ordinary batteries, because rechargeable ones give only about 1.2 volts.
 - **s2 (4 min)**  
   *Parent does:* Copy the results table. Look at the picture of the six loops. For each loop, write whether you think the bulb will be dark, dull, medium or bright, and one reason for each guess.  
@@ -588,6 +589,7 @@ Devika looked at it for a long time. 'Itha,' she said, 'when something is that s
 - **t1 (5 min)**  
   *Parent does:* Get loop 5 from the Battery Row Test ready: two batteries facing the same way and two bulbs in a row, joined with foil strips. Call the bulb that touches the battery bulb A and the other one bulb B. Put a small piece of tape with the letter on each. Before you join the last strip, write down which bulb you think will be brighter. Then join it and look.  
   *Parent says:* Some people say that the bulb next to the battery gets the electricity first, so there's less for the other one. Others say both get the same. What do you think, and why?  
+  *Know this first:* When a loop is closed, tiny particles called electrons move round it, through the wire and through the bulbs. That flow is called a current.  
   *Child mode:* Get two batteries and two bulbs in a row ready, as in loop 5, but leave one strip open. Call the bulb that touches the battery A and the other one B, and mark them with a bit of tape. Now guess, and write it down: will A be brighter, or B, or will they be the same? Then close the loop and look.
   - Ask: Which bulb will be brighter, A or B? Why do you think so? (good: Any guess with a reason is good. Many people say A, because it gets the electricity first.)
   - Note: Both bulbs should be a dull orange, like one bulb on one battery. Don't tell your child if the guess is right.
@@ -618,13 +620,14 @@ Devika looked at it for a long time. 'Itha,' she said, 'when something is that s
 - **a1s1 (5 min)**  
   *Parent does:* Make a loop with one battery, one bulb and two foil strips. Press one strip on the bump of the battery and bring its other end to the tip of the bulb. Press the second strip on the flat end, and wrap its other end round the metal side of the bulb. Name each part that you've used.  
   *Parent says:* Which part pushes the electrons? Which part gives light? And what are the strips of foil doing?  
-  *Child mode:* Press one foil strip on the bump of the battery and bring its other end to the tip of the bulb. Press the second strip on the flat end, and wrap its other end round the metal side of the bulb. Does the bulb light up? Now say the name of each part and what it does.
+  *Know this first:* Inside the metal of a wire there are crores of tiny particles called electrons. A battery can push them along, but only if there's a full loop for them to go round, out of one end of the battery and back in at the other. A loop like this is called a circuit. A battery has a bump at one end, which is its plus end, and the flat end is its minus end. A torch bulb also has two places where electricity can go in and out, the tip at the bottom and the metal side.  
+  *Child mode:* Press one foil strip on the bump of the battery and bring its other end to the tip of the bulb. Press the second strip on the flat end, and wrap its other end round the metal side of the bulb. Does the bulb light up? The battery pushes, the foil is the path, and the bulb turns the electrons' push into light. Now point to each part, and say its name and what it does.
   - Ask: Which part pushes, and which part gives light? (good: The battery pushes the electrons, and the filament in the bulb gives the light.)
   - Note: If the bulb doesn't light up, press the ends harder. The two strips must not touch each other, or the electrons take the short way and leave out the bulb.
 - **a1s2 (5 min)**  
   *Parent does:* Now make a switch. Tear one of the foil strips in the middle and lay the two torn ends on the table, a finger's width apart. Tape them down so they stay there. Press a small piece of foil across the gap to close it, and lift it to open it.  
   *Parent says:* What does the bulb do when there's a gap? Why does such a small gap stop everything?  
-  *Child mode:* Tear one of the strips in the middle and lay the two ends on the table, with a gap as wide as your finger. Tape them down. Now press a small piece of foil over the gap, and then lift it again. You've made a switch. What does the bulb do each time?
+  *Child mode:* Tear one of the strips in the middle and lay the two ends on the table, with a gap as wide as your finger. Tape them down. Now press a small piece of foil over the gap, and then lift it again. You've made a switch, which is a gap in the loop that you can close and open. What does the bulb do each time?
   - Ask: Why does the bulb go dark when there's a gap? (good: The electrons can't get across the gap, and if they can't go on in one place, they can't move anywhere in the loop.)
 - **a1s3 (5 min)**  
   *Parent does:* Draw your circuit as a loop. Draw the battery with + at the bump and − at the flat end, the bulb as a circle with a cross in it, and the switch as a small gap with a lever. Draw the strips as straight lines. Write the name next to each part, and add an arrow for the way the electrons go when the switch is closed.  
@@ -638,6 +641,7 @@ Devika looked at it for a long time. 'Itha,' she said, 'when something is that s
 - **a2s1 (5 min)**  
   *Parent does:* Tie the rope or cloth strip into a loop, and tie the bright ribbon to one place on it. Two people stand facing each other, about a metre apart, and hold the loop between them with both hands. Person A pulls the rope round, hand over hand. Person B lets it slide through loose hands. Count how many seconds the ribbon takes to go round once. Do it 3 times.  
   *Parent says:* The rope is like the electrons in the wire, and A is the battery. How long does one round take? What do you think will happen when B holds the rope tighter?  
+  *Know this first:* In a wire there are tiny particles called electrons, and they are everywhere in it already. When you close the loop, the battery pushes all of them round together. We can't see that, so we'll do it with a rope. The rope is the electrons, and the ribbon shows you how fast they move.  
   *Child mode:* Tie the rope into a loop and tie a ribbon to it. Stand facing each other with the loop between you. One of you is A and pulls the rope round, hand over hand. The other one is B and lets it slide through loose hands. Count how many seconds the ribbon takes to come round once. Do it 3 times.
   - Ask: What will happen if B holds the rope tighter? (good: It will go round more slowly, because B holds it back, as a bulb holds back the current.)
   - Note: A loop of 3 metres is enough for two people who stand close together. A third person can do the timing.
@@ -654,6 +658,7 @@ Devika looked at it for a long time. 'Itha,' she said, 'when something is that s
 - **a2s4 (5 min)**  
   *Parent does:* A pulls the rope one way round and B pulls it the opposite way round, both equally hard. Hold it there while you count to 5. Notice your arms and look at the ribbon. Then A pulls just a little harder.  
   *Parent says:* Is the ribbon moving? Is anybody working? What happens when one of you pulls a bit harder?  
+  *Know this first:* Two batteries can also face opposite ways, and then each of them pushes the electrons the opposite way.  
   *Child mode:* Now A pulls the rope one way round and B pulls the opposite way, both equally hard. Hold it and count to 5. What does the ribbon do, and how do your arms feel? Then let A pull just a little harder and see what happens.
   - Ask: Why doesn't the ribbon move when you both pull equally hard? (good: The two pulls are equal and go opposite ways, so they cancel, like two batteries facing against each other. It moves only when one pull is bigger.)
   - Note: The rope shows well that equal pulls cancel, and that the whole loop moves together. It doesn't show how a battery runs down. Every comparison has something that it can't show.
@@ -670,6 +675,7 @@ Devika looked at it for a long time. 'Itha,' she said, 'when something is that s
 - **a3s2 (5 min)**  
   *Parent does:* For each thing, write how many AA or AAA batteries it has, and multiply by 1.5 to get the volts. Write also what the batteries make work in it: a bulb, a motor, a buzzer or something else.  
   *Parent says:* How many volts does each thing get? Which one gets the most?  
+  *Know this first:* Some batteries push harder than others. How hard a battery pushes is measured in volts, and it's printed on the battery with a V. When batteries stand in a row and all face the same way, their pushes add up.  
   *Child mode:* Write down how many batteries each thing has. Each AA or AAA battery pushes with 1.5 volts, so multiply the number by 1.5. Two batteries make 3 volts, for example. Which of your things gets the most volts?
   - Ask: Which thing gets the most volts? Why do you think it needs them? (good: Any answer from your own table. Things with a motor or a strong light often have more batteries.)
 - **a3s3 (5 min)**  

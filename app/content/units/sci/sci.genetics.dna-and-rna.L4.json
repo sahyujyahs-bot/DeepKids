@@ -1634,7 +1634,7 @@
      "mins": 5,
      "do": "The child writes the four bases of RNA in a column: A, U, G, C, and counts them. Remind them that a cell has to name 20 different amino acids, and also needs a way to say 'stop'.",
      "say": "A cell has 20 amino acids to name, and one 'stop'. That's 21 things. If one base stood for one amino acid, how many could there be?",
-     "kid": "A messenger RNA has four bases: A, U, G and C. Write them in a column and count them. A cell needs a name for each of 20 amino acids, and one more for 'stop', which makes 21 things to name. If each base stood for one of them, how many could you name?",
+     "kid": "A messenger RNA has only four kinds of bases: A, U, G and C. Write them in a column and count them. A cell needs a name for each of 20 amino acids, and one more for 'stop' (to show where the chain ends), which makes 21 things to name. If each base stood for one of them, how many could you name?",
      "adult": false,
      "ask": [
       {
@@ -1644,7 +1644,8 @@
         "The names have to be longer."
        ]
       }
-     ]
+     ],
+     "know": "Your body builds thousands of kinds of proteins, and it needs them for nearly everything, like moving your muscles and digesting your food. A protein is a chain of small pieces called amino acids, and there are 20 kinds of them. The order they must go in is kept in the DNA of the cell. When a protein is needed, the cell makes a copy of that part of the DNA. The copy is called messenger RNA, and it's a long row of small pieces called bases."
     },
     {
      "id": "a1s2",
@@ -1739,7 +1740,7 @@
      "mins": 5,
      "do": "The child writes this messenger RNA on a strip of paper, in one line: AUGGGCAAACCCGAAUGGUAA. Then the child draws a ring around each group of three bases, starting from the left. Read out the short list of codons and choose a bead colour for each amino acid.",
      "say": "A ribosome reads a messenger RNA three bases at a time, and each group of three is a codon. Here are the seven codons on your strip, from the real list. AUG is methionine, and it also means 'start'. GGC is glycine. AAA is lysine. CCC is proline. GAA is glutamic acid. UGG is tryptophan. UAA means 'stop'.",
-     "kid": "Write this messenger RNA on a strip of paper, in one line: AUGGGCAAACCCGAAUGGUAA. Starting from the left, draw a ring around every three bases. Each ring is one codon. Here's what these codons stand for: AUG is methionine (and 'start'), GGC is glycine, AAA is lysine, CCC is proline, GAA is glutamic acid, UGG is tryptophan, and UAA means 'stop'. Choose one bead colour for each of the six amino acids and write down which is which.",
+     "kid": "Write this messenger RNA on a strip of paper, in one line: AUGGGCAAACCCGAAUGGUAA. Starting from the left, draw a ring around every three bases. Three bases like this are called a codon. Here's what these codons stand for: AUG is methionine (and 'start'), GGC is glycine, AAA is lysine, CCC is proline, GAA is glutamic acid, UGG is tryptophan, and UAA means 'stop'. Choose one bead colour for each of the six amino acids and write down which is which.",
      "adult": false,
      "ask": [
       {
@@ -1750,14 +1751,15 @@
        ]
       }
      ],
-     "parent": "These seven are taken from the real genetic code. A cell uses all 64 codons, and 61 of them stand for amino acids."
+     "parent": "These seven are taken from the real genetic code. A cell uses all 64 codons, and 61 of them stand for amino acids.",
+     "know": "A protein is a chain of small pieces called amino acids. To build one, a cell uses a messenger RNA, which is a copy of a part of its DNA. It's a row of small pieces called bases, and there are four kinds, A, U, G and C. Every three bases in a row stand for one amino acid."
     },
     {
      "id": "a2s2",
      "mins": 8,
      "do": "The child reads the codons in order from the left. For each one the child finds the amino acid in the list, threads a bead of that amino acid's colour on the string, and writes the name under the codon. Stop at UAA.",
      "say": "Now you're the ribosome. Read one codon, add one amino acid, and move on three bases. When you come to the stop codon, stop.",
-     "kid": "Now be the ribosome. Start at the first ring, AUG. Find it in your list, thread a bead of that colour on the string, and write the amino acid's name under the ring. Move on to the next ring and do the same, and keep going. When you reach UAA, don't add a bead, because UAA means 'stop'. Your chain is finished.",
+     "kid": "In a cell this work is done by ribosomes. A ribosome goes along the messenger RNA, three bases at a time, and joins the right amino acids into a chain. Now you'll be the ribosome. Start at the first ring, AUG. Find it in your list, thread a bead of that colour on the string, and write the amino acid's name under the ring. Move on to the next ring and do the same, and keep going. When you reach UAA, don't add a bead, because UAA means 'stop'. Your chain is finished.",
      "adult": false,
      "ask": [
       {
@@ -1774,7 +1776,7 @@
      "mins": 7,
      "do": "Now work backwards. This messenger RNA was built on one strand of DNA by the pairing rule. The child writes, under each RNA base, the DNA base that stood opposite: under A write T, under U write A, under G write C, under C write G.",
      "say": "A messenger RNA is built on one strand of a gene. Can you work out what that DNA strand said?",
-     "kid": "This messenger RNA was built on a strand of DNA, by the pairing rule. Can you work out what the DNA said? Under each base of the RNA, write the DNA base that stood opposite: T under every A, A under every U (DNA has no U, remember), C under every G, and G under every C.",
+     "kid": "This messenger RNA was built on a strand of DNA. DNA has bases too, A, T, G and C, and each base fits only one partner. That's how the copy came out right. Can you work out what the DNA said? Under each base of the RNA, write the DNA base that stood opposite: T under every A, A under every U (DNA has no U, it has T in its place), C under every G, and G under every C.",
      "adult": false,
      "ask": [
       {
@@ -1839,7 +1841,7 @@
      "mins": 5,
      "do": "The child writes these twelve things on twelve slips, one on each. The number of chromosomes in a rice plant. The language a child speaks. The colour of a hydrangea's flowers in two kinds of soil. How tall a person grows. Handwriting. The accent a person speaks with. If a turtle's egg hatches as a female or a male when the nest is warm. A song that you know. The shape of the leaves of one kind of plant. If a bee larva grows into a queen or a worker. How fast a plant grows in the sun and in the shade. Fingerprints.",
      "say": "Some things about a living being come mostly from the DNA, some from the surroundings and from learning, and some from both together.",
-     "kid": "Write each of these on its own slip of paper. The number of chromosomes in a rice plant. The language a child speaks. The colour of a hydrangea's flowers in two kinds of soil. How tall a person grows. Handwriting. The accent a person speaks with. If a turtle's egg hatches as a female or a male when the nest is warm. A song that you know. The shape of the leaves of one kind of plant. If a bee larva grows into a queen or a worker. How fast a plant grows in the sun and in the shade. Fingerprints.",
+     "kid": "Write each of these on its own slip of paper. The number of chromosomes in a rice plant (chromosomes are the bundles that DNA is packed into). The language a child speaks. The colour of a hydrangea's flowers in two kinds of soil. How tall a person grows. Handwriting. The accent a person speaks with. If a turtle's egg hatches as a female or a male when the nest is warm. A song that you know. The shape of the leaves of one kind of plant. If a bee larva grows into a queen or a worker. How fast a plant grows in the sun and in the shade. Fingerprints.",
      "adult": false,
      "ask": [
       {
@@ -1849,7 +1851,8 @@
         "Any answer with a reason is good."
        ]
       }
-     ]
+     ],
+     "know": "DNA is a long thread in your cells, and the cells use it to build the proteins they need. You got it from your parents. But not everything about a living being comes from the DNA. Food, light, warmth and learning change a lot too. Let's see what comes from where."
     },
     {
      "id": "a3s2",
@@ -1964,7 +1967,8 @@
        ]
       }
      ],
-     "parent": "A thin wire gives a clearer zigzag than a thick spring."
+     "parent": "A thin wire gives a clearer zigzag than a thick spring.",
+     "know": "Some things are too small to see, and DNA is one of them. Scientists found its shape by sending X-rays through it and looking at the pattern on a film behind it. X-rays are a kind of light that our eyes can't see. You'll try something like it, with a torch and a shadow."
     },
     {
      "id": "a4s2",
@@ -3568,7 +3572,8 @@
        ]
       }
      ],
-     "parent": "The key is A red, T blue, G green, C yellow. The list of 12 letters is the only record of the first ladder once it's cut, so keep it where the builders can't see it till step 5."
+     "parent": "The key is A red, T blue, G green, C yellow. The list of 12 letters is the only record of the first ladder once it's cut, so keep it where the builders can't see it till step 5.",
+     "know": "Inside nearly every cell of your body there's a very long, thin thread called DNA. It's shaped like a ladder. Every rung is made of two pieces that fit together, and the pieces are called bases. There are only four kinds, A, T, G and C. A fits only with T, and G fits only with C. Before a cell divides in two, the ladder has to be copied, so that both new cells get one. You'll make a paper ladder that follows the same rule, with a colour for each base."
     },
     {
      "id": "e1s2",
@@ -3724,7 +3729,7 @@
      "mins": 4,
      "do": "Wash hands. Set out a bowl of fresh plain rice, a spoon, a glass of water and the timer. Draw the results table. The child smells a spoonful of rice, then writes a guess and a reason.",
      "say": "Your spit has a protein in it called amylase, which can cut the starch in rice into smaller pieces. If you chew rice for a long time, do you think the taste will change?",
-     "kid": "Wash your hands. Put a bowl of fresh plain rice, a spoon, a glass of water and a timer on the table, and draw the table in your notebook. Take a little rice on the spoon and smell it. Your spit (the proper word is saliva) has a protein called amylase in it, and amylase can cut the starch in rice into smaller pieces. So if you chew rice for a whole minute, will it taste the same, or sweeter, or less sweet? Write down your guess and why you think so.",
+     "kid": "Wash your hands. Put a bowl of fresh plain rice, a spoon, a glass of water and a timer on the table, and draw the table in your notebook. Take a little rice on the spoon and smell it. Rice is mostly starch. Starch is made of very long chains, and the links of the chains are sugar. Your spit (the proper word is saliva) has something called amylase in it, which can cut these chains into smaller pieces. Amylase is an enzyme, and that's the word for a protein that makes a change like this happen much faster. So if you chew rice for a whole minute, will it taste the same, or sweeter, or less sweet? Write down your guess and why you think so.",
      "adult": false,
      "ask": [
       {

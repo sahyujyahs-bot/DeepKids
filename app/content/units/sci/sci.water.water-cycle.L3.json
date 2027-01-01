@@ -2450,7 +2450,8 @@
      "say": "Down here it's like the warm sea, and up there, under the ice, it's cold like high up in the sky.",
      "kid": "Hang the dark cloth behind the jar. A grown-up pours in the hot water, about 3 fingers deep. Put the steel plate on top of the jar and the ice on the plate. Now watch the air just under the plate.",
      "adult": true,
-     "context": "Warm water at the bottom of the jar and ice on top of it, like the sea and the cold sky."
+     "context": "Warm water at the bottom of the jar and ice on top of it, like the sea and the cold sky.",
+     "know": "There's water in the air even when you can't see it. It's a gas called water vapour. When it gets cold, it can turn back into tiny drops, and lots of tiny drops together are a cloud. In the jar the hot water gives us the vapour, and the ice makes the air cold."
     },
     {
      "id": "s2",
@@ -3067,7 +3068,8 @@
      "say": "The names are Latin, and they only say what the cloud looks like. Cumulus means heap, stratus means layer and cirrus means curl of hair. Which ones do we have today?",
      "kid": "Lie down and look up, but never at the Sun. Can you find a puffy heap (cumulus), a flat grey sheet (stratus) or thin streaks like hair (cirrus)?",
      "parent": "Luke Howard, a London chemist who loved watching the sky, chose these names in 1802, and weather scientists all over the world still use them.",
-     "context": "First you learn the names of three kinds of clouds. Then you can choose one to watch."
+     "context": "First you learn the names of three kinds of clouds. Then you can choose one to watch.",
+     "know": "Clouds are made of very tiny drops of water (high up, where it's very cold, they can be bits of ice). They come in different shapes, and people have given the shapes names."
     },
     {
      "id": "s2",
@@ -3075,7 +3077,8 @@
      "do": "1. Choose one small puffy cloud. 2. Stretch your arm out straight, hold up your fingers side by side, and count how many fingers wide the cloud is. Write the number down. 3. Do it again after 5 minutes and after 10 minutes, with the same arm. Look at it past something that doesn't move, like a tree or the edge of a roof, so that you don't lose it.",
      "say": "Look at the edges. Are they sharp, or are they fuzzy and coming apart?",
      "kid": "Choose one small puffy cloud. Stretch out your arm, hold up your fingers and count how many fingers wide it is. Write the number down. Do it again after 5 minutes and after 10 minutes, with the same arm. Is your cloud growing or shrinking?",
-     "parent": "Many small puffy clouds are gone in 10 or 15 minutes, because drier air gets mixed in at the edges and the drops evaporate. Others grow, because more vapour keeps coming up from below. If there's no cloud at all, do this on another day. If the whole sky is grey, watch a gap in the clouds and see whether it opens or closes."
+     "parent": "Many small puffy clouds are gone in 10 or 15 minutes, because drier air gets mixed in at the edges and the drops evaporate. Others grow, because more vapour keeps coming up from below. If there's no cloud at all, do this on another day. If the whole sky is grey, watch a gap in the clouds and see whether it opens or closes.",
+     "know": "When new drops form in a cloud it gets bigger. When its drops dry up into the air, it gets smaller."
     },
     {
      "id": "s3",
@@ -3165,7 +3168,8 @@
       ],
       "a": 1,
       "why": "Going up from the sea is evaporation, when water becomes a gas and goes into the air. The rain was when you jumped and dropped, and you were the river when you crawled back to the sea."
-     }
+     },
+     "know": "Water goes round and round between the sea, the sky and the land, and we call that the water cycle. The Sun warms the sea, and some of the water goes up into the air as a gas that you can't see. That's called evaporating. High up it's cold, so the gas turns into tiny drops, and they make a cloud. The drops join till they're heavy, and fall as rain. Now do it with your body."
     },
     {
      "id": "s3",
@@ -3250,14 +3254,15 @@
       ],
       "a": 2,
       "why": "The water vapour touched the cold plate, got cooler and turned into drops. That's condensation. The plate was dry before, and you can wipe it and do it again to be sure."
-     }
+     },
+     "know": "From June to September a wet wind blows from the sea over India and brings most of our rain. It's called the monsoon. When this wind meets mountains it has to go up, and high up it's cold, so the water in the air turns into drops. In our kitchen the steam is the wet wind, and the cold plate is the mountain."
     },
     {
      "id": "s2",
      "mins": 10,
      "do": "1. Open the map of India. 2. Lay the string from the Arabian Sea to the coast of Kerala, and put a sticky note there that says 'about 1 June'. 3. Lead the string up the west coast to Mumbai and then across to Delhi. 4. Put a blue sticky note on Mumbai and a yellow one on Pune, which is just over the Western Ghats.",
      "say": "The monsoon gets to Kerala around the first of June and then moves north, week after week. By about the eighth of July it's raining all over India. And look at these two, Mumbai and Pune. They're so close, and Mumbai gets about three times as much rain.",
-     "kid": "Lay the string on the map from the Arabian Sea to Kerala. That's where the monsoon arrives, around 1 June, so put a note there. Lead the string up the coast to Mumbai and then across to Delhi. Now put a blue note on Mumbai and a yellow note on Pune, just behind the mountains.",
+     "kid": "Lay the string on the map from the Arabian Sea to Kerala. That's where the monsoon arrives, around 1 June, so put a note there. Lead the string up the coast to Mumbai and then across to Delhi. Now put a blue note on Mumbai and a yellow note on Pune, just behind the mountains. The wind comes from the sea side, so Mumbai gets a lot of rain. By the time the air comes down behind the mountains, much of its water has already fallen, and Pune gets much less.",
      "ask": [
       {
        "q": "Mumbai and Pune are so close together. Why do you think Pune gets much less rain?",
@@ -3332,7 +3337,8 @@
      "do": "Write one card for each: AIR, RIVER, PUDDLE, PLANT, SEA, DEEP ICE (the ice in Antarctica). Ask your child to peg them on the line, with the shortest stay first.",
      "say": "A drop of water stays in some of these for a very short time and in others for ages. What do you think, which one does it leave first?",
      "kid": "Write six cards: AIR, RIVER, PUDDLE, PLANT, SEA, DEEP ICE (that's the ice in Antarctica). Where does a drop of water stay for the shortest time? Peg that card first, and go on till you get to the longest. Just guess.",
-     "context": "You guess how long water stays in six places, and peg the cards on the line in that order."
+     "context": "You guess how long water stays in six places, and peg the cards on the line in that order.",
+     "know": "Water is always moving from one place to another, like from the sea into the air and from a river into the sea. In some places it stays only for a short while, and in others very long."
     },
     {
      "id": "s2",

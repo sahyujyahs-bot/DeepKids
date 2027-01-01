@@ -1610,9 +1610,10 @@
      "mins": 6,
      "do": "Check that both bulbs are the same kind and have 2.5 V on the metal side. Tear 8 strips of kitchen foil, each about 1 centimetre wide and 12 centimetres long, and fold each one lengthwise once so it doesn't tear. Practise with one battery. Lay the battery on the table and press the tip of the bulb against the bump. Press one end of a foil strip on the flat end of the battery, and wrap the other end of the strip round the metal side of the bulb. The foil must not touch the tip of the bulb.",
      "say": "The electrons come out at the flat end, go along the foil and into the bulb through its metal side. Then they go through the filament, out at the tip, and back into the battery at the bump. Can you follow that way with your finger?",
-     "kid": "Look for 2.5 V on the metal side of both bulbs. Tear 8 strips of foil, each as wide as your finger and about 12 centimetres long, and fold each one once along its length so it's stronger. Now make your first loop. Lay a battery on the table and press the tip of the bulb against the bump. Press one end of a foil strip on the flat end of the battery, and wrap the other end round the metal side of the bulb. Does it light up? Don't leave any loop joined for longer than 30 seconds, so the batteries last.",
+     "kid": "Look for 2.5 V on the metal side of both bulbs. The V means volts, which is how we measure a battery's push, and 2.5 is the push this bulb is made for. One of your batteries has 1.5. Tear 8 strips of foil, each as wide as your finger and about 12 centimetres long, and fold each one once along its length so it's stronger. Now make your first loop. Lay a battery on the table and press the tip of the bulb against the bump. Press one end of a foil strip on the flat end of the battery, and wrap the other end round the metal side of the bulb. Does it light up? Don't leave any loop joined for longer than 30 seconds, so the batteries last.",
      "adult": false,
-     "parent": "If the bulb doesn't light up, press both ends harder, and check that the foil touches the metal side of the bulb and not the tip. Tape helps to hold the foil on the battery. A bulb holder, if you have one, makes all of this easier. Use ordinary batteries, because rechargeable ones give only about 1.2 volts."
+     "parent": "If the bulb doesn't light up, press both ends harder, and check that the foil touches the metal side of the bulb and not the tip. Tape helps to hold the foil on the battery. A bulb holder, if you have one, makes all of this easier. Use ordinary batteries, because rechargeable ones give only about 1.2 volts.",
+     "know": "A battery pushes electricity round a loop, out at one end and back in at the other. The loop has to go through the bulb, in at the tip and out at the metal side (or the other way round), and then the bulb lights up."
     },
     {
      "id": "s2",
@@ -1788,7 +1789,8 @@
        ]
       }
      ],
-     "parent": "Both bulbs should be a dull orange, like one bulb on one battery. Don't tell your child if the guess is right."
+     "parent": "Both bulbs should be a dull orange, like one bulb on one battery. Don't tell your child if the guess is right.",
+     "know": "When a loop is closed, tiny particles called electrons move round it, through the wire and through the bulbs. That flow is called a current."
     },
     {
      "id": "t2",
@@ -1908,7 +1910,7 @@
      "mins": 5,
      "do": "Make a loop with one battery, one bulb and two foil strips. Press one strip on the bump of the battery and bring its other end to the tip of the bulb. Press the second strip on the flat end, and wrap its other end round the metal side of the bulb. Name each part that you've used.",
      "say": "Which part pushes the electrons? Which part gives light? And what are the strips of foil doing?",
-     "kid": "Press one foil strip on the bump of the battery and bring its other end to the tip of the bulb. Press the second strip on the flat end, and wrap its other end round the metal side of the bulb. Does the bulb light up? Now say the name of each part and what it does.",
+     "kid": "Press one foil strip on the bump of the battery and bring its other end to the tip of the bulb. Press the second strip on the flat end, and wrap its other end round the metal side of the bulb. Does the bulb light up? The battery pushes, the foil is the path, and the bulb turns the electrons' push into light. Now point to each part, and say its name and what it does.",
      "adult": false,
      "ask": [
       {
@@ -1918,14 +1920,15 @@
        ]
       }
      ],
-     "parent": "If the bulb doesn't light up, press the ends harder. The two strips must not touch each other, or the electrons take the short way and leave out the bulb."
+     "parent": "If the bulb doesn't light up, press the ends harder. The two strips must not touch each other, or the electrons take the short way and leave out the bulb.",
+     "know": "Inside the metal of a wire there are crores of tiny particles called electrons. A battery can push them along, but only if there's a full loop for them to go round, out of one end of the battery and back in at the other. A loop like this is called a circuit. A battery has a bump at one end, which is its plus end, and the flat end is its minus end. A torch bulb also has two places where electricity can go in and out, the tip at the bottom and the metal side."
     },
     {
      "id": "a1s2",
      "mins": 5,
      "do": "Now make a switch. Tear one of the foil strips in the middle and lay the two torn ends on the table, a finger's width apart. Tape them down so they stay there. Press a small piece of foil across the gap to close it, and lift it to open it.",
      "say": "What does the bulb do when there's a gap? Why does such a small gap stop everything?",
-     "kid": "Tear one of the strips in the middle and lay the two ends on the table, with a gap as wide as your finger. Tape them down. Now press a small piece of foil over the gap, and then lift it again. You've made a switch. What does the bulb do each time?",
+     "kid": "Tear one of the strips in the middle and lay the two ends on the table, with a gap as wide as your finger. Tape them down. Now press a small piece of foil over the gap, and then lift it again. You've made a switch, which is a gap in the loop that you can close and open. What does the bulb do each time?",
      "adult": false,
      "ask": [
       {
@@ -2017,7 +2020,8 @@
        ]
       }
      ],
-     "parent": "A loop of 3 metres is enough for two people who stand close together. A third person can do the timing."
+     "parent": "A loop of 3 metres is enough for two people who stand close together. A third person can do the timing.",
+     "know": "In a wire there are tiny particles called electrons, and they are everywhere in it already. When you close the loop, the battery pushes all of them round together. We can't see that, so we'll do it with a rope. The rope is the electrons, and the ribbon shows you how fast they move."
     },
     {
      "id": "a2s2",
@@ -2067,7 +2071,8 @@
       }
      ],
      "parent": "The rope shows well that equal pulls cancel, and that the whole loop moves together. It doesn't show how a battery runs down. Every comparison has something that it can't show.",
-     "think": "The rope isn't moving, and both of you are working hard. Is it like that in the two batteries, when the bulb is dark?"
+     "think": "The rope isn't moving, and both of you are working hard. Is it like that in the two batteries, when the bulb is dark?",
+     "know": "Two batteries can also face opposite ways, and then each of them pushes the electrons the opposite way."
     }
    ],
    "schedule": [
@@ -2143,7 +2148,8 @@
         "Any answer from your own table. Things with a motor or a strong light often have more batteries."
        ]
       }
-     ]
+     ],
+     "know": "Some batteries push harder than others. How hard a battery pushes is measured in volts, and it's printed on the battery with a V. When batteries stand in a row and all face the same way, their pushes add up."
     },
     {
      "id": "a3s3",

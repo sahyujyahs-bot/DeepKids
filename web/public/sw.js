@@ -2,11 +2,16 @@
    1. /_blob/<id> serves a photo or file from the family's private Supabase storage, adding their sign-in token.
    2. The app shell is cached so DeepKids opens on a weak connection (network first, cache as fallback). */
 <<<<<<< origin/claude/peaceful-newton-t24buk
+<<<<<<< origin/claude/peaceful-newton-t24buk
 const SHELL="dk-shell-839086b280cb35c94c";
 const PICS="dk-pics-839086b280cb35c94c";
 =======
 const SHELL="dk-shell-08679572d6cb35c94c";
 const PICS="dk-pics-08679572d6cb35c94c";
+>>>>>>> HEAD
+=======
+const SHELL="dk-shell-9a39ba616f3faec94c";
+const PICS="dk-pics-9a39ba616f3faec94c";
 >>>>>>> HEAD
 const FILES="dk-files"; // kept from one version of the app to the next: each file in it is replaced only when it changes
 const PIDX={};

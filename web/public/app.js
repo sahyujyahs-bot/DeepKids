@@ -9496,7 +9496,7 @@ function fxFlowCards(u, kind, x) {
       step: s,
       label: `Step ${i + 1} of ${n} · ${s.mins} min`,
       html: `<div class="fxtxt fxstp">${pic ? (st.scene ? `<div class="fxscene">${fxScene(st)}</div>` : fxImg(u, `setup.${x.id}.${i}`, st.art || "", "fxsq")) : fxHow(u, s)}${s.adult ? `<p class="fxadult">🧑 A grown-up needs to be here for this step.</p>` : ""}
-    <p class="fxkid"><b class="fxnum">${i + 1}</b>${esc(s.kid)}</p>${fxFull(s)}${fxChart(s.chart)}
+    ${s.know ? `<div class="fxwhat"><b>Know this first</b><p>${esc(s.know)}</p></div>` : ""}<p class="fxkid"><b class="fxnum">${i + 1}</b>${esc(s.kid)}</p>${fxFull(s)}${fxChart(s.chart)}
     ${s.check ? fxMcq(u, `chk.${x.id}.${s.id}`, s.check.q, s.check.options, s.check.a, s.check.why || "", s.check) : ""}${s.wait ? `<p class="fxsm">⏳ ${esc(s.wait)}: DeepKids brings this back on the right day.</p>` : ""}
     ${s.think ? `<p class="fxthink">🤔 ${esc(s.think)}</p>` : !s.check && s.ask?.[0]?.q ? `<p class="fxthink">💬 ${esc(s.ask[0].q)}</p>` : ""}<button class="fxb fxdone" data-fx="done" data-key="step.${x.id}.${s.id}">✓ Done</button></div>`,
     });
@@ -10785,7 +10785,7 @@ function fxClose(back) {
 }
 function fxCardText(sec) {
   const c = FXCARDS[+sec.dataset.i];
-  if (c?.step) return c.step.kid;
+  if (c?.step) return [c.step.know, c.step.kid].filter(Boolean).join(" ");
   // the whole card as it reads on screen in this mode, without its labels ("Part 2 of 36", "ACTIVITY")
   const el = sec.querySelector(".fxtxt,.fxflip")?.cloneNode(true);
   el?.querySelectorAll(`.fxeb,.fxkp,.fxloop,[hidden]`).forEach((x) => x.remove());
