@@ -32,5 +32,5 @@ Built and tested but switched off: `"on": false` in `app/content/web_picks.json`
 ## Arduino (asked for after the usage reset)
 - Nothing on Arduino exists yet (no unit, stream or lens mentions it; about 20 units cover electric circuits).
 - Write a unit on microcontrollers and a Streams set of small hardware projects (blinking light, buzzer, a button), for ages 8 to 10.
-- Ask the founder first: which model, how many helpers, rough cost (helpers never use Opus).
+- Ask the founder first: which model, how many helpers, rough cost (Fable and Opus write and draw, Sonnet checks).
 - Also decide: should a misspelled item name ("Audrino") still match? No spelling matching exists today.

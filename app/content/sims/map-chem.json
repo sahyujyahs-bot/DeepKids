@@ -28,7 +28,7 @@
   "sci.chemistry.electrochemistry": [
     {
       "id": "lemon-cell",
-      "title": "A cell made from a lemon",
+      "title": "A battery made from a lemon",
       "why": "Put two metals in a lemon: electrons run in the wire, ions run in the lemon, and the metal is used up."
     }
   ],

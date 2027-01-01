@@ -8239,22 +8239,25 @@ header.top #backTop {
   border-color: #fff !important;
   color: #fff !important;
 }
-.fxask {
+.fxaskrow {
+  background: var(--surface);
+  border-radius: 14px;
+  padding: 10px 12px;
   display: flex;
   gap: 12px;
   align-items: flex-start;
 }
-.fxask > div {
+.fxaskrow > div {
   flex: 1;
   min-width: 0;
   display: grid;
   gap: 6px;
   justify-items: start;
 }
-.fxask h2 {
+.fxaskrow h2 {
   font: var(--t-subheading);
 }
-.fxask .fxstar {
+.fxaskrow .fxstar {
   width: 64px;
   height: 64px;
   transform: rotate(10deg);

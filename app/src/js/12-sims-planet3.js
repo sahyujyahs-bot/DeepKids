@@ -1257,7 +1257,7 @@ SIMS["station-to-fan"] = {
       torch.material.color.set(cut ? 0xfff2a0 : 0x3a3f47);
       S.say(
         cut
-          ? "Power cut! The path is broken, so the fan and bulb stop. The torch and wall clock keep going: they carry their own cells."
+          ? "Power cut! The path is broken, so the fan and bulb stop. The torch and wall clock keep going: they carry their own batteries."
           : `Step ${at + 1} of ${STOPS.length}: ${STOPS[at][1]}${at === STOPS.length - 1 ? " The dot shows the path only: the wire is already full of charges, and the push passes along them." : ""}`,
       );
     };

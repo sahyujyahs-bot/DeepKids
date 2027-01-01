@@ -615,7 +615,7 @@
   "n": 39,
   "q": "Why does the Moon change shape?",
   "unit": "sci.sky.moon-phases.L3",
-  "concept": "Half of the Moon is always lit",
+  "concept": "Why we see a different shape on different nights",
   "exact": false,
   "for": [
    "Space",
@@ -629,7 +629,7 @@
   "n": 40,
   "q": "How was the Moon made?",
   "unit": "sci.sky.moon-phases.L3",
-  "concept": "How was the Moon made? The detective story",
+  "concept": "How was the Moon made?",
   "exact": true,
   "open": "Exactly how was the Moon made?",
   "for": [

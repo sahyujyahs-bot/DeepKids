@@ -71,7 +71,7 @@ SIMS["switch-build"] = {
     ]);
     const bench = circuitDraw(S, parts);
     bench.arrows(S.calm);
-    life4Name(S, "Cell", [0, 0.1, 2.2], 0.7);
+    life4Name(S, "Battery", [0, 0.1, 2.2], 0.7);
     life4Name(S, "Bulb", [1.1, 1.7, -1], 0.7);
     life4Name(S, "Moving clip", [-0.6, 1.0, -1], 0.6);
     life4Name(S, "Card: no current", [-0.6, 0.1, -0.2], 0.55);
@@ -123,7 +123,7 @@ SIMS["two-switches-one-bulb"] = {
       ready = false;
     switchBench(S, 5.6, 4.6, [0, 6.2, 6], 1.7);
     const home = S.orbit.target.clone();
-    life4Name(S, "Cell", [0, 0.1, 2.2], 0.7);
+    life4Name(S, "Battery", [0, 0.1, 2.2], 0.7);
     switchNames(S, [2.35, 0.4, 0.2], [-2.35, 0.4, 0.2], [-2.35, 0.9, 1.0]);
     const bar = (a, b, x0, x1, z, k) => ({
       kind: "switch",
@@ -343,7 +343,7 @@ SIMS["staircase-switches"] = {
     bench.arrows(S.calm);
     life4Name(S, "Downstairs switch", [-1.9, 0.1, 1.3], 0.6);
     life4Name(S, "Upstairs switch", [1.9, 0.1, 1.3], 0.6);
-    life4Name(S, "Cell", [1.7, 0.6, -1.9], 0.6);
+    life4Name(S, "Battery", [1.7, 0.6, -1.9], 0.6);
     switchNames(S, [-2.5, 0.4, -0.9], [2.5, 0.4, -0.9], [0, 1.0, 1.7]);
     life4Name(S, "Path A", [0, 0.5, -0.8], 0.6);
     life4Name(S, "Path B", [0, 0.5, 0.8], 0.6);
@@ -460,7 +460,7 @@ const CIRCUIT_FAULTS = [
   "A gap in a wire",
   "The bulb is unscrewed",
   "Only one wire",
-  "The cell is turned round",
+  "The battery's ends are swapped",
   "Wavy wires",
 ];
 
@@ -471,7 +471,7 @@ SIMS["circuit-faults"] = {
     let bench = null,
       fault = 0;
     switchBench(S, 5.6, 4.6, [0, 7.6, 7.2], 2.5);
-    life4Name(S, "Cell", [0, 0.1, 2.2], 0.7);
+    life4Name(S, "Battery", [0, 0.1, 2.2], 0.7);
     life4Name(S, "Bulb", [0, 1.7, -1.2], 0.7);
     const gapName = life4Name(S, "Gap", [-1.7, 0.9, 0.55], 0.7);
     switchNames(S, [2.2, 0.4, 0.2], [-2.3, 0.4, -0.5], [-2.3, 0.9, 0.9]);
@@ -561,11 +561,11 @@ SIMS["circuit-faults"] = {
       board.done();
       S.say(
         [
-          "Charge goes out of one end of the cell, through the bulb and back to the other end. The ring has no gaps, so the bulb lights.",
+          "Charge goes out of one end of the battery, through the bulb and back to the other end. The ring has no gaps, so the bulb lights.",
           "One wire has a gap, so charge cannot get all the way round. The bulb stays dark. The gap can be anywhere.",
           "The bulb is out of its holder, so the ring is open there. Screw it in and it lights.",
-          "A bulb needs a wire to each end of the cell. One wire gives no way back, so it stays dark.",
-          "The bulb still lights: only the ring matters, not which way the cell faces. The dots now go the other way round.",
+          "A bulb needs a wire to each end of the battery. One wire gives no way back, so it stays dark.",
+          "The bulb still lights: only the ring matters, not which end of the battery is where. The dots now go round in the opposite direction.",
           "The wires wave but still make one ring, so the bulb is as bright as before. The shape of the wire does not matter.",
         ][fault] + (fault ? "" : " The dots are drawn far too big and fast."),
       );
@@ -622,8 +622,8 @@ SIMS["short-circuit-fuse"] = {
       ready = false;
     switchBench(S, 5.6, 4.6);
     life4Name(S, "Bulb", [0, 0.1, 0.25], 0.6);
-    life4Name(S, "Cell", [-0.5, 0.45, 1.5], 0.6);
-    life4Name(S, "Cell", [0.5, 0.45, 1.5], 0.6);
+    life4Name(S, "Battery", [-0.5, 0.45, 1.5], 0.6);
+    life4Name(S, "Battery", [0.5, 0.45, 1.5], 0.6);
     switchNames(S, [2.35, 0.4, 0.4], [-2.35, 0.4, 0.4], [-2.35, 0.9, 1.0]);
     const hotName = life4Name(S, "Orange glow: hot", [0, 1.2, -1.8], 0.6);
     [
@@ -717,7 +717,7 @@ SIMS["short-circuit-fuse"] = {
         lit = switchLit(bench, parts);
       names.fuse.userData.set(blown && fused ? "Fuse: melted" : fused ? "Fuse" : "Plain wire");
       names.cut.userData.set(shorted ? "Short-cut: closed" : "Short-cut: open");
-      names.amps.userData.set(numbers ? `Battery: ${now.toFixed(2)} A` : "Battery: 2 cells");
+      names.amps.userData.set(numbers ? `Battery: ${now.toFixed(2)} A` : "2 batteries");
       const heat = fused && blown ? 0 : Math.min(1, (whole * whole) / 100);
       hotName.visible = heat > 0.3;
       hotCell.forEach((sp, i) => {
@@ -730,7 +730,7 @@ SIMS["short-circuit-fuse"] = {
           : blown && fused
             ? `The short-cut let a huge current rush round, and the thin fuse wire melted. The loop is cut and all stays safe. Open the short-cut and fit a new fuse.`
             : shorted
-              ? `The short-cut holds nothing back, so a huge current rushes round and the bulb goes dark. Without a fuse the wires get hot and could start a fire. Never short-circuit a real cell.`
+              ? `The short-cut holds nothing back, so a huge current rushes round and the bulb goes dark. Without a fuse the wires get hot and could start a fire. Never short-circuit a real battery.`
               : `The bulb holds the charge back, so only a small current flows and the bulb is ${lit ? "lit" : "dark"}. A fuse is a thin wire that melts if too much current comes. ${SWITCH_MAINS}`,
       );
     };
@@ -918,7 +918,7 @@ SIMS["capacitor-flash"] = {
       [-2, 1.95],
       [0, 1.95],
     ]);
-    life4Name(S, "Cell", [-3.0, 0.1, 1.2], 0.5);
+    life4Name(S, "Battery", [-3.0, 0.1, 1.2], 0.5);
     life4Name(S, "Thin wire", [-3.1, 0.1, 0.2], 0.5);
     life4Name(S, "Charge switch", [-3.4, 0.1, -0.8], 0.5);
     life4Name(S, "Bulb", [3.0, 0.1, 0.8], 0.5);
@@ -977,7 +977,7 @@ SIMS["capacitor-flash"] = {
         d.geometry.attributes.position.needsUpdate = true;
       });
       names.mode.userData.set(
-        mode === "charge" ? "Cell joined: charging" : mode === "flash" ? "Bulb joined: flashing" : "Nothing joined",
+        mode === "charge" ? "Battery joined: charging" : mode === "flash" ? "Bulb joined: flashing" : "Nothing joined",
       );
       board.sp.visible = shown;
       const g = board.g,
@@ -1015,7 +1015,7 @@ SIMS["capacitor-flash"] = {
       update();
       S.say(
         m === "charge"
-          ? "The cell pushes electrons onto the bottom plate (blue −) and pulls them off the top (red +). The thin wire makes this slow."
+          ? "The battery pushes electrons onto the bottom plate (blue −) and pulls them off the top (red +). The thin wire makes this slow."
           : m === "flash"
             ? "The charge rushes through the bulb in a flash, much faster than it came in, and fades as the plates empty. Never open a camera flash: it can hurt you."
             : "Nothing is joined, but the plates keep their charge: extra electrons below (blue −), as many missing above (red +).",

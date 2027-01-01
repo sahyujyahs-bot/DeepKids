@@ -494,7 +494,7 @@ const chemPath = (T, pts) => {
   };
 };
 SIMS["lemon-cell"] = {
-  title: "A cell made from a lemon",
+  title: "A battery made from a lemon",
   run(S) {
     const { T, scene, camera } = S,
       group = new T.Group(),

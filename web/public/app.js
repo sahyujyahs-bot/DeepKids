@@ -9485,7 +9485,7 @@ function fxFlowCards(u, kind, x) {
       key: "pieces." + x.id,
       kind,
       // the pieces' kind is a class: cards, board (styled "board") or tokens (styled "tokens")
-      html: `<div class="fxtxt"><span class="fxeb">🃏 The game pieces</span><p class="fxsm">Print them, or play straight from the screen. Tap a card to pick it.</p>${x.printables.map((p) => `<h3>${esc(p.title)}</h3><div class="fxpieces ${p.kind.replace(/\W/g, "")}">${p.items.map((it, j) => fxPiece(it, j, p.kind)).join("")}</div>${p.items.some((it) => it.b) ? `<p class="fxhint">Tap a card to turn it over.</p>` : ""}`).join("")}${x.rules?.length ? `<h3>How to play</h3><ol>${x.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>` : ""}<button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print the pieces</button></div>`,
+      html: `<div class="fxtxt"><span class="fxeb">🃏 The game pieces</span><p class="fxsm">Print them, or play straight from the screen. Tap a card to pick it.</p>${x.printables.map((p) => `<h3>${esc(p.title)}</h3><div class="fxpieces ${fxPieceKind(p)}">${p.items.map((it, j) => fxPiece(it, j, p.kind)).join("")}</div>${p.items.some((it) => it.b) ? `<p class="fxhint">Tap a card to turn it over.</p>` : ""}`).join("")}${x.rules?.length ? `<h3>How to play</h3><ol>${x.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>` : ""}<button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print the pieces</button></div>`,
     });
   x.flow.forEach((s, i) => {
     const st = own && x.setup[i],
@@ -9515,12 +9515,20 @@ function fxFlowCards(u, kind, x) {
     });
   return C;
 }
+// everything one explanation card says, and the same with its pictures between the paragraphs
+const cardText = (x) => [x.description || "", ...(x.more || []).filter((m) => typeof m === "string")].join("\n\n");
+function fxCardBody(u, i) {
+  const x = u.explanations[i],
+    more = x.more || [],
+    pics = (k) => fxPics(u, "expl." + i, x.pics, k, more.length);
+  return `<p>${esc(x.description || "")}</p>${pics(0)}${more.map((m, k) => (typeof m === "string" ? `<p>${esc(m)}</p>` : fxChart(m)) + pics(k + 1)).join("")}`;
+}
 // a clue for a question answered wrong: the core idea of the unit that says most about it, never the answer itself
 function fxClue(u, q) {
   const words = new Set(searchWords(q.querySelector(".fxqq").textContent + " " + q.dataset.why)),
     right = q.querySelector(`.fxopt[data-i="${q.dataset.a}"]`).textContent.toLowerCase(),
     best = u.explanations
-      .map((x) => [searchWords(x.concept + " " + (x.description || "")).filter((w) => words.has(w)).length, x.concept])
+      .map((x) => [searchWords(x.concept + " " + cardText(x)).filter((w) => words.has(w)).length, x.concept])
       .filter(([n, c]) => n > 2 && !c.toLowerCase().includes(right) && !right.includes(c.toLowerCase()))
       .sort((a, b) => b[0] - a[0])[0];
   return `Not that one. ${best ? `A clue: think back to “${best[1]}”.` : "Read the question once more, slowly."} Try again.`;
@@ -9569,7 +9577,7 @@ function fxItem(u, key, it, i, n) {
               ? `<p>Your drawing should show: ${esc(String(it.a))}</p>`
               : `<p>${esc(String(it.a))}</p>`;
   // pick a side: two or three real points of view; the child chooses one, argues for it, then answers back from another
-  const views = (it.views || []).map((v) => `<p><b>${esc(v.who)}:</b> “${esc(v.says)}”</p>`).join("");
+  const views = (it.views || []).map((v) => `<p><b>${esc(v.who)}:</b> ${esc(v.says)}</p>`).join("");
   // the question side: what to do, then the things to work on, one to a line
   const body =
     it.t === "match"
@@ -9719,8 +9727,8 @@ const FXPARTS = {
       if (fxSplit(u) && (x.tier === "opt") !== (o === "explanations_more")) return; // the cards are split between the two parts by their tag
       add(
         "expl." + i,
-        `${fxImg(u, "expl." + i, x.art)}<div class="fxtxt"><span class="fxeb">💡 ${x.status === "defined" ? (x.perspectives?.length ? "Agreed, with other ways to see it" : "Agreed definition") : x.status === "idea" ? "Best idea so far, not settled" : fxWho(u)[0] + " disagree"}${x.tier ? ` · <i class="fxtier" data-t="${x.tier}">${FXTIER[x.tier]}</i>` : ""}${x.quiz?.length ? ` · <i class="fxtier" data-t="quiz">In the quiz</i>` : ""}</span><h2>${esc(x.concept)}</h2><p>${esc(x.description || "")}</p>${fxPics(u, "expl." + i, x.pics, 0, (x.more || []).length)}${(x.more || []).map((m, k) => (typeof m === "string" ? `<p>${esc(m)}</p>` : fxChart(m)) + fxPics(u, "expl." + i, x.pics, k + 1, x.more.length)).join("")}${fxChart(x.chart)}${x.perspectives.map((p) => `<div class="fxvoice"><b>${esc(p.who)}</b><p>${esc(p.explanation)}</p></div>`).join("")}<ul class="fxsm">${x.examples.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>${(folded.of[i] || []).map((a) => `<p class="fxsm"><b>How we know:</b> ${esc(a.evidence)}</p>${fxChart(a.chart)}`).join("")}</div>`,
-        x.concept + ". " + (x.description || ""),
+        `${fxImg(u, "expl." + i, x.art)}<div class="fxtxt"><span class="fxeb">💡 ${x.status === "defined" ? (x.perspectives?.length ? "Agreed, with other ways to see it" : "Agreed definition") : x.status === "idea" ? "Best idea so far, not settled" : fxWho(u)[0] + " disagree"}${x.tier ? ` · <i class="fxtier" data-t="${x.tier}">${FXTIER[x.tier]}</i>` : ""}${x.quiz?.length ? ` · <i class="fxtier" data-t="quiz">In the quiz</i>` : ""}</span><h2>${esc(x.concept)}</h2>${fxCardBody(u, i)}${fxChart(x.chart)}${x.perspectives.map((p) => `<div class="fxvoice"><b>${esc(p.who)}</b><p>${esc(p.explanation)}</p></div>`).join("")}<ul class="fxsm">${x.examples.map((e) => `<li>${esc(e)}</li>`).join("")}</ul>${(folded.of[i] || []).map((a) => `<p class="fxsm"><b>How we know:</b> ${esc(a.evidence)}</p>${fxChart(a.chart)}`).join("")}</div>`,
+        x.concept + ". " + cardText(x),
       );
     });
     if (folded.rest.length && o === "explanations")
@@ -9734,7 +9742,12 @@ const FXPARTS = {
     const h = u.how_we_found_out;
     add(
       "how_we_found_out",
-      `<div class="fxtxt"><span class="fxeb">🕰️ How we found out</span><p class="fxsm">${esc(h.context || `This is about: ${u.title}`)}</p><p>${esc(h.story)}</p>${fxFresh(h.wrong_idea, h.story) ? `<p class="fxsm"><b>What people believed before:</b> ${esc(fxFresh(h.wrong_idea, h.story))}</p>` : ""}</div>`,
+      `<div class="fxtxt"><span class="fxeb">🕰️ How we found out</span><p class="fxsm">${esc(h.context || `This is about: ${u.title}`)}</p>${h.story
+        .split("\n\n")
+        .map((t) => `<p>${esc(t)}</p>`)
+        .join(
+          "",
+        )}${fxFresh(h.wrong_idea, h.story) ? `<p class="fxsm"><b>What people believed before:</b> ${esc(fxFresh(h.wrong_idea, h.story))}</p>` : ""}</div>`,
       h.story,
     );
   },
@@ -10577,7 +10590,7 @@ function fxDraw(open, cards) {
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="likebtn fxshare" data-fx="share" aria-label="Share: ${esc(u.title)}">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxCoverPic(u)}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Level ${cls}</span><h1>${esc(u.title)}</h1>
     <div class="fxgo">${go}<button class="btn big line" data-fx="tutor">Have IAm teach me</button></div></div></header>
-    <div class="fxcols"><div class="fxcol"><div class="fxask"><div>${ask ? `<h2>${esc(ask)}</h2>` : ""}<p class="fxsum">${esc(u.summary.text.slice(ask.length).trim())}</p><button class="link sm" data-fx="sum">Read all</button></div>${fxStar()}</div>${fxBuildsOn(u)}
+    <div class="fxcols"><div class="fxcol"><div class="fxaskrow"><div>${ask ? `<h2>${esc(ask)}</h2>` : ""}<p class="fxsum">${esc(u.summary.text.slice(ask.length).trim())}</p><button class="link sm" data-fx="sum">Read all</button></div>${fxStar()}</div>${fxBuildsOn(u)}
     ${done || spent ? `<div class="fxbar"><i style="width:${(100 * mainDone) / mainL.length}%"></i></div><p class="fxsm">${mainDone} of ${mainL.length} parts of the path done${spent ? ` · ${fxMin(spent)} spent` : ""}. ${fxScore(u)}</p>` : ""}
     ${over ? `<p class="fxsm">✓ This unit counts as done and comes back in the refresher.</p>` : ""}
     <div class="fxjump">${(F0 === "main" ? [] : groups).map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
@@ -10920,7 +10933,7 @@ function fxWsItem(it, key) {
       .map((x) => `<div><i></i>${esc(x)}</div>`)
       .join("")}</div>`;
   if (it.t === "perspective")
-    return `<div class="views">${it.views.map((v) => `<p><span class="pick"></span><b>${esc(v.who)}:</b> “${esc(v.says)}”</p>`).join("")}</div><p>${esc(it.ask)}</p>${lines(it.lines || 5)}`;
+    return `<div class="views">${it.views.map((v) => `<p><span class="pick"></span><b>${esc(v.who)}:</b> ${esc(v.says)}</p>`).join("")}</div><p>${esc(it.ask)}</p>${lines(it.lines || 5)}`;
   if (it.t === "forces")
     return `<div class="bank">${o.map((x) => `<span>${esc(x)}</span>`).join("")}</div><div class="box"></div>`;
   if (it.t === "draw" || it.t === "label") return `<div class="box"></div>`;
@@ -10961,6 +10974,9 @@ function fxWsPrintDoc(u, w) {
   <section class="ans">${head}<h1>Answers, for grown-ups</h1><p class="sub">${esc(w.title)}</p><ol>${w.items.map((it) => `<li>${fxWsAnswer(it)}</li>`).join("")}</ol></section>`;
 }
 /* A game piece is text, or a card with a front and a back ({f, b}); on screen a two-sided card turns over when tapped */
+// the look of a set of pieces: a token is a small circle only when a number or a letter or two is all that is on it
+const fxPieceKind = (p) =>
+  p.kind === "tokens" && p.items.some((it) => String(it.f ?? it).length > 3) ? "" : p.kind.replace(/\W/g, "");
 function fxPiece(it, j, kind) {
   // an item is text, {f, img} for a card with a picture, or {f, b, img?} for a two-sided card
   const two = it.b != null,
@@ -18714,7 +18730,7 @@ function pupDraw() {
 function pupFacts(u) {
   return `UNIT: ${u.title}. ${u.summary.text}
 WHAT THE UNIT TEACHES:
-${u.explanations.map((x, i) => `[${i}] ${x.concept}: ${String(x.definition || "")} ${String(x.description || "").slice(0, 700)}`).join("\n")}
+${u.explanations.map((x, i) => `[${i}] ${x.concept}: ${String(x.definition || "")} ${cardText(x).slice(0, 700)}`).join("\n")}
 STILL ARGUED ABOUT OR NOT KNOWN (any view on these is fine, never a mistake): ${[...(u.challenging || []).map((c) => c.claim), ...(u.open_questions || []).map((q) => q.q)].filter(Boolean).join(" | ")}`;
 }
 const PUPSTUDENT = (age) =>
@@ -19247,13 +19263,14 @@ function whyAnswer(x) {
     );
     return `<p class="note">Getting the answer…</p>`;
   }
-  const e = (U.explanations || []).find((y) => y.concept === x.c);
+  const i = U.explanations.findIndex((y) => y.concept === x.c),
+    e = U.explanations[i];
   if (!e) return `<p class="note">Open the unit to read the answer.</p>`;
   const NOT_YET = {
     debated: "Scientists have not agreed on this yet, so the views are shown side by side.",
     idea: "This is an idea that fits the evidence so far. It is not settled.",
   };
-  return `${NOT_YET[e.status] ? `<p class="sm muted">${NOT_YET[e.status]}</p>` : ""}${e.definition ? `<p><b>${esc(e.definition)}</b></p>` : ""}<p>${esc(e.description || "")}</p>${(e.examples || []).length ? `<ul class="sm">${e.examples.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}${(e.perspectives || []).map((p) => `<div class="card"><span class="eyebrow">${esc(p.who || "")}</span><p class="sm">${esc(p.explanation || p.view || "")}</p></div>`).join("")}`;
+  return `${NOT_YET[e.status] ? `<p class="sm muted">${NOT_YET[e.status]}</p>` : ""}${e.definition ? `<p><b>${esc(e.definition)}</b></p>` : ""}${fxCardBody(U, i)}${(e.examples || []).length ? `<ul class="sm">${e.examples.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}${(e.perspectives || []).map((p) => `<div class="card"><span class="eyebrow">${esc(p.who || "")}</span><p class="sm">${esc(p.explanation || p.view || "")}</p></div>`).join("")}`;
 }
 function whyView() {
   const x = whyBy(ui.sheet.n);

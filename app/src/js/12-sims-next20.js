@@ -125,7 +125,7 @@ SIMS["thin-thick-wire"] = {
       [-1.3, 1.5, -4, 1.5],
       [-4, 1.5, -4, -1.5],
     ].forEach(([a, b, c, d]) => scene.add(simRod(T, [a, b, 0], [c, d, 0], 0.15, copper)));
-    life4Name(S, "Cell", [-2.9, 0, 0.3]);
+    life4Name(S, "Battery", [-2.9, 0, 0.3]);
     life4Name(S, "Thick wire: stays cool", [0, -2.4, 0.3]);
     life4Name(S, "Blue dots = flow", [2.4, 0.2, 0.3]);
     n20Fit(S, 3.9, -2.9, 5.2);
@@ -148,12 +148,12 @@ SIMS["thin-thick-wire"] = {
         heat > 0.6
           ? "The same dots go round everywhere. The thin part is a tight squeeze, so it gets hot and glows."
           : heat > 0.1
-            ? "A little warm. Try a thinner wire or more cells to make it glow."
+            ? "A little warm. Try a thinner wire or more batteries to make it glow."
             : "The wire is as thick as the rest, so the dots slip through and it stays cool.",
       );
     };
     S.slider("Thickness", [1, 5, 1, 1], "", (v) => ((size = v), draw()));
-    S.slider("Cells", [1, 3, 2, 1], "", (v) => ((push = v), draw()));
+    S.slider("Batteries", [1, 3, 2, 1], "", (v) => ((push = v), draw()));
     const move = (dt) => {
       at += dt * 0.025 * push;
       for (let i = 0; i < 26; i++) {
@@ -235,7 +235,7 @@ SIMS["home-in-parallel"] = {
     };
     names.forEach((n, i) => S.toggle(n, true, (v) => ((on[i] = v), draw())));
     S.toggle("Main", true, (v) => ((main = v), draw()));
-    S.slider("Cells", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries", [1, 3, 2, 1], "", (v) => ((cells = v), draw()));
     const move = (dt) => {
       at += dt * 0.12 * cells;
       const xmax = [0, 1, 2].filter(lit).reduce((mx, i) => Math.max(mx, X[i]), -4.6);
@@ -341,7 +341,7 @@ SIMS["inside-a-bulb"] = {
     life4Name(S, "Thin wire", [2.4, 1.9, 0.4]);
     life4Name(S, "Tip contact", [-2.8, -1.3, 0.4]);
     life4Name(S, "Side contact", [2.9, -0.3, 0.4]);
-    life4Name(S, "Cell", [0, CY - 0.85, 0.4]);
+    life4Name(S, "Battery", [0, CY - 0.85, 0.4]);
     n20Fit(S, 3.1, -3.3, 3.8);
     let push = 2,
       cut = false,
@@ -357,11 +357,11 @@ SIMS["inside-a-bulb"] = {
         cut
           ? "The thin wire is broken, so the loop is open. No dots can go round and the bulb stays dark."
           : push === 0
-            ? "No cell, no push, no glow. The dots wait."
+            ? "No battery, no push, no glow. The dots wait."
             : "Dots go in at the tip, through the thin wire and out at the side. The thin wire is the part that glows.",
       );
     };
-    S.slider("Cells", [0, 3, 2, 1], "", (v) => ((push = v), draw()));
+    S.slider("Batteries", [0, 3, 2, 1], "", (v) => ((push = v), draw()));
     S.toggle("Break the wire", false, (v) => ((cut = v), draw()));
     const move = (dt) => {
       at += dt * 0.03 * push;
@@ -742,7 +742,7 @@ SIMS["transistor-switch"] = {
     life4Name(S, "Gate", [0, 1.3, Z]);
     life4Name(S, "Silicon", [0, -0.6, Z + 0.2], 0.5);
     life4Name(S, "Lamp", [1.2, 4.3, Z]);
-    life4Name(S, "Cell", [-1.6, 4.2, Z]);
+    life4Name(S, "Battery", [-1.6, 4.2, Z]);
     life4Name(S, "Red dots = push on the gate", [0, 2.1, Z], 0.5);
     n20Fit(S, 4.6, -1.2, 4.6, 0, 0.3);
     const draw = () => {

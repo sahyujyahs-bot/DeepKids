@@ -81,7 +81,7 @@ const w2Sign = (T, text, colour) =>
 
 // ---------- electricity: one cell, one wire, one bulb ----------
 SIMS["one-cell-one-wire"] = {
-  title: "One cell, one wire, one bulb",
+  title: "One battery, one wire, one bulb",
   run(S) {
     const { T, scene, camera } = S,
       metal = simMat(T, 0xc9ccd4, 0.35, { metalness: 0.5 }),
@@ -238,14 +238,14 @@ SIMS["one-cell-one-wire"] = {
             ? "The loop is complete: charge dots flow through the thin wire and the bulb glows. Follow the dots round."
             : touch === "none" && end !== "none"
               ? "The bulb is lifted off, so there is a gap and no flow. The bulb is dark."
-              : "Dark: only one metal part touches the cell, so the loop is not complete. Where must the wire go?",
+              : "Dark: only one metal part touches the battery, so the loop is not complete. Where must the wire go?",
       );
     };
     S.buttons(
       [
         ["To the tip", "tip"],
         ["To the side", "side"],
-        ["To the cell top", "top"],
+        ["To the battery top", "top"],
         ["Loose", "none"],
       ].map(([name, to]) => [name, () => ((end = to), draw())]),
     );
@@ -344,7 +344,7 @@ SIMS["one-way-gate"] = {
     const place = () => {
       for (const c of carriers) c.mesh.position.set(c.side * (gap + c.f * (2.9 - gap)), c.y, c.z * 1.1);
     };
-    S.slider("Push of the cell", [-3, 3, 2.6, 0.1], " V", (x) => {
+    S.slider("Push of the battery", [-3, 3, 2.6, 0.1], " V", (x) => {
       push = x;
       // the empty band at the junction: thin when the cell pushes the gate's way, wide when the cell is turned round
       gap = push >= 0 ? Math.max(0.1, 0.4 - 0.17 * push) : 0.4 + 0.33 * -push;
@@ -357,16 +357,16 @@ SIMS["one-way-gate"] = {
       cell.visible = push !== 0;
       place();
       panel.set([
-        push > 0 ? "Cell: + end to the p side" : push < 0 ? "Cell turned round" : "No cell",
+        push > 0 ? "Battery: + end to the p side" : push < 0 ? "Battery's ends swapped" : "No battery",
         flowing ? "Current flows: light!" : "No current",
       ]);
       S.say(
         flowing
           ? "Electrons (blue balls) and holes (white rings) meet at the junction and give out light. A hole is a missing electron."
           : push > 0
-            ? "The cell pushes the right way, but not hard enough yet. A red LED needs nearly 2 volts."
+            ? "The battery pushes the right way, but not hard enough yet. A red LED needs nearly 2 volts."
             : push < 0
-              ? "The cell is turned round: the empty band grows and nothing crosses. J. C. Bose in Kolkata used such a gate over 100 years ago."
+              ? "The battery's ends are swapped: the empty band grows and nothing crosses. J. C. Bose in Kolkata used such a gate over 100 years ago."
               : "The n side has spare electrons, the p side has holes. The balls and rings are a model: nobody sees them like this.",
       );
     });

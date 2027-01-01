@@ -2,7 +2,7 @@
   "sci.electricity.simple-circuits": [
     {
       "id": "one-cell-one-wire",
-      "title": "One cell, one wire, one bulb",
+      "title": "One battery, one wire, one bulb",
       "why": "Move one wire and the bulb to find the only arrangements that make a complete loop through the bulb's tip and side."
     }
   ],
@@ -10,7 +10,7 @@
     {
       "id": "one-way-gate",
       "title": "The one-way gate",
-      "why": "Turn the cell round and see electrons and holes meet and give light one way, and pull apart the other way."
+      "why": "Swap the battery's ends and see electrons and holes meet and give light one way, and pull apart the other way."
     }
   ],
   "sci.electricity.static-and-charge": [

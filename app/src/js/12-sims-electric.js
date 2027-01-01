@@ -682,7 +682,7 @@ SIMS["bulb-teams"] = {
         );
       });
       battery.userData.set(
-        (cells === 1 ? "One cell: 1.5 V" : `Battery, ${cells} cells: ${volts} V`) +
+        (cells === 1 ? "One battery: 1.5 V" : `${cells} batteries: ${volts} V`) +
           (numbers ? `, ${whole.toFixed(2)} A` : ""),
       );
       lever.userData.set(on ? "Switch: closed" : "Switch: open");
@@ -703,7 +703,7 @@ SIMS["bulb-teams"] = {
               ? `One bulb gets the whole ${volts} V push and glows ${how}.${gone ? " The unscrewed one broke only its own branch." : ""}`
               : `${bulbs} bulbs in a row (series): one path, so they share the ${volts} V push. Less current flows and each glows ${how}. The same current goes through every bulb; none is used up.`;
       S.say(
-        `${said} ${cells === 1 && on && lit ? "One cell pushes half as hard as two. " : ""}${CIRCUIT_DOTS}${S.calm ? " (Dots stand still: less motion.)" : ""}`,
+        `${said} ${cells === 1 && on && lit ? "One battery pushes half as hard as two. " : ""}${CIRCUIT_DOTS}${S.calm ? " (Dots stand still: less motion.)" : ""}`,
       );
     };
     S.slider("Bulbs", [1, 3, 2, 1], "", (v) => {
@@ -711,7 +711,7 @@ SIMS["bulb-teams"] = {
       out.fill(false);
       build();
     });
-    S.slider("Cells in the battery", [1, 2, 2, 1], "", (v) => {
+    S.slider("Batteries", [1, 2, 2, 1], "", (v) => {
       cells = v;
       build();
     });
@@ -832,11 +832,11 @@ SIMS["ohms-law-bench"] = {
       const cells = volts / 1.5,
         amps = Math.abs(bench.amps[0]),
         watts = amps * amps * coil.ohms;
-      battery.userData.set(cells === 1 ? "One cell: 1.5 V" : `Battery of ${cells} cells: ${volts} V`);
+      battery.userData.set(cells === 1 ? "One battery: 1.5 V" : `${cells} batteries: ${volts} V`);
       draw(amps);
       arrowName.visible = arrows;
       S.say(
-        `${cells === 1 ? "The cell pushes" : `The battery of ${cells} cells pushes`} with ${volts} V; the resistor's thin wire holds the flow back with ${coil.ohms} ohms. The ammeter reads ${amps.toFixed(2)} A: more push gives more flow, more resistance less.${watts > 4 ? " The thin wire glows: charge gives up energy as heat." : ""}${maths ? " Yellow line: the flow for every push. Twice the push, twice the flow (Ohm's law, true for cool metal wires, not for everything)." : ""} ${CIRCUIT_DOTS}${S.calm ? " (Dots stand still: less motion.)" : ""}`,
+        `${cells === 1 ? "The battery pushes" : `The ${cells} batteries push`} with ${volts} V; the resistor's thin wire holds the flow back with ${coil.ohms} ohms. The ammeter reads ${amps.toFixed(2)} A: more push gives more flow, more resistance less.${watts > 4 ? " The thin wire glows: charge gives up energy as heat." : ""}${maths ? " Yellow line: the flow for every push. Twice the push, twice the flow (Ohm's law, true for cool metal wires, not for everything)." : ""} ${CIRCUIT_DOTS}${S.calm ? " (Dots stand still: less motion.)" : ""}`,
       );
     };
     const build = () => {

@@ -413,7 +413,7 @@ SIMS["coil-magnet"] = {
     scene.add(new T.ArrowHelper(new T.Vector3(0, 0, -1), new T.Vector3(4.6, 0, 6.9), 1.7, 0xffffff, 0.6, 0.4));
     life4Name(S, "North", [6.3, 0, 6.1], 0.55);
     life4Name(S, "Coil of wire", [0, 0.4, -2.1], 0.55);
-    life4Name(S, "Cell", [0, 1.6, FRONT], 0.55);
+    life4Name(S, "Battery", [0, 1.6, FRONT], 0.55);
     life4Name(S, "Copper wire", [-5, 0.2, 4.7], 0.5);
     life4Name(S, "Yellow arrows: current", [5.4, 0.4, 3.4], 0.45);
     life4Name(S, "Compass needle", [-5.4, 0.4, -3.6], 0.5);
@@ -479,7 +479,7 @@ SIMS["coil-magnet"] = {
           : "";
       S.say(
         on && amps
-          ? `${swaps ? "Cell turned round: N and S swapped. " : ""}Current flows round the coil (yellow arrows): a magnet with N and S poles. More turns or current: stronger. Right thumb points to N when fingers curl with the current.${sums}`
+          ? `${swaps ? "Battery's ends swapped: N and S swapped. " : ""}Current flows round the coil (yellow arrows): a magnet with N and S poles. More turns or current: stronger. Right thumb points to N when fingers curl with the current.${sums}`
           : "No current: the coil's field is gone and every needle points north, pulled by the Earth's own field. A coil is a magnet you can switch off.",
       );
     };

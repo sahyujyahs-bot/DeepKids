@@ -8,12 +8,12 @@
     {
       "id": "nail-electromagnet",
       "title": "A nail, a coil and some pins",
-      "why": "Add turns and cells, swap the nail for a pencil, and switch off, to see what makes an electromagnet strong and where its strength stops growing."
+      "why": "Add turns and batteries, swap the nail for a pencil, and switch off, to see what makes an electromagnet strong and where its strength stops growing."
     },
     {
       "id": "jumping-foil",
       "title": "The foil that jumps sideways",
-      "why": "Send a current through a loose foil strip over a magnet and see it pushed sideways, then flip the cells, the magnet or both."
+      "why": "Send a current through a loose foil strip over a magnet and see it pushed sideways, then swap the ends of the batteries, flip the magnet, or both."
     },
     {
       "id": "split-ring-motor",

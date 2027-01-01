@@ -284,7 +284,7 @@ SIMS["split-water"] = {
       cellsOn(cells);
       S.say(
         rate === 0
-          ? "Too weak: the battery cannot break water apart. Add cells. Never the wall socket."
+          ? "Too weak: the battery cannot break water apart. Add batteries. Never the wall socket."
           : `Hydrogen bubbles at the minus wire, twice as many as oxygen at the plus wire. ${salt < 0.5 ? "Add salt: plain water carries little current." : "Salt helps the current."}`,
       );
     };
@@ -303,7 +303,7 @@ SIMS["split-water"] = {
       });
       water.forEach((g, i) => (g.rotation.z = i * 1.3 + (S.calm ? 0 : time * 0.6)));
     });
-    S.slider("Battery cells", [0, 4, 3, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries", [0, 4, 3, 1], "", (v) => ((cells = v), draw()));
     S.slider("Salt spoons", [0, 3, 1, 0.5], "", (v) => ((salt = v), draw()));
   },
 };
@@ -586,7 +586,7 @@ SIMS["salt-and-electricity"] = {
         },
       ]),
     );
-    S.slider("Battery cells", [0, 4, 2, 1], "", (v) => ((cells = v), draw()));
+    S.slider("Batteries", [0, 4, 2, 1], "", (v) => ((cells = v), draw()));
   },
 };
 
