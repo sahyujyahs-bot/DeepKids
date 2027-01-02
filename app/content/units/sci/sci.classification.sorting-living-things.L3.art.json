@@ -756,10 +756,6 @@
  },
  "setup.e2.2": {
   "src": "media/img/sci.classification.sorting-living-things.L3/setup.e2.2.webp",
-  "drawn": true
- },
- "setup.e2.3": {
-  "src": "media/img/sci.classification.sorting-living-things.L3/setup.e2.3.webp",
   "drawn": true,
   "ar": 1.232,
   "crop": [
@@ -924,10 +920,6 @@
  },
  "setup.p1.1": {
   "src": "media/img/sci.classification.sorting-living-things.L3/setup.p1.1.webp",
-  "drawn": true
- },
- "setup.p1.2": {
-  "src": "media/img/sci.classification.sorting-living-things.L3/setup.p1.2.webp",
   "drawn": true,
   "ar": 1.328,
   "crop": [

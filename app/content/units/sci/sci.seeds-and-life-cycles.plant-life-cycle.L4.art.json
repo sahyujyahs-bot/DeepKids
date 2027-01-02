@@ -75,15 +75,8 @@
  },
  "expl.12": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.12.webp",
-  "drawn": true
- },
- "expl.12.0": {
-  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.12.0.webp",
-  "drawn": true
- },
- "expl.12.1": {
-  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.12.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.12.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.12.0.webp",
@@ -103,7 +96,8 @@
  },
  "expl.13": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.13.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.14": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.14.webp",
@@ -252,15 +246,13 @@
  },
  "expl.7": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.7.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.8.webp",
-  "drawn": true
- },
- "expl.8.0": {
-  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.8.0.webp",
-  "credit": "Sundar Lakshmanan, CC BY, via iNaturalist"
+  "drawn": true,
+  "ar": 1.333
  },
  "expl.8.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/expl.8.0.webp",
@@ -324,7 +316,8 @@
  },
  "flow.c1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.c1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.c2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/flow.c2.webp",
@@ -723,10 +716,6 @@
  },
  "setup.e3.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e3.0.webp",
-  "drawn": true
- },
- "setup.e3.1": {
-  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/setup.e3.1.webp",
   "drawn": true,
   "ar": 1.794,
   "crop": [
@@ -1095,7 +1084,8 @@
  },
  "term.12": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.12.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.13": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L4/term.13.webp",

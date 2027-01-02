@@ -513,10 +513,6 @@
  },
  "setup.c2.1": {
   "src": "media/img/sci.senses.more-senses.L3/setup.c2.1.webp",
-  "drawn": true
- },
- "setup.c2.2": {
-  "src": "media/img/sci.senses.more-senses.L3/setup.c2.2.webp",
   "drawn": true,
   "ar": 1.297,
   "crop": [
@@ -781,7 +777,8 @@
  },
  "story.5": {
   "src": "media/img/sci.senses.more-senses.L3/story.5.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.332
  },
  "summary": {
   "src": "media/img/sci.senses.more-senses.L3/summary.webp",

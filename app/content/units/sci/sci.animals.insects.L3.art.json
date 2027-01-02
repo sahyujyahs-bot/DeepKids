@@ -99,10 +99,6 @@
  },
  "expl.14": {
   "src": "media/img/sci.animals.insects.L3/expl.14.webp",
-  "drawn": true
- },
- "expl.15": {
-  "src": "media/img/sci.animals.insects.L3/expl.15.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -745,7 +741,8 @@
  },
  "setup.e2.0": {
   "src": "media/img/sci.animals.insects.L3/setup.e2.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.e2.1": {
   "src": "media/img/sci.animals.insects.L3/setup.e2.1.webp",

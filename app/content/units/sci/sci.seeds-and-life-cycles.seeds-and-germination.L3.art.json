@@ -34,28 +34,6 @@
  },
  "expl.10": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/expl.10.webp",
-  "drawn": true
- },
- "expl.10.0": {
-  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/expl.10.0.webp",
-  "drawn": true
- },
- "expl.11": {
-  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/expl.11.webp",
-  "credit": "Nihal Mahesh, CC BY, via iNaturalist",
-  "ar": 1.331
- },
- "expl.11.0": {
-  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/expl.11.0.webp",
-  "drawn": true
- },
- "expl.12": {
-  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/expl.12.webp",
-  "drawn": true,
-  "ar": 1.331
- },
- "expl.13": {
-  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/expl.13.webp",
   "drawn": true,
   "ar": 1.181,
   "crop": [
@@ -511,7 +489,8 @@
  },
  "setup.a4.1": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/setup.a4.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a4.2": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/setup.a4.2.webp",
@@ -599,10 +578,6 @@
    0.885,
    0.95
   ]
- },
- "setup.c2.0": {
-  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/setup.c2.0.webp",
-  "drawn": true
  },
  "setup.c2.1": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/setup.c2.1.webp",
@@ -798,10 +773,6 @@
  },
  "setup.g1.1": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/setup.g1.1.webp",
-  "drawn": true
- },
- "setup.g1.2": {
-  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/setup.g1.2.webp",
   "drawn": true,
   "ar": 1.353,
   "crop": [
@@ -874,10 +845,6 @@
    0.9338,
    0.9483
   ]
- },
- "setup.p1.0": {
-  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/setup.p1.0.webp",
-  "drawn": true
  },
  "setup.p1.1": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L3/setup.p1.1.webp",
