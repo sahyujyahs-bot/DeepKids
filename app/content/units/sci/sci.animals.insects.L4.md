@@ -368,11 +368,11 @@ In 1911 William Morton Wheeler, who studied ants in America, wrote that an ant c
 ## Roots
 In the Hairy or Smooth test you carried haldi from box to box with a cotton bud, and in the Clean-up Count you watched ants clear your crumbs. Here we think about who makes a fruit, when a plant and an insect both have a part in it.
 
-**Deep truth.** No mango is made by a tree alone. The flower needs pollen, mostly from the flowers of another tree, and a fly or a bee brings it while she is looking for food. She isn't trying to help, and the tree doesn't know her. But without both of them there is no mango. And the tree grows in soil that is partly made of leaves and animals who died there, broken into small bits by other insects.  
+**Deep truth.** No mango is made by a tree alone. The flower needs pollen, from another mango flower, and a fly or a bee brings it while she is looking for food. She isn't trying to help, and the tree doesn't know her. But without both of them there is no mango. And the tree grows in soil that is partly made of leaves and animals who died there, broken into small bits by other insects.  
 *Habit it breaks:* We say that a tree makes fruit, and we call an insect a helper or a pest. We speak as if each of them lived alone.  
 *Evidence:* You saw it with your own hand in the Raisin at the Bottom. You only fetched the raisins, and still there was haldi on the white paper of the second flower. In your Hairy or Smooth test you saw how far one dip of haldi can go. And when scientists checked 115 main crops, 87 of them gave more or better food when animals carried their pollen.
 
-- *who am i:* Much of what your body is built from came from food that insects helped to grow. And you are a bit like a colony yourself, because trillions of living cells share your one body.
+- *who am i:* Some of what your body is built from came from food that insects helped to grow, like many fruits and vegetables. And you are a bit like a colony yourself, because trillions of living cells share your one body.
 - *what is life:* Living beings eat each other and pass on what they are made of. A dead moth becomes part of young ants, and a fallen leaf becomes part of the soil and then of a new plant.
 - *what is this world:* Insects carry pollen and clear up dead things around you every day. Nobody tells them to and nobody pays them, and much of our food depends on it.
 
@@ -531,7 +531,7 @@ That night she opened her notebook again. She crossed out 'Others' and wrote 'Fl
 - **s1 (3 min)**  
   *Parent does:* Show your child the haldi, a cotton bud and the pen, and tell them about the test. Write down both guesses and the reason.  
   *Parent says:* How many boxes do you think the cotton bud will mark? And the pen? Why?  
-  *Know this first:* Flowers need pollen from other flowers before they can make seeds. Insects carry it on their bodies. Some insects are hairy and some are smooth.  
+  *Know this first:* Many flowers need pollen from another flower before they can make seeds. Insects carry it on their bodies. Some insects are hairy and some are smooth.  
   *Child mode:* We want to find out who can carry pollen to more flowers, someone fuzzy or someone smooth. Haldi is the pollen. A row of 15 paper boxes is 15 flowers. The fuzzy carrier is a cotton bud, and the smooth one is the back end of a pen. Each is dipped only once and then goes from box to box. How many boxes will each one mark? Write down your two guesses and your reason.
   - Ask: Why do you think that one will mark more boxes? (good: Any reason is fine now. For example: the powder will stick in the fluff.; Or: the pen is hard, so it will press the powder on better.)
   - Note: Don't say whether the guess is right. Many children think that both will run out after two or three boxes.
@@ -692,7 +692,7 @@ That night she opened her notebook again. She crossed out 'Others' and wrote 'Fl
   *Parent does:* Your child holds the comb 1 centimetre above the plate again and looks along the teeth. Talk about what they see, and open the explanation after that.  
   *Parent says:* Look along the teeth of the comb. What do you see?  
   *Child mode:* Hold the comb 1 centimetre above the haldi and the paper bits again, without touching them. Look closely at the teeth of the comb. What is different from the first time? Remember that the comb never touched the plate.
-  - Ask: A bee gets a small charge too, when she flies. How might that help a flower? (good: Pollen could jump onto her before she touches it.; She would carry more pollen to the next flower.)
+  - Ask: First open 'Tried it? See why'. A bee gets a small charge too, when she flies. How might that help a flower? (good: Pollen could jump onto her before she touches it.; She would carry more pollen to the next flower.)
   - Tried it? See why: Rubbing gives the comb a small electric charge. A thing with a charge pulls very light things towards it, so the bits of paper and some of the haldi jump up. A bee gets a small charge too, just from flying through the air. Scientists have seen pollen jump a few millimetres onto a bee before she touched it. In 2013 a team in Britain also showed that bumblebees can feel the charge of a flower.
   - Note: The bits of paper usually jump first, and a few yellow specks follow.
 

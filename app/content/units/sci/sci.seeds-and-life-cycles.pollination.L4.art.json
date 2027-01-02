@@ -328,19 +328,18 @@
  },
  "flow.e1": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/flow.e1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.e2": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/flow.e2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "flow.p1": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/flow.p1.webp",
-  "drawn": true
- },
- "hook": {
-  "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/hook.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "hook": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/hook.webp",
@@ -1022,6 +1021,7 @@
  },
  "term.9": {
   "src": "media/img/sci.seeds-and-life-cycles.pollination.L4/term.9.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  }
 }

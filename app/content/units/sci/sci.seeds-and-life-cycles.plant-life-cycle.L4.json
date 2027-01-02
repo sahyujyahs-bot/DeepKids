@@ -3647,8 +3647,8 @@
    "your_turn": "Now make your own plan. What can you change so that there is more gas, more warmth, and still some fresh air?",
    "setup": [
     {
-     "art": "Three plans on a table: a paper bag with a mango and a banana, a box with a cloth and a banana, a basket of rice with a mango.",
-     "caption": "1. Three plans to start from. What is yours?"
+     "art": "Mangoes, bananas, rice, paper bags, a box, a cloth and newspaper, all loose, and three empty places called Plan 1, Plan 2 and Plan 3.",
+     "caption": "1. Three empty plans. What will you put into each?"
     },
     {
      "art": "A thumb pressing a mango and a table with four days and the names of three plans, empty.",
@@ -3750,11 +3750,11 @@
    "your_turn": "Now think of your own way. What dries the leaves out, what makes them slimy, and what makes them yellow? Can you stop all three?",
    "setup": [
     {
-     "art": "Four bunches: stems in a jar with a bag over the leaves, a bunch in a damp cloth, a bunch in a box with a ripe banana, a bunch on a plate.",
-     "caption": "1. Four ways to begin with. You can change them."
+     "art": "Four bunches of coriander, and loose things to store them with: jars, a box, a cloth, a paper bag, paper towels, water and a ripe banana.",
+     "caption": "1. Four bunches. How will you store each one?"
     },
     {
-     "art": "A fridge with two bunches inside and a table with two bunches outside, numbered 1 to 4.",
+     "art": "Four bunches numbered 1 to 4, each with an empty place and a question mark below.",
      "caption": "2. Number them, and write down where each one is."
     },
     {

@@ -511,11 +511,8 @@
  },
  "setup.g2.1": {
   "src": "media/img/sci.animals.birds.L1/setup.g2.1.webp",
-  "drawn": true
- },
- "setup.g2.2": {
-  "src": "media/img/sci.animals.birds.L1/setup.g2.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.g2.2": {
   "src": "media/img/sci.animals.birds.L1/setup.g2.2.webp",
@@ -561,7 +558,14 @@
  },
  "story.2": {
   "src": "media/img/sci.animals.birds.L1/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids"
+  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
+  "ar": 1.487,
+  "crop": [
+   0.0,
+   0.0,
+   0.9962,
+   0.8926
+  ]
  },
  "story.3": {
   "src": "media/img/sci.animals.birds.L1/story.3.webp",

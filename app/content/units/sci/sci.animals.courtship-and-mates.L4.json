@@ -127,7 +127,7 @@
      "caption": "A new animal begins when an egg cell and a sperm cell join. Not to scale: the sperm is really far smaller."
     }
    ],
-   "fold": 4
+   "fold": 5
   },
   {
    "concept": "Finding your own kind",
@@ -281,10 +281,10 @@
    ],
    "perspectives": [],
    "art": "Two sarus cranes facing each other in a marsh.",
-   "tier": "rec",
+   "tier": "req",
    "more": [
     "Both of them dance, the female and the male. So each one is showing, and each one is also watching the other and deciding.",
-    "But here is something odd. Sarus pairs stay together for many years, and they still dance, long after they have chosen each other. If the dance were only for finding a partner, why go on?",
+    "Sarus pairs stay together for many years, and they still dance, long after they have chosen each other. If the dance were only for finding a partner, why go on?",
     "Many scientists think that the dance also keeps the two close. A lasting tie like this is called a pair bond. The two cranes will have to take turns sitting on the eggs and then guard the chick together for months, so it helps if they know each other's moves well."
    ],
    "pics": [
@@ -305,8 +305,8 @@
     "A male kingfisher offers a small fish to a female."
    ],
    "perspectives": [],
-   "art": "A small blue kingfisher holding out a fish to another kingfisher.",
-   "tier": "rec",
+   "art": "A brown female baya weaver holding on to a green, half-woven nest.",
+   "tier": "req",
    "more": [
     "Why stop halfway? Because now he needs a female to accept it. He hangs under the nest, flaps his wings and calls. A female comes, goes inside, pulls at the weave, and looks at the branch it hangs from. If she doesn't like it, she flies off to the next one, and he may have to start another nest. If she accepts, he finishes the nest with a long tube for an entrance, and she lays her eggs inside.",
     "When a male common kingfisher courts, he brings food. He catches a fish, lands beside a female and holds it out to her, head first, so that it slides down easily without the fins catching in her throat. By taking it she gets a meal, and she also sees that he can catch fish. That will matter a lot in a few weeks, when there are hungry chicks."
@@ -449,7 +449,7 @@
     "Charles Darwin described this in 1871 and called it sexual selection. 'Sexual' here means to do with males and females having young, and 'selection' means choosing."
    ],
    "examples": [
-    "Peacocks that peahens liked had more chicks, so long trains became common.",
+    "Peacocks whom peahens liked had more chicks, so long trains became common.",
     "Female widowbirds prefer long tails, and male widowbirds now have tails half a metre long."
    ],
    "pics": [
@@ -472,7 +472,7 @@
     "In 1982 a scientist called Malte Andersson wrote about a test he had done in the grasslands of Kenya. The male long-tailed widowbird there is black, with a tail about half a metre long. Each male keeps a patch of grass, and females come and build their nests in the patch of the male they have accepted. So by counting the new nests in a patch, you can count how many females chose him.",
     "Andersson caught some males and changed only their tails. He cut some tails short, and glued the cut pieces on to other males, whose tails became extra long. But what if being caught, cut and glued upsets a bird? To check that, he cut some tails and glued the same piece back on, and he left some males just as they were. Then he let them all go back to their patches and waited.",
     "The males with the extra long tails got the most new nests. Everything else about them was the same as before, so it had to be the tail that the females cared about.",
-    "This is the part to remember for any test of choosing: change one thing, keep the rest the same, and count many choices. You'll do the same with paper trains.",
+    "This is the part to remember for any test of choosing: change one thing, keep the rest the same, and count many choices. That is also how the Eyespot Test works, with paper trains.",
     "So scientists agree that animals choose. What they still argue about is why a female likes a long tail in the first place. Is it because it shows health, or because she simply finds it beautiful, or because her eyes notice big things more easily? More than one of these may be true."
    ],
    "examples": [
@@ -505,7 +505,7 @@
     "Baya weavers start to weave when the grass grows long."
    ],
    "perspectives": [],
-   "art": "A peacock on a roof with his train raised.",
+   "art": "A peacock on a rooftop with his train raised.",
    "tier": "opt",
    "more": [
     "Because of the young. They need a lot of food, so most animals court at a time when their young will arrive while food is plentiful. Many garden birds feed their chicks on insects, and after the rains there are insects everywhere.",
@@ -528,7 +528,7 @@
    "concept": "Many ways to pair and raise young",
    "status": "defined",
    "definition": "Species differ in how many partners an animal has, how long partners stay together, and who looks after the young.",
-   "description": "After courtship, what then? Do the two stay together? Do both look after the young? It depends on who you ask.",
+   "description": "After courtship, what then? Do the two stay together? Do both look after the young? It depends on the species.",
    "examples": [
     "A pair of great hornbills raise one chick together.",
     "A peahen raises her chicks without the peacock.",
@@ -608,7 +608,7 @@
   },
   {
    "text": "Females sing in many species of songbird.",
-   "evidence": "A team led by Karan Odom went through the records of songbirds from all over the world in 2014. In about seven out of ten species with good records, females sang."
+   "evidence": "When a team led by Karan Odom went through records of songbirds worldwide in 2014, females sang in about seven out of ten species that had good records."
   },
   {
    "text": "Animals pair and raise young in many different ways, and no one way is the rule.",
@@ -1360,7 +1360,8 @@
      "say": "Hold the paper bird under the middle, at your shoulder, and push it forward gently. Try to throw the same way every time.",
      "kid": "Fold a paper bird as in the picture. 1: fold the sheet in half the long way and open it again, so you have a line down the middle. 2: fold the two top corners in to that line. 3: fold the two slanting edges in to the line too. 4: fold everything in half and bend a wing down on each side. Then cut three strips of newspaper, each 3 centimetres wide and 30 centimetres long. Practise three gentle throws, and never throw towards anyone's face, because the nose is sharp.",
      "parent": "A gentle push is easier to repeat than a hard throw. If the paper bird hits the far wall, throw more softly or stand further back.",
-     "context": "In this step of the Long Tail Test you fold the paper bird, cut the strips and practise a steady throw."
+     "context": "In this step of the Long Tail Test you fold the paper bird, cut the strips and practise a steady throw.",
+     "adult": true
     },
     {
      "id": "s3",
@@ -3226,7 +3227,7 @@
  "roots": {
   "context": "In this lesson you counted which paper trains people picked, and you saw what a long tail does to a paper bird. Now let's ask what all this choosing has made, and whether beauty is in the thing or in the one who looks.",
   "deep_truth": {
-   "truth": "In the Long Tail Test, a long tail made the paper bird fly less far. And still, every male long-tailed widowbird grows a tail half a metre long. Females prefer long tails, so long-tailed males have more young, and their sons have long tails too. That means the choices of females have shaped the bodies of males, even where it made flying harder.",
+   "truth": "A long tail usually makes a paper bird fly less far, as you can find out in the Long Tail Test. And still, every male long-tailed widowbird grows a tail half a metre long. Females prefer long tails, so long-tailed males have more young, and their sons have long tails too. That means the choices of females have shaped the bodies of males, even where it made flying harder.",
    "habit": "We usually think that every part of a body is there to help that animal stay alive: legs to run, a beak to eat with. A widowbird's long tail doesn't help him stay alive at all. He has it because others of his kind liked it.",
    "evidence": "In the Long Tail Test you can measure how much a 60 centimetre tail shortens the flight. And in Kenya, when Malte Andersson made the tails of some male widowbirds longer, those males had the most new nests in their patches of grass."
   },

@@ -93,7 +93,7 @@ for i, (w, a) in enumerate((('fur (a cat)', fur(220, 170, 0, 0)), ('feathers (a 
     b += g(a, x, y) + big(x + 110, y + 208, w, 27)
 put('expl.0', b)
 b = fr(20, 20, 370, 560, SKY) + fr(410, 20, 370, 560, SAND) + g(feather(), 205, 300, 1.05, -62) + lab(112, 90, 'thin threads', 130, 102, 190, 190, 27) + lab(286, 540, 'the stick in the middle', 180, 512, 128, 446, 27)
-b = b.replace('x="286"', 'x="205"') + scales(290, 380, 450, 60) + big(595, 490, 'scales on a fish,', 30) + big(595, 526, 'much bigger than they are', 27)
+b = b.replace('x="286"', 'x="205"') + scales(290, 380, 450, 60) + big(595, 490, 'scales on a fish,', 30) + big(595, 526, 'drawn much bigger than real', 25)
 put('expl.0.0', b)
 nail = rect(-36, -80, 72, 170, SKIN, 34) + rect(-25, -74, 50, 62, '#f6d0c0', 20)
 horn = path('M-60,70 Q-90,-40 30,-96 Q0,-10 20,70Z', '#8a7a68')

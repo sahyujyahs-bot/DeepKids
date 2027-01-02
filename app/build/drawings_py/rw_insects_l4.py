@@ -207,7 +207,10 @@ def hand(x, y, s=1, f=SKIN, rot=0):  # an arm from above, fingers pointing down;
     b = rect(-34, -560, 68, 380, '#3f8fb0', 8) + rect(-26, -185, 52, 90, f, 10) + rect(-36, -110, 72, 62, f, 18) + ''.join(rect(-35 + 18 * i, -62, 16, 58 + (4 if i in (1, 2) else -4), f, 8) for i in range(4))
     return g(b, x, y, s, rot)
 out['setup.a1.1'] = wrap(B(400, 60, 'Guess first', 34) + sheet2(35, 'Insects helped') + sheet2(415, 'No insect needed') + g(heap('#4a2f22'), 400, 480, 1.2) + rect(470, 455, 90, 50, SKIN, 20) + rect(550, 445, 260, 70, '#3f8fb0', 10) + red(345, 455, 255, 350) + red(430, 435, 520, 350) + B(215, 520, 'mustard seeds', 27))
-out['setup.a1.2'] = wrap(B(400, 55, 'Now check', 34) + sheet2(35, 'Insects helped') + sheet2(415, 'No insect needed') + g(potato(), 210, 280, 1.3) + red(290, 280, 505, 280) + rect(300, 430, 200, 150, '#fff', 8) + B(400, 468, 'answers', 27) + ''.join(line([(325, y), (475, y)], 3) for y in (495, 520, 545)) + B(150, 500, 'Move the ones that', 25) + B(150, 532, 'were wrong.', 25) + B(650, 500, 'A star for each', 25) + B(650, 532, 'right guess.', 25))
+def places(x): return ''.join(f'<rect x="{x + 22 + 104 * (i % 3)}" y="{180 + 78 * (i // 3)}" width="96" height="68" rx="8" fill="none" stroke="#a9a08c" stroke-width="3" stroke-dasharray="9 7"/>' for i in range(6))
+out['setup.a1.2'] = wrap(B(400, 55, 'Check one food at a time', 32) + sheet2(35, 'Insects helped').replace('height="300"', 'height="240"') + sheet2(415, 'No insect needed').replace('height="300"', 'height="240"') + places(35) + places(415)
+    + ''.join(rect(20 + 88 * (i % 6), 372 + 110 * (i // 6), 80, 100, '#fff', 8) + g(FOOD[k], 60 + 88 * (i % 6), 422 + 110 * (i // 6), .68) for i, k in enumerate(('rice', 'mustard', 'banana', 'coffee', 'potato', 'pumpkin', 'mango', 'atta', 'cardamom', 'jaggery', 'coriander', 'ragi')))
+    + rect(575, 380, 200, 196, '#fff', 8) + B(675, 424, 'answers', 28) + ''.join(line([(600, y), (750, y)], 3) for y in (455, 485, 515, 545)))
 def tcut(x, kind):  # a tumbler cut open to show the inside
     b = TABLE * 0 + path(f'M{x - 110},200 L{x - 84},500 L{x + 84},500 L{x + 110},200', '#e6ebf1', 8) + el(x, 484, 24, 15, '#6b3a2e')
     if kind == 1: b += ''.join(g(bud(YEL), x + dx, 195, .95, r) for dx, r in ((-82, 180 + 20), (82, -20))) + ''.join(g(bud(YEL), x + dx, 188, .8, r) for dx, r in ((-42, 180 + 60), (42, -60)))
@@ -225,6 +228,21 @@ def combp(t, sub, q): return wrap(B(400, 60, t, 32) + rect(-10, 490, 820, 120, '
 out['setup.a4.0'] = combp('Before rubbing', 'Does anything move?', False)
 out['setup.a4.2'] = combp('After rubbing', 'Look closely at the teeth. What is different?', False)
 GR = 24
+def carpenter():  # a carpenter bee on her back under the flower, holding on; her feet reach up to y = -100
+    b = el(-70, 26, 88, 24, '#8fa3c4', 22, 'opacity=".75"') + el(-50, 50, 70, 20, '#8fa3c4', 38, 'opacity=".75"')
+    b += ''.join(line([(x, -22), (x + d, -58), (x + d * .5 - x * .5, -98)], 8) for x, d in ((-28, -34), (0, -14), (26, 26)))
+    b += el(-92, 2, 82, 50, '#1f2130') + ''.join(path(f'M{-120 + 34 * k},{-42 - 3 * k} q-14,44 0,88', 'none', 4, '#3f4560') for k in range(3)) + el(4, 0, 52, 46, '#2b2f45') + circ(74, -2, 36, '#1f2130') + el(86, -12, 11, 16, '#5a5f7d', -14) + line([(92, 22), (112, 46), (128, 40)], 5) + line([(80, 30), (92, 62), (108, 64)], 5)
+    return b + path('M-130,-26 Q-100,-42 -66,-36', 'none', 6, '#7d86ad')
+def brinjal(x, y):  # the flower hangs down: petals open like a star, the yellow anthers in a cone in the middle
+    P = '#a678d0'
+    b = path('M0,-110 C-6,-150 -40,-180 -90,-200', 'none', 18, INK) + path('M0,-110 C-6,-150 -40,-180 -90,-200', 'none', 10, '#6f9a4a')
+    b += ''.join(path(d, P) for d in ('M-20,-70 C-90,-110 -190,-70 -215,10 C-150,20 -70,10 -16,-20Z', 'M20,-70 C90,-110 190,-70 215,10 C150,20 70,10 16,-20Z', 'M-30,-66 C-110,-60 -140,20 -120,90 C-70,70 -20,20 -6,-20Z', 'M30,-66 C110,-60 140,20 120,90 C70,70 20,20 6,-20Z'))
+    b += ''.join(path(d, 'none', 3, '#7a4ea8') for d in ('M-40,-46 Q-120,-50 -196,2', 'M40,-46 Q120,-50 196,2', 'M-34,-34 Q-90,10 -112,74', 'M34,-34 Q90,10 112,74'))
+    b += poly([(-46, -58), (-26, -112), (0, -120), (26, -112), (46, -58), (20, -72), (0, -52), (-20, -72)], '#6f9a4a')
+    b += ''.join(el(dx, 22, 15, 62, '#f7c81e', r) for dx, r in ((-26, 10), (26, -10), (0, 0)))
+    return g(b + line([(0, 80), (0, 104)], 5, 'stroke="#6f9a4a"'), x, y)
+out['term.13'] = wrap(brinjal(400, 230) + g(carpenter(), 400, 412, 1.15) + grains([(352, 322), (444, 318), (372, 352), (428, 350), (334, 372), (456, 378), (392, 372), (414, 388), (350, 404), (300, 378), (322, 398), (476, 398)], 6)
+    + ''.join(path(d, 'none', 5, RED) for d in ('M196,350 q-16,26 0,52', 'M172,340 q-22,36 0,74', 'M556,360 q16,26 0,52', 'M580,350 q22,36 0,74')) + B(120, 310, 'bzzz!', 30, col=RED) + B(660, 250, 'brinjal flower', 27) + B(400, 545, 'She holds on and buzzes. Pollen falls on her.', 29))
 out['setup.e1.0'] = wrap(rect(-10, 490, 820, 120, '#e9c48d', 0) + g(bud(), 200, 180, 2.4) + B(200, 260, 'fuzzy: a cotton bud', 28) + g(pen(), 590, 180, 2.4) + B(590, 260, 'smooth: back end of a pen', 28) + lab(420, 90, 'this end', 438, 102, 458, 152, 26) + g(heap(YEL), 400, 420, 1.9) + B(400, 540, 'haldi is the pollen', 28))
 out['setup.e1.1'] = wrap(rect(40, 30, 720, 420, '#fff', 4) + ''.join(B(95, 78 + 66 * r, 'Bud' if r < 3 else 'Pen', 28) + ''.join(rect(140 + 40 * i, 52 + 66 * r, 40, 36, '#fffdf5', 0) for i in range(15)) for r in range(6)) + line([(140, 452), (140, 480)], 3) + line([(180, 452), (180, 480)], 3) + line([(140, 470), (180, 470)], 3) + B(160, 512, '1 cm', 26) + B(480, 512, '15 boxes in each row', 28) + g(ruler(), 250, 555, 1.1) + g(pencil(), 560, 552, .9))
 def rowb(y, n): return ''.join(rect(330 + 29 * i, y, 29, 34, '#fffdf5', 0) for i in range(n))

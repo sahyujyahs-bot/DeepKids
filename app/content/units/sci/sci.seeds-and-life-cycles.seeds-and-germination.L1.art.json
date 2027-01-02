@@ -309,10 +309,6 @@
  },
  "setup.a3.1": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L1/setup.a3.1.webp",
-  "drawn": true
- },
- "setup.a3.2": {
-  "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L1/setup.a3.2.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -556,7 +552,8 @@
  },
  "story.2": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L1/story.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.3": {
   "src": "media/img/sci.seeds-and-life-cycles.seeds-and-germination.L1/story.3.webp",

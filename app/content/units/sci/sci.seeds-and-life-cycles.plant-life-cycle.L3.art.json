@@ -794,10 +794,6 @@
  },
  "setup.e4.0": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L3/setup.e4.0.webp",
-  "drawn": true
- },
- "setup.e4.1": {
-  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L3/setup.e4.1.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -862,10 +858,6 @@
  },
  "setup.g1.1": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L3/setup.g1.1.webp",
-  "drawn": true
- },
- "setup.g1.2": {
-  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L3/setup.g1.2.webp",
   "drawn": true,
   "ar": 1.333
  },
@@ -936,18 +928,6 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L3/setup.p1.2.webp",
-  "drawn": true
- },
- "setup.p1.3": {
-  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L3/setup.p1.3.webp",
-  "drawn": true
- },
- "setup.p1.4": {
-  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L3/setup.p1.4.webp",
-  "drawn": true
- },
- "setup.p1.5": {
-  "src": "media/img/sci.seeds-and-life-cycles.plant-life-cycle.L3/setup.p1.5.webp",
   "drawn": true,
   "ar": 1.333
  },

@@ -251,7 +251,7 @@
    "concept": "Fish who come up to breathe air",
    "status": "defined",
    "definition": "Some fish have a second way to get oxygen. They swim up, gulp air and take the oxygen out of it.",
-   "description": "If the pond has so little oxygen, and there's so much of it in the air just above, then why not breathe the air? Some fish do exactly that. The murrel, who lives in ponds and paddy fields all over India, has a hollow space above her gills, lined with thin skin full of blood. She swims up, takes a mouthful of air into that space and goes down again. The oxygen passes from the air into her blood.",
+   "description": "If the pond has so little oxygen, and there's so much of it in the air just above, then why not breathe the air? Some fish do exactly that. The murrel, who lives in ponds and paddy fields all over India, has a hollow space above her gills, lined with thin skin full of blood. It's called an air chamber. She swims up, takes a mouthful of air into that space and goes down again. The oxygen passes from the air into her blood.",
    "examples": [
     "Murrels and climbing perches are sold alive in tubs with very little water at markets in Tamil Nadu, Kerala, West Bengal and Assam.",
     "The fighting fish in pet shops is a relative of the climbing perch. She comes up for a gulp of air every few minutes.",
@@ -288,7 +288,7 @@
    "tier": "req",
    "more": [
     "Some fish still have lungs today. Lungfish do, and their lungs work very much like yours. There are six kinds of them, in Africa, South America and Australia. In Africa and South America their rivers and pools dry up for months, and the lungfish lie curled up in the mud and breathe air until the rain comes. The bichir, a long fish from African rivers, has lungs as well.",
-    "How does that tell us when lungs began? Look at the tree. The bichir's family and the lungfish's family split more than 400 million years ago, and both have lungs. It is much more likely that the ancestor they share already had lungs, and passed them to both, than that each family began them separately. The oldest fossils with legs and fingers are only about 365 million years old. So for more than 50 million years, there were lungs in the water and nobody had legs.",
+    "How does that tell us when lungs began? Look at the tree. The bichir's family and the lungfish's family split more than 400 million years ago, and both have lungs. It is much more likely that the ancestor they share already had lungs, and passed them to both, than that each family began them separately. The oldest good fossils of legs with fingers are only about 365 million years old. So for more than 50 million years, there were lungs in the water and nobody had legs.",
     "So nobody on land had to invent lungs. The first animals who walked there already had them from their fish ancestors, and so do you."
    ],
    "pics": [
@@ -411,7 +411,7 @@
    "concept": "The platypus: a mammal who lays eggs",
    "status": "defined",
    "definition": "The platypus and the four kinds of echidna are mammals who lay eggs. They are called monotremes, and they live in Australia and New Guinea.",
-   "description": "A platypus is about as long as your arm, and she lives in rivers and streams in Australia. She has fur. She makes milk. Her body makes its own heat and stays at about 32 °C, a little cooler than yours. So she's a mammal, no doubt about it. And yet she digs a burrow in the river bank and lays eggs in it, usually two. Each egg is about 17 millimetres long, hardly bigger than a marble, with a soft shell like leather.",
+   "description": "A platypus is about as long as your arm, and she lives in rivers and streams in Australia. She has fur, she makes milk, and her body makes its own heat and stays at about 32 °C, a little cooler than yours. So she's a mammal, no doubt about it. And yet she digs a burrow in the river bank and lays eggs in it, usually two. Each egg is about 17 millimetres long, hardly bigger than a marble, with a soft shell like leather.",
    "examples": [
     "A platypus baby drinks milk for about four months before she leaves the burrow.",
     "Three of the four kinds of echidna live only on the island of New Guinea.",
@@ -488,7 +488,7 @@
    "art": "A platypus under water with her eyes closed, sweeping her bill over the mud, and weak electric signals spreading from a prawn under a stone.",
    "tier": "opt",
    "more": [
-    "When a platypus dives, she closes her eyes, her ears and her nose. So how does she find food in muddy water? With her bill. There are about 40,000 tiny sensors in it that feel electricity. When a prawn moves a muscle, a very weak electric signal goes out into the water, and the platypus can feel it. You and I can't do that at all. The males also have a spur on each back ankle, and it can put venom into whoever fights with them.",
+    "When a platypus dives, she closes her eyes, her ears and her nose. So how does she find food in muddy water? With her bill. There are about 40,000 tiny sensors in it that feel electricity. When a prawn moves a muscle, a very weak electric signal goes out into the water, and the platypus can feel it. Humans can't do that at all. The males also have a spur on each back ankle, and it can put venom into whoever fights with them.",
     "It's the same with the murrel. The space above her gills isn't a lung that never got finished. It's something new that her own family got. And humans? We have five fingers on each hand, which is quite an old thing to have. A horse's family changed that to one. So who would you call the old-fashioned one?"
    ],
    "pics": []
@@ -571,8 +571,7 @@
      "art": "Four mothers, each with young who were born alive: a viper, a guppy, a shark and a cow.",
      "caption": "Born alive, four times, in four families who are not close relatives."
     }
-   ],
-   "fold": 4
+   ]
   },
   {
    "concept": "Old leftover parts in your body",
@@ -674,90 +673,90 @@
  ],
  "agreed": [
   {
-   "text": "All vertebrates share one ancestor, and the five groups are branches of one family tree.",
-   "evidence": "Family trees built from bones and trees built from DNA were made separately, and they match in almost every place. Fossils of the right age fill the gaps between the groups."
+   "text": "All animals with a backbone share one ancestor.",
+   "evidence": "One tree was made from bones and another from DNA, and they match in almost every place. Fossils of the right age fit into the gaps between the groups."
   },
   {
-   "text": "Four-limbed animals evolved from lobe-finned fish.",
-   "evidence": "The bones inside a lungfish's fin match the bones of our limbs. Fossils such as Tiktaalik, about 375 million years old, and Acanthostega, about 365 million years old, have mixes of fish and four-limbed features."
+   "text": "Animals with four limbs come from lobe-finned fish.",
+   "evidence": "The first bones in a lungfish's fin match the bones in our arms. Fossils such as Tiktaalik and Acanthostega have some features of fish and some of animals with four limbs."
   },
   {
-   "text": "Lungs evolved in fish, before limbs.",
-   "evidence": "Lungfish and bichirs, on two very different branches of bony fish, both have lungs. Tiktaalik and Acanthostega had gills and signs of air breathing together."
+   "text": "Lungs began in fish, before anybody had legs.",
+   "evidence": "Lungfish and bichirs sit on two very different branches of bony fish, and both have lungs."
   },
   {
-   "text": "Monotremes are mammals, and milk evolved before birth without an egg.",
-   "evidence": "The platypus and the echidnas have fur and milk and lay eggs. The platypus's DNA, read in 2008, has milk genes shared with all mammals and one working yolk gene. Other mammals have only broken yolk genes."
+   "text": "Monotremes are mammals, and milk came before babies born alive.",
+   "evidence": "The DNA of the platypus was read in 2008. It has genes for milk like those of all other mammals, and also one working gene for egg yolk."
   },
   {
-   "text": "Birds are dinosaurs, and crocodiles are the closest living relatives of birds.",
-   "evidence": "Fossil dinosaurs with feathers and wishbones have been found since 1996, and the DNA of crocodiles is closer to that of birds than to that of lizards."
+   "text": "Birds are dinosaurs, and crocodiles are the closest relatives they have alive today.",
+   "evidence": "Fossils of dinosaurs with feathers have been found since 1996, and a crocodile's DNA is more like a bird's than like a lizard's."
   },
   {
-   "text": "Warm water holds less dissolved oxygen than cold water.",
-   "evidence": "It has been measured many times. A litre of fresh water holds about 11.3 milligrams of oxygen at 10 °C, about 9.1 at 20 °C and about 7.6 at 30 °C."
+   "text": "Warm water holds less oxygen than cold water.",
+   "evidence": "It has been measured many times. A litre of fresh water can hold 11.3 milligrams at 10 °C, 9.1 at 20 °C and 7.6 at 30 °C."
   }
  ],
  "challenging": [
   {
    "claim": "Fish grew legs so that they could walk on land.",
    "who": "A common way of telling the story, and older textbooks",
-   "for": "Legs are what land animals walk on, so it seems they must have evolved for walking.",
-   "against": "Acanthostega had four limbs with fingers, but she had gills, and her limbs and ribs were too weak to hold her up on land. The first limbs were used in water. Also, no animal grows a part because she will need it later. A part spreads only if it helps at the time.",
+   "for": "Animals on land use their legs for walking, so it sounds right that legs began for walking.",
+   "against": "Acanthostega had limbs with fingers, but she had gills too, and her limbs and ribs were too weak to hold her up on land. So the first limbs were used in water. And no family of animals gets a new part because it will be useful one day. It has to help them now.",
    "status": "rejected",
-   "context": "This card is about why limbs with fingers first evolved."
+   "context": "Why did limbs with fingers begin?"
   },
   {
    "claim": "The platypus is a primitive animal, left over from the past.",
    "who": "Many books and films, which call her a 'living fossil'",
-   "for": "She lays eggs, as the early ancestors of mammals did.",
-   "against": "Her branch has been evolving for exactly as long as ours. She has features no early mammal had, such as a bill that senses electric signals, and venom spurs on the males.",
+   "for": "She lays eggs, as the early ancestors of all mammals did.",
+   "against": "Her family has been changing for exactly as long as ours. She has things that no early mammal had, as far as we know, such as a soft bill full of electric sensors.",
    "status": "rejected",
-   "context": "This card is about whether an animal with old features is an old kind of animal."
+   "context": "Is an animal with some old features an old kind of animal?"
   },
   {
    "claim": "Mammals evolved from reptiles.",
    "who": "Many older textbooks",
-   "for": "The early relatives of mammals had scaly-looking bodies and sprawling legs, and were once called 'mammal-like reptiles'.",
-   "against": "The line leading to mammals and the line leading to lizards, crocodiles and birds split about 320 million years ago, from early animals with an amnion. Those shared ancestors were not lizards, snakes, turtles or crocodiles. Neither line came from the other.",
+   "for": "The early relatives of mammals walked with their legs out to the sides, like lizards, and people used to call them 'mammal-like reptiles'.",
+   "against": "The family that led to mammals and the family that led to lizards, crocodiles and birds split about 320 million years ago. The ancestors they shared were neither lizards nor snakes, turtles or crocodiles. So neither side came from the other.",
    "status": "rejected",
-   "context": "This card is about where the mammal branch joins the family tree."
+   "context": "Where does the mammal branch join the family tree?"
   },
   {
    "claim": "Birds are reptiles.",
    "who": "Most scientists who name groups by whole branches",
-   "for": "The branch that holds lizards, turtles and crocodiles also holds the dinosaurs, and birds are dinosaurs. A crocodile is a closer relative of a crow than of a lizard.",
-   "against": "In everyday speech 'reptile' means a scaly animal who takes warmth from outside. Birds have feathers and make their own heat, so the everyday word does not fit them.",
-   "status": "accepted",
-   "context": "This card is about what the word 'reptile' should cover."
+   "for": "Lizards, turtles and crocodiles are on one branch, and dinosaurs grew out of it. Birds are dinosaurs, so they are on it too.",
+   "against": "When people say 'reptile' every day, they mean a scaly animal who warms up in the sun. Birds have feathers and make their own heat, so the everyday word doesn't fit them.",
+   "status": "debated",
+   "context": "What should the word 'reptile' mean?"
   },
   {
-   "claim": "Evolution climbs a ladder from fish up to humans.",
+   "claim": "Evolution is a ladder that goes up from fish to humans.",
    "who": "A very old picture, still common in cartoons",
-   "for": "Fish came first, and humans are recent.",
-   "against": "The family tree is a branching tree with no top. Most vertebrates alive today are fish. Fish did not stop evolving when one branch moved onto land.",
+   "for": "Fish came first, and humans came very late.",
+   "against": "The family tree has many branches and no top. About half of all the kinds of animals with a backbone alive today are fish, and they didn't stop changing when one family went on land.",
    "status": "rejected",
-   "context": "This card is about whether the family tree has a top."
+   "context": "Does the family tree have a top?"
   },
   {
-   "claim": "Lungs evolved from the swim bladders of fish.",
+   "claim": "Lungs were made from the swim bladders of fish.",
    "who": "Charles Darwin suggested it in 1859",
-   "for": "A swim bladder and a lung are both bags of gas, and they grow from the same part of the gut.",
-   "against": "Bichirs and lungfish, on two early branches, both have lungs. So the shared ancestor of bony fish probably had lungs, and the swim bladder is the later change.",
+   "for": "A lung and a swim bladder are both bags of gas, and both grow as a pocket from the food tube.",
+   "against": "Bichirs and lungfish, on two very old branches, both have lungs. So the ancestor of bony fish probably had lungs, and the swim bladder came later.",
    "status": "rejected",
-   "context": "This card is about which came first, the lung or the swim bladder."
+   "context": "Which came first, the lung or the swim bladder?"
   }
  ],
  "big_questions": [
   {
    "q": "Go back from mother to mother for 400 million years and you reach a fish. Was there ever a mother who was a fish with a daughter who was not?",
    "kind": "deep",
-   "hint": "Every daughter was almost exactly like her mother. So where could a line between two groups go?"
+   "hint": "Every daughter was almost exactly like her mother. So where could you draw a line between two groups?"
   },
   {
-   "q": "The groups look separate because the in-between animals died out. If they were all alive, could we still sort vertebrates into five groups?",
+   "q": "The groups look separate because the animals in between have died out. If they were all alive, could we still sort animals with a backbone into five groups?",
    "kind": "deep",
-   "hint": "Think of the colours of a rainbow. Where does green stop and blue begin?"
+   "hint": "Think of a rainbow. Where does the green stop and the blue begin?"
   },
   {
    "q": "A platypus lays eggs and gives milk. Does she break the rule for mammals, or was the rule too simple?",
@@ -767,12 +766,12 @@
   {
    "q": "Your body carries broken instructions for making egg yolk. What does that tell you about who you are?",
    "kind": "big",
-   "hint": "How far back does your own family go?"
+   "hint": "How far back does your family go, if you count everybody?"
   },
   {
-   "q": "If every vertebrate is your relative, does that change how you think about the fish on a plate or the crow on the wall?",
+   "q": "If every animal with a backbone is your relative, does that change how you think about the fish on a plate or the crow on the wall?",
    "kind": "big",
-   "hint": "There is no one right answer. People who know the same facts decide differently."
+   "hint": "There isn't one right answer. People who know the same facts decide differently."
   },
   {
    "q": "Scientists named the groups before they knew about evolution. When we learn something new, should old names change?",
@@ -793,7 +792,7 @@
    "'They are thirsty,' said Kathir.",
    "'They are in water,' said Yazhini. 'How can they be thirsty?' But she had no better word for it.",
    "Away from the pool the mud had dried into plates with curled edges. Yazhini walked out over it, because nobody else was looking there. Near a clump of dead reeds one of the plates moved.",
-   "She knelt down. Under the crust the mud was still soft, and in the soft mud lay a fish as long as her arm, dark and round as a rolling pin, with a flat head like a snake's. There was not a cupful of water round her. Her gill covers lifted and fell. She looked at Yazhini with a small bright eye.",
+   "She knelt down. Under the crust the mud was still soft, and in the soft mud lay a fish as long as her arm, dark and round as a rolling pin, with a flat head like a snake's. There was not a cupful of water round her. Her gill covers, the flaps at the sides of her head, went up and down. She looked at Yazhini with a small bright eye.",
    "'Viral,' said Thangam Akka, who sold fish in the market and had come up behind her with a basket. 'A big one. She has been sitting in there a week, I would say. Shall I take her?'",
    "'No,' said Yazhini. 'I found her. I am going to keep her until it rains.'",
    "Thangam Akka laughed, but she did not argue. She wrapped the fish in a wet cloth for her and went back to the pool.",
@@ -821,10 +820,10 @@
    "That evening Thangam Akka came by with their share of the carp. She looked through the net at the dark shape turning in the pot and raised her eyebrows.",
    "'Still alive? You have not drowned her, then. People do.'",
    "'I nearly did,' said Yazhini.",
-   "The rain came eleven days later, in the night. In the morning the pool in the tank had spread back as far as the reeds. Yazhini and Kathir carried the pot down between them and tipped it at the edge.",
+   "Eleven days later the rain came, in the night. In the morning the pool in the tank had spread back as far as the reeds. Yazhini and Kathir carried the pot down between them and tipped it at the edge.",
    "The fish slid out and was gone. They waited. Far out on the brown water, a ring opened."
   ],
-  "epiphany": "For the parent: the carp and the murrel are both fish, but they get their oxygen in different ways. The carp have gills only. In a warm, shrinking pool the water holds very little oxygen, so they gasp at the surface even though they are surrounded by water. The murrel has gills and an air chamber above them, and she depends on gulping air. That is why she could live for a week in damp mud. It is also why a pot filled to the brim and shut with a plate nearly killed her. She could not reach the air. Yazhini works this out from what she saw: which fish was dying in water, which was alive without it, and the rings on the tank.",
+  "epiphany": "For the parent: the carp and the murrel are both fish, but they get their oxygen in different ways. The carp have only gills. A warm pool that is drying up has very little oxygen in it, so they gasp at the surface although there is water all around them. The murrel has gills and also a space for air above them, and she has to gulp air. That's why she could live for a week in damp mud, and why a pot full to the brim with a plate on top nearly killed her. Yazhini works this out from what she has seen: the fish who were dying in water, the fish who was alive without it, and the rings on the full tank.",
   "ask": [
    "The carp were in water and in trouble. The murrel was in mud and well. What does that tell you about how each one gets oxygen?",
    "Why did filling the pot to the brim and covering it put the murrel in danger?",
@@ -1130,7 +1129,7 @@
       "q": "Which of these claims is true?",
       "options": [
        "Every mammal is born alive",
-       "Some snakes bear live young",
+       "Some snakes give birth to live young",
        "Lungs first appeared on land"
       ],
       "a": 1,
@@ -1678,8 +1677,8 @@
     "Tablespoons put out",
     "Tablespoons left, try 1",
     "Tablespoons left, try 2",
-    "Mean left",
-    "Mean drunk"
+    "Average left",
+    "Average drunk"
    ],
    "materials": [
     {
@@ -2525,22 +2524,22 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Why do the five groups of vertebrates share so many features?",
+     "p": "Why do all five groups of animals with a backbone have so many things in common?",
      "opts": [
       "They live in the same places",
       "They eat the same food",
       "Scientists chose them that way",
-      "They descend from one ancestor"
+      "They share one ancestor"
      ],
      "a": 3,
-     "why": "All vertebrates descend from one group of fish-like animals who lived about 500 million years ago. Shared features such as the backbone were inherited from them.",
+     "why": "They all come from one family of small fish-like animals who lived about 500 million years ago, and they got the backbone from them.",
      "outcome": 0
     },
     {
      "t": "truefalse",
      "p": "True or false: every mammal is born alive.",
      "a": false,
-     "why": "False. The platypus and the four echidnas are mammals, and they lay eggs. They have fur and feed their young on milk.",
+     "why": "It's false. The platypus and the four kinds of echidna are mammals, with fur and milk, and they lay eggs.",
      "outcome": 3
     },
     {
@@ -2549,7 +2548,7 @@
      "a": [
       "monotreme"
      ],
-     "why": "The five monotremes are the platypus and four kinds of echidna.",
+     "why": "There are only five kinds of monotreme left, the platypus and four kinds of echidna.",
      "outcome": 3
     },
     {
@@ -2558,19 +2557,19 @@
      "pairs": [
       [
        "Ancestor",
-       "a relative from long ago from whom you descend"
+       "a relative from long ago, from whom you come"
       ],
       [
        "Tetrapod",
-       "a vertebrate with four limbs, or with four-limbed ancestors"
+       "an animal with four limbs, or whose ancestors had four"
       ],
       [
        "Fossil",
-       "what is left of a living being from long ago, kept in rock"
+       "what is left in rock of someone who lived long ago"
       ],
       [
        "Amnion",
-       "the bag of water a baby reptile, bird or mammal grows in"
+       "the bag of water in which a baby reptile, bird or mammal floats"
       ],
       [
        "Vestigial part",
@@ -2578,12 +2577,12 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "These words are used all through the unit. A strong answer could give an example of each.",
+     "why": "You need these words all through this lesson. Can you think of an example for each?",
      "outcome": 0
     },
     {
      "t": "sort",
-     "p": "Sort these fish: breathes with gills only, or also breathes air.",
+     "p": "Sort these fish. Who breathes only with gills, and who also breathes air?",
      "cats": [
       "Gills only",
       "Also breathes air"
@@ -2615,12 +2614,12 @@
       ]
      ],
      "a": "see items",
-     "why": "The murrel and the climbing perch gulp air into a chamber above the gills. The lungfish has lungs. The mudskipper takes in oxygen through her wet skin and mouth lining.",
+     "why": "The murrel and the climbing perch gulp air into a space above the gills. The lungfish has lungs. The mudskipper takes in oxygen through her wet skin and the lining of her mouth.",
      "outcome": 1
     },
     {
      "t": "order",
-     "p": "Put these features in the order in which they first appeared.",
+     "p": "Put these features in order, from the one that began first to the one that began last.",
      "items": [
       "Four limbs",
       "Fur and milk",
@@ -2635,45 +2634,45 @@
       "Amnion",
       "Fur and milk"
      ],
-     "why": "This is the order of the steps in the Feature Ladder. No animal has a later feature without the earlier ones.",
+     "why": "This is the order of the stairs in the Feature Ladder. A lungfish has lungs and no limbs, and a frog has limbs and no amnion, so you can see which was there first.",
      "how": "a1",
      "outcome": 0
     },
     {
      "t": "mcq",
-     "p": "Bubbles appeared in cold water as it warmed up. What does this show?",
+     "p": "Cold water from the fridge warms up, and bubbles appear on the glass. What does this show?",
      "opts": [
-      "Warm water holds less dissolved air",
+      "Warm water can hold less air",
       "Warm water makes new air",
       "Glass lets air through",
       "Cold water has no air in it"
      ],
      "a": 0,
-     "why": "The cold water held more dissolved air than it could keep once it warmed, so the extra came out as bubbles. Choosing 'makes new air' misses that nothing was added to the water.",
+     "why": "The cold water had more air in it than warm water can hold, so the extra air came out as bubbles. Nobody added any air, so it was there already.",
      "how": "e1",
      "outcome": 1
     },
     {
      "t": "write",
-     "p": "A murrel lives for a week in damp mud. Carp die in a warm, shrinking pool. Explain why.",
+     "p": "A murrel can live for a week in damp mud. Carp die in a warm pond that is drying up, although they are still in water. Why?",
      "lines": 3,
-     "a": "The murrel gulps air into a chamber above her gills, so she needs dampness and air, not deep water. The carp have gills only. Warm, shallow water holds very little dissolved oxygen, so they cannot get enough.",
-     "why": "A strong answer says how each fish gets oxygen, and says that warm water holds little of it.",
+     "a": "The murrel gulps air into a space above her gills, so she needs air and a little dampness, but not deep water. The carp have only gills. Warm, shallow water has very little oxygen in it, so they can't get enough.",
+     "why": "A good answer says how each fish gets her oxygen, and that warm water has only a little.",
      "outcome": 1
     },
     {
      "t": "count",
-     "p": "Acanthostega had 8 fingers on each hand. How many fingers did she have on two hands?",
+     "p": "A fossil hand of Acanthostega has 8 fingers. If her other hand had 8 too, how many fingers did she have?",
      "a": 16,
-     "why": "8 + 8 = 16. Five fingers on a hand came later.",
+     "why": "8 + 8 = 16. Hands with five fingers came later.",
      "outcome": 2
     },
     {
      "t": "draw",
-     "p": "Draw the bones inside your arm, from shoulder to fingertips. Show one bone, two bones, many small bones, then fingers.",
+     "p": "Draw the bones in your arm, from the shoulder to the fingertips: one bone, two bones, many small bones, then fingers.",
      "art": "An empty outline of a child's arm and hand, palm up.",
-     "a": "One long bone in the upper arm, two side by side in the forearm, a cluster of small bones at the wrist, then the bones of five fingers.",
-     "why": "A strong drawing shows the pattern in order. The same pattern is in a frog's leg, a crow's wing and a whale's flipper, because all inherited it from one ancestor.",
+     "a": "One long bone in the upper arm, two side by side in the lower arm, a group of small bones at the wrist, and then the bones of the hand and the five fingers.",
+     "why": "What matters is the order. A crow's wing and a whale's flipper have the same pattern, because all of them got it from one ancestor.",
      "outcome": 2
     },
     {
@@ -2693,25 +2692,25 @@
      "t": "truefalse",
      "p": "True or false: a crocodile is a closer relative of a crow than of a lizard.",
      "a": true,
-     "why": "True. Crocodiles and birds share an ancestor who is not an ancestor of lizards. Crocodiles look like lizards because both kept old features, such as scales.",
+     "why": "It's true. Crocodiles and birds share an ancestor who isn't an ancestor of lizards. Crocodiles look like lizards because both kept old features, such as scales.",
      "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "Which feature has arisen many separate times among vertebrates?",
+     "p": "Which of these began many separate times in animals with a backbone?",
      "opts": [
-      "Giving birth to live young",
+      "Babies born alive",
       "Milk",
       "Feathers",
-      "A backbone"
+      "The backbone"
      ],
      "a": 0,
-     "why": "Live birth arose more than 150 separate times, mostly in lizards and snakes. Milk, feathers and the backbone each arose once.",
+     "why": "Being born alive began more than 150 separate times, mostly in lizards and snakes. Milk, feathers and the backbone each began once, as far as we know.",
      "outcome": 5
     },
     {
      "t": "label",
-     "p": "Draw a platypus. Label three features that make her a mammal, and one that most mammals lack.",
+     "p": "Draw a platypus. Name three features which show that she is a mammal, and one that most mammals don't have.",
      "art": "A blank space for the child's own drawing of a platypus, with four empty label lines.",
      "a": [
       "Fur",
@@ -2719,7 +2718,7 @@
       "A body that makes its own heat",
       "She lays eggs"
      ],
-     "why": "A strong answer names fur and milk. Egg-laying is the feature most mammals lack. The bill and webbed feet are her own special features. Her group is decided by fur and milk.",
+     "why": "Fur and milk are what make her a mammal. Laying eggs is the thing that most mammals don't do.",
      "outcome": 3
     },
     {
@@ -2728,7 +2727,7 @@
      "views": [
       {
        "who": "A child",
-       "says": "Mammals are born alive. She lays eggs, so she is not a real mammal."
+       "says": "Mammals are born alive. She lays eggs, so she isn't a real mammal."
       },
       {
        "who": "A teacher",
@@ -2736,14 +2735,14 @@
       },
       {
        "who": "A biologist",
-       "says": "Rules come second. She is on the mammal branch of the family tree, so she is a mammal."
+       "says": "What counts is the family. She is on the mammal branch of the tree, so she is a mammal."
       }
      ],
-     "ask": "Whose view do you agree with most? Use your Feature Ladder as evidence. Then say what one of the others has right.",
+     "ask": "Who do you agree with most? Use your Feature Ladder to show why. Then say what one of the others is right about.",
      "lines": 5,
      "how": "a1",
-     "a": "A strong answer uses the Feature Ladder: the platypus has fur and milk, and her row differs from the cow's by one feature only. It chooses a view, gives that evidence, and says what another view has right.",
-     "why": "The child is right that she breaks a common rule. The teacher is right that the rule was made from too few animals. The biologist explains why: groups are branches, and rules are our short descriptions of them.",
+     "a": "A good answer uses the table: the platypus has fur and milk, and her row has only one tick less than the cow's. It chooses one view, gives this reason, and says what somebody else is right about.",
+     "why": "The child is right that she breaks a rule that many people learn. The teacher is right that the rule was made from too few animals. The biologist says why: a group is a family, and a rule is only our short way of describing it.",
      "outcome": 0
     }
    ]
@@ -2756,7 +2755,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "What did the fossil Acanthostega show about the first limbs with fingers?",
+     "p": "What did the fossil of Acanthostega show about the first limbs with fingers?",
      "opts": [
       "They were for running on land",
       "They were for digging burrows",
@@ -2764,93 +2763,93 @@
       "They always had five fingers"
      ],
      "a": 2,
-     "why": "She had limbs with eight fingers, and also gills, weak ribs and elbows that could not bend forward. She lived in water. Choosing 'running on land' is the old idea her fossil overturned.",
+     "why": "She had limbs with eight fingers, but she also had gills, weak ribs and elbows that couldn't bend forward, so she lived in water. 'For running on land' is the old idea, and her fossil showed that it was wrong.",
      "outcome": 2
     },
     {
      "t": "write",
-     "p": "Explain how the platypus shows that milk is older than birth without an egg.",
+     "p": "How does the platypus show that milk is older than being born without an egg?",
      "lines": 4,
-     "a": "The platypus makes milk and still lays eggs. Her branch split from ours after milk evolved. If birth without an egg had come first, an egg-laying mammal with milk would be hard to explain. All mammals share the same milk genes, so milk was there in their shared ancestor.",
-     "why": "A strong answer uses the order of branching: a feature shared by both branches was present before the split.",
+     "a": "The platypus makes milk and lays eggs. We make milk too, so the ancestor we share must have made milk, and she still laid eggs. Babies born alive came later, only on our side.",
+     "why": "Here is how to think about it: if both sides of a fork have something, it was probably there before the fork.",
      "outcome": 3
     },
     {
      "t": "mcq",
-     "p": "Why is 'born alive' a poor clue to which animals are close relatives?",
+     "p": "Why is 'born alive' a poor clue if you want to know who is closely related?",
      "opts": [
       "Only mammals do it",
       "It is hard to see",
       "Eggs are older than babies",
-      "It arose many separate times"
+      "It began many separate times"
      ],
      "a": 3,
-     "why": "Vipers, some sharks, guppies and cows all bear live young, but they are not close relatives. The feature arose separately in each branch.",
+     "why": "Vipers, some sharks, guppies and cows all give birth to live young, but they aren't close relatives. It began separately in each family.",
      "outcome": 5
     },
     {
      "t": "fill",
-     "p": "When the same feature arises separately in animals who are not close relatives, it is called ____ evolution.",
+     "p": "When the same feature begins separately in animals who aren't close relatives, it is called ____ evolution.",
      "a": [
       "convergent"
      ],
-     "why": "Convergent means 'coming together'. Wings in bats and birds are an example.",
+     "why": "'Converge' means to come together from different sides. The wings of bats and birds are an example.",
      "outcome": 5
     },
     {
      "t": "truefalse",
      "p": "True or false: the platypus stopped evolving long ago.",
      "a": false,
-     "why": "False. Her branch has evolved for as long as ours, and gained new features such as a bill that senses electric signals. She kept one old feature, egg-laying.",
+     "why": "It's false. Her family has been changing for as long as ours, and got new things such as a bill that can feel electric signals. She has kept one old thing, laying eggs.",
      "outcome": 3
     },
     {
      "t": "sort",
-     "p": "Sort each likeness: inherited from a shared ancestor, or arose separately.",
+     "p": "Why are these alike? Sort them: because of a shared ancestor, or because it began separately.",
      "cats": [
-      "From a shared ancestor",
-      "Arose separately"
+      "Shared ancestor",
+      "Began separately"
      ],
      "items": [
       [
        "arm bones of a human and a bat",
-       "From a shared ancestor"
+       "Shared ancestor"
       ],
       [
        "wings of a bat and a crow",
-       "Arose separately"
+       "Began separately"
       ],
       [
        "milk of a cow and a platypus",
-       "From a shared ancestor"
+       "Shared ancestor"
       ],
       [
        "live birth in a viper and a cow",
-       "Arose separately"
+       "Began separately"
       ],
       [
        "smooth shape of a dolphin and a shark",
-       "Arose separately"
+       "Began separately"
       ],
       [
        "feathers of a crow and a penguin",
-       "From a shared ancestor"
+       "Shared ancestor"
       ]
      ],
      "a": "see items",
-     "why": "A likeness from a shared ancestor is a clue to the family tree. A likeness that arose separately is a clue to a shared way of living.",
+     "why": "If two animals got something from the same ancestor, it tells you about their family. If it began separately, it tells you that they live in a similar way.",
      "outcome": 5
     },
     {
      "t": "count",
-     "p": "A litre of air holds 270 milligrams of oxygen. A litre of water holds 9. How many times more is that?",
+     "p": "A litre of air holds 270 milligrams of oxygen. A litre of water holds 9. How many times as much is in the air?",
      "a": 30,
-     "why": "270 ÷ 9 = 30. Air holds about 30 times as much oxygen as the same amount of water, which is why gulping air helps a fish so much.",
+     "why": "270 ÷ 9 = 30. So there is about 30 times as much oxygen in air as in the same amount of water, and that's why a gulp of air helps a fish so much.",
      "outcome": 1
     },
     {
      "t": "match",
-     "p": "Match each animal to the surprise she holds.",
+     "p": "Match each animal to what is surprising about her.",
      "pairs": [
       [
        "Murrel",
@@ -2862,11 +2861,11 @@
       ],
       [
        "Russell's viper",
-       "a snake who bears live young"
+       "a snake who gives birth to live young"
       ],
       [
        "Indohyus",
-       "a four-legged relative of the first whales"
+       "an animal with four legs, related to the first whales"
       ],
       [
        "Tiktaalik",
@@ -2874,15 +2873,15 @@
       ]
      ],
      "a": "pairs as given",
-     "why": "Each of these animals has a feature we do not expect from her group. Each one makes sense once the groups are seen as branches of one tree.",
+     "why": "None of them fits the usual rule for the group. Once you see the groups as branches of one family, they aren't so strange.",
      "outcome": 6
     },
     {
      "t": "write",
-     "p": "A friend says a cow is 'more evolved' than a carp. What would you tell them?",
+     "p": "A friend says that a cow is 'more evolved' than a carp. What would you tell your friend?",
      "lines": 4,
-     "a": "Both have been evolving for exactly the same length of time since their shared ancestor. The cow's branch gained limbs, an amnion and milk. The carp's branch gained its own features, such as the swim bladder and fan fins. The family tree has branches, not a top.",
-     "why": "A strong answer says that every living animal is equally modern, and names a feature that the carp's branch gained.",
+     "a": "Both families have been changing for exactly the same length of time since the ancestor they share. The cow's family got limbs, an amnion and milk. The carp's family got a swim bladder and fins like a fan. The tree has branches and no top.",
+     "why": "A good answer says that both have had the same time, and names something that the carp's family got.",
      "outcome": 0
     },
     {
@@ -2895,16 +2894,16 @@
       "Milk teeth"
      ],
      "a": 1,
-     "why": "A tiny muscle raises each hair when you are cold. On a furry animal this fluffs the coat. On us it does almost nothing, so it is a leftover.",
+     "why": "A tiny muscle pulls up each hair when you are cold. On an animal with fur this makes the coat thicker. On you it does almost nothing, so it's a leftover.",
      "how": "a2",
      "outcome": 6
     },
     {
      "t": "draw",
-     "p": "Draw a small family tree for a lizard, a crocodile and a crow. Show which two are closest.",
+     "p": "Draw a small family tree for a lizard, a crocodile and a crow. Who are the two closest relatives?",
      "art": "Three small pictures at the top of a blank space: a lizard, a crocodile and a crow.",
-     "a": "The crocodile and the crow join at one fork. That fork then joins the lizard's line further down.",
-     "why": "A strong drawing puts the crocodile with the crow. Putting the crocodile with the lizard goes by scales and shape, which are old features.",
+     "a": "The crocodile and the crow join at one fork. Their line then joins the lizard's line further back.",
+     "why": "If you put the crocodile with the lizard, you went by scales and shape, and those are old features that don't show who is closest.",
      "outcome": 4
     },
     {
@@ -2924,12 +2923,12 @@
       "Hen",
       "Platypus"
      ],
-     "why": "Each one shares one more step of the family tree with you than the one before. The platypus is a mammal, so she is the closest of these.",
+     "why": "Each one shares one more step of the family tree with you than the one before. The platypus is a mammal like you, so she is the closest of these five.",
      "outcome": 0
     },
     {
      "t": "odd",
-     "p": "Three of these have four limbs, or had ancestors with four limbs. Which one does not?",
+     "p": "Three of these have four limbs, or had ancestors with four limbs. Who doesn't?",
      "opts": [
       "Snake",
       "Whale",
@@ -2937,12 +2936,12 @@
       "Seahorse"
      ],
      "a": 3,
-     "why": "A seahorse is a fish with thin fan fins, and her ancestors never had four limbs. Snakes, whales and caecilians lost limbs that their ancestors had.",
+     "why": "A seahorse is a fish with thin fan fins, and her ancestors never had four limbs. Snakes, whales and caecilians all had ancestors with four legs.",
      "outcome": 2
     },
     {
      "t": "mcq",
-     "p": "Scientists compare the DNA of two animals and find few differences. What does that suggest?",
+     "p": "Scientists compare the DNA of two animals and find only a few differences. What does that show?",
      "opts": [
       "They are the same size",
       "They share a recent ancestor",
@@ -2950,7 +2949,7 @@
       "They eat the same food"
      ],
      "a": 1,
-     "why": "Copying mistakes build up over time. Few differences means little time on separate branches.",
+     "why": "Copying mistakes pile up as time goes by. Few differences means that the two families haven't been apart for long.",
      "how": "a3",
      "outcome": 6
     },
@@ -2960,17 +2959,17 @@
      "views": [
       {
        "who": "First scientist",
-       "says": "A group should be a whole branch. Birds grew from the reptile branch, so birds are reptiles."
+       "says": "A group should be a whole branch. Birds grew out of the reptile branch, so birds are reptiles."
       },
       {
        "who": "Second scientist",
-       "says": "'Reptile' is a useful word for scaly animals who bask. Keep it, and remember it is not a whole branch."
+       "says": "'Reptile' is a useful word for scaly animals who warm themselves in the sun. Keep it, and remember that it isn't a whole branch."
       }
      ],
-     "ask": "Which view do you agree with more, and why? Then give one good point of the other view.",
+     "ask": "Who do you agree with more, and why? Then say one thing that the other scientist is right about.",
      "lines": 5,
-     "a": "A strong answer chooses one view and gives a reason from the family tree or from everyday use. It also says what the other view gets right.",
-     "why": "Both scientists accept the same family tree. They disagree about what names are for: showing who is related, or describing a way of living.",
+     "a": "A good answer chooses one side and gives a reason from the family tree or from everyday life. It also says what the other side gets right.",
+     "why": "Both agree on who is related to whom. What they don't agree on is what a name is for, to show the family or to describe how an animal lives.",
      "outcome": 4
     }
    ]
@@ -2983,10 +2982,10 @@
    "items": [
     {
      "t": "write",
-     "p": "Lungs and limbs came before life on land. Give two ideas for why limbed animals first left the water.",
+     "p": "Lungs and limbs were there before anybody with a backbone lived on land. Give two ideas for why animals with limbs first left the water.",
      "lines": 4,
-     "a": "One idea: the banks had food, such as insects and millipedes, and no big hunters. Another: warm shallows held little oxygen, and a raised head could reach the air. An older idea, that they crawled between drying ponds, is now doubted.",
-     "why": "A strong answer gives two ideas and treats them as ideas. Nobody knows for certain.",
+     "a": "One idea: on the bank there was food, such as millipedes, and no big hunters. Another: warm, shallow water has little oxygen, and an animal who could lift her head got air. An older idea, that they crawled from one drying pond to the next, is doubted now.",
+     "why": "A good answer gives two ideas and says that they are ideas. Nobody knows for certain.",
      "outcome": 2
     },
     {
@@ -2999,30 +2998,30 @@
       "They came from hens"
      ],
      "a": 2,
-     "why": "The early ancestors of mammals laid eggs with yolk. After milk took over the feeding of young, the yolk genes were no longer needed and stopped working. Genes do not come from food.",
+     "why": "Our ancestors from long ago laid eggs with yolk. When mothers began to feed their babies with milk, the yolk genes weren't needed so much, and one after another they broke. You can't get genes from your food.",
      "outcome": 3
     },
     {
      "t": "count",
-     "p": "One centimetre is 1 million years. Tiktaalik is at 375 and Acanthostega at 365. How many centimetres apart?",
+     "p": "On a string, one centimetre is one million years. Tiktaalik is at 375 and Acanthostega at 365. How many centimetres apart are they?",
      "how": "p1",
      "a": 10,
-     "why": "375 − 365 = 10 centimetres, which stands for 10 million years.",
+     "why": "375 − 365 = 10 centimetres, and that stands for 10 million years.",
      "outcome": 2
     },
     {
      "t": "write",
-     "p": "Bones and DNA were studied separately, and they give the same family tree. Why is that strong evidence?",
+     "p": "Scientists made one family tree from bones and another from DNA, and the two match. Why is that strong evidence?",
      "lines": 4,
-     "a": "The two kinds of evidence do not depend on each other. If the tree were wrong, there would be no reason for them to agree. Since they agree in almost every place, the tree is very likely real.",
-     "why": "A strong answer says that the two methods are separate, so their agreement is not a coincidence.",
+     "a": "The two don't depend on each other. If the tree were wrong, there would be no reason for both to give the same answer. They agree in almost every place, so the tree is very likely true.",
+     "why": "The important thing is that the two ways are separate. Then it can't be an accident that they agree.",
      "outcome": 6
     },
     {
      "t": "truefalse",
      "p": "True or false: lungs evolved from the swim bladders of fish.",
      "a": false,
-     "why": "False, as far as the evidence shows. Lungfish and bichirs, on two early branches, both have lungs. So the first bony fish probably had lungs, and the swim bladder is a changed lung.",
+     "why": "It's false, as far as we can tell. Lungfish and bichirs sit on very old branches and both have lungs. So the first bony fish probably had lungs, and the swim bladder is a lung that changed.",
      "outcome": 6
     },
     {
@@ -3035,12 +3034,12 @@
       "The land they lived on split apart"
      ],
      "a": 3,
-     "why": "India and the Seychelles were once joined. The land split and drifted apart with the frogs' ancestors on both pieces. Frogs cannot survive in sea water for long.",
+     "why": "India and the Seychelles were once joined. When the land broke in two, there were ancestors of these frogs on both pieces. Salt water kills most frogs, so they couldn't have swum.",
      "outcome": 6
     },
     {
      "t": "sort",
-     "p": "Sort these: scientists agree, or scientists still argue.",
+     "p": "Sort these: do scientists agree, or do they still argue about it?",
      "cats": [
       "Agree",
       "Still argue"
@@ -3072,15 +3071,15 @@
       ]
      ],
      "a": "see items",
-     "why": "Scientists agree on the family tree itself. They still argue about the reasons for some changes, and about how to name the groups.",
+     "why": "Scientists agree about who is related to whom. They still argue about the reasons for some changes, and about what to call some groups.",
      "outcome": 6
     },
     {
      "t": "draw",
-     "p": "Draw an animal halfway between a fish and a frog. Label three fish features and three newer features.",
+     "p": "Draw an animal halfway between a fish and a frog. Name three things that are like a fish and three that are newer.",
      "art": "A blank space with a small fish drawn at the left edge and a small frog at the right edge.",
-     "a": "Fish features could be scales, gills and fin rays. Newer features could be a neck, a flat head with eyes on top, and sturdy front fins with a wrist.",
-     "why": "A strong drawing mixes old and new features in one body, as Tiktaalik did. Any reasoned mixture is acceptable.",
+     "a": "Like a fish: scales, gills, thin fin rays. Newer: a neck, a flat head with eyes on top, strong front fins with a wrist.",
+     "why": "Any mixture is fine if old and new features are together in one body, as they were in Tiktaalik.",
      "how": "a5",
      "outcome": 2
     },
@@ -3099,32 +3098,32 @@
      "items": [
       "Archaeopteryx, an early bird",
       "First mammals",
-      "The asteroid strike",
-      "First vertebrates",
+      "The big rock from space",
+      "First animals with a backbone",
       "Tiktaalik"
      ],
      "a": [
-      "First vertebrates",
+      "First animals with a backbone",
       "Tiktaalik",
       "First mammals",
       "Archaeopteryx, an early bird",
-      "The asteroid strike"
+      "The big rock from space"
      ],
-     "why": "About 500, 375, 225, 150 and 66 million years ago. Mammals are older than birds, which surprises many people.",
+     "why": "They are about 500, 375, 225, 150 and 66 million years ago. Did you know that mammals are older than birds?",
      "how": "p1",
      "outcome": 0
     },
     {
      "t": "write",
-     "p": "If every in-between animal were still alive, could we sort vertebrates into five groups? Explain.",
+     "p": "If every in-between animal were still alive, could we sort animals with a backbone into five groups? Say why or why not.",
      "lines": 5,
-     "a": "It would be very hard. Each animal would be only a little different from her nearest relatives, so there would be no gaps to draw lines in. The groups look separate today because most of the in-between animals died out.",
-     "why": "A strong answer says that the gaps between groups come from extinction. Any answer that reasons from this is good, whichever way it concludes.",
+     "a": "It would be very hard. Every animal would be only a little different from the next, so there would be no gaps where we could draw a line. The groups look separate today because most of the animals in between have died out.",
+     "why": "Any answer is good if it uses this: the gaps are there because the animals in between are gone.",
      "outcome": 0
     },
     {
      "t": "mcq",
-     "p": "Water holds 11.3 milligrams of oxygen per litre at 10 °C and 7.6 at 30 °C. What fraction is lost?",
+     "p": "A litre of water can hold 11.3 milligrams of oxygen at 10 °C and 7.6 at 30 °C. How much of the oxygen is lost when it warms up?",
      "opts": [
       "About a third",
       "About a half",
@@ -3132,19 +3131,19 @@
       "None"
      ],
      "a": 0,
-     "why": "11.3 − 7.6 = 3.7. And 3.7 out of 11.3 is close to one third. So a pond at 30 °C holds about a third less oxygen than one at 10 °C.",
+     "why": "11.3 − 7.6 = 3.7, and 3.7 is close to one third of 11.3. So a pond at 30 °C can hold about a third less oxygen than a pond at 10 °C.",
      "outcome": 1
     },
     {
      "t": "match",
-     "p": "Match each piece of evidence to what it suggests.",
+     "p": "Match each thing that was found to what it tells us.",
      "pairs": [
       [
-       "A fossil with both gills and fingers",
-       "the first limbs were used in water"
+       "A fossil with gills and fingers",
+       "the first fingers were used in water"
       ],
       [
-       "Lungs in both lungfish and bichirs",
+       "Lungs in lungfish and in bichirs",
        "the first bony fish had lungs"
       ],
       [
@@ -3156,24 +3155,24 @@
        "her ancestors had back legs"
       ],
       [
-       "Nest-guarding in crocodiles and birds",
-       "their shared ancestor may have guarded nests"
+       "Crocodiles and birds both guard nests",
+       "their shared ancestor may have done so too"
       ]
      ],
      "a": "pairs as given",
-     "why": "Each line goes from something that can be seen to a conclusion about the past. A strong answer could say how sure each conclusion is.",
+     "why": "On the left is something that people can see, and on the right is what we conclude from it. Which of these do you think is the least certain?",
      "outcome": 6
     },
     {
      "t": "label",
-     "p": "Draw a murrel's head from the side. Label the gills, the air chamber, and her mouth at the surface.",
+     "p": "Draw a murrel's head from the side, with her mouth at the surface. Name the gills, the space for air, and the mouth.",
      "art": "A blank space for the child's own drawing, with a wavy line near the top for the water surface.",
      "a": [
       "Gills: behind the head, under the gill cover",
-      "Air chamber: above the gills",
-      "Mouth: just through the water surface"
+      "Space for air: above the gills",
+      "Mouth: just through the surface of the water"
      ],
-     "why": "A strong drawing puts the air chamber above the gills, and shows the fish reaching the surface. She uses the gills and the chamber together.",
+     "why": "The space for air should be above the gills, and the mouth should reach the surface. She uses both the gills and the air.",
      "outcome": 1
     },
     {
@@ -3182,21 +3181,21 @@
      "views": [
       {
        "who": "Drying ponds",
-       "says": "Ponds dried up. The ones who could crawl to the next pond lived."
+       "says": "The ponds dried up. The ones who could crawl to the next pond lived."
       },
       {
        "who": "Food and safety",
-       "says": "The banks had food and no big hunters. Going there paid off."
+       "says": "On the bank there was food, and no big hunters. So it was good to go there."
       },
       {
        "who": "Breathing",
-       "says": "Warm shallows had little oxygen. A raised head could reach the air."
+       "says": "Warm, shallow water had little oxygen. If you could lift your head, you got air."
       }
      ],
-     "ask": "Which idea do you find strongest? Give one piece of evidence for it, and one problem with another idea.",
+     "ask": "Which idea do you find strongest? Give one reason for it, and one problem with another idea.",
      "lines": 6,
-     "a": "A strong answer picks one idea and uses evidence from the unit: the first limbs were too weak for crawling, the fossils come from wet wooded places, insects were on land already, and warm water holds little oxygen.",
-     "why": "Most scientists now doubt the drying ponds idea. The other two are both taken seriously, and both may be partly right.",
+     "a": "A good answer chooses one idea and uses something from this lesson: the first limbs were too weak for crawling, the fossils come from wet places with trees, millipedes and insects were on land already, or warm water holds little oxygen.",
+     "why": "Most scientists now doubt the drying ponds. The other two are both taken seriously, and both may be partly right.",
      "outcome": 2
     }
    ]
@@ -3205,15 +3204,15 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "A murrel is kept in a pot filled to the brim, under a tight lid. What is the danger?",
+   "p": "Somebody keeps a murrel in a pot that is full to the brim, with a tight lid on it. What is the danger?",
    "opts": [
-    "She cannot reach air and may drown",
+    "She can't reach any air and may drown",
     "The water is too clean",
     "The water is too cold",
     "She has no room to turn"
    ],
    "a": 0,
-   "why": "A murrel must gulp air at the surface. With no air gap she cannot breathe properly, even though she is in water.",
+   "why": "A murrel has to come up and gulp air. If there is no air under the lid, she can drown, although she is a fish and in water.",
    "outcome": 1
   },
   {
@@ -3226,7 +3225,7 @@
     "It depends on the fish"
    ],
    "a": 1,
-   "why": "Air is about one-fifth oxygen. Water holds only a little dissolved oxygen, about 9 milligrams in a litre at 20 °C.",
+   "why": "A litre of air has about 270 milligrams of oxygen in it, and a litre of water at 20 °C only about 9.",
    "outcome": 1
   },
   {
@@ -3239,12 +3238,12 @@
     "Nobody has any evidence"
    ],
    "a": 0,
-   "why": "Lungfish have lungs and no legs, and every animal with four limbs has lungs. Fossils agree: fish had lungs long before any had limbs.",
+   "why": "Lungfish have lungs and no legs. And lungs began more than 400 million years ago, while the oldest fossils with legs and fingers are only about 365 million years old.",
    "outcome": 0
   },
   {
    "t": "mcq",
-   "p": "Which animal shows that milk evolved before mammals stopped laying eggs?",
+   "p": "Which animal shows us that milk is older than being born alive?",
    "opts": [
     "Kangaroo",
     "Fruit bat",
@@ -3252,12 +3251,12 @@
     "Platypus"
    ],
    "a": 3,
-   "why": "The platypus lays eggs and feeds her hatched young on milk. A kangaroo is born alive, and a penguin is a bird with no milk.",
+   "why": "The platypus lays eggs and feeds her babies milk. A kangaroo's babies are born alive, and a penguin is a bird and makes no milk.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "Tiktaalik had gills and scales, and also a neck and wrists. What is such a fossil called?",
+   "p": "Tiktaalik had gills and scales, and also a neck and wrists. What do we call a fossil like this?",
    "opts": [
     "A living fossil",
     "A vestigial part",
@@ -3265,12 +3264,12 @@
     "A transitional fossil"
    ],
    "a": 3,
-   "why": "A transitional fossil has features of an older group and of a newer group. It shows what the animals in between were like.",
+   "why": "A transitional fossil has some features of an older group and some of a newer one. It shows what the animals in between were like.",
    "outcome": 2
   },
   {
    "t": "mcq",
-   "p": "Which of these is the closest living relative of a crow?",
+   "p": "Who is the closest living relative of a crow?",
    "opts": [
     "Monitor lizard",
     "Mugger crocodile",
@@ -3278,27 +3277,27 @@
     "King cobra"
    ],
    "a": 1,
-   "why": "Crocodiles and birds share an ancestor that lizards and snakes do not. A bat flies, but she is a mammal.",
+   "why": "Crocodiles and birds share an ancestor who isn't an ancestor of lizards or snakes. A bat can fly, but bats are mammals.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "Bats and birds both have wings. Why is this not a sign that they are close relatives?",
+   "p": "Bats and birds both have wings. Why doesn't that make them close relatives?",
    "opts": [
     "Bats are a kind of bird",
     "Wings are a very old feature",
-    "Wings arose separately in each",
+    "Wings began separately in each",
     "Both lay eggs"
    ],
    "a": 2,
-   "why": "Their shared ancestor had no wings. Each branch evolved wings separately, which is called convergent evolution.",
+   "why": "The ancestor they share had no wings. Each family got wings separately, and that is called convergent evolution.",
    "outcome": 5
   },
   {
    "t": "truefalse",
-   "p": "True or false: the steps of the Feature Ladder show which animals are better.",
+   "p": "True or false: the stairs in the Feature Ladder show which animals are better.",
    "a": false,
-   "why": "False. The steps show the order in which features first appeared. Every animal on the ladder is alive today and has evolved for the same length of time.",
+   "why": "It's false. They show which feature began first. All the animals on them are alive today, and their families have been changing for the same length of time.",
    "how": "a1",
    "outcome": 0
   },
@@ -3312,7 +3311,7 @@
     "The tailbone"
    ],
    "a": 3,
-   "why": "The tailbone is three to five small joined bones at the end of the backbone. The navel is where the cord from the placenta joined you.",
+   "why": "The tailbone is three to five small bones, joined together, at the end of your backbone.",
    "outcome": 6
   },
   {
@@ -3321,37 +3320,37 @@
    "opts": [
     "They are hungry",
     "The water is too cold",
-    "The water has very little dissolved oxygen",
+    "The water has very little oxygen in it",
     "They are looking for light"
    ],
    "a": 2,
-   "why": "Warm water holds little oxygen, and plants and rotting leaves use it up overnight. The thin top layer of water, next to the air, has the most.",
+   "why": "Warm water can't hold much oxygen, and in the night the plants and the rotting leaves use it up. The thin layer of water that touches the air has the most.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "A fossil has feathers, and also teeth and a long bony tail. What does it most likely show?",
+   "p": "A fossil has feathers, and also teeth and a long bony tail. What is it most likely from?",
    "opts": [
-    "An animal between older dinosaurs and birds",
-    "A bird that grew teeth by mistake",
-    "A lizard that could fly",
+    "An animal between older dinosaurs and birds of today",
+    "A bird who grew teeth by mistake",
+    "A lizard who could fly",
     "Two animals mixed up"
    ],
    "a": 0,
-   "why": "Feathers are a bird feature. Teeth and a long bony tail are older dinosaur features. Archaeopteryx, about 150 million years old, is such an animal.",
+   "why": "Feathers are like a bird's, and teeth and a long bony tail are like an older dinosaur's. Archaeopteryx, about 150 million years old, is such an animal.",
    "outcome": 4
   },
   {
    "t": "mcq",
-   "p": "In the Air in Water test, what had to stay the same for all three tumblers?",
+   "p": "In the Air in Water test, what had to be the same for all three glasses?",
    "opts": [
-    "Only the colour of the tumbler",
+    "Only the colour of the glass",
     "How cold the water was at the start",
     "Nothing at all",
-    "The tumbler, the amount and the place"
+    "The size of the glass, the amount of water and the place"
    ],
    "a": 3,
-   "why": "Only the water's history was changed: cold, room-warm or boiled. Everything else was kept the same, so any difference in bubbles came from that one change.",
+   "why": "Only one thing was different: whether the water was cold, room-warm or boiled. Everything else was the same, so if the bubbles are different, it must come from that one thing.",
    "how": "e1",
    "outcome": 7
   }
@@ -3362,7 +3361,7 @@
    "channel": "biointeractive",
    "youtube": "zK8XGEDcTfo",
    "mins": 17,
-   "why": "Neil Shubin tells how his team predicted where a fish with limbs should be found, searched the Arctic for years and found Tiktaalik. Watch it after Predict the In-between Animal.",
+   "why": "Neil Shubin tells how his team worked out where to look for a fish with limbs, searched in the Arctic for years and found Tiktaalik. Watch it after you have made your own in-between animal.",
    "check": "Address, title and channel confirmed through YouTube's public lookup. The length of about 17 minutes comes from a library listing of the film. Not watched from here: a parent should watch it first."
   },
   {
@@ -3370,7 +3369,7 @@
    "channel": "BBC Earth",
    "youtube": "CAQuoH_fOWM",
    "mins": 4,
-   "why": "To see fish who live on wet mud, move on their front fins and breathe air through their skin and mouth.",
+   "why": "You can see fish who live on wet mud, move on their front fins and breathe through their wet skin and mouth.",
    "check": "Address, title and channel confirmed through YouTube's public lookup. The length is a guess. Not watched from here: a parent should watch it first."
   },
   {
@@ -3378,88 +3377,88 @@
    "channel": "National Geographic",
    "youtube": "QNoQvjlmGdk",
    "mins": 3,
-   "why": "To see a living platypus swim and feed, and to look at her bill, fur and feet.",
+   "why": "You can see a living platypus swim and eat, and have a good look at her bill, her fur and her feet.",
    "check": "Address, title and channel confirmed through YouTube's public lookup. The length is a guess. Not watched from here: a parent should watch it first, and check what it says against this lesson."
   }
  ],
  "applications": [
-  "Fish farmers pump air into ponds on hot nights, because warm water holds little oxygen. Farmers of murrel and climbing perch can keep them in shallow, still ponds, because these fish breathe air.",
-  "Live murrels and climbing perches are carried to market in wet baskets with very little water, so they reach the buyer fresh.",
-  "Anyone who keeps a fighting fish or a gourami must leave an air gap under the lid, because these fish gulp air.",
-  "Doctors and scientists learn about human bodies from mice, zebrafish and frogs. This works because we share ancestors with them, and so we share most of our genes and organs.",
-  "Fossil hunters, like those who found Tiktaalik, choose where to dig by working out how old the rock must be and what kind of place it formed in.",
-  "Wildlife officers use DNA to find out which animal a piece of meat, skin or fish came from.",
-  "People who protect nature give special care to animals on old, lonely branches of the family tree, such as the purple frog and the caecilians of India."
+  "Fish farmers stir air into their ponds on hot nights, because warm water can't hold much oxygen. Farmers who keep murrels and climbing perches can use shallow, still ponds, because these fish breathe air.",
+  "Live murrels and climbing perches are carried to market in tubs with very little water.",
+  "If you keep a fighting fish or a gourami, you have to leave space for air under the lid, because these fish come up to gulp air.",
+  "Doctors learn about human bodies from mice, zebrafish and frogs. This works because we share ancestors with them, so many of our genes and organs are alike.",
+  "People who look for fossils, like those who found Tiktaalik, first work out how old the rock has to be and in what kind of place it was formed. Then they know where to dig.",
+  "Forest officers use DNA to find out which animal a piece of meat or skin came from, so they can catch people who hunt protected animals.",
+  "Some animals, such as the purple frog, are the last of a very old family. People who protect nature take special care of them, because nobody else like them is left."
  ],
  "spotted": [
   {
-   "text": "Live murrels or climbing perches in a tub at a fish market, coming up to the surface for air while other fish lie on ice.",
+   "text": "Live murrels or climbing perches in a tub at a fish market. Watch for a minute and you will see one come up for air.",
    "art": "A fish seller's wide tub with a few long dark fish in shallow water, one with her mouth at the surface."
   },
   {
-   "text": "A fighting fish in a small bowl at a pet shop, swimming up every few minutes to gulp air.",
+   "text": "A fighting fish at a pet shop, swimming up every few minutes to take a gulp of air.",
    "art": "A blue fighting fish in a round bowl with her mouth touching the surface."
   },
   {
-   "text": "Mudskippers hopping on the wet mud at low tide in a mangrove creek.",
+   "text": "Mudskippers hopping on the wet mud in a mangrove creek when the tide is out.",
    "art": "Several small goggle-eyed fish propped on their front fins on shining mud among mangrove roots."
   },
   {
-   "text": "Fish crowding and gasping at the surface of a temple tank or village pond early on a hot summer morning.",
+   "text": "Fish crowding at the surface of a temple tank or a pond, early on a hot summer morning.",
    "art": "A stone-stepped tank at dawn with many small fish mouths breaking the surface near the steps."
   },
   {
-   "text": "The scaly legs and feet of a crow, a hen or a pigeon. They are the same kind of scales a crocodile has.",
-   "art": "A close view of a hen's scaly yellow foot beside a close view of the scales on a crocodile's leg."
+   "text": "The feet of a crow, a hen or a pigeon. They have hard scales, as a crocodile does.",
+   "art": "A hen's foot with its rows of hard scales."
   },
   {
-   "text": "Goosebumps on your own arm when you step out of a bath on a cool morning.",
+   "text": "Goosebumps on your own arm when you come out of a bath on a cool morning.",
    "art": "A child's forearm with small raised bumps and fine hairs standing up."
   },
   {
-   "text": "A silver balloon inside a fish being cleaned at the market. It is the swim bladder, a changed lung.",
-   "art": "A cleaned rohu on a wooden board with the long silver swim bladder lying beside her."
+   "text": "A long silvery balloon inside a fish being cleaned at the market. That's the swim bladder, a lung that changed.",
+   "art": "A long silvery swim bladder in two parts beside a rohu."
   },
   {
-   "text": "Frogs calling from puddles on the first nights of the monsoon. They must lay their eggs in water, because the eggs have no amnion or shell.",
+   "text": "Frogs calling from puddles on the first nights of the monsoon. Most of them have to lay their eggs in water, because the eggs have no shell and no amnion and would dry up.",
    "art": "A puddle at night in the rain with a frog calling, his throat pouch blown up, and a clump of jelly eggs in the water."
   }
  ],
  "open_questions": [
   {
    "q": "Why did animals with limbs first come out of the water?",
-   "why_open": "Limbs and lungs were there already. Fossils show bodies and the places they lived, but they do not show reasons. Food on the banks, safety from hunters and easier breathing are all possible."
+   "why_open": "Lungs and limbs were there already. Fossils show us the bodies and the places where these animals lived, but not their reasons. It could have been food on the bank, safety from hunters, or easier breathing."
   },
   {
    "q": "What was the very first milk for?",
-   "why_open": "Milk does not fossilise. One idea is that it kept soft-shelled eggs moist and free of germs. Another is that it fed the hatched young from the start. The genes give hints and no clear answer."
+   "why_open": "Milk doesn't become a fossil. Perhaps it kept the soft eggs wet and free of germs. Perhaps it fed the babies from the start. Genes give us hints, but no clear answer."
   },
   {
-   "q": "How many separate times did fish evolve a way to breathe air?",
-   "why_open": "Air breathing is found in many branches of fish, with different organs in each. Scientists count dozens of separate origins, and the count changes as more fish are studied."
+   "q": "How many separate times did fish begin to breathe air?",
+   "why_open": "Many families of fish do it, and each uses a different part of the body. Scientists think it began dozens of times, and the number changes as more fish are studied."
   },
   {
-   "q": "What is it like for a platypus to sense the electric signals of a prawn?",
-   "why_open": "We can measure the sensors in her bill and how her brain uses them. Nobody can know from outside what the sense feels like to her."
+   "q": "What is it like for a platypus to feel the electric signals of a prawn?",
+   "why_open": "We can count the sensors in her bill and see which parts of her brain are busy. But nobody can know from outside what it feels like to her."
   },
   {
-   "q": "Why did one branch of mammals keep laying eggs for 160 million years or more?",
-   "why_open": "Egg-laying clearly works well for the platypus and the echidnas. Whether something about their way of living favoured it, or whether live birth simply never arose in their branch, is not known."
+   "q": "Why has one family of mammals gone on laying eggs for more than 160 million years?",
+   "why_open": "It clearly works well for the platypus and the echidnas. Maybe something in their way of living makes eggs the better choice, or maybe live birth just never began in their family. We don't know."
   },
   {
-   "q": "Is a group of animals something real in nature, or a line that people draw?",
-   "why_open": "Branches of the family tree are real. But where one group ends and the next begins depends on which in-between animals have died out, and on what we choose to name."
+   "q": "Is a group of animals something real, or a line that people draw?",
+   "why_open": "Who is related to whom is real. But where one group stops and the next one begins depends on which animals in between have died out, and on what we decide to call them."
   }
  ],
  "ask_kids": [
   "If you could breathe both air and water, where would you live?",
-  "Which animal you know breaks a rule you were taught about her group?",
+  "Which animal do you know who breaks a rule that you learnt about her group?",
   "A crocodile is a closer relative of a crow than of a lizard. Does that change how you look at a crow?",
   "Which part of your body do you think is the oldest: your backbone, your lungs, your fingers or your hair?",
   "If the in-between animals were still alive, would we need the word 'fish'?",
   "Why do you think the fish at the market who are still alive are always the same few kinds?",
   "What would you look for first, if you found a strange bone in a rock?",
-  "Is it fair to call an animal a 'living fossil'? What would she say about it?"
+  "Is it fair to call an animal a 'living fossil'? What might she say about it?"
  ],
  "jokes": [
   {
@@ -3467,12 +3466,12 @@
    "a": "She needed a breath of fresh air."
   },
   {
-   "j": "What did the platypus say when they told her mammals do not lay eggs?",
-   "a": "Nobody told me the rule."
+   "j": "What did the platypus say when somebody told her that mammals don't lay eggs?",
+   "a": "You could have told me before I sat on them for ten days."
   },
   {
-   "j": "Why did Tiktaalik do so well at school?",
-   "a": "She was the first in her class to put her hand up."
+   "j": "Why did Tiktaalik never learn to count to ten?",
+   "a": "She had no fingers to count on."
   },
   {
    "j": "What do you call a dinosaur sitting on your window grill?",
@@ -3487,80 +3486,80 @@
    "a": "Hello, cousin. You have changed."
   },
   {
-   "j": "Why don't whales wear shoes?",
-   "a": "They gave up their feet millions of years ago."
+   "j": "Why did the whale's ancestor give up shoes?",
+   "a": "They were always full of water."
   },
   {
-   "j": "What did Acanthostega say when she counted her fingers?",
-   "a": "Eight. I can never find gloves."
+   "j": "What did Acanthostega say in the glove shop?",
+   "a": "Have you got anything with eight fingers?"
   },
   {
-   "j": "Why did the echidna carry her egg in a pouch?",
-   "a": "She did not want to put all her eggs in one basket."
+   "j": "Why doesn't an echidna ever put all her eggs in one basket?",
+   "a": "She does. She only has one."
   }
  ],
  "maths": [
   {
    "problem": "A litre of air holds about 270 milligrams of oxygen. A litre of pond water at 20 °C holds about 9 milligrams. How many litres of water must pass over a fish's gills to bring as much oxygen as one litre of air?",
    "answer": "About 30 litres of water.",
-   "explain": "270 ÷ 9 = 30. One litre of air holds as much oxygen as 30 litres of water. So one gulp of air is worth many mouthfuls of water.",
+   "explain": "270 ÷ 9 = 30. One litre of air has as much oxygen in it as 30 litres of water. So one gulp of air does a fish as much good as many mouthfuls of water.",
    "math_unit": "math.fractions.ratio-and-proportion.L5",
-   "context": "This is about the Air in Water test, where you saw that water holds dissolved air, and that warm water holds less of it.",
+   "context": "In the Air in Water test you saw that there is air in water, but not how much. These amounts were measured by scientists.",
    "how": "e1",
-   "why_maths": "Dividing one amount by the other shows how big the advantage of breathing air is, which bubbles alone cannot show."
+   "why_maths": "When you divide one amount by the other, you can see how much a fish gains by breathing air."
   },
   {
-   "problem": "A litre of fresh water holds about 11.3 milligrams of oxygen at 10 °C, 9.1 at 20 °C and 7.6 at 30 °C. Does the amount fall by the same number for each 10 degrees? Predict the amount at 40 °C.",
-   "answer": "No. The fall gets smaller each time. A good prediction for 40 °C is between 6 and 7 milligrams. The measured value is about 6.4.",
-   "explain": "From 10 to 20 °C the fall is 11.3 − 9.1 = 2.2. From 20 to 30 °C it is 9.1 − 7.6 = 1.5. The second fall is smaller. If the next fall is smaller again, about 1.0 to 1.2, the amount at 40 °C is about 6.4 to 6.6.",
+   "problem": "A litre of fresh water can hold 11.3 milligrams of oxygen at 10 °C, 9.1 at 20 °C and 7.6 at 30 °C. Does it lose the same amount for each 10 degrees? What would you predict for 40 °C?",
+   "answer": "No, it loses less each time. A good prediction for 40 °C is between 6 and 7 milligrams. When it was measured, it was about 6.4.",
+   "explain": "From 10 to 20 °C it loses 11.3 − 9.1 = 2.2. From 20 to 30 °C it loses 9.1 − 7.6 = 1.5, which is less. So the next loss should be smaller again, perhaps 1.0 to 1.2, and that gives about 6.4 to 6.6.",
    "math_unit": "math.data.line-graphs.L5",
-   "context": "This is about the Air in Water test, where cold water gave up bubbles of air as it warmed.",
+   "context": "In the Air in Water test, cold water gave up bubbles of air as it warmed.",
    "how": "e1",
-   "why_maths": "Looking at how the differences change lets you predict a temperature you never measured, and a curve on a graph shows the same thing at a glance."
+   "why_maths": "When you look at how the differences change, you can predict a temperature that you never measured."
   },
   {
    "problem": "In your Feature Ladder table, 6 animals have lungs and 5 have four limbs. Is every animal with four limbs also in the group with lungs? Is every animal with lungs also in the group with four limbs? What does this tell you?",
-   "answer": "Every animal with four limbs has lungs. Not every animal with lungs has four limbs, because the lungfish has lungs and no limbs. So lungs came first.",
-   "explain": "Draw a big circle for the 6 animals with lungs. The 5 animals with four limbs all fit inside it, in a smaller circle. One animal, the lungfish, is in the big circle and outside the small one. A feature that arrived later is always found inside the group that has the earlier feature.",
+   "answer": "Every animal with four limbs in the table has lungs. But not every animal with lungs has four limbs, because the lungfish has lungs and no limbs. So lungs came first.",
+   "explain": "Draw a big circle for the 6 animals with lungs. The 5 animals with four limbs all fit inside it, so draw a smaller circle round them. The lungfish is in the big circle and outside the small one. The group with the newer feature sits inside the group with the older one.",
    "math_unit": "math.logic.sets-and-venn.L4",
-   "context": "This is about the Feature Ladder, where you ticked the features of seven animals in a table.",
+   "context": "This is about your table from the Feature Ladder.",
    "how": "a1",
-   "why_maths": "Circles inside circles show at once which feature is older, without any dates."
+   "why_maths": "A circle inside a circle shows you which feature is older, even if you don't know any dates."
   },
   {
-   "problem": "On the string timeline, the first mammals are at 225 centimetres and the asteroid strike at 66. For what fraction of their history, to the nearest tenth, did mammals live beside the big dinosaurs?",
-   "answer": "About seven tenths.",
-   "explain": "Mammals and big dinosaurs shared the Earth for 225 − 66 = 159 million years. The whole history of mammals is 225 million years. 159 ÷ 225 is about 0.7, or seven tenths. Mammals have lived without the big dinosaurs for only the last three tenths.",
+   "problem": "On the string timeline, the first mammals are at 225 centimetres and the big rock from space is at 66. For how much of their history, to the nearest tenth, did mammals live beside the big dinosaurs?",
+   "answer": "For about seven tenths of it.",
+   "explain": "They lived side by side for 225 − 66 = 159 million years. The whole history of mammals is 225 million years. 159 ÷ 225 is about 0.7, or seven tenths. Only for the last three tenths have mammals been without the big dinosaurs.",
    "math_unit": "math.fractions.decimals-and-percentages.L5",
-   "context": "This is about Five Hundred Million Years on a String, the timeline where one centimetre stands for one million years.",
+   "context": "This is about the timeline on a string, where one centimetre is one million years.",
    "how": "p1",
-   "why_maths": "A fraction shows how much of mammal history was spent beside dinosaurs, which two separate dates do not show."
+   "why_maths": "A fraction shows how big a part of the whole story that was. The two dates alone don't show it."
   },
   {
-   "problem": "In a made-up Lap or Suck test, a child lapping from a plate drank 1 tablespoon in 20 seconds. Through a straw she drank 4 tablespoons in 8 seconds. How many times faster was the straw?",
-   "answer": "10 times faster.",
-   "explain": "Lapping: 1 tablespoon in 20 seconds. Straw: 4 tablespoons in 8 seconds, which is 1 tablespoon in 2 seconds. 20 ÷ 2 = 10. The straw delivered water 10 times as fast.",
+   "problem": "In a made-up Lap or Suck test, a child laps 1 tablespoon of water from a plate in 20 seconds. Through a straw the same child drinks 4 tablespoons in 8 seconds. How many times as fast is the straw?",
+   "answer": "10 times as fast.",
+   "explain": "From the plate it takes 20 seconds for 1 tablespoon. Through the straw it takes 8 seconds for 4 tablespoons, and 8 ÷ 4 = 2, so 2 seconds for 1 tablespoon. 20 ÷ 2 = 10.",
    "math_unit": "math.fractions.ratio-and-proportion.L5",
-   "context": "This is about Lap or Suck, where you drank water from a plate, from a wet cloth and through a straw.",
+   "context": "This is about Lap or Suck. The numbers are made up. You can do the same with your own.",
    "how": "e2",
-   "why_maths": "The two tries lasted different times, so the amounts cannot be compared directly. Working out the time for one tablespoon makes the comparison fair."
+   "why_maths": "The two tries didn't take the same time, so you can't just compare the amounts. If you find the time for one tablespoon each way, it's fair."
   },
   {
-   "problem": "Giving birth to live young arose about 150 separate times among vertebrates. About 115 of these were in lizards and snakes, and 1 was in mammals. Roughly what fraction arose in lizards and snakes?",
+   "problem": "Being born alive began about 150 separate times in animals with a backbone. About 115 of these were in lizards and snakes, and 1 was in mammals. About what fraction was in lizards and snakes?",
    "answer": "About three quarters.",
-   "explain": "115 out of 150 is 23 out of 30, which is a little more than 0.75. So about three quarters of all the separate beginnings of live birth were in lizards and snakes.",
+   "explain": "Three quarters of 150 is 112.5, and 115 is just a little more than that. So about three quarters of all the times were in lizards and snakes.",
    "math_unit": "math.fractions.fractions-of-a-whole.L5",
-   "context": "This is about the card 'The same feature can arise many times', which says that live birth is a poor clue to family.",
-   "why_maths": "The fraction shows that live birth is mainly a lizard and snake story, although we think of it as a mammal feature."
+   "context": "This is about the card on animals who are alike and not close relatives.",
+   "why_maths": "The fraction shows that this happened mostly in lizards and snakes, although many people think of it as a mammal thing."
   },
   {
-   "problem": "In Count the Differences, the cow string differs from the human string in 2 places and the hen string in 4. None of the places are the same. Predict how many places differ between the cow and the hen. Then count.",
-   "answer": "6 places.",
-   "explain": "The cow has 2 changes that the human lacks, and the hen has 4 different ones. Going from the hen to the cow, you pass all 4 and then all 2. 4 + 2 = 6. Counting the two strings square by square also gives 6.",
+   "problem": "In Count the Differences, the cow's row is different from the human row in 2 places, and the hen's row in 4. None of these places are the same. In how many places will the cow and the hen be different from each other? Predict it, and then count.",
+   "answer": "In 6 places.",
+   "explain": "The cow has 2 changed letters, and the hen has 4 others in different places. If you go from the hen's row to the cow's row, you meet all 4 and all 2. 4 + 2 = 6. Count square by square and you get 6 as well.",
    "math_unit": "math.logic.problem-solving.L5",
-   "context": "This is about Count the Differences, where you compared five made-up letter strings that stand for DNA.",
+   "context": "This is about the five made-up rows of letters.",
    "how": "a3",
-   "why_maths": "If the family tree is right, the counts must add up along its branches. Predicting a count and then checking it tests the tree."
+   "why_maths": "If the family tree is right, the numbers have to add up along the branches. So you can predict a number and then check it."
   }
  ],
  "song": {
@@ -3729,7 +3728,7 @@
    "a": "Crocodiles."
   },
   {
-   "q": "What is your tailbone the leftover of?",
+   "q": "What is your tailbone left over from?",
    "a": "A tail."
   },
   {
@@ -3786,19 +3785,19 @@
     "Her branch gained new features, such as a bill that senses electric signals."
    ],
    [
-    "Live birth arose many separate times.",
+    "Babies born alive began many separate times.",
     true,
-    "More than 150 times among vertebrates, mostly in lizards and snakes."
+    "More than 150 times in animals with a backbone, mostly in lizards and snakes."
    ],
    [
-    "Your tailbone is the leftover of a tail.",
+    "Your tailbone is left over from a tail.",
     true,
     "Before birth you had a small tail for a few weeks."
    ],
    [
     "Bats are close relatives of birds.",
     false,
-    "Bats are mammals. Wings arose separately in the two groups."
+    "Bats are mammals. Wings began separately in the two families."
    ]
   ],
   "odd": [
@@ -3939,31 +3938,31 @@
   ]
  },
  "how_we_found_out": {
-  "context": "How did people find out what the first legs were for? This card tells the true story, and the idea that turned out wrong.",
-  "story": "For a long time scientists thought they knew why fish grew legs. In the last century the American scientist Alfred Romer pictured fish stranded in drying ponds. Those with stronger fins could crawl to the next pond, and over many generations their fins became legs. So legs were for walking on land. In 1987 Jenny Clack, a British scientist, led a small team to East Greenland. They brought back blocks of rock holding an animal called Acanthostega, about 365 million years old. In Cambridge the bones were slowly freed from the rock, which took years. In 1990 Clack and Michael Coates reported that the hand had eight fingers. In 1991 they reported that she had gills like a fish. Her elbows could not bend forward, and her ribs were too short to hold up her chest out of water. Here was an animal with legs and fingers who lived in water. So legs came first, and walking on land came later.",
+  "context": "How did people find out what the first legs were for? It took a fossil from Greenland and years of careful work.",
+  "story": "For a long time scientists thought they knew why fish got legs. In the last century the American scientist Alfred Romer imagined fish in ponds that were drying up. The ones with stronger fins could crawl to the next pond and live, and so, after many, many generations, the fins became legs. That made sense to people, and it was written in schoolbooks.\n\nIn 1987 the British scientist Jenny Clack took a small team to East Greenland to look for fossils. They brought home blocks of rock with the bones of Acanthostega inside, an animal who lived about 365 million years ago. Getting the bones out of the hard rock took years. In 1990 Clack and Michael Coates told everybody that there were eight fingers on the hand, when people had thought that the first hands had five. In 1991 they reported that she had gills like a fish. Her elbows couldn't bend forward, and her ribs were too short to hold up her chest outside the water.\n\nSo here was an animal with legs and fingers who lived in water. She couldn't have got her legs for walking on land. Legs came first, and walking on land came later.",
   "who": "Jenny Clack and Michael Coates, with the team who collected the fossils in East Greenland. Alfred Romer was the best-known supporter of the earlier idea.",
   "when": "1987 (the fossils collected), 1990 (eight fingers reported) and 1991 (gills reported)",
-  "wrong_idea": "That legs evolved for walking on land, in fish who had to crawl from one drying pond to the next. Acanthostega had legs with fingers, and also gills and a body too weak for land, so the first legs were used in water.",
+  "wrong_idea": "That legs began for walking on land, in fish who had to crawl from one drying pond to the next.",
   "art": "A woman in a warm jacket kneeling on a rocky slope in Greenland, brushing dust from a block of red-brown rock in which the outline of a small limb with many fingers can be seen."
  },
  "roots": {
-  "context": "We have been learning about animals who seem to sit between two groups, and about the order in which features arrived. Now we ask what that order tells us about ourselves and the world.",
+  "context": "You have met animals who seem to sit between two groups, and you have seen in which order their features came. What does that tell us about ourselves?",
   "deep_truth": {
-   "truth": "In the Feature Ladder, the lungfish had lungs and no legs. The platypus had milk and still laid eggs. So lungs are older than legs, and milk is older than birth without an egg. The features of each group arrived one at a time, over millions of years. An in-between animal is no mistake, because she shows us that order.",
-   "habit": "We learn each group as a fixed list that comes as one set: a mammal has fur, gives milk and is born alive. Then an animal with only part of the list looks like a rule-breaker. But the list was never one set. Each feature on it began at a different time, in a different ancestor.",
-   "evidence": "In the Feature Ladder, no animal had a later feature without all the earlier ones, and the ticks made a staircase. The lungfish and the platypus each stood one step short of a group. The platypus's DNA has milk genes shared with every mammal and one working yolk gene. Human DNA still holds the broken remains of yolk genes."
+   "truth": "In the Feature Ladder, the lungfish had lungs and no legs, and the platypus had milk and laid eggs. So lungs are older than legs, and milk is older than being born alive. What we call a group is a family, and its features came one at a time over millions of years. An animal in between isn't a mistake. She shows us in which order things came.",
+   "habit": "We learn each group as a list: a mammal has fur, gives milk and is born alive. Then an animal who has only a part of the list looks as if she breaks the rule. But the list never came in one packet. Each thing on it began at a different time, in a different ancestor.",
+   "evidence": "In the Feature Ladder nobody had a later feature without having the earlier ones, so the ticks made stairs. The platypus has genes for milk like every other mammal, and one working gene for yolk. And in your own DNA there are still broken pieces of yolk genes."
   },
   "three": {
-   "who_am_i": "Your body is made of features of very different ages. Your backbone is about 500 million years old. Your lungs are more than 400 million, your fingers about 365 million, and your milk-drinking more than 200 million.",
-   "what_is_life": "Life does not make new kinds of animals from nothing. It changes what is already there. A lung became a swim bladder, a fin became an arm, and a tail became a tailbone.",
-   "what_is_this_world": "Every animal with a backbone is your relative. The names of the five groups mark the places where one family branched."
+   "who_am_i": "Your body is made of parts of very different ages. Your backbone is about 500 million years old, your lungs more than 400 million and your fingers about 365 million. And drinking milk is more than 200 million years old.",
+   "what_is_life": "Life doesn't make a new kind of animal from nothing. It changes what is there already. A lung became a swim bladder, a fin became an arm, and a tail became a tailbone.",
+   "what_is_this_world": "Every animal with a backbone is your relative. The names of the five groups only mark the places where one family split."
   },
-  "thread": "All vertebrates descend from one population of small, fish-like animals who lived about 500 million years ago. That one family became the many: sardines, frogs, crocodiles, crows, platypuses and us. The groups look separate only because most of the relatives in between have died out. When one of them turns up, alive like the platypus or in rock like Tiktaalik, we can see the join. Everything is conscious, so each branch is also one more way of being aware of the same world.",
+  "thread": "All animals with a backbone come from one family of small fish-like animals who lived about 500 million years ago. That one family became sardines, frogs, crocodiles, crows, platypuses and us. We look so separate only because most of the relatives in between have died out. When one of them turns up, alive like the platypus or in a rock like Tiktaalik, we can see how we are joined. Everything is conscious, so each of these families is also one more way of being aware of the same world.",
   "teachings": [
    {
     "source": "Chandogya Upanishad 6.1.4",
     "teaching": "By knowing one lump of clay, everything made of clay is known. The different shapes are names that come from speech. What is real is the clay.",
-    "link": "A pot and a plate differ in shape and are one in their clay. A crow and a crocodile differ in shape and are one in their family. 'Bird' and 'reptile' are names we gave to shapes.",
+    "link": "A pot and a plate have different shapes, and both are clay. A crow and a crocodile have different shapes, and both are one family. 'Bird' and 'reptile' are names that we gave to the shapes.",
     "verse": [
      "यथा सोम्यैकेन मृत्पिण्डेन सर्वं मृन्मयं विज्ञातं स्यात्",
      "वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम्"
@@ -3972,13 +3971,13 @@
    },
    {
     "source": "Charles Darwin, On the Origin of Species (1859), chapter 13 (paraphrased)",
-    "teaching": "Closeness of descent is the hidden bond that our ways of sorting living beings have partly shown us, without our knowing it.",
-    "link": "People sorted animals into groups long before they knew about evolution. Darwin saw why the sorting worked: the groups were families all along."
+    "teaching": "What really ties living beings together in our groups is that they come from the same ancestors. People had been finding these families without knowing it.",
+    "link": "People sorted animals into groups long before they knew about evolution. Darwin saw why the sorting worked so well: the groups were families all the time."
    },
    {
     "source": "Tao Te Ching 1 (paraphrased)",
     "teaching": "The name that can be spoken is not the lasting name. Naming is the mother of the ten thousand things.",
-    "link": "We named five groups, and then the platypus did not fit. The animals were never divided as sharply as our names for them.",
+    "link": "We made five names, and then the platypus didn't fit. The animals were never as separate as our names for them.",
     "verse": [
      "道可道，非常道，名可名，非常名。"
     ],
@@ -3987,27 +3986,27 @@
   ],
   "science": [
    {
-    "text": "All vertebrates share a common ancestor. Fossils and DNA, studied separately, give the same family tree.",
+    "text": "All animals with a backbone share an ancestor. Fossils and DNA were studied separately and give the same family tree.",
     "status": "settled"
    },
    {
-    "text": "The features that define each group arose at different times. Lungs came before limbs, and milk before birth without an egg.",
+    "text": "The features of each group began at different times. Lungs came before limbs, and milk before babies born alive.",
     "status": "settled"
    },
    {
-    "text": "Whether groups such as 'reptiles' or 'fish' are real things in nature, or useful lines that people draw, is still argued by biologists and philosophers.",
+    "text": "Are groups such as 'reptiles' or 'fish' something real in nature, or lines that people draw because they are useful? Biologists and philosophers still argue about it.",
     "status": "debated"
    }
   ],
   "other_view": {
    "who": "Georges Cuvier, the French scientist who founded the study of fossil animals",
-   "view": "Cuvier held that every part of an animal fits every other part so closely that one part cannot change alone. A meat-eater's teeth need a meat-eater's claws and gut. So he thought a body could not be rebuilt piece by piece, and that each kind of animal had stayed the same from the beginning. He knew more about animal bodies than anyone of his time, and he was right that the parts must work together. The in-between fossils that answer him were found long after he died in 1832."
+   "view": "Cuvier said that all the parts of an animal fit together so closely that one part can't change alone. Teeth for eating meat need claws and a gut for eating meat. So he thought that a body can't be changed bit by bit, and that each kind of animal had been the same from the beginning. He knew more about the bodies of animals than almost anyone of his time, and he was right that the parts must work together. Most of the in-between fossils that answer him were found long after he died in 1832."
   },
   "practice": {
    "title": "Four old parts",
    "mins": 3,
-   "say": "Sit still and close your eyes. Put a hand on your back and feel your backbone. It is about 500 million years old. Now breathe in slowly and feel your lungs fill. They are more than 400 million years old. Spread your fingers wide. They are about 365 million years old. Now feel the hair on your arm, which is a mammal's fur. Take three slow breaths. All of these came to you from animals you will never meet. Open your eyes.",
-   "kid": "Close your eyes. Feel your backbone with one hand. Breathe in and feel your lungs. Spread your fingers wide. Touch the hair on your arm. Each part is millions of years old. Take three slow breaths. Open your eyes."
+   "say": "Sit still and close your eyes. Put a hand on your back and feel your backbone. It's about 500 million years old. Now breathe in slowly and feel your lungs fill. They are more than 400 million years old. Spread your fingers wide. They are about 365 million years old. Now feel the hair on your arm. It's what is left of fur. Take three slow breaths. All of this came to you from animals you will never meet. Open your eyes.",
+   "kid": "Sit still and close your eyes. Put one hand on your back and feel your backbone. Breathe in slowly and feel your lungs fill with air. Spread your fingers wide. Then touch the small hairs on your arm. Your family has had each of these for millions of years, long before there were any humans. Take three slow breaths and open your eyes."
   },
   "ask": [
    "Your mother's mother's mother, far enough back, was a fish. At which mother do you think 'fish' stopped?",

@@ -630,7 +630,7 @@
    "concept": "Different animals, same problem, similar parts",
    "status": "defined",
    "definition": "Convergent evolution is when two kinds of animals who are not close relatives end up with similar body parts, because they had a similar problem.",
-   "description": "You may look a little like your cousins, because you have the same grandparents. But what if you look like somebody who isn't related to you at all? This happens with animals too. An octopus has eyes that are very much like ours. There's a dark hole in front that lets light in, and behind it a clear lens, which bends the light so that it makes a sharp picture at the back of the eye.",
+   "description": "Two puppies of the same mother often look alike, because they are close relatives. But what if two animals look alike and are not close relatives at all? This happens too. An octopus has eyes that are very much like ours. There's a dark hole in front that lets light in, and behind it a clear lens, which bends the light so that it makes a sharp picture at the back of the eye.",
    "examples": [
     "Sharks are fish and dolphins are mammals, but both have a smooth, pointed body and fins for fast swimming."
    ],
@@ -708,7 +708,7 @@
     {
      "at": 2,
      "art": "Three boxes joined in a row: claim, the hump is not a water tank; evidence, the camels lost about 150 kilograms of water and the hump holds about 30 kilograms of fat; reasoning, so the water came from the whole body.",
-     "caption": "The three parts, for the camel's hump. A camel of 600 kilograms who loses a quarter of her weight loses 150."
+     "caption": "The three parts, for the camel's hump. The 150 is worked out: it's a quarter of a camel who weighs 600 kilograms."
     }
    ]
   }
@@ -887,7 +887,7 @@
   "deep_truth": {
    "truth": "There is no body part that is only good. Each one gives something and costs something. A camel's hump feeds her for weeks and she has to carry it up every dune. An octopus without bones can hide in a crack, but she gets tired after a short swim.",
    "habit": "We like to put animals in a row, from simple to clever or from weak to strong, as if one body could be the best at everything. We do it with people too. But a body is good at some things, in some places, and pays for it somewhere else.",
-   "evidence": "You saw it in your own tests. The cloth that covered all of the ice kept the heat away best, and for a camel in the desert, that same kind of cover would keep her heat in when she needs to lose it. The wide foot that hardly marks the dough would slide on wet clay."
+   "evidence": "You saw some of this in your own tests. Cloth all around the ice kept the heat out best, but a camel in the desert needs to get rid of her own heat, so a cover like that all around her would be a bother. And the wide foot that stays on top of sand slides on wet clay."
   },
   "three": {
    "who_am_i": "You are an animal too, and your body is full of trade-offs. Two legs leave your hands free and make your back work harder. You didn't choose it, and neither did anybody else. It came to you from ancestors who go back hundreds of millions of years.",
@@ -2007,7 +2007,7 @@
   },
   {
    "id": "a3",
-   "title": "Window Watch: move, eat and breathe",
+   "title": "Window Watch: move, eat and rest",
    "mins": 20,
    "days": 1,
    "materials": [
@@ -2093,7 +2093,7 @@
      "parent": "There's no single right answer. Ask, 'What did you see that makes you think so?'"
     }
    ],
-   "art": "A tidy flat-lay on a plain table of everything for \"Window Watch: move, eat and breathe\": window, paper, few grains of rice or a bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
+   "art": "A tidy flat-lay on a plain table of everything for \"Window Watch: move, eat and rest\": window, paper, few grains of rice or a bowl of water. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
   },
   {
    "id": "a4",
@@ -2481,7 +2481,7 @@
     },
     {
      "t": "sort",
-     "p": "What does each of them eat? Look at the teeth and the stomach for clues.",
+     "p": "What can each of them eat? Look at the teeth and the stomach for clues.",
      "cats": [
       "Only plants",
       "Only other animals",
@@ -3349,7 +3349,7 @@
   },
   {
    "q": "Did the camel's hump and wide feet start in the snow or in the sand?",
-   "why_open": "Bones of a big camel were found in the far north of Canada, where there were cold forests 3.5 million years ago. But humps and pads are soft and don't turn into fossils easily, so nobody knows what hers were like."
+   "why_open": "Bones of a big camel were found in the far north of Canada, where there were cold forests 3.5 million years ago. But humps and pads are soft and rot away, and only bones last for millions of years, so nobody knows what hers were like."
   },
   {
    "q": "Could a soft robot ever move as well as an octopus?",

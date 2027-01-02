@@ -318,7 +318,8 @@
  },
  "setup.a1.1": {
   "src": "media/img/sci.senses.five-senses.L1/setup.a1.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a2.0": {
   "src": "media/img/sci.senses.five-senses.L1/setup.a2.0.webp",
@@ -364,11 +365,8 @@
  },
  "setup.a4.1": {
   "src": "media/img/sci.senses.five-senses.L1/setup.a4.1.webp",
-  "drawn": true
- },
- "setup.a4.2": {
-  "src": "media/img/sci.senses.five-senses.L1/setup.a4.2.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.a4.2": {
   "src": "media/img/sci.senses.five-senses.L1/setup.a4.2.webp",

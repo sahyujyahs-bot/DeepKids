@@ -7,11 +7,11 @@
   "art": "An old botanical painting of a coconut palm, with a whole coconut in the husk, one cut in half and one with the husk taken off."
  },
  "intro": {
-  "hook": "Take a seed out of a dry, brown drumstick and you'll see three thin wings on it, like bits of paper. A crow has wings too, and strong muscles to flap them with. But a seed has no muscles at all. Hold the seed above your head and let go, and the seed comes spinning down and lands near your feet. So what do the wings do for the seed? And how can seeds, who can't move by themselves, end up far from their tree, or even across a sea?",
+  "hook": "Take a seed out of a dry, brown drumstick. The seed has three thin wings, like bits of paper. A crow has wings too, and strong muscles to flap them with. But a seed has no muscles at all. Hold the seed above your head and let go, and the seed comes spinning down and lands near your feet. So what do the wings do for the seed? And how can seeds, who can't move by themselves, end up far from their tree, or even across a sea?",
   "again": "A winged seed has no muscles to flap with. So what do the wings do for the seed? And how can seeds, who can't move by themselves, end up far from their tree, or even across a sea?",
   "answer": "The wings give the air a lot of surface to push on, so the seed falls slowly. All that time the wind is carrying the seed sideways. So a slow fall, a strong wind and a high branch take a seed far. Most seeds still land near their tree, and only a few go very far. Other seeds float on rivers and seas, ride inside or on the outside of animals, or cross oceans with people.",
   "text": "First you'll look closely at fruits and seeds from your kitchen and guess how each one travels. Then you'll make three paper fliers that weigh the same and let them go in front of a fan, to see what a wing really does. After that come the long journeys, by sea, inside birds and elephants, and on ships, and the people who keep old seeds safe.",
-  "art": "A steel plate with idli, sambar, tomato, red chilli, tamarind and onion. A line from each of the last four goes to a label saying where people first grew it: tomato and chilli, the Americas; tamarind, Africa; onion, Central Asia.",
+  "art": "A steel plate with idli, sambar, tomato, red chilli, onion and tamarind. Lines go from the tomato and chilli, the onion and the tamarind to three labels with a question mark: where did they first grow?",
   "hook_art": "A hand held high lets go of a drumstick seed with three papery wings, and a dotted line shows the seed spinning straight down to the floor."
  },
  "outcomes": [
@@ -850,7 +850,7 @@
    "They threw until their shoulders ached. The bank around them was brown with pods, and not one had reached the water.",
    "\"They are too light,\" said Kiran. \"Make them heavy.\" He pressed five pods into a lump of wet clay from the bank and threw that. It sailed over the stream and hit the red slope with a smack.",
    "They made twenty clay balls before dark, and nineteen of them crossed.",
-   "The next morning Tunga looked at the hill for a long time. She could see every ball, because each had left a pale mark. The marks made one crooked line along the very bottom of the slope, just above the water. That was as far as a boy's arm could send a lump of clay. Above the line, the hill went up and up, higher than ten temple towers, and there was nothing on it at all.",
+   "The next morning Tunga looked at the hill for a long time. She could see every ball, because each had left a pale mark. The marks made one crooked line along the very bottom of the slope, just above the water. That was as far as a boy's arm could send a lump of clay. Above the line, the hill went up and up, higher than two temple towers, and there was nothing on it at all.",
    "In the afternoon she sat under the honne with the empty basket and was cross with everything.",
    "The wind came up the valley, as it did every afternoon in March, hot and steady from behind her. High in the tree, something let go.",
    "She watched it because there was nothing else to watch. It was a pod from the topmost branch, and it did not drop. It turned over and over, slowly, and as it turned it slid away sideways on the wind. It was still in the air when it passed over the cowshed. It came down in the lane.",
@@ -892,11 +892,10 @@
   ],
   "art": [
    "A bare, brick-red hill with burnt stumps and stones, across a stream from a small tiled house with a very tall tree beside it.",
-   "A girl of ten and a small boy on the bank of a stream. Flat round pods with a papery edge lie on the ground close to their feet.",
-   "The red hill across the stream with one crooked line of pale clay marks along the very bottom, and nothing above.",
-   "A girl sits under a tall tree with an empty basket. A round winged pod drifts sideways from the top branch, over a cowshed, along a dotted line.",
-   "The girl stands on a black rock ledge high above the valley with one palm flat above her head, and a round pod lifts off towards the red hill.",
-   "A small leaf with seven oval leaflets, each with a tiny notch at the tip, on a table beside an open notebook."
+   "A girl sits under a tall tree with an empty basket. A round winged pod drifts sideways from the top branch along a dotted line, over a cowshed, to the lane.",
+   "The girl stands on a black rock ledge high above the valley with one palm up above her head. A round pod has just lifted off on the wind, towards the red hill.",
+   "The girl and the small boy on the ledge, and round pods floating away from them over the stream towards the red hill.",
+   "A small leaf with seven oval leaflets, each with a tiny notch at the tip, beside an open notebook."
   ]
  },
  "games": [
@@ -1115,7 +1114,7 @@
     "You need the 16 clue cards, and paper and a pencil for the scores.",
     "Shuffle the cards and put them in a pile with the clues facing down.",
     "One player is the reader. The reader takes the top card and reads only clue 1.",
-    "The guesser says who or what carries this seed: the wind, the sea, an animal, people or the plant itself. A right answer after clue 1 gets 3 points.",
+    "The guesser says who or what carries this seed: the wind, the sea, an animal, people, the plant itself or nobody. A right answer after clue 1 gets 3 points.",
     "If the guess is wrong, or the guesser wants to wait, the reader reads clue 2. A right answer now gets 2 points.",
     "After clue 3, a right answer gets 1 point.",
     "If the guesser can also name the plant, that's 1 extra point.",
@@ -1142,7 +1141,7 @@
      "mins": 3,
      "do": "1. Cut out the 16 cards. 2. Read the rules together. 3. Play one card as practice, with no score.",
      "say": "Every card gives three clues about one seed. The first is the hardest. Listen for the shape, the weight and the covering.",
-     "kid": "Cut out the 16 cards and put them in a pile with the clues facing down. On each card a seed or a fruit gives you three clues, and you say who or what carries the seed: the wind, the sea, an animal, people or the plant itself. A right answer after clue 1 gets 3 points, after clue 2 it's 2 points, and after clue 3 it's 1 point. Name the plant as well and you get 1 more. Try one card for practice, without points.",
+     "kid": "Cut out the 16 cards and put them in a pile with the clues facing down. On each card a seed or a fruit gives you three clues, and you say who or what carries the seed: the wind, the sea, an animal, people, the plant itself or nobody. A right answer after clue 1 gets 3 points, after clue 2 it's 2 points, and after clue 3 it's 1 point. Name the plant as well and you get 1 more. Try one card for practice, without points.",
      "context": "This is the first step of Who Carried Me? You make the cards and try one."
     },
     {
@@ -1400,7 +1399,7 @@
      "kid": "For each flier, add the three fall times and divide by 3. Then add the five distances and divide by 5. A calculator is fine. Write the three fliers in order of fall time, slowest first. Below that, write them in order of distance, farthest first. Are the two orders the same?",
      "parent": "If you like, cut a thread as long as each mean distance and lay the three side by side. The difference is easy to see that way.",
      "context": "In this step of the Fan Lane Test you work out the means and compare fall time with distance.",
-     "know": "The mean is one number that stands for all your tries. You add the tries and divide by how many there were. Say one flier landed at 150, 190, 160, 210 and 140 centimetres. Together that's 850, and 850 ÷ 5 = 170. So the mean is 170 centimetres."
+     "know": "The mean is one number that stands for all your tries. You add the tries and divide by how many there were. Say one flier landed at 120, 180, 150, 200 and 100 centimetres. Together that's 750, and 750 ÷ 5 = 150. So the mean is 150 centimetres."
     },
     {
      "id": "s6",
@@ -2112,7 +2111,8 @@
      },
      "parent": "If you'd like to go on, lay the sock in a tray of damp soil for two weeks and see who comes up.",
      "context": "This is the last step of the Sock Walk. You sort the seeds from the sock and look at how each kind holds on.",
-     "after": "You may have spear grass with sharp points, burrs with hooks, or seeds whose hairs all point backwards, so they slide in easily and won't slide out. In 1941 a Swiss engineer, George de Mestral, looked at burrs from his dog's coat under a microscope. He saw tiny hooks, copied them, and made Velcro, which closes many shoes and bags."
+     "after": "You may have spear grass with sharp points, burrs with hooks, or seeds whose hairs all point backwards, so they slide in easily and won't slide out. In 1941 a Swiss engineer, George de Mestral, looked at burrs from his dog's coat under a microscope. He saw tiny hooks, copied them, and made Velcro, which closes many shoes and bags.",
+     "adult": true
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The Sock Walk: who rides on your feet? (if you have a park or a field nearby)\": old woollen or fluffy sock, hand lens, sheet of white paper and sticky tape, tweezers. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -2138,46 +2138,6 @@
     }
    ],
    "record": "Make a table with three columns: the food, my guess (India or somewhere else), and where people first grew it. Count the foods from each region.",
-   "example_chart": {
-    "type": "table",
-    "title": "Look up your foods here, after you've guessed",
-    "cols": [
-     "Home region",
-     "Foods first grown there"
-    ],
-    "rows": [
-     [
-      "India and nearby South Asia",
-      "black pepper, cardamom, turmeric, mango, jackfruit, brinjal, cucumber, drumstick, curry leaf, sesame, moong, urad, tuvar"
-     ],
-     [
-      "Southeast Asia and New Guinea",
-      "banana, sugarcane, ginger (probably)"
-     ],
-     [
-      "China and East Asia",
-      "rice (also farmed very early in India), tea, soya bean, orange"
-     ],
-     [
-      "Central Asia",
-      "onion, garlic, carrot, apple"
-     ],
-     [
-      "West Asia and the lands round the Mediterranean Sea",
-      "wheat, chana, masoor, peas, coriander, cumin, methi, cabbage, cauliflower"
-     ],
-     [
-      "Africa",
-      "ragi, jowar, bajra, tamarind, watermelon, coffee, cowpea"
-     ],
-     [
-      "Central and South America",
-      "chilli, tomato, potato, maize, groundnut, rajma, pumpkin, capsicum, papaya, guava, cashew, pineapple, tapioca, cocoa"
-     ]
-    ],
-    "show": "Common foods of Indian kitchens, grouped by the part of the world where people first farmed each one. Write your guesses before you read it.",
-    "note": "Coconut is left out, because coconuts spread across the Indian and Pacific Oceans by floating as well as with people. For a few crops, such as ginger and bhindi, scientists are still not sure of the first home."
-   },
    "setup": [
     {
      "art": "A notebook page with a table: food, my guess, where it came from, all rows empty, and a pencil. Beside it a round steel spice box.",
@@ -2198,7 +2158,7 @@
      "mins": 7,
      "do": "1. Your child lists ten plant foods from today's meals. Include spices, dals and grains. 2. For each one they guess: first grown in India, or somewhere else? 3. Write the guesses and one reason.",
      "say": "Name ten plant foods we ate today. For each one, did people first grow it in India, or somewhere else?",
-     "kid": "Write down ten foods from today's meals that came from plants. Don't forget the rice or wheat, the dal and the spices. Beside each one, write your guess: did people first grow this plant in India, or somewhere else? Say why you think so. Don't look at the big table yet.",
+     "kid": "Write down ten foods from today's meals that came from plants. Don't forget the rice or wheat, the dal and the spices. Beside each one, write your guess: did people first grow this plant in India, or somewhere else? Say why you think so. Don't look anything up yet.",
      "ask": [
       {
        "q": "Which three do you feel most sure are Indian? Why?",
@@ -2215,9 +2175,9 @@
     {
      "id": "s2",
      "mins": 10,
-     "do": "1. Look up each food in the table of home regions. 2. Write the home region beside each guess. 3. Count the foods from each region. 4. On a map or globe, point to each home region and trace the way to your home with a finger.",
-     "say": "Now find each food in the table. Where did people first grow it? Which surprised you?",
-     "kid": "Now open the table called 'Look up your foods here'. Find each of your ten foods and write the region beside your guess. Count how many came from each region. If you have a map or a globe, put a finger on each region and trace a way from there to your home.",
+     "do": "1. Look up each food in the list of home regions. 2. Write the home region beside each guess. 3. Count the foods from each region. 4. On a map or globe, point to each home region and trace the way to your home with a finger.",
+     "say": "Now find each food in the list. Where did people first grow it? Which surprised you?",
+     "kid": "Now read the list above, of where people first grew each food. Find each of your ten foods and write the region beside your guess. Count how many came from each region. If you have a map or a globe, put a finger on each region and trace a way from there to your home.",
      "ask": [
       {
        "q": "Which food surprised you most? Why did you think it was from here?",
@@ -2228,9 +2188,10 @@
        ]
       }
      ],
-     "parent": "If a food isn't in the table, leave it out or look it up together.",
+     "parent": "If a food isn't in the list, leave it out or look it up together.",
      "context": "In this step of Where Did My Dinner Come From? you look up the home region of each food and count the regions.",
-     "after": "Take idli and sambar. Rice, urad, tuvar, drumstick, turmeric and curry leaf are from Asia. Tamarind is from Africa, and onion from Central Asia. Coriander is from the lands round the Mediterranean Sea, and tomato and chilli are from the Americas. So that one plate has plants from four or five parts of the world."
+     "after": "Take idli and sambar. Rice, urad, tuvar, drumstick, turmeric and curry leaf are from Asia. Tamarind is from Africa, and onion from Central Asia. Coriander is from the lands round the Mediterranean Sea, and tomato and chilli are from the Americas. So that one plate has plants from four or five parts of the world.",
+     "know": "Where people first grew the foods of Indian kitchens. INDIA AND NEARBY SOUTH ASIA: black pepper, cardamom, turmeric, mango, jackfruit, brinjal, cucumber, drumstick, curry leaf, sesame, moong, urad, tuvar. SOUTHEAST ASIA AND NEW GUINEA: banana, sugarcane, ginger (probably). CHINA AND EAST ASIA: rice (also farmed very early in India), tea, soya bean, orange. CENTRAL ASIA: onion, garlic, carrot, apple. WEST ASIA AND THE LANDS ROUND THE MEDITERRANEAN SEA: wheat, chana, masoor, peas, coriander, cumin, methi, cabbage, cauliflower. AFRICA: ragi, jowar, bajra, tamarind, watermelon, coffee, cowpea. CENTRAL AND SOUTH AMERICA: chilli, tomato, potato, maize, groundnut, rajma, pumpkin, capsicum, papaya, guava, cashew, pineapple, tapioca, cocoa. Coconut is left out, because coconuts spread across the Indian and Pacific Oceans by floating as well as with people. For a few crops, such as ginger and bhindi, scientists are still not sure of the first home."
     },
     {
      "id": "s3",
@@ -2716,7 +2677,8 @@
      "say": "Put it on the floor and brush your sock past once. Did it catch? Change one thing and try again.",
      "kid": "Build your seed and put it on the floor. Wear the sock and brush past the seed once, without stepping on it. If it catches, walk 20 steps and see if it's still there. If it doesn't, change one thing and try again. A grown-up cuts the toothpicks or broom bristles, because the ends are sharp.",
      "parent": "Most first models bounce off. If they get stuck, ask whether a few big hooks or many small ones would catch more loops.",
-     "context": "In this step of the Hitch-hiker Challenge you build your model and test whether the model rides on a sock."
+     "context": "In this step of the Hitch-hiker Challenge you build your model and test whether the model rides on a sock.",
+     "adult": true
     },
     {
      "id": "s3",
@@ -3694,6 +3656,10 @@
   {
    "j": "Why did the winged seed never buy a ticket?",
    "a": "The wind was giving free rides."
+  },
+  {
+   "j": "What did the coconut say after a hundred days at sea?",
+   "a": "Any beach will do!"
   },
   {
    "j": "Why did the burr make such a good friend?",

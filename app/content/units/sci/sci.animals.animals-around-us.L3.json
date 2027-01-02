@@ -234,12 +234,12 @@
    "perspectives": [],
    "pics": [
     {
-     "at": 0,
+     "at": 1,
      "art": "A fruit bat resting in a tree by day while an eagle flies, and the bat flying at night while the eagle sleeps.",
      "caption": "By day the eagle hunts and the fruit bat stays in the tree. At night the eagle sleeps and the bat flies out to find fruit."
     },
     {
-     "at": 1,
+     "at": 2,
      "art": "A hot noon sun, a crow in the shade of a tree and a rat in a burrow under the ground.",
      "caption": "At noon the crow rests in the shade and the rat stays underground, where it is cooler."
     }
@@ -354,7 +354,7 @@
     {
      "at": 0,
      "art": "Photograph of a baya weaver at a half-made green grass nest.",
-     "caption": "A baya weaver at a nest of fresh green grass. The bird wove it strip by strip, using only the beak and the feet."
+     "caption": "A baya weaver at a nest of fresh green grass. The male weaves it strip by strip with his beak."
     },
     {
      "at": 2,
@@ -596,7 +596,7 @@
    "perspectives": [],
    "pics": [
     {
-     "at": 2,
+     "at": 3,
      "art": "Three boxes: “What I think” (claim), “What I saw” (evidence), “Why” (reasoning), with the ant example.",
      "caption": "The three things to say after any test, with the made-up ant numbers."
     }
@@ -1066,7 +1066,7 @@
       },
       "Street dog: a favourite corner, but no house they build.",
       {
-       "f": "Bar-headed goose: one summer home and one winter home.",
+       "f": "Bar-headed goose: no one home all year. A summer place and a winter place.",
        "img": {
         "src": "media/cards/animals-around-us-g1-2-03.jpg",
         "credit": "Aryan K, CC BY, via iNaturalist",
@@ -1814,7 +1814,7 @@
      "context": "You guess which of three places is the hottest and which is the coolest.",
      "adult": true,
      "parent": "If you have no thermometer, use the back of your hand. Touch the top of the sunny soil, then the soil at the bottom of the hole, and write hot, warm or cool in the table instead of numbers. Feel the sunny soil quickly first, because it can be too hot for a child's hand.",
-     "know": "A burrow is a hole or tunnel that an animal digs in the ground to live in. Rats, crabs and many insects stay in one during the hot part of the day."
+     "know": "A burrow is a hole or tunnel that an animal digs in the ground to live in."
     },
     {
      "id": "s2",
@@ -2353,8 +2353,8 @@
      "say": "What was the hardest part? Do you think you'd be faster if you did it ten times?",
      "kid": "What was the hardest part? If you built ten more nests, would the last one be better than the first? Why do you think so?",
      "context": "You talk about what was hard.",
-     "think": "Young weaver birds make messy nests at first and better ones later. What does that tell you?",
-     "parent": "A good answer is that birds get better with practice. Scientists have watched young weaver birds make messy nests at first and neater ones later. They are born knowing some of it, because even a bird who has never seen a nest tries to weave."
+     "parent": "A good answer is that birds get better with practice. Scientists have watched young weaver birds make messy nests at first and neater ones later. They are born knowing some of it, because even a bird who has never seen a nest tries to weave.",
+     "after": "Young weaver birds make messy nests at first and better ones later, when they have practised."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"Build a Nest with a Beak\": handful of broom sticks broken short, clothes peg or a pair of kitchen tongs, small bowl, marble. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly.",
@@ -4659,7 +4659,7 @@
      "Pigeon sleeping on a ledge"
     ],
     "Pigeon sleeping on a ledge",
-    "The others use a home to store food for later. The pigeon uses their place to rest."
+    "The others are storing food for later. The pigeon is resting."
    ]
   ]
  }

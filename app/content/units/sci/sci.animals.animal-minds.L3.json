@@ -9,7 +9,7 @@
  "intro": {
   "hook": "You may know the old story of the thirsty crow. There is a little water at the bottom of a pot, too low for the crow to reach, so the crow drops in pebbles one by one until the water comes up, and then drinks. Now suppose a real crow did that on your balcony, right in front of you. Crows can't tell us what they are thinking. So how could you find out whether the crow was really working the problem out? And how could you be sure you weren't fooling yourself?",
   "again": "Suppose a real crow drops pebbles into a pot until the water comes up. Crows can't tell us what they are thinking. So how could you find out whether the crow was really working the problem out, and how could you be sure you weren't fooling yourself?",
-  "answer": "Nobody can see a thought, not even a friend's, so we learn about a mind by setting a problem and watching what someone does. Scientists gave rooks, who are cousins of crows, a tube of water with a worm floating too low, and the rooks dropped in stones until they could eat the worm. The test has to be careful too, because a horse called Hans looked as if he did sums and was only reading people's faces. What an animal feels inside is much harder to test.",
+  "answer": "Nobody can see a thought, not even a friend's, so we set a problem and watch what someone does. Scientists gave rooks, who are cousins of crows, a tube of water with a worm floating too low, and the rooks dropped in stones until they could eat it. But the test must be careful, because the horse Hans seemed to do sums and was only reading people's faces. What an animal feels inside is much harder to test.",
   "text": "Scientists have tried the old story with real birds. In this lesson you'll do the same test with a glass and some stones, and then find out what else animals learn, remember and work out.",
   "art": "A black rook beside a tall clear tube of water, a stone in their beak, a worm floating near the top, and a small pile of pebbles beside the tube.",
   "hook_art": "Two drawings side by side: a crow beside a clay pot with the water too low to reach, then the same pot with pebbles at the bottom and the water near the top, the crow's beak in the water."
@@ -189,7 +189,8 @@
      "art": "A cat in a wooden box with a loop hanging inside. Arrow from the loop to the door latch. Beside it three bars getting shorter: first time, later, much later, marked 'time to get out'.",
      "caption": "Pull the loop and the door opens. The more often the cat had done it, the sooner they were out (a sketch, not real numbers)."
     }
-   ]
+   ],
+   "definition": "Learning is changing what you do because of what happened before."
   },
   {
    "status": "defined",
@@ -214,7 +215,8 @@
     }
    ],
    "art": "A baby turtle on sand with a line of little tracks behind, heading for the waves. No other turtle near.",
-   "context": "Some things animals do are learned, and some they are born ready to do."
+   "context": "Some things animals do are learned, and some they are born ready to do.",
+   "definition": "Instinct is something an animal is born ready to do, with nobody teaching them."
   },
   {
    "concept": "How do birds remember where the food is?",
@@ -243,7 +245,8 @@
      "art": "Two rows with a jay. Row 1, '4 hours later': an arrow to the worms. Row 2, '5 days later': the worms are spoiled, an arrow to the peanuts.",
      "caption": "Fresh worms first. When the worms have had time to go bad, the jay looks for the peanuts."
     }
-   ]
+   ],
+   "definition": "Memory is keeping what you learned, so you can use it later."
   },
   {
    "status": "defined",
@@ -266,7 +269,8 @@
     }
    ],
    "art": "A family of Asian elephants walking in a forest.",
-   "context": "Here are two more true examples of memory in animals."
+   "context": "Here are two more true examples of memory in animals.",
+   "definition": "Memory is keeping what you learned, so you can use it later."
   },
   {
    "concept": "Do animals really play?",
@@ -297,7 +301,8 @@
      "art": "Seen from above: a door, a straight path to a dish of food, and a side space with small coloured balls. A bee has left the path and is rolling a ball.",
      "caption": "The bee could go straight to the food, but stops to roll a ball."
     }
-   ]
+   ],
+   "definition": "Play is doing something again and again just for fun, when you are safe and relaxed."
   },
   {
    "concept": "Why do animals play?",
@@ -360,7 +365,8 @@
      "art": "Two tubes with a little bucket at the bottom. Left: a straight wire beside the handle. Right: the wire has a hook at the end and the hook holds the handle.",
      "caption": "A straight wire slides past the handle. A hook catches it."
     }
-   ]
+   ],
+   "definition": "A tool is an object that is not part of your body, which you use to help you do a job."
   },
   {
    "status": "defined",
@@ -383,7 +389,8 @@
     }
    ],
    "art": "A white bird with a yellow face, standing in a field.",
-   "context": "Here are more tool users, and one story that scientists aren't sure about."
+   "context": "Here are more tool users, and one story that scientists aren't sure about.",
+   "definition": "A tool is an object that is not part of your body, which you use to help you do a job."
   },
   {
    "status": "defined",
@@ -495,7 +502,8 @@
      "art": "A dog in front of two pictures: a smiling face and an angry face. The dog's nose touches the smiling one.",
      "caption": "This dog has learned to touch the happy face."
     }
-   ]
+   ],
+   "definition": "Dogs notice where people look and point, and they can learn to tell some of our feelings from our faces."
   },
   {
    "concept": "Were dogs born this way, or did they learn it?",
@@ -529,7 +537,7 @@
   {
    "concept": "What is a brain made of?",
    "status": "defined",
-   "description": "You see a ball coming and you put up your hands. Between your eyes and your hands something has to carry the message, and it does that through your brain. A brain is made of cells, as the rest of your body is, and the ones who carry messages are called neurons. You have about 86 billion of them in your head, which is ten times as many as there are people on the Earth.",
+   "description": "You see a ball coming and you put up your hands. Between your eyes and your hands something has to carry the message, and it does that through your brain. A brain is made of cells, as the rest of your body is, and the ones who carry messages are called neurons. You have about 86 billion of them in your head, which is ten times as many as there are people on the Earth. A bird's neurons are very small and packed close together. So a crow's brain, which is only about as big as a small walnut, holds very many of them, and a crow can be very clever.",
    "examples": [
     "Your brain uses about a fifth of all the energy your body uses when you rest, and keeps on using it while you sleep.",
     "Suzana Herculano-Houzel, a scientist from Brazil, worked out a new way to count the neurons in a brain. That is how we know it's about 86 billion."
@@ -566,7 +574,7 @@
    ],
    "perspectives": [],
    "concept": "Can a small brain be clever?",
-   "tier": "rec",
+   "tier": "opt",
    "description": "A crow's brain is about as big as a small walnut, and a crow makes hooks. An elephant's brain is more than three times as heavy as yours, but nobody has found that elephants are three times as clever as you. So how big a brain is can't be the whole story.",
    "more": [
     "In 2016 scientists counted the neurons in the brains of many birds. Birds have small neurons, packed very close together. So in the front part of the brain, which a crow uses for learning and choosing, there are about as many neurons as in some monkeys, whose brains are much bigger.",
@@ -581,7 +589,8 @@
     }
    ],
    "art": "Five brains as simple shapes in a row, drawn to the same scale: honeybee (a dot), crow (walnut size), dog (lemon size), human, elephant. The name under each.",
-   "context": "People call someone a 'bird brain' when they mean silly. This is about whether that makes sense."
+   "context": "People call someone a 'bird brain' when they mean silly. This is about whether that makes sense.",
+   "definition": "How clever a brain can be depends on how many neurons are in it and how they are joined, and not only on its size."
   },
   {
    "concept": "A mind with eight arms",
@@ -597,7 +606,7 @@
    "tier": "opt",
    "more": [
     "So each arm can feel, taste and grab things partly by itself, while the octopus is looking at something else. Your fingers can't taste what they touch, and your hand can't explore a cupboard without you paying attention to it.",
-    "Octopuses are not at all close to us in the family of living beings. The last ancestor that they and we share was a small animal like a worm, more than 500 million years ago, and probably with a very simple brain or none. So clever minds must have come about at least twice, once on our side of the family and once on theirs.",
+    "Octopuses are not at all close to us in the family of living beings. The last ancestor that they and we share (the last living being that both of us came from) was a small animal like a worm, more than 500 million years ago, and probably with a very simple brain or none. So clever minds must have come about at least twice, once on our side of the family and once on theirs.",
     "Peter Godfrey-Smith, who thinks about minds and goes diving with octopuses, wrote a book about them in 2016. Nobody knows what being an octopus feels like."
    ],
    "pics": [
@@ -643,7 +652,7 @@
    "context": "Scientists agree about some things here, and argue about others.",
    "tier": "req",
    "more": [
-    "So scientists look for what can be seen. Is the body reacting, with a fast heartbeat and the same chemicals in the brain as in a frightened person? Does the animal change what they do? Lynne Sneddon and her team put something that stings on the lips of trout, who are fish. The trout rubbed their lips on the gravel and stopped eating for a while. When they were also given a medicine against pain, they did this much less. That's hard to explain if it didn't hurt.",
+    "So scientists look for what can be seen. Is the body reacting, with a fast heartbeat and the same chemicals in the brain as in a frightened person? Does the animal change what they do? Lynne Sneddon and her team put something that stings on the lips of trout, who are fish. The trout rubbed their lips on the gravel and stopped eating for a while. When they were also given a medicine against pain, they rubbed their lips much less. That's hard to explain if it didn't hurt.",
     "In 2024 a large group of scientists put it into one short statement. There is strong evidence that other mammals (animals who drink their mother's milk when small, such as dogs, cows and elephants) and birds have feelings. For fish, frogs, octopuses, crabs and insects there is a real chance. And where there is a real chance, they said, we should think about it when we decide how to treat an animal.",
     "Other scientists warn us to be careful. We like to see our own feelings in animals, as people saw sums in Hans, and we can't measure yet what a feeling is like from inside. So here is what most scientists agree on: many animals learn, remember, play and solve problems. What they still argue about is which animals feel, and what it feels like to be them."
    ],
@@ -1103,7 +1112,7 @@
        "Tall tale"
       ],
       "a": 1,
-      "why": "It's a tall tale. Goldfish have learned to swim to a sound or a light to get food, and they still did it weeks or months later. Many of us have heard the three-second story so often that we believe it, but somebody had to test it to find out."
+      "why": "It's a tall tale. Goldfish have learned to swim to a sound or a light to get food, and they still did it weeks or months later. Many people have heard the three-second story so often that it sounds true, until somebody tests it."
      },
      "context": "A practice round, before you play for tokens."
     },
@@ -1221,14 +1230,14 @@
      "kid": "Play three rounds, and everyone shows one feeling in each. Round 1: with your face and your body. Round 2: only with your face, hands behind your back. Round 3: only with your body, so turn your back to the others. Write down how many feelings were guessed in each round.",
      "check": {
       "t": "mcq",
-      "q": "In which round do most families find it hardest to guess the feeling?",
+      "q": "In which round is it likely to be hardest to guess the feeling?",
       "options": [
        "Face and body together",
        "Body only, with the face turned away",
        "Face only"
       ],
       "a": 1,
-      "why": "A lot of what we show is in the eyes, the eyebrows and the mouth, and in round 3 nobody can see them. Round 1 is usually the easiest, because there you get the face and the body together. If it was different for you, look at which feelings you had: 'tired' is easy to show with the body."
+      "why": "A lot of what we show is in the eyes, the eyebrows and the mouth, and in round 3 nobody can see them. Round 1 is likely to be the easiest, because there you get the face and the body together. If it was different for you, look at which feelings you had: 'tired' is easy to show with the body."
      },
      "context": "This is the game itself, in three rounds.",
      "know": "Before you start, guess: in which round will it be hardest to find the feeling?"
@@ -1403,7 +1412,7 @@
      "do": "Drop in big stones one at a time and count, until the water reaches the upper line. Write down the number. Take the stones out, fill the glass to the lower line again, and do the same with small stones. Then do it with the thermocol, and stop after 20 pieces.",
      "say": "One at a time, and count out loud. Stop when the water is at the upper line. Now we empty the glass and start from the lower line again, so that it's fair.",
      "kid": "Drop in one big stone at a time, count, and stop when the water is at the upper line. Write the number down. Then take the stones out, fill the glass to the lower line again and do the same with the small stones, and after that with the thermocol. If the thermocol hasn't got there after 20 pieces, stop and write 'never'.",
-     "parent": "In a glass 6 to 7 cm across, lifting the water by 2 cm means pushing about 60 to 75 millilitres of it out of the way. A stone as big as a small walnut takes up about 10 millilitres, so you need about 5 to 8. A marble takes up about 2 millilitres, so you need about 30 to 40. Twenty bits of thermocol together push away less than half a millilitre.",
+     "parent": "In a glass 6 to 7 cm across, lifting the water by 2 cm means pushing about 60 to 75 millilitres of it out of the way. A stone as big as a small walnut takes up about 10 millilitres, so you need about 5 to 8. A marble takes up about 2 millilitres, so you need about 30 to 40. Twenty bits of thermocol together push away only about 1 millilitre.",
      "check": {
       "t": "mcq",
       "q": "In the thirsty crow test, why did the thermocol hardly raise the water?",
@@ -1443,7 +1452,7 @@
         "emoji": "⚪"
        },
        {
-        "label": "Thermocol (stopped at 20)",
+        "label": "Thermocol",
         "value": 20,
         "emoji": "⬜"
        }
@@ -1647,7 +1656,7 @@
    "context": "You hide a treat under one of two bowls, and see whether a dog goes to the bowl you point at. Scientists test dogs in just this way. You need a calm pet dog you know well and the dog's owner. If you don't have one near you, skip this test.",
    "question": "Does a dog find a hidden treat more often when a person points at it?",
    "predict": "There will be 10 tries where you point and 10 where you don't. In how many will the dog go to the right bowl each time? Why do you think so?",
-   "fair_test": "Change only one thing, and that's whether you point. Use the same two bowls in the same places, and the same treat. Rub the treat on both bowls, so that both smell of food.",
+   "fair_test": "Change only one thing, and that's whether you point. Use the same two bowls in the same places, and the same treat. Rub the treat on both bowls.",
    "results_table": [
     "Round",
     "Pointing or no pointing?",
@@ -2179,8 +2188,8 @@
      "id": "s1",
      "mins": 4,
      "do": "Put the four things in a row from the smallest to the biggest. Let your child guess which brain goes with which, and then tell them.",
-     "say": "One of these is about as big as a honeybee's brain, one a crow's, one a dog's and one is about as heavy as yours. Which is which?",
-     "kid": "Put the sesame seed, the walnut, the lemon and the cauliflower in a row, from the smallest to the biggest. Each is about as big as one of these brains: a honeybee's, a crow's, a dog's and yours. Which do you think is which? And who do you think is the cleverest of the four?",
+     "say": "One of these is about as big as a dog's brain, one a honeybee's, one a crow's and one is about as heavy as yours. Which is which?",
+     "kid": "Put the sesame seed, the walnut, the lemon and the cauliflower in a row, from the smallest to the biggest. Each is about as big as one of these brains: yours, a honeybee's, a dog's and a crow's. Which do you think is which? And who do you think is the cleverest of the four?",
      "parent": "These are rough sizes. Dogs differ a lot, and a lemon fits a medium-sized dog. A grown-up's brain weighs about 1.3 kg, and your child's is already nearly as heavy.",
      "context": "First you put the four brains in a row.",
      "after": "The honeybee's brain is even a bit smaller than the sesame seed. The crow's is about as big as a small walnut and the dog's about as big as a lemon. Yours weighs about as much as a medium cauliflower."
@@ -2466,7 +2475,7 @@
        "Crows like yellow caps"
       ],
       "a": 0,
-      "why": "The food came at the same place and time every day, so the crows could learn it and be ready. They might have been very hungry on one day, but hardly a bit more on each day of the week. And about the cap we can't say anything yet, because it never changed."
+      "why": "The food came at the same place and time every day, so the crows could learn it and be ready. Crows can be very hungry on one day, but they aren't likely to get a little hungrier every single day for a week. And about the cap we can't say anything yet, because it never changed."
      },
      "context": "Day 7.",
      "parent": "Real lines are seldom smooth. Rain, a cat or a wedding next door can spoil one day, so look at the whole week."
@@ -3171,7 +3180,7 @@
     },
     {
      "t": "mcq",
-     "p": "The last ancestor we share with octopuses lived more than 500 million years ago, and was a small animal like a worm. What does that tell us about clever minds?",
+     "p": "The last ancestor we share with octopuses (the last living being that both of us came from) lived more than 500 million years ago, and was a small animal like a worm. What does that tell us about clever minds?",
      "opts": [
       "Octopuses are close cousins of ours",
       "Clever minds have probably come about more than once",
@@ -3372,11 +3381,11 @@
   },
   {
    "t": "mcq",
-   "p": "Which of these is play?",
+   "p": "Who is playing here?",
    "opts": [
-    "A hen laying an egg",
-    "A cow eating grass",
-    "Bumblebees rolling little balls, though they get nothing for it"
+    "A hen who lays an egg",
+    "A cow who eats grass",
+    "Bumblebees who roll little balls and get nothing for it"
    ],
    "a": 2,
    "why": "Play is done just for fun. The cow needs the grass, and the hen's egg isn't a game either, but the bees could have gone straight to their food and rolled balls all the same.",
@@ -3664,7 +3673,7 @@
       "emoji": "⚪"
      },
      {
-      "label": "Thermocol (stopped at 20)",
+      "label": "Thermocol",
       "value": 20,
       "emoji": "⬜"
      }

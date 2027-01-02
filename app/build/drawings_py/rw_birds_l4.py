@@ -337,6 +337,17 @@ put('ws.ws-stretch.14', b)
 b = bg(WHITE) + path('M0,230 q50,-24 100,0 t100,0 t100,0 t100,0 t100,0 t100,0 t100,0 t100,0', 'none', 6, '#4aa3df') + rect(-10, 520, 820, 90, MUD, 0) + g(circ(0, 0, 62, '#a98f63') + path('M0,0 m-8,0 a8,8 0 1 1 16,4 a22,22 0 1 1 -38,-14 a38,38 0 1 1 62,40', 'none', 5) + path('M-40,48 C-90,50 -110,64 -130,66 L40,66 Z', '#d9c39a') + thin(-118, 62, -134, 36, INK, 4), 560, 454)
 put('ws.ws-challenge.14', b + big(690, 200, 'water', 30, '#2f7fb0') + big(560, 570, 'water snail', 30, WHITE) + big(240, 80, 'draw the beak here', 30, GREY))
 
+# a duck's foot from the front, skin stretched between three long toes
+def toe(d): return path(d, 'none', 44, INK) + path(d, 'none', 36, '#ee8a1d')
+T3 = ('M400,215 C340,270 250,350 190,452', 'M400,215 C404,300 404,390 400,500', 'M400,215 C460,270 550,350 610,452')
+b = bg('#cfe8f5') + path('M420,215 C480,205 520,222 528,250', 'none', 34, INK) + path('M420,215 C480,205 520,222 528,250', 'none', 26, '#ee8a1d')
+b += path('M400,190 C330,250 240,340 180,462 Q300,420 400,512 Q500,420 620,462 C560,340 470,250 400,190Z', '#fbc274', 6)
+b += ''.join(path(d, 'none', 3, '#d98a35') for d in ('M330,300 Q340,370 322,430', 'M280,350 Q285,400 268,440', 'M470,300 Q460,370 478,430', 'M520,350 Q515,400 532,440'))
+b += ''.join(toe(d) for d in T3) + path('M400,40 L400,225', 'none', 54, INK) + path('M400,36 L400,225', 'none', 46, '#ee8a1d') + circ(400, 222, 34, '#ee8a1d')
+b += ''.join(path(d, 'none', 4, '#a85208') for d in ('M384,80 L416,80', 'M383,115 L417,115', 'M384,150 L416,150', 'M300,300 L324,322', 'M238,372 L264,392', 'M386,310 L420,310', 'M385,400 L418,400', 'M500,300 L476,322', 'M562,372 L536,392'))
+b += poly([(174, 440), (206, 462), (168, 492)], KER) + poly([(382, 500), (418, 500), (400, 540)], KER) + poly([(626, 440), (594, 462), (632, 492)], KER)
+b += thin(170, 260, 318, 388, INK, 4) + dot(318, 388, 7) + big(150, 215, 'skin between', 30) + big(150, 250, 'the toes', 30) + thin(660, 320, 590, 400, INK, 4) + dot(590, 400, 7) + big(690, 308, 'toe', 30) + big(640, 110, "a duck's foot", 32)
+put('term.3', b + big(400, 585, 'webbed: joined by skin', 28))
 os.makedirs(sys.argv[1], exist_ok=True)
 for k, v in out.items():
     p = os.path.join(sys.argv[1], k + '.svg')

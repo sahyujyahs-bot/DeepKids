@@ -30,7 +30,7 @@ def camel(hump='firm', cut=False, allfat=False, splay=0):
     if cut: b += path('M-42,-72 C-46,-140 36,-140 40,-70Z', FAT)
     for x, k in ((-92, -1), (58, 1)): b += tube(f'M{x},24 L{x + k * splay},154', 20, TAN) + el(x + k * splay + 4, 163, 24, 10, DARK)
     b += path('M164,-92 C160,-130 186,-140 206,-128 L236,-114 C246,-104 240,-94 226,-94 L192,-88 C178,-84 168,-84 164,-92Z', TAN) + el(170, -138, 7, 14, TAN, -20)
-    return b + dot(196, -116, 5) + thin(190, -124, 204, -126, INK, 4) + thin(226, -102, 238, -104, INK, 3)
+    return b + dot(196, -116, 5) + thin(226, -102, 238, -104, INK, 3)
 
 
 def pecker():  # the trunk's surface is at x = 0, she clings to it from the right
@@ -75,7 +75,7 @@ def places():
 
 def six():
     b = ''
-    for k, t in enumerate(('food', 'water', 'oxygen', 'getting around', 'warm or cool enough', 'staying safe')):
+    for k, t in enumerate(('food', 'water', 'oxygen', 'getting around', 'warm or cool', 'staying safe')):
         x, y = 20 + k % 3 * 258, 22 + k // 3 * 284; cx, cy = x + 122, y + 110; b += rect(x, y, 244, 268, '#fff', 14) + big(cx, y + 240, t, 25)
         if k == 0: b += el(cx, cy + 30, 80, 26, '#c9d3de') + el(cx, cy + 16, 58, 24, '#e9c27c') + ''.join(dot(cx + p, cy + 14 + q, 6, '#b5793a') for p, q in ((-26, 0), (4, -8), (28, 4), (-4, 10)))
         if k == 1: b += drop(cx, cy + 4, 3)
@@ -90,9 +90,9 @@ def humpcut():
     b = under(520, SAND) + g(camel(cut=True), 330, 300, 1.35)
     b += ''.join(el(330 + x * 1.35, 300 - 60 * 1.35, 13, 11, '#fff') for x in range(-84, 92, 20))
     return b + big(330, 168, 'fat', 34) + big(560, 92, 'backbone', 30, a='start') + thin(590, 104, 452, 212) + big(40, 92, 'the hump, cut open', 28, a='start') + thin(180, 104, 284, 150)
-def humps(): return under(430, SAND) + g(camel('firm'), 190, 268, 1) + g(camel('flop'), 575, 268, 1) + thin(392, 60, 392, 420, '#b9a77c', 4) + rows(190, 500, ('plenty to eat:', 'a tall, firm hump')) + rows(585, 500, ('too little for weeks:', 'small, and flopped over'))
+def humps(): return under(430, SAND) + g(camel('firm'), 170, 290, .86) + g(camel('flop'), 560, 290, .86) + thin(402, 90, 402, 420, '#b9a77c', 4) + rows(190, 500, ('plenty to eat:', 'a tall, firm hump')) + rows(585, 500, ('too little for weeks:', 'small, and flopped over'))
 def fats():
-    b = under(470, SAND) + g(camel('none', allfat=True), 190, 300, .98) + g(camel(cut=True), 585, 300, .98)
+    b = under(470, SAND) + g(camel('none', allfat=True), 180, 322, .84) + g(camel(cut=True), 575, 322, .84)
     b += ''.join(arr(*p, w=4) for p in ((120, 372, 112, 396), (186, 376, 186, 400), (250, 372, 258, 396)))
     b += ''.join(arr(*p, w=11) for p in ((500, 340, 462, 400), (560, 340, 548, 414), (610, 340, 618, 414), (480, 280, 420, 262), (676, 262, 722, 226)))
     return b + rows(190, 516, ('fat all around:', 'the heat stays in'), 27) + rows(590, 516, ('fat in one lump:', 'the heat can get out'), 27) + rect(300, 36, 30, 26, FAT, 4) + big(340, 58, 'fat', 26, a='start') + arr(420, 49, 470, 49) + big(482, 58, "her body's heat", 26, a='start')
@@ -102,13 +102,13 @@ def temp():
     for t in (34, 37, 41): b += thin(112, Y(t), 768, Y(t), '#c9cbd6', 2) + big(98, Y(t) + 9, f'{t}°', 26, a='end')
     b += path(f'M140,{Y(34)} C260,{Y(35)} 330,{Y(41)} 440,{Y(41)} C540,{Y(41)} 600,{Y(34.6)} 740,{Y(34)}', w=9, col='#d9742b') + dashed([(116, Y(37)), (764, Y(37))], BLUE, 6)
     b += circ(140, Y(34), 10, '#d9742b') + circ(440, Y(41), 10, '#d9742b')
-    return b + big(300, 120, 'a thirsty camel', 28, '#b3561a') + big(250, Y(37) - 14, 'you', 28, BLUE) + big(606, 440, 'night', 27) + ''.join(big(x, 506, s, 25) for x, s in ((150, 'morning'), (290, 'noon'), (445, 'evening'), (730, 'morning'))) + big(440, 566, "the body's temperature, in degrees Celsius", 26)
+    return b + big(226, 108, 'a thirsty camel', 28, '#b3561a') + big(250, Y(37) - 14, 'you', 28, BLUE) + big(606, 440, 'night', 27) + ''.join(big(x, 506, s, 25) for x, s in ((150, 'morning'), (290, 'noon'), (445, 'evening'), (730, 'morning'))) + big(440, 566, "the body's temperature, in degrees Celsius", 26)
 def nose():
-    b = path('M70,560 C60,330 120,140 300,110 C420,92 560,170 680,250 C730,290 720,350 660,360 C560,372 470,380 400,430 C360,460 350,520 350,560Z', TAN) + el(210, 110, 26, 56, TAN, -24) + circ(330, 200, 22, '#fff') + dot(334, 202, 12) + thin(300, 176, 362, 176, INK, 6)
+    b = path('M70,560 C60,330 120,140 300,110 C420,92 560,170 680,250 C730,290 720,350 660,360 C560,372 470,380 400,430 C360,460 350,520 350,560Z', TAN) + el(210, 110, 26, 56, TAN, -24) + circ(330, 200, 22, '#fff') + dot(334, 202, 12)
     b += path('M330,440 C340,330 430,290 520,270 L690,292 L690,318 C600,330 540,330 480,344 C430,360 390,390 384,452Z', '#fde5dc')
     b += ''.join(path(f'M{440 + k * 52},{322 - k * 7} q12,-20 24,-4 q12,18 26,-4', w=6, col='#c9685c') for k in range(4))
     b += ''.join(dot(x, y, 7, BLUE) for x, y in ((448, 298), (476, 326), (500, 286), (528, 316), (552, 276), (580, 308), (606, 282), (632, 304)))
-    b += arr(360, 520, 366, 440, '#7a7f92') + arr(700, 306, 772, 306, '#7a7f92') + rows(560, 470, ('the breath comes up', 'from her lungs'), 25, a='middle') + thin(440, 474, 378, 490)
+    b += arr(360, 520, 366, 440, '#7a7f92') + arr(700, 306, 772, 306, '#7a7f92') + rows(600, 476, ('the breath comes up', 'from her lungs'), 25, a='middle') + thin(462, 484, 378, 490)
     return b + rows(600, 62, ('drops of water stay on', 'the cool, folded walls'), 25) + thin(590, 104, 556, 262) + rows(690, 400, ('drier air', 'goes out'), 25)
 def bottles():
     b = ''
@@ -124,9 +124,9 @@ def feet():
     return b + big(200, 90, 'narrow foot', 30) + big(630, 90, 'wide foot', 30) + rows(630, 450, ('each patch of sand', 'gets a small push')) + rows(330, 500, ('one patch', 'gets it all'), a='middle')
 def clay():
     b = under(380, '#a8714c') + ''.join(path(f'M{x},{y} q40,-12 80,0', w=5, col='#e6c6ad') for x, y in ((30, 410), (300, 450), (620, 412), (120, 500), (500, 520)))
-    b += tube('M170,110 L150,290', 54, TAN) + path('M84,372 C80,310 110,280 160,280 C220,280 262,320 262,372Z', DARK) + el(246, 358, 14, 10, '#6c4a26')
+    b += tube('M170,140 L150,290', 54, TAN) + path('M84,372 C80,310 110,280 160,280 C220,280 262,320 262,372Z', DARK) + el(246, 358, 14, 10, '#6c4a26')
     b += ''.join(thin(40 - k * 8, 330 + k * 16, 76, 330 + k * 16, '#fff', 6) for k in range(3)) + arr(280, 340, 370, 340, w=10)
-    b += tube('M600,110 L604,290', 30, '#8a7f78') + path('M566,290 L644,290 L664,404 L608,392 L552,404Z', '#3a3540') + thin(608, 300, 608, 390, '#8d8794', 5)
+    b += tube('M600,130 L604,290', 30, '#8a7f78') + path('M566,290 L644,290 L664,404 L608,392 L552,404Z', '#3a3540') + thin(608, 300, 608, 390, '#8d8794', 5)
     return b + rows(180, 48, ("a camel's soft pad", 'slides'), 28) + rows(610, 48, ("a goat's hard hoof", 'digs in its edge'), 28) + big(400, 570, 'wet clay', 30, '#fff')
 def squares():
     b = rect(110, 260, 110, 110, TAN, 2) + ''.join(rect(460 + i * 110, 205 + j * 110, 110, 110, TAN, 2) for i in (0, 1) for j in (0, 1))
@@ -134,8 +134,8 @@ def squares():
     return b + big(165, 412, '1 cm', 28) + big(570, 466, '2 cm', 28) + big(66, 324, '1 cm', 26) + big(720, 324, '2 cm', 26) + rows(165, 500, ('1 patch', 'takes the whole push'), 28) + rows(570, 520, ('4 patches,', 'a quarter of the push for each'), 26) + big(570, 150, 'the same weight', 28) + big(165, 74, 'the weight', 28)
 def bark(x, w): return rect(x, -10, w, 620, WOOD, 0) + ''.join(thin(x + 24 + j * 40, 20 + (j * 97) % 90, x + 24 + j * 40, 560 - (j * 61) % 120, '#6f4728', 4) for j in range(int(w / 42)))
 def clings():
-    b = bg('#e3f0d8') + bark(60, 220) + g(pecker(), 280, 300, 1.7)
-    b += big(560, 74, 'straight, hard beak', 28) + thin(430, 82, 276, 112) + big(614, 232, 'two toes up', 28) + thin(528, 222, 290, 240) + big(620, 400, 'two toes down', 28) + thin(526, 392, 288, 414)
+    b = bg('#e3f0d8') + bark(60, 220) + g(pecker(), 280, 320, 1.6)
+    b += rows(150, 50, ('straight,', 'hard beak'), 28, '#fff') + thin(206, 92, 262, 140, '#fff') + big(614, 232, 'two toes up', 28) + thin(528, 222, 290, 262) + big(620, 400, 'two toes down', 28) + thin(516, 392, 290, 436)
     return b + rows(600, 520, ('stiff tail, pressed', 'on the trunk'), 28) + thin(470, 520, 318, 570)
 def tunnel():
     b = bg('#e3f0d8') + rect(-10, -10, 400, 620, '#d6ab78', 0) + rect(330, -10, 60, 250, WOOD, 0) + rect(330, 300, 60, 320, WOOD, 0) + path('M394,244 L330,256 C250,262 160,240 96,290 C74,316 104,340 130,318 C190,280 260,290 330,286 L394,296Z', '#5b3a22', 0)
@@ -148,7 +148,7 @@ def skull():
     b = poly([(540, 262), (760, 312), (546, 322)], '#8c90a0') + poly([(530, 334), (742, 322), (540, 362)], '#8c90a0') + b + circ(470, 264, 44, '#4a4358')
     b += path('M782,318 L560,328 C480,350 420,440 320,422 C220,400 200,280 250,200 C310,120 430,106 510,160 C550,188 570,220 580,258', w=10, col=RED)
     b += el(588, 274, 10, 6, INK)
-    return b + rows(680, 420, ('the tip of', 'the tongue'), 27) + thin(700, 394, 774, 332) + big(660, 196, 'nostril', 27) + thin(640, 206, 594, 264) + big(140, 210, 'around the back', 27) + big(400, 82, 'over the top', 27) + big(330, 486, 'under the jaw', 27) + big(400, 560, 'red: the tongue and its long bones', 28, RED)
+    return b + rows(680, 420, ('the tip of', 'the tongue'), 27) + thin(700, 394, 774, 332) + big(660, 196, 'nostril', 27) + thin(640, 206, 594, 264) + rows(120, 210, ('around', 'the back'), 27) + big(400, 82, 'over the top', 27) + big(330, 486, 'under the jaw', 27) + big(400, 560, 'red: the tongue and its long bones', 28, RED)
 def heads():
     b = ''
     for k, t in enumerate((('a cushion', 'soaks it up'), ('a stiff hammer', 'hits hard'), ('a small, light brain', 'is pushed less'))):
@@ -177,7 +177,7 @@ def breathe():
     return b + big(300, 420, 'gills', 27) + thin(292, 394, 282, 290) + big(300, 70, 'the mantle', 27) + thin(290, 82, 280, 134) + big(660, 54, 'it squeezes', 27) + rows(200, 530, ('1. The mantle gets wide.',), 27) + rows(600, 530, ('2. The mantle squeezes.',), 27)
 def jet():
     b = bg('#4f9ac4') + g(octo(), 420, 270, 1.25) + ''.join(el(440 - j * 34, 362 + j * 22, 26 + j * 5, 11, '#dff3fc', -32) for j in range(5)) + arr(400, 430, 190, 560, '#fff', 12)
-    return b + arr(700, 220, 785, 200, '#ffd84a', 14) + big(690, 110, 'she goes this way', 28, '#fff') + big(460, 540, 'the jet of water goes this way', 28, '#fff') + big(640, 400, 'funnel', 28, '#fff') + thin(584, 392, 514, 340, '#fff', 4) + big(620, 260, 'mantle', 28)
+    return b + arr(700, 220, 785, 200, '#ffd84a', 14) + big(630, 110, 'she goes this way', 28, '#fff') + big(560, 572, 'the jet of water goes this way', 28, '#fff') + big(640, 400, 'funnel', 28, '#fff') + thin(584, 392, 514, 340, '#fff', 4) + big(620, 260, 'mantle', 28)
 def hearts():
     H = lambda x, y, s: g(path('M0,30 C-50,-4 -30,-40 0,-18 C30,-40 50,-4 0,30Z', '#4a7fc0'), x, y, s)
     b = rect(290, 480, 220, 84, '#f6c9ae', 30) + big(400, 532, 'her body', 29)
@@ -186,7 +186,7 @@ def hearts():
         b += path(f'M{X(112)},522 C{X(250)},510 {X(280)},460 {X(280)},420', w=9, col='#8fa6c8') + H(X(280), 380, 1.5) + arr(X(280), 330, X(280), 262, '#8fa6c8', 9)
         b += ''.join(path(f'M{X(240)},{160 + j * 20} q{sx * 40},-14 {sx * 80},0', w=7, col='#c0507a') for j in range(5)) + arr(X(230), 190, X(72), 196, BLUE, 9)
     b += H(400, 196, 2.4) + arr(400, 282, 400, 470, BLUE, 11)
-    return b + big(400, 92, 'the bigger heart', 28) + big(120, 120, 'a gill', 27) + big(680, 120, 'a gill', 27) + big(120, 462, 'a small heart', 25) + big(684, 462, 'a small heart', 25) + big(470, 400, 'with oxygen', 25, BLUE, 'start')
+    return b + big(400, 92, 'the bigger heart', 28) + big(120, 120, 'a gill', 27) + big(680, 120, 'a gill', 27) + big(174, 388, 'a small heart', 25, a='start') + big(626, 388, 'a small heart', 25, a='end') + big(418, 446, 'with oxygen', 25, BLUE, 'start')
 def nerves():
     b = bg('#d5ebf5')
     for k in range(8):
@@ -219,7 +219,7 @@ def teeth():
         y = 24 + k * 192; b += rect(20, y, 760, 176, '#fff', 14) + big(50, y + 76, n, 32, a='start') + big(50, y + 116, f, 25, TEAL, 'start') + f'<rect x="330" y="{y + 20}" width="420" height="46" rx="10" fill="#f0a3a3" stroke="{INK}" stroke-width="4"/>'
         T = y + 60
         if k == 0: b += ''.join(path(f'M{400 + j * 56},{T} l0,42 q13,16 26,0 q13,16 26,0 l0,-42Z', '#fff') for j in range(6)) + big(570, y + 156, 'wide and flat: for grinding', 25)
-        if k == 1: b += ''.join(poly([(346 + j * 13, T), (359 + j * 13, T), (352 + j * 13, T + 16)], '#fff') for j in range(4)) + path(f'M416,{T} C414,{T + 30} 424,{T + 52} 434,{T + 66} C446,{T + 44} 452,{T + 24} 450,{T}Z', '#fff') + ''.join(path(f'M{500 + j * 76},{T} l0,18 l20,22 l16,-14 l18,16 l16,-20 l0,-22Z', '#fff') for j in range(3)) + big(590, y + 156, 'pointed, and sharp like blades', 25)
+        if k == 1: b += ''.join(poly([(346 + j * 13, T), (359 + j * 13, T), (352 + j * 13, T + 16)], '#fff') for j in range(4)) + path(f'M416,{T} C414,{T + 30} 424,{T + 52} 434,{T + 66} C446,{T + 44} 452,{T + 24} 450,{T}Z', '#fff') + ''.join(path(f'M{500 + j * 76},{T} l0,18 l20,22 l16,-14 l18,16 l16,-20 l0,-22Z', '#fff') for j in range(3)) + big(560, y + 156, 'pointed, and sharp like blades', 25)
         if k == 2: b += ''.join(rect(346 + j * 34, T, 31, 38, '#fff', 5) for j in range(2)) + poly([(418, T), (450, T), (444, T + 30), (434, T + 42), (424, T + 30)], '#fff') + ''.join(path(f'M{462 + j * 56},{T} l0,28 q12,14 25,2 q13,12 26,-2 l0,-28Z', '#fff') for j in range(5)) + big(550, y + 156, 'thin, pointed and wide ones', 25)
     return b
 def eyes():
@@ -236,7 +236,7 @@ def eyes():
 def wings():
     B = lambda p, w=11: path(p, w=w + 6, col=INK) + path(p, w=w, col='#fff')
     b = thin(400, 30, 400, 570, '#d8cba6', 4) + big(200, 62, "a bird's wing", 31) + big(600, 62, "a bat's wing", 31)
-    for j in range(9): b += el(round(110 + j * 31), round(330 - (8 - j) * 3 + j * 4), 20, 120 - abs(j - 7) * 5, '#9db7cf', -4 - j * 5)
+    for j in range(9): b += el(round(100 + j * 26), round(330 - (8 - j) * 3 + j * 4), 20, 120 - abs(j - 7) * 5, '#9db7cf', -4 - j * 5)
     b += path('M40,250 C90,180 260,150 360,220 C340,262 160,262 60,290Z', '#6f93b5') + B('M56,262 L140,206 L250,236 L340,216') + circ(140, 206, 8, '#fff') + circ(250, 236, 8, '#fff')
     b += path('M430,270 L510,196 L620,230 C660,160 720,150 784,190 C770,290 772,360 760,440 C730,400 700,400 680,470 C650,410 610,420 590,480 C560,420 500,420 440,440Z', '#c9a48e')
     b += B('M436,268 L512,200 L618,232') + ''.join(B(p, 6) for p in ('M618,232 C670,180 720,164 776,192', 'M618,232 C690,240 740,330 758,430', 'M618,232 C660,290 680,380 680,458', 'M618,232 C620,310 600,400 592,466')) + B('M618,232 L612,196', 6) + circ(512, 200, 8, '#fff') + circ(618, 232, 8, '#fff')
@@ -282,6 +282,10 @@ SPOON = rect(-80, -6, 110, 12, '#c4ccd6', 5) + el(54, 0, 32, 20, '#c4ccd6')
 CLIP = path('M-80,0 L60,0 q16,-2 10,-16', w=6, col='#7a7f92'); STICK = rect(-80, -8, 150, 16, '#e0b878', 8) + rect(30, -12, 44, 24, '#dff1fb', 4)
 TIMER = clock(0, 0, 46, .16)
 TOOLS = ((('fork',), FORK), (('pencil',), PENCIL), (('spoon',), SPOON), (('bent paper clip',), CLIP), (('stick with tape,', 'sticky side out'), STICK))
+def watchtable():  # the notebook table for twelve minutes at the window, still empty
+    b = bg(TAN) + rect(40, 30, 720, 540, PAPER, 10) + rect(40, 30, 46, 540, WOOD, 8) + big(425, 90, 'my notebook', 32)
+    for k, l in enumerate((('how she', 'moves'), ('how she', 'eats'), ('when she', 'rests'))): b += rect(110 + k * 210, 120, 210, 96, '#f2d77a', 2) + rows(215 + k * 210, 160, l, 28) + rect(110 + k * 210, 216, 210, 250, '#fff', 2)
+    return b + g(PENCIL, 620, 520, 1.1)
 
 def needs(k):
     if k == 'e1': return need(((('3 plastic cups', 'of water, to freeze'), g(CUP, -66, 0, .8) + g(CUP, 0, 0, .8) + g(CUP, 66, 0, .8)), (('3 steel katoris',), g(BOWL, -52, -24, .8) + g(BOWL, 52, -24, .8) + g(BOWL, 0, 26, .8)), (('2 cloths of', 'the same size'), g(CLOTH, -40, -14) + g(CLOTH, 40, 14)), (('a tall, narrow glass',), rect(-26, -66, 52, 130, '#e8f5fb', 6)), (('a ruler',), RULER), (('a timer, a pencil', 'and your table'), g(TIMER, -60, 0, .9) + g(PENCIL, 50, 0, .7) + rect(18, 20, 66, 40, '#fff', 3))))
@@ -291,7 +295,7 @@ def needs(k):
 def grid(heads, left, x0=230):
     n = len(heads); w = (784 - x0) / n; rh = min(110, 440 / len(left)); b = rect(16, 30, 768, 92 + rh * len(left), PAPER, 10) + thin(18, 122, 782, 122)
     b += ''.join(rows(x0 + w * (i + .5), 84 - (len(h) - 1) * 15, h, 24, TEAL, gap=30) + thin(x0 + w * i, 32, x0 + w * i, 120 + rh * len(left)) for i, h in enumerate(heads))
-    return b + ''.join(big(36, 122 + rh * (k + .5) + 9, l, 27, a='start') + (thin(18, 122 + rh * (k + 1), 782, 122 + rh * (k + 1), '#b9b3a4', 2) if k < len(left) - 1 else '') for k, l in enumerate(left)) + g(PENCIL, 690, 575, .9)
+    return b + ''.join(big(36, 122 + rh * (k + .5) + 9, l, 27, a='start') + (thin(18, 122 + rh * (k + 1), 782, 122 + rh * (k + 1), '#b9b3a4', 2) if k < len(left) - 1 else '') for k, l in enumerate(left)) + (g(PENCIL, 690, 540, .9) if len(left) < 4 else '')
 def measure():
     b = thin(400, 20, 400, 580, '#d8cba6', 4) + rect(20, 400, 360, 90, '#e9cf9a', 8) + rect(420, 300, 360, 190, '#e9cf9a', 8)
     b += rect(168, 384, 64, 22, '#3f6fb0', 4) + tumbler(200, 384, 1.3) + hand(252, 290, .9)
@@ -309,9 +313,9 @@ def shawl():
 def try_tool():
     b = rect(40, 250, 720, 190, '#d9b06a', 12) + rect(150, 300, 420, 84, '#fdfaf0', 40) + f'<rect x="200" y="294" width="34" height="96" fill="#cfe8f5" opacity=".8" stroke="{INK}" stroke-width="3"/><rect x="440" y="294" width="34" height="96" fill="#cfe8f5" opacity=".8" stroke="{INK}" stroke-width="3"/>'
     b += ''.join(el(x, y, 15, 10, '#6b3a2a', 15) for x, y in ((178, 330), (186, 358), (208, 342), (214, 318), (222, 364))) + rect(360, 332, 330, 20, '#f2b632', 2) + poly([(360, 332), (318, 342), (360, 352)], '#f3d9b0') + poly([(332, 338), (318, 342), (332, 346)], INK) + hand(650, 342, 1.1)
-    return b + g(TIMER, 400, 130, 1.8) + big(400, 36, '1 minute', 30) + big(190, 500, 'closed end', 27) + big(520, 500, 'open end', 27) + big(400, 560, 'here the tube is drawn as if you could see through it', 24)
+    return b + g(TIMER, 400, 146, 1.7) + big(400, 36, '1 minute', 30) + big(190, 500, 'closed end', 27) + big(520, 500, 'open end', 27) + big(400, 560, 'here the tube is drawn as if you could see through it', 24)
 def pile():
-    b = under(330, '#e0c48e') + ''.join(rect(170 - j * 5, 250 - j * 5, 220, 250, '#fff', 12) for j in range(6)) + big(255, 282, 'Camel', 30) + g(camel(), 250, 370, .55)
+    b = under(330, '#e0c48e') + ''.join(rect(170 - j * 5, 250 - j * 5, 220, 250, '#fff', 12) for j in range(6)) + big(255, 282, 'Camel', 30) + g(camel(), 246, 376, .46)
     return b + rows(255, 92, ('24 cards in one pile,', 'the animal side up'), 28) + rect(500, 250, 230, 250, PAPER, 6) + big(615, 296, 'points', 29, TEAL) + ''.join(thin(524, 340 + j * 44, 706, 340 + j * 44, '#b9b3a4', 3) for j in range(4)) + g(PENCIL, 640, 540)
 def turned():
     b = under(470, '#e0c48e') + rect(50, 60, 400, 380, '#fff', 14) + big(250, 108, 'the back of the card', 28, TEAL) + thin(70, 130, 430, 130) + big(74, 180, 'Problem:', 28, a='start') + ''.join(thin(74, y, 420, y, '#b9b3a4', 5) for y in (214, 246, 346, 378)) + big(74, 310, 'Price:', 28, a='start')
@@ -326,18 +330,18 @@ def hook():
     b = '<g transform="translate(400 0)">' + f'<rect width="400" height="600" fill="#c3d3dc"/><rect x="0" y="400" width="410" height="210" fill="#a8714c" stroke="{INK}" stroke-width="4"/>' + ''.join(path(f'M{x},{y} q40,-12 80,0', w=5, col='#e6c6ad') for x, y in ((30, 440), (260, 470), (90, 480))) + g(camel(splay=44), 180, 268, .8) + ''.join(thin(x, y, x - 8, y + 24, '#6e93ab', 4) for x, y in ((50, 60), (130, 30), (210, 70), (300, 40), (360, 110))) + '</g>'
     return a + b + thin(400, 0, 400, 600, INK, 5) + big(200, 540, 'on dry, soft sand', 31) + big(600, 540, 'on wet clay', 31, '#fff')
 def summary():
-    b = bg('#bfe0ee') + path('M-10,380 C100,290 240,330 330,400 L330,620 L-10,620Z', SAND) + g(camel(), 130, 322, .72) + rect(330, -10, 90, 620, WOOD, 0) + g(pecker(), 420, 270, 1) + rect(560, 220, 250, 400, '#3d86b0', 0) + g(octo(), 690, 420, .6)
+    b = bg('#bfe0ee') + path('M-10,380 C100,290 240,330 330,400 L330,620 L-10,620Z', SAND) + g(camel(), 130, 322, .72) + rect(330, -10, 90, 620, WOOD, 0) + g(pecker(), 420, 270, 1) + rect(560, 220, 250, 400, '#3d86b0', 0) + g(octo(), 672, 420, .5)
     return b + path('M560,620 L560,540 C620,500 720,560 810,520 L810,620Z', '#c97f8e')
 def jeep():
     b = bg('#cfe8f5') + path('M-10,440 C200,380 500,360 810,270 L810,620 L-10,620Z', SAND)
     J = circ(-120, 62, 46, '#3a3540') + circ(-120, 62, 18, '#9aa3b4') + circ(120, 62, 46, '#3a3540') + circ(120, 62, 18, '#9aa3b4') + path('M-190,50 L-190,-20 L-120,-24 L-100,-100 L50,-100 L70,-24 L170,-10 L186,50Z', '#5d7a4c') + rect(-84, -84, 56, 52, '#dff1fb', 4) + rect(-16, -84, 56, 52, '#dff1fb', 4)
-    b += g(J, 420, 340, 1.15, -10) + path('M120,480 C220,410 300,420 420,384 C540,372 600,330 700,330 L760,620 L100,620Z', SAND, 0, SAND)
-    return b + path('M200,420 C300,404 560,350 680,326', w=4) + ''.join(dot(230 - j * 21, round(396 - 60 * math.sin(j / 2.6) - (j * 37) % 40), 4 + j % 4, '#c9a355') for j in range(9)) + ''.join(path(f'M{238},{410} C{200 - j * 14},{340 - j * 22} {150 - j * 22},{330 - j * 20} {100 - j * 18},{380 - j * 16}', w=5, col='#c9a355') for j in range(3))
+    b += g(J, 420, 340, 1.15, -10) + path('M120,520 C220,452 300,458 420,424 C540,404 600,364 700,360 L760,620 L100,620Z', SAND, 0, SAND)
+    return b + path('M200,464 C300,450 560,404 690,362', w=4) + ''.join(dot(230 - j * 21, round(396 - 60 * math.sin(j / 2.6) - (j * 37) % 40), 4 + j % 4, '#c9a355') for j in range(9)) + ''.join(path(f'M{238},{410} C{200 - j * 14},{340 - j * 22} {150 - j * 22},{330 - j * 20} {100 - j * 18},{380 - j * 16}', w=5, col='#c9a355') for j in range(3))
 def slip():
     b = bg('#c3d3dc') + under(390, '#a8714c') + ''.join(path(f'M{x},{y} q50,-12 100,0', w=5, col='#e6c6ad') for x, y in ((40, 440), (330, 500), (560, 430), (120, 550), (620, 560)))
-    b += g(camel(splay=52), 270, 276, 1.15) + path('M540,150 C560,210 580,250 602,300', w=5, col='#7a4f2b') + girl(620, 280, 1.15)
+    b += g(camel(splay=52), 270, 276, 1.15) + path('M540,150 C548,210 560,250 574,300', w=5, col='#7a4f2b') + girl(590, 280, 1.15) + tube('M622,250 C640,270 636,300 632,320', 9, '#2b2436')
     goat = ''.join(rect(x, 20, 9, 46, '#efe6d8', 2) + rect(x - 1, 62, 11, 12, '#3a3540', 2) for x in (-44, -28, 26, 40)) + el(0, 0, 58, 30, '#efe6d8') + el(62, -34, 24, 15, '#efe6d8', 20) + tube('M40,-8 L54,-30', 14, '#efe6d8') + path('M54,-46 C44,-66 34,-64 28,-58', w=6) + dot(66, -38, 4) + tube('M-56,-8 L-70,-20', 6, '#efe6d8')
-    return b + g(goat, 728, 388, .9)
+    return b + g(goat, 700, 392, .84)
 
 
 out = {'hook': hook(), 'summary': summary(), 'story.0': jeep(), 'story.5': slip(),
@@ -348,8 +352,8 @@ out = {'hook': hook(), 'summary': summary(), 'story.0': jeep(), 'story.5': slip(
        **{f'flow.{k}': needs(k) for k in ('e1', 'e2', 'a1', 'a2')},
        'setup.e1.4': shawl(), 'setup.e1.6': grid((('what is', 'on it'), ('height of', 'the water (cm)'), ('1 = melted', 'least')), ('block A', 'block B', 'block C'), 200),
        'setup.e2.2': measure(), 'setup.e2.3': ontop(), 'setup.e2.5': grid((('width', '(cm)'), ('try 1', '(mm)'), ('try 2', '(mm)'), ('average', '(mm)')), ('cap', 'tumbler', 'plate'), 190),
-       'setup.a1.3': grid((('my guess:', 'smallest hole'), ('the smallest hole', 'it went through')), ('hard ball', 'soft dough', 'dough, marble')),
-       'setup.a2.2': try_tool(), 'setup.a2.3': grid((('raisins in', '1 minute'),), ('fork', 'pencil', 'spoon', 'bent paper clip', 'stick with tape'), 420),
+       'setup.a1.3': grid((('my guess:', 'smallest hole'), ('the smallest hole', 'it went through')), ('hard ball', 'soft dough', 'dough, marble'), 262),
+       'setup.a3.0': watchtable(), 'setup.a2.2': try_tool(), 'setup.a2.3': grid((('raisins in', '1 minute'),), ('fork', 'pencil', 'spoon', 'bent paper clip', 'stick with tape'), 420),
        'setup.g1.0': pile(), 'setup.g1.2': turned(), 'setup.g1.3': total()}
 
 if __name__ == '__main__':

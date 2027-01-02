@@ -15,6 +15,10 @@
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.10.0.webp",
   "drawn": true
  },
+ "expl.11": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.11.webp",
+  "credit": "Jan Ebr & Ivana Ebrová, CC BY, via iNaturalist"
+ },
  "expl.11.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.11.0.webp",
   "drawn": true
@@ -22,6 +26,10 @@
  "expl.12.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.12.0.webp",
   "drawn": true
+ },
+ "expl.13": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.13.webp",
+  "credit": "Wynand Uys, CC BY, via iNaturalist"
  },
  "expl.13.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.13.0.webp",
@@ -31,9 +39,17 @@
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.13.1.webp",
   "drawn": true
  },
+ "expl.14": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.14.webp",
+  "credit": "akshaymurthy76, CC0, via iNaturalist"
+ },
  "expl.14.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.14.0.webp",
   "drawn": true
+ },
+ "expl.15": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.15.webp",
+  "credit": "avocat, CC BY, via iNaturalist"
  },
  "expl.15.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.15.0.webp",
@@ -51,57 +67,81 @@
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.2.0.webp",
   "drawn": true
  },
+ "expl.2.1": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.2.1.webp",
+  "credit": "Jagdish Supekar, CC BY, via iNaturalist"
+ },
+ "expl.2.2": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.2.2.webp",
+  "credit": "Rohit Naniwadekar, CC BY, via iNaturalist"
+ },
  "expl.3.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.3.0.webp",
   "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.4.webp",
+  "credit": "Laura Liedtke, CC BY, via iNaturalist"
  },
  "expl.4.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/expl.4.0.webp",
   "drawn": true
  },
+ "expl.5.0": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.5.0.webp",
+  "drawn": true
+ },
+ "expl.6": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.6.webp",
+  "credit": "Ameet Mandavia, CC BY, via iNaturalist"
+ },
+ "expl.6.0": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.6.0.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.7.webp",
+  "credit": "Daniel S. Katz, CC BY, via iNaturalist"
+ },
+ "expl.7.0": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.7.0.webp",
+  "drawn": true
+ },
+ "expl.7.1": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.7.1.webp",
+  "credit": "Parth Kansara, CC BY, via iNaturalist"
+ },
+ "expl.8": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.8.webp",
+  "credit": "Sockrosma, CC BY, via iNaturalist"
+ },
+ "expl.8.0": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.8.0.webp",
+  "drawn": true
+ },
+ "expl.9.0": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.9.0.webp",
+  "drawn": true
+ },
+ "expl.9.1": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/expl.9.1.webp",
+  "credit": "Ram Dayal Vaishnav, CC BY, via iNaturalist"
+ },
  "flow.a1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/flow.a1.webp",
-  "drawn": true,
-  "ar": 1.388,
-  "crop": [
-   0.0325,
-   0.06,
-   0.935,
-   0.8983
-  ]
+  "drawn": true
  },
  "flow.a2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/flow.a2.webp",
-  "drawn": true,
-  "ar": 1.39,
-  "crop": [
-   0.0325,
-   0.06,
-   0.935,
-   0.8967
-  ]
+  "drawn": true
  },
  "flow.a3": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/flow.a3.webp",
-  "drawn": true,
-  "ar": 1.39,
-  "crop": [
-   0.0325,
-   0.06,
-   0.935,
-   0.8967
-  ]
+  "drawn": true
  },
  "flow.c1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/flow.c1.webp",
-  "drawn": true,
-  "ar": 1.39,
-  "crop": [
-   0.0325,
-   0.06,
-   0.935,
-   0.8967
-  ]
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/flow.e1.webp",
@@ -116,30 +156,19 @@
  },
  "flow.e2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/flow.e2.webp",
-  "drawn": true,
-  "ar": 1.39,
-  "crop": [
-   0.0325,
-   0.06,
-   0.935,
-   0.8967
-  ]
+  "drawn": true
  },
  "flow.p1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/flow.p1.webp",
-  "drawn": true,
-  "ar": 1.39,
-  "crop": [
-   0.0325,
-   0.06,
-   0.935,
-   0.8967
-  ]
+  "drawn": true
+ },
+ "hook": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/hook.webp",
+  "drawn": true
  },
  "intro": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/intro.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "roots.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/roots.0.webp",
@@ -162,20 +191,34 @@
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a1.2": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/setup.a1.2.webp",
+  "drawn": true
+ },
  "setup.a2.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.a2.0.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "setup.a2.1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.a2.1.webp",
   "drawn": true,
   "ar": 1.333
  },
+ "setup.a2.2": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/setup.a2.2.webp",
+  "drawn": true
+ },
+ "setup.a2.3": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/setup.a2.3.webp",
+  "drawn": true
+ },
  "setup.a3.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.a3.0.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
+ },
+ "setup.a3.1": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/setup.a3.1.webp",
+  "drawn": true
  },
  "setup.a3.2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.a3.2.webp",
@@ -190,145 +233,80 @@
  },
  "setup.c1.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.c1.0.webp",
-  "drawn": true,
-  "ar": 1.053,
-  "crop": [
-   0.125,
-   0.0018,
-   0.75,
-   0.9982
-  ]
+  "drawn": true
  },
  "setup.c1.1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.c1.1.webp",
-  "drawn": true,
-  "ar": 1.053,
-  "crop": [
-   0.125,
-   0.0018,
-   0.75,
-   0.9982
-  ]
+  "drawn": true
  },
  "setup.c1.2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.c1.2.webp",
   "drawn": true,
   "ar": 1.401
  },
+ "setup.c1.3": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/setup.c1.3.webp",
+  "drawn": true
+ },
  "setup.e1.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e1.0.webp",
-  "drawn": true,
-  "ar": 1.303,
-  "crop": [
-   0.04,
-   0.095,
-   0.9238,
-   0.7088
-  ]
+  "drawn": true
  },
  "setup.e1.1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e1.1.webp",
-  "drawn": true,
-  "ar": 1.122,
-  "crop": [
-   0.1575,
-   0.1025,
-   0.8138,
-   0.725
-  ]
+  "drawn": true
  },
  "setup.e1.2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e1.2.webp",
-  "drawn": true,
-  "ar": 1.087,
-  "crop": [
-   0.025,
-   0.0725,
-   0.9238,
-   0.85
-  ]
+  "drawn": true
  },
  "setup.e1.3": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e1.3.webp",
-  "drawn": true,
-  "ar": 1.018,
-  "crop": [
-   0.0738,
-   0.1388,
-   0.8525,
-   0.8375
-  ]
+  "drawn": true
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e1.4.webp",
+  "drawn": true
  },
  "setup.e2.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e2.0.webp",
-  "drawn": true,
-  "ar": 1.093,
-  "crop": [
-   0.085,
-   0.1388,
-   0.8225,
-   0.7525
-  ]
+  "drawn": true
  },
  "setup.e2.1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e2.1.webp",
-  "drawn": true,
-  "ar": 1.137,
-  "crop": [
-   0.0175,
-   0.0912,
-   0.965,
-   0.8488
-  ]
+  "drawn": true
  },
  "setup.e2.2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e2.2.webp",
-  "drawn": true,
-  "ar": 1.192,
-  "crop": [
-   0.0888,
-   0.1462,
-   0.885,
-   0.7425
-  ]
+  "drawn": true
  },
  "setup.e2.3": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e2.3.webp",
-  "drawn": true,
-  "ar": 1.192,
-  "crop": [
-   0.0888,
-   0.1462,
-   0.885,
-   0.7425
-  ]
+  "drawn": true
+ },
+ "setup.e2.4": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e2.4.webp",
+  "drawn": true
+ },
+ "setup.e2.5": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/setup.e2.5.webp",
+  "drawn": true
  },
  "setup.g1.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.g1.0.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "setup.g1.1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.g1.1.webp",
-  "drawn": true,
-  "ar": 1.802,
-  "crop": [
-   0.0,
-   0.26,
-   1.0,
-   0.74
-  ]
+  "drawn": true
  },
  "setup.g1.2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.g1.2.webp",
-  "drawn": true,
-  "ar": 1.802,
-  "crop": [
-   0.0,
-   0.26,
-   1.0,
-   0.74
-  ]
+  "drawn": true
+ },
+ "setup.g1.3": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/setup.g1.3.webp",
+  "drawn": true
  },
  "setup.g2.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.g2.0.webp",
@@ -369,19 +347,32 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/setup.p1.2.webp",
-  "drawn": true,
-  "ar": 1.233,
-  "crop": [
-   0.09,
-   0.021,
-   0.8212,
-   0.9335
-  ]
+  "drawn": true
+ },
+ "spot.0": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/spot.0.webp",
+  "drawn": true
+ },
+ "spot.1": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/spot.1.webp",
+  "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+ },
+ "spot.2": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/spot.2.webp",
+  "credit": "Morten Ross, CC BY, via iNaturalist"
  },
  "spot.3": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/spot.3.webp",
   "credit": "akshaymurthy76, CC0, via iNaturalist",
   "ar": 1.498
+ },
+ "spot.4": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/spot.4.webp",
+  "credit": "Jagdish Supekar, CC BY, via iNaturalist"
+ },
+ "spot.5": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/spot.5.webp",
+  "drawn": true
  },
  "story.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/story.0.webp",
@@ -390,8 +381,7 @@
  },
  "story.2": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/story.2.webp",
-  "credit": "AI-made picture (Seedream 5.5 via OpenArt), for DeepKids",
-  "ar": 1.332
+  "drawn": true
  },
  "story.3": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/story.3.webp",
@@ -410,13 +400,11 @@
  },
  "term.0": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.0.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "term.1": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.1.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "term.10": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.10.webp",
@@ -435,24 +423,15 @@
  },
  "term.3": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.3.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "term.4": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.4.webp",
-  "drawn": true,
-  "ar": 1.333
+  "drawn": true
  },
  "term.5": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.5.webp",
-  "drawn": true,
-  "ar": 1.653,
-  "crop": [
-   0.0,
-   0.0333,
-   1.0,
-   0.8067
-  ]
+  "drawn": true
  },
  "term.6": {
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.6.webp",
@@ -473,5 +452,9 @@
   "src": "media/img/sci.animals.courtship-and-mates.L4/term.9.webp",
   "drawn": true,
   "ar": 1.333
+ },
+ "ws.ws-stretch.14": {
+  "src": "media/img/sci.animals.courtship-and-mates.L4/ws.ws-stretch.14.webp",
+  "drawn": true
  }
 }

@@ -637,14 +637,7 @@
        "b": "Eats many foods: rice, dal, fruit, vegetables, milk, and for many families, eggs, fish or meat.",
        "img": {
         "src": "media/cards/animals-around-us-L1-g1-0-07c.jpg",
-        "credit": "drawn for DeepKids",
-        "ar": 0.661,
-        "crop": [
-         0.3012,
-         0.1983,
-         0.3975,
-         0.8017
-        ]
+        "credit": "drawn for DeepKids"
        }
       }
      ]
@@ -1056,14 +1049,7 @@
        "b": "Hide: on your bed. Why: You live here too!",
        "img": {
         "src": "media/cards/animals-around-us-L1-g2-0-09c.jpg",
-        "credit": "drawn for DeepKids",
-        "ar": 0.661,
-        "crop": [
-         0.3012,
-         0.1983,
-         0.3975,
-         0.8017
-        ]
+        "credit": "drawn for DeepKids"
        }
       }
      ]

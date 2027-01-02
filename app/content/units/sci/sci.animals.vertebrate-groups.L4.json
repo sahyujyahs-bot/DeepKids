@@ -411,7 +411,7 @@
     "A dog follows the smell of someone who walked past an hour ago.",
     "A rat runs along the wall at night with her whiskers touching it."
    ],
-   "art": "A fox with her nose to the ground following a smell, a mouse nearby, and a bat calling in the air above.",
+   "art": "A fox with her nose to the ground following a smell, and a mouse nearby, with the whiskers on her face drawn large in a round window.",
    "perspectives": [],
    "tier": "opt"
   },
@@ -1491,12 +1491,12 @@
      "caption": "1. Write the fifteen clues on strips of paper."
     },
     {
-     "art": "A big sheet with five columns: fish, amphibian, reptile, bird and mammal, with some strips in them.",
+     "art": "A big sheet with five empty columns: fish, amphibians, reptiles, birds and mammals, and loose strips below.",
      "caption": "2. Lay each strip under its group."
     },
     {
-     "art": "A drawing of a pond as a snake might sense it, with warm shapes in orange and yellow and cool shapes in dark blue.",
-     "caption": "3. Draw the pond as one animal might sense it. This one is for a python."
+     "art": "A blank sheet of paper and coloured pencils.",
+     "caption": "3. Draw the pond as one animal might sense it."
     },
     {
      "art": "A child holding up a picture of a pond with rings on it, and a grown-up with a question mark.",
@@ -2316,7 +2316,7 @@
    "context": "In this challenge you build ears from card, test them with a ticking clock and make them better.",
    "setup": [
     {
-     "art": "A child sketching three ideas on paper: one cone, two cones on a headband, and a big dish.",
+     "art": "A child at a table with a sheet of paper that has three empty places for ideas.",
      "caption": "1. Draw two or three ideas."
     },
     {

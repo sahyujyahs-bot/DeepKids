@@ -1342,7 +1342,7 @@
      ],
      "parent": "Don't say whether the guess is right. Many children think that both will run out after two or three boxes.",
      "context": "You guess how many boxes each carrier will mark.",
-     "know": "Flowers need pollen from other flowers before they can make seeds. Insects carry it on their bodies. Some insects are hairy and some are smooth."
+     "know": "Many flowers need pollen from another flower before they can make seeds. Insects carry it on their bodies. Some insects are hairy and some are smooth."
     },
     {
      "id": "s2",
@@ -2001,7 +2001,7 @@
      "kid": "Hold the comb 1 centimetre above the haldi and the paper bits again, without touching them. Look closely at the teeth of the comb. What is different from the first time? Remember that the comb never touched the plate.",
      "ask": [
       {
-       "q": "A bee gets a small charge too, when she flies. How might that help a flower?",
+       "q": "First open 'Tried it? See why'. A bee gets a small charge too, when she flies. How might that help a flower?",
        "good": [
         "Pollen could jump onto her before she touches it.",
         "She would carry more pollen to the next flower."
@@ -3658,12 +3658,12 @@
  "roots": {
   "context": "In the Hairy or Smooth test you carried haldi from box to box with a cotton bud, and in the Clean-up Count you watched ants clear your crumbs. Here we think about who makes a fruit, when a plant and an insect both have a part in it.",
   "deep_truth": {
-   "truth": "No mango is made by a tree alone. The flower needs pollen, mostly from the flowers of another tree, and a fly or a bee brings it while she is looking for food. She isn't trying to help, and the tree doesn't know her. But without both of them there is no mango. And the tree grows in soil that is partly made of leaves and animals who died there, broken into small bits by other insects.",
+   "truth": "No mango is made by a tree alone. The flower needs pollen, from another mango flower, and a fly or a bee brings it while she is looking for food. She isn't trying to help, and the tree doesn't know her. But without both of them there is no mango. And the tree grows in soil that is partly made of leaves and animals who died there, broken into small bits by other insects.",
    "habit": "We say that a tree makes fruit, and we call an insect a helper or a pest. We speak as if each of them lived alone.",
    "evidence": "You saw it with your own hand in the Raisin at the Bottom. You only fetched the raisins, and still there was haldi on the white paper of the second flower. In your Hairy or Smooth test you saw how far one dip of haldi can go. And when scientists checked 115 main crops, 87 of them gave more or better food when animals carried their pollen."
   },
   "three": {
-   "who_am_i": "Much of what your body is built from came from food that insects helped to grow. And you are a bit like a colony yourself, because trillions of living cells share your one body.",
+   "who_am_i": "Some of what your body is built from came from food that insects helped to grow, like many fruits and vegetables. And you are a bit like a colony yourself, because trillions of living cells share your one body.",
    "what_is_life": "Living beings eat each other and pass on what they are made of. A dead moth becomes part of young ants, and a fallen leaf becomes part of the soil and then of a new plant.",
    "what_is_this_world": "Insects carry pollen and clear up dead things around you every day. Nobody tells them to and nobody pays them, and much of our food depends on it."
   },

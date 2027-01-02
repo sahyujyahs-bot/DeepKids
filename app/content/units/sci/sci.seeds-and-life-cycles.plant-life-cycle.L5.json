@@ -7,9 +7,9 @@
   "art": "A mustard plant marked about 4 months and a coconut palm marked about 80 years, with the seven stages written between them."
  },
  "intro": {
-  "hook": "Open the kitchen shelf. The rice, the moong and the mustard all came from plants who died a few months after they were sown. The coconut and the tamarind came from trees that may be older than your grandparents, and who are still standing. Both kinds begin as a seed, and both make new seeds. So why do some plants live for only one season, when others can live for hundreds of years? Wouldn't a long life be better for every plant?",
+  "hook": "Open the kitchen shelf. The rice, the moong and the mustard all came from plants that died a few months after they were sown. The coconut and the tamarind came from trees that may be older than your grandparents, and are still standing. Both kinds begin as a seed, and both make new seeds. So why do some plants live for only one season, when others can live for hundreds of years? Wouldn't a long life be better for every plant?",
   "again": "Why do some plants live for only one season, when others can live for hundreds of years? Wouldn't a long life be better for every plant?",
-  "answer": "A plant has only so much food to use. A short-lived plant puts nearly all of it into seeds in one season, and dies. A long-lived plant first uses food for roots and wood, so the seeds come later, but then they come year after year. Where floods, fire or ploughs often clear the ground, short-lived plants usually leave more seeds, because long-lived ones get killed before they've made any. Where the ground is left alone, long-lived plants usually leave more.",
+  "answer": "A plant has only so much food to use. A short-lived plant puts nearly all of it into seeds in one season, and dies. A long-lived plant first uses food for roots and wood, so the seeds come later, but then they come year after year. Where floods, fire or ploughs often clear the ground, short-lived plants usually leave more seeds, because long-lived ones die before making any. Where the ground is left alone, long-lived plants usually leave more.",
   "text": "First you'll learn the seven stages every flowering plant goes through, and how ferns, mosses and pines manage without flowers. Then you'll sort kitchen plants by how long they live. After that you roll a die to decide the weather for twelve years, in two different places, and count the seeds each kind of plant leaves.",
   "art": "A kitchen shelf with jars of rice, moong and mustard on one side and a coconut, a mango and a piece of tamarind on the other, with a question mark between them.",
   "hook_art": "A kitchen shelf with jars of rice, moong and mustard on the left and a coconut and tamarind pods on the right."
@@ -82,7 +82,7 @@
   },
   {
    "term": "Non-flowering plant",
-   "meaning": "A plant who never makes a flower or a fruit. Ferns and mosses make spores, and conifers make seeds on cones.",
+   "meaning": "A plant that never makes a flower or a fruit. Ferns and mosses make spores, and conifers make seeds on cones.",
    "example": "A fern on a wet wall, a cushion of moss and a pine tree are non-flowering plants.",
    "art": "A fern, a patch of moss and a pine tree with cones, side by side."
   },
@@ -265,7 +265,7 @@
    "concept": "Pines and deodars: seeds, but no flower and no fruit",
    "status": "defined",
    "definition": "Conifers, such as pine and deodar, make seeds on cones. They have no flowers and no fruit.",
-   "description": "Now what about a pine tree? If you pick up a cone under a chir pine in the Himalaya and look between the scales, you may find seeds. So the tree makes seeds, like a mango tree does. But there was never a flower, and there's no fruit around the seeds either. They just lie on the scales of the cone. Trees like pine and deodar, who make their seeds on cones, are called conifers.",
+   "description": "Now what about a pine tree? If you pick up a cone under a chir pine in the Himalaya and look between the scales, you may find seeds. So the tree makes seeds, like a mango tree does. But there was never a flower, and there's no fruit around the seeds either. They just lie on the scales of the cone. Trees like pine and deodar, which make their seeds on cones, are called conifers.",
    "more": [
     "A conifer has two kinds of cone. The small soft ones make pollen, and the bigger ones will carry the seeds. In spring the small cones let out clouds of yellow pollen, and the wind blows it to the bigger cones. There a pollen tube grows to an egg cell, just as in a flower, and a male cell joins the egg cell. So a conifer does have pollination and fertilisation, only without a flower.",
     "After that the scales close up and turn woody while the seeds grow, and in a chir pine this takes about two years. Then the cone dries and opens, and the seeds fall out. Each one has a thin wing, so the wind can carry them away from the tree.",
@@ -398,7 +398,7 @@
    "description": "Think of a riverbank. Every few years the river rises, and the water tears out the plants. A fire, a landslide, a plough or a digging machine does the same thing. We call it a disturbance when something clears the plants from a piece of ground.",
    "more": [
     "What does that cost an annual? The plants of this season die, and their seeds are lost. But seeds from earlier years are still lying in the soil, and some come from nearby. When the water goes down they germinate, and in a few months there are ripe seeds again. So the annual has lost one season.",
-    "Now take a young tree that has been growing for four years and hasn't made one seed yet. The flood pulls out the tree, and the four years of growing are lost along with it. A new seedling has to start from the beginning. If the next flood comes before that one is grown, there will again be no seeds. This can go on and on, and the tree never gets to the years with the big crops.",
+    "Now take a young tree that has been growing for three years and hasn't made one seed yet. The flood pulls out the tree, and the three years of growing are lost along with it. A new seedling has to start from the beginning. If the next flood comes before that one is grown, there will again be no seeds. This can go on and on, and the tree never gets to the years with the big crops.",
     "But on ground that is hardly ever cleared, the young tree does get there. Then there's a big crop year after year, and that is more than an annual can make in one small body. So neither way of living is the best one everywhere. How often the ground gets cleared decides which plants leave more seeds. In the Bad Year Test you can count this yourself with a die."
    ],
    "examples": [
@@ -417,7 +417,7 @@
    "more": [
     "Then go to an old forest, or to a sacred grove that a village has protected for hundreds of years (a kavu in Kerala, a devarakadu in Kodagu). There the ground is hardly ever cleared, and nearly every plant is a perennial. An annual seed that lands there finds deep shade and no free spot.",
     "Deserts have many annuals too, though nobody ploughs them. There it's the dry months that kill grown plants. After good rain in the Thar, small annuals come up, flower and make seeds within six to eight weeks. Then the seeds lie in the sand and wait, sometimes for years.",
-    "You can even watch one kind take over from the other. If a field is cleared and then left alone, annual weeds cover it in the first year. Perennial grasses and other soft perennials follow, then shrubs, and after many years trees, that shade out the small plants below."
+    "You can even watch one kind take over from the other. If a field is cleared and then left alone, annual weeds cover it in the first year. Perennial grasses and other soft perennials follow, then shrubs, and after many years trees, which shade out the small plants below."
    ],
    "examples": [
     "Weeds in a pavement crack are mostly annuals.",
@@ -527,7 +527,7 @@
    "definition": "In many plants the leaves sense how long the nights are, and send a signal called florigen to the buds.",
    "description": "Chrysanthemums flower when the nights get long, and they do it nearly all together. A plant has no eyes and no calendar. So which part of the plant notices the long nights?",
    "more": [
-    "In 1934 James Knott tried it out with spinach, that flowers when the days get long. He gave the long days only to the leaves, or only to the growing tip. He found that the leaves were the part that mattered. Two years later Mikhail Chailakhyan did something like it with chrysanthemums. He gave only the leaves the right nights. The buds didn't get them, and still they turned into flowers. So something must have travelled from the leaves to the buds, he said, and he called it florigen.",
+    "In 1934 James Knott tried it out with spinach, which flowers when the days get long. He gave the long days only to the leaves, or only to the growing tip. He found that the leaves were the part that mattered. Two years later Mikhail Chailakhyan did something like it with chrysanthemums. He gave only the leaves the right nights. The buds didn't get them, and still they turned into flowers. So something must have travelled from the leaves to the buds, he said, and he called it florigen.",
     "But what was it? For seventy years nobody could find it. In 2007 two teams did. Florigen is a small protein, one of the tiny working parts that cells make. Leaves make florigen, the plant's sap carries florigen to the buds, and there florigen switches on the genes for building a flower. (Genes are the instructions in every cell.)",
     "A very young plant doesn't react to the season yet. First there have to be enough leaves. So when a plant flowers depends both on size and on the time of year. Some scientists call this a decision the plant makes, and others say it's an automatic response, like your eyes blinking."
    ],
@@ -544,9 +544,9 @@
    "concept": "Most of our food comes from annuals",
    "status": "defined",
    "definition": "Most of the food energy people eat comes from annuals, above all rice, wheat and maize.",
-   "description": "Look at what you eat in a day. The rice, the rotis, the dal and the mustard seeds in the tadka all come from annuals. Rice, wheat and maize alone give the people of the world about half of their food energy. Why would that be, when there are so many more kinds of perennials?",
+   "description": "Look at what you eat in a day. The rice, the rotis, the moong dal and the mustard seeds in the tadka all come from annuals. Rice, wheat and maize alone give the people of the world about half of their food energy. Why would that be, when there are so many more kinds of perennials?",
    "more": [
-    "It goes back to the trade-off. An annual puts a large part of the plant into seeds, and grains and dals are seeds. About ten thousand years ago, people in several parts of the world began to keep seeds of wild grasses and wild peas and sow them. Each year they kept seed from the plants with the most and the biggest grains, and slowly the grains got bigger. In many places it was probably women who did much of this work.",
+    "It goes back to the trade-off. An annual puts a large part of the plant into seeds, and grains and dals are seeds. About ten thousand years ago, people in several parts of the world began to keep seeds of wild grasses and wild peas and sow them. Each year they kept seed from the plants with the most and the biggest grains, and slowly the grains got bigger.",
     "An annual also suits a ploughed field, because the field gets cleared before every crop anyway.",
     "But perennials feed us as well. Coconut, banana, mango, jackfruit, tea, coffee, pepper and sugarcane are all perennials. A farmer has to wait some years for the first harvest from most of them, and then doesn't have to sow every year. Many farmers in Kerala and Karnataka grow both on one piece of land, with banana, pepper, ginger and vegetables under the coconut palms."
    ],
@@ -624,7 +624,7 @@
    "definition": "",
    "description": "Why does an annual fit a whole life into a few months, and not into three weeks or three years? It has to do with the seasons. The Earth is tilted, so as we go round the Sun in a year, the days get longer and shorter and the weather changes. In most of India the same yearly round brings one main rainy season, the monsoon.",
    "more": [
-    "So every year there are some good months for growing and some months that are too dry, too hot or too cold. An annual lives in the good months, and spends the bad ones as a seed, that needs almost nothing. Wheat in Punjab is sown in November and harvested in April, before the great heat.",
+    "So every year there are some good months for growing and some months that are too dry, too hot or too cold. An annual lives in the good months, and spends the bad ones as a seed, which needs almost nothing. Wheat in Punjab is sown in November and harvested in April, before the great heat.",
     "Near the equator there are places where every month is warm and wet, like the rainforests of the Andaman Islands. There are no bad months to sit out there, and you find hardly any annuals.",
     "Where did annuals come from? Many scientists think that they came from perennials, over a very long time, in places where the climate had become drier or the seasons stronger. It seems to have happened many separate times, in different plant families. Nobody was there to watch it, so this is an idea that fits what we find."
    ],
@@ -727,7 +727,7 @@
    "hint": "Who planted the trees whose mangoes and coconuts you eat now?"
   },
   {
-   "q": "Almost all our everyday grain comes from plants who die every year. Is that good for us, or is it a risk?",
+   "q": "Almost all our everyday grain comes from plants that die every year. Is that good for us, or is it a risk?",
    "kind": "big",
    "hint": "What has to go right every single year for an annual crop? And what does a storm do to a grove of trees?"
   },
@@ -1067,7 +1067,7 @@
      "kid": "Play the other 11 cards in the same way, and add up your points. Then each of you says which stage you think goes wrong most often for plants outside, and why you think so.",
      "check": {
       "t": "mcq",
-      "q": "Bees carry pollen to a flower, but no seed forms. Which stage went wrong, if the flower didn't fall off?",
+      "q": "Bees leave pollen on the sticky tip of a flower of the same kind, but no seed forms. Which stage went wrong?",
       "options": [
        "Pollination",
        "Germination",
@@ -1350,7 +1350,7 @@
        "q": "Which lifespan surprised you most, and why?",
        "good": [
         "The banana stem, because it looks like a tree but lives only about a year.",
-        "The bristlecone pine, because it isn't a very big tree but it's the oldest.",
+        "The bristlecone pine, because the tree isn't very big but is the oldest.",
         "Neelakurinji, because the shrub waits 12 years and then flowers only once."
        ]
       }
@@ -1774,7 +1774,7 @@
        "good": [
         "The plant grows faster in the rains and slower in the cold months.",
         "Somebody may have cut the stem.",
-        "The plant was already some months old when we bought it.",
+        "We may have bought a plant that was already some months old.",
         "Three weeks is a short time to measure."
        ]
       },
@@ -1790,7 +1790,7 @@
      "parent": "If you come within half or double of the age you remember, that's a good result. If no leaf opened in three weeks, the plant is resting, and you can't divide by 0. Write that down and try again in a warmer month.",
      "think": "A coconut palm makes about 13 leaves a year, and each leaf that falls leaves a scar on the trunk. How could you find out how old the trunk is?",
      "context": "You work out the plant's age and open the folded paper.",
-     "after": "Your answer is an estimate, and it's probably not quite right. Plants grow faster in warm, wet months and slower in cold or dry ones, so three weeks can't stand for the whole year. Somebody may have cut the stem, and then joints are missing. Or the plant was already some months old when it came to your home. That's why scientists who work out the age of a palm in the same way give a range, like \"between 20 and 30 years\"."
+     "after": "Your answer is an estimate, and it's probably not quite right. Plants grow faster in warm, wet months and slower in cold or dry ones, so three weeks can't stand for the whole year. Somebody may have cut the stem, and then joints are missing. Or you got a plant that was already some months old. That's why scientists who work out the age of a palm in the same way give a range, like \"between 20 and 30 years\"."
     }
    ],
    "art": "A tidy flat-lay on a plain table of everything for \"The Leaf Clock: how old is this plant?\": potted plant with clear stems, pieces of thread, notebook and pencil, folded slip of paper. Bright, simple, clear notebook style; each thing easy to tell apart. Objects only, laid out neatly."
@@ -2032,7 +2032,7 @@
       "options": [
        "The root grows twice as big",
        "The root turns into a leaf",
-       "The plant uses it to flower and make seeds"
+       "The plant uses the food to flower and make seeds"
       ],
       "a": 2,
       "why": "A biennial stores food in the first year and uses it for flowers and seeds in the second. So the root doesn't get bigger. It gets used up."
@@ -2124,7 +2124,7 @@
      "mins": 5,
      "do": "1. Read the table with your child. 2. Ask which part they think notices the long night, the leaves or the buds, and why.",
      "say": "In these tests the leaves and the buds sometimes get different nights. Which part do you think notices how long the night is?",
-     "kid": "Chrysanthemums flower when the nights get long, so some part of the plant must notice it. Is it the leaves or the buds?\n\nIn the table, each row is one test. The second column tells you what kind of nights the leaves got, and the third what the buds got. In test 4, for example, the leaves were in the dark for a long time, and a lamp shone on the buds so that their night was short. In test 5 all the leaves were taken off. The last column says if the plant flowered.\n\nBefore you look at the last column closely, guess. Which part do you think notices the night, and why?",
+     "kid": "Chrysanthemums flower when the nights get long, so some part of the plant must notice it. Is it the leaves or the buds? Make your guess now, before you read the table, and write down why.\n\nIn the table, each row is one test. The second column tells you what kind of nights the leaves got, and the third what the buds got. In test 4, for example, the leaves were in the dark for a long time, and a lamp shone on the buds so that their night was short. In test 5 all the leaves were taken off. The last column says if the plant flowered.",
      "ask": [
       {
        "q": "Which part do you think notices the night, and why?",
@@ -2189,7 +2189,7 @@
        "The plant drops all the leaves"
       ],
       "a": 0,
-      "why": "The leaves notice how long the night is and send a signal to the buds, as in test 4. It's easy to think that the buds must be the ones who notice, because they're the part that opens."
+      "why": "The leaves notice how long the night is and send a signal to the buds, as in test 4. It's easy to think that the buds must be the part that notices, because they're the part that opens."
      },
      "context": "You draw the signal and guess a new test.",
      "after": "When scientists joined leaves like this, the other plants did flower. The leaf had already made the signal, and the sap carried it to the buds. That's how people could be sure a signal exists, long before anybody had seen it. In 2007 it was found to be a small protein, one of the tiny working parts that cells make."
@@ -2573,7 +2573,7 @@
      "mins": 18,
      "do": "1. Each year, roll once for the low field and once for the high field, for 12 years. 2. Count the seeds of each field. 3. Add the two totals. 4. Do three runs and take the average.",
      "say": "Each year, roll once for each field. Count the seeds for each field, and then add them.",
-     "kid": "For every perennial in your plan, draw three boxes in a row: New seedling, One year old, Two years old or more. Put a rajma or button on New seedling, with a different colour for each field.\n\nEach year, roll once for the low field and once for the high field. In a good year an annual leaves 5 seeds. A perennial in the third box leaves 12, and in the first or second box there are none and the rajma moves one box forward. In a cleared year there are no seeds and the rajma goes back to New seedling.\n\nAfter 12 years add the seeds of both fields. Do this three times, add the three totals and divide by 3.",
+     "kid": "For every perennial in your plan, draw three boxes in a row: New seedling, One year old, Two years old or more. Put a rajma or button on New seedling, with a different colour for each field.\n\nEach year, roll once for the low field and once for the high field, and write both numbers down, because you need them again in the next step. In a good year an annual leaves 5 seeds. A perennial in the third box leaves 12, and in the first or second box there are none and the rajma moves one box forward. In a cleared year there are no seeds and the rajma goes back to New seedling.\n\nAfter 12 years add the seeds of both fields. Do this three times, add the three totals and divide by 3.",
      "parent": "An example for the low field with an annual: if 7 of the 12 years are cleared, there are 5 good years, and 5 × 5 = 25 seeds.",
      "context": "You test your plan for three runs of 12 years."
     },
@@ -3028,7 +3028,7 @@
       "Shrubs",
       "Trees"
      ],
-     "why": "Annual weeds grow and flower fastest, so they're first. Then come grasses and other soft perennials, then shrubs, and after many years trees, that shade out the small ones.",
+     "why": "Annual weeds grow and flower fastest, so they're first. Then come grasses and other soft perennials, then shrubs, and after many years trees, which shade out the small ones.",
      "items": [
       "Trees",
       "Annual weeds",
@@ -3553,7 +3553,7 @@
  ],
  "spotted": [
   {
-   "text": "Small weeds in a crack in the pavement or on a building site. Most of them are annuals, that flower while they're still small and drop their seeds quickly.",
+   "text": "Small weeds in a crack in the pavement or on a building site. Most of them are annuals, which flower while they're still small and drop their seeds quickly.",
    "art": "A pavement crack with small flowering weeds growing in it."
   },
   {
@@ -3869,7 +3869,7 @@
     "Mango, coconut and tamarind live for many years."
    ],
    [
-    "Banana is a perennial, although it has no wood.",
+    "Banana is a perennial, even without any wood.",
     true,
     "New stems keep coming up from under the ground, so the clump lives for years."
    ],

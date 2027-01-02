@@ -228,3 +228,65 @@ b += rect(620, 380, 140, 90, '#fff', 4) + big(690, 510, 'paper towel', 25)
 save('setup.c2.1', b + big(400, 570, 'bowl', 27))
 b = rect(40, 30, 720, 540, '#fffdf5', 10) + path('M130,110 L130,470 L720,470', 'none', 5) + big(60, 80, 'breaths in 1 minute', 27, a='start') + ''.join(path(f'M120,{470 - 80 * i} L140,{470 - 80 * i}') + big(108, 479 - 80 * i, str(10 * i), 25, a='end') for i in range(5)) + ''.join(path(f'M{210 + 125 * i},460 L{210 + 125 * i},480') + big(210 + 125 * i, 513, t, 23) for i, t in enumerate(('wake up', 'after play', 'evening', 'bedtime')))
 save('setup.p1.2', b + big(420, 250, 'put a dot for each count,', 27) + big(420, 285, 'then join the dots', 27) + big(420, 552, 'time of day', 25))
+
+# ---- redrawn in January: clearer animals, the question and not the answer
+BK = '#211a1a'
+def bant(x, y, r=0, s=1):  # a small black ant seen from above: six legs, all from the middle part
+    b = ''.join(path(f'M{k * 5},0 L{k * 12},{m * 12} L{k * 20 - 2},{m * 24}', 'none', 2.6, BK) for k in (-1, 0, 1) for m in (-1, 1)) + f'<ellipse cx="-22" cy="0" rx="15" ry="10" fill="{BK}"/><ellipse cx="0" cy="0" rx="9" ry="6" fill="{BK}"/><circle cx="16" cy="0" r="8.5" fill="{BK}"/>' + path('M22,-4 L30,-10 L40,-8 M22,4 L30,10 L40,8', 'none', 2.4, BK)
+    return g(b, x, y, s, r)
+def bait(x, t):
+    c = {'sugar': '#dff0fb', 'salt': '#d9d9e2', 'biscuit': '#d8a35a'}[t]; r = random.Random(t)
+    return rect(x - 100, 110, 200, 160, '#fff', 4) + ''.join(f'<rect x="{x + r.randint(-38, 30)}" y="{190 + r.randint(-26, 18)}" width="{r.randint(8, 14)}" height="{r.randint(8, 13)}" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.6" transform="rotate({r.randint(0, 40)} {x} 190)"/>' for _ in range(22)) + big(x, 310, t, 30)
+b = ''.join(bait(x, t) for x, t in ((150, 'sugar'), (400, 'salt'), (650, 'biscuit'))) + ''.join(bant(60 + 97 * i, 460 + (i % 2) * 12 - 6, (-6, 5)[i % 2], 1.35) for i in range(8))
+save('flow.e3', b + big(400, 64, 'Which food will the ants find first?', 33) + big(400, 560, 'small black ants on their path', 28), '#f2e6cf')
+
+# breathing in: the air goes in at the nose, the chest rises
+b = path('M225,600 L232,360 Q250,262 350,250 L350,205 L450,205 L450,250 Q560,262 575,330 L575,600 Z', SHIRT)
+b += path('M330,86 Q330,46 400,41 Q485,46 480,126 Q478,211 402,216 Q330,211 328,160 L322,150 L330,142 L306,138 Q314,111 330,86 Z', SKIN) + path('M328,88 Q330,34 402,34 Q490,38 482,148 Q458,96 410,88 Q365,84 328,88 Z', HAIR) + circ(494, 104, 26, HAIR) + dot(355, 114, 6) + path('M326,168 Q340,176 352,170', 'none', 4)
+b += path('M345,202 L345,262 Q400,290 455,262 L455,200', SKIN)
+b += path('M370,464 L292,412', 'none', 46, INK) + path('M370,464 L292,412', 'none', 38, SKIN) + path('M520,330 C560,440 520,500 440,490 C400,484 385,474 370,464', 'none', 62, INK) + path('M520,330 C560,440 520,500 440,490 C400,484 385,474 370,464', 'none', 54, '#f7b05c') + circ(282, 404, 27, SKIN)
+b += arr(90, 148, 296, 141, OX, 12) + big(150, 110, 'air goes in', 31, OX) + big(150, 196, 'at the nose', 31, OX) + arr(170, 470, 170, 330, '#d23c2a', 12) + big(105, 520, 'the chest', 31, '#d23c2a') + big(105, 556, 'rises', 31, '#d23c2a')
+save('term.2', b)
+
+# air sacs: every branch of the tube opens into its own bunch
+def bunch(pts, r): return ''.join(f'<circle cx="{x}" cy="{y}" r="{r + 5}" fill="{INK}"/>' for x, y in pts)
+AIR = '#fbd0dc'; TB = ('M-20,300 L250,300', 'M240,300 C300,290 330,220 400,180', 'M240,300 C320,300 360,320 430,340', 'M240,300 C280,330 290,400 330,440')
+BU = (((440, 130), (505, 120), (560, 165), (545, 225), (480, 235), (430, 190), (495, 178)), ((480, 320), (545, 300), (600, 335), (600, 400), (540, 420), (480, 390), (540, 360)), ((350, 470), (410, 450), (430, 505), (380, 535), (320, 520), (380, 495)))
+b = ''.join(path(d, 'none', w + 10, INK) for d, w in zip(TB, (74, 36, 36, 32))) + ''.join(bunch(p, 40) for p in BU) + ''.join(path(d, 'none', w, AIR) for d, w in zip(TB, (74, 36, 36, 32))) + ''.join(f'<circle cx="{x}" cy="{y}" r="40" fill="{AIR}"/>' for p in BU for x, y in p)
+b += ''.join(path(f'M{x - 26},{y + 22} A34,34 0 0 0 {x + 32},{y + 8}', 'none', 3, '#c9607f') for p in BU for x, y in p)
+b += ''.join(path(d, 'none', 6, BLOOD) for d in ('M410,110 C470,170 520,110 585,150 M420,215 C480,170 540,240 580,190 M470,95 C470,150 450,190 470,262 M530,95 C520,150 560,200 530,258', 'M455,300 C520,350 570,290 630,350 M450,400 C520,360 570,440 630,390 M510,285 C500,340 530,380 510,440 M575,300 C560,350 600,390 570,440', 'M320,490 C360,470 400,520 460,490 M315,530 C360,500 400,550 440,525 M370,445 C360,480 390,510 370,560'))
+b += arr(40, 300, 210, 300, OX, 11) + big(125, 240, 'air tube', 30) + big(125, 372, 'air', 30, OX) + lead(660, 150, 588, 172) + big(668, 148, 'air sacs', 30, a='start') + lead(668, 470, 620, 388) + big(640, 506, 'blood', 30, BLOOD, 'start') + big(640, 540, 'vessels', 30, BLOOD, 'start')
+save('term.6', b + big(400, 50, 'The end of an air tube, drawn very large', 29))
+
+# a kingfisher dives, and the small fish darts away
+kf = path('M-150,-22 L-196,-34 L-190,-10 L-198,10 L-148,8Z', '#1f6fb0') + path('M-160,0 C-130,-52 -30,-62 40,-44 C66,-20 62,24 30,36 C-40,58 -120,40 -160,0Z', '#f08a35') + path('M-166,-4 C-130,-64 -40,-76 30,-50 C20,-14 -50,0 -166,-4Z', '#2a8fd0') + path('M-110,-34 C-60,-44 -10,-40 24,-28 C-20,10 -90,22 -150,10Z', '#1f6fb0') + ''.join(dot(x, y, 3, '#9fdcf5') for x, y in ((-80, -46), (-50, -52), (-20, -50), (-60, -24), (-30, -22), (-90, -18)))
+kf += circ(66, -14, 46, '#2a8fd0') + path('M52,-2 C80,-10 104,0 106,10 C90,34 60,36 44,22Z', '#f08a35') + path('M30,10 C36,24 48,32 62,32 C50,40 34,36 24,24Z', '#fff') + poly([(104, -22), (206, 6), (102, 14)], '#2b2b35') + circ(84, -20, 9, '#fff') + dot(86, -20, 6)
+b = flat(0, 0, 800, 290, '#e2f2fa') + flat(0, 290, 800, 310, '#8fcbe6') + path('M0,290 q50,-16 100,0 t100,0 t100,0 t100,0 t100,0 t100,0 t100,0 t100,0', 'none', 5, '#fff') + g(kf, 250, 150, 1.05, 32) + big(540, 110, 'kingfisher', 32) + lead(456, 104, 345, 168)
+sf = poly([(-88, 0), (-132, -40), (-120, 0), (-132, 40)], '#aebfcd') + path('M-20,-34 L14,-60 L30,-30Z', '#aebfcd') + path('M-10,34 L6,54 L24,30Z', '#aebfcd') + path('M-94,0 C-50,-48 60,-48 104,0 C60,46 -50,46 -94,0Z', '#e3ecf2') + path('M56,-28 Q42,0 56,28', 'none', 3) + circ(76, -8, 8, '#fff') + dot(78, -8, 4) + ''.join(path(f'M{x},{y} q8,7 0,14', 'none', 2.5, '#8ea3b5') for x in (-50, -24, 2, 28) for y in (-18, 2))
+b += g(sf, 540, 450, 1.15, 6) + ''.join(path(f'M{350 - k % 2 * 24},{410 + 26 * k} l-70,-6', 'none', 6, '#fff') for k in range(4)) + big(520, 555, 'her prey: a small fish darting away', 28)
+save('term.15', b)
+
+# six animals, each with the sense they use most
+def rays(pts, col=OX): return ''.join(path(d, 'none', 5, col) for d in pts)
+def eye(x, y, r, f='#f6c744'): return circ(x, y, r, f) + dot(x, y, r * .55)
+DOG = path('M-92,98 C-96,20 -80,-60 -20,-74 C30,-84 50,-60 60,-34 L104,-18 C116,-8 114,16 98,24 L40,38 C20,46 16,70 22,98Z', '#c98d52') + path('M-30,-70 C-76,-74 -92,-30 -80,30 C-54,44 -34,14 -22,-30Z', '#7d4d28') + el(104, -14, 15, 12, '#1d1a22') + path('M96,12 Q70,26 46,20', 'none', 4) + dot(30, -34, 7) + rays(('M128,-20 q12,-12 22,0', 'M126,-42 q14,-14 28,-2', 'M128,4 q12,-10 24,2'))
+EAG = path('M-90,98 C-90,10 -70,-70 0,-76 C44,-78 66,-50 66,-24 L62,24 C40,36 40,64 56,98Z', '#8a5a2e') + path('M-80,40 l16,18 l14,-20 l16,22 l16,-20 l16,22', 'none', 4, '#5c3a1c') + path('M62,-42 C110,-48 128,-14 112,28 C104,8 88,2 60,6Z', '#4a4a56') + path('M58,-44 C74,-46 80,-40 82,-22 L58,-14Z', '#f6c744') + eye(34, -30, 14) + path('M12,-52 L54,-40', 'none', 7) + rays(('M134,-50 l24,-10', 'M138,-30 l26,0', 'M134,-10 l24,10'))
+OWL = path('M-60,98 C-74,40 -70,20 -60,0 L60,0 C70,20 74,40 60,98Z', '#a5753f') + path('M-78,-30 L-66,-88 L-26,-66 L26,-66 L66,-88 L78,-30 C84,30 40,58 0,58 C-40,58 -84,30 -78,-30Z', '#a5753f') + el(-30, -14, 38, 42, '#f0dfbd') + el(30, -14, 38, 42, '#f0dfbd') + eye(-28, -16, 21) + eye(28, -16, 21) + poly([(-10, 4), (10, 4), (0, 30)], '#55505e') + rays(('M96,-40 q14,24 0,48', 'M112,-52 q22,36 0,72', 'M-96,-40 q-14,24 0,48', 'M-112,-52 q-22,36 0,72'))
+CAT = path('M-50,98 C-56,70 -50,50 -40,40 L40,40 C50,50 56,70 50,98Z', '#e39a4a') + poly([(-70, -20), (-66, -90), (-20, -58)], '#e39a4a') + poly([(70, -20), (66, -90), (20, -58)], '#e39a4a') + poly([(-58, -42), (-57, -72), (-36, -56)], PINK) + poly([(58, -42), (57, -72), (36, -56)], PINK) + el(0, -6, 76, 62, '#e39a4a') + ''.join(path(d, 'none', 6, '#a8601f') for d in ('M0,-66 L0,-42', 'M-20,-62 L-16,-42', 'M20,-62 L16,-42')) + el(-30, -12, 14, 16, '#bfe06a') + el(30, -12, 14, 16, '#bfe06a') + f'<ellipse cx="-30" cy="-12" rx="4" ry="13" fill="{INK}"/><ellipse cx="30" cy="-12" rx="4" ry="13" fill="{INK}"/>' + poly([(-9, 10), (9, 10), (0, 20)], PINK) + path('M0,20 Q-10,34 -22,28 M0,20 Q10,34 22,28', 'none', 4) + ''.join(path(f'M{m * 34},{18 + k * 7} L{m * 122},{4 + k * 17}', 'none', 4) for m in (-1, 1) for k in range(3))
+SNK = path('M-110,84 C-60,116 60,116 104,84 C116,56 60,48 0,52 C-60,48 -120,56 -110,84Z', '#b58a4e') + path('M-84,58 C-50,76 50,76 78,56 C80,32 30,30 -6,34 C-50,32 -88,40 -84,58Z', '#b58a4e') + path('M-44,50 C-76,10 -50,-34 -8,-36', 'none', 44, INK) + path('M-44,50 C-76,10 -50,-34 -8,-36', 'none', 36, '#b58a4e') + ''.join(el(x, y, 13, 7, '#7a5426') for x, y in ((-80, 86), (-40, 94), (0, 96), (40, 94), (80, 84), (-44, 56), (0, 58), (40, 55))) + path('M-24,-60 C10,-76 66,-62 84,-34 C80,-14 20,-4 -20,-14 C-34,-30 -34,-48 -24,-60Z', '#c79a5c') + eye(38, -46, 8) + ''.join(dot(50 + k * 11, -24 - k * 1.5, 3.6, '#4a2a10') for k in range(3)) + path('M84,-34 L106,-36 L120,-46 M106,-36 L120,-28', 'none', 4, '#d23c2a') + rays(('M112,10 q-12,-14 0,-26 ', 'M130,16 q-12,-14 0,-28 q12,-14 0,-28', 'M148,10 q-12,-14 0,-26 q12,-14 0,-26'), '#e2622a')
+BAT = g(bat, 0, -2, 1.02) + rays(('M-16,62 q16,12 32,0', 'M-28,76 q28,20 56,0', 'M-40,90 q40,28 80,0'))
+b = ''
+for i, (a, nm, se) in enumerate(((DOG, 'dog', 'smells'), (EAG, 'eagle', 'sees far'), (OWL, 'owl', 'hears'), (CAT, 'cat', 'feels with whiskers'), (BAT, 'bat', 'hears echoes'), (SNK, 'python', 'feels heat'))):
+    x, y = 12 + 262 * (i % 3), 12 + 292 * (i // 3)
+    b += rect(x, y, 252, 282, '#fffdf5', 14) + g(a, x + (126 if i in (2, 3, 4) else 108), y + 104, .88 if i != 4 else .84) + big(x + 126, y + 234, nm, 30) + big(x + 126, y + 267, se, 25, '#2f6db3')
+save('expl.14', b)
+
+# the jug today, and the same jug under its plate tomorrow
+def jug(x, water, top=250):
+    b = path(f'M{x + 88},235 C{x + 160},225 {x + 160},390 {x + 84},375', 'none', 26, INK) + path(f'M{x + 88},235 C{x + 160},225 {x + 160},390 {x + 84},375', 'none', 17, '#dfeef5')
+    return b + path(f'M{x - 92},180 L{x + 92},180 L{x + 84},440 Q{x},458 {x - 84},440Z', '#f4fafc') + path(f'M{x - 89},{top} L{x + 89},{top} L{x + 84},440 Q{x},458 {x - 84},440Z', water, 3) + path(f'M{x - 92},180 L{x - 112},166 L{x - 88},206', '#f4fafc')
+b = TABLE + jug(190, '#f5f2e6') + jug(590, '#c4e4f4') + path('M508,418 Q590,404 672,418 L671,440 Q590,456 509,440Z', '#fffdf5', 3) + el(590, 172, 124, 15, '#cfd5df') + el(590, 165, 78, 8, '#eef1f5')
+b += path('M196,140 L176,372', 'none', 15, INK) + path('M196,140 L176,372', 'none', 8, '#c3c8d2') + el(174, 388, 17, 24, '#c3c8d2') + path('M110,92 L184,118', 'none', 50, INK) + path('M110,92 L184,118', 'none', 42, SKIN) + path('M20,20 C60,62 90,80 116,92', 'none', 66, INK) + path('M20,20 C60,62 90,80 116,92', 'none', 57, '#3f8fc4') + circ(198, 124, 28, SKIN) + path('M184,114 l30,6 M182,128 l30,6', 'none', 3) + arr(120, 226, 250, 226, '#d23c2a', 7)
+b += arr(358, 320, 462, 320, INK, 9) + path('M392,210 a34,34 0 1 0 34,46 a28,28 0 0 1 -34,-46Z', '#f6c744') + big(412, 370, 'one night', 26)
+b += big(190, 510, 'today: a grown-up', 28) + big(190, 545, 'stirs in the chuna', 28) + big(590, 510, 'tomorrow: clear water,', 28) + big(590, 545, 'white powder below', 28) + big(590, 118, 'covered with a plate', 28)
+save('setup.e2.0', b)

@@ -186,9 +186,13 @@ def cage(x, rot, lab):
     return b + g(line([(0, -46), (0, -84)], 8, f'stroke="{TEAL}"') + poly([(-13, -82), (13, -82), (0, -110)], TEAL), x, 290, 1, rot)
 b = n(200, 60, "the Earth's own field", 26) + n(600, 60, 'coils turn the field', 26) + cage(200, 0, '') + cage(600, 90, '') + g(line([(0, 30), (0, -30)], 8, f'stroke="{RED}"') + poly([(-12, -26), (12, -26), (0, -50)], RED), 200, 120, .8) + g(line([(0, 30), (0, -30)], 8, f'stroke="{RED}"') + poly([(-12, -26), (12, -26), (0, -50)], RED), 600, 120, .8, 90) + line([(445, 170), (445, 410)], 14, 'stroke="#c07a30"') + line([(755, 170), (755, 410)], 14, 'stroke="#c07a30"') + n(600, 458, 'brown: coils of wire', 24, '#8a5520') + n(200, 458, 'robin in a cage', 24) + line([(400, 80), (400, 480)], 3) + n(400, 520, 'red arrow: where the magnetic field points', 25, RED) + n(400, 560, 'green arrow: where the robin hops', 25, TEAL)
 P['expl.16.0'] = b
-b = rect(16, 20, 768, 270, '#2b3440', 12) + rect(16, 305, 768, 280, '#b3966a', 12) + sc(rohu(True, False, '#f3cfc8'), 330, 160, 1.15) + w(330, 62, 'cave fish: no eyes', 27) + w(620, 150, 'many sensors on') + w(620, 182, 'her lateral line') + w(620, 250, 'dark cave', 24)
-susu = path('M150,0 C140,-44 60,-60 0,-44 C-40,-40 -60,-16 -78,-8 L-170,2 L-170,12 L-76,16 C-30,44 90,40 150,0Z', '#8d99a6') + path('M140,0 L196,-34 L186,0 L196,32Z', '#8d99a6') + path('M10,34 L-10,76 L50,42Z', '#8d99a6') + path('M40,-48 L70,-62 L84,-44Z', '#8d99a6') + dot(-50, -8, 2.5)
-b += sc(susu, 500, 440, 1) + sc(rohu(False), 90, 450, .45) + waves(320, 450, 3, 26, 26, 150, 210, '#fff') + n(500, 350, 'susu: tiny eyes, clicks and echoes', 26) + n(240, 385, 'clicks') + n(500, 560, 'muddy Ganga', 24)
+def susu(f='#97a3ae'):  # a Ganges river dolphin, looking left: long thin beak with teeth, round forehead, low ridge, broad flippers, flat tail flukes
+    b = path('M196,22 C226,-8 262,-26 300,-22 C286,-4 268,8 254,18 C276,24 292,38 300,56 C262,60 224,46 194,34Z', f) + path('M6,62 C0,96 -14,124 -40,138 L-4,142 L26,134 L54,118 C66,96 64,74 58,58Z', '#7e8a96')
+    b += path('M-92,20 C-90,-26 -66,-50 -34,-46 C-10,-60 20,-64 50,-62 L84,-76 L112,-54 C150,-40 180,-8 204,20 L200,36 C150,64 70,82 10,74 C-36,70 -70,60 -92,36Z', f) + path('M-66,54 C-30,70 40,76 96,62 C60,48 -20,40 -66,54Z', '#c3ccd3', 0)
+    b += path('M-88,18 C-140,14 -200,8 -236,2 L-240,10 C-200,24 -140,40 -84,42Z', f) + path('M-236,7 C-190,22 -130,30 -78,32', w=3) + ''.join(thin(-228 + k * 11, 9 + k * 1.6, -226 + k * 11, 2 + k * 1.4, '#ffffff', 3) + thin(-224 + k * 11, 11 + k * 1.6, -222 + k * 11, 18 + k * 2, '#ffffff', 3) for k in range(11))
+    return b + dot(-62, 14, 3.5) + path('M-40,-44 C-20,-30 -18,0 -30,30', w=2.5, col='#7e8a96') + path('M-20,-50 q6,-8 14,-4', w=4)
+b = rect(16, 20, 768, 262, '#2b3440', 12) + rect(16, 297, 768, 290, '#b3966a', 12) + sc(rohu(True, False, '#f3cfc8'), 300, 160, 1.15) + w(300, 62, 'cave fish: no eyes', 27) + w(610, 140, 'many sensors on') + w(610, 172, 'her lateral line') + w(610, 240, 'dark cave', 24)
+b += sc(susu(), 480, 430, .9) + sc(flip(rohu(False)), 90, 445, .5) + waves(262, 420, 3, 20, 20, 150, 210, '#fff') + waves(140, 462, 3, 18, 18, -30, 30, '#2c3357', 4) + n(540, 342, 'susu: the Ganga river dolphin', 27) + n(232, 365, 'clicks', 25, '#ffffff') + n(190, 540, 'echoes from the fish', 25, '#2c3357') + n(620, 570, 'muddy water', 24)
 P['expl.17'] = b
 def pond(x, y, W, H, sky, wat, land):
     return f'<svg x="{x}" y="{y}" width="{W}" height="{H}" viewBox="0 0 380 250" preserveAspectRatio="none"><rect width="380" height="250" fill="{sky}"/><rect y="110" width="380" height="140" fill="{land}"/><ellipse cx="200" cy="190" rx="165" ry="52" fill="{wat}" stroke="{INK}" stroke-width="3"/></svg>' + rect(x, y, W, H, 'none', 4)
@@ -290,7 +294,6 @@ for i, t in enumerate(('bare ears', 'palms forwards', 'palms backwards', 'paper 
     b += rect(x - 180, y - 115, 360, 250, '#fff', 10) + (sc(profile(), x - 20, y - 34, .8) if i in (0, 3) else cup(x - 20, y - 34, .8, i == 1)) + (sc(poly([(-10, -6), (-10, 8), (90, 40), (90, -40)], '#d9b071'), x - 30, y - 26, .85) if i == 3 else '') + rect(x - 110, y + 92, 220, 38, '#fff', 6) + n(x, y + 120, t, 25)
 P['setup.e3.0'] = b
 for i, f in ((3, 1), (4, 0)): P[f'setup.e3.{i}'] = cup(260, 260, 1.9, f) + clock(690, 260, 44) + waves(640, 260, 4, 20, 26, 150, 210) + n(690, 370, 'clock') + n(520, 560, 'palm faces the clock' if f else 'palm faces backwards', 28)
-b = P['setup.e3.3']
 bars('setup.e3.6', 'write in your own numbers', ['bare|ears', 'palms|forwards', 'palms|backwards', 'cone'], 'centimetres away')
 P['flow.e3'] = sc(fox(), 200, 320, 1.3) + sc(profile(), 590, 320, 1.3) + n(200, 575, 'a fox') + n(600, 575, 'you') + n(400, 60, 'Can you make your ear flaps bigger?', 28) + waves(380, 250, 3, 20, 20, 150, 210) + waves(400, 250, 3, 20, 20, -30, 30) + clock(390, 420, 34)
 def picture(): return rect(-90, -66, 180, 132, '#fff', 3) + el(0, 20, 74, 34, WATER) + rings(6, 20, 3, 12, 14)
@@ -312,6 +315,37 @@ P['setup.g2.3'] = child(210, 200, 1.5, PINK) + child(590, 200, 1.5, '#4fa845', '
 b = ground(440, '#efc98a') + child(170, 200, 1.2, TEAL, 'short', 'shut') + rect(110, 380, 120, 24, '#8a5a30', 4) + rect(124, 404, 14, 80, '#8a5a30', 2) + rect(202, 404, 14, 80, '#8a5a30', 2) + child(640, 190, 1.2, '#9c6bb0') + clock(560, 290, 32) + waves(520, 280, 3, 16, 20, 150, 210) + rect(600, 372, 80, 110, '#33507a', 8) + line([(170, 520), (600, 520)], 5) + ''.join(thin(170 + k * 28.7, 510, 170 + k * 28.7, 530, INK, 4) for k in range(16)) + n(385, 565, '3 metres, a mark every 20 centimetres', 26) + n(170, 110, 'eyes closed, bare ears', 25)
 P['setup.c1.1'] = b
 bars('setup.c1.4', 'write in your own numbers', ['own|ears', 'first|design', 'change|1', 'change|2'], 'centimetres away')
+
+# ---- redrawn in January: empty places for the child's own work
+WD = '#ecd2a0'
+b = bg(WD) + rect(20, 70, 760, 350, '#fffaf0', 6) + ''.join(line([(20 + 152 * k, 70), (20 + 152 * k, 420)], 4) for k in range(1, 5)) + line([(20, 128), (780, 128)], 4) + ''.join(n(96 + 152 * k, 108, t, 24) for k, t in enumerate(('fish', 'amphibians', 'reptiles', 'birds', 'mammals'))) + n(400, 46, 'Which group is best known for this sense?', 29)
+def slip(x, y, t, r=0): return g(rect(-82, -26, 164, 52, '#fff3c4', 4) + n(-60, 9, t, 26) + line([(-34, -6), (66, -6)], 3, 'stroke="#9aa3b5"') + line([(-34, 10), (46, 10)], 3, 'stroke="#9aa3b5"'), x, y, 1, r)
+b += ''.join(slip(x, y, t, r) for x, y, t, r in ((120, 480, '5', -6), (300, 472, '12', 5), (210, 548, '8', 3), (500, 480, '3', -4), (680, 474, '14', 6), (590, 550, '1', -3), (400, 548, '10', -5)))
+P['setup.a1.1'] = b
+b = bg(WD) + n(400, 54, 'The pond, as one animal might sense it', 31) + rect(110, 84, 580, 400, '#ffffff', 6) + n(400, 300, '?', 110, '#c3c9d6')
+for k, c in enumerate((HEAT, GOLD, '#3f8fc4', '#4fa845', '#5b46b8')): b += g(rect(-52, -9, 88, 18, c, 2) + poly([(36, -9), (58, 0), (36, 9)], c), 190 + k * 105, 522, 1, (-8, 5, -4, 7, -6)[k])
+P['setup.a1.2'] = b + n(400, 580, 'Which animal will you choose?', 29)
+b = ground(330, WD) + child(400, 130, 1.25, TEAL, 'short') + rect(70, 330, 660, 200, '#ffffff', 6)
+for k in range(3): x = 180 + k * 220; b += f'<rect x="{x - 90}" y="350" width="180" height="130" rx="8" fill="none" stroke="{INK}" stroke-width="3" stroke-dasharray="11 8"/>' + n(x, 440, '?', 66, RED) + n(x, 514, f'idea {k + 1}', 27)
+P['setup.c1.0'] = b + pencil(660, 290, 1.1, -25) + clock(110, 260, 40) + n(110, 190, 'clock') + n(660, 245, 'pencil') + n(400, 42, 'Which ears would hear a clock from far away?', 29) + n(400, 578, 'Draw two or three ideas.', 29)
+b = n(400, 54, 'How does a bird use her eyes and ears?', 31)
+win = rect(-64, -74, 128, 148, '#8a5a30', 4) + rect(-52, -62, 48, 58, '#cfe8f5', 2) + rect(4, -62, 48, 58, '#cfe8f5', 2) + rect(-52, 4, 48, 58, '#cfe8f5', 2) + rect(4, 4, 48, 58, '#cfe8f5', 2) + rect(-76, 74, 152, 14, '#a9743f', 2)
+nb = rect(-56, -72, 112, 144, '#3f8fc4', 6) + rect(-42, -62, 90, 124, '#fff', 3) + ''.join(line([(-32, -40 + 22 * k), (38, -40 + 22 * k)], 3, 'stroke="#b9c4d6"') for k in range(5))
+gr = ''.join(el(-50 + (k * 31) % 104, -14 + (k * 17) % 40, 8, 4.5, ('#f6ecd0', '#c9a95a')[k % 2], (k * 47) % 180).replace('class="o"', f'stroke="{INK}" stroke-width="1.6"') for k in range(26))
+spn = rect(-8, -10, 16, 120, '#cfd5df', 7) + el(0, -44, 27, 40, '#cfd5df') + el(0, -43, 17, 28, '#e8ecf2')
+for k, (t, a) in enumerate((('window', win), ('notebook', nb), ('pencil', pencil(0, 0, 1.15)), ('a few grains', gr), ('steel plate', el(0, 0, 92, 62, '#cfd5df') + el(0, 0, 66, 42, '#e8ecf2')), ('spoon', g(spn, 0, 0, 1, 55)))):
+    x = 145 + (k % 3) * 255; y = 180 + (k // 3) * 245; b += sc(a, x, y) + n(x, y + 122, t, 28)
+P['flow.p1'] = b
+b = bg('#dff0f7') + rect(-10, 410, 820, 200, '#d8b98a', 0) + line([(0, 410), (800, 410)], 4) + line([(237, 380), (237, 420), (217, 428)], 7, f'stroke="#c8553d"') + line([(237, 420), (259, 428)], 7, f'stroke="#c8553d"') + line([(269, 380), (269, 420), (251, 430)], 7, f'stroke="#c8553d"') + line([(269, 420), (293, 428)], 7, f'stroke="#c8553d"') + sc(pigeon(), 250, 292, 1.6)
+ex, ey = 250 + 64 * 1.6, 292 - 44 * 1.6
+b += child(590, 390, 1, HEAT) + dashed([(560, 378), (ex + 12, ey + 10)], RED, 5) + line([(300, 84), (ex - 3, ey - 12)], 3) + n(250, 68, 'which eye is towards you?', 29)
+P['setup.p1.1'] = b + n(590, 578, 'you, at a distance', 27) + n(250, 480, 'the pigeon', 27)
+def holder(x, y):  # a helper, both hands on the clock
+    t = tube('M-40,92 Q-96,120 -116,88', 26, '#9c6bb0') + tube('M36,92 Q10,150 -96,106', 26, '#9c6bb0')
+    return sc(rect(-10, 34, 20, 20, SKIN, 3) + path('M-46,190 L-46,70 Q-40,48 0,48 Q40,48 46,70 L46,190Z', '#9c6bb0') + head('short') + clock(-122, 62, 34) + t + circ(-112, 92, 13, SKIN) + circ(-94, 104, 13, SKIN), x, y)
+con = poly([(0, -9), (0, 9), (150, 62), (150, -62)], '#d9b071') + el(150, 0, 15, 62, '#b98d4c')
+b = ground(470, WD) + path('M104,480 C100,380 130,350 220,345 C300,350 330,390 330,480Z', HEAT) + sc(profile(), 220, 220, 1.3) + g(con, 208, 226, 1.1, 4) + tube('M276,440 Q340,400 288,272', 30, HEAT) + circ(284, 262, 20, SKIN) + sc(holder(0, 0), 660, 220, 1.35) + waves(460, 300, 3, 18, 20, 150, 210)
+P['setup.e3.5'] = b + n(185, 525, 'small end at the ear,', 27) + n(185, 560, 'never in it', 27) + n(620, 525, 'your helper holds', 27) + n(620, 560, 'the clock', 27) + n(400, 54, 'Wide end towards the clock', 31)
 
 if __name__ == '__main__':
     out = sys.argv[1]; os.makedirs(out, exist_ok=True)

@@ -414,10 +414,6 @@ Mr. Balaji went pale. 'Those three would have gone on my lorry,' he said slowly.
 
 That evening Ammamma sat on a stool and looked at Devika for a long time. 'So my nose had not stopped working,' she said. 'It had only got used to the place. And yours came in fresh from the street.'
 
-Mr. Balaji went pale. 'Those three would have gone on my lorry,' he said slowly. The boys carried the wet sacks into the sun to dry. The other thirty-seven were loaded, and the lorry left at half past six, with Mr. Balaji waving from the window.
-
-That evening Ammamma sat on a stool and looked at Devika for a long time. 'Why did your nose find it, and mine did not?' she asked. 'Mine did not stop working. It was only tired of the same smell,' she added to herself, as if she were learning it by heart.
-
 'From today,' she said, 'there are two rules in this warehouse. Before any lorry leaves, a nose that has just come in from outside sniffs the sacks first. And whoever has been inside all day goes out to the tea stall for ten minutes before deciding anything.'
 
 'And who is the fresh nose?' asked Devika, trying not to smile. 'I come at four every day.' Ammamma laughed for the first time that evening. 'Then you are hired. Your wages are one packet of banana chips.' And that is how a girl of nine became the Honest First Minute of the best spice warehouse in Kochi.

@@ -303,9 +303,9 @@
    "more": [
     "How does she breathe? She has no gills anywhere. On the top of her head there is a small opening, called a blowhole, and that is her nose. She comes up, breathes out and in through it, and goes down with her lungs full of air.",
     "How do her babies start? A baby dolphin grows inside her mother, is born live in the water, and then drinks milk from her. No fish does that.",
-    "And what covers her body? There are no scales, only smooth skin. Many dolphins are born with a few hairs around the mouth, and the Ganges river dolphin is one of them.",
+    "And what covers her body? There are no scales, only smooth skin. Many kinds of dolphin are born with a few hairs on the snout. The Ganges river dolphin is one of the kinds without them, and her lungs and her milk are enough to show that she is a mammal.",
     "Even her tail gives a clue. A fish's tail stands upright and sweeps from side to side. A dolphin's tail lies flat, and it goes up and down when she swims.",
-    "So she breathes air with lungs, feeds her baby milk and has some hair, and all of these are clues for a mammal. Living in the sea tells you where to look for her, but it can't tell you which animals are her relatives."
+    "So she breathes air with lungs and feeds her baby milk, and both of these are clues for a mammal. Living in water tells you where to look for her, but it can't tell you which animals are her relatives."
    ],
    "examples": [
     "A dugong, who eats sea grass along the coast of Tamil Nadu, is a mammal with lungs, just like the dolphin.",
@@ -325,7 +325,8 @@
      "art": "A rohu's tail standing upright with an arrow from side to side, and a dolphin's tail lying flat with an arrow up and down.",
      "caption": "The two tails move in different directions."
     }
-   ]
+   ],
+   "definition": "A dolphin is a mammal, because she breathes air with lungs and feeds her baby milk."
   },
   {
    "concept": "Why a dolphin looks like a shark",
@@ -745,8 +746,8 @@
        "b": "Mammal. She has fur and feeds her babies milk. Her wing is really a hand, with very long finger bones and skin stretched between them."
       },
       {
-       "f": "A Ganges river dolphin\nMoves: swims\nHome: river water, all the time\nCover: smooth skin, with a few hairs round the mouth at birth, as many dolphins have\nBreathes with: lungs, through a blowhole\nYoung: born live, and fed milk",
-       "b": "Mammal. She lives in water, but she breathes air with lungs and feeds her baby milk. She has to come up about every minute or two."
+       "f": "A bottlenose dolphin\nMoves: swims\nHome: the sea, all the time\nCover: smooth skin, with a few hairs on the snout at birth\nBreathes with: lungs, through a blowhole\nYoung: born live, and fed milk",
+       "b": "Mammal. She lives in water, but she breathes air with lungs and feeds her baby milk. She has to keep coming up to the surface for air."
       },
       {
        "f": "A platypus\nMoves: swims\nHome: streams in Australia\nCover: thick fur\nBreathes with: lungs\nYoung: hatch from eggs, and are fed milk",
@@ -892,7 +893,7 @@
      "parent": "The cards with hard cases are the platypus, the dolphin, the penguin, the ostrich, the viper, the sea turtle, the caecilian, the seahorse and the climbing perch. When a child is fooled, ask which fact fooled them, and which fact they should have trusted instead.",
      "check": {
       "t": "mcq",
-      "q": "A card says: She lives in river water all the time. She breathes with lungs, through a blowhole. Her young are born live and fed milk. Which group is she in?",
+      "q": "A card says: She lives in the sea all the time. She breathes with lungs, through a blowhole. Her young are born live and fed milk. Which group is she in?",
       "options": [
        "Mammal, because she breathes air and feeds milk",
        "Fish, because she lives in water",
@@ -1749,7 +1750,7 @@
      "do": "Turn the cards over and check your piles. The name of each group is on the back. How many piles did you make? All eight of these animals have no backbone. So would you say they are one family, or not?",
      "say": "Is a snail more like an ant than a fish is?",
      "kid": "Turn the cards over and check your piles. The name of each group is on the back. How many piles did you make? All eight of these animals have no backbone. So would you say they are one family, or not?",
-     "parent": "There should be 5 piles. Sponges, the sixth group on the card, are not in this game.",
+     "parent": "There should be 5 piles. Sponges, the sixth group in this lesson, are not in this game.",
      "context": "In this step you check the piles.",
      "after": "There are five piles for only eight animals. 'No backbone' tells you one thing that all of them don't have, and that isn't enough to make them one family. An ant and a starfish are about as different from each other as a fish is from a snail."
     }
@@ -1780,7 +1781,7 @@
     }
    ],
    "record": "Two rows of four small pictures in order, with the group written under each row.",
-   "context": "You lay out the life of a frog and the life of a butterfly, and see what happens if you sort an animal by looking at only one part of it.",
+   "context": "You lay out the life of a frog and the life of a butterfly, and see what happens if you sort an animal by looking at only one part of her life.",
    "setup": [
     {
      "art": "Eight small cards, four for a frog's life and four for a butterfly's life.",
@@ -2044,7 +2045,7 @@
    "general": [
     "For birds, ask about what covers the body.",
     "For mammals, ask how the babies are fed.",
-    "For fish, start with 'animals that breathe with gills'. Two animals who aren't fish get in. Who are they, and what can you add to keep them out?"
+    "For fish, start with 'animals that breathe with gills'. Some animals who aren't fish get in too. Who are they, and what can you add to keep them out?"
    ],
    "creative": [
     "For reptiles, look closely at the word before 'scales' on the cards.",
@@ -2082,7 +2083,7 @@
      "say": "Who broke your rule? What is different about her?",
      "kid": "Read each card. If the animal passes your rule, put her in one pile, and if not, in another. Then turn all the cards over. Count the animals you let in by mistake and the ones you left out. If there are any, change your rule and test it again. You can change it three times.",
      "context": "In this step you test and mend your rule.",
-     "parent": "For fish, the crab and the octopus also breathe with gills, so the rule needs a backbone as well. For amphibians, moist skin also lets in the earthworm, and adding lungs keeps her out."
+     "parent": "For fish, the crab and the octopus also breathe with gills (and the starfish has tiny skin gills), so the rule needs a backbone as well. For amphibians, moist skin also lets in the earthworm, and adding lungs keeps her out."
     },
     {
      "id": "s3",
@@ -3488,7 +3489,7 @@
  },
  "playtest": "Read as a parent and child in a city flat would use it, but not yet tried at home. The Rule Test needs the animal cards from the Group Detective game, so print them first. Every expected count was worked out card by card: rule 1 lets in 6 and leaves out 0, rule 2 lets in 1 and leaves out 2, rule 3 lets in 3 and leaves out 1, rule 4 lets in 2 and leaves out 0, and rule 5 has none. The line 'Young' on the Russell's viper and whale shark cards must not mention milk, or the milk rules break. Hold Your Breath is done sitting down, with a stop whenever the child wants to, and the star jumps are skipped for a child with asthma. Lump or Powder: warm tap water dissolves a crushed cube in under a minute and a whole cube in about 4 to 8 minutes, but these times were reasoned, not measured, and kalkandu takes much longer than a sugar cube, so write down what you really see. The floor game needs chalk or masking tape. Checked by a second reader: the 2022 Palk Bay dugong reserve, the dive times, the lung area range, the Himalayacetus jaw and the caecilian scales. Still to check before the unit goes live: the counts of 1.5 million named animals and about 75,000 with a backbone, the exact wording of the Caldwell telegram, the Tamil name kadal pasu, and the wording of the Tattvartha Sutra and Sutta Nipata lines. The videos have no address yet.",
  "how_we_found_out": {
-  "story": "In 1799, in London, a scientist named George Shaw was looking at the dried skin of an animal from Australia. It had fur like an otter's, a flat bill like a duck's and webbed feet. He wondered if somebody had sewn parts of different animals together to play a trick, and he checked for stitches. There were none. This was a platypus.\n\nThe next question was how her babies start. The Aboriginal people, whose home Australia has been for many thousands of years, knew that she lays eggs, and they had told the Europeans who asked. But most scientists in Europe didn't believe it. They had a rule that an animal with fur and milk gives birth to live babies, and they kept to the rule for more than 80 years.\n\nIn 1884 a young Scottish scientist, William Caldwell, went to Queensland in Australia. He couldn't find the animals by himself. A large group of Aboriginal people, who knew exactly where to look, found platypuses and echidnas for him. That August he had a platypus and her eggs in front of him, and he sent a short telegram to a meeting of scientists in Montreal, Canada, to say that these animals lay eggs. So scientists changed their rule. Now what decides a mammal is that she feeds her babies milk.",
+  "story": "In 1799, in London, a scientist named George Shaw was looking at the dried skin of an animal from Australia. It had fur like an otter's, a flat bill like a duck's and webbed feet. He wondered if somebody had sewn parts of different animals together to play a trick. But it was a real animal, the platypus.\n\nThe next question was how her babies start. The Aboriginal people, whose home Australia has been for many thousands of years, knew that she lays eggs, and they had told the Europeans who asked. But most scientists in Europe didn't believe it. They had a rule that an animal with fur and milk gives birth to live babies, and they kept to the rule for more than 80 years.\n\nIn 1884 a young Scottish scientist, William Caldwell, went to Queensland in Australia. He couldn't find the animals by himself. A large group of Aboriginal people, who knew exactly where to look, found platypuses and echidnas for him. That August he had a platypus and her eggs in front of him, and he sent a short telegram to a meeting of scientists in Montreal, Canada, to say that these animals lay eggs. So scientists changed their rule. Now what decides a mammal is that she feeds her babies milk.",
   "who": "The Aboriginal people of Australia, who knew it first and found the animals, George Shaw, and William Caldwell",
   "when": "1799 (the first skin described) and 1884 (the eggs shown)",
   "wrong_idea": "People in Europe thought that an animal with fur and milk always gives birth to live babies, so an animal who lays eggs could never be a mammal.",
