@@ -213,8 +213,8 @@ const W = +process.env.W || 360;
           for (const s of x.flow.filter((s) => s.parent)) {
             out.notes++;
             const card = box.querySelector(`[data-step="${s.id}"]`);
-            if (![...card.querySelectorAll("details p")].some((e) => e.textContent === s.parent))
-              out.lost.push(`${i} ${x.id}.${s.id}`);
+            const shown = [...card.querySelectorAll("details p")].map((e) => e.textContent);
+            if (!s.parent.split("\n\n").every((t) => shown.includes(t))) out.lost.push(`${i} ${x.id}.${s.id}`);
           }
           if (pg.scrollWidth > pg.clientWidth + 1) out.wide.push(`${i} ${x.id}`);
           box.remove();

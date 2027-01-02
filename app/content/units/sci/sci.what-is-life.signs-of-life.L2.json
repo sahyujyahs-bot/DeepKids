@@ -628,7 +628,14 @@
        "b": "Nothing is missing. An old potato pushes out shoots, breathes, and can make new potatoes in soil. Alive.",
        "img": {
         "src": "media/cards/signs-of-life-L2-g1-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.881,
+        "crop": [
+         0.2288,
+         0.0267,
+         0.5538,
+         0.8383
+        ]
        }
       },
       {
@@ -660,7 +667,14 @@
        "b": "Nothing is missing. There's a resting plant inside, and in soil she can grow into a new palm. Alive.",
        "img": {
         "src": "media/cards/signs-of-life-L2-g1-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.406,
+        "crop": [
+         0.1412,
+         0.175,
+         0.7138,
+         0.6767
+        ]
        }
       },
       {
@@ -683,7 +697,14 @@
        "b": "Nothing is missing. A mushroom is part of a fungus, a living being who is not a plant and not an animal. A fresh one still breathes. Alive.",
        "img": {
         "src": "media/cards/signs-of-life-L2-g1-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.622,
+        "crop": [
+         0.11,
+         0.1467,
+         0.8212,
+         0.675
+        ]
        }
       }
      ]
@@ -774,98 +795,184 @@
        "f": "Sign: Eats",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-00.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.487,
+        "crop": [
+         0.0562,
+         0.0717,
+         0.9125,
+         0.8183
+        ]
        }
       },
       {
        "f": "Plant: A neem leaf making food from sunlight, air and water",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-01.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.319,
+        "crop": [
+         0.0375,
+         0.0417,
+         0.8425,
+         0.8517
+        ]
        }
       },
       {
        "f": "Sign: Breathes",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-02.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.284,
+        "crop": [
+         0.1612,
+         0.23,
+         0.7412,
+         0.77
+        ]
        }
       },
       {
        "f": "Plant: Moong sprouts in a shut dabba giving out carbon dioxide",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-03.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Sign: Grows",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-04.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.373,
+        "crop": [
+         0.0562,
+         0.0767,
+         0.8875,
+         0.8617
+        ]
        }
       },
       {
        "f": "Plant: A coconut palm with a new leaf at the top",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-05.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.498,
+        "crop": [
+         0.0,
+         0.11,
+         1.0,
+         0.89
+        ]
        }
       },
       {
        "f": "Sign: Moves",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-06.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.708,
+        "crop": [
+         0.055,
+         0.06,
+         0.835,
+         0.6517
+        ]
        }
       },
       {
        "f": "Plant: A money plant whose leaves have turned to the window",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-07.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.333
        }
       },
       {
        "f": "Sign: Senses",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.669,
+        "crop": [
+         0.1088,
+         0.2083,
+         0.7362,
+         0.5883
+        ]
        }
       },
       {
        "f": "Plant: A karela tendril that felt a string and curled round it",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-09.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.58,
+        "crop": [
+         0.2238,
+         0.0033,
+         0.4275,
+         0.9833
+        ]
        }
       },
       {
        "f": "Sign: Gets rid of waste",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-10.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.855,
+        "crop": [
+         0.2412,
+         0.1933,
+         0.5175,
+         0.8067
+        ]
        }
       },
       {
        "f": "Plant: Tulsi leaves letting out the oxygen that's left over",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-11.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.951,
+        "crop": [
+         0.23,
+         0.0983,
+         0.6375,
+         0.8933
+        ]
        }
       },
       {
        "f": "Sign: Has young",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-12.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.732,
+        "crop": [
+         0.0312,
+         0.1633,
+         0.9462,
+         0.7283
+        ]
        }
       },
       {
        "f": "Plant: A mango tree with a seed inside each mango",
        "img": {
         "src": "media/cards/signs-of-life-L2-g2-0-13.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.754,
+        "crop": [
+         0.0,
+         0.24,
+         1.0,
+         0.76
+        ]
        }
       }
      ]
