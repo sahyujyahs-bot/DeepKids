@@ -1,223 +1,348 @@
-# Five ways to build an animal: sponges, stingers, shells, armour and stars, and the octopus with three hearts and clever arms
+# Five ways to build an animal: sponges, stingers, shells, armour and stars, and the octopus with three hearts
 `sci.animals.invertebrates.L5`
 
-**Summary.** An octopus has three hearts and eight arms that can bend at any place. So who is in charge, her brain or her arms? In this lesson you will sort animals without backbones into five groups, and test with a coin and chana whether a hand works better when ordered or left to feel.
+**Summary.** An octopus has three hearts, and eight arms that can bend at any place. So who decides what the arms do, her brain or the arms themselves? In this lesson you sort animals without backbones into five groups by how their bodies are built, and you test with a coin and some chana whether a hand works better when someone orders every move or when the hand feels the way.
 
-**Intro.** *Shut your eyes and do up a shirt button. Your fingers find the hole and push the button through, and you never say a word to them. Now think of an octopus feeling for a crab inside a dark crack in the rocks. She has eight arms with no bones, and every arm can bend at any place along its length. How can one animal run eight such arms at the same time? What do you think her brain decides, and what do her arms decide?*  In this lesson you meet five big groups of animals without backbones. Each group runs a body in a different way. Then you test how the octopus might share the work between her brain and her arms.
+**Intro.** *Shut your eyes and do up a shirt button. Your fingers find the hole and push the button through, and you never had to tell each finger what to do, right? Now think of an octopus feeling for a crab inside a dark crack in the rocks. She has eight arms with no bones in them, so every arm can bend at any place along its whole length, and all eight can be busy at once. What do you think her brain decides, and what do her arms decide?*  In this lesson you meet five big groups of animals without backbones, and see how each group eats, moves and sends messages through the body. You also test two ways of controlling a hand, to see how an octopus might share the work between her brain and her arms.
 
-**The big question, asked again at the end.** An octopus has eight arms, and each can bend at any place. How can she run them all at the same time? What does her brain decide, and what do her arms decide?
+**The big question, asked again at the end.** An octopus has eight arms, and each one can bend at any place. What does her brain decide, and what do her arms decide?
 
-**The idea a true answer holds (only IAm sees this).** A brain that orders every small bend is too slow, because the brain cannot feel what each arm touches. In the Boss or Hand test, the coin came up sooner when the boss gave only the aim and the hand felt the way. An octopus shares the work this way too. About two thirds of her nerve cells are in her arms, and each arm works out its own bends. How much her brain knows about each arm is still being worked out.
+**The idea a true answer holds (only IAm sees this).** Her brain mostly decides where to send an arm and what for, and the arm works out the small bends and the gripping. About two thirds of her nerve cells are in her arms, so an arm can feel, sense the taste of a crab and hold on without waiting for the brain. If the brain had to order every bend of eight arms, she would be far too slow. Scientists still don't know how much her brain knows about each arm.
 
 ## Learning outcomes
 0. I can name the five big groups of animals without backbones in this lesson, and give one body clue for each group.
-1. I can explain how a sponge feeds with no mouth, no gut and no nerve cells, and why a sponge is still an animal.
+1. I can explain how a sponge feeds with no mouth, no stomach and no nerve cells, and why a sponge is still an animal.
 2. I can explain how a stinging cell fires, and how coral animals build a reef.
 3. I can describe the body plan of a mollusc, and say how an octopus fits that plan.
-4. I can say why arthropods have so many kinds, how an echinoderm moves by water power, and why a starfish is a closer relative of mine than a crab is.
+4. I can say why there are so many kinds of arthropod and how water moves a starfish's feet. I can also say why a starfish is a closer relative of mine than a crab is.
 5. I can explain why an octopus has three hearts and blue blood.
 6. I can run a fair test of two ways to control a hand, and use the results to explain how an octopus shares work between her brain and her arms.
 7. I can compare how messages travel in a sponge, a jellyfish, a starfish, an insect and an octopus, and explain what scientists still argue about.
 
 ## Terms
-- **Phylum**: A very big group of animals who share one basic body layout. The plural is phyla. *e.g.* Snails, clams and octopuses all belong to the phylum of molluscs.
-- **Tissue**: Many cells of the same kind that are joined together and do one job. *e.g.* Muscle is a tissue. A sponge has cells but no true tissues.
+- **Phylum**: A very big group of animals who share one basic body layout, because they share the same ancestors. For more than one we say phyla. *e.g.* Snails, clams and octopuses all belong to the phylum of molluscs.
+- **Tissue**: Many cells of the same kind, joined together and doing one job. *e.g.* Muscle is a tissue: many muscle cells side by side that pull together. A sponge has cells but no true tissues.
 - **Organ**: A body part made of several tissues that work together on one job. *e.g.* A heart, a gill and an eye are organs.
-- **Filter feeder**: An animal who feeds by straining tiny bits of food out of water. *e.g.* A sponge, a mussel and a barnacle are filter feeders.
-- **Collar cell**: A cell lining the inside of a sponge. It has one whip-like thread that beats, and a ring of tiny fingers that catches food. *e.g.* Millions of collar cells beating together pull water through a sponge.
-- **Osculum**: The large opening at the top of a sponge, where the filtered water flows out. *e.g.* Water enters a sponge by thousands of small pores and leaves by the osculum.
-- **Spicule**: A tiny hard needle or star inside a sponge. Spicules are made of glass-like silica or of chalky calcium carbonate. *e.g.* Thousands of spicules make up the skeleton of many sponges.
-- **Cnidarian**: An animal with a soft body in two layers, one opening and stinging cells. You say it 'nye-DAIR-ee-an'. *e.g.* Jellyfish, corals, sea anemones and hydras are cnidarians.
-- **Nematocyst**: The tiny capsule inside a stinging cell. It holds a coiled hollow thread that shoots out when touched. *e.g.* A jellyfish tentacle carries thousands of nematocysts.
-- **Nerve net**: Nerve cells spread through a body like a net, doing the job a brain does in other animals. *e.g.* A jellyfish and a sea anemone each have a nerve net.
-- **Mantle**: The fold of skin that covers a mollusc's soft body. In most molluscs the mantle makes the shell. *e.g.* A snail's mantle adds new shell at the opening as the snail grows.
-- **Radula**: A ribbon in a mollusc's mouth covered with rows of tiny teeth, used for scraping or cutting food. *e.g.* A garden snail scrapes a leaf with a radula. An octopus has one behind her beak.
-- **Cephalopod**: A mollusc with a large head and a ring of arms around the mouth. The word means 'head-foot'. *e.g.* Octopuses, squid, cuttlefish and the nautilus are cephalopods.
-- **Jointed limb**: A leg or other limb made of stiff pieces that bend only where the pieces meet. *e.g.* A crab's leg and an ant's leg are jointed limbs.
-- **Echinoderm**: A sea animal with a body in five matching parts, chalky plates in the skin, and tube feet. You say it 'eh-KY-no-derm'. *e.g.* Starfish, sea urchins, brittle stars and sea cucumbers are echinoderms.
-- **Water vascular system**: The set of water-filled canals inside an echinoderm. Muscles squeeze the water to push the tube feet out. *e.g.* A starfish walks by pushing water into hundreds of tube feet.
-- **Ganglion**: A knot of nerve cells packed close together. The plural is ganglia. *e.g.* An octopus arm has a ganglion beside every sucker.
+- **Filter feeder**: An animal who feeds by straining tiny bits of food out of the water. *e.g.* Sponges, mussels and barnacles are filter feeders.
+- **Collar cell**: A cell on the inside wall of a sponge, with one long thread that beats and a ring of tiny fingers around the thread. The beating pulls water in and the ring catches the food. *e.g.* Millions of collar cells beating at the same time pull water through a sponge.
+- **Osculum**: The large opening of a sponge, where the used water flows out. *e.g.* Water enters a sponge through thousands of small pores and leaves through the osculum.
+- **Spicule**: A tiny hard needle or star inside a sponge. Some are made of silica, the stuff in glass, and some of calcium carbonate, the stuff in chalk. *e.g.* Thousands of spicules hold up the body of many sponges.
+- **Cnidarian**: An animal with a soft body in two layers, one opening for food and waste, and stinging cells. You say it 'nye-DAIR-ee-an'. *e.g.* Jellyfish, corals, sea anemones and hydras are cnidarians.
+- **Nematocyst**: The tiny capsule (a closed case) inside a stinging cell. A hollow thread is packed inside, and shoots out when something touches the cell. You say it 'NEM-a-toe-sist'. *e.g.* One jellyfish tentacle carries thousands of nematocysts.
+- **Nerve net**: Nerve cells joined up like a net all through a body. The whole net senses and answers together, without a brain in the middle. *e.g.* A jellyfish and a sea anemone each have a nerve net.
+- **Mantle**: The fold of skin that covers the soft body of a mollusc. In most molluscs the mantle makes the shell. *e.g.* As a snail grows, the mantle adds new shell at the opening.
+- **Radula**: A ribbon in the mouth of a mollusc, covered with rows of tiny teeth and used for scraping or cutting food. You say it 'RAD-yoo-la'. *e.g.* A garden snail scrapes a leaf with the radula. An octopus has one too, behind her beak.
+- **Cephalopod**: A mollusc with a large head and a ring of arms around the mouth. The word means 'head-foot', because the foot of their ancestors turned into the arms. *e.g.* Octopuses, squid, cuttlefish and the nautilus are cephalopods.
+- **Jointed limb**: A leg or other limb made of stiff pieces that bends only where two pieces meet, as your arm bends at the elbow. *e.g.* A crab's leg and an ant's leg are jointed limbs.
+- **Echinoderm**: A sea animal with a body in five matching parts, chalky plates in the skin, and many small tube feet. You say it 'eh-KY-no-derm'. *e.g.* Starfish, sea urchins, brittle stars and sea cucumbers are echinoderms.
+- **Water vascular system**: The water-filled canals inside an echinoderm. Small muscles squeeze the water, and the water pushes the tube feet out. *e.g.* A starfish walks by pushing water into hundreds of tube feet.
+- **Ganglion**: A knot of nerve cells packed close together. For more than one we say ganglia. *e.g.* Each arm of an octopus has a ganglion for every sucker.
 - **Nerve cord**: A thick bundle of nerve cells and nerve fibres that runs along a body or a limb. *e.g.* A nerve cord runs down the middle of each octopus arm.
-- **Haemocyanin**: The substance that carries oxygen in the blood of octopuses, snails, crabs and spiders. It holds copper, and it is blue when it carries oxygen. *e.g.* Haemocyanin makes an octopus's blood blue.
-- **Gill heart**: One of the two small hearts of an octopus. Each one pushes blood through one gill. Scientists call it a branchial heart. *e.g.* The two gill hearts send blood through the gills before the main heart sends it round the body.
+- **Haemocyanin**: The substance that carries oxygen in the blood of octopuses, snails, crabs and spiders. There is copper in haemocyanin, and the colour is blue when oxygen is on board. You say it 'hee-mo-SY-a-nin'. *e.g.* Haemocyanin makes the blood of an octopus blue.
+- **Gill heart**: One of the two small hearts of an octopus. Each one pushes blood through one gill. Scientists call it a branchial heart. *e.g.* The two gill hearts send blood through the gills, and then the main heart sends the blood round the body.
 
 ## Explanations
 ### A phylum is a big group of animals built on one body plan · *defined*
-**Definition:** A phylum is a very large group of animals who share the same basic body layout, because they all come from the same ancestors.
+**Definition:** A phylum is a very big group of animals who share the same basic body layout, because they come from the same ancestors.
 
-'Invertebrate' only says what an animal lacks, which is a backbone. It does not say what the animal has. So scientists sort animals by how the body is built. A body plan is the basic layout of a body: how many layers, how many openings, what holds the body up and where the nerve cells are. Animals who share a body plan are put in one phylum. Why does the plan matter more than the look? A body plan is passed down from parents to young over hundreds of millions of years, while size, colour and home change much faster. So a shared plan is a sign of shared ancestors. Scientists count about 35 phyla of animals. This lesson visits five of them: sponges, cnidarians, molluscs, arthropods and echinoderms. Animals with backbones are only part of one more phylum, the chordates. Earthworms belong to yet another, the segmented worms.
-- e.g. A cuttlefish looks like a fish, but her body plan is a mollusc's, so she is grouped with snails.
-- e.g. A barnacle on a rock looks like a small shellfish. As a baby the barnacle swims with jointed legs, so barnacles are arthropods.
-- e.g. A whale and a mouse look very different, yet both are chordates, in the same phylum as you.
-### Sponges: a body of cells with no mouth, gut, muscles or nerve cells · *defined*
-**Definition:** A sponge is an animal whose body is a wall of cells around water canals. Water flows in through many small pores and out through one or a few large openings.
+Look at an ant, a snail and an earthworm. None of them has a backbone, the row of bones you can feel down the middle of your back, so we call them invertebrates, which only means 'animals without a backbone'. But that word tells us what they don't have. It says nothing about what they do have, and a snail and an ant are built in completely different ways.
 
-A sponge sits fixed to a rock and never chases food. So how does a sponge eat? The inside canals are lined with collar cells. Each collar cell beats one whip-like thread, and millions of threads together pull water in through thousands of small pores. A ring of tiny fingers on each collar cell catches bacteria and other specks of food. Other cells crawl through the body and carry the food around. The used water leaves through a large opening called the osculum. Why one big exit? The water shoots out in a strong jet and travels far away, so the sponge does not take in the same used water again. A sponge has no mouth, no gut, no heart, no muscles and no nerve cells. A sponge is still an animal, because a sponge is made of many cells, eats other living things, and makes eggs and sperm. Over 9,000 kinds have been named. Nearly all live in the sea, and a few live in lakes and rivers.
-- e.g. Measured sponges pump between about a third of their own volume and 35 times their own volume of water every minute.
-- e.g. Sponges take out between three quarters and nearly all of the bacteria in the water that passes through them.
-- e.g. The old bath sponge is the soft skeleton of a sea sponge. Most 'sponges' in shops today are made in factories, and a loofah is the dried fruit of a climbing plant.
-### How a sponge acts as one body without nerve cells · *idea*
-A sponge acts as one body, passing messages with chemical signals and ion flow instead of nerve cells. Dirt that is too big to eat gets trapped in slime on the sponge's surface. Every few hours the whole sponge slowly squeezes and relaxes, and the slime comes loose with the dirt. In 2022, Niklas Kornder and his team filmed tube sponges in the Caribbean doing this. Each squeeze took about half an hour, and they called it a sneeze. How do cells far apart act together? Scientists think one cell lets out a chemical, the next cell senses that chemical and lets out more, and so the signal spreads slowly from cell to cell. The details are still being worked out. Sponge cells also know their own body. In 1907, Henry Van Peters Wilson pressed a red sponge through fine cloth until the sponge was a cloud of loose cells. The cells crawled together into clumps, and in a few weeks the clumps had grown into small working sponges. When he mixed the cells of two kinds of sponge, the cells sorted themselves out by kind.
-- e.g. A sponge sneeze starts every three to eight hours and lasts about half an hour.
-- e.g. Sally Leys and her students in Canada filmed a small freshwater sponge doing the same slow squeeze in a dish in the laboratory.
-- e.g. Your own cells also signal each other with chemicals. Hormones in your blood work this way.
-- **Sally Leys and other sponge scientists:** Sponge cells pass chemical signals to their neighbours, and that is enough to make the whole body squeeze together. Sponges have many of the genes that other animals use in nerve cells, and they pass signals between cells as chemicals instead.
-- **A question still open:** Nobody has traced the whole path of the signal from the first cell to the last. Scientists also do not agree on whether the ancestors of sponges once had nerve cells and lost them.
-### Cnidarians: two layers, one opening and stinging cells · *defined*
-**Definition:** A cnidarian is an animal with a soft body built in two layers, one opening that serves as both mouth and exit, and stinging cells.
+So scientists ask how the body is built. How many openings does the body have? What holds the body up, a shell, a skeleton, water? Are there nerve cells, the cells that carry quick messages, and where are they? The answers together are called the body plan, and animals who share one body plan are put in one very big group called a phylum (for more than one we say phyla).
 
-Jellyfish, sea anemones, corals and the tiny freshwater hydra are cnidarians. More than 10,000 kinds have been named. Unlike a sponge, a cnidarian has true tissues, a mouth and a stomach space. Food goes in through the one opening, and what cannot be digested comes out the same way. A cnidarian also has muscle cells and nerve cells. The nerve cells are spread through the body as a nerve net, a different arrangement from a brain, for the same job. So a touch on one side of a sea anemone spreads through the net, and the whole animal closes. What sets this phylum apart is the stinging cell. Each one holds a capsule called a nematocyst, with a hollow thread coiled inside and squeezed under very high pressure. A touch opens the lid. The thread turns inside out and shoots into the prey. In 2006, Timm Nüchter and his team in Germany filmed this in a hydra. It took about 700 billionths of a second, which is one of the fastest movements known in any animal.
-- e.g. A bluebottle on a beach in Mumbai or Goa can still sting after being washed up, because each nematocyst fires by itself when touched.
-- e.g. A sea anemone and a jellyfish have the same plan. The anemone sits mouth up, and the jellyfish swims mouth down.
-- e.g. A used nematocyst cannot be loaded again. The animal grows a new stinging cell to replace it.
+But why should we care about the plan more than the looks? Because the body plan is passed from parents to their young and hardly changes, even over hundreds of millions of years, while size and colour and home change much faster. A cuttlefish has the shape of a fish and lives among fish, but inside her body she has the same parts as a snail. So when two animals share a plan, it's a strong sign that they come from the same ancestors long ago.
+
+Scientists count about 35 phyla of animals, and we visit five of them: sponges, cnidarians (jellyfish and their relatives), molluscs (snails and their relatives), arthropods (insects, crabs and spiders) and echinoderms (starfish and their relatives). And where are you? You belong to one more phylum, the chordates, along with every other animal who has a backbone. Earthworms have a phylum of their own too, the segmented worms.
+- e.g. A whale and a mouse look very different, yet both have a backbone, so both are in the same phylum as you.
+- e.g. A barnacle on a rock looks like a small shellfish. Inside the shell is an animal with jointed legs, so barnacles belong with crabs and prawns.
+### How a sponge eats with no mouth and no stomach · *defined*
+**Definition:** A sponge is an animal whose body is a wall of cells around water canals. Water comes in through many small pores and goes out through one or a few large openings.
+
+A sponge sits on a rock under water and stays there for life. There are no eyes, no legs, no heart, no muscles, no nerve cells, and when you look for a mouth there isn't one either. So how does a sponge eat?
+
+The body of a sponge is a wall full of tiny holes, called pores, and thousands of them lead into canals inside. Lining those canals are special cells called collar cells. (A cell is a tiny living part that bodies are built from, and you are made of trillions of them.) Each collar cell has one long thread that beats like a whip, and when millions of threads beat at the same time they pull sea water in through the pores.
+
+That water is full of bacteria, living beings far too small to see, and they are the food. Around the thread of each collar cell there is a ring of tiny fingers, set so close together that water can slip between them but bacteria get stuck. The cell takes them in, and other cells crawl through the body carrying the food to everyone else.
+
+The used water then leaves through a large opening called the osculum. Many small ways in, and one big way out, but why? All the water comes together there and shoots out in a strong jet, so it lands far away and the sponge doesn't pull the same used water in again.
+
+Then is a sponge really an animal? For about two thousand years most people said no, a sponge is a plant, because sponges stay in one place. But plants make their own food from sunlight and a sponge can't. A sponge is made of many cells, eats other living beings, and makes eggs and sperm (the two kinds of cell that join to start a new animal), just as animals do. Moving about and having a brain are not what makes an animal.
+
+More than 9,000 kinds of sponge have been named. Nearly all live in the sea, and a few live in lakes and rivers. Not every one of them filters water. About 160 kinds, most of them in the deep sea where there is little food in the water, catch tiny shrimps on hooked needles instead.
+- e.g. Scientists measured living sponges. In one minute some pumped a third of their own volume of water, and some pumped 35 times their own volume.
+- e.g. The sponges took out between three quarters and nearly all of the bacteria in that water.
+- e.g. The old kind of bath sponge is the soft skeleton of a sea sponge. Most sponges in shops today are made in factories, and a loofah is the dried fruit of a climbing plant.
+### How a sponge sneezes without any nerve cells · *idea*
+Dirt gets into a sponge too, and some of the bits are too big to eat. They get caught in slime on the surface. Then, every three to eight hours, the whole sponge slowly squeezes and relaxes, and the slime comes loose and carries the dirt away. In 2022 Niklas Kornder and his team filmed tube sponges in the Caribbean Sea doing this. One squeeze took about half an hour, and they called it a sneeze.
+
+But a sponge has no nerve cells to carry the message 'squeeze now'. So how do cells at the bottom know what cells at the top are doing? Scientists think one cell lets out a chemical, the cell beside it senses that chemical and lets out some more, and so the message moves from neighbour to neighbour through the whole body. That's slow, which fits with a sneeze that lasts half an hour. Nobody has followed the message all the way yet.
+
+Your own body does this too. Hormones are chemicals that some of your cells let out into the blood, and other cells far away sense them and change what they do.
+- e.g. Sally Leys and her students in Canada filmed a small freshwater sponge doing the same slow squeeze in a dish in their laboratory.
+- **Sally Leys and other sponge scientists:** Chemical messages passed between neighbours are enough to make the whole body squeeze. Sponges also have many of the genes (written instructions in a cell) that other animals use in nerve cells, though sponges have no nerve cells.
+- **A question still open:** Did the ancestors of sponges never have nerve cells, or did they have them and lose them? Scientists don't agree.
+### Sponge cells who find each other again · *idea*
+In 1907 a scientist called Henry Van Peters Wilson took a living red sponge and pressed the sponge through very fine cloth. What came out on the other side was a cloud of loose cells in the water. You'd think that was the end of the sponge, wouldn't you?
+
+But the cells were alive. They crawled about, and when they met they stuck together in clumps. In a few weeks the clumps had grown into small working sponges, pumping water again.
+
+Then what happens if you mix the cells of two kinds of sponge? Wilson tried that with the red kind and a yellow kind, and the cells sorted themselves out, red with red and yellow with yellow. Each cell carries molecules on the outside (a molecule is a tiny piece of a substance) that fit the molecules of the same kind of sponge, so a sponge can tell what belongs to the body and what doesn't.
+- e.g. Your own cells can tell too. Cells that protect your body check the molecules on the outside of other cells, and attack the ones that don't belong to you.
+### Cnidarians: two layers and one opening · *defined*
+**Definition:** A cnidarian is an animal with a soft body in two layers, one opening that is both mouth and exit, and stinging cells.
+
+Jellyfish, sea anemones, corals and the tiny hydra who lives in ponds are all cnidarians (say nye-DAIR-ee-ans). A jellyfish swims and a sea anemone sits on a rock, so what do they have in common? Turn a jellyfish upside down and you get the same plan as an anemone: a soft bag with one opening, and tentacles (long thin arms) around it.
+
+The bag has a wall of two layers of cells with jelly between them, and the space inside is the stomach. Food goes in through the one opening, and whatever can't be digested comes out through that same opening, because there is no other way out.
+
+Now compare that with a sponge. A cnidarian has a mouth and a stomach space, and also tissues, which means that many cells of one kind are joined up to do one job together. Some of these cells work as muscles, so a jellyfish can squeeze her bell and swim. And there are nerve cells, joined up like a net all through the body. Touch a sea anemone on one side and the message runs through the whole net, so the whole animal closes.
+
+More than 10,000 kinds have been named, nearly all of them in the sea.
+- e.g. A hydra is about as long as a grain of rice, and lives on water plants in ponds and lakes, in India too.
+### How a stinging cell fires · *defined*
+**Definition:** A stinging cell holds a case under high pressure with a hollow thread packed inside. A touch on the trigger opens the case, and the thread turns inside out and shoots into whoever touched it.
+
+How does a soft jellyfish with no teeth and no claws catch a shrimp? Her tentacles are covered with thousands of stinging cells. Inside each one is a tiny closed case called a nematocyst (say NEM-a-toe-sist), and packed inside that case is a long, hollow thread.
+
+The case is under very high pressure all the time, like a bicycle tyre pumped far too hard. On the outside there is a tiny trigger. When a shrimp brushes against the trigger the lid flies open, and the pressure pushes the thread out. The thread turns inside out as it goes, the way a sleeve does when you pull your arm out of a tight sweater, and shoots into the shrimp. Venom (a poison that is injected) flows through the hollow thread.
+
+How fast is that? In 2006 Timm Nüchter and his team in Germany filmed a hydra with a very fast camera. The thread shot out in about 700 billionths of a second, one of the fastest movements ever measured in any animal. A case can be used only once, so the animal grows a new stinging cell to take its place.
+
+No brain gives the order here. Each cell fires alone when something touches the trigger, and that is why a jellyfish or a bluebottle lying on the beach can still sting you, even after the animal has died. So never touch one, not even with a toe. If you get stung, go to a grown-up straight away and don't rub the skin, because rubbing sets off more stinging cells.
+- e.g. Most jellyfish stings only hurt or itch, but those of some box jellyfish can kill a person.
+- e.g. Clownfish live among the stinging tentacles of a sea anemone. The slime on their skin keeps the cells from firing.
 ### Corals: tiny animals who build reefs · *defined*
-**Definition:** A coral is a colony of small cnidarians called polyps. Each polyp builds a cup of limestone under their body, and the cups of many generations make a reef.
+**Definition:** A coral is a colony of small cnidarians called polyps. Each polyp builds a cup of limestone underneath, and the cups of many generations pile up into a reef.
 
-A coral looks like a rock or a plant, but each small bump is an animal called a polyp, with a ring of stinging tentacles around a mouth. A polyp takes calcium and carbon dissolved in sea water and builds a cup of limestone. Polyps divide and stay joined, so one colony can hold many thousands of them, all linked by a thin sheet of living tissue that shares food. Why do reefs grow only in clear, shallow, warm water? Inside the cells of reef corals live tiny algae. The algae use sunlight to make sugar and pass most of the sugar to the coral. The coral gives them shelter and the waste that they use as fertiliser. When the sea stays too warm for weeks, this partnership breaks down and the algae leave or are pushed out. The coral turns white. This is called bleaching. A bleached coral is alive but hungry, and dies if the heat lasts too long.
-- e.g. India's coral reefs are in the Gulf of Mannar, Palk Bay, the Gulf of Kachchh, Lakshadweep, and the Andaman and Nicobar Islands.
-- e.g. The islands of Lakshadweep are atolls. Each one is built from the limestone of corals.
+A piece of coral looks like a rock, or like a plant with branches. But look very closely at a living one and you see that the surface is covered with small animals, each one a soft bag with a mouth and a ring of stinging tentacles. Does that sound familiar? They are cnidarians, like a sea anemone, only much smaller. Each one is called a polyp.
+
+And the rocky part? The polyps make it themselves. Sea water has calcium and carbon dissolved in it, and a polyp joins them into limestone and builds a hard cup to sit in. As the polyp grows, she builds a new floor and moves up, and the old cup stays empty underneath.
+
+A polyp can also divide into two, and the two stay joined. The two become four and the four become eight, until thousands of polyps sit side by side, linked by a thin sheet of living skin through which they share food. That is called a colony. Over hundreds and thousands of years the empty cups of many colonies pile up, and that huge heap of limestone with living polyps on top is a reef.
+
+Most reef corals need clear, shallow, warm water, and the reason is somebody else who lives with them. Inside the cells of each polyp live tiny algae, green-brown living beings who make sugar from sunlight, as plants do. They give most of that sugar to the polyp, and the polyp gives them a safe place and the waste that helps them grow. In deep or muddy water there is too little light for the algae.
+- e.g. India's coral reefs are in the Gulf of Mannar and Palk Bay in Tamil Nadu, the Gulf of Kachchh in Gujarat, Lakshadweep, and the Andaman and Nicobar Islands.
+- e.g. The islands of Lakshadweep are atolls: rings of land made from the limestone of corals.
 - e.g. Corals also catch tiny animals with their tentacles, mostly at night.
-### Molluscs: a soft body, a mantle, a foot and a toothed ribbon · *defined*
-**Definition:** A mollusc is an animal with a soft body that is not divided into segments, covered by a fold of skin called the mantle. Most molluscs have a muscular foot, a shell and a radula.
+### Why corals turn white · *defined*
+**Definition:** Bleaching is when corals lose the tiny algae living in their cells and turn white, mostly because the sea has been too warm for weeks.
 
-Snails, slugs, clams, mussels, oysters, squid, cuttlefish and octopuses are all molluscs. Tens of thousands of kinds have been named, more than in any phylum except the arthropods. How can a snail and an octopus belong together? They share four parts. The mantle is a fold of skin over the body, and in most molluscs the mantle lays down the shell, layer by layer, from calcium and carbon in the water or food. The foot is a thick muscle used for creeping or digging. The radula is a ribbon of tiny teeth in the mouth. And unlike a sponge or a jellyfish, a mollusc has organs: a heart, gills or a lung, a gut with two ends, and knots of nerve cells called ganglia. Each group uses the plan in a different way. A snail creeps on the foot and scrapes with the radula. A mussel has two shells, no head and no radula, and filters food from water with large gills.
-- e.g. The sacred chank, the sangu blown in temples, is the shell of a large sea snail. Divers collect chanks in the Gulf of Mannar near Thoothukudi.
-- e.g. A pearl forms when an oyster's mantle coats something stuck inside the shell with the same shiny layers that line the shell.
+Sometimes a whole reef turns white in a few weeks, and we call it bleaching. Nobody has poured bleach on the corals. So where did the colour go?
+
+Most of the brown and green of a reef coral is the colour of the algae living inside the polyps. When the sea stays too warm for weeks, the algae begin to make harmful chemicals instead of working properly, and the polyps push them out. A polyp is almost clear, so now you see straight through to the white limestone underneath.
+
+The coral isn't dead yet, but the algae gave most of the food, so the polyps are starving. If the water cools down soon enough, algae can move back in and the coral can recover. If the heat goes on too long, the polyps die. The sea is getting warmer because of the coal, oil and gas that people burn, so bleaching happens far more often now than it did fifty years ago.
+- e.g. People who look after reefs watch the temperature of the sea from satellites, so they know some weeks ahead when corals are in danger.
+### Molluscs: a mantle, a foot and a ribbon of teeth · *defined*
+**Definition:** A mollusc is an animal with a soft body, not divided into segments, covered by a fold of skin called the mantle. Most molluscs have a muscular foot, a shell and a radula.
+
+Snails, slugs, clams, mussels, squid and octopuses are all molluscs. A snail creeps along in a shell and an octopus has eight arms and no shell, so how can they belong together? Because their bodies are made of the same parts.
+
+The first part is the mantle, a fold of skin that covers the soft body. In most molluscs the mantle makes the shell, adding a thin layer at a time from the calcium in food or water. The second is the foot, a thick muscle. A snail creeps on hers and a clam digs in the sand with hers. The third is the radula, a ribbon in the mouth covered with rows of tiny teeth, like a file. When a snail eats a leaf, she is scraping it with her radula.
+
+Inside, a mollusc has organs, body parts that each do one job: a heart, gills or a lung for getting oxygen, and a gut with a way in and a separate way out. There are also ganglia, which are knots where many nerve cells sit close together. A sponge or a jellyfish has none of these organs.
+
+Not every mollusc has kept every part. A mussel has two shells and no radula, and filters her food out of the water with large gills. In an octopus the foot has become arms, and the shell is gone. Even so, the plan is there. Tens of thousands of kinds have been named, more than in any other phylum except the arthropods.
+- e.g. The sangu, or sacred chank, blown in temples is the shell of a large sea snail. Divers collect chanks in the Gulf of Mannar near Thoothukudi.
+- e.g. When something gets stuck inside an oyster's shell, the mantle coats it with the same shiny layers that line the shell. That is a pearl.
 - e.g. Green mussels, called kallumakkaya in Kerala, are molluscs with two shells.
 ### Arthropods: armour, segments and jointed limbs · *defined*
-**Definition:** An arthropod is an animal with a hard outer skeleton, a body made of segments, and limbs that bend at joints.
+**Definition:** An arthropod is an animal with a hard skeleton on the outside, a body made of segments, and limbs that bend at joints.
 
-Insects, spiders, scorpions, crabs, prawns, centipedes and millipedes are arthropods. More than a million kinds have been named. That is about four out of every five kinds of animal known. Why so many? One reason is the body plan. The body is a row of segments, and each segment can carry a pair of jointed limbs. Over a very long time, limbs on different segments have changed shape and taken different jobs. A prawn has 19 pairs of limbs. Some are feelers, some are jaws, some hold food, some are legs for walking, some are paddles, and the last pair makes the tail fan. An insect's jaws and feelers are also changed limbs. So one plan gives many tools, and a small change to one pair of limbs can open a new way of living. The hard skeleton also keeps water in, which let arthropods live on dry land. The price is that an arthropod must shed the skeleton to grow.
-- e.g. A barnacle is an arthropod. The barnacle stands head down inside a shell and kicks food into the mouth with feathery legs.
-- e.g. A horseshoe crab, seen on the coast of Odisha, is a closer relative of spiders than of crabs.
-- e.g. A woodlouse under a flowerpot is a relative of crabs and prawns who lives on land.
-### Echinoderms: five parts and feet that work by water power · *defined*
-**Definition:** An echinoderm is a sea animal whose adult body is arranged in five matching parts, with chalky plates in the skin and many small tube feet worked by water pressure.
+Ants, spiders, scorpions, crabs, prawns and centipedes are all arthropods, and so are about four out of every five kinds of animal that anyone has named. That's more than a million kinds. Why so many? Look at a prawn closely and you can see one big reason.
 
-Starfish, brittle stars, sea urchins, sand dollars, sea cucumbers and feather stars are echinoderms. About 7,000 kinds are alive today, and every one lives in the sea. No echinoderm lives in fresh water or on land. Their plan has two special features. The first is five matching parts around a centre. You can see five arms on a starfish and five bands of tube feet on a sea urchin's shell. The second is the water vascular system. Sea water enters through a small sieve plate on the body and fills a ring canal and five side canals. Each tube foot is joined to a small bulb. When muscles squeeze the bulb, water is pushed into the foot and the foot stretches out. A starfish has hundreds of tube feet and a ring of nerves instead of a brain. A ring of nerves runs round the mouth, and one nerve runs down each arm. The arm that is in front for the moment leads, and the others follow.
-- e.g. A sea cucumber is an echinoderm lying on one side. The five bands run along the body.
-- e.g. In India, all sea cucumbers have been protected by law since 2001, and nobody may collect them.
-- e.g. A sea urchin's spines and tube feet both help in walking.
+Her body is a row of pieces called segments, and each segment can carry one pair of limbs. She has 19 pairs. The first two pairs are feelers. Then come pairs that work as jaws, pairs that hold food, five pairs of legs for walking, five pairs of paddles for swimming, and the last pair makes the tail fan. All of them are limbs that changed, over a very long time, into different tools.
+
+So one small change to one pair of limbs can give a new tool, and with a new tool comes a new way of living. Insects did the same thing. Their jaws and feelers are also limbs that changed.
+
+Arthropods have no bones inside. Their skeleton is on the outside, a hard cover like armour, and that's why their limbs have joints: a stiff leg can bend only where two stiff pieces meet, just as your arm bends only at the elbow and the wrist. The cover also keeps water in, so arthropods don't dry out on land. But a hard cover can't stretch. So every arthropod has to crack it open and climb out, again and again, to grow.
+- e.g. A barnacle stands head down inside a shell and kicks food into the mouth with feathery jointed legs.
+- e.g. A horseshoe crab, who lives along the coast of Odisha, is a closer relative of spiders than of crabs.
+- e.g. The woodlouse under a flowerpot is a relative of crabs and prawns who lives on land.
+### Echinoderms: five parts, and feet that work with water · *defined*
+**Definition:** An echinoderm is a sea animal whose adult body has five matching parts, with chalky plates in the skin and many small tube feet worked by water.
+
+Starfish, sea urchins, sand dollars and sea cucumbers are echinoderms (say eh-KY-no-derms). Count the arms of a starfish and you usually get five. A sea urchin is a ball of spines, but under the spines there are five bands of tiny feet, and a sea cucumber has five bands along the body. So this plan has five matching parts around a centre. (Some kinds of starfish grow many more arms than five.)
+
+Now turn a starfish over. Under each arm there are rows of soft little tubes, hundreds of them, and the starfish walks on these tube feet. They have no bones in them and no joints, so what pushes them out?
+
+Water does. Sea water comes in through a small plate full of holes, like a sieve, fills a ring-shaped canal in the middle, and from there runs into a canal in each arm. Every tube foot has a small bulb of water at the top. When muscles squeeze the bulb, the water has to go somewhere, so it rushes down into the foot and the foot gets longer. You can feel the same thing if you squeeze one end of a long water balloon.
+
+There is no brain in a starfish. A ring of nerves runs round the mouth, and one nerve runs from the ring down each arm. Whichever arm is in front at that moment leads, and the others follow.
+
+About 7,000 kinds are alive today, and every one of them lives in the sea, none on land and none in rivers.
+- e.g. In India all sea cucumbers have been protected by law since 2001, and nobody may collect them.
+- e.g. A sea urchin walks on both spines and tube feet.
 ### A starfish is a closer relative of yours than a crab is · *defined*
 **Definition:** Echinoderms and animals with backbones belong to the same large branch of the animal family tree. Molluscs and arthropods belong to another branch.
 
-A starfish has no head, no backbone and five arms. A crab has eyes, legs and a brain. So which one is our closer relative? The starfish. Scientists worked this out in two ways. First, they watched eggs grow. A very young animal is a hollow ball of cells, and a dent forms in the ball. In a snail or an insect, the mouth forms at or near that first dent. In a starfish, a fish or a human, the first dent becomes the back end of the gut, and the mouth breaks through later in another place. This rule is simplified. Some animals do not follow it neatly, so by itself it could mislead. The second way settled the matter. Scientists compared the DNA of many animals, and the DNA puts echinoderms on the same branch as the animals with backbones. So 'invertebrate' is not one family. It is a name for many separate branches, and one of those branches is nearer to us than to the rest.
+A crab has eyes, legs and a brain, and a starfish has no head at all. So which of them is your closer relative? Most people say the crab. But it's the starfish, and there are two ways to see it.
+
+First, scientists watched eggs grow. Every animal starts as one egg cell, which divides until there is a hollow ball of cells. Then a dent forms in the ball and gets deeper until it becomes the gut, the tube that food goes through. In most snails and insects the mouth forms at that first dent or close to it. In a starfish, a fish and a human the first dent becomes the other end, the anus (the opening where poo comes out), and the mouth breaks through later in a new place.
+
+That rule is simplified, because some animals don't follow it, so by itself it could mislead us. Then scientists compared the DNA of many animals. DNA is the long molecule in cells that carries the instructions parents pass on, and the more alike the DNA of two animals is, the closer relatives they are. The DNA gave the same answer: echinoderms are on the same big branch as animals with backbones, while crabs, insects, snails and octopuses are on another.
+
+So 'invertebrates' isn't one family. It's a name for many separate branches, and one of those branches is nearer to you than to the rest.
 - e.g. A baby starfish has a left side and a right side, like you. The five-part body comes later.
 - e.g. The last ancestor shared by an octopus and a human lived more than 500 million years ago.
-- e.g. Insects and crabs are closer relatives of each other than either is of a snail.
-### Five ways to carry messages: none, a net, a ring, a chain of knots, and a brain with eight arm cords · *defined*
-**Definition:** A nervous system is all the nerve cells of an animal and the way they are joined. The five phyla in this lesson arrange it in five ways.
+### Five ways to carry messages through a body · *defined*
+**Definition:** A nervous system is all the nerve cells of an animal and the way they are joined.
 
-A nerve cell is a long cell that passes a fast electrical signal to the next cell. The five phyla arrange their nerve cells very differently. A sponge has no nerve cells. Signals pass slowly from cell to cell as chemicals. A cnidarian has a nerve net spread through the body, with no centre. An echinoderm has a ring of nerves around the mouth and one nerve along each arm, instead of a brain. An arthropod has a brain in the head and a chain of ganglia along the body, one or more for each segment. Much of an insect's walking is run by the ganglia nearest the legs. A mollusc has several ganglia. In a snail these are small. In an octopus they have grown and joined into a large brain wrapped around the food pipe, and a thick nerve cord runs down each arm. So a brain in a head is one arrangement among several. Each arrangement fits a way of living: fixed in one place, drifting, creeping in any direction, or hunting.
-- e.g. An ant's brain is smaller than a mustard seed, yet she finds her way home across a courtyard.
-- e.g. A jellyfish swims with steady beats, and no brain sets the beat. Small clusters of nerve cells around the rim of the bell set it.
-- e.g. Your own gut has a few hundred million nerve cells of its own. They run digestion with little help from your brain.
+When you step on something sharp, your foot is up before you have thought about it. Something carried that message very quickly, and it was your nerve cells, long thin cells that pass a fast electrical signal from one to the next. All the nerve cells of an animal together are the nervous system, and our five groups have arranged theirs in five different ways.
+
+A sponge has none at all, and messages pass slowly from cell to cell as chemicals. A jellyfish or a sea anemone has a nerve net, spread through the whole body with no brain in the middle. A starfish has a ring of nerves around the mouth and one nerve down each arm, and no brain either.
+
+An insect does have a brain in the head, and behind it a row of ganglia, those knots of nerve cells, all along the body. Much of an ant's walking is run by the knots nearest her legs, so her brain doesn't have to plan every step.
+
+Molluscs have ganglia too. A snail's are small. In an octopus they have grown and joined into a large brain, and on top of that a thick nerve cord runs down each of her eight arms.
+
+Is one of these the best? It depends on how you live. A sponge stays in one place, a jellyfish meets food from every side, a starfish may walk off in any direction, and an octopus hunts crabs who run away. We often think that an animal needs a brain in a head to get things done, and yet all five of these do sense what is around them and answer it.
+- e.g. A jellyfish swims with steady beats. Small groups of nerve cells around the edge of the bell keep the beat.
+- e.g. Your own gut has a few hundred million nerve cells. They run your digestion with very little help from your brain.
+- e.g. An ant's brain is smaller than a mustard seed, and she finds her way home across a courtyard with it.
 ### The octopus: a mollusc who gave up the shell · *defined*
-**Definition:** An octopus is a cephalopod, a mollusc with eight arms around the mouth, no shell and a large brain.
+**Definition:** An octopus is a cephalopod: a mollusc with eight arms around the mouth, no shell on the outside and a large brain.
 
-An octopus has all the mollusc parts, changed. Her mantle is the muscular bag behind the eyes that holds the hearts, the gills and the gut. Her foot has become eight arms and a funnel. She pulls water into the mantle and squirts it out through the funnel to shoot backwards. In her mouth are a hard beak like a parrot's and a radula. The ancestors of octopuses had shells, as the nautilus still has. Why would an animal give up a shell? A shell protects, but it is heavy and stiff. Without one, an octopus can squeeze through any gap wider than her beak, hunt in cracks, and change shape. The price is a soft body that any fish can bite. So she lives by hiding, by changing the colour and texture of her skin, by squirting ink, and by learning quickly. About 300 kinds of octopus are known. Many kinds live only a year or two. A mother guards her eggs without feeding, and dies around the time they hatch.
+Let's find the mollusc parts in an octopus. The big round bag behind her eyes, which looks like a head, is her mantle, and her hearts, gills and gut are inside it. Her foot has become eight arms and a funnel, which is a short tube under the head. In the middle of the arms is her mouth, with a hard beak like a parrot's and a radula behind it.
+
+She breathes by pulling water into the mantle, over the gills, and letting it out through the funnel. When she is in danger she squeezes the mantle hard, and the water shoots out of the funnel and pushes her away backwards.
+
+But where is the shell? Her ancestors had one, and her relative the nautilus still does. A shell protects, but a shell is also heavy and stiff. Without one, an octopus can squeeze through any gap a little wider than her beak (the only hard part she has), so she can hunt deep inside cracks where others can't follow. The cost is that any fish can bite her soft body. So she hides, changes the colour and even the bumps of her skin to match the rock, squirts dark ink, and learns fast.
+
+An octopus can bite, and some are dangerous to people. The small blue-ringed octopus, who lives in the Indian and Pacific Oceans, has venom that can stop a person's breathing. So if you ever see an octopus in a rock pool, keep your hands out of the water and watch her from the side.
+
+About 300 kinds of octopus are known. Many live only a year or two. In most kinds the mother guards her eggs without eating at all, and she dies around the time they hatch.
 - e.g. In Vembar and other villages on the Gulf of Mannar coast of Tamil Nadu, fishers catch octopus on the reef beds.
-- e.g. A cuttlefish keeps a small shell inside the body. It is the white cuttlebone given to cage birds to peck.
+- e.g. A cuttlefish keeps a small shell inside the body. People hang it in bird cages as cuttlebone, for birds to peck.
 - e.g. A squid has eight arms and two longer tentacles. An octopus has eight arms and no tentacles.
-### Three hearts and blue blood · *defined*
-**Definition:** An octopus has two gill hearts, each of which pushes blood through one gill, and one main heart, which pushes the blood from the gills around the body.
+### Why an octopus has three hearts and blue blood · *defined*
+**Definition:** An octopus has two gill hearts, which each push blood through one gill, and one main heart, which pushes the blood from the gills round the body.
 
-Why three hearts? Blood picks up oxygen in the gills, where it must squeeze through a great many very fine tubes. Pushing through fine tubes slows a liquid down and uses up its pressure. In a fish, one heart pushes blood through the gills and the same push must then carry it round the whole body, so the blood reaches the body slowly. An octopus has a pump on each side of the problem. Blood coming back from the body enters the two gill hearts. Each one pushes it through a gill. The blood, now carrying oxygen, flows into the main heart, which gives it a fresh, strong push to the body. Your own heart does the same job with two halves: the right half pumps to the lungs and the left half pumps to the body. An octopus needs the strong push because her blood is a poor carrier. It carries oxygen with haemocyanin, which holds copper where our haemoglobin holds iron. The same amount of octopus blood carries several times less oxygen than human blood.
-- e.g. Haemocyanin is blue when it carries oxygen and almost colourless when it does not.
-- e.g. In 1987, Martin Wells and his team measured the blood flow of swimming octopuses. The main heart stopped for a moment during each jet.
-- e.g. That is one reason an octopus mostly crawls. Fast swimming tires her quickly.
-### Clever arms: most of an octopus's nerve cells are outside her brain · *defined*
+You have one heart and an octopus has three. What would anyone do with three hearts? To see why, we have to follow her blood. Blood carries oxygen to every part of a body, and an octopus gets her oxygen from sea water, through her two gills.
+
+Inside a gill the blood runs through a great many very fine tubes, with the water just outside, so that oxygen can pass across. But pushing a liquid through very fine tubes is hard work. Imagine sucking a drink through a very, very thin straw. You have to suck much harder, because the liquid rubs against the sides all the way along. So by the time blood has gone through a gill, it has lost most of its push, and now it still has to travel round the whole body.
+
+An octopus has a pump on each side of this problem. Blood coming back from the body goes first into the two small hearts, one beside each gill, and each of them pushes blood through one gill. Then the blood, now full of oxygen, flows into the big main heart, which gives it a new strong push out to the body. A fish has only one heart for both jobs, so fish blood reaches the body with little push left.
+
+And you? Your heart is one organ with two pumps in it. The right half pushes blood to your lungs, and the left half pushes it round your body. So you and an octopus solved the same problem in two separate ways.
+
+Her blood is also a different colour from yours. Oxygen doesn't just float in blood, it rides on a carrier. Our carrier is haemoglobin, which has iron in it and looks red. Hers is haemocyanin (say hee-mo-SY-a-nin), which has copper in it and turns blue when oxygen is on board. The same amount of octopus blood carries several times less oxygen than human blood, so hers has to keep moving well, and that is one more reason to have a strong main heart.
+- e.g. In 1987 Martin Wells and his team measured the blood flow of swimming octopuses. Each time an octopus jetted, her main heart stopped for a moment.
+- e.g. That is one reason why octopuses mostly crawl. Fast swimming tires them quickly.
+### Most of an octopus's nerve cells are in her arms · *defined*
 **Definition:** A common octopus has about 500 million nerve cells. About two thirds of them are in the eight arms, in a nerve cord that runs down each arm.
 
-A human has about 86 billion nerve cells, and almost all of them are in the brain. An octopus is arranged differently. Each arm has a thick nerve cord down the middle, with a ganglion beside every sucker. An arm has no bones, so it can bend, twist, shorten or stiffen at any point. To steer such an arm from the brain alone, the brain would need to send a separate order to every part of it. Does the brain do that? In 2001, Germán Sumbre, Binyamin Hochner and their team tested arms whose nerve link to the brain had been cut. They gave the arm's nerve cord a small electrical signal. The arm reached out in a smooth wave, just as the arm of a whole octopus does. So the pattern for reaching is held in the arm's own nerve cord. The brain seems to send a short command, such as 'reach', and the arm works out the bends. Each sucker can also grip, let go and pass a small thing along to the next sucker.
-- e.g. An octopus can search three cracks with three arms while her eyes watch something else.
-- e.g. Each arm carries hundreds of suckers, and each sucker can be moved by itself.
-- e.g. When you pull your hand off a hot tawa, the nerve cells in your backbone move the hand before your brain knows about the heat. That is a small human case of the same idea.
-### Suckers that taste by touch · *defined*
-**Definition:** The skin of an octopus sucker has cells that sense touch and other cells that sense chemicals on whatever the sucker touches.
+You have about 86 billion nerve cells, and almost all of them are in your brain. An octopus has about 500 million, and about two thirds of hers are not in her head at all. They are in her arms.
 
-An octopus hunts in holes where her eyes cannot see. So how does an arm know a crab from a stone? In 2020, Lena van Giesen and Nicholas Bellono's team at Harvard University studied the suckers of the California two-spot octopus. They found two kinds of sensing cell in the sucker skin. One kind senses touch and pressure. The other kind carries sensors for chemicals, including oily chemicals that do not spread well through water and so must be touched to be sensed. An arm that touches a crab senses the crab's chemicals and grips. An arm that touches a bare stone moves on. So a sucker does something like tasting and touching in one act. We do not know what that is like for the octopus. The suckers also tell her own body from other things. In 2014, Nir Nesher and his team found that suckers will not grip octopus skin, because a chemical in the skin stops them. That may be why eight arms rarely tangle.
-- e.g. Dip a finger in sugar water and you learn that it is wet. You need your tongue to learn that it is sweet.
-- e.g. A fly tastes with her feet when she lands on food.
-- e.g. A catfish has taste buds over the whole skin.
-### Who is in charge, the brain or the arms? · *debated*
-An octopus's mind is at work in her arms as well as in her head. The nerve cells in an arm sense, weigh and act, and that is thinking. Scientists agree on the experiments and argue about what they mean. The arms do a great deal alone: the reaching pattern, the grip of each sucker and the sorting of food from stone. But the brain is not shut out. In 2011, Tamar Gutnick and her team gave octopuses a see-through maze with food in one of three boxes. The food was out of the water, so the arm could not sense its chemicals. The octopuses learned to steer one arm to the right box by watching it. In 2020, the same group showed that the brain can also learn from what a single arm feels. So the arms are not eight separate animals, and the brain is not a boss who orders every bend. The work is shared, and nobody yet knows exactly how.
-- e.g. An octopus watching a crab chooses which arm to send. That choice is made with the eyes and the brain.
-- e.g. Once the arm is in a crack, the suckers and the arm's nerve cord do the searching.
-- e.g. Engineers who build soft robot arms copy this plan: a simple command from the centre, and the details worked out along the arm.
-- **Binyamin Hochner and his team at the Hebrew University of Jerusalem:** The octopus's body, arms and brain form one working whole. Much of the control of movement is handed to the arms. The brain does not even seem to keep a detailed map of where each arm is.
-- **Tamar Gutnick and Michael Kuba:** The arms can act alone, but the brain also directs them and learns from them. In the maze tests, the learning happened in the brain. So the arms do not have minds wholly of their own.
-- **Sidney Carls-Diamante, a philosopher, writing in 2017:** If so much sensing and deciding happens in each arm, an octopus might not have one single stream of experience as a human seems to have. She might have several that work together. Nobody knows how to test this yet.
-### Where animals came from: single cells who stayed together · *idea*
-Go back far enough and the ancestors of every animal were single cells living in water. How did single cells become bodies? A clue lives in ponds and seas today. Choanoflagellates are single-celled living beings, and each one has a whip-like thread inside a collar of tiny fingers. They look almost exactly like the collar cells of a sponge. Their DNA shows that they are the closest living relatives of all animals. Some kinds can also divide and stay stuck together as a small ball of cells. Nicole King and her team in California found in 2012 that one kind forms these balls when the cells sense a chemical made by a certain bacterium. So the first step towards an animal body may have been cells that divided and did not let go. Later steps gave the cells different jobs. This is a well-supported idea, but nobody watched it happen, and the details are still argued over.
-- e.g. Every animal body, including yours, starts as one cell that divides and whose cells stay together.
-- e.g. A sponge's collar cell and a free-living choanoflagellate are hard to tell apart under a microscope.
-- e.g. You are made of about 30 trillion cells that all came from one fertilised egg.
-- **Nicole King and many other biologists:** Animals arose from single cells like choanoflagellates that stayed together after dividing. The likeness between collar cells and choanoflagellates is inherited from that shared ancestor.
-- **Some biologists who study sponge cells closely:** The likeness may be only skin deep. A 2019 study led by Shunsuke Sogabe found that the genes switched on in sponge collar cells are not especially like those of choanoflagellates. The first animal cells may have been cells that could change freely from one type to another.
+Each arm has a thick nerve cord down the middle, and along the cord there is a ganglion, a knot of nerve cells, for every sucker. The skin of a sucker has cells that sense touch and other cells that sense chemicals, a bit like tasting. So when an arm is deep in a crack where her eyes can't see, the sucker can still tell a crab from a stone.
+
+Your arm can bend at the shoulder, the elbow and the wrist, so your brain has only a few joints to think about. Her arm has no bones and can bend, twist, get shorter or go stiff anywhere. If the brain had to send an order for every bend in all eight arms, she would never catch anybody. So does the brain do that?
+
+In 2001 Germán Sumbre, Binyamin Hochner and their team tested it. They used octopus arms in which the nerve link to the brain had been cut, and gave the nerve cord in the arm one small electrical signal. The arm reached out. A bend formed near the body end of the arm and travelled smoothly down to the tip, exactly as it does when a whole octopus reaches for food. No brain was telling it how. So the pattern for reaching is kept in the nerve cord of the arm, and the brain probably sends only a short message, something like 'reach there'.
+
+You have a small case of this too. When you touch a hot tawa, nerve cells in your spinal cord (the thick nerve cord inside your backbone) pull your hand away before your brain has felt the heat.
+- e.g. Each arm has about two hundred suckers or more, and each sucker can be moved by itself.
+- e.g. An octopus can search three cracks with three arms while her eyes watch something else.
+### Suckers that taste by touching · *defined*
+**Definition:** The skin of an octopus's sucker has cells that sense touch and other cells that sense chemicals on whatever the sucker touches.
+
+Dip a finger in sugar water and you can feel that it's wet, but you need your tongue to find out that it's sweet. An octopus's sucker does both jobs at once.
+
+In 2020 Lena van Giesen, Nicholas Bellono and their team at Harvard University looked closely at the suckers of the California two-spot octopus, and found two kinds of sensing cell in the skin. One kind senses touch. The other kind senses chemicals, and mostly greasy ones that don't spread through water, so the sucker has to be right on top of them. An arm that touches a crab senses the crab's chemicals and grips. An arm that touches a bare stone moves on. We don't know what that feels like for the octopus.
+
+But with eight arms and hundreds of suckers, why doesn't she keep grabbing herself? In 2014 Nir Nesher and his team found that suckers won't hold on to octopus skin, because some chemical in the skin stops them. That may be why her arms so rarely get tangled.
+- e.g. A fly tastes with her feet when she lands on your food.
+- e.g. A catfish has taste buds all over the skin.
+### So who is in charge, her brain or her arms? · *debated*
+We've seen that an arm can reach by itself, and that a sucker can tell a crab from a stone by itself. Is the brain needed at all, then? In 2011 Tamar Gutnick, Michael Kuba and their team found a way to ask an octopus.
+
+They gave her a see-through box with three paths inside, and food at the end of only one. The path went up out of the water, so the arm couldn't sense the food's chemicals on the way. Only her eyes could see where the food was. And the octopuses learned it. They watched, and steered one arm along the right path. So eyes and brain can guide an arm when that is what the job needs. In 2020 the same group showed that her brain can also learn from what one arm feels.
+
+So the arms aren't eight separate animals, and the brain isn't a boss who orders every bend. Her brain chooses where to send an arm and what for. The nerve cord in the arm works out the bending, and the suckers sort food from stone and hold on. All of it together is her, sensing and deciding, in her head and in her arms.
+
+How exactly do the brain and the arms share the work, and how much does the brain know about what each arm is doing? Nobody knows that yet. Scientists agree about what the tests showed, and they argue about what the results mean.
+- e.g. Engineers who build soft robot arms copy this. The computer sends a simple order, and the soft arm bends around the thing by itself.
+- **Binyamin Hochner and his team at the Hebrew University of Jerusalem:** Body, arms and brain work as one whole, and a lot of the control of movement is handed over to the arms. The brain doesn't even seem to keep a detailed map of where each arm is.
+- **Tamar Gutnick and Michael Kuba:** The arms can act alone, but the brain also directs them and learns from them. In the tests with the clear box, the learning happened in the brain. So the arms don't have minds of their own.
+- **Sidney Carls-Diamante, a philosopher, writing in 2017:** If so much sensing and deciding happens in each arm, an octopus may not have one single stream of experience, as a human seems to have. She may have several working together. Nobody knows how to test this yet.
+### Where animals came from: cells who stayed together · *idea*
+Go back far enough, and the ancestors of every animal were single cells living in water. You were one cell too, at the very beginning. That cell divided, the new cells stayed together, and now there are about 30 trillion of them in you. But how did cells first start staying together?
+
+There's a clue in ponds and seas today. Choanoflagellates (say ko-AN-oh-FLAJ-el-ates) are living beings made of just one cell, and each of them has a beating thread inside a ring of tiny fingers. Where have we seen that? They look almost the same as the collar cells of a sponge, and their DNA shows that they are the closest living relatives of all animals.
+
+Some kinds can also divide and stay stuck together in a small ball. In 2012 Nicole King and her team in California found that one kind does this when the cells sense a chemical made by certain bacteria. So perhaps the first step towards an animal body was just that: cells who divided and didn't let go. Later, different cells took on different jobs.
+
+Nobody was there to see it, and it happened more than 600 million years ago, so the details are still argued about.
+- e.g. A sponge's collar cell and a choanoflagellate are hard to tell apart under a microscope.
+- e.g. Every animal body, yours too, starts as one cell that divides and whose cells stay together.
+- **Nicole King and many other biologists:** Animals came from single cells like choanoflagellates who stayed together after dividing. Collar cells and choanoflagellates look alike because both inherited the shape from the same ancestor.
+- **Some biologists who study sponge cells closely:** They may look alike and still not be so close. A 2019 study led by Shunsuke Sogabe found that the genes at work in sponge collar cells are not especially like those of choanoflagellates. The first animal cells may have been cells who could change from one kind into another.
 
 ## Mostly agreed
-- Sponges are animals, although they have no mouth, muscles or nerve cells. *How we know:* Robert Grant watched living sponges pump water in 1825. Their cells have no cell walls, they eat other living things, and their DNA places them on the animal family tree.
-- The reaching movement of an octopus arm is worked out in the arm's own nerve cord. *How we know:* In 2001, Sumbre, Hochner and their team gave a small signal to the nerve cord of arms no longer linked to the brain. The arms reached out with the same wave as in a whole octopus.
-- An octopus has three hearts: two that push blood through the gills and one that pushes it round the body. *How we know:* The hearts can be seen when an octopus is opened up, and pressure measurements in living octopuses by Martin Wells's team in the 1980s showed what each heart does.
-- A stinging cell fires in less than a millionth of a second. *How we know:* In 2006, Timm Nüchter's team filmed hydra stinging cells at more than a million pictures a second. The fastest part took about 700 billionths of a second.
-- Echinoderms are closer relatives of animals with backbones than of molluscs or arthropods. *How we know:* The early growth of the egg is alike in starfish and in animals with backbones, and comparisons of DNA from many animals give the same answer.
-- Arthropods have more named kinds than all other animals together. *How we know:* Lists of named species kept by museums and universities hold more than a million arthropods, most of them insects.
+- Sponges are animals, although they have no mouth, muscles or nerve cells. *How we know:* In 1825 Robert Grant watched living sponges pump water. Sponge cells have no stiff cell walls as plant cells do, sponges eat other living beings, and their DNA puts them on the animal family tree.
+- The nerve cord in an octopus's arm works out the reaching movement. *How we know:* In 2001 Sumbre, Hochner and their team gave a small signal to the nerve cord of arms that were no longer linked to the brain. The arms reached out with the same travelling bend as in a whole octopus.
+- An octopus has three hearts: two that push blood through the gills and one that pushes it round the body. *How we know:* You can see the hearts when a dead octopus is opened up. In the 1980s Martin Wells's team measured the pressure of the blood in living octopuses, and that showed what each heart does.
+- A stinging cell fires in less than a millionth of a second. *How we know:* In 2006 Timm Nüchter's team filmed the stinging cells of a hydra at more than a million pictures a second. The fastest part took about 700 billionths of a second.
+- Echinoderms are closer relatives of animals with backbones than of molluscs or arthropods. *How we know:* The eggs of starfish and of animals with backbones start to grow in a similar way, and comparing the DNA of many animals gives the same answer.
+- Arthropods have more named kinds than all other animals together. *How we know:* Museums and universities keep lists of every kind that has been named. More than a million kinds on those lists are arthropods, and most of these are insects.
 
 ## How we found out
-**Robert Grant, a Scottish doctor and naturalist, 1825, with the name Porifera given in 1836.** For about two thousand years, most naturalists took sponges for plants. A sponge is fixed to a rock, grows in branches and does not pull away when touched. When Carl Linnaeus listed all living things in the 1700s, he first put sponges among the plants. A few people had seen water moving near sponges, but nobody knew what caused it. In the 1820s, Robert Grant, a doctor in Edinburgh in Scotland, collected living sponges from the sea shore near the city. In 1825 he put a small branch of one in a watch glass of sea water and looked through a microscope. He saw a strong stream of water pouring out of a round opening, carrying bits of waste with it. He called the sight a 'living fountain'. The stream came only from sponges that were alive and under water. So a sponge was pumping water through the body, taking food in and pushing waste out, which no plant does. In 1836 Grant gave the group the name Porifera, which means 'pore-bearers'.  
-*What people believed before:* Sponges are plants, because they stay in one place and have branches. Grant showed that a living sponge pumps a stream of water through the body to feed, which is what an animal does.
+**Robert Grant, a Scottish doctor and naturalist, 1825, with the name Porifera given in 1836.** For about two thousand years, most people who studied nature took sponges for plants. A sponge stays on one rock, can grow in branches and doesn't pull back when you touch it. When Carl Linnaeus made his lists of all living beings in the 1700s, he first put sponges among the plants. A few people had noticed water moving near sponges, but nobody knew who or what was moving it.
+
+In the 1820s Robert Grant, a doctor in Edinburgh in Scotland, collected living sponges on the sea shore near the city. In 1825 he put a small branch of one in a little glass dish of sea water and looked through a microscope. A strong stream of water was pouring out of a round opening, carrying bits of waste with it. He called it a 'living fountain'. He saw the stream only when the sponge was alive and under water.
+
+So the sponge was pumping the water, taking food in and pushing waste out, and no plant does that. In 1836 Grant gave the group a name, Porifera, which means 'those who have pores'.  
+*What people believed before:* Sponges are plants, because they stay in one place and grow in branches.
 
 ## Challenging perspectives
 - **Sponges are plants, or something between a plant and an animal.** (Many naturalists before 1825, including Carl Linnaeus in his early lists.; *rejected*)  
-  For: A sponge is fixed to one spot, has branches, and does not flinch quickly when touched.  
-  Against: Robert Grant saw living sponges pump water. Sponges eat bacteria, have no cell walls and make sperm and eggs.
+  For: A sponge stays in one spot, can have branches, and doesn't pull back quickly when touched.  
+  Against: Robert Grant saw living sponges pump water. Sponges eat bacteria, their cells have no stiff walls as plant cells do, and they make eggs and sperm.
 - **Each octopus arm has a mind of its own, so an octopus has nine brains.** (Many popular books and videos.; *debated*)  
   For: Two thirds of the nerve cells are in the arms. An arm cut off from the brain can still reach and grip.  
-  Against: The brain chooses which arm to send and where, and learns from what one arm feels, as Tamar Gutnick's maze tests showed in 2011 and 2020. An arm's nerve cord is not built like a brain.
-- **Comb jellies, not sponges, are the oldest branch of the animal family tree.** (Darrin Schultz and his team in 2023, and others before them.; *debated*)  
-  For: The order of genes along the chromosomes of comb jellies matches single-celled relatives of animals, while sponges share a rearranged order with all other animals.  
-  Against: Sponges have no nerve cells or muscles, which fits a very early branch. Some DNA studies still put sponges first.
+  Against: The brain chooses which arm to send and where, and learns from what one arm feels, as Tamar Gutnick's maze tests showed in 2011 and 2020. An arm's nerve cord is not built like a brain. The scientists who study octopus arms don't describe them as nine brains.
+- **Comb jellies, and not sponges, were the first to branch off the animal family tree.** (Darrin Schultz and his team in 2023, and others before them.; *debated*)  
+  For: Comb jellies are see-through sea animals who swim with rows of beating hairs. Genes sit in a certain order along the DNA. In comb jellies that order matches the single-celled relatives of animals, while sponges share a changed order with all other animals.  
+  Against: Sponges have no nerve cells and no muscles, which is what you would expect of a very early branch. Some studies of DNA still put sponges first.
 - **An animal needs a brain to learn.** (A common assumption.; *rejected*)  
-  For: The animals we see learning tricks, such as dogs and parrots, all have large brains.  
-  Against: Box jellyfish have no brain, but they have a ring of nerves and eyes that do the same job. In 2023, Jan Bielecki and his team showed that they learn to steer around obstacles after a few bumps.
+  For: The animals we watch learning tricks, such as dogs and parrots, all have large brains.  
+  Against: Box jellyfish have no brain. They have a ring of nerves, and small groups of nerve cells beside their eyes. In 2023 Jan Bielecki and his team showed that after bumping into things a few times, they learn to steer around them. So learning can happen in a few thousand nerve cells with no brain anywhere.
 - **Invertebrates are simple animals, and animals with backbones are the advanced ones.** (An old habit in textbooks, going back to the ladder of life drawn by Aristotle's followers.; *rejected*)  
   For: Animals with backbones include the largest animals and those with the largest brains.  
-  Against: Every living animal has ancestors as old as ours. An octopus's eye, a bee's dance and a coral reef are not simple. 'Invertebrate' names many branches that are no closer to each other than to us.
+  Against: Every living animal comes from a line as old as ours. An octopus's eye, a bee's dance and a coral reef aren't simple at all. And 'invertebrates' is a name for many branches, and some of them are no closer to each other than to us.
 
 ## Roots
-In the Boss or Hand test you compared ordering every move with giving only the aim. You also met a sponge that signals with chemicals, a starfish with a ring of nerves, and an octopus with most of her nerve cells in her arms. Now we ask what this tells us about where deciding happens, in them and in you.
+In the Boss or Hand test you ordered every move, and then you gave only the aim. You also met a sponge who sends messages with chemicals, a starfish with a ring of nerves, and an octopus with most of her nerve cells in her arms. So where in a body does deciding happen, in them and in you?
 
-**Deep truth.** In the Boss or Hand test, giving an order for every small move was slow. The coin came up sooner when the boss gave only the aim and the hand worked out the rest by touch. An octopus shares the work this way too. About two thirds of her nerve cells are in her arms, and each arm works out its own bends. So in an octopus, deciding is spread through the body, and much of it happens where the touching happens.  
-*Habit it breaks:* We say 'the brain' for the place where an animal decides, as if every body were run from one control room in the head. That fits a human fairly well, so we treat it as the rule. Then an animal with no brain, or with most of her nerve cells in her arms, looks like a lesser animal, when she is only arranged differently.  
-*Evidence:* In 2001, octopus arms with the link to the brain cut still reached out in the normal wave when the arm's nerve cord was given a signal. A sucker tells crab from stone by touch. A starfish walks with hundreds of tube feet, run by a ring of nerves instead of a brain. A sponge with no nerve cells squeezes the whole body to clear dirt.
+**Deep truth.** In an octopus, deciding doesn't happen in one place. About two thirds of her nerve cells are in her arms, and each arm works out its own bends, right where the touching happens. In the Boss or Hand test it was usually the same: the coin came up sooner when the boss gave only the aim and the hand felt the way.  
+*Habit it breaks:* We say 'the brain' for the place where an animal decides, as if every body were run from one control room in the head. That fits a human fairly well, so we think it's the rule. Then an animal with no brain, or with most of her nerve cells in her arms, looks to us like less of an animal, when really she is arranged in a different way.  
+*Evidence:* In 2001, octopus arms with the link to the brain cut still reached out with the usual travelling bend when the nerve cord in the arm was given a signal. A sucker tells a crab from a stone by touch. A starfish walks on hundreds of tube feet with a ring of nerves and no brain. A sponge with no nerve cells squeezes the whole body to get rid of dirt.
 
-- *who am i:* You are also run from more than one place. Your backbone's nerve cells pull your hand off a hot tawa, and your gut's nerve cells run your digestion, and neither waits for your brain.
-- *what is life:* Every living body has to sense and act. A sponge does it with chemicals passed from cell to cell, a starfish with a ring of nerves, an octopus with a brain and eight arm cords.
-- *what is this world:* The world an arm meets in a dark crack is made of touches and tastes. The world an eye meets is made of light. One octopus lives in both at once.
+- *who am i:* You are run from more than one place too. Nerve cells in your spinal cord pull your hand off a hot tawa, and nerve cells in your gut run your digestion, and neither of them waits for your brain.
+- *what is life:* Every living body has to sense what is around and answer it. A sponge does it with chemicals passed from cell to cell, a starfish with a ring of nerves, and an octopus with a brain and eight arm cords.
+- *what is this world:* For an arm in a dark crack, the world is made of touches and tastes. For an eye, the world is made of light. One octopus lives in both at the same time.
 
-Every animal began as single cells that divided and stayed together. In a sponge, those cells still sense and answer each other with chemical signals instead of nerve cells. In a jellyfish the sensing runs through a net, in a starfish through a ring, and in an octopus through a brain and eight arm cords. These are five arrangements of one activity, which is sensing and answering. That activity was there in the single cells before any body was built, and it is there in every part of a body now. A brain gathers a great deal of it into one place, and the rest of it goes on in the arms, the gut and the skin.
+Every animal comes from single cells who divided and stayed together. In a sponge those cells still sense and answer each other with chemicals, without any nerve cells. In a jellyfish the sensing runs through a net, in a starfish through a ring, and in an octopus through a brain and eight arm cords. The single cells were already sensing and answering before there was any body, and every part of a body does it now. A brain gathers a lot of that into one place, and the rest goes on in the arms, the gut and the skin.
 
 - **Kena Upanishad 1.1 (paraphrased):** “ॐ केनेषितं पतति प्रेषितं मनः / केन प्राणः प्रथमः प्रैति युक्तः” A student asks: sent by whom does the mind go out to what it thinks about? Who sets the first breath moving? Who directs the eye and the ear? (The student is asking who the boss is, and the Upanishad does not point to any one part of the body. The octopus puts the same question to science: when an arm grips a crab that the brain never saw, who sent the arm?)
-- **Zhuangzi, chapter 3, the story of Cook Ding (paraphrased):** “今臣之刀，十九年矣，所解數千牛矣，而刀刃若新發於硎。 / 彼節者有間，而刀刃者无厚，以无厚入有間，恢恢乎其於遊刃必有餘地矣” A cook who has cut up oxen for nineteen years says that he no longer looks with his eyes. His knowing and planning stop, and his hands follow the natural gaps in the ox. (The cook describes skill that lives in the hands and works best when the planning mind stops giving orders. In the Boss or Hand test, your hand found the coin sooner when it was left to feel its own way.)
+- **Zhuangzi, chapter 3, the story of Cook Ding (paraphrased):** “今臣之刀，十九年矣，所解數千牛矣，而刀刃若新發於硎。 / 彼節者有間，而刀刃者无厚，以无厚入有間，恢恢乎其於遊刃必有餘地矣” A cook who has cut up oxen for nineteen years says that he no longer looks with his eyes. His knowing and planning stop, and his hands follow the natural gaps in the ox. (The cook describes skill that lives in the hands and works best when the planning mind stops giving orders. In the Boss or Hand test, the hand usually found the coin sooner when it was left to feel its own way.)
 - **Milindapanha (The Questions of King Milinda), Book 2, chapter 1, the chariot (paraphrased):** The monk Nagasena asks the king whether the chariot is the axle, the wheels, the frame or the pole. It is none of them alone. 'Chariot' is a name for the parts working together. (Is the octopus her brain, or her arms? Nagasena's answer would be that 'octopus' names all of them working together. Scientists who study her arms say something close to this.)
 - Science (settled): The pattern for an octopus arm's reach is held in the arm's own nerve cord, not sent bend by bend from the brain.
 - Science (open): How the brain and the arms share decisions, and how much the brain knows about what each arm is doing, is still being worked out.
 - Science (debated): Some philosophers ask whether an octopus has one stream of experience or several. Nobody has found a way to test this.
 - Other view, Tamar Gutnick and Michael Kuba, who test how octopuses learn, and most scientists who study brains: They agree that an octopus arm can run movements alone. But they point out that our spinal cord does that too, and we do not say that our spinal cord thinks. In their maze tests the learning happened in the octopus's central brain, which then guided the arm. On this view the arms carry out skilled routines, and deciding and experience still belong to the brain. It is a careful view, held by people who know these animals well.
 - Practice, Let the hands find it (3 min): Sit down and close your eyes. Breathe slowly three times. Now, with your eyes still closed, tie a loose knot in a handkerchief, or do up a button. Go slowly. Notice your fingers finding their way. Notice that you did not tell each finger what to do. Now rest your hands in your lap. Feel your breath going in and out by itself. Ask yourself quietly how much of you is working right now without being told.
-- Ask: When your fingers do up a button with your eyes shut, who knows how to do it: you, or your fingers?
+- Ask: When your fingers do up a button with your eyes shut, who knows how to do it, you or your fingers?
 - Ask: If most of an octopus's nerve cells are in her arms, where is the octopus?
 - Ask: A sponge has no nerve cells and still acts as one body. What do you think holds a body together as one?
 
 ## Deep and big questions
-- *deep:* In the Boss or Hand test, who found the coin: the boss, the hand, or both together? (hint: Think about what each one knew that the other did not.)
-- *deep:* If an octopus arm senses a crab and grips, and the brain never ordered it, who decided? (hint: Is 'the octopus' her brain, her arms, or all of her?)
-- *deep:* A sponge pressed through cloth becomes loose cells, and the cells build a sponge again. Was the sponge one animal or many? (hint: Think about what the cells did when they were alone, and what they did together.)
-- *big:* A coral colony is thousands of polyps who share food. A reef is thousands of colonies. Where does one living being stop and the next begin? (hint: There may be more than one good answer.)
-- *big:* Your gut has hundreds of millions of nerve cells that work without asking your brain. Is that part of you thinking? (hint: What would you need to know to answer?)
-- *big:* Why do we give a name, 'invertebrates', to a group that is only joined by what its members lack? (hint: Who made the list, and what were they comparing the animals with?)
-- *big:* An octopus lives one or two years and learns everything alone, with no parent to teach her. What does that say about learning? (hint: Compare with how much of what you know came from other people.)
+- *deep:* In the Boss or Hand test, who found the coin: the boss, the hand, or both of them together? (hint: Think about what each one knew that the other didn't.)
+- *deep:* If an octopus's arm senses a crab and grips, and the brain never ordered it, who decided? (hint: Is 'the octopus' her brain, her arms, or all of her?)
+- *deep:* A sponge pressed through cloth becomes loose cells, and the cells build a sponge again. Was the sponge one animal or many? (hint: Think about what the cells did alone, and what they did together.)
+- *big:* A coral colony is thousands of polyps who share their food, and a reef is thousands of colonies. Where does one living being stop and the next begin? (hint: There may be more than one good answer.)
+- *big:* Your gut has hundreds of millions of nerve cells that work without asking your brain. Is that part of you thinking? (hint: What would you need to know before you could answer?)
+- *big:* Why do we have a name, 'invertebrates', for animals who are joined only by something they don't have? (hint: Who made the list, and who were they comparing the animals with?)
+- *big:* An octopus lives for only a year or two and learns everything alone, with no parent to teach her. What does that tell you about learning? (hint: How much of what you know came from other people?)
 
 ## Story: The Net with Eight Hands
 *A made-up story. Thangam, her grandmother and her cousins are imagined. Vembar is a real fishing village on the Gulf of Mannar coast of Tamil Nadu, where fishers catch octopus on the reef beds, and where the octopus is called pei kanava. Nets with floats along the top rope are real, and so is the way an octopus searches several cracks at once with different arms while her eyes watch something else.*
@@ -246,9 +371,9 @@ By the time the sun was above the casuarina trees, they had cleared the net from
 
 She walked down to where the flat rocks began. The tide had left pools in them, warm at the edges. She crouched by the largest one and put her hands in.
 
-Something in the pool was looking at her.
+Something in the pool was looking at her. She took her hands out again, because Paatti had told all of them that a pei kanava can bite.
 
-It took her a moment to find the eye. It sat in a lump the colour of the rock, under a ledge, and it had a dark bar across it like a slit in a door. A pei kanava. A small one, no bigger than Thangam's two fists. The fishers brought big ones home in baskets, but she had never watched a live one this close.
+It took her a moment to find the eye. It sat in a lump the colour of the rock, under a ledge, with a dark bar across the middle. A pei kanava. A small one, no bigger than Thangam's two fists. The fishers brought big ones home in baskets, but she had never watched a live one this close.
 
 The octopus did not move, and her eye did not leave Thangam. But she was busy all the same. One arm was stretched across the floor of the pool and had gone into a crack up to its thick part. Another arm was under a stone on the far side. A third was feeling along the edge of an old oyster shell, sucker by sucker, the way Paatti's fingers went along a hem.
 
@@ -258,7 +383,7 @@ The arm in the crack went still. Then it began to come out, slowly, and somethin
 
 And still the eye watched Thangam. The octopus had not looked at the crack once. She could not have seen into it anyway. The arm under the stone was still searching. The arm at the oyster shell had moved on to a clump of weed.
 
-Thangam stayed very still, with her hands in the warm water. Nobody was telling that arm which way to bend, she thought. It was in the crack. It could feel the crab. The eye could not.
+Thangam stayed very still, with her wet hands on her knees. Nobody was telling that arm which way to bend, she thought. It was in the crack. It could feel the crab. The eye could not.
 
 She looked back up the beach. Seven children stood by the net with their arms hanging down, and every one of them was looking at the basket where she had been standing.
 
@@ -294,417 +419,454 @@ Paatti looked at her for a while. 'And what did she charge for the lesson?'
 
 'One crab,' said Thangam. 'She had already taken it.'
 
-**For the parent:** The octopus's eye chose where to keep watch, and each arm worked out its own crack by touch. Thangam ran the net the same way. She kept the whole net in view and said where people were needed, and each pair of hands found its own knots.
+**For the parent:** The octopus kept watch with her eye, and each arm searched its own crack by touch. Thangam did the same with the net. She looked at the whole of it and said where people were needed, and each pair of hands found its own knots.
 
 - Ask: Why could the arm in the crack find the crab when the eye could not?
 - Ask: What did the octopus's eye do that her arms could not do?
 - Ask: What kinds of work go faster when one person gives every order? What kinds go slower?
-- Ask: How might an animal with no bones in her arms tell where each arm is?
+- Ask: An octopus has no bones in her arms. How might she tell where each arm is?
 - Ask: Think of something your hands do well without your eyes. How did they learn it?
 
 ## Games
 ### g1 · Group Detective: which of the five groups? (20 min)
-- **rules:** Cut out the cards. Shuffle them and put them in one pile with the animal names facing up. Put a bowl of about 80 dry beans in the middle. Keep the clue sheet where everyone can read it.; On your turn, read the name on the top card. Do not turn the card over yet.; Say which of the five groups the animal belongs to. Then say one body clue for that group, such as 'jointed legs' or 'tube feet'.; Turn the card over. If your group is right, take 1 bean. If your clue is true for that group, take 1 more bean. Any true clue from the clue sheet counts.; If the back says TRAP CARD, take double beans for whatever you got right.; If your group is wrong, take no beans. Read the back aloud so that everyone hears the right group and the clue.; Put the used card aside. The next player takes a turn. The game ends when the pile is finished, and the player with the most beans wins.; Playing alone: go through all 30 cards. The most you can get is 76 beans. Try to beat 50.
+- **rules:** How to win: have the most beans when the pile is finished.; Cut out the cards, shuffle them and put them in one pile with the animal names facing up. Put a bowl of about 80 dry beans in the middle, and keep the clue sheet where everyone can read it.; On your turn, read the name on the top card. Don't turn the card over yet.; Say which of the five groups the animal belongs to, and say one body clue for that group, such as 'jointed legs' or 'tube feet'.; Now turn the card over. Take 1 bean if your group is right, and 1 more bean if your clue is true for that group. Any true clue from the clue sheet counts.; If the back says TRAP CARD, take double: 2 beans for the right group and 2 for the right clue.; If your group is wrong, take no beans. Read the back aloud, so that everyone hears the right group and the clue.; Put the used card aside. Now the next player takes a turn.; Playing alone: go through all 30 cards. The most anyone can get is 76 beans. Try to beat 50.
 - **Printable cards: 30 animal cards, with the group and a body clue on the back:** Bath sponge (back: Sponge. A body full of pores, with no mouth.) [picture]; Glass sponge (back: Sponge. Pores, and a skeleton of glassy needles.) [picture]; Freshwater sponge (back: Sponge. A green or brown crust full of pores, on stones in a lake.) [picture]; Barrel sponge (back: Sponge. Small pores in the wall and one large opening at the top.) [picture]; Moon jellyfish (back: Cnidarian. A soft bell with one opening and stinging cells.) [picture]; Brain coral (back: Cnidarian. Many tiny polyps with stinging tentacles, in stony cups.) [picture]; Sea anemone (back: Cnidarian. A ring of stinging tentacles round one opening.) [picture]; Hydra (back: Cnidarian. A tiny freshwater polyp with stinging tentacles.) [picture]; Bluebottle (Portuguese man-of-war) (back: TRAP CARD. Cnidarian. Not a jellyfish. A floating colony of polyps with long stinging tentacles.) [picture]; Sea fan (back: TRAP CARD. Cnidarian. Looks like a plant. Each small bump is a polyp with stinging tentacles.) [picture]; Garden snail (back: Mollusc. A soft body, a creeping foot, and a shell made by the mantle.) [picture]; Sea slug (back: Mollusc. A soft body and a creeping foot, with no shell.) [picture]; Green mussel (back: Mollusc. A soft body between two shells made by the mantle.) [picture]; Pearl oyster (back: Mollusc. Two shells, and a mantle that can coat a grain to make a pearl.) [picture]; Sacred chank (sangu) (back: Mollusc. A large sea snail with a heavy coiled shell.) [picture]; Cuttlefish (back: TRAP CARD. Mollusc. Not a fish. Eight arms, two tentacles and a shell inside the body.) [picture]; Octopus (back: Mollusc. A soft body with a mantle, eight arms and no shell.) [picture]; Weaver ant (back: Arthropod. Six jointed legs and a hard outer skeleton.) [picture]; Tiger prawn (back: Arthropod. A body in segments with many pairs of jointed limbs.) [picture]; Mud crab (back: Arthropod. Ten jointed legs and a hard shell that is shed to grow.) [picture]; Jumping spider (back: Arthropod. Eight jointed legs and a hard outer skeleton.) [picture]; Barnacle (back: TRAP CARD. Arthropod. Looks like a shellfish. Inside is an animal with feathery jointed legs.) [picture]; Horseshoe crab (back: TRAP CARD. Arthropod. Not a true crab. Jointed legs, and closer to spiders than to crabs.) [picture]; Woodlouse (back: TRAP CARD. Arthropod. A relative of crabs who lives on land. Seven pairs of jointed legs.) [picture]; Starfish (back: Echinoderm. Five arms, with rows of tube feet underneath.) [picture]; Brittle star (back: Echinoderm. Five thin, snaky arms round a small disc.) [picture]; Sea urchin (back: Echinoderm. A ball of spines with five bands of tube feet.) [picture]; Sand dollar (back: Echinoderm. A flat disc with a five-part pattern on top.) [picture]; Sea cucumber (back: TRAP CARD. Echinoderm. Not a plant. A soft tube with five bands of tube feet along the body.) [picture]; Feather star (back: TRAP CARD. Echinoderm. Looks like a fern. Feathery arms in fives, with tube feet.) [picture]
-- **Printable board: The clue sheet: five groups and how to know them:** SPONGE: a body full of pores. No mouth, no gut, no nerve cells. Fixed to one spot.; CNIDARIAN: a soft body with one opening, ringed by tentacles with stinging cells.; MOLLUSC: a soft body with no segments, covered by a mantle. Most have a foot and a shell.; ARTHROPOD: a hard outer skeleton, a body in segments, and legs that bend at joints.; ECHINODERM: a body in five matching parts, with tube feet. Lives only in the sea.
+- **Printable board: The clue sheet: five groups and how to know them:** SPONGE: a body full of pores (tiny holes). No mouth, no stomach, no nerve cells. Stays in one spot.; CNIDARIAN: a soft body with one opening, and tentacles with stinging cells around it.; MOLLUSC: a soft body with no segments, covered by a fold of skin called the mantle. Most have a creeping foot and a shell.; ARTHROPOD: a hard skeleton on the outside, a body in segments, and legs that bend at joints.; ECHINODERM: a body in five matching parts, with many small tube feet. Lives only in the sea.
 - **Printable score sheet: Score sheet:** Player; Beans for the right group; Beans for a true body clue; Extra beans for trap cards; Total
 - **s1 (4 min)**  
-  *Parent does:* Cut out and shuffle the cards. Pile them name side up. Read the five lines of the clue sheet aloud together. Ask your child to say each group's clue back in their own words.  
-  *Parent says:* Here are five groups of animals without backbones. Let us read how to know each one. Now tell me each clue in your own words.  
-  *Child mode:* Shuffle the cards. Read the clue sheet. Say each group's clue in your own words.
-  - Note: If you have no printer, write the 30 names on slips of paper and keep this list of answers beside you. Dry beans can choke a child under five, so keep them out of reach of very young children.
+  *Parent does:* Cut out and shuffle the cards. Pile them name side up. Read the five lines of the clue sheet aloud together, and ask your child to say each clue back in their own words.  
+  *Parent says:* Here are five groups of animals without backbones. Let's read how to know each one. Can you tell me each clue in your own words?  
+  *Know this first:* None of these animals has a backbone. They belong to five big groups, and each group has its own way of building a body. A body clue is something you could see on the body, like 'jointed legs'. 'Lives in the sea' is not a body clue, because animals from all five groups live in the sea.  
+  *Child mode:* Shuffle the 30 cards and pile them with the names facing up. Put a bowl of about 80 beans in the middle. Then read the five clues on the clue sheet, and say each one again in your own words. You win by having the most beans at the end.
+  - Note: If you have no printer, write the 30 names on slips of paper and keep the list of answers beside you. Dry beans can choke a child under five, so keep them away from very young children.
 - **s2 (6 min)**  
-  *Parent does:* Play the first ten cards. Each player says the group and one body clue. Then they turn the card over and take 1 bean for the right group and 1 for a right clue. A trap card pays double. Read the back aloud whenever the group was wrong.  
+  *Parent does:* Play the first ten cards. Each player says the group and one body clue, then turns the card over and takes the beans. Read the back aloud whenever the group was wrong.  
   *Parent says:* Read the card. Which group, and what is your clue? Now turn it over and see.  
-  *Child mode:* Read the top card. Say the group and a clue. Turn it over and take your beans.
+  *Child mode:* Play the first ten cards. Read the top card, say the group and one body clue, and only then turn the card over. Take 1 bean for the right group and 1 for a right clue. If the back says TRAP CARD, take double. If your group was wrong, take none and read the back aloud.
   - Ask: What do you look for first when you decide on a group? (good: Whether the body is hard or soft.; Whether it has legs with joints.; Whether it has five parts or tube feet.)
-  - Note: Accept any true clue from the clue sheet. If your child gives a clue that is true of the animal but not of the whole group, such as 'lives in the sea', ask for a clue about the body.
+  - Note: Accept any true clue from the clue sheet. If your child gives a clue that is true of this animal but not of the whole group, such as 'lives in the sea', ask for a clue about the body.
 - **s3 (8 min)**  
-  *Parent does:* Play the other twenty cards. When a trap card comes up, stop after it is turned over. Ask what made the animal look like a member of another group.  
+  *Parent does:* Play the other twenty cards. When a trap card comes up, stop after it is turned over and ask what made the animal look like a member of another group.  
   *Parent says:* That was a trap card. What did this animal look like? Which body clue shows the real group?  
-  *Child mode:* Play the rest of the cards. On a trap card, say what fooled you.
-  - Note: The eight traps are the bluebottle, sea fan, cuttlefish, barnacle, horseshoe crab, woodlouse, sea cucumber and feather star. Most players miss several the first time, and that is the point of them.
+  *Child mode:* Play the other twenty cards in the same way. Each time a trap card turns up, stop and say what fooled you: which group did this animal look like, and which body clue shows the real one?
+  - Note: The eight traps are the bluebottle, sea fan, cuttlefish, barnacle, horseshoe crab, woodlouse, sea cucumber and feather star. Most players miss several the first time.
   - Check: A barnacle is stuck to a rock inside a hard shell. Why is the barnacle an arthropod and not a mollusc? → **The animal inside has jointed legs**
 - **s4 (2 min)**  
-  *Parent does:* Count the beans. Ask your child which group was easiest to spot and which was hardest, and why.  
+  *Parent does:* Count the beans. Ask your child which group was easiest to spot, which was hardest, and why.  
   *Parent says:* Count your beans. Which group was easiest to spot? Which was hardest? Why do you think so?  
-  *Child mode:* Count your beans. Which group was easiest? Which was hardest? Say why.
+  *Child mode:* Count your beans. Who has the most? Then say which group was easiest to spot and which was hardest, and why you think so.
   - Think: Why do you think so many sea animals who stay in one place look like plants?
 
 ## Experiments
 ### e1 · Boss or Hand? The blind reach test (35 min)
-- **question:** A hand has to find a coin among chana without looking. Which is quickest: a boss who can see ordering every move, the hand searching alone by touch, or the boss giving only the aim and the hand doing the rest?
-- **predict:** Guess before you start. Which of the three ways will find the coin in the shortest time, and which will take longest? Say why you think so.
-- **fair test:** The same person is the hand in every try, and uses the same hand. The plate, the coin and the number of chana stay the same. The boss moves the coin to a new place before every try, while the hand's eyes are shut, so that remembering does not help. Each try starts with the fingers on the near edge of the plate. You do three rounds, and in each round the three ways come in a different order. That way, no one way gets all the benefit of practice. No try goes past 60 seconds.
+- **question:** A hand has to find a coin among chana without looking. Which is quickest: a boss who can see and orders every move, the hand searching alone by touch, or the boss saying once where to aim and the hand doing the rest?
+- **predict:** Guess before you start. Which of the three ways will find the coin in the shortest time, and which will take longest? Why do you think so?
+- **fair test:** The same person is the hand in every try and uses the same hand. The plate, the coin and the number of chana stay the same. Before every try the boss moves the coin to a new place while the hand's eyes are shut, so remembering the last place doesn't help. Every try starts with the fingers on the near edge of the plate. There are three rounds, and the three ways come in a different order each time, so that no one way gets all the benefit of practice. No try goes past 60 seconds.
 - **safety:** Dry beans and coins can choke a child under five, so keep them out of reach of very young children.
-- **record:** Write the seconds for every try, and the number of orders in each Way 1 try. Add up the three times for each way. Then write three sentences: what I think, what I saw, and why.
+- **record:** Write the seconds for every try, and the number of orders in each Way 1 try. Add up the three times for each way. Then write three sentences: what I thought, what I saw, and why I think it happened.
 - **results table:** Round | Way 1: every move ordered (seconds) | Number of orders in Way 1 | Way 2: hand alone (seconds) | Way 3: aim only (seconds)
 - **s1 (4 min)**  
-  *Parent does:* Read the question aloud and explain the three ways. Ask your child which way will be quickest and which slowest, and why. Write the guesses above the table. Do not say whether you agree.  
-  *Parent says:* One of us will be the hand, with eyes shut. The other will be the boss, who can see. We will try three ways. In Way 1, the boss orders every move. In Way 2, the boss says nothing. In Way 3, the boss says where to aim, once. Which will find the coin soonest? Which will be slowest? Why?  
-  *Child mode:* Which way will find the coin soonest? Which will be slowest? Say why.
+  *Parent does:* Read the question aloud and explain the three ways. Ask your child which will be quickest and which slowest, and why. Write the guesses above the table. Don't say whether you agree.  
+  *Parent says:* One of us will be the hand, with eyes shut. The other will be the boss, who can see. Which of the three ways will find the coin soonest? Which will be slowest? Why?  
+  *Child mode:* One of you is the hand, with eyes shut, and has to find a coin among 30 chana. The other is the boss, who can see. In Way 1 the boss orders every move. In Way 2 the boss says nothing. In Way 3 the boss says once where to aim, and then keeps quiet. Which way will find the coin soonest, and which will be slowest? Write down your guess and your reason.
   - Ask: What can the boss do that the hand cannot? What can the hand do that the boss cannot? (good: The boss can see where the coin is.; The hand can feel the coin and the chana.; The boss does not know when the fingers touch something.)
-  - Note: Any guess with a reason is a good start. Many children are sure that the boss who can see will be quickest.
+  - Note: Any guess with a reason is a good start. Many children are sure that a boss who can see will be quickest.
 - **s2 (4 min)**  
-  *Parent does:* Make the results table on paper. Spread the chana on the plate. Agree on the eight orders the boss may use in Way 1: left, right, forward, back, down, pinch, lift and stop. Practise them once with eyes open.  
+  *Parent does:* Make the results table on paper. Spread the chana on the plate. Agree on the eight orders and practise them with eyes open. Left, right, forward and back each mean a move of about two fingers' width.  
   *Parent says:* In Way 1, I may say only these words: left, right, forward, back, down, pinch, lift, stop. You do exactly what I say, and nothing else.  
-  *Child mode:* Learn the eight orders: left, right, forward, back, down, pinch, lift, stop.
-  - Note: Your child is the hand for all nine tries. The honest rule for Way 1 matters most. The hand must wait for an order even when the fingers can feel the coin. Explain that this is what we are testing.
+  *Child mode:* Spread 30 chana on the plate and put the coin among them. Draw a table with three rows, one for each round, and four columns: Way 1 seconds, Way 1 number of orders, Way 2 seconds, Way 3 seconds. Then learn the eight orders for Way 1: left, right, forward, back, down, pinch, lift, stop. 'Left' means move your fingers left by about the width of two fingers, and no more. Practise them with your eyes open.
+  - Note: Your child is the hand for all nine tries, and you are the boss, the timer and the one who writes. Make a small pencil stroke for each order in Way 1, and count the strokes afterwards. The rule for Way 1 matters most: the hand waits for an order even when the fingers can feel the coin. If that feels silly, say that this is the very thing we are testing.
 - **s3 (6 min)**  
-  *Parent does:* Round 1. Your child shuts their eyes and rests their fingers on the near edge. Move the coin. Do Way 1 and count your orders. Move the coin and do Way 2 in silence. Move the coin and do Way 3 with one sentence. Time each try and write it down.  
+  *Parent does:* Move the coin and do Way 1, counting your orders. Move the coin and do Way 2 in silence. Move the coin and do Way 3 with one sentence. Time each try and write it down.  
   *Parent says:* Eyes shut, fingers on the edge. First I order every move. Next you search alone. Last I tell you once where to aim.  
-  *Child mode:* Eyes shut. Fingers on the edge. Try all three ways. Wait for the word 'go'.
-  - Note: Stop the timer when the coin is lifted clear of the plate. If a try reaches 60 seconds, stop and write '60, stopped'. In Way 3, say only one sentence, such as 'It is near the far edge, on your left', and then stay silent. A coin lying flat on steel is hard to pinch, and sliding it to the rim is allowed in every way.
+  *Child mode:* Round 1. Shut your eyes, rest your fingers on the near edge of the plate, and wait for the word 'go' each time. Way 1: move only when you are ordered to, even if you can feel the coin. Way 2: search by yourself. Way 3: listen to where to aim, then go there and do the rest yourself. A try is over when you have lifted the coin off the plate. You may slide the coin to the rim to pick it up.
+  - Note: Start the timer at 'go' and stop it when the coin is clear of the plate. If a try reaches 60 seconds, stop and write '60, stopped'. In Way 3 say one sentence, such as 'It is near the far edge, on your left', and then stay silent. The timer runs while you say it, because giving the aim is part of the work.
 - **s4 (9 min)**  
-  *Parent does:* Round 2 uses the order Way 2, Way 3, Way 1. Round 3 uses the order Way 3, Way 1, Way 2. Move the coin before every try. Time each try, count the orders in Way 1, and write everything down.  
-  *Parent says:* Round 2 starts with the hand alone. Round 3 starts with the aim only. I will move the coin each time.  
-  *Child mode:* Do rounds 2 and 3. The order of the ways changes each round.
-  - Note: Hide the coin in a new part of the plate each time: near, far, left, right and middle. Do not make it easier or harder for any one way.
+  *Parent does:* Round 2 uses the order Way 2, Way 3, Way 1. Round 3 uses the order Way 3, Way 1, Way 2. Move the coin before every try, time it, count the orders in Way 1, and write everything down.  
+  *Parent says:* Round 2 starts with the hand alone. Round 3 starts with the aim only. I'll move the coin each time.  
+  *Child mode:* Now do round 2 in the order Way 2, Way 3, Way 1, and round 3 in the order Way 3, Way 1, Way 2. Eyes shut and fingers on the near edge before each try, just as before. The boss moves the coin every time and writes down the seconds.
+  - Note: Put the coin in a new part of the plate each time: near, far, left, right and middle. Don't make it easier or harder for any one way.
   - Check: Why do the three ways come in a different order in each round? → **So practice does not help only one way**
 - **s5 (5 min)**  
-  *Parent does:* Swap places for two tries. Your child is now the boss and you are the hand. Do Way 1 once and Way 3 once. Then ask your child what it was like to give every order.  
+  *Parent does:* Your child is the boss and you are the hand. Do Way 1 once and Way 3 once. Then ask what it was like to give every order.  
   *Parent says:* Now you are the boss and I am the hand. Order every move first. Then give me only the aim. Which was harder for you?  
-  *Child mode:* Now you are the boss. Order every move. Then give only the aim. Which was harder?
+  *Child mode:* Swap places for two tries. You are the boss now, and the other person is the hand with eyes shut. First order every move. Then move the coin and give only the aim, once. Which of the two was harder work for you?
   - Ask: What was hard about ordering every move? (good: I had to think of every small step.; I did not know what your fingers were touching.; My words were too slow for your hand.)
-  - Note: These two tries are not written in the table. They let your child feel how much the boss has to do in Way 1.
+  - Note: These two tries don't go in the table. They let your child feel how much the boss has to do in Way 1.
 - **s6 (7 min)**  
-  *Parent does:* Add up the three times for each way. Ask your child which way was quickest and slowest, and what the count of orders shows. They write three sentences: what I think, what I saw, and why. Give the explanation in the parent note only after they have finished.  
-  *Parent says:* Add up the times. Which way was quickest? Which was slowest? How many orders did Way 1 need? Write what you think, what you saw, and why.  
-  *Child mode:* Add up the times. Which way won? Write what you think, what you saw, and why.
-  - Ask: Why was ordering every move slow? (good: Each order takes time to say and to obey.; The boss did not know what the fingers were touching.; It took many orders to do one small thing.)
-  - Ask: An octopus arm has no bones and can bend anywhere along it. What would happen if her brain had to order every bend of eight arms? (good: It would be far too slow.; The brain would have too many orders to give.; It would be better if each arm worked out its own bends.)
-  - Note: After your child has answered, explain. The boss can see the whole plate but is not touching it. The hand is touching it but has no view of it. Way 1 uses only the boss's knowledge and pays for it with many slow orders. Way 3 uses both. An octopus works more like Way 3. Her eyes and brain choose where to send an arm, and the arm's own nerve cord works out the bending, while the suckers tell food from stone. Be honest about the limits of the model. Your child's hand is not an octopus arm, and its moves were still worked out in your child's own brain and backbone. The test shows only why sharing the work is quicker. If Way 2 beat Way 3 on your plate, the plate was small enough to search quickly without help. Say so, and ask what would happen on a plate the size of a room.
-  - Think: Your eyes were shut, yet your fingers knew a coin from a chana at once. How did they know?
+  *Parent does:* Add up the three times for each way. Ask which way was quickest and which slowest, and what the number of orders shows. Your child writes three sentences. Read 'see why' together only after that.  
+  *Parent says:* Add up the times. Which way was quickest? Which was slowest? How many orders did Way 1 need? Why do you think it came out like that?  
+  *Child mode:* Add up the three times for Way 1, then the three for Way 2, then the three for Way 3. The way with the smallest total was the quickest. Look at how many orders Way 1 needed too. Then write three sentences: what you thought, what you saw, and why you think it happened.
+  - Ask: Which way was slowest for you, and what do you think made it slow? (good: Each order takes time to say and to obey.; The boss did not know what the fingers were touching.; It took many orders to do one small thing.)
+  - Ask: An octopus's arm has no bones and can bend anywhere. What would happen if her brain had to order every bend of all eight arms? (good: It would be far too slow.; The brain would have too many orders to give.; It would be better if each arm worked out its own bends.)
+  - Tried it? See why: Ordering every move is usually the slowest. The boss can see the whole plate but can't feel what the fingers touch, and every order takes time to say, hear and obey. The hand can feel but can't see. Giving only the aim uses what the boss sees and what the hand feels, so it's usually the quickest on a big plate.
+
+An octopus works a bit like that. Her eyes and brain choose where to send an arm, the nerve cord in the arm works out the bending, and the suckers tell food from stone. Your hand isn't an octopus's arm, though. Your own brain and spinal cord were still moving your fingers. So the test shows why sharing the work is quicker, and it doesn't prove how an octopus does it.
+
+If the hand alone was quickest, your plate was probably small enough to search without any help. What would happen on a plate as big as a room?
+  - Note: Your numbers may not match the usual pattern, and that's fine. Ask what could have made them different, such as a small plate or a lucky try.
+  - Think: Your eyes were shut, and still your fingers knew a coin from a chana at once. How did they know?
 ### e2 · Sea Soup: what can a filter catch? (25 min)
-- **question:** Tea leaves, turmeric powder and milk are mixed in water. Which of them will a tea strainer stop? Which will one layer of cotton cloth stop? Which will four layers stop?
-- **predict:** Guess before you start. For each of the three filters, say which things will be stopped and which will pass through. Say why you think so.
-- **fair test:** All three filters get the same soup, one after another, so each filter is tested on whatever passed the filter before. You pour slowly each time, without pressing or squeezing the cloth. You look at every tumbler in the same light, standing on the same printed page.
+- **question:** Tea leaves, turmeric powder and milk are mixed in water. Which of them will a tea strainer stop? Which will one layer of cotton cloth stop, and which will four layers stop?
+- **predict:** Guess before you start. For each of the three filters, say what will be stopped and what will pass through. Why do you think so?
+- **fair test:** It's the same soup all the way, poured through one filter after another, so each filter is tested on whatever passed the filter before. You pour slowly each time and don't press or squeeze the cloth. You leave the same amount in every tumbler, about one finger's width deep, and look at all four in the same light on the same printed page.
 - **record:** Fill in one row of the table for each filter. Under the table write three sentences: what I think, what I saw, and why.
 - **results table:** Filter | What stayed on the filter | Colour of the water that passed | Can you read print through it? (yes, just, no)
 - **s1 (4 min)**  
-  *Parent does:* Show your child the tea leaves, the turmeric, the milk and the three filters. Ask what each filter will stop and what will pass, and why. Write the guesses down. Do not say whether you agree.  
-  *Parent says:* We will mix these three things into water and pour the mixture through three filters. What will each filter stop? What will get through? Why?  
-  *Child mode:* What will each filter stop? What will get through? Say why.
+  *Parent does:* Show your child the tea leaves, the turmeric, the milk and the three filters. Ask what each filter will stop and what will pass, and why. Write the guesses down and don't say whether you agree.  
+  *Parent says:* We'll mix these three things into water and pour the mixture through three filters. What will each filter stop? What will get through? Why?  
+  *Know this first:* A filter is anything with small holes that lets water through and holds something back. A tea strainer is one.  
+  *Child mode:* You are going to pour water with tea leaves, turmeric powder and milk through three filters, one after the other: a tea strainer, one layer of cloth, and four layers of cloth. What will each filter stop, and what will get through? Write your guess for each, with a reason.
   - Ask: What decides whether a thing passes through a filter? (good: Whether it is smaller than the holes.; How big the bits are.; How fine the cloth is.)
-  - Note: Many children expect four layers of cloth to stop everything, including the milk. Let the guess stand.
+  - Note: Many children expect four layers of cloth to stop everything. Let the guess stand.
 - **s2 (4 min)**  
-  *Parent does:* Stir the tea leaves, turmeric and milk into a tumbler of water. Keep one spoonful aside in a small bowl to compare later. Stand the tumbler on the newspaper and look down through it.  
+  *Parent does:* Stir the tea leaves, turmeric and milk into a tumbler of water. Stand the tumbler on the newspaper and look down through it. Draw the results table.  
   *Parent says:* Stir it well. This is our sea soup. Look down through it at the newspaper. Can you read anything?  
-  *Child mode:* Stir the soup. Stand it on the newspaper. Can you read the print through it?
-  - Note: Turmeric stains cloth, fingers and some table tops. Work on a tray or an old newspaper.
+  *Child mode:* Put a pinch of tea leaves, a quarter teaspoon of turmeric and a teaspoon of milk into a tumbler of water (about 200 ml) and stir well. This is your sea soup. Stand the tumbler on the newspaper and look down through the soup. Can you read the print? Then draw a table with three rows, one for each filter, and three columns: what stayed on the filter, the colour of the water, and can I read through it.
+  - Note: Turmeric stains cloth, fingers and some table tops, so work on a tray or an old newspaper.
 - **s3 (5 min)**  
-  *Parent does:* Hold the strainer over the second tumbler and pour the soup through slowly. Look at what stayed in the strainer and at the water that passed. Fill in the first row of the table.  
-  *Parent says:* Pour slowly through the strainer. What stayed behind? What does the water look like now?  
-  *Child mode:* Pour the soup through the strainer. What stayed behind? Write it down.
+  *Parent does:* Hold the strainer over the second tumbler and pour the soup through slowly, leaving about one finger's width behind in the first tumbler. Look at the strainer and the water, and fill in the first row.  
+  *Parent says:* Pour slowly through the strainer, and leave a little behind. What stayed in the strainer? What does the water look like now?  
+  *Child mode:* Hold the tea strainer over the second tumbler and pour the soup through slowly. Stop while there is still about one finger's width of soup left in the first tumbler, so that you can compare later. What stayed in the strainer? What does the water look like now? Write it in the first row.
+  - Tried it? See why: The tea leaves stayed behind because they are bigger than the holes of the strainer. The turmeric grains and the milk went through, so the water is still yellow and cloudy.
   - Note: The tea leaves stay in the strainer. The water stays yellow and cloudy, because the turmeric grains and the milk are much smaller than the holes.
 - **s4 (7 min)**  
-  *Parent does:* Stretch one layer of cloth over the third tumbler and pour the soup through slowly. Look at the cloth and the water, and fill in the row. Do not rinse the cloth. Fold a clean part of the cloth into four layers, pour through into the fourth tumbler, and fill in the last row.  
+  *Parent does:* Stretch one layer of cloth over the third tumbler and pour the soup through slowly. Fold a clean part of the cloth into four layers and pour through into the fourth tumbler. Leave about one finger's width behind each time, and fill in both rows.  
   *Parent says:* Now one layer of cloth. Pour slowly and watch the cloth. Now four layers. Is this slower? What is on the cloth?  
-  *Child mode:* Pour through one layer of cloth. Then through four layers. Watch the cloth each time.
-  - Note: The cloth catches a yellow patch of turmeric, and four layers catch more. The water that passes is paler but still cloudy and a little yellow. The cloudiness is the milk, which gets through every time. If your cloth is very thin, fold it once for the 'one layer' pour.
+  *Child mode:* Stretch one layer of cloth over the third tumbler and pour slowly from the second, again leaving one finger's width behind. Look at the cloth and fill in the second row. Then fold a clean part of the cloth in half and in half again, so you have four layers. Hold it over the fourth tumbler, pour from the third, leave one finger's width behind, and fill in the last row. Don't squeeze the cloth.
+  - Tried it? See why: The cloth caught a yellow patch of turmeric grains, and four layers caught more. The water is paler but still cloudy, and that cloudiness is the milk.
+  - Note: Push the middle of the cloth down a little, so that it makes a small bowl and the soup doesn't run off the side. Four layers can take a few minutes to drip through. If your cloth is very thin, fold it once for the 'one layer' pour.
   - Check: The soup drips more slowly through four layers of cloth than through one. Why? → **The path is longer, narrower and partly blocked**
 - **s5 (5 min)**  
-  *Parent does:* Stand all four tumblers on the newspaper and compare them. Ask your child what each filter stopped and what nothing stopped. They write three sentences: what I think, what I saw, and why. Give the explanation in the parent note only after they have finished.  
-  *Parent says:* Look at all four. What did each filter stop? What got through every filter? Write what you think, what you saw, and why.  
-  *Child mode:* What did each filter stop? What got through them all? Write what you think, saw, and why.
-  - Ask: The milk passed every filter. What does that tell you about the bits in milk? (good: They are smaller than the gaps in the cloth.; They are too small to see one by one.)
+  *Parent does:* Stand all four tumblers on the newspaper and compare them. Ask what each filter stopped and what got through. Your child writes three sentences. Read 'see why' together after that.  
+  *Parent says:* Look at all four. What did each filter stop? What got through every filter? Why do you think that happened?  
+  *Child mode:* Stand all four tumblers on the newspaper and look down through each one. What did each filter stop? Did anything get through all of them? Write three sentences: what you thought, what you saw, and why you think it happened.
+  - Ask: What got through every filter, and what does that tell you about how big those bits are? (good: The milk. Its bits must be smaller than the gaps in the cloth.; They are too small to see one by one.)
   - Ask: A sponge feeds on bacteria, which are about as small as the droplets in milk. What kind of filter would the sponge need? (good: One with gaps much finer than cloth.; A very fine one, and a way to keep it from clogging.)
-  - Note: After your child has answered, explain. A filter stops only what is bigger than its gaps. Milk is cloudy because of droplets of fat and grains of protein, and the droplets are a few thousandths of a millimetre across. Bacteria are about that size as well. A sponge's collar cells have a ring of tiny fingers, and the gaps between the fingers are far smaller than the gaps in any cloth, so they catch what passed all your filters. The fine filter also clogs, as your cloth did. A sponge clears the dirt with slime and a slow squeeze.
-  - Think: Your four-layer filter was slow and clogged. A sponge filters all day for years. What would a sponge need that your cloth does not have?
+  - Tried it? See why: A filter stops only what is bigger than its gaps. Milk looks white because of tiny droplets of fat and bits of protein floating in the water, and the droplets are only a few thousandths of a millimetre across, far smaller than the gaps between the threads of a cloth. So the milk went through every time.
+
+Bacteria, the food of a sponge, are about that small too. So a sponge needs gaps far finer than any cloth, and the ring of tiny fingers on each collar cell makes such gaps. A fine filter also gets blocked, as your cloth did. A sponge gets rid of the dirt with slime and a slow squeeze.
+  - Note: The last tumbler should still be a little cloudy and yellowish. If it looks clear, you used very little milk or a very thick cloth.
+  - Think: Your four-layer filter was slow and got blocked. A sponge filters all day for years. What would a sponge need that your cloth doesn't have?
 ### e3 · The Slow Sieve: why does an octopus have a heart at each gill? (22 min)
 - **question:** How much longer does a tumbler of water take to pass through a funnel when the neck is packed loosely with cotton, and when it is packed firmly?
-- **predict:** Guess before you start. Will the water take twice as long through loose cotton, five times as long, or more? What about firm cotton? Say why you think so.
-- **fair test:** The funnel and the tumbler are the same for all three pours. You pour the same amount of water each time, and pour it all in at once. You start the timer when the water goes in and stop it when the stream turns to single drops. Only the packing in the neck changes.
+- **predict:** Guess before you start. Will the water take twice as long through loose cotton, five times as long, or more? What about firm cotton? Why do you think so?
+- **fair test:** The funnel and the tumbler are the same for all three pours, and each time you pour one full tumbler. You start the timer when the water goes in and stop it when the stream turns into single drops. Only the packing in the neck changes.
 - **safety:** If you make the funnel from a bottle, a grown-up does the cutting, and covers the cut edge with tape.
 - **record:** Write the seconds for each pour. Work out how many times as long each packed pour took. Then write three sentences: what I think, what I saw, and why.
 - **results table:** Neck of the funnel | Seconds for one tumbler to pass | How many times as long as the empty neck
 - **s1 (3 min) · grown-up needed**  
-  *Parent does:* Show the funnel and the cotton. Say that the cotton stands for the very fine tubes inside a gill. Ask your child how much longer the water will take through loose cotton and through firm cotton, and why. Write the guesses down.  
+  *Parent does:* Show the funnel and the cotton. Say that the cotton stands for the very fine tubes inside a gill. Ask how much longer the water will take through loose cotton and through firm cotton, and why. Write the guesses down.  
   *Parent says:* Blood in a gill has to pass through very fine tubes. This cotton stands for them. How much longer will water take to get through it? Why?  
-  *Child mode:* How much longer will water take through cotton? Twice as long? More? Say why.
-  - Note: If you are cutting a bottle to make the funnel, do it before you start, and tape the cut edge.
+  *Child mode:* An octopus's blood picks up oxygen in her gills, and there it has to pass through very fine tubes. In this test, cotton packed in the neck of a funnel stands for those tubes. How much longer will a tumbler of water take to run through cotton than through the empty neck? Twice as long? Five times? Write your guess for loose cotton and for firm cotton, with a reason.
+  - Note: If you are making the funnel from a plastic bottle, do the cutting yourself before you start, and tape the cut edge.
 - **s2 (7 min)**  
-  *Parent does:* Pour one tumbler through the empty funnel and time it. Push a loose plug of cotton into the neck, pour and time. Take the cotton out, push it back firmly, pour and time. Write each time down.  
+  *Parent does:* Time one tumbler through the empty funnel. Push a walnut-sized ball of cotton loosely into the neck, pour and time. Take it out, push all the cotton in firmly, pour and time. Write each time down.  
   *Parent says:* First the empty neck. Now loose cotton. Now firm cotton. Start the timer as the water goes in. Stop when it only drips.  
-  *Child mode:* Time three pours: empty neck, loose cotton, firm cotton. Write each time down.
-  - Note: The empty neck takes a few seconds. Loose cotton may take ten to thirty seconds. Firm cotton can take a minute or more, and the funnel may fill to the brim, so pour it in parts if you must and keep the timer running. If nothing gets through after two minutes, the plug is too tight. Loosen it a little and say so in the table.
+  *Child mode:* Hold the funnel over the bowl. Pour in one full tumbler, start the timer as the water goes in, and stop it when the water only drips. That's the empty neck. Next push a ball of cotton about the size of a walnut gently into the neck, and time a full tumbler again. Then take it out, push in all your cotton (a piece the size of a lemon) as firmly as you can, and time the third tumbler. Write down all three times.
+  - Note: Hold the funnel steady while your child pours and times. The empty neck takes a few seconds, loose cotton perhaps ten to thirty, and firm cotton a minute or more. If the funnel fills to the brim, wait and then pour the rest with the timer still running. If the loose cotton washes out, use a little more. If almost nothing gets through in two minutes, the plug is too tight, so loosen it a little and write that in the table.
 - **s3 (4 min)**  
-  *Parent does:* Divide each packed time by the empty time. Ask your child what the fine gaps did to the flow. They write what they think, what they saw, and why.  
+  *Parent does:* Divide each packed time by the empty time. Ask what the fine gaps did to the flow. Your child writes what they thought, what they saw, and why.  
   *Parent says:* How many times as long did the loose cotton take? And the firm cotton? What do fine gaps do to a flow?  
-  *Child mode:* How many times as long did each one take? What do fine gaps do to a flow?
+  *Child mode:* Divide the loose-cotton time by the empty time, and then the firm-cotton time by the empty time. That tells you how many times as long each one took. (If the empty neck took 4 seconds and loose cotton took 20, that is 20 divided by 4, so 5 times as long.) What do fine gaps do to a flow of water? Write what you thought, what you saw, and why.
   - Ask: After the water came through the firm cotton, did it rush or drip? (good: It only dripped.; It had lost its push.)
   - Ask: Suppose that water then had to travel on to every part of a body. What would help? (good: Another pump after the cotton.; A push before the cotton and another after it.)
+  - Tried it? See why: Water rubs against every thread it passes. In the empty neck only the outside of the stream touches anything, but in the cotton the water has to squeeze between thousands of threads, and all that rubbing uses up its push. So it came out slowly. Blood loses its push in the same way in the fine tubes of a gill.
   - Check: Water that has passed through firmly packed cotton comes out in slow drips. What has the cotton taken away? → **Most of the push behind the water**
 - **s4 (8 min)**  
-  *Parent does:* Put three chairs in a triangle. Two are gill hearts and one is the main heart. Your child is the blood. They walk from the 'body' to a gill heart and squeeze past you, the gill. Then they go to the main heart and back to the body. At each heart they clap once for the push. Then explain.  
-  *Parent says:* You are the blood, coming back from the body, tired and slow. Go to a gill heart. Clap. Squeeze through the gill. Go to the main heart. Clap. Now off to the body.  
-  *Child mode:* You are the blood. Clap at a gill heart. Squeeze through the gill. Clap at the main heart.
-  - Note: After the walk, explain. Each gill heart pushes blood through the fine tubes of one gill. The blood comes out slow, as the water came out of the cotton. The main heart then gives it a fresh push to the whole body. A fish has one heart for both jobs, so a fish's blood reaches the body with little push left. Your heart has two halves that do these two jobs, the right half for the lungs and the left half for the body. An octopus and a human solved the same problem in two separate ways.
+  *Parent does:* Put three chairs in a triangle. Your child walks the path of the blood: doorway, gill heart, past you (the gill), main heart, doorway. They clap once at each heart.  
+  *Parent says:* You are the blood, coming back from the body, tired and slow. Go to a gill heart. Clap. Squeeze through the gill and take your oxygen. Go to the main heart. Clap. Now off to the body.  
+  *Child mode:* Now you are the blood of an octopus. Put three chairs in a triangle. Two are gill hearts and one is the main heart, and the doorway is her body. A grown-up stands between the chairs and is the gill. Start at the doorway and walk to a gill heart. Clap once, because the heart gives you a push. Squeeze slowly past the grown-up and take one oxygen (a chana or a bit of paper) from them. Walk to the main heart, clap again, and hurry back to the doorway with your oxygen. Next time go through the other gill heart.
+  - Tried it? See why: Each gill heart pushes blood through the fine tubes of one gill, and the blood comes out slow, as your water came out of the cotton. Then the main heart gives the blood a new push, to go round the whole body. A fish has one heart for both jobs, so the blood of a fish reaches the body with little push left. Your own heart has two halves for the two jobs: the right half pushes blood to the lungs and the left half pushes it round the body.
+  - Note: Two or three rounds are enough. Ask why there is a second clap after the gill.
   - Think: Your heart is one organ with two pumps in it. An octopus has three separate hearts. What might be good or bad about each?
 
 ## Activities
 ### a1 · Fifteen Animals, Five Groups (12 min)
 - **record:** Keep the fifteen slips in their five groups, or copy the groups into a notebook. Write down the one result that surprised you most.
 - **s1 (3 min)**  
-  *Parent does:* Write these names on fifteen slips: bath sponge, jellyfish, coral, sea anemone, garden snail, mussel, squid, octopus, ant, prawn, spider, crab, starfish, sea urchin, sea cucumber. Ask your child to sort them into groups in any way they like, and to say the rule.  
-  *Parent says:* None of these fifteen animals has a backbone. Sort them into groups in any way that makes sense to you. Then tell me your rule.  
-  *Child mode:* Sort the fifteen animals into groups, your own way.
+  *Parent does:* Write the names on fifteen slips. Ask your child to sort them into groups in any way they like, and to say the rule.  
+  *Parent says:* None of these fifteen animals has a backbone, the row of bones down the middle of your back. Sort them into groups in any way that makes sense to you. Then tell me your rule.  
+  *Know this first:* Six you may not have met. A bath sponge is a living animal on the sea floor, and people have long used the soft skeleton for washing. Coral is made of many tiny animals sitting side by side in stony cups. A sea anemone sits on a rock with a ring of waving tentacles (long thin arms). A mussel lives between two shells. A sea urchin is a ball of spines. A sea cucumber is a soft, long animal who lies on the sea floor, and not a vegetable.  
+  *Child mode:* Write these fifteen names on fifteen slips of paper: bath sponge, jellyfish, coral, sea anemone, garden snail, mussel, squid, octopus, ant, prawn, spider, crab, starfish, sea urchin, sea cucumber. Spread them out and sort them into groups in any way that makes sense to you. Then say what your rule was.
   - Ask: What rule did you use? (good: Where they live.; Whether they have legs.; Hard ones and soft ones.; Any clear rule is a good answer.)
-  - Note: There is no wrong sort here. Children often sort by home, such as sea and land, or by legs. Note the rule, because you will compare it with the scientists' rule.
+  - Note: There is no wrong sort here. Many children sort by home, such as sea and land, or by legs. Write the rule down, because you will compare it with the scientists' rule.
 - **s2 (6 min)**  
-  *Parent does:* Read the five clues one at a time. After each clue, your child pulls out the animals that fit. Clue 1: a body full of pores, with no mouth. Clue 2: a soft body with one opening and stinging tentacles. Clue 3: a soft body with a mantle (a flap of skin that wraps the body), and usually a foot and a shell. Clue 4: a hard outer skeleton and jointed legs. Clue 5: five matching parts and tube feet.  
-  *Parent says:* Now sort them by how the body is built. Listen to each clue and pull out the animals that fit.  
-  *Child mode:* Listen to each body clue. Pull out the animals that fit that clue.
-  - Note: The answers are: sponges, 1 (bath sponge). Cnidarians, 3 (jellyfish, coral, sea anemone). Molluscs, 4 (garden snail, mussel, squid, octopus). Arthropods, 4 (ant, prawn, spider, crab). Echinoderms, 3 (starfish, sea urchin, sea cucumber). If your child does not know an animal, look at a picture together before deciding.
+  *Parent does:* Read the five clues one at a time. After each clue, your child pulls out the animals who fit.  
+  *Parent says:* Now sort them by how the body is built. Listen to each clue and pull out the animals who fit.  
+  *Child mode:* Mix up the slips and sort them again by how the body is built. Read one clue at a time, and pull out every animal who fits.
+Clue 1: a body full of tiny holes, with no mouth.
+Clue 2: a soft body with one opening, and stinging tentacles around it.
+Clue 3: a soft body covered by a fold of skin called the mantle, often with a shell.
+Clue 4: a hard skeleton on the outside, and legs that bend at joints.
+Clue 5: a body in five matching parts, with many small tube feet.
+  - Note: The answers. Clue 1, sponges: bath sponge. Clue 2, cnidarians: jellyfish, coral, sea anemone. Clue 3, molluscs: garden snail, mussel, squid, octopus. Clue 4, arthropods: ant, prawn, spider, crab. Clue 5, echinoderms: starfish, sea urchin, sea cucumber. If your child doesn't know an animal, look at a picture together before deciding.
 - **s3 (3 min)**  
-  *Parent does:* Look at the five groups together. Ask what your child notices and what they wonder. Point to the octopus beside the garden snail and ask what the two could share.  
+  *Parent does:* Look at the five groups together. Ask what your child notices and wonders. Point to the octopus beside the garden snail and ask what the two could share.  
   *Parent says:* What do you notice about who ended up together? What do you wonder? The octopus is with the snail. What could those two share?  
-  *Child mode:* Look at the five groups. What could an octopus and a snail share?
+  *Child mode:* Look at your five groups. Is there anybody you didn't expect to find together? What could an octopus and a snail have in common, when they look so different?
   - Ask: What do you notice, and what do you wonder? (good: The octopus and the snail are in one group.; The ant and the crab are together though one lives on land.; Why is a sea cucumber with a starfish?; Which group has the most animals in the world?)
-  - Note: Do not explain yet. The explanations and the Boss or Hand test come next. Keep the question about the octopus and the snail open.
-  - Think: An octopus is in the snail's group. A snail has a tiny brain. So how did the octopus come to be so clever?
+  - Note: Don't explain yet. The cards come next, so keep the question about the octopus and the snail open.
+  - Think: An octopus is in the snail's group. A snail has a tiny brain. So how did octopuses come to have such a big one?
 ### a2 · Fifty Beans: where are an octopus's nerve cells? (10 min)
 - **safety:** Dry beans can choke a child under five, so keep them out of reach of very young children.
 - **record:** Keep the two drawings. On each, write how many beans went in the head and how many went elsewhere.
 - **s1 (3 min)**  
-  *Parent does:* Your child draws a large octopus with eight arms. Or they make one from a bowl and eight paper strips. Then they count out 50 beans. Say that the beans stand for all her nerve cells, about 500 million. Ask where they think most of the beans should go, and why.  
+  *Parent does:* Your child draws a large octopus with eight arms and counts out 50 beans. Ask where they think most of the beans should go, and why.  
   *Parent says:* These 50 beans are all the nerve cells of one octopus. Each bean stands for 10 million. Where do you think most of them are? Why?  
-  *Child mode:* The 50 beans are an octopus's nerve cells. Where do you think most belong? Say why.
-  - Note: Most children put nearly all the beans in the head, because that is where our own are.
+  *Know this first:* Nerve cells are the cells that carry messages in a body. They tell a muscle to pull, and they bring news from the skin and the eyes. A brain is a large number of nerve cells packed close together.  
+  *Child mode:* Draw a big octopus on a sheet of paper: a round head, and eight arms spread out around it. Count out 50 beans. They stand for all her nerve cells, and she has about 500 million, so each bean stands for 10 million. Where do you think most of the beans belong? Put them where you think they go, and say why.
+  - Note: Most children put nearly all the beans in the head, because that is where ours are. An octopus made of a bowl and eight strips of paper works as well as a drawing.
 - **s2 (4 min)**  
-  *Parent does:* Now place the beans as scientists have counted them. Put 18 beans in the head and 4 beans along each of the eight arms. Count the beans in the arms together.  
-  *Parent says:* About two thirds are in the arms. Put 18 in the head and 4 on each arm. How many are in the arms altogether?  
-  *Child mode:* Put 18 beans in the head. Put 4 on each arm. Count the arm beans.
-  - Note: The real share is a rough figure, about two thirds. Of the beans in the head, most stand for the two large parts behind the eyes that deal with seeing.
+  *Parent does:* Put 18 beans in the head and 4 along each of the eight arms. Count the beans in the arms together.  
+  *Parent says:* Put 18 in the head and 4 on each arm. How many are in the arms altogether?  
+  *Child mode:* Now place the beans the way scientists have counted the nerve cells. Put 18 beans in the head and 4 beans along each of the eight arms. How many beans are in the arms altogether?
+  - Note: About two thirds is a rough figure, and 32 out of 50 is the nearest we can get with the same number on every arm. Of the beans in the head, most stand for two large parts behind the eyes that deal with seeing.
   - Check: Each arm has 4 beans, and there are 8 arms. How many of the 50 beans are in the arms? → **32**
 - **s3 (3 min)**  
-  *Parent does:* Your child draws a simple person on the second sheet. A circle for the head and a line for the body is enough. Say that a human has about 86 billion nerve cells, and almost all are in the brain. They move the 50 beans to show that. Compare the two drawings.  
+  *Parent does:* Your child draws a simple person on the second sheet and moves the beans: 49 in the head, 1 on the body. Compare the two drawings.  
   *Parent says:* A human has far more nerve cells, and almost all are in the brain. Show that with the same 50 beans. How are the two pictures different?  
-  *Child mode:* Now make a person: a circle for the head and a line for the body. Put almost all the beans in the head. How do the pictures differ?
+  *Child mode:* On the second sheet draw a person: a circle for the head and a line for the body is enough. A human has about 86 billion nerve cells, and almost all of them are in the brain. Show that with the same 50 beans: put 49 in the head and 1 on the body. Look at the two drawings together. How are they different, and what could an octopus do with so many nerve cells in her arms?
   - Ask: What might an animal gain by keeping most nerve cells in the arms? (good: The arm can act fast without waiting for the brain.; The brain has fewer orders to give.; Each arm can do its own job.)
-  - Note: For a true scale, a human would need 8,600 beans for every 50 of the octopus. The point here is where the cells are, not how many.
+  - Note: The same 50 beans stand for different numbers on the two sheets, because here we compare where the cells are and not how many. If one bean still stood for 10 million, you would need 8,600 beans for a human.
   - Think: If you had to draw where 'you' are in your body, where would you draw it? Where would an octopus draw it?
 ### a3 · Feel or Taste? What a fingertip can and cannot tell (10 min)
 - **record:** Write how many of six finger guesses were right, and how many of two tongue guesses were right.
 - **s1 (3 min)**  
-  *Parent does:* Stir a teaspoon of sugar into one tumbler and a teaspoon of salt into the other. Stir until nothing is left at the bottom. Ask your child whether a fingertip will be able to tell them apart, and why.  
+  *Parent does:* Stir a teaspoon of sugar into one tumbler and a teaspoon of salt into the other, until nothing is left at the bottom. Ask whether a fingertip will be able to tell them apart, and why.  
   *Parent says:* One has sugar and one has salt. With your eyes shut, could your finger tell which is which? Why do you think so?  
-  *Child mode:* One has sugar. One has salt. Can your finger tell them apart? Say why.
-  - Note: Stir until both are clear, so that grains do not give the answer away.
+  *Child mode:* Wash your hands. Put a teaspoon of sugar in one tumbler of drinking water and a teaspoon of salt in the other, and stir each until you can't see any grains. If you shut your eyes and dipped a finger in, could your finger tell which one has the sugar? Say why you think so.
+  - Note: Stir until both are clear, so that grains at the bottom don't give the answer away. Remember which is which.
 - **s2 (4 min)**  
-  *Parent does:* Your child shuts their eyes. Hold out one tumbler at a time, six times, in an order you choose in secret. Each time they dip a clean fingertip and say 'sugar' or 'salt'. Keep the score. They dry the finger between dips.  
-  *Parent says:* Eyes shut. Dip your finger. Sugar or salt? I will not tell you if you are right until the end.  
-  *Child mode:* Shut your eyes. Dip a fingertip. Say sugar or salt. Do it six times.
-  - Note: By guessing alone, a person gets about 3 right out of 6. A score of 2, 3 or 4 means the finger could not tell. Use each tumbler three times so the test is even.
+  *Parent does:* Hold out one tumbler at a time, six times, in an order you choose in secret, each tumbler three times. Your child dips a clean fingertip and says 'sugar' or 'salt'. Keep the score. Rinse and dry the finger between dips.  
+  *Parent says:* Eyes shut. Dip your finger. Sugar or salt? I'll tell you at the end how many were right.  
+  *Child mode:* Shut your eyes. Someone holds out one of the tumblers, and you dip in a fingertip and say 'sugar' or 'salt'. Rinse and dry your finger and do it again, six times in all. Nobody tells you whether you are right until the end. How many did you get right out of six?
+  - Note: Somebody who only guesses gets about 3 right out of 6. So a score of 2, 3 or 4 means that the finger couldn't tell. Don't let the finger dry on its own, because drying sugar water feels sticky.
 - **s3 (3 min)**  
-  *Parent does:* Now your child dips a finger and touches it to the tongue, twice, and says which is which. Compare the two scores. Ask what the finger could tell and what it could not.  
+  *Parent does:* Your child dips a finger and touches it to the tongue, twice, and says which is which. Compare the two scores.  
   *Parent says:* Now touch your wet finger to your tongue. Which one is this?  
-  *Child mode:* Touch the wet finger to your tongue. Which is which?
+  *Child mode:* Now dip your finger again with your eyes shut, and touch it to your tongue. Which one is it? Do it twice, once for each tumbler. What did your fingertip know about the water, and what did it not know?
   - Ask: What did your fingertip know about the water, and what did it not know? (good: It knew the water was wet and cool.; It did not know what was dissolved in it.; The tongue knew at once.)
-  - Note: After your child answers, explain. Your fingertip has cells that sense touch, pressure and warmth, but none that sense sugar or salt. Your tongue has both kinds. In 2020, Lena van Giesen's team found both kinds in the skin of an octopus's suckers. So an arm in a dark crack can sense that it has touched a crab.
+  - Tried it? See why: Your fingertip has cells that sense touch, pressure, heat and cold, but none that sense sugar or salt. Your tongue has cells for touch and cells for taste. The skin of an octopus's sucker has both kinds as well, cells that sense touch and cells that sense chemicals. So when her arm is in a dark crack, the sucker can tell that it has touched a crab and not a stone.
+  - Note: Only taste things when a grown-up has made them and says it's all right.
   - Think: If your fingers could taste, what would you know about a mango before you ever lifted it to your mouth?
 ### a4 · The Inside-Out Thread: a model of a stinging cell (10 min)
-- **safety:** A burst or loose balloon can choke a young child. A grown-up fits the balloon, and children under eight do not put balloons in their mouths.
+- **safety:** A burst or loose balloon can choke a young child, because the rubber can block the throat. A grown-up fits the balloon, nobody puts it in the mouth, and it goes away afterwards.
 - **record:** Draw the model before and after the squeeze, or take two photos. Name the capsule, the thread and what set it off.
 - **s1 (3 min) · grown-up needed**  
-  *Parent does:* Stretch the mouth of the balloon over the mouth of the bottle. Push the rest of the balloon down inside the bottle with a finger. Ask your child what will happen when the bottle is squeezed hard, and why.  
-  *Parent says:* The balloon is tucked inside. What will happen when you squeeze the bottle hard and fast? Why?  
-  *Child mode:* The balloon is inside the bottle. What happens if you squeeze hard? Say why.
-  - Note: The balloon's mouth must grip the bottle's mouth all round. If it slips off, hold it in place with a rubber band. An easy way to get the balloon inside is to squeeze the bottle a little, fit the balloon, and let go.
+  *Parent does:* Squeeze the bottle a little, stretch the mouth of the balloon over the mouth of the bottle, and let go, so that the balloon is pulled inside. Hold it with a rubber band. Ask what will happen when the bottle is squeezed hard, and why.  
+  *Parent says:* The balloon is tucked inside the bottle. What will happen when you squeeze the bottle hard and fast? Why?  
+  *Know this first:* A jellyfish catches food with stinging cells. Inside each of these tiny cells there is a closed case with a long, hollow thread packed in it. In this model the bottle is the case and the balloon is the thread.  
+  *Child mode:* A grown-up squeezes the bottle a little, stretches the mouth of the balloon over the mouth of the bottle, and lets go, so that the balloon is sucked inside. If it doesn't go all the way in, push it with a finger. Put the rubber band around the neck to hold it. Now guess: what will the balloon do if you squeeze the bottle hard and fast?
+  - Note: The mouth of the balloon must grip the mouth of the bottle all round, or air leaks out and the model won't fire.
 - **s2 (3 min)**  
-  *Parent does:* Your child squeezes the bottle hard and fast with both hands. The balloon turns inside out and pops out of the top. Push it back in and do it again, three times.  
-  *Parent says:* Squeeze hard and fast. What did the balloon do? Push it back in and try again.  
-  *Child mode:* Squeeze the bottle hard and fast. What did the balloon do? Try it three times.
-  - Ask: Which side of the balloon is on the outside after it pops out? (good: The side that was inside before.; It turned inside out.)
+  *Parent does:* Your child squeezes the bottle hard and fast with both hands, pointing it away from faces. Push the balloon back in and do it again, three times.  
+  *Parent says:* Squeeze hard and fast. What did the balloon do? Which side is on the outside now? Push it back in and try again.  
+  *Child mode:* Hold the bottle with both hands, pointing away from everybody's face, and squeeze it hard and fast. What did the balloon do? Push it back in and try it three times. Look at the balloon each time: which side of it is on the outside now?
+  - Ask: Why did the balloon come out when you squeezed the bottle? (good: The air inside had nowhere else to go.; My squeeze pushed the air, and the air pushed the balloon.)
+  - Tried it? See why: Squeezing the bottle pushed the air inside, and the air had only one way to go, so it pushed the balloon out. The balloon turned inside out as it went, and the side that was hidden before is now on the outside.
 - **s3 (4 min)**  
-  *Parent does:* Explain what each part stands for. The bottle is the capsule. The balloon is the hollow thread. Your squeeze is the pressure stored inside the capsule. Ask how the model differs from the real thing.  
-  *Parent says:* The bottle is the capsule in a stinging cell. The balloon is the thread. The real thread fires in under a millionth of a second. How is our model different?  
-  *Child mode:* The bottle is the capsule. The balloon is the thread. How is the real one different?
+  *Parent does:* Talk about what each part stands for, and ask how the model differs from the real thing.  
+  *Parent says:* The bottle is the case in a stinging cell. The balloon is the thread. How is our model different from the real one?  
+  *Child mode:* Match the parts: the bottle is the case in a stinging cell, the balloon is the hollow thread, and your squeeze is the pressure. Now think about a real stinging cell, which is far too small to see and fires by itself when a shrimp touches it. In what ways is your model different?
+  - Tried it? See why: In a real stinging cell the pressure is there all the time, and a touch on a tiny trigger opens the lid. The real thread is far thinner than a hair, shoots out in less than a millionth of a second and can be used only once. Your model is bigger and slower, you squeeze it from outside, and you can fire it again.
   - Note: In the real capsule the pressure is already stored, and a touch on a tiny trigger hair opens the lid. The real thread is far thinner than a hair and is used only once. Our model is slower, bigger, squeezed from outside, and can be used again.
   - Check: A stinging cell's thread is packed inside a capsule. How does the thread come out? → **It turns inside out as it shoots out**
 ### a5 · Many Feet, No Boss: carry a plate together without a word (8 min)
+- **safety:** Clear the floor of toys and wires before you start, and walk, don't run.
 - **record:** Write the time for each round and how many times the lemon fell.
 - **s1 (2 min)**  
   *Parent does:* Stand facing each other and hold the plate between you with the lemon in the middle. Mark a start line and put a chair three big steps away. Ask which round will be quicker and steadier, and why.  
-  *Parent says:* We will carry this round the chair twice. Once you order every step. Once nobody speaks. Which will go better? Why?  
-  *Child mode:* Which round will go better: with orders, or in silence? Say why.
+  *Parent says:* We'll carry this round the chair twice. Once you order every step. Once nobody speaks. Which will go better? Why?  
+  *Child mode:* Stand facing each other and hold the plate between you, with the lemon in the middle. Mark a starting line and put a chair three big steps away. You will carry the plate round the chair and back, twice. In round 1 you order every step that the other person takes. In round 2 nobody says a word. Which round do you think will be quicker, and in which will the lemon fall more often? Say why.
 - **s2 (3 min)**  
-  *Parent does:* Round 1. Your child gives every order, such as 'left foot', 'stop' and 'turn', and you move only when told. Time the trip and count how often the lemon falls. Round 2. Nobody speaks. Both of you watch the lemon and feel the plate. Time and count again.  
+  *Parent does:* Round 1: your child gives every order and you move only when told. Time the trip and count how often the lemon falls. Round 2: nobody speaks. Time and count again.  
   *Parent says:* Round 1. Tell me every step. I move only when you say. Round 2. No words. Feel the plate and watch the lemon.  
-  *Child mode:* Round 1: order every step. Round 2: say nothing and feel the plate.
-  - Note: Walk slowly. In round 1, wait for each order even when you can see what is needed.
+  *Child mode:* Round 1: you give every order, such as 'left foot', 'stop' and 'turn', and the other person moves only when you say so. Go round the chair and back to the line. Write the time and how often the lemon fell. Round 2: say nothing at all. Watch the lemon and feel the plate. Write the time and the falls again.
+  - Note: Walk slowly. In round 1 wait for each order, even when you can see what is needed. If the lemon falls, stop, put it back and go on, with the timer running.
 - **s3 (3 min)**  
-  *Parent does:* Compare the two rounds. Ask how each of you knew what the other was doing in the silent round. Then explain how a starfish's tube feet work together.  
+  *Parent does:* Compare the two rounds. Ask how each of you knew what the other was doing in the silent round.  
   *Parent says:* In the silent round, how did you know which way I was going? What carried the message between us?  
-  *Child mode:* With no words, how did you know where I was going?
+  *Child mode:* Compare your two times and the falls. In the silent round nobody spoke, so how did you know where the other person was going?
   - Ask: What carried the message between you when nobody spoke? (good: The plate. I felt it tilt and pull.; I watched the lemon.; I felt which way you were moving.)
-  - Note: After your child answers, explain. The plate carried the message. Each of you felt its pull and tilt and adjusted. A starfish's tube feet are all joined to one body. When some feet pull the body one way, the others feel that pull and step the same way. A ring of nerves and a nerve in each arm help to settle which arm leads. Scientists are still working out how much is done by the nerves and how much by the pull of the body.
+  - Tried it? See why: The plate carried the message. Each of you felt it pull and tilt, and moved to fit.
+
+Something like that happens in a starfish. All the tube feet are joined to one body. When some feet pull the body one way, the others can feel that pull and step the same way. The ring of nerves around the mouth and the nerve in each arm help to settle which arm leads. Scientists are still working out how much the nerves do and how much the pull of the body does.
+  - Note: If the round with orders was quicker, that's a real result too. Ask what made the silent one hard.
   - Think: Where else do many workers move together with nobody giving orders?
 
 ## Projects
 ### p1 · Five Groups Field Book: who can you find in four days? (45 min, 4 days)
-- **safety:** Look at spiders, centipedes and anything found on a beach without touching. Wash your hands after handling shells or shellfish from a market.
+- **safety:** Look at spiders, centipedes, wasps and anything on a beach without touching, because some can bite or sting. Wash your hands after you touch shells or anything from a fish stall.
 - **record:** On each page write the group, the body clue, what you found, where, and whether it was alive, a trace such as a shell, or a picture. On the last page write the count for each group and one sentence on what it shows.
 - **schedule:** day 1: Head five pages with the five groups and their body clues. Hunt at home for arthropods. (12 min); day 2: Hunt for molluscs: a snail after rain, or shells in the house, in a board game or at a fish stall. (12 min); day 3: Find pictures of a sponge, a cnidarian and an echinoderm in a book or with a grown-up online. Draw one of each. (10 min); day 4: Count what you found alive, as a trace and only as a picture. Write what the count shows. (11 min)
 - **s1 (12 min)**  
-  *Parent does:* Your child heads five pages with the five groups and writes each body clue. Then they hunt at home for arthropods, such as ants, a mosquito, a house spider or a cockroach. They count the legs, and may draw it too.  
+  *Parent does:* Your child heads five pages with the five groups and the clues, and then hunts at home for arthropods. They count the legs and write down where they found each one.  
   *Parent says:* Make a page for each group. Today we hunt for arthropods at home. Find one, look closely, count the legs.  
-  *Child mode:* Make five pages. Find an arthropod at home. Count the legs.
-  - Note: Arthropods are nearly always there: ants on a sill, a spider in a corner, a mosquito at dusk. Dry prawns or a crab from the market count as traces.
+  *Child mode:* Make five pages and write one group at the top of each, with the body clue.
+Sponges: full of tiny holes, no mouth.
+Cnidarians: one opening, stinging tentacles.
+Molluscs: soft body, often a shell.
+Arthropods: hard outside, jointed legs.
+Echinoderms: five parts, tube feet.
+Then hunt for arthropods at home: an ant, a mosquito, a cockroach, a spider. Find one, look closely without touching, count the legs, and write down where you found them. Draw them if you like.
+  - Note: There is nearly always somebody: ants on a sill, a spider in a corner, a mosquito at dusk. Insects have six legs and spiders have eight. Dried prawns or a crab at the market count as traces.
 - **s2 (12 min)**  
-  *Parent does:* On day 2, hunt for molluscs. Look for a snail or a slug on a wall after rain. Look for shells in the house, such as cowries in a board game or a conch on a shelf. If your family buys from a fish stall, look for mussels, clams or squid.  
+  *Parent does:* Hunt for molluscs: a snail or slug after rain, shells in the house, or mussels, clams and squid at a fish stall if your family goes to one.  
   *Parent says:* Today we look for molluscs. A snail after rain counts. So does any shell, because a mollusc built it.  
-  *Child mode:* Hunt for molluscs. A snail counts. A shell counts too, because a mollusc built it.
-  - Note: A shell is a trace, not a living animal, so mark it as a trace. Cowrie shells are used in games such as chowka bara and pallanguzhi.
+  *Child mode:* Today you look for molluscs. After rain, look on walls and under flowerpots for a snail or a slug. At home, look for shells: cowries in a board game, a sangu (conch) on a shelf, buttons made of shell. At a fish stall, look for mussels, clams or squid. A shell counts as a trace, because a mollusc built it. Write down what you found and where.
+  - Note: Cowrie shells are used in games such as chowka bara and pallanguzhi. A giant African snail, the large brown kind in many Indian gardens, can carry a worm that makes people ill, so look at snails without touching them.
   - Wait: Do this on the next day
 - **s3 (10 min)**  
-  *Parent does:* On day 3, look for a sponge, a cnidarian (such as a jellyfish or coral) and an echinoderm (such as a starfish). In most homes these will be pictures in a book or online. Your child names one of each and writes the body clue they can see in the picture. They may draw it too.  
-  *Parent says:* Today we look for the three groups who live almost only in the sea. Find a picture of each. Pick one, and point to the body clue.  
-  *Child mode:* Find a picture of a sponge, a coral or jellyfish, and a starfish. Say which body clue you can see in each.
-  - Note: A kitchen sponge is made in a factory and a loofah is a plant, so neither counts. A piece of coral or a dried starfish in someone's showcase is a trace. Do not buy corals, shells or dried sea animals for this, because the trade harms reefs.
+  *Parent does:* Look for a picture of a sponge, a cnidarian such as a jellyfish or coral, and an echinoderm such as a starfish, in a book or online. Your child points to the body clue in each.  
+  *Parent says:* Today we look for the three groups who live almost only in the sea. Find a picture of each and show me the body clue.  
+  *Child mode:* Today you look for the three groups who live almost only in the sea. Find a picture of a sponge, of a coral or a jellyfish, and of a starfish, in a book or online with a grown-up. For each one, point to the body clue you can see, and draw the animal or write one line on the page.
+  - Note: A kitchen sponge is made in a factory and a loofah is a plant, so neither counts. A piece of coral or a dried starfish in somebody's showcase is a trace. Please don't buy corals, shells or dried sea animals for this, because selling them harms the reefs.
   - Wait: Do this on the next day
 - **s4 (11 min)**  
-  *Parent does:* On day 4, your child counts for each group how many finds were alive, traces or pictures only. Ask why some groups were easy to find at home and others were not. They write one sentence on what the count shows.  
+  *Parent does:* Your child counts for each group how many finds were alive, traces or pictures only, and writes one sentence on what the count shows.  
   *Parent says:* Count your finds. Which groups did you see alive? Which only in pictures? Why do you think that is?  
-  *Child mode:* Count your finds for each group: alive, a trace, or a picture.
+  *Child mode:* Draw a table with five rows, one for each group, and three columns: alive, trace, only a picture. Put a mark for everything you found. Which groups did you find alive, and which only in pictures? Write one sentence that says why you think that is.
   - Ask: Why did you find arthropods alive at home, but echinoderms only in pictures? (good: Echinoderms live only in the sea.; Arthropods can live on dry land because the hard skeleton keeps water in.; There are far more kinds of arthropod.)
-  - Note: Most city families find living arthropods, perhaps a snail, and only pictures of the other three. That result is the finding. Sponges, cnidarians and echinoderms live in water, nearly all of them in the sea, and only arthropods and some molluscs have spread widely over land.
+  - Tried it? See why: Most families in a city find living arthropods, perhaps a snail, and only pictures of the other three. Sponges, cnidarians and echinoderms live in water, nearly all of them in the sea, because their soft bodies would dry out on land. Arthropods have a hard cover that keeps the water in, and land snails have a shell to hide in and slime to keep them wet, so those two groups could spread over the land.
+  - Note: Any count is a real result. If you live by the sea, yours may look quite different.
   - Wait: Do this on the next day
 
 ## Challenges
 ### c1 · The Soft Gripper: lift things with no hard fingers (30 min)
-- **problem:** An octopus picks up shells, crabs and jars with arms that have no bones. Design and build a gripper made only of soft, bendy things. It must lift a pencil, a lemon and an empty steel tumbler off a table and hold each for five seconds. Your fingers may hold the gripper but may not touch the object.
-- **safety:** A burst balloon can choke a young child. Keep balloons and rubber bands away from children under five.
+- **problem:** An octopus picks up shells, crabs and jars with arms that have no bones. Can you build a gripper made only of soft, bendy things? It has to lift a pencil, a lemon and an empty steel tumbler off the table and hold each one for five seconds. Your fingers may hold the gripper, but they may not touch the object.
+- **safety:** A burst balloon can choke a young child. A grown-up blows the balloons up. Keep balloons and rubber bands away from children under five.
 - **your turn:** Design a soft gripper for a job a hard hand does badly, such as picking up a ripe tomato, a raw egg or a soft toy. Draw it or build a small model, and say which part of an octopus arm gave you the idea.
-- **constraints:** Only soft or bendy materials may touch the object: cloth, string, rubber bands, balloons, paper, tape or a sock.; No spoons, tongs, sticks or bare fingers on the object.; The same gripper, or two at most, must lift all three objects.; You have 30 minutes, and each object must stay up for a count of five.
+- **constraints:** Only soft or bendy things may touch the object: cloth, string, rubber bands, balloons, paper, tape or a sock.; No spoons, tongs, sticks or bare fingers on the object.; You may build one gripper for all three objects, or two at most.; You have 30 minutes, and each object must stay up while you count slowly to five.
 - **general:** Wrap a strip of cloth once round the object and twist the two ends together until it grips.; Make a loop of string, drop it over the object and pull it tight.; Lay the object on a cloth and lift the corners, like a bundle.
 - **creative:** Push a balloon into the tumbler and blow it up inside. The balloon presses on the wall, and lifting the balloon lifts the tumbler.; Roll sticky tape into a ring with the sticky side out and wind it round a sock on your hand.; Make three cloth 'arms' on one ring of string, so that pulling the ring closes all three round a lemon.; Stretch a wide rubber band round the tumbler, and hook a loop of string under the band as a handle.
 - **s1 (5 min)**  
-  *Parent does:* Read the problem and the rules aloud. Ask your child how an octopus arm holds things with no bones. Ask what their own gripper could copy from it.  
-  *Parent says:* An octopus arm has no bones. How does it hold a shell? What could your gripper copy from that?  
-  *Child mode:* How does an arm with no bones hold a shell? What could you copy?
+  *Parent does:* Read the problem and the rules aloud. Ask how an octopus's arm holds things with no bones, and what the gripper could copy from it.  
+  *Parent says:* An octopus's arm has no bones. How does it hold a shell? What could your gripper copy from that?  
+  *Child mode:* Put the pencil, the lemon and the tumbler in a row, with your soft things beside them. You have to lift each object and hold it for a slow count of five, and only soft things may touch it. First think about an octopus: she has no bones and no fingers, and she can still hold a shell. How does her arm do it? What could your gripper copy?
   - Ask: What are the ways a soft arm can hold something? (good: Wrapping right round it.; Sticking on with suckers.; Stiffening after it has wrapped.)
 - **s2 (7 min)**  
-  *Parent does:* Your child plans one or two designs. They can draw them or lay the soft things out. They say how each will hold the pencil, the lemon and the tumbler. Do not suggest a design yet.  
+  *Parent does:* Your child plans one or two designs on paper or by laying things out, and says how each will hold the three objects. Don't suggest a design yet.  
   *Parent says:* Plan your gripper. Draw it or lay out the parts. Show me how it holds a thin thing, a round thing and a hollow thing.  
-  *Child mode:* Plan your gripper. How will it hold each of the three things?
-  - Note: The three objects are chosen to be awkward in different ways. A thin pencil slips out of a loose wrap, a lemon rolls, and a tumbler is wide and smooth.
+  *Child mode:* Plan one or two grippers. Draw them, or lay out the parts. How will yours hold a thin pencil that slips, a round lemon that rolls, and a smooth wide tumbler?
+  - Note: The three objects are awkward in three different ways: a pencil slips out of a loose wrap, a lemon rolls, and a tumbler is wide and smooth.
 - **s3 (13 min) · grown-up needed**  
-  *Parent does:* Your child builds the gripper and tests it on each object. Each lift must last a count of five. After each failure, ask what slipped and why, and let them change one thing and test again.  
+  *Parent does:* Your child builds the gripper and tests it on each object for a count of five. After each fall, ask what slipped and why, and let them change one thing and test again.  
   *Parent says:* Build it and try the pencil first. Count to five. What slipped? Change one thing and test again.  
-  *Child mode:* Build it. Test each object for a count of five. Change one thing if it fails.
-  - Note: Stay close while balloons are being blown up. If your child is stuck after ten minutes, read out one idea from the usual solutions.
+  *Child mode:* Build your gripper and test it on each object, counting slowly to five. If something falls, look at where it slipped, change one thing, and test again. Change only one thing at a time, so you know what helped.
+  - Note: Blow up any balloon yourself and stay close while it is used. If your child is stuck after ten minutes, read out one of the usual solutions.
 - **s4 (5 min)**  
-  *Parent does:* Ask your child which object was hardest and what change helped most. Read the creative solutions together and compare them with your child's own. Then tell them about Cecilia Laschi's robot arm.  
+  *Parent does:* Ask which object was hardest and which change helped most. Read the creative solutions together and compare them with your child's own.  
   *Parent says:* Which object was hardest? What change helped most? Here are some other ideas. Which is closest to yours?  
-  *Child mode:* Which object was hardest? What change helped most? Compare with the other ideas.
-  - Note: From 2009, Cecilia Laschi and her team in Pisa in Italy built a soft robot arm of silicone, copied from an octopus arm. Cables and springs inside it did the work of muscles. Because the arm was soft, its own body did part of the work that a computer would otherwise have to plan.
+  *Child mode:* Which object was the hardest, and which change helped the most? Now read the other ideas and compare them with yours. Would any of them work better?
+  - Tried it? See why: From 2009 on, Cecilia Laschi and her team in Pisa in Italy built a soft robot arm of silicone, a rubbery stuff, copied from the arm of an octopus. Cables and springs inside did the work of muscles. A soft arm bends around whatever it touches, so the computer doesn't have to plan every bend.
+  - Note: There is no single best gripper. One that lifts two of the three objects has solved a hard problem.
   - Think: A hard robot hand must be told exactly where its fingers are. Why might a soft arm need fewer orders?
 
 ## Worksheets
 ### Five Groups and an Octopus (core) (core, 15 questions)
 1. (mcq) Which body clue marks a sponge?  
    Options: Pores all over and no mouth / Tentacles with stinging cells / Legs that bend at joints  
-   **Answer:** Pores all over and no mouth. *Why:* A sponge's body is a wall of cells full of pores, with no mouth or gut. Stinging tentacles mark a cnidarian, and jointed legs mark an arthropod.
+   **Answer:** Pores all over and no mouth. *Why:* The body of a sponge is a wall of cells full of pores, with no mouth and no stomach. Stinging tentacles belong to a cnidarian, and jointed legs belong to an arthropod.
 2. (match) Match each group to its body clue.  
-   **Answer:** Sponge → pores and no mouth; Cnidarian → one opening and stinging cells; Mollusc → soft body under a mantle; Arthropod → outer skeleton and jointed legs; Echinoderm → five parts and tube feet. *Why:* Each group is known by how the body is built, and not by where the animal lives or how big the animal is.
+   **Answer:** Sponge → pores and no mouth; Cnidarian → one opening and stinging cells; Mollusc → soft body under a mantle; Arthropod → outer skeleton and jointed legs; Echinoderm → five parts and tube feet. *Why:* We know each group by how the body is built. Where the animal lives and how big they are doesn't help, because both can differ a lot inside one group.
 3. (sort) Sort each animal: mollusc or arthropod?  
-   **Answer:** garden snail → Mollusc; prawn → Arthropod; mussel → Mollusc; spider → Arthropod; cuttlefish → Mollusc; barnacle → Arthropod. *Why:* Snails, mussels and cuttlefish have a soft body under a mantle. Prawns, spiders and barnacles have jointed legs and an outer skeleton. The barnacle's legs are hidden inside the shell.
+   **Answer:** garden snail → Mollusc; prawn → Arthropod; mussel → Mollusc; spider → Arthropod; cuttlefish → Mollusc; barnacle → Arthropod. *Why:* Snails, mussels and cuttlefish have a soft body under a mantle. Prawns, spiders and barnacles have jointed legs and a skeleton on the outside. In a barnacle you can't see the legs, because they are hidden inside the shell.
 4. (truefalse) A sponge has no nerve cells, yet the whole body can squeeze together.  
-   **Answer:** True. *Why:* True. Sponge cells pass chemical signals to their neighbours, and the squeeze spreads slowly through the body. It can take half an hour.
+   **Answer:** True. *Why:* True. Scientists think sponge cells pass a chemical message from neighbour to neighbour, so the squeeze spreads slowly. One squeeze can take half an hour.
 5. (fill) Filtered water leaves a sponge through a large opening called the ____.  
    **Answer:** ['osculum']. *Why:* Water comes in through thousands of small pores and goes out through the osculum.
 6. (mcq) Why does a sponge push used water out in one strong jet?  
    Options: So the used water travels far away / So the sponge can swim / So fish are frightened off  
-   **Answer:** So the used water travels far away. *Why:* A strong jet carries the used water away, so the sponge does not pull the same water in again. A sponge stays fixed in one place and does not swim.
+   **Answer:** So the used water travels far away. *Why:* The strong jet carries the used water far away, so the sponge doesn't pull the same water in again. A sponge can't swim, because an adult sponge stays fixed in one place.
 7. (mcq) What sets off a stinging cell?  
    Options: An order from a brain / A touch on the cell's trigger / Bright sunlight  
-   **Answer:** A touch on the cell's trigger. *Why:* Each stinging cell fires by itself when the trigger is touched. No order comes from a brain or from anywhere else, and even a tentacle washed up on a beach can still sting.
-8. (truefalse) A coral is a rock that small animals live on.  
-   **Answer:** False. *Why:* False. The coral is the animals. Each polyp builds a cup of limestone under their body, and the cups of many polyps make the rock.
+   **Answer:** A touch on the cell's trigger. *Why:* Each stinging cell fires by itself when something touches the trigger. No brain gives the order, and that's why even a tentacle washed up on a beach can still sting.
+8. (truefalse) A coral reef is a rock that small animals happened to settle on.  
+   **Answer:** False. *Why:* False. The animals made the rock. Each polyp builds a cup of limestone to sit in, and the cups of many generations pile up into a reef.
 9. (order) Put in order the path of blood in an octopus, starting when it comes back from the body.  
-   **Answer:** ['Blood comes back from the body', 'It enters a gill heart', 'It is pushed through a gill and picks up oxygen', 'It enters the main heart', 'It is pushed out to the body']. *Why:* A gill heart pushes the blood through the fine tubes of a gill. The main heart then gives it a fresh push to the body.
+   **Answer:** ['Blood comes back from the body', 'It enters a gill heart', 'It is pushed through a gill and picks up oxygen', 'It enters the main heart', 'It is pushed out to the body']. *Why:* A gill heart pushes the blood through the fine tubes of a gill, where the blood loses most of its push. So the main heart gives it a new push, out to the body.
 10. (fill) The oxygen carrier in octopus blood holds the metal ____.  
-   **Answer:** ['copper']. *Why:* Haemocyanin holds copper and is blue when it carries oxygen. Our haemoglobin holds iron and is red.
-11. (count) In Way 1, three tries took 26, 31 and 17 seconds. What is the total?  
-   **Answer:** 74. *Why:* 26 and 31 make 57, and 17 more make 74 seconds. Adding the three tries gives one number for each way, so the ways are easy to compare.
+   **Answer:** ['copper']. *Why:* Haemocyanin has copper in it and is blue when it carries oxygen. Our haemoglobin has iron in it and looks red.
+11. (count) In the Boss or Hand test, one family's three tries with Way 1 took 26, 31 and 17 seconds. How many seconds is that in total?  
+   **Answer:** 74. *Why:* 26 and 31 make 57, and 17 more make 74 seconds. With one total for each way, the three ways are easy to compare.
 12. (mcq) In the Boss or Hand test, why is the coin moved before every try?  
    Options: So the hand gets tired / So the boss cannot see the coin / So remembering the last place does not help  
-   **Answer:** So remembering the last place does not help. *Why:* If the coin stayed put, the hand could go straight back to it from memory. Then you would be testing memory, and not the three ways of sharing the work.
-13. (write) An octopus arm in a dark crack finds a crab that her eyes cannot see. Explain how.  
-   **Answer:** The suckers sense touch and also the chemicals of the crab. The arm's own nerve cord works out the grip and the bends. The brain only needs to send the arm to the crack.. *Why:* A strong answer names the suckers' sensing and the arm's own nerve cord, and gives the brain a smaller job.
+   **Answer:** So remembering the last place does not help. *Why:* If the coin stayed in the same place, the hand could go straight back to it from memory. Then the test would show how good the memory is, and nothing about the three ways.
+13. (write) An octopus's arm finds a crab in a dark crack where her eyes can't see. Explain how.  
+   **Answer:** The suckers sense touch, and they also sense the chemicals of the crab. The nerve cord in the arm works out the bends and the grip. The brain only has to send the arm to the crack.. *Why:* A strong answer says what the suckers can sense, and that the nerve cord in the arm does a lot of the work.
 14. (draw) Draw a sponge shaped like a vase. Add arrows to show where water goes in and where it comes out.  
-   **Answer:** Many small arrows going in through the side wall, and one large arrow coming out of the wide opening at the top.. *Why:* A strong drawing shows many small ways in and one large way out, and labels the osculum.
+   **Answer:** Many small arrows going in through the side wall, and one large arrow coming out of the wide opening at the top.. *Why:* A strong drawing shows many small ways in and one large way out. You can write 'osculum' beside the large one.
 15. (perspective) Does each octopus arm have a mind of its own?  
-   **Answer:** Answers vary. A strong answer picks a side with a reason, and names something to test, such as whether an arm can learn something that the other arms then know.. *Why:* Both views accept the same experiments. They differ on what should count as a mind.
+   **Answer:** Answers vary. A strong answer picks a side with a reason, and names something to test, such as whether an arm can learn something that the other arms then know.. *Why:* Both speakers believe the same experiments. They disagree about what we should call a mind.
 ### Body Plans and Blue Blood (stretch) (stretch, 15 questions)
 1. (mcq) A cuttlefish is grouped with snails. Why?  
    Options: Both live in water / Both have a mantle, a radula and a soft body / Both move slowly  
-   **Answer:** Both have a mantle, a radula and a soft body. *Why:* Groups follow the body plan. A cuttlefish has a mantle, a radula and a soft body with no segments, as a snail has. Many land snails do not live in water, and a cuttlefish is fast.
+   **Answer:** Both have a mantle, a radula and a soft body. *Why:* The body plan decides the group. A cuttlefish has a mantle, a radula and a soft body with no segments, and so does a snail. Many snails live on land, and a cuttlefish can be very fast, so the other two answers don't work.
 2. (mcq) Which of these animals is your closest relative?  
    Options: A crab / An octopus / A starfish  
-   **Answer:** A starfish. *Why:* Echinoderms are on the same big branch of the family tree as animals with backbones. Crabs and octopuses are on another branch. Looks do not show this, but the growing egg and the DNA do.
+   **Answer:** A starfish. *Why:* Starfish are on the same big branch of the family tree as animals with backbones, and crabs and octopuses are on another. You can't tell from the looks. Scientists found it out from the way eggs grow and from the DNA.
 3. (truefalse) Every echinoderm lives in the sea.  
-   **Answer:** True. *Why:* True. Their tube feet are filled with sea water, and no echinoderm lives in fresh water or on land.
-4. (mcq) Why do arthropods have so many kinds of tools on one body?  
+   **Answer:** True. *Why:* True. None of them lives on land or in a river. Their tube feet work with sea water.
+4. (mcq) Why do arthropods have so many different tools on one body?  
    Options: They are the oldest animals / They have the biggest brains / Limbs on each segment can change shape and job  
-   **Answer:** Limbs on each segment can change shape and job. *Why:* An arthropod's body is a row of segments, each with a pair of limbs. Over time, limbs on different segments became jaws, feelers, claws, legs and paddles.
+   **Answer:** Limbs on each segment can change shape and job. *Why:* An arthropod's body is a row of segments, and each can carry a pair of limbs. Over a very long time, limbs on different segments changed into jaws, feelers, claws, legs and paddles.
 5. (fill) A starfish's tube foot stretches out when ____ is pushed into it.  
-   **Answer:** ['water']. *Why:* Muscles squeeze a small bulb, and the water in it is pushed into the tube foot. Water cannot be squashed smaller, so the foot must lengthen.
+   **Answer:** ['water']. *Why:* Muscles squeeze a small bulb, and the water in the bulb is pushed down into the foot. Water can't be squashed smaller, so the foot has to get longer.
 6. (sort) Sort each animal by how the nerve cells are arranged.  
-   **Answer:** sponge → No nerve cells; jellyfish → Nerve net, no brain; sea anemone → Nerve net, no brain; starfish → Nerve ring, no brain; sea urchin → Nerve ring, no brain; ant → Brain; octopus → Brain. *Why:* Each group arranges nerve cells in a different way. The octopus also has a nerve cord in each arm that holds most of her nerve cells.
+   **Answer:** sponge → No nerve cells; jellyfish → Nerve net, no brain; sea anemone → Nerve net, no brain; starfish → Nerve ring, no brain; sea urchin → Nerve ring, no brain; ant → Brain; octopus → Brain. *Why:* Each group has arranged the nerve cells differently. An octopus has a brain, and she also has a nerve cord in every arm. Those eight cords together hold most of her nerve cells.
 7. (order) Put in order how a sponge feeds.  
-   **Answer:** ['Collar cells beat their threads', 'Water is pulled in through small pores', 'The collars catch bacteria from the water', 'Crawling cells carry the food round the body', 'Used water leaves through the osculum']. *Why:* The beating threads make the flow, the collars do the catching, and other cells do the carrying. No mouth or gut is needed.
+   **Answer:** ['Collar cells beat their threads', 'Water is pulled in through small pores', 'The collars catch bacteria from the water', 'Crawling cells carry the food round the body', 'Used water leaves through the osculum']. *Why:* The beating threads make the water flow, the rings of fingers catch the food, and other cells carry it around. So a sponge can do without a mouth or a stomach.
 8. (match) Match each octopus part to its job.  
-   **Answer:** mantle → holds the gills and hearts; radula → rasps food behind the beak; funnel → squirts water for a fast escape; gill heart → pushes blood through one gill; sucker → grips and senses. *Why:* These are mollusc parts put to new uses. A snail's mantle makes a shell, and an octopus's mantle is a muscular bag that pumps water.
-9. (count) Fifty beans stand for an octopus's nerve cells. 4 go on each of 8 arms. How many are left for the head?  
-   **Answer:** 18. *Why:* 8 times 4 is 32 beans in the arms. 50 take away 32 leaves 18 for the head. So fewer than half are in the head.
+   **Answer:** mantle → holds the gills and hearts; radula → rasps food behind the beak; funnel → squirts water for a fast escape; gill heart → pushes blood through one gill; sucker → grips and senses. *Why:* These are mollusc parts with new jobs. A snail's mantle makes a shell, and an octopus's mantle is a bag of muscle that pumps water.
+9. (count) Fifty beans stand for all the nerve cells of an octopus. You put 4 beans on each of her 8 arms. How many are left for the head?  
+   **Answer:** 18. *Why:* 8 times 4 is 32 beans in the arms, and 50 take away 32 leaves 18. So fewer than half are in the head.
 10. (odd) Which is the odd one out, and why? Snail, mussel, squid, crab.  
-   **Answer:** Crab. A crab is an arthropod with jointed legs. The other three are molluscs.. *Why:* Snail, mussel and squid share the mollusc plan of a soft body under a mantle. A crab's hard shell is an outer skeleton that is shed, which is a different thing from a mollusc's shell.
+   **Answer:** Crab. A crab is an arthropod with jointed legs. The other three are molluscs.. *Why:* Snail, mussel and squid all have a soft body under a mantle. A crab's hard cover is a skeleton on the outside, which the crab sheds to grow. A snail never sheds the shell, and only adds to it.
 11. (write) Why does an octopus need a strong push from her main heart?  
-   **Answer:** Her blood has just come through the fine tubes of the gills and lost its push. Her blue blood also carries less oxygen than ours, so it must keep moving well to supply her body.. *Why:* A strong answer gives both reasons: the gills take away the push, and haemocyanin carries less oxygen in each drop.
-12. (write) In Sea Soup, milk passed every filter. What does that tell you about how a sponge catches bacteria?  
-   **Answer:** Bacteria are about as small as the droplets in milk, so a sponge's filter must have gaps far finer than cloth. The collar cells' tiny fingers make such gaps.. *Why:* A strong answer says a filter stops only what is bigger than its gaps, and that the sponge's gaps must be very fine.
+   **Answer:** Her blood has just come through the very fine tubes of the gills and has lost most of its push. Her blue blood also carries less oxygen than ours, so it has to keep moving well.. *Why:* A strong answer gives both reasons: the gills use up the push, and her blood carries less oxygen.
+12. (write) In the Sea Soup test, milk went through every filter. What does that tell you about how a sponge catches bacteria?  
+   **Answer:** Bacteria are about as small as the droplets in milk, so the gaps in a sponge's filter must be far finer than the gaps in cloth. The ring of tiny fingers on each collar cell makes such gaps.. *Why:* A strong answer says that a filter stops only what is bigger than its gaps.
 13. (draw) Draw the path of blood through an octopus's three hearts. Use arrows.  
-   **Answer:** A loop: body, two gill hearts side by side, a gill after each, then one main heart, then back to the body.. *Why:* A strong drawing puts the gill hearts before the gills and the main heart after them.
-14. (truefalse) An octopus arm cut off from the brain can still make the normal reaching movement.  
-   **Answer:** True. *Why:* True. When the arm's nerve cord was given a small signal, the arm reached out in the usual wave. The pattern is held in the arm.
+   **Answer:** A loop: body, two gill hearts side by side, a gill after each, then one main heart, then back to the body.. *Why:* A strong drawing has the gill hearts before the gills and the main heart after them.
+14. (truefalse) An octopus's arm with no link to the brain can still make the usual reaching movement.  
+   **Answer:** True. *Why:* True. When scientists gave the nerve cord in the arm a small signal, the arm reached out with the usual travelling bend. So the pattern for reaching is kept in the arm.
 15. (perspective) Is a coral colony one animal or many?  
-   **Answer:** Answers vary. A strong answer gives a reason, and may say that 'one' and 'many' are both true, depending on what you count.. *Why:* The facts are not in doubt. The question is what we mean by 'one animal', and scientists use both ways of counting.
+   **Answer:** Answers vary. A strong answer gives a reason, and may say that 'one' and 'many' are both true, depending on what you count.. *Why:* Nobody disagrees about the facts. The question is what we mean by 'one animal', and scientists count both ways.
 ### Who Is in Charge? (challenge) (challenge, 15 questions)
 1. (mcq) Why does a fish's blood reach the body with little push left?  
    Options: One heart pushes it through gills and body in a row / A fish's heart is very weak / A fish has no blood tubes  
-   **Answer:** One heart pushes it through gills and body in a row. *Why:* A fish has one pump. The blood loses most of its push in the fine tubes of the gills, and then has to travel on round the body with what is left.
+   **Answer:** One heart pushes it through gills and body in a row. *Why:* A fish has only one pump. The blood loses most of its push in the fine tubes of the gills, and then has to go round the whole body with what is left.
 2. (mcq) Which part of your body does the job of an octopus's gill hearts?  
    Options: The left half of the heart / The right half of the heart / The lungs  
-   **Answer:** The right half of the heart. *Why:* The right half of your heart pumps blood to the lungs to pick up oxygen. The left half pumps it to the body, as the octopus's main heart does.
-3. (mcq) On a small plate, the hand alone beat 'aim only'. What is the best explanation?  
+   **Answer:** The right half of the heart. *Why:* The right half of your heart pumps blood to the lungs to pick up oxygen. The left half pumps it round the body, and that is the job of the octopus's main heart.
+3. (mcq) On a very small plate, the hand alone found the coin sooner than 'aim only'. What is the best explanation?  
    Options: A small plate is quick to search without help / The boss gave a wrong aim on purpose / The hand could see the coin  
-   **Answer:** A small plate is quick to search without help. *Why:* The aim saves searching time. On a small plate there is little searching to save, so the time spent listening can cost more than it saves. On a very large plate the aim would matter much more.
+   **Answer:** A small plate is quick to search without help. *Why:* Giving the aim saves searching time. On a small plate there is hardly any searching to save, so the time spent talking can cost more than it saves. On a very large plate the aim would help much more.
 4. (truefalse) Scientists use only the look of adult animals to work out the animal family tree.  
-   **Answer:** False. *Why:* False. Adult looks can mislead. A starfish looks nothing like us. Scientists also compare how eggs grow, and above all the DNA.
+   **Answer:** False. *Why:* False. Looks can mislead us, and a starfish looks nothing like a human. Scientists also compare how eggs grow, and above all they compare the DNA.
 5. (truefalse) An octopus's suckers grip her own skin as readily as they grip a crab.  
-   **Answer:** False. *Why:* False. A chemical in octopus skin stops the suckers from gripping. This helps to keep eight arms from holding on to each other.
+   **Answer:** False. *Why:* False. Something in octopus skin stops the suckers from gripping, so eight arms don't keep holding on to each other.
 6. (order) Put in order how a stinging cell fires.  
-   **Answer:** ['A hollow thread lies coiled in a capsule under pressure', 'Prey touches the trigger', 'The lid of the capsule opens', 'The thread turns inside out and shoots into the prey', 'Venom passes through the thread']. *Why:* The pressure is stored before the touch, which is why the firing can be so fast. The whole firing takes less than a millionth of a second.
+   **Answer:** ['A hollow thread lies coiled in a capsule under pressure', 'Prey touches the trigger', 'The lid of the capsule opens', 'The thread turns inside out and shoots into the prey', 'Venom passes through the thread']. *Why:* The pressure is there before anything touches the cell, and that's why it can fire so fast. The thread shoots out in less than a millionth of a second.
 7. (fill) The closest single-celled relatives of animals look like a sponge's ____ cells.  
-   **Answer:** ['collar']. *Why:* Choanoflagellates have a thread inside a collar of tiny fingers, as a sponge's collar cells have. Their DNA shows they are the closest living relatives of animals.
+   **Answer:** ['collar']. *Why:* Choanoflagellates have a beating thread inside a ring of tiny fingers, and so do a sponge's collar cells. Their DNA shows that they are the closest living relatives of animals.
 8. (count) A sponge pumps 2 litres of water every minute. How many litres is that in one hour?  
-   **Answer:** 120. *Why:* There are 60 minutes in an hour, and 60 times 2 is 120 litres. A sponge the size of a water bottle can pump more than a large drum of water in an hour.
+   **Answer:** 120. *Why:* There are 60 minutes in an hour, and 60 times 2 is 120 litres. That's six large 20-litre water cans, in one hour.
 9. (sort) Sort each fact: true of sponges, of cnidarians, or of both?  
-   **Answer:** has stinging cells → Cnidarians; has pores and no mouth → Sponges; mostly lives in the sea → Both; has a nerve net → Cnidarians; has no nerve cells → Sponges; is an animal → Both. *Why:* Both groups are animals of the sea with simple-looking bodies, but a cnidarian has tissues, a mouth, muscles and nerve cells, and a sponge has none of these.
+   **Answer:** has stinging cells → Cnidarians; has pores and no mouth → Sponges; mostly lives in the sea → Both; has a nerve net → Cnidarians; has no nerve cells → Sponges; is an animal → Both. *Why:* Both groups are animals, and nearly all of them live in the sea. But a cnidarian has tissues, a mouth, muscles and nerve cells, and a sponge has none of these.
 10. (odd) Which is the odd one out, and why? Gill heart, mantle, funnel, tube foot.  
-   **Answer:** Tube foot. A tube foot belongs to an echinoderm. The other three are parts of an octopus.. *Why:* A tube foot is worked by water pressure and is found only in starfish and their relatives.
+   **Answer:** Tube foot. A tube foot belongs to an echinoderm. The other three are parts of an octopus.. *Why:* Tube feet work with water, and only starfish and their relatives have them.
 11. (write) 'An animal needs a brain to learn.' Give one piece of evidence against this claim.  
-   **Answer:** Box jellyfish have a ring of nerves instead of a brain, and in a 2023 study they learned to steer round obstacles after a few bumps. A sponge has no nerve cells and still squeezes when the water is dirty.. *Why:* A strong answer names an animal with no brain and says what that animal did that shows learning or a fitting response.
+   **Answer:** Box jellyfish have a ring of nerves and no brain, and in a 2023 study they learned to steer around things after bumping into them a few times.. *Why:* A strong answer names an animal with no brain and says what that animal learned.
 12. (write) Design a test: does an octopus use sight to guide one arm to food? Say what you keep the same.  
-   **Answer:** Give her a clear maze with food in one of three boxes that she can see but not smell. Then cover the maze so she cannot see in. Keep the maze, the food and the octopus the same.. *Why:* A strong answer changes only whether she can see, and takes away smell and taste as clues. Tamar Gutnick's team did this in 2011.
+   **Answer:** Give her a clear box with three paths and food at the end of one, where she can see the food but her arm can't sense it. Then cover the box so that she can't see in, and try again. Keep the box, the food and the octopus the same.. *Why:* A strong answer changes only whether she can see, and makes sure the arm can't find the food by its chemicals. Tamar Gutnick's team did a test like this in 2011.
 13. (write) Why is 'invertebrates' not one family of animals?  
-   **Answer:** The word only says that an animal lacks a backbone. It covers many separate branches. Starfish are closer relatives of animals with backbones than of crabs or snails.. *Why:* A strong answer says the group is defined by what is missing, and gives the starfish as an example of a branch nearer to us.
+   **Answer:** The word only says that an animal has no backbone. It covers many separate branches. Starfish are closer relatives of animals with backbones than of crabs or snails.. *Why:* A strong answer says that the word names something missing, and gives the starfish as an example of a branch that is nearer to us.
 14. (draw) Draw an octopus arm cut open along its length. Show the nerve cord and what sits beside each sucker.  
-   **Answer:** A long arm with a cord down the middle and a small knot of nerve cells, a ganglion, beside every sucker, each joined to the cord.. *Why:* A strong drawing shows one knot for each sucker and labels the nerve cord and a ganglion.
+   **Answer:** A long arm with a cord down the middle and a small knot of nerve cells, a ganglion, beside every sucker, each joined to the cord.. *Why:* A strong drawing has one knot for each sucker, and names the nerve cord and a ganglion.
 15. (perspective) Does an octopus have one stream of experience, or several?  
-   **Answer:** Answers vary. A strong answer gives a reason and admits that nobody can yet measure experience from outside.. *Why:* This is a real open question. The experiments show what the arms and the brain do, but not what it is like for the octopus.
+   **Answer:** Answers vary. A strong answer gives a reason and admits that nobody can yet measure experience from outside.. *Why:* Nobody knows the answer yet. The tests show what the arms and the brain do, and they can't show what it is like to be an octopus.
 
 ## Videos
 - **Why the octopus brain is so extraordinary - Cláudio L. Guerra** (TED-Ed, 4 min) id `VLkKiVIBxXU`: An animated explanation of how an octopus's nerve cells are shared between her brain and her arms. *Check:* Id confirmed with YouTube on 18 November 2026 (title and channel match). Length taken from a listing, not timed. A parent should preview it first.
@@ -714,65 +876,65 @@ Paatti looked at her for a while. 'And what did she charge for the lesson?'
 ## Quiz
 1. (mcq) Which group has a hard outer skeleton and legs that bend at joints?  
    Options: Arthropods / Molluscs / Echinoderms  
-   **Answer:** Arthropods. *Why:* Jointed legs and an outer skeleton mark the arthropods. If you chose molluscs, remember that a snail's shell is a house the body sits in, and a mollusc has no jointed legs.
+   **Answer:** Arthropods. *Why:* Jointed legs and a skeleton on the outside belong to the arthropods. If you chose molluscs, remember that a snail's shell is made by the mantle and never shed, and no mollusc has jointed legs.
 2. (mcq) Which of these animals is a mollusc?  
    Options: A starfish / A barnacle / A squid  
-   **Answer:** A squid. *Why:* A squid has a mantle and a soft body with no segments. A starfish is an echinoderm. A barnacle looks like a shellfish but has jointed legs inside, so the barnacle is an arthropod.
+   **Answer:** A squid. *Why:* A squid has a mantle and a soft body with no segments. A starfish is an echinoderm. A barnacle looks like a shellfish but has jointed legs inside, so a barnacle is an arthropod.
 3. (mcq) How does a sponge get food?  
    Options: By catching prey with tentacles / By making food from sunlight / By pulling water through pores and filtering  
-   **Answer:** By pulling water through pores and filtering. *Why:* Collar cells beat their threads, pull water through the body and catch bacteria. Tentacles belong to cnidarians. Making food from sunlight is what plants and algae do, and it is why people once took sponges for plants.
-4. (mcq) Why does a sponge count as an animal?  
-   Options: Moving from place to place / Having a small brain / Many cells, eats living things, makes eggs and sperm  
-   **Answer:** Many cells, eats living things, makes eggs and sperm. *Why:* A sponge is built of many cells, feeds on bacteria and other living specks, and makes eggs and sperm. An adult sponge stays in one place and has no nerve cells at all, so moving and brains are not what makes an animal.
-5. (mcq) What happens when reef corals turn white in a sea that stays too hot?  
+   **Answer:** By pulling water through pores and filtering. *Why:* Collar cells beat their threads and pull water through the body, and bacteria get stuck on the ring around each thread. Tentacles belong to cnidarians. Plants and algae make food from sunlight, and people once thought that sponges were plants.
+4. (mcq) Why do we call a sponge an animal?  
+   Options: A sponge moves from place to place / A sponge has a small brain / A sponge has many cells, eats living beings, and makes eggs and sperm  
+   **Answer:** A sponge has many cells, eats living beings, and makes eggs and sperm. *Why:* A sponge is made of many cells, eats bacteria and other tiny living beings, and makes eggs and sperm. An adult sponge stays in one place and has no nerve cells at all, so moving about and having a brain can't be what makes an animal.
+5. (mcq) What has happened when reef corals turn white in a sea that stays too hot?  
    Options: Their limestone melts / Fish eat the coloured parts / The tiny algae inside them are lost  
-   **Answer:** The tiny algae inside them are lost. *Why:* The algae living in the coral's cells give much of the colour and most of the food. In long heat the partnership breaks down and the algae go. Limestone does not melt in warm water.
+   **Answer:** The tiny algae inside them are lost. *Why:* The algae living inside the coral's cells give most of the colour and most of the food. When the sea stays too hot for weeks, the coral loses them, and you see the white limestone through the clear polyps.
 6. (mcq) Which parts does an octopus share with a garden snail?  
    Options: A shell and feelers / A mantle and a radula / Jointed legs and a hard skeleton  
-   **Answer:** A mantle and a radula. *Why:* Both are molluscs, with a mantle over the body and a toothed ribbon in the mouth. The octopus's ancestors lost the shell. Jointed legs belong to arthropods.
+   **Answer:** A mantle and a radula. *Why:* Both are molluscs, with a mantle over the body and a ribbon of teeth in the mouth. The octopus's ancestors lost the shell. Jointed legs belong to arthropods.
 7. (mcq) What pushes a starfish's tube foot out?  
    Options: Water squeezed into it / A small bone inside it / Air blown into it  
-   **Answer:** Water squeezed into it. *Why:* Muscles squeeze a bulb of water, and the water stretches the foot. Echinoderms have no bones in the tube feet, and they live under water, where there is no air to blow.
+   **Answer:** Water squeezed into it. *Why:* Muscles squeeze a bulb of water, and the water pushes the foot out. There are no bones in a tube foot, and starfish live under water, where there is no air to blow.
 8. (mcq) What do an octopus's two gill hearts do?  
    Options: Push blood into the arms / Push blood through the gills / Store spare blood  
-   **Answer:** Push blood through the gills. *Why:* Each gill heart pushes blood through the fine tubes of one gill. The main heart then sends the blood round the whole body, arms included.
+   **Answer:** Push blood through the gills. *Why:* Each gill heart pushes blood through the fine tubes of one gill. Then the main heart sends the blood round the whole body, arms included.
 9. (truefalse) The same amount of octopus blood carries more oxygen than human blood.  
-   **Answer:** False. *Why:* False. Octopus blood carries several times less. That is one reason she needs a strong main heart to keep it moving.
+   **Answer:** False. *Why:* False. Octopus blood carries several times less. That's one reason why her main heart has to push hard and keep the blood moving.
 10. (mcq) Where are most of an octopus's nerve cells?  
    Options: In her eight arms / In the brain in her head / In her mantle  
-   **Answer:** In her eight arms. *Why:* About two thirds are in the nerve cords of the arms. If you chose the brain, that is true of a human, and it is the habit this lesson asks you to question.
+   **Answer:** In her eight arms. *Why:* About two thirds are in the nerve cords of her arms. If you chose the brain, that's true of a human, and it's what most of us expect of everybody.
 11. (mcq) In the Boss or Hand test, why is ordering every move slow?  
-   Options: The hand gets tired of listening / Each order takes time, and the boss is not touching / The coin is too heavy  
-   **Answer:** Each order takes time, and the boss is not touching. *Why:* Words are slow, many orders are needed for one small act, and the boss does not know what the fingers are touching. Giving only the aim lets the hand use what it feels.
+   Options: The hand gets tired of listening / Each order takes time, and the boss can't feel what the fingers touch / The coin is too heavy  
+   **Answer:** Each order takes time, and the boss can't feel what the fingers touch. *Why:* Every order takes time to say and to follow, one small act needs many orders, and the boss doesn't know what the fingers are touching. When the boss gives only the aim, the hand can use what it feels.
 12. (mcq) Which animal has a nerve net and no brain?  
    Options: An ant / An octopus / A sea anemone  
-   **Answer:** A sea anemone. *Why:* Cnidarians such as sea anemones and jellyfish have nerve cells spread as a net. An ant and an octopus both have brains.
+   **Answer:** A sea anemone. *Why:* Sea anemones and jellyfish are cnidarians, and their nerve cells are spread out like a net. An ant and an octopus both have brains.
 
 ## Applications
-- Engineers build soft robot arms copied from the octopus, for work inside the human body and in places where a hard arm would do damage.
-- Robot makers let each leg or wheel of a machine handle its own small corrections, so the main computer has fewer orders to give.
-- Doctors use medicines first found in sponges. Two early medicines against cancer and viruses were modelled on chemicals from a Caribbean sponge in the 1950s.
-- Water engineers study how a sponge filters without clogging, to design better filters.
-- A chemical in the blue blood of horseshoe crabs is used to test whether injections and vaccines are free of bacteria.
-- Pearl farmers place a small bead inside an oyster, and the oyster's mantle coats it to make a pearl.
-- People who look after coral reefs measure sea temperature to warn when corals may bleach.
+- Engineers build soft robot arms copied from the octopus, for work inside the human body and in other places where a hard arm would do damage.
+- Some robots let each leg correct its own small slips, so the main computer has fewer orders to send.
+- Two early medicines, one against a blood cancer and one against viruses, were copied from chemicals found in a Caribbean sponge in the 1950s.
+- Engineers study how a sponge filters all day without getting blocked, to design better water filters.
+- The blue blood of horseshoe crabs is used to check that injections and vaccines are free of harmful stuff from bacteria. Many crabs die from it, so scientists are now changing to a test that needs no crab.
+- Pearl farmers put a small bead inside an oyster, and the mantle coats the bead to make a pearl.
+- People who look after coral reefs measure the temperature of the sea, so they know when corals may bleach.
 
 ## Spotted around us
-- Ants on a kitchen shelf, a spider in a corner and a mosquito at dusk are all arthropods. Count the jointed legs.
-- A snail on a wet compound wall after rain, leaving a shiny trail. Look for the fold of the mantle where the body meets the shell.
-- Cowrie shells in a game of chowka bara or pallanguzhi. Each one was built by the mantle of a sea snail.
-- A sangu, the sacred chank, on a shelf or blown at a temple or a wedding. It is the shell of a large sea snail from the Gulf of Mannar.
-- Prawns, crabs, squid and mussels side by side at a fish market. Two phyla are on one table.
-- Barnacles on rocks, jetty legs and boat hulls at low tide, or on any sea shore. Each small cone holds an arthropod.
-- A cuttlebone tied inside a budgerigar's cage. It is the inside shell of a cuttlefish.
+- Ants on a kitchen shelf, a spider in a corner and a mosquito in the evening are all arthropods. Count their jointed legs without touching them. Do you get the same number for each?
+- After rain, look for a snail on a wet wall with a shiny trail behind. Where the soft body meets the shell you can see the edge of the mantle.
+- In a game of chowka bara or pallanguzhi people throw cowrie shells. Each one was built by the mantle of a sea snail.
+- A sangu, the sacred chank, stands on a shelf or is blown at a temple or a wedding. It is the shell of a large sea snail, and many come from the Gulf of Mannar.
+- At a fish stall you may see prawns, crabs, squid and mussels side by side. Which of them are arthropods, and which are molluscs?
+- Barnacles sit on sea rocks, the legs of a jetty and the bottoms of boats. Inside each small cone lives an arthropod.
+- Have you seen a white oval piece tied inside a budgerigar's cage? That is cuttlebone, the inside shell of a cuttlefish.
 
 ## Open questions
-- **How do an octopus's brain and arms share their decisions?** Experiments show that arms can act alone and that the brain can direct one arm. Nobody has yet recorded both at work in a freely moving octopus and traced who decides what.
-- **Does an octopus have one stream of experience, or several?** Experience cannot be measured from outside, and an octopus's nerve cells are arranged so differently from ours that our own case is a poor guide.
-- **How does a sponge pass a signal through the whole body with no nerve cells?** Chemical signals between cells are known to be involved, but the whole path from first cell to last has not been traced.
-- **Which branched off the animal family tree first, sponges or comb jellies?** A 2023 study of chromosomes points to comb jellies, but some DNA studies still point to sponges, and scientists have not all agreed.
-- **Why do echinoderms have five parts?** Fossils show early echinoderms with other numbers. Nobody knows why five won, or whether five has any special advantage.
-- **How did single cells first come to live together as one animal body?** It happened more than 600 million years ago and left almost no fossils. Living relatives such as choanoflagellates give clues, but scientists read those clues differently.
+- **How do an octopus's brain and arms share their decisions?** Experiments show that an arm can act alone and that the brain can guide one arm. But nobody has yet recorded the nerve cells of the brain and the arms at the same time in an octopus moving freely, and followed who decides what.
+- **Does an octopus have one stream of experience, or several?** We can't measure from outside what it is like to be somebody. And her nerve cells are arranged so differently from ours that we can't just guess from our own case.
+- **How does a sponge pass a signal through the whole body with no nerve cells?** Scientists know that chemical messages between cells take part in it. Nobody has followed the message all the way from the first cell to the last.
+- **Which branched off the animal family tree first, sponges or comb jellies?** A 2023 study of how genes are arranged points to comb jellies, but some studies of DNA still point to sponges, and scientists haven't all agreed.
+- **Why do echinoderms have five parts?** Fossils, the remains of living beings that turned to stone, show early echinoderms with other numbers of parts. Nobody knows why five is the number that stayed, or whether five is better for anything.
+- **How did single cells first come to live together as one animal body?** It happened more than 600 million years ago and left almost no fossils. Living relatives such as choanoflagellates give us clues, but scientists read the clues in different ways.
 
 ## Questions to ask kids
 - What did your hands do today without you telling them how?
@@ -781,34 +943,34 @@ Paatti looked at her for a while. 'And what did she charge for the lesson?'
 - Why do you think so many sea animals stay fixed in one place, when almost no land animals do?
 - When our family cooks a meal together, who gives the orders, and who just knows what to do?
 - If you had three hearts, where would you want the extra two?
-- A sponge can be pushed through cloth and build a sponge again. Could any other animal do that? Why not?
-- Would you prefer one big brain in your head, or small ones spread through your arms? Why?
+- Sponge cells can be pressed through cloth and still build a sponge again. Why can't a cat do that?
+- Would you rather have one big brain in your head, or small ones spread through your arms? Why?
 
 ## Jokes
 - Why did the octopus blush? *She saw the ocean's bottom.*
-- What did the octopus say to the crab hiding in the crack? *Don't worry, I'm only feeling peckish.*
+- Why is arm-wrestling an octopus such hard work? *You win once, and there are seven more to go.*
 - Why did the sponge do so well at school? *The sponge soaked everything up.*
-- How does an octopus go into battle? *Well armed.*
-- Why did the starfish cross the sea floor with no map? *Their feet already knew the way.*
-- What do you call a snail with no shell? *Homeless. Or an octopus, if she is clever.*
-- Why was the barnacle bad at hide and seek? *The barnacle stayed in the same spot every time.*
+- What does an octopus wear when it's cold? *A coat of arms.*
+- What did the sea anemone say to the coral next door? *We really should go out more.*
+- What do you call a snail on a ship? *A snailor.*
+- Why is the centipede always late for school? *Still putting on shoes.*
 - How many tickles does it take to make an octopus laugh? *Ten tickles. Say it aloud.*
 - Why did the crab never share? *The crab was a little shellfish.*
 
 ## Connected maths
-- In Way 1 of the Boss or Hand test, the boss gave 14 orders, and each order took about 2 seconds to say and obey. In Way 3 the boss gave 1 order of about 3 seconds, and the hand then needed 6 seconds. How much time did Way 3 save? **19 seconds. Way 1 took about 28 seconds and Way 3 took about 9 seconds.**. 14 orders at 2 seconds each is 28 seconds. In Way 3, 3 seconds and 6 seconds make 9 seconds. 28 take away 9 is 19. Nearly all of the time in Way 1 went on saying and obeying orders. (queues `math.logic.problem-solving.L5`)
-- An octopus has about 500 million nerve cells, and about two thirds of them are in her eight arms. About how many nerve cells are in one arm? **About 42 million in each arm.**. Two thirds of 500 million is about 333 million. Shared between 8 arms, that is 333 divided by 8, which is a little under 42 million. A honeybee's whole brain has about 1 million nerve cells, so one octopus arm has about as many as 40 bees. (queues `math.fractions.fractions-of-a-whole.L5`)
-- The chart shows one child's three tries for each way in the Boss or Hand test. One try in Way 2 took far longer than the other two. What could explain it, and should that try be thrown away? **The coin may have been hidden in the last place the hand searched. The try should stay. It shows that searching alone depends on luck.**. The Way 2 tries were 9, 11 and 38 seconds. A hand searching without an aim finds the coin quickly if it starts near it and slowly if it starts far away. That spread is a real feature of searching alone. The Way 3 tries were 6, 7 and 5 seconds, which are close together, because the aim takes the luck out. (queues `math.data.reading-data.L5`)
-- Suppose a sponge the size of a 1 litre bottle pumps 2 litres of sea water every minute. How many litres does the sponge pump in a day? A rooftop water tank holds 1,000 litres. About how many tanks is that? **2,880 litres in a day, which is nearly 3 rooftop tanks.**. There are 60 minutes in an hour, so 2 times 60 is 120 litres an hour. 120 times 24 hours is 2,880 litres a day. 2,880 is a little less than 3,000, so it is nearly 3 tanks. The figure of 2 litres a minute is a made-up example inside the range that scientists have measured. (queues `math.multiplication.multi-digit.L5`)
-- A stinging cell fires in about 700 billionths of a second. There are 1,000 million billionths in one second. About how many such firings, one after another, would fit into one second? **About 1.4 million.**. 1,000 million divided by 700 is the same as 10 million divided by 7, which is about 1.4 million. A blink of your eye takes about a third of a second, so roughly 470,000 firings would fit inside one blink. (queues `math.number-sense.big-numbers.L5`)
-- In the Slow Sieve test, a tumbler of water took 4 seconds through the empty funnel and 80 seconds through firm cotton. How many times as long is that? If a pump pushed the water through the cotton in 20 seconds, how many times faster would that be than with no pump? **20 times as long. With the pump, 4 times faster.**. 80 divided by 4 is 20. So the fine gaps made the water take 20 times as long. 80 divided by 20 is 4, so the pump would make it 4 times faster than with no pump. Even then the water would be slower than through the empty neck, which is why the octopus has a second push after the gill. (queues `math.fractions.ratio-and-proportion.L5`)
+- In Way 1 of the Boss or Hand test, the boss gave 14 orders, and each order took about 2 seconds to say and obey. In Way 3 the boss gave 1 order of about 3 seconds, and the hand then needed 6 seconds. How much time did Way 3 save? **19 seconds. Way 1 took about 28 seconds and Way 3 took about 9 seconds.**. 14 orders at 2 seconds each take 28 seconds. In Way 3, 3 seconds of talking and 6 seconds of searching make 9 seconds. 28 take away 9 is 19. So nearly all the time in Way 1 went on saying orders and following them. (queues `math.logic.problem-solving.L5`)
+- An octopus has about 500 million nerve cells, and about two thirds of them are in her eight arms. About how many nerve cells are in one arm? **About 42 million in each arm.**. Two thirds of 500 million is about 333 million. Share that between 8 arms, and 333 divided by 8 is a little under 42, so about 42 million. The whole brain of a honeybee has about 1 million nerve cells, so one arm of an octopus has about as many as 40 bees. (queues `math.fractions.fractions-of-a-whole.L5`)
+- The chart shows made-up times of one child, three tries for each way in the Boss or Hand test. In Way 2 the hand searches alone, and one of those tries took far longer than the other two. What could explain it, and should that try be thrown away? **The coin may have been in the last place the hand searched. The try should stay, because it shows that searching alone depends on luck.**. The Way 2 tries took 9, 11 and 38 seconds. A hand that searches without an aim finds the coin quickly if it happens to start near it, and slowly if it starts far away. The Way 3 tries took 6, 7 and 5 seconds, which are close together, because the aim takes most of the luck away. (queues `math.data.reading-data.L5`)
+- Suppose a sponge the size of a 1 litre bottle pumps 2 litres of sea water every minute. How many litres does the sponge pump in a day? A rooftop water tank holds 1,000 litres. About how many tanks is that? **2,880 litres in a day, which is nearly 3 rooftop tanks.**. There are 60 minutes in an hour, so 2 times 60 is 120 litres an hour. A day has 24 hours, and 120 times 24 is 2,880 litres. That's a little less than 3,000, so nearly 3 tanks. The 2 litres a minute is a made-up example, but it lies between the amounts scientists have measured. (queues `math.multiplication.multi-digit.L5`)
+- The thread of a stinging cell shoots out in about 700 billionths of a second. One second has 1,000 million billionths. About how many such shots, one after another, would fit into one second? **About 1.4 million.**. 1,000 million divided by 700 is the same as 10 million divided by 7, which is about 1.4 million. A blink of your eye takes about a third of a second, so roughly 470,000 shots would fit into one blink. (queues `math.number-sense.big-numbers.L5`)
+- In one family's Slow Sieve test, a tumbler of water took 4 seconds through the empty funnel and 80 seconds through firm cotton. How many times as long is that? Now imagine a pump that pushes the water through the same cotton in 20 seconds. How many times faster is that than with no pump? **20 times as long. With the pump, 4 times faster.**. 80 divided by 4 is 20, so the fine gaps made the water take 20 times as long. 80 divided by 20 is 4, so the pump makes it 4 times faster. Even with the pump, the water is slower than through the empty neck, and that's why it helps an octopus to have a second heart after the gill. (queues `math.fractions.ratio-and-proportion.L5`)
 
 ## Song
 Many Ways to Live a Life (sci.animals.L5): Topic-level song
 
 ## Links
 - [Shape of Life](https://www.shapeoflife.org/) · interactive: Short free films on each animal phylum, including sponges, cnidarians, molluscs, arthropods and echinoderms.
-- [World Register of Marine Species](https://www.marinespecies.org/) · interactive: For the parent: type in any sea animal's name to see which phylum and class scientists place the animal in.
+- [World Register of Marine Species](https://www.marinespecies.org/) · interactive: For the parent: type in the name of any sea animal to see which phylum and class scientists have put them in.
 - [Marine Life of Mumbai](https://www.marinelifeofmumbai.in/) · interactive: Photographs of the sponges, corals, sea slugs, octopuses and starfish found on Mumbai's shores, made by a citizens' group that also leads shore walks.
 - [iNaturalist](https://www.inaturalist.org/) · interactive: Upload a photo of a snail, a spider or a shell from your Field Book and see what other people think it is.
 - [Central Marine Fisheries Research Institute](https://www.cmfri.org.in/) · interactive: For the parent: India's institute for sea life and fisheries, with reports on chanks, octopus, mussels and pearl oysters.
@@ -823,7 +985,7 @@ Many Ways to Live a Life (sci.animals.L5): Topic-level song
 - [A digital stopwatch (optional)](https://www.amazon.in/s?k=digital+stopwatch) (tool): Used in Boss or Hand? The blind reach test, The Slow Sieve: why does an octopus have a heart at each gill?. About ₹150 to ₹400. A phone stopwatch works well. Used in e1, e3. Get it before Boss or Hand? The blind reach test.
 - [A small funnel](https://www.amazon.in/s?k=small+plastic+funnel) (tool): Used in The Slow Sieve: why does an octopus have a heart at each gill?. About ₹20 to ₹50. The top of a cut plastic bottle works. Used in e3. Get it before The Slow Sieve: why does an octopus have a heart at each gill?.
 - [Cotton wool](https://www.amazon.in/s?k=cotton+wool+roll) (material): Used in The Slow Sieve: why does an octopus have a heart at each gill?. About ₹20 to ₹50. Torn clean cloth works. Used in e3. Get it before The Slow Sieve: why does an octopus have a heart at each gill?.
-- [Whole seeds for sprouting (moong, chana or beans)](https://www.amazon.in/s?k=whole+moong+dal) (material): Used in Boss or Hand? The blind reach test, Fifty Beans: where are an octopus's nerve cells?. Less than ₹20. Use whole seeds from the grocery shop, never split dal. Used in e1, a2. Get it before Boss or Hand? The blind reach test.
+- [Dry chana (about 80)](https://www.amazon.in/s?k=whole+chana) (material): For Boss or Hand, for Fifty Beans, and to keep the score in Group Detective. Less than ₹20 from any grocery shop. Used in e1, a2, g1. Get it before Boss or Hand? The blind reach test.
 - [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up

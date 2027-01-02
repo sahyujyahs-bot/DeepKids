@@ -1,120 +1,27 @@
 {
  "expl.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/expl.0.webp",
-  "drawn": true,
-  "ar": 1.113,
-  "crop": [
-   0.0625,
-   0.1838,
-   0.8888,
-   0.7988
-  ]
+  "drawn": true
+ },
+ "expl.0.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.0.0.webp",
+  "drawn": true
  },
  "expl.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/expl.1.webp",
-  "drawn": true,
-  "ar": 1.319,
-  "crop": [
-   0.0188,
-   0.06,
-   0.9712,
-   0.7362
-  ]
+  "drawn": true
+ },
+ "expl.1.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.1.0.webp",
+  "drawn": true
  },
  "expl.10": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/expl.10.webp",
-  "credit": "Maria Sibylla Merian (1647-1717), Public domain, via Wikimedia Commons",
-  "ar": 0.728
- },
- "expl.11": {
-  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.11.webp",
-  "drawn": true,
-  "ar": 0.885,
-  "crop": [
-   0.085,
-   0.0875,
-   0.8075,
-   0.9125
-  ]
- },
- "expl.12": {
-  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.12.webp",
-  "drawn": true,
-  "ar": 0.848,
-  "crop": [
-   0.085,
-   0.0038,
-   0.83,
-   0.9788
-  ]
- },
- "expl.2": {
-  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.2.webp",
-  "drawn": true,
-  "ar": 1.641,
-  "crop": [
-   0.005,
-   0.1912,
-   0.9888,
-   0.6025
-  ]
- },
- "expl.3": {
-  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.3.webp",
-  "drawn": true,
-  "ar": 1.073,
-  "crop": [
-   0.0638,
-   0.0213,
-   0.9325,
-   0.8688
-  ]
- },
- "expl.4": {
-  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.4.webp",
-  "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist",
-  "ar": 0.803
- },
- "expl.5": {
-  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.5.webp",
-  "drawn": true,
-  "ar": 0.671,
-  "crop": [
-   0.1038,
-   0.0362,
-   0.64,
-   0.9538
-  ]
- },
- "expl.6": {
-  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.6.webp",
-  "drawn": true,
-  "ar": 1.033,
-  "crop": [
-   0.0275,
-   0.0562,
-   0.9462,
-   0.9162
-  ]
- },
- "expl.7": {
-  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.7.webp",
   "drawn": true,
   "ar": 1.0
  },
- "expl.8": {
-  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.8.webp",
-  "drawn": true,
-  "ar": 1.15,
-  "crop": [
-   0.1638,
-   0.2275,
-   0.7762,
-   0.675
-  ]
- },
- "expl.9": {
-  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.9.webp",
+ "expl.11": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.11.webp",
   "drawn": true,
   "ar": 1.092,
   "crop": [
@@ -124,27 +31,105 @@
    0.8875
   ]
  },
+ "expl.12": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.12.webp",
+  "credit": "Maria Sibylla Merian (1647-1717), Public domain, via Wikimedia Commons",
+  "ar": 0.728
+ },
+ "expl.13": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.13.webp",
+  "drawn": true,
+  "ar": 0.885,
+  "crop": [
+   0.085,
+   0.0875,
+   0.8075,
+   0.9125
+  ]
+ },
+ "expl.2": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.2.webp",
+  "drawn": true
+ },
+ "expl.2.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.2.0.webp",
+  "drawn": true
+ },
+ "expl.2.1": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.2.1.webp",
+  "drawn": true
+ },
+ "expl.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.3.webp",
+  "drawn": true
+ },
+ "expl.3.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.3.0.webp",
+  "drawn": true
+ },
+ "expl.4": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.4.webp",
+  "drawn": true
+ },
+ "expl.4.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.4.0.webp",
+  "drawn": true
+ },
+ "expl.4.1": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.4.1.webp",
+  "drawn": true
+ },
+ "expl.5": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.5.webp",
+  "drawn": true
+ },
+ "expl.5.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.5.0.webp",
+  "drawn": true
+ },
+ "expl.5.1": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.5.1.webp",
+  "credit": "Rejoice Gassah, CC BY, via iNaturalist"
+ },
+ "expl.6": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.6.webp",
+  "drawn": true
+ },
+ "expl.6.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.6.0.webp",
+  "drawn": true
+ },
+ "expl.7": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.7.webp",
+  "drawn": true
+ },
+ "expl.7.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.7.0.webp",
+  "drawn": true
+ },
+ "expl.8": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.8.webp",
+  "drawn": true
+ },
+ "expl.8.0": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.8.0.webp",
+  "drawn": true
+ },
+ "expl.8.1": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.8.1.webp",
+  "drawn": true
+ },
+ "expl.9": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/expl.9.webp",
+  "drawn": true
+ },
  "flow.a1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.a1.webp",
-  "drawn": true,
-  "ar": 1.326,
-  "crop": [
-   0.0462,
-   0.2712,
-   0.7775,
-   0.5863
-  ]
+  "drawn": true
  },
  "flow.a2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.a2.webp",
-  "drawn": true,
-  "ar": 1.032,
-  "crop": [
-   0.0188,
-   0.0312,
-   0.9625,
-   0.9325
-  ]
+  "drawn": true
  },
  "flow.a3": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.a3.webp",
@@ -180,58 +165,23 @@
  },
  "flow.c1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.c1.webp",
-  "drawn": true,
-  "ar": 1.045,
-  "crop": [
-   0.0975,
-   0.0988,
-   0.875,
-   0.8375
-  ]
+  "drawn": true
  },
  "flow.c2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.c2.webp",
-  "drawn": true,
-  "ar": 1.382,
-  "crop": [
-   0.0,
-   0.2762,
-   1.0,
-   0.7238
-  ]
+  "drawn": true
  },
  "flow.e1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.e1.webp",
-  "drawn": true,
-  "ar": 0.74,
-  "crop": [
-   0.2412,
-   0.1288,
-   0.62,
-   0.8375
-  ]
+  "drawn": true
  },
  "flow.e2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.e2.webp",
-  "drawn": true,
-  "ar": 1.261,
-  "crop": [
-   0.065,
-   0.2112,
-   0.8888,
-   0.705
-  ]
+  "drawn": true
  },
  "flow.e3": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.e3.webp",
-  "drawn": true,
-  "ar": 1.853,
-  "crop": [
-   0.0175,
-   0.24,
-   0.9638,
-   0.52
-  ]
+  "drawn": true
  },
  "flow.g1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.g1.webp",
@@ -257,19 +207,15 @@
  },
  "flow.p1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/flow.p1.webp",
-  "drawn": true,
-  "ar": 0.923,
-  "crop": [
-   0.11,
-   0.0912,
-   0.78,
-   0.845
-  ]
+  "drawn": true
+ },
+ "hook": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/hook.webp",
+  "drawn": true
  },
  "intro": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/intro.webp",
-  "credit": "sunnyjosef, CC BY, via iNaturalist",
-  "ar": 1.401
+  "credit": "Jyotsna Nag, CC BY, via iNaturalist"
  },
  "roots.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/roots.0.webp",
@@ -283,19 +229,19 @@
  },
  "setup.a1.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a1.1.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
  },
  "setup.a1.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a1.2.webp",
-  "drawn": true,
-  "ar": 1.258,
-  "crop": [
-   0.0262,
-   0.0732,
-   0.8588,
-   0.9085
-  ]
+  "drawn": true
+ },
+ "setup.a1.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a1.3.webp",
+  "drawn": true
+ },
+ "setup.a1.4": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a1.4.webp",
+  "drawn": true
  },
  "setup.a2.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a2.0.webp",
@@ -304,8 +250,7 @@
  },
  "setup.a2.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a2.1.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
  },
  "setup.a2.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a2.2.webp",
@@ -336,14 +281,11 @@
  },
  "setup.a3.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a3.2.webp",
-  "drawn": true,
-  "ar": 1.501,
-  "crop": [
-   0.0,
-   0.1065,
-   1.0,
-   0.8869
-  ]
+  "drawn": true
+ },
+ "setup.a3.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a3.3.webp",
+  "drawn": true
  },
  "setup.a4.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a4.0.webp",
@@ -360,6 +302,10 @@
   "drawn": true,
   "ar": 1.331
  },
+ "setup.a4.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a4.3.webp",
+  "drawn": true
+ },
  "setup.a5.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a5.0.webp",
   "drawn": true,
@@ -373,25 +319,15 @@
  },
  "setup.a5.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a5.1.webp",
-  "drawn": true,
-  "ar": 1.135,
-  "crop": [
-   0.1162,
-   0.0399,
-   0.7887,
-   0.9251
-  ]
+  "drawn": true
  },
  "setup.a5.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a5.2.webp",
-  "drawn": true,
-  "ar": 1.225,
-  "crop": [
-   0.095,
-   0.0715,
-   0.8088,
-   0.8785
-  ]
+  "drawn": true
+ },
+ "setup.a5.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a5.3.webp",
+  "drawn": true
  },
  "setup.a6.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a6.0.webp",
@@ -400,30 +336,15 @@
  },
  "setup.a6.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a6.1.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
  },
  "setup.a6.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.a6.2.webp",
-  "drawn": true,
-  "ar": 2.186,
-  "crop": [
-   0.0,
-   0.376,
-   1.0,
-   0.609
-  ]
+  "drawn": true
  },
  "setup.c1.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.c1.0.webp",
-  "drawn": true,
-  "ar": 1.835,
-  "crop": [
-   0.0,
-   0.2745,
-   1.0,
-   0.7255
-  ]
+  "drawn": true
  },
  "setup.c1.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.c1.1.webp",
@@ -443,19 +364,11 @@
  },
  "setup.c2.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.c2.0.webp",
-  "drawn": true,
-  "ar": 1.835,
-  "crop": [
-   0.0,
-   0.2745,
-   1.0,
-   0.7255
-  ]
+  "drawn": true
  },
  "setup.c2.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.c2.1.webp",
-  "drawn": true,
-  "ar": 1.331
+  "drawn": true
  },
  "setup.c2.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.c2.2.webp",
@@ -464,36 +377,23 @@
  },
  "setup.e1.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e1.0.webp",
-  "drawn": true,
-  "ar": 1.111,
-  "crop": [
-   0.1025,
-   0.0988,
-   0.86,
-   0.7738
-  ]
+  "drawn": true
  },
  "setup.e1.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e1.1.webp",
-  "drawn": true,
-  "ar": 0.738,
-  "crop": [
-   0.2037,
-   0.0375,
-   0.71,
-   0.9625
-  ]
+  "drawn": true
  },
  "setup.e1.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e1.2.webp",
-  "drawn": true,
-  "ar": 1.022,
-  "crop": [
-   0.0375,
-   0.065,
-   0.925,
-   0.905
-  ]
+  "drawn": true
+ },
+ "setup.e1.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e1.3.webp",
+  "drawn": true
+ },
+ "setup.e1.4": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e1.4.webp",
+  "drawn": true
  },
  "setup.e2.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e2.0.webp",
@@ -508,46 +408,43 @@
  },
  "setup.e2.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e2.1.webp",
-  "drawn": true,
-  "ar": 0.852,
-  "crop": [
-   0.185,
-   0.1062,
-   0.7562,
-   0.8875
-  ]
+  "drawn": true
  },
  "setup.e2.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e2.2.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
+ },
+ "setup.e2.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e2.3.webp",
+  "drawn": true
+ },
+ "setup.e2.4": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e2.4.webp",
+  "drawn": true
  },
  "setup.e3.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e3.0.webp",
-  "drawn": true,
-  "ar": 1.0
+  "drawn": true
  },
  "setup.e3.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e3.1.webp",
-  "drawn": true,
-  "ar": 1.175,
-  "crop": [
-   0.075,
-   0.1238,
-   0.9,
-   0.7662
-  ]
+  "drawn": true
  },
  "setup.e3.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e3.2.webp",
-  "drawn": true,
-  "ar": 1.055,
-  "crop": [
-   0.075,
-   0.125,
-   0.9112,
-   0.8638
-  ]
+  "drawn": true
+ },
+ "setup.e3.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e3.3.webp",
+  "drawn": true
+ },
+ "setup.e3.4": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e3.4.webp",
+  "drawn": true
+ },
+ "setup.e3.5": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.e3.5.webp",
+  "drawn": true
  },
  "setup.g1.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.g1.0.webp",
@@ -556,13 +453,19 @@
  },
  "setup.g1.1": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.g1.1.webp",
-  "drawn": true,
-  "ar": 1.501
+  "drawn": true
  },
  "setup.g1.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.g1.2.webp",
-  "drawn": true,
-  "ar": 1.501
+  "drawn": true
+ },
+ "setup.g1.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.g1.3.webp",
+  "drawn": true
+ },
+ "setup.g1.4": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.g1.4.webp",
+  "drawn": true
  },
  "setup.g2.0": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.g2.0.webp",
@@ -597,14 +500,23 @@
  },
  "setup.p1.2": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/setup.p1.2.webp",
-  "drawn": true,
-  "ar": 1.566,
-  "crop": [
-   0.0,
-   0.1498,
-   1.0,
-   0.8502
-  ]
+  "drawn": true
+ },
+ "setup.p1.3": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.p1.3.webp",
+  "drawn": true
+ },
+ "setup.p1.4": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.p1.4.webp",
+  "drawn": true
+ },
+ "setup.p1.5": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.p1.5.webp",
+  "drawn": true
+ },
+ "setup.p1.6": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/setup.p1.6.webp",
+  "drawn": true
  },
  "spot.3": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/spot.3.webp",
@@ -705,14 +617,7 @@
  },
  "term.12": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/term.12.webp",
-  "drawn": true,
-  "ar": 1.578,
-  "crop": [
-   0.0,
-   0.2962,
-   0.99,
-   0.6275
-  ]
+  "drawn": true
  },
  "term.13": {
   "src": "media/img/sci.animals.animal-life-cycles.L3/term.13.webp",
@@ -892,5 +797,13 @@
   "src": "media/img/sci.animals.animal-life-cycles.L3/term.9.webp",
   "drawn": true,
   "ar": 1.0
+ },
+ "ws.ws-core.11": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/ws.ws-core.11.webp",
+  "drawn": true
+ },
+ "ws.ws-stretch.15": {
+  "src": "media/img/sci.animals.animal-life-cycles.L3/ws.ws-stretch.15.webp",
+  "drawn": true
  }
 }

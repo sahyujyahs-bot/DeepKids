@@ -1,217 +1,412 @@
 # Ant and bee colonies, and how insects pollinate flowers and recycle waste
 `sci.animals.insects.L4`
 
-**Summary.** Without insects, many of the foods in your kitchen would not grow, and dead things would pile up. How do insects do this work? In this lesson you will find which foods needed an insect, test whether hairy or smooth carriers move more pollen, and time ants clearing crumbs.
+**Summary.** Who carries a mango flower's pollen, and who takes away the moth who died under the tube light? In this lesson you find out how ants and bees live together in big families, how insects help so many of our foods to grow, and what they do with dead things and waste. You test whether a fuzzy thing or a smooth thing carries more pollen, and you time some ants while they clear up crumbs.
 
-**Intro.** *A bee lands on a pumpkin flower, drinks and flies away. Some weeks later a pumpkin hangs where that flower was. The bee came for a drink. So how did her visit make a pumpkin?* The bee is hairy, and yellow pollen from the flower stuck to her hairs. At the next pumpkin flower, some of that pollen rubbed off. A flower needs pollen from another flower before seeds and a fruit can grow. The bee was collecting food for her colony, which is her family of thousands of sisters. In this lesson you find out how a colony lives. You test why a hairy body carries pollen so well. You also watch another kind of insect work: ants clearing crumbs from your floor.
+**Intro.** *A honeybee lands on a yellow pumpkin flower, pushes her head in, drinks and flies away. A few weeks later there is a pumpkin hanging where that flower was. But if no insect comes to the vine, the tiny green pumpkin under the flower turns yellow and drops off. The bee only came for a drink. So how did her visit make a pumpkin?* And who was she collecting the food for? For her family, which has thousands of sisters in it. In this lesson you find out how such a family lives, and you test what a hairy body and a smooth body carry from flower to flower. Then you watch insects do another kind of work, when ants clear the crumbs you leave for them.
+
+**The big question, asked again at the end.** A bee came to a pumpkin flower only for a drink. So how did her visit make a pumpkin?
+
+**The idea a true answer holds (only IAm sees this).** Before a pumpkin can grow, yellow powder called pollen has to get from one pumpkin flower to another. Flowers can't walk, so somebody has to carry the pollen. When the bee pushed into the first flower to drink, pollen got stuck in her hairs. Then she went to the next pumpkin flower, and some of it rubbed off there, on the sticky part in the middle that catches pollen. Now seeds could begin, and a pumpkin grows around its seeds. The bee only wanted food.
 
 ## Learning outcomes
-0. I can say who lives in an ant colony or a bee colony, and what each member does.
+0. I can say how you know an insect, who lives in an ant or bee colony, and what each one does.
 1. I can explain how a new colony begins, and why a colony lives longer than its workers.
 2. I can explain what pollination is, using the words pollen, anther and stigma.
 3. I can test fairly whether a hairy or a smooth carrier moves more pollen, and say what my results show.
 4. I can explain why insects visit flowers, and how flowers draw them.
-5. I can name pollinators other than honeybees, and say which foods need insect pollinators.
+5. I can name pollinators other than honeybees, and say which foods insects help to grow.
 6. I can explain how ants, flies, beetles and termites recycle dead things and waste.
-7. I can say what harms insect pollinators and recyclers, and name one thing my family can do.
+7. I can say what harms the insects who pollinate and recycle, and name one thing my family can do.
 
 ## Terms
-- **Antenna (plural: antennae)**: One of the two thin feelers on an insect's head. An insect smells and touches with them. *e.g.* Two ants meet on a wall and touch antennae, to find out whether they belong to the same colony.
-- **Social insect**: An insect who lives in a large family that shares one nest and shares the work. *e.g.* Ants, honeybees and termites are social insects. A housefly lives alone.
-- **Colony**: One family of social insects living in one nest. It can hold a few dozen members or many thousands. *e.g.* All the ants walking in one line on your kitchen wall belong to one colony.
+- **Antenna (plural: antennae)**: One of the two thin feelers on an insect's head. She smells and touches with them. *e.g.* When two ants meet on a wall they touch antennae. That is how they find out if they belong to the same family.
+- **Social insect**: An insect who lives in a big family, where everybody shares one nest and shares the work. *e.g.* Ants, honeybees and termites are social insects. A housefly is not, she lives by herself.
+- **Colony**: One family of social insects living together in one nest. There may be a few dozen of them or many thousands. *e.g.* When you see ants walking in a line on the kitchen wall, they all belong to one colony.
 - **Queen**: The mother of the colony. She lays the eggs. *e.g.* A honeybee queen can lay more than 1,000 eggs in one day.
-- **Worker**: A daughter of the queen who does the work of the colony and usually has no young of her own. *e.g.* The ants you see carrying crumbs are all workers, and all of them are sisters.
-- **Larva (plural: larvae)**: The young of an insect after the egg hatches. A larva looks like a small soft grub and must be fed. *e.g.* Worker bees feed each larva in her wax cell many times a day.
-- **Nectar**: A sweet liquid that flowers make. Insects drink it for energy. *e.g.* Pull a red ixora flower from its stalk and taste the tiny sweet drop at the base.
-- **Pollen**: A fine powder made by flowers. A grain of pollen must reach another flower before seeds can grow. *e.g.* Touch the middle of a hibiscus flower and yellow pollen comes off on your finger.
-- **Anther**: The part of a flower that makes pollen. *e.g.* In a hibiscus, the anthers are the small yellow knobs on the long tube in the middle.
-- **Stigma**: The sticky tip in a flower that catches pollen. *e.g.* In a hibiscus, the stigma is the five round red tips at the very end of the tube.
-- **Pollination**: The moving of pollen from an anther to a stigma. After pollination a flower can grow seeds and fruit. *e.g.* A bee carries pollen from one pumpkin flower to another. That is pollination.
-- **Pollinator**: An animal who carries pollen from flower to flower. *e.g.* Bees, flies, butterflies, moths and some beetles are pollinators. So are some birds and bats.
-- **Flower constancy**: The habit of visiting only one kind of flower on one trip. *e.g.* A honeybee working sunflowers flies past the marigolds and goes to the next sunflower.
-- **Buzz pollination**: Shaking pollen out of a flower by buzzing against it. *e.g.* A big black carpenter bee buzzes on a brinjal flower, and pollen showers out.
+- **Worker**: An ant or bee who does the work of the colony, such as finding food, cleaning and feeding the young. She is a daughter of the queen and usually has no young of her own. *e.g.* The ants you see carrying crumbs are all workers, and they are sisters.
+- **Larva (plural: larvae)**: A young insect who has come out of the egg and has not grown up yet. Ant and bee larvae look like small, soft, white grubs, and somebody has to feed them. *e.g.* Worker bees come to each larva in her wax cell many times a day to feed her.
+- **Nectar**: A sweet liquid that flowers make. Insects drink it for energy. *e.g.* Honeybees turn nectar into honey. In a red ixora flower the nectar is a tiny drop at the bottom of the long, thin tube. Look for it, but don't taste it, because flowers by the road or in a park may have been sprayed.
+- **Pollen**: A fine powder made by flowers. Seeds can grow only after a grain of pollen gets to the right part of a flower of the same kind. *e.g.* Touch the long middle part of a hibiscus flower, and yellow pollen comes off on your finger.
+- **Anther**: The part of a flower that makes pollen. *e.g.* In a hibiscus the anthers are the many small yellow knobs along the tube that sticks out in the middle.
+- **Stigma**: The sticky part of a flower that catches pollen. *e.g.* In a hibiscus it is the five small round tips at the very end of the tube, past the yellow knobs.
+- **Pollination**: Pollen getting from an anther to a stigma. After that, the flower can grow seeds and fruit. *e.g.* A bee carries pollen from one pumpkin flower to another. That is pollination.
+- **Pollinator**: An animal who carries pollen from flower to flower. *e.g.* Bees, flies, butterflies, moths and some beetles are pollinators, and so are some birds and bats.
+- **Flower constancy**: The habit of going to only one kind of flower on one trip. *e.g.* A honeybee who started with sunflowers flies past the marigolds and goes to the next sunflower.
+- **Buzz pollination**: Shaking the pollen out of a flower by holding on and buzzing. *e.g.* A big black carpenter bee holds a brinjal flower and buzzes, and pollen falls out on her.
 - **Scavenger**: An animal who eats dead animals, dropped food or waste. *e.g.* Ants who carry away a dead moth are scavengers.
-- **Recycler**: A living being who breaks down dead things and waste, so that the material can be used again. *e.g.* Termites are recyclers. They turn a dead branch back into soil.
-- **Pest**: A name people give to an animal who eats or spoils something people want. *e.g.* A fly is called a pest in a kitchen. The same fly pollinates mango flowers in an orchard.
+- **Recycler**: A living being who breaks dead things and waste into small bits, so that other living beings can use them again. *e.g.* Termites are recyclers. They eat a dead branch, and little by little it becomes part of the soil.
+- **Pest**: A name people give to an animal who eats or spoils something people want. *e.g.* In a kitchen we call a fly a pest. In a mango orchard the same kind of fly is carrying pollen.
 
 ## Explanations
-### What makes an insect an insect · *defined*
-**Definition:** An insect is an animal with six legs, which are three pairs, and one pair of antennae. Many have wings.
+### What makes an insect an insect? · *defined*
+**Definition:** An insect is an animal with a body in three parts, six legs and one pair of antennae. Many insects have wings.
 
-Look closely at an ant on the wall. Count its legs. There are six, in three pairs, and all are joined to the middle part of its body. On its head, it has one pair of antennae. Antennae are two thin feelers that smell and touch the world. Many insects have wings. A fly has one pair, and a grasshopper has two pairs. The front pair of a grasshopper is thin and tough, like a cover for the back pair. Worker ants have no wings. A spider has eight legs and no antennae, so a spider is not an insect. Honeybees, ants, flies and grasshoppers are insects. In this lesson, you will see what some insects do for us, and what they need from us.
-- e.g. An ant with six legs and two thin antennae on a kitchen wall
-- e.g. A housefly with one pair of clear wings
-- e.g. A grasshopper in a field with two pairs of wings, the front pair thin and tough
-### A colony is one large family · *defined*
-**Definition:** A colony is a family of social insects who share one nest. It has one or a few queens who lay eggs, many workers who do the work, and the young.
+Find an ant on a wall and look at her closely, without touching her. Her body has three parts, one behind the other: a head, a middle part and a big back part. Now count her legs. There are six, three on each side, and all six are joined to the middle part. On her head there are two thin feelers that keep moving. They are called antennae, and she smells and touches things with them. A body in three parts, six legs and one pair of antennae is how you know a grown insect.
 
-In a colony of ants or honeybees, the queen is the mother. The workers are her daughters, so they are all sisters. Workers build the nest, clean it, guard it, find food and feed the young. Most workers never lay eggs that grow into new workers. The young begin as eggs and hatch into larvae, who are soft grubs and must be fed. Males are few. A male honeybee is called a drone. Males do no nest work, and they live only to mate with a new queen. A honeybee colony holds tens of thousands of bees. Some ant colonies hold a few dozen ants, and others hold millions. India has several kinds of honeybee. The rock bee builds one huge open comb under a ledge or a water tank. The Indian hive bee nests in hollows and in bee boxes. The tiny stingless bee nests in cracks in walls. Termites also live in colonies, but they are not ants. A termite colony has a king as well as a queen, and termite workers are both female and male.
-- e.g. A line of black ants on a kitchen wall: every ant is a worker, and every worker is a sister.
-- e.g. A rock bee comb under a flyover, covered by a curtain of thousands of bees.
-- e.g. Red weaver ants in a mango tree, living in nests of leaves glued together with silk.
-### How a colony begins, grows and makes new colonies · *defined*
-**Definition:** A colony begins with one mated queen. It grows as she lays eggs and her daughters raise them. A grown colony makes new queens, and they start new colonies.
+So is a spider an insect? Count again. A spider has eight legs, and no antennae at all, so a spider is some other kind of animal. A scorpion has eight legs too.
 
-After the first heavy rain, winged ants pour out of many nests on the same evening. These are young queens and males, and they mate in the air. Each queen then lands, breaks off her own wings and digs a small hole. She seals herself in and lays her first eggs. She does not eat for weeks. She feeds the first larvae from her own body, using up the muscles that once moved her wings. When her first daughters grow up, they open the nest and bring food. After that the queen only lays eggs. Honeybees start a new colony in another way. The old queen flies off with about half the workers, in a crowd called a swarm. The bees who stay behind raise a new queen. A worker honeybee lives about six weeks in summer. A queen honeybee lives a few years, and an ant queen can live far longer. One black garden ant queen kept in a laboratory lived for 28 years. Workers die every day and new ones hatch, so the colony goes on.
-- e.g. Winged ants and winged termites round a tube light on the first wet evening of the monsoon.
-- e.g. A queen ant alone in a sealed hole with a small heap of eggs.
-- e.g. A swarm of honeybees hanging from a branch like a brown bag while scouts look for a new home.
-### What workers bring home, and what they build · *defined*
-**Definition:** Workers collect food for the whole colony, above all for the larvae. They also build a nest that stores the food and protects the young.
+And what about wings? Many insects have them, but you can't use wings to decide. A fly has one pair, a grasshopper has two pairs (the front pair is narrow and tough, and covers the back pair), and the ants you see walking on the wall have none. They are all insects.
 
-A honeybee colony needs two foods from flowers. Nectar is mostly sugar and water, and it gives energy. The bees dry nectar into honey, which keeps for months. Pollen is rich in protein, and it is the food that makes larvae grow. A bee packs pollen into two baskets of stiff hairs on her back legs and carries it home. Honeybees build their comb from wax, which comes out of their own bodies in thin flakes. Each cell has six sides. Some cells hold honey, some hold pollen and some hold one larva each. Ants do not make wax. Most ants dig rooms and tunnels in soil or wood. They carry seeds, dead insects and sweet crumbs home, and they feed the larvae in a nursery room. Weaver ants build in trees. A row of workers pulls two leaves together. Other workers hold larvae in their jaws, and the larvae give out silk that glues the leaves. Many ants also guard small plant-sucking insects and drink the sweet drops they give off.
+Young insects can look quite different. A maggot is a young fly, and she has no legs at all. A caterpillar is a young butterfly or moth, and has six real legs in front and some soft, stumpy ones behind, which are not counted. There are also tiny animals in the soil called springtails, who have six legs and antennae, and most scientists today put them in a group of their own, next to the insects.
+- e.g. An ant on a kitchen wall, with six legs and two antennae
+- e.g. A housefly, with one pair of clear wings
+- e.g. A grasshopper in a field, with two pairs of wings
+### A colony is one big family · *defined*
+**Definition:** A colony is one family of insects sharing one nest. A queen lays the eggs, her daughters do the work, and the young are fed by their big sisters.
+
+Think of everybody in your home, and now think of a home where almost everybody is a sister. That's what an ant nest or a honeybee nest is like. The whole family is called a colony, and insects who live like this are called social insects. The mother is the queen, and she lays the eggs. Almost all the others are her daughters. They are called workers, because they do all the work: they build the nest, clean and guard it, go out to find food, and feed the young. Usually they have no young of their own.
+
+What do the young look like? A tiny white egg opens and out comes a larva, a soft white grub with no legs and no wings. She can't find food, so her big sisters feed her until she grows up. (One is a larva, two or more are larvae.)
+
+Are there no boys at all? There are a few males. A male honeybee is called a drone. He does no work in the nest, and what he does is mate with a new queen, which means that he gives her what she needs so that her eggs can grow into daughters.
+
+And does the queen give orders, like a queen in a story? No, nobody does. Each worker smells, touches and looks at what is around her, and does what needs doing. The queen's work is to lay eggs.
+
+How many are there in one colony? A honeybee colony has tens of thousands of bees. Some ant colonies have a few dozen ants, and others have millions. The big, dark, half-round combs you see hanging under a flyover or a water tank belong to rock bees, who cover the comb with their own bodies. Look at them only from far away and never throw anything at them, because hundreds of them may come out to sting and protect their family.
+
+India has other honeybees too. The Indian hive bee nests inside hollow trees and in the wooden boxes that beekeepers put out, and the dwarf honeybee hangs one small comb on a thin branch. Stingless bees are tiny, and live in cracks in walls.
+- e.g. The line of ants on your kitchen wall: every one of them is a worker, and they are all sisters.
+- e.g. A rock bee comb under a flyover, covered with thousands of bees.
+- e.g. Red weaver ants in a mango tree, living in nests made of leaves.
+### How does an ant colony begin? · *defined*
+**Definition:** Most ant colonies begin with one young queen. She lays her first eggs alone in a small closed hole, and her first daughters become the first workers.
+
+On the evening after the first heavy rain, you may see hundreds of winged ants flying around the tube light. But ants don't have wings, right? These ones do. They are young queens and males, and they have come out of many nests on the same evening to mate. The males die soon after that. Each young queen comes down to the ground to start a family of her own.
+
+She won't need to fly again, so she breaks off her own wings. Then she digs a small hole, goes in, closes it behind her, and lays her first few eggs. In most of the ants around our homes she is all alone in there.
+
+So what do the larvae eat when they hatch? There are no workers yet, nobody can go out for food, and the queen herself eats nothing for weeks. But she still has the big muscles that used to move her wings. Her body breaks those muscles down, and she feeds the larvae with that.
+
+These first larvae grow up into small workers. They open the hole, go out and bring back food for their mother and for the next larvae. From now on the queen only lays eggs, and as more and more daughters grow up, they dig more rooms, so the nest gets bigger. After some years there are enough of them to raise new young queens and males with wings, who fly out after the rain and begin again.
+
+Not every ant does it like this. In some kinds two or more queens start a nest together, and in some others a queen walks away with a group of workers.
+- e.g. Winged ants and winged termites around a tube light on the first wet evening of the monsoon.
+- e.g. A queen ant alone in her closed hole, with a small heap of eggs.
+- e.g. The small heap of fresh soil you see around an ant hole, where workers are digging more rooms.
+### How does a bee colony make a new one, and why does it last for years? · *defined*
+**Definition:** The old queen flies off with about half the workers, and the others raise a new queen. Workers live only for weeks, but new ones keep taking their place.
+
+Honeybees do it in another way. A honeybee queen can't start a nest alone, so when the nest gets too crowded, the family splits. The old queen flies out with about half of the workers, sometimes more. This flying crowd is called a swarm. They hang together on a branch while some of them look for a new home, and then they all go there and build new wax comb.
+
+What about the bees who stayed behind? They have the old nest and the food, but no queen. So they pick a few young larvae, daughters of the old queen, and feed them on a special food for longer than the others. That makes these larvae grow into queens. One of them becomes the new mother of the nest, and now there are two colonies.
+
+A worker bee lives only about six weeks in summer. But the colony in that tree may have been there for five years. How can that be? Because the queen lays eggs every day when there are flowers, so new workers are always growing up. While the old ones die, the young ones take over their work. None of the workers from last year are there, and the family still is.
+
+The queen dies too, of course. A honeybee queen lives for two or three years, sometimes longer, and then the workers raise a new one. Ant queens can live much longer than that. A black garden ant queen kept by a scientist lived for 28 years.
+- e.g. A swarm of honeybees hanging from a branch like a brown bag, while some of them look for a new home.
+- e.g. A beekeeper in Kerala catching a swarm in an empty wooden box, so that they start living there.
+### What do workers bring home, and what do they build? · *defined*
+**Definition:** Workers bring food for the whole colony, and most of all for the larvae. They also build the nest where the food is stored and the young are kept.
+
+A honeybee colony needs two kinds of food, and both of them come from flowers. Nectar is mostly sugar and water, and it gives the bees energy. Pollen has a lot of protein in it, the same thing that dal and eggs give you for growing, so the larvae need it to grow.
+
+How does she carry them without a bag? She drinks the nectar into a special stomach that is only for carrying. The pollen she packs into two baskets, one on each back leg, where stiff hairs hold it in a lump. At home the bees spread the nectar out and fan it with their wings until most of the water has dried off. What is left is honey, and it keeps for months, so they can eat it when there are no flowers.
+
+The comb is made of wax, and the wax comes out of the bees' own bodies in thin flakes. They chew it and build small rooms with six sides, called cells. (Your body is made of cells too, but that is a different thing with the same name.) Some of these rooms hold honey, some hold pollen, and some hold one larva each.
+
+Ants don't make wax. Most of them dig rooms and tunnels in soil or wood, bring in seeds, dead insects and sweet crumbs, and keep the larvae together in a room of their own.
+
+Weaver ants live in trees and make a nest out of leaves. A row of workers holds two leaves and pulls them close together. Then other workers come, each holding a larva in her jaws. The larva gives out silk, a sticky thread, and the workers move her from one leaf to the other until the leaves are glued. Weaver ants bite hard, so look at their nests without touching the tree.
 - e.g. A honeybee flying home with a yellow lump of pollen on each back leg.
-- e.g. A wax comb with capped honey at the top and larvae in the middle.
-- e.g. A ball of mango leaves in a tree, stitched with white silk, with red ants running over it.
-### Pollination: what a flower needs before a fruit can grow · *defined*
-**Definition:** Pollination is the moving of pollen from an anther to a stigma. After pollination, a flower can grow seeds, and a fruit grows around the seeds.
+- e.g. A piece of comb with honey in the upper cells and larvae in the middle.
+- e.g. A ball of green mango leaves with red ants running over it.
+### Are termites white ants? · *defined*
+**Definition:** Termites live in colonies as ants do, but they are not ants. Their close relatives are the cockroaches.
 
-A flower is the part of a plant that makes seeds. The anthers make pollen, which is a fine powder of tiny grains. The stigma is a sticky tip that catches pollen. When a grain of the right pollen lands on a stigma, it grows a thin tube down into the flower. The tube reaches a tiny egg cell, and a seed begins. A plant cannot walk, so something must carry the pollen. Most plants do better with pollen from another plant of the same kind, and many must have it. A pumpkin vine has two sorts of flower. One sort has only anthers, and the other has only a stigma with a tiny pumpkin below it. Unless pollen travels between them, the tiny pumpkin turns yellow and drops off. Grasses such as rice, wheat and maize let the wind carry their pollen. Nearly nine out of every ten kinds of flowering plant use animals, and most of those animals are insects.
-- e.g. A pumpkin flower with a small green ball under it, waiting for pollen from another pumpkin flower.
-- e.g. Yellow dust on a bee who has just left a sunflower.
-- e.g. A maize plant shaking pollen from the top of the stem into the wind, with no insect needed.
-### Why insects make good pollen carriers · *defined*
-**Definition:** Insects visit flowers to feed. Their hairy bodies pick up pollen at one flower and leave some of it at the next.
+Many people call termites white ants (deemak, in Hindi). They are small, they live in big families with a queen, and they build nests in the soil. So why aren't they ants?
 
-A flower offers food. Nectar is a sweet drink, and pollen is a rich meal. A flower also shows where the food is. Bright petals, strong scents and lines on the petals all point to the nectar. Bees see ultraviolet light, which human eyes cannot see, and many flowers carry ultraviolet marks. To reach the nectar, the insect must push past the anthers and the stigma. A bee is covered in hairs, and under a microscope each hair is branched like a tiny feather. Pollen grains catch among the branches. A flying bee also picks up a small electric charge, and pollen can jump a short gap onto her body. She combs most of the pollen into the baskets on her legs. The grains that pollinate are mostly the ones left on parts she cannot reach well. One more habit helps the flower. On one trip, a bee usually keeps to one kind of flower. This is called flower constancy. So pumpkin pollen goes to a pumpkin flower, and not to a marigold.
-- e.g. A bee crawling deep into a pumpkin flower and coming out yellow all over.
-- e.g. Dark lines on a petal that lead towards the middle of the flower.
-- e.g. A honeybee who visits twenty sunflowers in a row and ignores every other flower.
-### Many pollinators, each suited to some flowers · *defined*
-**Definition:** A pollinator is any animal who carries pollen between flowers. Honeybees are only one kind among many thousands.
+Look at the shape first. An ant has a very thin waist and antennae that bend like an elbow. A termite's body is almost the same width all the way down, and the antennae are straight, like a string of tiny beads. When scientists compared their bodies and their genes, they found that termites are close relatives of cockroaches. Ants are relatives of wasps and bees.
 
-There are about 20,000 kinds of bee in the world, and most of them do not live in colonies. Each mother builds a small nest alone. Some flowers hold their pollen inside closed tubes with a small hole at the tip. Brinjal and tomato flowers are like this. A honeybee cannot get that pollen out. A carpenter bee can. She grips the flower and buzzes her flight muscles a few hundred times each second, and the pollen showers out. This is buzz pollination. Flies are pollinators too. Mango flowers are small and open, with nectar that a short mouth can reach. In many orchards most of the visitors are flies. Cocoa flowers are pollinated by midges, which are tiny flies, so chocolate depends on them. Hawkmoths pollinate pale, scented flowers that open at night. Butterflies, beetles and wasps carry pollen as well. Every kind of fig tree is pollinated by one special kind of tiny fig wasp. Some birds and bats are pollinators, though they are not insects.
-- e.g. A large shiny black carpenter bee buzzing loudly on a brinjal flower.
-- e.g. Green flies and striped hoverflies on a bunch of mango flowers.
-- e.g. A hawkmoth hovering at a jasmine flower after dark with her long tongue unrolled.
-### How much of our food needs insect pollinators · *defined*
-**Definition:** About three out of every four main kinds of food crop give more or better food when animals pollinate them. Most of those animals are insects.
+The family is different too. In an ant colony the males die after mating. In a termite colony the father stays, so there is a king living with the queen for years. And the workers are not all sisters, they are brothers and sisters.
 
-In 2007 a team of scientists checked the world's main food crops. Of 115 crops, 87 gained from animal pollinators. That is about three out of every four. Mango, pumpkin, cucumber, apple, mustard, coriander, cardamom, coffee and almonds are all on that list. Some of these crops give almost nothing without pollinators. Others give a smaller or poorer harvest. The same study found something that surprises many people. By weight, only about one third of the world's food comes from those crops. The reason is that people eat huge amounts of rice, wheat and maize, and these are pollinated by the wind. Bananas grow their fruit with no pollination at all, and potatoes grow from pieces of potato. So people would not starve without pollinators. But most fruits, many vegetables, nuts, oil seeds and spices would become rare and costly. Those foods hold many of the vitamins that our bodies need.
-- e.g. Cardamom from the hills of Kerala, which sets very few pods without bees.
-- e.g. Apple growers in Himachal Pradesh, who rent bee boxes when their trees flower.
-- e.g. A plate of plain rice, which needed wind and no insect.
-### Insects as recyclers · *defined*
-**Definition:** A recycler breaks down dead things and waste, so that the material can be used again. Many insects are recyclers.
+We notice termites when they eat a door frame or a cupboard, because that is wood and they can't know that it's ours. In a forest the same work clears away dead trees.
+- e.g. Mud tubes going up a wall: termites build them to walk inside, because their soft bodies dry out easily.
+- e.g. A tall mud mound in a field, with a termite colony inside and below it.
+### What does a flower need before seeds can grow? · *defined*
+**Definition:** Pollen has to get from an anther to a stigma. This is called pollination. After that, seeds can grow, and a fruit grows around the seeds.
 
-Every day, leaves fall, animals leave dung, and animals die. Insects are often the first to arrive. Ants are scavengers, which means they eat dead animals and dropped food. Workers cut up a dead moth, carry the pieces home and feed them to the larvae. Flies lay eggs on dead animals and rotting food. The eggs hatch into larvae called maggots, and the maggots eat the soft parts within days. Dung beetles bury dung in the ground, where it feeds the soil. Termites eat dead wood and dry leaves, with the help of microbes and fungi. Most kinds of cockroach live in forests and eat rotting leaves. These insects cut dead things into small pieces, bury them and spread them. Fungi and bacteria then finish the work, and plants take up what is left. Insects do a great deal of this work in cities too. Scientists in New York studied ants and other small animals on a few streets. In a year these animals ate dropped food equal to 60,000 hot dogs.
-- e.g. Ants taking a dead cockroach apart on a kitchen floor.
-- e.g. A fallen coconut frond with termites and soil under it.
+Why does a plant make flowers at all? For seeds. New plants grow from seeds, and the seeds are made inside the flowers. Most flowers have two kinds of parts for this. The anthers are small knobs that make pollen, a fine powder that is often yellow. The stigma is the tip in the middle, and it is sticky, so that pollen stays on it. You can find both in a hibiscus flower. The small yellow knobs along the long tube are the anthers, and the five round tips at the very end are the stigma.
+
+Now a grain of pollen lands on the stigma. What happens next is too small for us to see without a microscope. The grain grows a very thin tube, down through the middle of the flower, until the tube reaches an egg cell at the bottom. An egg cell is a tiny living part that can become a new plant, but only when something from the pollen joins it. That comes down through the tube, and then a seed begins.
+
+The seeds grow, and the part of the flower around them swells up and becomes the fruit. That is why you find seeds inside a tomato or a guava. And it's why there is no fruit if no pollen came.
+
+So pollen has to get from an anther to a stigma, and this is called pollination. There's one more thing. Only pollen of the same kind works. Mango pollen on a pumpkin flower doesn't make a mango or a pumpkin.
+- e.g. Yellow dust on a bee who has just come out of a sunflower.
+- e.g. A tiny green brinjal growing at the place where a purple flower was last week.
+### How did the bee's visit make a pumpkin? · *defined*
+**Definition:** A pumpkin vine has pollen flowers and fruit flowers. Pollen from the first must reach the stigma of the second, and a bee carries it while she looks for food.
+
+Let's go back to the pumpkin vine. If you look at the flowers closely, you will find that there are two sorts. Some have only anthers, full of pollen. The others have only a stigma, and below the petals there is a small green ball, which is a pumpkin that hasn't grown yet. So the pollen is in one flower, and it is needed in another.
+
+Pumpkin pollen is heavy and sticky, so wind can't carry it. The vine can't walk. Who can go from one flower to the other? An insect, and here is how it works. A bee comes to a pollen flower to eat. She pushes in, and the pollen sticks all over her hairs. Then she flies to more pumpkin flowers, because there was food in this one. When she pushes into a fruit flower, some of that pollen rubs off on the stigma.
+
+Now the seeds begin, and the small green ball grows into a pumpkin around them. Did the bee do it on purpose? No. She came for food for herself and her family, and she doesn't know about the pumpkin.
+
+If nobody brings pollen, no seeds begin. The little ball stays small, turns yellow after a few days and falls off. People who grow pumpkins on a terrace where few bees come know this. They pick a pollen flower in the morning and rub it on the stigma of a fruit flower, and that works too.
+- e.g. A pumpkin flower with a small green ball under the petals: a fruit flower.
+- e.g. A pumpkin flower on a thin, straight stalk with no ball under it: a pollen flower.
+### Why do insects come to flowers? · *defined*
+**Definition:** Flowers make food, and colours, smells and lines show where it is. The food is placed so that the visitor rubs against the anthers and the stigma.
+
+Would you go into a flower if there was nothing in it for you? A bee wouldn't either. Flowers make a sweet drink called nectar, and insects come to drink it. Many of them also eat the pollen. A plant makes much more pollen than the seeds need, so there's enough left.
+
+But how does a bee flying past know that there is food here? Big bright petals can be seen from far away against the green leaves. Many flowers have a smell, and an insect smells it with her antennae. On some petals there are lines or spots that lead to the middle, where the nectar is. And bees can see a kind of light that we can't see, called ultraviolet. In that light, many flowers that look plain yellow to us have a dark middle.
+
+Now think about where the nectar is. In many flowers it is right at the bottom. To get there, the bee has to push past the anthers and the stigma, and she rubs against both of them on her way. If the nectar were on the outside of the petals, she could drink and go without touching any pollen.
+
+Not every flower does what it seems to promise. Some orchids have no nectar at all. They look or smell like something an insect wants, so insects still come, get pollen stuck on them, and go away hungry.
+- e.g. Dark lines on a petal that go towards the middle of the flower.
+- e.g. Raat ki rani, whose small pale flowers smell strongly at night, when moths are flying.
+### Why does a bee carry so much pollen? · *defined*
+**Definition:** A bee's body is covered with hairs, and each hair has tiny branches. Pollen gets caught between them, and a little comes off at each flower.
+
+Have you ever dropped flour on a woollen sweater, and then on a steel plate? You can wipe the plate clean in one go, but in the sweater the flour goes in between the threads, and it keeps coming out for a long time. A bee's body is like the sweater. She is covered with hairs, even on her legs.
+
+If you look at one of those hairs through a microscope, it has small branches, like a feather. Pollen grains are tiny, and they get caught between the branches and between the hairs. An insect with a smooth, shiny back has nowhere to hold them, so most of the grains fall off.
+
+But pollen is food for a bee. Won't she take all of it home? She does comb most of it off with her legs and packs it into the baskets on her back legs. That pollen goes to the larvae. There are some places she can't reach well, like the middle of her back, and the grains there stay on her. Those are the grains that rub off on the stigma of the next flower, and the next.
+
+Pollen can even jump onto her. When you rub a plastic comb on dry hair, it gets a small electric charge and pulls tiny bits of paper to it. A bee gets a small charge too, just by flying. So when she comes very close to a flower, some pollen jumps across the gap before she touches anything.
+- e.g. A bee coming out of a pumpkin flower, yellow all over.
+- e.g. A shiny beetle walking on the same flower, with only a few grains on the back.
+### Why does a bee keep to one kind of flower? · *defined*
+**Definition:** On one trip a bee usually goes to only one kind of flower. So the pollen she carries gets to flowers where it can work.
+
+Watch a honeybee in a garden with many flowers. She goes from one sunflower to another sunflower, and flies straight past the marigolds. On her next trip she may choose something else, but on one trip she usually keeps to one kind. This habit is called flower constancy.
+
+What does she get from it? One reason may be that every kind of flower opens in its own way, and she has to learn where to push and where the nectar is. If she keeps to one kind, she doesn't have to learn again at every flower. Scientists are still working out how much this matters.
+
+For the plant it makes a big difference. Sunflower pollen works only on a sunflower. If the bee went to a marigold next, the grains that rub off there would be wasted, and she would bring marigold pollen to the sunflower after that, which is no use there either.
+- e.g. A honeybee who goes to twenty sunflowers in a row and passes every other flower.
+- e.g. A honeybee's leg baskets, which are usually filled with pollen of one colour.
+### Is it only honeybees? · *defined*
+**Definition:** Honeybees are one kind of pollinator among many thousands. Flies, moths, butterflies, beetles and other bees carry pollen too.
+
+When we hear 'pollen' we think of honeybees. But any animal who goes from flower to flower can carry pollen. There are about 20,000 kinds of bee in the world, and most of them don't live in colonies. In those kinds each mother makes a small nest by herself, in the ground or in a hollow stem.
+
+And there are many who aren't bees. Most of the visitors on mango flowers, in many orchards, are flies. Mango flowers are tiny and open, so a fly can reach the nectar with her short mouth, and pollen sticks to the stiff hairs on her body. Chocolate is made from the seeds of the cocoa tree, and cocoa flowers get their pollen from midges, flies so small that you would hardly notice one.
+
+What happens with flowers that open at night, when the bees are asleep? Many of these are pale and have a strong smell, so that they can be found in the dark. Hawkmoths come to them, and they have a long tongue that they unroll to reach the bottom of a deep flower. In the day butterflies do the same with narrow flowers like ixora. Beetles and wasps carry pollen too.
+
+So the shape of a flower, the smell and the time of opening decide who can get the food, and that decides who carries the pollen.
+
+Fig trees have tiny flowers hidden inside the fig, and most kinds of fig have their own kind of tiny wasp who goes in and brings pollen. Some birds and bats are pollinators as well. Sunbirds drink from red flowers in the day, and fruit bats visit the big flowers of the silk cotton tree and the baobab at night.
+- e.g. Shiny green flies and striped hoverflies on a bunch of mango flowers.
+- e.g. A hawkmoth flying on the spot in front of a jasmine flower after dark.
+- e.g. A butterfly with her long tongue inside a red ixora flower.
+### How does a carpenter bee shake pollen out? · *defined*
+**Definition:** Some flowers keep pollen inside closed tubes. A carpenter bee holds the flower and buzzes, and the shaking throws the pollen out. This is buzz pollination.
+
+If you look into a brinjal flower you see a yellow cone in the middle, and no loose powder. That's because the pollen is inside. Each anther is a closed tube with a small hole at the tip, a bit like a salt shaker. A tomato flower is like this too. A honeybee can walk all over it and get very little.
+
+Now a carpenter bee comes, the big, shiny black one who frightens people because she is so loud. She holds the yellow cone tightly and uses the muscles that she flies with, but without flapping her wings. So her whole body shakes, a few hundred times in one second, and the flower shakes with her. The pollen comes flying out of the holes and falls on her belly.
+
+You can hear it happen, because the buzz suddenly becomes higher when she is on the flower. This way of getting pollen is called buzz pollination. Honeybees don't do it, but carpenter bees, bumblebees and many small wild bees do.
+- e.g. A big black carpenter bee buzzing loudly on a brinjal flower.
+- e.g. Tomato growers in some countries who keep boxes of bumblebees in their glasshouses.
+### Which foods do insects help, and which grow without them? · *defined*
+**Definition:** Insects help mango, pumpkin, mustard, cardamom and many other crops. Rice, wheat, bananas and potatoes grow without them.
+
+Look at what you ate today. Which part of it had help from an insect? Pumpkin, cucumber and cardamom grow almost nothing if no insect comes. Mango trees give very little fruit without them. Apple, mustard, coriander and coffee give more, and often better, when insects visit, though some seeds can form without them.
+
+Now rice and wheat. They have flowers too, though you may never have noticed them, because they are tiny and green, with no bright petals, no smell and no nectar. They don't need to call anybody. In rice and wheat the anthers are so close to the stigma that the pollen mostly falls on it inside the same flower. Maize is different. Its pollen blows in the wind, from the top of the stem to the threads on the cob. So rice, wheat and maize all manage without insects.
+
+And bananas? The bananas we buy grow without any pollination, and that's why you don't find hard seeds in them. Potatoes are not fruits at all. A farmer puts a piece of potato in the soil and a new plant grows from it. Sugarcane grows from a piece of the stem in the same way.
+- e.g. Cardamom from the hills of Kerala: if no bees come, there are hardly any pods.
+- e.g. Apple growers in Himachal Pradesh, who rent boxes of bees when their trees are in flower.
+- e.g. A plate of plain rice, which needed no insect.
+### How much of our food is that? · *defined*
+**Definition:** About three out of four of the main kinds of crop give more when animals carry pollen. But by weight, only about a third of the world's food comes from those crops.
+
+In 2007 a team of scientists made a list of the world's 115 most important food crops and checked each one. 87 of them gave more, or better, food when animals carried their pollen. That's about three out of every four kinds.
+
+Does that mean that three quarters of our food would be gone without insects? No, and the same scientists explained why. They also looked at how heavy the harvests are. People eat so much rice, wheat and maize that these few kinds together weigh more than all the fruit, nuts and spices. So by weight, only about one third of the food in the world comes from the crops on that list of 87. Both numbers are right. One counts the kinds of food, and the other weighs the food.
+
+Even those 87 would not all disappear, since many of them would just give less. People would not starve. But most fruits, many vegetables, nuts, spices and oil seeds like mustard would become rare and costly, and these give us many of the vitamins we need.
+- e.g. A kitchen shelf with one big sack of rice and ten small jars of spices: many kinds, little weight.
+### What do insects do with dead things and waste? · *defined*
+**Definition:** Insects eat and bury dead animals, dung, dead wood and leaves. This breaks them into small bits, so that plants can use them again. It is called recycling.
+
+Leaves fall every day, cows leave dung on the road, and animals die. So why isn't the ground covered with all this? Because somebody eats it, and insects are often the first to come. An animal who eats dead animals, dropped food or waste is called a scavenger.
+
+Ants do it in your own home. A moth dies under the tube light, and by morning she's gone. The ants have cut her up, carried her to the nest and fed her to their larvae. Flies lay their eggs on dead animals and rotting food. The eggs open, and out come maggots, who are young flies. They eat the soft parts, and a dead fish can be down to bones in a few days.
+
+Dung beetles roll or push dung into the ground, where they and their young eat it, and the soil gets what is left. Termites eat dead wood and dry leaves. Wood is very hard to digest, so they do it with the help of microbes, living beings too small to see, who live in their bodies. And most kinds of cockroach never come near a house, they live in forests and eat rotting leaves.
+
+Where does it all go in the end? The insects have cut the dead things into small bits, and mixed them into the soil with their droppings. Fungi and bacteria break these down further, until the parts are so small that they mix with the water in the soil, and the roots of plants take them in. So what was a moth or a leaf becomes part of a new plant. Using the same material again like this is called recycling, and these insects are recyclers.
+
+It happens in big cities too. Scientists put out weighed food on some streets in New York and saw how much was eaten by ants and other small animals. They worked out that on those few streets alone, in one year, these animals could eat as much dropped food as 60,000 hot dogs.
+- e.g. Ants taking a dead cockroach apart on the floor.
+- e.g. A fallen coconut leaf with termites and crumbly soil under it.
 - e.g. A dung beetle rolling a ball of cow dung along a path.
-### One insect can do two jobs · *defined*
-**Definition:** Many insects have a young stage and an adult stage that eat different foods. So the same insect can be a recycler when young and a pollinator when grown.
+### How do so many ants find one crumb? · *defined*
+**Definition:** The first ant goes home and leaves a line of smell on the ground. Other ants follow the line, and each of them makes the smell stronger.
 
-A green blowfly lays her eggs on a dead fish or a dead rat. Her maggots eat it and grow fast. In warm weather they turn into flies in about two weeks. The adult fly feeds in a different way. She drinks sweet liquids, and flower nectar is one of them. Her body is covered in bristles, and pollen sticks to them. In a mango orchard she is one of the main pollinators. Hoverflies are striped like bees. The larvae of many hoverflies live in dirty water and rotting plants and feed there. The adults hover at flowers and carry pollen. The same is true of many beetles. A heap of rotting kitchen waste and a tree full of flowers can both belong to one insect's life. People call the fly a pest in the kitchen, because she can carry germs to food. In the orchard she is doing work that the tree needs.
-- e.g. A shiny green fly with yellow pollen on her bristles, walking over mango flowers.
-- e.g. White maggots clearing a dead fish on a rubbish heap in two or three days.
-- e.g. A striped hoverfly hanging in the air in front of a coriander flower.
-### What harms insect workers, and what helps them · *defined*
-**Definition:** Insects are harmed by poison sprays, by the loss of flowers and nesting places, and by bright lights at night. They are helped by flowers, by unsprayed places and by darkness.
+You drop a bit of ladoo on the floor and nothing happens for a while. Then one ant walks by, touches it and goes away. A little later there is a whole line of ants. Did she call them? Ants have no voice that could reach so far.
 
-A pesticide is a poison used to kill insects who eat crops. Most pesticides also kill bees, flies and ants, and the insects who hunt the crop-eaters. Some pesticides do not kill a bee at once. They harm her memory, so that she cannot find her way home. A colony needs flowers in every month of the year. When a field grows only one crop, there are flowers for two weeks and then none. Street lights pull moths away from the flowers they would pollinate at night. In 63 nature reserves in Germany, scientists weighed the flying insects they caught each year. After 27 years the weight had fallen by about three quarters. There are few such counts from India, so nobody knows the full picture here. Some farmers use insects in place of poison. Fruit growers in China have put weaver ant nests in their orange trees for about 1,700 years. The ants hunt the insects who eat the fruit. A family can help by growing flowering plants, and by never spraying a plant that is in flower. Trees help too, because they are homes. A mango tree gives shade and shelter. Weaver ants stitch their nests in its leaves, and a crow or a myna can build a nest in its branches. A squirrel runs along them. Cutting down a tree takes away all these homes at once.
-- e.g. A tulsi or curry leaf plant left to flower on a balcony, with small bees on it.
-- e.g. A farmer who sprays in the evening, after the bees have gone home, and never on open flowers.
-- e.g. A weaver ant nest left in a mango tree, because the ants hunt fruit-eating insects.
-### Pests: when insects and animals eat the crop · *defined*
-**Definition:** A pest eats or spoils a crop. A farmer can guard a crop in ways that do not poison the pollinators.
+Here is what she did. On her way home she touched the floor with the back end of her body again and again, and left tiny drops that smell. We can't smell them, but ants can, with their antennae. Her sisters come out and follow the smell to the food. This is called a scent trail.
 
-Insects such as caterpillars and aphids eat leaves and suck sap. Bigger animals also eat crops. In north India, the neel gai, a large blue-grey antelope, walks into wheat and mustard fields at night. Monkeys raid fruit and maize. A farmer who loses her crop loses her year's food and money, so she must keep watch. Some ways are safe for bees. She can pick caterpillars off by hand. She can spray neem, a mix made from crushed neem seeds, on leaves in the evening, when the bees have gone home. She can hang yellow sticky cards to catch small flying insects. She can leave weaver ants in the trees, because they hunt fruit-eating insects. For neel gai and monkeys, a fence, a net or a night watch works better than any spray, since they are not insects. Spraying neem on open flowers can still harm bees, so spray only the leaves.
-- e.g. A farmer picking caterpillars off cabbage leaves by hand, then spraying neem on the leaves in the evening
-- e.g. A family taking turns to watch a wheat field at night, because neel gai come in the dark
-- e.g. A yellow sticky card hung among brinjal plants to catch whiteflies
+Each ant who finds food there also leaves drops on her way home. So the trail gets stronger, and more ants come. That's why the crumbs go slowly at first, when one or two ants know about them, and much faster later. When the food is finished nobody adds new drops, the smell fades in a while, and the line disappears.
+
+Not all ants do this. Some kinds look for food alone, and in some others one ant leads a sister to the food by letting her walk right behind and touch her.
+- e.g. A line of ants that keeps to the same path even when there is space all around.
+- e.g. Ants who get mixed up for a moment when you wipe a wet cloth across their path.
+### Can one insect do both jobs? · *defined*
+**Definition:** Many insects eat one thing when they are young and another when they have grown up. So the same fly can be a recycler first and a pollinator later.
+
+A green blowfly lays her eggs on a dead fish. Her maggots hatch there, and they eat the fish and grow fast. Then each maggot crawls into the soil and becomes a pupa. That is a hard brown case, and inside it the body of the maggot changes into the body of a fly. In warm weather all this takes about two weeks.
+
+The fly who comes out doesn't live like the maggot. She drinks sweet liquids, and flower nectar is one of them. She has stiff hairs on her body, and pollen sticks to them. In a mango orchard she and her relatives carry a lot of the pollen.
+
+So the same insect cleared away a dead fish when she was young, and helps mangoes to grow now that she is an adult. Many hoverflies do this too. They are flies with stripes, and people often think that they are bees. Some kinds grow up in dirty water, eating bits of rotting plants, and then go to flowers.
+
+Then why do we call her a pest? Because in a kitchen she may walk over waste and then over our food, and bring germs that make us ill. That is true, so keep food covered. In the orchard, the same fly is doing something the tree needs.
+- e.g. A shiny green fly with yellow pollen on her hairs, walking on mango flowers.
+- e.g. White maggots on a dead fish, which is almost gone after a few days.
+- e.g. A striped hoverfly staying in one place in the air in front of a coriander flower.
+### What harms these insects, and how can we help? · *defined*
+**Definition:** Insect poison kills pollinators and recyclers too. Losing flowers and homes also harms them. We can stop spraying flowers, and grow plants that flower.
+
+Some insects eat the plants that farmers grow, so farmers spray poison on them. A poison used for this is called a pesticide. But a spray kills more insects than the farmer wants to kill. The one who is eating the leaf dies, and so does the bee who came to the flower, and so do the insects who would have hunted the leaf-eater. Some of these poisons don't kill a bee at once. They harm her memory, and then she can't find her way home.
+
+It's worst when a plant is in flower, because that is exactly when the pollinators come to it. So the one rule to remember is never to spray a plant that is in flower. (And pesticide is poison for us as well. Children should never touch a spray can or a sprayed plant. That's work for a grown-up, with gloves and a covered nose and mouth.)
+
+Poison isn't the only trouble. Insects also need food and a place to live, and when a field of wild flowers or an old tree is cleared for a building, both are gone.
+
+What can your family do? Grow something that flowers. You don't need a garden for it. A pot of tulsi, curry leaf or coriander on a window or a balcony will do, if you let some of it flower and don't cut it all. Don't spray the plants in pots. Leave a few dry leaves in a corner of the soil for the recyclers, and watch the bees from a little distance without waving at them.
+- e.g. Tulsi in a pot on a balcony, left to flower, with small bees on it.
+- e.g. A farmer who sprays only in the evening, when the bees have gone home, and never on open flowers.
+### Flowers all year, dark nights and old trees · *defined*
+**Definition:** A bee colony needs flowers in every month. Moths need dark nights, and many animals need trees to live in.
+
+Imagine that there was food in all the shops for two weeks, and then nothing for the rest of the year. That is how it is for bees near a huge field with only one crop. Everything flowers at the same time and then it's over. A colony has to eat in every month, so the bees need different plants near them that flower one after the other.
+
+Moths have another trouble. They fly at night, and a bright street light pulls them in. They go round and round the lamp until they are tired, and all that time they are not at the flowers. Switching off the outside light when nobody needs it helps them.
+
+And then there are trees. Think of one mango tree. Weaver ants stitch her leaves into nests, a crow or a myna builds a nest in the branches, and a squirrel runs along them and sleeps in a hole in the trunk. For them the tree is a home, where they are safe and out of the sun. If the tree is cut down, they all lose their homes on the same day. Bees and flies lose thousands of flowers as well.
+- e.g. A street with neem, drumstick and tamarind trees, which flower in different months.
+- e.g. An old mango tree with a weaver ant nest and a crow's nest.
+### Are there fewer insects than before? · *defined*
+**Definition:** In some places, yes. In nature reserves in Germany the weight of flying insects fell by about three quarters in 27 years. For India there are very few counts.
+
+Some grandparents say that there were many more butterflies and fireflies when they were small. Are they right? To know it for sure, somebody has to count insects in the same place, in the same way, for many years.
+
+In Germany a group of people did that, and most of them were not paid scientists, they did it because they love insects. They put up the same kind of net tent, which catches flying insects, in 63 nature reserves. Then they weighed all the insects that each tent caught. After 27 years the weight had fallen by about three quarters. So where there were four grams before, there was about one gram now.
+
+Does that mean it's the same everywhere? We don't know. Some other counts show smaller falls, and a few show none. From India there are very few long counts, so nobody can say how it is here. Your notes about which insects come to one plant, kept for some years, would be a real beginning.
+- e.g. A notebook with a count of butterflies on one lantana bush, done in the same week every year.
+### What can a farmer do about animals who eat the crop? · *defined*
+**Definition:** A farmer can guard a crop in ways that don't poison the pollinators, such as picking off caterpillars, using a net or a fence, or letting weaver ants hunt.
+
+It's easy to say 'don't spray'. But caterpillars eat the cabbage leaves, and tiny insects called aphids suck the juice from the stems. A farmer who loses the crop loses the money and food for the whole year. So what can they do?
+
+They can pick the caterpillars off by hand, which harms no bee at all. They can hang up yellow sticky cards, because many small flying insects go to yellow and get stuck there. Some farmers spray neem, made from crushed neem seeds, which stops many insects from eating the leaves. But neem can harm bees too, so it should go only on the leaves, never on open flowers, and only in the evening when the bees have gone home.
+
+Insects can also be the guards. Fruit growers in China have been putting weaver ant nests in their orange trees for about 1,700 years, because the ants hunt the insects who eat the fruit. Farmers in several countries of Asia do it today.
+
+Some of the crop-eaters are big. In north India the neel gai, a large antelope, walks into wheat and mustard fields at night, and monkeys take fruit and maize. They are not insects, so no insect spray will stop them. For them a fence, a net, or a family taking turns to keep watch at night works better.
+- e.g. A farmer picking caterpillars off cabbage leaves in the morning.
+- e.g. A family taking turns to watch a wheat field at night, because neel gai come in the dark.
+- e.g. A yellow sticky card hanging between brinjal plants.
 ### Are honeybees enough, or do crops need wild pollinators too? · *debated*
-**Definition:** Farmers and scientists agree that crops need pollinators. They disagree about how far kept honeybees can replace wild insects.
+**Definition:** Everybody agrees that many crops need pollinators. People do not agree on how far honeybees kept in boxes can do the work of wild insects.
 
-Honeybees can be kept in boxes and moved to a field on the day the flowers open. That makes them very useful to farmers. But a study of 600 fields in many countries, published in 2013, gave a surprise. Fruit grew better in every crop that wild insects visited more often. Honeybee visits made a clear difference in only about one crop in seven.
-- e.g. An apple grower who rents bee boxes for two weeks each spring.
-- e.g. A brinjal field beside a patch of wild shrubs, where carpenter bees nest in dead wood.
-- **Many beekeepers and farm advisers:** Kept honeybees are the pollinators we can count on. A farmer can bring 40,000 bees to a field in one box, on the right day. Wild insects come and go, and nobody can order them.
-- **Scientists who study wild pollinators, such as Lucas Garibaldi and his team:** Wild bees and flies often pollinate better at each visit. They work in cool or windy weather, and some can buzz pollen out of flowers that honeybees cannot open. Bee boxes add to their work and do not replace it.
-- **Scientists who worry about crowding:** Very many kept honeybees in one place may take the nectar and pollen that wild bees need. So bringing more hives can sometimes harm the wild pollinators nearby. This is still being tested.
+Honeybees can be kept in wooden boxes, and a box can be taken to a field on the very day the flowers open. That is a big help to a farmer. So do we need the wild bees and flies at all?
+
+Scientists from many countries looked at 600 fields together, and wrote about it in 2013. In every crop they studied, more fruit grew where more wild insects came. More honeybee visits made a clear difference in only about one crop in seven. That surprised many people, and they still don't agree about what farmers should do.
+- e.g. An apple grower who rents boxes of bees for two weeks every spring.
+- e.g. A brinjal field next to some wild bushes, where carpenter bees nest in dead wood.
+- **Many beekeepers and farm advisers:** Honeybees in boxes are the pollinators we can count on. A farmer can bring tens of thousands of bees to a field in one box, on the right day. Wild insects come when they come, and nobody can call them.
+- **Scientists who study wild pollinators, such as Lucas Garibaldi and his team:** Wild bees and flies often leave more pollen at each visit. Some of them work when it is cool or windy, and some can buzz pollen out of flowers that honeybees can't open. Boxes of honeybees add to their work, but can't take the place of it.
+- **Scientists who worry about crowding:** If there are very many honeybee boxes in one place, they may take the nectar and pollen that the wild bees need. So more boxes can sometimes harm the wild pollinators nearby. This is still being studied.
 ### Is a colony one animal? · *debated*
-**Definition:** A superorganism is a group of animals that lives so closely together that the group behaves like one body. Scientists disagree about whether a colony should be called one.
+**Definition:** A superorganism is a group of animals who live so closely together that the group works like one body. Scientists do not agree on whether a colony should be called that.
 
-A worker bee cannot live long alone, and she usually has no young of her own. The colony as a whole feeds, grows, keeps itself warm and makes new colonies. In 1911 the American ant scientist William Morton Wheeler wrote that an ant colony is like one living body.
-- e.g. A honeybee colony keeps the nursery at about 35 degrees Celsius, summer and winter, as a body keeps its warmth.
-- e.g. A colony that splits into two swarms, as one cell splits into two cells.
-- **William Morton Wheeler in 1911, and later Bert Hölldobler and Edward O. Wilson:** The colony is the animal. The queen is like the part of a body that makes young. The workers are like the parts that feed and defend the body. What grows, survives and has young is the colony.
-- **Scientists who study single insects:** Each bee and each ant is a whole animal. She senses, learns, remembers and chooses for herself. Workers in one nest sometimes even struggle against each other. Calling the colony one body hides all of this.
-- **A third view:** Both ways of looking are useful. Your own body is a colony of billions of cells, and each cell is alive. Whether we see one being or many depends on how closely we look.
+A worker bee can't live alone for long, and she usually has no young of her own. But the colony eats, grows, keeps itself warm and makes new colonies. Honeybees keep the part of the nest where the larvae are at about 35 degrees Celsius, in summer and in winter, and your own body is at about 37. So is the animal the bee, or is it the whole colony?
+
+In 1911 William Morton Wheeler, who studied ants in America, wrote that an ant colony is like one living body. Later such a group was given the name superorganism. Super means above, and an organism is a living being. People still argue about it.
+- e.g. Honeybees who shiver to warm the larvae on a cold night.
+- e.g. A colony that splits into two, a bit like a cell in your body that splits into two cells.
+- **William Morton Wheeler in 1911, and later Bert Hölldobler and Edward O. Wilson:** The colony is the animal. The queen is like the part of a body that makes young, and the workers are like the parts that feed the body and protect it. What grows, lives on and has young is the colony.
+- **Scientists who study single insects:** Every bee and every ant is a whole animal. She senses, learns, remembers and chooses for herself. Workers in one nest sometimes even fight with each other. If we call the colony one body, we don't see any of this.
+- **People who use both ways of looking:** Both ways of looking can teach us something. Your own body has trillions of cells living together, and each of them is alive. Whether you see one or many depends on how closely you look.
 
 ## Mostly agreed
-- Most flowers cannot make seeds unless pollen is carried to the stigma. Insects carry the pollen for most kinds of flowering plant. *How we know:* Scientists cover flowers with fine net bags, so that insects cannot reach them. Many kinds of plant then set few seeds or none. A count published in 2011 found that nearly nine in ten kinds of flowering plant are pollinated by animals.
-- About three out of four of the world's main food crops give more or better food with animal pollinators. *How we know:* In 2007 Alexandra-Maria Klein and her team checked 115 leading crops. They found that 87 of them gain from animal pollination.
-- In a honeybee or ant colony the workers are daughters of the queen. *How we know:* Beekeepers and scientists have watched queens laying eggs in hives with glass walls. Tests of the workers' genes show that they share one mother.
-- A colony lives much longer than its workers do. *How we know:* Scientists mark young bees with dots of paint. In summer the marked bees are gone in about six weeks, and the colony is still there.
-- A hairy body carries more pollen than a smooth one, and bee hairs are branched. *How we know:* Under a microscope, bee hairs look like tiny feathers with pollen grains caught in them. Counts of pollen on insects' bodies show that hairier insects carry more.
-- Insects remove a large share of the dead animals, dung and dropped food around us. *How we know:* Scientists put out weighed food in cages that let insects in and keep bigger animals out. The food still disappears, and they weigh how much has gone.
+- Most flowers can't make seeds unless pollen gets to the stigma. For most kinds of flowering plant, insects bring it. *How we know:* Scientists put bags of fine net over flowers, so that insects can't get in. In many kinds of plant those flowers then make few seeds or none. In 2011 three scientists put together counts from many places, and found that nearly nine in ten kinds of flowering plant get their pollen from animals. Most of those animals are insects.
+- About three out of four of the world's main kinds of food crop give more or better food when animals carry their pollen. *How we know:* In 2007 Alexandra-Maria Klein and her team checked 115 of the most important crops, and 87 of them did.
+- The workers in an ant or honeybee colony are daughters of a queen. *How we know:* Beekeepers and scientists have watched queens laying eggs in nests with glass walls. Tests of the workers' genes show who their mother is.
+- A colony lives much longer than the workers in it. *How we know:* Scientists put a dot of paint on young bees. In summer nearly all the marked bees are gone after about six weeks, and the colony is still there.
+- A hairy body carries more pollen than a smooth one, and the hairs of bees have branches. *How we know:* Under a microscope a bee's hair looks like a tiny feather, with pollen grains caught in it. When scientists counted the grains on different insects, the hairier ones had more.
+- Insects clear away a large part of the dead animals, dung and dropped food around us. *How we know:* Scientists put out weighed food in cages that let insects in and keep bigger animals out. Later they weigh what is left.
 
 ## How we found out
-**Christian Konrad Sprengel, a German schoolteacher (1750 to 1816), and later Charles Darwin, Sprengel made his first observation in 1787 and published his book in 1793. Darwin's book on orchids came out in 1862..** About 250 years ago, most people who studied plants thought that a flower pollinated itself. Insects on flowers were seen as thieves who stole the nectar. Christian Konrad Sprengel was the head of a school in Spandau, in Germany. In 1787 he looked closely at a wild geranium and saw tiny hairs at the base of each petal. He worked out that the hairs keep rain off the nectar. Then he asked why a flower should protect its nectar, and for whom. He watched hundreds of kinds of flowers for years. He saw that coloured lines on petals point to the nectar. He saw that in many flowers the pollen is ripe before the stigma is ready. Such a flower cannot use its own pollen. Insects had to be carrying it across. In 1793 he published a book with careful drawings of about 500 kinds of flowers. Hardly anybody believed him, and the next year he lost his post at the school. In 1862 Charles Darwin, who had read the book, published his own tests on orchids. He wrote that Sprengel had been right.  
-*What people believed before:* That a flower pollinates itself, and that insects only steal nectar. Sprengel showed that in many flowers the pollen and the stigma are ready at different times. So the pollen must come from another flower, and insects carry it.
+**Christian Konrad Sprengel, a German teacher (1750 to 1816), and before him Joseph Kölreuter. Later also Charles Darwin, Sprengel began in 1787, and his book came out in 1793. Darwin's own book about orchids and their insects came out in 1862..** About 250 years ago, most people who studied plants thought that a flower used only its own pollen. When they saw insects on flowers, they took them for thieves who came to steal the nectar. In the 1760s Joseph Kölreuter had shown that insects carry pollen, but few people took notice. Then, in 1787, Christian Konrad Sprengel, the head of a school in Spandau in Germany, looked closely at a wild geranium. He saw tiny hairs at the bottom of each petal, and worked out that they keep rain off the nectar. But why should a flower keep nectar safe, and for whom? For six years he watched hundreds of kinds of flowers. He saw coloured lines on petals that lead to the nectar. He also saw that in many flowers the pollen is ripe before the stigma is ready for it, so the flower can't use her own pollen. Insects had to be bringing it from another flower. In 1793 he published a book with more than a thousand small drawings of 461 kinds of flowers. Hardly anybody believed him, and the next year he lost his post at the school. Long after Sprengel had died, Charles Darwin read the book and tested flowers himself, and he found that Sprengel had been right about the insects.  
+*What people believed before:* People thought that a flower uses only its own pollen, and that insects only come to steal the nectar.
 
 ## Challenging perspectives
-- **If bees disappeared, humans would die out within four years.** (A saying often printed with Albert Einstein's name.; *rejected*)  
-  For: About three out of four main crops gain from animal pollinators. Without them, fruits, nuts and many vegetables would become scarce.  
-  Against: No record shows that Einstein said or wrote this. Rice, wheat and maize are pollinated by wind and give most of the world's food by weight. People would eat a much poorer diet, but they would not die out.
-- **Honeybees do nearly all the pollinating that matters.** (A common belief, and the view of some farm advisers.; *debated*)  
-  For: Honeybees are many, they visit a great range of flowers, and farmers can move them to a field in boxes.  
-  Against: A 2013 study of 600 fields found that wild insects raised the fruit harvest in every crop studied. Honeybee visits did so in about one crop in seven.
-- **Flies are dirty pests with no use.** (A common belief in homes and shops.; *rejected*)  
-  For: Houseflies walk on waste and then on food, and they can carry germs that make people ill.  
-  Against: Fly maggots clear away dead animals and rotting food. Adult flies are main pollinators of mango, cocoa and many other plants. Keeping flies off food is wise. Wiping out flies would cost us fruit.
-- **Termites are white ants.** (The everyday name for termites in English and in several Indian languages.; *rejected*)  
-  For: Termites are small, live in big colonies with a queen, and build nests in soil, as ants do.  
-  Against: Termites are close relatives of cockroaches. Ants are close relatives of wasps and bees. A termite colony has a king, and termite workers are both female and male.
-- **An ant colony is really one animal.** (William Morton Wheeler in 1911, and Bert Hölldobler and Edward O. Wilson in their 2008 book The Superorganism.; *debated*)  
-  For: The colony feeds, grows, defends itself and makes new colonies. A single worker cannot do these things alone.  
-  Against: Each ant senses, learns and chooses. Workers sometimes lay their own eggs, and other workers remove them. So the members do not always act as one.
-- **Spraying poison is the best way to protect a crop from insects.** (Many sellers of pesticides, and many farmers since the 1950s.; *debated*)  
-  For: A spray works within hours, and it can save a crop that is being eaten.  
-  Against: Sprays also kill pollinators and the insects who hunt the crop-eaters. The crop-eaters often return in greater numbers. Farmers who keep weaver ants, or who spray less, can harvest as much fruit.
+- **If bees disappeared, people would die out within four years.** (A saying that is often printed with Albert Einstein's name.; *rejected*)  
+  For: About three out of four main kinds of crop do better when animals carry their pollen. Without them there would be much less fruit, and far fewer nuts and vegetables.  
+  Against: Nobody has found a record of Einstein saying or writing this. Rice, wheat and maize need no insects, and they are a large part of what people eat. Our food would be much poorer, but people would not die out.
+- **Honeybees do nearly all the pollinating that matters.** (Many people believe this, and some farm advisers too.; *debated*)  
+  For: There are very many honeybees, they go to many kinds of flowers, and farmers can take them to a field in boxes.  
+  Against: In a study of 600 fields, published in 2013, more wild insects meant more fruit in every crop. More honeybee visits made a clear difference in only about one crop in seven.
+- **Flies are dirty and no use to anyone.** (Many people say this at home and in shops.; *rejected*)  
+  For: Houseflies walk on waste and then on our food, and they can bring germs that make us ill.  
+  Against: Maggots, who are young flies, clear away dead animals and rotting food. Grown flies carry pollen for mango, cocoa and many other plants. It's right to keep flies off food. But if all flies were gone, we would have less fruit and more waste.
+- **Termites are white ants.** (This is the everyday name for termites in English and in several Indian languages.; *rejected*)  
+  For: Termites are small, they live in big colonies with a queen, and they build nests in the soil, as many ants do.  
+  Against: Termites are close relatives of cockroaches, and ants are relatives of wasps and bees. A termite colony has a king as well as a queen, and both males and females are workers.
+- **An ant colony is really one animal.** (William Morton Wheeler in 1911, and Bert Hölldobler and Edward O. Wilson in their book The Superorganism in 2008.; *debated*)  
+  For: The colony eats, grows, protects itself and makes new colonies. One worker alone can't do all that.  
+  Against: Every ant senses, learns and chooses for herself. Sometimes workers lay eggs of their own, and other workers take them away. So they don't always act as one.
+- **Spraying poison is the best way to protect a crop from insects.** (Many people who sell pesticides, and many farmers since the 1950s.; *debated*)  
+  For: A spray works within hours, and it can save a crop that is being eaten right now.  
+  Against: Sprays also kill the pollinators, and the insects who hunt the ones eating the crop. So the crop-eaters often come back in greater numbers. Some farmers who spray less, or who keep weaver ants, harvest as much fruit as before.
 
 ## Roots
-In the Hairy or Smooth test you carried haldi from box to box on a cotton bud. In the Clean-up Count you watched ants clear crumbs from your floor. Here we ask who makes a fruit, when a plant and an insect both have a part in it.
+In the Hairy or Smooth test you carried haldi from box to box with a cotton bud, and in the Clean-up Count you watched ants clear your crumbs. Here we think about who makes a fruit, when a plant and an insect both have a part in it.
 
-**Deep truth.** In the Hairy or Smooth test, the cotton bud left haldi on far more boxes than the pen. A bee is covered in hairs, and she visits flowers to collect food for her colony. Pollen clings to her hairs and rubs off on the next flower. So many fruits begin with a few grains of pollen that an insect spilled while collecting food.  
-*Habit it breaks:* We say that a tree makes fruit, and we call an insect a helper or a pest. We speak as though each lived a separate life. A mango needs the tree and also an insect who was busy feeding herself or her family.  
-*Evidence:* In the Hairy or Smooth test, the cotton bud went on leaving haldi for many boxes after one dip. In the Raisin at the Bottom, the hand that only fetched raisins left haldi on the second flower's collar. About three out of four main food crops gain from animal pollinators.
+**Deep truth.** No mango is made by a tree alone. The flower needs pollen, from another mango flower, and a fly or a bee brings it while she is looking for food. She isn't trying to help, and the tree doesn't know her. But without both of them there is no mango. And the tree grows in soil that is partly made of leaves and animals who died there, broken into small bits by other insects.  
+*Habit it breaks:* We say that a tree makes fruit, and we call an insect a helper or a pest. We speak as if each of them lived alone.  
+*Evidence:* You saw it with your own hand in the Raisin at the Bottom. You only fetched the raisins, and still there was haldi on the white paper of the second flower. In your Hairy or Smooth test you saw how far one dip of haldi can go. And when scientists checked 115 main crops, 87 of them gave more or better food when animals carried their pollen.
 
-- *who am i:* Much of your body was built from foods that an insect pollinated. You are also a kind of colony: billions of living cells that share one body.
-- *what is life:* Living beings feed on each other and pass material on. A dead moth becomes young ants, and a fallen leaf becomes soil for a new plant.
-- *what is this world:* Pollinating and recycling go on around you every day. Nobody orders this work and nobody pays for it, and all our food depends on it.
+- *who am i:* Some of what your body is built from came from food that insects helped to grow, like many fruits and vegetables. And you are a bit like a colony yourself, because trillions of living cells share your one body.
+- *what is life:* Living beings eat each other and pass on what they are made of. A dead moth becomes part of young ants, and a fallen leaf becomes part of the soil and then of a new plant.
+- *what is this world:* Insects carry pollen and clear up dead things around you every day. Nobody tells them to and nobody pays them, and much of our food depends on it.
 
-A flower cannot walk to another flower, and a bee cannot make sugar from sunlight. Each has what the other lacks. Flowers and insects have lived together for more than 100 million years, and each has shaped the other's body. Many wise teachers taught that all beings share one life in many forms. This lesson shows a similar idea in a practical way. A mango is made by a tree, a fly and the recyclers in the soil, all working together.
+A flower can't walk to another flower, and a bee can't make sugar from sunlight as a plant does. Each of them has something that the other one needs. Flowers and insects have lived with each other for more than 100 million years, and in that time both have changed: many flowers have shapes that fit certain insects, and some insects have tongues as long as the flower they drink from. Teachers in many places have said that no living being lives alone. In this lesson you can see it in a mango, which needed a tree, a fly, and everybody who made the soil.
 
-- **Brihadaranyaka Upanishad 2.5.1:** “इयं पृथिवी सर्वेषां भूतानां मधु / अस्यै पृथिव्यै सर्वाणि भूतानि मधु” This part of the text is called the honey teaching. It says: this earth is honey for all beings, and all beings are honey for this earth. (The Sanskrit word is madhu, which means honey. The teaching says that each thing feeds the others and is fed by them. A flower feeds a bee, and the bee's visit starts the flower's seeds.)
-- **Dhammapada, verse 49:** “Yathāpi bhamaro pupphaṁ, / vaṇṇagandhamaheṭhayaṁ; / Paleti rasamādāya, / evaṁ gāme munī care.” A bee takes nectar from a flower and flies away without harming the flower's colour or scent. A wise person should go through a village in the same way. (The verse holds up the bee as someone who takes without harming. This lesson adds something the verse does not say: the flower gains from the visit.)
-- **Thich Nhat Hanh, The Heart of Understanding (1988):** Look deeply at a sheet of paper, and you can see the cloud, the rain and the tree in it. He called this interbeing. (Look at a mango in the same way. The fly who carried the pollen is in the mango. So is the dead fish that fed the fly when she was young.)
-- Science (settled): Nearly nine in ten kinds of flowering plant are pollinated by animals, and most of those animals are insects.
-- Science (debated): Some scientists call an ant or bee colony a superorganism, one living body made of many animals. Others say this hides the fact that each insect senses and chooses for herself.
-- Other view, Many biologists who study flowers and their visitors: A flower and a bee are not partners who look after each other. Each takes as much as possible and gives as little as possible. Carpenter bees often bite a hole in the side of a flower and drink the nectar without touching the pollen. Some orchids offer no nectar at all and are still visited. On this view pollination is a bargain with cheating on both sides, and words like 'helping' mislead us.
-- Practice, One bite, traced back (3 min): Hold one raisin or one slice of fruit in your palm. Do not eat it yet. This fruit began as a flower. Close your eyes and think of the insect who visited that flower. Think of the soil under the plant, and the recyclers who made that soil. Now eat slowly. Who had a part in this bite?
-- Ask: A bee pollinates a flower while she collects food. Is the pollinating her work, the flower's work, or the work of both?
-- Ask: A mango needed a tree, a fly, and the dead fish that fed the fly when she was young. Whose mango is it?
-- Ask: Workers die and new ones hatch, and the colony goes on. Your cells do the same. What stays the same in you?
+- **Brihadaranyaka Upanishad 2.5.1:** “इयं पृथिवी सर्वेषां भूतानां मधु / अस्यै पृथिव्यै सर्वाणि भूतानि मधु” This part of the text is called the honey teaching. It says that this earth is honey for all beings, and all beings are honey for this earth. (The Sanskrit word is madhu, which means honey. The teaching says that each one feeds the others and is fed by them. You can see this when a flower feeds a bee, and the bee's visit lets the flower make seeds.)
+- **Dhammapada, verse 49:** “Yathāpi bhamaro pupphaṁ, / vaṇṇagandhamaheṭhayaṁ; / Paleti rasamādāya, / evaṁ gāme munī care.” A bee takes nectar from a flower and flies away without harming the flower's colour or smell. In the same way, a wise person should go through a village. (The verse praises the bee because she takes without doing harm. In this lesson you found something that the verse doesn't say: the flower gets something from the visit too.)
+- **Thich Nhat Hanh, The Heart of Understanding (1988):** Look deeply at a sheet of paper, and you can see the cloud, the rain and the tree in it. He called this interbeing. (You can look at a mango like this. The fly who brought the pollen has a part in it, and so does the dead fish that fed her when she was young.)
+- Science (settled): Nearly nine in ten kinds of flowering plant get their pollen carried by animals, and most of those animals are insects.
+- Science (debated): Some scientists call an ant or bee colony a superorganism, one living body made of many animals. Others say that this makes us forget that each insect senses and chooses for herself.
+- Other view, Many biologists who study flowers and their visitors: A flower and a bee are not friends who look after each other. Each takes as much as she can and gives as little as she can. Carpenter bees often bite a hole in the side of a deep flower and drink the nectar without touching the pollen. Some orchids have no nectar at all, and insects still come. So it is more like a trade in which both sides sometimes cheat, and the word 'helping' gives us a wrong picture.
+- Practice, Who had a part in this bite? (3 min): Hold a slice of mango, apple or any fruit in your hand, and don't eat it yet. This was part of a flower once. Think of who may have come to that flower. Think of the soil under the plant, and of the insects and others who broke down old leaves there. Now eat slowly. Who had a part in this bite?
+- Ask: A bee brings pollen while she is collecting food. Is that her work, the flower's work, or the work of both?
+- Ask: A mango needed a tree, a fly, and the dead fish that fed the fly when she was young. So whose mango is it?
+- Ask: Workers die and new ones grow up, and the colony goes on. Many cells in your body also die and are replaced. What stays the same in you?
 
 ## Deep and big questions
-- *deep:* A bee goes to a flower for food, and the flower gets pollinated. Who is helping whom? (hint: Think about what each one gains, and whether either of them needs to know about the other's gain.)
-- *deep:* A worker bee lives about six weeks, and her colony lives for years. Which one is the animal? (hint: Your skin cells live a few weeks, and you live for many years.)
-- *deep:* A fly's young eat a rotting fish, and the grown fly pollinates mango flowers. Is she a pest or a helper? (hint: Think about who is giving the name. A cook in a kitchen and a farmer in an orchard see the same fly very differently.)
-- *big:* People call an insect a pest when she eats our crop. What might she call us? (hint: A field of one crop is a huge meal to an insect. A spray is a danger to her whole family.)
-- *big:* Wild bees pollinate a whole village's crops for no pay. If one farmer's spray kills them, who has lost something? (hint: Think about things that everybody uses and nobody owns, such as clean air.)
-- *big:* If every recycler stopped work for one year, what would your street look like? (hint: Count the leaves, the dung, the dropped food and the dead insects of one day, and multiply.)
+- *deep:* A bee goes to a flower for food, and the flower gets pollen. Who is helping whom? (hint: Think about what each of them gets. Does either of them have to know about the other?)
+- *deep:* A worker bee lives for about six weeks, and her colony for years. Which one is the animal? (hint: The cells of your skin live for a few weeks, and you live for many years.)
+- *deep:* When she was young, a fly ate a rotting fish. Now she carries pollen from one mango flower to another. Is she a pest or a helper? (hint: Who is giving her the name? Think of a cook in a kitchen, and of a farmer in an orchard.)
+- *big:* We call an insect a pest when she eats our crop. What might she call us? (hint: A field with only one crop is a huge meal for her. And a spray can kill her whole family.)
+- *big:* Wild bees carry the pollen for a whole village's crops, and nobody pays them. If one farmer's spray kills them, who has lost something? (hint: Think of other things that everybody uses and nobody owns, like clean air.)
+- *big:* If every recycler stopped for one year, what would your street look like? (hint: Count the leaves, dung, dropped food and dead insects of one day, and think of 365 such days.)
 
 ## Story: The Flies in the Mango Flowers
-*Yazhini, Karthik, Paati and their orchard are made up, and so is the habit of Paati's mother. These facts are real: mango trees around Krishnagiri in Tamil Nadu flower in the cool months and fruit in summer. Mango flowers are tiny and open, and each bunch holds hundreds or thousands of them. In many orchards most of the visitors are flies, including green blowflies and striped hoverflies, with some small bees. Blowfly maggots feed on dead fish and other dead animals. Mango growers in some countries put out rotting fish or meat at flowering time to bring more flies.*
+*Yazhini, Karthik, Paati and their orchard are made up, and so is the habit of Paati's mother. The rest is real. Mango trees around Krishnagiri in Tamil Nadu flower in the cool months and have fruit in summer. In many orchards most of the visitors on mango flowers are flies, and the maggots of green blowflies eat dead fish and other dead animals. Mango growers in some countries really put out rotting fish or meat at flowering time, to bring more flies.*
 
-Every February, Paati's forty mango trees near Krishnagiri changed colour. The dark green turned pale gold, because every branch ended in a bunch of flowers. Each bunch was as long as Yazhini's arm, and each one held more tiny flowers than she could count.
+Every February, Paati's forty mango trees near Krishnagiri changed colour. They were dark green for the rest of the year, but now every branch ended in a bunch of pale yellow flowers. Each bunch was almost as long as Yazhini's arm, and it had more tiny flowers on it than she could count.
 
 This February her cousin Karthik had come from Chennai for a week. He was eleven, two years older than Yazhini, and he did not like the orchard at all.
 
 "It smells," he said on the first morning.
 
-He was right. Behind the cowshed, Paati kept a heap. Fish heads went on the heap, and fruit skins, and old straw from the cow's stall. Shiny green flies sat on it in the sun. The day before, Yazhini had turned the heap with a stick. Fat white maggots were wriggling in the fish heads, and she had covered them again quickly.
+He was right. Behind the cowshed Paati kept a heap of waste, with fish heads, fruit skins and old straw from the cow's stall. Shiny green flies sat on it in the sun. The day before, Yazhini had turned the heap with a stick and seen fat white maggots wriggling in the fish heads. She had covered them up again quickly.
 
 "Flies carry germs," Karthik said. "At home we would spray them. Paati, shall I ask Mama to bring a can from town?"
 
@@ -219,29 +414,29 @@ Paati was tying up the calf. "We will see," she said.
 
 Yazhini wanted her cousin to like the orchard. "Tomorrow I will help you bury the heap," she told him. "Today I have school work."
 
-Her teacher, Revathi Miss, had asked every child to choose one tree in flower. They had to watch one bunch of flowers for fifteen minutes and put a stroke in the notebook for every visitor. Yazhini had already ruled three columns. Bees. Butterflies. Others.
+Her teacher, Revathi Miss, had asked every child to choose one tree in flower, watch one bunch of flowers for fifteen minutes, and put a stroke in the notebook for every visitor. Yazhini had already made three columns: Bees, Butterflies and Others.
 
 She chose the old Neelum tree by the well, because one bunch hung low enough to see. Karthik came too. He held his nose as a joke, though the heap was far behind them.
 
 For a minute, nobody came. Then someone landed, and Yazhini lifted her pencil over 'Bees'.
 
-The visitor was not a bee. She was a green fly, as shiny as a new steel plate. She walked over the tiny flowers and dipped her mouth into one after another.
+But the visitor was not a bee. She was a green fly, as shiny as a new steel plate. She walked over the tiny flowers and put her mouth into one after another.
 
 "Shoo," said Karthik, and raised his hand.
 
 "Don't! I have to count her." Yazhini put a stroke under 'Others'.
 
-Another green fly came. Then a smaller fly, striped like a bee, who hung in the air before she landed. Then two more green ones. A small dark bee arrived, worked quickly along the bunch and left. Ants walked up and down the stalk.
+Another green fly came. Then came a smaller fly with stripes like a bee, who stayed in one place in the air before she landed, and then two more green ones. A small dark bee worked quickly along the bunch and left. Ants walked up and down the stalk.
 
-After fifteen minutes Yazhini added up her strokes. Bees, 4. Butterflies, 0. Others, 23. She counted the 'Others' again from memory. Four were ants. Nineteen were flies.
+After fifteen minutes Yazhini added up her strokes. There were 4 bees, 0 butterflies and 23 others. She went through the 'Others' again from memory. Four of them were ants, and nineteen were flies.
 
 "Your tree is dirty," said Karthik.
 
-Yazhini did not answer. One green fly had stopped on a flower just in front of her nose. The fly's back was covered in short stiff hairs. Stuck all over the hairs was a fine yellow dust.
+Yazhini did not answer. One green fly had stopped on a flower just in front of her nose. There were short, stiff hairs all over the fly's back, and a fine yellow dust was stuck to them.
 
 The fly stepped across to the next flower. A little of the yellow dust stayed behind, on the tip in the middle of the flower she had left.
 
-Yazhini looked back towards the cowshed. She looked at the flies in the tree. She looked at the cowshed again.
+Yazhini looked at the flies in the tree, and then she looked back towards the cowshed, where the heap was.
 
 "Karthik," she said slowly. "What do bees do for flowers?"
 
@@ -271,525 +466,546 @@ Karthik looked towards the cowshed for a while. "It still smells," he said.
 
 That night she opened her notebook again. She crossed out 'Others' and wrote 'Flies' and 'Ants'. Then she ruled a fourth column for tomorrow, and above it she wrote: Where did each visitor grow up?
 
-**For the parent:** The flies that Karthik wanted to spray were pollinating the mango flowers. Their young, the maggots, were clearing the fish heads in the heap. One insect did both jobs: she was a recycler when young and a pollinator when grown.
+**For the parent:** Karthik wanted to spray the flies, but the flies were pollinating the mango flowers. And the maggots who were eating up the fish heads were the young of the same flies. So one kind of insect cleared the waste when young, and helped the mangoes to grow when grown up.
 
-- Ask: Why can a fly reach the nectar of a mango flower, though her mouth is short?
-- Ask: What would happen to the mango harvest if every fly in the orchard were sprayed in February?
-- Ask: Which other animal near your home do people call a pest? What work might that animal do?
+- Ask: A fly has a short mouth. Why can she still reach the nectar in a mango flower?
+- Ask: What would happen to the mangoes if somebody sprayed every fly in the orchard in February?
+- Ask: Which animal near your home do people call a pest? Does that animal also do some work that helps others?
 
 ## Games
 ### g1 · Whose Work Is This? The insect job cards (20 min)
-- **rules:** One player is the reader. The reader takes the top card and reads the front aloud. The reader keeps the back hidden.; Every other player puts one work token face down. Then everyone turns the tokens over together.; The reader reads the back. Every player whose token matches the kind of work on the back scores 1 point.; A player who also gives the reason scores 1 more point. The reader decides, using the back of the card.; With two players, swap the reader's role after every card. The reader does not guess on their own card.; Playing alone? Read a card, say the kind of work aloud, then turn the card over. Score 1 point for each right answer.; After all 20 cards, the player with the most points wins. If you play alone, your score out of 20 is your result.
-- **Printable cards: 20 job cards: what an insect is doing on the front, the kind of work and the reason on the back:** A honeybee worker fans her wings over a cell of thin nectar. (back: Colony work. The moving air dries the nectar into honey for the colony's store.); A big black carpenter bee grips a brinjal flower and buzzes loudly. (back: Pollinating. Her buzz shakes pollen out of the flower's closed tubes.); A line of ants drags a dead cockroach across a kitchen floor. (back: Recycling. The ants cut up the body and feed it to their larvae.); A dung beetle rolls a ball of cow dung away and buries the ball. (back: Recycling. Buried dung feeds the soil and the beetle's young.); A green blowfly walks over a bunch of mango flowers, sipping from each. (back: Pollinating. Pollen sticks to her bristles and reaches the next flower.); Weaver ants pull two mango leaves together. Other ants glue the edges with silk. (back: Colony work. They are building a leaf nest for the colony.); Termite workers chew the underside of a dead branch on the ground. (back: Recycling. Termites, with the microbes they carry, turn dead wood into soil.); After the first rain, a queen ant breaks off her own wings and digs a small hole. (back: Colony work. She is starting a new colony by herself.); A hawkmoth hovers at a jasmine flower after dark, with her long tongue unrolled. (back: Pollinating. Pale, scented night flowers are pollinated by moths.); Maggots eat a dead fish on a rubbish heap until only bones are left. (back: Recycling. The young of flies clear dead animals in a few days.); A young worker bee puts her head into a wax cell and feeds the larva inside. (back: Colony work. Nurse bees feed every larva many times a day.); A midge smaller than a sesame seed crawls into a cocoa flower. (back: Pollinating. Cocoa trees depend on midges, so chocolate does too.); Honeybees at the hive entrance touch each arriving bee with their antennae. (back: Colony work. Guards let in only bees who smell of their own colony.); A stingless bee flies home with a yellow lump of pollen on each back leg. (back: Colony work and pollinating. The lumps feed the larvae, and loose grains on her body reached other flowers. Either token scores.); A cockroach on a forest floor eats a soft, rotting leaf. (back: Recycling. Most kinds of cockroach live outdoors and eat dead leaves.); A plain tiger butterfly drinks from a red ixora flower. (back: Pollinating. Pollen sticks to her legs and her long tongue.); Thousands of rock bees hang in a thick curtain over their open comb. (back: Colony work. Their bodies are the wall that keeps the comb warm and safe.); A honeybee visits only pumpkin flowers all morning and flies past every other flower. (back: Pollinating. Keeping to one kind of flower takes pumpkin pollen to pumpkin flowers.); Fat brown larvae of the black soldier fly eat vegetable peels in a compost bin. (back: Recycling. These larvae turn kitchen waste into compost quickly.); Worker ants carry dead nestmates and rubbish to a heap far from the nursery. (back: Colony work. A clean nest keeps the larvae from falling ill.)
+- **rules:** To win, get the most points. You get them by saying correctly what kind of work the insect on a card is doing.; The reader takes the top card and reads only the front aloud. Nobody else may see the back.; Every other player chooses one of their three tokens and puts it face down. When everybody is ready, turn the tokens over together.; The reader reads the back. If your token is the right kind of work, you get 1 point.; If you can also say what the work is for, you get 1 more point. The reader looks at the back of the card and decides.; With two players, take turns to be the reader, one card each. The reader doesn't guess on that card.; Playing alone? Read the front, say the kind of work aloud, and turn the card over. Each right answer is 1 point.; The game ends after 20 cards.
+- **Printable cards: 20 job cards: what an insect is doing on the front, the kind of work and the reason on the back:** A honeybee worker fans her wings over thin, watery nectar in the comb. (back: Colony work. The moving air dries the nectar until it is honey, which the colony can store.); A big black carpenter bee holds a brinjal flower and buzzes loudly. (back: Pollinating. Her buzzing shakes the pollen out of the flower, and some of it goes with her to the next one.); A line of ants drags a dead cockroach across a kitchen floor. (back: Recycling. The ants cut up the body and feed it to their larvae.); A dung beetle rolls a ball of cow dung away and buries it. (back: Recycling. The beetle's young eat the dung, and the soil gets what is left.); A green blowfly walks over a bunch of mango flowers and sips from each. (back: Pollinating. Pollen sticks to her stiff hairs and comes off on the next flower.); Weaver ants pull two mango leaves together, and other ants glue the edges with silk. (back: Colony work. They are building a nest of leaves for the whole family.); Termite workers chew the underside of a dead branch on the ground. (back: Recycling. Microbes in their bodies help them to digest the wood, and what is left goes into the soil.); After the first rain, a queen ant breaks off her own wings and digs a small hole. (back: Colony work. She is starting a new colony.); A hawkmoth stays in the air in front of a jasmine flower after dark, with her long tongue unrolled. (back: Pollinating. Moths carry pollen for many pale flowers that smell strongly at night.); Maggots eat a dead fish on a rubbish heap until only bones are left. (back: Recycling. Maggots are young flies, and they clear away dead animals in a few days.); A young worker bee puts her head into a wax cell and feeds the larva inside. (back: Colony work. Young workers feed every larva many times a day.); A midge, a fly smaller than a sesame seed, crawls into a cocoa flower. (back: Pollinating. Cocoa trees need midges, and chocolate is made from cocoa seeds.); Honeybees at the entrance of the nest touch each bee who arrives with their antennae. (back: Colony work. They are guards, and they let in only bees who smell of their own family.); A stingless bee flies home with a yellow lump of pollen on each back leg. (back: Colony work and pollinating, so both tokens score. The lumps are food for the larvae, and loose grains on her body have rubbed off on other flowers.); A cockroach on a forest floor eats a soft, rotting leaf. (back: Recycling. Most kinds of cockroach live outdoors and eat dead leaves.); A plain tiger butterfly drinks from a red ixora flower. (back: Pollinating. Pollen sticks to her head and her long tongue.); Thousands of rock bees hang close together over their open comb. (back: Colony work. Their bodies keep the larvae warm and safe, because there is no wall around the comb.); A honeybee visits only pumpkin flowers all morning and flies past every other flower. (back: Pollinating. She brings pumpkin pollen to pumpkin flowers, where it can work.); Fat brown larvae of the black soldier fly eat vegetable peels in a compost bin. (back: Recycling. They turn kitchen waste into compost quickly.); Worker ants carry dead nestmates and rubbish to a heap far from their larvae. (back: Colony work. A clean nest keeps the larvae from falling ill.)
 - **Printable tokens: 3 work tokens: Colony work, Pollinating, Recycling. Print one set for each player:** Colony work; Pollinating; Recycling
 - **s1 (3 min)**  
-  *Parent does:* Cut out the 20 cards and the tokens. Shuffle the cards into a pile. Give each player one set of three tokens.  
-  *Parent says:* Each card shows an insect at work. Your three tokens are three kinds of work: colony work, pollinating and recycling. We will say which kind each card shows.  
-  *Child mode:* Cut out the cards and tokens. Shuffle the cards. Take three tokens.
+  *Parent does:* Cut out the 20 cards and the tokens. Shuffle the cards into a pile, fronts up. Give each player one set of three tokens.  
+  *Parent says:* Each card tells us what one insect is doing. We have to say what kind of work it is.  
+  *Know this first:* Colony work is work for the insect's own family: building, cleaning, guarding, storing food, feeding the young. Pollinating is carrying pollen from flower to flower. Recycling is eating or burying dead things and waste.  
+  *Child mode:* Cut out the 20 cards and shuffle them. Every player takes three tokens: Colony work, Pollinating and Recycling. You will hear what an insect is doing, and you choose the token for that kind of work. The player with the most points after 20 cards wins.
 - **s2 (7 min)**  
-  *Parent does:* Play the first ten cards. After each card, read the back aloud. Ask the question below after card five.  
-  *Parent says:* The reader reads the front. Choose a token and put it face down. Now turn it over. The reader reads the back. Who scored?  
-  *Child mode:* Listen to the card. Pick a work token. Turn it over. Check the back.
-  - Ask: How did you decide which kind of work the insect was doing? (good: I asked who gains from it: the nest, a flower or the soil.; If she is on a flower, pollen may be moving.; If she is eating something dead, she is recycling.)
-  - Note: A useful question for a stuck child is: who gains from this? If the colony gains, it is colony work. If a flower gains, it is pollinating. If something dead is being cleared, it is recycling. One child can play alone or with you.
+  *Parent does:* Play the first ten cards. After card five, stop and ask the question below.  
+  *Parent says:* Listen to the front of the card. Choose one token and put it face down. Ready? Turn it over, and now I will read the back.  
+  *Child mode:* One player reads the front of a card aloud. The others each put one token face down, then all turn them over together. The reader reads the back. If your token was right, you get 1 point. Play ten cards like this.
+  - Ask: How did you decide which kind of work it was? (good: I asked who gets something from it: the family, a flower or the soil.; If she is on a flower, she may be carrying pollen.; If she is eating something dead, she is recycling.)
+  - Note: If a child is stuck, ask who gets something from this. Is it the insect's family, a flower, or is something dead being cleared away? One child can play alone or with you.
 - **s3 (7 min)**  
-  *Parent does:* Play the last ten cards the same way. Keep the score on a piece of paper.  
-  *Parent says:* Ten more cards. This time, also give the reason. Say what the work is for. A good reason earns one more point.  
-  *Child mode:* Play ten more cards. Say what each job is for.
+  *Parent does:* Play the last ten cards in the same way, and keep the score on paper.  
+  *Parent says:* Now you can get one more point on each card. After you turn your token over, say what the work is for.  
+  *Child mode:* Play the last ten cards. This time, also say what the work is for, before the reader reads the back. A right token is 1 point, and a good reason is 1 more.
 - **s4 (3 min)**  
-  *Parent does:* Count the points. Then sort all 20 cards into three piles by kind of work and look at the piles.  
-  *Parent says:* Let us sort the cards into three piles. Look at the pollinating pile. Which of them are honeybees? Who are the others?  
-  *Child mode:* Sort the cards into three piles. Count the honeybees in the pollinating pile.
-  - Check: Which of these insects recycles when young and pollinates when grown? → **A blowfly**
+  *Parent does:* Count the points. Then sort all 20 cards into three piles, one for each kind of work, and look at the piles together.  
+  *Parent says:* Look at the pollinating pile. Which of them are honeybees, and who are the others?  
+  *Child mode:* Count your points. Then sort all 20 cards into three piles: colony work, pollinating and recycling. How many cards in the pollinating pile are about honeybees?
+  - Tried it? See why: Only one card in the pollinating pile is about a honeybee. The others are about a carpenter bee, a blowfly, a hawkmoth, a midge and a butterfly (and a stingless bee, if you put her there). Did you see that flies are in two piles? The maggots are recyclers, and a grown blowfly carries pollen.
+  - Check: Which of these insects recycles when she is young and pollinates when she has grown up? → **A blowfly**
 ### g2 · Flower Loyal: a bee's memory game (15 min)
-- **rules:** Shuffle the 24 cards and lay them face down in four rows of six. Each player is a bee.; On your turn you make one trip. Turn over one card. The kind of flower on that card is your flower for this trip.; Turn over another card. If it is the same kind, you have carried pollen to it. Leave it face up and turn over another.; Your trip ends when you turn over a different kind of flower. Pollen from a pumpkin cannot pollinate a mango.; At the end of your trip, pick up the matching cards if you have two or more. Score 1 point for each card after the first. Turn any other face-up cards face down again, in their places.; If your very first two cards differ, you score nothing. Turn both face down again.; Play until fewer than two cards of every kind are left. The player with the most points wins.; Playing alone? Count how many trips you need to clear the table. Then play again and try to use fewer trips.
-- **Printable cards: 24 flower cards: 6 pumpkin flowers, 6 mango flowers, 6 sunflowers and 6 brinjal flowers:** Pumpkin flower; Pumpkin flower; Pumpkin flower; Pumpkin flower; Pumpkin flower; Pumpkin flower; Mango flower; Mango flower; Mango flower; Mango flower; Mango flower; Mango flower; Sunflower; Sunflower; Sunflower; Sunflower; Sunflower; Sunflower; Brinjal flower; Brinjal flower; Brinjal flower; Brinjal flower; Brinjal flower; Brinjal flower
+- **rules:** To win, get the most points. You get them by finding flowers of the same kind, one after another.; Shuffle the 24 cards and lay them face down in four rows of six. Each player is a bee, and one turn is one trip.; Turn over one card. That is your flower for this trip. You have its pollen on you now.; Turn over another card. If it is the same kind, your pollen works there. Leave it face up and turn over one more.; When you turn over a different kind, your trip is over, because your pollen doesn't work on that flower.; If you found two or more cards of the same kind, keep them. You get 1 point for each card after the first. Turn any other card face down again in the same place.; If the first two cards were different, you get no point. Turn both face down again in the same places.; Play until no kind has two cards left on the table. Then count the points.; Playing alone? Count how many trips you need until no pair is left. Play again and try to do it in fewer trips.
+- **Printable cards: 24 flower cards: 6 pumpkin flowers, 6 mango flowers, 6 sunflowers and 6 brinjal flowers:** Pumpkin flower; Pumpkin flower; Pumpkin flower; Pumpkin flower; Pumpkin flower; Pumpkin flower; Mango flower; Mango flower; Mango flower; Mango flower; Mango flower; Mango flower; Sunflower [picture]; Sunflower [picture]; Sunflower [picture]; Sunflower [picture]; Sunflower [picture]; Sunflower [picture]; Brinjal flower; Brinjal flower; Brinjal flower; Brinjal flower; Brinjal flower; Brinjal flower
 - **Printable score sheet: Score sheet: flowers pollinated on each trip:** Player ___. Trip 1: ___ flowers. Trip 2: ___ flowers. Trip 3: ___ flowers.; Player ___. Trip 1: ___ flowers. Trip 2: ___ flowers. Trip 3: ___ flowers.; Total for each player: ___ and ___; Playing alone: number of trips to clear the table: ___
 - **s1 (3 min)**  
   *Parent does:* Cut out the 24 flower cards. Shuffle them and lay them face down in four rows of six.  
-  *Parent says:* You are a bee. On each trip you choose one kind of flower. Pollen from a pumpkin flower can only pollinate another pumpkin flower. So you score when you find the same kind again.  
-  *Child mode:* Lay 24 cards face down. You are a bee looking for flowers.
+  *Parent says:* You are a bee. On each trip you go to only one kind of flower.  
+  *Know this first:* Pollen works only on a flower of the same kind. Pumpkin pollen is of no use to a mango flower.  
+  *Child mode:* Shuffle the 24 flower cards and lay them face down in four rows of six. There are 6 pumpkin flowers, 6 mango flowers, 6 sunflowers and 6 brinjal flowers. You are a bee, and on each trip you look for flowers of one kind. Every match gives you a point.
 - **s2 (9 min)**  
-  *Parent does:* Play the game by the rules. Remind players to return unmatched cards to the same places.  
-  *Parent says:* Turn over your first card. Which flower is yours for this trip? Now try to find another of the same kind. Remember where the others are lying.  
-  *Child mode:* Turn a card. Find more of the same kind. Remember where each flower is.
-  - Ask: What helps you to make a long trip with many matches? (good: Remembering where each kind of flower is.; Choosing a first card whose partners I have already seen.; Keeping to one kind and not turning cards at random.)
-  - Note: Early trips are short, because nobody knows where the flowers are. Trips get longer as players remember. A real bee also learns where her flowers grow and returns to them.
+  *Parent does:* Play by the rules. If a player puts a card back in the wrong place, help them to put it right.  
+  *Parent says:* Turn over your first card. Which flower is yours on this trip? Try to remember where you saw another one.  
+  *Child mode:* Turn over one card. That is your flower for this trip. Turn over more cards, one at a time, as long as they are the same kind. A different kind ends your trip. Keep your cards if you have two or more, and turn the others face down again in the same place.
+  - Ask: What helps you to make a long trip? (good: Remembering where each kind of flower is.; Starting with a kind when I already know where others like it are.)
+  - Note: The first trips are short, because nobody knows yet where the flowers are. They get longer when the players remember. Real bees also learn where their flowers grow, and come back to them.
 - **s3 (3 min)**  
-  *Parent does:* Count the points. Talk about the question below.  
-  *Parent says:* On your best trip, how many flowers did you pollinate? What would a real flower gain from a bee who keeps to one kind?  
-  *Child mode:* Count your points.
-  - Check: A bee carries pumpkin pollen to a marigold. What happens to that pollen? → **It is wasted**
+  *Parent does:* Count the points, and talk about the question below.  
+  *Parent says:* How many flowers did you find on your best trip?  
+  *Child mode:* Count your points: 1 for each card after the first, on every trip. How many flowers did you reach on your best trip?
+  - Tried it? See why: When a bee keeps to one kind of flower, this is called flower constancy. The pollen she carries gets to flowers where it can work. And a bee who remembers where her flowers are makes fewer useless visits, just as you did.
+  - Check: A bee carries pumpkin pollen to a marigold. What happens to the pollen that rubs off there? → **It is wasted**
 
 ## Experiments
 ### e1 · Hairy or Smooth: which carrier takes pollen to more flowers? (30 min)
-- **question:** Haldi powder is the pollen, and a row of 15 paper boxes is a row of flowers. One carrier is a fuzzy cotton bud and the other is the smooth end of a plastic pen. After one dip in the haldi, how many boxes does each carrier mark?
-- **predict:** Before you start, guess. How many boxes out of 15 will the cotton bud mark with yellow? How many will the smooth pen mark? Why do you think so?
-- **fair test:** Use the same haldi and the same paper for both carriers. Dip each carrier once, press it into the haldi and turn it once. Knock it once on the rim of the katori, so that loose powder falls off. Press and turn once in each box, with the same gentle push. Never dip again in the middle of a row. Do three rows with each carrier, because one row can be a fluke. Use a fresh cotton head for each row, and wipe the pen dry before each row. Only the carrier changes.
-- **safety:** Haldi stains cloth and some table tops. Work on newspaper and wear old clothes.
-- **record:** Draw a table with two rows, one for the cotton bud and one for the pen. Write the number of boxes marked in each of the three tries. Then write the middle value of the three.
+- **question:** Haldi powder is our pollen, and a row of 15 small boxes on paper is a row of 15 flowers. We dip a fuzzy cotton bud into the haldi once, and then press it in one box after another. We do the same with the smooth end of a pen. How many boxes will each of them mark before the haldi runs out?
+- **predict:** Before you start, guess. How many of the 15 boxes will the cotton bud mark with yellow, and how many will the pen mark? Why do you think so?
+- **fair test:** We want to know if being fuzzy or smooth makes a difference, so that must be the only thing that is different. Use the same haldi and the same paper for both. Press each one into the haldi once and turn it once, then knock it once on the rim of the katori, so that loose powder falls off. In every box, press and turn once, and press equally softly each time. Don't dip again in the middle of a row. Do three rows with each, because one row can come out odd by chance. Use a fresh cotton head for each row, and wipe the pen dry before each row.
+- **safety:** Haldi stains clothes and some tables. Work on newspaper and wear old clothes. Don't blow on the powder, because it stings in the eyes.
+- **record:** Draw a table with two rows, one for the cotton bud and one for the pen. For each try, write how many boxes were marked. In the last column write the middle value: put your three numbers in order, and take the one in the middle.
 - **results table:** Carrier | Boxes marked in try 1 | Boxes marked in try 2 | Boxes marked in try 3 | Middle value
 - **s1 (3 min)**  
-  *Parent does:* Show your child the haldi, a cotton bud and the pen. Explain the test. Ask for the two guesses and the reason, and write them down.  
-  *Parent says:* The haldi is our pollen. Each box will be one flower. We dip a carrier once and then visit 15 flowers in a row. How many boxes will the cotton bud mark? How many will the pen mark? Why do you think so?  
-  *Child mode:* Haldi is the pollen. Guess how many boxes each carrier will mark. Why?
-  - Ask: Why do you think that carrier will mark more boxes? (good: The cotton is fluffy, so more powder will stick.; The pen is smooth, so the powder will slide off.; The cotton has gaps where the powder can hide.)
-  - Note: Do not correct the guess. Any guess with a reason is a good start. Many children expect both carriers to run out after two or three boxes.
+  *Parent does:* Show your child the haldi, a cotton bud and the pen, and tell them about the test. Write down both guesses and the reason.  
+  *Parent says:* How many boxes do you think the cotton bud will mark? And the pen? Why?  
+  *Know this first:* Many flowers need pollen from another flower before they can make seeds. Insects carry it on their bodies. Some insects are hairy and some are smooth.  
+  *Child mode:* We want to find out who can carry pollen to more flowers, someone fuzzy or someone smooth. Haldi is the pollen. A row of 15 paper boxes is 15 flowers. The fuzzy carrier is a cotton bud, and the smooth one is the back end of a pen. Each is dipped only once and then goes from box to box. How many boxes will each one mark? Write down your two guesses and your reason.
+  - Ask: Why do you think that one will mark more boxes? (good: Any reason is fine now. For example: the powder will stick in the fluff.; Or: the pen is hard, so it will press the powder on better.)
+  - Note: Don't say whether the guess is right. Many children think that both will run out after two or three boxes.
 - **s2 (5 min)**  
-  *Parent does:* Spread the newspaper. On the white paper, rule 6 rows of 15 boxes, each box 1 centimetre wide. Write Bud beside three rows and Pen beside three rows. Put 1 level teaspoon of haldi in the katori.  
-  *Parent says:* We need six rows of flowers. Three rows are for the cotton bud and three are for the pen.  
-  *Child mode:* Rule 6 rows of 15 boxes. Label three rows Bud and three rows Pen.
-  - Ask: Why three rows for each carrier? (good: One try can be a fluke.; If three tries agree, we can trust the result more.)
-  - Note: A page from a maths notebook with squares saves the ruling. The boxes only need to be about the width of a fingertip.
+  *Parent does:* Spread the newspaper. Help your child to draw 6 rows of 15 boxes, each box 1 centimetre wide. Write Bud next to three rows and Pen next to three rows. Put 1 level teaspoon of haldi in the katori.  
+  *Parent says:* Each box is one flower. Three rows are for the cotton bud and three are for the pen.  
+  *Child mode:* Put newspaper on the table. On white paper, draw 6 rows with 15 boxes in each row. Every box is 1 centimetre wide and stands for one flower. Write Bud next to three rows and Pen next to the other three. Put 1 level teaspoon of haldi in a katori.
+  - Ask: Why do we need three rows for each carrier, and not one? (good: One row can come out odd by chance.; If all three are alike, we can trust them more.)
+  - Note: A page with squares from a maths notebook saves the drawing. Use squares that are about as wide as a fingertip.
 - **s3 (6 min)**  
-  *Parent does:* Press one cotton head into the haldi and turn it once. Knock the stick once on the rim. Press and turn the head once in box 1, then in box 2, and on to box 15. Do the second and third Bud rows with fresh cotton heads.  
-  *Parent says:* Dip once, turn once and knock once. Now visit every flower in the row. Press, turn and move on. Use the same gentle push each time, and do not dip again.  
-  *Child mode:* Dip the cotton bud once. Press and turn in each box. Do not dip again.
-  - Note: Let your child do all the pressing, so that the push is the same for both carriers. The marks get fainter along the row. That is expected.
+  *Parent does:* Let your child press one cotton head into the haldi, turn it once and knock it once on the rim. They press and turn it once in box 1, then box 2, and so on to box 15. Use a fresh cotton head for the second row and for the third.  
+  *Parent says:* Dip it once, turn it once and knock it once. Now go to every box, and don't dip again.  
+  *Child mode:* Press the cotton bud into the haldi, turn it once, and knock it once on the rim of the katori. Press and turn it once in box 1, then in box 2, and go on until box 15. Don't dip again, even if the yellow gets pale. Do the other two Bud rows in the same way, each with a fresh cotton head.
+  - Note: Let your child do all the pressing, so that it is equally soft for both carriers.
 - **s4 (5 min)**  
-  *Parent does:* Wipe the back end of the pen with the dry cloth. Press it into the haldi, turn it once and knock it once on the rim. Press and turn once in each box of a Pen row. Wipe the pen and repeat for the other two Pen rows.  
-  *Parent says:* Now the smooth carrier. Do everything exactly as before. Dip once, turn once and knock once. Then press and turn in every box.  
-  *Child mode:* Wipe the pen. Dip it once. Press and turn in each box.
-  - Note: The pen end must be dry. A damp or oily pen picks up a thick coat of haldi, and the test then compares wet with dry.
-  - Check: In the Hairy or Smooth test, why do you knock each carrier once on the rim? → **So loose powder falls off both**
+  *Parent does:* Your child wipes the back end of the pen with the dry cloth, presses it into the haldi, turns it once and knocks it once. They press and turn it once in each box of a Pen row. Wipe the pen again before each of the other two rows.  
+  *Parent says:* Now do the same with the smooth end of the pen.  
+  *Child mode:* Wipe the back end of the pen dry. Press it into the haldi, turn it once and knock it once on the rim. Then press and turn it once in each of the 15 boxes of a Pen row, without dipping again. Wipe it dry and do the other two Pen rows.
+  - Note: The pen must be dry and not oily. A damp pen picks up a thick coat of haldi, and then you are comparing wet with dry.
+  - Check: Why do you knock each carrier once on the rim of the katori? → **So that loose powder falls off both of them**
 - **s5 (4 min)**  
-  *Parent does:* Hold the paper at arm's length. In each row, count the boxes where your child can see yellow. Write the six numbers in the table. For each carrier, circle the middle value of the three.  
-  *Parent says:* Hold the paper out at arm's length. A box counts if you can see yellow from there. Count each row and write the number. Which of the three numbers is in the middle?  
-  *Child mode:* Hold the paper far out. Count the yellow boxes in each row.
-  - Note: The middle value is the one left when you cross out the biggest and the smallest. In most homes the cotton bud marks 8 to 15 boxes and the pen marks 1 to 4. Write what you really get.
+  *Parent does:* Your child holds the paper at arm's length and counts the boxes with yellow in each row. Write the six numbers in the table. For each carrier, circle the middle number of the three.  
+  *Parent says:* A box counts if you can see yellow in it from there. How many are there in this row?  
+  *Child mode:* Hold the paper as far away as your arm reaches. In each row, count the boxes where you can still see yellow, and write the number in your table. Then find the middle number for the Bud and for the Pen: put the three numbers in order and take the one between the other two.
+  - Note: In most homes the cotton bud marks about 8 to 15 boxes and the pen about 1 to 4. Write down what you really get, even if it's different.
 - **s6 (6 min)**  
-  *Parent does:* Look at the table together. Ask your child to say what they thought would happen, what they saw, and why they think it happened. After they have answered, read them the explanation in the note below.  
-  *Parent says:* Say what you thought would happen. Say what you saw. Then say why you think it happened. Which carrier is more like a bee? What does a bee have that the pen does not?  
-  *Child mode:* Say what you thought would happen. Say what you saw. Say why.
-  - Ask: Where on the cotton bud did the haldi stay? (good: Between the threads of the cotton.; Deep inside the fluff, and it came out a little at a time.)
-  - Ask: A bee is hairy and a beetle's back is smooth and shiny. Which is likely to carry more pollen? (good: The bee, because pollen catches in her hairs.)
-  - Note: The reason: cotton is made of thousands of fine threads, and powder is held in the gaps between them. Each press lets a little out, so the marks go on for many boxes. The smooth pen holds powder only on its skin, and the first one or two presses take it all. A bee is covered in hairs, and each hair is branched like a tiny feather. Pollen catches among the hairs and comes off a little at a time, flower after flower. Keep the sheet. It is used again in the worksheets.
-  - Think: The cotton bud did not put all its haldi in box 1. Why is that good for flowers 2 to 15?
+  *Parent does:* Look at the table together. Your child says what they guessed, what they saw and why they think it happened. Open the explanation after that.  
+  *Parent says:* What did you think would happen, and what did you see? Why do you think it was like that?  
+  *Child mode:* Look at your two guesses and at your table. Which one marked more boxes? Why do you think so? Look at the cotton bud closely: where is the haldi now? Then think which of the two is more like a bee.
+  - Ask: Where on the cotton bud did the haldi stay? (good: Between the threads of the cotton.; Deep inside, and it came out a little at a time.)
+  - Ask: A bee is hairy and many beetles have a smooth, shiny back. Who is likely to carry more pollen? (good: The bee, because pollen gets caught between her hairs.)
+  - Tried it? See why: Cotton is made of very many thin threads, and the haldi goes into the gaps between them. At each press only a little comes out, so there is some left for many boxes. On the pen all the haldi sits on the outside, so most of it comes off in the first one or two boxes. A bee is like the cotton bud. She is covered with hairs, and each hair has small branches where pollen gets caught, so she can leave a little pollen at one flower after another. But your test had cotton and plastic in it and no insects. Scientists who counted the pollen on real insects also found that the hairier ones carry more.
+  - Note: If your numbers came out the other way, check whether the pen was damp or the cotton was pressed harder. Keep the sheet for the worksheets.
+  - Think: The cotton bud didn't leave all its haldi in box 1. Why is that good for flowers 2 to 15?
 ### e2 · The Clean-up Count: how fast do ants clear 20 crumbs? (30 min)
-- **question:** Twenty small crumbs are left on a paper near an ant line. How many minutes pass before all 20 are gone? Do the crumbs go at a steady speed, or does the work start slowly and then speed up?
-- **predict:** Before you start, guess. How many minutes will the ants take to clear all 20 crumbs? Will the crumbs go at the same speed all the time, or faster later? Why do you think so?
-- **fair test:** Use 20 crumbs of the same food and the same size on each of two paper squares. Put paper A on the floor, about 30 centimetres from the ant line. Put paper B on an upturned katori standing in a plate of water, so that ants cannot reach it. Paper B shows whether crumbs vanish with no ants. Count every 5 minutes by the clock. Do not touch the papers, blow on the ants or stand in their path.
-- **record:** Draw a table with nine rows, for 0, 5, 10, 15, 20, 25, 30, 35 and 40 minutes. At each time, write the number of ants on paper A and the number of crumbs left on each paper. Then draw a line graph of the crumbs left on paper A.
+- **question:** We leave 20 small crumbs on a paper near a line of ants. How many minutes will it take until all 20 are gone? And will the crumbs go equally fast all the time, or faster at some times than at others?
+- **predict:** Before you start, guess. How many minutes will the ants need for all 20 crumbs? Will it go equally fast all the time? Why do you think so?
+- **fair test:** Put 20 crumbs of the same food and the same size on each of two papers. Paper A lies on the floor near the ants. Paper B stands in water, where ants can't reach it. Everything else is the same for both, so if the crumbs go from A and stay on B, we know it was the ants. Count every 5 minutes by the clock. Don't touch the papers, don't blow on the ants and don't stand in their way.
+- **safety:** Don't touch the ants, and keep bare feet and hands away from them, because some kinds bite or sting. Big red ones and tree ants are best left alone: use small house ants. Pour the water away when you finish, so that mosquitoes can't lay eggs in it.
+- **record:** Draw a table with nine rows for 0, 5, 10, 15, 20, 25, 30, 35 and 40 minutes. At each time, write how many ants are on paper A and how many crumbs are left on A. At the end, count the crumbs on paper B. Then draw a line graph of the crumbs left on paper A.
 - **results table:** Minutes since the start | Ants on paper A | Crumbs left on paper A | Crumbs left on paper B
 - **s1 (3 min)**  
-  *Parent does:* Find a place where ants are walking. Show your child the crumbs. Ask for the guesses and the reason, and write them down.  
-  *Parent says:* We will leave 20 crumbs near these ants. How many minutes will they take to clear all 20? Will the crumbs go at a steady speed, or faster later? Why do you think so?  
-  *Child mode:* Guess how long the ants need for 20 crumbs. Steady, or faster later? Why?
-  - Ask: What has to happen before the first crumb goes? (good: An ant has to find the paper.; She has to tell the others, or lead them there.)
-  - Note: Do not correct the guess. If you see no ants indoors, try a balcony, a doorstep or the foot of a tree near your gate. Evening is often a busy time for ants.
+  *Parent does:* Find a place where ants are walking. Show your child the crumbs, and write down the guesses and the reason.  
+  *Parent says:* How many minutes do you think they will need for all 20? Why?  
+  *Child mode:* We want to find out how fast ants clear up food. Look for a place where small ants are walking in a line: a kitchen corner, a window sill, a balcony or a doorstep. Soon you will leave 20 crumbs near them. How many minutes will they need to take all 20? Will the crumbs go equally fast all the time? Write down your guess and your reason.
+  - Ask: What has to happen before the first crumb can go? (good: An ant has to find the paper.)
+  - Note: Don't say whether the guess is right. If there are no ants indoors, try a balcony, a doorstep or the foot of a tree. Evening is often a busy time for them.
 - **s2 (5 min)**  
-  *Parent does:* Count 20 crumbs onto each paper and spread them out. Lay paper A on the floor, 30 centimetres from the ant line. Stand the katori upside down in the plate of water, and lay paper B on top. Start the timer.  
-  *Parent says:* Paper A is for the ants. Paper B stands in water, so no ant can get to that paper.  
-  *Child mode:* Put 20 crumbs on each paper. Paper A goes near the ants. Paper B stands in water.
-  - Ask: What will paper B tell us? (good: Whether crumbs disappear when no ants come.; If B keeps all 20, then the ants took the crumbs from A.)
-  - Note: Each crumb should be small enough for one small ant to carry, about the size of a sesame seed. Fresh grated coconut works well in most homes.
+  *Parent does:* Count 20 crumbs onto each paper and spread them out. Lay paper A on the floor, 30 centimetres from the ants. Put 1 centimetre of water in the plate, stand the katori upside down in it and lay paper B on top. Start the timer.  
+  *Parent says:* Ants can walk to paper A. They can't get to paper B, because there is water all around it.  
+  *Child mode:* Make crumbs as small as a sesame seed. Put 20 on paper A and 20 on paper B, spread out. Lay paper A on the floor, 30 centimetres from the ants. Pour water into the plate, 1 centimetre deep, stand the katori upside down in it, and lay paper B on top. Check that paper B doesn't touch the water or the edge of the plate. Start the timer.
+  - Ask: Why do we need paper B, if no ant can get there? (good: To see if crumbs also disappear when no ants come.)
+  - Note: One small ant should be able to carry a crumb alone. Fresh grated coconut works well in most homes.
 - **s3 (10 min)**  
-  *Parent does:* Every 5 minutes for 40 minutes, count the ants on paper A and the crumbs left on it. Write both numbers. Between counts, do something else nearby, such as the term cards.  
-  *Parent says:* Five minutes have passed. Count the ants on the paper, then the crumbs. Write both. Watch one ant closely. Where does she go with her crumb?  
-  *Child mode:* Every 5 minutes, count the ants and the crumbs. Write both numbers.
-  - Note: If no ant has found paper A after 15 minutes, slide it to a hand's width from the ant line. Then start the clock again. Some kinds of ant eat at the paper and carry little away. Then the count of ants is your main result. If crumbs are still left after 40 minutes, go on counting for another 20 minutes.
+  *Parent does:* Every 5 minutes for 40 minutes, count the ants on paper A and the crumbs left on it, and write both numbers. Do something else nearby in between.  
+  *Parent says:* Five minutes are over. How many ants are on the paper now, and how many crumbs are left?  
+  *Child mode:* Every 5 minutes, count the ants on paper A and then the crumbs that are left on it. Write both numbers in your table. Do this until 40 minutes are over. In between, choose one ant who has a crumb and watch where she goes with it.
+  - Note: If no ant has found paper A after 15 minutes, move it to a hand's width from the ants and start the clock again. Some kinds of ant eat at the paper and carry little away. Then the number of ants is your main result. If crumbs are left after 40 minutes, count for 20 minutes more.
   - Wait: Count every 5 minutes for 40 minutes
 - **s4 (2 min)**  
-  *Parent does:* At the end, count the crumbs on paper B. Write the number in the table.  
-  *Parent says:* Now count the crumbs on paper B, the one in the water. How many are left? What does that tell us about paper A?  
-  *Child mode:* Count the crumbs on paper B. Are all 20 still there?
-  - Check: In the Clean-up Count, paper B still has 20 crumbs. What does that show? → **Ants removed the crumbs from paper A**
+  *Parent does:* At the end, your child counts the crumbs on paper B and writes the number in the table.  
+  *Parent says:* How many are left here? What does that tell us about paper A?  
+  *Child mode:* Now count the crumbs on paper B, the one in the water, and write the number in your table. What does paper B tell you about the crumbs on paper A?
+  - Check: Suppose paper B still has all its 20 crumbs at the end, and paper A has none. What does that show? → **Ants took the crumbs from paper A**
 - **s5 (5 min)**  
-  *Parent does:* Draw a line graph. Put minutes along the bottom, from 0 to 40. Put crumbs left up the side, from 0 to 20. Mark a dot for each count and join the dots.  
-  *Parent says:* Put a dot for each count and join the dots. Look at the shape of the line. Where is it flat? Where is it steepest?  
-  *Child mode:* Graph the crumbs left, or tell your grown-up when they went fastest.
-  - Note: A steep part of the line means crumbs were going fast. A flat part means few crumbs were going.
+  *Parent does:* Help your child to draw a line graph, with minutes along the bottom from 0 to 40 and crumbs left up the side from 0 to 20. They put a dot for each count and join the dots.  
+  *Parent says:* At 0 minutes there were 20 crumbs, so where does the first dot go?  
+  *Know this first:* A line graph shows how a number changes with time. Here, each dot is one of your counts. You go along the bottom to the minute, then up to the number of crumbs left.  
+  *Child mode:* Draw a line along the bottom of a page and mark 0, 5, 10 and so on up to 40. Those are the minutes. Draw a line up the left side and mark 0 to 20. That is the number of crumbs left on paper A. Put one dot for each count, and join the dots. Where does your line go down the most?
+  - Tried it? See why: Where the line goes down steeply, many crumbs went in those 5 minutes. Where it's flat, none or very few went.
+  - Note: Your child can also just tell you from the table in which 5 minutes the most crumbs went.
 - **s6 (5 min)**  
-  *Parent does:* Look at the table and the graph together. Ask your child to say what they thought would happen, what they saw, and why they think it happened. After they have answered, read them the explanation in the note below.  
-  *Parent says:* Say what you thought would happen. Say what you saw. Then say why you think it happened. When were the most ants on the paper? When did the crumbs go fastest?  
-  *Child mode:* Say what you thought would happen. Say what you saw. Say why.
-  - Ask: Why did the crumbs go slowly at first and faster later? (good: At first only one ant knew about the food.; She brought more ants, so more crumbs were carried at once.)
-  - Ask: Where are the 20 crumbs now, and what will happen to them? (good: In the nest. The workers will feed them to the larvae.; What is left over will go on the nest's rubbish heap.)
-  - Note: In most homes the first ant arrives within 10 minutes, and the crumbs are gone within 30 to 60 minutes. The usual pattern is a slow start and then a rush. The reason: one worker finds the food and goes home, leaving a scent trail. Other workers follow the trail, and each of them strengthens it. So the number of ants at the food grows, and the crumbs go faster. The crumbs are carried into the nest and fed to the larvae. This is recycling: food that fell on your floor becomes new ants, and the leftovers go into the soil. Brush the remaining crumbs outside when you finish.
-  - Think: Nobody asked the ants to clean your floor. Why did they do it?
+  *Parent does:* Look at the table and the graph together. Your child says what they guessed, what they saw and why they think it happened. Open the explanation after that.  
+  *Parent says:* When were the most ants on the paper? When did the crumbs go fastest?  
+  *Child mode:* Compare your guess with your table and your graph. When did the crumbs go slowly, and when did they go fast? How many ants were there at those times? Why do you think it was like that? Brush the last crumbs outside when you finish.
+  - Ask: Why did the crumbs go faster when some time had passed? (good: At first only one ant knew about the food. Later there were many.; More ants can carry more crumbs at once.)
+  - Ask: Where are the crumbs now, and who will eat them? (good: In the nest. The workers will feed them to the larvae.)
+  - Tried it? See why: In most homes it starts slowly and then gets fast. At first only one ant knows about the food. On her way home she leaves tiny drops on the floor that smell. Her sisters follow the smell to the crumbs, and each of them leaves drops too, so the smell gets stronger and more ants come. More ants can carry more crumbs in the same time. Towards the end it may get slow again, because few crumbs are left. And where are the crumbs now? In the nest, where the workers feed them to the larvae. So food that fell on your floor becomes part of young ants. Some kinds of ant don't leave a smell to follow, so perhaps yours did it in another way.
+  - Note: In most homes the first ant comes within 10 minutes, and the crumbs are gone after 30 to 60 minutes. Yours may be different, and that is a result too.
+  - Think: Nobody asked the ants to clean your floor. So why did they do it?
 
 ## Activities
-### a1 · The Kitchen Shelf Test: which foods needed an insect? (15 min)
-- **record:** Two lists: 'An insect was needed' and 'No insect was needed'. Put a star next to each food that you guessed right.
+### a1 · The Kitchen Shelf Test: which foods did insects help to grow? (15 min)
+- **record:** Two lists: 'Insects helped' and 'No insect needed'. Put a star next to each food that you guessed right.
 - **s1 (3 min)**  
-  *Parent does:* Put the twelve foods on the counter. If one is missing, write its name on a slip of paper. Label the two sheets 'An insect was needed' and 'No insect was needed'.  
-  *Parent says:* Some of these foods grew only because an insect carried pollen to a flower. Others needed no insect at all. Before we check, which do you think needed an insect? Why?  
-  *Child mode:* Look at twelve foods. Which ones needed an insect to grow? Guess first.
+  *Parent does:* Put the twelve foods on the counter. If one is missing, write the name on a slip of paper. Write 'Insects helped' on one sheet and 'No insect needed' on the other.  
+  *Parent says:* All of these come from plants. Which of them do you think grew with the help of insects?  
+  *Know this first:* Most plants make flowers, and seeds and fruits grow from the flowers. In many plants this works only after a powder called pollen has come from another flower, and insects bring it while they look for food. But some plants get along without insects.  
+  *Child mode:* Put twelve foods on the counter: rice, atta, ragi or maize, sugar or jaggery, a banana, a potato, mustard seeds, coriander seeds, cardamom, pumpkin or cucumber, mango or mango pickle, and coffee or chocolate. If you don't have one, write the name on a slip of paper. Take two sheets of paper. Write 'Insects helped' on one and 'No insect needed' on the other.
 - **s2 (5 min)**  
-  *Parent does:* Your child puts each food on one of the two sheets and gives a reason. Do not help yet.  
-  *Parent says:* Put each food on a sheet. Tell me your reason each time. I will not say yet whether you are right.  
-  *Child mode:* Put each food on a sheet. Say your reason for each one.
-  - Ask: What made you put that food on the insect sheet? (good: It is a fruit, and fruits come from flowers.; It is a seed, so a flower must have been pollinated.; I have seen bees on that plant.)
-  - Note: Many children put all the plants on one sheet. That is a fine first guess. The checking step shows which plants use wind, and which grow with no pollination.
+  *Parent does:* Your child puts each food on one of the two sheets and gives a reason. Don't help yet.  
+  *Parent says:* Tell me your reason for each one. I won't say yet if it's right.  
+  *Child mode:* Put each food on the sheet where you think it belongs, and say why. Did this plant need insects to bring pollen, or can it grow without them? You don't have to know. Guess, and check in the next step.
+  - Ask: What made you put that food there? (good: It's a fruit, and fruits come from flowers.; I have seen bees on that plant.; I have never seen a flower on it.)
+  - Note: Many children put every plant on the insect sheet. That is a good first guess, and the next step shows which ones don't belong there.
 - **s3 (7 min)**  
-  *Parent does:* Read the answer list in the note below, one food at a time. Your child moves any food that was on the wrong sheet and puts a star by each right guess.  
-  *Parent says:* Let us check them one at a time. Rice first. Rice is a grass, and the wind carries its pollen. So rice needed no insect. Were you right?  
-  *Child mode:* Check each food with a grown-up. Move the ones that were wrong.
-  - Ask: What do the foods on the 'no insect' sheet have in common? (good: Many are grains from grasses, and wind carries their pollen.; Some are grown from pieces of the plant, like potato and sugarcane.)
-  - Note: No insect was needed: rice, wheat, ragi and maize are grasses, and wind carries their pollen. Sugarcane is a grass grown from pieces of stem. The bananas we eat form with no pollination, which is why they have no hard seeds. Potatoes are grown from pieces of potato. An insect was needed: mustard and coriander seeds form after bees and flies visit the flowers. Cardamom needs bees. Pumpkins and cucumbers have separate pollen flowers and fruit flowers, so an insect must carry pollen between them. Mango flowers are pollinated mostly by flies and small bees. Coffee gives more beans with bees, and cocoa needs tiny flies called midges.
-  - Check: Why does a rice plant need no insect to make grains? → **Wind carries rice pollen**
+  *Parent does:* Open the answer list below and read it one food at a time. Your child moves each food that was on the wrong sheet, and puts a star for each right guess.  
+  *Parent says:* Let's check them one at a time. Were you right about rice?  
+  *Child mode:* Have you put all twelve foods on a sheet? Then open the answers below. Check one food after another, move the ones that were on the wrong sheet, and put a star for each right guess. What do the foods on the 'No insect needed' sheet have in common?
+  - Ask: What do the foods on the 'no insect' sheet have in common? (good: Many are grains, and grains come from grasses.; Some grow from a piece of the plant, like potato and sugarcane.)
+  - Tried it? See why: No insect needed. Rice, wheat and ragi are grasses with tiny flowers, and their pollen mostly falls on the sticky part of the same flower. Maize pollen is carried by the wind. Sugar and jaggery come from sugarcane, and new sugarcane grows from a piece of the stem. The bananas we buy grow without any pollen. Potatoes grow from a piece of potato. Insects helped. Pumpkins and cucumbers have the pollen in one flower and the small fruit under another, so an insect has to bring it. Cardamom needs bees. Mango flowers get their pollen mostly from flies and small bees, and cocoa flowers from tiny flies called midges. Mustard, coriander and coffee can make some seeds alone, but they make more when insects come.
+  - Note: Give a star for a good reason too, even if the food was on the wrong sheet.
+  - Check: Why does a rice plant need no insect to make grains? → **Its pollen falls on the stigma by itself**
 ### a2 · The Raisin at the Bottom: what does a flower visitor carry away? (15 min)
 - **safety:** Haldi stains cloth. Work on newspaper, wear old clothes and wash your hands afterwards.
-- **record:** A photo or a drawing of your hand after flower 1, and of the paper collar of flower 2 after your visit. Show the yellow marks.
+- **record:** A photo or a drawing of your hand after flower 1, and of the white paper in flower 2 after your visit.
 - **s1 (5 min) · grown-up needed**  
-  *Parent does:* Roll the four cotton buds in haldi. Tape them to the rim of tumbler 1 with their yellow heads leaning in over the mouth. Tape the white paper strip inside the rim of tumbler 2 as a collar. Drop one raisin into each tumbler.  
-  *Parent says:* These tumblers are two flowers of the same kind. The raisin is the nectar. The yellow cotton buds on flower 1 are the anthers, and they hold the pollen. The white collar on flower 2 is the stigma.  
-  *Child mode:* Make two tumbler flowers. One has yellow anthers. One has a white collar.
-  - Note: The cotton heads should lean in far enough that a hand must brush past them. Place the tumblers about one metre apart on the newspaper.
+  *Parent does:* Roll the four cotton buds in haldi. Tape their sticks to the outside of tumbler 1, so that the yellow heads lean in over the opening. Tape the white paper strip around the inside of tumbler 2, just under the rim. Drop one raisin into each. Stand them about one metre apart on newspaper.  
+  *Parent says:* Let's make two flowers of the same kind.  
+  *Know this first:* Two parts of a flower matter here. The anthers make pollen, a fine powder. The stigma is the sticky part that catches pollen. At the bottom of many flowers there is a sweet drink called nectar.  
+  *Child mode:* Build two flowers with a grown-up. Flower 1: roll four cotton buds in haldi and tape them to the rim of a tumbler, with the yellow heads leaning in. They are the anthers with pollen. Flower 2: tape a strip of white paper around the inside of the other tumbler, just under the rim. That is the stigma. Drop a raisin into each one. That is the nectar.
+  - Note: The yellow heads should lean in so far that a hand has to push past them.
 - **s2 (4 min)**  
-  *Parent does:* Ask for a guess. Then your child reaches into flower 1 with one hand, takes the raisin and looks at the hand.  
-  *Parent says:* You are a bee, and you want only the raisin. What do you think will happen to your hand? Now reach in and take it.  
-  *Child mode:* You are a bee. Reach into flower 1 for the raisin. Look at your hand.
-  - Ask: You only wanted the raisin. What else did you get? (good: Haldi on my hand.; Pollen, though I was not trying to take any.)
+  *Parent does:* Ask for a guess. Then your child reaches into flower 1 with one hand and takes out the raisin.  
+  *Parent says:* You are a bee, and all you want is the raisin. Go and get it.  
+  *Child mode:* You are a bee, and you only want the sweet raisin. What do you think will happen to your hand? Reach into flower 1, take the raisin from the bottom and look at your hand on all sides. Put the raisin aside and don't wipe your hand.
+  - Ask: You only wanted the raisin. What else did you get? (good: Haldi on my hand.; Pollen, and I wasn't even trying to take it.)
 - **s3 (6 min)**  
-  *Parent does:* Without wiping the hand, your child reaches into flower 2 for the second raisin. Look at the white collar together. Your child points to the yellow on the hand and on the collar, or takes a photo of each. Then both wash hands and eat the raisins.  
-  *Parent says:* Do not wipe your hand. Fly to flower 2 and take the raisin. Now look at the white collar. What is on it?  
-  *Child mode:* Do not wipe your hand. Take the raisin from flower 2. Look at the collar.
-  - Note: This is the heart of pollination. The visitor comes for food. The flower places its anthers and its stigma where the visitor must brush past them.
-  - Check: In the Raisin at the Bottom, how did haldi reach the white collar of flower 2? → **On the hand that fetched the raisins**
-  - Think: Why does a real flower keep its nectar at the very bottom?
+  *Parent does:* With the same hand, not wiped, your child takes the raisin out of flower 2. Look at the white paper together. Then wash hands, and eat clean raisins from the packet.  
+  *Parent says:* Fly to flower 2 and take that raisin too. Now look at the white paper.  
+  *Child mode:* Don't wipe your hand. Fly to flower 2 and take the raisin from the bottom with the same hand. Now look at the white paper inside. What do you see, and how did it get there? Wash your hands when you finish.
+  - Tried it? See why: There is haldi on the white paper. You didn't put it there on purpose, you were only fetching a raisin. Your hand rubbed against the yellow cotton buds in flower 1, and then against the paper in flower 2. A bee carries pollen from flower to flower in the same way, when she goes in for a drink. Pollen getting from an anther to a stigma is called pollination.
+  - Note: If the paper is still white, the opening is too wide for the hand. Push the cotton buds further in, and try again.
+  - Check: How did the haldi get to the white paper in flower 2? → **On the hand that fetched the raisins**
+  - Think: Why might it be good for a flower that the nectar is right at the bottom?
 ### a3 · From One Queen: draw the first year of an ant colony (15 min)
-- **record:** A strip of six boxes, each with a drawing and one line of writing. Under the strip, write one question that you still have.
+- **record:** A strip of six boxes, each with a drawing and one line of writing. Under it, one question that you still have.
 - **s1 (2 min)**  
-  *Parent does:* Rule six boxes in a row across the paper. Number them 1 to 6.  
-  *Parent says:* Every ant colony in the world was started by one queen. Before I read the stages, how do you think she begins? Who feeds her first young?  
-  *Child mode:* Rule six boxes. How do you think one ant starts a colony?
+  *Parent does:* Your child draws six boxes in a row across the paper and numbers them 1 to 6.  
+  *Parent says:* How do you think one ant can start a whole colony? Who feeds her first young?  
+  *Know this first:* A colony is one family of ants in one nest. The queen is the mother, and the workers are her grown-up daughters. Larvae are the young, who can't feed themselves.  
+  *Child mode:* Turn a sheet of paper sideways. Draw six boxes in a row and number them 1 to 6. In them you will draw how one queen ant becomes a big family. She starts alone, with no workers. Who do you think feeds her first young? Say your guess before you go on.
 - **s2 (9 min)**  
-  *Parent does:* Read the six stages in the note below, one at a time. Your child shows each stage in its box. They can draw it quickly or use small things, such as a crumb. They say one line. Write it under the box.  
-  *Parent says:* Here is stage one. Listen, then show it in box 1 and tell me one line. Tell me when you are ready for the next stage.  
-  *Child mode:* Listen to each stage. Show it in a box. Say one line.
-  - Note: Stage 1: after the first heavy rain, winged young queens and males fly out of many nests and mate in the air. Stage 2: a mated queen lands, breaks off her wings and digs a small hole. Stage 3: she seals the hole and lays her first eggs. Stage 4: she eats nothing for weeks, and feeds the first larvae from her own body. Stage 5: the first small workers grow up, open the nest and bring food home. Stage 6: after a year there are hundreds of workers. After some years the colony raises its own winged queens and males.
+  *Parent does:* Read the six stages to your child, or let them read. They draw one in each box and write one line under it. Quick drawings are fine, and they can tell you the line while you write.  
+  *Parent says:* Here is the first one. What will you draw for it?  
+  *Child mode:* Draw one stage in each box, and write one line under it. 1: After the first heavy rain, young queens and males with wings fly out of many nests and mate. 2: One queen comes down, breaks off her wings and digs a small hole. 3: She closes the hole and lays her first eggs. 4: She eats nothing for weeks. She feeds the first larvae with what her own body makes from her old wing muscles. 5: The larvae have grown into small workers. They open the hole and bring food. 6: After about a year there are many workers, and the nest has many rooms.
+  - Note: This is how most of the common ants around our homes do it. In some kinds, several queens start together.
 - **s3 (4 min)**  
-  *Parent does:* Look at the strip together. Ask the questions below. Your child writes one question of their own under the strip.  
-  *Parent says:* Look at box 4 and box 5. Who helps the queen now? What question do you still have about her?  
-  *Child mode:* Look at your six boxes. Point to the box where the first workers appear.
-  - Ask: What changes for the queen when the first workers grow up? (good: She stops doing everything herself.; The workers bring food, and she only lays eggs.)
-  - Check: How does a queen ant feed her very first larvae? → **From her own body's stores**
+  *Parent does:* Look at the strip together and ask the questions. Your child writes one question of their own under the strip.  
+  *Parent says:* Look at box 4 and then at box 5. What is different for the queen?  
+  *Child mode:* Look at your six boxes from the first to the last. Point to the box where the first workers appear. What changes for the queen after that? Write one question under your strip that you still have about ants.
+  - Ask: What changes for the queen when the first workers grow up? (good: She doesn't have to do everything alone any more.; The workers bring food, and she only lays eggs.)
+  - Tried it? See why: Until box 4 the queen has to do everything alone. From box 5 on, her daughters dig, clean, bring food and feed the next larvae, and she only lays eggs. That's why the nest can grow so much faster now.
+  - Check: What does a queen ant feed to her very first larvae? → **What her own body makes from her wing muscles**
 ### a4 · Jumping Pollen: can pollen cross a gap without being touched? (10 min)
-- **record:** Two lines: what happened with the comb before rubbing, and what happened after rubbing.
+- **safety:** Keep your face away from the plate and don't blow, because haldi stings in the eyes.
+- **record:** Two lines: what happened when you held the comb there before rubbing it, and what happened after.
 - **s1 (3 min)**  
-  *Parent does:* Put the haldi and paper bits on the plate. Your child holds the comb 1 centimetre above them, before rubbing it. Ask what they see. Then ask for a guess about the rubbed comb.  
-  *Parent says:* Hold the comb just above the haldi. Does anything move? Now we will rub the comb through your hair. What do you think will happen then? Why?  
-  *Child mode:* Hold the comb above the haldi. Does anything move? Guess what rubbing will do.
+  *Parent does:* Put the haldi and the paper bits on the plate. Your child holds the comb 1 centimetre above them without rubbing it first. Ask what they see, and then what they think rubbing will change.  
+  *Parent says:* Does anything move? What do you think will happen if we rub the comb first?  
+  *Child mode:* Can powder get onto something that never touches it? Put a pinch of haldi and a few tiny bits of tissue paper on a steel plate. Hold a plastic comb about 1 centimetre above them, without touching. Does anything move? Now guess what will change if you rub the comb on dry hair first.
 - **s2 (4 min)**  
-  *Parent does:* Your child rubs the comb through dry hair ten times, or rubs it hard on the cloth. They hold it 1 centimetre above the haldi and the paper bits at once.  
-  *Parent says:* Rub ten times, then hold the comb close at once. Do not touch the powder. Look along the teeth of the comb.  
-  *Child mode:* Rub the comb ten times. Hold it just above the haldi. Look closely.
-  - Note: The paper bits usually jump first, and yellow specks follow. On a damp monsoon day this may fail, because the charge leaks away. Try again in a dry room under a fan, or on another day.
+  *Parent does:* Your child rubs the comb through dry hair ten times, or hard on a dry woollen or polyester cloth. Go straight on to the next step.  
+  *Parent says:* Rub ten times, and then hold it over the plate straight away.  
+  *Child mode:* Comb your dry hair ten times, quickly. If your hair is oiled, rub the comb hard on a dry woollen or polyester cloth instead. Don't put the comb down, and go straight to the next step.
+  - Note: On a damp day in the monsoon this may not work. Try again under a fan, in a dry room or on another day.
 - **s3 (3 min)**  
-  *Parent does:* Talk about what happened. Then read the explanation in the note below.  
-  *Parent says:* Say what you thought would happen. Say what you saw. The comb never touched the haldi. So how did the haldi reach the comb?  
-  *Child mode:* Say what you saw. The comb never touched the haldi.
-  - Ask: How might this help a bee who lands on a flower? (good: Pollen could jump onto her before she touches it.; She would pick up more pollen.)
-  - Note: Rubbing gave the comb an electric charge, and a charged thing attracts light specks. A bee's body picks up a small charge as she flies through the air. Scientists have filmed pollen jumping a gap of a few millimetres onto a bee. In 2013 a team in Britain also showed that bumblebees can sense the electric charge of a flower.
+  *Parent does:* Your child holds the comb 1 centimetre above the plate again and looks along the teeth. Talk about what they see, and open the explanation after that.  
+  *Parent says:* Look along the teeth of the comb. What do you see?  
+  *Child mode:* Hold the comb 1 centimetre above the haldi and the paper bits again, without touching them. Look closely at the teeth of the comb. What is different from the first time? Remember that the comb never touched the plate.
+  - Ask: First open 'Tried it? See why'. A bee gets a small charge too, when she flies. How might that help a flower? (good: Pollen could jump onto her before she touches it.; She would carry more pollen to the next flower.)
+  - Tried it? See why: Rubbing gives the comb a small electric charge. A thing with a charge pulls very light things towards it, so the bits of paper and some of the haldi jump up. A bee gets a small charge too, just from flying through the air. Scientists have seen pollen jump a few millimetres onto a bee before she touched it. In 2013 a team in Britain also showed that bumblebees can feel the charge of a flower.
+  - Note: The bits of paper usually jump first, and a few yellow specks follow.
 
 ## Projects
 ### p1 · A Flower Calendar for Our Street: three days (40 min, 3 days)
-- **record:** A chart with the twelve months across the top and one row for each plant. Colour the months in which that plant flowers. Circle any month with no flowers at all.
-- **schedule:** day 1: List every tree and plant you can see from your home or on your way to the shop. (10 min); day 2: Ask an elder in which months each one flowers. Watch one flowering plant for five minutes. (15 min); day 3: Draw the calendar and find the hungry months. (15 min)
+- **record:** A chart with the twelve months across the top and one row for each plant. Colour the months when that plant is in flower, and circle any month with no flowers at all.
+- **schedule:** day 1: List every tree and plant you can see from your home or on your way to the shop. (10 min); day 2: Ask an elder in which months each one flowers. Watch one flowering plant for five minutes. (15 min); day 3: Draw the calendar and find the months with few flowers. (15 min)
 - **s1 (10 min)**  
-  *Parent does:* Day 1. Look out of every window, and look around on your way to the shop. List up to ten trees and plants. Balcony pots count. If your child does not know a name, they pick up one fallen leaf or take a photo of the plant.  
-  *Parent says:* A bee colony must find flowers in every month, or the bees go hungry. Let us list the plants near us that could feed them. Which ones have you seen in flower?  
-  *Child mode:* List ten trees and plants near your home. If you lack a name, take a photo or a leaf.
-  - Note: Common city trees that feed bees well are neem, drumstick, coconut, tamarind, jamun, gulmohar and copper pod. Tulsi, curry leaf and coriander left to flower feed them too. You need no garden for this project.
+  *Parent does:* Look out of every window with your child, and look around on your way to the shop. List up to ten trees and plants. Pots count too. If nobody knows the name, take a photo or pick up a fallen leaf.  
+  *Parent says:* Which plants can you see? Have you ever seen this one with flowers?  
+  *Know this first:* Bees and many other insects live on food from flowers. A bee colony has to eat in every month of the year, so somewhere near them something should always be in flower.  
+  *Child mode:* In three days you will make a calendar that shows if bees near your home can find flowers all year. Today, list up to ten trees and plants that you can see from your windows or on the way to the shop. Plants in pots count too. If you don't know a name, take a photo or pick up a fallen leaf. Don't taste any plant, and don't touch ones you don't know.
+  - Note: Common city trees with flowers that feed bees are neem, drumstick, coconut, tamarind, jamun and copper pod. Tulsi, curry leaf and coriander feed them too, if you let them flower. You don't need a garden.
 - **s2 (15 min)**  
-  *Parent does:* Day 2. Take the list to an elder, a gardener or a flower seller. Ask in which months each plant flowers, and write the months. If one plant is in flower now and within reach, watch it for five minutes and count the visitors.  
-  *Parent says:* Ask your questions and write down the months. People who have lived here for years know this better than any book. Then let us watch one plant in flower, if we can reach one.  
-  *Child mode:* Ask an elder when each plant flowers. Write the months. Watch one flower.
-  - Note: If no elder knows a plant, write 'not sure' and leave that row pale. If nothing is in flower, skip the watching. The calendar still works.
+  *Parent does:* Take the list to an elder, a gardener or a flower seller, and ask in which months each plant is in flower. If a plant near you is in flower now, watch it together for five minutes from about an arm's length and count the visitors.  
+  *Parent says:* People who have lived here for many years have seen these trees flower again and again. Let's ask them.  
+  *Child mode:* Show your list to an older neighbour, a grandparent, a gardener or a flower seller. Ask in which months each plant is in flower, and write the months next to the name. If one of them is in flower now, watch it for five minutes, standing an arm's length away, and count the insects who come. Don't wave at bees.
+  - Note: If nobody knows about a plant, write 'not sure' and leave that row empty. If nothing is in flower now, skip the watching.
   - Wait: Do this the day after you make the list
 - **s3 (15 min)**  
-  *Parent does:* Day 3. Draw the chart: twelve months across the top and one row for each plant. Colour the flowering months. Count the plants in flower in each month and write the number at the bottom.  
-  *Parent says:* Colour each plant's flowering months. Now count down each column. Which month has the most flowers? Is there a month with none? What could a family grow to fill that month?  
-  *Child mode:* Colour the flowering months. Which month has the fewest flowers?
-  - Ask: What happens to a bee colony in a month with no flowers? (good: The bees live on their stored honey.; If the store runs out, the colony goes hungry or moves away.)
-  - Think: Which one plant could your family grow to feed bees in the hungry month?
+  *Parent does:* Draw the chart with twelve months across the top and one row for each plant. Your child colours the months when each plant is in flower, counts the coloured boxes under each month and writes the number at the bottom.  
+  *Parent says:* Which month has the most plants in flower? Is there a month with none?  
+  *Child mode:* Draw a chart. Write the twelve months across the top, and one plant at the start of each row. Colour the months when that plant is in flower. Then count down under each month: how many plants are in flower? Write the number at the bottom. Which month has the fewest? Circle it.
+  - Ask: What happens to a bee colony in a month with no flowers? (good: Honeybees eat their stored honey.; If it isn't enough, they go hungry or move to another place.)
+  - Tried it? See why: In a month with no flowers, a honeybee colony lives on the honey it has stored. If there isn't enough, the bees go hungry, or they fly away to another place. Rock bees do this every year: they move to where plants are in flower. And bees who live alone have no honey store, so they need flowers near them in all the months when they fly.
+  - Think: Which plant could your family grow, so that there is something in flower in that month?
   - Wait: Do this the day after you ask the elder
 
 ## Challenges
 ### c1 · The Buzz Flower: get the pollen out of a closed tube (20 min)
-- **problem:** A brinjal flower keeps its pollen inside closed tubes with one small hole at the tip. A honeybee cannot get the pollen out. A carpenter bee shakes the pollen out by buzzing. Your problem is like hers. A paper tube holds haldi and has one small hole. Get out as much haldi as you can in 10 seconds.
-- **your turn:** Now invent your own way to shake the tube. It must leave the tube whole. Test it for 10 seconds and compare the heap with your best heap so far. Show your method to a grown-up, or draw it, and say why you think it worked or failed.
-- **constraints:** Do not squeeze, tear or open the tube.; Do not make the hole bigger.; Hold the tube with the hole pointing down, over a steel plate.; Each method gets 10 seconds, counted aloud.; Refill the tube to the same level before each method.
-- **general:** Flick the side of the tube with a finger.; Shake the tube up and down.; Knock the tube gently against the edge of the plate.
-- **creative:** Hold the tube against a phone while it vibrates.; Stretch a rubber band over a steel tumbler, rest the tube on the band and pluck the band.; Press the tube lightly against your throat and hum a low, loud note.
+- **problem:** A brinjal flower keeps pollen inside closed tubes, and each tube has only one small hole at the tip. A honeybee gets almost nothing out of it, but a carpenter bee can do it. Now you have the same problem. You have a paper tube with haldi in it and one small hole. How can you get the most haldi out in 10 seconds, without opening the tube?
+- **safety:** Haldi stains, so work on newspaper in old clothes. Keep your face away from the falling powder. Hold the phone away from the plate, so that no powder gets into it.
+- **your turn:** Now think of your own way to get the haldi out. The tube must stay whole. Try it for 10 seconds and compare the heap with your biggest heap so far. Then show it to somebody, or draw it, and say why you think it worked or didn't.
+- **constraints:** Don't squeeze, tear or open the tube.; Don't make the hole bigger.; Hold the tube over a steel plate, with the hole pointing down.; Each way gets 10 seconds. Count them aloud.; Before each way, fill the tube up to the same height again.
+- **general:** Flick the side of the tube with a finger.; Shake the tube up and down.; Knock the tube softly against the edge of the plate.
+- **creative:** Hold the tube against a phone while it vibrates.; Stretch a rubber band over a steel tumbler, rest the tube on the band and pluck the band.; Hold the tube lightly against your throat and hum a low, loud note.
 - **s1 (5 min)**  
-  *Parent does:* Read the problem together. Build the tube as the steps show. Hold it hole-down over the plate without moving, and count to 10.  
-  *Parent says:* This tube is the pollen tube of a brinjal flower. Hold it still with the hole down. Does the powder pour out? What could a bee do to get the powder out?  
-  *Child mode:* Build the tube. Hold it hole-down and count to 10.
-  - Ask: The hole is open, so why does the powder stay inside? (good: The powder sticks to itself and blocks the hole.; Nothing is shaking it loose.)
-  - Note: The hole should be about as wide as a pencil tip. With atta mixed in, the powder clumps and hardly falls while the tube is still. If it pours out freely, make a new tube with a smaller hole.
+  *Parent does:* Read the problem together. Build the tube as the picture shows, hold it over the plate with the hole down, and count to 10 without moving it.  
+  *Parent says:* Is the powder coming out? What could a bee do?  
+  *Child mode:* Roll an 8 centimetre square of paper around a pencil, tape it and pull the pencil out. Fold one end shut and tape it. Mix 1 teaspoon of haldi with 1 teaspoon of atta, and fill the tube half full. Cover the open end with tape and poke one small hole in the tape with a pencil tip. Now hold the tube still over a plate, hole down, and count to 10. What comes out?
+  - Ask: The hole is open. So why does most of the powder stay inside? (good: The powder sticks together and blocks the hole.; Nothing is shaking it loose.)
+  - Note: The hole should be as wide as a pencil tip. With atta in it, the powder sticks together and hardly falls while the tube is still. If it all runs out, make a new tube with a smaller hole.
 - **s2 (6 min)**  
-  *Parent does:* Try the three usual methods, 10 seconds each. Refill the tube before each. Make a separate heap on the plate for each method and label the heaps.  
-  *Parent says:* Try a flick, then a shake, then a knock. Count ten seconds for each. Keep the heaps apart, so that we can compare them.  
-  *Child mode:* Try a flick, a shake and a knock. Make one heap for each.
+  *Parent does:* Your child tries the three ways, 10 seconds each. Fill the tube up again before each one. Keep a separate heap for each way, with a label.  
+  *Parent says:* Ten seconds for each way. Keep the heaps apart, so that we can compare them.  
+  *Child mode:* Try three ways, 10 seconds each: flick the tube with a finger, shake it up and down, and knock it softly on the edge of the plate. Fill it half full again before each one. Let each heap fall on a different place on the plate, and write the name next to it on a slip of paper.
 - **s3 (5 min)**  
-  *Parent does:* Try the creative methods. Set the phone to vibrate and hold the tube against it. Try the rubber band, and try humming. Make a heap for each.  
-  *Parent says:* A carpenter bee does not flick the flower. She buzzes her flight muscles a few hundred times each second. Which of our methods is most like her buzz? Let us test it.  
-  *Child mode:* Now try a buzzing phone, a plucked rubber band and a hum.
-  - Note: Fast, small shakes often free more powder than slow, big ones. Results vary with the tube and the phone, so let the heaps decide.
+  *Parent does:* Your child tries the three other ways: a phone that vibrates, a plucked rubber band and a hum. Each gets 10 seconds and a heap with a label.  
+  *Parent says:* Which of these shakes the tube fastest?  
+  *Child mode:* Try three more ways, 10 seconds each, and make a heap for each. Hold the tube against a phone that vibrates. Rest it on a rubber band stretched over a tumbler, and pluck the band. Hold it lightly against your throat and hum a low, loud note, and feel how your throat shakes.
+  - Note: Results are different for each tube and each phone. Let the heaps decide.
 - **s4 (4 min)**  
-  *Parent does:* Compare all the heaps. Your child invents one more method and tests it. They draw it or show it to you.  
-  *Parent says:* Which heap is biggest? Was a fast, small shake better than a slow, big one? Now invent your own method and test it.  
-  *Child mode:* Which heap is biggest? Invent your own method and test it.
-  - Check: Why can a carpenter bee get pollen from a brinjal flower when a honeybee cannot? → **She shakes the flower by buzzing**
+  *Parent does:* Compare all the heaps. Your child thinks of one more way, tries it, and shows or draws it.  
+  *Parent says:* Which heap is the biggest? Why do you think that way worked best?  
+  *Child mode:* Look at your six heaps. Which one is the biggest, and how was the tube shaken? Now think of your own way, try it for 10 seconds, and compare. Show it to somebody or draw it.
+  - Tried it? See why: A carpenter bee holds the flower tightly and buzzes with the muscles she flies with. Her body shakes a few hundred times in a second, and the flower shakes with her. Small, fast shakes like that break up the clumps, and the grains fly out of the hole. In your test, maybe another way won. Your tube is much bigger than the one in the flower, and haldi with atta is stickier than brinjal pollen.
+  - Check: Why can a carpenter bee get the pollen out of a brinjal flower when a honeybee can't? → **She shakes the flower by buzzing**
 
 ## Worksheets
 ### Colonies, pollination and recycling (core, 16 questions)
 1. (mcq) Who lays the eggs in a honeybee colony?  
    Options: The workers / The drones / The larvae / The queen  
-   **Answer:** The queen. *Why:* The queen is the mother of the colony, and laying eggs is her work. Drones are males who only mate. Larvae are the young.
-2. (mcq) The worker ants in one line on a wall are mostly what to each other?  
+   **Answer:** The queen. *Why:* The queen is the mother, and she lays the eggs. Drones are males, who mate with new queens. Larvae are the young.
+2. (mcq) What are the ants in one line on your wall to each other?  
    Options: Strangers / Brothers / Mothers and daughters / Sisters  
-   **Answer:** Sisters. *Why:* Workers are daughters of the same queen, so they are sisters. If you chose brothers, remember that worker ants are female.
-3. (fill) The moving of pollen from an anther to a stigma is called ____.  
-   **Answer:** ['pollination']. *Why:* Pollination must happen before a flower can grow seeds and fruit.
-4. (fill) The sweet liquid that flowers make, and that insects drink for energy, is called ____.  
-   **Answer:** ['nectar']. *Why:* Nectar is mostly sugar and water. Honeybees dry it into honey.
+   **Answer:** Sisters. *Why:* They are all workers, and workers are daughters of the same queen. So they are sisters. Worker ants are female, so they can't be brothers.
+3. (fill) When pollen gets from an anther to a stigma, this is called ____.  
+   **Answer:** ['pollination']. *Why:* Only after this can a flower make seeds and a fruit.
+4. (fill) The sweet drink that flowers make, and that insects come for, is called ____.  
+   **Answer:** ['nectar']. *Why:* Nectar is mostly sugar and water. Honeybees dry it until it is honey.
 5. (truefalse) All the worker bees in a hive are female.  
-   **Answer:** True. *Why:* True. Workers are daughters of the queen. The few males are called drones, and they do no nest work.
-6. (truefalse) Rice needs bees to carry its pollen.  
-   **Answer:** False. *Why:* False. Rice is a grass, and the wind carries its pollen. Rice, wheat and maize need no insect.
-7. (match) Match each part of a flower to what it does.  
-   **Answer:** Anther → Makes pollen; Stigma → Catches pollen; Nectar → Feeds the visitor; Petal → Shows where the food is. *Why:* The anther and the stigma do the work of making seeds. The nectar and the petals bring the insect who carries the pollen between them.
-8. (sort) Sort these foods. Did the plant need an insect pollinator, or not?  
-   **Answer:** pumpkin → Needed an insect; mango → Needed an insect; cardamom → Needed an insect; mustard seeds → Needed an insect; rice → Needed no insect; wheat → Needed no insect; banana → Needed no insect; potato → Needed no insect. *Why:* Rice and wheat are grasses, and wind carries their pollen. The bananas we eat form with no pollination, and potatoes grow from pieces of potato. The other four set fruit or seed after insects visit.
-9. (order) Put these steps in order, to show how a queen ant starts a colony.  
-   **Answer:** ['She flies out after rain and mates', 'She lands and breaks off her wings', 'She digs a hole and seals herself in', 'She lays eggs and feeds the first larvae from her own body', 'Her first daughters open the nest and bring food']. *Why:* The queen does everything alone until her first daughters grow up. After that the workers feed her, and she only lays eggs.
-10. (mcq) In the Hairy or Smooth test, why did each carrier get three rows of boxes?  
-   Options: To use up the haldi / One try can be a fluke / To make the paper yellow / Because an insect has three body parts  
-   **Answer:** One try can be a fluke. *Why:* One row might come out odd by chance. If three rows give similar counts, the result can be trusted more.
-11. (mcq) Which insect's young clear away dead animals?  
+   **Answer:** True. *Why:* Yes. The workers are daughters of the queen. The few males are called drones, and they do no work in the nest.
+6. (truefalse) Rice plants need bees to bring their pollen.  
+   **Answer:** False. *Why:* No, they don't. Rice and wheat have tiny flowers, and the pollen mostly falls on the stigma of the same flower.
+7. (match) Match each part of a flower with what it does.  
+   **Answer:** Anther → Makes pollen; Stigma → Catches pollen; Nectar → Feeds the visitor; Petal → Shows where the food is. *Why:* The petals and the nectar bring the insect. On her way to the nectar she rubs against the anthers and the stigma, and so the pollen gets from one to the other.
+8. (sort) Sort these foods. Did insects help the plant to make them, or was no insect needed?  
+   **Answer:** pumpkin → Insects helped; mango → Insects helped; cardamom → Insects helped; mustard seeds → Insects helped; rice → No insect needed; wheat → No insect needed; banana → No insect needed; potato → No insect needed. *Why:* Rice and wheat have tiny flowers, and the pollen mostly falls on the stigma of the same flower. The bananas we buy grow without pollen, and potatoes grow from a piece of potato. Pumpkin, mango and cardamom give very little without insects, and mustard gives more with them.
+9. (order) How does a queen ant start a colony? Put the steps in order.  
+   **Answer:** ['She flies out after rain and mates', 'She lands and breaks off her wings', 'She digs a hole and seals herself in', 'She lays eggs and feeds the first larvae from her own body', 'Her first daughters open the nest and bring food']. *Why:* She does everything alone until her first daughters grow up. After that they feed her, and she only lays eggs.
+10. (mcq) In the Hairy or Smooth test, why did you do three rows with each carrier, and not one?  
+   Options: To use up the haldi / One row can come out odd by chance / To make the paper yellow / Because an insect has three body parts  
+   **Answer:** One row can come out odd by chance. *Why:* If all three rows come out nearly the same, you can trust the result more than if you had only one.
+11. (mcq) Which insect eats dead animals when she is young?  
    Options: A honeybee / A blowfly / A butterfly / A carpenter bee  
-   **Answer:** A blowfly. *Why:* A blowfly lays eggs on a dead body, and her maggots eat the body. Young honeybees eat pollen and honey, and caterpillars eat leaves.
-12. (mcq) What does a worker bee carry home in the baskets on her back legs?  
+   **Answer:** A blowfly. *Why:* A blowfly lays her eggs on a dead animal, and her maggots eat it. Young honeybees eat pollen and honey, and caterpillars, who are young butterflies, mostly eat leaves.
+12. (mcq) A worker bee has a basket of stiff hairs on each back leg. What does she carry home in them?  
    Options: Honey / Wax / Water / Pollen  
-   **Answer:** Pollen. *Why:* She packs pollen into baskets of stiff hairs on her back legs. Pollen is the protein food that makes larvae grow. Nectar is carried inside her body.
-13. (write) Explain in two sentences how a bee pollinates a pumpkin flower while she collects food.  
-   **Answer:** The bee crawls into a pumpkin flower for nectar, and pollen from the anthers sticks to her hairs. At the next pumpkin flower some of that pollen rubs off on the sticky stigma.. *Why:* A strong answer says three things. The bee comes for food, pollen sticks to her body, and the pollen rubs off on another flower's stigma.
-14. (write) In the Clean-up Count, paper B stood on a katori in water. Explain what paper B was for.  
-   **Answer:** Ants could not cross the water, so paper B had crumbs and no ants. It kept all its crumbs. That showed the ants took the crumbs from paper A.. *Why:* A strong answer says that paper B shows what happens with no ants. Then the ants are the only difference between the two papers.
-15. (draw) Draw a bee visiting two flowers. Use arrows to show where pollen is picked up and where it is left.  
-   **Answer:** Two flowers of the same kind with a bee between them. One arrow goes from the anthers of the first flower to the bee, labelled 'picked up'. One arrow goes from the bee to the stigma of the second flower, labelled 'left here'.. *Why:* A strong drawing shows pollen leaving an anther and arriving on a stigma. The bee is the carrier in between.
-16. (sort) Sort these animals into 'insect' and 'not an insect'. Count the legs to help you.  
-   **Answer:** an ant with six legs → Insect; a spider with eight legs → Not an insect; a housefly → Insect; a scorpion with eight legs → Not an insect; a grasshopper → Insect. *Why:* Insects have six legs. Spiders and scorpions have eight legs, so they are not insects.
-### Why insects are good at this work (stretch, 17 questions)
+   **Answer:** Pollen. *Why:* Pollen. It has the protein that larvae need to grow. She carries nectar too, but inside her body.
+13. (write) A bee only wants food. Explain in two or three sentences how pollen still gets from one pumpkin flower to another.  
+   **Answer:** The bee goes into a pumpkin flower to drink nectar, and pollen from the anthers sticks to her hairs. At the next pumpkin flower some of it rubs off on the sticky stigma.. *Why:* A full answer says three things: she comes for food, pollen sticks to her, and it rubs off on the stigma of another pumpkin flower.
+14. (write) In the Clean-up Count, paper B stood in water. Why did we need paper B?  
+   **Answer:** Ants couldn't get to paper B. If its crumbs stay and the crumbs on paper A go, we know that the ants took them.. *Why:* Paper B shows what happens to crumbs when no ants come. Everything else was the same for both papers.
+15. (draw) Draw a bee visiting two flowers of the same kind, like the two in the picture. Use arrows to show where pollen gets on her and where it comes off.  
+   **Answer:** One arrow goes from the anthers of the first flower to the bee. Another goes from the bee to the stigma of the second flower.. *Why:* A good drawing shows pollen leaving an anther and getting to a stigma, with the bee in between.
+16. (sort) Which of these animals are insects? Count the legs to find out.  
+   **Answer:** an ant with six legs → Insect; a spider with eight legs → Not an insect; a housefly → Insect; a scorpion with eight legs → Not an insect; a grasshopper → Insect. *Why:* Grown insects have six legs. Spiders and scorpions have eight, so they are not insects.
+### Why insects are good at carrying pollen and clearing up (stretch, 17 questions)
 1. (mcq) Why does a hairy insect carry more pollen than a smooth one?  
    Options: Hairs make pollen / Hairs smell sweet / Pollen catches among the hairs / Smooth insects fly faster  
-   **Answer:** Pollen catches among the hairs. *Why:* Pollen grains are held in the gaps between hairs and come off a little at a time. A smooth body holds pollen only on its surface.
+   **Answer:** Pollen catches among the hairs. *Why:* The grains are held in the gaps between the hairs, and a few come off at each flower. On a smooth body they fall off quickly.
 2. (mcq) A bee visits twenty sunflowers in a row and no other flower. What is this habit called?  
    Options: Buzz pollination / Swarming / Scavenging / Flower constancy  
-   **Answer:** Flower constancy. *Why:* Flower constancy means keeping to one kind of flower on one trip. It takes sunflower pollen to sunflowers, where it can work.
-3. (mcq) A brinjal flower keeps its pollen in closed tubes. Which visitor can shake it out?  
+   **Answer:** Flower constancy. *Why:* She keeps to one kind of flower on a trip. So the sunflower pollen on her gets to other sunflowers, where it can work.
+3. (mcq) A brinjal flower keeps pollen inside closed tubes with a small hole at the tip. Who can shake it out?  
    Options: A honeybee / A carpenter bee / A butterfly / An ant  
-   **Answer:** A carpenter bee. *Why:* A carpenter bee grips the flower and buzzes, and the shaking throws the pollen out. Honeybees, butterflies and ants do not buzz flowers.
-4. (mcq) A worker bee lives about six weeks. Why is her colony still there a year later?  
-   Options: The queen does all the work / New workers hatch every day / The workers sleep all winter / Old workers grow young again  
-   **Answer:** New workers hatch every day. *Why:* The queen lays eggs every day in the warm months, and new workers replace those who die. The colony goes on while its members change.
+   **Answer:** A carpenter bee. *Why:* A carpenter bee holds the flower and buzzes, and the shaking throws the pollen out. Honeybees, butterflies and ants don't do that.
+4. (mcq) A worker bee lives for about six weeks. So why is her colony still there a year later?  
+   Options: The queen does all the work / New workers grow up all the time / The workers sleep all winter / Old workers become young again  
+   **Answer:** New workers grow up all the time. *Why:* The queen keeps laying eggs, and the young workers take over from the ones who die. The bees in the nest change, and the family goes on.
 5. (truefalse) Termites are a kind of ant.  
-   **Answer:** False. *Why:* False. Termites are close relatives of cockroaches. Ants are close relatives of wasps and bees. A termite colony has a king as well as a queen.
-6. (truefalse) A flower gains when a bee keeps to one kind of flower on a trip.  
-   **Answer:** True. *Why:* True. Pollen works only on a flower of the same kind. A bee who mixes flowers wastes most of the pollen she carries.
-7. (sort) Sort these insects by the work they are doing.  
-   **Answer:** a carpenter bee buzzing on a brinjal flower → Pollinating; a hawkmoth drinking at a jasmine flower → Pollinating; a midge inside a cocoa flower → Pollinating; a dung beetle burying dung → Recycling; a termite chewing a dead branch → Recycling; a maggot eating a dead fish → Recycling. *Why:* An insect feeding at a flower is likely to be moving pollen. An insect eating dung, dead wood or a dead animal is breaking that material down. Then the material can be used again.
-8. (odd) Three of these plants are pollinated by wind. Which one is the odd one out?  
+   **Answer:** False. *Why:* No. Termites are close relatives of cockroaches, and ants are relatives of wasps and bees. A termite colony also has a king as well as a queen.
+6. (truefalse) It is good for a sunflower when a bee goes only to sunflowers on one trip.  
+   **Answer:** True. *Why:* Yes. Pollen works only on a flower of the same kind. If the bee went to other flowers in between, much of the sunflower pollen would be wasted.
+7. (sort) Are these insects pollinating or recycling?  
+   **Answer:** a carpenter bee buzzing on a brinjal flower → Pollinating; a hawkmoth drinking at a jasmine flower → Pollinating; a midge inside a cocoa flower → Pollinating; a dung beetle burying dung → Recycling; a termite chewing a dead branch → Recycling; a maggot eating a dead fish → Recycling. *Why:* Someone feeding at a flower is probably carrying pollen. Someone eating dung, dead wood or a dead animal is breaking it into small bits, which plants can use again.
+8. (odd) Three of these plants make their seeds without any insect. Which one is the odd one out?  
    Options: Rice / Wheat / Maize / Mango  
-   **Answer:** 3. *Why:* Rice, wheat and maize are grasses with light pollen that the wind carries. Mango flowers are pollinated by flies and small bees.
+   **Answer:** 3. *Why:* In rice and wheat the pollen mostly falls inside the same flower, and maize pollen is carried by the wind. Mango flowers get their pollen from flies and small bees.
 9. (count) In the Hairy or Smooth test, a cotton bud marked 12, 10 and 14 boxes. What is the middle value?  
-   **Answer:** 12. *Why:* Put the three numbers in order: 10, 12, 14. The middle one is 12. The middle value is not pulled about by one odd row.
-10. (order) Put these steps in order, to show how ants clear crumbs from a floor.  
-   **Answer:** ['One ant finds the crumbs', 'She goes home, leaving a scent trail', 'More ants follow the trail to the crumbs', 'The ants carry the crumbs into the nest', 'Workers feed the crumbs to the larvae']. *Why:* The work starts slowly, with one ant. It speeds up when her nestmates follow her trail. The food ends up inside young ants.
-11. (write) A mango orchard has thousands of flowers and very few bees. Explain how the flowers can still be pollinated.  
-   **Answer:** Flies visit mango flowers too. The flowers are small and open, so a fly's short mouth can reach the nectar. Pollen sticks to the fly's bristles and reaches the next flower.. *Why:* A strong answer names another pollinator, such as flies, and says why that pollinator suits a small open flower.
-12. (write) Why does a flower gain by keeping its nectar at the very bottom?  
-   **Answer:** The insect has to push deep into the flower to reach the nectar. On the way she brushes against the anthers and the stigma, so pollen is picked up and left.. *Why:* A strong answer links the place of the nectar to the insect's path past the anthers and the stigma.
-13. (write) Dung beetles bury cow dung in the ground. Explain two ways in which this helps a field.  
-   **Answer:** Buried dung feeds the soil near the roots of the grass. The grass under the dung is uncovered and can grow again. The beetles' tunnels also let rain soak in.. *Why:* A strong answer gives two different gains. Three possible gains are food for the soil, cleared grass, and tunnels that let in water and air.
+   **Answer:** 12. *Why:* Put the numbers in order: 10, 12, 14. The one in the middle is 12. If one row comes out very odd, the middle number doesn't change much.
+10. (order) How do ants clear crumbs from a floor? Put the steps in order.  
+   **Answer:** ['One ant finds the crumbs', 'She goes home and leaves a trail of smell', 'More ants follow the smell to the crumbs', 'The ants carry the crumbs into the nest', 'Workers feed the crumbs to the larvae']. *Why:* It starts slowly, because only one ant knows about the crumbs. When her sisters follow the smell, many crumbs go at once.
+11. (write) A mango orchard has thousands of flowers and very few bees. How can the flowers still get pollen?  
+   **Answer:** Flies come to mango flowers too. The flowers are small and open, so a fly can reach the nectar with her short mouth. Pollen sticks to her hairs and comes off at the next flower.. *Why:* A full answer names another pollinator, like flies, and says why mango flowers are easy for them.
+12. (write) In many flowers the nectar is right at the bottom. Why is that good for the flower?  
+   **Answer:** The insect has to push deep into the flower to drink. On the way she rubs against the anthers and the stigma, so pollen gets on her and comes off her.. *Why:* A full answer says what she touches on her way to the nectar.
+13. (write) Dung beetles bury cow dung in the ground. Find two ways in which this helps a field.  
+   **Answer:** The buried dung feeds the soil close to the roots. The grass that was under the dung gets light again. And rain can soak in through the beetles' tunnels.. *Why:* Any two of these three are enough: food for the soil, light for the grass, and tunnels that let in water and air.
 14. (perspective) Green flies sit on the mango flowers in an orchard. Three people say what should be done about flies.  
-   **Answer:** Any view with a reason. One reason is that flies really do carry germs to uncovered food. Another is that most visitors to mango flowers in many orchards are flies. A third is that maggots clear dead animals in days.. *Why:* Each person is right about something. A strong answer uses a fact from the unit and deals fairly with the other side. One fair way is to keep flies off food without killing them everywhere.
-15. (label) Label three things in this flower: an anther, the stigma, and the place where the nectar is.  
-   **Answer:** ['An anther: one of the small knobs that make pollen', 'The stigma: the sticky tip that catches pollen', 'Where the nectar is: at the bottom of the flower, at the base of the petals']. *Why:* The nectar is deepest. So a visitor passes the anthers and the stigma on the way down and on the way out.
+   **Answer:** Any of the three, with a reason. For example, flies really do bring germs to food that isn't covered. Or, in many orchards most visitors to mango flowers are flies. Or, maggots clear away dead animals in days.. *Why:* Each of them is right about something. A strong answer uses a fact from the lesson and is fair to the other person. One way out is to keep flies off food without killing them everywhere.
+15. (label) Look at the picture of a flower cut in half. Which letter shows an anther, which shows the stigma, and which shows the place of the nectar?  
+   **Answer:** ['A is the stigma, the sticky tip that catches pollen', 'B is an anther, one of the knobs that make pollen', 'C is the nectar, at the very bottom of the flower']. *Why:* The nectar is deepest inside. So a visitor has to pass the stigma and the anthers on her way down.
 16. (truefalse) Every insect has wings.  
-   **Answer:** False. *Why:* False. Flies and grasshoppers have wings, but worker ants have none. Insects are the animals with six legs and one pair of antennae.
-17. (match) Match each animal to how it uses a mango tree.  
-   **Answer:** Weaver ants → stitch a nest from the leaves; A crow → builds a nest in the branches; A honeybee → drinks nectar from the flowers. *Why:* A tree can shelter some animals and feed others. Weaver ants and crows use it as a home, and a honeybee uses its flowers for food.
+   **Answer:** False. *Why:* No. Flies and grasshoppers have wings, but worker ants have none. You know a grown insect by a body in three parts, six legs and one pair of antennae.
+17. (match) What does each animal get from a mango tree? Match them.  
+   **Answer:** Weaver ants → make a nest from the leaves; A crow → builds a nest in the branches; A honeybee → drinks nectar from the flowers. *Why:* For the weaver ants and the crow the tree is a home, and the honeybee comes for food.
 ### Testing, counting and deciding (challenge, 16 questions)
-1. (mcq) A farmer ties fine net bags over some of her pumpkin flowers. What is she testing?  
+1. (mcq) A farmer ties bags of fine net over some of her pumpkin flowers and leaves the others open. What does she want to find out?  
    Options: Whether flowers need sunlight / Whether nets keep rain off / Whether pumpkins like shade / Whether insects are needed for fruit  
-   **Answer:** Whether insects are needed for fruit. *Why:* A fine net keeps insects out and lets in light and air. If the bagged flowers make no pumpkins and the open ones do, insects were needed.
-2. (mcq) Most kinds of crop gain from pollinators, but most food by weight does not. Why?  
-   Options: Insect-pollinated foods weigh almost nothing / The scientists counted wrongly / Insects eat most of the fruit / People eat huge amounts of wind-pollinated grains  
-   **Answer:** People eat huge amounts of wind-pollinated grains. *Why:* Rice, wheat and maize are only three kinds of crop, but people eat them in enormous amounts. So a count by kind and a count by weight give different answers.
-3. (mcq) In the Clean-up Count, a graph of crumbs left stays flat for 5 minutes. What does the flat part show?  
+   **Answer:** Whether insects are needed for fruit. *Why:* Light and air go through a fine net, and insects can't. If there are no pumpkins from the flowers in bags, and there are some from the open ones, then insects were needed.
+2. (mcq) About three in four main kinds of crop do better with pollinators. But by weight, only about a third of the world's food comes from those crops. How can both be true?  
+   Options: Foods that insects help weigh almost nothing / The scientists counted wrongly / Insects eat most of the fruit / People eat huge amounts of a few grains that need no insects  
+   **Answer:** People eat huge amounts of a few grains that need no insects. *Why:* Rice, wheat and maize are only three kinds, but people eat very large amounts of them. So counting the kinds and weighing the food give different answers.
+3. (mcq) In a Clean-up Count, the line on the graph of crumbs left is flat for the first 5 minutes. What does that show?  
    Options: The ants were tired / No ant had taken a crumb yet / The crumbs were too heavy / The clock had stopped  
-   **Answer:** No ant had taken a crumb yet. *Why:* A flat line means the number of crumbs did not change. At the start, no ant has found the food, or one ant has only just arrived.
-4. (mcq) A huge field grows one crop that flowers for two weeks. What problem does a bee colony face there?  
+   **Answer:** No ant had taken a crumb yet. *Why:* A flat line means that the number of crumbs did not change. So nobody had taken one yet.
+4. (mcq) A huge field has only one crop, and it flowers for two weeks. What trouble does a bee colony have there?  
    Options: Too much honey / Too many queens / No flowers for the rest of the year / Flowers that are too big  
-   **Answer:** No flowers for the rest of the year. *Why:* A colony must eat in every month. After the two weeks of flowers, the bees find nothing nearby. Mixed plants that flower at different times feed them all year.
-5. (truefalse) If all bees vanished, humans would have no food at all.  
-   **Answer:** False. *Why:* False. Rice, wheat, maize, potatoes and bananas need no insect pollinator. People would lose many fruits, nuts, vegetables and spices, and the diet would be much poorer.
-6. (truefalse) One kind of fly can be a recycler when young and a pollinator when grown.  
-   **Answer:** True. *Why:* True. Blowfly maggots eat dead animals. The adult flies drink nectar and carry pollen on their bristles.
-7. (match) Match each pollinator to the flower she suits best.  
-   **Answer:** Carpenter bee → Brinjal flower with pollen in closed tubes; Hawkmoth → Pale, scented flower that opens at night; Blowfly → Small, open mango flower; Midge → Tiny cocoa flower. *Why:* A flower's shape, scent and opening time fit the bodies and habits of some visitors and not others. A buzzing bee, a night flier, a short mouth and a tiny body each suit a different flower.
+   **Answer:** No flowers for the rest of the year. *Why:* A colony eats in every month of the year. If different plants near them flower one after the other, there is food all year.
+5. (truefalse) If all bees disappeared, people would have no food at all.  
+   **Answer:** False. *Why:* No. Rice, wheat, maize, potatoes and bananas need no insects. But there would be much less fruit, and fewer nuts, vegetables and spices, so our food would be much poorer.
+6. (truefalse) The same fly can be a recycler when she is young and a pollinator when she has grown up.  
+   **Answer:** True. *Why:* Yes. A young blowfly is a maggot, who eats dead animals. The grown fly drinks nectar, and pollen sticks to her stiff hairs.
+7. (match) Which flower does each visitor go to? Match them.  
+   **Answer:** Carpenter bee → Brinjal flower with pollen in closed tubes; Hawkmoth → Pale, scented flower that opens at night; Blowfly → Small, open mango flower; Midge → Tiny cocoa flower. *Why:* A flower's shape, smell and opening time decide who can get the food. The carpenter bee buzzes, the hawkmoth flies at night, the blowfly has a short mouth, and the midge is tiny.
 8. (count) A queen honeybee lays 1,000 eggs a day. How many eggs does she lay in 30 days?  
-   **Answer:** 30000. *Why:* 1,000 times 30 is 30,000. This is how a colony can replace its workers, who live only about six weeks in summer.
-9. (fill) A group of animals that lives so closely together that the group behaves like one body is called a ____.  
-   **Answer:** ['superorganism']. *Why:* William Morton Wheeler wrote in 1911 that an ant colony is like one living body. Scientists still argue about whether this is the best way to see a colony.
-10. (write) A spray kills the insects who are eating a crop. Give two reasons why the harvest might still fall.  
-   **Answer:** The spray also kills the bees and flies who pollinate the crop, so fewer fruits form. It also kills the insects who hunt the crop-eaters, so the crop-eaters can come back in greater numbers.. *Why:* A strong answer gives two different effects: the loss of pollinators, and the loss of the hunters that keep crop-eating insects in check.
-11. (write) Plan a fair test: do ants clear sweet crumbs faster than salty crumbs? Say what you would keep the same.  
-   **Answer:** Put 20 sweet crumbs on one paper and 20 salty crumbs on another. Keep the crumb size, the number, the paper and the distance from the ant line the same. Count the crumbs left on each paper every 5 minutes.. *Why:* A strong answer changes only the kind of crumb. It keeps the number, the size, the place and the timing the same, and it says what will be counted.
-12. (write) In a Hairy or Smooth test, a damp pen end marked 9 boxes. Explain why a damp pen spoils the test.  
-   **Answer:** Wet things pick up far more powder than dry things. So the test would be comparing wet with dry, and not smooth with hairy. Only one thing should differ between the two carriers.. *Why:* A strong answer says that dampness is a second difference between the carriers. Then nobody can tell which difference caused the result.
-13. (write) A worker bee usually has no young of her own. Explain how her work still helps young bees to live.  
-   **Answer:** She feeds and guards the larvae, who are her sisters. Some of those sisters become new queens and start new colonies. So her family goes on because of her work.. *Why:* A strong answer says that the larvae she raises are her own close family. It also says that new queens come from among them.
+   **Answer:** 30000. *Why:* 1,000 times 30 is 30,000. She has to lay so many because the workers live for only about six weeks in summer.
+9. (fill) Some scientists think of a whole ant colony as one living body. Super means above, and an organism is a living being. They call such a colony a ____.  
+   **Answer:** ['superorganism']. *Why:* William Morton Wheeler wrote in 1911 that an ant colony is like one living body. Scientists still don't agree on whether that's a good way to see it.
+10. (write) A farmer sprays poison to kill the insects who are eating the crop. Give two reasons why there might still be less to harvest.  
+   **Answer:** The spray also kills the bees and flies who bring pollen, so fewer fruits form. It also kills the insects who hunt the crop-eaters, so the crop-eaters can come back in greater numbers.. *Why:* A full answer has both: fewer pollinators, and fewer hunters of the crop-eaters.
+11. (write) Do ants clear sweet crumbs faster than salty crumbs? Plan a fair test, and say what you would keep the same.  
+   **Answer:** Put 20 sweet crumbs on one paper and 20 salty crumbs on another. Keep the crumb size, the number, the paper and the distance from the ant line the same. Count the crumbs left on each paper every 5 minutes.. *Why:* Only the kind of crumb is different. The number, the size, the place and the time are the same, and the plan says what will be counted.
+12. (write) In one Hairy or Smooth test, the end of the pen was damp, and it marked 9 boxes. Why does a damp pen spoil the test?  
+   **Answer:** Wet things pick up much more powder than dry things. So now the test compares wet with dry, and not only smooth with fuzzy. Only one thing should be different between the two carriers.. *Why:* If two things are different, nobody can tell which one made the difference.
+13. (write) A worker bee usually has no young of her own. How does her work still help her family to go on?  
+   **Answer:** She feeds and guards the larvae, who are her sisters. Some of those sisters become queens and have young of their own.. *Why:* A full answer says that the larvae are her close family, and that new queens come from among them.
 14. (perspective) A village wants better harvests of pumpkin, mustard and mango. Three people give advice.  
-   **Answer:** Any choice with a reason. One reason is that a study of 600 fields found wild insects raised harvests in every crop. Another is that mango is pollinated mostly by flies, which no bee box supplies. A third is that spraying on open flowers kills every kind of pollinator.. *Why:* All three pieces of advice can work together. A strong answer picks one, supports it with a fact, and sees what the others would add.
-15. (draw) Draw the inside of an ant nest or a honeybee nest. Show and label the queen, workers, larvae and the food store.  
-   **Answer:** An ant nest has tunnels and rooms in soil. A large queen is in one room, and small white larvae are in a nursery room. Workers carry food, and one room holds stored seeds or dead insects. A honeybee nest is a wax comb with honey cells at the top and larvae in the middle. The long queen and many workers are on the comb.. *Why:* A strong drawing shows that the nest has different places for different things: young in one part, food in another, and workers moving between them.
-16. (match) Match each crop problem to a way of guarding the crop that does not poison bees.  
-   **Answer:** Neel gai in a wheat field at night → a fence or a night watch; Caterpillars on cabbage → picking them off by hand; Small flying insects on brinjal → a yellow sticky card. *Why:* Each problem has its own answer. Neel gai are large animals, so a fence or a watch works. Caterpillars can be picked off, and sticky cards trap small flying insects. None of these poison bees.
+   **Answer:** Any of the three, with a reason. For example, in a study of 600 fields more wild insects meant more fruit in every crop. Or, mango flowers get their pollen mostly from flies, and no box of bees brings those. Or, a spray on open flowers kills every kind of pollinator.. *Why:* All three can be done together. A strong answer chooses one, gives a fact for it, and sees what the others could add.
+15. (draw) Take a sheet of paper and draw the inside of an ant nest or a honeybee nest. Show and name the queen, the workers, the larvae and the food store.  
+   **Answer:** An ant nest has tunnels and rooms in soil. A large queen is in one room, and small white larvae are in a nursery room. Workers carry food, and one room holds stored seeds or dead insects. A honeybee nest is a wax comb with honey cells at the top and larvae in the middle. The long queen and many workers are on the comb.. *Why:* A good drawing shows that different things are kept in different places: the young in one part and the food in another, with workers in between.
+16. (match) How can a farmer protect the crop without poisoning bees? Match each trouble with an answer.  
+   **Answer:** Neel gai in a wheat field at night → a fence or a night watch; Caterpillars on cabbage → picking them off by hand; Small flying insects on brinjal → a yellow sticky card. *Why:* Neel gai are large antelopes, so a fence or someone keeping watch works. Caterpillars can be picked off, and sticky cards catch small flying insects. None of these poisons a bee.
 
 ## Videos
-- **Buzz pollination in slow motion: a bee shaking pollen out of a flower** (, 3 min) id `J7q9Kn1rhRc`: To see and hear a bee grip a flower and buzz until the pollen showers out. The Buzz Flower challenge copies this. *Check:* Found by YouTube search: Slo-Mo Footage of a Bumble Bee Dislodging Pollen, Smithsonian Channel Title checked automatically; a parent may still preview it.
-- **Weaver ants building a leaf nest with silk from their larvae** (, 4 min) id `KUvKWW-Y5jk`: To see workers pull leaves together in chains, while other workers glue the edges with silk from larvae. *Check:* Found by YouTube search: These Ants Sew Leaves With Their Own Larvae, Nature Builders Title checked automatically; a parent may still preview it.
-- **Inside a honeybee nest: the queen laying eggs and nurse bees feeding larvae** (, 5 min) id `-Blqi5qcGlE`: To see the queen, the workers and the larvae that the unit describes, on a real comb. *Check:* Found by YouTube search: "Inside the Bee Hive what honey bees do. See eggs, larvae, Queen Laying Eggs by Frederick Dunn". Title checked automatically; a parent may still preview it.
+- **Buzz pollination in slow motion: a bee shaking pollen out of a flower** (, 3 min) id `J7q9Kn1rhRc`: You can see and hear a bee hold a flower and buzz until the pollen falls out. In the Buzz Flower challenge you try the same with a paper tube. *Check:* Found by YouTube search: Slo-Mo Footage of a Bumble Bee Dislodging Pollen, Smithsonian Channel Title checked automatically; a parent may still preview it.
+- **Weaver ants building a leaf nest with silk from their larvae** (, 4 min) id `KUvKWW-Y5jk`: You see workers pull leaves together in long rows, while others glue the edges with silk from the larvae. *Check:* Found by YouTube search: These Ants Sew Leaves With Their Own Larvae, Nature Builders Title checked automatically; a parent may still preview it.
+- **Inside a honeybee nest: the queen laying eggs and nurse bees feeding larvae** (, 5 min) id `-Blqi5qcGlE`: You see the queen, the workers and the larvae on a real comb. *Check:* Found by YouTube search: "Inside the Bee Hive what honey bees do. See eggs, larvae, Queen Laying Eggs by Frederick Dunn". Title checked automatically; a parent may still preview it.
 
 ## Quiz
 1. (mcq) What is a colony?  
-   Options: One insect family sharing one nest / Any crowd of insects on a flower / A single very large insect / A kind of flower  
-   **Answer:** One insect family sharing one nest. *Why:* A colony is a family: a queen, her worker daughters and the young, in one nest. Insects who only happen to meet at a flower are not a colony.
+   Options: One family of insects sharing one nest / Any crowd of insects on a flower / One very large insect / A kind of flower  
+   **Answer:** One family of insects sharing one nest. *Why:* A colony is a family: a queen, her daughters who do the work, and the young, all in one nest. Insects who only meet at a flower are not a family.
 2. (mcq) What is the queen's main work in a grown colony?  
    Options: Laying eggs / Giving orders / Finding food / Guarding the entrance  
-   **Answer:** Laying eggs. *Why:* The queen is the mother, and she lays the eggs. She does not give orders. The workers find food, guard the nest and feed her.
+   **Answer:** Laying eggs. *Why:* The queen is the mother, and she lays the eggs. She doesn't give orders. The workers find food, guard the nest and feed her.
 3. (mcq) How does a new honeybee colony usually begin?  
    Options: One worker walks away alone / The old queen leaves with a swarm / Eggs blow away on the wind / The drones build a new nest  
-   **Answer:** The old queen leaves with a swarm. *Why:* The old queen flies off with about half the workers, and the bees who stay raise a new queen. A worker alone cannot start a colony.
+   **Answer:** The old queen leaves with a swarm. *Why:* The old queen flies out with about half the workers, and the others raise a new queen. Now there are two colonies. A worker can't start a colony by herself.
 4. (mcq) What is pollination?  
-   Options: A bee making honey / A seed falling to the ground / Pollen moving from an anther to a stigma / A flower opening its petals  
-   **Answer:** Pollen moving from an anther to a stigma. *Why:* Pollination is the journey of pollen from where it is made to the sticky tip that catches it. Honey-making happens later, in the hive.
+   Options: A bee making honey / A seed falling to the ground / Pollen getting from an anther to a stigma / A flower opening its petals  
+   **Answer:** Pollen getting from an anther to a stigma. *Why:* The anther makes the pollen, and the stigma catches it. Only after that can seeds and a fruit begin.
 5. (mcq) Which part of a flower catches pollen?  
    Options: The stigma / The anther / The petal / The stalk  
-   **Answer:** The stigma. *Why:* The stigma is sticky and catches pollen. If you chose the anther, remember that the anther makes pollen and gives it away.
-6. (mcq) Which result of a Hairy or Smooth test shows that a hairy carrier holds more pollen?  
+   **Answer:** The stigma. *Why:* The stigma is sticky, so pollen stays on it. The anther is the part that makes the pollen.
+6. (mcq) In the Hairy or Smooth test, which result would show that a fuzzy carrier holds more pollen than a smooth one?  
    Options: Both carriers mark the same number / The cotton bud marks far more boxes / The pen marks more boxes / The haldi changes colour  
-   **Answer:** The cotton bud marks far more boxes. *Why:* The cotton bud holds powder between its threads and lets it out box after box. The smooth pen runs out after one or two boxes.
+   **Answer:** The cotton bud marks far more boxes. *Why:* The fuzzy cotton holds powder between its threads and lets a little out in each box. So it can go on marking boxes for longer than the smooth pen.
 7. (mcq) Why does a bee visit a flower?  
    Options: To help the flower make seeds / To rest in the shade / To collect nectar and pollen as food / To lay her eggs  
-   **Answer:** To collect nectar and pollen as food. *Why:* A bee visits flowers to feed herself and her colony. The flower is pollinated because pollen sticks to her and rubs off at the next flower.
-8. (mcq) Which of these foods needs no insect pollinator?  
+   **Answer:** To collect nectar and pollen as food. *Why:* She wants food for herself and her colony. The flower gets pollen because some sticks to her hairs and rubs off at the next flower. She doesn't do it on purpose.
+8. (mcq) Which of these foods grows without the help of any insect?  
    Options: Mango / Pumpkin / Rice / Cardamom  
-   **Answer:** Rice. *Why:* Rice is a grass, and wind carries its pollen. Mango, pumpkin and cardamom all set fruit after insects visit their flowers.
-9. (truefalse) Honeybees are the only insects that pollinate crops.  
-   **Answer:** False. *Why:* False. Carpenter bees, stingless bees, flies, moths, butterflies and beetles all pollinate. Flies are main pollinators of mango, and midges pollinate cocoa.
-10. (mcq) Which insects turn a dead branch back into soil?  
+   **Answer:** Rice. *Why:* Rice and wheat have tiny flowers, and the pollen mostly falls on the stigma of the same flower. Mango, pumpkin and cardamom give very little if no insect comes.
+9. (truefalse) Honeybees are the only insects who pollinate crops.  
+   **Answer:** False. *Why:* No. Other bees, flies, moths, butterflies and beetles do it too. Mango flowers get pollen mostly from flies and small bees, and cocoa flowers from tiny flies called midges.
+10. (mcq) Which insects eat dead branches, so that they become part of the soil again?  
    Options: Honeybees / Butterflies / Termites / Hawkmoths  
-   **Answer:** Termites. *Why:* Termites eat dead wood, with the help of microbes and fungi. The other three feed at flowers.
-11. (mcq) When ants clear crumbs, why do the crumbs go faster after a slow start?  
+   **Answer:** Termites. *Why:* Termites eat dead wood, and microbes in their bodies help them to digest it. The other three feed at flowers.
+11. (mcq) Ants often clear crumbs slowly at first, and then much faster. Why?  
    Options: The crumbs get lighter / The ants get hungrier / The floor gets warmer / More ants follow the first ant's trail  
-   **Answer:** More ants follow the first ant's trail. *Why:* At first only one ant knows about the food. She leaves a scent trail, more ants follow, and many crumbs are carried at once.
+   **Answer:** More ants follow the first ant's trail. *Why:* At first only one ant knows about the food. On her way home she leaves a trail of smell, her sisters follow it, and many crumbs are carried at once.
 12. (mcq) Which of these helps pollinators most?  
    Options: Killing every fly outdoors / Cutting down flowering trees / Never spraying a plant in flower / Keeping bright lights on all night  
-   **Answer:** Never spraying a plant in flower. *Why:* Insects come to open flowers, so a spray on flowers poisons the very insects the plant needs. The other three all harm pollinators.
-13. (mcq) Anita counts the legs on a beetle. How many legs does an insect have?  
+   **Answer:** Never spraying a plant in flower. *Why:* Insects come to open flowers, so poison on the flowers kills the very insects the plant needs. The other three harm them too.
+13. (mcq) How many legs does a grown insect have?  
    Options: Four, in two pairs / Six, in three pairs / Eight, in four pairs  
-   **Answer:** Six, in three pairs. *Why:* Every insect has six legs, in three pairs. Eight legs belong to a spider, and a spider is not an insect.
-14. (mcq) What do the weaver ants and the crow in a mango tree both get from the tree?  
+   **Answer:** Six, in three pairs. *Why:* Six, three on each side. A spider has eight legs, so a spider is not an insect.
+14. (mcq) Weaver ants and a crow both live in a mango tree. What do both of them get from the tree?  
    Options: A place to live and be safe / Pollen to eat / A wax comb  
-   **Answer:** A place to live and be safe. *Why:* A tree gives shelter. The ants stitch nests in the leaves, and the crow builds in the branches. The ants do not eat pollen from the tree, and wax comb is made by honeybees.
-15. (mcq) A farmer finds caterpillars on her cabbage. Which choice is safest for bees?  
+   **Answer:** A place to live and be safe. *Why:* The ants make a nest from the leaves, and the crow builds one in the branches. So the tree is a home for both. A wax comb is what honeybees build.
+15. (mcq) There are caterpillars on a farmer's cabbage. Which of these is safest for bees?  
    Options: Spraying a strong poison on the open flowers / Picking the caterpillars off by hand / Spraying neem on the flowers at noon  
-   **Answer:** Picking the caterpillars off by hand. *Why:* Picking by hand harms no bee. A strong poison on open flowers kills bees. Even neem should go only on leaves, in the evening, when bees are not there.
+   **Answer:** Picking the caterpillars off by hand. *Why:* Picking them off harms no bee. A strong poison on open flowers kills bees. Even neem should go only on the leaves, in the evening when the bees have gone home.
 
 ## Applications
-- Apple growers in Himachal Pradesh and Kashmir rent bee boxes when their trees flower. More flowers are pollinated, so more apples form.
-- Beekeepers in India move their bee boxes with the seasons. Many take them to the mustard fields of Rajasthan in winter and to the litchi orchards of Bihar in spring.
-- Tomato growers with greenhouses keep boxes of bumblebees. Bumblebees buzz the pollen out of tomato flowers, which honeybees cannot do.
-- Vanilla has no natural pollinator in India. Workers pollinate every vanilla flower by hand with a thin stick.
-- Some cities and farms feed kitchen waste to the larvae of the black soldier fly. The larvae turn the waste into compost, and they are then fed to hens and fish.
-- Fruit growers in parts of Asia keep weaver ant nests in their trees. The ants hunt the insects who eat the fruit, so less poison is needed.
-- Doctors sometimes put clean, specially raised maggots on a wound that will not heal. The maggots eat the dead flesh and leave the living flesh.
-- Engineers copy the six-sided cells of a honeycomb to make panels for aircraft. The panels are light and very stiff.
+- Apple growers in Himachal Pradesh and Kashmir rent boxes of bees when their trees are in flower. More flowers get pollen, so there are more apples.
+- Many beekeepers in India move their boxes with the seasons. They go to the mustard fields of Rajasthan in winter, and to the litchi orchards of Bihar in spring.
+- In some countries, people who grow tomatoes in glasshouses keep boxes of bumblebees, because bumblebees can buzz the pollen out of tomato flowers and honeybees can't.
+- Vanilla comes from Mexico, and the bees who carry its pollen there don't live in India. So on farms in Kerala and Karnataka, workers put the pollen on the stigma of every single flower by hand, with a thin stick.
+- Some cities and farms give kitchen waste to the larvae of the black soldier fly. They turn it into compost, and later the larvae themselves are fed to hens and fish.
+- Fruit growers in some parts of Asia keep weaver ant nests in their trees. The ants hunt the insects who eat the fruit, so the growers need less poison.
+- Sometimes a wound doesn't heal because there is dead flesh in it. Doctors may put clean maggots on it, raised specially for this. They eat the dead flesh and leave the living flesh alone. (Only doctors can do this.)
+- Engineers make panels for aircraft with six-sided rooms inside, like a honeycomb. Such panels are very light and don't bend easily.
 
 ## Spotted around us
-- A dark, half-round rock bee comb hanging under a flyover, a water tank or a high balcony.
-- Winged ants and winged termites round a tube light on the first wet evening of the monsoon.
-- A big, shiny black carpenter bee buzzing loudly round a brinjal plant or a wooden window frame.
-- A line of ants carrying a dead moth or cockroach away from under a light, by the next morning.
-- Balls of leaves stitched together in a mango, cashew or jackfruit tree, with red weaver ants on them.
-- Tiny stingless bees going in and out of a crack in an old wall, through a small tube of wax.
+- A dark, half-round rock bee comb hanging under a flyover, a water tank or a high balcony. Look from far away.
+- Winged ants and winged termites around a tube light on the first wet evening of the monsoon.
+- A big, shiny black carpenter bee buzzing loudly near a brinjal plant or a wooden window frame.
+- Ants carrying away a dead moth or cockroach in the morning, from under a lamp that was on at night.
+- A ball of leaves glued together in a mango, cashew or jackfruit tree, with red weaver ants on it. They bite, so don't touch the branch.
+- Tiny stingless bees going in and out of a crack in an old wall, through a small tube that they made of wax.
 
 ## Open questions
-- **How many kinds of insect are there?** About one million kinds have been named. Estimates of the real number run to five million or more. Most kinds have never been studied by anyone.
-- **Are insects becoming fewer everywhere, or only in some places?** Long counts exist mainly from Europe and North America, and many of them show steep falls. There are very few long counts from India, Africa or South America.
-- **Why do some honeybee colonies suddenly lose nearly all their workers?** From 2006, beekeepers in several countries found hives with a queen and young but almost no workers. Poisons, mites, diseases and poor food are all suspected. No single cause has been proved.
-- **What is it like to be a bee?** Bees sense, learn, remember and choose. In a 2022 study, bumblebees rolled small wooden balls again and again for no reward, which looks like play. Nobody has yet found a way to learn what this is like for the bee.
-- **How does a colony decide when to split and send out a swarm?** Crowding, the age of the queen and the season all play a part. How thousands of workers reach that one decision together is still being worked out.
+- **How many kinds of insect are there?** Scientists have named about one million kinds. They think that there are many more, perhaps five million or even more than that. Most of those have never been studied by anyone.
+- **Are there fewer insects everywhere, or only in some places?** Long counts come mainly from Europe and North America, and many of them show far fewer insects than before. From India, Africa and South America there are very few long counts.
+- **Why do some honeybee colonies suddenly lose nearly all their workers?** From 2006 on, beekeepers in several countries found nests with a queen and young, but almost no workers. It may be poisons, tiny mites, diseases or too little good food, or several of these together. Nobody has proved one single cause.
+- **What is it like to be a bee?** Bees sense, learn, remember and choose. In a study from 2022, bumblebees rolled small wooden balls again and again and got nothing for it, which looks like playing. But nobody has found a way to know how it feels for the bee.
+- **How does a colony decide when to split?** It has to do with how crowded the nest is, how old the queen is and what season it is. But how thousands of workers come to one decision together is something scientists are still working out.
 
 ## Questions to ask kids
-- Which food on your plate today needed an insect? Which needed none?
-- Where do you think the ants in our kitchen take their crumbs?
-- If you were a bee, which flower near our home would you visit first? Why?
-- A moth died under the tube light last night. Where is the moth's body this morning?
-- Why do you think a flower has a smell?
-- The fly on the window was young once. What did she eat then?
-- Which month has the fewest flowers on our street?
+- Which food on your plate today had help from an insect, and which didn't need any?
+- Where do the ants in our kitchen take their crumbs, do you think?
+- If you were a bee, which flower near our home would you go to first? Why?
+- A moth died under the tube light last night. Where do you think her body is this morning?
+- Why do some flowers smell only at night?
+- The fly on the window was young once. What might she have eaten then?
+- In which month are there the fewest flowers on our street?
 - Would you rather be a queen ant or a worker ant? Why?
 
 ## Jokes
 - Why did the bee go to the barber? *She wanted a buzz cut.*
 - Why do bees have sticky hair? *Because they use honeycombs.*
-- How do bees get to school? *On the school buzz.*
-- What is cleverer than a talking parrot? *A spelling bee.*
-- What do you call a bee who speaks too softly? *A mumble bee.*
+- How do bees get to school? *They take the school buzz.*
+- Which bee is the best at writing? *The spelling bee.*
+- What do you call a bee who speaks so softly that nobody can hear her? *A mumble bee.*
 - Where do ants go for their holidays? *Ant-arctica.*
-- What did the termite ask for at the restaurant? *A table, please. To eat.*
-- Why did the fly stay away from the computer? *She was afraid of the web.*
-- What did one flower say to the other flower? *Hello, bud!*
+- What did the termite say when she came into the restaurant? *"Is the table ready? I'm starving."*
+- Why did the fly stay away from the computer? *She had heard that it was on the web.*
+- What did the big flower say to the little flower? *"Hello, bud!"*
 
 ## Connected maths
-- In a Hairy or Smooth test, the cotton bud marked 12, 10 and 14 boxes. The pen marked 2, 3 and 1 boxes. Find the middle value for each carrier. How many times as many boxes did the cotton bud mark? **The middle values are 12 and 2. The cotton bud marked 6 times as many boxes.**. In order, the cotton bud's counts are 10, 12, 14, and the middle one is 12. The pen's counts are 1, 2, 3, and the middle one is 2. 12 divided by 2 is 6. (queues `math.division.division-facts.L4`)
-- In a Clean-up Count, the crumbs left were counted every 5 minutes. The counts were 20, 20, 19, 17, 13, 7, 2 and 0. In which 5 minutes did the ants take the most crumbs? Why not in the first 5 minutes? **Between 20 and 25 minutes, when 6 crumbs went. In the first 5 minutes no ant had brought her nestmates yet.**. Take each count from the one before it. The drops are 0, 1, 2, 4, 6, 5 and 2. The biggest drop is 6, from 13 to 7. That is the fifth drop, between 20 and 25 minutes. Early on, only one ant knew about the crumbs. (queues `math.data.line-graphs.L4`)
-- In the Kitchen Shelf Test, 6 of the 12 foods needed an insect. In one month a family eats 18 kilograms of rice, atta and potatoes. They also eat 6 kilograms of foods that needed insects. What fraction of the food by weight needed insects? Why is it not one half? **One quarter by weight. It is less than one half because the family eats large amounts of a few foods that need no insect.**. 18 plus 6 is 24 kilograms in all. 6 out of 24 is one quarter. Counted by kind, half the foods needed insects. Counted by weight, only a quarter did, because rice and atta are eaten every day in large amounts. (queues `math.fractions.fractions-of-a-whole.L4`)
-- A honeybee may visit about 100 flowers on one trip, and make about 10 trips in a day. About how many flowers does she visit in a day? A colony sends out 10,000 such bees. About how many flower visits is that in one day? **About 1,000 flowers for one bee. About 10,000,000 visits for the colony, which is ten million.**. 100 times 10 is 1,000. Then 1,000 times 10,000 is 10,000,000. These are rough numbers, and they change with the weather and the flowers. (queues `math.number-sense.big-numbers.L4`)
-- A honeybee colony in summer has 42,000 workers. Each worker lives about 42 days. About how many workers die each day? About how many eggs must the queen lay each day to keep the colony the same size? **About 1,000 workers die each day. So the queen must lay about 1,000 eggs a day.**. If 42,000 workers are replaced over 42 days, then 42,000 divided by 42 gives 1,000 a day. To stay the same size, the colony needs 1,000 new workers a day. So the queen must lay at least that many eggs. (queues `math.division.division-facts.L4`)
-- In Flower Loyal there are 24 cards: 6 each of four kinds of flower. You turn over a pumpkin flower first. How many of the other 23 cards are pumpkin flowers? By luck alone, is your next card likely or unlikely to match? **5 of the 23 are pumpkin flowers. A match by luck is unlikely: less than 1 chance in 4.**. There were 6 pumpkin cards and you hold 1, so 5 are left among 23 cards. 5 out of 23 is a little less than 1 out of 4. So a player who remembers where the pumpkin flowers are does far better than a player who guesses. (queues `math.probability.likely-and-unlikely.L4`)
+- In one Hairy or Smooth test, the cotton bud marked 12, 10 and 14 boxes, and the pen marked 2, 3 and 1. Find the middle value for each of them. How many times as many boxes did the cotton bud mark? **The middle values are 12 and 2. The cotton bud marked 6 times as many boxes.**. Put the cotton bud's numbers in order: 10, 12, 14. The middle one is 12. For the pen it's 1, 2, 3, so the middle one is 2. And 12 divided by 2 is 6. (queues `math.division.division-facts.L4`)
+- In one Clean-up Count the crumbs left were counted every 5 minutes, starting at 0 minutes: 20, 20, 19, 17, 13, 7, 2 and 0. In which 5 minutes did the ants take the most crumbs? Why did they take none in the first 5 minutes? **Between 20 and 25 minutes, when 6 crumbs went. In the first 5 minutes, perhaps no ant had found the crumbs yet, or only one had.**. Take each number away from the one before it. That gives 0, 1, 2, 4, 6, 5 and 2. The biggest is 6, when the crumbs went from 13 to 7. It is the fifth one, so it's the time between 20 and 25 minutes. (queues `math.data.line-graphs.L4`)
+- In the Kitchen Shelf Test, insects helped 6 of the 12 foods. In one month a family eats 18 kilograms of foods that need no insects, like rice, atta and potatoes, and 6 kilograms of foods that insects helped. What fraction of the weight is that? Why is it not one half? **One quarter of the weight. It's less than one half because the family eats large amounts of a few foods that need no insects.**. 18 and 6 is 24 kilograms in all, and 6 out of 24 is one quarter. By kinds it is 6 out of 12, which is one half. By weight it's less, because rice and atta are eaten every day. (queues `math.fractions.fractions-of-a-whole.L4`)
+- A honeybee may go to about 100 flowers on one trip, and make about 10 trips in a day. About how many flowers is that in a day? If a colony sends out 10,000 such bees, about how many flower visits is that in one day? **About 1,000 flowers for one bee, and about 10,000,000 (ten million) visits for the colony.**. 100 times 10 is 1,000. And 1,000 times 10,000 is 10,000,000. These are rough numbers, because they change with the weather and the flowers. (queues `math.number-sense.big-numbers.L4`)
+- A honeybee colony has 42,000 workers in summer, and each of them lives for about 42 days. About how many workers die each day? About how many eggs must the queen lay each day, so that the colony stays the same size? **About 1,000 workers die each day, so the queen has to lay at least about 1,000 eggs a day.**. In 42 days all 42,000 workers are replaced by new ones. 42,000 divided by 42 is 1,000 a day. So 1,000 new workers are needed every day. If some eggs don't grow up, she must lay a few more. (queues `math.division.division-facts.L4`)
+- In the game Flower Loyal there are 24 cards, 6 for each of four kinds of flower. You turn over a pumpkin flower first. How many of the other 23 cards are pumpkin flowers? If you turn over the next card without knowing where anything is, is it likely or unlikely to match? **5 of the 23 are pumpkin flowers. A match is unlikely: less than 1 chance in 4.**. There were 6 pumpkin flowers and you have turned over 1, so 5 are left among 23 cards. 5 out of 20 would be exactly 1 out of 4, so 5 out of 23 is a little less than that. (queues `math.probability.likely-and-unlikely.L4`)
 
 ## Song
 Fast Lives, Slow Lives (sci.animals.L4): Topic-level song
 
 ## Links
-- [Pollination (Wikipedia)](https://en.wikipedia.org/wiki/Pollination) · interactive: For the parent: how pollen travels by wind and by animals, with diagrams of flower parts.
-- [Buzz pollination (Wikipedia)](https://en.wikipedia.org/wiki/Buzz_pollination) · interactive: For the parent: which flowers keep pollen in closed tubes, and which bees can shake it out.
-- [Apis dorsata, the rock bee (Wikipedia)](https://en.wikipedia.org/wiki/Apis_dorsata) · interactive: For the parent: the giant honeybee whose open combs hang under ledges and water tanks in India.
-- [Weaver ant (Wikipedia)](https://en.wikipedia.org/wiki/Weaver_ant) · interactive: For the parent: how weaver ants build leaf nests, and how fruit growers have used them for centuries.
-- [Christian Konrad Sprengel (Wikipedia)](https://en.wikipedia.org/wiki/Christian_Konrad_Sprengel) · interactive: For the parent: the schoolteacher who worked out that flowers are built for insect visitors.
-- [iNaturalist](https://www.inaturalist.org) · interactive: Upload a photo of a bee, an ant or a fly. People who know insects help to name the animal.
-- [Lalbagh Botanical Garden](https://en.wikipedia.org/wiki/Lal_Bagh) · place · Bengaluru, Karnataka: Flower beds and old trees where bees, butterflies and carpenter bees can be watched at work.
-- [Tropical Butterfly Conservatory](https://en.wikipedia.org/wiki/Tropical_Butterfly_Conservatory,_Tiruchirappalli) · place · Tiruchirappalli, Tamil Nadu: To watch butterflies feeding at flowers at close range.
+- [Pollination (Wikipedia)](https://en.wikipedia.org/wiki/Pollination) · interactive: For the parent: how pollen is carried by wind and by animals, with drawings of the parts of a flower.
+- [Buzz pollination (Wikipedia)](https://en.wikipedia.org/wiki/Buzz_pollination) · interactive: For the parent: which flowers keep their pollen in closed tubes, and which bees can shake it out.
+- [Apis dorsata, the rock bee (Wikipedia)](https://en.wikipedia.org/wiki/Apis_dorsata) · interactive: For the parent: the rock bee, whose open combs hang under ledges and water tanks in India.
+- [Weaver ant (Wikipedia)](https://en.wikipedia.org/wiki/Weaver_ant) · interactive: For the parent: how weaver ants build nests of leaves, and how fruit growers have used them for many centuries.
+- [Christian Konrad Sprengel (Wikipedia)](https://en.wikipedia.org/wiki/Christian_Konrad_Sprengel) · interactive: For the parent: the teacher who worked out why flowers have visitors.
+- [iNaturalist](https://www.inaturalist.org) · interactive: Upload a photo of a bee, an ant or a fly, and people who know insects help you to find the name.
+- [Lalbagh Botanical Garden](https://en.wikipedia.org/wiki/Lal_Bagh) · place · Bengaluru, Karnataka: You can watch bees, butterflies and carpenter bees at the flower beds and in the old trees.
+- [Tropical Butterfly Conservatory](https://en.wikipedia.org/wiki/Tropical_Butterfly_Conservatory,_Tiruchirappalli) · place · Tiruchirappalli, Tamil Nadu: You can watch butterflies drinking at flowers from very near.
 
 ## Things to buy
-- [A small magnifying glass](https://www.amazon.in/s?k=magnifying+glass+for+kids) (tool): To see an ant carrying a crumb, or the hairs on a dead bee or fly. The experiments work without one, so buy it only if you want to. Used in e2. 
-- [The Bee Book, by Charlotte Milner (2018)](https://www.amazon.in/s?k=The+Bee+Book+Charlotte+Milner) (book): For the child: clear pictures of the inside of a hive, of pollination and of what harms bees. Used in e1. After the Hairy or Smooth test, read the pages on how a bee carries pollen.
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in Hairy or Smooth: which carrier takes pollen to more flowers?, From One Queen: draw the first year of an ant colony, Jumping Pollen: can pollen cross a gap without being touched?. About ₹10 to ₹30. Any school ruler is fine. Used in e1, a3, a4. Get it before Hairy or Smooth: which carrier takes pollen to more flowers?.
-- [Whole seeds for sprouting (moong, chana or beans)](https://www.amazon.in/s?k=whole+moong+dal) (material): Used in The Clean-up Count: how fast do ants clear 20 crumbs?, The Kitchen Shelf Test: which foods needed an insect?. Less than ₹20. Use whole seeds from the grocery shop, never split dal. Used in e2, a1. Get it before The Clean-up Count: how fast do ants clear 20 crumbs?.
-- [A roll of kitchen tissue](https://www.amazon.in/s?k=kitchen+tissue+roll) (material): Used in Jumping Pollen: can pollen cross a gap without being touched?. About ₹30 to ₹60. Newspaper cut into strips also works. Used in a4. Get it before Jumping Pollen: can pollen cross a gap without being touched?.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
+- [A small magnifying glass](https://www.amazon.in/s?k=magnifying+glass+for+kids) (tool): To see an ant carrying a crumb, or the hairs on a dead bee or fly. Everything works without one, so buy it only if you want to. Used in e2. 
+- [The Bee Book, by Charlotte Milner (2018)](https://www.amazon.in/s?k=The+Bee+Book+Charlotte+Milner) (book): For the child: clear pictures of the inside of a beehive, of pollination and of what harms bees. Used in e1. After the Hairy or Smooth test, read the pages on how a bee carries pollen.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): To draw the boxes in Hairy or Smooth and in From One Queen, and to rub in Jumping Pollen if it's a plastic one. About ₹10 to ₹30. Any school ruler is fine. Used in e1, a3, a4. Get it before Hairy or Smooth.
+- [A roll of kitchen tissue](https://www.amazon.in/s?k=kitchen+tissue+roll) (material): For the tiny bits of paper in Jumping Pollen. About ₹30 to ₹60. One paper napkin is enough too, so you don't need to buy a roll. Used in a4. Get it before Jumping Pollen.
+- [Printed pages for the game cards and the worksheets]() (material): The game cards and the worksheets are meant to be printed. A copy shop takes about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the first worksheet before you start.
 
 ## Warm-up
 - Who lays the eggs in an ant or bee colony? → The queen.
 - What are the worker ants in one colony to each other? → Sisters. They are daughters of the same queen.
-- What is pollination? → The moving of pollen from an anther to a stigma.
-- Why does a hairy insect carry more pollen than a smooth one? → Pollen catches among the hairs and comes off a little at a time.
-- Name one food that needs an insect pollinator and one that does not. → For example, mango needs insects, and rice needs only wind.
-- Name two pollinators that are not honeybees. → For example, a carpenter bee and a blowfly.
-- Which insects turn dead wood back into soil? → Termites, with the help of microbes and fungi.
-- What should nobody spray on a plant in flower? → Insect poison. The poison kills the pollinators who come to the flowers.
+- What is pollination? → Pollen getting from an anther to a stigma.
+- Why does a hairy insect carry more pollen than a smooth one? → Pollen gets caught between the hairs and comes off a little at a time.
+- Name one food that insects help to grow, and one that needs no insect. → For example, mango has help from flies and bees, and rice needs no insect.
+- Name two pollinators who are not honeybees. → For example, a carpenter bee and a blowfly.
+- Which insects eat dead wood? → Termites. Microbes in their bodies help them to digest it.
+- What should nobody spray on a plant in flower? → Insect poison, because it kills the pollinators who come to the flowers.
 
 ## Plan
 - Start options: intro, a1, e1, story, g1, big_questions, cards
-- Default order: intro → summary → terms → a1 → e1 → explanations → a2 → story → g1 → e2 → videos → ws-core → a3 → how_we_found_out → agreed → challenging → g2 → a4 → p1 → c1 → ws-stretch → big_questions → ws-challenge → open_questions → roots → quiz
+- Default order: intro → summary → terms → a1 → e1 → e2 → a2 → explanations → story → g1 → videos → ws-core → a3 → how_we_found_out → agreed → challenging → g2 → a4 → p1 → c1 → ws-stretch → big_questions → ws-challenge → open_questions → roots → quiz
 - Core: a1, e1, g1, e2, ws-core
 
 ## Sources

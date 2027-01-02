@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600"><rect width="800" height="600" fill="#FFF5DC"/><g stroke="#1B2440" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="400.0" cy="520.0" rx="310" ry="26" fill="#E3CFA0" stroke="none"/>
+<ellipse cx="400.0" cy="470.0" rx="320" ry="70" fill="#C9564A" />
+<ellipse cx="400.0" cy="455.0" rx="290" ry="56" fill="#E58A7A" stroke-width="4"/>
+<path d="M130 400 Q110 220 300 180 Q500 130 620 250 Q710 350 640 440 Q560 490 380 485 Q160 490 130 400Z" fill="#E8963C" />
+<path d="M330 175 q6 40 -6 76 M400 165 q10 40 2 80 M470 175 q14 36 10 76 M540 205 q16 30 12 62 M265 195 q0 36 -16 62" fill="none" stroke="#B5651D" stroke-width="13"/>
+<path d="M630 330 Q680 440 560 462 Q440 478 330 462" fill="none" stroke="#1B2440" stroke-width="50"/>
+<path d="M630 330 Q680 440 560 462 Q440 478 330 462" fill="none" stroke="#E8963C" stroke-width="39"/>
+<path d="M560 445 l6 34 M500 454 l2 34 M440 455 l0 34" fill="none" stroke="#B5651D" stroke-width="12"/>
+<g transform="translate(245 370) rotate(-8)"><path d="M-100 -20 L-108 -130 L-40 -92 H40 L108 -130 L100 -20 Q104 80 0 84 Q-104 80 -100 -20Z" fill="#E8963C" /><path d="M-92 -102 L-86 -60 L-58 -82Z M92 -102 L86 -60 L58 -82Z" fill="#F0A59A" stroke-width="3"/><path d="M-18 -88 v28 M0 -88 v34 M18 -88 v28" fill="none" stroke="#B5651D" stroke-width="9"/><ellipse cx="0.0" cy="38.0" rx="42" ry="28" fill="#FBE3C0" stroke="none"/><path d="M-64 -4 q20 18 40 0 M24 -4 q20 18 40 0" fill="none" stroke="#1B2440" stroke-width="6"/><path d="M-10 20 H10 L0 32Z" fill="#E8806F" stroke-width="4"/><path d="M0 32 Q-4 48 -20 44 M0 32 Q4 48 20 44" fill="none" stroke="#1B2440" stroke-width="4"/><path d="M-50 32 L-122 20 M-50 42 L-120 52 M50 32 L122 20 M50 42 L120 52" fill="none" stroke="#1B2440" stroke-width="3.5"/></g></g></svg>
