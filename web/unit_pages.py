@@ -134,9 +134,9 @@ def unit_page(u, siblings):
     where = f'<a href="/class-{u["level"]}-science/">Class {u["level"]} science</a>' if subj == 'sci' else esc(subj_name)
     b = [f'<p class="crumbs"><a href="/learn/">Lessons</a> › {where} › {esc(topic_name)}</p>',
          f'<header class="chero"><p class="eyebrow">{esc(subj_name)} · Class {u["level"]} · {esc(sub_name)}</p><h1>{esc(title)}</h1><p class="lead">{esc(sm)}</p></header>', hero]
-    outs = [o for o in u.get('outcomes') or [] if o]
+    outs = [o[0].upper() + o[1:] for o in u.get('outcomes') or [] if o]
     if outs:
-        b.append('<section><h2>What your child will learn</h2><ul class="pts">' + ''.join(f'<li>{esc(o)}</li>' for o in outs[:3]) + '</ul>')
+        b.append('<section><h2>What you will learn</h2><ul class="pts">' + ''.join(f'<li>{esc(o)}</li>' for o in outs[:3]) + '</ul>')
         if len(outs) > 3: b.append(f'<p class="more">+ {len(outs) - 3} more learning points in the app</p>')
         b.append('</section>')
     qs = [q['q'] for q in u.get('big_questions') or [] if q.get('q')]
