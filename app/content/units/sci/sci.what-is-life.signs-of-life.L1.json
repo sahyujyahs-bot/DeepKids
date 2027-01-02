@@ -1977,7 +1977,7 @@
     },
     {
      "t": "count",
-     "p": "Count the living things in this picture: two crows, one tree, a car, a dog and a house.",
+     "p": "Count the living things in this street: two crows, one tree, a car, a dog and a house.",
      "a": 4,
      "why": "Two crows, one tree and one dog make 4. The car and the house aren't living.",
      "art": "A street scene with two crows on a wire, one tree, a parked car, a dog and a house."
