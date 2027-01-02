@@ -1,180 +1,394 @@
 # Inside a cell: why your cells need a transport system and a bacterium does not
 `sci.what-is-life.inside-a-cell.L5`
 
-**Summary.** Your cells need a transport system inside them, but a tiny bacterium does not. Why? In this lesson you will time how far colour drifts into a potato over 1, 4 and 16 hours, walk a coin to see wandering against walking straight, and send proteins to the right place in a cell.
+**Summary.** A bacterium has no carriers inside her, and she lives very well. Your own cells are full of tracks and carriers. Why do they need them, when she doesn't? You'll watch how far colour drifts into a potato in 1, 4 and 16 hours, let a button wander by tossing a coin, and follow a protein on her way out of a cell. And at the end you'll look at the clues that a part of your own cells was once a bacterium.
 
-**Intro.** *A bacterium is alive. She eats, grows and makes copies of herself. Yet she has no nucleus, no Golgi body, no lysosomes and no tracks. Your cells have all of them. So what are these parts for, if a living cell can do without them? Say what you think, and why.* Here is one clue. A bacterium is about 2 micrometres long. A micrometre is one thousandth of a millimetre. A cell from your skin is about 20 micrometres wide, so she is ten times as wide as the bacterium. In the Potato Colour Test you will find out what that extra size does to a cell. You will measure how far colour drifts in 1 hour, 4 hours and 16 hours. The answer explains why your cells have tracks and motors, and it is a clue to the other parts too.
+**Intro.** *There are bacteria in your curd, and each one is a single tiny living cell. Whatever she needs inside her gets around by itself, just by being bumped about. A cell of your skin is alive too, but inside her there are tracks, and tiny carriers who walk along them with loads. Why does your cell need carriers, when the bacterium lives well without any?* Before you think about the why, look at the sizes. Take one millimetre on your ruler and imagine it cut into a thousand equal parts. One such part is a micrometre, and that's what we measure cells with. A bacterium from your gut is about 2 micrometres long, and a cell from your skin is about 20 micrometres wide. So your cell is about ten times as wide as the bacterium.
+
+Does ten times matter so much? You can find out with a potato. Colour drifts into it with nobody pushing, and you'll measure how far it gets in 1 hour, in 4 hours and in 16 hours. Then you'll know a fact about drifting that most grown-ups would guess wrong.
+
+**The big question, asked again at the end.** A bacterium lives well with nothing inside her to carry things about. Why do your much bigger cells need tracks and carriers?
+
+**The idea a true answer holds (only IAm sees this).** Molecules in a cell are bumped about all the time, so they wander, and that's called drifting. Over a tiny distance it's quick, but twice as far takes about four times as long. A bacterium is so small that things drift everywhere inside her in less than a second. Your cells are about ten times as wide, and some are very long, so a big load would drift for hours or even years. That's why motor proteins carry it along tracks.
 
 ## Learning outcomes
 0. By the end I can explain, with my potato results, why drifting is quick over a short distance and slow over a long one.
 1. By the end I can follow a protein from a ribosome through the rough ER and the Golgi body to the outside of the cell.
-2. By the end I can explain how a protein reaches the right place in a cell with nobody directing it.
-3. By the end I can say what lysosomes and peroxisomes do, and why a lysosome is acidic inside.
-4. By the end I can name the three kinds of fibre in the cytoskeleton and say how motor proteins carry cargo.
-5. By the end I can compare a bacterial cell with one of my own cells: what both have, and what differs.
-6. By the end I can give four pieces of evidence that mitochondria were once free-living bacteria.
-7. By the end I can tell apart what scientists have shown about cells and what they still argue about.
+2. By the end I can explain how a protein reaches the right place in a cell with nobody directing her.
+3. By the end I can say what lysosomes and peroxisomes do, and why it's sour inside a lysosome.
+4. By the end I can name the three kinds of fibre in a cell's skeleton and say how motor proteins carry loads.
+5. By the end I can compare a bacterium with one of my own cells: what both have, and what's different.
+6. By the end I can give four clues that mitochondria were once bacteria living on their own.
+7. By the end I can tell apart what people have shown about cells and what they still argue about.
 
 ## Terms
-- **Micrometre**: A micrometre is one thousandth of a millimetre. Scientists measure cells in micrometres. *e.g.* A hair from your head is about 70 micrometres thick. A bacterium is about 2 micrometres long.
-- **Diffusion**: Diffusion is the spreading of particles from a place with many of them to a place with few. It happens because particles are always being knocked about by their neighbours. *e.g.* The smell of sambar reaches the next room by diffusion and by moving air.
-- **Prokaryote**: A prokaryote is a living being whose cell has no nucleus. Bacteria are prokaryotes. Almost all of them are single cells. *e.g.* The bacteria who turn milk into curd are prokaryotes.
-- **Eukaryote**: A eukaryote is a living being whose cells have a nucleus and other parts wrapped in membranes. Animals, plants, fungi and amoebas are eukaryotes. *e.g.* You, a coconut palm, a mushroom and the yeast in bread dough are all eukaryotes.
-- **Endoplasmic reticulum (ER)**: The endoplasmic reticulum is a network of flat bags and tubes of membrane, joined to the skin of the nucleus. Rough ER carries ribosomes and makes proteins. Smooth ER has no ribosomes and makes fats. *e.g.* Cells of the pancreas, which make digestive enzymes all day, are packed with rough ER.
-- **Golgi body**: The Golgi body is a stack of about four to eight flat bags of membrane. It finishes proteins that come from the ER, adds sugar tags and sorts them by where they must go. *e.g.* A cell that makes mucus in your nose has a large Golgi body, because mucus proteins need many sugars added.
-- **Vesicle**: A vesicle is a tiny bubble of membrane that carries cargo inside a cell. It pinches off from one membrane and joins another. *e.g.* Insulin waits inside vesicles in a pancreas cell until your blood sugar rises.
-- **Signal label**: A signal label is a short stretch of a protein's own chain, or a tag added to it, that says where in the cell the protein belongs. Scientists call it a signal sequence. *e.g.* A protein with a nucleus label is carried through a pore into the nucleus. A protein with no label stays where it was made.
-- **Secretion**: Secretion is the sending of a substance out of a cell. A vesicle joins the cell membrane and empties its cargo outside. *e.g.* Your salivary glands secrete saliva when you smell lemon rice.
-- **Enzyme**: An enzyme is a protein that speeds up one chemical change. Each enzyme works on one kind of molecule and comes out unchanged, ready to work again. *e.g.* An enzyme in your saliva cuts starch from rice into sugar.
-- **Lysosome**: A lysosome is a small bag of membrane that holds about fifty kinds of digesting enzymes in acid. It takes apart worn-out cell parts and things the cell has swallowed. *e.g.* A white blood cell swallows a bacterium and joins the bag to a lysosome, where the bacterium is digested.
-- **Autophagy**: Autophagy is a cell's way of wrapping her own worn-out parts in a membrane and sending them to a lysosome. The pieces are used again. The word means self-eating. *e.g.* When you have not eaten for many hours, your liver cells recycle more of their own parts by autophagy.
-- **Peroxisome**: A peroxisome is a small bag of enzymes that breaks down fats and destroys hydrogen peroxide. Hydrogen peroxide is a harmful chemical that cells make as they work. *e.g.* Potato cells and liver cells both have many peroxisomes, so both make hydrogen peroxide fizz.
-- **Cytoskeleton**: The cytoskeleton is the network of protein fibres inside a cell. It gives the cell her shape, lets her move and gives motor proteins tracks to walk on. *e.g.* A white blood cell crawls after a bacterium by building new fibres at her front edge.
-- **Microtubule**: A microtubule is a hollow tube built from a protein called tubulin. It is the thickest fibre of the cytoskeleton, and it is the main track for long-distance cargo. *e.g.* Microtubules run the whole length of the nerve cell that reaches from your lower back to your toes.
-- **Actin filament**: An actin filament is a thin fibre built from a protein called actin. Actin filaments lie mostly under the cell membrane, and they push and pull it. *e.g.* Your muscles shorten when the motor protein myosin pulls on actin filaments.
-- **Motor protein**: A motor protein is a protein that walks along a fibre of the cytoskeleton, carrying cargo. Each step uses the energy of one ATP. ATP is the small molecule that carries energy in every cell. *e.g.* The motor protein kinesin takes about a hundred steps a second along a microtubule.
-- **Endosymbiosis**: Endosymbiosis is one living being living inside the cells of another, with both gaining from it. Mitochondria and chloroplasts began this way. *e.g.* The bacteria in the root swellings of a groundnut plant live inside her cells and make nitrogen food for her.
+- **Micrometre**: Cut a millimetre into a thousand equal parts, and one of them is a micrometre. We measure cells in micrometres. *e.g.* A hair from your head is about 70 micrometres thick, and a bacterium from your gut is about 2 micrometres long.
+- **Molecule**: A molecule is some atoms joined together. It can be two or three atoms, or many thousands. *e.g.* A molecule of water is two hydrogen atoms and one oxygen atom. A protein has thousands of atoms.
+- **Diffusion**: Molecules are always being bumped by their neighbours, so they wander. When there are many of them in one place, they spread out from there, and we call that diffusion, or drifting. *e.g.* The colour of a tea bag spreads through a cup even when nobody stirs.
+- **Protein**: A protein is a long chain of small pieces, folded into a shape. Proteins do most of the work in a cell, and the shape decides which work. *e.g.* Haemoglobin carries oxygen in your blood, and keratin makes your hair.
+- **Ribosome**: A ribosome is a very small machine that joins small pieces into the chain of a protein. Every living cell has ribosomes. *e.g.* One of your cells has millions of ribosomes, and a bacterium has thousands.
+- **ATP**: ATP is a small molecule that carries energy inside a cell. When a bit of it is split off, the energy can be used. *e.g.* A muscle cell uses up crores of ATP molecules every second while you climb the stairs.
+- **Organelle**: An organelle is a part inside a cell that has a job of its own. Most of them have a membrane around them. *e.g.* The nucleus, a mitochondrion and a lysosome are all organelles.
+- **Mitochondrion**: A mitochondrion is an organelle that uses food and oxygen to make ATP. When we speak of more than one, we say mitochondria. *e.g.* The muscle cells of your heart are packed with mitochondria, because your heart never stops working.
+- **Prokaryote**: A prokaryote is a living being whose cell has no nucleus. Bacteria are prokaryotes, and nearly all of them live as single cells. *e.g.* The bacteria who turn milk into curd are prokaryotes.
+- **Eukaryote**: A eukaryote is a living being whose cells have a nucleus. Animals, plants, mushrooms and yeast are eukaryotes. *e.g.* You, a coconut palm and a mushroom are all eukaryotes.
+- **Endoplasmic reticulum (ER)**: The ER is a big folded membrane inside a cell, like flat bags joined together. Ribosomes sit on the rough ER and make proteins there. The smooth ER has no ribosomes, and it makes fats. *e.g.* The cells who make digestive juice in your pancreas (an organ behind your stomach) are full of rough ER.
+- **Golgi body**: The Golgi body is a stack of flat bags. Proteins from the ER pass through it, get small sugars put on, and are sorted by where they have to go. *e.g.* Cells in your nose that make slime have a big Golgi body, because the proteins in slime carry a lot of sugars.
+- **Vesicle**: A vesicle is a tiny bubble of membrane that carries things inside a cell. It pinches off from one membrane and joins another. *e.g.* In your pancreas, insulin waits in vesicles until there is a lot of sugar in your blood.
+- **Signal label**: A signal label is a short piece of a protein's own chain, or a mark put on later, that decides where in the cell she goes. Scientists say signal sequence. *e.g.* A protein with a nucleus label is taken into the nucleus. One with no label stays where she was made.
+- **Secretion**: Secretion means that a cell sends something out. A vesicle joins the cell membrane and opens to the outside. *e.g.* Your salivary glands secrete saliva when you smell lemon rice.
+- **Enzyme**: An enzyme is a protein who makes one kind of chemical change go quickly. She isn't used up, so she can do it again and again. *e.g.* An enzyme in your saliva cuts the starch in rice into sugar.
+- **Lysosome**: A lysosome is a small bag with enzymes and acid inside. Worn-out parts of the cell are taken to pieces there. *e.g.* A white blood cell who has swallowed a bacterium digests her with lysosomes.
+- **Autophagy**: In autophagy a cell wraps up her own worn-out parts and sends them to a lysosome, so that the pieces can be used again. The word means eating yourself. *e.g.* If you haven't eaten for many hours, your liver cells recycle more of their own parts.
+- **Peroxisome**: A peroxisome is a small bag where a cell takes some fats apart and gets rid of hydrogen peroxide, a harmful chemical that is left over from it. *e.g.* Your liver cells have many peroxisomes.
+- **Cytoskeleton**: The cytoskeleton is all the protein fibres inside a cell. They hold her shape and help her move, and loads travel along some of them. *e.g.* A white blood cell crawls by building new fibres at her front.
+- **Actin filament**: An actin filament is the thinnest fibre of the cytoskeleton. Most of them lie just under the cell membrane and push it out or pull it in. *e.g.* Your muscles get shorter because a protein called myosin pulls on actin filaments.
+- **Microtubule**: A microtubule is a hollow tube made of a protein called tubulin. It's the thickest fibre of the cytoskeleton, and loads are carried along it. *e.g.* In the long nerve cell that goes down your leg there are microtubules all the way, one after another.
+- **Motor protein**: A motor protein walks along a fibre in the cell and carries a load. Every step uses one ATP. *e.g.* Kinesin is a motor protein who takes about a hundred steps in a second.
+- **Endosymbiosis**: Endosymbiosis is when one living being lives inside the cells of another, and both get something from it. Mitochondria began like that. *e.g.* Bacteria live inside the cells of a groundnut root. They make plant food from the air, and she gives them sugar.
 
 ## Explanations
-### Diffusion: drifting is quick over a short distance and slow over a long one · *defined*
-**Definition:** Diffusion is the spreading of particles from where there are many to where there are few. To drift twice as far takes about four times as long.
+### Two living cells, and what's inside them · *defined*
+**Definition:** A cell has a membrane around her, water inside, DNA with the recipes, and ribosomes that build proteins. Your cells also have a nucleus and other parts with their own membranes, called organelles.
 
-Every molecule in water is moving, and neighbours bump it billions of times each second. Each bump sends it a new way, so the molecule wanders. Wandering covers a tiny distance quickly. But the time grows much faster than the distance. Twice as far takes about four times as long. Ten times as far takes about a hundred times as long. You saw this in the Potato Colour Test: after sixteen times the time, the colour was only about four times as deep. Now think about cells. A small protein drifts across a bacterium in a small fraction of a second. Across one of your skin cells, ten times as wide, it needs a few seconds. That is still quick enough. But a vesicle full of proteins is far bigger than one protein, and the crowded inside of a cell holds it back. Drifting could take it hours. And a nerve cell can be a metre long. Drifting from one end to the other would take hundreds of years. So a large cell does not rely on drifting for her large cargo. She carries it.
-- e.g. In the Potato Colour Test, the colour went about twice as deep in 4 hours as in 1 hour, not four times as deep.
-- e.g. In the Coin Walk, a token that wanders needs about 9 tosses to get 3 squares away and about 36 tosses to get 6 squares away.
-- e.g. A drop of ink in a still tumbler reaches the water next to it in seconds. Without stirring or currents, it would take weeks to colour the whole tumbler evenly.
-### The route of a protein: rough ER, Golgi body, vesicle · *defined*
-**Definition:** A protein that will leave the cell is made on the rough ER, finished and sorted in the Golgi body, and carried to the cell membrane in a vesicle.
+Take a spoon of curd. There are crores of bacteria in it, and each one is a whole living being made of a single cell. Your skin is made of cells too, but there it takes crores of them together to make you. Both kinds are alive, so what does each of them have inside?
 
-A ribosome is the small machine that builds a protein by joining amino acids into a chain. If the protein is for export, the ribosome sits on the rough ER and feeds the growing chain inside. There, helper proteins fold the chain into its working shape. A chain that folds wrongly is held back, and if it cannot be mended it is taken apart. This checking matters, because a wrongly folded protein can stick to others and harm the cell. A vesicle then pinches off the ER and carries the protein to the Golgi body. The Golgi body has a receiving side and a sending side. As the protein passes through, enzymes add and trim sugars. On the sending side, proteins are sorted into different vesicles by their labels. The vesicle joins the cell membrane and the protein is outside. The smooth ER has no ribosomes. It makes the fats for new membrane, and in your liver it changes medicines and poisons so the body can remove them.
-- e.g. Collagen is the most plentiful protein in your body. It is the strong rope between cells in skin, bone and tendon. In 1954, G. N. Ramachandran and Gopinath Kartha at the University of Madras worked out that collagen is three chains wound together. Cells fold those three chains inside the rough ER.
-- e.g. Insulin is made in the pancreas, packed into vesicles and kept ready. When your blood sugar rises after a meal, the vesicles join the membrane and let the insulin out.
-- e.g. One cell that makes antibodies can send out thousands of antibody molecules every second. She is almost filled with rough ER.
-### How a protein finds its place: the label is part of the protein · *defined*
-**Definition:** A protein carries its own address. The address is a short stretch of its chain, or a tag added to it, and machines in the cell read it.
+Every cell has a thin, soft, oily skin around her called the cell membrane. It keeps what's inside apart from what's outside. Inside she is mostly water, and in the water there are crores of molecules. (A molecule is some atoms joined together. Water, sugar and fat are all made of molecules.)
 
-A cell makes thousands of kinds of protein, and each kind belongs in one place. No part of the cell holds a list of where everything goes. Each protein carries its own label. In the 1970s, Günter Blobel and his colleagues showed that a protein for export begins with a short signal stretch. A particle in the cell holds on to that stretch and brings the ribosome to the ER. Other labels send a protein into the nucleus or into a mitochondrion. A protein with no label stays in the watery part of the cell where it was made. Enzymes for the lysosome get a sugar tag in the Golgi body. In 1972, Elizabeth Neufeld and Scot Hickman studied children with a rare illness called I-cell disease. Their cells made the lysosome enzymes correctly, but sent them out of the cell. Neufeld and Hickman proposed that the enzymes were missing a tag. Later work found the tag and proved them right. Vesicles carry labels too. Matching proteins on a vesicle and on its target membrane fit together, and only then do the two membranes join.
-- e.g. Haemoglobin has no label, so it stays in the watery part of the young red blood cell that makes it.
-- e.g. The proteins that DNA winds around carry a nucleus label, so they are taken in through the pores of the nucleus.
-- e.g. James Rothman, Randy Schekman and Thomas Südhof shared a Nobel Prize in 2013 for showing how vesicles find the right membrane and join it.
-### Lysosomes: bags of enzymes that work only in acid · *defined*
-**Definition:** A lysosome is a bag of digesting enzymes kept in acid. It breaks large molecules into small ones, and the cell uses those again.
+The molecules who do most of the work are the proteins. A protein is a long chain of small pieces, and she folds up into a shape. Her shape decides what she can do. One protein can hold oxygen, another makes a gate in the membrane, another cuts food into small bits. The chains are put together by tiny machines called ribosomes, and the recipe for each protein is in the DNA, a very long molecule that a cell passes on when she divides. Your cell and the bacterium both have all of this.
 
-Every part of a cell wears out. A mitochondrion lasts a few weeks. Many proteins last only hours or days. A cell that only built and never took apart would fill up with broken parts. Lysosomes do the taking apart. Each holds about fifty kinds of enzyme, and each enzyme cuts one kind of large molecule: proteins, fats, starch-like chains or DNA. Why do these enzymes not digest the cell herself? The enzymes work well only in acid. The cell pumps acid into the lysosome, so the inside is about as sour as tomato juice. The rest of the cell is not sour. If a little enzyme leaks out, it almost stops working. The bag's own membrane is protected on the inside by a coat of sugars. Worn parts reach the lysosome by autophagy. The cell wraps the old part in a membrane, and that parcel joins a lysosome. The small molecules that come out are used to build new parts. Yoshinori Ohsumi worked out the steps of autophagy in yeast cells in the 1990s.
-- e.g. When a tadpole becomes a frog, lysosomes help to digest the cells of the tail. The tadpole uses the material to build legs.
-- e.g. Some children are born without one working lysosome enzyme. The molecule it should cut piles up in their cells and makes them ill. Doctors can now treat a few of these illnesses by giving the missing enzyme.
-- e.g. A white blood cell that has swallowed a bacterium joins the bag to a lysosome, and the enzymes digest the bacterium.
-### Peroxisomes: small bags that deal with a harmful chemical · *defined*
-**Definition:** A peroxisome is a small bag of enzymes that breaks down fats and destroys hydrogen peroxide.
+Now the difference. In the bacterium the DNA lies loose in the water, with everything else around. Your cell has separate parts inside her, most of them with a membrane of their own, and we call such a part an organelle. The biggest one is the nucleus, and your DNA is kept in there. The mitochondria are organelles too. They use food and oxygen to make ATP, a small molecule that carries energy to wherever the cell needs some.
 
-When a cell breaks down fats, one of the products is hydrogen peroxide. Hydrogen peroxide damages proteins and DNA, so the cell must not let it spread. The cell does this work inside peroxisomes. A peroxisome holds an enzyme called catalase. Catalase turns hydrogen peroxide into water and oxygen gas as fast as it is made. One catalase molecule can deal with millions of hydrogen peroxide molecules every second. In the Fizzing Potato test, the bubbles are oxygen made by catalase from potato cells. Why keep this work in a separate bag? The harmful chemical is made and destroyed in the same small space, so very little of it reaches the rest of the cell.
-- e.g. Raw potato, raw liver and even a drop of blood make hydrogen peroxide fizz, because all of them contain catalase.
-- e.g. Boiled potato does not fizz. Heat changes the shape of an enzyme, and an enzyme with the wrong shape no longer works.
-- e.g. The foam on a cut cleaned with hydrogen peroxide is oxygen, made by catalase from your own cells.
-### The cytoskeleton: three kinds of fibre that are always being rebuilt · *defined*
-**Definition:** The cytoskeleton is a network of three kinds of protein fibre: actin filaments, intermediate filaments and microtubules. A cell builds and takes apart most of these fibres all the time.
+Your cell is also much bigger. The bacterium is about 2 micrometres long, and the skin cell is about 20 micrometres wide, so ten times as much. (A micrometre is one thousandth of a millimetre.) People measured these sizes under the microscope. Remember the ten, because we'll need it soon.
+- e.g. In a vessel of idli batter both kinds are working side by side: bacteria, who have no nucleus, and yeast cells, who have one.
+- e.g. A hen's egg yolk is one cell too, and you can see her without any microscope. Most of her is food stored for the chick.
+### Molecules are never still, so they wander · *defined*
+**Definition:** Diffusion, or drifting, is the spreading of molecules from where there are many to where there are few. It happens because molecules keep bumping into each other.
 
-Your bones were built once and stay for years. A cell's skeleton is different. Actin filaments are the thinnest fibres. They lie under the cell membrane and push it out or pull it in. A crawling white blood cell builds actin at her front and takes it apart at her back. Microtubules are hollow tubes and the thickest fibres. Most of them grow outward from a spot near the nucleus. In 1984, Tim Mitchison and Marc Kirschner found that a microtubule grows steadily and then suddenly shrinks. Most microtubules last only a few minutes. Why would a cell keep building tracks and breaking them? Because she can then change shape, move or divide within minutes, using the same building blocks again. Intermediate filaments are the third kind. They are the lasting ones, like ropes, and they stop the cell being torn when she is stretched. Your hair and nails are made of an intermediate filament protein called keratin, left behind by cells that have died.
-- e.g. When a cell divides, she takes apart her microtubules and rebuilds them into the frame that pulls the two sets of chromosomes apart.
-- e.g. The tiny hairs that sweep dust out of your windpipe are bundles of microtubules, bent to and fro by motor proteins.
-- e.g. Skin cells are tied to each other by keratin ropes. That is why skin can stretch over a bent knee without tearing.
-### Motor proteins: carrying cargo along the tracks · *defined*
-**Definition:** A motor protein walks along a fibre of the cytoskeleton and carries cargo. Each step uses one ATP.
+Let one drop of food colour fall into a glass of water and don't stir. Look again after some time, and the colour has spread. Nobody pushed it, so what moved it?
 
-In 1985, Ronald Vale, Thomas Reese and Michael Sheetz found a motor protein in the giant nerve cells of squid. They named it kinesin. Kinesin has two feet. One foot holds the microtubule while the other swings forward, and each step is 8 millionths of a millimetre. Kinesin can take about a hundred steps a second. A microtubule has two different ends, so a motor knows which way to walk. Most kinesins walk outward, towards the edge of the cell. Another motor, dynein, walks inward. A vesicle often carries both kinds, and it moves in the direction of the side that is pulling harder. At about one micrometre a second, a motor crosses an ordinary cell in under a minute. At that speed, the trip down a nerve cell one metre long takes about twelve days. Drifting would take hundreds of years. In Mumbai, Roop Mallik and his group have studied how several motors share one load, like people carrying a heavy cot together.
-- e.g. A pigment cell in the skin of a fish or a frog moves her grains of colour outward or inward along microtubules. This changes how dark the skin looks within minutes.
-- e.g. In your muscles, the motor protein myosin pulls on actin filaments. Millions of these small pulls add up to lifting your school bag.
-- e.g. Some viruses fix themselves to a cell's motor proteins and are carried to the nucleus.
-- e.g. Every step of a motor protein is paid for with ATP. ATP was found in muscle in 1929 by Cyrus Fiske and Yellapragada Subbarow, who was born in Bhimavaram in Andhra Pradesh.
-### A bacterial cell compared with one of your cells · *defined*
-**Definition:** A bacterium is a prokaryote: a small cell with no nucleus and no organelles wrapped in membrane. Your cells are eukaryote cells: about ten times as wide, with a nucleus and many organelles.
+Partly the water, because there are always slow streams in a glass. But even if there weren't any, the colour would spread. The molecules of water are never still. They bump into each other, and into the molecules of colour, billions and billions of times every second. Every bump sends a colour molecule off in some new direction, maybe onwards, maybe straight back to where it came from.
 
-A bacterium and one of your cells share the basic equipment of life. Both have a cell membrane, DNA, ribosomes and ATP, and both read DNA with the same code. The differences follow from size and from history. A bacterium is about 1 to 2 micrometres long. Her DNA is usually one ring that lies in the watery inside of the cell. Her ribosomes are a little smaller than yours and have a different shape. Most bacteria have a tough cell wall outside the membrane. She makes ATP on her own cell membrane. Because she is so small, molecules reach every part of her by drifting. So she lives well without a transport system. With plenty of food she can copy herself in 20 minutes. Your cells keep their DNA in a nucleus, make ATP inside mitochondria, and move large cargo by vesicle and motor. Medicines use the differences. Penicillin stops bacteria building their wall, and your cells have no wall. Other antibiotics jam bacterial ribosomes and leave yours alone. In 2000, Venkatraman Ramakrishnan, who was born in Chidambaram in Tamil Nadu, and his group showed exactly where such antibiotics sit on the bacterial ribosome.
-- e.g. The bacteria in curd, the bacteria on your skin and the bacteria in soil are all prokaryotes.
-- e.g. Yeast is a single cell, but she is a eukaryote. She has a nucleus and mitochondria, as your cells do.
-- e.g. Bacteria do some chemistry that no animal or plant cell can do. Some take nitrogen from the air. Some live on iron or sulphur.
-### Mitochondria were once free-living bacteria: the evidence · *defined*
-**Definition:** Mitochondria come from bacteria that began to live inside a larger cell about two billion years ago. Chloroplasts come from other bacteria that could use sunlight.
+So a molecule goes here and there without any direction, and we call that wandering. But then why does the colour spread out, if each molecule goes back as often as it goes on? Think of the place where the drop fell. There are lots of colour molecules there and hardly any further out. Each one is as likely to go out as to come in, but there are so many more who can go out. So more go out than come in, until there are the same number everywhere.
 
-This idea sounds unlikely, so look at the evidence. First, a mitochondrion has her own DNA, and it is a ring, as in bacteria. Second, she has her own ribosomes, and they are like bacterial ribosomes. A few antibiotics that jam bacterial ribosomes also disturb mitochondria. Third, a cell cannot make a mitochondrion from nothing. New mitochondria come only from old ones, which grow and split in two, as bacteria do. Fourth, she has two membranes, and she makes ATP on the inner one, as a bacterium does on her own membrane. Fifth, she is the size of a bacterium. Sixth, when scientists read the DNA of mitochondria, it matched one group of living bacteria. But a mitochondrion can no longer live alone. Over time, most of her genes moved into the cell's nucleus. Your mitochondria hold only 37 genes. The cell makes more than a thousand kinds of protein for them and sends these in with a mitochondrion label. Lynn Margulis argued for this history in 1967, against most biologists of her time.
-- e.g. In 1966, Kwang Jeon's laboratory amoebas were infected by bacteria. Most died. After many generations of amoebas, the survivors could not live without those bacteria. A harmful guest had become a needed partner while scientists watched.
-- e.g. An amoeba called Paulinella took in a sunlight-using bacterium about a hundred million years ago. This happened separately from the plants.
-- e.g. In 2024, scientists reported a sea alga whose nitrogen-catching bacterium has become a true part of the cell. It is the first known organelle that takes nitrogen from the air.
-### Which came first: the large cell or the mitochondrion? · *debated*
-**Definition:** Scientists agree that mitochondria were once bacteria. They do not agree on what the host cell was like when the two met.
+This spreading is called diffusion, and in this lesson we also say drifting. Where does all the bumping come from? It's what warmth is. In warm water the molecules move faster, in cold water slower, but they never stop. So for a cell drifting is free, she doesn't have to spend any energy on it.
+- e.g. If somebody peels an orange in the next room, you smell it after a while. Moving air brings most of the smell to you, and drifting does the rest.
+- e.g. A tea bag in a cup that nobody stirs: the brown colour spreads out from the bag, quicker in hot water than in cold.
+### Twice as far takes four times as long · *defined*
+**Definition:** The time for drifting grows much faster than the distance. Twice as far takes about 2 × 2 = 4 times as long, and ten times as far takes about 10 × 10 = 100 times as long.
 
-Nobody watched it happen, and the first such cells left almost no fossils. So scientists reason from living cells and their DNA. The host belonged to a group of microbes called archaea. They are small cells with no nucleus, but they are not bacteria. The argument is about the order of events.
-- e.g. If the large cell came first, there should once have been large cells with a skeleton and no mitochondria. No such cell has been found alive today.
-- e.g. In 2020, Hiroyuki Imachi and his team reported that they had grown a close relative of the host. It took them twelve years. She is a tiny cell with long arms, and she lives closely beside partner microbes.
-- **Large cell first:** The host had already become large, with a skeleton that let her swallow other cells. One day she swallowed a bacterium and did not digest her. In this view the skeleton made the mitochondrion possible.
-- **Mitochondrion first (Nick Lane and William Martin, among others):** The host was still small. A bacterium came to live inside her without being swallowed. The extra ATP from the new partners let the cell grow large and build a skeleton and a transport system. In this view the mitochondrion made the large cell possible.
-- **In between:** The relatives of the host already have a few skeleton proteins and long arms. Perhaps the host slowly wrapped her arms round her partners. Then both changes happened together.
+If you walk twice as far, you need twice as long. For something that wanders it's different. We can't see one molecule, so let's take a button on a row of squares and toss a coin for every move: heads, one square to the right, and tails, one square to the left. That's wandering too, because the coin sends it back as often as on.
+
+First the button has to get 3 squares away from START, and it doesn't matter on which side. Sometimes it's lucky and needs only 3 tosses, and sometimes it takes more than 20. If you do it again and again, it comes to about 9 tosses on average.
+
+Now it has to get 6 squares away, twice as far. To reach square 6 it must first reach square 3, and that takes 9 tosses, as before. From there it starts wandering again, and after about 9 more tosses it has moved 3 squares on, or 3 squares back. Both are equally likely, because the coin doesn't care. If it went on, it's at 6 and we're done. If it went back, it's at START, and everything begins again.
+
+So one try takes 9 and 9, that's 18 tosses, and it works only about half the time. That means you need about two tries, and 2 × 18 is 36. And 36 is four times 9, for a trip that's only twice as far.
+
+There's an easy way to remember it: multiply the distance by itself. 3 × 3 is 9, and 6 × 6 is 36. For 30 squares it's 30 × 30, which is 900 tosses, so ten times as far takes a hundred times as long. Molecules go up and down and sideways as well, not only left and right, but the same rule holds for them.
+- e.g. If a smell drifts 1 centimetre in 3 seconds through air that's really still, it needs about 100 times as long for 10 centimetres, and that's 300 seconds, or 5 minutes.
+- e.g. A drop of ink in a glass of perfectly still water would need months to colour all of it evenly. It goes faster in your glass because the water is always moving a little.
+### The bacterium can wait for things to drift, your cell can't · *defined*
+**Definition:** In a cell as small as a bacterium, drifting brings things everywhere in less than a second. In a big cell, drifting is too slow for big loads and for long ways.
+
+Let's go back to the bacterium who has no carriers. A small protein needs about a tenth of a second to drift from one end of her to the other. (That's worked out from how fast proteins spread in living bacteria, and that has been measured.) So whatever she needs is never far away.
+
+Your skin cell is ten times as wide. Ten times as far takes a hundred times as long, so the same protein needs about a hundred tenths of a second, which is ten seconds. Your cell can live with that, and many small things in her do get around just by drifting.
+
+The trouble begins with big loads. Your cell often packs a lot of proteins together in a vesicle, a tiny bubble made of membrane. A vesicle is much bigger than one protein, and there isn't much free space in a cell. It's like carrying a mattress through a crowded railway station when you can move only if somebody happens to bump you. Just to cross the cell it could take hours.
+
+And some of your cells are very long. One nerve cell goes from the lower back of a grown-up all the way down to the foot, and that's about a metre. By drifting, even one small protein would need hundreds of years to get there.
+
+So your cells don't wait for drifting when a load is big or the way is long. They have tracks, and proteins who walk along the tracks and carry the load. The bacterium has no need for that. Next we'll see what there is to carry, and then we'll come back to the tracks.
+- e.g. Oxygen in your body can't drift from your lungs to your toes either. It rides in the blood, and then drifts only the last tiny bit, from the blood into the cells.
+- e.g. An ant has no lungs. Air gets to her cells through fine tubes, mostly by drifting, and that works because she is so small.
+### A protein who'll leave the cell is made on the rough ER · *defined*
+**Definition:** The rough ER is a big folded membrane with ribosomes sitting on it. Proteins who will leave the cell are made there, and they fold up inside it.
+
+When you smell lemon rice, your mouth waters. In that water there's a protein who cuts starch into sugar, and she was made inside a cell of your salivary glands. (A protein who changes other molecules like this is called an enzyme.) But the cell is closed all around, so how did she get out?
+
+Her way begins at a ribosome, who joins small pieces called amino acids into a long chain. For a protein who'll leave the cell, the ribosome goes and sits on a big folded membrane near the nucleus. This membrane is called the endoplasmic reticulum, and because that's so long, everybody says ER. Think of flat bags, lying close together and joined at the edges. Where ribosomes sit on it, it looks bumpy under the microscope, so that part is called rough ER.
+
+The ribosome doesn't drop the new chain into the water of the cell. The chain goes straight through a tiny hole in the membrane, into the bag. And there she folds up, because a protein can do her work only when she has the right shape. Other proteins in the bag help her with the folding.
+
+What if she folds up wrongly? Then she's held back in the ER, and if she can't be put right, she's taken to pieces. The cell has a good reason to be strict about it, because wrongly folded proteins stick to each other and make lumps.
+
+And why is the ER folded so much? Every ribosome needs a place on the membrane. With all those folds, a lot of membrane fits into a small cell, and so there's room for a lot of ribosomes.
+- e.g. Collagen is a protein like a strong rope, and she holds your skin, bones and tendons together. In 1954 G. N. Ramachandran and Gopinath Kartha in Madras worked out that she's made of three chains wound round each other. Your cells wind them together inside the rough ER.
+- e.g. Some cells in your blood make antibodies, proteins who stick to germs. One such cell can send out thousands of them every second, and she's almost filled with rough ER.
+### Vesicles and the Golgi body: on the way out · *defined*
+**Definition:** A protein travels from the ER to the Golgi body in a vesicle. The Golgi body puts sugars on her and sorts her, and another vesicle takes her to the cell membrane and out.
+
+Now the protein is folded, but she's still inside a bag of the ER. To get further, a bit of the bag bulges out with some proteins in it, and then it pinches off. You have a small closed bubble with the proteins inside, and that's a vesicle.
+
+The vesicle comes to the Golgi body, a stack of flat bags lying one over the other, often about five of them. (Camillo Golgi saw it first, so it has his name.) The vesicle joins the first bag, and now the proteins are in there. While they pass through the stack, enzymes put small sugars on them and cut some off again. The sugars help a protein to keep her shape and protect her, and some sugars show where she has to go.
+
+On the far side of the stack the proteins are sorted, and the ones who go to the same place leave in the same vesicle. A vesicle for the outside travels to the cell membrane and touches it. Both are made of the same soft, oily stuff, so they flow together, like two soap bubbles that become one. Now the vesicle is open to the outside, and the proteins are out.
+
+Why didn't the cell leak? Because the inside of the vesicle never opened into the cell. From the ER onwards our protein was always behind a membrane, first in the bag, then in a bubble, then in the next bag. When the last bubble opens, it opens only outwards.
+
+So the whole way is ribosome, rough ER, vesicle, Golgi body, vesicle, out. When a cell sends something out like this, we say she secretes it.
+- e.g. Insulin is a protein who tells your cells to take in sugar. Cells in your pancreas, an organ behind your stomach, keep her ready in vesicles. After a meal, when there's a lot of sugar in your blood, the vesicles join the membrane and she's let out.
+- e.g. The slime in your nose is full of proteins with very many sugars on them. The sugars hold water, and that's what makes slime slimy. They're put on in the Golgi body.
+### Nobody directs the proteins, each one carries a label · *defined*
+**Definition:** A protein carries her own address. It's a short piece of her chain, or a mark put on later, and other proteins in the cell fit on to it.
+
+One of your cells makes thousands of kinds of proteins. Some belong in the nucleus, some in the mitochondria, and some have to go out. So who tells each protein where to go?
+
+Nobody does, and there's no list anywhere either. Each protein carries the address in her own chain. It's a short piece of the chain, and we call it a signal label. For a protein who'll leave the cell, the label comes first, so it's the first bit to come out of the ribosome. There are small helpers floating about in the cell, and one kind fits just on this label, as a key fits a lock. The helper also fits on the ER. So when they meet, the ribosome is brought to the ER, with the chain still in it.
+
+A protein for the nucleus has another label, and another helper, who takes her in through one of the small openings of the nucleus. There's one for the mitochondria too. And a protein with no label? No helper can hold on to her, so she stays in the water of the cell, where she was made. For a lot of proteins that's the right place.
+
+How can we be sure that it's really the label? You can test it. People cut the label off a protein who always leaves the cell, and she stayed inside. Then they joined that label to a protein who always stays, and the cell brought her to the ER. Günter Blobel and the people who worked with him began to find all this out in the 1970s.
+- e.g. Haemoglobin, who carries oxygen, has no label. She's made in the water of a young red blood cell, and she stays right there.
+- e.g. Your DNA is wound round small proteins, like thread on a spool. These proteins carry a nucleus label, so they're brought in to the DNA.
+### Lysosomes: where worn-out parts are taken apart · *defined*
+**Definition:** A lysosome is a small bag with enzymes and acid inside. It cuts big molecules into small ones, and the cell uses the pieces again.
+
+Everything in a cell wears out. A mitochondrion works for some days or weeks, and many proteins last only a few hours. If a cell built new parts and never cleared the old ones away, she'd soon be full of broken things.
+
+So she has lysosomes, small round bags of membrane with about fifty kinds of enzymes inside. Each kind cuts only one kind of big molecule. Some cut proteins, some cut fats, some cut DNA. The small pieces that are left go out into the cell, and she builds new parts from them.
+
+But wait, if these enzymes can cut up everything a cell is made of, why don't they cut up the cell herself? It's because they work well only in acid, and acid means it's sour. The cell keeps pumping acid into the lysosome, so in there it's about as sour as tomato juice. In the rest of the cell it isn't sour at all. If a few enzymes leak out, they almost stop working.
+
+And the bag itself? Its membrane has a thick coat of sugars on the inside, so the enzymes can hardly get at it.
+- e.g. When a tadpole grows into a frog, her tail gets shorter and shorter. Lysosomes help to take the cells of the tail apart, and she uses the material for the rest of her body.
+- e.g. Some children are born without one of these enzymes. Whatever that enzyme should cut piles up in their cells and makes them ill. For a few of these illnesses, doctors can now give them the missing enzyme.
+### Peroxisomes: a harmful job done in a separate bag · *defined*
+**Definition:** A peroxisome is a small bag where the cell takes some fats apart. Hydrogen peroxide is left over, and an enzyme in the same bag turns it into water and oxygen.
+
+Sometimes a cell makes something harmful while she's doing useful work. When she takes certain fats apart, hydrogen peroxide is left over. It's nearly the same as water. A water molecule has two hydrogen atoms and one oxygen atom, and hydrogen peroxide has one more oxygen. That extra one comes off easily, and then it spoils the proteins and the DNA nearby.
+
+So the cell does this work in small separate bags called peroxisomes. In the same bag there's an enzyme called catalase. She takes two molecules of hydrogen peroxide and makes two molecules of water and one molecule of oxygen out of them. Count the atoms in the picture, and you'll see that none has gone missing.
+
+Catalase is one of the fastest enzymes we know. One of her can change millions of molecules in a second. So the hydrogen peroxide is gone almost as soon as it's made, and hardly any gets out of the bag.
+
+Potato cells have catalase too, and you can buy weak hydrogen peroxide at a chemist's shop. So in the Fizzing Potato you can bring the two together and watch what happens.
+- e.g. Your liver does a lot of cleaning work for your body, and her cells have many peroxisomes.
+- e.g. Seeds like groundnut and sunflower store oil. When the seed sprouts, peroxisomes help to turn the oil into food for the small plant.
+### A cell has a skeleton too, made of three kinds of fibres · *defined*
+**Definition:** The cytoskeleton is all the protein fibres in a cell: thin actin filaments, rope-like intermediate filaments, and hollow microtubules.
+
+Your bones hold you up. A cell has no bones, so why isn't she just a round drop? It's because there are fibres all through her, made of proteins. All of them together are called the cytoskeleton (cyto only means cell), and there are three kinds.
+
+The thinnest ones are the actin filaments. A filament is a fine thread. Most of them lie just under the cell membrane, and they can push it out or pull it in. That's how a white blood cell crawls after a bacterium. At her front new actin threads grow and push the membrane forward, and at her back they're taken apart.
+
+Then there are the intermediate filaments, and that name only says that they're thicker than actin and thinner than the third kind. They're like ropes, and they last long. When a cell is stretched, they keep her from tearing. That's why your skin doesn't tear when you bend your knee. In skin they're made of a protein called keratin. Your hair and your nails are almost all keratin, left behind by cells who have died.
+
+The thickest are the microtubules. They're hollow tubes, built from many small round proteins called tubulin. In many of your cells they start near the nucleus and run out to the edge on all sides. These are the tracks that loads are carried on.
+- e.g. The tiny hairs in your windpipe that sweep dust out are bundles of microtubules, covered by the cell membrane.
+- e.g. Barbers sweep up keratin all day.
+### Motor proteins walk along the tracks and carry the loads · *defined*
+**Definition:** A motor protein walks along a fibre and carries a load. Every step uses one ATP, and she keeps going the same way.
+
+Now we have loads and we have tracks. Who does the carrying? Proteins do that too, and they're called motor proteins. One of them is kinesin. She has two feet who hold on to a microtubule, and a long tail that holds the vesicle.
+
+While one foot holds on, the other one swings past it and takes hold further along. Then it's the other foot's turn. Each step is 8 nanometres long. (There are a thousand nanometres in one micrometre.) People know that because they fixed a tiny bead to one kinesin and measured how far it jumped each time. She can take about a hundred steps in a second, and 100 × 8 is 800 nanometres, a little less than one micrometre.
+
+What makes her step? ATP does. Remember, ATP is the small molecule that carries energy. One ATP sticks to a foot and is split there, and that changes the shape of the protein, so that the other foot is thrown forward. Every step needs one. So carrying costs the cell energy, and drifting is free. But drifting has no direction, and a motor goes on and on the same way.
+
+How long does she need? From near the nucleus to the edge of a cell is about 10 micrometres, and that takes her around 12 seconds. Along a nerve cell of one metre, at about one micrometre a second, it's about 12 days. (Some motors in long nerves are faster and need only a few days.) That sounds long, but by drifting it would have been hundreds of years. And if the way is twice as long, a motor needs only twice as long, not four times.
+
+So here's why your cells have tracks and carriers and the bacterium doesn't. In her, everything is so close that drifting is quick. In you, the loads are big and the ways are long.
+- e.g. A frog can turn darker or lighter within minutes or hours. In her skin cells there are grains of dark colour, and motor proteins carry them out to the edge or back to the middle.
+- e.g. In your muscles a motor protein called myosin pulls on actin filaments. Lifting your school bag is crores of these tiny pulls together.
+### The bacterium and your cell, side by side · *defined*
+**Definition:** A bacterium is a prokaryote, a small cell without a nucleus. Your cells are eukaryote cells: about ten times as wide, with a nucleus and many organelles.
+
+Let's put the two cells side by side once more. What do both have? A cell membrane, DNA, ribosomes, proteins and ATP. They even read their DNA with the same code. So if people give a bacterium the human recipe for insulin, she makes human insulin, and that's how medicine for people with diabetes is made. Why would two such different cells have the same code? The best explanation is that they both come from the same ancestor, more than three billion years ago (that's 300 crore).
+
+Now what's different? The bacterium usually has one big ring of DNA lying loose in her. She has no nucleus, no ER, no Golgi body, no lysosomes and no mitochondria. She makes her ATP on her own cell membrane. Most bacteria also have a strong wall outside the membrane, and your cells have none.
+
+A living being whose cell has no nucleus is called a prokaryote. If the cells have a nucleus, it's a eukaryote. You're one, and so is a mango tree, a mushroom and the yeast in bread dough.
+
+So is something missing in the bacterium? Not for her. She's only 2 micrometres long, things drift everywhere in her in less than a second, and tracks and motors would only cost her energy. And because she's so small and has so little to copy, she can make two of herself in about 20 minutes if there's plenty of food. Your own cells need most of a day for that.
+- e.g. Yeast is only one cell, but she's a eukaryote. She has a nucleus and mitochondria, like your cells.
+- e.g. Bacteria can do things that no animal and no plant can do. Some take nitrogen from the air and make plant food, and some live on iron or sulphur.
+### Your mitochondria come from bacteria · *defined*
+**Definition:** About two billion years ago a bacterium came to live inside another cell. Mitochondria come from her. The green parts in plant cells come from other bacteria, who could use sunlight.
+
+Put a mitochondrion from one of your cells next to a bacterium, and they're about the same size. That could be chance. But when people looked more closely, they found one thing after another that's the same.
+
+A mitochondrion has DNA of her own, apart from the DNA in the nucleus, and her DNA is a ring, like in a bacterium. She has ribosomes of her own too, and they're like the ribosomes of bacteria, not like the other ones in your cell. And your cell can't build a mitochondrion from nothing. New ones only come from old ones, who grow and split in two, just like bacteria.
+
+The strongest clue came when people learned to read DNA. They compared the DNA of mitochondria with that of many living beings, and the closest relatives are one particular group of bacteria. So nearly all biologists now agree on what happened. About two billion years ago (that's 200 crore) a bacterium got into another cell, wasn't digested, and stayed. She made a lot of ATP, and the cell gave her food and shelter. When one being lives inside the cells of another and both get something from it, we call it endosymbiosis.
+
+Could a mitochondrion go back to living alone? No. Over all this time most of her recipes have moved into the nucleus. She has only 37 left. Your cell makes more than a thousand kinds of proteins for her and sends them in, each with a mitochondrion label.
+
+Lynn Margulis wrote all this down in 1967, and many journals refused to print it. A few people had said something like it long before her, Ivan Wallin for example in the 1920s, and hardly anybody had listened. The DNA showed later that they were right. The chloroplasts, the green parts in leaves, came in the same way, from bacteria who use sunlight.
+- e.g. All your mitochondria come from your mother, because the ones from the father's side are cleared away in the egg cell. Hers came from her mother, and so on.
+- e.g. The green alga in a pond and the mango tree both have chloroplasts that come from the same kind of bacteria.
+### Which came first, the big cell or the mitochondrion? · *debated*
+**Definition:** Scientists agree that mitochondria were once bacteria. They don't agree on what the other cell was like when the two met.
+
+So a bacterium got into another cell. But what was that other cell like? Nobody was there to see it, and such small, soft cells leave almost nothing behind in stone.
+
+People can still find out something, by reading the DNA of cells who live today. The host (that's what we call the cell she moved into) came from a group called archaea. They're small cells without a nucleus, like bacteria, but they're a family of their own.
+
+What people argue about is the order. Was the host already big, with a skeleton, so that she could swallow a bacterium? Or was she small, and grew big only because of the ATP the new partner made? Both sides know the same facts. Read what each of them says.
+- e.g. If big cells came first, there should have been big cells with a skeleton and no mitochondria. Nobody has found such a cell living today who never had any.
+- e.g. In 2020 Hiroyuki Imachi and his team in Japan showed a close relative of the host, living in their laboratory. It took them twelve years to get her to grow. She's tiny, with long thin arms, and she lives close to other microbes.
+- **People who think the big cell came first:** A small, stiff cell can't swallow anything. So the host must have been big already, with a skeleton that could push her membrane round a bacterium. One day she swallowed one and didn't digest her.
+- **Nick Lane, William Martin and others, who think the mitochondrion came first:** Being big costs a lot of energy. The host was still small, and a bacterium came to live in her without being swallowed. The extra ATP from her partner then let the cell grow big and build a skeleton and tracks.
+- **People who think it went step by step:** The relatives of the host already have a few skeleton proteins and long arms. Maybe she slowly grew her arms round her partners, and then both things happened together, a little at a time.
+### Why a cell keeps taking her tracks apart · *defined*
+**Definition:** Most microtubules last only some minutes. A cell takes them apart and builds new ones from the same pieces, so she can change shape, move and divide.
+
+Railway tracks are built to last for years. So you'd think a cell would do the same with hers. But if you film the microtubules in a living cell, you see one growing longer and longer, and then suddenly it falls apart from its end. Somewhere else a new one is growing. Most of them last only some minutes.
+
+Isn't that a waste? Not as much as it looks. The small tubulin pieces aren't broken. They float away into the water of the cell, and can be used for the next tube. Some energy is spent, yes.
+
+What the cell gets for it is that she can change. If a white blood cell has to turn and follow a bacterium, her old tracks are in the wrong place. A few minutes later they're gone, and new ones are where she needs them. And when a cell divides, she takes all her long tracks apart and builds them up again as a frame that pulls the two copies of her DNA to the two sides. With tracks that last for years, she couldn't do any of this.
+
+Tim Mitchison and Marc Kirschner found out in 1984 that the tubes grow slowly and then suddenly shrink. In nerve cells, which don't divide, the tubes are held together by other proteins and last much longer.
+- e.g. The medicine vincristine comes from nithyakalyani, the pink flower that grows along our roads. It stops cells from building microtubules. Cancer cells divide all the time, and without the tubes they can't.
+- e.g. A tent is like that too. You take it down and put the same poles up somewhere else.
+### How a worn-out part gets into a lysosome · *defined*
+**Definition:** In autophagy a cell wraps an old part in membrane. The parcel joins a lysosome, and the part is taken to pieces there.
+
+A lysosome is a small bag, often smaller than a mitochondrion. So how does a whole worn-out mitochondrion get in?
+
+The cell makes a new piece of membrane next to her. It grows round her like a bowl that closes, until she is completely wrapped up. This parcel then meets a lysosome, and the two membranes flow together, so that the old mitochondrion and the enzymes are in the same bag. Now the enzymes can take her apart, and the pieces are used for something new.
+
+This is called autophagy, which means eating yourself. It sounds bad, but your cells do it all the time, and they do more of it when you haven't eaten for many hours, because then they need the pieces.
+
+Yoshinori Ohsumi worked out how it's done, in yeast cells in the 1990s. Ohsumi looked for yeast cells who couldn't do it, and then found out which recipe was broken in each. Yeast is so much like us in this that we have nearly the same recipes.
+- e.g. A white blood cell who has swallowed a bacterium has her in a bag of membrane too, and that bag also joins a lysosome.
+### What happens when a label is missing · *defined*
+**Definition:** Enzymes for the lysosome get a special sugar as their label in the Golgi body. Without it, the cell sends them out by mistake.
+
+There's a rare illness called I-cell disease. Children who have it are very ill from the beginning. When doctors looked at their cells, the lysosomes were stuffed full of things that hadn't been taken apart.
+
+Were the enzymes missing? Elizabeth Neufeld and Scot Hickman looked at this in 1972, and it was strange. The cells made the enzymes, and the enzymes were good. But they were outside the cells, in the liquid around them. So the cells had been making them and then sending them out.
+
+They thought that some mark must be missing on these enzymes, and later other people found it. In the Golgi body, an enzyme who belongs in a lysosome gets a special sugar put on. That sugar is her label. In these children the Golgi body can't put it on. And a protein who is in the Golgi body without any other label goes out of the cell, like saliva does.
+
+Nobody in the cell notices the mistake, because nobody in there knows where a protein should be. Only the label decides.
+- e.g. For some other illnesses where one lysosome enzyme is missing, doctors can give the enzyme as a medicine. The medicine is made with this sugar label, and so the cells take it in and bring it to their lysosomes.
+### How does a vesicle know which membrane to join? · *defined*
+**Definition:** Vesicles carry matching proteins on their outside. A vesicle joins a membrane only if the proteins on both fit together.
+
+A cell is full of vesicles, and they're all small bubbles of membrane. What keeps a vesicle full of lysosome enzymes from joining the nucleus, or the cell membrane?
+
+Every vesicle has proteins sticking out on its outside, and every membrane it could join has some too. Only certain pairs fit. When a vesicle bumps into the right membrane, the proteins from both sides wind round each other like the strands of a rope, and that pulls the two membranes so close together that they flow into one. At the wrong membrane nothing winds together, and the vesicle goes on.
+
+So again nobody is checking anything. It either fits or it doesn't. James Rothman, Randy Schekman and Thomas Südhof shared a Nobel Prize in 2013 for finding out how this works.
+- e.g. When one of your nerve cells passes a message to a muscle, vesicles join her membrane in about a thousandth of a second. The proteins are already half wound together and waiting.
+### The smooth ER: fats, and cleaning up poisons · *defined*
+**Definition:** The smooth ER has no ribosomes. It makes the fats for new membranes, and in the liver it changes medicines and poisons so that the body can get rid of them.
+
+We've said a lot about the rough ER. A part of the same folded membrane has no ribosomes on it, so it looks smooth, and it does quite different work.
+
+Every membrane in the cell is made mostly of fats, and somebody has to make these fats. That's done on the smooth ER. When a cell grows, or wants to divide, she needs a lot of new membrane.
+
+In your liver there's an extra job. If you take a medicine, it shouldn't stay in your blood for ever. Enzymes on the smooth ER of the liver cells change it a little, so that it dissolves in water, and then it can leave with your urine. They do the same with many poisons. If somebody takes a certain medicine for a long time, their liver cells even make more smooth ER.
+- e.g. That's one reason why a medicine has to be taken again after some hours. By then your liver has changed most of it.
+### Two motors who pull in opposite directions · *defined*
+**Definition:** Most kinesins walk outwards, towards the edge of the cell, and dynein walks inwards. One vesicle can have both kinds on it.
+
+Kinesin carries things outwards. But old parts have to come back in, to be taken apart. Can she just turn round?
+
+No. The two ends of a microtubule aren't the same, and her feet fit on only in one direction. So she always walks the same way, and for most kinesins that's away from the nucleus, towards the edge of the cell. For the way back there's another motor protein, dynein, and she always walks inwards.
+
+Now here's something odd. Many vesicles have both kinds of motor on them at the same time. Then the vesicle moves towards one side for a while, stops, and goes back. Is it a tug of war, or do they take turns? People are still finding out.
+
+Roop Mallik and his group in Mumbai measured how several motors pull one load together. Single dyneins are weak, but they're good at working as a team.
+- e.g. Some viruses, the one who causes cold sores for example, hold on to dynein and are carried to the nucleus.
+- e.g. ATP, which every motor needs, was found in 1929 by two groups separately: Karl Lohmann in Germany, and Cyrus Fiske with Yellapragada Subbarow in America. Subbarow was born in Bhimavaram in Andhra Pradesh.
+### Why penicillin stops bacteria and leaves your cells alone · *defined*
+**Definition:** Antibiotics are medicines against bacteria. They work on things bacteria have and your cells don't have, like the wall, or the bacterial kind of ribosome.
+
+If you have an illness that's caused by bacteria, a doctor may give you an antibiotic. The medicine goes everywhere in your body, to the bacteria and to your own cells. So why does it harm only the bacteria?
+
+Penicillin stops bacteria from building their wall properly. A bacterium who grows with a weak wall takes in water and bursts. Your cells have no wall at all, so there's nothing in them that penicillin could stop.
+
+Other antibiotics get stuck in the ribosomes of bacteria, and then no more proteins are made. But don't your cells have ribosomes too? They do, only the shape is a little different, so these medicines don't fit in them well. In 2000 Venkatraman Ramakrishnan, who was born in Chidambaram in Tamil Nadu, and his group showed exactly where some of them sit on the bacterial ribosome.
+
+Antibiotics do nothing against a cold or the flu, because those come from viruses, and a virus has no wall and no ribosomes of her own. Take them only when a doctor says so. They also kill useful bacteria in your gut, and every time they're used, the few bacteria who can stand them are the ones who are left and multiply.
+- e.g. Alexander Fleming saw in 1928 that a mould on a laboratory plate kept bacteria away. Howard Florey, Ernst Chain and Norman Heatley turned it into a medicine more than ten years later.
+### Partners still move in today · *defined*
+**Definition:** A bacterium coming to live inside another cell isn't something that happened only once. People have found newer cases, and even watched one begin.
+
+Did it happen only long ago that a bacterium moved into another cell and became a part of her? No, and some of the newer cases tell us how it may go.
+
+In 1966 the amoebas in Kwang Jeon's laboratory fell ill. (An amoeba is a single cell who creeps about and is big enough to see with a magnifying glass.) Bacteria had got into them, and most of the amoebas died. The few who lived were kept and looked after. Some years later their bacteria were taken away, and then the amoebas died. They couldn't live without them any more.
+
+Another amoeba, called Paulinella, took in a bacterium who uses sunlight, about a hundred million years ago (that's 10 crore). That was long after the plants got theirs, and separately.
+
+And in 2024 scientists reported on a small alga in the sea with bacteria inside who take nitrogen from the air. These bacteria now divide together with the alga, and she sends them proteins with a label. So they've become a part of her, as the mitochondria became a part of you.
+- e.g. Corals have tiny algae living inside their cells. The algae make sugar from sunlight and share it. If the sea gets too warm, the coral loses them, turns white, and may starve.
 
 ## Mostly agreed
-- To drift twice as far by diffusion takes about four times as long. *How we know:* Albert Einstein worked out this rule in 1905, and Jean Perrin confirmed it in 1908 by tracking tiny grains under a microscope. Your potato pieces show the same rule.
-- Proteins for export are made on the rough ER, pass through the Golgi body and leave the cell in vesicles. *How we know:* In 1967, James Jamieson and George Palade gave pancreas cells radioactive amino acids for a few minutes. They then found the new proteins first over the rough ER, later in the Golgi body and last in vesicles at the cell's edge.
-- A protein carries its own address as part of itself. *How we know:* Cut the signal stretch off a protein and it stays in the watery part of the cell. Join that stretch to a different protein and the cell sends the different protein to the ER.
-- The cytoskeleton is built and taken apart all the time. *How we know:* Films of living cells with glowing tubulin show single microtubules growing and then shrinking within minutes.
-- Bacteria and our cells share the same basic chemistry and one ancestor. *How we know:* Both use DNA, the same code for reading it, ribosomes and ATP. Hundreds of genes are similar in all living cells.
-- Mitochondria and chloroplasts were once free-living bacteria. *How we know:* They have their own ring of DNA and their own ribosomes of the bacterial kind. They form only by splitting, and their genes match living groups of bacteria.
+- Twice as far takes about four times as long, when something only drifts. *How we know:* Albert Einstein worked this out in 1905. In 1908 Jean Perrin followed tiny grains in water under a microscope, wrote down where each one was every half minute, and found just that. Your potato shows it too.
+- New proteins are first in the rough ER, then in the Golgi body, and then in vesicles near the edge of the cell. *How we know:* In 1967 James Jamieson and George Palade gave pancreas cells slightly radioactive amino acids for a few minutes, so that only the proteins made in those minutes could be found again. Then they looked at where these proteins were after different times.
+- The label alone decides where a protein goes. *How we know:* When people cut the label off, the protein stays where she was made. When they put it on another protein, that one goes to the ER, even if she never did before.
+- Microtubules grow and fall apart all the time. *How we know:* People made tubulin glow in living cells and filmed it. You can see single tubes growing and then shrinking within minutes.
+- Bacteria and our cells come from the same ancestor. *How we know:* Both have DNA, and both read it with the same code. Hundreds of their genes are still so alike that you can put them side by side and compare them letter by letter.
+- Chloroplasts in plants were bacteria once, just like mitochondria. *How we know:* Their DNA is a ring, they have ribosomes like those of bacteria, and they come only from older chloroplasts who split. Their DNA is closest to that of the cyanobacteria, who live from sunlight in ponds and in the sea.
 
 ## How we found out
-**Camillo Golgi, who first saw it. Albert Dalton and Marie Felix, who showed it with the electron microscope. James Jamieson and George Palade, who traced proteins through it., 1898 (Golgi's silver stain), 1954 (electron microscope pictures) and 1967 (the tracing experiment).** In 1898, in the Italian town of Pavia, Camillo Golgi stained nerve cells from a barn owl with silver. Inside each cell he saw a dark net that nobody had described. Other scientists saw it too, but many did not believe it. For fifty years, some of the best cell scientists argued that the net was not a real part of the cell. They said the silver stain itself made it, the way a spilt drink leaves a mark on a table. Light microscopes could not settle the question. In the 1950s the electron microscope could. It showed the net as a neat stack of flat bags in cell after cell, even with no silver stain. Then people asked what it was for. In 1967, James Jamieson and George Palade fed pancreas cells radioactive amino acids for three minutes. They looked for the radioactive proteins at later times. The proteins were first in the rough ER, then in the Golgi body, then in vesicles at the cell's edge. The Golgi body was a station on the route out of the cell.  
-*What people believed before:* That the Golgi body was not a real part of the cell, only a mark made by the silver stain. Electron microscope pictures showed the same stack of bags in cells that had never been stained with silver.
+**Camillo Golgi, who saw it first. Albert Dalton and Marie Felix, who showed it with an electron microscope. James Jamieson and George Palade, who followed the proteins through it., 1898 (Golgi's silver stain), 1954 (electron microscope pictures) and 1967 (the tracing experiment).** In 1898 Camillo Golgi was looking at nerve cells of a barn owl, in the Italian town of Pavia. He had coloured them with silver, and inside each cell he saw a dark net that nobody had written about.
+
+Others saw it too, when they used silver. But many scientists didn't believe in it. What if the silver had made the net, like a wet glass leaves a ring on a table? With an ordinary microscope they couldn't decide it, because without silver you hardly saw anything there.
+
+In the 1950s people had electron microscopes, and with these they didn't need silver. Albert Dalton and Marie Felix looked at the same place in cells, and there it was, a neat stack of flat bags.
+
+But what was it for? In 1967 James Jamieson and George Palade gave pancreas cells slightly radioactive amino acids for three minutes, so that only the proteins made in those minutes left a trace. Then they looked at where these proteins were, again and again. First they were in the rough ER, later in the Golgi body, and at the end in vesicles near the edge of the cell. So the Golgi body is a stop on the way out.  
+*What people believed before:* Some of the best cell scientists of the time were sure that the Golgi body wasn't a real part of a cell.
 
 ## Challenging perspectives
-- **Bacteria have no skeleton and no compartments inside.** (Most school books until about 2000; *rejected*)  
-  For: Under an ordinary microscope a bacterium looks like a plain bag. She has no nucleus and no membrane-wrapped organelles like ours.  
-  Against: In 1991, Erfei Bi and Joe Lutkenhaus found a ring of protein fibre that pinches a bacterium in two. That protein is a relative of our tubulin. In 2001, relatives of actin were found too. Some bacteria also build small compartments with protein walls.
-- **Bacteria are simple, early cells, and our cells are the advanced kind.** (A common way of speaking; *rejected*)  
-  For: Our cells have many more parts, and they can build large bodies. Bacteria appeared on Earth first.  
-  Against: Today's bacteria have been changing for just as long as we have. They do chemistry no animal can do, and they live in boiling springs and deep rock. At her size, a bacterium is not missing a transport system, because drifting does that work. Each kind of cell fits a different way of living.
-- **A bacterium is always tiny and never has compartments for her DNA.** (The usual rule about prokaryotes; *accepted*)  
-  For: It is true for almost every bacterium studied.  
-  Against: In 2022, Jean-Marie Volland and colleagues described a bacterium from mangrove swamps in Guadeloupe who is about one centimetre long. You can see her without a microscope. She keeps her DNA in many small membrane bags. So a bacterium who is very large also has compartments.
-- **The Golgi body is a row of fixed bags, and vesicles carry proteins from one bag to the next.** (Many cell biologists, from the 1970s onward; *debated*)  
-  For: Vesicles are seen budding from the edges of every bag in the stack.  
-  Against: Films of living yeast cells made in 2006 showed single bags changing over a few minutes from the receiving kind to the sending kind. So perhaps the bags themselves move through the stack, with the proteins inside them, and the vesicles carry enzymes backward. Both may happen.
-- **A mitochondrion is still a bacterium, living inside us as a separate being.** (Some writers and a few biologists; *debated*)  
-  For: She has her own DNA and ribosomes, and she multiplies by splitting. She comes only from another mitochondrion.  
-  Against: She has passed almost all her genes to the nucleus and cannot live outside the cell for long. The cell decides when she divides and when she is recycled. Most biologists call her an organelle, a part of the cell.
+- **Bacteria have no skeleton and nothing is organised inside them.** (Most school books until about 2000; *rejected*)  
+  For: In an ordinary microscope a bacterium looks like a little bag with nothing much in it. She has no nucleus and no organelles like ours.  
+  Against: In 1991 Erfei Bi and Joe Lutkenhaus found a ring of protein fibres that closes in the middle when a bacterium divides, and the protein is related to our tubulin. In 2001 relatives of our actin were found in bacteria too. Some bacteria also build small rooms with walls made of protein.
+- **Bacteria are simple, and our cells are the better kind.** (Many people, when they talk about cells; *rejected*)  
+  For: Our cells have many more parts, and only cells like ours have built big bodies like a tree or an elephant. Bacteria were on Earth first.  
+  Against: The bacteria of today have been changing for just as long as we have. They live in boiling springs and deep in rock, and they do things no animal can do. And no transport system is missing in a cell that's so small that things drift everywhere at once.
+- **There are bacteria who are big, and who keep their DNA in separate bags.** (Jean-Marie Volland and others, who described one in 2022; *accepted*)  
+  For: In the mangrove swamps of Guadeloupe, a group of islands in the Caribbean, there lives a bacterium about one centimetre long. You can see her without a microscope. She keeps her DNA and ribosomes in many small bags of membrane, and a big bag of liquid fills her middle, so the living part is only a thin layer at the edge and nothing has to drift far.  
+  Against: She's a rare exception. Nearly all other bacteria are only a few micrometres long, and their DNA lies loose. That's why books say that bacteria are tiny and have no bags inside.
+- **In the Golgi body the bags stay where they are, and vesicles carry the proteins from one bag to the next.** (Many cell biologists, from the 1970s on; *debated*)  
+  For: Under the electron microscope you can see vesicles coming off the edges of every bag in the stack.  
+  Against: In 2006 two groups filmed living yeast cells. They saw single bags change within minutes from the kind that receives to the kind that sends. So maybe the bags themselves move on, with the proteins in them, and the vesicles only carry the enzymes back. It could also be that both things happen.
+- **A mitochondrion is still a bacterium who lives in us.** (Some writers and a few biologists; *debated*)  
+  For: She has DNA and ribosomes of her own, and she comes only from another mitochondrion.  
+  Against: She has given nearly all her genes to the nucleus and can't live outside the cell. The cell decides when she divides and when she's taken apart. So most biologists call her an organelle, a part of the cell.
 
 ## Roots
-We have learned how a large cell ships, recycles and holds her shape, and how a bacterium lives without those parts. Now we ask what this tells us about ourselves and the world.
+You've seen how your big cells carry, sort and recycle, and how a bacterium lives without any of that. What does that tell us about ourselves?
 
-**Deep truth.** In the Potato Colour Test, the colour needed four times as long to go twice as deep. Drifting molecules cross a tiny distance quickly and a long distance very slowly. A bacterium is so small that drifting reaches every part of her almost at once. Your cells are about ten times as wide, so they carry large cargo along tracks. Tracks, motors and vesicles are what a large cell needs, and a bacterium lives well without them.  
-*Habit it breaks:* We call a bacterium a simple cell and our own cells advanced, as if she were an unfinished version of us. The potato result shows a different reason for the difference. At her size, drifting does the work that vesicles, tracks and motors do in a large cell.  
-*Evidence:* In the Potato Colour Test, sixteen times the time gave only about four times the depth. In the Coin Walk, a wandering token needed about four times as many tosses to get twice as far. A giant bacterium found in 2022, one centimetre long, keeps her DNA in membrane bags as large cells do.
+**Deep truth.** Your potato showed that drifting is quick over a tiny distance and very slow over a long one. A bacterium is so small that drifting is enough for her. Your cells are about ten times as wide, so they need tracks and carriers. Each of the two has what a cell of her size needs.  
+*Habit it breaks:* We like to call a bacterium simple and our own cells advanced, as if she were a cell who isn't finished yet. But no carriers are missing in her. At her size they'd only cost her energy.  
+*Evidence:* In the Potato Colour Test the colour was only about four times as deep after sixteen times as long. In the Coin Walk, twice as far took about four times as many tosses. And the giant bacterium who was found in 2022 keeps her DNA in small bags, where nothing has to drift far.
 
-- *who am i:* Each of your cells is large, and she stays alive by carrying cargo along tracks every second. Your mitochondria descend from bacteria who moved into another cell about two billion years ago.
-- *what is life:* Life has more than one design. A bacterium lives by being small, and your cells live by being large and organised inside. Bacteria have lived their way for more than three billion years, and cells like yours for about two billion.
-- *what is this world:* The same water and the same restless molecules are inside a bacterium and inside you. Size changes what those molecules can do in the time there is.
+- *who am i:* You're made of crores and crores of cells, and in each of them proteins are walking along tracks right now with something to carry. Your mitochondria come from bacteria who moved in about two billion years ago. So a part of you was once somebody else.
+- *what is life:* There's more than one good way to be alive. Bacteria are small and need few parts, and they've lived like that for more than three billion years. Cells like yours are big and have a lot of parts, and they've been around for about two billion.
+- *what is this world:* The same water is in a bacterium and in you, and its molecules bump about in the same way. But what that bumping can do in a second depends on how far something has to go.
 
-A bacterium and one of your cells share one ancestor and the same chemistry: DNA, ribosomes, a membrane and ATP. From that one beginning, life found different ways to live at different sizes. Then two different kinds of cell met, and one came to live inside the other. Every animal, plant and fungus has grown from that joining. So the many kinds of life are one family, and some of its branches have joined again.
+A bacterium and a cell of yours have DNA, ribosomes, a membrane and ATP in common, because they come from the same ancestor. Over a very long time some stayed small and others became big. And once, two of these very different relatives met again, and one came to live inside the other. Every animal, plant and mushroom comes from those two. So we're all one family, and in each of our cells two branches of it live together.
 
-- **Zhuangzi, chapter 17, 'Autumn Floods' (paraphrased):** “莊子曰：「鯈魚出游從容，是魚樂也。」 / 惠子曰：「子非魚，安知魚之樂？」 / 莊子曰：「子非我，安知我不知魚之樂？」” Seen from the Way, nothing is noble and nothing is lowly. Seen from each thing, each one calls itself noble and the others lowly. (We call our own cells advanced and bacteria simple. The science in this lesson shows two designs, each fitted to a size. The ranking comes from us.)
-- **Tattvartha Sutra 5.21, a Jain text by Umasvati (paraphrased):** “परस्परोपग्रहो जीवानाम्” Living beings exist by helping one another. (A mitochondrion gives the cell ATP. The cell gives her food, shelter and most of her proteins. Neither can now live without the other.)
-- Science (settled): Mitochondria and chloroplasts descend from free-living bacteria that came to live inside larger cells.
-- Science (settled): The time needed to drift a distance grows with the square of the distance. This limits how large a cell can be without a transport system.
-- Science (debated): Whether the extra energy from mitochondria is what first allowed cells to become large is still argued.
-- Other view, Many cell biologists: A cell has no aims and needs nothing. A motor protein steps because ATP changes its shape, and a label is only a patch that sticks to a matching patch. Words like 'needs', 'carries' and 'reads' are a short way of describing chemistry. Nobody inside is doing anything.
-- Practice, The longest cell in you (3 min): Sit with your legs stretched out. Put one hand on your lower back and look at your big toe. A single nerve cell runs all the way from your back to that toe. Wiggle the toe once. The message went down that one cell. Now close your eyes and breathe slowly five times. Inside that long cell, motor proteins are carrying vesicles along microtubules right now. A vesicle that sets off today needs many days to reach your toe. Notice that you do not have to do anything for this to happen.
+- **Zhuangzi, chapter 17, 'Autumn Floods' (paraphrased):** “以道觀之，物無貴賤； / 以物觀之，自貴而相賤。” If you look from the Way, which means the whole of nature, nothing is noble and nothing is low. If you look from each thing by itself, each one thinks itself noble and the others low. (We call our own cells advanced and bacteria simple. If a bacterium could talk, she might say that our cells are slow and complicated.)
+- **Tattvartha Sutra 5.21, a Jain text by Umasvati (paraphrased):** “परस्परोपग्रहो जीवानाम्” Living beings are there to help one another. (A mitochondrion gives your cell ATP, and the cell gives her food and most of her proteins. Neither of them can live without the other any more.)
+- Science (settled): Mitochondria and chloroplasts come from bacteria who came to live inside bigger cells.
+- Science (settled): To drift twice as far takes about four times as long. That limits how big a cell can get if she has no carriers.
+- Science (debated): Did cells get big only because mitochondria gave them more energy? That's still being argued about.
+- Other view, Many cell biologists: A cell doesn't want anything, and she doesn't plan anything. A motor protein steps because ATP changes her shape, and a label works because it fits on to something. When we say 'she needs' or 'she carries', it's only a short way of talking about chemistry.
+- Practice, The longest cell in you (3 min): Sit down with your legs stretched out. Put one hand on your lower back and look at your big toe. One single nerve cell reaches from there to there. Wiggle the toe. The message for that ran down this one cell. Now close your eyes and breathe slowly five times. In that long cell, motor proteins are carrying vesicles along the tracks, and one that sets off today needs some days to get to your toe. You don't have to do anything for it.
 - Ask: If you were as small as a bacterium, which parts of your cells would you still need?
-- Ask: Nobody in a cell directs the traffic, and each protein carries its own label. Who, or what, is organising the cell?
-- Ask: Your mitochondria and your cells cannot live apart any more. When did they stop being two and become one? Did they?
+- Ask: Nobody in a cell tells the proteins where to go. So who, or what, is organising her?
+- Ask: Your mitochondria and your cells can't live apart any more. When did they stop being two and become one? Or didn't they?
 
 ## Deep and big questions
-- *big:* A bacterium lives well with few parts, and your cells live well with many. Is one of these a better way to be alive? (hint: What would 'better' mean here? Count how many bacteria there are, and how long they have lived on Earth.)
-- *deep:* No part of a cell knows where every protein should go. Each protein carries its own label. Can something be well organised with nobody organising it? (hint: Think of how a letter reaches a house. Does any one person know the whole route?)
-- *deep:* A cell takes apart her own skeleton every few minutes and builds it again. Why might rebuilding be better than building something that lasts? (hint: What can a white blood cell do that your thigh bone cannot?)
-- *big:* A mitochondrion cannot live without your cell, and your cell cannot live without her. Is that one living being or two? (hint: Look at the evidence on each side: her own DNA, and the genes she has handed over.)
-- *big:* Your lysosomes take worn parts to pieces so that new parts can be built from them. Is taking apart a part of staying alive? (hint: What would happen to a cell that only ever built?)
-- *deep:* The word 'bacterium' covers a being one micrometre long and a being one centimetre long. What does a name tell us, and what does it hide? (hint: Think about what the two have in common, and how differently they must live.)
+- *big:* A bacterium lives well with few parts, and your cells live well with many. Is one of them better at being alive? (hint: What would 'better' mean here? Think of how many bacteria there are, and for how long they've been on Earth.)
+- *deep:* Nobody in a cell knows where every protein should go, and still they get there. Can something be well organised with nobody organising it? (hint: Think of a letter with a PIN code, or of a line of ants.)
+- *deep:* A cell takes her own skeleton apart every few minutes and builds it again. When is that better than building something that lasts? (hint: What can a white blood cell do that your thigh bone can't?)
+- *big:* A mitochondrion can't live without your cell, and your cell can't live without her. Is that one living being, or two? (hint: Look at what speaks for each side: her own DNA, and the genes she has given away.)
+- *big:* Your lysosomes take worn-out parts to pieces so that new ones can be built. Is taking apart a part of staying alive? (hint: What would happen to a cell who only ever built?)
+- *deep:* One bacterium is two micrometres long and another is one centimetre, and we use the same word for both. What does a name tell us, and what does it hide? (hint: What do the two have in common, and what must be quite different in their lives?)
 
 ## Story: Six Digits
-*A made-up story. Thenmozhi, her mother and the night in the sorting hall are imagined, and children are not normally allowed into a sorting hall. The postal facts are real. India's six-digit PIN code began on 15 August 1972. The first digit names a large zone of the country, the first three together name a sorting district, and the last three name one post office. Madurai's head post office is 625001 and Shillong's is 793001. A letter that cannot be delivered or sent back goes to a Returned Letter Office.*
+*This story is made up, and so are Thenmozhi, her mother and their night in the sorting hall. (Children aren't normally allowed in there.) But the post works like this. India's six-digit PIN code began on 15 August 1972. The first digit stands for a big part of the country, the first three together for a sorting district, and the last three for one post office. The main post office of Madurai is 625001, and Shillong's is 793001. A letter that can't be delivered or sent back goes to a Returned Letter Office.*
 
-The sorting hall behind Madurai railway station never slept. At ten at night its tube lights were all on, and the rain was loud on the tin roof.
+The sorting hall behind Madurai railway station was open all night. At ten o'clock its tube lights were all on, and the rain was loud on the tin roof.
 
 Thenmozhi sat on an upturned crate with her school bag on her knees. She was ten. Her mother, Amudha, sorted letters here on the night shift. Tonight the neighbour who usually kept Thenmozhi had gone to a wedding in Dindigul, so Thenmozhi had come along. The supervisor had looked at her over his glasses and said nothing, which meant yes.
 
@@ -232,484 +446,531 @@ Her mother had already taken down a thick book with a soft, torn cover. She turn
 
 Thenmozhi wrote the digits in the squares, one in each, as large as they would go. Then she walked to her mother's frame by herself, and found the box with seven on it, and put the letter in.
 
-**For the parent:** For the parent: nobody in the sorting hall knew the way to Shillong, and nobody needed to. The letter carried its own address, and each sorter read only one part of it. A cell works the same way. No part of a cell holds a list of where each protein belongs. Each protein carries a signal label as part of itself, and each machine along the route reads only that label. One difference is worth saying: a protein with no label is not sent back. It simply stays in the watery part of the cell where it was made.
+**For the parent:** For the parent: nobody in the hall knew the way to Shillong, and nobody had to. The letter carried its own address, and each person read only one part of it. In a cell it's the same. There's no list anywhere of where each protein belongs. She carries a label in her own chain, and at every stop something fits on to just that label. One thing is different. A letter without an address is opened and looked at, but a protein without a label just stays in the water of the cell, where she was made.
 
-- Ask: A letter with a smudged name but a clear PIN code can still travel. Why?
-- Ask: Nobody in the hall knew the whole route. How did letters still reach the right house?
-- Ask: A cell sends thousands of kinds of protein to the right places. What does each protein need to have?
-- Ask: In a cell, what happens to a protein that has no label at all?
-- Ask: Where else do things find their way with nobody directing them?
+- Ask: One letter was wet, and the name couldn't be read, but the PIN code could. Why did it still get there?
+- Ask: Nobody in the hall knew the whole way to Shillong. How could the letter still reach the right house?
+- Ask: A cell sends thousands of kinds of proteins to the right places. What does each of these proteins need?
+- Ask: What happens in a cell to a protein without any label?
+- Ask: Do you know other things that find their way with nobody directing them?
 
 ## Games
 ### g1 · Bacterium, Your Cell or Both? (20 min)
-- **rules:** Shuffle the cards and put them in a pile, statement side up. Each player takes three answer slips: BACTERIUM, YOUR CELL and BOTH.; One player reads the top card aloud.; On the count of three, every player lays down one slip, face up.; Turn the card over and read the back. Every player with the right slip scores one point.; A player who can also give a reason, before the card is turned, scores one more point if the reason is right.; After 20 cards, the player with the most points wins.; Playing alone: lay down a slip for each card, then check. Try to reach 16 out of 20, then play again another day.
-- **Printable cards: 20 statement cards to cut out (the answer is on the back):** She has a cell membrane all round her. (back: Both. Every living cell has a membrane that keeps her inside different from the outside.); She builds proteins on ribosomes. (back: Both. A bacterium's ribosomes are a little smaller than yours and shaped differently, but they do the same work.); She keeps her DNA inside a nucleus. (back: Your cell. A bacterium has no nucleus.); Her main DNA is one ring lying in the watery inside of the cell. (back: Bacterium. Your mitochondria keep a small ring like this too, which is a clue to where they came from.); She has mitochondria. (back: Your cell. A bacterium is about the size of one mitochondrion.); She uses ATP to carry energy. (back: Both. Every living cell on Earth uses ATP.); She is about 2 micrometres long. (back: Bacterium. More than a hundred of them in a row would fit across the full stop at the end of this sentence.); She is about 20 micrometres wide. (back: Your cell. That is about ten times as wide as a bacterium.); She has a Golgi body. (back: Your cell. A bacterium has no ER, no Golgi body and no lysosomes.); She moves vesicles along tracks with motor proteins. (back: Your cell. A bacterium is small enough for drifting to carry things everywhere inside her.); She has a tough wall outside her membrane, which penicillin stops her building. (back: Bacterium. Your cells have no wall, so penicillin leaves them alone.); With plenty of food she can copy herself in 20 minutes. (back: Bacterium. Your fastest-dividing cells need about half a day or more.); She has protein fibres that help her keep her shape and divide. (back: Both. For a long time books said bacteria had none. Relatives of tubulin and actin were found in bacteria in 1991 and 2001.); She reads her DNA with the same code as a banana plant does. (back: Both. Almost all living beings use the same code, which is strong evidence that they share one ancestor.); She is alive. (back: Both. Each one takes in food, uses energy, grows and makes more of herself.); She makes most of her ATP on her own cell membrane. (back: Bacterium. Your cells make most of theirs on the inner membrane of mitochondria.); She can swallow another whole cell. (back: Your cell. A white blood cell does this with her bendy membrane and her actin fibres. Almost no bacterium can.); She often carries small extra rings of DNA and can pass one to a neighbour. (back: Bacterium. The small rings are called plasmids.); She digests worn-out parts inside acid bags called lysosomes. (back: Your cell. A bacterium takes old proteins apart too, but with protein machines that float in her watery inside.); She is mostly water. (back: Both. The chemistry of every cell happens between molecules dissolved in water.)
+- **rules:** Shuffle the cards and put them in a pile with the sentence facing up. Each player takes three slips: BACTERIUM, YOUR CELL and BOTH.; One player reads the top card aloud.; Count to three, and everybody puts one slip on the table.; Before the card is turned, everybody says why they chose it.; Turn the card over. You get one point for the right slip, and one more if your reason was right too.; After 20 cards, whoever has the most points wins.; If you play alone, put down a slip for each card and check it. Try to get 16 out of 20, and play again another day.
+- **Printable cards: 20 statement cards to cut out (the answer is on the back):** She has a cell membrane all round her. (back: Both. Every living cell has a membrane that keeps what's inside apart from what's outside.) [picture]; She builds proteins on ribosomes. (back: Both. The ribosomes of a bacterium are a little smaller than yours and have a slightly different shape, but they do the same work.) [picture]; She keeps her DNA inside a nucleus. (back: Your cell. A bacterium has no nucleus, and her DNA lies loose in the water inside her.) [picture]; Her main DNA is one big ring that lies loose in the water inside her. (back: Bacterium. Your mitochondria have a small ring like this too, and that's a clue to where they came from.) [picture]; She has mitochondria. (back: Your cell. A bacterium is about as big as one mitochondrion herself.) [picture]; She uses ATP to carry energy. (back: Both. Every living cell anybody has looked at uses ATP.) [picture]; She is about 2 micrometres long. (A micrometre is a thousandth of a millimetre.) (back: Bacterium. About 150 of them in a row would be as long as a full stop is wide.) [picture]; She is about 20 micrometres wide. (A micrometre is a thousandth of a millimetre.) (back: Your cell. That's about ten times as wide as a bacterium is long.) [picture]; She has a Golgi body. (back: Your cell. A bacterium has no ER, no Golgi body and no lysosomes.) [picture]; She moves vesicles along tracks with motor proteins. (back: Your cell. A bacterium is so small that things drift everywhere inside her quickly.) [picture]; She has a strong wall outside her membrane, and penicillin stops her from building it. (back: Bacterium. Your cells have no wall, so penicillin has nothing to stop in them.) [picture]; With plenty of food she can copy herself in 20 minutes. (back: Bacterium. The quickest of your own cells need about half a day or more.) [picture]; She has protein fibres that help her keep her shape and divide. (back: Both. For a long time books said that bacteria have none. In 1991 and 2001 people found fibres in them that are related to ours.) [picture]; She reads her DNA with the same code as a banana plant does. (back: Both. Nearly all living beings use the same code, and the best explanation is that we all come from the same ancestor.) [picture]; She is alive. (back: Both. Each of them takes in food, uses energy, grows, and can make two of herself.) [picture]; She makes most of her ATP on her own cell membrane. (back: Bacterium. Your cells make most of theirs on the folded inner membrane of their mitochondria.) [picture]; She can wrap herself round another whole cell and swallow her. (back: Your cell. A white blood cell can do it, because her membrane is soft and actin fibres push it round the other cell. Bacteria have a stiff wall.) [picture]; She often has small extra rings of DNA, and can pass one on to her neighbour. (back: Bacterium. These small rings are called plasmids, and a recipe that protects her from a medicine can be passed on that way.) [picture]; She takes worn-out parts to pieces in small sour bags called lysosomes. (back: Your cell. A bacterium takes old proteins apart too, but with small machines that float in the water inside her.) [picture]; She is mostly water. (back: Both. Everything in a cell happens between molecules that are in water.) [picture]
 - **Printable tokens: Three answer slips for each player, to copy for up to four players:** BACTERIUM; YOUR CELL; BOTH
 - **s1 (3 min)**  
-  *Parent does:* 1. Cut out the 20 cards. 2. Write the three answer slips for each player. 3. Shuffle the cards and put them in a pile, statement side up.  
-  *Parent says:* Each card says one thing about a cell. We decide whether it is true of a bacterium, of one of our cells or of both.  
-  *Child mode:* Cut out the cards. Write three slips: BACTERIUM, YOUR CELL, BOTH. Shuffle the cards.
+  *Parent does:* Cut out the 20 cards and write the three slips for each player. Shuffle the cards and put them in a pile with the sentences facing up.  
+  *Parent says:* Each card says something about a cell. Is it true of a bacterium, of a cell of yours, or of both?  
+  *Know this first:* If you need to look something up while you play: the membrane is the thin skin around a cell. DNA holds the recipes for proteins, and ribosomes build them. A nucleus is a bag for the DNA. Mitochondria make ATP, the small molecule that carries energy. A Golgi body sorts proteins, a vesicle is a bubble that carries them, and motor proteins walk along tracks with it.  
+  *Child mode:* Cut out the 20 cards. For each player write three slips: BACTERIUM, YOUR CELL and BOTH. Shuffle the cards and put them in a pile, with the sentences facing up. 'Your cell' means a cell from your own body.
 - **s2 (12 min)**  
-  *Parent does:* 1. Read the top card aloud. 2. Count to three. 3. Everyone lays down a slip. 4. Ask for reasons. 5. Turn the card over and read the back. 6. Give one point for each right slip.  
-  *Parent says:* Before we turn the card, tell me your reason. Is this about size, about parts or about something every cell needs?  
-  *Child mode:* Read the card. Lay down a slip. Say your reason. Turn the card and check.
-  - Ask: Which cards said BOTH, and what do they tell you? (good: A membrane, ribosomes, DNA, ATP and water are in both.; The things both have are the things every cell needs to stay alive.)
-  - Note: The surprise cards are the fibres card and the cards that say BOTH. Children often expect a bacterium to share nothing with us. If your child puts YOUR CELL for everything, ask what a cell must have to stay alive at all.
+  *Parent does:* Read the top card aloud. On three, everybody puts down a slip and says why. Turn the card over and read the back. One point for the right slip, one more for a right reason.  
+  *Parent says:* Why did you choose that one? Is it because of her size, or is it something every cell needs?  
+  *Child mode:* Read the top card aloud. Count to three, and then everybody puts down one slip. Say why you chose it. Turn the card over and read the back. You get one point for the right slip, and one more if your reason was right. Go on until the pile is finished.
+  - Ask: Which cards said BOTH? What kind of things are they? (good: The membrane, ribosomes, DNA, ATP and water.; Things that every cell needs to stay alive.)
+  - Note: Many children think at first that a bacterium has nothing in common with us. If your child always says YOUR CELL, ask what a cell can't do without.
 - **s3 (5 min)**  
-  *Parent does:* 1. Count the points. 2. Sort the 20 cards into three heaps: BACTERIUM, YOUR CELL and BOTH. 3. Look at the YOUR CELL heap together. 4. Ask which of those parts are needed because the cell is large.  
-  *Parent says:* Look at the heap of things only our cells have. Which of them does a cell need because she is large?  
-  *Child mode:* Count your points. Sort the cards into three heaps. Which parts does a large cell need?
-  - Check: A bacterium has no vesicles on tracks. How do molecules reach every part of her? → **They drift, because she is so small**
+  *Parent does:* Count the points. Sort the 20 cards into three piles and look at the YOUR CELL pile together. Ask which of these things a cell needs because she's big.  
+  *Parent says:* Which of these would be no use to a bacterium, and why?  
+  *Child mode:* Count your points. Then sort all 20 cards into three piles, BACTERIUM, YOUR CELL and BOTH. Look through the pile for YOUR CELL. Which of these things does a cell need because she's so big?
+  - Note: Vesicles, motor proteins and the Golgi body are good answers. The nucleus is harder, and nobody knows for sure why it came about.
+  - Check: A bacterium has no vesicles and no tracks. How do molecules get everywhere in her? → **They drift, and she's so small that it's quick**
 ### g2 · Label Post: send each protein to its place (20 min)
-- **rules:** Write the seven places on seven slips of paper and lay them in a row: WATERY INSIDE, NUCLEUS, MITOCHONDRION, OUT OF THE CELL, LYSOSOME, CELL MEMBRANE and ER. Put the label key where everyone can read it.; Shuffle the 18 protein cards and put them in a pile, protein side up.; On your turn, take the top card and read it aloud. Use the key to read its labels. Lay the card under the place you choose.; Turn the card over. If the place is right, you score one point. If not, move the card to the right place.; The game ends when the pile is empty. The player with the most points wins.; Playing alone: sort all 18 cards, then turn them over. Try to get 15 right.; A harder game for the second time: cover the key, and play from memory.
-- **Printable board: The label key and the seven places:** No label: the protein stays in the WATERY INSIDE of the cell, where it was made.; Label N: the protein is carried into the NUCLEUS.; Label M: the protein is carried into a MITOCHONDRION.; Label E alone: the protein goes into the ER, through the Golgi body and OUT OF THE CELL.; Labels E and L: the protein goes into the ER, through the Golgi body and into a LYSOSOME.; Labels E and A: the protein goes into the ER and the Golgi body, and stays fixed in the CELL MEMBRANE.; Labels E and R: the protein goes into the ER and STAYS IN THE ER.
-- **Printable cards: 18 protein cards to cut out (the place is on the back):** INSULIN. A messenger protein made in the pancreas. It tells other cells to take in sugar. Label: E. (back: Out of the cell. Insulin waits in vesicles and is let out when blood sugar rises.); COLLAGEN. The strong rope protein that lies between the cells of skin and bone. Label: E. (back: Out of the cell. Collagen does its work outside cells, so it must be sent out.); ANTIBODY. A protein that sticks to germs in the blood. Label: E. (back: Out of the cell. One cell can send out thousands of antibodies each second.); SALIVA ENZYME. It cuts starch in your mouth. Made in a salivary gland cell. Label: E. (back: Out of the cell. It works in your mouth, so the gland cell sends it out.); MILK PROTEIN. Made in the milk gland cells of a mother cow. Label: E. (back: Out of the cell. It leaves the cell and becomes part of the milk.); HAEMOGLOBIN. It carries oxygen. Made in a young red blood cell. No label. (back: The watery inside of the cell. With no label, a protein stays where it was made.); ACTIN. The building block of the thin fibres of the cytoskeleton. No label. (back: The watery inside of the cell. Actin filaments are built there.); TUBULIN. The building block of microtubules. No label. (back: The watery inside of the cell. Microtubules are built there.); KERATIN. The rope protein of skin cells, hair and nails. No label. (back: The watery inside of the cell. Keratin ropes stretch across the inside of a skin cell.); DNA SPOOL PROTEIN. DNA is wound round it. Label: N. (back: The nucleus. It is made outside and carried in through a pore.); DNA-COPYING ENZYME. It copies DNA before a cell divides. Label: N. (back: The nucleus. That is where the DNA is.); A PART OF THE ATP-MAKING MACHINE. Label: M. (back: A mitochondrion. Most parts of this machine are made outside and sent in. A few are made inside, from the mitochondrion's own DNA.); AN ENZYME THAT TAKES FOOD MOLECULES APART TO RELEASE ENERGY. Label: M. (back: A mitochondrion. This is where most of the energy in food is passed on to ATP.); PROTEIN-CUTTING ENZYME that works only in acid. Labels: E and L. (back: A lysosome. If the L tag is missing, the cell sends this enzyme out by mistake.); FAT-CUTTING ENZYME that works only in acid. Labels: E and L. (back: A lysosome. It breaks down fats from worn-out membranes.); INSULIN CATCHER. It sits on the surface of a muscle cell and catches insulin. Labels: E and A. (back: The cell membrane. The A part holds it in the membrane, so it stays there.); SUGAR GATE. A channel that lets sugar into the cell. Labels: E and A. (back: The cell membrane. A gate must sit in the membrane to do its work.); FOLDING HELPER. It helps new proteins fold inside the rough ER. Labels: E and R. (back: The ER. The R label brings it back to the ER whenever a vesicle carries it away.)
+- **rules:** Write these seven places on seven slips and lay them in a row: WATER OF THE CELL, NUCLEUS, MITOCHONDRION, OUT OF THE CELL, LYSOSOME, CELL MEMBRANE and ER. Put the label key where everybody can read it.; Shuffle the 18 protein cards and put them in a pile, with the protein facing up.; When it's your turn, take the top card and read it aloud. Find its labels on the key, and lay the card under the place you choose.; Turn the card over. If you were right, you get a point. If not, move the card to the right place.; When the pile is empty, whoever has the most points wins.; If you play alone, sort all 18 cards first and then turn them over. Try to get 15 right.; The second time, cover the key and play from memory.
+- **Printable board: The label key and the seven places:** No label: the protein stays in the WATER OF THE CELL, where she was made.; Label N: she is taken into the NUCLEUS.; Label M: she is taken into a MITOCHONDRION.; Label E and nothing else: she goes into the ER, through the Golgi body and OUT OF THE CELL.; Labels E and L: she goes into the ER, through the Golgi body and into a LYSOSOME.; Labels E and A: she goes into the ER and through the Golgi body, and then stays fixed in the CELL MEMBRANE.; Labels E and R: she goes into the ER and STAYS THERE.
+- **Printable cards: 18 protein cards to cut out (the place is on the back):** INSULIN. She tells other cells to take in sugar. Made in the pancreas. Label: E. (back: Out of the cell. She waits in vesicles and is let out when there's a lot of sugar in the blood.); COLLAGEN. She's like a strong rope between the cells of skin and bone. Label: E. (back: Out of the cell. Her work is between the cells, so she has to be sent out.); ANTIBODY. She sticks to germs in the blood. Label: E. (back: Out of the cell. One cell can send out thousands of them every second.); SALIVA ENZYME. She cuts starch in your mouth. Made in a salivary gland. Label: E. (back: Out of the cell. She works in your mouth.); MILK PROTEIN. Made in the udder of a cow who has a calf. Label: E. (back: Out of the cell. She becomes a part of the milk.); HAEMOGLOBIN. She carries oxygen. Made in a young red blood cell. No label. (back: The water of the cell. With no label, she stays where she was made.); ACTIN. The thinnest fibres of the cell's skeleton are built from her. No label. (back: The water of the cell. The fibres are built right there.); TUBULIN. The tracks in a cell, the microtubules, are built from her. No label. (back: The water of the cell. The tubes are built right there.); KERATIN. She makes ropes in skin cells, and hair and nails too. No label. (back: The water of the cell. The ropes run across the inside of the cell.); DNA SPOOL. The DNA is wound round her. Label: N. (back: The nucleus. She's made outside and comes in through a small opening.); DNA-COPYING ENZYME. She copies the DNA before a cell divides. Label: N. (back: The nucleus, because that's where the DNA is.); A PART OF THE MACHINE THAT MAKES ATP. Label: M. (back: A mitochondrion. Most parts of the machine are sent in from outside. A few are made inside, from the mitochondrion's own DNA.); AN ENZYME WHO TAKES FOOD MOLECULES APART, so that their energy can be used. Label: M. (back: A mitochondrion. Most of the energy in your food is passed on to ATP in there.); PROTEIN-CUTTING ENZYME. She works only in acid. Labels: E and L. (back: A lysosome. If the L is missing, the cell sends her out by mistake.); FAT-CUTTING ENZYME. She works only in acid. Labels: E and L. (back: A lysosome. She cuts up the fats of worn-out membranes.); INSULIN CATCHER. She sits on the outside of a muscle cell and catches insulin. Labels: E and A. (back: The cell membrane. The A part sticks in the membrane, so she stays there.); SUGAR GATE. She lets sugar into the cell. Labels: E and A. (back: The cell membrane. A gate has to be in the wall it opens.); FOLDING HELPER. She helps new proteins to fold in the rough ER. Labels: E and R. (back: The ER. If a vesicle carries her off, the R label brings her back.)
 - **s1 (4 min)**  
-  *Parent does:* 1. Cut out the 18 cards and the key. 2. Write the seven place slips and lay them in a row. 3. Read the key aloud once, line by line.  
-  *Parent says:* A cell makes thousands of kinds of protein. Each one carries a label that says where it belongs. In this game we read the labels, as the cell's machines do.  
-  *Child mode:* Cut out the cards. Lay out the seven places. Read the key aloud once.
-  - Note: The letters are our shorthand. In a real cell, a label is a short stretch of the protein's own chain, or a sugar tag added in the Golgi body.
+  *Parent does:* Cut out the 18 cards and the key. Write the seven places on slips and lay them in a row. Read the key aloud once, line by line.  
+  *Parent says:* The cell has no list. She has only the labels, and today we read them.  
+  *Know this first:* In a real cell, a label is a short piece of the protein's own chain, or a small sugar that's put on later. The letters are ours, so that they're easy to read. Here are the places. The nucleus is where the DNA is. A mitochondrion makes ATP, which carries energy. The ER is a folded membrane where proteins are made, and the Golgi body sorts them. A lysosome is a sour bag where worn-out parts are taken apart. And the cell membrane is the skin around the cell.  
+  *Child mode:* Cut out the 18 cards and the key. Write the seven places on seven slips and lay them in a row: WATER OF THE CELL, NUCLEUS, MITOCHONDRION, OUT OF THE CELL, LYSOSOME, CELL MEMBRANE and ER. Read the key aloud once, from top to bottom.
+  - Note: You don't have to learn the letters. The key lies on the table the whole time.
 - **s2 (11 min)**  
-  *Parent does:* 1. Take turns. 2. Read the card aloud. 3. Find its labels on the key. 4. Lay the card under a place. 5. Turn it over to check.  
-  *Parent says:* Read only the labels. You do not need to know anything else about the protein to send it to the right place.  
-  *Child mode:* Take a card. Read its labels. Find them on the key. Lay the card under its place. Check the back.
-  - Ask: What happens to a protein with no label? (good: It stays in the watery inside of the cell.; Nothing carries it anywhere, so it stays where it was made.)
+  *Parent does:* Take turns. Read a card aloud, find its labels on the key, lay it under a place and turn it over. A point for each right one.  
+  *Parent says:* You don't need to know anything else about the protein. Only read the label.  
+  *Child mode:* Take the top card and read it aloud. Look for its labels on the key. Two labels have to be read together. Lay the card under the place you think is right and turn it over. If you were right, you get a point. If not, move the card to where it belongs. Then it's the next player's turn.
+  - Ask: What happens to a protein without a label? (good: She stays in the water of the cell.; Nothing takes hold of her, so she stays where she was made.)
 - **s3 (5 min)**  
-  *Parent does:* 1. Count the points. 2. Pick up one lysosome enzyme card. 3. Cover the L with a finger and ask where the protein goes now. 4. Ask who in the cell would notice the mistake.  
-  *Parent says:* Suppose this enzyme lost its L tag. Read the key again and tell me what you think.  
-  *Child mode:* Count your points. Cover the L on a lysosome card. Read the key again.
-  - Check: A lysosome enzyme is made without its lysosome tag. Where does the cell send it? → **Out of the cell**
+  *Parent does:* Count the points. Take a lysosome card, cover the L with a finger and read the key again. Ask where the enzyme goes now, and whether anybody in the cell would notice.  
+  *Parent says:* What if this enzyme had lost her L?  
+  *Child mode:* Count your points. Then take one card with the labels E and L and cover the L with your finger. Look at the key again. Where does this enzyme go now? And is there anybody in the cell who would notice?
+  - Note: Now only the E is left, so she's sent out of the cell. Nobody notices. This really happens in a rare illness called I-cell disease.
+  - Check: An enzyme who belongs in a lysosome has lost her L and has only an E. Where does she end up? → **Out of the cell**
 
 ## Experiments
 ### e1 · The Potato Colour Test: how deep does colour drift in 1 hour, 4 hours and 16 hours? (50 min, 2 days)
-- **question:** Colour drifts into a piece of potato with nobody pushing it. If you wait four times as long, does the colour go four times as deep?
-- **predict:** Guess first. After 1 hour you will measure how deep the colour has gone. After 4 hours, will it be the same depth, about twice as deep or about four times as deep? What about after 16 hours? Write your guesses and the reason for each.
-- **fair test:** Change only the time. Cut all three pieces from one potato, as near the same size as you can. Keep them in the same tumbler of colour, fully covered, in the same place. Measure every piece the same way: on a fresh cut through the middle, at the middle of each of the four sides, away from the corners. At a corner, colour comes in from two sides at once.
-- **safety:** A grown-up does all the cutting. Food colour and ink stain cloth and wooden boards, so work on a steel plate and wear old clothes.
-- **record:** Fill in the table with all four depths and the mean for each time. Draw a line graph of mean depth against time. Then write three sentences: what you thought would happen, what you saw, and why you think it happened.
+- **question:** Colour drifts into a potato by itself. If you wait four times as long, does it go four times as deep?
+- **predict:** Guess first. Say the colour goes in a little way in 1 hour. After 4 hours, will it be just as deep, about twice as deep, or about four times as deep? And after 16 hours? Write down your guesses, and why you think so.
+- **fair test:** Only the time may be different. So all three blocks come from one potato, they're the same size, they lie in the same colour, and they don't touch each other. You also measure each one the same way: on a fresh cut across the middle, at the middle of each of the four sides. Don't measure at a corner, because colour comes in from two sides there.
+- **safety:** A grown-up does all the cutting. Food colour and ink make stains on cloth, skin and wooden boards, so wear old clothes and cut on a steel plate.
+- **record:** Fill in the table, with four depths and the mean for each time. Draw the line graph. Then write three sentences: what you thought would happen, what you saw, and why you think it happened.
 - **results table:** Time in the colour | Depth on side 1 (mm) | Depth on side 2 (mm) | Depth on side 3 (mm) | Depth on side 4 (mm) | Mean depth (mm)
-- **schedule:** day 1: Set up the three potato pieces in the colour and write your guesses. Cut and measure one piece after 1 hour and one after 4 hours. (32 min); day 2: Cut and measure the last piece after about 16 hours. Draw the graph and explain the result. (18 min)
+- **schedule:** day 1: Put three potato blocks in the colour and write down your guesses. Cut and measure one after 1 hour and one after 4 hours. (32 min); day 2: Cut and measure the last block after about 16 hours. Draw the graph and find out why it came out like that. (18 min)
 - **s1 (6 min)**  
-  *Parent does:* 1. Fill a tumbler with water and let it stand still for one minute. 2. Let one drop of colour fall in. Do not stir. 3. Watch for two minutes. 4. Ask what is moving the colour.  
-  *Parent says:* Nobody is stirring this water. Watch the colour spread for two minutes. Then tell me what you think, and why.  
-  *Child mode:* Put one drop of colour in still water. Do not stir. Watch for two minutes.
-  - Ask: Nobody stirred. What could be moving the colour? (good: The water is moving a little by itself.; The tiny particles of water and colour are always moving and bumping.)
-  - Note: Take any answer for now. In a tumbler, two things move the colour: small currents in the water, and the knocking about of the molecules themselves. Inside a potato, water cannot flow in currents. So the potato shows the second cause alone.
+  *Parent does:* Fill the clear glass with water and let it stand for a minute. Let one drop of colour fall in without stirring, and watch it together for two minutes. Ask what could be moving the colour.  
+  *Parent says:* Nobody is stirring. What do you think is moving the colour?  
+  *Child mode:* Fill the clear glass with water and let it stand for a minute, until nothing in it moves. Let one drop of colour fall in, and don't stir. Watch it for two minutes. Nobody is pushing the colour, so what could be moving it?
+  - Ask: Nobody stirred. What could be moving the colour? (good: The water is still moving a little.; The molecules of the water bump into the colour and push it about.)
+  - Tried it? See why: Water is made of molecules, tiny bits much too small to see. They're never still. They push and bump into each other all the time, and into the molecules of the food colour too. That's what moves the colour, together with small streams in the water that you can't see.
+  - Note: In a potato the water can't stream, so there you'll see only what the bumping does.
 - **s2 (8 min) · grown-up needed**  
-  *Parent does:* 1. Peel the potato. 2. Cut three blocks, each about 3 centimetres long, wide and high. 3. Stir 2 teaspoons of colour into half a tumbler of water. 4. Put the three blocks in and check that the colour covers them. 5. Write down the time.  
-  *Parent says:* All three pieces come from one potato and are the same size. They go into the same colour at the same moment. Only the time will be different.  
-  *Child mode:* A grown-up cuts three equal potato blocks. Stir the colour into the water. Put the blocks in. Write down the time.
-  - Note: The colour must be strong: you should not be able to see the spoon through it. If the blocks float, press a small katori down on them. Leave the tumbler where nobody will knock it.
+  *Parent does:* Peel the potato and cut three blocks, each about 3 centimetres long, wide and high. Mix 3 teaspoons of colour into one and a half tumblers of water in the bowl. Lay the blocks in so that they don't touch each other. Check that the colour covers them, and write down the time.  
+  *Parent says:* They're all from the same potato, they're the same size, and they go in at the same moment. What will be different?  
+  *Know this first:* You need three blocks that are the same in everything, because later only the time should be different. If one were smaller, or from another potato, you wouldn't know what made the difference.  
+  *Child mode:* Ask a grown-up to peel the potato and cut three blocks from it, each 3 centimetres long, wide and high. Stir 3 teaspoons of colour into one and a half tumblers of water in the bowl. Lay the three blocks in, flat and with a finger's width between them. The colour has to cover them completely. Write down the time.
+  - Note: The colour has to be strong, so that you can't see the bottom of the bowl through it. Add more if you can. If the water doesn't cover the blocks, add water and colour. Put the bowl where nobody will knock it over, and cover it with a plate.
 - **s3 (4 min)**  
-  *Parent does:* 1. Explain that one block comes out after 1 hour, one after 4 hours and one after 16 hours. 2. Ask for a guess for the 4 hour block and the 16 hour block, each with a reason. 3. Write the guesses down.  
-  *Parent says:* After 4 hours, will the colour be as deep as after 1 hour, twice as deep or four times as deep? And after 16 hours? Why do you think so?  
-  *Child mode:* Guess how deep the colour goes in 4 hours. Guess for 16 hours. Write your guesses down.
+  *Parent does:* Say when each block comes out: after 1 hour, after 4 hours and after 16 hours. Ask for a guess for the 4 hour block and the 16 hour block, and why. Write them down.  
+  *Parent says:* What do you think, and why?  
+  *Child mode:* One block comes out after 1 hour, one after 4 hours, and one tomorrow after 16 hours. We chose these times because each is four times the one before: 4 × 1 is 4, and 4 × 4 is 16. After 4 hours, will the colour be as deep as after 1 hour, twice as deep, or four times as deep? And after 16 hours? Write down your guesses.
   - Ask: Why do you think so? (good: Four times as long should give four times as deep, because it keeps going at the same speed.; It might slow down, because the colour has further to go.)
-  - Note: Do not correct the guesses. Most children, and most grown-ups, expect four times the time to give four times the depth.
+  - Note: Any guess is fine, as long as there's a reason with it. Most people, grown-ups too, guess four times as deep.
 - **s4 (8 min) · grown-up needed**  
-  *Parent does:* 1. Lift one block out with a spoon. Rinse it for two seconds and pat it dry. 2. Cut it in half through the middle. 3. On the cut face, measure the coloured rim at the middle of each side. 4. Write down the four depths and find the mean.  
-  *Parent says:* Look at the cut face. The middle is still white. Measure the coloured rim at the middle of each side, in millimetres.  
-  *Child mode:* A grown-up cuts the first block in half. Measure the coloured rim on four sides. Write the four numbers. Add them and divide by 4. That is the mean.
-  - Note: After 1 hour the rim is thin, perhaps 1 or 2 millimetres. Judge to the nearest half millimetre, and use a magnifying glass if you have one. Measure to where the colour fades to about half its strength. If the rim is too thin to measure, write 'less than 1' and go on. The 4 hour and 16 hour blocks will still answer the question.
+  *Parent does:* Lift one block out, rinse it quickly and dab it dry. Lay it down as it lay in the bowl and cut it across, halfway up, so that the cut is level with the bottom. Measure the coloured edge at the middle of each of the four sides. Write down the four numbers and find the mean.  
+  *Parent says:* Where does the colour stop? Let's measure on all four sides.  
+  *Know this first:* You'll see a coloured edge all around a pale middle. The edge isn't equally thick everywhere, so one measurement wouldn't be fair. We take four, one on each side, and find the mean: add the four numbers and divide by 4.  
+  *Child mode:* Lift one block out with a spoon, dip it in clean water for a moment and dab it dry. A grown-up cuts it across the middle, so that you see a square with a coloured edge. Measure how thick the edge is in the middle of each side, in millimetres, as far as you can still see the colour well. Write down the four numbers, add them, and divide by 4.
+  - Note: Cut it so that all four sides you see were open to the colour, not the side it was lying on. After 1 hour the edge is thin, perhaps only 1 or 2 millimetres. Measure to where the colour is about half as strong as at the outside, and do it the same way every time. If it's too thin to measure, write 'less than 1' and go on, because the other two blocks can still answer the question.
   - Wait: Do this 1 hour after the blocks went in
 - **s5 (6 min) · grown-up needed**  
-  *Parent does:* 1. Lift out the second block, rinse it and pat it dry. 2. Cut it in half through the middle. 3. Measure the rim at the middle of each side. 4. Write down the four depths and find the mean.  
-  *Parent says:* Four hours have passed. Before we cut, remind me of your guess. Now let's measure in the same way as before.  
-  *Child mode:* Say your guess again. A grown-up cuts the second block. Measure four sides. Find the mean.
-  - Ask: Is the colour four times as deep as after 1 hour? (good: No. It is only about twice as deep.; It went further, but much less than four times as far.)
-  - Note: Expect about double the 1 hour depth. Anything between one and a half times and three times is normal for a real potato. Do not explain yet.
+  *Parent does:* Lift out the second block, rinse it and dab it dry. Cut it in the same way as the first one, measure the four sides and find the mean. Compare it with the 1 hour block.  
+  *Parent says:* Four hours have gone by. What did you guess? Let's look.  
+  *Child mode:* Say your guess again. Then do the same with the second block: lift it out, rinse it, let a grown-up cut it across the middle, and measure the four sides. Add the four numbers and divide by 4. How many times as deep is it as the first one?
+  - Ask: How does it compare with the 1 hour block? (good: It's deeper, but not four times as deep.; It's about twice as deep.)
+  - Note: It should be about double. With a real potato, anything from one and a half times to three times is usual. Don't explain it yet, the third block will make it clearer.
   - Wait: Do this 4 hours after the blocks went in
 - **s6 (8 min) · grown-up needed**  
-  *Parent does:* 1. Lift out the last block, rinse it and pat it dry. 2. Cut it in half through the middle. 3. Measure the rim at the middle of each side. 4. Write down the four depths and find the mean. 5. Look for white potato in the centre.  
-  *Parent says:* This block had sixteen times as long as the first one. Is the colour sixteen times as deep? Has it reached the centre?  
-  *Child mode:* A grown-up cuts the last block. Measure four sides. Find the mean. Is the centre still white?
-  - Note: Expect about four times the 1 hour depth, and about double the 4 hour depth. The exact time does not matter much now: 15 to 18 hours is fine. If the colour has met in the middle, write 'reached the centre' and compare the 1 hour and 4 hour blocks instead.
+  *Parent does:* Take out the last block, rinse it, dab it dry and cut it like the others. Measure the four sides, find the mean, and look if the middle is still pale.  
+  *Parent says:* This one had the whole night. What do you think we'll see?  
+  *Child mode:* Take out the last block and do the same as before: rinse, cut, measure the four sides, add and divide by 4. This one had sixteen times as long as the first one. How many times as deep has the colour gone? Has it reached the middle?
+  - Note: It should be about four times as deep as after 1 hour, and about double the 4 hour block. Any time from 15 to 18 hours is fine. If the colour has met in the middle, write 'reached the middle' and compare only the first two. Throw the potato away afterwards, it isn't for eating.
   - Wait: Do this the next day, about 16 hours after the blocks went in
 - **s7 (10 min)**  
-  *Parent does:* 1. Draw a line graph with time along the bottom and mean depth up the side. Or write the three means in a row and point to the pattern. 2. Ask your child for the three sentences. 3. Ask the two questions below. 4. Only then read the explanation card on diffusion together.  
-  *Parent says:* Say what you thought would happen, what you saw, and why you think it happened. Then tell me this. Is drifting a good way to cross a short distance? Is it a good way to cross a long one?  
-  *Child mode:* Draw the graph. Say what you guessed. Say what you saw. Say why you think it happened.
-  - Ask: Each time you waited four times as long. How much deeper did the colour go each time? (good: About twice as deep each time.; The depth doubled when the time became four times as long.)
-  - Ask: A bacterium is about 2 micrometres long, and one of your cells is about 20 micrometres wide. Which one can rely on drifting alone to carry things across? (good: The bacterium, because everything in her is very close.; The big cell is ten times as wide, so drifting takes about a hundred times as long.)
-  - Note: The graph should rise steeply at first and then bend over. The rule your child may find is this: four times the time gives about twice the depth. The reason is on the diffusion card. A molecule wanders instead of travelling straight, and the Coin Walk activity shows why wandering gives this rule.
-  - Check: In the Potato Colour Test, colour drifted 2 millimetres into potato in 1 hour. About how long does it need to drift 4 millimetres? → **About 4 hours**
+  *Parent does:* Draw the graph together: hours along the bottom, millimetres up the side, a dot for each mean, and a line from 0 through the dots. Then let your child say what they guessed, what they saw and why they think so.  
+  *Parent says:* Is drifting a good way to go a short distance? And a long one?  
+  *Child mode:* Draw a line along the bottom of a page for the hours, from 0 to 16, and one up the side for the depth in millimetres. Put a dot for each of your three blocks, start a line at 0 and join the dots. Is it a straight line? Then say what you guessed, what you saw, and why you think it came out like that.
+  - Ask: A bacterium is about 2 micrometres long and a cell of yours about 20 micrometres wide. Which of the two can rely on drifting? (A micrometre is a thousandth of a millimetre.) (good: The bacterium, because everything in her is so close.; Your cell is ten times as wide, so drifting takes about a hundred times as long there.)
+  - Tried it? See why: Look at the three numbers you measured. Each time you waited four times as long, and the colour got about twice as deep. Why not four times?
+
+A molecule of colour doesn't march into the potato. It's bumped about and wanders, a bit in, a bit out, a bit to the side. To get twice as far in, it takes about four times as long. In the Coin Walk you can see where the four comes from.
+  - Note: The line goes up quickly at first and then gets flatter and flatter. A different result isn't a failure. Ask what could have gone differently, for example weak colour, or an edge that's hard to see.
+  - Check: In one potato the colour drifted 3 millimetres deep in 2 hours. About how long does it need to get 6 millimetres deep? → **About 8 hours**
 ### e2 · The Fizzing Potato: what do potato cells do to hydrogen peroxide? (25 min)
-- **question:** Does potato break down hydrogen peroxide? Does it still do so after boiling? Does grating the potato change how fast it happens?
-- **predict:** Guess first. Three glasses hold hydrogen peroxide. One gets a raw potato cube, one a boiled cube and one a raw cube that has been grated. Which glass will fizz most, and which least? Write your guess and the reason for it.
-- **fair test:** Change only the potato. Use the same amount of hydrogen peroxide in each glass, from the same bottle. Cut the three cubes the same size, from the same potato. Start all three at the same moment and measure the foam at the same times.
-- **safety:** A grown-up pours the hydrogen peroxide and does the cutting, grating and boiling. Hydrogen peroxide must not be tasted and must not get into eyes. Rinse it off skin with water. Throw the potato away afterwards.
+- **question:** What does a potato do to hydrogen peroxide? Does it make a difference if the potato was boiled, or grated?
+- **predict:** Guess first. One glass gets a raw cube of potato, one gets a boiled cube, and one gets a cube that has been grated. What will you see in each glass? Will one do more than the others? Write it down, and why you think so.
+- **fair test:** Only the potato may be different. So each glass gets the same amount of hydrogen peroxide from the same bottle, the three cubes are the same size and from one potato, and all three go in at the same moment. The boiled cube has to be cold again, otherwise you wouldn't know if it's the boiling or the warmth that matters.
+- **safety:** A grown-up pours the hydrogen peroxide and does the cutting, grating and boiling. Use only the 3 percent kind. Nobody tastes it, and keep it away from eyes: it stings and can hurt them. If some gets in an eye, rinse it with plenty of water for some minutes and ask a doctor. Wash it off your skin. Pour everything down the sink with water afterwards, and don't eat the potato.
 - **record:** Fill in the table. Then write three sentences: what you thought would happen, what you saw, and why you think it happened.
 - **results table:** Glass | What went in | Foam after 1 minute (mm) | Foam after 3 minutes (mm) | Foam after 5 minutes (mm)
 - **s1 (12 min) · grown-up needed**  
-  *Parent does:* 1. Cut three cubes of raw potato, each about 2 centimetres on every side. 2. Boil one cube for 10 minutes, then cool it in cold water. 3. Grate the second cube on to a plate. 4. Leave the third cube as it is. 5. Label the glasses A, B and C.  
-  *Parent says:* We have three equal pieces of the same potato. One is raw, one is boiled and one is grated. What is different about each one?  
-  *Child mode:* A grown-up cuts three equal cubes. One is boiled. One is grated. One stays raw. Label three glasses A, B and C.
-  - Note: While the cube boils, your child can read the term cards for enzyme and peroxisome. Do not say yet what the potato will do.
+  *Parent does:* Cut three cubes of raw potato, each about 2 centimetres on every side. Boil one for 10 minutes and cool it in cold water. Grate the second one on to a plate, and leave the third as it is. Label the glasses A for raw, B for boiled and C for grated.  
+  *Parent says:* It's all the same potato. What's different about the three?  
+  *Child mode:* A grown-up cuts three cubes from one potato, each 2 centimetres on every side. One is boiled for 10 minutes and then cooled in cold water. One is grated on to a plate. One stays as it is. Write A, B and C on three pieces of tape and stick them on the glasses. A is for the raw cube, B for the boiled one, and C for the grated one.
+  - Note: Steam and boiling water burn, so the pan is a grown-up's job. Don't say yet what the potato will do. Keep the hydrogen peroxide closed and away from smaller children.
 - **s2 (3 min)**  
-  *Parent does:* 1. Show your child the bottle of hydrogen peroxide. 2. Say that every cell makes a little of this chemical and that it harms cells. 3. Ask which glass will fizz most and which least, and why. 4. Write the guesses down.  
-  *Parent says:* Cells make a little hydrogen peroxide as they work, and it harms them. Which potato will fizz most in it: raw, boiled or grated? Which least? Why do you think so?  
-  *Child mode:* Guess which glass will fizz most. Guess which will fizz least. Write your guesses down.
-  - Ask: Why do you think so? (good: The grated one has the most surface touching the liquid.; Boiling might spoil whatever does the fizzing.; The boiled one is soft, so more might come out.)
+  *Parent does:* Show your child the bottle without opening it. Ask what the raw, the boiled and the grated potato will do in it, and why. Write the guesses down.  
+  *Parent says:* A potato is made of cells too. What do you think will happen in each glass?  
+  *Know this first:* Water is made of molecules with two hydrogen atoms and one oxygen atom. Hydrogen peroxide is nearly the same, with one more oxygen atom. That extra oxygen comes off easily and spoils other things, and so it's harmful to a cell. Cells make a little of it all the time, when they take their food apart. But you're alive and well, so they must be able to do something about it.  
+  *Child mode:* Look at the three potatoes: raw, boiled and grated. What do you think each of them will do in the hydrogen peroxide? Will one do more than the others? Write down your guess for A, B and C, and why.
+  - Ask: Why do you think so? (good: The grated one touches more of the liquid.; Boiling may have spoiled something in the potato.)
+  - Note: Write the guesses down and don't comment on them.
 - **s3 (6 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up pours 2 tablespoons of hydrogen peroxide into each glass. 2. Put the raw cube in A, the boiled cube in B and the grated potato in C, all at the same moment. 3. Start the timer. 4. After 1, 3 and 5 minutes, measure the height of the foam on each glass.  
-  *Parent says:* Watch all three closely. Where do the bubbles start? Hold the ruler against the glass and measure the foam.  
-  *Child mode:* Put the potato in all three glasses together. Start the timer. Measure the foam at 1, 3 and 5 minutes.
-  - Note: The grated potato should foam within a minute. The raw cube makes a slow stream of small bubbles from its surface. The boiled cube makes none, or almost none. If even the grated potato does not fizz, the hydrogen peroxide is too old and has turned to water. Buy a fresh bottle.
+  *Parent does:* Pour 2 tablespoons of hydrogen peroxide into each glass. Put in the raw cube, the boiled cube and the grated potato at the same moment and start the timer. Measure the height of the foam in each glass after 1, 3 and 5 minutes, and write 0 if there is none.  
+  *Parent says:* Look at all three. Where does it start?  
+  *Child mode:* A grown-up pours 2 tablespoons of hydrogen peroxide into each glass. Now put the raw cube in A, the boiled cube in B and the grated potato in C, all at the same moment, and start the timer. Look closely. If there are bubbles, where do they start? Hold the ruler against the glass and measure how high the foam is after 1 minute, after 3 and after 5.
+  - Note: The grated potato should foam up within a minute, the raw cube makes a few small bubbles, and the boiled one none or hardly any. If nothing happens even with the grated potato, the bottle is too old, because hydrogen peroxide slowly turns into water. You need a new bottle of the same 3 percent kind, never a stronger one.
 - **s4 (4 min)**  
-  *Parent does:* 1. Ask your child for the three sentences. 2. Ask the two questions below. 3. Then read the explanation card on peroxisomes together.  
-  *Parent says:* Say what you thought would happen, what you saw, and why you think it happened. What do you think the bubbles are?  
-  *Child mode:* Say what you guessed. Say what you saw. Say why you think it happened.
-  - Ask: The boiled cube is the same potato. Why did it not fizz? (good: Boiling spoiled something in the potato that makes the fizz.; Heat changes the shape of an enzyme, so it stops working.)
-  - Ask: Why did the grated potato fizz more than the whole cube? (good: Grating breaks open many more cells.; More of the potato touches the liquid, so more enzyme can reach it.)
-  - Note: The bubbles are oxygen. Potato cells hold an enzyme called catalase, which turns hydrogen peroxide into water and oxygen. In a living cell, catalase is kept inside peroxisomes. Be clear with your child: this test shows the enzyme at work, not the peroxisomes themselves, which are far too small to see.
-  - Check: In the Fizzing Potato test, raw potato made hydrogen peroxide fizz and boiled potato did not. What is the best explanation? → **Boiling changed the shape of an enzyme, so it stopped working**
+  *Parent does:* Let your child say what they guessed, what they saw, and why they think it happened. Then ask about the boiled cube and about the grated one.  
+  *Parent says:* It was the same potato. So what did the boiling do, and what did the grating do?  
+  *Know this first:* In potato cells there's an enzyme called catalase. An enzyme is a protein who changes one kind of molecule into something else, and she can do it again and again. Catalase takes hydrogen peroxide apart into water and oxygen. Oxygen is a gas, so it comes up as bubbles.  
+  *Child mode:* Say what you guessed and what you saw. Then try to explain it with the enzyme. Why did the boiled cube do so little? And why did grating make a difference?
+  - Ask: The boiled cube is the same potato. Why did it not fizz? (good: The heat changed the shape of the enzyme, so she doesn't work any more.; Boiling spoiled the thing that makes the bubbles.)
+  - Ask: Why did the grated potato foam more than the whole cube? (good: Grating breaks open many more cells, so more of the enzyme comes out.; More potato touches the liquid.)
+  - Tried it? See why: The enzyme can do her work only when she has the right shape, because the molecule has to fit on to her.
+
+Heat shakes the long chain of a protein until it loses its shape. You see the same thing when the white of an egg turns solid in the pan. So after boiling, hydrogen peroxide doesn't fit on to catalase any more, and she can't take it apart.
+
+Most of the catalase is shut up inside the cells. The raw cube has cut cells only on its outside. Grating cuts open far more cells, and so much more catalase gets to the hydrogen peroxide at once.
+  - Note: In a living cell, catalase is kept in tiny bags called peroxisomes, together with the work that makes hydrogen peroxide. You've seen the enzyme at work here, not the bags. They're much too small to see.
+  - Check: Why doesn't boiled potato make hydrogen peroxide foam? → **Boiling changed the shape of an enzyme, so she can't work any more**
 
 ## Activities
-### a1 · The Coin Walk: wander or walk straight? (25 min)
-- **record:** Make a table with three rows: wandering to 3 squares away, wandering to 6 squares away, and walking straight to 6 squares away. Write the number of tosses for each run and the mean for each row.
-- **s1 (4 min)**  
-  *Parent does:* 1. Draw 13 squares in a row on the strip, each about 2 centimetres wide. 2. Mark the middle square START. 3. Number the squares 1 to 6 outward on both sides. 4. Ask the guessing question below and write the answer down.  
-  *Parent says:* A coin toss will move the token one square left or right. How many tosses to get 3 squares away from START? And how many for 6 squares? Why?  
-  *Child mode:* Draw 13 squares. Mark the middle START. Guess how many tosses to get 3 squares away. Guess for 6 squares. Say why.
-  - Note: Most people guess that 6 squares takes twice as many tosses as 3 squares. Do not correct the guess.
+### a1 · The Coin Walk: wander or walk straight? (30 min)
+- **record:** Make a table with three rows: wandering to a 3, wandering to a 6, and walking straight to a 6. In each row write the number of tosses for every trip, and the mean.
+- **s1 (5 min)**  
+  *Parent does:* Help your child draw 13 squares in a row, each 2 centimetres wide, and write START in the middle one. Number the squares 1 to 6 outwards on both sides. Ask for a guess: how many tosses to reach a 3, and how many to reach a 6? Write both down.  
+  *Parent says:* Every toss moves the button one square. How many tosses will it take to get 3 squares away? And 6 squares? Why do you think so?  
+  *Know this first:* In water, every molecule is bumped by its neighbours all the time. A bump can send it on or send it back, and nothing decides which. We can't see that, so a button will be the molecule, and a coin will do the bumping: heads is a bump to the right, tails is a bump to the left.
+
+Why 13 squares? We want room for 6 squares on each side, and one in the middle to start from. 6 and 6 and 1 is 13.  
+  *Child mode:* Draw 13 squares in a row on the strip, each 2 centimetres wide. Write START in the middle one, that's the seventh. Now number the squares on the right of it 1, 2, 3, 4, 5, 6, going outwards, and the ones on the left the same way. Put the button on START. How many tosses do you think it takes to get to a 3, on either side? And to a 6? Write down both guesses.
+  - Note: Write the guesses down without saying if they're good. Nearly everybody thinks a 6 takes twice as many tosses as a 3.
 - **s2 (6 min)**  
-  *Parent does:* 1. Put the token on START. 2. Toss the coin. For heads move one square right, for tails one square left. 3. Make a tally mark for every toss. 4. Stop when the token first lands on a square numbered 3, on either side. 5. Do 5 runs and find the mean.  
-  *Parent says:* This is the short trip. Count every toss until the token is 3 squares from START, on either side. We do 5 runs, because single runs differ a lot.  
-  *Child mode:* Toss the coin. Heads, go right. Tails, go left. Count the tosses until you reach a 3. Do 5 runs. Add the five counts and divide by 5 to get the mean.
-  - Note: The mean is usually near 9 tosses. One run may need only 3 and another 25. That spread is part of the lesson.
+  *Parent does:* Toss, move the button, and make a mark for every toss. The trip ends when the button first lands on a 3, on either side. Do 5 trips, each from START, and find the mean.  
+  *Parent says:* Let's do the short trip five times. Count every toss, also the ones that take you back.  
+  *Know this first:* One trip doesn't tell you much, because the button may be lucky or unlucky. So do five trips and find the mean. That's the number you get if you share all the tosses equally among the five trips: add the five numbers, and divide by 5.  
+  *Child mode:* Toss the coin. For heads move the button one square to the right, for tails one square to the left. Make a mark on your paper for every toss. Stop as soon as the button is on a 3, on the right or on the left, and count your marks. That was one trip. Put the button back on START and do it again, until you've done 5 trips. Then add the five numbers and divide by 5.
+  - Note: On average it's about 9 tosses. That's been worked out for a fair coin, but one trip can take 3 and another one 25. A mean of five trips between 5 and 14 is quite usual.
 - **s3 (10 min)**  
-  *Parent does:* 1. Start again from START. 2. This time stop when the token first lands on a square numbered 6, on either side. 3. Tally every toss. 4. Do 5 runs and find the mean. 5. Compare the two means.  
-  *Parent says:* Now the long trip, twice as far. Before we start, what is your guess now? Count every toss until the token reaches a 6.  
-  *Child mode:* Start again. This time go on until you reach a 6. Count the tosses. Do 5 runs. Find the mean.
-  - Ask: The long trip was twice as far. Did it take twice as many tosses? (good: No, it took about four times as many.; It took far more than twice as many, because the token kept going back.)
-  - Note: The mean is usually near 36 tosses, four times the short trip. With only 5 runs, your mean may fall anywhere from about 20 to 60. If the two means are less than three times apart, do 5 more runs of each and find the means of all 10.
-- **s4 (5 min)**  
-  *Parent does:* 1. Put the token on START once more. 2. Now move it one square to the right for every toss, whatever the coin shows. 3. Count the tosses to reach 6. 4. Compare with the wandering mean.  
-  *Parent says:* Now the token is a motor protein on a track. Every step goes forward. How many steps to reach 6? Compare that with wandering.  
-  *Child mode:* Now step forward every time. Count the steps to reach 6. Compare with wandering.
-  - Ask: The potato colour needed four times as long to go twice as deep. How does the Coin Walk explain that? (good: A drifting molecule wanders like the token, forward and back.; Twice as far takes about four times as many steps when every step is by chance.)
-  - Note: A motor protein reaches square 6 in exactly 6 steps. The wanderer needed about 36. The further the trip, the bigger the gap. This is why a large cell spends ATP on motors and tracks.
-  - Check: In the Coin Walk, a wandering token needs about 9 tosses to get 3 squares away. About how many to get 6 squares away? → **About 36**
+  *Parent does:* The same again, but now a trip ends when the button first lands on a 6. Do 5 trips and find the mean. Then put the two means side by side.  
+  *Parent says:* A 6 is twice as far as a 3. Let's see if it takes twice as many tosses.  
+  *Child mode:* Now the long way. Start from START again, but this time go on until the button is on a 6, on either side. Count every toss. Do 5 trips, add up the five numbers and divide by 5. Put this mean next to the one for the 3. Is it twice as much?
+  - Ask: The way was twice as long. Did it take twice as many tosses? (good: No, it took much more, about four times as many.; It took far longer, because the button kept going back.)
+  - Note: On average it's about 36 tosses. With only five trips your mean can be anything from about 20 to 60, so don't worry if it isn't close. If you have time, do five more trips of both kinds, because the more trips you do, the nearer the means come to 9 and 36. Write down what you really get.
+- **s4 (4 min)**  
+  *Parent does:* Put the button on START and move it one square to the right each time, without tossing. Count the steps to 6 and write the number in the table.  
+  *Parent says:* This one doesn't toss a coin. She always goes the same way. What do you notice?  
+  *Know this first:* In your cells there are proteins who don't wander. They walk along a thin track, always the same way, and carry things. They're called motor proteins. Each step costs the cell a little energy, and wandering costs her nothing.  
+  *Child mode:* Now the button is a motor protein. Put it on START and move it one square to the right, again and again, without the coin. How many steps to the 6? Write it in your table next to the wandering.
+  - Ask: Walking to 3 takes 3 steps. What happens to the number when she walks twice as far? (good: It's 6, so twice as far takes twice as long.; It doubles, and it doesn't become four times as much.)
+  - Note: She needs exactly 6 steps, and the wandering button needed about 36. For 3 squares it's 3 against 9. So the further they go, the more the motor protein wins.
+- **s5 (5 min)**  
+  *Parent does:* Look at the picture together and follow both ways with a finger. Then let your child explain it in their own words.  
+  *Parent says:* Where can the button be after the second 9 tosses? What happens if it's back on START?  
+  *Know this first:* Why is it about four times as many, and not twice? The picture shows one way to think about it.  
+  *Child mode:* Put your finger on START in the picture and follow the arrows, once to the 6 and once back to START. Then tell somebody in your own words why twice as far takes so much longer than twice as long.
+  - Tried it? See why: To get to a 6, the button first has to get to a 3, and that takes about 9 tosses. From there, after about 9 more, it has gone 3 squares further or 3 squares back, and each happens about half the time. If it went further, it's on the 6. If it went back, it's on START and has to do everything again.
+
+So one try is 9 and 9, which makes 18 tosses, and only about every second try works. Two tries are 36 tosses.
+  - Note: A molecule in a cell wanders in the same way, only in all directions. Over a tiny distance that's quick. Over a long way it's hopeless, and that's why big cells have motor proteins.
+  - Check: A wandering button needs about 9 tosses to get 3 squares away. It needs about 36 to get 6 squares away. About how many for 12 squares? → **About 144**
 ### a2 · A Film That Mends: how a vesicle can join a membrane without a leak (15 min)
-- **record:** Draw the film with the wet pencil through it, or take a photo of it. Then write one way the film and a cell membrane are alike, and one way they differ.
+- **record:** Draw the soap film with the wet pencil in it. Then write one thing that's the same in a soap film and a cell membrane, and one thing that's different.
 - **s1 (5 min)**  
-  *Parent does:* 1. Stir the dish-washing liquid and the sugar gently into the water in the plate. 2. Dip the bangle flat into the solution and lift it out slowly, so that a film stretches across it. 3. Ask what will happen when a dry pencil is pushed through the film, and why. 4. Push the dry pencil through.  
-  *Parent says:* This film is far thinner than a hair. What will happen if I push a dry pencil through it? Why do you think so?  
-  *Child mode:* Dip the bangle and lift it slowly. See the film. Guess what a dry pencil will do. Push it through.
-  - Note: The dry pencil bursts the film. If the film will not form at all, add a little more dish-washing liquid and stir without making froth.
+  *Parent does:* Stir the dish-washing liquid and the sugar slowly into the water on the plate. Lay the bangle flat in it and lift it out slowly, so that a film stretches across. Ask for a guess, then push a dry pencil through.  
+  *Parent says:* What do you think the film will do when the dry pencil touches it?  
+  *Know this first:* Around every cell there's a very thin skin called the cell membrane. It isn't stiff like a plastic bag. Its molecules lie side by side and slide past each other all the time, so it's more like a liquid that stays in a sheet. A soap film is a thin liquid sheet too, and it's big enough to see.  
+  *Child mode:* Pour half a tumbler of water on the plate. Slowly stir in 1 tablespoon of dish-washing liquid and 1 teaspoon of sugar, without making foam. Lay the bangle in it and lift it out slowly, so there's a film across it. What will happen if you push a dry pencil through the film? Guess first, and then do it.
+  - Note: The film bursts, because the dry wood pulls the soap water away from it. (The sugar makes the film dry out more slowly.) If you don't get a film at all, add a little more dish-washing liquid. Keep soap out of eyes, and rinse with water if some gets in.
 - **s2 (5 min)**  
-  *Parent does:* 1. Make a new film. 2. Wet the pencil well in the soap solution. 3. Ask for a guess, then push the wet pencil slowly through the film. 4. Move it about, then pull it out slowly. 5. Try a wet finger.  
-  *Parent says:* Now the pencil is wet with the same soap solution. What do you think will happen this time? Push slowly and watch the film round the pencil.  
-  *Child mode:* Make a new film. Wet the pencil in the solution. Push it slowly through. Pull it out. Did the film break?
-  - Ask: The pencil made a hole and the film closed again. What does that tell you about the film? (good: The film is liquid, so it flows back and closes the gap.; The soap molecules slide round the pencil and join up again.)
-  - Note: The wet pencil passes through and the film stays whole, then closes behind it. The film joins on to the wet soap on the pencil instead of tearing.
+  *Parent does:* Make a new film. Wet the pencil well in the soap water. Ask for a guess, then push the pencil slowly through, move it about, and pull it out. Try a wet finger too.  
+  *Parent says:* The pencil is wet with the same soap now. Do you think that changes anything?  
+  *Child mode:* Make a new film. Dip the pencil in the soap water until it's wet all over the part that goes through. What will happen this time? Guess, then push it slowly through, move it a little, and pull it out again. Watch the film right around the pencil.
+  - Ask: What did the film do around the pencil, and what did it do when you pulled the pencil out? (good: It closed around the pencil.; It flowed together again when the pencil was gone.)
+  - Note: A well wetted pencil goes through and the film stays. The film joins on to the wet soap on the pencil, and when the pencil leaves, it flows together again. If it bursts, some part of the pencil was still dry.
 - **s3 (5 min)**  
-  *Parent does:* 1. Wet the plate with solution. 2. Dip the straw and blow one bubble on to the plate. 3. Blow a second bubble beside it. 4. Push them gently together with the wet straw until they become one. 5. Read the note below to your child.  
-  *Parent says:* Watch what happens when two bubbles meet. Do they pop, or do they join into one?  
-  *Child mode:* Blow two bubbles on the wet plate. Push them together gently. Watch them become one.
-  - Ask: A vesicle full of insulin joins the cell membrane. Why does the cell not spring a leak? (good: The two membranes flow into one sheet, as the two bubbles did.; A membrane is liquid, so it closes any gap at once.)
-  - Note: Say plainly where the model stops. A cell membrane is two layers of fat-like molecules with water on both sides. A soap film is two layers of soap with water in the middle. So they are built the opposite way round. What they share is that both are liquid sheets, which is why both can join and close without a hole.
-  - Check: Why can a vesicle join the cell membrane without tearing it? → **The membrane is a liquid sheet that flows together**
+  *Parent does:* Wet the plate with soap water. Dip the straw, blow one bubble on the plate and another beside it, and push them together with the wet straw. Then blow into the soap water until there's a heap of bubbles. Watch the walls in the heap until one breaks.  
+  *Parent says:* Look at the wall between two bubbles. What happens when it goes?  
+  *Know this first:* Inside your cells there are tiny bubbles made of the same stuff as the cell membrane. They're called vesicles, and they carry things, for example proteins that have to leave the cell. To let them out, a vesicle goes to the membrane from the inside and touches it.  
+  *Child mode:* Wet the plate all over with soap water. Dip the straw in and blow gently (only blow, don't suck) until there's a bubble as big as a lime on the plate. Blow a second one beside it. Push them together with the side of the wet straw, and look at the flat wall between them. Now put the straw right into the soap water and blow slowly, until a whole heap of bubbles comes up. Keep still and watch the walls in the heap for a minute or two. Now and then one of them breaks. What happens to the two bubbles on its two sides?
+  - Ask: A vesicle full of insulin joins the cell membrane. Why doesn't the cell leak? (good: The two membranes flow together into one sheet.; The membrane is like a liquid, so there's no hole left over.)
+  - Note: Between two bubbles there's a flat wall. When it breaks, they become one bigger bubble, and the film outside stays whole. This often needs several tries, because sometimes an outside film goes first and the whole bubble bursts. That's why we use a heap, where there are many walls to watch. If nothing joins after two minutes, blow a new heap. Everything that touches a bubble has to be wet with soap, and a dry finger bursts the outside film before it gets to the wall. Say where the comparison ends, too: a soap film has water in the middle and air on both sides, and a cell membrane is two layers of fat molecules with water on both sides. What they share is that both are thin liquid sheets.
+  - Check: Why can a vesicle join the cell membrane without leaving a hole? → **The membrane is a liquid sheet, so the two flow together**
 ### a3 · Fold It In: how does so much membrane fit in a cell? (15 min)
-- **record:** Write the area of the newspaper sheet and the area of the tumbler's inside wall. Write how many times bigger the sheet is. Take a photo of the folded sheet inside the tumbler, seen from above, or tell your grown-up what you see.
+- **record:** Write down the area of the newspaper, the area of the tumbler's wall, and how many times the wall would fit into the newspaper. Draw what the folded paper looks like from above, or take a photo.
 - **s1 (5 min)**  
-  *Parent does:* 1. Measure the length and the width of the open newspaper sheet in centimetres. 2. Multiply them to find the area. 3. Ask whether the whole sheet can fit inside the tumbler without being torn, and how.  
-  *Parent says:* A cell needs a great deal of membrane, because much of her chemistry happens on membranes. Can this whole sheet fit in the tumbler? How would you do it?  
-  *Child mode:* Measure the newspaper sheet. Multiply length by width. Can it all fit in the tumbler? How?
-  - Note: A full newspaper sheet is about 55 centimetres by 70 centimetres, which is about 4,000 square centimetres. Round the numbers to make the multiplying easy.
+  *Parent does:* Measure the length and the width of the open sheet in centimetres, round them to the nearest ten and multiply. Then ask how the whole sheet could go into the tumbler without tearing or crumpling it.  
+  *Parent says:* A cell has this problem all the time. How would you get the whole sheet into the tumbler?  
+  *Know this first:* A lot of a cell's work is done on membranes, because the tiny machines that do it sit in them, side by side. So more membrane means room for more machines. But the cell is small. We'll use a newspaper for the membrane and a tumbler for the small space.
+
+Area tells you how big a surface is. For a sheet of paper you multiply the length by the width.  
+  *Child mode:* Open one whole sheet of newspaper and measure how long and how wide it is, in centimetres. Round both numbers to the nearest ten and multiply them. That's its area in square centimetres. Now look at the tumbler. Can the whole sheet go in without tearing it, and without crumpling it into a ball? How would you do it?
+  - Note: A big newspaper sheet is about 70 by 55 centimetres. 70 × 60 is 4,200 square centimetres, and without rounding it's 3,850, so about 4,000 is fine.
 - **s2 (5 min)**  
-  *Parent does:* 1. Fold the sheet along its length, again and again, until it is a long strip about as tall as the tumbler. 2. Fold the strip to and fro into pleats about 2 centimetres wide, like a paper fan. 3. Push the pleated strip into the tumbler, standing up. 4. Look down into the tumbler from above.  
-  *Parent says:* First make a long strip as tall as the tumbler. Then fold it like a fan, with narrow pleats. Now push it in. Look from above. How much paper surface is in there?  
-  *Child mode:* Fold the sheet into a long strip. Pleat it like a fan. Push it into the tumbler. Look down from above.
+  *Parent does:* Fold the sheet in half along its length three times, so that you have a strip about 7 centimetres high. Then fold the strip to and fro like a fan, with folds about 2 centimetres wide, stand it up and push it into the tumbler. Look at it from above.  
+  *Parent says:* Is any of the paper gone? What did the folding change?  
+  *Child mode:* Fold the sheet in half along its long side, and again, and again, until you have a long strip that's a little lower than the tumbler. Now fold the strip to and fro like a paper fan, with folds about 2 centimetres wide. Stand it up in the tumbler and look down from above. How much paper surface is in there now?
   - Ask: The paper is all still there. What did folding change? (good: Only the space it takes up.; The area is the same, but it fits in a small space.)
+  - Note: Three folds make the 55 centimetres about 7 centimetres high, and the strip is as long as the sheet. If it doesn't want to go in, make the fan folds flatter with your thumbnail.
 - **s3 (5 min)**  
-  *Parent does:* 1. Measure round the tumbler and measure its height. 2. Multiply them to find the area of its inside wall. 3. Divide the area of the sheet by the area of the wall.  
-  *Parent says:* A tumbler with a smooth wall has only this much surface. How many times more did we fit in by folding?  
-  *Child mode:* Measure round the tumbler and its height. Multiply them. How many times bigger is the newspaper?
-  - Note: A tumbler about 22 centimetres round and 9 centimetres high has a wall of about 200 square centimetres. The newspaper is about 20 times as big. In a liver cell, the folded ER has much more membrane than the cell's whole outer surface. The folded inner membrane of a mitochondrion has several times the area of her smooth outer membrane.
-  - Check: Why is the inner membrane of a mitochondrion folded many times? → **To fit more ATP-making membrane into a small space**
+  *Parent does:* Measure once around the tumbler and its height, and multiply. Then divide the area of the newspaper by that number.  
+  *Parent says:* So how many tumbler walls would the newspaper cover?  
+  *Know this first:* How much surface would the tumbler have without any folds? Only its own wall. Think of cutting the wall open and laying it flat. You'd get a rectangle, as long as the way round the tumbler, and as high as the tumbler.  
+  *Child mode:* Measure once around the tumbler with the tape (or with a string that you then lay on the ruler). Measure how high it is. Multiply the two numbers, and you have the area of its wall. Now divide the area of the newspaper by the area of the wall. How many times more did you get in by folding?
+  - Note: If it's 22 centimetres round and 9 centimetres high, the wall is 22 × 9, about 200 square centimetres. 4,000 divided by 200 is 20. Real cells do even a bit better. In a liver cell there's about 25 times as much ER (that's a big folded membrane where proteins are made) as there is membrane around the cell. People measured that on electron microscope pictures.
+
+A mitochondrion, the part of a cell that makes ATP, has two membranes, and the inner one is folded. ATP carries energy in the cell.
+  - Check: A mitochondrion makes ATP, the molecule that carries energy, with tiny machines that sit in her inner membrane. Why is this membrane folded so much? → **So that more machines fit into a small space**
 
 ## Projects
 ### p1 · A Cell on a Plate at True Scale, with a bacterium beside her (50 min, 2 days)
-- **record:** Make a table with four columns: the part, its real size in micrometres, its size in the model, and the thing you used. On the last day write what surprised you most about the sizes.
-- **schedule:** day 1: Work out the model size of each cell part from its real size. Measure kitchen things to find one of the right size for each part. (25 min); day 2: Build the cell on the newspaper, lay one bean beside her as a bacterium, and answer three questions about what the model shows. (25 min)
+- **record:** Make a table with four columns: the part, its real size, its size in the model, and what you used for it. At the end write down which size surprised you most.
+- **schedule:** day 1: Work out how big each part has to be in the model, and find something in the kitchen that has that size. (25 min); day 2: Build the cell on newspaper, put a bean next to her as the bacterium, and look at what the sizes tell you. (25 min)
 - **s1 (25 min)**  
-  *Parent does:* 1. Copy the list of real sizes from the note below. 2. For each part, write the model size: 1 micrometre becomes 1 centimetre. 3. Measure beans, seeds and other kitchen things with the ruler. 4. Choose the best match for each part and write it in the table.  
-  *Parent says:* In our model, one micrometre becomes one centimetre. A cell 20 micrometres wide becomes 20 centimetres wide. What size is each part? What in our kitchen is that size?  
-  *Child mode:* One micrometre becomes one centimetre. Write the model size of each part. Find a kitchen thing of that size.
-  - Note: Real sizes: the cell is 20 micrometres wide. The nucleus is 6 micrometres wide. A mitochondrion is about 1 micrometre wide and 2 long. A lysosome is about half a micrometre wide. A vesicle is about a tenth of a micrometre wide. A ribosome is a fortieth of a micrometre wide, and a microtubule is just as thick. A common gut bacterium is 1 micrometre wide and 2 long. Good matches are a lemon, rajma beans, peppercorns, khus khus, grains of fine salt and sewing thread.
+  *Parent does:* Copy the list of real sizes into a table. Write the size in the model next to each one: 1 micrometre becomes 1 centimetre. Then measure fruit, beans and seeds in the kitchen and write down the best match for each part.  
+  *Parent says:* Let's find something for each size. What could be the nucleus?  
+  *Know this first:* A micrometre is a thousandth of a millimetre, so you can't build a cell in her real size. We make everything 10,000 times as big, and then 1 micrometre becomes 1 centimetre. That's why we chose it: the numbers stay the same, and you only change the word. These are the real sizes, measured with microscopes.
+
+The whole cell: 20 micrometres. The nucleus, where the DNA is kept: 6. A mitochondrion, who makes ATP to carry energy: 2 long and 1 wide. A lysosome, where worn-out parts are taken apart: about half a micrometre. A vesicle, a bubble that carries things: about a tenth. A ribosome, who builds proteins: about a fortieth. A bacterium from your gut: 2 long and 1 wide.  
+  *Child mode:* Write the parts in a table with their real sizes. Next to each one write its size in the model: 20 micrometres becomes 20 centimetres, 6 becomes 6, half a micrometre becomes half a centimetre, and a tenth of a micrometre becomes 1 millimetre. Then go round the kitchen with a ruler. What's 6 centimetres wide? What's 2 centimetres long? What's only 1 millimetre?
+  - Note: These fit well: a lemon or a ball of dough for the nucleus, rajma beans for the mitochondria and the bacterium, peppercorns for the lysosomes, khus khus or ragi for the vesicles, and grains of fine salt (about a quarter of a millimetre) for the ribosomes.
 - **s2 (15 min)**  
-  *Parent does:* 1. Draw round the plate on the newspaper to make a circle 20 centimetres wide. 2. Put the lemon a little off the middle as the nucleus. 3. Fold paper strips to and fro and stand them round the lemon as the ER. 4. Stack five small curved strips as the Golgi body. 5. Scatter 11 beans as mitochondria, peppercorns as lysosomes and khus khus as vesicles. 6. Lay threads from beside the lemon to the edge as microtubules. 7. Sprinkle a little salt as ribosomes.  
-  *Parent says:* Build the cell inside the circle. The lemon is the nucleus. The beans are mitochondria. The threads are the tracks. The salt grains are ribosomes.  
-  *Child mode:* Draw the circle. Put in the lemon. Add folded paper, beans, peppercorns, khus khus, threads and salt.
-  - Note: A real cell of this kind has hundreds of mitochondria and millions of ribosomes, so the model shows the sizes and not the numbers. At this scale the cell membrane would be about as thick as one sheet of paper.
+  *Parent does:* Draw a circle 20 centimetres wide. Put in the lemon as the nucleus, folded paper strips as the ER, five small strips as the Golgi body, 11 beans as mitochondria, peppercorns as lysosomes, khus khus as vesicles, threads as microtubules and a little salt as ribosomes.  
+  *Parent says:* Which part is which? Tell me what each one does.  
+  *Know this first:* Three parts aren't in your table, because they have long or folded shapes. The ER is a big folded membrane where proteins are made, and it lies around the nucleus. The Golgi body is a stack of flat bags where proteins are sorted. And microtubules are thin tubes, like tracks, along which vesicles are carried. They're as thin as a ribosome, and a thread is about right for them.  
+  *Child mode:* Draw round the plate on the newspaper, so that you have a circle 20 centimetres wide. Put the lemon in, a little off the middle. Fold strips of paper to and fro and stand them next to the lemon, that's the ER. Lay five short curved strips on top of each other for the Golgi body. Then put in 11 beans, the peppercorns and the khus khus, lay threads from the lemon to the edge, and sprinkle a little salt.
+  - Note: Only the sizes are right, not the numbers. A real cell like this has hundreds of mitochondria and millions of ribosomes. The cell membrane would be about as thick as the newspaper itself.
   - Wait: Do this on day 2
 - **s3 (10 min)**  
-  *Parent does:* 1. Lay the last bean outside the circle and label it 'bacterium'. 2. Ask the three questions below. 3. Move a khus khus seed along a thread at 1 centimetre a second, from the lemon to the edge. 4. Take a photograph of the model, or draw it.  
-  *Parent says:* This bean is a bacterium at the same scale. What do you notice about her size? Now carry a vesicle along a track at motor speed, one centimetre each second.  
-  *Child mode:* Lay one bean outside the circle. She is a bacterium. What do you notice? Move a seed along a thread slowly.
-  - Ask: The bacterium and a mitochondrion are the same bean. What might that be evidence for? (good: That mitochondria were once bacteria.; They are the same size, and they have other things in common too.)
-  - Ask: Could the whole bacterium fit inside the cell's nucleus? (good: Yes, easily. The nucleus is 6 centimetres wide and the bacterium is 2 centimetres long.)
-  - Ask: Where in the model would drifting be quick, and where slow? (good: Quick inside the bean-sized bacterium.; Slow across the whole 20 centimetre cell, so the cell uses the thread tracks.)
-  - Note: A motor protein moves about one micrometre a second, which is one centimetre a second in the model. So the seed takes about 8 seconds from the lemon to the edge.
+  *Parent does:* Lay the last bean outside the circle as the bacterium and compare her with the parts of the cell. Then move a khus khus seed along a thread at one centimetre a second and count the seconds. Take a photo of the model, or draw it.  
+  *Parent says:* What do you notice about the bacterium? And could she fit in the nucleus?  
+  *Know this first:* A motor protein is a protein who walks along a microtubule and carries a vesicle. She moves about one micrometre in a second, so in your model that's one centimetre in a second.  
+  *Child mode:* Lay the last bean outside the circle. That's a bacterium. What do you notice about her size? Is there something inside your cell that's just as big? Now take one khus khus seed and move it along a thread from the lemon to the edge, one centimetre every second. How long does it take?
+  - Ask: The bacterium and the mitochondria are the same kind of bean. What could that be a clue for? (good: Maybe mitochondria were bacteria once.; They're the same size, but that could also be chance. We'd need more clues.)
+  - Ask: Could the whole bacterium fit into the nucleus? (good: Yes, easily. The nucleus is 6 centimetres wide in the model and the bacterium only 2 long.)
+  - Ask: Where would drifting be quick, and where slow? (good: Quick in the bean, because everything in there is close.; Slow across the whole circle.)
+  - Note: From the lemon to the edge it's about 8 centimetres, so about 8 seconds.
 
 ## Challenges
 ### c1 · The Thread Line: carry a parcel along a level track (30 min)
-- **problem:** Stretch a thread 2 metres long between two chairs, level from end to end. A parcel of five groundnuts hangs from a short piece of straw on the thread. Get the parcel from one chair to the other without touching the parcel or the straw after it sets off.
-- **your turn:** Now design your own carrier. Draw or describe it, build it and test it 3 times. How long did the best trip take? Where does your carrier get its energy, and where does a motor protein get hers?
-- **constraints:** The thread stays level: both ends at the same height. The parcel may not simply slide downhill.; Nobody touches the parcel or its straw once it has started.; The parcel must arrive with all five groundnuts.; Use only things from the home.
-- **general:** Tie a second thread to the straw and pull the parcel along from the far chair.; Tape a paper sail to the straw and fan it along.; Flick the thread at one end to shake the parcel forward a little at a time.
-- **creative:** Tape a blown-up balloon to the straw and let it go. The air rushing out backward pushes the straw forward.; Make the thread a loop round both chair backs, like a clothes line on two pulleys. Fix the parcel to the loop and pull the other side.; Carry the fuel on board, as a motor protein uses ATP at every step: a wound-up rubber band and a paper propeller on the straw.
+- **problem:** Stretch a thread 2 metres long between two chairs, level from end to end. A parcel of five groundnuts hangs on it from a short piece of straw. Get it from one chair to the other. Once it has started, nobody may touch the parcel or the straw.
+- **your turn:** Now build your own carrier. Draw it first or describe it, build it and test it 3 times. How long did the best trip take? Where does your carrier get its energy from, and where does a motor protein get hers?
+- **constraints:** The thread has to be level, both ends at the same height, so that the parcel can't just slide down.; Nobody touches the parcel or its straw after the start.; All five groundnuts have to arrive.; Use only things you have at home.
+- **general:** Tie a second thread to the straw and pull the parcel over from the far chair.; Tape a paper sail to the straw and fan it along with a piece of cardboard.; Shake the thread at one end, so the parcel moves on a little each time.
+- **creative:** Tape a blown-up balloon to the straw with its opening pointing backwards, and let go. The air rushes out at the back and pushes the straw forwards.; Make the thread into a loop around both chairs, like a clothes line that goes round. Fix the parcel to it and pull the other side.; Put a paper propeller and a wound-up rubber band on the straw, so the carrier brings the energy along, like a motor protein who uses ATP on the way.
 - **s1 (6 min)**  
-  *Parent does:* 1. Cut a piece of straw 5 centimetres long and pass the thread through it. 2. Tie the thread between two chair backs 2 metres apart, at the same height, and pull it tight. 3. Wrap five groundnuts in paper and tape the parcel under the straw. 4. Give the straw one push and see how far it goes.  
-  *Parent says:* First let's see what one push does. How far does the parcel get? Why does it stop?  
-  *Child mode:* Thread the straw. Tie the thread between two chairs. Tape the parcel under the straw. Give one push.
-  - Note: One push carries the parcel perhaps 30 centimetres before friction stops it. This is the distance to beat. A push at the start is like drifting: it is not enough for a long trip.
+  *Parent does:* Push the thread through a piece of straw 5 centimetres long. Tie it to two chair backs 2 metres apart, level and tight. Wrap five groundnuts in paper and tape the parcel under the straw. Give it one push and measure how far it goes.  
+  *Parent says:* Let's see how far one push takes it.  
+  *Child mode:* Cut off a piece of straw 5 centimetres long and push the thread through it. Tie the thread to the backs of two chairs that stand 2 metres apart, at the same height, and pull it tight. Wrap the five groundnuts in paper and tape the parcel under the straw. Now give the straw one push. How far does it get, and why does it stop?
+  - Note: One push usually takes it only a part of the way, because the straw rubs on the thread. That's what your child has to beat. The thread is thin and hard to see, so let nobody run between the chairs, and take it down at the end.
 - **s2 (12 min)**  
-  *Parent does:* 1. Look at the usual ideas: a pulling thread, a sail and a fan, a flicked thread. 2. Your child chooses one and says why it should work. 3. Build it and test it 3 times. 4. Time the best trip.  
-  *Parent says:* Which idea do you want to try first? Why should it work? Where will the energy come from?  
-  *Child mode:* Pick one idea. Say why it should work. Build it. Test it 3 times.
-  - Ask: One push was not enough. What does every idea that works have? (good: Something that keeps pushing or pulling all the way.; A supply of energy during the trip, not only at the start.)
+  *Parent does:* Let your child think of a way that keeps the parcel moving, say why it should work, build it and test it 3 times. Time the best trip.  
+  *Parent says:* Your push ran out. How could the parcel get more energy on the way?  
+  *Know this first:* When you push the parcel once, you give it some energy, and the rubbing on the thread uses that up. In a cell it's even harder, because the water and everything in it stops a load at once. A motor protein gets new energy for every step, from a small molecule called ATP.  
+  *Child mode:* Think of a way to keep the parcel moving until it's at the other chair. Where could the energy come from? Say why it should work, build it, and test it 3 times. Write down how long the best trip took.
+  - Ask: What does every idea that works have? (good: Something that keeps pushing or pulling the whole way.; New energy on the way, and not only at the start.)
+  - Note: Wait with your own ideas. If nothing comes after some minutes, ask what in the room could pull, blow or shake. It helps to have a balloon, a sheet of stiff paper and a hand fan or a piece of cardboard in the house, but don't lay them out, because they give the idea away. The usual solutions are on a card at the end.
 - **s3 (12 min)**  
-  *Parent does:* 1. Look at the creative ideas, or invent a new one. 2. Your child draws the design first, or describes it out loud. 3. Build it and test it 3 times. 4. Compare it with the first idea.  
-  *Parent says:* Now try an idea where the carrier takes its own energy along. Plan it first, by drawing it or telling me. How is it like a motor protein, and how is it different?  
-  *Child mode:* Draw your own carrier, or describe it to your grown-up. Build it. Test it 3 times. Which idea was best?
-  - Note: The balloon works well if the thread is smooth and tight and the balloon is taped along the straw with its neck pointing backward. A balloon gives one long push. A motor protein takes a new sip of energy at every step, which is closer to the pulled loop.
-  - Check: Where does a motor protein get the energy for each step along a microtubule? → **From one ATP for each step**
+  *Parent does:* Let your child plan a second carrier, one that takes its own energy along. They draw it or describe it, build it and test it 3 times. Then compare the two.  
+  *Parent says:* How is yours like a motor protein, and what's different?  
+  *Child mode:* Now try a different way, where the carrier takes its energy along with it. Draw it or describe it first. Then build it and test it 3 times. Which of your two carriers was better, and why?
+  - Note: If your child uses a balloon: don't let small children near balloons or pieces of them, because they can choke on them. A motor protein doesn't really carry her ATP along. She picks up a new one from the water around her at every step, more like somebody who finds something to eat all along the road.
+  - Check: Where does a motor protein get the energy for each step? → **From one ATP for each step**
 
 ## Worksheets
-### Inside a cell: routes, recycling and tracks (core) (core, 15 questions)
-1. (mcq) Which part of a cell folds new proteins that are going to leave the cell?  
-   Options: A lysosome / The rough ER / The nucleus / A mitochondrion  
-   **Answer:** The rough ER. *Why:* A protein for export is fed into the rough ER as it is made, and it is folded there. Choosing the nucleus mixes up where the recipe is kept with where the protein is made.
+### Inside a cell: the main ideas (core) (core, 15 questions)
+1. (mcq) Where in a cell does a protein who is going to leave the cell fold up?  
+   Options: In a lysosome / In the rough ER / In the nucleus / In a mitochondrion  
+   **Answer:** In the rough ER. *Why:* Her chain goes straight into the rough ER while she's being made, and she folds in there. In the nucleus there's only the recipe.
 2. (truefalse) True or false: a bacterium has ribosomes.  
-   **Answer:** True. *Why:* True. Every living cell builds proteins on ribosomes. A bacterium's ribosomes are a little smaller than yours.
-3. (fill) A ____ is a tiny bubble of membrane that carries cargo inside a cell.  
-   **Answer:** ['vesicle']. *Why:* A vesicle pinches off from one membrane and joins another. 'Bubble' shows the right idea, but the science word is vesicle.
-4. (match) Match each cell part to its job.  
-   **Answer:** Golgi body → finishes proteins and sorts them by their labels; Lysosome → digests worn-out parts in acid; Peroxisome → destroys hydrogen peroxide; Microtubule → a track that motor proteins walk along; Smooth ER → makes fats for new membrane. *Why:* Each part does one main kind of work. A strong answer could also say why the cell needs that work done.
-5. (order) Put in order the steps by which a protein leaves a cell.  
-   **Answer:** ['A ribosome on the rough ER builds the chain', 'The chain is folded inside the rough ER', 'A vesicle carries the protein to the Golgi body', 'The Golgi body adds sugars and sorts the protein', 'A vesicle joins the cell membrane and lets the protein out']. *Why:* The protein is made, folded, carried, finished and sorted, and then sent out. Each step happens in a different place.
+   **Answer:** True. *Why:* True. Every living cell builds her proteins on ribosomes. Those of a bacterium are a little smaller than yours.
+3. (fill) A ____ is a tiny bubble of membrane that carries things inside a cell.  
+   **Answer:** ['vesicle']. *Why:* A vesicle pinches off from one membrane and joins another. 'Bubble' is the right idea, and vesicle is the science word.
+4. (match) Match each part of a cell to what it does.  
+   **Answer:** Golgi body → puts sugars on proteins and sorts them; Lysosome → takes worn-out parts to pieces in acid; Peroxisome → gets rid of hydrogen peroxide; Microtubule → a track that motor proteins walk on; Smooth ER → makes fats for new membranes (the part of the ER without ribosomes). *Why:* Each part has its own kind of work. Can you also say why the cell needs each of these things done?
+5. (order) Put these steps in order. How does a protein get out of a cell?  
+   **Answer:** ['A ribosome on the rough ER builds the chain', 'The chain folds up inside the rough ER', 'A vesicle takes the protein to the Golgi body', 'The Golgi body puts sugars on and sorts', 'A vesicle joins the cell membrane and lets the protein out']. *Why:* She has to be made and folded before she can be sent off, and the sorting comes just before the last trip.
 6. (sort) Sort each of these: found in a bacterium, in your cell or in both.  
-   **Answer:** a nucleus → Your cell; ribosomes → Both; mitochondria → Your cell; a wall that penicillin attacks → Bacterium; ATP → Both; main DNA as one loose ring → Bacterium. *Why:* Ribosomes and ATP are things every cell needs. A nucleus and mitochondria are found only in cells like yours. A loose ring of DNA and a wall that penicillin attacks belong to bacteria.
-7. (write) In the Potato Colour Test, four times the time gave only about twice the depth. Explain why.  
-   **Answer:** The colour drifts because its molecules are knocked about in all directions. They wander forward and back and do not travel straight. So each extra millimetre takes longer than the one before, and four times the time gives only about twice the depth.. *Why:* A strong answer says that drifting molecules wander, and that this makes the time grow much faster than the distance.
-8. (mcq) What happens to a new protein that has no signal label?  
-   Options: It is carried into the nucleus / It is sent out of the cell / It is taken to a lysosome / It stays in the watery inside of the cell  
-   **Answer:** It stays in the watery inside of the cell. *Why:* With no label, nothing carries the protein anywhere, so it stays where it was made. Choosing 'sent out' forgets that export needs a label for the ER.
-9. (draw) Draw a motor protein carrying a vesicle along a microtubule. Label all three.  
-   **Answer:** A long tube labelled 'microtubule'. On it, a small two-footed protein labelled 'motor protein'. Above the motor, a round bubble much bigger than the motor, labelled 'vesicle'.. *Why:* A strong drawing shows the motor touching the track with its feet and the vesicle held above. The vesicle should be much bigger than the motor.
-10. (count) A wandering token needs about 9 tosses to get 3 squares away. About how many for 6 squares?  
-   **Answer:** 36. *Why:* Twice as far takes about four times as many chance steps. 4 × 9 = 36.
-11. (truefalse) True or false: a cell builds her microtubules once and keeps them for life.  
-   **Answer:** False. *Why:* False. Most microtubules last only a few minutes. The cell takes them apart and builds new ones, so she can change shape, move and divide.
-12. (odd) Three of these are evidence that mitochondria were once bacteria. Which one is not?  
-   Options: They have their own ring of DNA / They have their own ribosomes / They form only by splitting in two / They are found in muscle cells  
-   **Answer:** 3. *Why:* Their own DNA ring, their own bacteria-like ribosomes and the way they form by splitting are all evidence. Being found in muscle cells says nothing about where they came from.
-13. (write) Why is the inside of a lysosome kept acidic?  
-   **Answer:** The digesting enzymes in a lysosome work well only in acid. The rest of the cell is not acidic. So if some enzyme leaks out, it almost stops working and does little harm to the cell.. *Why:* A strong answer gives both parts: the enzymes need acid to work, and this protects the rest of the cell.
-14. (label) Draw a large animal cell. Draw and label in it: rough ER, Golgi body, lysosome, vesicle and microtubule.  
-   **Answer:** ['Rough ER: folded bags with dots, next to the nucleus', 'Golgi body: a stack of flat curved bags', 'Lysosome: a small round bag', 'Vesicle: a tiny bubble between the Golgi body and the membrane', 'Microtubule: a long straight line from near the nucleus to the edge']. *Why:* A strong drawing puts the rough ER beside the nucleus and the Golgi body between the ER and the cell membrane, because that is the route a protein takes.
+   **Answer:** a nucleus → Your cell; ribosomes → Both; mitochondria → Your cell; a wall outside the membrane → Bacterium; ATP → Both; main DNA as one loose ring → Bacterium. *Why:* Ribosomes and ATP are needed by every cell. A nucleus and mitochondria are only in cells like yours. A loose ring of DNA and a wall that penicillin works on belong to bacteria.
+7. (write) In the Potato Colour Test you wait four times as long, and the colour gets only about twice as deep. Why?  
+   **Answer:** The molecules of colour are bumped about in all directions. They wander in and out again and don't go straight. So every millimetre takes longer than the one before, and to get twice as deep they need about four times as long.. *Why:* What matters is that the molecules wander. If you wrote that the time grows faster than the distance, that's the rule, and the wandering is the reason.
+8. (mcq) What happens to a new protein who has no signal label?  
+   Options: She's taken into the nucleus / She's sent out of the cell / She's brought to a lysosome / She stays in the water of the cell  
+   **Answer:** She stays in the water of the cell. *Why:* Nothing can take hold of her, so she stays where she was made. To leave the cell she'd need the label for the ER.
+9. (draw) Draw a motor protein who carries a vesicle along a microtubule. Write all three names on it.  
+   **Answer:** A long tube, labelled microtubule. On it a small protein with two feet, labelled motor protein. Above her a round bubble, much bigger than she is, labelled vesicle.. *Why:* Her feet have to touch the track, and the vesicle sits on top. In a real cell it's a good deal bigger than she is.
+10. (count) A button that wanders by coin toss needs about 9 tosses to get 3 squares away. About how many does it need for 6 squares?  
+   **Answer:** 36. *Why:* Twice as far takes about four times as many tosses, and 4 × 9 = 36.
+11. (truefalse) True or false: most of the microtubules in a cell stay there for years.  
+   **Answer:** False. *Why:* False. Most last only some minutes. The cell takes them apart and builds new ones from the same pieces, so she can change shape, move and divide.
+12. (odd) Three of these are clues that mitochondria were once bacteria. Which one isn't?  
+   Options: They have a ring of DNA of their own / They have ribosomes of their own / New ones come only from old ones who split / There are many of them in muscle cells  
+   **Answer:** 3. *Why:* A ring of DNA, ribosomes like those of bacteria, and splitting in two all point to bacteria. That there are mitochondria in muscle cells tells you that muscles need a lot of ATP, and nothing about where mitochondria came from.
+13. (write) Why is it good for the cell that it's sour inside a lysosome, and not sour outside?  
+   **Answer:** The enzymes in a lysosome work well only in acid. So inside they can take things apart. If a few leak out, they almost stop working, because it isn't sour there, and the cell isn't harmed.. *Why:* There are two halves to it: inside, the acid lets the enzymes work, and outside, without acid, they hardly do anything.
+14. (label) Draw a big cell of yours with a nucleus. Put in the rough ER, the Golgi body, a lysosome, a vesicle and a microtubule, and write the names.  
+   **Answer:** ['Rough ER: folded bags with dots, next to the nucleus', 'Golgi body: a stack of flat, curved bags', 'Lysosome: a small round bag', 'Vesicle: a tiny bubble between the Golgi body and the cell membrane', 'Microtubule: a long line from near the nucleus to the edge']. *Why:* If the rough ER is next to the nucleus and the Golgi body is between it and the cell membrane, your drawing shows the way a protein goes.
 15. (mcq) Why can a bacterium live without motor proteins and tracks?  
-   Options: She does not make any proteins / She is so small that drifting reaches everywhere quickly / Her nucleus does the carrying / Nothing inside her needs to move  
-   **Answer:** She is so small that drifting reaches everywhere quickly. *Why:* A bacterium is about 2 micrometres long, and molecules drift that far in a fraction of a second. Choosing 'her nucleus' forgets that a bacterium has no nucleus.
-### Inside a cell: labels, fibres and evidence (stretch) (stretch, 15 questions)
-1. (mcq) A cell makes antibodies all day and sends them out. Which part will she have a great deal of?  
+   Options: She doesn't make any proteins / She's so small that things drift everywhere quickly / Her nucleus does the carrying / Nothing inside her has to move  
+   **Answer:** She's so small that things drift everywhere quickly. *Why:* She's only about 2 micrometres long, and a small protein drifts that far in about a tenth of a second. She has no nucleus, and in every cell things have to move.
+### Inside a cell: labels, fibres and clues (stretch) (stretch, 15 questions)
+1. (mcq) One kind of cell makes antibodies all day and sends them out. What will she have a lot of?  
    Options: Rough ER / Lysosomes / A cell wall / Chloroplasts  
-   **Answer:** Rough ER. *Why:* Antibodies are proteins for export, so they are made and folded on the rough ER. A cell that exports a lot needs a lot of rough ER.
-2. (write) In the Fizzing Potato test, grated raw potato foamed much more than a whole raw cube. Explain why.  
-   **Answer:** Grating breaks open many more potato cells. More of the enzyme catalase can then reach the hydrogen peroxide. So more oxygen is made each second, and there is more foam.. *Why:* A strong answer names the enzyme or says 'something in the cells', and says that grating lets more of it meet the hydrogen peroxide.
+   **Answer:** Rough ER. *Why:* Antibodies are proteins who leave the cell, so they're made on the rough ER and fold up inside it. A cell who sends out a lot needs a lot of it.
+2. (write) In the Fizzing Potato, the grated potato foamed much more than the whole cube. Why?  
+   **Answer:** Grating breaks open many more cells. So much more of the enzyme catalase touches the hydrogen peroxide, more oxygen is made every second, and there's more foam.. *Why:* You don't have to remember the name catalase. What matters is that there's something in the cells that does it, and that grating lets more of it out.
 3. (perspective) Three people talk about whether a bacterium is a 'simple' cell.  
-   **Answer:** A strong answer uses facts from the unit: no nucleus and no vesicles on tracks, but ribosomes, fibres, fast copying and chemistry that our cells cannot do. It chooses one view and gives a fair point from another.. *Why:* Each view is right about something. A bacterium has fewer parts. She also does things our cells cannot. And her size explains why she lives well without a transport system.
-4. (fill) By diffusion, to drift twice as far takes about ____ times as long.  
-   **Answer:** ['four', '4']. *Why:* A drifting molecule wanders forward and back, so the time grows much faster than the distance. Twice as far takes about four times as long.
-5. (count) Colour drifts 3 millimetres into a potato in 2 hours. About how many hours does it need to drift 6 millimetres?  
-   **Answer:** 8. *Why:* 6 millimetres is twice as far as 3 millimetres. Twice as far takes about four times as long. 4 × 2 = 8 hours.
-6. (match) Match each label on a protein to the place the cell sends it.  
-   **Answer:** No label → stays in the watery inside of the cell; Nucleus label → carried in through a pore of the nucleus; Mitochondrion label → carried into a mitochondrion; ER label alone → through the ER and Golgi body and out of the cell; ER label and lysosome tag → through the ER and Golgi body into a lysosome. *Why:* The cell's machines read only the label. A strong answer could add that nothing else in the cell knows where the protein belongs.
+   **Answer:** For example: I agree most with the second one, because a bacterium can copy herself in 20 minutes, and some live on things no animal can use. But the first one is right that she has fewer parts than my cells.. *Why:* Each of them has something right. She does have fewer parts, she can do things our cells can't, and her size explains why she needs no transport.
+4. (fill) When something drifts, twice as far takes about ____ times as long.  
+   **Answer:** ['four', '4']. *Why:* It wanders to and fro, so the time grows much faster than the distance: 2 × 2 = 4.
+5. (count) Colour drifts 3 millimetres deep into a potato in 2 hours. About how many hours does it need to get 6 millimetres deep?  
+   **Answer:** 8. *Why:* 6 millimetres is twice as deep, and that takes about four times as long. 4 × 2 = 8 hours.
+6. (match) Match each label to the place where the protein ends up.  
+   **Answer:** No label → stays in the water of the cell; Nucleus label → goes into the nucleus through a small opening; Mitochondrion label → goes into a mitochondrion; ER label alone → through the ER and the Golgi body and out of the cell; ER label and lysosome label → through the ER and the Golgi body into a lysosome. *Why:* Only the label counts. Nobody in the cell knows where the protein belongs.
 7. (truefalse) True or false: penicillin harms your cells as much as it harms bacteria.  
-   **Answer:** False. *Why:* False. Penicillin stops bacteria building their cell wall. Your cells have no cell wall, so there is nothing in them for penicillin to stop.
-8. (write) A cell makes her lysosome enzymes without the lysosome tag. Where do the enzymes go? What happens inside her lysosomes?  
-   **Answer:** With only the ER label left, the enzymes follow the route out of the cell. The lysosomes are left without their enzymes. So worn-out parts and large molecules pile up in them and are not broken down.. *Why:* A strong answer follows the label rule: no lysosome tag means out of the cell. It then says what the lysosomes can no longer do.
-9. (sort) Sort each of these under the right fibre of the cytoskeleton.  
-   **Answer:** pushes the front edge of a crawling cell forward → Actin filament; a hollow tube that kinesin walks along → Microtubule; a keratin rope that stops a skin cell tearing → Intermediate filament; pulled on by myosin in a muscle → Actin filament; pulls the chromosomes apart when a cell divides → Microtubule; what hair and nails are made of → Intermediate filament. *Why:* Actin filaments push and pull the membrane and work with myosin. Microtubules are tracks and pull chromosomes apart. Intermediate filaments are lasting ropes, such as keratin.
-10. (mcq) A nerve cell is one metre long. Why does she not rely on drifting to send vesicles to her far end?  
-   Options: Vesicles are too heavy to float / Drifting uses too much ATP / Drifting only goes towards the nucleus / Drifting that far would take hundreds of years  
-   **Answer:** Drifting that far would take hundreds of years. *Why:* The time for drifting grows much faster than the distance. Over a metre it would take hundreds of years. Choosing 'uses too much ATP' has it the wrong way round: drifting costs no ATP, and motors do.
-11. (draw) Draw a mitochondrion and a bacterium side by side. Mark three things they share.  
-   **Answer:** Two bean shapes of the same size. In each: a ring of DNA and small dots for ribosomes. Other right answers: both make ATP on a membrane, and both multiply by splitting in two.. *Why:* A strong drawing makes them the same size and puts the same kind of DNA ring and ribosomes in both. The mitochondrion should have two membranes, with the inner one folded.
-12. (order) Put in order the steps by which a cell recycles a worn-out mitochondrion.  
-   **Answer:** ['A mitochondrion wears out', 'A membrane wraps round her', 'The wrapped parcel joins a lysosome', 'Enzymes cut her large molecules into small ones', 'The small molecules are used to build new parts']. *Why:* This is autophagy. The old part is wrapped, delivered, taken apart and used again.
-13. (mcq) A few antibiotics that jam bacterial ribosomes also disturb mitochondria. What does this suggest?  
-   Options: Antibiotics jam every ribosome there is / Mitochondria have a cell wall / Mitochondria make antibiotics / Mitochondria have ribosomes like those of bacteria  
-   **Answer:** Mitochondria have ribosomes like those of bacteria. *Why:* These antibiotics fit the bacterial kind of ribosome. Mitochondria have their own ribosomes of that kind, which is evidence of where mitochondria came from. The main ribosomes of your cells are not jammed.
-14. (write) In the Coin Walk, wandering took about six times as many tosses as walking straight. What does this say about large cells?  
-   **Answer:** Wandering is like drifting, and stepping forward is like a motor protein on a track. Over a long distance, drifting takes far longer than walking straight. So a large cell uses motor proteins and tracks to carry large cargo, even though they cost ATP.. *Why:* A strong answer links wandering to drifting and stepping to a motor protein, and says that the gap grows with distance.
-15. (odd) Three of these are in both a bacterium and your cell. Which one is only in your cell?  
+   **Answer:** False. *Why:* False. Penicillin stops bacteria from building their wall, and your cells have no wall. (Some people are allergic to penicillin, and then it can make them very ill. That's why a doctor asks about it.)
+8. (write) A cell makes the enzymes for her lysosomes, but without the lysosome label. Where do they go? And what happens in her lysosomes?  
+   **Answer:** They still have the ER label, so they go through the ER and the Golgi body and out of the cell. Then the lysosomes have no enzymes. Worn-out parts pile up in them, because nothing takes them apart.. *Why:* Follow the label first: with only the ER label left, the way leads out. Then think what a lysosome can do without her enzymes.
+9. (sort) Which fibre of the cytoskeleton is it?  
+   **Answer:** pushes the front of a crawling cell forward → Actin filament; a hollow tube that kinesin walks on → Microtubule; a keratin rope that keeps a skin cell from tearing → Intermediate filament; myosin pulls on it in a muscle → Actin filament; pulls the two copies of the DNA apart when a cell divides → Microtubule; what hair and nails are made of → Intermediate filament. *Why:* Actin filaments push and pull the membrane, and myosin pulls on them in a muscle. Microtubules are tracks, and they pull the two copies of the DNA apart. Intermediate filaments, like keratin, are ropes that last long.
+10. (mcq) A nerve cell is one metre long. Why can't she wait for vesicles to drift to her far end?  
+   Options: Vesicles are too heavy to move at all / Drifting uses up too much ATP / Things can only drift towards the nucleus / It would take hundreds of years or more  
+   **Answer:** It would take hundreds of years or more. *Why:* The time grows much faster than the distance, and a metre is a very long way in a cell. Drifting costs no ATP at all. It's the motor proteins who need it.
+11. (draw) Draw a mitochondrion and a bacterium next to each other. Mark three things that both have.  
+   **Answer:** Two bean shapes of the same size, each with a ring of DNA and dots for ribosomes. You can also write that both make ATP on a membrane and that both split in two.. *Why:* They should be the same size, with the same kind of ring and ribosomes. A mitochondrion has two membranes, and the inner one is folded.
+12. (order) A mitochondrion is worn out. Put the steps in order.  
+   **Answer:** ['A mitochondrion is worn out', 'A membrane closes around her', 'This parcel joins a lysosome', 'Enzymes cut her big molecules into small ones', 'The cell builds new parts from the small molecules']. *Why:* She has to be wrapped up before she can get into a lysosome, and only in there are the enzymes. This is called autophagy.
+13. (mcq) Some antibiotics that get stuck in the ribosomes of bacteria also disturb mitochondria a little. What does that tell you?  
+   Options: Antibiotics get stuck in every ribosome there is / Mitochondria have a wall / Mitochondria make antibiotics / Mitochondria have ribosomes like those of bacteria  
+   **Answer:** Mitochondria have ribosomes like those of bacteria. *Why:* The medicine fits only the bacterial kind of ribosome. If it also gets stuck in a mitochondrion, hers must be of that kind too, and that's a clue to where she came from.
+14. (write) In the Coin Walk, wandering to a 6 took about 36 tosses, and walking straight took 6 steps. What does that have to do with big cells?  
+   **Answer:** Wandering is like drifting, and walking straight is like a motor protein on a track. On a long way, drifting takes far longer. So a big cell uses motor proteins for big loads, although each step costs her ATP.. *Why:* The longer the way, the bigger the difference. For 3 squares it was about 9 against 3, and for 6 squares 36 against 6.
+15. (odd) Three of these are in a bacterium and in your cell. Which one is only in your cell?  
    Options: Ribosomes / DNA / A Golgi body / A cell membrane  
-   **Answer:** 2. *Why:* Ribosomes, DNA and a cell membrane are in every living cell. A Golgi body is found only in cells with a nucleus, like yours.
-### Inside a cell: reasoning from evidence (challenge) (challenge, 15 questions)
-1. (write) A bacterium found in 2022 is one centimetre long and keeps her DNA in bags. Use your potato result to suggest why.  
-   **Answer:** By drifting, twice as far takes about four times as long. A cell one centimetre long is thousands of times longer than an ordinary bacterium, so drifting from one end to the other would take far too long. Keeping DNA and the things that work with it close together in many small bags makes every distance short again.. *Why:* A strong answer uses the rule from the potato test and then says how compartments keep distances short. Nobody is yet sure of the full reason, so 'suggest' is the right word.
+   **Answer:** 2. *Why:* Every living cell has ribosomes, DNA and a cell membrane. Only cells with a nucleus have a Golgi body.
+### Inside a cell: how do we know? (challenge) (challenge, 15 questions)
+1. (write) A bacterium found in 2022 is one centimetre long, and she keeps her DNA in many small bags. Why might that help her? Think of your potato.  
+   **Answer:** Twice as far takes about four times as long, so drifting from one end of her to the other would take far too long. If the DNA and the ribosomes are together in many small bags, everything is close again and nothing has to drift far.. *Why:* Nobody is quite sure of the whole reason yet, so 'might' is the right word. What you can use is the rule from the potato.
 2. (perspective) Three people talk about what a mitochondrion is.  
-   **Answer:** A strong answer uses evidence from both sides: her own DNA, ribosomes and splitting, and also the genes she has passed to the nucleus and the fact that she cannot live alone. It chooses one view and gives a fair point from another.. *Why:* Scientists agree on the facts and differ on the word. The question of when two beings count as one has no agreed answer.
-3. (mcq) A scientist cuts the signal stretch off a protein that normally leaves the cell. Where does the protein end up?  
-   Options: Outside the cell, as before / In the watery inside of the cell / In the Golgi body / In a lysosome  
-   **Answer:** In the watery inside of the cell. *Why:* Without its signal stretch the protein is never brought to the ER, so it stays where it was made. This experiment is part of the evidence that the address is in the protein itself.
-4. (count) A motor protein takes 100 steps a second, each 8 millionths of a millimetre. How many millionths in one second?  
-   **Answer:** 800. *Why:* 100 steps × 8 = 800 millionths of a millimetre each second. That is a little less than one micrometre a second.
-5. (write) Many scientists doubted the Golgi body, seen only with silver stain. What evidence settled it, and why was it stronger?  
-   **Answer:** The electron microscope showed the same stack of flat bags in cells that had not been stained with silver. This was stronger because it was a second, different way of looking. If the stain had made the shape, a method without the stain would not have shown it.. *Why:* A strong answer says that a result seen by two different methods is unlikely to be made by either method.
-6. (sort) Sort each statement: shown by strong evidence, or still argued about.  
-   **Answer:** Mitochondria came from free-living bacteria → Shown by strong evidence; A protein carries its own address label → Shown by strong evidence; The host cell was already large when mitochondria arrived → Still argued about; The bags of the Golgi body themselves move through the stack → Still argued about; Microtubules grow and shrink within minutes → Shown by strong evidence; A mitochondrion should be called a living being of her own → Still argued about. *Why:* The first group rests on many experiments that agree. In the second group, scientists accept the same facts but explain them differently, or the evidence is not yet enough.
-7. (mcq) A new medicine stops bacteria building their cell wall. Why should it leave your cells unharmed?  
-   Options: Your cells are too big for it / Your nucleus protects the cell / Your cell walls are thicker / Your cells have no cell wall  
-   **Answer:** Your cells have no cell wall. *Why:* A medicine that blocks wall-building has nothing to block in a cell with no wall. Choosing 'thicker walls' assumes that animal cells have walls. They have only a membrane.
-8. (draw) Two vesicles reach the cell membrane. Only one has surface proteins that match the membrane. Draw what happens to each.  
-   **Answer:** One vesicle joined to the membrane and open to the outside, with its matching proteins fitted to the membrane's proteins. The other vesicle still closed and still inside the cell.. *Why:* A strong drawing shows that only the vesicle with matching proteins joins. The other does not join, because joining needs the two sets of proteins to fit.
-9. (truefalse) True or false: with the right genes in her nucleus, a cell can build a new mitochondrion from nothing.  
-   **Answer:** False. *Why:* False. A new mitochondrion comes only from an older one that grows and splits. The nucleus holds most of the genes, but a mitochondrion must already be there to grow.
-10. (write) One mitochondrion has a folded inner membrane and another, the same size, a smooth one. Which makes more ATP, and why?  
-   **Answer:** The one with the folded inner membrane. The machines that make ATP sit in the inner membrane. Folding fits much more membrane into the same space, so there is room for more machines.. *Why:* A strong answer says where ATP is made and that folding gives more of that surface. The newspaper in the tumbler showed the same idea.
-11. (fill) A boiled enzyme stops working because heat changes its ____.  
-   **Answer:** ['shape']. *Why:* An enzyme works by fitting the molecule it changes. Heat changes the enzyme's shape, so the fit is lost.
-12. (order) Put these in order of size, smallest first.  
-   **Answer:** ['A ribosome', 'A vesicle', 'A lysosome', 'A mitochondrion', 'A nucleus', 'A whole skin cell']. *Why:* In the true-scale model these were a grain of salt, a khus khus seed, a peppercorn, a rajma bean, a lemon and a circle 20 centimetres wide.
-13. (mcq) In the Thread Line, one push did not carry the parcel 2 metres. What does a cell do about the same problem?  
-   Options: She pushes cargo once, from the nucleus / Her motors use ATP at every step of the way / She waits for cargo to drift / She makes her cargo lighter  
-   **Answer:** Her motors use ATP at every step of the way. *Why:* A push at the start runs out. A motor protein takes in new energy at each step, so the cargo keeps going for the whole distance.
-14. (write) Laboratory amoebas came to need bacteria that had infected them. What does this show about mitochondria, and what not?  
-   **Answer:** It shows that a guest living inside a cell can become a needed partner over many generations. So the first step towards a mitochondrion is possible. It does not show that mitochondria began this way two billion years ago. That evidence comes from their DNA and ribosomes.. *Why:* A strong answer separates 'this can happen' from 'this is what happened'. An experiment today can show only the first.
-15. (match) Match each thing you saw to its explanation.  
-   **Answer:** Boiled potato does not fizz → heat changed the shape of an enzyme; Colour goes only twice as deep in four times the time → drifting molecules wander forward and back; A wet pencil passes through a soap film → a liquid sheet closes round a gap; A whole newspaper fits in a tumbler → folding fits a large area into a small space; One bean stands for a bacterium and a mitochondrion → the two are the same size. *Why:* Each result in this lesson has a reason at the level of molecules. A strong answer could explain any pair in a full sentence.
+   **Answer:** For example: I think she's a part of the cell, because most of her genes are in the nucleus and she can't live alone. But Dr Bhavani is right that she has her own DNA and comes only from another mitochondrion.. *Why:* All three know the same facts. They only draw the line in different places, and there's no agreed answer about when two beings are one.
+3. (mcq) Somebody cuts the signal label off a protein who normally leaves the cell. Where is she now?  
+   Options: Outside the cell, as before / In the water of the cell / In the Golgi body / In a lysosome  
+   **Answer:** In the water of the cell. *Why:* Without the label nothing brings her to the ER, so she stays where she was made. That's how people found out that the address is in the protein.
+4. (count) A motor protein takes 100 steps in a second, and each step is 8 nanometres long. How many nanometres does she go in one second?  
+   **Answer:** 800. *Why:* 100 × 8 = 800 nanometres. 1,000 nanometres are one micrometre, so she goes a little less than one micrometre in a second.
+5. (write) For a long time the Golgi body could be seen only after staining the cell with silver, so some scientists said the stain had made it. Later it was seen in an electron microscope, without silver. Why did that settle it?  
+   **Answer:** If the silver had made the shape, it couldn't be there without silver. But the electron microscope showed the same stack of bags without it. So it must be a real part of the cell.. *Why:* When two quite different ways of looking show the same thing, it's unlikely that both are making the same mistake.
+6. (sort) Which of these has been shown, and which is still argued about?  
+   **Answer:** Mitochondria come from bacteria who once lived on their own → Shown by strong evidence; A protein carries her own label → Shown by strong evidence; The host cell was already big when the mitochondria came → Still argued about; The bags of the Golgi body themselves move through the stack → Still argued about; Microtubules grow and fall apart within minutes → Shown by strong evidence; A mitochondrion should be called a living being of her own → Still argued about. *Why:* The first kind has been tested many times and always came out the same. In the second kind, people know the same facts and explain them differently.
+7. (mcq) Somebody invents a medicine that stops bacteria from building their wall. Why should it leave your cells alone?  
+   Options: Your cells are too big for it / Your nucleus protects the cell / The walls of your cells are thicker / Your cells have no wall  
+   **Answer:** Your cells have no wall. *Why:* Where there's no wall, there's nothing to stop. Your cells have only a membrane around them. Plant cells do have a wall, but it's made of something else.
+8. (draw) Two vesicles come to the cell membrane. Each has proteins sticking out on the outside, but only on one of them do these fit the proteins of the membrane. Draw what happens to each.  
+   **Answer:** The vesicle whose proteins fit has joined the membrane and is open to the outside. The other one is still closed and still inside the cell.. *Why:* A vesicle joins only where the proteins of both sides fit together and wind round each other.
+9. (truefalse) True or false: if a cell has all the right genes in her nucleus, she can build a new mitochondrion from nothing.  
+   **Answer:** False. *Why:* False. A new one comes only from an old one who grows and splits. The nucleus has most of the recipes, but there must already be a mitochondrion to start from.
+10. (write) Two mitochondria are the same size. In one the inner membrane is folded, and in the other it's smooth. Who can make more ATP, and why?  
+   **Answer:** The one with the folds. The machines that make ATP sit in the inner membrane. With folds there's much more membrane in the same space, and so there's room for more machines.. *Why:* Remember the newspaper in the tumbler: folding let you put about twenty times more paper in.
+11. (fill) Boiling stops an enzyme from working, because the heat changes her ____.  
+   **Answer:** ['shape']. *Why:* The molecule she works on has to fit on to her. When the heat has changed her shape, it doesn't fit any more.
+12. (order) Put these in order of size, the smallest first.  
+   **Answer:** ['A ribosome', 'A vesicle', 'A lysosome', 'A mitochondrion', 'A nucleus', 'A whole skin cell']. *Why:* In the model on the newspaper these were a grain of salt, a khus khus seed, a peppercorn, a rajma bean, a lemon, and the circle of 20 centimetres.
+13. (mcq) In the Thread Line one push didn't carry the parcel 2 metres. What does a cell do so that her loads don't stop on the way?  
+   Options: She gives every load one big push / Her motor proteins use ATP at every step / She waits until the load drifts there / She makes the load lighter  
+   **Answer:** Her motor proteins use ATP at every step. *Why:* The energy of one push is soon used up. A motor protein gets new energy for every step, so she can go on and on.
+14. (write) Some laboratory amoebas were infected by bacteria, and years later they couldn't live without them. What does that tell us about mitochondria? What doesn't it tell us?  
+   **Answer:** It shows that a bacterium living in another cell can become a partner she needs. So it's possible. It doesn't show that mitochondria really began like that two billion years ago. For that we have other clues, like their DNA.. *Why:* 'It can happen' and 'it did happen' are two different things, and an experiment today can show only the first one.
+15. (match) Match what you saw with the reason for it.  
+   **Answer:** Boiled potato doesn't foam → the heat changed the shape of an enzyme; Four times the time, only twice as deep → molecules wander to and fro; A wet pencil goes through a soap film → a liquid sheet closes around things; A whole newspaper fits in a tumbler → folds fit a lot of surface into a small space; One bean can stand for a bacterium and for a mitochondrion → the two are the same size. *Why:* Pick one of the pairs and try to say it in a whole sentence, with 'because' in the middle.
 
 ## Videos
-- **Kinesin protein walking on microtubule** (em2134x, 1 min) id `y-uuk4Pr2i8`: To see a model of a motor protein stepping along a microtubule with a vesicle on its back. It is a computer animation built from real measurements, not a film of a real cell. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it.
-- **Crawling Neutrophil Chasing a Bacterium** (Andres Trevino, 1 min) id `I_xh-bkiv_c`: To watch a real white blood cell change shape and crawl after a bacterium among red blood cells. Her cytoskeleton is being rebuilt as she moves. You also see how small the bacterium is beside her. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it. The film is believed to be the one made by David Rogers at Vanderbilt University in the 1950s.
-- **Prokaryotic vs. Eukaryotic Cells (Updated)** (Amoeba Sisters, 5 min) id `Pxujitlv8wc`: A clear cartoon comparison of bacterial cells with cells like ours: what both have and what differs. It is made for older students, so watch it together and pause to talk. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it.
+- **Kinesin protein walking on microtubule** (em2134x, 1 min) id `y-uuk4Pr2i8`: A film of a motor protein stepping along a microtubule with a vesicle. It was made on a computer from what people have measured, so it isn't a film of a real cell. In a real one she's also bumped about much more. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it.
+- **Crawling Neutrophil Chasing a Bacterium** (Andres Trevino, 1 min) id `I_xh-bkiv_c`: A real white blood cell crawls after a bacterium, between red blood cells. Her skeleton is taken apart and built again while she moves. Look how small the bacterium is next to her. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it. The film is believed to be the one made by David Rogers at Vanderbilt University in the 1950s.
+- **Prokaryotic vs. Eukaryotic Cells (Updated)** (Amoeba Sisters, 5 min) id `Pxujitlv8wc`: A cartoon that compares bacteria with cells like ours. It's made for older students, so watch it together and stop when you want to talk about something. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it.
 
 ## Quiz
-1. (mcq) Colour drifts 1 millimetre into a potato in 10 minutes. About how long does it need to drift 2 millimetres?  
+1. (mcq) Colour drifts 1 millimetre into a potato in 10 minutes. About how long does it need to get 2 millimetres deep?  
    Options: 20 minutes / 40 minutes / 10 minutes / 100 minutes  
-   **Answer:** 40 minutes. *Why:* Twice as far takes about four times as long, and 4 × 10 = 40 minutes. Choosing 20 minutes means thinking that drifting has a steady speed.
-2. (mcq) Where in a cell are sugars added to proteins, and proteins sorted into different vesicles?  
-   Options: In the nucleus / In a mitochondrion / In the Golgi body / On the cytoskeleton  
-   **Answer:** In the Golgi body. *Why:* The Golgi body finishes proteins from the ER and sorts them by their labels. The cytoskeleton carries the vesicles afterwards, but it does not sort them.
-3. (mcq) Which of these proteins must pass through the rough ER and the Golgi body?  
-   Options: Insulin, which leaves the cell / Haemoglobin, which stays in a red blood cell / Actin, which builds fibres in the cell / Tubulin, which builds microtubules  
-   **Answer:** Insulin, which leaves the cell. *Why:* Insulin does its work outside the cell that makes it, so it takes the export route. The other three stay in the watery inside of the cell.
+   **Answer:** 40 minutes. *Why:* Twice as far takes about four times as long, and 4 × 10 is 40. It would be 20 minutes if the colour moved steadily, like somebody walking, but the molecules wander.
+2. (mcq) Where do proteins get small sugars put on, and where are they sorted into different vesicles?  
+   Options: In the nucleus / In a mitochondrion / In the Golgi body / On the microtubules  
+   **Answer:** In the Golgi body. *Why:* That's the work of the Golgi body, the stack of flat bags. The microtubules are the tracks on which the vesicles are carried afterwards.
+3. (mcq) Which of these proteins goes through the rough ER and the Golgi body?  
+   Options: Insulin, who works outside the cell / Haemoglobin, who stays in a red blood cell / Actin, who makes fibres in the cell / Tubulin, who makes microtubules  
+   **Answer:** Insulin, who works outside the cell. *Why:* Insulin has to leave the cell that makes her, so she needs the way out. The other three stay in the water of the cell.
 4. (mcq) How does a new protein get to the right place in a cell?  
-   Options: It carries a label that is part of itself / The nucleus sends directions after it / The Golgi body keeps a list of all proteins / It drifts until it finds its place  
-   **Answer:** It carries a label that is part of itself. *Why:* The address is a short stretch of the protein's own chain, or a tag added to it. Choosing 'the nucleus' or 'a list' imagines a manager, and a cell has none.
-5. (mcq) A little enzyme leaks out of a lysosome. Why does it do little harm to the cell?  
-   Options: It works well only in acid, and the rest of the cell is not acid / It is too big to move / It freezes outside the lysosome / The rest of the cell has no proteins to cut  
-   **Answer:** It works well only in acid, and the rest of the cell is not acid. *Why:* Lysosome enzymes need acid. The cell pumps acid into the lysosome, and the rest of the cell is not acid, so a leaked enzyme almost stops working.
-6. (truefalse) True or false: peroxisomes turn hydrogen peroxide into water and oxygen.  
-   **Answer:** True. *Why:* True. The enzyme catalase in peroxisomes does this. The oxygen is the fizz you see when raw potato meets hydrogen peroxide.
-7. (mcq) Which fibre is the main track for carrying vesicles a long way across a cell?  
-   Options: A microtubule / A keratin rope / A strand of DNA / The cell wall  
-   **Answer:** A microtubule. *Why:* Kinesin and dynein walk along microtubules. Keratin ropes give strength, and no motor walks on them.
-8. (mcq) Why does a cell keep taking her microtubules apart and building new ones?  
-   Options: Because they are badly made / To warm herself up / So she can quickly change shape, move or divide / Because tubulin is harmful if it is left  
-   **Answer:** So she can quickly change shape, move or divide. *Why:* A skeleton that is rebuilt every few minutes can be rebuilt in a new arrangement. That lets a cell crawl, change shape and divide.
-9. (mcq) Which of these does a bacterium not have?  
+   Options: A label in her own chain decides it / The nucleus sends somebody to show her the way / The Golgi body has a list of all proteins / She tries one place after another  
+   **Answer:** A label in her own chain decides it. *Why:* The label is a short piece of her own chain, or a small mark put on later. There's no list in a cell, and nobody in charge of it.
+5. (mcq) A few enzymes leak out of a lysosome. Why don't they do much harm?  
+   Options: They need acid to work, and it isn't sour out there / They're too big to move / They freeze outside the lysosome / There are no proteins out there to cut  
+   **Answer:** They need acid to work, and it isn't sour out there. *Why:* These enzymes work well only in acid. The cell pumps acid into the lysosome, and the rest of her isn't sour, so an enzyme out there almost stops.
+6. (truefalse) True or false: in a peroxisome, hydrogen peroxide is turned into water and oxygen.  
+   **Answer:** True. *Why:* True. The enzyme catalase does it, so the harmful hydrogen peroxide is gone almost as soon as it's made.
+7. (mcq) On which fibres are vesicles carried a long way through a cell?  
+   Options: On microtubules / On ropes of keratin / On strands of DNA / On the cell wall  
+   **Answer:** On microtubules. *Why:* Motor proteins like kinesin walk on microtubules. Keratin ropes keep a cell from tearing, and your cells have no wall.
+8. (mcq) Most microtubules last only some minutes. What does a cell get out of taking them apart and building new ones?  
+   Options: Nothing, they're just badly made / It keeps her warm / She can quickly change shape, move or divide / She gets rid of the tubulin  
+   **Answer:** She can quickly change shape, move or divide. *Why:* New tubes can stand in new places, wherever she needs them now. And the tubulin isn't thrown away, it's used again.
+9. (mcq) Which of these will you not find in a bacterium?  
    Options: Ribosomes / DNA / Mitochondria / A cell membrane  
-   **Answer:** Mitochondria. *Why:* A bacterium is about the size of one mitochondrion. She makes ATP on her own cell membrane. She has the other three, as every living cell does.
-10. (mcq) A growing cell needs more mitochondria. Where do the new ones come from?  
-   Options: The nucleus builds them / The Golgi body packs them / They come in with food / Old mitochondria grow and split in two  
-   **Answer:** Old mitochondria grow and split in two. *Why:* New mitochondria come only from older ones, as new bacteria come only from older bacteria. This is one piece of evidence for where mitochondria came from.
-11. (mcq) Which of these do scientists still argue about?  
-   Options: Whether the first host cell was already large / Whether mitochondria have their own DNA / Whether bacteria have ribosomes / Whether proteins carry address labels  
-   **Answer:** Whether the first host cell was already large. *Why:* Nobody knows whether the host cell became large before or after mitochondria came to live in her. The other three have been shown many times.
+   **Answer:** Mitochondria. *Why:* A bacterium is about as big as one mitochondrion herself, and she makes ATP on her own cell membrane. The other three are in every living cell.
+10. (mcq) A cell grows and needs more mitochondria. Where do the new ones come from?  
+   Options: The nucleus builds them / The Golgi body packs them / They come in with the food / Old ones grow and split in two  
+   **Answer:** Old ones grow and split in two. *Why:* New ones come only from old ones, in the same way as new bacteria come only from bacteria. That's one of the clues to where they came from.
+11. (mcq) Which of these are scientists still arguing about?  
+   Options: Whether the cell the first mitochondrion moved into was already big / Whether mitochondria have DNA of their own / Whether bacteria have ribosomes / Whether proteins carry labels  
+   **Answer:** Whether the cell the first mitochondrion moved into was already big. *Why:* Nobody knows if that cell was big before, or became big after. The other three have been tested again and again.
 
 ## Applications
-- Antibiotics work on the differences between bacterial cells and ours. Penicillin stops bacteria building their wall. Others jam bacterial ribosomes and leave ours working.
-- Insulin for people with diabetes is made by yeast or bacteria that have been given the human insulin gene. Companies in Bengaluru and Hyderabad make medicines and vaccines this way.
-- Vincristine, a cancer medicine, comes from the nithyakalyani plant, the pink periwinkle that grows by many Indian roadsides. It stops cells building microtubules, so cells that divide fast can no longer divide.
-- A few illnesses caused by a missing lysosome enzyme can be treated by giving the enzyme. The medicine carries the lysosome tag, so cells take it in and send it to their lysosomes.
-- Some vaccines are packed in tiny bubbles of fat, much like vesicles. The bubble joins the cell's own membranes and lets the cargo into the cell.
-- Doctors clean some wounds with hydrogen peroxide. It foams because catalase from your cells turns it into water and oxygen.
-- In some nerve illnesses the feet are harmed first. One reason is that the longest nerve cells have the furthest to carry their cargo.
+- Antibiotics are medicines that work on something bacteria have and your cells don't have, like their wall or their kind of ribosome.
+- Most insulin for people with diabetes is made by bacteria or yeast who were given the human recipe. Companies in Bengaluru make it too.
+- Vincristine, a medicine against cancer, comes from nithyakalyani, the pink flower that grows along many of our roads. It stops cells from building microtubules, and then they can't divide.
+- Some children are born without one of the lysosome enzymes. For a few of these illnesses doctors can give them the enzyme, with the right label on it, and their cells bring it to the lysosomes.
+- Some vaccines are packed in tiny bubbles of fat, much like vesicles. The bubble joins a membrane of the cell, and the vaccine is inside.
+- People used to clean every cut with hydrogen peroxide, and it foams because of the catalase in your cells. Today doctors mostly use clean water, because hydrogen peroxide also harms the cells that are healing the cut.
+- In some illnesses of the nerves the feet are harmed first. One reason is that the longest nerve cells have the longest way to carry their loads.
 
 ## Spotted around us
-- A vessel of idli batter rising overnight. Bacteria and yeast work in it side by side: cells without a nucleus and cells with one.
-- Milk set into curd by morning. A spoon of bacteria has become billions, because one of these bacteria can copy herself in about an hour.
-- The pink and white nithyakalyani flowers by a roadside, the plant that gave a medicine which stops microtubules.
-- The swellings on the roots of a groundnut plant pulled from a field. Bacteria live inside the plant's cells there.
-- A frog who looks darker on dark mud than on a pale stone. Her skin cells have moved their grains of pigment along microtubules.
-- Hair on the floor of a barber's shop and the nail clippings at home. Both are keratin, the rope protein of the cytoskeleton.
-- Corals in an aquarium or a video. Tiny algae live inside the coral animal's cells and share the food they make from sunlight.
-- Your mouth watering at the smell of lemon rice. Gland cells are letting out vesicles of saliva proteins.
+- A vessel of idli batter that rises overnight. Bacteria and yeast are both at work in it, cells without a nucleus and cells with one.
+- Milk that has become curd by the morning. One spoon of bacteria has turned into very, very many, because each one can make two of herself in about an hour.
+- The pink and white nithyakalyani flowers by the road. A medicine that stops microtubules comes from this plant.
+- If you see a groundnut plant pulled out of the field, look for the small round swellings on the roots. Bacteria live in the plant's cells there.
+- A frog who looks darker on dark mud and lighter on a pale stone. Motor proteins have moved the grains of colour in her skin cells.
+- Hair on the floor of a barber's shop, or your nails after you've cut them. Both are keratin, one of the proteins of the cell's skeleton.
+- Corals in an aquarium or a film. Tiny algae live inside the cells of the coral animals and share the sugar they make from sunlight.
+- Your mouth waters when you smell lemon rice. Vesicles in your gland cells are opening to the outside just now.
 
 ## Open questions
-- **What was the host cell like when the first mitochondria came to live in her?** It happened about two billion years ago and left almost no fossils. Her living relatives were first grown in a laboratory only in 2020.
-- **How do proteins move through the Golgi body?** Either vesicles carry them from bag to bag, or the bags themselves move through the stack. Films of living cells support both in different cells.
-- **How does a cell set the size and the number of her organelles?** A cell keeps roughly the right amount of ER, Golgi body and mitochondria for her size. Nobody has found the full set of signals that does this.
-- **When a vesicle carries motors that walk in opposite directions, what settles which way it goes?** Some results look like a tug of war. Others suggest the motors take turns. It may differ from cargo to cargo.
-- **How many partnerships between cells are turning into new organelles today?** The nitrogen-catching organelle in a sea alga was recognised only in 2024. Most single-celled life has never been studied closely.
+- **What was the cell like, the one the first mitochondria came to live in?** It happened about two billion years ago, and cells leave almost nothing behind in stone. One of her relatives was grown in a laboratory for the first time only a few years ago.
+- **How do proteins get through the Golgi body?** Either vesicles carry them from bag to bag, or the bags themselves move on. Films of living cells show signs of both.
+- **How does a cell know how big her organelles should be, and how many she needs?** She keeps about the right amount for her size. Some signals are known, but nobody has the whole answer.
+- **If motors on one vesicle pull in both directions, what decides which way the vesicle goes?** In some experiments it looks like a tug of war, and in others as if they take turns. It may not be the same for every load.
+- **How many partnerships between cells are just now turning into something new?** A bacterium who became a part of a sea alga was recognised only in 2024. Most living beings with one cell have never been looked at closely.
 
 ## Questions to ask kids
 - If you were as small as a bacterium, which parts of your cells could you do without?
-- How does a letter reach our door when no one person knows the whole route?
-- What in our home gets taken apart so that its pieces can be used again?
-- Which is quicker for crossing our room: wandering by coin toss, or walking straight? What about crossing one floor tile?
-- Your mitochondria once lived on their own. Are they you?
-- Why might a cell want a skeleton she can take apart?
-- What in our kitchen is folded so that more of it fits in a small space?
-- Curd bacteria have no nucleus. What do they have that your cells also have?
+- How does a letter get to our door if nobody knows the whole way?
+- What do we take apart at home so that the pieces can be used again?
+- Would you cross this room by tossing a coin for every step? And one floor tile?
+- Your mitochondria come from bacteria. Are they you?
+- Why might it be good to have a skeleton you can take apart?
+- What in our kitchen is folded so that more of it fits in?
+- The bacteria in our curd have no nucleus. What do they have that your cells have too?
 
 ## Jokes
-- Why did the bacterium say no to the motor protein? *'Thanks, but everything I need is one micrometre away.'*
-- What did the vesicle say to the Golgi body? *'Stop labelling me!'*
-- Why do proteins never get lost? *They never leave the ribosome without their address.*
-- Why did the microtubule fail her exam? *She fell apart after five minutes.*
-- What did the mitochondrion say to the cell? *'Two billion years I have lived here, and you still call me a guest?'*
-- What did the rough ER say to the smooth ER? *'No ribosomes? Smooth.'*
-- What is a motor protein's favourite exercise? *A long walk. One ATP at a time.*
-- Why was the boiled potato so quiet at the party? *She had lost her fizz.*
-- Why does the lysosome have no friends for dinner? *She breaks everything down.*
+- Why didn't the bacterium want a motor protein? *'No thanks, my kitchen, my bedroom and my office are all one micrometre away.'*
+- What did the protein say when she came out of the Golgi body? *'I went in plain and came out all sugary.'*
+- Why do proteins never ask anybody for the way? *They're wearing the address.*
+- Teacher: Why isn't your microtubule model finished? *'It was, Ma'am. Five minutes ago.'*
+- What did the mitochondrion say to the cell? *'Two billion years I've been living here, and you still introduce me as the guest!'*
+- What did the rough ER say to the smooth ER? *'How do you keep your skin so clear?'*
+- Kinesin, how was your day? *'One foot after the other, 86 lakh times.'*
+- Why was the boiled potato so quiet at the party? *She'd lost her fizz.*
+- Why does nobody lend the lysosome their toys? *They always come back in very small pieces.*
 
 ## Connected maths
-- In the Potato Colour Test, the coloured rim on the four sides of one block was 3, 4, 5 and 4 millimetres deep. What is the mean depth? **4 millimetres.**. Add the four depths: 3 + 4 + 5 + 4 = 16. Divide by the number of sides: 16 ÷ 4 = 4. So the mean depth is 4 millimetres. (queues `math.data.reading-data.L5`)
-- In the Potato Colour Test, the mean depth was 2 millimetres after 1 hour, 4 millimetres after 4 hours and 8 millimetres after 16 hours. What depth do you expect after 64 hours? **About 16 millimetres.**. Each time the hours are multiplied by 4, the depth is multiplied by 2. From 16 hours to 64 hours is 4 times as long. So the depth doubles from 8 to 16 millimetres. A real potato will be close to this, not exact. (queues `math.patterns.number-patterns.L5`)
-- In the Coin Walk, a wandering token needs about 9 tosses to get 3 squares away, and about 36 tosses to get 6 squares away. About how many tosses to get 12 squares away? **About 144 tosses.**. The number of tosses is about the distance multiplied by itself. 3 × 3 = 9, and 6 × 6 = 36. So for 12 squares it is 12 × 12 = 144. A token that steps forward every time needs only 12. (queues `math.number-sense.powers-and-roots.L5`)
-- A motor protein carries a vesicle about 9 centimetres in one day. A nerve cell runs 90 centimetres from a girl's lower back to her toe. How many days does the vesicle take? Drifting would take hundreds of years. Why is the motor so much quicker? **10 days. The motor steps forward every time, and a drifting vesicle wanders forward and back.**. 90 ÷ 9 = 10, so the trip takes 10 days. A motor protein moves about one micrometre each second, always in the same direction. That adds up to about 9 centimetres in a day. A drifting vesicle changes direction all the time, so most of its movement is undone. (queues `math.division.division-facts.L5`)
-- In the true-scale cell model, 1 micrometre becomes 1 centimetre. That makes everything 10,000 times as big. A child is 130 centimetres tall. How tall would she be at the same scale, in kilometres? **13 kilometres.**. 130 × 10,000 = 1,300,000 centimetres. There are 100 centimetres in a metre, so that is 13,000 metres. There are 1,000 metres in a kilometre, so that is 13 kilometres. One of her cells would be 20 centimetres wide inside a body 13 kilometres tall. (queues `math.measurement-basics.scale-models.L5`)
-- A cell is 10 times as wide, 10 times as long and 10 times as high as a bacterium. How many bacteria would fill the same space? The cell's outer surface is only 100 times as big. Why is that a problem for the cell? **1,000 bacteria. The cell has 1,000 times as much inside to supply, through only 100 times as much surface.**. 10 × 10 × 10 = 1,000. Surface grows as 10 × 10 = 100. Everything a cell takes in must cross her surface. So each bit of surface of the large cell must serve ten times as much inside. Folded membranes inside the cell, and mitochondria spread all through her, help to solve this. (queues `math.area-perimeter.volume.L5`)
+- In the Potato Colour Test, you measure the coloured edge on the four sides of one block: 3, 4, 5 and 4 millimetres. What's the mean? **4 millimetres.**. Add the four numbers: 3 + 4 + 5 + 4 = 16. Then share them equally among the four sides: 16 ÷ 4 = 4. (queues `math.data.reading-data.L5`)
+- One family got these means in the Potato Colour Test: 2 millimetres after 1 hour, 4 millimetres after 4 hours and 8 millimetres after 16 hours. How deep would the colour be after 64 hours, if the potato were big enough? **About 16 millimetres.**. Look for the pattern. Each time the hours are multiplied by 4, the depth is multiplied by 2. From 16 to 64 hours is again times 4, so the depth doubles from 8 to 16. A real potato won't be quite so exact. (queues `math.patterns.number-patterns.L5`)
+- In the Coin Walk a button needs about 9 tosses to get 3 squares away, and about 36 to get 6 squares away. About how many for 12 squares? **About 144 tosses.**. Multiply the distance by itself: 3 × 3 = 9 and 6 × 6 = 36. So for 12 squares it's 12 × 12 = 144. Walking straight takes only 12 steps. (queues `math.number-sense.powers-and-roots.L5`)
+- A motor protein carries a vesicle about 9 centimetres in one day. In a tall girl, a nerve cell from her lower back to her foot is 90 centimetres long. How many days does it take? **10 days.**. 90 ÷ 9 = 10. She moves only about one micrometre in a second, but she never turns back, and a day has 86,400 seconds. That makes about 9 centimetres. (queues `math.division.division-facts.L5`)
+- In the model of a cell, 1 micrometre becomes 1 centimetre, so everything is 10,000 times as big. A girl is 130 centimetres tall. How tall would she be at the same scale, in kilometres? **13 kilometres.**. 130 × 10,000 = 1,300,000 centimetres. 100 centimetres are a metre, so that's 13,000 metres. 1,000 metres are a kilometre, so it's 13 kilometres, higher than an aeroplane flies. And one of her cells would be just 20 centimetres wide. (queues `math.measurement-basics.scale-models.L5`)
+- Think of a cell as a cube that's 10 times as wide, 10 times as long and 10 times as high as a bacterium. How many bacteria would fill her? Her outside is only 100 times as big as the outside of the bacterium. Why is that a problem? **1,000 bacteria. She has 1,000 times as much inside, and it all has to be fed through only 100 times as much outside.**. 10 × 10 × 10 = 1,000 for the space inside. One side of a cube is 10 × 10 = 100 times as big. Everything she takes in has to come through her outside, so each bit of it has to serve 10 times as much inside. That's another reason why big cells have folded membranes inside them. (queues `math.area-perimeter.volume.L5`)
 
 ## Song
 What Makes a Thing Alive? (sci.what-is-life.L5): Topic-level song
 
 ## Links
-- [Cell Size and Scale (Genetic Science Learning Center, University of Utah)](https://learn.genetics.utah.edu/content/cells/scale/) · interactive: A slider that zooms from a grain of rice down to an atom. Stop at the skin cell, the bacterium and the mitochondrion, and compare their sizes.
-- [PhET Diffusion](https://phet.colorado.edu/en/simulations/diffusion) · simulation: A free online model. Remove a wall between two groups of particles and watch them mix by wandering.
-- [HHMI BioInteractive](https://www.biointeractive.org) · interactive: For the parent: free short films and animations of cells from a research institute. Search for 'cytoskeleton' or 'endosymbiosis'.
-- [The Nobel Prize in Physiology or Medicine 2013](https://www.nobelprize.org/prizes/medicine/2013/summary/) · interactive: For the parent: a plain account of how vesicles find the right membrane and join it.
-- [Visvesvaraya Industrial and Technological Museum](https://www.vismuseum.gov.in) · place · Bengaluru: A large science museum with a biotechnology gallery. Look for models of cells and DNA.
-- [Nehru Science Centre](https://www.nehrusciencecentre.gov.in) · place · Mumbai: A science centre with hands-on exhibits about the human body and life.
-- Kerala State Science and Technology Museum · place · Thiruvananthapuram: A science museum with galleries on biology and the human body.
+- [Cell Size and Scale (Genetic Science Learning Center, University of Utah)](https://learn.genetics.utah.edu/content/cells/scale/) · interactive: Zoom from a grain of rice down to an atom. Stop at the skin cell, the bacterium and the mitochondrion, and compare them.
+- [PhET Diffusion](https://phet.colorado.edu/en/simulations/diffusion) · simulation: Take away the wall between two groups of particles and watch them mix, only by wandering.
+- [HHMI BioInteractive](https://www.biointeractive.org) · interactive: For the parent: short free films about cells. Search for 'cytoskeleton' or 'endosymbiosis'.
+- [The Nobel Prize in Physiology or Medicine 2013](https://www.nobelprize.org/prizes/medicine/2013/summary/) · interactive: For the parent: how people found out which vesicle joins which membrane.
+- [Visvesvaraya Industrial and Technological Museum](https://www.vismuseum.gov.in) · place · Bengaluru: A big science museum with a part about biotechnology. Look for models of cells and DNA.
+- [Nehru Science Centre](https://www.nehrusciencecentre.gov.in) · place · Mumbai: A science centre where you can try things out, also about the body and living beings.
+- Kerala State Science and Technology Museum · place · Thiruvananthapuram: A science museum with rooms about biology and the human body.
 
 ## Things to buy
-- [A small bottle of liquid food colour, red, blue or green](https://www.amazon.in/s?k=liquid+food+colour) (material): The Potato Colour Test needs a strong colour. Grocery shops and bakery supply shops sell small bottles. Blue fountain-pen ink or the juice of a grated beetroot can be used in its place. Used in e1. 
-- [Hydrogen peroxide solution, 3 percent, 100 millilitres](https://www.amazon.in/s?k=hydrogen+peroxide+solution+3%25) (material): The Fizzing Potato test needs it, and nothing at home can stand in for it. Chemists sell small brown bottles cheaply. If the bottle says 6 percent or '20 volumes', a grown-up mixes it with the same amount of water first. Buy a fresh bottle, because an old one slowly turns to water. Used in e2. 
-- [A magnifying glass](https://www.amazon.in/s?k=magnifying+glass+kids) (tool): Used in The Potato Colour Test: how deep does colour drift in 1 hour, 4 hours and 16 hours?. About ₹30 to ₹120. A water drop on clear plastic magnifies a little. Used in e1. Get it before The Potato Colour Test: how deep does colour drift in 1 hour, 4 hours and 16 hours?.
-- [A measuring tape of 3 metres](https://www.amazon.in/s?k=measuring+tape+3+metre) (tool): Used in Fold It In: how does so much membrane fit in a cell?. About ₹30 to ₹100. A string marked every 10 centimetres against a ruler works. Used in a3. Get it before Fold It In: how does so much membrane fit in a cell?.
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in The Potato Colour Test: how deep does colour drift in 1 hour, 4 hours and 16 hours?, The Fizzing Potato: what do potato cells do to hydrogen peroxide?, The Coin Walk: wander or walk straight?. About ₹10 to ₹30. Any school ruler is fine. Used in e1, e2, a1, a3, p1. Get it before The Potato Colour Test: how deep does colour drift in 1 hour, 4 hours and 16 hours?.
-- [Insulated wire or crocodile clips](https://www.amazon.in/s?k=crocodile+clip+wire+set) (tool): Used in A Film That Mends: how a vesicle can join a membrane without a leak. About ₹20 to ₹80. Thin insulated wire from an old charger works. Used in a2. Get it before A Film That Mends: how a vesicle can join a membrane without a leak.
-- [Balloons (a packet)](https://www.amazon.in/s?k=balloons+packet) (material): Used in The Thread Line: carry a parcel along a level track. About ₹20 to ₹60. Used in c1. Get it before The Thread Line: carry a parcel along a level track.
-- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): Used in The Thread Line: carry a parcel along a level track. About ₹10 to ₹25 a sheet. Cut open an old cardboard box. Used in c1. Get it before The Thread Line: carry a parcel along a level track.
-- [Whole seeds for sprouting (moong, chana or beans)](https://www.amazon.in/s?k=whole+moong+dal) (material): Used in The Coin Walk: wander or walk straight?, A Cell on a Plate at True Scale, with a bacterium beside her. Less than ₹20. Use whole seeds from the grocery shop, never split dal. Used in a1, p1. Get it before The Coin Walk: wander or walk straight?.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
+- [A small bottle of liquid food colour, red, blue or green](https://www.amazon.in/s?k=liquid+food+colour) (material): For the Potato Colour Test, you need a strong colour, about 3 teaspoons. Grocery and bakery shops sell small bottles for about ₹30 to ₹60. Blue ink for fountain pens or the juice of a grated beetroot works too. Used in e1. 
+- [Hydrogen peroxide solution, 3 percent, 100 millilitres](https://www.amazon.in/s?k=hydrogen+peroxide+solution+3%25) (material): For the Fizzing Potato. A chemist sells a small brown bottle for about ₹20 to ₹50. Ask for 3 percent, which is also called 10 volumes. If there's only 6 percent (20 volumes), a grown-up mixes it with the same amount of water first. It should be a new bottle, because it slowly turns into water. Keep it closed and away from children. Used in e2. 
+- [A magnifying glass](https://www.amazon.in/s?k=magnifying+glass+kids) (tool): Helps to see the thin coloured edge in the Potato Colour Test, but it works without one. About ₹30 to ₹120. Used in e1. Only if you want one.
+- [A measuring tape of 3 metres](https://www.amazon.in/s?k=measuring+tape+3+metre) (tool): For measuring the newspaper and the way round the tumbler in Fold It In. About ₹30 to ₹100. A string and a ruler work too. Used in a3. Before Fold It In.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Any school ruler with millimetres. About ₹10 to ₹30. Used in e1, e2, a1, a3, p1. Before the Potato Colour Test.
+- [A plain metal or plastic bangle](https://www.amazon.in/s?k=plain+metal+bangle) (material): For the soap film in A Film That Mends. Most homes have one. A ring made from a piece of wire works too. Used in a2. Before A Film That Mends.
+- [Balloons (a packet)](https://www.amazon.in/s?k=balloons+packet) (material): One idea for the Thread Line, if your child wants to try it. About ₹20 to ₹60. Keep balloons away from small children. Used in c1. Before the Thread Line, only if you want to use one.
+- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): For a sail or a propeller in the Thread Line. About ₹10 to ₹25 a sheet, or cut up an old box. Used in c1. Before the Thread Line.
+- [Rajma beans and a few seeds (peppercorns, khus khus or ragi)](https://www.amazon.in/s?k=rajma+beans) (material): For the Cell on a Plate, and one bean for the Coin Walk. Most kitchens have them. Otherwise less than ₹50 at the grocery shop. Used in a1, p1. Before the Cell on a Plate.
+- [Printed pages for the game cards and the worksheets]() (material): The game cards and the worksheets are easier to use on paper. A copy shop takes about ₹1 to ₹2 a page. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game cards and the first worksheet before you start.
 
 ## Warm-up
-- By drifting, twice as far takes how many times as long? → About four times as long.
-- Which part of a cell sorts proteins by their labels? → The Golgi body.
-- What is a vesicle? → A tiny bubble of membrane that carries cargo inside a cell.
-- Where does a protein with no label go? → Nowhere. It stays in the watery inside of the cell, where it was made.
-- Why is a lysosome acidic inside? → Her enzymes work only in acid, which keeps the rest of the cell safe if they leak.
-- What does a motor protein walk on? → A fibre of the cytoskeleton, usually a microtubule.
-- Name two things a bacterium and your cell both have. → Any two of: a cell membrane, DNA, ribosomes, ATP, water.
-- Give one piece of evidence that mitochondria were once bacteria. → They have their own ring of DNA. Or: their own ribosomes. Or: they form only by splitting.
+- When something drifts twice as far, how many times as long does it take? → About four times as long.
+- Which part of a cell puts sugars on proteins and sorts them? → The Golgi body.
+- What's a vesicle? → A tiny bubble of membrane that carries things inside a cell.
+- Where does a protein without a label go? → Nowhere. She stays in the water of the cell, where she was made.
+- Why is it sour inside a lysosome? → Because the enzymes in there work well only in acid. If they leak out, they almost stop.
+- What does a motor protein walk on? → On a fibre of the cell's skeleton, mostly a microtubule.
+- Name two things that are in a bacterium and in your cell. → Any two of these: a cell membrane, DNA, ribosomes, proteins, ATP, water.
+- Tell me one clue that mitochondria were once bacteria. → They have a ring of DNA of their own, or ribosomes like those of bacteria, or they come only from old ones who split.
 
 ## Plan
 - Start options: intro, e1, story, g1, a1, big_questions, cards
@@ -741,3 +1002,5 @@ What Makes a Thing Alive? (sci.what-is-life.L5): Topic-level song
 - Losev, E. et al., Golgi maturation visualized in living yeast, Nature 441, 2006
 - Lane, N. and Martin, W., The energetics of genome complexity, Nature 467, 2010
 - Fiske, C. H. and Subbarow, Y., Phosphorus compounds of muscle and liver, Science 70, 1929
+- Milo, R. and Phillips, R., Cell Biology by the Numbers, 2015 (sizes, drifting times and speeds of motor proteins)
+- Alberts, B. et al., Molecular Biology of the Cell, chapter 12 (how much membrane each part of a liver cell has)

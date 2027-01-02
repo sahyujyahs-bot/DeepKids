@@ -1,206 +1,419 @@
 # Viruses and the edge of life: can one definition sort the living from the non-living?
 `sci.what-is-life.edge-of-life.L5`
 
-**Summary.** A virus can copy itself, yet it is not a cell, so is it alive? In this lesson you will play a copying game to see how mistakes build up, test 20 cases against NASA's definition of life, and walk a scale to find out how small a virus is.
+**Summary.** A virus can be copied thousands of times, but only by a cell. So is a virus alive? You'll copy a pencil line again and again to see what copying mistakes do, test 20 things against NASA's definition of life, and build a paper model that shows how small a virus is.
 
-**Intro.** *Doctors say that soap 'inactivates' a cold virus. Many of them avoid the word 'kills'. Can you kill something if nobody agrees that it is alive?* A teaspoon of sea water from Marina Beach in Chennai holds about fifty million viruses. Almost none of them can harm you. Nearly all of them infect the bacteria of the sea. A virus is a set of instructions wrapped in a coat. Alone, a virus particle takes in nothing and makes nothing. Inside the right cell, the cell reads the instructions and builds more viruses. So the same virus looks like a speck of dust in one place and like a living being in another. In this lesson you will find out why scientists cannot agree about viruses, what NASA means by the word 'life', and whether life on another world might be built in a different way.
+**Intro.** *Someone with a cold touches a door handle, and now there are cold viruses on it. They lie there like dust and do nothing at all. But if a few of them get into your nose, there can be lakhs of them by tomorrow. So is a virus alive?* If you fill a teaspoon with sea water at Marina Beach in Chennai, there are about fifty million viruses in it. That's true of any beach. And still you can swim there, because nearly all of them can get only into bacteria, the tiny one-celled beings who live in the sea, and not into you.
+
+So what are they, all these viruses? We know what they are made of, down to the last atom for some of them, and we know what they do. And still, if you ask ten scientists whether a virus is alive, you won't get one answer. That's strange, isn't it? How can people know so much about something and not agree on that?
+
+You'll find out why in this lesson. You'll also see how NASA, the American space agency, says what life is, because they have to know what to look for on other worlds, where living beings may be built quite differently from us.
+
+**The big question, asked again at the end.** On a door handle a virus does nothing, and in your nose there are soon lakhs of them. So is a virus alive?
+
+**The idea a true answer holds (only IAm sees this).** It depends on what you mean by alive. A virus is a set of instructions in a coat. By themselves they take in nothing and build nothing, and only a living cell can copy them. But the copies come out a little different, so viruses evolve, as all living beings do. They pass one test for life and fail another. Scientists agree about all this, and still argue about which test matters more.
 
 ## Learning outcomes
-0. I can say what a virus is made of, and what a cell has that a virus lacks.
-1. I can describe, step by step, how a cell copies a virus.
-2. I can explain why viruses evolve, using copying, mistakes and selection.
-3. I can state NASA's working definition of life and explain its three parts.
+0. I can say what a virus is made of, and what a cell has that a virus doesn't.
+1. I can tell, step by step, how a cell copies a virus.
+2. I can explain why viruses evolve, with copies, mistakes and some being copied more.
+3. I can say NASA's working definition of life and explain its three parts.
 4. I can give reasons for and against calling a virus alive.
-5. I can explain why a definition of life is a tool, and name cases that strain it.
-6. I can describe how life on another world might differ, and what it would still need.
-7. I can plan a fair test, predict with a reason, and say what my results show.
+5. I can explain why a definition of life is a tool, and name cases it has trouble with.
+6. I can say how life on another world might be different, and what it would still need.
+7. I can plan a fair test, guess with a reason, and say what my results show.
 
 ## Terms
-- **Virus**: A virus is a set of instructions, called a genome, wrapped in a coat of protein. A virus can be copied only inside a living cell. *e.g.* The virus that causes a common cold is copied inside the cells that line your nose.
-- **Virion**: A virion is one complete virus particle outside a cell. It is the form in which a virus travels from one cell to the next. *e.g.* A sneeze carries thousands of virions in tiny drops of water.
-- **Genome**: A genome is the full set of instructions for building a living being or a virus. It is written as a long chain of chemical letters. *e.g.* Your genome has about 3,000 million letters. The genome of a flu virus has about 13,500.
-- **DNA and RNA**: DNA and RNA are the two chemicals that genomes are written in. Each is a long chain made of four kinds of small units, which we call letters. *e.g.* Your genome is DNA. The genomes of the flu virus and the measles virus are RNA.
-- **Protein**: A protein is a chain of small units called amino acids, folded into a shape that does a job. Cells build proteins by reading genes. *e.g.* The coat of a virus is made of proteins. So are your muscles and the keratin of your nails.
-- **Capsid**: A capsid is the protein coat of a virus. It is built from many copies of the same few proteins, and it protects the genome inside. *e.g.* The capsid of tobacco mosaic virus is a hollow rod made of 2,130 copies of one protein.
-- **Envelope**: An envelope is a thin layer of fat that some viruses carry outside their capsid. The virus takes it from the membrane of the cell that made them. *e.g.* Flu viruses and measles viruses have an envelope. Polio viruses do not.
-- **Host cell**: A host cell is a living cell that a virus gets into and that then builds new viruses. *e.g.* For tobacco mosaic virus, the host cells are the leaf cells of tomato, tobacco and chilli plants.
-- **Receptor**: A receptor is a molecule on the outside of a cell that has a job for the cell. A virus can enter only a cell whose receptor fits the virus's coat, as a lock fits a key. *e.g.* The measles virus fits a receptor found on human cells, so measles spreads only among humans.
-- **Ribosome**: A ribosome is a tiny machine inside a cell that reads instructions and joins amino acids into proteins. Every cell has ribosomes. No virus has them. *e.g.* One bacterium holds thousands of ribosomes. They build virus proteins when a virus's instructions arrive.
-- **Mutation**: A mutation is a change in a genome. Most mutations are copying mistakes, where one letter is swapped, lost or added. *e.g.* Flu viruses pick up mutations every year, which is why last year's flu vaccine may not fit this year's virus.
-- **Darwinian evolution**: Darwinian evolution is change over generations that happens when copies differ a little, the differences are passed on, and some copies leave more copies than others. *e.g.* A virus with a mutation that helps them enter cells leaves more copies, so that mutation becomes common.
-- **Self-sustaining**: Self-sustaining means keeping yourself going. A self-sustaining system takes in energy and materials and uses them to build and repair its own parts. *e.g.* A curd bacterium takes in milk sugar and builds new parts from it. A virus particle on a spoon does not.
-- **Working definition**: A working definition is a rule that people agree to use for now, because it is useful. They expect to change it when they learn more. *e.g.* NASA's definition of life is a working definition, written to guide the search for life on other worlds.
-- **Bacteriophage**: A bacteriophage, or phage, is a virus whose host cells are bacteria. Phages are the most common viruses on Earth. *e.g.* The phage called T4 infects the gut bacterium E. coli and looks like a tiny moon lander.
-- **Giant virus**: A giant virus is a virus as large as a small bacterium, with hundreds or thousands of genes. *e.g.* Mimivirus has about 1,000 genes. A flu virus has about 12.
-- **Viroid**: A viroid is a short loop of RNA with no coat at all. A viroid carries no instructions for any protein, yet plant cells make copies of them. *e.g.* A viroid of only 246 letters killed millions of coconut palms in the Philippines.
-- **Inactivate**: To inactivate a virus is to damage them so that no cell can copy them any more. *e.g.* Soap inactivates a flu virus by pulling apart the envelope of fat around them.
-- **Nanometre**: A nanometre is a millionth of a millimetre. Scientists measure viruses in nanometres. *e.g.* A flu virus is about 100 nanometres across. Ten thousand of them in a row would cross one millimetre.
-- **Astrobiology**: Astrobiology is the science that studies how life begins, and whether there is life beyond Earth. *e.g.* Astrobiologists study the hot springs of Puga valley in Ladakh to learn how life copes with harsh places.
+- **Virus**: A virus is a set of instructions, the genome, in a coat of protein. Only a cell can copy them. *e.g.* The virus that gives you a cold is copied in the cells that line your nose.
+- **Virion**: A virion is one whole virus outside a cell. That's how they get from one cell to the next. Most people just say virus particle. *e.g.* When somebody sneezes, there are thousands of virions in the tiny drops that fly out.
+- **Genome**: The genome is all the instructions of a living being or a virus together. It's written in a long chain of small pieces that we call letters. *e.g.* Your genome has about 3,000 million letters, and a flu virus has about 13,500.
+- **DNA and RNA**: DNA and RNA are the two chemicals that genomes are written in. Both are long chains made of four kinds of letters. DNA usually has two strands side by side, like a ladder, and RNA usually has one. *e.g.* Your genome is DNA. In flu and measles viruses it's RNA.
+- **Protein**: A protein is a chain of small units that folds up into a shape, and the shape does a job. Cells build proteins by reading genes. *e.g.* The coat of a virus is made of proteins, and so are your muscles and your nails.
+- **Capsid**: The capsid is the protein coat around a virus's genome. It's made of the same few blocks, used again and again. *e.g.* The tobacco mosaic virus has a capsid like a hollow rod, made of 2,130 equal blocks.
+- **Envelope**: The envelope is a thin skin of fat that some viruses have outside their coat. They take it from the cell they were made in. *e.g.* Flu and measles viruses have an envelope, and polio viruses don't.
+- **Host cell**: A host cell is a cell that a virus gets into and that then builds new viruses. *e.g.* For the tomato mosaic virus the host cells are in tomato and chilli leaves.
+- **Receptor**: A receptor is a protein on the outside of a cell that catches things the cell needs. If a virus happens to fit it, they can get in there. *e.g.* The measles virus fits receptors on human cells, and doesn't fit those of your dog.
+- **Ribosome**: A ribosome is a tiny machine in a cell. It reads a gene and joins small units into a protein. Nearly every cell has ribosomes, and no virus has any. *e.g.* One bacterium has thousands of them, and they build whatever they read, a virus's proteins too.
+- **Mutation**: A mutation is a change in a genome. Most are copying mistakes, where one letter is swapped, lost or added. *e.g.* Flu viruses get new mutations all the time, so last year's vaccine may not fit this year's flu.
+- **Darwinian evolution**: Darwinian evolution is how a kind changes over many generations. There are copies, the copies differ a little and pass that on, and some are copied more than others. *e.g.* A flu virus with a changed spike gets into more people, and after some months most flu viruses have that spike.
+- **Self-sustaining**: Self-sustaining means keeping yourself going. You take in energy and materials, and build and repair your own parts with them. *e.g.* A curd bacterium takes in milk sugar and builds new parts from it. A virus on a spoon builds nothing.
+- **Working definition**: A working definition is a rule that people agree to use for now because it's useful. When they know more, they change it. *e.g.* NASA's sentence about life is one. They need it now, to choose instruments for their robots.
+- **Bacteriophage**: A bacteriophage, or phage, is a virus who gets into bacteria. No other viruses are so common on Earth. *e.g.* The phage T4 gets into bacteria in our gut and looks like a tiny spaceship on legs.
+- **Giant virus**: A giant virus is as large as a small bacterium and has hundreds or thousands of genes. *e.g.* A mimivirus has about 1,000 genes, and a flu virus has about 12.
+- **Viroid**: A viroid is a small ring of RNA without a coat and without any gene. Plant cells copy them all the same. *e.g.* A viroid of only 246 letters has killed millions of coconut palms in the Philippines.
+- **Inactivate**: To inactivate a virus means to damage them so that no cell can copy them any more. *e.g.* Soap inactivates a flu virus, because it pulls the skin of fat apart.
+- **Nanometre**: A nanometre is a very small length. There are ten lakh of them in one millimetre. *e.g.* A flu virus is about 100 nanometres across, so ten thousand in a row make one millimetre.
+- **Astrobiology**: Astrobiology is the science that asks how life began and whether there is life on other worlds. *e.g.* Astrobiologists go to the hot springs of Puga in Ladakh to see how living beings manage in such a harsh place.
 
 ## Explanations
-### What a virus is made of · *defined*
-**Definition:** A virus is a genome of DNA or RNA inside a coat of protein called a capsid. Some viruses also have an outer envelope of fat.
+### What is a virus made of? · *defined*
+**Definition:** A virus is a genome of DNA or RNA inside a coat of protein called a capsid. Some viruses also have an envelope, a thin outer layer of fat.
 
-A virus has very few parts. In the middle is the genome, a chain of chemical letters that holds the instructions. Around the genome is the capsid, a coat built from many copies of the same few proteins. Why so few kinds of protein? A genome this short has room for only a few instructions, so one small protein is made again and again and stacked into a shell. Some viruses, such as flu and measles, also wear an envelope. This is a thin layer of fat that the virus takes from the membrane of the cell that built them. Viruses are very small. Most are between 20 and 300 nanometres across, and a nanometre is a millionth of a millimetre. A light microscope cannot show a thing that small, because the waves of light are wider than most viruses. So scientists use an electron microscope, which uses a beam of electrons in place of light.
-- e.g. Tobacco mosaic virus is a stiff rod 300 nanometres long. It has one strand of RNA with about 6,400 letters, inside 2,130 copies of one coat protein.
-- e.g. A flu virus has 8 short pieces of RNA, about 13,500 letters in all, inside an envelope with spikes.
-- e.g. In 1964 June Almeida, a Scottish scientist who had left school at 16, took the first electron microscope pictures of a human coronavirus.
-### What a cell has that a virus particle does not · *defined*
-**Definition:** A cell has ribosomes to build proteins and a way to get energy from food or light. A virus particle has neither.
+Imagine you could blow a virus up until they are as big as a football, and then cut them in half. What would you see inside? Very little, really. There is a long, thin chain, all coiled up, and around it there is a coat. Many viruses have nothing more than that.
 
-Compare a virus with the smallest living cell. A cell has a membrane that takes in food and keeps the inside different from the outside. A cell has thousands of ribosomes, the machines that read instructions and build proteins. A cell breaks down food to get energy, and stores that energy in a small molecule called ATP. With these, a cell builds every part of a new cell. A virus particle has instructions and a coat, and usually nothing else. They have no ribosomes, so they cannot build a single protein. They make no ATP, so they have no supply of energy. This is why a virus particle outside a cell takes in nothing and builds nothing. It is also why antibiotics do not cure a cold. An antibiotic works by jamming a part that bacteria have, such as the bacterial ribosome or the bacterial cell wall. A virus has no such part to jam.
-- e.g. A curd bacterium in warm milk takes in milk sugar and divides about once an hour. A virus particle in the same milk stays just as they are.
-- e.g. Scientists can grow bacteria in a dish of broth. Nobody has ever grown a virus in broth without living cells in it.
-- e.g. Flu viruses for vaccines are grown inside fertilised hens' eggs, because the viruses need living cells.
-- e.g. Venkatraman Ramakrishnan, who was born in Chidambaram in Tamil Nadu, helped to map the ribosome atom by atom. The maps show where antibiotics jam the bacterial ribosome. He shared the Nobel Prize in Chemistry in 2009.
-### How a cell copies a virus · *defined*
-**Definition:** A virus is copied in six steps: attach, enter, uncoat, copy and build, assemble, and leave.
+The chain is the instructions. It's made of four kinds of small pieces, and we call the pieces letters, because their order means something, like the order of the letters in a word. All the instructions of a virus together are called the genome. You have a genome too, and so has the mango tree outside, only yours are much longer. In you and in the tree the chain is made of a chemical called DNA. In some viruses it's DNA, and in others it's RNA, which is very similar.
 
-First the virus particle bumps into a cell by chance. If a protein on the virus's coat fits a receptor on the cell, the two stick together. This is the attach step. A receptor is there for the cell's own use, for example to take in food or to receive signals. The virus fits it the way a copied key fits a lock. Second, the virus or their genome gets inside. Third, the coat comes off and the genome is free. Fourth, the cell's ribosomes read the virus's genome in the same way as the cell's own genes, and build virus proteins. The cell also copies the virus genome many times. Fifth, the new coat proteins and the new genomes join up into new particles. In many viruses they do this by themselves, because their shapes and electric charges fit together. Sixth, the new particles leave. Some burst the cell open, and some bud out through the membrane and take a piece of it as an envelope. The fit between coat and receptor explains why each virus has only certain hosts. A virus whose key fits no lock on your cells cannot infect you.
-- e.g. A T4 phage lands on a bacterium, injects their DNA, and about 25 minutes later 100 to 200 new phages burst out.
-- e.g. Tomato mosaic virus has no way through a plant's cell wall. They enter through a tiny wound, such as a broken leaf hair.
-- e.g. You can eat a tomato from a plant with mosaic virus. Your cells have no receptor that fits this virus.
-### Why viruses evolve, and why some evolve fast · *defined*
-**Definition:** Viruses evolve because their genomes are copied with small mistakes, the mistakes are passed on, and some copies get into more cells than others.
+The coat is called the capsid, and it's made of protein. A protein is a chain of small units that folds itself up into a shape, and the shape does some job. Your muscles are made of proteins, and so are your nails. One piece of the genome says how to build one protein, and we call such a piece a gene.
 
-Evolution needs three things. There must be copies. The copies must differ a little, and the differences must be passed on. And some copies must leave more copies than others. Viruses have all three. When a cell copies a virus genome, the copying enzyme sometimes puts in a wrong letter. A copying enzyme is a protein that builds the new chain, one letter at a time. Your own cells check each new letter and repair most mistakes, so only about one letter in a thousand million ends up wrong. Most RNA viruses bring a copying enzyme that does no checking. It gets about one letter wrong in every ten thousand to hundred thousand. One infected cell makes thousands of copies, so many of the new viruses differ from the parent by a letter or two. Most changes do harm, and those viruses are not copied again. A few changes help, for example by hiding the virus from the body's defences. Those viruses are copied more, and soon they are the common kind. Nothing in this needs the virus particle to do any work. The cell does the copying, and the world does the choosing.
-- e.g. Flu viruses change enough each year that a new flu vaccine is made for most years.
-- e.g. During the Covid-19 pandemic, scientists read millions of virus genomes and watched new variants appear and spread.
-- e.g. Coronaviruses have an unusual checking enzyme. It lets them keep a genome of 30,000 letters, which is very long for an RNA virus.
-### NASA's working definition of life, word by word · *debated*
-In 1994, a group of scientists advising NASA needed a definition to guide the search for life on other worlds. They agreed on this one: 'Life is a self-sustaining chemical system capable of Darwinian evolution.' The biochemist Gerald Joyce wrote it down, and he says that Carl Sagan suggested the idea. Take it one part at a time. 'Chemical system' means a group of chemicals that act on one another. This leaves out computer programs, which are patterns in a machine. 'Self-sustaining' means the system keeps itself going. It takes in energy and materials and builds its own parts. 'Capable of Darwinian evolution' means it makes copies that differ a little and pass the differences on, so that its kind can change over generations. Why these three? A flame is chemical and keeps itself going, but it has no instructions to pass on, so a flame fails the third part. A virus is chemical and evolves, but a virus particle builds nothing by themselves, so a virus fails the second part. Of all the things we know, only cells pass all three. The definition has problems. A mule cannot have young, so one mule cannot evolve. The definition must be about a kind of being over many generations, and that makes it hard to use on one sample from Mars. And no living thing is fully self-sustaining. You cannot make your own food, and you need plants to do it. So 'self-sustaining' is a matter of degree.
-- e.g. A candle flame: chemical, keeps itself going while the wax lasts, but cannot evolve. Two parts out of three.
-- e.g. A cold virus on a door handle: chemical, their kind evolves, but they do not keep themselves going. Two parts out of three.
-- e.g. A curd bacterium: chemical, self-sustaining and able to evolve. Three parts out of three.
-- **Gerald Joyce and the NASA group, 1994:** The definition is a useful guide for now. Evolution is the one thing that life does and that nothing else in chemistry does, so a test for life should look for it.
-- **Carol Cleland, a philosopher of science:** It is too early to define life. We know only one kind, the life of Earth, and all of it is related. A definition made from one example may describe only that example.
-- **Scientists who design space missions:** A probe cannot wait for generations to watch evolution. It needs signs it can measure in a day, such as molecules too complicated to form without life.
-### The great debate: is a virus alive? · *debated*
-Scientists agree about what a virus is made of and what a virus does. They disagree about which word fits. The disagreement is not about facts. It is about which test for life matters most. If you think life means doing your own chemistry, a virus fails. If you think life means carrying instructions that evolve, a virus passes. A third group points out that we may be looking at the wrong object. A seed in a jar and the plant in the field are the same being at two stages. Perhaps the virus particle is like the seed, and the infected cell is the virus's active stage. You can test each view against the hard cases in this lesson. Ask which cases the view sorts well, and which ones it sorts oddly.
-- e.g. A doctor says a vaccine holds 'live virus' or 'killed virus'. She is using the words of life.
-- e.g. A chemist can store tobacco mosaic virus as crystals in a bottle. She is treating the virus as a chemical.
-- e.g. Both of them are describing the same particle correctly.
-- **David Moreira and Purificación López-García, 2009:** Viruses are not alive. They have no chemistry of their own and they do not copy themselves, because cells copy them. Many of their genes were taken from their hosts. Life is made of cells, and viruses are something cells produce.
-- **Patrick Forterre, 2010:** Viruses are alive, but the particle is only their travelling stage. The living stage is the infected cell, which he calls a virocell. A virocell takes in food, makes energy and builds, all under the virus's instructions.
-- **Many biologists today:** 'Alive' has no sharp edge. Stones, prions, viroids, viruses, bacteria that live only inside other cells, and free-living bacteria form a long slope. It is more useful to say what each one can do than to argue about one word.
-### Giant viruses, tiny cells, viroids and prions: the cases in between · *defined*
-**Definition:** Between a stone and a free-living cell there are many kinds of things: prions, viroids, small viruses, giant viruses, and cells that can live only inside other cells.
+Now look closely at the coat. It's the same little block, again and again and again. Why doesn't the virus have a coat of many different parts? Because their genome is so short that there's room for only a few genes. So one small protein is built hundreds of times and the copies fit together into a shell, like a wall that you build from one kind of brick.
 
-For a long time, the rule seemed simple. Viruses were tiny and had a handful of genes, and cells were big and had thousands. Then the gap began to fill from both sides. In 1992, a microbe was found in a water cooling tower in Bradford in England. The microbe was large enough to see with a light microscope, so scientists filed them as a bacterium. In 2003, Bernard La Scola and his team in France showed that the microbe was a virus, and gave them the name mimivirus. Mimivirus has about 1,000 genes, more than some bacteria have. A few of those genes are for parts of the protein-building system, which no virus was supposed to have. Mimivirus still has no ribosomes, so the virus still needs a cell. In 2008, the same team found a small virus, Sputnik, that can be copied only inside the copying factory of a giant virus. From the other side, scientists found bacteria that have lost most of their genes. Carsonella lives inside the cells of a plant-sucking insect and has only 182 genes. Carsonella cannot live outside those cells, yet every biologist calls them a living cell. Below the viruses there are simpler things still. A viroid is a bare loop of RNA, a few hundred letters long, with no coat. A prion is a wrongly folded protein that makes normal proteins of the same kind fold wrongly too. A prion has no genome at all, yet prions spread.
-- e.g. Mimivirus: about 1,000 genes, no ribosomes, copied only inside an amoeba.
-- e.g. Carsonella: 182 genes, has ribosomes, lives only inside insect cells.
-- e.g. Potato spindle tuber viroid: 359 letters of RNA, no coat, no protein, found by Theodor Diener in 1971.
-### Viruses sense, signal and wait · *debated*
-Some phages do not burst their host cell straight away. They can slip their genome into the bacterium's own genome and wait there, and they are copied each time the bacterium divides. So each phage has two paths: burst out now, or hide and wait. In 2017, a team led by Rotem Sorek in Israel found how one group of phages chooses. Each time one of these phages infects a bacterium, the infected cell lets out a small signal molecule. The team named it arbitrium, from the Latin word for decision. Later phages measure how much arbitrium is around. If there is a lot, many bacteria have already been infected and few hosts are left. Then the phage hides and waits. If there is little, the phage bursts out. So these viruses send a signal, read it and act on it. Bacteria respond too. Many bacteria keep short pieces of the DNA of phages that attacked them, in a part of their genome called CRISPR. With these pieces they recognise the same phage later and cut that phage's DNA.
-- e.g. A phage that finds few hosts left hides in the bacterium's genome and waits for better times.
-- e.g. A bacterium who survives a phage keeps a piece of that phage's DNA and passes the piece on to their daughter cells.
-- e.g. Scientists turned CRISPR into a tool for editing genes. Emmanuelle Charpentier and Jennifer Doudna won the Nobel Prize in Chemistry for this in 2020.
-- **What the evidence shows:** These phages sense a signal, compare its amount and take one of two paths. That is sensing, deciding and acting, done with a few molecules. Viruses think in this simple way, as cells do.
-- **Many biologists:** These are chemical switches. A molecule binds a protein, and the protein turns a gene on or off. They would rather not use the word 'decide', because nobody has shown any awareness behind it.
+Some viruses, like the ones that cause flu and measles, have one more layer outside the coat. It's a very thin skin of fat, and we call it the envelope. Where do they get it? From the cell they were made in. When they leave the cell, they take a bit of the cell's skin along. And often there are spikes sticking out of a virus, which are proteins too. You'll soon see what the spikes do.
+- e.g. The tobacco mosaic virus, who makes patchy leaves, looks like a stiff little rod. Their genome is one chain of RNA with about 6,400 letters.
+- e.g. A flu virus has about 13,500 letters, in eight pieces. You have about 3,000 million.
+- e.g. The viruses that cause most colds have no envelope, only the coat.
+### How small is a virus, and how can we see one? · *defined*
+**Definition:** Most viruses are 20 to 300 nanometres across. A nanometre is a millionth of a millimetre.
+
+Take a ruler and look at one millimetre. Now imagine that you cut that millimetre into ten lakh equal parts. One of these parts is called a nanometre. We need such a tiny measure because most viruses are between 20 and 300 nanometres across. A flu virus is about 100, so ten thousand of them in a row would make one millimetre.
+
+Can't we just use a stronger microscope? A school microscope uses light, and light is a wave. The waves of the light we can see are about 400 to 700 nanometres long, so most viruses are smaller than a single wave. Think of a big sea wave and a thin stick standing in the water. The wave rolls past as if the stick weren't there, and nobody far away could tell from the wave that there is a stick. It's the same with light and a virus.
+
+So people use electrons, the tiny parts of atoms that also flow through a wire. A beam of fast electrons behaves like a wave too, but a much, much shorter one, and so it can show even a virus. This is called an electron microscope. It was built in the 1930s, and before that nobody had ever seen a flu virus.
+- e.g. In the 1960s June Almeida, who had left school in Glasgow at 16 because there was no money for university, took the first pictures of a human coronavirus with an electron microscope. She had seen viruses like these before, in chickens and mice, and other scientists had told her that her pictures were only bad pictures of flu viruses.
+- e.g. A giant virus is about 700 nanometres across, so a good light microscope can just show them, as a dot.
+### What does a cell have that a virus doesn't? · *defined*
+**Definition:** A cell has ribosomes to build proteins, and gets energy from food or light. A virus particle has neither.
+
+Let's put the smallest kind of living being next to a virus. A bacterium, like the ones who turn your milk into curd, is just one cell. A cell is a tiny bag of watery liquid, and every living body is made of one or many of them. What is in this bag that a virus doesn't have?
+
+First there is the skin of the bag, which is called the membrane. It's made of fat and it has little gates in it, so food can come in and waste can go out. Inside there are thousands of ribosomes. A ribosome is a tiny machine that reads a gene and builds the protein that's written there. And the cell takes food apart to get energy, which is what you need to move, build or repair anything. With all that a cell can build every part of a new cell, and then there are two.
+
+And a virus? They have the instructions, but no ribosome to read them. They can't take food apart, so they have no energy either. Imagine you have a recipe for dosa, but no kitchen, no stove and no hands. Will there ever be a dosa? Only if the recipe comes to somebody's kitchen.
+
+That's why a virus on a door handle does nothing. They aren't resting, and they aren't waiting for you. Nothing at all is happening in there. We call one such virus, outside a cell, a virus particle.
+- e.g. Put a curd bacterium into warm milk, and after about an hour there are two. Put a cold virus into the same milk, and there is still one.
+- e.g. Flu viruses for vaccines are grown in fertilised hens' eggs, because the viruses need living cells.
+- e.g. In 1991 scientists broke human cells open and put polio virus RNA into the juice. New polio viruses formed in it. So it needn't be a whole cell, but it must be everything that is in a cell, ribosomes and all.
+### Why don't antibiotics help against a cold? · *defined*
+**Definition:** An antibiotic jams parts that bacteria have, such as their ribosomes. A virus has none of these parts.
+
+When you have a bad throat, a doctor sometimes gives you an antibiotic and sometimes says that it won't help. Why? It depends on who is making you ill. Some illnesses come from bacteria, and a cold comes from a virus.
+
+An antibiotic is a chemical that jams one part of a bacterium. Some antibiotics stick in the bacterium's ribosomes, so no proteins can be built. Others spoil the stiff wall that bacteria have around them, and the cell bursts. But what can they jam in a virus? They have no ribosome and no such wall. There's nothing for the antibiotic to hold on to, and the virus is copied just as before.
+
+But we said that our own cells have ribosomes too. Doesn't the antibiotic jam ours? No, because the ribosomes of bacteria have a slightly different shape, and the chemical fits theirs and not ours.
+
+So why not take one anyway, just in case? Because each time, the bacteria who happen to stand the antibiotic stay alive, and they're the ones who multiply. Later the medicine doesn't work when somebody really needs it. So take antibiotics only when a doctor gives them to you, and then the way the doctor says.
+- e.g. Venkatraman Ramakrishnan, who was born in Chidambaram in Tamil Nadu, helped to find out where every atom of the ribosome is. Now we can see exactly where an antibiotic gets stuck. He shared the Nobel Prize in Chemistry for it in 2009.
+- e.g. Typhoid comes from bacteria, so antibiotics help. Measles comes from a virus, so they don't.
+### How does a virus get into a cell? · *defined*
+**Definition:** A virus can enter an animal cell or a bacterium only if a part of the virus fits a receptor on that cell.
+
+A virus can't swim, and they can't look for a cell either. They drift about in a drop of water or in the air you breathe in, and sooner or later some of them bump into a cell. Most of the time nothing happens then. So when does something happen?
+
+Every cell has many proteins sticking out of the membrane, and each one has some work to do for the cell. One catches a certain food, another catches a message from the rest of the body. Such a protein is called a receptor. It has its own shape, so only things that fit into it get caught.
+
+Now, if a part of the virus's coat or a spike happens to fit one of these receptors, the virus sticks to it, like a key in a lock that was made for another key. The cell then pulls them in, as cells pull in food, or the skin of the cell and the skin of the virus melt together.
+
+So that's why every virus can get only into certain cells. A cell that a virus can get into, and that then copies them, is called a host cell. The measles virus fits receptors on human cells. They don't fit the ones your dog has, so a dog doesn't get measles.
+
+But how does it work in a plant? Plant cells have a thick wall around them, and the virus can't reach any receptor through it. So plant viruses come in through a small wound, like a broken leaf hair, or through the mouth of an insect who sucks the sap. The fitting happens inside then, because the virus needs the plant's own proteins as helpers to be copied. Your cells don't have these helpers, so you can eat a tomato from a plant with a virus and nothing happens.
+- e.g. The rabies virus fits receptors on the cells of dogs, bats, cows and humans, so a bite can pass them on from a dog to you.
+- e.g. The bhendi yellow vein virus is carried from plant to plant by whiteflies, who take these viruses in with the sap.
+### What happens when a virus is inside a cell? · *defined*
+**Definition:** A virus is copied in six steps: sticking to the cell, getting in, losing the coat, being copied and built, coming together, and leaving.
+
+The virus is in. And now? First the coat comes off, and the instructions lie free inside the cell. Until then no ribosome could read them, just as you can't read a letter while it's still in the envelope.
+
+Now think of the ribosomes. Do they check who wrote the instructions that they read? They don't. They read a virus's gene just as they read one of the cell's own, and build what it says. So the cell starts building virus proteins, with the cell's own food and energy. The cell also makes copy after copy of the virus's genome, and some of the new virus proteins help with that.
+
+After a while the cell is full of new coat blocks and new genomes. Who puts them together? Nobody has to. The blocks have such a shape, and such small electric charges on them, that they stick together in only one way when they bump into each other. Electric charges pull each other when one is plus and one is minus, like the ends of two magnets. So the coat builds itself around the genome.
+
+And then the new viruses leave. Some kinds burst the cell open, and the cell dies. Other kinds push out through the membrane one by one, each with a bit of the membrane around them, and that is the envelope.
+
+Did you notice who did all the work? The virus brought the instructions, and the cell did the reading, the copying and the building. That's the most important thing to remember when we come to the question whether a virus is alive.
+- e.g. A virus called T4 puts their DNA into a bacterium, and about 25 minutes later the bacterium bursts and 100 to 200 new ones come out.
+- e.g. In 1955 two scientists took tobacco mosaic viruses apart in a glass tube, coat blocks here and RNA there. When they mixed the two again, whole viruses formed.
+### What goes wrong when a cell copies a virus? · *defined*
+**Definition:** When a genome is copied, a letter sometimes comes out wrong. Such a change is called a mutation.
+
+Try to copy a page of 13,500 letters by hand, as fast as you can. Will it be perfect? Hardly. And a cell that copies a flu virus copies just that many letters, and does so thousands of times.
+
+The copying is done by a special protein, which runs along the chain and adds one letter after another to the new chain. A protein that gets such a job done is called an enzyme. Sometimes it puts in a wrong letter. When a letter in a genome changes like this, we call it a mutation.
+
+Your own cells make such mistakes too, but they check. When a cell copies your DNA, other enzymes go over the new chain and repair what is wrong, and in the end only about one letter in a thousand million is still wrong. Most viruses with RNA have a copying enzyme that doesn't check at all. About one letter in every ten thousand comes out wrong, sometimes fewer. These numbers were found by reading the letters of many copies and counting the differences.
+
+Now put the two numbers together. A flu virus has 13,500 letters, and about one in ten thousand comes out wrong. So nearly every new flu virus has a letter or so that is different from the one they were copied from.
+- e.g. A coronavirus has a genome of about 30,000 letters, which is very long for RNA, and has an enzyme that does check. Without it there would be too many mistakes in such a long chain.
+- e.g. If you whisper a sentence round a circle of ten friends, nobody checks, and you know what comes out at the end.
+### How do viruses evolve? · *defined*
+**Definition:** Evolution happens when there are copies, when the copies differ a little and pass the differences on, and when some are copied more than others.
+
+Every year doctors make a new flu vaccine, because last year's doesn't fit so well any more. So flu viruses change. But we said a virus does nothing by themselves. How can they change then?
+
+Let's follow it. A cell makes thousands of copies, and nearly every one has a wrong letter somewhere. What does a wrong letter do? Most of them spoil something or make no difference. But once in a while one helps. It may change the shape of a spike a little, so that the body, which has learnt to recognise the old spike, doesn't recognise this one.
+
+Such a virus gets into more cells, and so there are more copies of them, and all these copies have the changed letter too. After some months most of the flu viruses that go round have it. Nobody planned this, and the virus didn't try to change. Most of the others were stopped, and this kind wasn't.
+
+When a kind changes like this over many generations, we say it evolves. Charles Darwin and Alfred Russel Wallace described it in 1858 for animals and plants, and we often call it Darwinian evolution. It needs three things. There must be copies. The copies must differ a little, and pass their differences on. And some of them must be copied more than others.
+
+If you've done the Copying Chain, you've seen it on paper. A pencil line got longer and longer, because you made copies, the copies came out a little different, and you kept the longest. Did the line do any work? It didn't. So something can evolve without doing anything at all, as long as somebody copies it.
+- e.g. In the Covid-19 pandemic scientists read the genomes of millions of coronaviruses, and they could watch how one changed kind after another became the common one.
+- e.g. Pigeons, people and mango trees change over generations in the same way, only much more slowly, because a generation is so much longer.
+### How does NASA say what life is? · *debated*
+Imagine you're sending a robot to another world to look for living beings. It can't just look for legs or leaves, because nobody knows what they would look like there. So you have to tell the robot what life is. Could you say it in one sentence?
+
+In the early 1990s a group of scientists who advised NASA had to do just that. Their sentence is: life is a self-sustaining chemical system capable of Darwinian evolution. That sounds difficult, so let's take it in three parts.
+
+A chemical system means many chemicals that act on each other, so that new chemicals come out. That's what goes on in you all the time. In a stone hardly anything happens, and a computer program is only a pattern in a machine, so neither of them counts.
+
+Self-sustaining means that it keeps itself going. It takes in energy and materials from outside and builds and repairs its own parts with them, as you do with your lunch.
+
+And capable of Darwinian evolution? That's what you read on the card before. There are copies, the copies differ a little, and some are copied more than others. So the kind can change over the generations.
+
+Why did they want all three? Because each one alone would let in things that nobody would call alive. Rust is chemical. A candle flame keeps itself going. So something has to pass all three parts.
+- e.g. A bacterium in your curd is full of chemicals that act on each other. They take in milk sugar and build their own parts, and their kind changes over the generations. So they pass all three.
+- e.g. Gerald Joyce, who was in the group, wrote the sentence down in 1994. He says that the idea came from the astronomer Carl Sagan.
+- **Gerald Joyce and the NASA group:** The sentence is a good guide for now. Life is the only thing we know in all of chemistry that evolves, so we should look for that.
+- **Carol Cleland, a philosopher of science:** It's too early to say what life is. We know only the life on Earth, and all of it is related. It's like saying what fruit is when you have only ever seen bananas.
+- **Engineers at NASA who build space robots:** A robot can't wait for many generations to see whether something evolves. It needs a sign that it can measure in a day.
+### Does NASA's definition work? · *debated*
+**Definition:** A working definition is a rule that people agree to use for now because it's useful. They expect to change it when they know more.
+
+Let's try the sentence on a few things. Take a candle flame. In it wax and air turn into other chemicals, so it is a chemical system. It melts its own wax and pulls it up the wick, so it keeps itself going as long as there is wax. But can it evolve? When you light a second candle from the first one, does the new flame get anything from the old one? It doesn't. How big and bright it is depends only on its own wick and wax. There are no instructions that are passed on, so a flame fails the third part.
+
+Now take a virus. They are made of chemicals that the cell works with, and their kind evolves, as we've seen with flu. But a virus particle doesn't keep themselves going. They take in nothing and build nothing. So a virus fails the second part. And a curd bacterium passes all three.
+
+So far it works well. But now think of a mule, whose mother is a horse and whose father is a donkey. Mules almost never have young. So a mule can't evolve, and if we go by the sentence, a mule isn't alive. That's silly, a mule eats and kicks! So we have to say that the sentence is about a whole kind and its relatives over a long time, and not about one body. But what will you do then, if you find just one single thing on Mars?
+
+And what about keeping yourself going? Can you do it all by yourself? You need plants for your food and for the air you breathe. So it's more a question of how much you need from others, and not a yes or a no.
+
+So the sentence isn't perfect, and NASA knows that. We call it a working definition. That's a rule which people agree to use for now, because it's useful, and which they will change when they know more.
+- e.g. A dry ragi seed in a dabba does almost nothing for a year. Then you water the seed, and a plant comes up. Did the seed keep going all alone in the dabba?
+- e.g. In 2011 a scientist, Edward Trifonov, collected the definitions of life that other scientists had written down. He found 123.
+- **Scientists who use the definition:** It sorts nearly everything well. The odd cases are few, and for a space robot a rough rule is better than none.
+- **Carol Cleland, a philosopher of science:** The odd cases show that we don't understand life yet. People couldn't say what water is either, until they found out what it is made of.
+### So is a virus alive? · *debated*
+Now you know everything you need for the big question. A virus has instructions, and their kind evolves. A virus particle builds nothing and makes no energy, and a cell does all the copying. Nobody argues about any of this. So why do they still argue?
+
+Because they don't agree on what matters most. Some say that to be alive you have to do your own work, take in food and build yourself. Then a virus is not alive. Others say that life is, above all, instructions that are passed on and change over the generations. Then a virus is alive.
+
+And some say we're looking at the wrong thing. Think of a dry bean and a bean plant. They are the same being, at two times of their life, and nobody would look only at the bean and say that beans never grow. Maybe the particle on the door handle is like the dry bean. And the cell with the virus in it, who feeds and builds new viruses, is like the plant. In this view the infected cell is the living virus.
+
+How can you decide? You can take each view and try it on other things, on the mule, the flame, the dry seed. Does it sort them the way you would? No new fact about viruses will settle it, because everybody has the same facts already. It's about the word. So what do you say, and what is your reason?
+- e.g. On vaccine labels you can read live virus or killed virus. Those are words for living beings.
+- e.g. In 1935 Wendell Stanley made crystals out of tobacco mosaic viruses, as you can make them from salt, and kept them in a bottle. That's what you do with a chemical.
+- **David Moreira and Purificación López-García, biologists, 2009:** Viruses aren't alive. They do no work of their own and they don't copy themselves, the cells copy them. Life is made of cells, and viruses are something that cells make.
+- **Patrick Forterre, a biologist, 2010:** Viruses are alive, but the particle is only how they travel. The living virus is the infected cell. That cell feeds, makes energy and builds, and follows the virus's instructions.
+- **Biologists who leave the word out:** There's no sharp line between living and not living. It's better to say exactly what a thing can do than to argue about one word.
+### What else is there between a stone and a cell? · *defined*
+**Definition:** Between a stone and a free cell there are prions, viroids, small viruses, giant viruses, and bacteria who live only inside other cells.
+
+Are viruses the only ones who don't fit? If we put a stone at one end and a bacterium who lives freely at the other, is there anything else in between? There is, quite a lot. Let's start near the stone and walk towards the bacterium.
+
+First there are prions. A prion is a protein that has folded up in the wrong shape. When a prion touches a normal protein of the same kind, that one folds wrongly too, and then there are two. So prions spread, though they have no genome and no letters at all.
+
+Next come viroids. In 1971 Theodor Diener, who worked in the USA, was looking for the cause of an illness that makes potatoes grow long and thin. Everybody thought it was a virus. But what he found was far smaller than any virus, and there was no coat, so he gave them a name of their own, viroids. A viroid is only a small ring of RNA, a few hundred letters long. There isn't a single gene in them, and there's no coat around them. But plant cells copy them.
+
+Then come the viruses, with genes and a coat. Most have only a few genes, a flu virus about 12. But there are giant viruses with about 1,000.
+
+And then there are bacteria who can't live alone any more. One of them, Carsonella, lives inside the cells of a small insect who sucks plant sap. Carsonella has only 182 genes, far fewer than a giant virus, and gets nearly everything from the insect's cell. But Carsonella has ribosomes and builds their own proteins, and so most biologists call them alive.
+
+So where would you draw the line? You can see that there's always a little more from one to the next, and nowhere a big step. That's why it is so hard to say where life begins.
+- e.g. A viroid of only 246 letters has killed millions of coconut palms in the Philippines.
+- e.g. In 2016 scientists made a cell with as few genes as they could, and the cell still lived and divided. It had 473 genes, and they didn't know what about a third of them were for.
+### How was a virus mistaken for a bacterium? · *defined*
+**Definition:** A giant virus is as large as a small bacterium and can have 1,000 genes or more, but no ribosomes.
+
+In 1992 people in Bradford, in England, were looking for the cause of an illness of the lungs, and they took some water from a cooling tower on a roof. In the water there were amoebas, which are single cells who crawl about and eat bacteria. And inside an amoeba they saw dark dots. You could see them with an ordinary microscope, so they must be bacteria, right? Viruses are far too small for that.
+
+So the sample was put away, as a bacterium. But nobody could find the ribosome genes that every bacterium has. Eleven years later a team in Marseille in France looked at the dots with an electron microscope, and they had six corners and a coat made of equal blocks. They were viruses, the largest that anyone had seen until then. They were named mimivirus, because they mimic a bacterium, which means they look like one.
+
+A mimivirus has about 1,000 genes, more than some bacteria have. A few of these genes are even for parts of the machinery that builds proteins, and until then people thought that no virus has those. But there are still no ribosomes, so even a mimivirus needs a cell.
+
+In 2008 the same team found a small virus who can be copied only in a cell where a giant virus is being copied already. They called them Sputnik. So there is a virus who needs another virus.
+- e.g. Since then giant viruses have been found in sea water, in soil and in ponds, in India too.
+### Can viruses send each other messages? · *debated*
+A virus who gets into bacteria is called a bacteriophage, or phage for short. Some phages don't always burst the bacterium at once. They can also slip their DNA into the bacterium's own DNA and stay there quietly. Each time the bacterium divides, the phage's DNA is copied along with the rest. So there are two ways, to burst out now or to stay inside. What decides it?
+
+In 2017 a team with Rotem Sorek in Israel found out how it goes in one family of phages. In each cell that such a phage gets into, a small protein piece is built and let out into the water. The more cells have been infected, the more of these pieces float around. The team called the piece arbitrium, which is Latin for decision.
+
+When the next phage gets into a bacterium, the pieces that have come in from outside act on the phage's genes. If there are only a few, there must be many bacteria left, so the phages burst out and get into those. If there are a lot, most bacteria have been used already. Bursting out would lead nowhere, and then the phage's DNA stays inside.
+- e.g. Your own body uses such signals too. When you're frightened, a chemical goes round in your blood and your heart beats faster.
+- **Biologists who call it deciding:** The phages take in a signal, and what they do depends on how much of it there is. That is a very simple kind of sensing and choosing, done with a few molecules.
+- **Biologists who call it a switch:** A piece of protein sticks to another protein, and that turns a gene on or off. We say a door lock works, and not that it decides, and nobody has shown that a virus is aware of anything.
+### Can bacteria remember a virus? · *defined*
+**Definition:** CRISPR is a part of a bacterium's genome that holds pieces of DNA from phages, so that the cell can recognise and cut them.
+
+If phages burst bacteria all the time, why are there any bacteria left? They can defend themselves, and one of their ways is very clever. Many bacteria cut a little piece out of the DNA of a phage who got in, and keep it in a special place in their own genome, like a photograph in an album.
+
+The next time a phage comes in, the cell compares. Does this DNA match one of the pieces in the album? If it does, an enzyme cuts the phage's DNA right there, and the phage can't be copied any more. And when the bacterium divides, both new cells get the album too.
+
+The special place is called CRISPR. Scientists learnt to use the same scissors for other DNA. You give the enzyme a piece of the letters that you want to change, and it goes to that place and cuts there. Emmanuelle Charpentier and Jennifer Doudna got the Nobel Prize in Chemistry for this in 2020.
+- e.g. Doctors now use this tool to help people with sickle cell disease, an illness of the blood that many families in central India have.
+- e.g. Yoghurt makers look for bacteria with many such pieces, because phages can spoil a whole tank.
 ### Where did viruses come from? · *debated*
-Nobody knows where viruses came from. Viruses leave no fossils, and their genomes change so fast that old traces are wiped out. There are three main ideas. All three may be true for different viruses. What scientists do agree on is that viruses are very old. Viruses infect every branch of cellular life, and some virus coat proteins have the same folded shape in viruses of bacteria and viruses of humans. That points to viruses that already existed when the first cells were alive, more than 3,000 million years ago.
-- e.g. A coat protein with the same fold is found in a phage of bacteria and in a virus of humans, which suggests one very old ancestor.
-- e.g. Mimivirus has genes for protein-building, which could be leftovers from a cell ancestor or could have been picked up from hosts.
-- e.g. Some genes in cells can jump from place to place in the genome. A jumping gene that gained a coat would look much like a virus.
-- **The escape idea:** Viruses began as pieces of a cell's genome that gained a coat and became able to move from cell to cell.
-- **The shrinking idea:** Viruses began as small cells that lived inside larger cells. Over a very long time they lost every part they could borrow from the host, as Carsonella is doing now.
-- **The virus-first idea, argued by Eugene Koonin and others:** Things like viruses were copying themselves before the first true cells existed. On this view, viruses did not come from cells. They are as old as life, or older.
-### What viruses do in the living world · *defined*
-**Definition:** Viruses are the most numerous biological things on Earth. They recycle nutrients in the sea, move genes between living beings, and have left their genes in every genome, including yours.
+We don't know. With animals you can look for old bones in the rocks, but a virus leaves no bones and no prints. And their genomes change so fast that after a very long time there's hardly anything left to compare.
 
-Most people meet viruses only as illness. That is a small part of what viruses do. A millilitre of surface sea water holds about ten million virus particles. Almost all of them are phages, whose hosts are bacteria. Every day, viruses, mostly phages, kill about a fifth of all the tiny living things in the sea. Most of these are bacteria. The burst cells spill their contents into the water, and other microbes feed on them. So viruses keep carbon, nitrogen and phosphorus moving through the sea. Viruses also carry genes from one host to another. And sometimes a virus genome gets stuck in the genome of an egg or sperm cell, and is passed to every descendant. About 8 of every 100 letters in the human genome came from such viruses. Some of those old virus genes now do jobs for us. A gene called syncytin once made the envelope protein of a virus. Today it builds a layer of the placenta, the organ that feeds a baby before birth. The placenta as we know it could not form without that old virus gene.
-- e.g. There are thought to be about ten times as many viruses in the sea as bacteria.
-- e.g. In 1896, Ernest Hankin reported that water from the Ganga and the Yamuna destroyed cholera bacteria, even after filtering. Phages are one possible cause, and scientists still debate it.
-- e.g. Indian farmers spray a virus called HaNPV on chickpea and cotton. The virus infects only the caterpillars of the pod borer moth.
-### Life as we do not know it: what could be different on another world? · *idea*
-All life on Earth is related, so we have only one example of life. It uses water as its liquid, carbon chains as its frame, and DNA or RNA for its instructions. Which of these are needed, and which are only how things happened here? Start with the liquid. Chemicals must meet in order to react, and they meet easily when they are dissolved in a liquid. Water is very good at dissolving salts, sugars and many other chemicals. Titan, a moon of Saturn, has lakes of liquid methane and ethane at about 179 degrees below zero. These are oily liquids. Salt and sugar do not dissolve in them, and neither does DNA. Life in such a lake would need different molecules and a different kind of membrane. Next, the frame. A carbon atom makes four bonds, so carbon atoms join into long chains and rings. Silicon also makes four bonds, but chains of silicon atoms break apart in water, and silicon joined with oxygen becomes solid rock. So most scientists think carbon is the likelier frame. Last, the instructions. In 2012, a team led by Philipp Holliger in Cambridge built six new chemicals, called XNAs, that can store instructions and be copied with changes. So DNA and RNA are not the only chemicals that can do this job. What would probably stay the same? A liquid, a supply of energy, a boundary, and instructions that are copied with small mistakes.
-- e.g. NASA's Dragonfly, a flying robot, is planned to leave for Titan in 2028 and to arrive in 2034.
-- e.g. In 2015, scientists at Cornell worked out on a computer a membrane that might form in liquid methane. A study in 2020 found that it probably would not form.
-- e.g. Carol Cleland and Shelley Copley asked in 2005 whether a second kind of life might exist on Earth unnoticed, because all our tests look for our own kind.
-### How could we recognise life that is not like ours? · *debated*
-A test that looks for DNA will miss life that uses another chemical. So some scientists look for signs that do not depend on what the life is made of. One idea is called assembly theory, from Lee Cronin, Sara Walker and their teams. They count the smallest number of joining steps needed to build a molecule. Simple molecules form by chance. A molecule that needs more than about 15 steps, and is found in large numbers, was probably made by something that follows instructions. In a study in 2021, only samples from living things held such molecules. Other scientists say the step count has not been tested widely enough. The need for a clear test was shown in 1976. NASA's two Viking landers put food marked with radioactive carbon onto Mars soil. Gas came off the soil, as it would if microbes were eating the food. But another instrument found no carbon molecules in the soil at all. Gilbert Levin and Patricia Straat, who ran the test, argued that it had found life. Most scientists think that harsh chemicals in the soil broke down the food. In 2008 a later lander found such a chemical, perchlorate, in Mars soil.
-- e.g. A protein is a chain that needs hundreds of joining steps, and a cell makes millions of identical copies. That would not happen by chance.
-- e.g. The Viking test gave a positive result that most scientists now explain without life.
-- e.g. A sample from a far world may show something that is neither clearly alive nor clearly not, as a virus does on Earth.
-- **Lee Cronin, Sara Walker and their teams:** Life is the only thing that makes many copies of very complicated molecules. Counting building steps is a test for life that works whatever the life is made of.
-- **Scientists who doubt it:** Some minerals and some reactions without life can also make complicated things. A single number is too simple, and it has been tried on too few samples.
-### Why the definition matters in practice · *defined*
-**Definition:** A definition of life is a tool for making decisions, for example about medicines, about space missions and about what laboratories may build.
+People have three ideas. The first is that viruses ran away from cells. In every genome there are pieces that can jump from one place to another. If such a piece got a coat around it, it could go from cell to cell.
 
-It can seem that arguing over a word changes nothing. A virus does what a virus does, whatever we call them. But definitions guide what people do. In medicine, knowing that a virus has no chemistry of their own tells doctors what will work. Antibiotics do nothing against viruses. So doctors block a step of the copying. A vaccine teaches the body to make antibodies. An antibody is a protein that sticks to the virus's coat, so that the coat no longer fits the receptor. In space science, the definition decides which instruments fly. A probe built to look for DNA cannot find life made of something else. Space agencies also clean their landers very carefully, so that Earth's microbes are not carried to Mars and mistaken for Mars life. In the laboratory, scientists can now build viruses from chemicals. In 2002, Eckard Wimmer's team built polio virus from mail-ordered pieces of DNA, using the published genome. If a thing can be made from bottled chemicals, was a living thing made? Laws about what may be built depend on such answers.
-- e.g. A doctor does not give an antibiotic for a cold, because a cold is caused by a virus.
-- e.g. India's Covaxin was made from whole coronaviruses that had been inactivated with a chemical.
-- e.g. In 2024, a group of scientists asked the world not to build 'mirror' bacteria, whose molecules would be mirror images of ours, because our bodies' defences might not recognise them.
+The second is that they were once small cells who lived inside bigger ones. Since they got everything from there, they lost one part after another, until only the instructions and a coat were left. Carsonella, the bacterium with only 182 genes, seems to have gone a part of that way.
+
+And the third is that they were there first, in a time when there were no cells yet, only chains like RNA that were copied in some warm pool or in the small holes of a rock.
+
+Perhaps all three are true, each for other viruses. What most scientists agree on is that they are very old. Some viruses who get into bacteria and some who get into humans have coat blocks that are folded in the same unusual way. So they probably had a common ancestor, more than 3,000 million years ago.
+- e.g. A mimivirus has some genes for building proteins. Are they left over from a cell, or were they picked up from one? People argue about that too.
+- **Biologists who think they escaped:** Jumping pieces of DNA are in every genome even today, and some of them look very much like viruses. So we know that this can happen.
+- **Biologists who think they shrank:** Giant viruses have genes that no virus needs. That's easier to understand if their ancestors were cells.
+- **Eugene Koonin, a biologist, and others:** Many viruses share genes that no cell has. So these genes may be older than cells.
+### What do viruses do in the sea? · *defined*
+**Definition:** Viruses are more numerous than any living being in the sea. They burst cells every day, and what comes out feeds others.
+
+When we talk about viruses, we mostly think of illness. But nearly all the viruses on Earth have nothing to do with us. In every millilitre of water from the top of the sea there are about ten million of them, and almost all are phages.
+
+Every day viruses burst about a fifth of all the tiny one-celled beings in the sea. A fifth, every single day! Why isn't the sea empty then? Because those who are left divide fast, and because the burst cells are food.
+
+Look at what happens when a cell bursts. Everything that was in it floats out into the water, sugars, proteins, and what plants need to grow, such as nitrogen and phosphorus. Other tiny beings take it up at once and grow. So viruses keep these things going round in the water. And among those who grow are the tiny green ones who make a large part of the oxygen that you breathe.
+- e.g. Farmers in India spray a virus called HaNPV on chickpea and cotton. They get only into the caterpillars of the pod borer moth, and bees, birds and people are safe.
+- e.g. In 1896 Ernest Hankin wrote that water from the Ganga and the Yamuna killed cholera bacteria. Perhaps it was phages, but people still argue about it.
+### Are there viruses in your own genome? · *defined*
+**Definition:** About 8 of every 100 letters of the human genome came from viruses who infected our ancestors.
+
+Some viruses put their genome into the DNA of the cell. Usually that ends with the cell. But imagine that it happens in an egg cell or a sperm cell, and a baby grows from just that cell. Then the virus's letters are in every cell of the baby, and in the baby's children, and in their children, for ever.
+
+That has happened to your ancestors many times, over millions of years. We know it because we can read our genome, and there are long pieces in it that are spelled like a virus. They make up about 8 of every 100 letters. Most of them are broken by mutations and do nothing that we know of.
+
+But a few are at work. One is called syncytin. Once it was the gene for a virus's spike, the one that makes the virus's skin melt together with a cell's. Today it makes cells melt together in the placenta, and the placenta is what fed you before you were born. Without that old virus gene it couldn't be built the way it is.
+- e.g. Only about 1 or 2 of every 100 letters in your genome are instructions for your own proteins. So there are more letters from viruses.
+- e.g. Mice and sheep have such a gene for the placenta too, but it came from other viruses.
+### Could living beings do without water? · *idea*
+Every living being we know needs water. Why water? Your cells work because chemicals meet and act on each other. In a dry powder they just lie there. But when sugar dissolves in water, it comes apart into pieces that are too small to see, and they drift about and bump into other things. So the chemicals of life need a liquid to meet in.
+
+Does it have to be water? Let's go to Titan, a moon of Saturn. It's the only other world we know with lakes you could stand beside. But it's about 180 degrees below zero there, and water is as hard as rock. The lakes are liquid methane and ethane. Methane is the main gas in the pipes and CNG cylinders in our cities, and on Titan it's so cold that it's a liquid.
+
+Methane is more like oil than like water. You can try it at home in the experiment Two Liquids, where you stir the same things into water and into oil. Salt and sugar don't dissolve in methane, and neither do DNA or proteins. They would just lie at the bottom and never meet.
+
+So if there were a living being in such a lake, they couldn't be built from our chemicals. They would need others, which do dissolve there, and another kind of skin. Is there anyone? Nobody knows. NASA wants to send a flying robot called Dragonfly to Titan. It's planned to start in 2028 and to get there in 2034, and it will look at what chemicals there are on the ground.
+- e.g. In 2015 scientists worked out on a computer a kind of cell skin that might hold in liquid methane. In 2020 others worked it out again and found that it probably wouldn't form.
+- e.g. Europa, a moon of Jupiter, has a sea of salty water under its ice. Life there could use the same liquid as we do.
+- **Scientists who look for water:** Water dissolves more things than almost any other liquid, and it stays liquid over a wide range of warmth. If we look for water first, we have the best chance.
+- **Scientists who look at Titan too:** If we only look where there is water, we'll only ever find life like ours.
+### What else could be different on another world? · *idea*
+Besides a liquid, what does life need? Something to build with. Everything in your body, your skin, your muscles, your DNA, hangs on chains of carbon atoms. Atoms are the tiny parts that all things are made of. Why carbon? Because one carbon atom can hold on to four other atoms. So you can build long chains, rings and branches from it, like a building set with four holes in every piece.
+
+Silicon, which is in every grain of sand, can hold four others too. So could there be silicon beings, as in some films? Long chains of silicon fall apart in water. And together with oxygen silicon makes solid rock, while carbon and oxygen make a gas that you can just breathe out. So most scientists think that carbon is more likely elsewhere too.
+
+Then there are the instructions. Here they are written in DNA or RNA. But in 2012 a team in Cambridge, in England, built six other chemicals that can hold letters in the same way. They were copied with enzymes the team had made, the copies had mistakes in them, and some were copied more than others. So they could evolve. DNA isn't the only way, then.
+
+So what would be the same everywhere? Probably four things: a liquid where chemicals can meet, some energy, a skin that keeps the inside together, and instructions that are copied with small mistakes. But that's a guess, because we have only one example to learn from, the life on Earth.
+- e.g. Plants on Earth get their energy from sunlight. Deep in the sea there are bacteria who get theirs from chemicals that come out of hot springs.
+- e.g. Carol Cleland and Shelley Copley asked in 2005 whether a second kind of life could live here on Earth without our noticing. All our tests look for DNA.
+- **Scientists who expect life like ours:** Chemistry is the same everywhere. What works best here will work best there too, so we'll probably find carbon and water.
+- **Carol Cleland and Shelley Copley, 2005:** We may not even notice another kind of life, because all our tests are made for our own kind.
+### How can you find life that isn't like ours? · *debated*
+If you look for DNA, you'll miss every being who has something else. So is there a sign that works for any kind of life, whatever they are made of?
+
+Lee Cronin, Sara Walker and their teams have an idea. Think of a tower of building blocks. If you find two blocks lying together, that can be chance. But if you find a hundred towers, each made of thirty blocks in exactly the same order, something followed a recipe. They do this with molecules, which are atoms joined together. They count the smallest number of joining steps that you need to build one.
+
+Small molecules need only a few steps, and they form by chance all the time. In 2021 the team measured about a hundred samples. Molecules that need more than about 15 steps turned up only in samples that came from living beings. So 15 isn't a number that somebody chose. It's where the two groups came apart in their measurements.
+
+Is that enough to be sure? Others say no, because a hundred samples aren't many, and some chemistry without life may get that far too.
+- e.g. A protein needs hundreds of joining steps, and a cell makes thousands of them, all the same.
+- **Lee Cronin, Sara Walker and their teams:** Only life makes many copies of very complicated molecules. So we can look for them without knowing what life is made of there.
+- **Scientists who doubt it:** Some stones, and some reactions without life, make complicated things too. One number is too simple for such a big question.
+### Did the Viking robots find life on Mars? · *debated*
+In 1976 two robots called Viking landed on Mars, and they had a clever test with them. They took some soil and put a drop of food on it. The food had been marked with radioactive carbon, which is carbon you can follow with a detector. If somebody in the soil eats the food, gas will come out, as it does from your mouth when you breathe out, and the detector will notice it.
+
+And gas came out! Then they heated some fresh soil strongly first and did it again. Now hardly any gas came. That's just what you would expect if the heat had killed somebody.
+
+But another instrument looked for carbon molecules in the same soil, because living beings are made of those. It found almost none, and people thought that the little it did find was cleaning fluid from Earth. If nobody is made of anything there, who ate the food?
+
+In 2008 another robot, Phoenix, found a chemical called perchlorate in the soil of Mars. It can break up food and give off gas, and it also destroys carbon molecules when you heat the soil, which is how Viking looked for them. So both results can be explained without life. Later the robot Curiosity did find some carbon molecules in old Mars rock. But these can form without living beings too.
+- e.g. If you put yeast into sugar water, gas comes out as well. That's the same idea as the Viking test, here on Earth.
+- **Gilbert Levin and Patricia Straat, who ran the test:** The test was made to find living beings, and it did what it does with soil from Earth. We should take the result seriously.
+- **Most scientists who study Mars:** One sign isn't enough when a simple chemical can give the same sign. We need several different tests that agree.
+### Why does it matter what we call alive? · *defined*
+**Definition:** What we call alive decides which medicines we try, which instruments we send to other worlds, and what people are allowed to build.
+
+A virus does what a virus does, whether we call them alive or not. So isn't it only a quarrel about a word? Not quite, because people do different things depending on what they think.
+
+Take doctors. Since a virus has no kitchen of their own, you can't stop them with an antibiotic. So how do you stop one? You stop a step of the copying. A vaccine shows your body a harmless piece of the virus, or a harmless form of them, and your body then builds antibodies. An antibody is a protein that sticks exactly to one shape, here to the virus's spike. With an antibody on it the spike doesn't fit the receptor any more, and the virus can't get in.
+
+Or take the people who build space robots. What they think life is decides which instruments go on board, and a robot that can only find DNA will miss everyone who has none. They also clean the robot very carefully before it flies. If a bacterium from Earth travelled along, we might find them on Mars and think we had found Martians.
+
+And what if people build a virus themselves? In 2002 a team in America put polio viruses together from pieces of DNA which they had ordered by post. Did they make something alive, or only a chemical? That isn't just a question for a quiz. People have to make rules about who may build what, because it could be dangerous.
+- e.g. Covaxin, a vaccine from India, was made of whole coronaviruses that had been damaged with a chemical so that no cell can copy them.
+- e.g. In 2024 a group of scientists asked everybody not to build mirror bacteria. All their molecules would be turned round like your hand in a mirror, and our bodies might not notice them.
 
 ## Mostly agreed
-- A virus is a genome of DNA or RNA inside a protein coat, and some viruses have an envelope of fat as well. *How we know:* Electron microscopes show the particles. X-ray studies, such as Rosalind Franklin's work on tobacco mosaic virus in the 1950s, showed where the RNA sits inside the coat.
-- A virus can be copied only inside a living cell. *How we know:* In over a hundred years, nobody has grown a virus in food alone. Viruses multiply only when living cells are present, for example in hens' eggs or in dishes of cells.
-- The genome carries the instructions, and the coat does not. *How we know:* In 1952, Alfred Hershey and Martha Chase showed that a phage's DNA goes into the bacterium while most of the coat stays outside, and new phages are still made.
-- Viruses evolve by copying mistakes and selection. *How we know:* Scientists read the genomes of flu viruses and coronaviruses from patients every week. They see new mutations appear, and they see some of them become common.
-- Every kind of cellular life has viruses: bacteria, plants, fungi and animals, including us. *How we know:* Wherever scientists have looked, from hot springs to the deep sea, they have found viruses that infect the cells living there.
-- There is no agreed definition of life. *How we know:* In 2011, Edward Trifonov collected 123 different definitions of life from scientific writing. No single one is accepted by everyone.
+- If you could cut viruses in half, you'd find a genome in a coat, and around some of them a skin of fat. *How we know:* Electron microscopes show the whole particle. In the 1950s Rosalind Franklin shone X-rays through tobacco mosaic viruses, and from the pattern behind them she worked out where in the rod the RNA lies.
+- No virus has ever been grown on food alone. *How we know:* People have tried for more than a hundred years, with broth, with jelly, with everything that bacteria like. New viruses only come where there are cells, or at least all that was in a cell.
+- The instructions are in the genome and not in the coat. *How we know:* In 1952 Alfred Hershey and Martha Chase marked the coats of some phages and the DNA of others. The DNA went into the bacteria and most of the coat stayed outside, and new phages were made all the same.
+- Viruses change while we watch. *How we know:* Every week laboratories read the genomes of flu viruses from sick people. New mutations turn up, and some of them become common.
+- Every kind of living being made of cells has viruses, as far as we know. *How we know:* People have looked in hot springs, in the deep sea, in mushrooms and in elephants, and each time they found some.
+- Scientists don't have one definition of life. *How we know:* Edward Trifonov collected 123 of them in 2011 from what scientists had written. No single one is accepted by all.
 
 ## How we found out
-**Wendell Stanley, who crystallised a virus. Frederick Bawden and Norman Pirie, who found its RNA. Alfred Hershey and Martha Chase, who showed that the genome carries the instructions., 1935 (Stanley's crystals), 1936 (Bawden and Pirie) and 1952 (Hershey and Chase).** In 1935, the American chemist Wendell Stanley made crystals of tobacco mosaic virus. He reported that the virus was a pure protein. At that time most scientists believed that genes were made of protein. DNA and RNA seemed too simple, with only four kinds of unit. In 1936, Frederick Bawden and Norman Pirie in England found that the virus also held a little RNA. Few people thought this mattered. In 1952, at Cold Spring Harbor in New York, Alfred Hershey and Martha Chase tested the question with phages. Chase was 24 years old. They grew one batch of phages with radioactive sulphur, which goes only into protein. They grew another batch with radioactive phosphorus, which goes only into DNA. They let each batch infect bacteria, and then spun the mixture in a kitchen blender to shake the empty coats off. The sulphur stayed outside the bacteria. The phosphorus went inside, and new phages were made. So the instructions were in the DNA. Hershey shared a Nobel Prize in 1969. Chase did not.  
-*What people believed before:* That a virus is pure protein, and that genes are made of protein. Hershey and Chase showed that a phage's DNA enters the bacterium and directs the making of new phages, while most of the protein coat stays outside.
+**Wendell Stanley made crystals of a virus. Frederick Bawden and Norman Pirie found the RNA in it. Alfred Hershey and Martha Chase showed that the genome carries the instructions., 1935 (Stanley's crystals), 1936 (Bawden and Pirie) and 1952 (Hershey and Chase).** In 1935 Wendell Stanley, a chemist in America, pressed the juice out of a huge heap of sick tobacco leaves and cleaned it again and again. In the end he had fine white needles, crystals of the tobacco mosaic virus. He tested them and said that they were pure protein.
+
+Nobody was surprised. At that time most scientists thought that genes are made of protein too. Proteins are made of twenty kinds of units, and DNA has only four kinds of letters. How could you write all the instructions for a living being with just four?
+
+A year later Frederick Bawden and Norman Pirie in England looked again and found a little RNA in the virus, about 5 parts in 100. Few people thought that it mattered.
+
+In 1952 Alfred Hershey and Martha Chase, near New York, found a way to ask the phages themselves. Protein has sulphur in it and no phosphorus, and DNA has phosphorus and no sulphur. So they grew some phages with radioactive sulphur, and then the coats were marked. They grew others with radioactive phosphorus, and then the DNA was marked. Radioactive atoms can be found again with a counter, wherever they go.
+
+They let the phages get at the bacteria, and after a few minutes they put everything into an ordinary kitchen blender, so that whatever was stuck outside was shaken off. Where were the marks now? Most of the sulphur was outside, and most of the phosphorus was in the bacteria. And these bacteria made new phages. So the instructions had gone in with the DNA, and the coat was only what they had travelled in.
+
+Hershey got a share of the Nobel Prize in 1969. Martha Chase, who had done a large part of the work with her own hands, did not.  
+*What people believed before:* People thought that genes are made of protein, because DNA with its four kinds of letters seemed too simple to hold so many instructions.
 
 ## Challenging perspectives
-- **A virus is alive, and the infected cell is the virus's living body.** (Patrick Forterre, a French biologist, 2010; *debated*)  
-  For: An infected cell feeds, makes energy and builds under the virus's instructions. Calling the particle 'the virus' is like calling a seed 'the plant'.  
-  Against: The ribosomes, the energy and the membrane all belong to the cell. On this view, one cell would be two living beings at once, and it is unclear where one ends.
-- **Viruses are not alive and do not belong on the tree of life.** (David Moreira and Purificación López-García, 2009; *debated*)  
-  For: Viruses have no chemistry of their own, cells do all the copying, and many virus genes were taken from hosts. A tree of life should show cells only.  
-  Against: Viruses have genes found in no cell, they evolve, and they have shaped the genomes of every living being. Leaving them out hides a large part of life's history.
-- **Giant viruses are a fourth great branch of life, beside bacteria, archaea and cells with a nucleus.** (Didier Raoult and colleagues, around 2010; *minority*)  
-  For: Giant viruses have some very old genes for protein-building that seem to branch off on their own.  
-  Against: Later studies found that giant viruses picked up most of these genes from their hosts at different times. Most scientists do not accept a fourth branch.
-- **The Viking landers found life on Mars in 1976.** (Gilbert Levin and Patricia Straat, who ran the Viking test; *minority*)  
-  For: Mars soil gave off gas when fed, and soil that had been heated first did not. That is how soil with microbes behaves on Earth.  
-  Against: No carbon molecules were found in the same soil. Mars soil contains perchlorate, a harsh chemical that can break down the food without any life.
-- **Antibiotics help you get over a cold.** (A common belief; *rejected*)  
-  For: People sometimes feel better after taking one. But a cold ends by itself in about a week.  
-  Against: Antibiotics jam parts that only bacteria have. A cold virus has no such parts. Taking antibiotics when they are not needed also helps tough bacteria to spread.
-- **We should stop trying to define life.** (Carol Cleland, a philosopher of science, and others; *debated*)  
-  For: People could not define water correctly until they knew what it is made of. We know only one kind of life, so any definition now is a guess from one example.  
-  Against: Missions and laws need some rule to work with today. A working definition can be useful even if it is later replaced.
+- **A virus is alive, and the infected cell is their living body.** (Patrick Forterre, a French biologist, 2010; *debated*)  
+  For: The infected cell feeds, makes energy and builds, and does what the virus's instructions say. If you call only the particle the virus, that's like calling only the dry bean the plant.  
+  Against: The ribosomes, the energy and the membrane all belong to the cell. Then one cell would be two living beings at the same time, and who could say where one ends?
+- **Viruses aren't alive and don't belong in the family tree of life.** (David Moreira and Purificación López-García, 2009; *debated*)  
+  For: Viruses do no work of their own, and cells do all the copying. They took many of their genes from their hosts. So the tree should show only cells.  
+  Against: Viruses have many genes that no cell has, and they evolve. They have left letters in our genomes too. If we leave them out, a part of the story is missing.
+- **Giant viruses are a fourth great branch of life.** (Didier Raoult and colleagues, around 2010; *minority*)  
+  For: Giant viruses have some genes for building proteins that seem very old and don't look like anybody else's.  
+  Against: Later others compared more genomes and found that most of these genes were picked up from hosts, at different times. So most scientists say that there are three branches and not four.
+- **The Viking robots found life on Mars in 1976.** (Gilbert Levin and Patricia Straat, who ran the Viking test; *minority*)  
+  For: The soil gave off gas when it was fed. Soil that had been heated first hardly did. That's how soil with bacteria behaves on Earth.  
+  Against: Hardly any carbon molecules were found in the soil. It has a chemical called perchlorate in it, which can break up the food without anybody eating it.
+- **Antibiotics help you to get over a cold.** (Many people, in India and everywhere; *rejected*)  
+  For: Many people feel better some days after taking one. But a cold is over in about a week anyway.  
+  Against: Antibiotics jam parts that only bacteria have. A cold virus has none of these, so nothing is jammed. And each time you take one without need, the bacteria who can stand it are left over and multiply.
+- **We should stop trying to say what life is.** (Carol Cleland, a philosopher of science, and others; *debated*)  
+  For: People couldn't say what water is until they knew what it is made of. We know only one kind of life, so whatever we say now is a guess.  
+  Against: The people who build space robots have to decide today what to look for. A rough rule that you change later is better than none.
 
 ## Roots
-We have learned what a virus is, why scientists cannot agree whether viruses are alive, and how NASA defines life. Now we ask what this tells us about ourselves and the world.
+You know now what a virus is and why people argue about them. What does that tell you about yourself and the world?
 
-**Deep truth.** In the Copying Chain, the pencil line did no work at all. You did all the copying. Yet the line changed over ten generations, and when you kept the longest copy each time, the line grew steadily longer. A cell copies a virus in the same way. So a thing can evolve without doing any of the work of living.  
-*Habit it breaks:* We think that a thing must first be alive, and that evolving is something living things then do. But evolution needs only copies, small mistakes in the copying, and some copies being copied more than others. That is why NASA's definition needs two separate parts, 'self-sustaining' and 'capable of evolution'. A virus has the second without the first.  
-*Evidence:* In the Copying Chain, a line copied from copy to copy wandered far from 100 millimetres, and a line chosen for length grew by a few millimetres each generation. The line never copied itself. Flu viruses change every year in the same way, though a virus particle makes no energy and builds nothing.
+**Deep truth.** When you copied the pencil line ten times, the line did no work at all. You did it. And still the line changed, and when you kept the longest each time, it grew. It's the same when a cell copies a virus. So something can evolve without doing any of the work of living.  
+*Habit it breaks:* We usually think that something must be alive first, and then it can evolve. But evolution only needs copies, small mistakes in them, and some that are copied more than others. That's why NASA's sentence has keeping itself going and evolving as two separate parts. A virus has the second and not the first.  
+*Evidence:* In the Copying Chain the copies of copies usually wandered further from 100 millimetres than the copies of the original, though the line never copied itself. Flu viruses change every year in just that way, and a virus particle makes no energy and builds nothing.
 
-- *who am i:* About 8 of every 100 letters in your genome came from viruses that infected your ancestors. One old virus gene helped build the placenta that fed you before you were born.
-- *what is life:* No living being keeps going entirely alone. A virus needs a cell, you need plants, and plants need the Sun. What differs is how much each one borrows.
-- *what is this world:* The world has stones, prions, viroids, viruses, tiny bacteria and banyan trees, with something in between each pair. The sorting into two boxes, living and non-living, is done by people.
+- *who am i:* Out of every 100 letters in your genome about 8 came from viruses who got into your ancestors. With one of these genes your placenta was built, and it fed you before you were born.
+- *what is life:* Nobody lives all by themselves. A virus needs a cell, you need plants, and plants need the Sun and the soil. We differ only in how much we need from others.
+- *what is this world:* There are stones, prions, viroids, viruses, tiny bacteria and banyan trees, and between any two of them there is somebody else. It's people who made two boxes, living and not living, and try to put everyone in one of them.
 
-A virus, a bacterium and a grain of sand are built from the same kinds of atoms, and those atoms were made in stars. From that one stock of atoms come things that do no chemistry of their own, things that are copied, and things that copy themselves. There is no step on the way where something new is added from outside. The many kinds of things, and the many kinds of minds, come out of the same one source, and our words 'living' and 'non-living' are a rough sorting of them.
+A virus, a bacterium and a grain of sand are made of the same few kinds of atoms, and most of these atoms were made in stars. Some of what came out of them does nothing by itself, some of it is copied, and some of it copies itself and looks at the stars and asks questions. And nowhere on the way was there a moment when something had to be added from outside. So perhaps living and not living aren't two kinds of things, but two words of ours for one world.
 
-- **Udana 6.4 (the Buddha's story of the blind men and the elephant, also told by Jain teachers to explain anekantavada, many-sidedness):** “ediso, deva, hatthī seyyathāpi kumbho. / ediso, deva, hatthī seyyathāpi suppo. / ediso, deva, hatthī seyyathāpi thūṇo.” Several blind men each touch one part of an elephant. One says an elephant is like a pillar, and another says like a fan. Each is right about his part, and wrong to think it is the whole. (One scientist touches the virus particle and says 'a chemical'. Another touches the infected cell and says 'alive'. Each definition of life describes one side of the same thing correctly.)
-- **Tao Te Ching, chapter 1 (paraphrased):** “道可道，非常道，名可名，非常名。” The name that can be spoken is not the lasting name. Names are how we divide the world into ten thousand things. (The word 'alive' was in use long before anyone had seen a cell or a virus. The world did not promise to fit the word. A virus shows us where the word runs out.)
-- **J.C. Bose, Response in the Living and Non-Living (1902):** Jagadish Chandra Bose measured how metals, plants and muscles respond to being struck, tired and poisoned. He found the same kinds of response in all three, and wrote that he could find no sharp break between the living and the non-living. (Bose's measurements of plants were real and ahead of their time. His wider idea is not accepted by most scientists. Viruses, viroids and prions, which he never knew, sit exactly where he said there was no break.)
-- Science (settled): About 8 percent of the human genome came from viruses, and the placenta is built with a gene that was once a virus's envelope gene (Mi and others, Nature, 2000).
-- Science (settled): Viruses evolve by the same copying mistakes and selection as every living being.
-- Science (debated): Whether a virus is alive, and whether the infected cell should count as the living virus.
-- Science (open): Whether anything like awareness goes with the sensing and signalling that viruses and single cells do. Nobody knows how to test this yet.
-- Other view, Most biologists, and thinkers of the Charvaka school in ancient India: Many biologists say the line is real and sharp enough. A thing with ribosomes and its own supply of energy is alive, and everything else is not. A few odd cases at the border do not remove the border, just as dusk does not make day and night the same. Most brain scientists also think that awareness needs a brain. The Charvaka thinkers taught that only matter exists, and that life and mind appear when matter is arranged in the right way, as the power to make people drunk appears when grain is fermented.
-- Practice, What am I borrowing right now? (3 min): Sit still and close your eyes. Breathe in slowly. The oxygen in this breath was let out by a plant or by a tiny being in the sea. Breathe out. Now feel your stomach. Your last meal was grown by plants and cooked by someone. Tiny beings in your gut are helping you to digest it right now. Now hold your breath gently and count to ten. Feel how soon you need the outside again. Breathe normally. Open your eyes. Tell me one thing you did today with no help from any other living being.
-- Ask: A virus is copied only inside a cell, and you stay alive only with air, food and water from outside. So is being alive something you have, or something you are given all the time?
-- Ask: A pencil line can evolve if someone copies it. Does that make evolution less special, or copying more special?
-- Ask: People made the word 'alive' before they knew about cells or viruses. If the world does not fit the word, which one should change?
+- **Udana 6.4, a story told by the Buddha. Jain teachers tell it too, to explain anekantavada, which means that everything has many sides:** “ediso, deva, hatthī seyyathāpi kumbho. / ediso, deva, hatthī seyyathāpi suppo. / ediso, deva, hatthī seyyathāpi thūṇo.” Some blind men each touch one part of an elephant. One has the leg and says an elephant is like a pillar. Another has the ear and says like a fan. Each of them is right about his part, and wrong when he thinks it's the whole elephant. (One scientist looks at the particle and says it's a chemical. Another looks at the infected cell and says they are alive. Each is right about what they look at.)
+- **Tao Te Ching, chapter 1 (paraphrased):** “道可道，非常道，名可名，非常名。” A name that we can speak is not the name that lasts. Names are how we cut the world up into ten thousand things. (People said alive long before anyone had seen a cell or a virus. Nobody promised them that the world would fit the word. With viruses we have come to a place where it doesn't.)
+- **J.C. Bose, Response in the Living and Non-Living (1902):** Jagadish Chandra Bose measured how metals, plants and muscles answer when they are struck, tired out or poisoned. He found answers of the same kind in all three. He wrote that he could find no sharp break between living and not living. (What he measured in plants was right, and far ahead of his time. Most scientists don't follow him in saying that metals answer in the same way as living beings. But he never knew of viroids and prions, and they stand just where he said there was no break.)
+- Science (settled): About 8 of every 100 letters in our genome came from viruses, and the placenta is built with a gene that once belonged to a virus (Mi and others, Nature, 2000).
+- Science (settled): Viruses evolve in the same way as all living beings, through copying mistakes and because some are copied more than others.
+- Science (debated): Is a virus alive, and should the infected cell count as the living virus?
+- Science (open): Is anybody aware of anything when a virus or a single cell senses a signal? Nobody knows how to test this yet.
+- Other view, Many biologists, and the Charvaka thinkers in ancient India: Many biologists say that the line is real. Whoever has ribosomes and their own energy is alive, and nothing else is. A few odd cases don't change that, just as there is day and night although there is also the evening. Most of those who study the brain think that you need a brain to be aware of anything. And the Charvaka thinkers taught that there is only matter. Life and mind come when it's put together in the right way, they said, as rice that ferments can make you drunk, though no single grain of it can.
+- Practice, What am I borrowing right now? (3 min): Sit still and close your eyes. Breathe in slowly. The oxygen in this breath came from a plant, or from a tiny green being in the sea. Breathe out. Now feel your stomach. Your last meal grew on plants, and somebody cooked it for you. Bacteria in your gut are helping you with it right now. Breathe in, hold it, and count to five. Do you feel how soon you want to breathe again? Then breathe as you like, and open your eyes. Tell me one thing you did today with no help from any other living being.
+- Ask: A virus is copied only in a cell, and you stay alive only with air, water and food. So is being alive something you have, or something you're given all the time?
+- Ask: A pencil line can evolve if somebody copies it. Does that surprise you, and why?
+- Ask: People had the word alive long before they knew about viruses. If the world doesn't fit the word, which of them should change?
 
 ## Deep and big questions
-- *deep:* A virus is copied only inside a cell. Is 'alive' something a thing is, or something that happens between a thing and its surroundings? (hint: Think of a seed with and without water, and of yourself with and without air. Then think of the virus particle and the infected cell.)
-- *deep:* You cannot make your own food, and a virus cannot make their own proteins. Is that a difference of kind, or only of amount? (hint: List what you borrow from other living beings in one day. List what a virus borrows. Where would you put Carsonella?)
-- *deep:* In the Copying Chain, a pencil line evolved though it did nothing. Does evolution need a living thing, or only copying? (hint: Think about who did the copying and who did the choosing. Then ask the same about a virus.)
-- *big:* If scientists build a virus from bottled chemicals, have they made something alive? (hint: This was done with polio virus in 2002. Does your answer depend on which definition of life you use?)
-- *big:* We know only one kind of life. How could we tell which of its features are needed and which are accidents? (hint: Think of trying to say what a 'fruit' is if you had only ever seen a banana.)
-- *big:* Part of your genome came from viruses, and one of those genes helped build your placenta. Where does 'you' end and 'virus' begin? (hint: About 8 of every 100 letters in your genome came from viruses that infected your ancestors.)
-- *big:* If a word like 'alive' has no sharp edge, is it still a useful word? (hint: Think of other words with no sharp edge, such as 'tall', 'child' or 'evening'. We still use them every day.)
+- *deep:* A virus is copied only in a cell. Is being alive something you have in you, or something that goes on between you and what is around you? (hint: Think of a seed with water and without, and of yourself with air and without. And now of the virus on the door handle and the one in your nose.)
+- *deep:* You can't make your own food, and a virus can't make their own proteins. Is that the same kind of thing, or something quite different? (hint: Write down all you took from other living beings today. Then write down what a virus takes. Where would you put Carsonella, the bacterium who lives only in insect cells?)
+- *deep:* In the Copying Chain a pencil line got longer, though it did nothing. Do you need a living being for evolution, or only somebody who copies? (hint: Who did the copying, and who chose? Now ask the same about a virus.)
+- *big:* If people put a virus together from chemicals in bottles, have they made something alive? (hint: It was done with polio viruses in 2002. Does your answer change if you take another definition of life?)
+- *big:* We know only the life on Earth. How could we find out which things all life must have, and which are only the way it happened here? (hint: Imagine you had only ever seen bananas. What would you say a fruit is?)
+- *big:* One of the genes that built your placenta once belonged to a virus. Is it a virus's gene or yours? (hint: Who had it first? Who uses it now? And what about words we took over from another language, like shampoo, which came into English from Hindi?)
+- *big:* If nobody can say exactly where alive begins, is it still a good word? (hint: We can't say on which day a child stops being a child either, or at what minute the evening begins. And we use these words every day.)
 
 ## Story: The Tenth Pot
-*A made-up story. Nila, Kathir, Paatti and Dr Vasuki are imagined. The science is real. Tomato mosaic virus is a close relative of tobacco mosaic virus. They spread from plant to plant in sap, on hands and tools, and the leaves show a patchwork of light and dark green about ten days to two weeks later. Washing hands with soap between plants is the advice given to growers. The tomatoes are safe to eat. The reasoning that a poison should get weaker as it is passed on, while this sickness does not, is how Martinus Beijerinck argued in 1898 that the cause multiplies inside the plant. The Agricultural College and Research Institute in Madurai is a real college.*
+*Nila, Kathir, Paatti and Dr Vasuki are made up, but the science is real. The tomato mosaic virus is a close relative of the tobacco mosaic virus. They go from plant to plant in the sap, on hands and tools, and the patches show ten days to two weeks later. Growers are told to wash their hands with soap between plants. That a poison gets weaker when it is passed on, and this illness doesn't, is how Martinus Beijerinck in the Netherlands argued in 1898. The agricultural college in Madurai is a real college.*
 
 Paatti grew ten tomato plants on the terrace in Madurai, in ten grow bags, in one straight row along the parapet wall. Each bag stood on its own two bricks, so that no water ran from one to the next.
 
@@ -264,579 +477,614 @@ Paatti rang her old friend Dr Vasuki, who taught at the agricultural college, an
 
 'Tomato mosaic,' said Dr Vasuki at once. 'A virus. Far too small for your lens, or for my microscope either. You worked it out the way the first virus scientists did. A poison thins out. This does not. And you were lucky with the last three pots. By the end of the row there was little sap left on your fingers.'
 
-'So Kathir was right,' said Nila. 'It is alive.'
+'So Kathir was right,' said Nila. 'The virus is alive.'
 
 There was a pause on the line. 'In the dried sap on your fingers,' said Dr Vasuki, 'they do nothing at all. No feeding, no growing. You could keep that sap in a tin for years. Inside a leaf cell, the cell reads their instructions and builds thousands more. Are they alive? People in my college have argued about that since before I was a student. I change my mind about once a year.'
 
 'What about the tomatoes?' asked Kathir. 'Can we eat them?'
 
-'Certainly. These viruses fit a tomato cell. They do not fit yours.'
+'Certainly. To be copied they need things that only a plant cell has. Your cells don't have them.'
 
-After the call Nila sat on the terrace step and looked at her washed hands. The same thing had been on her fingers and in the leaf. On her fingers it was like dust. In the leaf it was like a living being. She could not make the two fit into one word, and she found that she did not mind.
+After the call Nila sat on the terrace step and looked at her washed hands. The same virus had been on her fingers and in the leaf. On her fingers they were like dust. In the leaf they were like living beings. She could not make the two fit into one word, and she found that she did not mind.
 
 Paatti picked six tomatoes from pot one and went down to make rasam.
 
-**For the parent:** A poison gets weaker each time it is passed on, because the same amount is shared out among more plants. The sickness in Paatti's row did not get weaker. So more of it was being made inside every plant. That is the mark of a virus: a cell copies them, so there is always as much as before. Nila also found that the same virus did nothing in dried sap on her fingers and was copied thousands of times inside a leaf cell. Whether to call them alive depends on which of those two places you look at.
+**For the parent:** A poison gets weaker each time it's passed on, because the same amount is shared out. The illness in Paatti's row didn't get weaker, so there had to be more of it in every plant than what had come in. That's how you can tell a virus: the cells make new ones. Nila also saw that the same virus did nothing on her fingers and was copied thousands of times in a leaf. Whether you call them alive depends on which of the two you look at.
 
-- Ask: A poison gets weaker as it is passed along. Why did the sickness in the row not get weaker?
-- Ask: Why did the sickness move down the row in order, and not jump to pot nine?
-- Ask: Why did washing with soap between plants protect pots eight, nine and ten?
-- Ask: On Nila's fingers the virus did nothing. In the leaf, they were copied. Would you call them alive? Why?
-- Ask: Dr Vasuki changes her mind about once a year. Is that a good or a bad thing in a scientist?
+- Ask: A poison gets weaker when it's passed along. Why didn't the illness in the row?
+- Ask: Why did the illness go down the row in order, and not jump to pot nine?
+- Ask: Why did it help to wash hands with soap between the plants?
+- Ask: On Nila's fingers the virus did nothing, and in the leaf they were copied. Would you call them alive? Why?
+- Ask: Dr Vasuki changes their mind about once a year. Is that good or bad for a scientist?
 
 ## Games
 ### g1 · Three Tokens: test 20 cases against NASA's definition (25 min)
-- **rules:** Each player takes three tokens: C, S and E. Shuffle the cards and put them in a pile, case side up.; One player reads the top card aloud.; Each player secretly chooses the tokens that the case passes, and hides them under a hand. On the count of three, everyone shows.; Turn the card over and read the back. A player whose tokens match the back scores one point.; If the back says 'argue', any player who gives a sensible reason for their choice scores the point.; After 20 cards, the player with the most points wins.; Playing alone: score one point for each card you match. Try to reach 13 out of 20, then play again another day.
-- **Printable cards: 20 case cards to cut out (the answer is on the back):** A cold virus particle on a door handle (back: C and E. They are chemical and their kind evolves. They do not keep themselves going, so no S.); A nose cell that a cold virus has entered (back: C, S and E. The infected cell feeds, makes energy and builds viruses. Some scientists say this is the living stage of the virus. Argue it.); A bacterium in a bowl of curd (back: C, S and E. They take in milk sugar, build their own parts, divide and evolve.); A candle flame (back: C and S. A flame is chemical and keeps going while wax lasts. A flame has no instructions to pass on, so no E.); A salt crystal growing in a salt pan (back: C only. A crystal adds more salt to its outside. It uses no energy to build itself and has no instructions that vary.); A mule, who cannot have young (back: C and S for certain. One mule cannot evolve, but horses and donkeys do. The definition is about a kind over generations. Argue E.); A dry ragi seed kept in a dabba for a year (back: C and E. The seed is paused, so S is 'not now, but they can'. Every biologist calls the seed alive. Argue S.); A computer virus (back: None. It is a pattern in a machine, with no chemistry of its own. It makes exact copies and changes only when a person rewrites it.); A chain message that says 'send this to 10 people' (back: E only, and argue it. People copy it, change it a little, and the catchier versions spread more. It is not chemical and does not sustain itself.); A prion: a wrongly folded protein that makes others fold wrongly (back: C only for most scientists. A prion has no genome. A 2010 study found that prion types can change and be selected, so E can be argued.); A viroid: a bare loop of RNA that plant cells copy (back: C and E. A viroid has no coat and makes no protein, yet their kind evolves. No S.); A mimivirus particle with about 1,000 genes (back: C and E. Even with 1,000 genes, a mimivirus has no ribosomes and makes no energy. No S.); A Carsonella bacterium, who lives only inside insect cells (back: C and E, and S in part. They have ribosomes but take most of what they need from the host. Biologists call them alive. Argue S.); A human red blood cell (back: C and S. A red blood cell uses sugar and keeps going for about 120 days. They have no genome and never divide, so no E.); A mitochondrion inside one of your cells (back: C and E. A mitochondrion has their own small genome and divides, but cannot live outside a cell. Lynn Margulis argued in 1967 that their ancestors were free bacteria, and DNA later showed she was right.); A worker honeybee, who almost never has young (back: C and S for certain. She almost never has young of her own, but her hive's kind evolves through her mother, the queen. Argue E.); A robot that builds exact copies of itself from scrap (imagined) (back: Argue all three. Is a machine a 'chemical system'? It may sustain itself. With exact copies, it cannot evolve.); A water bear dried up in a tuft of moss (back: C and E. Dried, a water bear does almost no chemistry, so S is 'not now, but they can'. Argue S.); The whole Earth: air, sea, rocks and living things together (back: C and S. Earth runs on sunlight, and its living things and rocks together keep the air fairly steady. There is only one Earth and it makes no copies, so no E.); The Sun (back: S only. The Sun keeps itself going for thousands of millions of years, by nuclear reactions and not chemical ones. The Sun makes no copies with small changes.)
-- **Printable tokens: 3 tokens for each player (make a set for everyone):** C: a chemical system; S: self-sustaining, keeps itself going; E: its kind can evolve
+- **rules:** The winner is the one with the most points after 20 cards. Each player takes three tokens: C, S and E. Shuffle the cards and put them in a pile with the names up.; One player reads the top card aloud.; Everyone secretly picks the tokens for the parts that the thing passes, and hides them under a hand. Count to three and show them together.; Turn the card and read the back. If your tokens match, you get one point.; If the back says argue, everyone who gives a good reason for their choice gets the point.; If you play alone, give yourself a point for each card that you get right. Try for 13 out of 20, and play again another day.
+- **Printable cards: 20 case cards to cut out (the answer is on the back):** A cold virus on a door handle (back: C and E. They are made of chemicals, and their kind evolves. But they don't keep themselves going, so no S.) [picture]; A cell in your nose with a cold virus in it (back: C, S and E. The cell feeds, makes energy and builds viruses. Some scientists say that this is the living virus. Argue it.); A bacterium in a bowl of curd (back: C, S and E. They take in milk sugar, build their own parts, divide and evolve.) [picture]; A candle flame (back: C and S. Wax and air turn into other chemicals, and it keeps going as long as there's wax. It has no instructions to pass on, so no E.) [picture]; A salt crystal growing in a salt pan (a shallow pond where sea water dries up) (back: None, most would say. More and more salt settles on the outside, but no new chemical is made. It uses no energy and has no instructions. Argue C, because salt is a chemical.) [picture]; A mule, who almost never has young (the mother is a horse, the father a donkey) (back: C and S for sure. One mule can't evolve, but horses and donkeys do, and the definition is about a kind over many generations. Argue E.) [picture]; A dry ragi seed that has been in a dabba for a year (back: C and E. Right now the seed does almost nothing, but give them water and they will. Every biologist calls a seed alive. Argue S.); A computer virus (a program that copies itself from one computer to another) (back: None. It's a pattern in a machine and not chemicals that act on each other. The copies are exact, and it changes only when a person rewrites it.); A chain message that says: send this to 10 people (back: E only, and argue it. People copy it and change a word or two, and the ones that people like best are sent on more. But it isn't chemical, and it does nothing by itself.); A prion (a protein folded the wrong way, who makes others fold wrongly too) (back: C only, most scientists say, because there's no genome. But in 2010 a team found that prions can change a little and that some spread better, so you can argue E.); A viroid (a bare ring of RNA that plant cells copy) (back: C and E. There's no coat and no gene, but the letters are copied with mistakes, so their kind evolves. No S.); A mimivirus, a giant virus with about 1,000 genes (back: C and E. Even with 1,000 genes they have no ribosomes and make no energy. No S.) [picture]; Carsonella (a bacterium with only 182 genes, who lives only in the cells of an insect) (back: C and E, and S partly. They build their own proteins but take nearly everything else from the insect. Most biologists call them alive. Argue S.); A red blood cell of yours (back: C and S. They use sugar and keep going for about 120 days. But they have thrown out their genome and never divide, so no E.) [picture]; A mitochondrion (one of the tiny parts in your cells that get energy out of food) (back: C and E. They have a small genome of their own and divide, but can't live outside a cell, so no S. Their ancestors were free bacteria. Lynn Margulis argued that in 1967, and DNA later showed she was right.) [picture]; A worker honeybee, who almost never has young (back: C and S for sure. She hardly ever lays an egg, but her mother, the queen, does, and so their kind evolves. Argue E.) [picture]; A robot that builds exact copies of itself from scrap metal (nobody has built one yet) (back: Argue all three. Is a machine a chemical system? Perhaps it keeps itself going. But if the copies are exact, it can't evolve.); A water bear dried up in a bit of moss (a tiny animal with eight legs) (back: C and E. Dried up they do almost nothing, but with a drop of water they walk again. Argue S.); The whole Earth, with air, sea, rocks and everyone who lives on it (back: C and S. It runs on sunlight, and living beings and rocks together keep the air much the same for a long time. But there's only one Earth and it makes no copies, so no E.); The Sun (back: S only. It has kept itself going for about 4,600 million years. But atoms themselves turn into other atoms in it, and we don't call that chemical. And it makes no copies.) [picture]
+- **Printable tokens: 3 tokens for each player (make a set for everyone):** C: chemicals that act on each other; S: keeps itself going; E: its kind can evolve
 - **s1 (5 min)**  
-  *Parent does:* 1. Cut out the 20 cards and the tokens. 2. Read NASA's definition aloud: life is a self-sustaining chemical system capable of Darwinian evolution. 3. Go through the three tokens with a curd bacterium as the example.  
-  *Parent says:* NASA's definition has three parts. C is for chemical system. S is for self-sustaining. E is for able to evolve. A curd bacterium passes all three.  
-  *Child mode:* Cut out the cards and tokens. C means chemical. S means keeps itself going. E means its kind can evolve.
-  - Ask: Why does a curd bacterium pass all three? (good: They are made of chemicals that act on each other.; They take in milk sugar and build their own parts.; They divide, and the copies can differ a little.)
+  *Parent does:* Cut out the cards and tokens, and go through the three tokens with a curd bacterium as an example.  
+  *Parent says:* Three questions decide everything in this game. Shall we try them on a curd bacterium first?  
+  *Know this first:* NASA is the American space agency. They look for life on other worlds, so they had to say what life is, and they use this sentence: life is a self-sustaining chemical system capable of Darwinian evolution. It has three parts. C is for chemical system: many chemicals act on each other and turn into new ones, as food does in your body. S is for self-sustaining: it keeps itself going, because it takes in energy and materials and keeps itself up with them. E is for evolution: there are copies, the copies differ a little, and some are copied more than others, so the kind changes over the generations.  
+  *Child mode:* Cut out the 20 cards. Cut out three tokens for each player, C, S and E. C means that its chemicals act on each other. S means that it keeps itself going. E means that its kind can change over the generations. Now try it with a bacterium in curd. Which tokens would you put down, and why?
+  - Ask: Which tokens did you put down for the curd bacterium, and why? (good: Chemicals act on each other in them.; They take in milk sugar and build their own parts from it.; They divide, and the two new ones can be a little different.)
+  - Note: A curd bacterium passes all three. The word virus comes up too: a virus is a set of instructions in a coat, and only a cell can copy them.
 - **s2 (15 min)**  
-  *Parent does:* 1. Read the top card aloud. 2. Everyone secretly chooses tokens. 3. Count to three and show. 4. Turn the card and read the back. 5. Give the points, and talk about any 'argue' card.  
-  *Parent says:* For each card, ask three questions. Is it made of chemicals acting on each other? Does it keep itself going? Can its kind change over generations?  
-  *Child mode:* Read the card. Choose your tokens in secret. Show them on three.
-  - Note: The backs give the usual answer, and several cards have no settled answer. Reward a good reason. The cards that pass exactly two parts are the most interesting ones.
+  *Parent does:* Play through the 20 cards, one at a time.  
+  *Parent says:* Ask three questions for every card. Do its chemicals act on each other? Does it keep itself going? Can its kind change over the generations?  
+  *Child mode:* Read the top card aloud. Everyone secretly picks the tokens for the parts it passes and hides them under a hand. Count to three and show. Now turn the card. If your tokens match the back, you get a point. If the back says argue, you get the point for a good reason. Go on till the pile is empty. Whoever has the most points wins.
+  - Note: The backs give the usual answer, but for some cards nobody has settled it. A good reason is worth more than a match.
 - **s3 (5 min)**  
-  *Parent does:* 1. Count the points. 2. Sort the cards into four heaps by how many parts they pass: none, one, two or three. 3. Ask which heap the virus is in, and what else is there.  
-  *Parent says:* Look at the heap that passes two parts. Which part does each one fail?  
-  *Child mode:* Count your points. Sort the cards by how many parts they pass. Which heap is the virus in? What else is there?
-  - Check: A candle flame and a cold virus each pass two of NASA's three parts. Which part does each one fail? → **The flame fails 'evolve', the virus fails 'self-sustaining'**
+  *Parent does:* Count the points and sort the cards by how many parts they pass.  
+  *Parent says:* Look at the heap that passes two parts. Which part does each of them fail?  
+  *Child mode:* Count your points. Then make four heaps: things that pass none of the three parts, one part, two parts and all three. In which heap is the cold virus? Who else is there, and which part do they fail?
+  - Check: Why is it useful that NASA's definition has three parts and not only one? → **One part alone would let in things that nobody calls alive**
 ### g2 · Who Fits Whom? Match each virus to their host (20 min)
-- **rules:** Round 1, face up. Lay all 24 cards face up. Take turns to pick a virus card and the host card you think fits. Check the answer sheet. A right pair scores one point and is taken off the table. A wrong pair goes back.; Round 2, face down. Shuffle all 24 cards and lay them face down in a grid of 4 rows and 6 columns.; On your turn, turn over two cards. If they are a virus and their own host, keep the pair and take another turn. If not, turn them back.; When all the cards are taken, the player with the most pairs wins.; Playing alone: count how many turns you need to clear the grid. Try to beat your count next time.
-- **Printable cards: 24 cards to cut out: 12 viruses and 12 hosts:** VIRUS: Tobacco mosaic virus. A stiff rod. Spreads in sap on hands and tools.; HOST: Tomato, tobacco and chilli plants; VIRUS: T4 phage. Looks like a tiny moon lander. Injects DNA through a tail.; HOST: The gut bacterium E. coli; VIRUS: Rabies virus. Bullet-shaped. Travels in saliva through a bite.; HOST: Dogs, bats, humans and other mammals; VIRUS: Measles virus. Spreads through the air. A vaccine protects against them.; HOST: Humans only; VIRUS: Bhendi yellow vein mosaic virus. Turns leaf veins yellow.; HOST: Ladies' finger plants, carried there by whiteflies; VIRUS: Banana bunchy top virus. Makes the top leaves short, narrow and bunched.; HOST: Banana plants, carried there by aphids; VIRUS: White spot syndrome virus. Leaves white spots on the shell.; HOST: Prawns, shrimps and crabs; VIRUS: Foot-and-mouth disease virus. Causes blisters on mouths and hooves.; HOST: Cows, buffaloes, goats, sheep and pigs; VIRUS: Mimivirus. A giant virus with about 1,000 genes.; HOST: An amoeba, a single-celled being that lives in water; VIRUS: Sputnik. A small virus who needs a giant virus.; HOST: The copying factory of a mimivirus, inside an amoeba; VIRUS: Pod borer virus (HaNPV). Farmers spray them on chickpea and cotton.; HOST: Caterpillars of the pod borer moth; VIRUS: Canine parvovirus. Vets vaccinate puppies against them.; HOST: Dogs, and puppies most of all
-- **Printable score sheet: Answer sheet: the 12 pairs:** Tobacco mosaic virus: tomato, tobacco and chilli plants; T4 phage: the gut bacterium E. coli; Rabies virus: dogs, bats, humans and other mammals; Measles virus: humans only; Bhendi yellow vein mosaic virus: ladies' finger plants, by whiteflies; Banana bunchy top virus: banana plants, by aphids; White spot syndrome virus: prawns, shrimps and crabs; Foot-and-mouth disease virus: cows, buffaloes, goats, sheep and pigs; Mimivirus: an amoeba; Sputnik: the copying factory of a mimivirus; Pod borer virus: caterpillars of the pod borer moth; Canine parvovirus: dogs
+- **rules:** Round 1: lay all 24 cards on the table so that you can read them. Take turns. Pick a virus and the host that you think belongs to them, and look at the answer sheet. If you're right, you get one point and the pair leaves the table. If not, both cards go back.; Round 2: shuffle all 24 cards and lay them face down, in 4 rows of 6.; When it's your turn, turn over two cards. If they are a virus and their host, keep them and go again. If not, turn them back, and the next player goes.; When all cards are gone, the player with the most pairs wins.; If you play alone, count your turns, and try to need fewer next time.
+- **Printable cards: 24 cards to cut out: 12 viruses and 12 hosts:** VIRUS: Tobacco mosaic virus. A stiff little rod. Goes round in plant sap, on hands and tools.; HOST: Tomato, tobacco and chilli plants; VIRUS: T4 phage. Looks like a tiny spaceship on legs. Puts their DNA in through a tail.; HOST: E. coli, a bacterium in the gut; VIRUS: Rabies virus. Shaped like a bullet. Passed on in spit, through a bite.; HOST: Dogs, bats, humans and other mammals; VIRUS: Measles virus. Goes through the air when somebody coughs. There's a vaccine, given to children.; HOST: Humans; VIRUS: Bhendi yellow vein mosaic virus. Turns the veins of leaves yellow.; HOST: Ladies' finger plants. Whiteflies carry the virus; VIRUS: Banana bunchy top virus. Makes the top leaves short, narrow and bunched.; HOST: Banana plants. Aphids carry the virus; VIRUS: White spot syndrome virus. Makes white spots on a shell.; HOST: Prawns, shrimps and crabs; VIRUS: Foot-and-mouth disease virus. Makes blisters on mouths and hooves.; HOST: Cows, buffaloes, goats, sheep and pigs; VIRUS: Mimivirus. A giant virus, as big as the food this host likes to eat.; HOST: An amoeba, a single cell who lives in water and eats bacteria; VIRUS: Sputnik. A small virus who needs a giant virus.; HOST: An amoeba in which a mimivirus is being copied; VIRUS: Pod borer virus (HaNPV). Farmers spray them on chickpea and cotton.; HOST: Caterpillars of the pod borer moth; VIRUS: Canine parvovirus. A vet gives puppies a vaccine against them.; HOST: Dogs, and puppies most of all
+- **Printable score sheet: Answer sheet: the 12 pairs:** Tobacco mosaic virus: tomato, tobacco and chilli plants; T4 phage: E. coli, a bacterium in the gut; Rabies virus: dogs, bats, humans and other mammals; Measles virus: humans; Bhendi yellow vein mosaic virus: ladies' finger plants; Banana bunchy top virus: banana plants; White spot syndrome virus: prawns, shrimps and crabs; Foot-and-mouth disease virus: cows, buffaloes, goats, sheep and pigs; Mimivirus: an amoeba; Sputnik: an amoeba in which a mimivirus is being copied; Pod borer virus: caterpillars of the pod borer moth; Canine parvovirus: dogs, and puppies most of all
 - **s1 (3 min)**  
-  *Parent does:* 1. Cut out the 24 cards. 2. Lay the 12 virus cards face up. 3. Ask how many of these twelve can infect a human, and why your child thinks so.  
-  *Parent says:* Here are twelve real viruses. How many of them do you think can infect a human? Why?  
-  *Child mode:* Cut out the cards. Lay out the 12 virus cards. Guess how many can infect a human. Say why.
-  - Note: The answer is two: rabies and measles. Most children guess far more.
+  *Parent does:* Cut out the cards and let your child guess how many of the twelve viruses can make a human ill.  
+  *Parent says:* Here are twelve real viruses. How many of them do you think can get into a human? Why?  
+  *Know this first:* A virus is a set of instructions in a coat, so small that you can't see them. By themselves they can do nothing. They need a living cell that copies them, and a cell in which that works is called a host cell. The living being it belongs to is the host. No virus can use every kind of cell.  
+  *Child mode:* Cut out the 24 cards. Lay the 12 virus cards in front of you and read them. How many of these viruses can get into a human, do you think? Say a number and your reason.
+  - Note: It's two, rabies and measles. Most children guess many more. Foot-and-mouth disease has very rarely been found in a person too.
 - **s2 (7 min)**  
-  *Parent does:* 1. Lay all 24 cards face up. 2. Take turns to pair a virus with a host, using the clue on the card. 3. Check each pair on the answer sheet. 4. Go on until all 12 pairs are found.  
-  *Parent says:* Read the clue on the virus card. Which host fits? If you are not sure, which hosts can you rule out?  
-  *Child mode:* Lay all the cards face up. Pick a virus and the host you think fits. Check the answer sheet. Keep the right pairs.
-  - Ask: Why can the banana virus not infect the person who eats the banana? (good: The virus's coat fits a receptor in banana cells, and our cells have no such receptor.; The key does not fit any lock on our cells.)
+  *Parent does:* Play round 1 with all cards face up, and check each pair on the answer sheet.  
+  *Parent says:* Read the hint on the virus card. Who could it be? And who can't it be?  
+  *Know this first:* Why does a virus have only certain hosts? An animal cell has proteins on the outside that catch things the cell needs. They are called receptors. If a part of the virus happens to fit a receptor, like a key in a lock, they can get in, and otherwise not.  
+  *Child mode:* Lay all 24 cards on the table so that you can read them. Take turns. Pick a virus and the host you think belongs to them, and look at the answer sheet. If you're right, you get a point and take the pair away. If not, put both back. Go on till all 12 pairs are found.
+  - Ask: Why can't the banana virus get into the person who eats the banana? (good: Our cells don't have the helpers that the virus needs.; There's no receptor on our cells that they fit.)
+  - Tried it? See why: In plants it goes differently. The virus gets in through a small wound or with an insect who sucks sap, and then needs helper proteins that only certain plants have.
 - **s3 (10 min)**  
-  *Parent does:* 1. Shuffle and lay the cards face down in 4 rows of 6. 2. Take turns to turn over two cards. 3. Keep a pair if the virus matches the host. 4. Count the pairs at the end.  
-  *Parent says:* Now it is a memory game. A pair is a virus and their own host. What decides which host a virus can enter?  
-  *Child mode:* Lay the cards face down in 4 rows of 6. Turn over two. Keep them if the virus fits the host. Count your pairs at the end.
-  - Check: The measles virus infects humans but not dogs. Why? → **The virus's coat fits a receptor on human cells only**
+  *Parent does:* Play round 2 as a memory game.  
+  *Parent says:* Now you need your memory too. Which host goes with this virus?  
+  *Child mode:* Shuffle all the cards and lay them face down in 4 rows of 6. Turn over two. If they are a virus and their host, keep them and go again. If not, turn them back. When all the cards are gone, whoever has the most pairs wins.
+  - Check: The measles virus gets into human cells but not into a dog's. Why? → **The virus fits receptors on human cells, and a dog's are a little different**
 
 ## Experiments
 ### e1 · The Copying Chain: what happens when copies are copied? (45 min)
-- **question:** If a line is copied from copy to copy for ten generations, how far does it change? And what happens if, in every generation, only the longest of three copies is copied again?
-- **predict:** Guess first. After ten copies of copies, will the last line be the same length as the first, a little different or very different? Will the copies made straight from the original end up closer to it, or further away? In part 2, where you keep the longest of three each time, how long will the line be after eight generations? Write your three guesses and the reason for each.
-- **fair test:** The same person draws every line, with the same pencil, on slips of the same size. Look at the parent line for a slow count of three, turn it face down, and only then draw. Never lay two slips side by side while drawing. In part 1, change only what is copied: the last copy in chain A, and the original in set B. Do not measure any line until all the drawing is finished, so that the numbers cannot guide your hand.
-- **safety:** Cut the paper strips with care, or ask a grown-up to cut them.
-- **record:** Fill in the table with every measurement. Draw a line graph with the generation along the bottom and the length up the side, with one line for chain A and one for part 2. Mark set B as dots. Then write three sentences: what you thought would happen, what you saw, and why you think it happened.
+- **question:** If you copy a line, then copy the copy, and go on like that ten times, how much will the line change? And what happens if you always keep the longest of three copies?
+- **predict:** Guess before you draw anything. You start with a line of 100 millimetres. After ten copies of copies, will the last line be just as long, a little different or very different? If you copy the first line ten times instead, will those copies be closer to 100 or further away? And if you always keep the longest of three, how long will the line be after eight rounds? Write down your three guesses and why you think so.
+- **fair test:** The same person draws all the lines, with the same pencil, on strips of the same size. Look at the line while you count slowly to three, turn it face down, and only then draw. Never lay two strips side by side while you're drawing. And don't measure anything until all the drawing is done, because if you know the numbers, your hand will try to put them right.
+- **safety:** Scissors are sharp, so cut away from your fingers, or ask a grown-up to cut the strips.
+- **record:** Write all the lengths in the table. Then draw a line graph, with the number of the copy along the bottom and the length up the side. Draw one line for chain A and one for part 2, and put dots for set B. Under it write three sentences: what you thought would happen, what you saw, and why you think it came out like that.
 - **results table:** Generation | Chain A: copy of the last copy (mm) | Set B: copy of the original (mm) | Part 2: the longest of three (mm)
 - **s1 (6 min)**  
-  *Parent does:* 1. Cut 8 sheets of A4 paper lengthwise into 6 strips each. 2. On one strip, rule a straight line exactly 100 millimetres long. 3. Write 'Original' on the back. 4. Number the backs of ten strips A1 to A10, and ten more B1 to B10.  
-  *Parent says:* We are going to copy this line by eye, many times. First we need a pile of strips and one line that is exactly 100 millimetres long.  
-  *Child mode:* Cut the paper into long strips. Rule one line 100 mm long. Write 'Original' on its back. Number ten strips A1 to A10. Number ten more B1 to B10.
-  - Note: Each strip is about 3.5 centimetres wide and 30 centimetres long. You need about 45 strips in all. Paper already used on one side is fine.
+  *Parent does:* Cut 8 sheets lengthwise into 6 strips each, rule the 100 millimetre line, and number the strips.  
+  *Parent says:* We're going to copy this one line many times. First we need a pile of strips.  
+  *Know this first:* Why do we copy a line? When a cell copies the instructions of a virus, or the cell's own, small mistakes come in. You can't watch that, it's far too small. But with a pencil line you can see what copying mistakes do. We chose 100 millimetres only because it's easy to compare with.  
+  *Child mode:* Cut 8 sheets of A4 paper the long way, into 6 strips each, about 3 and a half centimetres wide. On one strip draw a line with the ruler, exactly 100 millimetres long, and write Original on the back. On the backs of ten other strips write A1 to A10, and on ten more B1 to B10. Keep the rest for part 2.
+  - Note: You need 45 strips: one original, 10 for chain A, 10 for set B and 24 for part 2. Eight sheets give 48. Paper that's used on one side is fine.
 - **s2 (4 min)**  
-  *Parent does:* 1. Explain chain A and set B. 2. Ask for the first two guesses and their reasons. 3. Explain part 2. 4. Ask for the third guess and its reason. 5. Write all three down.  
-  *Parent says:* In chain A you copy the last copy each time. In set B you copy the original each time. Which will end closer to 100 millimetres? Why do you think so?  
-  *Child mode:* Guess how much the line changes in chain A. Guess which stays closer, A or B. Guess how long the line gets in part 2. Say why each time. Write it down.
-  - Ask: Why do you think so? (good: Small mistakes will add up in chain A, because each copy starts from the last mistake.; In set B every copy starts from the right length, so the mistakes cannot add up.)
-  - Note: Do not correct the guesses. Many children expect the mistakes to cancel out, so that chain A ends near 100.
+  *Parent does:* Explain what will be copied from what, and write down three guesses.  
+  *Parent says:* In which one will the lines stay closer to 100? Why do you think so?  
+  *Know this first:* You'll do it in three ways. In chain A you copy the first line, then you copy that copy, then the copy of the copy, up to ten. In set B you also draw ten, but you go back to the first line every time. In part 2 you draw three copies, keep only the longest, and then copy that one three times. You do this for eight rounds.  
+  *Child mode:* Make three guesses and write them down with your reasons. How long will the last line of chain A be? Which lines will stay closer to 100, the ones in chain A or the ones in set B? And how long will the line be at the end of part 2?
+  - Note: Don't correct the guesses. Many children think that the mistakes even out in chain A, and some think that nothing can happen in part 2.
 - **s3 (6 min)**  
-  *Parent does:* 1. Your child looks at the original for a slow count of three. 2. They turn it face down. 3. They draw a freehand line of the same length on strip A1. 4. They copy A1 onto A2 in the same way, then A2 onto A3, up to A10.  
-  *Parent says:* Look at the line and count slowly to three. Turn it over. Now draw a line of the same length. Each new line is copied from the one you have just drawn.  
-  *Child mode:* Look at the line for a count of three. Turn it face down. Draw the same length on the next strip. Copy each new line from the last one.
-  - Note: Draw freehand, without the ruler. Keep the finished strips face down in a pile, so only the newest parent is ever seen.
+  *Parent does:* Draw chain A, each line from the one before, without a ruler.  
+  *Parent says:* Look at the line and count slowly to three. Turn it over. Now draw one just as long.  
+  *Child mode:* Put the original in front of you and look at the line while you count slowly to three. Turn it face down. Now draw a line of the same length on strip A1, without a ruler. Then look at A1, turn it over and copy it on A2, and go on like this up to A10. Each time you look only at the line you drew last.
+  - Note: Put the finished strips away face down, so your child sees only the last one. Nobody measures yet.
 - **s4 (5 min)**  
-  *Parent does:* 1. Put the original face up. 2. Your child looks for a count of three and turns it face down. 3. They draw the line on strip B1. 4. They repeat this for B2 to B10, looking at the original each time.  
-  *Parent says:* Now every line is copied from the original. Look, count to three, turn it over and draw. Do this ten times.  
-  *Child mode:* Now copy the original every time. Look, count to three, turn it over, draw. Do this for B1 to B10.
-  - Note: Set B is the control. It shows how big one copying mistake is, when mistakes cannot add up.
+  *Parent does:* Draw set B, every line from the original.  
+  *Parent says:* Now go back to the first line every time.  
+  *Know this first:* Why do we need a second set? If the lines in chain A change, we want to know if that's because you copied copies, or only because nobody can draw a perfect line. In set B you draw just as many lines with the same hand, but none of them is a copy of a copy.  
+  *Child mode:* Take the original again. Look and count to three, turn it over, and draw the line on B1. Then look at the original again and draw B2, and go on up to B10. This time you always look at the original, and never at your last copy.
 - **s5 (10 min)**  
-  *Parent does:* 1. Start from the original again. 2. Your child draws three copies of it on three strips, looking afresh before each one. 3. Line up the left ends of the three lines and keep the longest. 4. Write 'P1' on its back. 5. Draw three copies of P1 and keep the longest as P2. 6. Go on until P8.  
-  *Parent says:* This time the rule is that only the longest copy gets copied again. Draw three copies, keep the longest, and copy that one. We do this for eight generations.  
-  *Child mode:* Draw three copies of the parent. Line up their ends. Keep the longest and name it P1. Copy P1 three times. Keep the longest again. Go on to P8.
-  - Ask: You are trying to draw every line the same length. So can the line still get longer? (good: Yes, because some copies come out a bit long by mistake, and we keep those.; Each kept mistake becomes the new starting point.)
-  - Note: Your child should still try to copy each line exactly. They must not draw longer on purpose. Put the two copies that were not kept in a separate pile.
+  *Parent does:* Draw three copies each time, keep the longest and copy that one, for eight rounds.  
+  *Parent says:* Try to draw each line just as long as the one you look at. We keep the longest and put the other two away.  
+  *Child mode:* Start with the original again. Draw three copies, and look at the original afresh before each one. Lay the three strips one below the other so that the lines start at the same place, and keep the longest. Write P1 on its back and put the other two away. Now make three copies of P1 and keep the longest, that's P2. Go on up to P8. Don't draw longer on purpose, try to copy exactly!
+  - Ask: You try to draw every line just as long as the last. So what do you think the line will do? (good: Stay the same, because I copy it exactly.; Get longer, because some come out long and we keep those.)
 - **s6 (8 min)**  
-  *Parent does:* 1. Now bring out the ruler. 2. Measure A1 to A10, B1 to B10 and P1 to P8 in millimetres, from end to end in a straight line. 3. Write each length in the table. 4. For chain A and for set B, find the line that is furthest from 100 millimetres.  
-  *Parent says:* Now we measure. Which line in chain A is furthest from 100 millimetres? Which line in set B is furthest? Which of the two gaps is bigger?  
-  *Child mode:* Measure every line in millimetres. Write each one in the table. Find the line furthest from 100 in chain A. Find the furthest in set B.
-  - Note: Set B lines usually stay within about 10 millimetres of 100. Chain A usually wanders 15 to 40 millimetres away. A chain can also wander away and come back. If chain A ends within 5 millimetres of 100, look at its furthest point, or draw a second chain.
+  *Parent does:* Measure every line and write the numbers in the table.  
+  *Parent says:* Now we may measure. Which line in chain A is furthest away from 100?  
+  *Child mode:* Now take the ruler. Measure all the lines, A1 to A10, B1 to B10 and P1 to P8, in millimetres, and write the numbers in the table. In chain A, which line is furthest away from 100, and by how much? And in set B?
+  - Note: In set B the lines are mostly within about 10 millimetres of 100. In chain A they often get 15 or more away. A chain can also wander off and come back by chance, so look at its furthest line and not only at the last. If your child's hand draws every line a bit short, chain A gets shorter and shorter, and then part 2 grows only a little or not at all. That's a real result too: compare part 2 with chain A, and it will still be the longer one.
 - **s7 (6 min)**  
-  *Parent does:* 1. Your child draws a line graph of chain A and of part 2. 2. Ask for the three sentences. 3. Ask who did the copying and who did the choosing. 4. Only then read the explanation cards together.  
-  *Parent says:* Say what you thought would happen, what you saw, and why. Then tell me this. Did the line copy itself? Who copied it, and who chose the longest?  
-  *Child mode:* Draw the graph, or lay the strips side by side in order. Say what you thought would happen, what you saw, and why.
-  - Ask: Why did chain A wander further than set B? (good: In chain A each mistake was copied into the next line, so mistakes added up.; In set B each copy started again from the true length.)
-  - Ask: In part 2 the line got longer every generation. Did the line do anything to make that happen? (good: No. I copied it and I chose the longest.; It only needed copies, small mistakes and a rule about which copy is kept.)
-  - Note: In part 2, expect a gain of about 3 to 8 millimetres in most generations, so about 130 to 160 millimetres at P8. This is the main idea of the unit. A virus genome is copied by a cell, with small mistakes, and the virus's surroundings 'keep' the copies that get into more cells.
-  - Check: In part 2 of the Copying Chain, the line grew longer each generation. What made it grow? → **Small copying mistakes, and keeping the longest copy**
+  *Parent does:* Draw the graph and talk about who did the copying and who did the choosing.  
+  *Parent says:* Did the line copy itself? Who copied it, and who chose the longest?  
+  *Child mode:* Draw the graph, or simply lay the strips next to each other in order. What did you think would happen, and what did you see? Why, do you think?
+  - Ask: Why did chain A go further away from 100 than set B? (good: In chain A every mistake was copied along, and the next mistake came on top of it.; In set B I started from the right length every time.)
+  - Ask: In part 2, did the line do anything to get longer? (good: It didn't. I copied it, and I chose the longest.; It only took copies, small mistakes and somebody who chooses.)
+  - Note: In part 2 the line often gets 3 to 8 millimetres longer in each round. That's the most important idea in the lesson. A cell copies a virus's genome with small mistakes, and the copies that get into more cells are the ones that are kept. Nobody has to draw longer on purpose.
+  - Check: In part 2 the lines you kept became longer over the rounds. What made that happen? → **Small copying mistakes, and keeping the longest each time**
 ### e2 · Two Liquids: what can water dissolve, and what can oil dissolve? (40 min)
-- **question:** Does cooking oil dissolve the same things that water dissolves?
-- **predict:** Guess first, for each of the four things: salt, sugar, turmeric and ghee. Will it dissolve in water? Will it dissolve in oil? Write eight guesses as a tick or a cross, and give a reason for at least two of them.
-- **fair test:** Change only the liquid. Use the same amount of liquid in every glass, 2 tablespoons. Use the same small amount of each thing, a quarter of a teaspoon. Stir each glass 30 times, and wait the same 5 minutes before you look. Use a clean, dry spoon for each glass, because one drop of water in the oil changes the result.
-- **safety:** Wipe up spilt oil at once, because an oily floor is slippery. The oil can be strained and used for cooking the same day.
-- **record:** Fill in the table. For each glass, write what you saw: gone and clear, clear but coloured, cloudy, lying at the bottom, or floating. Then write three sentences: what you thought would happen, what you saw, and what pattern you found.
+- **question:** Do the same things dissolve in oil as in water?
+- **predict:** Guess before you stir. You have four things: salt, sugar, turmeric and ghee. Which will dissolve in water, and which in oil? Write a tick or a cross for each, so that's eight guesses, and give a reason for at least two.
+- **fair test:** Only the liquid is different. Everything else stays the same: 2 tablespoons of liquid in every glass, a quarter of a teaspoon of each thing, 30 stirs, and 5 minutes of waiting. Use a clean, dry spoon for each glass, because even a drop of water in the oil can change what you see.
+- **safety:** If oil drops on the floor, wipe it up at once, because you can slip on it. You can strain the oil and cook with it the same day.
+- **record:** Fill in the table. For each glass write what you see: clear, clear with a colour, cloudy, something lying at the bottom, or something floating. Then write three sentences: what you thought would happen, what you saw, and what the things that dissolve in oil have in common.
 - **results table:** Thing added | In water: what I saw | In oil: what I saw | Dissolved in water? | Dissolved in oil?
 - **s1 (6 min)**  
-  *Parent does:* 1. Set out 8 clear glasses in two rows of four. 2. Put 2 tablespoons of water in each glass of the back row. 3. Put 2 tablespoons of oil in each glass of the front row. 4. Write salt, sugar, turmeric and ghee on four slips and lay one in front of each pair.  
-  *Parent says:* We have two liquids, water and oil. We will stir the same four things into each. Let's set out the glasses first.  
-  *Child mode:* Set out 8 glasses in two rows. Put 2 tablespoons of water in four. Put 2 tablespoons of oil in four. Label the four pairs.
-  - Note: The glasses and spoons must be dry before the oil goes in. If you have only 4 glasses, do the water round first, then wash and dry them well.
+  *Parent does:* Set out 8 dry glasses, four with water and four with oil.  
+  *Parent says:* We have two liquids, and we'll stir the same four things into each.  
+  *Child mode:* Put 8 small dry glasses in two rows of four. Pour 2 tablespoons of water into each glass in the back row, and 2 tablespoons of oil into each glass in the front row. Write salt, sugar, turmeric and ghee on four slips, and put one in front of each pair.
+  - Note: If you have only 4 glasses, do all the water ones first, and wash and dry the glasses very well before the oil goes in.
 - **s2 (4 min)**  
-  *Parent does:* 1. Ask what 'dissolve' means. 2. Ask for the eight guesses. 3. Ask for a reason for at least two of them. 4. Your child writes the guesses down.  
-  *Parent says:* When something dissolves, it spreads through the liquid in pieces too small to see. Which of these four will dissolve in water? Which in oil? Why do you think so?  
-  *Child mode:* Guess for each thing. Will it dissolve in water? Will it dissolve in oil? Write a tick or a cross. Give a reason for two of them.
-  - Ask: Why do you think so? (good: Salt and sugar vanish in water when we cook, so I think water dissolves them.; Ghee is oily, so I think it will mix with oil and not with water.)
-  - Note: Do not correct the guesses. Most children are sure about water, and are guessing about oil.
+  *Parent does:* Talk about what dissolving means, and write down eight guesses.  
+  *Parent says:* Which of the four will dissolve in water? And which in oil? Why do you think so?  
+  *Know this first:* When something dissolves, it comes apart into pieces so small that you can't see them, and they spread all through the liquid. The liquid stays clear, so you can look through it, though it may get a colour. If it's cloudy, or if something lies at the bottom or floats on top, then it hasn't dissolved, or not all of it has.  
+  *Child mode:* Make your eight guesses. For each of the four, will it dissolve in water? Will it dissolve in oil? Write a tick or a cross, and give your reason for two of them.
+  - Ask: Why do you think so? (good: I've seen it in the kitchen.; Ghee is greasy, and so is oil.)
+  - Note: Don't correct anything yet.
 - **s3 (8 min)**  
-  *Parent does:* 1. Add a quarter teaspoon of salt to the first glass of water. 2. Stir 30 times. 3. Do the same with sugar, turmeric and ghee in the other three glasses of water. 4. Leave them to stand.  
-  *Parent says:* Stir each one 30 times, and count aloud. What do you see happening in each glass as you stir?  
-  *Child mode:* Add salt to the first glass of water. Stir 30 times. Do the same with sugar, turmeric and ghee. Leave them to stand.
-  - Note: In a cold room, ghee stays in hard lumps in water. That is fine. It is a real result.
+  *Parent does:* Stir each of the four into its glass of water, 30 times.  
+  *Parent says:* Count aloud while you stir. What's going on in each glass?  
+  *Know this first:* Each glass gets the same number of stirs, or you couldn't compare them. We chose 30 because that gives even slow things a good chance.  
+  *Child mode:* Put a quarter of a teaspoon of salt into the first glass of water and stir 30 times. Do the same with sugar, turmeric and ghee in the other three glasses of water, each with a clean spoon. Then let them stand.
+  - Note: In a cold room the ghee stays in hard lumps. That's fine.
 - **s4 (8 min)**  
-  *Parent does:* 1. Take a dry spoon. 2. Add a quarter teaspoon of salt to the first glass of oil and stir 30 times. 3. Do the same with sugar, turmeric and ghee. 4. Leave them to stand, and note the time.  
-  *Parent says:* Now the same four things go into oil, with a dry spoon. Watch closely. Is the oil doing what the water did?  
-  *Child mode:* Take a dry spoon. Add salt to the first glass of oil. Stir 30 times. Do the same with sugar, turmeric and ghee. Note the time.
-  - Note: If the ghee is hard, it mixes into the oil slowly. Give that glass 10 minutes and stir again.
+  *Parent does:* Stir the same four into oil with a dry spoon.  
+  *Parent says:* Is the same thing going on in the oil?  
+  *Child mode:* Take a dry spoon. Put a quarter of a teaspoon of salt into the first glass of oil and stir 30 times. Do the same with sugar, turmeric and ghee in the other three, each with a dry spoon. Then look at the clock and write down the time.
+  - Note: If the ghee is hard, give that glass 10 minutes and stir it again.
 - **s5 (8 min)**  
-  *Parent does:* 1. Wait 5 minutes from the last stir. 2. Hold white paper behind each glass. 3. For each glass, your child says whether the liquid is clear or cloudy, and whether anything lies at the bottom or floats. 4. They fill in the table.  
-  *Parent says:* Look through the side of each glass. Is the liquid clear or cloudy? Has it changed colour? Is anything lying at the bottom or floating on top?  
-  *Child mode:* Wait 5 minutes. Hold white paper behind each glass. Is the liquid clear or cloudy? Is anything at the bottom? Fill in the table.
-  - Note: Turmeric is the hard one. In both liquids some powder settles, because turmeric powder is mostly plant fibre and starch. Look at the liquid above the powder. The oil is clear and strongly yellow, because the yellow colour has dissolved. The water is cloudy and pale, because fine bits are floating in it without dissolving.
+  *Parent does:* Wait 5 minutes, then look at every glass against white paper and fill in the table.  
+  *Parent says:* Look through the side of each glass. Can you see through it? Has it got a colour? Is something at the bottom or on top?  
+  *Child mode:* Wait 5 minutes. Then hold a sheet of white paper behind each glass and look through the side. Is the liquid clear or cloudy? Has it got a colour? Is anything lying at the bottom, or floating? Write it in your table.
+  - Note: Turmeric is the hard one. Some powder lies at the bottom in both, because most of turmeric is plant fibre and starch. So look at the liquid above the powder. In oil it's clear and yellow, because the yellow colour has dissolved. In water it's cloudy, because fine bits are floating in it.
 - **s6 (6 min)**  
-  *Parent does:* 1. Ask for the three sentences. 2. Ask what pattern your child sees in the table. 3. Ask what a living cell on a world with oily lakes could not use. 4. Only then read the explanation together.  
-  *Parent says:* What did you think would happen, and what did you see? Which things did water dissolve, and which did oil dissolve? Do you see a pattern?  
-  *Child mode:* Say what you thought would happen. Say what you saw. Which things did water dissolve? Which did oil dissolve?
-  - Ask: What pattern do you see? (good: Water dissolved salt and sugar, and oil did not.; Oil dissolved the ghee and the yellow of the turmeric, and water did not.)
-  - Ask: Titan's lakes are an oily liquid with no water. Could a living thing there use salt and sugar as our cells do? (good: No, because salt and sugar would lie at the bottom and never meet.; It would need other chemicals that dissolve in that liquid.)
-  - Note: Chemists say 'like dissolves like'. Water dissolves salts and sugars. Oily liquids dissolve fats and oily colours. Your cells are full of salts, sugars, proteins and DNA dissolved in water. The membrane round each cell is made of fat, which is why the water inside does not dissolve it away.
-  - Check: In Two Liquids, salt vanished in water but lay at the bottom of the oil. What does that tell us about life in an oily lake? → **It would need chemicals that dissolve in that liquid**
+  *Parent does:* Look for a pattern in the table, and think about the lakes of Titan.  
+  *Parent says:* Which things went into the water, and which into the oil? What do the ones in the oil have in common?  
+  *Know this first:* Titan is the largest moon of Saturn. It's about 180 degrees below zero there, and the lakes are of liquid methane, which is the main gas in our kitchen pipes and CNG buses, only so cold that it's a liquid. Methane behaves much more like oil than like water.  
+  *Child mode:* Look at your table. What did you think would happen, and what did you see? Which things did the water dissolve, and which did the oil? Now think of a lake on Titan, where the liquid is more like oil. Your own cells are full of salt and sugar. Could a living being in that lake use them as you do?
+  - Ask: What pattern do you see? (good: Salt and sugar went into the water and not into the oil.; The greasy ghee and the yellow of the turmeric went into the oil.)
+  - Ask: Could a living being in a lake on Titan use salt and sugar as we do? (good: Hardly. They would lie at the bottom and never meet anything.; They'd need other things, which dissolve in that liquid.)
+  - Note: People say like dissolves like. In water and in salt there are electric charges, plus and minus, which pull at each other, and sugar has small ones too. Oil and ghee have hardly any, so they mix with each other and leave the salt alone. The skin of our cells is made of fat, and that's why the water in and around them doesn't dissolve it.
+  - Check: The salt was gone in the water but lay at the bottom of the oil. What does that tell you about life in an oily lake? → **They would need chemicals that dissolve in that liquid**
 
 ## Activities
 ### a1 · Live, Killed or Inactivated? The words on a vaccination card (15 min)
-- **record:** Make a table with three columns: 'live, weakened virus', 'inactivated virus' and 'one part of a virus'. Write each of your vaccines against viruses in the right column.
+- **record:** Make a table with three columns: live but weakened, inactivated, and one part of a virus. Write each of your vaccines against a virus in the right one.
 - **s1 (5 min)**  
-  *Parent does:* 1. Find the vaccination card. 2. Read the names aloud together. 3. Use this list to sort them. Polio drops, measles and rubella, and rotavirus drops hold live, weakened viruses. The polio injection, the rabies injection and Covaxin hold inactivated viruses. The hepatitis B vaccine holds one protein of the virus. 4. Leave out BCG, DPT and tetanus, which are against bacteria.  
-  *Parent says:* A vaccine shows your body a virus safely, so your body learns to recognise them. Let's see which kind each of your vaccines is.  
-  *Child mode:* Find your vaccination card. Read the names. Sort the virus vaccines into three groups: live weakened virus, inactivated virus, one part of a virus. Use the list to help you.
-  - Note: On the card, polio drops are OPV, the polio injection is IPV or fIPV, and measles and rubella is MR or MMR. 'Weakened' means the virus has been changed so that they are copied only a little and cause no illness in a healthy child.
+  *Parent does:* Read the vaccination card together and sort the vaccines against viruses into three columns.  
+  *Parent says:* Shall we look what you've been given? Each of these showed your body a germ in a safe way.  
+  *Know this first:* A virus is a set of instructions in a coat, far too small to see. In a living cell they are copied again and again, and that can make you ill. A vaccine shows your body a virus in a harmless form, so that your body knows them next time and stops them quickly.
+
+There are three ways to do it. You can take a live virus who has been weakened, so that they are copied only a little. You can take a virus who has been damaged with heat or a chemical, so that no cell can copy them at all. Or you can take only one part of the virus, such as one protein of their coat.  
+  *Child mode:* Draw three columns in your notebook: live but weakened, inactivated, one part of a virus. Now read the names on your card and sort them with this list. Live but weakened are OPV (polio drops), MR or MMR (measles and rubella) and rotavirus drops. Inactivated are IPV or fIPV (the polio injection) and the rabies injection. One part of a virus is hepatitis B. If you don't have the card, sort the names in this list. Leave out BCG, DPT and tetanus, because they aren't against viruses but against bacteria, who are living cells.
+  - Note: There may be others on the card. Chickenpox is live but weakened, the flu injection is mostly inactivated, and HPV is one part of a virus. For Japanese encephalitis there are both kinds, so ask the doctor. Pentavalent is five vaccines in one, and only the hepatitis B part is against a virus. PCV and Hib are against bacteria, so leave them out too.
 - **s2 (5 min)**  
-  *Parent does:* 1. Point to the words 'live' and 'killed' or 'inactivated'. 2. Ask your child what they think 'inactivated' means. 3. Ask whether a virus can be killed, and why. 4. Listen to the whole answer before saying anything.  
-  *Parent says:* Doctors call some vaccines 'live' and others 'killed' or 'inactivated'. What do you think 'inactivated' means? Can a virus be killed? Why do you think so?  
-  *Child mode:* Look at the words 'live' and 'inactivated'. What might 'inactivated' mean?
-  - Ask: Can a virus be killed? Why do you think so? (good: Yes, because a virus makes you ill and can be stopped.; I am not sure, because you can only kill something that is alive, and I do not know if a virus is.)
-  - Note: Do not settle it. The whole unit is about this question. 'Inactivated' means the virus has been damaged, by heat or a chemical, so that no cell can copy them.
+  *Parent does:* Ask whether a virus can be killed, and listen to the whole answer.  
+  *Parent says:* Doctors say live vaccine, and for the others killed or inactivated. Can you kill a virus? What do you think?  
+  *Know this first:* When somebody has damaged a virus so that no cell can copy them any more, we say the virus is inactivated. Some people say killed for the same thing.  
+  *Child mode:* On some vaccines it says live, and on others killed or inactivated. Can a virus be killed, do you think? Say why, or why not.
+  - Ask: Can a virus be killed? Why do you think so? (good: Yes, they make me ill, and we can stop them.; I don't know. You can only kill somebody who is alive, and I'm not sure a virus is.)
+  - Note: Don't settle it now. The whole lesson is about this question.
 - **s3 (5 min)**  
-  *Parent does:* 1. Read out these words that scientists use about viruses: live, killed, survive, attack, particle, crystal, inactivate, assemble. 2. Your child sorts them into 'words for living beings' and 'words for chemicals'. 3. Ask what it means that both kinds are used.  
-  *Parent says:* Here are eight words that scientists use about viruses. Which ones do we use for living beings? Which do we use for chemicals? What does it tell you that they use both?  
-  *Child mode:* Sort the eight words. Which are for living beings? Which are for chemicals? Scientists use both for viruses. What does that tell you?
-  - Check: A vaccine label says 'inactivated virus'. What has been done to the virus? → **They have been damaged so no cell can copy them**
-  - Think: If you had to choose one word for what soap does to a virus, which would you choose, and why?
+  *Parent does:* Sort eight words that scientists use about viruses.  
+  *Parent says:* Which of these words would you use for an animal, and which for salt or soap?  
+  *Know this first:* Scientists use all of these words when they write about viruses. Some may be new to you. A particle is a very small piece of something. A crystal is a solid in which the pieces sit in neat rows, like sugar or salt. To assemble means to come together from parts.  
+  *Child mode:* Write these eight words on a page: live, killed, survive, attack, particle, crystal, inactivate, assemble. Draw a ring around the ones you would use for a living being, and a box around the ones you would use for a chemical, like salt or soap. People use all eight for viruses. Why do you think they do that?
+  - Check: On a vaccine it says inactivated virus. What has been done to the virus? → **They were damaged, so that no cell can copy them**
+  - Think: What does soap do to a virus? Which word would you take for it, and why?
 ### a2 · Walk the Scale: how small is a virus? (20 min)
-- **record:** Write the scale table in your notebook: each thing, its real size and its model size. Then write one sentence about what surprised you.
+- **record:** Write a table in your notebook with each thing, its real size and its size in the model. Under it write one sentence about what surprised you.
 - **s1 (4 min)**  
-  *Parent does:* 1. Put one grain of salt on a dark plate. 2. Ask how many flu viruses, side by side, would cross it. 3. Write the guess down. 4. Explain the scale: everything in the model is 10,000 times bigger. A flu virus is about 100 nanometres across, and a nanometre is a millionth of a millimetre. So the flu virus becomes a dot 1 millimetre across.  
-  *Parent says:* Here is one grain of salt. How many flu viruses in a row would it take to cross it? Make a guess, and say why.  
-  *Child mode:* Look at one grain of salt. How many flu viruses would cross it? Guess, and say why. Write your guess down.
-  - Note: The answer is about 3,000. Most guesses are far smaller. In the model, everything is 10,000 times its real size.
+  *Parent does:* Look at one grain of salt and guess how many flu viruses in a row would reach across it.  
+  *Parent says:* Here is one grain of salt. How many flu viruses in a row would you need to get from one side to the other?  
+  *Know this first:* A flu virus is round, and about 100 nanometres across. That was measured with an electron microscope, which can show much smaller things than an ordinary one. A nanometre is a tiny measure. There are ten lakh of them in one millimetre. Can you picture that? Nobody can. That's why we'll build a model.  
+  *Child mode:* Put one grain of salt on a dark plate and look at it closely. Imagine flu viruses in a row, from one side of the grain to the other. How many would you need? Write down your guess and how you got to it.
+  - Note: It's about 3,000. Most people guess far too few. Don't tell yet, your child will work it out in step 3.
 - **s2 (8 min)**  
-  *Parent does:* 1. Draw a dot 1 millimetre across for a flu virus. 2. Draw a dot 7 millimetres across for a mimivirus. 3. Cut a strip 2 centimetres long for an E. coli bacterium. 4. Cut a circle 7.5 centimetres across for a red blood cell. 5. Cut a circle 60 centimetres across from newspaper for a cheek cell.  
-  *Parent says:* Let's make each one 10,000 times bigger. The flu virus is a dot. How big do you think the bacterium will be? And one of your cheek cells?  
-  *Child mode:* Draw a 1 mm dot for a flu virus. Draw a 7 mm dot for a mimivirus. Cut a 2 cm strip for a bacterium. Cut a 7.5 cm circle and a 60 cm circle for two cells.
-  - Note: Real sizes: flu virus 100 nanometres, mimivirus about 700 nanometres, E. coli 2 micrometres, red blood cell 7.5 micrometres, cheek cell about 60 micrometres. A micrometre is 1,000 nanometres.
+  *Parent does:* Make a virus, a giant virus, a bacterium and two cells at 10,000 times their size.  
+  *Parent says:* The flu virus is only a dot. How big do you think one of your own cells will be?  
+  *Know this first:* In our model everything is 10,000 times as big as it really is. We chose that number because then a flu virus is just big enough to draw. Here is how it works out. 100 nanometres times 10,000 is ten lakh nanometres, and that's 1 millimetre. So every 100 nanometres become 1 millimetre. A bacterium is a living being made of one cell, and your body is made of many cells.  
+  *Child mode:* Draw a dot 1 millimetre across, that's a flu virus. Draw another, 7 millimetres across, for a mimivirus, who is a giant virus. Now cut out a strip 2 centimetres long and 1 centimetre wide for a bacterium from your gut. Cut out a circle 7 and a half centimetres across for a red blood cell. The last one is a cell from the inside of your cheek, and for that you need a circle 60 centimetres across, cut from newspaper. Hold one end of the string down in the middle of the newspaper, tie the pen to it 30 centimetres away, walk the pen round and cut out the circle.
+  - Note: The real sizes, all measured under microscopes: flu virus 100 nanometres, mimivirus about 700, gut bacterium 2,000, red blood cell 7,500, cheek cell about 60,000.
 - **s3 (8 min)**  
-  *Parent does:* 1. Lay the small pieces on the newspaper cell. 2. Measure 3 metres across the room for the grain of salt. 3. Work out your child's height at this scale. Multiply their height in metres by 10. That gives kilometres. 4. Name a place that far from home.  
-  *Parent says:* A grain of salt would be 3 metres across. And you? You are about 1.3 metres tall. At this scale you would be 13 kilometres tall. Where is 13 kilometres from here?  
-  *Child mode:* Lay the virus on the big cell. Measure 3 metres for the grain of salt. Work out your own height in the model. Name a place that far away.
-  - Ask: A school microscope shows a bacterium but not a flu virus. Look at your model. Why might that be? (good: The virus is twenty times smaller than the bacterium.; The virus is too small for light to show.)
-  - Check: In Walk the Scale, a flu virus was a 1 millimetre dot and a cheek cell was 60 centimetres across. What does that show? → **Hundreds of viruses fit across one cell**
+  *Parent does:* Lay the pieces on the newspaper cell, measure out the grain of salt and work out your child's own height.  
+  *Parent says:* And you? How tall would you be in this model?  
+  *Know this first:* A grain of table salt is about 0.3 millimetres across. In the model that's 10,000 times as long, which makes 3 metres. For your own height it's the same. If you're 1.3 metres tall, then 1.3 times 10,000 is 13,000 metres, and that's 13 kilometres.  
+  *Child mode:* Lay the virus, the bacterium and the blood cell on the big cheek cell. Now measure 3 metres across the room. That's the grain of salt! One virus is 1 millimetre in the model, so how many go across 3 metres? Compare it with your guess. Then take your height in metres and multiply it by 10, and you have your height in the model, in kilometres. Which place is that far from your home?
+  - Ask: A school microscope shows a bacterium, but not a flu virus. Look at your model. Why could that be? (good: The virus is twenty times smaller.; They're too small for light to show them.)
+  - Tried it? See why: 3 metres are 3,000 millimetres, so 3,000 flu viruses in a row reach across one grain of salt.
+  - Note: 3 metres are 3,000 millimetres, so 3,000 viruses go across a grain of salt. Mount Everest is not quite 9 kilometres high, so in the model your child is much taller.
+  - Check: In the model a flu virus is 1 millimetre and a cheek cell is 60 centimetres across. What does that tell you? → **Hundreds of viruses in a row fit across one cell**
 ### a3 · Pori Rafts: can parts put themselves together? (15 min)
-- **record:** Count the separate rafts and single grains just after scattering, after 1 minute and after 3 minutes. Write the three numbers. You can also take a photo of the bowl each time.
+- **record:** Count the pieces on the water right after you scattered them, after 1 minute and after 3 minutes. A group of grains that stick together counts as one piece. Write down the three numbers.
 - **s1 (4 min)**  
-  *Parent does:* 1. Fill the bowl and let the water go still. 2. Ask what the grains will do if nobody touches them, and why. 3. Scatter about 30 grains, as far apart as you can. 4. Count the separate pieces at once.  
-  *Parent says:* I will scatter these grains on the water and we will not touch them. Will they stay apart, or move? Why do you think so?  
-  *Child mode:* Guess what the grains will do if nobody touches them. Say why. Scatter 30 grains on still water. Count the separate pieces.
-  - Note: Drop the grains from close to the water so they do not sink. Fresh, crisp pori floats best.
+  *Parent does:* Scatter about 30 grains of pori on still water, after your child has guessed.  
+  *Parent says:* We'll drop these on the water and not touch them again. What will they do? Why do you think so?  
+  *Child mode:* Fill a wide bowl with water and wait till it's quite still. What will the grains do if nobody touches them? Guess first. Then drop about 30 grains of pori on the water, one by one and far apart, from just above it. Count them straight away.
+  - Note: Fresh, crisp pori floats best. If you drop it from high up, it goes under.
 - **s2 (5 min)**  
-  *Parent does:* 1. Watch without touching the bowl or the table. 2. Count the separate rafts and single grains after 1 minute. 3. Count again after 3 minutes. 4. Your child tells you what they see.  
-  *Parent says:* Watch two grains that are close together. What happens when they get near each other? How many separate pieces are there now?  
-  *Child mode:* Watch without touching. Count the pieces after 1 minute. Count again after 3 minutes. Tell your grown-up what you see.
-  - Ask: Nobody pushed the grains. So what brought them together? (good: The water pulled them together.; Something about the water surface near each grain.)
-  - Note: Each floating grain bends the water surface a little. Two grains close together slide towards each other along that bend. After about 5 minutes the pori gets soggy and may sink, so count before then.
+  *Parent does:* Watch without touching the bowl or the table, and count after 1 minute and 3 minutes.  
+  *Parent says:* Look at two grains that are near each other. What are they doing?  
+  *Child mode:* Don't touch the bowl or the table, and watch. Look at two grains that are close to each other. Count the pieces after 1 minute and again after 3 minutes. Grains that stick together count as one piece. What do you see?
+  - Ask: Nobody pushed them. So what moved them? (good: Something in the water pulled them.; The water isn't quite flat next to a grain.)
+  - Note: The top of the water behaves a bit like a stretched skin, and it curves up against each grain. When two grains are close, the two curves meet, and the grains slide towards each other. After about 5 minutes the pori gets soft and sinks, so count before that.
 - **s3 (6 min)**  
-  *Parent does:* 1. Stir gently to break the rafts. 2. Watch them form again. 3. Ask whether the new rafts are the same as before. 4. Read the note for parents aloud and talk about it.  
-  *Parent says:* The rafts formed again with nobody arranging them. Inside a cell, new virus coat proteins find each other in a similar way. What is the same, and what is different?  
-  *Child mode:* Stir to break the rafts. Watch them form again. Are they the same shape as before? Nobody arranged them.
-  - Note: This is a model, so it is not exact. The pori is pulled by the water surface. Virus proteins are pulled by their shapes and electric charges, which fit only one way. That is why pori makes a different raft each time, and virus proteins make the same coat every time. In 1955, Heinz Fraenkel-Conrat and Robley Williams took tobacco mosaic virus apart into protein and RNA in a test tube. When they mixed the two again, whole viruses formed that could infect a leaf.
-  - Check: New virus coats form inside a cell with no builder to arrange the parts. How? → **The parts fit together by their shapes and charges**
+  *Parent does:* Stir the grains apart, watch again, and compare them with the coat of a virus.  
+  *Parent says:* Is it the same raft as before, or a different one?  
+  *Know this first:* A virus has a coat made of many equal blocks. The blocks are proteins, which are tiny folded chains with a certain shape. In a cell that copies a virus, hundreds of new blocks float around. Nobody puts them together. The cell is always jiggling them, so they bump into each other again and again.  
+  *Child mode:* Stir the water gently, so that the grains come apart, and watch once more. Do they make the same shape as before? Now think of a virus's coat. Its blocks come together by themselves too, but they make exactly the same coat every time. Why don't your grains?
+  - Tried it? See why: The water pulls any two grains together, however they lie, so the raft is different each time. But the blocks of a virus have a certain shape, and small electric charges that pull each other. When two blocks bump together so that their shapes fit, they stick, and they fit in only one way. That's why the coat is the same every time.
+  - Note: The water pulls any two grains together, whichever way they are turned, so every raft is different. The blocks of a virus fit each other in only one way, so it's the same coat every time. In 1955 Heinz Fraenkel-Conrat and Robley Williams took tobacco mosaic viruses apart in a glass tube and mixed the parts again, and whole viruses formed.
+  - Check: In a cell the new coats of viruses come together with nobody to build them. How? → **The blocks fit each other in shape and charge, so they stick when they bump together**
 ### a4 · Soap and the Fatty Coat: why soap inactivates some viruses (20 min)
-- **safety:** Do not drink from the bottles. Wipe up any spilt oil or soap, because it makes the floor slippery.
-- **record:** Draw both bottles just after shaking and again 2 minutes later, or take a photo each time. Label the oil, the water and the cloudy part.
+- **safety:** Don't drink from the bottles, because there's soap in one. Wipe up oil or soap that drips on the floor, because you can slip on it.
+- **record:** Draw both bottles right after shaking and again 2 minutes later, or take photos. Write on your drawing where the oil is.
 - **s1 (5 min)**  
-  *Parent does:* 1. Half fill both bottles with water. 2. Add 1 teaspoon of oil to each and look at where the oil goes. 3. Add 5 drops of liquid soap to bottle B only. 4. Ask what will be different after shaking, and why.  
-  *Parent says:* Both bottles have oil and water. Only bottle B has soap. When we shake them and wait, what will be different? Why do you think so?  
-  *Child mode:* Half fill two bottles with water. Add a teaspoon of oil to each. Add soap to bottle B only. Guess what shaking will do. Say why.
+  *Parent does:* Put water and oil into two bottles and soap into one of them, and guess.  
+  *Parent says:* What will be different when we shake them and wait? Why do you think so?  
+  *Know this first:* We use two bottles that are the same in everything except the soap. So if something different happens in B, we know it was the soap.  
+  *Child mode:* Write A on one bottle and B on the other, and half fill both with water. Put a teaspoon of cooking oil into each. Where does the oil go? Now put 5 drops of liquid soap into bottle B only. You'll shake both and then wait. What will be different? Write down your guess and why.
 - **s2 (7 min)**  
-  *Parent does:* 1. Close both lids tightly. 2. Shake each bottle 20 times. 3. Stand them side by side. 4. Look at once, after 1 minute and after 2 minutes. 5. Your child points to where the oil is in each bottle and tells you what they see.  
-  *Parent says:* Watch the oil in bottle A. Where is it going? Now look at bottle B. Can you find the oil at all?  
-  *Child mode:* Close the lids. Shake each bottle 20 times. Stand them down. Look now, after 1 minute and after 2 minutes. Point to the oil in each bottle and say what you see.
-  - Note: In bottle A the oil gathers into drops and floats back to the top within a minute or two. Bottle B stays milky, because the soap has broken the oil into drops too small to see and keeps them apart.
+  *Parent does:* Shake both bottles 20 times, stand them side by side and look for 2 minutes.  
+  *Parent says:* Look for the oil in A. And where is it in B?  
+  *Child mode:* Close the lids tightly and shake each bottle 20 times. Put them side by side. Look at once, then after 1 minute and after 2 minutes. Where is the oil in bottle A? And where in bottle B?
+  - Note: In A the oil comes together in drops and is back on top in a minute or two. B stays milky, because the soap has broken the oil into tiny drops and keeps them apart.
 - **s3 (8 min)**  
-  *Parent does:* 1. Ask what the soap did to the oil. 2. Explain that a soap molecule has one end that holds water and one end that holds fat. 3. Ask what soap might do to a virus wrapped in fat. 4. Read the note together.  
-  *Parent says:* A soap molecule holds fat at one end and water at the other. A flu virus is wrapped in a thin layer of fat. So what do you think soap does to that virus?  
-  *Child mode:* What did the soap do to the oil? A flu virus wears a thin coat of fat. What might soap do to that coat?
-  - Ask: What do you think soap does to a virus with a fatty envelope? (good: It pulls the fat layer apart, as it broke up the oil.; Without the envelope the virus cannot get into a cell.)
-  - Note: Soap pulls the envelope apart. The spikes that fit the cell's receptors sit in the envelope, so the virus can no longer enter a cell. Not every virus has an envelope. Flu, measles and coronaviruses do. Polio, rotavirus and most cold viruses do not, and soap does not break them. Washing still helps against those, because soap and running water lift them off the skin and carry them down the drain.
-  - Check: Why does soap inactivate a flu virus but not a polio virus? → **A flu virus has an envelope of fat, and polio has none**
+  *Parent does:* Work out together what soap does to a virus that has a skin of fat.  
+  *Parent says:* A flu virus wears a skin of fat. So what do you think soap does to them?  
+  *Know this first:* Soap is made of long, thin molecules, and a molecule is a group of atoms joined together. One end of it likes water and the other end likes fat. So the fat ends stick into a drop of oil, and the water ends stay outside in the water. That's how soap pulls fat into little drops that the water can carry away.
+
+Now for the virus. A flu virus has a thin skin of fat around the coat, called the envelope, and spikes are stuck in this skin. They need the spikes to get into a cell.  
+  *Child mode:* Look at the picture of the soap. Then think of a flu virus, who has a skin of fat with spikes in it. What will soap do to that skin? And can the virus still get into a cell after that?
+  - Ask: What does soap do to a virus with a skin of fat? (good: It pulls the skin apart, as it did with the oil.; The spikes are gone then, so they can't get into a cell.)
+  - Note: Flu, measles and coronaviruses have such a skin. Polio viruses, rotaviruses and most cold viruses have none, so soap doesn't break them. Washing helps all the same, because soap and running water lift them off your skin and carry them down the drain. Twenty seconds of rubbing is a good rule.
+  - Check: A polio virus has only a coat of protein and no skin of fat. What good does it do to wash your hands? → **Soap and running water carry them off your skin**
 ### a5 · A Being for Another World: invent a life form and test it (25 min)
-- **record:** Draw or build your being and label four things: the liquid, the energy supply, the boundary and the instructions. Next to the being, write NASA's three parts and tick the ones your being passes.
+- **record:** Draw or build your being and write four things beside them: the liquid, the energy, the skin and the instructions. Then write NASA's three parts and tick the ones they pass.
 - **s1 (5 min)**  
-  *Parent does:* 1. Read out the three worlds. Titan has lakes of oily liquid methane at 179 degrees below zero. Europa has a dark salty ocean under thick ice. Venus has clouds of acid drops, with mild temperatures high up. 2. Your child chooses one. 3. Ask what any living being would need there.  
-  *Parent says:* Choose one of these three worlds. Before you draw anything, tell me what a living being would need there. Why do you think so?  
-  *Child mode:* Choose Titan, Europa or Venus. What would a living being need there? Say why. Do not draw yet.
-  - Ask: What would any living being need on your world? (good: A liquid, so that chemicals can meet.; A supply of energy, because there may be little sunlight.; A way to pass on instructions.)
+  *Parent does:* Choose one of three worlds and think about what anyone would need there.  
+  *Parent says:* Which one do you take? What would anybody need to live there?  
+  *Know this first:* Here are three real places where scientists wonder about life. Titan is a moon of Saturn. It's about 180 degrees below zero there, and the lakes are of liquid methane, which behaves more like oil than like water. Europa is a moon of Jupiter. It has a thick crust of ice, and under it a dark, salty sea. Venus is a planet, and its ground is hotter than an oven. But about 55 kilometres up it's as warm as a summer day, and there are clouds of acid drops.  
+  *Child mode:* Choose one of the three worlds, Titan, Europa or Venus. Don't draw yet. What would a living being need there? Think of food, of staying in one piece, and of having young.
+  - Ask: What would any living being need in your world? (good: Some liquid, so that chemicals can meet.; Energy from somewhere, because it's dark there.; Some way to pass on instructions.)
 - **s2 (12 min)**  
-  *Parent does:* 1. Your child draws or builds their being. 2. They label the liquid the being lives in. 3. They label where the energy comes from. 4. They label the boundary that keeps the inside in. 5. They label how the instructions are stored and copied.  
-  *Parent says:* Show me your being, drawn or built. Then show me four things. What liquid are they in? Where does their energy come from? What keeps their inside in? How are their instructions copied?  
-  *Child mode:* Draw your being, or build it from clay or things from the kitchen. Label the liquid. Label the energy supply. Label the boundary. Label how the instructions are copied.
-  - Note: There are no wrong beings, but ask for a reason for each label. If your child did Two Liquids, ask what the being's membrane must not dissolve in.
+  *Parent does:* Draw or build the being, and write four things beside them.  
+  *Parent says:* Show me your being. What is their liquid? Where does their energy come from?  
+  *Know this first:* We ask for four things, because as far as we know no life can do without them. A liquid, because chemicals must meet before anything can happen. Energy, because building and moving cost something. A skin, so that what's inside doesn't drift away. And instructions that can be copied, so that there can be young ones.  
+  *Child mode:* Draw your being, or build them from clay or from things in the kitchen. Then write four things beside them: which liquid they live in, where they get their energy, what their skin is made of, and how their instructions are copied. Think hard about the skin. It mustn't dissolve in the liquid around it!
+  - Note: No being is wrong, but ask for a reason each time. If you've done Two Liquids, remember what dissolved in the oil.
 - **s3 (8 min)**  
-  *Parent does:* 1. Write NASA's three parts next to the being: chemical system, self-sustaining, can evolve. 2. Your child ticks each part the being passes and says why. 3. Ask how a space probe could tell that this being is alive.  
-  *Parent says:* NASA says life is a chemical system that keeps itself going and can evolve, which means their kind can change over generations. Is your being a chemical system? Do they keep themselves going? Can their kind evolve? How would a probe that has never seen them know they are alive?  
-  *Child mode:* Write NASA's three parts next to your being. Tick the ones your being passes. How would a space probe know your being is alive?
-  - Check: Why might a test that looks for DNA fail to find life on another world? → **Life there might store instructions in another chemical**
-  - Think: Which part of your being is the same as life on Earth? Could you change that part too?
-### a6 · Switch Sides: argue that a virus is alive, then that they are not (20 min)
-- **record:** Write the strongest point you heard for each side. Then write which side you lean towards today, and what would change your mind.
+  *Parent does:* Test the being with the three parts of NASA's definition.  
+  *Parent says:* How would a robot who has never seen your being know that they are alive?  
+  *Know this first:* NASA, the American space agency, says that life is a self-sustaining chemical system capable of Darwinian evolution. That's three questions. Do chemicals act on each other in there and make new ones? Does it keep itself going, with energy and materials that it takes in? And can its kind change over the generations, because the copies differ a little and some are copied more than others?  
+  *Child mode:* Ask NASA's three questions about your being. Is there chemistry going on in them? Do they keep themselves going? Can their kind evolve? Tick the ones they pass and say why. Now imagine a robot lands there. What could it measure to find out that your being is alive?
+  - Check: A robot looks for DNA on another world and finds none. Why could there still be life? → **Life there might keep its instructions in another chemical**
+  - Think: Which part of your being is the same as on Earth? Could you change that too?
+### a6 · Switch Sides: argue that a virus is alive, and then that they aren't (20 min)
+- **record:** Write down the best reason you heard for each side. Then write which side you lean towards today, and what would change your mind.
 - **s1 (6 min)**  
-  *Parent does:* 1. Write one fact on each slip. Viruses have genes. Viruses evolve. Cells copy them in thousands. Some viruses sense signals and choose a path. A virus particle makes no energy. A virus has no ribosomes. A virus can be stored as crystals. A virus can be built from bottled chemicals. 2. Your child sorts the slips by which side each one helps.  
-  *Parent says:* Here are eight true facts about viruses. Which ones help the side that says 'alive'? Which help the side that says 'not alive'? Are there any that help both?  
-  *Child mode:* Write the eight facts on slips. Sort them. Which help 'alive'? Which help 'not alive'? Do any help both?
+  *Parent does:* Write eight facts on slips and sort them by which side they help.  
+  *Parent says:* All eight are true. Which would you use if you wanted to say that a virus is alive?  
+  *Know this first:* A virus is a set of instructions in a coat, and only a cell can copy them. All eight facts are true, and both sides agree on them. Some words you need: a gene is a piece of the instructions that says how to build one protein. To evolve means that the kind changes over the generations, because some copies are a little different and are copied more. A ribosome is the machine in a cell that builds proteins. A crystal is a solid with its pieces in neat rows, like salt.  
+  *Child mode:* Write one fact on each of eight slips. 1: Viruses have genes. 2: Viruses evolve. 3: Cells copy them in thousands. 4: Some viruses go one way or another depending on a signal. 5: A virus particle makes no energy. 6: A virus has no ribosomes. 7: You can keep viruses in a bottle as crystals. 8: People can build a virus from chemicals. Now sort them. Which ones help you to say that a virus is alive? Which help the other side? Is there one that helps both?
 - **s2 (8 min)**  
-  *Parent does:* 1. Toss a coin for sides. 2. Each side speaks for 1 minute, then answers the other for half a minute. 3. Swap sides and slips. 4. Repeat, with each person now arguing the opposite.  
-  *Parent says:* We toss a coin. One of us argues that a virus is alive. The other argues that a virus is not alive. Use at least two evidence cards. Then we swap sides and argue the opposite just as well.  
-  *Child mode:* Toss a coin for sides. Speak for 1 minute. Use two evidence cards. Then swap sides. Argue the opposite just as well.
-  - Note: Playing alone, your child argues one side aloud to you, then the other. The swap matters most. It is easy to argue for what you already think.
+  *Parent does:* Argue for a minute each, then swap sides and do it again.  
+  *Parent says:* Use at least two slips. And when we swap, do it just as well as before!  
+  *Child mode:* Toss a coin to see who begins with alive. Each of you talks for 1 minute and uses at least two slips, and then each has half a minute to answer the other. Now swap sides and slips, and do it all again. This time you have to argue against what you said before. If you're alone, argue one side aloud, and then the other.
+  - Note: The swap is what matters. It's easy to argue for what you think anyway.
 - **s3 (6 min)**  
-  *Parent does:* 1. Ask which facts the two sides disagreed about. 2. Ask what they did disagree about. 3. Your child writes the strongest point for each side.  
-  *Parent says:* Did the two sides disagree about any fact?  
-  *Child mode:* Think about the facts each side used. Then write the best point for each side.
-  - Ask: If both sides agree on every fact, what is the argument about? (good: It is about which test for life matters most.; It is about what the word 'alive' should mean.)
-  - Check: Scientists on both sides of the virus debate agree about what viruses do. What do they disagree about? → **Which test for life matters most**
+  *Parent does:* Find out what the two sides really disagreed about.  
+  *Parent says:* Was there any fact that one of us said is wrong?  
+  *Child mode:* Think back. Did the two sides disagree about any of the eight facts? If not, what did they disagree about? Write down the best reason for each side.
+  - Ask: If both sides agree on every fact, what are they arguing about? (good: About what matters most for being alive.; About what the word alive should mean.)
+  - Check: Scientists on both sides agree about what viruses do. What do they disagree about? → **Which test for being alive matters most**
 
 ## Projects
 ### p1 · The Family Verdict: what do people think 'alive' means? (65 min, 3 days)
-- **record:** Keep a table with one row for each person: their name, their answer (alive, not alive or not sure), and their reason in their own words. On day 3, add a bar chart (or a photo of your coin piles) and a report of five sentences.
-- **schedule:** day 1: Write the three questions, guess the result and try the survey on one person. (20 min); day 2: Ask nine more people, in person or by phone, and write down each answer and reason. (20 min); day 3: Tally the answers, sort the reasons, draw a bar chart and write a short report. (25 min)
+- **record:** Make a table with one row for each person: the name, the answer (alive, not alive or not sure) and the reason in their own words. On day 3 add a bar chart and five sentences about what you found.
+- **schedule:** day 1: Write three questions, guess what people will say, and try it on one person. (20 min); day 2: Ask nine more people, face to face or on the phone, and write down what they say. (20 min); day 3: Count the answers, sort the reasons, draw a bar chart and write five sentences. (25 min)
 - **s1 (20 min)**  
-  *Parent does:* 1. Your child writes three questions. Is a virus alive? Why do you think so? Is a dry seed alive? 2. They guess how the ten answers will divide, and why. 3. They try the survey on you and write down your answers.  
-  *Parent says:* Before you ask anyone, guess the result. Out of ten people, how many will say a virus is alive? Why do you think so?  
-  *Child mode:* Write three questions. Guess how many of ten people will say 'alive'. Say why. Try the survey on one person.
-  - Note: Answer honestly, in your own words. The seed question is there because people who say 'a virus does nothing, so not alive' often still call a dry seed alive.
+  *Parent does:* Write three questions, guess the result and try the questions on one person.  
+  *Parent says:* Out of ten people, how many will say that a virus is alive? Why do you think so?  
+  *Child mode:* Write these three questions in your notebook. Is a virus alive? Why do you think so? Is a dry seed alive? Under them draw a table with ten rows, one for each person. Now guess: out of ten people, how many will say that a virus is alive? Then try the three questions on one person and write down what they say.
+  - Note: Answer in your own words, and honestly. The seed is there for a reason. Many people say a virus isn't alive because they do nothing, and then say that a dry seed is.
 - **s2 (20 min)**  
-  *Parent does:* 1. Your child asks nine more people. Aim for different ages. 2. They write each answer as alive, not alive or not sure. 3. They write the reason in the person's own words. 4. They do not tell anyone the 'right' answer.  
-  *Parent says:* Ask the questions the same way each time. Write down the reason exactly as the person says it. Do not tell them what you think.  
-  *Child mode:* Ask nine more people. Ask the same way each time. Write each answer. Write each reason in the person's own words.
-  - Note: Phone calls to grandparents, cousins and neighbours work well. Each call takes about two minutes.
+  *Parent does:* Ask nine more people, of different ages if you can.  
+  *Parent says:* Ask everyone in the same way, and write down what they really say.  
+  *Know this first:* If you tell people what you think, many of them will simply agree with you. And if you ask each one in a different way, you can't compare the answers. That's why you ask everyone the same questions and keep your own opinion till the end.  
+  *Child mode:* Ask nine more people, some young and some old. You can ring your grandparents or your cousins. Use the same three questions every time. Write down alive, not alive or not sure, and then the reason, just as the person said it. Don't tell them what you think until you've written it down.
+  - Note: A phone call takes about two minutes.
   - Wait: Do this on day 2
 - **s3 (25 min)**  
-  *Parent does:* 1. Your child tallies the three answers and draws a bar chart, or makes a pile of coins for each answer. 2. They sort the reasons into 'what it does', 'what it is made of', 'it evolves or has genes', and 'other'. 3. They count how many people answered differently for the virus and the seed. 4. They write five sentences about what they found.  
-  *Parent says:* Which kind of reason did people give most? Did anyone say a virus is not alive because they do nothing, and then say a dry seed is alive?  
-  *Child mode:* Tally the answers. Draw a bar chart, or stack coins in a pile for each answer. Sort the reasons into kinds. Who answered differently for the seed? Write five sentences.
-  - Ask: What does it tell you if someone uses one test for the virus and another for the seed? (good: People have more than one idea of 'alive' and switch between them.; The word is not as clear as it seems.)
-  - Check: Ten people are asked if a virus is alive, and they disagree. What is the most likely reason? → **They are using different tests for 'alive'**
+  *Parent does:* Count the answers, draw the chart and sort the reasons into four kinds.  
+  *Parent says:* Which kind of reason did you hear most?  
+  *Child mode:* Count how many said alive, not alive and not sure, and draw a bar for each. Now sort the reasons into four kinds: what it does, what it's made of, it has genes or evolves, and something else. Did anybody say that a virus is not alive because a virus does nothing, and then that a dry seed is? Write five sentences about what you found.
+  - Ask: What does it tell you if somebody uses one test for the virus and another for the seed? (good: They have more than one idea of what alive means.; The word isn't as clear as it seems.)
+  - Tried it? See why: Every reason has a test for life hidden in it. If somebody says that a virus is alive because they make you ill, they look at what the virus does. If somebody says that a virus isn't alive because there are no cells in them, they look at what the virus is made of.
+  - Check: Ten people don't agree about whether a virus is alive. What is the most likely reason? → **They use different tests for being alive**
   - Wait: Do this on day 3
 
 ## Challenges
 ### c1 · Block the Key: stop a virus entering without harming the cell (30 min)
-- **problem:** Cut a cardboard 'lock' and a 'key' that fits it. Then find at least two different ways to stop the key going into the lock. The lock must stay whole and uncovered.
-- **your turn:** Now design your own blocker. Draw it or just build it, and test it five times. Then ask someone to snip a small piece off the tip of the virus key, so that the key still fits the lock. Does your blocker still fit the key? What would you have to do next?
-- **constraints:** Do not cut, bend or cover the lock. The cell needs their receptor.; Do not throw the key away. Viruses will keep arriving.; Your blocker must not stop the 'friendly key', a second key of a different shape that also uses this lock.
-- **general:** Make a small paper cap that fits over the tip of the virus key, so that the tip no longer fits the lock. This is how an antibody works.; Stick a blob of tape on the tip of the key.
-- **creative:** Cut several loose copies of the lock and scatter them. The keys stick in the loose locks and never reach the cell. Scientists test such 'decoy receptors' as medicines.; Make a cap that fits only the notch pattern on the virus key, so that the friendly key is left alone.; Make a clip that holds two virus keys together, so that neither can turn into the lock.
+- **problem:** Make a cardboard lock and a virus key that fits into it. Then find at least two ways to stop the virus key. The lock must stay whole and open, and another key, the friendly one, must still get in.
+- **your turn:** Now make a blocker of your own and test it five times with both keys. Then somebody trims the virus key a little, so that it still fits the lock. Does your blocker still hold? What would you do now?
+- **constraints:** Don't cut, bend or cover the lock. The cell needs the receptor to catch food or messages.; You can't throw the virus key away. There will always be more viruses.; The friendly key must still go in. It stands for what the cell really wants to catch.
+- **general:** Fold a paper pocket that fits tightly over the end of the virus key.; Stick a lump of tape on the tip of the virus key.
+- **creative:** Cut out a few loose locks and lay them in the way. The keys get stuck in those and never reach the cell. Scientists try this as a medicine too, and call them decoys.; Look for a place where the virus key is different from the friendly key, and make something that holds only there.; Make a clip that holds two virus keys together, so that neither can turn towards the lock.
 - **s1 (8 min) · grown-up needed**  
-  *Parent does:* 1. Cut a cardboard square 10 centimetres wide. 2. Cut a stepped notch 2 centimetres deep into one edge. This is the lock. 3. Cut a strip whose end fits the notch exactly. This is the virus key. 4. Cut a second strip with a narrower tip that also slides into the notch. This is the friendly key.  
-  *Parent says:* The notch is a receptor on a cell. The cell uses it every day. The first strip is a virus's spike. The second is something the cell needs. Both fit.  
-  *Child mode:* Cut a cardboard lock with a stepped notch. Cut a virus key that fits it. Cut a friendly key that also fits.
-  - Note: Cardboard from a cereal box cuts easily with ordinary scissors. Help with the notch if the cardboard is thick. Draw a zigzag on the virus key so the two keys are easy to tell apart.
+  *Parent does:* Help with cutting the lock and the two keys, 10 by 10 centimetres and two strips.  
+  *Parent says:* This notch is a receptor on a cell. One key is a virus's spike. The other is something the cell needs.  
+  *Know this first:* A cell has many proteins on its outside that catch what the cell needs. They're called receptors, and each has its own shape. A virus has spikes, and if a spike happens to fit a receptor, the virus can get in. In our model the notch is the receptor, and the keys are two things that fit it.  
+  *Child mode:* Cut a square of thin cardboard, 10 centimetres on each side. That's the lock. In the middle of one edge cut a notch with a step: 4 centimetres wide and 1 centimetre deep, and then, in the middle of that, 2 centimetres wide and 1 centimetre deeper. For the virus key cut a strip 4 centimetres wide and 10 long, and cut away 1 centimetre on each side of its end, so that a tip 2 centimetres wide and 1 long is left. It fills the whole notch. For the friendly key cut a strip only 2 centimetres wide and 10 long. Lay everything flat on the table and slide both keys in.
+  - Note: Cardboard from a biscuit box is easy to cut. Draw a zigzag on the virus key, so you can tell the two apart.
 - **s2 (10 min)**  
-  *Parent does:* 1. Read the rules: the lock stays whole and uncovered, and the friendly key must still fit. 2. Your child picks an ordinary idea, such as a paper cap for the key. 3. They say why it should work. 4. They build it and test it five times with both keys.  
-  *Parent says:* Which idea will you try first? Why should it work? Remember to test the friendly key as well.  
-  *Child mode:* Rules: the lock stays whole and uncovered, and the friendly key must still fit. Pick one idea. Say why it should work. Build it. Test both keys five times.
-  - Ask: Why is it better to block the key than to cover the lock? (good: The cell needs the lock for their own work.; A cap on the key stops only the virus.)
-- **s3 (12 min)**  
-  *Parent does:* 1. Your child designs and builds a blocker of their own. 2. They test it five times. 3. Now snip a small corner off the key's tip. The key must still enter the lock. 4. Test the blocker on the changed key.  
-  *Parent says:* Now I am a copying mistake. I change the tip of the key a little, and it still fits the lock. Does your blocker still hold on to it?  
-  *Child mode:* Design your own blocker. Build it and test it five times. Now the key's tip is changed. Does your blocker still fit?
-  - Note: A cap made to fit the old tip usually falls off the new one. This is what happens with flu. The virus's spike changes by mutation, last year's antibodies fit less well, and a new vaccine is made.
-  - Check: A vaccine gives the body antibodies that fit a virus's spike. Why might the same vaccine work less well some years later? → **Mutations have changed the shape of the spike**
+  *Parent does:* Try one of the usual ideas and test it five times with both keys.  
+  *Parent says:* Which idea do you take first? And don't forget to test the friendly key too.  
+  *Child mode:* The rules: the lock stays whole and open, and the friendly key must still go in. Pick one of these two ideas, a tight paper pocket over the end of the virus key, or a lump of tape on its tip. Say why it should work, and make it. Then lay the lock and the key flat on the table and try to slide the key in, five times. The key is stopped if it can't reach the bottom of the notch. Try the friendly key five times too.
+  - Ask: Why is it better to block the key than to cover the lock? (good: The cell needs the lock itself.; If something sits on the key, only the virus is stopped.)
+  - Tried it? See why: Why not simply cover the lock? Because then the friendly key can't get in either, and the cell would starve or miss messages. So we have to do something to the virus key.
+  - Note: Your body does something like the paper pocket. It builds antibodies, which are proteins that fit tightly on the spikes of one kind of virus.
+- **s3 (12 min) · grown-up needed**  
+  *Parent does:* Build your own blocker, test it, then trim the virus key and test it again.  
+  *Parent says:* Now I'm a copying mistake, and I change the key a little. Does your blocker still hold?  
+  *Know this first:* When a virus is copied, small mistakes come in, and we call them mutations. So now and then there's a spike with a slightly different shape. You'll play such a mistake with the scissors.  
+  *Child mode:* Now make a blocker of your own, different from the two you've seen, and test it five times with both keys. Then ask somebody to trim 2 millimetres off each side of the wide part of the virus key. It still fits the lock. Put your blocker on again, hold the key with that end down and shake it a little. Does the blocker stay on? And does it still stop the key?
+  - Note: A pocket that was tight on the old key is now loose and slips off. It's the same with flu. The spikes change, last year's antibodies don't hold so well any more, and a new vaccine is needed.
+  - Check: After a flu vaccine your body has antibodies that fit the spikes of the virus. Why may they work less well some years later? → **Mutations have changed the shape of the spikes**
 ### c2 · The Mistake-Proof Message: design a way to copy without errors (35 min)
-- **problem:** A message of 24 letters, made only of A, U, G and C, must be copied six times in a chain, each copy made from the last copy. Each copyist may look at the parent for only 5 seconds at a time. Design a system so that copy 6 matches the original exactly.
-- **your turn:** Now design your own copying system. Write its rules in three lines. Run it for six copies and count the wrong letters in copy 6. How many seconds did your system add to each copy? Was it worth it?
-- **constraints:** Only the first copy may be made from the original. After that, each copy is made from the last copy.; A copyist may look at the parent for 5 seconds, then must cover it before writing. They may look again as many times as they like.; You may add extra marks or extra letters to the message, as long as they are copied too.
-- **general:** Break the message into groups of three letters with small gaps, so that each look takes in one or two groups.; After writing, compare the copy with the parent letter by letter and correct any mistake. This is proofreading.
-- **creative:** Add a check number at the end, such as how many A's the message has. If the count in a copy is wrong, there is a mistake somewhere.; Make two copies each time, compare them with each other, and look again only where they differ.; Give a second person the job of checker, who never copies and only compares.
+- **problem:** A message of 24 letters has to be copied six times, each time from the last copy. You may look at it for only 5 seconds at a time. Find a way so that copy 6 is exactly like the first message.
+- **your turn:** Invent your own way and write its rules in three lines. Make six copies with it and count the wrong letters in copy 6. How many seconds did it take you for each copy? Was it worth it?
+- **constraints:** Only the first copy is made from the original. After that you always copy the last copy.; You look for 5 seconds, then cover it, and only then write. You may look again as often as you like, 5 seconds each time.; You may add marks or letters to the message, but then they have to be copied too.
+- **general:** Write the letters in groups of three with a small gap between them, so that you can keep a group in your head.; When you've finished a copy, compare it with the one before, letter by letter, and put it right. That's called proofreading.
+- **creative:** Write a check number at the end, for example how many times there's an A. If the number doesn't fit, there's a mistake somewhere.; Make two copies each time and compare them. Look again only where they're different.; Let one person copy and another only check.
 - **s1 (10 min)**  
-  *Parent does:* 1. Write the message on a slip. 2. Your child looks at it for 5 seconds, covers it and writes what they remember. They may look again, 5 seconds at a time. 3. They copy that copy, and so on, six times. 4. Compare copy 6 with the original and count the wrong letters.  
-  *Parent says:* First we need the number to beat. Copy the message six times, each from the last copy, working fast. How many letters are wrong at the end?  
-  *Child mode:* Look at the message for 5 seconds. Cover it. Write what you remember. Copy your copy. Do this six times. Count the wrong letters.
-  - Note: Ask your child to work quickly and without checking. Most children get 2 to 6 wrong letters by copy 6. If there are none, ask them to go faster.
+  *Parent does:* Copy the message six times, each from the last copy, fast and without checking.  
+  *Parent says:* First we need a number to beat. Work fast and don't check!  
+  *Know this first:* Why just the letters A, U, G and C? The instructions of many viruses are written in a chemical called RNA, and it has four kinds of small pieces that we call by these letters. So your message looks like a tiny piece of such instructions. Here it only matters that the order stays right.  
+  *Child mode:* Write AUGGCAUUCGAAGCUUACGGAUCC on a slip. Look at it for 5 seconds, cover it with a book and write down what you remember. Look again for 5 seconds, cover it, and go on till you have all 24 letters. Now put the first slip away and copy your copy in the same way. Go on till you have six. Work fast and don't check. Then compare copy 6 with the first slip. How many letters are wrong?
+  - Note: Many children have a few wrong letters by copy 6. If there are none, go faster or look for only 3 seconds. If a letter is missing, count that as one mistake and go on comparing from the next letter.
 - **s2 (10 min)**  
-  *Parent does:* 1. Read the usual ideas: groups of three, and proofreading each copy. 2. Your child picks one and says why it should help. 3. They copy six times again using it. 4. They count the wrong letters and note the extra time.  
-  *Parent says:* Which idea will you try? Why should it cut the mistakes? Time yourself as well, because checking is not free.  
-  *Child mode:* Pick one idea. Say why it should help. Copy six times with it. Count the wrong letters. Note the time it took.
-  - Ask: Why does checking each copy stop the mistakes adding up? (good: A mistake is caught before it is copied into the next one.; Each copy starts from a correct parent again.)
+  *Parent does:* Try one of the usual ideas for six copies, and take the time.  
+  *Parent says:* Which idea do you take? Look at the clock too, because checking takes time.  
+  *Child mode:* Choose one of two ideas. Either write the letters in groups of three with small gaps, or compare every copy with the one before, letter by letter, and put it right. Say why it should help. Now make six copies with it, look at the clock before and after, and count the wrong letters in copy 6.
+  - Ask: Why does it help to check every copy before you go on? (good: The mistake is put right before it's copied along.; The next copy starts from a right one.)
 - **s3 (15 min)**  
-  *Parent does:* 1. Your child designs their own system and writes its rules. 2. They run six copies and count the wrong letters. 3. Compare all three runs: mistakes and time. 4. Read the note together and ask whether a virus would want a perfect system.  
-  *Parent says:* Your cells check their DNA copies and fix nearly every mistake. Most RNA viruses do no checking. Is that only a weakness? What could a virus gain from mistakes?  
-  *Child mode:* Design your own system. Write its rules. Run six copies. Count the wrong letters.
-  - Note: Your cells proofread and repair their DNA, so only about one letter in a thousand million ends up wrong. Checking costs time and energy. Most RNA viruses skip it and get about one letter wrong in ten thousand to a hundred thousand. Most of those copies fail. But a few have a change that hides them from the body's defences, and that is how such viruses keep ahead.
-  - Check: Most RNA viruses make far more copying mistakes than your cells do. What is one result? → **They evolve faster**
+  *Parent does:* Invent a way of your own, run six copies, and compare all three runs.  
+  *Parent says:* Is it only bad when a virus makes mistakes in copying? Could there be something good in it for them?  
+  *Child mode:* Now invent your own way to keep mistakes out, and write its rules in three lines. Make six copies, take the time and count the wrong letters. Then compare your three runs. Which had the fewest mistakes? Which took longest?
+  - Note: Your cells check their DNA and repair it, and in the end only about one letter in a thousand million is wrong. That costs time and energy. Most viruses with RNA don't check, and about one letter in ten thousand comes out wrong. Most of these copies are worse or no different. But now and then one is changed in a way that the body doesn't recognise, and so some of them always get through.
+  - Check: Viruses with RNA make far more copying mistakes than your cells do. What comes of it? → **They evolve faster**
 
 ## Worksheets
-### What a virus is, and what NASA means by life (core, 15 questions)
-1. (mcq) Which two parts does every virus have?  
+### What a virus is, and how NASA says what life is (core, 15 questions)
+1. (mcq) What two things does every virus have?  
    Options: A genome and a protein coat / A nucleus and a membrane / Ribosomes and a cell wall / A mouth and a gut  
-   **Answer:** A genome and a protein coat. *Why:* Every virus has a genome of DNA or RNA and a protein coat called a capsid. Some also have an envelope of fat. A nucleus, a membrane and ribosomes are parts of cells.
-2. (truefalse) True or false: a virus particle has ribosomes of their own.  
-   **Answer:** False. *Why:* False. Ribosomes are the machines that build proteins, and only cells have them. A virus's proteins are built by the host cell's ribosomes.
+   **Answer:** A genome and a protein coat. *Why:* Every virus has a genome of DNA or RNA, and a coat of protein around it that's called the capsid. Some have a skin of fat as well. A nucleus, a membrane with gates and ribosomes belong to cells.
+2. (truefalse) True or false: a virus particle has their own ribosomes.  
+   **Answer:** False. *Why:* It's false. Ribosomes build proteins, and only cells have them. The ribosomes of the host cell build the virus's proteins.
 3. (fill) A virus can be copied only inside a living ____.  
-   **Answer:** ['cell', 'host cell']. *Why:* A virus has instructions but no ribosomes and no supply of energy. Only a living cell can read the instructions and build new viruses.
-4. (order) Put the steps by which a cell copies a virus in order.  
-   **Answer:** ["The virus's coat fits a receptor and sticks to the cell", 'The virus or their genome gets inside', 'The coat comes off and the genome is free', 'The cell copies the genome and builds virus proteins', 'New particles put themselves together', 'The new particles leave the cell']. *Why:* The order is attach, enter, uncoat, copy and build, assemble, leave. The cell cannot read the genome until the coat is off, and nothing can leave until new particles have formed.
-5. (match) Match each word to what it means.  
-   **Answer:** Genome → the full set of instructions; Capsid → the protein coat of a virus; Envelope → an outer layer of fat on some viruses; Receptor → a molecule on a cell that a virus's coat fits; Mutation → a change in a genome. *Why:* These five words are used all through the unit. A strong answer could give an example of each.
-6. (mcq) Why is it safe to eat a tomato from a plant with mosaic virus?  
-   Options: Our cells have no receptor that fits this virus / Cooking always destroys every virus / The virus stays in the roots / Tomato viruses are too large to swallow  
-   **Answer:** Our cells have no receptor that fits this virus. *Why:* A virus can enter only a cell whose receptor fits their coat. This virus fits tomato cells and does not fit ours. The virus is in the fruit too, so 'stays in the roots' is not the reason.
-7. (sort) Sort these: does only a cell have it, or do a cell and a virus particle both have it?  
-   **Answer:** ribosomes → Only a cell has it; a genome → Both have it; proteins → Both have it; a way to get energy from food → Only a cell has it; a membrane that takes in food → Only a cell has it; instructions that can mutate → Both have it. *Why:* A virus particle shares the genome, the proteins and the ability to mutate. What a virus lacks is the machinery: ribosomes, a supply of energy and a membrane that takes in food.
+   **Answer:** ['cell', 'host cell']. *Why:* A virus has instructions, but nothing to read them with and no energy. A living cell has both.
+4. (order) How does a cell copy a virus? Put the steps in order.  
+   **Answer:** ['The virus fits a receptor and sticks to the cell', 'The virus gets inside', 'The coat comes off', 'The cell copies the genome and builds virus proteins', 'New viruses come together by themselves', 'The new viruses leave the cell']. *Why:* The cell can't read the genome before the coat is off. And nobody can leave before there are new viruses.
+5. (match) Match each word with what it means.  
+   **Answer:** Genome → all the instructions together; Capsid → the protein coat of a virus; Envelope → a skin of fat that some viruses have; Receptor → a protein on a cell that catches things, and that a virus may fit; Mutation → a change in a genome. *Why:* You meet these five words all through the lesson. Can you give an example for each?
+6. (mcq) A tomato plant has a mosaic virus. Why can you still eat the tomato?  
+   Options: The virus can't get into our cells or be copied there / Cooking always destroys every virus / The virus stays in the roots / Tomato viruses are too large to swallow  
+   **Answer:** The virus can't get into our cells or be copied there. *Why:* The virus needs things that only a plant cell has, and doesn't fit any receptor on your cells. There are viruses in the fruit too, so it isn't because they stay in the roots.
+7. (sort) Does only a cell have it, or do a cell and a virus particle both have it?  
+   **Answer:** ribosomes → Only a cell has it; a genome → Both have it; proteins → Both have it; a way to get energy from food → Only a cell has it; a membrane with gates for food → Only a cell has it; instructions that can mutate → Both have it. *Why:* A virus has instructions and proteins, just as a cell has. What's missing is everything that does the work.
 8. (truefalse) True or false: antibiotics inactivate cold viruses.  
-   **Answer:** False. *Why:* False. Antibiotics jam parts that bacteria have, such as the bacterial ribosome. A virus particle has no such parts, so antibiotics do nothing to them.
-9. (mcq) In the Copying Chain, which lines wandered furthest from 100 millimetres?  
-   Options: Copies of the original / Lines drawn with the ruler / All wandered equally / Copies of the last copy  
-   **Answer:** Copies of the last copy. *Why:* When each line is copied from the last copy, each new mistake is added to all the earlier ones. Copies made from the original start afresh each time, so they stay close.
-10. (write) In the Copying Chain, mistakes added up from copy to copy. Why did that not happen when you copied the original?  
-   **Answer:** Each copy of the original starts from the true length, so it carries only one mistake. In the chain, each copy starts from a line that already holds all the earlier mistakes, and adds one more.. *Why:* A strong answer says where each copy starts from. A copy of a copy inherits the old mistakes. A copy of the original does not.
-11. (fill) NASA's definition: life is a self-sustaining chemical system capable of Darwinian ____.  
-   **Answer:** ['evolution']. *Why:* The full definition is 'a self-sustaining chemical system capable of Darwinian evolution'. Evolution means the kind can change over generations, through copies that differ a little.
+   **Answer:** False. *Why:* It's false. Antibiotics jam parts that bacteria have, such as their ribosomes. A virus has no such part.
+9. (mcq) In the Copying Chain, which lines went furthest away from 100 millimetres?  
+   Options: Copies of the original / Lines drawn with the ruler / They were all the same / Copies of the last copy  
+   **Answer:** Copies of the last copy. *Why:* When you copy the last copy, every new mistake comes on top of the old ones. When you copy the original, you start from the right length each time.
+10. (write) In chain A the mistakes added up. Why didn't they when you copied the original each time?  
+   **Answer:** Because every copy of the original starts from the right length, so there's only one mistake in it. In the chain each copy starts from a line that has all the earlier mistakes in it, and then a new one is added.. *Why:* A good answer says what each copy starts from.
+11. (fill) NASA says: life is a self-sustaining chemical system capable of Darwinian ____.  
+   **Answer:** ['evolution']. *Why:* It ends with evolution. That means that the kind can change over the generations, because the copies differ a little and some are copied more than others.
 12. (mcq) Which part of NASA's definition does a virus particle fail?  
    Options: Self-sustaining / Chemical system / Capable of evolution / None of them  
-   **Answer:** Self-sustaining. *Why:* A virus is chemical and their kind evolves. But a virus particle takes in no energy and builds nothing, so they do not keep themselves going. Choosing 'capable of evolution' forgets that flu viruses change every year.
-13. (label) On a drawing of a flu virus cut in half, label the genome, the capsid and the envelope.  
-   **Answer:** ['Genome: the coiled strands in the middle', 'Capsid: the protein coat round the genome', 'Envelope: the outer layer of fat with spikes']. *Why:* The genome is innermost, the capsid surrounds it and the envelope is the outside layer. Not all viruses have an envelope, but a flu virus does.
-14. (write) Give one reason for calling a virus alive, and one reason against.  
-   **Answer:** For: a virus carries genes, is copied and evolves. Against: a virus particle makes no energy and builds nothing, and can be copied only by a cell.. *Why:* A strong answer gives a real fact on each side. Other good reasons for: some viruses sense signals and choose a path. Against: a virus can be stored as crystals.
-15. (perspective) Here are two views about what soap does to a flu virus.  
-   **Answer:** Answers vary. A strong answer picks a word and ties it to a test for life, such as 'a particle that does nothing cannot be killed' or 'something that evolves is alive enough to be killed'.. *Why:* Both words are used by scientists. The choice shows which test for life the speaker has in mind.
-### Evolving, and the cases in between (stretch, 16 questions)
-1. (mcq) Why do most RNA viruses evolve faster than your own cells?  
-   Options: They are kept warmer / They have many more genes / Their copying enzyme does not check for mistakes / They are much heavier  
-   **Answer:** Their copying enzyme does not check for mistakes. *Why:* Your cells check and repair their copies. Most RNA viruses bring a copying enzyme that does no checking, so nearly every new copy has a changed letter. More differences give selection more to work on.
-2. (truefalse) True or false: every mutation harms the virus that carries it.  
-   **Answer:** False. *Why:* False. Most mutations do harm or make no difference, but a few help, for example by hiding the virus from antibodies. Viruses with those few are copied more.
-3. (order) Put these steps in order, to show how a new kind of flu virus becomes common.  
-   **Answer:** ['A cell copies a flu genome and gets one letter wrong', 'The changed letter alters the shape of the spike a little', 'Old antibodies fit the changed spike badly', 'The changed virus enters more cells and is copied more', 'The changed kind becomes the common one']. *Why:* A copying mistake comes first. It matters only if it changes something, here the spike. Then selection does the rest: the copies that escape the antibodies are copied more.
-4. (fill) A virus whose host cells are bacteria is called a ____.  
-   **Answer:** ['bacteriophage', 'phage']. *Why:* Bacteriophage means 'bacteria eater'. Phages are the most common viruses on Earth, and nearly all the viruses in sea water are phages.
-5. (mcq) A candle flame is chemical and keeps itself going. Why can a flame not evolve?  
-   Options: It is too hot / It needs air / It has no instructions that are copied with changes / It lasts too short a time  
-   **Answer:** It has no instructions that are copied with changes. *Why:* Evolution needs copies that differ and pass the differences on. A new flame lit from an old one carries nothing over from it. A flame's shape depends only on the wick, the wax and the air now.
-6. (sort) Each of these fails one part of NASA's definition. Sort them by the part they fail.  
-   **Answer:** a cold virus particle → Fails 'self-sustaining'; a candle flame → Fails 'capable of evolution'; a viroid → Fails 'self-sustaining'; a red blood cell → Fails 'capable of evolution'; a mimivirus particle → Fails 'self-sustaining'; a forest fire → Fails 'capable of evolution'. *Why:* Viruses and viroids carry instructions that evolve, but do no chemistry of their own. Flames and red blood cells keep going for a while, but have no genome to pass on with changes.
-7. (match) Match each thing to what it is.  
-   **Answer:** Viroid → a bare loop of RNA with no coat; Prion → a wrongly folded protein that spreads its shape; Giant virus → a virus with hundreds of genes; Phage → a virus whose hosts are bacteria; Virion → one virus particle outside a cell. *Why:* These are the things at the edge of life. Each has less than a cell has, and they differ in what they still keep.
-8. (mcq) Carsonella has ribosomes but can live only inside insect cells. What does this show about 'self-sustaining'?  
-   Options: It is a matter of degree / Carsonella is really a virus / Insects are not alive / Ribosomes are not needed for life  
-   **Answer:** It is a matter of degree. *Why:* Carsonella builds their own proteins but takes most other things from the host. So there is no clean split between 'keeps itself going' and 'does not'. Carsonella is still a cell, because they have ribosomes and a membrane.
+   **Answer:** Self-sustaining. *Why:* A virus particle takes in nothing and builds nothing, so they don't keep themselves going. But they are chemical, and their kind does evolve, as you can see with flu every year.
+13. (label) Draw a flu virus cut in half. Write the names where they belong: genome, capsid, envelope.  
+   **Answer:** Genome: the coiled chains in the middle. Capsid: the protein around the genome. Envelope: the skin of fat outside, with the spikes.. *Why:* From the inside to the outside it's genome, capsid, envelope. Not every virus has an envelope, but a flu virus does.
+14. (write) Give one reason to call a virus alive, and one reason not to.  
+   **Answer:** Alive: a virus has genes, is copied and evolves. Not alive: a virus particle makes no energy and builds nothing, and only a cell can copy them.. *Why:* A good answer has a true fact on each side. You could also say that some viruses go one way or another depending on a signal, or that you can keep viruses in a bottle as crystals.
+15. (perspective) Two people talk about what soap does to a flu virus.  
+   **Answer:** Both can be right. A good answer takes one word and gives a test for life with it, such as: somebody who does nothing can't be killed, or: somebody who evolves is alive enough to be killed.. *Why:* Scientists use both words. Which one you take shows what you think matters most for being alive.
+### How viruses change, and who else is in between (stretch, 16 questions)
+1. (mcq) Why do most viruses with RNA evolve faster than you do?  
+   Options: They are kept warmer / They have many more genes / The enzyme that copies them doesn't check for mistakes / They are much heavier  
+   **Answer:** The enzyme that copies them doesn't check for mistakes. *Why:* Your cells check their copies and repair them. Most viruses with RNA are copied by an enzyme that doesn't, so nearly every new one has a changed letter, and now and then one of them does better than the others.
+2. (truefalse) True or false: every mutation is bad for the virus who has it.  
+   **Answer:** False. *Why:* It's false. Most mutations do harm or make no difference, but a few help, for example when your body no longer recognises the spike. And those viruses are copied more.
+3. (order) How does a new kind of flu become the common one? Put the steps in order.  
+   **Answer:** ['A cell copies a flu genome and gets one letter wrong', 'The shape of the spike changes a little', "Old antibodies don't fit the new spike well", 'The changed virus gets into more cells and is copied more', 'Most flu viruses now have the changed spike']. *Why:* It begins with a copying mistake. An antibody is a protein your body builds to stick to one shape. If the shape changes, the antibody doesn't hold so well, and the changed virus isn't stopped.
+4. (fill) A virus who gets into bacteria is called a ____.  
+   **Answer:** ['bacteriophage', 'phage']. *Why:* The word comes from Greek and means eater of bacteria. In sea water nearly all viruses are phages.
+5. (mcq) A candle flame is chemical and keeps itself going. Why can't it evolve?  
+   Options: It's too hot / It needs air / It has no instructions that are copied with changes / It doesn't last long enough  
+   **Answer:** It has no instructions that are copied with changes. *Why:* When you light a new flame from an old one, nothing of the old one is passed on. How the new one burns depends only on its own wick, its wax and the air.
+6. (sort) Each of these fails one part of NASA's definition. Which part is it?  
+   **Answer:** a cold virus particle → Doesn't keep going by itself; a candle flame → Can't evolve; a viroid (a bare ring of RNA) → Doesn't keep going by itself; a red blood cell (no genome) → Can't evolve; a mimivirus particle → Doesn't keep going by itself; a forest fire → Can't evolve. *Why:* Viruses and viroids have letters that are copied with mistakes, but they do no work of their own. Flames and red blood cells keep going for a while, but they have no instructions to pass on.
+7. (match) Match each one with what they are.  
+   **Answer:** Viroid → a bare ring of RNA without a coat; Prion → a protein folded wrongly, who makes others fold wrongly; Giant virus → a virus with hundreds of genes or more; Phage → a virus who gets into bacteria; Virion → one virus particle outside a cell. *Why:* All of them have less than a cell has, and each has something different.
+8. (mcq) Carsonella is a bacterium who has ribosomes, but can live only inside the cells of an insect. What does that tell you about keeping yourself going?  
+   Options: Some do it more and some less / Carsonella is really a virus / Insects aren't alive / You don't need ribosomes to live  
+   **Answer:** Some do it more and some less. *Why:* Carsonella builds their own proteins but gets nearly everything else from the insect. So it isn't a clear yes or no. And nobody does it quite alone, not even you.
 9. (truefalse) True or false: a giant virus with 1,000 genes can build proteins without a cell.  
-   **Answer:** False. *Why:* False. Even mimivirus has no ribosomes. Having many genes does not help if there is no machine to read them.
-10. (write) Explain why a mule is a problem for NASA's definition of life.  
-   **Answer:** A mule cannot have young, so one mule cannot evolve. Yet a mule is clearly alive. So 'capable of evolution' must be about a kind of being over generations, and cannot be tested on one body.. *Why:* A strong answer says both things: the mule fails if you test one body, and the fix is to apply the definition to kinds. That fix makes the definition hard to use on a single sample.
-11. (mcq) In Soap and the Fatty Coat, soap kept oil spread through water. What does soap do to a flu virus?  
-   Options: Dissolves the genome / Pulls apart the envelope of fat / Feeds the virus / Makes the virus heavier  
-   **Answer:** Pulls apart the envelope of fat. *Why:* A soap molecule holds fat at one end and water at the other. It pulls the fat of the envelope apart, and the spikes in the envelope are lost with it. Without spikes the virus cannot enter a cell.
-12. (write) In Pori Rafts, grains joined with nobody arranging them. How is that like a virus's coat forming? How is it different?  
-   **Answer:** Alike: the parts come together by themselves, with no builder. Different: pori is pulled by the water surface and makes a different raft each time. Coat proteins fit by shape and charge, and make the same coat every time.. *Why:* A strong answer gives one likeness and one difference. The difference matters: a model shows one feature of the real thing and gets others wrong.
-13. (draw) Draw a slope from 'stone' to 'free-living bacterium'. Place a prion, a viroid, a flu virus and Carsonella along the slope.  
-   **Answer:** From the stone end: prion, viroid, flu virus, Carsonella, then the free-living bacterium.. *Why:* A prion has no genome. A viroid has a genome and no coat. A flu virus has a genome and a coat. Carsonella has ribosomes too, but cannot live outside a host. Each one has a little more than the one before.
-14. (perspective) Here are three views about whether a virus is alive.  
-   **Answer:** Answers vary. A strong answer picks a view and names a weak spot. For example, the biochemist's view sorts a dry seed oddly, and the virologist's view makes one cell into two living beings.. *Why:* Each view is held by real scientists. Each sorts most cases well and at least one case oddly, which is why the debate continues.
-15. (odd) Three of these can be copied only inside a cell. Which one can live without a host?  
+   **Answer:** False. *Why:* It's false. Even a mimivirus has no ribosomes. A thousand recipes don't help if there's no kitchen.
+10. (write) A mule has a horse and a donkey as parents and almost never any young. Why is a mule a problem for NASA's definition of life?  
+   **Answer:** A mule can't evolve, because there are no young to pass anything on to. But a mule is clearly alive. So the definition must be about a whole kind over many generations, and you can't test it on one body.. *Why:* A good answer says both: why the mule fails, and what you have to change so that it works. After that it's hard to use on one single thing from Mars.
+11. (mcq) In Soap and the Fatty Coat the soap broke the oil into tiny drops. What does soap do to a flu virus?  
+   Options: It dissolves the genome / It pulls the skin of fat apart / It feeds the virus / It makes the virus heavier  
+   **Answer:** It pulls the skin of fat apart. *Why:* One end of the soap likes water and the other likes fat, and so it pulls the fat apart. The spikes sit in this skin, and without them the virus can't get into a cell.
+12. (write) In Pori Rafts the grains came together with nobody to push them. In what way is that like the coat of a virus? And in what way is it different?  
+   **Answer:** Alike: the parts come together by themselves. Different: the pori is pulled by the water and makes a different raft each time. The blocks of the coat fit each other in only one way, so it's the same coat every time.. *Why:* A good answer has one of each. A model shows you one thing about the real thing, and other things in it are wrong.
+13. (draw) Draw a slope that goes up from a stone to a bacterium who lives freely. Put these on it where you think they belong: a prion, a viroid, a flu virus, and Carsonella, who lives only in insect cells.  
+   **Answer:** From the stone upwards: prion, viroid, flu virus, Carsonella, and then the free bacterium.. *Why:* A prion has no genome. A viroid has letters, but no gene and no coat. A flu virus has genes and a coat. Carsonella has ribosomes too, but can't live alone. So each has a little more than the one before.
+14. (perspective) Three people talk about whether a virus is alive.  
+   **Answer:** There's no single right answer. A good one chooses a person and finds a weak spot. For the chemist a dry seed isn't alive. For the virus researcher one cell is two living beings at once.. *Why:* Real scientists hold each of these views. Each works for most things and goes wrong for at least one, and so they still argue.
+15. (odd) Three of these can be copied only in a cell. Who can live without a host?  
    Options: A flu virus / A viroid / A mimivirus / A curd bacterium  
-   **Answer:** 3. *Why:* A curd bacterium needs only milk, warmth and time. Flu viruses, viroids and mimiviruses all need a living cell to copy them.
-16. (fill) A protein on a virus's coat fits a ____ on the cell, as a key fits a lock.  
-   **Answer:** ['receptor']. *Why:* A receptor is a molecule on the cell's surface that has a job for the cell. A virus can enter only if their coat fits that receptor.
-### Other worlds, and what a definition is for (challenge, 16 questions)
-1. (mcq) In Two Liquids, salt dissolved in water and not in oil. What would that mean for life in an oily lake?  
-   Options: It would have to stir harder / It would taste salty / It would need different chemicals / It would need no chemicals  
-   **Answer:** It would need different chemicals. *Why:* Chemicals must be dissolved to meet and react. Salts and sugars do not dissolve in oily liquids. So life there could not be built from the same chemicals as ours.
-2. (write) Your cells are wrapped in a membrane of fat. Use your Two Liquids results to explain why fat suits the job.  
-   **Answer:** The inside and the outside of a cell are both watery. In Two Liquids, ghee did not dissolve in water. So a layer of fat stays whole in water, and keeps the cell's salts and sugars in.. *Why:* A strong answer uses the result that fat and water do not dissolve each other. A membrane made of something that dissolved in water would fall apart.
-3. (truefalse) True or false: scientists have built chemicals other than DNA and RNA that can store instructions.  
-   **Answer:** True. *Why:* True. In 2012 a team built six such chemicals, called XNAs, and showed that they can be copied with changes and selected. So DNA and RNA are not the only possible instruction chemicals.
-4. (mcq) Why do most scientists think carbon is a likelier frame for life than silicon?  
-   Options: Carbon chains stay whole in water / Silicon is very rare / Carbon atoms are heavier / Silicon cannot make bonds  
-   **Answer:** Carbon chains stay whole in water. *Why:* Both atoms make four bonds. But long chains of silicon break apart in water, and silicon joined with oxygen becomes rock. Silicon is common, so 'very rare' is not the reason.
-5. (fill) The science that studies whether there is life beyond Earth is called ____.  
-   **Answer:** ['astrobiology']. *Why:* Astrobiology joins astronomy and biology. It also studies how life began on Earth, because that tells us where else to look.
-6. (sort) Sort these: probably needed by any life, or perhaps only the way Earth's life does it?  
-   **Answer:** a liquid for chemicals to meet in → Probably needed by any life; a supply of energy → Probably needed by any life; DNA → Perhaps only Earth's way; instructions copied with small mistakes → Probably needed by any life; water as the liquid → Perhaps only Earth's way; a boundary that keeps the inside in → Probably needed by any life. *Why:* This is the usual view, and it is a guess from one example. A liquid, energy, a boundary and copied instructions seem hard to do without. Which liquid and which instruction chemical may differ.
-7. (mcq) Viking's fed Mars soil gave off gas. Why do most scientists doubt that it was life?  
-   Options: No carbon molecules were found in the soil / The landers never reached Mars / Mars has no soil / The gas was only steam  
-   **Answer:** No carbon molecules were found in the soil. *Why:* Life as we know it is built from carbon molecules, and another Viking instrument found none. Mars soil also holds harsh chemicals that can break down the food and give off gas without life.
-8. (write) A probe cannot wait generations to watch evolution. Suggest one sign of life it could measure in a day. Say why.  
-   **Answer:** One answer: look for very complicated molecules in large numbers, because only something following instructions makes many identical complicated molecules. Another: gas given off when the sample is fed, with a heated sample as the control.. *Why:* A strong answer names a sign and the reason it points to life. It is even better if it says what could give a false alarm.
+   **Answer:** 3. *Why:* A curd bacterium needs only milk and a warm place. The other three need a cell to copy them.
+16. (fill) A spike of a virus fits a ____ on the cell, like a key in a lock.  
+   **Answer:** ['receptor']. *Why:* A receptor is a protein on the outside of a cell that catches what the cell needs. An animal virus can get in only if they fit one.
+### Other worlds, and what a definition is good for (challenge, 16 questions)
+1. (mcq) In Two Liquids the salt dissolved in water but not in oil. What would that mean for life in an oily lake?  
+   Options: They would have to stir harder / They would taste salty / They would need different chemicals from ours / They would need no chemicals  
+   **Answer:** They would need different chemicals from ours. *Why:* Chemicals have to be dissolved before they meet easily. Salt and sugar stay at the bottom of an oily liquid, so nobody there could be built from the same chemicals as we are.
+2. (write) Your cells have a skin of fat. Think of what the ghee did in Two Liquids. Why is fat good for this job?  
+   **Answer:** There's water inside the cell and water outside. The ghee didn't dissolve in water. So a skin of fat stays whole, and keeps the salt and sugar of the cell in.. *Why:* A good answer uses what you saw: fat and water don't mix. A skin that dissolves in water would be gone at once.
+3. (truefalse) True or false: scientists have built chemicals other than DNA and RNA that can hold instructions.  
+   **Answer:** True. *Why:* It's true. In 2012 a team built six of them, called XNAs, and showed that they can be copied with small mistakes and that some are copied more than others.
+4. (mcq) Carbon and silicon atoms can both hold on to four others. Why do most scientists think that life elsewhere is more likely to be built with carbon?  
+   Options: Carbon chains stay whole in water / Silicon is very rare / Carbon atoms are heavier / Silicon can't hold on to other atoms  
+   **Answer:** Carbon chains stay whole in water. *Why:* Long chains of silicon fall apart in water, and with oxygen silicon becomes rock. It isn't rare at all, there's some in every grain of sand.
+5. (fill) The science that asks whether there is life on other worlds is called ____.  
+   **Answer:** ['astrobiology']. *Why:* Astro comes from the Greek word for star, and biology is the science of life. Astrobiologists also ask how life began here, because then they know better where to look.
+6. (sort) Does any life probably need it, or is it perhaps only so on Earth?  
+   **Answer:** a liquid in which chemicals meet → Probably any life needs it; some energy → Probably any life needs it; DNA → Perhaps only on Earth; instructions copied with small mistakes → Probably any life needs it; water as the liquid → Perhaps only on Earth; a skin that keeps the inside together → Probably any life needs it. *Why:* It's hard to see how anybody could do without the four in the first group. But which liquid it is, and which chemical holds the instructions, could be different. And remember, it's a guess from one example.
+7. (mcq) In 1976 the Viking robots put food on soil from Mars, and gas came out. Why do most scientists still doubt that somebody ate it?  
+   Options: A chemical in the soil can do the same without life / The robots never got to Mars / There's no soil on Mars / The gas was only steam  
+   **Answer:** A chemical in the soil can do the same without life. *Why:* In the soil of Mars there's perchlorate, which can break the food up and give off gas with nobody there. Besides, hardly any carbon molecules were found in the soil, and living beings are made of those.
+8. (write) A robot can't wait for many generations to see whether something evolves. What sign of life could it measure in one day? Say why it would be a sign.  
+   **Answer:** For example: many equal, very complicated molecules, because that hardly happens without instructions. Or: gas that comes out when the soil is fed, but not when the soil was heated strongly first.. *Why:* A good answer names a sign and a reason. It's even better if you say what could fool the robot.
 9. (order) Put these in order from the fewest genes to the most.  
-   **Answer:** ['A viroid (none)', 'A flu virus (about 12)', 'Carsonella (182)', 'A mimivirus (about 1,000)', 'A human (about 20,000)']. *Why:* The surprise is in the middle. A giant virus has more genes than the smallest bacterium. So the number of genes does not sort viruses from cells.
-10. (mcq) About 8 of every 100 letters in your genome came from viruses. What does that show?  
-   Options: We are 8 percent ill / Viruses are small humans / Our genome is shrinking / Viruses left their genomes in our ancestors  
-   **Answer:** Viruses left their genomes in our ancestors. *Why:* Some viruses put their genome into the host's genome. When that happened in an egg or sperm cell long ago, the virus's letters were passed down to every descendant.
-11. (truefalse) True or false: a definition made from one example may describe only that example.  
-   **Answer:** True. *Why:* True. All life on Earth is related, so we have one example. We cannot yet tell which features every kind of life must have.
-12. (write) In 2002, scientists built polio virus from bottled chemicals. Did they make something alive? Argue your answer.  
-   **Answer:** Answers vary. One answer: no, because a virus particle is a chemical, and chemists make chemicals. Another: yes, because the built virus is copied by cells and evolves like any other virus.. *Why:* A strong answer says which test for life it is using. The same event counts as 'making life' under one definition and not under another.
-13. (perspective) Here are two views about defining life.  
-   **Answer:** Answers vary. A strong answer sees that the two want different things. The scientist needs a tool to work with. The philosopher wants the truth about what life is.. *Why:* Both can be right. A working definition is a tool for now. Using it does not mean believing that it is final.
-14. (draw) Draw a living being for a world with no liquid water. Label their liquid, energy supply, boundary and instructions.  
-   **Answer:** Any being with the four labels and a reason for each. For example: a flat being in a methane lake, with energy from chemicals in the lake, a boundary that does not dissolve in methane, and a chain molecule as instructions.. *Why:* A strong drawing gives a reason for each label. The boundary must not dissolve in the being's liquid, and the instructions must be something that can be copied.
-15. (match) Match each world to the liquid found there.  
-   **Answer:** Earth's seas → salty water; Titan's lakes → liquid methane and ethane; Europa, under the ice → a salty water ocean; Venus's clouds → drops of sulphuric acid. *Why:* Only Earth has liquid water lying on its surface. Europa's water is hidden under ice, and the other two liquids are very unlike water.
-16. (odd) Three of these are parts of NASA's definition of life. Which one is not?  
-   Options: A chemical system / Self-sustaining / Capable of evolution / Made of cells  
-   **Answer:** 3. *Why:* NASA's definition does not mention cells. That was on purpose, because life elsewhere might not be built from cells like ours.
+   **Answer:** ['A viroid (none)', 'A flu virus (about 12)', 'Carsonella (182)', 'A mimivirus (about 1,000)', 'A human (about 20,000)']. *Why:* A giant virus has more genes than the bacterium Carsonella. So you can't tell a virus from a cell by counting genes.
+10. (mcq) About 8 of every 100 letters in your genome came from viruses. How did they get there?  
+   Options: You caught them with a cold / Viruses are made by humans / Our genome is getting smaller / Viruses put their letters into the cells of our ancestors  
+   **Answer:** Viruses put their letters into the cells of our ancestors. *Why:* Some viruses put their genome into the DNA of a cell. When that happened in an egg cell or a sperm cell, a baby grew from that cell with these letters in every cell, and they were passed on and on, down to you.
+11. (truefalse) True or false: a definition that you make from one example may fit only that example.  
+   **Answer:** True. *Why:* It's true. Everyone on Earth is related, so for us it's only one example. We can't tell yet which things all life must have.
+12. (write) In 2002 scientists put polio viruses together from chemicals. Did they make something alive? Give your reasons.  
+   **Answer:** There's no single right answer. For example: No, because a virus particle is only a chemical, and making chemicals is what chemists do. Or: Yes, because cells copy these viruses, and they evolve like all others.. *Why:* A good answer says which test for life it uses. By one test they made life, and by another they didn't.
+13. (perspective) Two people talk about saying what life is.  
+   **Answer:** Both can be right, because they want different things. One needs a tool to work with today. The other wants to know what life really is.. *Why:* A working definition is a tool for now. You can use it and still think that it's wrong somewhere.
+14. (draw) Draw a living being for a world without liquid water. Write beside them: which liquid, which energy, what skin, and how the instructions are kept.  
+   **Answer:** Every being with these four things and a reason for each is right. For example: a flat being in a methane lake, who gets energy from chemicals in the lake, has a skin that doesn't dissolve in methane, and keeps the instructions in a long chain.. *Why:* Look at two things. The skin mustn't dissolve in the liquid around it. And it must be possible to copy the instructions.
+15. (match) Match each world with the liquid that is there.  
+   **Answer:** Earth's seas → salty water; Titan's lakes → liquid methane and ethane; Europa, a moon of Jupiter, under the ice → a dark sea of salty water; The clouds of Venus → drops of sulphuric acid. *Why:* Of these four, only on Earth is there liquid water under the open sky. On Europa it's hidden under ice.
+16. (odd) Three of these are parts of NASA's definition of life. Which one isn't?  
+   Options: A chemical system / Keeps itself going / Can evolve / Made of cells  
+   **Answer:** 3. *Why:* There's nothing about cells in it. That's good, because on another world somebody could be alive without being made of cells like ours.
 
 ## Videos
-- **What is life, according to NASA?** (Stated Clearly, 10 min) id `pbZ2MFAbGrk`: To hear NASA's definition explained part by part, with the hard cases that strain it. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it.
-- **Giant Viruses Blur The Line Between Alive and Not** (PBS Eons, 10 min) id `EJvxOO2WVzg`: To see mimivirus and the other giant viruses, and why they made scientists argue again about where viruses came from. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it.
-- **The Deadliest Being on Planet Earth – The Bacteriophage** (Kurzgesagt – In a Nutshell, 7 min) id `YI3tsmFsrOg`: To watch, in animation, how a phage lands on a bacterium, injects their genome and is copied. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here. The title is dramatic and the film talks about illness and antibiotics that fail, so a parent should preview it.
+- **What is life, according to NASA?** (Stated Clearly, 10 min) id `pbZ2MFAbGrk`: NASA's definition is explained part by part, with the things it has trouble with. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it.
+- **Giant Viruses Blur The Line Between Alive and Not** (PBS Eons, 10 min) id `EJvxOO2WVzg`: You see a mimivirus and other giant viruses, and hear why people began to argue again about where viruses come from. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here: a parent should preview it.
+- **The Deadliest Being on Planet Earth – The Bacteriophage** (Kurzgesagt – In a Nutshell, 7 min) id `YI3tsmFsrOg`: An animated film that shows how a phage lands on a bacterium, puts their DNA in and is copied. *Check:* Id, title and channel confirmed through YouTube's public lookup on 18 Nov 2026. Not watched from here. The title is dramatic and the film talks about illness and antibiotics that fail, so a parent should preview it.
 
 ## Quiz
-1. (mcq) Which of these does a virus particle have?  
-   Options: A genome / Ribosomes / A nucleus / Mitochondria  
-   **Answer:** A genome. *Why:* A virus has a genome and a protein coat. Ribosomes, a nucleus and mitochondria are parts of cells.
-2. (mcq) Why do antibiotics not work against a cold?  
-   Options: A virus has none of the parts they jam / A cold is too mild / Antibiotics are too weak / There are too many viruses  
-   **Answer:** A virus has none of the parts they jam. *Why:* Antibiotics jam parts that bacteria have, such as their ribosomes and cell walls. A cold is caused by a virus, which has none of these parts.
-3. (mcq) What must fit together before a virus can enter a cell?  
-   Options: The virus's coat and the cell's receptor / The sizes of the virus and the cell / Their temperatures / Their colours  
-   **Answer:** The virus's coat and the cell's receptor. *Why:* A protein on the virus's coat must fit a receptor on the cell, as a key fits a lock. That is why each virus has only certain hosts.
-4. (mcq) What builds the proteins of a new virus?  
-   Options: The virus particle / The virus's envelope / The cell's receptor / The host cell's ribosomes  
-   **Answer:** The host cell's ribosomes. *Why:* A virus has no ribosomes. The host cell's ribosomes read the virus's genome and build the virus's proteins. Choosing 'the virus particle' forgets that a particle builds nothing.
+1. (mcq) What does a virus particle have?  
+   Options: A genome / Ribosomes / A stomach / A way to get energy  
+   **Answer:** A genome. *Why:* A virus has a genome and a coat of protein around it. Ribosomes and a way to get energy are what cells have.
+2. (mcq) Why don't antibiotics help against a cold?  
+   Options: A virus has none of the parts that they jam / A cold isn't bad enough / Antibiotics are too weak / There are too many viruses  
+   **Answer:** A virus has none of the parts that they jam. *Why:* Antibiotics jam parts that bacteria have, such as their ribosomes and their wall. A cold comes from a virus, who has none of these.
+3. (mcq) What must fit together before a virus can get into one of your cells?  
+   Options: A spike or the coat of the virus, and a receptor of the cell / The size of the virus and of the cell / How warm the two are / The colours of the two  
+   **Answer:** A spike or the coat of the virus, and a receptor of the cell. *Why:* A part of the virus must fit a receptor on the cell, like a key in a lock. That's why each virus can get only into certain cells.
+4. (mcq) Who builds the proteins of a new virus?  
+   Options: The virus particle / The virus's envelope / The receptor / The ribosomes of the host cell  
+   **Answer:** The ribosomes of the host cell. *Why:* A virus has no ribosomes. The ribosomes of the cell read the virus's instructions just as they read the cell's own, and build what they say.
 5. (mcq) Which three things does evolution need?  
-   Options: Food, water and air / Cells, a brain and legs / Heat, light and time / Copies, small differences, unequal success  
-   **Answer:** Copies, small differences, unequal success. *Why:* Evolution happens whenever there are copies, the copies differ a little in ways that are passed on, and some leave more copies than others. Nothing else is needed.
-6. (mcq) In the Copying Chain, you kept the longest of three copies each time. What happened to the line?  
-   Options: It stayed at 100 millimetres / It grew steadily shorter / It vanished / It grew steadily longer  
-   **Answer:** It grew steadily longer. *Why:* Each copy came out a little long or short by mistake. Keeping the longest each time kept the 'long' mistakes. The line did nothing: copying and choosing did the work.
-7. (mcq) NASA says life is a self-sustaining chemical system capable of what?  
+   Options: Food, water and air / Cells, a brain and legs / Heat, light and time / Copies, small differences, and some copied more  
+   **Answer:** Copies, small differences, and some copied more. *Why:* When there are copies that differ a little and pass it on, and some are copied more than others, the kind changes. It needs nothing else, not even somebody alive.
+6. (mcq) In part 2 of the Copying Chain you kept the longest of three copies each time. Why does a line get longer in this way?  
+   Options: Pencil lines stretch with time / You draw longer on purpose / The ruler is wrong / The long mistakes are kept and copied on  
+   **Answer:** The long mistakes are kept and copied on. *Why:* Every copy comes out a little too long or too short. If you always keep the longest, the long mistakes stay and the next ones come on top. The line itself does nothing.
+7. (mcq) NASA says that life is a self-sustaining chemical system capable of what?  
    Options: Fast movement / Darwinian evolution / Speech / Living in water  
-   **Answer:** Darwinian evolution. *Why:* The definition ends 'capable of Darwinian evolution'. It means the kind can change over generations through copies that differ.
+   **Answer:** Darwinian evolution. *Why:* It means that the kind can change over the generations, because the copies differ a little and some are copied more than others.
 8. (mcq) Which of these passes all three parts of NASA's definition?  
-   Options: A candle flame / A cold virus particle / A salt crystal / A curd bacterium  
-   **Answer:** A curd bacterium. *Why:* A bacterium is chemical, keeps themselves going and evolves. A flame cannot evolve, a virus particle does not sustain themselves, and a crystal does neither.
-9. (mcq) Scientists who call viruses alive point to which fact?  
-   Options: Viruses make their own energy / Viruses have ribosomes / Viruses carry genes that evolve / Viruses grow in plain broth  
-   **Answer:** Viruses carry genes that evolve. *Why:* Viruses carry genes, are copied and evolve. The other three statements are false, and they are the reasons other scientists give for saying viruses are not alive.
-10. (mcq) Why is NASA's definition called a 'working definition'?  
-   Options: It is used only at work / It has been proved true / It describes working animals / It is useful now and may change  
-   **Answer:** It is useful now and may change. *Why:* A working definition is a rule people agree to use for now because it is useful. Scientists expect to change it when they learn more.
-11. (mcq) Why might life in an oily lake need different chemicals from ours?  
-   Options: Oily lakes are too wet / Oil contains no atoms / Salts and sugars do not dissolve in oil / Our chemicals are too heavy  
-   **Answer:** Salts and sugars do not dissolve in oil. *Why:* Chemicals must dissolve in the liquid to meet and react. The salts and sugars our cells use do not dissolve in oily liquids.
-12. (mcq) In the Two Liquids test, what was the one thing you changed on purpose?  
-   Options: The amount of liquid / The number of stirs / The liquid / The waiting time  
-   **Answer:** The liquid. *Why:* In a fair test you change one thing and keep the rest the same. Here only the liquid changed, so any difference was caused by the liquid.
+   Options: A candle flame / A cold virus particle / A stone / A curd bacterium  
+   **Answer:** A curd bacterium. *Why:* In a bacterium chemicals act on each other, the bacterium keeps themselves going, and their kind evolves. A flame can't evolve, and a virus particle doesn't keep themselves going. A stone does neither.
+9. (mcq) Some scientists say that viruses are alive. What is a good reason for it?  
+   Options: Viruses make their own energy / Viruses have ribosomes / Viruses have instructions that evolve / Viruses grow in plain broth  
+   **Answer:** Viruses have instructions that evolve. *Why:* They do have genes, and their kind evolves. The other three aren't true of any virus particle, and that's just why other scientists say they aren't alive.
+10. (mcq) Why do we call NASA's sentence about life a working definition?  
+   Options: You may use it only at work / It has been proved / It's about animals who work / It's useful now and may be changed later  
+   **Answer:** It's useful now and may be changed later. *Why:* People agree to use it for now because it helps them. They know that it has trouble with mules and seeds, and they'll change it when they know more.
+11. (mcq) Why would somebody living in an oily lake need other chemicals than we have?  
+   Options: Oily lakes are too wet / There are no atoms in oil / Salt and sugar don't dissolve in oil / Our chemicals are too heavy  
+   **Answer:** Salt and sugar don't dissolve in oil. *Why:* Chemicals have to be dissolved before they can meet. Salt and sugar, which our cells are full of, just lie at the bottom of an oily liquid.
+12. (mcq) In Two Liquids, what did you change on purpose?  
+   Options: How much liquid there was / How often you stirred / Which liquid it was / How long you waited  
+   **Answer:** Which liquid it was. *Why:* In a fair test only one thing is different and everything else stays the same. So if something else happens in the oil, you know it's because of the oil.
 
 ## Applications
-- Vaccines. A vaccine shows the body a weakened virus, an inactivated virus or one virus protein, so the body makes antibodies that fit the real virus's coat.
-- Medicines against viruses. Since a virus has no chemistry of their own, these medicines block one step of the copying, such as the virus's copying enzyme.
-- Hand washing. Soap pulls apart the fatty envelope of flu viruses and coronaviruses, and washes other viruses off the skin.
-- Tracking outbreaks. Scientists read virus genomes from patients and use the mutations to work out how an illness is spreading.
-- Farming without poison sprays. Indian farmers spray a virus that infects only pod borer caterpillars, and leaves bees, birds and people alone.
-- Phage therapy. Doctors in Georgia and a few other countries treat some infections with phages, which burst the harmful bacteria. It is being tested more widely.
-- Planning space missions. A definition of life decides which instruments a probe carries to Mars, Europa or Titan.
-- Editing genes. CRISPR, the tool scientists use to change genes, was copied from the way bacteria recognise and cut the DNA of phages.
+- Vaccines show your body a weakened virus, a damaged one or one protein of the virus. Then your body builds antibodies that stick to the real virus.
+- Medicines against viruses each stop one step of the copying, for example the enzyme that copies the genome.
+- When you wash your hands, soap pulls apart the skin of fat that flu viruses and coronaviruses have. Other viruses are simply washed off.
+- Scientists read the genomes of viruses from sick people. From the mutations they can tell who was ill first and which way the illness went.
+- Some farmers in India spray a virus who gets only into the pod borer caterpillars, and leaves bees, birds and people alone.
+- In Georgia, a country between Europe and Asia, doctors have treated infections with phages for about a hundred years. Other countries are testing it now.
+- Before a robot flies to Mars, Europa or Titan, people have to agree on what signs of life it should look for.
+- CRISPR, the tool with which scientists change genes, comes from bacteria. They use it to cut up the DNA of phages.
 
 ## Spotted around us
-- On your vaccination card: 'OPV' is a live, weakened polio virus and 'IPV' is an inactivated one.
-- At the vegetable market: a ladies' finger or papaya leaf with a net of yellow veins or a patchwork of two greens has a plant virus.
-- At the sink: soap breaking up the grease on a plate is doing what it does to the fatty envelope of a flu virus.
-- At the beach, every handful of sea water holds millions of phages and the bacteria they infect.
-- On a chickpea or cotton field: a farmer spraying HaNPV is using a virus to protect the crop.
-- In the news: a 'new variant' of flu or Covid is a virus whose genome has picked up mutations that help them spread.
-- At the doctor's: when the doctor says 'it is a virus, so no antibiotics', she is using what you learned about what a virus lacks.
-- In the night sky: Saturn can be seen without a telescope for part of each year. Its moon Titan has lakes of liquid methane.
+- On your vaccination card OPV means polio drops with a live, weakened virus. IPV means a polio injection with an inactivated one.
+- At the vegetable market you may see a bhindi or papaya leaf with a net of yellow veins, or with patches of two greens. That plant has a virus.
+- When you wash a greasy plate, the soap breaks up the fat. It does the same to the skin of fat around a flu virus.
+- There are millions of phages in every handful of sea water, and about a tenth as many bacteria.
+- On a chickpea or cotton field somebody may be spraying HaNPV, a virus who protects the crop from caterpillars.
+- When you read new variant in the news, it's a virus with new mutations, often ones that help them to get from one person to the next.
+- When the doctor says it's a virus, so no antibiotics, you know why now.
+- For part of every year you can see Saturn with your bare eyes. Titan, the moon with the methane lakes, goes round it.
 
 ## Open questions
-- **Are viruses alive?** Scientists agree on the facts and disagree on the test. It may never be settled by evidence, because it depends on what we decide the word should mean.
-- **Where did viruses come from?** Viruses leave no fossils, and their genomes change too fast to keep old traces. Escaped genes, shrunken cells and a world of viruses before cells are all still possible.
-- **Is there a second kind of life anywhere, even on Earth?** Every living thing found so far shares one ancestor. Our tests look for our own chemistry, so a different kind of life could have been missed.
-- **Could we recognise life built from other chemicals?** Tests such as counting building steps are new and have been tried on few samples. Nobody has a second kind of life to test them on.
-- **What is the smallest set of genes that can keep a cell going?** In 2016 scientists built a cell with 473 genes, and did not know what about a third of those genes do. Some are still a mystery.
-- **Does anything like awareness go with the sensing and choosing that viruses and single cells do?** Phages measure a signal and take one of two paths. Whether there is any experience behind that, nobody knows how to test.
+- **Are viruses alive?** Everybody agrees on the facts and not on the test. Perhaps no experiment will ever settle it, because we have to decide what we mean by the word.
+- **Where did viruses come from?** They leave no bones or prints in the rocks, and their genomes change so fast that old traces are gone. Did they run away from cells, were they cells once, or were they there first? It could be any of these.
+- **Is there a second kind of life anywhere, perhaps even on Earth?** Everyone we have found so far is related to us. But our tests look for beings like ourselves, so we could have missed somebody.
+- **Would we notice life that's made of other chemicals?** There are ideas, such as counting how many steps a molecule needs. But we have no second kind of life to try them on.
+- **What is the smallest number of genes that can keep a cell going?** In 2016 scientists made a cell with 473 genes. They didn't know what about a third of them were for, and for some it's still not known.
+- **When a virus or a single cell senses something, is anybody aware of it?** Some phages measure a signal and go one of two ways. Is there anything that it's like to be them? Nobody knows how to find out.
 
 ## Questions to ask kids
-- Is the cold virus on that door handle alive right now? What about when they are in your nose?
-- What did you borrow from another living being today?
-- If you copy a friend's drawing, and she copies yours, and so on, what will the tenth drawing look like?
-- Why can you catch a cold from your sister but not from the tomato plant?
-- Is a recipe alive? What does a recipe need before it becomes food?
-- If we found something on Mars that was copied and evolved but did nothing else, what should we call it?
-- Which words have no sharp edge, like 'alive'? Is 'tall' one? Is 'evening'?
-- If soap can break a virus, why do we still need vaccines?
+- Is the cold virus on the door handle alive right now? And when they are in your nose?
+- What did you need from another living being today?
+- Someone copies your drawing, a second person copies that copy, and it goes on to the tenth. What will the tenth look like?
+- Why can you catch a cold from your sister but not from a tomato plant?
+- Is a recipe alive? What does it need before there is something to eat?
+- If we found something on Mars that's copied and evolves but does nothing else, what should we call them?
+- Which other words have no sharp edge, like alive? Is tall one? Is evening?
+- If soap can break a virus, why do we need vaccines?
 
 ## Jokes
-- Why did the virus go to the cell's party? *They could not throw one of their own.*
-- Why was the flu virus bad at spelling? *They change a letter every time they are copied.*
-- Why do viruses never pay rent? *They always move in with a host.*
+- Why did the virus go to the cell's party? *Because they couldn't throw one of their own.*
+- Why was the flu virus bad at spelling? *Because there's a new mistake in every copy.*
+- Why do viruses never pay rent? *They always stay with a host.*
 - What is a virus's favourite game? *Copycat.*
-- What did the soap say to the flu virus? *Let me take your coat.*
-- Why did the scientist take a dictionary to the lab? *To look up 'alive'. It did not help.*
-- How many scientists does it take to define life? *At least 123, and every one gives a different answer.*
-- Why did the phage land on the bacterium? *They had nowhere else to go for dinner, or for anything else.*
-- What did the amoeba say to the mimivirus? *You are far too big to be a virus. Come in and prove it.*
+- What did the soap say to the flu virus? *May I take your coat?*
+- Why did the scientist take a dictionary to the lab? *To look up alive. It didn't help.*
+- How many scientists do you need to define life? *At least 123, and you get 123 answers.*
+- Why did the curd bacterium laugh at the virus? *Because they had no culture.*
+- What did the amoeba say to the mimivirus? *You're far too big to be a virus. Come in and prove it.*
 
 ## Connected maths
-- In Walk the Scale, everything is 10,000 times its real size, so 1 millimetre stands for 100 nanometres. A tobacco mosaic virus is 300 nanometres long. A mimivirus is 700 nanometres across. How big is each in the model? **The tobacco mosaic virus is 3 millimetres long. The mimivirus is 7 millimetres across.**. Every 100 nanometres becomes 1 millimetre. 300 ÷ 100 = 3, so the rod is 3 millimetres long. 700 ÷ 100 = 7, so the mimivirus is 7 millimetres across. A flu virus is a 1 millimetre dot, so the mimivirus is 7 times as wide. (queues `math.measurement-basics.scale-models.L5`)
-- In a made-up Copying Chain, the lines of chain A measured 104, 97, 103, 110, 108, 115, 112, 119, 123 and 121 millimetres. The lines of set B measured 103, 96, 101, 105, 98, 102, 94, 100, 104 and 99. For each, find the biggest gap from 100. How many times as big is chain A's gap? **Chain A's biggest gap is 23 millimetres. Set B's is 6 millimetres. Chain A's gap is nearly 4 times as big.**. In chain A the line furthest from 100 is 123, and 123 − 100 = 23. In set B the furthest is 94, and 100 − 94 = 6. 23 ÷ 6 is a little less than 4. Chain A wandered further because each copy passed its mistake on to the next. (queues `math.data.reading-data.L5`)
-- In part 2 of a made-up Copying Chain, the kept lines measured 100, 106, 111, 118, 123 and 130 millimetres for generations 0 to 5. About how much did the line gain each generation? Predict the length at generation 10. **About 6 millimetres each generation. At generation 10 the line should be about 160 millimetres.**. From 100 to 130 is a gain of 30 millimetres in 5 generations. 30 ÷ 5 = 6 millimetres each generation. Five more generations add about 5 × 6 = 30. 130 + 30 = 160. Real results will be close to this, not exact. (queues `math.patterns.number-patterns.L5`)
-- One phage enters a bacterium. Thirty minutes later, 100 new phages burst out, and each enters a new bacterium. How many phages are there after 30, 60 and 90 minutes? Why can this not go on for long? **100 after 30 minutes, 10,000 after 60 minutes and 1,000,000 after 90 minutes. It stops when the phages run out of bacteria.**. Each round multiplies the number by 100. 1 × 100 = 100. 100 × 100 = 10,000. 10,000 × 100 = 1,000,000. One more round would need a million bacteria. Soon there are too few hosts, and the numbers fall. (queues `math.number-sense.powers-and-roots.L5`)
-- A flu virus genome has about 13,500 letters. Suppose the copying gets 1 letter wrong in every 10,000, which is a round figure. One infected cell makes 1,000 copies. About how many wrong letters are there in all those copies together? **About 1,350 wrong letters, which is one or two in each copy.**. 1,000 copies of 13,500 letters is 13,500,000 letters. One in every 10,000 is wrong. 13,500,000 ÷ 10,000 = 1,350. Shared among 1,000 copies, that is between one and two wrong letters in each copy. So nearly every new flu virus differs a little from the parent. (queues `math.fractions.ratio-and-proportion.L5`)
-- Your genome has about 3,000 million letters. About 8 percent came from viruses. The parts that hold instructions for proteins make up about 1.5 percent. How many letters is each? How many times as large is the virus share? **240 million letters came from viruses. 45 million letters hold protein instructions. The virus share is more than 5 times as large.**. 1 percent of 3,000 million is 30 million. 8 percent is 8 × 30 = 240 million. 1.5 percent is 30 + 15 = 45 million. 240 ÷ 45 is a little more than 5. (queues `math.fractions.decimals-and-percentages.L5`)
+- In Walk the Scale everything is 10,000 times as big as it really is, so 100 nanometres become 1 millimetre. A tobacco mosaic virus is 300 nanometres long, and a mimivirus is 700 nanometres across. How big is each in the model? **The tobacco mosaic virus is 3 millimetres long, and the mimivirus is 7 millimetres across.**. Every 100 nanometres are 1 millimetre in the model. In 300 there are three hundreds, so that's 3 millimetres. In 700 there are seven, so it's 7 millimetres. A nanometre is a tiny measure, ten lakh of them make a millimetre. (queues `math.measurement-basics.scale-models.L5`)
+- Somebody did the Copying Chain and wrote down the numbers in the table. In chain A each line was a copy of the last one, and in set B every line was a copy of the original, which was 100 millimetres long. In each column find the line that's furthest away from 100. How many times as big is the gap in A as in B? **In A the biggest gap is 23 millimetres, and in B it's 6. That's nearly 4 times as big.**. In A the line furthest from 100 is 123, and 123 minus 100 is 23. In B it's 94, and 100 minus 94 is 6. 23 divided by 6 is a little less than 4. In A every mistake was copied along, and so the lines got further away. (queues `math.data.reading-data.L5`)
+- In part 2 of the Copying Chain somebody kept the longest of three copies each time. The lines they kept were 100, 106, 111, 118, 123 and 130 millimetres long. About how much longer did the line get in each round? How long would you expect it to be after round 10? **About 6 millimetres in each round, so about 160 millimetres after round 10.**. From 100 to 130 it's 30 millimetres more, in 5 rounds. 30 divided by 5 is 6. In five more rounds you'd expect 5 times 6, which is 30 more, and 130 plus 30 is 160. It won't be exactly that, because the mistakes are a matter of chance. (queues `math.patterns.number-patterns.L5`)
+- One phage, which is a virus who gets into bacteria, enters a bacterium. After 30 minutes the bacterium bursts and 100 new phages come out. Each of them gets into another bacterium. How many phages are there after 30, 60 and 90 minutes? Why can't it go on like that? **100 after 30 minutes, 10,000 after 60 minutes and 10 lakh (1,000,000) after 90 minutes. It stops when there are hardly any bacteria left.**. In every round each phage becomes 100. 1 times 100 is 100, 100 times 100 is 10,000, and 10,000 times 100 is 1,000,000. For the next round you'd need 10 lakh bacteria. (queues `math.number-sense.powers-and-roots.L5`)
+- A flu virus has about 13,500 letters. Let's say that in copying 1 letter in every 10,000 comes out wrong. A cell makes 1,000 copies. About how many wrong letters are there in all of them together? **About 1,350, so one or two in each copy.**. 1,000 copies with 13,500 letters each are 13,500,000 letters. One in every 10,000 is wrong, and 13,500,000 divided by 10,000 is 1,350. Share them out among 1,000 copies, and each has one or two. So nearly every new flu virus is a little different. (queues `math.fractions.ratio-and-proportion.L5`)
+- Your genome, which is all the instructions in one of your cells, has about 3,000 million letters. About 8 in every 100 of them came from viruses. Only about 1 and a half in every 100 say how to build your proteins. How many letters is each? How many times as many came from viruses? **240 million came from viruses, and 45 million are for proteins. That's more than 5 times as many.**. One in every 100 of 3,000 million is 30 million. 8 times 30 million is 240 million. One and a half times 30 million is 45 million. 240 divided by 45 is a little more than 5. (queues `math.fractions.decimals-and-percentages.L5`)
 
 ## Song
 What Makes a Thing Alive? (sci.what-is-life.L5): Topic-level song
 
 ## Links
-- [NASA Astrobiology](https://astrobiology.nasa.gov/) · interactive: NASA's own pages on how it searches for life, with its definition of life and news of missions to Mars, Europa and Titan.
-- [Cell Size and Scale (Learn.Genetics, University of Utah)](https://learn.genetics.utah.edu/content/cells/scale/) · interactive: A free slider that zooms from a coffee bean down to a virus and an atom. Use it after Walk the Scale.
-- [Virus Explorer (HHMI BioInteractive)](https://www.biointeractive.org/classroom-resources/virus-explorer) · interactive: A free tool to compare real viruses by size, shape, genome and host.
-- [ViralZone (Swiss Institute of Bioinformatics)](https://viralzone.expasy.org/) · interactive: For the parent: clear diagrams of every family of viruses and the steps by which each is copied.
-- [PDB-101 Molecule of the Month](https://pdb101.rcsb.org/) · interactive: Careful paintings of viruses and proteins, drawn from measured shapes. Search for 'tobacco mosaic virus'.
-- Visvesvaraya Industrial and Technological Museum · place · Bengaluru: A science museum with a gallery on biotechnology, with models of cells, DNA and microbes.
-- Periyar Science and Technology Centre and B.M. Birla Planetarium · place · Chennai: A science centre and planetarium. Go for a sky show about the planets and moons where scientists look for life.
+- [NASA Astrobiology](https://astrobiology.nasa.gov/) · interactive: NASA's own pages about the search for life, with news from Mars, Europa and Titan.
+- [Cell Size and Scale (Learn.Genetics, University of Utah)](https://learn.genetics.utah.edu/content/cells/scale/) · interactive: You move a slider and zoom from a coffee bean down to a virus and an atom. It's good after Walk the Scale.
+- [Virus Explorer (HHMI BioInteractive)](https://www.biointeractive.org/classroom-resources/virus-explorer) · interactive: You can compare real viruses by size, shape, genome and host.
+- [ViralZone (Swiss Institute of Bioinformatics)](https://viralzone.expasy.org/) · interactive: For the parent: clear drawings of every family of viruses and how each is copied.
+- [PDB-101 Molecule of the Month](https://pdb101.rcsb.org/) · interactive: Careful pictures of viruses and proteins, made from their measured shapes. Search for tobacco mosaic virus.
+- Visvesvaraya Industrial and Technological Museum · place · Bengaluru: A science museum with a biotechnology hall, with models of cells, DNA and microbes.
+- Periyar Science and Technology Centre and B.M. Birla Planetarium · place · Chennai: A science centre with a planetarium. Go for the show about the planets and moons where people look for life.
 
 ## Things to buy
-- [A tailor's measuring tape, 150 centimetres long](https://www.amazon.in/s?k=tailor+measuring+tape) (tool): For measuring 3 metres across a room in Walk the Scale. A 30 centimetre ruler moved end to end also works. A tape costs about Rs 30 to 60. Used in a2. 
-- [A Planet of Viruses, by Carl Zimmer (a short book for grown-ups and keen older children)](https://www.amazon.in/s?k=A+Planet+of+Viruses+Carl+Zimmer) (book): Short true chapters on phages, giant viruses, the viruses in our genome and the viruses of the sea. A library copy is as good as a bought one. Used in p1. A parent reads one chapter aloud on each day of the Family Verdict project. The chapter on giant viruses fits day 3 best.
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in The Copying Chain: what happens when copies are copied?, Walk the Scale: how small is a virus?, Block the Key: stop a virus entering without harming the cell. About ₹10 to ₹30. Any school ruler is fine. Used in e1, a2, c1. Get it before The Copying Chain: what happens when copies are copied?.
-- [Modelling clay or plasticine](https://www.amazon.in/s?k=modelling+clay+plasticine) (material): Used in A Being for Another World: invent a life form and test it. About ₹40 to ₹120. Atta dough mixed with a little salt works. Used in a5. Get it before A Being for Another World: invent a life form and test it.
-- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): Used in The Family Verdict: what do people think 'alive' means?, Block the Key: stop a virus entering without harming the cell. About ₹10 to ₹25 a sheet. Cut open an old cardboard box. Used in p1, c1. Get it before The Family Verdict: what do people think 'alive' means?.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
+- [A tailor's measuring tape, 150 centimetres long](https://www.amazon.in/s?k=tailor+measuring+tape) (tool): To measure 3 metres across the room in Walk the Scale. You can also move a 30 centimetre ruler along. A tape costs about Rs 30 to 60. Used in a2. 
+- [A Planet of Viruses, by Carl Zimmer (a short book for grown-ups and keen older children)](https://www.amazon.in/s?k=A+Planet+of+Viruses+Carl+Zimmer) (book): Short true chapters about phages, giant viruses, the viruses in our genome and those in the sea. A book from the library is just as good. Used in p1. A parent reads one chapter aloud on each day of the Family Verdict. The chapter on giant viruses fits day 3 best.
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): You need it for the Copying Chain, Walk the Scale and Block the Key. Any school ruler is fine, about Rs 10 to 30. Used in e1, a2, c1. Get it before the Copying Chain.
+- [Modelling clay or plasticine](https://www.amazon.in/s?k=modelling+clay+plasticine) (material): For A Being for Another World. About Rs 40 to 120. Atta dough with a little salt works too. Used in a5. Get it before A Being for Another World.
+- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): For the Family Verdict and Block the Key. About Rs 10 to 25 a sheet, or cut open an old box. Used in p1, c1. Get it before the Family Verdict.
+- [Printed pages for the game cards and the worksheets]() (material): The game cards and the worksheets are meant to be printed. A copy shop takes about Rs 1 to 2 a page. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- What are the two parts every virus has? → A genome and a protein coat.
-- Where is the only place a virus can be copied? → Inside a living cell.
-- What machine in a cell builds proteins? → The ribosome.
-- What is a change in a genome called? → A mutation.
-- Finish NASA's definition: life is a self-sustaining chemical system capable of… → Darwinian evolution.
-- Which part of NASA's definition does a candle flame fail? → Capable of evolution.
-- What is a virus that infects bacteria called? → A bacteriophage, or phage.
-- What liquid fills the lakes of Saturn's moon Titan? → Liquid methane and ethane.
+- What two things does every virus have? → A genome, which is their instructions, and a coat of protein.
+- Where can a virus be copied? → Only in a living cell.
+- Which machine in a cell builds proteins? → The ribosome.
+- What do we call a change in a genome? → A mutation.
+- How does NASA's sentence end? Life is a self-sustaining chemical system capable of… → Darwinian evolution.
+- Which part of NASA's sentence does a candle flame fail? → It can't evolve.
+- What do we call a virus who gets into bacteria? → A bacteriophage, or phage for short.
+- What are the lakes on Saturn's moon Titan made of? → Liquid methane and ethane.
 
 ## Plan
 - Start options: intro, a1, e1, story, g1, big_questions, cards
