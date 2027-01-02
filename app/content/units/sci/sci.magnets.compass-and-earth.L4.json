@@ -1624,6 +1624,7 @@
      "do": "Lay the strips left and right of the ridge line, each with its 'ridge' end at the line. Find the newest and the oldest stripe and say how you know. Then measure 10 centimetres to both sides and compare the colours there. Do the same at 4 centimetres.",
      "say": "Where is the newest rock, and where is the oldest? How can you tell?",
      "kid": "Lay one strip to the left of the ridge line and one to the right, both with the end marked 'ridge' at the line. Which stripe has the newest rock, and which has the oldest? How do you know? Then measure 10 centimetres from the ridge to the left and make a small mark, and do the same to the right. Which colour is under each mark? Try 4 centimetres too.",
+     "after": "New rock comes up only at the ridge, in the middle, and the older rock moves away to make room. It's like people coming out of a door one after another and walking on slowly: whoever came out first is the furthest away by now.",
      "adult": false,
      "ask": [
       {
@@ -1634,8 +1635,7 @@
        ]
       }
      ],
-     "parent": "The newest rock is at the ridge and the oldest is furthest away. At 10 centimetres both sides are dark and at 4 centimetres both are light, because rock that cooled at the same time went to both sides. Scientists found stripes like these when ships pulled instruments over the sea floor.",
-     "know": "New rock comes up only at the ridge, in the middle, and the older rock moves away to make room. It's like people coming out of a door one after another and walking on slowly: whoever came out first is the furthest away by now."
+     "parent": "The newest rock is at the ridge and the oldest is furthest away. At 10 centimetres both sides are dark and at 4 centimetres both are light, because rock that cooled at the same time went to both sides. Scientists found stripes like these when ships pulled instruments over the sea floor."
     },
     {
      "id": "a2s3",
@@ -1706,9 +1706,10 @@
      "do": "Write a list of ten things: a steel spoon, a plastic cup, a copper or brass pot, a door latch, a food tin, a wooden spoon, a stone, a key and two more that your child chooses. Write a guess beside each one.",
      "say": "Which of these do you think a magnet will stick to? Why?",
      "kid": "Write down ten things in your home. Take a steel spoon, a plastic cup, a copper or brass pot, a door latch, a food tin, a wooden spoon, a stone, a key and two things that you choose. Write your guess beside each: will the magnet stick or not?",
+     "after": "Magnets stick to iron and to most kinds of steel, because steel is mostly iron. Other metals, like copper, brass, gold and aluminium, don't stick, and wood, plastic and most stones don't either.",
      "adult": false,
      "parent": "Keep small magnets away from little children. If somebody swallows a magnet, go to a hospital at once, even if they feel fine, because two magnets can pull together through the wall of the gut and hurt it. Keep the magnet away from phones, cards and watches.",
-     "know": "Magnets stick to iron and to most kinds of steel, because steel is mostly iron. Other metals, like copper, brass, gold and aluminium, don't stick, and wood, plastic and most stones don't either. You can't always see what a thing is made of, so we have to test it."
+     "know": "You can't always see what a thing is made of, so we have to test it."
     },
     {
      "id": "a3s2",
@@ -1973,6 +1974,7 @@
      "do": "Try something unusual. Fill the bottle with cooking oil in place of water. Or hang the needle from a thread inside a jar, so that it swings in the air. Or float the needle on oil poured over water. Test one of these three times.",
      "say": "What do you think oil will do to the needle?",
      "kid": "Now try something unusual, and choose one. Fill the jar with cooking oil and not with water. Or tie a thread around the middle of the needle and hang it inside the empty jar from the lid. Or pour a layer of oil on the water and float the cork on it. Shake, and time it three times. Is it better than your best one so far?",
+     "after": "Anything that moves in oil is slowed down more, so it can stop a swinging needle sooner.",
      "adult": false,
      "ask": [
       {
@@ -1984,7 +1986,7 @@
       }
      ],
      "parent": "A needle in oil also starts to turn more slowly, so it isn't better in every way. A hanging needle may swing for a long time, because air slows it very little.",
-     "know": "Oil is thicker than water. Anything that moves in it is slowed down more, so it can stop a swinging needle sooner. Many compasses for walking are filled with a thin, clear oil."
+     "know": "Oil is thicker than water. Many compasses for walking are filled with a thin, clear oil."
     },
     {
      "id": "ch1s4",

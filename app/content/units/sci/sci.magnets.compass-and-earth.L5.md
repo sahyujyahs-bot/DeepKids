@@ -568,9 +568,10 @@ Ritu took the compass and held it level. She moved it towards the watch, and awa
 - **s2 (4 min)**  
   *Parent does:* Look around the room, and under things too. Will the needle point along the line at every spot? Choose the spot where you think it will be most different, and write down its number and your reason.  
   *Parent says:* Where do you think it will be most different, and what's there?  
-  *Know this first:* What could turn the needle away from the lines? Anything with a magnet in it, like a speaker or a fan motor. And things made of iron or steel, because they turn into weak magnets themselves. Most of the steel in a room you can see, but some is hidden, like the rods inside a concrete floor or pillar.  
+  *Know this first:* What could turn the needle away from the lines?  
   *Child mode:* Look around the room, and under things too. Will the needle point along the line at every spot? Choose the spot where you think it will be most different, and write down its number and your reason.
   - Ask: What in this room could turn the needle? (good: Steel in an almirah, a bed frame or a window grille.; A speaker or a motor with a magnet inside.)
+  - Tried it? See why: Anything with a magnet in it, like a speaker or a fan motor. And things made of iron or steel, because they turn into weak magnets themselves. Most of the steel in a room you can see, but some is hidden, like the rods inside a concrete floor or pillar.
   - Note: Don't say if the guess is good. The needle will show it.
 - **s3 (18 min)**  
   *Parent does:* Lay the compass flat on spot 1, with its N mark pointing along the line, to the end where the needle pointed at the beginning. Wait until the needle stops. Tap the floor softly if it seems to be stuck. How many degrees is it to the left or right of the N mark? Write it down. Lift the compass, put it back and read it again, three times in all. Do this at all 12 spots. For each spot take the middle one of your three numbers, and draw a small arrow on your plan that points the way the needle did.  
@@ -640,9 +641,10 @@ The bulb does two jobs. It shows us that the current is flowing, and it lets onl
 - **s5 (7 min)**  
   *Parent does:* Tape the second nail to the left side of the ship, across from the first one, also with its point towards the compass and 4 centimetres away. Read the compass at N, E, S and W again and work out the new errors. Write them next to the old ones. What has happened to them?  
   *Parent says:* Both nails were stroked in the same way, and both points look at the compass. What should they do to each other?  
-  *Know this first:* A compass adjuster on a real ship doesn't throw the steel away, of course. They put a small magnet near the compass that pulls just as hard to the other side. What's still left after that goes into a table, and the crew uses it.  
+  *Know this first:* A compass adjuster on a real ship doesn't throw the steel away, of course.  
   *Child mode:* Tape the second nail to the left side of the ship, across from the first one, also with its point towards the compass and 4 centimetres away. Read the compass at N, E, S and W again and work out the new errors. Write them next to the old ones. What has happened to them?
   - Ask: Why did the error get smaller? (good: The second nail does the same as the first one, but from the other side, so they cancel.; The needle follows everything added together.)
+  - Tried it? See why: The adjuster puts a small magnet near the compass that pulls just as hard to the other side. What's still left after that goes into a table, and the crew uses it.
   - Note: The error gets much smaller but usually not zero, because the two nails aren't equally strong. Move the weaker one a little closer and look again. That's exactly what an adjuster does.
 
 ## Activities
@@ -657,10 +659,10 @@ The bulb does two jobs. It shows us that the current is flowing, and it lets onl
 - **a1s2 (8 min)**  
   *Parent does:* Now guess first, and then measure, at five more places. Hold the phone 5 centimetres from a steel almirah or a fridge. Then 5 centimetres from a steel tin, from a pile of books, and from a speaker. At last go back to the middle of the room. Write down your guess and the number for each.  
   *Parent says:* Will the number be bigger, smaller or the same here? What makes you think so?  
-  *Know this first:* In a speaker there's a real magnet, hidden behind the part that moves. In steel there's no magnet, but steel is mostly iron, and iron near a magnet, even one as weak as the Earth, turns into a weak magnet itself. Paper and wood don't.  
   *Child mode:* Now guess first, and then measure, at five more places. Hold the phone 5 centimetres from a steel almirah or a fridge. Then 5 centimetres from a steel tin, from a pile of books, and from a speaker. At last go back to the middle of the room. Write down your guess and the number for each.
   - Ask: Which place gave the biggest number, and why? (good: Usually the speaker, because there's a magnet inside.)
   - Ask: Did the books change anything? (good: No, paper isn't magnetic, so it's nearly the same as in the middle of the room.)
+  - Tried it? See why: In a speaker there's a real magnet, hidden behind the part that moves. In steel there's no magnet, but steel is mostly iron, and iron near a magnet, even one as weak as the Earth, turns into a weak magnet itself. Paper and wood don't.
   - Note: Near steel the number can go up or down. The steel's weak field adds to the Earth's when it goes the same way, and takes away from it when it goes against it. Going back to the middle at the end shows if the phone still gives the same number as at the start. If a speaker shows more than about 1,000, go further away.
 - **a1s3 (5 min)**  
   *Parent does:* Divide your biggest number by the one from the middle of the room. How many times as strong is it? Now think about the middle of the room, where there was nothing near. What made that number? And at the speaker, was the Earth's field gone?  

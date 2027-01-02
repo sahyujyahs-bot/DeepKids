@@ -1873,8 +1873,9 @@
      "do": "Take the two wires off motor B and put each one where the other one was. What do you think B will do now? Then wind the thread on A in the same direction as before, and pull. Which way does B turn?",
      "say": "We change only the two wires. What will B do now?",
      "kid": "Take the two wires off motor B and put each one where the other one was. What do you think B will do now? Then wind the thread on A in the same direction as before, and pull. Which way does B turn?",
+     "after": "When you swap the wires, the electricity goes through B in the opposite direction.",
      "adult": false,
-     "know": "When you swap the wires, the electricity goes through B in the opposite direction. And the coil in B is a magnet while electricity flows through it. Which of its ends is the north pole depends on the direction of the flow.",
+     "know": "And the coil in B is a magnet while electricity flows through it. Which of its ends is the north pole depends on the direction of the flow.",
      "parent": "B should turn the other way now.",
      "ask": [
       {
@@ -1909,8 +1910,9 @@
      "do": "Draw the two motors and the two wires. Write 'generator' under the one that you spun, and 'motor' under the one that followed. What would happen if you put the thread on B? Try it if you like.",
      "say": "Is there really a difference between a motor and a generator?",
      "kid": "Draw the two motors and the two wires. Write 'generator' under the one that you spun, and 'motor' under the one that followed. What would happen if you put the thread on B? Try it if you like.",
+     "after": "While B turns, it's a generator too, and its own push works against the electricity that comes from A, so not so much can flow.",
      "adult": false,
-     "know": "Why was it harder to pull when B was held? While B turns, it's a generator too, and its own push works against the electricity that comes from A, so not so much can flow. If you hold B still, it can't push against it, and more flows. And the more electricity A gives, the harder A is to turn.",
+     "know": "Why was it harder to pull when B was held? If you hold B still, it can't push against it, and more flows. And the more electricity A gives, the harder A is to turn.",
      "think": "If a motor and a generator are the same machine, where else could there be a generator that nobody has noticed?"
     }
    ],
@@ -2001,8 +2003,9 @@
      "do": "Now turn the magnet around, so that S is in front, and play both moves again, coming in and going out. Write all four moves into your table. Then play one round where the two ends of the coil's wire aren't joined. What can the coil do then?",
      "say": "What would happen if the coil helped the magnet and didn't work against it?",
      "kid": "Now turn the magnet around, so that S is in front, and play both moves again, coming in and going out. Write all four moves into your table. Then play one round where the two ends of the coil's wire aren't joined. What can the coil do then?",
+     "after": "If the two ends of the coil's wire aren't joined, the ring has a gap.",
      "adult": false,
-     "know": "Electricity can flow only in a closed ring. If the two ends of the coil's wire aren't joined, the ring has a gap.",
+     "know": "Electricity can flow only in a closed ring.",
      "parent": "The four answers: N comes in, the coil shows N. N goes out, S. S comes in, S. S goes out, N. With the ends apart nothing flows, so the coil isn't a magnet. The coil player puts the strip down and does nothing.",
      "ask": [
       {

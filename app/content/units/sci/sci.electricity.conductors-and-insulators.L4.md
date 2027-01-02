@@ -502,8 +502,9 @@ That night the idlis were soft, and Nana gave Ilakkiya four. Imran lay awake aft
 - **s7 (5 min)**  
   *Parent does:* Ask your child for the three lines. Take the batteries out of the holder, pour the cups down the sink and wash them.  
   *Parent says:* What did you think at first, and what do you think now?  
-  *Know this first:* What is in the salt water that isn't in the sugar water? Salt comes apart in water into tiny pieces that have an electric charge. They're called ions. The battery pulls on them, they move through the water, and that is the current. The sour part of a lemon gives ions too. Sugar goes into the water in whole pieces that have no charge, so the battery has nothing to pull on.  
+  *Know this first:* What is in the salt water that isn't in the sugar water?  
   *Child mode:* Write three lines: what you thought would happen, what you saw and why you think it happened. Then take the batteries out and pour the water down the sink. Nobody drinks it, because a little metal from the wires is in it now.
+  - Tried it? See why: Salt comes apart in water into tiny pieces that have an electric charge. They're called ions. The battery pulls on them, they move through the water, and that is the current. The sour part of a lemon gives ions too. Sugar goes into the water in whole pieces that have no charge, so the battery has nothing to pull on.
   - Note: A good answer says that plain water lets very little through, that salt and lemon bring something that carries the current, and that sugar doesn't. This test can't show the ions themselves. It also can't prove that cup A lets nothing through, because a better tester might still find a tiny current.
   - Think: If a better tester found a tiny current even in the purest water, would any water be an insulator?
 ### e2 · Two Testers: when the bulb says no, does the LED agree? (30 min)
@@ -536,8 +537,8 @@ That night the idlis were soft, and Nana gave Ilakkiya four. Imran lay awake aft
 - **s4 (4 min)**  
   *Parent does:* Test the dry strip with the LED, then wet it in the salt water and test it again. Then try a licked fingertip.  
   *Parent says:* It's the same paper. What is different now?  
-  *Know this first:* When salt goes into water, it comes apart into tiny pieces that have an electric charge, called ions. They can move through the water, and that carries the current. Your spit has some salts in it too.  
   *Child mode:* The dry newspaper left the LED dark. Dip the same strip into the saucer of salt water and test it again. What changed? Then lick a fingertip, press both wire ends on it close together, and look once more.
+  - Tried it? See why: When salt goes into water, it comes apart into tiny pieces that have an electric charge, called ions. They can move through the water, and that carries the current. Your spit has some salts in it too.
   - Note: The wet strip usually gives a faint to clear glow. A licked fingertip may give the faintest glow or none. Wash hands afterwards.
 - **s5 (3 min)**  
   *Parent does:* Ask your child to put all ten things in order on one line and to say what they thought, what they saw and why.  
@@ -559,8 +560,9 @@ That night the idlis were soft, and Nana gave Ilakkiya four. Imran lay awake aft
 - **s2 (4 min)**  
   *Parent does:* Take the rulers away and tape each of the ten coins to the table. Push the eleventh coin against the row as gently as before.  
   *Parent says:* Same push. Does anything come out?  
-  *Know this first:* In some materials the electrons can move along from atom to atom. In others each electron is held in its place. The tape plays the part of that holding.  
+  *Know this first:* The tape plays the part of that holding.  
   *Child mode:* Take the rulers away. Put a strip of tape over each of the ten coins so that it sticks to the table on both sides. Now push the eleventh coin against the row, just as gently as before. What happens at the far end?
+  - Tried it? See why: In some materials the electrons can move along from atom to atom. In others each electron is held in its place.
   - Note: Nothing moves. If your child pushes very hard, the tape tears. Something like that happens in a spark, when a huge push tears electrons loose even in air.
 - **s3 (4 min)**  
   *Parent does:* Ask which row is the copper and which the plastic, and then how the real thing is different from the coins.  
@@ -574,9 +576,10 @@ That night the idlis were soft, and Nana gave Ilakkiya four. Imran lay awake aft
 - **s1 (5 min) · grown-up needed**  
   *Parent does:* A grown-up switches one thing off, pulls the plug out and lays it on a table. Look at the pins, the body and the cord together, and find the pin that is thicker and longer.  
   *Parent says:* It's out of the wall, so it's safe to look at. Which parts would you hold if it were plugged in?  
-  *Know this first:* Some materials let electricity through easily, and we call them conductors. Metals are like that. Others hold it back so well that almost nothing gets through, and we call them insulators. Plastic is one of these. The two thinner pins carry the electricity in and out. The thick one is joined to a wire that goes into the ground, and it's called the earth pin. It's there for the day when something breaks: then the electricity can run into the ground through that wire and not through a person.  
+  *Know this first:* Some materials let electricity through easily, and we call them conductors. Metals are like that. Others hold it back so well that almost nothing gets through, and we call them insulators. Plastic is one of these. It's there for the day when something breaks: then the electricity can run into the ground through that wire and not through a person.  
   *Child mode:* Ask a grown-up to switch something off, pull out its plug and lay it on the table. Now look. How many pins are there? Which one is thicker and longer than the others? What are the pins made of, and what is the part you hold made of?
   - Ask: Why are the pins metal and the body plastic? (good: The current has to come in through the pins.; The body is where my fingers go.; Plastic keeps the current away from my hand.)
+  - Tried it? See why: The two thinner pins carry the electricity in and out. The thick one is joined to a wire that goes into the ground, and it's called the earth pin.
   - Note: The pins are brass and the body is hard plastic. Some chargers have only two pins and a body that is plastic all over. They need no third pin, because there's no metal on the outside that could bring a current to a hand.
 - **s2 (8 min)**  
   *Parent does:* Draw the plug and cord large on paper, colour conductors orange and insulators blue, and then draw a guess of what is inside the cord.  
@@ -659,8 +662,9 @@ That night the idlis were soft, and Nana gave Ilakkiya four. Imran lay awake aft
 - **s1 (5 min)**  
   *Parent does:* Read the problem and the four rules together. Mark the line inside the mug and ask your child to sketch a first idea.  
   *Parent says:* What could the water join together?  
-  *Know this first:* Tap water lets a little electric current through. It has run over rock and soil and picked up minerals, and in water these come apart into tiny pieces with an electric charge, called ions. The ions move between the two wires and carry the current. Three finger-widths is just a height we chose, so that there's time to turn the tap off.  
+  *Know this first:* Tap water lets a little electric current through. It has run over rock and soil and picked up minerals, and in water these come apart into tiny pieces with an electric charge, called ions. Three finger-widths is just a height we chose, so that there's time to turn the tap off.  
   *Child mode:* You want a light that comes on by itself when the water is nearly at the top. Draw a line inside the mug, three finger-widths below the rim. That's where the light should come on. Now look at the tester: its LED lights when something closes the gap between the two wire ends. How could the water do that? Draw your first idea.
+  - Tried it? See why: The ions move between the two wires and carry the current.
   - Note: Don't give away a design. Most children think of two wire ends hanging at the line, and that's a good start.
 - **s2 (12 min)**  
   *Parent does:* Build the first idea with the batteries and LED outside the mug. Pour tap water in slowly, watch the LED at the line, and then pour some out.  
@@ -671,8 +675,9 @@ That night the idlis were soft, and Nana gave Ilakkiya four. Imran lay awake aft
 - **s3 (10 min)**  
   *Parent does:* Change one thing at a time to make the glow brighter: more metal in the water, or a smaller gap. Write down which change helped most.  
   *Parent says:* What else could let more current through the same water?  
-  *Know this first:* The water is the hard part of the path for the current. Think of people who have to cross a field. If the field is short and wide, many more can get across in the same time than if it's long and narrow. What would make the path through the water shorter and wider?  
+  *Know this first:* The water is the hard part of the path for the current. Think of people who have to cross a field. What would make the path through the water shorter and wider?  
   *Child mode:* Now make the light brighter, but don't add salt. Look at the metal that hangs in the water, and at the gap between the two pieces. What could you change there, without letting them touch? Or can you think of something else? Change only one thing at a time and write down what it did.
+  - Tried it? See why: If the field is short and wide, many more can get across in the same time than if it's long and narrow.
   - Note: Two large squares of foil close together help most. They must not touch. A dry sponge or a strip of plastic between them keeps them apart and lets the water in.
   - Check: Two large squares of foil close together give a brighter light than two thin wire ends far apart. Why? → **The path through the water is wider and shorter, so more ions get across**
 - **s4 (8 min)**  

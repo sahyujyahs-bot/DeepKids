@@ -575,9 +575,10 @@ That night she made a list in her head of things she was certain about. The Eart
 - **s7 (5 min)**  
   *Parent does:* Draw three groups on your page: 'pushed one and pulled the other', 'pulled both' and 'pushed both'. Write each object into its group. Is there a group with nothing in it? Then write three sentences: what you thought, what you saw, and why you think it's like that.  
   *Parent says:* Did anything push both tapes away? And what would it mean if something did?  
-  *Know this first:* Two tapes that were made in the same way push each other. So a push tells you that two things have the same kind of charge. If a thing pushes one of the tapes, it has the same kind as that tape, and the other kind than the tape it pulls. A thing that has no charge left over is called neutral, and neutral things are pulled by both kinds. And a thing with a third kind of charge? It wouldn't be like T and it wouldn't be like B.  
+  *Know this first:* And a thing with a third kind of charge? It wouldn't be like T and it wouldn't be like B.  
   *Child mode:* Draw three groups on your page: 'pushed one and pulled the other', 'pulled both' and 'pushed both'. Write each object into its group. Is there a group with nothing in it? Then write three sentences: what you thought, what you saw, and why you think it's like that.
   - Ask: What would it mean if something had pushed both tapes? (good: Maybe there's a third kind of charge.; Then we'd have to test it again, because two kinds can't explain it.)
+  - Tried it? See why: Two tapes that were made in the same way push each other. So a push tells you that two things have the same kind of charge. If a thing pushes one of the tapes, it has the same kind as that tape, and the other kind than the tape it pulls. A thing that has no charge left over is called neutral, and neutral things are pulled by both kinds.
   - Note: Usually the comb, the balloon and the ruler each push one tape and pull the other, the finger pulls both, and nothing pushes both. This doesn't prove that there's no third kind of charge anywhere. It only shows that you didn't meet one.
   - Think: You tested four things. How many more would you test before you feel sure that there's no third kind?
 - **s8 (1 min)**  
@@ -638,8 +639,9 @@ That night she made a list in her head of things she was certain about. The Eart
 - **a1s3 (5 min)**  
   *Parent does:* Put some puffed rice or tiny bits of paper on the table. Rub the comb again and hold it 3 centimetres above them. What do they do? Watch what happens to the ones that touch the comb.  
   *Parent says:* Nobody rubbed the rice. So why does it move?  
-  *Know this first:* Water and rice have charge in them too, two kinds of it, plus and minus. There's equally much of both, so you don't notice it. Electrons are minus. When the comb comes near with its extra electrons, it pushes the electrons in the water a little further away from itself. Then the plus is nearer to the comb than the minus. Plus and minus pull each other, and the near plus is pulled more than the minus further back is pushed. So the comb pulls things that nobody has rubbed.  
+  *Know this first:* Water and rice have charge in them too, two kinds of it, plus and minus. There's equally much of both, so you don't notice it. Electrons are minus. When the comb comes near with its extra electrons, it pushes the electrons in the water a little further away from itself. Then the plus is nearer to the comb than the minus. Plus and minus pull each other, and the near plus is pulled more than the minus further back is pushed.  
   *Child mode:* Put some puffed rice or tiny bits of paper on the table. Rub the comb again and hold it 3 centimetres above them. What do they do? Watch what happens to the ones that touch the comb.
+  - Tried it? See why: The comb pulls things that nobody has rubbed.
   - Note: Some pieces jump up, touch the comb and then shoot away again. They took some charge from the comb, and now they have the same kind as the comb, so it pushes them.
   - Think: The comb pulls things that have no charge left over. Would a comb with the other kind of charge pull them too, or push them?
 ### a2 · Hide a tape inside a steel tumbler (20 min)
@@ -661,8 +663,9 @@ That night she made a list in her head of things she was certain about. The Eart
 - **a2s3 (6 min)**  
   *Parent does:* Look at the tape once more without any balloon near it. Then write down all three: steel and balloon, balloon only, and no balloon. Now tell somebody in your own words what the steel does.  
   *Parent says:* What do the electrons in the steel do when the balloon comes near?  
-  *Know this first:* Around the balloon there's a space where other charges get pushed or pulled. It's called an electric field. In steel there are tiny charged particles called electrons, and some of them can move around freely. The balloon's field pushes them to one side. But these electrons have a field too, and inside the tumbler it pushes the other way. They keep moving until the two pushes are equally strong. So inside there's no push left.  
+  *Know this first:* Around the balloon there's a space where other charges get pushed or pulled. It's called an electric field. In steel there are tiny charged particles called electrons, and some of them can move around freely.  
   *Child mode:* Look at the tape once more without any balloon near it. Then write down all three: steel and balloon, balloon only, and no balloon. Now tell somebody in your own words what the steel does.
+  - Tried it? See why: The balloon's field pushes the free electrons in the steel to one side. But these electrons have a field too, and inside the tumbler it pushes the other way. They keep moving until the two pushes are equally strong. So inside there's no push left.
   - Note: It's over in far less than a second. A metal mesh with small holes does it nearly as well. People call such a box a Faraday cage.
   - Think: A car is a metal box too. Where would you like to be in a thunderstorm, and why?
 ### a3 · Is it true? Three questions for eight claims (22 min)

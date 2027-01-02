@@ -534,8 +534,8 @@ For this all the bulbs must be equal. Look at the metal part of a bulb. V stands
 - **s6 (6 min)**  
   *Parent does:* Write the three sentences together and draw the current into the picture, thick before the fork and thin in the branches.  
   *Parent says:* Where does all the current go through, and where only a part of it? Can you show me on your drawing?  
-  *Know this first:* Here's what people who study circuits say. All the current goes through A, because there's no other way. At the fork it splits into two equal halves, one for B and one for C. So A gets the most. If C is gone, there's only one way left. It's harder to get through one way than through two, so a little less current flows in all, and A gets weaker. But now B gets all of it and not just half.  
   *Child mode:* Write three things under your drawing: what you thought would happen, what you saw, and why you think it happened. Colour the thick path where all the current flows, and use a thinner line where it's only half.
+  - Tried it? See why: All the current goes through A, because there's no other way. At the fork it splits into two equal halves, one for B and one for C. So A gets the most. If C is gone, there's only one way left. It's harder to get through one way than through two, so a little less current flows in all, and A gets weaker. But now B gets all of it and not just half.
   - Note: A bulb can't tell you how many amperes there are. It can only tell you that there's more here than there. For numbers you need a meter. In the cards there's a small sum that shows why A gets weaker.
   - Think: Old festival lights all went dark when one bulb was taken out. Were they joined like B and C, or like A and B?
 - **s7 (5 min) · grown-up needed**  
@@ -574,8 +574,9 @@ For this all the bulbs must be equal. Look at the metal part of a bulb. V stands
 - **e2s4 (4 min)**  
   *Parent does:* Write the three sentences. Then divide the number of batteries by the number of bulbs for each circuit, and compare that with how bright they were.  
   *Parent says:* Which two looked the same? What was doubled there?  
-  *Know this first:* There's a rule for this, called Ohm's law. You get the current if you divide the push by the resistance. In circuit 1 that's one push divided by one bulb, and in circuit 4 it's two divided by two. 1 ÷ 1 and 2 ÷ 2 are both 1, so the current is the same. In circuit 3 it's one divided by two, so it's only half.  
+  *Know this first:* There's a rule for this, called Ohm's law. You get the current if you divide the push by the resistance.  
   *Child mode:* Write what you thought, what you saw and why. For each circuit write two numbers, how many batteries and how many bulbs, and divide the first by the second. Does the biggest answer belong to the brightest circuit?
+  - Tried it? See why: In circuit 1 that's one push divided by one bulb, and in circuit 4 it's two divided by two. 1 ÷ 1 and 2 ÷ 2 are both 1, so the current is the same. In circuit 3 it's one divided by two, so it's only half.
   - Note: The four answers are 1, 2, a half and 1. They only tell you the order. Real bulbs hold back less when they're cooler, so in circuit 3 there's a bit more than half the current.
   - Think: What would three batteries and three bulbs in a row look like?
 
@@ -598,8 +599,9 @@ For this all the bulbs must be equal. Look at the metal part of a bulb. V stands
 - **a1s3 (5 min)**  
   *Parent does:* Divide the time for one hole by the time for two holes, and then by the time for three holes. Talk about what a second path for a second bulb would do.  
   *Parent says:* Every hole is one more way out for the water. What would be one more way for electricity?  
-  *Know this first:* In a circuit a battery pushes electricity round a closed path, and we call that flow the current. If the path splits into two, that's like a second hole. Each way out lets through as much as it can, and it doesn't matter to one that there's another beside it. So with two equal ways, twice as much gets through.  
+  *Know this first:* In a circuit a battery pushes electricity round a closed path, and we call that flow the current. If the path splits into two, that's like a second hole.  
   *Child mode:* Take the time of the cup with one hole and divide it by the time of the cup with two holes. That tells you how many times faster it was. Do the same with the cup with three holes. What do you think happens to the current from a battery when a second bulb gets a path of its own?
+  - Tried it? See why: Each path lets through as much as it can, and it doesn't matter to one that there's another beside it. So with two equal ways, twice as much gets through.
   - Note: The answers should be somewhere near 2 and 3. With two equal bulbs side by side, twice the current comes out of the battery. One thing is different: the water gets lower and presses less and less, while a battery keeps pushing about the same.
   - Think: What in a circuit would be like one bigger hole, and not a second one?
 ### a2 · Number detective: what's written on batteries and bulbs (15 min)
@@ -645,8 +647,8 @@ The current will go in at one clip and out at the other, so only the piece of le
 - **a3s3 (5 min)**  
   *Parent does:* Talk about the table and then about a thicker lead of the same length.  
   *Parent says:* A thick lead is like a wide pipe. What would it do to the light?  
-  *Know this first:* If the piece of lead is twice as long, there's twice as much graphite to get through, so its resistance is double. A thicker lead has more room for the current, and then it's easier to get through.  
   *Child mode:* Look at your table. What happens to the light when the lead gets longer? Now think of a lead that's much thicker, but just as long. Would the bulb be brighter or weaker? Write down your guess and why.
+  - Tried it? See why: If the piece of lead is twice as long, there's twice as much graphite to get through, so its resistance is double. A thicker lead has more room for the current, and then it's easier to get through.
   - Note: With a thicker lead the bulb would be brighter. From this test we can't say how many ohms the lead has, only that more length means less light.
   - Think: An old lamp dimmer had a knob that did the same thing as your clip. What do you think was inside?
 
@@ -692,10 +694,11 @@ The current will go in at one clip and out at the other, so only the piece of le
 - **ch1s1 (8 min) · grown-up needed**  
   *Parent does:* Join the three bulbs in a row with the two batteries. A grown-up checks. Look, then unscrew one bulb and look again.  
   *Parent says:* That's how the old festival lights were joined. What's wrong with it?  
-  *Know this first:* A bulb glows if there's a closed path from the plus of the battery through the bulb to the minus. Bulbs in a row are all on one path, one after the other. They have to share the push of the batteries, so each of three equal bulbs gets a third of it.
+  *Know this first:* A bulb glows if there's a closed path from the plus of the battery through the bulb to the minus. Bulbs in a row are all on one path, one after the other.
 
 Before you close any path, check that there's a bulb on it. A wire straight from plus to minus makes the battery and the wire hot enough to burn you.  
   *Child mode:* Join the two batteries in a row with one wire, plus to minus. Then join the three bulbs in a row: plus, first bulb, second bulb, third bulb, minus. Let a grown-up check before you close it. How bright are they? Now unscrew one of them. What do the others do? Write it down.
+  - Tried it? See why: Bulbs in a row have to share the push of the batteries, so each of three equal bulbs gets a third of it.
   - Note: Expect them to be very weak or dark, and all out when one is gone. If you can see nothing, look in a dark corner.
 - **ch1s2 (12 min) · grown-up needed**  
   *Parent does:* Draw a plan in which every bulb has its own path, build it and try it three times, each time with a different bulb out.  
@@ -712,8 +715,9 @@ Before you close any path, check that there's a bulb on it. A wire straight from
 - **ch1s4 (5 min)**  
   *Parent does:* Write down the best plan, how bright its bulbs were and which plan would empty the batteries first. Draw one more idea.  
   *Parent says:* Which one would you hang up at home?  
-  *Know this first:* A good answer says how it works and also what it costs. Brighter bulbs need more current, and then the batteries don't last as long.  
+  *Know this first:* A good answer says how it works and also what it costs.  
   *Child mode:* Write down which plan was best and why. How bright were the bulbs? Which plan would empty the batteries first? Then draw one more plan that you'd like to try.
+  - Tried it? See why: Brighter bulbs need more current, and then the batteries don't last as long.
   - Note: A full answer says that each bulb in the best plan gets all 3 volts, and that this plan also takes the most current.
 
 ## Worksheets

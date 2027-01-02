@@ -407,12 +407,20 @@ function fxOpenSong(id) {
   FXSI = -2;
   fxSolo("🎵 Song", `<section class="fxc"><div class="fxtxt">${fxSongHtml(sg)}</div></section>`);
 }
-// folded under the child's short line of a step: the full instructions (amounts, rules, what is written on the strip) when they
-// say more, and the note for the parent (what a good answer is, how to keep it fair, what to do if it goes wrong)
-const fxFold = (name, text) =>
-  text ? `<details class="fxlook"><summary>${name}</summary><p>${esc(text)}</p></details>` : "";
+// folded under the child's short line of a step: what happened and why (`after`, for once the child has tried it), the full
+// instructions (amounts, rules, what is written on the strip) when they say more, and the note for the parent (what a good
+// answer is, how to keep it fair, what to do if it goes wrong)
+const fxParas = (text) =>
+  text
+    .split("\n\n")
+    .map((t) => `<p>${esc(t)}</p>`)
+    .join("");
+const fxFold = (name, text, cls = "") =>
+  text ? `<details class="fxlook ${cls}"><summary>${name}</summary>${fxParas(text)}</details>` : "";
 const fxFull = (s) =>
-  fxFold("Full instructions", s.do?.length > s.kid.length * 1.25 && s.do) + fxFold("For the parent", s.parent);
+  fxFold("Tried it? See why", s.after, "fxafter") +
+  fxFold("Full instructions", s.do?.length > s.kid.length * 1.25 && s.do) +
+  fxFold("For the parent", s.parent);
 /* an activity, experiment, game, project or challenge: one opening card that says what we are doing and why, what is
    needed and how it is done (title, things to gather, safety and the pictures are said once, here), then one card for
    each step with only that step on it, then what to write down at the end */
@@ -428,6 +436,7 @@ function fxFlowCards(u, kind, x) {
     html: `${fxImg(u, "flow." + x.id, x.title)}<div class="fxtxt"><span class="fxeb">${FXE[kind]} ${FXN[kind]} · ${x.mins} min${x.days > 1 ? ` · ${x.days} days` : ""}${x.players ? ` · ${esc(x.players)}` : ""}</span>
     ${why ? `<div class="fxwhat"><b>What we are doing, and why</b><p>${esc(why)}</p></div>` : ""}
     ${x.problem && x.problem !== why ? `<p><b>The problem:</b> ${esc(x.problem)}</p>` : ""}${x.question && x.question !== why ? `<p><b>Question:</b> ${esc(x.question)}</p>` : ""}${x.predict ? `<p><b>Predict first:</b> ${esc(x.predict)}</p>` : ""}${x.fair_test ? `<p class="fxpo"><b>Fair test:</b> ${esc(x.fair_test)}</p>` : ""}
+    ${x.constraints?.length ? `<div class="fxneed"><b>The rules</b>${x.constraints.map((c) => `<span>• ${esc(c)}</span>`).join("")}</div>` : ""}
     ${
       (x.materials || []).length
         ? `<div class="fxneed"><b>You need</b>${x.materials
@@ -447,7 +456,7 @@ function fxFlowCards(u, kind, x) {
       key: "pieces." + x.id,
       kind,
       // the pieces' kind is a class: cards, board (styled "board") or tokens (styled "tokens")
-      html: `<div class="fxtxt"><span class="fxeb">🃏 The game pieces</span><p class="fxsm">Print them, or play straight from the screen. Tap a card to pick it.</p>${x.printables.map((p) => `<h3>${esc(p.title)}</h3><div class="fxpieces ${fxPieceKind(p)}">${p.items.map((it, j) => fxPiece(it, j, p.kind)).join("")}</div>${p.items.some((it) => it.b) ? `<p class="fxhint">Tap a card to turn it over.</p>` : ""}`).join("")}${x.rules?.length ? `<h3>How to play</h3><ol>${x.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>` : ""}<button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print the pieces</button></div>`,
+      html: `<div class="fxtxt"><span class="fxeb">🃏 The game pieces</span><p class="fxsm">Print them, or play straight from the screen. Tap a card to pick it.</p>${x.printables.map((p) => `<h3>${esc(p.title)}</h3><div class="fxpieces ${fxPieceKind(p)}">${p.items.map((it, j) => fxPiece(it, j, p.kind)).join("")}</div>${p.items.some((it) => it.b) ? `<p class="fxhint">Tap a card to turn it over.</p>` : ""}`).join("")}${fxPieceCredits(x) && `<p class="fxsm">${fxPieceCredits(x)}</p>`}${x.rules?.length ? `<h3>How to play</h3><ol>${x.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>` : ""}<button class="fxb" data-fx="print" data-id="${x.id}">🖨️ Print the pieces</button></div>`,
     });
   x.flow.forEach((s, i) => {
     const st = own && x.setup[i],
@@ -459,12 +468,7 @@ function fxFlowCards(u, kind, x) {
       label: `Step ${i + 1} of ${n} · ${s.mins} min`,
       html: `<div class="fxtxt fxstp">${pic ? (st.scene ? `<div class="fxscene">${fxScene(st)}</div>` : fxImg(u, `setup.${x.id}.${i}`, st.art || "", "fxsq")) : fxHow(u, s)}${s.adult ? `<p class="fxadult">🧑 A grown-up needs to be here for this step.</p>` : ""}
     ${
-      s.know
-        ? `<div class="fxwhat"><b>Know this first</b>${s.know
-            .split("\n\n")
-            .map((t) => `<p>${esc(t)}</p>`)
-            .join("")}</div>`
-        : ""
+      s.know ? `<div class="fxwhat"><b>Know this first</b>${fxParas(s.know)}</div>` : ""
     }<p class="fxkid"><b class="fxnum">${i + 1}</b>${esc(s.kid)}</p>${fxFull(s)}${fxChart(s.chart)}
     ${s.check ? fxMcq(u, `chk.${x.id}.${s.id}`, s.check.q, s.check.options, s.check.a, s.check.why || "", s.check) : ""}${s.wait ? `<p class="fxsm">⏳ ${esc(s.wait)}: DeepKids brings this back on the right day.</p>` : ""}
     ${s.think ? `<p class="fxthink">🤔 ${esc(s.think)}</p>` : !s.check && s.ask?.[0]?.q ? `<p class="fxthink">💬 ${esc(s.ask[0].q)}</p>` : ""}<button class="fxb fxdone" data-fx="done" data-key="step.${x.id}.${s.id}">✓ Done</button></div>`,
@@ -546,8 +550,10 @@ function fxItem(u, key, it, i, n) {
           : it.t === "forces"
             ? lines(it.a.map((f) => `${esc(f.name)}: <b>${esc(f.dir)}</b>`))
             : it.t === "draw"
-              ? `<p>Your drawing should show: ${esc(String(it.a))}</p>`
-              : `<p>${esc(String(it.a))}</p>`;
+              ? `<p>Your drawing should show: ${esc([it.a].flat().join(" "))}</p>`
+              : Array.isArray(it.a)
+                ? lines(it.a.map(esc))
+                : `<p>${esc(String(it.a))}</p>`;
   // pick a side: two or three real points of view; the child chooses one, argues for it, then answers back from another
   const views = (it.views || []).map((v) => `<p><b>${esc(v.who)}:</b> ${esc(v.says)}</p>`).join("");
   // the question side: what to do, then the things to work on, one to a line
@@ -773,12 +779,19 @@ const FXPARTS = {
     u.videos.forEach((v, i) =>
       add(
         "vid." + i,
-        fxVidCard(v, `▶️ Video ${i + 1} of ${u.videos.length} · ${v.mins} min · ${esc(v.channel)}`),
+        fxVidCard(
+          v,
+          `▶️ Video ${i + 1} of ${u.videos.length} · ${v.mins} min${v.channel ? " · " + esc(v.channel) : ""}`,
+        ),
         v.title,
       ),
     );
     (u.khan || []).forEach((v, i) =>
-      add("khan." + i, fxVidCard(v, `▶️ More to watch · ${v.mins} min · ${esc(v.channel)}`), v.title),
+      add(
+        "khan." + i,
+        fxVidCard(v, `▶️ More to watch · ${v.mins} min${v.channel ? " · " + esc(v.channel) : ""}`),
+        v.title,
+      ),
     );
   },
   quiz(u, add) {
@@ -1754,7 +1767,8 @@ function fxClose(back) {
 }
 function fxCardText(sec) {
   const c = FXCARDS[+sec.dataset.i];
-  if (c?.step) return [c.step.know, c.step.kid].filter(Boolean).join(" ");
+  if (c?.step)
+    return [c.step.know, c.step.kid, sec.querySelector(".fxafter[open]") && c.step.after].filter(Boolean).join(" ");
   // the whole card as it reads on screen in this mode, without its labels ("Part 2 of 36", "ACTIVITY")
   const el = sec.querySelector(".fxtxt,.fxflip")?.cloneNode(true);
   el?.querySelectorAll(`.fxeb,.fxkp,.fxloop,[hidden]`).forEach((x) => x.remove());
@@ -1950,6 +1964,11 @@ function fxWsPrintDoc(u, w) {
   <div class="foot">DeepKids Gurukul · ${esc(u.title)}</div>
   <section class="ans">${head}<h1>Answers, for grown-ups</h1><p class="sub">${esc(w.title)}</p><ol>${w.items.map((it) => `<li>${fxWsAnswer(it)}</li>`).join("")}</ol></section>`;
 }
+// who made the pictures on a game's pieces, said once for the whole set: a piece is too small to carry its own
+const fxPieceCredits = (g) => {
+  const who = [...new Set(g.printables.flatMap((p) => p.items.map((x) => x.img?.credit).filter(Boolean)))];
+  return who.length ? "Pictures: " + who.map(esc).join(" · ") : "";
+};
 /* A game piece is text, or a card with a front and a back ({f, b}); on screen a two-sided card turns over when tapped */
 // the look of a set of pieces: a token is a small circle only when a number or a letter or two is all that is on it
 const fxPieceKind = (p) =>
@@ -1988,8 +2007,8 @@ function fxGamePrintDoc(g) {
   const tip = two.length
     ? `<div class="tip"><b>Two-sided cards.</b> Print the card pages on both sides of the paper, flipping on the long edge. No two-sided printing? Print the first card page, put the sheet back in the printer turned over, then print the next page. Or print both pages, glue them back to back, then cut.</div>`
     : "";
-  const credits = [...new Set(g.printables.flatMap((p) => p.items.map((x) => x.img?.credit).filter(Boolean)))],
-    rest = `<section><h1>${esc(g.title)}</h1>${tip}<h3>Rules</h3><ol>${g.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>${one.map((p) => `<h3>${esc(p.title)}</h3><div class="grid loose">${p.items.map((x) => cell(x.f ?? x, x.img)).join("")}</div>`).join("")}${credits.length ? `<p class="credit">Pictures: ${credits.map(esc).join(" · ")}</p>` : ""}</section>`;
+  const credits = fxPieceCredits(g),
+    rest = `<section><h1>${esc(g.title)}</h1>${tip}<h3>Rules</h3><ol>${g.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ol>${one.map((p) => `<h3>${esc(p.title)}</h3><div class="grid loose">${p.items.map((x) => cell(x.f ?? x, x.img)).join("")}</div>`).join("")}${credits && `<p class="credit">${credits}</p>`}</section>`;
   return `<!doctype html><meta charset="utf-8"><title>DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 Nunito,system-ui,sans-serif;margin:0}li{margin:10px 0}.sheet{page-break-after:always}.tag{font:700 12px sans-serif;color:#666;margin:0 0 6px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}.sheet .pc{height:48mm}.pc{border:2px dashed #999;border-radius:10px;padding:8px;min-height:90px;font:600 14px sans-serif;display:flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box}.pc.blank{border-color:transparent}.sheet .pc{flex-direction:column;gap:4px}.pic{position:relative;overflow:hidden;width:min(100%,calc(30mm*var(--ar,1.333)));aspect-ratio:var(--ar,1.333);border-radius:6px}.pic img{position:absolute;width:100%;height:100%}.pic img.trim{max-width:none}.credit{font-size:10px;color:#777}.loose .pc{display:block;text-align:left}.tip{border:2px solid #e8a317;border-radius:10px;padding:10px;margin:10px 0}</style>${sheets}${rest}`;
 }
 function fxPrint(id) {

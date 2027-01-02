@@ -1,886 +1,1064 @@
 # Magnetic metals: why a magnet attracts one coin and not another
 `sci.magnets.magnets-and-materials.L5`
 
-**Summary.** A magnet lifts a one-rupee coin and a two-rupee coin, but leaves a five-rupee coin and a ten-rupee coin on the table. All four are metal, so why? In this lesson you will test every coin in the house, and check whether colour or shine can tell you which metals are magnetic.
+**Summary.** Put a one-rupee, a two-rupee, a five-rupee and a ten-rupee coin on the table. All four are metal, so will a magnet lift all four? In this lesson you test them, and then every other coin you can find, and you look for something that could have told you the answer before the test. After that we go inside the metal, down to its atoms, to find out why a magnet holds on to one piece of iron and lets go of another.
 
-**Intro.** *Put a one-rupee coin and a golden five-rupee coin on the table. Now think about a magnet. Which coin will the magnet lift: both, one, or neither? Say what you think, and why.* Many people expect a magnet to attract every metal. Others expect it to attract every coin, or none. In the first activity, Four Coins and a Magnet, you test four coins and see. Then you test every coin in the house. In this lesson you find out which metals are magnetic, and how to test them fairly. You also find out why two things made mostly of iron can give a magnet two different answers.
+**Intro.** *Take a magnet to the kitchen. It grabs an iron nail even before the two touch. Now hold it against a steel plate, the one you eat from, and on most plates it just slides off. But steel is made mostly of iron, the same iron as in the nail. So why does the magnet hold the nail and not the plate?* What would you say if somebody asked you which things a magnet attracts? Many people say "metal things". But is that true for all metals, or only for some? And if it's only some, can you tell which ones by looking at them?
+
+We start with four coins and a magnet, because you probably have them at home. Then you test every coin you can find, and many more things from the kitchen. You write a guess before each test, so that later you can see where your idea was right and where it wasn't.
+
+Then we look for the reason. For that we have to go inside the metal, down to its atoms (the tiny pieces that everything is made of), because the nail and the plate are both mostly iron and still a magnet treats them so differently.
+
+**The big question, asked again at the end.** A steel plate is mostly iron, just like a nail. So why does a magnet hold the nail and not the plate?
+
+**The idea a true answer holds (only IAm sees this).** Every iron atom is a tiny magnet. In a nail the atoms are packed so that neighbours point the same way, and when a magnet comes near, billions of them pull together. The steel of the plate also has nickel or manganese in it, and with these the iron atoms pack in another, tighter pattern. There the neighbours don't line up. They point every which way and cancel each other, so the magnet finds almost nothing to hold.
 
 ## Learning outcomes
-0. By the end I can say how a magnet differs from a magnetic material, and find the magnet with the T test.
-1. By the end I can name the magnetic metals, and say that most metals are not magnetic.
-2. By the end I can say what an alloy is, and name the alloys in Indian coins and kitchen steel.
-3. By the end I can plan a fair test of metals, with a prediction, a table and a conclusion.
-4. By the end I can use my results to test a rule, and find the thing that breaks it.
-5. By the end I can explain with atoms why a magnet attracts coin steel and not kitchen steel.
-6. By the end I can say what a yes and a no from a magnet test really tell me.
-7. By the end I can say what scientists still do not know about magnetic materials.
+0. By the end I can say how a magnet is different from a thing that a magnet pulls, and find the magnet with the T test.
+1. By the end I can name the three magnetic metals, and say that a magnet doesn't pull most metals.
+2. By the end I can say what an alloy is, and name the alloys in Indian coins and in kitchen steel.
+3. By the end I can plan a fair test of metals, with a guess first, a table and a conclusion.
+4. By the end I can test a rule with my own results, and find the thing that breaks it.
+5. By the end I can explain with atoms why a magnet pulls a one-rupee coin and not most steel plates.
+6. By the end I can say what a yes and a no from a magnet really tell me.
+7. By the end I can say what scientists still don't know about magnetic alloys.
 
 ## Terms
-- **Magnet**: A magnet is a thing with a magnetic field of its own. It can attract magnetic materials, and attract or repel other magnets. *e.g.* A fridge magnet holds a paper to the steel door by itself.
-- **Magnetic field**: A magnetic field is the space around a magnet where its force acts. We cannot see it. *e.g.* A coin jumps to a magnet before they touch, because the coin is already inside the field.
-- **Magnetic material**: A magnetic material is a material that a magnet attracts. It has no magnetic field of its own. *e.g.* A steel nail is a magnetic material. Two nails do not attract each other.
-- **Non-magnetic**: We call a material non-magnetic when an ordinary magnet does not attract it. *e.g.* Copper, aluminium, brass, gold and wood are non-magnetic.
-- **Attract**: To attract is to pull something closer with a force. *e.g.* A magnet attracts a one-rupee coin.
-- **Metal**: A metal is a material that is usually shiny, carries heat and electricity well, and can be beaten into shape. *e.g.* Iron, copper, aluminium, gold and nickel are metals.
-- **Alloy**: An alloy is a mixture of a metal with one or more other elements, melted together. Most of the other elements are metals too. *e.g.* Brass is an alloy of copper and zinc. Steel is an alloy of iron and a little carbon.
-- **Steel**: Steel is an alloy made mostly of iron, with a little carbon. The carbon makes it harder than plain iron. *e.g.* Nails, safety pins and paper clips are made of steel.
-- **Stainless steel**: Stainless steel is steel with chromium added, so that it does not rust. Some kinds also hold nickel or manganese. *e.g.* A steel plate and a one-rupee coin are two different kinds of stainless steel.
-- **Brass**: Brass is a yellow alloy of copper and zinc. A magnet does not attract it. *e.g.* Many lamps, bells and keys are made of brass.
-- **Cupronickel**: Cupronickel is a silver-coloured alloy of copper and nickel. The centre of a ten-rupee coin is cupronickel. *e.g.* The centre of a ten-rupee coin is three parts copper and one part nickel.
-- **Atom**: An atom is one of the tiny particles that everything is made of. It is far too small to see. *e.g.* A one-rupee coin holds billions of billions of iron atoms.
-- **Ferromagnetic**: A material is ferromagnetic when the tiny magnets of its atoms line up with their neighbours. A magnet attracts it strongly. *e.g.* Iron, nickel and cobalt are ferromagnetic at room temperature.
-- **Property**: A property is something you can find out about a material by looking or testing. *e.g.* Colour, hardness and being magnetic are three properties of a metal.
-- **Fair test**: In a fair test you change one thing and keep everything else the same. *e.g.* To compare coins fairly, use the same magnet, held the same way, on every coin.
-- **Prediction**: A prediction is a guess made before a test, with a reason for it. *e.g.* I predict the magnet will lift the nail, because nails are steel.
-- **Conclusion**: A conclusion is what your results let you say at the end of a test. *e.g.* My conclusion is that colour does not tell me which coins are magnetic.
+- **Magnet**: A magnet is a thing with a magnetic field of its own. It pulls magnetic materials, and it can pull another magnet or push it away. *e.g.* The magnet on your fridge holds up a paper all by itself.
+- **Magnetic field**: The magnetic field is the space around a magnet where its force acts. We can't see it. *e.g.* A pin jumps to a magnet before they touch, because the pin is already inside the field.
+- **Magnetic material**: A magnetic material is something that a magnet pulls. It has no magnetic field of its own that we can notice. *e.g.* A steel nail is a magnetic material. Two nails don't pull each other.
+- **Non-magnetic**: We call a thing non-magnetic when an ordinary magnet doesn't pull it. *e.g.* Wood, glass, copper and aluminium are non-magnetic.
+- **Attract**: To attract something is to pull it closer with a force. *e.g.* A magnet attracts a paper clip.
+- **Metal**: A metal is a material that is usually shiny, lets heat and electricity through easily, and can be beaten into another shape without breaking. *e.g.* Iron, copper, aluminium and gold are metals.
+- **Alloy**: An alloy is a metal melted together with one or more other elements, usually other metals. *e.g.* Brass is an alloy of copper and zinc.
+- **Steel**: Steel is an alloy of iron with a little carbon. The carbon makes it harder than pure iron. *e.g.* Nails, safety pins and paper clips are made of steel.
+- **Stainless steel**: Stainless steel is steel with chromium in it, so that it doesn't rust. Some kinds also have nickel or manganese in them. *e.g.* The plates and tumblers in most Indian kitchens are stainless steel.
+- **Brass**: Brass is a yellow alloy of copper and zinc. *e.g.* Many lamps, bells and keys are made of brass.
+- **Cupronickel**: Cupronickel is an alloy of copper and nickel. It looks like silver although most of it is copper. *e.g.* Old two-rupee coins with eleven sides are made of cupronickel.
+- **Atom**: An atom is the smallest piece of an element like iron or copper. Everything you can touch is made of atoms, and they are far too small to see. *e.g.* About one crore iron atoms in a row would be only 2 or 3 millimetres long.
+- **Ferromagnetic**: In a ferromagnetic material the tiny magnets of neighbouring atoms line up by themselves. That's why a magnet pulls it strongly. *e.g.* Iron, nickel and cobalt are ferromagnetic at ordinary temperatures.
+- **Property**: A property is something that you can find out about a material by looking at it or testing it. *e.g.* Colour, hardness and whether a magnet pulls it are three properties of a metal.
+- **Fair test**: In a fair test you change only one thing and keep everything else the same. *e.g.* If you want to compare two erasers, rub the same pencil line with both, equally often.
+- **Prediction**: A prediction is what you think will happen, written down before the test, with your reason. *e.g.* I think the clip will stick, because it's made of steel.
+- **Conclusion**: A conclusion is what your results show, said in a sentence or two at the end. *e.g.* The eraser didn't stick and the clip did, so the magnet doesn't pull rubber.
+- **Element**: An element is a stuff that is made of only one kind of atom. There are a little more than a hundred of them, and everything else is made from them. *e.g.* Iron, copper, carbon and oxygen are elements. Brass isn't one, because it has two kinds of atoms.
+- **Electron**: An electron is one of the tiny particles around the middle of every atom. Each electron is a tiny magnet. *e.g.* An iron atom has 26 electrons.
+- **Domain**: A domain is a small region inside a piece of iron where all the atoms point the same way. *e.g.* In a plain nail the domains point different ways, so they cancel each other.
 
 ## Explanations
 ### A magnet and a magnetic material are different things · *defined*
-**Definition:** A magnet has a magnetic field of its own. A magnetic material is attracted by a magnet, but has no field of its own.
+**Definition:** A magnet has a magnetic field of its own. A magnetic material is pulled by a magnet but has no field of its own that we can notice.
 
-A magnet attracts a steel nail, and it can attract or repel another magnet. A steel nail is only a magnetic material. Put two nails together and nothing happens, because neither has a field of its own. While a nail touches a magnet, the nail acts as a magnet for a short time and can lift a pin. Take the magnet away and the nail soon stops. So there are three kinds of thing: magnets, magnetic materials and non-magnetic materials. There is a test that needs only the two bars themselves. Touch the end of one bar to the middle of the other, like the letter T. A bar magnet is strong at its ends and weak in its middle. So the bar whose end holds on to the other's middle is the magnet.
-- e.g. In Two Nails, Then the T Test, two nails lay side by side and did not attract each other.
-- e.g. A fridge door is a magnetic material. It attracts no pins, but a magnet sticks to it.
-- e.g. Two fridge magnets can push each other apart. A magnet and a nail never push apart.
-- **Everyday view:** A magnet attracts steel and ignores wood, so materials are magnetic or not.
-- **Michael Faraday:** In 1845 he showed that all materials react to a strong magnet, though most do so very weakly. Some are pushed away a little, which is called diamagnetism.
+Hold a magnet near a nail and the nail jumps to it. Now take the magnet away and put two nails next to each other. Do they pull each other? Not at all. So a nail is something that a magnet pulls, but it isn't a magnet.
+
+A magnet has a magnetic field of its own. The field is the space around the magnet where you can feel its force, and we can't see it, but it's there even when nothing is near. A nail has no field that you can notice. We call the nail a magnetic material, which means that a magnet attracts it (pulls it closer).
+
+But then something strange happens. Hang a nail from a magnet and hold a pin to the lower end of the nail. The pin stays! As long as the nail touches the magnet, the nail is a magnet too, just a borrowed one. Take the magnet away and the pin drops. We'll find out why when we look inside the nail.
+
+So everything around you belongs to one of three groups. There are magnets, there are magnetic materials like a nail or a safety pin, and there are all the things a magnet doesn't pull, like wood, glass, plastic and quite a lot of metals. We call those non-magnetic. There's one more way to tell a magnet from a nail: two magnets can also push each other away, and a magnet and a nail never do that.
+
+One thing you must know before you play with them. Small, strong magnets are dangerous if somebody swallows them, because two of them can pull towards each other inside the tummy with the gut in between, and that makes a hole in the gut. Keep them away from small children and never put one in your mouth. If someone has swallowed a magnet, tell a grown-up and go to a hospital at once, even if nothing hurts yet.
+- e.g. A fridge door is a magnetic material. Your fridge magnet sticks to it, but a pin doesn't stick to the door.
+- e.g. Two fridge magnets can push each other apart. A magnet and a nail never do.
+- **Everyday view:** A magnet pulls steel and doesn't pull wood, so things are either magnetic or not.
+- **Michael Faraday:** In 1845 he showed with a very strong magnet that every material answers a magnet a little. Most are pushed away, but so weakly that we never notice. This pushing away is called diamagnetism.
+### Finding the magnet with the T test · *defined*
+**Definition:** A bar magnet is strong at its ends and weak in its middle. So if the end of a bar holds firmly to the middle of another one, that first bar is the magnet.
+
+Somebody gives you two steel bars wrapped in paper. They look the same, but one is a magnet and the other is plain steel. You have nothing else with you, no pin and no clip, only the two bars. How can you find the magnet?
+
+You put them together and they pull. But that doesn't help, because the magnet pulls the plain bar whichever one you hold in your hand. We need something that is different in the two bars.
+
+A bar magnet doesn't pull equally everywhere. If you drop it into a box of paper clips, most of them hang on at the two ends and almost none in the middle. The ends are called its poles. And a plain steel bar? It has no strong ends at all.
+
+So touch the end of one bar to the middle of the other one, like the letter T. If the end belongs to the magnet, it holds on firmly, because that's where a magnet is strong. Now swap the bars, so that the end of the plain bar touches the middle of the magnet, where the magnet is weak. You feel hardly any pull. The bar whose end held on firmly is the magnet.
+- e.g. In the activity Two Nails, Then the T Test you do this with a real magnet and a bolt, both wrapped in paper.
+- **Somebody with a pin in the pocket:** Would just hold the pin to each bar. The magnet lifts it and the plain bar doesn't, so there are easier ways when you have a third thing.
+- **Somebody with a thread:** Would hang up both bars. The magnet slowly turns to point north and south, and the plain bar stays where it is.
 ### Only a few metals are magnetic · *defined*
-**Definition:** At room temperature, only three pure metals are strongly magnetic: iron, nickel and cobalt.
+**Definition:** Of about ninety metals, a magnet pulls only three strongly at ordinary temperatures: iron, nickel and cobalt.
 
-There are about ninety metals among the elements. A magnet strongly attracts only iron, nickel and cobalt. A fourth metal, gadolinium, joins them only when it is cooler than about 20 degrees Celsius. All the other pure metals, such as copper, aluminium, zinc, tin, lead, silver and gold, are not attracted by an ordinary magnet. So being magnetic is rare among metals. It only seems common because iron is common. About a third of the Earth's mass is iron, and steel is the most used metal of all.
-- e.g. A magnet attracts an iron tawa and a steel nail. It does not attract copper wire or aluminium foil.
-- e.g. Gold and silver jewellery is not attracted. A steel spring inside a clasp is.
-- e.g. Gadolinium is magnetic on a cool morning and not on a hot afternoon.
-- **Everyday view:** Iron, nickel and cobalt are the magnetic metals, and everything else is not magnetic.
-- **Closer look:** Gadolinium is magnetic when cold. Every material reacts a little to a strong magnet: most are pushed away very weakly, and some are pulled very weakly. Strong magnetism is only the loudest kind.
+Everything in the world is made of about a hundred basic stuffs. We call them elements, and iron, gold, oxygen and carbon are some of them. Around ninety of the elements are metals. So how many of these ninety do you think a magnet pulls strongly?
+
+Only three: iron, nickel and cobalt. (There is a fourth one, gadolinium, but only when it's cooler than about 20 degrees Celsius, so on a hot day it doesn't count.) Copper, aluminium, zinc, tin, lead, silver, gold, and all the others are metals too, and a magnet from the shop doesn't pull them.
+
+But then why does it feel as if magnets stick to metal? Because there's so much iron around us. About a third of the whole Earth is iron, and steel, which is made from iron, is the metal that people use most. The nails, the pins, the scissors, the fridge door and the gate all have iron in them.
+
+People use this difference every day. In a scrap yard a big magnet on a crane goes over a heap of old metal, and it pulls out the iron pipes and leaves the copper wire and the aluminium cans behind.
+- e.g. An iron tawa and a steel pin are pulled. Copper wire and aluminium foil are not.
+- e.g. Gold and silver jewellery isn't pulled, but the clasp of a chain can be, if there's a small steel spring inside.
+- e.g. Gadolinium would stick to a magnet on a cool morning and drop off on a hot afternoon.
+- **Everyday view:** Iron, nickel and cobalt are magnetic, and nothing else is.
+- **A closer look:** Every material answers a strong magnet a little. Most are pushed away very weakly and some are pulled very weakly. We say non-magnetic when it's too weak for an ordinary magnet.
 ### An alloy is a mixture of metals · *defined*
-**Definition:** An alloy is a metal melted and mixed with one or more other elements. When it cools, the atoms of the different elements are mixed together in one solid.
+**Definition:** An alloy is a metal melted together with one or more other elements. When it cools, the different atoms are mixed in one solid.
 
-Very few metal things at home are one pure metal. Steel is iron with a little carbon. Stainless steel is steel with chromium, which stops rust. Brass is copper with zinc, and bronze is copper with tin. People make alloys because an alloy can be harder, cheaper or longer lasting than a pure metal. Pure iron is quite soft and rusts fast, and steel is hard. Pure gold bends too easily for a bangle, so jewellers mix in a little copper and silver. When you test a thing made of an alloy, you test all its metals together.
-- e.g. A brass lamp from Nachiarkoil in Tamil Nadu is copper and zinc.
-- e.g. Gold stamped 916 is 91.6 parts gold in every 100. The rest is mostly copper and silver.
-- e.g. The golden five-rupee coin is nickel-brass: copper, zinc and a little nickel.
-- **Indian metalworkers:** Made wootz, a steel with carbon mixed into iron in clay crucibles, from about 2,000 years ago. Swords made from it were prized across Asia and Europe.
-- **Modern metallurgists:** Find that some alloys are not a loose mixture but have a fixed pattern of atoms, like a compound. Both mixing and compounds are found in alloys.
-### Indian coins are made of four different alloys · *defined*
-**Definition:** The coins in use today are made of stainless steel, nickel-brass, aluminium-bronze and cupronickel. A magnet attracts only the stainless steel.
+Look around the kitchen for something that's made of only one metal. It's hard to find, because most of our metal things are mixtures. People melt one metal, stir in a little of something else, and let it cool. The atoms of both are then mixed together in one solid piece, and we call that an alloy.
 
-One-rupee coins have been made of a stainless steel since 1992. Two-rupee coins have been made of the same steel since about 2007. This coin steel is iron with about one sixth chromium, and a magnet attracts it. The golden five-rupee coin, made in recent years, is nickel-brass. A ten-rupee coin has two alloys. Its golden ring is aluminium-bronze, which is copper with a little aluminium. Its silver centre is cupronickel. A magnet attracts neither part. Older coins can differ. Old two-rupee coins with eleven sides are cupronickel. Thick old five-rupee coins are cupronickel too. For a short time in the late 2000s, some five-rupee coins are said to have been made of steel. Mints change the alloy when a metal becomes too costly. Steel costs less than copper and nickel.
-- e.g. In the Coin Year Test, the magnet lifted the one-rupee and two-rupee coins.
-- e.g. The magnet left the golden five-rupee coin and the ten-rupee coin on the table.
-- e.g. An eleven-sided two-rupee coin from the 1990s is not attracted, though it is worth the same.
-- **Rulers of old:** Wanted coins to be worth their metal, so Sher Shah Suri's rupee of 1540 was made of silver. The value was in the metal itself.
-- **Today's mints:** Make coins from cheap alloys because the value is set by law, not by the metal. They choose alloys that wear slowly and are hard to copy.
+Brass is an alloy. It's copper with zinc, and that's why a brass lamp is yellow although copper is reddish. Bronze is copper with tin. Steel is iron with a little carbon, the same stuff that coal is made of. And stainless steel, the steel of your plate, is steel with a metal called chromium in it. The chromium makes a very thin skin on the outside, so air and water can't get to the iron and it doesn't rust.
+
+But why mix at all? Because the mixture is often better for the job. Pure iron is rather soft and rusts quickly. Pure gold bends so easily that a bangle would lose its shape, so the jeweller adds some copper and silver.
+
+Remember this for your tests. When you hold a magnet to something made of an alloy, you're testing the whole mixture, and not one of the metals in it.
+- e.g. The brass lamps made in Nachiarkoil in Tamil Nadu are copper and zinc.
+- e.g. Gold stamped 916 has 91.6 parts of gold in every 100 parts. The rest is mostly copper and silver.
+- **Indian metalworkers:** About 2,000 years ago they were already making wootz, a steel with carbon melted into it in small clay pots. Swords made from it were wanted all over Asia and Europe.
+- **Metal scientists today:** Find that in some alloys the atoms aren't just mixed anyhow. They sit in a fixed order, almost like in a compound, where each kind of atom has its own place.
+### Indian coins are made of different alloys · *defined*
+**Definition:** One-rupee and two-rupee coins are stainless steel now, which a magnet pulls. Five-rupee and ten-rupee coins are mostly copper, which it doesn't pull. Some older coins are different.
+
+Your test showed that a magnet lifts some coins and leaves others. So what are our coins made of?
+
+The one-rupee and two-rupee coins that are made today are stainless steel. It's iron with about one sixth chromium, and a magnet pulls it. The golden five-rupee coin is nickel-brass, which is copper with zinc and a little nickel, and a magnet doesn't pull that. The ten-rupee coin has two parts. The golden ring is a copper alloy, and the silver-coloured centre is also mostly copper, with nickel in it. The magnet pulls neither of them.
+
+But if you find an old two-rupee coin with eleven sides, it's different. It's made of cupronickel, which is copper with nickel (cupro comes from the Latin word for copper), and a magnet leaves it. It still buys the same things as a new one. So the number on a coin doesn't tell you what it's made of, and sometimes the year helps more.
+
+Why would anybody change the metal of a coin? Mostly because of the price. When copper and nickel became costly, the metal in a small coin was worth nearly as much as the coin itself, and steel is much cheaper.
+
+The one-rupee coin became steel in 1992, and the two-rupee coin in the middle of the 2000s. The five-rupee coin went a strange way: first thick cupronickel, then for a short time around 2007 and 2008 steel, and after that golden nickel-brass. In the ten-rupee coin the ring was copper with aluminium and the centre cupronickel, and since 2019 the ring is nickel-brass and the centre has zinc in it too. The twenty-rupee coin has the same two alloys as the new ten, only the golden one is now in the middle.
+- e.g. A five-rupee coin that's silver-coloured can be cupronickel or steel. The thick one is cupronickel, and the thin one from around 2007 is steel.
+- **Kings of old times:** Wanted a coin to be worth its metal. Sher Shah Suri's rupee, from around 1540, was silver, and the silver itself was what you paid with.
+- **The mints today:** Use cheap alloys, because a coin is worth two rupees by law and not because of its metal. They look for an alloy that wears slowly and is hard to copy.
 ### The list of metals in an alloy does not tell you whether it is magnetic · *defined*
-**Definition:** An alloy can be non-magnetic though it holds a magnetic metal. An alloy can be magnetic though none of its metals is.
+**Definition:** An alloy can have a lot of a magnetic metal in it and not be magnetic. It can also be magnetic when none of its metals is.
 
-Nickel is a magnetic metal. The centre of a ten-rupee coin is one quarter nickel, and a magnet does not attract it. A steel plate is about seven tenths iron, and a magnet does not attract it either. Railway crossings are made of a steel with about 13 parts manganese in every 100. It is mostly iron, and a magnet hardly attracts it. The wire that glows in an electric heater is four fifths nickel, and it is not magnetic. The surprise also runs the other way. In 1903 Friedrich Heusler mixed copper, manganese and aluminium. None of the three is magnetic, yet a magnet attracted the alloy strongly. So you cannot add up the metals in the recipe. You have to test the alloy itself.
-- e.g. The centre of a ten-rupee coin is cupronickel. It is about one quarter nickel, yet a magnet does not attract it.
-- e.g. Kitchen stainless steel is mostly iron. Even so, a magnet does not attract it, or attracts it only faintly.
-- e.g. Heusler's alloy is made only of copper, manganese and aluminium. None of them is magnetic, and a magnet still attracts the alloy strongly.
-- **Fritz Heusler:** In 1903 he made an alloy of copper, manganese and aluminium that is magnetic, though none of the three metals is magnetic alone. These are now called Heusler alloys.
-- **Steel makers:** Know that stainless steels with nickel and chromium may be non-magnetic even though iron is the main metal, because nickel changes the pattern of the atoms.
+Nickel is one of the three magnetic metals. The centre of a ten-rupee coin has a good deal of nickel in it, and still the magnet lets it lie there. How can that be?
+
+It gets stranger. A steel plate is about seven tenths iron, and most plates hardly answer a magnet. The wire that glows in a room heater is four fifths nickel, and a magnet doesn't pull it either. So an alloy can be full of a magnetic metal and not be magnetic.
+
+And it also goes the other way. In 1903 a German chemist called Friedrich Heusler told other scientists about an alloy of copper, manganese and aluminium. A magnet pulls none of these three metals, yet it pulled his alloy strongly! Until then everybody had thought that a magnetic alloy must have iron, nickel or cobalt in it, because every one they knew did.
+
+So you can't just read the list of metals and add them up. You have to test the alloy itself. That's also why scientists are still finding new magnetic alloys today, and still can't always say beforehand whether a new mixture will be one. Something else must matter besides the list, and to find it we have to look at the atoms.
+- e.g. The steel of railway crossings has about 13 parts manganese in every 100. It's mostly iron, and a magnet hardly pulls it.
+- e.g. Permalloy is four fifths nickel too, but with iron instead of chromium, and a magnet pulls it very easily.
+- **Friedrich Heusler:** Made an alloy in which the magnetism came from metals that aren't magnetic alone. Alloys of this kind are still called Heusler alloys.
+- **Steel makers:** Know that adding enough nickel to stainless steel makes the magnet let go, although nickel is magnetic itself. The nickel changes how the atoms sit.
 ### Every iron atom is a tiny magnet · *defined*
-**Definition:** Each iron atom has a very small magnetic field of its own, which comes from its electrons. So does each nickel atom and each cobalt atom.
+**Definition:** Each iron atom is a very weak magnet, because a few of its electrons have no partner to cancel them. Nickel and cobalt atoms are like that too.
 
-An electron is one of the tiny particles in every atom, and every electron is a tiny magnet. In most atoms the electrons are in pairs that point opposite ways and cancel. In an atom of iron, nickel or cobalt, a few electrons are left unpaired, so the whole atom is a tiny magnet. One atom's field is far too weak to notice. A magnet attracts a nail strongly only because the tiny magnets of billions of iron atoms point the same way and their fields add up. If neighbouring atoms point in different ways, their fields cancel, and the magnet finds almost nothing to hold.
-- e.g. A one-rupee coin holds more than ten thousand billion billion iron atoms.
-- e.g. In a steel nail, groups of atoms called domains each point one way. A magnet nearby turns them to face it.
-- e.g. Your blood holds iron, but the iron atoms are spread far apart. Because they are not packed together in a crowd, a magnet does not attract blood.
-- **André-Marie Ampère (1820s):** Thought tiny loops of electric current inside matter make it magnetic.
-- **Quantum physics (1900s):** The magnetism of an atom comes from its electrons, which behave like tiny magnets through a property called spin, and not from any little loops of current.
-### Why a magnet attracts coin steel and not kitchen steel · *idea*
-A one-rupee coin and a steel plate are both mostly iron, with chromium to stop rust. The plate also holds nickel or manganese. These extra metals make the iron atoms pack in a different pattern. In coin steel, each iron atom has 8 nearest neighbours, as in plain iron. Scientists call this steel ferritic. In kitchen steel, each atom has 12 nearest neighbours, packed more tightly. Scientists call this steel austenitic. In the first pattern, the tiny magnets of neighbouring atoms line up with each other. In the second pattern, they do not line up, so their fields cancel. This account is simplified. The full reason why one packing lines up and the other does not needs quantum physics, and it is still hard to calculate. What X-ray pictures show for certain is that the two steels are packed differently.
-- e.g. In Same Coins, Two Patterns, the same coins touched 4 neighbours in one pattern and 6 in the other.
-- e.g. Bend or press a kitchen steel vessel hard, and some of it changes to the other packing. That is why a magnet may cling faintly near a rim.
-- e.g. Above 912 degrees Celsius, even pure iron changes to the tighter packing.
+Imagine we could make you smaller and smaller, until you could walk into an iron nail. You'd see balls in neat rows in every direction. These are the iron atoms, the smallest pieces of iron there are.
+
+Every atom has even tinier particles around its middle, called electrons, and each electron is a tiny magnet. (Nobody has to rub it or charge it, it simply always is one.) Most electrons go in pairs, and in a pair one points up and the other down, so the two cancel and nothing is left over.
+
+An iron atom has 26 electrons, and a few of them have no partner that cancels them. So the whole iron atom is a tiny magnet too. It's the same with nickel and cobalt. In copper, wood or plastic nearly every electron finds a partner when the atoms join together, and that's why a magnet doesn't pull them.
+
+One single atom is far too weak for you to notice. But there are so many of them! If all the tiny magnets in a piece of iron point the same way, their pulls add up. If one points up and its neighbour down, they cancel, just like the electrons in a pair. So it isn't enough to have iron atoms. They have to point the same way.
+- e.g. There are about 34 crore crore crore iron atoms in a one-rupee coin of 2015. We know it from weighing: that coin has a mass of nearly 4 grams, and we know the mass of one iron atom.
+- e.g. Your blood has iron in it, but the iron atoms are far from each other and can't line up, so a magnet doesn't pull your blood.
+- **André-Marie Ampère, in the 1820s:** Thought that tiny electric currents go round and round inside a magnet and make it magnetic.
+- **Physics since the 1920s:** Says that most of it comes from the electrons themselves. Each one has something we call spin, and with it comes a tiny magnet. Nothing is really turning like a top.
+### Why a nail isn't a magnet by itself: domains · *defined*
+**Definition:** A domain is a small region in a piece of iron where all the atoms point the same way. In a plain nail the domains point different ways and cancel. A magnet makes them line up.
+
+Wait, if the atoms in a nail are all tiny magnets and they line up, then the nail should be a magnet all the time. But we saw that two nails don't pull each other. So what's wrong?
+
+They do line up, but only with the neighbours around them. A nail is divided into many small regions, mostly thinner than a hair, and we call them domains. Inside one domain all the atoms point the same way. In the domain next to it they also all point the same way, but it's another way. So from outside the domains cancel each other, and you notice nothing.
+
+Now bring a magnet close. The domains that already point towards the magnet grow, and they take over atoms from the domains next to them. Others turn. Soon most of the nail points the same way, so now the nail is a magnet too, and the two pull each other. That's why the nail jumps, and why it can hold a pin.
+
+Take the magnet away and most of the domains go back to a mix. In plain steel a little can stay behind, so a nail that has touched a strong magnet sometimes holds a pin for a while. And a real magnet is made of an alloy in which the domains get stuck, so they keep pointing the same way for years.
+- e.g. If you stroke a needle many times with a magnet, always in the same direction, many of its domains stay lined up and you have a compass needle.
+- **Pierre Weiss, 1907:** Said that iron must be divided into such regions. He had worked it out, and nobody had seen one yet.
+- **Francis Bitter, 1931:** Put very fine magnetic powder on polished metal, and the powder gathered along the borders. So people could see where one domain stops and the next begins.
 ### Being magnetic is something many atoms do together · *defined*
-**Definition:** A material is ferromagnetic when the tiny magnets of neighbouring atoms line up with each other by themselves. This lining up belongs to the whole group of atoms.
+**Definition:** In a ferromagnetic material the tiny magnets of neighbouring atoms line up by themselves. It works only as long as the neighbours are stronger than the shaking from the heat.
 
-We say 'iron is magnetic', as if each iron atom carried the property inside. But the same iron atoms give three different answers. In a nail they line up, and a magnet attracts the nail strongly. In a steel plate they are packed differently, and the magnet does not attract the plate. In iron hotter than 770 degrees Celsius the atoms shake too hard to stay lined up, and the magnet lets go. In all three, each atom is still a tiny magnet. What changes is whether the neighbours line up. So 'magnetic' describes what a great many atoms do together.
-- e.g. Pierre Curie showed in 1895 that iron stops being attracted above a fixed temperature, and is attracted again when it cools.
-- e.g. Kitchen steel and coin steel hold the same kind of iron atoms, in different packings.
-- e.g. The nickel atoms in cupronickel sit among copper atoms, and their tiny magnets do not line up.
-- **Pierre Weiss (1907):** Said iron is made of small regions, called domains, in which all the atom magnets point the same way.
-- **Heisenberg and quantum physics:** Explained why neighbouring atoms line up: a rule about electrons makes it cost less energy to point the same way. Both views are used today.
+Why should neighbouring iron atoms point the same way at all? You might think that they pull each other round like two small magnets on a table. But that pull is much too weak. The real reason is that atoms sitting next to each other share some of their electrons, and in iron it costs the electrons less energy when they all point the same way. So each atom keeps its neighbours in line.
+
+And something works against it, all the time. Atoms in a solid are never still. They shake, and the hotter the metal is, the harder they shake. In a nail on your table the neighbours are stronger than the shaking, so the atoms stay lined up.
+
+Now imagine heating the nail until it glows. (Only imagine it, this is far too hot for home.) At 770 degrees Celsius the shaking wins, the tiny magnets point in all directions, and the magnet lets go of the nail. When it cools down the neighbours win again, and the magnet pulls it as before.
+
+Nothing was added and nothing was taken away, and each atom was a tiny magnet all the time. So a single iron atom can't be magnetic in the way a nail is. It's something that a great many atoms do together. When it happens by itself, just because of the neighbours, we call the material ferromagnetic (ferrum is the Latin word for iron).
+- e.g. Nickel lets go much earlier than iron, at about 358 degrees, and cobalt only at about 1,120. In gadolinium the shaking wins at about 20 degrees already.
+- **Pierre Curie, 1895:** People had known for hundreds of years that red-hot iron isn't pulled by a magnet. He measured carefully how it changes with the temperature, and we now call this temperature the Curie point.
+- **Werner Heisenberg, 1928:** Explained with quantum physics, the physics of very small things, why neighbours line up: it has to do with the electrons and not with the pull between tiny magnets.
+### Iron atoms can be packed in two ways · *defined*
+**Definition:** In a nail each iron atom has 8 nearest neighbours. In a tighter packing each one has 12.
+
+How would you pack oranges in a box? You could put them in straight rows, one exactly above the other. Or you could push every second row a little to the side, so that the oranges sit in the gaps. They're the same oranges, but they have different neighbours. Atoms in a metal can also be packed in different ways, and for iron two of them matter.
+
+In a nail, take any iron atom and look who touches it. It sits in the middle of a cube, and there's one atom at each corner. A cube has eight corners, so this atom has 8 nearest neighbours.
+
+The other way is tighter. Here six atoms lie around our atom in a ring, three sit in the gaps above it and three in the gaps below. That makes 12 nearest neighbours. The same number of atoms now needs about a twelfth less room.
+
+How can anybody know this, when atoms are so small? You can send X-rays through a metal, the same rays that show your bones. The rows of atoms send them off in certain directions only, and from the pattern of spots one can work out how the atoms sit. People have been doing this with metals for more than a hundred years.
+- e.g. You can try two patterns with coins in the activity Same Coins, Two Patterns. On a flat table a coin has 4 neighbours or 6, because there's no above and below.
+- e.g. Pure iron changes by itself. Above 912 degrees Celsius it goes from 8 neighbours to 12, and when it cools it goes back.
+### Why a magnet holds coin steel and not a steel plate · *defined*
+**Definition:** In coin steel the iron atoms have 8 neighbours and line up. In most plates nickel or manganese keeps them packed with 12 neighbours, and there they don't line up.
+
+A one-rupee coin and a steel plate are both mostly iron, and both have chromium so that they don't rust. But most plates also have nickel or manganese in them, and the coin doesn't.
+
+Iron that glows very hot goes into the tight packing with 12 neighbours, and when it cools it goes back to 8. Nickel and manganese keep it from going back, so in the plate the atoms stay with 12 even when it's cold. Chromium alone doesn't do that, so in the coin they have 8, as in a nail.
+
+And why does that matter to a magnet? With 8 neighbours, the iron atoms share their electrons in such a way that all of them keep each other pointing the same way. With 12 neighbours they sit closer and share them differently. Some neighbours push each other to point the same way and others the opposite way, so they can't agree, and the little shaking in a cold plate is enough to mix them all up. The tiny magnets cancel, and the magnet finds almost nothing to hold.
+
+Could we work this out exactly, from the atoms alone? Not for a real steel. Even big computers give only rough answers, and scientists are still working on it. What X-rays do show clearly is that the two steels are packed differently.
+
+Steel makers have names for the two. Steel with 8 neighbours is called ferritic and steel with 12 is called austenitic. And does 12 always mean that a magnet doesn't pull? No, nickel has 12 neighbours too, and it's magnetic. It depends on the atoms and on their packing together.
+- e.g. If a steel vessel has been pressed or bent hard, part of it can change to the packing of the nail. That's why a magnet sometimes clings a little near the rim.
+- e.g. Some kitchen vessels are made of the same kind of steel as the coin. A magnet holds them well, and they work on an induction stove.
 ### No clue you can see tells you whether a metal is magnetic · *defined*
-**Definition:** Colour, shine and the name 'steel' do not tell you whether a magnet will attract a metal thing. Only a test with a magnet does.
+**Definition:** Colour, shine and the word steel don't tell you whether a magnet will pull a thing. You have to test it.
 
-Many people use a quick rule, such as 'silver-coloured metals are magnetic'. A rule like this can be tested. Look for one thing that breaks it. Aluminium foil is silver-coloured, and a magnet does not attract it. That one thing is enough to show the rule is wrong. 'Shiny metals are magnetic' is broken by a brass lamp. 'Dull metals are not magnetic' is broken by a black iron tawa. 'Everything called steel is magnetic' is broken by a steel plate. A rule that fits ten things can still be wrong. One thing that breaks it settles the matter. Fitting more things only makes a rule more likely to be right.
-- e.g. In Can You Tell by Looking?, a one-rupee coin and a steel plate looked alike and gave different answers.
-- e.g. A black tawa and a shiny safety pin look different and both are attracted.
-- e.g. The cap of a glass soda bottle looks painted, but it is thin steel, and a magnet lifts it.
-- **Thales, as told by Aristotle:** Said that the lodestone has a soul because it moves iron. He judged by what he saw, and looked for a cause in life.
-- **William Gilbert:** In 1600 he tested many materials with lodestones, wrote down the results and argued that you must test to find out. His book De Magnete began the study of magnetism.
+Wouldn't it be handy if you could just look at a metal and know whether a magnet will pull it? People do have such rules. One says that silver-coloured metals are magnetic. Let's see if it's true.
+
+We need only one thing that doesn't obey the rule. Aluminium foil is as silver as can be, and a magnet doesn't pull it. So the rule is wrong, and it doesn't help that ten other silver things did stick.
+
+What about "shiny metals are magnetic"? A polished brass lamp is shiny and isn't pulled, and a black iron tawa isn't shiny at all and is. "Everything called steel is magnetic" sounds better, because steel has iron in it. But then you hold the magnet to a steel plate, and you already know what happens.
+
+A rule that fits ten things can still fail at the eleventh. That's why we go on testing, and why we look most of all for the thing that might break our rule.
+- e.g. A black tawa and a shiny safety pin look quite different, and both are pulled.
+- e.g. The cap of a glass soda bottle looks like painted tin foil, but it's thin steel, and a magnet lifts it.
+- **Thales, as Aristotle tells it:** Said about 2,600 years ago that the lodestone, a stone that is a natural magnet, has a soul because it can move iron. To him, whatever makes things move must be alive in some way.
+- **William Gilbert:** Tried out many materials with lodestones and wrote a whole book about it in 1600. He didn't want to believe anything about magnets that he hadn't tested.
 ### A fair test of metals · *defined*
-**Definition:** A fair test of metals uses the same magnet, held the same way, on one thing at a time, with a prediction first and every result written down.
+**Definition:** In a fair test of metals you change only the thing you test. The magnet and the way you use it stay the same, you write a prediction first, and you write down every result.
 
-The thing you change is the metal thing being tested. The thing you watch is whether the magnet lifts or holds it. Everything else stays the same: the magnet, the face of the magnet you use, and how you bring it near. Write your prediction before each test, so that you cannot change it afterwards. Write 'yes', 'no' or 'weak' for every thing, even the dull ones. A strong magnet gives more 'weak' answers than a weak magnet, so say which magnet you used. Test more than one spot on a big thing, because a handle, a rivet or a base may be a different metal.
-- e.g. In the Coin Year Test, every coin lay flat on the table and met the same face of the same magnet.
-- e.g. A pressure cooker can be aluminium with a steel plate in its base, so its side and its base answer differently.
-- e.g. A result of 'weak' on a steel tumbler is still a result. Write it down.
-- **Ibn al-Haytham:** In the 1000s he wrote that a careful scientist tests ideas under controlled conditions, and repeats them, before believing them.
-- **Francis Bacon:** In the early 1600s he argued for experiments that change one thing at a time, written down and shared. Both ideas shaped how scientists work now.
+Say you test a coin with your big speaker magnet and a spoon with a thin fridge magnet. The coin sticks and the spoon doesn't. Is it because of the metal or because of the magnet? You can't know, because you changed two things.
+
+So in a fair test you change only one thing, and here that's the thing you test. Everything else stays as it was: the same magnet, the same side of it, and you bring it close in the same way each time.
+
+Before you test, write down what you think will happen. That's your prediction. Why write it? Because once we've seen the answer, we easily believe that we knew it all along, and a sentence on paper can't change.
+
+Then write down every result, also the boring ones. If the magnet holds only faintly, write "weak". With a big thing like a pressure cooker, test more than one place, because the side can be aluminium while the bottom has a steel plate in it. At the end you say in one sentence what your results show. That's your conclusion.
+- e.g. If you write "weak" for a steel tumbler, that is a result too, and maybe the most interesting one.
+- **Ibn al-Haytham, about 1,000 years ago:** Wrote in Egypt that nobody should believe a thing only because a famous person said it. He checked ideas about light with careful tests that others could repeat.
+- **A scientist today:** Would also ask somebody else to repeat the test without telling them the results, because we all see a little of what we hope to see.
 ### What a magnet test can and cannot tell you · *defined*
-**Definition:** A 'yes' shows that something magnetic is within reach of the magnet. A 'no' shows that nothing magnetic enough is within reach. Neither tells you the whole recipe.
+**Definition:** A yes means that something magnetic is close to the magnet. A no means that the magnet found nothing it could pull. Neither tells you everything that is in the thing.
 
-A magnet test answers one small question about one spot. It can be fooled in two ways. A thing can say yes because magnetic metal is hidden inside it, like a steel coin wrapped in foil, or steel under a thin coat of brass. A thing can say no because its magnetic part is too far inside, or because its alloy is one the magnet does not attract. So a yes on a 'gold' chain shows it has steel in it. A no does not show the chain is gold, because brass says no too. A magnet test is quick and useful. It is strongest when it is used with other tests, such as colour, mass and the stamp on the metal.
-- e.g. In Fool the Magnet Test, a ball of foil with a coin inside clung to the magnet.
-- e.g. A magnet sticks to a 'brass' sheet that is really steel with a thin brass coat.
-- e.g. A magnet does not stick to a steel plate, and the plate is still mostly iron.
-- **Karl Popper:** Wrote that a test can show that an idea fails, but never prove it forever. A 'no' from a magnet only says 'not found here'.
-- **Physicists with sensitive instruments:** Use devices called SQUID magnetometers, which sense magnetism millions of times weaker than a hand magnet can. Many things that a magnet ignores still have a faint magnetism.
-### Choosing an alloy for the job: bone pins and scanners · *defined*
-**Definition:** Engineers choose an alloy partly by how it answers a magnet. Some jobs need a magnetic alloy, and some need one that a magnet does not attract.
+A magnet says yes to a ball of aluminium foil. But aluminium isn't magnetic! Should we throw away everything we've learnt? No, somebody has hidden a steel coin in the middle of the ball.
 
-A hospital MRI scanner takes pictures of the inside of a body with a very strong magnet. A common hospital scanner has a field about 30,000 times as strong as the Earth's magnetic field, and some are stronger. A loose iron thing near it would fly towards it. So the pins and plates that surgeons put in a broken bone are made of titanium alloy, or of a stainless steel that a magnet does not attract. A compass case is made of brass, so that it does not disturb the needle. Other jobs need the opposite. The base of a pan for an induction stove must be a magnetic steel. The core of a motor is a soft magnetic steel with a little silicon in it.
-- e.g. Before an MRI scan, people are asked to take off keys, hairpins and belts.
-- e.g. A ship built to find sea mines has a hull that magnets do not attract.
-- e.g. A fridge door seal holds because the fridge door is a magnetic steel.
-- e.g. In a scrap yard, a big magnet on a crane lifts the iron pipes out of a heap and leaves the copper wire and aluminium cans behind.
-- **Engineers:** Pick magnetic alloys for motors and non-magnetic ones for tools used near an MRI scanner, whose magnet is strong enough to pull steel into it.
-- **Magnet-sensing animals:** Some bacteria, bees and birds have tiny crystals of magnetite in their bodies, an iron mineral, and use them to sense the Earth's magnetism. Living things choose magnetic materials too.
-### The same carbon atoms give two answers to a magnet · *defined*
-**Definition:** Graphite and diamond are both made only of carbon atoms. A strong magnet pushes graphite away far more than it pushes diamond.
+So a yes tells you that something magnetic is close enough to the magnet. It doesn't tell you what it is or where it sits.
 
-A very strong magnet pushes weakly on materials we call non-magnetic. The push on graphite, the grey material in pencil lead, is one of the largest. In graphite the carbon atoms lie in flat sheets, and electrons can move around rings of atoms in each sheet. In diamond the same atoms are joined in a different pattern, and the push is much smaller. In the 1930s Kathleen Lonsdale and K. S. Krishnan measured how crystals answer a magnet in different directions. Their numbers showed that the pattern of the atoms sets the answer. The same thing is true of the two steels. Coin steel and kitchen steel hold the same iron atoms, and only the pattern is different.
-- e.g. A thin pencil lead can be pushed aside by a very strong magnet.
-- e.g. Lonsdale and Krishnan published their measurements together in 1936.
-- e.g. Coin steel and kitchen steel show the same idea with iron. The atoms are the same, and the pattern decides how a magnet answers.
-- **Everyday view:** Magnets only pull. Anything that is not pulled is simply not magnetic.
-- **Michael Berry and Andre Geim:** In 1997 they made a living frog float in the air with a very strong magnet. Water in the frog is slightly pushed away by magnets, so a strong enough field can balance its weight.
-### Iron and nickel from space, and a magnet nobody could make · *idea*
-Iron meteorites are pieces of metal that fall from space. They are an alloy of iron and nickel, from the middle of small worlds that broke apart long ago. A magnet attracts them. In some meteorites that cooled over millions of years, the iron and nickel atoms sorted themselves into neat layers, one layer of each. This layered alloy is called tetrataenite. It is a strong permanent magnet, though it holds only iron and nickel. For a long time nobody could make it, because the atoms sort themselves far too slowly. In 2022 a team in Cambridge reported that adding phosphorus lets the layers form in seconds. Other scientists are still checking how well this works. If it does, strong magnets could be made from two common metals.
-- e.g. The Earth's core is also an iron and nickel alloy, but it is too hot to be a permanent magnet.
-- e.g. Today's strongest magnets need neodymium, which is costly to mine and clean.
-- e.g. The same two metals, mixed without layers, make a much weaker magnet.
+And what does a no tell you? Only that the magnet found nothing it could pull. The thing may have no iron in it. Or it has iron, but packed like in a steel plate. Or there's a piece of steel deep inside, too far from the magnet, because a magnet gets weak very quickly when you move away.
+
+Now think of a gold-coloured chain. If the magnet pulls the chain itself, there's steel in it, and it can't be all gold. If the magnet doesn't pull it, can you be sure it's gold? No, because brass isn't pulled either. To know more you need other tests too, like weighing it, or looking for the stamp.
+- e.g. Some "brass" door handles are steel with a thin coat of brass. A magnet sticks to them.
+- e.g. A magnet doesn't stick to a steel plate, and the plate is still mostly iron.
+- **Karl Popper, a philosopher:** Said that a test can show that an idea is wrong, but no number of tests can prove it right for ever.
+- **Scientists with very fine instruments:** Can measure magnetism that is millions of times too weak for the magnet in your hand. So they would write a small number where we write no.
+### Choosing an alloy for the job: broken bones and scanners · *defined*
+**Definition:** For some jobs we need an alloy that a magnet pulls, and for others one that it doesn't pull.
+
+A hospital has a machine that can take pictures of the inside of your body without any cut. It's called an MRI scanner, and it's a very strong magnet in the shape of a tube. You lie inside it. An ordinary one has a field about 30,000 times as strong as the Earth's field, the one that turns a compass needle.
+
+Now imagine somebody walks in with a bunch of steel keys. The keys would fly into the machine like stones from a sling. That's why everybody has to take off keys, hairpins and belts first.
+
+But what about a person with a metal plate in their leg, because the bone was broken? That plate must be made of something the magnet doesn't pull. So doctors use titanium alloys, or a stainless steel that's packed like your kitchen plate. And still they ask every patient about metal in the body, to be safe.
+
+For other jobs it's just the opposite. The bottom of a pan for an induction stove has to be a magnetic steel, or the stove won't heat it. And a compass has a case of brass or plastic, because a steel case would pull the needle.
+- e.g. Ships that look for sea mines are built from materials a magnet doesn't pull, because some mines go off when a steel ship comes near.
+- e.g. A fridge door is a magnetic steel, and a magnetic strip in the rubber seal keeps it shut.
+- **Engineers:** Choose an alloy for a motor because the magnet should pull it, and another one for hospital tools because it shouldn't.
+- **Living beings:** Some bacteria build tiny crystals of magnetite, a magnetic mineral, inside themselves and find their way with them. Whether bees and birds use such crystals too is still being studied.
+### The same carbon atoms, and two answers to a magnet · *defined*
+**Definition:** Graphite and diamond are both pure carbon. A strong magnet pushes graphite away much more than diamond, because the atoms are joined in another pattern.
+
+The grey stuff in your pencil is graphite, and graphite is nothing but carbon atoms. A diamond is nothing but carbon atoms too. Would a magnet treat them the same?
+
+A magnet pulls neither of them. But a very strong one pushes them away a little, as it does with most materials that we call non-magnetic, and it pushes graphite much more than diamond.
+
+In graphite the carbon atoms lie in flat sheets, and some electrons can run around quite freely in a sheet. When a magnet comes near, they start to circle in a way that pushes back. In a diamond every atom is tied to four others in all directions, and its electrons can't run around like that. So it's the same atoms, and the pattern makes the difference.
+
+Kathleen Lonsdale and K. S. Krishnan measured this kind of thing in the 1930s, she in London and he in Kolkata. They turned crystals in front of a magnet and found that the push depends on the direction, and from that they could tell how the atoms lie. In 1936 they published their work together.
+- e.g. With a strong magnet and a thin pencil lead that is balanced so it can turn easily, you can see the lead move away a little.
+- **Everyday view:** Magnets only pull. What isn't pulled simply has nothing to do with magnets.
+- **Michael Berry and Andre Geim, 1997:** Let a living frog float in the air above a very strong magnet. The water in the frog is pushed away a little, and with such a strong magnet that was enough to hold the frog up.
+### Iron and nickel from space · *idea*
+Now and then a piece of metal falls from the sky. Long ago, small worlds that went around the Sun bumped into each other and broke, and pieces from their middle are still flying around. When one lands here we call it an iron meteorite. It's an alloy of iron and nickel, and a magnet pulls it.
+
+Some of these pieces cooled incredibly slowly, only a few degrees in a thousand years or even slower. So the atoms had time to sort themselves, and in tiny places inside they made one layer of iron, one layer of nickel, one layer of iron and so on. This alloy is called tetrataenite, and it makes a strong magnet that lasts.
+
+Why does anybody care? Because the strongest magnets we have, the ones in earphones and motors, need a metal called neodymium, and it's hard and dirty work to get it out of the rock. Iron and nickel are easy to find. But nobody could wait millions of years for the layers to form.
+
+In 2022 a team in Cambridge in England said that with a little phosphorus in the mixture the layers form in seconds while it cools. Is it really as good as that? Other scientists are still checking, so we don't know yet.
+- e.g. The middle of the Earth is also mostly iron and nickel, but far too hot for the atoms to stay lined up.
 
 ## Mostly agreed
-- A magnet strongly attracts iron, nickel and cobalt, and many alloys that hold them. It does not attract most other metals. *How we know:* Anyone can repeat the test at home, and laboratories measure the same thing with exact instruments.
-- A magnetic material has no magnetic field of its own. Two pieces of plain steel do not attract each other. *How we know:* Two nails lie side by side without moving. Each one is attracted when a magnet is brought near.
-- The metals in an alloy do not tell you whether the alloy is magnetic. *How we know:* Robert Hadfield's manganese steel of 1882 is mostly iron and hardly magnetic. Friedrich Heusler's alloy of 1903 has no magnetic metal in it and is strongly magnetic.
-- Strong magnetism comes from the tiny magnets of many atoms lining up with each other. *How we know:* Iron stops being attracted above 770 degrees Celsius and is attracted again when it cools, as Pierre Curie measured in 1895. The atoms are the same throughout.
-- The way atoms are packed in a metal changes how the metal answers a magnet. *How we know:* X-ray pictures show different packings in magnetic and non-magnetic stainless steels. Heusler's alloy is magnetic only when its atoms are in an ordered pattern.
-- Indian coins of the same value have been made of different alloys in different years. *How we know:* The mints publish the metal of each coin. A magnet attracts a new two-rupee coin and not an old eleven-sided one.
+- A magnet strongly pulls iron, nickel, cobalt and many alloys with these in them. Most other metals it doesn't pull. *How we know:* You can test it at home with a nail, foil and a copper wire, and laboratories find the same with instruments that are much finer.
+- A plain piece of steel has no magnetic field that you can notice. Two nails don't pull each other. *How we know:* Lay two new nails side by side and nothing moves. Bring a magnet and both are pulled.
+- You can't tell from the list of metals whether an alloy will be magnetic. *How we know:* The manganese steel that Robert Hadfield made in 1882 is mostly iron and a magnet hardly pulls it. Friedrich Heusler's alloy has no iron, nickel or cobalt, and a magnet pulls it strongly.
+- Strong magnetism comes from many atoms whose tiny magnets line up. *How we know:* Iron hotter than 770 degrees Celsius isn't pulled, and when it cools it's pulled again, although its atoms are the same all the time.
+- How the atoms are packed changes what a magnet does to a metal. *How we know:* X-rays show one packing in the stainless steel that a magnet pulls and another one in the stainless steel that it doesn't.
+- Coins of the same value have been made of different alloys in different years. *How we know:* The mints publish which metals they use. An eleven-sided two-rupee coin is copper and nickel, and a new one is steel.
 
 ## How we found out
-**Friedrich Heusler in Germany, and A. J. Bradley and J. W. Rodgers in Britain, Heusler reported his alloy in 1903. Bradley and Rodgers studied its atoms with X-rays in 1934..** By 1900 many scientists treated it as a rule: a magnetic alloy must hold iron, nickel or cobalt. Then a German mining engineer and chemist, Friedrich Heusler, melted copper, manganese and aluminium together. None of the three is attracted by a magnet. Yet the new alloy was attracted strongly. He reported this in 1903. A magnetic alloy with no iron, nickel or cobalt broke the rule that people trusted. Later work showed that the alloy was magnetic only when its atoms sat in a neat, ordered pattern. In 1934 two British scientists, Bradley and Rodgers, used X-rays to show this pattern. Today scientists have made many 'Heusler alloys'. The old rule was true for every alloy tested before 1903, and it was still wrong.  
-*What people believed before:* That a magnetic alloy must hold iron, nickel or cobalt. Heusler's alloy showed that three non-magnetic metals, mixed in the right pattern, can make a magnetic alloy.
+**Friedrich Heusler in Germany, and A. J. Bradley and J. W. Rodgers in England, Heusler told others about his alloy in 1903. Bradley and Rodgers looked at it with X-rays in 1934..** Around 1900, scientists knew many magnetic alloys, and every one of them had iron, nickel or cobalt in it. So they took it as a rule that it has to be so.
+
+In Germany a chemist called Friedrich Heusler was melting metals together for other reasons. One of his alloys was copper, manganese and aluminium. A magnet pulls none of these three, but when it came near his alloy, the alloy stuck to it! In 1903 he told other scientists about it.
+
+How was that possible? It took about thirty years to find out. In 1934 A. J. Bradley and J. W. Rodgers in England looked at the alloy with X-rays and saw how the atoms sit. Each manganese atom has its own fixed place, with the right distance to the next one, and then their tiny magnets line up. When the same atoms are mixed up, the alloy isn't magnetic any more.
+
+So the old rule had been true for every alloy that people had tried, and it was wrong all the same. Today there are hundreds of Heusler alloys.  
+*What people believed before:* People thought that a magnetic alloy must have iron, nickel or cobalt in it. Heusler's alloy showed that three metals which aren't magnetic alone can make one, if their atoms sit in the right pattern.
 
 ## Challenging perspectives
-- **If a metal thing has iron in it, a magnet will attract it.** (Many people, and some school books; *rejected*)  
-  For: It is true for nails, pins, tawas and most things made of plain steel.  
-  Against: A steel plate is about seven tenths iron and is not attracted. Railway crossing steel is mostly iron and is hardly attracted. What matters is how the iron atoms are packed.
-- **Steel vessels that a magnet sticks to are poor quality.** (Some shopkeepers and shoppers in India; *rejected*)  
-  For: The best-known kitchen steel, called 304, is hardly attracted. So a strong pull shows that a vessel is some other steel.  
-  Against: A magnet tells you how the atoms are packed. It does not tell you how well a steel resists rust. Some cheaper steels are not attracted either. Some good steels, used for spoons and induction pans, are attracted.
-- **A magnet can tell a real coin from a fake one.** (Makers of ticket and vending machines; *debated*)  
-  For: Machines do check how a coin answers a magnet and how it carries electricity. A fake made of the wrong alloy usually fails.  
-  Against: A magnet alone gives only yes or no. A fake made of any steel would pass as a one-rupee coin. Machines also measure size, mass and other properties.
+- **If there's iron in a metal thing, a magnet will pull it.** (Many people, and some school books; *rejected*)  
+  For: It's true for nails, pins, tawas and most things made of plain steel.  
+  Against: A steel plate is about seven tenths iron and most plates aren't pulled, because the iron atoms are packed in another way.
+- **If a magnet sticks to a steel vessel, the vessel is poor quality.** (Some shopkeepers and shoppers in India; *rejected*)  
+  For: The best-known kitchen steel, called 304, hardly answers a magnet. So if a magnet holds on strongly, the vessel is made of some other steel.  
+  Against: The magnet shows how the atoms are packed and not how well the steel keeps off rust. Some cheap steels aren't pulled either, and some good ones are, like the steel in spoons and induction pans.
+- **A magnet can tell a real coin from a false one.** (Some people who handle a lot of coins; *debated*)  
+  For: Machines do check how a coin answers a magnet, and a false coin made of the wrong alloy is often caught that way.  
+  Against: A magnet says only yes or no. A false one-rupee coin made of any magnetic steel would pass, and a real old two-rupee coin would fail. So machines also measure the size and other things.
 - **A magnetic alloy must have iron, nickel or cobalt in it.** (Most scientists before 1903; *rejected*)  
-  For: Every magnetic alloy known then held at least one of the three.  
-  Against: Heusler's alloy of copper, manganese and aluminium is strongly magnetic. Later alloys without the three metals have been made too.
-- **Everything a metal does can be worked out from its atoms alone.** (Many physicists; *debated*)  
-  For: The laws that atoms and electrons follow are well known. Nothing in an alloy breaks those laws.  
-  Against: In 1972 the physicist Philip Anderson wrote that large groups of atoms behave in ways that cannot in practice be worked out from one atom. Even today, nobody can calculate exactly the temperature at which iron stops being magnetic.
-- **A magnet that does not stick proves that a chain is real gold.** (Some buyers of jewellery; *rejected*)  
-  For: Gold is not attracted, so a chain that sticks to a magnet has steel in it and is not solid gold.  
-  Against: Brass, copper and many other cheap alloys are not attracted either. The clasp of a real gold chain can stick, because it has a steel spring. A 'no' rules out steel and nothing more.
+  For: Every magnetic alloy that they knew had at least one of the three.  
+  Against: Heusler's alloy of copper, manganese and aluminium has none of them and is strongly magnetic. Others have been made since.
+- **If you know everything about one atom, you can work out everything about the metal.** (Many physicists; *debated*)  
+  For: We know the laws for atoms and electrons very well, and nothing in an alloy breaks them.  
+  Against: In 1972 the physicist Philip Anderson wrote that many atoms together do new things, and that you wouldn't guess them from one atom. Even now nobody can calculate exactly at which temperature iron stops being magnetic.
+- **If a magnet doesn't stick to a chain, it's real gold.** (Some people who buy jewellery; *rejected*)  
+  For: Gold isn't pulled, so a chain that the magnet pulls has steel in it and isn't pure gold.  
+  Against: Brass and copper aren't pulled either. And a real gold chain can stick at the clasp, because there may be a steel spring inside.
 
 ## Roots
-In this lesson you laid the same coins in two patterns. You found that a rule that works in one pattern can fail in the other. Here we ask what that says about the iron in a coin, and about you.
+You laid the same coins in two patterns, and a rule that worked in one of them couldn't work in the other. What does that say about the iron in a coin, and about you?
 
-**Deep truth.** In Same Coins, Two Patterns, one rule worked for coins in rows and failed for coins in a triangle. In the same way, the iron atoms in a coin and in a plate are alike, yet only the coin answers a magnet. Each atom is a tiny magnet, but a coin's answer comes from how the whole crowd of atoms sits together. So that answer belongs to the group, and you cannot find it by looking at one atom.  
-*Habit it breaks:* We think that a thing's properties are inside its smallest parts. So we say 'iron is magnetic', as if each atom carried it alone, and we expect a thing with iron to be attracted.  
-*Evidence:* A one-rupee coin and a steel plate hold the same kind of iron atoms, and a magnet attracts only the coin. Iron hotter than 770 degrees Celsius is not attracted, and it is attracted again when it cools. The atoms never change. Only the way they sit together changes.
+**Deep truth.** A single iron atom in a coin is no different from one in a steel plate. But a magnet pulls the coin and leaves the plate. So where is the magnetism? You won't find it by looking at one atom, because it comes from how a great many of them sit together and what they do to their neighbours. It belongs to all of them together and to no single one.  
+*Habit it breaks:* We like to think that whatever a thing does must already be there in its smallest piece. So we say "iron is magnetic", as if each atom carried it around with it, and then we're surprised by the plate.  
+*Evidence:* A magnet pulls a one-rupee coin and not most steel plates, though both are mostly iron. It doesn't pull iron that is hotter than 770 degrees, and when the iron has cooled, it does again. The atoms are the same all the time, and only the way they stand with their neighbours has changed.
 
-- *who am i:* You are a crowd of about thirty trillion cells. No single cell of you reads this page. What you do shows only in the whole crowd.
-- *what is life:* A living body does what none of its parts does alone, as a crowd of iron atoms does what no single atom does. Life is not one thing in one place. It is how many things sit and act together.
-- *what is this world:* Much of the world that we call by one name, such as magnetic or alive, belongs to a crowd. If you look only at the smallest piece, you can miss it.
+- *who am i:* You're about thirty lakh crore cells. Not one of them can read this page or laugh at a joke, and still you can. So are you in one of them, or in all of them together?
+- *what is life:* No single part of a living body is alive in the way that the whole body is. A cow, a neem tree and you are each a great many parts that keep each other going.
+- *what is this world:* Many things that we call by one name, like magnetic, or a forest, or a family, are really many together. If we look only at one piece, we miss it.
 
-A one-rupee coin and a steel plate hold iron atoms that are alike. In the coin the tiny magnets line up with their neighbours, and the magnet attracts it. In the plate the packing is different, and the magnet does not. Many teachers have said that the truth of a thing is found by looking at it as it is, and not by its name. A coin's name says one rupee. Only the test shows what the crowd inside does.
+In a coin and in a plate there are iron atoms that are just alike. In the coin the neighbours line up, and in the plate they don't, so a magnet treats the two differently. From outside you can't see that, and the word steel doesn't tell you either. Many teachers in India and elsewhere have asked people to look at the thing itself and not only at its name, and with a magnet in your hand you've done just that.
 
-- **Chandogya Upanishad 6.1.4, the teaching of Uddalaka to his son:** “यथा सोम्यैकेन मृत्पिण्डेन सर्वं मृन्मयं विज्ञातं स्यात् / वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम्” By knowing one lump of clay, you know all things made of clay. The differences are only names for the same clay. (The teaching sees one stuff under many names. A coin and a plate are both mostly iron. This lesson adds that the same stuff can answer differently when it sits in a different pattern. The Upanishad gives a way of seeing, which the science neither proves nor tests.)
-- **Tirukkural 355, by Thiruvalluvar:** “எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள் / மெய்ப்பொருள் காண்பது அறிவு.” Whatever the thing, and whatever its kind, wisdom is to see the real truth in it. (The couplet asks us to look at what a thing is, and not at its kind or its name. A magnet test does this for a coin. It ignores the stamped value and asks what the metal does.)
-- **Kalama Sutta, Anguttara Nikaya 3.65:** “Etha tumhe, kālāmā, mā anussavena, mā paramparāya, mā itikirāya, mā piṭakasampadānena, mā takkahetu, mā nayahetu, mā ākāraparivitakkena, mā diṭṭhinijjhānakkhantiyā, mā bhabbarūpatāya, mā samaṇo no garūti. / Yadā tumhe, kālāmā, attanāva jāneyyātha: / ime dhammā kusalā, ime dhammā anavajjā, ime dhammā viññuppasatthā, ime dhammā samattā samādinnā hitāya sukhāya saṁvattantī, atha tumhe, kālāmā, upasampajja vihareyyātha.” Do not believe a thing because it is written, or handed down, or said by a teacher. When you know for yourselves what is good, then follow it. (The Buddha invites a test, and not an inherited rule. Sravani changes her sign after one coin breaks it. A rule that nothing can break is a belief. A rule that is tested can grow.)
-- Science (settled): Each iron, nickel and cobalt atom is a tiny magnet. A magnet attracts a piece of metal strongly only when the tiny magnets of many neighbours line up.
-- Science (settled): Different packings of the same atoms, in coin steel and in kitchen steel, give different answers to a magnet. X-ray pictures show the two packings.
-- Science (open): Why one packing lines up and another does not needs quantum physics. Scientists still cannot calculate it exactly for a real steel.
-- Other view, Many physicists: Nothing in a crowd of atoms is beyond the laws that each atom follows. The crowd's answer can in principle be worked out from the atoms, with enough computing. Saying that a coin's answer belongs to the group only says that the sum is hard to do.
-- Practice, Find the crowd (3 min): Hold a coin in your hand. Look at it for a minute. Think about the billions of billions of atoms inside it. No single atom is the coin. Now put your other hand on your chest. Feel your heart beat. No single cell of yours beats it alone. Notice the crowd.
-- Ask: In Same Coins, Two Patterns, the coins did not change when the pattern changed. What did change, and where is it?
-- Ask: A one-rupee coin and a steel plate hold the same kind of iron atoms. Is the 'magnetic' in the atoms, or in how they sit together?
-- Ask: You are a crowd of cells. What can you do that no single cell of yours does?
+- **Chandogya Upanishad 6.1.4, the teaching of Uddalaka to his son:** “यथा सोम्यैकेन मृत्पिण्डेन सर्वं मृन्मयं विज्ञातं स्यात् / वाचारम्भणं विकारो नामधेयं मृत्तिकेत्येव सत्यम्” If you know one lump of clay, you know everything that's made of clay. Pot, plate and lamp are only names, and the clay is what is really there. (The teacher Uddalaka helps his son to see one stuff behind many names. Our coin and plate are like that, because both are mostly iron. And our test adds a question: if the stuff is the same, why do they act differently? It's the pattern. The Upanishad isn't talking about atoms, and science can't prove what it teaches. It's another way of looking.)
+- **Tirukkural 355, by Thiruvalluvar:** “எப்பொருள் எத்தன்மைத் தாயினும் அப்பொருள் / மெய்ப்பொருள் காண்பது அறிவு.” Whatever a thing is and whatever it looks like, wisdom is to see what is really true about it. (The value on a coin and its silver colour are what we see first. With a magnet you ask what the coin really is, and the answer can be a surprise, as it was for Sravani in the story.)
+- **Kalama Sutta, Anguttara Nikaya 3.65:** “Etha tumhe, kālāmā, mā anussavena, mā paramparāya, mā itikirāya, mā piṭakasampadānena, mā takkahetu, mā nayahetu, mā ākāraparivitakkena, mā diṭṭhinijjhānakkhantiyā, mā bhabbarūpatāya, mā samaṇo no garūti. / Yadā tumhe, kālāmā, attanāva jāneyyātha: / ime dhammā kusalā, ime dhammā anavajjā, ime dhammā viññuppasatthā, ime dhammā samattā samādinnā hitāya sukhāya saṁvattantī, atha tumhe, kālāmā, upasampajja vihareyyātha.” Don't believe something only because it has been passed down, or is written, or because a teacher says it. When you've seen for yourselves that it's good and does good, then live by it. (The Buddha was speaking about how to live and not about metals. But he asked people to look for themselves, and that's what you do when you test a rule like "shiny metals are magnetic" and drop it when it breaks.)
+- Science (settled): Each iron, nickel and cobalt atom is a tiny magnet. A magnet pulls a piece of metal strongly only when many of these tiny magnets line up.
+- Science (settled): The iron atoms in coin steel and in most kitchen plates are packed in two different patterns, and X-ray pictures show both.
+- Science (open): Nobody can calculate exactly for a real steel why neighbours line up in one packing and not in the other.
+- Other view, Many physicists: A crowd of atoms doesn't do anything that goes against the laws for each single atom. So in principle you could work out everything from the atoms, if you had a big enough computer. To say that magnetism belongs to all of them together only means that the sum is too hard for us.
+- Practice, Find the crowd (3 min): Hold a coin in your hand and look at it for a minute. There are more atoms in it than anyone could ever count, and not one of them is a coin. Now put your other hand on your chest and feel your heart. Crores of cells are pulling together for each beat, and no single one could do it. Stay with that for a moment.
+- Ask: In Same Coins, Two Patterns, the coins stayed the same. What changed? Can you point to it?
+- Ask: Is the magnetism in the iron atoms or in how they sit together?
+- Ask: What can you do that none of your cells can do alone?
 
 ## Deep and big questions
-- *deep:* A coin and a steel plate hold the same iron atoms. So where is the 'magnetic': in the atoms, or in the way they are packed? (hint: Think about what changed between the coin and the plate, and what stayed the same.)
-- *deep:* One thing that breaks a rule is enough to end it. How many things that fit a rule are enough to prove it? (hint: Before 1903, every magnetic alloy that anyone had tested held iron, nickel or cobalt.)
-- *big:* A coin from 1998 and a coin from 2015 are different metals and buy the same things. What makes a coin worth two rupees? (hint: Think about what would happen if a shopkeeper refused the older coin.)
-- *big:* Your body is a crowd of cells. What can you do that no single cell of yours does? (hint: A coin is attracted to a magnet strongly, and one iron atom hardly at all.)
-- *big:* People have long paid more for gold than for iron. Yet magnets, bridges and blood all need iron. Who decides which metal is precious? (hint: Compare what each metal can do with how rare each one is.)
-- *deep:* Scientists were sure in 1900 that a magnetic alloy needed iron, nickel or cobalt. How should we treat the things we are sure of today? (hint: Being sure and being right are two different things. What would change your mind?)
+- *deep:* The iron atoms in a coin and in a steel plate are the same. So where is the magnetism, in the atoms or in the way they sit together? (hint: Think about what is the same in the coin and the plate, and what isn't.)
+- *deep:* One thing that breaks a rule is enough to show it's wrong. How many things that fit would be enough to show it's right? (hint: Before 1903 every magnetic alloy that people had tested had iron, nickel or cobalt in it.)
+- *big:* A two-rupee coin from 1998 and one from 2015 are different metals, and both buy the same things. So what makes a coin worth two rupees? (hint: What would happen if all the shopkeepers said no to the older one?)
+- *big:* Your body is a crowd of cells. What can you do that none of your cells can do alone? (hint: A magnet pulls a coin strongly, but you'd never notice what it does to one iron atom.)
+- *big:* People pay much more for gold than for iron. But magnets, bridges and our blood need iron. Who decides which metal is precious? (hint: Compare what each metal can do with how much of it there is.)
+- *deep:* In 1900 scientists were sure that a magnetic alloy needs iron, nickel or cobalt. What about the things we're sure of today? (hint: You can be sure and still be wrong. What would change your mind?)
 
 ## Story: The Coin That Went the Wrong Way
-*A made-up story. The science is real. Indian two-rupee coins made in the 1990s have eleven sides and are cupronickel, which a magnet does not attract. Two-rupee coins made since about 2007 are a stainless steel that a magnet attracts. Visakhapatnam really has a large steel plant. Sravani, Lakshmamma, the judge, the school and the machine are imagined.*
+*This is a made-up story, but the science in it is true. Two-rupee coins from the 1990s have eleven sides and are copper with nickel, which a magnet doesn't pull. The ones made since about 2007 are a steel that it does pull. There is a big steel plant in Visakhapatnam. Sravani, Lakshmamma, the judge, the school and the machine are invented.*
 
-Every afternoon at half past one, Lakshmamma counted coins. She ran the canteen at the school in Visakhapatnam, and children paid for their idlis and lemon rice in coins. By the end of lunch the steel bowl beside her stove was full.
+Every afternoon at half past one, Lakshmamma counted coins.
 
-Sravani, who was ten, often stayed to help. She liked the sound the coins made. She did not like how long it took. There were ones in one heap, twos in another, and then fives and tens. Lakshmamma's fingers were quick, but the heap was always big.
+She ran the canteen at a school in Visakhapatnam, and the children paid for their idlis and lemon rice in coins, so by the end of lunch the steel bowl beside her stove was full.
 
-Three weeks before Science Day, Sravani found a round black magnet in her uncle's box of broken things. It had come out of an old speaker. She took it to the canteen and dipped it into the bowl, just to see.
+Sravani was ten and often stayed to help. She liked the sound the coins made, but it took so long!
 
-It came up bristling with coins. She looked at them. Every one was a one or a two. She dipped again. Ones and twos. Not a single golden five clung to it, and not a single ten.
+Ones went in one heap and twos in another, and then came the fives and the tens.
+
+Lakshmamma's fingers were quick, and still the bowl never seemed to get empty.
+
+Three weeks before Science Day, Sravani found a round black magnet in her uncle's box of broken things. It had come out of an old speaker.
+
+She took it to the canteen and dipped it into the bowl, just to see what would happen.
+
+It came up covered with coins. She looked at them one by one, and every single one was a one or a two. She dipped it in again and got more ones and twos, but not one golden five and not one ten.
 
 'It likes the small money,' said Lakshmamma, and laughed.
 
-That night Sravani drew a machine. It took her nine days and two shoe boxes to build it. A coin went in at the top and slid flat down a cardboard slope. Halfway down, under the cardboard, sat the speaker magnet. A one or a two stopped dead above the magnet, as if a hand had caught it. A five or a ten slid past and dropped into a cup at the bottom. A cardboard flap swept the caught coins sideways into a second cup.
+That night Sravani drew a machine, and then she needed nine days and two shoe boxes to build it. You dropped a coin in at the top and it slid down a cardboard slope. Halfway down, under the cardboard, sat the speaker magnet. A one or a two stopped right above it as if a hand had caught it, and a five or a ten slid past and fell into a cup at the bottom. Then you pushed a cardboard flap, and the coins that had stopped went sideways into a second cup.
 
-She tested it with the whole canteen bowl, four hundred and twelve coins. It did not make one mistake. She painted a sign for the front: COIN SORTER. ONES AND TWOS TO THE LEFT. FIVES AND TENS TO THE RIGHT.
+She tested it with everything in the canteen bowl, four hundred and twelve coins, and it didn't make one mistake. So she painted a sign for the front: COIN SORTER. ONES AND TWOS TO THE LEFT. FIVES AND TENS TO THE RIGHT.
 
-On Science Day the school hall was full of tables. There was a volcano, a water filter and three solar cookers. The judge was a tall man with a steel plant badge on his shirt. He stopped at each table and asked one question.
+On Science Day the school hall was full of tables, with a volcano, a water filter and three solar cookers. The judge was a tall man with a badge from the steel plant on his shirt, and he stopped at each table and asked one question.
 
-At Sravani's table he asked nothing. He read her sign, took a coin from his own pocket and dropped it in at the top.
+At Sravani's table he didn't ask anything. He read her sign, took a coin out of his own pocket and dropped it in at the top.
 
-It was a two-rupee coin. Sravani saw the big 2 on it as it went by. It slid down the slope, passed over the magnet without slowing at all, and fell into the cup for fives and tens.
+It was a two-rupee coin. Sravani saw the big 2 on it as it went by. It slid down the slope and over the magnet, without even slowing down, and fell into the cup for fives and tens.
 
-Somebody behind the judge laughed. 'Your machine cannot count,' said a boy from Class 7.
+Somebody behind the judge laughed. 'Your machine can't count,' said a boy from Class 7.
 
-Sravani's face went hot. Four hundred and twelve coins, and it had to go wrong now. She wanted to say that the slope was bumped, or that the coin was thrown too hard. But she had watched it. The coin had gone past the magnet as if the magnet were not there.
+Sravani's face went hot. Four hundred and twelve coins, and it had to go wrong now! She wanted to say that somebody had bumped the table, or that he had thrown the coin too hard. But she had watched it, and she knew that wasn't true. The coin had gone past the magnet as if there were no magnet.
 
-She picked the coin out of the cup and held it. It was a little heavier than the twos she knew. She turned it. It had corners. She counted them with her thumbnail: eleven sides. Under the lions was a year, 1998.
+She took it out of the cup. It was a little heavier than the twos she knew, and when she turned it in her fingers she felt corners. She counted them with her thumbnail and got to eleven. Then she found the year, 1998.
 
-She took a canteen two from the other cup. It was round, and its year was 2014. She held the speaker magnet near it and the coin jumped on with a click. She held the magnet near the judge's coin. Nothing. She pressed them together and let go, and the old coin fell on the table and spun.
+She took a canteen two from the other cup. That one was round, and its year was 2014. She held the speaker magnet near it and the coin jumped on with a click. Then she held the magnet to the judge's coin, pressed the two together and let go, and the old coin just dropped on the table and spun.
 
-'The machine did not make a mistake,' she said slowly. She was working it out as she spoke. 'It cannot read the number. It never could. It asks each coin one question. Are you made of the metal a magnet attracts? This coin said no.'
+'The machine didn't make a mistake,' she said slowly, because she was still working it out. 'It can't read the number, and it never could. It only finds out if a coin is made of a metal that the magnet pulls. And this one isn't.'
 
-'It is a two-rupee coin,' said the boy.
+'But it's a two-rupee coin,' said the boy.
 
-'It is worth two rupees,' said Sravani. 'It is not made of the same metal. Somebody changed the metal and kept the number.'
+'It's worth two rupees,' said Sravani. 'It isn't made of the same metal. Somebody changed the metal and kept the number.'
 
-Lakshmamma had come over from the canteen with flour on her hands. 'Those old ones with the corners,' she said. 'I have not seen one in years. They always felt heavier in the palm. I thought the new ones were only thinner.'
+Lakshmamma had come over from the canteen with flour on her hands. 'Those old ones with the corners,' she said. 'I haven't seen one in years. They always felt heavier in my hand, but I thought the new ones were just thinner.'
 
-'Does anybody have more old coins?' Sravani asked the crowd.
+'Does anybody have more old coins?' Sravani asked the people around the table.
 
-The watchman's mother, who sold guavas at the gate, untied a knot in the end of her sari. She had kept three coins there since her daughter's wedding. One was a thick five-rupee coin, silver-coloured and heavy. Two were twos with corners. Sravani sent all three down the slope. All three slid past the magnet and fell to the right.
+The watchman's mother, who sold guavas at the gate, untied a knot in the end of her sari. She had kept three coins in there since her daughter's wedding. One was a thick, heavy five-rupee coin, silver-coloured, and the other two were twos with corners. Sravani sent them down the slope, and all three slid past the magnet and fell to the right.
 
-The judge was smiling now. 'So what does your machine sort?' he asked. It was his one question.
+The judge was smiling now. 'So what does your machine sort?' he asked. That was his one question.
 
-Sravani looked at her sign. Then she turned it over and borrowed a marker. She wrote on the back in large letters: STEEL COINS TO THE LEFT. ALL OTHER COINS TO THE RIGHT. CHECK THE OLD ONES BY HAND.
+Sravani looked at her sign. Then she turned it over, borrowed a marker and wrote on the back in big letters: STEEL COINS TO THE LEFT. ALL OTHER COINS TO THE RIGHT. CHECK THE OLD ONES BY HAND.
 
-'That is a more honest sign,' said the judge. 'In my work we test every batch of steel, even when the label says what it is. The label is what somebody wrote. The test is what the metal does.'
+'That's a more honest sign,' said the judge. 'At the plant we test every batch of steel, even when there's a label on it that says what it is. Somebody wrote that label, and somebody can be wrong.'
 
-The next afternoon the machine stood beside the stove in the canteen. Lakshmamma poured in the bowl, a handful at a time, and the coins clicked left and right. Once in a while a coin with corners slid to the wrong side. Each time, she held it up to the light, read its year aloud and dropped it in a jar on the shelf.
+The next afternoon the machine stood beside the stove in the canteen. Lakshmamma poured in the coins, a handful at a time, and they clicked left and right. Once in a while a coin with corners slid to the wrong side. Each time she held it up to the light, read out the year and dropped it into a jar on the shelf.
 
-By the end of the term there were seven coins in the jar. Sravani asked if she could keep them. She did not spend them. She taped them in a row in her science notebook, oldest first, and under each one she wrote its year and one more word: NO.
+By the end of the term there were seven coins in the jar, and Sravani asked if she could keep them. She didn't spend them. She taped them in a row in her science notebook, the oldest first, and under each one she wrote the year and the word NO.
 
-**For the parent:** For the parent: a magnet does not read the number on a coin. It responds only to the metal. Indian one-rupee and two-rupee coins made today are a stainless steel that a magnet attracts. Five-rupee and ten-rupee coins are copper alloys that a magnet does not attract. Older two-rupee coins with eleven sides are cupronickel, a copper and nickel alloy, so the magnet does not attract them, though they are worth the same. The machine sorted by material all along. The value stamped on a coin and the metal it is made of are two separate facts, and only a test finds the second.
+**For the parent:** For the parent: a magnet can't read the number on a coin. It answers only to the metal. The one-rupee and two-rupee coins made today are a stainless steel that a magnet pulls, and the fives and tens are mostly copper, which it doesn't pull. The old two-rupee coins with eleven sides are copper with nickel, so the magnet leaves them, though they're worth just as much. Sravani's machine had sorted by metal from the first day, and it took one odd coin for her to see it. What is stamped on a coin and what it's made of are two different facts, and you find the second one only with a test.
 
-- Ask: The machine sorted 412 coins without a mistake. Why did it send the judge's coin the other way?
-- Ask: What question does the magnet ask each coin?
-- Ask: Why did Sravani change her sign?
-- Ask: The old coin and the new coin are both worth two rupees. What is different about them?
-- Ask: The judge tests steel even when the label says what it is. Why?
+- Ask: The machine had sorted 412 coins without a mistake. Why did the judge's coin go the other way?
+- Ask: What does the magnet find out about each coin?
+- Ask: Why did Sravani write a new sign? What was wrong with the old one?
+- Ask: The old coin and the new one are both worth two rupees. What is different?
+- Ask: At the steel plant they test the steel even when there's a label on it. Why?
 
 ## Games
 ### g1 · Alloy Bets (20 min)
-- **rules:** Each player takes 10 dry beans and copies the two bet mats on paper. Put 40 more beans in a bowl as the bank.; One player reads the top card aloud: the alloy, its use and its recipe.; Every player hides a hand over their mats and puts 1 or 2 beans on YES or on NO.; Turn the card over. If the answer is 'hardly at all' or 'only faintly', NO is right.; A right bet wins the same number of beans from the bank. A wrong bet goes to the bank.; A player with no beans takes 2 from the bank and plays on.; After 20 cards, the player with the most beans wins.; Playing alone: start with 10 beans. Try to finish with more than 20, then play again.
-- **Printable cards: 20 alloy cards to cut out (the answer is on the back):** Nail steel. Used for nails, pins and paper clips. Recipe: iron with a little carbon. Will a magnet attract it? (back: Yes. It is nearly all iron, packed as in plain iron.); Cast iron. Used for a tawa or a kadai. Recipe: iron with 2 to 4 parts carbon in 100. Will a magnet attract it? (back: Yes. The carbon makes it hard and brittle, and the iron atoms still line up.); Coin steel. Used for one-rupee and two-rupee coins. Recipe: iron with about one sixth chromium. Will a magnet attract it? (back: Yes. The chromium stops rust and leaves the packing of plain iron.); Kitchen stainless steel. Used for plates, tumblers and tiffin boxes. Recipe: iron, chromium and nickel or manganese. Will a magnet attract it? (back: No, or only faintly. The extra metals change the packing of the iron atoms.); Brass. Used for lamps, bells and keys. Recipe: copper and zinc. Will a magnet attract it? (back: No. Neither copper nor zinc is magnetic, and nor is their alloy.); Bronze. Used for temple bells and statues. Recipe: copper and tin. Will a magnet attract it? (back: No. Neither metal is magnetic, and nor is their alloy.); Cupronickel. Used for the centre of a ten-rupee coin. Recipe: three parts copper and one part nickel. Will a magnet attract it? (back: No. The nickel atoms sit among copper atoms and do not line up.); Nickel-brass. Used for the golden five-rupee coin. Recipe: copper, zinc and a little nickel. Will a magnet attract it? (back: No. It holds far too little nickel, spread among the other atoms.); Aluminium-bronze. Used for the golden ring of a ten-rupee coin. Recipe: copper with a little aluminium. Will a magnet attract it? (back: No. Neither metal is magnetic, and nor is their alloy.); 22-carat gold. Used for bangles and chains. Recipe: 91.6 parts gold in 100, with copper and silver. Will a magnet attract it? (back: No. None of the three is magnetic. A clasp may stick, because of a steel spring.); German silver. Used for trays, zips and some musical instruments. Recipe: copper, zinc and nickel, with no silver at all. Will a magnet attract it? (back: No. The nickel is spread among copper and zinc atoms.); Solder. Used to join wires in a radio or a phone. Recipe: mostly tin, with a little copper or lead. Will a magnet attract it? (back: No. None of these metals is magnetic.); Duralumin. Used for the bodies of aeroplanes. Recipe: aluminium with a little copper. Will a magnet attract it? (back: No. Neither metal is magnetic. It is chosen because it is light and strong.); Alnico. Used in old loudspeakers and guitar pickups. Recipe: iron with aluminium, nickel and cobalt. Will a magnet attract it? (back: Yes, strongly. It is one of the alloys that permanent magnets are made from.); Manganese steel. Used for railway crossings and rock crushers. Recipe: iron with about 13 parts manganese in 100. Will a magnet attract it? (back: Hardly at all. It is mostly iron, but the manganese changes the packing of the atoms.); Heusler's alloy. Made first in 1903, and studied in laboratories. Recipe: copper, manganese and aluminium. Will a magnet attract it? (back: Yes, strongly. None of its metals is magnetic. In this ordered pattern the manganese atoms line up.); Nichrome. Used for the glowing wire in a heater or a toaster. Recipe: four parts nickel and one part chromium. Will a magnet attract it? (back: No. It is mostly nickel, yet the chromium stops the nickel atoms lining up.); Permalloy. Used to shield instruments from magnetic fields. Recipe: four parts nickel and one part iron. Will a magnet attract it? (back: Yes, very easily. Both metals are magnetic, and this mix lines up at the lightest touch of a field.); Neodymium magnet alloy. Used in earphones, motors and hard disks. Recipe: neodymium, iron and boron. Will a magnet attract it? (back: Yes, strongly. It makes the strongest permanent magnets in common use.); Invar. Used in precise clocks and measuring tapes. Recipe: about two parts iron and one part nickel. Will a magnet attract it? (back: Yes. Both metals are magnetic. It is chosen because it hardly grows when warmed.)
-- **Printable tokens: 2 bet mats for each player to copy: YES and NO:** YES: a magnet attracts it; NO: a magnet does not attract it
+- **rules:** You win if you have the most beans after all 20 cards.; Each player gets 10 dry beans and two slips of paper, one with YES and one with NO. Put 40 more beans in a bowl. That's the bank. If it runs empty, put more in.; One player reads the top card aloud: the name of the alloy, what it's used for and its recipe. Nobody looks at the back.; Each player puts 1 or 2 beans on YES or on NO and covers the slips with a hand, so that nobody can copy.; Turn the card over and read the reason. If it says 'hardly at all' or 'only faintly', NO is right.; If your bet was right, take as many beans from the bank as you had bet, and keep your own. If it was wrong, your bet goes into the bank.; If you have no beans left, take 2 from the bank and go on.; If you play alone, start with 10 beans and try to end with more than 20.
+- **Printable cards: 20 alloy cards to cut out (the answer is on the back):** Nail steel. Used for nails, pins and paper clips. Recipe: iron with a little carbon. Will a magnet pull it? (back: Yes. It's nearly all iron, and the atoms are packed as in pure iron.); Cast iron. Used for a tawa or a kadai. Recipe: iron with 2 to 4 parts of carbon in 100. Will a magnet pull it? (back: Yes. The carbon makes it hard and easy to crack, but the iron atoms still line up.); Coin steel. Used for one-rupee and two-rupee coins. Recipe: iron with about one sixth chromium. Will a magnet pull it? (back: Yes. The chromium keeps off the rust, and the iron atoms are still packed as in a nail.); Kitchen steel. Used for most plates, tumblers and tiffin boxes. Recipe: iron and chromium, with nickel or manganese. Will a magnet pull it? (back: No, or only faintly. The nickel or manganese makes the iron atoms pack in another way, and then they don't line up.); Brass. Used for lamps, bells and keys. Recipe: copper and zinc. Will a magnet pull it? (back: No. A magnet pulls neither copper nor zinc, and the two together don't change that.); Bronze. Used for temple bells and statues. Recipe: copper and tin. Will a magnet pull it? (back: No. A magnet pulls neither copper nor tin, and not their mixture either.); Cupronickel. Used for old two-rupee coins with eleven sides. Recipe: three parts copper and one part nickel. Will a magnet pull it? (back: No. The nickel atoms sit among so many copper atoms that they don't line up.); Nickel-brass. Used for the golden five-rupee coin. Recipe: copper, zinc and a little nickel. Will a magnet pull it? (back: No. There's only a little nickel, and it's spread out between the other atoms.); Aluminium-bronze. Used for the golden ring of many ten-rupee coins. Recipe: copper with a little aluminium. Will a magnet pull it? (back: No. A magnet pulls neither of them, and not the mixture.); 22-carat gold. Used for bangles and chains. Recipe: 91.6 parts gold in 100, with copper and silver. Will a magnet pull it? (back: No. None of the three is magnetic. Only the clasp may stick, if there's a steel spring in it.); German silver. Used for trays and some flutes. Recipe: copper, zinc and nickel, and no silver at all. Will a magnet pull it? (back: No. The nickel is spread out among the copper and zinc atoms.); Solder. Used to join wires in a radio. Recipe: mostly tin, with a little copper or lead. Will a magnet pull it? (back: No. None of these metals is magnetic.); Duralumin. Used for the bodies of aeroplanes. Recipe: aluminium with a little copper. Will a magnet pull it? (back: No. Neither metal is magnetic. People use it because it's light and strong.); Alnico. Used for magnets in old loudspeakers and guitars. Recipe: iron with aluminium, nickel and cobalt. Will a magnet pull it? (back: Yes, strongly. Many magnets are made of it, and its name comes from ALuminium, NIckel and CObalt.); Manganese steel. Used for railway crossings. Recipe: iron with about 13 parts manganese in 100. Will a magnet pull it? (back: Hardly at all. It's mostly iron, but the manganese makes the atoms pack in the tighter way.); Heusler's alloy. First told about in 1903. Recipe: copper, manganese and aluminium. Will a magnet pull it? (back: Yes, strongly, although none of the three is magnetic alone. In this alloy the manganese atoms sit in such a pattern that they line up.); Nichrome. Used for the glowing wire in a room heater. Recipe: four parts nickel and one part chromium. Will a magnet pull it? (back: No. It's mostly nickel, but the chromium atoms in between keep the nickel atoms from lining up.); Permalloy. Used to keep magnetic fields away from instruments. Recipe: four parts nickel and one part iron. Will a magnet pull it? (back: Yes, very easily. Both metals are magnetic, and even a weak magnet makes their atoms line up.); Neodymium magnet alloy. Used in earphones and motors. Recipe: neodymium, iron and boron. Will a magnet pull it? (back: Yes, strongly. The strongest magnets you can buy are made of it.); Invar. Used in fine clocks and measuring tapes. Recipe: about two parts iron and one part nickel. Will a magnet pull it? (back: Yes. Both metals are magnetic. People use it because it hardly grows when it gets warm.)
+- **Printable tokens: 2 bet mats for each player to copy: YES and NO:** YES: a magnet pulls it; NO: a magnet doesn't pull it
 - **s1 (4 min)**  
-  *Parent does:* 1. Cut out the 20 cards. 2. Each player writes YES on one slip of paper and NO on another. 3. Count 10 beans for each player and 40 for the bank. 4. Shuffle the cards and pile them recipe side up.  
-  *Parent says:* Each card is the recipe of an alloy. We bet on whether a magnet attracts it. Some recipes will trick us.  
-  *Child mode:* Cut out the cards. Write YES and NO on two slips. Take 10 beans. Shuffle the cards.
+  *Parent does:* Cut out the cards together, write a YES and a NO slip for each player, and count out the beans: 10 each and 40 for the bank. Pile the cards with the recipe up.  
+  *Parent says:* Every card is a recipe for an alloy. We bet on whether a magnet pulls it, and I think some of them will trick us.  
+  *Know this first:* An alloy is a metal with other things melted into it, and its recipe says what and how much. "13 parts in 100" means that if you cut the alloy into 100 equal parts, 13 of them would be that metal.
+
+You'll meet some names that may be new. Chromium, manganese, nickel, cobalt, zinc, tin and neodymium are all metals. Carbon is what coal is made of, and boron is a dark, hard stuff that isn't a metal. And remember this one: of the pure metals, a magnet pulls only iron, nickel and cobalt strongly.
+
+The backs of the cards talk about atoms. These are the tiny pieces that everything is made of, far too small to see. In iron each atom is a tiny magnet, and a magnet pulls the metal strongly only when neighbouring atoms point the same way. Then we say that they line up.  
+  *Child mode:* Cut out the 20 cards. Write YES on one slip of paper and NO on another one, for each player. Everyone takes 10 beans, and 40 go into a bowl, which is the bank. Mix the cards and put them in a pile with the recipe side up.
 - **s2 (12 min)**  
-  *Parent does:* 1. Read the top card aloud. 2. Each player bets 1 or 2 beans, hidden by a hand. 3. Turn the card and read the reason. 4. Pay the bets: a right bet wins the same number of beans from the bank, and a wrong bet pays them to the bank.  
-  *Parent says:* Bet 2 beans when you feel sure, and 1 when you are guessing. Listen to the reason on the back each time.  
-  *Child mode:* Read the card. Bet 1 or 2 beans on YES or NO. Turn the card. Read the reason.
-  - Ask: Nichrome is mostly nickel, and nickel is magnetic. But a magnet does not attract nichrome. Why? (good: The chromium stops the nickel atoms lining up.; You cannot tell from the list of metals.)
-  - Note: Most players lose beans on nichrome, manganese steel and Heusler's alloy. That is the point of the game. Ask what the recipe made them expect.
+  *Parent does:* Play through the pile. Read each reason aloud before you pay the beans, because the reasons help with the cards that come later.  
+  *Parent says:* Bet 2 beans if you feel sure and 1 if you're guessing. What in the recipe makes you think so?  
+  *Child mode:* Read the top card aloud, and don't look at the back. Everyone puts 1 or 2 beans on YES or on NO, under a hand. Now turn the card over and read the reason. If you were right, take as many beans from the bank as you bet. If you were wrong, your bet goes to the bank. Then take the next card.
+  - Ask: The heater wire, nichrome, is mostly nickel, and nickel is magnetic. So why doesn't a magnet pull the wire? (good: The chromium atoms are in between, so the nickel atoms don't line up.; You can't tell it from the list of metals.)
+  - Note: Nearly everybody loses beans on nichrome, manganese steel and Heusler's alloy. Ask what in the recipe made them so sure.
 - **s3 (4 min)**  
-  *Parent does:* 1. Count the beans. 2. Lay out the cards that tricked the most players. 3. Sort all 20 cards into two heaps: the recipe gave the answer away, and the recipe did not.  
-  *Parent says:* Which recipes fooled us? Was there any way to know before the card was turned?  
-  *Child mode:* Count your beans. Which cards tricked you? Sort the cards into two heaps.
-  - Check: An alloy is mostly iron. What can you say about it and a magnet? → **You must test it to know**
+  *Parent does:* Count the beans, then sort all 20 cards into two heaps: the recipe gave the right idea, and the recipe tricked us.  
+  *Parent says:* Which recipes fooled us? Could we have known it before we turned the card?  
+  *Child mode:* Count your beans. Who has the most? Now take the cards again and make two heaps. In one heap go the alloys where the recipe told you the right answer, and in the other the ones that tricked you. What do the cards in the second heap have in common?
+  - Check: An alloy is mostly iron. What can you say about it and a magnet? → **You have to test it to know**
 ### g2 · Fish for Change (15 min)
-- **rules:** Put at least 8 one-rupee coins, 6 two-rupee coins, 3 five-rupee coins and 2 ten-rupee coins in a bowl. Cover the bowl with a cloth.; Tie a magnet to a thread 40 centimetres long. Tie the other end to a pencil. This is the rod.; On your turn, take the top target card. Lower the magnet under the cloth and lift it out.; Add up the coins on the magnet. You may dip again to catch more, as often as you like.; If your total is exactly the target, keep the card. If it goes over, you are bust: the card goes to the bottom of the pile.; Before any dip you may shake the rod once. Coins that fall go back in the bowl.; After your turn, put your coins back and pass the rod. The first player to keep 3 cards wins.; Playing alone: count how many turns you need to keep 3 cards. Then try to beat that number.
+- **rules:** You win if you are the first to keep 3 target cards.; Put at least 8 one-rupee coins, 6 two-rupee coins, 3 golden five-rupee coins and 2 ten-rupee coins in a bowl and cover it with a cloth.; Tie a magnet to one end of a thread about 40 centimetres long, and a pencil to the other end. That's your fishing rod.; When it's your turn, take the top target card. Let the magnet down under the cloth and pull it out again.; Add up the coins that hang on. If you have too little, put these coins in front of you and dip again, as often as you like.; If you have exactly the amount on your card, keep the card. If you have more, you're out for this turn and the card goes under the pile.; Before you count, you may shake the rod once. Coins that fall off go back into the bowl.; After your turn all your coins go back into the bowl, and the next player gets the rod.; If you play alone, count how many turns you need for 3 cards, and then try to do it in fewer.
 - **Printable cards: 10 target cards to cut out:** Catch exactly 3 rupees; Catch exactly 4 rupees; Catch exactly 5 rupees; Catch exactly 6 rupees; Catch exactly 7 rupees; Catch exactly 8 rupees; Catch exactly 9 rupees; Catch exactly 10 rupees; Catch exactly 11 rupees; Catch exactly 12 rupees
 - **s1 (3 min)**  
-  *Parent does:* 1. Cut out the 10 target cards and shuffle them. 2. Put the coins in a bowl and cover it with a cloth. 3. Tie the magnet to the thread and the pencil. 4. Ask which coins your child expects to catch, and why.  
-  *Parent says:* We are going fishing for coins. Which coins do you think this rod will catch? Why do you think so?  
-  *Child mode:* Shuffle the target cards. Cover the bowl of coins. Tie the magnet to the thread. Which coins will it catch?
-  - Note: Use the strongest small magnet you have. A thin bendy fridge magnet lifts one coin at most. A round black magnet from a magnet set lifts several.
+  *Parent does:* Get the cards, the bowl and the rod ready. Ask which coins your child expects to catch, and why, and then cover the bowl.  
+  *Parent says:* We're going fishing for coins. Which ones do you think will bite?  
+  *Know this first:* A magnet doesn't pull all metals. It pulls iron strongly, and nickel and cobalt, and some mixtures with these in them. Coins are made of different mixtures, so the magnet may like some of them and not others.  
+  *Child mode:* Cut out the 10 target cards, mix them and put them in a pile. Put the coins in a bowl. Tie the magnet to the thread and the other end of the thread to a pencil. Before you cover the bowl, guess: which coins will this rod catch, and which won't it?
+  - Note: Use the strongest small magnet you have. A thin, bendy fridge magnet lifts one coin at the most, but a round black one from a magnet set lifts several. Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts.
 - **s2 (9 min)**  
-  *Parent does:* 1. Take turns. 2. Each player takes a target card and dips. 3. Count the catch aloud. 4. Dip again, shake once, or stop. 5. A player keeps the card only if the catch adds up exactly to it.  
-  *Parent says:* Count your catch aloud. You have 5 rupees and need 7. Will you dip again or shake some off?  
-  *Child mode:* Take a card. Dip the magnet. Add up your coins. Dip again or stop.
-  - Ask: You need 5 rupees. Can you catch a five-rupee coin with this rod? (good: No. The magnet does not attract the golden five-rupee coin.; I have to make 5 from ones and twos.)
+  *Parent does:* Take turns. Let your child add up the catch aloud each time and decide whether to dip again or to shake a coin off.  
+  *Parent says:* You have 5 rupees and you need 7. Will you dip again? What could go wrong?  
+  *Child mode:* Take a target card and read how many rupees you need. Let the magnet down under the cloth and lift it out. Add up your coins. Too few? Keep them and dip again. Exactly right? You keep the card. Too many? Then the card goes under the pile. Put all the coins back before the next player starts.
+  - Ask: You need 5 rupees. Can you get them with a golden five-rupee coin? (good: No, the magnet doesn't pull that coin.; I have to make 5 from ones and twos.)
 - **s3 (3 min)**  
-  *Parent does:* 1. Stop when a player has 3 cards. 2. Tip out the bowl. 3. Ask which coins never came up, and why.  
-  *Parent says:* Look at the coins left in the bowl. Which kinds did nobody catch in the whole game? Why?  
-  *Child mode:* Tip out the bowl. Which coins did nobody catch? Say why.
-  - Check: In Fish for Change, the magnet never lifted a ten-rupee coin. Why? → **Its two alloys are not magnetic**
+  *Parent does:* Stop at 3 cards, take off the cloth and look at the coins that never came up.  
+  *Parent says:* Look, these are all still here. What's different about them?  
+  *Child mode:* Stop when somebody has 3 cards. Take off the cloth and look at the coins that are left. Which kinds did nobody catch in the whole game? Why not?
+  - Check: The magnet never lifted a ten-rupee coin. Why not? → **A magnet doesn't pull the alloys it's made of**
 
 ## Experiments
 ### e1 · The Coin Year Test: which coins does a magnet attract? (40 min)
-- **question:** Which coins does a magnet attract? Does the value, the colour or the year of a coin tell you the answer before you test it?
-- **predict:** Guess first. Which will tell you whether a magnet attracts a coin: its value, its colour, its year, or none of them? Write your guess and your reason.
-- **fair test:** Change only the coin. Use the same magnet and the same face of the magnet every time. Lay each coin flat on the table. Lower the magnet until it touches the coin, then lift it 5 centimetres. Write 'yes' only if the coin comes up with the magnet. Test every coin, even when you feel sure of the answer.
-- **safety:** Keep coins and small magnets away from children under three, who may swallow them. Wash your hands after handling coins.
-- **record:** Fill in one row of the table for every coin. Then write three counts: how many coins of each value the magnet lifted, how many of each colour, and the oldest and newest year for 'yes' and for 'no'. Last, write three sentences: what you thought would happen, what you saw, and why it happened.
+- **question:** Which coins does a magnet pull? And can the value, the colour or the year tell you that before you test?
+- **predict:** What do you think will tell you whether a magnet pulls a coin: its value, its colour, its year, or none of them? Write down your guess and why you think so.
+- **fair test:** Change only the coin. Use the same magnet and the same side of it for every coin. Lay each coin flat on the table, let the magnet down until it touches, and lift it 5 centimetres. Write yes only if the coin comes up with it. Test every coin, even when you think you know the answer.
+- **safety:** Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts. Wash your hands after you've touched the coins, because they've been in many pockets.
+- **record:** Fill in one row of the table for each coin. Then count: how many coins of each value did the magnet lift, and how many of each colour? For each value, write the oldest and the newest year with yes, and the same for no. At the end write what you thought would happen, what you saw, and why you think it happened.
 - **results table:** Value of the coin | Year on the coin | Colour | Does the magnet lift it?
 - **s1 (7 min)**  
-  *Parent does:* 1. Collect coins from purses, a piggy bank and drawers. 2. Sort them into rows by value. 3. Draw a table with four columns: value, year, colour and magnet (yes or no). 4. Write the value, the year and the colour of each coin.  
-  *Parent says:* Let's find every coin in the house. Each coin has a year near its edge. Write the value, the year and the colour.  
-  *Child mode:* Collect all the coins. Sort them by value. Write each coin's value, year and colour.
-  - Note: The year is small. Use a magnifying glass, or take a phone photo and zoom in. For colour, write 'silver', 'golden' or 'both'. Ask an older relative or a neighbour for old coins, if you can.
+  *Parent does:* Collect about 20 coins, sort them into rows by value and draw the table. Write the value, the year and the colour of each coin. The last column stays empty for now.  
+  *Parent says:* Let's find every coin in the house. Each one has its year on it somewhere, in very small numbers. Can you find it?  
+  *Know this first:* The value is the big number on the coin, and it says how much you can buy with it. The year is the small number, and it says when the coin was made. For the colour, write silver, golden or both. We write down all three because each of them might be a clue to what the magnet will do, and we want to find out if one of them really works.  
+  *Child mode:* Collect all the coins you can find, in purses, drawers and the piggy bank. You need about 20. Put them in rows, one row for each value. Draw a table with four columns: value, year, colour, and "does the magnet lift it?". Now fill in the first three columns for every coin and leave the last one empty.
+  - Note: The year is easier to read with a magnifying glass or in a phone photo that you make bigger. If you can, ask an older relative or a neighbour for some old coins, because those make this experiment much more interesting.
 - **s2 (3 min)**  
-  *Parent does:* 1. Ask your child which clue will give the answer: value, colour, year or none. 2. Ask for the reason. 3. Write both down.  
-  *Parent says:* Before we test, which of these will tell us the answer: the value, the colour or the year? Why do you think so?  
-  *Child mode:* Guess which clue will work: value, colour, year or none. Say why. Write it down.
-  - Ask: Why do you think so? (good: Silver coins look like steel, so colour will work.; Coins of one value are all the same, so value will work.)
-  - Note: Do not correct the guess. In Four Coins and a Magnet your child saw only four coins. Many children now expect value to work every time.
+  *Parent does:* Let your child choose one clue, or none, and give a reason. Write both down.  
+  *Parent says:* Which of these would you trust, and why?  
+  *Child mode:* Look at your table. If you could look at only one column, which one would tell you whether a magnet lifts the coin: the value, the colour or the year? Or none of them? Write down your guess and why you think so.
+  - Ask: Why do you think so? (good: Silver coins look like steel, so the colour will work.; All coins with the same value are the same, so the value will work.)
+  - Note: Please don't say whether the guess is right. If your child has tried four coins already, they'll probably trust the value, and that's a good idea to test.
 - **s3 (10 min)**  
-  *Parent does:* 1. Lay the first coin flat on the table. 2. Lower the magnet until it touches the coin. 3. Lift the magnet 5 centimetres. 4. Write 'yes' or 'no'. 5. Do the same for every coin.  
-  *Parent says:* Use the same face of the magnet each time. Lift it about as high as three fingers side by side. Write the answer at once.  
-  *Child mode:* Lay a coin flat. Touch it with the magnet. Lift the magnet 5 cm. Write yes or no.
-  - Note: If the magnet is weak, a coin may lift and then drop. Count a lift of 5 centimetres as yes. On a ten-rupee coin, also touch the edge of the magnet to the ring and to the centre.
+  *Parent does:* Test the coins one by one: touch, lift 5 centimetres, write yes or no at once. Keep to the same magnet and the same side of it.  
+  *Parent says:* Let's do it in just the same way every time. Ready for the next one?  
+  *Know this first:* Why always the same magnet and the same height? Imagine you test one coin with a strong magnet and another with a weak one. If only the first one comes up, you don't know whether it was the coin or the magnet. So we change only the coin. The 5 centimetres are just a height we chose, high enough to be sure that the coin really hangs on.  
+  *Child mode:* Lay the first coin flat on the table. Let the magnet down until it touches the coin. Now lift the magnet 5 centimetres, that's about as high as three of your fingers side by side. Did the coin come up? Write yes or no at once. Do the same with every coin, always with the same side of the magnet.
+  - Note: With a weak magnet a coin may come up and then drop. If it got to 5 centimetres, it counts as yes. On a ten-rupee coin, also touch the ring and the centre one after the other with the edge of the magnet.
 - **s4 (8 min)**  
-  *Parent does:* 1. For each value, count the 'yes' coins and the 'no' coins. 2. Do the same for each colour. 3. Put the coins of each value in a line by year, oldest first. 4. Look for a year where the answer changes.  
-  *Parent says:* Now we check each clue. Does every coin of one value give the same answer? Does every coin of one colour? Does the year matter?  
-  *Child mode:* Count yes and no for each value. Count them for each colour. Line the coins up by year.
-  - Ask: Did any clue work for every single coin? (good: Golden coins were never lifted.; Silver coins mostly were, but not the centre of the ten.; Value worked for my coins, or it failed for an old coin.)
-  - Note: Results depend on your coins. Most homes find that all ones and twos are lifted, and no golden fives or tens. An old coin may break the pattern. If none does, say so honestly.
+  *Parent does:* Count yes and no for each value and then for each colour. Then line up the coins of each value by year and look for a change.  
+  *Parent says:* Does every coin of one value say the same? And every coin of one colour?  
+  *Child mode:* Now check the clues. First the value: for each row, count the coins with yes and the coins with no. Then do it for the colour: how many silver ones are yes, and how many golden ones? Last, put the coins of each value in a line from the oldest to the newest. Is there a year where the answer changes?
+  - Ask: Did one of the clues work for every single coin? (good: No golden coin was lifted.; Most silver ones were, but the silver centre of the ten wasn't.; The value worked for my coins, except for one old one.)
+  - Note: It depends on your coins. In most homes all ones and twos come up and no golden fives or tens do. An old coin may break that. If you don't have one, just say that the value worked for the coins you had.
 - **s5 (5 min)**  
-  *Parent does:* 1. Look for a coin that breaks a pattern. 2. Good places to look: a two-rupee coin with eleven sides, a thick old five-rupee coin, a silver-coloured five. 3. Test any you find. 4. Write its year beside the result.  
-  *Parent says:* A coin that breaks the pattern tells us the most. Is there one coin of a value that answers differently from the rest?  
-  *Child mode:* Hunt for a coin that breaks your pattern. Test it. Write its year.
-  - Note: Old two-rupee coins with eleven sides are not attracted. Nor are thick old five-rupee coins. A thin silver-coloured five from the late 2000s may be attracted. If you have none, the next step tells your child about them.
+  *Parent does:* Look for a coin that doesn't fit: a two-rupee coin with eleven sides, a thick old five, or a thin silver-coloured five. Test what you find. If there's none, go on to the next step.  
+  *Parent says:* One coin that doesn't fit can tell us more than ten that do. Do we have one?  
+  *Child mode:* Is there a coin that says something different from the others in its row? Look for odd ones: a two-rupee coin with corners, a very thick five-rupee coin, or a five-rupee coin that's silver and not golden. Test them too, and write the year beside the answer.
+  - Note: Two-rupee coins with eleven sides aren't pulled, and neither are the thick old five-rupee coins. A thin silver-coloured five from around 2007 or 2008 can be. Let your child find out first.
 - **s6 (7 min)**  
-  *Parent does:* 1. Ask your child for the three sentences. 2. Ask why two coins of one value could answer differently. 3. Only then read 'Indian coins are made of four different alloys' together.  
-  *Parent says:* Say what you thought would happen, what you saw, and why it happened. What could make two coins of one value different?  
-  *Child mode:* Say what you thought would happen. Say what you saw. Say why it happened.
-  - Ask: The magnet lifts a one-rupee coin and not a ten-rupee coin. What does that tell you about the two coins? (good: They are made of different metals.; The one-rupee coin has iron in it, in a form a magnet attracts.)
-  - Ask: Why might a mint change the metal of a coin and keep its value? (good: The old metal became too costly.; Steel is cheaper than copper and nickel.)
-  - Note: The value is stamped on the coin by people. The magnet answers only to the alloy. Coins of one value can be different alloys in different years.
-  - Check: A magnet lifts one two-rupee coin and not another. What is the best explanation? → **The two coins are different alloys**
+  *Parent does:* Ask for the three sentences, and then for ideas about why two coins can give different answers. After that, read the card Indian coins are made of different alloys together.  
+  *Parent says:* The magnet can't read. So what did it notice?  
+  *Child mode:* Say what you thought would happen, what you saw, and why you think it happened. Now take two coins that gave different answers. What could be different inside them? And why would anyone make coins of one value from two different metals?
+  - Ask: The magnet lifts a one-rupee coin and not a ten-rupee coin. What does that tell you? (good: They're made of different metals.; The one-rupee coin has iron in it, and the magnet pulls that.)
+  - Ask: Why might they make a coin from another metal and keep its value? (good: The old metal got too expensive.; Steel is cheaper than copper and nickel.)
+  - Note: People decide the value and stamp it on the coin. The magnet answers only to what the coin is made of. Two-rupee coins were copper with nickel until the middle of the 2000s and have been steel since. People hardly ever make coins from one pure metal. They melt several metals together, and such a mixture is called an alloy. Steel is an alloy that is mostly iron. Other alloys are mostly copper. From outside you can't see which one you have, especially when both are silver-coloured.
+  - Check: A magnet lifts one two-rupee coin and not another one. What is the best explanation? → **The two coins are different alloys, which means different mixtures of metals**
 ### e2 · Can You Tell by Looking? Three clues against the magnet (35 min)
-- **question:** Can you tell whether a magnet will attract a metal thing from its colour, its shine or its name?
-- **predict:** Guess first. Which clue will work best: 'silver-coloured things are magnetic', 'shiny things are magnetic' or 'things called steel are magnetic'? Write your guess and your reason.
-- **fair test:** Change only the thing being tested. Use the same magnet and the same face of the magnet. Fill in the three clue columns for all 12 things before you pick up the magnet. Touch the magnet to each thing and pull it away slowly. Write 'yes' for a clear hold, 'weak' for a faint cling and 'no' for nothing.
-- **safety:** A grown-up lifts down heavy vessels and the tawa. Test a tawa only when it is cold.
-- **record:** Fill in the table for all 12 things. Under it, write each clue as a rule and count the things that fit it and the things that break it. Then write three sentences: what you thought would happen, what you saw, and why it happened.
+- **question:** Can the colour, the shine or the name of a metal thing tell you whether a magnet will pull it?
+- **predict:** Which rule will work best: silver-coloured things are magnetic, shiny things are magnetic, or things that people call steel are magnetic? Write down your guess and why you think so.
+- **fair test:** Change only the thing you test. Use the same magnet and the same side of it. Fill in all three clues for all 12 things before you pick up the magnet, so the test can't change what you write. Touch the magnet to each thing and pull it away slowly. Write yes if it holds well, weak if you feel only a little, and no if you feel nothing.
+- **safety:** Let a grown-up lift down heavy vessels and the tawa, and test the tawa only when it's cold. Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts.
+- **record:** Fill in the table for all 12 things. Under it write each rule, and beside it how many things fit it and how many broke it. At the end write what you thought would happen, what you saw, and why you think it happened.
 - **results table:** Metal thing | Silver-coloured? | Shiny? | Called steel? | Magnet: yes, weak or no
 - **s1 (5 min)**  
-  *Parent does:* 1. Collect 12 metal things from the list. 2. Lay them in a row. 3. Draw a table with five columns: name, silver-coloured, shiny, called steel, and magnet. 4. Write the name of each thing.  
-  *Parent says:* We need 12 things made of metal. Let's choose some that look alike and some that look very different.  
-  *Child mode:* Collect 12 metal things. Lay them in a row. Draw the table. Write each name.
-  - Note: Be sure to include a one-rupee coin and a steel plate. They matter in the last step. Any 12 metal things will do for the rest.
+  *Parent does:* Collect 12 metal things, lay them in a row and draw the table with five columns. A one-rupee coin and a steel plate must be among them, because you need them at the end.  
+  *Parent says:* We need 12 metal things. Let's take some that look alike and some that look quite different.  
+  *Child mode:* Collect 12 things made of metal. Take a one-rupee coin and a steel plate for sure, and then others, like a nail, a safety pin, foil, a spoon, a brass key or bell, a golden five-rupee coin, a tawa or a bottle cap. Lay them in a row. Draw a table with five columns: the thing, silver-coloured?, shiny?, called steel?, and magnet. Write the 12 names in the first column.
 - **s2 (4 min)**  
-  *Parent does:* 1. Read the three rules aloud. 2. Ask which one your child trusts most, and why. 3. Write the guess down.  
-  *Parent says:* Here are three rules people use. Which one do you trust most? Why do you think so?  
-  *Child mode:* Read the three rules. Pick the one you trust most. Say why. Write it down.
-  - Ask: Why do you think so? (good: Steel is silver-coloured, so that rule should work.; The name steel means it has iron in it.)
-  - Note: Do not correct the guess. Most children choose colour or the name steel.
+  *Parent does:* Read out the three rules. Let your child choose the one they trust most and say why.  
+  *Parent says:* Which of these would you bet on?  
+  *Know this first:* When we say that a thing is magnetic here, we mean that a magnet pulls it. A rule like these three is a guess that should work for every thing, not only for most of them.  
+  *Child mode:* Here are three rules that people use. One: silver-coloured things are magnetic. Two: shiny things are magnetic. Three: things that are called steel are magnetic. Which one do you trust most? Write it down with your reason.
+  - Note: Please don't say whether it's right. Many children choose the colour or the name steel.
 - **s3 (7 min)**  
-  *Parent does:* 1. For each thing, write yes or no under 'Silver-coloured?'. 2. Write yes or no under 'Shiny?'. 3. Ask a grown-up whether people call the thing steel, and write that. 4. Leave the magnet column empty.  
-  *Parent says:* Fill in the clues first, with no magnet in your hand. Then the test cannot change what you write.  
-  *Child mode:* Write the colour clue for each thing. Write the shine clue. Write the name clue. Do not test yet.
-  - Note: People call plates, tumblers, spoons, nails, pins and one-rupee coins steel. They do not call a tawa, foil or a brass lamp steel.
+  *Parent does:* Fill in the three clue columns for all 12 things. People usually say steel for plates, tumblers, spoons, nails and pins. They don't say it for a tawa, foil or a brass bell.  
+  *Parent says:* First the clues, with no magnet in your hand. Why do you think we do it in this order?  
+  *Child mode:* Take the things one by one and fill in the three clues. Is it silver-coloured? Write yes or no. Is it shiny? Yes or no. Do people call it steel? If you don't know, ask a grown-up. Don't touch the magnet yet, and leave the last column empty.
 - **s4 (6 min)**  
-  *Parent does:* 1. Touch the magnet to the first thing. 2. Pull it away slowly. 3. Write yes, weak or no. 4. On big things, test two or three spots. 5. Do the same for all 12.  
-  *Parent says:* Now the magnet. Feel for a hold as you pull away. A faint cling counts as weak.  
-  *Child mode:* Touch the magnet to each thing. Pull away slowly. Write yes, weak or no.
-  - Note: A steel tumbler may hold faintly near its rim or base. A steel plate usually gives nothing. If every steel vessel holds strongly, your vessels are a different stainless steel. Borrow a plate from a neighbour for the last step.
+  *Parent does:* Touch the magnet to each thing and pull it away slowly. Write yes, weak or no. Try several places on the big things.  
+  *Parent says:* Pull slowly and feel it. Is it holding on, just a little, or not at all?  
+  *Child mode:* Now take the magnet. Touch it to the first thing and pull it away slowly. Does it hold on well? Write yes. Do you feel only a little? Write weak. Nothing? Write no. On big things try two or three places. Test all 12.
+  - Note: A tumbler may hold a little at the rim or the bottom. Most steel plates give nothing. If all your steel vessels hold on well, they're another kind of stainless steel, so borrow a plate from a neighbour for the last step.
 - **s5 (7 min)**  
-  *Parent does:* 1. Take the rule 'silver-coloured things are magnetic'. 2. Count the things that fit it. 3. Count the things that break it, both ways. 4. Do the same for the other two rules.  
-  *Parent says:* A thing breaks a rule when its clue and the magnet disagree. For the silver rule, that is a silver thing the magnet leaves. Or it is a thing that is not silver that the magnet holds.  
-  *Child mode:* Take one rule. Count the things that fit it. Count the things that break it. Do all three rules.
-  - Ask: How many things does it take to show that a rule is wrong? (good: One is enough.; The foil alone breaks the silver rule.)
-  - Note: Count 'weak' as not attracted for this step. Expect every rule to be broken at least once. Aluminium foil breaks the colour rule. A brass lamp breaks the shine rule. The steel plate breaks the name rule.
+  *Parent does:* For each rule count the things that fit and the things that break it. A thing breaks the rule when the clue and the magnet don't agree, in whichever direction.  
+  *Parent says:* Is there a silver thing that the magnet left? Or one that isn't silver, and the magnet held it?  
+  *Child mode:* Take the first rule: silver-coloured things are magnetic. Go down your table. If a thing is silver-coloured and the magnet says yes, it fits. If it isn't silver-coloured and the magnet says no, it fits too. In all other cases it breaks the rule. Count both. (Count weak as no.) Then do the same with the other two rules.
+  - Ask: How many things do you need to show that a rule is wrong? (good: Only one.; The foil alone breaks the rule about silver.)
+  - Note: Expect each rule to be broken at least once: the colour rule by the foil, the shine rule by something of brass, and the name rule by the steel plate.
 - **s6 (6 min)**  
-  *Parent does:* 1. Put the one-rupee coin beside the steel plate. 2. Ask what is the same about them, and what the magnet found. 3. Ask for the three sentences. 4. Only then read 'Why a magnet attracts coin steel and not kitchen steel' together.  
-  *Parent says:* Look at the one-rupee coin and the steel plate. Both are silver-coloured, shiny and called steel. Say what you thought would happen, what you saw, and why it happened.  
-  *Child mode:* Put the coin beside the plate. What is the same? What did the magnet find? Say why you think so.
-  - Ask: The coin and the plate are both mostly iron. What could be different inside them? (good: Other metals are mixed in.; The atoms might be arranged differently.)
-  - Note: Let your child offer ideas before you read the explanation. Any idea about what is mixed in, or how the inside is arranged, is a good start.
-  - Check: A one-rupee coin and a steel plate are both mostly iron. A magnet attracts only the coin. Why? → **Their iron atoms are packed differently**
+  *Parent does:* Put the coin and the plate side by side and collect ideas about what could be different inside. Then read the card Why a magnet holds coin steel and not a steel plate together.  
+  *Parent says:* They look so alike. What would you look for, if you could see inside?  
+  *Know this first:* Steel is mostly iron, with other things melted into it. Everything is made of atoms, pieces that are far too small to see, and in a metal they sit close together in a regular pattern, a bit like oranges in a box.  
+  *Child mode:* Put the one-rupee coin beside the steel plate. Both are silver-coloured, both are shiny and both are steel. What did the magnet say to each? What do you think could be different inside them? Then say what you thought would happen today, what you saw, and why you think it happened.
+  - Ask: The coin and the plate are both mostly iron. What could be different inside? (good: Something else is mixed in.; Maybe the atoms are packed in another way.)
+  - Note: Take every idea seriously before you read the card. Something about the mixture or about the arrangement is a very good start. So two pieces of steel can differ in what was melted into them, and also in how the atoms are packed.
+  - Check: A one-rupee coin and a steel plate are both mostly iron. Why does a magnet pull only the coin? → **Their iron atoms are packed differently**
 ### e3 · The Bent Spoon: can bending change what a magnet does? (35 min)
-- **question:** Does bending a steel spoon handle change how a magnet answers the bent spot? How many bends does it take?
-- **predict:** Guess first. Will the bent spot answer the magnet differently from before? Write your guess and your reason.
-- **fair test:** Use one spoon, one spot and one magnet face every time. Touch the magnet to the spot before bending and after every 4 bends. Also test a spot 5 centimetres away that is never bent. Write 'yes', 'weak' or 'no' each time.
-- **safety:** A grown-up does all the bending, with a cloth over the spoon. The bent spot gets warm and may have a sharp edge. Use an old spoon that you do not need.
-- **record:** Fill in the table for every round. Then write three sentences: what you thought would happen, what you saw, and why it happened. If nothing changed, write that, and say why that is also a result.
+- **question:** Does bending the handle of a steel spoon change how a magnet answers at the bent place? And after how many bends?
+- **predict:** Will the magnet answer differently at the bent place than before? Write down your guess and why you think so.
+- **fair test:** Use one spoon, one magnet and always the same side of it. Test the place before the first bend and after every 4 bends. Each time, test another place too, 5 centimetres away, that is never bent. Write no, weak or yes.
+- **safety:** A grown-up does all the bending, with a cloth around the spoon, because steel that is bent many times gets warm, and it can crack and leave a sharp edge. Stop when you see a crack. Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts.
+- **record:** Fill in the table after every round. At the end write what you thought would happen, what you saw, and why you think it happened. If nothing changed, write that down too, because then you've found out something about your spoon.
 - **results table:** Number of bends | Magnet at the bent spot | Magnet at the spot that is never bent
 - **s1 (8 min)**  
-  *Parent does:* 1. Test several spoons with the magnet at the handle. 2. Choose one that gives 'no' or 'weak'. 3. Mark two dots on the handle, 5 centimetres apart. 4. Test both dots and write the answers in row 0.  
-  *Parent says:* We need a spoon that the magnet does not attract strongly. Test the handles and choose one. Then mark two dots.  
-  *Child mode:* Test the spoon handles. Choose one the magnet leaves. Mark two dots.
-  - Note: If every spoon in your kitchen clings strongly, they are probably a magnetic steel. Then this test cannot show a change. Write that down as your result. Ask a neighbour for a spoon stamped 18/8 or 304.
+  *Parent does:* Find a spoon that the magnet hardly pulls at the handle. Make two dots, 5 centimetres apart, test both, and write the answers in the row for 0 bends.  
+  *Parent says:* We need a spoon that the magnet doesn't care about. Which one could it be?  
+  *Know this first:* Steel is mostly iron, but there are different kinds. In a nail the iron atoms, the tiny pieces that iron is made of, are packed in such a way that their magnetism adds up, and a magnet holds on. In many spoons and plates they're packed in another way, and a magnet finds nothing to hold. For this test we need a spoon of the second kind.
+
+Why two dots? We're going to bend only the first one. The second dot shows us what the same steel does when nobody bends it.  
+  *Child mode:* Hold the magnet to the handles of a few steel spoons. Choose one where you feel nothing, or only a little. Make a dot with the marker in the middle of the handle, and a second dot 5 centimetres away from it. Test both dots and write the answers in your table, in the row for 0 bends.
+  - Note: If the magnet holds on well to every spoon you have, they're all of the other kind, and this experiment won't work with them. Write that down, and ask a neighbour for a spoon with 18/8 or 304 stamped on it.
 - **s2 (3 min)**  
-  *Parent does:* 1. Ask what your child thinks will happen to the bent dot. 2. Write the guess and the reason.  
-  *Parent says:* We will bend the handle again and again at one dot. Will the magnet answer the dot differently? Why do you think so?  
-  *Child mode:* Will bending change what the magnet does? Say why. Write it down.
-  - Ask: Why do you think so? (good: Bending only changes the shape.; Bending squeezes the atoms, so something may change.)
-  - Note: Do not correct the guess. Both answers are reasonable. The test will show which one is right for your spoon.
+  *Parent does:* Write down the guess and the reason.  
+  *Parent says:* It stays the same spoon, doesn't it? So could the magnet answer differently?  
+  *Child mode:* The handle will be bent many times at dot 1. What do you think the magnet will do there afterwards: the same as before, or something else? Write down your guess and your reason.
+  - Ask: Why do you think so? (good: Bending only changes the shape.; Bending pushes the atoms around, so maybe something changes.)
+  - Note: Both ideas are good ones, and with some spoons the first is right. Let the test decide.
 - **s3 (16 min) · grown-up needed**  
-  *Parent does:* 1. A grown-up bends the handle at the first dot, about 45 degrees one way, then the same the other way. That is 2 bends. 2. Do 4 bends. 3. Touch the magnet to each dot. 4. Write the answers. 5. Repeat until 20 bends.  
-  *Parent says:* Bend 4 times. Test both dots. Write yes, weak or no. Do this five times, up to 20 bends.  
-  *Child mode:* A grown-up bends 4 times. Test both dots. Write the answers. Repeat.
-  - Note: Count a bend each time the handle moves one way. Let the handle cool before you test, because a warm spoon can mislead you. A faint cling may show first as a small pull when you pull the magnet away.
-  - Wait: Do this on one day, taking breaks if the handle gets warm
+  *Parent does:* You do the bending, with a cloth around the spoon: about 45 degrees to one side (half of a square corner), then the same to the other. Each movement is one bend. After every 4 bends let the handle cool and test both dots. Stop at 20, or at the first crack.  
+  *Parent says:* Four more bends. Now you test. Is dot 1 still saying the same?  
+  *Know this first:* Why every 4 bends and not only at the end? Because we also want to see when something changes, if it does. The number 4 is our choice, so that we get five tests in 20 bends.  
+  *Child mode:* The grown-up bends the handle at dot 1, to one side by about half of a square corner, and then the same to the other side. That's 2 bends. After 4 bends, let the handle cool down, touch the magnet to dot 1 and to dot 2, and write no, weak or yes for each. Then come 4 more bends and another test, until you have 20 bends. Stop earlier if you see a crack.
+  - Note: Pull the magnet away very slowly, because the first change, if there is one, is small. Wait until the handle is cool, so that heat isn't a second thing that changes.
 - **s4 (8 min)**  
-  *Parent does:* 1. Look at the table. 2. Find the round where the bent dot first changed. 3. Compare it with the dot that was never bent. 4. Ask for the three sentences and read 'Why a magnet attracts coin steel and not kitchen steel' together.  
-  *Parent says:* Say what you thought would happen, what you saw, and why it happened. Did the bent dot and the other dot answer the same?  
-  *Child mode:* Look at your table. Did the bent dot change? Did the other dot change?
-  - Ask: The spoon is the same steel along its handle. What could make one spot answer differently? (good: Bending changed how the atoms are packed there.; The metal at the bend is squeezed.)
-  - Note: In some steels, such as 304, hard bending changes part of the iron to the packing that a magnet attracts. So a faint cling can appear at a bend, and the rest of the spoon stays the same. If nothing changed, your spoon may be a steel that does not change, or the bending was too gentle. A spoon that already clings strongly is a different steel.
-  - Check: After many bends, a steel spoon clings faintly to a magnet at the bend only. What is the best explanation? → **The bend changed how the iron atoms are packed there**
+  *Parent does:* Compare the two dots and ask for the three sentences. Then read the card Why a magnet holds coin steel and not a steel plate together.  
+  *Parent says:* It's the same steel all along the handle. So what could have happened at dot 1?  
+  *Child mode:* Look at your table. Did dot 1 change? After how many bends? And what did dot 2 do? Say what you thought would happen, what you saw, and why you think it happened.
+  - Ask: Why could one place answer differently, when the spoon is the same steel everywhere? (good: The bending changed how the atoms sit there.; The metal was squeezed and pulled at the bend.)
+  - Note: If nothing changed, the spoon may be of a steel that keeps its packing, or the bends were too small. That's a real result too. Some steels have so much nickel that bending can't change them. When steel is bent hard, its layers of atoms are pushed along each other. In some kinds of spoon steel a part of the atoms then drops into the other packing, the one of a nail. If enough of them do, a magnet begins to hold on there.
+  - Check: After many bends a magnet holds a little at the bend, and nowhere else on the spoon. What is the best explanation? → **At the bend the iron atoms are now packed differently**
 
 ## Activities
 ### a1 · Four Coins and a Magnet (12 min)
-- **record:** Make a list of the four coins. Next to each, write 'lifted' or 'not lifted', and your guess. Or lay the coins in two heaps, lifted and not lifted, and take a photo.
+- **safety:** Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts.
+- **record:** Write the four coins in a list. Beside each, write your guess and then "lifted" or "not lifted".
 - **s1 (3 min)**  
-  *Parent does:* 1. Lay the four coins in a row. 2. Ask which coins the magnet will lift. 3. Write each guess and its reason.  
-  *Parent says:* Look at these four coins. All are metal. Which will the magnet lift? Why do you think so?  
-  *Child mode:* Which coins will the magnet lift? Write a guess under each. Say why.
-  - Ask: Why do you think so? (good: All metal coins stick to magnets.; Silver-coloured ones are steel.; Only the big ones stick.)
-  - Note: Do not correct the guesses. Many children say all four, or none.
+  *Parent does:* Lay out the four coins. Let your child guess for each one and give a reason.  
+  *Parent says:* All four are metal. What do you think the magnet will do?  
+  *Know this first:* A magnet is a thing that pulls some other things towards itself. Which ones? That's what you're going to find out, and you don't need to know anything about it yet. We write the guess down first, because once we've seen the answer it's hard to remember what we really thought.  
+  *Child mode:* Put a one-rupee, a two-rupee, a golden five-rupee and a ten-rupee coin in a row. Which of them will the magnet lift? Write your guess for each coin, and why you think so.
+  - Ask: Why do you think so? (good: Coins are metal, and magnets pull metal.; The silver ones look like steel.; The big ones are too heavy.)
+  - Note: Please don't say whether the guesses are right. Many children say all four, and some say none.
 - **s2 (4 min)**  
-  *Parent does:* 1. Touch the magnet to the first coin. 2. Lift the magnet 5 centimetres. 3. Write 'lifted' or 'not lifted'. 4. Do the same for the other three.  
-  *Parent says:* Touch the magnet to each coin. Lift it slowly. Write what happens to each coin.  
-  *Child mode:* Touch the magnet to each coin. Lift it up. Write what happened.
-  - Note: Expect the one-rupee and two-rupee coins to be lifted. The golden five-rupee and the ten-rupee coin stay on the table. An old coin may differ.
+  *Parent does:* Touch the magnet to each coin, lift it slowly and write down what happens.  
+  *Parent says:* Slowly, and watch what the coin does. Now the next one.  
+  *Child mode:* Touch the magnet to the first coin and lift the magnet slowly. Does the coin come along? Write "lifted" or "not lifted" beside your guess. Do the same with the other three coins.
+  - Note: Today's one-rupee and two-rupee coins come up. The golden five and the ten stay on the table. If one of your coins does something else, it may be an old one, and that's worth a closer look later.
 - **s3 (5 min)**  
-  *Parent does:* 1. Compare the results with the guesses. 2. Ask the question below. 3. Say that the next activities find out what is different about the coins.  
-  *Parent says:* Say what you thought would happen, what you saw, and why it happened.  
-  *Child mode:* What did you think would happen? What did you see? Why do you think so?
-  - Ask: All four coins are metal. Why did the magnet lift only two? (good: They are made of different metals.; Some coins have iron in them and some do not.)
-  - Check: A magnet lifts a one-rupee coin and leaves a five-rupee coin. What does that show? → **The two coins are different metals**
+  *Parent does:* Compare the results with the guesses and collect ideas about the reason.  
+  *Parent says:* What do you think is different about the coins that stayed on the table?  
+  *Child mode:* Which of your guesses were right? All four coins are metal, and still the magnet treated them differently. What could be the reason? Say what you thought would happen, what you saw, and why you think it happened.
+  - Ask: Why did the magnet lift only some of them? (good: They're made of different metals.; Some have iron in them and some don't.)
+  - Note: Today's ones and twos are steel, which is mostly iron. The golden five and the ten are mostly copper. Metal isn't one single stuff. Iron, copper, aluminium and gold are all metals, and they're as different from each other as rice and dal, which are both food.
+  - Check: A magnet lifts a one-rupee coin and leaves a golden five-rupee coin. What does that show? → **The two coins are made of different metals**
 ### a2 · Two Nails, Then the T Test (20 min)
-- **record:** Write which bar was the magnet, and why that bar's end held on to the other bar's middle. Take a photo of the T test, or draw it.
+- **safety:** Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts.
+- **record:** Draw the two Ts and write how strong the pull was in each. Then write which bar was the magnet and how you know.
 - **s1 (5 min)**  
-  *Parent does:* 1. Lay two nails side by side, 2 centimetres apart. 2. Push them slowly together. 3. Then touch one nail to the magnet and hold a paper clip to the nail.  
-  *Parent says:* First, put two nails side by side. Do they pull on each other? Then put one nail on the magnet. Can that nail lift a paper clip?  
-  *Child mode:* Push two nails together. Do they pull? Touch a nail to the magnet. Try a clip.
-  - Ask: The nail lifted a clip while it touched the magnet. What happens when the magnet is taken away? (good: The clip falls off.; The nail stops being a magnet, or nearly stops.)
-  - Note: Two nails give nothing. A nail touching a strong magnet lifts a clip or two. Taking the magnet away drops most of them. Plain steel keeps very little.
+  *Parent does:* First the two nails alone, then a nail and a clip, then the nail while it hangs from the magnet. At the end take the magnet away from the nail.  
+  *Parent says:* Is the nail a magnet? How can you tell?  
+  *Know this first:* A magnet pulls things made of iron or steel. And two magnets pull each other or push each other away. So if the nails were magnets, you'd feel something when they come close.  
+  *Child mode:* Lay two nails side by side, about 2 centimetres apart, and push them slowly together. Do they pull each other? Hold a nail over a paper clip. Does it lift the clip? Now let the magnet hold one nail at its end, and touch the other end of this nail to the clip. What happens? Then pull the magnet off the nail.
+  - Ask: What happens to the clip when you take the magnet away from the nail? (good: It falls off.; The nail isn't a magnet any more, or hardly.)
+  - Note: New nails do nothing to each other. While the nail touches the magnet it lifts a clip or two, and when the magnet goes away they drop. If the nail still holds a clip afterwards, a little of the magnetism has stayed in it, and it goes away if you drop the nail on the floor a few times.
 - **s2 (4 min) · grown-up needed**  
-  *Parent does:* 1. Out of your child's sight, wrap the magnet in paper. 2. Wrap a nail or screw of the same size in paper. 3. Shuffle the two bars and call them bar A and bar B.  
-  *Parent says:* Both bars look the same. One is a magnet and one is a plain steel bar. How could we tell without opening them?  
-  *Child mode:* Two wrapped bars look the same. One is a magnet. How could you tell?
-  - Note: Use a nail about as long as the magnet. Any ideas are welcome. If your child suggests holding a clip to each bar, try it. Both bars will lift a clip, so that test cannot tell them apart.
+  *Parent does:* Wrap the magnet and the bolt in several layers of paper each, so that they look and feel alike. Call them A and B, and remember which is which. Put everything else away, and ask for ideas.  
+  *Parent says:* One of these is a magnet and the other is only steel. And you have nothing else. What could you try?  
+  *Child mode:* Close your eyes while a grown-up wraps the bar magnet in paper, and the bolt too, so that both look the same. They're called bar A and bar B. Now the clips and nails go away. You have only these two bars. How could you find out which one is the magnet?
+  - Note: Your child will probably hold the two together, and they pull. But that happens whichever one is the magnet, so it doesn't help yet. With a clip it would be easy, because only the magnet lifts it. That's why the clips are put away.
 - **s3 (6 min)**  
-  *Parent does:* 1. Touch the end of bar A to the middle of bar B, like the letter T. Feel for a pull. 2. Now touch the end of bar B to the middle of bar A. 3. Write which pull was stronger.  
-  *Parent says:* A bar magnet pulls hardest at its ends and least in its middle. So one T should pull more than the other.  
-  *Child mode:* Make a T with the two bars. Feel the pull. Swap the bars. Feel again.
-  - Ask: In which T did the bars hold on harder? (good: When the magnet's end touched the other bar's middle.; The bar that held on at its end is the magnet.)
-  - Note: The magnet's end touching the other bar's middle holds firmly. The plain bar's end touching the magnet's middle pulls only faintly. When you have decided, unwrap the bars to check which one is the magnet.
+  *Parent does:* Make both Ts and compare. A with its end on the middle of B, and then B with its end on the middle of A.  
+  *Parent says:* Is one T holding on better than the other?  
+  *Know this first:* A bar magnet doesn't pull equally everywhere. It pulls strongly at its two ends and hardly at all in its middle. The steel bar has no such strong ends. So if the end of a bar holds on well to the middle of the other one, what kind of bar must it be?  
+  *Child mode:* Make a letter T. Touch the end of bar A to the middle of bar B, pull it away slowly and feel how well it holds. Now swap them, and touch the end of bar B to the middle of bar A. In which T was the pull stronger? So which bar do you think is the magnet?
+  - Ask: In which T did the bars hold on better? (good: When the end of the magnet touched the middle of the other bar.; So the bar that held on with its end is the magnet.)
+  - Note: Hold the middle as exactly as you can. Close to the ends the magnet is strong again, and then both Ts pull.
 - **s4 (5 min)**  
-  *Parent does:* 1. Unwrap both bars. 2. Check the answer. 3. Ask why the magnet's middle is weak and its end is strong.  
-  *Parent says:* Say what you thought would happen, what you saw, and why it happened. Which bar was the magnet?  
-  *Child mode:* Unwrap the bars. Were you right? Say why the T test works.
-  - Check: In a T test, the end of bar A holds firmly to the middle of bar B. Which bar is the magnet? → **Bar A**
+  *Parent does:* Unwrap the bars and let your child explain the T test in their own words.  
+  *Parent says:* How would you explain this to a friend who wasn't here?  
+  *Child mode:* Take off the paper and look. Were you right? Now explain it to somebody: why does one T hold on and the other one hardly?
+  - Check: In a T test the end of bar A holds firmly to the middle of bar B. Which bar is the magnet? → **Bar A**
 ### a3 · Same Coins, Two Patterns (25 min)
-- **record:** Take a photo of both patterns, or draw them. Write how many neighbours the middle coin touched in each, and how many coins fitted inside the square.
+- **record:** Draw both patterns. Beside each write how many coins touch the middle coin, and how tall the four rows are.
 - **s1 (5 min)**  
-  *Parent does:* 1. Draw a square 10 centimetres by 10 centimetres on the paper. 2. Lay coins inside it in straight rows and columns. 3. Count the coins touching one middle coin. 4. Count the coins inside the square.  
-  *Parent says:* Pattern A: straight rows and columns. Count the neighbours of one middle coin. Count all the coins inside the square.  
-  *Child mode:* Lay coins in straight rows. Count the neighbours of a middle coin.
-  - Note: A middle coin in straight rows touches 4 others. Coins that cross the line of the square do not count as inside.
+  *Parent does:* Make 4 straight rows of 4 coins, all touching. Count the neighbours of a middle coin and measure how tall the four rows are together.  
+  *Parent says:* Pick a coin that isn't at the edge. How many others does it touch?  
+  *Know this first:* Everything is made of atoms, and they're far too small to see. In a metal they sit very close together in a regular pattern, one beside the other, row after row. So we let each coin be one atom. Real atoms also have neighbours above and below, and our coins lie flat on the table, so this shows only a part of it.  
+  *Child mode:* Lay 16 coins in 4 rows of 4. Each coin touches the next one in its row, and each row lies exactly under the one above, so you get straight lines both ways. Choose a coin in the middle and count how many others touch it. Then measure from the top edge of the first row to the bottom edge of the last one, and write both numbers down.
+  - Note: A middle coin touches 4 others. The four rows are 4 coins tall, so with coins of 2 centimetres it's 8 centimetres. Four coins at the corners come close, but they don't touch.
 - **s2 (5 min)**  
-  *Parent does:* 1. Pick up the coins. 2. Lay them again in rows, with every second row shifted half a coin sideways. 3. Count the neighbours of a middle coin. 4. Count the coins inside the square.  
-  *Parent says:* Pattern B: shift every second row. Now count the neighbours of a middle coin. Count the coins inside the square.  
-  *Child mode:* Shift every second row by half a coin. Count the neighbours. Count the coins.
-  - Ask: Both patterns use the same coins. What is different? (good: Each coin touches 6 neighbours, not 4.; More coins fit in the same square.)
-  - Note: A middle coin now touches 6 others, and usually one or two more coins fit in the same square. Real iron atoms are packed in three dimensions. There the two patterns have 8 and 12 neighbours.
+  *Parent does:* Shift the second and the fourth row by half a coin and close the gaps. Count and measure again.  
+  *Parent says:* They're the same 16 coins. What changed?  
+  *Child mode:* Guess first: if you push every second row half a coin to the side, will the four rows together be taller, shorter or the same? Now do it. Slide the rows up until each coin sits in the gap between two coins of the row above. Count the neighbours of a middle coin again and measure the four rows.
+  - Ask: It's the same 16 coins. What is different now? (good: Each middle coin touches 6 others and not 4.; The rows are less tall, so the coins are packed more tightly.)
+  - Note: A middle coin now touches 6. The four rows are a little more than three and a half coins tall, about 7.2 centimetres with coins of 2 centimetres. In real steel the two packings have 8 and 12 neighbours, because there are some above and below too.
 - **s3 (8 min)**  
-  *Parent does:* 1. Make pattern A again with 9 coins in 3 rows of 3. 2. The rule: two touching coins must show different faces, one heads and one tails. 3. Try to follow the rule. 4. Then try it in pattern B with 3 coins that all touch one another.  
-  *Parent says:* Here is a rule. Every two coins that touch must show different faces. Does the rule work in pattern A? Does it work for a triangle of three touching coins?  
-  *Child mode:* Touching coins must show different faces. Try it in rows. Try it in a triangle.
-  - Ask: Why can three touching coins never follow the rule? (good: Each coin must differ from both the others, but there are only two faces.; Two of the three must show the same face.)
-  - Note: In rows, you can alternate faces like a chess board. In a triangle of three touching coins there are only two faces, so two coins must match. This is a model of one thing only: a pattern can make a rule easy or impossible. It is not how steel works. In steel the rule between neighbours is different, and it is hard to work out.
+  *Parent does:* First try the rule with 9 coins in straight rows, then with 3 coins that all touch each other. Give your child time to turn the coins in the triangle again and again.  
+  *Parent says:* Try turning another one. Is there any way that it works?  
+  *Know this first:* Why such a strange rule? Each iron atom is a tiny magnet, and a magnet points somewhere. Our coins can point up (the number) or down (the other side). Atoms that sit close together push each other to point a certain way. In some metals neighbours want to point the same way, and in others they want to point opposite ways. We play the second kind here, because there you can see best what a pattern can do.  
+  *Child mode:* Here's a rule: two coins that touch must not show the same side. So if one shows its number, every coin that touches it must show the other side. Take 9 coins and try it in 3 straight rows of 3. Does it work for all of them? Now take only 3 coins and push them together so that each one touches both others. Try the rule again. What happens?
+  - Ask: Why can't three coins that all touch ever follow the rule? (good: There are only two sides, so two of the three must show the same one.; If I turn one, it's wrong with another one.)
+  - Note: In straight rows it works like a chessboard, number, other side, number, other side. In the triangle it can't work, because three coins have to share two sides. In the steel of a plate it's more mixed up than in our game. Some neighbours push to the same way and some to the opposite way. But the trouble is the same: in the tight packing there are triangles everywhere, and the atoms can't all be satisfied.
 - **s4 (7 min)**  
-  *Parent does:* 1. Ask for the three sentences. 2. Ask what the coins stand for. 3. Only then read 'Why a magnet attracts coin steel and not kitchen steel' together.  
-  *Parent says:* Say what you thought would happen, what you saw, and why it happened. The same coins gave two patterns. What could the coins stand for?  
-  *Child mode:* Say what you thought would happen. Say what you saw. Say why it happened.
-  - Ask: The coins did not change. What changed? (good: The pattern.; How many neighbours each coin touched.)
-  - Check: Coin steel and kitchen steel hold the same iron atoms. What can make them answer a magnet differently? → **The atoms are packed in a different pattern**
+  *Parent does:* Ask what the coins stood for and what the two patterns could mean for steel. Then read the card Why a magnet holds coin steel and not a steel plate again, if you like.  
+  *Parent says:* What were our coins supposed to be? And what does that tell us about the plate?  
+  *Child mode:* Put the two patterns beside each other in your mind. What stayed the same and what changed? Now think of a one-rupee coin and a steel plate. Both are mostly iron, and a magnet pulls the coin but not most plates. What could your patterns have to do with that?
+  - Ask: The coins didn't change. So what did? (good: The pattern.; How many neighbours each coin has.)
+  - Note: In the coin each iron atom has 8 nearest neighbours, and these push each other to point the same way. In most plates each iron atom has 12, packed more tightly, and there they can't agree. When they all point the same way, a magnet finds a lot to pull. When they point anyhow, they cancel each other.
+  - Check: Coin steel and the steel of a plate have the same iron atoms in them. What makes a magnet treat them differently? → **The atoms are packed in another pattern**
 ### a4 · Fool the Magnet Test (20 min)
-- **record:** Make a table of five balls. Write your guess for each ball, the magnet's answer, and what was inside.
+- **safety:** Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts. Close the safety pin before you wrap it.
+- **record:** Make a table with five rows. For each ball write what the magnet said, your guess, and what was really inside.
 - **s1 (5 min) · grown-up needed**  
-  *Parent does:* 1. Out of your child's sight, wrap a one-rupee coin, the pin and the pebble each in one sheet of foil. 2. Wrap the golden five-rupee coin in one sheet. 3. Wrap the second one-rupee coin in four sheets, crumpled into a fat ball with the coin in the middle. 4. Number the five balls.  
-  *Parent says:* I have hidden five things in foil balls: two one-rupee coins, a golden five-rupee coin, a steel pin and a pebble. I will not say which is which. Which balls will the magnet say yes to?  
-  *Child mode:* Five things are hidden in foil. Which will stick to the magnet? Guess.
-  - Note: You need two one-rupee coins. One goes in ball 1, wrapped in a single sheet of foil. The other goes in ball 5, wrapped in four sheets, until the ball is about as big as a walnut. Keep a note of what is in each ball.
+  *Parent does:* Out of your child's sight, wrap a one-rupee coin, the five-rupee coin, the closed pin and the stone in one small piece of foil each. Wrap the second one-rupee coin in the four big pieces, one after the other, with the coin right in the middle. Scrunch them loosely, so that this ball is about as big as a lemon. Put the balls on paper with the numbers 1 to 5, in any order, with the big one as number 5.  
+  *Parent says:* I've hidden five things, and I won't say which is where. What will the magnet tell you?  
+  *Know this first:* Foil is aluminium, and that's a metal too. But a magnet pulls only some metals, like iron and most things made of steel, so try the foil first. Then you know what the foil itself does, and if a ball is pulled you can work out why.  
+  *Child mode:* Look away while a grown-up hides five things in foil balls: two one-rupee coins, a golden five-rupee coin, a closed safety pin and a stone. The balls get the numbers 1 to 5. Before you test, try the magnet on a flat piece of foil. Does it pull the foil? And which balls do you think it will pull?
+  - Note: Write down for yourself what is in each ball. The thick one is the important one. If it's as big as a lemon, about 6 centimetres across, the coin is around 2 centimetres or more from the magnet, and a magnet gets weak quickly when you move it away. Don't press it small. The small balls should have only a thin layer of foil, so that the magnet gets close. Crumple their edges a bit, so that nobody can see the shape of a coin.
 - **s2 (7 min)**  
-  *Parent does:* 1. Touch the magnet to ball 1. 2. Pull it away slowly. 3. Write yes, weak or no. 4. Do the same for balls 2 to 5. 5. Write a guess for what is inside each one.  
-  *Parent says:* Test each ball. Write yes, weak or no. Then guess what is inside each ball.  
-  *Child mode:* Touch the magnet to each ball. Write yes, weak or no. Guess what is inside.
-  - Ask: A ball says yes. Does that tell you what the ball is made of? (good: No. It only says there is something magnetic inside.; It could be a coin or a pin.)
-  - Note: Balls with the one-rupee coin in one sheet and with the pin should cling. The golden five-rupee coin and the pebble should not. The thick ball may give only a weak answer, or none.
+  *Parent does:* Test the balls one by one, write yes, weak or no, and then a guess for each.  
+  *Parent says:* This one says yes. What could be in it? Is there more than one answer?  
+  *Child mode:* Touch the magnet to ball 1 and pull it away slowly. Does it hold? Write yes, weak or no. Test all five balls in the same way. Then write beside each one what you think is inside.
+  - Ask: A ball says yes. Do you know now what's in it? (good: No, only that there's something magnetic inside.; It could be a coin or the pin.)
+  - Note: The thin ball with the one-rupee coin and the one with the pin hold on. The golden five and the stone don't. The thick ball answers only weakly or not at all.
 - **s3 (8 min)**  
-  *Parent does:* 1. Unwrap each ball. 2. Compare with your guess. 3. Ask the questions below. 4. Count how many guesses were right.  
-  *Parent says:* Unwrap the balls. Which guesses were right? Which ball fooled the magnet? Say what you thought would happen, what you saw, and why it happened.  
-  *Child mode:* Unwrap the balls. Which guesses were right? Which ball fooled the magnet?
-  - Ask: Ball 5 held a one-rupee coin. Why might it have said no or weak? (good: The coin was too far inside.; The thick foil kept the coin too far from the magnet.)
-  - Ask: A ball of foil clung to the magnet. Foil is not magnetic. Why did it cling? (good: A magnetic thing was hidden inside.; A steel coin or pin was inside.)
-  - Check: A magnet says 'no' to a thing. What can you be sure of? → **Nothing magnetic is within its reach**
+  *Parent does:* Open the balls and compare. Talk about the thick ball most of all.  
+  *Parent says:* The magnet didn't lie to us. So why did we get this one wrong?  
+  *Child mode:* Now open all the balls. Which guesses were right? Is there a ball where the magnet let you down? Say what you thought would happen, what you saw, and why you think it happened.
+  - Ask: There was a one-rupee coin in the thick ball. Why did the magnet say no, or only weak? (good: The coin was too far inside.; The foil kept the magnet away from it.)
+  - Ask: A ball of foil stuck to the magnet, and a magnet doesn't pull foil. So why did it stick? (good: There was steel inside.; The magnet pulled the coin or the pin, and the foil came along.)
+  - Note: A magnet is strong when it touches a thing, and a little further away it gets weak very quickly. So it can only answer for what is close to it.
+  - Check: A magnet says no to a thing. What can you be sure of? → **The magnet found nothing it could pull close enough**
 ### a5 · Read the Stamp: 304, 202 and 430 (25 min)
-- **record:** Make a table: the vessel, the stamp, and the magnet's answer (yes, weak or no). Then circle every vessel where the stamp and the magnet seem to disagree.
+- **safety:** Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts.
+- **record:** Make a table with the vessel, the stamp, your guess, and the magnet's answer: yes, weak or no. Put a ring around every vessel where the stamp and the magnet don't agree.
 - **s1 (8 min)**  
-  *Parent does:* 1. Collect 5 or more steel things. 2. Turn each over and find any stamp. 3. Copy the stamp, such as SS 304, 18/8, 202 or 430. 4. Mark 'no stamp' if there is none.  
-  *Parent says:* Most stainless steel has a number or a stamp such as 304, 202, 430 or 18/8. Let's find the stamps in our kitchen.  
-  *Child mode:* Turn each steel thing over. Find the stamp. Copy it into a table.
-  - Note: Many vessels carry no stamp at all. Stamps on cheap vessels are not always true. A magnet cannot prove the stamp, but it can show that something is wrong. Meaning of the stamps: 304 or 18/8 holds about 18 parts chromium and 8 parts nickel in 100, and a magnet hardly attracts it. 202 holds less nickel and more manganese, and a magnet attracts it faintly or not at all. 430 holds chromium and no nickel, and a magnet attracts it.
+  *Parent does:* Turn over at least 5 steel things, look for a stamp and copy it into the table.  
+  *Parent says:* There are secret numbers under our plates. Can you find one?  
+  *Know this first:* There are many kinds of stainless steel, and each kind has a number, a bit like the number of a bus. Steel makers in America chose these numbers long ago, and people use them in many countries now. SS stands for stainless steel. And 18/8 is a short recipe: in 100 parts of this steel there are 18 parts of chromium and 8 parts of nickel, and nearly all the rest is iron.  
+  *Child mode:* Collect 5 or more steel things from the kitchen: plates, tumblers, tiffin boxes, spoons. Turn each one over and look for a stamp, a small number pressed into the metal, like 304, 202, 430 or 18/8. Copy it into a table. If there isn't any, write "no stamp".
+  - Note: Many vessels have no stamp at all, and on cheap ones it isn't always true. 18/8 and 304 are about the same steel.
 - **s2 (4 min)**  
-  *Parent does:* 1. Ask which stamps your child expects the magnet to attract. 2. Write the guess for each stamp. 3. Write the reason.  
-  *Parent says:* Which of these steel things will the magnet attract? Which will it leave? Why do you think so?  
-  *Child mode:* Which steel things will stick? Write a guess for each. Say why.
-  - Ask: Why do you think so? (good: All steel has iron in it.; Steel plates did not stick before.)
-  - Note: Do not correct the guesses. In Can You Tell by Looking?, a steel plate gave no answer and a one-rupee coin gave yes.
+  *Parent does:* Let your child guess for each thing and write it down.  
+  *Parent says:* They're all steel. Do you think the magnet will treat them all the same?  
+  *Child mode:* Which of these things do you think the magnet will pull? Write a guess for each one, and why.
+  - Ask: Why do you think so? (good: Steel has iron in it, so all of them.; The plate didn't stick last time.)
 - **s3 (8 min)**  
-  *Parent does:* 1. Touch the magnet to the base of each vessel. 2. Test the side. 3. Test the rim. 4. Write yes, weak or no for each spot.  
-  *Parent says:* Test three spots on each: the base, the side and the rim. Write yes, weak or no for each spot.  
-  *Child mode:* Touch the magnet to the base, side and rim. Write yes, weak or no.
-  - Note: Rims, bases and handles are often pressed or welded, and can answer differently from a flat side. If two spots give different answers, write both.
+  *Parent does:* Test three places on each vessel, the bottom, the side and the rim, and write down all three answers.  
+  *Parent says:* Does the rim say the same as the side?  
+  *Know this first:* Why three places? When a vessel is made, a flat sheet of steel is pressed and bent into shape, and the rim and the bottom are bent the most. In some kinds of steel that changes what a magnet does there. And some vessels have a bottom made from another metal.  
+  *Child mode:* Touch the magnet to the bottom of the first vessel, then to its side, and then to its rim. Pull it away slowly each time. Write yes, weak or no for all three places. Do this with every vessel.
+  - Note: If two places give different answers, write both.
 - **s4 (5 min)**  
-  *Parent does:* 1. Line up the table. 2. Find the vessels where stamp and magnet agree. 3. Find the ones where they seem to disagree. 4. Ask the question below.  
-  *Parent says:* Say what you thought would happen, what you saw, and why it happened. Where do the stamp and the magnet disagree?  
-  *Child mode:* Line up your table. Which vessels agree, and which seem to disagree?
-  - Ask: A vessel is stamped 304 but a magnet clings strongly to it. What could that mean? (good: The stamp may be wrong.; It may be a different steel, such as 430.)
-  - Check: A magnet sticks to a steel vessel stamped 304. What is the best conclusion? → **The vessel is probably not the steel it says**
+  *Parent does:* Go through the table and look for vessels where the stamp and the magnet don't agree.  
+  *Parent says:* What would you think if 304 was written on it and the magnet stuck like glue?  
+  *Know this first:* 304 and 202 have nickel or manganese in them, and these make the iron atoms pack in a way where a magnet finds nothing to hold. 430 has chromium but no nickel. There the atoms are packed as in a nail, and the magnet holds on. None of this tells you which steel is better. 304 is very good against rust, and 430 works on an induction stove.  
+  *Child mode:* Now compare the stamps with what the magnet said. A magnet should hardly pull 304 and 18/8. It should pull 202 only a little or not at all. And it should hold on well to 430. Is there a vessel where the stamp and the magnet don't agree? Put a ring around it.
+  - Ask: It says 304, and the magnet holds on very well. What could that mean? (good: The stamp may be wrong.; It may be another steel, like 430.)
+  - Note: If the magnet pulls only a little at the rim, that's normal for 304, because the rim was bent when the vessel was made.
+  - Check: 304 is stamped on a vessel, and a magnet holds on to it very well everywhere. What is the best conclusion? → **It's probably not the steel that the stamp says**
 
 ## Projects
 ### p1 · The Coin Sorter: build a machine that sorts by metal (60 min, 3 days)
-- **safety:** A grown-up cuts the cardboard and the box. Keep small magnets and coins away from children under three.
-- **record:** Draw your machine, or take a photo of it. Write the run results in a table: the coins run, the coins sorted correctly and the mistakes. Write the percentage correct for each run, and what you changed.
-- **schedule:** day 1: Build the slope and fix the magnet under it. Test it with 5 coins. (20 min); day 2: Run all 20 coins through twice. Write down every mistake. (20 min); day 3: Fix the biggest problem, run the coins again, and work out the percentage sorted correctly. (20 min)
+- **safety:** A grown-up cuts the card. Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts.
+- **record:** Draw your machine. Make a table with one row for each run: how many coins went down, how many were sorted right, and how many mistakes there were. Write what you changed before the last run.
+- **schedule:** day 1: Build the slope, put the magnet under it and try it with 5 coins. (20 min); day 2: Send all 20 coins down twice and write down every mistake. (20 min); day 3: Change one thing, send the coins down again and work out the percentage. (20 min)
 - **s1 (20 min) · grown-up needed**  
-  *Parent does:* Day 1. 1. A grown-up tapes the slope inside the box at about 30 degrees. 2. Tape the magnet under the slope, halfway down. 3. Put one cup at the bottom of the slope and one at its side. 4. Test it with 5 coins.  
-  *Parent says:* We build a coin sorter. A coin slides down a slope. A magnet under the slope stops the coins it attracts. Which coins do you think will stop?  
-  *Child mode:* Build a slope. Tape a magnet under it. Put a cup at the bottom. Try 5 coins.
-  - Note: If the magnet is too weak, steel coins slide over it without stopping. Tape a second magnet on top of the first. If the slope is too steep, even steel coins slide past. Try a slope of 30 degrees. That is about as steep as a normal staircase.
+  *Parent does:* Day 1. Help your child fix the slope, 20 centimetres long with its upper end 10 centimetres higher, and tape the magnet under the middle. One cup stands at the bottom and one beside the box.  
+  *Parent says:* What should happen to a steel coin when it gets to the magnet?  
+  *Know this first:* On a steep slope a coin slides down by itself, because its weight pulls it down more than the rubbing holds it back. The magnet pulls a steel coin down onto the card, so it rubs much more, and if the magnet is strong enough the coin stops. 
+
+The 10 centimetres are our choice. If the slope is too flat, nothing slides, and if it's too steep, even a steel coin doesn't stop.  
+  *Child mode:* Lean the card inside the box so that it makes a slope, with the upper end 10 centimetres higher than the lower one. Tape it at the top and the bottom. Tape the magnet under the card, in the middle of the slope. Put a cup at the lower end, and a second cup beside the box. Now let 5 coins slide down flat, one after the other. Which ones stop?
+  - Tried it? See why: The magnet doesn't pull coins that are mostly copper, so they slide on. Today's one-rupee and two-rupee coins are steel, and the golden five and the ten are mostly copper.
+  - Note: If steel coins slide over the magnet, use thinner card, put a second magnet under the first, or make the slope a little flatter. If no coin slides at all, make it steeper. It's about as steep as a staircase.
 - **s2 (20 min)**  
-  *Parent does:* Day 2. 1. Count 20 coins. 2. Run them down one at a time. 3. A coin that stops above the magnet counts as 'steel'. 4. Write down every coin that went to the wrong cup. 5. Run all 20 again.  
-  *Parent says:* Today we test the sorter. Run all 20 coins, one at a time. Write down every mistake.  
-  *Child mode:* Run 20 coins, one at a time. Write down every mistake.
-  - Ask: Which coins made a mistake? What do they have in common? (good: An old coin of a different metal.; A coin that slid too fast.; A coin that stuck on the cardboard.)
-  - Note: A one-rupee or two-rupee coin that slides past the magnet is a mistake of the machine. A five-rupee coin that sticks is rare. If a coin stops for the wrong reason, such as a rough patch on the cardboard, write that too.
-  - Wait: Do this the day after you build
+  *Parent does:* Day 2. Run all 20 coins twice, one at a time. Write down each coin that ended in the wrong cup, and why you think it did.  
+  *Parent says:* Is that the coin's fault or the machine's?  
+  *Child mode:* Count out 20 coins. Let them slide down one at a time. If a coin stops over the magnet, take it off and put it in the cup beside the box. That's the cup for steel. The others fall into the cup at the bottom. When all 20 are through, look into both cups and write down every coin that's in the wrong one. Then do it all once more.
+  - Ask: Which coins went wrong? Do they have something in common? (good: It was an old coin, made of another metal.; It went too fast.; It got stuck on a rough place.)
+  - Note: A steel coin that slides past is a mistake of the machine. If a golden coin stops, look for tape or a rough place in its way. An old two-rupee coin with corners slides past because it isn't steel, so the machine is right about the metal.
+  - Wait: Do this the day after you build it
 - **s3 (20 min)**  
-  *Parent does:* Day 3. 1. Look at the mistakes. 2. Pick the biggest problem. 3. Change one thing, such as the slope, the magnet or the cardboard. 4. Run the 20 coins again. 5. Work out the percentage correct for each run.  
-  *Parent says:* Which mistake happened most? Change one thing to fix it. Run all 20 coins again. Say what you thought would happen, what you saw, and why it happened.  
-  *Child mode:* Change one thing. Run 20 coins again. Work out the percentage correct.
-  - Ask: Why change only one thing at a time? (good: Then you can tell which change helped.; It keeps the test fair.)
-  - Note: Percentage correct is the number right, divided by 20, times 100. For 18 right it is 90 percent. Praise a change that made the sorter worse, if your child can say why.
-  - Check: A sorter stops 8 of 10 steel coins and lets 2 pass. What is the percentage of steel coins sorted correctly? → **80 percent**
+  *Parent does:* Day 3. Choose the biggest problem, change one thing, run the coins again and work out the percentages.  
+  *Parent says:* What did you change, and what do you think it will do?  
+  *Know this first:* Percent means "out of 100". If 18 of 20 coins were right, how many would it be out of 100? 100 is five times as many as 20, so it's 18 times 5, which is 90. We say 90 percent. With percent you can compare your machine with one that was tested with another number of coins.  
+  *Child mode:* Which mistake happened most? Think of one thing that you could change: how steep the slope is, the magnet, or how smooth the card is. Change only that, and send the 20 coins down again. Then work out the percentage for each run: divide the coins that were sorted right by 20 and multiply by 100. Did your change help?
+  - Ask: Why should you change only one thing? (good: Then I know what helped.; If I change two things, I don't know which one it was.)
+  - Note: If the machine got worse, that's fine too, as long as your child can say why.
+  - Check: A sorter stops 8 of 10 steel coins and lets 2 slide past. What percentage of the steel coins did it sort right? → **80 percent**
   - Wait: Do this on the third day
 
 ## Challenges
 ### c1 · Beat the Cheat: catch a steel washer that looks like a coin (35 min)
-- **problem:** A steel washer, the size of a coin, is dropped into the sorter. The magnet stops it, as it stops a one-rupee coin. Add a second test to the sorter so that real one-rupee and two-rupee coins pass, and the washer or any other steel disc is thrown out.
-- **your turn:** Now invent your own second test. Test it with 10 real coins and the washer. Draw it or take a photo of it, and write how many mistakes it made.
-- **constraints:** Real one-rupee and two-rupee coins must still pass.; Use only things from home: cardboard, tape, scissors and a ruler.; Measure the width of every coin and the washer, in millimetres, before you design.; Test with 10 real coins and the washer. Write down every mistake.
-- **general:** Cut a slot in the cardboard just wider than a one-rupee coin, so that wider discs cannot pass.; Cut a slot just narrower than a two-rupee coin, so that wider discs fall out.; Put a ruler gap above the slope, and let only discs of the right width roll through.
-- **creative:** Listen: drop each coin on a steel plate, and compare the sound with the sound of the washer.; Weigh: balance each disc against a pile of five other coins on a ruler seesaw, and compare.; Add a ramp so that a disc must roll through a narrow gate on its edge.
+- **problem:** Somebody drops a steel washer into your sorter. (A washer is a flat metal ring that goes under the head of a screw.) The magnet stops it like a one-rupee coin. Add a second test, so that real one-rupee and two-rupee coins get through and the washer doesn't.
+- **safety:** Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts.
+- **your turn:** Now invent your own test. Try it with 10 real coins and the washer, draw it, and write how many mistakes it made.
+- **constraints:** Real one-rupee and two-rupee coins must still get through.; Use only things you have at home, like card, tape, scissors and a ruler.; Measure how wide the coins and the washer are, in millimetres, before you plan anything.; Test with 10 real coins and the washer, and write down every mistake.
+- **general:** A slot a little wider than your widest coin. Coins go through it and a wider washer gets stuck.; A slope with a hole a little narrower than your narrowest coin. Coins slide over the hole, and a smaller washer falls through.; A rule with a pencil tip: if the tip goes through the middle, it's a washer and not a coin.
+- **creative:** Listen: drop a coin and the washer on a steel plate. Do they sound the same?; Weigh: put the washer on one end of a ruler that balances on a pencil, and a coin on the other end.; Let everything roll on its edge through a narrow gate that only a coin can pass.
 - **s1 (8 min)**  
-  *Parent does:* 1. Read the problem together. 2. Measure the width of each coin and the washer in millimetres. 3. Write the widths in a row. 4. Ask the question below.  
-  *Parent says:* The magnet cannot tell a steel coin from a steel washer. How else could a machine tell them apart? Which idea do you think will work best?  
-  *Child mode:* A magnet cannot tell a washer from a coin. What else could tell them apart?
-  - Ask: What differs between a coin and a washer that is the same steel? (good: The width.; The weight.; The hole in the middle.; The sound when dropped.)
-  - Note: Real vending machines check several things at once, such as size, weight, how the coin carries electricity and how it answers a magnet. A washer has a hole, so the hole test is easy. Pick a washer without a hole or a flat steel disc if you can.
+  *Parent does:* Measure each coin and the washer across the middle, in millimetres, and collect ideas for a second test.  
+  *Parent says:* The magnet can't tell them apart. What could?  
+  *Know this first:* A magnet only notices that something is steel. It can't see the shape, the width or the number. One-rupee coins have had different widths in different years, from 20 to 25 millimetres, and two-rupee coins from 23 to 27. So you can't look up the number. You have to measure your own coins.  
+  *Child mode:* Lay each coin on a ruler and read how wide it is in millimetres, across the middle. Do the same with the washer. Write all the numbers in a row. Now look at the coin and the washer: what is different about them that a machine could check?
+  - Ask: What is different between a coin and a washer? (good: How wide it is.; The hole in the middle.; The weight.; The sound when it falls.)
+  - Note: Real machines check several things one after the other, like the size, the weight and what the metal does.
 - **s2 (15 min) · grown-up needed**  
-  *Parent does:* 1. Your child chooses one second test. 2. A grown-up helps cut the slot or build the gate. 3. Fit it to the Coin Sorter.  
-  *Parent says:* Choose one second test, for example a slot only a coin can pass through. Tell me how wide it will be and where it goes.  
-  *Child mode:* Choose one second test. Build it onto the sorter.
+  *Parent does:* Let your child choose and draw one test. You help with the cutting.  
+  *Parent says:* How wide will it be, and why just that wide?  
+  *Child mode:* Choose one test and draw a plan with the sizes on it. If you make a slot for the coins, make it about 1 millimetre wider than your widest coin, or the coin gets stuck. Then build it with a grown-up and put it on your sorter, before the magnet or after it.
+  - Note: Cut the slot a little too small first and then make it wider bit by bit, because you can't make it smaller again.
 - **s3 (12 min)**  
-  *Parent does:* 1. Run 10 real coins through the sorter. 2. Run the washer. 3. Write down every mistake. 4. Ask the questions below.  
-  *Parent says:* Run the 10 coins and the washer. Count the mistakes. Say what you thought would happen, what you saw, and why it happened.  
-  *Child mode:* Run the coins and the washer. Count the mistakes.
-  - Ask: Could a clever cheat still fool your sorter? (good: Yes, a steel disc cut to the width of a coin.; Yes. No test is perfect.)
-  - Note: A cheat who knows the width can cut a steel disc to match. That is why real machines check more than two things. Any test can be fooled, and more tests make it harder.
-  - Check: Why does a vending machine check the size and the metal of a coin? → **One test alone is easier to fool**
+  *Parent does:* Test with 10 coins and the washer, count the mistakes, and look for a way to fool the new machine.  
+  *Parent says:* If you were the cheat, what would you try next?  
+  *Child mode:* Send 10 real coins and the washer through your machine. How many coins got through, and was the washer caught? Write down every mistake. Then think like a cheat: how could somebody still fool your machine?
+  - Ask: Could a clever cheat still fool your machine? (good: Yes, with a steel disc that is just as wide as a coin.; Yes, every test can be fooled.)
+  - Note: Whoever knows the width can cut a disc to fit. That's why real machines do more than two tests.
+  - Check: Why does a vending machine check the size and also the metal of a coin? → **Because one test alone is easier to fool**
 ### c2 · Four Jobs, Four Metals: choose the right metal for each job (30 min)
-- **problem:** Choose a metal for four jobs. (1) The case of a compass. (2) The base of a pan for an induction stove. (3) A pin to mend a broken bone, which a patient wears while a strong MRI magnet scans them. (4) A board that fridge magnets stick to. Give one reason for each choice.
-- **your turn:** Now invent a fifth job that needs a magnetic metal, and a sixth job that needs a metal a magnet does not attract. Choose the metals and give your reasons.
-- **constraints:** Choose each metal from this list: iron or steel, stainless steel of the 304 kind, stainless steel of the 430 kind, brass, aluminium, copper and a titanium alloy.; A compass case must not pull the needle. An induction pan base must be attracted by a magnet.; A bone pin must be safe near a very strong magnet. A fridge board must hold a magnet.; Test every metal that you have at home. Use the results in your reasons.
-- **general:** Compass case: brass or aluminium, because a magnet does not attract them.; Induction pan base: a steel that a magnet attracts, such as the 430 kind or plain iron.; Fridge board: a steel that a magnet attracts, such as plain steel.
-- **creative:** Bone pin: a titanium alloy, which a magnet does not attract, or a 304-type stainless steel.; Make a pan with two layers: a magnetic steel base glued to an aluminium body, so it heats evenly.; Use a thin steel sheet behind a wooden board, so that magnets stick to a board that looks like wood.
+- **problem:** Find a metal for each of these jobs, and give a reason. (1) The case of a compass. (2) The bottom of a pan for an induction stove. (3) A pin that holds a broken bone together, in a person who may need an MRI scan. (4) A board for fridge magnets.
+- **safety:** Small magnets and coins are dangerous if they're swallowed. Two magnets can pull together inside the tummy and make a hole in the gut. Keep them away from small children and out of your mouth. If someone swallows a magnet, go to a hospital at once, even if nothing hurts.
+- **your turn:** Now think of a fifth job that needs a magnetic metal and a sixth one where a magnet must not pull the metal. Which metals do you choose, and why?
+- **constraints:** Choose from this list: plain steel, stainless steel 304, stainless steel 430, brass, aluminium, copper and a titanium alloy.; The compass case must not pull the needle, and a magnet must pull the bottom of the pan.; The bone pin must be safe beside a very strong magnet, and the board must hold magnets.; Test every one of the metals that you have at home, and use what you find in your reasons.
+- **general:** Compass case: brass or aluminium, because a magnet doesn't pull them.; Bottom of the pan: stainless steel 430, because a magnet pulls it and it doesn't rust.; Magnet board: plain steel, or 430 if it mustn't rust.
+- **creative:** Bone pin: a titanium alloy, which a magnet doesn't pull and which the body gets on with well.; A pan with two layers: steel 430 at the bottom and aluminium above it, because aluminium spreads the heat well.; A thin steel sheet behind a wooden board, so it looks as if magnets stick to wood.
 - **s1 (8 min)**  
-  *Parent does:* 1. Read the four jobs. 2. Draw the table. 3. Ask which job needs a metal that a magnet attracts, and which needs one that a magnet does not attract.  
-  *Parent says:* Four jobs need four different metals. For each job, does it need a metal the magnet attracts or one that it leaves alone?  
-  *Child mode:* For each job: does it need a metal the magnet attracts, or one it leaves?
-  - Ask: Why can a compass case not be made of steel? (good: The steel would pull the needle.; A magnetic case would turn the needle away from north.)
-  - Note: The compass needle is a small magnet. Steel near it would attract it, and the needle would not point north. A very strong MRI magnet would also pull a steel pin out of a patient's bone.
+  *Parent does:* Go through the four jobs and decide for each whether the metal must be magnetic or must not be.  
+  *Parent says:* What would go wrong if we took the wrong kind?  
+  *Know this first:* Compass: the needle is a small magnet that turns until it points north and south. If there's a piece of steel close by, the needle is pulled towards it.
+
+Induction stove: under the glass is a coil that makes a magnetic field, and the field changes its direction thousands of times a second. In a pan bottom of magnetic steel this makes a lot of heat. In copper or aluminium it makes much less, so most stoves don't even switch on.
+
+MRI scanner: a big machine in a hospital that takes pictures of the inside of the body. It's a very strong magnet, and a loose piece of steel flies towards it.  
+  *Child mode:* Read the four jobs. For each one, decide first: must a magnet pull this metal, or must it not? Draw a table with the four jobs down the side and write "must pull" or "must not pull" beside each.
+  - Ask: Why can't the case of a compass be steel? (good: The needle would be pulled to the case.; Then it wouldn't point north any more.)
+  - Note: The compass case and the bone pin must not be pulled. The pan and the board must be.
 - **s2 (10 min)**  
-  *Parent does:* 1. Test the metals you have at home with the magnet. 2. Write yes, weak or no in the table. 3. For the metals you cannot test, read the unit's cards on alloys.  
-  *Parent says:* Test the metals we have. Write yes, weak or no. For the others, look at the alloy cards.  
-  *Child mode:* Test the metals you have. Write yes, weak or no.
-  - Note: Brass, aluminium and copper should all say no. A nail should say yes. A steel spoon depends on its steel. Titanium and the 430 stainless steel are probably not at home, so use the unit's facts for them.
+  *Parent does:* Test what you have. For the others use the facts given in this step.  
+  *Parent says:* Which of these could you use for the pan?  
+  *Know this first:* You probably don't have all seven metals at home. These facts come from people who measured them: a magnet doesn't pull a titanium alloy, it hardly pulls stainless steel 304 (most kitchen plates), and it holds on well to stainless steel 430 (often used for spoons and induction pans). 304 and 430 are just the numbers that steel makers give to two kinds of stainless steel.  
+  *Child mode:* Hold the magnet to all the metals you have at home: the nail, the spoon, the brass key, the foil and the copper wire. Write yes, weak or no for each. For the metals that you don't have, use what it says under "Know this first".
+  - Note: Brass, foil and copper say no, and the nail says yes. With the spoon it depends on its steel.
 - **s3 (12 min)**  
-  *Parent does:* 1. Choose a metal for each job. 2. Write one reason for each. 3. Share your choices. 4. Ask the question below.  
-  *Parent says:* Choose one metal for each job. Give a reason that uses what the magnet did. Say what you thought would happen, what you saw, and why it happened.  
-  *Child mode:* Choose a metal for each job. Give one reason for each.
-  - Ask: Why is a bone pin made of a metal a magnet does not attract? (good: A strong MRI magnet could pull on it.; It must be safe in a hospital scanner.)
-  - Check: Which metal is best for the base of a pan used on an induction stove? → **A steel that a magnet attracts**
+  *Parent does:* Let your child choose a metal for each job and defend the choice.  
+  *Parent says:* Why this one and not the other? Would it rust? Would it be too heavy?  
+  *Child mode:* Now choose a metal for each job and write one reason beside it. There can be more than one good answer. Then explain your four choices to somebody, as if they had to pay for it.
+  - Ask: Why is a bone pin made from a metal that a magnet doesn't pull? (good: The strong magnet in the scanner could pull on it.; It has to be safe in the hospital.)
+  - Note: A titanium alloy or a steel like 304 for the pin, brass or aluminium for the compass, 430 for the pan, and plain steel or 430 for the board.
+  - Check: Which metal is best for the bottom of a pan for an induction stove? → **A steel that a magnet pulls**
 
 ## Worksheets
 ### Magnets, metals and alloys (core, 16 questions)
 1. (mcq) What is the difference between a magnet and a magnetic material?  
-   Options: A magnetic material is stronger than a magnet. / A magnet is iron, and a magnetic material is not. / A magnet has its own field. A magnetic material is only attracted. / There is no difference.  
-   **Answer:** A magnet has its own field. A magnetic material is only attracted.. *Why:* A magnet has a field of its own and can attract or repel. A magnetic material, such as a steel nail, is attracted but has no field of its own. Two nails do not pull each other.
-2. (truefalse) Two steel nails lying side by side attract each other.  
-   **Answer:** False. *Why:* False. A nail is a magnetic material, not a magnet. In Two Nails, Then the T Test, the two nails did nothing until a magnet came near.
-3. (mcq) Bar P's end holds firmly to bar Q's middle. Bar Q's end barely holds to P's middle. Which is the magnet?  
+   Options: A magnetic material is stronger than a magnet. / A magnet is made of iron and a magnetic material isn't. / A magnet has its own field. A magnetic material is only pulled. / There is no difference.  
+   **Answer:** A magnet has its own field. A magnetic material is only pulled.. *Why:* A magnet has a field of its own, so it can pull things and also push another magnet away. A nail is only pulled, and two nails do nothing to each other.
+2. (truefalse) Two new steel nails that lie side by side pull each other.  
+   **Answer:** False. *Why:* False. A nail is a magnetic material and not a magnet, so two nails do nothing to each other until a magnet comes near.
+3. (mcq) The end of bar P holds firmly to the middle of bar Q. The end of Q hardly holds to the middle of P. Which one is the magnet?  
    Options: Bar P / Bar Q / Both / Neither  
-   **Answer:** Bar P. *Why:* A bar magnet pulls hardest at its ends and least in its middle. So the bar whose end holds is the magnet.
-4. (match) Match each metal to what an ordinary magnet does to it.  
-   **Answer:** Iron → Attracts it strongly; Nickel → Attracts it strongly; Copper → Does not attract it; Aluminium → Does not attract it; Gold → Does not attract it. *Why:* Only iron, nickel and cobalt are strongly magnetic at room temperature. Most other metals are not attracted.
-5. (sort) Sort each thing by what a magnet does to it.  
-   **Answer:** steel nail → Attracted; brass key → Not attracted; aluminium foil → Not attracted; one-rupee coin → Attracted; golden five-rupee coin → Not attracted; iron tawa → Attracted. *Why:* Nails, one-rupee coins and tawas hold iron in a form a magnet attracts. Brass, foil and the five-rupee coin are copper or aluminium alloys.
+   **Answer:** Bar P. *Why:* A bar magnet pulls strongly at its ends and hardly in its middle. So the bar that holds on with its end is the magnet.
+4. (match) What does an ordinary magnet do to each metal?  
+   **Answer:** Iron → Pulls it strongly; Nickel → Pulls it strongly; Copper → Doesn't pull it; Aluminium → Doesn't pull it; Gold → Doesn't pull it. *Why:* Of the pure metals, a magnet pulls only iron, nickel and cobalt strongly at ordinary temperatures.
+5. (sort) Which of these does a magnet pull?  
+   **Answer:** steel nail → Pulled; brass key → Not pulled; aluminium foil → Not pulled; one-rupee coin → Pulled; golden five-rupee coin → Not pulled; iron tawa → Pulled. *Why:* The nail, the one-rupee coin and the tawa are mostly iron, in a form that a magnet pulls. Brass and the golden five-rupee coin are mostly copper, and foil is aluminium.
 6. (fill) Brass is an alloy of copper and ____.  
-   **Answer:** ['zinc']. *Why:* Brass is copper with zinc. Neither metal is magnetic, and nor is brass.
-7. (mcq) Which Indian coin made today does an ordinary magnet attract?  
+   **Answer:** ['zinc']. *Why:* Brass is copper melted together with zinc. A magnet pulls neither of them, and it doesn't pull brass.
+7. (mcq) Which of today's coins does an ordinary magnet pull?  
    Options: The golden five-rupee coin / The ten-rupee coin / The one-rupee coin / All of them  
-   **Answer:** The one-rupee coin. *Why:* The one-rupee coin is stainless steel. The golden five-rupee coin is nickel-brass, and the ten-rupee coin is two copper alloys.
-8. (odd) Three of these are not attracted by a magnet. Which one is attracted?  
+   **Answer:** The one-rupee coin. *Why:* Today's one-rupee coin is stainless steel. The golden five and both parts of the ten are mostly copper.
+8. (odd) A magnet doesn't pull three of these. Which one does it pull?  
    Options: Golden five-rupee coin / Ten-rupee coin / Brass bell / One-rupee coin  
-   **Answer:** 3. *Why:* The one-rupee coin is steel. The five-rupee coin, the ten-rupee coin and the brass bell are copper alloys.
-9. (count) A bowl holds 3 one-rupee, 2 two-rupee, 2 five-rupee and 1 ten-rupee coin. How many does a magnet lift?  
-   **Answer:** 5. *Why:* The 3 one-rupee coins and the 2 two-rupee coins are steel. The other 3 coins are copper alloys.
-10. (truefalse) Every metal thing with iron inside it is attracted by a magnet.  
-   **Answer:** False. *Why:* False. A steel plate is mostly iron and a magnet does not attract it. How the iron atoms are packed matters.
-11. (mcq) Which three pure metals are strongly magnetic at room temperature?  
+   **Answer:** 3. *Why:* The one-rupee coin is steel. The other three are mostly copper.
+9. (count) A bowl has 3 one-rupee, 2 two-rupee, 2 golden five-rupee and 1 ten-rupee coin in it, all made in the last ten years. How many of them does a magnet lift?  
+   **Answer:** 5. *Why:* 3 one-rupee coins and 2 two-rupee coins make 5, and these are steel. The other 3 coins are mostly copper.
+10. (truefalse) A magnet pulls every metal thing that has iron in it.  
+   **Answer:** False. *Why:* False. A steel plate is mostly iron, and a magnet doesn't pull most of them. It matters how the iron atoms are packed.
+11. (mcq) Which three pure metals does a magnet pull strongly at ordinary temperatures?  
    Options: Copper, zinc and tin / Gold, silver and aluminium / Iron, nickel and cobalt / Iron, copper and gold  
-   **Answer:** Iron, nickel and cobalt. *Why:* Only iron, nickel and cobalt are strongly attracted. Gadolinium joins them only below about 20 degrees Celsius.
+   **Answer:** Iron, nickel and cobalt. *Why:* Only these three are pulled strongly. Gadolinium joins them when it's cooler than about 20 degrees Celsius.
 12. (fill) Steel is an alloy of iron and a little ____.  
-   **Answer:** ['carbon']. *Why:* The carbon makes steel harder than plain iron.
-13. (order) Put the steps of a fair test of metals in order.  
-   **Answer:** ['Write the prediction', 'Test one thing with the same magnet', 'Write the result at once', 'Write a conclusion']. *Why:* The prediction comes first, so you cannot change it later. The result is written at once, and the conclusion comes last.
+   **Answer:** ['carbon']. *Why:* The carbon makes steel harder than pure iron.
+13. (order) Put the steps of a fair test in order.  
+   **Answer:** ['Write the prediction', 'Test one thing with the same magnet', 'Write the result at once', 'Write a conclusion']. *Why:* You guess first, because after the test you might change your mind without noticing. You write the result at once, so that you don't forget it, and the conclusion comes at the end.
 14. (perspective) Three people talk about how to tell steel from other metals.  
-   **Answer:** A strong answer uses a result, such as the aluminium foil that is silver-coloured but not attracted. It chooses a view and gives a fair point from another.. *Why:* All three have a point. Looks are not reliable, a magnet is a good quick test, and a magnet answers only one small question.
-15. (draw) Draw the T test with two bars. Mark which bar is the magnet and where the strong pull is.  
-   **Answer:** One bar standing with its end touching the middle of a second bar, in the shape of a T. The standing bar is labelled magnet, with an arrow at the touching end.. *Why:* A strong drawing shows the magnet's end touching the other bar's middle. The pull is at the touching end.
-16. (write) In Four Coins and a Magnet, a magnet lifted two coins and left two. Explain why, using the word alloy.  
-   **Answer:** Each coin is an alloy, a mixture of metals. The one-rupee and two-rupee coins are steel, which a magnet attracts. The five-rupee and ten-rupee coins are copper alloys, which it does not.. *Why:* A strong answer says the coins are made of different alloys. It does not say they are heavier or lighter.
-### Why the same iron answers differently (stretch, 18 questions)
-1. (mcq) Kitchen steel holds extra nickel or manganese. What do these extra metals change about the iron atoms?  
+   **Answer:** A strong answer uses a result, like the foil that is silver-coloured and still isn't pulled. It chooses one view and also says what another person has right.. *Why:* Looks can fool you, so the scrap dealer is right to test. But the teacher is right too, because a yes or a no from a magnet is only one small piece of the answer.
+15. (draw) Draw the T test with two bars. Show which bar is the magnet and where the pull is strong.  
+   **Answer:** One bar stands with its end on the middle of the other one, like a T. The standing bar is the magnet, and an arrow points to the place where they touch.. *Why:* The end of the magnet touches the middle of the other bar, and that's where the pull is strong.
+16. (write) In Four Coins and a Magnet, the magnet lifted some coins and left others. Explain why, and use the word alloy.  
+   **Answer:** Every coin is made of an alloy, a mixture of metals. The one-rupee and two-rupee coins are steel, which is mostly iron, and a magnet pulls it. The golden five and the ten are mostly copper, and a magnet doesn't pull that.. *Why:* A strong answer says that the coins are made of different alloys. It doesn't say that they're heavier or bigger.
+### Why the same iron gives two answers (stretch, 18 questions)
+1. (mcq) The steel of most plates has nickel or manganese in it. What do these metals change about the iron atoms?  
    Options: How the atoms are packed / How many atoms there are / The size of each atom / The colour of each atom  
-   **Answer:** How the atoms are packed. *Why:* The extra metals make the iron atoms pack in a different pattern. In that pattern, the tiny magnets of neighbours do not line up.
+   **Answer:** How the atoms are packed. *Why:* With nickel or manganese the iron atoms stay in a tighter packing. There the tiny magnets of the neighbours don't line up.
 2. (truefalse) Each iron atom is a tiny magnet.  
-   **Answer:** True. *Why:* True. A few of its electrons are unpaired, so the whole atom has a small magnetic field. One atom's field is far too weak to notice.
-3. (mcq) One iron atom is hardly attracted by a magnet, but a nail is attracted strongly. Why?  
-   Options: A nail is heavier than an atom / The nail has more electrons than one atom has / A nail has been rubbed on a magnet / The tiny magnets of billions of atoms line up and add together  
-   **Answer:** The tiny magnets of billions of atoms line up and add together. *Why:* One atom's field is very weak. In a nail, billions of tiny magnets point the same way and their fields add up.
+   **Answer:** True. *Why:* True. A few of its electrons have no partner to cancel them, so the whole atom is a tiny magnet. It's far too weak for you to notice.
+3. (mcq) You'd never notice what a magnet does to one iron atom, but it pulls a nail strongly. Why?  
+   Options: A nail is heavier than an atom / A nail has more electrons than one atom / Somebody has rubbed the nail on a magnet / The tiny magnets of billions of atoms line up and add together  
+   **Answer:** The tiny magnets of billions of atoms line up and add together. *Why:* One atom is very weak. But when the magnet comes near, billions of atoms in the nail point the same way, and their pulls add up.
 4. (match) Match each alloy to the metals it is made of.  
-   **Answer:** Brass → Copper and zinc; Bronze → Copper and tin; Steel → Iron and a little carbon; Cupronickel → Copper and nickel; Nickel-brass → Copper, zinc and a little nickel. *Why:* Every alloy is a recipe of metals, and each recipe answers a magnet in its own way.
-5. (fill) Iron stops being attracted by a magnet when it is hotter than about ____ degrees Celsius.  
-   **Answer:** ['770']. *Why:* Above 770 degrees Celsius the atoms shake too hard to stay lined up. Pierre Curie measured this in 1895.
-6. (truefalse) Cupronickel holds nickel, which is magnetic, so a magnet attracts cupronickel.  
-   **Answer:** False. *Why:* False. The nickel atoms sit among copper atoms, and their tiny magnets do not line up. The alloy is not attracted.
-7. (count) A made-up coin steel weighs 60 grams and is one sixth chromium. How many grams of chromium does it hold?  
-   **Answer:** 10. *Why:* One sixth of 60 is 10. So the coin holds 10 grams of chromium.
-8. (sort) Do the tiny magnets of neighbouring atoms line up in each of these?  
-   **Answer:** a steel nail → Line up; a steel plate → Do not line up; a one-rupee coin → Line up; iron at 800 degrees Celsius → Do not line up; the silver centre of a ten-rupee coin → Do not line up. *Why:* Coin steel and nails keep the packing of plain iron. Kitchen steel has a different packing. Red-hot iron shakes too much. In cupronickel the nickel is spread among copper.
-9. (odd) Three of these alloys are attracted by a magnet. Which one is not?  
+   **Answer:** Brass → Copper and zinc; Bronze → Copper and tin; Steel → Iron and a little carbon; Cupronickel → Copper and nickel; Nickel-brass → Copper, zinc and a little nickel. *Why:* These are the recipes. But you can't tell from the recipe alone what a magnet will do.
+5. (fill) A magnet no longer pulls iron when it's hotter than about ____ degrees Celsius.  
+   **Answer:** ['770']. *Why:* Above 770 degrees the atoms shake so hard that their tiny magnets can't stay lined up. Pierre Curie measured this carefully in 1895.
+6. (truefalse) Cupronickel has nickel in it, and nickel is magnetic, so a magnet pulls cupronickel.  
+   **Answer:** False. *Why:* False. There are three copper atoms for every nickel atom, so the nickel atoms can't line up with each other.
+7. (count) Some coins together weigh 60 grams, and one sixth of their steel is chromium. How many grams of chromium is that? (The 60 grams are made up.)  
+   **Answer:** 10. *Why:* 60 divided by 6 is 10, so there are 10 grams of chromium.
+8. (sort) Do the tiny magnets of neighbouring atoms line up in these?  
+   **Answer:** a steel nail → Line up; most steel plates → Do not line up; a one-rupee coin → Line up; iron at 800 degrees Celsius → Do not line up; the silver centre of a ten-rupee coin → Do not line up. *Why:* The nail and the coin have the packing in which neighbours line up, and the plate has the other one. At 800 degrees the atoms shake too much. In the ten-rupee coin the nickel atoms are spread out among copper.
+9. (odd) A magnet pulls three of these alloys. Which one doesn't it pull?  
    Options: Alnico / Permalloy / Neodymium magnet alloy / Nichrome  
-   **Answer:** 3. *Why:* Nichrome is mostly nickel, yet the chromium stops the nickel atoms lining up. The other three are magnetic.
-10. (mcq) In 1903 Friedrich Heusler mixed copper, manganese and aluminium. What surprised scientists?  
-   Options: The alloy was lighter than water / A magnet attracted the alloy, though none of its metals is magnetic / The alloy melted in the cold / The alloy contained a lot of iron  
-   **Answer:** A magnet attracted the alloy, though none of its metals is magnetic. *Why:* Before then, every magnetic alloy known held iron, nickel or cobalt. Heusler's alloy broke that rule.
-11. (mcq) Why is a compass case made of brass and not of steel?  
+   **Answer:** 3. *Why:* Nichrome is mostly nickel, but the chromium atoms in between keep the nickel atoms from lining up. You met all four on the cards of Alloy Bets.
+10. (mcq) In 1903 Friedrich Heusler told others about an alloy of copper, manganese and aluminium. What was so surprising?  
+   Options: It was lighter than water / A magnet pulled it, though it pulls none of its three metals / It melted in the cold / It had a lot of iron in it  
+   **Answer:** A magnet pulled it, though it pulls none of its three metals. *Why:* Every magnetic alloy that people knew had iron, nickel or cobalt in it. This one had none of them.
+11. (mcq) Why is a compass case made of brass and not of steel? (The needle of a compass is a small magnet.)  
    Options: Steel would pull the needle away from north / Brass is cheaper than steel / Steel is too soft / Brass is a magnet  
-   **Answer:** Steel would pull the needle away from north. *Why:* The needle is a small magnet. A magnetic case would attract it. Brass is not attracted.
-12. (truefalse) Graphite and diamond are both only carbon, so a strong magnet pushes them equally.  
-   **Answer:** False. *Why:* False. Graphite is pushed away far more than diamond. The pattern of the same atoms sets the answer.
-13. (order) Put these in order, from the atom to the pull you feel.  
-   **Answer:** ['Each iron atom is a tiny magnet', 'Neighbouring tiny magnets line up', 'The fields of billions of atoms add up', 'A magnet attracts the nail']. *Why:* Each step needs the one before it. If the neighbours do not line up, the fields cancel and the magnet finds almost nothing to hold.
-14. (write) Explain with atoms why red-hot iron stops being attracted, and is attracted again when it cools.  
-   **Answer:** Each iron atom is still a tiny magnet. When iron is hotter than 770 degrees Celsius, the atoms shake too hard for the tiny magnets to stay lined up. Their fields cancel. When it cools, they line up again.. *Why:* A strong answer says the atoms stay the same and only the lining up changes. It says that being magnetic belongs to the crowd of atoms.
-15. (write) Why might a mint change the alloy of a coin and keep its value?  
-   **Answer:** A metal can become too costly. Steel costs less than copper and nickel. The value is a decision stamped on the coin, and it does not depend on the metal.. *Why:* A strong answer separates the stamped value from the metal. It names a reason such as cost.
-16. (perspective) Three people talk about a steel vessel that a magnet clings to.  
-   **Answer:** A strong answer uses the stamps, such as 304 giving no cling and 430 giving a cling. It sees that no cling is not the same as good, and that induction needs a cling.. *Why:* The seller treats a no as proof of quality. The scientist and the cook each name a true reason, for different jobs.
-17. (draw) Draw two zoom circles of atoms with arrows. In one the arrows line up. In the other they do not.  
-   **Answer:** Two circles, each with a grid of small balls. In the first all arrows point the same way, labelled coin steel. In the second the arrows point different ways, labelled kitchen steel.. *Why:* A strong drawing shows the same atoms in both circles, and a different pattern of arrows.
-18. (write) A scrap dealer says his magnet picks up the copper wire as well as the iron pipes. Explain why he is wrong, using the words magnetic and iron.  
-   **Answer:** A strong answer says that iron is magnetic, so the magnet pulls the iron pipes. Copper is not magnetic, so the magnet leaves the copper wire on the heap.. *Why:* A magnet pulls only magnetic materials. Iron is one of the three pure magnetic metals. Copper is not.
+   **Answer:** Steel would pull the needle away from north. *Why:* The needle is a small magnet, and a steel case would pull it away from north. A magnet doesn't pull brass.
+12. (truefalse) Graphite (the grey stuff in a pencil) and diamond are both only carbon, so a strong magnet pushes both away equally.  
+   **Answer:** False. *Why:* False. Graphite is pushed much more. Its atoms lie in sheets where some electrons can run around, and in a diamond they can't.
+13. (order) A magnet comes near a nail. Put these in order, from one atom to the pull that you feel.  
+   **Answer:** ['Each iron atom is a tiny magnet', 'The tiny magnets point the same way', 'The pulls of billions of atoms add up', 'The magnet and the nail pull each other']. *Why:* Each step needs the one before. If the neighbours don't line up, they cancel each other and the magnet finds almost nothing to hold.
+14. (write) A magnet doesn't pull red-hot iron, but it pulls the iron again when it has cooled. Explain this with atoms.  
+   **Answer:** Each iron atom is a tiny magnet all the time. When the iron is hotter than 770 degrees, the atoms shake so hard that the tiny magnets can't stay lined up, and they cancel each other. When it cools down they line up again.. *Why:* A strong answer says that the atoms stay the same and only the lining up changes.
+15. (write) Why might a mint make a coin from another metal and keep its value?  
+   **Answer:** The old metal may have become too expensive, and steel is cheaper than copper and nickel. People decide what the coin is worth and stamp it on, so it can stay the same with another metal.. *Why:* A strong answer sees that the value and the metal are two different things, and gives a reason like the price.
+16. (perspective) Three people talk about steel vessels and magnets.  
+   **Answer:** A strong answer uses the stamps, for example that a magnet hardly pulls 304 and holds on to 430. It sees that no pull doesn't mean good, and that an induction pan needs the pull.. *Why:* The seller thinks that no pull means good steel, and that isn't so. The scientist and the cook both say something true, about different things.
+17. (draw) Draw two big circles with atoms in them, each atom with an arrow. In one the arrows line up, and in the other they don't. Which is the coin and which is the plate?  
+   **Answer:** Two circles with small balls. In the first all arrows point the same way, and that's the coin. In the second the balls are closer together and the arrows point in all directions, and that's the plate.. *Why:* The atoms are the same kind in both circles. What is different is how they're packed and which way the arrows point.
+18. (write) A scrap dealer says that the magnet picks up copper wire as well as iron pipes. Explain what is wrong, and use the words magnetic and iron.  
+   **Answer:** Iron is magnetic, so the magnet pulls the iron pipes. Copper isn't magnetic, so the copper wire stays on the heap.. *Why:* Of the pure metals, a magnet pulls only iron, nickel and cobalt strongly. Copper isn't one of them.
 ### Testing ideas about metals (challenge, 17 questions)
-1. (mcq) Before 1903, every magnetic alloy that anyone had tested held iron, nickel or cobalt. What did that show?  
-   Options: That no other magnetic alloy can exist / That it fitted every alloy tested so far, and that is all / That the rule was proved / That Heusler's alloy must hold iron  
-   **Answer:** That it fitted every alloy tested so far, and that is all. *Why:* A rule that fits many things can still be wrong. One new thing, Heusler's alloy, broke it.
-2. (mcq) In a made-up test, 6 of 6 one-rupee coins were lifted. A two-rupee coin from 1998 was not. What does it show?  
-   Options: The magnet had got weaker / The value of a coin does not tell you the answer / Two-rupee coins are never lifted / The coin was lighter than the others  
-   **Answer:** The value of a coin does not tell you the answer. *Why:* Two-rupee coins from 1998 are cupronickel, and newer ones are steel. One coin of a value that answers differently is enough to break the rule 'value tells the answer'.
-3. (truefalse) A magnet that does not stick to a chain proves the chain is real gold.  
-   **Answer:** False. *Why:* False. Brass and copper do not stick either. A 'no' rules out steel and nothing more.
-4. (mcq) In the Bent Spoon, why test a spot 5 centimetres away that is never bent?  
-   Options: To use up the spoon evenly / Because the magnet is weak at the bent spot / To compare, so that bending is the only change / To check that the spoon is clean  
-   **Answer:** To compare, so that bending is the only change. *Why:* Without the unbent spot, a cling could come from the spoon or the magnet. The comparison shows that bending caused the change.
-5. (count) A coin sorter was run with 20 coins and sorted 17 correctly. What percentage was correct?  
-   **Answer:** 85. *Why:* 17 out of 20 is 17 times 5 out of 100, which is 85 percent.
-6. (mcq) You compare how two kinds of steel answer a magnet. What must stay the same?  
-   Options: The size of the steel pieces only / The magnet, its face and how you bring it near / The room you sit in / Nothing, since the steels are different  
-   **Answer:** The magnet, its face and how you bring it near. *Why:* A fair test changes one thing, here the steel. The magnet and the way you use it stay the same.
+1. (mcq) Before 1903, every magnetic alloy that people had tested had iron, nickel or cobalt in it. What did that show?  
+   Options: No other magnetic alloy can exist / The rule fitted every alloy tested so far, and no more than that / The rule was proved / Heusler's alloy must have iron in it  
+   **Answer:** The rule fitted every alloy tested so far, and no more than that. *Why:* The rule fitted everything that people had tried, and still it was wrong. One new alloy was enough to break it.
+2. (mcq) Somebody tested coins. All 6 new two-rupee coins were lifted, and one two-rupee coin from 1998 wasn't. What does that show? (The numbers are made up.)  
+   Options: The magnet had got weaker / The value of a coin doesn't tell you the answer / Two-rupee coins are never lifted / The old coin was lighter than the others  
+   **Answer:** The value of a coin doesn't tell you the answer. *Why:* A two-rupee coin from 1998 is copper with nickel, and the newer ones are steel. One coin that doesn't fit is enough to break the rule that the value tells you the answer.
+3. (truefalse) If a magnet doesn't stick to a chain, that proves the chain is real gold.  
+   **Answer:** False. *Why:* False. A magnet doesn't pull brass or copper either. You only know that it found no magnetic steel.
+4. (mcq) In The Bent Spoon you also test a place 5 centimetres away that is never bent. Why?  
+   Options: To use the spoon evenly / Because the magnet is weak at the bent place / To compare, so that the bending is the only difference / To check that the spoon is clean  
+   **Answer:** To compare, so that the bending is the only difference. *Why:* The second place is the same steel without the bending. If only the bent place changes, you know that it was the bending.
+5. (count) A coin sorter sorted 17 of 20 coins right. What percentage is that?  
+   **Answer:** 85. *Why:* 100 is five times 20, so 17 out of 20 is as much as 85 out of 100.
+6. (mcq) You want to compare what a magnet does to two kinds of steel. What must stay the same?  
+   Options: Only the size of the pieces / The magnet, the side of it you use and how you bring it near / The room you sit in / Nothing, because the steels are different  
+   **Answer:** The magnet, the side of it you use and how you bring it near. *Why:* You want to compare the steels, so the steel is the only thing that may change.
 7. (fill) In a fair test you change ____ thing and keep everything else the same.  
-   **Answer:** ['one']. *Why:* If you change two things, you cannot tell which one caused the result.
-8. (sort) Can a magnet test alone settle each question?  
-   **Answer:** Is this spoon attracted by the magnet? → Can settle; Does this foil ball hide something magnetic? → Can settle; Is this chain solid gold? → Cannot settle; Is this vessel good for health? → Cannot settle; Is this coin real? → Cannot settle. *Why:* A magnet test answers only whether something magnetic is within reach. A fake coin of the right steel would pass.
-9. (order) Put these in order, from a rule to a better rule.  
-   **Answer:** ['Write a rule', 'Test many things', 'Find a thing that breaks the rule', 'Change the rule']. *Why:* A rule is only a guess until it is tested. One thing that breaks it is enough to change it.
-10. (odd) Three of these keep a test fair. Which one does not?  
+   **Answer:** ['one']. *Why:* If you change two things, you can't know which of them made the difference.
+8. (sort) Is a magnet enough to answer these questions?  
+   **Answer:** Does a magnet pull this spoon? → A magnet is enough; Is there something magnetic just under this thin foil? → A magnet is enough; Is this chain pure gold? → A magnet isn't enough; Will this vessel rust? → A magnet isn't enough; Is this coin real? → A magnet isn't enough. *Why:* The first two ask only if something magnetic is there, and that's what a magnet can tell you. For the others you need more tests.
+9. (order) How does a rule get better? Put the steps in order.  
+   **Answer:** ['Write a rule', 'Test many things', 'Find a thing that breaks the rule', 'Change the rule']. *Why:* A rule starts as a guess. One thing that breaks it is enough to make you change it.
+10. (odd) Three of these keep a test fair. Which one doesn't?  
    Options: Use the same magnet on every coin / Hold it the same way each time / Use a stronger magnet on a coin you expect to fail / Write your prediction first  
-   **Answer:** 2. *Why:* Changing the magnet for one coin means the coin is not the only thing that changed.
-11. (truefalse) One thing that fits a rule proves the rule is true.  
-   **Answer:** False. *Why:* False. Many things that fit make a rule more likely, but only one thing that breaks it is needed to end it.
-12. (mcq) Why are people asked to take off hairpins and keys before an MRI scan?  
-   Options: The scanner's very strong magnet pulls on steel / Steel gives wrong pictures of the bones / The scanner heats all metal / Hairpins are made of iron only  
-   **Answer:** The scanner's very strong magnet pulls on steel. *Why:* A common MRI magnet is about 30,000 times as strong as the Earth's field. A loose steel thing would fly towards it.
-13. (write) A friend says: my magnet sticks to this steel vessel, so it must be poor steel. What would you ask or test?  
-   **Answer:** I would ask which steel it is, and test other vessels with the same magnet. A cling shows how the atoms are packed. It does not show how well steel resists rust. Some good steels, used for induction pans, cling.. *Why:* A strong answer separates 'clings' from 'poor quality', and suggests a comparison.
-14. (write) Design a fair test of three steel vessels. Say what you change, what stays the same and what you record.  
-   **Answer:** Change the vessel. Keep the same magnet, the same face of it, and the same spots: base, side and rim. Write a prediction first. Record yes, weak or no for each spot in a table. Write a conclusion.. *Why:* A strong answer names one changed thing, the things kept the same, and a table.
+   **Answer:** 2. *Why:* If one coin gets a stronger magnet, then the coin isn't the only thing that changed.
+11. (truefalse) If one thing fits a rule, the rule is proved.  
+   **Answer:** False. *Why:* False. Ten things that fit make you trust the rule more, but the eleventh can still break it.
+12. (mcq) An MRI scanner takes pictures of the inside of the body with a very strong magnet. Why must people take off hairpins and keys first?  
+   Options: The magnet pulls loose steel things towards it / Steel changes the colour of the bones / The scanner melts all metal / Hairpins are made of pure iron only  
+   **Answer:** The magnet pulls loose steel things towards it. *Why:* An ordinary MRI magnet is about 30,000 times as strong as the Earth's field, so loose steel things would fly into it.
+13. (write) A friend says: a magnet sticks to this steel vessel, so it's poor steel. What would you ask or test?  
+   **Answer:** I would ask which steel it is and look for a stamp. A magnet only shows how the atoms are packed and not how well the steel keeps off rust. Some good steels are pulled, like the ones for induction pans. To find out about rust I'd have to test for rust.. *Why:* A strong answer sees that being pulled and being poor are two different things, and thinks of a test.
+14. (write) Plan a fair test of three steel vessels with a magnet. Say what you change, what stays the same and what you write down.  
+   **Answer:** I change only the vessel. I use the same magnet and the same side of it, and I test the bottom, the side and the rim of each. I write a guess first. Then I write yes, weak or no for each place in a table, and at the end a conclusion.. *Why:* A strong answer names the one thing that changes, the things that stay the same, and a table.
 15. (perspective) Three people talk about checking coins with a magnet.  
-   **Answer:** A strong answer uses the eleven-sided two-rupee coin, which is real and not attracted. It rejects the shopkeeper because a steel fake would pass. It says the maker's several checks are sensible.. *Why:* The shopkeeper's view fails both ways: a real coin can fail and a fake can pass. A magnet is one clue.
-16. (draw) Draw the results table for a fair test of five metal things. Add columns for the thing, prediction and result.  
-   **Answer:** A table with three columns headed thing, prediction and result, and five rows with one metal thing named in each row.. *Why:* A strong table has a prediction column filled in before the result column.
-17. (mcq) Which of these can nobody yet calculate exactly from the atoms alone?  
-   Options: The number of coins in a bowl / The temperature where iron stops being magnetic / The mass of a steel nail / The colour of brass  
-   **Answer:** The temperature where iron stops being magnetic. *Why:* Large groups of atoms behave in ways that are very hard to work out from one atom. Iron's exact temperature is one of them.
+   **Answer:** A strong answer uses the two-rupee coin with eleven sides, which is real and isn't pulled. A false coin made of steel would be pulled. So it makes sense to do several tests, as the maker of the machines says.. *Why:* The shopkeeper is wrong in two ways: a real old coin can fail, and a false steel coin can pass.
+16. (draw) Draw a results table for a fair test of five metal things. It needs a column for the thing, one for your guess and one for the result.  
+   **Answer:** A table with three columns, called thing, my guess and result, and five rows with the name of one thing in each.. *Why:* The guess has its own column, so that you can fill it in before the test.
+17. (mcq) Which of these can nobody calculate exactly yet, starting only from the atoms?  
+   Options: The number of coins in a bowl / The temperature at which iron stops being magnetic / The weight of a steel nail / The number of electrons in an iron atom  
+   **Answer:** The temperature at which iron stops being magnetic. *Why:* So many atoms pull at each other at the same time that even big computers give only rough answers for iron.
 
 ## Videos
-- **Curie Effect (3D Animation)** (ScienceWorld, 6 min) id `iDnn78X_tpQ`: To see domains and tiny atomic magnets lining up in iron, which no home test can show. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
-- **Is Stainless Steel Magnetic? Some Types Are, Some Aren't   🧲🧲🧲** (MagnetsAndMotors, 5 min) id `ERTXLmYcLVc`: To see the difference between the steels that a magnet attracts and the steels that it does not, and why. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
-- **How Do Vending Machines Know Which Coins Are Real?** (History of Simple Things, 5 min) id `jrmqy70EOFY`: To see that a machine checks size, weight and metal together, and that the magnet is one check among several. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Curie Effect (3D Animation)** (ScienceWorld, 6 min) id `iDnn78X_tpQ`: Here you can see domains and the tiny magnets in iron lining up, which you can't see at home. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **Is Stainless Steel Magnetic? Some Types Are, Some Aren't   🧲🧲🧲** (MagnetsAndMotors, 5 min) id `ERTXLmYcLVc`: It shows which stainless steels a magnet pulls and which it doesn't, and why. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
+- **How Do Vending Machines Know Which Coins Are Real?** (History of Simple Things, 5 min) id `jrmqy70EOFY`: It shows how a machine checks the size, the weight and the metal of a coin, and that a magnet is only one of the tests. *Check:* Id, title and channel confirmed through YouTube's public lookup. Not watched from here: a parent should preview it.
 
 ## Quiz
-1. (mcq) Which of these is a magnet, and not only a magnetic material?  
-   Options: A steel nail / An iron tawa / A fridge magnet / A steel spoon  
-   **Answer:** A fridge magnet. *Why:* A fridge magnet has a field of its own. A nail, a tawa and a spoon are attracted, and have no field of their own.
-2. (mcq) Which of these metals is strongly attracted by a magnet?  
+1. (mcq) Which of these is a magnet, and not only something that a magnet pulls?  
+   Options: A steel nail / An iron tawa / A fridge magnet / A safety pin  
+   **Answer:** A fridge magnet. *Why:* A fridge magnet has a field of its own. A nail, a tawa and a pin are pulled by a magnet, but they have no field that you can notice.
+2. (mcq) Which of these metals does a magnet pull strongly?  
    Options: Copper / Aluminium / Nickel / Gold  
-   **Answer:** Nickel. *Why:* Iron, nickel and cobalt are strongly magnetic. Copper, aluminium and gold are not attracted.
-3. (mcq) A new two-rupee coin is attracted by a magnet. What is it made of?  
-   Options: Brass / Gold / Aluminium foil / Stainless steel  
-   **Answer:** Stainless steel. *Why:* Two-rupee coins made since about 2007 are a stainless steel that a magnet attracts. Eleven-sided coins from the 1990s are cupronickel.
-4. (mcq) Why do you write your prediction before you test?  
-   Options: So the test takes less time / So the magnet is stronger / So that the answer is always right / So that you cannot change it afterwards  
-   **Answer:** So that you cannot change it afterwards. *Why:* A prediction written afterwards could be changed to fit. Written first, it shows what you really expected.
-5. (mcq) The rule says: shiny metals are magnetic. Which thing breaks it?  
-   Options: A black iron tawa / A steel nail / A shiny brass lamp / A one-rupee coin  
-   **Answer:** A shiny brass lamp. *Why:* A brass lamp is shiny and not attracted. One thing like this is enough to show the rule is wrong.
-6. (mcq) A one-rupee coin and a steel plate are both mostly iron. What differs?  
-   Options: How many iron atoms there are / The colour of the iron / How the iron atoms are packed / Nothing  
-   **Answer:** How the iron atoms are packed. *Why:* Extra nickel or manganese in the plate changes the packing. Then the tiny magnets of the atoms do not line up.
-7. (mcq) Why does a magnet attract a steel nail strongly?  
-   Options: One iron atom is very strong / Tiny magnets of billions of atoms line up / The nail is hot / The nail is a magnet already  
-   **Answer:** Tiny magnets of billions of atoms line up. *Why:* Each atom is a very weak magnet. In a nail, billions of them point the same way, and their fields add up.
-8. (mcq) A ball of foil clings to a magnet. What do you know?  
-   Options: The foil is steel / The ball is a magnet / Something magnetic is inside it / The ball is full of iron  
-   **Answer:** Something magnetic is inside it. *Why:* Foil is not attracted. So a cling shows that magnetic metal, such as steel, is hidden inside.
-9. (mcq) A magnet does not stick to a gold-coloured chain. What can you say?  
-   Options: It is real gold / It has no steel in it, but it may still be brass / It holds no metal / It is plastic  
-   **Answer:** It has no steel in it, but it may still be brass. *Why:* A no rules out steel and nothing more. Brass, copper and gold all say no.
-10. (mcq) What is the honest thing to say about magnetic alloys today?  
-   Options: Everything about them is known / New magnetic alloys are still being found and explained / No new ones can exist / Only iron alloys matter  
-   **Answer:** New magnetic alloys are still being found and explained. *Why:* Heusler alloys are still studied. Why atoms line up in one pattern and not in another is still hard to calculate.
-11. (mcq) Which fact shows that a rule about magnetic alloys can be wrong?  
-   Options: A steel nail is attracted / Copper is not attracted / Heusler's alloy has no iron, nickel or cobalt, and is magnetic / Brass is yellow  
-   **Answer:** Heusler's alloy has no iron, nickel or cobalt, and is magnetic. *Why:* Before 1903 every magnetic alloy held iron, nickel or cobalt. Heusler's alloy broke the rule.
-12. (mcq) In a coin sorter, why might an old coin go to the wrong cup?  
-   Options: Its metal differs from a new coin of the same value / It is older, so it is heavier / The magnet knows the year / The slope remembers it  
-   **Answer:** Its metal differs from a new coin of the same value. *Why:* The magnet answers to the metal, not the value or the year. An old cupronickel coin is not attracted, though it buys the same things.
-13. (mcq) A scrap yard has a heap of mixed metal: iron pipes, copper wire and aluminium cans. What does a big magnet on a crane do?  
-   Options: It pulls the copper and aluminium out and leaves the iron / It pulls the iron pipes out and leaves the copper and aluminium / It melts all the metals into one lump / It turns the copper into iron  
-   **Answer:** It pulls the iron pipes out and leaves the copper and aluminium. *Why:* Iron is magnetic, but copper and aluminium are not, so the magnet lifts only the iron. A magnet cannot turn one metal into another.
+   **Answer:** Nickel. *Why:* Iron, nickel and cobalt are the three. A magnet doesn't pull copper, aluminium or gold.
+3. (mcq) A magnet pulls a new two-rupee coin. What is the coin made of?  
+   Options: Brass / Gold / Aluminium / Stainless steel  
+   **Answer:** Stainless steel. *Why:* New two-rupee coins are stainless steel. The old ones with eleven sides are copper with nickel, and a magnet leaves those.
+4. (mcq) Why do you write down your prediction before the test?  
+   Options: So that the test is faster / So that the magnet is stronger / So that the answer is always right / So that you can't change it afterwards  
+   **Answer:** So that you can't change it afterwards. *Why:* Once we've seen the answer, we easily believe that we knew it all along. What you wrote before shows what you really thought.
+5. (mcq) Somebody says that all shiny metals are magnetic. Which thing shows that this is wrong?  
+   Options: A black iron tawa / A new steel nail / A shiny brass lamp / A one-rupee coin  
+   **Answer:** A shiny brass lamp. *Why:* The brass lamp is shiny, and a magnet doesn't pull it. The rule is about shiny things, so you need a shiny one that isn't pulled.
+6. (mcq) A one-rupee coin and a steel plate are both mostly iron. Why does a magnet pull the coin and not most plates?  
+   Options: The plate has no iron at the outside / The iron has another colour / The iron atoms are packed differently / The plate is too big  
+   **Answer:** The iron atoms are packed differently. *Why:* Nickel or manganese in the plate keeps the iron atoms in a tighter packing. There their tiny magnets don't line up.
+7. (mcq) A magnet comes close to a nail. Why does it pull the nail so strongly?  
+   Options: One iron atom is very strong / Billions of tiny magnets in the nail line up / The nail gets hot / The nail was a magnet all the time  
+   **Answer:** Billions of tiny magnets in the nail line up. *Why:* One atom is very weak. But the magnet makes the domains in the nail line up, and then billions of atoms pull together.
+8. (mcq) A ball of aluminium foil sticks to a magnet. What do you know?  
+   Options: The foil is steel / The ball is a magnet / There's something magnetic in it / The ball is full of iron  
+   **Answer:** There's something magnetic in it. *Why:* A magnet doesn't pull aluminium. So something magnetic must be hidden inside, like a steel coin or a pin.
+9. (mcq) A magnet doesn't stick to a gold-coloured chain. What can you say?  
+   Options: It's real gold / It may be gold, but it may also be brass / It isn't metal / It's plastic  
+   **Answer:** It may be gold, but it may also be brass. *Why:* A magnet pulls neither gold nor brass, so this test can't tell them apart.
+10. (mcq) What do scientists know about magnetic alloys today?  
+   Options: Everything there is to know / A lot, but they still find new ones and can't always say beforehand / Nothing at all / That there can't be any new ones  
+   **Answer:** A lot, but they still find new ones and can't always say beforehand. *Why:* They still can't always say beforehand if a new mixture will be magnetic, and for a real steel even computers give only rough answers.
+11. (mcq) People used to think that a magnetic alloy needs iron, nickel or cobalt. What showed that this is wrong?  
+   Options: A magnet pulls a steel nail / A magnet doesn't pull copper / Heusler's alloy has none of the three and is magnetic / Brass is yellow  
+   **Answer:** Heusler's alloy has none of the three and is magnetic. *Why:* His alloy is copper, manganese and aluminium. A magnet pulls none of them alone, but it pulls the alloy.
+12. (mcq) A machine sorts coins with a magnet. Why might an old two-rupee coin go to the wrong side?  
+   Options: It's made of another metal than the new ones / It's older, so it's heavier / The magnet knows the year / It's worth less  
+   **Answer:** It's made of another metal than the new ones. *Why:* The magnet answers only to the metal. Old two-rupee coins with eleven sides are copper with nickel, so it leaves them.
+13. (mcq) A scrap yard has a heap of iron pipes, copper wire and aluminium cans. A big magnet comes down on it. What happens?  
+   Options: It pulls out the copper and the aluminium / It pulls out the iron pipes and leaves the rest / It melts everything together / It turns the copper into iron  
+   **Answer:** It pulls out the iron pipes and leaves the rest. *Why:* A magnet pulls iron, and it doesn't pull copper or aluminium.
 
 ## Applications
-- Scrap dealers pull steel out of a mixed heap with a magnet. Copper, brass and aluminium stay behind and are sorted another way.
-- A magnet test in a steel vessel shop tells a buyer which kind of stainless steel a vessel is. Only some vessels work on an induction stove.
-- Vending machines, ticket machines and bus fare boxes check how a coin answers a magnet, along with its size and weight.
-- A hospital MRI scanner uses a magnet at least 30,000 times as strong as the Earth's. Pins in bones are made of metals that a magnet does not attract.
-- A compass case is brass, so that it does not turn the needle. A steel case would.
-- The core of an electric motor or a transformer is a soft magnetic steel with a little silicon. It follows the field and lets go quickly.
-- The mint chooses a coin's alloy. Steel is cheaper than copper and nickel, and a magnet tells the two kinds apart.
+- Scrap dealers pull the steel out of a mixed heap with a magnet. The copper, brass and aluminium that stay behind are sorted in other ways.
+- Before you buy a pan for an induction stove, hold a magnet to its bottom. If the magnet holds on well, the stove will heat it.
+- Vending machines and ticket machines check what a magnet does to a coin, and also its size and its weight.
+- In a hospital an MRI scanner takes pictures with a very strong magnet, so pins and plates for broken bones are made from metals that a magnet doesn't pull.
+- A compass has a case of brass or plastic, because a steel case would pull the needle.
+- Inside an electric motor there's a steel that becomes a magnet very easily and stops just as easily. That's what a motor needs, because its magnets have to switch many times a second.
+- The people who make coins choose the alloy. Steel is cheaper than copper and nickel, so more and more small coins are steel.
 
 ## Spotted around us
-- A magnet in a vending machine or a ticket machine, beside the slot where coins go in.
-- The stamp on the base of a steel vessel: 304, 202, 430 or 18/8.
-- A magnet in the lid of a tiffin box, a pencil box or a school bag.
-- A scrap dealer pulling steel out of a heap with a magnet on a rope.
-- The eleven-sided two-rupee coin in an old piggy bank or a relative's drawer.
-- The silver centre and golden ring of a ten-rupee coin.
-- A brass lamp and a steel lamp side by side at a temple or a shop.
-- A magnetic strip or a thin magnet in a fridge door seal.
+- A vending machine or a ticket machine that takes coins. Somewhere behind the slot the coins go past a magnet or a coil.
+- The small number on the bottom of a steel vessel, like 304, 202, 430 or 18/8.
+- A small magnet in the lid of a pencil box or the flap of a bag. What is it holding on to?
+- A scrap yard with a heap of old metal. Which pieces could a magnet pull out?
+- An old two-rupee coin with eleven sides, in a piggy bank or in a relative's drawer.
+- A ten-rupee coin with its golden ring and silver centre, two alloys in one coin.
+- A brass lamp and a steel lamp in a shop or at a temple. Can you tell which is which without a magnet, even in a dark corner?
+- The soft rubber edge of a fridge door. There's a long, thin magnet inside. Hold a paper clip to it.
 
 ## Open questions
-- **Why do the atoms of iron line up in one pattern and not in another?** The full reason needs quantum physics. Even the best computers give only rough answers for a real steel, so scientists still argue about the details.
-- **Can nobody work out exactly the temperature where iron stops being magnetic?** Many atoms act together, and each one affects its neighbours. Calculating such a crowd exactly is one of the hardest problems in physics.
-- **Can strong magnets be made from common metals instead of rare ones?** The strongest magnets today need neodymium, which is costly to mine. Work on iron and nickel layers, like those in meteorites, is still being checked by other scientists.
-- **Are there magnetic alloys that no one has thought of?** Heusler's alloy of 1903 surprised everyone. Many similar alloys have been made since, and no rule yet tells scientists which new mixtures will be magnetic.
-- **Why do very small pieces of a magnetic metal sometimes lose their magnetism?** Below a certain size, the tiny magnets in a piece of metal may keep changing direction by themselves. Scientists are still studying where this happens and why.
+- **Why exactly do iron atoms line up in one packing and not in the other?** We know that it has to do with the electrons that neighbours share. But in a real steel so many atoms and electrons act on each other that even the best computers give only rough answers.
+- **Can anybody work out exactly at which temperature iron stops being magnetic?** We can measure it, and it's 770 degrees. But nobody can calculate this number exactly from the atoms, because each one acts on its neighbours, and those act on theirs.
+- **Can we make strong magnets from common metals?** The strongest ones need neodymium, and it's hard and dirty work to get it. Scientists try to copy the iron and nickel layers from meteorites, and it isn't clear yet how well that works.
+- **Which magnetic alloys has nobody thought of yet?** Heusler's alloy surprised everybody. People have made many others since, and computers help with guessing, but in the end somebody has to melt the metals and test them.
+- **How small can a magnet be?** In a very, very small grain of iron the heat makes all the tiny magnets flip together, again and again, so it doesn't stay a magnet. People who build computer memories are still finding out how small they can go.
 
 ## Questions to ask kids
-- Which things in this room would a magnet lift? Which ones would it leave? Why do you think so?
-- Which steel thing in the kitchen would a magnet attract? How could we find out?
-- A rule fits ten things. Is that enough to be sure it is true? What would you do?
-- Why might two coins of the same value be made of different metals?
-- When you test something with a magnet and it says no, what do you know and not know?
-- Which of the metals around us would you pick for a compass case? Why?
-- Where have you seen a magnet used to sort things?
-- What question about magnets would you like to ask a scientist?
+- Which things in this room would a magnet pull? Which ones not? Why do you think so?
+- Which steel thing in the kitchen do you think a magnet pulls? How can we find out?
+- A rule works for ten things. Can we be sure now that it's true? What would you do next?
+- Why would anyone make two coins of the same value from different metals?
+- A magnet says no to something. What do you know now, and what don't you know?
+- Which metal would you take for the case of a compass, and why?
+- Where have you seen people sort things with a magnet?
+- What would you like to ask a scientist about magnets?
 
 ## Jokes
-- Why did the magnet go to the coin party? *It heard that the one-rupee coins would be attracted.*
-- What did the golden five-rupee coin say to the magnet? *Nice try. I am copper, zinc and a little nickel.*
-- Why was the steel plate calm beside the magnet? *Its iron atoms were packed too tightly to take sides.*
-- How does a scrap dealer sort her heap? *With a magnet, and a lot of attraction.*
-- Why could the nickel not make itself heard in cupronickel? *It was only a quarter of the alloy.*
-- What did the bent spoon say? *I am not the same as when I was straight.*
-- Why is brass so calm around magnets? *It has no iron to get excited about.*
-- What did the alloy say when asked to choose one metal? *I cannot. I am a mixture.*
-- Why did the iron atom go to the group photo? *Everybody said, line up.*
+- Why did the magnet go to the coin party? *It had heard that the one-rupee coins would be attracted.*
+- What did the golden five-rupee coin say to the magnet? *Sorry, you're just not my type of metal.*
+- Why did the magnet give up on the steel plate? *There was no pull between them.*
+- How does a scrap dealer find the iron? *With an attractive helper.*
+- Why did nobody hear the nickel in the old two-rupee coin? *There were three coppers talking for every nickel.*
+- What did the spoon say after the experiment? *I'm a bit bent out of shape today.*
+- What did the nail say when the magnet went home? *I don't feel like myself. I feel like a nail again.*
+- Why can't you ask an alloy to choose its favourite metal? *It always gives a mixed answer.*
+- What does the photographer say to the iron atoms? *Everybody line up, please!*
 
 ## Connected maths
-- In a Coin Year Test, 13 of 20 coins were lifted by the magnet. What percentage was lifted? **65 percent.**. 13 out of 20 is 13 times 5 out of 100, which is 65 out of 100. So 65 percent were lifted. (queues `math.fractions.decimals-and-percentages.L5`)
-- A 25 gram bangle is 22-carat gold, which holds 91.6 grams of gold in every 100 grams. How many grams of gold does the bangle hold? **About 22.9 grams.**. 25 times 91.6 divided by 100 is 22.9. So the bangle holds about 22.9 grams of gold and about 2.1 grams of copper and silver. (queues `math.fractions.decimals-and-percentages.L5`)
-- The centre of a ten-rupee coin is three parts copper and one part nickel. A made-up centre weighs 20 grams. How much copper and how much nickel does it hold? **15 grams of copper and 5 grams of nickel.**. Three parts and one part make 4 parts. 20 divided by 4 is 5 grams in each part. So the copper is 3 times 5, which is 15 grams, and the nickel is 5 grams. (queues `math.fractions.ratio-and-proportion.L5`)
-- A coin sorter made 6 mistakes with 20 coins on day 2, and 2 mistakes with the same 20 coins on day 3. By what fraction did the mistakes fall? **By two thirds.**. The mistakes fell from 6 to 2, which is 4 fewer. 4 out of 6 is two thirds. So the mistakes fell by two thirds. (queues `math.fractions.fractions-of-a-whole.L5`)
-- Iron stops being attracted above 770 degrees Celsius. A kitchen is at 30 degrees. How many degrees hotter must the iron become? **740 degrees.**. 770 minus 30 is 740. So the iron must become 740 degrees hotter, and a little more, before the magnet lets go. (queues `math.addition-subtraction.written-methods.L5`)
-- A made-up coin steel weighs 6 grams and is one sixth chromium. How many grams of chromium does it hold, and how many grams of other metals? **1 gram of chromium and 5 grams of other metals.**. One sixth of 6 is 1. So there is 1 gram of chromium. The other 5 grams are mostly iron. (queues `math.fractions.fractions-of-a-whole.L5`)
-- A bowl holds 8 one-rupee, 6 two-rupee, 3 five-rupee and 2 ten-rupee coins. What fraction of the coins can the magnet rod catch? **14 nineteenths.**. The rod catches the 8 one-rupee and 6 two-rupee coins, which is 14 coins. The bowl holds 19 coins in all. So the fraction is 14 out of 19. (queues `math.probability.experiments.L5`)
+- In a Coin Year Test a magnet lifted 13 of 20 coins. What percentage is that? **65 percent.**. Percent means out of 100. 100 is five times 20, so you take 13 five times too, and that's 65 out of 100. (queues `math.fractions.decimals-and-percentages.L5`)
+- A bangle of 25 grams is 22-carat gold. In 100 grams of this alloy there are 91.6 grams of gold. How many grams of gold are in the bangle? **22.9 grams.**. 25 grams is a quarter of 100 grams, so there's a quarter of the gold in it. 91.6 divided by 4 is 22.9. The other 2.1 grams are copper and silver. (queues `math.fractions.decimals-and-percentages.L5`)
+- The metal of an old two-rupee coin is three parts copper and one part nickel. Some of these coins together weigh 20 grams. How much copper and how much nickel is in them? **15 grams of copper and 5 grams of nickel.**. Three parts and one part make 4 parts. 20 divided by 4 is 5, so each part is 5 grams. The copper is three parts, which is 15 grams, and the nickel is one part, 5 grams. (queues `math.fractions.ratio-and-proportion.L5`)
+- A coin sorter made 6 mistakes with 20 coins on day 2, and 2 mistakes with the same coins on day 3. What fraction of the mistakes went away? **Two thirds.**. 6 take away 2 is 4, so 4 of the 6 mistakes are gone. 4 sixths is the same as 2 thirds. (queues `math.fractions.fractions-of-a-whole.L5`)
+- A magnet stops pulling iron at 770 degrees Celsius. Your kitchen is at 30 degrees. How many degrees hotter must the iron get? **740 degrees.**. 770 take away 30 is 740. (queues `math.addition-subtraction.written-methods.L5`)
+- Coin steel is about one sixth chromium. If a piece weighs 6 grams, how many grams of chromium are in it, and how many grams of iron? **1 gram of chromium and 5 grams of iron.**. 6 divided by 6 is 1, so there's 1 gram of chromium. The other 5 grams are nearly all iron. (queues `math.fractions.fractions-of-a-whole.L5`)
+- There are 8 one-rupee, 6 two-rupee, 3 golden five-rupee and 2 ten-rupee coins in a bowl. What fraction of them can a magnet catch? **14 nineteenths.**. The magnet catches the ones and the twos, and 8 and 6 make 14. In all there are 8 and 6 and 3 and 2 coins, which is 19. So it's 14 of 19. (queues `math.probability.experiments.L5`)
 
 ## Song
 Tiny Magnets, All in Line (sci.magnets.L5): Topic-level song
 
 ## Links
-- [Coins of the Indian rupee (Wikipedia)](https://en.wikipedia.org/wiki/Coins_of_the_Indian_rupee) · interactive: For the parent: the metals, sizes and years of Indian coins, with photographs. Check the details against the mint's own notices.
-- [Ferromagnetism (Wikipedia)](https://en.wikipedia.org/wiki/Ferromagnetism) · interactive: For the parent: the lining up of atoms, domains and the Curie temperature, in more detail than this lesson.
-- [Heusler compound (Wikipedia)](https://en.wikipedia.org/wiki/Heusler_compound) · interactive: For the parent: how an alloy of non-magnetic metals can be magnetic.
-- [Magnets and Electromagnets (PhET simulation)](https://phet.colorado.edu/en/simulations/magnets-and-electromagnets) · simulation: To move a magnet around and watch how a compass needle answers. It shows the field that this lesson talks about.
-- [Stainless steel (Wikipedia)](https://en.wikipedia.org/wiki/Stainless_steel) · interactive: For the parent: ferritic and austenitic steels, and the numbers such as 304 and 430.
-- [Curie temperature (Wikipedia)](https://en.wikipedia.org/wiki/Curie_temperature) · interactive: For the parent: the temperature above which a magnetic material stops being attracted, with a table of values.
-- Visvesvaraya Industrial and Technological Museum · place · Bengaluru: A science museum with galleries on metals and magnets. Check its opening times before you go.
+- [Coins of the Indian rupee (Wikipedia)](https://en.wikipedia.org/wiki/Coins_of_the_Indian_rupee) · interactive: For the parent: photos of Indian coins with their years, sizes and metals.
+- [Ferromagnetism (Wikipedia)](https://en.wikipedia.org/wiki/Ferromagnetism) · interactive: For the parent: more about atoms that line up, about domains and about the temperature where it stops.
+- [Heusler compound (Wikipedia)](https://en.wikipedia.org/wiki/Heusler_compound) · interactive: For the parent: how an alloy can be magnetic when none of its metals is.
+- [Magnets and Electromagnets (PhET simulation)](https://phet.colorado.edu/en/simulations/magnets-and-electromagnets) · simulation: Move a magnet around and watch what the needle of a compass does. You can see the field that this lesson talks about.
+- [Stainless steel (Wikipedia)](https://en.wikipedia.org/wiki/Stainless_steel) · interactive: For the parent: the kinds of stainless steel and their numbers, like 304 and 430.
+- [Curie temperature (Wikipedia)](https://en.wikipedia.org/wiki/Curie_temperature) · interactive: For the parent: the temperature at which a magnetic metal stops being pulled, with a list for many metals.
+- Visvesvaraya Industrial and Technological Museum · place · Bengaluru: A science museum with machines and experiments to try. Look up the opening times before you go.
 
 ## Things to buy
-- [A magnet set with a round magnet and a bar magnet, for school science](https://www.amazon.in/s?k=magnet+set+science+kit+bar+magnet) (tool): For the coin tests, the T test and the sorter. Choose a magnet that can lift a steel spoon by its handle. Keep small magnets away from children under three. Used in a1, a2, a4, a5, e1, e2, e3, p1, c2, g2. 
-- [A small magnifying glass with 5 times zoom](https://www.amazon.in/s?k=magnifying+glass+5x) (tool): For reading the years on coins and the stamps on steel vessels. Used in e1, a5. 
-- [Steel washers and flat nuts in a mixed pack, from a hardware shop](https://www.amazon.in/s?k=steel+washers+assorted) (material): For Beat the Cheat, which uses a steel washer of coin size. A hardware shop sells them for a few rupees. Used in c1. 
-- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): Used in The Coin Year Test: which coins does a magnet attract?, Same Coins, Two Patterns, Fool the Magnet Test. About ₹10 to ₹30. Any school ruler is fine. Used in e1, a3, a4, c1. Get it before The Coin Year Test: which coins does a magnet attract?.
-- [Insulated wire or crocodile clips](https://www.amazon.in/s?k=crocodile+clip+wire+set) (tool): Used in Can You Tell by Looking? Three clues against the magnet, Four Jobs, Four Metals: choose the right metal for each job. About ₹20 to ₹80. Thin insulated wire from an old charger works. Used in e2, c2. Get it before Can You Tell by Looking? Three clues against the magnet.
-- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): Used in The Coin Sorter: build a machine that sorts by metal, Beat the Cheat: catch a steel washer that looks like a coin. About ₹10 to ₹25 a sheet. Cut open an old cardboard box. Used in p1, c1. Get it before The Coin Sorter: build a machine that sorts by metal.
-- [Iron nails or iron filings](https://www.amazon.in/s?k=iron+filings+science) (material): Used in Can You Tell by Looking? Three clues against the magnet, Two Nails, Then the T Test, Four Jobs, Four Metals: choose the right metal for each job. About ₹20 to ₹80. Short steel nails from a hardware shop. Used in e2, a2, c2. Get it before Can You Tell by Looking? Three clues against the magnet.
-- [Printed pages for the game cards and the worksheets]() (material): The game pieces and the worksheets are meant to be printed. A copy shop charges about ₹1 to ₹2 a page. Plain paper is fine. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
+- [A magnet set with a round magnet and a bar magnet, for school science](https://www.amazon.in/s?k=magnet+set+science+kit+bar+magnet) (tool): For the coin tests, the T test and the sorter. Choose one that can hold a chain of 3 steel paper clips. Keep small magnets away from small children, because swallowed magnets are an emergency. Used in a1, a2, a4, a5, e1, e2, e3, p1, c2, g2. 
+- [A small magnifying glass with 5 times zoom](https://www.amazon.in/s?k=magnifying+glass+5x) (tool): For the small years on the coins and the stamps on the vessels. A phone camera works too. Used in e1, a5. 
+- [Steel washers and flat nuts in a mixed pack, from a hardware shop](https://www.amazon.in/s?k=steel+washers+assorted) (material): For Beat the Cheat, where you need one washer that isn't as wide as your coins. A hardware shop sells them for a few rupees. Used in c1. 
+- [A 30 centimetre ruler with millimetres](https://www.amazon.in/s?k=30+cm+ruler) (tool): For the Coin Year Test, Same Coins, Two Patterns and Beat the Cheat. Any school ruler is fine. About ₹10 to ₹30. Used in e1, a3, c1. Get it before The Coin Year Test.
+- [Insulated wire or crocodile clips](https://www.amazon.in/s?k=crocodile+clip+wire+set) (tool): Only for its copper, as one of the metals to test in Can You Tell by Looking? and Four Jobs, Four Metals. A bit of old wire with the copper showing is fine. About ₹20 to ₹80. Used in e2, c2. Get it before Can You Tell by Looking?
+- [Chart paper or card (a few sheets)](https://www.amazon.in/s?k=chart+paper+sheets) (material): For the slope of the Coin Sorter and for Beat the Cheat. An empty cereal box is just as good. About ₹10 to ₹25 a sheet. Used in p1, c1. Get it before The Coin Sorter.
+- [Iron nails and one thick steel bolt](https://www.amazon.in/s?k=iron+nails+assorted) (material): For Two Nails, Then the T Test, Can You Tell by Looking? and Four Jobs, Four Metals. Take nails about as long as your finger, and one thick bolt as long as your bar magnet. About ₹20 to ₹80. Used in e2, a2, c2. Get them before Two Nails, Then the T Test.
+- [Printed pages for the game cards and the worksheets]() (material): The game cards and the worksheets are easier to use when they're printed. A copy shop takes about ₹1 to ₹2 a page. Used in g1, g2, ws-core, ws-stretch, ws-challenge. Print the game and the core worksheet before the first session.
 
 ## Warm-up
-- What is an alloy? → A mixture of a metal with one or more other elements, melted together.
-- Which three pure metals are strongly magnetic at room temperature? → Iron, nickel and cobalt.
-- Which Indian coins does a magnet attract today? → The one-rupee and two-rupee coins, which are stainless steel.
-- What is the T test for? → To tell a magnet from a plain steel bar.
-- Does the colour of a metal tell you whether a magnet attracts it? → No. Aluminium foil is silver-coloured and a magnet does not attract it.
-- Why do you write a prediction before a test? → So that you cannot change it afterwards.
+- What is an alloy? → A metal melted together with something else, usually another metal.
+- Which three pure metals does a magnet pull strongly? → Iron, nickel and cobalt.
+- Which of today's coins does a magnet pull? → The one-rupee and two-rupee coins, because they're stainless steel.
+- You have two steel bars, and one is a magnet. How can you find it with nothing else? → Touch the end of one to the middle of the other, like a T. The bar whose end holds on firmly is the magnet.
+- Can you see from the colour if a magnet will pull a metal? → No. Aluminium foil is silver-coloured, and a magnet doesn't pull it.
+- Why do you write down a guess before a test? → So that you can't change it when you've seen the answer.
 - What is brass made of? → Copper and zinc.
-- Why does a magnet attract a nail strongly? → The tiny magnets of billions of iron atoms line up.
+- Why does a magnet pull a nail so strongly? → The tiny magnets of billions of iron atoms line up and pull together.
 
 ## Plan
 - Start options: intro, a1, e1, story, g1, big_questions, cards
@@ -898,3 +1076,4 @@ Tiny Magnets, All in Line (sci.magnets.L5): Topic-level song
 - Lonsdale K., Krishnan K. S. (1936). Diamagnetic anisotropy of crystals in relation to their molecular structure. Proceedings of the Royal Society A 156: 597-613.
 - Reserve Bank of India, Currency Museum, Mumbai: pages on the coinage of the Republic of India, including the stainless steel coins of 1992 and the ferritic stainless steel coins decided on in 2006. Reserve Bank of India press releases of 3 August 2007 and 22 July 2011 give the coin metals.
 - Ivanov Y. P. and others (2022). Direct formation of hard-magnetic tetrataenite in bulk alloy castings. Advanced Science. University of Cambridge, Department of Materials Science and Metallurgy.
+- Coins: Wikipedia, Coins of the Indian rupee and Indian 10-rupee coin (metals, widths and years, including the 2019 series); Business Today, 7 March 2019, on the alloys of the new ten-rupee and twenty-rupee coins.

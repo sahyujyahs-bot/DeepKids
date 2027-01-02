@@ -1545,7 +1545,8 @@
      "do": "Ask your child for the three lines. Take the batteries out of the holder, pour the cups down the sink and wash them.",
      "say": "What did you think at first, and what do you think now?",
      "kid": "Write three lines: what you thought would happen, what you saw and why you think it happened. Then take the batteries out and pour the water down the sink. Nobody drinks it, because a little metal from the wires is in it now.",
-     "know": "What is in the salt water that isn't in the sugar water? Salt comes apart in water into tiny pieces that have an electric charge. They're called ions. The battery pulls on them, they move through the water, and that is the current. The sour part of a lemon gives ions too. Sugar goes into the water in whole pieces that have no charge, so the battery has nothing to pull on.",
+     "after": "Salt comes apart in water into tiny pieces that have an electric charge. They're called ions. The battery pulls on them, they move through the water, and that is the current. The sour part of a lemon gives ions too. Sugar goes into the water in whole pieces that have no charge, so the battery has nothing to pull on.",
+     "know": "What is in the salt water that isn't in the sugar water?",
      "parent": "A good answer says that plain water lets very little through, that salt and lemon bring something that carries the current, and that sugar doesn't. This test can't show the ions themselves. It also can't prove that cup A lets nothing through, because a better tester might still find a tiny current.",
      "context": "You explain what you saw and clear up.",
      "think": "If a better tester found a tiny current even in the purest water, would any water be an insulator?"
@@ -1693,7 +1694,7 @@
      "do": "Test the dry strip with the LED, then wet it in the salt water and test it again. Then try a licked fingertip.",
      "say": "It's the same paper. What is different now?",
      "kid": "The dry newspaper left the LED dark. Dip the same strip into the saucer of salt water and test it again. What changed? Then lick a fingertip, press both wire ends on it close together, and look once more.",
-     "know": "When salt goes into water, it comes apart into tiny pieces that have an electric charge, called ions. They can move through the water, and that carries the current. Your spit has some salts in it too.",
+     "after": "When salt goes into water, it comes apart into tiny pieces that have an electric charge, called ions. They can move through the water, and that carries the current. Your spit has some salts in it too.",
      "parent": "The wet strip usually gives a faint to clear glow. A licked fingertip may give the faintest glow or none. Wash hands afterwards.",
      "context": "You change one thing about the paper."
     },
@@ -1776,7 +1777,8 @@
      "do": "Take the rulers away and tape each of the ten coins to the table. Push the eleventh coin against the row as gently as before.",
      "say": "Same push. Does anything come out?",
      "kid": "Take the rulers away. Put a strip of tape over each of the ten coins so that it sticks to the table on both sides. Now push the eleventh coin against the row, just as gently as before. What happens at the far end?",
-     "know": "In some materials the electrons can move along from atom to atom. In others each electron is held in its place. The tape plays the part of that holding.",
+     "after": "In some materials the electrons can move along from atom to atom. In others each electron is held in its place.",
+     "know": "The tape plays the part of that holding.",
      "parent": "Nothing moves. If your child pushes very hard, the tape tears. Something like that happens in a spark, when a huge push tears electrons loose even in air.",
      "context": "The taped coins stand for the held electrons in plastic."
     },
@@ -1837,7 +1839,8 @@
      "do": "A grown-up switches one thing off, pulls the plug out and lays it on a table. Look at the pins, the body and the cord together, and find the pin that is thicker and longer.",
      "say": "It's out of the wall, so it's safe to look at. Which parts would you hold if it were plugged in?",
      "kid": "Ask a grown-up to switch something off, pull out its plug and lay it on the table. Now look. How many pins are there? Which one is thicker and longer than the others? What are the pins made of, and what is the part you hold made of?",
-     "know": "Some materials let electricity through easily, and we call them conductors. Metals are like that. Others hold it back so well that almost nothing gets through, and we call them insulators. Plastic is one of these. The two thinner pins carry the electricity in and out. The thick one is joined to a wire that goes into the ground, and it's called the earth pin. It's there for the day when something breaks: then the electricity can run into the ground through that wire and not through a person.",
+     "after": "The two thinner pins carry the electricity in and out. The thick one is joined to a wire that goes into the ground, and it's called the earth pin.",
+     "know": "Some materials let electricity through easily, and we call them conductors. Metals are like that. Others hold it back so well that almost nothing gets through, and we call them insulators. Plastic is one of these. It's there for the day when something breaks: then the electricity can run into the ground through that wire and not through a person.",
      "parent": "The pins are brass and the body is hard plastic. Some chargers have only two pins and a body that is plastic all over. They need no third pin, because there's no metal on the outside that could bring a current to a hand.",
      "context": "You look at a plug that is safely out of the wall.",
      "adult": true,
@@ -2148,7 +2151,8 @@
      "do": "Read the problem and the four rules together. Mark the line inside the mug and ask your child to sketch a first idea.",
      "say": "What could the water join together?",
      "kid": "You want a light that comes on by itself when the water is nearly at the top. Draw a line inside the mug, three finger-widths below the rim. That's where the light should come on. Now look at the tester: its LED lights when something closes the gap between the two wire ends. How could the water do that? Draw your first idea.",
-     "know": "Tap water lets a little electric current through. It has run over rock and soil and picked up minerals, and in water these come apart into tiny pieces with an electric charge, called ions. The ions move between the two wires and carry the current. Three finger-widths is just a height we chose, so that there's time to turn the tap off.",
+     "after": "The ions move between the two wires and carry the current.",
+     "know": "Tap water lets a little electric current through. It has run over rock and soil and picked up minerals, and in water these come apart into tiny pieces with an electric charge, called ions. Three finger-widths is just a height we chose, so that there's time to turn the tap off.",
      "parent": "Don't give away a design. Most children think of two wire ends hanging at the line, and that's a good start.",
      "context": "You read the problem and make a first sketch."
     },
@@ -2177,7 +2181,8 @@
      "do": "Change one thing at a time to make the glow brighter: more metal in the water, or a smaller gap. Write down which change helped most.",
      "say": "What else could let more current through the same water?",
      "kid": "Now make the light brighter, but don't add salt. Look at the metal that hangs in the water, and at the gap between the two pieces. What could you change there, without letting them touch? Or can you think of something else? Change only one thing at a time and write down what it did.",
-     "know": "The water is the hard part of the path for the current. Think of people who have to cross a field. If the field is short and wide, many more can get across in the same time than if it's long and narrow. What would make the path through the water shorter and wider?",
+     "after": "If the field is short and wide, many more can get across in the same time than if it's long and narrow.",
+     "know": "The water is the hard part of the path for the current. Think of people who have to cross a field. What would make the path through the water shorter and wider?",
      "parent": "Two large squares of foil close together help most. They must not touch. A dry sponge or a strip of plastic between them keeps them apart and lets the water in.",
      "context": "You make it brighter without changing the water.",
      "check": {

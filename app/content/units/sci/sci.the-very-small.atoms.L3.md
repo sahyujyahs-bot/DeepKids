@@ -509,8 +509,9 @@ But on rainy evenings, in his old age, Marsden would sometimes sit in a dark roo
 - **s4 (2 min)**  
   *Parent does:* If there are three or more of you, play the torch round first (about 5 more minutes). Then talk about who or what can measure.  
   *Parent says:* The torch measured you, and so did the paper ball. Did it need a person looking?  
-  *Know this first:* In physics, whatever does the measuring is called the observer. It can be a screen, a bit of light, or a speck of dust that the electron bumps into. It doesn't have to be a person.  
+  *Know this first:* In physics, whatever does the measuring is called the observer. It can be a screen, a bit of light, or a speck of dust that the electron bumps into.  
   *Child mode:* Think about the torch and the paper ball in the extra round. Each of them can find out where somebody is. Does measuring need a person who looks?
+  - Tried it? See why: No, it doesn't have to be a person.
   - Note: Some people say that quantum physics, the science of very small things, proves that our minds make the world. It doesn't.
   - Think: If a speck of dust can be an observer, does it make any difference if a person is watching?
 
@@ -582,8 +583,9 @@ But on rainy evenings, in his old age, Marsden would sometimes sit in a dark roo
 - **s5 (4 min)**  
   *Parent does:* Tell your child about the real experiment and compare it with the marbles.  
   *Parent says:* In 1909, scientists fired tiny particles at thin metal. Nearly all went straight through, and about 1 in 8,000 came back. Compared with the whole atom, is the middle bigger or smaller than your battery was compared with the card?  
-  *Know this first:* In 1909 Hans Geiger and Ernest Marsden did this with real atoms. Their marbles were alpha particles, which are tiny, fast particles that come out of a metal called radium. Their card was a thin sheet of metal. They couldn't see the particles, but each one made a tiny flash on a special screen, and they counted the flashes. The thing that sent a few of them back is called the nucleus. It's tiny and heavy, and it sits in the middle of every atom.  
+  *Know this first:* In 1909 Hans Geiger and Ernest Marsden did this with real atoms. Their marbles were alpha particles, which are tiny, fast particles that come out of a metal called radium. Their card was a thin sheet of metal. They couldn't see the particles, but each one made a tiny flash on a special screen, and they counted the flashes. The thing that sent a few of them back is called the nucleus.  
   *Child mode:* In the real experiment, nearly all the tiny particles went straight through the metal, and only about 1 in 8,000 came back. With your battery, about 1 marble in 20 hit it. So think about the sizes. Compared with the whole atom, is the middle bigger or smaller than your battery was compared with the card?
+  - Tried it? See why: The nucleus is tiny and heavy, and it sits in the middle of every atom.
   - Think: Your battery stood alone under the card. What do you think is in all the rest of an atom, around the nucleus?
 ### e3 · Colour Spreads by Itself (20 min)
 - **question:** Does colour spread through water if nobody stirs it? Is it faster in hot water or in cold water?
@@ -633,8 +635,9 @@ But on rainy evenings, in his old age, Marsden would sometimes sit in a dark roo
 - **s4 (3 min)**  
   *Parent does:* Look at the dots together from a little distance. Talk about how this is like an electron and how it is not.  
   *Parent says:* Hold it away from you and half close your eyes. It looks like a cloud, doesn't it? Scientists draw an electron just like this.  
-  *Know this first:* When scientists measure where an electron is, they find it at one spot. They measure again and it's at another spot. They can't say where the next one will be, but they can say where it's likely to be. So they draw it as a cloud of dots, and call it an electron cloud. Your dots are spread out because your hand can't aim well with closed eyes. With an electron there is no shaky hand. Not knowing the exact spot is how very small things are.  
+  *Know this first:* When scientists measure where an electron is, they find it at one spot. They measure again and it's at another spot. So they draw it as a cloud of dots, and call it an electron cloud. Your dots are spread out because your hand can't aim well with closed eyes. With an electron there is no shaky hand. Not knowing the exact spot is how very small things are.  
   *Child mode:* Hold your paper far away and half close your eyes. The dots look like a cloud, thick near the bindi and thin further out. Now imagine the next dot. Can you say exactly where it would be? Can you say where it would probably be?
+  - Tried it? See why: With an electron, scientists can't say where the next one will be, but they can say where it's likely to be.
   - Check: Could you have said where your next dot would land? → **Not exactly, but probably near the target**
   - Think: If nobody can say where an electron will be found next, is that because we don't know enough, or because nobody could ever know?
 ### a2 · A Mustard-Seed Atom: a park-sized model (optional, outdoors) (20 min)
@@ -660,8 +663,9 @@ But on rainy evenings, in his old age, Marsden would sometimes sit in a dark roo
 - **s4 (3 min) · grown-up needed**  
   *Parent does:* Walk back to the seed and press a hand on the ground.  
   *Parent says:* The ground feels hard, but every atom in it is as empty as our park. What you feel is the electrons pushing back.  
-  *Know this first:* Electrons have something called a minus charge, and two minus charges push each other away. The outside of every atom is electrons. So when your hand comes very close to the ground, the electrons in your hand and the electrons in the ground push against each other. That push is what you feel.  
+  *Know this first:* Electrons have something called a minus charge, and two minus charges push each other away. The outside of every atom is electrons.  
   *Child mode:* Walk back and press your hand on the ground. It feels hard. But every atom in it is nearly empty, like your park. So what is pushing against your hand?
+  - Tried it? See why: When your hand comes very close to the ground, the electrons in your hand and the electrons in the ground push against each other. That push is what you feel.
   - Think: If a hard thing is nearly all empty space, what do we mean when we say 'solid'?
 ### a3 · Dots Make Pictures (20 min)
 - **record:** Say what the photo looked like from very close. Keep your dot picture.
@@ -673,14 +677,15 @@ But on rainy evenings, in his old age, Marsden would sometimes sit in a dark roo
 - **s2 (5 min) · grown-up needed**  
   *Parent does:* 1. Turn the phone screen to something white. 2. A grown-up puts one very small drop of water on it. 3. Look at the screen through the drop. 4. Wipe it dry at once.  
   *Parent says:* Look through the drop. The screen was white a moment ago. What colours do you see now?  
-  *Know this first:* A phone screen is made of very small lights in only three colours: red, green and blue. When all three shine together, your eyes see white.  
   *Child mode:* Ask a grown-up to put one tiny drop of water on a white part of a phone screen. Look through the drop. Which colours can you see? There's no white in there at all! Wipe the screen dry.
+  - Tried it? See why: A phone screen is made of very small lights in only three colours: red, green and blue. When all three shine together, your eyes see white.
   - Note: The drop works like a small magnifying glass. Use only a tiny one, away from the edges and holes of the phone, and wipe it off at once.
 - **s3 (3 min)**  
   *Parent does:* Look at grains of salt and sugar on a dark plate through the magnifier. Compare their shapes.  
   *Parent says:* Salt grains are little cubes. Nobody cut them like that. What could make them all the same shape?  
-  *Know this first:* Everything is made of tiny pieces called atoms, which no magnifying glass can show. Salt is made of two kinds of atom, sodium and chlorine. They hold on to each other in straight rows, side by side and on top of each other, like boxes stacked in a shop. When more atoms join, the rows get longer, and the whole grain grows as a cube.  
+  *Know this first:* Everything is made of tiny pieces called atoms, which no magnifying glass can show. Salt is made of two kinds of atom, sodium and chlorine.  
   *Child mode:* Put a few grains of salt and a few grains of sugar on a dark plate and look through the magnifier. What shape are the salt grains? Do all of them have the same shape?
+  - Tried it? See why: The atoms in salt hold on to each other in straight rows, side by side and on top of each other, like boxes stacked in a shop. When more atoms join, the rows get longer, and the whole grain grows as a cube.
   - Note: You can see the cubes best in coarse salt, such as sea salt. In fine packet salt many grains are broken.
   - Check: Why are salt grains shaped like little cubes? → **Their atoms are stacked in straight, square rows**
 - **s4 (7 min)**  
@@ -694,14 +699,16 @@ But on rainy evenings, in his old age, Marsden would sometimes sit in a dark roo
 - **s1 (4 min)**  
   *Parent does:* 1. Hold one magnet in each hand. 2. Slowly bring two ends of the same colour or letter together. 3. Feel the push before they touch. 4. Swap one magnet's ends and try again.  
   *Parent says:* Bring them together slowly. Can you feel a push? They're not even touching.  
-  *Know this first:* A magnet has two ends, called north and south, often marked N and S or painted red and blue. Two ends of the same kind push each other away. A north and a south pull each other closer.  
+  *Know this first:* A magnet has two ends, called north and south, often marked N and S or painted red and blue.  
   *Child mode:* Hold a magnet in each hand and slowly bring the two ends with the same letter together. Feel the push? They haven't touched yet. Now turn one magnet so that its other end comes first, and try again. What do you feel?
+  - Tried it? See why: Two ends of the same kind push each other away. A north and a south pull each other closer.
   - Note: This push is a magnet's push. It is not the push between electrons. We use it because it is the easiest one to feel in your hands.
 - **s2 (3 min)**  
   *Parent does:* 1. Blow up two balloons and tie a thread to each. 2. Rub both on dry hair or wool. 3. Hold them up by their threads, side by side.  
   *Parent says:* Both balloons have been rubbed in the same way. Look, they don't want to hang next to each other.  
-  *Know this first:* Everything is made of tiny atoms, and on the outside of every atom there are tiny things called electrons. Electrons have what we call a minus charge, and two minus charges push each other away. When you rub a balloon on your hair, some electrons move from your hair to the balloon. Now both balloons have extra electrons, so the balloons push each other away.  
+  *Know this first:* Everything is made of tiny atoms, and on the outside of every atom there are tiny things called electrons. Electrons have what we call a minus charge, and two minus charges push each other away. When you rub a balloon on your hair, some electrons move from your hair to the balloon.  
   *Child mode:* Blow up two balloons and tie a thread to each. Rub both of them on dry hair. Now hold them up by the threads, close together. Do they hang straight down, or do they lean away from each other?
+  - Tried it? See why: Now both balloons have extra electrons, so the balloons push each other away.
   - Note: It works best on a dry day. In wet weather the balloons may hardly move, and then the magnets have to be enough.
 - **s3 (3 min)**  
   *Parent does:* Press a hand on the table. Talk about the push that you feel.  
@@ -782,8 +789,9 @@ But on rainy evenings, in his old age, Marsden would sometimes sit in a dark roo
 - **s5 (10 min)**  
   *Parent does:* 1. Label the nucleus, one proton, one neutron and the electron cloud. 2. Ask your child what is wrong in the model. 3. Your child explains it to somebody in the family.  
   *Parent says:* Every model gets something wrong. What is wrong in ours?  
-  *Know this first:* A model is something we make to help us think about a thing we can't see. In a real atom, the whole atom is tens of thousands of times wider than the nucleus. Your ball of seeds is about 3 centimetres wide. If that were the nucleus, the cloud would have to be about a kilometre across!  
+  *Know this first:* A model is something we make to help us think about a thing we can't see. In a real atom, the whole atom is tens of thousands of times wider than the nucleus. Your ball of seeds is about 3 centimetres wide.  
   *Child mode:* Put labels on the nucleus, a proton, a neutron and the cloud. Then look at it and think. What is wrong in this model? Explain your atom to somebody at home, with the wrong things too.
+  - Tried it? See why: If your ball of seeds were the nucleus, the cloud would have to be about a kilometre across!
   - Note: Good answers: the nucleus is far too big, real atoms have no colours, and the electrons are not hiding in something soft.
   - Think: Scientists use models that they know are not quite right. Why is a wrong model still useful?
 

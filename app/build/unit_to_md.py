@@ -5,6 +5,7 @@ def flow(st):
     for s in st:
         w(f"- **{s['id']} ({s['mins']} min){' · grown-up needed' if s.get('adult') else ''}**  \n  *Parent does:* {s.get('do','')}  \n  *Parent says:* {s.get('say','')}  \n  {f"*Know this first:* {s['know']}  " + chr(10) + "  " if s.get('know') else ''}*Child mode:* {s['kid']}")
         for a in s.get("ask", []): w(f"  - Ask: {a['q']} (good: {'; '.join(a['good'])})")
+        if s.get("after"): w(f"  - Tried it? See why: {s['after']}")
         if s.get("parent"): w(f"  - Note: {s['parent']}")
         if s.get("check"): c = s["check"]; w(f"  - Check: {c['q']} → **{c['options'][c['a']]}**")
         if s.get("think"): w(f"  - Think: {s['think']}")

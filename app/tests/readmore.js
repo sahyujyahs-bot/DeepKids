@@ -119,6 +119,29 @@ const DIR = path.join(__dirname, "../units"),
     return { shown: sec.innerText.includes(s.know), read: fxCardText(sec) === s.know + " " + s.kid };
   });
   check("a step teaches what it needs, and reads it aloud", step.shown && step.read, JSON.stringify(step));
+  // what happened and why waits under a step until the child has tried it
+  const why = await p.evaluate(() => {
+    const u = { ...FXU, id: FXU.id },
+      s = { id: "s1", mins: 1, kid: "Try it.", do: "", after: "First reason.\n\nSecond reason." },
+      [, card] = fxFlowCards(u, "activities", { id: "zz", title: "T", mins: 1, flow: [s] }),
+      sec = document.createElement("section");
+    sec.innerHTML = card.html;
+    sec.dataset.i = FXCARDS.push(card) - 1;
+    const fold = sec.querySelector(".fxafter"),
+      shut = fxCardText(sec);
+    fold.open = true;
+    const open = fxCardText(sec);
+    FXCARDS.pop();
+    return { name: fold.querySelector("summary").textContent, paras: fold.querySelectorAll("p").length, shut, open };
+  });
+  check(
+    "the why of a step is folded, and read aloud only when open",
+    why.name === "Tried it? See why" &&
+      why.paras === 2 &&
+      why.shut === "Try it." &&
+      why.open.endsWith("Second reason."),
+    JSON.stringify(why),
+  );
   const quiz = UNITS.flatMap((u) =>
     (u.quiz || [])
       .map((q, i) => [u.id + " " + (i + 1), q.card && u.explanations[q.card - 1], i + 1])

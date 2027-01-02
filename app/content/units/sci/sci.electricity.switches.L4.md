@@ -628,8 +628,9 @@ Keep the bulb in the loop the whole time. A lead straight from one end of the ba
 - **a2s3 (5 min)**  
   *Parent does:* What should happen to a hot room heater when somebody knocks it over?  
   *Parent says:* Think of two uses for a tilt switch.  
-  *Know this first:* Your switch has a gap while it stands straight, and tipping it closes the gap. That's called normally open. You could also build one where the ball lies on the strips at first and rolls away when it's tipped. That one is normally closed.  
+  *Know this first:* Your switch has a gap while it stands straight, and tipping it closes the gap. That's called normally open.  
   *Child mode:* Think of one thing that should switch on when it's tipped, and one that should switch off when it's tipped. Draw one of them and show where the ball is before and after.
+  - Tried it? See why: You could also build one where the ball lies on the strips at first and rolls away when it's tipped. That one is normally closed.
   - Note: Some room heaters go off when they fall over, so that they don't burn the floor. They need the normally closed kind. Any answer is good if your child can say what the ball does.
   - Think: A lamp should go off when it falls over. Should its tilt switch be normally open or normally closed?
 ### a3 · Cup patterns: how much can a row of switches say? (20 min)
@@ -643,9 +644,10 @@ Keep the bulb in the loop the whole time. A lead straight from one end of the ba
 - **a3s2 (5 min)**  
   *Parent does:* Why should one more cup change the number like that?  
   *Parent says:* Find the rule and use it for four and five cups.  
-  *Know this first:* Here is a way to see why there's a rule. Take all the patterns of two cups and put a third cup beside them. Every old pattern can have the new cup up, and it can also have it down.  
+  *Know this first:* Here is a way to see why there's a rule.  
   *Child mode:* Write your three numbers in a row. What happens to the number each time you add a cup? Use that to say how many patterns four cups have, and how many five cups have. Then check the four by writing down all the patterns.
   - Ask: How many patterns do five cups have? (good: 32, because it doubles each time: 2, 4, 8, 16, 32.)
+  - Tried it? See why: Take all the patterns of two cups and put a third cup beside them. Every old pattern can have the new cup up, and it can also have it down.
   - Note: Each new cup doubles the number, so four cups have 16 patterns and five cups have 32. Eight switches have 256.
 - **a3s3 (8 min)**  
   *Parent does:* Could they read your letter without the table?  
@@ -699,8 +701,9 @@ N UDDUD, O UDDDU, P UDDDD, Q DUUUU, R DUUUD, S DUUDU, T DUUDD, U DUDUU, V DUDUD,
 
 A switch is a gap in the loop that you can close and open whenever you want.
 
-Your switch needs a gap too, and it has to close without any finger. Water can't press a button. But when water rises, it lifts whatever floats on it, and a small box that's shut tightly floats very well. We call a thing like that a float. How the float closes the gap is for you to find out, and there's more than one way. Why is the line 3 centimetres below the rim? So that there's still room before the water spills over.  
+Your switch needs a gap too, and it has to close without any finger. Water can't press a button. We call a thing like that a float. How the float closes the gap is for you to find out, and there's more than one way. Why is the line 3 centimetres below the rim? So that there's still room before the water spills over.  
   *Child mode:* Draw a line on the container, 3 centimetres below the rim. When the water reaches it, your bulb should come on. Now look at your things: the closed box, the foil, the cardboard, the tape and the straw. Somewhere in your switch, foil has to touch foil when the water gets to the line, and come apart again when the water goes down. What will the water move? Where does the foil go, and what holds it there? Draw two different ideas with arrows for everything that moves, and then choose the one you want to build.
+  - Tried it? See why: When water rises, it lifts whatever floats on it, and a small box that's shut tightly floats very well.
   - Note: Give your child time, and don't show a design yet. If nothing comes after five minutes, ask: what goes up when the water goes up? And then: what could ride on top of it? If they're still stuck, here is one way that works. Lay a strip of cardboard across the container like a bridge. Tape two strips of foil under it, 1 centimetre apart, and let one end of each stick out at the side for the leads. Tape a square of cardboard covered with foil on top of the closed box. When the box floats up, its foil joins the two strips. The container should be only a little wider than the box, so that it can't drift away. Stand everything on a tray.
 - **ch1s2 (15 min)**  
   *Parent does:* How can you make it switch a little earlier, or a little later?  

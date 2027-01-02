@@ -458,9 +458,9 @@ Case A: never put the card up. Stop after the Runner has gone through the list t
 - **s4 (8 min)**  
   *Parent does:* Find the line where the press got lost, and write a second list that looks at the button more often. Run case C again twice, and add a row to the table for each run.  
   *Parent says:* The Runner can't look while waiting. So how can the list look more often?  
-  *Know this first:* While the Runner waits, they can't look. A chip can't either, when the line says wait. So the list itself has to look more often.  
   *Child mode:* Find the line where the press got lost. How could you change the list so that the Runner looks at the button more often? Write a second list and run case C again, twice. Add two rows to your table.
   - Ask: What is different in your new list? (good: It looks at the button after every clap.; The long wait is cut into short ones, with a look after each.)
+  - Tried it? See why: While the Runner waits, they can't look. A chip can't either, when the line says wait. So the list itself has to look more often.
   - Note: The easiest way is to change line 2 to WAIT 1 and line 4 to GO TO 2. Then the Runner looks after every clap, and a press of 2 claps can't get lost. If the cars should have at least 5 claps of green, it gets harder, because a press seen after 1 clap must still wait 4 more claps before yellow. A child who wants to try can write five lines of WAIT 1, each with an IF after it, and give each IF its own place to jump to, which waits the claps that are left and then shows yellow. Real chips have another way too, an interrupt: a signal on a pin stops the chip in the middle of whatever it's doing, so that it looks. Our four instructions can't do that.
 - **s5 (5 min)**  
   *Parent does:* Change places. The new writer thinks of one case the list has forgotten, for example the button pressed twice, or pressed while the light is red already, and writes one line that would help.  
@@ -605,9 +605,10 @@ How far does a wheel go in one turn? Its edge rolls along the floor, and after o
 - **ch1s4 (10 min)**  
   *Parent does:* Write your own list and test it from floor 2 with the calls 3, 0 and 1. Count the floors, and check whether anybody could wait for ever.  
   *Parent says:* Does anyone wait for ever with your rules?  
-  *Know this first:* Now mix the best ideas into your own list. There's one thing to check at the end. With nearest first, somebody far away may wait a very long time, if new people near the lift keep pressing.  
+  *Know this first:* Now mix the best ideas into your own list. There's one thing to check at the end.  
   *Child mode:* Write your own list. Then put the coin on floor 2, and let people press 3, then 0, then 1. Follow your list and count the floors. Who waited longest? And could it happen with your rules that somebody waits for ever?
   - Ask: Could somebody wait for ever with your rules? (good: Yes, if the lift always goes to somebody nearer.; No, because my lift goes all the way up and all the way down.)
+  - Tried it? See why: With nearest first, somebody far away may wait a very long time, if new people near the lift keep pressing.
   - Note: From floor 2 with 3, 0, 1: in the order pressed it's 1 + 3 + 1 = 5 floors. Nearest first (up if equal) and sweep both go to 3, then 1, then 0, and that's 1 + 2 + 1 = 4.
 
 ## Worksheets

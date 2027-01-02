@@ -589,8 +589,9 @@ Nobody in the yard could tell him.
 - **a1s3 (4 min)**  
   *Parent does:* Put the steel between the magnet and the clip and let the clip go. Compare it with the paper.  
   *Parent says:* The magnet sticks to this one. Do you think that will help the clip or not?  
-  *Know this first:* Steel is different from paper, plastic and foil, because the magnet pulls on it. All around a magnet there's a space where its pull can be felt, and we call it the magnet's field. Paper does nothing to the field. Does steel?  
+  *Know this first:* All around a magnet there's a space where its pull can be felt, and we call it the magnet's field. Paper does nothing to the field. Does steel?  
   *Child mode:* Check first that your tava or steel plate is really pulled by the magnet. Guess what will happen now, and write it down. Then put the magnet on one side of the steel and hold a clip to the other side, just across from it. Let go. Is it the same as with the paper?
+  - Tried it? See why: Steel is different from paper, plastic and foil, because the magnet pulls on it.
   - Note: The clip may fall or hold only weakly. The iron in the steel becomes a magnet too, and most of the field then runs along inside the steel, so less of it comes out on the other side. A very thin plate may still let enough through to hold the clip. Some stainless steel isn't pulled by a magnet, and that kind lets the pull through like paper does.
   - Think: Somebody wants to protect a watch from magnets. Would you put it in a plastic box or in an iron one?
 ### a2 · A compass map: draw the direction of a magnet's field (20 min)
@@ -632,8 +633,8 @@ Nobody in the yard could tell him.
 - **a3s3 (4 min)**  
   *Parent does:* Count the magnets and write the number on the lid. Choose a high, cool place where the box can't fall down.  
   *Parent says:* Why do we write down how many magnets there are?  
-  *Know this first:* Heat makes the atoms in a magnet shake, and a hard fall gives them a knock. Both can turn some of them, and then the magnet gets weaker.  
   *Child mode:* Count your magnets, write the number on the lid, and put the box on a high shelf. Think about the shelf: it shouldn't be in the hot sun, and the box shouldn't be where it can fall. Why not?
+  - Tried it? See why: Heat makes the atoms in a magnet shake, and a hard fall gives them a knock. Both can turn some of them, and then the magnet gets weaker.
   - Note: The number on the lid lets you see right away if a magnet is missing. Then look for it immediately, especially if there's a small child at home.
   - Think: If you found an old, weak magnet, could you make it strong again? What would you try?
 
@@ -677,8 +678,9 @@ Nobody in the yard could tell him.
 - **ch1s1 (8 min)**  
   *Parent does:* Make a gap between two thick books and drop 20 staples in. Tape the magnet to a pencil, lower it, lift, and count. Three tries. Then try to get the staples off without fingers.  
   *Parent says:* It picks them up easily. How will you make it let go?  
-  *Know this first:* Staples are made of steel, and a magnet pulls steel. Near the magnet each staple becomes a little magnet itself, so staples also hang on to each other. That's good for picking up, and it makes it hard to get them off.  
+  *Know this first:* Staples are made of steel, and a magnet pulls steel.  
   *Child mode:* Lay the two books flat on the table with a gap between them, just a little wider than your magnet. Put 20 single staples into the gap. Tape the magnet to the end of a pencil, so that the magnet points down. Lower it into the gap and lift. How many staples came up? Now try to get them into the bowl without using your fingers. What's the problem?
+  - Tried it? See why: Near the magnet each staple becomes a little magnet itself, so staples also hang on to each other. That's good for picking up, and it makes it hard to get them off.
   - Note: Break a strip of staples into single ones yourself, because the ends are sharp. The staples will cling to the magnet, and that's just the problem your child has to solve.
 - **ch1s2 (12 min)**  
   *Parent does:* Choose an idea and build it. Test it three times, and write how many staples it lifted and how many it let go.  

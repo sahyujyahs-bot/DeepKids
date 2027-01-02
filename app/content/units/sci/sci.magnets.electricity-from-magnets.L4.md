@@ -606,9 +606,10 @@ On some bicycles the tyre turns a magnet inside a coil, which is a long wire wou
 - **a2s3 (6 min)**  
   *Parent does:* The cyclist takes one end of the scarf and walks backwards slowly, pulling it through the hands of the lamp. First the lamp is switched off and lets the scarf slide through loosely. Then the lamp is switched on and holds it more firmly. Change places and do it again.  
   *Parent says:* First the lamp is off. Now it's on! What changed for you?  
-  *Know this first:* When the lamp is on, a current goes through the coil. A coil with a current in it becomes a magnet, and this magnet always works against the turning of the first one. So the lit lamp holds the rider back a little. In our game the hands on the scarf do that.  
+  *Know this first:* When the lamp is on, a current goes through the coil. In our game the hands on the scarf do that.  
   *Child mode:* The cyclist holds one end of the scarf and walks backwards slowly, and the scarf slides through the lamp's hands. First the lamp is off and holds it loosely. Then the lamp is on and holds it more firmly. What does the cyclist feel? Now change places.
   - Ask: What did the cyclist feel when the lamp was on? (good: It was harder to pull the scarf along.; You have to work more for the light.)
+  - Tried it? See why: A coil with a current in it becomes a magnet, and this magnet always works against the turning of the first one. So the lit lamp holds the rider back a little.
   - Note: Hold the scarf only as firmly as is fun. Nobody should fall. On a real bicycle with a dynamo it also gets a bit harder to pedal when the lamp is on.
   - Think: If the lamp is on and you didn't have to pedal any harder, where would the light come from?
 ### a1 · Your own coil and a meter: what makes the number bigger? (40 min)
@@ -710,11 +711,10 @@ If a big wheel and a thin shaft are joined by a band, the band moves just as far
 - **p1s3 (25 min)**  
   *Parent does:* Lay the ends of the pencil on two stacks of books and hold them there loosely with a loop of tape, so that the pencil can turn. Put the rubber band into the groove and round the shaft of the motor. (If you're using string, lay it round both, tie it into a loop with a small, tight knot and cut off the ends.) Move the box away until the band is just tight. The motor will be about 15 centimetres from the pencil. Turn the knob, first slowly and then faster, about three times in a second, and watch the LED in a dim room. Then turn it the other way.  
   *Parent says:* Turn it once and watch the shaft. How often does it go round? And what will the LED do when you turn faster?  
-  *Know this first:* The wheel is 12 centimetres wide in the groove, and that's 120 millimetres. The shaft with its tape is about 3 millimetres wide. 120 divided by 3 is 40, so the shaft turns 40 times when the wheel turns once. If you turn the wheel 3 times in a second, the shaft turns 120 times in a second. If you measured other numbers, divide those.
-
-An LED lets a current through in one direction only, so it can light up for one direction of turning and not for the other.  
+  *Know this first:* The wheel is 12 centimetres wide in the groove, and that's 120 millimetres. The shaft with its tape is about 3 millimetres wide. 120 divided by 3 is 40, so the shaft turns 40 times when the wheel turns once. If you turn the wheel 3 times in a second, the shaft turns 120 times in a second. If you measured other numbers, divide those.  
   *Child mode:* Lay the pencil on two stacks of books so that the wheel can turn freely. Put the rubber band in the groove and round the shaft, or tie your string into a loop round both. Move the box away until the band is just tight. Turn the knob about three times in a second and watch the LED. Then turn it the other way. What do you see?
   - Ask: Was this different from pulling the thread? (good: The light stayed on for as long as we turned.; We couldn't turn it fast enough, and the LED stayed dark.)
+  - Tried it? See why: An LED lets a current through in one direction only, so it can light up for one direction of turning and not for the other.
   - Note: If the band slips, tighten it a little, wipe the shaft and make sure the tape isn't smooth and oily. If the LED stays dark in both directions, turn faster or take a few turns of tape off the shaft. The wheel is nearly 38 centimetres round, so a short rubber band won't go round it. A loop of string works too if it's tight. Some motors need more turns than you can give them by hand, and then a motor from an old DVD player is a good choice. Don't add a battery, it would burn the LED out.
   - Think: What would happen if the big wheel were twice as wide?
 ### p2 · Where does our electricity come from? Five days of finding out (85 min, 5 days)
@@ -803,9 +803,10 @@ An LED lets a current through in one direction only. If it stays dark, turn the 
 - **ch2s2 (10 min)**  
   *Parent does:* Fill in the last two columns, who gains and who pays. Think of the families in the village, the farmers down the river, the birds in the forest and the fish.  
   *Parent says:* Who would be against this one? What would they say?  
-  *Know this first:* Paying here doesn't only mean money. If a turbine takes water from the river, the farmers below and the fish may have less. Blades can hit birds. Smoke from fuel harms everybody's lungs. Panels and batteries cost a lot, and when they're old, somebody has to take care of the rubbish.  
+  *Know this first:* Paying here doesn't only mean money.  
   *Child mode:* For each of the four ways, write who gains something and who pays for it. Don't forget those who can't come to the village meeting, like the fish and the birds.
   - Ask: Who might pay if the village uses the river? (good: The farmers further down, and the fish.; Anyone outside the village who needs the water.)
+  - Tried it? See why: If a turbine takes water from the river, the farmers below and the fish may have less. Blades can hit birds. Smoke from fuel harms everybody's lungs. Panels and batteries cost a lot, and when they're old, somebody has to take care of the rubbish.
   - Note: Ask for a reason each time. A fair plan also names what's bad about it.
 - **ch2s3 (12 min)**  
   *Parent does:* Choose a plan. It can use more than one way. Draw it on the map and write three reasons for it, and one problem that it doesn't solve. Then somebody in the family asks you a question about it.  
