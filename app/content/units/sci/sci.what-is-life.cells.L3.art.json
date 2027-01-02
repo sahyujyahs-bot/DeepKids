@@ -357,10 +357,6 @@
  },
  "setup.a5.2": {
   "src": "media/img/sci.what-is-life.cells.L3/setup.a5.2.webp",
-  "drawn": true
- },
- "setup.a5.3": {
-  "src": "media/img/sci.what-is-life.cells.L3/setup.a5.3.webp",
   "drawn": true,
   "ar": 1.629,
   "crop": [

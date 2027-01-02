@@ -1401,7 +1401,8 @@
  },
  "term.27": {
   "src": "media/img/sci.genetics.albinism.L4/term.27.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.28": {
   "src": "media/img/sci.genetics.albinism.L4/term.28.webp",
@@ -1438,7 +1439,8 @@
  },
  "term.30": {
   "src": "media/img/sci.genetics.albinism.L4/term.30.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "term.31": {
   "src": "media/img/sci.genetics.albinism.L4/term.31.webp",

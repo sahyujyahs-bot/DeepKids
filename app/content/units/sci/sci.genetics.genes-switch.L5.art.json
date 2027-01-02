@@ -730,7 +730,8 @@
  },
  "setup.p1.0": {
   "src": "media/img/sci.genetics.genes-switch.L5/setup.p1.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "setup.p1.1": {
   "src": "media/img/sci.genetics.genes-switch.L5/setup.p1.1.webp",
@@ -761,7 +762,8 @@
  },
  "spot.1": {
   "src": "media/img/sci.genetics.genes-switch.L5/spot.1.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.2": {
   "src": "media/img/sci.genetics.genes-switch.L5/spot.2.webp",
@@ -803,7 +805,8 @@
  },
  "story.0": {
   "src": "media/img/sci.genetics.genes-switch.L5/story.0.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "story.2": {
   "src": "media/img/sci.genetics.genes-switch.L5/story.2.webp",

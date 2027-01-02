@@ -1147,11 +1147,8 @@
  },
  "spot.5": {
   "src": "media/img/sci.what-is-life.edge-of-life.L5/spot.5.webp",
-  "drawn": true
- },
- "spot.6": {
-  "src": "media/img/sci.what-is-life.edge-of-life.L5/spot.6.webp",
-  "drawn": true
+  "drawn": true,
+  "ar": 1.333
  },
  "spot.6": {
   "src": "media/img/sci.what-is-life.edge-of-life.L5/spot.6.webp",

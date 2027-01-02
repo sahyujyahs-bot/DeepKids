@@ -1122,7 +1122,14 @@
        "b": "9. About 15 centimetres long",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-08.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.739,
+        "crop": [
+         0.17,
+         0.2233,
+         0.6825,
+         0.5233
+        ]
        }
       },
       {
@@ -1244,7 +1251,14 @@
        "b": "18. About 3 ten-millionths of a millimetre",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-17.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 1.129,
+        "crop": [
+         0.2425,
+         0.2017,
+         0.515,
+         0.6083
+        ]
        }
       },
       {
@@ -1252,7 +1266,14 @@
        "b": "19. About one ten-millionth of a millimetre",
        "img": {
         "src": "media/cards/atoms-L3-g1-0-18.jpg",
-        "credit": "drawn for DeepKids"
+        "credit": "drawn for DeepKids",
+        "ar": 0.895,
+        "crop": [
+         0.245,
+         0.0867,
+         0.5625,
+         0.8383
+        ]
        }
       },
       {
